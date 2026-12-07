@@ -93,6 +93,25 @@ describe('putSpokeOrientation', () => {
     expect(orientationCalls()[0][1]).toEqual([OWNER, ['t1', 't2', 't3'], [true, false, true]]);
   });
 
+  // 🔴 THE SAME TOPIC TWICE IN ONE BATCH. Postgres refuses to let ON CONFLICT DO
+  // UPDATE touch one row twice in a single statement (21000, 'command cannot affect
+  // row a second time'). The service collapses repeats through a Map before it builds
+  // the unnest; remove that Map and every batch carrying a repeat throws on a write
+  // path the client swallows, so it reaches users as 'flips stopped saving' with
+  // nothing to see anywhere. Last value wins.
+  it('collapses a repeated topic id into one row, last value winning', async () => {
+    mockQuery.mockResolvedValueOnce(promoted('t1'));
+    mockQuery.mockResolvedValueOnce({ rows: [{ topic_id: 't1', inverted: false }] });
+    const out = await putSpokeOrientation(OWNER, [
+      { topicId: 't1', inverted: true },
+      { topicId: 't1', inverted: false },
+    ]);
+
+    expect(orientationCalls()).toHaveLength(1);
+    expect(orientationCalls()[0][1]).toEqual([OWNER, ['t1'], [false]]);
+    expect(out).toEqual([{ topicId: 't1', inverted: false }]);
+  });
+
   it('writes nothing when every item is unknown', async () => {
     mockQuery.mockResolvedValueOnce(promoted('t1'));
     expect(await putSpokeOrientation(OWNER, [{ topicId: 'gone', inverted: true }])).toEqual([]);
@@ -102,6 +121,17 @@ describe('putSpokeOrientation', () => {
   it('writes nothing and returns [] for an empty item list', async () => {
     expect(await putSpokeOrientation(OWNER, [])).toEqual([]);
     expect(mockQuery).not.toHaveBeenCalled();
+  });
+
+  // The route maps this to a 503 through isNoPromotedTopicsError, and that mapping is
+  // tested at the route against a MOCKED rejection — which proves nothing about whether
+  // the service ever raises it. This does, against the real getPromotedTopics.
+  it('propagates NoPromotedTopicsError when the open season asks nothing', async () => {
+    mockQuery.mockResolvedValueOnce({ rows: [] });
+
+    await expect(putSpokeOrientation(OWNER, [{ topicId: 't1', inverted: true }]))
+      .rejects.toMatchObject({ code: 'NO_PROMOTED_TOPICS' });
+    expect(orientationCalls()).toHaveLength(0);
   });
 });
 

@@ -165,6 +165,17 @@ describe('PUT /api/compass/orientation', () => {
     expect(putMock).not.toHaveBeenCalled();
   });
 
+  // The zod schema carries no .min(1), so an empty batch is a well-formed request and
+  // reachable from any client that computes its diff and finds nothing changed. It is a
+  // no-op: 200 [], and the service is never asked (so no promoted-topics read either).
+  it('answers 200 [] for an empty item list, without calling the service', async () => {
+    const res = await request(app).put('/api/compass/orientation').send({ items: [] });
+
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual([]);
+    expect(putMock).not.toHaveBeenCalled();
+  });
+
   it('rejects a non-uuid topic_id with 422 VALIDATION_ERROR', async () => {
     const res = await request(app)
       .put('/api/compass/orientation')
@@ -233,6 +244,44 @@ describe('DELETE /api/compass/answers/me clears orientation', () => {
     expect(res.status).toBe(200);
     expect(resetCompassAnswersMock).toHaveBeenCalledWith(USER, true);
     expect(clearMock).toHaveBeenCalledWith(USER);
+  });
+
+  // 🔴 THE RESET AND THE CLEAR CANNOT SHARE A TRANSACTION — reset_compass_answers goes
+  // out over PostgREST, the clear over the pg pool. So the clear can fail AFTER the reset
+  // has already committed. A shared catch would answer 500 for work that actually happened
+  // and invite the client to retry a destructive operation. The answers reset is this
+  // route's contract; a surviving orientation row is harmless (no FK, and the values are
+  // the user's own mixed choices, so no orphan can produce a uniform compass).
+  it('still answers 200 when clearing orientation fails after the reset committed', async () => {
+    clearMock.mockRejectedValue(new Error('pool down'));
+
+    const res = await request(app).delete('/api/compass/answers/me');
+
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ reset: true });
+    expect(resetCompassAnswersMock).toHaveBeenCalledWith(USER, false);
+  });
+
+  it('still answers 200 when the clear fails on the admin ?full=true reset', async () => {
+    clearMock.mockRejectedValue(new Error('pool down'));
+
+    const res = await request(app).delete('/api/compass/answers/me?full=true');
+
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ reset: true });
+    expect(resetCompassAnswersMock).toHaveBeenCalledWith(USER, true);
+  });
+
+  // And the reset itself failing is still a 500: nothing happened, and the client should
+  // see that. The new try/catch must not swallow this one too.
+  it('answers 500 when the answers reset itself fails', async () => {
+    resetCompassAnswersMock.mockRejectedValue(new Error('rpc down'));
+
+    const res = await request(app).delete('/api/compass/answers/me');
+
+    expect(res.status).toBe(500);
+    expect(res.body.code).toBe('INTERNAL_ERROR');
+    expect(clearMock).not.toHaveBeenCalled();
   });
 
   it('does not clear anything when requireAdmin refuses the full reset', async () => {

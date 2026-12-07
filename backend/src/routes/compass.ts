@@ -447,9 +447,32 @@ router.delete(
 
     try {
       await resetCompassAnswers(authReq.userId, fullReset);
+
       // Orientation is cleared here, on the server, so every reset path (ordinary
       // and admin ?full=true alike) clears it and no future caller has to remember.
-      await clearSpokeOrientation(authReq.userId);
+      // Both paths come through this one try, so this catch covers both.
+      //
+      // 🔴 ITS OWN try/catch, AND THE 200 STANDS IF IT THROWS. These two cannot share
+      // a transaction: resetCompassAnswers goes out over PostgREST (adminRpc) and the
+      // clear over the pg pool, so the clear can fail AFTER the reset has committed.
+      // Under the shared catch that answered 500 for work that had already happened,
+      // and the client's move on a 500 is to retry — a destructive operation, run twice.
+      // The answers reset is this route's contract; the clear is a courtesy on top.
+      //
+      // A surviving orientation row is the accepted cost: there is no FK to dangle, and
+      // the stored values are the user's own mixed choices, so no orphan can produce the
+      // uniform-orientation anti-goal. Making this atomic means moving the DELETE into
+      // the reset_compass_answers SECURITY DEFINER function, which is its own migration.
+      try {
+        await clearSpokeOrientation(authReq.userId);
+      } catch (clearErr) {
+        console.error(
+          '[DELETE /compass/answers/me] answers were reset but clearing spoke orientation failed ' +
+          '— orientation rows may survive the reset:',
+          clearErr,
+        );
+      }
+
       res.status(200).json({ reset: true });
     } catch (err) {
       console.error('[DELETE /compass/answers/me] error:', err);
@@ -1176,6 +1199,14 @@ router.put('/orientation', optionalAuth, async (req: Request, res: Response): Pr
       code: 'VALIDATION_ERROR',
       message: firstIssue?.message ?? 'Invalid request body',
     });
+    return;
+  }
+
+  // An empty batch is well-formed (the schema carries no .min(1)) and reachable from any
+  // client that diffs its map and finds nothing changed. Answer it here rather than in the
+  // service, so a no-op PUT costs no promoted-topics read.
+  if (parsed.data.items.length === 0) {
+    res.status(200).json([]);
     return;
   }
 
