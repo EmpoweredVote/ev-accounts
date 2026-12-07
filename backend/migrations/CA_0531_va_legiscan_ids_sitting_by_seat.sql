@@ -3,7 +3,11 @@
 -- APPLIED to prod 2026-12-06 on Chris's yes (apply-migration-file.mjs; gate passed: 108 rows). Guards watched failing first:
 -- an id held by someone else (Rasoul's 16093 on Rouse) and a second id on Garrett without his exemption each failed PRE.
 -- Loads then applied: legiscan-member-fill.ts --from-disk 2149 (votes 0 -> 257,162 for 94 people; cosponsor rows
--- offered 8,588; sponsors filled 2,366; read back by session_id 257,162). 2237 to follow (planned 346,203 votes).
+-- offered 8,588; sponsors filled 2,366; read back by session_id 257,162). Then 2237 on 2026-12-07 00:18 UTC (dataset
+-- 82d2ea17ed138751acdda594b8ab7633, the hash the weekly job loaded): votes 0 -> 346,203 for 108 people; cosponsor rows
+-- offered 8,964; sponsors filled 2,746; 0 bills missing, 0 sponsor conflicts; read back by session_id 346,203 / 108.
+-- IO (pg_stat_statements, the vote INSERT): +130,932 shared blocks read (~1.0 GB) for +345,000 rows = 0.38 blocks/row;
+-- database 40,452,762,771 -> 40,504,003,731 bytes (+51 MB).
 --
 -- =============================================================================
 -- CA_0531: trusted LegiScan ids for 108 sitting Virginia legislators, paired by seat
