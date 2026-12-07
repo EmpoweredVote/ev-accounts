@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { localDay, pgArray, planOpenStatesImport, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { localDay, pgArray, planOpenStatesImport, rollCallBySize, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
 import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
@@ -71,6 +71,8 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       matchedPeople: 2,
       unmatchedPeople: 2,     // X (no map row) and C (a name row only)
       overrideRoutes: { votes: 0, sponsorships: 0 },
+      rollCallsCommittee: 0,
+      rollCallsChamberFromSize: 0,
     });
     expect(p.unmatched).toEqual([
       { personId: 'ocd-person/X', name: 'Xavier', reason: 'not_held', votes: 1, sponsorships: 2 },
@@ -292,6 +294,55 @@ describe('localDay (Open States timestamps → the state\'s own date)', () => {
     const [p] = await planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
     expect(p.votes.length).toBeGreaterThan(0);
     expect(new Set(p.votes.map((v) => v.voteDate))).toEqual(new Set(['2019-03-01'])); // 18:50 PST on the 1st
+  });
+});
+
+describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2026-12-07)', () => {
+  it('leaves every state without a rule as the dump has it', () => {
+    expect(rollCallBySize('WA', 'lower', 5, 'Final Passage')).toEqual({ chamber: 'lower', question: 'Final Passage', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('WA', null, 70, 'Do Pass')).toEqual({ chamber: null, question: 'Do Pass', committee: false, chamberFromSize: false });
+  });
+  it('SD: 20 voters or fewer is a committee vote, named for its chamber when the dump gives one', () => {
+    expect(rollCallBySize('SD', 'lower', 13, 'Do Pass')).toEqual({ chamber: 'lower', question: 'House Committee: Do Pass', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('SD', 'upper', 20, 'Do Pass')).toEqual({ chamber: 'upper', question: 'Senate Committee: Do Pass', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('SD', null, 18, 'Do Pass')).toEqual({ chamber: null, question: 'Committee: Do Pass', committee: true, chamberFromSize: false });
+  });
+  it('SD: a floor vote\'s question names its chamber (as LegiScan\'s do, so a reader of the stored row knows it); one filed under the whole legislature (2018) takes its chamber from its size', () => {
+    expect(rollCallBySize('SD', 'lower', 70, 'Do Pass')).toEqual({ chamber: 'lower', question: 'House: Do Pass', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('SD', null, 70, 'Do Pass')).toEqual({ chamber: 'lower', question: 'House: Do Pass', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('SD', null, 66, 'Do Pass')).toEqual({ chamber: 'lower', question: 'House: Do Pass', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('SD', null, 35, 'Do Pass')).toEqual({ chamber: 'upper', question: 'Senate: Do Pass', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('SD', null, 21, 'Do Pass')).toEqual({ chamber: 'upper', question: 'Senate: Do Pass', committee: false, chamberFromSize: true });
+  });
+  it('SD: refuses a size between the Senate and the House, and a chamber its size contradicts', () => {
+    expect(() => rollCallBySize('SD', null, 50, 'Do Pass')).toThrow(/between/);
+    expect(() => rollCallBySize('SD', 'lower', 35, 'Do Pass')).toThrow(/size says upper/);
+    expect(() => rollCallBySize('SD', 'upper', 70, 'Do Pass')).toThrow(/size says lower/);
+  });
+  it('the planner applies it by every voter the dump lists, held or not (the fixture roll call has 5 voters)', async () => {
+    const cw = parseCrosswalk([HEADER, 'SD\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t'].join('\n'));
+    const [sd] = await planOpenStatesImport({ state: 'SD', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: cw, query: fakeQuery([]).query });
+    expect(new Set(sd.votes.map((v) => v.voteQuestion))).toEqual(new Set(['House Committee: 3rd Reading & Final Passage']));
+    expect(sd.counts.rollCallsCommittee).toBe(1);
+    const [wa] = await planOpenStatesImport({ state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
+    expect(new Set(wa.votes.map((v) => v.voteQuestion))).toEqual(new Set(['3rd Reading & Final Passage']));
+    expect(wa.counts.rollCallsCommittee).toBe(0);
+  });
+});
+
+describe('session name', () => {
+  it('names a special session the dump gives no class (read as primary) from the dump\'s own name (SD 2025s)', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-special-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const ls = path.join(dir, 'legislativesession.tsv');
+    const before = fs.readFileSync(ls, 'utf8');
+    const after = before.replace('\t2019-2020\t2019-2020 Regular Session\t', '\t2019-2020\t2019 First Special Session\t');
+    expect(after).not.toBe(before); // the tamper applied
+    fs.writeFileSync(ls, after);
+    const [p] = await planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
+    expect(p.session!.name).toBe('2019-2020 Washington Special Session');
+    const [q] = await planOpenStatesImport({ state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
+    expect(q.session!.name).toBe('2019-2020 Washington Regular Session');
   });
 });
 

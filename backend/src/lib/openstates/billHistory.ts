@@ -117,6 +117,9 @@ export interface SessionCounts {
   unmatchedPeople: number;
   /** Rows read as tied to the person name_overrides.json names (opts.routes), before the id map is asked. */
   overrideRoutes: { votes: number; sponsorships: number };
+  /** Roll calls a state's size rule (rollCallBySize) calls a committee's, and floor roll calls it gave a chamber. */
+  rollCallsCommittee: number;
+  rollCallsChamberFromSize: number;
 }
 
 export interface SessionRow {
@@ -182,6 +185,7 @@ const emptyCounts = (): SessionCounts => ({
   sponsorshipsSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0, organization: 0 },
   billsSeveralPrimaries: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
   overrideRoutes: { votes: 0, sponsorships: 0 },
+  rollCallsCommittee: 0, rollCallsChamberFromSize: 0,
 });
 
 /** A voter as the copy test compares them: first and last word of the name (a middle initial or suffix dropped). */
@@ -311,6 +315,40 @@ export function pgArray(v: string | null): string[] {
   return out;
 }
 
+/**
+ * States whose dump files a committee's roll call under the chamber, with the floor's wording, so only the number of
+ * voters tells them apart. South Dakota (measured 2026-12-07 on the 2026-11 dump, 2017s–2026, every roll call): a
+ * committee 20 voters or fewer, the Senate floor 21–40 (35 seats), the House floor 66 or more (70 seats), nothing
+ * between. 2018 files every roll call under the whole legislature. convert.py places none of these (sd_record_is_the_floor);
+ * the database keeps them all, labelled (task 4.x SD, Chris 2026-12-07).
+ */
+export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number; lowerMin: number }> = {
+  SD: { committeeMax: 20, upperMax: 40, lowerMin: 66 },
+};
+
+const CHAMBER_WORD: Record<string, string> = { lower: 'House', upper: 'Senate' };
+
+/**
+ * A roll call's chamber and stored question by its state's size rule. A committee vote's question names it
+ * ("House Committee: Do Pass", "Committee: Do Pass" for a joint one). A floor vote's question names its chamber
+ * ("House: Do Pass"), as LegiScan's do, so the stored row says which chamber voted (legislature-import.ts reads it
+ * back with chamberFromQuestion); one with no chamber takes it from its size. Throws on a size between the chambers, or a chamber its size contradicts.
+ */
+export function rollCallBySize(state: string, orgChamber: string | null, voters: number, motion: string):
+  { chamber: string | null; question: string; committee: boolean; chamberFromSize: boolean } {
+  const rule = SIZE_RULES[state];
+  if (!rule) return { chamber: orgChamber, question: motion, committee: false, chamberFromSize: false };
+  if (voters <= rule.committeeMax) {
+    return { chamber: orgChamber, question: `${orgChamber ? `${CHAMBER_WORD[orgChamber]} ` : ''}Committee: ${motion}`, committee: true, chamberFromSize: false };
+  }
+  if (voters > rule.upperMax && voters < rule.lowerMin) {
+    throw new Error(`${state}: a roll call with ${voters} voters is between the Senate (≤ ${rule.upperMax}) and the House (≥ ${rule.lowerMin}): no rule places it`);
+  }
+  const sized = voters <= rule.upperMax ? 'upper' : 'lower';
+  if (orgChamber && orgChamber !== sized) throw new Error(`${state}: a ${orgChamber} roll call with ${voters} voters: its size says ${sized}`);
+  return { chamber: sized, question: `${CHAMBER_WORD[sized]}: ${motion}`, committee: false, chamberFromSize: !orgChamber };
+}
+
 const resultLabel = (r: string | null) => (r === 'pass' ? 'passed' : r === 'fail' ? 'failed' : r ?? '');
 
 export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPlan[]> {
@@ -358,7 +396,8 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         `${cw.legiscanSessionId}. The swap migration (delete the LegiScan rows) comes first (ADR 0010 § 3).`,
       );
     }
-    const name = cw.classification === 'special'
+    // A special session the dump gives no class (read as primary, as the crosswalk row must say: SD 2025s) is named by the dump's own name.
+    const name = cw.classification === 'special' || /\bspecial\b/i.test(ds.name ?? '')
       ? `${identifier} ${STATE_NAMES[state]} Special Session`
       : cw.startYear === cw.endYear
         ? `${cw.startYear} ${STATE_NAMES[state]} Regular Session`
@@ -463,13 +502,24 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     else if (r.option === 'no') e.no = Number(r.value) || 0;
   }
   const personVotes: Array<{ eventId: string; option: string; name: string; personId: string | null }> = [];
+  const voters = new Map<string, number>();
   for await (const r of rows('personvote')) {
     const e = events.get(r.vote_event_id!);
     if (e) {
       personVotes.push({ eventId: r.vote_event_id!, option: r.option ?? '', name: r.voter_name ?? '', personId: route('votes', r.id!, r.voter_id, e.plan) });
       e.voters.set(voterKey(r.voter_name ?? ''), r.option ?? '');
+      voters.set(r.vote_event_id!, (voters.get(r.vote_event_id!) ?? 0) + 1);
     }
     else seenRows.votes.add(r.id!);
+  }
+  // A state's size rule (SD): by every voter the dump lists, held or not.
+  if (SIZE_RULES[state]) {
+    for (const [id, e] of events) {
+      const r = rollCallBySize(state, e.chamber, voters.get(id) ?? 0, e.motion);
+      e.chamber = r.chamber; e.motion = r.question;
+      if (r.committee) e.plan.counts.rollCallsCommittee++;
+      if (r.chamberFromSize) e.plan.counts.rollCallsChamberFromSize++;
+    }
   }
   // A route for a planned session must name a row of this extract (a roll call left out above still counts as seen).
   const planned = new Set([...loadBySessionUuid.values()].map((p) => p.identifier));

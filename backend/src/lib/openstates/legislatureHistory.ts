@@ -16,7 +16,9 @@
  *     lacks is a FILL: its votes are written on the holder's bill.
  *   - The gate: any member who votes differently on a paired roll call, any member one side has and the other lacks
  *     when both sides know that person, any pair found only by "totals differ", and any fill that sits near an
- *     unpaired holder roll call of the same bill and chamber, stops the session, unless a row of the settled file
+ *     unpaired holder roll call of the same bill and chamber (or of no known chamber: a holder copy whose chamber is
+ *     unknown cannot pair, so it would be written twice; SD 2026-12-07; a roll call labelled a committee's is not one),
+ *     stops the session, unless a row of the settled file
  *     (data/bill-history/legislature-settled.tsv) records the official page's value and that value is the
  *     supplement's. A settled value that is the holder's means our reader is wrong: the session stays stopped.
  *   - People: a label becomes a person only through an ACCEPTED link (acceptLabel), then only through ONE politician
@@ -29,6 +31,7 @@ import crypto from 'node:crypto';
 import { billKey } from '../legiscanSeatCheck.js';
 import type { MemberIdResolution } from '../memberIds.js';
 import { coarse, pairRollCalls, type Chamber, type PairPass, type RollCall } from './rollCallPairing.js';
+import { SIZE_RULES } from './billHistory.js';
 
 // ---------------------------------------------------------------- input files
 
@@ -126,6 +129,18 @@ export function acceptLabel(row: LabelRow, opts: { strictKinds?: boolean } = {})
     return { ok: false, reason: 'kind_bridge' };
   }
   return { ok: false, reason: row.kind === 'ms_rule' ? 'kind_ms_rule' : 'kind_full_name' };
+}
+
+/**
+ * A holder roll call the state's size rule labelled a committee vote ("House Committee: …", billHistory.ts
+ * rollCallBySize) is never the same event as a record vote too big for a committee. SD's record holds consent
+ * calendars (one floor roll call passing several bills, Vote/68609 31-0 on 11 bills) that Open States lacks; each sits
+ * a day or two after the bill's committee vote, so without this every one stops the gate as a "near" holder vote.
+ * A state with no size rule is unchanged.
+ */
+export function committeeNotFloor(state: string, holderQuestion: string, recordVoters: number): boolean {
+  const rule = SIZE_RULES[state];
+  return !!rule && /^(?:House |Senate )?Committee: /.test(holderQuestion) && recordVoters > rule.committeeMax;
 }
 
 // ---------------------------------------------------------------- the settled file
@@ -363,7 +378,8 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
   const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
   for (const id of pairing.freeA) {
     const s = sup.get(id)!;
-    const near = holderFree.find((h) => h.bill === s.rc.bill && h.chamber === s.rc.chamber && days(h.date, s.rc.date) <= 3);
+    const near = holderFree.find((h) => h.bill === s.rc.bill && (h.chamber === s.rc.chamber || (h.chamber === null && !/\bCommittee\b/i.test(h.question))) && days(h.date, s.rc.date) <= 3
+      && !committeeNotFloor(sp.state, h.question, s.rc.yea + s.rc.nay));
     if (near) {
       findings.push({ kind: 'near_unpaired_holder', rollCall: id, holderRollCall: near.id, bill: s.rc.bill, date: s.rc.date, politicianId: null, label: null,
         supplementValue: `${s.rc.yea}-${s.rc.nay} ${s.rc.date}`, holderValue: `${near.yea}-${near.nay} ${near.date}`, status: 'open' });

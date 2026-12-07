@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
-  acceptLabel, parseSettled, planLegislatureSession, readSupplementAndLabels, sha256File,
+  acceptLabel, committeeNotFloor, parseSettled, planLegislatureSession, readSupplementAndLabels, sha256File,
   type HolderVote, type LabelRow, type LabelsFile, type LegislaturePlanInput, type Supplement,
 } from './legislatureHistory.js';
 import { writeLegislatureVotes } from './billHistoryWrite.js';
@@ -132,6 +132,42 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
     const p = planLegislatureSession(i);
     expect(p.gate.findings.map((f) => [f.kind, f.holderRollCall])).toEqual([['near_unpaired_holder', 'legiscan-11']]);
     expect(p.fill.votes).toEqual([]);
+  });
+
+  it('CONTROL (SD double count): a holder copy with no chamber cannot pair, so it stops the gate instead of being filled again', () => {
+    // Open States rows read back from the database carry the motion ("Do Pass"), so their chamber is unknown.
+    const i = input();
+    i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Do Pass' }));
+    const p = planLegislatureSession(i);
+    expect(p.pairing.paired).toBe(0);
+    expect(p.gate.findings.map((f) => [f.kind, f.rollCall, f.holderRollCall])).toEqual([['near_unpaired_holder', 'ma-legislature:https://x/1.pdf', 'legiscan-9']]);
+    expect(p.gate.ok).toBe(false);
+    expect(p.fill.votes.map((v) => v.externalVoteId)).not.toContain('ma-legislature:https://x/1.pdf');
+  });
+
+  it('a committee roll call with no chamber is not a copy of a floor vote: it does not stop the gate (SD joint committees)', () => {
+    const i = input();
+    i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Committee: Do Pass', yeaCount: 5, nayCount: 0 }));
+    const p = planLegislatureSession(i);
+    expect(p.gate.findings).toEqual([]);
+  });
+
+  describe('a committee vote by size is not a copy of a floor vote (SD consent calendars, 2026-12-07)', () => {
+    // SD Vote/68609: a Senate consent calendar, 31-0, passing 11 bills; Open States has no consent-calendar roll
+    // call, only the bill's committee vote (5-0) a day earlier, which the size rule labels "Senate Committee: …".
+    it('SD: a committee roll call by size, against a floor-sized record vote, is a different vote', () => {
+      expect(committeeNotFloor('SD', 'Senate Committee: Do Pass', 31)).toBe(true);
+      expect(committeeNotFloor('SD', 'Committee: Do Pass', 69)).toBe(true);
+    });
+    it('CONTROL: a state with no size rule never says so', () => {
+      expect(committeeNotFloor('MA', 'Senate Committee: Do Pass', 31)).toBe(false);
+    });
+    it('CONTROL: SD never says so of a floor roll call, or of a committee-sized record vote', () => {
+      expect(committeeNotFloor('SD', 'Senate: Do Pass', 31)).toBe(false);
+      expect(committeeNotFloor('SD', 'Do Pass', 31)).toBe(false);
+      expect(committeeNotFloor('SD', 'Senate Committee: Do Pass', 20)).toBe(false);
+      expect(committeeNotFloor('SD', 'Committee of the Whole: Do Pass', 31)).toBe(false);
+    });
   });
 
   it('CONTROL: a label with no accepted link is skipped and counted, never loaded by name', () => {
