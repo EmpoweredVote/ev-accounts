@@ -89,6 +89,17 @@
    ▶ The surface is a fact about the rendered page. Measure it there, even when you have the
      library's own CSS open in front of you.
 
+   🔴🔴 AND #1918 HAD ALREADY MADE THIS MISTAKE IN THE OPPOSITE DIRECTION, four times. The
+   compass rung chips on ProposeRevisionPage and SeasonCompositionPage take their background
+   from OPT_COLORS as an inline style, so that pass read their ancestors, saw a card that
+   flips, and PAIRED the label: `text-gray-900 dark:text-white`. In dark mode that put white
+   on a fixed pastel chip — 2.17, 2.49, 2.54 and 3.14:1 on four of the five. They had been a
+   bare `text-gray-950` before, which was the right SHAPE and wrong only on option 1.
+   ▶ A `dark:` half on an inline-style surface is not a fix; it is the same bug backwards.
+   ⚠ And no ONE label colour serves a palette that crosses the light/dark midpoint: #2f6fb0
+   needs white (5.22:1) where the other four need near-black. The pick now lives beside the
+   swatch in admin/src/lib/optionColors.ts, which also ended the second copy of the array.
+
    ⚠ The legend beside the graph kept its own copy of the three hex values. It imports them
    now. A legend with a second copy is one that can go on describing colours nothing draws. */
 
