@@ -124,7 +124,7 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
 
             {/* Header */}
             <div className="px-8 pt-8 pb-5 text-center">
-              <p className="text-[10px] font-bold tracking-widest uppercase text-ev-teal-light mb-2">
+              <p className="text-[10px] font-bold tracking-widest uppercase text-ev-teal dark:text-ev-teal-light mb-2">
                 EMPOWERED VOTE · PLATFORM OVERVIEW
               </p>
               <h2 className="text-3xl font-bold text-gray-900 dark:text-white tracking-tight mb-1.5">
@@ -200,7 +200,7 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
               </div>
               <span className="text-gray-300 dark:text-gray-600 px-1 text-lg leading-none">→</span>
               <div className="flex-1 flex flex-col items-center gap-0.5">
-                <span className="text-[9px] font-bold tracking-widest uppercase text-ev-teal-light">CONNECT</span>
+                <span className="text-[9px] font-bold tracking-widest uppercase text-ev-teal dark:text-ev-teal-light">CONNECT</span>
                 <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Join the conversation</span>
               </div>
               <span className="text-gray-300 dark:text-gray-600 px-1 text-lg leading-none">→</span>

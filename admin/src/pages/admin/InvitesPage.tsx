@@ -180,7 +180,7 @@ export function InvitesPage() {
                       <button
                         type="button"
                         onClick={() => void copyInviteLink(code.code)}
-                        className="mr-3 text-xs text-ev-teal hover:underline"
+                        className="mr-3 text-xs text-ev-teal dark:text-ev-teal-light hover:underline"
                       >
                         {copied === code.code ? 'Link copied' : 'Copy link'}
                       </button>

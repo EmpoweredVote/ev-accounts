@@ -21,8 +21,36 @@
      already did. As a BACKGROUND (`bg-ev-red`) the coral is kept exactly — see
      --color-ev-black, the label weight that made that possible. */
   --color-ev-red: #FF5740;        /* Empower features; dark-mode text, or a background */
-  --color-ev-teal: #00657C;       /* Connect (dark / primary) */
-  --color-ev-teal-light: #59B0C4; /* Connect (light mode / resonant votes) */
+  /* 🔴🔴 THESE TWO ARE ONE PAIR, NOT TWO COLOURS. ev-teal is DARK text and ev-teal-light is
+     LIGHT text, so between them they cover both themes and neither covers both alone:
+
+         ev-teal       #00657C   6.66:1 on white   ·  2.66:1 on a gray-900 card   FAILS DARK
+         ev-teal-light #59B0C4   2.49:1 on white   ·  7.13:1 on a gray-900 card   FAILS LIGHT
+
+     On a surface that FLIPS the answer is always `text-ev-teal dark:text-ev-teal-light`.
+     Which half is wrong today tells you nothing except which way round the mistake was.
+
+     🔴 ON A SURFACE THAT DOES NOT FLIP, PICK THE ONE THAT SUITS IT AND USE NO VARIANT.
+     Seven places are right precisely because they are unpaired, and the pair would break
+     every one of them: the Connect tier card's fixed LIGHT pastel keeps ev-teal (4.82:1;
+     the light teal would be 1.80:1), and six fixed DARK panels keep ev-teal-light (7.13:1;
+     ev-teal would be 2.66:1). They are named in full in the guard. ▶ Read the element's
+     background before you pair a colour.
+
+     🔴 AS A FIELD THEY INVERT AGAIN. White on ev-teal is 6.66:1; white on ev-teal-light is
+     2.49:1 and is forbidden — use ev-black (6.84:1), which is what every other light-teal
+     field here already does. A check refuses `text-white` on a `bg-ev-teal-light` field.
+
+     🔴🔴 AND A FIELD THAT CHANGES UNDER THE CURSOR NEEDS BOTH STATES CHECKED. ProfilePage's
+     "Set" button is `bg-ev-teal-light … hover:bg-ev-teal`, so the field INVERTS on hover and
+     no single label colour can serve it: white was 2.49:1 at rest, and ev-black would have
+     been 2.56:1 on hover. The label has to move WITH the field —
+     `text-ev-black hover:text-white` — which keeps the original hover design exactly
+     (6.84:1 resting, 6.66:1 hovering). A check refuses a light-teal field whose hover swaps
+     it to the dark teal with no `hover:text-*` alongside. ▶ A hover that changes a
+     background is a second surface, and it needs measuring like one. */
+  --color-ev-teal: #00657C;       /* Connect — light-mode text, or a field behind white */
+  --color-ev-teal-light: #59B0C4; /* Connect — dark-mode text, or a field behind ev-black */
   /* 🔴🔴 THE WORST TEXT COLOUR IN THIS APP ON A LIGHT SURFACE: 1.46:1. #FED12E is a bright
      yellow — against white it is all but invisible, and the "Yellow:" gem balance shipped
      that way. Against a dark surface the same value is excellent, 9.20–12.92:1. The rule
