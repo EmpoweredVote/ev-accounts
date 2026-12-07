@@ -556,7 +556,7 @@ export function PoliticianStagingReviewPage() {
                     {CONTACT_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
                   </select>
                   <input type="text" value={c.value} onChange={(e) => updateContact(i, 'value', e.target.value)} placeholder="Value" className="flex-1 px-3 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-sm" />
-                  <button onClick={() => removeContact(i)} className="text-gray-400 hover:text-red-500 px-1 text-lg leading-none">×</button>
+                  <button onClick={() => removeContact(i)} className="text-gray-400 hover:text-red-700 dark:hover:text-red-400 px-1 text-lg leading-none">×</button>
                 </div>
               ))}
               <button onClick={addContact} className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white">+ Add contact</button>
@@ -571,7 +571,7 @@ export function PoliticianStagingReviewPage() {
                   <input placeholder="School" value={d.school} onChange={(e) => updateDegree(i, 'school', e.target.value)} className="px-2 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs" />
                   <div className="flex gap-1">
                     <input placeholder="Year" value={d.grad_year ?? ''} onChange={(e) => updateDegree(i, 'grad_year', e.target.value)} className="w-full px-2 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs" />
-                    <button onClick={() => removeDegree(i)} className="text-gray-400 hover:text-red-500 px-1 text-lg leading-none">×</button>
+                    <button onClick={() => removeDegree(i)} className="text-gray-400 hover:text-red-700 dark:hover:text-red-400 px-1 text-lg leading-none">×</button>
                   </div>
                 </div>
               ))}
@@ -588,7 +588,7 @@ export function PoliticianStagingReviewPage() {
                     <select value={exp.type ?? 'work'} onChange={(e) => updateExperience(i, 'type', e.target.value)} className="w-full px-1 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs">
                       {EXPERIENCE_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
                     </select>
-                    <button onClick={() => removeExperience(i)} className="text-gray-400 hover:text-red-500 px-1 text-lg leading-none">×</button>
+                    <button onClick={() => removeExperience(i)} className="text-gray-400 hover:text-red-700 dark:hover:text-red-400 px-1 text-lg leading-none">×</button>
                   </div>
                 </div>
               ))}

@@ -428,7 +428,7 @@ function SourcesList({
           <span className="flex-1 text-xs text-gray-600 dark:text-gray-400 truncate">{src}</span>
           <button
             onClick={() => onChange(sources.filter((_, j) => j !== i))}
-            className="text-xs text-red-500 hover:text-red-700 shrink-0"
+            className="text-xs text-red-600 hover:text-red-800 dark:text-red-400 dark:hover:text-red-300 shrink-0"
           >
             Remove
           </button>

@@ -108,7 +108,7 @@ function PoliticianSearch({ politicians, loading, value, onChange }: PoliticianS
         <button
           type="button"
           onClick={clear}
-          className="flex-shrink-0 text-gray-400 hover:text-red-500 transition-colors"
+          className="flex-shrink-0 text-gray-400 hover:text-red-700 dark:hover:text-red-400 transition-colors"
           title="Clear selection"
         >
           <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">

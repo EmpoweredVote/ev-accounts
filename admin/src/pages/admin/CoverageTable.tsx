@@ -467,7 +467,7 @@ export function CoverageTable({ states, statesLoading, state, focusCounty, onCle
                           href={r.source}
                           target="_blank"
                           rel="noreferrer"
-                          className="underline hover:text-amber-700"
+                          className="underline hover:text-amber-700 dark:hover:text-amber-300"
                         >
                           source
                         </a>

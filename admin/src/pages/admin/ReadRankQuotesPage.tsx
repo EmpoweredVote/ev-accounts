@@ -260,7 +260,7 @@ export function ReadRankQuotesPage() {
                       </div>
                       {t.quotes.some((q) => q.readrankSelected) && (
                         <button
-                          className="text-xs shrink-0 text-gray-500 dark:text-gray-400 hover:text-ev-red hover:underline disabled:opacity-50"
+                          className="text-xs shrink-0 text-gray-500 dark:text-gray-400 hover:text-red-700 dark:hover:text-ev-red hover:underline disabled:opacity-50"
                           disabled={savingTopic === t.key}
                           onClick={() => clearSelection(t)}
                           title={t.questionId

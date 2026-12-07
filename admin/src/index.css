@@ -2,6 +2,36 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* 🔴🔴 A `hover:text-*` IS A SECOND FOREGROUND ON A SECOND SURFACE, AND NEITHER HALF CARRIES
+   OVER FROM THE RESTING STATE. Of the 47 hover text colours in this app, 11 failed and the
+   resting colour beside them was fine in 9 of those. The four ways they fail:
+
+   1. NO `dark:` HALF. `hover:text-ev-red` is 3.14:1 on a white card; `hover:text-red-500` is
+      3.50–3.81:1 on one. Both are dark-mode reds. Pair them: `hover:text-red-700
+      dark:hover:text-ev-red`, `hover:text-red-700 dark:hover:text-red-400`.
+   2. THE RAMP RUNS THE WRONG WAY IN DARK MODE. A red that DARKENS on hover (red-600 →
+      red-800) reads as deliberate on white and disappears on a gray-900 card: 2.12:1. In
+      dark mode the hover must get LIGHTER. The four-class shape at RolesTab.tsx:128 —
+      `text-red-600 hover:text-red-800 dark:text-red-400 dark:hover:text-red-300` — measures
+      clean in all four states and is the shape to copy. ▶ The resting colour and the hover
+      colour are ONE choice; half a ramp cannot be made correct on its own.
+   3. THE ELEMENT BRINGS ITS OWN FIELD. `hover:bg-red-50 hover:text-ev-red` is not the card
+      any more once the cursor is on it — it is a pale red chip, where ev-red is 2.87:1.
+      Read `hover:bg-*` and `hover:text-*` together, in both themes.
+   4. 🔴 AN ANCESTOR LIGHTS UP. ProfilePage's address card is `bg-gray-50 … hover:bg-gray-100`
+      and the cancel link inside it was `hover:text-white` — 1.10:1, the worst reading in
+      that pass. Hovering a child hovers its parents, so the card that brightens under the
+      cursor IS the surface the child's hover colour sits on. ⚠ That link looked safe because
+      ProfilePage reads like a dark page; its shell is `bg-gray-50 dark:bg-gray-950` and only
+      SOME of its panels are dark in both themes.
+
+   ▶ 36 of the 47 are correct and a sweep would break them — most are already paired, and
+   some sit on a surface that never flips. A check names every one it is allowed to find.
+
+   ⚠ A hover state cannot be read off the class name, and it cannot be read with the cursor
+   parked on the element either — three readings in #1915 were the hover state reported as
+   the rest state. Assert `:hover` before trusting either. */
+
 @theme {
   /* Empowered Vote brand colors */
   /* 🔴 A DARK-MODE TEXT COLOUR AND A BACKGROUND. NOT LIGHT-MODE TEXT. #FF5740 as text is

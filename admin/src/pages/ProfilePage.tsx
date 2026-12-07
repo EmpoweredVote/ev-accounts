@@ -395,7 +395,7 @@ function CivicSpacesTile({
               <button
                 type="button"
                 onClick={() => onToggleForm()}
-                className="text-xs text-gray-400 hover:text-white px-1.5 py-1"
+                className="text-xs text-gray-400 hover:text-gray-900 dark:hover:text-white px-1.5 py-1"
               >
                 Cancel
               </button>
