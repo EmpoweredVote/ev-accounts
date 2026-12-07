@@ -214,6 +214,11 @@ describe('session crosswalk', () => {
     expect(legiscanSessionsHandedToOpenStates(parseCrosswalk(CROSSWALK))).toEqual(new Set());
     const swapped = parseCrosswalk(CROSSWALK.replace('2037\tlegiscan\theld by LegiScan until the overlap check', '2037\topenstates\tswapped'));
     expect(legiscanSessionsHandedToOpenStates(swapped)).toEqual(new Set([2037]));
+    // ADR 0010 § 3a: a merged session (Open States base, LegiScan supplement) is also off-limits to the weekly reload.
+    const merged = parseCrosswalk(CROSSWALK.replace('2037\tlegiscan\theld by LegiScan until the overlap check', '2037\topenstates+legiscan\tmerged'));
+    expect(legiscanSessionsHandedToOpenStates(merged)).toEqual(new Set([2037]));
+    expect(sessionsBeforeLegiscan(merged, 'WA')).toEqual(['2017-2018', '2019-2020']);
+    expect(() => parseCrosswalk(`${HEADER}\nWA\t2023-2024\tprimary\t2023\t2024\tnone\topenstates+legiscan\twhy`)).toThrow(/needs the LegiScan session id/);
   });
 
   it('refuses malformed rows', () => {

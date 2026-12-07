@@ -72,6 +72,10 @@ function chamberFromQuestion(q: string): Chamber {
 async function main(): Promise<number> {
   const cw = loadCrosswalk().find((r) => r.state === state && r.identifier === identifier);
   if (!cw) { console.error(`refused: ${state} ${identifier} has no crosswalk row (data/bill-history/session-crosswalk.tsv)`); return 1; }
+  if (cw.heldBy === 'openstates+legiscan') {
+    console.error(`refused: ${state} ${identifier} is held by Open States with a LegiScan supplement (ADR 0010 § 3a); this loader knows one holder only`);
+    return 1;
+  }
   const holderSource = cw.heldBy;
   const holderExternalId = holderSource === 'openstates' ? `openstates:${identifier}` : String(cw.legiscanSessionId);
 
