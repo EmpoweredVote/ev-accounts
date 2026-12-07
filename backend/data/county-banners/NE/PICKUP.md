@@ -89,7 +89,7 @@ top. Eight of these 23 are aerials; they were ranked first and are unusable.
 Contact sheet with every frame, the two rendered bands and the reasons:
 **https://claude.ai/artifact/GEHcL3q36fTHvkKJogNuVW**
 
-### 🔴 TWELVE OF 93 COUNTIES NOW HAVE NOTHING, AND THE SCHEMA CANNOT SAY SO
+### ✅ TWELVE OF 93 COUNTIES HAVE NOTHING, AND THE SCHEMA CAN NOW SAY SO — `CC_0602`, APPLIED 2026-12-07
 
 `county_banner_review.status` allows only `pending`, `keep` and `needs_another_look`
 (`county_banner_review_status_check`). **There is no value for "looked at, nothing usable",**
@@ -98,8 +98,17 @@ seven above are still `needs_another_look`, and nothing in the database distingu
 from a county awaiting a first look. ⚠ This is the same shape as the Marion Superior trap: a
 finished state that no detector we own can see.
 
-▶ Recording it properly needs a migration adding a status (`exhausted`, say). Until then this
-file is the only record, which is exactly the failure this file was written about.
+✅ **FIXED THE SAME DAY. `CC_0602` ADDED AN `exhausted` STATUS AND MARKED ALL TWELVE** (#1940,
+merged `99c4c9995`, applied 2026-12-07). The live page now reads **NE 81/93 kept · 0 to do ·
+12 exhausted**, where it used to read "1 to do" — the count had been wrong as well, because
+"to do" counted only `pending` and ignored every `needs_another_look`.
+
+🔴 **`ev_api` CANNOT RUN THIS CLASS OF MIGRATION.** `apply-migration-file.mjs` connects as
+`ev_api` and failed with `must be owner of table county_banner_review`, rolling back cleanly.
+DDL goes through the Supabase MCP as `postgres`, which is how `CC_0600` was applied too.
+
+⚠ The old `needs_another_look` reading is gone from Nebraska entirely, so a future reviewer
+opening this state sees nothing waiting. That is the point: these twelve are finished work.
 
 | | counties |
 | --- | --- |
