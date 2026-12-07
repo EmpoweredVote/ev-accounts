@@ -200,6 +200,22 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
     expect(planLegislatureSession(again).fill.votes).toEqual(first.fill.votes);
   });
 
+  it('CONTROL (SD double count, 2026-12-07): a grown supplement keeps the id an earlier fill stored for the same bill and roll call', () => {
+    // First run: roll call 2 is listed under H 1 only, so its id has no "#bill". The supplement then grows: the same
+    // roll call (a consent calendar) is listed under H 2 too, which would rename H 1's copy "…/2.pdf#H1" and load it twice.
+    const first = planLegislatureSession(input());
+    const grown = input({ holderBills: [{ externalId: 'legiscan-77', number: 'H1', rowId: 'bill-row-1' }, { externalId: 'legiscan-78', number: 'H2', rowId: 'bill-row-2' }] });
+    grown.supplement.bills['H 2'] = [{ ...grown.supplement.bills['H 1'][1] }];
+    grown.holderVotes.push(...first.fill.votes.map((v) => ({ politicianId: v.politicianId, externalVoteId: v.externalVoteId, position: v.position, voteDate: v.voteDate, yeaCount: v.yeaCount, nayCount: v.nayCount, voteQuestion: v.voteQuestion, billNumber: 'H1', chamber: 'lower' as const })));
+    const ids = (bill: string) => [...new Set(planLegislatureSession(grown).fill.votes.filter((v) => v.billRowId === bill).map((v) => v.externalVoteId))];
+    expect(ids('bill-row-1')).toEqual(['ma-legislature:https://x/2.pdf']);
+    expect(ids('bill-row-2')).toEqual(['ma-legislature:https://x/2.pdf#H2']);
+    // and with no earlier fill, both copies carry the bill
+    const fresh = input({ holderBills: grown.holderBills });
+    fresh.supplement.bills['H 2'] = [{ ...fresh.supplement.bills['H 1'][1] }];
+    expect([...new Set(planLegislatureSession(fresh).fill.votes.map((v) => v.externalVoteId))].sort()).toEqual(['ma-legislature:https://x/2.pdf#H1', 'ma-legislature:https://x/2.pdf#H2']);
+  });
+
   it('refuses a label the labels file does not hold, a tally the groups do not add up to, and a wrong source', () => {
     const i = input();
     i.supplement.bills['H 1'][0].groups.Yea.push('Dunn');

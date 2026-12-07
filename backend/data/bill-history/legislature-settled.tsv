@@ -7,3 +7,4 @@
 # roll_call: the supplement roll call's address (without the `<st>-legislature:` prefix). kind: member | presence.
 # Values are yea | nay | did_not_vote | missing.
 state	session	roll_call	politician_id	kind	supplement_value	holder_value	official_value	official_url	read_on	note
+SD	2024	https://sdlegislature.gov/Session/Vote/78599	567014f7-69e4-45e2-93b0-53eea4e592fc	presence	not_voting	missing	not_voting	https://sdlegislature.gov/api/Votes/78599	2026-12-07	HCR 6004, Senate 29-3, 1 excused, 1 not voting: the legislature lists Red Dawn Foster (SessionMemberId 4501) as "Not Voting". Open States keeps no "Not Voting" rows (33 voters; its counts yes 29, no 3, excused 1), so she is missing there.

@@ -269,6 +269,18 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
   const skip = (why: MemberSkip) => { skipped[why] = (skipped[why] ?? 0) + 1; };
   const urlCount = new Map<string, number>();
   for (const rcs of Object.values(sp.bills)) for (const rc of rcs) urlCount.set(rc.url, (urlCount.get(rc.url) ?? 0) + 1);
+  // An id carries "#<bill>" only while the supplement lists its roll call under several bills, so a supplement that grows
+  // (SD consent calendars, 2026-12-07) would rename a roll call an earlier fill stored without it, and the writer, which
+  // upserts on the id, would load it twice. The id our own earlier fill stored for a bill and roll call is kept.
+  const earlierId = new Map<string, Set<string>>();
+  for (const v of input.holderVotes) {
+    if (!v.externalVoteId.startsWith(`${source}:`)) continue;
+    const bill = billKey(v.billNumber);
+    const url = v.externalVoteId.slice(source.length + 1).replace(new RegExp(`#${bill.replace(/[^A-Za-z0-9]/g, '\\$&')}$`), '');
+    const k = `${bill}|${url}`;
+    if (!earlierId.has(k)) earlierId.set(k, new Set());
+    earlierId.get(k)!.add(v.externalVoteId);
+  }
   interface SupRc { rc: RollCall; raw: SupplementRollCall; billLabel: string; labelOf: Map<string, string> }
   const sup = new Map<string, SupRc>();
   let memberVotes = 0;
@@ -281,7 +293,9 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
       const counted = [raw.groups.Yea?.length ?? 0, raw.groups.Nay?.length ?? 0, raw.groups['Absent or not voting']?.length ?? 0];
       if (counted.join('-') !== [raw.yea, raw.nay, raw.absent].join('-')) throw new Error(`${raw.url}: members listed ${counted.join('-')} are not the tally ${raw.yea}-${raw.nay}-${raw.absent}`);
       const bill = billKey(billLabel);
-      const id = `${source}:${raw.url}${(urlCount.get(raw.url) ?? 0) > 1 ? `#${bill}` : ''}`;
+      const earlier = earlierId.get(`${bill}|${raw.url}`);
+      if (earlier && earlier.size > 1) throw new Error(`${raw.url} on ${billLabel}: an earlier fill stored it under ${earlier.size} ids (${[...earlier].join(', ')})`);
+      const id = earlier ? [...earlier][0] : `${source}:${raw.url}${(urlCount.get(raw.url) ?? 0) > 1 ? `#${bill}` : ''}`;
       const rc: RollCall = { id, bill, date: raw.date, chamber: chamberOf(raw.chamber), yea: raw.yea, nay: raw.nay, question: raw.question || raw.motion, votes: new Map() };
       const labelOf = new Map<string, string>();
       for (const [group, names] of Object.entries(raw.groups)) {
