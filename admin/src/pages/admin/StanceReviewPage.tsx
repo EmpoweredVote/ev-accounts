@@ -181,7 +181,7 @@ export function StanceReviewPage() {
     return (
       <div>
         <p className="text-sm text-red-600 dark:text-red-400">{error ?? 'Stance not found'}</p>
-        <Link to="/admin/review" className="mt-2 text-sm text-gray-500 underline">
+        <Link to="/admin/review" className="mt-2 text-sm text-gray-500 dark:text-gray-400 underline">
           Back to queue
         </Link>
       </div>
@@ -193,7 +193,7 @@ export function StanceReviewPage() {
       <div className="mb-6">
         <Link
           to="/admin/review"
-          className="text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors"
+          className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
         >
           ← Review Queue
         </Link>
@@ -251,7 +251,7 @@ export function StanceReviewPage() {
             </div>
             {stance.reasoning && (
               <div>
-                <p className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+                <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
                   Reasoning
                 </p>
                 <p className="text-sm text-gray-700 dark:text-gray-300">{stance.reasoning}</p>
@@ -259,7 +259,7 @@ export function StanceReviewPage() {
             )}
             {stance.sources?.length > 0 && (
               <div>
-                <p className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+                <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
                   Sources
                 </p>
                 <ul className="space-y-1">
@@ -282,7 +282,7 @@ export function StanceReviewPage() {
               <button
                 onClick={handleApprove}
                 disabled={saving || !lockAcquired}
-                className="px-4 py-2 bg-green-600 hover:bg-green-700 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
+                className="px-4 py-2 bg-green-700 hover:bg-green-800 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
               >
                 {saving ? 'Saving...' : 'Approve'}
               </button>
@@ -307,7 +307,7 @@ export function StanceReviewPage() {
         {mode === 'edit' && (
           <>
             <div>
-              <p className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-2">
+              <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-2">
                 Stance
               </p>
               {stanceOptions.length > 0 ? (
@@ -346,7 +346,7 @@ export function StanceReviewPage() {
               )}
             </div>
             <div>
-              <label className="block text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+              <label className="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
                 Reasoning
               </label>
               <textarea
@@ -357,7 +357,7 @@ export function StanceReviewPage() {
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+              <label className="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
                 Sources (semicolon-separated URLs)
               </label>
               <textarea
@@ -379,7 +379,7 @@ export function StanceReviewPage() {
               <button
                 onClick={handleEditAndApprove}
                 disabled={saving || !editValue}
-                className="px-4 py-2 bg-green-600 hover:bg-green-700 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
+                className="px-4 py-2 bg-green-700 hover:bg-green-800 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
               >
                 {saving ? 'Saving...' : 'Save & Approve'}
               </button>
@@ -390,7 +390,7 @@ export function StanceReviewPage() {
         {mode === 'reject' && (
           <>
             <div>
-              <label className="block text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+              <label className="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
                 Reason (optional)
               </label>
               <textarea

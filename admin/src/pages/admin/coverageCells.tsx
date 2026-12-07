@@ -11,7 +11,7 @@ export function Bool({ value }: { value: boolean }) {
       ✓
     </span>
   ) : (
-    <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-gray-100 text-gray-400 dark:bg-gray-800 dark:text-gray-600">
+    <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-gray-100 text-gray-600 dark:text-gray-400 dark:bg-gray-800">
       ✕
     </span>
   );
@@ -60,7 +60,7 @@ export function Roster({ actual, expected, complete }: { actual: number; expecte
   return (
     <span className={`tabular-nums text-xs font-medium ${cls}`}>
       {actual}
-      <span className="text-gray-400">/{expected ?? '—'}</span>
+      <span className="text-gray-500 dark:text-gray-400">/{expected ?? '—'}</span>
       {complete && ' ✓'}
     </span>
   );
@@ -81,7 +81,7 @@ export function CountBar({ have, total }: { have: number; total: number }) {
     : 'text-gray-400 dark:text-gray-600';
   return (
     <span className={`tabular-nums text-xs font-medium ${cls}`}>
-      {have}<span className="text-gray-400">/{total}</span>
+      {have}<span className="text-gray-500 dark:text-gray-400">/{total}</span>
     </span>
   );
 }

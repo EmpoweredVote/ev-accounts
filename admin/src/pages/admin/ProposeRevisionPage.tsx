@@ -153,7 +153,7 @@ export function ProposeRevisionPage() {
             {edited.rungs.map((text, i) => (
               <div key={i} className="grid grid-cols-[26px_1fr] gap-3">
                 <span
-                  className="mt-1.5 flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-950"
+                  className="mt-1.5 flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-900 dark:text-white"
                   style={{ background: OPT_COLORS[i] }}
                 >
                   {i + 1}

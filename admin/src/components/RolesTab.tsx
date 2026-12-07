@@ -23,7 +23,7 @@ function scopeLabel(role: Role): React.ReactNode {
   if (role.resource_id) {
     return <span>Politician ID: <span className="font-mono text-xs">{role.resource_id}</span></span>;
   }
-  return <span className="text-gray-400 dark:text-gray-500">Platform-wide</span>;
+  return <span className="text-gray-500 dark:text-gray-400">Platform-wide</span>;
 }
 
 // ── RolesTab ──────────────────────────────────────────────────────────────────
@@ -114,7 +114,7 @@ export function RolesTab({ userId, displayName, roles, onRefresh }: RolesTabProp
                 <tr key={`${role.slug}-${role.feature_scope}-${role.jurisdiction_geoid ?? ''}-${role.resource_id ?? ''}`}>
                   <td className="py-2.5 pr-4">
                     <div className="font-medium text-gray-900 dark:text-white">{role.name}</div>
-                    <div className="font-mono text-xs text-gray-400 dark:text-gray-500">{role.slug}</div>
+                    <div className="font-mono text-xs text-gray-500 dark:text-gray-400">{role.slug}</div>
                   </td>
                   <td className="py-2.5 pr-4 text-sm text-gray-700 dark:text-gray-300">
                     {scopeLabel(role)}

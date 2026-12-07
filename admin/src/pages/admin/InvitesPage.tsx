@@ -133,7 +133,7 @@ export function InvitesPage() {
               ))
             ) : data?.codes?.length === 0 ? (
               <tr>
-                <td colSpan={6} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                <td colSpan={6} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                   No invite codes found.
                 </td>
               </tr>
@@ -158,14 +158,14 @@ export function InvitesPage() {
                         {code.claimed_by_name}
                       </Link>
                     ) : (
-                      <span className="text-gray-400 dark:text-gray-500">Unclaimed</span>
+                      <span className="text-gray-500 dark:text-gray-400">Unclaimed</span>
                     )}
                   </td>
                   <td className="px-4 py-3">
                     <span
                       className={`px-2 py-0.5 rounded-full text-xs font-medium ${
                         code.is_claimed
-                          ? 'bg-green-100 text-green-700'
+                          ? 'bg-green-100 text-green-800'
                           : 'bg-yellow-100 text-yellow-700'
                       }`}
                     >

@@ -398,7 +398,7 @@ function BackLink() {
   return (
     <Link
       to="/admin/review?tab=topics"
-      className="mb-4 inline-block text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white"
+      className="mb-4 inline-block text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
     >
       &larr; Review Queue
     </Link>

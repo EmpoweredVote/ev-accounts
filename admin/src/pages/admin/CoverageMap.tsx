@@ -191,16 +191,16 @@ export function CoverageMap(props: Props) {
           {es ? (
             <>
               <span className="ml-2 tabular-nums text-gray-500 dark:text-gray-400" title="research depth, 0–100">{es.depthScore}</span>
-              <span className="ml-2 text-gray-400">
+              <span className="ml-2 text-gray-500 dark:text-gray-400">
                 ({es.tierCounts.t3} fully · {es.tierCounts.t2} partly · {es.tierCounts.t1} candidates-only)
               </span>
-              <span className="ml-2 text-gray-400">
+              <span className="ml-2 text-gray-500 dark:text-gray-400">
                 · county:{' '}
                 {es.countyCoverage.status === 'unknown' ? 'N/A — no county-level races' : <span className="tabular-nums">{es.countyCoverage.coverage}%</span>}
               </span>
             </>
           ) : (
-            <span className="ml-2 text-gray-400">no upcoming election</span>
+            <span className="ml-2 text-gray-500 dark:text-gray-400">no upcoming election</span>
           )}
         </>
       );
@@ -209,7 +209,7 @@ export function CoverageMap(props: Props) {
       elecReadout = (
         <>
           <span className="font-medium">{hover.name}</span>
-          {!ec || ec.status === 'unknown' ? <span className="ml-2 text-gray-400">no race data</span> : <span className="ml-2 tabular-nums text-gray-500 dark:text-gray-400">{ec.coverage}%</span>}
+          {!ec || ec.status === 'unknown' ? <span className="ml-2 text-gray-500 dark:text-gray-400">no race data</span> : <span className="ml-2 tabular-nums text-gray-500 dark:text-gray-400">{ec.coverage}%</span>}
         </>
       );
     }
@@ -294,7 +294,7 @@ export function CoverageMap(props: Props) {
         <>
           <div className="mt-2 flex items-center justify-between text-sm">
             <div className="text-gray-600 dark:text-gray-300">
-              {elecReadout ?? <span className="text-gray-400">{selected ? 'Hover a county' : 'Hover a state'}</span>}
+              {elecReadout ?? <span className="text-gray-500 dark:text-gray-400">{selected ? 'Hover a county' : 'Hover a state'}</span>}
             </div>
             <div className="flex items-center gap-3 text-xs text-gray-500 dark:text-gray-400">
               {props.elecDate && <span className="font-medium capitalize text-gray-600 dark:text-gray-300">{props.elecDate.type} · {props.elecDate.date}</span>}

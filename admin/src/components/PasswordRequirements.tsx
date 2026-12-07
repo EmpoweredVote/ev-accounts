@@ -38,15 +38,15 @@ export default function PasswordRequirements({ password }: { password: string })
           <li
             key={rule.label}
             className={`flex items-center gap-2 text-xs transition-colors ${
-              met ? 'text-green-600 dark:text-green-400' : 'text-gray-400 dark:text-gray-500'
+              met ? 'text-green-700 dark:text-green-400' : 'text-gray-500 dark:text-gray-400'
             }`}
           >
             <span
               aria-hidden
               className={`inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-[10px] font-bold ${
                 met
-                  ? 'bg-green-100 text-green-600 dark:bg-green-900/40 dark:text-green-400'
-                  : 'bg-gray-100 text-gray-400 dark:bg-gray-800 dark:text-gray-500'
+                  ? 'bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-400'
+                  : 'bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400'
               }`}
             >
               {met ? '✓' : '○'}

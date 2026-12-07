@@ -2,6 +2,61 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* 🔴🔴 NO TEXT COLOUR IN THIS APP IS SAFE ON BOTH A LIGHT CARD AND A DARK ONE. Not one of
+   the 64 in use. So on a surface that FLIPS with the theme, a resting colour needs BOTH
+   halves — and an unpaired one is wrong by construction, not by taste.
+
+   🔴 A PAIR IS NOT A PASS. The app's own muted convention was
+       text-gray-400 dark:text-gray-500      2.60:1 light  ·  3.67:1 dark
+   on 74 class attributes: both halves wrong, in both themes, for years. Three more of its
+   conventions were the same shape. The muted pair is now the other way round, which is what
+   the other 287 attributes already did:
+       text-gray-500 dark:text-gray-400      4.84:1 light  ·  6.82:1 dark
+   ▶ A convention is evidence of intent. It is not evidence of contrast. Measure it.
+
+   The ladders, measured on a white card and a gray-900 one:
+       muted      text-gray-500  dark:text-gray-400     4.84 / 6.82
+       secondary  text-gray-600  dark:text-gray-400     7.56 / 6.82
+       body       text-gray-700  dark:text-gray-300    10.30 / 12.05
+       primary    text-gray-900  dark:text-white       17.75 / 17.75
+       red        text-red-600   dark:text-red-400      4.77 / 6.14
+       green      text-green-700 dark:text-green-400    4.95 / 9.98
+       blue       text-blue-600  dark:text-blue-400     5.25 / 6.72
+       amber      text-amber-700 dark:text-amber-400    5.03 / 10.30
+       yellow     text-yellow-700 dark:text-ev-yellow   4.93 / 12.15
+       teal       text-ev-teal   dark:text-ev-teal-light 6.66 / 7.13
+
+   🔴 ON A SURFACE THAT DOES NOT FLIP, THE PAIR IS THE BUG. ProfilePage's panels are
+   `bg-gray-900` in both themes; there gray-500 is 3.67:1 and gray-600 is 2.35:1, and the
+   answer is bare `text-gray-400` with NO variant. A `dark:` half still fires on a surface
+   that never changes, so it would recolour text for no reason. ▶ Read the element's
+   background before you pair a colour.
+
+   ⚠ AND A COLOUR IS NOT ALWAYS THE THING THAT MOVES. White on a green-600 button is
+   3.22:1, and a dark label on saturated green reads as disabled — so the FIELD moved to
+   green-700 (4.95:1) and its hover with it. Same for orange-600 at 3.58:1.
+
+   🔴 A TERNARY IS NOT ONE ELEMENT. `cond ? 'bg-green-700 text-white' : 'bg-ev-yellow
+   text-ev-black'` offers two dressings, each with its own background AND its own label.
+   Judging the worst surface against the worst label crosses them and invents
+   white-on-ev-yellow at 1.46:1 — a pairing that never renders. Six "failures" were exactly
+   that. ▶ Where a branch carries both, read them together.
+
+   ⚠ A `dark:text-*` with no light half is not unpaired — in light mode it INHERITS, and the
+   inherited colour belongs to whichever ancestor sets it. 32 form inputs were reported as
+   failures for a colour that was never theirs.
+
+   🔴🔴 AND FINDING THE SURFACE IS THE WHOLE JOB. Everything above depends on knowing which
+   element encloses which, and a search through the file's TEXT cannot know that:
+     - a panel whose attributes wrap puts `<div` on one line and its `className` five lines
+       later, so a line-based walk never sees its background and takes the next one up —
+       DeleteAccount.tsx was judged against the modal's `bg-black/60` overlay and SEVEN
+       correct pairs were collapsed into one grey, an error message among them;
+     - a background on the same line can belong to a CHILD (a status dot inside a label);
+     - a ternary's two dressings are two surfaces, not one.
+   ▶ Read the element tree with a parser, not the file with a regex. Three attempts to patch
+   the text search each moved the error somewhere new. */
+
 /* 🔴🔴 A `hover:text-*` IS A SECOND FOREGROUND ON A SECOND SURFACE, AND NEITHER HALF CARRIES
    OVER FROM THE RESTING STATE. Of the 47 hover text colours in this app, 11 failed and the
    resting colour beside them was fine in 9 of those. The four ways they fail:

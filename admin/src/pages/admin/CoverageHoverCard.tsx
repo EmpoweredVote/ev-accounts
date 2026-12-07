@@ -31,7 +31,7 @@ function Bar({ label, started, total }: { label: string; started: number; total:
   const pct = total > 0 ? (started / total) * 100 : 0;
   return (
     <div className="flex items-center gap-2">
-      <span className="w-14 shrink-0 text-[10px] uppercase tracking-wide text-gray-400">{label}</span>
+      <span className="w-14 shrink-0 text-[10px] uppercase tracking-wide text-gray-500 dark:text-gray-400">{label}</span>
       <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-gray-100 dark:bg-gray-800">
         <div className="h-full bg-ev-teal dark:bg-ev-teal-light" style={{ width: `${pct}%` }} />
       </div>

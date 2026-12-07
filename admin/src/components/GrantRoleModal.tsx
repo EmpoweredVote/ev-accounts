@@ -108,7 +108,7 @@ function PoliticianSearch({ politicians, loading, value, onChange }: PoliticianS
         <button
           type="button"
           onClick={clear}
-          className="flex-shrink-0 text-gray-400 hover:text-red-700 dark:hover:text-red-400 transition-colors"
+          className="flex-shrink-0 text-gray-600 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-400 transition-colors"
           title="Clear selection"
         >
           <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
@@ -143,7 +143,7 @@ function PoliticianSearch({ politicians, loading, value, onChange }: PoliticianS
                   {p.full_name ?? `${p.preferred_name ?? p.first_name} ${p.last_name}`}
                 </span>
                 {p.office_title && (
-                  <span className="ml-1 text-gray-400 text-xs">— {p.office_title}</span>
+                  <span className="ml-1 text-gray-500 dark:text-gray-400 text-xs">— {p.office_title}</span>
                 )}
               </button>
             </li>
@@ -151,12 +151,12 @@ function PoliticianSearch({ politicians, loading, value, onChange }: PoliticianS
         </ul>
       )}
       {open && query.trim().length >= 2 && matches.length === 0 && (
-        <div className="absolute z-50 mt-1 w-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded shadow-lg px-3 py-2 text-sm text-gray-400">
+        <div className="absolute z-50 mt-1 w-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded shadow-lg px-3 py-2 text-sm text-gray-500 dark:text-gray-400">
           No politicians found
         </div>
       )}
       {query.trim().length < 2 && query.length > 0 && (
-        <p className="mt-1 text-xs text-gray-400">Type at least 2 characters to search</p>
+        <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">Type at least 2 characters to search</p>
       )}
     </div>
   );
@@ -359,7 +359,7 @@ export function GrantRoleModal({ open, onClose, userId, onGranted }: GrantRoleMo
             {selectedSlug && !isCampaignManager && (
               <div>
                 <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                  Jurisdiction <span className="text-gray-400 font-normal">(optional)</span>
+                  Jurisdiction <span className="text-gray-500 dark:text-gray-400 font-normal">(optional)</span>
                 </label>
                 <input
                   type="text"
@@ -371,7 +371,7 @@ export function GrantRoleModal({ open, onClose, userId, onGranted }: GrantRoleMo
                 {/* Jurisdiction hint chips from user's stored geoids */}
                 {jurisdictionChips.length > 0 && (
                   <div className="mt-2">
-                    <p className="text-xs text-gray-400 dark:text-gray-500 mb-1.5">User's jurisdictions — click to fill:</p>
+                    <p className="text-xs text-gray-500 dark:text-gray-400 mb-1.5">User's jurisdictions — click to fill:</p>
                     <div className="flex flex-wrap gap-1.5">
                       {jurisdictionChips.map((chip) => (
                         <button
@@ -391,7 +391,7 @@ export function GrantRoleModal({ open, onClose, userId, onGranted }: GrantRoleMo
                     </div>
                   </div>
                 )}
-                <p className="mt-1.5 text-xs text-gray-400 dark:text-gray-500">
+                <p className="mt-1.5 text-xs text-gray-500 dark:text-gray-400">
                   Leave blank for platform-wide access.
                 </p>
               </div>

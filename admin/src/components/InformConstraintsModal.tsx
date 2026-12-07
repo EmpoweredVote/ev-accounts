@@ -62,7 +62,7 @@ export default function InformConstraintsModal({
             Got it — Create my Inform Account
           </button>
 
-          <p className="text-center text-xs text-gray-500 dark:text-gray-500 mt-3">
+          <p className="text-center text-xs text-gray-500 dark:text-gray-400 mt-3">
             <button
               type="button"
               onClick={onUseInviteCode}

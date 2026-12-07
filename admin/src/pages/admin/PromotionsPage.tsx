@@ -23,7 +23,7 @@ interface PromotionsResponse {
 const TIER_BADGE: Record<string, string> = {
   inform: 'bg-gray-100 text-gray-700',
   connected: 'bg-blue-100 text-blue-700',
-  empowered: 'bg-green-100 text-green-700',
+  empowered: 'bg-green-100 text-green-800',
 };
 
 export function PromotionsPage() {
@@ -67,13 +67,13 @@ export function PromotionsPage() {
           <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
             {loading ? (
               <tr>
-                <td colSpan={6} className="px-4 py-6 text-center text-gray-400 dark:text-gray-500 text-sm">
+                <td colSpan={6} className="px-4 py-6 text-center text-gray-500 dark:text-gray-400 text-sm">
                   Loading...
                 </td>
               </tr>
             ) : data?.entries?.length === 0 ? (
               <tr>
-                <td colSpan={6} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                <td colSpan={6} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                   No promotions recorded yet.
                 </td>
               </tr>

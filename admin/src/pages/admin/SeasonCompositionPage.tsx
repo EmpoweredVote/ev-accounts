@@ -42,7 +42,7 @@ function LensGroupHeader({ lens, count }: { lens: CompassLens | null; count: num
       <span className="text-[11px] font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400">
         {lens ? shortLensName(lens.name) : 'No lens'}
       </span>
-      <span className="ml-auto text-[11px] tabular-nums text-gray-400">{count}</span>
+      <span className="ml-auto text-[11px] tabular-nums text-gray-500 dark:text-gray-400">{count}</span>
     </div>
   );
 }
@@ -67,7 +67,7 @@ function ExtraLensDots({ topicLenses, primaryKey }: { topicLenses: CompassLens[]
 /** Five-segment mini bar of the open season's answer mix. */
 function SparkBar({ topic }: { topic: CompositionTopic }) {
   if (!topic.answer_total) {
-    return <span className="ml-auto shrink-0 text-[10px] text-gray-400 dark:text-gray-500">no data</span>;
+    return <span className="ml-auto shrink-0 text-[10px] text-gray-500 dark:text-gray-400">no data</span>;
   }
   return (
     <span
@@ -117,7 +117,7 @@ function OptionList({ ladder, topic, withDist }: {
             className="grid grid-cols-[26px_1fr] items-center gap-3 border-b border-gray-100 py-2 last:border-0 dark:border-gray-800 sm:grid-cols-[26px_1fr_200px]"
           >
             <span
-              className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-950"
+              className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-900 dark:text-white"
               style={{ background: OPT_COLORS[opt.value - 1] }}
             >
               {opt.value}
@@ -164,7 +164,7 @@ function LadderDiff({ prev, next }: { prev: RevisionContent; next: RevisionConte
         return (
           <div key={n.value} className="grid grid-cols-[26px_1fr] items-start gap-3 border-b border-gray-100 py-2 last:border-0 dark:border-gray-800">
             <span
-              className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-950"
+              className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-900 dark:text-white"
               style={{ background: OPT_COLORS[n.value - 1] }}
             >
               {n.value}
@@ -180,7 +180,7 @@ function LadderDiff({ prev, next }: { prev: RevisionContent; next: RevisionConte
       {removed.map((p) => (
         <div key={p.value} className="grid grid-cols-[26px_1fr] items-start gap-3 border-b border-gray-100 py-2 last:border-0 dark:border-gray-800">
           <span
-            className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-950 opacity-50"
+            className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-900 dark:text-white opacity-50"
             style={{ background: OPT_COLORS[p.value - 1] }}
           >
             {p.value}
@@ -723,10 +723,10 @@ export function SeasonCompositionPage() {
                   onClick={() => setDetail(c)}
                   className={`flex w-full items-center gap-2 border-b border-[#2c2d32] px-4 py-1.5 text-left text-sm last:border-0 hover:bg-[#313238] ${c.status === 'changed' ? 'bg-[#2e2609]' : ''}`}
                 >
-                  <span className="w-6 shrink-0 text-right text-xs tabular-nums text-gray-500">
+                  <span className="w-6 shrink-0 text-right text-xs tabular-nums text-gray-400">
                     {c.topic.in_open?.question_number}
                   </span>
-                  <span className={`truncate ${c.status === 'dropped' ? 'text-gray-500 line-through' : 'text-gray-200'}`}>
+                  <span className={`truncate ${c.status === 'dropped' ? 'text-gray-400 line-through' : 'text-gray-200'}`}>
                     {c.topic.in_open?.pin.title}
                   </span>
                   <StatusBadge status={c.status} />
@@ -750,7 +750,7 @@ export function SeasonCompositionPage() {
                     onClick={() => setDetail(c)}
                     className={`flex w-full items-center gap-2 border-b border-[#2c2d32] px-4 py-1.5 text-left text-sm last:border-0 hover:bg-[#313238] ${c.status === 'changed' ? 'bg-[#2e2609]' : c.status === 'added' ? 'bg-[#0b3441]' : ''}`}
                   >
-                    <span className="w-6 shrink-0 text-right text-xs tabular-nums text-gray-500">{i + 1}</span>
+                    <span className="w-6 shrink-0 text-right text-xs tabular-nums text-gray-400">{i + 1}</span>
                     <span className={`truncate ${c.status === 'added' ? 'font-semibold text-cyan-200' : 'text-gray-200'}`}>
                       {c.topic.in_draft?.pin.title}
                     </span>
@@ -889,10 +889,10 @@ export function SeasonCompositionPage() {
                     onClick={() => setDetail(c)}
                     className={`flex w-full items-center gap-2 border-b border-gray-100 px-3 py-1.5 text-left text-sm last:border-0 hover:bg-gray-50 dark:border-gray-800 dark:hover:bg-gray-800 ${c.status === 'changed' ? 'bg-amber-50 dark:bg-amber-950/30' : ''}`}
                   >
-                    <span className="w-6 shrink-0 text-right text-xs tabular-nums text-gray-400">
+                    <span className="w-6 shrink-0 text-right text-xs tabular-nums text-gray-500 dark:text-gray-400">
                       {c.topic.in_open?.question_number}
                     </span>
-                    <span className={`truncate ${c.status === 'dropped' ? 'text-gray-400 line-through' : 'text-gray-800 dark:text-gray-200'}`}>
+                    <span className={`truncate ${c.status === 'dropped' ? 'text-gray-500 dark:text-gray-400 line-through' : 'text-gray-800 dark:text-gray-200 '}`}>
                       {c.topic.in_open?.pin.title}
                     </span>
                     <ExtraLensDots topicLenses={byTopicId.get(c.topic.topic_id) ?? []} primaryKey={g.lens?.key ?? null} />
@@ -919,7 +919,7 @@ export function SeasonCompositionPage() {
                       key={c.topic.topic_id}
                       className={`flex items-center gap-2 border-b border-gray-100 px-3 py-1.5 text-sm last:border-0 dark:border-gray-800 ${c.status === 'changed' ? 'bg-amber-50 dark:bg-amber-950/30' : c.status === 'added' ? 'bg-cyan-50 dark:bg-cyan-950/30' : ''}`}
                     >
-                      <span className="w-6 shrink-0 text-right text-xs tabular-nums text-gray-400">
+                      <span className="w-6 shrink-0 text-right text-xs tabular-nums text-gray-500 dark:text-gray-400">
                         {draftSeq.get(c.topic.topic_id)}
                       </span>
                       <button
@@ -943,7 +943,7 @@ export function SeasonCompositionPage() {
                       <button
                         onClick={() => dropTopic(c.topic.topic_id)}
                         disabled={busy}
-                        className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase text-gray-400 hover:bg-red-50 hover:text-red-700 dark:hover:text-ev-red dark:hover:bg-red-950/40"
+                        className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase text-gray-500 dark:text-gray-400 hover:bg-red-50 hover:text-red-700 dark:hover:text-ev-red dark:hover:bg-red-950/40"
                       >
                         Drop
                       </button>
@@ -954,7 +954,7 @@ export function SeasonCompositionPage() {
 
               {droppedRows.length > 0 && (
                 <div className="border-t border-gray-200 dark:border-gray-700">
-                  <p className="px-3 pb-1 pt-2 text-[10px] font-bold uppercase tracking-wide text-gray-400">
+                  <p className="px-3 pb-1 pt-2 text-[10px] font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400">
                     Retired from {open?.name}
                   </p>
                   {droppedRows.map((c) => (
@@ -962,7 +962,7 @@ export function SeasonCompositionPage() {
                       <span className="w-6 shrink-0" />
                       <button
                         onClick={() => setDetail(c)}
-                        className="min-w-0 flex-1 truncate text-left text-gray-400 line-through hover:underline"
+                        className="min-w-0 flex-1 truncate text-left text-gray-500 dark:text-gray-400 line-through hover:underline"
                       >
                         {c.topic.in_open?.pin.title}
                       </button>
@@ -980,7 +980,7 @@ export function SeasonCompositionPage() {
 
               {poolRows.length > 0 && (
                 <div className="border-t border-gray-200 dark:border-gray-700">
-                  <p className="px-3 pb-1 pt-2 text-[10px] font-bold uppercase tracking-wide text-gray-400">
+                  <p className="px-3 pb-1 pt-2 text-[10px] font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400">
                     Topic pool — has a published ladder, not asked in either season
                   </p>
                   {poolRows.map((c) => (
