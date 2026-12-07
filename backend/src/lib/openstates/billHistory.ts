@@ -169,7 +169,7 @@ const emptyCounts = (): SessionCounts => ({
 /** The sessions `before-legiscan` means: Open States rows from FIRST_YEAR that start before the first LegiScan-held one. */
 export function sessionsBeforeLegiscan(rows: CrosswalkRow[], state: string): string[] {
   const mine = rows.filter((r) => r.state === state);
-  const held = mine.filter((r) => r.heldBy === 'legiscan').map((r) => r.startYear);
+  const held = mine.filter((r) => r.heldBy !== 'openstates').map((r) => r.startYear);
   const firstHeld = held.length ? Math.min(...held) : Infinity;
   return mine
     .filter((r) => r.heldBy === 'openstates' && r.legiscanSessionId === null && r.startYear >= FIRST_YEAR && r.startYear < firstHeld)
@@ -257,7 +257,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         `${dumpClass} ${ds.start_date}..${ds.end_date}. Fix the crosswalk row.`,
       );
     }
-    if (cw.heldBy === 'legiscan' && !opts.includeHeld) {
+    if (cw.heldBy !== 'openstates' && !opts.includeHeld) {
       plans.push({ identifier, status: 'skip_held', reason: cw.note, bills: [], votes: [], counts: emptyCounts(), unmatched: [] });
       continue;
     }

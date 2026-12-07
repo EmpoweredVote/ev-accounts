@@ -17,7 +17,12 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 /** src/lib/openstates → backend/data/bill-history (also right from dist/lib/openstates). */
 export const CROSSWALK_PATH = path.resolve(HERE, '../../../data/bill-history/session-crosswalk.tsv');
 
-export type HeldBy = 'openstates' | 'legiscan';
+/**
+ * Who holds a session's rows in the database. `openstates+legiscan` (ADR 0010 § 3a, amendment 2026-12-07): Open States
+ * is the base and LegiScan supplements it inside one session (scripts/bill-history/openstates-merge.ts). The session row
+ * and its LegiScan bill rows stay; LegiScan rows Open States duplicates are gone.
+ */
+export type HeldBy = 'openstates' | 'legiscan' | 'openstates+legiscan';
 
 export interface CrosswalkRow {
   state: string;
@@ -53,9 +58,11 @@ export function parseCrosswalk(text: string): CrosswalkRow[] {
     if (cls !== 'primary' && cls !== 'special') throw new Error(`${where}: classification "${cls}" is not primary|special`);
     if (!/^\d{4}$/.test(sy) || !/^\d{4}$/.test(ey) || Number(ey) < Number(sy)) throw new Error(`${where}: bad years ${sy}-${ey}`);
     if (ls !== 'none' && !/^\d+$/.test(ls)) throw new Error(`${where}: legiscan_session_id "${ls}" is not a number or none`);
-    if (heldBy !== 'openstates' && heldBy !== 'legiscan') throw new Error(`${where}: held_by "${heldBy}" is not openstates|legiscan`);
-    if (heldBy === 'legiscan' && ls === 'none') throw new Error(`${where}: held_by legiscan needs the LegiScan session id`);
-    if (heldBy === 'legiscan' && !note) throw new Error(`${where}: held_by legiscan needs a note saying why`);
+    if (heldBy !== 'openstates' && heldBy !== 'legiscan' && heldBy !== 'openstates+legiscan') {
+      throw new Error(`${where}: held_by "${heldBy}" is not openstates|legiscan|openstates+legiscan`);
+    }
+    if (heldBy !== 'openstates' && ls === 'none') throw new Error(`${where}: held_by ${heldBy} needs the LegiScan session id`);
+    if (heldBy !== 'openstates' && !note) throw new Error(`${where}: held_by ${heldBy} needs a note saying why`);
     const key = `${state}|${identifier}`;
     if (seen.has(key)) throw new Error(`${where}: ${state} ${identifier} listed twice`);
     seen.add(key);
@@ -78,7 +85,11 @@ export function loadCrosswalk(file = CROSSWALK_PATH): CrosswalkRow[] {
   return parseCrosswalk(fs.readFileSync(file, 'utf8'));
 }
 
-/** LegiScan session ids whose session has moved to Open States: the weekly LegiScan refresh must not load them. */
+/**
+ * LegiScan session ids whose session has moved to Open States, alone (`openstates`) or as the base LegiScan supplements
+ * (`openstates+legiscan`, ADR 0010 § 3a). The weekly LegiScan refresh and legiscan-member-fill must not load them: a
+ * reload would re-create the LegiScan rows the move deleted. (Item 5 of § 3a, an add-only weekly mode, is not built.)
+ */
 export function legiscanSessionsHandedToOpenStates(rows: CrosswalkRow[]): Set<number> {
-  return new Set(rows.filter((r) => r.heldBy === 'openstates' && r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
+  return new Set(rows.filter((r) => r.heldBy !== 'legiscan' && r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
 }
