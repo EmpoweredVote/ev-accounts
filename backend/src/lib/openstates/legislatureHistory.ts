@@ -16,7 +16,9 @@
  *     lacks is a FILL: its votes are written on the holder's bill.
  *   - The gate: any member who votes differently on a paired roll call, any member one side has and the other lacks
  *     when both sides know that person, any pair found only by "totals differ", and any fill that sits near an
- *     unpaired holder roll call of the same bill and chamber, stops the session, unless a row of the settled file
+ *     unpaired holder roll call of the same bill and chamber (or of no known chamber: a holder copy whose chamber is
+ *     unknown cannot pair, so it would be written twice; SD 2026-12-07; a roll call labelled a committee's is not one),
+ *     stops the session, unless a row of the settled file
  *     (data/bill-history/legislature-settled.tsv) records the official page's value and that value is the
  *     supplement's. A settled value that is the holder's means our reader is wrong: the session stays stopped.
  *   - People: a label becomes a person only through an ACCEPTED link (acceptLabel), then only through ONE politician
@@ -363,7 +365,7 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
   const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
   for (const id of pairing.freeA) {
     const s = sup.get(id)!;
-    const near = holderFree.find((h) => h.bill === s.rc.bill && h.chamber === s.rc.chamber && days(h.date, s.rc.date) <= 3);
+    const near = holderFree.find((h) => h.bill === s.rc.bill && (h.chamber === s.rc.chamber || (h.chamber === null && !/\bCommittee\b/i.test(h.question))) && days(h.date, s.rc.date) <= 3);
     if (near) {
       findings.push({ kind: 'near_unpaired_holder', rollCall: id, holderRollCall: near.id, bill: s.rc.bill, date: s.rc.date, politicianId: null, label: null,
         supplementValue: `${s.rc.yea}-${s.rc.nay} ${s.rc.date}`, holderValue: `${near.yea}-${near.nay} ${near.date}`, status: 'open' });

@@ -134,6 +134,24 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
     expect(p.fill.votes).toEqual([]);
   });
 
+  it('CONTROL (SD double count): a holder copy with no chamber cannot pair, so it stops the gate instead of being filled again', () => {
+    // Open States rows read back from the database carry the motion ("Do Pass"), so their chamber is unknown.
+    const i = input();
+    i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Do Pass' }));
+    const p = planLegislatureSession(i);
+    expect(p.pairing.paired).toBe(0);
+    expect(p.gate.findings.map((f) => [f.kind, f.rollCall, f.holderRollCall])).toEqual([['near_unpaired_holder', 'ma-legislature:https://x/1.pdf', 'legiscan-9']]);
+    expect(p.gate.ok).toBe(false);
+    expect(p.fill.votes.map((v) => v.externalVoteId)).not.toContain('ma-legislature:https://x/1.pdf');
+  });
+
+  it('a committee roll call with no chamber is not a copy of a floor vote: it does not stop the gate (SD joint committees)', () => {
+    const i = input();
+    i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Committee: Do Pass', yeaCount: 5, nayCount: 0 }));
+    const p = planLegislatureSession(i);
+    expect(p.gate.findings).toEqual([]);
+  });
+
   it('CONTROL: a label with no accepted link is skipped and counted, never loaded by name', () => {
     const i = input();
     i.labels.labels[1] = { ...i.labels.labels[1], kind: 'bridge', roster_agrees: false };
