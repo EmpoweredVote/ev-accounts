@@ -13,11 +13,38 @@ import dagre from '@dagrejs/dagre';
 import { useNavigate } from 'react-router';
 import { apiFetch } from '../lib/api';
 
-const TIER_COLORS: Record<string, string> = {
-  inform: '#94a3b8',
-  connected: '#3b82f6',
-  empowered: '#22c55e',
+/**
+ * The fill behind a node's white label, and the colour the legend shows for that tier.
+ *
+ * 🔴 THESE ARE INLINE STYLES SET IN JAVASCRIPT, SO THERE IS NO `dark:` HALF TO REACH FOR:
+ * one value has to work on BOTH canvases. That makes the choice a WINDOW rather than a
+ * direction — dark enough for a 12px white label (4.5:1), light enough to keep an edge
+ * against the library's dark canvas (3:1). The window is ONE Tailwind step wide:
+ *
+ *     inform     slate-500   white 4.76:1  ·  on #fff 4.76:1  ·  on #141414 3.87:1
+ *     connected  blue-600    white 5.17:1  ·  on #fff 5.17:1  ·  on #141414 3.56:1
+ *     empowered  green-700   white 5.02:1  ·  on #fff 5.02:1  ·  on #141414 3.67:1
+ *
+ * slate-600, blue-700 and green-800 are each ONE STEP darker and each loses the dark
+ * canvas (2.43, 2.75, 2.58). The three values that shipped before — slate-400, blue-500,
+ * green-500 — are each one step lighter and each loses the white label (2.56, 3.68, 2.28).
+ *
+ * ⚠ #141414 IS THE LIBRARY'S DARK CANVAS, NOT THE CARD'S gray-900. @xyflow/react ships both
+ * themes and lightningcss collapses them onto `color-scheme`, so the canvas flips with the
+ * theme by a route this app never writes down. Measured on the rendered page, not read off
+ * class names — a colour passed as a style object is in no className for a scan to find.
+ *
+ * ▶ The legend on InviteTreePage imports THIS object. A legend holding its own copy of the
+ *   hex values is a legend that can go on telling the truth about colours nothing renders.
+ */
+export const TIER_COLORS: Record<string, string> = {
+  inform: '#64748b',
+  connected: '#2563eb',
+  empowered: '#15803d',
 };
+
+/** The same window. An edge carries no text, but it still needs an edge of its own: 1.4.11. */
+export const EDGE_COLOR = '#64748b';
 
 const NODE_WIDTH = 200;
 const NODE_HEIGHT = 60;
@@ -65,7 +92,7 @@ export function InviteTree({ rootUserId }: { rootUserId?: string }) {
         data: { label: `${n.data.label}\n${n.data.tier}` },
         position: { x: 0, y: 0 },
         style: {
-          background: TIER_COLORS[n.data.tier] || '#94a3b8',
+          background: TIER_COLORS[n.data.tier] || TIER_COLORS.inform,
           color: '#fff',
           border:
             n.data.account_standing === 'suspended'
@@ -85,7 +112,7 @@ export function InviteTree({ rootUserId }: { rootUserId?: string }) {
         source: e.source,
         target: e.target,
         type: 'smoothstep',
-        style: { stroke: '#94a3b8' },
+        style: { stroke: EDGE_COLOR },
       }));
 
       const layouted = getLayoutedElements(rfNodes, rfEdges);
@@ -120,7 +147,7 @@ export function InviteTree({ rootUserId }: { rootUserId?: string }) {
         <MiniMap
           nodeColor={(node) => {
             const tier = String(node.data?.label ?? '').split('\n')[1] ?? '';
-            return TIER_COLORS[tier] || '#94a3b8';
+            return TIER_COLORS[tier] || TIER_COLORS.inform;
           }}
         />
       </ReactFlow>
