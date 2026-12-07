@@ -1,4 +1,5 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+import { createCanvas } from '@napi-rs/canvas';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -328,5 +329,96 @@ describe('resume and the pipeline version (review I5)', () => {
     await buildStateCandidates('DE', dir, d as never);
     expect(swept).toBe(false);
     fs.rmSync(dir, { recursive: true, force: true });
+  });
+});
+
+/**
+ * 🔴🔴 THE RENDER PATH IS A CALLER OF THE RATE-LIMITED CLIENT, AND FOR A WHILE IT WAS NOT.
+ *
+ * #1871 taught `commonsApi` to obey a 429. The image download never went through it: it called
+ * `fetchWithDeadline` raw, so a rate limit there lost the frame outright with no retry.
+ * Measured 2026-12-07 re-rendering California: 120 originals requested back to back,
+ * **85 LOST TO 429**. The operator is then asked to choose between photographs with no picture.
+ *
+ * ⚠ THIS TEST EXERCISES THE REAL `defaultRender`, not an injected one. A unit test of
+ * `fetchResource` alone would stay green through exactly the regression this guards: a caller
+ * quietly going back to a raw fetch.
+ */
+describe('buildStateCandidates — downloading a frame obeys a rate limit', () => {
+  it('retries a 429 on the image itself and still writes the frame', async () => {
+    const png = await createCanvas(4, 4).encode('png');
+    let calls = 0;
+    vi.stubGlobal('fetch', vi.fn(async () => {
+      calls++;
+      if (calls === 1) {
+        return { status: 429, ok: false, headers: { get: () => '0' } } as unknown as Response;
+      }
+      return {
+        status: 200, ok: true, headers: { get: () => null },
+        arrayBuffer: async () => png.buffer.slice(png.byteOffset, png.byteOffset + png.byteLength),
+      } as unknown as Response;
+    }));
+    try {
+      const one = [{ ...good('f0.jpg'), url: 'https://upload.wikimedia.org/f0.jpg' }];
+      await buildStateCandidates('NE', dir, deps({
+        sweep: async () => one,
+        assign: async () => ({ located: new Map([[NE[0].geo_id, one]]), unlocated: [], outside: [] }),
+        only: [NE[0].geo_id],
+      }));
+      // Two calls for one frame: the 429, then the retry that succeeded.
+      expect(calls).toBe(2);
+      expect(fs.existsSync(path.join(dir, 'img', `${NE[0].geo_id}-0.jpg`))).toBe(true);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+});
+
+/**
+ * 🔴🔴 AND SO IS THE CAPTION LANE -- WHERE THE LOSS IS WORSE THAN A MISSING PICTURE.
+ *
+ * `confirmByCaption` catches whatever the page read throws and answers `located: false`, which
+ * is ALSO its answer for a caption that genuinely does not name the county. So an unretried
+ * 429 did not look like a rate limit downstream; it looked like a FINDING ABOUT THE PHOTOGRAPH,
+ * and the candidate was dropped on the strength of it.
+ */
+describe('buildStateCandidates — the caption lane obeys a rate limit too', () => {
+  it('retries a 429 on the confirming source instead of reading it as "not located"', async () => {
+    const CONFIRM = 'https://example.org/confirm';
+    const unlocated = [{
+      ...good('f0.jpg'),
+      url: 'https://upload.wikimedia.org/f0.jpg',
+      caption: 'A view in County 0, Nebraska.',
+      creditUrl: CONFIRM,
+    }];
+    let confirmCalls = 0;
+    vi.stubGlobal('fetch', vi.fn(async (url: string) => {
+      if (String(url) !== CONFIRM) {
+        // The frame download; irrelevant here and allowed to fail into its own catch.
+        return { status: 404, ok: false, headers: { get: () => null } } as unknown as Response;
+      }
+      confirmCalls++;
+      if (confirmCalls === 1) {
+        return { status: 429, ok: false, headers: { get: () => '0' } } as unknown as Response;
+      }
+      return {
+        status: 200, ok: true, headers: { get: () => null },
+        text: async () => 'County 0 is in Nebraska.',
+      } as unknown as Response;
+    }));
+    try {
+      const rows = await buildStateCandidates('NE', dir, deps({
+        sweep: async () => unlocated,
+        assign: async () => ({ located: new Map(), unlocated, outside: [] }),
+        only: [NE[0].geo_id],
+      }));
+      // Two calls for one page: the 429, then the retry that answered.
+      expect(confirmCalls).toBe(2);
+      // And the candidate survived, rather than being dropped as "the caption does not confirm".
+      const r = rows.find((x) => x.geoid === NE[0].geo_id)!;
+      expect(r.candidates.map((c) => c.title)).toEqual(['f0.jpg']);
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 });
