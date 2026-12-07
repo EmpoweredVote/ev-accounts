@@ -18,6 +18,11 @@
 -- ⚠ CA_0382's own check (allowed_mime_types = {application/zip}) is false after this. It ran once, at apply; do not
 --   re-run CA_0382.
 --
+-- STATUS: APPLIED to prod 2026-12-07 via apply-migration-file.mjs (operator approval: Chris Andrews, "yes").
+--   Dry run OK before, plus a tamper control (a wrong new value fails the post-check). Read back after:
+--   {application/zip,application/zstd}, private, 524288000. Control objects: a ZZ/0/control.tar.zst upload with the
+--   service key succeeded and read back; a text/plain upload was refused; both removed, ZZ/0 left empty.
+--
 -- ROLLBACK (delete any .tar.zst objects first, or they stay readable but no new one can be written):
 --   update storage.buckets set allowed_mime_types = array['application/zip'] where id = 'legiscan-datasets';
 
