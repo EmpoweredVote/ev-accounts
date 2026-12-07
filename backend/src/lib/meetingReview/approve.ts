@@ -4,7 +4,7 @@
  * Any refusal rolls back everything, including merges.
  *
  * The duplicate-name rule mirrors on-the-record `duplicate_named_speakers` (src/review.py: names
- * normalized lower/strip; non_speaker/unidentified are placeholders, here already NULL names) plus
+ * normalized lower/strip; non_speaker/unidentified are placeholders, skipped by label) plus
  * the publish_meeting exemption for groups that were all resolved via the Congressional Record.
  */
 import { pool } from '../db.js';
@@ -27,6 +27,10 @@ interface ReviewRow {
 
 // Names the pipeline gives unreviewed placeholder speakers (review.py); not identities, so never duplicates.
 const PLACEHOLDER_NAMES = new Set(['unidentified speaker', 'non-speaker']);
+
+/** The public name of a marked speaker: the same placeholders on-the-record's review.py writes
+ *  (mark_unidentified / mark_non_speaker). A NULL name makes the public page show the raw label. */
+const MARKED_NAME = { unidentified: 'Unidentified Speaker', non_speaker: 'Non-speaker' } as const;
 
 export async function approveMeeting(meetingId: string, opts: ApproveOptions): Promise<ApproveResult> {
   const client = await pool.connect();
@@ -97,9 +101,11 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
         unappliedLabels.push(r.label);
         continue;
       }
-      // A marked speaker (unidentified / non_speaker) carries no identity at all: name and links are NULL.
+      // A marked speaker (unidentified / non_speaker) carries no identity: links are NULL and the
+      // review row's name is NULL. The speaker and its segments get the placeholder name.
       const marked = r.speaker_status !== null;
       const name = marked ? null : r.display_name;
+      const publicName = r.speaker_status !== null ? MARKED_NAME[r.speaker_status] : name;
       const politicianId = marked ? null : r.politician_id;
       const localSlug = marked ? null : r.local_slug;
       let slug = marked ? null : r.politician_slug;
@@ -123,11 +129,11 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
             SET display_name = $1, politician_id = $2, politician_slug = $3, local_slug = $4,
                 id_method = 'human_review', confidence = 1.0
           WHERE id = $5`,
-        [name, politicianId, slug, localSlug, sp[0].id]
+        [publicName, politicianId, slug, localSlug, sp[0].id]
       );
       await client.query(
         `UPDATE meetings.segments SET speaker_name = $1, politician_slug = $2 WHERE meeting_id = $3 AND speaker_id = $4`,
-        [name, slug, meetingId, sp[0].id]
+        [publicName, slug, meetingId, sp[0].id]
       );
       // The review row keeps exactly what was written (filled slug, cleared links when marked), so a
       // later pipeline re-publish from speaker_reviews does not blank or resurrect anything.

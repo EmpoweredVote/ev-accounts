@@ -155,16 +155,19 @@ describe('approveMeeting', () => {
   it('a marked speaker loses every identity link, on the speaker and the review row', async () => {
     reviews = [rev('A', { speaker_status: 'unidentified', display_name: 'Jane', politician_id: POL, politician_slug: 'jane', local_slug: 'jane-l' })];
     await approveMeeting(MID, opts);
-    expect(speakers[0]).toMatchObject({ display_name: null, politician_id: null, politician_slug: null, local_slug: null });
+    // The public page shows the placeholder; NULL made it fall back to the raw label (SPEAKER_34
+    // on 2026-12-03-house-floor). The review row keeps no identity at all.
+    expect(speakers[0]).toMatchObject({ display_name: 'Unidentified Speaker', politician_id: null, politician_slug: null, local_slug: null });
     expect(reviews[0]).toMatchObject({ display_name: null, politician_id: null, politician_slug: null, local_slug: null });
-    expect(segmentWrites).toEqual([[null, null, MID, 'id-A']]);
+    expect(segmentWrites).toEqual([['Unidentified Speaker', null, MID, 'id-A']]);
     expect(localPeople).toEqual({});
   });
 
-  it('non_speaker and unidentified clear display_name but keep the row', async () => {
+  it('non_speaker and unidentified get the Mac placeholder names (review.py), not the typed name', async () => {
     reviews = [rev('A', { display_name: 'Ignored', speaker_status: 'non_speaker' }), rev('B', { display_name: 'X', speaker_status: 'unidentified' })];
     await approveMeeting(MID, opts);
-    expect(speakers.map((s) => s.display_name)).toEqual([null, null]);
+    expect(speakers.map((s) => s.display_name)).toEqual(['Non-speaker', 'Unidentified Speaker']);
+    expect(reviews.map((r) => r.display_name)).toEqual([null, null]);
     expect(speakers).toHaveLength(2);
   });
 
