@@ -152,6 +152,13 @@ the bills under `rollcalls_from_legislature`.
   floor amendment or motion (`MD_MOTION_ACTION`), and stops on any other action or a vote link of a shape it does not
   know (2018 onward writes `href=" /2018RS/votes/..."`, with a space). The reader reads the vote's PDF (2017: a
   page, `.htm`) with the chamber's standing committee pages for that session, which give each member's full name.
+  🔴 Those pages list the members as the site holds them NOW, not on the vote's day: the 2025 Senate's pages (read
+  2026-11) name Carl Jackson, seated 2025-02-05, and not Michael A. Jackson, whose "Jackson" the 2025-01-30 vote on
+  SB 180 prints. So the reader then reads each named member's own page for that session
+  (`/mgawebsite/Members/Details/<key>?ys=2025RS`, which serves former members too) and names a member only on a
+  vote on or after the day the page says they were seated; an earlier vote keeps the label as printed. A page whose
+  Tenure entry it cannot read (wordings it knows: `mdTenure`), or that gives only the vote's own year, refuses the
+  vote. One request per named member and session (about 140 for a House session, 47 for a Senate one), kept on disk.
   2013 (read for SB 281, the Firearm Safety Act, 2026-11-18): the bill page links no vote file, only the day's
   Proceedings page (`MD_LINKLESS_SESSIONS`). The fetch sends each tallied floor action to that page and takes the one
   vote link printed under the bill with the same motion and tally (`mdVoteFromProceedings`; none or two stop it). Its
@@ -338,7 +345,7 @@ npx tsx scripts/bill-history/legislature-import.ts --state UT --session 2025S1 -
    group holds the count its heading prints and the counts are the printed tally. Utah, Ohio, South Dakota,
    Mississippi, Maryland, Kansas, Colorado, North Dakota, Minnesota, Nevada, Oregon, California and Maine are the entries so far; Ohio's reader reads three documents per vote, South Dakota's cites a
    script-shell page and reads the vote's data, Mississippi's reads a PDF with the bill's history and two member
-   lists, Maryland's reads a PDF (some printed sideways) with the chamber's committee pages, Kansas's reads one page in
+   lists, Maryland's reads a PDF (some printed sideways) with the chamber's committee pages and each named member's page, Kansas's reads one page in
    two layouts and names each member from the member id in the link, Colorado's reads one page with the session's member list, North Dakota's reads the day's journal PDF with the Assembly's member list, Minnesota's reads the day's House journal page or Senate journal PDF with the LRL member list, Nevada's reads the vote's member list with the bill's vote list and the bill's page, Oregon's reads the vote's rows, its history action and two sessions' legislator lists from the Open Data Service, California's reads a bill's vote file and the session's member list from the PUBINFO copy on this machine, Maine's reads a House or Senate roll-call PDF by the position of each mark, with the Senate's member list (see the file's header).
 2. **Its rules in `SRC_RULES` in `convert.py`**, when its Open States rows are wrong about something the roll-call
    address states. Utah: the rows carry the bill's chamber, not the chamber that voted, and nothing marks a committee

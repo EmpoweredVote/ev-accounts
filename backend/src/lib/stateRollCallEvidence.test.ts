@@ -5,7 +5,7 @@ import {
   isStateRollCallUrl, parseStateRollCallUrl, readStateRollCallHtml, renderStateRollCall, parseStateRollCallRender,
   parseStateRollCallLine, stateLabelFits, stateRollCallLinesFor, verifyStateRollCallLine, STATE_VOTES,
   readStateRollCallDocs, stateRollCallDocs, stateRollCallMinGapMs, fullNameLabelFits,
-  explainMarylandVote, mdQuestionIsOnTheBill, pdfCellsBody, readStateRollCallRecord,
+  explainMarylandVote, marylandMemberDocs, mdTenure, stateRollCallMoreDocs, type Chamber, mdQuestionIsOnTheBill, pdfCellsBody, readStateRollCallRecord,
   explainKansasVote, ksQuestionIsOnTheBill, ksMemberName, parseKansasVoteUrl,
   explainColoradoVote, coQuestionIsOnTheBill, coMemberName, coMembers, coBillTag, parseColoradoVoteUrl,
   explainNorthDakotaVote, ndQuestionIsOnTheBill, ndMembers, ndMemberNames, parseNorthDakotaVoteUrl,
@@ -17,6 +17,7 @@ import {
   explainHawaiiVote, hawaiiFloorLine, hawaiiLabelMember, hawaiiMembers, hawaiiSeated, hawaiiVoteUrl, parseHawaiiVoteUrl, statePostbackOf, type HiMember,
 } from './stateRollCallEvidence.js';
 import { fetchStateRollCallText, renderStateRollCallHtml, resetStateRollCallPacing } from './adapters/stateRollCallAdapter.js';
+import { extractPdfItems } from './pdfText.js';
 import { ME_HOUSE_ROSTERS, ME_SENATE_LISTS, type MeHouseMember } from './maineLegislatureMembers.js';
 import { verifyEvidence, type StanceRow } from './researchVerifier.js';
 
@@ -806,6 +807,7 @@ const MD_CM: Record<string, string[]> = {
   'H-2026': ['app', 'ecm', 'ent', 'jud', 'wm', 'hru', 'hlt', 'gvc'],
   'S-2019': ['bt', 'ehe', 'fin', 'jpr', 'sru', 'exn'],
   'S-2017': ['bt', 'ehe', 'fin', 'jpr', 'sru', 'exn'],
+  'S-2025': ['bt', 'eee', 'fin', 'jpr', 'sru', 'exn'],
 };
 const mdCm = (k: string): string[] => MD_CM[k].map((c) => mdFile(`md-cm-${k}-${c}.html`));
 const mdHou2026 = (): string[] => [mdFile('md-2026-house-1104.txt'), ...mdCm('H-2026')];
@@ -814,16 +816,29 @@ const mdSen2017 = (): string[] => [mdFile('md-2017-senate-1361.htm'), ...mdCm('S
 const MD_HOU_2013 = `${MD}2013RS/votes/house/0895.htm#SB281`;
 const mdHou2013 = (): string[] => [mdFile('md-2013-house-0895.htm'),
   ...['app', 'ecm', 'env', 'jud', 'wm', 'hru', 'hgo'].map((c) => mdFile(`md-cm-H-2013-${c}.html`))];
+/**
+ * The member pages a vote names (marylandMemberDocs), after its own documents: each member's page as of the session,
+ * trimmed to its title, session, photo and Tenure entry (saved 2026-12-07 from mgaleg.maryland.gov with the
+ * verifier's user-agent, one a second).
+ */
+const mdMemberFile = (u: string): string => {
+  const m = /Members\/Details\/([^?]+)\?ys=(\d{4}RS)$/.exec(u)!;
+  // the file is named by the key as the address prints it ("jacobs%20j"); mdFile reads a file URL, so its % is escaped
+  return mdFile(`md-members/${m[2]}/${m[1].replace(/%/g, '%25')}.html`);
+};
+const mdWithMembers = (b: string[], url: string): string[] => [...b, ...marylandMemberDocs(b, url).map(mdMemberFile)];
+const mdRead = (b: string[], url: string): string | null => readStateRollCallDocs(mdWithMembers(b, url), url);
+const mdExplain = (b: string[], url: string) => explainMarylandVote(mdWithMembers(b, url), url);
 /** The render, after one change to one document; the test fails when the change did not apply. */
 const mdRender = (bodies: string[], url: string, doc = -1, from = '', to = ''): string | null => {
   const b = [...bodies];
   if (doc >= 0) b[doc] = tamper(b[doc], from, to);
-  return readStateRollCallDocs(b, url);
+  return mdRead(b, url);
 };
 const mdWhy = (bodies: string[], url: string, doc: number, from: string, to: string): string => {
   const b = [...bodies];
   b[doc] = tamper(b[doc], from, to);
-  const v = explainMarylandVote(b, url);
+  const v = mdExplain(b, url);
   return 'refused' in v ? v.refused : 'read';
 };
 const ACEVERO = 'Maryland House vote 1104 (2026RS), SB 128 - On Third Reading (2026-04-08): Gabriel Acevero voted Yea.';
@@ -883,7 +898,7 @@ describe('state roll-call pages — reading Maryland', () => {
     expect(t).toMatch(/^Yea .*Andre V\. Johnson Jr\.; .*Steve Johnson;.*Dana Jones;/m);
     expect(t).toMatch(/^Absent \(3\): .*Adrienne A\. Jones/m);
     expect(parseStateRollCallRender(t, MD_HOU_2026)).toMatchObject({ state: 'MD', chamber: 'House', session: '2026RS', seq: 1104, bill: 'SB 128' });
-    expect(readStateRollCallRecord(mdHou2026(), MD_HOU_2026)!.groups['Absent or not voting']).toHaveLength(9);
+    expect(readStateRollCallRecord(mdWithMembers(mdHou2026(), MD_HOU_2026), MD_HOU_2026)!.groups['Absent or not voting']).toHaveLength(9);
   });
 
   it('a bare label is the member no other label of the vote names ("Jones" beside "Jones, A.")', () => {
@@ -891,7 +906,7 @@ describe('state roll-call pages — reading Maryland', () => {
     // with no other label to take Adrienne Jones out, a bare "Jones" is two members, and is kept as printed
     const b = mdHou2026();
     b[0] = tamper(tamper(b[0], 'Jones, D.', 'Jones'), 'Jones, A.', 'Jonas');
-    expect(readStateRollCallDocs(b, MD_HOU_2026)).toMatch(/^Yea .*; Jones;/m);
+    expect(mdRead(b, MD_HOU_2026)).toMatch(/^Yea .*; Jones;/m);
   });
 
   it('reads a 2019 Senate consent calendar printed sideways, for each bill it carries, from the PDF itself', async () => {
@@ -900,7 +915,7 @@ describe('state roll-call pages — reading Maryland', () => {
     for (const url of [MD_SEN_2019, MD_SEN_2019.replace('#HB243', '#HB685')]) {
       const docs = stateRollCallDocs(url)!;
       const cm = mdCm('S-2019');
-      const fetchImpl = async (u: string) => new Response(u === docs[0] ? pdf : cm[docs.indexOf(u) - 1], { status: 200 });
+      const fetchImpl = async (u: string) => new Response(u === docs[0] ? new Uint8Array(pdf) : u.includes('/Members/Details/') ? mdMemberFile(u) : cm[docs.indexOf(u) - 1], { status: 200 });
       const t = (await fetchStateRollCallText(url, { fetchImpl, now: () => 0, sleep: async () => {} }))!;
       expect(t.split('\n').slice(0, 3)).toEqual([`Maryland Senate vote 777 (2019RS), ${url.endsWith('243') ? 'HB 243' : 'HB 685'}, 2019-03-25.`,
         'Question: Third Reading Consent Calendar', 'Yea 47; Nay 0; Not voting 0; Excused 0; Absent 0.']);
@@ -975,7 +990,7 @@ describe('state roll-call pages — reading Maryland', () => {
     expect(empty).not.toBe(app);
     const b = mdHou2026();
     b[1] = empty;
-    expect(explainMarylandVote(b, MD_HOU_2026)).toEqual({ refused: 'the committee page app is not this session\'s, or lists no members' });
+    expect(mdExplain(b, MD_HOU_2026)).toEqual({ refused: 'the committee page app is not this session\'s, or lists no members' });
     const key = /Details\/([^"]+)">([^<]+)</.exec(app)!;
     expect(mdWhy(mdHou2026(), MD_HOU_2026, 2, '</div>', `<a href="/mgawebsite/Members/Details/${key[1]}">Someone, Else</a>\n</div>`))
       .toBe(`the key ${key[1]} names both ${key[2].replace(/^([^,]+), (.+)$/, '$2 $1')} and Else Someone`);
@@ -994,10 +1009,10 @@ describe('state roll-call pages — Maryland, a veto overridden in the next sess
     b[0] = tamper(tamper(b[0], 'Third Reading (SB) Calendar No.17', cal), 'On Third Reading\t(Emerg)', q);
     return b;
   };
-  const why = (b: string[], url: string): string => { const v = explainMarylandVote(b, url); return 'refused' in v ? v.refused : 'read'; };
+  const why = (b: string[], url: string): string => { const v = mdExplain(b, url); return 'refused' in v ? v.refused : 'read'; };
 
   it('reads it cited with the bill\'s year, and names the bill so in its lines', () => {
-    const t = readStateRollCallDocs(veto(), VETO)!;
+    const t = mdRead(veto(), VETO)!;
     expect(t.split('\n')[0]).toBe('Maryland House vote 1104 (2026RS), SB 128 of 2025, 2026-04-08.');
     const [line] = stateRollCallLinesFor(VETO, t, 'Acevero', 'Gabriel Acevero');
     expect(line).toBe('Maryland House vote 1104 (2026RS), SB 128 of 2025 - Shall the Bill pass notwithstanding the objections of the Chief Executive? (2026-04-08): Gabriel Acevero voted Yea.');
@@ -1014,8 +1029,8 @@ describe('state roll-call pages — Maryland, a veto overridden in the next sess
     expect(isStateRollCallUrl(`${MD}2026RS/votes/house/1104.pdf#2024-SB128`)).toBe(false);
     expect(isStateRollCallUrl(VETO)).toBe(true);
     // the 2021 Senate printed the sponsor without the dash: "HB 4 Delegate Atterbeary"; any other word after the bill is refused
-    const read = readStateRollCallDocs(veto(), VETO);
-    expect(readStateRollCallDocs(veto().map((d, i) => i ? d : tamper(d, '\nSB 128\n', '\nSB 128 Senator Hershey\n')), VETO)).toBe(read);
+    const read = mdRead(veto(), VETO);
+    expect(mdRead(veto().map((d, i) => i ? d : tamper(d, '\nSB 128\n', '\nSB 128 Senator Hershey\n')), VETO)).toBe(read);
     expect(why(veto().map((d, i) => i ? d : tamper(d, '\nSB 128\n', '\nSB 128 Amended\n')), VETO)).toBe('the vote does not name the bill');
   });
 });
@@ -1045,6 +1060,121 @@ describe('state roll-call pages — Maryland lines', () => {
     expect(verifyStateRollCallLine(l.replace('was absent', 'voted Nay'), MD_HOU_2026, t, 'Metzgar', 'Ric Metzgar').verdict).toBe('snippet_not_found');
     expect(stateRollCallLinesFor(MD_HOU_2026, t, 'Boafo', 'Adrian Boafo')[0]).toMatch(/Adrian Boafo did not vote\.$/);
     expect(stateRollCallLinesFor(MD_HOU_2026, t, 'Peña-Melnyk', 'Joseline A. Peña-Melnyk')).toEqual([]);
+  });
+});
+
+describe('state roll-call pages — Maryland, a member not yet seated on the day', () => {
+  // 2025 Senate vote 75 (SB 180, 2025-01-30) prints "Jackson". It is Michael A. Jackson, who left the Senate that
+  // month; the session's committee pages, read 2026-11, list only Carl Jackson, whose own page (as of 2025RS) says
+  // "Member of the Maryland Senate since February 5, 2025". The vote is the PDF itself (saved 2026-12-07); the
+  // committee pages (saved 2026-11-18) are trimmed like 2019's; each member page is trimmed to its title, session,
+  // photo and Tenure entry (saved 2026-12-07).
+  const URL75 = `${MD}2025RS/votes/senate/0075.pdf#SB180`;
+  const vote75 = readFileSync(fileURLToPath(new URL('./__fixtures__/stateRollCall/md-2025-senate-0075.pdf', import.meta.url)));
+  const cm2025 = MD_CM['S-2025'];
+  /** The vote's documents by address, a member page by its key; with `edit`, one document changed first. */
+  const site = (edit: Record<string, (s: string) => string> = {}) => async (u: string): Promise<Response> => {
+    const body = (): string | Buffer | null => {
+      if (u === `${MD}2025RS/votes/senate/0075.pdf`) return vote75;
+      const c = /Committees\/Details\?cmte=([^&]+)&ys=2025RS$/.exec(u);
+      if (c) return mdFile(`md-cm-S-2025-${cm2025[['b%26t', 'eee', 'fin', 'jpr', 'sru', 'exn'].indexOf(c[1])]}.html`);
+      const m = /Members\/Details\/([^?]+)\?ys=2025RS$/.exec(u);
+      if (m) return mdFile(`md-members/2025RS/${m[1]}.html`);
+      return null;
+    };
+    const b = body();
+    if (b === null) return new Response('', { status: 404 });
+    return new Response(typeof b === 'string' ? (edit[u] ? edit[u](b) : b) : new Uint8Array(b), { status: 200 });
+  };
+  const read = async (edit?: Record<string, (s: string) => string>): Promise<string | null> => {
+    resetStateRollCallPacing();
+    return fetchStateRollCallText(URL75, { fetchImpl: site(edit), now: () => 0, sleep: async () => {} });
+  };
+  const CARL = `${MD}mgawebsite/Members/Details/jackson04?ys=2025RS`;
+  /** The bodies the reader takes, in order: the vote's cells, its committee pages, then each named member's page. */
+  const bodies75 = async (): Promise<string[]> => {
+    const b = [pdfBodyFor(`${MD}2025RS/votes/senate/0075.pdf`, await extractPdfItems(new Uint8Array(vote75))), ...cm2025.map((c) => mdFile(`md-cm-S-2025-${c}.html`))];
+    return [...b, ...stateRollCallMoreDocs(b, URL75).map((u) => mdFile(`md-members/2025RS/${/Details\/([^?]+)/.exec(u)![1]}.html`))];
+  };
+  const why75 = (b: string[]): string => { const v = explainMarylandVote(b, URL75); return 'refused' in v ? v.refused : 'read'; };
+
+  it('keeps "Jackson" as printed: Carl Jackson was seated six days after the vote', async () => {
+    const t = (await read())!;
+    expect(t.split('\n').slice(0, 3)).toEqual(['Maryland Senate vote 75 (2025RS), SB 180, 2025-01-30.', 'Question: On Third Reading',
+      'Yea 46; Nay 0; Not voting 0; Excused 0; Absent 0.']);
+    expect(t).toMatch(/^Yea \(46\): Mr\. President; Arthur Ellis;.*; Jackson; Johnny Mautz;/m);
+    expect(t).not.toMatch(/Carl Jackson/);
+  });
+
+  it('asks for the page of each member the vote names, as of its session, after its own documents', async () => {
+    const docs = stateRollCallDocs(URL75)!;
+    expect(docs).toHaveLength(7);
+    const b = await bodies75();
+    const more = stateRollCallMoreDocs(b.slice(0, 7), URL75);
+    // 45 senators by name; "Mr. President" is printed by office and names no one
+    expect(more).toHaveLength(45);
+    expect(more).toContain(CARL);
+    expect(more.every((u) => /^https:\/\/mgaleg\.maryland\.gov\/mgawebsite\/Members\/Details\/[a-z0-9%]+\?ys=2025RS$/.test(u))).toBe(true);
+    // none when the vote does not read (the reader then says why), and none for another state's vote
+    expect(stateRollCallMoreDocs([tamper(b[0], 'SEQ NO. 75', 'SEQ NO. 76'), ...b.slice(1, 7)], URL75)).toEqual([]);
+    expect(stateRollCallMoreDocs(b.slice(0, 7), MD_HOU_2026)).toEqual([]);
+    expect(why75(b.slice(0, 7))).toBe('not the vote, its committee pages and the page of each member it names');
+  });
+
+  it('names Carl Jackson when his page says he was seated before the vote (the date decides it)', async () => {
+    const t = (await read({ [CARL]: (h) => tamper(h, 'since February 5, 2025', 'since January 8, 2025') }))!;
+    expect(t).toMatch(/; Carl Jackson; Johnny Mautz;/);
+  });
+
+  it('takes the latest of several starts of one stint: appointed before the vote, sworn in after it, is not seated', async () => {
+    const t = (await read({ [CARL]: (h) => tamper(h, 'Member of the Maryland Senate since February 5, 2025.', 'Appointed to the Maryland Senate January 20, 2025. Sworn in February 5, 2025.') }))!;
+    expect(t).toMatch(/; Jackson; Johnny Mautz;/);
+    expect(t).not.toMatch(/Carl Jackson/);
+  });
+
+  it('refuses a member page that is not the member\'s, not the session\'s, or says nothing it can read of the seat', async () => {
+    const b = await bodies75();
+    const at = 7 + stateRollCallMoreDocs(b.slice(0, 7), URL75).indexOf(CARL);
+    const edit = (from: string, to: string): string => { const c = [...b]; c[at] = tamper(c[at], from, to); return why75(c); };
+    expect(why75(b)).toBe('read');
+    expect(edit('/2025RS/images/jackson04.jpg', '/2025RS/images/zucker01.jpg')).toBe('the member page jackson04 is not that member\'s page for this session');
+    expect(edit('2025 Regular Session', '2026 Regular Session')).toBe('the member page jackson04 is not that member\'s page for this session');
+    expect(edit('Member of the Maryland Senate since February 5, 2025.', 'Senator.'))
+      .toBe('the member page jackson04 says nothing the reader knows of when the member was seated in the Senate');
+    // a year alone, the vote's own year, cannot place a day in it
+    expect(edit('since February 5, 2025', 'since 2025')).toBe('the member page jackson04 gives only a year, the vote\'s own, for when the member was in the Senate');
+    // not seated, though the session's committee pages list him, and no date that year says why: a sentence not understood
+    expect(edit('Member of the Maryland Senate since February 5, 2025.', 'Member of the Maryland Senate 2015-2019.'))
+      .toBe('the member page jackson04 does not place the member in the Senate in 2025, and the committee pages list them');
+  });
+
+  it('reads each way a member page says when the member was seated, and only in the vote\'s chamber', () => {
+    const d = (y: number, m?: number, dd?: number) => (m ? { y, m, d: dd } : { y });
+    const cases: [string, Chamber, { from: unknown; to?: unknown }[]][] = [
+      ['Member of the Maryland Senate since February 5, 2025.  Member of the Maryland House of Delegates 2019-2025.', 'Senate', [{ from: d(2025, 2, 5) }]],
+      ['Member of the Maryland Senate since February 5, 2025.  Member of the Maryland House of Delegates 2019-2025.', 'House', [{ from: d(2019), to: d(2025) }]],
+      ['First elected to the Senate in 2010. Member of the Senate since 2011.', 'Senate', [{ from: d(2011) }]],
+      ['Sworn into the Maryland Senate on January 8, 2020. Member of the House of Delegates 2015-2020.', 'Senate', [{ from: d(2020, 1, 8) }]],
+      ['Appointed to the House of Delegates on March 7, 2003. Sworn in as a member of the House on March 10, 2003.', 'House', [{ from: d(2003, 3, 10) }, { from: d(2003, 3, 7) }]],
+      ['Appointed and sworn in as a member of the House of Delegates, June 12, 2006.', 'House', [{ from: d(2006, 6, 12) }]],
+      ['First appointed to the Senate June 22, 2009. Elected to the Senate in 2010.', 'Senate', [{ from: d(2009, 6, 22) }]],
+      ['Resigned from the House of Delegates, February 2, 2015. Appointed to the Senate and sworn in on February 2, 2015.', 'Senate', [{ from: d(2015, 2, 2) }]],
+      ['Appointed to the Maryland Senate February 3, 2016. Sworn in February 4, 2016.', 'Senate', [{ from: d(2016, 2, 3) }, { from: d(2016, 2, 4) }]],
+      ['Member of the Senate since 2007. Sworn in on September 5, 2007.', 'Senate', [{ from: d(2007) }, { from: d(2007, 9, 5) }]],
+      ['First elected to the Maryland Senate in 2014. Member since 2015.', 'Senate', [{ from: d(2015) }]],
+      ['First elected to the Maryland House of Delegates, 2010. Member of the House January 12, 2011 to January 14, 2015, representing District 27B, Calvert County. Representing District 27C, Calvert County, from January 14, 2015.', 'House',
+        [{ from: d(2015, 1, 14) }, { from: d(2011, 1, 12), to: d(2015, 1, 14) }]],
+      ['Member of the House January 10, 2007 to January 14 2015, representing District 31, Anne Arundel County. Representing District 31B, Anne Arundel County, beginning January 14, 2015.', 'House',
+        [{ from: d(2015, 1, 14) }, { from: d(2007, 1, 10), to: d(2015, 1, 14) }]],
+      ['Member of the Maryland General Assembly since January 12, 2022. First elected to the House in November 2022.', 'House', [{ from: d(2022, 1, 12) }]],
+      ['Member of the Maryland General Assembly since January 12, 2022. First elected to the House in November 2022.', 'Senate', []],
+      ['Appointed November 8, 2013, and sworn in on November 19, 2013', 'House', [{ from: d(2013, 11, 19) }]],
+      ['Member of the House of Delegates since Januaey 11, 2023.', 'House', [{ from: d(2023, 1, 11) }]],
+      ['Member of the Maryland House of Delegates December 19, 2012 to January 30, 2023. Member of the Maryland Senate since January 30, 2023', 'House', [{ from: d(2012, 12, 19), to: d(2023, 1, 30) }]],
+      ['Member of the Maryland House of Delegates, 1999 to 2015 representing District 34A.', 'House', [{ from: d(1999), to: d(2015) }]],
+      ['First elected to the Maryland Senate in 2018.', 'Senate', []],
+    ];
+    for (const [text, chamber, want] of cases) expect([text, mdTenure(text, chamber)]).toEqual([text, want]);
   });
 });
 
