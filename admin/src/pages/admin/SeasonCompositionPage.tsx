@@ -15,6 +15,7 @@ import {
   type RevisionContent,
   type SeasonRow,
 } from './seasonComposition';
+import { OPT_COLORS, optChipText } from '../../lib/optionColors';
 
 /**
  * Season composition — one screen, two modes (decision with Chris, 2026-08-28):
@@ -25,7 +26,6 @@ import {
  * a stale-pin flag with an explicit re-pin action while the season is draft.
  */
 
-const OPT_COLORS = ['#2f6fb0', '#59B0C4', '#9ca3af', '#e0a63a', '#FF5740'];
 
 /** Bucket key for topics that sit in no curated lens. */
 const NO_LENS = '__no_lens__';
@@ -117,7 +117,7 @@ function OptionList({ ladder, topic, withDist }: {
             className="grid grid-cols-[26px_1fr] items-center gap-3 border-b border-gray-100 py-2 last:border-0 dark:border-gray-800 sm:grid-cols-[26px_1fr_200px]"
           >
             <span
-              className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-900 dark:text-white"
+              className={`flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold ${optChipText(opt.value)}`}
               style={{ background: OPT_COLORS[opt.value - 1] }}
             >
               {opt.value}
@@ -164,7 +164,7 @@ function LadderDiff({ prev, next }: { prev: RevisionContent; next: RevisionConte
         return (
           <div key={n.value} className="grid grid-cols-[26px_1fr] items-start gap-3 border-b border-gray-100 py-2 last:border-0 dark:border-gray-800">
             <span
-              className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-900 dark:text-white"
+              className={`flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold ${optChipText(n.value)}`}
               style={{ background: OPT_COLORS[n.value - 1] }}
             >
               {n.value}
@@ -180,7 +180,7 @@ function LadderDiff({ prev, next }: { prev: RevisionContent; next: RevisionConte
       {removed.map((p) => (
         <div key={p.value} className="grid grid-cols-[26px_1fr] items-start gap-3 border-b border-gray-100 py-2 last:border-0 dark:border-gray-800">
           <span
-            className="flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-900 dark:text-white opacity-50"
+            className={`flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold ${optChipText(p.value)}`}
             style={{ background: OPT_COLORS[p.value - 1] }}
           >
             {p.value}
