@@ -12,6 +12,63 @@ the next state will need it.
 
 ---
 
+## ✅✅ THE REVIEW HAS SINCE BEEN DONE ON THE PAGE — MEASURED ON PROD 2026-12-07
+
+🔴 **READ THIS BEFORE THE 2026-12-05 SECTION BELOW, WHICH IS NOW HISTORY.** That section ends
+"Next step is unchanged: import, then the operator re-decides the 47." The import ran on
+2026-12-05 and the re-deciding has largely happened: decisions were recorded on
+`/admin/county-banners` by a single reviewer account between **2026-12-06 06:02** and
+**2026-12-07 15:11 UTC**.
+
+| `essentials.county_banner_review` where geoid LIKE '31%' | |
+|---|---|
+| rows | **93** (every Nebraska county) |
+| `keep`, with a chosen title | **81** |
+| `needs_another_look` | **11** |
+| `pending` | **1** (Pierce) |
+
+🟢 **ALL 81 KEEPS STILL NAME A PHOTOGRAPH THAT IS ON OFFER TODAY.** Checked by joining
+`chosen_title` to `county_banner_candidates` on the normalised title — the `File:` prefix and
+underscores stripped on both sides, because that trap is what this file warns about — with a
+fabricated title planted as a control, which the join correctly reported as absent. **0 of 81
+name a photograph that is gone.** The Allen County shape has not happened here.
+
+### 🔴 FIVE COUNTIES NOW HAVE NOTHING TO REVIEW, AND THREE OF THEM ARE `CC_0600`'S DOING
+
+The candidate count fell from the 416 this file records at import to **399 across 88 counties**.
+The difference is exactly the 17 orbital frames `CC_0600` deleted, and it emptied three counties:
+
+| County | geoid | status | candidates at import | today |
+|---|---|---|---|---|
+| Arthur | 31005 | needs_another_look | 1 | **0** |
+| Logan | 31113 | needs_another_look | 1 | **0** |
+| Pierce | 31139 | **pending** | 5 | **0** |
+| Loup | 31115 | needs_another_look | 0 | 0 |
+| Stanton | 31167 | needs_another_look | 0 | 0 |
+
+⚠ **PIERCE IS STILL `pending`, NOT `needs_another_look`** — it had five options, all five were
+NASA frames, and the migration took them after the row was created. Nobody declined it; there is
+simply nothing on its page. ▶ These five are the caption lane's and the map tier's case. They
+are NOT a review task and must not be counted as one.
+
+🟢 **The orbital filter is clean now:** `commons_title ~* '^File:(ISS|STS|SL|AS)[0-9]+-(E-)?[0-9]+'`
+returns **0** rows for Nebraska.
+
+### The seven that genuinely want another look
+
+Blaine 31009 (1 option) · Gosper 31073 (1) · Frontier 31063 (2) · Greeley 31077 (4) ·
+Box Butte 31013 (5) · Dixon 31051 (5) · Howard 31093 (5).
+
+### 🔴 THE CREDIT LINES ARE NOT READY, AND THAT BLOCKS THE STEP AFTER THIS
+
+Of the 81 chosen photographs, **76 carry an author that is still raw HTML** (`<a ...>Name</a>`)
+and **9 of those contain a `redlink` anchor**. None is missing an author or a licence. The
+credit line is load-bearing — `generate-banners.mjs` drops any asset whose path is in
+`uncredited` — so every one needs stripping to `title | author | licence` before upload.
+▶ This is a known, measured blocker, not a surprise to discover during the upload.
+
+---
+
 ## ✅ THE MEASUREMENT IS DONE — 2026-12-05
 
 Fresh sweep: **93 counties, 93 swept, 91 with at least one candidate, 0 category errors, none
@@ -80,7 +137,11 @@ genuinely absent title in a prefixed corpus that must STAY gone, so normalising 
   before anything is uploaded.
 - ✅ The sweep did not touch the decisions file, as promised: git reports it unmodified.
 
-**Next step is unchanged: import, then the operator re-decides the 47.**
+❌ **SUPERSEDED 2026-12-07 — this line said "Next step is unchanged: import, then the operator
+re-decides the 47." BOTH HALVES HAVE SINCE HAPPENED.** The import ran on 2026-12-05 and 92 of
+93 counties were decided on the page by 2026-12-07. Read the 2026-12-07 section at the top of
+this file for the measured state. 🔴 A stale "next step" is the shape that poisoned a whole
+session once already, two sections below this one.
 
 ---
 

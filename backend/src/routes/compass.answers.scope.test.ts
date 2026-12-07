@@ -88,6 +88,12 @@ vi.mock('../lib/compassUserLensService.js', () => ({
 
 // optionalAuth resolves the caller. Inject a fixed authenticated identity so
 // the route reaches the query builder we are asserting on.
+vi.mock('../lib/compassSpokeOrientationService.js', () => ({
+  getSpokeOrientation: vi.fn(),
+  putSpokeOrientation: vi.fn(),
+  clearSpokeOrientation: vi.fn(),
+}));
+
 vi.mock('../middleware/auth.js', () => ({
   optionalAuth: (req: express.Request, _res: express.Response, next: express.NextFunction) => {
     (req as express.Request & { userId: string; accessToken: string }).userId = USER;
