@@ -55,7 +55,7 @@
 -- Dry run on prod 2026-12-06 (after CA_0569 was applied): INSERT 8 (list), INSERT 8 (map), gate OK (54 manual
 --   openstates rows after), rolled back. Gate controls on tampered copies, each watched failing: Tam's id swapped for
 --   his own seat-matched id -> PRE "id already held"; the INSERT made to skip Woodard -> POST "listed row missing".
--- APPLIED: not yet.
+-- APPLIED: 2026-12-06 on production (apply-migration-file.mjs), on a yes from Chris Andrews. INSERT 8, gate OK.
 -- =============================================================================
 
 BEGIN;
