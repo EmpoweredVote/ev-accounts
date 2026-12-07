@@ -54,7 +54,76 @@ are NOT a review task and must not be counted as one.
 🟢 **The orbital filter is clean now:** `commons_title ~* '^File:(ISS|STS|SL|AS)[0-9]+-(E-)?[0-9]+'`
 returns **0** rows for Nebraska.
 
-### The seven that genuinely want another look
+### ✅ THE SEVEN WERE REVIEWED AND ALL SEVEN WERE DECLINED — 2026-12-07
+
+🔴🔴 **AN AERIAL PHOTOGRAPH IS NOT A BANNER, AND THAT IS WHY THESE SEVEN WERE THE LEFTOVERS.**
+All 23 remaining candidates were rendered in the 1700x540 band and looked at. Two were put to
+the operator — Frontier's Harry Strunk Lake and Blaine's Purdum Sandhills — and both were
+declined in one line: *"none work for a banner"*, then *"the two you suggested were ariel
+photos."*
+
+Both proposals measured clean: inside their own county, correctly licensed, large enough to
+crop without upscaling, rendered before they were proposed. **Every measurement passed and the
+subject was still wrong.** Nothing in this pipeline asks whether a photograph is of a PLACE.
+
+🟢 **THE RULE WAS ALREADY IN THE DATA AND NOBODY HAD TO WRITE IT DOWN.** Of the 81 banners the
+operator had already chosen for Nebraska, **not one is an aerial**. The only title that matches
+an aerial pattern — Keya Paha's `Keya Paha River from above Lewis Bridge` — was shot from the
+bridge. Streets, bridges, rivers, main streets, courthouses: ground level, all 81.
+▶ **Read what a programme has already ACCEPTED before proposing anything to it.**
+
+⚠ **AND THE RANKER PUSHES TOWARD THE REJECTED THING.** Ranking is shape, size and geotag
+precision. An airplane-window frame is wide, enormous and precisely placed, so it rises to the
+top. Eight of these 23 are aerials; they were ranked first and are unusable.
+
+| County | geoid | options | why none works |
+| --- | --- | --- | --- |
+| Blaine | 31009 | 1 | aerial |
+| Frontier | 31063 | 2 | aerials |
+| Gosper | 31073 | 1 | aerial — **and its title names FURNAS County**, centred on Arapahoe, which is Furnas's own chosen banner |
+| Greeley | 31077 | 4 | aerials; two are half cloud, two name Ord and eastern **Valley** County |
+| Howard | 31093 | 5 | **five photographs of licence plates**, each filling the frame |
+| Dixon | 31051 | 5 | one car show, one afternoon — and all five are **red/cyan anaglyph 3D** |
+| Box Butte | 31013 | 5 | **one indoor USDA press visit** to a feed store; two are posed portraits of identifiable private people, one including a child |
+
+Contact sheet with every frame, the two rendered bands and the reasons:
+**https://claude.ai/artifact/GEHcL3q36fTHvkKJogNuVW**
+
+### 🔴 TWELVE OF 93 COUNTIES NOW HAVE NOTHING, AND THE SCHEMA CANNOT SAY SO
+
+`county_banner_review.status` allows only `pending`, `keep` and `needs_another_look`
+(`county_banner_review_status_check`). **There is no value for "looked at, nothing usable",**
+so a county that has been exhaustively reviewed reads exactly like one nobody has opened. All
+seven above are still `needs_another_look`, and nothing in the database distinguishes them
+from a county awaiting a first look. ⚠ This is the same shape as the Marion Superior trap: a
+finished state that no detector we own can see.
+
+▶ Recording it properly needs a migration adding a status (`exhausted`, say). Until then this
+file is the only record, which is exactly the failure this file was written about.
+
+| | counties |
+| --- | --- |
+| keep, with a photograph | **81** |
+| no candidate at all | 5 — Arthur, Logan, Pierce, Loup, Stanton |
+| candidates, none usable | 7 — Blaine, Box Butte, Dixon, Frontier, Gosper, Greeley, Howard |
+| **nothing to ship** | **12 of 93** |
+
+### 🔴 Four things the sweep cannot currently see
+
+1. **An aerial ranks well and is always rejected.** Title tells: `Aerial view`, `View down from
+   an airplane`, a Famartin `YYYY-MM-DD HH MM SS Aerial view …` filename.
+2. **An object close-up passes.** Howard's whole shortlist is licence plates.
+3. **An anaglyph 3D image passes.** Dixon's five are red/cyan and unusable without glasses; a
+   colour-cast check would catch them and there is none.
+4. **A title naming a DIFFERENT county is not read.** Gosper's only option says "Furnas County";
+   two of Greeley's say "Valley County".
+
+⚠ The geographic-spread rule cannot help a county whose whole corpus is one cluster: Box Butte's
+five all come from a single venue, so there was nowhere to spread to.
+
+---
+
+### The seven that wanted another look — the options as they stood
 
 Blaine 31009 (1 option) · Gosper 31073 (1) · Frontier 31063 (2) · Greeley 31077 (4) ·
 Box Butte 31013 (5) · Dixon 31051 (5) · Howard 31093 (5).
