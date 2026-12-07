@@ -15,6 +15,12 @@ vi.mock('../openstates/crosswalk.js', async (orig) => ({
   loadCrosswalk: () => loadCrosswalk(),
 }));
 
+const drainHeld = vi.fn();
+vi.mock('./archive.js', async (orig) => ({
+  ...(await orig<typeof import('./archive.js')>()),
+  drainHeld: (...a: unknown[]) => drainHeld(...a),
+}));
+
 const { runLegiscanRefresh } = await import('./refresh.js');
 
 const ok = (over = {}) => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 2, errors: [], ...over });
@@ -29,6 +35,7 @@ const logged = () => {
 describe('runLegiscanRefresh writes one ops.job_run_log row per run (job-health rule (i))', () => {
   beforeEach(() => {
     importState.mockReset();
+    drainHeld.mockReset().mockResolvedValue({ saved: [], stillHeld: [] });
     loadCrosswalk.mockReset().mockReturnValue([]);
     query.mockReset().mockResolvedValue({ rows: [] });
     process.env.LEGISCAN_API_KEY = 'test';
@@ -99,7 +106,23 @@ describe('runLegiscanRefresh writes one ops.job_run_log row per run (job-health 
   it('an all-saved run logs archive_failed 0 and an empty list', async () => {
     importState.mockImplementation(saves(1, [], () => ok()));
     await runLegiscanRefresh();
-    expect(logged().metrics).toMatchObject({ archive_saved: 3, archive_failed: 0, archive_failed_datasets: [] });
+    expect(logged().metrics).toMatchObject({ archive_saved: 3, archive_held: [], archive_failed: 0, archive_failed_datasets: [] });
+  });
+
+  it('saves the held datasets first, before any state, and logs what it saved and what is still held', async () => {
+    const order: string[] = [];
+    drainHeld.mockImplementation(async () => { order.push('drain'); return { saved: ['US 2199'], stillHeld: ['WA 2037'] }; });
+    importState.mockImplementation(async (_k: string, st: string) => { order.push(st); return ok(); });
+    await runLegiscanRefresh();
+    expect(order).toEqual(['drain', 'CA', 'IN', 'TX']);
+    expect(logged().metrics).toMatchObject({ held_saved: ['US 2199'], held_still: ['WA 2037'] });
+  });
+
+  it('a dry run does not touch the held datasets', async () => {
+    importState.mockResolvedValue(ok());
+    process.env.LEGISCAN_DRY_RUN = '1';
+    await runLegiscanRefresh();
+    expect(drainHeld).not.toHaveBeenCalled();
   });
 
   it('a run-log write that fails does not hide the run\'s own result', async () => {

@@ -2,12 +2,12 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import AdmZip from 'adm-zip';
 
 const legiscanQuery = vi.fn();
-const archiveDataset = vi.fn();
+const saveOrHold = vi.fn();
 vi.mock('../db.js', () => ({ pool: { query: vi.fn() } }));
 vi.mock('./client.js', () => ({ legiscanQuery: (...a: unknown[]) => legiscanQuery(...a) }));
 vi.mock('./archive.js', async (orig) => ({
   ...(await orig<typeof import('./archive.js')>()),
-  archiveDataset: (...a: unknown[]) => archiveDataset(...a),
+  saveOrHold: (...a: unknown[]) => saveOrHold(...a),
 }));
 
 const { openDataset } = await import('./importer.js');
@@ -22,19 +22,20 @@ const zipB64 = () => {
 describe('openDataset records whether the dataset was saved (job-health rule (k))', () => {
   beforeEach(() => {
     legiscanQuery.mockReset().mockResolvedValue({ dataset: { zip: zipB64() } });
-    archiveDataset.mockReset();
+    saveOrHold.mockReset();
   });
 
   it.each([
-    ['failed', 0, ['CA 2171']],
-    ['saved', 1, []],
-    ['already-saved', 1, []],
-    ['skipped-dry-run', 0, []],
-  ])('a %s save is tallied as saved=%i, failed=%j, and the dataset is still read', async (outcome, saved, failed) => {
-    archiveDataset.mockResolvedValue(outcome);
-    const tally = { saved: 0, failed: [] as string[] };
+    ['failed', 0, [], ['CA 2171']],
+    ['held', 0, ['CA 2171'], []],
+    ['saved', 1, [], []],
+    ['already-saved', 1, [], []],
+    ['skipped-dry-run', 0, [], []],
+  ])('a %s save is tallied as saved=%i, held=%j, failed=%j, and the dataset is still read', async (outcome, saved, held, failed) => {
+    saveOrHold.mockResolvedValue(outcome);
+    const tally = { saved: 0, held: [] as string[], failed: [] as string[] };
     const reader = await openDataset('key', ds, { state: 'CA', dryRun: false, tally });
     expect(reader.billIds).toEqual([1]);
-    expect(tally).toEqual({ saved, failed });
+    expect(tally).toEqual({ saved, held, failed });
   });
 });

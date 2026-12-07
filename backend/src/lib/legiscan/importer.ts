@@ -26,7 +26,7 @@ import {
   type DatasetListEntry,
   type SessionLabel,
 } from './helpers.js';
-import { archiveDataset, tallyArchive, type ArchiveTally } from './archive.js';
+import { saveOrHold, tallyArchive, type ArchiveTally } from './archive.js';
 import { pairLegiscanPerson, parseOurSeat, type Chamber, type SeatCandidate } from '../legiscanSeatCheck.js';
 import { familyAgrees } from '../legislatorSeatMatch.js';
 import { legiscanSubjectRows, syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
@@ -312,9 +312,9 @@ export async function openDataset(
     ds.session_id,
   );
   // Keep a copy so research reads ours instead of downloading it again (archive.ts says why).
-  // A failed save never fails the import; it is counted, and job-health names it (rule (k)).
+  // A refused save never fails the import: the ZIP is held in our database for the next run to save (archive.ts).
   if (archive) {
-    const outcome = await archiveDataset(archive.state, ds, zip, { dryRun: archive.dryRun });
+    const outcome = await saveOrHold(archive.state, ds, zip, { dryRun: archive.dryRun });
     if (archive.tally) tallyArchive(archive.tally, archive.state, ds.session_id, outcome);
   }
   const reader = await readDatasetZip(zip);

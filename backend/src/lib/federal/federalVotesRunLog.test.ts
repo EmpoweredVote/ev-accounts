@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 const query = vi.fn();
 const legiscanQuery = vi.fn();
 const isUnchanged = vi.fn();
-const archiveDataset = vi.fn();
+const saveOrHold = vi.fn();
 const lightZip = vi.fn();
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
 vi.mock('../legiscan/client.js', () => ({
@@ -18,7 +18,7 @@ vi.mock('./federalBillsRefresh.js', () => ({ ensureSession: async () => 'session
 vi.mock('./lightZip.js', () => ({ LightZip: class { constructor(b: Buffer) { lightZip(b); } } }));
 vi.mock('../legiscan/archive.js', async (orig) => ({
   ...(await orig<typeof import('../legiscan/archive.js')>()),
-  archiveDataset: (...a: unknown[]) => archiveDataset(...a),
+  saveOrHold: (...a: unknown[]) => saveOrHold(...a),
 }));
 
 const { runFederalVotesRefresh } = await import('./federalVotesRefresh.js');
@@ -38,7 +38,7 @@ describe('runFederalVotesRefresh writes one ops.job_run_log row per run (job-hea
       datasetlist: [{ session_id: 2199, session_name: '119th Congress', special: 0, dataset_hash: '3c8e5cb2cd0a', access_key: 'k' }],
     });
     isUnchanged.mockReset().mockResolvedValue(false);
-    archiveDataset.mockReset();
+    saveOrHold.mockReset();
     lightZip.mockReset().mockImplementation(() => { throw new Error('bad zip'); });
     process.env.LEGISCAN_API_KEY = 'test';
     process.env.FEDERAL_CONGRESS = '119';
@@ -46,12 +46,19 @@ describe('runFederalVotesRefresh writes one ops.job_run_log row per run (job-hea
   });
 
   it('a refused save is logged by dataset even when the run then fails, and the run still throws', async () => {
-    archiveDataset.mockResolvedValue('failed');
+    saveOrHold.mockResolvedValue('failed');
     await expect(runFederalVotesRefresh()).rejects.toThrow(/bad zip/);
     const r = logged();
     expect(r.ok).toBe(false);
     expect(r.metrics).toMatchObject({ congress: 119, archive_saved: 0, archive_failed: 1, archive_failed_datasets: ['US 2199'] });
     expect(r.metrics.error).toMatch(/bad zip/);
+  });
+
+  it('a refused save that was held is logged as held, not failed', async () => {
+    saveOrHold.mockResolvedValue('held');
+    await expect(runFederalVotesRefresh()).rejects.toThrow(/bad zip/);
+    expect(logged().metrics).toMatchObject({ archive_held: ['US 2199'], archive_failed: 0, archive_failed_datasets: [] });
+    expect(saveOrHold.mock.calls[0][0]).toBe('US');
   });
 
   it('an unchanged week logs a row with nothing downloaded and nothing failed', async () => {
@@ -60,7 +67,7 @@ describe('runFederalVotesRefresh writes one ops.job_run_log row per run (job-hea
     const r = logged();
     expect(r.ok).toBe(true);
     expect(r.metrics).toMatchObject({ skipped_unchanged: true, archive_saved: 0, archive_failed: 0, archive_failed_datasets: [] });
-    expect(archiveDataset).not.toHaveBeenCalled();
+    expect(saveOrHold).not.toHaveBeenCalled();
   });
 
   it('a dry run writes no row', async () => {

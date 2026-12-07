@@ -151,6 +151,51 @@ class FromProductionArchive(unittest.TestCase):
         self.assertIsNone(out)
 
 
+class ToProductionArchive(unittest.TestCase):
+    """A dataset research downloads from LegiScan is saved to the bucket, so nobody downloads that version again."""
+
+    def run_with(self, response, size=10):
+        m = load()
+        seen = []
+
+        def urlopen(req, timeout=None):
+            seen.append(req)
+            if isinstance(response, Exception):
+                raise response
+            return io.BytesIO(response)
+
+        data = b'PK\x03\x04' + b'x' * (size - 4)
+        with mock.patch.object(m, 'env_value', lambda n: 'https://x.supabase.co' if n == 'SUPABASE_URL' else 'k'), \
+                mock.patch.object(m.urllib.request, 'urlopen', urlopen):
+            return m.to_production_archive('WA', 2037, 'abc123', data), seen, m
+
+    def test_saves_the_zip_under_the_jobs_path(self):
+        out, seen, _ = self.run_with(b'{"Key":"legiscan-datasets/WA/2037/abc123.zip"}')
+        self.assertEqual(out, 'saved')
+        self.assertEqual(len(seen), 1)
+        req = seen[0]
+        self.assertEqual(req.get_method(), 'POST')
+        self.assertTrue(req.full_url.endswith('/storage/v1/object/legiscan-datasets/WA/2037/abc123.zip'))
+        self.assertEqual(req.get_header('Content-type'), 'application/zip')
+        self.assertEqual(req.get_header('X-upsert'), 'false')
+        self.assertEqual(req.get_header('Authorization'), 'Bearer k')
+
+    def test_an_existing_object_is_already_saved(self):
+        err = urllib.error.HTTPError('u', 409, 'Conflict', {}, io.BytesIO(b'{"error":"Duplicate","message":"The resource already exists"}'))
+        self.assertEqual(self.run_with(err)[0], 'already-saved')
+
+    def test_a_refusal_or_network_error_never_raises(self):
+        err = urllib.error.HTTPError('u', 413, 'Payload Too Large', {}, io.BytesIO(b'too large'))
+        self.assertEqual(self.run_with(err)[0], 'failed')
+        self.assertEqual(self.run_with(OSError('network down'))[0], 'failed')
+
+    def test_a_zip_over_the_limit_is_not_sent(self):
+        m = load()
+        out, seen, _ = self.run_with(b'', size=m.COMPACT_ABOVE_BYTES + 1)
+        self.assertEqual(out, 'too-big')
+        self.assertEqual(seen, [])
+
+
 class Api(unittest.TestCase):
     def test_every_call_goes_through_the_counted_gate(self):
         m = load()

@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  archiveRunFrom, evaluate, FEC_COVERAGE_MIN_SHARE, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
+  archiveBacklog, evaluate, FEC_COVERAGE_MIN_SHARE, HOLD_CAP_BYTES, type ArchiveGap, type HeldDataset, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
 } from './jobHealthRules.js';
 
 const now = new Date('2026-10-26T13:00:00Z');
@@ -397,43 +397,59 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
   });
 });
 
-describe('rule (k): datasets the weekly job downloaded but could not save to legiscan-datasets', () => {
-  const dec6 = new Date('2026-12-06T14:40:00Z');
-  const run = (metrics: Record<string, unknown>, job = 'legiscan') => archiveRunFrom(job, dec6, metrics);
+describe('rule (k): dataset copies missing from the legiscan-datasets bucket (ops.legiscan_archive_gaps, CA_0576)', () => {
+  // now = 2026-10-26T13:00Z in this file; ARCHIVE_SINCE is 2026-11-13, so these tests use their own clock.
+  const now2 = new Date('2026-12-08T12:00:00Z');
+  const base2 = { ...base, now: now2 };
+  const gap = (over: Partial<ArchiveGap> = {}): ArchiveGap => ({
+    jurisdiction: 'federal', sessionId: 2199, hash: '3c8e5cb2cd0a', importedAt: new Date('2026-12-06T14:27:41Z'), held: false, ...over,
+  });
+  const heldRow = (over: Partial<HeldDataset> = {}): HeldDataset => ({
+    state: 'US', sessionId: 2199, hash: '3c8e5cb2cd0a', heldAt: new Date('2026-12-06T14:20:00Z'), attempts: 0,
+    lastError: '413: Payload too large', bytes: 66_000_000, ...over,
+  });
 
-  it('a run with one refused save raises exactly one problem, naming the dataset and the run', () => {
-    const r = run({ archive_saved: 0, archive_failed: 1, archive_failed_datasets: ['US 2199'] }, 'federal-votes');
-    const problems = evaluate({ ...base, archiveRuns: [r] });
+  it('a recent copy that was lost (not held) raises exactly one problem naming the dataset', () => {
+    const problems = evaluate({ ...base2, archiveGaps: [gap()] });
     expect(problems).toHaveLength(1);
-    expect(problems[0].job).toBe('ev-jobs-legiscan (federal-votes)');
+    expect(problems[0].job).toBe('ev-jobs-legiscan (dataset copies)');
+    expect(problems[0].what).toMatch(/federal session 2199/);
+    expect(problems[0].what).toMatch(/not held/);
+    expect(problems[0].since).toEqual(new Date('2026-12-06T14:27:41Z'));
+  });
+
+  it('no gaps and an empty hold raise none', () => {
+    expect(evaluate({ ...base2, archiveGaps: [], archiveHeld: [] })).toEqual([]);
+  });
+
+  it('a gap that is held and not yet retried raises none: the next run saves it', () => {
+    expect(evaluate({ ...base2, archiveGaps: [gap({ held: true })], archiveHeld: [heldRow()] })).toEqual([]);
+  });
+
+  it('a held dataset refused again on retry raises one problem with the reason', () => {
+    const problems = evaluate({ ...base2, archiveGaps: [gap({ held: true })], archiveHeld: [heldRow({ attempts: 2, lastError: '413: still too large' })] });
+    expect(problems).toHaveLength(1);
     expect(problems[0].what).toMatch(/US 2199/);
-    expect(problems[0].what).toMatch(/1 of 1 downloaded/);
-    expect(problems[0].since).toEqual(dec6);
+    expect(problems[0].what).toMatch(/2 retries/);
+    expect(problems[0].what).toMatch(/still too large/);
   });
 
-  it('an all-saved run raises none, and the rule read its counts', () => {
-    const r = run({ archive_saved: 3, archive_failed: 0, archive_failed_datasets: [] });
-    expect(r).toMatchObject({ saved: 3, failed: [], failedCount: 0 });
-    expect(evaluate({ ...base, archiveRuns: [r] })).toEqual([]);
+  it('a lost copy older than the alert window, or imported before saving began, is backlog: no problem, but counted', () => {
+    const old = gap({ importedAt: new Date('2026-11-20T14:00:00Z') });
+    const pre = gap({ sessionId: 2008, importedAt: new Date('2026-10-08T00:00:00Z') });
+    expect(evaluate({ ...base2, archiveGaps: [old, pre] })).toEqual([]);
+    expect(archiveBacklog([old, pre, gap(), gap({ held: true })], now2)).toBe(2);
   });
 
-  it('one problem per failed dataset, across both jobs', () => {
-    const state = run({ archive_saved: 40, archive_failed: 2, archive_failed_datasets: ['CA 2171', 'TX 2190'] });
-    const fed = run({ archive_saved: 1, archive_failed: 0, archive_failed_datasets: [] }, 'federal-votes');
-    const problems = evaluate({ ...base, archiveRuns: [state, fed] });
-    expect(problems.map((p) => p.job)).toEqual(['ev-jobs-legiscan', 'ev-jobs-legiscan']);
-    expect(problems.map((p) => p.what.match(/[A-Z]{2} \d+/)?.[0])).toEqual(['CA 2171', 'TX 2190']);
-    expect(problems[0].what).toMatch(/2 of 42 downloaded/);
+  it('a hold near its cap raises one problem', () => {
+    const problems = evaluate({ ...base2, archiveHeld: [heldRow({ bytes: Math.ceil(HOLD_CAP_BYTES * 0.8) })] });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].what).toMatch(/cap/);
   });
 
-  it('a count larger than the named list still alerts for the unnamed ones', () => {
-    const problems = evaluate({ ...base, archiveRuns: [run({ archive_saved: 0, archive_failed: 2, archive_failed_datasets: ['WA 2166'] })] });
-    expect(problems).toHaveLength(2);
-    expect(problems[1].what).toMatch(/1 more dataset/);
-  });
-
-  it('a row written before saves were counted (no archive keys) raises nothing', () => {
-    expect(evaluate({ ...base, archiveRuns: [run({ states: 40, loaded: 40 })] })).toEqual([]);
-    expect(evaluate({ ...base, archiveRuns: [] })).toEqual([]);
+  it('a check that could not run is itself a problem, never a silent pass', () => {
+    const problems = evaluate({ ...base2, archiveCheckError: 'function ops.legiscan_archive_gaps() does not exist' });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].what).toMatch(/could not check/);
   });
 });
