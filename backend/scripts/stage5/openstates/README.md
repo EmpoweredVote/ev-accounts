@@ -79,6 +79,17 @@ cannot undo it (Open States seats Carl Perry in the Senate from 2019; he sat in 
 each move, lists them in `.openstates.json` under `person_overrides_applied`, names an entry that moved nothing, and
 stops on an entry naming a person the extract does not hold. Tests: `test_convert_person_override.py`.
 
+The database loader for the dump (`scripts/bill-history/openstates-import.ts`) reads the dump's own person ids and
+would skip these rows. So that it keeps them, with the same rules, run
+`convert.py <extract> --override-routes <file>`: it writes, by Open States row id, every dump vote and sponsorship an
+entry moves (label or person form, through the other-chamber rule and roll calls filed under the whole legislature
+alike), and stops without writing a dataset folder or touching the registry. Rows the other rules (roster, bridge)
+settle are not listed: the database never links by name. Pass the file to the importer as `--override-routes <file>`;
+it refuses a file written for another extract or other `name_overrides.json` bytes, and a row the extract ties to
+someone else. Re-run it after every change to `name_overrides.json`. Measured on South Dakota 2017–2026 (2026-12-07):
+8,545 member votes and 1,580 sponsorships kept that were skipped before. Tests:
+`test_convert_override_routes.py`, `src/lib/openstates/overrideRoutes.test.ts`.
+
 ## A session whose roll calls the dump does not hold
 
 A dump can hold a session's bills and none of its roll calls. Utah's 2025 General Session is one: 959 bills and 0

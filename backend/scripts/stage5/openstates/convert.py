@@ -45,6 +45,10 @@ ap.add_argument("--legiscan-root", default=None)
 ap.add_argument("--sessions", default="")
 ap.add_argument("--labels-only", action="store_true",
                 help="write supplements/<ST>/<session>.labels.json (how each printed voter label is linked, for the database loader, task 5.b) and stop: no dataset folder and no id registry is written")
+ap.add_argument("--override-routes", default=None, metavar="FILE",
+                help="write FILE: each row of the dump (member vote, sponsorship) that name_overrides.json moves to another "
+                     "person, by its Open States row id, for the Open States importer (task ID-8 step 6), and stop: no dataset "
+                     "folder and no id registry is written")
 a = ap.parse_args()
 X = os.path.abspath(a.extract)
 # <work>/extracts/<YYYY-MM>/<st>: the work folder is three levels up from the extract
@@ -128,6 +132,9 @@ pvotes = collections.defaultdict(list)
 for r in rows("personvote"):
     if r["vote_event_id"] in events:
         pvotes[r["vote_event_id"]].append(r)
+# The dump's own roll calls as read, before a legislature's record replaces or drops any (South Dakota, Ohio below):
+# --override-routes speaks for every dump row, since the Open States importer loads them all.
+DUMP_EVENTS = {eid: (e, list(vsrc.get(eid, [])), list(pvotes.get(eid, []))) for eid, e in events.items()}
 # What a state's roll-call link says that its Open States rows get wrong or leave out (Utah, 2026-11-15):
 #  - "chamber": Utah's rows are filed under the BILL's chamber (2019 on) or under the whole legislature (2017-18),
 #    never the chamber that voted; the link's house=H|S is the chamber that voted.
@@ -1110,6 +1117,96 @@ def sha256_of(path):
     return hashlib.sha256(open(path, "rb").read()).hexdigest() if os.path.exists(path) else None
 
 
+def choose_person(sid, pid, name, ch, vote=False, stats=None):
+    """The person convert.py puts on one row: a member vote (vote=True), or a sponsorship or committee vote, given the
+    person Open States tied it to (pid, or None), the printed name and the chamber. Returns (person id or None, how
+    name_overrides.json chose it: "label", "person" or None). The one place these rules live: the dataset folders
+    and --override-routes both read it. Counts into `stats` (and PERSON_SWAPPED) only when `stats` is given."""
+    count = stats is not None
+    stats = stats if count else collections.Counter()
+    how = None
+    if pid and vote and seated_in(pid, sid, ch) is False:
+        # a roll-call link to someone seated in the other chamber is wrong (TN 113); match by name instead
+        stats["voter_link_other_chamber_redone"] += 1
+        pid = None
+    if not pid:
+        pid, kind = resolve_kind(sid, ch, name)
+        how = "label" if kind == "override" else None
+        if not pid and not vote:
+            # A sponsor row or a committee vote carries the BILL's chamber, not the member's (Utah: a Senate
+            # floor sponsor of a House bill; a senator on a joint committee). Look in the other chambers, and
+            # take the person only when exactly one fits across all of them.
+            other = collections.defaultdict(set)
+            for c in ("H", "A", "S"):
+                if c != ch:
+                    p_, k_ = resolve_kind(sid, c, name)
+                    if p_:
+                        other[p_].add(k_)
+            if len(other) == 1:
+                pid, kinds = next(iter(other.items()))
+                how = "label" if "override" in kinds else None
+                stats["name_resolved_in_other_chamber"] += 1
+        if pid:
+            stats["name_only_resolved"] += 1
+    swapped = person_override(sid, pid, ("vote" if vote else "sponsor or committee vote") if count else None)
+    if swapped != pid:
+        stats["person_override_applied"] += 1
+        pid, how = swapped, "person"
+    return pid, how
+
+
+def is_committee(eid):
+    """A committee's vote: it says nothing about the member's chamber (a joint committee seats both). TN files committee
+    votes under the chamber, with the committee named before a colon in the motion ("HOUSE JUDICIARY COMMITTEE: ...")."""
+    org = orgs.get(events[eid]["organization_id"], {})
+    return (org.get("classification") == "committee" or bool(COMMITTEE_MOTION.match(events[eid]["motion_text"] or ""))
+            or event_committee_link(eid))
+
+
+if a.override_routes:
+    # Task ID-8 step 6. The Open States importer (scripts/bill-history/openstates-import.ts) loads the dump's rows by the
+    # person Open States tied each to, and skips a row with none. This lists, by Open States row id, every dump row
+    # whose person name_overrides.json decides here, so the importer keeps it under that person with the same rules
+    # (choose_person): a label entry for a voter or sponsor with no person id (or a voter seated in the other chamber),
+    # a person entry for one tied to the wrong person. Rows the other rules (roster, bridge, ...) move are NOT listed:
+    # the database never links by name (ADR 0010 § 5). A roll call the legislature's record replaces is read as the
+    # dump has it (the importer loads it). South Dakota bills whose sponsors convert.py takes from the bill's text:
+    # the dump's sponsor rows are read with their own name and the bill's chamber.
+    for eid, (e, vs, pv) in DUMP_EVENTS.items():
+        if eid not in events:
+            events[eid], vsrc[eid], pvotes[eid] = e, vs, pv
+    out = {"votes": {}, "sponsorships": {}}
+    n = collections.Counter()
+    for eid in DUMP_EVENTS:
+        sid, ch = events[eid]["legislative_session_id"], event_chamber(eid)
+        if want and sessions[sid]["identifier"] not in want:
+            continue
+        vote = not is_committee(eid)
+        for v in pvotes[eid]:
+            pid, how = choose_person(sid, v["voter_id"], v["voter_name"], ch, vote)
+            if how and pid != v["voter_id"]:
+                out["votes"][v["id"]] = {"session": sessions[sid]["identifier"], "from": v["voter_id"], "to": pid, "by": how}
+                n[("votes", how)] += 1
+    for bid, b in bills.items():
+        sid = b["legislative_session_id"]
+        num = bnum(b["identifier"])
+        body = chamber_of(b["from_organization_id"]) or (num[:1] if num[:1] in "HSA" else "")
+        for sp in by_bill[bid]["billsponsorship"]:
+            if sp["entity_type"] != "person":
+                continue
+            pid, how = choose_person(sid, sp["person_id"], sp["name"], body)
+            if how and pid != sp["person_id"]:
+                out["sponsorships"][sp["id"]] = {"session": sessions[sid]["identifier"], "from": sp["person_id"], "to": pid, "by": how}
+                n[("sponsorships", how)] += 1
+    counts = {f"{k} by {h}": c for (k, h), c in sorted(n.items())}
+    json.dump({"state": ST, "extract": os.path.relpath(X, WORK), "extract_meta": {"dump": meta.get("dump"), "extracted_at": meta.get("extracted_at")},
+               "name_overrides_sha256": sha256_of(OVR_PATH), "sessions": sorted(want) or None,
+               "written_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+               "counts": counts, **out}, open(a.override_routes, "w"), indent=1, ensure_ascii=False)
+    print(f"--override-routes: {a.override_routes}: " + (", ".join(f"{k} {v}" for k, v in counts.items()) or "no row moved"), flush=True)
+    sys.exit(0)
+
+
 if a.labels_only:
     written = 0
     for f in sorted(glob.glob(os.path.join(WORK, "supplements", ST, "*.json"))):
@@ -1193,26 +1290,7 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
     vch = collections.defaultdict(collections.Counter)  # people_id -> chamber counts from roll calls
 
     def person_for(pid, name, ch, vote=False):
-        if pid and vote and seated_in(pid, sid, ch) is False:
-            # a roll-call link to someone seated in the other chamber is wrong (TN 113); match by name instead
-            stats["voter_link_other_chamber_redone"] += 1
-            pid = None
-        if not pid:
-            pid = resolve(sid, ch, name)
-            if not pid and not vote:
-                # A sponsor row or a committee vote carries the BILL's chamber, not the member's (Utah: a Senate
-                # floor sponsor of a House bill; a senator on a joint committee). Look in the other chambers, and
-                # take the person only when exactly one fits across all of them.
-                other = {resolve(sid, c, name) for c in ("H", "A", "S") if c != ch} - {None}
-                if len(other) == 1:
-                    pid = next(iter(other))
-                    stats["name_resolved_in_other_chamber"] += 1
-            if pid:
-                stats["name_only_resolved"] += 1
-        swapped = person_override(sid, pid, "vote" if vote else "sponsor or committee vote")
-        if swapped != pid:
-            stats["person_override_applied"] += 1
-            pid = swapped
+        pid, _ = choose_person(sid, pid, name, ch, vote, stats)
         if pid and pid in persons:
             pj = person_json(pid, sess, ch)
         else:
@@ -1348,10 +1426,7 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
             e = events[eid]
             ch = event_chamber(eid)
             org = orgs.get(e["organization_id"], {})
-            # TN files committee votes under the chamber, with the committee named before a colon in the motion
-            # ("HOUSE JUDICIARY COMMITTEE: ..."); floor votes read "FLOOR VOTE: ...".
-            committee = (org.get("classification") == "committee" or bool(COMMITTEE_MOTION.match(e["motion_text"] or ""))
-                         or event_committee_link(eid))
+            committee = is_committee(eid)
             rc_id = rid("roll_call", eid)
             mv, tally = [], collections.Counter()
             for v in pvotes[eid]:

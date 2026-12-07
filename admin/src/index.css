@@ -55,7 +55,17 @@
      - a background on the same line can belong to a CHILD (a status dot inside a label);
      - a ternary's two dressings are two surfaces, not one.
    ▶ Read the element tree with a parser, not the file with a regex. Three attempts to patch
-   the text search each moved the error somewhere new. */
+   the text search each moved the error somewhere new.
+
+   🔴🔴 AND A COLOUR CLASS DOES NOT HAVE TO BE IN A className TO REACH THE SCREEN. The admin
+   dashboard passes one as a PROP — <StatCard color="text-gray-900" /> — and renders it inside a
+   card that is `bg-white dark:bg-gray-900`. Every scan in #1916 and #1918 read className
+   attributes, so all eight were invisible to the measurement, and one of them was invisible on
+   the page: gray-900 on gray-900, 1.00:1, a number nobody could read. The same blind spot
+   covers class strings kept in lookup tables (`TIER_BADGE`, `STATUS_CHIP`).
+   ▶ The only reading with no blind spot is the rendered page. Measure the DOM, in both themes,
+     with transitions disabled — a colour read straight after a theme switch is a frame of the
+     ANIMATION, which made a correct sidebar look like 23 failures. */
 
 /* 🔴🔴 A `hover:text-*` IS A SECOND FOREGROUND ON A SECOND SURFACE, AND NEITHER HALF CARRIES
    OVER FROM THE RESTING STATE. Of the 47 hover text colours in this app, 11 failed and the

@@ -1,0 +1,119 @@
+/**
+ * Task ID-8 step 6: the Open States importer keeps the rows name_overrides.json moves, by reading the list
+ * `convert.py --override-routes` writes (convert.py's own rules; no second copy here).
+ */
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { describe, expect, it } from 'vitest';
+import { planOpenStatesImport, type PlanOptions } from './billHistory.js';
+import { parseCrosswalk } from './crosswalk.js';
+import { readOverrideRoutes, type OverrideRoutes } from './overrideRoutes.js';
+
+const FIXTURE = path.join(path.dirname(fileURLToPath(import.meta.url)), '__fixtures__', 'mini');
+const CROSSWALK = [
+  'state\topenstates_identifier\tclassification\tstart_year\tend_year\tlegiscan_session_id\theld_by\tnote',
+  'WA\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t',
+].join('\n');
+// A by seat, C a name row only, D and E by seat (the members the overrides name). X has no row.
+const MAP_ROWS = [
+  { id_value: 'ocd-person/A', pid: 'pol-A', match_method: 'seat' },
+  { id_value: 'ocd-person/B', pid: 'pol-B', match_method: 'id_crosswalk' },
+  { id_value: 'ocd-person/C', pid: 'pol-C', match_method: 'name' },
+  { id_value: 'ocd-person/D', pid: 'pol-D', match_method: 'seat' },
+  { id_value: 'ocd-person/E', pid: 'pol-E', match_method: 'seat' },
+];
+const query: PlanOptions['query'] = async (sql, params) => {
+  if (sql.includes('legislative_sessions')) return { rows: [] };
+  if (sql.includes('legislative_politician_id_map')) {
+    const wanted = new Set(params[1] as string[]);
+    return { rows: MAP_ROWS.filter((r) => wanted.has(r.id_value)) };
+  }
+  throw new Error(`unexpected query: ${sql}`);
+};
+const plan = async (routes?: OverrideRoutes) => (await planOpenStatesImport({
+  state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query, routes,
+}))[0];
+
+// p4: "Alpha" with no person id -> D (a label entry). p5: Carter, a name row only -> E (a person entry).
+// sp4 / sp2: Xavier, not held, on SB 5002 (primary) and HB 1001 (cosponsor) -> D (a person entry).
+const ROUTES: OverrideRoutes = {
+  votes: {
+    p4: { session: '2019-2020', from: null, to: 'ocd-person/D', by: 'label' },
+    p5: { session: '2019-2020', from: 'ocd-person/C', to: 'ocd-person/E', by: 'person' },
+  },
+  sponsorships: {
+    sp4: { session: '2019-2020', from: 'ocd-person/X', to: 'ocd-person/D', by: 'person' },
+    sp2: { session: '2019-2020', from: 'ocd-person/X', to: 'ocd-person/D', by: 'person' },
+  },
+};
+
+describe('the importer applies convert.py --override-routes', () => {
+  it('keeps each routed row under the member, and the skip counts fall by exactly those rows', async () => {
+    const before = await plan();
+    const after = await plan(ROUTES);
+    expect(before.counts.votesSkipped).toEqual({ not_held: 1, name_only: 1, two_people: 0, no_person_id: 1 });
+    expect(after.counts.votesSkipped).toEqual({ not_held: 1, name_only: 0, two_people: 0, no_person_id: 0 });
+    expect(before.counts.sponsorshipsSkipped).toEqual({ not_held: 2, name_only: 0, two_people: 0, no_person_id: 0, organization: 1 });
+    expect(after.counts.sponsorshipsSkipped).toEqual({ not_held: 0, name_only: 0, two_people: 0, no_person_id: 0, organization: 1 });
+    expect(after.counts.memberVotes).toBe(before.counts.memberVotes + 2);
+    expect(after.counts.overrideRoutes).toEqual({ votes: 2, sponsorships: 2 });
+    expect(before.counts.overrideRoutes).toEqual({ votes: 0, sponsorships: 0 });
+    const v1 = after.votes.filter((v) => v.externalVoteId === 'ocd-vote/v1').map((v) => `${v.politicianId} ${v.position}`).sort();
+    expect(v1).toContain('pol-D yea');
+    expect(v1).toContain('pol-E absent');
+    const sb = after.bills.find((b) => b.externalId === 'ocd-bill/b2')!;
+    expect(sb.sponsorId).toBe('pol-D');
+    expect(after.bills.find((b) => b.externalId === 'ocd-bill/b1')!.cosponsorIds).toContain('pol-D');
+  });
+
+  it('refuses a route whose row the extract ties to another person (a file for another extract)', async () => {
+    const bad = { ...ROUTES, votes: { ...ROUTES.votes, p5: { ...ROUTES.votes.p5, from: 'ocd-person/Z' } } };
+    await expect(plan(bad)).rejects.toThrow(/p5.*ocd-person\/Z.*ocd-person\/C/);
+  });
+
+  it('refuses a route for a planned session whose row the extract does not hold', async () => {
+    const bad = { ...ROUTES, votes: { ...ROUTES.votes, gone: { session: '2019-2020', from: null, to: 'ocd-person/D', by: 'label' as const } } };
+    await expect(plan(bad)).rejects.toThrow(/gone/);
+  });
+});
+
+describe('readOverrideRoutes', () => {
+  const setup = () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'routes-'));
+    const extract = path.join(dir, 'extracts', '2026-11', 'wa');
+    fs.mkdirSync(extract, { recursive: true });
+    fs.writeFileSync(path.join(extract, 'extract.json'), JSON.stringify({ dump: 'd', extracted_at: '2026-11-15T00:00:00+00:00' }));
+    const overrides = path.join(dir, 'name_overrides.json');
+    fs.writeFileSync(overrides, '{"WA:2019-2020:H:Alpha": "ocd-person/D"}');
+    const sha = crypto.createHash('sha256').update(fs.readFileSync(overrides)).digest('hex');
+    const file = path.join(dir, 'routes.json');
+    const write = (o: object) => fs.writeFileSync(file, JSON.stringify({
+      state: 'WA', extract_meta: { dump: 'd', extracted_at: '2026-11-15T00:00:00+00:00' }, name_overrides_sha256: sha, ...ROUTES, ...o,
+    }));
+    return { extract, overrides, file, write };
+  };
+
+  it('reads a file written for this extract and these overrides', () => {
+    const s = setup();
+    s.write({});
+    expect(readOverrideRoutes(s.file, 'WA', s.extract, s.overrides).votes.p4.to).toBe('ocd-person/D');
+  });
+
+  it('refuses a file written for other name_overrides.json bytes', () => {
+    const s = setup();
+    s.write({});
+    fs.appendFileSync(s.overrides, ' ');
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/name_overrides\.json/);
+  });
+
+  it('refuses a file written for another extract or state', () => {
+    const s = setup();
+    s.write({ extract_meta: { dump: 'd', extracted_at: '2026-10-01T00:00:00+00:00' } });
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/extract/);
+    s.write({ state: 'SD' });
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/SD/);
+  });
+});
