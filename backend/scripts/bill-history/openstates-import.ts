@@ -34,6 +34,11 @@
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *
+ * One roll call listed several times (src/lib/openstates/rollCallCopies.ts): the roll calls
+ * backend/data/bill-history/roll-call-copies.tsv lists as a copy are never planned. Every other group of roll calls that
+ * agree on bill, date, chamber, motion, totals and voters is printed; --apply is refused while a group whose rows came
+ * from several scrapes (a probable copy, Ohio 135th) is undecided. Check it on the legislature's record and add a row.
+ *
  * Reads the database for the session list of the state and the `openstates` rows of
  * essentials.legislative_politician_id_map (both small); with --apply, also each written session by session_id
  * (idx_leg_bills_session, idx_leg_votes_session), and its subjects and queue rows by bill_id (primary keys).
@@ -47,6 +52,7 @@ import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates/billHistory.js';
 import { readOverrideRoutes, type OverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
 import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
+import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
@@ -83,7 +89,7 @@ let plans: SessionPlan[];
 try {
   const overridesFile = path.resolve(extract, '..', '..', '..', 'name_overrides.json');
   const routes: OverrideRoutes | undefined = routesFile ? readOverrideRoutes(routesFile, state, path.resolve(extract), overridesFile) : undefined;
-  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld, routes });
+  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld, routes, copies: loadCopies() });
 } catch (err) {
   await pool.end();
   throw err;
@@ -135,6 +141,12 @@ for (const p of plans) {
   console.log(`  roll calls left out: no held voter ${n(c.rollCallsNoHeldVoter)} · no bill ${n(c.rollCallsNoBill)} · bill in another session ${n(c.rollCallsOtherSession)} · bills with several primary sponsors ${n(c.billsSeveralPrimaries)}`);
   const x = cc.get(p.identifier);
   if (x) console.log(`  cross-check, convert.py folder: bills ${n(x.bills ?? 0)} · roll calls ${n(x.rollcalls ?? 0)} · member votes ${n(x.member_votes ?? 0)} (every voter, held or not)`);
+  const cp = p.copies;
+  if (cp) {
+    const open = cp.candidates.filter((g) => g.undecided.length);
+    console.log(`  one roll call listed twice (roll-call-copies.tsv): copies left out ${n(cp.dropped)} (${n(cp.votesDropped)} member votes) · undecided groups ${n(open.length)}, from several scrapes ${n(open.filter((g) => g.severalScrapes).length)}`);
+    for (const g of open.filter((x) => x.severalScrapes).slice(0, 5)) console.log(`    probable copy, undecided: ${g.ids.join(', ')}`);
+  }
   const top = p.unmatched.slice(0, 5).map((u) => `${u.name} (${u.reason}, ${u.votes} votes)`).join('; ');
   if (top) console.log(`  most-skipped unmatched: ${top}`);
 }
@@ -264,6 +276,14 @@ async function subjectsOnlyPlans(): Promise<boolean> {
 }
 
 let exitCode = 0;
+const probable = plans.flatMap((p) => (p.copies?.candidates ?? []).filter((g) => g.severalScrapes && g.undecided.length).map((g) => `${p.identifier}: ${g.ids.join(', ')}`));
+if (apply && probable.length) {
+  console.error(`\nrefused: ${probable.length} group(s) of roll calls from several scrapes are undecided (probable copies; each would count twice). ` +
+    'Check them on the legislature\'s record and add them to backend/data/bill-history/roll-call-copies.tsv (copy or real).');
+  for (const x of probable.slice(0, 10)) console.error(`  ${x}`);
+  await pool.end();
+  process.exit(1);
+}
 try {
   if (apply) exitCode = (await applyPlans()) ? 0 : 1;
   else if (subjectsOnly) exitCode = (await subjectsOnlyPlans()) ? 0 : 1;

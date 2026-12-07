@@ -26,6 +26,7 @@ import path from 'node:path';
 import { readCopyTsv } from './copyTsv.js';
 import type { CrosswalkRow } from './crosswalk.js';
 import type { OverrideRoutes } from './overrideRoutes.js';
+import { copyCandidates, sameVoters, sessionCopies, undecided, type CopyCandidateGroup, type CopyDecision } from './rollCallCopies.js';
 import { resolveMemberIds } from '../memberIds.js';
 import { STATE_NAMES, jurisdictionFor, normalizeVoteCast, parseIsoDate } from '../legiscan/helpers.js';
 
@@ -39,7 +40,8 @@ export const TABLES = {
   billaction: ['bill_id', 'date', 'classification'],
   billsource: ['bill_id', 'url'],
   billsponsorship: ['id', 'bill_id', 'name', 'entity_type', 'primary', 'person_id'],
-  voteevent: ['id', 'motion_text', 'start_date', 'result', 'bill_id', 'legislative_session_id', 'organization_id'],
+  /** created_at: which scrape wrote the row (rollCallCopies.ts: a roll call listed by several scrapes). */
+  voteevent: ['id', 'motion_text', 'start_date', 'result', 'bill_id', 'legislative_session_id', 'organization_id', 'created_at'],
   /** Chambers only: a roll call's organization_id names its chamber (lower | upper). */
   organization: ['id', 'classification'],
   votecount: ['vote_event_id', 'option', 'value'],
@@ -146,6 +148,12 @@ export interface SessionPlan {
   votes: VotePlan[];
   counts: SessionCounts;
   unmatched: UnmatchedPerson[];
+  /**
+   * One roll call listed several times (rollCallCopies.ts). `dropped`: roll calls roll-call-copies.tsv lists as a copy,
+   * never written; `votesDropped`: the member votes of held people they carried. `candidates`: every group of roll calls
+   * that agree on bill, date, chamber, motion, totals and voters, with the pairs the file has not decided.
+   */
+  copies?: { dropped: number; votesDropped: number; candidates: Array<CopyCandidateGroup & { undecided: string[] }> };
 }
 
 export interface PlanOptions {
@@ -164,6 +172,8 @@ export interface PlanOptions {
   includeHeld?: boolean;
   /** The rows name_overrides.json moves, from `convert.py --override-routes` (overrideRoutes.ts). */
   routes?: OverrideRoutes;
+  /** Decisions of backend/data/bill-history/roll-call-copies.tsv (rollCallCopies.ts loadCopies). A listed copy is never planned. */
+  copies?: CopyDecision[];
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -173,6 +183,39 @@ const emptyCounts = (): SessionCounts => ({
   billsSeveralPrimaries: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
   overrideRoutes: { votes: 0, sponsorships: 0 },
 });
+
+/** A voter as the copy test compares them: first and last word of the name (a middle initial or suffix dropped). */
+export function voterKey(name: string): string {
+  const t = name.toLowerCase().replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w.length > 1 && !['jr', 'sr', 'ii', 'iii', 'iv'].includes(w));
+  return t.length ? `${t[0]} ${t[t.length - 1]}` : name;
+}
+
+interface CopyEvent { plan: SessionPlan; billId: string; date: string | null; org: string; motion: string; allCounts: string[]; voters: Map<string, string>; createdAt: number | null }
+const copyKey = (e: CopyEvent) => [e.billId, e.date, e.org, e.motion, [...e.allCounts].sort().join(',')].join('|');
+
+/**
+ * Apply roll-call-copies.tsv to the planned sessions and list the candidates (rollCallCopies.ts). Returns the ids of
+ * the roll calls not to write. Refuses a listed copy (or its kept roll call) this extract does not hold in that
+ * session, and a listed copy that is not the same roll call as the one it names (key and voters).
+ */
+function planCopies(state: string, plans: SessionPlan[], events: Map<string, CopyEvent>, decisions: CopyDecision[]): Set<string> {
+  const dropped = new Set<string>();
+  for (const plan of plans) {
+    if (plan.status !== 'load') continue;
+    const decided = sessionCopies(decisions, state, 'openstates', plan.identifier);
+    const mine = [...events].filter(([, e]) => e.plan === plan);
+    const byId = new Map(mine);
+    for (const [copy, kept] of decided.copies) {
+      const c = byId.get(copy), k = byId.get(kept);
+      if (!c || !k) throw new Error(`roll-call-copies: ${state} ${plan.identifier}: this extract does not hold ${!c ? copy : kept}`);
+      if (copyKey(c) !== copyKey(k) || !sameVoters(c.voters, k.voters)) throw new Error(`roll-call-copies: ${copy} is not the same roll call as ${kept} (bill, date, chamber, motion, totals or voters differ)`);
+      dropped.add(copy);
+    }
+    const groups = copyCandidates(mine.map(([id, e]) => ({ id, key: copyKey(e), voters: e.voters, createdAt: e.createdAt })));
+    plan.copies = { dropped: decided.copies.size, votesDropped: 0, candidates: groups.map((g) => ({ ...g, undecided: undecided(g, decided) })) };
+  }
+  return dropped;
+}
 
 /** The sessions `before-legiscan` means: Open States rows from FIRST_YEAR that start before the first LegiScan-held one. */
 export function sessionsBeforeLegiscan(rows: CrosswalkRow[], state: string): string[] {
@@ -392,7 +435,11 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   }
 
   // --- Roll calls of the sessions to load.
-  interface EventWork { plan: SessionPlan; billId: string; motion: string; date: string | null; result: string; chamber: string | null; yes: number; no: number }
+  interface EventWork {
+    plan: SessionPlan; billId: string; motion: string; date: string | null; result: string; chamber: string | null; yes: number; no: number;
+    /** For the copy test (rollCallCopies.ts): organization, every count, every voter by name, the scrape time. */
+    org: string; allCounts: string[]; voters: Map<string, string>; createdAt: number | null;
+  }
   const chambers = new Map<string, string>();
   for await (const r of rows('organization')) if (r.classification === 'lower' || r.classification === 'upper') chambers.set(r.id!, r.classification);
   const events = new Map<string, EventWork>();
@@ -402,18 +449,26 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     const b = r.bill_id ? bills.get(r.bill_id) : undefined;
     if (!r.bill_id) { plan.counts.rollCallsNoBill++; continue; }
     if (!b || b.plan !== plan) { plan.counts.rollCallsOtherSession++; continue; }
-    events.set(r.id!, { plan, billId: r.bill_id, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), chamber: (r.organization_id && chambers.get(r.organization_id)) || null, yes: 0, no: 0 });
+    const created = r.created_at ? Date.parse(r.created_at.replace(' ', 'T').replace(/([+-]\d\d)$/, '$1:00')) : NaN;
+    events.set(r.id!, {
+      plan, billId: r.bill_id, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), chamber: (r.organization_id && chambers.get(r.organization_id)) || null, yes: 0, no: 0,
+      org: r.organization_id ?? '', allCounts: [], voters: new Map(), createdAt: Number.isFinite(created) ? created : null,
+    });
   }
   for await (const r of rows('votecount')) {
     const e = events.get(r.vote_event_id!);
     if (!e) continue;
+    e.allCounts.push(`${r.option}=${r.value}`);
     if (r.option === 'yes') e.yes = Number(r.value) || 0;
     else if (r.option === 'no') e.no = Number(r.value) || 0;
   }
   const personVotes: Array<{ eventId: string; option: string; name: string; personId: string | null }> = [];
   for await (const r of rows('personvote')) {
     const e = events.get(r.vote_event_id!);
-    if (e) personVotes.push({ eventId: r.vote_event_id!, option: r.option ?? '', name: r.voter_name ?? '', personId: route('votes', r.id!, r.voter_id, e.plan) });
+    if (e) {
+      personVotes.push({ eventId: r.vote_event_id!, option: r.option ?? '', name: r.voter_name ?? '', personId: route('votes', r.id!, r.voter_id, e.plan) });
+      e.voters.set(voterKey(r.voter_name ?? ''), r.option ?? '');
+    }
     else seenRows.votes.add(r.id!);
   }
   // A route for a planned session must name a row of this extract (a roll call left out above still counts as seen).
@@ -425,6 +480,8 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       }
     }
   }
+
+  const dropped = planCopies(state, [...loadBySessionUuid.values()], events, opts.copies ?? []);
 
   // --- Who we hold. One lookup for every person id the plan names.
   const personIds = new Set<string>();
@@ -489,6 +546,10 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   for (const v of personVotes) {
     const e = events.get(v.eventId)!;
     const r = resolve(v.personId);
+    if (dropped.has(v.eventId)) {
+      if ('pid' in r) e.plan.copies!.votesDropped++;
+      continue;
+    }
     if ('skip' in r) {
       e.plan.counts.votesSkipped[r.skip]++;
       noteUnmatched(e.plan, v.personId, v.name, r.skip, 'votes');
@@ -506,6 +567,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     e.plan.counts.memberVotes++;
   }
   for (const [id, e] of events) {
+    if (dropped.has(id)) continue;
     if (eventsWithRows.has(id)) e.plan.counts.rollCalls++;
     else e.plan.counts.rollCallsNoHeldVoter++;
   }

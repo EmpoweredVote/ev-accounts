@@ -1,0 +1,42 @@
+import { describe, expect, it } from 'vitest';
+import { copyCandidates, loadCopies, parseCopies, sameVoters, sessionCopies } from './rollCallCopies.js';
+
+const H = 'state\tsource\tsession\tcopy_id\tkept_id\tdecision\tevidence\tchecked\tnote';
+const r = (copy: string, kept: string, decision = 'copy', evidence = 'https://example.org') => `NV\tlegiscan\t1981\t${copy}\t${kept}\t${decision}\t${evidence}\t2026-12-07\t`;
+
+describe('parseCopies', () => {
+  it('reads decisions and skips comment lines', () => {
+    const d = parseCopies(['# a comment', H, r('legiscan-2', 'legiscan-1'), r('legiscan-4', 'legiscan-3', 'real')].join('\n'));
+    const s = sessionCopies(d, 'NV', 'legiscan', '1981');
+    expect([...s.copies]).toEqual([['legiscan-2', 'legiscan-1']]);
+    expect(s.real.has('legiscan-3|legiscan-4')).toBe(true);
+  });
+  it('refuses a row without the legislature record, a copy listed twice, and a kept roll call that is itself a copy', () => {
+    expect(() => parseCopies([H, r('legiscan-2', 'legiscan-1', 'copy', 'LegiScan said so')].join('\n'))).toThrow(/legislature/);
+    expect(() => parseCopies([H, r('legiscan-2', 'legiscan-1'), r('legiscan-2', 'legiscan-3')].join('\n'))).toThrow(/twice/);
+    expect(() => parseCopies([H, r('legiscan-2', 'legiscan-1'), r('legiscan-1', 'legiscan-3')].join('\n'))).toThrow(/itself listed/);
+    expect(() => parseCopies([H, r('legiscan-1', 'legiscan-1')].join('\n'))).toThrow(/two ids/);
+  });
+  it('the file in the repo parses', () => {
+    expect(loadCopies().length).toBeGreaterThan(0);
+  });
+});
+
+describe('sameVoters / copyCandidates', () => {
+  const m = (o: Record<string, string>) => new Map(Object.entries(o));
+  it('allows a renamed voter with the same vote, not a changed vote', () => {
+    expect(sameVoters(m({ a: 'yes', b: 'yes' }), m({ a: 'yes', 'district 29': 'yes' }))).toBe(true);
+    expect(sameVoters(m({ a: 'yes', b: 'yes' }), m({ a: 'yes', b: 'no' }))).toBe(false);
+    expect(sameVoters(m({ a: 'yes', b: 'yes' }), m({ a: 'yes', c: 'no' }))).toBe(false);
+    expect(sameVoters(m({ a: 'yes', b: 'yes' }), m({ a: 'yes', c: 'yes' }), 0)).toBe(false);
+  });
+  it('marks a group whose rows were created hours apart, and not one created seconds apart', () => {
+    const v = m({ a: 'yes' });
+    const g = copyCandidates([
+      { id: 'x1', key: 'k', voters: v, createdAt: 0 }, { id: 'x2', key: 'k', voters: v, createdAt: 8 * 3600e3 },
+      { id: 'y1', key: 'j', voters: v, createdAt: 0 }, { id: 'y2', key: 'j', voters: v, createdAt: 16e3 },
+      { id: 'z1', key: 'i', voters: v, createdAt: 0 },
+    ]);
+    expect(g).toEqual([{ ids: ['x1', 'x2'], severalScrapes: true }, { ids: ['y1', 'y2'], severalScrapes: false }]);
+  });
+});
