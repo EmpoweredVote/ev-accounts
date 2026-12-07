@@ -1,6 +1,10 @@
 -- CA_0570_va_sd17_jordan_legiscan_19473.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-07.
--- NOT APPLIED. Waits for Chris's yes.
+-- APPLIED to prod 2026-12-07 on Chris's yes (apply-migration-file.mjs; read back: 19473 = one 'manual' row on Jordan).
+-- Dry run first; two tampered copies watched failing at the intended guard (an id held by someone else; seat SD-18).
+-- Loads then applied: legiscan-member-fill.ts --from-disk --people 19473 (hashes = legiscan_dataset_state; 0 bills
+-- missing, 0 sponsor conflicts; no LegiScan query): 2149 votes 0 -> 3,555, cosponsor rows offered 64, sponsors filled
+-- 38; 2237 votes 0 -> 4,014, cosponsor rows offered 63, sponsors filled 69. Read back by politician_id + session_id.
 --
 -- =============================================================================
 -- CA_0570: LegiScan 19473 ("Emily Brewer") is Senator Emily M. Jordan, VA SD-17
