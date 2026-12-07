@@ -22,10 +22,14 @@
  * changed, so they cannot tell a quiet off-season week from a dead one; this row can. job-health
  * reads it: no row in 9 days, or two runs in a row that loaded no state (rule (i)), is an alert.
  * On 2026-11-22 and 2026-11-29 every state failed and only Render's failure email said so.
+ * The row also counts the dataset copies saved to the legiscan-datasets bucket (archive.ts): `archive_saved`,
+ * `archive_failed` and `archive_failed_datasets` (`<ST> <session_id>`). job-health rule (k) names each failed one.
+ * A refused save never fails the run.
  */
 import { pool } from '../db.js';
 import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
 import { STATE_NAMES, type SessionLabel } from './helpers.js';
+import { archiveMetrics, newArchiveTally } from './archive.js';
 import { emptyResult, importState, statesWithLegislators } from './importer.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../openstates/crosswalk.js';
 
@@ -55,10 +59,12 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   const total = emptyResult();
   const failed: string[] = [];
   let loaded = 0;
+  // Shared by every state, so a state that throws after its save failed still has the failure counted.
+  const archiveTally = newArchiveTally();
 
   for (const state of states) {
     try {
-      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates });
+      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates, archiveTally });
       total.bridgeRows += r.bridgeRows; total.bills += r.bills; total.votes += r.votes;
       total.cosponsors += r.cosponsors; total.committees += r.committees;
       total.sessionsSkipped += r.sessionsSkipped;
@@ -83,7 +89,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
     await recordRun(failed.length === 0, {
       states: states.length, loaded, failed_states: failed,
       sessions_unchanged: total.sessionsSkipped, bills: total.bills, votes: total.votes,
-      queries_this_month: used,
+      queries_this_month: used, ...archiveMetrics(archiveTally),
     });
   }
   console.info(

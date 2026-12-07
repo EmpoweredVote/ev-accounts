@@ -49,6 +49,29 @@ const defaultUploader: Uploader = async (path, bytes, contentType) => {
 
 export type ArchiveOutcome = 'saved' | 'already-saved' | 'failed' | 'skipped-dry-run';
 
+/**
+ * What one run's saves came to, for its ops.job_run_log row. job-health rule (k) names each entry of `failed`
+ * (`<ST> <session_id>`): a refused save left only a console line Render labels "info", so the 2026-12-06 US refusal
+ * went unseen. A later run does not retry it (the hash is then unchanged), so the alert is the only signal.
+ */
+export interface ArchiveTally {
+  /** Saved now, or already in the bucket. */
+  saved: number;
+  failed: string[];
+}
+
+export const newArchiveTally = (): ArchiveTally => ({ saved: 0, failed: [] });
+
+export function tallyArchive(tally: ArchiveTally, state: string, sessionId: number, outcome: ArchiveOutcome): void {
+  if (outcome === 'saved' || outcome === 'already-saved') tally.saved++;
+  else if (outcome === 'failed') tally.failed.push(`${state} ${sessionId}`);
+}
+
+/** The ops.job_run_log metrics for a tally (read by jobHealthRules.archiveRunFrom). */
+export const archiveMetrics = (t: ArchiveTally) => ({
+  archive_saved: t.saved, archive_failed: t.failed.length, archive_failed_datasets: t.failed,
+});
+
 /** Save one dataset ZIP. Never throws. */
 export async function archiveDataset(
   state: string,

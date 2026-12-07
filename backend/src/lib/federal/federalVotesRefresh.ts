@@ -28,7 +28,7 @@ import { VoteBuffer, isUnchanged, markImported } from '../legiscan/importer.js';
 import { currentCongress, ordinal } from './billStatus.js';
 import { ensureSession, loadBioguideMap } from './federalBillsRefresh.js';
 import { LightZip } from './lightZip.js';
-import { archiveDataset, type ArchiveOutcome } from '../legiscan/archive.js';
+import { archiveDataset, archiveMetrics, newArchiveTally, tallyArchive, type ArchiveOutcome, type ArchiveTally } from '../legiscan/archive.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const log = (msg: string) => console.info(`[federal-votes] ${msg}`);
@@ -60,6 +60,8 @@ export interface FederalVotesOptions {
   congress?: number;
   dryRun?: boolean;
   force?: boolean;
+  /** The dataset save's outcome is added here as soon as it is known, so a run that fails later still reports it. */
+  archiveTally?: ArchiveTally;
 }
 
 export interface FederalVotesResult {
@@ -116,6 +118,7 @@ export async function refreshFederalVotes(apiKey: string, opts: FederalVotesOpti
   const zipBytes = await legiscanDatasetZip(apiKey, ds.session_id, ds.access_key);
   // Keep a copy so research reads ours instead of downloading it again (legiscan/archive.ts says why).
   res.archive = await archiveDataset('US', ds, zipBytes, { dryRun });
+  if (opts.archiveTally) tallyArchive(opts.archiveTally, 'US', ds.session_id, res.archive);
   const zip = new LightZip(zipBytes);
   const billFiles = zip.names.filter((n) => /\/bill\/[^/]+\.json$/.test(n));
   const voteFiles = zip.names.filter((n) => /\/vote\/[^/]+\.json$/.test(n));
@@ -183,14 +186,43 @@ export async function refreshFederalVotes(apiKey: string, opts: FederalVotesOpti
   return res;
 }
 
-/** The job entry point. */
+/**
+ * The job entry point. Every run that is not a dry run writes one ops.job_run_log row (job = 'federal-votes'), whether
+ * it succeeds or throws: whether the US dataset was downloaded and saved to the legiscan-datasets bucket
+ * (`archive_saved`, `archive_failed`, `archive_failed_datasets`), for job-health rule (k). Its own row, not the
+ * legiscan step's: that step has already written its row by the time this one runs, and a refused US save on
+ * 2026-12-06 went unnoticed because nothing but an "info" console line recorded it.
+ */
 export async function runFederalVotesRefresh(): Promise<FederalVotesResult> {
   const apiKey = process.env.LEGISCAN_API_KEY;
   if (!apiKey) throw new Error('LEGISCAN_API_KEY is not set');
   useProductionShare(); // the weekly job, not research (CA_0459)
-  return refreshFederalVotes(apiKey, {
-    congress: process.env.FEDERAL_CONGRESS ? Number(process.env.FEDERAL_CONGRESS) : undefined,
-    dryRun: truthy(process.env.FEDERAL_VOTES_DRY_RUN),
-    force: truthy(process.env.FEDERAL_VOTES_FORCE),
-  });
+  const congress = process.env.FEDERAL_CONGRESS ? Number(process.env.FEDERAL_CONGRESS) : undefined;
+  const dryRun = truthy(process.env.FEDERAL_VOTES_DRY_RUN);
+  const archiveTally = newArchiveTally();
+  try {
+    const res = await refreshFederalVotes(apiKey, { congress, dryRun, force: truthy(process.env.FEDERAL_VOTES_FORCE), archiveTally });
+    if (!dryRun) {
+      await recordRun(true, {
+        congress: res.congress, skipped_unchanged: res.skippedUnchanged, new_votes: res.newVotes, ...archiveMetrics(archiveTally),
+      });
+    }
+    return res;
+  } catch (err) {
+    if (!dryRun) {
+      await recordRun(false, {
+        congress: congress ?? currentCongress(), error: (err as Error).message.slice(0, 300), ...archiveMetrics(archiveTally),
+      });
+    }
+    throw err;
+  }
+}
+
+/** One row per run for job-health. A failed write is logged, never thrown: it must not hide the run's own result. */
+async function recordRun(ok: boolean, metrics: Record<string, unknown>): Promise<void> {
+  try {
+    await pool.query(`INSERT INTO ops.job_run_log (job, ok, metrics) VALUES ('federal-votes', $1, $2::jsonb)`, [ok, JSON.stringify(metrics)]);
+  } catch (err) {
+    console.error(`[federal-votes] could not write ops.job_run_log: ${(err as Error).message}`);
+  }
 }

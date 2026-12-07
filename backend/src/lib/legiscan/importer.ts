@@ -26,7 +26,7 @@ import {
   type DatasetListEntry,
   type SessionLabel,
 } from './helpers.js';
-import { archiveDataset } from './archive.js';
+import { archiveDataset, tallyArchive, type ArchiveTally } from './archive.js';
 import { pairLegiscanPerson, parseOurSeat, type Chamber, type SeatCandidate } from '../legiscanSeatCheck.js';
 import { familyAgrees } from '../legislatorSeatMatch.js';
 import { legiscanSubjectRows, syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
@@ -43,6 +43,8 @@ export interface ImportOptions {
    * ADR 0010 § 3). Never loaded: loading one would re-create the rows the swap migration deleted.
    */
   handedToOpenStates?: ReadonlySet<number>;
+  /** Each downloaded dataset's save outcome is added here (refresh.ts logs it; job-health rule (k)). */
+  archiveTally?: ArchiveTally;
 }
 
 export interface ImportResult {
@@ -300,7 +302,7 @@ function zipBufferFrom(data: Json, sessionId: number): Buffer {
 export async function openDataset(
   apiKey: string,
   ds: DatasetListEntry,
-  archive?: { state: string; dryRun: boolean },
+  archive?: { state: string; dryRun: boolean; tally?: ArchiveTally },
 ): Promise<DatasetReader> {
   const zip = zipBufferFrom(
     await legiscanQuery(apiKey, 'getDataset', {
@@ -310,7 +312,11 @@ export async function openDataset(
     ds.session_id,
   );
   // Keep a copy so research reads ours instead of downloading it again (archive.ts says why).
-  if (archive) await archiveDataset(archive.state, ds, zip, { dryRun: archive.dryRun });
+  // A failed save never fails the import; it is counted, and job-health names it (rule (k)).
+  if (archive) {
+    const outcome = await archiveDataset(archive.state, ds, zip, { dryRun: archive.dryRun });
+    if (archive.tally) tallyArchive(archive.tally, archive.state, ds.session_id, outcome);
+  }
   const reader = await readDatasetZip(zip);
   const { entries, bytesScanned, fullParseFallbacks } = reader.indexStats;
   log(
@@ -836,7 +842,7 @@ export async function importState(
       continue;
     }
 
-    const reader = await openDataset(apiKey, ds, { state: stateCode, dryRun });
+    const reader = await openDataset(apiKey, ds, { state: stateCode, dryRun, tally: opts.archiveTally });
     const sessionId = await getOrCreateSession(
       jurisdiction, sessionName(stateName, ds), ds.session_id, label === 'current',
     );
