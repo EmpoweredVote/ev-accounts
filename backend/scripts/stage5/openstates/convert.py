@@ -735,6 +735,33 @@ for k, v in roster.items():
 # Hand-checked fixes for names the rules above cannot settle: "<ST>:<session>:<chamber>:<voter name>" -> person id
 OVR_PATH = os.path.join(WORK, "name_overrides.json")
 OVR = {k: v for k, v in (json.load(open(OVR_PATH)) if os.path.exists(OVR_PATH) else {}).items() if not k.startswith("_")}
+# A second form, "<ST>:<session>:person:<ocd-person id>" -> person id, for a voter or sponsor Open States DID tie to a
+# person, but to the wrong one. South Dakota 2019-2020 (task ID-8): the dump ties the House's "Hansen" and "Perry" to Tom
+# Hansen and Tad Perry, members until 2012, whose only memberships end then, so no rule can see the link is wrong; the
+# legislature's member lists for those sessions hold one Hansen (Jon) and one Perry (Carl). The label form above is
+# never read for such a voter (it has a person id), and a sponsor row carries the bill's chamber, not the member's.
+# This form is applied LAST, to whatever person the rules found, in every chamber, for votes and sponsorships alike:
+# a hand-checked swap is not undone by the other-chamber rule (Open States seats Carl Perry in the Senate from 2019).
+PERSON_OVR = {k: v for k, v in OVR.items() if k.split(":")[2:3] == ["person"]}
+OVR = {k: v for k, v in OVR.items() if k not in PERSON_OVR}
+for k, v in PERSON_OVR.items():
+    st_, sess_, _, src = k.split(":", 3)
+    if st_ != ST:
+        continue
+    bad = [p for p in (src, v) if p not in persons]
+    if bad or sess_ not in {s["identifier"] for s in sessions.values()}:
+        sys.exit(f"name_overrides.json: {k!r} -> {v!r}: " + (f"no such person in the extract: {', '.join(bad)}" if bad else f"no session {sess_!r}"))
+PERSON_SWAPPED = collections.Counter()  # (session, from person id, to person id, what) -> rows
+
+
+def person_override(sid, pid, what=None):
+    """The person a "<ST>:<session>:person:<id>" entry puts in place of pid, or pid itself. Counted when `what` is given."""
+    o = PERSON_OVR.get(f"{ST}:{sessions[sid]['identifier']}:person:{pid}") if pid else None
+    if not o:
+        return pid
+    if what:
+        PERSON_SWAPPED[(sessions[sid]["identifier"], pid, o, what)] += 1
+    return o
 
 
 BRIDGED = {}
@@ -1103,6 +1130,8 @@ if a.labels_only:
         rows_out = []
         for (ch, name), nvotes in sorted(uses.items()):
             pid, kind = resolve_kind(sid, ch, name)
+            if person_override(sid, pid) != pid:
+                pid, kind = person_override(sid, pid, "label"), "override"
             rpid, _ = roster_kind(sid, ch, name)
             rows_out.append({"chamber": ch, "label": name, "person_id": pid,
                              "person_name": persons[pid]["name"] if pid in persons else None,
@@ -1180,6 +1209,10 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
                     stats["name_resolved_in_other_chamber"] += 1
             if pid:
                 stats["name_only_resolved"] += 1
+        swapped = person_override(sid, pid, "vote" if vote else "sponsor or committee vote")
+        if swapped != pid:
+            stats["person_override_applied"] += 1
+            pid = swapped
         if pid and pid in persons:
             pj = person_json(pid, sess, ch)
         else:
@@ -1401,6 +1434,8 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
                                                       "Only the bills listed were looked up: every other bill of this session still has no roll call here."}
                                              if sid in SUPP_SESSIONS else None),
               "labels_bridged_from_other_sessions": {f"{CH_NAME.get(c, c)}: {n}": persons[p]["name"] for (s_, c, n), p in sorted(BRIDGED.items()) if s_ == ident},
+              # rows a "<ST>:<session>:person:<id>" entry of name_overrides.json moved from one person to another
+              "person_overrides_applied": {f"{persons[f_]['name']} ({f_}) -> {persons[t_]['name']} ({t_}), {w_}": n for (s_, f_, t_, w_), n in sorted(PERSON_SWAPPED.items()) if s_ == ident},
               "warnings": ["Not a LegiScan dataset. doc_id values cannot be used with LegiScan getBillText; fetch texts[].state_link.",
                            "people_id below 9000001 are real LegiScan ids (bridged); others are ours. people_id_found_by says how "
                            "each was found: only 'photo' is a trusted link; 'name' and 'unknown' are leads; 'made_up' is no LegiScan id. "
@@ -1414,6 +1449,14 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
 json.dump(REG, open(REG_PATH, "w"), indent=0, sort_keys=True)
 if SUPP:
     print("roll calls read from the legislature's own site: " + ", ".join(f"{k} {v}" for k, v in sorted(SUPP.items())), flush=True)
+if PERSON_SWAPPED:
+    print("Rows moved by a person entry of name_overrides.json:")
+    for (sess, f_, t_, w_), n in sorted(PERSON_SWAPPED.items()):
+        print(f"  {sess} {persons[f_]['name']!r} -> {persons[t_]['name']!r}: {n} {w_} row(s)")
+unused = sorted(k for k in PERSON_OVR if k.startswith(f"{ST}:") and (not want or k.split(":")[1] in want)
+                and not any(s == k.split(":")[1] and f_ == k.split(":", 3)[3] for (s, f_, _, _) in PERSON_SWAPPED))
+if unused:
+    print("🔴 person entries of name_overrides.json that moved nothing (a wrong session or id?): " + ", ".join(unused))
 if MS_BY_SEAT:
     print("Full names linked by the seat rule (family name fits one seated member; check each by hand):")
     for (sess, ch, printed, os_name), n in sorted(MS_BY_SEAT.items()):

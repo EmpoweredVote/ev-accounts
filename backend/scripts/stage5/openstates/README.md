@@ -69,6 +69,16 @@ and only when one member fits (task ID-8, 2026-12-06). `link_check.py` also make
 one member by family name and the start of the given name ("Jensen (Kevin)", Hawaii's bare "NAKAMURA"), and of a line
 the old `idmap.tsv` held that the map does not take over; a lead stays in the file until its record is linked.
 
+A voter Open States tied to the **wrong** person is out of reach of the label form: `convert.py` reads a label entry
+only for a voter with no person id, and a sponsor row carries the bill's chamber, not the member's. South Dakota's
+2019-2020 House "Hansen" and "Perry" are tied to Tom Hansen and Tad Perry, members until 2012, whose memberships end
+then, so no rule sees the link is wrong. For such a case write a person entry,
+`"<ST>:<session>:person:<wrong ocd-person id>": "<right ocd-person id>"`, with its `_<ST>_<why>` note. It moves that
+session's votes and sponsorships, in every chamber, and is applied after every other rule, so the other-chamber rule
+cannot undo it (Open States seats Carl Perry in the Senate from 2019; he sat in the House until 2025). The run prints
+each move, lists them in `.openstates.json` under `person_overrides_applied`, names an entry that moved nothing, and
+stops on an entry naming a person the extract does not hold. Tests: `test_convert_person_override.py`.
+
 ## A session whose roll calls the dump does not hold
 
 A dump can hold a session's bills and none of its roll calls. Utah's 2025 General Session is one: 959 bills and 0
