@@ -23,7 +23,13 @@
 import type { Queryable } from './seasonService.js';
 
 export interface Decision {
-  status: 'keep' | 'needs_another_look';
+  /**
+   * 🔴 `exhausted` IS NOT `needs_another_look`. Both ship a blank banner; the difference is
+   * whether anyone should look again. needs_another_look is an OPEN task, exhausted is a CLOSED
+   * one — somebody came back and there is nothing usable. A queue that cannot say "done" grows
+   * a backlog of work that is already finished (CC_0602).
+   */
+  status: 'keep' | 'needs_another_look' | 'exhausted';
   chosenTitle: string | null;
   verticalAnchor: number | null;
   /** A CSS object-position string, e.g. '50% 30%'. Stored and returned verbatim. */
@@ -51,7 +57,7 @@ export interface CountyReviewRow {
   geoid: string;
   stateUsps: string;
   countyName: string;
-  status: 'pending' | 'keep' | 'needs_another_look';
+  status: 'pending' | 'keep' | 'needs_another_look' | 'exhausted';
   chosenTitle: string | null;
   verticalAnchor: number | null;
   focus: string | null;
@@ -74,6 +80,8 @@ export interface StateSummary {
   pending: number;
   keep: number;
   needsAnotherLook: number;
+  /** Looked at, nothing usable. Counted apart from needsAnotherLook so "open" stays honest. */
+  exhausted: number;
 }
 
 /** A refusal the operator is meant to read. Routes turn this into a 400, never a 500. */
@@ -110,7 +118,8 @@ const STATES_SQL = `
          count(*)                                              AS counties,
          count(*) FILTER (WHERE status = 'pending')            AS pending,
          count(*) FILTER (WHERE status = 'keep')               AS keep,
-         count(*) FILTER (WHERE status = 'needs_another_look') AS needs_another_look
+         count(*) FILTER (WHERE status = 'needs_another_look') AS needs_another_look,
+         count(*) FILTER (WHERE status = 'exhausted')           AS exhausted
     FROM essentials.county_banner_review
    GROUP BY state_usps
    ORDER BY state_usps`;
@@ -244,6 +253,7 @@ export async function listStates(db?: Queryable): Promise<StateSummary[]> {
     pending: num(r.pending),
     keep: num(r.keep),
     needsAnotherLook: num(r.needs_another_look),
+    exhausted: num(r.exhausted),
   }));
 }
 
@@ -267,6 +277,15 @@ export async function recordDecision(
   if (status === 'needs_another_look' && chosenTitle !== null) {
     throw new CountyBannerDecisionError(
       'A county that needs another look ships blank. Clear the chosen option, or mark it a keep.',
+    );
+  }
+
+  // ⚠ The same rule, for the same reason: there is no "nothing here works, and here is what we
+  // chose". The database enforces it too (county_banner_review_blank_ships_blank, widened by
+  // CC_0602); this exists so the operator gets a sentence instead of a constraint violation.
+  if (status === 'exhausted' && chosenTitle !== null) {
+    throw new CountyBannerDecisionError(
+      'A county with nothing usable ships blank. Clear the chosen option, or mark it a keep.',
     );
   }
 

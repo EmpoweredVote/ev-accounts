@@ -29,7 +29,8 @@ import {
 } from './countyBannerReviewState';
 
 interface StateSummary {
-  stateUsps: string; counties: number; pending: number; keep: number; needsAnotherLook: number;
+  stateUsps: string; counties: number; pending: number; keep: number;
+  needsAnotherLook: number; exhausted: number;
 }
 
 /** The preview: the whole 1700x540 asset, with the 6:1 desktop band drawn over it. */
@@ -142,7 +143,7 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
     (url: string) => setFailedFrames((s) => new Set(s).add(url)), [],
   );
 
-  async function decide(status: 'keep' | 'needs_another_look') {
+  async function decide(status: 'keep' | 'needs_another_look' | 'exhausted') {
     setSave({ kind: 'saving' });
     try {
       const saved = await apiFetch<CountyReviewRow>(`/admin/county-banners/${row.geoid}/decision`, {
@@ -268,6 +269,19 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
         >
           Needs another look (ships blank)
         </button>
+        {/*
+          🔴 THE ONE THAT CLOSES THE TASK. Without it the only way to leave a county you have
+          finished with is "needs another look", which says the opposite — and a county nobody
+          has opened then reads exactly like one that has been exhaustively reviewed.
+        */}
+        <button
+          onClick={() => { setSelected(null); decide('exhausted'); }}
+          disabled={save.kind === 'saving'}
+          className="px-3 py-1 text-sm rounded border border-gray-300 text-gray-700 hover:bg-gray-50 disabled:opacity-50 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-800"
+          title="Nothing in this shortlist is a banner. Stop asking."
+        >
+          Nothing here works (done)
+        </button>
         {blocker && <span className="text-xs text-gray-500 dark:text-gray-400">{blocker}</span>}
       </div>
     </section>
@@ -358,7 +372,8 @@ export function CountyBannerReviewPage() {
             >
               {s.stateUsps}
               <span className="text-xs text-gray-500 dark:text-gray-400">
-                {' '}{s.keep}/{s.counties} kept · {s.pending} to do
+                {' '}{s.keep}/{s.counties} kept · {s.pending + s.needsAnotherLook} to do
+                {s.exhausted > 0 && ` · ${s.exhausted} exhausted`}
               </span>
             </button>
           ))}

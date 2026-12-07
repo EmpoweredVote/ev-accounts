@@ -39,7 +39,7 @@ export interface CountyReviewRow {
   geoid: string;
   stateUsps: string;
   countyName: string;
-  status: 'pending' | 'keep' | 'needs_another_look';
+  status: 'pending' | 'keep' | 'needs_another_look' | 'exhausted';
   chosenTitle: string | null;
   verticalAnchor: number | null;
   focus: string | null;
