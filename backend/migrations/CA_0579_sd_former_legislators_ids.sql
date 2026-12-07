@@ -1,5 +1,8 @@
 -- CA_0579_sd_former_legislators_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-07.
+-- APPLIED to prod 2026-12-07 (gate passed: 3 rows). Loads then applied: openstates-import.ts SD 2021, 2021i, 2021r, 2022,
+-- 2023, 2024, 2025s (member votes 16,778 / 126 / 128 / 20,684 / 20,609 / 21,995 / 87; +1,425 for Venhuizen and
+-- Greenfield; read-backs equal the plan); legislature-import.ts SD 2021-2024 fill (33 / 66 / 124 / 16 member votes).
 --
 -- =============================================================================
 -- CA_0579: trusted Open States ids for three former SD legislators who now hold another office (a record follows the
