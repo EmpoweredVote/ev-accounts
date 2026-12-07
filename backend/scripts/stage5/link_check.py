@@ -214,13 +214,31 @@ def label_fits(lab, full):
     for k in range(1, len(w)):
         if norm(''.join(w[k:])) == fam: return bool(first) and norm(w[0])[:1] == first
     return False
-CHAMBER = {'Rep': 'representative', 'Sen': 'senator'}
+# The record's chamber, for the two name-only finders below (task ID-8 step 3, 2026-12-06). A roster office is read
+# as the Senate or not: Maryland's "Delegate" and Nevada's "Assemblymember" never held the word "representative" the
+# finders asked for, so no House record of those states found its member (Maryland: 40 records, ~24,000 votes). A
+# roll call the converter could not place ("L", its override_key's chamber) is in no chamber, and a member found only
+# in the OTHER chamber is still a lead, marked so: one who moved (South Dakota's Ernie Otten and Sue Peterson, Utah's
+# Scott Sandall, now senators), and a sponsor row, which carries the bill's chamber. Before this, such records were in
+# no lead and their votes left Stage 5 unseen (South Dakota 21 records, 2,519 votes).
+senate_office = lambda text: bool(re.search(r'senat', text or '', re.I))
+def record_chamber(ls):
+    """'S', 'H', or None for a roll call the converter could not place in a chamber ('L')."""
+    k = ((people[ls].get('_openstates') or {}).get('override_key') or '').split(':')
+    if len(k) > 3 and k[2] not in ('H', 'A', 'S'): return None
+    return 'S' if people[ls].get('role') == 'Sen' else 'H'
+def fits_by_chamber(ls, test):
+    """(roster members `test` accepts in the record's chamber, or, when there are none, in either chamber; '' for the
+    record's own chamber, else the words that name where the member was found, for the lead's kind)."""
+    ch = record_chamber(ls)
+    fits = [pid for pid, r in legs.items() if (ch is None or (ch == 'S') == senate_office(r.get('office'))) and test(r)]
+    if fits or ch is None: return fits, ('' if ch else 'either chamber (a roll call with no chamber placed)')
+    return [pid for pid, r in legs.items() if test(r)], 'the other chamber (a member who moved, or a namesake?)'
 for ls in sorted(people):
     pr = people[ls]
     if ls in idmap or not name_only(ls) or not LABEL.match(pr.get('name') or ''): continue
-    office = CHAMBER.get(pr.get('role'))
-    fits = [pid for pid, r in legs.items() if (not office or office in norm(r.get('office'))) and label_fits(pr.get('name'), r['full_name'])]
-    if len(fits) == 1: lead(ls, fits[0], 'record label "Family, I." of one member')
+    fits, where = fits_by_chamber(ls, lambda r: label_fits(pr.get('name'), r['full_name']))
+    if len(fits) == 1: lead(ls, fits[0], 'record label "Family, I." of one member' + (f' of {where}' if where else ''))
 
 # Nevada 2026-11-21: a member with a second record (the dump gave 18 members a new id for their 2019 sponsorships)
 # passed with that record unlinked. A record made from a sponsor list has no given name, no district and a title in its
@@ -268,12 +286,10 @@ for ls in sorted(people):
     if ls in idmap or not name_only(ls): continue
     fg = family_given(pr.get('name'))
     if not fg or not fg[0]: continue
-    office = CHAMBER.get(pr.get('role'))
-    fits = [pid for pid, r in legs.items() if (not office or office in norm(r.get('office')))
-            and member_family(r['full_name'])[0] == fg[0] and member_family(r['full_name'])[1].startswith(fg[1])]
+    fits, where = fits_by_chamber(ls, lambda r: member_family(r['full_name'])[0] == fg[0] and member_family(r['full_name'])[1].startswith(fg[1]))
     if len(fits) == 1 and fits[0] in linked:
         rule = {0: 'family name only', 1: 'family name and first initial', 2: 'family name and first two letters'}[len(fg[1])]
-        lead(ls, fits[0], f'name-only record: {rule} of one member of its chamber (check the roll call: a former namesake?)')
+        lead(ls, fits[0], f'name-only record: {rule} of one member of {where or "its chamber"} (check the roll call: a former namesake?)')
 
 # A line the old file held, for a record the map does not link and no rule above found (see `held`).
 for ls, (pid, note) in sorted(held.items()):
