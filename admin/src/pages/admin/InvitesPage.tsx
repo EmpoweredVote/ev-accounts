@@ -188,7 +188,7 @@ export function InvitesPage() {
                     {!code.is_claimed && (
                       <button
                         onClick={() => handleRevoke(code.id)}
-                        className="text-xs text-red-600 hover:text-red-800"
+                        className="text-xs text-red-600 hover:text-red-800 dark:text-red-400 dark:hover:text-red-300"
                       >
                         Revoke
                       </button>

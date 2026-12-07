@@ -314,7 +314,7 @@ export function EvidenceReviewPage() {
                   <button
                     type="button"
                     onClick={() => { setIssueInput(''); setAppliedIssue(''); }}
-                    className="text-xs text-gray-500 dark:text-gray-400 hover:text-ev-red transition-colors"
+                    className="text-xs text-gray-500 dark:text-gray-400 hover:text-red-700 dark:hover:text-ev-red transition-colors"
                   >
                     Clear
                   </button>

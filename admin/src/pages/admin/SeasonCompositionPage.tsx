@@ -943,7 +943,7 @@ export function SeasonCompositionPage() {
                       <button
                         onClick={() => dropTopic(c.topic.topic_id)}
                         disabled={busy}
-                        className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase text-gray-400 hover:bg-red-50 hover:text-ev-red dark:hover:bg-red-950/40"
+                        className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase text-gray-400 hover:bg-red-50 hover:text-red-700 dark:hover:text-ev-red dark:hover:bg-red-950/40"
                       >
                         Drop
                       </button>
