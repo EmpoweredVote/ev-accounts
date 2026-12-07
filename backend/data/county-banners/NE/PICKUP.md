@@ -59,6 +59,19 @@ returns **0** rows for Nebraska.
 Blaine 31009 (1 option) · Gosper 31073 (1) · Frontier 31063 (2) · Greeley 31077 (4) ·
 Box Butte 31013 (5) · Dixon 31051 (5) · Howard 31093 (5).
 
+### ✅ THE CREDIT LINES ARE WRITTEN — `credit-lines.md`, beside this file (2026-12-07)
+
+All 81, stripped from raw HTML and each parsed back with the generator's own reading rules
+before it was written. Reproduce with `npm run banners:credits --prefix backend -- <rows.json>`;
+the formatter and its 35 tests are `scripts/county-banners/creditLine.ts`.
+
+🔴 **PAWNEE COUNTY (31133) CANNOT MAKE A 1700x540 BANNER.** Its chosen source is 1478x1971 —
+portrait, and 222px narrower than the banner itself. Measured against all 81: it is the ONLY
+one that cannot be cropped without upscaling. The crop step has to deal with it; the credit
+line exists because the photograph was chosen.
+
+#### What the credit lines were made from
+
 ### 🔴 THE CREDIT LINES ARE NOT READY, AND THAT BLOCKS THE STEP AFTER THIS
 
 Of the 81 chosen photographs, **76 carry an author that is still raw HTML** (`<a ...>Name</a>`)
