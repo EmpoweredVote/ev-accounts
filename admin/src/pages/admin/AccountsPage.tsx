@@ -21,11 +21,11 @@ interface AccountsResponse {
 const TIER_BADGE: Record<string, string> = {
   inform: 'bg-gray-100 text-gray-700',
   connected: 'bg-blue-100 text-blue-700',
-  empowered: 'bg-green-100 text-green-700',
+  empowered: 'bg-green-100 text-green-800',
 };
 
 const STANDING_BADGE: Record<string, string> = {
-  active: 'bg-green-100 text-green-700',
+  active: 'bg-green-100 text-green-800',
   suspended: 'bg-red-100 text-red-700',
 };
 
@@ -140,7 +140,7 @@ export function AccountsPage() {
           {showSearchDropdown && (
             <div className="absolute top-full left-0 right-0 mt-1 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg z-10 max-h-64 overflow-y-auto">
               {searchResults.length === 0 ? (
-                <div className="px-4 py-3 text-sm text-gray-400 dark:text-gray-500">
+                <div className="px-4 py-3 text-sm text-gray-500 dark:text-gray-400">
                   No users found for &ldquo;{debouncedSearch}&rdquo;
                 </div>
               ) : (
@@ -217,7 +217,7 @@ export function AccountsPage() {
               ))
             ) : data?.accounts?.length === 0 ? (
               <tr>
-                <td colSpan={5} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                <td colSpan={5} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                   No accounts found.
                 </td>
               </tr>

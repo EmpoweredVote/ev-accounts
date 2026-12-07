@@ -78,7 +78,7 @@ export function CronLogPage() {
               ))
             ) : data?.runs?.length === 0 ? (
               <tr>
-                <td colSpan={7} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                <td colSpan={7} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                   No cron runs recorded yet.
                 </td>
               </tr>
@@ -95,18 +95,18 @@ export function CronLogPage() {
                     {run.finished_at ? (
                       new Date(run.finished_at).toLocaleTimeString()
                     ) : (
-                      <span className="text-yellow-600 font-medium">In progress</span>
+                      <span className="text-yellow-700 dark:text-ev-yellow font-medium">In progress</span>
                     )}
                   </td>
                   <td className="px-4 py-3 text-right text-gray-900 dark:text-white">{run.warned_25d}</td>
                   <td className="px-4 py-3 text-right text-gray-900 dark:text-white">{run.warned_30d}</td>
                   <td className="px-4 py-3 text-right font-medium">
-                    <span className={run.demoted_count > 0 ? 'text-orange-600 dark:text-orange-400' : 'text-gray-900 dark:text-white'}>
+                    <span className={run.demoted_count > 0 ? 'text-orange-700 dark:text-orange-300 ' : 'text-gray-900 dark:text-white'}>
                       {run.demoted_count}
                     </span>
                   </td>
                   <td className="px-4 py-3 text-red-600 dark:text-red-400 text-xs max-w-xs truncate">
-                    {run.error ?? <span className="text-gray-300 dark:text-gray-600">—</span>}
+                    {run.error ?? <span className="text-gray-500 dark:text-gray-400">—</span>}
                   </td>
                 </tr>
               ))

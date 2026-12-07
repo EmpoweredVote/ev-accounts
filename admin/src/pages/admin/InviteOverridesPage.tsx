@@ -60,13 +60,13 @@ export function InviteOverridesPage() {
           <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
             {overrides === null ? (
               <tr>
-                <td colSpan={6} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                <td colSpan={6} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                   Loading...
                 </td>
               </tr>
             ) : overrides.length === 0 ? (
               <tr>
-                <td colSpan={6} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                <td colSpan={6} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                   No invite overrides set.
                 </td>
               </tr>

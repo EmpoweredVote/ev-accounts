@@ -168,7 +168,7 @@ export function CoveragePage() {
           <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 bg-white/70 backdrop-blur-sm dark:bg-gray-900/70">
             <div className="h-8 w-8 animate-spin rounded-full border-2 border-gray-300 border-t-ev-teal dark:border-gray-600 dark:border-t-ev-teal-light" />
             <p className="text-sm font-medium text-gray-600 dark:text-gray-300">{statesLoading ? 'Loading coverage data…' : 'Loading counties…'}</p>
-            {statesLoading && <p className="text-xs text-gray-400">First load aggregates every tracked state — this can take a few seconds.</p>}
+            {statesLoading && <p className="text-xs text-gray-500 dark:text-gray-400">First load aggregates every tracked state — this can take a few seconds.</p>}
           </div>
         )}
         <CoverageMap

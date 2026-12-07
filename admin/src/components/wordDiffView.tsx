@@ -47,7 +47,7 @@ export function FieldDiff({ label, prev, next }: {
         <span className="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
           {label}
         </span>
-        {!changed && <span className="text-xs text-gray-400 dark:text-gray-500">unchanged</span>}
+        {!changed && <span className="text-xs text-gray-500 dark:text-gray-400">unchanged</span>}
       </div>
       <p className="mt-1 leading-relaxed text-gray-900 dark:text-white">
         {changed ? <InlineDiff prev={prev} next={next} /> : <span>{next || prev || '—'}</span>}

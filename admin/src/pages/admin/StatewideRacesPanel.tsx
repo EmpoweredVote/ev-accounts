@@ -34,16 +34,16 @@ export function StatewideRacesPanel({ stateElection, loading = false }: Props) {
     <div className="overflow-hidden rounded-lg bg-white shadow dark:bg-gray-900">
       <div className="flex items-center justify-between border-b border-gray-100 px-4 py-3 dark:border-gray-800">
         <h2 className="text-sm font-semibold text-gray-900 dark:text-white">
-          Statewide &amp; legislative races <span className="font-normal text-gray-400">({statewideRaces.length})</span>
+          Statewide &amp; legislative races <span className="font-normal text-gray-500 dark:text-gray-400">({statewideRaces.length})</span>
         </h2>
-        <span className="text-xs text-gray-400">
+        <span className="text-xs text-gray-500 dark:text-gray-400">
           <span title={TIER_INFO[3].desc}>{TIER_INFO[3].label}: <span className="tabular-nums text-gray-600 dark:text-gray-300">{tierCounts.t3}/{total}</span></span>
           {' · '}<span title={TIER_INFO[2].desc}>{TIER_INFO[2].label.toLowerCase()}: <span className="tabular-nums text-gray-600 dark:text-gray-300">{tierCounts.t2}/{total}</span></span>
           {' · '}<span title={TIER_INFO[1].desc}>{TIER_INFO[1].label.toLowerCase()}: <span className="tabular-nums text-gray-600 dark:text-gray-300">{tierCounts.t1}/{total}</span></span>
-          <span className="mx-2 text-gray-300 dark:text-gray-600">|</span>
+          <span className="mx-2 text-gray-500 dark:text-gray-400">|</span>
           County-pinnable:{' '}
           {countyCoverage.status === 'unknown' ? (
-            <span className="text-gray-400">N/A — no county-level races</span>
+            <span className="text-gray-500 dark:text-gray-400">N/A — no county-level races</span>
           ) : (
             <span className="tabular-nums text-gray-600 dark:text-gray-300">{countyCoverage.coverage}%</span>
           )}
@@ -61,7 +61,7 @@ export function StatewideRacesPanel({ stateElection, loading = false }: Props) {
           <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
             {statewideRaces.length === 0 ? (
               <tr>
-                <td colSpan={3} className="px-3 py-6 text-center text-gray-400">
+                <td colSpan={3} className="px-3 py-6 text-center text-gray-500 dark:text-gray-400">
                   No statewide/legislative races for this election.
                 </td>
               </tr>

@@ -173,7 +173,7 @@ export function ResearchReviewPage() {
     return (
       <div>
         <p className="text-sm text-red-600 dark:text-red-400">{error ?? 'Not found'}</p>
-        <Link to="/admin/review?tab=research" className="mt-2 text-sm text-gray-500 underline">
+        <Link to="/admin/review?tab=research" className="mt-2 text-sm text-gray-500 dark:text-gray-400 underline">
           Back to queue
         </Link>
       </div>
@@ -226,7 +226,7 @@ export function ResearchReviewPage() {
       <div className="mb-6">
         <Link
           to="/admin/review?tab=research"
-          className="text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors"
+          className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
         >
           ← Research Review
         </Link>
@@ -276,11 +276,11 @@ export function ResearchReviewPage() {
         {/* Meta */}
         <div className="flex flex-wrap gap-3 text-sm text-gray-500 dark:text-gray-400 pb-4 border-b border-gray-100 dark:border-gray-800">
           <span>Batch <strong className="text-gray-700 dark:text-gray-300">{row.batchId}</strong></span>
-          <span className={meetsThreshold ? 'text-green-600 dark:text-green-400 font-medium' : ''}>
+          <span className={meetsThreshold ? 'text-green-700 dark:text-green-400 font-medium' : ''}>
             {totalVerified}/{row.threshold} sources verified
           </span>
           {row.reResearchAttempted && (
-            <span className="text-yellow-600 dark:text-yellow-400">Re-research attempted</span>
+            <span className="text-yellow-700 dark:text-ev-yellow">Re-research attempted</span>
           )}
           <span className={row.currentValue !== null ? 'text-yellow-700 dark:text-yellow-300 font-medium' : ''}>
             Current value in the open season: {currentValueText}
@@ -326,7 +326,7 @@ export function ResearchReviewPage() {
             proposed chair against the ladder text itself rather than trusting the topic key. */}
         {row.ladder && (
           <div>
-            <p className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+            <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
               Ladder — the text voters read (served revision <code className="normal-case">{row.ladder.revisionId.slice(0, 8)}</code>)
               {row.ladder.usingOpenPin && (
                 <span className="normal-case font-normal text-yellow-700 dark:text-yellow-400">
@@ -359,7 +359,7 @@ export function ResearchReviewPage() {
 
         {/* Proposed stance */}
         <div>
-          <label className="block text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+          <label className="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
             Value <span className="normal-case font-normal">(1-5 = a chair, 0 = a blank)</span>
           </label>
           <div className="flex items-center gap-3">
@@ -390,7 +390,7 @@ export function ResearchReviewPage() {
 
         {/* Reasoning */}
         <div>
-          <label className="block text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+          <label className="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
             Reasoning
           </label>
           <textarea
@@ -404,7 +404,7 @@ export function ResearchReviewPage() {
         {/* Sources */}
         {row.evidence.length > 0 && (
           <div>
-            <p className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-2">
+            <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-2">
               {row.proposedValue === 0 ? 'Examined sources' : 'Sources'} — click a URL to check it, then toggle verified
             </p>
             <div className="space-y-2">
@@ -426,7 +426,7 @@ export function ResearchReviewPage() {
             <button
               onClick={handleApprove}
               disabled={saving || !canApprove}
-              className="px-4 py-2 bg-green-600 hover:bg-green-700 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
+              className="px-4 py-2 bg-green-700 hover:bg-green-800 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
             >
               {saving ? 'Saving...' : `Approve & publish${totalVerified > 0 ? ` (${totalVerified} source${totalVerified !== 1 ? 's' : ''})` : ''}`}
             </button>
@@ -441,7 +441,7 @@ export function ResearchReviewPage() {
         ) : (
           <div className="space-y-3">
             <div>
-              <label className="block text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+              <label className="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
                 Note (optional)
               </label>
               <textarea
@@ -503,7 +503,7 @@ function SourceBlock({
           onClick={onToggle}
           className={`shrink-0 px-2.5 py-1 rounded text-xs font-medium transition-colors ${
             verified
-              ? 'bg-green-600 hover:bg-green-700 text-white'
+              ? 'bg-green-700 hover:bg-green-800 text-white'
               : 'bg-gray-200 hover:bg-gray-300 dark:bg-gray-700 dark:hover:bg-gray-600 text-gray-700 dark:text-gray-300'
           }`}
         >

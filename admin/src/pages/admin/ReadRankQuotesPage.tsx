@@ -231,7 +231,7 @@ export function ReadRankQuotesPage() {
                     </span>
                   )}
                   <svg
-                    className={`w-4 h-4 text-gray-400 transition-transform ${expandedId === p.id ? 'rotate-180' : ''}`}
+                    className={`w-4 h-4 text-gray-500 dark:text-gray-400 transition-transform ${expandedId === p.id ? 'rotate-180' : ''}`}
                     fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}
                   >
                     <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
@@ -350,7 +350,7 @@ export function ReadRankQuotesPage() {
                               <>
                                 <p className="text-sm text-gray-900 dark:text-white">
                                   {q.deidentifiedText ?? (
-                                    <span className="italic text-gray-400 dark:text-gray-500">(no de-identified text)</span>
+                                    <span className="italic text-gray-500 dark:text-gray-400">(no de-identified text)</span>
                                   )}
                                 </p>
                                 <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">verbatim: {q.quoteText}</p>

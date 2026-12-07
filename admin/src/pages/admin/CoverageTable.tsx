@@ -95,7 +95,7 @@ function UniverseCard({ cat }: { cat: UniverseCategory }) {
           <span className="text-sm font-medium text-gray-700 dark:text-gray-300">{cat.label}</span>
           <span className="tabular-nums text-sm font-semibold text-gray-900 dark:text-white">{cat.started}</span>
         </div>
-        <div className="mt-2 text-xs text-amber-600 dark:text-amber-400">
+        <div className="mt-2 text-xs text-amber-700 dark:text-amber-400">
           {cat.complete} complete · universe size unknown (geofences incomplete)
         </div>
       </div>
@@ -108,7 +108,7 @@ function UniverseCard({ cat }: { cat: UniverseCategory }) {
         <span className="text-sm font-medium text-gray-700 dark:text-gray-300">{cat.label}</span>
         <span className="tabular-nums text-sm font-semibold text-gray-900 dark:text-white">
           {cat.complete}
-          <span className="text-gray-400">/{cat.total}</span>
+          <span className="text-gray-500 dark:text-gray-400">/{cat.total}</span>
         </span>
       </div>
       {/* Stacked bar: green = full roster, amber = started-but-incomplete */}
@@ -119,7 +119,7 @@ function UniverseCard({ cat }: { cat: UniverseCategory }) {
       <div className="mt-1.5 flex items-center justify-between text-xs text-gray-500 dark:text-gray-400">
         <span>
           {cat.complete} complete
-          {inProgress > 0 && <span className="text-amber-600 dark:text-amber-400"> · {inProgress} in progress</span>}
+          {inProgress > 0 && <span className="text-amber-700 dark:text-amber-400"> · {inProgress} in progress</span>}
           {' · '}
           {notStarted} not started
         </span>
@@ -163,19 +163,19 @@ const COUNTY_LEVEL_LABEL = { county: 'County govt', local: 'City / Town', school
 
 /** n/N with the usual green/amber/grey ratio coloring; em-dash when N is 0. */
 function Ratio({ have, total }: { have: number; total: number }) {
-  if (total === 0) return <span className="text-gray-300 dark:text-gray-600">—</span>;
+  if (total === 0) return <span className="text-gray-500 dark:text-gray-400">—</span>;
   const cls =
     have >= total ? 'text-emerald-700 dark:text-emerald-400'
     : have > 0 ? 'text-amber-700 dark:text-amber-400'
-    : 'text-gray-400 dark:text-gray-600';
+    : 'text-gray-500 dark:text-gray-400';
   return (
     <span className={`tabular-nums text-xs font-medium ${cls}`}>
-      {have}<span className="text-gray-400">/{total}</span>
+      {have}<span className="text-gray-500 dark:text-gray-400">/{total}</span>
     </span>
   );
 }
 
-const Dash = () => <span className="text-gray-300 dark:text-gray-600">—</span>;
+const Dash = () => <span className="text-gray-500 dark:text-gray-400">—</span>;
 
 function UsOverviewTable({ states, loading, onPick }: { states: StateScore[]; loading: boolean; onPick: (fips: string, name: string) => void }) {
   // Tracked states first (by local composite), then the rest by federal score —
@@ -198,19 +198,19 @@ function UsOverviewTable({ states, loading, onPick }: { states: StateScore[]; lo
     <div className="overflow-hidden rounded-lg bg-white shadow dark:bg-gray-900">
       <div className="flex items-center justify-between border-b border-gray-100 px-4 py-3 dark:border-gray-800">
         <h2 className="text-sm font-semibold text-gray-900 dark:text-white">
-          All states <span className="font-normal text-gray-400">({states.length} · {trackedCount} tracked locally)</span>
+          All states <span className="font-normal text-gray-500 dark:text-gray-400">({states.length} · {trackedCount} tracked locally)</span>
         </h2>
-        {states.length > 0 && <span className="text-xs text-gray-400">click a row to drill in</span>}
+        {states.length > 0 && <span className="text-xs text-gray-500 dark:text-gray-400">click a row to drill in</span>}
       </div>
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead className="border-b border-gray-200 bg-gray-50 dark:border-gray-700 dark:bg-gray-800">
             <tr className="border-b border-gray-200 dark:border-gray-700">
               <th />
-              <th colSpan={4} className="px-3 pt-2 text-center text-[10px] font-semibold uppercase tracking-wide text-gray-400 dark:text-gray-500">
+              <th colSpan={4} className="px-3 pt-2 text-center text-[10px] font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
                 Local government
               </th>
-              <th colSpan={6} className="px-3 pt-2 text-center text-[10px] font-semibold uppercase tracking-wide text-gray-400 dark:text-gray-500">
+              <th colSpan={6} className="px-3 pt-2 text-center text-[10px] font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
                 Federal &amp; state
               </th>
             </tr>
@@ -236,7 +236,7 @@ function UsOverviewTable({ states, loading, onPick }: { states: StateScore[]; lo
                 </tr>
               ))
             ) : states.length === 0 ? (
-              <tr><td colSpan={NCOLS} className="px-3 py-6 text-center text-gray-400">No coverage data yet.</td></tr>
+              <tr><td colSpan={NCOLS} className="px-3 py-6 text-center text-gray-500 dark:text-gray-400">No coverage data yet.</td></tr>
             ) : (
               sorted.map((s) => {
                 const f = s.federal;
@@ -276,7 +276,7 @@ function UsOverviewTable({ states, loading, onPick }: { states: StateScore[]; lo
                     <td className="px-3 py-2 text-right"><Ratio have={f.house.districtsCovered} total={f.house.expected} /></td>
                     <td className="px-3 py-2 text-right">
                       {f.governor.expected === 0 ? <Dash /> : (
-                        <span className={f.governor.filled > 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-gray-400 dark:text-gray-600'}>
+                        <span className={f.governor.filled > 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-gray-500 dark:text-gray-400'}>
                           {f.governor.filled > 0 ? '✓' : '✕'}
                         </span>
                       )}
@@ -342,7 +342,7 @@ export function CoverageTable({ states, statesLoading, state, focusCounty, onCle
               {focusCounty.populated_count}/{focusCounty.jurisdiction_count} jurisdictions populated · depth {focusCounty.depth}%
             </p>
           </div>
-          <button onClick={onClearCounty} className="text-xs text-gray-400 hover:text-gray-600 dark:hover:text-gray-200">← back to state</button>
+          <button onClick={onClearCounty} className="text-xs text-gray-500 dark:text-gray-400 hover:text-gray-600 dark:hover:text-gray-200">← back to state</button>
         </div>
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
@@ -358,7 +358,7 @@ export function CoverageTable({ states, statesLoading, state, focusCounty, onCle
                 <tr key={j.ocd_id} className="hover:bg-gray-50 dark:hover:bg-gray-800/40">
                   <td className="px-3 py-2">
                     <div className="font-medium text-gray-900 dark:text-white">{j.name}</div>
-                    <div className="text-[10px] uppercase tracking-wide text-gray-400">{COUNTY_LEVEL_LABEL[j.level]}</div>
+                    <div className="text-[10px] uppercase tracking-wide text-gray-500 dark:text-gray-400">{COUNTY_LEVEL_LABEL[j.level]}</div>
                   </td>
                   <td className="px-3 py-2"><Bool value={j.geofenced} /></td>
                   <td className="px-3 py-2"><Roster actual={j.roster_actual} expected={j.expected_seats} complete={j.expected_seats != null && j.roster_actual >= j.expected_seats} /></td>
@@ -393,7 +393,7 @@ export function CoverageTable({ states, statesLoading, state, focusCounty, onCle
       )}
 
       {!loading && data && data.states.length === 0 && (
-        <div className="rounded-lg border border-gray-200 bg-white p-8 text-center text-gray-400 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-lg border border-gray-200 bg-white p-8 text-center text-gray-500 dark:text-gray-400 dark:border-gray-700 dark:bg-gray-900">
           No coverage files found. Add <code>data/coverage/&lt;state&gt;.yaml</code> to the backend.
         </div>
       )}
@@ -435,7 +435,7 @@ export function CoverageTable({ states, statesLoading, state, focusCounty, onCle
             <div className="mb-6 rounded-lg border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-900">
               <h2 className="mb-1 text-sm font-semibold text-gray-700 dark:text-gray-300">
                 Budget data without a coverage row{' '}
-                <span className="font-normal text-gray-400">({cov.treasury_orphans.length})</span>
+                <span className="font-normal text-gray-500 dark:text-gray-400">({cov.treasury_orphans.length})</span>
               </h2>
               <p className="text-xs text-gray-500 dark:text-gray-400">
                 These jurisdictions have treasury budgets loaded but no officials tracked yet —{' '}
@@ -520,7 +520,7 @@ export function CoverageTable({ states, statesLoading, state, focusCounty, onCle
                       <tr key={`h-${level}`} className="bg-gray-50/70 dark:bg-gray-800/40">
                         <td
                           colSpan={9}
-                          className="px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-gray-400 dark:text-gray-500"
+                          className="px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400"
                         >
                           {LEVEL_LABEL[level]}
                         </td>
@@ -549,7 +549,7 @@ export function CoverageTable({ states, statesLoading, state, focusCounty, onCle
                           <td className="px-4 py-2.5"><Chip value={l.candidates} /></td>
                           <td className="px-4 py-2.5"><Chip value={l.treasury} /></td>
                           <td className="px-4 py-2.5 tabular-nums text-gray-600 dark:text-gray-400">
-                            {l.last_researched ?? <span className="text-gray-300 dark:text-gray-600">—</span>}
+                            {l.last_researched ?? <span className="text-gray-500 dark:text-gray-400">—</span>}
                           </td>
                         </tr>
                       )),

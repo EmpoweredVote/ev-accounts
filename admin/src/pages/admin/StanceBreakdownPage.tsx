@@ -142,7 +142,7 @@ function ExpandedDetail({ topic, cohort }: { topic: TopicBreakdown; cohort: Coho
   const max = Math.max(...rows.map((r) => r[cohort]), 1);
   return (
     <div className="border-t border-gray-100 px-4 py-3 dark:border-gray-800">
-      <div className="mb-1 flex items-center gap-3 text-[10px] font-medium uppercase tracking-wide text-gray-400 dark:text-gray-500">
+      <div className="mb-1 flex items-center gap-3 text-[10px] font-medium uppercase tracking-wide text-gray-500 dark:text-gray-400">
         <span className="w-10 shrink-0" />
         <span className="flex-1" />
         <span className="w-24 shrink-0 text-right">{cohort === 'users' ? 'users' : 'politicians'}</span>
@@ -214,7 +214,7 @@ function TopicRow({
         className="flex w-full items-center gap-3 rounded-lg px-4 py-2.5 text-left hover:bg-gray-50 dark:hover:bg-gray-800/60"
       >
         <span
-          className={`shrink-0 text-gray-400 transition-transform dark:text-gray-500 ${expanded ? 'rotate-90' : ''}`}
+          className={`shrink-0 text-gray-500 dark:text-gray-400 transition-transform ${expanded ? 'rotate-90' : ''}`}
         >
           ▸
         </span>

@@ -58,7 +58,7 @@ function scopeDisplay(entry: AuditEntry): React.ReactNode {
       </span>
     );
   }
-  return <span className="text-gray-400 dark:text-gray-500">Platform-wide</span>;
+  return <span className="text-gray-500 dark:text-gray-400">Platform-wide</span>;
 }
 
 function formatTimestamp(iso: string): string {
@@ -232,7 +232,7 @@ export function RoleAuditPage() {
               ))
             ) : results?.entries.length === 0 ? (
               <tr>
-                <td colSpan={6} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500 text-sm">
+                <td colSpan={6} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400 text-sm">
                   No entries match your filters.
                 </td>
               </tr>
@@ -260,7 +260,7 @@ export function RoleAuditPage() {
                   </td>
                   <td className="px-4 py-3">
                     {entry.action === 'granted' ? (
-                      <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-700 dark:bg-green-900/40 dark:text-green-400">
+                      <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-400">
                         granted
                       </span>
                     ) : (

@@ -269,7 +269,7 @@ export default function Signup() {
                 Resend code
               </button>
               {codeResent && (
-                <p className="mt-1 text-xs text-green-600 dark:text-green-400">A new code is on its way.</p>
+                <p className="mt-1 text-xs text-green-700 dark:text-green-400">A new code is on its way.</p>
               )}
             </div>
           </form>
@@ -508,7 +508,7 @@ export default function Signup() {
                 </p>
 
                 {requestStatus === 'done' ? (
-                  <p className="text-sm text-green-700 font-medium text-center py-2">
+                  <p className="text-sm text-green-700 dark:text-green-400 font-medium text-center py-2">
                     Request submitted! We'll be in touch.
                   </p>
                 ) : (

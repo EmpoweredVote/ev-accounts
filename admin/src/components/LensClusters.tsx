@@ -81,17 +81,17 @@ export function LensClusters({
             <span className="text-sm font-semibold text-gray-900 dark:text-white">
               {shortLensName(lens.name)}
             </span>
-            <span className="ml-auto rounded-full bg-gray-100 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-gray-500 dark:bg-gray-800 dark:text-gray-400">
+            <span className="ml-auto rounded-full bg-gray-100 px-2 py-0.5 text-[11px] font-semibold tabular-nums text-gray-600 dark:bg-gray-800 dark:text-gray-400">
               {lens.topicIds.length}
             </span>
           </header>
           {lens.topicIds.length === 0 ? (
-            <p className="px-3 py-2 text-xs italic text-gray-400 dark:text-gray-500">No topics assigned.</p>
+            <p className="px-3 py-2 text-xs italic text-gray-500 dark:text-gray-400">No topics assigned.</p>
           ) : (
             <ol className="divide-y divide-gray-100 dark:divide-gray-800">
               {lens.topicIds.map((id, i) => (
                 <li key={id} className="flex items-center gap-2 px-3 py-1.5 text-sm">
-                  <span className="w-4 shrink-0 text-right text-[11px] tabular-nums text-gray-400">{i + 1}</span>
+                  <span className="w-4 shrink-0 text-right text-[11px] tabular-nums text-gray-500 dark:text-gray-400">{i + 1}</span>
                   <span className="min-w-0 flex-1 truncate text-gray-800 dark:text-gray-200">{titleFor(id)}</span>
                   {metaFor?.(id)}
                 </li>

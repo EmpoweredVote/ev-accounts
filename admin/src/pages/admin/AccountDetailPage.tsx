@@ -120,11 +120,11 @@ interface PromotionHistoryResponse {
 const TIER_BADGE: Record<string, string> = {
   inform: 'bg-gray-100 text-gray-700',
   connected: 'bg-blue-100 text-blue-700',
-  empowered: 'bg-green-100 text-green-700',
+  empowered: 'bg-green-100 text-green-800',
 };
 
 const STANDING_BADGE: Record<string, string> = {
-  active: 'bg-green-100 text-green-700',
+  active: 'bg-green-100 text-green-800',
   suspended: 'bg-red-100 text-red-700',
 };
 
@@ -387,7 +387,7 @@ export function AccountDetailPage() {
           <div>
             <h1 className="text-2xl font-bold text-gray-900 dark:text-white">{account.display_name}</h1>
             <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">{account.email}</p>
-            <p className="text-gray-400 dark:text-gray-500 text-xs mt-1">ID: {account.id}</p>
+            <p className="text-gray-500 dark:text-gray-400 text-xs mt-1">ID: {account.id}</p>
           </div>
           <div className="flex gap-2">
             <span className={`px-2 py-1 rounded-full text-xs font-medium capitalize ${TIER_BADGE[account.tier] ?? 'bg-gray-100 text-gray-700'}`}>
@@ -498,7 +498,7 @@ export function AccountDetailPage() {
                   </div>
 
                   {(vrDraft.rating < 0 || vrDraft.rating > 150) && (
-                    <p className="text-red-600 text-xs mt-1">Must be between 0 and 150</p>
+                    <p className="text-red-600 dark:text-red-400 text-xs mt-1">Must be between 0 and 150</p>
                   )}
 
                   {account.connected_profile.vq_hold_until &&
@@ -512,12 +512,12 @@ export function AccountDetailPage() {
                             Clear hold
                           </button>
                         ) : (
-                          <span className="text-xs text-orange-700 italic">Hold will be cleared</span>
+                          <span className="text-xs text-orange-700 dark:text-orange-300 italic">Hold will be cleared</span>
                         )}
                       </div>
                     )}
 
-                  {vrError && <p className="text-red-600 text-xs mt-1">{vrError}</p>}
+                  {vrError && <p className="text-red-600 dark:text-red-400 text-xs mt-1">{vrError}</p>}
 
                   <div className="flex gap-2 mt-2">
                     <button
@@ -563,13 +563,13 @@ export function AccountDetailPage() {
                 {account.invited_by.display_name}
               </Link>
             ) : (
-              <span className="text-gray-400 dark:text-gray-500">Seed account</span>
+              <span className="text-gray-500 dark:text-gray-400">Seed account</span>
             )}
           </div>
           <div>
             <span className="font-medium text-gray-600 dark:text-gray-400">Invited users: </span>
             {(account.invited_users?.length ?? 0) === 0 ? (
-              <span className="text-gray-400 dark:text-gray-500">None</span>
+              <span className="text-gray-500 dark:text-gray-400">None</span>
             ) : (
               <span className="space-x-2">
                 {account.invited_users?.map((u) => (
@@ -602,7 +602,7 @@ export function AccountDetailPage() {
           <div className="space-y-2 text-sm">
             <div className="flex">
               <span className="w-48 font-medium text-gray-600 dark:text-gray-400">Days since last calibration:</span>
-              <span className={account.calibration_status.is_at_risk ? 'text-red-600 font-semibold' : 'text-gray-900 dark:text-white'}>
+              <span className={account.calibration_status.is_at_risk ? 'text-red-600 dark:text-red-400 font-semibold' : 'text-gray-900 dark:text-white'}>
                 {account.calibration_status.days_since_last_calibration ?? 'Never'}
               </span>
             </div>
@@ -635,7 +635,7 @@ export function AccountDetailPage() {
 
           {profileData.compass_answers ? (
             profileData.compass_answers.length === 0 ? (
-              <p className="text-sm text-gray-400 dark:text-gray-500">No compass answers recorded.</p>
+              <p className="text-sm text-gray-500 dark:text-gray-400">No compass answers recorded.</p>
             ) : (
               <div className="overflow-hidden rounded border border-gray-200 dark:border-gray-700">
                 <table className="w-full text-sm">
@@ -654,7 +654,7 @@ export function AccountDetailPage() {
                         </td>
                         <td className="px-4 py-3 text-gray-900 dark:text-white font-medium">{answer.value}</td>
                         <td className="px-4 py-3 text-gray-600 dark:text-gray-400">
-                          {answer.write_in_text ?? <span className="text-gray-300">&mdash;</span>}
+                          {answer.write_in_text ?? <span className="text-gray-500 dark:text-gray-400">&mdash;</span>}
                         </td>
                       </tr>
                     ))}
@@ -663,7 +663,7 @@ export function AccountDetailPage() {
               </div>
             )
           ) : (
-            <p className="text-sm text-gray-400 dark:text-gray-500 italic">
+            <p className="text-sm text-gray-500 dark:text-gray-400 italic">
               Compass answers are private for Connected-tier users.
             </p>
           )}
@@ -691,12 +691,12 @@ export function AccountDetailPage() {
                   {profileData.empowered_profile.candidate_page_slug}
                 </a>
               ) : (
-                <span className="text-gray-400 dark:text-gray-500">Not set</span>
+                <span className="text-gray-500 dark:text-gray-400">Not set</span>
               )}
             </div>
             <div className="flex items-center">
               <span className="w-44 font-medium text-gray-600 dark:text-gray-400">Status:</span>
-              <span className={`px-2 py-0.5 rounded-full text-xs font-medium ${profileData.empowered_profile.is_active ? 'bg-green-100 text-green-700' : 'bg-gray-100 text-gray-500'}`}>
+              <span className={`px-2 py-0.5 rounded-full text-xs font-medium ${profileData.empowered_profile.is_active ? 'bg-green-100 text-green-800' : 'bg-gray-100 text-gray-600'}`}>
                 {profileData.empowered_profile.is_active ? 'Active' : 'Inactive'}
               </span>
             </div>
@@ -711,7 +711,7 @@ export function AccountDetailPage() {
             {profileData.empowered_profile.demoted_at && (
               <div className="flex">
                 <span className="w-44 font-medium text-gray-600 dark:text-gray-400">Demoted At:</span>
-                <span className="text-red-600">
+                <span className="text-red-600 dark:text-red-400">
                   {new Date(profileData.empowered_profile.demoted_at as string).toLocaleDateString()}
                 </span>
               </div>
@@ -752,7 +752,7 @@ export function AccountDetailPage() {
                   ))
                 ) : !xpData || xpData.transactions.length === 0 ? (
                   <tr>
-                    <td colSpan={4} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                    <td colSpan={4} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                       No XP transactions found.
                     </td>
                   </tr>
@@ -774,7 +774,7 @@ export function AccountDetailPage() {
                               {expandedId === tx.id ? 'Hide' : 'View'}
                             </button>
                           ) : (
-                            <span className="text-gray-300 text-xs">&mdash;</span>
+                            <span className="text-gray-500 dark:text-gray-400 text-xs">&mdash;</span>
                           )}
                         </td>
                       </tr>
@@ -852,7 +852,7 @@ export function AccountDetailPage() {
                 ))
               ) : !promotionData || promotionData.entries.length === 0 ? (
                 <tr>
-                  <td colSpan={5} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                  <td colSpan={5} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                     No promotions recorded.
                   </td>
                 </tr>
@@ -874,7 +874,7 @@ export function AccountDetailPage() {
                       </span>
                     </td>
                     <td className="px-4 py-3 text-gray-600 dark:text-gray-400">
-                      {entry.note ?? <span className="text-gray-300 dark:text-gray-600">&mdash;</span>}
+                      {entry.note ?? <span className="text-gray-500 dark:text-gray-400">&mdash;</span>}
                     </td>
                   </tr>
                 ))
@@ -945,7 +945,7 @@ export function AccountDetailPage() {
               </button>
             </div>
             {inviteCapMsg && (
-              <p className={`text-xs font-medium ${inviteCapMsg.includes('Failed') ? 'text-red-700 dark:text-ev-red' : 'text-ev-teal'}`}>
+              <p className={`text-xs font-medium ${inviteCapMsg.includes('Failed') ? 'text-red-700 dark:text-ev-red' : 'text-ev-teal dark:text-ev-teal-light'}`}>
                 {inviteCapMsg}
               </p>
             )}
@@ -976,7 +976,7 @@ export function AccountDetailPage() {
             <button
               onClick={() => handleAction('unsuspend')}
               disabled={actionLoading}
-              className="px-4 py-2 bg-green-600 hover:bg-green-700 disabled:bg-green-400 text-white text-sm font-medium rounded-md transition-colors"
+              className="px-4 py-2 bg-green-700 hover:bg-green-800 disabled:bg-green-600 text-white text-sm font-medium rounded-md transition-colors"
             >
               Unsuspend Account
             </button>
@@ -996,7 +996,7 @@ export function AccountDetailPage() {
             <button
               onClick={() => setShowDemoteConfirm(true)}
               disabled={actionLoading}
-              className="px-4 py-2 bg-orange-600 hover:bg-orange-700 disabled:bg-orange-400 text-white text-sm font-medium rounded-md transition-colors"
+              className="px-4 py-2 bg-orange-700 hover:bg-orange-800 disabled:bg-orange-600 text-white text-sm font-medium rounded-md transition-colors"
             >
               Demote Account
             </button>
@@ -1008,7 +1008,7 @@ export function AccountDetailPage() {
               <button
                 onClick={() => handleAction('demote')}
                 disabled={actionLoading}
-                className="px-3 py-1 bg-orange-600 hover:bg-orange-700 text-white text-sm rounded"
+                className="px-3 py-1 bg-orange-700 hover:bg-orange-800 text-white text-sm rounded"
               >
                 Confirm
               </button>
@@ -1044,7 +1044,7 @@ export function AccountDetailPage() {
               <button
                 onClick={() => setShowDeleteConfirm(false)}
                 disabled={deleteLoading}
-                className="px-3 py-1 border border-red-300 text-red-700 text-sm rounded hover:bg-red-100"
+                className="px-3 py-1 border border-red-300 text-red-700 dark:text-red-400 text-sm rounded hover:bg-red-100"
               >
                 Cancel
               </button>

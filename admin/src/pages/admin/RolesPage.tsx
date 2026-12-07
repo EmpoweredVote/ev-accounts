@@ -84,15 +84,15 @@ function UserSearch({ value, displayName, onChange, placeholder }: UserSearchPro
         className="w-full px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 dark:bg-gray-800 dark:border-gray-600 dark:text-white dark:placeholder-gray-500"
       />
       {value && (
-        <p className="mt-0.5 text-xs text-gray-400 font-mono">{value}</p>
+        <p className="mt-0.5 text-xs text-gray-500 dark:text-gray-400 font-mono">{value}</p>
       )}
       {open && (query.trim() || results.length > 0) && !value && (
         <div className="absolute z-20 w-full mt-1 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-md shadow-lg max-h-48 overflow-y-auto">
           {loading && (
-            <div className="px-3 py-2 text-sm text-gray-400">Searching...</div>
+            <div className="px-3 py-2 text-sm text-gray-500 dark:text-gray-400">Searching...</div>
           )}
           {!loading && results.length === 0 && query.trim() && (
-            <div className="px-3 py-2 text-sm text-gray-400">No users found</div>
+            <div className="px-3 py-2 text-sm text-gray-500 dark:text-gray-400">No users found</div>
           )}
           {results.map((u) => (
             <button
@@ -102,7 +102,7 @@ function UserSearch({ value, displayName, onChange, placeholder }: UserSearchPro
               className="w-full text-left px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-gray-700 border-b border-gray-100 dark:border-gray-700 last:border-0"
             >
               <span className="font-medium text-gray-900 dark:text-white">{u.display_name}</span>
-              <span className="ml-2 text-gray-400 text-xs">{u.email}</span>
+              <span className="ml-2 text-gray-500 dark:text-gray-400 text-xs">{u.email}</span>
             </button>
           ))}
         </div>
@@ -203,7 +203,7 @@ export function RolesPage() {
       <div className="bg-white dark:bg-gray-900 rounded-lg shadow p-6 mb-6">
         <h2 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">Available Roles</h2>
         {error && (
-          <div className="mb-3 text-sm text-red-600">{error}</div>
+          <div className="mb-3 text-sm text-red-600 dark:text-red-400">{error}</div>
         )}
         {loading ? (
           <div className="animate-pulse space-y-2">
@@ -226,7 +226,7 @@ export function RolesPage() {
                   <td className="py-2 font-mono text-gray-700 dark:text-gray-300">{role.slug}</td>
                   <td className="py-2 text-gray-900 dark:text-white">{role.name}</td>
                   <td className="py-2">
-                    <span className={`px-2 py-0.5 rounded-full text-xs font-medium ${role.is_active ? 'bg-green-100 text-green-700' : 'bg-gray-100 text-gray-500'}`}>
+                    <span className={`px-2 py-0.5 rounded-full text-xs font-medium ${role.is_active ? 'bg-green-100 text-green-800' : 'bg-gray-100 text-gray-600'}`}>
                       {role.is_active ? 'Active' : 'Inactive'}
                     </span>
                   </td>
@@ -274,7 +274,7 @@ export function RolesPage() {
             {grantRoleSlug && grantRoleSlug !== 'campaign_manager' && (
               <div>
                 <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                  Jurisdiction <span className="font-normal text-gray-400">(optional)</span>
+                  Jurisdiction <span className="font-normal text-gray-500 dark:text-gray-400">(optional)</span>
                 </label>
                 <input
                   type="text"

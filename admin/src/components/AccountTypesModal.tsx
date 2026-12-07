@@ -103,7 +103,7 @@ export default function AccountTypesModal({ open, onClose }: AccountTypesModalPr
             <h2 className="text-2xl font-bold text-white tracking-tight mb-1.5">
               How participation works
             </h2>
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-gray-400">
               Three levels of engagement — go as far as you choose
             </p>
           </div>
@@ -118,7 +118,7 @@ export default function AccountTypesModal({ open, onClose }: AccountTypesModalPr
           </div>
           <div className="px-7 flex mb-5">
             {pillars.map((p) => (
-              <p key={p.key} className="flex-1 text-center text-[9px] font-semibold tracking-widest uppercase text-gray-600">
+              <p key={p.key} className="flex-1 text-center text-[9px] font-semibold tracking-widest uppercase text-gray-400">
                 {p.progressLabel}
               </p>
             ))}
@@ -136,28 +136,28 @@ export default function AccountTypesModal({ open, onClose }: AccountTypesModalPr
                   >
                     {p.icon}
                   </div>
-                  <h3 className="text-xl font-bold text-[#1c1c1c] leading-tight">{p.label}</h3>
+                  <h3 className="text-xl font-bold text-white leading-tight">{p.label}</h3>
                   <p className="text-xs font-medium mt-0.5" style={{ color: p.subtitleColor }}>{p.tagline}</p>
                 </div>
                 {/* Card details */}
                 <div className="bg-[#1e1e1e] p-3.5 flex flex-col gap-3">
                   <div>
-                    <span className="block text-[8.5px] font-bold tracking-wider uppercase text-[#4a4a4a] mb-1">IDENTITY</span>
+                    <span className="block text-[8.5px] font-bold tracking-wider uppercase text-gray-400 mb-1">IDENTITY</span>
                     <span className="inline-flex items-center gap-1.5 bg-[#2a2a2a] rounded-full px-2.5 py-1 text-xs text-gray-300 font-medium">
                       <span className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: p.dotColor }} />
                       {p.identity}
                     </span>
                   </div>
                   <div>
-                    <span className="block text-[8.5px] font-bold tracking-wider uppercase text-[#4a4a4a] mb-1">LOGIN REQUIRED</span>
+                    <span className="block text-[8.5px] font-bold tracking-wider uppercase text-gray-400 mb-1">LOGIN REQUIRED</span>
                     <p className="text-xs text-gray-300 font-medium">{p.loginRequired}</p>
                   </div>
                   <div>
-                    <span className="block text-[8.5px] font-bold tracking-wider uppercase text-[#4a4a4a] mb-1">INTERACTION</span>
+                    <span className="block text-[8.5px] font-bold tracking-wider uppercase text-gray-400 mb-1">INTERACTION</span>
                     <p className="text-xs text-gray-300 font-medium">{p.interaction}</p>
                   </div>
-                  <p className="text-[11px] text-gray-600 leading-relaxed">
-                    <span className="text-gray-500 font-semibold">Why it exists: </span>
+                  <p className="text-[11px] text-gray-400 leading-relaxed">
+                    <span className="text-gray-400 font-semibold">Why it exists: </span>
                     {p.whyItExists}
                   </p>
                 </div>
@@ -176,7 +176,7 @@ export default function AccountTypesModal({ open, onClose }: AccountTypesModalPr
                   <span className="text-sm font-medium text-white">{p.footerTagline}</span>
                 </div>
                 {i < pillars.length - 1 && (
-                  <span key={`arrow-${i}`} className="text-gray-600 text-base flex-shrink-0 px-1 mb-0.5">→</span>
+                  <span key={`arrow-${i}`} className="text-gray-400 text-base flex-shrink-0 px-1 mb-0.5">→</span>
                 )}
               </>
             ))}
@@ -191,9 +191,9 @@ export default function AccountTypesModal({ open, onClose }: AccountTypesModalPr
             >
               Got it
             </button>
-            <p className="text-center text-xs text-gray-500">
+            <p className="text-center text-xs text-gray-400">
               Have an invite code?{' '}
-              <Link to="/signup" onClick={onClose} className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium">
+              <Link to="/signup" onClick={onClose} className="text-ev-teal-light hover:underline font-medium">
                 Create a Connected Account →
               </Link>
             </p>

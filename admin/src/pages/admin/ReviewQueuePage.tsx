@@ -161,7 +161,7 @@ export function ReviewQueuePage() {
         <h1 className="text-2xl font-bold text-gray-900 dark:text-white">Review Queue</h1>
         <button
           onClick={loadData}
-          className="text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors"
+          className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
         >
           Refresh
         </button>
@@ -180,7 +180,7 @@ export function ReviewQueuePage() {
             className={`px-4 py-2 text-sm font-medium border-b-2 -mb-px transition-colors ${
               tab === key
                 ? 'border-ev-red text-red-700 dark:text-ev-red'
-                : 'border-transparent text-gray-500 hover:text-gray-900 dark:hover:text-white'
+                : 'border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white'
             }`}
           >
             {label}
@@ -283,7 +283,7 @@ export function ReviewQueuePage() {
             <div key={topicGroup.topicKey}>
               <h2 className="text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2 flex items-center gap-2">
                 {topicGroup.topicKey}
-                <span className="text-xs font-normal bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 px-1.5 py-0.5 rounded">
+                <span className="text-xs font-normal bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 px-1.5 py-0.5 rounded">
                   {topicGroup.count}
                 </span>
               </h2>
@@ -291,7 +291,7 @@ export function ReviewQueuePage() {
                 {topicGroup.bodies.map((bodyGroup) => (
                   <div key={bodyGroup.body}>
                     <h3 className="text-xs font-medium text-gray-500 dark:text-gray-400 mb-1.5 pl-1">
-                      {bodyGroup.body} <span className="text-gray-400 dark:text-gray-500">({bodyGroup.rows.length})</span>
+                      {bodyGroup.body} <span className="text-gray-500 dark:text-gray-400">({bodyGroup.rows.length})</span>
                     </h3>
                     <div className="space-y-2">
                       {bodyGroup.rows.map((row) => (
