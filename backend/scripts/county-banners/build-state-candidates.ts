@@ -30,7 +30,7 @@ import { sweepCategories, countyCategoryRoots, placeCategoryRoots, type SweepOpt
 import { filterCandidates } from './filter.js';
 import { rankCandidates, selectSpread, PAGE_SIZE } from './rank.js';
 import { renderSourceFrame } from './render.js';
-import { USER_AGENT, fetchWithDeadline } from './commonsClient.js';
+import { fetchResource } from './commonsClient.js';
 
 /** USPS -> the 2-digit FIPS `geofence_boundaries.state` actually holds. */
 export const STATE_FIPS: Record<string, string> = {
@@ -140,9 +140,16 @@ function leafOf(category: string): string {
   return category.replace(/^Category:/, '').split(',')[0].trim();
 }
 
-/** Read a page as text, for CONFIRMING a place name we already hold. Never for sourcing one. */
+/**
+ * Read a page as text, for CONFIRMING a place name we already hold. Never for sourcing one.
+ *
+ * 🔴 THROUGH `fetchResource`, NOT A RAW FETCH. A 429 here used to be unretried, and the loss
+ * was silent in the worst way: `confirmByCaption` would report "not located", which is also
+ * its answer for a caption that genuinely does not name the county. A rate limit would have
+ * read downstream as a finding about the photograph.
+ */
 async function fetchText(url: string): Promise<string> {
-  const res = await fetchWithDeadline(url, { headers: { 'User-Agent': USER_AGENT } });
+  const res = await fetchResource(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.text()).slice(0, 200_000);
 }
@@ -154,7 +161,9 @@ async function defaultRender(file: CandidateFile, outPath: string): Promise<unkn
   // wedged the entire state sweep with no error, no log line and no exit.
   // A LONGER deadline than the API calls get — a 40MB original over a slow hop is legitimate
   // work, and killing it too eagerly would throw away candidates rather than hangs.
-  const res = await fetchWithDeadline(file.url, { headers: { 'User-Agent': USER_AGENT } }, 90_000);
+  // 🔴 AND THROUGH `fetchResource`: a raw fetch here lost 85 of 120 frames to 429s on
+  // 2026-12-07. An option with no frame is one the operator is asked to judge unseen.
+  const res = await fetchResource(file.url, { timeoutMs: 90_000 });
   if (!res.ok) throw new Error(`fetch ${file.title}: HTTP ${res.status}`);
   return renderSourceFrame(Buffer.from(await res.arrayBuffer()), outPath);
 }

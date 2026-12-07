@@ -113,6 +113,24 @@ export function retryAfterMs(res: { headers?: { get?(name: string): string | nul
   return Math.min(Math.max(when - Date.now(), 0), MAX_BACKOFF_MS);
 }
 
+/**
+ * How long to stay away after Wikimedia has rate-limited us.
+ *
+ * 🔴 ONE PLACE DECIDES THIS. Two would drift, and the drift would be invisible: the API
+ * lane and the media lane would each look correct on its own while the run as a whole
+ * obeyed two different rules about the same limiter.
+ *
+ * Wikimedia knows how long it wants us gone, so its `Retry-After` always wins; the
+ * exponential guess is only for when it does not say.
+ */
+export function rateLimitWaitMs(
+  res: { headers?: { get?(name: string): string | null } },
+  attempt: number,
+): number {
+  return retryAfterMs(res)
+    ?? Math.min(RATE_LIMIT_BACKOFF_MS * 2 ** (attempt - 1), MAX_BACKOFF_MS);
+}
+
 /** Commons answered, but with a challenge or a block page rather than data. */
 export class CommonsBlockedError extends Error {
   constructor(message: string) {
@@ -215,15 +233,10 @@ export async function commonsApi(
     }
     lastStatus = res.status;
     if (res.status === 429 || res.status === 503) {
-      // Wikimedia knows how long it wants us gone; prefer its number to ours.
       slowDown();
       const limitNow = res.status === 429 ? RATE_LIMIT_MAX_ATTEMPTS : MAX_ATTEMPTS;
       if (attempt >= limitNow) break;
-      if (backoffMs) {
-        const told = retryAfterMs(res);
-        const guessed = Math.min(RATE_LIMIT_BACKOFF_MS * 2 ** (attempt - 1), MAX_BACKOFF_MS);
-        await sleep(told ?? guessed);
-      }
+      if (backoffMs) await sleep(rateLimitWaitMs(res, attempt));
       continue;
     }
     if (res.status >= 200 && res.status < 300) {
@@ -251,4 +264,81 @@ export async function commonsApi(
   }
   const why = lastError ? ` (last error: ${(lastError as Error).message})` : ` (last status ${lastStatus})`;
   throw new Error(`Commons failed after ${attempt - 1} attempts${why}`);
+}
+
+/**
+ * Fetch something from Wikimedia that is NOT the API: a file's original, a description page.
+ *
+ * 🔴🔴 THE 429 FIX WAS API-ONLY, AND THE OTHER TWO LANES NEVER GOT IT. `commonsApi` learned
+ * to read `Retry-After`, to back off exponentially and to pace the whole run. The two fetches
+ * that do not go through it — the IMAGE DOWNLOAD that writes a review frame, and the caption
+ * lane's page read — still called `fetchWithDeadline` raw. A rate limit there is not a wait,
+ * it is an outright loss with no retry at all, and both losses are quiet:
+ *
+ *   - a lost frame leaves the option on the review page with no picture, so the operator is
+ *     asked to choose between photographs they cannot see;
+ *   - a lost page read makes `confirmByCaption` return "not located", which is the same answer
+ *     it gives for a caption that genuinely does not name the county. A rate limit therefore
+ *     reads downstream as a FINDING ABOUT THE PHOTOGRAPH.
+ *
+ * 🔴 MEASURED 2026-12-07, re-rendering California's re-spread pages: 120 originals requested
+ * back to back, **85 lost to HTTP 429**. A normal sweep hides this, because it renders five
+ * frames between long category walks and never bunches them; re-rendering does bunch them, and
+ * so will any county whose page turns over completely.
+ *
+ * ⚠ IT SHARES THE RUN'S PACING WITH THE API, DELIBERATELY. A rate limit met while downloading
+ * a file teaches the whole process to go gently, exactly as one met on an API call does. The
+ * limiter is not obliged to tell us which of its buckets we emptied, and guessing wrong costs
+ * a real sweep.
+ *
+ * Returns the response for any status it did not retry, INCLUDING a 404: what a missing file
+ * means is the caller's to say, and swallowing it here would flatten "gone" into "rate
+ * limited". It throws only when the retries are spent.
+ */
+export async function fetchResource(url: string, opts: CommonsApiOptions = {}): Promise<Response> {
+  // 🔴 A URL WE CANNOT PARSE WILL NEVER SUCCEED, SO IT IS NOT WORTH A SINGLE RETRY. Unlike
+  // `commonsApi`, which builds its own URL and can trust it, this one is handed whatever a
+  // candidate row carries. Retrying such a row burned four attempts and twelve seconds of
+  // backoff EACH, turning a data fault into a sweep that merely looked slow — the failure
+  // mode this whole client exists to remove.
+  try {
+    new URL(url);
+  } catch {
+    throw new Error(`not a fetchable url: ${String(url).slice(0, 120)}`);
+  }
+  const backoffMs = opts.backoffMs ?? 2000;
+  const timeoutMs = opts.timeoutMs ?? DEFAULT_TIMEOUT_MS;
+  const paceMs = opts.paceMs ?? (backoffMs === 0 ? 0 : pacingMs);
+  let lastStatus = 0;
+  let lastError: unknown = null;
+  let attempt = 0;
+  for (;;) {
+    attempt++;
+    // Same rule as `commonsApi`: the budget depends on what went wrong, so it is recomputed
+    // from the last status rather than fixed before the first attempt.
+    const limit = lastStatus === 429 ? RATE_LIMIT_MAX_ATTEMPTS : MAX_ATTEMPTS;
+    if (attempt > limit) break;
+    await pace(paceMs);
+    let res: Response;
+    try {
+      res = await fetchWithDeadline(url, { headers: { 'User-Agent': USER_AGENT } }, timeoutMs);
+    } catch (e) {
+      lastError = e;
+      lastStatus = 0;
+      if (attempt < MAX_ATTEMPTS) { if (backoffMs) await sleep(backoffMs * attempt); continue; }
+      break;
+    }
+    lastStatus = res.status;
+    if (res.status === 429 || res.status === 503) {
+      slowDown();
+      const limitNow = res.status === 429 ? RATE_LIMIT_MAX_ATTEMPTS : MAX_ATTEMPTS;
+      if (attempt >= limitNow) break;
+      if (backoffMs) await sleep(rateLimitWaitMs(res, attempt));
+      continue;
+    }
+    if (res.status >= 200 && res.status < 300) speedUp();
+    return res;
+  }
+  const why = lastError ? ` (last error: ${(lastError as Error).message})` : ` (last status ${lastStatus})`;
+  throw new Error(`Commons fetch failed after ${attempt - 1} attempts${why}: ${url.slice(0, 120)}`);
 }
