@@ -151,6 +151,22 @@ class FromProductionArchive(unittest.TestCase):
         self.assertIsNone(out)
 
 
+class Api(unittest.TestCase):
+    def test_every_call_goes_through_the_counted_gate(self):
+        m = load()
+        fake = mock.MagicMock()
+        fake.LegiscanRefused = type('LegiscanRefused', (RuntimeError,), {})
+        fake.query.return_value = {'status': 'OK', 'datasetlist': []}
+        with mock.patch.dict(sys.modules, {'legiscan_counted': fake}), \
+                mock.patch.object(m, 'env_value', lambda n: 'postgres://example'), \
+                mock.patch.dict(os.environ, {}, clear=False):
+            self.assertEqual(m.api('k', op='getDatasetList', state='US')['datasetlist'], [])
+            fake.query.side_effect = fake.LegiscanRefused('share spent')
+            with mock.patch.object(m, 'queries_this_month', lambda: 1500), self.assertRaises(SystemExit):
+                m.api('k', op='getDataset', id=1)
+        fake.query.assert_any_call('getDatasetList', state='US')
+
+
 class Paths(unittest.TestCase):
     def test_env_file_is_backend_env_next_to_the_script(self):
         with mock.patch.dict(os.environ, {}, clear=False):

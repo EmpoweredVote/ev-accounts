@@ -21,8 +21,8 @@ Rules this tool enforces:
   4. getDatasetList is reused for 24 h per state (cached in <cache>/_lists/).
   5. At most --max (default 3) dataset downloads per run, at most 10 per UTC day across
      all runs (logged in <cache>/_downloads.log), 20 s apart.
-  6. Every API call first reserves a RESEARCH query through essentials.legiscan_take_query
-     (ev-accounts CA_0459, 2026-12-04): research stops at 1,500 a month, everyone at 9,900.
+  6. Every API call goes through scripts/lib/legiscan_counted.py, which first reserves a RESEARCH query through
+     essentials.legiscan_take_query (CA_0459, 2026-12-04): research stops at 1,500 a month, everyone at 9,900.
   7. Nothing downloads without --go. Without it the tool prints what it WOULD do.
 
 usage: fetch.py <ST> [--from YEAR] [--to YEAR] [--sessions ID,ID] [--go]
@@ -95,25 +95,21 @@ def queries_this_month():
     return int(rows[0]) if rows else 0
 
 
-def take_query():
-    """Reserve one RESEARCH query before the call (ev-accounts CA_0459): research stops at 1,500 a month,
-    everyone at 9,900. The same gate as backend/src/lib/legiscan/client.ts and scripts/lib/legiscan_counted.py."""
-    rows = sql('select queries from essentials.legiscan_take_query(true)')
-    if not rows:
-        sys.exit(f'LegiScan research share (1,500 a month) or overall budget used: '
-                 f'{queries_this_month()}/{MONTHLY_CAP} overall. Stopping; no call made.')
-
-
 def api(key, **q):
-    take_query()
-    url = 'https://api.legiscan.com/?' + urllib.parse.urlencode(dict(q, key=key))
-    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'EmpoweredVoteBot/1.0'}),
-                                timeout=600) as r:
-        d = json.load(r)
-    if d.get('status') != 'OK':
-        # Never echo the URL: it carries the key.
-        sys.exit(f"LegiScan {q.get('op')} refused: {json.dumps(d.get('alert') or d.get('status'))[:300]}")
-    return d
+    """One LegiScan call through the shared counted gate (scripts/lib/legiscan_counted.py, CA_0459): it reserves a
+    RESEARCH query first and stops at the research share. The key and database URL go to the gate through this
+    process's environment only; neither is printed."""
+    sys.path.insert(0, str(HERE.parent / 'lib'))
+    import legiscan_counted
+    os.environ['LEGISCAN_API_KEY'] = key
+    os.environ.setdefault('DATABASE_URL', env_value('DATABASE_URL') or '')
+    op = q.pop('op')
+    try:
+        return legiscan_counted.query(op, **q)
+    except legiscan_counted.LegiscanRefused as e:
+        sys.exit(f'{e} ({queries_this_month()}/{MONTHLY_CAP} overall this month)')
+    except RuntimeError as e:
+        sys.exit(str(e)[:300])
 
 
 def from_production_archive(st, sid, h):
