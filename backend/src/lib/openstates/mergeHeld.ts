@@ -76,6 +76,8 @@ export interface MergeInput {
   lsReal?: Set<string>;
   /** Open States roll calls the file lists as a copy (the planner already left them out of osVotes): copy → kept. */
   osCopies?: Map<string, string>;
+  /** Open States roll calls the file names as the full listing of a `partial` (kept_id): they may pair with LegiScan's incomplete listing. */
+  osPartialKept?: Set<string>;
   /** Open States vote rows already stored in the session (an earlier merge), for deleting listed copies. */
   osStored?: Array<{ id: string; politicianId: string; externalVoteId: string }>;
 }
@@ -105,7 +107,7 @@ export interface MergePlan {
   copyCandidates: Array<{ ids: string[]; undecided: string[]; doubleCounts: boolean }>;
   counts: {
     lsVotes: number; lsRollCalls: number; osVotes: number; osRollCalls: number;
-    pairedExact: number; collisionGroups: number; lsUnpairedRollCalls: number; lsKeptOnPaired: number;
+    pairedExact: number; pairedPartial: number; collisionGroups: number; lsUnpairedRollCalls: number; lsKeptOnPaired: number;
     lsKept: number; osWritten: number; heldBackVotes: number; after: number;
   };
 }
@@ -183,7 +185,24 @@ export function planMerge(inp: MergeInput): MergePlan {
 
   const pairing = pairRollCalls(osRc, lsRc, { ignoreChamber: inp.ignoreChamber });
   const exact = pairing.pairs.filter((p) => p.pass === 'exact');
-  const flagged: Flagged[] = pairing.pairs.filter((p) => p.pass !== 'exact').map((p) => ({
+  // The full roll call of a `partial` decision (rollCallCopies.ts): LegiScan can hold the same incomplete listing (Ohio
+  // 135th HB 399: 82-10 in LegiScan and an early Open States scrape; the journal's 82-11 is the full one). The totals
+  // differ, so the pass above cannot pair them. Pair it with the one LegiScan roll call of its bill, date and chamber on
+  // which every member LegiScan names voted the same as on the full roll call, and that names fewer members.
+  const partialKept = inp.osPartialKept ?? new Set<string>();
+  const inExact = (id: string) => exact.some((p) => p.a.id === id || p.b.id === id);
+  const partialPairs: typeof exact = [];
+  for (const id of partialKept) {
+    const o = osRc.get(id);
+    if (!o || inExact(id)) continue;
+    const fits = [...lsRc.values()].filter((l) => !inExact(l.id) && l.bill === o.bill && l.date === o.date
+      && (inp.ignoreChamber || l.chamber === o.chamber) && l.votes.size < o.votes.size
+      && [...l.votes].every(([pid, pos]) => o.votes.has(pid) && coarse(o.votes.get(pid)!) === coarse(pos)));
+    if (fits.length === 1) partialPairs.push({ a: o, b: fits[0], pass: 'exact', collision: false });
+  }
+  exact.push(...partialPairs);
+  const partialIds = new Set(partialPairs.flatMap((p) => [p.a.id, p.b.id]));
+  const flagged: Flagged[] = pairing.pairs.filter((p) => p.pass !== 'exact' && !partialIds.has(p.a.id) && !partialIds.has(p.b.id)).map((p) => ({
     kind: p.pass as 'date_differs' | 'totals_differ', os: p.a.id, ls: p.b.id, bill: p.a.bill, osDate: p.a.date, lsDate: p.b.date,
   }));
   const pairedOs = new Map(exact.map((p) => [p.a.id, p.b]));
@@ -270,7 +289,7 @@ export function planMerge(inp: MergeInput): MergePlan {
     heldBackOsRollCalls: [...heldBack], lsCopyDeletes, osCopyDeletes, osStrays, copyCandidates: copyCands,
     counts: {
       lsVotes: inp.lsVotes.length, lsRollCalls: lsRc.size, osVotes: inp.osVotes.length, osRollCalls: osRc.size,
-      pairedExact: exact.length, collisionGroups: pairing.collisionGroups, lsUnpairedRollCalls: unpairedLs.length, lsKeptOnPaired,
+      pairedExact: exact.length - partialPairs.length, pairedPartial: partialPairs.length, collisionGroups: pairing.collisionGroups, lsUnpairedRollCalls: unpairedLs.length, lsKeptOnPaired,
       lsKept, osWritten: osWrites.length, heldBackVotes, after: lsKept + osWrites.length,
     },
   };

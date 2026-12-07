@@ -24,6 +24,9 @@
  *                 and the stored rows of an Open States copy are deleted (saved in --rollback with the rest), each replaced
  *                 by the same member's row on the roll call it copies. --apply is refused while a LegiScan group would be
  *                 kept whole beside a paired twin, or an Open States group from several scrapes, is undecided.
+ *                 A `partial` (an incomplete listing of one roll call) is acted on as a copy; its full roll call may pair
+ *                 with LegiScan's own incomplete listing (src/lib/openstates/mergeHeld.ts, osPartialKept).
+ *   Flags are read once each: a flag given twice is refused (src/lib/openstates/cliArgs.ts).
  *
  * Reads: the session row; its bills (idx_leg_bills_session) with cosponsors (uq_leg_bill_cosponsors); its votes
  * (idx_leg_votes_session); the id map (via the Open States planner). Each big read is EXPLAINed first and the run stops
@@ -37,9 +40,10 @@ import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { planOpenStatesImport } from '../../src/lib/openstates/billHistory.js';
 import { planMerge, rebaseOnPriorDeletes, writeMerge, type LsBillRow, type LsVoteRow } from '../../src/lib/openstates/mergeHeld.js';
 import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
+import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 
 const argv = process.argv.slice(2);
-const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
+const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
 const state = arg('--state')?.toUpperCase();
 const extract = arg('--extract');
 const identifier = arg('--identifier');
@@ -139,6 +143,7 @@ async function main(): Promise<number> {
   const fullPlan = planMerge({
     state: state!, osBills: osPlan.bills, osVotes: osPlan.votes, lsBills, lsVotes, ignoreChamber,
     lsCopies: lsDecided.copies, lsReal: lsDecided.real, osCopies: osDecided.copies, osStored,
+    osPartialKept: new Set([...osDecided.partial].map((id) => osDecided.copies.get(id)!)),
   });
   const plan = prior.length ? rebaseOnPriorDeletes(fullPlan, priorIds) : fullPlan;
   const c = plan.counts;
@@ -147,7 +152,7 @@ async function main(): Promise<number> {
   console.log(`  votes in session now: ${JSON.stringify(before)} · bills: ${JSON.stringify(billsBefore)}`);
   console.log(`  bills: LegiScan ${lsBills.length} · Open States ${osPlan.bills.length} · matched ${plan.billMatch.size} · new (Open States only) ${plan.newBills.length} · LegiScan only ${plan.lsOnlyBills}`);
   console.log(`  sponsors filled ${plan.sponsorFills.length} · sponsor differs (LegiScan kept) ${plan.sponsorDiffers.length} · cosponsor links added ${plan.cosponsorAdds.length} (+ new bills' own)`);
-  console.log(`  roll calls: LegiScan ${c.lsRollCalls} · Open States ${c.osRollCalls} · paired exact ${c.pairedExact} (collision groups ${c.collisionGroups}) · LegiScan unpaired (kept whole) ${c.lsUnpairedRollCalls}`);
+  console.log(`  roll calls: LegiScan ${c.lsRollCalls} · Open States ${c.osRollCalls} · paired exact ${c.pairedExact}, full roll call of a partial ${c.pairedPartial} (collision groups ${c.collisionGroups}) · LegiScan unpaired (kept whole) ${c.lsUnpairedRollCalls}`);
   console.log(`  flagged, not paired: ${JSON.stringify(flaggedBy)} · Open States roll calls held back ${plan.heldBackOsRollCalls.length} (${c.heldBackVotes} votes)`);
   console.log(`  member votes: LegiScan ${lsNow.length}${prior.length ? ` now (+${prior.length} deleted by the earlier run)` : ''} → deleted (Open States replaces) ${plan.lsDeletes.length} · kept ${c.lsKept} (on paired roll calls ${c.lsKeptOnPaired})`);
   console.log(`                Open States written ${c.osWritten} · after ${c.after} (change ${signed(c.after - totalBefore)} on ${totalBefore} now)`);

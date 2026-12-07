@@ -26,7 +26,7 @@ import path from 'node:path';
 import { readCopyTsv } from './copyTsv.js';
 import type { CrosswalkRow } from './crosswalk.js';
 import type { OverrideRoutes } from './overrideRoutes.js';
-import { copyCandidates, sameVoters, sessionCopies, undecided, type CopyCandidateGroup, type CopyDecision } from './rollCallCopies.js';
+import { copyCandidates, partOf, sameVoters, sessionCopies, undecided, type CopyCandidateGroup, type CopyDecision } from './rollCallCopies.js';
 import { resolveMemberIds } from '../memberIds.js';
 import { STATE_NAMES, jurisdictionFor, normalizeVoteCast, parseIsoDate } from '../legiscan/helpers.js';
 
@@ -195,12 +195,14 @@ export function voterKey(name: string): string {
 }
 
 interface CopyEvent { plan: SessionPlan; billId: string; date: string | null; org: string; motion: string; allCounts: string[]; voters: Map<string, string>; createdAt: number | null }
-const copyKey = (e: CopyEvent) => [e.billId, e.date, e.org, e.motion, [...e.allCounts].sort().join(',')].join('|');
+const rollCallKey = (e: CopyEvent) => [e.billId, e.date, e.org, e.motion].join('|');
+const copyKey = (e: CopyEvent) => [rollCallKey(e), [...e.allCounts].sort().join(',')].join('|');
 
 /**
  * Apply roll-call-copies.tsv to the planned sessions and list the candidates (rollCallCopies.ts). Returns the ids of
  * the roll calls not to write. Refuses a listed copy (or its kept roll call) this extract does not hold in that
- * session, and a listed copy that is not the same roll call as the one it names (key and voters).
+ * session, a listed copy that is not the same roll call as the one it names (key and voters), and a listed partial
+ * that is not an incomplete listing of it (bill, date, chamber, motion, and partOf).
  */
 function planCopies(state: string, plans: SessionPlan[], events: Map<string, CopyEvent>, decisions: CopyDecision[]): Set<string> {
   const dropped = new Set<string>();
@@ -212,7 +214,9 @@ function planCopies(state: string, plans: SessionPlan[], events: Map<string, Cop
     for (const [copy, kept] of decided.copies) {
       const c = byId.get(copy), k = byId.get(kept);
       if (!c || !k) throw new Error(`roll-call-copies: ${state} ${plan.identifier}: this extract does not hold ${!c ? copy : kept}`);
-      if (copyKey(c) !== copyKey(k) || !sameVoters(c.voters, k.voters)) throw new Error(`roll-call-copies: ${copy} is not the same roll call as ${kept} (bill, date, chamber, motion, totals or voters differ)`);
+      if (decided.partial.has(copy)) {
+        if (rollCallKey(c) !== rollCallKey(k) || !partOf(c.voters, k.voters)) throw new Error(`roll-call-copies: ${copy} is not an incomplete listing of ${kept} (bill, date, chamber or motion differ, a member voted differently, or ${kept} names no more members)`);
+      } else if (copyKey(c) !== copyKey(k) || !sameVoters(c.voters, k.voters)) throw new Error(`roll-call-copies: ${copy} is not the same roll call as ${kept} (bill, date, chamber, motion, totals or voters differ)`);
       dropped.add(copy);
     }
     const groups = copyCandidates(mine.map(([id, e]) => ({ id, key: copyKey(e), voters: e.voters, createdAt: e.createdAt })));

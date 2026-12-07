@@ -53,9 +53,10 @@ import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates
 import { readOverrideRoutes, type OverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
 import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
+import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 
 const argv = process.argv.slice(2);
-const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
+const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
 const state = arg('--state')?.toUpperCase();
 const extract = arg('--extract');
 const sessionsArg = arg('--sessions') ?? 'before-legiscan';

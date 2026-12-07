@@ -12,7 +12,14 @@
  * and 40812). So a copy is decided from a witness, never from the data alone:
  *   - the legislature's own record lists fewer roll calls with that bill, date, chamber and totals than the source holds;
  *   - or both rows cite one roll call of the legislature (LegiScan `state_link`, Maine's "RC #").
- * Each decision is a row of backend/data/bill-history/roll-call-copies.tsv, with the record it was read from. The
+ * Each decision is a row of backend/data/bill-history/roll-call-copies.tsv, with the record it was read from.
+ *
+ * `partial` (2026-12-07, Ohio 135th): an INCOMPLETE listing of one roll call, beside the full one. Ohio's website vote
+ * page leaves out some members who have since left (HB 269, Senate, 2024-02-28: the journal lists one passage vote,
+ * 32-0, naming every senator; a later Open States scrape of the website holds it as 30-0 without Johnson and Kunze).
+ * The copy test cannot see it (the totals differ). Witness: the journal lists one roll call there, and its tally and
+ * members are the full one's. The planner checks the data agrees (same bill, date, chamber and motion; every member the
+ * partial names voted the same on the full one, which names more: partOf) and then treats it as a copy. The
  * tools find the candidates (identical() groups) and act only on the file: a listed copy is never written (Open States
  * planner) or is deleted (openstates-merge.ts), and a candidate the file does not decide stops a write where it would
  * double-count (see the scripts).
@@ -36,7 +43,8 @@ export interface CopyDecision {
   copyId: string;
   /** The roll call it duplicates; for `real`, the other roll call of the pair. */
   keptId: string;
-  decision: 'copy' | 'real';
+  /** `partial`: an incomplete listing of the roll call kept_id (see the header); acted on as a copy. */
+  decision: 'copy' | 'real' | 'partial';
   /** The legislature's record the decision was read from. */
   evidence: string;
   checked: string;
@@ -59,12 +67,12 @@ export function parseCopies(text: string): CopyDecision[] {
     const [state, source, session, copyId, keptId, decision, evidence, checked, note] = f;
     if (!/^[A-Z]{2}$/.test(state)) throw new Error(`roll-call-copies line ${i + 2}: state ${state}`);
     if (source !== 'openstates' && source !== 'legiscan') throw new Error(`roll-call-copies line ${i + 2}: source ${source}`);
-    if (decision !== 'copy' && decision !== 'real') throw new Error(`roll-call-copies line ${i + 2}: decision ${decision}`);
+    if (decision !== 'copy' && decision !== 'real' && decision !== 'partial') throw new Error(`roll-call-copies line ${i + 2}: decision ${decision}`);
     if (!copyId || !keptId || copyId === keptId) throw new Error(`roll-call-copies line ${i + 2}: copy_id and kept_id must be two ids`);
     if (!/^https?:\/\//.test(evidence)) throw new Error(`roll-call-copies line ${i + 2}: evidence must be the legislature's record (a URL)`);
-    out.push({ state, source, session, copyId, keptId, decision, evidence, checked, note });
+    out.push({ state, source, session, copyId, keptId, decision: decision as CopyDecision['decision'], evidence, checked, note });
   }
-  const copies = out.filter((d) => d.decision === 'copy');
+  const copies = out.filter((d) => d.decision !== 'real');
   const seen = new Set<string>();
   for (const d of copies) {
     const k = `${d.source}|${d.copyId}`;
@@ -83,8 +91,10 @@ export function loadCopies(file = COPIES_FILE): CopyDecision[] {
 export function sessionCopies(all: CopyDecision[], state: string, source: CopySource, session: string) {
   const mine = all.filter((d) => d.state === state && d.source === source && d.session === session);
   return {
-    /** copy id → kept id */
-    copies: new Map(mine.filter((d) => d.decision === 'copy').map((d) => [d.copyId, d.keptId])),
+    /** copy id → kept id: every roll call not to write (a `copy` or a `partial`) */
+    copies: new Map(mine.filter((d) => d.decision !== 'real').map((d) => [d.copyId, d.keptId])),
+    /** the ids among `copies` decided `partial` (checked with partOf, not as identical) */
+    partial: new Set(mine.filter((d) => d.decision === 'partial').map((d) => d.copyId)),
     /** unordered pairs decided real */
     real: new Set(mine.filter((d) => d.decision === 'real').flatMap((d) => [`${d.copyId}|${d.keptId}`, `${d.keptId}|${d.copyId}`])),
   };
@@ -116,6 +126,29 @@ export function sameVoters(a: Map<string, string>, b: Map<string, string>, renam
   for (const [v, p] of b) if (!a.has(v)) onlyB.push(p);
   if (onlyA.length > renames || onlyB.length > renames) return false;
   return onlyA.sort().join() === onlyB.sort().join();
+}
+
+/**
+ * `part` is an incomplete listing of `full`: every member named on both voted the same, `full` names more members, and
+ * `part` names at most `renames` members `full` does not, each matched by a member only `full` names with the same vote
+ * (a scrape that prints "District 29" for a senator, as sameVoters).
+ */
+export function partOf(part: Map<string, string>, full: Map<string, string>, renames = 2): boolean {
+  if (part.size >= full.size) return false;
+  const onlyPart: string[] = [];
+  for (const [v, p] of part) {
+    const q = full.get(v);
+    if (q === undefined) onlyPart.push(p);
+    else if (q !== p) return false;
+  }
+  if (onlyPart.length > renames) return false;
+  const spare = [...full].filter(([v]) => !part.has(v)).map(([, p]) => p);
+  for (const p of onlyPart) {
+    const i = spare.indexOf(p);
+    if (i < 0) return false;
+    spare.splice(i, 1);
+  }
+  return true;
 }
 
 export interface CopyCandidateGroup {

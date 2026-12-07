@@ -225,3 +225,34 @@ describe('planMerge: a roll call one source lists twice', () => {
     expect(r.counts.after).toBe(3);
   });
 });
+
+describe('planMerge: the full roll call of a "partial" decision pairs with LegiScan\'s incomplete listing', () => {
+  // Ohio 135th HB 399, House, 2024-06-26: the journal lists one passage vote, 82-11. LegiScan and an early Open States
+  // scrape both hold it as 82-10 (Fowler Arthur's vote missing). The file lists the Open States 82-10 as a partial of
+  // the 82-11; LegiScan's 82-10 must then pair with the 82-11, or the full roll call is held back.
+  const OH = { state: 'OH', ignoreChamber: false, osBills: [osBill('ocd-1', 'HB 399')], lsBills: [lsBill('b1', 'HB399')] };
+  const full = [osVote('ocd-full', 'ocd-1', 'HB 399', 'A', 'yea', { yeaCount: 2, nayCount: 1 }), osVote('ocd-full', 'ocd-1', 'HB 399', 'B', 'yea', { yeaCount: 2, nayCount: 1 }),
+    osVote('ocd-full', 'ocd-1', 'HB 399', 'C', 'nay', { yeaCount: 2, nayCount: 1 })];
+  const lsPart = (bVote = 'yea') => [lsVote('legiscan-1', 'b1', 'A', 'yea', { yeaCount: 2, nayCount: 0 }), lsVote('legiscan-1', 'b1', 'B', bVote, { yeaCount: 2, nayCount: 0 })];
+
+  it('without the decision the full roll call is held back beside LegiScan\'s (the dry-run refusal, OH 135 2026-12-07)', () => {
+    const plan = planMerge({ ...OH, osVotes: full, lsVotes: lsPart() });
+    expect(plan.heldBackOsRollCalls).toEqual(['ocd-full']);
+    expect(plan.lsDeletes).toEqual([]);
+  });
+
+  it('with it, pairs them: LegiScan\'s rows are replaced by the full roll call\'s', () => {
+    const ls = lsPart();
+    const plan = planMerge({ ...OH, osVotes: full, lsVotes: ls, osPartialKept: new Set(['ocd-full']) });
+    expect(plan.heldBackOsRollCalls).toEqual([]);
+    expect(plan.lsDeletes.sort()).toEqual(ls.map((r) => r.id).sort());
+    expect(plan.counts.pairedPartial).toBe(1);
+    expect(plan.counts.after).toBe(3);
+  });
+
+  it('does not pair when a member LegiScan names voted differently on the full roll call', () => {
+    const plan = planMerge({ ...OH, osVotes: full, lsVotes: lsPart('nay'), osPartialKept: new Set(['ocd-full']) });
+    expect(plan.heldBackOsRollCalls).toEqual(['ocd-full']);
+    expect(plan.counts.pairedPartial).toBe(0);
+  });
+});
