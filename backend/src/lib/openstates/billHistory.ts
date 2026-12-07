@@ -17,12 +17,15 @@
  *     `openstates` row of the id map (seat, id_crosswalk, manual). Never by name. Everyone else is skipped
  *     and counted by reason (§ 5): no map row (a former member we do not hold), a name row only, one id on
  *     two people, or no person id at all.
+ *   - name_overrides.json (task ID-8 step 6): a row `convert.py --override-routes` lists is read as tied to the
+ *     person it names (opts.routes), then attaches by the id map like any other. convert.py holds the rules.
  *   - Party is never read: the people tables (`person`, `membership`) are not opened, and every other
  *     table is read by named columns only (TABLES below).
  */
 import path from 'node:path';
 import { readCopyTsv } from './copyTsv.js';
 import type { CrosswalkRow } from './crosswalk.js';
+import type { OverrideRoutes } from './overrideRoutes.js';
 import { resolveMemberIds } from '../memberIds.js';
 import { STATE_NAMES, jurisdictionFor, normalizeVoteCast, parseIsoDate } from '../legiscan/helpers.js';
 
@@ -35,12 +38,12 @@ export const TABLES = {
   billabstract: ['bill_id', 'abstract'],
   billaction: ['bill_id', 'date', 'classification'],
   billsource: ['bill_id', 'url'],
-  billsponsorship: ['bill_id', 'name', 'entity_type', 'primary', 'person_id'],
+  billsponsorship: ['id', 'bill_id', 'name', 'entity_type', 'primary', 'person_id'],
   voteevent: ['id', 'motion_text', 'start_date', 'result', 'bill_id', 'legislative_session_id', 'organization_id'],
   /** Chambers only: a roll call's organization_id names its chamber (lower | upper). */
   organization: ['id', 'classification'],
   votecount: ['vote_event_id', 'option', 'value'],
-  personvote: ['vote_event_id', 'option', 'voter_name', 'voter_id'],
+  personvote: ['id', 'vote_event_id', 'option', 'voter_name', 'voter_id'],
 } as const;
 
 /** The earliest year the backfill takes (ADR 0010 § 1). */
@@ -110,6 +113,8 @@ export interface SessionCounts {
   matchedPeople: number;
   /** Distinct Open States person ids with at least one row skipped (not counting rows with no id). */
   unmatchedPeople: number;
+  /** Rows read as tied to the person name_overrides.json names (opts.routes), before the id map is asked. */
+  overrideRoutes: { votes: number; sponsorships: number };
 }
 
 export interface SessionRow {
@@ -157,6 +162,8 @@ export interface PlanOptions {
    * (Task 3.2): the plan is compared with the LegiScan rows we hold, never written.
    */
   includeHeld?: boolean;
+  /** The rows name_overrides.json moves, from `convert.py --override-routes` (overrideRoutes.ts). */
+  routes?: OverrideRoutes;
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -164,6 +171,7 @@ const emptyCounts = (): SessionCounts => ({
   votesSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0 },
   sponsorshipsSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0, organization: 0 },
   billsSeveralPrimaries: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
+  overrideRoutes: { votes: 0, sponsorships: 0 },
 });
 
 /** The sessions `before-legiscan` means: Open States rows from FIRST_YEAR that start before the first LegiScan-held one. */
@@ -325,6 +333,21 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   }
   if (!loadBySessionUuid.size) return plans;
 
+  // --- name_overrides.json, as convert.py applied it: a listed row is read as tied to the person the entry names.
+  const routed = new Set<string>();
+  const seenRows = { votes: new Set<string>(), sponsorships: new Set<string>() };
+  const route = (kind: 'votes' | 'sponsorships', rowId: string, personId: string | null, plan: SessionPlan): string | null => {
+    seenRows[kind].add(rowId);
+    const r = opts.routes?.[kind][rowId];
+    if (!r) return personId;
+    if (r.from !== personId || r.session !== plan.identifier) {
+      throw new Error(`${state} ${kind} row ${rowId}: the routes file says ${r.session} ${r.from ?? 'no person'}, the extract ${plan.identifier} ${personId ?? 'no person'}. Re-run convert.py --override-routes on this extract.`);
+    }
+    routed.add(`${kind}|${rowId}`);
+    plan.counts.overrideRoutes[kind]++;
+    return r.to;
+  };
+
   // --- Bills of the sessions to load.
   interface BillWork {
     plan: SessionPlan; sessionUuid: string; bill: BillPlan; classes: Set<string>; passed: boolean;
@@ -365,7 +388,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   }
   for await (const r of rows('billsponsorship')) {
     const b = bills.get(r.bill_id!);
-    if (b) b.sponsorships.push({ name: r.name ?? '', entity: r.entity_type ?? '', primary: r.primary === 't', personId: r.person_id });
+    if (b) b.sponsorships.push({ name: r.name ?? '', entity: r.entity_type ?? '', primary: r.primary === 't', personId: route('sponsorships', r.id!, r.person_id, b.plan) });
   }
 
   // --- Roll calls of the sessions to load.
@@ -389,7 +412,18 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   }
   const personVotes: Array<{ eventId: string; option: string; name: string; personId: string | null }> = [];
   for await (const r of rows('personvote')) {
-    if (events.has(r.vote_event_id!)) personVotes.push({ eventId: r.vote_event_id!, option: r.option ?? '', name: r.voter_name ?? '', personId: r.voter_id });
+    const e = events.get(r.vote_event_id!);
+    if (e) personVotes.push({ eventId: r.vote_event_id!, option: r.option ?? '', name: r.voter_name ?? '', personId: route('votes', r.id!, r.voter_id, e.plan) });
+    else seenRows.votes.add(r.id!);
+  }
+  // A route for a planned session must name a row of this extract (a roll call left out above still counts as seen).
+  const planned = new Set([...loadBySessionUuid.values()].map((p) => p.identifier));
+  for (const kind of ['votes', 'sponsorships'] as const) {
+    for (const [rowId, r] of Object.entries(opts.routes?.[kind] ?? {})) {
+      if (planned.has(r.session) && !routed.has(`${kind}|${rowId}`) && !seenRows[kind].has(rowId)) {
+        throw new Error(`${state} ${r.session}: the routes file lists ${kind} row ${rowId}, which this extract does not hold. Re-run convert.py --override-routes on this extract.`);
+      }
+    }
   }
 
   // --- Who we hold. One lookup for every person id the plan names.

@@ -27,6 +27,10 @@
  *                 whose trusted Open States id was added after the session was loaded (task 3.5: a record follows the
  *                 official). The read-back still compares the session's totals with the FULL plan, so it passes only
  *                 when the stored rows plus these people's rows make the whole session.
+ *   --override-routes  the file `convert.py --override-routes <file>` wrote for this extract (task ID-8 step 6): the
+ *                 rows name_overrides.json moves are kept under the member it names (by the id map, like any row).
+ *                 Refused unless written for this extract and the work folder's name_overrides.json bytes (the work
+ *                 folder holds extracts/: three levels above --extract). Without it those rows are skipped, as before.
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *
@@ -41,6 +45,7 @@ import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates/billHistory.js';
+import { readOverrideRoutes, type OverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
 import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
 
 const argv = process.argv.slice(2);
@@ -73,9 +78,12 @@ if (onlyPeople && (includeHeld || emitDir)) {
 const sessions = sessionsArg === 'before-legiscan' ? 'before-legiscan' as const : sessionsArg.split(',').map((s) => s.trim()).filter(Boolean);
 const query = async (sql: string, params: unknown[]) => pool.query(sql, params);
 
+const routesFile = arg('--override-routes');
 let plans: SessionPlan[];
 try {
-  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld });
+  const overridesFile = path.resolve(extract, '..', '..', '..', 'name_overrides.json');
+  const routes: OverrideRoutes | undefined = routesFile ? readOverrideRoutes(routesFile, state, path.resolve(extract), overridesFile) : undefined;
+  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld, routes });
 } catch (err) {
   await pool.end();
   throw err;
@@ -109,6 +117,7 @@ if (onlyPeople) {
 
 const n = (x: number) => x.toLocaleString('en-US');
 console.log(`Open States → bill tables, ${state}, ${apply ? 'PLAN (written below)' : subjectsOnly ? 'PLAN (subjects and queue written below)' : 'DRY RUN (nothing written)'}. Extract: ${path.resolve(extract)}`);
+console.log(routesFile ? `name_overrides.json applied from ${path.resolve(routesFile)} (convert.py --override-routes)` : 'name_overrides.json NOT applied (no --override-routes): the rows it moves are skipped');
 for (const p of plans) {
   if (p.status === 'skip_held') {
     console.log(`\n${p.identifier}: SKIPPED, already held by LegiScan (${p.reason})`);
@@ -121,6 +130,7 @@ for (const p of plans) {
   console.log(`  subjects ${n(c.subjectRows)} on ${n(c.billsWithSubjects)} of ${n(c.bills)} bills · every bill goes on the topic queue`);
   console.log(`  people matched ${n(c.matchedPeople)} · unmatched members ${n(c.unmatchedPeople)} (skipped, ADR 0010 § 5)`);
   console.log(`  member votes skipped: not held ${n(vs.not_held)} · name row only ${n(vs.name_only)} · one id on two people ${n(vs.two_people)} · no person id ${n(vs.no_person_id)}`);
+  if (routesFile) console.log(`  moved by name_overrides.json before the id map: member votes ${n(c.overrideRoutes.votes)} · sponsorships ${n(c.overrideRoutes.sponsorships)}`);
   console.log(`  sponsorships skipped: not held ${n(ss.not_held)} · name row only ${n(ss.name_only)} · one id on two people ${n(ss.two_people)} · no person id ${n(ss.no_person_id)} · committee sponsor ${n(ss.organization)}`);
   console.log(`  roll calls left out: no held voter ${n(c.rollCallsNoHeldVoter)} · no bill ${n(c.rollCallsNoBill)} · bill in another session ${n(c.rollCallsOtherSession)} · bills with several primary sponsors ${n(c.billsSeveralPrimaries)}`);
   const x = cc.get(p.identifier);

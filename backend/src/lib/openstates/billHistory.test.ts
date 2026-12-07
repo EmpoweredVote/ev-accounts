@@ -69,6 +69,7 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       subjectRows: 3,         // NAMED ACTS, "RESOLUTIONS, HONORS", TAXES (" TAXES" is the same label once trimmed)
       matchedPeople: 2,
       unmatchedPeople: 2,     // X (no map row) and C (a name row only)
+      overrideRoutes: { votes: 0, sponsorships: 0 },
     });
     expect(p.unmatched).toEqual([
       { personId: 'ocd-person/X', name: 'Xavier', reason: 'not_held', votes: 1, sponsorships: 2 },
