@@ -195,7 +195,7 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
             {/* Bottom tagline */}
             <div className="px-8 pt-4 pb-5 flex items-center border-t border-gray-100 dark:border-gray-800">
               <div className="flex-1 flex flex-col items-center gap-0.5">
-                <span className="text-[9px] font-bold tracking-widest uppercase text-ev-yellow">INFORM</span>
+                <span className="text-[9px] font-bold tracking-widest uppercase text-yellow-700 dark:text-ev-yellow">INFORM</span>
                 <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Explore freely</span>
               </div>
               <span className="text-gray-300 dark:text-gray-600 px-1 text-lg leading-none">→</span>

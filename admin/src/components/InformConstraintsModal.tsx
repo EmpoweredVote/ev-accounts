@@ -29,21 +29,21 @@ export default function InformConstraintsModal({
 
           <ul className="space-y-3 mb-6">
             <li className="flex items-start gap-2.5 text-sm text-gray-700 dark:text-gray-300">
-              <span className="text-ev-yellow font-bold mt-0.5 shrink-0">✓</span>
+              <span className="text-yellow-700 dark:text-ev-yellow font-bold mt-0.5 shrink-0">✓</span>
               <span>
                 <span className="font-medium text-gray-900 dark:text-white">Full Access to Inform Features</span>
                 {' '}— including the Essentials, Compass, Read &amp; Rank, and Civic Trivia Championships.
               </span>
             </li>
             <li className="flex items-start gap-2.5 text-sm text-gray-700 dark:text-gray-300">
-              <span className="text-ev-yellow font-bold mt-0.5 shrink-0">✓</span>
+              <span className="text-yellow-700 dark:text-ev-yellow font-bold mt-0.5 shrink-0">✓</span>
               <span>
                 <span className="font-medium text-gray-900 dark:text-white">Observe Access to Connect and Empower Features</span>
                 {' '}— You cannot contribute to discussions or vote on our platform until you've authenticated your account.
               </span>
             </li>
             <li className="flex items-start gap-2.5 text-sm text-gray-700 dark:text-gray-300">
-              <span className="text-ev-yellow font-bold mt-0.5 shrink-0">✓</span>
+              <span className="text-yellow-700 dark:text-ev-yellow font-bold mt-0.5 shrink-0">✓</span>
               <span className="flex items-center gap-2 flex-wrap">
                 <span>
                   <span className="font-medium text-gray-900 dark:text-white">Inform Accounts can earn Yellow Gems</span>

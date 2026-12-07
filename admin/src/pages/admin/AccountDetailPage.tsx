@@ -410,7 +410,7 @@ export function AccountDetailPage() {
         )}
         {account.connected_profile && (
           <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
-            <span className="text-ev-yellow font-medium">Yellow: {account.connected_profile.gem_balance_yellow}</span>
+            <span className="text-yellow-700 dark:text-ev-yellow font-medium">Yellow: {account.connected_profile.gem_balance_yellow}</span>
             {' \u00b7 '}
             <span className="text-blue-500 font-medium">Blue: {account.connected_profile.gem_balance_blue}</span>
             {' \u00b7 '}
