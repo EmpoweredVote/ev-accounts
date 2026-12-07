@@ -34,6 +34,10 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   Research reads that copy instead of downloading the dataset again: on 2026-11-13 LegiScan
   paused our key for repeat downloads of unchanged datasets, because research and this job share
   one key. A failed save is logged and never fails the import.
+  A ZIP over 45 MiB is kept instead as `<dataset_hash>.tar.zst`, the same files repacked
+  (`src/lib/legiscan/compactArchive.ts`, migration CA_0573): Storage's project-wide 50 MB upload
+  limit refused the US Congress ZIP (≥ 63.5 MiB), which repacks to about 6 MiB. Unpack with
+  `zstd -d -c <file> | tar -x`; research's `fetch.py` reads both forms.
 - Data is CC BY 4.0. Pages showing it must credit LegiScan (`essentials`
   `LegiScanAttribution.jsx`). Never read or store a legislator's party.
 - Legislators are matched by name inside their own state only. A name with 2 or more

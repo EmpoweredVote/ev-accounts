@@ -13,24 +13,38 @@
  * The hash is in the name, so a changed dataset is a new object and an old one is never
  * overwritten. Bucket created by migration CA_0382.
  *
+ * 🔴 A ZIP over COMPACT_ABOVE_BYTES (45 MiB) is saved instead as `<dataset_hash>.tar.zst`: the same files,
+ * repacked and checked by compactArchive.ts. Storage's project-wide 50 MB upload limit refused the US
+ * Congress ZIP (≥ 63.5 MiB) on 2026-12-06; repacked it is ~7 MiB. A reader looks for `.zip`, then `.tar.zst`.
+ *
  * Saving never fails an import: a refused or failed upload is logged and the run carries on.
  * Dry runs save nothing.
  */
+import { COMPACT_ABOVE_BYTES, compactZip } from './compactArchive.js';
+
 export const ARCHIVE_BUCKET = 'legiscan-datasets';
 
-export function archivePath(state: string, sessionId: number, datasetHash: string): string {
+export type ArchiveFormat = 'zip' | 'tar.zst';
+
+const CONTENT_TYPE: Record<ArchiveFormat, string> = { 'zip': 'application/zip', 'tar.zst': 'application/zstd' };
+
+export function archivePath(state: string, sessionId: number, datasetHash: string, format: ArchiveFormat = 'zip'): string {
   if (!/^[A-Z]{2}$/.test(state)) throw new Error(`archivePath: bad state code ${JSON.stringify(state)}`);
   if (!/^[0-9a-f]{6,64}$/i.test(datasetHash)) throw new Error(`archivePath: bad dataset hash for session ${sessionId}`);
-  return `${state}/${sessionId}/${datasetHash}.zip`;
+  return `${state}/${sessionId}/${datasetHash}.${format}`;
 }
 
-type Uploader = (path: string, zip: Buffer) => Promise<{ error: { message: string; statusCode?: string } | null }>;
+type Uploader = (
+  path: string,
+  bytes: Buffer,
+  contentType: string,
+) => Promise<{ error: { message: string; statusCode?: string } | null }>;
 
 // Loaded on first use, not at import: supabase.ts validates the whole API env on import, which
 // would make every test that imports the importer exit.
-const defaultUploader: Uploader = async (path, zip) => {
+const defaultUploader: Uploader = async (path, bytes, contentType) => {
   const { supabaseAdmin } = await import('../supabase.js');
-  return supabaseAdmin.storage.from(ARCHIVE_BUCKET).upload(path, zip, { contentType: 'application/zip', upsert: false });
+  return supabaseAdmin.storage.from(ARCHIVE_BUCKET).upload(path, bytes, { contentType, upsert: false });
 };
 
 export type ArchiveOutcome = 'saved' | 'already-saved' | 'failed' | 'skipped-dry-run';
@@ -40,15 +54,25 @@ export async function archiveDataset(
   state: string,
   ds: { session_id: number; dataset_hash: string },
   zip: Buffer,
-  opts: { dryRun?: boolean; upload?: Uploader } = {},
+  opts: { dryRun?: boolean; upload?: Uploader; compactAbove?: number } = {},
 ): Promise<ArchiveOutcome> {
   const tag = `[legiscan-archive] ${state} session ${ds.session_id}`;
   if (opts.dryRun) return 'skipped-dry-run';
+  const mib = (n: number) => (n / 1_048_576).toFixed(1);
   try {
-    const path = archivePath(state, ds.session_id, ds.dataset_hash);
-    const { error } = await (opts.upload ?? defaultUploader)(path, zip);
+    const compact = zip.length > (opts.compactAbove ?? COMPACT_ABOVE_BYTES);
+    const format: ArchiveFormat = compact ? 'tar.zst' : 'zip';
+    const path = archivePath(state, ds.session_id, ds.dataset_hash, format);
+    let bytes = zip;
+    let note = '';
+    if (compact) {
+      const c = await compactZip(zip);
+      bytes = c.data;
+      note = ` (the ${mib(zip.length)} MiB ZIP repacked, ${c.files} files checked)`;
+    }
+    const { error } = await (opts.upload ?? defaultUploader)(path, bytes, CONTENT_TYPE[format]);
     if (!error) {
-      console.info(`${tag}: saved ${(zip.length / 1_048_576).toFixed(1)} MiB as ${ARCHIVE_BUCKET}/${path}`);
+      console.info(`${tag}: saved ${mib(bytes.length)} MiB as ${ARCHIVE_BUCKET}/${path}${note}`);
       return 'saved';
     }
     // Same session and hash = same bytes, so an existing object is the copy we wanted.
