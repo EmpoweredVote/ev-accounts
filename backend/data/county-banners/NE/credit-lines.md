@@ -21,6 +21,13 @@ operator's own vertical crop, both carried so a later reader can check a crop wi
 and 222px narrower than the banner. Every other one of the 81 can be cropped without upscaling.
 The credit line is here because the photograph was chosen; the crop step has to deal with it.
 
+🔴🔴 **AND ON 2026-12-07 THE CROP STEP FOUND THE REAL PROBLEM: THE PHOTOGRAPH IS OF COLORADO.**
+The Pawnee Buttes are in the Pawnee National Grassland, Weld County, Colorado — the file says so
+in its own categories, and the Flickr original it was copied from is titled "pawnee buttes |
+northeastern colorado, closer to nebraska th…". It is the ONLY one of the 81 that was placed by
+caption rather than by coordinate. 🔴 **DO NOT PASTE THE pawnee-county-ne LINE.** Nothing was
+uploaded for 31133; the recommendation is that the county move to `exhausted`.
+
   //   adams-county-ne - Showboat Blvd N of Hackberry St, Pauline, Nebraska | Ammodramus | CC0 (2558x999, anchor 0.50)
   //   antelope-county-ne - Elgin, Nebraska 2nd from Cedar 1 | Ammodramus | CC0 (2373x883, anchor 0.13)
   //   banner-county-ne - Banner County N buttes 3 | Ammodramus | Public domain (2560x1305, anchor 0.42)

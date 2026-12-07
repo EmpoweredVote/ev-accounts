@@ -12,6 +12,67 @@ the next state will need it.
 
 ---
 
+## ✅✅ 80 ASSETS ARE CROPPED AND LIVE ON THE CDN — 2026-12-07
+
+**`politician_photos/counties/<slug>-county-ne.jpg`, 80 of them, all 1700x540, all 80
+distinct, every one re-downloaded from the public URL and compared byte for byte against the
+local crop.** The per-asset record — slug, bucket path, sha256, source file, source size,
+licence, author, the operator's anchor and focus — is `shipped-assets.json`, beside this file.
+
+Built by the Essentials repo's own `scripts/banners/process_banner.py` and uploaded by its
+`scripts/banners/upload_banner.py`, the same two scripts that shipped Indiana's 92, so these
+assets went through the EXIF step that caught `cities/glendora.jpg` upside down.
+
+🟢 **The negative control was taken BEFORE the uploads and it was cold:** every
+`counties/*-county-ne.jpg` key answered HTTP 400 with an 88-byte JSON body, while
+`counties/adams-county-in.jpg` answered a 278KB JPEG. So "it serves" afterwards is evidence
+of this upload and not of something that was already there. ▶ `pawnee-county-ne` is STILL
+cold, deliberately, and it is the control that keeps this sweep honest.
+
+### 🔴🔴 PAWNEE COUNTY'S PHOTOGRAPH IS OF COLORADO, AND THE COUNTY HAS NOTHING
+
+`File:Pawnee Butte Nebraska.jpg` is **the Pawnee Buttes, in the Pawnee National Grassland —
+Weld County, COLORADO.** Its own Commons categories say so (`Pawnee National Grassland`), and
+the Flickr original it was copied from is titled *"pawnee buttes | northeastern colorado,
+closer to nebraska th…"*. The Commons re-upload's description turned that into *"The Pawnee
+Buttes in Nebraska"*, and somebody filed it under
+`Category:Geography of Pawnee County, Nebraska` on the strength of it.
+
+🔴 **IT IS THE ONLY ONE OF THE 81 THAT WAS NOT PLACED BY COORDINATE.** Measured:
+`located_by = 'geometry'` for 80, `'caption'` for 1 — and the 1 is this. The file carries no
+coordinates at all (`lat`/`lon` NULL), so the polygon gate never had anything to refuse. The
+design doc's rule was right and is now paid for: *"Commons category traversal is useful for
+recall and is not evidence of location."*
+
+🔴🔴 **AND THIS WAS THE CAPTION LANE'S FIRST LIVE PROMOTION. ONE OF ONE IS WRONG.** The lane
+was never exercised before — Delaware's three counties filled every slot from geometry — and
+Nebraska's thin counties are what finally ran it. Its second leg is a "confirming source", and
+the confirming source here is the Flickr page that says **Colorado**. ▶ **The leg checks that
+a second source MENTIONS the place name, not that it PLACES the photograph there.** A page
+titled "northeastern colorado, closer to nebraska" contains "nebraska" and passes.
+
+**Pawnee has three candidates and not one is a banner.** All three were cropped and looked at:
+
+| Candidate | | Why not |
+| --- | --- | --- |
+| Pawnee Butte Nebraska | 1478x1971 | **Colorado.** Also 222px narrower than the banner |
+| Barneston bridge | 4288x2848 | A **STOP sign** with ROAD CLOSED and BRIDGE OUT across a derelict crossing — signage, not a place (Howard County's failure mode) |
+| Mission Bridge | 1200x1800 | Brush and a creek, no subject, and 500px too narrow |
+
+▶ **Recommended: Pawnee moves `keep` → `exhausted`** (the status `CC_0602` added yesterday),
+and its line comes out of `credit-lines.md`. That makes Nebraska **80 shipping / 13 with
+nothing**. It is the operator's call and nothing was changed in production.
+
+### What is left after this
+
+1. The Essentials PR: 80 `CURATED_COUNTY` entries keyed by geoid, each above its credit line,
+   plus the coverage rows. 🔴 Three artifacts, not one — image, credit line, coverage row.
+2. `node scripts/gen-banners-json.mjs` and **read the counts**: `credited` must rise by 80 and
+   `uncredited` must not move.
+3. Deploy Essentials, then check a rendered `<img>`, not the API.
+
+---
+
 ## ✅✅ THE REVIEW HAS SINCE BEEN DONE ON THE PAGE — MEASURED ON PROD 2026-12-07
 
 🔴 **READ THIS BEFORE THE 2026-12-05 SECTION BELOW, WHICH IS NOW HISTORY.** That section ends
@@ -147,6 +208,10 @@ the formatter and its 35 tests are `scripts/county-banners/creditLine.ts`.
 portrait, and 222px narrower than the banner itself. Measured against all 81: it is the ONLY
 one that cannot be cropped without upscaling. The crop step has to deal with it; the credit
 line exists because the photograph was chosen.
+
+⚠ **AND THE SIZE IS THE SMALLER OF ITS TWO PROBLEMS — the photograph is of COLORADO.** Found
+on 2026-12-07 by looking at the crop. See the section at the top of this file; the line stays
+here, struck through in effect, until the operator rules on the county.
 
 #### What the credit lines were made from
 
