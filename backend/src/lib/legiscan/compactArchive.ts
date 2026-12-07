@@ -11,7 +11,7 @@
  * gives. Every file is checked against the CRC-32 and size the ZIP records for it, and the compressed result is
  * decompressed again and compared with what went in, before anything is uploaded.
  *
- * Readers: `.planning/research/legiscan-cache/fetch.py` (`<hash>.tar.zst` when `<hash>.zip` is absent). Unpack by
+ * Readers: `scripts/legiscan/fetch.py` (`<hash>.tar.zst` when `<hash>.zip` is absent). Unpack by
  * hand with `zstd -d -c <hash>.tar.zst | tar -x`, or Python 3.14+ `tarfile.open(path, 'r:zst')`.
  */
 import { once } from 'node:events';

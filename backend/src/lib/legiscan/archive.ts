@@ -7,7 +7,7 @@
  * dataset again with the same key. LegiScan sees one customer, so those count as repeats.
  *
  * Saving the ZIP here lets research read OUR copy instead of asking LegiScan again
- * (`.planning/research/legiscan-cache/fetch.py` checks this bucket first).
+ * (`scripts/legiscan/fetch.py` checks this bucket first).
  *
  * Layout: private bucket `legiscan-datasets`, object `<ST>/<session_id>/<dataset_hash>.zip`.
  * The hash is in the name, so a changed dataset is a new object and an old one is never
