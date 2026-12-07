@@ -83,6 +83,19 @@ export interface BuildDeps {
   geosearch?: (box: CountyBox, opts?: GeosearchOptions) => Promise<CandidateFile[]>;
   /** Read a confirming page's text for the caption lane. Injected in tests. */
   fetchText?: (url: string) => Promise<string>;
+  /**
+   * Work on these geoids only; every other county in the state is left exactly as it is.
+   *
+   * 🔴 THIS EXISTS SO NOBODY IS EVER TEMPTED TO FAKE `swept`. Resume skips a county only
+   * when its row says `swept: true`, so the obvious way to keep an expensive county out of
+   * a re-run is to hand-edit that flag — which destroys the one field that separates "we
+   * looked and found nothing" from "we never looked". Los Angeles on 2026-12-06 was the
+   * case in point: already banner'd and not worth 42,045 files of re-sweeping, but its
+   * sweep genuinely never completed, so saying otherwise would have been a lie in the data.
+   *
+   * An unlisted county is not written, not re-rendered, and not returned.
+   */
+  only?: string[];
 }
 
 /** What is written to disk: the operator's page plus the accounting behind it. */
@@ -181,7 +194,25 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
   const counties = await listCounties(stateFips, deps.query);
   const rows: CountyFile[] = [];
 
+  // A caller that names counties must name ones this state actually has; a typo'd geoid
+  // would otherwise sweep nothing at all and exit 0, looking like a completed run.
+  const only = deps.only && deps.only.length > 0 ? new Set(deps.only) : null;
+  if (only) {
+    const known = new Set(counties.map((c) => c.geoid));
+    const unknown = [...only].filter((g) => !known.has(g));
+    if (unknown.length > 0) {
+      throw new Error(`--only names ${unknown.length} geoid(s) not in ${usps}: ${unknown.join(', ')}`);
+    }
+  }
+
   for (const county of counties) {
+    if (only && !only.has(county.geoid)) {
+      // Not asked for: return the row as it stands, untouched, so the caller's summary
+      // still describes the whole state rather than only the slice that was worked on.
+      const prev = readPrevious(path.join(outDir, `${county.geoid}.json`));
+      if (prev) rows.push(prev);
+      continue;
+    }
     const file = path.join(outDir, `${county.geoid}.json`);
     // Resume: a county already swept is left alone. One left swept:false by a crashed
     // run is NOT -- that is the whole reason the flag exists.

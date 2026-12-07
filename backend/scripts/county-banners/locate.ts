@@ -50,6 +50,34 @@ const COUNTY_SQL = `
    WHERE mtfcc = 'G4020' AND state = $1
    ORDER BY geo_id`;
 
+/**
+ * How many points one containment query may carry.
+ *
+ * 🔴 THIS QUERY HAS NO INDEX TO HIDE BEHIND AND ITS COST IS LINEAR IN THE POINT COUNT.
+ * The points are constructed in the query, so nothing can be pre-indexed: the planner
+ * nested-loops every point against the state's county polygons and runs ST_Contains on
+ * each. EXPLAIN ANALYZE on prod, 500 scattered CA points: 532 ms — call it ~1 ms a point
+ * as a FLOOR, since real photo coordinates cluster inside polygons rather than out over
+ * the ocean. Los Angeles sends 35,727 points, so unbatched it is a ~38 s query against
+ * role timeouts that run 8 s (authenticated) to 30 s (ev_api).
+ *
+ * ⚠ THIS IS A LATENT RISK, NOT A BUG ANYONE HAS SEEN BITE. Batched at 1,000 it cannot
+ * bite at all, which is why the batching is here. Do not read it as the explanation for
+ * any zero-candidate county you are looking at — see below.
+ *
+ * 🔴 WHAT ACTUALLY EMPTIED THE BIG CALIFORNIA COUNTIES WAS COMMONS, NOT POSTGRES.
+ * On 2026-12-05/06 Alameda, Los Angeles, Orange, San Diego and Santa Clara all wrote out
+ * `candidates: []` with an untouched `rejected: {}`, and the size correlation made this
+ * query look guilty. The run log named the real cause:
+ *     ! 06073 San Diego County: Commons failed after 4 attempts (last status 429)
+ * They are the counties that issue the MOST Commons requests — Los Angeles sweeps 42,045
+ * files, which is 841 metadata calls at 50 titles each on top of 609 category calls — so
+ * they are simply the ones most likely to trip Wikimedia's rate limit. The correlation
+ * with size was real; the mechanism was not this one. Fix rate limiting in
+ * `commonsClient.ts` (honour `Retry-After`, back off harder on 429), not here.
+ */
+const MAX_POINTS_PER_QUERY = 1000;
+
 // (mtfcc, geo_id) is the key -- geo_id alone is NOT unique and collides across layers.
 const CONTAINS_SQL = `
   SELECT g.geo_id, f.title
@@ -184,24 +212,26 @@ export async function assignToCounties(files: CandidateFile[], stateFips: string
   const placeable = files.filter((f) => f.lat !== null && f.lon !== null);
   if (placeable.length === 0) return { located, unlocated, outside: [] };
 
-  const rows = await query(CONTAINS_SQL, [
-    stateFips,
-    placeable.map((f) => f.title),
-    placeable.map((f) => f.lat as number),
-    placeable.map((f) => f.lon as number),
-  ]);
-
   const byTitle = new Map(placeable.map((f) => [f.title, f]));
   const matched = new Set<string>();
-  for (const r of rows) {
-    const title = String(r.title);
-    const geoid = String(r.geo_id);
-    const file = byTitle.get(title);
-    if (!file) continue;
-    matched.add(title);
-    const list = located.get(geoid) ?? [];
-    list.push(file);
-    located.set(geoid, list);
+  for (let i = 0; i < placeable.length; i += MAX_POINTS_PER_QUERY) {
+    const chunk = placeable.slice(i, i + MAX_POINTS_PER_QUERY);
+    const rows = await query(CONTAINS_SQL, [
+      stateFips,
+      chunk.map((f) => f.title),
+      chunk.map((f) => f.lat as number),
+      chunk.map((f) => f.lon as number),
+    ]);
+    for (const r of rows) {
+      const title = String(r.title);
+      const geoid = String(r.geo_id);
+      const file = byTitle.get(title);
+      if (!file) continue;
+      matched.add(title);
+      const list = located.get(geoid) ?? [];
+      list.push(file);
+      located.set(geoid, list);
+    }
   }
   // A coordinate inside no county is a finding -- a bad geotag or a photo genuinely
   // elsewhere. It is counted and returned, never quietly dropped.
