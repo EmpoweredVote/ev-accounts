@@ -13,7 +13,7 @@
  * The site is public; there is no key. The fetch uses the caller's honest user-agent and is placed AFTER the
  * robots.txt gate in verificationFetch.ts, like any live fetch of a public site.
  */
-import { pdfBodyFor, readStateRollCallDocs, readStateRollCallHtml, renderStateRollCall, stateRollCallDocs, stateRollCallMinGapMs, statePostbackOf } from '../stateRollCallEvidence.js';
+import { pdfBodyFor, readStateRollCallDocs, readStateRollCallHtml, renderStateRollCall, stateRollCallDocs, stateRollCallMoreDocs, stateRollCallMinGapMs, statePostbackOf } from '../stateRollCallEvidence.js';
 import { extractPdfItems, looksLikePdfBytes } from '../pdfText.js';
 import { fetchWithHostTrust } from './hostTrust.js';
 import { isPubinfoDoc, readPubinfoDoc } from './caPubinfo.js';
@@ -66,25 +66,29 @@ export async function fetchStateRollCallText(url: string, deps: StateRollCallDep
   const gap = stateRollCallMinGapMs(url);
   const now = deps.now ?? Date.now;
   const bodies: string[] = [];
-  for (const doc of docs) {
-    const several = docs.length > 1;
+  /** One document's body onto `bodies`; false when it cannot be had. */
+  const take = async (doc: string, several: boolean): Promise<boolean> => {
     // California: a file on this machine (caPubinfo.ts), never a request
     if (isPubinfoDoc(doc)) {
       const local = (deps.readLocal ?? readPubinfoDoc)(doc);
-      if (local === null) return null;
+      if (local === null) return false;
       bodies.push(local);
-      continue;
+      return true;
     }
     const hit = several ? kept.get(doc) : undefined;
-    if (hit && now() - hit.at < KEEP_MS) { bodies.push(hit.body); continue; }
+    if (hit && now() - hit.at < KEEP_MS) { bodies.push(hit.body); return true; }
     const body = await fetchOne(doc, gap, deps);
-    if (body === null) return null;
+    if (body === null) return false;
     if (several) {
       kept.set(doc, { body, at: now() });
       if (kept.size > KEEP_MAX) kept.delete(kept.keys().next().value as string);
     }
     bodies.push(body);
-  }
+    return true;
+  };
+  for (const doc of docs) if (!(await take(doc, docs.length > 1))) return null;
+  // Maryland: then the page of each member the vote names (stateRollCallMoreDocs), from what was fetched first
+  for (const doc of stateRollCallMoreDocs(bodies, url)) if (!(await take(doc, true))) return null;
   const render = readStateRollCallDocs(bodies, url);
   if (render) return render;
   // a local data file is no page: nothing to hand on as plain text
