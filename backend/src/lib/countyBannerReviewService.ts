@@ -115,11 +115,26 @@ const STATES_SQL = `
    GROUP BY state_usps
    ORDER BY state_usps`;
 
+/**
+ * 🔴 ARCHIVED OPTIONS ARE NOT SERVED, AND THE FILTER IS THE WHOLE OF IT.
+ *
+ * A re-sweep moves every option it no longer offers to rank ARCHIVED_RANK or above rather than
+ * deleting it (ev_api holds no DELETE on that table, by design — see CC_0457 and the band
+ * comment in scripts/county-banners/import-state.ts). Those rows stay as evidence of what an
+ * earlier sweep found. Without this bound they would come straight back onto the review page,
+ * and the operator would be choosing between the new page AND every page before it.
+ *
+ * The one rank BETWEEN the page and the archive is CARRIED_CHOICE_RANK (900): an option the
+ * operator already kept that this sweep no longer offers. It is under the bound deliberately,
+ * so it is still served — last, after the page — and the page labels it.
+ */
+const SERVED_RANK_LIMIT = 9000;
+
 const STATE_COUNTIES_SQL = `
   SELECT r.*,
          (SELECT json_agg(c ORDER BY c.rank_position)
             FROM essentials.county_banner_candidates c
-           WHERE c.geoid = r.geoid) AS candidates
+           WHERE c.geoid = r.geoid AND c.rank_position < ${SERVED_RANK_LIMIT}) AS candidates
     FROM essentials.county_banner_review r
    WHERE r.state_usps = $1
    ORDER BY r.county_name`;
@@ -165,7 +180,7 @@ const DECIDE_SQL = `
   SELECT u.*,
          (SELECT json_agg(c ORDER BY c.rank_position)
             FROM essentials.county_banner_candidates c
-           WHERE c.geoid = u.geoid) AS candidates
+           WHERE c.geoid = u.geoid AND c.rank_position < ${SERVED_RANK_LIMIT}) AS candidates
     FROM upd u`;
 
 const WRITABLE_SQL = `

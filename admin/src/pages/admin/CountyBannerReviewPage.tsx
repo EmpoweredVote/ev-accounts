@@ -24,7 +24,8 @@ import {
 } from './countyBannerCrop';
 import {
   emptyKind, keepBlocker, savingLineText, saveStampText, frameStatus, creditLine, mergeSaved,
-  type CountyReviewRow, type CandidateRow, type SaveState,
+  splitOptions, filterCounties, filterCounts, emptyFilterText, COUNTY_FILTERS,
+  type CountyReviewRow, type CandidateRow, type SaveState, type CountyFilter,
 } from './countyBannerReviewState';
 
 interface StateSummary {
@@ -86,6 +87,36 @@ function CropPreview({ c, anchor, focus }: { c: CandidateRow; anchor: number; fo
   );
 }
 
+/** One option thumbnail. Extracted so the carried-over choice renders identically to the page. */
+function OptionButton({ c, selected, failedFrames, onPick, onFail }: {
+  c: CandidateRow; selected: boolean; failedFrames: Set<string>;
+  onPick: (t: string) => void; onFail: (url: string) => void;
+}) {
+  const state = frameStatus(c, failedFrames);
+  return (
+    <button
+      onClick={() => onPick(c.commonsTitle)}
+      className={`w-32 h-20 overflow-hidden border-2 ${selected ? 'border-ev-red' : 'border-transparent'}`}
+      title={c.commonsTitle}
+    >
+      {state === 'ok' ? (
+        <img
+          src={c.frameUrl}
+          alt={c.commonsTitle}
+          className="w-full h-full object-cover"
+          // 🔴 A frame that fails to load must SAY so. An empty box is how an operator ends up
+          // approving alt text.
+          onError={() => onFail(c.frameUrl)}
+        />
+      ) : (
+        <span className="block w-full h-full grid place-items-center bg-red-50 text-red-800 text-[10px] p-1">
+          {state === 'missing' ? 'no frame was stored' : 'frame failed to load'}
+        </span>
+      )}
+    </button>
+  );
+}
+
 function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: CountyReviewRow) => void }) {
   const [selected, setSelected] = useState<string | null>(row.chosenTitle);
   const [anchor, setAnchor] = useState<number>(row.verticalAnchor ?? 0.5);
@@ -103,6 +134,13 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
   const blocker = keepBlocker(live, selected, sighted, failedFrames);
   const empty = emptyKind(row);
   const chosen = row.candidates.find((c) => c.commonsTitle === selected) ?? null;
+  // The carried-over choice is split off the page so it can be shown apart and labelled.
+  // `row.chosenTitle` is deliberately the SAVED title, not `selected`: the label must describe
+  // what is recorded in the database, not what the operator is currently hovering over.
+  const { page, carried } = splitOptions(row);
+  const markFrameFailed = useCallback(
+    (url: string) => setFailedFrames((s) => new Set(s).add(url)), [],
+  );
 
   async function decide(status: 'keep' | 'needs_another_look') {
     setSave({ kind: 'saving' });
@@ -145,35 +183,33 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
 
       {row.candidates.length > 0 && (
         <>
-          <div className="flex gap-2 flex-wrap">
-            {row.candidates.map((c) => {
-              const state = frameStatus(c, failedFrames);
-              return (
-                <button
-                  key={c.commonsTitle}
-                  onClick={() => setSelected(c.commonsTitle)}
-                  className={`w-32 h-20 overflow-hidden border-2 ${
-                    selected === c.commonsTitle ? 'border-ev-red' : 'border-transparent'
-                  }`}
-                  title={c.commonsTitle}
-                >
-                  {state === 'ok' ? (
-                    <img
-                      src={c.frameUrl}
-                      alt={c.commonsTitle}
-                      className="w-full h-full object-cover"
-                      // 🔴 A frame that fails to load must SAY so. An empty box is how an
-                      // operator ends up approving alt text.
-                      onError={() => setFailedFrames((s) => new Set(s).add(c.frameUrl))}
-                    />
-                  ) : (
-                    <span className="block w-full h-full grid place-items-center bg-red-50 text-red-800 text-[10px] p-1">
-                      {state === 'missing' ? 'no frame was stored' : 'frame failed to load'}
-                    </span>
-                  )}
-                </button>
-              );
-            })}
+          <div className="flex gap-2 flex-wrap items-start">
+            {page.map((c) => (
+              <OptionButton
+                key={c.commonsTitle} c={c} selected={selected === c.commonsTitle}
+                failedFrames={failedFrames} onPick={setSelected} onFail={markFrameFailed}
+              />
+            ))}
+
+            {/* 🔴 THE CARRIED-OVER CHOICE, SET APART SO IT CANNOT BE MISTAKEN FOR A NEW OPTION.
+                This photograph is on the page only because the operator kept it before and
+                this sweep stopped offering it. It sits after a divider, labelled, so that
+                "nothing on this page is what I picked last time" is visible rather than
+                something they have to remember. */}
+            {carried && (
+              <div className="flex items-start gap-2 pl-2 ml-1 border-l border-gray-300 dark:border-gray-600">
+                <div className="space-y-1">
+                  <OptionButton
+                    c={carried} selected={selected === carried.commonsTitle}
+                    failedFrames={failedFrames} onPick={setSelected} onFail={markFrameFailed}
+                  />
+                  <p className="w-32 text-[10px] leading-tight text-amber-700 dark:text-amber-400">
+                    Your current choice. This sweep no longer offers it — it is kept here until
+                    you pick something else.
+                  </p>
+                </div>
+              </div>
+            )}
           </div>
 
           {chosen && (
@@ -244,6 +280,12 @@ export function CountyBannerReviewPage() {
   const [rows, setRows] = useState<CountyReviewRow[] | null>(null);
   const [health, setHealth] = useState<{ writable: boolean } | null>(null);
   const [readError, setReadError] = useState<string | null>(null);
+  // 🔴 DEFAULTS TO THE WORK, NOT TO EVERYTHING. California is 58 counties and Indiana is 92;
+  // finding the handful still outstanding by scrolling past the decided ones is the task this
+  // filter exists to remove. 'all' is one click away and the counts are always visible, so
+  // nothing is hidden — but the page opens on what is left to do.
+  const [filter, setFilter] = useState<CountyFilter>('pending');
+  const [decidedHere, setDecidedHere] = useState<ReadonlySet<string>>(new Set());
 
   useEffect(() => {
     // The health probe is deliberately independent of the data read: one failing must not
@@ -260,6 +302,9 @@ export function CountyBannerReviewPage() {
     setState(usps);
     setRows(null);
     setReadError(null);
+    // A fresh read is the moment the counts become true again, so this session's decisions
+    // stop being pinned and fall under whatever filter now describes them.
+    setDecidedHere(new Set());
     apiFetch<CountyReviewRow[]>(`/admin/county-banners/${usps}`)
       .then(setRows)
       .catch((e) => setReadError(e instanceof Error ? e.message : String(e)));
@@ -267,9 +312,18 @@ export function CountyBannerReviewPage() {
 
   const onSaved = useCallback((saved: CountyReviewRow) => {
     setRows((prev) => prev?.map((r) => (r.geoid === saved.geoid ? mergeSaved(r, saved) : r)) ?? prev);
+    // Keep the card on screen under the active filter so its save stamp can be read.
+    setDecidedHere((s) => new Set(s).add(saved.geoid));
   }, []);
 
   const line = useMemo(() => savingLineText(health), [health]);
+  const counts = useMemo(() => filterCounts(rows ?? []), [rows]);
+  const visible = useMemo(
+    () => filterCounties(rows ?? [], filter, decidedHere), [rows, filter, decidedHere],
+  );
+  const emptyText = useMemo(
+    () => (rows ? emptyFilterText(filter, counts) : null), [rows, filter, counts],
+  );
 
   return (
     // 🔴 THE PAGE SETS ITS OWN TEXT COLOUR, AND THAT IS NOT DECORATION. Nothing in this app
@@ -311,7 +365,30 @@ export function CountyBannerReviewPage() {
         </div>
       )}
 
-      {!readError && rows && rows.map((r) => (
+      {!readError && rows && (
+        <div className="flex gap-2 flex-wrap items-center border-t border-gray-200 dark:border-gray-700 pt-3">
+          {COUNTY_FILTERS.map((f) => (
+            <button
+              key={f.key}
+              onClick={() => setFilter(f.key)}
+              className={`px-3 py-1 text-sm rounded border text-gray-700 hover:bg-gray-50 dark:text-gray-200 dark:hover:bg-gray-800 ${
+                filter === f.key ? 'border-ev-red' : 'border-gray-300 dark:border-gray-600'
+              }`}
+              aria-pressed={filter === f.key}
+            >
+              {f.label}
+              <span className="text-xs text-gray-500 dark:text-gray-400"> {counts[f.key]}</span>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {/* An empty list must say WHY it is empty — see emptyFilterText. */}
+      {!readError && rows && emptyText && (
+        <p className="text-sm text-gray-600 dark:text-gray-300">{emptyText}</p>
+      )}
+
+      {!readError && visible.map((r) => (
         <CountyCard key={r.geoid} row={r} onSaved={onSaved} />
       ))}
       {!readError && state && rows === null && <p className="text-sm text-gray-500 dark:text-gray-400">Loading {state}…</p>}
