@@ -85,6 +85,8 @@ async function main(): Promise<number> {
   const before = bySource((await explained(q, COUNT_SQL, [sessionId])).rows);
   const billsBefore = bySource((await explained(q, BILL_COUNT_SQL, [sessionId])).rows);
 
+  const totalBefore = Object.values(before).reduce((a, n) => a + n, 0);
+  const signed = (n: number) => `${n >= 0 ? '+' : ''}${n}`;
   const plan = planMerge({ state: state!, osBills: osPlan.bills, osVotes: osPlan.votes, lsBills, lsVotes, ignoreChamber });
   const c = plan.counts;
   const flaggedBy = plan.flagged.reduce<Record<string, number>>((a, f) => ({ ...a, [f.kind]: (a[f.kind] ?? 0) + 1 }), {});
@@ -95,7 +97,7 @@ async function main(): Promise<number> {
   console.log(`  roll calls: LegiScan ${c.lsRollCalls} · Open States ${c.osRollCalls} · paired exact ${c.pairedExact} (collision groups ${c.collisionGroups}) · LegiScan unpaired (kept whole) ${c.lsUnpairedRollCalls}`);
   console.log(`  flagged, not paired: ${JSON.stringify(flaggedBy)} · Open States roll calls held back ${plan.heldBackOsRollCalls.length} (${c.heldBackVotes} votes)`);
   console.log(`  member votes: LegiScan ${c.lsVotes} → deleted (Open States replaces) ${plan.lsDeletes.length} · kept ${c.lsKept} (on paired roll calls ${c.lsKeptOnPaired})`);
-  console.log(`                Open States written ${c.osWritten} · after ${c.after} (change ${c.after - c.lsVotes >= 0 ? '+' : ''}${c.after - c.lsVotes})`);
+  console.log(`                Open States written ${c.osWritten} · after ${c.after} (change ${signed(c.after - totalBefore)} on ${totalBefore} now)`);
   console.log(`  disagreements (Open States wins, LegiScan value listed): ${plan.disagreements.length} · LegiScan votes lost: 0 (asserted)`);
   if (out) {
     fs.writeFileSync(out, JSON.stringify({ state, identifier, legiscanSession: cw.legiscanSessionId, sessionId, ignoreChamber, before, billsBefore, counts: c,
@@ -118,8 +120,9 @@ async function main(): Promise<number> {
   fs.closeSync(rb);
   console.log(`  rollback: ${plan.lsDeletes.length} LegiScan rows saved to ${rollback}`);
 
-  const expectVotes = { ...before, legiscan: (before.legiscan ?? 0) - plan.lsDeletes.length, openstates: (before.openstates ?? 0) + c.osWritten };
-  const expectBills = { ...billsBefore, openstates: (billsBefore.openstates ?? 0) + plan.newBills.length };
+  // Open States rows after = exactly the plan's (a re-run upserts the same rows; a row outside the plan would show here).
+  const expectVotes = { ...before, legiscan: (before.legiscan ?? 0) - plan.lsDeletes.length, openstates: c.osWritten };
+  const expectBills = { ...billsBefore, openstates: plan.newBills.length };
   const same = (a: Record<string, number>, b: Record<string, number>) => {
     const keys = new Set([...Object.keys(a), ...Object.keys(b)]);
     return [...keys].every((k) => (a[k] ?? 0) === (b[k] ?? 0));
