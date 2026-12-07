@@ -59,6 +59,115 @@ export interface CountyReviewRow {
 export type EmptyKind =
   | 'not_swept' | 'sweep_failed' | 'no_categories' | 'no_usable_photograph';
 
+/**
+ * 🔴 THE RANK THAT MEANS "THE OPERATOR ALREADY KEPT THIS AND THE NEW SWEEP DOES NOT OFFER IT".
+ *
+ * Defined in backend/scripts/county-banners/import-state.ts as CARRIED_CHOICE_RANK, which is
+ * what writes it. It is duplicated here rather than imported because these are two packages
+ * and this one must not depend on the pipeline's build — but the number must match, and
+ * carriedChoice() below is the only reader.
+ */
+export const CARRIED_CHOICE_RANK = 900;
+
+/**
+ * Split what the server returned into the page and the carried-over choice.
+ *
+ * 🔴 WHY A COUNTY CAN SHOW SIX OPTIONS. Re-sourcing a county produces a new page of five, and
+ * that page need not contain what the operator picked last time. Measured on California
+ * 2026-12-06: re-sweeping the 52 decided counties under the spatial-spread rule would have
+ * dropped the operator's own chosen photograph off the page in 13 of them. Rather than let a
+ * re-sweep quietly orphan a decision, the importer carries the kept photograph onto the new
+ * page at CARRIED_CHOICE_RANK and this surfaces it, labelled, after the five.
+ *
+ * ⚠ IT IS ONLY THE CARRIED ONE WHEN IT IS STILL THE CHOSEN ONE. A rank alone does not make it
+ * the operator's: once they keep something else, chosen_title moves and this row becomes an
+ * ordinary stale option that the next import archives. Testing the title too means the page
+ * never labels a photograph "your current choice" after they have chosen another.
+ */
+export function splitOptions(
+  row: Pick<CountyReviewRow, 'candidates' | 'chosenTitle'>,
+): { page: CandidateRow[]; carried: CandidateRow | null } {
+  const carried = row.candidates.find(
+    (c) => c.rankPosition >= CARRIED_CHOICE_RANK && c.commonsTitle === row.chosenTitle,
+  ) ?? null;
+  return { page: row.candidates.filter((c) => c !== carried), carried };
+}
+
+/**
+ * Which counties the operator wants in front of them.
+ *
+ * 🔴 'needs_another_look' IS A DECISION, NOT A GAP, AND MUST NOT BE FOLDED INTO ONE. It is the
+ * blank ruling — "those choices I would rather have blank than to use the provided options"
+ * (Chris Cantrell, 2026-11-19) — and a filter that counted it as unanswered would report the
+ * operator's own considered decision back to them as unfinished work. It gets its own filter
+ * and its own count.
+ */
+export type CountyFilter = 'pending' | 'needs_another_look' | 'keep' | 'all';
+
+export const COUNTY_FILTERS: ReadonlyArray<{ key: CountyFilter; label: string }> = [
+  { key: 'pending', label: 'Not decided yet' },
+  { key: 'needs_another_look', label: 'Needs another look' },
+  { key: 'keep', label: 'Kept' },
+  { key: 'all', label: 'All' },
+];
+
+/**
+ * 🔴 A COUNTY DECIDED IN THIS SESSION STAYS ON SCREEN, AND THAT IS NOT A CONVENIENCE.
+ *
+ * The filter defaults to 'Not decided yet', so without `keepVisible` the act of keeping a
+ * county removes its card the instant the save returns — carrying off the save stamp with it.
+ * That stamp is the only evidence the operator has that the write landed, and this page exists
+ * in the shape it does because saves once failed in silence for 73 counties. A queue that
+ * erases its own receipt reintroduces exactly that blindness.
+ *
+ * So a geoid decided since the state was loaded stays visible under every filter until the
+ * state is reloaded, when it takes its proper place.
+ */
+export function filterCounties<T extends { status: CountyReviewRow['status']; geoid: string }>(
+  rows: T[], filter: CountyFilter, keepVisible: ReadonlySet<string> = new Set(),
+): T[] {
+  if (filter === 'all') return rows;
+  return rows.filter((r) => r.status === filter || keepVisible.has(r.geoid));
+}
+
+export function filterCounts(
+  rows: ReadonlyArray<{ status: CountyReviewRow['status'] }>,
+): Record<CountyFilter, number> {
+  return {
+    pending: rows.filter((r) => r.status === 'pending').length,
+    needs_another_look: rows.filter((r) => r.status === 'needs_another_look').length,
+    keep: rows.filter((r) => r.status === 'keep').length,
+    all: rows.length,
+  };
+}
+
+/**
+ * What to say when a filter hides everything.
+ *
+ * 🔴 AN EMPTY LIST IS AMBIGUOUS AND THIS PAGE HAS ALREADY BEEN BITTEN BY THAT. `emptyKind`
+ * exists because a county with no options had to say WHICH kind of zero it was; a state with
+ * no rows showing has the same problem one level up. "Nothing here" reads as "this state is
+ * not loaded" when it actually means "you have finished every one of these".
+ */
+export function emptyFilterText(filter: CountyFilter, counts: Record<CountyFilter, number>): string | null {
+  if (counts.all === 0) return 'This state has no counties in the review table yet.';
+  if (filterCountFor(filter, counts) > 0) return null;
+  switch (filter) {
+    case 'pending':
+      return `Nothing left to decide here — all ${counts.all} counties have been answered.`;
+    case 'needs_another_look':
+      return 'No county in this state is waiting for better options.';
+    case 'keep':
+      return 'No county in this state has been kept yet.';
+    default:
+      return null;
+  }
+}
+
+function filterCountFor(filter: CountyFilter, counts: Record<CountyFilter, number>): number {
+  return counts[filter];
+}
+
 const REJECT_LABELS: Record<string, string> = {
   too_small: 'too small',
   licence_absent: 'no licence published',

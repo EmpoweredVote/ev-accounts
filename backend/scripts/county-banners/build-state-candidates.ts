@@ -28,7 +28,7 @@ import { geosearchCounty, isPlacePhotograph, type GeosearchOptions } from './geo
 import { confirmByCaption, type PlaceNames, type CaptionResult } from './caption.js';
 import { sweepCategories, countyCategoryRoots, placeCategoryRoots, type SweepOptions } from './sweep.js';
 import { filterCandidates } from './filter.js';
-import { rankCandidates, PAGE_SIZE } from './rank.js';
+import { rankCandidates, selectSpread, PAGE_SIZE } from './rank.js';
 import { renderSourceFrame } from './render.js';
 import { USER_AGENT, fetchWithDeadline } from './commonsClient.js';
 
@@ -300,7 +300,9 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       const { kept, rejected } = filterCandidates(mine);
       const ranked = rankCandidates(kept);
       row.allCandidates = ranked;
-      row.candidates = ranked.slice(0, PAGE_SIZE);
+      // 🔴 NOT `ranked.slice(0, PAGE_SIZE)`. That handed whole pages to a single air museum;
+      // see the measurement in rank.ts. `allCandidates` above keeps the pure rank order.
+      row.candidates = selectSpread(ranked, PAGE_SIZE);
       row.rejected = rejected;
       row.unlocated = placed.unlocated.length;
       row.outside = placed.outside.length;
