@@ -23,7 +23,29 @@
   --color-ev-red: #FF5740;        /* Empower features; dark-mode text, or a background */
   --color-ev-teal: #00657C;       /* Connect (dark / primary) */
   --color-ev-teal-light: #59B0C4; /* Connect (light mode / resonant votes) */
-  --color-ev-yellow: #FED12E;     /* Inform features and Gems */
+  /* 🔴🔴 THE WORST TEXT COLOUR IN THIS APP ON A LIGHT SURFACE: 1.46:1. #FED12E is a bright
+     yellow — against white it is all but invisible, and the "Yellow:" gem balance shipped
+     that way. Against a dark surface the same value is excellent, 9.20–12.92:1. The rule
+     for text on a surface that FLIPS with the theme is
+     `text-yellow-700 dark:text-ev-yellow`.
+
+     🔴 AS A BACKGROUND IT IS THE REVERSE, AND THAT IS WHY `bg-ev-yellow` KEEPS ITS LABELS.
+     33 places use it as a field; every one carries ev-black (11.66:1), yellow-900 (5.93:1)
+     or yellow-950 (9.93:1). WHITE on it is 1.46:1 — the same invisible pair, the other way
+     round. A second check refuses any `text-white` on a `bg-ev-yellow` field; there are
+     none today and that is what keeps it true.
+
+     🔴 Two places keep the bare token and must: SeasonCompositionPage's "Changed" chip
+     (#3d2c07) and its board presentation view (#17181a) are dark in both themes, where
+     ev-yellow is 9.20 and 12.16:1. Pairing them would take them to 2.73 and 3.60:1. They
+     are named in full in the guard. ▶ Read the element's background before you pair a
+     colour; a token cannot tell you what it sits on.
+
+     ⚠ yellow-700 clears AA at 4.93:1 on white — a real pass, but the thinnest margin of
+     any choice in this series. It is used because the app already pairs exactly these two
+     (ProfilePage:264, ProfilePage:868), and a third yellow doing one job would be worse
+     than the margin. yellow-800 is 6.84:1 if more room is ever wanted. */
+  --color-ev-yellow: #FED12E;     /* Inform features and Gems; dark-mode text, or a field */
   --color-ev-inform-section: #F5D356;  /* Inform section background */
   --color-ev-connect-section: #7DD4E8; /* Connect section background */
   --color-ev-black: #1c1c1c;
