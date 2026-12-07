@@ -33,7 +33,7 @@
 -- Dry run on prod 2026-12-06 (after CA_0569, CA_0571, CA_0572 were applied): INSERT 1, gate OK (57 manual
 --   openstates rows after), rolled back. Gate controls on tampered copies, each watched failing: his id swapped for
 --   his own seat-matched id -> PRE "id already held"; the INSERT made to skip the row -> POST.
--- APPLIED: not yet.
+-- APPLIED: 2026-12-06 on production (apply-migration-file.mjs), on a yes from Chris Andrews. INSERT 1, gate OK.
 -- =============================================================================
 
 BEGIN;
