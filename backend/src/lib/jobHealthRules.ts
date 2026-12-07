@@ -128,6 +128,41 @@ export function memberIdHealthLabel(key: string): string {
   return MEMBER_ID_HEALTH_LABELS[key] ?? key;
 }
 
+/**
+ * The dataset copies one run saved to the legiscan-datasets bucket (legiscan/archive.ts), from the newest
+ * ops.job_run_log row of `legiscan` or `federal-votes`. A failed save never fails the run and is not retried by the
+ * next one (the dataset hash is then unchanged), so this row is the only place it shows. Rule (k).
+ */
+export interface ArchiveRun {
+  /** The Render step, as a person would look it up. */
+  job: string;
+  finishedAt: Date;
+  /** Datasets saved now or already in the bucket. */
+  saved: number;
+  /** `<ST> <session_id>` of each dataset downloaded but not saved. */
+  failed: string[];
+  /** archive_failed as logged; can exceed failed.length if the list was cut. */
+  failedCount: number;
+}
+
+const ARCHIVE_JOB_LABEL: Record<string, string> = {
+  legiscan: 'ev-jobs-legiscan',
+  'federal-votes': 'ev-jobs-legiscan (federal-votes)',
+};
+
+/** One ops.job_run_log row as an ArchiveRun. A row from before saves were counted reads as nothing failed. */
+export function archiveRunFrom(job: string, finishedAt: Date, metrics: Record<string, unknown>): ArchiveRun {
+  const failed = Array.isArray(metrics.archive_failed_datasets) ? (metrics.archive_failed_datasets as unknown[]).map(String) : [];
+  const count = Number(metrics.archive_failed ?? 0);
+  return {
+    job: ARCHIVE_JOB_LABEL[job] ?? job,
+    finishedAt,
+    saved: Number(metrics.archive_saved ?? 0),
+    failed,
+    failedCount: Number.isFinite(count) ? Math.max(count, failed.length) : failed.length,
+  };
+}
+
 /** How many sources the last complete FEC burst window covered (see FEC_COVERAGE_MIN_SHARE). */
 export interface FecCoverageRow {
   /** Start of the burst window checked: 06:00 UTC the day before the newest burst. */
@@ -215,6 +250,8 @@ export function evaluate(input: {
   legiscanRuns?: LegiscanRunRow[];
   /** The two newest member-ids runs, newest first (rule (j)). */
   memberIdHealthRuns?: MemberIdHealthRun[];
+  /** The newest run of each step that saves LegiScan datasets (rule (k)). */
+  archiveRuns?: ArchiveRun[];
   staleOverrideMinutes?: number;
 }): Problem[] {
   const { now, staleOverrideMinutes } = input;
@@ -363,6 +400,28 @@ export function evaluate(input: {
           `${previousIds.finishedAt.toISOString()} and ${newestIds.finishedAt.toISOString()}` +
           (fresh.length ? ` (new: ${fresh.join('; ')})` : ''),
         since: newestIds.finishedAt,
+      });
+    }
+  }
+
+  // (k) A dataset the weekly job downloaded but could not save to the legiscan-datasets bucket. Research then has no copy
+  // and would have to download it from LegiScan again, which got our key paused on 2026-11-13. One problem per dataset.
+  for (const a of input.archiveRuns ?? []) {
+    if (a.failedCount <= 0) continue;
+    const of = `${a.failedCount} of ${a.saved + a.failedCount} downloaded`;
+    const tail =
+      `; the run of ${a.finishedAt.toISOString()} could not save it to the legiscan-datasets bucket (${of} datasets ` +
+      `not saved). The next run will not retry it while LegiScan's hash is unchanged; read the Render log line ` +
+      `"[legiscan-archive] … NOT saved" for the reason`;
+    for (const d of a.failed) {
+      problems.push({ job: a.job, what: `LegiScan dataset ${d} was downloaded but not kept${tail}`, since: a.finishedAt });
+    }
+    const unnamed = a.failedCount - a.failed.length;
+    if (unnamed > 0) {
+      problems.push({
+        job: a.job,
+        what: `${unnamed} more dataset${unnamed === 1 ? '' : 's'} (not named in the run log) downloaded but not kept${tail}`,
+        since: a.finishedAt,
       });
     }
   }

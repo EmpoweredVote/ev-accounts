@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  evaluate, FEC_COVERAGE_MIN_SHARE, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
+  archiveRunFrom, evaluate, FEC_COVERAGE_MIN_SHARE, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
 } from './jobHealthRules.js';
 
 const now = new Date('2026-10-26T13:00:00Z');
@@ -394,5 +394,46 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
       'sitting members of Congress with no bioguide id',
       'outside ids held by two people (the unique index uq_leg_id_map_type_value should refuse this)',
     ]);
+  });
+});
+
+describe('rule (k): datasets the weekly job downloaded but could not save to legiscan-datasets', () => {
+  const dec6 = new Date('2026-12-06T14:40:00Z');
+  const run = (metrics: Record<string, unknown>, job = 'legiscan') => archiveRunFrom(job, dec6, metrics);
+
+  it('a run with one refused save raises exactly one problem, naming the dataset and the run', () => {
+    const r = run({ archive_saved: 0, archive_failed: 1, archive_failed_datasets: ['US 2199'] }, 'federal-votes');
+    const problems = evaluate({ ...base, archiveRuns: [r] });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].job).toBe('ev-jobs-legiscan (federal-votes)');
+    expect(problems[0].what).toMatch(/US 2199/);
+    expect(problems[0].what).toMatch(/1 of 1 downloaded/);
+    expect(problems[0].since).toEqual(dec6);
+  });
+
+  it('an all-saved run raises none, and the rule read its counts', () => {
+    const r = run({ archive_saved: 3, archive_failed: 0, archive_failed_datasets: [] });
+    expect(r).toMatchObject({ saved: 3, failed: [], failedCount: 0 });
+    expect(evaluate({ ...base, archiveRuns: [r] })).toEqual([]);
+  });
+
+  it('one problem per failed dataset, across both jobs', () => {
+    const state = run({ archive_saved: 40, archive_failed: 2, archive_failed_datasets: ['CA 2171', 'TX 2190'] });
+    const fed = run({ archive_saved: 1, archive_failed: 0, archive_failed_datasets: [] }, 'federal-votes');
+    const problems = evaluate({ ...base, archiveRuns: [state, fed] });
+    expect(problems.map((p) => p.job)).toEqual(['ev-jobs-legiscan', 'ev-jobs-legiscan']);
+    expect(problems.map((p) => p.what.match(/[A-Z]{2} \d+/)?.[0])).toEqual(['CA 2171', 'TX 2190']);
+    expect(problems[0].what).toMatch(/2 of 42 downloaded/);
+  });
+
+  it('a count larger than the named list still alerts for the unnamed ones', () => {
+    const problems = evaluate({ ...base, archiveRuns: [run({ archive_saved: 0, archive_failed: 2, archive_failed_datasets: ['WA 2166'] })] });
+    expect(problems).toHaveLength(2);
+    expect(problems[1].what).toMatch(/1 more dataset/);
+  });
+
+  it('a row written before saves were counted (no archive keys) raises nothing', () => {
+    expect(evaluate({ ...base, archiveRuns: [run({ states: 40, loaded: 40 })] })).toEqual([]);
+    expect(evaluate({ ...base, archiveRuns: [] })).toEqual([]);
   });
 });

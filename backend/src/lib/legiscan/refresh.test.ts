@@ -5,7 +5,7 @@ const query = vi.fn();
 vi.mock('./importer.js', () => ({
   importState: (...a: unknown[]) => importState(...a),
   statesWithLegislators: async () => ['CA', 'IN', 'TX'],
-  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, errors: [] }),
+  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, errors: []}),
 }));
 vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015, useProductionShare: () => {} }));
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
@@ -67,6 +67,39 @@ describe('runLegiscanRefresh writes one ops.job_run_log row per run (job-health 
     process.env.LEGISCAN_STATES = 'CA';
     await runLegiscanRefresh();
     expect(query.mock.calls.filter(([sql]) => String(sql).includes('ops.job_run_log'))).toEqual([]);
+  });
+
+  // importState adds each save's outcome to the tally the run hands it (opts.archiveTally), so a state that throws
+  // after its save failed still has that failure counted.
+  const saves = (saved: number, failed: string[], then: () => unknown) => async (_k: string, _s: string, opts: { archiveTally: { saved: number; failed: string[] } }) => {
+    opts.archiveTally.saved += saved;
+    opts.archiveTally.failed.push(...failed);
+    return then();
+  };
+
+  it('counts the dataset saves: a refused save is listed by state and session, and does not fail the run', async () => {
+    importState
+      .mockImplementationOnce(saves(1, ['CA 2171'], () => ok({ sessionsSkipped: 0 })))
+      .mockImplementationOnce(saves(2, [], () => ok({ sessionsSkipped: 0 })))
+      .mockResolvedValueOnce(ok());
+    await expect(runLegiscanRefresh()).resolves.toBeDefined();
+    const r = logged();
+    expect(r.ok).toBe(true);
+    expect(r.metrics).toMatchObject({ loaded: 3, archive_saved: 3, archive_failed: 1, archive_failed_datasets: ['CA 2171'] });
+  });
+
+  it('a state that throws after its save failed still has the failed save counted', async () => {
+    importState
+      .mockImplementationOnce(saves(0, ['CA 2171'], () => { throw new Error('getSessionPeople: boom'); }))
+      .mockResolvedValue(ok());
+    await expect(runLegiscanRefresh()).rejects.toThrow(/problems in: CA/);
+    expect(logged().metrics).toMatchObject({ archive_saved: 0, archive_failed: 1, archive_failed_datasets: ['CA 2171'] });
+  });
+
+  it('an all-saved run logs archive_failed 0 and an empty list', async () => {
+    importState.mockImplementation(saves(1, [], () => ok()));
+    await runLegiscanRefresh();
+    expect(logged().metrics).toMatchObject({ archive_saved: 3, archive_failed: 0, archive_failed_datasets: [] });
   });
 
   it('a run-log write that fails does not hide the run\'s own result', async () => {

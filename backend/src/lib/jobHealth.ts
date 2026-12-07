@@ -38,6 +38,8 @@ import {
   evaluate,
   LEGISCAN_EMPTY_RUNS,
   formatProblemLine,
+  archiveRunFrom,
+  type ArchiveRun,
   type FecCoverageRow,
   type HttpRow,
   type LegiscanRunRow,
@@ -260,16 +262,29 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     examples: r.metrics.health?.examples ?? {},
   }));
 
+  // Rule (k): the newest run of each step that saves LegiScan datasets. Two index reads (job, finished_at DESC).
+  const archiveRuns: ArchiveRun[] = [];
+  for (const job of ['legiscan', 'federal-votes']) {
+    const row = (
+      await pool.query<{ finished_at: Date; metrics: Record<string, unknown> }>(
+        `SELECT finished_at, metrics FROM ops.job_run_log WHERE job = $1 ORDER BY finished_at DESC LIMIT 1`,
+        [job],
+      )
+    ).rows[0];
+    if (row) archiveRuns.push(archiveRunFrom(job, row.finished_at, row.metrics));
+  }
+
   const resendKey = await probeResendKey();
   if (resendKey.state === 'unknown') console.warn(`[job-health] could not tell whether Resend accepts the key: ${resendKey.detail}`);
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, staleOverrideMinutes });
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, archiveRuns, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +
       (fecCoverage ? `, FEC coverage ${fecCoverage.covered}/${fecCoverage.sources}` : '') +
       `${staleOverrideMinutes !== undefined ? ` (TEST: stale after ${staleOverrideMinutes}m)` : ''}` +
       `, Resend key ${resendKey.state}` +
+      `, dataset saves ${archiveRuns.map((a) => `${a.job}: ${a.saved} saved / ${a.failedCount} failed`).join('; ') || 'no run logged'}` +
       ` — ${problems.length} problem(s)`,
   );
   for (const line of lines) console.warn(`[job-health] ${line}`);
