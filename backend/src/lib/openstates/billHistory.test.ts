@@ -419,3 +419,58 @@ describe('planOpenStatesImport: one roll call listed several times (roll-call-co
     await expect(run(copiesExtract(), FILE([row('ocd-vote/zz', 'ocd-vote/c1')]))).rejects.toThrow(/does not hold/);
   });
 });
+
+describe('planOpenStatesImport: an incomplete listing of one roll call (decision "partial")', () => {
+  // Ohio 135th HB 269, Senate, 2024-02-28: the journal lists one passage vote, 32-0. Open States holds it twice: 32-0 with
+  // every senator, and a later scrape of the website's vote page, 30-0, that leaves out two senators.
+  function partialExtract(opts: { partialMotion?: string; partialVote?: string } = {}) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-partial-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const ve = fs.readFileSync(path.join(FIXTURE, 'voteevent.tsv'), 'utf8').trimEnd().split('\n');
+    const ev = (created: string, id: string, motion: string) => `${created}\t${id}\t\t${motion}\t{passage}\t2019-03-01\tpass\tocd-bill/b1\t\\N\tsess-1\tocd-organization/house`;
+    fs.writeFileSync(path.join(dir, 'voteevent.tsv'), [ve[0], ...ve.slice(1).filter((l) => !l.includes('ocd-vote/v1\t')),
+      ev('2024-03-05 14:56:00.1+00', 'ocd-vote/full', 'Pass'), ev('2024-11-13 20:46:00.1+00', 'ocd-vote/part', opts.partialMotion ?? 'Pass'),
+    ].join('\n') + '\n');
+    fs.writeFileSync(path.join(dir, 'votecount.tsv'), ['id\toption\tvalue\tvote_event_id',
+      'fy\tyes\t2\tocd-vote/full', 'fn\tno\t1\tocd-vote/full', 'py\tyes\t1\tocd-vote/part', 'pn\tno\t1\tocd-vote/part'].join('\n') + '\n');
+    fs.writeFileSync(path.join(dir, 'personvote.tsv'), ['id\toption\tvoter_name\tnote\tvote_event_id\tvoter_id',
+      'fa\tyes\tAlpha\t\tocd-vote/full\tocd-person/A', 'fb\tyes\tBeta\t\tocd-vote/full\tocd-person/B', 'fc\tno\tGamma\t\tocd-vote/full\tocd-person/C',
+      `pa\t${opts.partialVote ?? 'yes'}\tAlpha\t\tocd-vote/part\tocd-person/A`, 'pc\tno\tGamma\t\tocd-vote/part\tocd-person/C'].join('\n') + '\n');
+    return dir;
+  }
+  const run = (dir: string, copies?: string) => planOpenStatesImport({
+    state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query,
+    copies: copies === undefined ? undefined : parseCopies(copies),
+  });
+  const FILE = (rows: string[]) => ['state\tsource\tsession\tcopy_id\tkept_id\tdecision\tevidence\tchecked\tnote', ...rows].join('\n');
+  const row = (copy: string, kept: string, decision = 'partial') => `WA\topenstates\t2019-2020\t${copy}\t${kept}\t${decision}\thttps://example.org/journal.pdf\t2026-12-07\t`;
+
+  it('without a decision both are written: the members on both count twice (the defect)', async () => {
+    const [p] = await run(partialExtract());
+    expect([...new Set(p.votes.map((v) => v.externalVoteId))].sort()).toEqual(['ocd-vote/full', 'ocd-vote/part']);
+    expect(p.copies?.candidates).toEqual([]); // different totals: the copy test cannot see it
+  });
+
+  it('writes a listed partial nowhere, and keeps the full roll call', async () => {
+    const [p] = await run(partialExtract(), FILE([row('ocd-vote/part', 'ocd-vote/full')]));
+    expect([...new Set(p.votes.map((v) => v.externalVoteId))]).toEqual(['ocd-vote/full']);
+    expect(p.votes.map((v) => v.externalVoteId)).toEqual(['ocd-vote/full', 'ocd-vote/full']); // A, B (Gamma is not a person we hold)
+    expect(p.copies).toMatchObject({ dropped: 1, votesDropped: 1 }); // A on the partial
+  });
+
+  it('refuses a partial that names the full roll call as the incomplete one (the full one names more members)', async () => {
+    await expect(run(partialExtract(), FILE([row('ocd-vote/full', 'ocd-vote/part')]))).rejects.toThrow(/not an incomplete listing/);
+  });
+
+  it('refuses a partial on which a member voted differently', async () => {
+    await expect(run(partialExtract({ partialVote: 'no' }), FILE([row('ocd-vote/part', 'ocd-vote/full')]))).rejects.toThrow(/not an incomplete listing/);
+  });
+
+  it('refuses a partial with another motion (Ohio HB 187: the 52-31 vote was on tabling an amendment, a real vote)', async () => {
+    await expect(run(partialExtract({ partialMotion: 'Passed' }), FILE([row('ocd-vote/part', 'ocd-vote/full')]))).rejects.toThrow(/not an incomplete listing/);
+  });
+
+  it('refuses "copy" for the pair: they are not identical', async () => {
+    await expect(run(partialExtract(), FILE([row('ocd-vote/part', 'ocd-vote/full', 'copy')]))).rejects.toThrow(/not the same roll call/);
+  });
+});

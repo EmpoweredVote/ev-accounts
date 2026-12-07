@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { copyCandidates, loadCopies, parseCopies, sameVoters, sessionCopies } from './rollCallCopies.js';
+import { copyCandidates, loadCopies, parseCopies, partOf, sameVoters, sessionCopies } from './rollCallCopies.js';
 
 const H = 'state\tsource\tsession\tcopy_id\tkept_id\tdecision\tevidence\tchecked\tnote';
 const r = (copy: string, kept: string, decision = 'copy', evidence = 'https://example.org') => `NV\tlegiscan\t1981\t${copy}\t${kept}\t${decision}\t${evidence}\t2026-12-07\t`;
@@ -16,6 +16,13 @@ describe('parseCopies', () => {
     expect(() => parseCopies([H, r('legiscan-2', 'legiscan-1'), r('legiscan-2', 'legiscan-3')].join('\n'))).toThrow(/twice/);
     expect(() => parseCopies([H, r('legiscan-2', 'legiscan-1'), r('legiscan-1', 'legiscan-3')].join('\n'))).toThrow(/itself listed/);
     expect(() => parseCopies([H, r('legiscan-1', 'legiscan-1')].join('\n'))).toThrow(/two ids/);
+  });
+  it('reads a "partial" decision: acted on as a copy (never written, stored rows replaced), and known as partial', () => {
+    const d = parseCopies([H, r('legiscan-2', 'legiscan-1', 'partial')].join('\n'));
+    const s = sessionCopies(d, 'NV', 'legiscan', '1981');
+    expect([...s.copies]).toEqual([['legiscan-2', 'legiscan-1']]);
+    expect(s.partial.has('legiscan-2')).toBe(true);
+    expect(() => parseCopies([H, r('legiscan-2', 'legiscan-1', 'superseded')].join('\n'))).toThrow(/decision/);
   });
   it('the file in the repo parses', () => {
     expect(loadCopies().length).toBeGreaterThan(0);
@@ -38,5 +45,20 @@ describe('sameVoters / copyCandidates', () => {
       { id: 'z1', key: 'i', voters: v, createdAt: 0 },
     ]);
     expect(g).toEqual([{ ids: ['x1', 'x2'], severalScrapes: true }, { ids: ['y1', 'y2'], severalScrapes: false }]);
+  });
+});
+
+describe('partOf', () => {
+  const m = (o: Record<string, string>) => new Map(Object.entries(o));
+  const full = m({ a: 'yes', b: 'yes', c: 'no', d: 'yes' });
+  it('an incomplete listing: every member it names voted the same on the full one, which names more', () => {
+    expect(partOf(m({ a: 'yes', b: 'yes', c: 'no' }), full)).toBe(true);
+    expect(partOf(m({ a: 'yes', 'district 29': 'yes', c: 'no' }), full)).toBe(true); // a renamed voter, as sameVoters
+  });
+  it('not a member who voted differently, not a list as long as the full one, not one with an extra member', () => {
+    expect(partOf(m({ a: 'yes', b: 'no', c: 'no' }), full)).toBe(false);
+    expect(partOf(full, full)).toBe(false);
+    expect(partOf(m({ a: 'yes', b: 'yes', c: 'no', d: 'yes', e: 'no' }), full)).toBe(false);
+    expect(partOf(m({ a: 'yes', x: 'no', y: 'no', z: 'no' }), full)).toBe(false);
   });
 });

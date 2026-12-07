@@ -257,6 +257,18 @@ every Open States copy.
 - An undecided group stops a write where it would double-count: the importer and the merge refuse `--apply` while
   Open States rows from several scrapes, or a LegiScan twin kept whole beside a paired one, are undecided.
 - **No database rule.** A unique index cannot tell a copy from the real pairs above, so it would refuse real roll calls.
+- **An incomplete listing (`partial`, amended 2026-12-07).** A source can also hold one roll call twice with different
+  totals: once whole and once with some members left out. Ohio's website vote page drops members who have since left,
+  and Open States re-scraped it (135th: HB 269 Senate 2024-02-28 journal 32-0, website 30-0 without Johnson and Kunze;
+  SB 211 Senate 2024-06-26 journal 30-1, website 27-1; HB 399 House 2024-06-26 journal 82-11, an early scrape and
+  LegiScan 82-10). The copy test cannot see these (the totals differ). The witness is the **journal**, not the website:
+  it lists one roll call there, with the full one's tally and members. The row's decision is `partial`; the planner
+  checks the same bill, date, chamber and motion and that every member the partial names voted the same on the full one,
+  which names more; then it is acted on as a copy. In the merge, the full roll call may pair with a LegiScan roll call
+  of its bill, date and chamber that is itself incomplete (every member LegiScan names voted the same on it).
+  - 🔴 A different total beside the passage vote is often a real vote: Ohio HB 187 (2023-10-11, 52-31, tabling an
+    amendment) and SB 58 (2024-12-11, 62-29, an amendment) are listed `real` from the House Journal. Open States calls
+    them "Passed", and the website lists only the passage vote.
 
 ### Dry run under this rule: the 8 sessions of task 35 item 2 (2026-12-07)
 
