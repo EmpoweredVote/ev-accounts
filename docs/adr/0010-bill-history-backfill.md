@@ -244,10 +244,10 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
 4. **Person ids.** Unchanged (§ 5). Open States rows through trusted `openstates` ids; LegiScan rows through trusted
    `legiscan` ids. A LegiScan member vote on a paired roll call is deleted only when the same politician has an Open
    States vote on it; otherwise it stays as the supplement.
-5. **The weekly LegiScan job.** Add only what is missing, never overwrite. **Not built yet:** until it is, the
-   crosswalk value `openstates+legiscan` makes the weekly refresh and `legiscan-member-fill` skip the session (as for
-   `openstates`), because a plain reload would re-create the LegiScan rows the merge deleted. The disk loader and the
-   legislature loader refuse such a session too.
+5. **The weekly LegiScan job.** Add only what is missing, never overwrite. A plain reload would re-create the LegiScan
+   rows the merge deleted, so the weekly refresh loads a session marked `openstates+legiscan` in add-only mode (below;
+   built 2026-12-08, task 49). `legiscan-member-fill`, the disk loader and the legislature loader still refuse such a
+   session.
    - **Add-only for people linked after the merge (built 2026-12-07, task 37).** `openstates-merge.ts --add-only <LegiScan
      people ids> --from-disk <datasets root>` writes, for named people only, the LegiScan rows the merge would have kept
      had they been linked when it ran: it re-plans the merge against the original LegiScan rows (database + every earlier
@@ -256,7 +256,61 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
      deletes or overwrites, and refuses if the added rows would change any decision on rows already held, if the merge
      has work left, or if a named person already holds LegiScan rows in the session. Control (`--control`): linked
      colleagues taken out and added back must get back exactly the rows the merge kept for them (UT 2026: 50 of 50).
-     The weekly job's own add-only mode for new roll calls of a merged session is still not built.
+   - **The weekly job's add-only mode (built 2026-12-08, task 49).** `src/lib/legiscan/addOnly.ts` decides each roll call
+     of the session's LegiScan dataset; `importer.ts importAddOnly` writes the ones it allows. The job has no Open States
+     dump, so it pairs against the roll calls the session **holds** (read by `session_id`, one row per roll call, every
+     source) with the merge's own keys (`mergeBillKey`, `questionSansRc`, `lsChamber`). The first rule that fits decides:
+     - `held`: the session holds a LegiScan row of the roll call. Never re-written, never extended (people linked later
+       go through `openstates-merge.ts --add-only`, above).
+     - `no_date`, `bill_not_held`: no date to pair on; or the bill has no LegiScan row in the session. **Add-only mode
+       writes votes only: no bill, sponsor, cosponsor, status, subject or summary,** because a new LegiScan bill could be
+       the twin of an Open States bill the merge inserted, and add-only means nothing stored changes. Such roll calls
+       wait, listed in the run's log row.
+     - `listed_copy`: `roll-call-copies.tsv` lists it.
+     - `os_same_key`: a stored roll call of another source has its bill, date, yea and nay: **Open States holds it.** The
+       merge's exact pass without the chamber (stored Open States rows carry none), so it refuses at least everything the
+       merge pairs, and a collision is refused rather than settled by member votes.
+     - `os_near`: a stored roll call of another source on the same bill within 3 days, not taken by another LegiScan roll
+       call (a collision-free exact pair). The merge would have held that Open States roll call back and kept the
+       LegiScan one; here the Open States one is already written, so this could count a vote twice. It covers the
+       merge's loose passes too.
+     - `ls_twin`: another LegiScan roll call (stored or in the dataset) agrees on bill, date, chamber, totals and
+       question, and `roll-call-copies.tsv` has not decided the pair `real` (LegiScan re-adds roll calls under new ids).
+     - `write`: otherwise. Every member the job's bridge links, a carry-over repeat still left out (`carryOver.ts`),
+       `ON CONFLICT DO NOTHING`.
+
+     Every doubt refuses: a refusal only delays a gain, a wrong write counts a vote twice. As a second check the merge's
+     own `pairRollCalls` (every pass, no chamber) runs over the same roll calls, and the session fails if it pairs one the
+     rule would write. LegiScan-only sessions are unchanged: on the same datasets the job sends byte-identical writes
+     before and after (UT 2025: 107 statements; CA 2023-24: 567 statements, 613,922 member votes). `LEGISCAN_ADD_ONLY=0`
+     on a manual run skips merged sessions as before. The run's `ops.job_run_log` row adds `add_only_sessions`,
+     `add_only_roll_calls`, `add_only_votes`, `add_only_refused` (by rule), `add_only_refused_list` (the `no_date`,
+     `bill_not_held`, `os_near` and `ls_twin` ones) and `add_only_written_list`.
+
+     Dry run (`scripts/bill-history/legiscan-add-only-dry-run.ts`, the job's own function, no LegiScan call), 2026-12-08:
+     | Session | Source | held | Open States same key | listed copy | Open States within 3 days | write |
+     |---|---|---:|---:|---:|---:|---:|
+     | UT 2026 (2214) | dataset on disk (= the loaded hash) | 2,145 | 1,904 | 0 | 0 | 0 |
+     | UT 2026 (2214) | replay | 2,145 | 1,904 | 0 | 0 | 0 |
+     | NV 82 (1981) | replay | 4 | 1,327 | 267 | 0 | 0 |
+     | NV 83 (2144) | replay | 1 | 1,332 | 0 | 0 | 0 |
+     | OH 135 (2033) | replay | 191 | 1,014 | 0 | 1 | 0 |
+     | ND 68 (1848) | replay | 1,115 | 965 | 9 | 0 | 0 |
+     | ME 131 (2013) | replay | 555 | 607 | 4 | 0 | 0 |
+     | ME 132 (2181) | replay | 1,576 | 0 | 4 | 0 | 0 |
+     | HI 2025 (2175) | replay | 846 | 1,977 | 3 | 0 | 0 |
+     | SD 2025 (2170) | replay | 129 | 1,475 | 0 | 0 | 0 |
+
+     Only UT 2026's dataset is on disk or in the `legiscan-datasets` bucket; the others were loaded before the bucket
+     existed. For them, **replay** sends the session's LegiScan rows as loaded (stored rows plus every rollback file's)
+     as if LegiScan sent them again: each must be held, or refused because Open States holds it or it is a listed copy,
+     and none was written. The OH 135 `os_near` is HB 399's incomplete LegiScan listing, which the merge paired with the
+     full roll call through the `partial` decision (totals differ, so the exact key cannot). Controls, each watched
+     failing first: 200 stored Open States roll calls copied as new LegiScan ones are refused in every session, and the
+     partner-free ones a day later too (planner rules off: 1,974 HI 2025 roll calls, 8,861 votes, would be written); held
+     LegiScan roll calls taken out as if new are written with exactly their stored member rows (UT 100, OH 88, ND 16, ME 131
+     7, HI 2, NV 1 + 1; ME 132 and SD 2025 have none on a bill Open States leaves alone); a carry-over replay (HI 2026's
+     1,225 repeat roll calls, task 46) writes 0 of 6,939 member votes (filter off: 6,939).
 6. **The current session.** LegiScan leads while a session is live (§ 3). After it closes and a monthly dump holds
    it, it moves to this rule.
 7. **The 2023–26 sessions we hold from LegiScan.** One session at a time, each on Chris's yes: dry run (0 LegiScan

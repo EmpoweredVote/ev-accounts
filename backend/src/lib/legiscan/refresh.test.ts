@@ -5,7 +5,7 @@ const query = vi.fn();
 vi.mock('./importer.js', () => ({
   importState: (...a: unknown[]) => importState(...a),
   statesWithLegislators: async () => ['CA', 'IN', 'TX'],
-  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, specialsNotInCrosswalk: [], errors: []}),
+  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, carryRepeatsSkipped: 0, specialsNotInCrosswalk: [], addOnly: { sessions: 0, rollCallsWritten: 0, votes: 0, refused: {}, refusedList: [], writtenList: [] }, errors: []}),
 }));
 vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015, useProductionShare: () => {} }));
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
@@ -176,5 +176,56 @@ describe('runLegiscanRefresh skips sessions the crosswalk handed to Open States 
     loadCrosswalk.mockImplementation(() => { throw new Error('session crosswalk row 3: bad years'); });
     await expect(runLegiscanRefresh()).rejects.toThrow(/bad years/);
     expect(importState).not.toHaveBeenCalled();
+  });
+});
+
+describe('runLegiscanRefresh loads merged sessions in add-only mode (ADR 0010 § 3a item 5, task 49)', () => {
+  const xwalk = async () => (await import('../openstates/crosswalk.js')).parseCrosswalk([
+    'state\topenstates_identifier\tclassification\tstart_year\tend_year\tlegiscan_session_id\theld_by\tnote',
+    'WA\t2023-2024\tprimary\t2023\t2024\t2037\topenstates\tswapped',
+    'UT\t2026\tprimary\t2026\t2026\t2214\topenstates+legiscan\tmerged',
+    'UT\t2025\tprimary\t2025\t2025\t2137\tlegiscan\tLegiScan only',
+  ].join('\n'));
+  beforeEach(async () => {
+    importState.mockReset().mockResolvedValue(ok());
+    drainHeld.mockReset().mockResolvedValue({ saved: [], stillHeld: [] });
+    query.mockReset().mockResolvedValue({ rows: [] });
+    loadCrosswalk.mockReset().mockReturnValue(await xwalk());
+    process.env.LEGISCAN_API_KEY = 'test';
+    delete process.env.LEGISCAN_STATES;
+    delete process.env.LEGISCAN_DRY_RUN;
+    delete process.env.LEGISCAN_ADD_ONLY;
+  });
+
+  it('passes merged sessions as mergedSessions, and only openstates ones as handedToOpenStates', async () => {
+    await runLegiscanRefresh();
+    for (const call of importState.mock.calls) {
+      expect(call[2].handedToOpenStates).toEqual(new Set([2037]));
+      expect(call[2].mergedSessions).toEqual(new Set([2214]));
+    }
+  });
+
+  it('LEGISCAN_ADD_ONLY=0 skips merged sessions, as before task 49', async () => {
+    process.env.LEGISCAN_ADD_ONLY = '0';
+    await runLegiscanRefresh();
+    delete process.env.LEGISCAN_ADD_ONLY;
+    for (const call of importState.mock.calls) {
+      expect(call[2].handedToOpenStates).toEqual(new Set([2037, 2214]));
+      expect(call[2].mergedSessions).toEqual(new Set());
+    }
+  });
+
+  it('logs what add-only wrote and refused, summed over the states', async () => {
+    const a = (over = {}) => ({ sessions: 1, rollCallsWritten: 0, votes: 0, refused: {}, refusedList: [], writtenList: [], ...over });
+    importState
+      .mockResolvedValueOnce(ok({ addOnly: a({ rollCallsWritten: 1, votes: 70, refused: { held: 900, os_same_key: 300 }, writtenList: ['CA 1 legiscan-5'] }) }))
+      .mockResolvedValueOnce(ok({ addOnly: a({ refused: { held: 10, os_near: 1 }, refusedList: ['IN 2 legiscan-6 os_near ocd-vote/q'] }) }))
+      .mockResolvedValueOnce(ok()); // a result with no add-only part (an older shape) adds nothing
+    await runLegiscanRefresh();
+    expect(logged().metrics).toMatchObject({
+      add_only_sessions: 2, add_only_roll_calls: 1, add_only_votes: 70,
+      add_only_refused: { held: 910, os_same_key: 300, os_near: 1 },
+      add_only_refused_list: ['IN 2 legiscan-6 os_near ocd-vote/q'], add_only_written_list: ['CA 1 legiscan-5'],
+    });
   });
 });
