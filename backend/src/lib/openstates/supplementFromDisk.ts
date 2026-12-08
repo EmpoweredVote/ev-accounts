@@ -25,6 +25,8 @@
  *   pair nothing because a biennium's bills share one number series; a LegiScan-only bill introduced before the crosswalk row's
  *   first year and before the earliest paired bill's introduction (so not one of this session's prefiled bills) is refused with
  *   all its roll calls (`prior_session`, listed): it is the earlier session's.
+ *   With --carry-over (VA's second-year datasets repeat the first year's roll calls on carried bills under new ids), every
+ *   LegiScan roll call dated before the first year is refused whole (`prior_session`): the previous session's own run offers it.
  * Roll calls (the first rule that fits decides):
  *   listed_copy  roll-call-copies.tsv lists it as a copy.
  *   no_date      no date to pair on.
@@ -77,6 +79,8 @@ export interface SupplementInput {
   carry?: CarryOverFilter;
   /** The crosswalk row's first year: a LegiScan-only bill introduced before it belongs to an earlier session (`prior_session`). */
   firstYear?: number;
+  /** --carry-over (VA): a LegiScan roll call dated before `firstYear` repeats the previous session's and is refused whole. */
+  refuseBeforeFirstYear?: boolean;
   /** CONTROL ONLY: rules switched off, to watch the control fail. Never set on a real run (the script refuses --apply). */
   disable?: ReadonlySet<SupplementRule>;
 }
@@ -213,7 +217,9 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   for (const r of lsAll.values()) if (!lsCopies.has(r.id)) byTwin.set(twinKey(r), [...(byTwin.get(twinKey(r)) ?? []), r.id]);
   const live = new Map<string, RollCall>();
   for (const r of lsAll.values()) {
-    if (priorRc.has(r.id)) { decisions.set(r.id, { decision: 'prior_session' }); continue; }
+    if (priorRc.has(r.id) || (on('prior_session') && inp.refuseBeforeFirstYear && inp.firstYear && r.date && Number(r.date.slice(0, 4)) < inp.firstYear)) {
+      decisions.set(r.id, { decision: 'prior_session' }); continue;
+    }
     if (on('listed_copy') && lsCopies.has(r.id)) { decisions.set(r.id, { decision: 'listed_copy' }); continue; }
     if (on('no_date') && !r.date) { decisions.set(r.id, { decision: 'no_date' }); continue; }
     const twin = (byTwin.get(twinKey(r)) ?? []).find((t) => t !== r.id && !lsReal.has(`${r.id}|${t}`));

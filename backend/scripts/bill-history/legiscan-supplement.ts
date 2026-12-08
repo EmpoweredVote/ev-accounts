@@ -20,7 +20,8 @@
  *   --carry-over        treat the state as a carry-over state for this run (VA: a biennium's second-year dataset repeats the
  *                       first year's roll calls on carried bills under new ids): the previous session (the crosswalk's primary
  *                       row of the year before) must be held, and a member's vote it holds on the same bill (state alias),
- *                       date, chamber word and totals is not written (carryOver.ts). CARRY_OVER_STATES (HI) always do this.
+ *                       date, chamber word and totals is not written (carryOver.ts), and every LegiScan roll call dated before
+ *                       the row's first year is refused whole (`prior_session`). CARRY_OVER_STATES (HI) get the member filter only.
  *   --out               the report: counts, every refused roll call with its rule, disagreements (Open States wins), sponsor
  *                       differences, skipped people (with whether our seat history could pair them: a lead, never a link)
  *                       and, with --apply, every inserted row's id (the rollback: a keyed delete). Written BEFORE the
@@ -189,7 +190,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
 
   const plan = planSupplement({
     state, storedBills, storedVotes, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
-    lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear,
+    lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag,
   });
   const c = plan.counts;
   const before = tally((await explained(q, READBACK_SQL, [sessionId])).rows);
@@ -270,7 +271,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
         if (tv.length !== storedVotes.length + targets.length || !targets.length) { console.log(`  TAMPER ${t}: NOT APPLIED`); tamperOk = false; continue; }
       }
       const tp = planSupplement({ state, storedBills, storedVotes: tv, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
-        lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear });
+        lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag });
       const td = decided(tp);
       const want = t === 'near' ? 'os_near' : 'os_loose';
       if (t === 'member') {

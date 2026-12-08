@@ -264,6 +264,21 @@ describe('planSupplement: roll calls', () => {
     expect(p.counts.carryRepeat).toBe(1);
   });
 
+  it('VA --carry-over: a roll call dated before the session\'s first year is the first year\'s and is refused whole (prior_session)', () => {
+    // VA 2023: 231 roll calls dated 2022 repeat 2022's; 14 of their 2022 twins were refused os_loose there, so Open States holds
+    // them with other totals or dates and the member filter cannot see them. They are the 2022 session's: never written here.
+    const p = planSupplement(base({
+      state: 'VA', firstYear: 2023, refuseBeforeFirstYear: true, lsBills: [lsBill('9', 'HB1')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea', { voteDate: '2022-02-03' }), lsVote('101', '9', 'HB1', 'A', 'yea', { voteDate: '2023-01-20' })],
+    }));
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'prior_session' });
+    expect(keys(p)).toEqual(['legiscan-101|A']);
+    const without = planSupplement(base({
+      state: 'VA', firstYear: 2023, lsBills: [lsBill('9', 'HB1')], lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea', { voteDate: '2022-02-03' })],
+    }));
+    expect(keys(without)).toEqual(['legiscan-100|A']);
+  });
+
   it('VA: a carry-over repeat on a joint resolution is read through the state alias (LegiScan HJR1 = the stored HJ 1)', () => {
     // VA 2019 (disk-gaps W8): LegiScan's second-year dataset repeats 2018 roll calls of carried bills; the previous session
     // holds them under Open States' number (`HJ 1`), keyed as the CLI builds the held set (aliasNumber, then the carry key).
