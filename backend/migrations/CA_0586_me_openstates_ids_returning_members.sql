@@ -41,6 +41,12 @@
 --   tampered copies, each watched failing: Theriault's id swapped for Faulkingham's seat-matched id -> PRE "id
 --   already held"; Landry's row given Faulkingham's politician -> PRE "politician has another Open States id"; the
 --   INSERT made to skip Landry -> POST "listed row missing".
+-- APPLIED: 2026-12-08 04:38 UTC on production (apply-migration-file.mjs), under Chris Andrews's overnight blanket
+--   permission (CI green on PR #1963 first). INSERT 2, gate OK. Then openstates-merge.ts --identifier 131 --no-chamber
+--   --prior-rollback rollback-ME-131.jsonl,dupcheck/fix/rollback-ME-131-copies.jsonl --apply: dry run = plan (+1,067
+--   votes, only these two people: Theriault 533, Landry 534; Theriault's 3 primary sponsorships + 71 cosponsorships;
+--   0 deleted); session read back before/after COMMIT {openstates 75,586, legiscan 3,370}. Rollback of the votes:
+--   delete by session_id e419b4f3-… + these two politician_ids (no row was deleted, so the rollback file is empty).
 -- =============================================================================
 
 BEGIN;
