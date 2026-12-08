@@ -26,7 +26,12 @@ The Pawnee Buttes are in the Pawnee National Grassland, Weld County, Colorado �
 in its own categories, and the Flickr original it was copied from is titled "pawnee buttes |
 northeastern colorado, closer to nebraska th…". It is the ONLY one of the 81 that was placed by
 caption rather than by coordinate. 🔴 **DO NOT PASTE THE pawnee-county-ne LINE.** Nothing was
-uploaded for 31133; the recommendation is that the county move to `exhausted`.
+uploaded for 31133.
+
+✅ **AND THE COUNTY IS NOW `exhausted` — `CC_0603`, 2026-12-07.** 31133 no longer names a
+photograph at all: `chosen_title`, `vertical_anchor` and `focus` are NULL on prod. The line
+below is kept only as the record of what was withdrawn and why. 🔴 **It is not a pending credit
+line and it must never reach `buildingImages.js`** — Nebraska ships 80 counties, not 81.
 
   //   adams-county-ne - Showboat Blvd N of Hackberry St, Pauline, Nebraska | Ammodramus | CC0 (2558x999, anchor 0.50)
   //   antelope-county-ne - Elgin, Nebraska 2nd from Cedar 1 | Ammodramus | CC0 (2373x883, anchor 0.13)
