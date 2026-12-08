@@ -4,7 +4,7 @@
  * LegiScan.
  *
  *   npx tsx scripts/bill-history/bill-copies-cleanup.ts --state IN --extract <extract dir> --sessions 2024 \
- *     [--drift-only] [--apply --rollback <file.jsonl>]
+ *     [--override-routes <routes.json>] [--drift-only] [--apply --rollback <file.jsonl>]
  *
  * The importer plans each listed pair as the kept bill only, from now on. This script brings the stored rows to that plan,
  * one session per transaction:
@@ -12,8 +12,8 @@
  *     deleted, only when the kept roll call holds the same member's row with the same position;
  *   - a member vote on a roll call only the copy carries is moved to the kept bill (bill_id updated; old value in the
  *     rollback file), only when the kept bill holds no row of that member on that roll call;
- *   - the copy's cosponsor links are deleted, only when the kept bill holds the same member; the copy's sponsor must be
- *     the kept bill's, or none;
+ *   - the copy's cosponsor links are deleted, only when the kept bill holds the same member (as a cosponsor or as its
+ *     sponsor); the copy's sponsor must be the kept bill's, or none;
  *   - the copy bill rows are deleted. bill_source_subjects, bill_record_class, bill_subject_tags, bill_topic_queue and
  *     bill_question_links rows go with them (ON DELETE CASCADE), each saved first. legislative_roll_calls and
  *     legislative_sponsorships (no cascade) must hold no row of a copy; inform.* holds no bill id (checked 2026-12-08).
@@ -23,6 +23,8 @@
  *   A dry run executes the same transaction and rolls it back.
  *
  *   --drift-only  read-only: print the differences between the stored session and the plan (the same comparison).
+ *   --override-routes  the routes file the session was loaded with (openstates-import.ts --override-routes; South Dakota's
+ *                 lead sponsors come from it). Without it the plan differs from what the import stored, and the gate stops.
  *
  * Reads: the session's bills and votes by session_id (idx_leg_bills_session, idx_leg_votes_session), cosponsors and the
  * bill_id tables by bill_id. Each read of votes or bills is EXPLAINed first and the run stops on a sequential scan.
@@ -36,6 +38,7 @@ import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates/billHistory.js';
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
+import { readOverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n);
@@ -46,7 +49,7 @@ const rollback = arg('--rollback');
 const apply = argv.includes('--apply');
 const driftOnly = argv.includes('--drift-only');
 if (!state || !extract || !sessions?.length) {
-  console.error('usage: --state XX --extract <dir> --sessions <ids> [--drift-only] [--apply --rollback <file.jsonl>]');
+  console.error('usage: --state XX --extract <dir> --sessions <ids> [--override-routes <file>] [--drift-only] [--apply --rollback <file.jsonl>]');
   process.exit(2);
 }
 if (apply && !rollback) { console.error('--apply needs --rollback <file.jsonl>'); process.exit(2); }
@@ -91,7 +94,9 @@ function summarize(lines: string[]): string {
   return lines.length ? [...by].map(([k, n]) => `${k} ${n}`).join(' · ') : 'none';
 }
 
-const plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query: (s, p) => pool.query(s, p), copies: loadCopies() });
+const routesFile = arg('--override-routes');
+const routes = routesFile ? readOverrideRoutes(routesFile, state, path.resolve(extract), path.resolve(extract, '..', '..', '..', 'name_overrides.json')) : undefined;
+const plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query: (s, p) => pool.query(s, p), copies: loadCopies(), routes });
 let exitCode = 0;
 try {
   for (const p of plans.filter((x) => x.status === 'load')) {
@@ -144,8 +149,12 @@ try {
       // Cosponsor links.
       const co = (await explained(q, `SELECT * FROM essentials.legislative_bill_cosponsors WHERE bill_id = ANY($1::uuid[])`, [copyIds])).rows;
       const keptCo = new Set((await explained(q, `SELECT bill_id::text, politician_id::text FROM essentials.legislative_bill_cosponsors WHERE bill_id = ANY($1::uuid[])`, [[...keptOf.values()]])).rows.map((r) => `${r.bill_id}|${r.politician_id}`));
+      // A cosponsor of the copy may be the kept bill's sponsor (SD 2022: HJR 1 has no single sponsor, so Pischke is stored as
+      // its cosponsor; he is HJR 5001's sponsor).
+      const keptSponsor = new Map(stored.map((b) => [String(b.id), b.sponsor_id ? String(b.sponsor_id) : null]));
       for (const c of co) {
-        if (!keptCo.has(`${keptOf.get(String(c.bill_id))}|${c.politician_id}`)) throw new Error(`${pairOfCopy.get(String(c.bill_id))!.copyBill}: cosponsor ${c.politician_id} is not a cosponsor of the kept bill. Nothing deleted.`);
+        const kept = keptOf.get(String(c.bill_id))!;
+        if (!keptCo.has(`${kept}|${c.politician_id}`) && keptSponsor.get(kept) !== String(c.politician_id)) throw new Error(`${pairOfCopy.get(String(c.bill_id))!.copyBill}: cosponsor ${c.politician_id} is neither a cosponsor nor the sponsor of the kept bill. Nothing deleted.`);
         save.push({ table: 'legislative_bill_cosponsors', op: 'delete', row: c });
       }
       // Rows that go with the bill (cascade), and rows that would block it.

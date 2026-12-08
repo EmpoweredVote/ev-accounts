@@ -2,14 +2,19 @@
 # src/lib/openstates/billCopies.ts: planOpenStatesImport (openstates-import.ts, openstates-merge.ts) plans only kept_bill;
 # each roll call of copy_bill moves to kept_bill, and one that is the same roll call as a kept_bill roll call (same source
 # page, date, chamber, motion, counts and voters) is left out. The planner refuses a row unless the extract holds one
-# object of each identifier in the session with the same title, the same source page and the same sponsors (person ids),
-# and refuses a row that names a bill the extract does not hold. Matching data alone never proves a pair: every row
-# names the legislature's page both objects cite.
+# object of each identifier in the session with the same title and the same source page, and refuses a row that names a
+# bill the extract does not hold. Sponsors listed differently are allowed only if every sponsorship of the copy that
+# resolves to a member we hold is one of the kept bill's, with the same primary flag (task 85). Matching data alone never
+# proves a pair: every row names the legislature's page both objects cite.
 #   copy_bill / kept_bill: the bill identifiers as the dump prints them.
 # IN 2024: a re-scrape on 2024-11-01 added each resolution again under its short identifier (SJ/SC/HJ/HC n) beside the
 # 2023-24 object (SJR/SCR/HJR/HCR n). iga.in.gov files SJR 19 as SJ0019: one resolution. The long form is kept (the
 # convention of IN 2021-2026 in the dump and of LegiScan). Roll-call PDFs for SJR 19 (RC 80) and SCR 17 (RC 245), which
 # both objects cite: .planning/research/bill-history/72/evidence/ (SHA256SUMS). Pair checks: research/bill-history/75/.
+# SD 2022 (task 85): the dump's HJR 1 (scraped 2022-01-08, last updated 2022-01-11, no actions or roll calls) is the
+# pre-filed number of HJR 5001 (first read 2022-01-11). Both cite sdlegislature.gov bill 22633; the legislature's API
+# files bill 22633 as HJR 5001, and its 2022 bill list (session 64) holds no HJR 1 (joint resolutions HJR 5001-5003,
+# SJR 501-503). HJR 1 lists 14 of HJR 5001's sponsors. Saved: research/bill-history/night-looks/evidence/ (SHA256SUMS).
 state	session	copy_bill	kept_bill	evidence	checked	note
 IN	2024	HC 1	HCR 1	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/1	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 1 (2023-11-23)
 IN	2024	HC 2	HCR 2	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/2	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 2 (2024-01-06); its one roll call only it carries moves to HCR 2
@@ -90,3 +95,4 @@ IN	2024	SJ 16	SJR 16	https://iga.in.gov/legislative/2024/resolutions/senate/join
 IN	2024	SJ 17	SJR 17	https://iga.in.gov/legislative/2024/resolutions/senate/joint/17	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 17 (2024-01-09)
 IN	2024	SJ 18	SJR 18	https://iga.in.gov/legislative/2024/resolutions/senate/joint/18	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 18 (2024-01-09)
 IN	2024	SJ 19	SJR 19	https://iga.in.gov/legislative/2024/resolutions/senate/joint/19	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 19 (2024-01-10); its roll call is the same roll call as SJR 19's (same source page) and is left out
+SD	2022	HJR 1	HJR 5001	https://sdlegislature.gov/Session/Bill/22633	2026-12-08	pre-filed number of HJR 5001: the legislature's bill 22633 is HJR 5001 and its 2022 list has no HJR 1; same title and page; HJR 1 lists 14 of HJR 5001's 31 sponsors (Charlie Hoffman by person id there, by name only on HJR 5001) and carries no roll call
