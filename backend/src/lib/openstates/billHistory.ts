@@ -117,6 +117,8 @@ export interface SessionCounts {
   unmatchedPeople: number;
   /** Rows read as tied to the person name_overrides.json names (opts.routes), before the id map is asked. */
   overrideRoutes: { votes: number; sponsorships: number };
+  /** Votes with no person id the legislature's member list links (routes `by: "official_list"`, ADR 0010 § 5). */
+  officialListVotes: number;
   /** Roll calls a state's size rule (rollCallBySize) calls a committee's, and floor roll calls it gave a chamber. */
   rollCallsCommittee: number;
   rollCallsChamberFromSize: number;
@@ -189,6 +191,7 @@ const emptyCounts = (): SessionCounts => ({
   sponsorshipsSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0, organization: 0 },
   billsSeveralPrimaries: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
   overrideRoutes: { votes: 0, sponsorships: 0 },
+  officialListVotes: 0,
   rollCallsCommittee: 0, rollCallsChamberFromSize: 0, rollCallsCarryRepeat: 0, rollCallsBeforeTerm: 0,
 });
 
@@ -485,7 +488,8 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       throw new Error(`${state} ${kind} row ${rowId}: the routes file says ${r.session} ${r.from ?? 'no person'}, the extract ${plan.identifier} ${personId ?? 'no person'}. Re-run convert.py --override-routes on this extract.`);
     }
     routed.add(`${kind}|${rowId}`);
-    plan.counts.overrideRoutes[kind]++;
+    if (r.by === 'official_list') plan.counts.officialListVotes++;
+    else plan.counts.overrideRoutes[kind]++;
     return r.to;
   };
 

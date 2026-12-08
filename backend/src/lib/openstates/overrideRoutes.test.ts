@@ -74,6 +74,18 @@ describe('the importer applies convert.py --override-routes', () => {
     await expect(plan(bad)).rejects.toThrow(/p5.*ocd-person\/Z.*ocd-person\/C/);
   });
 
+  it('counts a vote the legislature\'s member list links apart from name_overrides.json (ADR 0010 § 5, 2026-12-07)', async () => {
+    const withList: OverrideRoutes = {
+      ...ROUTES,
+      votes: { ...ROUTES.votes, p4: { session: '2019-2020', from: null, to: 'ocd-person/D', by: 'official_list', rule: 'label' } },
+    };
+    const after = await plan(withList);
+    expect(after.counts.overrideRoutes).toEqual({ votes: 1, sponsorships: 2 });
+    expect(after.counts.officialListVotes).toBe(1);
+    expect(after.counts.votesSkipped.no_person_id).toBe(0);
+    expect(after.votes.filter((v) => v.externalVoteId === 'ocd-vote/v1').map((v) => v.politicianId)).toContain('pol-D');
+  });
+
   it('refuses a route for a planned session whose row the extract does not hold', async () => {
     const bad = { ...ROUTES, votes: { ...ROUTES.votes, gone: { session: '2019-2020', from: null, to: 'ocd-person/D', by: 'label' as const } } };
     await expect(plan(bad)).rejects.toThrow(/gone/);
@@ -107,6 +119,49 @@ describe('readOverrideRoutes', () => {
     s.write({});
     fs.appendFileSync(s.overrides, ' ');
     expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/name_overrides\.json/);
+  });
+
+  // A vote linked by the legislature's member list: the file names the list by its bytes, and the reader re-reads it.
+  const listed = (s: ReturnType<typeof setup>, o: Record<string, unknown> = {}) => {
+    const list = path.join(path.dirname(s.file), 'list-36.json');
+    fs.writeFileSync(list, '[{"SessionId":36}]');
+    const sha = crypto.createHash('sha256').update(fs.readFileSync(list)).digest('hex');
+    s.write({
+      votes: { ...ROUTES.votes, p9: { session: '2019-2020', from: null, to: 'ocd-person/D', by: 'official_list', rule: 'first_name' } },
+      official_lists: { '2019-2020': { url: 'https://sdlegislature.gov/api/SessionMembers/Session/36', path: list, sha256: sha } },
+      ...o,
+    });
+    return list;
+  };
+
+  it('reads a vote the member list links when the list is the one the file names', () => {
+    const s = setup();
+    listed(s);
+    expect(readOverrideRoutes(s.file, 'WA', s.extract, s.overrides).votes.p9).toMatchObject({ by: 'official_list', rule: 'first_name' });
+  });
+
+  it('refuses member-list links when the list\'s bytes changed or it is gone', () => {
+    const s = setup();
+    const list = listed(s);
+    fs.appendFileSync(list, ' ');
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/member list.*2019-2020.*changed/);
+    fs.rmSync(list);
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/member list.*2019-2020.*missing/);
+  });
+
+  it('refuses a member-list link with no list named for its session', () => {
+    const s = setup();
+    listed(s, { official_lists: {} });
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/p9.*no member list/);
+  });
+
+  it('refuses a member-list link on a sponsorship or on a row Open States tied to a person', () => {
+    const s = setup();
+    listed(s, { sponsorships: { ...ROUTES.sponsorships, sp9: { session: '2019-2020', from: null, to: 'ocd-person/D', by: 'official_list', rule: 'label' } } });
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/sp9.*votes only/);
+    const t = setup();
+    listed(t, { votes: { p9: { session: '2019-2020', from: 'ocd-person/A', to: 'ocd-person/D', by: 'official_list', rule: 'label' } } });
+    expect(() => readOverrideRoutes(t.file, 'WA', t.extract, t.overrides)).toThrow(/p9.*no person id/);
   });
 
   it('refuses a file written for another extract or state', () => {

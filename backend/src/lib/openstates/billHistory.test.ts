@@ -71,6 +71,7 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       matchedPeople: 2,
       unmatchedPeople: 2,     // X (no map row) and C (a name row only)
       overrideRoutes: { votes: 0, sponsorships: 0 },
+      officialListVotes: 0,
       rollCallsCommittee: 0,
       rollCallsChamberFromSize: 0,
       rollCallsCarryRepeat: 0,

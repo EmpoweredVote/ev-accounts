@@ -799,6 +799,7 @@ SD_SESSION_IDS = {"2017": 27, "2017s": 33, "2018": 32, "2018s": 37, "2019": 36, 
                   "2021i": 66, "2022": 64, "2023": 68, "2024": 69, "2025": 70, "2025s": 173, "2026": 71}
 OFFICIAL_LISTS = {}            # session id -> the member list's rows, or None when none is on disk
 OFFICIAL_LIST_MISSING = {}     # session identifier -> the address that was looked for (None: no session id known)
+OFFICIAL_LIST_FILES = {}       # session identifier -> (address, path) of the list read from disk
 district_key = lambda d: (d or "").strip().lstrip("0").upper()
 
 
@@ -816,6 +817,7 @@ def official_rows(sid):
             if not isinstance(got, list) or not got or any(not isinstance(r, dict) or r.get("SessionId") != n for r in got):
                 sys.exit(f"{p}: not the member list of SD session {ident} ({url})")
             OFFICIAL_LISTS[sid] = got
+            OFFICIAL_LIST_FILES[ident] = (url, p)
     return OFFICIAL_LISTS[sid]
 
 
@@ -831,6 +833,37 @@ def official_seat(pid, sid, ch, label):
     return (len(fit) == 1 and fit[0].get("MemberType") == ch and fit[0].get("UniqueName") == label
             and district_key(fit[0].get("District")) in dists)
 
+
+
+# A dump vote with no person id, linked through the same member list (ADR 0010 § 5, "A vote with no person id", ruled by
+# Chris Andrews 2026-12-07). Open States' South Dakota votes of 2018-2020 mostly carry a printed label and no person id.
+# The list prints each member's label (UniqueName), so a label that is exactly one row of the list, in the roll call's
+# chamber when known (the whole list when not: 2018's committee votes), names one member. When no row prints the label
+# and it reads "Surname (First)" (Open States adds a first name the list leaves out: "Otten (Ernie)" for the list's
+# "Otten"), the row is found by last and first name instead. The row's first and last name must then fit exactly one
+# Open States person with a district Open States gives them (two Open States records for one member fit twice and are
+# refused). --override-routes refuses a person two labels of the session give, and lets name_overrides.json win.
+FIRST_NAME_LABEL = re.compile(r"^(.+?)\s*\(([^()]+)\)$")
+
+
+def official_list_person(sid, ch, label):
+    """(person id, "label" | "first_name") the member list links this printed label to, or None. See above."""
+    rows_ = official_rows(sid) if RULES.get("sd_official_members") else None
+    if not rows_ or not label:
+        return None
+    in_ch = [r for r in rows_ if ch not in ("H", "S") or r.get("MemberType") == ch]
+    rule, fit = "label", [r for r in in_ch if r.get("UniqueName") == label]
+    m = FIRST_NAME_LABEL.match(label.strip())
+    if not fit and m:
+        rule, fit = "first_name", [r for r in in_ch if norm(r.get("LastName")) == norm(m.group(1)) and norm(r.get("FirstName")) == norm(m.group(2))]
+    if len(fit) != 1:
+        return None
+    r = fit[0]
+    first, last, d = norm(r.get("FirstName")), norm(r.get("LastName")), district_key(r.get("District"))
+    who = [p for p, x in persons.items()
+           if norm(x["given_name"] or x["name"].split()[0]) == first and norm(x["family_name"] or x["name"].split()[-1]) == last
+           and d in {district_key(posts[m_["post_id"]]["label"]) for m_ in memberships.get(p, []) if m_["post_id"] in posts}]
+    return (who[0], rule) if len(who) == 1 else None
 
 MS_SUFFIX =re.compile(r"[\s,]+(?:jr|sr|ii|iii|iv|v)\.?$", re.I)
 # Maryland's lists print accents ("Joseline A. Peña-Melnyk"): a word is read without them, as norm() reads a name.
@@ -1248,6 +1281,11 @@ if a.override_routes:
             events[eid], vsrc[eid], pvotes[eid] = e, vs, pv
     out = {"votes": {}, "sponsorships": {}}
     n = collections.Counter()
+    # A dump vote with no person id that the legislature's member list links (official_list_person). Held back until
+    # every row is read: a person two labels of the session give is refused, and a name_overrides.json entry wins.
+    by_list = []                                  # (vote id, session identifier, chamber, label, person, rule)
+    list_people = collections.defaultdict(set)    # (session identifier, person) -> labels that gave them
+    no_id_sessions = set()
     for eid in DUMP_EVENTS:
         sid, ch = events[eid]["legislative_session_id"], event_chamber(eid)
         if want and sessions[sid]["identifier"] not in want:
@@ -1258,6 +1296,53 @@ if a.override_routes:
             if how and pid != v["voter_id"]:
                 out["votes"][v["id"]] = {"session": sessions[sid]["identifier"], "from": v["voter_id"], "to": pid, "by": how}
                 n[("votes", how)] += 1
+            if not v["voter_id"]:
+                no_id_sessions.add(sid)
+                got = official_list_person(sid, ch, v["voter_name"])
+                if got:
+                    ident = sessions[sid]["identifier"]
+                    by_list.append((v["id"], ident, ch, v["voter_name"], got[0], got[1]))
+                    list_people[(ident, got[0])].add(v["voter_name"])
+    disagree, agree = collections.Counter(), 0
+    for vid, ident, ch, label, pid, rule in by_list:
+        if len(list_people[(ident, pid)]) > 1:
+            n[("votes", "official_list refused: two labels give one person")] += 1
+            continue
+        if vid in out["votes"]:
+            if out["votes"][vid]["to"] != pid:
+                disagree[(ident, ch, label, out["votes"][vid]["to"], pid)] += 1
+            else:
+                agree += 1
+            continue
+        out["votes"][vid] = {"session": ident, "from": None, "to": pid, "by": "official_list", "rule": rule}
+        n[("votes", "official_list")] += 1
+    if by_list:
+        print(f"  official list agrees with name_overrides.json on {agree} vote(s), disagrees on {sum(disagree.values())}", flush=True)
+    for (ident, ch, label, hand, listed), c in sorted(disagree.items()):
+        print(f"  official list disagrees with name_overrides.json: {ident} {ch} {label}: entry {hand}, list {listed} ({c} votes; the entry is kept)", flush=True)
+    if RULES.get("sd_official_members"):
+        for sid in sorted(no_id_sessions, key=lambda x: sessions[x]["identifier"]):
+            if official_rows(sid) is None:
+                ident = sessions[sid]["identifier"]
+                print(f"  no member list on disk for {ST} {ident} ({OFFICIAL_LIST_MISSING.get(ident)}): its votes with no person id stay unlinked", flush=True)
+        # Control (ADR 0010 § 5): Open States' own link of the same label in other sessions. A difference is printed for a
+        # person to read, never refused: "Nelson" is Stace Nelson in 2017-2019 and Kameron or Lauren Nelson later.
+        own = collections.defaultdict(lambda: collections.defaultdict(set))   # label -> person -> sessions
+        for eid in DUMP_EVENTS:
+            for v in pvotes[eid]:
+                if v["voter_id"]:
+                    own[v["voter_name"]][v["voter_id"]].add(sessions[events[eid]["legislative_session_id"]]["identifier"])
+        shown = set()
+        for vid, ident, ch, label, pid, rule in by_list:
+            if out["votes"].get(vid, {}).get("by") != "official_list" or (ident, label) in shown:
+                continue
+            shown.add((ident, label))
+            others = {p: ss - {ident} for p, ss in own.get(label, {}).items() if ss - {ident}}
+            if others and set(others) != {pid}:
+                pname = lambda p: persons.get(p, {}).get("name", p)
+                print(f"  {ident} {label} -> {pname(pid)}; Open States links this label elsewhere to: "
+                      + ", ".join(f"{pname(p)} ({', '.join(sorted(ss))})" for p, ss in sorted(others.items()) if p != pid), flush=True)
+    used_lists = {r["session"] for r in out["votes"].values() if r["by"] == "official_list"}
     for bid, b in bills.items():
         sid = b["legislative_session_id"]
         num = bnum(b["identifier"])
@@ -1273,6 +1358,8 @@ if a.override_routes:
     json.dump({"state": ST, "extract": os.path.relpath(X, WORK), "extract_meta": {"dump": meta.get("dump"), "extracted_at": meta.get("extracted_at")},
                "name_overrides_sha256": sha256_of(OVR_PATH), "sessions": sorted(want) or None,
                "written_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+               "official_lists": {i: {"url": OFFICIAL_LIST_FILES[i][0], "path": OFFICIAL_LIST_FILES[i][1], "sha256": sha256_of(OFFICIAL_LIST_FILES[i][1])}
+                                  for i in sorted(used_lists)},
                "counts": counts, **out}, open(a.override_routes, "w"), indent=1, ensure_ascii=False)
     print(f"--override-routes: {a.override_routes}: " + (", ".join(f"{k} {v}" for k, v in counts.items()) or "no row moved"), flush=True)
     sys.exit(0)
