@@ -13,6 +13,8 @@
  * `by: "official_list"` (ADR 0010 § 5, "A vote with no person id", amended 2026-12-07): a dump vote with no person id
  * that the legislature's own member list for the session links (convert.py official_list_person). Votes only. The file
  * names each list it read by path and sha256; the list is re-read here and the file refused when it is gone or changed.
+ * A session has one list (South Dakota: an object) or one per chamber (Hawaii, Minnesota; Colorado's one list for both
+ * chambers: an array). Every list named is checked.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -28,8 +30,10 @@ export interface OverrideRoute {
   /** `label`: an entry for a printed name ("<ST>:<session>:<chamber>:<label>"); `person`: "<ST>:<session>:person:<id>";
    *  `official_list`: the legislature's member list for the session (votes with no person id only). */
   by: 'label' | 'person' | 'official_list';
-  /** For `official_list`: the list printed the label (`label`), or the label's "Surname (First)" found the row (`first_name`). */
-  rule?: 'label' | 'first_name';
+  /** For `official_list`: the list printed the label (`label`), or the label's "Surname (First)" found the row
+   *  (`first_name`), both South Dakota; elsewhere the label's family name alone (`surname`) or with the initials it
+   *  prints (`surname_initials`) fit one row. */
+  rule?: 'label' | 'first_name' | 'surname' | 'surname_initials';
 }
 
 /** Row id → route. `votes` are personvote ids; `sponsorships` billsponsorship ids. */
@@ -49,16 +53,21 @@ export function readOverrideRoutes(file: string, state: string, extractDir: stri
   if (j.name_overrides_sha256 !== sha256File(overridesFile)) {
     throw new Error(`${file}: written for other name_overrides.json bytes (stale). Re-run convert.py --override-routes.`);
   }
-  const lists: Record<string, { url?: string; path?: string; sha256?: string }> = j.official_lists ?? {};
+  type ListFile = { url?: string; path?: string; sha256?: string };
+  const lists: Record<string, ListFile[]> = {};
+  for (const [session, l] of Object.entries((j.official_lists ?? {}) as Record<string, ListFile | ListFile[]>)) {
+    lists[session] = Array.isArray(l) ? l : [l];
+    if (!lists[session].length) throw new Error(`${file}: the file names an empty member list for ${session}.`);
+  }
   for (const [kind, rows] of Object.entries({ votes: j.votes ?? {}, sponsorships: j.sponsorships ?? {} }) as [string, Record<string, OverrideRoute>][]) {
     for (const [rowId, r] of Object.entries(rows)) {
       if (r.by !== 'official_list') continue;
       if (kind !== 'votes') throw new Error(`${file}: ${kind} row ${rowId} is linked by a member list, which links votes only.`);
       if (r.from !== null) throw new Error(`${file}: votes row ${rowId} is linked by a member list, which links only a vote with no person id.`);
-      if (!lists[r.session]?.path) throw new Error(`${file}: votes row ${rowId} is linked by a member list, but the file names no member list for ${r.session}.`);
+      if (!lists[r.session]?.every((l) => l.path)) throw new Error(`${file}: votes row ${rowId} is linked by a member list, but the file names no member list for ${r.session}.`);
     }
   }
-  for (const [session, l] of Object.entries(lists)) {
+  for (const [session, l] of Object.entries(lists).flatMap(([s, ls]) => ls.map((x) => [s, x] as const))) {
     if (!l.path || !fs.existsSync(l.path)) throw new Error(`${file}: the member list for ${session} (${l.url}) is missing at ${l.path}. Re-run convert.py --override-routes.`);
     if (sha256File(l.path) !== l.sha256) throw new Error(`${file}: the member list for ${session} (${l.path}) changed since the file was written. Re-run convert.py --override-routes.`);
   }

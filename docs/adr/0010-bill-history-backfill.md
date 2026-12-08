@@ -432,6 +432,33 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   5. **The same bytes.** The routes file records each list's address, path and sha256; the importer re-reads the
      file and refuses the routes when a list is missing or its bytes changed.
   6. **Votes only.** Sponsorships with no person id are not linked this way.
+- **Colorado, Hawaii, Minnesota: a list that prints no label (extended 2026-12-08, task 43; decided overnight under
+  Chris's blanket permission, for his review).** These legislatures' roll calls print a family name, with initials
+  when two members share it (`McCluskie`, `Valdez A.`; `Fevella.`, `K. Rhoads`, `Lee, C.`; `Olson`, `Johnson, C.`),
+  and their member lists print full names. The list is the one the record reader (`stateRollCallEvidence.ts`)
+  already reads for the session: Colorado `leg.colorado.gov/legislators?sess=<session>` (one list for both chambers;
+  its titles are the members' present ones, so it is read whole), Hawaii
+  `data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=<H|S>&year=<year>`, Minnesota's Legislative Reference
+  Library list per Legislature and chamber. Rules 2 and 4–6 stand. Rules 1 and 3 read instead:
+  1. **One list row.** The label, less spaces and the sentence's period Hawaii's text leaves on a name (`Fevella.`),
+     is a family name with any initials printed before or after it. The family name (letters only) and every
+     initial fit exactly one row, in the roll call's chamber (the whole list in Colorado, or when the chamber is
+     unknown). A family name two rows share, with no initial to tell them apart, links no one. A cut (`Fevell`,
+     `McDermot`) or joined (`J.Keohokalole`) label fits no row and links no one; only a hand-checked
+     `name_overrides.json` entry, with its evidence, moves it. The routes file records `surname` or
+     `surname_initials`, and names every list of the session (one per chamber) by its bytes.
+  2. (as above) For Minnesota the row's district is the one its service line gives for that Legislature.
+  3. **No shared person.** No label of another family name gives the same person in the session (`Rhoads` and
+     `K. Rhoads` are one member printed two ways).
+
+  Never by name across sessions or chambers; a member we do not hold is still skipped. The record check for these
+  states: the legislature's floor votes for a sample of each session's bills (the bills whose roll calls carry the
+  most links, plus a random set), each paired with the one dump roll call of the same bill, day, chamber and Yea/Nay
+  totals; every linked vote on a paired roll call must stand under the same vote in the record, whose names reach a
+  person through the labels file's full-name rule, not through this one (two Open States records the id map gives
+  one politician count as one person). § 4's gate cannot be used here: it accepts no full-name (`ms_rule`) label, so
+  it compares nothing. A trade of two linked people on one paired roll call must stop the check, and a member list
+  of another session or year must stop `--override-routes`.
 - **Controls for these links (ruled 2026-12-07).** Each `--override-routes` run prints, per linked label, Open
   States' own link of the same label in other sessions; a difference is printed for a person to read, not refused
   (South Dakota's "Nelson" is Stace Nelson in 2017–2019 and Kameron or Lauren Nelson later: the list is right, a
