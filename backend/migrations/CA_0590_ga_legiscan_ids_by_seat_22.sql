@@ -1,5 +1,10 @@
 -- CA_0590_ga_legiscan_ids_by_seat_22.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-38-nv-pa-tn-ga).
+-- APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (apply-migration-file.mjs; read back: 21 seat
+-- rows + 1 manual). Then filled from disk (legiscan-member-fill.ts --from-disk, no LegiScan query) for the 18 with votes
+-- there: votes 2008 0 -> 18,638, 2167 0 -> 21,768 (cosponsor rows offered 1,674 / 2,406; sponsors filled 315 / 328);
+-- read back by session_id + politician_id = an independent count of the vote files (46 person-sessions, 0 mismatches,
+-- control Brad Thomas, linked and untouched, 1,152 / 1,146 before and after).
 -- Inserts only; overwrites nothing, so there are no old values to record. Rollback:
 --   DELETE FROM essentials.legislative_politician_id_map WHERE id_type = 'legiscan' AND source LIKE '%(CA_0590)';
 --
