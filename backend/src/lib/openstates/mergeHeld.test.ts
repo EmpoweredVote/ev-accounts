@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { BillPlan, VotePlan } from './billHistory.js';
-import { aliasNumber, mergeBillKey, planMerge, rebaseOnPriorDeletes, type LsBillRow, type LsVoteRow } from './mergeHeld.js';
+import { aliasNumber, mergeBillKey, planAddOnly, planMerge, rebaseOnPriorDeletes, type LsBillRow, type LsVoteRow } from './mergeHeld.js';
 
 const osBill = (id: string, number: string, extra: Partial<BillPlan> = {}): BillPlan => ({
   externalId: id, number, title: number, summary: null, rawStatus: null, statusLabel: 'x', introducedAt: null, passedAt: null,
@@ -262,5 +262,72 @@ describe('planMerge: the full roll call of a "partial" decision pairs with LegiS
     const plan = planMerge({ ...OH, osVotes: full, lsVotes: lsPart('nay'), osPartialKept: new Set(['ocd-full']) });
     expect(plan.heldBackOsRollCalls).toEqual(['ocd-full']);
     expect(plan.counts.pairedPartial).toBe(0);
+  });
+});
+
+describe('planAddOnly (people linked to LegiScan after the merge; ADR 0010 § 3a item 5, task 37)', () => {
+  // A merged session: legiscan-1 (floor) paired with ocd-v1; legiscan-2 (committee) unpaired, kept whole.
+  // A and B were linked at merge time; N is linked after it, so only N's Open States row is stored.
+  const world = () => {
+    const ls = [lsVote('legiscan-1', 'b1', 'A', 'yea', { yeaCount: 3 }), lsVote('legiscan-1', 'b1', 'B', 'yea', { yeaCount: 3 }),
+      lsVote('legiscan-2', 'b1', 'A', 'yea', { voteQuestion: 'House Committee', voteDate: '2025-02-01', yeaCount: 9 })];
+    const osVotes = [osVote('ocd-v1', 'ocd-1', 'HB 1', 'A', 'yea', { yeaCount: 3 }), osVote('ocd-v1', 'ocd-1', 'HB 1', 'N', 'yea', { yeaCount: 3 })];
+    const merge = { state: 'OH', ignoreChamber: false, osBills: [osBill('ocd-1', 'HB 1')], lsBills: [lsBill('b1', 'HB 1')], osVotes, lsVotes: ls };
+    const first = planMerge(merge);
+    const priorDeleted = new Set(first.lsDeletes); // A on legiscan-1
+    const osStoredKeys = new Set(first.osWrites.map((w) => `${w.vote.externalVoteId}|${w.vote.politicianId}`));
+    const add = (rc: string, pid: string, o: Partial<LsVoteRow> = {}) => lsVote(rc, 'b1', pid, 'yea', { id: `add:${rc}:${pid}`, ...o });
+    return { merge, priorDeleted, osStoredKeys, add };
+  };
+
+  it('writes the rows the merge would have kept: a roll call Open States lacks, never one Open States holds for the member', () => {
+    const { merge, priorDeleted, osStoredKeys, add } = world();
+    const plan = planAddOnly({ ...merge, priorDeleted, osStoredKeys, addRows: [
+      add('legiscan-1', 'N', { yeaCount: 3 }), // Open States holds N on the paired roll call: not written
+      add('legiscan-2', 'N', { voteQuestion: 'House Committee', voteDate: '2025-02-01', yeaCount: 9 }), // committee: written
+    ] });
+    expect(plan.adds.map((r) => r.externalVoteId)).toEqual(['legiscan-2']);
+    expect(plan.replacedByOs.map((r) => r.externalVoteId)).toEqual(['legiscan-1']);
+    expect(plan.perPerson.get('N')).toEqual({ adds: 1, replacedByOs: 1, onPaired: 0 });
+  });
+
+  it('writes a member Open States leaves out of a paired roll call (the supplement)', () => {
+    const { merge, priorDeleted, osStoredKeys, add } = world();
+    const plan = planAddOnly({ ...merge, priorDeleted, osStoredKeys, addRows: [add('legiscan-1', 'M', { yeaCount: 3 })] });
+    expect(plan.adds).toHaveLength(1);
+    expect(plan.counts.addsOnPaired).toBe(1);
+  });
+
+  it('reproduces a linked member\'s kept rows when that member is taken out and added back (the control)', () => {
+    const { merge, osStoredKeys } = world();
+    const kept = merge.lsVotes.filter((r) => r.politicianId === 'A' && r.externalVoteId === 'legiscan-2');
+    const aRows = merge.lsVotes.filter((r) => r.politicianId === 'A');
+    const plan = planAddOnly({ ...merge, lsVotes: merge.lsVotes.filter((r) => r.politicianId !== 'A'), priorDeleted: new Set(), osStoredKeys,
+      addRows: aRows.map((r) => ({ ...r, id: `add:${r.id}` })) });
+    expect(plan.adds.map((r) => r.externalVoteId)).toEqual(kept.map((r) => r.externalVoteId));
+  });
+
+  it('refuses a person who already holds LegiScan rows in the session', () => {
+    const { merge, priorDeleted, osStoredKeys, add } = world();
+    expect(() => planAddOnly({ ...merge, priorDeleted, osStoredKeys, addRows: [add('legiscan-2', 'B')] })).toThrow(/already hold LegiScan rows/);
+  });
+
+  it('refuses a session whose merge is not complete, or whose stored Open States rows are not the merge\'s', () => {
+    const { merge, priorDeleted, osStoredKeys, add } = world();
+    const addRows = [add('legiscan-2', 'N', { voteQuestion: 'House Committee', voteDate: '2025-02-01', yeaCount: 9 })];
+    expect(() => planAddOnly({ ...merge, priorDeleted: new Set(), osStoredKeys, addRows })).toThrow(/not complete/);
+    expect(() => planAddOnly({ ...merge, priorDeleted, osStoredKeys: new Set([...osStoredKeys].filter((k) => !k.endsWith('|N'))), addRows })).toThrow(/stored Open States rows are not the merge's/);
+  });
+
+  it('refuses added rows that would change a decision on rows already held (an Open States roll call newly held back)', () => {
+    const { merge, add } = world();
+    // ocd-v3 (HB 1, 2025-03-10) has no LegiScan partner, so the merge wrote it whole. A roll call only the added rows hold,
+    // a day earlier with other totals, would make the merge hold ocd-v3 back.
+    const m2 = { ...merge, osVotes: [...merge.osVotes, osVote('ocd-v3', 'ocd-1', 'HB 1', 'A', 'nay', { voteDate: '2025-03-10', yeaCount: 0, nayCount: 1 })] };
+    const first = planMerge(m2);
+    const osStoredKeys = new Set(first.osWrites.map((w) => `${w.vote.externalVoteId}|${w.vote.politicianId}`));
+    expect(osStoredKeys.has('ocd-v3|A')).toBe(true);
+    expect(() => planAddOnly({ ...m2, priorDeleted: new Set(first.lsDeletes), osStoredKeys,
+      addRows: [add('legiscan-9', 'N', { voteDate: '2025-03-09', yeaCount: 5, nayCount: 4 })] })).toThrow(/change the merge's decisions/);
   });
 });
