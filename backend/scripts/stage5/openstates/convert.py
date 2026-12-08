@@ -268,7 +268,7 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
              "OH": {"committee": re.compile(r"/cmtevotes/?$"), "committee_motion": re.compile(r"^Reported\b"), "oh_votes_page": True,
                     "oh_text_v2": True, "record_replaces_dump": True},
              "SD": {"https": True, "sd_vote_page": True, "record_replaces_dump": True, "sd_record_is_the_floor": True,
-                    "sd_sponsors_from_text": True},
+                    "sd_sponsors_from_text": True, "sd_official_members": True},
              "MS": {"https": True, "ms_vote_page": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True},
              "MD": {"https": True, "md_vote_page": True, "record_replaces_dump": True, "record_is_the_floor": True, "chamber": re.compile(r"/votes/(house|senate)/\d{4}\.(?:pdf|htm)#", re.I),
                     "md_bill_page": True, "https_texts": True, "ms_full_names": True},
@@ -786,7 +786,53 @@ def seated_in(pid, sid, ch):
     return s[0] == ch
 
 
-MS_SUFFIX = re.compile(r"[\s,]+(?:jr|sr|ii|iii|iv|v)\.?$", re.I)
+# South Dakota (2026-12-07): Open States puts many House members of 2021-2024 in the Senate for those sessions, or in no
+# chamber at all (Chris Karr: Senate 2017-2025; Dean Wink: no seat before 2023), so seated_in() is False or None for
+# their labels and the database loader refuses every vote of theirs (acceptLabel). The legislature's own member list
+# for the session (sdlegislature.gov/api/SessionMembers/Session/<id>, kept by the fetch in supplements/SD/raw/ under
+# the sha256 of its address) seats such a person in a label's chamber when exactly one row of the whole list carries
+# the person's first and last name, and that row is in the label's chamber, prints the label itself (UniqueName) and a
+# district Open States gives the person in any membership. Used only for the labels file's "seated"; it never
+# un-seats anyone. The session ids are the fetch's (SD_SESSIONS, src/lib/stateRollCallEvidence.ts); a test keeps the
+# two copies equal.
+SD_SESSION_IDS = {"2017": 27, "2017s": 33, "2018": 32, "2018s": 37, "2019": 36, "2020": 43, "2020s": 62, "2021": 44, "2021r": 65,
+                  "2021i": 66, "2022": 64, "2023": 68, "2024": 69, "2025": 70, "2025s": 173, "2026": 71}
+OFFICIAL_LISTS = {}            # session id -> the member list's rows, or None when none is on disk
+OFFICIAL_LIST_MISSING = {}     # session identifier -> the address that was looked for (None: no session id known)
+district_key = lambda d: (d or "").strip().lstrip("0").upper()
+
+
+def official_rows(sid):
+    if sid not in OFFICIAL_LISTS:
+        ident = sessions[sid]["identifier"]
+        n = SD_SESSION_IDS.get(ident)
+        url = f"https://sdlegislature.gov/api/SessionMembers/Session/{n}" if n is not None else None
+        p = os.path.join(WORK, "supplements", ST, "raw", hashlib.sha256(url.encode()).hexdigest()[:24]) if url else ""
+        if not p or not os.path.exists(p):
+            OFFICIAL_LIST_MISSING[ident] = url
+            OFFICIAL_LISTS[sid] = None
+        else:
+            got = json.load(open(p))
+            if not isinstance(got, list) or not got or any(not isinstance(r, dict) or r.get("SessionId") != n for r in got):
+                sys.exit(f"{p}: not the member list of SD session {ident} ({url})")
+            OFFICIAL_LISTS[sid] = got
+    return OFFICIAL_LISTS[sid]
+
+
+def official_seat(pid, sid, ch, label):
+    """South Dakota: does the legislature's member list seat pid in chamber ch under this label? See above."""
+    rows_ = official_rows(sid) if RULES.get("sd_official_members") and ch in ("H", "S") and pid in persons else None
+    if not rows_:
+        return False
+    p = persons[pid]
+    first, last = norm(p["given_name"] or p["name"].split()[0]), norm(p["family_name"] or p["name"].split()[-1])
+    fit = [r for r in rows_ if norm(r.get("FirstName")) == first and norm(r.get("LastName")) == last]
+    dists = {district_key(posts[m["post_id"]]["label"]) for m in memberships.get(pid, []) if m["post_id"] in posts}
+    return (len(fit) == 1 and fit[0].get("MemberType") == ch and fit[0].get("UniqueName") == label
+            and district_key(fit[0].get("District")) in dists)
+
+
+MS_SUFFIX =re.compile(r"[\s,]+(?:jr|sr|ii|iii|iv|v)\.?$", re.I)
 # Maryland's lists print accents ("Joseline A. Peña-Melnyk"): a word is read without them, as norm() reads a name.
 ascii_fold = lambda s: unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode()
 
@@ -1230,9 +1276,13 @@ if a.labels_only:
             if person_override(sid, pid) != pid:
                 pid, kind = person_override(sid, pid, "label"), "override"
             rpid, _ = roster_kind(sid, ch, name)
+            seated = seated_in(pid, sid, ch) if pid in persons else None
+            seated_by = "open_states" if seated else None
+            if not seated and official_seat(pid, sid, ch, name):
+                seated, seated_by = True, "official_list"
             rows_out.append({"chamber": ch, "label": name, "person_id": pid,
                              "person_name": persons[pid]["name"] if pid in persons else None,
-                             "kind": kind, "seated": seated_in(pid, sid, ch) if pid in persons else None,
+                             "kind": kind, "seated": seated, "seated_by": seated_by,
                              "roster_agrees": (rpid == pid) if pid else None, "roster_person_id": rpid,
                              "override_key": f"{ST}:{sp['session']}:{ch}:{name}", "votes": nvotes})
         by_person = collections.defaultdict(list)
@@ -1251,7 +1301,11 @@ if a.labels_only:
                    "labels": rows_out}, open(out, "w"), indent=1, ensure_ascii=False)
         written += 1
         print(f"{out}: {len(rows_out)} labels, kinds " + ", ".join(f"{k} {v}" for k, v in sorted(collections.Counter(str(r['kind']) for r in rows_out).items()))
-              + f"; shared person {sum(1 for r in rows_out if r['shared_person'])}", flush=True)
+              + f"; shared person {sum(1 for r in rows_out if r['shared_person'])}"
+              + (f"; seated by the legislature's member list {sum(1 for r in rows_out if r['seated_by'] == 'official_list')}"
+                 if RULES.get("sd_official_members") else ""), flush=True)
+        if RULES.get("sd_official_members") and sp["session"] in OFFICIAL_LIST_MISSING:
+            print(f"  no member list on disk for {ST} {sp['session']} ({OFFICIAL_LIST_MISSING[sp['session']]}): labels seated by Open States alone", flush=True)
     print(f"--labels-only: {written} labels file(s) written; no dataset folder or registry written", flush=True)
     sys.exit(0)
 
