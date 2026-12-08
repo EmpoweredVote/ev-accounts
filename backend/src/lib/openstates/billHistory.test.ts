@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { carryOverVerdict, localDay, pgArray, planOpenStatesImport, rollCallBySize, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { carryOverVerdict, localDay, pgArray, planOpenStatesImport, regularSessionName, rollCallBySize, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
 import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
@@ -300,6 +300,23 @@ describe('localDay (Open States timestamps → the state\'s own date)', () => {
   });
 });
 
+describe('regularSessionName', () => {
+  it('names a session by the crosswalk years (WA, MN, HI)', () => {
+    expect(regularSessionName('WA', '2017-2018', 2017, 2018)).toBe('2017-2018 Washington Regular Session');
+    expect(regularSessionName('HI', '2024', 2024, 2024)).toBe('2024 Hawaii Regular Session');
+  });
+  it('CA: the identifier names the two-year session, which convenes the December before (dump start 2016-12-05)', () => {
+    expect(regularSessionName('CA', '20172018', 2016, 2018)).toBe('2017-2018 California Regular Session');
+    expect(regularSessionName('CA', '20212022', 2020, 2022)).toBe('2021-2022 California Regular Session');
+    expect(regularSessionName('CA', '20212022', 2021, 2022)).toBe('2021-2022 California Regular Session');
+  });
+  it('CONTROL: an identifier whose years disagree with the crosswalk years is named by the crosswalk years', () => {
+    expect(regularSessionName('CA', '20212022', 2020, 2021)).toBe('2020-2021 California Regular Session');
+    expect(regularSessionName('CA', '20212022', 2019, 2022)).toBe('2019-2022 California Regular Session');
+    expect(regularSessionName('CA', '20212023', 2020, 2023)).toBe('2020-2023 California Regular Session');
+  });
+});
+
 describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2026-12-07)', () => {
   it('leaves every state without a rule as the dump has it', () => {
     expect(rollCallBySize('WA', 'lower', 5, 'Final Passage')).toEqual({ chamber: 'lower', question: 'Final Passage', committee: false, chamberFromSize: false });
@@ -347,6 +364,17 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(rollCallBySize('MN', 'upper', 1, 'Adopted')).toEqual({ chamber: 'upper', question: 'Senate: Adopted', committee: false, chamberFromSize: false });
     expect(() => rollCallBySize('MN', 'lower', 60, 'Amendment')).toThrow(/size says upper/);
     expect(() => rollCallBySize('MN', 'upper', 68, 'Adopted')).toThrow(/size says lower/);
+  });
+  it('CA: committee votes are filed under their chamber; an Assembly committee seats up to 32 (Budget, 2019), a Senate one 20 or fewer; Senate 40 seats, Assembly 80', () => {
+    expect(rollCallBySize('CA', 'lower', 32, 'Do pass as amended.')).toEqual({ chamber: 'lower', question: 'House Committee: Do pass as amended.', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('CA', 'lower', 40, 'Do pass.')).toEqual({ chamber: 'lower', question: 'House Committee: Do pass.', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('CA', 'upper', 20, 'Do pass.')).toEqual({ chamber: 'upper', question: 'Senate Committee: Do pass.', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('CA', 'upper', 21, 'Senate 3rd Reading')).toEqual({ chamber: 'upper', question: 'Senate: Senate 3rd Reading', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('CA', 'upper', 40, 'Senate 3rd Reading')).toEqual({ chamber: 'upper', question: 'Senate: Senate 3rd Reading', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('CA', 'lower', 61, 'Assembly 3rd Reading')).toEqual({ chamber: 'lower', question: 'House: Assembly 3rd Reading', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('CA', 'lower', 80, 'Assembly 3rd Reading')).toEqual({ chamber: 'lower', question: 'House: Assembly 3rd Reading', committee: false, chamberFromSize: false });
+    expect(() => rollCallBySize('CA', 'lower', 50, 'Assembly 3rd Reading')).toThrow(/between/);
+    expect(() => rollCallBySize('CA', 'upper', 61, 'Senate 3rd Reading')).toThrow(/size says lower/);
   });
   it('the planner applies it by every voter the dump lists, held or not (the fixture roll call has 5 voters)', async () => {
     const cw = parseCrosswalk([HEADER, 'SD\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t'].join('\n'));

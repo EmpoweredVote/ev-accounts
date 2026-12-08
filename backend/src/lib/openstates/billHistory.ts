@@ -340,7 +340,7 @@ export function pgArray(v: string | null): string[] {
  * committee vote names none (its label cannot be checked). 2017A holds committee votes only, under the whole
  * legislature. Reported to Open States: task 41 (bill-history 4.x CO, Chris 2026-12-07).
  */
-export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number; lowerMin: number; sizeOverLabel?: boolean }> = {
+export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number; lowerMin: number; sizeOverLabel?: boolean; lowerCommitteeMax?: number }> = {
   SD: { committeeMax: 20, upperMax: 40, lowerMin: 66 },
   CO: { committeeMax: 20, upperMax: 35, lowerMin: 63, sizeOverLabel: true },
   // Hawaii (task 40 HI, 2026-12-07): the 2017–2025 dump holds committee votes only (≤ 20 voters); Senate 25, House 51.
@@ -349,6 +349,12 @@ export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number
   // size reads as one). Senate 67 seats, House 134; measured 2017-2018 … 2025-2026: Senate 59–67 voters, House 69–134.
   // 2017s1 files its 15 House roll calls (123–133 voters, every one a House member) under the whole legislature.
   MN: { committeeMax: -1, upperMax: 67, lowerMin: 68 },
+  // California (task 40 CA, 2026-12-08, 2026-11 dump, 20172018 … 20252026): every roll call is filed under its chamber,
+  // committee votes too, and every voter is a member of the chamber it names (0 of 2.6M linked votes otherwise). Senate
+  // committees list 20 voters or fewer, the Senate floor 30–40 (40 seats); Assembly committees up to 32 (Budget, 2019:
+  // AB 72, AB 73), the Assembly floor 61–80 (80 seats). `lowerCommitteeMax`: an Assembly roll call of 40 voters or fewer is
+  // a committee's; a Senate one of 21–40 is the floor.
+  CA: { committeeMax: 20, lowerCommitteeMax: 40, upperMax: 40, lowerMin: 61 },
 };
 
 /**
@@ -390,7 +396,7 @@ export function rollCallBySize(state: string, orgChamber: string | null, voters:
   { chamber: string | null; question: string; committee: boolean; chamberFromSize: boolean } {
   const rule = SIZE_RULES[state];
   if (!rule) return { chamber: orgChamber, question: motion, committee: false, chamberFromSize: false };
-  if (voters <= rule.committeeMax) {
+  if (voters <= (orgChamber === 'lower' && rule.lowerCommitteeMax !== undefined ? rule.lowerCommitteeMax : rule.committeeMax)) {
     const c = rule.sizeOverLabel ? null : orgChamber;
     return { chamber: c, question: `${c ? `${CHAMBER_WORD[c]} ` : ''}Committee: ${motion}`, committee: true, chamberFromSize: false };
   }
@@ -400,6 +406,20 @@ export function rollCallBySize(state: string, orgChamber: string | null, voters:
   const sized = voters <= rule.upperMax ? 'upper' : 'lower';
   if (orgChamber && orgChamber !== sized && !rule.sizeOverLabel) throw new Error(`${state}: a ${orgChamber} roll call with ${voters} voters: its size says ${sized}`);
   return { chamber: sized, question: `${CHAMBER_WORD[sized]}: ${motion}`, committee: false, chamberFromSize: orgChamber !== sized };
+}
+
+/**
+ * A regular session's stored name, `<years> <State> Regular Session`, as LegiScan names its own ("2023-2024 California
+ * Regular Session"). The years are the crosswalk's (the dump's start and end years), except where the identifier names a
+ * two-year session itself: California's "20172018" is the 2017-2018 session, though it convenes on the first Monday of
+ * December of the year before (dump start 2016-12-05; Cal. Const. art. IV § 3), so its start year is 2016.
+ */
+export function regularSessionName(state: string, identifier: string, startYear: number, endYear: number): string {
+  const m = /^(\d{4})(\d{4})$/.exec(identifier);
+  if (m && Number(m[2]) === Number(m[1]) + 1 && endYear === Number(m[2]) && (startYear === Number(m[1]) || startYear === Number(m[1]) - 1)) {
+    return `${m[1]}-${m[2]} ${STATE_NAMES[state]} Regular Session`;
+  }
+  return startYear === endYear ? `${startYear} ${STATE_NAMES[state]} Regular Session` : `${startYear}-${endYear} ${STATE_NAMES[state]} Regular Session`;
 }
 
 const resultLabel = (r: string | null) => (r === 'pass' ? 'passed' : r === 'fail' ? 'failed' : r ?? '');
@@ -461,9 +481,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     // one an "Extraordinary Session": CO 2020B) is named by the dump's own name.
     const name = cw.classification === 'special' || /\b(special|extraordinary)\b/i.test(ds.name ?? '')
       ? `${identifier} ${STATE_NAMES[state]} Special Session`
-      : cw.startYear === cw.endYear
-        ? `${cw.startYear} ${STATE_NAMES[state]} Regular Session`
-        : `${cw.startYear}-${cw.endYear} ${STATE_NAMES[state]} Regular Session`;
+      : regularSessionName(state, identifier, cw.startYear, cw.endYear);
     const plan: SessionPlan = {
       identifier, status: 'load',
       session: {

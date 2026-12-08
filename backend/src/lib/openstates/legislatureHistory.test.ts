@@ -168,6 +168,11 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
       expect(committeeNotFloor('SD', 'Senate Committee: Do Pass', 20)).toBe(false);
       expect(committeeNotFloor('SD', 'Committee of the Whole: Do Pass', 31)).toBe(false);
     });
+    it('CA: an Assembly committee seats up to 40 by the rule, so only a bigger record vote is a different vote', () => {
+      expect(committeeNotFloor('CA', 'House Committee: Do pass.', 41)).toBe(true);
+      expect(committeeNotFloor('CA', 'House Committee: Do pass.', 32)).toBe(false);
+      expect(committeeNotFloor('CA', 'Senate Committee: Do pass.', 32)).toBe(false);
+    });
   });
 
   it('CONTROL: a label with no accepted link is skipped and counted, never loaded by name', () => {

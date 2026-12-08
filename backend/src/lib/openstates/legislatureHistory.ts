@@ -140,7 +140,7 @@ export function acceptLabel(row: LabelRow, opts: { strictKinds?: boolean } = {})
  */
 export function committeeNotFloor(state: string, holderQuestion: string, recordVoters: number): boolean {
   const rule = SIZE_RULES[state];
-  return !!rule && /^(?:House |Senate )?Committee: /.test(holderQuestion) && recordVoters > rule.committeeMax;
+  return !!rule && /^(?:House |Senate )?Committee: /.test(holderQuestion) && recordVoters > Math.max(rule.committeeMax, rule.lowerCommitteeMax ?? -1);
 }
 
 // ---------------------------------------------------------------- the settled file
