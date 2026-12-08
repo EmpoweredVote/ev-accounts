@@ -251,6 +251,7 @@ async function main(): Promise<number> {
   const osDecided = sessionCopies(copies, state!, 'openstates', identifier!);
   const [osPlan] = await planOpenStatesImport({ state: state!, extractDir: extract!, sessions: [identifier!], crosswalk: loadCrosswalk(), query: q as never, includeHeld: true, copies });
   if (!osPlan || osPlan.status !== 'load') { console.error(`refused: no Open States plan for ${state} ${identifier}`); return 1; }
+  if (osPlan.counts.chamberPersonFixes) console.log(`  Open States member votes moved by chamber-person-fixes.tsv (right name, wrong chamber): ${osPlan.counts.chamberPersonFixes}`);
 
   const s = await q(`SELECT id::text FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'`, [jurisdiction, String(cw.legiscanSessionId)]);
   if (s.rows.length !== 1) { console.error(`refused: LegiScan session ${cw.legiscanSessionId}: ${s.rows.length} rows`); return 1; }

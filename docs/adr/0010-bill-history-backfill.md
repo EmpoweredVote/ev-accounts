@@ -559,6 +559,16 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
     legislature's member list links it (above).
 
   The bill itself is still stored. A primary sponsor we do not hold leaves `sponsor_id` null.
+- **A dump link to the right name in the wrong chamber** (task 71, 2026-12-08). Open States' HI 2025 dump splits
+  "Lee, C." into "Lee" + "C." and ties "Lee" to Rep. Mike Lee on 771 Senate committee roll calls (and "Lee, M." to Sen.
+  Chris Lee on one House roll call). Fixed by reviewed rows of `backend/data/bill-history/chamber-person-fixes.tsv`
+  (`src/lib/openstates/chamberPersonFixes.ts`): a member vote of one session, on one chamber's roll calls, tied to
+  `from_person` is planned under `to_person`, with the legislature's record cited. `planOpenStatesImport` applies it, so
+  `openstates-import.ts` and `openstates-merge.ts` both do; a row that moves nothing is refused as stale. Stored rows:
+  `CA_0602`. **A general rule ("refuse a vote whose person sits in the other chamber") was measured and rejected:** its
+  dry run over every loaded session (membership on the roll call's date) would refuse 52,905 held votes: HI 2025's 772
+  (wrong) and WA 29,759, SD 21,969, IN 313, OH 92. The WA and SD ones are members who changed chamber, whose Open States
+  memberships are missing or wrongly dated, so their votes are right; IN and OH are not checked yet. Script: `.planning/research/bill-history/71/guard_dry.py`.
 - Skipping is safe to undo. The dump keeps every person id. If a politician row and a trusted id are
   added later, re-running the importer for that session adds their rows, because every write is an
   upsert on the source's own ids.
