@@ -3,7 +3,8 @@
  * amendment 2026-12-07). Dry run by default. Never calls LegiScan.
  *
  *   npx tsx scripts/bill-history/openstates-merge.ts --state NV --extract <extract dir> --identifier 83 \
- *     [--no-chamber] [--prior-rollback <file.jsonl>[,<file.jsonl>]] [--out <report.json>] [--apply --rollback <file.jsonl>]
+ *     [--no-chamber] [--prior-rollback <file.jsonl>[,<file.jsonl>]] [--override-routes <routes.json>] [--out <report.json>]
+ *     [--apply --rollback <file.jsonl>]
  *
  *   --extract     one state's extract of the monthly Open States dump (as openstates-import.ts).
  *   --identifier  the Open States session; its crosswalk row names the LegiScan session.
@@ -14,6 +15,15 @@
  *                 last time stays paired; then only rows still in the database are deleted, and the run refuses if a row
  *                 an earlier run deleted would now be kept (src/lib/openstates/mergeHeld.ts rebaseOnPriorDeletes).
  *                 Without it a re-run plans against what is left and can hold back roll calls it already wrote.
+ *   --override-routes  the file `convert.py --override-routes <file>` wrote for this extract, as openstates-import.ts takes
+ *                 it (task 64, Nevada 82nd/83rd): the Open States plan keeps each row name_overrides.json moves (or the
+ *                 legislature's member list links) under the member it names, by the id map like any row; without it those
+ *                 rows are skipped, as before. Same checks as the importer (src/lib/openstates/overrideRoutes.ts
+ *                 readOverrideRoutes: this state, this extract, the work folder's name_overrides.json bytes; the planner
+ *                 refuses a row the extract ties to someone else). One more here: a route of this session whose member the
+ *                 extract does not seat in it (no chamber membership overlapping the session, routesToUnseated) refuses
+ *                 the run. 🔴 Once a session holds routed rows, every later run on it (re-run, --add-only, --control) needs
+ *                 the flag too: a stored Open States row the plan does not write is a stray, and --apply is refused.
  *   --out         write the full report (counts, disagreements, flagged and held-back roll calls, sponsor differences).
  *   --apply       write the plan in one transaction (src/lib/openstates/mergeHeld.ts writeMerge), read the session back
  *                 by session_id before COMMIT and after. Needs the crosswalk row held_by `openstates+legiscan`, and
@@ -46,6 +56,7 @@
  */
 import 'dotenv/config';
 import fs from 'node:fs';
+import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
@@ -56,6 +67,7 @@ import { planMemberFill, type DbBill } from '../lib/legiscanMemberFill.js';
 import { randomUUID } from 'node:crypto';
 import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
+import { peopleSeatedInSession, readOverrideRoutes, routesToUnseated, type OverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
@@ -70,8 +82,9 @@ const ignoreChamber = argv.includes('--no-chamber');
 const addOnly = arg('--add-only')?.split(',').filter(Boolean).map(Number) ?? [];
 const control = arg('--control')?.split(',').filter(Boolean).map(Number) ?? [];
 const fromDisk = arg('--from-disk');
+const routesFile = arg('--override-routes');
 if (!state || !extract || !identifier) {
-  console.error('usage: --state XX --extract <dir> --identifier <openstates session> [--no-chamber] [--out <file>] [--apply --rollback <file>]');
+  console.error('usage: --state XX --extract <dir> --identifier <openstates session> [--no-chamber] [--override-routes <file>] [--out <file>] [--apply --rollback <file>]');
   process.exit(2);
 }
 if (apply && !rollback) { console.error('--apply needs --rollback <file.jsonl>'); process.exit(2); }
@@ -249,8 +262,23 @@ async function main(): Promise<number> {
   const copies = loadCopies();
   const lsDecided = sessionCopies(copies, state!, 'legiscan', String(cw.legiscanSessionId));
   const osDecided = sessionCopies(copies, state!, 'openstates', identifier!);
-  const [osPlan] = await planOpenStatesImport({ state: state!, extractDir: extract!, sessions: [identifier!], crosswalk: loadCrosswalk(), query: q as never, includeHeld: true, copies });
+  // name_overrides.json rows, as openstates-import.ts --override-routes reads them (the work folder is three levels above --extract).
+  let routes: OverrideRoutes | undefined;
+  if (routesFile) {
+    routes = readOverrideRoutes(routesFile, state!, path.resolve(extract!), path.resolve(extract!, '..', '..', '..', 'name_overrides.json'));
+    const seated = await peopleSeatedInSession(path.resolve(extract!), identifier!);
+    const unseated = routesToUnseated(routes, identifier!, seated);
+    if (unseated.length) {
+      console.error(`refused: ${unseated.length} route(s) of ${state} ${identifier} name a member the extract does not seat in that session (no chamber membership overlapping it):`);
+      for (const u of unseated.slice(0, 10)) console.error(`  ${u.kind} row ${u.rowId} -> ${u.to}`);
+      return 1;
+    }
+  }
+  const [osPlan] = await planOpenStatesImport({ state: state!, extractDir: extract!, sessions: [identifier!], crosswalk: loadCrosswalk(), query: q as never, includeHeld: true, routes, copies });
   if (!osPlan || osPlan.status !== 'load') { console.error(`refused: no Open States plan for ${state} ${identifier}`); return 1; }
+  console.log(routesFile
+    ? `  name_overrides.json applied from ${path.resolve(routesFile)}: member votes moved ${osPlan.counts.overrideRoutes.votes} · sponsorships moved ${osPlan.counts.overrideRoutes.sponsorships} · votes linked by the legislature's member list ${osPlan.counts.officialListVotes}`
+    : '  name_overrides.json NOT applied (no --override-routes): the rows it moves are skipped');
   if (osPlan.counts.chamberPersonFixes) console.log(`  Open States member votes moved by chamber-person-fixes.tsv (right name, wrong chamber): ${osPlan.counts.chamberPersonFixes}`);
 
   const s = await q(`SELECT id::text FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'`, [jurisdiction, String(cw.legiscanSessionId)]);

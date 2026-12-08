@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { planOpenStatesImport, type PlanOptions } from './billHistory.js';
 import { parseCrosswalk } from './crosswalk.js';
-import { readOverrideRoutes, type OverrideRoutes } from './overrideRoutes.js';
+import { peopleSeatedInSession, readOverrideRoutes, routesToUnseated, type OverrideRoutes } from './overrideRoutes.js';
 
 const FIXTURE = path.join(path.dirname(fileURLToPath(import.meta.url)), '__fixtures__', 'mini');
 const CROSSWALK = [
@@ -269,5 +269,69 @@ describe('readOverrideRoutes', () => {
     expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/extract/);
     s.write({ state: 'SD' });
     expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/SD/);
+  });
+});
+
+// openstates-merge.ts --override-routes (task 64, Nevada 82nd/83rd): the merge plans a HELD session (includeHeld) with the
+// routes, and refuses a route whose member the extract does not seat in the route's session.
+describe('the merge applies convert.py --override-routes to a held session', () => {
+  const HELD = [
+    'state\topenstates_identifier\tclassification\tstart_year\tend_year\tlegiscan_session_id\theld_by\tnote',
+    'WA\t2019-2020\tprimary\t2019\t2020\t1234\topenstates+legiscan\tOpen States base + LegiScan supplement (test)',
+  ].join('\n');
+  const heldPlan = async (routes?: OverrideRoutes) => (await planOpenStatesImport({
+    state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: parseCrosswalk(HELD), query, routes, includeHeld: true,
+  }))[0];
+
+  it('keeps the routed rows in the plan of a session LegiScan holds, as the importer does for one it loads', async () => {
+    const before = await heldPlan();
+    const after = await heldPlan(ROUTES);
+    expect(before.status).toBe('load');
+    expect(after.counts.memberVotes).toBe(before.counts.memberVotes + 2);
+    expect(after.counts.overrideRoutes).toEqual({ votes: 2, sponsorships: 2 });
+    expect(after.votes.filter((v) => v.externalVoteId === 'ocd-vote/v1').map((v) => v.politicianId)).toContain('pol-D');
+  });
+
+  // A copy of the extract's session table, with chambers and memberships: D and E seated in the House for the session,
+  // C only on a committee, F in the House until 2018, G with open dates in the Senate, H in the legislature from 2020.
+  const seatSetup = () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'seats-'));
+    fs.copyFileSync(path.join(FIXTURE, 'legislativesession.tsv'), path.join(dir, 'legislativesession.tsv'));
+    fs.writeFileSync(path.join(dir, 'organization.tsv'), [
+      'id\tname\tclassification', 'org-h\tHouse\tlower', 'org-s\tSenate\tupper', 'org-l\tLegislature\tlegislature', 'org-c\tRules\tcommittee',
+    ].join('\n') + '\n');
+    fs.writeFileSync(path.join(dir, 'membership.tsv'), [
+      'id\tperson_name\trole\tstart_date\tend_date\torganization_id\tperson_id\tpost_id',
+      'm1\t\t\t2019-01-14\t2021-01-01\torg-h\tocd-person/D\tpost-1',
+      'm2\t\tmember\t2019-01-14\t\\N\torg-c\tocd-person/C\t\\N',
+      'm6\t\t\t2019-01-14\t2021-01-01\torg-h\tocd-person/E\tpost-4',
+      'm3\t\t\t2015-01-12\t2018-12-31\torg-h\tocd-person/F\tpost-2',
+      'm4\t\t\t\\N\t\\N\torg-s\tocd-person/G\tpost-3',
+      'm5\t\t\t2020\t\torg-l\tocd-person/H\t\\N',
+    ].join('\n') + '\n');
+    return dir;
+  };
+
+  it('reads who the extract seats in a session: chamber memberships overlapping it, never a committee one', async () => {
+    const seated = await peopleSeatedInSession(seatSetup(), '2019-2020');
+    expect([...seated].sort()).toEqual(['ocd-person/D', 'ocd-person/E', 'ocd-person/G', 'ocd-person/H']);
+    await expect(peopleSeatedInSession(seatSetup(), '1999-2000')).rejects.toThrow(/no session 1999-2000/);
+  });
+
+  it('refuses a route for a person not in the session (control: a member of an earlier session, a committee-only one)', async () => {
+    const seated = await peopleSeatedInSession(seatSetup(), '2019-2020');
+    // ROUTES names D and E: every route sits.
+    expect(routesToUnseated(ROUTES, '2019-2020', seated)).toEqual([]);
+    const bad: OverrideRoutes = {
+      votes: { ...ROUTES.votes, p5: { ...ROUTES.votes.p5, to: 'ocd-person/F' } },
+      sponsorships: { ...ROUTES.sponsorships, sp2: { ...ROUTES.sponsorships.sp2, to: 'ocd-person/C' } },
+    };
+    expect(routesToUnseated(bad, '2019-2020', seated)).toEqual([
+      { kind: 'votes', rowId: 'p5', to: 'ocd-person/F' },
+      { kind: 'sponsorships', rowId: 'sp2', to: 'ocd-person/C' },
+    ]);
+    // A route of another session is that session's business, not this one's.
+    const other: OverrideRoutes = { votes: { q: { session: '2023-2024', from: null, to: 'ocd-person/F', by: 'label' } }, sponsorships: {} };
+    expect(routesToUnseated(other, '2019-2020', seated)).toEqual([]);
   });
 });
