@@ -296,6 +296,24 @@ describe('mutations', () => {
     expect(patch.politicianSlug).toBeUndefined();
   });
 
+  it('every speaker save returns canLearnVoice for the row it wrote, so the page need not reload', async () => {
+    // Starts with no link (GET would say false); linking a politician makes it true at once.
+    const link = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianId: POL, name: 'J' });
+    expect(link.body).toMatchObject({ label: 'SPEAKER_00', politicianId: POL, canLearnVoice: true });
+    // A typed name clears the link: false.
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/name`).send({ name: 'Rabbi X' })).body.canLearnVoice).toBe(false);
+    // A local person: true unless their role is public_comment.
+    localPeople = [{ slug: 'clerk', name: 'Clerk', role: 'staff' }, { slug: 'pc', name: 'Pat', role: 'public_comment' }];
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/local-person`).send({ localSlug: 'clerk', name: 'Clerk' })).body.canLearnVoice).toBe(true);
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/local-person`).send({ localSlug: 'pc', name: 'Pat' })).body.canLearnVoice).toBe(false);
+    // Marked: false even with a politician on the row.
+    mockPropose.mockImplementationOnce(async (_m: string, label: string) => fakeReview(label, { politicianId: POL, speakerStatus: 'unidentified' }));
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/mark`).send({ status: 'unidentified' })).body.canLearnVoice).toBe(false);
+    // The learn switch itself keeps reporting the row's rule.
+    mockPropose.mockImplementationOnce(async (_m: string, label: string) => fakeReview(label, { politicianId: POL, learnVoice: true }));
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/learn`).send({ learn: true })).body).toMatchObject({ learnVoice: true, canLearnVoice: true });
+  });
+
   it('mark validates status', async () => {
     expect((await request(app).post(`${base}/speakers/SPEAKER_00/mark`).send({ status: 'weird' })).status).toBe(422);
     expect((await request(app).post(`${base}/speakers/SPEAKER_00/mark`).send({ status: null })).status).toBe(200);
