@@ -452,7 +452,10 @@ refuses, no swap.** No LegiScan API call and no counted download.
 - **Bills** pair one to one on the cross-source key or the session is refused. A LegiScan bill with no stored twin is
   inserted (`source = 'legiscan'`, `legiscan-<bill_id>`, its LegiScan subjects, the disk loader's queue reason), as the
   merge inserts an Open States bill with no LegiScan twin. Wisconsin 2017: the dump stops at AB 872; LegiScan holds 417
-  bills more (AB 873–1073 and the rest). A null stored sponsor is filled and missing cosponsor links added
+  bills more (AB 873–1073 and the rest). Florida (disk-gaps run, 2026-12-08): LegiScan files a Senate committee's
+  proposed bill that was never filed as an SB under the SB's number (`S7104` = SPB 7104 in 2019, `S7022` = SPB 7022 in 2018);
+  where the session holds `SPB <n>` and no `SB <n>`, that LegiScan bill is refused (`spb_shadow`, listed), and the session is
+  refused if it carries a roll call. A null stored sponsor is filled and missing cosponsor links added
   (`planAddOnlySponsors`: a fill whose person is already a cosponsor is refused, listed); a different sponsor is kept.
 - **Write:** one transaction per session, `ON CONFLICT DO NOTHING` with every statement's row count checked, read back by
   `session_id` before COMMIT and after. Never deletes, never updates anything but a NULL `sponsor_id`. The `--out` file,

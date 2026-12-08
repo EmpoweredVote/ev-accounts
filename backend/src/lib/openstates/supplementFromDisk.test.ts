@@ -47,6 +47,25 @@ describe('planSupplement: bills', () => {
     expect(p.voteAdds[0].billRef).toEqual({ newBill: 'legiscan-10' });
   });
 
+  it('FL: a LegiScan Senate bill with no stored twin that stands for a stored SPB of its number is refused, not inserted', () => {
+    // FL 2019: LegiScan files the Senate committee's proposed bill SPB 7104 as S7104 (never filed as SB 7104); Open States
+    // holds it as SPB 7104. Inserting S7104 would be a second row of the same measure.
+    const p = planSupplement(base({
+      state: 'FL', storedBills: [sBill('b1', 'SPB 7104'), sBill('b2', 'SB 7078'), sBill('b3', 'SPB 7078')],
+      lsBills: [lsBill('9', 'S7104'), lsBill('10', 'S7078'), lsBill('11', 'S0500')],
+    }));
+    expect(p.newBills.map((b) => b.externalId)).toEqual(['legiscan-11']);
+    expect(p.refusedBills).toEqual([{ externalId: 'legiscan-9', number: 'S7104', reason: 'spb_shadow', stored: 'SPB 7104' }]);
+    expect(p.matchedBills).toBe(1);
+  });
+
+  it('FL: refuses the session when a bill standing for a stored SPB has a roll call (never guess where its votes go)', () => {
+    expect(() => planSupplement(base({
+      state: 'FL', storedBills: [sBill('b1', 'SPB 7104')], lsBills: [lsBill('9', 'S7104')],
+      lsVotes: [lsVote('100', '9', 'S7104', 'A', 'yea', { voteQuestion: 'Senate: Committee' })],
+    }))).toThrow(/SPB 7104/);
+  });
+
   it('refuses the session when a key is not one to one', () => {
     expect(() => planSupplement(base({
       storedBills: [sBill('b1', 'HB 1'), sBill('b2', 'HB 0001')], lsBills: [lsBill('9', 'HB1')],
