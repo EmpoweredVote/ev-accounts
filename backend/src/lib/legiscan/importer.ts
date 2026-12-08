@@ -940,17 +940,25 @@ export async function carryOverFilterFor(jurisdiction: string, ds: DatasetListEn
     log(`carry-over: previous session ${prev.session_id} (${prev.year_start}) is not held; nothing to repeat, every roll call kept`);
     return undefined;
   }
+  const f = await heldVotesFilter(s.rows[0].id, ds.year_start);
+  log(`carry-over: session ${ds.session_id} (${ds.year_start}) checked against ${prev.session_id} (${prev.year_start}): ${f.heldRows} member votes held`);
+  return f;
+}
+
+/**
+ * The carry-over filter for a session starting `sessionStartYear`, from the stored member votes of the session before
+ * it (`previousSessionId`, a legislative_sessions uuid), every source. Also used by legiscan-member-fill.ts.
+ */
+export async function heldVotesFilter(previousSessionId: string, sessionStartYear: number): Promise<CarryOverFilter & { heldRows: number }> {
   const { rows } = await query(
     `SELECT v.politician_id, b.number, to_char(v.vote_date, 'YYYY-MM-DD') AS date, v.vote_question AS question,
             v.yea_count AS yea, v.nay_count AS nay
        FROM essentials.legislative_votes v
        JOIN essentials.legislative_bills b ON b.id = v.bill_id
       WHERE v.session_id = $1`,
-    [s.rows[0].id],
+    [previousSessionId],
   );
-  const held = heldKeys(rows as HeldVote[]);
-  log(`carry-over: session ${ds.session_id} (${ds.year_start}) checked against ${prev.session_id} (${prev.year_start}): ${rows.length} member votes held`);
-  return { sessionStartYear: ds.year_start, held };
+  return { sessionStartYear, held: heldKeys(rows as HeldVote[]), heldRows: rows.length };
 }
 
 // ---------------------------------------------------------------------------
