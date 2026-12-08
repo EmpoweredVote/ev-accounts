@@ -423,6 +423,11 @@ export const SIZE_RULES: Record<string, SizeRule> = {
   // seats (45–47 voters), House 141 (135–141). 2017 files all 2,654 roll calls under the whole legislature (1,302 of 46–47
   // voters, 1,352 of 135–141); later sessions name the chamber, and every one agrees with its size.
   MD: { committeeMax: -1, upperMax: 47, lowerMin: 100 },
+  // Mississippi (task 4.x MS, 2026-12-08, 2026-11 dump, 2017 … 2026): floor votes only (no committee roll calls). Senate 52
+  // seats (44–53 voters listed), House 122 (117–122; one 2022 roll call lists 132 because
+  // Open States split "Anderson, B (122nd)" into two names). 20171E and 2018 file every roll call under the whole legislature
+  // (2018: 858 of 50–53 voters, 870 of 115–121); later sessions name the chamber, and every one agrees with its size.
+  MS: { committeeMax: -1, upperMax: 53, lowerMin: 100 },
   // Oregon (task 4.x OR, 2026-12-08, 2026-11 dump, 2017–2026): committee votes are told by their source page
   // (orCommitteeFromSource), since a joint committee (Ways and Means) lists up to 48 voters. Floor: Senate 30 seats (28–30
   // voters), House 60 (59–60). 2017 and 2018 file every roll call under the whole legislature, so the floor's chamber comes
