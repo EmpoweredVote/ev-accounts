@@ -27,6 +27,7 @@ import { readCopyTsv } from './copyTsv.js';
 import type { CrosswalkRow } from './crosswalk.js';
 import type { OverrideRoutes } from './overrideRoutes.js';
 import { fixedPerson, loadChamberPersonFixes, type ChamberPersonFix } from './chamberPersonFixes.js';
+import { loadBillCopies, sourceKey, type BillCopy } from './billCopies.js';
 import { copyCandidates, partOf, sameVoters, sessionCopies, undecided, type CopyCandidateGroup, type CopyDecision } from './rollCallCopies.js';
 import { resolveMemberIds } from '../memberIds.js';
 import { STATE_NAMES, jurisdictionFor, normalizeVoteCast, parseIsoDate } from '../legiscan/helpers.js';
@@ -47,6 +48,8 @@ export const TABLES = {
   organization: ['id', 'classification'],
   votecount: ['vote_event_id', 'option', 'value'],
   personvote: ['id', 'vote_event_id', 'option', 'voter_name', 'voter_id'],
+  /** Read only for a state with bill-copies.tsv rows: the roll call's source page, the witness that two listings are one. */
+  votesource: ['vote_event_id', 'url'],
 } as const;
 
 /** The earliest year the backfill takes (ADR 0010 § 1). */
@@ -169,6 +172,19 @@ export interface SessionPlan {
    * that agree on bill, date, chamber, motion, totals and voters, with the pairs the file has not decided.
    */
   copies?: { dropped: number; votesDropped: number; candidates: Array<CopyCandidateGroup & { undecided: string[] }> };
+  /**
+   * One bill under two bill objects (billCopies.ts, bill-copies.tsv). Per listed pair: the copy object left out, its roll
+   * calls the kept bill also carries (left out) and those only it carries (planned on the kept bill).
+   */
+  billCopies?: { bills: number; rollCallsDropped: number; rollCallsMoved: number; pairs: BillCopyPair[] };
+}
+
+export interface BillCopyPair {
+  copyBill: string; keptBill: string; copyExternalId: string; keptExternalId: string;
+  /** Roll calls of the copy that are the same roll call as one of the kept bill: copy id → kept id. */
+  droppedRollCalls: Record<string, string>;
+  /** Roll calls only the copy carries, planned on the kept bill. */
+  movedRollCalls: string[];
 }
 
 export interface PlanOptions {
@@ -191,6 +207,8 @@ export interface PlanOptions {
   copies?: CopyDecision[];
   /** Reviewed fixes of a member vote tied to the wrong person in one chamber (chamberPersonFixes.ts). Default: the file. */
   chamberFixes?: ChamberPersonFix[];
+  /** Reviewed pairs of bill objects that are one bill (billCopies.ts). Default: the file. */
+  billCopies?: BillCopy[];
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -522,7 +540,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
 
   // --- Bills of the sessions to load.
   interface BillWork {
-    plan: SessionPlan; sessionUuid: string; bill: BillPlan; classes: Set<string>; passed: boolean;
+    plan: SessionPlan; sessionUuid: string; bill: BillPlan; classes: Set<string>; passed: boolean; sources: Set<string>;
     sponsorships: Array<{ rowId: string; name: string; entity: string; primary: boolean; personId: string | null }>;
   }
   const bills = new Map<string, BillWork>();
@@ -543,7 +561,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     const plan = loadBySessionUuid.get(r.legislative_session_id!);
     if (!plan) continue;
     bills.set(r.id!, {
-      plan, sessionUuid: r.legislative_session_id!, classes: new Set(), passed: !!r.latest_passage_date, sponsorships: [],
+      plan, sessionUuid: r.legislative_session_id!, classes: new Set(), passed: !!r.latest_passage_date, sources: new Set(), sponsorships: [],
       bill: {
         externalId: r.id!, number: r.identifier ?? '', title: r.title ?? '', summary: null,
         rawStatus: r.latest_action_description, statusLabel: 'Introduced',
@@ -560,6 +578,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   for await (const r of rows('billsource')) {
     const b = bills.get(r.bill_id!);
     if (b && !b.bill.url && r.url) b.bill.url = r.url;
+    if (b && r.url) b.sources.add(sourceKey(r.url));
   }
   for await (const r of rows('billaction')) {
     const b = bills.get(r.bill_id!);
@@ -576,11 +595,42 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     if (b) b.sponsorships.push({ rowId: r.id!, name: r.name ?? '', entity: r.entity_type ?? '', primary: r.primary === 't', personId: route('sponsorships', r.id!, r.person_id, b.plan) });
   }
 
+  // --- One bill under two bill objects (bill-copies.tsv, task 75): only the kept object is planned; the copy's roll calls
+  // move to it below. Every listed pair of a planned session must be one bill by the dump's own fields.
+  const copyOf = new Map<string, string>(); // copy bill uuid → kept bill uuid
+  const copyPairs = new Map<string, BillCopyPair>(); // by copy bill uuid
+  const billCopyRows = (opts.billCopies ?? loadBillCopies()).filter((c) => c.state === state);
+  for (const plan of loadBySessionUuid.values()) {
+    const rowsHere = billCopyRows.filter((c) => c.session === plan.identifier);
+    if (!rowsHere.length) continue;
+    const byNumber = new Map<string, string[]>();
+    for (const [id, b] of bills) if (b.plan === plan) byNumber.set(b.bill.number, [...(byNumber.get(b.bill.number) ?? []), id]);
+    const sponsorSet = (b: BillWork) => b.sponsorships.filter((s) => s.entity === 'person').map((s) => `${s.personId ?? s.name}|${s.primary}`).sort().join(',');
+    for (const c of rowsHere) {
+      const where = `bill-copies.tsv: ${state} ${c.session} ${c.copyBill} = ${c.keptBill}`;
+      const ci = byNumber.get(c.copyBill) ?? [], ki = byNumber.get(c.keptBill) ?? [];
+      if (ci.length !== 1 || ki.length !== 1) throw new Error(`${where}: the extract holds ${ci.length} bill object(s) ${c.copyBill} and ${ki.length} ${c.keptBill} in this session, want one each. Re-check the row.`);
+      const cb = bills.get(ci[0])!, kb = bills.get(ki[0])!;
+      if (cb.bill.title !== kb.bill.title) throw new Error(`${where}: the titles differ, so they are not shown to be one bill. Re-check the row.`);
+      const cs = [...cb.sources].sort().join(' '), ks = [...kb.sources].sort().join(' ');
+      if (!cs || cs !== ks) throw new Error(`${where}: the two objects do not cite the same source page (${cs || 'none'} | ${ks || 'none'}). Re-check the row.`);
+      if (sponsorSet(cb) !== sponsorSet(kb)) throw new Error(`${where}: the sponsors differ (person ids or primary flags), so dropping ${c.copyBill} could lose a sponsorship. Re-check the row.`);
+      copyOf.set(ci[0], ki[0]);
+      copyPairs.set(ci[0], { copyBill: c.copyBill, keptBill: c.keptBill, copyExternalId: ci[0], keptExternalId: ki[0], droppedRollCalls: {}, movedRollCalls: [] });
+      bills.delete(ci[0]);
+      plan.billCopies ??= { bills: 0, rollCallsDropped: 0, rollCallsMoved: 0, pairs: [] };
+      plan.billCopies.bills++;
+      plan.billCopies.pairs.push(copyPairs.get(ci[0])!);
+    }
+  }
+
   // --- Roll calls of the sessions to load.
   interface EventWork {
     plan: SessionPlan; billId: string; motion: string; date: string | null; result: string; chamber: string | null; yes: number; no: number;
     /** For the copy test (rollCallCopies.ts): organization, every count, every voter by name, the scrape time. */
     org: string; allCounts: string[]; voters: Map<string, string>; createdAt: number | null;
+    /** The copy bill this roll call was listed on (bill-copies.tsv), now planned on the kept bill. */
+    fromCopy?: string;
   }
   const chambers = new Map<string, string>();
   for await (const r of rows('organization')) if (r.classification === 'lower' || r.classification === 'upper') chambers.set(r.id!, r.classification);
@@ -595,12 +645,14 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     }
     const plan = loadBySessionUuid.get(r.legislative_session_id!);
     if (!plan) continue;
-    const b = r.bill_id ? bills.get(r.bill_id) : undefined;
-    if (!r.bill_id) { plan.counts.rollCallsNoBill++; continue; }
+    const fromCopy = r.bill_id && copyOf.has(r.bill_id) ? r.bill_id : undefined;
+    const billId = fromCopy ? copyOf.get(fromCopy)! : r.bill_id;
+    const b = billId ? bills.get(billId) : undefined;
+    if (!billId) { plan.counts.rollCallsNoBill++; continue; }
     if (!b || b.plan !== plan) { plan.counts.rollCallsOtherSession++; continue; }
     const created = r.created_at ? Date.parse(r.created_at.replace(' ', 'T').replace(/([+-]\d\d)$/, '$1:00')) : NaN;
     events.set(r.id!, {
-      plan, billId: r.bill_id, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), chamber: (r.organization_id && chambers.get(r.organization_id)) || null, yes: 0, no: 0,
+      fromCopy, plan, billId, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), chamber: (r.organization_id && chambers.get(r.organization_id)) || null, yes: 0, no: 0,
       org: r.organization_id ?? '', allCounts: [], voters: new Map(), createdAt: Number.isFinite(created) ? created : null,
     });
   }
@@ -633,6 +685,47 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       voters.set(r.vote_event_id!, (voters.get(r.vote_event_id!) ?? 0) + 1);
     }
     else seenRows.votes.add(r.id!);
+  }
+  // A roll call of a copy bill (bill-copies.tsv): the same roll call as one of the kept bill is left out; one only the copy
+  // carries stays, on the kept bill. The witness is the roll call's source page, and the data must agree with it.
+  const fromCopies = [...events].filter(([, e]) => e.fromCopy);
+  if (fromCopies.length) {
+    const vsrc = new Map<string, Set<string>>();
+    for await (const r of rows('votesource')) {
+      if (r.url && events.has(r.vote_event_id!)) vsrc.set(r.vote_event_id!, (vsrc.get(r.vote_event_id!) ?? new Set()).add(sourceKey(r.url)));
+    }
+    const srcOf = (id: string) => [...(vsrc.get(id) ?? [])].sort().join(' ');
+    // Exact: every voter by name and by person id, no renames allowed (sameVoters' tolerance is for other scrapes).
+    const keptBills = new Set(fromCopies.map(([, e]) => e.billId)); // a moved roll call already carries the kept bill's id
+    const people = new Map<string, string[]>();
+    for (const v of personVotes) if (keptBills.has(events.get(v.eventId)!.billId)) people.set(v.eventId, [...(people.get(v.eventId) ?? []), `${v.personId ?? v.name}|${v.option}`]);
+    const peopleOf = (id: string) => (people.get(id) ?? []).sort().join(',');
+    const same = (aId: string, a: EventWork, bId: string, b: EventWork) => a.date === b.date && a.org === b.org && a.motion === b.motion
+      && [...a.allCounts].sort().join(',') === [...b.allCounts].sort().join(',') && sameVoters(a.voters, b.voters, 0) && peopleOf(aId) === peopleOf(bId);
+    const dropIds = new Set<string>();
+    for (const [id, e] of fromCopies) {
+      const pair = copyPairs.get(e.fromCopy!)!;
+      const kept = [...events].filter(([, k]) => !k.fromCopy && k.billId === e.billId);
+      const bySource = kept.filter(([kid]) => srcOf(id) !== '' && srcOf(kid) === srcOf(id));
+      const twins = bySource.filter(([kid, k]) => same(id, e, kid, k));
+      if (bySource.length && twins.length !== 1) {
+        throw new Error(`bill-copies.tsv: ${state} ${e.plan.identifier} ${pair.copyBill} roll call ${id} cites the same source page as ${bySource.map(([k]) => k).join(', ')} on ${pair.keptBill}, but ${twins.length ? 'matches several' : 'its date, chamber, motion, counts or voters differ'}. Re-check the row.`);
+      }
+      if (!twins.length && kept.some(([kid, k]) => same(id, e, kid, k))) {
+        throw new Error(`bill-copies.tsv: ${state} ${e.plan.identifier} ${pair.copyBill} roll call ${id} has the data of a roll call of ${pair.keptBill} but cites another source page (or none): one roll call or two? Decide it on the legislature's record (roll-call-copies.tsv cannot list a pair across two bills yet).`);
+      }
+      if (twins.length === 1) {
+        pair.droppedRollCalls[id] = twins[0][0];
+        e.plan.billCopies!.rollCallsDropped++;
+        dropIds.add(id);
+      } else {
+        pair.movedRollCalls.push(id);
+        e.plan.billCopies!.rollCallsMoved++;
+      }
+    }
+    for (const id of dropIds) events.delete(id);
+    for (let i = personVotes.length - 1; i >= 0; i--) if (dropIds.has(personVotes[i].eventId)) personVotes.splice(i, 1);
+    for (const id of dropIds) voters.delete(id);
   }
   // A corrected session date (crosswalk [date-fix …]) must still hold every one of the session's roll calls.
   for (const e of events.values()) {

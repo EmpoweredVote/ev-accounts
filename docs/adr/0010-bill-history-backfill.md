@@ -355,6 +355,30 @@ every Open States copy.
     amendment) and SB 58 (2024-12-11, 62-29, an amendment) are listed `real` from the House Journal. Open States calls
     them "Passed", and the website lists only the passage vote.
 
+### One bill under two bill objects (2026-12-08, task 75)
+
+Open States can hold one bill as two bill objects of one session. Indiana 2024: a re-scrape on 2024-11-01 added each of
+the session's 79 resolutions again under its short identifier ("SJ 19", "HC 2") beside the 2023-24 object ("SJR 19",
+"HCR 2"). Both objects cite one page of the legislature, with the same title and sponsors, and iga.in.gov files SJR 19
+as "SJ0019". Loaded as they were, each resolution was stored twice (586 cosponsor links twice), and five roll calls both
+objects carry were stored twice (SJR 19 and SCR 17 Senate; HJR 3, SCR 7, SCR 10 House: 270 member votes). Four House
+roll calls only the short object carries (HC 2–5, 2024-01-16: 272 member votes) are real.
+
+- **A pair is decided from the legislature's page, never from the data alone,** and is a row of
+  `backend/data/bill-history/bill-copies.tsv` (`src/lib/openstates/billCopies.ts`). A rule "two objects that cite one
+  source page are one bill" was measured over every extract we load and refused: it also matches Mississippi (2,112
+  groups: the source there is an author's page), ND 68/69 and NV 84 (a list page) and SD 2022 HJR 1 / HJR 5001.
+- The planner plans only the kept bill, with its own fields (the long form: the convention of IN 2021–2026 and of
+  LegiScan). Each roll call of the copy moves to the kept bill; one that is the same roll call as a kept one (same
+  roll-call source page, date, chamber, motion, counts and every voter by name and person id) is left out; one that cites
+  a kept roll call's page but differs stops the plan. A row stops the plan unless the extract holds one object of each
+  identifier with the same title, source page and person sponsors, or when it names a bill the extract lacks.
+  `roll-call-copies.tsv` could not express this: its copy key includes the bill.
+- **Clean-up** (`scripts/bill-history/bill-copies-cleanup.ts`, rollback file, one transaction, the session read back
+  against the plan before COMMIT): IN 2024, 79 bills (with 99 subject rows, 79 record classes, 15 subject tags), 586
+  cosponsor links and 270 member votes deleted; 272 member votes moved to the kept bill. Nothing outside the bill tables
+  names a bill id (inform.* scanned).
+
 ### LegiScan's second-year session repeats the first year (carry-over states; 2026-12-08, task 46)
 
 Hawaii's LegiScan 2026 session (2245) lists each bill carried over from 2025 again, with its 2025 roll calls under new

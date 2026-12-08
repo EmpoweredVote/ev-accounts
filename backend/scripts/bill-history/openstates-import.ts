@@ -39,6 +39,9 @@
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *
+ * One bill under two bill objects (src/lib/openstates/billCopies.ts): a pair backend/data/bill-history/bill-copies.tsv
+ * lists is planned as the kept bill only; the copy's roll calls move to it, and one the kept bill also carries is left out.
+ *
  * One roll call listed several times (src/lib/openstates/rollCallCopies.ts): the roll calls
  * backend/data/bill-history/roll-call-copies.tsv lists as a copy are never planned. Every other group of roll calls that
  * agree on bill, date, chamber, motion, totals and voters is printed; --apply is refused while a group whose rows came
@@ -148,6 +151,13 @@ for (const p of plans) {
   if (routesFile) console.log(`  moved by name_overrides.json before the id map: member votes ${n(c.overrideRoutes.votes)} · sponsorships ${n(c.overrideRoutes.sponsorships)}`);
   if (routesFile) console.log(`  linked by the legislature's member list (votes with no person id): member votes ${n(c.officialListVotes)}`);
   if (c.chamberPersonFixes) console.log(`  moved by chamber-person-fixes.tsv (right name, wrong chamber): member votes ${n(c.chamberPersonFixes)}`);
+  const bc = p.billCopies;
+  if (bc) {
+    console.log(`  one bill under two bill objects (bill-copies.tsv): copy objects left out ${n(bc.bills)} · their roll calls the kept bill also carries, left out ${n(bc.rollCallsDropped)} · roll calls only the copy carries, planned on the kept bill ${n(bc.rollCallsMoved)}`);
+    for (const x of bc.pairs.filter((q) => Object.keys(q.droppedRollCalls).length || q.movedRollCalls.length)) {
+      console.log(`    ${x.copyBill} → ${x.keptBill}: ${Object.entries(x.droppedRollCalls).map(([c, k]) => `${c} = ${k} (left out)`).concat(x.movedRollCalls.map((m) => `${m} (moved)`)).join('; ')}`);
+    }
+  }
   console.log(`  sponsorships skipped: not held ${n(ss.not_held)} · name row only ${n(ss.name_only)} · one id on two people ${n(ss.two_people)} · no person id ${n(ss.no_person_id)} · committee sponsor ${n(ss.organization)}`);
   console.log(`  roll calls left out: no held voter ${n(c.rollCallsNoHeldVoter)} · no bill ${n(c.rollCallsNoBill)} · bill in another session ${n(c.rollCallsOtherSession)} · bills with several primary sponsors ${n(c.billsSeveralPrimaries)}`);
   if (c.leadsFromRecord) console.log(`  lead sponsor named by the routes file (the legislature's record): ${n(c.leadsFromRecord)} bills`);
