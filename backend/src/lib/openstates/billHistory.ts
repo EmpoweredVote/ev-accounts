@@ -135,6 +135,8 @@ export interface SessionCounts {
   rollCallsCarryRepeat: number;
   /** Carry-over states: roll calls dated before the year before the session, left out as bad dates. */
   rollCallsBeforeTerm: number;
+  /** TERM_DATED_STATES: roll calls dated after the session ended, left out. */
+  rollCallsAfterTerm: number;
 }
 
 export interface SessionRow {
@@ -219,7 +221,7 @@ const emptyCounts = (): SessionCounts => ({
   overrideRoutes: { votes: 0, sponsorships: 0 },
   officialListVotes: 0,
   chamberPersonFixes: 0,
-  rollCallsCommittee: 0, rollCallsChamberFromSize: 0, rollCallsCarryRepeat: 0, rollCallsBeforeTerm: 0,
+  rollCallsCommittee: 0, rollCallsChamberFromSize: 0, rollCallsCarryRepeat: 0, rollCallsBeforeTerm: 0, rollCallsAfterTerm: 0,
 });
 
 /** A voter as the copy test compares them: first and last word of the name (a middle initial or suffix dropped). */
@@ -428,6 +430,24 @@ export const SIZE_RULES: Record<string, SizeRule> = {
  * of 2017 it holds, 2020 2,940, 2022 1,967, 2024 2,809). Loaded as they are, 42,046 member votes count twice.
  */
 export const CARRY_OVER_STATES = new Set(['HI']);
+
+/**
+ * States whose dump files roll calls of another General Assembly under a session (Tennessee, task 4.x TN, 2026-12-08, 2026-11
+ * dump): the 112th (2021-22) holds 131 roll calls dated 2007–2020 (125 on its own bills) (the bill pages of earlier assemblies' bills of the same
+ * number: 112 HB 143 carries the 111th's HB 143 votes of 2019), the 111th 18 dated 2007–2018, and 22 dated 2020-08-12 on
+ * regular-session bills (SB 5, SB 2, HB 11, HB 1214) that are the Second Extraordinary Session's roll calls (111S2 holds each
+ * one: same day, motion and tally). A roll call dated before the year the session began, or after the day it ended, is not a
+ * vote of that session (the date settles it, as for CARRY_OVER_STATES): it is left out (termVerdict).
+ */
+export const TERM_DATED_STATES = new Set(['TN']);
+
+/** A roll call of a TERM_DATED_STATES session, by its date against the session's (corrected) start and end dates. */
+export function termVerdict(startDate: string | null, endDate: string | null, date: string | null): 'keep' | 'before_term' | 'after_term' {
+  if (!date) return 'keep';
+  if (startDate && date.slice(0, 4) < startDate.slice(0, 4)) return 'before_term';
+  if (endDate && date > endDate) return 'after_term';
+  return 'keep';
+}
 
 /** The fields that say two listings are one roll call across the term: bill number, date, motion (spacing ignored). */
 export const carryKey = (billNumber: string, date: string | null, motion: string) =>
@@ -727,6 +747,15 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       events.delete(id); // its member votes are then read as rows of no planned roll call
       if (v === 'repeat') e.plan.counts.rollCallsCarryRepeat++;
       else e.plan.counts.rollCallsBeforeTerm++;
+    }
+  }
+  if (TERM_DATED_STATES.has(state)) {
+    for (const [id, e] of events) {
+      const v = termVerdict(e.plan.session!.startDate, e.plan.session!.endDate, e.date);
+      if (v === 'keep') continue;
+      events.delete(id); // its member votes are then read as rows of no planned roll call
+      if (v === 'before_term') e.plan.counts.rollCallsBeforeTerm++;
+      else e.plan.counts.rollCallsAfterTerm++;
     }
   }
   for await (const r of rows('votecount')) {
