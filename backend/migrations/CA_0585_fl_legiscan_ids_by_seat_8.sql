@@ -1,6 +1,8 @@
 -- CA_0585_fl_legiscan_ids_by_seat_8.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-07 (night-38-fl).
--- Applied overnight under Chris's blanket permission of 2026-12-07 (see task 38 § Florida — closed).
+-- APPLIED to prod 2026-12-07 under Chris's blanket overnight permission (apply-migration-file.mjs; read back: 8 seat
+-- rows, 8 people, 8 ids). Then filled from disk (legiscan-member-fill.ts --from-disk, no LegiScan query): votes
+-- 2135 0 -> 4,000, 2220 0 -> 3,601, 2267 0 (no roll calls); read back by session_id per person = vote-file count.
 -- Inserts only; overwrites nothing, so there are no old values to record. Rollback:
 --   DELETE FROM essentials.legislative_politician_id_map WHERE id_type = 'legiscan' AND source LIKE '%(CA_0585)';
 --
