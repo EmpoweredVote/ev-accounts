@@ -17,6 +17,11 @@
  *   --datasets          the folder of `<ST>-<id>/` dataset folders and `_lists/<ST>.json`. The folder's hash.md5 must equal
  *                       our note and the saved dataset list's hash, and its years the crosswalk row's.
  *   --no-chamber        pair without the chamber (LegiScan names none: NV, ME).
+ *   --carry-over        treat the state as a carry-over state for this run (VA: a biennium's second-year dataset repeats the
+ *                       first year's roll calls on carried bills under new ids): the previous session (the crosswalk's primary
+ *                       row of the year before) must be held, and a member's vote it holds on the same bill (state alias),
+ *                       date, chamber word and totals is not written (carryOver.ts), and every LegiScan roll call dated before
+ *                       the row's first year is refused whole (`prior_session`). CARRY_OVER_STATES (HI) get the member filter only.
  *   --out               the report: counts, every refused roll call with its rule, disagreements (Open States wins), sponsor
  *                       differences, skipped people (with whether our seat history could pair them: a lead, never a link)
  *                       and, with --apply, every inserted row's id (the rollback: a keyed delete). Written BEFORE the
@@ -58,6 +63,8 @@ import { heldVotesFilter, loadSeatCandidates } from '../../src/lib/legiscan/impo
 import { isCommitteeRecord, jurisdictionFor, pickSessionDatasets, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
 import { applySessionPersonRoutes, loadSessionPersonRoutes } from '../../src/lib/legiscan/sessionPersonRoutes.js';
 import { pairLegiscanPerson } from '../../src/lib/legiscanSeatCheck.js';
+import { heldKeys, type HeldVote } from '../../src/lib/legiscan/carryOver.js';
+import { aliasNumber } from '../../src/lib/openstates/mergeHeld.js';
 import { familyAgrees } from '../../src/lib/legislatorSeatMatch.js';
 import { datasetYearsFit, planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementRule } from '../../src/lib/openstates/supplementFromDisk.js';
 
@@ -91,6 +98,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const apply = argv.includes('--apply');
   const control = argv.includes('--control');
   const ignoreChamber = argv.includes('--no-chamber');
+  const carryFlag = argv.includes('--carry-over');
   const off = new Set((arg('--control-off') ?? '').split(',').filter(Boolean) as SupplementRule[]);
   const lsFlag = arg('--legiscan-session');
   if (!state || !identifier || !root) { console.error('usage: --state XX --identifier <openstates session> --datasets <root> [--legiscan-session <id>] [--no-chamber] [--out <file>] [--apply | --control [--control-off <rules>]]'); return 2; }
@@ -164,17 +172,28 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
 
   const copies = sessionCopies(loadCopies(), state, 'legiscan', String(lsId));
   let carry;
-  if (CARRY_OVER_STATES.has(state)) {
-    const prev = loadCrosswalk().find((r) => r.state === state && r.classification === 'primary' && r.startYear === cw.startYear - 1);
-    const ext = prev ? (prev.heldBy === 'openstates' ? `openstates:${prev.identifier}` : String(prev.legiscanSessionId)) : null;
-    const ps = ext ? await q('SELECT id::text FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2', [jurisdiction, ext]) : { rows: [] };
-    if (ps.rows.length !== 1) { console.error(`refused: ${state} is a carry-over state and the previous session (${ext ?? 'no crosswalk row'}) is not held`); return 1; }
-    carry = await heldVotesFilter(String(ps.rows[0].id), cw.startYear);
+  if (CARRY_OVER_STATES.has(state) || carryFlag) {
+    // The year before's primary row; a special session the dump gives no class is primary too (VA 2020specialI), so the
+    // regular session (identifier = the year) wins when there are several.
+    const prevRows = loadCrosswalk().filter((r) => r.state === state && r.classification === 'primary' && r.startYear === cw.startYear - 1);
+    const prev = prevRows.find((r) => r.identifier === String(cw.startYear - 1)) ?? (prevRows.length === 1 ? prevRows[0] : undefined);
+    // The previous session's row: Open States-held or supplemented (`openstates:<id>`), or LegiScan-held (its id).
+    const exts = prev ? [`openstates:${prev.identifier}`, ...(prev.legiscanSessionId !== null ? [String(prev.legiscanSessionId)] : [])] : [];
+    const ps = exts.length ? await q('SELECT id::text FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = ANY($2::text[])', [jurisdiction, exts]) : { rows: [] };
+    if (ps.rows.length !== 1) { console.error(`refused: ${state} is a carry-over state and the previous session (${exts.join(' or ') || 'no crosswalk row'}) is not held`); return 1; }
+    if (carryFlag) {
+      // --carry-over (VA): the held set keyed through the state's bill-number alias, as the planner keys LegiScan's votes.
+      const { rows } = await explained(q, `SELECT v.politician_id::text, b.number, to_char(v.vote_date, 'YYYY-MM-DD') AS date, v.vote_question AS question,
+               v.yea_count AS yea, v.nay_count AS nay
+          FROM essentials.legislative_votes v JOIN essentials.legislative_bills b ON b.id = v.bill_id WHERE v.session_id = $1`, [String(ps.rows[0].id)]);
+      carry = { sessionStartYear: cw.startYear, held: heldKeys(rows.map((r) => ({ ...r, number: aliasNumber(state, String(r.number)) })) as unknown as HeldVote[]) };
+      console.log(`  carry-over (--carry-over): previous session ${prev!.identifier}: ${n(rows.length)} held member votes`);
+    } else carry = await heldVotesFilter(String(ps.rows[0].id), cw.startYear);
   }
 
   const plan = planSupplement({
     state, storedBills, storedVotes, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
-    lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off,
+    lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag,
   });
   const c = plan.counts;
   const before = tally((await explained(q, READBACK_SQL, [sessionId])).rows);
@@ -256,7 +275,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
         if (tv.length !== storedVotes.length + targets.length || !targets.length) { console.log(`  TAMPER ${t}: NOT APPLIED`); tamperOk = false; continue; }
       }
       const tp = planSupplement({ state, storedBills, storedVotes: tv, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
-        lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off });
+        lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag });
       const td = decided(tp);
       const want = t === 'near' ? 'os_near' : 'os_loose';
       if (t === 'member') {

@@ -21,6 +21,10 @@ describe('carry-over key', () => {
   it('reads the chamber word, ignores bill-number spacing', () => {
     expect(chamberWord('House Committee: x')).toBe('House');
     expect(chamberWord('Conference: x')).toBe('');
+    // VA (disk-gaps W8): LegiScan's floor and committee questions start "House: …"/"Senate: …"; Open States' "House Committee: …".
+    expect(chamberWord('House: Subcommittee recommends reporting (7-Y 0-N)')).toBe('House');
+    expect(chamberWord('Senate: Passed')).toBe('Senate');
+    expect(legiscanCarryKey('HB591', '2022-02-03', 'House: Subcommittee recommends', 7, 0)).toBe(legiscanCarryKey('HB 591', '2022-02-03', 'House Committee: Subcommittee recommends', 7, 0));
     expect(legiscanCarryKey('SB 416', '2025-02-10', 'Senate x', 4, 0)).toBe(legiscanCarryKey('sb416', '2025-02-10', 'Senate y', 4, 0));
   });
 });

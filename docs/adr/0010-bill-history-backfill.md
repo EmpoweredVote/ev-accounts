@@ -469,7 +469,16 @@ refuses, no swap.** No LegiScan API call and no counted download.
   type is refused (`summary_shadow`, listed). Tennessee (disk-gaps run, 2026-12-08): LegiScan's 110th dataset holds HB2728-HB2819,
   numbers the General Assembly's bill search does not know; 72 are refused by `summary_shadow`, and the 20 whose twin's summary
   was rewritten are listed in `legiscan-corrections.tsv` as kind `not_a_bill` (dropped from the dataset plan; refused if it carries a
-  roll call). A null stored sponsor is filled and missing cosponsor links added
+  roll call).
+  Virginia (disk-gaps run, 2026-12-08): LegiScan writes a joint resolution `HJR1`,
+  Open States and LIS `HJ 1` (state alias; LegiScan never writes HJ/SJ, Open States never HJR/SJR). LegiScan's 2017 dataset
+  carries 242 bills of the 2016 session (introduced 2015-2016, all 344 roll calls 2016); Virginia numbers a biennium's bills
+  in one series, so they pair nothing. A LegiScan-only bill introduced before the row's first year and before the earliest
+  paired bill's introduction (so not a prefiled bill of the session) is refused with its roll calls (`prior_session`, listed).
+  Virginia's second-year datasets (2019, 2021, 2023, 2025) also repeat the first year's roll calls on carried bills under new
+  ids (2019: 349 of 353 roll calls dated 2018); `--carry-over` refuses every LegiScan roll call dated before the row's first
+  year (`prior_session`) and applies the carry-over member filter (`carryOver.ts`, keyed through the alias; its chamber word now
+  reads LegiScan's "House:" as House) for such a run, without adding the state to `CARRY_OVER_STATES`. A null stored sponsor is filled and missing cosponsor links added
   (`planAddOnlySponsors`: a fill whose person is already a cosponsor is refused, listed); a different sponsor is kept.
 - **Write:** one transaction per session, `ON CONFLICT DO NOTHING` with every statement's row count checked, read back by
   `session_id` before COMMIT and after. Never deletes, never updates anything but a NULL `sponsor_id`. The `--out` file,

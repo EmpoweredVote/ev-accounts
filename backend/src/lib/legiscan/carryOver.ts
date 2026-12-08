@@ -20,7 +20,8 @@ import { carryOverVerdict } from '../openstates/billHistory.js';
 
 /** "House" or "Senate" from a stored question ("Senate Judiciary: Passed", "House Committee: …"); else ''. */
 export function chamberWord(question: string | null | undefined): string {
-  const w = (question ?? '').trim().split(/\s+/)[0] ?? '';
+  // LegiScan writes "House: …" / "Senate: …" (VA, disk-gaps W8); Open States "House Committee: …": the colon is not the word.
+  const w = ((question ?? '').trim().split(/\s+/)[0] ?? '').replace(/:$/, '');
   return w === 'House' || w === 'Senate' ? w : '';
 }
 
