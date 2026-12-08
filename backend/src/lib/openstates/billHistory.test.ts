@@ -339,6 +339,14 @@ describe('regularSessionName', () => {
     expect(regularSessionName('CA', '20212022', 2020, 2022)).toBe('2021-2022 California Regular Session');
     expect(regularSessionName('CA', '20212022', 2021, 2022)).toBe('2021-2022 California Regular Session');
   });
+  it('ME: the identifier is the Legislature\'s number; the 128th is 2017-2018 and convenes the December before', () => {
+    expect(regularSessionName('ME', '128', 2016, 2018)).toBe('2017-2018 Maine Regular Session');
+    expect(regularSessionName('ME', '129', 2018, 2020)).toBe('2019-2020 Maine Regular Session');
+    expect(regularSessionName('ME', '130', 2020, 2022)).toBe('2021-2022 Maine Regular Session');
+    // CONTROL: years that do not fit the number fall back to the crosswalk years
+    expect(regularSessionName('ME', '130', 2016, 2018)).toBe('2016-2018 Maine Regular Session');
+    expect(regularSessionName('WA', '128', 2016, 2018)).toBe('2016-2018 Washington Regular Session');
+  });
   it('CONTROL: an identifier whose years disagree with the crosswalk years is named by the crosswalk years', () => {
     expect(regularSessionName('CA', '20212022', 2020, 2021)).toBe('2020-2021 California Regular Session');
     expect(regularSessionName('CA', '20212022', 2019, 2022)).toBe('2019-2022 California Regular Session');
