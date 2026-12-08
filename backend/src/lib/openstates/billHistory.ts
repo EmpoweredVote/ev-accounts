@@ -26,6 +26,7 @@ import path from 'node:path';
 import { readCopyTsv } from './copyTsv.js';
 import type { CrosswalkRow } from './crosswalk.js';
 import type { OverrideRoutes } from './overrideRoutes.js';
+import { fixedPerson, loadChamberPersonFixes, type ChamberPersonFix } from './chamberPersonFixes.js';
 import { copyCandidates, partOf, sameVoters, sessionCopies, undecided, type CopyCandidateGroup, type CopyDecision } from './rollCallCopies.js';
 import { resolveMemberIds } from '../memberIds.js';
 import { STATE_NAMES, jurisdictionFor, normalizeVoteCast, parseIsoDate } from '../legiscan/helpers.js';
@@ -122,6 +123,8 @@ export interface SessionCounts {
   overrideRoutes: { votes: number; sponsorships: number };
   /** Votes with no person id the legislature's member list links (routes `by: "official_list"`, ADR 0010 § 5). */
   officialListVotes: number;
+  /** Member votes chamber-person-fixes.tsv moved to the person the legislature's record names (task 71). */
+  chamberPersonFixes: number;
   /** Roll calls a state's size rule (rollCallBySize) calls a committee's, and floor roll calls it gave a chamber. */
   rollCallsCommittee: number;
   rollCallsChamberFromSize: number;
@@ -186,6 +189,8 @@ export interface PlanOptions {
   routes?: OverrideRoutes;
   /** Decisions of backend/data/bill-history/roll-call-copies.tsv (rollCallCopies.ts loadCopies). A listed copy is never planned. */
   copies?: CopyDecision[];
+  /** Reviewed fixes of a member vote tied to the wrong person in one chamber (chamberPersonFixes.ts). Default: the file. */
+  chamberFixes?: ChamberPersonFix[];
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -195,6 +200,7 @@ const emptyCounts = (): SessionCounts => ({
   billsSeveralPrimaries: 0, leadsFromRecord: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
   overrideRoutes: { votes: 0, sponsorships: 0 },
   officialListVotes: 0,
+  chamberPersonFixes: 0,
   rollCallsCommittee: 0, rollCallsChamberFromSize: 0, rollCallsCarryRepeat: 0, rollCallsBeforeTerm: 0,
 });
 
@@ -643,6 +649,23 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       e.chamber = r.chamber; e.motion = r.question;
       if (r.committee) e.plan.counts.rollCallsCommittee++;
       if (r.chamberFromSize) e.plan.counts.rollCallsChamberFromSize++;
+    }
+  }
+  // A member vote tied to the right name in the wrong chamber (chamber-person-fixes.tsv, task 71): after the routes file and
+  // the size rule, so the chamber is the one the row is stored with. A fix that moves no vote of a planned session is stale.
+  const chamberFixes = (opts.chamberFixes ?? loadChamberPersonFixes()).filter((f) => f.state === state);
+  if (chamberFixes.length) {
+    const used = new Map<ChamberPersonFix, number>();
+    for (const v of personVotes) {
+      const e = events.get(v.eventId)!;
+      const to = fixedPerson(chamberFixes, state, e.plan.identifier, e.chamber, v.personId, used);
+      if (to !== v.personId) { v.personId = to; e.plan.counts.chamberPersonFixes++; }
+    }
+    const plannedIds = new Set([...loadBySessionUuid.values()].map((p) => p.identifier));
+    for (const f of chamberFixes) {
+      if (plannedIds.has(f.session) && !used.get(f)) {
+        throw new Error(`${state} ${f.session}: chamber-person-fixes.tsv moves ${f.fromPerson} to ${f.toPerson} on ${f.chamber} roll calls, but no member vote of this extract matches. Re-check the row.`);
+      }
     }
   }
   // A route for a planned session must name a row of this extract (a roll call left out above still counts as seen).

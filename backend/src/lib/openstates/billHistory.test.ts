@@ -8,6 +8,7 @@ import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, legiscanSessionsMerged, legiscanSessionsMovedWhole, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
 import { parseCopies } from './rollCallCopies.js';
+import { loadChamberPersonFixes, parseChamberPersonFixes, type ChamberPersonFix } from './chamberPersonFixes.js';
 
 const FIXTURE = path.join(path.dirname(fileURLToPath(import.meta.url)), '__fixtures__', 'mini');
 
@@ -72,6 +73,7 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       unmatchedPeople: 2,     // X (no map row) and C (a name row only)
       overrideRoutes: { votes: 0, sponsorships: 0 },
       officialListVotes: 0,
+      chamberPersonFixes: 0,
       rollCallsCommittee: 0,
       rollCallsChamberFromSize: 0,
       rollCallsCarryRepeat: 0,
@@ -637,5 +639,50 @@ describe('carry-over (HI: the second year repeats the first year\'s roll calls)'
     const [p] = await run(hiExtract('The committee on WAM recommends, as amended'));
     expect(p.votes.map((v) => v.externalVoteId).sort()).toEqual(['own', 'rep', 'unm']);
     expect(p.counts.rollCallsCarryRepeat).toBe(0);
+  });
+});
+
+describe('planOpenStatesImport: a member vote tied to the right name in the wrong chamber (chamber-person-fixes.tsv, task 71)', () => {
+  // Fixture roll call ocd-vote/v1 is a House (lower) roll call of 2019-2020: A yes, B no.
+  const fix = (o: Partial<ChamberPersonFix>): ChamberPersonFix => ({
+    state: 'WA', session: '2019-2020', chamber: 'lower', fromPerson: 'ocd-person/A', toPerson: 'ocd-person/B', evidence: 'https://example.org', checked: '2026-12-08', note: '', ...o,
+  });
+  const run = (chamberFixes: ChamberPersonFix[]) => planOpenStatesImport({
+    state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query, chamberFixes,
+  });
+
+  it('a fix for the roll call\'s chamber moves the vote; the same fix for the other chamber moves nothing and is refused as stale', async () => {
+    const [moved] = await run([fix({ fromPerson: 'ocd-person/B', toPerson: 'ocd-person/C' })]);
+    expect(moved.counts.chamberPersonFixes).toBe(1);
+    expect(moved.votes.some((v) => v.politicianId === 'pol-B')).toBe(false); // B's House vote is no longer B's
+    await expect(run([fix({ chamber: 'upper', fromPerson: 'ocd-person/B', toPerson: 'ocd-person/C' })])).rejects.toThrow(/chamber-person-fixes\.tsv moves ocd-person\/B .* no member vote/);
+  });
+
+  it('without a fix the plan is unchanged (control)', async () => {
+    const [p] = await run([]);
+    expect(p.counts.chamberPersonFixes).toBe(0);
+    expect(p.votes.find((v) => v.politicianId === 'pol-B')?.position).toBe('nay');
+  });
+
+  it('a fix of another state or of a session not planned is ignored', async () => {
+    const [p] = await run([fix({ state: 'HI', fromPerson: 'ocd-person/B', toPerson: 'ocd-person/C' }), fix({ session: '2017-2018', fromPerson: 'ocd-person/B', toPerson: 'ocd-person/C' })]);
+    expect(p.counts.chamberPersonFixes).toBe(0);
+    expect(p.votes.find((v) => v.politicianId === 'pol-B')?.position).toBe('nay');
+  });
+
+  it('parses the reviewed file and refuses malformed rows', () => {
+    const rows = loadChamberPersonFixes();
+    expect(rows.map((r) => `${r.state} ${r.session} ${r.chamber} ${r.fromPerson.slice(11, 19)}>${r.toPerson.slice(11, 19)}`)).toEqual([
+      'HI 2025 upper 12d661c2>3484e323',
+      'HI 2025 lower 3484e323>12d661c2',
+    ]);
+    const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
+    const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
+    const row = (c: string, f = a, t2 = b, ev = 'https://x') => `HI\t2025\t${c}\t${f}\t${t2}\t${ev}\t2026-12-08\tn`;
+    expect(parseChamberPersonFixes([H, row('upper')].join('\n'))).toHaveLength(1);
+    expect(() => parseChamberPersonFixes([H, row('joint')].join('\n'))).toThrow(/upper or lower/);
+    expect(() => parseChamberPersonFixes([H, row('upper', a, a)].join('\n'))).toThrow(/two ocd-person ids/);
+    expect(() => parseChamberPersonFixes([H, row('upper', a, b, 'none')].join('\n'))).toThrow(/evidence/);
+    expect(() => parseChamberPersonFixes([H, row('upper'), row('upper')].join('\n'))).toThrow(/listed twice/);
   });
 });

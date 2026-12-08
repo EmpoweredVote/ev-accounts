@@ -1,0 +1,11 @@
+# A member vote Open States ties to the right name in the wrong chamber (task 71, 2026-12-08). Read by
+# src/lib/openstates/chamberPersonFixes.ts: planOpenStatesImport (openstates-import.ts, openstates-merge.ts) plans a member
+# vote of `session` on a roll call of `chamber` whose Open States person is `from_person` under `to_person`. A row that
+# moves no vote of a planned session stops the plan. Every row names the legislature's record it was checked on.
+# Archived copies (capitol.hawaii.gov refuses scripts) saved with sha256 in .planning/research/bill-history/71/evidence/.
+#   chamber: the roll call's chamber as the planner sets it (organization, then the state's size rule): upper | lower.
+# HI 2025: the dump splits "Lee, C." into "Lee" + "C." and ties "Lee" to Rep. Mike Lee (12d661c2) on Senate roll calls
+# (771 votes); on one House FIN roll call (HR 78, 2025-03-31) it splits "Lee, M." and ties "Lee" to Sen. Chris Lee (3484e323).
+state	session	chamber	from_person	to_person	evidence	checked	note
+HI	2025	upper	ocd-person/12d661c2-2391-4504-973d-e905022d3134	ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4	http://web.archive.org/web/20250725221924/https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=235&year=2025	2026-12-08	Senate roll calls name Lee, C. (HB 235 TCA 3/18 aye, WAM 4/1 excused, conference 4/25 aye; GM 502 LBT 3/7 excused web/20250501131431; GM 727 LBT 4/4 aye web/20250509073107); a House member never votes in a Senate committee
+HI	2025	lower	ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4	ocd-person/12d661c2-2391-4504-973d-e905022d3134	http://web.archive.org/web/20250725221924/https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=235&year=2025	2026-12-08	House FIN lists Lee, M. (HB 235 FIN 2/21: excused); the dump's HR 78 FIN 3/31 roll call prints Lee + M among FIN members; a senator never votes in a House committee
