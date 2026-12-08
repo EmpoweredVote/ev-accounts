@@ -462,7 +462,10 @@ refuses, no swap.** No LegiScan API call and no counted download.
   the same number is refused (`type_shadow`, listed). South Carolina (disk-gaps run, 2026-12-08): LegiScan holds `S1579`
   (2019-2020) with the summary and introduction date of S 1079 ("Suits and Sneakers Day", 2020-02-05); scstatehouse.gov holds
   no S 1579 that session. A LegiScan-only bill with the summary and introduction date of exactly one paired bill of the same
-  type is refused (`summary_shadow`, listed). A null stored sponsor is filled and missing cosponsor links added
+  type is refused (`summary_shadow`, listed). Tennessee (disk-gaps run, 2026-12-08): LegiScan's 110th dataset holds HB2728-HB2819,
+  numbers the General Assembly's bill search does not know; 72 are refused by `summary_shadow`, and the 20 whose twin's summary
+  was rewritten are listed in `legiscan-corrections.tsv` as kind `not_a_bill` (dropped from the dataset plan; refused if it carries a
+  roll call). A null stored sponsor is filled and missing cosponsor links added
   (`planAddOnlySponsors`: a fill whose person is already a cosponsor is refused, listed); a different sponsor is kept.
 - **Write:** one transaction per session, `ON CONFLICT DO NOTHING` with every statement's row count checked, read back by
   `session_id` before COMMIT and after. Never deletes, never updates anything but a NULL `sponsor_id`. The `--out` file,
