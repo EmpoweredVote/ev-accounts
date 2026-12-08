@@ -1,6 +1,8 @@
 -- CA_0582_hi_former_legislators_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-07.
 -- APPLIED to prod 2026-12-08 UTC on Chris's yes (gate passed: 6 rows; read back 6 manual rows).
+-- Loads then applied: openstates-import.ts HI 2017-2024 --only-people (routes 4-hi/hi-routes-task44.json): member votes
+-- 1,733 / 1,840 / 882 / 496 / 913 / 383 / 821 / 740 = 7,808, cosponsorships 1,782; read-backs equal the plan.
 --
 -- =============================================================================
 -- CA_0582: trusted Open States ids for six former HI legislators who now hold another office (a record follows
