@@ -87,7 +87,18 @@ export async function writeSubjectsAndQueue(
 
 const ph = (row: number, casts: string[]) => `(${casts.map((c, k) => `$${row * casts.length + k + 1}::${c}`).join(', ')})`;
 
-export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise<WriteResult> {
+/** Options for writeSessionPlan. */
+export interface WriteOptions {
+  /**
+   * openstates-import.ts --only-people on a loaded session (task 9x FL follow-ups, 2026-12-08): a stored primary sponsor is
+   * kept and a planned one only fills a NULL. A LegiScan supplement from disk (ADR 0010 § 3a) fills sponsor_id on Open States
+   * bills where the dump named no held lead; a plain upsert would write the plan's NULL back over those fills. The
+   * "sponsor is not also a cosponsor" step then drops a link only where the stored sponsor IS the planned one.
+   */
+  fillSponsorOnly?: boolean;
+}
+
+export async function writeSessionPlan(query: Query, plan: SessionPlan, opts: WriteOptions = {}): Promise<WriteResult> {
   if (plan.status !== 'load' || !plan.session) throw new Error(`${plan.identifier}: not a session to load`);
   const s = plan.session;
   // SRC is one of two literals, never input text, so it is safe to place in the SQL below.
@@ -111,6 +122,7 @@ export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise
 
   // --- Bills, with the primary sponsor. RETURNING gives the row id for cosponsors and votes.
   const billIds = new Map<string, string>();
+  const SPONSOR_SET = opts.fillSponsorOnly ? 'COALESCE(essentials.legislative_bills.sponsor_id, EXCLUDED.sponsor_id)' : 'EXCLUDED.sponsor_id';
   const BILL_CASTS = ['uuid', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'uuid', 'timestamptz', 'timestamptz', 'timestamptz', 'text'];
   for (let i = 0; i < plan.bills.length; i += BILL_BATCH) {
     const part = plan.bills.slice(i, i + BILL_BATCH);
@@ -128,7 +140,7 @@ export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise
               sponsor_id, introduced_at, passed_at, signed_at, url)
        ON CONFLICT (external_id, jurisdiction) DO UPDATE SET
          session_id = EXCLUDED.session_id, number = EXCLUDED.number, title = EXCLUDED.title, summary = EXCLUDED.summary,
-         raw_status = EXCLUDED.raw_status, status_label = EXCLUDED.status_label, sponsor_id = EXCLUDED.sponsor_id,
+         raw_status = EXCLUDED.raw_status, status_label = EXCLUDED.status_label, sponsor_id = ${SPONSOR_SET},
          introduced_at = EXCLUDED.introduced_at, passed_at = EXCLUDED.passed_at, signed_at = EXCLUDED.signed_at, url = EXCLUDED.url
        WHERE essentials.legislative_bills.source = '${SRC}'
        RETURNING external_id, id`,
@@ -150,7 +162,7 @@ export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise
     const res = await query(
       `DELETE FROM essentials.legislative_bill_cosponsors c
         USING (VALUES ${part.map((_, r) => ph(r, ['uuid', 'uuid'])).join(', ')}) AS v(bill_id, politician_id), essentials.legislative_bills b
-        WHERE c.bill_id = v.bill_id AND c.politician_id = v.politician_id AND b.id = c.bill_id AND b.source = '${SRC}'`,
+        WHERE c.bill_id = v.bill_id AND c.politician_id = v.politician_id AND b.id = c.bill_id AND b.source = '${SRC}'${opts.fillSponsorOnly ? ' AND b.sponsor_id = v.politician_id' : ''}`,
       part.flat(),
     );
     cosponsorsDroppedAsSponsor += res.rowCount ?? 0;

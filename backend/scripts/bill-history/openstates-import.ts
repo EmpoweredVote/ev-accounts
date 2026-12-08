@@ -26,7 +26,11 @@
  *                 member votes and cosponsorships (bills are still upserted, which sets their primary sponsor). For people
  *                 whose trusted Open States id was added after the session was loaded (task 3.5: a record follows the
  *                 official). The read-back still compares the session's totals with the FULL plan, so it passes only
- *                 when the stored rows plus these people's rows make the whole session.
+ *                 when the stored rows plus these people's rows make the whole session. A stored primary sponsor is
+ *                 kept: a named person's sponsorship only fills a NULL (fillSponsorOnly, billHistoryWrite.ts). On a session
+ *                 that holds rows of another source (a LegiScan supplement from disk, ADR 0010 § 3a) the session cannot equal
+ *                 the Open States plan, so the read-back compares it before and after the write instead
+ *                 (src/lib/openstates/onlyPeopleReadback.ts: only the named people's rows changed), before COMMIT and again after.
  *   --bills-only  as --only-people with no one: upsert every bill (setting its primary sponsor; a stored cosponsor link
  *                 of that sponsor is dropped, billHistoryWrite.ts), write no member vote or cosponsorship. For a sponsor
  *                 fix on a loaded session (South Dakota leads, task 39). The read-back compares with the full plan.
@@ -62,6 +66,7 @@ import { readOverrideRoutes, type OverrideRoutes } from '../../src/lib/openstate
 import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
+import { onlyPeopleDiffs, snapshotSession, type SessionSnapshot } from '../../src/lib/openstates/onlyPeopleReadback.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
@@ -126,6 +131,9 @@ if (onlyPeople) {
   for (const p of plans) {
     p.votes = p.votes.filter((v) => onlyPeople.has(v.politicianId));
     for (const b of p.bills) b.cosponsorIds = b.cosponsorIds.filter((id) => onlyPeople.has(id));
+    // A named person's sponsorship fills a NULL sponsor_id; every other bill keeps its stored sponsor (fillSponsorOnly), so a
+    // LegiScan sponsor fill (ADR 0010 § 3a supplement) is never written back to NULL. --bills-only keeps the old upsert.
+    if (!billsOnly) for (const b of p.bills) if (b.sponsorId && !onlyPeople.has(b.sponsorId)) b.sponsorId = null;
     const per = new Map<string, number>();
     for (const v of p.votes) per.set(v.politicianId, (per.get(v.politicianId) ?? 0) + 1);
     const sponsored = p.bills.filter((b) => b.sponsorId && onlyPeople.has(b.sponsorId)).length;
@@ -203,10 +211,30 @@ async function applyPlans(): Promise<boolean> {
   for (const p of plans.filter((x) => x.status === 'load')) {
     const client = await pool.connect();
     let sessionId: string;
+    let before: SessionSnapshot | undefined, after: SessionSnapshot | undefined;
+    let written: Awaited<ReturnType<typeof writeSessionPlan>> | undefined;
     try {
       await client.query('BEGIN');
       const t0 = Date.now();
-      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p);
+      const named = onlyPeople && !billsOnly ? [...onlyPeople] : null;
+      if (named) {
+        const sid = (await client.query(
+          `SELECT id FROM essentials.legislative_sessions WHERE external_id = $1 AND jurisdiction = $2 AND source = 'openstates'`,
+          [p.session!.externalId, p.session!.jurisdiction],
+        )).rows[0]?.id;
+        if (!sid) throw new Error(`session ${p.session!.externalId} is not loaded: --only-people fills a loaded session`);
+        before = await snapshotSession((sql, params) => client.query(sql, params), String(sid), named);
+      }
+      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p, { fillSponsorOnly: !!named });
+      written = w;
+      if (named) {
+        after = await snapshotSession((sql, params) => client.query(sql, params), w.sessionId, named);
+        const per: Record<string, number> = Object.fromEntries(named.map((id) => [id, 0]));
+        for (const v of p.votes) per[v.politicianId] = (per[v.politicianId] ?? 0) + 1;
+        const diffs = onlyPeopleDiffs(before!, after, { planBills: p.counts.bills, perPerson: per, cosponsorsInserted: w.cosponsorsInserted, cosponsorsDropped: w.cosponsorsDroppedAsSponsor });
+        console.log(`  --only-people check before COMMIT (onlyPeopleReadback.ts): ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'only the named people\'s rows changed'}`);
+        if (diffs.length) throw new Error('--only-people check failed');
+      }
       await client.query('COMMIT');
       sessionId = w.sessionId;
       console.log(`\nAPPLIED ${p.identifier} (session ${w.sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: bills ${n(w.bills)} · sponsors ${n(w.sponsors)} · cosponsors inserted ${n(w.cosponsorsInserted)} · cosponsor links of the sponsor dropped ${n(w.cosponsorsDroppedAsSponsor)} · member votes ${n(w.votes)} · subjects +${n(w.subjectsAdded)} −${n(w.subjectsRemoved)} · newly queued ${n(w.queued)}`);
@@ -235,8 +263,20 @@ async function applyPlans(): Promise<boolean> {
     const c = p.counts;
     const want = { bills: c.bills, sponsors: c.sponsors, cosponsors: c.cosponsors, votes: c.memberVotes, roll_calls: c.rollCalls, votes_other_source: 0, bills_other_source: 0 };
     const diffs = Object.entries(want).filter(([k, v]) => Number(rb[k]) !== v).map(([k, v]) => `${k} stored ${rb[k]} planned ${v}`);
-    console.log(`  read back: ${Object.keys(want).map((k) => `${k} ${n(Number(rb[k]))}`).join(' · ')} → ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'equal to the plan'}`);
-    if (diffs.length) ok = false;
+    // A session holding rows of another source (a LegiScan supplement, ADR 0010 § 3a) cannot equal the Open States plan;
+    // --only-people there is judged by the before/after check above, run again after COMMIT.
+    const otherSource = before && (before.votesOther > 0 || before.billsOther > 0);
+    if (otherSource) {
+      const again = await snapshotSession((sql, params) => pool.query(sql, params), sessionId, [...onlyPeople!]);
+      const per: Record<string, number> = Object.fromEntries([...onlyPeople!].map((id) => [id, 0]));
+      for (const v of p.votes) per[v.politicianId] = (per[v.politicianId] ?? 0) + 1;
+      const d2 = onlyPeopleDiffs(before!, again, { planBills: c.bills, perPerson: per, cosponsorsInserted: written!.cosponsorsInserted, cosponsorsDropped: written!.cosponsorsDroppedAsSponsor });
+      console.log(`  read back: rows of another source held (votes ${n(before!.votesOther)}, bills ${n(before!.billsOther)}), so not compared with the full plan (${diffs.join('; ') || 'no difference'}); before/after after COMMIT → ${d2.length ? 'MISMATCH: ' + d2.join('; ') : 'only the named people\'s rows changed'}`);
+      if (d2.length) ok = false;
+    } else {
+      console.log(`  read back: ${Object.keys(want).map((k) => `${k} ${n(Number(rb[k]))}`).join(' · ')} → ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'equal to the plan'}`);
+      if (diffs.length) ok = false;
+    }
     if (!(await readBackSubjectsAndQueue(sessionId, p))) ok = false;
   }
   const after = await dbBytes();
