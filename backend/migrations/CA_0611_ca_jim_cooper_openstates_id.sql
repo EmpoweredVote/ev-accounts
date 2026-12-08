@@ -1,5 +1,12 @@
 -- CA_0611_ca_jim_cooper_openstates_id.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 UTC.
+-- APPLIED to prod 2026-12-08 under Chris's overnight blanket yes (gate passed: 1 row; read back 1 manual).
+-- Fill then applied: openstates-import.ts CA --only-people 3b5cd64b, sessions 20192020, 20212022, 20172018, routes
+-- .planning/research/bill-history/78/routes/ca-routes-task78.json. New member votes 3,229 / 4,040 / 3,847 = 11,116;
+-- new cosponsorships 171 / 430 / 382 = 983; primary sponsor set on 130 bills. Every session read back equal to the full
+-- plan (205,214 / 330,852 / 198,085 votes). OLD VALUES: the 130 bills' sponsor_id was NULL before (all 16,184 bills of
+-- the sessions compared before/after; no other bill changed); rollback in .planning/research/bill-history/78/
+-- rollback-task78-openstates.sql.
 --
 -- =============================================================================
 -- CA_0611: trusted Open States id for Jim Cooper, Sacramento County Sheriff, former Assemblymember (AD-9)
