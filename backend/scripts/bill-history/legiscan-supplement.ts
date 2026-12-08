@@ -59,7 +59,7 @@ import { isCommitteeRecord, jurisdictionFor, pickSessionDatasets, type DatasetLi
 import { applySessionPersonRoutes, loadSessionPersonRoutes } from '../../src/lib/legiscan/sessionPersonRoutes.js';
 import { pairLegiscanPerson } from '../../src/lib/legiscanSeatCheck.js';
 import { familyAgrees } from '../../src/lib/legislatorSeatMatch.js';
-import { planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementRule } from '../../src/lib/openstates/supplementFromDisk.js';
+import { datasetYearsFit, planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementRule } from '../../src/lib/openstates/supplementFromDisk.js';
 
 type Q = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[]; rowCount?: number | null }>;
 const TRUSTED = ['seat', 'id_crosswalk', 'manual'];
@@ -112,13 +112,13 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const jurisdiction = jurisdictionFor(state);
   const q: Q = (sql, params) => pool.query(sql, params);
 
-  // The dataset: LegiScan's own folder, hash = our note = the saved list; years = the crosswalk row's.
+  // The dataset: LegiScan's own folder, hash = our note = the saved list; years = the crosswalk row's (a special's may lie inside them).
   const listFile = path.join(root, '_lists', `${state}.json`);
   const rawList = JSON.parse(fs.readFileSync(listFile, 'utf8'));
   const list: Array<DatasetListEntry & { session_tag?: string }> = Array.isArray(rawList) ? rawList : Object.values(rawList);
   const entry = list.find((e) => Number(e.session_id) === lsId);
   if (!entry) { console.error(`refused: LegiScan session ${lsId} is not in ${listFile}`); return 1; }
-  if (entry.year_start !== cw.startYear || (entry.year_end ?? entry.year_start) !== cw.endYear) {
+  if (!datasetYearsFit(entry, cw)) {
     console.error(`refused: LegiScan ${lsId} is ${entry.year_start}-${entry.year_end}, the crosswalk row ${cw.startYear}-${cw.endYear}`); return 1;
   }
   const ds = openDiskDataset(root, state, lsId);
