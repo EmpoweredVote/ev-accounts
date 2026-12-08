@@ -8,6 +8,7 @@
  * never overwrites a bill's sponsor: a bill whose sponsor is someone else is listed as a conflict. Pure.
  */
 import { VoteBuffer, queueRollCall } from '../../src/lib/legiscan/importer.js';
+import type { CarryOverFilter } from '../../src/lib/legiscan/carryOver.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
@@ -22,6 +23,8 @@ export type MemberFillPlan = {
   sponsorConflicts: Array<{ bill: string; legiscan: string; held: string }>;
   billsNotInDb: number; // dataset bills that name one of the people but are not in the database (never created here)
   perPerson: Map<string, { votes: number; cosponsors: number; sponsors: number }>;
+  /** Member votes left out as carry-over repeats the previous session holds (carry-over states only, task 46). */
+  carryRepeatsSkipped: number;
 };
 
 /** Collects the rows queueRollCall would buffer, so the vote rows are the importer's own. */
@@ -36,9 +39,11 @@ export function planMemberFill(
   people: Map<number, string>, // LegiScan people_id -> politician id (trusted map rows only)
   dbBills: Map<string, DbBill>, // `legiscan-<bill_id>` -> bill row of THIS session
   sessionId: string,
+  carry?: CarryOverFilter, // a carry-over state's second-year session: leave out what the previous session holds
 ): MemberFillPlan {
   const cap = new Capture();
-  const plan: MemberFillPlan = { votes: [], cosponsors: [], sponsorFills: [], sponsorConflicts: [], billsNotInDb: 0, perPerson: new Map() };
+  const plan: MemberFillPlan = { votes: [], cosponsors: [], sponsorFills: [], sponsorConflicts: [], billsNotInDb: 0, perPerson: new Map(), carryRepeatsSkipped: 0 };
+  const carryTally = { skipped: 0 };
   const tally = (pid: string, k: 'votes' | 'cosponsors' | 'sponsors') => {
     const t = plan.perPerson.get(pid) ?? { votes: 0, cosponsors: 0, sponsors: 0 };
     t[k]++;
@@ -52,7 +57,8 @@ export function planMemberFill(
     if (!db) { if (names) plan.billsNotInDb++; continue; }
     for (const rc of rolls) {
       const before = cap.captured.length;
-      queueRollCall(rc, db.id, sessionId, people, cap, false);
+      queueRollCall(rc, db.id, sessionId, people, cap, false,
+        carry && typeof bill.bill_number === 'string' ? { filter: carry, billNumber: bill.bill_number, tally: carryTally } : undefined);
       for (const r of cap.captured.slice(before)) tally(r[0], 'votes');
     }
     for (const sp of bill.sponsors ?? []) {
@@ -66,5 +72,6 @@ export function planMemberFill(
     }
   }
   plan.votes = cap.captured;
+  plan.carryRepeatsSkipped = carryTally.skipped;
   return plan;
 }

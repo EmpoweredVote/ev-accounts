@@ -4,6 +4,7 @@ import { describe, it, expect, vi } from 'vitest';
 vi.mock('../../src/lib/db.js', () => ({ pool: { query: vi.fn() } }));
 vi.mock('../../src/lib/legiscan/client.js', () => ({ legiscanQuery: vi.fn() }));
 import { planMemberFill, type DbBill } from './legiscanMemberFill.js';
+import { heldKeys } from '../../src/lib/legiscan/carryOver.js';
 
 const ME = 'pid-me';
 const OTHER = 'pid-other';
@@ -21,6 +22,15 @@ const plan = (bills: Array<[number, unknown]>, db: Record<string, DbBill>) =>
   planMemberFill(bills, (id) => rolls.get(id), people, new Map(Object.entries(db)), 'sess');
 
 describe('planMemberFill', () => {
+  it('a carry-over state\'s second-year session: leaves out the vote the previous session holds for the person (task 46)', () => {
+    const held = heldKeys([{ politician_id: ME, number: 'HB 7', date: '2023-03-01', question: 'Final Passage', yea: 90, nay: 5 }]);
+    const b = { ...bill([]), bill_number: 'HB7' };
+    const db = new Map(Object.entries({ 'legiscan-10': { id: 'b10', sponsor_id: null } as DbBill }));
+    const p = planMemberFill([[10, b]], (id) => rolls.get(id), people, db, 'sess', { sessionStartYear: 2024, held });
+    expect(p.votes).toEqual([]);
+    expect(p.carryRepeatsSkipped).toBe(1);
+    expect(planMemberFill([[10, b]], (id) => rolls.get(id), people, db, 'sess').votes).toHaveLength(1); // no filter: kept
+  });
   it('plans only the named person\'s votes, in the importer\'s row shape', () => {
     const p = plan([[10, bill([])]], { 'legiscan-10': { id: 'b10', sponsor_id: null } });
     expect(p.votes).toEqual([[ME, 'b10', 'sess', 'legiscan-1', 'Final Passage', 'yea', '2023-03-01', 'passed', 90, 5]]);
