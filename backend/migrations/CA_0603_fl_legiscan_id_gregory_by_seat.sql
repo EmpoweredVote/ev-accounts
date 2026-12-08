@@ -1,5 +1,8 @@
 -- CA_0603_fl_legiscan_id_gregory_by_seat.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-56).
+-- APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (apply-migration-file.mjs; 1 seat row).
+-- Then the six FL special sessions were loaded from disk (legiscan-disk-import.ts --apply, no LegiScan query); her votes
+-- read back by session_id + politician_id = the vote files: 2259 1, 2260 27, 2266 6.
 -- Inserts only; overwrites nothing, so there are no old values to record. Rollback:
 --   DELETE FROM essentials.legislative_politician_id_map WHERE id_type = 'legiscan' AND source LIKE '%(CA_0603)';
 --   then delete her rows in the FL special sessions 2259 / 2260 / 2266 by session_id + politician_id.
