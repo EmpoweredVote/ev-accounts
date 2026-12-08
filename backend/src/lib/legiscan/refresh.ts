@@ -48,7 +48,10 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
 
   // Sessions that moved to Open States are never loaded again (ADR 0010 § 3). A crosswalk that will not
   // parse stops the run before any state: loading without it could re-create rows a swap deleted.
-  const handedToOpenStates = legiscanSessionsHandedToOpenStates(loadCrosswalk());
+  const crosswalk = loadCrosswalk();
+  const handedToOpenStates = legiscanSessionsHandedToOpenStates(crosswalk);
+  // Special sessions are loaded from Open States, not here; the run lists any the crosswalk does not name yet.
+  const crosswalkLegiscanIds = new Set(crosswalk.filter((r) => r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
 
   const states = process.env.LEGISCAN_STATES
     ? process.env.LEGISCAN_STATES.split(',').map((s) => s.trim().toUpperCase()).filter(Boolean)
@@ -68,10 +71,11 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
 
   for (const state of states) {
     try {
-      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates, archiveTally });
+      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates, archiveTally, crosswalkLegiscanIds });
       total.bridgeRows += r.bridgeRows; total.bills += r.bills; total.votes += r.votes;
       total.cosponsors += r.cosponsors; total.committees += r.committees;
       total.sessionsSkipped += r.sessionsSkipped;
+      total.specialsNotInCrosswalk.push(...r.specialsNotInCrosswalk);
       if (r.errors.length) {
         failed.push(state);
         console.error(`[legiscan] ${state}: ${r.errors.length} errors, first: ${r.errors.slice(0, 3).join(' | ')}`);
@@ -95,12 +99,14 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
       sessions_unchanged: total.sessionsSkipped, bills: total.bills, votes: total.votes,
       queries_this_month: used, ...archiveMetrics(archiveTally),
       held_saved: held.saved, held_still: held.stillHeld,
+      specials_not_in_crosswalk: total.specialsNotInCrosswalk,
     });
   }
   console.info(
     `[legiscan] done: ${total.bills} bills, ${total.votes} vote rows, ${total.cosponsors} cosponsors, ` +
     `${total.sessionsSkipped} sessions unchanged. Queries this month: ${used}/${MONTHLY_QUERY_CAP}. ` +
-    `Problem states: ${failed.length ? failed.join(' ') : 'none'}`,
+    `Problem states: ${failed.length ? failed.join(' ') : 'none'}. ` +
+    `Special sessions in no crosswalk row (load from Open States): ${total.specialsNotInCrosswalk.length ? total.specialsNotInCrosswalk.join(', ') : 'none'}`,
   );
   if (failed.length) throw new Error(`legiscan refresh had problems in: ${failed.join(', ')}`);
   return total;
