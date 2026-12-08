@@ -1,5 +1,9 @@
 -- CA_0595_nc_legiscan_id_tillett.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-38-rest).
+-- APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (apply-migration-file.mjs; 1 manual row). Then
+-- filled from disk (legiscan-member-fill.ts --from-disk, LEGISCAN_API_KEY blanked, no LegiScan query): votes 2189 0 -> 5,
+-- 2274 0 -> 3 (no sponsorships). Dry run = disk count exactly; read back by session_id + politician_id = the vote files
+-- (5 / 3; control 11848, linked and untouched, 809 / 5 before and after).
 -- Inserts only; overwrites nothing, so there are no old values to record. Rollback:
 --   DELETE FROM essentials.legislative_politician_id_map WHERE id_type = 'legiscan' AND source LIKE '%(CA_0595)';
 --
@@ -24,7 +28,7 @@
 --      Tillett", 2025-2026 Session, Republican - District 1, "Appointed 9/3/26".
 --   3. 26686 is on no politician, and Tillett holds no other LegiScan id. His predecessor Bobby Hanig holds 20513.
 --
--- After apply: legiscan-member-fill.ts --from-disk for session 2189 (LegiScan-only; no crosswalk row).
+-- After apply: legiscan-member-fill.ts --from-disk for sessions 2189 and 2274 (LegiScan-only; no crosswalk row).
 
 BEGIN;
 
