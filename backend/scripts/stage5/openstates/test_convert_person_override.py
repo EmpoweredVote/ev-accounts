@@ -72,14 +72,15 @@ ROWS = {
 SWAPS = {f"ZZ:2019:person:{TAD}": CARL, f"ZZ:2019:person:{TOM}": JON}
 
 
-def write_extract(tmp):
+def write_extract(tmp, rows=None):
+    rows = ROWS if rows is None else rows
     x = os.path.join(tmp, "work", "extracts", "2026-11", "zz")
     os.makedirs(x)
     for t, cols in COLS.items():
         cs = cols.split(",")
         with open(os.path.join(x, t + ".tsv"), "w") as f:
             f.write("\t".join(cs) + "\n")
-            for r in ROWS.get(t, []):
+            for r in rows.get(t, []):
                 r = {"jurisdiction_id": J, "extras": "{}", **r}
                 f.write("\t".join(r.get(c, "\\N") if r.get(c) is not None else "\\N" for c in cs) + "\n")
     json.dump({"dump": "test", "month": "2026-11", "state": "zz", "jurisdiction": J, "extracted_at": "2026-11-15T00:00:00+00:00"},
@@ -88,8 +89,8 @@ def write_extract(tmp):
     return x
 
 
-def run(tmp, overrides):
-    x = write_extract(tmp)
+def run(tmp, overrides, rows=None):
+    x = write_extract(tmp, rows)
     work = os.path.join(tmp, "work")
     json.dump({"_note": "test", **overrides}, open(os.path.join(work, "name_overrides.json"), "w"))
     out = os.path.join(tmp, "out")
@@ -159,3 +160,56 @@ def test_an_entry_that_moves_nothing_is_printed(tmp_path):
     r, _ = run(str(tmp_path), {f"ZZ:2019:person:{ANN}": CARL, **SWAPS, f"ZZ:2011:person:{TOM}": JON})
     assert r.returncode == 0, r.stdout + r.stderr
     assert f"moved nothing (a wrong session or id?): ZZ:2011:person:{TOM}" in r.stdout
+
+
+# Task 80 (Utah 2024-2026): the dump ties rows printed "Peterson, Thomas W." to Karen M. Peterson, while her own rows are
+# tied right. Here: Ann Smith's own sponsorship of SB 1 ("Smith, Ann") and a row printed "Jones, Bob" both tied to Ann.
+BOB = "ocd-person/bob"
+NAMED_ROWS = {**ROWS,
+              "person": ROWS["person"] + [dict(id=BOB, name="Bob Jones", family_name="Jones", given_name="Bob")],
+              "membership": ROWS["membership"] + [dict(id="m6", start_date="2011-01-01", organization_id="house", person_id=BOB)],
+              "billsponsorship": ROWS["billsponsorship"] + [
+                  dict(id="p5", name="Jones, Bob", entity_type="person", primary="t", classification="primary", bill_id="hb1", person_id=ANN),
+                  dict(id="p6", name="Smith, Ann", entity_type="person", primary="f", classification="cosponsor", bill_id="sb1", person_id=ANN)]}
+NAMED = {f"ZZ:2019:person:{ANN}:Jones, Bob": BOB}
+
+
+def test_named_person_entry_moves_only_rows_printing_that_name(tmp_path):
+    r, out = run(str(tmp_path), NAMED, NAMED_ROWS)
+    assert r.returncode == 0, r.stdout + r.stderr
+    s19 = read(out)["2019"]
+    assert s19["sponsors"] == {"HB1": sorted([TAD, TOM, BOB]), "SB1": sorted([TOM, ANN])}
+    # Ann's vote (printed "Smith") is hers and stays
+    assert s19["votes"][ANN] == ["Yea"] and BOB not in s19["votes"]
+    assert "moved nothing" not in r.stdout
+
+
+def test_named_entry_control_without_it_the_row_stays_on_the_wrong_person(tmp_path):
+    r, out = run(str(tmp_path), {}, NAMED_ROWS)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert read(out)["2019"]["sponsors"] == {"HB1": sorted([TAD, TOM, ANN]), "SB1": sorted([TOM, ANN])}
+
+
+def test_named_entry_override_routes_lists_only_that_row(tmp_path):
+    x = write_extract(str(tmp_path), NAMED_ROWS)
+    work = os.path.join(str(tmp_path), "work")
+    json.dump({"_note": "test", **NAMED}, open(os.path.join(work, "name_overrides.json"), "w"))
+    routes = os.path.join(str(tmp_path), "routes.json")
+    r = subprocess.run([sys.executable, "-I", CONVERT, x, "--work", work, "--override-routes", routes,
+                        "--legiscan-root", os.path.join(str(tmp_path), "legiscan")],
+                       capture_output=True, text=True, env={**os.environ, "OPENSTATES_NEW_REGISTRY": "1"})
+    assert r.returncode == 0, r.stdout + r.stderr
+    j = json.load(open(routes))
+    assert j["sponsorships"] == {"p5": {"session": "2019", "from": ANN, "to": BOB, "by": "person"}}
+    assert j["votes"] == {}
+
+
+def test_named_entry_that_moves_nothing_is_printed(tmp_path):
+    r, _ = run(str(tmp_path), {f"ZZ:2019:person:{ANN}:Jones, Robert": BOB}, NAMED_ROWS)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert f"moved nothing (a wrong session or id?): ZZ:2019:person:{ANN}:Jones, Robert" in r.stdout
+
+
+def test_named_entry_with_no_name_stops_the_run(tmp_path):
+    r, _ = run(str(tmp_path), {f"ZZ:2019:person:{ANN}:": BOB}, NAMED_ROWS)
+    assert r.returncode != 0 and "no printed name after the person id" in (r.stdout + r.stderr)
