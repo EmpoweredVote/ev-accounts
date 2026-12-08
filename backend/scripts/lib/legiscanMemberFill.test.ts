@@ -53,6 +53,12 @@ describe('planMemberFill', () => {
     expect(p.sponsorFills).toEqual([]);
     expect(p.sponsorConflicts).toEqual([]);
   });
+  it('never lists the bill\'s own sponsor as its cosponsor (SD own-chamber prime set over LegiScan\'s order, task 82)', () => {
+    // LegiScan lists the person second (a cosponsor in its order), but we hold them as the bill's sponsor.
+    const p = plan([[10, bill([[20641, 2]], [])]], { 'legiscan-10': { id: 'b10', sponsor_id: ME } });
+    expect(p.cosponsors).toEqual([]);
+    expect(p.perPerson.get(ME)).toBeUndefined();
+  });
   it('creates no bill: a dataset bill missing from the database is only counted, when it names the person', () => {
     const p = plan([[10, bill([])], [12, bill([], [2])]], {});
     expect(p.votes).toEqual([]);
