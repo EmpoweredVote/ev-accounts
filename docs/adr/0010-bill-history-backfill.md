@@ -256,6 +256,13 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
      deletes or overwrites, and refuses if the added rows would change any decision on rows already held, if the merge
      has work left, or if a named person already holds LegiScan rows in the session. Control (`--control`): linked
      colleagues taken out and added back must get back exactly the rows the merge kept for them (UT 2026: 50 of 50).
+     **Sponsorships (2026-12-08, task 48):** with `--sponsors` the same run writes the named people's LegiScan
+     cosponsorships the bill does not list yet and their lead where the bill has no sponsor (`planAddOnlySponsors`). A link
+     already held is left; the bill's lead is never added as its cosponsor; a fill whose person is already a cosponsor is
+     refused. It never deletes a link or overwrites a sponsor. Control: linked colleagues' stored links must be exactly
+     LegiScan's (their own leads hidden and planned back as fills) plus the Open States links the merge added (UT 2026:
+     50 of 50). UT 2026: 238 cosponsorships and 13 leads for 46 people; Thomas W. Peterson left out (Open States links
+     his 2024–2026 sponsorships to Karen M. Peterson's person id).
    - **The weekly job's add-only mode (built 2026-12-08, task 49).** `src/lib/legiscan/addOnly.ts` decides each roll call
      of the session's LegiScan dataset; `importer.ts importAddOnly` writes the ones it allows. The job has no Open States
      dump, so it pairs against the roll calls the session **holds** (read by `session_id`, one row per roll call, every
