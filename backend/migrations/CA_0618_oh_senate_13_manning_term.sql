@@ -3,7 +3,13 @@
 -- as it is today.
 --
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-76).
--- STATUS: not applied when written.
+-- STATUS: APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (scripts/apply-migration-file.mjs; drift
+--   253 / 18 / 235 -> 252 / 17 / 235). Then LegiScan 2190 (2025-2026) filled from our bucket copy, no LegiScan query:
+--   votes 0 -> 289, 5 cosponsor rows offered, 50 primary sponsors filled. Task 87 (2026-12-08): OH 135 (2023-2024, merged,
+--   LegiScan 2033) re-run with openstates-merge.ts and the three earlier rollback files: +296 Open States votes, 31 primary
+--   sponsors (NULL -> him), 122 cosponsor links, all his and nothing else changed (rollback:
+--   .planning/research/bill-history/87/oh/). His LegiScan-only 2033 rows (--add-only 16982) are NOT filled: the 2033
+--   dataset is neither on disk nor in the legiscan-datasets bucket.
 -- Task: bill-history task 76 (.planning/todos/2026-12-08-bill-history-76-vacancy-without-departed-term.md), a follow-up of
 -- task 73 (CA_0605), which listed office d98b176d-3fe5-4535-9003-e20a547b3897 among the offices with no office_terms row.
 -- Also: the STATUS line of CA_0616 (MO) is brought up to date in this PR (its 2026 votes were filled after it merged).
