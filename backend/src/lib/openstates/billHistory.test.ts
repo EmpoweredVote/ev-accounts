@@ -447,6 +447,16 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(() => rollCallBySize('FL', 'lower', 40, 'Passage')).toThrow(/size says upper/);
   });
 
+  it('PA: committee roll calls filed under their chamber; Senate committees up to 26 voters, floor 47-51; House committees 5-37, floor 198-203', () => {
+    expect(rollCallBySize('PA', 'upper', 26, 'Committee vote (APPROPRIATIONS): Re-Reported as Committed')).toEqual({ chamber: 'upper', question: 'Senate Committee: Committee vote (APPROPRIATIONS): Re-Reported as Committed', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('PA', 'upper', 47, 'FINAL PASSAGE')).toEqual({ chamber: 'upper', question: 'Senate: FINAL PASSAGE', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('PA', 'upper', 51, 'FINAL PASSAGE')).toEqual({ chamber: 'upper', question: 'Senate: FINAL PASSAGE', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('PA', 'lower', 37, 'Committee vote (Appropriations): Re-report Bill As Committed')).toEqual({ chamber: 'lower', question: 'House Committee: Committee vote (Appropriations): Re-report Bill As Committed', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('PA', 'lower', 198, 'FINAL PASSAGE')).toEqual({ chamber: 'lower', question: 'House: FINAL PASSAGE', committee: false, chamberFromSize: false });
+    expect(() => rollCallBySize('PA', 'lower', 120, 'FINAL PASSAGE')).toThrow(/between the Senate/);
+    expect(() => rollCallBySize('PA', 'lower', 50, 'EXECUTIVE NOMINATIONS')).toThrow(/size says upper/);
+  });
+
   it('KS: floor votes only; Senate 40 seats, House 125 (2017-2018 files every roll call under the whole legislature)', () => {
     expect(rollCallBySize('KS', null, 40, 'Final Action - Passed as amended;')).toEqual({ chamber: 'upper', question: 'Senate: Final Action - Passed as amended;', committee: false, chamberFromSize: true });
     expect(rollCallBySize('KS', null, 125, 'Emergency Final Action - Passed;')).toEqual({ chamber: 'lower', question: 'House: Emergency Final Action - Passed;', committee: false, chamberFromSize: true });
