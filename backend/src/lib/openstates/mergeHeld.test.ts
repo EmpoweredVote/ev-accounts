@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { BillPlan, VotePlan } from './billHistory.js';
-import { aliasNumber, mergeBillKey, planAddOnly, planMerge, rebaseOnPriorDeletes, type LsBillRow, type LsVoteRow } from './mergeHeld.js';
+import { aliasNumber, mergeBillKey, planAddOnly, planAddOnlySponsors, planMerge, rebaseOnPriorDeletes, sponsorControl, type LsBillRow, type LsVoteRow } from './mergeHeld.js';
 
 const osBill = (id: string, number: string, extra: Partial<BillPlan> = {}): BillPlan => ({
   externalId: id, number, title: number, summary: null, rawStatus: null, statusLabel: 'x', introducedAt: null, passedAt: null,
@@ -329,5 +329,44 @@ describe('planAddOnly (people linked to LegiScan after the merge; ADR 0010 § 3a
     expect(osStoredKeys.has('ocd-v3|A')).toBe(true);
     expect(() => planAddOnly({ ...m2, priorDeleted: new Set(first.lsDeletes), osStoredKeys,
       addRows: [add('legiscan-9', 'N', { voteDate: '2025-03-09', yeaCount: 5, nayCount: 4 })] })).toThrow(/change the merge's decisions/);
+  });
+});
+
+describe('planAddOnlySponsors (LegiScan sponsorships for people linked after the merge; task 48)', () => {
+  const bills = [
+    lsBill('b1', 'HB1', { sponsorId: 'S', cosponsorIds: ['A'] }),
+    lsBill('b2', 'HB2', { sponsorId: null, cosponsorIds: [] }),
+    lsBill('b3', 'HB3', { sponsorId: 'M', cosponsorIds: [] }),
+    lsBill('b4', 'HB4', { sponsorId: null, cosponsorIds: ['N'] }),
+  ];
+  it('writes a cosponsorship the bill lacks, holds one it has, and keeps the lead out of the cosponsor list', () => {
+    const plan = planAddOnlySponsors({ lsBills: bills, cosponsors: [['b1', 'A'], ['b1', 'M'], ['b3', 'M'], ['b2', 'M'], ['b2', 'N']], sponsorFills: [['b2', 'M']] });
+    expect(plan.cosponsorAdds).toEqual([['b1', 'M'], ['b2', 'N']]);
+    expect(plan.heldCosponsor).toEqual([['b1', 'A']]);
+    expect(plan.leadNotCosponsor).toEqual([['b3', 'M'], ['b2', 'M']]);
+    expect(plan.sponsorFills).toEqual([['b2', 'M']]);
+    expect(plan.perPerson.get('M')).toEqual({ cosponsors: 1, sponsors: 1, held: 0, lead: 2, refused: 0 });
+  });
+  it('refuses a fill whose person is already a cosponsor, a fill on a bill with a sponsor, and an unknown bill', () => {
+    expect(planAddOnlySponsors({ lsBills: bills, cosponsors: [], sponsorFills: [['b4', 'N']] }).fillRefused).toEqual([['b4', 'N']]);
+    expect(() => planAddOnlySponsors({ lsBills: bills, cosponsors: [], sponsorFills: [['b1', 'M']] })).toThrow(/never overwrites/);
+    expect(() => planAddOnlySponsors({ lsBills: bills, cosponsors: [['bx', 'M']], sponsorFills: [] })).toThrow(/not a LegiScan bill/);
+    expect(() => planAddOnlySponsors({ lsBills: bills, cosponsors: [['b2', 'M'], ['b2', 'M']], sponsorFills: [] })).toThrow(/offered twice/);
+  });
+});
+
+describe('sponsorControl (task 48)', () => {
+  const lsBills = [lsBill('b1', 'HB1', { sponsorId: 'C', cosponsorIds: [] }), lsBill('b2', 'HB2', { sponsorId: 'X', cosponsorIds: ['C'] }),
+    lsBill('b3', 'HB3', { sponsorId: 'Y', cosponsorIds: ['C'] })];
+  const osBills = [osBill('o3', 'HB 3', { cosponsorIds: ['C'] })];
+  const billMatch = new Map([['o3', 'b3']]);
+  it('reproduces held links from LegiScan plus what Open States added', () => {
+    const r = sponsorControl({ pid: 'C', lsBills, osBills, billMatch, lsCosponsors: [['b2', 'C']], lsLeads: [['b1', 'C']] });
+    expect(r).toEqual({ heldCo: 2, heldLead: 1, lacking: [], unexplained: [] });
+  });
+  it('fails on a link neither source names, and on one LegiScan names that is not held', () => {
+    const r = sponsorControl({ pid: 'C', lsBills, osBills: [], billMatch, lsCosponsors: [['b2', 'C'], ['b1', 'C']], lsLeads: [] });
+    expect(r.lacking).toEqual(['cosponsor b1']);
+    expect(r.unexplained).toEqual(['cosponsor b3', 'sponsor b1']);
   });
 });

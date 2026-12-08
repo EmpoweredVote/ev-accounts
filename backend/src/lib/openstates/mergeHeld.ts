@@ -420,6 +420,91 @@ export function planAddOnly(inp: AddOnlyInput): AddOnlyPlan {
   };
 }
 
+/**
+ * Add-only SPONSORSHIPS (bill-history task 48). The vote add-only above leaves out the named people's LegiScan
+ * sponsorships: the weekly importer writes sponsors only when it creates a bill, so a person linked after the session's
+ * bills were loaded has none from LegiScan; the merge then added the Open States links it found for them. This plans the
+ * LegiScan ones the session does not hold yet, from planMemberFill's `cosponsors` and `sponsorFills` (a fill is offered
+ * only where the bill has no sponsor). Rules, in order, for a cosponsorship (bill, person):
+ *   - the bill already lists the person as a cosponsor (Open States put it there, or LegiScan did): held, not written;
+ *   - the person is the bill's sponsor, now or by a fill in this plan: not written (both importers keep the lead out of
+ *     the cosponsor list; billHistoryWrite.ts since #1979);
+ *   - otherwise written.
+ * A sponsor fill whose person is already a cosponsor of that bill is REFUSED (listed, not written): filling it would
+ * leave the lead in the cosponsor list, and add-only never deletes the link. Pure. Never deletes, never overwrites.
+ */
+export interface SponsorAddOnlyInput {
+  lsBills: LsBillRow[];
+  /** planMemberFill output for the named people: [bill row id, politician id]. */
+  cosponsors: Array<[string, string]>;
+  sponsorFills: Array<[string, string]>;
+}
+export interface SponsorAddOnlyPlan {
+  cosponsorAdds: Array<[string, string]>;
+  sponsorFills: Array<[string, string]>;
+  heldCosponsor: Array<[string, string]>;
+  leadNotCosponsor: Array<[string, string]>;
+  fillRefused: Array<[string, string]>;
+  perPerson: Map<string, { cosponsors: number; sponsors: number; held: number; lead: number; refused: number }>;
+}
+export function planAddOnlySponsors(inp: SponsorAddOnlyInput): SponsorAddOnlyPlan {
+  const bills = new Map(inp.lsBills.map((b) => [b.id, b]));
+  const out: SponsorAddOnlyPlan = { cosponsorAdds: [], sponsorFills: [], heldCosponsor: [], leadNotCosponsor: [], fillRefused: [], perPerson: new Map() };
+  const tally = (pid: string, k: 'cosponsors' | 'sponsors' | 'held' | 'lead' | 'refused') => {
+    const t = out.perPerson.get(pid) ?? { cosponsors: 0, sponsors: 0, held: 0, lead: 0, refused: 0 };
+    t[k]++; out.perPerson.set(pid, t);
+  };
+  const fillOf = new Map<string, string>();
+  for (const [bid, pid] of inp.sponsorFills) {
+    const b = bills.get(bid);
+    if (!b) throw new Error(`add-only sponsors: sponsor fill on bill ${bid}, not a LegiScan bill of the session`);
+    if (b.sponsorId) throw new Error(`add-only sponsors: sponsor fill on bill ${bid}, which has a sponsor (${b.sponsorId}); a fill never overwrites`);
+    if (fillOf.has(bid)) throw new Error(`add-only sponsors: two sponsor fills on bill ${bid}`);
+    if (b.cosponsorIds.includes(pid)) { out.fillRefused.push([bid, pid]); tally(pid, 'refused'); continue; }
+    fillOf.set(bid, pid); out.sponsorFills.push([bid, pid]); tally(pid, 'sponsors');
+  }
+  const seen = new Set<string>();
+  for (const [bid, pid] of inp.cosponsors) {
+    const b = bills.get(bid);
+    if (!b) throw new Error(`add-only sponsors: cosponsorship on bill ${bid}, not a LegiScan bill of the session`);
+    const k = `${bid}|${pid}`;
+    if (seen.has(k)) throw new Error(`add-only sponsors: cosponsorship ${k} offered twice`);
+    seen.add(k);
+    if (b.cosponsorIds.includes(pid)) { out.heldCosponsor.push([bid, pid]); tally(pid, 'held'); continue; }
+    if ((fillOf.get(bid) ?? b.sponsorId) === pid) { out.leadNotCosponsor.push([bid, pid]); tally(pid, 'lead'); continue; }
+    out.cosponsorAdds.push([bid, pid]); tally(pid, 'cosponsors');
+  }
+  return out;
+}
+
+/**
+ * The control for planAddOnlySponsors: people linked BEFORE the session's bills were loaded. Their stored links on the
+ * session's LegiScan bills must be exactly what LegiScan names (planMemberFill run for them with their own sponsor_ids
+ * hidden, so their leads come back as fills) plus what the merge added from Open States (matched bills where Open States
+ * names them, as cosponsor or as the sponsor of a bill LegiScan left without one). `lacking`: LegiScan names it, the
+ * session does not hold it. `unexplained`: the session holds it and neither source names it. Pure.
+ */
+export function sponsorControl(inp: {
+  pid: string; lsBills: LsBillRow[]; osBills: BillPlan[]; billMatch: Map<string, string>;
+  lsCosponsors: Array<[string, string]>; lsLeads: Array<[string, string]>;
+}): { heldCo: number; heldLead: number; lacking: string[]; unexplained: string[] } {
+  const { pid } = inp;
+  const expCo = new Set(inp.lsCosponsors.filter(([, p]) => p === pid).map(([b]) => b));
+  const expLead = new Set(inp.lsLeads.filter(([, p]) => p === pid).map(([b]) => b));
+  const osCo = new Set<string>(), osLead = new Set<string>();
+  for (const ob of inp.osBills) {
+    const lid = inp.billMatch.get(ob.externalId); if (!lid) continue;
+    if (ob.cosponsorIds.includes(pid)) osCo.add(lid);
+    if (ob.sponsorId === pid) osLead.add(lid);
+  }
+  const heldCo = new Set(inp.lsBills.filter((b) => b.cosponsorIds.includes(pid)).map((b) => b.id));
+  const heldLead = new Set(inp.lsBills.filter((b) => b.sponsorId === pid).map((b) => b.id));
+  const lacking = [...[...expCo].filter((b) => !heldCo.has(b)).map((b) => `cosponsor ${b}`), ...[...expLead].filter((b) => !heldLead.has(b)).map((b) => `sponsor ${b}`)];
+  const unexplained = [...[...heldCo].filter((b) => !expCo.has(b) && !osCo.has(b)).map((b) => `cosponsor ${b}`),
+    ...[...heldLead].filter((b) => !expLead.has(b) && !osLead.has(b)).map((b) => `sponsor ${b}`)];
+  return { heldCo: heldCo.size, heldLead: heldLead.size, lacking, unexplained };
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // Writer. Runs inside the caller's transaction. Changes only: new Open States bills (and their cosponsors, subjects,
 // queue rows), null LegiScan sponsor_ids it fills, missing cosponsor links, Open States vote rows, and the deletion of

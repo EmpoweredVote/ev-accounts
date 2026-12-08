@@ -45,6 +45,8 @@
  *                 CONFLICT DO NOTHING; a row already held fails the run), --rollback gets the inserted ids first, and the named
  *                 people are read back by session_id + politician_id before and after COMMIT (src/lib/openstates/mergeHeld.ts
  *                 planAddOnly). Refused while the merge itself has work left (re-run it first).
+ *   --sponsors    with --add-only / --control: plan the named people's LegiScan cosponsorships and sponsor fills instead of their
+ *                 votes (task 48; mergeHeld.ts planAddOnlySponsors, sponsorControl). Never deletes a link or overwrites a sponsor.
  *   --control <LegiScan people ids> --from-disk <datasets root>   the add-only control: people ALREADY linked are taken out of
  *                 the plan and added back from the dataset; the plan must reproduce the LegiScan rows the merge kept for them,
  *                 exactly (roll call, bill, position, date, totals, question). Never writes; exit 1 on any difference.
@@ -61,7 +63,7 @@ import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { planOpenStatesImport } from '../../src/lib/openstates/billHistory.js';
-import { planAddOnly, planMerge, rebaseOnPriorDeletes, writeMerge, type LsBillRow, type LsVoteRow } from '../../src/lib/openstates/mergeHeld.js';
+import { planAddOnly, planAddOnlySponsors, planMerge, rebaseOnPriorDeletes, sponsorControl, writeMerge, type LsBillRow, type LsVoteRow } from '../../src/lib/openstates/mergeHeld.js';
 import { diskDatasetReader, openDiskDataset } from '../../src/lib/legiscan/diskHistory.js';
 import { planMemberFill, type DbBill } from '../lib/legiscanMemberFill.js';
 import { randomUUID } from 'node:crypto';
@@ -82,6 +84,7 @@ const ignoreChamber = argv.includes('--no-chamber');
 const addOnly = arg('--add-only')?.split(',').filter(Boolean).map(Number) ?? [];
 const control = arg('--control')?.split(',').filter(Boolean).map(Number) ?? [];
 const fromDisk = arg('--from-disk');
+const sponsorsMode = argv.includes('--sponsors');
 const routesFile = arg('--override-routes');
 if (!state || !extract || !identifier) {
   console.error('usage: --state XX --extract <dir> --identifier <openstates session> [--no-chamber] [--override-routes <file>] [--out <file>] [--apply --rollback <file>]');
@@ -92,6 +95,7 @@ if ((addOnly.length || control.length) && (!fromDisk || !priorRollback.length)) 
   console.error('--add-only / --control need --from-disk <datasets root> and --prior-rollback <the merge rollback file(s)>'); process.exit(2);
 }
 if (addOnly.length && control.length) { console.error('--add-only and --control are separate runs'); process.exit(2); }
+if (sponsorsMode && !addOnly.length && !control.length) { console.error('--sponsors goes with --add-only or --control'); process.exit(2); }
 if (control.length && apply) { console.error('--control never writes'); process.exit(2); }
 if ([...addOnly, ...control].some((n) => !Number.isInteger(n) || n <= 0)) { console.error('--add-only / --control take LegiScan people ids'); process.exit(2); }
 
@@ -150,6 +154,11 @@ async function runAddOnly(c: AddOnlyCtx): Promise<number> {
   console.log(`  dataset ${disk.hash} (from disk): ${reader.billIds.length} bills, ${reader.rollCallCount} roll calls; rows for the ${people.size} named: ${addRows.length}` +
     ` (bills naming them not in the session: ${fill.billsNotInDb}; cosponsorships ${fill.cosponsors.length} and sponsor fills ${fill.sponsorFills.length} offered, not written by add-only)`);
   const pids = new Set(people.values());
+  if (sponsorsMode) {
+    const hidden = new Map([...dbBills].map(([k, b]) => [k, { ...b, sponsor_id: b.sponsor_id && pids.has(b.sponsor_id) ? null : b.sponsor_id }]));
+    const leads = control.length ? planMemberFill(bills(), () => undefined, people, hidden, c.sessionId).sponsorFills : [];
+    return runSponsors(c, people, fill.cosponsors, fill.sponsorFills, fill.sponsorConflicts, leads);
+  }
 
   if (control.length) {
     // CONTROL: people already linked (their LegiScan rows were in the merge). Take them out, plan them as added rows, and
@@ -247,6 +256,91 @@ async function runAddOnly(c: AddOnlyCtx): Promise<number> {
   const v2 = bySource((await explained(c.q, COUNT_SQL, [c.sessionId])).rows);
   if (short2.length) throw new Error(`read-back after COMMIT: people off: ${short2.join(', ')}`);
   console.log(`  read back after COMMIT (session_id, politician_id): ${JSON.stringify(v2)}; ${pids.size} people as planned`);
+  return 0;
+}
+
+// --- Add-only sponsorships (task 48): the named people's LegiScan cosponsorships and sponsor fills the session lacks.
+async function runSponsors(c: AddOnlyCtx, people: Map<number, string>, cosponsors: Array<[string, string]>, fills: Array<[string, string]>,
+  conflicts: Array<{ bill: string; legiscan: string; held: string }>, leads: Array<[string, string]>): Promise<number> {
+  const cw = loadCrosswalk().find((r) => r.state === state && r.identifier === identifier)!;
+  console.log(`${state} ${identifier} (LegiScan ${cw.legiscanSessionId}, ${c.sessionId}) — ADD-ONLY SPONSORSHIPS ${control.length ? 'CONTROL' : apply ? 'APPLY' : 'DRY RUN (nothing written)'}`);
+  console.log(`  offered for the ${people.size} named: cosponsorships ${cosponsors.length} · sponsor fills ${fills.length} · sponsor conflicts (bill has another sponsor, kept) ${conflicts.length}`);
+  for (const x of conflicts.slice(0, 20)) console.log(`    conflict ${x.bill}: LegiScan lead ${x.legiscan} · held ${x.held}`);
+  if (control.length) {
+    const billMatch = planMerge(c.merge).billMatch;
+    let bad = 0;
+    for (const [lid, pid] of people) {
+      const r = sponsorControl({ pid, lsBills: c.lsBills, osBills: c.merge.osBills, billMatch, lsCosponsors: cosponsors, lsLeads: leads });
+      const ok = !r.lacking.length && !r.unexplained.length && r.heldCo + r.heldLead > 0;
+      if (!ok) bad++;
+      console.log(`  control ${lid} ${pid}: held cosponsor ${r.heldCo} · lead ${r.heldLead} · LegiScan names (co ${cosponsors.filter(([, p]) => p === pid).length}, lead ${leads.filter(([, p]) => p === pid).length}) · lacking ${r.lacking.length} · unexplained ${r.unexplained.length} → ${ok ? 'REPRODUCED' : 'FAILED'}`);
+      for (const k of r.lacking.slice(0, 3)) console.log(`      lacking ${k}`);
+      for (const k of r.unexplained.slice(0, 3)) console.log(`      unexplained ${k}`);
+    }
+    console.log(`  CONTROL ${bad ? `FAILED for ${bad} of ${people.size}` : `PASSED: ${people.size} of ${people.size} reproduced exactly`}`);
+    return bad ? 1 : 0;
+  }
+  const plan = planAddOnlySponsors({ lsBills: c.lsBills, cosponsors, sponsorFills: fills });
+  console.log(`  cosponsorships: write ${plan.cosponsorAdds.length} · already held (Open States or LegiScan) ${plan.heldCosponsor.length} · person is the bill's lead ${plan.leadNotCosponsor.length}`);
+  console.log(`  sponsor fills: write ${plan.sponsorFills.length} · refused (person already a cosponsor) ${plan.fillRefused.length}`);
+  for (const [b, p] of plan.fillRefused) console.log(`    refused fill ${b} ${p}`);
+  const number = new Map(c.lsBills.map((b) => [b.id, b.number]));
+  for (const [lid, pid] of people) {
+    const t = plan.perPerson.get(pid) ?? { cosponsors: 0, sponsors: 0, held: 0, lead: 0, refused: 0 };
+    console.log(`    ${lid} ${pid}: cosponsor +${t.cosponsors} (held ${t.held}, lead ${t.lead}) · sponsor +${t.sponsors} (refused ${t.refused})`);
+  }
+  if (out) fs.writeFileSync(out, JSON.stringify({ state, identifier, sessionId: c.sessionId, mode: 'add-only-sponsors',
+    cosponsorAdds: plan.cosponsorAdds.map(([b, p]) => ({ bill: b, number: number.get(b), pid: p })), sponsorFills: plan.sponsorFills.map(([b, p]) => ({ bill: b, number: number.get(b), pid: p })),
+    held: plan.heldCosponsor.length, lead: plan.leadNotCosponsor.length, fillRefused: plan.fillRefused, conflicts,
+    people: Object.fromEntries([...people].map(([l, p]) => [l, { pid: p, ...plan.perPerson.get(p) }])) }, null, 1));
+  if (!apply) return 0;
+  if (!plan.cosponsorAdds.length && !plan.sponsorFills.length) { console.log('  nothing to write'); return 0; }
+
+  const coRows = plan.cosponsorAdds.map(([b, p]) => ({ id: randomUUID(), b, p }));
+  const rb = fs.openSync(rollback!, 'wx');
+  fs.writeSync(rb, [...coRows.map((r) => JSON.stringify({ op: 'insert', table: 'essentials.legislative_bill_cosponsors', id: r.id, bill_id: r.b, politician_id: r.p })),
+    ...plan.sponsorFills.map(([b, p]) => JSON.stringify({ op: 'fill', table: 'essentials.legislative_bills', id: b, column: 'sponsor_id', old: null, new: p }))].join('\n') + '\n');
+  fs.closeSync(rb);
+  console.log(`  rollback: ${coRows.length} inserted cosponsor ids and ${plan.sponsorFills.length} filled bills saved to ${rollback} (undo: delete those ids; set those sponsor_ids back to NULL)`);
+  const readBills = async (qq: Q) => new Map((await explained(qq, BILLS_SQL, [c.sessionId])).rows.map((r) => [String(r.id), { sponsor: (r.sponsor_id as string) ?? null, co: new Set((r.cosponsors as string[]) ?? []) }]));
+  const tot = (m: Map<string, { sponsor: string | null; co: Set<string> }>) => ({ co: [...m.values()].reduce((a, b) => a + b.co.size, 0), sp: [...m.values()].filter((b) => b.sponsor).length });
+  const beforeT = tot(new Map(c.lsBills.map((b) => [b.id, { sponsor: b.sponsorId, co: new Set(b.cosponsorIds) }])));
+  const verify = (m: Map<string, { sponsor: string | null; co: Set<string> }>) => {
+    const t = tot(m);
+    const miss = coRows.filter((r) => !m.get(r.b)?.co.has(r.p)).length + plan.sponsorFills.filter(([b, p]) => m.get(b)?.sponsor !== p).length;
+    if (miss || t.co !== beforeT.co + coRows.length || t.sp !== beforeT.sp + plan.sponsorFills.length) {
+      throw new Error(`read-back: ${miss} planned link(s) missing; cosponsor links ${t.co} (expected ${beforeT.co + coRows.length}); bills with a sponsor ${t.sp} (expected ${beforeT.sp + plan.sponsorFills.length})`);
+    }
+    return t;
+  };
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    const cq: Q = (sql, params) => client.query(sql, params);
+    const ins = await cq(
+      `INSERT INTO essentials.legislative_bill_cosponsors (id, bill_id, politician_id)
+       SELECT v.id, v.b, v.p FROM unnest($1::uuid[], $2::uuid[], $3::uuid[]) AS v(id, b, p)
+       ON CONFLICT (bill_id, politician_id) DO NOTHING`,
+      [coRows.map((r) => r.id), coRows.map((r) => r.b), coRows.map((r) => r.p)]);
+    if ((ins.rowCount ?? 0) !== coRows.length) throw new Error(`inserted ${ins.rowCount} of ${coRows.length} cosponsor links (one already held: add-only never overwrites)`);
+    if (plan.sponsorFills.length) {
+      const up = await cq(
+        `UPDATE essentials.legislative_bills b SET sponsor_id = v.p FROM unnest($1::uuid[], $2::uuid[]) AS v(id, p)
+          WHERE b.id = v.id AND b.sponsor_id IS NULL AND b.source = 'legiscan' AND b.session_id = $3::uuid`,
+        [plan.sponsorFills.map(([b]) => b), plan.sponsorFills.map(([, p]) => p), c.sessionId]);
+      if ((up.rowCount ?? 0) !== plan.sponsorFills.length) throw new Error(`filled ${up.rowCount} of ${plan.sponsorFills.length} sponsors`);
+    }
+    const t = verify(await readBills(cq));
+    await client.query('COMMIT');
+    console.log(`  read back before COMMIT (session_id): cosponsor links ${beforeT.co} → ${t.co} · bills with a sponsor ${beforeT.sp} → ${t.sp}`);
+  } catch (e) {
+    await client.query('ROLLBACK');
+    throw e;
+  } finally {
+    client.release();
+  }
+  const t2 = verify(await readBills(c.q));
+  console.log(`  read back after COMMIT (session_id): cosponsor links ${t2.co} · bills with a sponsor ${t2.sp}; every planned link present`);
   return 0;
 }
 
