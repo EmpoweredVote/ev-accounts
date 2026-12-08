@@ -96,10 +96,12 @@ export function diskSessionName(state: string, entry: Pick<DatasetListEntry, 'ye
 
 /**
  * A value in a LegiScan dataset that the official roll call contradicts (backend/data/bill-history/legiscan-corrections.tsv).
- * `member`: one member's position; `tally`: the roll call's official yea and nay counts.
+ * `member`: one member's position; `tally`: the roll call's official yea and nay counts; `wrong_person`: the dataset names a
+ * member the official roll call shows is someone else (MI 2021: a senator's id on two House roll calls, where the House Journal
+ * lists the representative of that name) — the row is dropped, written for nobody (a refusal: the right member's vote waits).
  */
 export interface Correction {
-  kind: 'member' | 'tally';
+  kind: 'member' | 'tally' | 'wrong_person';
   sessionId: number;
   rollCallId: number;
   peopleId: number | null;
@@ -125,16 +127,17 @@ export function parseCorrections(text: string): Correction[] {
     const where = `corrections row ${i + 2}`;
     if (f.length !== CORRECTION_HEADER.length) throw new Error(`${where}: ${f.length} fields`);
     const [kind, sid, rc, , , pid, , lsVote, offVote, , yea, nay, url] = f.map((x) => x.trim());
-    if (kind !== 'member' && kind !== 'tally') throw new Error(`${where}: kind ${kind}`);
+    if (kind !== 'member' && kind !== 'tally' && kind !== 'wrong_person') throw new Error(`${where}: kind ${kind}`);
     if (!/^\d+$/.test(sid) || !/^\d+$/.test(rc)) throw new Error(`${where}: session or roll call id`);
     if (!/^https:\/\//.test(url)) throw new Error(`${where}: an official https url is required`);
     if (kind === 'member' && (!/^\d+$/.test(pid) || !lsVote || !['Yea', 'Nay', 'Absent', 'NV'].includes(offVote))) throw new Error(`${where}: member row needs people_id, legiscan_vote and official_vote (Yea|Nay|Absent|NV)`);
+    if (kind === 'wrong_person' && (!/^\d+$/.test(pid) || !lsVote || offVote)) throw new Error(`${where}: wrong_person row needs people_id and legiscan_vote, and no official_vote`);
     if (kind === 'tally' && (!/^\d+$/.test(yea) || !/^\d+$/.test(nay))) throw new Error(`${where}: tally row needs official_yea and official_nay`);
     const key = `${kind}|${rc}|${pid}`;
     if (seen.has(key)) throw new Error(`${where}: listed twice`);
     seen.add(key);
     return {
-      kind, sessionId: Number(sid), rollCallId: Number(rc), peopleId: kind === 'member' ? Number(pid) : null, legiscanVote: lsVote,
+      kind, sessionId: Number(sid), rollCallId: Number(rc), peopleId: kind !== 'tally' ? Number(pid) : null, legiscanVote: lsVote,
       officialVote: offVote, officialYea: kind === 'tally' ? Number(yea) : null, officialNay: kind === 'tally' ? Number(nay) : null, url,
     } as Correction;
   });
@@ -161,6 +164,8 @@ export interface CorrectionCounts {
   talliesApplied: number;
   /** Planned vote rows whose yea and nay counts were set from a tally correction. */
   rowsRetallied: number;
+  /** Dataset member votes dropped by a wrong_person correction. */
+  wrongPersonDropped: number;
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -182,8 +187,9 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   if (wrongSession.length) throw new Error(`${wrongSession.length} correction(s) belong to another session`);
   const memberFix = new Map(corrections.filter((c) => c.kind === 'member').map((c) => [`${c.rollCallId}|${c.peopleId}`, c]));
   const tallyFix = new Map(corrections.filter((c) => c.kind === 'tally').map((c) => [c.rollCallId, c]));
+  const wrongFix = new Map(corrections.filter((c) => c.kind === 'wrong_person').map((c) => [`${c.rollCallId}|${c.peopleId}`, c]));
   const usedFix = new Set<Correction>();
-  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0 };
+  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0 };
   if (entry.session_id !== ds.sessionId) throw new Error(`list entry is session ${entry.session_id}, folder is ${ds.sessionId}`);
   if (entry.dataset_hash !== ds.hash) throw new Error(`${state}-${ds.sessionId}: folder hash ${ds.hash} is not the listed hash ${entry.dataset_hash}`);
 
@@ -260,6 +266,15 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
       if (tally) { usedFix.add(tally); corrected.talliesApplied++; }
       for (const mv of rc.votes ?? []) {
         const pid = Number(mv.people_id);
+        const wrong = wrongFix.get(`${rcId}|${pid}`);
+        if (wrong) {
+          if (String(mv.vote_text) !== wrong.legiscanVote) {
+            throw new Error(`correction ${rcId}/${pid}: the dataset says ${mv.vote_text}, the corrections file says ${wrong.legiscanVote}; the file is stale`);
+          }
+          usedFix.add(wrong);
+          corrected.wrongPersonDropped++;
+          continue;
+        }
         const fix = memberFix.get(`${rcId}|${pid}`);
         if (fix) {
           if (String(mv.vote_text) !== fix.legiscanVote) {

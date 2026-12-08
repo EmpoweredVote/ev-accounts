@@ -177,7 +177,9 @@ reader never has to choose between two copies of one bill or one vote.
   - A value the official roll call contradicts is corrected from it, never from the other source:
     `backend/data/bill-history/legiscan-corrections.tsv` lists each one (roll call, member, LegiScan's value, the
     official value and tally, the official PDF). The loader applies it with `--corrections` and refuses a row
-    that no longer matches its dataset or matches nothing. The rows keep `source = 'legiscan'`.
+    that no longer matches its dataset or matches nothing. The rows keep `source = 'legiscan'`. A third kind,
+    `wrong_person` (2026-12-08, disk-gaps W4), drops a member vote where LegiScan names someone the official roll call
+    shows is another member (MI 2021: a senator's id on two House roll calls); no person is swapped in.
   - ⚠ The check reaches only roll calls both sources hold. In Indiana 2017–2023, 1.3% of paired roll calls
     (34 of 2,639) carried a LegiScan error, all in the House; most LegiScan roll calls have no Open States
     twin and are unchecked.
