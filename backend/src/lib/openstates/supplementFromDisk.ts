@@ -16,7 +16,8 @@
  *   key pairs one to one, so it is not a second row of a held bill. Florida: LegiScan files a Senate committee's proposed
  *   bill that was never filed as an SB under the SB's number (`S7104` for SPB 7104, FL 2019); where the stored session holds
  *   `SPB <n>` and no `SB <n>`, that LegiScan bill is refused (`spb_shadow`, listed), and the session is refused if it
- *   carries a roll call.
+ *   carries a roll call. Pennsylvania: LegiScan holds HR 2332 (2019-2020) with no history and the title of HB 2332; a
+ *   LegiScan-only bill with no history whose title is that of a paired bill of the same number is refused (`type_shadow`).
  * Roll calls (the first rule that fits decides):
  *   listed_copy  roll-call-copies.tsv lists it as a copy.
  *   no_date      no date to pair on.
@@ -77,7 +78,7 @@ export interface SupplementDisagreement { politicianId: string; bill: string; da
 export interface SupplementPlan {
   newBills: BillPlan[];
   /** LegiScan bills with no stored twin that are not inserted (FL `spb_shadow`: the stored SPB of the same number). */
-  refusedBills: Array<{ externalId: string; number: string; reason: 'spb_shadow'; stored: string }>;
+  refusedBills: Array<{ externalId: string; number: string; reason: 'spb_shadow' | 'type_shadow'; stored: string }>;
   matchedBills: number;
   sponsors: SponsorAddOnlyPlan;
   sponsorDiffers: Array<{ billId: string; stored: string; legiscan: string }>;
@@ -91,6 +92,17 @@ export interface SupplementPlan {
     byDecision: Record<RollCallDecision, number>; refusedVotes: number;
     osHolds: number; held: number; carryRepeat: number; adds: number; addsOnPaired: number; addsWhole: number; pairedCollisionGroups: number;
   };
+}
+
+/**
+ * The dataset's years against the crosswalk row's: equal, or — a special session only — inside them. The crosswalk row
+ * keeps the Open States dump's years (billHistory.ts checks them), and a special can span the biennium there while LegiScan
+ * gives the year it sat (PA 2023-2024S1 = LegiScan 2045, "2023 Special Session #1", 2023-2023, sine die).
+ */
+export function datasetYearsFit(entry: { year_start: number; year_end?: number; special?: number }, cw: { startYear: number; endYear: number }): boolean {
+  const end = entry.year_end ?? entry.year_start;
+  if (entry.year_start === cw.startYear && end === cw.endYear) return true;
+  return entry.special === 1 && entry.year_start >= cw.startYear && end <= cw.endYear && entry.year_start <= end;
 }
 
 const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
@@ -110,15 +122,26 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   const refusedBills: SupplementPlan['refusedBills'] = [];
   const notOneToOne: string[] = [];
   const matched: Array<[BillPlan, StoredBill]> = [];
+  const pendingNew: BillPlan[] = [];
   for (const [k, ls] of lsByKey) {
     const st = storedByKey.get(k) ?? [];
     if (ls.length > 1 || st.length > 1) { if (st.length) notOneToOne.push(`${k} (stored ${st.length}, LegiScan ${ls.length})`); else if (ls.length > 1) notOneToOne.push(`${k} (LegiScan ${ls.length})`); continue; }
     const spb = state === 'FL' && !st.length ? /^S0*(\d+)$/.exec(ls[0].number.toUpperCase().replace(/\s+/g, '')) : null;
     const spbStored = spb ? storedByKey.get(mergeBillKey(state, `SPB ${spb[1]}`)) : undefined;
     if (spbStored?.length === 1) { refusedBills.push({ externalId: ls[0].externalId, number: ls[0].number, reason: 'spb_shadow', stored: spbStored[0].number }); continue; }
-    if (!st.length) { newBills.push(ls[0]); billRow.set(ls[0].externalId, { newBill: ls[0].externalId }); continue; }
+    if (!st.length) { pendingNew.push(ls[0]); continue; }
     matched.push([ls[0], st[0]]);
     billRow.set(ls[0].externalId, { storedBillId: st[0].id });
+  }
+  // `type_shadow` (PA 2019-2020 HR 2332): a LegiScan-only bill with no history whose title is a paired LegiScan bill's of
+  // the same number under another type is LegiScan's second record of that bill, not a bill of its own.
+  const digits = (num: string) => /(\d+)\s*$/.exec(num)?.[1]?.replace(/^0+/, '') ?? null;
+  const titleKey = (t: string | null | undefined) => (t ?? '').trim().replace(/\s+/g, ' ').toLowerCase();
+  for (const b of pendingNew) {
+    const twin = b.introducedAt === null && titleKey(b.title)
+      ? matched.filter(([lb]) => digits(lb.number) === digits(b.number) && titleKey(lb.title) === titleKey(b.title)) : [];
+    if (twin.length === 1) { refusedBills.push({ externalId: b.externalId, number: b.number, reason: 'type_shadow', stored: twin[0][1].number }); continue; }
+    newBills.push(b); billRow.set(b.externalId, { newBill: b.externalId });
   }
   const refusedIds = new Set(refusedBills.map((b) => b.externalId));
   const onRefused = inp.lsVotes.find((v) => refusedIds.has(v.billExternalId));
