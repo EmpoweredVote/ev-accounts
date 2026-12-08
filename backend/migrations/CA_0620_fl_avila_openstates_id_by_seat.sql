@@ -2,7 +2,8 @@
 -- ocd-person/a4a5f92e-62cf-401b-9fc6-9d9a63498d5c, paired by seat (ADR 0009).
 --
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-fl-last).
--- STATUS: written 2026-12-08; see the PR for whether it was applied.
+-- STATUS: APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (scripts/apply-migration-file.mjs, after
+--   CI on PR #2004 was green). Read back: Avila holds two id rows, legiscan 17173 and this openstates id, both 'seat'.
 -- Task: follow-up of bill-history task 74 (done/2026-12-08-bill-history-74-fl-specials-openstates-merge.md, "Left for
 -- later": the 2026-11 Open States dump ties 5,864 votes to "Bryan Ávila", and our id map has no openstates row for him,
 -- so the Open States plan skips him as "not held"). Avila's politician row and term were written by CA_0605 (task 73),

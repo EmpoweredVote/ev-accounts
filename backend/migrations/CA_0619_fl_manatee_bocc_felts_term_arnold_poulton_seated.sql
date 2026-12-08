@@ -4,7 +4,9 @@
 -- Bearden, whose term this file closes at 2026-11-16.
 --
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-fl-last).
--- STATUS: written 2026-12-08; see the PR for whether it was applied.
+-- STATUS: APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (scripts/apply-migration-file.mjs, after
+--   CI on PR #2004 was green; drift 252 / 17 / 235 -> 251 / 16 / 235). Read back: the board's 7 current holders match the
+--   county board page.
 -- Task: bill-history task 76 (.planning/todos/2026-12-08-bill-history-76-vacancy-without-departed-term.md), its one seat
 -- left undone (the state:fl claim was held when night-76 reached it). Office 3c0680a2-6420-4f63-b92a-79e321de2001 was
 -- flagged vacant from 2026-02-24 by CC_0010, with no office_terms row: the FLAGGED bucket of offices_missing_terms.
