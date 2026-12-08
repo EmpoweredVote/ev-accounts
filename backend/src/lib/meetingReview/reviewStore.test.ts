@@ -3,14 +3,14 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 vi.mock('../db.js', () => ({ pool: { query: vi.fn() } }));
 
 import { pool } from '../db.js';
-import { proposeChange, listPendingMerges, addPendingMerge, listReviews } from './reviewStore.js';
+import { proposeChange, listPendingMerges, addPendingMerge, listReviews, setRejectedSuggestion } from './reviewStore.js';
 
 const query = pool.query as unknown as ReturnType<typeof vi.fn>;
 
 const row = (over: Record<string, unknown> = {}) => ({
   meeting_id: 'm1', label: 'SPEAKER_01', status: 'proposed', speaker_status: null,
   display_name: null, politician_id: null, politician_slug: null, local_slug: null,
-  learn_voice: true, accepted_suggestion: false, proposed_by: 'a@x.org',
+  learn_voice: true, accepted_suggestion: false, rejected_suggestion: null, proposed_by: 'a@x.org',
   proposed_at: new Date('2026-01-02T03:04:05Z'), approved_by: null, approved_at: null, ...over,
 });
 
@@ -112,6 +112,31 @@ describe('proposeChange learn voice default (on-the-record#325)', () => {
     const [sql, params] = query.mock.calls[0];
     expect(sql).toContain('learn_voice = EXCLUDED.learn_voice');
     expect(params).toEqual(['m1', 'S', 'a', true]);
+  });
+});
+
+describe('setRejectedSuggestion', () => {
+  it('a new row is seeded, unreviewed, learn voice off, and carries the rejected name', async () => {
+    query.mockResolvedValue({ rows: [row({ status: 'unreviewed', rejected_suggestion: 'Jane', display_name: 'Cur' })] });
+    const r = await setRejectedSuggestion('m1', 'S', 'Jane', { displayName: 'Cur', politicianId: null });
+    const [sql, params] = query.mock.calls[0];
+    const insertPart = sql.split('ON CONFLICT')[0];
+    const cols = insertPart.slice(insertPart.indexOf('(') + 1, insertPart.indexOf(')')).split(',').map((c: string) => c.trim());
+    expect(insertPart).toContain(`'unreviewed'`);
+    expect(insertPart).not.toContain('proposed');
+    // VALUES are $1,$2 then literals for status/updated_at; column i past those maps to params[i - 2].
+    expect(params[cols.indexOf('rejected_suggestion') - 2]).toBe('Jane');
+    expect(params[cols.indexOf('display_name') - 2]).toBe('Cur');
+    expect(params[cols.indexOf('learn_voice') - 2]).toBe(false);
+    expect(r).toMatchObject({ status: 'unreviewed', rejectedSuggestion: 'Jane', displayName: 'Cur' });
+  });
+
+  it('an existing row only changes rejected_suggestion: status, approval and identity stay', async () => {
+    query.mockResolvedValue({ rows: [row({ status: 'approved', rejected_suggestion: null })] });
+    await setRejectedSuggestion('m1', 'S', null, { displayName: 'Cur' });
+    const updatePart = query.mock.calls[0][0].split('DO UPDATE')[1].split('RETURNING')[0];
+    expect(updatePart.replace(/\s+/g, ' ').trim()).toBe('SET rejected_suggestion = EXCLUDED.rejected_suggestion, updated_at = now()');
+    expect(query.mock.calls[0][1]).toContain(null);
   });
 });
 

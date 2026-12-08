@@ -54,6 +54,10 @@ const client = {
     if (/DELETE FROM meetings\.pending_merges/.test(q)) {
       merges = merges.filter((x) => x.id !== p[0]); return { rows: [] };
     }
+    if (/FROM meetings\.speakers s/.test(q) && /NOT EXISTS/.test(q)) {
+      const approved = new Set(reviews.filter((r) => r.status === 'approved').map((r) => r.label));
+      return { rows: speakers.filter((s) => !approved.has(s.label)).map((s) => ({ label: s.label })).sort((a, b) => a.label.localeCompare(b.label)) };
+    }
     if (/FROM meetings\.speaker_reviews/.test(q) && /speaker_status IS NOT NULL/.test(q)) {
       return { rows: reviews.filter((r) => r.speaker_status).map((r) => ({ label: r.label })) };
     }
@@ -285,20 +289,55 @@ describe('approveMeeting', () => {
     expect((await approveMeeting(MID, opts)).ok).toBe(false);
   });
 
-  it("gate verdict 'review' + publish without force -> GATE_BLOCKED and rolled back", async () => {
+  it("gate verdict 'review' + an unreviewed speaker + publish without force -> GATE_BLOCKED naming it, rolled back", async () => {
     meta = { gate_verdict: 'review' };
     reviews = [rev('A', { display_name: 'Jane Doe' })];
     const r = await approveMeeting(MID, { ...opts, publish: true });
-    expect(r).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'review' });
+    expect(r).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'review', unreviewedLabels: ['B'] });
     expect(calls).toContain('ROLLBACK');
     expect(speakers[0].display_name).toBe('Old A');
+    expect(reviews[0].status).toBe('proposed');
+    expect(status).toBe('draft');
   });
 
-  it('with forceGate publishes and reports forcedGate', async () => {
+  it("gate verdict 'review' + every speaker reviewed -> publishes without force, forcedGate false", async () => {
+    meta = { gate_verdict: 'review' };
+    // A is proposed now (approved in this run); B was approved in an earlier run.
+    reviews = [rev('A', { display_name: 'Jane Doe' }), rev('B', { status: 'approved', speaker_status: 'unidentified' })];
+    const r = await approveMeeting(MID, { ...opts, publish: true });
+    expect(r).toMatchObject({ ok: true, status: 'published', forcedGate: false });
+    expect(status).toBe('published');
+  });
+
+  it("gate verdict 'review': a review row still 'unreviewed' does not count", async () => {
+    meta = { gate_verdict: 'review' };
+    reviews = [rev('A', { display_name: 'Jane Doe' }), rev('B', { status: 'unreviewed' })];
+    const r = await approveMeeting(MID, { ...opts, publish: true });
+    expect(r).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'review', unreviewedLabels: ['B'] });
+    expect(status).toBe('draft');
+  });
+
+  it("gate verdict 'failed' stays blocked even when every speaker is reviewed", async () => {
+    meta = { gate_verdict: 'failed' };
+    reviews = [rev('A', { display_name: 'Jane Doe' }), rev('B', { speaker_status: 'non_speaker' })];
+    const r = await approveMeeting(MID, { ...opts, publish: true });
+    expect(r).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'failed', unreviewedLabels: [] });
+    expect(status).toBe('draft');
+  });
+
+  it("with forceGate publishes and reports forcedGate ('review' with an unreviewed speaker, and 'failed')", async () => {
     meta = { gate_verdict: 'review' };
     const r = await approveMeeting(MID, { ...opts, publish: true, forceGate: true });
     expect(r).toMatchObject({ ok: true, status: 'published', forcedGate: true });
     expect(status).toBe('published');
+    status = 'draft'; meta = { gate_verdict: 'failed' };
+    expect(await approveMeeting(MID, { ...opts, publish: true, forceGate: true })).toMatchObject({ ok: true, status: 'published', forcedGate: true });
+  });
+
+  it("forceGate on a 'review' meeting that is fully reviewed reports forcedGate false", async () => {
+    meta = { gate_verdict: 'review' };
+    reviews = [rev('A', { display_name: 'Jane Doe' }), rev('B', { speaker_status: 'unidentified' })];
+    expect(await approveMeeting(MID, { ...opts, publish: true, forceGate: true })).toMatchObject({ ok: true, forcedGate: false });
   });
 
   it('publishes on pass without forcing; no gate_verdict at all counts as pass', async () => {

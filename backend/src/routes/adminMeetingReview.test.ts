@@ -5,13 +5,14 @@ import request from 'supertest';
 const MID = '11111111-1111-1111-1111-111111111111';
 const POL = '22222222-2222-2222-2222-222222222222';
 
-const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mockListMerges, mockLog, mockIsAdmin, mockAddMerge, mockApplyMerge, mockConnect, mockClient, mockApprove } =
+const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mockSetRejected, mockListMerges, mockLog, mockIsAdmin, mockAddMerge, mockApplyMerge, mockConnect, mockClient, mockApprove } =
   vi.hoisted(() => ({
     mockQuery: vi.fn(),
     mockReadJson: vi.fn(),
     mockSignedUrl: vi.fn(),
     mockListReviews: vi.fn(),
     mockPropose: vi.fn(),
+    mockSetRejected: vi.fn(),
     mockListMerges: vi.fn(),
     mockLog: vi.fn(),
     mockIsAdmin: vi.fn(),
@@ -30,6 +31,7 @@ vi.mock('../lib/meetingReview/reviewFiles.js', () => ({
 vi.mock('../lib/meetingReview/reviewStore.js', () => ({
   listReviews: mockListReviews,
   proposeChange: mockPropose,
+  setRejectedSuggestion: mockSetRejected,
   listPendingMerges: mockListMerges,
   addPendingMerge: mockAddMerge,
 }));
@@ -93,7 +95,7 @@ function sqlRouter(sql: string, params: unknown[] = []) {
 
 const fakeReview = (label: string, o: any = {}) => ({
   meetingId: MID, label, status: 'proposed', speakerStatus: null, displayName: null, politicianId: null,
-  politicianSlug: null, localSlug: null, learnVoice: false, acceptedSuggestion: false, proposedBy: 'rev-1',
+  politicianSlug: null, localSlug: null, learnVoice: false, acceptedSuggestion: false, rejectedSuggestion: null, proposedBy: 'rev-1',
   proposedAt: null, approvedBy: null, approvedAt: null, ...o,
 });
 
@@ -120,6 +122,8 @@ beforeEach(() => {
   mockApplyMerge.mockResolvedValue({ movedSegments: 7 });
   mockAddMerge.mockImplementation(async (m: any) => ({ id: 'pm1', appliedAt: null, ...m }));
   mockPropose.mockImplementation(async (_m: string, label: string, patch: any) => fakeReview(label, patch));
+  mockSetRejected.mockImplementation(async (_m: string, label: string, rejected: string | null) =>
+    fakeReview(label, { status: 'unreviewed', rejectedSuggestion: rejected }));
 });
 
 describe('GET /:id/review', () => {
@@ -342,7 +346,7 @@ describe('mutations', () => {
     mockReadJson.mockResolvedValue({ suggestions: [{ label: 'SPEAKER_00', prefill_name: 'Jane Doe', lookup: { source: 'web', politician_id: null, local_slug: null } }] });
     const res = await request(app).post(`${base}/speakers/SPEAKER_00/accept-suggestion`);
     expect(res.status).toBe(200);
-    expect(mockPropose.mock.calls[0][2]).toMatchObject({ displayName: 'Jane Doe', acceptedSuggestion: true });
+    expect(mockPropose.mock.calls[0][2]).toMatchObject({ displayName: 'Jane Doe', acceptedSuggestion: true, rejectedSuggestion: null });
   });
 
   it('accept-suggestions accepts every suggestion', async () => {
@@ -369,6 +373,8 @@ describe('mutations', () => {
       ['mark', { status: 'non_speaker' }, 'meeting_review_mark'],
       ['learn', { learn: true }, 'meeting_review_learn'],
       ['accept-suggestion', {}, 'meeting_review_accept_suggestion'],
+      ['reject-suggestion', {}, 'meeting_review_reject_suggestion'],
+      ['unreject-suggestion', {}, 'meeting_review_unreject_suggestion'],
     ];
     for (const [path, body, action] of calls) {
       mockLog.mockClear();
@@ -376,6 +382,80 @@ describe('mutations', () => {
       expect(res.status, path).toBe(200);
       expect(mockLog).toHaveBeenCalledWith('rev-1', action, null, expect.objectContaining({ meetingId: MID, label: 'SPEAKER_00' }));
     }
+  });
+});
+
+describe('reject suggestion (on-the-record#325, follow-up 05)', () => {
+  const base = `/api/admin/meetings/${MID}/review`;
+  const janeFile = { suggestions: [{ label: 'SPEAKER_00', prefill_name: 'Jane Doe', lookup: { source: 'roster' } }] };
+
+  it('reject 422 when there is no suggestion, and nothing is written', async () => {
+    const res = await request(app).post(`${base}/speakers/SPEAKER_00/reject-suggestion`);
+    expect(res.status).toBe(422);
+    expect(mockSetRejected).not.toHaveBeenCalled();
+  });
+
+  it('reject stores the suggested name with the speaker seed, never as a proposal, and logs it', async () => {
+    mockReadJson.mockResolvedValue(janeFile);
+    const res = await request(app).post(`${base}/speakers/SPEAKER_00/reject-suggestion`);
+    expect(res.status).toBe(200);
+    expect(res.body).toMatchObject({ label: 'SPEAKER_00', rejectedSuggestion: 'Jane Doe', status: 'unreviewed' });
+    expect(mockSetRejected).toHaveBeenCalledWith(MID, 'SPEAKER_00', 'Jane Doe', expect.objectContaining({ displayName: 'Jane Doe' }));
+    expect(mockPropose).not.toHaveBeenCalled();
+    expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_reject_suggestion', null,
+      { meetingId: MID, label: 'SPEAKER_00', suggestion: 'Jane Doe' });
+  });
+
+  it('undo clears the rejection (null), even when the suggestion file is gone', async () => {
+    const res = await request(app).post(`${base}/speakers/SPEAKER_00/unreject-suggestion`);
+    expect(res.status).toBe(200);
+    expect(mockSetRejected).toHaveBeenCalledWith(MID, 'SPEAKER_00', null, expect.anything());
+    expect(mockPropose).not.toHaveBeenCalled();
+  });
+
+  it('reviewer and admin may reject; a non-reviewer gets 403 and nothing is written', async () => {
+    mockReadJson.mockResolvedValue(janeFile);
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/reject-suggestion`)).status).toBe(200);
+    mockIsAdmin.mockResolvedValue(true);
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/reject-suggestion`)).status).toBe(200);
+    mockSetRejected.mockClear();
+    reviewerImpl = (_req, res) => res.status(403).json({ error: 'no' });
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/reject-suggestion`)).status).toBe(403);
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/unreject-suggestion`)).status).toBe(403);
+    expect(mockSetRejected).not.toHaveBeenCalled();
+  });
+
+  it('reject: bad uuid 422, unknown label 404', async () => {
+    expect((await request(app).post(`/api/admin/meetings/nope/review/speakers/SPEAKER_00/reject-suggestion`)).status).toBe(422);
+    expect((await request(app).post(`${base}/speakers/SPEAKER_99/reject-suggestion`)).status).toBe(404);
+  });
+
+  it('accept-suggestions skips a rejected suggestion but takes one whose name changed since', async () => {
+    speakers = [spk('A'), spk('B'), spk('C')];
+    mockReadJson.mockResolvedValue({ suggestions: [
+      { label: 'A', prefill_name: 'Ann', lookup: { source: 'web' } },
+      { label: 'B', prefill_name: 'Bob', lookup: { source: 'web' } },
+      { label: 'C', prefill_name: 'Cy', lookup: { source: 'web' } },
+    ] });
+    mockListReviews.mockResolvedValue([
+      fakeReview('A', { rejectedSuggestion: 'Ann' }),
+      fakeReview('C', { rejectedSuggestion: 'Someone Else' }),
+    ]);
+    const res = await request(app).post(`${base}/accept-suggestions`);
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ accepted: ['B', 'C'] });
+    expect(mockPropose.mock.calls.map((c) => c[1])).toEqual(['B', 'C']);
+  });
+
+  it('GET still sends a rejected suggestion, with the rejected name on the review, so the page can offer Undo', async () => {
+    speakers = [spk('A')];
+    mockReadJson.mockImplementation(async (_id: string, f: string) => f === 'name_suggestions.json'
+      ? { suggestions: [{ label: 'A', prefill_name: 'Ann', lookup: { source: 'web' } }] } : null);
+    mockListReviews.mockResolvedValue([fakeReview('A', { rejectedSuggestion: 'Ann' })]);
+    const res = await request(app).get(base);
+    expect(res.status).toBe(200);
+    expect(res.body.speakers[0].suggestion).toMatchObject({ name: 'Ann' });
+    expect(res.body.speakers[0].review.rejectedSuggestion).toBe('Ann');
   });
 });
 
@@ -550,10 +630,10 @@ describe('approve', () => {
   });
 
   it('GATE_BLOCKED and DUPLICATE_NAMES -> 409 with the result body, no log', async () => {
-    mockApprove.mockResolvedValueOnce({ ok: false, code: 'GATE_BLOCKED', verdict: 'review' });
+    mockApprove.mockResolvedValueOnce({ ok: false, code: 'GATE_BLOCKED', verdict: 'review', unreviewedLabels: ['B'] });
     const a = await request(app).post(url).send({ publish: true });
     expect(a.status).toBe(409);
-    expect(a.body).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'review' });
+    expect(a.body).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'review', unreviewedLabels: ['B'] });
     mockApprove.mockResolvedValueOnce({ ok: false, code: 'DUPLICATE_NAMES', groups: { x: ['A', 'B'] } });
     const b = await request(app).post(url).send({ publish: false });
     expect(b.status).toBe(409);
