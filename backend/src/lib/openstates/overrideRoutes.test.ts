@@ -92,6 +92,47 @@ describe('the importer applies convert.py --override-routes', () => {
   });
 });
 
+// South Dakota (task 39): the dump marks every sponsor primary; the routes file names the lead the record gives.
+// A copy of the fixture where SB 5002 has two primary sponsors: Xavier (routed to D) and Beta.
+describe('the importer names the lead sponsor the routes file gives (leads)', () => {
+  const twoPrimaries = () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'leads-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const sp = path.join(dir, 'billsponsorship.tsv');
+    fs.writeFileSync(sp, fs.readFileSync(sp, 'utf8').replace('sp5\tBeta\tperson\tf\tcosponsor', 'sp5\tBeta\tperson\tt\tprimary'));
+    return dir;
+  };
+  const planIn = async (dir: string, routes: OverrideRoutes) => (await planOpenStatesImport({
+    state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query, routes,
+  }))[0];
+
+  it('with several primaries and no lead, no sponsor; with the lead, that member is the sponsor and the rest cosponsors', async () => {
+    const dir = twoPrimaries();
+    const none = await planIn(dir, ROUTES);
+    const sbNone = none.bills.find((b) => b.externalId === 'ocd-bill/b2')!;
+    expect(sbNone.sponsorId).toBeNull();
+    expect([...sbNone.cosponsorIds].sort()).toEqual(['pol-B', 'pol-D']);
+    const led = await planIn(dir, { ...ROUTES, leads: { sp5: { session: '2019-2020', bill: 'SB 5002' } } });
+    const sb = led.bills.find((b) => b.externalId === 'ocd-bill/b2')!;
+    expect(sb.sponsorId).toBe('pol-B');
+    expect(sb.cosponsorIds).toEqual(['pol-D']);
+    expect(led.counts.leadsFromRecord).toBe(1);
+    expect(led.counts.sponsors).toBe(none.counts.sponsors + 1);
+    expect(led.counts.cosponsors).toBe(none.counts.cosponsors - 1);
+    // a lead routed to another member by name_overrides.json is that member
+    const routedLead = await planIn(dir, { ...ROUTES, leads: { sp4: { session: '2019-2020', bill: 'SB 5002' } } });
+    expect(routedLead.bills.find((b) => b.externalId === 'ocd-bill/b2')!.sponsorId).toBe('pol-D');
+  });
+
+  it('refuses a lead that is not a primary person row, two leads on one bill, or a lead row the extract does not hold', async () => {
+    const dir = twoPrimaries();
+    await expect(planIn(dir, { ...ROUTES, leads: { sp2: { session: '2019-2020', bill: 'HB 1001' } } })).rejects.toThrow(/sp2.*primary/);
+    await expect(planIn(dir, { ...ROUTES, leads: { sp4: { session: '2019-2020', bill: 'SB 5002' }, sp5: { session: '2019-2020', bill: 'SB 5002' } } }))
+      .rejects.toThrow(/two leads|2 leads/);
+    await expect(planIn(dir, { ...ROUTES, leads: { gone: { session: '2019-2020', bill: 'SB 5002' } } })).rejects.toThrow(/gone/);
+  });
+});
+
 describe('readOverrideRoutes', () => {
   const setup = () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'routes-'));
@@ -204,6 +245,22 @@ describe('readOverrideRoutes', () => {
     const lists = perChamber(t);
     perChamber(t, { official_lists: { '2019-2020': [lists[0], { url: lists[1].url, sha256: lists[1].sha256 }] } });
     expect(() => readOverrideRoutes(t.file, 'WA', t.extract, t.overrides)).toThrow(/p9.*no member list/);
+  });
+
+  it('reads leads only with the record they came from, unchanged', () => {
+    const s = setup();
+    const rec = path.join(path.dirname(s.file), '2019-2020.json');
+    fs.writeFileSync(rec, '{"sponsors":{}}');
+    const sha = crypto.createHash('sha256').update(fs.readFileSync(rec)).digest('hex');
+    const leads = { sp5: { session: '2019-2020', bill: 'SB 5002' } };
+    s.write({ leads, record_files: { '2019-2020': { path: rec, sha256: sha } } });
+    expect(readOverrideRoutes(s.file, 'WA', s.extract, s.overrides).leads).toEqual(leads);
+    fs.appendFileSync(rec, ' ');
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/record for 2019-2020.*changed/);
+    fs.rmSync(rec);
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/record for 2019-2020.*missing/);
+    s.write({ leads });
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/sp5.*no record/);
   });
 
   it('refuses a file written for another extract or state', () => {

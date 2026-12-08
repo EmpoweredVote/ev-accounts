@@ -3,7 +3,7 @@
  *
  *   npx tsx scripts/bill-history/openstates-import.ts --state WA --extract <dir> \
  *     [--sessions 2017-2018,2019-2020 | before-legiscan] [--dry-run] [--json <out.json>] [--crosscheck <dir>]
- *     [--include-held] [--emit <dir>] [--apply | --subjects-only]
+ *     [--include-held] [--emit <dir>] [--apply | --subjects-only] [--only-people <ids> | --bills-only]
  *
  *   --extract     one state's extract of the monthly dump (scripts/stage5/openstates/extract.py writes
  *                 <work dir>/extracts/<YYYY-MM>/<st>/). Open States' own ids are read from it.
@@ -27,10 +27,15 @@
  *                 whose trusted Open States id was added after the session was loaded (task 3.5: a record follows the
  *                 official). The read-back still compares the session's totals with the FULL plan, so it passes only
  *                 when the stored rows plus these people's rows make the whole session.
+ *   --bills-only  as --only-people with no one: upsert every bill (setting its primary sponsor; a stored cosponsor link
+ *                 of that sponsor is dropped, billHistoryWrite.ts), write no member vote or cosponsorship. For a sponsor
+ *                 fix on a loaded session (South Dakota leads, task 39). The read-back compares with the full plan.
  *   --override-routes  the file `convert.py --override-routes <file>` wrote for this extract (task ID-8 step 6): the
  *                 rows name_overrides.json moves are kept under the member it names (by the id map, like any row).
  *                 Refused unless written for this extract and the work folder's name_overrides.json bytes (the work
  *                 folder holds extracts/: three levels above --extract). Without it those rows are skipped, as before.
+ *                 South Dakota: the file also names each bill's lead sponsor from the legislature's record (`leads`,
+ *                 task 39), so a run without it plans no lead and writes sponsor_id NULL over the stored lead.
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *
@@ -76,9 +81,12 @@ if (apply && subjectsOnly) {
   process.exit(2);
 }
 const emitDir = arg('--emit');
-const onlyPeople = arg('--only-people') ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
+const billsOnly = argv.includes('--bills-only');
+if (billsOnly && arg('--only-people')) { console.error('--bills-only and --only-people are separate runs.'); process.exit(2); }
+// --bills-only = --only-people with no one: every bill is upserted (its sponsor set), no member vote or cosponsorship written.
+const onlyPeople = billsOnly ? new Set<string>() : arg('--only-people') ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
 if (onlyPeople && (includeHeld || emitDir)) {
-  console.error('--only-people is for writing a load; it is refused with --include-held and --emit.');
+  console.error('--only-people / --bills-only is for writing a load; it is refused with --include-held and --emit.');
   process.exit(2);
 }
 
@@ -141,6 +149,7 @@ for (const p of plans) {
   if (routesFile) console.log(`  linked by the legislature's member list (votes with no person id): member votes ${n(c.officialListVotes)}`);
   console.log(`  sponsorships skipped: not held ${n(ss.not_held)} · name row only ${n(ss.name_only)} · one id on two people ${n(ss.two_people)} · no person id ${n(ss.no_person_id)} · committee sponsor ${n(ss.organization)}`);
   console.log(`  roll calls left out: no held voter ${n(c.rollCallsNoHeldVoter)} · no bill ${n(c.rollCallsNoBill)} · bill in another session ${n(c.rollCallsOtherSession)} · bills with several primary sponsors ${n(c.billsSeveralPrimaries)}`);
+  if (c.leadsFromRecord) console.log(`  lead sponsor named by the routes file (the legislature's record): ${n(c.leadsFromRecord)} bills`);
   if (c.rollCallsCarryRepeat || c.rollCallsBeforeTerm) console.log(`  carry-over (CARRY_OVER_STATES): first-year roll calls the previous session holds, left out ${n(c.rollCallsCarryRepeat)} · dated before the term, left out ${n(c.rollCallsBeforeTerm)}`);
   if (c.rollCallsCommittee || c.rollCallsChamberFromSize) console.log(`  size rule (SIZE_RULES): committee roll calls ${n(c.rollCallsCommittee)} · floor roll calls given a chamber by size ${n(c.rollCallsChamberFromSize)}`);
   const x = cc.get(p.identifier);
@@ -187,7 +196,7 @@ async function applyPlans(): Promise<boolean> {
       const w = await writeSessionPlan((sql, params) => client.query(sql, params), p);
       await client.query('COMMIT');
       sessionId = w.sessionId;
-      console.log(`\nAPPLIED ${p.identifier} (session ${w.sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: bills ${n(w.bills)} · sponsors ${n(w.sponsors)} · cosponsors inserted ${n(w.cosponsorsInserted)} · member votes ${n(w.votes)} · subjects +${n(w.subjectsAdded)} −${n(w.subjectsRemoved)} · newly queued ${n(w.queued)}`);
+      console.log(`\nAPPLIED ${p.identifier} (session ${w.sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: bills ${n(w.bills)} · sponsors ${n(w.sponsors)} · cosponsors inserted ${n(w.cosponsorsInserted)} · cosponsor links of the sponsor dropped ${n(w.cosponsorsDroppedAsSponsor)} · member votes ${n(w.votes)} · subjects +${n(w.subjectsAdded)} −${n(w.subjectsRemoved)} · newly queued ${n(w.queued)}`);
     } catch (err) {
       await client.query('ROLLBACK').catch(() => {});
       console.error(`\nFAILED ${p.identifier}, rolled back: ${(err as Error).message}`);

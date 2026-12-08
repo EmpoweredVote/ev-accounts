@@ -15,6 +15,11 @@
  * names each list it read by path and sha256; the list is re-read here and the file refused when it is gone or changed.
  * A session has one list (South Dakota: an object) or one per chamber (Hawaii, Minnesota; Colorado's one list for both
  * chambers: an array). Every list named is checked.
+ *
+ * `leads` (South Dakota, task 39): the dump marks every SD sponsor primary, so the importer can name no lead sponsor.
+ * convert.py sd_lead_row names, by sponsorship row id, the prime sponsor the bill's introduced text names (the record's
+ * `sponsors` in supplements/SD/<session>.json), for bills with several primary sponsors only. The file names each
+ * supplement by path and sha256 (`record_files`); it is re-read here and the file refused when it is gone or changed.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -36,10 +41,20 @@ export interface OverrideRoute {
   rule?: 'label' | 'first_name' | 'surname' | 'surname_initials';
 }
 
-/** Row id → route. `votes` are personvote ids; `sponsorships` billsponsorship ids. */
+/** South Dakota (task 39): the dump's sponsorship row of a bill's lead sponsor, as the legislature's record names it
+ *  (convert.py sd_lead_row). The dump marks every SD sponsor primary, so without it the importer names no lead. */
+export interface LeadRoute {
+  /** The Open States session identifier of the row. */
+  session: string;
+  /** The bill's number, as the dump prints it (for reading the file; the row id is the key). */
+  bill: string;
+}
+
+/** Row id → route. `votes` are personvote ids; `sponsorships` and `leads` billsponsorship ids. */
 export interface OverrideRoutes {
   votes: Record<string, OverrideRoute>;
   sponsorships: Record<string, OverrideRoute>;
+  leads?: Record<string, LeadRoute>;
 }
 
 /** Read and check a routes file. Throws on another state, another extract or other name_overrides.json bytes. */
@@ -71,5 +86,15 @@ export function readOverrideRoutes(file: string, state: string, extractDir: stri
     if (!l.path || !fs.existsSync(l.path)) throw new Error(`${file}: the member list for ${session} (${l.url}) is missing at ${l.path}. Re-run convert.py --override-routes.`);
     if (sha256File(l.path) !== l.sha256) throw new Error(`${file}: the member list for ${session} (${l.path}) changed since the file was written. Re-run convert.py --override-routes.`);
   }
-  return { votes: j.votes ?? {}, sponsorships: j.sponsorships ?? {} };
+  // Leads come from the legislature's record (a supplement file per session), named by path and sha256 like the lists.
+  const leads = (j.leads ?? {}) as Record<string, LeadRoute>;
+  const records = (j.record_files ?? {}) as Record<string, ListFile>;
+  for (const [rowId, l] of Object.entries(leads)) {
+    if (!records[l.session]) throw new Error(`${file}: sponsorship row ${rowId} is a lead of ${l.session}, but the file names no record for ${l.session}.`);
+  }
+  for (const [session, r] of Object.entries(records)) {
+    if (!r.path || !fs.existsSync(r.path)) throw new Error(`${file}: the record for ${session} is missing at ${r.path}. Re-run convert.py --override-routes.`);
+    if (sha256File(r.path) !== r.sha256) throw new Error(`${file}: the record for ${session} (${r.path}) changed since the file was written. Re-run convert.py --override-routes.`);
+  }
+  return { votes: j.votes ?? {}, sponsorships: j.sponsorships ?? {}, leads };
 }
