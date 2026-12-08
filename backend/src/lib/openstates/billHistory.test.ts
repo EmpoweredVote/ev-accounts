@@ -861,6 +861,8 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'KY 2024RS upper ec846db3>42b259db',
       'KY 2024RS upper 66619aa2>6aa07729',
       'KY 2024RS upper 716d7b2c>64af8584',
+      'NC 2019 lower 10ce1e75>2e4190b3', // 4.x NC: House "Clark" is Rep. Christy Clark, not Sen. Ben Clark
+      'NC 2019 lower 943ef692>4c3a1120', // and House "Hunt" is Rep. Rachel Hunt, not former Sen. Neal Hunt
       'MI 2021-2022 upper cbfd5eae>f5052714',
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';

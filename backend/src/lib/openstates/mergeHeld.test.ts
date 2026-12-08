@@ -44,6 +44,11 @@ describe('aliasNumber', () => {
     expect(aliasNumber('FL', 'SPB 7070')).toBe('SPB 7070'); // a proposed bill: no LegiScan twin, left alone
     expect(aliasNumber('FL', 'H0001')).toBe('H1');
     expect(aliasNumber('GA', 'HJR 1F')).toBe('HJR 1F');
+    // NC (task 4.x NC): one number series per chamber; LegiScan prints H1 / S12 for every kind (HB 1, HR 778, SJR 12).
+    expect(mergeBillKey('NC', 'HB 1')).toBe(mergeBillKey('NC', 'H1'));
+    expect(mergeBillKey('NC', 'HR 778')).toBe(mergeBillKey('NC', 'H778'));
+    expect(mergeBillKey('NC', 'SJR 12')).toBe(mergeBillKey('NC', 'S12'));
+    expect(mergeBillKey('NC', 'HB 1')).not.toBe(mergeBillKey('NC', 'S1'));
   });
 });
 

@@ -21,6 +21,10 @@
 # Wilson) to Rep. Nick Wilson. The legislature's vote_history.pdf prints each chamber's roll call under its own heading with
 # bare surnames: one Nemes, Meredith, Smith, Thomas, Williams, Wilson in each chamber's list (24RS HB 264; 21RS SB 131).
 # Copies with sha256 in .planning/research/bill-history/4-ky/pages/.
+# NC 2019 (task 4.x NC, p4 run): the dump ties the House's bare "Clark" (Rep. Christy Clark, HD-98) to Sen. Ben Clark (10ce1e75)
+# and the House's bare "Hunt" (Rep. Rachel Hunt, HD-103) to former Sen. Neal Hunt (943ef692, Senate to 2014) on every House roll
+# call of 2019-2020. ncleg.gov's roll-call transcripts print one "Clark" and one "Hunt" among the House members (2019 H RC 116) and
+# Ben Clark among the senators (2019 S RC 696). Copies with sha256 in .planning/research/bill-history/4-nc/pages/.
 # MI 2021-2022 (task 4.x MI, p4 run): the dump ties the Senate's "Hertel" (Sen. Curtis Hertel Jr., SD-23) to Rep. Kevin Hertel
 # (House 2017-2022, Senate from 2023) on all 818 Senate roll calls. The Journals print one Hertel per chamber: Senate Journal
 # 2021-11-30 (No. 93) roll call 450 lists Hertel among the senators; House Journal 2021-12-01 (No. 97) roll call 566 lists
@@ -43,4 +47,6 @@ KY	2024RS	upper	ocd-person/5764151d-bf80-422b-bc46-93ac2be910cc	ocd-person/209d5
 KY	2024RS	upper	ocd-person/ec846db3-c75b-4460-ba72-3e2b3fd9e04d	ocd-person/42b259db-9ddb-4588-a463-b1a38c944c66	https://apps.legislature.ky.gov/record/24RS/hb264/vote_history.pdf	2026-12-08	Senate roll calls list one Thomas (HB 264 Senate passage: Thomas among the senators); a representative never votes on the Senate floor
 KY	2024RS	upper	ocd-person/66619aa2-a521-4318-b5d7-b4c36954b43d	ocd-person/6aa07729-a16f-4465-a605-7afbbe982882	https://apps.legislature.ky.gov/record/24RS/hb264/vote_history.pdf	2026-12-08	Senate roll calls list one Williams (HB 264 Senate passage: Williams among the senators); a representative never votes on the Senate floor
 KY	2024RS	upper	ocd-person/716d7b2c-0576-4bf8-b5a9-b6fa2c1f8024	ocd-person/64af8584-1675-47fd-acfb-1cec59dfdda5	https://apps.legislature.ky.gov/record/24RS/hb264/vote_history.pdf	2026-12-08	Senate roll calls list one Wilson (HB 264 Senate passage: Wilson among the senators); a representative never votes on the Senate floor
+NC	2019	lower	ocd-person/10ce1e75-1759-4304-9e9a-02141d852c31	ocd-person/2e4190b3-2137-4324-bf67-5e1774818618	https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2019/H/116	2026-12-08	House roll calls list one Clark (Rep. Christy Clark, HD-98); Sen. Ben Clark votes on the Senate's (2019 S RC 696); a senator never votes on the House floor
+NC	2019	lower	ocd-person/943ef692-0666-4cfc-b315-bc97ef4404fb	ocd-person/4c3a1120-2dd5-4fbe-a084-e64894e57163	https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2019/H/116	2026-12-08	House roll calls list one Hunt (Rep. Rachel Hunt, HD-103); Neal Hunt left the Senate in 2014
 MI	2021-2022	upper	ocd-person/cbfd5eae-d312-4498-a988-bcb52883f637	ocd-person/f5052714-1b9e-4e69-bc40-b02bfff33e71	https://www.legislature.mi.gov/documents/2021-2022/Journal/Senate/htm/2021-SJ-11-30-093.htm	2026-12-08	Senate roll calls list one Hertel (Sen. Curtis Hertel Jr.): RC 450 HB 4257 2021-11-30 nay, RC 451 HB 4921 yea; Rep. Kevin Hertel votes the same days on the House floor (House Journal 2021-12-01 RC 566); a representative never votes on the Senate floor

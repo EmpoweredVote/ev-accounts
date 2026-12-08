@@ -59,6 +59,13 @@ export function aliasNumber(state: string, number: string): string {
     const m = number.toUpperCase().replace(/\s+/g, '').match(/^([A-Z]+)(\d+)-\d+$/);
     if (m) return `${m[1]}${m[2]}A`;
   }
+  if (state === 'NC') {
+    // North Carolina numbers every House measure in one series and every Senate measure in another (HB 1, HJR 2, HR 778 never
+    // share a number); LegiScan prints H1 / S12 for each kind. Measured on the 2026-11 dump 2015-2025: no two bills of one
+    // session fold to the same key, except one pair in 2023 (task 4.x NC; 2023 stays LegiScan).
+    const m = number.toUpperCase().replace(/\s+/g, '').match(/^([HS])(?:B|R|JR|CR)?0*(\d+)$/);
+    if (m) return `${m[1]}${m[2]}`;
+  }
   if (state === 'CO') {
     const m = number.toUpperCase().replace(/\s+/g, '').match(/^([A-Z]+)\d{2}-(\d+)$/);
     if (m) return `${m[1]}${m[2]}`;
