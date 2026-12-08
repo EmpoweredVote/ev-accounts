@@ -458,7 +458,10 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   person through the labels file's full-name rule, not through this one (two Open States records the id map gives
   one politician count as one person). § 4's gate cannot be used here: it accepts no full-name (`ms_rule`) label, so
   it compares nothing. A trade of two linked people on one paired roll call must stop the check, and a member list
-  of another session or year must stop `--override-routes`.
+  of another session or year must stop `--override-routes`. Hawaii's links are almost all on committee votes, which
+  no record prints by full name, so no roll call pairs there; Hawaii is checked instead against Open States' own
+  links of the same label, chamber and session (`check_official_list_own_links.py`: its linker does not use the
+  list), where it holds them, and the cross-session print for the rest. A trade of two labels' people must stop it.
 - **Controls for these links (ruled 2026-12-07).** Each `--override-routes` run prints, per linked label, Open
   States' own link of the same label in other sessions; a difference is printed for a person to read, not refused
   (South Dakota's "Nelson" is Stace Nelson in 2017–2019 and Kameron or Lauren Nelson later: the list is right, a
