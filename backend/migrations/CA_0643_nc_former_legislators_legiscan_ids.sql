@@ -1,5 +1,8 @@
 -- CA_0643_nc_former_legislators_legiscan_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (bill-history disk-gaps run, W6 NC).
+-- APPLIED to prod 2026-12-08 under Chris's blanket permission for the disk-gaps run (apply-migration-file.mjs; 6 inserted,
+-- 1 upgraded). Then the NC supplement from disk (PR #2051): the session totals rose by 10,747 member votes with these ids over the six sessions
+-- (dry run before 130,851 votes, after 141,598).
 --
 -- =============================================================================
 -- CA_0643: LegiScan person ids for seven former North Carolina legislators who now hold an office we track
