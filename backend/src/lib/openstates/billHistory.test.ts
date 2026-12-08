@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { localDay, pgArray, planOpenStatesImport, rollCallBySize, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { carryOverVerdict, localDay, pgArray, planOpenStatesImport, rollCallBySize, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
 import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
@@ -73,6 +73,8 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       overrideRoutes: { votes: 0, sponsorships: 0 },
       rollCallsCommittee: 0,
       rollCallsChamberFromSize: 0,
+      rollCallsCarryRepeat: 0,
+      rollCallsBeforeTerm: 0,
     });
     expect(p.unmatched).toEqual([
       { personId: 'ocd-person/X', name: 'Xavier', reason: 'not_held', votes: 1, sponsorships: 2 },
@@ -328,6 +330,15 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(rollCallBySize('CO', 'lower', 11, 'Refer to Appropriations')).toEqual({ chamber: null, question: 'Committee: Refer to Appropriations', committee: true, chamberFromSize: false });
     expect(() => rollCallBySize('CO', 'lower', 50, 'Third Reading')).toThrow(/between/);
   });
+  it('HI: 20 voters or fewer is a committee vote named for its chamber (2017 files them under the whole legislature); Senate 25 seats, House 51', () => {
+    expect(rollCallBySize('HI', 'lower', 13, 'The committees on FIN recommend that the measure be PASSED, UNAMENDED.'))
+      .toEqual({ chamber: 'lower', question: 'House Committee: The committees on FIN recommend that the measure be PASSED, UNAMENDED.', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('HI', 'upper', 20, 'm')).toEqual({ chamber: 'upper', question: 'Senate Committee: m', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('HI', null, 5, 'm')).toEqual({ chamber: null, question: 'Committee: m', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('HI', 'upper', 25, 'Third Reading')).toEqual({ chamber: 'upper', question: 'Senate: Third Reading', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('HI', 'lower', 26, 'Third Reading')).toEqual({ chamber: 'lower', question: 'House: Third Reading', committee: false, chamberFromSize: false });
+    expect(() => rollCallBySize('HI', 'upper', 51, 'Third Reading')).toThrow(/size says lower/);
+  });
   it('the planner applies it by every voter the dump lists, held or not (the fixture roll call has 5 voters)', async () => {
     const cw = parseCrosswalk([HEADER, 'SD\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t'].join('\n'));
     const [sd] = await planOpenStatesImport({ state: 'SD', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: cw, query: fakeQuery([]).query });
@@ -525,5 +536,64 @@ describe('planOpenStatesImport: an incomplete listing of one roll call (decision
 
   it('refuses "copy" for the pair: they are not identical', async () => {
     await expect(run(partialExtract(), FILE([row('ocd-vote/part', 'ocd-vote/full', 'copy')]))).rejects.toThrow(/not the same roll call/);
+  });
+});
+
+/**
+ * Hawaii (task 40 HI, 2026-12-07): a bill lives for the two-year term, and Open States lists each bill carried into the
+ * second year again in the even-year session, with its first-year roll calls under new ids (2018 repeats all 2,405
+ * roll calls of 2017 it holds). A first-year roll call the odd-year session also holds (bill, date, motion) is left out of
+ * the even year; one dated before the term (2021 HB 179, 2017-02-03) is left out as a bad date (Chris, 2026-12-07).
+ */
+describe('carry-over (HI: the second year repeats the first year\'s roll calls)', () => {
+  it('carryOverVerdict: the year before is a repeat only when the earlier session holds it; earlier is before the term', () => {
+    const prev = new Set(['SB 10|2017-02-03|The committee on WAM recommends']);
+    expect(carryOverVerdict(2018, '2018-02-01', 'x', prev)).toBe('keep');
+    expect(carryOverVerdict(2018, '2017-02-03', 'SB 10|2017-02-03|The committee on WAM recommends', prev)).toBe('repeat');
+    expect(carryOverVerdict(2018, '2017-03-01', 'SB 10|2017-03-01|Other', prev)).toBe('keep');
+    expect(carryOverVerdict(2021, '2017-02-03', 'HB 179|2017-02-03|m', prev)).toBe('before_term');
+    expect(carryOverVerdict(2018, null, 'x', prev)).toBe('keep');
+  });
+
+  function hiExtract(repeatMotion: string) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-carry-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const w = (f: string, lines: string[]) => fs.writeFileSync(path.join(dir, `${f}.tsv`), lines.join('\n') + '\n');
+    w('legislativesession', ['id\tidentifier\tname\tclassification\tstart_date\tend_date\tjurisdiction_id\tactive',
+      's17\t2017 Regular Session\t2017 Regular Session\t\t2017-01-18\t2017-05-04\tocd-jurisdiction/country:us/state:hi/government\tf',
+      's18\t2018 Regular Session\t2018 Regular Session\t\t2018-01-17\t2018-05-03\tocd-jurisdiction/country:us/state:hi/government\tf']);
+    const bill = (id: string, num: string, sess: string) => `x\t${id}\t${num}\tA bill.\t{bill}\t{}\t${sess}\t2017-01-20\t2018-04-10\tx\t\\N`;
+    w('bill', ['created_at\tid\tidentifier\ttitle\tclassification\tsubject\tlegislative_session_id\tfirst_action_date\tlatest_action_date\tlatest_action_description\tlatest_passage_date',
+      bill('b17', 'SB 10', 's17'), bill('b18', 'SB 10', 's18'), bill('h18', 'HB 5', 's18')]);
+    const ev = (id: string, motion: string, date: string, billId: string, sess: string) => `.\t${id}\t\t${motion}\t{}\t${date}\tpass\t${billId}\t\\N\t${sess}\tocd-organization/house`;
+    const events = [
+      ev('e17', 'The committee on WAM recommends', '2017-02-03', 'b17', 's17'),
+      ev('rep', repeatMotion, '2017-02-03', 'b18', 's18'),       // the 2017 roll call again, under a new id
+      ev('unm', 'The committee on JDC recommends', '2017-03-01', 'b18', 's18'), // first-year, but not in the 2017 session
+      ev('old', 'The committee on EDN recommends', '2016-02-01', 'h18', 's18'), // before the term
+      ev('own', 'The committee on FIN recommends', '2018-02-01', 'h18', 's18'),
+    ];
+    w('voteevent', ['created_at\tid\tidentifier\tmotion_text\tmotion_classification\tstart_date\tresult\tbill_id\tbill_action_id\tlegislative_session_id\torganization_id', ...events]);
+    const ids = ['e17', 'rep', 'unm', 'old', 'own'];
+    w('votecount', ['id\toption\tvalue\tvote_event_id', ...ids.map((v) => `${v}c\tyes\t1\t${v}`)]);
+    w('personvote', ['id\toption\tvoter_name\tnote\tvote_event_id\tvoter_id', ...ids.map((v) => `${v}p\tyes\tAlpha\t\t${v}\tocd-person/A`)]);
+    return dir;
+  }
+  const CW = parseCrosswalk([HEADER, 'HI\t2017 Regular Session\tprimary\t2017\t2017\tnone\topenstates\t', 'HI\t2018 Regular Session\tprimary\t2018\t2018\tnone\topenstates\t'].join('\n'));
+  const run = (dir: string) => planOpenStatesImport({ state: 'HI', extractDir: dir, sessions: ['2018 Regular Session'], crosswalk: CW, query: fakeQuery([]).query });
+
+  it('leaves out of the even year the roll call the odd-year session holds (read from the dump, not planned), and the one before the term', async () => {
+    const [p] = await run(hiExtract('The committee  on WAM recommends')); // spacing differs, as in the dump
+    expect(p.votes.map((v) => v.externalVoteId).sort()).toEqual(['own', 'unm']);
+    expect(p.counts.rollCallsCarryRepeat).toBe(1);
+    expect(p.counts.rollCallsBeforeTerm).toBe(1);
+    expect(p.counts.rollCalls).toBe(2);
+    expect(p.counts.bills).toBe(2); // the carried bill is kept as the session's own bill row, as LegiScan does
+  });
+
+  it('positive control: with another motion the first-year roll call is not a repeat, and it is kept', async () => {
+    const [p] = await run(hiExtract('The committee on WAM recommends, as amended'));
+    expect(p.votes.map((v) => v.externalVoteId).sort()).toEqual(['own', 'rep', 'unm']);
+    expect(p.counts.rollCallsCarryRepeat).toBe(0);
   });
 });
