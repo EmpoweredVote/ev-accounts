@@ -21,6 +21,12 @@
  *   South Carolina: LegiScan holds S1579 (2019-2020) with the summary and introduction date of S 1079, a number the
  *   legislature never used that session; a LegiScan-only bill with the summary and introduction date of exactly one paired
  *   bill of the same type is refused (`summary_shadow`).
+ *   Virginia: LegiScan's 2017 dataset carries 242 bills of the 2016 session (introduced 2015-2016, every roll call 2016), which
+ *   pair nothing because a biennium's bills share one number series; a LegiScan-only bill introduced before the crosswalk row's
+ *   first year and before the earliest paired bill's introduction (so not one of this session's prefiled bills) is refused with
+ *   all its roll calls (`prior_session`, listed): it is the earlier session's.
+ *   With --carry-over (VA's second-year datasets repeat the first year's roll calls on carried bills under new ids), every
+ *   LegiScan roll call dated before the first year is refused whole (`prior_session`): the previous session's own run offers it.
  * Roll calls (the first rule that fits decides):
  *   listed_copy  roll-call-copies.tsv lists it as a copy.
  *   no_date      no date to pair on.
@@ -46,7 +52,7 @@
  */
 import type { BillPlan, SessionPlan, VotePlan } from './billHistory.js';
 import { writeSubjectsAndQueue } from './billHistoryWrite.js';
-import { lsChamber, mergeBillKey, planAddOnlySponsors, questionSansRc, type LsBillRow, type SponsorAddOnlyPlan } from './mergeHeld.js';
+import { aliasNumber, lsChamber, mergeBillKey, planAddOnlySponsors, questionSansRc, type LsBillRow, type SponsorAddOnlyPlan } from './mergeHeld.js';
 import { coarse, disagreementCount, groupRollCalls, pairRollCalls, type Chamber, type RollCall } from './rollCallPairing.js';
 import { isCarryRepeat, type CarryOverFilter } from '../legiscan/carryOver.js';
 
@@ -56,8 +62,8 @@ export interface StoredVote {
   yeaCount: number; nayCount: number; voteQuestion: string; source: string;
 }
 
-export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'os_holds' | 'members_missing' | 'held' | 'carry_repeat';
-export type RollCallDecision = 'write' | 'supplement' | 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree';
+export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'os_holds' | 'members_missing' | 'held' | 'carry_repeat' | 'prior_session';
+export type RollCallDecision = 'write' | 'supplement' | 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'prior_session';
 
 export interface SupplementInput {
   state: string;
@@ -74,6 +80,10 @@ export interface SupplementInput {
   lsReal?: ReadonlySet<string>;
   /** Carry-over states (CARRY_OVER_STATES): the previous session's held member votes. */
   carry?: CarryOverFilter;
+  /** The crosswalk row's first year: a LegiScan-only bill introduced before it belongs to an earlier session (`prior_session`). */
+  firstYear?: number;
+  /** --carry-over (VA): a LegiScan roll call dated before `firstYear` repeats the previous session's and is refused whole. */
+  refuseBeforeFirstYear?: boolean;
   /** CONTROL ONLY: rules switched off, to watch the control fail. Never set on a real run (the script refuses --apply). */
   disable?: ReadonlySet<SupplementRule>;
 }
@@ -84,7 +94,7 @@ export interface SupplementDisagreement { politicianId: string; bill: string; da
 export interface SupplementPlan {
   newBills: BillPlan[];
   /** LegiScan bills with no stored twin that are not inserted (FL `spb_shadow`: the stored SPB of the same number). */
-  refusedBills: Array<{ externalId: string; number: string; reason: 'spb_shadow' | 'type_shadow' | 'summary_shadow'; stored: string }>;
+  refusedBills: Array<{ externalId: string; number: string; reason: 'spb_shadow' | 'type_shadow' | 'summary_shadow' | 'prior_session'; stored: string }>;
   matchedBills: number;
   sponsors: SponsorAddOnlyPlan;
   sponsorDiffers: Array<{ billId: string; stored: string; legiscan: string }>;
@@ -152,7 +162,16 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   const digits = (num: string) => /(\d+)\s*$/.exec(num)?.[1]?.replace(/^0+/, '') ?? null;
   const titleKey = (t: string | null | undefined) => (t ?? '').trim().replace(/\s+/g, ' ').toLowerCase();
   const typeOf = (num: string) => num.toUpperCase().replace(/[\s\d]+$/, '').replace(/\s+/g, '');
+  // The session's own prefiling starts no later than its earliest paired bill: a bill introduced before that and before the
+  // row's first year is not a prefiled bill of this session.
+  const pairedIntro = matched.map(([lb]) => lb.introducedAt).filter((d): d is string => !!d).sort()[0] ?? null;
   for (const b of pendingNew) {
+    // `prior_session` (VA 2017): LegiScan files bills carried over from the previous session (introduced and voted 2015-2016)
+    // in the next one's dataset; Virginia numbers a biennium's bills in one series, so they pair nothing here. Not this session's.
+    if (on('prior_session') && inp.firstYear && b.introducedAt && Number(b.introducedAt.slice(0, 4)) < inp.firstYear
+      && pairedIntro !== null && b.introducedAt < pairedIntro) {
+      refusedBills.push({ externalId: b.externalId, number: b.number, reason: 'prior_session', stored: `introduced ${b.introducedAt}` }); continue;
+    }
     const twin = b.introducedAt === null && titleKey(b.title)
       ? matched.filter(([lb]) => digits(lb.number) === digits(b.number) && titleKey(lb.title) === titleKey(b.title)) : [];
     if (twin.length === 1) { refusedBills.push({ externalId: b.externalId, number: b.number, reason: 'type_shadow', stored: twin[0][1].number }); continue; }
@@ -163,7 +182,8 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     if (sumTwin.length === 1) { refusedBills.push({ externalId: b.externalId, number: b.number, reason: 'summary_shadow', stored: sumTwin[0][1].number }); continue; }
     newBills.push(b); billRow.set(b.externalId, { newBill: b.externalId });
   }
-  const refusedIds = new Set(refusedBills.map((b) => b.externalId));
+  const priorIds = new Set(refusedBills.filter((b) => b.reason === 'prior_session').map((b) => b.externalId));
+  const refusedIds = new Set(refusedBills.filter((b) => b.reason !== 'prior_session').map((b) => b.externalId));
   const onRefused = inp.lsVotes.find((v) => refusedIds.has(v.billExternalId));
   if (onRefused) { const b = refusedBills.find((x) => x.externalId === onRefused.billExternalId)!; throw new Error(`${state}: LegiScan ${b.number} stands for the stored ${b.stored} and has roll call ${onRefused.externalVoteId}: refused`); }
   if (notOneToOne.length) throw new Error(`${state}: bill key not one to one: ${notOneToOne.slice(0, 10).join('; ')}${notOneToOne.length > 10 ? ' …' : ''}`);
@@ -189,6 +209,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     yea: r.yeaCount, nay: r.nayCount, question: r.voteQuestion,
   }), (r) => r.politicianId, (r) => r.position);
   const lsBillNumber = new Map(inp.lsBills.map((b) => [b.externalId, b.number]));
+  const priorRc = new Set(inp.lsVotes.filter((v) => priorIds.has(v.billExternalId)).map((v) => v.externalVoteId));
   for (const v of inp.lsVotes) if (!lsBillNumber.has(v.billExternalId)) throw new Error(`${state}: LegiScan vote ${v.externalVoteId} names bill ${v.billExternalId}, which is not in the dataset plan`);
   const lsAll = groupRollCalls(inp.lsVotes, (r) => r.externalVoteId, (r) => ({
     id: r.externalVoteId, bill: mergeBillKey(state, lsBillNumber.get(r.billExternalId)!), date: r.voteDate, chamber: lsChamber(r.voteQuestion),
@@ -207,6 +228,9 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   for (const r of lsAll.values()) if (!lsCopies.has(r.id)) byTwin.set(twinKey(r), [...(byTwin.get(twinKey(r)) ?? []), r.id]);
   const live = new Map<string, RollCall>();
   for (const r of lsAll.values()) {
+    if (priorRc.has(r.id) || (on('prior_session') && inp.refuseBeforeFirstYear && inp.firstYear && r.date && Number(r.date.slice(0, 4)) < inp.firstYear)) {
+      decisions.set(r.id, { decision: 'prior_session' }); continue;
+    }
     if (on('listed_copy') && lsCopies.has(r.id)) { decisions.set(r.id, { decision: 'listed_copy' }); continue; }
     if (on('no_date') && !r.date) { decisions.set(r.id, { decision: 'no_date' }); continue; }
     const twin = (byTwin.get(twinKey(r)) ?? []).find((t) => t !== r.id && !lsReal.has(`${r.id}|${t}`));
@@ -258,13 +282,13 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
       if (os === undefined && !on('members_missing')) { refusedVotes++; continue; }
     }
     if (on('held') && storedLsKeys.has(key)) { held++; continue; }
-    if (on('carry_repeat') && inp.carry && isCarryRepeat(inp.carry, v.politicianId, v.billNumber, v.voteDate, v.voteQuestion, v.yeaCount, v.nayCount)) { carryRepeat++; continue; }
+    if (on('carry_repeat') && inp.carry && isCarryRepeat(inp.carry, v.politicianId, aliasNumber(state, v.billNumber), v.voteDate, v.voteQuestion, v.yeaCount, v.nayCount)) { carryRepeat++; continue; }
     voteAdds.push({ vote: v, billRef: billRow.get(v.billExternalId)! });
     if (d.decision === 'supplement') addsOnPaired++;
   }
   const storedLsNotPlanned = [...storedLsKeys].filter((k) => !candKeys.has(k));
 
-  const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0, os_disagree: 0 } as Record<RollCallDecision, number>;
+  const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0, os_disagree: 0, prior_session: 0 } as Record<RollCallDecision, number>;
   for (const d of decisions.values()) byDecision[d.decision]++;
   return {
     newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned,

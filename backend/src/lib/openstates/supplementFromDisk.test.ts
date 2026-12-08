@@ -97,6 +97,37 @@ describe('planSupplement: bills', () => {
     expect(p.newBills.map((b) => b.externalId).sort()).toEqual(['legiscan-12', 'legiscan-13', 'legiscan-14']);
   });
 
+  it('a LegiScan-only bill introduced before the session\'s first year is refused with its roll calls (prior_session)', () => {
+    // VA 2017: LegiScan's 2017 dataset carries 242 bills of the 2016 session (introduced 2015-2016, every roll call 2016);
+    // Virginia numbers the biennium's bills in one series, so they pair nothing. They are the 2016 session's, not 2017's.
+    const p = planSupplement(base({
+      state: 'VA', firstYear: 2017, storedBills: [sBill('b1', 'HB 1500')],
+      // HB 1500 was prefiled 2016-11-21 (the session's own prefiling); HB 2602, prefiled after it, is this session's too.
+      lsBills: [lsBill('9', 'HB1500', { introducedAt: '2016-11-21' }), lsBill('10', 'HB102', { introducedAt: '2015-12-14' }),
+        lsBill('11', 'HB2600', { introducedAt: '2017-02-01' }), lsBill('12', 'HB2601'), lsBill('13', 'HB2602', { introducedAt: '2016-12-05' })],
+      lsVotes: [lsVote('100', '10', 'HB102', 'A', 'yea', { voteDate: '2016-02-01' }), lsVote('100', '10', 'HB102', 'B', 'nay', { voteDate: '2016-02-01' }),
+        lsVote('101', '11', 'HB2600', 'A', 'yea', { voteDate: '2017-02-02' })],
+    }));
+    expect(p.refusedBills).toEqual([{ externalId: 'legiscan-10', number: 'HB102', reason: 'prior_session', stored: 'introduced 2015-12-14' }]);
+    expect(p.newBills.map((b) => b.externalId).sort()).toEqual(['legiscan-11', 'legiscan-12', 'legiscan-13']);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'prior_session' });
+    expect(keys(p)).toEqual(['legiscan-101|A']);
+    expect(p.counts.refusedVotes).toBe(2);
+    // Without firstYear (or with the rule off, control only) the bill is inserted and its roll call written.
+    // A bill introduced before the first year but after the earliest paired bill's introduction (prefiled) is kept.
+    const pre = planSupplement(base({
+      state: 'VA', firstYear: 2017, storedBills: [sBill('b1', 'HB 1500')],
+      lsBills: [lsBill('9', 'HB1500', { introducedAt: '2016-11-21' }), lsBill('13', 'HB2602', { introducedAt: '2016-11-20' })],
+    }));
+    expect(pre.refusedBills.map((b) => b.externalId)).toEqual(['legiscan-13']);
+    const off = planSupplement(base({
+      state: 'VA', firstYear: 2017, disable: new Set(['prior_session']),
+      lsBills: [lsBill('10', 'HB102', { introducedAt: '2015-12-14' })], lsVotes: [lsVote('100', '10', 'HB102', 'A', 'yea', { voteDate: '2016-02-01' })],
+    }));
+    expect(off.newBills.map((b) => b.externalId)).toEqual(['legiscan-10']);
+    expect(keys(off)).toEqual(['legiscan-100|A']);
+  });
+
   it('refuses the session when a key is not one to one', () => {
     expect(() => planSupplement(base({
       storedBills: [sBill('b1', 'HB 1'), sBill('b2', 'HB 0001')], lsBills: [lsBill('9', 'HB1')],
@@ -248,6 +279,34 @@ describe('planSupplement: roll calls', () => {
     const p = planSupplement(base({
       lsBills: [lsBill('9', 'HB1')], carry,
       lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(keys(p)).toEqual(['legiscan-100|B']);
+    expect(p.counts.carryRepeat).toBe(1);
+  });
+
+  it('VA --carry-over: a roll call dated before the session\'s first year is the first year\'s and is refused whole (prior_session)', () => {
+    // VA 2023: 231 roll calls dated 2022 repeat 2022's; 14 of their 2022 twins were refused os_loose there, so Open States holds
+    // them with other totals or dates and the member filter cannot see them. They are the 2022 session's: never written here.
+    const p = planSupplement(base({
+      state: 'VA', firstYear: 2023, refuseBeforeFirstYear: true, lsBills: [lsBill('9', 'HB1')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea', { voteDate: '2022-02-03' }), lsVote('101', '9', 'HB1', 'A', 'yea', { voteDate: '2023-01-20' })],
+    }));
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'prior_session' });
+    expect(keys(p)).toEqual(['legiscan-101|A']);
+    const without = planSupplement(base({
+      state: 'VA', firstYear: 2023, lsBills: [lsBill('9', 'HB1')], lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea', { voteDate: '2022-02-03' })],
+    }));
+    expect(keys(without)).toEqual(['legiscan-100|A']);
+  });
+
+  it('VA: a carry-over repeat on a joint resolution is read through the state alias (LegiScan HJR1 = the stored HJ 1)', () => {
+    // VA 2019 (disk-gaps W8): LegiScan's second-year dataset repeats 2018 roll calls of carried bills; the previous session
+    // holds them under Open States' number (`HJ 1`), keyed as the CLI builds the held set (aliasNumber, then the carry key).
+    const carry = { sessionStartYear: 2019, held: new Set([`A|${legiscanCarryKey('HJ 1', '2018-02-01', 'House: Adopted', 2, 0)}`]) };
+    const p = planSupplement(base({
+      state: 'VA', lsBills: [lsBill('9', 'HJR1')], carry,
+      lsVotes: [lsVote('100', '9', 'HJR1', 'A', 'yea', { voteDate: '2018-02-01', voteQuestion: 'House: Adopted' }),
+        lsVote('100', '9', 'HJR1', 'B', 'yea', { voteDate: '2018-02-01', voteQuestion: 'House: Adopted' })],
     }));
     expect(keys(p)).toEqual(['legiscan-100|B']);
     expect(p.counts.carryRepeat).toBe(1);

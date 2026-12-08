@@ -61,6 +61,17 @@ describe('aliasNumber', () => {
     expect(aliasNumber('GA', 'HB 1F')).toBe('HB 1F');
     expect(mergeBillKey('OH', 'HB 1EX')).not.toBe(mergeBillKey('OH', 'HB1'));
   });
+
+  it('reads a Virginia LegiScan joint resolution (HJR/SJR) as Open States and LIS write it (HJ/SJ), and nothing else', () => {
+    // VA (disk-gaps run, W8): LegiScan `HJR1`, Open States `HJ 1`; HR/SR are another series and stay apart.
+    expect(mergeBillKey('VA', 'HJR1')).toBe(mergeBillKey('VA', 'HJ 1'));
+    expect(mergeBillKey('VA', 'SJR 22')).toBe(mergeBillKey('VA', 'SJ 22'));
+    expect(mergeBillKey('VA', 'HJR1')).not.toBe(mergeBillKey('VA', 'HR 1'));
+    expect(mergeBillKey('VA', 'SJR1')).not.toBe(mergeBillKey('VA', 'HJ 1'));
+    expect(aliasNumber('VA', 'HB 1')).toBe('HB 1');
+    expect(aliasNumber('VA', 'HR 5')).toBe('HR 5');
+    expect(mergeBillKey('GA', 'HJR1')).not.toBe(mergeBillKey('GA', 'HJ 1'));
+  });
 });
 
 describe('planMerge', () => {
