@@ -6,8 +6,10 @@
  *     --people 20641,3523 --cache <abs dir> [--apply]
  *
  * Each person must already have a trusted LegiScan row in essentials.legislative_politician_id_map ('seat',
- * 'id_crosswalk' or 'manual'; written by a reviewed migration). Each session must be a LegiScan session we hold
- * (legislative_sessions.source = 'legiscan') that the session crosswalk has not handed to Open States.
+ * 'id_crosswalk' or 'manual'; written by a reviewed migration), or a row for the session in
+ * backend/data/bill-history/legiscan-session-person-routes.tsv, which overrides the id map in its session (task 87).
+ * Each session must be a LegiScan session we hold (legislative_sessions.source = 'legiscan') that the session crosswalk
+ * has not handed to Open States.
  *
  * --from-disk <datasets root> (task 4.IN-b): read each session from its LegiScan dataset FOLDER on disk
  * (.planning/research/legiscan-cache/datasets/<ST>-<id>/) instead of a ZIP. No LegiScan query, no archive upload. The
@@ -33,6 +35,7 @@ import { jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/h
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planMemberFill, type DbBill } from '../lib/legiscanMemberFill.js';
 import { diskDatasetReader, openDiskDataset } from '../../src/lib/legiscan/diskHistory.js';
+import { applySessionPersonRoutes, loadSessionPersonRoutes } from '../../src/lib/legiscan/sessionPersonRoutes.js';
 
 const args = process.argv.slice(2);
 const opt = (k: string) => (args.includes(k) ? args[args.indexOf(k) + 1] : undefined);
@@ -79,10 +82,15 @@ async function main(): Promise<number> {
     const map = await client.query(
       `SELECT id_value, politician_id::text AS pid, match_method FROM essentials.legislative_politician_id_map
         WHERE id_type = 'legiscan' AND id_value = ANY($1::text[])`, [PEOPLE.map(String)]);
-    const people = new Map<number, string>();
-    for (const r of map.rows) if (['seat', 'id_crosswalk', 'manual'].includes(r.match_method)) people.set(Number(r.id_value), r.pid);
-    const missing = PEOPLE.filter((p) => !people.has(p));
-    if (missing.length) { console.error(`refused: no trusted id-map row for LegiScan people ${missing.join(', ')}`); return 1; }
+    const mapped = new Map<number, string>();
+    for (const r of map.rows) if (['seat', 'id_crosswalk', 'manual'].includes(r.match_method)) mapped.set(Number(r.id_value), r.pid);
+    // A reviewed session route (legiscan-session-person-routes.tsv, task 87) overrides the id map's row in its session.
+    const routes = loadSessionPersonRoutes();
+    for (const sid of SESSIONS) {
+      const routed = new Set(routes.filter((r) => r.legiscanSessionId === sid).map((r) => r.peopleId));
+      const missing = PEOPLE.filter((p) => !mapped.has(p) && !routed.has(p));
+      if (missing.length) { console.error(`refused: no trusted id-map row or session ${sid} route for LegiScan people ${missing.join(', ')}`); return 1; }
+    }
 
     const handed = legiscanSessionsHandedToOpenStates(loadCrosswalk());
     const list = FROM_DISK ? [] : await datasetList();
@@ -98,6 +106,10 @@ async function main(): Promise<number> {
         [jurisdiction, String(sid)]);
       if (s.rows.length !== 1) { console.error(`refused: no LegiScan session ${sid} for ${jurisdiction}`); return 1; }
       const sessionId: string = s.rows[0].id;
+      const people = new Map<number, string>([...mapped].filter(([lid]) => PEOPLE.includes(lid)));
+      for (const r of applySessionPersonRoutes(people, routes.filter((x) => PEOPLE.includes(x.peopleId)), sid)) {
+        console.log(`  session ${sid}: LegiScan ${r.peopleId} (${r.legiscanRecord}) routed to ${r.toName} ${r.toPoliticianId}`);
+      }
       let ds: DatasetListEntry | undefined;
       let zip: Buffer | null = null;
       let reader: Pick<Awaited<ReturnType<typeof readDatasetZip>>, 'billIds' | 'readBills' | 'readRollCall'>;
