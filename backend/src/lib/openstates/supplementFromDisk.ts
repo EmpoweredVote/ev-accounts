@@ -13,7 +13,10 @@
  *   A LegiScan bill with a stored twin writes its votes on that row; a null stored sponsor may be filled and missing
  *   cosponsor links added (mergeHeld.ts planAddOnlySponsors rules). A LegiScan bill with no stored twin is inserted
  *   (`source = 'legiscan'`, `legiscan-<bill_id>`), as the merge inserts an Open States bill with no LegiScan twin: the
- *   key pairs one to one, so it is not a second row of a held bill.
+ *   key pairs one to one, so it is not a second row of a held bill. Florida: LegiScan files a Senate committee's proposed
+ *   bill that was never filed as an SB under the SB's number (`S7104` for SPB 7104, FL 2019); where the stored session holds
+ *   `SPB <n>` and no `SB <n>`, that LegiScan bill is refused (`spb_shadow`, listed), and the session is refused if it
+ *   carries a roll call.
  * Roll calls (the first rule that fits decides):
  *   listed_copy  roll-call-copies.tsv lists it as a copy.
  *   no_date      no date to pair on.
@@ -73,6 +76,8 @@ export interface SupplementDisagreement { politicianId: string; bill: string; da
 
 export interface SupplementPlan {
   newBills: BillPlan[];
+  /** LegiScan bills with no stored twin that are not inserted (FL `spb_shadow`: the stored SPB of the same number). */
+  refusedBills: Array<{ externalId: string; number: string; reason: 'spb_shadow'; stored: string }>;
   matchedBills: number;
   sponsors: SponsorAddOnlyPlan;
   sponsorDiffers: Array<{ billId: string; stored: string; legiscan: string }>;
@@ -102,15 +107,22 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   for (const b of inp.lsBills) { const k = mergeBillKey(state, b.number); lsByKey.set(k, [...(lsByKey.get(k) ?? []), b]); }
   const billRow = new Map<string, VoteAdd['billRef']>(); // LegiScan bill external id -> its row
   const newBills: BillPlan[] = [];
+  const refusedBills: SupplementPlan['refusedBills'] = [];
   const notOneToOne: string[] = [];
   const matched: Array<[BillPlan, StoredBill]> = [];
   for (const [k, ls] of lsByKey) {
     const st = storedByKey.get(k) ?? [];
     if (ls.length > 1 || st.length > 1) { if (st.length) notOneToOne.push(`${k} (stored ${st.length}, LegiScan ${ls.length})`); else if (ls.length > 1) notOneToOne.push(`${k} (LegiScan ${ls.length})`); continue; }
+    const spb = state === 'FL' && !st.length ? /^S0*(\d+)$/.exec(ls[0].number.toUpperCase().replace(/\s+/g, '')) : null;
+    const spbStored = spb ? storedByKey.get(mergeBillKey(state, `SPB ${spb[1]}`)) : undefined;
+    if (spbStored?.length === 1) { refusedBills.push({ externalId: ls[0].externalId, number: ls[0].number, reason: 'spb_shadow', stored: spbStored[0].number }); continue; }
     if (!st.length) { newBills.push(ls[0]); billRow.set(ls[0].externalId, { newBill: ls[0].externalId }); continue; }
     matched.push([ls[0], st[0]]);
     billRow.set(ls[0].externalId, { storedBillId: st[0].id });
   }
+  const refusedIds = new Set(refusedBills.map((b) => b.externalId));
+  const onRefused = inp.lsVotes.find((v) => refusedIds.has(v.billExternalId));
+  if (onRefused) { const b = refusedBills.find((x) => x.externalId === onRefused.billExternalId)!; throw new Error(`${state}: LegiScan ${b.number} stands for the stored ${b.stored} and has roll call ${onRefused.externalVoteId}: refused`); }
   if (notOneToOne.length) throw new Error(`${state}: bill key not one to one: ${notOneToOne.slice(0, 10).join('; ')}${notOneToOne.length > 10 ? ' …' : ''}`);
 
   // Sponsors: fill a null stored sponsor, add missing cosponsor links; a different sponsor is kept and listed.
@@ -207,7 +219,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0 } as Record<RollCallDecision, number>;
   for (const d of decisions.values()) byDecision[d.decision]++;
   return {
-    newBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned,
+    newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned,
     counts: {
       lsBills: inp.lsBills.length, lsVotes: inp.lsVotes.length, lsRollCalls: lsAll.size, baseRollCalls: baseRc.size, byDecision, refusedVotes,
       osHolds, held, carryRepeat, adds: voteAdds.length, addsOnPaired, addsWhole: voteAdds.length - addsOnPaired, pairedCollisionGroups: pairing.collisionGroups,
