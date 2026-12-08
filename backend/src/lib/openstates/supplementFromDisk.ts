@@ -1,0 +1,306 @@
+/**
+ * supplementFromDisk.ts — LegiScan supplement from disk for a session Open States holds (ADR 0010 § 3a, "LegiScan
+ * supplement from disk", bill-history task 91). Script: scripts/bill-history/legiscan-supplement.ts (also reached as
+ * `openstates-merge.ts --supplement-from-disk`).
+ *
+ * The § 3a merge (mergeHeld.ts) runs one way: a session we hold from LegiScan gets Open States as its base. The Phase 4
+ * sessions (2017 on) are the other way round: Open States rows are stored, and LegiScan's rows exist only in a dataset
+ * folder on disk. This plans what § 3a's merge would have kept, with the roles reversed: the stored rows of every source
+ * other than LegiScan are FIXED; the dataset's rows (diskHistory.ts planDiskSession: trusted people only, corrections and
+ * session person routes applied) are CANDIDATES. Pure: no database, no files. Never deletes, never overwrites.
+ *
+ * Bills: the cross-source key (mergeBillKey: § 2 billKey after the state's alias), one to one or the session is refused.
+ *   A LegiScan bill with a stored twin writes its votes on that row; a null stored sponsor may be filled and missing
+ *   cosponsor links added (mergeHeld.ts planAddOnlySponsors rules). A LegiScan bill with no stored twin is inserted
+ *   (`source = 'legiscan'`, `legiscan-<bill_id>`), as the merge inserts an Open States bill with no LegiScan twin: the
+ *   key pairs one to one, so it is not a second row of a held bill.
+ * Roll calls (the first rule that fits decides):
+ *   listed_copy  roll-call-copies.tsv lists it as a copy.
+ *   no_date      no date to pair on.
+ *   ls_twin      another LegiScan roll call agrees on bill, date, chamber, totals and question (its "RC #" aside), and the
+ *                file has not decided the pair `real`.
+ *   supplement   the merge's exact pass (rollCallPairing.ts) pairs it with a stored roll call: Open States stands. A member
+ *                with a stored vote on that roll call is not written (Open States holds it; a different value is listed as
+ *                a disagreement, Open States wins); a member without one is written (the "members missing" supplement).
+ *   os_loose     the merge's loose passes pair it (same totals within 3 days; same date, other totals). The merge would
+ *                hold the Open States roll call back; it is already stored, so writing this could count a vote twice.
+ *   os_near      an unpaired stored roll call of the same bill within 3 days (chamber compatible): the same reason.
+ *   write        none of the above: written whole.
+ * Per member: a row the session already holds (`held`, a re-run) and a carry-over repeat (carryOver.ts) are not written.
+ * Every doubt refuses: a refusal only delays a gain; a wrong write counts a vote twice.
+ *
+ * Storage: a written row is the row the § 3a merge keeps for a LegiScan vote: `source = 'legiscan'`, external_vote_id
+ * `legiscan-<roll_call_id>`, LegiScan's question, totals, date and result, on the session's bill row. On a paired roll call
+ * the Open States rows of the members it holds and the LegiScan rows of the members it lacks sit side by side under their
+ * own roll-call ids, one row per member, exactly as a merged session stores them.
+ */
+import type { BillPlan, SessionPlan, VotePlan } from './billHistory.js';
+import { writeSubjectsAndQueue } from './billHistoryWrite.js';
+import { lsChamber, mergeBillKey, planAddOnlySponsors, questionSansRc, type LsBillRow, type SponsorAddOnlyPlan } from './mergeHeld.js';
+import { coarse, groupRollCalls, pairRollCalls, type Chamber, type RollCall } from './rollCallPairing.js';
+import { isCarryRepeat, type CarryOverFilter } from '../legiscan/carryOver.js';
+
+export interface StoredBill { id: string; externalId: string; number: string; source: string; sponsorId: string | null; cosponsorIds: string[] }
+export interface StoredVote {
+  id: string; politicianId: string; billId: string; externalVoteId: string; position: string; voteDate: string | null;
+  yeaCount: number; nayCount: number; voteQuestion: string; source: string;
+}
+
+export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_holds' | 'members_missing' | 'held' | 'carry_repeat';
+export type RollCallDecision = 'write' | 'supplement' | 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near';
+
+export interface SupplementInput {
+  state: string;
+  storedBills: StoredBill[];
+  /** Every stored vote row of the session, every source. Rows with source 'legiscan' are an earlier run's (held). */
+  storedVotes: StoredVote[];
+  /** planDiskSession's bills and votes. */
+  lsBills: BillPlan[];
+  lsVotes: VotePlan[];
+  /** Pair without the chamber (LegiScan names none: NV, ME). */
+  ignoreChamber: boolean;
+  /** roll-call-copies.tsv, this LegiScan session: copy ids, and pairs decided real (`a|b`, both orders). */
+  lsCopies?: ReadonlySet<string>;
+  lsReal?: ReadonlySet<string>;
+  /** Carry-over states (CARRY_OVER_STATES): the previous session's held member votes. */
+  carry?: CarryOverFilter;
+  /** CONTROL ONLY: rules switched off, to watch the control fail. Never set on a real run (the script refuses --apply). */
+  disable?: ReadonlySet<SupplementRule>;
+}
+
+export interface VoteAdd { vote: VotePlan; billRef: { storedBillId: string } | { newBill: string } }
+export interface SupplementDisagreement { politicianId: string; bill: string; date: string | null; osRollCall: string; lsRollCall: string; osVote: string; lsVote: string }
+
+export interface SupplementPlan {
+  newBills: BillPlan[];
+  matchedBills: number;
+  sponsors: SponsorAddOnlyPlan;
+  sponsorDiffers: Array<{ billId: string; stored: string; legiscan: string }>;
+  voteAdds: VoteAdd[];
+  rollCalls: Map<string, { decision: RollCallDecision; against?: string }>;
+  disagreements: SupplementDisagreement[];
+  /** Stored LegiScan rows no candidate names (an earlier run wrote them; the dataset or the id map changed since). */
+  storedLsNotPlanned: string[];
+  counts: {
+    lsBills: number; lsVotes: number; lsRollCalls: number; baseRollCalls: number;
+    byDecision: Record<RollCallDecision, number>; refusedVotes: number;
+    osHolds: number; held: number; carryRepeat: number; adds: number; addsOnPaired: number; addsWhole: number; pairedCollisionGroups: number;
+  };
+}
+
+const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
+
+export function planSupplement(inp: SupplementInput): SupplementPlan {
+  const { state } = inp;
+  const off = inp.disable ?? new Set<SupplementRule>();
+  const on = (r: SupplementRule) => !off.has(r);
+
+  // --- Bills: one to one on the merge key where both sides hold it.
+  const storedByKey = new Map<string, StoredBill[]>();
+  for (const b of inp.storedBills) { const k = mergeBillKey(state, b.number); storedByKey.set(k, [...(storedByKey.get(k) ?? []), b]); }
+  const lsByKey = new Map<string, BillPlan[]>();
+  for (const b of inp.lsBills) { const k = mergeBillKey(state, b.number); lsByKey.set(k, [...(lsByKey.get(k) ?? []), b]); }
+  const billRow = new Map<string, VoteAdd['billRef']>(); // LegiScan bill external id -> its row
+  const newBills: BillPlan[] = [];
+  const notOneToOne: string[] = [];
+  const matched: Array<[BillPlan, StoredBill]> = [];
+  for (const [k, ls] of lsByKey) {
+    const st = storedByKey.get(k) ?? [];
+    if (ls.length > 1 || st.length > 1) { if (st.length) notOneToOne.push(`${k} (stored ${st.length}, LegiScan ${ls.length})`); else if (ls.length > 1) notOneToOne.push(`${k} (LegiScan ${ls.length})`); continue; }
+    if (!st.length) { newBills.push(ls[0]); billRow.set(ls[0].externalId, { newBill: ls[0].externalId }); continue; }
+    matched.push([ls[0], st[0]]);
+    billRow.set(ls[0].externalId, { storedBillId: st[0].id });
+  }
+  if (notOneToOne.length) throw new Error(`${state}: bill key not one to one: ${notOneToOne.slice(0, 10).join('; ')}${notOneToOne.length > 10 ? ' …' : ''}`);
+
+  // Sponsors: fill a null stored sponsor, add missing cosponsor links; a different sponsor is kept and listed.
+  const asLsRow = (b: StoredBill): LsBillRow => ({ id: b.id, externalId: b.externalId, number: b.number, sponsorId: b.sponsorId, cosponsorIds: b.cosponsorIds });
+  const fills: Array<[string, string]> = [];
+  const cos: Array<[string, string]> = [];
+  const sponsorDiffers: SupplementPlan['sponsorDiffers'] = [];
+  for (const [lb, sb] of matched) {
+    if (lb.sponsorId && !sb.sponsorId) fills.push([sb.id, lb.sponsorId]);
+    else if (lb.sponsorId && sb.sponsorId && lb.sponsorId !== sb.sponsorId) sponsorDiffers.push({ billId: sb.id, stored: sb.sponsorId, legiscan: lb.sponsorId });
+    for (const pid of new Set(lb.cosponsorIds)) cos.push([sb.id, pid]);
+  }
+  const sponsors = planAddOnlySponsors({ lsBills: matched.map(([, sb]) => asLsRow(sb)), cosponsors: cos, sponsorFills: fills });
+
+  // --- Roll calls. Base: stored rows of every source but LegiScan, chamber from the stored question's first word.
+  const storedNumber = new Map(inp.storedBills.map((b) => [b.id, b.number]));
+  const baseRows = inp.storedVotes.filter((r) => r.source !== 'legiscan');
+  for (const r of baseRows) if (!storedNumber.has(r.billId)) throw new Error(`${state}: stored vote ${r.id} names bill ${r.billId}, which is not in the session`);
+  const baseRc = groupRollCalls(baseRows, (r) => r.externalVoteId, (r) => ({
+    id: r.externalVoteId, bill: mergeBillKey(state, storedNumber.get(r.billId)!), date: r.voteDate, chamber: lsChamber(r.voteQuestion),
+    yea: r.yeaCount, nay: r.nayCount, question: r.voteQuestion,
+  }), (r) => r.politicianId, (r) => r.position);
+  const lsBillNumber = new Map(inp.lsBills.map((b) => [b.externalId, b.number]));
+  for (const v of inp.lsVotes) if (!lsBillNumber.has(v.billExternalId)) throw new Error(`${state}: LegiScan vote ${v.externalVoteId} names bill ${v.billExternalId}, which is not in the dataset plan`);
+  const lsAll = groupRollCalls(inp.lsVotes, (r) => r.externalVoteId, (r) => ({
+    id: r.externalVoteId, bill: mergeBillKey(state, lsBillNumber.get(r.billExternalId)!), date: r.voteDate, chamber: lsChamber(r.voteQuestion),
+    yea: r.yeaCount, nay: r.nayCount, question: r.voteQuestion,
+  }), (r) => r.politicianId, (r) => r.position);
+  if (!inp.ignoreChamber) {
+    const none = [...lsAll.values()].filter((r) => r.chamber === null).length;
+    if (none) throw new Error(`${state}: ${none} LegiScan roll call(s) name no chamber; run without the chamber (--no-chamber)`);
+  }
+
+  const decisions = new Map<string, { decision: RollCallDecision; against?: string }>();
+  const lsCopies = inp.lsCopies ?? new Set<string>();
+  const lsReal = inp.lsReal ?? new Set<string>();
+  const twinKey = (r: RollCall) => [r.bill, r.date ?? '', inp.ignoreChamber ? '*' : r.chamber ?? '', r.yea, r.nay, questionSansRc(r.question)].join('|');
+  const byTwin = new Map<string, string[]>();
+  for (const r of lsAll.values()) if (!lsCopies.has(r.id)) byTwin.set(twinKey(r), [...(byTwin.get(twinKey(r)) ?? []), r.id]);
+  const live = new Map<string, RollCall>();
+  for (const r of lsAll.values()) {
+    if (on('listed_copy') && lsCopies.has(r.id)) { decisions.set(r.id, { decision: 'listed_copy' }); continue; }
+    if (on('no_date') && !r.date) { decisions.set(r.id, { decision: 'no_date' }); continue; }
+    const twin = (byTwin.get(twinKey(r)) ?? []).find((t) => t !== r.id && !lsReal.has(`${r.id}|${t}`));
+    if (on('ls_twin') && twin) { decisions.set(r.id, { decision: 'ls_twin', against: twin }); continue; }
+    live.set(r.id, r);
+  }
+
+  const pairing = pairRollCalls(baseRc, live, { ignoreChamber: inp.ignoreChamber });
+  const exactOf = new Map<string, RollCall>(); // LegiScan id -> stored roll call
+  const pairedBase = new Set<string>();
+  for (const p of pairing.pairs) {
+    if (p.pass === 'exact') { exactOf.set(p.b.id, p.a); pairedBase.add(p.a.id); continue; }
+    if (on('os_loose')) decisions.set(p.b.id, { decision: 'os_loose', against: p.a.id });
+  }
+  const unpairedBase = [...baseRc.values()].filter((o) => !pairedBase.has(o.id));
+  for (const l of live.values()) {
+    if (decisions.has(l.id)) continue;
+    const o = exactOf.get(l.id);
+    if (o) { decisions.set(l.id, { decision: 'supplement', against: o.id }); continue; }
+    const near = on('os_near') ? unpairedBase.find((b) => b.bill === l.bill && days(b.date, l.date) <= 3
+      && (inp.ignoreChamber || b.chamber === null || l.chamber === null || b.chamber === l.chamber)) : undefined;
+    decisions.set(l.id, near ? { decision: 'os_near', against: near.id } : { decision: 'write' });
+  }
+
+  // --- Member votes.
+  const storedLsKeys = new Set(inp.storedVotes.filter((r) => r.source === 'legiscan').map((r) => `${r.externalVoteId}|${r.politicianId}`));
+  const voteAdds: VoteAdd[] = [];
+  const disagreements: SupplementDisagreement[] = [];
+  const candKeys = new Set<string>();
+  let osHolds = 0, held = 0, carryRepeat = 0, refusedVotes = 0, addsOnPaired = 0;
+  for (const v of inp.lsVotes) {
+    const key = `${v.externalVoteId}|${v.politicianId}`;
+    candKeys.add(key);
+    const d = decisions.get(v.externalVoteId)!;
+    if (d.decision !== 'write' && d.decision !== 'supplement') { refusedVotes++; continue; }
+    if (d.decision === 'supplement') {
+      const o = exactOf.get(v.externalVoteId)!;
+      const os = o.votes.get(v.politicianId);
+      if (os !== undefined && on('os_holds')) {
+        osHolds++;
+        if (coarse(os) !== coarse(v.position)) disagreements.push({ politicianId: v.politicianId, bill: o.bill, date: v.voteDate, osRollCall: o.id, lsRollCall: v.externalVoteId, osVote: os, lsVote: v.position });
+        continue;
+      }
+      if (os === undefined && !on('members_missing')) { refusedVotes++; continue; }
+    }
+    if (on('held') && storedLsKeys.has(key)) { held++; continue; }
+    if (on('carry_repeat') && inp.carry && isCarryRepeat(inp.carry, v.politicianId, v.billNumber, v.voteDate, v.voteQuestion, v.yeaCount, v.nayCount)) { carryRepeat++; continue; }
+    voteAdds.push({ vote: v, billRef: billRow.get(v.billExternalId)! });
+    if (d.decision === 'supplement') addsOnPaired++;
+  }
+  const storedLsNotPlanned = [...storedLsKeys].filter((k) => !candKeys.has(k));
+
+  const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0 } as Record<RollCallDecision, number>;
+  for (const d of decisions.values()) byDecision[d.decision]++;
+  return {
+    newBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned,
+    counts: {
+      lsBills: inp.lsBills.length, lsVotes: inp.lsVotes.length, lsRollCalls: lsAll.size, baseRollCalls: baseRc.size, byDecision, refusedVotes,
+      osHolds, held, carryRepeat, adds: voteAdds.length, addsOnPaired, addsWhole: voteAdds.length - addsOnPaired, pairedCollisionGroups: pairing.collisionGroups,
+    },
+  };
+}
+
+export type { Chamber };
+
+// ---------------------------------------------------------------------------------------------------------------
+// Rows and writer. Every inserted row gets its id here, before anything is written, so the run's output file is the
+// rollback (a keyed delete). The writer runs inside the caller's transaction and only inserts (ON CONFLICT DO NOTHING)
+// or fills a NULL sponsor_id; every statement checks its row count and throws on a mismatch (a row already held).
+// ---------------------------------------------------------------------------------------------------------------
+
+export interface SupplementRows {
+  bills: Array<BillPlan & { id: string }>;
+  sponsorFills: Array<[string, string]>;
+  cosponsors: Array<{ id: string; billId: string; politicianId: string }>;
+  votes: Array<{
+    id: string; politicianId: string; billId: string; externalVoteId: string; voteQuestion: string; position: string;
+    voteDate: string | null; result: string; yeaCount: number; nayCount: number;
+  }>;
+}
+
+export function supplementRows(plan: SupplementPlan, newId: () => string): SupplementRows {
+  const bills = plan.newBills.map((b) => ({ ...b, id: newId() }));
+  const newRow = new Map(bills.map((b) => [b.externalId, b.id]));
+  const rowOf = (ref: VoteAdd['billRef']) => ('storedBillId' in ref ? ref.storedBillId : newRow.get(ref.newBill)!);
+  const cosponsors = [
+    ...plan.sponsors.cosponsorAdds.map(([billId, politicianId]) => ({ id: newId(), billId, politicianId })),
+    ...bills.flatMap((b) => b.cosponsorIds.map((politicianId) => ({ id: newId(), billId: b.id, politicianId }))),
+  ];
+  const votes = plan.voteAdds.map(({ vote: v, billRef }) => ({
+    id: newId(), politicianId: v.politicianId, billId: rowOf(billRef), externalVoteId: v.externalVoteId, voteQuestion: v.voteQuestion,
+    position: v.position, voteDate: v.voteDate, result: v.result, yeaCount: v.yeaCount, nayCount: v.nayCount,
+  }));
+  return { bills, sponsorFills: plan.sponsors.sponsorFills, cosponsors, votes };
+}
+
+type Query = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[]; rowCount?: number | null }>;
+const BATCH = 5000;
+const parts = <T>(xs: T[]) => Array.from({ length: Math.ceil(xs.length / BATCH) }, (_, i) => xs.slice(i * BATCH, (i + 1) * BATCH));
+
+export interface SupplementWriteResult { bills: number; sponsorsFilled: number; cosponsors: number; votes: number; subjectsAdded: number; queued: number }
+
+export async function writeSupplement(
+  query: Query, sessionId: string, jurisdiction: string, identifier: string, newBills: BillPlan[], rows: SupplementRows,
+): Promise<SupplementWriteResult> {
+  const check = (res: { rowCount?: number | null }, want: number, what: string) => {
+    if ((res.rowCount ?? 0) !== want) throw new Error(`${identifier}: ${what}: wrote ${res.rowCount ?? 0} of ${want} (a row already held: the supplement never overwrites)`);
+  };
+  for (const p of parts(rows.bills)) {
+    check(await query(
+      `INSERT INTO essentials.legislative_bills
+         (id, external_id, number, title, summary, raw_status, status_label, sponsor_id, introduced_at, passed_at, signed_at, url, session_id, jurisdiction, source)
+       SELECT v.*, $13::uuid, $14::text, 'legiscan'
+         FROM unnest($1::uuid[], $2::text[], $3::text[], $4::text[], $5::text[], $6::text[], $7::text[], $8::uuid[], $9::timestamptz[], $10::timestamptz[], $11::timestamptz[], $12::text[])
+           AS v(id, external_id, number, title, summary, raw_status, status_label, sponsor_id, introduced_at, passed_at, signed_at, url)
+       ON CONFLICT (external_id, jurisdiction) DO NOTHING`,
+      [p.map((b) => b.id), p.map((b) => b.externalId), p.map((b) => b.number), p.map((b) => b.title), p.map((b) => b.summary), p.map((b) => b.rawStatus),
+        p.map((b) => b.statusLabel), p.map((b) => b.sponsorId), p.map((b) => b.introducedAt), p.map((b) => b.passedAt), p.map((b) => b.signedAt), p.map((b) => b.url),
+        sessionId, jurisdiction]), p.length, 'new LegiScan bills');
+  }
+  for (const p of parts(rows.sponsorFills)) {
+    check(await query(
+      `UPDATE essentials.legislative_bills b SET sponsor_id = v.p FROM unnest($1::uuid[], $2::uuid[]) AS v(id, p)
+        WHERE b.id = v.id AND b.sponsor_id IS NULL AND b.session_id = $3::uuid`,
+      [p.map(([b]) => b), p.map(([, pid]) => pid), sessionId]), p.length, 'sponsor fills');
+  }
+  for (const p of parts(rows.cosponsors)) {
+    check(await query(
+      `INSERT INTO essentials.legislative_bill_cosponsors (id, bill_id, politician_id)
+       SELECT v.id, v.b, v.p FROM unnest($1::uuid[], $2::uuid[], $3::uuid[]) AS v(id, b, p)
+       ON CONFLICT (bill_id, politician_id) DO NOTHING`,
+      [p.map((c) => c.id), p.map((c) => c.billId), p.map((c) => c.politicianId)]), p.length, 'cosponsor links');
+  }
+  // Member votes in politician order (fewer index pages touched, ADR 0010 § 7).
+  const votes = [...rows.votes].sort((a, b) => a.politicianId.localeCompare(b.politicianId) || a.externalVoteId.localeCompare(b.externalVoteId));
+  for (const p of parts(votes)) {
+    check(await query(
+      `INSERT INTO essentials.legislative_votes
+         (id, politician_id, bill_id, session_id, external_vote_id, vote_question, position, vote_date, result, yea_count, nay_count, source)
+       SELECT v.id, v.p, v.b, $11::uuid, v.e, v.q, v.pos, v.d, v.res, v.y, v.n, 'legiscan'
+         FROM unnest($1::uuid[], $2::uuid[], $3::uuid[], $4::text[], $5::text[], $6::text[], $7::date[], $8::text[], $9::int[], $10::int[])
+           AS v(id, p, b, e, q, pos, d, res, y, n)
+       ON CONFLICT (politician_id, bill_id, session_id, external_vote_id) DO NOTHING`,
+      [p.map((v) => v.id), p.map((v) => v.politicianId), p.map((v) => v.billId), p.map((v) => v.externalVoteId), p.map((v) => v.voteQuestion),
+        p.map((v) => v.position), p.map((v) => v.voteDate), p.map((v) => v.result), p.map((v) => v.yeaCount), p.map((v) => v.nayCount), sessionId]),
+    p.length, 'member votes');
+  }
+  // Subjects and topic queue for the new bills only (LegiScan's subjects, the disk loader's queue reason).
+  const sub = { identifier, status: 'load', session: { source: 'legiscan' }, bills: newBills } as unknown as SessionPlan;
+  const sq = newBills.length ? await writeSubjectsAndQueue(query, sub, new Map(rows.bills.map((b) => [b.externalId, b.id]))) : { subjectsAdded: 0, queued: 0 };
+  return { bills: rows.bills.length, sponsorsFilled: rows.sponsorFills.length, cosponsors: rows.cosponsors.length, votes: rows.votes.length, subjectsAdded: sq.subjectsAdded, queued: sq.queued };
+}
