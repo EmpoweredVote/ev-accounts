@@ -565,7 +565,14 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       }
       ds[f.field] = f.to;
     }
-    const dumpClass = ds.classification === 'special' ? 'special' : 'primary'; // older sessions carry an empty class
+    let dumpClass: 'primary' | 'special' = ds.classification === 'special' ? 'special' : 'primary'; // older sessions carry an empty class
+    // A reviewed correction of the class the dump has wrong (crosswalk [class-fix …]): only while the dump still says the old one.
+    if (cw.classFix) {
+      if (dumpClass !== cw.classFix.from) {
+        throw new Error(`${state} ${identifier}: the crosswalk's class-fix expects ${cw.classFix.from}, the dump says ${dumpClass}. Re-check the row.`);
+      }
+      dumpClass = cw.classFix.to;
+    }
     if (year(ds.start_date) !== cw.startYear || year(ds.end_date) !== cw.endYear || dumpClass !== cw.classification) {
       throw new Error(
         `${state} ${identifier}: the crosswalk says ${cw.classification} ${cw.startYear}-${cw.endYear}, the dump ` +

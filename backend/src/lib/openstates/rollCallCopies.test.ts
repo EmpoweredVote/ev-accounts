@@ -46,6 +46,20 @@ describe('sameVoters / copyCandidates', () => {
     ]);
     expect(g).toEqual([{ ids: ['x1', 'x2'], severalScrapes: true }, { ids: ['y1', 'y2'], severalScrapes: false }]);
   });
+  it('leaves out a roll call that lists no voter: it writes no member vote, so it cannot count twice (AZ voice votes)', () => {
+    // Arizona 2019 HB 2475, 2019-05-21, House "Passed" 0-0 twice (azleg floor actions 189659 and 189722: the passage
+    // and a reconsideration motion, both by voice vote), scraped two days apart.
+    const none = m({});
+    expect(copyCandidates([
+      { id: 'e1', key: 'k', voters: none, createdAt: 0 }, { id: 'e2', key: 'k', voters: none, createdAt: 48 * 3600e3 },
+    ])).toEqual([]);
+    // One with voters beside an empty one of the same key is not a group either; two with voters still are.
+    const v = m({ a: 'yes' });
+    expect(copyCandidates([
+      { id: 'f1', key: 'k', voters: v, createdAt: 0 }, { id: 'f2', key: 'k', voters: none, createdAt: 48 * 3600e3 },
+      { id: 'f3', key: 'k', voters: v, createdAt: 48 * 3600e3 },
+    ])).toEqual([{ ids: ['f1', 'f3'], severalScrapes: true }]);
+  });
 });
 
 describe('partOf', () => {

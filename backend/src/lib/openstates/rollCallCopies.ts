@@ -160,10 +160,14 @@ export interface CopyCandidateGroup {
 /** Rows created more than this apart came from different scrapes (see the header). */
 export const SCRAPE_GAP_MS = 60 * 60 * 1000;
 
-/** Groups of two or more roll calls with one key and the same voters (connected by sameVoters). */
+/**
+ * Groups of two or more roll calls with one key and the same voters (connected by sameVoters). A roll call that lists no
+ * voter is never a candidate: it writes no member vote, so it cannot count twice (Arizona's voice votes and committee
+ * tallies: 0-0 "Passed" floor actions scraped days apart, bill-history 4.x AZ, 2026-12-08).
+ */
 export function copyCandidates(rcs: CopyCandidateInput[]): CopyCandidateGroup[] {
   const byKey = new Map<string, CopyCandidateInput[]>();
-  for (const r of rcs) byKey.set(r.key, [...(byKey.get(r.key) ?? []), r]);
+  for (const r of rcs) if (r.voters.size) byKey.set(r.key, [...(byKey.get(r.key) ?? []), r]);
   const out: CopyCandidateGroup[] = [];
   for (const rs of byKey.values()) {
     if (rs.length < 2) continue;

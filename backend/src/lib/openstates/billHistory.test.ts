@@ -508,6 +508,47 @@ describe('crosswalk date-fix', () => {
 });
 
 /**
+ * A reviewed correction of a session class the dump has wrong (Arizona: "Fifty-fifth Legislature - Second Regular
+ * Session", 2022, is classed `special` in the 2026-11 dump). Bill-history 4.x AZ, 2026-12-08.
+ */
+describe('crosswalk class-fix', () => {
+  const specialDump = () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-classfix-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const ls = path.join(dir, 'legislativesession.tsv');
+    const before = fs.readFileSync(ls, 'utf8');
+    const after = before.replace('\t2019-2020\t2019-2020 Regular Session\t\t', '\t2019-2020\t2019-2020 Regular Session\tspecial\t');
+    expect(after).not.toBe(before); // the tamper applied
+    fs.writeFileSync(ls, after);
+    return dir;
+  };
+  const row = (cls: string, fix: string) => parseCrosswalk([HEADER, `WA\t2019-2020\t${cls}\t2019\t2020\tnone\topenstates\tdump class wrong ${fix}`].join('\n'));
+  const planIn = (dir: string, cw: ReturnType<typeof parseCrosswalk>) =>
+    planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: cw, query: fakeQuery().query });
+  const FIX = '[class-fix special -> primary source https://example.org/s]';
+
+  it('parses the token and refuses a malformed one, or one whose result is not the row\'s class', () => {
+    expect(row('primary', FIX)[0].classFix).toEqual({ from: 'special', to: 'primary', source: 'https://example.org/s' });
+    expect(() => row('primary', '[class-fix special -> primary]')).toThrow(/class-fix/);
+    expect(() => row('primary', '[class-fix special -> special source https://x]')).toThrow(/class-fix/);
+    expect(() => row('special', FIX)).toThrow(/class-fix/);
+    expect(parseCrosswalk(CROSSWALK)[0].classFix).toBeNull();
+  });
+
+  it('applies the corrected class: the row is accepted and the session is named as a regular one', async () => {
+    const dir = specialDump();
+    const [p] = await planIn(dir, row('primary', FIX));
+    expect(p.session!.name).toBe('2019-2020 Washington Regular Session');
+    // Without the fix the same row is refused: the dump says special.
+    await expect(planIn(dir, row('primary', ''))).rejects.toThrow(/Fix the crosswalk row/);
+  });
+
+  it('refuses a fix whose old class is no longer the dump\'s (a later dump corrected it)', async () => {
+    await expect(planIn(FIXTURE, row('primary', FIX))).rejects.toThrow(/class-fix/);
+  });
+});
+
+/**
  * One roll call listed three times by three scrapes (Ohio 135th: HB 100, 2023-06-14, 65-28 "Pass", ocd-vote ids created
  * 2024-03-04, 2024-11-01 and 2024-11-02; legislature.ohio.gov lists one). And two real roll calls that agree on every
  * field, from one scrape (Ohio 133rd: SB 163, 2020-01-29, two committee votes 10-0 created 16 s apart; the legislature

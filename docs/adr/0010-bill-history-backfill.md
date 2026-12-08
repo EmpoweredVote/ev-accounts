@@ -118,6 +118,9 @@ the form `2023-2024 Washington Regular Session` and the LegiScan id.
   special session also needs the same ordinal (first, second …) or the same dates. Anything else is
   `none` with a note.
 - Each state's load PR adds its rows to the file. The importer refuses a session that has no row.
+- A date or class the dump has wrong is corrected in the row's note, with the page it was read from:
+  `[date-fix end_date <dump's> -> <right> source <url>]`, `[class-fix special -> primary source <url>]` (Arizona's
+  2022 Second Regular Session is classed special in the dump). The importer refuses a fix the dump no longer needs.
 - Special sessions are sessions in their own right. They are never folded into the regular session of
   the same year.
 
@@ -340,7 +343,9 @@ every Open States copy.
   a listed LegiScan copy out before pairing and deletes its rows, and deletes the stored rows of a listed Open States
   copy, each replaced by the same member's row on the roll call it copies (asserted, saved in the rollback file).
 - An undecided group stops a write where it would double-count: the importer and the merge refuse `--apply` while
-  Open States rows from several scrapes, or a LegiScan twin kept whole beside a paired one, are undecided.
+  Open States rows from several scrapes, or a LegiScan twin kept whole beside a paired one, are undecided. A roll call
+  that lists no voter is never part of a group (2026-12-08, bill-history 4.x AZ): it writes no member vote, so it cannot
+  count twice. Arizona's dump holds voice votes and committee tallies as 0-0 roll calls, some scraped days apart.
 - **No database rule.** A unique index cannot tell a copy from the real pairs above, so it would refuse real roll calls.
 - **An incomplete listing (`partial`, amended 2026-12-07).** A source can also hold one roll call twice with different
   totals: once whole and once with some members left out. Ohio's website vote page drops members who have since left,
