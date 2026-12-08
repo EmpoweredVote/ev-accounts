@@ -484,12 +484,6 @@ export function rollCallBySize(state: string, orgChamber: string | null, voters:
 }
 
 /**
- * A regular session's stored name, `<years> <State> Regular Session`, as LegiScan names its own ("2023-2024 California
- * Regular Session"). The years are the crosswalk's (the dump's start and end years), except where the identifier names a
- * two-year session itself: California's "20172018" is the 2017-2018 session, though it convenes on the first Monday of
- * December of the year before (dump start 2016-12-05; Cal. Const. art. IV § 3), so its start year is 2016.
- */
-/**
  * A special session's stored name: `<identifier> <State> Special Session` ("2020B Colorado Special Session"). An identifier
  * that already reads "<year> Special Session …" (Oregon: "2018 Special Session", "2020 Special Session 2") gets the state
  * after its year instead ("2018 Oregon Special Session"), so the words are not said twice.
@@ -499,6 +493,12 @@ export function specialSessionName(state: string, identifier: string): string {
   return m ? `${m[1]} ${STATE_NAMES[state]} ${m[2]}` : `${identifier} ${STATE_NAMES[state]} Special Session`;
 }
 
+/**
+ * A regular session's stored name, `<years> <State> Regular Session`, as LegiScan names its own ("2023-2024 California
+ * Regular Session"). The years are the crosswalk's (the dump's start and end years), except where the identifier names a
+ * two-year session itself: California's "20172018" is the 2017-2018 session, though it convenes on the first Monday of
+ * December of the year before (dump start 2016-12-05; Cal. Const. art. IV § 3), so its start year is 2016.
+ */
 export function regularSessionName(state: string, identifier: string, startYear: number, endYear: number): string {
   const m = /^(\d{4})(\d{4})$/.exec(identifier);
   if (m && Number(m[2]) === Number(m[1]) + 1 && endYear === Number(m[2]) && (startYear === Number(m[1]) || startYear === Number(m[1]) - 1)) {
