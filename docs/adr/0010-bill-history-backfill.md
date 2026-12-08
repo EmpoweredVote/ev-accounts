@@ -580,6 +580,14 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   every House bill roll call to Sen. Tyler Johnson (309) and of two Senate resolutions to Rep. Blake Johnson (4); two
   rows in the fixes file, stored rows `CA_0604`. **OH 135 is right** — Al Cutrona voted in the House on 2024-06-26 and took
   the Senate oath that evening (both journals of that day); Open States ends his House membership on 2024-06-13.
+- **A dump link to the wrong person of the same family name, for one printed name** (task 80, 2026-12-08). Open
+  States' Utah dump ties every sponsorship printed "Peterson, Thomas W." in 2024, 2025 and 2026 (49 rows) to Karen M.
+  Peterson's person; her own rows and his votes are tied right. le.utah.gov's bill data names him on every one. Fixed
+  by a named person entry in `name_overrides.json` (`"UT:<session>:person:<Karen's id>:Peterson, Thomas W."`, convert.py),
+  so `convert.py --override-routes` lists those rows under him and the importer and the merge plan them so. Stored
+  rows: `CA_0610` (UT 2026 only; UT 2025 is LegiScan's and already right; UT 2024 is not loaded). 🔴 UT 2026 now holds
+  routed sponsorships: a merge run on it without `--override-routes` would add Karen back as cosponsor of his four
+  Senate floor sponsorships.
 - Skipping is safe to undo. The dump keeps every person id. If a politician row and a trusted id are
   added later, re-running the importer for that session adds their rows, because every write is an
   upsert on the source's own ids.

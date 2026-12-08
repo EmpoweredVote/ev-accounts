@@ -753,21 +753,43 @@ OVR = {k: v for k, v in (json.load(open(OVR_PATH)) if os.path.exists(OVR_PATH) e
 # never read for such a voter (it has a person id), and a sponsor row carries the bill's chamber, not the member's.
 # This form is applied LAST, to whatever person the rules found, in every chamber, for votes and sponsorships alike:
 # a hand-checked swap is not undone by the other-chamber rule (Open States seats Carl Perry in the Senate from 2019).
+#
+# A third form, "<ST>:<session>:person:<ocd-person id>:<printed name>" -> person id, narrows the second to the rows that
+# print exactly that name. Utah 2024-2026 (task 80): the dump ties every sponsorship printed "Peterson, Thomas W." to
+# Karen M. Peterson's person, while her own rows ("Peterson, Karen M.") are tied right, so a bare person entry would move
+# hers too. A named entry is read before a bare one for the same person, and only for a row whose printed name is equal.
 PERSON_OVR = {k: v for k, v in OVR.items() if k.split(":")[2:3] == ["person"]}
 OVR = {k: v for k, v in OVR.items() if k not in PERSON_OVR}
-for k, v in PERSON_OVR.items():
+PERSON_NAMED_OVR = {k: v for k, v in PERSON_OVR.items() if ":" in k.split(":", 3)[3]}
+PERSON_OVR = {k: v for k, v in PERSON_OVR.items() if k not in PERSON_NAMED_OVR}
+for k, v in {**PERSON_OVR, **PERSON_NAMED_OVR}.items():
     st_, sess_, _, src = k.split(":", 3)
+    src, _, printed = src.partition(":")
     if st_ != ST:
         continue
+    if k in PERSON_NAMED_OVR and not printed.strip():
+        sys.exit(f"name_overrides.json: {k!r} -> {v!r}: no printed name after the person id")
     bad = [p for p in (src, v) if p not in persons]
     if bad or sess_ not in {s["identifier"] for s in sessions.values()}:
         sys.exit(f"name_overrides.json: {k!r} -> {v!r}: " + (f"no such person in the extract: {', '.join(bad)}" if bad else f"no session {sess_!r}"))
 PERSON_SWAPPED = collections.Counter()  # (session, from person id, to person id, what) -> rows
+PERSON_NAMED_USED = collections.Counter()  # named entry key -> rows it moved
 
 
-def person_override(sid, pid, what=None):
-    """The person a "<ST>:<session>:person:<id>" entry puts in place of pid, or pid itself. Counted when `what` is given."""
-    o = PERSON_OVR.get(f"{ST}:{sessions[sid]['identifier']}:person:{pid}") if pid else None
+def person_override(sid, pid, what=None, name=None):
+    """The person a "<ST>:<session>:person:<id>:<printed name>" entry (row printed `name`) or a
+    "<ST>:<session>:person:<id>" entry puts in place of pid, or pid itself. Counted when `what` is given."""
+    if not pid:
+        return pid
+    base = f"{ST}:{sessions[sid]['identifier']}:person:{pid}"
+    named = f"{base}:{name}" if name is not None else None
+    o = PERSON_NAMED_OVR.get(named) if named else None
+    if o:
+        if what:
+            PERSON_SWAPPED[(sessions[sid]["identifier"], pid, o, f"{what} printed {name!r}")] += 1
+            PERSON_NAMED_USED[named] += 1
+        return o
+    o = PERSON_OVR.get(base)
     if not o:
         return pid
     if what:
@@ -1528,7 +1550,7 @@ def choose_person(sid, pid, name, ch, vote=False, stats=None):
                 stats["name_resolved_in_other_chamber"] += 1
         if pid:
             stats["name_only_resolved"] += 1
-    swapped = person_override(sid, pid, ("vote" if vote else "sponsor or committee vote") if count else None)
+    swapped = person_override(sid, pid, ("vote" if vote else "sponsor or committee vote") if count else None, name)
     if swapped != pid:
         stats["person_override_applied"] += 1
         pid, how = swapped, "person"
@@ -1685,8 +1707,8 @@ if a.labels_only:
         rows_out = []
         for (ch, name), nvotes in sorted(uses.items()):
             pid, kind = resolve_kind(sid, ch, name)
-            if person_override(sid, pid) != pid:
-                pid, kind = person_override(sid, pid, "label"), "override"
+            if person_override(sid, pid, name=name) != pid:
+                pid, kind = person_override(sid, pid, "label", name), "override"
             rpid, _ = roster_kind(sid, ch, name)
             seated = seated_in(pid, sid, ch) if pid in persons else None
             seated_by = "open_states" if seated else None
@@ -1996,6 +2018,8 @@ if PERSON_SWAPPED:
         print(f"  {sess} {persons[f_]['name']!r} -> {persons[t_]['name']!r}: {n} {w_} row(s)")
 unused = sorted(k for k in PERSON_OVR if k.startswith(f"{ST}:") and (not want or k.split(":")[1] in want)
                 and not any(s == k.split(":")[1] and f_ == k.split(":", 3)[3] for (s, f_, _, _) in PERSON_SWAPPED))
+unused += sorted(k for k in PERSON_NAMED_OVR if k.startswith(f"{ST}:") and (not want or k.split(":")[1] in want)
+                 and not PERSON_NAMED_USED[k])
 if unused:
     print("🔴 person entries of name_overrides.json that moved nothing (a wrong session or id?): " + ", ".join(unused))
 if MS_BY_SEAT:

@@ -79,6 +79,13 @@ cannot undo it (Open States seats Carl Perry in the Senate from 2019; he sat in 
 each move, lists them in `.openstates.json` under `person_overrides_applied`, names an entry that moved nothing, and
 stops on an entry naming a person the extract does not hold. Tests: `test_convert_person_override.py`.
 
+When the wrong person also holds rows that are rightly theirs, narrow the entry to the printed name:
+`"<ST>:<session>:person:<wrong ocd-person id>:<printed name>": "<right ocd-person id>"`. Only rows of that session tied
+to that person AND printing exactly that name move; it is read before a bare person entry for the same person. Utah
+2024–2026 (task 80): the dump ties every sponsorship printed "Peterson, Thomas W." to Karen M. Peterson, whose own rows
+("Peterson, Karen M.") are tied right, so a bare entry would have moved hers too. An entry that moves nothing is
+named in the run's output, and one with an empty name stops the run.
+
 The database loader for the dump (`scripts/bill-history/openstates-import.ts`) reads the dump's own person ids and
 would skip these rows. So that it keeps them, with the same rules, run
 `convert.py <extract> --override-routes <file>`: it writes, by Open States row id, every dump vote and sponsorship an
