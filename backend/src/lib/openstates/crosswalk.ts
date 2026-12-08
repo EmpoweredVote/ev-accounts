@@ -111,9 +111,23 @@ export function loadCrosswalk(file = CROSSWALK_PATH): CrosswalkRow[] {
 
 /**
  * LegiScan session ids whose session has moved to Open States, alone (`openstates`) or as the base LegiScan supplements
- * (`openstates+legiscan`, ADR 0010 § 3a). The weekly LegiScan refresh and legiscan-member-fill must not load them: a
- * reload would re-create the LegiScan rows the move deleted. (Item 5 of § 3a, an add-only weekly mode, is not built.)
+ * (`openstates+legiscan`, ADR 0010 § 3a). legiscan-member-fill, the disk loader and the legislature loader must not load
+ * them: a reload would re-create the LegiScan rows the move deleted. The weekly refresh skips only the `openstates` ones
+ * (legiscanSessionsMovedWhole) and loads the merged ones in add-only mode (legiscanSessionsMerged; § 3a item 5).
  */
 export function legiscanSessionsHandedToOpenStates(rows: CrosswalkRow[]): Set<number> {
   return new Set(rows.filter((r) => r.heldBy !== 'legiscan' && r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
+}
+
+/** LegiScan session ids of sessions held by Open States alone (`openstates`): never loaded from LegiScan again. */
+export function legiscanSessionsMovedWhole(rows: CrosswalkRow[]): Set<number> {
+  return new Set(rows.filter((r) => r.heldBy === 'openstates' && r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
+}
+
+/**
+ * LegiScan session ids of merged sessions (`openstates+legiscan`, ADR 0010 § 3a): the weekly refresh loads them in
+ * add-only mode (src/lib/legiscan/addOnly.ts), writing only roll calls Open States holds no pair for.
+ */
+export function legiscanSessionsMerged(rows: CrosswalkRow[]): Set<number> {
+  return new Set(rows.filter((r) => r.heldBy === 'openstates+legiscan' && r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
 }

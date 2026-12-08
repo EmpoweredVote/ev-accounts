@@ -8,6 +8,7 @@
  *   LEGISCAN_DRY_RUN=1      read and match, write nothing
  *   LEGISCAN_FORCE=1        ignore the unchanged-hash skip (use after the roster grows)
  *   LEGISCAN_SESSIONS=current   only the newest session (default: current,previous)
+ *   LEGISCAN_ADD_ONLY=0     skip merged sessions instead of loading them in add-only mode (the behaviour before task 49)
  *
  * One failing state does not stop the others. The job throws at the end if any state had
  * errors, so Render marks the run failed. ev-cto decision 0031.
@@ -15,6 +16,11 @@
  * A LegiScan session the session crosswalk (backend/data/bill-history/session-crosswalk.tsv) marks
  * `openstates` is never loaded: it has moved to Open States, and loading it would re-create the rows the
  * swap migration deleted (ADR 0010 § 3).
+ *
+ * A session it marks `openstates+legiscan` (merged: Open States base, LegiScan supplement, ADR 0010 § 3a) is loaded in
+ * add-only mode (addOnly.ts, importer.ts importAddOnly; bill-history task 49): only the member votes of LegiScan roll calls
+ * Open States holds no pair for, insert-only; no bill, status, subject or summary is written. The row's `add_only_*`
+ * fields count what it wrote and what it refused, and list the refusals worth a look.
  *
  * Every scheduled run (not a dry run, not a LEGISCAN_STATES pick) writes one row to ops.job_run_log
  * (job = 'legiscan', CA_0446) before it returns or throws: how many states it set out to load, how
@@ -35,8 +41,8 @@ import { pool } from '../db.js';
 import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
 import { STATE_NAMES, type SessionLabel } from './helpers.js';
 import { archiveMetrics, drainHeld, newArchiveTally } from './archive.js';
-import { emptyResult, importState, statesWithLegislators } from './importer.js';
-import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../openstates/crosswalk.js';
+import { emptyResult, importState, statesWithLegislators, type AddOnlyTally } from './importer.js';
+import { legiscanSessionsHandedToOpenStates, legiscanSessionsMerged, legiscanSessionsMovedWhole, loadCrosswalk } from '../openstates/crosswalk.js';
 
 const truthy = (v: string | undefined) => !!v && !['0', 'false', 'no', ''].includes(v.toLowerCase());
 
@@ -53,7 +59,10 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   // Sessions that moved to Open States are never loaded again (ADR 0010 § 3). A crosswalk that will not
   // parse stops the run before any state: loading without it could re-create rows a swap deleted.
   const crosswalk = loadCrosswalk();
-  const handedToOpenStates = legiscanSessionsHandedToOpenStates(crosswalk);
+  // Merged sessions are loaded add-only unless LEGISCAN_ADD_ONLY=0, which skips them as before task 49.
+  const addOnly = process.env.LEGISCAN_ADD_ONLY === undefined || truthy(process.env.LEGISCAN_ADD_ONLY);
+  const handedToOpenStates = addOnly ? legiscanSessionsMovedWhole(crosswalk) : legiscanSessionsHandedToOpenStates(crosswalk);
+  const mergedSessions = addOnly ? legiscanSessionsMerged(crosswalk) : new Set<number>();
   // Special sessions are loaded from Open States, not here; the run lists any the crosswalk does not name yet.
   const crosswalkLegiscanIds = new Set(crosswalk.filter((r) => r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
 
@@ -75,12 +84,13 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
 
   for (const state of states) {
     try {
-      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates, archiveTally, crosswalkLegiscanIds });
+      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates, mergedSessions, archiveTally, crosswalkLegiscanIds });
       total.bridgeRows += r.bridgeRows; total.bills += r.bills; total.votes += r.votes;
       total.cosponsors += r.cosponsors; total.committees += r.committees;
       total.sessionsSkipped += r.sessionsSkipped;
       total.carryRepeatsSkipped += r.carryRepeatsSkipped;
       total.specialsNotInCrosswalk.push(...r.specialsNotInCrosswalk);
+      addAddOnly(total.addOnly, r.addOnly);
       if (r.errors.length) {
         failed.push(state);
         console.error(`[legiscan] ${state}: ${r.errors.length} errors, first: ${r.errors.slice(0, 3).join(' | ')}`);
@@ -106,16 +116,29 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
       queries_this_month: used, ...archiveMetrics(archiveTally),
       held_saved: held.saved, held_still: held.stillHeld,
       specials_not_in_crosswalk: total.specialsNotInCrosswalk,
+      add_only_sessions: total.addOnly.sessions, add_only_roll_calls: total.addOnly.rollCallsWritten,
+      add_only_votes: total.addOnly.votes, add_only_refused: total.addOnly.refused,
+      add_only_refused_list: total.addOnly.refusedList, add_only_written_list: total.addOnly.writtenList,
     });
   }
   console.info(
     `[legiscan] done: ${total.bills} bills, ${total.votes} vote rows, ${total.cosponsors} cosponsors, ` +
-    `${total.sessionsSkipped} sessions unchanged, ${total.carryRepeatsSkipped} carry-over repeats left out. Queries this month: ${used}/${MONTHLY_QUERY_CAP}. ` +
+    `${total.sessionsSkipped} sessions unchanged, ${total.carryRepeatsSkipped} carry-over repeats left out. ` +
+    `Merged sessions loaded add-only: ${total.addOnly.sessions} (${total.addOnly.rollCallsWritten} roll calls, ${total.addOnly.votes} vote rows; refused ${JSON.stringify(total.addOnly.refused)}). ` +
+    `Queries this month: ${used}/${MONTHLY_QUERY_CAP}. ` +
     `Problem states: ${failed.length ? failed.join(' ') : 'none'}. ` +
     `Special sessions in no crosswalk row (load from Open States): ${total.specialsNotInCrosswalk.length ? total.specialsNotInCrosswalk.join(', ') : 'none'}`,
   );
   if (failed.length) throw new Error(`legiscan refresh had problems in: ${failed.join(', ')}`);
   return total;
+}
+
+/** Adds one state's add-only counts to the run's (a state result from an older shape may carry none). */
+function addAddOnly(into: AddOnlyTally, from: AddOnlyTally | undefined): void {
+  if (!from) return;
+  into.sessions += from.sessions; into.rollCallsWritten += from.rollCallsWritten; into.votes += from.votes;
+  for (const [k, n] of Object.entries(from.refused)) into.refused[k] = (into.refused[k] ?? 0) + n;
+  into.refusedList.push(...from.refusedList); into.writtenList.push(...from.writtenList);
 }
 
 /** One row per run for job-health. A failed write is logged, never thrown: it must not hide the run's own result. */
