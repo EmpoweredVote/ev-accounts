@@ -609,6 +609,10 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   every House bill roll call to Sen. Tyler Johnson (309) and of two Senate resolutions to Rep. Blake Johnson (4); two
   rows in the fixes file, stored rows `CA_0604`. **OH 135 is right** — Al Cutrona voted in the House on 2024-06-26 and took
   the Senate oath that evening (both journals of that day); Open States ends his House membership on 2024-06-13.
+- **A roll call that leaves out a whole side** (bill-history 4.x ID, 2026-12-08). Idaho's dump lists Senate ties with the
+  record's AYES as "no" and no nays (2024 S 1323, veto override, 17-17-1: the 17 "no" voters are the Journal's AYES), and the
+  totals repeat one side. In a state of `TALLY_CHECKED_STATES` (`billHistory.ts`), a roll call whose totals count a side no
+  listed voter takes is left out with its member votes (7 roll calls in 2017–2024). A list off by one from its totals is kept.
 - **A dump link to the wrong person of the same family name, for one printed name** (task 80, 2026-12-08). Open
   States' Utah dump ties every sponsorship printed "Peterson, Thomas W." in 2024, 2025 and 2026 (49 rows) to Karen M.
   Peterson's person; her own rows and his votes are tied right. le.utah.gov's bill data names him on every one. Fixed
