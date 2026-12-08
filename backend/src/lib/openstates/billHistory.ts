@@ -106,8 +106,11 @@ export interface SessionCounts {
   votesSkipped: Record<SkipReason, number>;
   /** Sponsorships (primary and co) not stored, by reason; `organization` is a committee sponsor. */
   sponsorshipsSkipped: Record<SkipReason | 'organization', number>;
-  /** Bills with more than one primary person sponsor: sponsor_id left null, all of them become cosponsors. */
+  /** Bills with more than one primary person sponsor: sponsor_id left null, all of them become cosponsors — unless the
+   *  routes file names the lead (`leads`, South Dakota from the record): then that member is the sponsor. */
   billsSeveralPrimaries: number;
+  /** Bills whose lead sponsor row the routes file names (`leads`, task 39). */
+  leadsFromRecord: number;
   /** Bills with at least one subject, and subject rows planned (one per bill and distinct subject). */
   billsWithSubjects: number;
   subjectRows: number;
@@ -189,7 +192,7 @@ const emptyCounts = (): SessionCounts => ({
   bills: 0, sponsors: 0, cosponsors: 0, rollCalls: 0, rollCallsNoHeldVoter: 0, memberVotes: 0, rollCallsNoBill: 0, rollCallsOtherSession: 0,
   votesSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0 },
   sponsorshipsSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0, organization: 0 },
-  billsSeveralPrimaries: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
+  billsSeveralPrimaries: 0, leadsFromRecord: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
   overrideRoutes: { votes: 0, sponsorships: 0 },
   officialListVotes: 0,
   rollCallsCommittee: 0, rollCallsChamberFromSize: 0, rollCallsCarryRepeat: 0, rollCallsBeforeTerm: 0,
@@ -514,7 +517,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   // --- Bills of the sessions to load.
   interface BillWork {
     plan: SessionPlan; sessionUuid: string; bill: BillPlan; classes: Set<string>; passed: boolean;
-    sponsorships: Array<{ name: string; entity: string; primary: boolean; personId: string | null }>;
+    sponsorships: Array<{ rowId: string; name: string; entity: string; primary: boolean; personId: string | null }>;
   }
   const bills = new Map<string, BillWork>();
   // Carry-over states: the session before each planned one (by start year), read from the dump whether planned or not.
@@ -564,7 +567,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   }
   for await (const r of rows('billsponsorship')) {
     const b = bills.get(r.bill_id!);
-    if (b) b.sponsorships.push({ name: r.name ?? '', entity: r.entity_type ?? '', primary: r.primary === 't', personId: route('sponsorships', r.id!, r.person_id, b.plan) });
+    if (b) b.sponsorships.push({ rowId: r.id!, name: r.name ?? '', entity: r.entity_type ?? '', primary: r.primary === 't', personId: route('sponsorships', r.id!, r.person_id, b.plan) });
   }
 
   // --- Roll calls of the sessions to load.
@@ -651,6 +654,11 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       }
     }
   }
+  for (const [rowId, l] of Object.entries(opts.routes?.leads ?? {})) {
+    if (planned.has(l.session) && !seenRows.sponsorships.has(rowId)) {
+      throw new Error(`${state} ${l.session}: the routes file names sponsorship row ${rowId} (${l.bill}) as a lead, which this extract does not hold. Re-run convert.py --override-routes on this extract.`);
+    }
+  }
 
   const dropped = planCopies(state, [...loadBySessionUuid.values()], events, opts.copies ?? []);
 
@@ -688,6 +696,17 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     bill.statusLabel = statusFromActions(b.classes, b.passed);
     const primaries = b.sponsorships.filter((s) => s.primary && s.entity === 'person');
     if (primaries.length > 1) plan.counts.billsSeveralPrimaries++;
+    // The lead the routes file names (South Dakota, from the legislature's record): the one sponsor, the rest cosponsors.
+    const leads = b.sponsorships.filter((s) => opts.routes?.leads?.[s.rowId]);
+    if (leads.length > 1) throw new Error(`${state} ${plan.identifier} ${bill.number}: the routes file names ${leads.length} leads (${leads.map((s) => s.rowId).join(', ')}). Re-run convert.py --override-routes.`);
+    const lead = leads[0];
+    if (lead) {
+      const l = opts.routes!.leads![lead.rowId];
+      if (lead.entity !== 'person' || !lead.primary || l.session !== plan.identifier) {
+        throw new Error(`${state} ${plan.identifier} ${bill.number}: the routes file names sponsorship row ${lead.rowId} as the lead (${l.session} ${l.bill}), but the extract has it as a ${lead.primary ? 'primary' : 'non-primary'} ${lead.entity} row of ${plan.identifier}. Re-run convert.py --override-routes.`);
+      }
+      plan.counts.leadsFromRecord++;
+    }
     const co = new Set<string>();
     for (const s of b.sponsorships) {
       if (s.entity !== 'person') { plan.counts.sponsorshipsSkipped.organization++; continue; }
@@ -698,7 +717,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         continue;
       }
       noteMatched(plan, r.pid);
-      if (s.primary && primaries.length === 1) bill.sponsorId = r.pid;
+      if (lead ? s === lead : s.primary && primaries.length === 1) bill.sponsorId = r.pid;
       else co.add(r.pid);
     }
     if (bill.sponsorId) co.delete(bill.sponsorId);

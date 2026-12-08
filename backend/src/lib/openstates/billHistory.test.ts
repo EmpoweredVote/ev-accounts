@@ -65,7 +65,7 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       rollCallsOtherSession: 0,
       votesSkipped: { not_held: 1, name_only: 1, two_people: 0, no_person_id: 1 },
       sponsorshipsSkipped: { not_held: 2, name_only: 0, two_people: 0, no_person_id: 0, organization: 1 },
-      billsSeveralPrimaries: 0,
+      billsSeveralPrimaries: 0, leadsFromRecord: 0,
       billsWithSubjects: 1,   // HB 1001
       subjectRows: 3,         // NAMED ACTS, "RESOLUTIONS, HONORS", TAXES (" TAXES" is the same label once trimmed)
       matchedPeople: 2,

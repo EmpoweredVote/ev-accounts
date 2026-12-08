@@ -500,6 +500,7 @@ def sd_same_member(printed, m):
 
 NV_PAGE = {}  # Nevada: bill id -> its NELIS page, from the Votes tab the fetch read (see SRC_RULES, nv_links)
 SD_SP = {}  # South Dakota: bill id -> the record's sponsors and the introduced text (supplements 'sponsors')
+SD_SP_FILE = {}  # South Dakota: session identifier -> the supplement file its record sponsors were read from
 # South Dakota votes a consent calendar as ONE roll call on many bills, and the dump files a copy under each bill: there a
 # roll call is known by (bill, address), so one bill's copy never stands in for another's.
 PER_BILL = FLOOR_FROM_RECORD
@@ -584,6 +585,7 @@ for f in sorted(glob.glob(os.path.join(WORK, "supplements", ST, "*.json"))):
             if not cb:
                 sys.exit(f"{f}: bill {ident!r} is not in session {sp['session']} of this extract")
             SD_SP[cb] = spn
+            SD_SP_FILE[sp["session"]] = f
     for ident in sp.get("checked", {}):
         cb = bill_by_key.get((sid, re.sub(r"[\s.]+", "", ident).upper()))
         if cb:
@@ -885,6 +887,33 @@ def official_seat(pid, sid, ch, label):
 # Open States person with a district Open States gives them (two Open States records for one member fit twice and are
 # refused). --override-routes refuses a person two labels of the session give, and lets name_overrides.json win.
 FIRST_NAME_LABEL = re.compile(r"^(.+?)\s*\(([^()]+)\)$")
+
+
+def sd_lead_row(bid):
+    """South Dakota (--override-routes `leads`, task 39): the dump's sponsorship row of the bill's lead sponsor, or
+    (None, why). The dump marks every SD sponsor primary, so the importer can name no lead; the record can. The lead is
+    the record's prime sponsor (type "P") whom the introduced text names ("Introduced by: ..."); when the text names a
+    prime of each chamber, the one of the chamber the bill starts in (its number's first letter). It must fit exactly
+    one of the dump's person rows of the bill, by sd_same_member, and that row must be primary."""
+    spn = SD_SP.get(bid)
+    if spn is None:
+        return None, "no record"
+    if "refused" in spn:
+        return None, "record refused"
+    on = [m for m in spn["members"] if m["on_text"] and m["type"] == "P"]
+    if not on:
+        return None, "no prime sponsor named on the text"
+    if len(on) > 1:
+        origin = bnum(bills[bid]["identifier"])[:1]
+        on = [m for m in on if m["chamber"] == origin]
+        if len(on) != 1:
+            return None, "no single prime of the bill's chamber on the text"
+    rows_ = [r for r in by_bill[bid]["billsponsorship"] if r["entity_type"] == "person" and sd_same_member(r["name"] or "", on[0])]
+    if len(rows_) != 1:
+        return None, f"the lead fits {len(rows_)} dump rows"
+    if rows_[0]["primary"] != "t":
+        return None, "the lead's dump row is not primary"
+    return rows_[0], None
 
 
 def official_list_person(sid, ch, label):
@@ -1601,6 +1630,25 @@ if a.override_routes:
             if how and pid != sp["person_id"]:
                 out["sponsorships"][sp["id"]] = {"session": sessions[sid]["identifier"], "from": sp["person_id"], "to": pid, "by": how}
                 n[("sponsorships", how)] += 1
+    # South Dakota: the lead sponsor of each bill, from the record (sd_lead_row). Only where the dump has several
+    # primary sponsors: the importer names a lead itself when there is one. The supplement files are named by sha256.
+    leads, used_records = {}, set()
+    if RULES.get("sd_sponsors_from_text"):
+        for bid, b in bills.items():
+            sid = b["legislative_session_id"]
+            if want and sessions[sid]["identifier"] not in want:
+                continue
+            people = [r for r in by_bill[bid]["billsponsorship"] if r["entity_type"] == "person"]
+            if sum(1 for r in people if r["primary"] == "t") < 2:
+                continue
+            row, why = sd_lead_row(bid)
+            if row is None:
+                n[("leads", f"none: {why}")] += 1
+                continue
+            ident = sessions[sid]["identifier"]
+            leads[row["id"]] = {"session": ident, "bill": b["identifier"]}
+            used_records.add(ident)
+            n[("leads", "record")] += 1
     counts = {f"{k} by {h}": c for (k, h), c in sorted(n.items())}
     json.dump({"state": ST, "extract": os.path.relpath(X, WORK), "extract_meta": {"dump": meta.get("dump"), "extracted_at": meta.get("extracted_at")},
                "name_overrides_sha256": sha256_of(OVR_PATH), "sessions": sorted(want) or None,
@@ -1610,7 +1658,9 @@ if a.override_routes:
                                       if isinstance(OFFICIAL_LIST_FILES[i], tuple) else
                                       [{"url": u, "path": f, "sha256": sha256_of(f)} for u, f in OFFICIAL_LIST_FILES[i]])
                                   for i in sorted(used_lists)},
-               "counts": counts, **out}, open(a.override_routes, "w"), indent=1, ensure_ascii=False)
+               "counts": counts, **out,
+               **({"leads": leads, "record_files": {i: {"path": SD_SP_FILE[i], "sha256": sha256_of(SD_SP_FILE[i])} for i in sorted(used_records)}}
+                  if leads else {})}, open(a.override_routes, "w"), indent=1, ensure_ascii=False)
     print(f"--override-routes: {a.override_routes}: " + (", ".join(f"{k} {v}" for k, v in counts.items()) or "no row moved"), flush=True)
     sys.exit(0)
 
