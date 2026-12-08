@@ -153,3 +153,30 @@ describe('writeSessionPlan with a LegiScan disk plan (task 4.IN-b)', () => {
     await expect(writeSessionPlan(fakeDb().query, c)).rejects.toThrow(/not a openstates session row/);
   });
 });
+
+// task 9x FL follow-ups (2026-12-08): --only-people on a session a LegiScan supplement filled must not write the plan's
+// NULL over a stored sponsor, and drops a cosponsor link only where the stored sponsor is the planned one.
+describe('writeSessionPlan fillSponsorOnly (--only-people on a supplemented session)', () => {
+  it('by default sets the planned sponsor (a NULL included) over the stored one', async () => {
+    const db = fakeDb();
+    await writeSessionPlan(db.query, plan());
+    const bills = db.calls.find((c) => c.sql.includes('INTO essentials.legislative_bills'))!;
+    expect(bills.sql).toMatch(/sponsor_id = EXCLUDED\.sponsor_id,/);
+  });
+  it('with fillSponsorOnly keeps a stored sponsor and fills only a NULL', async () => {
+    const db = fakeDb();
+    await writeSessionPlan(db.query, plan(), { fillSponsorOnly: true });
+    const bills = db.calls.find((c) => c.sql.includes('INTO essentials.legislative_bills'))!;
+    expect(bills.sql).toMatch(/sponsor_id = COALESCE\(essentials\.legislative_bills\.sponsor_id, EXCLUDED\.sponsor_id\),/);
+    expect(bills.sql).not.toMatch(/sponsor_id = EXCLUDED\.sponsor_id/);
+  });
+  it('with fillSponsorOnly drops a cosponsor link only where the stored sponsor is the planned one', async () => {
+    const db = fakeDb({ staleCosponsor: true });
+    await writeSessionPlan(db.query, plan(), { fillSponsorOnly: true });
+    const del = db.calls.find((c) => c.sql.includes('DELETE FROM essentials.legislative_bill_cosponsors'))!;
+    expect(del.sql).toMatch(/AND b\.sponsor_id = v\.politician_id/);
+    const plain = fakeDb({ staleCosponsor: true });
+    await writeSessionPlan(plain.query, plan());
+    expect(plain.calls.find((c) => c.sql.includes('DELETE FROM essentials.legislative_bill_cosponsors'))!.sql).not.toMatch(/b\.sponsor_id = v\.politician_id/);
+  });
+});
