@@ -145,7 +145,9 @@ export async function proposeChange(
   // The first proposal seeds the row with the speaker's current identity (patch wins), so a
   // later null means "cleared", not "untouched". ON CONFLICT only writes the patch columns.
   const allKeys = Object.keys(PATCH_COLUMNS) as (keyof ReviewPatch)[];
-  const inserted: ReviewPatch = { ...seed, ...effective };
+  // A new row learns no voice unless the patch asks for it (on-the-record#325): written here,
+  // not left to the column default. Insert-only, so an edit never resets a row's existing choice.
+  const inserted: ReviewPatch = { learnVoice: false, ...seed, ...effective };
   const patchKeys = allKeys.filter((k) => effective[k] !== undefined);
   const insertKeys = allKeys.filter((k) => inserted[k] !== undefined);
   const cols = patchKeys.map((k) => PATCH_COLUMNS[k]);

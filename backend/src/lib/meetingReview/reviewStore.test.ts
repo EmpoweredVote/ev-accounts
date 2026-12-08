@@ -37,14 +37,14 @@ describe('proposeChange', () => {
     const [sql, params] = query.mock.calls[0];
     expect(sql).toContain('local_slug = EXCLUDED.local_slug');
     expect(sql).toContain('politician_id = EXCLUDED.politician_id');
-    expect(params).toEqual(['m1', 'S', 'a', 'p1', 'jane-doe', null]);
+    expect(params).toEqual(['m1', 'S', 'a', 'p1', 'jane-doe', null, false]);
   });
 
   it('setting localSlug nulls politician fields', async () => {
     query.mockResolvedValue({ rows: [row()] });
     await proposeChange('m1', 'S', { localSlug: 'bob' }, 'a');
     const [, params] = query.mock.calls[0];
-    expect(params).toEqual(['m1', 'S', 'a', null, null, 'bob']);
+    expect(params).toEqual(['m1', 'S', 'a', null, null, 'bob', false]);
   });
 
   it('leaves untouched columns out of the update', async () => {
@@ -82,7 +82,36 @@ describe('proposeChange seed', () => {
   it('a patch identity still excludes the other identity in the seeded insert', async () => {
     query.mockResolvedValue({ rows: [row()] });
     await proposeChange('m1', 'S', { localSlug: 'bob' }, 'a', { politicianId: 'p1', politicianSlug: 'pol' });
-    expect(query.mock.calls[0][1]).toEqual(['m1', 'S', 'a', null, null, 'bob']);
+    expect(query.mock.calls[0][1]).toEqual(['m1', 'S', 'a', null, null, 'bob', false]);
+  });
+});
+
+describe('proposeChange learn voice default (on-the-record#325)', () => {
+  it('a new row without learnVoice in the patch stores learn_voice = false', async () => {
+    query.mockResolvedValue({ rows: [row({ learn_voice: false })] });
+    await proposeChange('m1', 'S', { displayName: 'Jane' }, 'a', { displayName: null, politicianId: null });
+    const [sql, params] = query.mock.calls[0];
+    const insertPart = sql.split('ON CONFLICT')[0];
+    const cols = insertPart.slice(insertPart.indexOf('(') + 1, insertPart.indexOf(')')).split(',').map((c: string) => c.trim());
+    const i = cols.indexOf('learn_voice');
+    expect(i).toBeGreaterThan(-1);
+    // VALUES are $1..$3 then literals for status/proposed_at/updated_at; column i past those maps to params[i - 3].
+    expect(params[i - 3]).toBe(false);
+  });
+
+  it('an edit to an existing row does not reset learn_voice', async () => {
+    query.mockResolvedValue({ rows: [row({ learn_voice: true, display_name: 'New' })] });
+    await proposeChange('m1', 'S', { displayName: 'New' }, 'a');
+    const updatePart = query.mock.calls[0][0].split('DO UPDATE SET')[1].split('RETURNING')[0];
+    expect(updatePart).not.toContain('learn_voice');
+  });
+
+  it('a patch that sets learnVoice true still wins on insert', async () => {
+    query.mockResolvedValue({ rows: [row()] });
+    await proposeChange('m1', 'S', { learnVoice: true }, 'a');
+    const [sql, params] = query.mock.calls[0];
+    expect(sql).toContain('learn_voice = EXCLUDED.learn_voice');
+    expect(params).toEqual(['m1', 'S', 'a', true]);
   });
 });
 
