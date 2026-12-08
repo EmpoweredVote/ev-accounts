@@ -50,6 +50,17 @@ describe('aliasNumber', () => {
     expect(mergeBillKey('NC', 'SJR 12')).toBe(mergeBillKey('NC', 'S12'));
     expect(mergeBillKey('NC', 'HB 1')).not.toBe(mergeBillKey('NC', 'S1'));
   });
+
+  it('drops the EX Open States puts after a Georgia extraordinary-session number, and nothing else', () => {
+    // GA 2018_ss and 2020_ss (disk-gaps run, W1): Open States `HR 1EX`, LegiScan `HR1`.
+    expect(mergeBillKey('GA', 'HR 1EX')).toBe(mergeBillKey('GA', 'HR1'));
+    expect(mergeBillKey('GA', 'HB 5EX')).toBe(mergeBillKey('GA', 'HB5'));
+    expect(mergeBillKey('GA', 'SR 7EX')).toBe(mergeBillKey('GA', 'SR7'));
+    expect(mergeBillKey('GA', 'HB 5EX')).not.toBe(mergeBillKey('GA', 'HR5'));
+    expect(aliasNumber('GA', 'HB 1')).toBe('HB 1');
+    expect(aliasNumber('GA', 'HB 1F')).toBe('HB 1F');
+    expect(mergeBillKey('OH', 'HB 1EX')).not.toBe(mergeBillKey('OH', 'HB1'));
+  });
 });
 
 describe('planMerge', () => {

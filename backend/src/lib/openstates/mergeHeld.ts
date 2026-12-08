@@ -49,8 +49,15 @@ export interface LsVoteRow {
  * a chamber from one sequence per session, so chamber + number pairs one to one: measured on the 2026-11 dump, 0
  * collisions over all 24 FL sessions 2017–2027 (24,750 bills; control: an added `HB 1F` beside `HJR 1F` collides), and
  * the six 2025–2026 specials pair 64 = 64 (bill-history task 74). `SPB` (a committee's proposed bill) is left alone.
+ * GA: in an extraordinary session Open States writes `HR 1EX`, LegiScan `HR1`. Measured on the 2026-11 dump: only 2018_ss
+ * (18 bills) and 2020_ss (9) carry EX, every bill of each does, and dropping it collides nowhere over all 12 GA sessions
+ * 2013–2026 (disk-gaps run, W1, 2026-12-08); 2020_ss then pairs 9 = 9, 2018_ss 18 of LegiScan's 40.
  */
 export function aliasNumber(state: string, number: string): string {
+  if (state === 'GA') {
+    const m = number.toUpperCase().match(/^([A-Z]+)\s*(\d+)EX$/);
+    if (m) return `${m[1]} ${m[2]}`;
+  }
   if (state === 'FL') {
     const m = number.toUpperCase().replace(/\s+/g, '').match(/^([HS])(?:B|JR|M|R|CR)?0*(\d+)[A-Z]?$/);
     if (m) return `${m[1]}${m[2]}`;
