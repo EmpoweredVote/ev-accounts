@@ -1,5 +1,8 @@
 -- CA_0645_tx_former_legislators_legiscan_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (bill-history disk-gaps run, W5 TX).
+-- APPLIED to prod 2026-12-08 under Chris's blanket permission for the disk-gaps run (apply-migration-file.mjs; 6 inserted).
+-- Then the TX supplement from disk (PR #2058): the 12 sessions' totals rose by 9,361 member votes with these ids (dry run before
+-- 353,084, after 362,445; all applied).
 --
 -- =============================================================================
 -- CA_0645: LegiScan person ids for six former Texas legislators who now sit in the U.S. House
