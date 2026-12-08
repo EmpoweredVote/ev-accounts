@@ -1,5 +1,9 @@
 -- CA_0589_tn_legiscan_ids_by_seat_lowe_bowling.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-38-nv-pa-tn-ga).
+-- APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (apply-migration-file.mjs; read back: 2 seat
+-- rows). Then filled from disk (legiscan-member-fill.ts --from-disk, no LegiScan query): votes 2002 0 -> 9,336, 2161
+-- 0 -> 10,095 (cosponsor rows offered 463 / 529; sponsors filled 189 / 232); read back by session_id = vote-file count
+-- (Lowe 5,087 / 5,290; Bowling 4,249 / 4,805). Control Lowell Russell (linked, untouched) 5,006 / 5,398 before and after.
 -- Inserts only; overwrites nothing, so there are no old values to record. Rollback:
 --   DELETE FROM essentials.legislative_politician_id_map WHERE id_type = 'legiscan' AND source LIKE '%(CA_0589)';
 --
