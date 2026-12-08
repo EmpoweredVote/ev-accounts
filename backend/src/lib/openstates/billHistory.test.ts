@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { carryOverVerdict, localDay, missingSide, pgArray, planOpenStatesImport, regularSessionName, rollCallBySize, specialSessionName, termVerdict, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, TALLY_CHECKED_STATES, type SessionPlan } from './billHistory.js';
+import { carryOverVerdict, localDay, missingSide, pgArray, planOpenStatesImport, regularSessionName, vaCommitteeFromSource, rollCallBySize, specialSessionName, termVerdict, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, TALLY_CHECKED_STATES, type SessionPlan } from './billHistory.js';
 import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, legiscanSessionsMerged, legiscanSessionsMovedWhole, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
@@ -464,6 +464,27 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(rollCallBySize('ID', 'lower', 61, 'passage')).toEqual({ chamber: 'lower', question: 'House: passage', committee: false, chamberFromSize: false });
     expect(rollCallBySize('ID', 'upper', 34, 'passage')).toEqual({ chamber: 'upper', question: 'Senate: passage', committee: false, chamberFromSize: false });
     expect(() => rollCallBySize('ID', null, 45, 'passage')).toThrow(/between the Senate/);
+  });
+  it('VA: the LIS vote page names a committee (H15V…, S04V…, H2001V…, S10C…) or the floor (HV…, SV…); the size names the floor\'s chamber', () => {
+    expect(vaCommitteeFromSource('http://lis.virginia.gov/cgi-bin/legp604.exe?191+vot+H15V0046+SB1179')).toEqual({ chamber: 'lower' });
+    expect(vaCommitteeFromSource('http://lis.virginia.gov/cgi-bin/legp604.exe?191+vot+H2001V0061+SB1152')).toEqual({ chamber: 'lower' });
+    expect(vaCommitteeFromSource('https://lis.virginia.gov/cgi-bin/legp604.exe?221+vot+S04V0247+HB1043')).toEqual({ chamber: 'upper' });
+    expect(vaCommitteeFromSource('http://lis.virginia.gov/cgi-bin/legp604.exe?191+vot+S10C0148+HB0246')).toEqual({ chamber: 'upper' });
+    expect(vaCommitteeFromSource('https://lis.virginia.gov/cgi-bin/legp604.exe?221+vot+SV0576+HB0889')).toBeNull();
+    expect(vaCommitteeFromSource('http://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HJ656')).toBeNull();
+    expect(rollCallBySize('VA', 'lower', 22, 'Reported from Transportation', ['https://lis.virginia.gov/cgi-bin/legp604.exe?221+vot+H19V0079+SB0216'])).toEqual({ chamber: 'lower', question: 'House Committee: Reported from Transportation', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('VA', null, 99, 'Passed House', ['http://lis.virginia.gov/cgi-bin/legp604.exe?171+sum+HB1974', 'http://lis.virginia.gov/cgi-bin/legp604.exe?171+vot+HV2077+HB1974'])).toEqual({ chamber: 'lower', question: 'House: Passed House', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('VA', 'upper', 40, 'Passed Senate', ['https://lis.virginia.gov/cgi-bin/legp604.exe?221+vot+SV0576+HB0889'])).toEqual({ chamber: 'upper', question: 'Senate: Passed Senate', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('VA', null, 46, 'Election by House', ['http://lis.virginia.gov/cgi-bin/legp604.exe?181+vot+HV1513+HR0209'])).toEqual({ chamber: 'lower', question: 'House: Election by House', committee: false, chamberFromSize: true });
+    expect(() => rollCallBySize('VA', 'upper', 15, 'Reported', ['http://lis.virginia.gov/cgi-bin/legp604.exe?191+vot+H15V0046+SB1179'])).toThrow(/committee code/);
+    // 2019 SR 97 "Election by Senate", 21 voters, on a floor page: the Senate floor, not a committee.
+    expect(rollCallBySize('VA', 'upper', 21, 'Election by Senate', ['http://lis.virginia.gov/cgi-bin/legp604.exe?191+vot+SV0045SR0097+SR0097'])).toEqual({ chamber: 'upper', question: 'Senate: Election by Senate', committee: false, chamberFromSize: false });
+    // 2025+ vote-details pages name no committee: 22 voters or fewer is a committee of the labelled chamber.
+    expect(rollCallBySize('VA', 'lower', 8, 'Subcommittee recommends reporting', ['https://lis.virginia.gov/vote-details/HB246/20261/None'])).toEqual({ chamber: 'lower', question: 'House Committee: Subcommittee recommends reporting', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('VA', 'upper', 40, 'Passed Senate', ['https://lis.virginia.gov/vote-details/SB184/20261/None'])).toEqual({ chamber: 'upper', question: 'Senate: Passed Senate', committee: false, chamberFromSize: false });
+    // A roll call that lists no voter (totals only) writes no member vote: its label stands, the size says nothing.
+    expect(rollCallBySize('VA', 'lower', 0, 'Passed House', ['https://lis.virginia.gov/cgi-bin/legp604.exe?231+vot+HV0001+HB0001'])).toEqual({ chamber: 'lower', question: 'House: Passed House', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('MD', 'lower', 0, 'Passed', [])).toEqual({ chamber: 'lower', question: 'House: Passed', committee: false, chamberFromSize: false });
   });
   it('KY: floor votes only; Senate 38 seats (34-42 listed), House 100 (95-103); 2020-2026 file a roll call under its bill\'s chamber, so the size decides', () => {
     expect(rollCallBySize('KY', 'lower', 38, 'PASS HB 264 W/ scs1')).toEqual({ chamber: 'upper', question: 'Senate: PASS HB 264 W/ scs1', committee: false, chamberFromSize: true });
