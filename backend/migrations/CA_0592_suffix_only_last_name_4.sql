@@ -1,5 +1,7 @@
 -- CA_0592_suffix_only_last_name_4.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-66).
+-- APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (apply-migration-file.mjs; 4 rows updated). Read back:
+-- the four rows hold the new values; suffix-only last_name rows nationwide = 0.
 --
 -- =============================================================================
 -- CA_0592: four politicians stored a name suffix ("Jr.", "II") as their last_name
