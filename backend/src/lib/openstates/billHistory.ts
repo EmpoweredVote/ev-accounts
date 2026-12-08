@@ -342,6 +342,10 @@ export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number
   CO: { committeeMax: 20, upperMax: 35, lowerMin: 63, sizeOverLabel: true },
   // Hawaii (task 40 HI, 2026-12-07): the 2017–2025 dump holds committee votes only (≤ 20 voters); Senate 25, House 51.
   HI: { committeeMax: 20, upperMax: 25, lowerMin: 26 },
+  // Minnesota (task 40 MN, 2026-12-07): the dump holds floor votes only (no committee roll calls; committeeMax -1 so no
+  // size reads as one). Senate 67 seats, House 134; measured 2017-2018 … 2025-2026: Senate 59–67 voters, House 69–134.
+  // 2017s1 files its 15 House roll calls (123–133 voters, every one a House member) under the whole legislature.
+  MN: { committeeMax: -1, upperMax: 67, lowerMin: 68 },
 };
 
 /**
