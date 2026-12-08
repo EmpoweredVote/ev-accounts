@@ -44,8 +44,17 @@ export interface LsVoteRow {
  * States and `AB160A` in LegiScan (46 in the 2025 session, 7 in 2023; measured 2026-12-07, task 35 item 2).
  * CO: Open States puts the session's two-digit year in every number (`HB 25-1031`), LegiScan does not (`HB1031`);
  * Colorado numbers each bill once a year, so dropping the year pairs one to one (2025: 733 = 733, bill-history 4.x CO).
+ * FL: LegiScan writes only the chamber letter and a padded number (`H0001`, `S0580`); Open States writes the measure's
+ * type and, in a special session, the session's letter (`HJR 1F`, `HR 8001C`, `SB 580`). Florida numbers every measure of
+ * a chamber from one sequence per session, so chamber + number pairs one to one: measured on the 2026-11 dump, 0
+ * collisions over all 24 FL sessions 2017–2027 (24,750 bills; control: an added `HB 1F` beside `HJR 1F` collides), and
+ * the six 2025–2026 specials pair 64 = 64 (bill-history task 74). `SPB` (a committee's proposed bill) is left alone.
  */
 export function aliasNumber(state: string, number: string): string {
+  if (state === 'FL') {
+    const m = number.toUpperCase().replace(/\s+/g, '').match(/^([HS])(?:B|JR|M|R|CR)?0*(\d+)[A-Z]?$/);
+    if (m) return `${m[1]}${m[2]}`;
+  }
   if (state === 'NV') {
     const m = number.toUpperCase().replace(/\s+/g, '').match(/^([A-Z]+)(\d+)-\d+$/);
     if (m) return `${m[1]}${m[2]}A`;

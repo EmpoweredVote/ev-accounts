@@ -678,6 +678,11 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'HI 2025 lower 3484e323>12d661c2',
       'IN 2024 lower 5e19b0fa>5fd5f8d8', // task 72: House "Johnson" is Rep. Blake Johnson, not Sen. Tyler Johnson
       'IN 2024 upper 5fd5f8d8>5e19b0fa',
+      'FL 2025B lower df1d6ab6>e4bf077a', // task 74: House "Smith" is Rep. David Smith (HD-38), not Sen. Carlos Guillermo Smith
+      'FL 2025C lower df1d6ab6>e4bf077a',
+      'FL 2026D lower df1d6ab6>e4bf077a',
+      'FL 2026E lower df1d6ab6>e4bf077a',
+      'FL 2026F upper e4bf077a>df1d6ab6', // and the Senate "Smith" of 2026F is Carlos Guillermo Smith (SD-17)
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
