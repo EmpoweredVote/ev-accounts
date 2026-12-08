@@ -568,7 +568,11 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   `CA_0602`. **A general rule ("refuse a vote whose person sits in the other chamber") was measured and rejected:** its
   dry run over every loaded session (membership on the roll call's date) would refuse 52,905 held votes: HI 2025's 772
   (wrong) and WA 29,759, SD 21,969, IN 313, OH 92. The WA and SD ones are members who changed chamber, whose Open States
-  memberships are missing or wrongly dated, so their votes are right; IN and OH are not checked yet. Script: `.planning/research/bill-history/71/guard_dry.py`.
+  memberships are missing or wrongly dated, so their votes are right. Script: `.planning/research/bill-history/71/guard_dry.py`.
+  Task 72 checked the other two on the legislature's record: **IN 2024 was wrong** — the dump ties the bare "Johnson" of
+  every House bill roll call to Sen. Tyler Johnson (309) and of two Senate resolutions to Rep. Blake Johnson (4); two
+  rows in the fixes file, stored rows `CA_0604`. **OH 135 is right** — Al Cutrona voted in the House on 2024-06-26 and took
+  the Senate oath that evening (both journals of that day); Open States ends his House membership on 2024-06-13.
 - Skipping is safe to undo. The dump keeps every person id. If a politician row and a trusted id are
   added later, re-running the importer for that session adds their rows, because every write is an
   upsert on the source's own ids.
