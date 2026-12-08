@@ -8,7 +8,7 @@ const HASH = '0123456789abcdef0123456789abcdef';
 let root: string;
 
 /** A LegiScan dataset folder as research saved it: .legiscan.json, IN/<session>/{bill,vote,people}, hash.md5. */
-function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: string } = {}): string {
+function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: string; voteless?: boolean } = {}): string {
   root = fs.mkdtempSync(path.join(os.tmpdir(), 'ls-disk-'));
   const sid = opts.sessionId ?? 1408;
   const dir = path.join(root, `IN-${sid}`);
@@ -32,6 +32,7 @@ function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: strin
     votes: [{ roll_call_id: 500 }, { roll_call_id: 500 }, { roll_call_id: 501 }, { roll_call_id: 999 }],
   });
   bill(101, 'HB1002', { sponsors: [{ people_id: 3, sponsor_order: 1 }], votes: [{ roll_call_id: 502 }] });
+  if (opts.voteless) bill(102, 'HB1003', { sponsors: [{ people_id: 1, sponsor_order: 1 }], votes: [] });
   const rc = (id: number, billId: number, body: object) =>
     fs.writeFileSync(path.join(ses, 'vote', `${id}.json`), JSON.stringify({ roll_call: { roll_call_id: id, bill_id: billId, ...body } }));
   rc(500, 100, {
@@ -114,7 +115,7 @@ describe('planDiskSession', () => {
 
 describe('corrections from the official roll call', () => {
   const fix = (o: Partial<Correction>): Correction => ({
-    kind: 'member', sessionId: 1408, rollCallId: 500, peopleId: 2, legiscanVote: 'Nay', officialVote: 'Yea',
+    kind: 'member', sessionId: 1408, rollCallId: 500, billNumber: 'HB1001', peopleId: 2, legiscanVote: 'Nay', officialVote: 'Yea',
     officialYea: null, officialNay: null, url: 'https://iga.in.gov/x.pdf', ...o,
   });
   const run = (corrections: Correction[]) =>
@@ -123,7 +124,7 @@ describe('corrections from the official roll call', () => {
   it("sets a held member's position and the roll call's tally to the official values", () => {
     const p = run([fix({}), fix({ kind: 'tally', peopleId: null, legiscanVote: '', officialVote: '', officialYea: 69, officialNay: 28 })]);
     expect(p.votes.map((v) => [v.politicianId, v.position, v.yeaCount, v.nayCount])).toEqual([['pol-1', 'yea', 69, 28], ['pol-2', 'yea', 69, 28]]);
-    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0 });
+    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, notABillDropped: 0 });
   });
 
   it('checks a correction for a member we do not hold against the dataset, and writes no row', () => {
@@ -144,6 +145,27 @@ describe('corrections from the official roll call', () => {
     expect(p.corrected).toMatchObject({ wrongPersonDropped: 1, membersApplied: 0 });
     expect(() => run([fix({ kind: 'wrong_person', peopleId: 1, legiscanVote: 'Nay', officialVote: '' })])).toThrow(/dataset says Yea.*stale/);
     expect(() => run([fix({ kind: 'wrong_person', peopleId: 1, rollCallId: 777, legiscanVote: 'Yea', officialVote: '' })])).toThrow(/match nothing/);
+  });
+
+  it('drops a not_a_bill row: a bill number the legislature does not hold (TN 110 HB2730), only when it has no roll call', () => {
+    const nab = (billNumber: string) => fix({ kind: 'not_a_bill', billNumber, rollCallId: 0, peopleId: null, legiscanVote: '', officialVote: '' });
+    const runV = (corrections: Correction[]) =>
+      planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset({ voteless: true }), 'IN', 1408), entry, bridge, ambiguous: new Set([4]), corrections });
+    expect(runV([]).bills.map((b) => b.number).sort()).toEqual(['HB1001', 'HB1002', 'HB1003']);
+    const p = runV([nab('HB1003')]);
+    expect(p.bills.map((b) => b.number).sort()).toEqual(['HB1001', 'HB1002']);
+    expect(p.corrected).toMatchObject({ notABillDropped: 1 });
+    expect(() => runV([nab('HB1002')])).toThrow(/HB1002.*roll call/);
+    expect(() => runV([nab('HB9999')])).toThrow(/match nothing.*HB9999/);
+  });
+
+  it('parses a not_a_bill row: the bill column, no roll call, people or votes', () => {
+    const head = 'kind\tlegiscan_session_id\troll_call_id\tbill\tdate\tpeople_id\tmember\tlegiscan_vote\tofficial_vote\tofficial_label\tofficial_yea\tofficial_nay\tofficial_url';
+    const ok = `${head}\nnot_a_bill\t1428\t\tHB2730\t2018-02-01\t\t\t\t\tBill not found\t\t\thttps://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2730&ga=110\n`;
+    expect(parseCorrections(ok).map((c) => [c.kind, c.billNumber, c.rollCallId, c.peopleId])).toEqual([['not_a_bill', 'HB2730', 0, null]]);
+    expect(() => parseCorrections(ok.replace('\t\tHB2730', '\t5\tHB2730'))).toThrow(/not_a_bill/);
+    expect(() => parseCorrections(ok.replace('\tHB2730\t', '\t\t'))).toThrow(/not_a_bill/);
+    expect(() => parseCorrections(ok + ok.split('\n')[1] + '\n')).toThrow(/twice/);
   });
 
   it('parses a wrong_person row: people_id and legiscan_vote required, no official_vote', () => {

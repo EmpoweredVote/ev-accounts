@@ -462,7 +462,11 @@ refuses, no swap.** No LegiScan API call and no counted download.
   the same number is refused (`type_shadow`, listed). South Carolina (disk-gaps run, 2026-12-08): LegiScan holds `S1579`
   (2019-2020) with the summary and introduction date of S 1079 ("Suits and Sneakers Day", 2020-02-05); scstatehouse.gov holds
   no S 1579 that session. A LegiScan-only bill with the summary and introduction date of exactly one paired bill of the same
-  type is refused (`summary_shadow`, listed). Virginia (disk-gaps run, 2026-12-08): LegiScan writes a joint resolution `HJR1`,
+  type is refused (`summary_shadow`, listed). Tennessee (disk-gaps run, 2026-12-08): LegiScan's 110th dataset holds HB2728-HB2819,
+  numbers the General Assembly's bill search does not know; 72 are refused by `summary_shadow`, and the 20 whose twin's summary
+  was rewritten are listed in `legiscan-corrections.tsv` as kind `not_a_bill` (dropped from the dataset plan; refused if it carries a
+  roll call).
+  Virginia (disk-gaps run, 2026-12-08): LegiScan writes a joint resolution `HJR1`,
   Open States and LIS `HJ 1` (state alias; LegiScan never writes HJ/SJ, Open States never HJR/SJR). LegiScan's 2017 dataset
   carries 242 bills of the 2016 session (introduced 2015-2016, all 344 roll calls 2016); Virginia numbers a biennium's bills
   in one series, so they pair nothing. A LegiScan-only bill introduced before the row's first year and before the earliest
