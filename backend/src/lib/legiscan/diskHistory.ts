@@ -99,11 +99,17 @@ export function diskSessionName(state: string, entry: Pick<DatasetListEntry, 'ye
  * `member`: one member's position; `tally`: the roll call's official yea and nay counts; `wrong_person`: the dataset names a
  * member the official roll call shows is someone else (MI 2021: a senator's id on two House roll calls, where the House Journal
  * lists the representative of that name) — the row is dropped, written for nobody (a refusal: the right member's vote waits).
+ * `not_a_bill`: a bill number the legislature does not hold (TN 110: LegiScan's HB2728–HB2819, filed 2018-02-01, are second records of
+ * HB2428–HB2519; the General Assembly's bill search answers "Bill not found") — the bill is dropped from the plan. Only a bill with no
+ * roll call: one that carries votes throws (never guess where its votes go).
  */
 export interface Correction {
-  kind: 'member' | 'tally' | 'wrong_person';
+  kind: 'member' | 'tally' | 'wrong_person' | 'not_a_bill';
   sessionId: number;
+  /** 0 for not_a_bill. */
   rollCallId: number;
+  /** The dataset's bill number (the `bill` column); the key of a not_a_bill row. */
+  billNumber: string;
   peopleId: number | null;
   /** What the dataset says (vote_text), checked before the correction is applied. */
   legiscanVote: string;
@@ -126,18 +132,20 @@ export function parseCorrections(text: string): Correction[] {
     const f = line.split('\t');
     const where = `corrections row ${i + 2}`;
     if (f.length !== CORRECTION_HEADER.length) throw new Error(`${where}: ${f.length} fields`);
-    const [kind, sid, rc, , , pid, , lsVote, offVote, , yea, nay, url] = f.map((x) => x.trim());
-    if (kind !== 'member' && kind !== 'tally' && kind !== 'wrong_person') throw new Error(`${where}: kind ${kind}`);
-    if (!/^\d+$/.test(sid) || !/^\d+$/.test(rc)) throw new Error(`${where}: session or roll call id`);
+    const [kind, sid, rc, bill, , pid, , lsVote, offVote, , yea, nay, url] = f.map((x) => x.trim());
+    if (kind !== 'member' && kind !== 'tally' && kind !== 'wrong_person' && kind !== 'not_a_bill') throw new Error(`${where}: kind ${kind}`);
+    if (kind === 'not_a_bill' && (rc || !bill || pid || lsVote || offVote || yea || nay)) throw new Error(`${where}: not_a_bill row needs the bill column and no roll call, people_id or votes`);
+    if (!/^\d+$/.test(sid) || (kind !== 'not_a_bill' && !/^\d+$/.test(rc))) throw new Error(`${where}: session or roll call id`);
     if (!/^https:\/\//.test(url)) throw new Error(`${where}: an official https url is required`);
     if (kind === 'member' && (!/^\d+$/.test(pid) || !lsVote || !['Yea', 'Nay', 'Absent', 'NV'].includes(offVote))) throw new Error(`${where}: member row needs people_id, legiscan_vote and official_vote (Yea|Nay|Absent|NV)`);
     if (kind === 'wrong_person' && (!/^\d+$/.test(pid) || !lsVote || offVote)) throw new Error(`${where}: wrong_person row needs people_id and legiscan_vote, and no official_vote`);
     if (kind === 'tally' && (!/^\d+$/.test(yea) || !/^\d+$/.test(nay))) throw new Error(`${where}: tally row needs official_yea and official_nay`);
-    const key = `${kind}|${rc}|${pid}`;
+    const key = kind === 'not_a_bill' ? `${kind}|${bill}` : `${kind}|${rc}|${pid}`;
     if (seen.has(key)) throw new Error(`${where}: listed twice`);
     seen.add(key);
     return {
-      kind, sessionId: Number(sid), rollCallId: Number(rc), peopleId: kind !== 'tally' ? Number(pid) : null, legiscanVote: lsVote,
+      kind, sessionId: Number(sid), rollCallId: kind === 'not_a_bill' ? 0 : Number(rc), billNumber: bill,
+      peopleId: kind !== 'tally' && kind !== 'not_a_bill' ? Number(pid) : null, legiscanVote: lsVote,
       officialVote: offVote, officialYea: kind === 'tally' ? Number(yea) : null, officialNay: kind === 'tally' ? Number(nay) : null, url,
     } as Correction;
   });
@@ -166,6 +174,8 @@ export interface CorrectionCounts {
   rowsRetallied: number;
   /** Dataset member votes dropped by a wrong_person correction. */
   wrongPersonDropped: number;
+  /** Dataset bills dropped by a not_a_bill correction. */
+  notABillDropped: number;
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -188,8 +198,9 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   const memberFix = new Map(corrections.filter((c) => c.kind === 'member').map((c) => [`${c.rollCallId}|${c.peopleId}`, c]));
   const tallyFix = new Map(corrections.filter((c) => c.kind === 'tally').map((c) => [c.rollCallId, c]));
   const wrongFix = new Map(corrections.filter((c) => c.kind === 'wrong_person').map((c) => [`${c.rollCallId}|${c.peopleId}`, c]));
+  const notABill = new Map(corrections.filter((c) => c.kind === 'not_a_bill').map((c) => [c.billNumber, c]));
   const usedFix = new Set<Correction>();
-  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0 };
+  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0, notABillDropped: 0 };
   if (entry.session_id !== ds.sessionId) throw new Error(`list entry is session ${entry.session_id}, folder is ${ds.sessionId}`);
   if (entry.dataset_hash !== ds.hash) throw new Error(`${state}-${ds.sessionId}: folder hash ${ds.hash} is not the listed hash ${entry.dataset_hash}`);
 
@@ -225,6 +236,13 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
     if (!bill?.bill_id) continue;
     const externalId = `legiscan-${bill.bill_id}`;
     const status = bill.status ?? 1;
+    const dropBill = notABill.get(String(bill.bill_number ?? ''));
+    if (dropBill) {
+      if ((bill.votes ?? []).length) throw new Error(`correction not_a_bill ${bill.bill_number}: the dataset gives it a roll call; refused`);
+      usedFix.add(dropBill);
+      corrected.notABillDropped++;
+      continue;
+    }
 
     let sponsorId: string | null = null;
     const cosponsors = new Set<string>();
@@ -304,7 +322,7 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   }
   const unused = corrections.filter((c) => !usedFix.has(c));
   if (unused.length) {
-    throw new Error(`${unused.length} correction(s) match nothing in the dataset (first: ${unused[0].kind} ${unused[0].rollCallId}/${unused[0].peopleId ?? '-'})`);
+    throw new Error(`${unused.length} correction(s) match nothing in the dataset (first: ${unused[0].kind} ${unused[0].kind === 'not_a_bill' ? unused[0].billNumber : `${unused[0].rollCallId}/${unused[0].peopleId ?? '-'}`})`);
   }
   counts.rollCallsNoBill = [...rollCalls.keys()].filter((id) => !usedRollCalls.has(id)).length;
   counts.rollCalls = rollCallsWithRows.size;

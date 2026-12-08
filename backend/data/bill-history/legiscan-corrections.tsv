@@ -13,6 +13,12 @@
 # 2 and 3 of 2021-01-13 (HR 2 Speaker, HR 3 Clerk). The House Journal (No. 1, 2021-01-13) lists one "Outman" among the 107 yeas:
 # Rep. Pat Outman (HD-70; LegiScan 22747, absent from both roll calls). A senator never votes on the House floor, so the row is
 # dropped and Pat Outman's vote is left out (a refusal; no person swap).
+# not_a_bill (disk-gaps W6, 2026-12-08): LegiScan TN 1428 (110th General Assembly) holds HB2728-HB2819, each "Filed for intro."
+# 2018-02-01 and nothing more, with no roll call. The General Assembly's bill search answers "Bill not found" for every one of these
+# numbers in the 110th (read 2026-12-08; copies in .planning/research/bill-history/disk-gaps/tn/pages/; HB2430 is found by the same
+# query). Each looks like LegiScan's early record of the bill numbered 300 lower (HB2428-HB2519, introduced that day; same first
+# sponsor in 18 of 20). 72 of them carry their twin's summary and are refused by the supplement's summary_shadow rule; these 20, whose
+# twin's summary was later rewritten, are listed here. The bill is dropped from the plan.
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -90,3 +96,23 @@ tally	1955	1129361	HB1043	2022-01-27						72	20	https://iga.in.gov/pdf-documents
 tally	2021	1258606	HB1407	2023-02-22						58	34	https://iga.in.gov/pdf-documents/123/2023/house/bills/HB1407/rollcalls/HB1407.199_H.pdf
 wrong_person	1808	987357	HR0002	2021-01-13	10852	Ricky Outman	Yea		Outman			https://www.legislature.mi.gov/documents/2021-2022/Journal/House/htm/2021-HJ-01-13-001.htm
 wrong_person	1808	987358	HR0003	2021-01-13	10852	Ricky Outman	Yea		Outman			https://www.legislature.mi.gov/documents/2021-2022/Journal/House/htm/2021-HJ-01-13-001.htm
+not_a_bill	1428		HB2730	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2730&ga=110
+not_a_bill	1428		HB2732	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2732&ga=110
+not_a_bill	1428		HB2733	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2733&ga=110
+not_a_bill	1428		HB2734	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2734&ga=110
+not_a_bill	1428		HB2735	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2735&ga=110
+not_a_bill	1428		HB2737	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2737&ga=110
+not_a_bill	1428		HB2738	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2738&ga=110
+not_a_bill	1428		HB2739	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2739&ga=110
+not_a_bill	1428		HB2740	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2740&ga=110
+not_a_bill	1428		HB2742	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2742&ga=110
+not_a_bill	1428		HB2744	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2744&ga=110
+not_a_bill	1428		HB2748	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2748&ga=110
+not_a_bill	1428		HB2750	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2750&ga=110
+not_a_bill	1428		HB2762	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2762&ga=110
+not_a_bill	1428		HB2764	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2764&ga=110
+not_a_bill	1428		HB2769	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2769&ga=110
+not_a_bill	1428		HB2783	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2783&ga=110
+not_a_bill	1428		HB2787	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2787&ga=110
+not_a_bill	1428		HB2794	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2794&ga=110
+not_a_bill	1428		HB2810	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2810&ga=110
