@@ -3,7 +3,8 @@
 -- today.
 --
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-76).
--- STATUS: not applied when written.
+-- STATUS: APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (scripts/apply-migration-file.mjs; drift
+--   254 / 19 / 235 -> 253 / 18 / 235). No votes filled: the MN Open States fill (task 47's procedure) is left for later.
 -- Task: bill-history task 76 (.planning/todos/2026-12-08-bill-history-76-vacancy-without-departed-term.md), a follow-up of
 -- task 73 (CA_0605), which listed office 6de50fb2-4a3d-44e0-84c2-fb8acc5f17af among the offices with no office_terms row.
 --

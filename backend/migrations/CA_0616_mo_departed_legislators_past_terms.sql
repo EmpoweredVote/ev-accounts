@@ -6,8 +6,11 @@
 -- STATUS: APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (scripts/apply-migration-file.mjs; drift
 --   263 / 28 / 235 -> 254 / 19 / 235). Then votes filled from disk, no LegiScan query: legiscan-member-fill.ts
 --   --from-disk --sessions 2169, all nine: votes 0 -> 2,483 (222 / 250 / 335 x6 / 1, equal to their vote-file entries),
---   21 cosponsor rows offered, 165 primary sponsors filled. 2239 (2026) NOT filled: the disk copy's hash
---   (1ba5bf09…) is not the hash the weekly job loaded (98350267…), and the tool refuses it; left for later.
+--   21 cosponsor rows offered, 165 primary sponsors filled. 2239 (2026): the local disk copy's hash (1ba5bf09…) is not
+--   the one the weekly job loaded, so the job's own copy was read from our bucket (legiscan-datasets/MO/2239/
+--   98350267063ca6d292085b244d4b07c5.zip, no LegiScan query) and filled --from-disk for Fitzwater, Deaton, Mackey and
+--   Crossley only: votes 0 -> 1,405 (193 / 404 / 404 / 404), 13 cosponsor rows offered, 68 sponsors filled. NOT Brown
+--   (LegiScan 23316 carries Chris Brown's 2026 votes; see below). Read back by politician_id: equal to the vote files.
 -- Task: bill-history task 76 (.planning/todos/2026-12-08-bill-history-76-vacancy-without-departed-term.md), a follow-up of
 -- task 73 (CA_0605, FL SD-39), which listed these nine seats among the offices with no office_terms row.
 --
