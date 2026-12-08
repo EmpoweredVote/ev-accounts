@@ -26,6 +26,10 @@
  * `archive_failed` and `archive_failed_datasets` (`<ST> <session_id>`). job-health rule (k) names each failed one.
  * A refused save never fails the run: the ZIP is held in our database, and the next run saves it first (`held_saved`,
  * `held_still`). It is never downloaded from LegiScan again.
+ *
+ * A carry-over state's second-year session (Hawaii, CARRY_OVER_STATES) lists the first year's roll calls again under new
+ * ids; a member's vote the previous session already holds is left out (carryOver.ts, bill-history task 46). The row's
+ * `carry_repeats_skipped` counts them.
  */
 import { pool } from '../db.js';
 import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
@@ -75,6 +79,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
       total.bridgeRows += r.bridgeRows; total.bills += r.bills; total.votes += r.votes;
       total.cosponsors += r.cosponsors; total.committees += r.committees;
       total.sessionsSkipped += r.sessionsSkipped;
+      total.carryRepeatsSkipped += r.carryRepeatsSkipped;
       total.specialsNotInCrosswalk.push(...r.specialsNotInCrosswalk);
       if (r.errors.length) {
         failed.push(state);
@@ -97,6 +102,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
     await recordRun(failed.length === 0, {
       states: states.length, loaded, failed_states: failed,
       sessions_unchanged: total.sessionsSkipped, bills: total.bills, votes: total.votes,
+      carry_repeats_skipped: total.carryRepeatsSkipped,
       queries_this_month: used, ...archiveMetrics(archiveTally),
       held_saved: held.saved, held_still: held.stillHeld,
       specials_not_in_crosswalk: total.specialsNotInCrosswalk,
@@ -104,7 +110,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   }
   console.info(
     `[legiscan] done: ${total.bills} bills, ${total.votes} vote rows, ${total.cosponsors} cosponsors, ` +
-    `${total.sessionsSkipped} sessions unchanged. Queries this month: ${used}/${MONTHLY_QUERY_CAP}. ` +
+    `${total.sessionsSkipped} sessions unchanged, ${total.carryRepeatsSkipped} carry-over repeats left out. Queries this month: ${used}/${MONTHLY_QUERY_CAP}. ` +
     `Problem states: ${failed.length ? failed.join(' ') : 'none'}. ` +
     `Special sessions in no crosswalk row (load from Open States): ${total.specialsNotInCrosswalk.length ? total.specialsNotInCrosswalk.join(', ') : 'none'}`,
   );

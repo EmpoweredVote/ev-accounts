@@ -26,7 +26,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { legiscanQuery, legiscanDatasetZip } from '../../src/lib/legiscan/client.js';
-import { readDatasetZip } from '../../src/lib/legiscan/importer.js';
+import { heldVotesFilter, readDatasetZip } from '../../src/lib/legiscan/importer.js';
+import { CARRY_OVER_STATES } from '../../src/lib/openstates/billHistory.js';
 import { archiveDataset } from '../../src/lib/legiscan/archive.js';
 import { jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
@@ -87,7 +88,11 @@ async function main(): Promise<number> {
     const list = FROM_DISK ? [] : await datasetList();
     let failed = false;
     for (const sid of SESSIONS) {
-      if (handed.has(sid)) { console.error(`refused: session ${sid} is handed to Open States (crosswalk)`); return 1; }
+      if (handed.has(sid)) {
+        console.error(`refused: session ${sid} is handed to Open States (crosswalk). If it is merged (openstates+legiscan), ` +
+          'fill newly linked people with openstates-merge.ts --add-only (ADR 0010 § 3a item 5)');
+        return 1;
+      }
       const s = await client.query(
         `SELECT id::text AS id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'`,
         [jurisdiction, String(sid)]);
@@ -119,7 +124,22 @@ async function main(): Promise<number> {
         const ids = [...reader.billIds].sort((x, y) => x - y);
         for (let i = 0; i < ids.length; i += 400) yield* reader.readBills(ids.slice(i, i + 400));
       }
-      const plan = planMemberFill(bills(), (id) => reader.readRollCall(id), people, dbBills, sessionId);
+      // A carry-over state's second-year session repeats the first year's roll calls (task 46): leave out what the
+      // previous session (named "<year - 1> … Regular Session", any source) holds for these people.
+      let carry: Awaited<ReturnType<typeof heldVotesFilter>> | undefined;
+      if (CARRY_OVER_STATES.has(STATE!)) {
+        const year = Number(String((await client.query(`SELECT name FROM essentials.legislative_sessions WHERE id = $1`, [sessionId])).rows[0]?.name).slice(0, 4));
+        const prev = await client.query(
+          `SELECT id::text AS id, name FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND name LIKE $2`,
+          [jurisdiction, `${year - 1} % Regular Session`]);
+        if (!(year > 2000) || prev.rows.length > 1) { console.error(`refused: cannot tell the session before ${sid} (year ${year}, ${prev.rows.length} candidates)`); return 1; }
+        if (prev.rows.length) {
+          carry = await heldVotesFilter(prev.rows[0].id, year);
+          console.log(`  carry-over: checked against ${prev.rows[0].name} (${carry.heldRows} member votes held)`);
+        }
+      }
+      const plan = planMemberFill(bills(), (id) => reader.readRollCall(id), people, dbBills, sessionId, carry);
+      if (carry) console.log(`  carry-over repeats left out: ${plan.carryRepeatsSkipped}`);
       console.log(`session ${sid} (dataset ${ds.dataset_hash}): ${reader.billIds.length} bills in dataset, ${dbBills.size} in the database`);
       for (const [lid, pid] of people) {
         const t = plan.perPerson.get(pid) ?? { votes: 0, cosponsors: 0, sponsors: 0 };

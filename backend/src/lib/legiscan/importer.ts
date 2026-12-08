@@ -31,6 +31,8 @@ import { saveOrHold, tallyArchive, type ArchiveTally } from './archive.js';
 import { pairLegiscanPerson, parseOurSeat, type Chamber, type SeatCandidate } from '../legiscanSeatCheck.js';
 import { familyAgrees } from '../legislatorSeatMatch.js';
 import { legiscanSubjectRows, syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
+import { CARRY_OVER_STATES } from '../openstates/billHistory.js';
+import { heldKeys, isCarryRepeat, type CarryOverFilter, type HeldVote } from './carryOver.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
@@ -60,6 +62,11 @@ export interface ImportResult {
   cosponsors: number;
   committees: number;
   sessionsSkipped: number;
+  /**
+   * Member votes left out because a carry-over state's second-year session repeats a first-year roll call the previous
+   * session holds for that member (carryOver.ts, bill-history task 46).
+   */
+  carryRepeatsSkipped: number;
   /** Special sessions no crosswalk row names, as `<ST> <session_id> <year>` (only with opts.crosswalkLegiscanIds). */
   specialsNotInCrosswalk: string[];
   errors: string[];
@@ -67,7 +74,7 @@ export interface ImportResult {
 
 const emptyResult = (): ImportResult => ({
   bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0,
-  sessionsSkipped: 0, specialsNotInCrosswalk: [], errors: [],
+  sessionsSkipped: 0, carryRepeatsSkipped: 0, specialsNotInCrosswalk: [], errors: [],
 });
 
 const log = (msg: string) => console.info(`[legiscan] ${msg}`);
@@ -543,10 +550,20 @@ export class VoteBuffer {
   }
 }
 
-/** Queue the vote rows of one roll call for our legislators. Returns how many rows. */
+/** A carry-over state's filter for one session, the bill's number, and a tally of the member votes it left out. */
+export interface CarryContext {
+  filter: CarryOverFilter;
+  billNumber: string;
+  tally: { skipped: number };
+}
+
+/**
+ * Queue the vote rows of one roll call for our legislators. Returns how many rows.
+ * With `carry`, a member's vote the previous session already holds (a carry-over repeat, carryOver.ts) is left out.
+ */
 export function queueRollCall(
   rc: Json, billDbId: string, sessionId: string, bridge: Map<number, string>, buffer: VoteBuffer,
-  dryRun: boolean,
+  dryRun: boolean, carry?: CarryContext,
 ): number {
   const voteDate = parseIsoDate(rc.date) ?? new Date().toISOString().slice(0, 10);
   const result = rc.passed === 1 ? 'passed' : 'failed';
@@ -554,6 +571,10 @@ export function queueRollCall(
   for (const mv of rc.votes ?? []) {
     const politicianId = bridge.get(mv.people_id);
     if (!politicianId) continue;
+    if (carry && isCarryRepeat(carry.filter, politicianId, carry.billNumber, voteDate, rc.desc ?? 'Vote', rc.yea ?? 0, rc.nay ?? 0)) {
+      carry.tally.skipped++;
+      continue;
+    }
     rows.push([
       politicianId, billDbId, sessionId, `legiscan-${rc.roll_call_id}`,
       rc.desc ?? 'Vote', normalizeVoteCast(mv.vote_text), voteDate, result,
@@ -616,8 +637,8 @@ function placeholders(rows: number, width: number, startAt = 1): string {
 
 async function importBills(
   reader: DatasetReader, sessionId: string, jurisdiction: string,
-  bridge: Map<number, string>, dryRun: boolean,
-): Promise<{ bills: number; votes: number; cosponsors: number; committees: Map<number, string>; errors: string[] }> {
+  bridge: Map<number, string>, dryRun: boolean, carryFilter?: CarryOverFilter,
+): Promise<{ bills: number; votes: number; cosponsors: number; committees: Map<number, string>; errors: string[]; carryRepeatsSkipped: number }> {
   const existingRows = await query(
     `SELECT external_id, id, raw_status, coalesce(summary, '') = '' AS no_summary
        FROM essentials.legislative_bills
@@ -646,10 +667,13 @@ async function importBills(
   const freshIds = sortedIds.filter((id) => !existing.has(`legiscan-${id}`));
   const knownIds = sortedIds.filter((id) => existing.has(`legiscan-${id}`));
 
+  const carryTally = { skipped: 0 };
   const queueVotes = (bill: Json, billDbId: string) => {
+    const carry = carryFilter && typeof bill.bill_number === 'string'
+      ? { filter: carryFilter, billNumber: bill.bill_number, tally: carryTally } : undefined;
     for (const stub of bill.votes ?? []) {
       const rc = stub.roll_call_id ? reader.readRollCall(stub.roll_call_id) : undefined;
-      if (rc) votes += queueRollCall(rc, billDbId, sessionId, bridge, buffer, dryRun);
+      if (rc) votes += queueRollCall(rc, billDbId, sessionId, bridge, buffer, dryRun, carry);
     }
   };
 
@@ -795,8 +819,9 @@ async function importBills(
       errors.push(`record-topic inputs: ${(err as Error).message}`);
     }
   }
-  log(`bills processed ${count} (${statusUpdates.length} status changes), ${votes} vote rows, ${errors.length} errors`);
-  return { bills: count, votes, cosponsors, committees, errors };
+  log(`bills processed ${count} (${statusUpdates.length} status changes), ${votes} vote rows, ${errors.length} errors` +
+    (carryFilter ? `, ${carryTally.skipped} carry-over repeats left out (the previous session holds them)` : ''));
+  return { bills: count, votes, cosponsors, committees, errors, carryRepeatsSkipped: carryTally.skipped };
 }
 
 // ---------------------------------------------------------------------------
@@ -867,7 +892,9 @@ export async function importState(
       continue;
     }
 
-    const r = await importBills(reader, sessionId, jurisdiction, bridge, dryRun);
+    const carry = CARRY_OVER_STATES.has(stateCode) ? await carryOverFilterFor(jurisdiction, ds, datasets) : undefined;
+    const r = await importBills(reader, sessionId, jurisdiction, bridge, dryRun, carry);
+    result.carryRepeatsSkipped += r.carryRepeatsSkipped;
     result.bills += r.bills;
     result.votes += r.votes;
     result.cosponsors += r.cosponsors;
@@ -882,6 +909,56 @@ export async function importState(
     }
   }
   return result;
+}
+
+// ---------------------------------------------------------------------------
+// Carry-over states (bill-history task 46)
+// ---------------------------------------------------------------------------
+
+/**
+ * The regular session one year before `ds`, among ALL the state's datasets: not only the two the job loads (in 2027
+ * Hawaii 2026 is the job's 'previous' session and still needs 2025), whatever LEGISCAN_SESSIONS picked, and even when
+ * the crosswalk handed it to Open States (Hawaii 2025 is merged, task 45).
+ */
+export function previousYearDataset(ds: DatasetListEntry, datasets: DatasetListEntry[]): DatasetListEntry | undefined {
+  return datasets.find((d) => (d.special ?? 0) === 0 && d.session_id !== ds.session_id && d.year_start === ds.year_start - 1);
+}
+
+/**
+ * The carry-over filter for `ds`: its first year and every member vote the previous session holds, from any source.
+ * None when there is no previous-year session, or we hold none (then the second-year listing is the only copy: keep it).
+ * Reads the previous session's rows by session_id (idx_leg_votes_session; Hawaii 2025 ~40k rows).
+ */
+export async function carryOverFilterFor(jurisdiction: string, ds: DatasetListEntry, datasets: DatasetListEntry[]): Promise<CarryOverFilter | undefined> {
+  const prev = previousYearDataset(ds, datasets);
+  if (!prev) return undefined;
+  const s = await query(
+    `SELECT id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`,
+    [jurisdiction, String(prev.session_id)],
+  );
+  if (!s.rows.length) {
+    log(`carry-over: previous session ${prev.session_id} (${prev.year_start}) is not held; nothing to repeat, every roll call kept`);
+    return undefined;
+  }
+  const f = await heldVotesFilter(s.rows[0].id, ds.year_start);
+  log(`carry-over: session ${ds.session_id} (${ds.year_start}) checked against ${prev.session_id} (${prev.year_start}): ${f.heldRows} member votes held`);
+  return f;
+}
+
+/**
+ * The carry-over filter for a session starting `sessionStartYear`, from the stored member votes of the session before
+ * it (`previousSessionId`, a legislative_sessions uuid), every source. Also used by legiscan-member-fill.ts.
+ */
+export async function heldVotesFilter(previousSessionId: string, sessionStartYear: number): Promise<CarryOverFilter & { heldRows: number }> {
+  const { rows } = await query(
+    `SELECT v.politician_id, b.number, to_char(v.vote_date, 'YYYY-MM-DD') AS date, v.vote_question AS question,
+            v.yea_count AS yea, v.nay_count AS nay
+       FROM essentials.legislative_votes v
+       JOIN essentials.legislative_bills b ON b.id = v.bill_id
+      WHERE v.session_id = $1`,
+    [previousSessionId],
+  );
+  return { sessionStartYear, held: heldKeys(rows as HeldVote[]), heldRows: rows.length };
 }
 
 // ---------------------------------------------------------------------------

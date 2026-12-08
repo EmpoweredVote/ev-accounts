@@ -248,6 +248,15 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
    crosswalk value `openstates+legiscan` makes the weekly refresh and `legiscan-member-fill` skip the session (as for
    `openstates`), because a plain reload would re-create the LegiScan rows the merge deleted. The disk loader and the
    legislature loader refuse such a session too.
+   - **Add-only for people linked after the merge (built 2026-12-07, task 37).** `openstates-merge.ts --add-only <LegiScan
+     people ids> --from-disk <datasets root>` writes, for named people only, the LegiScan rows the merge would have kept
+     had they been linked when it ran: it re-plans the merge against the original LegiScan rows (database + every earlier
+     rollback file) with their dataset rows added, and writes an added row only where the merge would not delete it (a
+     roll call Open States lacks or held back, or a member Open States leaves out of a paired roll call). It never
+     deletes or overwrites, and refuses if the added rows would change any decision on rows already held, if the merge
+     has work left, or if a named person already holds LegiScan rows in the session. Control (`--control`): linked
+     colleagues taken out and added back must get back exactly the rows the merge kept for them (UT 2026: 50 of 50).
+     The weekly job's own add-only mode for new roll calls of a merged session is still not built.
 6. **The current session.** LegiScan leads while a session is live (§ 3). After it closes and a monthly dump holds
    it, it moves to this rule.
 7. **The 2023–26 sessions we hold from LegiScan.** One session at a time, each on Chris's yes: dry run (0 LegiScan
@@ -284,6 +293,28 @@ every Open States copy.
   - 🔴 A different total beside the passage vote is often a real vote: Ohio HB 187 (2023-10-11, 52-31, tabling an
     amendment) and SB 58 (2024-12-11, 62-29, an amendment) are listed `real` from the House Journal. Open States calls
     them "Passed", and the website lists only the passage vote.
+
+### LegiScan's second-year session repeats the first year (carry-over states; 2026-12-08, task 46)
+
+Hawaii's LegiScan 2026 session (2245) lists each bill carried over from 2025 again, with its 2025 roll calls under new
+ids: 1,227 roll calls dated 2025 (6,949 member votes). It is the LegiScan side of the carry-over rule the Open States
+importer already applies (`CARRY_OVER_STATES`, Chris 2026-12-07). Decided overnight under Chris's blanket permission.
+
+- **A repeat is decided from the data, unlike a copy above,** because the date settles it: a roll call dated the year
+  before a session began is not a vote of that session. A member's vote is a repeat when the previous session holds
+  THAT member's vote on a roll call of the same bill number, date, chamber and yea/nay totals, from either source
+  (`src/lib/legiscan/carryOver.ts`). Question text is not compared: since task 45 the 2025 twin is mostly an Open
+  States row. A member the earlier listing lacks keeps the row, so nothing is lost by construction.
+- **Clean-up** (`scripts/bill-history/legiscan-carry-over-cleanup.ts`, rollback file, one transaction): 6,939 member
+  votes on 1,225 roll calls. Two roll calls are kept (SB416 2025-02-10 and SB263 2025-01-28: LegiScan's 2026 listing
+  has one member voting no where the 2025 listing has that member absent or voting yes; not yet checked against the
+  committee reports).
+- **The weekly job** leaves the same votes out (`importer.ts` `carryOverFilterFor`, reading the previous session by
+  `session_id`), so the delete stays done. `ops.job_run_log` counts them as `carry_repeats_skipped`.
+- **Other states:** none shows the pattern (2026-12-08). AZ, FL, IN, KY, MO, UT, VA read from the datasets on disk;
+  CO, ID, MD, MS, OR, SD from the database: no 2026 roll call dated 2025 (with HI 2245 in the same query as the
+  control: 1,227). FL and IN hold December 2025 interim-committee votes in their 2026 sessions; none matches a 2025
+  roll call, and neither is a carry-over state.
 
 ### Dry run under this rule: the 8 sessions of task 35 item 2 (2026-12-07)
 
