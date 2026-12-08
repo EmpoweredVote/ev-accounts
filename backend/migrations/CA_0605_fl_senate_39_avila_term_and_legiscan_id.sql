@@ -2,6 +2,13 @@
 -- his resignation on 2026-08-25, and his LegiScan id (17173), paired by seat. The seat stays vacant, as it is today.
 --
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-73).
+-- STATUS: APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (scripts/apply-migration-file.mjs,
+--   after merging master; drift 264 / 29 / 235 -> 263 / 28 / 235). Then his votes were filled from disk, no LegiScan
+--   query: legiscan-member-fill.ts --from-disk for 2135 (0 -> 771 votes; 24 cosponsor rows offered, 7 sponsors filled)
+--   and 2220 (0 -> 685; 10 offered, 5 filled); legiscan-disk-import.ts --apply re-run for the specials (no
+--   legiscan_dataset_state row, so the fill tool refuses them): 2204 289 -> 291, 2212 570 -> 573, 2259 305 -> 310,
+--   2260 4,146 -> 4,172, 2266 927 -> 932 (+2 cosponsor rows). Read back by politician_id: 771 / 2 / 3 / 685 / 5 / 26 / 5
+--   = 1,497, equal to his vote-file entries in each session.
 -- Task: bill-history task 73 (.planning/todos/2026-12-08-bill-history-73-fl-sd39-no-office-term.md), a follow-up of task
 -- 56 (FL special sessions), which found that office 8716c4f7-9da4-44d2-af89-c79bbf1be35a has no office_terms row.
 --
