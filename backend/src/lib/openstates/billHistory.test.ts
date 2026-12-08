@@ -694,13 +694,13 @@ describe('planOpenStatesImport: one bill under two bill objects (bill-copies.tsv
   // The fixture's HB 1001 (ocd-bill/b1, roll call ocd-vote/v1) is listed again as "HB 1001C" (ocd-bill/b1c), as Indiana
   // 2024's re-scrape listed SJR 19 again as "SJ 19": same title, page and sponsors; v1c is v1 again (same source page),
   // and v9c is a roll call only the copy carries.
-  function copyExtract(o: { title?: string; source?: string; sponsor?: string; v1cVoter?: string } = {}) {
+  function copyExtract(o: { title?: string; source?: string; sponsor?: string; v1cVoter?: string; sponsorRows?: string[] } = {}) {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-billcopy-'));
     for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
     const add = (f: string, lines: string[]) => fs.appendFileSync(path.join(dir, `${f}.tsv`), lines.join('\n') + '\n');
     add('bill', [`x\tocd-bill/b1c\tHB 1001C\t${o.title ?? 'Concerning\\ttabs and \\\\ slashes.'}\t{bill}\t{"OTHER LABELS"}\tsess-1\t2019-01-20T05:00:00+00:00\t2019-04-10\tEffective date 7/28/2019.\t2019-03-01T05:00:00+00:00`]);
     add('billsource', [`s1c\t\t${o.source ?? 'https://app.leg.wa.gov//billsummary?BillNumber=1001&Year=2019'}\tocd-bill/b1c`]);
-    add('billsponsorship', [`sp1c\tAlpha\tperson\tt\tprimary\tocd-bill/b1c\t\\N\t${o.sponsor ?? 'ocd-person/A'}`, 'sp2c\tXavier\tperson\tf\tcosponsor\tocd-bill/b1c\t\\N\tocd-person/X']);
+    add('billsponsorship', o.sponsorRows ?? [`sp1c\tAlpha\tperson\tt\tprimary\tocd-bill/b1c\t\\N\t${o.sponsor ?? 'ocd-person/A'}`, 'sp2c\tXavier\tperson\tf\tcosponsor\tocd-bill/b1c\t\\N\tocd-person/X']);
     add('voteevent', [
       '.\tocd-vote/v1c\t\t3rd Reading & Final Passage\t{}\t2019-03-01\tpass\tocd-bill/b1c\t\\N\tsess-1\tocd-organization/house',
       '.\tocd-vote/v9c\t\tConcurrence\t{}\t2019-03-05\tpass\tocd-bill/b1c\t\\N\tsess-1\tocd-organization/house',
@@ -747,6 +747,20 @@ describe('planOpenStatesImport: one bill under two bill objects (bill-copies.tsv
     await expect(run(copyExtract({ sponsor: 'ocd-person/B' }), [ROW])).rejects.toThrow(/sponsors differ/);
   });
 
+  it('accepts sponsors listed differently when the copy holds no sponsorship of a held member the kept bill lacks (SD 2022 HJR 1 = HJR 5001)', async () => {
+    const sp = (id: string, name: string, primary: 't' | 'f', person: string) => `${id}\t${name}\tperson\t${primary}\t${primary === 't' ? 'primary' : 'cosponsor'}\tocd-bill/b1c\t\\N\t${person}`;
+    const [base] = await run(FIXTURE, []);
+    // Fewer sponsors (Xavier missing), and one the kept bill lacks who resolves to nobody we would store (C: a name match only).
+    for (const rows of [[sp('sp1c', 'Alpha', 't', 'ocd-person/A')], [sp('sp1c', 'Alpha', 't', 'ocd-person/A'), sp('sp2c', 'Carter', 'f', 'ocd-person/C')]]) {
+      const [p] = await run(copyExtract({ sponsorRows: rows }), [ROW]);
+      expect(p.bills.map((b) => b.number)).toEqual(['HB 1001', 'SB 5002']);
+      expect(p.bills.find((b) => b.number === 'HB 1001')).toEqual(base.bills.find((b) => b.number === 'HB 1001'));
+    }
+    // A held member the kept bill lacks (B), or the same member with another primary flag (A as a cosponsor): refused.
+    await expect(run(copyExtract({ sponsorRows: [sp('sp1c', 'Alpha', 't', 'ocd-person/A'), sp('sp2c', 'Beta', 'f', 'ocd-person/B')] }), [ROW])).rejects.toThrow(/would lose 1 sponsorship\(s\) of a member we hold \(pol-B\|false\)/);
+    await expect(run(copyExtract({ sponsorRows: [sp('sp1c', 'Alpha', 'f', 'ocd-person/A')] }), [ROW])).rejects.toThrow(/would lose 1 sponsorship\(s\) of a member we hold \(pol-A\|false\)/);
+  });
+
   it('refuses a copy roll call that cites the kept roll call\'s page but differs from it (one voter)', async () => {
     await expect(run(copyExtract({ v1cVoter: 'yes' }), [ROW])).rejects.toThrow(/cites the same source page as ocd-vote\/v1 .* differ/);
   });
@@ -763,10 +777,13 @@ describe('planOpenStatesImport: one bill under two bill objects (bill-copies.tsv
     expect(p.billCopies).toBeUndefined();
   });
 
-  it('parses the reviewed file (IN 2024: 79 resolutions, short form left out) and refuses malformed rows', () => {
+  it('parses the reviewed file (IN 2024: 79 resolutions, short form left out; SD 2022: HJR 1 = HJR 5001) and refuses malformed rows', () => {
     const rows = loadBillCopies();
-    expect(rows.length).toBe(79);
-    expect(rows.every((r) => r.state === 'IN' && r.session === '2024' && /^(SJ|SC|HJ|HC) \d+$/.test(r.copyBill) && r.keptBill === r.copyBill.replace(' ', 'R '))).toBe(true);
+    expect(rows.length).toBe(80);
+    const inRows = rows.filter((r) => r.state === 'IN');
+    expect(inRows.length).toBe(79);
+    expect(inRows.every((r) => r.session === '2024' && /^(SJ|SC|HJ|HC) \d+$/.test(r.copyBill) && r.keptBill === r.copyBill.replace(' ', 'R '))).toBe(true);
+    expect(rows.filter((r) => r.state !== 'IN').map((r) => [r.state, r.session, r.copyBill, r.keptBill])).toEqual([['SD', '2022', 'HJR 1', 'HJR 5001']]);
     const H = 'state\tsession\tcopy_bill\tkept_bill\tevidence\tchecked\tnote';
     const row = (c = 'SJ 19', k = 'SJR 19', ev = 'https://iga.in.gov/x') => `IN\t2024\t${c}\t${k}\t${ev}\t2026-12-08\tn`;
     expect(parseBillCopies([H, row()].join('\n'))).toHaveLength(1);

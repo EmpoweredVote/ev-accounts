@@ -598,6 +598,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   // --- One bill under two bill objects (bill-copies.tsv, task 75): only the kept object is planned; the copy's roll calls
   // move to it below. Every listed pair of a planned session must be one bill by the dump's own fields.
   const copyOf = new Map<string, string>(); // copy bill uuid → kept bill uuid
+  const sponsorChecks: Array<{ where: string; copy: BillWork; kept: BillWork }> = [];
   const copyPairs = new Map<string, BillCopyPair>(); // by copy bill uuid
   const billCopyRows = (opts.billCopies ?? loadBillCopies()).filter((c) => c.state === state);
   for (const plan of loadBySessionUuid.values()) {
@@ -614,7 +615,9 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       if (cb.bill.title !== kb.bill.title) throw new Error(`${where}: the titles differ, so they are not shown to be one bill. Re-check the row.`);
       const cs = [...cb.sources].sort().join(' '), ks = [...kb.sources].sort().join(' ');
       if (!cs || cs !== ks) throw new Error(`${where}: the two objects do not cite the same source page (${cs || 'none'} | ${ks || 'none'}). Re-check the row.`);
-      if (sponsorSet(cb) !== sponsorSet(kb)) throw new Error(`${where}: the sponsors differ (person ids or primary flags), so dropping ${c.copyBill} could lose a sponsorship. Re-check the row.`);
+      // Sponsors listed differently (SD 2022: HJR 1, the pre-filed number, lists 14 of the 32 sponsors of HJR 5001) are
+      // checked once the people are resolved, below: every sponsorship the copy would store must be one the kept bill stores.
+      if (sponsorSet(cb) !== sponsorSet(kb)) sponsorChecks.push({ where, copy: cb, kept: kb });
       copyOf.set(ci[0], ki[0]);
       copyPairs.set(ci[0], { copyBill: c.copyBill, keptBill: c.keptBill, copyExternalId: ci[0], keptExternalId: ki[0], droppedRollCalls: {}, movedRollCalls: [] });
       bills.delete(ci[0]);
@@ -781,6 +784,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   // --- Who we hold. One lookup for every person id the plan names.
   const personIds = new Set<string>();
   for (const b of bills.values()) for (const s of b.sponsorships) if (s.personId) personIds.add(s.personId);
+  for (const { copy } of sponsorChecks) for (const s of copy.sponsorships) if (s.personId) personIds.add(s.personId);
   for (const v of personVotes) if (v.personId) personIds.add(v.personId);
   const resolved = await resolveMemberIds(query, 'openstates', [...personIds]);
   const resolve = (personId: string | null): { pid: string } | { skip: SkipReason } => {
@@ -791,6 +795,19 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     if (r.trusted.length > 1) return { skip: 'two_people' };
     return { skip: 'name_only' };
   };
+
+  // A listed pair whose sponsors the dump lists differently: dropping the copy must lose no sponsorship we would store. Each
+  // person sponsorship of the copy that resolves to a member must be one of the kept bill's, with the same primary flag.
+  // One that resolves to nobody would not be stored from either object.
+  for (const { where, copy, kept } of sponsorChecks) {
+    const held = (b: BillWork) => new Set(b.sponsorships.filter((s) => s.entity === 'person').flatMap((s) => {
+      const r = resolve(s.personId);
+      return 'pid' in r ? [`${r.pid}|${s.primary}`] : [];
+    }));
+    const keptHeld = held(kept);
+    const lost = [...held(copy)].filter((k) => !keptHeld.has(k));
+    if (lost.length) throw new Error(`${where}: the sponsors differ (person ids or primary flags), and dropping ${copy.bill.number} would lose ${lost.length} sponsorship(s) of a member we hold (${lost.join(', ')}). Re-check the row.`);
+  }
 
   const matched = new Map<SessionPlan, Set<string>>();
   const unmatched = new Map<SessionPlan, Map<string, UnmatchedPerson>>();

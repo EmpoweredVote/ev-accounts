@@ -18,8 +18,12 @@
  *
  * Read by planOpenStatesImport (billHistory.ts), so openstates-import.ts and openstates-merge.ts both apply it. For a
  * row of a planned session the planner:
- *   - refuses unless the extract holds exactly one bill object of each identifier in that session, with the same title,
- *     the same source URLs (non-empty) and the same person sponsors (person id and primary flag);
+ *   - refuses unless the extract holds exactly one bill object of each identifier in that session, with the same title
+ *     and the same source URLs (non-empty);
+ *   - if the two objects list person sponsors differently (person id or primary flag), refuses unless every sponsorship of
+ *     the copy that resolves to a member we hold is one of the kept bill's, with the same primary flag: dropping the copy
+ *     must lose no sponsorship we would store. South Dakota 2022 (task 85): the dump's HJR 1, the pre-filed number of
+ *     HJR 5001 (scraped 2022-01-08, never updated after 2022-01-11), lists 14 of HJR 5001's 31 sponsors;
  *   - plans only the kept bill (its own title, subjects, sponsors: the kept bill's plan is unchanged);
  *   - moves each roll call of the copy to the kept bill. One with a twin on the kept bill (same date, chamber, motion,
  *     every count and every voter, and the same roll-call source URL) is the same roll call and is left out. One whose
