@@ -11,6 +11,9 @@
 --   98350267063ca6d292085b244d4b07c5.zip, no LegiScan query) and filled --from-disk for Fitzwater, Deaton, Mackey and
 --   Crossley only: votes 0 -> 1,405 (193 / 404 / 404 / 404), 13 cosponsor rows offered, 68 sponsors filled. NOT Brown
 --   (LegiScan 23316 carries Chris Brown's 2026 votes; see below). Read back by politician_id: equal to the vote files.
+--   Task 87 (2026-12-08): the 404 votes 23316 carries in 2239 are Rep. Chris Brown's (HD-016; House Journals); they were
+--   filled on him through backend/data/bill-history/legiscan-session-person-routes.tsv (PR #2005), which also makes the
+--   weekly job route them to him. This file's 23316 row stays: it is right for Donnie Brown in 2169.
 -- Task: bill-history task 76 (.planning/todos/2026-12-08-bill-history-76-vacancy-without-departed-term.md), a follow-up of
 -- task 73 (CA_0605, FL SD-39), which listed these nine seats among the offices with no office_terms row.
 --

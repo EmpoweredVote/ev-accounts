@@ -4,7 +4,10 @@
 --
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-76).
 -- STATUS: APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (scripts/apply-migration-file.mjs; drift
---   254 / 19 / 235 -> 253 / 18 / 235). No votes filled: the MN Open States fill (task 47's procedure) is left for later.
+--   254 / 19 / 235 -> 253 / 18 / 235). Votes filled by task 87 (2026-12-08), openstates-import.ts --only-people over the
+--   14 loaded MN Open States sessions (routes rebuilt, equal to task 78's): 955 votes (2017-2018 485, 2017s1 15, 2019-2020
+--   455), 271 cosponsorships, 102 primary sponsors (NULL -> him); equal to his dump rows. 2023-2024 and 2025-2026 are
+--   LegiScan's (1986, 2151) and he holds no LegiScan id: not filled.
 -- Task: bill-history task 76 (.planning/todos/2026-12-08-bill-history-76-vacancy-without-departed-term.md), a follow-up of
 -- task 73 (CA_0605), which listed office 6de50fb2-4a3d-44e0-84c2-fb8acc5f17af among the offices with no office_terms row.
 --
