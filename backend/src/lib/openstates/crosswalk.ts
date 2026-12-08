@@ -72,7 +72,8 @@ export function parseClassFix(note: string, cls: string, where: string): ClassFi
 export interface DateFix { field: 'start_date' | 'end_date'; from: string; to: string; source: string }
 
 const DATE_FIX = /\[date-fix ([^\]]*)\]/g;
-const DATE_FIX_BODY = /^(start_date|end_date) (\d{4}-\d{2}-\d{2}) -> (\d{4}-\d{2}-\d{2}) source (https?:\/\/\S+)$/;
+// The old date is `none` where the dump leaves the date empty (Missouri 2018: no end date; bill-history 4.x MO, 2026-12-08).
+const DATE_FIX_BODY = /^(start_date|end_date) (\d{4}-\d{2}-\d{2}|none) -> (\d{4}-\d{2}-\d{2}) source (https?:\/\/\S+)$/;
 
 /** The `[date-fix …]` tokens of a note; throws on a malformed one, or two for one field. */
 export function parseDateFixes(note: string, where: string): DateFix[] {

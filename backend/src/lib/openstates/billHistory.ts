@@ -644,7 +644,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     // A reviewed correction of a date the dump has wrong (crosswalk [date-fix …]): only while the dump still says the old date.
     const ds = { ...dumped };
     for (const f of cw.dateFixes) {
-      if (day(dumped[f.field]) !== f.from) {
+      if ((day(dumped[f.field]) ?? 'none') !== f.from) { // `none`: the dump leaves the date empty
         throw new Error(`${state} ${identifier}: the crosswalk's date-fix expects ${f.field} ${f.from}, the dump says ${dumped[f.field]}. Re-check the row.`);
       }
       ds[f.field] = f.to;
