@@ -89,6 +89,10 @@ it refuses a file written for another extract or other `name_overrides.json` byt
 someone else. Re-run it after every change to `name_overrides.json`. Measured on South Dakota 2017–2026 (2026-12-07):
 8,545 member votes and 1,580 sponsorships kept that were skipped before. Tests:
 `test_convert_override_routes.py`, `src/lib/openstates/overrideRoutes.test.ts`.
+The merge for a session we hold from LegiScan (`scripts/bill-history/openstates-merge.ts`, Open States base) takes the same
+file as `--override-routes` (task 64, Nevada 82nd/83rd: 2,002 votes printed with a name and no person id). It also refuses
+a route whose member the extract seats in no chamber during the route's session. Once a session holds routed rows, every
+later merge run on it needs the flag, or the routed rows read as strays and `--apply` is refused.
 
 ## A session whose roll calls the dump does not hold
 

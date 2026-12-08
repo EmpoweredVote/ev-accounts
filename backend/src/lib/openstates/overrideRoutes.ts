@@ -20,10 +20,16 @@
  * convert.py sd_lead_row names, by sponsorship row id, the prime sponsor the bill's introduced text names (the record's
  * `sponsors` in supplements/SD/<session>.json), for bills with several primary sponsors only. The file names each
  * supplement by path and sha256 (`record_files`); it is re-read here and the file refused when it is gone or changed.
+ *
+ * `routesToUnseated` (openstates-merge.ts --override-routes, task 64): a route whose member the extract does not seat in
+ * the route's session (no membership of the legislature or a chamber whose dates overlap the session's, as convert.py
+ * seat() reads it). The merge refuses the file then: a hand entry that names a member of another session, or a person
+ * the dump does not hold, would put a vote under someone who did not sit.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { sha256File } from './legislatureHistory.js';
+import { readCopyTsv } from './copyTsv.js';
 
 export interface OverrideRoute {
   /** The Open States session identifier of the row. */
@@ -97,4 +103,39 @@ export function readOverrideRoutes(file: string, state: string, extractDir: stri
     if (sha256File(r.path) !== r.sha256) throw new Error(`${file}: the record for ${session} (${r.path}) changed since the file was written. Re-run convert.py --override-routes.`);
   }
   return { votes: j.votes ?? {}, sponsorships: j.sponsorships ?? {}, leads };
+}
+
+/**
+ * The people the extract seats in one session: a membership of the legislature or of one of its chambers (not a
+ * committee) whose dates overlap the session's, missing dates open (convert.py seat()). Throws on a session the
+ * extract does not hold.
+ */
+export async function peopleSeatedInSession(extractDir: string, identifier: string): Promise<Set<string>> {
+  const file = (t: string) => path.join(extractDir, `${t}.tsv`);
+  let session: { start: string; end: string } | null = null;
+  for await (const r of readCopyTsv(file('legislativesession'), ['identifier', 'start_date', 'end_date'])) {
+    if (r.identifier === identifier) session = { start: r.start_date || '0000', end: r.end_date || '9999' };
+  }
+  if (!session) throw new Error(`${extractDir}: no session ${identifier} in the extract`);
+  const chambers = new Set<string>();
+  for await (const r of readCopyTsv(file('organization'), ['id', 'classification'])) {
+    if (r.classification === 'lower' || r.classification === 'upper' || r.classification === 'legislature') chambers.add(r.id!);
+  }
+  const seated = new Set<string>();
+  for await (const r of readCopyTsv(file('membership'), ['organization_id', 'person_id', 'start_date', 'end_date'])) {
+    if (!r.person_id || !chambers.has(r.organization_id ?? '')) continue;
+    if ((r.start_date || '0000') <= session.end && (r.end_date || '9999') >= session.start) seated.add(r.person_id);
+  }
+  return seated;
+}
+
+/** The routes for this session (votes and sponsorships) whose member is not in `seated`; empty when every one sits. */
+export function routesToUnseated(routes: OverrideRoutes, identifier: string, seated: Set<string>): Array<{ kind: 'votes' | 'sponsorships'; rowId: string; to: string }> {
+  const out: Array<{ kind: 'votes' | 'sponsorships'; rowId: string; to: string }> = [];
+  for (const kind of ['votes', 'sponsorships'] as const) {
+    for (const [rowId, r] of Object.entries(routes[kind] ?? {})) {
+      if (r.session === identifier && !seated.has(r.to)) out.push({ kind, rowId, to: r.to });
+    }
+  }
+  return out;
 }
