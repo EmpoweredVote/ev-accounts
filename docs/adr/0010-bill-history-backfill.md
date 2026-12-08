@@ -459,7 +459,10 @@ refuses, no swap.** No LegiScan API call and no counted download.
   where the session holds `SPB <n>` and no `SB <n>`, that LegiScan bill is refused (`spb_shadow`, listed), and the session is
   refused if it carries a roll call. Pennsylvania (disk-gaps run, 2026-12-08): LegiScan holds `HR2332` (2019-2020) with no
   history and the title and sponsors of HB 2332; a LegiScan-only bill with no history whose title is that of a paired bill of
-  the same number is refused (`type_shadow`, listed). A null stored sponsor is filled and missing cosponsor links added
+  the same number is refused (`type_shadow`, listed). South Carolina (disk-gaps run, 2026-12-08): LegiScan holds `S1579`
+  (2019-2020) with the summary and introduction date of S 1079 ("Suits and Sneakers Day", 2020-02-05); scstatehouse.gov holds
+  no S 1579 that session. A LegiScan-only bill with the summary and introduction date of exactly one paired bill of the same
+  type is refused (`summary_shadow`, listed). A null stored sponsor is filled and missing cosponsor links added
   (`planAddOnlySponsors`: a fill whose person is already a cosponsor is refused, listed); a different sponsor is kept.
 - **Write:** one transaction per session, `ON CONFLICT DO NOTHING` with every statement's row count checked, read back by
   `session_id` before COMMIT and after. Never deletes, never updates anything but a NULL `sponsor_id`. The `--out` file,

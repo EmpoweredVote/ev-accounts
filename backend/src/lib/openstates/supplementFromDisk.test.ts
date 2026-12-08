@@ -80,6 +80,23 @@ describe('planSupplement: bills', () => {
     expect(p.matchedBills).toBe(1);
   });
 
+  it('a LegiScan-only bill with the summary and introduction date of exactly one paired bill of its type is refused (summary_shadow)', () => {
+    // SC 2019-2020: LegiScan holds S1579 (introduced and adopted 2020-02-05) with the summary of S 1079, "Suits and Sneakers
+    // Day", adopted that day; scstatehouse.gov holds no S 1579 in session 123. Inserting it would be a second row of S 1079.
+    const d = 'A Senate Resolution To Recognize Wednesday, February 5, 2020 As "suits And Sneakers Day"';
+    const p = planSupplement(base({
+      state: 'SC', storedBills: [sBill('b1', 'S 1079'), sBill('b2', 'H 4975')],
+      lsBills: [lsBill('9', 'S1079', { title: 'Suits and Sneakers Day', summary: d, introducedAt: '2020-02-05' }),
+        lsBill('10', 'S1579', { title: d, summary: d, introducedAt: '2020-02-05' }),
+        lsBill('11', 'H4975', { title: 'Suits and Sneakers Day', summary: d.replace('Senate', 'House'), introducedAt: '2020-02-05' }),
+        lsBill('12', 'H5000', { title: 'x', summary: d, introducedAt: '2020-02-05' }),
+        lsBill('13', 'S1580', { title: 'y', summary: d, introducedAt: '2020-02-06' }),
+        lsBill('14', 'S724', { title: 'Airboats', summary: 'Amend Section 50-21-860', introducedAt: '2019-03-28' })],
+    }));
+    expect(p.refusedBills).toEqual([{ externalId: 'legiscan-10', number: 'S1579', reason: 'summary_shadow', stored: 'S 1079' }]);
+    expect(p.newBills.map((b) => b.externalId).sort()).toEqual(['legiscan-12', 'legiscan-13', 'legiscan-14']);
+  });
+
   it('refuses the session when a key is not one to one', () => {
     expect(() => planSupplement(base({
       storedBills: [sBill('b1', 'HB 1'), sBill('b2', 'HB 0001')], lsBills: [lsBill('9', 'HB1')],
