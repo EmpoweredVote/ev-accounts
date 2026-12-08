@@ -97,6 +97,26 @@ function canLearnVoice(sp: SpeakerRow, review: SpeakerReview | null, roles: Map<
   return false;
 }
 
+/**
+ * canLearnVoice for a review row that was just written, so the page can show or hide the switch
+ * without reloading (a name linked to a politician shows it at once; a typed name hides it).
+ * The row is authoritative, so the speaker row is not consulted; the role lookup is the same as GET's.
+ */
+async function canLearnVoiceAfter(review: SpeakerReview): Promise<boolean> {
+  const roles = new Map<string, string>();
+  if (review.speakerStatus === null && !review.politicianId && review.localSlug) {
+    const { rows } = await pool.query<{ slug: string; role: string }>(
+      `SELECT slug, role FROM meetings.local_people WHERE slug = ANY($1)`,
+      [[review.localSlug]]
+    );
+    for (const r of rows) roles.set(r.slug, r.role);
+  }
+  return canLearnVoice(NO_SPEAKER, review, roles);
+}
+const NO_SPEAKER: SpeakerRow = {
+  label: '', display_name: null, politician_id: null, politician_slug: null, local_slug: null, id_method: null, confidence: null,
+};
+
 const router = Router();
 
 // GET /api/admin/meetings/review/local-people?q= — registered before /:id routes.
@@ -262,7 +282,7 @@ function speakerRoute(path: string, verb: string, build: PatchBuilder) {
         label: target.label,
         patch,
       });
-      res.status(200).json(review);
+      res.status(200).json({ ...review, canLearnVoice: await canLearnVoiceAfter(review) });
     } catch (err) {
       serverError(res, `POST /admin/meetings/:id/review/speakers/:label/${path}`, err);
     }
