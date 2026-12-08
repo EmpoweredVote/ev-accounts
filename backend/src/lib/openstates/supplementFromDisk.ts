@@ -29,6 +29,9 @@
  *   supplement   the merge's exact pass (rollCallPairing.ts) pairs it with a stored roll call: Open States stands. A member
  *                with a stored vote on that roll call is not written (Open States holds it; a different value is listed as
  *                a disagreement, Open States wins); a member without one is written (the "members missing" supplement).
+ *   os_disagree  an exact pair on which two or more members held by both sides disagree: the pair may be the wrong one of a
+ *                same-tally group (TX 86th SB 21, 2019-04-09: 9 of 15 members opposite, the values of another roll call that
+ *                day), so no member is added to it; its disagreements are listed. One member's difference stays `supplement`.
  *   os_loose     the merge's loose passes pair it (same totals within 3 days; same date, other totals). The merge would
  *                hold the Open States roll call back; it is already stored, so writing this could count a vote twice.
  *   os_near      an unpaired stored roll call of the same bill within 3 days (chamber compatible): the same reason.
@@ -44,7 +47,7 @@
 import type { BillPlan, SessionPlan, VotePlan } from './billHistory.js';
 import { writeSubjectsAndQueue } from './billHistoryWrite.js';
 import { lsChamber, mergeBillKey, planAddOnlySponsors, questionSansRc, type LsBillRow, type SponsorAddOnlyPlan } from './mergeHeld.js';
-import { coarse, groupRollCalls, pairRollCalls, type Chamber, type RollCall } from './rollCallPairing.js';
+import { coarse, disagreementCount, groupRollCalls, pairRollCalls, type Chamber, type RollCall } from './rollCallPairing.js';
 import { isCarryRepeat, type CarryOverFilter } from '../legiscan/carryOver.js';
 
 export interface StoredBill { id: string; externalId: string; number: string; source: string; sponsorId: string | null; cosponsorIds: string[] }
@@ -53,8 +56,8 @@ export interface StoredVote {
   yeaCount: number; nayCount: number; voteQuestion: string; source: string;
 }
 
-export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_holds' | 'members_missing' | 'held' | 'carry_repeat';
-export type RollCallDecision = 'write' | 'supplement' | 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near';
+export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'os_holds' | 'members_missing' | 'held' | 'carry_repeat';
+export type RollCallDecision = 'write' | 'supplement' | 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree';
 
 export interface SupplementInput {
   state: string;
@@ -100,12 +103,20 @@ export interface SupplementPlan {
 /**
  * The dataset's years against the crosswalk row's: equal, or — a special session only — inside them. The crosswalk row
  * keeps the Open States dump's years (billHistory.ts checks them), and a special can span the biennium there while LegiScan
- * gives the year it sat (PA 2023-2024S1 = LegiScan 2045, "2023 Special Session #1", 2023-2023, sine die).
+ * gives the year it sat (PA 2023-2024S1 = LegiScan 2045, "2023 Special Session #1", 2023-2023, sine die). A regular
+ * dataset one year longer than a one-year row fits only when the dataset's roll calls all fall in the row's year (TX 86, 87).
  */
-export function datasetYearsFit(entry: { year_start: number; year_end?: number; special?: number }, cw: { startYear: number; endYear: number }): boolean {
+export function datasetYearsFit(
+  entry: { year_start: number; year_end?: number; special?: number }, cw: { startYear: number; endYear: number },
+  voteYears?: { first: number; last: number } | null,
+): boolean {
   const end = entry.year_end ?? entry.year_start;
   if (entry.year_start === cw.startYear && end === cw.endYear) return true;
-  return entry.special === 1 && entry.year_start >= cw.startYear && end <= cw.endYear && entry.year_start <= end;
+  if (entry.special === 1) return entry.year_start >= cw.startYear && end <= cw.endYear && entry.year_start <= end;
+  // A regular biennial dataset over a one-year row (TX: the Legislature meets in odd years; LegiScan's 86th is 2019-2020,
+  // the dump's 2019): only when the row starts the biennium and every roll call of the dataset falls in the row's year.
+  return cw.startYear === cw.endYear && entry.year_start === cw.startYear && end === cw.startYear + 1 &&
+    !!voteYears && voteYears.first >= cw.startYear && voteYears.last <= cw.endYear;
 }
 
 const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
@@ -214,7 +225,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   for (const l of live.values()) {
     if (decisions.has(l.id)) continue;
     const o = exactOf.get(l.id);
-    if (o) { decisions.set(l.id, { decision: 'supplement', against: o.id }); continue; }
+    if (o) { decisions.set(l.id, { decision: on('os_disagree') && disagreementCount(o, l) >= 2 ? 'os_disagree' : 'supplement', against: o.id }); continue; }
     const near = on('os_near') ? unpairedBase.find((b) => b.bill === l.bill && days(b.date, l.date) <= 3
       && (inp.ignoreChamber || b.chamber === null || l.chamber === null || b.chamber === l.chamber)) : undefined;
     decisions.set(l.id, near ? { decision: 'os_near', against: near.id } : { decision: 'write' });
@@ -230,6 +241,11 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     const key = `${v.externalVoteId}|${v.politicianId}`;
     candKeys.add(key);
     const d = decisions.get(v.externalVoteId)!;
+    if (d.decision === 'os_disagree') {
+      const os = exactOf.get(v.externalVoteId)!.votes.get(v.politicianId);
+      if (os !== undefined && coarse(os) !== coarse(v.position)) disagreements.push({ politicianId: v.politicianId, bill: exactOf.get(v.externalVoteId)!.bill, date: v.voteDate, osRollCall: d.against!, lsRollCall: v.externalVoteId, osVote: os, lsVote: v.position });
+      if (os !== undefined) { osHolds++; continue; }
+    }
     if (d.decision !== 'write' && d.decision !== 'supplement') { refusedVotes++; continue; }
     if (d.decision === 'supplement') {
       const o = exactOf.get(v.externalVoteId)!;
@@ -248,7 +264,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   }
   const storedLsNotPlanned = [...storedLsKeys].filter((k) => !candKeys.has(k));
 
-  const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0 } as Record<RollCallDecision, number>;
+  const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0, os_disagree: 0 } as Record<RollCallDecision, number>;
   for (const d of decisions.values()) byDecision[d.decision]++;
   return {
     newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned,
