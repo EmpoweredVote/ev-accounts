@@ -64,7 +64,9 @@ export function planMemberFill(
     for (const sp of bill.sponsors ?? []) {
       const pid = people.get(sp.people_id);
       if (!pid) continue;
-      if ((sp.sponsor_order ?? 99) !== 1) { plan.cosponsors.push([db.id, pid]); tally(pid, 'cosponsors'); continue; }
+      // The bill's own sponsor is never also its cosponsor, whatever LegiScan's order says: SD 2025/2026 hold the
+      // own-chamber prime as sponsor where LegiScan put the alphabetically first prime first (CA_0613/CA_0614, task 82).
+      if ((sp.sponsor_order ?? 99) !== 1) { if (db.sponsor_id !== pid) { plan.cosponsors.push([db.id, pid]); tally(pid, 'cosponsors'); } continue; }
       if (db.sponsor_id === pid) continue;
       if (db.sponsor_id) { plan.sponsorConflicts.push({ bill: `legiscan-${billId}`, legiscan: pid, held: db.sponsor_id }); continue; }
       plan.sponsorFills.push([db.id, pid]);
