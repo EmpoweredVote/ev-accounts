@@ -29,6 +29,7 @@ import {
 } from './helpers.js';
 import { saveOrHold, tallyArchive, type ArchiveTally } from './archive.js';
 import { pairLegiscanPerson, parseOurSeat, type Chamber, type SeatCandidate } from '../legiscanSeatCheck.js';
+import { applySessionPersonRoutes, loadSessionPersonRoutes, routesForSession, type SessionPersonRoute } from './sessionPersonRoutes.js';
 import { familyAgrees } from '../legislatorSeatMatch.js';
 import { legiscanSubjectRows, syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
 import { CARRY_OVER_STATES } from '../openstates/billHistory.js';
@@ -460,9 +461,13 @@ export async function buildLegislatorBridge(
  */
 export async function bridgeFromPeople(
   people: Json[], legiscanSessionId: number, stateCode: string, dryRun: boolean,
+  routes: readonly SessionPersonRoute[] = loadSessionPersonRoutes(),
 ): Promise<{ bridge: Map<number, string>; people: Json[]; unmatched: string[] }> {
   const bridge = new Map<number, string>();
   const unmatched: string[] = [];
+  // A people_id whose records in THIS session belong to someone else (sessionPersonRoutes.ts, task 87) is routed by its
+  // reviewed row: never bridged through the id map's row for it, never paired by seat, never written to the id map.
+  const routed = routesForSession(routes, legiscanSessionId);
 
   // One query for every bridge that already exists.
   const existing = await query(
@@ -480,6 +485,7 @@ export async function bridgeFromPeople(
   for (const person of people) {
     // A committee listed as a sponsor is not a legislator, even if an old id row points at it.
     if (isCommitteeRecord(person)) continue;
+    if (routed.has(Number(person.people_id))) continue;
 
     const prior = known.get(String(person.people_id));
     if (prior) { bridge.set(person.people_id, prior); alreadyBridged++; continue; }
@@ -506,7 +512,10 @@ export async function bridgeFromPeople(
       );
     }
   }
-  log(`bridge ${stateCode}: ${matched} new (by seat), ${alreadyBridged} existing, ${unmatched.length} unmatched`);
+  for (const r of applySessionPersonRoutes(bridge, routes, legiscanSessionId)) {
+    log(`bridge ${stateCode}: session ${legiscanSessionId} routes LegiScan ${r.peopleId} (${r.legiscanRecord}) to ${r.toName} ${r.toPoliticianId}`);
+  }
+  log(`bridge ${stateCode}: ${matched} new (by seat), ${alreadyBridged} existing, ${routed.size} routed, ${unmatched.length} unmatched`);
   for (const u of unmatched) log(`  unmatched LegiScan person ${u}`);
   return { bridge, people, unmatched };
 }

@@ -1,0 +1,13 @@
+# A LegiScan people_id whose records in ONE session belong to someone other than the person the id names (task 87,
+# 2026-12-08). Read by src/lib/legiscan/sessionPersonRoutes.ts: bridgeFromPeople (the weekly refresh, legiscan-add-only-
+# dry-run.ts) and legiscan-member-fill.ts credit every vote and sponsorship of people_id in
+# legiscan_session_id to to_politician_id, and never pair that people record by seat in that session. The id map is not
+# changed: its row for the id stays right for the id's other sessions. Every row names the legislature's record it was
+# checked on.  legiscan_record: whom LegiScan's people file names for the id (for the reader; not matched).
+# MO 2239 (2026): every House roll call lists 23316 (Donnie Brown, HD-149, left the House 2025-08-31). The House Journal's
+# Brown is Rep. Chris Brown (HD-016; house.mo.gov MemberDetails 2026 district 016: Chairman, Higher Education and Workforce
+# Development, as the Journal names "Chairman Brown"). 23316 equals the Journal's Brown on 44 of 44 floor roll calls compared
+# (journals 012, 013, 020-030; controls Keathley 23611 and Crossley 23194 disagree on 9 and 22). Chris Brown's own id 22386
+# is on no 2239 roll call (it carries his 11 sponsorships). Evidence: .planning/research/bill-history/87/.
+legiscan_session_id	state	people_id	legiscan_record	to_politician_id	to_name	evidence	checked	note
+2239	MO	23316	Donnie Brown (Rep HD-149)	8891787b-53b6-48b9-8b6f-afbcfc1a3bf5	Chris Brown (Rep HD-016)	https://documents.house.mo.gov/billtracking/bills261/jrnpdf/jrn028.pdf	2026-12-08	HCS HB 2085 3rd reading 2026-02-26 (93-43): Journal lists Brown under NOES, 23316 Nay; HCS HB 1766 2026-02-18 (94-50, jrn023): NOES, Nay; all 404 House roll calls
