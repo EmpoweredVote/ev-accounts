@@ -2368,6 +2368,18 @@ fold_nv = lambda s: [w for w in re.sub(r'[^a-z ]', ' ', html.unescape(s or '').l
 
 FIRST_HI = 2011  # the earliest year capitol.hawaii.gov/legislature/legislators.aspx serves a member list for
 HI_YB = 2014  # the House and Senate Yearbooks (1959-2014) end with this session year
+# Members who sit but hold no committee seat, so the 34th-Legislature Leadership and Committee Assignments list (the
+# step-3 roster in pages_hi) omits them. Keyed by seat; the value is (nkey of the member's name on the per-year list,
+# evidence). Used only when the seat was NOT on the 2026 ballot and the seat's 2026 card is active (no "Term of Office
+# Ended") and names exactly this person: a resignation the card records, or another name in the seat, still fails closed.
+# When the member appears on the committee list, the check prints a note to remove the entry.
+HI_NO_COMMITTEE = {
+    # Brenton Awa (Senate 23, not on the 2026 ballot) sits as an independent (Honolulu Star-Advertiser 2026-11-12;
+    # CA_0526 header). The Senate list updated 11/18/26 names the Minority Leader (DeCorte) and Minority Floor Leader
+    # (McDermott) and gives him no committee; the 2026 list still shows his card in Senate 23. Found 2026-12-05
+    # (task 2.9b): without this entry the check called him OFF-ROSTER on every run.
+    ('upper', '23'): (('awa', 'brenton'), 'independent since Nov 2026, no committee seat; Star-Advertiser 2026-11-12'),
+}
 
 def pages_hi(prop):
     # Who sits now (5 Dec 2026). HI terms begin on general-election day (Const. art. III, sec. 4), so the members elected
@@ -2615,7 +2627,13 @@ def pages_hi(prop):
             else: notes.append(f'HI {word} {dist}: 2026 {kind.lower()} winner {cs[0][1]} matched {hits} on the 34th Legislature list; no name')
         elif holder:
             hits = on34(c, nkey(holder['name']))
-            if len(hits) == 1: nm = holder['name']; src = f'on the {NOW} list, not on the 2026 ballot, and on the 34th Legislature list'
+            ex = HI_NO_COMMITTEE.get((ch, dist))
+            if len(hits) == 1:
+                nm = holder['name']; src = f'on the {NOW} list, not on the 2026 ballot, and on the 34th Legislature list'
+                if ex: notes.append(f'HI {word} {dist}: {holder["name"]} is now on the 34th Legislature list; remove the HI_NO_COMMITTEE entry for this seat')
+            elif not hits and ex and nkey(holder['name']) == ex[0]:
+                nm = holder['name']; src = f'on the {NOW} list, not on the 2026 ballot, no committee seat on the 34th Legislature list (HI_NO_COMMITTEE: {ex[1]})'
+                print(f'HI {word} {dist}: {holder["name"]} seated by the HI_NO_COMMITTEE exception, not by the 34th Legislature list')
             else: notes.append(f'HI {word} {dist}: {NOW} holder {holder["name"]} not on the 34th Legislature list and the seat was not on the 2026 ballot; no name (vacant?)')
         else: notes.append(f'HI {word} {dist}: no active member on the {NOW} list and no 2026 election')
         rec = {'name': nm, 'ranges': {}, 'url': holder['url'] if holder else None, 'raw': src}

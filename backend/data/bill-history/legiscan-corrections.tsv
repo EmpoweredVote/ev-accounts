@@ -9,6 +9,10 @@
 # kind: member (one member's position) | tally (the roll call's official yea and nay counts, written on every stored row).
 # official_vote uses LegiScan's own labels (Yea, Nay, Absent = the journal's Excused, NV = Not Voting); official_label is
 # the journal's word.
+# wrong_person (disk-gaps W4, 2026-12-08): LegiScan MI 1808 lists Ricky Outman (people 10852, Senate SD-33) on House roll calls
+# 2 and 3 of 2021-01-13 (HR 2 Speaker, HR 3 Clerk). The House Journal (No. 1, 2021-01-13) lists one "Outman" among the 107 yeas:
+# Rep. Pat Outman (HD-70; LegiScan 22747, absent from both roll calls). A senator never votes on the House floor, so the row is
+# dropped and Pat Outman's vote is left out (a refusal; no person swap).
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -84,3 +88,5 @@ tally	1802	1045415	SB263	2021-04-06						74	20	https://iga.in.gov/pdf-documents/
 tally	1802	1051735	SB353	2021-04-13						71	23	https://iga.in.gov/pdf-documents/122/2021/senate/bills/SB0353/rollcalls/SB0353.433_H.pdf
 tally	1955	1129361	HB1043	2022-01-27						72	20	https://iga.in.gov/pdf-documents/122/2022/house/bills/HB1043/rollcalls/HB1043.136_H.pdf
 tally	2021	1258606	HB1407	2023-02-22						58	34	https://iga.in.gov/pdf-documents/123/2023/house/bills/HB1407/rollcalls/HB1407.199_H.pdf
+wrong_person	1808	987357	HR0002	2021-01-13	10852	Ricky Outman	Yea		Outman			https://www.legislature.mi.gov/documents/2021-2022/Journal/House/htm/2021-HJ-01-13-001.htm
+wrong_person	1808	987358	HR0003	2021-01-13	10852	Ricky Outman	Yea		Outman			https://www.legislature.mi.gov/documents/2021-2022/Journal/House/htm/2021-HJ-01-13-001.htm

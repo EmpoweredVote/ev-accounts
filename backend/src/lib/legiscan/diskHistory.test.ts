@@ -123,7 +123,7 @@ describe('corrections from the official roll call', () => {
   it("sets a held member's position and the roll call's tally to the official values", () => {
     const p = run([fix({}), fix({ kind: 'tally', peopleId: null, legiscanVote: '', officialVote: '', officialYea: 69, officialNay: 28 })]);
     expect(p.votes.map((v) => [v.politicianId, v.position, v.yeaCount, v.nayCount])).toEqual([['pol-1', 'yea', 69, 28], ['pol-2', 'yea', 69, 28]]);
-    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2 });
+    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0 });
   });
 
   it('checks a correction for a member we do not hold against the dataset, and writes no row', () => {
@@ -136,6 +136,22 @@ describe('corrections from the official roll call', () => {
     expect(() => run([fix({ legiscanVote: 'Yea' })])).toThrow(/dataset says Nay.*stale/);
     expect(() => run([fix({ rollCallId: 777 })])).toThrow(/match nothing/);
     expect(() => run([fix({ sessionId: 1526 })])).toThrow(/another session/);
+  });
+
+  it('drops a wrong_person row: the dataset names a member the official roll call shows is someone else (MI 2021 Outman)', () => {
+    const p = run([fix({ kind: 'wrong_person', peopleId: 1, legiscanVote: 'Yea', officialVote: '' })]);
+    expect(p.votes.map((v) => [v.politicianId, v.externalVoteId])).toEqual([['pol-2', 'legiscan-500']]);
+    expect(p.corrected).toMatchObject({ wrongPersonDropped: 1, membersApplied: 0 });
+    expect(() => run([fix({ kind: 'wrong_person', peopleId: 1, legiscanVote: 'Nay', officialVote: '' })])).toThrow(/dataset says Yea.*stale/);
+    expect(() => run([fix({ kind: 'wrong_person', peopleId: 1, rollCallId: 777, legiscanVote: 'Yea', officialVote: '' })])).toThrow(/match nothing/);
+  });
+
+  it('parses a wrong_person row: people_id and legiscan_vote required, no official_vote', () => {
+    const head = 'kind\tlegiscan_session_id\troll_call_id\tbill\tdate\tpeople_id\tmember\tlegiscan_vote\tofficial_vote\tofficial_label\tofficial_yea\tofficial_nay\tofficial_url';
+    const ok = `${head}\nwrong_person\t1808\t987357\tHB4001\t2021-01-13\t10852\tRicky Outman\tYea\t\tOutman\t\t\thttps://www.legislature.mi.gov/a.htm\n`;
+    expect(parseCorrections(ok).map((c) => [c.kind, c.peopleId, c.legiscanVote, c.officialVote])).toEqual([['wrong_person', 10852, 'Yea', '']]);
+    expect(() => parseCorrections(ok.replace('\tYea\t\tOutman', '\tYea\tNay\tOutman'))).toThrow(/wrong_person/);
+    expect(() => parseCorrections(ok.replace('\t10852\t', '\t\t'))).toThrow(/wrong_person/);
   });
 
   it('parses the corrections file strictly', () => {
