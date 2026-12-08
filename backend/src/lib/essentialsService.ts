@@ -76,6 +76,7 @@ import {
 import { PHOTO_RESTRICTION_SELECT_SQL, type PhotoRestriction } from './photoRestriction.js';
 import { PHOTO_CREDIT_SELECT_SQL, type PhotoCredit } from './photoCredit.js';
 import { IS_INCUMBENT_SELECT_SQL } from './incumbency.js';
+import { SEAT_TRANSITION_SELECT_SQL, SEAT_TRANSITION_JOINS_SQL } from './transitionQuery.js';
 export { GeocodingError };
 
 /**
@@ -486,27 +487,10 @@ export async function getPoliticiansFlatList(
            COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
-           -- CC_0341 transition fields. All three are NULL for a seat with no successor
-           -- waiting, which is almost every seat. incoming_on is the DATE the successor takes
-           -- office: it is what "Incoming on <date>" renders, and the reason no flag has to be
-           -- flipped on the day — the same comparison that makes this row appear also makes it
-           -- disappear, at midnight, with no write.
-           ont.politician_id AS incoming_holder_id,
-           inc.full_name AS incoming_holder_name,
-           to_char(ont.term_start, 'YYYY-MM-DD') AS incoming_on,
-           -- CC_0458: the election result, for the 1,334 seats with no dated term. Different
-           -- claim, different fields: incoming_on is when somebody TAKES OFFICE, these say only
-           -- that they won a count, and 1,943 of the 1,945 November winners are merely 'called'.
-           -- This endpoint and the address paths must agree -- that is the whole lesson of the
-           -- CC_0341 incident above, where /politicians carried the successor and an address
-           -- returned null for the same seat.
            -- ⚠ NO district_seat_group join here. This query is DISTINCT ON (p.id), and a seat
            -- group is a fact about a BODY; attaching one to a row de-duplicated by PERSON would
            -- give one of that person's offices' groups to all of them.
-           to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
-           opw.certainty AS pending_certainty,
-           opw.seats AS pending_seats,
-           opw.winners AS pending_winners,
+${SEAT_TRANSITION_SELECT_SQL},
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -535,18 +519,7 @@ export async function getPoliticiansFlatList(
     -- what returned two "Aaron Freeman"s until CC_0103 removed the duplicate office (2026-09-12).
     LEFT JOIN essentials.office_current_holder och ON och.politician_id = p.id
     LEFT JOIN essentials.offices o ON o.id = och.office_id
-    -- CC_0341: the successor who has not taken office yet, so a seat mid-transition can render
-    -- the sitting holder as "Outgoing" and the winner as "Incoming on <date>".
-    -- 🔴 LEFT JOIN, AND IT MUST STAY ONE. Nearly every office has no successor waiting, so an
-    -- inner join would drop almost the whole list. And per the is_vacant trap, a condition on
-    -- this join must never constrain the MATCH: the incumbents-only filter above decides who is
-    -- returned, and a NOT NULL condition on the ont join anywhere would silently reduce this
-    -- list to the offices in transition. The view is one row per office, so this cannot fan out.
-    LEFT JOIN essentials.office_next_term ont ON ont.office_id = o.id
-    LEFT JOIN essentials.politicians inc ON inc.id = ont.politician_id
-    -- LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner, so an
-    -- inner join would empty the list. One row per office, so it cannot fan out.
-    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
+${SEAT_TRANSITION_JOINS_SQL}
     LEFT JOIN essentials.districts d ON d.id = o.district_id
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -1570,6 +1543,28 @@ export interface PoliticianDetail {
   arriving_office_title: string | null;
   /** 'YYYY-MM-DD'. Formatted in SQL; see the query. */
   arriving_on: string | null;
+  /**
+   * The successor to the seat this person HOLDS, and when they take it (added 2026-12-08) — the opposite
+   * question to `arriving_*` directly above, which is about a seat this person is taking.
+   *
+   * 🔴 THESE TWO FIELD FAMILIES ARE EASY TO CONFUSE AND A RENDERER MUST NOT. On Karen Ruth Bass's
+   * profile, `incoming_holder_name` is Nithya Raman; on Nithya Raman's, `arriving_office_title`
+   * is Mayor. Showing one where the other belongs reverses who is leaving and who is coming.
+   *
+   * Same temporal rule as PoliticianFlatRecord: these are dates, not a state flag, and they stop
+   * being true on the morning the term starts with nothing written and nothing deployed.
+   */
+  incoming_holder_id: string | null;
+  incoming_holder_name: string | null;
+  incoming_on: string | null;
+  /** Who won this seat's last election, when it has no dated term. See PoliticianFlatRecord. */
+  pending_winner: PendingWinner | null;
+  /**
+   * ⚠ ALWAYS NULL HERE, like every other person-rooted read. A seat group is a fact about a BODY
+   * and this query fans out one row per office the person holds. Declared rather than omitted so
+   * one renderer can read an address row and a profile row through the same shape.
+   */
+  seat_group: SeatGroup | null;
 }
 
 // ---------------------------------------------------------------------------
@@ -1650,7 +1645,14 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
            -- above comes back NULL -- their profile renders as though they are nobody. That is
            -- exactly the page a voter reaches by clicking the incoming name on an address result.
            arriving.title AS arriving_office_title,
-           arriving.arriving_on
+           arriving.arriving_on,
+           -- 🔴 2026-12-08: AND THE OTHER DIRECTION — WHO IS SUCCEEDING THE PERSON THIS PAGE IS
+           -- ABOUT. The arriving_* pair above answers "what is this person about to hold"; these answer
+           -- "who is about to hold what this person holds", and until now the profile could not
+           -- answer it at all. An address search showed Karen Ruth Bass -> Nithya Raman and her
+           -- own profile page showed only Bass, so the page a reader opens TO LEARN MORE knew
+           -- less than the list they opened it from.
+${SEAT_TRANSITION_SELECT_SQL}
     FROM essentials.politicians p
     -- ADR 0002 phase 3: which office this person holds NOW, via
     -- essentials.office_current_holder (office_terms + dual-read fallback), so a future-dated
@@ -1664,6 +1666,7 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
     -- what returned two "Aaron Freeman"s until CC_0103 removed the duplicate office (2026-09-12).
     LEFT JOIN essentials.office_current_holder och ON och.politician_id = p.id
     LEFT JOIN essentials.offices o ON o.id = och.office_id
+${SEAT_TRANSITION_JOINS_SQL}
     LEFT JOIN essentials.districts d ON d.id = o.district_id
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -1684,12 +1687,16 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
     -- two. The outer LIMIT 1 below would HIDE that duplication rather than prevent it, and would
     -- then let a multiplied row decide which office the profile reports -- the same shape as the
     -- two Aaron Freemans. The nearest future term is the one a voter is being told about.
+    -- ⚠ ALIASED arr_ont, NOT ont, AND DELIBERATELY SO. The outer query now carries its own ont
+    -- (SEAT_TRANSITION_JOINS_SQL, the successor to the seat this person HOLDS). A second ont
+    -- here would shadow it inside this subquery — legal SQL, and exactly the kind of silent
+    -- rebinding that makes one of these two opposite questions quietly answer the other.
     LEFT JOIN LATERAL (
-      SELECT ao.title, to_char(ont.term_start, 'YYYY-MM-DD') AS arriving_on
-        FROM essentials.office_next_term ont
-        JOIN essentials.offices ao ON ao.id = ont.office_id
-       WHERE ont.politician_id = p.id
-       ORDER BY ont.term_start ASC, ao.id
+      SELECT ao.title, to_char(arr_ont.term_start, 'YYYY-MM-DD') AS arriving_on
+        FROM essentials.office_next_term arr_ont
+        JOIN essentials.offices ao ON ao.id = arr_ont.office_id
+       WHERE arr_ont.politician_id = p.id
+       ORDER BY arr_ont.term_start ASC, ao.id
        LIMIT 1
     ) arriving ON true
     WHERE p.id = $1
@@ -1906,6 +1913,10 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
     finance_summary: row.finance_summary ?? null,
     arriving_office_title: row.arriving_office_title ?? null,
     arriving_on: row.arriving_on ?? null,
+    // Through the shared mapper, like every other path — the profile is the seventh
+    // call site and the reason transitionDisplay.ts exists is that the seventh hand-written copy
+    // is where a field family drifts. The query selects no group columns, so seat_group is null.
+    ...mapTransitionFields(row),
   };
 }
 
