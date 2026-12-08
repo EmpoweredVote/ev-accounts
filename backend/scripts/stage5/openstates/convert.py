@@ -284,7 +284,8 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
                     "https_texts": True},
              "ME": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "me_links": True,
                     "https_texts": True},
-             "CA": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "https_texts": True},
+             "CA": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "https_texts": True,
+                    "ca_official_members": True},
              "HI": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "hi_links": True,
                     "https_texts": True, "member_list_votes": True}}
 RULES = SRC_RULES.get(ST, {})
@@ -804,7 +805,46 @@ OFFICIAL_LIST_FILES = {}       # session identifier -> (address, path) of the li
 district_key = lambda d: (d or "").strip().lstrip("0").upper()
 
 
+# California (bill-history 4.x CA, 2026-12-08): the Legislature's PUBINFO download (LEGISLATOR_TBL) lists each member of a
+# two-year session by the label its roll calls print (author_name: "Fong", "Gonzalez Fletcher"), with first and last name,
+# house_type A / S and district AD51 / SD32. scripts/stage5/openstates/ca_pubinfo.py keeps it as
+# <CA_PUBINFO_DIR>/<first year>/legislators.json (default: the work folder's sibling pubinfo/), the document the evidence
+# reader (src/lib/stateRollCallEvidence.ts) reads as pubinfo:<first year>/legislators.json. A special session uses its
+# two-year session's list. Read into the South Dakota list's fields, so the South Dakota rule applies unchanged.
+CA_SESSION = re.compile(r"^(20\d{2})(20\d{2})(?: Special Session \d+)?$")
+
+
+def ca_official_rows(ident):
+    """(address, path, rows in South Dakota's fields or None when the file is missing); (None, None, None) for a session
+    with no two-year identifier. Exits on a list of another session or a row it cannot read."""
+    m = CA_SESSION.match(ident or "")
+    if not m or int(m.group(2)) != int(m.group(1)) + 1:
+        return None, None, None
+    url = f"pubinfo:{m.group(1)}/legislators.json"
+    p = os.path.join(os.path.abspath(os.environ.get("CA_PUBINFO_DIR") or os.path.join(WORK, "..", "pubinfo")), m.group(1), "legislators.json")
+    if not os.path.exists(p):
+        return url, p, None
+    got = json.load(open(p))
+    # a seat row that names no one (2019 AD67, 2023 AD32: a vacancy) is no member; any other row must be read whole
+    vacant = lambda r: isinstance(r, dict) and not any(r.get(k) for k in ("author_name", "first_name", "last_name", "legislator_name"))
+    got = [r for r in got if not vacant(r)] if isinstance(got, list) else got
+    ok = lambda r: (isinstance(r, dict) and r.get("session_year") == m.group(1) + m.group(2) and r.get("house_type") in ("A", "S")
+                    and re.fullmatch(rf"{r.get('house_type')}D\d+", r.get("district") or "") and r.get("author_name") and r.get("last_name"))
+    if not isinstance(got, list) or not got or not all(ok(r) for r in got):
+        sys.exit(f"{p}: not the member list of CA session {ident} ({url})")
+    return url, p, [{"UniqueName": r["author_name"], "FirstName": r.get("first_name") or "", "LastName": r["last_name"],
+                     "MemberType": r["house_type"], "District": r["district"][2:]} for r in got]
+
+
 def official_rows(sid):
+    if sid not in OFFICIAL_LISTS and RULES.get("ca_official_members"):
+        ident = sessions[sid]["identifier"]
+        url, p, got = ca_official_rows(ident)
+        OFFICIAL_LISTS[sid] = got
+        if got is None:
+            OFFICIAL_LIST_MISSING[ident] = url
+        else:
+            OFFICIAL_LIST_FILES[ident] = (url, p)
     if sid not in OFFICIAL_LISTS:
         ident = sessions[sid]["identifier"]
         n = SD_SESSION_IDS.get(ident)
@@ -859,10 +899,10 @@ def official_list_person(sid, ch, label):
 
 def sd_official_list_person(sid, ch, label):
     """(person id, "label" | "first_name") the member list links this printed label to, or None. See above."""
-    rows_ = official_rows(sid) if RULES.get("sd_official_members") else None
+    rows_ = official_rows(sid) if RULES.get("sd_official_members") or RULES.get("ca_official_members") else None
     if not rows_ or not label:
         return None
-    in_ch = [r for r in rows_ if ch not in ("H", "S") or r.get("MemberType") == ch]
+    in_ch = [r for r in rows_ if ch not in ("H", "S", "A") or r.get("MemberType") == ch]   # "A": California's Assembly
     rule, fit = "label", [r for r in in_ch if r.get("UniqueName") == label]
     m = FIRST_NAME_LABEL.match(label.strip())
     if not fit and m:
@@ -1527,7 +1567,7 @@ if a.override_routes:
         print(f"  official list agrees with name_overrides.json on {agree} vote(s), disagrees on {sum(disagree.values())}", flush=True)
     for (ident, ch, label, hand, listed), c in sorted(disagree.items()):
         print(f"  official list disagrees with name_overrides.json: {ident} {ch} {label}: entry {hand}, list {listed} ({c} votes; the entry is kept)", flush=True)
-    if RULES.get("sd_official_members") or RULES.get("member_list_votes"):
+    if RULES.get("sd_official_members") or RULES.get("ca_official_members") or RULES.get("member_list_votes"):
         for sid in sorted(no_id_sessions, key=lambda x: sessions[x]["identifier"]):
             if (member_list_rows(sid) if RULES.get("member_list_votes") else official_rows(sid)) is None:
                 ident = sessions[sid]["identifier"]

@@ -462,6 +462,24 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   no record prints by full name, so no roll call pairs there; Hawaii is checked instead against Open States' own
   links of the same label, chamber and session (`check_official_list_own_links.py`: its linker does not use the
   list), where it holds them, and the cross-session print for the rest. A trade of two labels' people must stop it.
+- **California: a list that prints the label (added 2026-12-08, bill-history 4.x CA; decided overnight under Chris's
+  blanket permission, for his review).** The Legislature's PUBINFO download holds LEGISLATOR_TBL: each member of a
+  two-year session by the label its roll calls print (`author_name`: `Fong`, `Gonzalez Fletcher`), with first and last
+  name, house (A / S) and district (AD51 / SD32). `ca_pubinfo.py` keeps it as `pubinfo:<first year>/legislators.json`,
+  the document the record reader already reads. Rules 1–6 apply as written for South Dakota (label, one Open States
+  person by names and district, no shared person, hand-checked entries first, same bytes, votes only). A row that names
+  no one is a vacancy and is skipped; any other unreadable row, or a row of another session, stops `--override-routes`;
+  a special session uses its two-year session's list. ⚠ The list is a snapshot of each seat's label: in 2021-2022
+  `Weber` is Shirley Weber, and her successor Akilah Weber is `Akilah Weber`; the dump's `Weber` votes all fall before
+  Shirley Weber left (2021-01-28). So the record check also reads each linked vote's date against the person's Open
+  States term in that chamber. Record check (every link to a person we hold, not a sample; 2017–2022 and the specials,
+  46,192 votes): each dump roll call paired with the one PUBINFO roll call of the same bill, Pacific day, chamber and
+  Aye/No totals (45,857 votes paired; 83 on roll calls that pair with none or several; 252 in special sessions, whose
+  bills PUBINFO files elsewhere); every paired vote has the record's value for the label, and the record's member
+  (first and last name) is the name our own politician row gives the person the link reaches. A member swap on one
+  roll call stopped it (2 votes), and so did one flipped value (1). Term dates: every linked vote of a person we hold
+  falls in that person's term; the only votes outside were of two people we do not hold, whose earlier Assembly
+  service Open States lacks (Brian Dahle, Lorena Gonzalez).
 - **Controls for these links (ruled 2026-12-07).** Each `--override-routes` run prints, per linked label, Open
   States' own link of the same label in other sessions; a difference is printed for a person to read, not refused
   (South Dakota's "Nelson" is Stace Nelson in 2017–2019 and Kameron or Lauren Nelson later: the list is right, a
