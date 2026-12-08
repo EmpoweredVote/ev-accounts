@@ -141,6 +141,7 @@ for (const p of plans) {
   if (routesFile) console.log(`  linked by the legislature's member list (votes with no person id): member votes ${n(c.officialListVotes)}`);
   console.log(`  sponsorships skipped: not held ${n(ss.not_held)} · name row only ${n(ss.name_only)} · one id on two people ${n(ss.two_people)} · no person id ${n(ss.no_person_id)} · committee sponsor ${n(ss.organization)}`);
   console.log(`  roll calls left out: no held voter ${n(c.rollCallsNoHeldVoter)} · no bill ${n(c.rollCallsNoBill)} · bill in another session ${n(c.rollCallsOtherSession)} · bills with several primary sponsors ${n(c.billsSeveralPrimaries)}`);
+  if (c.rollCallsCarryRepeat || c.rollCallsBeforeTerm) console.log(`  carry-over (CARRY_OVER_STATES): first-year roll calls the previous session holds, left out ${n(c.rollCallsCarryRepeat)} · dated before the term, left out ${n(c.rollCallsBeforeTerm)}`);
   if (c.rollCallsCommittee || c.rollCallsChamberFromSize) console.log(`  size rule (SIZE_RULES): committee roll calls ${n(c.rollCallsCommittee)} · floor roll calls given a chamber by size ${n(c.rollCallsChamberFromSize)}`);
   const x = cc.get(p.identifier);
   if (x) console.log(`  cross-check, convert.py folder: bills ${n(x.bills ?? 0)} · roll calls ${n(x.rollcalls ?? 0)} · member votes ${n(x.member_votes ?? 0)} (every voter, held or not)`);

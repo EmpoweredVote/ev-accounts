@@ -19,6 +19,7 @@ import {
   listPendingMerges,
   addPendingMerge,
   proposeChange,
+  setRejectedSuggestion,
   type ReviewPatch,
   type SpeakerReview,
 } from '../lib/meetingReview/reviewStore.js';
@@ -95,6 +96,26 @@ function canLearnVoice(sp: SpeakerRow, review: SpeakerReview | null, roles: Map<
   if (localSlug) return roles.get(localSlug) !== 'public_comment';
   return false;
 }
+
+/**
+ * canLearnVoice for a review row that was just written, so the page can show or hide the switch
+ * without reloading (a name linked to a politician shows it at once; a typed name hides it).
+ * The row is authoritative, so the speaker row is not consulted; the role lookup is the same as GET's.
+ */
+async function canLearnVoiceAfter(review: SpeakerReview): Promise<boolean> {
+  const roles = new Map<string, string>();
+  if (review.speakerStatus === null && !review.politicianId && review.localSlug) {
+    const { rows } = await pool.query<{ slug: string; role: string }>(
+      `SELECT slug, role FROM meetings.local_people WHERE slug = ANY($1)`,
+      [[review.localSlug]]
+    );
+    for (const r of rows) roles.set(r.slug, r.role);
+  }
+  return canLearnVoice(NO_SPEAKER, review, roles);
+}
+const NO_SPEAKER: SpeakerRow = {
+  label: '', display_name: null, politician_id: null, politician_slug: null, local_slug: null, id_method: null, confidence: null,
+};
 
 const router = Router();
 
@@ -261,7 +282,7 @@ function speakerRoute(path: string, verb: string, build: PatchBuilder) {
         label: target.label,
         patch,
       });
-      res.status(200).json(review);
+      res.status(200).json({ ...review, canLearnVoice: await canLearnVoiceAfter(review) });
     } catch (err) {
       serverError(res, `POST /admin/meetings/:id/review/speakers/:label/${path}`, err);
     }
@@ -319,9 +340,19 @@ speakerRoute('learn', 'learn', (req) => {
   return { learnVoice: req.body.learn };
 });
 
-/** Patch that applies a verified suggestion. Never sets a politician and a local person together. */
+/**
+ * A suggestion is rejected while the review row holds that exact name; a new name shows again.
+ * The web page applies the same rule to `review.rejectedSuggestion` (on-the-record lib/speakerCard.ts).
+ */
+const isRejected = (s: Suggestion, review: Pick<SpeakerReview, 'rejectedSuggestion'> | null | undefined): boolean =>
+  (review?.rejectedSuggestion ?? null) === s.name;
+
+/**
+ * Patch that applies a verified suggestion. Never sets a politician and a local person together.
+ * Accepting clears an earlier rejection.
+ */
 function suggestionPatch(s: Suggestion): ReviewPatch {
-  const patch: ReviewPatch = { displayName: s.name, acceptedSuggestion: true, speakerStatus: null };
+  const patch: ReviewPatch = { displayName: s.name, acceptedSuggestion: true, rejectedSuggestion: null, speakerStatus: null };
   if (s.politicianId) {
     patch.politicianId = s.politicianId;
     patch.politicianSlug = null; // the suggestion file carries no slug
@@ -337,19 +368,49 @@ speakerRoute('accept-suggestion', 'accept_suggestion', async (_req, { id, label 
   return suggestionPatch(s);
 });
 
+/**
+ * Reject / undo a suggestion: records or clears the rejected name on the review row. Not a
+ * proposal (it changes nothing that is published), so the review status is left as it is.
+ */
+function rejectionRoute(path: string, verb: string, reject: boolean) {
+  router.post(`/:id/review/speakers/:label/${path}`, ...guard, async (req: Request, res: Response): Promise<void> => {
+    try {
+      const target = await resolveLabel(req, res);
+      if (!target) return;
+      const s = (await loadSuggestions(target.id)).get(target.label);
+      if (reject && !s) return fail(res, 422, 'VALIDATION_ERROR', 'No suggestion for this speaker');
+      const rejected = reject && s ? s.name : null;
+      const review = await setRejectedSuggestion(target.id, target.label, rejected, target.seed);
+      await logAdminAction(actorId(req), `meeting_review_${verb}`, null, {
+        meetingId: target.id,
+        label: target.label,
+        suggestion: s?.name ?? null,
+      });
+      res.status(200).json(review);
+    } catch (err) {
+      serverError(res, `POST /admin/meetings/:id/review/speakers/:label/${path}`, err);
+    }
+  });
+}
+
+rejectionRoute('reject-suggestion', 'reject_suggestion', true);
+rejectionRoute('unreject-suggestion', 'unreject_suggestion', false);
+
 router.post('/:id/review/accept-suggestions', ...guard, async (req: Request, res: Response): Promise<void> => {
   const id = req.params.id as string;
   if (!UUID_REGEX.test(id)) return fail(res, 422, 'INVALID_ID', 'Invalid UUID format');
   try {
-    const [suggestions, { rows }] = await Promise.all([
+    const [suggestions, { rows }, reviews] = await Promise.all([
       loadSuggestions(id),
       pool.query<SpeakerRow>(`SELECT label, display_name, politician_id, politician_slug, local_slug FROM meetings.speakers WHERE meeting_id = $1 ORDER BY label`, [id]),
+      listReviews(id),
     ]);
+    const reviewByLabel = new Map(reviews.map((r) => [r.label, r]));
     const accepted: string[] = [];
     for (const row of rows) {
       const label = row.label;
       const s = suggestions.get(label);
-      if (!s) continue;
+      if (!s || isRejected(s, reviewByLabel.get(label))) continue;
       await proposeChange(id, label, suggestionPatch(s), actorId(req), seedOf(row));
       accepted.push(label);
     }

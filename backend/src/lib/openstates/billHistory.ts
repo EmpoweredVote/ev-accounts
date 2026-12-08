@@ -122,6 +122,10 @@ export interface SessionCounts {
   /** Roll calls a state's size rule (rollCallBySize) calls a committee's, and floor roll calls it gave a chamber. */
   rollCallsCommittee: number;
   rollCallsChamberFromSize: number;
+  /** Carry-over states (CARRY_OVER_STATES): first-year roll calls the previous session holds, left out. */
+  rollCallsCarryRepeat: number;
+  /** Carry-over states: roll calls dated before the year before the session, left out as bad dates. */
+  rollCallsBeforeTerm: number;
 }
 
 export interface SessionRow {
@@ -188,7 +192,7 @@ const emptyCounts = (): SessionCounts => ({
   billsSeveralPrimaries: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
   overrideRoutes: { votes: 0, sponsorships: 0 },
   officialListVotes: 0,
-  rollCallsCommittee: 0, rollCallsChamberFromSize: 0,
+  rollCallsCommittee: 0, rollCallsChamberFromSize: 0, rollCallsCarryRepeat: 0, rollCallsBeforeTerm: 0,
 });
 
 /** A voter as the copy test compares them: first and last word of the name (a middle initial or suffix dropped). */
@@ -339,7 +343,38 @@ export function pgArray(v: string | null): string[] {
 export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number; lowerMin: number; sizeOverLabel?: boolean }> = {
   SD: { committeeMax: 20, upperMax: 40, lowerMin: 66 },
   CO: { committeeMax: 20, upperMax: 35, lowerMin: 63, sizeOverLabel: true },
+  // Hawaii (task 40 HI, 2026-12-07): the 2017–2025 dump holds committee votes only (≤ 20 voters); Senate 25, House 51.
+  HI: { committeeMax: 20, upperMax: 25, lowerMin: 26 },
+  // Minnesota (task 40 MN, 2026-12-07): the dump holds floor votes only (no committee roll calls; committeeMax -1 so no
+  // size reads as one). Senate 67 seats, House 134; measured 2017-2018 … 2025-2026: Senate 59–67 voters, House 69–134.
+  // 2017s1 files its 15 House roll calls (123–133 voters, every one a House member) under the whole legislature.
+  MN: { committeeMax: -1, upperMax: 67, lowerMin: 68 },
 };
+
+/**
+ * States whose second-year session lists each bill carried over from the first year again, with its first-year roll
+ * calls under new ids (Hawaii: a bill lives for the two-year term; Open States' 2018 session repeats all 2,405 roll calls
+ * of 2017 it holds, 2020 2,940, 2022 1,967, 2024 2,809). Loaded as they are, 42,046 member votes count twice.
+ */
+export const CARRY_OVER_STATES = new Set(['HI']);
+
+/** The fields that say two listings are one roll call across the term: bill number, date, motion (spacing ignored). */
+export const carryKey = (billNumber: string, date: string | null, motion: string) =>
+  `${billNumber.replace(/\s+/g, ' ').trim()}|${date ?? ''}|${motion.replace(/\s+/g, ' ').trim()}`;
+
+/**
+ * A roll call of a carry-over state's session, by its date (Chris, 2026-12-07): one of the session's own year (or later) is
+ * kept; one of the year before is a repeat when the previous session holds it (`previous`: carryKey of its roll calls),
+ * else kept (a first-year vote only this listing holds); one dated earlier than that is before the term and is left out
+ * (2021 HB 179 etc., dated 2017: a bad date, task 41 H4).
+ */
+export function carryOverVerdict(sessionStartYear: number, date: string | null, key: string, previous: Set<string>): 'keep' | 'repeat' | 'before_term' {
+  if (!date) return 'keep';
+  const y = Number(date.slice(0, 4));
+  if (y >= sessionStartYear) return 'keep';
+  if (y === sessionStartYear - 1) return previous.has(key) ? 'repeat' : 'keep';
+  return 'before_term';
+}
 
 const CHAMBER_WORD: Record<string, string> = { lower: 'House', upper: 'Senate' };
 
@@ -464,7 +499,20 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     sponsorships: Array<{ name: string; entity: string; primary: boolean; personId: string | null }>;
   }
   const bills = new Map<string, BillWork>();
+  // Carry-over states: the session before each planned one (by start year), read from the dump whether planned or not.
+  const carry = CARRY_OVER_STATES.has(state);
+  const previousOf = new Map<string, string>(); // previous session uuid → planned session uuid
+  if (carry) {
+    for (const [uuid, plan] of loadBySessionUuid) {
+      const startYear = Number(plan.session!.startDate!.slice(0, 4));
+      const prev = [...dumpSessions.values()].filter((d) => year(d.start_date) === startYear - 1);
+      if (prev.length > 1) throw new Error(`${state} ${plan.identifier}: ${prev.length} dump sessions start in ${startYear - 1}; the carry-over rule needs one`);
+      if (prev.length === 1) previousOf.set(prev[0].id!, uuid);
+    }
+  }
+  const previousBillNumber = new Map<string, string>(); // bill uuid → number, for the previous sessions' roll calls
   for await (const r of rows('bill')) {
+    if (carry && previousOf.has(r.legislative_session_id!)) previousBillNumber.set(r.id!, r.identifier ?? '');
     const plan = loadBySessionUuid.get(r.legislative_session_id!);
     if (!plan) continue;
     bills.set(r.id!, {
@@ -510,7 +558,14 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   const chambers = new Map<string, string>();
   for await (const r of rows('organization')) if (r.classification === 'lower' || r.classification === 'upper') chambers.set(r.id!, r.classification);
   const events = new Map<string, EventWork>();
+  const previousKeys = new Map<string, Set<string>>(); // planned session uuid → carryKey of the previous session's roll calls
   for await (const r of rows('voteevent')) {
+    const later = carry ? previousOf.get(r.legislative_session_id!) : undefined;
+    if (later && r.bill_id && previousBillNumber.has(r.bill_id)) {
+      const set = previousKeys.get(later) ?? new Set<string>();
+      set.add(carryKey(previousBillNumber.get(r.bill_id)!, day(r.start_date), r.motion_text || 'Vote'));
+      previousKeys.set(later, set);
+    }
     const plan = loadBySessionUuid.get(r.legislative_session_id!);
     if (!plan) continue;
     const b = r.bill_id ? bills.get(r.bill_id) : undefined;
@@ -521,6 +576,18 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       plan, billId: r.bill_id, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), chamber: (r.organization_id && chambers.get(r.organization_id)) || null, yes: 0, no: 0,
       org: r.organization_id ?? '', allCounts: [], voters: new Map(), createdAt: Number.isFinite(created) ? created : null,
     });
+  }
+  if (carry) {
+    const uuidOf = new Map([...loadBySessionUuid].map(([u, p]) => [p, u]));
+    for (const [id, e] of events) {
+      const uuid = uuidOf.get(e.plan)!;
+      const v = carryOverVerdict(Number(e.plan.session!.startDate!.slice(0, 4)), e.date,
+        carryKey(bills.get(e.billId)!.bill.number, e.date, e.motion), previousKeys.get(uuid) ?? new Set());
+      if (v === 'keep') continue;
+      events.delete(id); // its member votes are then read as rows of no planned roll call
+      if (v === 'repeat') e.plan.counts.rollCallsCarryRepeat++;
+      else e.plan.counts.rollCallsBeforeTerm++;
+    }
   }
   for await (const r of rows('votecount')) {
     const e = events.get(r.vote_event_id!);

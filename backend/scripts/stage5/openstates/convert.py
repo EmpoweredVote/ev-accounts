@@ -978,6 +978,31 @@ def roster_kind(sid, ch, name):
     """The last two rules of resolve_kind alone: family name + initial among the session's roster, then the whole name.
     Also called by --labels-only on its own, to say whether the roster agrees with a bridged or Open States link."""
     name = VOTER_TITLE.sub("", SPEAKER.sub("", name or ""))
+    # SD: "Kolbeck (Jack)", "Smith (V. J.)" (the legislature's UniqueName for a member who shares a family name). Read
+    # whole, the label is the family name "kolbeckjack" and fits no one. The bracket's given name must be the person's
+    # given name or its first word, written the same ("V. J."; "Kent" for Open States' "Kent S"): a nickname ("Charlie"
+    # for Charles) or the start of a longer name ("Jack" for Jackson) fits no one. A bracket that starts with a digit is
+    # a district (ID "Crane(13)", MS "Bell (21st)") and is read by the forms below, as before.
+    mb = re.match(r"\s*([^()]*?[A-Za-z][^()]*?)\s*\(\s*([A-Za-z][^()]*?)\s*\)\s*$", name)
+    if mb:
+        sur, given = norm(mb.group(1)), norm(mb.group(2))
+
+        def fits(p):
+            g = persons[p]["given_name"] or ""
+            return (norm(persons[p]["family_name"] or persons[p]["name"].split()[-1]) == sur
+                    and given in (norm(g), norm(g.split()[0] if g.split() else "")))
+        for ros in (roster, roster_sp):
+            cand = [p for p in ros.get((sid, ch), []) if p in persons and fits(p)]
+            if len(cand) > 1:
+                seated = [p for p in cand if seated_in(p, sid, ch)]
+                if len(seated) == 1:
+                    return seated[0], "roster"
+                cand = [p for p in cand if seated_in(p, sid, ch) is not False]
+            if len(cand) == 1:
+                return cand[0], "roster"
+            if len(cand) > 1:
+                break
+        return None, None
     m = re.match(r"\s*([A-Za-z])\.\s*(\S.*?)\s*$", name)          # "C. Wilson"
     # MA Senate: "Barrett, Michael J.", "Creem, Cynthia Stone" (surname, then a given name written out). Read before the
     # TN form below, which would take "Barrett, Michael" for the surname of "J." and match no one. With no middle name
