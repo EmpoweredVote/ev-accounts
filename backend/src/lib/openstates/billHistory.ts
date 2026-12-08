@@ -381,6 +381,8 @@ export interface SizeRule {
   committeeFromSource?: (url: string) => { chamber: 'lower' | 'upper' | null } | null;
   /** A floor roll call the dump files under a chamber keeps that chamber, whatever its size (Oregon). */
   labelOverSize?: boolean;
+  /** A roll call whose source page is the floor's is never a committee's, whatever its size (Virginia: "Election by Senate", 21 voters). */
+  floorFromSource?: (url: string) => boolean;
 }
 
 /**
@@ -399,6 +401,22 @@ export function orCommitteeFromSource(url: string): { chamber: 'lower' | 'upper'
   if (c === 'J') return { chamber: null };
   throw new Error(`OR: a committee source page whose committee code names no chamber: ${url}`);
 }
+
+/**
+ * Virginia's roll calls cite LIS's vote page, `…/legp604.exe?<session>+vot+<code>+<bill>`. The code says who voted (measured on the
+ * 2026-11 dump, 2017–2024, every roll call that lists voters): `HV…` / `SV…` the House or Senate floor; `H<nn>V…`, `H<nnnn>V…`
+ * (a subcommittee), `S<nn>V…`, or the same with `C` for `V`, a committee of that chamber (22,720 roll calls, 22 voters or fewer;
+ * each one filed under its own chamber or the whole legislature, none under the other chamber). Other pages (`+sum+`, the
+ * 2025+ `vote-details/…`) say nothing: null.
+ */
+export function vaCommitteeFromSource(url: string): { chamber: 'lower' | 'upper' | null } | null {
+  const m = /\+vot\+([HS])\d+[VC]/.exec(url);
+  if (!m) return null;
+  return { chamber: m[1] === 'H' ? 'lower' : 'upper' };
+}
+
+/** Virginia: a LIS floor vote page (`+vot+HV…`, `+vot+SV…`). */
+export const vaFloorFromSource = (url: string): boolean => /\+vot\+[HS]V/.test(url);
 
 export const SIZE_RULES: Record<string, SizeRule> = {
   SD: { committeeMax: 20, upperMax: 40, lowerMin: 66 },
@@ -444,6 +462,13 @@ export const SIZE_RULES: Record<string, SizeRule> = {
   // chamber (2024RS HB 264's Senate passage is filed "lower" with 38 voters), so the size decides; the legislature's
   // vote_history.pdf prints each Senate roll call under "COMMONWEALTH OF KENTUCKY SENATE".
   KY: { committeeMax: -1, upperMax: 45, lowerMin: 90, sizeOverLabel: true },
+  // Virginia (task 4.x VA, 2026-12-08, 2026-11 dump, 2017–2024 + 2026S1): committee votes are told by their LIS vote page
+  // (vaCommitteeFromSource). Floor: Senate 40 seats (21–40 voters listed: "Election by Senate" 21), House 100 (46–100: the 2018
+  // "Election by House" roll calls list 46 and 51). 2017, 2018 and the 2018 specials file every roll call under the whole
+  // legislature, so the floor's chamber comes from the size; later sessions name it, and every one agrees with its size.
+  // 2025 and later cite LIS's new vote-details pages, which name no committee: there a roll call of 22 voters or fewer is a
+  // committee's (House committees 22 seats, Senate 15-16; measured 2025-2026), unless its page is the floor's (vaFloorFromSource).
+  VA: { committeeMax: 22, upperMax: 40, lowerMin: 41, committeeFromSource: vaCommitteeFromSource, floorFromSource: vaFloorFromSource },
 };
 
 /**
@@ -528,7 +553,13 @@ export function rollCallBySize(state: string, orgChamber: string | null, voters:
     }
     if (orgChamber && rule.labelOverSize) return { chamber: orgChamber, question: `${CHAMBER_WORD[orgChamber]}: ${motion}`, committee: false, chamberFromSize: false };
   }
-  if (voters <= (orgChamber === 'lower' && rule.lowerCommitteeMax !== undefined ? rule.lowerCommitteeMax : rule.committeeMax)) {
+  // A floor-only rule (committeeMax -1), or a floor page, has nothing to say about a roll call that lists no voter (totals only,
+  // Virginia 2017-2018 Senate): it writes no member vote, so the dump's label stands (task 4.x VA).
+  const floorBySource = !!rule.floorFromSource && sources.some((u) => rule.floorFromSource!(u));
+  if (voters === 0 && (rule.committeeMax < 0 || floorBySource)) {
+    return { chamber: orgChamber, question: orgChamber ? `${CHAMBER_WORD[orgChamber]}: ${motion}` : motion, committee: false, chamberFromSize: false };
+  }
+  if (!floorBySource && voters <= (orgChamber === 'lower' && rule.lowerCommitteeMax !== undefined ? rule.lowerCommitteeMax : rule.committeeMax)) {
     const c = rule.sizeOverLabel ? null : orgChamber;
     return { chamber: c, question: `${c ? `${CHAMBER_WORD[c]} ` : ''}Committee: ${motion}`, committee: true, chamberFromSize: false };
   }
