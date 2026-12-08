@@ -286,6 +286,10 @@ Honesty rules that the schema enforces:
 - **Don't invent dates.** If a source says only "2017", pass `2017-01-01` with
   `start_precision => 'year'`. If the start is genuinely unknown, write an open-ended term with
   `start_precision => 'unknown'` (what the phase-2 backfill did) — not a guess.
+- **A candidacy ends on election day.** A term on a `Candidate for …` placeholder office gets
+  `term_end` = the election (or runoff) date when it is written, so it closes itself. Build it with
+  `candidacyPlaceholderTermSql()` in `backend/scripts/lib/candidacy-placeholder.mjs`. The 52 open-ended
+  Senate placeholders had to be closed by hand after 2026-11-03 (CA_0216, CA_0222, CA_0615; task 86).
 - **A vacancy is a fact about a span**, so `office_terms.politician_id` is nullable. But do **not**
   write a vacancy span whose start date you don't know — set `offices.is_vacant` and leave the span
   unwritten.
