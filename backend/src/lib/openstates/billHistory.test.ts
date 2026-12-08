@@ -874,6 +874,10 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'NC 2019 lower 10ce1e75>2e4190b3', // 4.x NC: House "Clark" is Rep. Christy Clark, not Sen. Ben Clark
       'NC 2019 lower 943ef692>4c3a1120', // and House "Hunt" is Rep. Rachel Hunt, not former Sen. Neal Hunt
       'MI 2021-2022 upper cbfd5eae>f5052714',
+      'TX 892 upper 2d5f629c>06aed58e',
+      'TX 892 upper ab3ddc65>682e8ef8',
+      'TX 892 upper 45f3ddfb>dee454b1',
+      'TX 892 upper d9f32e07>98bef50a',
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
