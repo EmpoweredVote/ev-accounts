@@ -13,7 +13,7 @@ import { applyMerge } from './merge.js';
 export interface ApproveOptions { publish: boolean; forceGate: boolean; actor: string }
 export type ApproveResult =
   | { ok: true; approvedLabels: string[]; mergesApplied: number; status: string; forcedGate: boolean; skippedMerges: string[]; unappliedLabels: string[] }
-  | { ok: false; code: 'GATE_BLOCKED'; verdict: string | null }
+  | { ok: false; code: 'GATE_BLOCKED'; verdict: string | null; unreviewedLabels: string[] }
   | { ok: false; code: 'DUPLICATE_NAMES'; groups: Record<string, string[]> };
 
 interface ReviewRow {
@@ -174,13 +174,30 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
       return { ok: false, code: 'DUPLICATE_NAMES', groups };
     }
 
-    // 4. Publish. A meeting with no gate_verdict at all (older, non-floor) counts as pass.
+    // 4. Publish. A meeting with no gate_verdict at all (older, non-floor) counts as pass. A 'review'
+    // verdict asks for a person to check the meeting; an approval in which every speaker has an
+    // approved review row (step 2 has just approved the proposed ones) is that check, so it publishes
+    // without forceGate. Any other verdict ('failed') still needs forceGate. forcedGate is true only
+    // when the override was what let the meeting publish.
     let forcedGate = false;
     if (opts.publish) {
-      const gatePassed = verdict === null || verdict === 'pass';
+      let gatePassed = verdict === null || verdict === 'pass';
+      let unreviewedLabels: string[] = [];
+      if (verdict === 'review') {
+        const { rows } = await client.query<{ label: string }>(
+          `SELECT s.label FROM meetings.speakers s
+            WHERE s.meeting_id = $1
+              AND NOT EXISTS (SELECT 1 FROM meetings.speaker_reviews r
+                               WHERE r.meeting_id = s.meeting_id AND r.label = s.label AND r.status = 'approved')
+            ORDER BY s.label`,
+          [meetingId]
+        );
+        unreviewedLabels = rows.map((r) => r.label);
+        gatePassed = unreviewedLabels.length === 0;
+      }
       if (!gatePassed && !opts.forceGate) {
         await client.query('ROLLBACK');
-        return { ok: false, code: 'GATE_BLOCKED', verdict };
+        return { ok: false, code: 'GATE_BLOCKED', verdict, unreviewedLabels };
       }
       forcedGate = !gatePassed;
       await client.query(`UPDATE meetings.meetings SET status = 'published', updated_at = now() WHERE id = $1`, [meetingId]);

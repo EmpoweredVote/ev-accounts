@@ -550,10 +550,10 @@ describe('approve', () => {
   });
 
   it('GATE_BLOCKED and DUPLICATE_NAMES -> 409 with the result body, no log', async () => {
-    mockApprove.mockResolvedValueOnce({ ok: false, code: 'GATE_BLOCKED', verdict: 'review' });
+    mockApprove.mockResolvedValueOnce({ ok: false, code: 'GATE_BLOCKED', verdict: 'review', unreviewedLabels: ['B'] });
     const a = await request(app).post(url).send({ publish: true });
     expect(a.status).toBe(409);
-    expect(a.body).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'review' });
+    expect(a.body).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'review', unreviewedLabels: ['B'] });
     mockApprove.mockResolvedValueOnce({ ok: false, code: 'DUPLICATE_NAMES', groups: { x: ['A', 'B'] } });
     const b = await request(app).post(url).send({ publish: false });
     expect(b.status).toBe(409);
