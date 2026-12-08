@@ -675,6 +675,8 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
     expect(rows.map((r) => `${r.state} ${r.session} ${r.chamber} ${r.fromPerson.slice(11, 19)}>${r.toPerson.slice(11, 19)}`)).toEqual([
       'HI 2025 upper 12d661c2>3484e323',
       'HI 2025 lower 3484e323>12d661c2',
+      'IN 2024 lower 5e19b0fa>5fd5f8d8', // task 72: House "Johnson" is Rep. Blake Johnson, not Sen. Tyler Johnson
+      'IN 2024 upper 5fd5f8d8>5e19b0fa',
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
