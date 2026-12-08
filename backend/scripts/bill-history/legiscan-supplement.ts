@@ -1,0 +1,344 @@
+/**
+ * legiscan-supplement.ts — LegiScan supplement FROM DISK for a session Open States holds (ADR 0010 § 3a, "LegiScan
+ * supplement from disk", bill-history task 91). Dry run by default. Never calls LegiScan: no API call, no counted download.
+ *
+ *   npx tsx scripts/bill-history/legiscan-supplement.ts --state GA --identifier 2017_18 \
+ *     --datasets ~/Documents/GitHub/.planning/research/legiscan-cache/datasets [--legiscan-session 1404] [--no-chamber] \
+ *     [--out <report.json>] [--apply]
+ *   (the same as `openstates-merge.ts --supplement-from-disk <datasets root> --state … --identifier …`)
+ *
+ * The planner is src/lib/openstates/supplementFromDisk.ts (its header has the rule). In short: the session's stored rows
+ * of every source but LegiScan stay as they are; the session's LegiScan dataset on disk adds what they lack — roll calls
+ * Open States holds no pair for (written whole), and members missing from a roll call Open States holds (on an exact pair).
+ * Every doubt refuses. Never deletes, never overwrites (a NULL sponsor_id may be filled).
+ *
+ *   --identifier        the Open States session (crosswalk row). Its LegiScan id comes from the row; --legiscan-session
+ *                       names it for a DRY RUN while the row still says none (the two must agree when both are given).
+ *   --datasets          the folder of `<ST>-<id>/` dataset folders and `_lists/<ST>.json`. The folder's hash.md5 must equal
+ *                       our note and the saved dataset list's hash, and its years the crosswalk row's.
+ *   --no-chamber        pair without the chamber (LegiScan names none: NV, ME).
+ *   --out               the report: counts, every refused roll call with its rule, disagreements (Open States wins), sponsor
+ *                       differences, skipped people (with whether our seat history could pair them: a lead, never a link)
+ *                       and, with --apply, every inserted row's id (the rollback: a keyed delete). Written BEFORE the
+ *                       transaction; refuses to overwrite a file.
+ *   --apply             one transaction; the session read back by session_id before COMMIT and after. Needs --out, the
+ *                       crosswalk row held_by `openstates+legiscan` naming this LegiScan session, and the session row
+ *                       source `openstates` (a § 3a-merged session is not this tool's).
+ *   --control           (never writes) the control on a § 3a-merged session (crosswalk `openstates+legiscan`, LegiScan session
+ *                       row, dataset hash = legiscan_dataset_state): its stored LegiScan rows are hidden and must be planned
+ *                       back exactly (roll call, member, bill, position, date, totals, question). Exit 1 on any difference.
+ *   --control-tamper near,loose,member  with --control: give up to 200 written-whole roll calls an Open States roll call a day
+ *                       later (other totals → os_near; same totals → os_loose), or hide one Open States member vote on up to 200
+ *                       paired roll calls (that member's LegiScan row must come back); exactly that change and no other.
+ *   --control-off <rules>  with --control: switch planner rules off (os_holds, os_loose, os_near, ls_twin, …) to watch the
+ *                       control fail.
+ *
+ * Refused: a session the weekly LegiScan job owns (a legiscan_dataset_state row, or one of the two newest regular sessions
+ * in the saved list), a made-up session id, a folder whose hash differs, a bill key that does not pair one to one, a
+ * LegiScan roll call with no chamber (without --no-chamber), a carry-over state whose previous session we do not hold,
+ * and --apply while the session holds LegiScan rows the dataset plan does not name.
+ *
+ * People attach only through TRUSTED `legiscan` rows of the id map ('seat', 'id_crosswalk', 'manual') and the reviewed
+ * rows of legiscan-session-person-routes.tsv. Values the official roll call contradicts are corrected from
+ * legiscan-corrections.tsv. Reads: the session's bills and votes by session_id (each EXPLAINed first: a sequential scan on a
+ * bill table stops the run), the id map by id_value. Never an unfiltered aggregate. Never reads party.
+ */
+import 'dotenv/config';
+import fs from 'node:fs';
+import path from 'node:path';
+import { randomUUID } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { pool } from '../../src/lib/db.js';
+import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
+import { CARRY_OVER_STATES } from '../../src/lib/openstates/billHistory.js';
+import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
+import { flagValue } from '../../src/lib/openstates/cliArgs.js';
+import { openDiskDataset, parseCorrections, planDiskSession, readPeople } from '../../src/lib/legiscan/diskHistory.js';
+import { heldVotesFilter, loadSeatCandidates } from '../../src/lib/legiscan/importer.js';
+import { isCommitteeRecord, jurisdictionFor, pickSessionDatasets, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
+import { applySessionPersonRoutes, loadSessionPersonRoutes } from '../../src/lib/legiscan/sessionPersonRoutes.js';
+import { pairLegiscanPerson } from '../../src/lib/legiscanSeatCheck.js';
+import { familyAgrees } from '../../src/lib/legislatorSeatMatch.js';
+import { planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementRule } from '../../src/lib/openstates/supplementFromDisk.js';
+
+type Q = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[]; rowCount?: number | null }>;
+const TRUSTED = ['seat', 'id_crosswalk', 'manual'];
+const CORRECTIONS = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../data/bill-history/legiscan-corrections.tsv');
+
+async function explained(q: Q, sql: string, params: unknown[]) {
+  const plan = (await q('EXPLAIN ' + sql, params)).rows.map((r) => String(r['QUERY PLAN'])).join('\n');
+  if (/Seq Scan on (legislative_votes|legislative_bills|legislative_bill_cosponsors)\b/.test(plan)) throw new Error(`refused: sequential scan\n${plan}`);
+  return q(sql, params);
+}
+const BILLS_SQL = `SELECT b.id::text, b.external_id, b.number, b.source, b.sponsor_id::text,
+       ARRAY(SELECT c.politician_id::text FROM essentials.legislative_bill_cosponsors c WHERE c.bill_id = b.id) AS cosponsors
+  FROM essentials.legislative_bills b WHERE b.session_id = $1`;
+const VOTES_SQL = `SELECT id::text, politician_id::text, bill_id::text, external_vote_id, position, to_char(vote_date, 'YYYY-MM-DD') AS vote_date,
+       yea_count, nay_count, vote_question, source FROM essentials.legislative_votes WHERE session_id = $1`;
+const READBACK_SQL = `SELECT 'votes' AS t, coalesce(source, '') AS source, count(*)::int AS n FROM essentials.legislative_votes WHERE session_id = $1 GROUP BY 2
+  UNION ALL SELECT 'bills', coalesce(source, ''), count(*)::int FROM essentials.legislative_bills WHERE session_id = $1 GROUP BY 2
+  UNION ALL SELECT 'cosponsors', '', count(*)::int FROM essentials.legislative_bill_cosponsors c JOIN essentials.legislative_bills b ON b.id = c.bill_id WHERE b.session_id = $1
+  UNION ALL SELECT 'sponsored', '', count(*)::int FROM essentials.legislative_bills WHERE session_id = $1 AND sponsor_id IS NOT NULL`;
+const tally = (rows: Record<string, unknown>[]) => Object.fromEntries(rows.map((r) => [`${r.t}${r.source ? `:${r.source}` : ''}`, Number(r.n)]));
+const n = (x: number) => x.toLocaleString('en-US');
+
+export async function runSupplementCli(argv: string[]): Promise<number> {
+  const arg = (f: string) => flagValue(argv, f);
+  const state = arg('--state')?.toUpperCase();
+  const identifier = arg('--identifier');
+  const root = arg('--datasets') ?? arg('--supplement-from-disk');
+  const out = arg('--out');
+  const apply = argv.includes('--apply');
+  const control = argv.includes('--control');
+  const ignoreChamber = argv.includes('--no-chamber');
+  const off = new Set((arg('--control-off') ?? '').split(',').filter(Boolean) as SupplementRule[]);
+  const lsFlag = arg('--legiscan-session');
+  if (!state || !identifier || !root) { console.error('usage: --state XX --identifier <openstates session> --datasets <root> [--legiscan-session <id>] [--no-chamber] [--out <file>] [--apply | --control [--control-off <rules>]]'); return 2; }
+  if (apply && (control || off.size)) { console.error('--control never writes'); return 2; }
+  if (off.size && !control) { console.error('--control-off goes with --control'); return 2; }
+  if (apply && !out) { console.error('--apply needs --out <file.json> (it is the rollback)'); return 2; }
+  if (out && fs.existsSync(out)) { console.error(`refused: ${out} exists`); return 2; }
+
+  const cw = loadCrosswalk().find((r) => r.state === state && r.identifier === identifier);
+  if (!cw) { console.error(`refused: no crosswalk row for ${state} ${identifier}`); return 1; }
+  if (lsFlag && cw.legiscanSessionId !== null && Number(lsFlag) !== cw.legiscanSessionId) { console.error(`refused: --legiscan-session ${lsFlag}, the crosswalk row names ${cw.legiscanSessionId}`); return 1; }
+  const lsId = cw.legiscanSessionId ?? (lsFlag ? Number(lsFlag) : null);
+  if (!lsId || !Number.isInteger(lsId)) { console.error(`refused: ${state} ${identifier}: no LegiScan session (the crosswalk row says none; name it with --legiscan-session for a dry run)`); return 1; }
+  if (cw.heldBy === 'legiscan') { console.error(`refused: ${state} ${identifier} is held by LegiScan (the disk loader's, not this tool's)`); return 1; }
+  if (control && cw.heldBy !== 'openstates+legiscan') { console.error('refused: --control runs on a § 3a-merged session (openstates+legiscan)'); return 1; }
+  if (apply && (cw.heldBy !== 'openstates+legiscan' || cw.legiscanSessionId !== lsId)) {
+    console.error(`refused: --apply needs the crosswalk row held_by openstates+legiscan naming LegiScan session ${lsId} (it is ${cw.heldBy}, ${cw.legiscanSessionId ?? 'none'})`); return 1;
+  }
+  const jurisdiction = jurisdictionFor(state);
+  const q: Q = (sql, params) => pool.query(sql, params);
+
+  // The dataset: LegiScan's own folder, hash = our note = the saved list; years = the crosswalk row's.
+  const listFile = path.join(root, '_lists', `${state}.json`);
+  const rawList = JSON.parse(fs.readFileSync(listFile, 'utf8'));
+  const list: Array<DatasetListEntry & { session_tag?: string }> = Array.isArray(rawList) ? rawList : Object.values(rawList);
+  const entry = list.find((e) => Number(e.session_id) === lsId);
+  if (!entry) { console.error(`refused: LegiScan session ${lsId} is not in ${listFile}`); return 1; }
+  if (entry.year_start !== cw.startYear || (entry.year_end ?? entry.year_start) !== cw.endYear) {
+    console.error(`refused: LegiScan ${lsId} is ${entry.year_start}-${entry.year_end}, the crosswalk row ${cw.startYear}-${cw.endYear}`); return 1;
+  }
+  const ds = openDiskDataset(root, state, lsId);
+  const owned = await q('SELECT dataset_hash FROM essentials.legiscan_dataset_state WHERE legiscan_session_id = $1', [lsId]);
+  const weeklyPicks = new Set(pickSessionDatasets(list).map((p) => p.dataset.session_id));
+  if (!control && (owned.rows.length || weeklyPicks.has(lsId))) { console.error(`refused: LegiScan session ${lsId} is the weekly job's (${owned.rows.length ? 'legiscan_dataset_state row' : 'one of the two newest regular sessions'})`); return 1; }
+  if (control && owned.rows[0]?.dataset_hash !== ds.hash) { console.error(`refused: control needs the folder hash ${ds.hash} to be the loaded one (${String(owned.rows[0]?.dataset_hash ?? 'none')})`); return 1; }
+
+  // The session row: Open States' (a Phase 4 session), or for the control the merged LegiScan one.
+  const s = control
+    ? await q(`SELECT id::text, source FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, String(lsId)])
+    : await q(`SELECT id::text, source FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, `openstates:${identifier}`]);
+  if (s.rows.length !== 1 || s.rows[0].source !== (control ? 'legiscan' : 'openstates')) { console.error(`refused: ${state} ${identifier}: ${s.rows.length} session row(s) of the expected source`); return 1; }
+  const sessionId = String(s.rows[0].id);
+
+  // People: trusted id-map rows, then this session's reviewed routes.
+  const people = readPeople(ds);
+  const map = await q(`SELECT id_value, politician_id::text AS pid, match_method FROM essentials.legislative_politician_id_map WHERE id_type = 'legiscan' AND id_value = ANY($1::text[])`,
+    [people.map((p) => String(p.people_id))]);
+  const byId = new Map<number, Set<string>>();
+  for (const r of map.rows) if (TRUSTED.includes(String(r.match_method))) byId.set(Number(r.id_value), new Set([...(byId.get(Number(r.id_value)) ?? []), String(r.pid)]));
+  const bridge = new Map<number, string>();
+  const ambiguous = new Set<number>();
+  for (const [id, pids] of byId) { if (pids.size === 1) bridge.set(id, [...pids][0]); else ambiguous.add(id); }
+  const routed = applySessionPersonRoutes(bridge, loadSessionPersonRoutes(), lsId);
+  for (const r of routed) ambiguous.delete(r.peopleId);
+  const corrections = parseCorrections(fs.readFileSync(CORRECTIONS, 'utf8')).filter((c) => c.sessionId === lsId);
+  const disk = planDiskSession({ state, dataset: ds, entry, bridge, ambiguous, corrections });
+
+  // Stored rows, every source, by session_id.
+  const storedBills: StoredBill[] = (await explained(q, BILLS_SQL, [sessionId])).rows.map((r) => ({
+    id: String(r.id), externalId: String(r.external_id), number: String(r.number), source: String(r.source ?? ''), sponsorId: (r.sponsor_id as string) ?? null, cosponsorIds: (r.cosponsors as string[]) ?? [],
+  }));
+  const storedAll: StoredVote[] = (await explained(q, VOTES_SQL, [sessionId])).rows.map((r) => ({
+    id: String(r.id), politicianId: String(r.politician_id), billId: String(r.bill_id), externalVoteId: String(r.external_vote_id), position: String(r.position),
+    voteDate: (r.vote_date as string) ?? null, yeaCount: Number(r.yea_count), nayCount: Number(r.nay_count), voteQuestion: String(r.vote_question ?? ''), source: String(r.source ?? ''),
+  }));
+  const storedLs = storedAll.filter((r) => r.source === 'legiscan');
+  const storedVotes = control ? storedAll.filter((r) => r.source !== 'legiscan') : storedAll;
+
+  const copies = sessionCopies(loadCopies(), state, 'legiscan', String(lsId));
+  let carry;
+  if (CARRY_OVER_STATES.has(state)) {
+    const prev = loadCrosswalk().find((r) => r.state === state && r.classification === 'primary' && r.startYear === cw.startYear - 1);
+    const ext = prev ? (prev.heldBy === 'openstates' ? `openstates:${prev.identifier}` : String(prev.legiscanSessionId)) : null;
+    const ps = ext ? await q('SELECT id::text FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2', [jurisdiction, ext]) : { rows: [] };
+    if (ps.rows.length !== 1) { console.error(`refused: ${state} is a carry-over state and the previous session (${ext ?? 'no crosswalk row'}) is not held`); return 1; }
+    carry = await heldVotesFilter(String(ps.rows[0].id), cw.startYear);
+  }
+
+  const plan = planSupplement({
+    state, storedBills, storedVotes, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
+    lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off,
+  });
+  const c = plan.counts;
+  const before = tally((await explained(q, READBACK_SQL, [sessionId])).rows);
+  console.log(`${state} ${identifier} (LegiScan ${lsId}, session ${sessionId}) — ${control ? 'CONTROL' : apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}`);
+  console.log(`  dataset ${path.relative(root, ds.sessionDir)} hash ${ds.hash}: ${n(ds.billFiles.length)} bills · ${n(ds.voteFiles.length)} roll calls · people with a trusted id ${n(bridge.size)} (routes ${routed.length}, on two people ${ambiguous.size}) · corrections ${corrections.length}`);
+  console.log(`  stored now: ${JSON.stringify(before)}`);
+  console.log(`  bills: LegiScan ${n(c.lsBills)} · paired with a stored bill ${n(plan.matchedBills)} · new (LegiScan only) ${n(plan.newBills.length)} · stored ${n(storedBills.length)}`);
+  console.log(`  sponsors: fill ${plan.sponsors.sponsorFills.length} (refused, already a cosponsor ${plan.sponsors.fillRefused.length}) · different, stored kept ${plan.sponsorDiffers.length} · cosponsor links add ${n(plan.sponsors.cosponsorAdds.length)} (held ${n(plan.sponsors.heldCosponsor.length)}, the lead ${plan.sponsors.leadNotCosponsor.length}) + new bills' own`);
+  console.log(`  roll calls with a held voter: LegiScan ${n(c.lsRollCalls)} · stored (other sources) ${n(c.baseRollCalls)} · ${JSON.stringify(c.byDecision)}`);
+  console.log(`  member votes: candidates ${n(c.lsVotes)} → add ${n(c.adds)} (whole roll calls ${n(c.addsWhole)}, members missing from a paired roll call ${n(c.addsOnPaired)}) · Open States holds ${n(c.osHolds)} · on refused roll calls ${n(c.refusedVotes)} · already held ${n(c.held)} · carry-over repeats ${n(c.carryRepeat)}`);
+  console.log(`  disagreements (Open States wins, listed): ${plan.disagreements.length} · stored LegiScan rows the plan does not name: ${plan.storedLsNotPlanned.length}`);
+  const dc = disk.counts;
+  console.log(`  people skipped (no trusted id): ${dc.unmatchedPeople} — votes ${n(dc.votesSkipped.not_held + dc.votesSkipped.two_people)}, sponsorships ${n(dc.sponsorshipsSkipped.not_held + dc.sponsorshipsSkipped.two_people)}`);
+
+  if (control) {
+    const f = (r: { billId: string; position: string; voteDate: string | null; yeaCount: number; nayCount: number; voteQuestion: string }) =>
+      [r.billId, r.position, r.voteDate, r.yeaCount, r.nayCount, r.voteQuestion].join('|');
+    // Compared: the stored rows of people the trusted bridge links (a row linked by an untrusted id-map row is never a
+    // candidate, by rule), on roll calls no stricter-than-the-merge rule refuses (ls_twin, no_date: the merge kept those whole).
+    const linked = new Set(bridge.values());
+    const stricter = (id: string) => ['ls_twin', 'no_date'].includes(plan.rollCalls.get(id)?.decision ?? '');
+    const untrusted = storedLs.filter((r) => !linked.has(r.politicianId));
+    const byStricter = storedLs.filter((r) => linked.has(r.politicianId) && stricter(r.externalVoteId));
+    console.log(`  CONTROL scope: stored LegiScan rows of people with no trusted id (never candidates) ${n(untrusted.length)} · on roll calls a stricter rule refuses ${n(byStricter.length)} (${new Set(byStricter.map((r) => r.externalVoteId)).size} roll calls: ${JSON.stringify(byStricter.reduce<Record<string, number>>((m, r) => { const d = plan.rollCalls.get(r.externalVoteId)!.decision; m[d] = (m[d] ?? 0) + 1; return m; }, {}))})`);
+    const expect = new Map(storedLs.filter((r) => linked.has(r.politicianId) && !stricter(r.externalVoteId)).map((r) => [`${r.externalVoteId}|${r.politicianId}`, f(r)]));
+    const rows = supplementRows(plan, () => 'x');
+    const got = new Map(rows.votes.map((r) => [`${r.externalVoteId}|${r.politicianId}`, f(r)]));
+    const lacking = [...expect.keys()].filter((k) => !got.has(k));
+    const extra = [...got.keys()].filter((k) => !expect.has(k));
+    const differ = [...expect.keys()].filter((k) => got.has(k) && got.get(k) !== expect.get(k));
+    const why = (k: string) => JSON.stringify(plan.rollCalls.get(k.split('|')[0]) ?? 'not a candidate');
+    const reasons = (ks: string[]) => ks.reduce<Record<string, number>>((m, k) => { const w = plan.rollCalls.get(k.split('|')[0])?.decision ?? 'not a candidate'; m[w] = (m[w] ?? 0) + 1; return m; }, {});
+    console.log(`  CONTROL: stored LegiScan rows ${n(expect.size)} on ${new Set(storedLs.map((r) => r.externalVoteId)).size} roll calls · planned ${n(got.size)} · lacking ${lacking.length} · extra ${extra.length} · values differ ${differ.length}`);
+    if (lacking.length) console.log(`    lacking by roll-call decision: ${JSON.stringify(reasons(lacking))}`);
+    if (extra.length) console.log(`    extra by roll-call decision: ${JSON.stringify(reasons(extra))}`);
+    for (const k of lacking.slice(0, 5)) console.log(`    lacking ${k}: ${expect.get(k)} ${why(k)}`);
+    for (const k of extra.slice(0, 5)) console.log(`    extra   ${k}: ${got.get(k)} ${why(k)}`);
+    for (const k of differ.slice(0, 5)) console.log(`    differ  ${k}: stored ${expect.get(k)} · plan ${got.get(k)}`);
+    const ok = expect.size > 0 && !lacking.length && !extra.length && !differ.length;
+    // Tamper controls: the merged session never holds a LegiScan roll call beside an unpaired Open States one (the merge
+    // held those back) nor, in UT 2026, a member missing from a paired roll call, so the comparison above cannot see the
+    // os_near, os_loose and members_missing rules. Each tamper changes one thing on up to 200 roll calls, asserts it is
+    // present, re-plans, and requires exactly the expected change and no other.
+    const tampers = (arg('--control-tamper') ?? '').split(',').filter(Boolean);
+    let tamperOk = true;
+    const decided = (p: typeof plan) => new Map([...p.rollCalls].map(([id, d]) => [id, d.decision]));
+    const baseDec = decided(plan);
+    const shift = (d: string) => new Date(Date.parse(d) + 86_400_000).toISOString().slice(0, 10);
+    const billOf = new Map(plan.voteAdds.filter((v) => 'storedBillId' in v.billRef).map((v) => [v.vote.externalVoteId, (v.billRef as { storedBillId: string }).storedBillId]));
+    const lsRc = new Map(disk.votes.map((v) => [v.externalVoteId, v]));
+    for (const t of tampers) {
+      if (!['near', 'loose', 'member'].includes(t)) { console.error(`unknown tamper ${t}`); return 2; }
+      let tv: StoredVote[];
+      let targets: string[];
+      if (t === 'member') {
+        const osByRc = new Map<string, StoredVote[]>();
+        for (const r of storedVotes) osByRc.set(r.externalVoteId, [...(osByRc.get(r.externalVoteId) ?? []), r]);
+        const cand = new Set(disk.votes.map((v) => `${v.externalVoteId}|${v.politicianId}`));
+        const hide: StoredVote[] = [];
+        for (const [ls, d] of [...plan.rollCalls].sort()) {
+          if (d.decision !== 'supplement' || hide.length >= 200) continue;
+          const r = (osByRc.get(d.against!) ?? []).filter((x) => cand.has(`${ls}|${x.politicianId}`)).sort((a, b) => a.politicianId.localeCompare(b.politicianId))[0];
+          if (r) hide.push(r);
+        }
+        const hidden = new Set(hide.map((r) => r.id));
+        tv = storedVotes.filter((r) => !hidden.has(r.id));
+        const lsOf = new Map([...plan.rollCalls].filter(([, d]) => d.decision === 'supplement').map(([ls, d]) => [d.against!, ls]));
+        targets = hide.map((r) => `${lsOf.get(r.externalVoteId)}|${r.politicianId}`);
+        if (tv.length !== storedVotes.length - targets.length || !targets.length) { console.log(`  TAMPER ${t}: NOT APPLIED`); tamperOk = false; continue; }
+      } else {
+        targets = [...plan.rollCalls].filter(([id, d]) => d.decision === 'write' && billOf.has(id)).map(([id]) => id).sort().slice(0, 200);
+        const fake = targets.map((id, i): StoredVote => {
+          const v = lsRc.get(id)!;
+          return { id: `tamper-${i}`, politicianId: `tamper-${i}`, billId: billOf.get(id)!, externalVoteId: `tamper-rc-${i}`, position: 'yea', voteDate: shift(v.voteDate!),
+            yeaCount: v.yeaCount + (t === 'near' ? 5 : 0), nayCount: v.nayCount, voteQuestion: v.voteQuestion, source: 'openstates' };
+        });
+        tv = [...storedVotes, ...fake];
+        if (tv.length !== storedVotes.length + targets.length || !targets.length) { console.log(`  TAMPER ${t}: NOT APPLIED`); tamperOk = false; continue; }
+      }
+      const tp = planSupplement({ state, storedBills, storedVotes: tv, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
+        lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off });
+      const td = decided(tp);
+      const want = t === 'near' ? 'os_near' : 'os_loose';
+      if (t === 'member') {
+        const before = new Set(plan.voteAdds.map((v) => `${v.vote.externalVoteId}|${v.vote.politicianId}`));
+        const now = new Set(tp.voteAdds.map((v) => `${v.vote.externalVoteId}|${v.vote.politicianId}`));
+        const added = [...now].filter((k) => !before.has(k)), gone = [...before].filter((k) => !now.has(k));
+        const hit = targets.filter((k) => now.has(k)).length;
+        const changedDec = [...baseDec].filter(([id, d]) => td.get(id) !== d).length;
+        const pass = hit === targets.length && added.length === targets.length && !gone.length && !changedDec;
+        tamperOk &&= pass;
+        console.log(`  TAMPER member: ${targets.length} Open States member votes hidden on paired roll calls · their LegiScan rows added ${hit} · other adds ${added.length - hit} · rows lost ${gone.length} · roll-call decisions changed ${changedDec} → ${pass ? 'PASSED' : 'FAILED'}`);
+      } else {
+        const hit = targets.filter((id) => td.get(id) === want).length;
+        // A roll call on a tampered bill may meet the fake one too (same bill, within 3 days): only other bills must not move.
+        const tBills = new Set(targets.map((id) => lsRc.get(id)!.billExternalId));
+        const other = [...baseDec].filter(([id, d]) => !targets.includes(id) && !tBills.has(lsRc.get(id)!.billExternalId) && td.get(id) !== d).length;
+        const pass = hit === targets.length && !other;
+        tamperOk &&= pass;
+        console.log(`  TAMPER ${t}: ${targets.length} written-whole roll calls given an Open States roll call a day later (${t === 'near' ? 'other totals' : 'same totals'}) · refused ${want} ${hit} · ${JSON.stringify(targets.reduce<Record<string, number>>((m, id) => { const d = td.get(id)!; m[d] = (m[d] ?? 0) + 1; return m; }, {}))} · other decisions changed ${other} → ${pass ? 'PASSED' : 'FAILED'}`);
+      }
+    }
+    console.log(`  CONTROL ${ok ? 'PASSED: planned back exactly' : 'FAILED'}${tampers.length ? ` · tampers ${tamperOk ? 'PASSED' : 'FAILED'}` : ''}${off.size ? ` (rules off: ${[...off].join(', ')})` : ''}`);
+    if (out) fs.writeFileSync(out, JSON.stringify({ state, identifier, legiscanSession: lsId, mode: 'control', off: [...off], counts: c, lacking, extra, differ }, null, 1), { flag: 'wx' });
+    return ok && tamperOk ? 0 : 1;
+  }
+
+  // Leads: skipped people our seat history could pair (never written).
+  const candidates = await loadSeatCandidates(state);
+  const byPerson = new Map(people.map((p) => [Number(p.people_id), p]));
+  const leads = disk.unmatched.filter((u) => { const p = byPerson.get(Number(u.personId)); return p && !isCommitteeRecord(p); }).map((u) => {
+    const p = byPerson.get(Number(u.personId))!;
+    const r = pairLegiscanPerson({ role: String(p.role ?? ''), district: String(p.district ?? ''), name: String(p.name ?? ''), first_name: String(p.first_name ?? ''), nickname: String(p.nickname ?? '') }, candidates, familyAgrees);
+    return { peopleId: Number(u.personId), name: u.name, role: String(p.role ?? ''), district: String(p.district ?? ''), reason: u.reason, votes: u.votes, sponsorships: u.sponsorships,
+      seatPair: r.ok ? `pairs by seat with ${r.politicianId} (${r.rule})` : `no seat pair: ${r.reason}` };
+  });
+  console.log(`  of them our seat history could pair ${leads.filter((l) => l.seatPair.startsWith('pairs')).length} (leads for a reviewed migration, never a link)`);
+
+  const rows = supplementRows(plan, randomUUID);
+  const refused = [...plan.rollCalls].filter(([, d]) => d.decision !== 'write' && d.decision !== 'supplement').map(([id, d]) => ({ id, ...d }));
+  const report = {
+    state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, before, counts: c,
+    bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
+    refusedRollCalls: refused, disagreements: plan.disagreements, storedLsNotPlanned: plan.storedLsNotPlanned, skippedPeople: leads,
+    added: apply ? {
+      bills: rows.bills.map((b) => ({ id: b.id, external_id: b.externalId })), sponsorFills: rows.sponsorFills.map(([id, p]) => ({ id, old: null, new: p })),
+      cosponsors: rows.cosponsors.map((x) => ({ id: x.id, bill_id: x.billId, politician_id: x.politicianId })),
+      votes: rows.votes.map((v) => ({ id: v.id, external_vote_id: v.externalVoteId, politician_id: v.politicianId })),
+    } : undefined,
+  };
+  if (out) { fs.writeFileSync(out, JSON.stringify(report, null, 1), { flag: 'wx' }); console.log(`  wrote ${out}`); }
+  if (!apply) return 0;
+  if (plan.storedLsNotPlanned.length) { console.error(`refused: the session holds ${plan.storedLsNotPlanned.length} LegiScan row(s) the dataset plan does not name (e.g. ${plan.storedLsNotPlanned[0]})`); return 1; }
+  if (!rows.bills.length && !rows.votes.length && !rows.cosponsors.length && !rows.sponsorFills.length) { console.log('  nothing to write'); return 0; }
+
+  const expectAfter = { ...before };
+  const bump = (k: string, d: number) => { if (d) expectAfter[k] = (expectAfter[k] ?? 0) + d; };
+  bump('votes:legiscan', rows.votes.length); bump('bills:legiscan', rows.bills.length); bump('cosponsors', rows.cosponsors.length);
+  bump('sponsored', rows.sponsorFills.length + rows.bills.filter((b) => b.sponsorId).length);
+  const same = (a: Record<string, number>, b: Record<string, number>) => [...new Set([...Object.keys(a), ...Object.keys(b)])].every((k) => (a[k] ?? 0) === (b[k] ?? 0));
+  const dbBytes = async () => Number((await q('SELECT pg_database_size(current_database()) AS b', [])).rows[0].b);
+  const size0 = await dbBytes();
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    const cq: Q = (sql, params) => client.query(sql, params);
+    const w = await writeSupplement(cq, sessionId, jurisdiction, `${state} ${identifier}`, plan.newBills, rows);
+    console.log(`  written: ${JSON.stringify(w)}`);
+    const t = tally((await explained(cq, READBACK_SQL, [sessionId])).rows);
+    if (!same(t, expectAfter)) throw new Error(`read-back before COMMIT: ${JSON.stringify(t)} expected ${JSON.stringify(expectAfter)}`);
+    await client.query('COMMIT');
+    console.log(`  read back before COMMIT (session_id): ${JSON.stringify(t)} = planned`);
+  } catch (e) {
+    await client.query('ROLLBACK');
+    throw e;
+  } finally {
+    client.release();
+  }
+  const t2 = tally((await explained(q, READBACK_SQL, [sessionId])).rows);
+  if (!same(t2, expectAfter)) throw new Error(`read-back after COMMIT: ${JSON.stringify(t2)} expected ${JSON.stringify(expectAfter)}`);
+  const size1 = await dbBytes();
+  console.log(`  read back after COMMIT: ${JSON.stringify(t2)} · database ${(size0 / 1e9).toFixed(3)} → ${(size1 / 1e9).toFixed(3)} GB`);
+  return 0;
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  let code = 1;
+  try { code = await runSupplementCli(process.argv.slice(2)); } catch (e) { console.error(e); } finally { await pool.end(); }
+  process.exit(code);
+}

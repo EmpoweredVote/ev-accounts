@@ -1,0 +1,275 @@
+import { describe, expect, it } from 'vitest';
+import type { BillPlan, VotePlan } from './billHistory.js';
+import { legiscanCarryKey } from '../legiscan/carryOver.js';
+import { planWeeklyAddOnly } from '../legiscan/addOnly.js';
+import { planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementInput } from './supplementFromDisk.js';
+
+// LegiScan side: the disk plan (diskHistory.ts planDiskSession) — bills `legiscan-<id>`, votes `legiscan-<rc>`.
+const lsBill = (id: string, number: string, extra: Partial<BillPlan> = {}): BillPlan => ({
+  externalId: `legiscan-${id}`, number, title: number, summary: null, rawStatus: '1', statusLabel: 'x', introducedAt: null, passedAt: null,
+  signedAt: null, url: null, sponsorId: null, cosponsorIds: [], subjects: [], ...extra,
+});
+const lsVote = (rc: string, billId: string, number: string, pid: string, position: string, o: Partial<VotePlan> = {}): VotePlan => ({
+  politicianId: pid, billExternalId: `legiscan-${billId}`, billNumber: number, chamber: 'lower', externalVoteId: `legiscan-${rc}`,
+  voteQuestion: 'House: Third Reading', position, voteDate: '2017-03-01', result: 'passed', yeaCount: 2, nayCount: 0, ...o,
+});
+// Stored side: the session's rows, read by session_id. Open States rows are fixed.
+const sBill = (id: string, number: string, extra: Partial<StoredBill> = {}): StoredBill => ({
+  id, externalId: `ocd-bill/${id}`, number, source: 'openstates', sponsorId: null, cosponsorIds: [], ...extra,
+});
+let n = 0;
+const sVote = (rc: string, billId: string, pid: string, position: string, o: Partial<StoredVote> = {}): StoredVote => ({
+  id: `row-${++n}`, politicianId: pid, billId, externalVoteId: rc, position, voteDate: '2017-03-01', yeaCount: 2, nayCount: 0,
+  voteQuestion: 'House: Passage', source: 'openstates', ...o,
+});
+const base = (o: Partial<SupplementInput>): SupplementInput => ({
+  state: 'GA', ignoreChamber: false, storedBills: [], storedVotes: [], lsBills: [], lsVotes: [], ...o,
+});
+const keys = (p: ReturnType<typeof planSupplement>) => p.voteAdds.map((v) => `${v.vote.externalVoteId}|${v.vote.politicianId}`).sort();
+
+describe('planSupplement: bills', () => {
+  it('pairs a LegiScan bill with the stored bill of its cross-source key and writes its votes on that row', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea')],
+    }));
+    expect(p.newBills).toEqual([]);
+    expect(p.voteAdds).toHaveLength(1);
+    expect(p.voteAdds[0].billRef).toEqual({ storedBillId: 'b1' });
+  });
+
+  it('inserts a LegiScan bill with no stored twin, and points its votes at it', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1'), lsBill('10', 'HR5')],
+      lsVotes: [lsVote('100', '10', 'HR5', 'A', 'yea')],
+    }));
+    expect(p.newBills.map((b) => b.externalId)).toEqual(['legiscan-10']);
+    expect(p.voteAdds[0].billRef).toEqual({ newBill: 'legiscan-10' });
+  });
+
+  it('refuses the session when a key is not one to one', () => {
+    expect(() => planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1'), sBill('b2', 'HB 0001')], lsBills: [lsBill('9', 'HB1')],
+    }))).toThrow(/not one to one/);
+  });
+
+  it('fills a null sponsor, adds missing cosponsors, never overwrites a sponsor, and lists a different one', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1', { cosponsorIds: ['C'] }), sBill('b2', 'HB 2', { sponsorId: 'X' })],
+      lsBills: [lsBill('9', 'HB1', { sponsorId: 'S', cosponsorIds: ['C', 'D'] }), lsBill('10', 'HB2', { sponsorId: 'Y' })],
+    }));
+    expect(p.sponsors.sponsorFills).toEqual([['b1', 'S']]);
+    expect(p.sponsors.cosponsorAdds).toEqual([['b1', 'D']]);
+    expect(p.sponsorDiffers).toEqual([{ billId: 'b2', stored: 'X', legiscan: 'Y' }]);
+  });
+});
+
+describe('planSupplement: roll calls', () => {
+  it('on an exactly paired roll call writes only members Open States lacks; Open States wins a disagreement', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea'), sVote('ocd-vote/1', 'b1', 'B', 'yea')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('100', '9', 'HB1', 'B', 'nay'), lsVote('100', '9', 'HB1', 'C', 'absent')],
+    }));
+    expect(keys(p)).toEqual(['legiscan-100|C']);
+    expect(p.counts.osHolds).toBe(2);
+    expect(p.disagreements).toEqual([expect.objectContaining({ politicianId: 'B', osVote: 'yea', lsVote: 'nay', osRollCall: 'ocd-vote/1', lsRollCall: 'legiscan-100' })]);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/1' });
+  });
+
+  it('writes a roll call whole when Open States holds none on its bill within 3 days', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', { voteDate: '2017-02-01' })],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(keys(p)).toEqual(['legiscan-100|A', 'legiscan-100|B']);
+    expect(p.rollCalls.get('legiscan-100')?.decision).toBe('write');
+  });
+
+  it('refuses a loose candidate: same totals within 3 days', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', { voteDate: '2017-03-02' })],
+      lsVotes: [lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(keys(p)).toEqual([]);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'os_loose', against: 'ocd-vote/1' });
+  });
+
+  it('refuses a loose candidate: same date, other totals', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', { yeaCount: 3 })],
+      lsVotes: [lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(p.rollCalls.get('legiscan-100')?.decision).toBe('os_loose');
+  });
+
+  it('refuses an unpaired roll call within 3 days of an unpaired Open States roll call on the same bill', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', { voteDate: '2017-03-03', yeaCount: 5 })],
+      lsVotes: [lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'os_near', against: 'ocd-vote/1' });
+  });
+
+  it('an Open States roll call paired with another LegiScan roll call does not hold a neighbour back', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('101', '9', 'HB1', 'B', 'yea', { voteDate: '2017-03-02', yeaCount: 9 })],
+    }));
+    expect(p.rollCalls.get('legiscan-101')?.decision).toBe('write');
+  });
+
+  it('pairs on the chamber the stored question names; another chamber is not a pair', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', { voteQuestion: 'Senate/ passed' })],
+      lsVotes: [lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(p.rollCalls.get('legiscan-100')?.decision).toBe('write');
+  });
+
+  it('refuses a LegiScan roll call with no chamber unless run without the chamber', () => {
+    const inp = base({ storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')], lsVotes: [lsVote('100', '9', 'HB1', 'B', 'yea', { voteQuestion: 'Third Reading' })] });
+    expect(() => planSupplement(inp)).toThrow(/no chamber/);
+    expect(planSupplement({ ...inp, ignoreChamber: true }).rollCalls.get('legiscan-100')?.decision).toBe('write');
+  });
+
+  it('refuses a roll call with no date', () => {
+    const p = planSupplement(base({ lsBills: [lsBill('9', 'HB1')], lsVotes: [lsVote('100', '9', 'HB1', 'B', 'yea', { voteDate: null })] }));
+    expect(p.rollCalls.get('legiscan-100')?.decision).toBe('no_date');
+    expect(keys(p)).toEqual([]);
+  });
+
+  it('refuses a roll call roll-call-copies.tsv lists as a copy', () => {
+    const p = planSupplement(base({
+      lsBills: [lsBill('9', 'HB1')], lsCopies: new Set(['legiscan-100']),
+      lsVotes: [lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(p.rollCalls.get('legiscan-100')?.decision).toBe('listed_copy');
+  });
+
+  it('refuses both of two LegiScan twins (same bill, date, chamber, totals, question) unless the file decides them real', () => {
+    const twins = [lsVote('100', '9', 'HB1', 'B', 'yea', { voteQuestion: 'House: Third Reading RC#12' }), lsVote('101', '9', 'HB1', 'B', 'yea', { voteQuestion: 'House: Third Reading RC#13' })];
+    const p = planSupplement(base({ lsBills: [lsBill('9', 'HB1')], lsVotes: twins }));
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'ls_twin', against: 'legiscan-101' });
+    expect(p.rollCalls.get('legiscan-101')?.decision).toBe('ls_twin');
+    const real = planSupplement(base({ lsBills: [lsBill('9', 'HB1')], lsVotes: twins, lsReal: new Set(['legiscan-100|legiscan-101', 'legiscan-101|legiscan-100']) }));
+    expect(keys(real)).toEqual(['legiscan-100|B', 'legiscan-101|B']);
+  });
+
+  it('does not write a row the session already holds (a re-run), and a stored LegiScan row is never treated as Open States', () => {
+    const p = planSupplement(base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('legiscan-100', 'b1', 'A', 'yea', { source: 'legiscan', voteQuestion: 'House: Third Reading' })],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(keys(p)).toEqual(['legiscan-100|B']);
+    expect(p.counts.held).toBe(1);
+    expect(p.rollCalls.get('legiscan-100')?.decision).toBe('write');
+  });
+
+  it('leaves out a carry-over repeat of the same member', () => {
+    const carry = { sessionStartYear: 2018, held: new Set([`A|${legiscanCarryKey('HB1', '2017-03-01', 'House: Third Reading', 2, 0)}`]) };
+    const p = planSupplement(base({
+      lsBills: [lsBill('9', 'HB1')], carry,
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('100', '9', 'HB1', 'B', 'yea')],
+    }));
+    expect(keys(p)).toEqual(['legiscan-100|B']);
+    expect(p.counts.carryRepeat).toBe(1);
+  });
+
+  it('a rule turned off (control only) changes the plan', () => {
+    const inp = base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea')],
+    });
+    expect(keys(planSupplement(inp))).toEqual([]);
+    expect(keys(planSupplement({ ...inp, disable: new Set(['os_holds']) }))).toEqual(['legiscan-100|A']);
+  });
+
+  it('with members_missing off (control only) a paired roll call adds no member', () => {
+    const inp = base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('100', '9', 'HB1', 'C', 'yea')],
+    });
+    expect(keys(planSupplement(inp))).toEqual(['legiscan-100|C']);
+    expect(keys(planSupplement({ ...inp, disable: new Set(['members_missing']) }))).toEqual([]);
+  });
+});
+
+describe('supplementRows and writeSupplement', () => {
+  const plan = () => planSupplement(base({
+    storedBills: [sBill('b1', 'HB 1')],
+    lsBills: [lsBill('9', 'HB1', { sponsorId: 'S', cosponsorIds: ['D'] }), lsBill('10', 'HR5', { sponsorId: 'S', cosponsorIds: ['E'], subjects: ['Taxes'] })],
+    lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('101', '10', 'HR5', 'B', 'nay')],
+  }));
+  let k = 0;
+  const newId = () => `id-${++k}`;
+
+  it('gives every inserted row its own id before writing (the output file is the rollback), and resolves new bills', () => {
+    k = 0;
+    const rows = supplementRows(plan(), newId);
+    expect(rows.bills.map((b) => [b.id, b.externalId])).toEqual([['id-1', 'legiscan-10']]);
+    expect(rows.votes.map((v) => [v.externalVoteId, v.billId])).toEqual([['legiscan-100', 'b1'], ['legiscan-101', 'id-1']]);
+    expect(rows.cosponsors.map((c) => [c.billId, c.politicianId])).toEqual([['b1', 'D'], ['id-1', 'E']]);
+    expect(rows.sponsorFills).toEqual([['b1', 'S']]);
+  });
+
+  function fakeDb(short: Partial<Record<'bills' | 'votes' | 'cosponsors' | 'fills', boolean>> = {}) {
+    const calls: string[] = [];
+    const query = async (sql: string, params: unknown[]) => {
+      calls.push(sql);
+      const n = (Array.isArray(params[0]) ? (params[0] as unknown[]).length : 0);
+      if (sql.includes('INTO essentials.legislative_bills')) return { rows: [], rowCount: n - (short.bills ? 1 : 0) };
+      if (sql.includes('UPDATE essentials.legislative_bills')) return { rows: [], rowCount: n - (short.fills ? 1 : 0) };
+      if (sql.includes('INTO essentials.legislative_bill_cosponsors')) return { rows: [], rowCount: n - (short.cosponsors ? 1 : 0) };
+      if (sql.includes('INTO essentials.legislative_votes')) return { rows: [], rowCount: n - (short.votes ? 1 : 0) };
+      if (sql.includes('essentials.bill_source_subjects')) return { rows: [{ removed: 0, added: 1, queued: 1 }] };
+      if (sql.includes('INTO essentials.bill_topic_queue')) return { rows: [], rowCount: 0 };
+      throw new Error(`unexpected: ${sql}`);
+    };
+    return { query, calls };
+  }
+
+  it('only inserts (ON CONFLICT DO NOTHING) and fills null sponsors; never deletes or overwrites', async () => {
+    const db = fakeDb();
+    const w = await writeSupplement(db.query, 'ses-1', 'georgia', 'GA 2017_18', plan().newBills, supplementRows(plan(), newId));
+    expect(w).toMatchObject({ bills: 1, votes: 2, cosponsors: 2, sponsorsFilled: 1 });
+    // Subject rows (sourceSubjects.ts) are synced only for the bills this run inserts; every other statement only inserts.
+    expect(db.calls.filter((s) => !s.includes('bill_source_subjects')).some((s) => /DELETE|DO UPDATE/.test(s))).toBe(false);
+    const fill = db.calls.find((s) => s.includes('UPDATE essentials.legislative_bills'))!;
+    expect(fill).toMatch(/sponsor_id IS NULL/);
+    for (const s of db.calls.filter((x) => /INSERT INTO essentials\.legislative_(bills|votes|bill_cosponsors)/.test(x))) expect(s).toMatch(/ON CONFLICT .* DO NOTHING/s);
+    // Each statement reads `v.…` from its unnest: the unnest must be named (EXPLAIN on the real schema caught a missing one).
+    for (const s of db.calls.filter((x) => /legislative_(bills|votes|bill_cosponsors)/.test(x) && /unnest/.test(x))) expect(s).toMatch(/unnest\([^;]*?\)\s+AS v\(/s);
+  });
+
+  it.each(['bills', 'votes', 'cosponsors', 'fills'] as const)('throws when a %s statement writes fewer rows than planned (a row already held)', async (t) => {
+    const db = fakeDb({ [t]: true });
+    await expect(writeSupplement(db.query, 'ses-1', 'georgia', 'GA 2017_18', plan().newBills, supplementRows(plan(), newId))).rejects.toThrow(/of \d+/);
+  });
+});
+
+describe('the weekly add-only planner on a supplemented session (addOnly.ts)', () => {
+  it('re-writes nothing held and writes nothing on an Open States bill row; only a new roll call on a LegiScan bill row', () => {
+    // After a supplement: bill 9 is the Open States row ocd-bill/b1 (LegiScan votes written on it), bill 10 a LegiScan-only bill.
+    const stored = [
+      { externalVoteId: 'ocd-vote/1', source: 'openstates', billNumber: 'HB 1', date: '2017-03-01', yea: 2, nay: 0, question: 'House: Passage' },
+      { externalVoteId: 'legiscan-100', source: 'legiscan', billNumber: 'HB 1', date: '2017-03-10', yea: 2, nay: 0, question: 'House: Third Reading' },
+      { externalVoteId: 'legiscan-101', source: 'legiscan', billNumber: 'HR5', date: '2017-03-10', yea: 2, nay: 0, question: 'House: Adopt' },
+    ];
+    const rc = (id: number, billId: number, billNumber: string, date: string) => ({ id, billId, billNumber, date, question: 'House: X', yea: 3, nay: 1 });
+    const r = planWeeklyAddOnly({
+      state: 'GA', stored, heldLegiscanBills: new Set(['legiscan-10']),
+      dataset: [rc(100, 9, 'HB1', '2017-03-10'), rc(101, 10, 'HR5', '2017-03-10'), rc(102, 9, 'HB1', '2017-04-20'), rc(103, 10, 'HR5', '2017-04-20')],
+    });
+    expect(Object.fromEntries(r.decisions.map((d) => [d.id, d.write ? 'write' : d.reason]))).toEqual({ 100: 'held', 101: 'held', 102: 'bill_not_held', 103: 'write' });
+  });
+});

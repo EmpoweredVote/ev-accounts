@@ -50,6 +50,10 @@
  *   --control <LegiScan people ids> --from-disk <datasets root>   the add-only control: people ALREADY linked are taken out of
  *                 the plan and added back from the dataset; the plan must reproduce the LegiScan rows the merge kept for them,
  *                 exactly (roll call, bill, position, date, totals, question). Never writes; exit 1 on any difference.
+ *   --supplement-from-disk <datasets root>   the other direction (ADR 0010 § 3a "LegiScan supplement from disk", task 91): a
+ *                 session Open States holds gets LegiScan's missing rows from its dataset on disk. Runs
+ *                 scripts/bill-history/legiscan-supplement.ts with the same arguments (--state, --identifier, …; see its header).
+ *                 --add-only and a merge re-run refuse such a session: re-run the supplement instead.
  *   Flags are read once each: a flag given twice is refused (src/lib/openstates/cliArgs.ts).
  *
  * Reads: the session row; its bills (idx_leg_bills_session) with cosponsors (uq_leg_bill_cosponsors); its votes
@@ -73,6 +77,14 @@ import { peopleSeatedInSession, readOverrideRoutes, routesToUnseated, type Overr
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
+if (argv.includes('--supplement-from-disk')) {
+  // The other direction (ADR 0010 § 3a "LegiScan supplement from disk", task 91): a session Open States holds gets
+  // LegiScan's missing rows from its dataset on disk. scripts/bill-history/legiscan-supplement.ts has the flags.
+  const { runSupplementCli } = await import('./legiscan-supplement.js');
+  let code = 1;
+  try { code = await runSupplementCli(argv); } catch (e) { console.error(e); } finally { await pool.end(); }
+  process.exit(code);
+}
 const state = arg('--state')?.toUpperCase();
 const extract = arg('--extract');
 const identifier = arg('--identifier');
@@ -376,7 +388,17 @@ async function main(): Promise<number> {
   if (osPlan.counts.chamberPersonFixes) console.log(`  Open States member votes moved by chamber-person-fixes.tsv (right name, wrong chamber): ${osPlan.counts.chamberPersonFixes}`);
 
   const s = await q(`SELECT id::text FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'`, [jurisdiction, String(cw.legiscanSessionId)]);
-  if (s.rows.length !== 1) { console.error(`refused: LegiScan session ${cw.legiscanSessionId}: ${s.rows.length} rows`); return 1; }
+  if (s.rows.length !== 1) {
+    const os = await q(`SELECT 1 FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'openstates'`, [jurisdiction, `openstates:${identifier}`]);
+    if (os.rows.length) {
+      // Supplemented from disk (task 91): an Open States session row, LegiScan rows added to it. Not a merge; its add-only
+      // for people linked later is a re-run of the supplement, which plans against the dataset itself and writes only rows
+      // the session does not hold.
+      console.error(`refused: ${state} ${identifier} is an Open States session supplemented from disk; re-run scripts/bill-history/legiscan-supplement.ts (also for people linked later)`);
+      return 1;
+    }
+    console.error(`refused: LegiScan session ${cw.legiscanSessionId}: ${s.rows.length} rows`); return 1;
+  }
   const sessionId = String(s.rows[0].id);
 
   const lsBills: LsBillRow[] = (await explained(q, BILLS_SQL, [sessionId])).rows.map((r) => ({

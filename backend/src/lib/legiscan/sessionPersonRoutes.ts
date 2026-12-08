@@ -16,7 +16,7 @@
  * Read by bridgeFromPeople (importer.ts), so the weekly refresh and legiscan-add-only-dry-run.ts apply it, and by
  * legiscan-member-fill.ts: in session `legiscan_session_id`, every vote and sponsorship of `people_id` is credited to
  * `to_politician_id`, and the id's people record is never paired by seat (nor written to the id map) in that session.
- * legiscan-disk-import.ts does not read it: it refuses every session the weekly job loads. openstates-merge.ts --add-only
+ * legiscan-supplement.ts (task 91) reads it too. legiscan-disk-import.ts does not: it refuses every session the weekly job loads. openstates-merge.ts --add-only
  * does not either; a route for a merged session needs it added there first.
  */
 import fs from 'node:fs';

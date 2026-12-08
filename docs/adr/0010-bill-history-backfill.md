@@ -426,6 +426,70 @@ importer already applies (`CARRY_OVER_STATES`, Chris 2026-12-07). Decided overni
 
 UT 2137 stays `legiscan`: Open States holds no roll call for it, and the le.utah.gov loader (task 33) needs it.
 
+### LegiScan supplement from disk (2026-12-08, task 91)
+
+This applies § 3a's existing rule to the sessions Open States holds; it changes no policy. The Phase 4 sessions (2017
+on) are Open States-held, and many of their roll calls carry no person id, totals only, or none at all. Where the
+session's LegiScan dataset is on disk (`.planning/research/legiscan-cache/datasets/<ST>-<id>/`), LegiScan adds what Open
+States lacks, from that folder: `scripts/bill-history/legiscan-supplement.ts` (also `openstates-merge.ts
+--supplement-from-disk <datasets root>`), planner `src/lib/openstates/supplementFromDisk.ts`. **Add-only, every doubt
+refuses, no swap.** No LegiScan API call and no counted download.
+
+- **Roles reversed from the merge.** The session's stored rows of every source but LegiScan are fixed; the dataset's
+  rows (the disk loader's plan: trusted `legiscan` id-map rows and `legiscan-session-person-routes.tsv` only,
+  `legiscan-corrections.tsv` applied) are candidates. Pairing is the merge's own (`rollCallPairing.ts`, `mergeBillKey`,
+  `lsChamber`, `--no-chamber` where LegiScan names none, as for NV and ME; Wisconsin too). Stored Open States rows give
+  their chamber by the stored question's first word.
+- **Roll calls**, the first rule that fits: `listed_copy` (roll-call-copies.tsv); `no_date`; `ls_twin` (an undecided
+  LegiScan twin, as the weekly add-only mode); an **exact pair** keeps the Open States roll call and writes LegiScan rows
+  only for members with no stored vote on it (a coarse difference is a disagreement: Open States wins, listed);
+  `os_loose` (the merge's loose passes) and `os_near` (an unpaired stored roll call of the same bill within 3 days) refuse,
+  because the merge would have held the Open States roll call back and here it is already stored; otherwise the roll call
+  is written whole. A row the session already holds, and a carry-over repeat (Hawaii), is not written.
+- **Storage** is the merge's for a kept LegiScan vote: `source = 'legiscan'`, external_vote_id `legiscan-<roll_call_id>`,
+  LegiScan's question, date, totals and result, on the session's bill row. On a paired roll call the members Open States
+  holds keep their Open States rows and the members it lacks get LegiScan rows; one row per member, never two.
+- **Bills** pair one to one on the cross-source key or the session is refused. A LegiScan bill with no stored twin is
+  inserted (`source = 'legiscan'`, `legiscan-<bill_id>`, its LegiScan subjects, the disk loader's queue reason), as the
+  merge inserts an Open States bill with no LegiScan twin. Wisconsin 2017: the dump stops at AB 872; LegiScan holds 417
+  bills more (AB 873–1073 and the rest). A null stored sponsor is filled and missing cosponsor links added
+  (`planAddOnlySponsors`: a fill whose person is already a cosponsor is refused, listed); a different sponsor is kept.
+- **Write:** one transaction per session, `ON CONFLICT DO NOTHING` with every statement's row count checked, read back by
+  `session_id` before COMMIT and after. Never deletes, never updates anything but a NULL `sponsor_id`. The `--out` file,
+  written first, lists every inserted row's id: the rollback is a keyed delete. `--apply` needs the crosswalk row
+  `openstates+legiscan` naming the LegiScan session (the state's PR sets it) and an Open States session row. Refused: a
+  session the weekly job owns (a `legiscan_dataset_state` row, or one of its two newest regular sessions in the saved list),
+  a folder whose hash differs from the saved list, a dataset whose years differ from the crosswalk row.
+- **After a supplement** the session row is still Open States' (`openstates:<identifier>`), unlike a merged one. The Open
+  States importer skips it (held by `openstates+legiscan`). `openstates-merge.ts --add-only` refuses it: "the original
+  LegiScan rows" are the dataset itself, so the add-only for people linked later is a **re-run of the supplement**, which
+  writes only rows the session does not hold (`held`) and refuses `--apply` while it holds LegiScan rows the dataset plan
+  does not name. The weekly add-only planner, should it ever pick such a session, refuses every roll call on an Open States
+  bill row (`bill_not_held`) and every held one (test in `supplementFromDisk.test.ts`); the tool refuses the weekly job's
+  sessions anyway. ⚠ `openstates-import.ts --sessions before-legiscan` counts an `openstates+legiscan` row as LegiScan-held,
+  so after a 2017 supplement it selects no session of that state from 2017 on: name sessions explicitly.
+- **Control (UT 2026, the § 3a-merged session; dataset on disk = the loaded hash).** Its 21,370 stored LegiScan rows are
+  hidden and planned back from the dataset: of the 20,349 rows of people with a trusted id on roll calls no stricter rule
+  refuses, **20,349 planned back exactly** (roll call, member, bill, position, date, totals, question), 0 extra. Left out
+  of the comparison, by rule: 858 rows of 3 people linked only by `name` id-map rows (never candidates here) and 163 rows on
+  14 roll calls `ls_twin` refuses (the merge kept those twins whole). With `os_holds` off: 87,107 extra rows. The merged
+  session cannot exercise `os_near`, `os_loose` or the members-missing path (the merge held those Open States roll calls
+  back; no UT 2026 member was missing), so three tampers do (`--control-tamper`): 200 written-whole roll calls given a
+  stored Open States roll call a day later with other totals → 200 `os_near`; with the same totals → 200 `os_loose`; one
+  Open States member vote hidden on 200 paired roll calls → exactly those 200 LegiScan rows added; nothing else moves.
+  Each fails with its rule off (`os_near` off: 200 written; `os_loose` off: 200 fall to `os_near`; `members_missing` off:
+  0 of 200 added).
+- **Dry runs** (2026-12-08, nothing written; the state workers apply):
+
+  | Session | LegiScan | Bills paired / new | Roll calls written whole / paired / refused | Member votes added | Sponsor fills (refused) / cosponsor links | People skipped (votes) |
+  |---|---|---|---|---|---|---|
+  | GA 2017_18 (no person id in the dump) | 1404 | 4,562 / 0 | 2,026 / 0 / 0 | 96,216 | 260 (1,285) / 980 | 150 (141,892) |
+  | WI 2017 (bills only), `--no-chamber` | 1432 | 1,819 / 417 | 537 / 0 / 0 | 15,200 | 188 (460) / 7,683 + new bills' own | 85 (23,471) |
+
+  Neither session holds an Open States vote, so nothing pairs and nothing is refused; the skipped people (no trusted
+  `legiscan` id; our seat history pairs none of them) are the larger gap and a lead for reviewed id-map migrations, never a
+  link. Georgia's refused fills: Open States lists the LegiScan lead as a cosponsor there.
+
 ## 4. The `source` values
 
 | Value | Written on | Meaning |
