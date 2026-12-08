@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { carryOverVerdict, localDay, pgArray, planOpenStatesImport, regularSessionName, rollCallBySize, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { carryOverVerdict, localDay, pgArray, planOpenStatesImport, regularSessionName, rollCallBySize, specialSessionName, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
 import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, legiscanSessionsMerged, legiscanSessionsMovedWhole, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
@@ -308,6 +308,15 @@ describe('localDay (Open States timestamps → the state\'s own date)', () => {
   });
 });
 
+describe('specialSessionName', () => {
+  it('names a special session by its identifier; one that already says "Special Session" (OR) gets the state after its year', () => {
+    expect(specialSessionName('CO', '2020B')).toBe('2020B Colorado Special Session');
+    expect(specialSessionName('OR', '2020S1')).toBe('2020S1 Oregon Special Session');
+    expect(specialSessionName('OR', '2018 Special Session')).toBe('2018 Oregon Special Session');
+    expect(specialSessionName('OR', '2020 Special Session 2')).toBe('2020 Oregon Special Session 2');
+  });
+});
+
 describe('regularSessionName', () => {
   it('names a session by the crosswalk years (WA, MN, HI)', () => {
     expect(regularSessionName('WA', '2017-2018', 2017, 2018)).toBe('2017-2018 Washington Regular Session');
@@ -365,6 +374,27 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(rollCallBySize('HI', 'lower', 26, 'Third Reading')).toEqual({ chamber: 'lower', question: 'House: Third Reading', committee: false, chamberFromSize: false });
     expect(() => rollCallBySize('HI', 'upper', 51, 'Third Reading')).toThrow(/size says lower/);
   });
+  it('OR: a committee vote is told by its source page (olis /Committees/<code>/), its chamber by the code; the floor by label, else size', () => {
+    const cmte = (code: string) => [`https://olis.leg.state.or.us/liz/2017R1/Committees/${code}/2017-04-14-13-00/HB2105/Details`];
+    const floor = ['https://olis.leg.state.or.us/liz/2019R1/Measures/Overview/HB2250'];
+    // 2017-2018: every roll call under the whole legislature
+    expect(rollCallBySize('OR', null, 11, 'Heard and Reported Out', cmte('HJUD'))).toEqual({ chamber: 'lower', question: 'House Committee: Heard and Reported Out', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('OR', null, 5, 'Heard and Reported Out', cmte('SHC'))).toEqual({ chamber: 'upper', question: 'Senate Committee: Heard and Reported Out', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('OR', null, 46, 'Heard and Reported Out', cmte('JWM'))).toEqual({ chamber: null, question: 'Committee: Heard and Reported Out', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('OR', null, 30, 'Third reading. Passed.', floor)).toEqual({ chamber: 'upper', question: 'Senate: Third reading. Passed.', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('OR', null, 60, 'Third reading. Passed.', floor)).toEqual({ chamber: 'lower', question: 'House: Third reading. Passed.', committee: false, chamberFromSize: true });
+    // 2019 on: the chamber is named; a House floor vote with voters missing (HB 2250, 21 listed) keeps its label
+    expect(rollCallBySize('OR', 'lower', 21, 'Third reading. Passed.', floor)).toEqual({ chamber: 'lower', question: 'House: Third reading. Passed.', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('OR', 'upper', 7, 'Heard and Reported Out', cmte('SJUD'))).toEqual({ chamber: 'upper', question: 'Senate Committee: Heard and Reported Out', committee: true, chamberFromSize: false });
+    // refusals: a code that contradicts the label; a code of no chamber; a size between the chambers with no label
+    expect(() => rollCallBySize('OR', 'upper', 9, 'Heard', cmte('HJUD'))).toThrow(/committee code says lower/);
+    expect(() => rollCallBySize('OR', 'lower', 9, 'Heard', cmte('JWM'))).toThrow(/committee code says joint/);
+    expect(() => rollCallBySize('OR', null, 9, 'Heard', cmte('XYZ'))).toThrow(/committee code/);
+    expect(() => rollCallBySize('OR', null, 40, 'Third reading. Passed.', floor)).toThrow(/between the Senate/);
+    // other states ignore sources
+    expect(rollCallBySize('KS', null, 40, 'Adopted', cmte('HJUD'))).toEqual({ chamber: 'upper', question: 'Senate: Adopted', committee: false, chamberFromSize: true });
+  });
+
   it('KS: floor votes only; Senate 40 seats, House 125 (2017-2018 files every roll call under the whole legislature)', () => {
     expect(rollCallBySize('KS', null, 40, 'Final Action - Passed as amended;')).toEqual({ chamber: 'upper', question: 'Senate: Final Action - Passed as amended;', committee: false, chamberFromSize: true });
     expect(rollCallBySize('KS', null, 125, 'Emergency Final Action - Passed;')).toEqual({ chamber: 'lower', question: 'House: Emergency Final Action - Passed;', committee: false, chamberFromSize: true });
