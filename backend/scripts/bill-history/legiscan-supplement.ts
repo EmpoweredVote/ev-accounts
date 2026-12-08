@@ -126,10 +126,13 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const list: Array<DatasetListEntry & { session_tag?: string }> = Array.isArray(rawList) ? rawList : Object.values(rawList);
   const entry = list.find((e) => Number(e.session_id) === lsId);
   if (!entry) { console.error(`refused: LegiScan session ${lsId} is not in ${listFile}`); return 1; }
-  if (!datasetYearsFit(entry, cw)) {
-    console.error(`refused: LegiScan ${lsId} is ${entry.year_start}-${entry.year_end}, the crosswalk row ${cw.startYear}-${cw.endYear}`); return 1;
-  }
   const ds = openDiskDataset(root, state, lsId);
+  // Roll-call years, read from every vote file (a regular biennial dataset over a one-year row needs them; TX 86, 87).
+  const rcYears = ds.voteFiles.map((f) => Number(String(JSON.parse(fs.readFileSync(f, 'utf8')).roll_call?.date ?? '').slice(0, 4))).filter((y) => y > 0);
+  const voteYears = rcYears.length === ds.voteFiles.length && rcYears.length ? { first: Math.min(...rcYears), last: Math.max(...rcYears) } : null;
+  if (!datasetYearsFit(entry, cw, voteYears)) {
+    console.error(`refused: LegiScan ${lsId} is ${entry.year_start}-${entry.year_end} (roll calls ${voteYears ? `${voteYears.first}-${voteYears.last}` : 'undated'}), the crosswalk row ${cw.startYear}-${cw.endYear}`); return 1;
+  }
   const owned = await q('SELECT dataset_hash FROM essentials.legiscan_dataset_state WHERE legiscan_session_id = $1', [lsId]);
   const weeklyPicks = new Set(pickSessionDatasets(list).map((p) => p.dataset.session_id));
   if (!control && (owned.rows.length || weeklyPicks.has(lsId))) { console.error(`refused: LegiScan session ${lsId} is the weekly job's (${owned.rows.length ? 'legiscan_dataset_state row' : 'one of the two newest regular sessions'})`); return 1; }
@@ -209,9 +212,10 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
     const f = (r: { billId: string; position: string; voteDate: string | null; yeaCount: number; nayCount: number; voteQuestion: string }) =>
       [r.billId, r.position, r.voteDate, r.yeaCount, r.nayCount, r.voteQuestion].join('|');
     // Compared: the stored rows of people the trusted bridge links (a row linked by an untrusted id-map row is never a
-    // candidate, by rule), on roll calls no stricter-than-the-merge rule refuses (ls_twin, no_date: the merge kept those whole).
+    // candidate, by rule), on roll calls no stricter-than-the-merge rule refuses (ls_twin, no_date, os_disagree: the merge
+    // kept those).
     const linked = new Set(bridge.values());
-    const stricter = (id: string) => ['ls_twin', 'no_date'].includes(plan.rollCalls.get(id)?.decision ?? '');
+    const stricter = (id: string) => ['ls_twin', 'no_date', 'os_disagree'].includes(plan.rollCalls.get(id)?.decision ?? '');
     const untrusted = storedLs.filter((r) => !linked.has(r.politicianId));
     const byStricter = storedLs.filter((r) => linked.has(r.politicianId) && stricter(r.externalVoteId));
     console.log(`  CONTROL scope: stored LegiScan rows of people with no trusted id (never candidates) ${n(untrusted.length)} · on roll calls a stricter rule refuses ${n(byStricter.length)} (${new Set(byStricter.map((r) => r.externalVoteId)).size} roll calls: ${JSON.stringify(byStricter.reduce<Record<string, number>>((m, r) => { const d = plan.rollCalls.get(r.externalVoteId)!.decision; m[d] = (m[d] ?? 0) + 1; return m; }, {}))})`);

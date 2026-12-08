@@ -158,6 +158,26 @@ describe('planSupplement: roll calls', () => {
     expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/1' });
   });
 
+  it('refuses the members missing on a paired roll call where two or more members disagree (os_disagree), and lists them', () => {
+    // TX 86th, SB 21 2019-04-09 (Senate, 20-11): one bill, one day, several roll calls with the same tally. The Open States
+    // roll call paired with LegiScan's "Read 3rd time", yet 9 of its 15 members hold the opposite value: its values are
+    // those of another LegiScan roll call that day. Adding LegiScan's other members to it would mix two roll calls.
+    const inp = base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea'), sVote('ocd-vote/1', 'b1', 'B', 'yea')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'nay'), lsVote('100', '9', 'HB1', 'B', 'nay'), lsVote('100', '9', 'HB1', 'C', 'yea')],
+    });
+    const p = planSupplement(inp);
+    expect(keys(p)).toEqual([]);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'os_disagree', against: 'ocd-vote/1' });
+    expect(p.disagreements.map((d) => d.politicianId).sort()).toEqual(['A', 'B']);
+    expect(p.counts.byDecision.os_disagree).toBe(1);
+    expect(p.counts.refusedVotes).toBe(1);
+    const off = planSupplement({ ...inp, disable: new Set(['os_disagree']) });
+    expect(keys(off)).toEqual(['legiscan-100|C']);
+    expect(off.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/1' });
+  });
+
   it('writes a roll call whole when Open States holds none on its bill within 3 days', () => {
     const p = planSupplement(base({
       storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
@@ -393,5 +413,14 @@ describe('datasetYearsFit', () => {
     expect(datasetYearsFit({ year_start: 2023, year_end: 2023, special: 1 }, { startYear: 2023, endYear: 2024 })).toBe(true);
     expect(datasetYearsFit({ year_start: 2022, year_end: 2023, special: 1 }, { startYear: 2023, endYear: 2024 })).toBe(false);
     expect(datasetYearsFit({ year_start: 2023, year_end: 2025, special: 1 }, { startYear: 2023, endYear: 2024 })).toBe(false);
+  });
+  it('a regular biennial dataset may cover a one-year row when every roll call falls in the row\'s year (TX 86th = LegiScan 1611, 2019-2020)', () => {
+    expect(datasetYearsFit({ year_start: 2019, year_end: 2020 }, { startYear: 2019, endYear: 2019 }, { first: 2019, last: 2019 })).toBe(true);
+    expect(datasetYearsFit({ year_start: 2019, year_end: 2020 }, { startYear: 2019, endYear: 2019 }, { first: 2019, last: 2020 })).toBe(false);
+    expect(datasetYearsFit({ year_start: 2019, year_end: 2020 }, { startYear: 2019, endYear: 2019 }, { first: 2018, last: 2019 })).toBe(false);
+    expect(datasetYearsFit({ year_start: 2019, year_end: 2020 }, { startYear: 2019, endYear: 2019 }, null)).toBe(false);
+    expect(datasetYearsFit({ year_start: 2019, year_end: 2021 }, { startYear: 2019, endYear: 2019 }, { first: 2019, last: 2019 })).toBe(false);
+    expect(datasetYearsFit({ year_start: 2018, year_end: 2019 }, { startYear: 2019, endYear: 2019 }, { first: 2019, last: 2019 })).toBe(false);
+    expect(datasetYearsFit({ year_start: 2019, year_end: 2020 }, { startYear: 2019, endYear: 2020 }, { first: 2019, last: 2019 })).toBe(true);
   });
 });

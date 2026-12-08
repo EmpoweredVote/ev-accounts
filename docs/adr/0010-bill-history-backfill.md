@@ -445,6 +445,10 @@ refuses, no swap.** No LegiScan API call and no counted download.
 - **Roll calls**, the first rule that fits: `listed_copy` (roll-call-copies.tsv); `no_date`; `ls_twin` (an undecided
   LegiScan twin, as the weekly add-only mode); an **exact pair** keeps the Open States roll call and writes LegiScan rows
   only for members with no stored vote on it (a coarse difference is a disagreement: Open States wins, listed);
+  `os_disagree` (disk-gaps run W5, 2026-12-08): an exact pair on which two or more members disagree gets no member added,
+  because the pair may be the wrong one of a same-tally group (Texas 86th, SB 21 on 2019-04-09, Senate 20-11: 9 of the 15
+  members Open States lists hold the opposite of LegiScan's "Read 3rd time", the values of another roll call that day);
+  one member's difference stays a listed disagreement on a kept pair;
   `os_loose` (the merge's loose passes) and `os_near` (an unpaired stored roll call of the same bill within 3 days) refuse,
   because the merge would have held the Open States roll call back and here it is already stored; otherwise the roll call
   is written whole. A row the session already holds, and a carry-over repeat (Hawaii), is not written.
@@ -482,7 +486,10 @@ refuses, no swap.** No LegiScan API call and no counted download.
   `openstates+legiscan` naming the LegiScan session (the state's PR sets it) and an Open States session row. Refused: a
   session the weekly job owns (a `legiscan_dataset_state` row, or one of its two newest regular sessions in the saved list),
   a folder whose hash differs from the saved list, a dataset whose years differ from the crosswalk row (a special's may lie
-  inside them: PA 2023-2024S1 is LegiScan 2045, 2023-2023, while the row keeps the dump's 2023-2024; `datasetYearsFit`).
+  inside them: PA 2023-2024S1 is LegiScan 2045, 2023-2023, while the row keeps the dump's 2023-2024; `datasetYearsFit`). A
+  regular LegiScan dataset one year longer than a one-year row fits only when every roll call in it falls in the row's
+  year: Texas meets in odd years, so LegiScan's 86th is 2019-2020 (all 7,257 roll calls 2019) while the dump's row is 2019
+  (disk-gaps run W5, 2026-12-08).
 - **After a supplement** the session row is still Open States' (`openstates:<identifier>`), unlike a merged one. The Open
   States importer skips it (held by `openstates+legiscan`). `openstates-merge.ts --add-only` refuses it: "the original
   LegiScan rows" are the dataset itself, so the add-only for people linked later is a **re-run of the supplement**, which
