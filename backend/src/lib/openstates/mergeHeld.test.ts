@@ -31,6 +31,20 @@ describe('aliasNumber', () => {
     expect(aliasNumber('CO', 'HB1031')).toBe('HB1031');
     expect(aliasNumber('WA', 'HB 25-1031')).toBe('HB 25-1031');
   });
+
+  it('reads a Florida Open States number as LegiScan does: chamber letter and number, no type, no special-session letter', () => {
+    expect(mergeBillKey('FL', 'HJR 1F')).toBe(mergeBillKey('FL', 'H0001'));
+    expect(mergeBillKey('FL', 'SJR 2F')).toBe(mergeBillKey('FL', 'S0002'));
+    expect(mergeBillKey('FL', 'HR 8001C')).toBe(mergeBillKey('FL', 'H8001'));
+    expect(mergeBillKey('FL', 'SM 6C')).toBe(mergeBillKey('FL', 'S0006'));
+    expect(mergeBillKey('FL', 'HB 5001E')).toBe(mergeBillKey('FL', 'H5001'));
+    expect(mergeBillKey('FL', 'SB 580')).toBe(mergeBillKey('FL', 'S0580'));
+    expect(mergeBillKey('FL', 'HCR 3')).toBe(mergeBillKey('FL', 'H0003'));
+    expect(mergeBillKey('FL', 'HB 1F')).not.toBe(mergeBillKey('FL', 'S0001'));
+    expect(aliasNumber('FL', 'SPB 7070')).toBe('SPB 7070'); // a proposed bill: no LegiScan twin, left alone
+    expect(aliasNumber('FL', 'H0001')).toBe('H1');
+    expect(aliasNumber('GA', 'HJR 1F')).toBe('HJR 1F');
+  });
 });
 
 describe('planMerge', () => {
