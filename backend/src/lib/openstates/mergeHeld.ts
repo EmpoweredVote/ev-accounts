@@ -77,6 +77,13 @@ export function aliasNumber(state: string, number: string): string {
     const m = number.toUpperCase().replace(/\s+/g, '').match(/^([A-Z]+)\d{2}-(\d+)$/);
     if (m) return `${m[1]}${m[2]}`;
   }
+  if (state === 'VA') {
+    // Virginia: LegiScan writes a joint resolution `HJR1` / `SJR22`, Open States and LIS `HJ 1` / `SJ 22`. Measured on every
+    // VA dataset on disk (2013-2027) and the 2026-11 dump: LegiScan never writes HJ/SJ and Open States never HJR/SJR, and
+    // no two LegiScan bills of one session fold together (disk-gaps run, W8, 2026-12-08). HR/SR are their own series.
+    const m = number.toUpperCase().replace(/\s+/g, '').match(/^([HS])JR(\d+)$/);
+    if (m) return `${m[1]}J ${m[2]}`;
+  }
   return number;
 }
 export const mergeBillKey = (state: string, number: string) => billKey(aliasNumber(state, number));
