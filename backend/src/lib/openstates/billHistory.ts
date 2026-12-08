@@ -367,7 +367,36 @@ export function pgArray(v: string | null): string[] {
  * committee vote names none (its label cannot be checked). 2017A holds committee votes only, under the whole
  * legislature. Reported to Open States: task 41 (bill-history 4.x CO, Chris 2026-12-07).
  */
-export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number; lowerMin: number; sizeOverLabel?: boolean; lowerCommitteeMax?: number }> = {
+export interface SizeRule {
+  committeeMax: number; upperMax: number; lowerMin: number; sizeOverLabel?: boolean; lowerCommitteeMax?: number;
+  /**
+   * A committee vote told by the roll call's source page, not its size (Oregon: a joint committee lists up to 48 voters,
+   * more than the Senate): `null` = not a committee page; else the committee's chamber (`null` for a joint committee).
+   * Throws on a page it cannot read.
+   */
+  committeeFromSource?: (url: string) => { chamber: 'lower' | 'upper' | null } | null;
+  /** A floor roll call the dump files under a chamber keeps that chamber, whatever its size (Oregon). */
+  labelOverSize?: boolean;
+}
+
+/**
+ * Oregon's committee roll calls cite OLIS's committee meeting page, `…/liz/<session>/Committees/<code>/<meeting>/<bill>/Details`;
+ * floor ones cite `…/Measures/Overview/<bill>`. The code's first letter is the chamber: H House, S Senate, J joint. Measured
+ * on the 2026-11 dump (2017–2026, every roll call): each of 4,073 committee roll calls filed under the House has an H code,
+ * each of 3,497 under the Senate an S code; under the whole legislature J 1,632, H 1,112 and S 932 (2017–2018 file every
+ * roll call there).
+ */
+export function orCommitteeFromSource(url: string): { chamber: 'lower' | 'upper' | null } | null {
+  if (!/\/Committees\//.test(url)) return null;
+  const m = /\/liz\/[^/]+\/Committees\/([A-Z][A-Z0-9]*)\//.exec(url);
+  const c = m?.[1][0];
+  if (c === 'H') return { chamber: 'lower' };
+  if (c === 'S') return { chamber: 'upper' };
+  if (c === 'J') return { chamber: null };
+  throw new Error(`OR: a committee source page whose committee code names no chamber: ${url}`);
+}
+
+export const SIZE_RULES: Record<string, SizeRule> = {
   SD: { committeeMax: 20, upperMax: 40, lowerMin: 66 },
   CO: { committeeMax: 20, upperMax: 35, lowerMin: 63, sizeOverLabel: true },
   // Hawaii (task 40 HI, 2026-12-07): the 2017–2025 dump holds committee votes only (≤ 20 voters); Senate 25, House 51.
@@ -386,6 +415,11 @@ export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number
   // Senate 40 seats (39–40 voters), House 125 (124–125). 2017-2018 files all 1,050 roll calls under the whole legislature
   // (494 of 40 voters, 556 of 124–125); later sessions name the chamber, and every one agrees with its size.
   KS: { committeeMax: -1, upperMax: 40, lowerMin: 100 },
+  // Oregon (task 4.x OR, 2026-12-08, 2026-11 dump, 2017–2026): committee votes are told by their source page
+  // (orCommitteeFromSource), since a joint committee (Ways and Means) lists up to 48 voters. Floor: Senate 30 seats (28–30
+  // voters), House 60 (59–60). 2017 and 2018 file every roll call under the whole legislature, so the floor's chamber comes
+  // from the size; later sessions name it, and the label stands (2019 HB 2250, House third reading: 21 voters listed).
+  OR: { committeeMax: -1, upperMax: 30, lowerMin: 50, labelOverSize: true, committeeFromSource: orCommitteeFromSource },
 };
 
 /**
@@ -423,10 +457,20 @@ const CHAMBER_WORD: Record<string, string> = { lower: 'House', upper: 'Senate' }
  * chamber its size contradicts, unless the state's rule says the size overrules the label (CO): then the size decides
  * (counted as chamberFromSize) and a committee vote names no chamber.
  */
-export function rollCallBySize(state: string, orgChamber: string | null, voters: number, motion: string):
+export function rollCallBySize(state: string, orgChamber: string | null, voters: number, motion: string, sources: string[] = []):
   { chamber: string | null; question: string; committee: boolean; chamberFromSize: boolean } {
   const rule = SIZE_RULES[state];
   if (!rule) return { chamber: orgChamber, question: motion, committee: false, chamberFromSize: false };
+  if (rule.committeeFromSource) {
+    const found = sources.map((u) => rule.committeeFromSource!(u)).filter((x): x is { chamber: 'lower' | 'upper' | null } => x !== null);
+    if (found.length) {
+      const c = found[0].chamber;
+      if (found.some((f) => f.chamber !== c)) throw new Error(`${state}: a roll call's source pages name two committees' chambers: ${sources.join(' ')}`);
+      if (orgChamber && orgChamber !== c) throw new Error(`${state}: a ${orgChamber} roll call whose committee code says ${c ?? 'joint'}: ${sources.join(' ')}`);
+      return { chamber: c, question: `${c ? `${CHAMBER_WORD[c]} ` : ''}Committee: ${motion}`, committee: true, chamberFromSize: false };
+    }
+    if (orgChamber && rule.labelOverSize) return { chamber: orgChamber, question: `${CHAMBER_WORD[orgChamber]}: ${motion}`, committee: false, chamberFromSize: false };
+  }
   if (voters <= (orgChamber === 'lower' && rule.lowerCommitteeMax !== undefined ? rule.lowerCommitteeMax : rule.committeeMax)) {
     const c = rule.sizeOverLabel ? null : orgChamber;
     return { chamber: c, question: `${c ? `${CHAMBER_WORD[c]} ` : ''}Committee: ${motion}`, committee: true, chamberFromSize: false };
@@ -445,6 +489,16 @@ export function rollCallBySize(state: string, orgChamber: string | null, voters:
  * two-year session itself: California's "20172018" is the 2017-2018 session, though it convenes on the first Monday of
  * December of the year before (dump start 2016-12-05; Cal. Const. art. IV § 3), so its start year is 2016.
  */
+/**
+ * A special session's stored name: `<identifier> <State> Special Session` ("2020B Colorado Special Session"). An identifier
+ * that already reads "<year> Special Session …" (Oregon: "2018 Special Session", "2020 Special Session 2") gets the state
+ * after its year instead ("2018 Oregon Special Session"), so the words are not said twice.
+ */
+export function specialSessionName(state: string, identifier: string): string {
+  const m = /^(\d{4}) (Special Session\b.*)$/i.exec(identifier);
+  return m ? `${m[1]} ${STATE_NAMES[state]} ${m[2]}` : `${identifier} ${STATE_NAMES[state]} Special Session`;
+}
+
 export function regularSessionName(state: string, identifier: string, startYear: number, endYear: number): string {
   const m = /^(\d{4})(\d{4})$/.exec(identifier);
   if (m && Number(m[2]) === Number(m[1]) + 1 && endYear === Number(m[2]) && (startYear === Number(m[1]) || startYear === Number(m[1]) - 1)) {
@@ -511,7 +565,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     // A special session the dump gives no class (read as primary, as the crosswalk row must say: SD 2025s; Colorado calls
     // one an "Extraordinary Session": CO 2020B) is named by the dump's own name.
     const name = cw.classification === 'special' || /\b(special|extraordinary)\b/i.test(ds.name ?? '')
-      ? `${identifier} ${STATE_NAMES[state]} Special Session`
+      ? specialSessionName(state, identifier)
       : regularSessionName(state, identifier, cw.startYear, cw.endYear);
     const plan: SessionPlan = {
       identifier, status: 'load',
@@ -744,8 +798,12 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   }
   // A state's size rule (SD, CO): by every voter the dump lists, held or not.
   if (SIZE_RULES[state]) {
+    const rsrc = new Map<string, string[]>(); // the roll call's source pages, for a rule that reads them (OR)
+    if (SIZE_RULES[state].committeeFromSource) {
+      for await (const r of rows('votesource')) if (r.url && events.has(r.vote_event_id!)) rsrc.set(r.vote_event_id!, [...(rsrc.get(r.vote_event_id!) ?? []), r.url]);
+    }
     for (const [id, e] of events) {
-      const r = rollCallBySize(state, e.chamber, voters.get(id) ?? 0, e.motion);
+      const r = rollCallBySize(state, e.chamber, voters.get(id) ?? 0, e.motion, rsrc.get(id) ?? []);
       e.chamber = r.chamber; e.motion = r.question;
       if (r.committee) e.plan.counts.rollCallsCommittee++;
       if (r.chamberFromSize) e.plan.counts.rollCallsChamberFromSize++;
