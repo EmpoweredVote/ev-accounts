@@ -31,6 +31,7 @@
  *                 that holds rows of another source (a LegiScan supplement from disk, ADR 0010 § 3a) the session cannot equal
  *                 the Open States plan, so the read-back compares it before and after the write instead
  *                 (src/lib/openstates/onlyPeopleReadback.ts: only the named people's rows changed), before COMMIT and again after.
+ *                 Only --only-people plans a session held `openstates+legiscan` (mergedForPeople); every other run skips it.
  *   --bills-only  as --only-people with no one: upsert every bill (setting its primary sponsor; a stored cosponsor link
  *                 of that sponsor is dropped, billHistoryWrite.ts), write no member vote or cosponsorship. For a sponsor
  *                 fix on a loaded session (South Dakota leads, task 39). The read-back compares with the full plan.
@@ -106,7 +107,9 @@ let plans: SessionPlan[];
 try {
   const overridesFile = path.resolve(extract, '..', '..', '..', 'name_overrides.json');
   const routes: OverrideRoutes | undefined = routesFile ? readOverrideRoutes(routesFile, state, path.resolve(extract), overridesFile) : undefined;
-  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld, routes, copies: loadCopies() });
+  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld, routes, copies: loadCopies(),
+    // --only-people may fill a session with a LegiScan supplement (openstates+legiscan); a full --apply never writes one.
+    mergedForPeople: !!onlyPeople && !billsOnly });
 } catch (err) {
   await pool.end();
   throw err;

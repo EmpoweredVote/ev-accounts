@@ -205,6 +205,12 @@ export interface PlanOptions {
    * (Task 3.2): the plan is compared with the LegiScan rows we hold, never written.
    */
   includeHeld?: boolean;
+  /**
+   * Plan a session held `openstates+legiscan` (an Open States base with a LegiScan supplement from disk, ADR 0010 § 3a)
+   * instead of skipping it. Only for openstates-import.ts --only-people, which writes the named people's rows on top of
+   * the stored session and checks that nothing else changed (onlyPeopleReadback.ts). A `legiscan` session stays skipped.
+   */
+  mergedForPeople?: boolean;
   /** The rows name_overrides.json moves, from `convert.py --override-routes` (overrideRoutes.ts). */
   routes?: OverrideRoutes;
   /** Decisions of backend/data/bill-history/roll-call-copies.tsv (rollCallCopies.ts loadCopies). A listed copy is never planned. */
@@ -669,7 +675,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         `${dumpClass} ${ds.start_date}..${ds.end_date}. Fix the crosswalk row.`,
       );
     }
-    if (cw.heldBy !== 'openstates' && !opts.includeHeld) {
+    if (cw.heldBy !== 'openstates' && !opts.includeHeld && !(opts.mergedForPeople && cw.heldBy === 'openstates+legiscan')) {
       plans.push({ identifier, status: 'skip_held', reason: cw.note, bills: [], votes: [], counts: emptyCounts(), unmatched: [] });
       continue;
     }

@@ -136,6 +136,18 @@ describe('planOpenStatesImport (ADR 0010)', () => {
     ]);
   });
 
+  // task 9x FL follow-ups (2026-12-08): --only-people fills a session Open States holds with a LegiScan supplement
+  // (openstates+legiscan, ADR 0010 § 3a); a session LegiScan alone holds stays skipped.
+  it('mergedForPeople plans an openstates+legiscan session; a legiscan one stays skipped', async () => {
+    const cw = parseCrosswalk(CROSSWALK.replace('WA\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t', 'WA\t2019-2020\tprimary\t2019\t2020\t1500\topenstates+legiscan\tsupplemented'));
+    const skipped = await planOpenStatesImport({ state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: cw, query: fakeQuery().query });
+    expect(only(skipped, '2019-2020').status).toBe('skip_held');
+    const plans = await planOpenStatesImport({ state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020', '2023-2024'], crosswalk: cw, query: fakeQuery().query, mergedForPeople: true });
+    expect(only(plans, '2019-2020').status).toBe('load');
+    expect(only(plans, '2019-2020').votes.length).toBeGreaterThan(0);
+    expect(only(plans, '2023-2024').status).toBe('skip_held');
+  });
+
   it('includeHeld plans a LegiScan-held session for the overlap check instead of skipping it (Task 3.2)', async () => {
     const plans = await planOpenStatesImport({
       state: 'WA', extractDir: FIXTURE, sessions: ['2023-2024'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query, includeHeld: true,
