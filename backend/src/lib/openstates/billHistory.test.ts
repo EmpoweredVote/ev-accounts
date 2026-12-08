@@ -861,6 +861,7 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'KY 2024RS upper ec846db3>42b259db',
       'KY 2024RS upper 66619aa2>6aa07729',
       'KY 2024RS upper 716d7b2c>64af8584',
+      'MI 2021-2022 upper cbfd5eae>f5052714',
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
