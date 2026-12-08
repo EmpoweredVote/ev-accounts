@@ -407,6 +407,15 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(rollCallBySize('KS', null, 40, 'Adopted', cmte('HJUD'))).toEqual({ chamber: 'upper', question: 'Senate: Adopted', committee: false, chamberFromSize: true });
   });
 
+  it('MD: floor votes only; Senate 47 seats, House 141 (2017 files every roll call under the whole legislature)', () => {
+    expect(rollCallBySize('MD', null, 47, 'Third Reading Passed')).toEqual({ chamber: 'upper', question: 'Senate: Third Reading Passed', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('MD', null, 135, 'Third Reading Passed')).toEqual({ chamber: 'lower', question: 'House: Third Reading Passed', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('MD', 'upper', 46, 'Adopted')).toEqual({ chamber: 'upper', question: 'Senate: Adopted', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('MD', 'lower', 141, 'Adopted')).toEqual({ chamber: 'lower', question: 'House: Adopted', committee: false, chamberFromSize: false });
+    expect(() => rollCallBySize('MD', null, 80, 'Adopted')).toThrow(/between the Senate/);
+    expect(() => rollCallBySize('MD', 'lower', 47, 'Adopted')).toThrow(/size says upper/);
+    expect(() => rollCallBySize('MD', 'upper', 141, 'Adopted')).toThrow(/size says lower/);
+  });
   it('KS: floor votes only; Senate 40 seats, House 125 (2017-2018 files every roll call under the whole legislature)', () => {
     expect(rollCallBySize('KS', null, 40, 'Final Action - Passed as amended;')).toEqual({ chamber: 'upper', question: 'Senate: Final Action - Passed as amended;', committee: false, chamberFromSize: true });
     expect(rollCallBySize('KS', null, 125, 'Emergency Final Action - Passed;')).toEqual({ chamber: 'lower', question: 'House: Emergency Final Action - Passed;', committee: false, chamberFromSize: true });
