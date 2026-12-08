@@ -382,6 +382,10 @@ export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number
   // AB 72, AB 73), the Assembly floor 61–80 (80 seats). `lowerCommitteeMax`: an Assembly roll call of 40 voters or fewer is
   // a committee's; a Senate one of 21–40 is the floor.
   CA: { committeeMax: 20, lowerCommitteeMax: 40, upperMax: 40, lowerMin: 61 },
+  // Kansas (task 4.x KS, 2026-12-08, 2026-11 dump, 2017-2018 … 2025-2026): floor votes only (no committee roll calls).
+  // Senate 40 seats (39–40 voters), House 125 (124–125). 2017-2018 files all 1,050 roll calls under the whole legislature
+  // (494 of 40 voters, 556 of 124–125); later sessions name the chamber, and every one agrees with its size.
+  KS: { committeeMax: -1, upperMax: 40, lowerMin: 100 },
 };
 
 /**
