@@ -19,6 +19,11 @@
 # query). Each looks like LegiScan's early record of the bill numbered 300 lower (HB2428-HB2519, introduced that day; same first
 # sponsor in 18 of 20). 72 of them carry their twin's summary and are refused by the supplement's summary_shadow rule; these 20, whose
 # twin's summary was later rewritten, are listed here. The bill is dropped from the plan.
+# not_a_bill (disk-gaps W7, 2026-12-08): LegiScan MO 1530 (2018 Regular Session) holds both SRB1024 (bill 1095386) and SB1024 (bill
+# 1095274), each "S First Read--SRB 1024-Dixon" 2018-02-22 with the same title ("Repeals expired, ineffective, and obsolete statutory
+# provisions") and no roll call. The Senate's 2018 bill list numbers 1024 once, as SRB 1024 - Dixon (no SB 1024; SB 1023 and SB 1025 are
+# Dixon's other bills); senate.mo.gov now answers 404 for the 2018 pages, so the row cites the Wayback copy of 2025-12-08 (saved in
+# .planning/research/bill-history/disk-gaps/mo/pages/). Open States holds SRB 1024 only. SB1024 is LegiScan's second record of SRB 1024.
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -116,3 +121,4 @@ not_a_bill	1428		HB2783	2018-02-01					Bill not found			https://wapp.capitol.tn.
 not_a_bill	1428		HB2787	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2787&ga=110
 not_a_bill	1428		HB2794	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2794&ga=110
 not_a_bill	1428		HB2810	2018-02-01					Bill not found			https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB2810&ga=110
+not_a_bill	1530		SB1024	2018-02-22					Bill not found (the Senate lists SRB 1024 only)			https://web.archive.org/web/20251208102859/https://www.senate.mo.gov/18info/BTS_Web/BillList.aspx?SessionType=R
