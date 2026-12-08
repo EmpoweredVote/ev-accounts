@@ -59,9 +59,25 @@ titled "northeastern colorado, closer to nebraska" contains "nebraska" and passe
 | Barneston bridge | 4288x2848 | A **STOP sign** with ROAD CLOSED and BRIDGE OUT across a derelict crossing — signage, not a place (Howard County's failure mode) |
 | Mission Bridge | 1200x1800 | Brush and a creek, no subject, and 500px too narrow |
 
-▶ **Recommended: Pawnee moves `keep` → `exhausted`** (the status `CC_0602` added yesterday),
-and its line comes out of `credit-lines.md`. That makes Nebraska **80 shipping / 13 with
-nothing**. It is the operator's call and nothing was changed in production.
+✅ **RULED 2026-12-07: PAWNEE IS `exhausted`.** The operator read the finding and marked it.
+`CC_0603` moves 31133 `keep` → `exhausted` and clears `chosen_title`, `vertical_anchor` and
+`focus` — the `blank_ships_blank` guard refuses an exhausted row that still names a
+photograph, so the status change alone would abort. Nebraska now reads **80 shipping / 13 with
+nothing**, and nothing in the state is open.
+
+⚠ **Three things were deliberately LEFT ALONE, and each is evidence:**
+
+- `caption_sighted`, `decided_at` and `decided_by` still carry the 2026-12-06 review stamp. The
+  operator did look at the caption. The caption is what lied, and erasing the stamp would erase
+  the record of how this got in.
+- **The three candidate rows are NOT deleted.** An exhausted county with a full shortlist of
+  unusable photographs is the ordinary case — Howard County's five licence plates are still
+  there. Deleting is for a candidate that can never be a banner for ANYBODY (`CC_0600`'s
+  orbital frames), not for one that is merely bad here.
+- `counties/pawnee-county-ne.jpg` is still cold. Nothing was uploaded, so there is nothing to
+  withdraw, and the key stays usable as the negative control for the next upload sweep.
+
+🔴 **The credit line is withdrawn, not shipped.** `credit-lines.md` says DO NOT PASTE it.
 
 ### What is left after this
 
