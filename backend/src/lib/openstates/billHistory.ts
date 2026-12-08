@@ -615,7 +615,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       if (cb.bill.title !== kb.bill.title) throw new Error(`${where}: the titles differ, so they are not shown to be one bill. Re-check the row.`);
       const cs = [...cb.sources].sort().join(' '), ks = [...kb.sources].sort().join(' ');
       if (!cs || cs !== ks) throw new Error(`${where}: the two objects do not cite the same source page (${cs || 'none'} | ${ks || 'none'}). Re-check the row.`);
-      // Sponsors listed differently (SD 2022: HJR 1, the pre-filed number, lists 14 of the 32 sponsors of HJR 5001) are
+      // Sponsors listed differently (SD 2022: HJR 1, the pre-filed number, lists 14 of the 31 sponsors of HJR 5001) are
       // checked once the people are resolved, below: every sponsorship the copy would store must be one the kept bill stores.
       if (sponsorSet(cb) !== sponsorSet(kb)) sponsorChecks.push({ where, copy: cb, kept: kb });
       copyOf.set(ci[0], ki[0]);
