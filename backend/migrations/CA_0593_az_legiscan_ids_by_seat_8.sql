@@ -1,5 +1,10 @@
 -- CA_0593_az_legiscan_ids_by_seat_8.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-38-rest).
+-- APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (apply-migration-file.mjs; 8 seat rows). Then
+-- filled from disk (legiscan-member-fill.ts --from-disk, LEGISCAN_API_KEY blanked, no LegiScan query): votes 2155 0 -> 8,567,
+-- 2235 0 -> 8,566 (cosponsor rows offered 300 / 209; sponsors filled 207 / 233). Dry run = disk count exactly; read back by
+-- session_id + politician_id = an independent count of the vote files (16 person-sessions, 0 mismatches; control Justin
+-- Olson, linked and untouched, 1,051 / 1,088 before and after).
 -- Inserts only; overwrites nothing, so there are no old values to record. Rollback:
 --   DELETE FROM essentials.legislative_politician_id_map WHERE id_type = 'legiscan' AND source LIKE '%(CA_0593)';
 --
