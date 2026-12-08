@@ -439,6 +439,11 @@ export const SIZE_RULES: Record<string, SizeRule> = {
   // chamber its roll call's size names: 278,210 of 278,210). The 18- and 19-voter roll calls are the Senate ties
   // TALLY_CHECKED_STATES leaves out.
   ID: { committeeMax: -1, upperMax: 35, lowerMin: 60, sizeOverLabel: true },
+  // Kentucky (task 4.x KY, 2026-12-08, 2026-11 dump, 2020RS-2026RS): floor votes only (no committee roll calls). Senate 38
+  // seats (34-42 voters listed), House 100 (95-103); nothing lists 43-94. Every session files a roll call under its BILL's
+  // chamber (2024RS HB 264's Senate passage is filed "lower" with 38 voters), so the size decides; the legislature's
+  // vote_history.pdf prints each Senate roll call under "COMMONWEALTH OF KENTUCKY SENATE".
+  KY: { committeeMax: -1, upperMax: 45, lowerMin: 90, sizeOverLabel: true },
 };
 
 /**

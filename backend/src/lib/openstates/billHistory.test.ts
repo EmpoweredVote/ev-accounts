@@ -452,6 +452,13 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(rollCallBySize('ID', 'upper', 34, 'passage')).toEqual({ chamber: 'upper', question: 'Senate: passage', committee: false, chamberFromSize: false });
     expect(() => rollCallBySize('ID', null, 45, 'passage')).toThrow(/between the Senate/);
   });
+  it('KY: floor votes only; Senate 38 seats (34-42 listed), House 100 (95-103); 2020-2026 file a roll call under its bill\'s chamber, so the size decides', () => {
+    expect(rollCallBySize('KY', 'lower', 38, 'PASS HB 264 W/ scs1')).toEqual({ chamber: 'upper', question: 'Senate: PASS HB 264 W/ scs1', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('KY', 'upper', 100, 'PASS SB 1')).toEqual({ chamber: 'lower', question: 'House: PASS SB 1', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('KY', 'upper', 42, 'PASS SB 86')).toEqual({ chamber: 'upper', question: 'Senate: PASS SB 86', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('KY', 'lower', 95, 'PASS HB 1')).toEqual({ chamber: 'lower', question: 'House: PASS HB 1', committee: false, chamberFromSize: false });
+    expect(() => rollCallBySize('KY', null, 70, 'passage')).toThrow(/between the Senate/);
+  });
 
   it('MN: no committee votes; Senate 67 seats, House 134 (2017s1 files its House roll calls under the whole legislature)', () => {
     expect(rollCallBySize('MN', null, 123, 'H.F. NO. 1')).toEqual({ chamber: 'lower', question: 'House: H.F. NO. 1', committee: false, chamberFromSize: true });
@@ -812,6 +819,14 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'FL 2026D lower df1d6ab6>e4bf077a',
       'FL 2026E lower df1d6ab6>e4bf077a',
       'FL 2026F upper e4bf077a>df1d6ab6', // and the Senate "Smith" of 2026F is Carlos Guillermo Smith (SD-17)
+      'KY 2021RS upper c56fc398>230c230d', // 4.x KY: Senate "Nemes" is Sen. Mike Nemes, not Rep. Jason Nemes
+      'KY 2021SS upper c56fc398>230c230d',
+      'KY 2024RS upper c56fc398>230c230d', // 2024RS: the Senate's Nemes, Meredith, Smith, Thomas, Williams, Wilson
+      'KY 2024RS upper f013115a>8915acb8',
+      'KY 2024RS upper 5764151d>209d5334',
+      'KY 2024RS upper ec846db3>42b259db',
+      'KY 2024RS upper 66619aa2>6aa07729',
+      'KY 2024RS upper 716d7b2c>64af8584',
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
