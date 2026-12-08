@@ -9,6 +9,7 @@ import { legiscanSessionsHandedToOpenStates, legiscanSessionsMerged, legiscanSes
 import { unescapeCopy } from './copyTsv.js';
 import { parseCopies } from './rollCallCopies.js';
 import { loadChamberPersonFixes, parseChamberPersonFixes, type ChamberPersonFix } from './chamberPersonFixes.js';
+import { loadBillCopies, parseBillCopies, sourceKey, type BillCopy } from './billCopies.js';
 
 const FIXTURE = path.join(path.dirname(fileURLToPath(import.meta.url)), '__fixtures__', 'mini');
 
@@ -686,5 +687,93 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
     expect(() => parseChamberPersonFixes([H, row('upper', a, a)].join('\n'))).toThrow(/two ocd-person ids/);
     expect(() => parseChamberPersonFixes([H, row('upper', a, b, 'none')].join('\n'))).toThrow(/evidence/);
     expect(() => parseChamberPersonFixes([H, row('upper'), row('upper')].join('\n'))).toThrow(/listed twice/);
+  });
+});
+
+describe('planOpenStatesImport: one bill under two bill objects (bill-copies.tsv, task 75)', () => {
+  // The fixture's HB 1001 (ocd-bill/b1, roll call ocd-vote/v1) is listed again as "HB 1001C" (ocd-bill/b1c), as Indiana
+  // 2024's re-scrape listed SJR 19 again as "SJ 19": same title, page and sponsors; v1c is v1 again (same source page),
+  // and v9c is a roll call only the copy carries.
+  function copyExtract(o: { title?: string; source?: string; sponsor?: string; v1cVoter?: string } = {}) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-billcopy-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const add = (f: string, lines: string[]) => fs.appendFileSync(path.join(dir, `${f}.tsv`), lines.join('\n') + '\n');
+    add('bill', [`x\tocd-bill/b1c\tHB 1001C\t${o.title ?? 'Concerning\\ttabs and \\\\ slashes.'}\t{bill}\t{"OTHER LABELS"}\tsess-1\t2019-01-20T05:00:00+00:00\t2019-04-10\tEffective date 7/28/2019.\t2019-03-01T05:00:00+00:00`]);
+    add('billsource', [`s1c\t\t${o.source ?? 'https://app.leg.wa.gov//billsummary?BillNumber=1001&Year=2019'}\tocd-bill/b1c`]);
+    add('billsponsorship', [`sp1c\tAlpha\tperson\tt\tprimary\tocd-bill/b1c\t\\N\t${o.sponsor ?? 'ocd-person/A'}`, 'sp2c\tXavier\tperson\tf\tcosponsor\tocd-bill/b1c\t\\N\tocd-person/X']);
+    add('voteevent', [
+      '.\tocd-vote/v1c\t\t3rd Reading & Final Passage\t{}\t2019-03-01\tpass\tocd-bill/b1c\t\\N\tsess-1\tocd-organization/house',
+      '.\tocd-vote/v9c\t\tConcurrence\t{}\t2019-03-05\tpass\tocd-bill/b1c\t\\N\tsess-1\tocd-organization/house',
+    ]);
+    add('votecount', ['c1c\tyes\t3\tocd-vote/v1c', 'c2c\tno\t1\tocd-vote/v1c', 'c3c\tabsent\t1\tocd-vote/v1c', 'c9c\tyes\t1\tocd-vote/v9c']);
+    add('personvote', [
+      'p1c\tyes\tAlpha\t\tocd-vote/v1c\tocd-person/A', `p2c\t${o.v1cVoter ?? 'no'}\tBeta\t\tocd-vote/v1c\tocd-person/B`, 'p3c\tyes\tXavier\t\tocd-vote/v1c\tocd-person/X',
+      'p4c\tyes\tAlpha\t\tocd-vote/v1c\t\\N', 'p5c\tabsent\tCarter\t\tocd-vote/v1c\tocd-person/C', 'p9c\tyes\tAlpha\t\tocd-vote/v9c\tocd-person/A',
+    ]);
+    fs.writeFileSync(path.join(dir, 'votesource.tsv'), ['id\tnote\turl\tvote_event_id', 'vs1\t\thttps://leg.wa.gov/rc/1\tocd-vote/v1', 'vs1c\t\thttps://leg.wa.gov//rc/1\tocd-vote/v1c', 'vs9c\t\thttps://leg.wa.gov/rc/9\tocd-vote/v9c'].join('\n') + '\n');
+    return dir;
+  }
+  const ROW = { state: 'WA', session: '2019-2020', copyBill: 'HB 1001C', keptBill: 'HB 1001', evidence: 'https://app.leg.wa.gov/billsummary?BillNumber=1001&Year=2019', checked: '2026-12-08', note: '' };
+  const run = (dir: string, billCopies: BillCopy[]) => planOpenStatesImport({
+    state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query, billCopies,
+  });
+
+  it('plans the kept bill only, unchanged; leaves out the copy roll call the kept bill carries; moves the one only the copy carries', async () => {
+    const dir = copyExtract();
+    const [base] = await run(FIXTURE, []);
+    const [p] = await run(dir, [ROW]);
+    expect(p.bills.map((b) => b.number)).toEqual(['HB 1001', 'SB 5002']);
+    expect(p.bills.find((b) => b.number === 'HB 1001')).toEqual(base.bills.find((b) => b.number === 'HB 1001'));
+    expect(p.billCopies).toEqual({ bills: 1, rollCallsDropped: 1, rollCallsMoved: 1, pairs: [{
+      copyBill: 'HB 1001C', keptBill: 'HB 1001', copyExternalId: 'ocd-bill/b1c', keptExternalId: 'ocd-bill/b1',
+      droppedRollCalls: { 'ocd-vote/v1c': 'ocd-vote/v1' }, movedRollCalls: ['ocd-vote/v9c'] }] });
+    expect(p.votes.filter((v) => v.externalVoteId === 'ocd-vote/v1c')).toEqual([]);
+    expect(p.votes.filter((v) => v.externalVoteId === 'ocd-vote/v9c').map((v) => [v.politicianId, v.billExternalId])).toEqual([['pol-A', 'ocd-bill/b1']]);
+    expect(p.votes.filter((v) => v.externalVoteId === 'ocd-vote/v1')).toEqual(base.votes.filter((v) => v.externalVoteId === 'ocd-vote/v1'));
+    expect(p.counts.cosponsors).toBe(base.counts.cosponsors);
+    expect(p.counts.rollCalls).toBe(base.counts.rollCalls + 1);
+  });
+
+  it('control: without the row the copy is planned as a second bill, and its roll calls with it', async () => {
+    const [p] = await run(copyExtract(), []);
+    expect(p.bills.map((b) => b.number)).toEqual(['HB 1001', 'HB 1001C', 'SB 5002']);
+    expect(p.votes.some((v) => v.externalVoteId === 'ocd-vote/v1c')).toBe(true);
+    expect(p.billCopies).toBeUndefined();
+  });
+
+  it('refuses a row whose objects are not shown to be one bill: title, page or sponsors differ', async () => {
+    await expect(run(copyExtract({ title: 'Concerning parks.' }), [ROW])).rejects.toThrow(/titles differ/);
+    await expect(run(copyExtract({ source: 'https://app.leg.wa.gov/billsummary?BillNumber=1002&Year=2019' }), [ROW])).rejects.toThrow(/same source page/);
+    await expect(run(copyExtract({ sponsor: 'ocd-person/B' }), [ROW])).rejects.toThrow(/sponsors differ/);
+  });
+
+  it('refuses a copy roll call that cites the kept roll call\'s page but differs from it (one voter)', async () => {
+    await expect(run(copyExtract({ v1cVoter: 'yes' }), [ROW])).rejects.toThrow(/cites the same source page as ocd-vote\/v1 .* differ/);
+  });
+
+  it('refuses a copy roll call with the data of a kept roll call but another source page: undecided, never moved', async () => {
+    const dir = copyExtract();
+    fs.writeFileSync(path.join(dir, 'votesource.tsv'), ['id\tnote\turl\tvote_event_id', 'vs1\t\thttps://leg.wa.gov/rc/1\tocd-vote/v1', 'vs1c\t\thttps://leg.wa.gov/rc/2\tocd-vote/v1c'].join('\n') + '\n');
+    await expect(run(dir, [ROW])).rejects.toThrow(/has the data of a roll call of HB 1001 but cites another source page/);
+  });
+
+  it('refuses a row naming a bill the extract does not hold in a planned session; ignores one of another state or session', async () => {
+    await expect(run(copyExtract(), [{ ...ROW, copyBill: 'HB 9999' }])).rejects.toThrow(/holds 0 bill object\(s\) HB 9999/);
+    const [p] = await run(copyExtract(), [{ ...ROW, state: 'IN' }, { ...ROW, session: '2017-2018' }]);
+    expect(p.billCopies).toBeUndefined();
+  });
+
+  it('parses the reviewed file (IN 2024: 79 resolutions, short form left out) and refuses malformed rows', () => {
+    const rows = loadBillCopies();
+    expect(rows.length).toBe(79);
+    expect(rows.every((r) => r.state === 'IN' && r.session === '2024' && /^(SJ|SC|HJ|HC) \d+$/.test(r.copyBill) && r.keptBill === r.copyBill.replace(' ', 'R '))).toBe(true);
+    const H = 'state\tsession\tcopy_bill\tkept_bill\tevidence\tchecked\tnote';
+    const row = (c = 'SJ 19', k = 'SJR 19', ev = 'https://iga.in.gov/x') => `IN\t2024\t${c}\t${k}\t${ev}\t2026-12-08\tn`;
+    expect(parseBillCopies([H, row()].join('\n'))).toHaveLength(1);
+    expect(() => parseBillCopies([H, row('SJ 19', 'SJ 19')].join('\n'))).toThrow(/two bill identifiers/);
+    expect(() => parseBillCopies([H, row('SJ 19', 'SJR 19', 'none')].join('\n'))).toThrow(/evidence/);
+    expect(() => parseBillCopies([H, row(), row()].join('\n'))).toThrow(/listed twice/);
+    expect(() => parseBillCopies([H, row(), row('SJR 19', 'SJR 20')].join('\n'))).toThrow(/both as a copy and as kept/);
+    expect(sourceKey('https://in-proxy.openstates.org//2024/rollcalls/X')).toBe(sourceKey('https://in-proxy.openstates.org/2024/rollcalls/X'));
   });
 });

@@ -7,7 +7,7 @@
 # HI 2025: the dump splits "Lee, C." into "Lee" + "C." and ties "Lee" to Rep. Mike Lee (12d661c2) on Senate roll calls
 # (771 votes); on one House FIN roll call (HR 78, 2025-03-31) it splits "Lee, M." and ties "Lee" to Sen. Chris Lee (3484e323).
 # IN 2024 (task 72): the dump ties every House "Johnson" on a bill roll call to Sen. Tyler Johnson (5e19b0fa) (309 votes) and
-# the Senate "Johnson" on two resolutions, each listed twice (SJR 19, SCR 17), to Rep. Blake Johnson (5fd5f8d8) (4 votes). Each
+# the Senate "Johnson" on two resolutions, each listed twice (SJR 19, SCR 17), to Rep. Blake Johnson (5fd5f8d8) (4 votes; 2 since bill-copies.tsv leaves the second listing out, task 75). Each
 # chamber has one Johnson (iga.in.gov roll-call PDFs print the bare surname only then), saved with sha256 in
 # .planning/research/bill-history/72/evidence/.
 state	session	chamber	from_person	to_person	evidence	checked	note
