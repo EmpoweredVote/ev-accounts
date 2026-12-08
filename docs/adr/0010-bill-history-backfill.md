@@ -240,6 +240,15 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
    crosswalk value `openstates+legiscan` makes the weekly refresh and `legiscan-member-fill` skip the session (as for
    `openstates`), because a plain reload would re-create the LegiScan rows the merge deleted. The disk loader and the
    legislature loader refuse such a session too.
+   - **Add-only for people linked after the merge (built 2026-12-07, task 37).** `openstates-merge.ts --add-only <LegiScan
+     people ids> --from-disk <datasets root>` writes, for named people only, the LegiScan rows the merge would have kept
+     had they been linked when it ran: it re-plans the merge against the original LegiScan rows (database + every earlier
+     rollback file) with their dataset rows added, and writes an added row only where the merge would not delete it (a
+     roll call Open States lacks or held back, or a member Open States leaves out of a paired roll call). It never
+     deletes or overwrites, and refuses if the added rows would change any decision on rows already held, if the merge
+     has work left, or if a named person already holds LegiScan rows in the session. Control (`--control`): linked
+     colleagues taken out and added back must get back exactly the rows the merge kept for them (UT 2026: 50 of 50).
+     The weekly job's own add-only mode for new roll calls of a merged session is still not built.
 6. **The current session.** LegiScan leads while a session is live (§ 3). After it closes and a monthly dump holds
    it, it moves to this rule.
 7. **The 2023–26 sessions we hold from LegiScan.** One session at a time, each on Chris's yes: dry run (0 LegiScan

@@ -104,6 +104,8 @@ export interface MergePlan {
   disagreements: Disagreement[];
   flagged: Flagged[];
   heldBackOsRollCalls: string[];
+  /** The exact pairs: [Open States roll call, LegiScan roll call]. */
+  pairs: Array<[string, string]>;
   /** LegiScan vote row ids of listed copies, and stored Open States row ids of listed copies: deleted. */
   lsCopyDeletes: string[];
   osCopyDeletes: string[];
@@ -292,7 +294,7 @@ export function planMerge(inp: MergeInput): MergePlan {
   const lsKept = inp.lsVotes.length - lsDeletes.length - lsCopyDeletes.length;
   return {
     billMatch, newBills, lsOnlyBills, sponsorFills, sponsorDiffers, cosponsorAdds, osWrites, lsDeletes, disagreements, flagged,
-    heldBackOsRollCalls: [...heldBack], lsCopyDeletes, osCopyDeletes, osStrays, copyCandidates: copyCands,
+    heldBackOsRollCalls: [...heldBack], pairs: exact.map((p) => [p.a.id, p.b.id] as [string, string]), lsCopyDeletes, osCopyDeletes, osStrays, copyCandidates: copyCands,
     counts: {
       lsVotes: inp.lsVotes.length, lsRollCalls: lsRc.size, osVotes: inp.osVotes.length, osRollCalls: osRc.size,
       pairedExact: exact.length - partialPairs.length, pairedPartial: partialPairs.length, collisionGroups: pairing.collisionGroups, lsUnpairedRollCalls: unpairedLs.length, lsKeptOnPaired,
@@ -323,6 +325,98 @@ export function rebaseOnPriorDeletes(plan: MergePlan, priorDeleted: Set<string>)
   return {
     ...plan, lsDeletes, lsCopyDeletes, osCopyDeletes, disagreements: plan.disagreements.filter((d) => !priorDeleted.has(d.lsRowId)), priorDeleted: priorDeleted.size,
     counts: { ...plan.counts, lsKept, after: lsKept + plan.counts.osWritten },
+  };
+}
+
+/**
+ * Add-only (ADR 0010 § 3a item 5; bill-history task 37). A session already merged, and people linked to LegiScan only
+ * AFTER the merge: their LegiScan rows were never loaded, so the session holds only their Open States rows. A plain
+ * LegiScan fill would add a row on every roll call Open States already holds (a second copy under another
+ * external_vote_id). This answers: which of their LegiScan rows would the merge have KEPT, had they been linked then?
+ *
+ * The merge is planned twice against the ORIGINAL LegiScan rows (`lsVotes` = the database's plus every earlier run's
+ * rollback file, as `--prior-rollback` does): once as it ran, once with the named people's dataset rows (`addRows`)
+ * added. Pairing reads the roll call's own totals, so the added rows cannot move it; that is asserted, with every other
+ * decision on the rows already held (a collision is settled by member disagreements, which the added rows could tip).
+ * An added row the merge would delete (Open States holds that member's vote on the paired roll call) is not written;
+ * every other added row is: a roll call Open States lacks or held back, or a member Open States leaves out of a paired
+ * one. Refused: a session whose merge is not complete (a row still to delete, a stored Open States row outside the
+ * plan, or a plan Open States row not stored), and an added row of a person who already holds LegiScan rows in it.
+ * Pure. Never deletes, never overwrites.
+ */
+export interface AddOnlyInput extends MergeInput {
+  /** The named people's rows from the session's LegiScan dataset; ids unique and not row ids of the database. */
+  addRows: LsVoteRow[];
+  /** Ids of the rows earlier runs deleted (their rollback files). They are in `lsVotes` too. */
+  priorDeleted: Set<string>;
+  /** Open States rows the database holds for the session now (`${externalVoteId}|${politicianId}`). */
+  osStoredKeys: Set<string>;
+}
+export interface AddOnlyPlan {
+  adds: LsVoteRow[];
+  /** Added rows not written: Open States holds the member's vote on the paired roll call. */
+  replacedByOs: LsVoteRow[];
+  perPerson: Map<string, { adds: number; replacedByOs: number; onPaired: number }>;
+  counts: { addRows: number; adds: number; addsOnPaired: number; replacedByOs: number; pairedExact: number; heldBack: number; lsKeptNow: number };
+}
+export function planAddOnly(inp: AddOnlyInput): AddOnlyPlan {
+  const { addRows, priorDeleted, osStoredKeys, ...merge } = inp;
+  const held = new Set(merge.lsVotes.map((r) => r.id));
+  const named = new Set(addRows.map((r) => r.politicianId));
+  const already = merge.lsVotes.filter((r) => named.has(r.politicianId));
+  if (already.length) throw new Error(`add-only: ${new Set(already.map((r) => r.politicianId)).size} named person(s) already hold LegiScan rows in the session (e.g. ${already[0].politicianId}); add-only is for people linked after the merge`);
+  const addIds = new Set(addRows.map((r) => r.id));
+  if (addIds.size !== addRows.length || addRows.some((r) => held.has(r.id))) throw new Error('add-only: an added row id is repeated or is a row id of the session');
+  const keys = new Set(addRows.map((r) => `${r.externalVoteId}|${r.politicianId}`));
+  if (keys.size !== addRows.length) throw new Error('add-only: a person has two added rows on one roll call');
+
+  // The merge as it ran (re-planned): it must be complete, and the Open States rows it writes must be the stored ones.
+  const fullBase = planMerge(merge);
+  const base = rebaseOnPriorDeletes(fullBase, priorDeleted);
+  const left = base.lsDeletes.length + base.lsCopyDeletes.length + base.osCopyDeletes.length;
+  if (left) throw new Error(`add-only: the merge of this session is not complete (${left} row(s) still to delete); run openstates-merge.ts first`);
+  const planned = new Set(base.osWrites.map((w) => `${w.vote.externalVoteId}|${w.vote.politicianId}`));
+  const notStored = [...planned].filter((k) => !osStoredKeys.has(k));
+  const notPlanned = [...osStoredKeys].filter((k) => !planned.has(k));
+  if (notStored.length || notPlanned.length) {
+    throw new Error(`add-only: the stored Open States rows are not the merge's (${notStored.length} planned but not stored, e.g. ${notStored[0] ?? '-'}; ${notPlanned.length} stored but not planned, e.g. ${notPlanned[0] ?? '-'})`);
+  }
+
+  // The merge with the named people's rows added. Every decision on the rows already held must be unchanged.
+  const withAdds = planMerge({ ...merge, lsVotes: [...merge.lsVotes, ...addRows] });
+  const sameSet = (a: Iterable<string>, b: Iterable<string>) => { const x = new Set(a), y = new Set(b); return x.size === y.size && [...x].every((k) => y.has(k)); };
+  const changed: string[] = [];
+  if (!sameSet(withAdds.lsDeletes.filter((id) => !addIds.has(id)), fullBase.lsDeletes)) changed.push('LegiScan rows deleted');
+  if (!sameSet(withAdds.lsCopyDeletes.filter((id) => !addIds.has(id)), fullBase.lsCopyDeletes)) changed.push('copy rows deleted');
+  if (!sameSet(withAdds.heldBackOsRollCalls, fullBase.heldBackOsRollCalls)) changed.push('Open States roll calls held back');
+  if (!sameSet(withAdds.osWrites.map((w) => `${w.vote.externalVoteId}|${w.vote.politicianId}`), planned)) changed.push('Open States rows written');
+  // A flagged pair is listed against its nearest LegiScan candidate; only the Open States side is a decision (held back).
+  const flagKey = (f: Flagged) => `${f.kind}|${f.os}`;
+  if (!sameSet(withAdds.flagged.map(flagKey), fullBase.flagged.map(flagKey))) changed.push('flagged roll calls');
+  // Every pair the merge made stays, with the same partner. A new pair (an Open States roll call the merge wrote whole now
+  // meets a LegiScan roll call only the added rows hold) changes nothing held: those added rows are simply not written.
+  const pairsNow = new Map(withAdds.pairs);
+  if (fullBase.pairs.some(([os, ls]) => pairsNow.get(os) !== ls)) changed.push('roll calls paired');
+  if (changed.length) throw new Error(`add-only: the added rows change the merge's decisions on rows already held (${changed.join(', ')}); not an add-only case`);
+  if (withAdds.lsCopyDeletes.some((id) => addIds.has(id))) throw new Error('add-only: an added row is on a roll call roll-call-copies.tsv lists as a copy');
+
+  const deletedWith = new Set(withAdds.lsDeletes);
+  const pairedLs = new Set(withAdds.pairs.map(([, ls]) => ls));
+  const adds: LsVoteRow[] = [], replacedByOs: LsVoteRow[] = [];
+  const perPerson = new Map<string, { adds: number; replacedByOs: number; onPaired: number }>();
+  let addsOnPaired = 0;
+  for (const r of addRows) {
+    const t = perPerson.get(r.politicianId) ?? { adds: 0, replacedByOs: 0, onPaired: 0 };
+    if (deletedWith.has(r.id)) { replacedByOs.push(r); t.replacedByOs++; } else {
+      adds.push(r); t.adds++;
+      if (pairedLs.has(r.externalVoteId)) { t.onPaired++; addsOnPaired++; }
+    }
+    perPerson.set(r.politicianId, t);
+  }
+  return {
+    adds, replacedByOs, perPerson,
+    counts: { addRows: addRows.length, adds: adds.length, addsOnPaired, replacedByOs: replacedByOs.length, pairedExact: fullBase.counts.pairedExact,
+      heldBack: fullBase.heldBackOsRollCalls.length, lsKeptNow: base.counts.lsKept },
   };
 }
 

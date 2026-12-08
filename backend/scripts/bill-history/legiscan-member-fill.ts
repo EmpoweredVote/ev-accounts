@@ -87,7 +87,11 @@ async function main(): Promise<number> {
     const list = FROM_DISK ? [] : await datasetList();
     let failed = false;
     for (const sid of SESSIONS) {
-      if (handed.has(sid)) { console.error(`refused: session ${sid} is handed to Open States (crosswalk)`); return 1; }
+      if (handed.has(sid)) {
+        console.error(`refused: session ${sid} is handed to Open States (crosswalk). If it is merged (openstates+legiscan), ` +
+          'fill newly linked people with openstates-merge.ts --add-only (ADR 0010 § 3a item 5)');
+        return 1;
+      }
       const s = await client.query(
         `SELECT id::text AS id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'`,
         [jurisdiction, String(sid)]);
