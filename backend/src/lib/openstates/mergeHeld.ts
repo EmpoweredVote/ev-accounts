@@ -42,11 +42,17 @@ export interface LsVoteRow {
  * Per-state spelling of a bill number before billKey (ADR 0010 § 2: an alias enters only when proven one to one; the
  * planner refuses a run where it is not). NV: a bill carried over from the previous session is `AB 160-82` in Open
  * States and `AB160A` in LegiScan (46 in the 2025 session, 7 in 2023; measured 2026-12-07, task 35 item 2).
+ * CO: Open States puts the session's two-digit year in every number (`HB 25-1031`), LegiScan does not (`HB1031`);
+ * Colorado numbers each bill once a year, so dropping the year pairs one to one (2025: 733 = 733, bill-history 4.x CO).
  */
 export function aliasNumber(state: string, number: string): string {
   if (state === 'NV') {
     const m = number.toUpperCase().replace(/\s+/g, '').match(/^([A-Z]+)(\d+)-\d+$/);
     if (m) return `${m[1]}${m[2]}A`;
+  }
+  if (state === 'CO') {
+    const m = number.toUpperCase().replace(/\s+/g, '').match(/^([A-Z]+)\d{2}-(\d+)$/);
+    if (m) return `${m[1]}${m[2]}`;
   }
   return number;
 }

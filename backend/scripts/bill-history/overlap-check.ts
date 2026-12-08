@@ -39,6 +39,7 @@ import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { billKey as sharedBillKey } from '../../src/lib/legiscanSeatCheck.js';
+import { aliasNumber } from '../../src/lib/openstates/mergeHeld.js';
 import type { BillPlan, VotePlan } from '../../src/lib/openstates/billHistory.js';
 import { coarse, groupRollCalls as group, pairRollCalls, type Chamber, type PairPass, type RollCall } from '../../src/lib/openstates/rollCallPairing.js';
 
@@ -103,7 +104,8 @@ if (lsEmit) {
 // --- Roll calls on each side.
 // Shared key: drops spaces and punctuation and a number's leading zeros (LegiScan writes IN Senate bills "SB0465",
 // Open States "SB 465"; measured on IN 2025, where the old space-only key left 781 bills unpaired).
-const billKey = sharedBillKey;
+// Then the state's alias (mergeHeld.aliasNumber): CO's Open States numbers carry the year ("HB 25-1031" = "HB1031").
+const billKey = (n: string) => sharedBillKey(aliasNumber(state!, n));
 const lsDataset = arg('--legiscan-dataset');
 function lsChamber(externalVoteId: string, question: string): { chamber: Chamber; from: 'dataset' | 'question' | 'none' } {
   const id = externalVoteId.replace(/^legiscan-/, '');

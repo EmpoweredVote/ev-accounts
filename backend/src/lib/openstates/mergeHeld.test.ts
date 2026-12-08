@@ -23,6 +23,14 @@ describe('aliasNumber', () => {
     expect(aliasNumber('NV', 'AB 160')).toBe('AB 160');
     expect(aliasNumber('OH', 'AB 160-82')).toBe('AB 160-82');
   });
+
+  it('drops the two-digit year Colorado puts in an Open States bill number, and nothing else', () => {
+    expect(mergeBillKey('CO', 'HB 25-1031')).toBe(mergeBillKey('CO', 'HB1031'));
+    expect(mergeBillKey('CO', 'SB 25-003')).toBe(mergeBillKey('CO', 'SB3'));
+    expect(mergeBillKey('CO', 'HJR 25-1001')).toBe(mergeBillKey('CO', 'HJR1001'));
+    expect(aliasNumber('CO', 'HB1031')).toBe('HB1031');
+    expect(aliasNumber('WA', 'HB 25-1031')).toBe('HB 25-1031');
+  });
 });
 
 describe('planMerge', () => {

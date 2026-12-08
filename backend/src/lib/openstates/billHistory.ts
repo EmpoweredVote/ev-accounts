@@ -325,9 +325,17 @@ export function pgArray(v: string | null): string[] {
  * committee 20 voters or fewer, the Senate floor 21–40 (35 seats), the House floor 66 or more (70 seats), nothing
  * between. 2018 files every roll call under the whole legislature. convert.py places none of these (sd_record_is_the_floor);
  * the database keeps them all, labelled (task 4.x SD, Chris 2026-12-07).
+ *
+ * Colorado (measured 2026-12-07 on the 2026-11 dump, 2017A–2025B): a committee 18 voters or fewer, the Senate floor
+ * 34–35 (35 seats), the House floor 63–65 (65 seats), nothing between. `sizeOverLabel`: the dump's chamber is wrong for
+ * many roll calls (2018A: 419 "lower" roll calls list 35 voters, every one a senator, and 254 "upper" list 64–65
+ * representatives; the two voter sets are disjoint. 2019A the same, 2025B 11), so the size decides the chamber and a
+ * committee vote names none (its label cannot be checked). 2017A holds committee votes only, under the whole
+ * legislature. Reported to Open States: task 41 (bill-history 4.x CO, Chris 2026-12-07).
  */
-export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number; lowerMin: number }> = {
+export const SIZE_RULES: Record<string, { committeeMax: number; upperMax: number; lowerMin: number; sizeOverLabel?: boolean }> = {
   SD: { committeeMax: 20, upperMax: 40, lowerMin: 66 },
+  CO: { committeeMax: 20, upperMax: 35, lowerMin: 63, sizeOverLabel: true },
 };
 
 const CHAMBER_WORD: Record<string, string> = { lower: 'House', upper: 'Senate' };
@@ -336,21 +344,24 @@ const CHAMBER_WORD: Record<string, string> = { lower: 'House', upper: 'Senate' }
  * A roll call's chamber and stored question by its state's size rule. A committee vote's question names it
  * ("House Committee: Do Pass", "Committee: Do Pass" for a joint one). A floor vote's question names its chamber
  * ("House: Do Pass"), as LegiScan's do, so the stored row says which chamber voted (legislature-import.ts reads it
- * back with chamberFromQuestion); one with no chamber takes it from its size. Throws on a size between the chambers, or a chamber its size contradicts.
+ * back with chamberFromQuestion); one with no chamber takes it from its size. Throws on a size between the chambers, or a
+ * chamber its size contradicts, unless the state's rule says the size overrules the label (CO): then the size decides
+ * (counted as chamberFromSize) and a committee vote names no chamber.
  */
 export function rollCallBySize(state: string, orgChamber: string | null, voters: number, motion: string):
   { chamber: string | null; question: string; committee: boolean; chamberFromSize: boolean } {
   const rule = SIZE_RULES[state];
   if (!rule) return { chamber: orgChamber, question: motion, committee: false, chamberFromSize: false };
   if (voters <= rule.committeeMax) {
-    return { chamber: orgChamber, question: `${orgChamber ? `${CHAMBER_WORD[orgChamber]} ` : ''}Committee: ${motion}`, committee: true, chamberFromSize: false };
+    const c = rule.sizeOverLabel ? null : orgChamber;
+    return { chamber: c, question: `${c ? `${CHAMBER_WORD[c]} ` : ''}Committee: ${motion}`, committee: true, chamberFromSize: false };
   }
   if (voters > rule.upperMax && voters < rule.lowerMin) {
     throw new Error(`${state}: a roll call with ${voters} voters is between the Senate (≤ ${rule.upperMax}) and the House (≥ ${rule.lowerMin}): no rule places it`);
   }
   const sized = voters <= rule.upperMax ? 'upper' : 'lower';
-  if (orgChamber && orgChamber !== sized) throw new Error(`${state}: a ${orgChamber} roll call with ${voters} voters: its size says ${sized}`);
-  return { chamber: sized, question: `${CHAMBER_WORD[sized]}: ${motion}`, committee: false, chamberFromSize: !orgChamber };
+  if (orgChamber && orgChamber !== sized && !rule.sizeOverLabel) throw new Error(`${state}: a ${orgChamber} roll call with ${voters} voters: its size says ${sized}`);
+  return { chamber: sized, question: `${CHAMBER_WORD[sized]}: ${motion}`, committee: false, chamberFromSize: orgChamber !== sized };
 }
 
 const resultLabel = (r: string | null) => (r === 'pass' ? 'passed' : r === 'fail' ? 'failed' : r ?? '');
@@ -381,8 +392,16 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   for (const identifier of wanted) {
     const cw = crosswalk.find((r) => r.state === state && r.identifier === identifier);
     if (!cw) throw new Error(`${state} ${identifier}: no row in the session crosswalk. Add a reviewed row first (ADR 0010 § 2).`);
-    const ds = dumpSessions.get(identifier);
-    if (!ds) throw new Error(`${state} ${identifier}: not in the extract (${extractDir})`);
+    const dumped = dumpSessions.get(identifier);
+    if (!dumped) throw new Error(`${state} ${identifier}: not in the extract (${extractDir})`);
+    // A reviewed correction of a date the dump has wrong (crosswalk [date-fix …]): only while the dump still says the old date.
+    const ds = { ...dumped };
+    for (const f of cw.dateFixes) {
+      if (day(dumped[f.field]) !== f.from) {
+        throw new Error(`${state} ${identifier}: the crosswalk's date-fix expects ${f.field} ${f.from}, the dump says ${dumped[f.field]}. Re-check the row.`);
+      }
+      ds[f.field] = f.to;
+    }
     const dumpClass = ds.classification === 'special' ? 'special' : 'primary'; // older sessions carry an empty class
     if (year(ds.start_date) !== cw.startYear || year(ds.end_date) !== cw.endYear || dumpClass !== cw.classification) {
       throw new Error(
@@ -400,8 +419,9 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         `${cw.legiscanSessionId}. The swap migration (delete the LegiScan rows) comes first (ADR 0010 § 3).`,
       );
     }
-    // A special session the dump gives no class (read as primary, as the crosswalk row must say: SD 2025s) is named by the dump's own name.
-    const name = cw.classification === 'special' || /\bspecial\b/i.test(ds.name ?? '')
+    // A special session the dump gives no class (read as primary, as the crosswalk row must say: SD 2025s; Colorado calls
+    // one an "Extraordinary Session": CO 2020B) is named by the dump's own name.
+    const name = cw.classification === 'special' || /\b(special|extraordinary)\b/i.test(ds.name ?? '')
       ? `${identifier} ${STATE_NAMES[state]} Special Session`
       : cw.startYear === cw.endYear
         ? `${cw.startYear} ${STATE_NAMES[state]} Regular Session`
@@ -516,7 +536,15 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     }
     else seenRows.votes.add(r.id!);
   }
-  // A state's size rule (SD): by every voter the dump lists, held or not.
+  // A corrected session date (crosswalk [date-fix …]) must still hold every one of the session's roll calls.
+  for (const e of events.values()) {
+    const s = e.plan.session!;
+    const fixed = crosswalk.find((r) => r.state === state && r.identifier === e.plan.identifier)?.dateFixes.length;
+    if (fixed && e.date && ((s.startDate && e.date < s.startDate) || (s.endDate && e.date > s.endDate))) {
+      throw new Error(`${state} ${e.plan.identifier}: a roll call of ${e.date} is outside the corrected session dates ${s.startDate}..${s.endDate}. Re-check the date-fix.`);
+    }
+  }
+  // A state's size rule (SD, CO): by every voter the dump lists, held or not.
   if (SIZE_RULES[state]) {
     for (const [id, e] of events) {
       const r = rollCallBySize(state, e.chamber, voters.get(id) ?? 0, e.motion);

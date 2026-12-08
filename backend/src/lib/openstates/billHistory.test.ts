@@ -319,6 +319,15 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(() => rollCallBySize('SD', 'lower', 35, 'Do Pass')).toThrow(/size says upper/);
     expect(() => rollCallBySize('SD', 'upper', 70, 'Do Pass')).toThrow(/size says lower/);
   });
+  it('CO: the size overrules the label (2018A/2019A/2025B file roll calls under the wrong chamber); a committee vote names no chamber', () => {
+    expect(rollCallBySize('CO', 'lower', 35, 'Third Reading')).toEqual({ chamber: 'upper', question: 'Senate: Third Reading', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('CO', 'upper', 65, 'Third Reading')).toEqual({ chamber: 'lower', question: 'House: Third Reading', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('CO', 'upper', 34, 'Third Reading')).toEqual({ chamber: 'upper', question: 'Senate: Third Reading', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('CO', 'lower', 63, 'Third Reading')).toEqual({ chamber: 'lower', question: 'House: Third Reading', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('CO', null, 13, 'Refer to Appropriations')).toEqual({ chamber: null, question: 'Committee: Refer to Appropriations', committee: true, chamberFromSize: false });
+    expect(rollCallBySize('CO', 'lower', 11, 'Refer to Appropriations')).toEqual({ chamber: null, question: 'Committee: Refer to Appropriations', committee: true, chamberFromSize: false });
+    expect(() => rollCallBySize('CO', 'lower', 50, 'Third Reading')).toThrow(/between/);
+  });
   it('the planner applies it by every voter the dump lists, held or not (the fixture roll call has 5 voters)', async () => {
     const cw = parseCrosswalk([HEADER, 'SD\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t'].join('\n'));
     const [sd] = await planOpenStatesImport({ state: 'SD', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: cw, query: fakeQuery([]).query });
@@ -343,6 +352,50 @@ describe('session name', () => {
     expect(p.session!.name).toBe('2019-2020 Washington Special Session');
     const [q] = await planOpenStatesImport({ state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
     expect(q.session!.name).toBe('2019-2020 Washington Regular Session');
+  });
+
+  it('names an "Extraordinary Session" the dump gives no class as a special session (CO 2020B)', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-extra-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const ls = path.join(dir, 'legislativesession.tsv');
+    const before = fs.readFileSync(ls, 'utf8');
+    const after = before.replace('\t2019-2020\t2019-2020 Regular Session\t', '\t2019-2020\t2020 First Extraordinary Session\t');
+    expect(after).not.toBe(before); // the tamper applied
+    fs.writeFileSync(ls, after);
+    const [p] = await planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
+    expect(p.session!.name).toBe('2019-2020 Washington Special Session');
+  });
+});
+
+/** A reviewed correction of a session date the dump has wrong (CO 2021A: end 2022-06-08, every vote in 2021). */
+describe('crosswalk date-fix', () => {
+  const fixRow = (fix: string, years = '2019\t2019') => parseCrosswalk([HEADER, `WA\t2019-2020\tprimary\t${years}\tnone\topenstates\tdump typo ${fix}`].join('\n'));
+  const plan = (cw: ReturnType<typeof parseCrosswalk>) =>
+    planOpenStatesImport({ state: 'WA', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: cw, query: fakeQuery().query });
+
+  it('parses the token and refuses a malformed one', () => {
+    const [r] = fixRow('[date-fix end_date 2020-03-12 -> 2019-06-30 source https://example.org/a]');
+    expect(r.dateFixes).toEqual([{ field: 'end_date', from: '2020-03-12', to: '2019-06-30', source: 'https://example.org/a' }]);
+    expect(() => fixRow('[date-fix end_date 2020-03-12 -> 2019-06-30]')).toThrow(/date-fix/);
+    expect(() => fixRow('[date-fix stop_date 2020-03-12 -> 2019-06-30 source https://x]')).toThrow(/date-fix/);
+    expect(parseCrosswalk(CROSSWALK)[0].dateFixes).toEqual([]);
+  });
+
+  it('applies the corrected date: the years checked, the dates stored and the name follow it', async () => {
+    const [p] = await plan(fixRow('[date-fix end_date 2020-03-12 -> 2019-06-30 source https://example.org/a]'));
+    expect(p.session!.endDate).toBe('2019-06-30');
+    expect(p.session!.startDate).toBe('2019-01-14');
+    expect(p.session!.name).toBe('2019 Washington Regular Session');
+    // Without the fix the same row is refused: the dump says 2020.
+    await expect(plan(fixRow(''))).rejects.toThrow(/Fix the crosswalk row/);
+  });
+
+  it('refuses a fix whose old date is no longer the dump\'s (a later dump changed it)', async () => {
+    await expect(plan(fixRow('[date-fix end_date 2020-03-13 -> 2019-06-30 source https://example.org/a]'))).rejects.toThrow(/date-fix.*2020-03-12/);
+  });
+
+  it('refuses a corrected range that leaves out one of the session\'s roll calls (the fixture plans one, of 2019-03-01)', async () => {
+    await expect(plan(fixRow('[date-fix end_date 2020-03-12 -> 2019-02-28 source https://example.org/a]'))).rejects.toThrow(/outside/);
   });
 });
 

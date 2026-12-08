@@ -34,6 +34,30 @@ export interface CrosswalkRow {
   legiscanSessionId: number | null;
   heldBy: HeldBy;
   note: string;
+  /**
+   * Reviewed corrections of a session date the dump has wrong, written in the note as
+   * `[date-fix end_date <dump's date> -> <right date> source <url>]` (CO 2021A: end 2022-06-08 for 2021-06-08). The
+   * importer refuses a fix whose old date is no longer the dump's, and a corrected range that leaves out a roll call.
+   */
+  dateFixes: DateFix[];
+}
+
+export interface DateFix { field: 'start_date' | 'end_date'; from: string; to: string; source: string }
+
+const DATE_FIX = /\[date-fix ([^\]]*)\]/g;
+const DATE_FIX_BODY = /^(start_date|end_date) (\d{4}-\d{2}-\d{2}) -> (\d{4}-\d{2}-\d{2}) source (https?:\/\/\S+)$/;
+
+/** The `[date-fix …]` tokens of a note; throws on a malformed one, or two for one field. */
+export function parseDateFixes(note: string, where: string): DateFix[] {
+  const out: DateFix[] = [];
+  for (const m of note.matchAll(DATE_FIX)) {
+    const b = m[1].trim().match(DATE_FIX_BODY);
+    if (!b) throw new Error(`${where}: malformed [date-fix …]; write [date-fix end_date YYYY-MM-DD -> YYYY-MM-DD source <url>]`);
+    if (out.some((f) => f.field === b[1])) throw new Error(`${where}: two date-fix tokens for ${b[1]}`);
+    out.push({ field: b[1] as DateFix['field'], from: b[2], to: b[3], source: b[4] });
+  }
+  if (!out.length && note.includes('[date-fix')) throw new Error(`${where}: malformed [date-fix …]`);
+  return out;
 }
 
 const HEADER = ['state', 'openstates_identifier', 'classification', 'start_year', 'end_year', 'legiscan_session_id', 'held_by', 'note'];
@@ -75,7 +99,7 @@ export function parseCrosswalk(text: string): CrosswalkRow[] {
     }
     rows.push({
       state, identifier, classification: cls, startYear: Number(sy), endYear: Number(ey),
-      legiscanSessionId, heldBy, note,
+      legiscanSessionId, heldBy, note, dateFixes: parseDateFixes(note, where),
     });
   }
   return rows;
