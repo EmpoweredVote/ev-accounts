@@ -307,8 +307,11 @@ importer already applies (`CARRY_OVER_STATES`, Chris 2026-12-07). Decided overni
   States row. A member the earlier listing lacks keeps the row, so nothing is lost by construction.
 - **Clean-up** (`scripts/bill-history/legiscan-carry-over-cleanup.ts`, rollback file, one transaction): 6,939 member
   votes on 1,225 roll calls. Two roll calls are kept (SB416 2025-02-10 and SB263 2025-01-28: LegiScan's 2026 listing
-  has one member voting no where the 2025 listing has that member absent or voting yes; not yet checked against the
-  committee reports).
+  has one member voting no where the 2025 listing has that member absent or voting yes). Settled 2026-12-08 (task 51)
+  on the record (archive.org copies of the measure status page and the committee report's Record of Votes): Sen.
+  Brenton Awa voted no on both, and on HB235 2025-04-01 JDC too. `CA_0597` corrects the three 2025 LegiScan roll calls
+  (old values in its header); the two 2026 copies, now repeats under the rule, were then removed by the clean-up
+  (10 member votes, rollback file).
 - **The weekly job** leaves the same votes out (`importer.ts` `carryOverFilterFor`, reading the previous session by
   `session_id`), so the delete stays done. `ops.job_run_log` counts them as `carry_repeats_skipped`.
 - **Other states:** none shows the pattern (2026-12-08). AZ, FL, IN, KY, MO, UT, VA read from the datasets on disk;
