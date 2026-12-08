@@ -1,5 +1,13 @@
 -- CA_0606_ca_former_legislators_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 UTC.
+-- APPLIED to prod 2026-12-08 ~08:00 UTC under Chris's overnight blanket yes (gate passed: 24 rows; read back 24 manual).
+-- Fill then applied: openstates-import.ts CA --only-people (these 24 + Ben Allen, already held, for the new "Allen"
+-- label route), sessions 20172018, 20192020, 20212022 and the three specials, routes 67/ca-routes-task67.json
+-- (= 61/ca-routes-task61.json + 20,473 votes and 986 sponsorships of the name_overrides.json entries "Fong", "Allen",
+-- "Kamlager-Dove"). New member votes 102,414 / 72,294 / 67,599 / 32 / 36 / 20 = 242,395; new cosponsorships 14,506;
+-- primary sponsor set on 2,304 bills. Every session read back equal to the full plan; per person and session (82 pairs)
+-- equal to the plan. OLD VALUES: the 2,304 bills' sponsor_id was NULL before (snapshot of all 16,219 bills compared
+-- before/after; no other bill changed); list in .planning/research/bill-history/67/task67-sponsor-rollback.jsonl.
 --
 -- =============================================================================
 -- CA_0606: trusted Open States ids for 24 former California legislators who now hold another office we track
