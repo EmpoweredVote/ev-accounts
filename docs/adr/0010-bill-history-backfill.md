@@ -33,6 +33,14 @@ status: accepted
 > never loses data we hold" (2026-12-05) still stands. See § 3a. Details decided the same day (Chris: keep the LegiScan
 > bill rows and their tags; the proposals otherwise as written).
 
+> **Amended 2026-12-07 (Chris Andrews, task 4.x SD 2018–2020): a dump vote with no person id may link through the
+> legislature's own member list for the session.** Open States' South Dakota votes of 2018–2020 mostly carry a printed
+> label and no person id (66,879 votes). Such a vote links when the legislature's machine-readable member list for that
+> session names exactly one member by that label, and that member's name and district fit exactly one Open States
+> person. Then the trusted id map decides, as for every row. Any legislature that publishes such a list may use it;
+> South Dakota is first. See § 5, "A vote with no person id". Options and measurements:
+> `.planning/research/bill-history/4-sd/sd-2018-2020-measure/adr-0010-amendment-options.md` (local planning folder).
+
 # Bill history from Open States: where it lives and how it meets LegiScan
 
 Season 3 research needs each sitting state legislator's record for as long as they have served. The
@@ -367,8 +375,38 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   database importers do not use it, with one bounded exception (task 5.b, § 4 "Loading a legislature's roll
   calls"): a legislature's printed label may reach an Open States person through a hand-checked override, Open
   States' own link, the roster rule, or a bridge the roster rule confirms, each with a seating membership and no
-  other label giving that person. From the
+  other label giving that person. A second bounded exception: a dump vote with no person id, through the
+  legislature's own member list (below). From the
   Open States id on, the trusted id map is the only link, as for every other row.
+- **A vote with no person id (amended 2026-12-07, Chris Andrews).** Open States' dump vote that carries a printed
+  label and no person id is read as tied to a person only through the legislature's own machine-readable member
+  list for that session (South Dakota: `sdlegislature.gov/api/SessionMembers/Session/<id>`). Any legislature whose
+  per-session list prints the same label its roll calls print may use it; a state is added by naming its list in
+  `convert.py`. The rules live in `convert.py --override-routes`, which writes each such row with `by:
+  "official_list"`; the importer applies them as it applies `name_overrides.json` (no rule is copied into the
+  importer). A row is linked only when all of these hold:
+  1. **One list row.** The label equals the printed label (`UniqueName`) of exactly one row of the list, in the
+     roll call's chamber when the chamber is known (when it is not, as for South Dakota's 2018 committee votes, in
+     the whole list). When no row prints the label and the label reads `Surname (First)` (Open States adds a first
+     name the list leaves out: `Otten (Ernie)` for the list's `Otten`), the row is found by last name and first
+     name, letters only, exactly one row in the chamber. The routes file records which of the two matched.
+  2. **One Open States person.** That row's first and last name (letters only) fit exactly one Open States person,
+     and the row's district is one Open States gives that person in some membership. The chamber comes from the
+     list, not from Open States' memberships (wrong for South Dakota: openstates/people#4346). Two Open States
+     records for one member (South Dakota holds eight such pairs) fit twice and are refused; a hand-checked
+     `name_overrides.json` entry may still settle them.
+  3. **No shared person.** No other label of the session gives the same person by this rule.
+  4. **Hand-checked entries first.** A row `name_overrides.json` already moves keeps that entry's person; the list
+     never overrides it. A disagreement between the two is printed.
+  5. **The same bytes.** The routes file records each list's address, path and sha256; the importer re-reads the
+     file and refuses the routes when a list is missing or its bytes changed.
+  6. **Votes only.** Sponsorships with no person id are not linked this way.
+- **Controls for these links (ruled 2026-12-07).** Each `--override-routes` run prints, per linked label, Open
+  States' own link of the same label in other sessions; a difference is printed for a person to read, not refused
+  (South Dakota's "Nelson" is Stace Nelson in 2017–2019 and Kameron or Lauren Nelson later: the list is right, a
+  bridge would not be). Before a session's `--apply`: the unit tests for every refusal above, watched failing first;
+  the legislature's own per-member floor votes for the session (the floor-vote supplement) run through the gate of
+  § 4 with these links, with a member-swap tamper that must stop it; and a dry run per session.
 - **A record follows the official** (Chris, 2026-12-05). A former legislator who now holds another
   elected office we track (a statewide office, Congress, a county or city seat) is held: give them a
   trusted `openstates` id and, for a LegiScan session, a trusted `legiscan` id, and load their rows. A
@@ -381,7 +419,8 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   them, with or without a printed name. This includes:
   - a former member with no politician row;
   - a person whose Open States id is only in a `name` row of the map;
-  - a vote Open States left without a person id (about 5.2M member votes from 2009 on).
+  - a vote Open States left without a person id (about 5.2M member votes from 2009 on), unless the
+    legislature's member list links it (above).
 
   The bill itself is still stored. A primary sponsor we do not hold leaves `sponsor_id` null.
 - Skipping is safe to undo. The dump keeps every person id. If a politician row and a trusted id are
