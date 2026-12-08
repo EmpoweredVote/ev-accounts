@@ -589,6 +589,27 @@ describe('crosswalk date-fix', () => {
     await expect(plan(fixRow('[date-fix end_date 2020-03-13 -> 2019-06-30 source https://example.org/a]'))).rejects.toThrow(/date-fix.*2020-03-12/);
   });
 
+  // Missouri 2018 (bill-history 4.x MO, 2026-12-08): the dump gives the session no end date at all.
+  it('fixes a date the dump leaves empty (`none`), and refuses `none` once the dump has a date', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-nodate-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const ls = path.join(dir, 'legislativesession.tsv');
+    const before = fs.readFileSync(ls, 'utf8');
+    const after = before.replace('\t2019-01-14\t2020-03-12\t', '\t2019-01-14\t\\N\t');
+    expect(after).not.toBe(before); // the tamper applied
+    fs.writeFileSync(ls, after);
+    const planIn = (d: string, cw: ReturnType<typeof parseCrosswalk>) =>
+      planOpenStatesImport({ state: 'WA', extractDir: d, sessions: ['2019-2020'], crosswalk: cw, query: fakeQuery().query });
+    const [r] = fixRow('[date-fix end_date none -> 2019-06-30 source https://example.org/a]');
+    expect(r.dateFixes).toEqual([{ field: 'end_date', from: 'none', to: '2019-06-30', source: 'https://example.org/a' }]);
+    const [p] = await planIn(dir, [r]);
+    expect(p.session!.endDate).toBe('2019-06-30');
+    expect(p.session!.name).toBe('2019 Washington Regular Session');
+    // Without the fix an empty end date is refused, and `none` is refused where the dump holds a date.
+    await expect(planIn(dir, fixRow(''))).rejects.toThrow(/Fix the crosswalk row/);
+    await expect(plan(fixRow('[date-fix end_date none -> 2019-06-30 source https://example.org/a]'))).rejects.toThrow(/date-fix.*none/);
+  });
+
   it('refuses a corrected range that leaves out one of the session\'s roll calls (the fixture plans one, of 2019-03-01)', async () => {
     await expect(plan(fixRow('[date-fix end_date 2020-03-12 -> 2019-02-28 source https://example.org/a]'))).rejects.toThrow(/outside/);
   });
