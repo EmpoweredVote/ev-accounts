@@ -1,6 +1,8 @@
 -- CA_0646_mo_former_legislators_legiscan_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (bill-history disk-gaps run, W7 MO).
--- STATUS: not applied yet (PR data/mo-disk-fill). Applied before the MO supplement from disk.
+-- APPLIED to prod 2026-12-08 under Chris's blanket permission for the disk-gaps run (apply-migration-file.mjs; 3 inserted).
+-- Then the MO supplement from disk (PR #2059): the ten 2018-2024 sessions' totals rose by 1,501 member votes with these ids
+-- (dry runs before 300,255, after 301,756; all applied, plus 2025S2 1,022).
 --
 -- =============================================================================
 -- CA_0646: LegiScan person ids for three former Missouri senators who now hold an office we track
