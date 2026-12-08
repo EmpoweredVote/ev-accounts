@@ -40,6 +40,33 @@ export interface CrosswalkRow {
    * importer refuses a fix whose old date is no longer the dump's, and a corrected range that leaves out a roll call.
    */
   dateFixes: DateFix[];
+  /**
+   * A reviewed correction of the session's class the dump has wrong, written in the note as
+   * `[class-fix <dump's class> -> <right class> source <url>]` (AZ 55th-2nd-regular, 2022: classed `special`, a regular
+   * session). The right class is the row's own `classification`. The importer refuses a fix whose old class is no longer
+   * the dump's. Null when the note has none.
+   */
+  classFix: ClassFix | null;
+}
+
+export interface ClassFix { from: 'primary' | 'special'; to: 'primary' | 'special'; source: string }
+
+const CLASS_FIX = /\[class-fix ([^\]]*)\]/g;
+const CLASS_FIX_BODY = /^(primary|special) -> (primary|special) source (https?:\/\/\S+)$/;
+
+/** The `[class-fix …]` token of a note; throws on a malformed one, two, a no-op, or one whose result is not `cls`. */
+export function parseClassFix(note: string, cls: string, where: string): ClassFix | null {
+  const all = [...note.matchAll(CLASS_FIX)];
+  if (!all.length) {
+    if (note.includes('[class-fix')) throw new Error(`${where}: malformed [class-fix …]`);
+    return null;
+  }
+  if (all.length > 1) throw new Error(`${where}: two class-fix tokens`);
+  const b = all[0][1].trim().match(CLASS_FIX_BODY);
+  if (!b) throw new Error(`${where}: malformed [class-fix …]; write [class-fix special -> primary source <url>]`);
+  if (b[1] === b[2]) throw new Error(`${where}: a class-fix from ${b[1]} to itself`);
+  if (b[2] !== cls) throw new Error(`${where}: the class-fix gives ${b[2]}, the row's classification is ${cls}`);
+  return { from: b[1] as ClassFix['from'], to: b[2] as ClassFix['to'], source: b[3] };
 }
 
 export interface DateFix { field: 'start_date' | 'end_date'; from: string; to: string; source: string }
@@ -99,7 +126,7 @@ export function parseCrosswalk(text: string): CrosswalkRow[] {
     }
     rows.push({
       state, identifier, classification: cls, startYear: Number(sy), endYear: Number(ey),
-      legiscanSessionId, heldBy, note, dateFixes: parseDateFixes(note, where),
+      legiscanSessionId, heldBy, note, dateFixes: parseDateFixes(note, where), classFix: parseClassFix(note, cls, where),
     });
   }
   return rows;
