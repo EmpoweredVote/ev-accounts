@@ -178,7 +178,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   console.log(`${state} ${identifier} (LegiScan ${lsId}, session ${sessionId}) — ${control ? 'CONTROL' : apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}`);
   console.log(`  dataset ${path.relative(root, ds.sessionDir)} hash ${ds.hash}: ${n(ds.billFiles.length)} bills · ${n(ds.voteFiles.length)} roll calls · people with a trusted id ${n(bridge.size)} (routes ${routed.length}, on two people ${ambiguous.size}) · corrections ${corrections.length}`);
   console.log(`  stored now: ${JSON.stringify(before)}`);
-  console.log(`  bills: LegiScan ${n(c.lsBills)} · paired with a stored bill ${n(plan.matchedBills)} · new (LegiScan only) ${n(plan.newBills.length)} · stored ${n(storedBills.length)}`);
+  console.log(`  bills: LegiScan ${n(c.lsBills)} · paired with a stored bill ${n(plan.matchedBills)} · new (LegiScan only) ${n(plan.newBills.length)} · refused ${plan.refusedBills.length}${plan.refusedBills.length ? ` (${plan.refusedBills.map((b) => `${b.number} ${b.reason}: ${b.stored}`).join(', ')})` : ''} · stored ${n(storedBills.length)}`);
   console.log(`  sponsors: fill ${plan.sponsors.sponsorFills.length} (refused, already a cosponsor ${plan.sponsors.fillRefused.length}) · different, stored kept ${plan.sponsorDiffers.length} · cosponsor links add ${n(plan.sponsors.cosponsorAdds.length)} (held ${n(plan.sponsors.heldCosponsor.length)}, the lead ${plan.sponsors.leadNotCosponsor.length}) + new bills' own`);
   console.log(`  roll calls with a held voter: LegiScan ${n(c.lsRollCalls)} · stored (other sources) ${n(c.baseRollCalls)} · ${JSON.stringify(c.byDecision)}`);
   console.log(`  member votes: candidates ${n(c.lsVotes)} → add ${n(c.adds)} (whole roll calls ${n(c.addsWhole)}, members missing from a paired roll call ${n(c.addsOnPaired)}) · Open States holds ${n(c.osHolds)} · on refused roll calls ${n(c.refusedVotes)} · already held ${n(c.held)} · carry-over repeats ${n(c.carryRepeat)}`);
@@ -294,7 +294,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const refused = [...plan.rollCalls].filter(([, d]) => d.decision !== 'write' && d.decision !== 'supplement').map(([id, d]) => ({ id, ...d }));
   const report = {
     state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, before, counts: c,
-    bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
+    bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, refusedBills: plan.refusedBills, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
     refusedRollCalls: refused, disagreements: plan.disagreements, storedLsNotPlanned: plan.storedLsNotPlanned, skippedPeople: leads,
     added: apply ? {
       bills: rows.bills.map((b) => ({ id: b.id, external_id: b.externalId })), sponsorFills: rows.sponsorFills.map(([id, p]) => ({ id, old: null, new: p })),
