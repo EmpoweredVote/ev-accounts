@@ -457,14 +457,17 @@ refuses, no swap.** No LegiScan API call and no counted download.
   bills more (AB 873–1073 and the rest). Florida (disk-gaps run, 2026-12-08): LegiScan files a Senate committee's
   proposed bill that was never filed as an SB under the SB's number (`S7104` = SPB 7104 in 2019, `S7022` = SPB 7022 in 2018);
   where the session holds `SPB <n>` and no `SB <n>`, that LegiScan bill is refused (`spb_shadow`, listed), and the session is
-  refused if it carries a roll call. A null stored sponsor is filled and missing cosponsor links added
+  refused if it carries a roll call. Pennsylvania (disk-gaps run, 2026-12-08): LegiScan holds `HR2332` (2019-2020) with no
+  history and the title and sponsors of HB 2332; a LegiScan-only bill with no history whose title is that of a paired bill of
+  the same number is refused (`type_shadow`, listed). A null stored sponsor is filled and missing cosponsor links added
   (`planAddOnlySponsors`: a fill whose person is already a cosponsor is refused, listed); a different sponsor is kept.
 - **Write:** one transaction per session, `ON CONFLICT DO NOTHING` with every statement's row count checked, read back by
   `session_id` before COMMIT and after. Never deletes, never updates anything but a NULL `sponsor_id`. The `--out` file,
   written first, lists every inserted row's id: the rollback is a keyed delete. `--apply` needs the crosswalk row
   `openstates+legiscan` naming the LegiScan session (the state's PR sets it) and an Open States session row. Refused: a
   session the weekly job owns (a `legiscan_dataset_state` row, or one of its two newest regular sessions in the saved list),
-  a folder whose hash differs from the saved list, a dataset whose years differ from the crosswalk row.
+  a folder whose hash differs from the saved list, a dataset whose years differ from the crosswalk row (a special's may lie
+  inside them: PA 2023-2024S1 is LegiScan 2045, 2023-2023, while the row keeps the dump's 2023-2024; `datasetYearsFit`).
 - **After a supplement** the session row is still Open States' (`openstates:<identifier>`), unlike a merged one. The Open
   States importer skips it (held by `openstates+legiscan`). `openstates-merge.ts --add-only` refuses it: "the original
   LegiScan rows" are the dataset itself, so the add-only for people linked later is a **re-run of the supplement**, which

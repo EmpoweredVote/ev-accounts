@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { BillPlan, VotePlan } from './billHistory.js';
 import { legiscanCarryKey } from '../legiscan/carryOver.js';
 import { planWeeklyAddOnly } from '../legiscan/addOnly.js';
-import { planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementInput } from './supplementFromDisk.js';
+import { datasetYearsFit, planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementInput } from './supplementFromDisk.js';
 
 // LegiScan side: the disk plan (diskHistory.ts planDiskSession) — bills `legiscan-<id>`, votes `legiscan-<rc>`.
 const lsBill = (id: string, number: string, extra: Partial<BillPlan> = {}): BillPlan => ({
@@ -64,6 +64,20 @@ describe('planSupplement: bills', () => {
       state: 'FL', storedBills: [sBill('b1', 'SPB 7104')], lsBills: [lsBill('9', 'S7104')],
       lsVotes: [lsVote('100', '9', 'S7104', 'A', 'yea', { voteQuestion: 'Senate: Committee' })],
     }))).toThrow(/SPB 7104/);
+  });
+
+  it('a LegiScan bill with no stored twin and no history, titled as a paired bill of the same number, is refused (type_shadow)', () => {
+    // PA 2019-2020: LegiScan holds HR 2332 (no history, no status date) with the title and sponsors of HB 2332, which the
+    // House referred on 2020-03-05; the House has no HR 2332 of that title. Inserting it would be a second row of HB 2332.
+    const t = 'In sales and use tax, further providing for definitions';
+    const p = planSupplement(base({
+      state: 'PA', storedBills: [sBill('b1', 'HB 2332')],
+      lsBills: [lsBill('9', 'HB2332', { title: t, introducedAt: '2020-03-05' }), lsBill('10', 'HR2332', { title: t }),
+        lsBill('11', 'HB2752', { title: 'In fireworks', introducedAt: '2018-11-27' }), lsBill('12', 'HR7', { title: 'Other' })],
+    }));
+    expect(p.refusedBills).toEqual([{ externalId: 'legiscan-10', number: 'HR2332', reason: 'type_shadow', stored: 'HB 2332' }]);
+    expect(p.newBills.map((b) => b.externalId)).toEqual(['legiscan-11', 'legiscan-12']);
+    expect(p.matchedBills).toBe(1);
   });
 
   it('refuses the session when a key is not one to one', () => {
@@ -290,5 +304,18 @@ describe('the weekly add-only planner on a supplemented session (addOnly.ts)', (
       dataset: [rc(100, 9, 'HB1', '2017-03-10'), rc(101, 10, 'HR5', '2017-03-10'), rc(102, 9, 'HB1', '2017-04-20'), rc(103, 10, 'HR5', '2017-04-20')],
     });
     expect(Object.fromEntries(r.decisions.map((d) => [d.id, d.write ? 'write' : d.reason]))).toEqual({ 100: 'held', 101: 'held', 102: 'bill_not_held', 103: 'write' });
+  });
+});
+
+describe('datasetYearsFit', () => {
+  it('a regular dataset must have the crosswalk row\'s years exactly', () => {
+    expect(datasetYearsFit({ year_start: 2017, year_end: 2018 }, { startYear: 2017, endYear: 2018 })).toBe(true);
+    expect(datasetYearsFit({ year_start: 2017, year_end: 2017 }, { startYear: 2017, endYear: 2018 })).toBe(false);
+    expect(datasetYearsFit({ year_start: 2019, year_end: 2020 }, { startYear: 2019, endYear: 2019 })).toBe(false);
+  });
+  it('a special dataset may lie inside the row\'s years (PA 2023-2024S1 = LegiScan 2045, 2023 Special Session #1, sine die 2023)', () => {
+    expect(datasetYearsFit({ year_start: 2023, year_end: 2023, special: 1 }, { startYear: 2023, endYear: 2024 })).toBe(true);
+    expect(datasetYearsFit({ year_start: 2022, year_end: 2023, special: 1 }, { startYear: 2023, endYear: 2024 })).toBe(false);
+    expect(datasetYearsFit({ year_start: 2023, year_end: 2025, special: 1 }, { startYear: 2023, endYear: 2024 })).toBe(false);
   });
 });
