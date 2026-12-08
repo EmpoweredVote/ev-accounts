@@ -339,6 +339,14 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(rollCallBySize('HI', 'lower', 26, 'Third Reading')).toEqual({ chamber: 'lower', question: 'House: Third Reading', committee: false, chamberFromSize: false });
     expect(() => rollCallBySize('HI', 'upper', 51, 'Third Reading')).toThrow(/size says lower/);
   });
+  it('MN: no committee votes; Senate 67 seats, House 134 (2017s1 files its House roll calls under the whole legislature)', () => {
+    expect(rollCallBySize('MN', null, 123, 'H.F. NO. 1')).toEqual({ chamber: 'lower', question: 'House: H.F. NO. 1', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('MN', 'lower', 69, 'Amendment')).toEqual({ chamber: 'lower', question: 'House: Amendment', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('MN', 'upper', 59, 'Adopted')).toEqual({ chamber: 'upper', question: 'Senate: Adopted', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('MN', 'upper', 1, 'Adopted')).toEqual({ chamber: 'upper', question: 'Senate: Adopted', committee: false, chamberFromSize: false });
+    expect(() => rollCallBySize('MN', 'lower', 60, 'Amendment')).toThrow(/size says upper/);
+    expect(() => rollCallBySize('MN', 'upper', 68, 'Adopted')).toThrow(/size says lower/);
+  });
   it('the planner applies it by every voter the dump lists, held or not (the fixture roll call has 5 voters)', async () => {
     const cw = parseCrosswalk([HEADER, 'SD\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t'].join('\n'));
     const [sd] = await planOpenStatesImport({ state: 'SD', extractDir: FIXTURE, sessions: ['2019-2020'], crosswalk: cw, query: fakeQuery([]).query });
