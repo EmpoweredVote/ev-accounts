@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { carryOverVerdict, localDay, pgArray, planOpenStatesImport, regularSessionName, rollCallBySize, specialSessionName, termVerdict, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { carryOverVerdict, localDay, missingSide, pgArray, planOpenStatesImport, regularSessionName, rollCallBySize, specialSessionName, termVerdict, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, TALLY_CHECKED_STATES, type SessionPlan } from './billHistory.js';
 import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, legiscanSessionsMerged, legiscanSessionsMovedWhole, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
@@ -78,7 +78,7 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       rollCallsCommittee: 0,
       rollCallsChamberFromSize: 0,
       rollCallsCarryRepeat: 0,
-      rollCallsBeforeTerm: 0, rollCallsAfterTerm: 0,
+      rollCallsBeforeTerm: 0, rollCallsAfterTerm: 0, rollCallsMissingSide: 0,
     });
     expect(p.unmatched).toEqual([
       { personId: 'ocd-person/X', name: 'Xavier', reason: 'not_held', votes: 1, sponsorships: 2 },
@@ -415,6 +415,15 @@ describe('rollCallBySize (South Dakota: committee votes look like floor votes, 2
     expect(() => rollCallBySize('KS', null, 70, 'Adopted')).toThrow(/between the Senate/);
     expect(() => rollCallBySize('KS', 'lower', 40, 'Adopted')).toThrow(/size says upper/);
     expect(() => rollCallBySize('KS', 'upper', 125, 'Adopted')).toThrow(/size says lower/);
+  });
+
+  it('ID: floor votes only; Senate 35 seats, House 70; 2018-2022 file a roll call under its bill\'s chamber, so the size decides', () => {
+    expect(rollCallBySize('ID', 'lower', 35, 'Read third time in full')).toEqual({ chamber: 'upper', question: 'Senate: Read third time in full', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('ID', 'upper', 70, 'Read third time in full')).toEqual({ chamber: 'lower', question: 'House: Read third time in full', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('ID', null, 35, 'Read third time in full')).toEqual({ chamber: 'upper', question: 'Senate: Read third time in full', committee: false, chamberFromSize: true });
+    expect(rollCallBySize('ID', 'lower', 61, 'passage')).toEqual({ chamber: 'lower', question: 'House: passage', committee: false, chamberFromSize: false });
+    expect(rollCallBySize('ID', 'upper', 34, 'passage')).toEqual({ chamber: 'upper', question: 'Senate: passage', committee: false, chamberFromSize: false });
+    expect(() => rollCallBySize('ID', null, 45, 'passage')).toThrow(/between the Senate/);
   });
 
   it('MN: no committee votes; Senate 67 seats, House 134 (2017s1 files its House roll calls under the whole legislature)', () => {
@@ -890,5 +899,44 @@ describe('planOpenStatesImport: one bill under two bill objects (bill-copies.tsv
     expect(() => parseBillCopies([H, row(), row()].join('\n'))).toThrow(/listed twice/);
     expect(() => parseBillCopies([H, row(), row('SJR 19', 'SJR 20')].join('\n'))).toThrow(/both as a copy and as kept/);
     expect(sourceKey('https://in-proxy.openstates.org//2024/rollcalls/X')).toBe(sourceKey('https://in-proxy.openstates.org/2024/rollcalls/X'));
+  });
+});
+
+/**
+ * A roll call whose listed voters leave out a whole side its own totals count (Idaho, bill-history 4.x ID, 2026-12-08): on
+ * a tie, the dump lists the ayes as "no" and drops the nays (2024 S 1323, Senate veto override, 17-17-1: the 17 "no" voters
+ * are the record's 17 AYES). Its member votes are wrong, so the roll call is left out in TALLY_CHECKED_STATES.
+ */
+describe('missing side (TALLY_CHECKED_STATES)', () => {
+  it('missingSide: a side with a total and no listed voter, when some voter is listed', () => {
+    expect(missingSide({ yes: 17, no: 17 }, { yes: 0, no: 17, listed: 18 })).toBe(true);
+    expect(missingSide({ yes: 3, no: 1 }, { yes: 3, no: 0, listed: 4 })).toBe(true);
+    expect(missingSide({ yes: 36, no: 23 }, { yes: 35, no: 23, listed: 60 })).toBe(false); // off by one: kept
+    expect(missingSide({ yes: 0, no: 0 }, { yes: 0, no: 0, listed: 0 })).toBe(false);      // nothing listed: writes nothing anyway
+    expect(missingSide({ yes: 30, no: 0 }, { yes: 30, no: 0, listed: 30 })).toBe(false);
+  });
+
+  it('leaves the roll call out of a tally-checked state, and only there', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-tally-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const pv = path.join(dir, 'personvote.tsv');
+    const before = fs.readFileSync(pv, 'utf8');
+    const after = before.split('\n').map((l) => (l.includes('\tocd-vote/v1\t') ? l.replace('\tyes\t', '\tno\t') : l)).join('\n');
+    expect(after).not.toBe(before); // the tamper applied: v1 lists no "yes" voter, though its totals count 3
+    fs.writeFileSync(pv, after);
+    const run = async () => only(await planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query }), '2019-2020');
+    const plain = await run();
+    expect(plain.counts.rollCalls).toBe(1);
+    expect(plain.counts.rollCallsMissingSide).toBe(0);
+    TALLY_CHECKED_STATES.add('WA');
+    try {
+      const p = await run();
+      expect(p.counts.rollCalls).toBe(0);
+      expect(p.counts.memberVotes).toBe(0);
+      expect(p.votes).toEqual([]);
+      expect(p.counts.rollCallsMissingSide).toBe(1);
+    } finally {
+      TALLY_CHECKED_STATES.delete('WA');
+    }
   });
 });

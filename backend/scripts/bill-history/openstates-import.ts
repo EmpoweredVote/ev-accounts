@@ -163,6 +163,7 @@ for (const p of plans) {
   if (c.leadsFromRecord) console.log(`  lead sponsor named by the routes file (the legislature's record): ${n(c.leadsFromRecord)} bills`);
   if (c.rollCallsCarryRepeat || c.rollCallsBeforeTerm) console.log(`  carry-over (CARRY_OVER_STATES): first-year roll calls the previous session holds, left out ${n(c.rollCallsCarryRepeat)} · dated before the term, left out ${n(c.rollCallsBeforeTerm)}`);
   if (c.rollCallsAfterTerm) console.log(`  dated after the session ended (TERM_DATED_STATES), left out ${n(c.rollCallsAfterTerm)}`);
+  if (c.rollCallsMissingSide) console.log(`  roll calls whose listed voters leave out a whole side their totals count (TALLY_CHECKED_STATES), left out ${n(c.rollCallsMissingSide)}`);
   if (c.rollCallsCommittee || c.rollCallsChamberFromSize) console.log(`  size rule (SIZE_RULES): committee roll calls ${n(c.rollCallsCommittee)} · floor roll calls given a chamber by size ${n(c.rollCallsChamberFromSize)}`);
   const x = cc.get(p.identifier);
   if (x) console.log(`  cross-check, convert.py folder: bills ${n(x.bills ?? 0)} · roll calls ${n(x.rollcalls ?? 0)} · member votes ${n(x.member_votes ?? 0)} (every voter, held or not)`);

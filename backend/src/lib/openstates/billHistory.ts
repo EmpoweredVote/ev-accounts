@@ -137,6 +137,8 @@ export interface SessionCounts {
   rollCallsBeforeTerm: number;
   /** TERM_DATED_STATES: roll calls dated after the session ended, left out. */
   rollCallsAfterTerm: number;
+  /** TALLY_CHECKED_STATES: roll calls whose listed voters leave out a whole side their totals count, left out. */
+  rollCallsMissingSide: number;
 }
 
 export interface SessionRow {
@@ -221,7 +223,7 @@ const emptyCounts = (): SessionCounts => ({
   overrideRoutes: { votes: 0, sponsorships: 0 },
   officialListVotes: 0,
   chamberPersonFixes: 0,
-  rollCallsCommittee: 0, rollCallsChamberFromSize: 0, rollCallsCarryRepeat: 0, rollCallsBeforeTerm: 0, rollCallsAfterTerm: 0,
+  rollCallsCommittee: 0, rollCallsChamberFromSize: 0, rollCallsCarryRepeat: 0, rollCallsBeforeTerm: 0, rollCallsAfterTerm: 0, rollCallsMissingSide: 0,
 });
 
 /** A voter as the copy test compares them: first and last word of the name (a middle initial or suffix dropped). */
@@ -422,6 +424,12 @@ export const SIZE_RULES: Record<string, SizeRule> = {
   // voters), House 60 (59–60). 2017 and 2018 file every roll call under the whole legislature, so the floor's chamber comes
   // from the size; later sessions name it, and the label stands (2019 HB 2250, House third reading: 21 voters listed).
   OR: { committeeMax: -1, upperMax: 30, lowerMin: 50, labelOverSize: true, committeeFromSource: orCommitteeFromSource },
+  // Idaho (task 4.x ID, 2026-12-08, 2026-11 dump, 2017–2026): floor votes only. Senate 35 seats (35 voters listed), House 70
+  // (69–70). 2017 files every roll call under the whole legislature; 2018–2022 file it under its BILL's chamber (2018: 355 of 511
+  // "House" roll calls list 35 voters), so the size decides (every linked voter 2017–2024 has an Open States membership in the
+  // chamber its roll call's size names: 278,210 of 278,210). The 18- and 19-voter roll calls are the Senate ties
+  // TALLY_CHECKED_STATES leaves out.
+  ID: { committeeMax: -1, upperMax: 35, lowerMin: 60, sizeOverLabel: true },
 };
 
 /**
@@ -440,6 +448,21 @@ export const CARRY_OVER_STATES = new Set(['HI']);
  * vote of that session (the date settles it, as for CARRY_OVER_STATES): it is left out (termVerdict).
  */
 export const TERM_DATED_STATES = new Set(['TN']);
+
+/**
+ * States whose dump can list a roll call with a whole side missing (Idaho, bill-history 4.x ID, 2026-12-08, 2026-11 dump): on
+ * a tie the scraper reads the record's AYES as "no" and drops its NAYS, and the totals repeat one side (2024 S 1323, Senate
+ * veto override: record 17-17-1, AYES Anthon … Zuiderveld; the dump lists those 17 as "no", nobody as "yes", totals yes 17 no
+ * 17). Seven roll calls in 2017–2024, every one a Senate tie. Such a roll call's member votes are wrong, so it is left out
+ * (missingSide); a list off by one or two from its totals (a changed vote) is kept.
+ */
+export const TALLY_CHECKED_STATES = new Set(['ID']);
+
+/** A side (yes or no) its totals count but no listed voter takes, while some voter is listed. */
+export function missingSide(totals: { yes: number; no: number }, listed: { yes: number; no: number; listed: number }): boolean {
+  if (!listed.listed) return false;
+  return (totals.yes > 0 && listed.yes === 0) || (totals.no > 0 && listed.no === 0);
+}
 
 /** A roll call of a TERM_DATED_STATES session, by its date against the session's (corrected) start and end dates. */
 export function termVerdict(startDate: string | null, endDate: string | null, date: string | null): 'keep' | 'before_term' | 'after_term' {
@@ -782,6 +805,23 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       voters.set(r.vote_event_id!, (voters.get(r.vote_event_id!) ?? 0) + 1);
     }
     else seenRows.votes.add(r.id!);
+  }
+  // A roll call whose listed voters leave out a whole side its totals count (TALLY_CHECKED_STATES): left out, with its votes.
+  if (TALLY_CHECKED_STATES.has(state)) {
+    const listed = new Map<string, { yes: number; no: number; listed: number }>();
+    for (const v of personVotes) {
+      const l = listed.get(v.eventId) ?? { yes: 0, no: 0, listed: 0 };
+      l.listed++;
+      if (v.option === 'yes') l.yes++;
+      else if (v.option === 'no') l.no++;
+      listed.set(v.eventId, l);
+    }
+    const out = new Set<string>();
+    for (const [id, e] of events) {
+      if (missingSide({ yes: e.yes, no: e.no }, listed.get(id) ?? { yes: 0, no: 0, listed: 0 })) { out.add(id); e.plan.counts.rollCallsMissingSide++; }
+    }
+    for (const id of out) { events.delete(id); voters.delete(id); }
+    for (let i = personVotes.length - 1; i >= 0; i--) if (out.has(personVotes[i].eventId)) personVotes.splice(i, 1);
   }
   // A roll call of a copy bill (bill-copies.tsv): the same roll call as one of the kept bill is left out; one only the copy
   // carries stays, on the kept bill. The witness is the roll call's source page, and the data must agree with it.
