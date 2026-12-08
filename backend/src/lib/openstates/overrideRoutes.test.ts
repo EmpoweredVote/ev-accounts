@@ -164,6 +164,48 @@ describe('readOverrideRoutes', () => {
     expect(() => readOverrideRoutes(t.file, 'WA', t.extract, t.overrides)).toThrow(/p9.*no person id/);
   });
 
+  // Hawaii and Minnesota keep one member list per chamber, Colorado one for both: the file names them in an array
+  // (task 43, 2026-12-08). Every list named is re-read.
+  const perChamber = (s: ReturnType<typeof setup>, o: Record<string, unknown> = {}) => {
+    const lists = ['H', 'S'].map((c) => {
+      const p = path.join(path.dirname(s.file), `list-${c}.html`);
+      fs.writeFileSync(p, `<html>${c}</html>`);
+      return { url: `https://data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=${c}&year=2019`, path: p,
+        sha256: crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex') };
+    });
+    s.write({
+      votes: { ...ROUTES.votes, p9: { session: '2019-2020', from: null, to: 'ocd-person/D', by: 'official_list', rule: 'surname_initials' } },
+      official_lists: { '2019-2020': lists },
+      ...o,
+    });
+    return lists;
+  };
+
+  it('reads a vote linked through one member list per chamber', () => {
+    const s = setup();
+    perChamber(s);
+    expect(readOverrideRoutes(s.file, 'WA', s.extract, s.overrides).votes.p9).toMatchObject({ by: 'official_list', rule: 'surname_initials' });
+  });
+
+  it('refuses the file when any one of a session\'s lists changed or is gone', () => {
+    const s = setup();
+    const [, senate] = perChamber(s);
+    fs.appendFileSync(senate.path, ' ');
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/member list.*2019-2020.*list-S\.html.*changed/);
+    fs.rmSync(senate.path);
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/member list.*2019-2020.*missing/);
+  });
+
+  it('refuses an empty array of lists, and a list in it with no path', () => {
+    const s = setup();
+    perChamber(s, { official_lists: { '2019-2020': [] } });
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/empty member list/);
+    const t = setup();
+    const lists = perChamber(t);
+    perChamber(t, { official_lists: { '2019-2020': [lists[0], { url: lists[1].url, sha256: lists[1].sha256 }] } });
+    expect(() => readOverrideRoutes(t.file, 'WA', t.extract, t.overrides)).toThrow(/p9.*no member list/);
+  });
+
   it('refuses a file written for another extract or state', () => {
     const s = setup();
     s.write({ extract_meta: { dump: 'd', extracted_at: '2026-10-01T00:00:00+00:00' } });

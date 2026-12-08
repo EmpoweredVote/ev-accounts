@@ -274,9 +274,10 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
                     "md_bill_page": True, "https_texts": True, "ms_full_names": True},
              "KS": {"https": True, "ks_vote_page": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True,
                     "ks_bill_page": True, "ks_texts": True},
-             "CO": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "co_texts": True},
+             "CO": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "co_texts": True,
+                    "member_list_votes": True},
              "ND": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nd_links": True},
-             "MN": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True},
+             "MN": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "member_list_votes": True},
              "NV": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nv_links": True,
                     "https_texts": True},
              "OR": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "or_links": True,
@@ -285,7 +286,7 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
                     "https_texts": True},
              "CA": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "https_texts": True},
              "HI": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "hi_links": True,
-                    "https_texts": True}}
+                    "https_texts": True, "member_list_votes": True}}
 RULES = SRC_RULES.get(ST, {})
 
 
@@ -847,6 +848,16 @@ FIRST_NAME_LABEL = re.compile(r"^(.+?)\s*\(([^()]+)\)$")
 
 
 def official_list_person(sid, ch, label):
+    """(person id, rule, key) a legislature's member list links this printed label to, or None. `key` is what the "no
+    shared person" rule compares: the printed label in South Dakota, the label's family name in the states below
+    ("Rhoads" and "K. Rhoads" are one member printed two ways, not two labels)."""
+    if RULES.get("member_list_votes"):
+        return member_list_person(sid, ch, label)
+    got = sd_official_list_person(sid, ch, label)
+    return (got[0], got[1], label) if got else None
+
+
+def sd_official_list_person(sid, ch, label):
     """(person id, "label" | "first_name") the member list links this printed label to, or None. See above."""
     rows_ = official_rows(sid) if RULES.get("sd_official_members") else None
     if not rows_ or not label:
@@ -864,6 +875,202 @@ def official_list_person(sid, ch, label):
            if norm(x["given_name"] or x["name"].split()[0]) == first and norm(x["family_name"] or x["name"].split()[-1]) == last
            and d in {district_key(posts[m_["post_id"]]["label"]) for m_ in memberships.get(p, []) if m_["post_id"] in posts}]
     return (who[0], rule) if len(who) == 1 else None
+
+
+# Colorado, Hawaii, Minnesota (ADR 0010 § 5, "A vote with no person id", extended 2026-12-08, task 43). Their dump votes
+# with no person id carry the family name the legislature printed, sometimes with initials: Colorado "McCluskie",
+# "Valdez A."; Hawaii "Fevella.", " K. Rhoads", "Lee, C."; Minnesota "Olson", "Johnson, C.", "Anderson, P. E.". None of
+# these legislatures' member lists prints that label, so the label is read as a family name plus the initials printed,
+# against the list the evidence reader (src/lib/stateRollCallEvidence.ts) already reads for the session, kept by the
+# fetch in supplements/<ST>/raw/ under the sha256 of its address:
+#   CO  leg.colorado.gov/legislators?sess=2019a: one list for both chambers. Its "Title" is the member's present one
+#       (2017a prints Faith Winter as "Senator"; she sat in the House until 2019), so the whole list is read.
+#   HI  data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H&year=2019: one list per chamber and year.
+#   MN  www.lrl.mn.gov/legdb/results?search=session&gender=all&sess=91&body=house: one list per chamber and Legislature.
+# A vote links only when the family name and every printed initial fit exactly one row (in the roll call's chamber; the
+# whole list in Colorado, or when the chamber is unknown), and that row's names and district fit exactly one Open States
+# person. A family name two rows share, with no initial to tell them apart, links no one. A cut ("Fevell", "McDermot")
+# or joined ("J.Keohokalole") label fits no row and links no one: only a hand-checked name_overrides.json entry moves it.
+def _year_of(ident):
+    m = re.match(r"^(20\d{2})", ident or "")
+    return int(m.group(1)) if m else None
+
+
+def co_list_urls(ident):
+    return [(f"https://leg.colorado.gov/legislators?sess={ident.lower()}", None)] if re.fullmatch(r"20\d{2}[A-Z]", ident or "") else []
+
+
+def hi_list_urls(ident):
+    y = _year_of(ident) if re.fullmatch(r"20\d{2}(?: Regular Session)?", ident or "") else None
+    return [(f"https://data.capitol.hawaii.gov/legislature/legislators.aspx?chamber={c}&year={y}", c) for c in "HS"] if y else []
+
+
+def mn_legislature(ident):
+    y = _year_of(ident) if re.fullmatch(r"20\d{2}(?:-20\d{2}|s\d+)", ident or "") else None
+    return 90 + (y - 2017) // 2 if y and y >= 2017 else None
+
+
+def mn_list_urls(ident):
+    n = mn_legislature(ident)
+    return [(f"https://www.lrl.mn.gov/legdb/results?search=session&gender=all&sess={n}&body={b}", c) for c, b in (("H", "house"), ("S", "senate"))] if n else []
+
+
+def _text(s):
+    import html as html_
+    return re.sub(r"\s+", " ", html_.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+NAME_SUFFIX = re.compile(r"^(?:jr|sr|ii|iii|iv)\.?$", re.I)
+QUOTED = re.compile(r"[\"“”]([^\"“”]+)[\"“”]")
+
+
+def split_printed(printed):
+    """"Family, Given" (a suffix in either part dropped; a quoted nickname kept as a known name) -> (family, given words, known)."""
+    parts = [p.strip() for p in _text(printed).split(",") if p.strip()]
+    if len(parts) < 2:
+        return None
+    fam = [w for w in parts[0].split() if not NAME_SUFFIX.match(w)]
+    rest = [p for p in parts[1:] if not NAME_SUFFIX.match(p)]
+    if not fam or len(rest) != 1:
+        return None
+    known = QUOTED.findall(rest[0])
+    given = QUOTED.sub(" ", rest[0]).split()
+    return (" ".join(fam), given, known) if given else None
+
+
+def co_list_rows(body, url, ch):
+    sess = re.search(r"sess=(20\d{2})([a-z])$", url)
+    chosen = re.search(r"<option[^>]*selected[^>]*>([^<]*)<", body)
+    if not chosen or chosen.group(1).strip() != f"{sess.group(1)} {'Regular' if sess.group(2) == 'a' else 'Extraordinary'} Session":
+        sys.exit(f"{url}: the member list is of {chosen.group(1) if chosen else 'no session'}, not this session")
+    out = []
+    for m in re.finditer(r'<th scope="row" data-label="Name"[^>]*>\s*<span>\s*<a [^>]*href="/legislators/([a-z0-9-]+)">([^<]*)</a>(?:\s*<div[^>]*>[^<]*</div>)?\s*</span>\s*</th>\s*'
+                         r'<td data-label="District">\s*<span>([^<]*)</span>', body):
+        sp = split_printed(m.group(2))
+        if not sp:
+            sys.exit(f"{url}: a member name the reader cannot read: {m.group(2)!r}")
+        out.append({"family": sp[0], "given": sp[1], "known": sp[2], "chamber": None, "district": district_key(_text(m.group(3)))})
+    rows_seen = body.count('data-label="Name"')
+    if not out or len(out) != rows_seen:
+        sys.exit(f"{url}: not a Colorado member list ({len(out)} rows read of {rows_seen})")
+    return out
+
+
+def hi_list_rows(body, url, ch):
+    y = re.search(r"year=(20\d{2})", url).group(1)
+    sel = re.search(r'<select[^>]*name="ctl00\$MainContent\$DropDownListYear"[^>]*>([\s\S]*?)</select>', body, re.I)
+    chosen = re.search(r'<option[^>]*selected="selected"[^>]*value="(\d{4})"', sel.group(1), re.I) if sel else None
+    if not chosen or chosen.group(1) != y:
+        sys.exit(f"{url}: the member list is of {chosen.group(1) if chosen else 'no year'}, not {y}")
+    body = re.sub(r"<script[\s\S]*?</script>", "", body, flags=re.I)
+    heads = list(re.finditer(r"<h2[^>]*>\s*<strong>([\s\S]*?)</strong>\s*</h2>", body, re.I))
+    out = []
+    for i, h in enumerate(heads):
+        seg = body[h.end(): heads[i + 1].start() if i + 1 < len(heads) else len(body)]
+        nm = re.match(r"^(.+?)\s*\([A-Z]{1,3}\)$", _text(h.group(1)))
+        d = re.search(r"\b(House|Senate) District (\d+)\b", _text(seg))
+        sp = split_printed(nm.group(1)) if nm else None
+        if not nm or not d or not sp or d.group(1)[0] != ch:
+            sys.exit(f"{url}: a member card the reader cannot read, or of the other chamber: {_text(h.group(1))!r}")
+        out.append({"family": sp[0], "given": sp[1], "known": sp[2], "chamber": ch, "district": district_key(d.group(2))})
+    if not out:
+        sys.exit(f"{url}: the member list holds no member")
+    return out
+
+
+def mn_list_rows(body, url, ch):
+    n = int(re.search(r"sess=(\d+)", url).group(1))
+    first, last_ = 2017 + 2 * (n - 90), 2018 + 2 * (n - 90)
+    head = re.search(r"(\d+) records? matched session search for:\s*<b>\s*(?:<br\s*/?>)?\s*Session = (\d+)(?:st|nd|rd|th) \(\d{4}-\d{4}\)\s*<br\s*/?>\s*Body = (House|Senate)\s*</b>", body)
+    if not head or int(head.group(2)) != n or head.group(3)[0] != ch:
+        sys.exit(f"{url}: not the LRL list of Legislature {n}, {ch}")
+    out = []
+    for m in re.finditer(r'href="fulldetail\.aspx\?ID=(\d+)">([^<]*)</a>\s*<span id="[^"]*Label_othername">([^<]*)</span>[\s\S]*?Label_svc">([^<]*)</span>', body):
+        sp = split_printed(m.group(2))
+        if not sp:
+            sys.exit(f"{url}: a member name the reader cannot read: {m.group(2)!r}")
+        other = [x.strip() for x in _text(m.group(3)).lstrip("- ").replace('"', "").split(",") if x.strip()]
+        # "House 2019-2022 (District 44B); House 2023-Present (District 45B)": the district of the stint in this chamber
+        # that covers this Legislature; none, or two, and the row links no one
+        ds = {district_key(g.group(4)) for g in re.finditer(r"(House|Senate) (\d{4})-(\d{4}|Present) \(District ([0-9A-Z]+)\)", _text(m.group(4)))
+              if g.group(1)[0] == ch and int(g.group(2)) <= last_ and (g.group(3) == "Present" or int(g.group(3)) >= first)}
+        out.append({"family": sp[0], "given": sp[1], "known": sp[2] + other, "chamber": ch, "district": ds.pop() if len(ds) == 1 else None})
+    if not out or len(out) != int(head.group(1)):
+        sys.exit(f"{url}: {len(out)} rows read, the list says {head.group(1)}")
+    return out
+
+
+MEMBER_LISTS = {"CO": (co_list_urls, co_list_rows), "HI": (hi_list_urls, hi_list_rows), "MN": (mn_list_urls, mn_list_rows)}
+MEMBER_LIST_ROWS = {}   # session id -> the rows of every list of the session, or None when one is not on disk
+
+
+def member_list_rows(sid):
+    if sid not in MEMBER_LIST_ROWS:
+        ident = sessions[sid]["identifier"]
+        urls_of, read = MEMBER_LISTS[ST]
+        got, files = [], []
+        for url, ch in urls_of(ident):
+            p = os.path.join(WORK, "supplements", ST, "raw", hashlib.sha256(url.encode()).hexdigest()[:24])
+            if not os.path.exists(p):
+                OFFICIAL_LIST_MISSING[ident] = url
+                got = None
+                break
+            got += read(open(p, encoding="utf-8", errors="replace").read(), url, ch)
+            files.append((url, p))
+        if not urls_of(ident):
+            OFFICIAL_LIST_MISSING[ident] = None
+            got = None
+        if got:
+            OFFICIAL_LIST_FILES[ident] = files
+        MEMBER_LIST_ROWS[sid] = got or None
+    return MEMBER_LIST_ROWS[sid]
+
+
+def label_name(label):
+    """A printed label -> (family name, [initials]), or None when it is not a plain name. Spaces, and the sentence's period
+    Hawaii's text leaves after a name ("Fevella."), are dropped. "Lee, C.", "Anderson, P. E.", "K. Rhoads", "Valdez A.",
+    "Olson". A joined label ("J.Keohokalole") or one with any other mark is not a plain name."""
+    s = re.sub(r"\s+", " ", label or "").strip()
+    s = re.sub(r"(?<=[a-z])\.$", "", s).strip()
+    m = (re.fullmatch(r"(?P<fam>[^,.]+?),\s*(?P<ini>(?:[A-Z]\.\s*)+)", s) or re.fullmatch(r"(?P<ini>(?:[A-Z]\. ?)*[A-Z]\.)\s+(?P<fam>[^,.]+)", s)
+         or re.fullmatch(r"(?P<fam>[^,.]+?)\s+(?P<ini>(?:[A-Z]\.?\s*)*[A-Z]\.?)", s))
+    fam, ini = (m.group("fam"), re.findall(r"[A-Z]", m.group("ini"))) if m else (s, [])
+    if not re.fullmatch(r"[A-Za-zÀ-ÿ‘'’ -]+", fam) or not norm(fam):
+        return None
+    return fam.strip(), ini
+
+
+def initials_fit(r, ini):
+    """Each printed initial starts the given name in its place; the first may start a name the member is also known by."""
+    for k, i in enumerate(ini):
+        names = r["given"][:1] + r["known"] if k == 0 else r["given"][k:k + 1]
+        if not any(norm(g)[:1] == i.lower() for g in names):
+            return False
+    return True
+
+
+def member_list_person(sid, ch, label):
+    """(person id, "surname" | "surname_initials", family-name key) the member list links this label to, or None. See above."""
+    rows_ = member_list_rows(sid)
+    nm = label_name(label) if rows_ else None
+    if not nm:
+        return None
+    fam, ini = nm
+    in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]
+    fit = [r for r in in_ch if norm(r["family"]) == norm(fam) and initials_fit(r, ini)]
+    if len(fit) != 1 or not fit[0]["district"]:
+        return None
+    r = fit[0]
+    firsts = {norm(r["given"][0]), norm(" ".join(r["given"]))} | {norm(k) for k in r["known"]}
+    who = []
+    for p, x in persons.items():
+        given = (x["given_name"] or x["name"].split()[0]).strip()
+        if norm(x["family_name"] or x["name"].split()[-1]) != norm(r["family"]) or not ({norm(given), norm(given.split()[0])} & firsts):
+            continue
+        if r["district"] in {district_key(posts[m_["post_id"]]["label"]) for m_ in memberships.get(p, []) if m_["post_id"] in posts}:
+            who.append(p)
+    return (who[0], "surname_initials" if ini else "surname", norm(fam)) if len(who) == 1 else None
+
 
 MS_SUFFIX =re.compile(r"[\s,]+(?:jr|sr|ii|iii|iv|v)\.?$", re.I)
 # Maryland's lists print accents ("Joseline A. Peña-Melnyk"): a word is read without them, as norm() reads a name.
@@ -1302,7 +1509,7 @@ if a.override_routes:
                 if got:
                     ident = sessions[sid]["identifier"]
                     by_list.append((v["id"], ident, ch, v["voter_name"], got[0], got[1]))
-                    list_people[(ident, got[0])].add(v["voter_name"])
+                    list_people[(ident, got[0])].add(got[2])
     disagree, agree = collections.Counter(), 0
     for vid, ident, ch, label, pid, rule in by_list:
         if len(list_people[(ident, pid)]) > 1:
@@ -1320,9 +1527,9 @@ if a.override_routes:
         print(f"  official list agrees with name_overrides.json on {agree} vote(s), disagrees on {sum(disagree.values())}", flush=True)
     for (ident, ch, label, hand, listed), c in sorted(disagree.items()):
         print(f"  official list disagrees with name_overrides.json: {ident} {ch} {label}: entry {hand}, list {listed} ({c} votes; the entry is kept)", flush=True)
-    if RULES.get("sd_official_members"):
+    if RULES.get("sd_official_members") or RULES.get("member_list_votes"):
         for sid in sorted(no_id_sessions, key=lambda x: sessions[x]["identifier"]):
-            if official_rows(sid) is None:
+            if (member_list_rows(sid) if RULES.get("member_list_votes") else official_rows(sid)) is None:
                 ident = sessions[sid]["identifier"]
                 print(f"  no member list on disk for {ST} {ident} ({OFFICIAL_LIST_MISSING.get(ident)}): its votes with no person id stay unlinked", flush=True)
         # Control (ADR 0010 § 5): Open States' own link of the same label in other sessions. A difference is printed for a
@@ -1358,7 +1565,10 @@ if a.override_routes:
     json.dump({"state": ST, "extract": os.path.relpath(X, WORK), "extract_meta": {"dump": meta.get("dump"), "extracted_at": meta.get("extracted_at")},
                "name_overrides_sha256": sha256_of(OVR_PATH), "sessions": sorted(want) or None,
                "written_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
-               "official_lists": {i: {"url": OFFICIAL_LIST_FILES[i][0], "path": OFFICIAL_LIST_FILES[i][1], "sha256": sha256_of(OFFICIAL_LIST_FILES[i][1])}
+               # one list a session (South Dakota), or one a chamber (Colorado's one list stands for both: a list of one)
+               "official_lists": {i: ({"url": OFFICIAL_LIST_FILES[i][0], "path": OFFICIAL_LIST_FILES[i][1], "sha256": sha256_of(OFFICIAL_LIST_FILES[i][1])}
+                                      if isinstance(OFFICIAL_LIST_FILES[i], tuple) else
+                                      [{"url": u, "path": f, "sha256": sha256_of(f)} for u, f in OFFICIAL_LIST_FILES[i]])
                                   for i in sorted(used_lists)},
                "counts": counts, **out}, open(a.override_routes, "w"), indent=1, ensure_ascii=False)
     print(f"--override-routes: {a.override_routes}: " + (", ".join(f"{k} {v}" for k, v in counts.items()) or "no row moved"), flush=True)
