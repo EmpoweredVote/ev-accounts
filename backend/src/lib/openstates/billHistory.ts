@@ -439,6 +439,13 @@ export const SIZE_RULES: Record<string, SizeRule> = {
   // chamber its roll call's size names: 278,210 of 278,210). The 18- and 19-voter roll calls are the Senate ties
   // TALLY_CHECKED_STATES leaves out.
   ID: { committeeMax: -1, upperMax: 35, lowerMin: 60, sizeOverLabel: true },
+  // Florida (task 4.x FL, 2026-12-08, 2026-11 dump, 2017A … 2024): committee roll calls are filed under their chamber with
+  // the floor's. Measured over every roll call: Senate committees list 5–21 voters, the Senate floor 38–40 (40 seats); House
+  // committees 11–31, the House floor 116–120 (120 seats). 2017A and 2018 file 39 roll calls under the whole legislature: 7–30
+  // voters are committees ("Favorable (Appropriations Committee)", 30), 39 the Senate floor, 119 the House floor. Two floor
+  // roll calls list some members twice (2019 SB 7030 Senate amendment, 46 entries; 2021 HB 421 House passage, 148), so the
+  // Senate bound is 50, not 40.
+  FL: { committeeMax: 31, upperMax: 50, lowerMin: 100 },
   // Kentucky (task 4.x KY, 2026-12-08, 2026-11 dump, 2020RS-2026RS): floor votes only (no committee roll calls). Senate 38
   // seats (34-42 voters listed), House 100 (95-103); nothing lists 43-94. Every session files a roll call under its BILL's
   // chamber (2024RS HB 264's Senate passage is filed "lower" with 38 voters), so the size decides; the legislature's
