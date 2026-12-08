@@ -18,6 +18,9 @@
  *   `SPB <n>` and no `SB <n>`, that LegiScan bill is refused (`spb_shadow`, listed), and the session is refused if it
  *   carries a roll call. Pennsylvania: LegiScan holds HR 2332 (2019-2020) with no history and the title of HB 2332; a
  *   LegiScan-only bill with no history whose title is that of a paired bill of the same number is refused (`type_shadow`).
+ *   South Carolina: LegiScan holds S1579 (2019-2020) with the summary and introduction date of S 1079, a number the
+ *   legislature never used that session; a LegiScan-only bill with the summary and introduction date of exactly one paired
+ *   bill of the same type is refused (`summary_shadow`).
  * Roll calls (the first rule that fits decides):
  *   listed_copy  roll-call-copies.tsv lists it as a copy.
  *   no_date      no date to pair on.
@@ -78,7 +81,7 @@ export interface SupplementDisagreement { politicianId: string; bill: string; da
 export interface SupplementPlan {
   newBills: BillPlan[];
   /** LegiScan bills with no stored twin that are not inserted (FL `spb_shadow`: the stored SPB of the same number). */
-  refusedBills: Array<{ externalId: string; number: string; reason: 'spb_shadow' | 'type_shadow'; stored: string }>;
+  refusedBills: Array<{ externalId: string; number: string; reason: 'spb_shadow' | 'type_shadow' | 'summary_shadow'; stored: string }>;
   matchedBills: number;
   sponsors: SponsorAddOnlyPlan;
   sponsorDiffers: Array<{ billId: string; stored: string; legiscan: string }>;
@@ -137,10 +140,16 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   // the same number under another type is LegiScan's second record of that bill, not a bill of its own.
   const digits = (num: string) => /(\d+)\s*$/.exec(num)?.[1]?.replace(/^0+/, '') ?? null;
   const titleKey = (t: string | null | undefined) => (t ?? '').trim().replace(/\s+/g, ' ').toLowerCase();
+  const typeOf = (num: string) => num.toUpperCase().replace(/[\s\d]+$/, '').replace(/\s+/g, '');
   for (const b of pendingNew) {
     const twin = b.introducedAt === null && titleKey(b.title)
       ? matched.filter(([lb]) => digits(lb.number) === digits(b.number) && titleKey(lb.title) === titleKey(b.title)) : [];
     if (twin.length === 1) { refusedBills.push({ externalId: b.externalId, number: b.number, reason: 'type_shadow', stored: twin[0][1].number }); continue; }
+    // `summary_shadow` (SC 2019-2020 S1579): a LegiScan-only bill with the summary and introduction date of exactly one paired
+    // LegiScan bill of the same type is LegiScan's second record of that bill under another number.
+    const sumTwin = b.summary && b.introducedAt
+      ? matched.filter(([lb]) => typeOf(lb.number) === typeOf(b.number) && lb.introducedAt === b.introducedAt && titleKey(lb.summary) === titleKey(b.summary)) : [];
+    if (sumTwin.length === 1) { refusedBills.push({ externalId: b.externalId, number: b.number, reason: 'summary_shadow', stored: sumTwin[0][1].number }); continue; }
     newBills.push(b); billRow.set(b.externalId, { newBill: b.externalId });
   }
   const refusedIds = new Set(refusedBills.map((b) => b.externalId));
