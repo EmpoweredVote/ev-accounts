@@ -476,6 +476,12 @@ export const SIZE_RULES: Record<string, SizeRule> = {
   // 2025 and later cite LIS's new vote-details pages, which name no committee: there a roll call of 22 voters or fewer is a
   // committee's (House committees 22 seats, Senate 15-16; measured 2025-2026), unless its page is the floor's (vaFloorFromSource).
   VA: { committeeMax: 22, upperMax: 40, lowerMin: 41, committeeFromSource: vaCommitteeFromSource, floorFromSource: vaFloorFromSource },
+  // Pennsylvania (task 4.x PA, 2026-12-08, 2026-11 dump, 2017-2018 … 2025-2026): committee roll calls are filed under their
+  // chamber with the floor's ("Committee vote (APPROPRIATIONS): …"). Measured over every roll call: Senate committees list 9–26
+  // voters, the Senate floor 47–51 (50 seats; 51 in 2017-2018); House committees 5–37 (2023 on; the dump holds none before),
+  // the House floor 198–203 (203 seats). Every roll call's motion agrees with its size, except one 2023-2024 "House" roll call of
+  // 50 voters (executive nominations, a Senate vote), which this rule refuses (2023-2024 is LegiScan's).
+  PA: { committeeMax: 26, lowerCommitteeMax: 40, upperMax: 51, lowerMin: 190 },
 };
 
 /**
