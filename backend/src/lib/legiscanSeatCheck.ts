@@ -217,10 +217,11 @@ export interface LegiscanPersonName { name: string; first_name?: string; nicknam
  * 2026-12-06 that alone linked NC Rep. John L. Lowery to Jarrod Lowery (HD-47 before him) and OH Gayle Manning to
  * Sen. Nathan Manning (SD-13, which she held until 2018), and each took the other person's votes.
  *
- * 'disagree' only when both sides name a given name of two letters or more and no pair of them matches: equal,
+ * 'disagree' when both sides name a given name of two letters or more and no pair of them matches: equal,
  * one a prefix of the other (3+ letters: Jen ~ Jennifer), or a nickname pair (getNameVariants: Bob ~ Robert).
  * A single letter matches any given name with that first letter ("R. Lee James" ~ Robert, "J.M. Lozano" ~ Jose
  * Manuel, "Robert B Johnson" ~ Blake): John L. Lowery vs Jarrod is still a disagreement (no J. initial, no L. name).
+ * 'disagree' also when both sides give initials only and share none ("G.A." vs "T.J.").
  * 'unknown' when either side has no given name: no verdict, and the caller does not refuse on it.
  */
 export function givenAgrees(ourFullName: string, theirs: LegiscanPersonName): 'agree' | 'disagree' | 'unknown' {
@@ -236,7 +237,13 @@ export function givenAgrees(ourFullName: string, theirs: LegiscanPersonName): 'a
   ];
   if (!theirGiven.length || theirAll.length < 2 && !theirs.first_name) return 'unknown';
   const full = (w: string[]) => w.filter((x) => x.length > 1);
-  if (!full(ourGiven).length && !full(theirGiven).length) return 'unknown';
+  if (!full(ourGiven).length && !full(theirGiven).length) {
+    // Initials only on both sides: two sets with no letter in common name two people (TN HD-93, task 63: LegiScan
+    // 7170 "G.A. Hardaway" is not our "T.J. Hardaway"; Open States holds them as two). A shared letter decides
+    // nothing ("J." may be "J.M.").
+    const o = new Set(ourGiven), t = new Set(theirGiven);
+    return [...o].some((x) => t.has(x)) ? 'unknown' : 'disagree';
+  }
   const same = (a: string, b: string): boolean => {
     if (a === b) return true;
     const [s, l] = a.length <= b.length ? [a, b] : [b, a];
