@@ -1,5 +1,8 @@
 -- CA_0644_sc_former_legislators_legiscan_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (bill-history disk-gaps run, W6 SC).
+-- APPLIED to prod 2026-12-08 under Chris's blanket permission for the disk-gaps run (apply-migration-file.mjs; 3 inserted).
+-- Then the SC supplement from disk (PR #2053): the session totals rose by 3,557 member votes with these ids (dry run before
+-- 93,392, after 96,949).
 --
 -- =============================================================================
 -- CA_0644: LegiScan person ids for three former South Carolina legislators who now hold an office we track
