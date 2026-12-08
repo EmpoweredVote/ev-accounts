@@ -528,6 +528,15 @@ export function regularSessionName(state: string, identifier: string, startYear:
   if (m && Number(m[2]) === Number(m[1]) + 1 && endYear === Number(m[2]) && (startYear === Number(m[1]) || startYear === Number(m[1]) - 1)) {
     return `${m[1]}-${m[2]} ${STATE_NAMES[state]} Regular Session`;
   }
+  // Maine (task 4.x ME, 2026-12-08): the identifier is the Legislature's number; the 128th sits 2017-2018 (first year 2n + 1761), convening
+  // the first Wednesday of December before (dump start 2016-12-07). The dump's end dates fall in either year (130th: 2021).
+  const me = state === 'ME' ? /^(\d{3})$/.exec(identifier) : null;
+  if (me) {
+    const first = 2 * Number(me[1]) + 1761;
+    if ((startYear === first || startYear === first - 1) && (endYear === first || endYear === first + 1)) {
+      return `${first}-${first + 1} ${STATE_NAMES[state]} Regular Session`;
+    }
+  }
   return startYear === endYear ? `${startYear} ${STATE_NAMES[state]} Regular Session` : `${startYear}-${endYear} ${STATE_NAMES[state]} Regular Session`;
 }
 
