@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { carryOverVerdict, localDay, pgArray, planOpenStatesImport, regularSessionName, rollCallBySize, specialSessionName, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { carryOverVerdict, localDay, pgArray, planOpenStatesImport, regularSessionName, rollCallBySize, specialSessionName, termVerdict, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
 import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, legiscanSessionsMerged, legiscanSessionsMovedWhole, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
@@ -78,7 +78,7 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       rollCallsCommittee: 0,
       rollCallsChamberFromSize: 0,
       rollCallsCarryRepeat: 0,
-      rollCallsBeforeTerm: 0,
+      rollCallsBeforeTerm: 0, rollCallsAfterTerm: 0,
     });
     expect(p.unmatched).toEqual([
       { personId: 'ocd-person/X', name: 'Xavier', reason: 'not_held', votes: 1, sponsorships: 2 },
@@ -305,6 +305,18 @@ describe('localDay (Open States timestamps → the state\'s own date)', () => {
     const [p] = await planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
     expect(p.votes.length).toBeGreaterThan(0);
     expect(new Set(p.votes.map((v) => v.voteDate))).toEqual(new Set(['2019-03-01'])); // 18:50 PST on the 1st
+  });
+});
+
+describe('termVerdict (TN: roll calls of another General Assembly filed under a session, 2026-12-08)', () => {
+  it('keeps a roll call inside the term; leaves out one dated before the start year or after the end date', () => {
+    expect(termVerdict('2021-01-12', '2022-04-28', '2021-01-12')).toBe('keep');
+    expect(termVerdict('2021-01-12', '2022-04-28', '2021-01-05')).toBe('keep'); // the start year: organisational days
+    expect(termVerdict('2021-01-12', '2022-04-28', '2022-04-28')).toBe('keep');
+    expect(termVerdict('2021-01-12', '2022-04-28', '2019-03-18')).toBe('before_term'); // 112 HB 143: the 111th's votes
+    expect(termVerdict('2019-01-08', '2020-06-19', '2020-08-12')).toBe('after_term'); // 111 SB 5: the 2020 extraordinary session's
+    expect(termVerdict('2019-01-08', '2020-06-19', null)).toBe('keep');
+    expect(termVerdict(null, null, '2020-08-12')).toBe('keep');
   });
 });
 
