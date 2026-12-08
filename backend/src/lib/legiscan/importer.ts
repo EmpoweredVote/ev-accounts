@@ -23,6 +23,7 @@ import {
   parseIsoDate,
   pickSessionDatasets,
   sessionName,
+  specialsNotInCrosswalk,
   type DatasetListEntry,
   type SessionLabel,
 } from './helpers.js';
@@ -45,6 +46,11 @@ export interface ImportOptions {
   handedToOpenStates?: ReadonlySet<number>;
   /** Each downloaded dataset's save outcome is added here (refresh.ts logs it; job-health rule (k)). */
   archiveTally?: ArchiveTally;
+  /**
+   * Every LegiScan session id a row of the session crosswalk names. Given, the result lists the state's special
+   * sessions no row names (specialsNotInCrosswalk): sessions we load from Open States, not from this job.
+   */
+  crosswalkLegiscanIds?: ReadonlySet<number>;
 }
 
 export interface ImportResult {
@@ -54,12 +60,14 @@ export interface ImportResult {
   cosponsors: number;
   committees: number;
   sessionsSkipped: number;
+  /** Special sessions no crosswalk row names, as `<ST> <session_id> <year>` (only with opts.crosswalkLegiscanIds). */
+  specialsNotInCrosswalk: string[];
   errors: string[];
 }
 
 const emptyResult = (): ImportResult => ({
   bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0,
-  sessionsSkipped: 0, errors: [],
+  sessionsSkipped: 0, specialsNotInCrosswalk: [], errors: [],
 });
 
 const log = (msg: string) => console.info(`[legiscan] ${msg}`);
@@ -814,6 +822,12 @@ export async function importState(
   let datasets: DatasetListEntry[] = list?.datasetlist ?? [];
   if (!Array.isArray(datasets)) datasets = Object.values(datasets);
 
+  if (opts.crosswalkLegiscanIds) {
+    for (const d of specialsNotInCrosswalk(datasets, opts.crosswalkLegiscanIds)) {
+      log(`${stateCode}: special session ${d.session_id} (${d.year_start}) is in no session-crosswalk row: not loaded by this job; load it from Open States once a monthly dump holds it`);
+      result.specialsNotInCrosswalk.push(`${stateCode} ${d.session_id} ${d.year_start}`);
+    }
+  }
   const allPicks = pickSessionDatasets(datasets, opts.sessions);
   const picks = withoutHandedOver(allPicks, opts.handedToOpenStates);
   for (const { label, dataset } of allPicks) {

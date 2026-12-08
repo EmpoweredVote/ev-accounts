@@ -178,6 +178,22 @@ export function pickSessionDatasets(
     .filter((p) => wanted.includes(p.label));
 }
 
+/**
+ * Special sessions the weekly job does not load (pickSessionDatasets takes regular sessions only) and no row of the
+ * session crosswalk names by its LegiScan id, in the years the job covers (from the older of the two newest regular
+ * sessions on), oldest first. Read from the getDatasetList answer the job already has: no extra query. Each one is a
+ * session to load from Open States once a monthly dump holds it, then record in the crosswalk with this id
+ * (Chris 2026-12-07, bill-history 4.x CO: special sessions come from Open States, not the weekly LegiScan feed).
+ */
+export function specialsNotInCrosswalk(datasets: DatasetListEntry[], crosswalkIds: ReadonlySet<number>): DatasetListEntry[] {
+  const window = pickSessionDatasets(datasets);
+  if (!window.length) return [];
+  const from = Math.min(...window.map((p) => p.dataset.year_start));
+  return datasets
+    .filter((d) => (d.special ?? 0) !== 0 && d.year_start >= from && !crosswalkIds.has(d.session_id))
+    .sort((a, b) => a.year_start - b.year_start || a.session_id - b.session_id);
+}
+
 export function sessionName(stateName: string, ds: Pick<DatasetListEntry, 'year_start' | 'year_end'>): string {
   const end = ds.year_end ?? ds.year_start;
   return end !== ds.year_start

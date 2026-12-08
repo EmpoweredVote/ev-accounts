@@ -174,6 +174,13 @@ reader never has to choose between two copies of one bill or one vote.
   it lags the live session by up to a month. Whether to replace the weekly LegiScan job with an Open
   States feed is a separate decision; until it is made, the current session is LegiScan's and moves to
   Open States after it closes, by the steps above.
+- **Special sessions come from Open States, never from the weekly LegiScan job** (Chris, 2026-12-07,
+  bill-history 4.x CO). The weekly job loads regular sessions only, to stay inside LegiScan's query cap; a
+  special session is short, so a month's wait for the dump costs little. So none is missed, the weekly job
+  lists every special session in the years it covers that no crosswalk row names by its LegiScan id
+  (`specialsNotInCrosswalk`, from the `getDatasetList` answer it already reads: no extra query), in its log and in
+  `ops.job_run_log.metrics.specials_not_in_crosswalk`. Each one is loaded from Open States once a dump holds it,
+  and its crosswalk row records that LegiScan id (held by `openstates`), which takes it off the list.
 - **The LegiScan importer never loads a session the crosswalk marks `openstates`.** Task 3.1 adds that
   check to `src/lib/legiscan/refresh.ts`, so the weekly job cannot re-create rows the swap deleted.
 - **Each importer changes only its own rows.** Upserts conflict only on the importer's own ids, and

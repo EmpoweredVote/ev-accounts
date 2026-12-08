@@ -5,7 +5,7 @@ const query = vi.fn();
 vi.mock('./importer.js', () => ({
   importState: (...a: unknown[]) => importState(...a),
   statesWithLegislators: async () => ['CA', 'IN', 'TX'],
-  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, errors: []}),
+  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, specialsNotInCrosswalk: [], errors: []}),
 }));
 vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015, useProductionShare: () => {} }));
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
@@ -23,7 +23,7 @@ vi.mock('./archive.js', async (orig) => ({
 
 const { runLegiscanRefresh } = await import('./refresh.js');
 
-const ok = (over = {}) => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 2, errors: [], ...over });
+const ok = (over = {}) => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 2, specialsNotInCrosswalk: [], errors: [], ...over });
 const logged = () => {
   const calls = query.mock.calls.filter(([sql]) => String(sql).includes('ops.job_run_log'));
   expect(calls).toHaveLength(1);
@@ -151,6 +151,25 @@ describe('runLegiscanRefresh skips sessions the crosswalk handed to Open States 
     await runLegiscanRefresh();
     expect(importState).toHaveBeenCalledTimes(3);
     for (const call of importState.mock.calls) expect(call[2].handedToOpenStates).toEqual(new Set([2037]));
+  });
+
+  it('passes every LegiScan id the crosswalk names, and logs the special sessions no row names', async () => {
+    const { parseCrosswalk } = await import('../openstates/crosswalk.js');
+    loadCrosswalk.mockReturnValue(parseCrosswalk([
+      'state\topenstates_identifier\tclassification\tstart_year\tend_year\tlegiscan_session_id\theld_by\tnote',
+      'WA\t2023-2024\tprimary\t2023\t2024\t2037\topenstates\tswapped',
+      'WA\t2025-2026\tprimary\t2025\t2026\t2166\tlegiscan\tcurrent session',
+      'WA\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t',
+    ].join('\n')));
+    importState
+      .mockResolvedValueOnce(ok({ specialsNotInCrosswalk: ['CA 2301 2025'] }))
+      .mockResolvedValueOnce(ok())
+      .mockResolvedValueOnce(ok({ specialsNotInCrosswalk: ['TX 2299 2025', 'TX 2310 2025'] }));
+    await runLegiscanRefresh();
+    for (const call of importState.mock.calls) expect(call[2].crosswalkLegiscanIds).toEqual(new Set([2037, 2166]));
+    const r = logged();
+    expect(r.ok).toBe(true); // a special session we have not loaded yet is a to-do, not a failed run
+    expect(r.metrics.specials_not_in_crosswalk).toEqual(['CA 2301 2025', 'TX 2299 2025', 'TX 2310 2025']);
   });
 
   it('a crosswalk that will not load stops the run before any state', async () => {

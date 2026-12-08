@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  getNameVariants, normalizeBillStatus, normalizeVoteCast, pickSessionDatasets,
+  getNameVariants, normalizeBillStatus, normalizeVoteCast, pickSessionDatasets, specialsNotInCrosswalk,
   sessionName, parseIsoDate, jurisdictionFor, committeeChamber, isCommitteeRecord, STATE_NAMES,
   type DatasetListEntry,
 } from './helpers.js';
@@ -21,6 +21,21 @@ describe('pickSessionDatasets', () => {
   });
   it('returns nothing when there is no regular session', () => {
     expect(pickSessionDatasets([ds(2025, 2025, 1)])).toEqual([]);
+  });
+});
+
+describe('specialsNotInCrosswalk (the weekly check for special sessions we do not load)', () => {
+  // ds(year, year, 1) has session_id year*10+1.
+  const list = [ds(2021, 2022), ds(2023, 2024), ds(2025, 2026), ds(2022, 2022, 1), ds(2024, 2024, 1), ds(2025, 2025, 1), ds(2026, 2026, 1)];
+  it('lists the special sessions in the years the job covers that no crosswalk row names, oldest first', () => {
+    expect(specialsNotInCrosswalk(list, new Set()).map((d) => d.session_id)).toEqual([20241, 20251, 20261]);
+  });
+  it('leaves out a special session a crosswalk row names by its LegiScan id', () => {
+    expect(specialsNotInCrosswalk(list, new Set([20251])).map((d) => d.session_id)).toEqual([20241, 20261]);
+  });
+  it('lists nothing for a state with no regular session (no window) or no special session', () => {
+    expect(specialsNotInCrosswalk([ds(2025, 2025, 1)], new Set())).toEqual([]);
+    expect(specialsNotInCrosswalk([ds(2025, 2026), ds(2023, 2024)], new Set())).toEqual([]);
   });
 });
 
