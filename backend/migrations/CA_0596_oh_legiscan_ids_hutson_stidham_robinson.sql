@@ -1,5 +1,10 @@
 -- CA_0596_oh_legiscan_ids_hutson_stidham_robinson.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 (night-38-rest).
+-- APPLIED to prod 2026-12-08 under Chris's blanket overnight permission (apply-migration-file.mjs; 2 manual rows, 1 upgrade).
+-- Then filled from disk (legiscan-member-fill.ts --from-disk, LEGISCAN_API_KEY blanked, no LegiScan query): votes 2190
+-- 0 -> 120 (Hutson 58, Stidham 62; cosponsor rows offered 15; sponsors filled 1). Dry run = disk count exactly; read back by
+-- session_id + politician_id = the vote files. Robinson already held all 383 of his 2190 votes (= the vote file); control
+-- 10994, linked and untouched, 317 before and after.
 -- Inserts 2 rows and upgrades 1. OLD VALUES of the upgraded row (essentials.legislative_politician_id_map
 -- id 926a059b-761e-40f5-82b5-9debb6b4801a, politician dba42b9c-10a8-4c4c-9c44-8e02c1ce9eab Phillip M. Robinson, Jr.,
 -- legiscan 20327): match_method 'name', source 'legiscan-state-people', verified_at 2026-11-08T14:07:36.372Z.
