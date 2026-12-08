@@ -1,5 +1,11 @@
 -- CA_0584_mn_former_legislators_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-08 UTC.
+-- APPLIED to prod 2026-12-08 04:20 UTC under Chris's overnight blanket yes (gate passed: 5 rows; read back 5 manual rows).
+-- Fill then applied: openstates-import.ts MN --only-people, 14 sessions (2017-2018, 2017s1, 2019-2020, 2019s1,
+-- 2020s1-s7, 2021-2022, 2021s1, 2025s1), routes 4-mn/mn-routes-task47.json (= mn-routes.json row for row): member votes
+-- 1,360 / 42 / 911 = 2,313 (Moran 909, Omar 486, Her 468, Flanagan 450, Fischbach 0), cosponsorships 1,564, primary
+-- sponsor set on 347 bills. Every session read-back equal to the full plan. OLD VALUES: the 347 bills' sponsor_id was
+-- NULL before (checked against the plan: every other stored sponsor equal); list in 4-mn/task47-sponsor-rollback.jsonl.
 --
 -- =============================================================================
 -- CA_0584: trusted Open States ids for five former MN legislators who now hold another office (a record follows
