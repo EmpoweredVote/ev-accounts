@@ -79,6 +79,12 @@ cannot undo it (Open States seats Carl Perry in the Senate from 2019; he sat in 
 each move, lists them in `.openstates.json` under `person_overrides_applied`, names an entry that moved nothing, and
 stops on an entry naming a person the extract does not hold. Tests: `test_convert_person_override.py`.
 
+A person entry also serves a member Open States keeps under two records (an older one the id map does not hold, a
+newer one it does; Michigan and Missouri re-scraped their members in 2023): one entry per session moves the older
+record's rows to the newer. `--override-routes` lists only rows the dump itself ties to the older record. A row with no
+person id that convert.py's roster links to it by name is swapped in the dataset folders but not routed, so the
+database never takes it (ADR 0010 § 5; follow-ups run 2, B6).
+
 When the wrong person also holds rows that are rightly theirs, narrow the entry to the printed name:
 `"<ST>:<session>:person:<wrong ocd-person id>:<printed name>": "<right ocd-person id>"`. Only rows of that session tied
 to that person AND printing exactly that name move; it is read before a bare person entry for the same person. Utah
