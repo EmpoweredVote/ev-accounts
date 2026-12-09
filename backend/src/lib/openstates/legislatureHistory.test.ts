@@ -126,6 +126,42 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
     expect(planLegislatureSession(i).gate.findings.map((f) => f.kind)).toEqual(['totals_differ']);
   });
 
+  it('a pair-only roll call (AK: a motion to adjourn the holder files under a bill) pairs and is compared, and is never filled', () => {
+    const i = input();
+    // Paired: the holder's legiscan-9 is that roll call; it clears the near check for the fill #2 beside it.
+    i.supplement.bills['H 1'][0].pairOnly = true;
+    let p = planLegislatureSession(i);
+    expect(p.pairing.paired).toBe(1);
+    expect(p.gate).toMatchObject({ ok: true, compared: 3 });
+    expect(p.fill.rollCalls).toBe(1);
+    // Unpaired: counted, not filled (without the flag it would be filled).
+    const j = input();
+    j.supplement.bills['H 1'][1].pairOnly = true;
+    p = planLegislatureSession(j);
+    expect(p.fill).toMatchObject({ rollCalls: 0, votes: [], pairOnlyUnpaired: 1 });
+    expect(planLegislatureSession(input()).fill).toMatchObject({ rollCalls: 1, pairOnlyUnpaired: 0 });
+  });
+
+  it('AK: two roll calls with the same tally and members pair by their caption, not by id (CONTROL: MA keeps the id order)', () => {
+    // Two party-line amendment votes, same tally and members; the holder holds the second one only.
+    const twin = (state: string) => {
+      const i = input();
+      i.supplement.state = state;
+      i.source = `${state.toLowerCase()}-legislature`;
+      const [a] = i.supplement.bills['H 1'];
+      i.supplement.bills['H 1'] = [
+        { ...a, url: 'https://x/1', question: 'House: Second Reading Amendment No. 18' },
+        { ...a, url: 'https://x/2', question: 'House: Second Reading Amendment No. 24?' },
+      ];
+      i.holderVotes = i.holderVotes.map((v) => ({ ...v, voteQuestion: 'House: Second Reading Amendment No. 24' }));
+      return planLegislatureSession(i);
+    };
+    const ak = twin('AK');
+    expect(ak.gate.ok).toBe(true);
+    expect(ak.fill.listed.map((l) => l.rollCall)).toEqual(['ak-legislature:https://x/1']);
+    expect(twin('MA').fill.listed.map((l) => l.rollCall)).toEqual(['ma-legislature:https://x/2']);
+  });
+
   it('a fill near an unpaired holder roll call of the same bill and chamber stops the gate and is not filled', () => {
     const i = input();
     i.holderVotes.push(...['pol-a', 'pol-b', 'pol-c'].map((pid) => ({ ...i.holderVotes[0], politicianId: pid, externalVoteId: 'legiscan-11', voteDate: '2018-06-02', yeaCount: 9, nayCount: 0 })));
