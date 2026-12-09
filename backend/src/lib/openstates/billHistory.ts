@@ -47,7 +47,8 @@ export const TABLES = {
   /** Chambers only: a roll call's organization_id names its chamber (lower | upper). */
   organization: ['id', 'classification'],
   votecount: ['vote_event_id', 'option', 'value'],
-  personvote: ['id', 'vote_event_id', 'option', 'voter_name', 'voter_id'],
+  /** note: Georgia prints the member's district there ("35TH"); read only to tell two namesakes under one person id apart. */
+  personvote: ['id', 'vote_event_id', 'option', 'voter_name', 'voter_id', 'note'],
   /** Read only for a state with bill-copies.tsv rows: the roll call's source page, the witness that two listings are one. */
   votesource: ['vote_event_id', 'url'],
 } as const;
@@ -181,6 +182,46 @@ export interface SessionPlan {
    * calls the kept bill also carries (left out) and those only it carries (planned on the kept bill).
    */
   billCopies?: { bills: number; rollCallsDropped: number; rollCallsMoved: number; pairs: BillCopyPair[] };
+  /**
+   * One person id listed more than once on a roll call with differing district notes (GA namesakes; NAMESAKE_SEATS_SQL).
+   * `kept`: listings settled by the held person's seat; `refused`: votes left out because no listing, or more than one,
+   * names that seat (each with the notes and the seats read).
+   */
+  namesakes?: { kept: number; refused: NamesakeRefusal[] };
+}
+
+export interface NamesakeRefusal { voteEventId: string; personId: string; notes: string[]; seats: string[] }
+
+/**
+ * Every state-legislative seat of these politicians ($1), with its term dates. Read only for a person id listed more than
+ * once on one roll call with differing district notes (Georgia: "CAMPBELL 35TH" and "CAMPBELL 171ST" under one voter_id).
+ * Containment against the roll call's date is done in code, so an undated term (most are) counts as covering it.
+ */
+export const NAMESAKE_SEATS_SQL = `SELECT t.politician_id::text AS pid, d.district_type, d.label, t.term_start::text AS term_start, t.term_end::text AS term_end
+  FROM essentials.office_terms t
+  JOIN essentials.offices o ON o.id = t.office_id
+  JOIN essentials.districts d ON d.id = o.district_id
+ WHERE t.politician_id::text = ANY($1::text[]) AND d.district_type IN ('STATE_LOWER', 'STATE_UPPER')`;
+
+/** The seat number a district note names ("35TH" → "35", "171st" → "171"); null when it names none. */
+export function noteSeat(note: string): string | null {
+  const m = /^\s*0*(\d+)\s*(?:st|nd|rd|th)?\s*$/i.exec(note);
+  return m ? m[1] : null;
+}
+
+/** The seat numbers a person held on a date in a chamber (lower | upper | null = either), from NAMESAKE_SEATS_SQL rows. */
+export function seatsOn(rows: Array<Record<string, unknown>>, pid: string, chamber: string | null, date: string | null): Set<string> {
+  const type = chamber === 'lower' ? 'STATE_LOWER' : chamber === 'upper' ? 'STATE_UPPER' : null;
+  const out = new Set<string>();
+  for (const r of rows) {
+    if (String(r.pid) !== pid || (type && r.district_type !== type)) continue;
+    const start = r.term_start ? String(r.term_start).slice(0, 10) : null;
+    const end = r.term_end ? String(r.term_end).slice(0, 10) : null;
+    if (date && ((start && start > date) || (end && end < date))) continue;
+    const m = /(\d+)\D*$/.exec(String(r.label ?? ''));
+    if (m) out.add(String(Number(m[1])));
+  }
+  return out;
 }
 
 export interface BillCopyPair {
@@ -920,12 +961,12 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     if (r.option === 'yes') e.yes = Number(r.value) || 0;
     else if (r.option === 'no') e.no = Number(r.value) || 0;
   }
-  const personVotes: Array<{ eventId: string; option: string; name: string; personId: string | null }> = [];
+  const personVotes: Array<{ eventId: string; option: string; name: string; personId: string | null; note: string }> = [];
   const voters = new Map<string, number>();
   for await (const r of rows('personvote')) {
     const e = events.get(r.vote_event_id!);
     if (e) {
-      personVotes.push({ eventId: r.vote_event_id!, option: r.option ?? '', name: r.voter_name ?? '', personId: route('votes', r.id!, r.voter_id, e.plan) });
+      personVotes.push({ eventId: r.vote_event_id!, option: r.option ?? '', name: r.voter_name ?? '', personId: route('votes', r.id!, r.voter_id, e.plan), note: (r.note ?? '').trim() });
       e.voters.set(voterKey(r.voter_name ?? ''), r.option ?? '');
       voters.set(r.vote_event_id!, (voters.get(r.vote_event_id!) ?? 0) + 1);
     }
@@ -1127,6 +1168,43 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     plan.counts.cosponsors += bill.cosponsorIds.length;
     if (bill.subjects.length) plan.counts.billsWithSubjects++;
     plan.counts.subjectRows += bill.subjects.length;
+  }
+
+  // --- One person id listed more than once on a roll call, the listings' district notes differing (Georgia, task 9x GA
+  // 2026-12-09: "CAMPBELL 35TH" and "CAMPBELL 171ST" under the id of the member we hold for one of the two seats). The first
+  // listing used to win, so where the namesake came first the held member got the namesake's vote (CA_0652). Keep the
+  // listing whose note names the held person's seat on the roll call's date and chamber (our office terms); when none or
+  // more than one does, leave the vote out and list it. Never by order. Listings with no note, or the same note, are as before.
+  const byListing = new Map<string, number[]>();
+  personVotes.forEach((v, i) => {
+    if (!v.personId) return;
+    const k = `${v.eventId}|${v.personId}`;
+    byListing.set(k, [...(byListing.get(k) ?? []), i]);
+  });
+  const namesakeGroups = [...byListing.values()].filter((ix) => ix.length > 1
+    && ix.some((i) => personVotes[i].note !== '') && new Set(ix.map((i) => personVotes[i].note)).size > 1);
+  if (namesakeGroups.length) {
+    const held = (ix: number[]) => resolve(personVotes[ix[0]].personId);
+    const pids = [...new Set(namesakeGroups.map(held).flatMap((r) => ('pid' in r ? [r.pid] : [])))];
+    const seatRows = pids.length ? (await query(NAMESAKE_SEATS_SQL, [pids])).rows : [];
+    const drop = new Set<number>();
+    for (const ix of namesakeGroups) {
+      const r = held(ix);
+      if (!('pid' in r)) continue; // a person we do not hold: skipped below as before
+      const v0 = personVotes[ix[0]];
+      const e = events.get(v0.eventId)!;
+      const ns = (e.plan.namesakes ??= { kept: 0, refused: [] });
+      const seats = seatsOn(seatRows, r.pid, e.chamber, e.date);
+      const match = ix.filter((i) => { const n = noteSeat(personVotes[i].note); return n !== null && seats.has(n); });
+      if (match.length === 1) {
+        for (const i of ix) if (i !== match[0]) drop.add(i);
+        ns.kept++;
+      } else {
+        for (const i of ix) drop.add(i);
+        ns.refused.push({ voteEventId: v0.eventId, personId: v0.personId!, notes: ix.map((i) => personVotes[i].note), seats: [...seats].sort() });
+      }
+    }
+    for (let i = personVotes.length - 1; i >= 0; i--) if (drop.has(i)) personVotes.splice(i, 1);
   }
 
   // --- Member votes. One row per (politician, bill, session, roll call): the votes table's unique key.

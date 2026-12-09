@@ -1173,3 +1173,73 @@ describe('missing side (TALLY_CHECKED_STATES)', () => {
     }
   });
 });
+
+// Georgia (task 9x GA, 2026-12-09): the dump lists both House members of a shared family name on one roll call under ONE
+// voter_id, the district only in personvote.note ("CAMPBELL 35TH" and "CAMPBELL 171ST"). Keep the listing whose note names
+// the held person's seat on the roll call's date (our office terms); refuse the vote when neither or both match. Never by order.
+describe('one person id listed twice on a roll call, the district in the note (GA namesakes)', () => {
+  type Seat = { pid: string; district_type: string; label: string; term_start: string | null; term_end: string | null };
+  function namesakeExtract(listings: Array<[option: string, note: string]>, voterId = 'ocd-person/A') {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-namesake-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const pv = fs.readFileSync(path.join(FIXTURE, 'personvote.tsv'), 'utf8').trimEnd().split('\n')
+      .filter((l) => !(l.includes('\tocd-vote/v1\t') && l.endsWith('\tocd-person/A')));
+    fs.writeFileSync(path.join(dir, 'personvote.tsv'), [...pv, ...listings.map(([o, n], i) => `ns${i}\t${o}\tALPHA\t${n}\tocd-vote/v1\t${voterId}`)].join('\n') + '\n');
+    return dir;
+  }
+  function seatQuery(seats: Seat[]) {
+    const base = fakeQuery();
+    const calls: string[] = [];
+    const query = async (sql: string, params: unknown[]) => {
+      if (sql.includes('office_terms')) {
+        calls.push(sql);
+        const wanted = new Set(params[0] as string[]);
+        return { rows: seats.filter((s) => wanted.has(s.pid)) };
+      }
+      return base.query(sql, params);
+    };
+    return { query, calls };
+  }
+  const seat = (label: string, over: Partial<Seat> = {}): Seat => ({ pid: 'pol-A', district_type: 'STATE_LOWER', label: `State House District ${label}`, term_start: null, term_end: null, ...over });
+  const runNs = async (dir: string, seats: Seat[]) => {
+    const q = seatQuery(seats);
+    const p = only(await planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: q.query }), '2019-2020');
+    return { p, calls: q.calls, a: p.votes.filter((v) => v.politicianId === 'pol-A' && v.externalVoteId === 'ocd-vote/v1') };
+  };
+
+  it("keeps the listing whose note names the held person's seat, whichever comes first", async () => {
+    for (const listings of [[['no', '35TH'], ['yes', '171ST']], [['yes', '171ST'], ['no', '35TH']]] as Array<Array<[string, string]>>) {
+      const { p, a } = await runNs(namesakeExtract(listings), [seat('171')]);
+      expect(a.map((v) => v.position)).toEqual(['yea']);
+      expect(p.namesakes).toMatchObject({ kept: 1, refused: [] });
+    }
+  });
+
+  it('refuses the vote when no listing names the seat, when the person holds no seat, or when both match', async () => {
+    const two: Array<[string, string]> = [['no', '35TH'], ['yes', '171ST']];
+    for (const seats of [[seat('99')], [], [seat('35'), seat('171')]]) {
+      const { p, a } = await runNs(namesakeExtract(two), seats);
+      expect(a).toEqual([]);
+      expect(p.namesakes?.kept).toBe(0);
+      expect(p.namesakes?.refused).toEqual([expect.objectContaining({ voteEventId: 'ocd-vote/v1', personId: 'ocd-person/A', notes: ['35TH', '171ST'] })]);
+    }
+  });
+
+  it("reads the seat of the roll call's chamber and date only", async () => {
+    const two: Array<[string, string]> = [['no', '35TH'], ['yes', '171ST']];
+    // a Senate seat 171, or a House seat 171 whose term does not cover 2019-03-01: neither counts
+    for (const s of [seat('171', { district_type: 'STATE_UPPER', label: 'State Senate District 171' }), seat('171', { term_end: '2019-01-10' }), seat('171', { term_start: '2019-03-02' })]) {
+      const { a } = await runNs(namesakeExtract(two), [s, seat('35', { term_end: '2018-12-31' })]);
+      expect(a).toEqual([]);
+    }
+    const { a } = await runNs(namesakeExtract(two), [seat('171', { term_start: '2019-01-14' }), seat('35', { term_end: '2018-12-31' })]);
+    expect(a.map((v) => v.position)).toEqual(['yea']);
+  });
+
+  it('leaves a person listed twice with no district note as before, and asks for no seat', async () => {
+    const { p, a, calls } = await runNs(namesakeExtract([['no', ''], ['yes', '']]), [seat('171')]);
+    expect(a.map((v) => v.position)).toEqual(['nay']); // unchanged: the first listing (this rule needs a note)
+    expect(calls).toEqual([]);
+    expect(p.namesakes).toBeUndefined();
+  });
+});
