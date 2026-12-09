@@ -1661,6 +1661,7 @@ def choose_person(sid, pid, name, ch, vote=False, stats=None):
     count = stats is not None
     stats = stats if count else collections.Counter()
     how = None
+    dump_pid = pid
     if pid and vote and seated_in(pid, sid, ch) is False:
         # a roll-call link to someone seated in the other chamber is wrong (TN 113); match by name instead
         stats["voter_link_other_chamber_redone"] += 1
@@ -1684,10 +1685,15 @@ def choose_person(sid, pid, name, ch, vote=False, stats=None):
                 stats["name_resolved_in_other_chamber"] += 1
         if pid:
             stats["name_only_resolved"] += 1
+    # A person entry moves the rows the dump ties to a person (or a label entry names). A row with no person id that the
+    # roster linked by NAME to that person is swapped in the dataset folders too, but `how` stays None, so
+    # --override-routes does not list it: the database never links by name (ADR 0010 § 5). Follow-ups run 2 (B6): an
+    # entry for an older Open States record of a member (MI, MO) would otherwise have routed such rows.
+    by_name = how is None and pid is not None and pid != dump_pid
     swapped = person_override(sid, pid, ("vote" if vote else "sponsor or committee vote") if count else None, name)
     if swapped != pid:
         stats["person_override_applied"] += 1
-        pid, how = swapped, "person"
+        pid, how = swapped, (None if by_name else "person")
     return pid, how
 
 

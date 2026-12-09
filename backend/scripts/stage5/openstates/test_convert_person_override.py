@@ -213,3 +213,44 @@ def test_named_entry_that_moves_nothing_is_printed(tmp_path):
 def test_named_entry_with_no_name_stops_the_run(tmp_path):
     r, _ = run(str(tmp_path), {f"ZZ:2019:person:{ANN}:": BOB}, NAMED_ROWS)
     assert r.returncode != 0 and "no printed name after the person id" in (r.stdout + r.stderr)
+
+
+# Follow-ups run 2 (B6, 2026-12-09): a person entry for an older Open States record of a member (MI, MO: Open States
+# keeps two records for one legislator). The dump also has rows with NO person id that convert.py's roster rule links by
+# name to that older record; the entry then moved them too, and --override-routes listed them as `person` routes, so the
+# importer would have kept a row the database may only link by name (ADR 0010 § 5). A person entry moves only rows the
+# dump itself ties to the person; a name-linked row stays out of the routes file (the dataset folders keep the swap).
+NO_ID_ROWS = {**NAMED_ROWS,
+              "personvote": ROWS["personvote"] + [dict(id="pv6", option="no", voter_name="Smith", vote_event_id="v19", voter_id=None)],
+              "billsponsorship": ROWS["billsponsorship"] + [
+                  dict(id="p7", name="Smith", entity_type="person", primary="f", classification="cosponsor", bill_id="sb1", person_id=None),
+                  dict(id="p8", name="Smith, Ann", entity_type="person", primary="f", classification="cosponsor", bill_id="hb1", person_id=ANN)]}
+
+
+def routes_for(tmp, overrides, rows):
+    x = write_extract(tmp, rows)
+    work = os.path.join(tmp, "work")
+    json.dump({"_note": "test", **overrides}, open(os.path.join(work, "name_overrides.json"), "w"))
+    routes = os.path.join(tmp, "routes.json")
+    r = subprocess.run([sys.executable, "-I", CONVERT, x, "--work", work, "--override-routes", routes,
+                        "--legiscan-root", os.path.join(tmp, "legiscan")],
+                       capture_output=True, text=True, env={**os.environ, "OPENSTATES_NEW_REGISTRY": "1"})
+    assert r.returncode == 0, r.stdout + r.stderr
+    return json.load(open(routes))
+
+
+def test_person_entry_routes_only_rows_the_dump_ties_to_the_person(tmp_path):
+    j = routes_for(str(tmp_path), {f"ZZ:2019:person:{ANN}": BOB}, NO_ID_ROWS)
+    # Ann's own rows (pv3, p8) move; the no-id "Smith" rows (pv6, p7), which only a name links to Ann, are not routed
+    assert j["votes"] == {"pv3": {"session": "2019", "from": ANN, "to": BOB, "by": "person"}}
+    assert j["sponsorships"] == {"p8": {"session": "2019", "from": ANN, "to": BOB, "by": "person"}}
+
+
+def test_person_entry_routes_control_the_name_link_exists(tmp_path):
+    # the control: without the entry, the fixture's no-id rows are not routed either, and the roster does find Ann for
+    # them (the dataset folder puts the no-id vote under her), so the test above is not passing for want of a name link
+    j = routes_for(str(tmp_path), {}, NO_ID_ROWS)
+    assert j["votes"] == {} and j["sponsorships"] == {}
+    r, out = run(str(tmp_path / "ds"), {}, NO_ID_ROWS)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert sorted(read(out)["2019"]["votes"][ANN]) == ["Nay", "Yea"]
