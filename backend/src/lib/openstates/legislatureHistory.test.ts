@@ -152,6 +152,32 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
     expect(p.gate.findings).toEqual([]);
   });
 
+  describe('a holder roll call with more voters than the chamber has seats is not a copy (TX 85th: LegiScan House questions name no chamber)', () => {
+    // TX 85R is held by LegiScan, loaded House-only; its House questions ("Read 3rd time RV#735") carry no chamber word, so
+    // every House roll call within 3 days of a Senate Journal vote on the same bill stopped the gate (92 of 2,539).
+    const tx = (yea: number, nay: number) => {
+      const i = input();
+      i.supplement = { ...i.supplement, state: 'TX', bills: { 'H 1': i.supplement.bills['H 1'].map((rc) => ({ ...rc, chamber: 'S' })) } };
+      i.source = 'tx-legislature';
+      i.labels = { ...i.labels, labels: i.labels.labels.map((l) => ({ ...l, chamber: 'S' })) };
+      i.holderVotes = ['pol-a', 'pol-b', 'pol-c'].map((pid) => ({ ...i.holderVotes[0], politicianId: pid, chamber: null, voteQuestion: 'Read 3rd time RV#735', voteDate: '2018-05-02', yeaCount: yea, nayCount: nay }));
+      return planLegislatureSession(i);
+    };
+    it('TX: a 145-0 roll call of unknown chamber is not near a Senate vote (31 seats)', () => {
+      expect(tx(145, 0).gate.findings).toEqual([]);
+      expect(tx(16, 125).gate.findings).toEqual([]);
+    });
+    it('CONTROL: one that fits the Senate still stops the gate', () => {
+      expect(tx(29, 2).gate.findings.map((f) => f.kind)).toContain('near_unpaired_holder');
+      expect(tx(31, 0).gate.findings.map((f) => f.kind)).toContain('near_unpaired_holder');
+    });
+    it('CONTROL: a state with no seat count is unchanged (MA, 145-0 of unknown chamber still stops)', () => {
+      const i = input();
+      i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Do Pass', voteDate: '2018-05-02', yeaCount: 145, nayCount: 0 }));
+      expect(planLegislatureSession(i).gate.findings.map((f) => f.kind)).toContain('near_unpaired_holder');
+    });
+  });
+
   describe('a committee vote by size is not a copy of a floor vote (SD consent calendars, 2026-12-07)', () => {
     // SD Vote/68609: a Senate consent calendar, 31-0, passing 11 bills; Open States has no consent-calendar roll
     // call, only the bill's committee vote (5-0) a day earlier, which the size rule labels "Senate Committee: …".

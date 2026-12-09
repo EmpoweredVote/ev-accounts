@@ -143,6 +143,22 @@ export function committeeNotFloor(state: string, holderQuestion: string, recordV
   return !!rule && /^(?:House |Senate )?Committee: /.test(holderQuestion) && recordVoters > Math.max(rule.committeeMax, rule.lowerCommitteeMax ?? -1);
 }
 
+/**
+ * Seats per chamber, for a state whose holder rows can carry no chamber (TX 85th Regular: LegiScan's House questions,
+ * "Read 3rd time RV#735", name none, so every House roll call near a Senate Journal vote on the same bill stopped the
+ * gate; follow-ups run 2, 2026-12-09). A holder roll call of unknown chamber whose yeas and nays together exceed the
+ * supplement chamber's seats cannot be that chamber's vote. A state not listed is unchanged.
+ */
+export const CHAMBER_SEATS: Record<string, { upper: number; lower: number }> = {
+  TX: { upper: 31, lower: 150 },
+};
+
+/** True when a holder roll call of unknown chamber is too big to be a vote of the supplement's chamber. */
+export function tooBigForChamber(state: string, supplementChamber: Chamber, holderYea: number, holderNay: number): boolean {
+  const seats = CHAMBER_SEATS[state];
+  return !!seats && !!supplementChamber && holderYea + holderNay > seats[supplementChamber];
+}
+
 // ---------------------------------------------------------------- the settled file
 
 export interface SettledRow {
@@ -393,7 +409,8 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
   for (const id of pairing.freeA) {
     const s = sup.get(id)!;
     const near = holderFree.find((h) => h.bill === s.rc.bill && (h.chamber === s.rc.chamber || (h.chamber === null && !/\bCommittee\b/i.test(h.question))) && days(h.date, s.rc.date) <= 3
-      && !committeeNotFloor(sp.state, h.question, s.rc.yea + s.rc.nay));
+      && !committeeNotFloor(sp.state, h.question, s.rc.yea + s.rc.nay)
+      && !(h.chamber === null && tooBigForChamber(sp.state, s.rc.chamber, h.yea, h.nay)));
     if (near) {
       findings.push({ kind: 'near_unpaired_holder', rollCall: id, holderRollCall: near.id, bill: s.rc.bill, date: s.rc.date, politicianId: null, label: null,
         supplementValue: `${s.rc.yea}-${s.rc.nay} ${s.rc.date}`, holderValue: `${near.yea}-${near.nay} ${near.date}`, status: 'open' });
