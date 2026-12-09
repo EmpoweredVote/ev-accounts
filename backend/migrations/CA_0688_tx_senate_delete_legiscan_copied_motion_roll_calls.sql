@@ -1,6 +1,7 @@
 -- CA_0688_tx_senate_delete_legiscan_copied_motion_roll_calls.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2,
 -- worker A2: 9x TX wrong-bill, step 5).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; DELETE=815) under Chris's blanket yes (follow-ups run 2). Re-run deletes 0.
 --
 -- =============================================================================
 -- CA_0688: TX Senate (85th 1st Called .. 89th 1st Called, Open States + LegiScan supplement) — delete the 815 stored LegiScan
