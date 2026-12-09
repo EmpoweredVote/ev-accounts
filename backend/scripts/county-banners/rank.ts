@@ -216,33 +216,58 @@ export function titleKey(title: string): string {
  * reads to the operator as "this county has little", which would be a lie told by a
  * selection rule rather than a fact about the county.
  */
+/**
+ * How many of a page's options one photographer may hold.
+ *
+ * 🔴🔴 THIS WAS 1, AND 1 WAS WRONG. A cap of one is not "variety", it is variety bought at any
+ * price: it takes EVERY option by an unused photographer before it will take a SECOND option
+ * from one already on the page, however much better that second option is. Measured on live
+ * pages within an hour of shipping it, twice:
+ *
+ *   Polk County, FL   `Davenport Hist Dist City Hall pano01` was dropped, and the page led
+ *                     instead with `Haines City Police FL - dodge Charger`. Both panoramas
+ *                     were by the same photographer; the cap kept one and threw the other out
+ *                     in favour of a police car by somebody new.
+ *   South Central CT  `Totoket Mountain RWA Vista Trail View West` was dropped the same way.
+ *
+ * So the cap is TWO, and the walk is in rank order: a photographer cannot own a page, and the
+ * second-best photograph in the county is no longer beaten by the fourth-best.
+ *
+ * ⚠ THIS DOES NOT WEAKEN THE CAR-SHOW FIX, which was never the cap's job. Jefferson County's
+ * ten cars are held back by Tier B DEMOTION (subject.ts) — they sort behind everything that is
+ * not an event, so the page fills with landscapes first and reaches a car only if nothing else
+ * is left. The cap handles ordinary repetition; demotion handles the series.
+ */
+export const MAX_PER_AUTHOR = 2;
+
 export function selectDiverse(ranked: CandidateFile[], n: number = PAGE_SIZE): CandidateFile[] {
   if (ranked.length <= n) return [...ranked];
   const sep = spreadKmFor(ranked);
   const picked: CandidateFile[] = [];
-  const authors = new Set<string>();
+  const authors = new Map<string, number>();
   const keys = new Set<string>();
 
   const take = (f: CandidateFile) => {
     picked.push(f);
-    authors.add(normaliseAuthor(f.author));
+    const a = normaliseAuthor(f.author);
+    authors.set(a, (authors.get(a) ?? 0) + 1);
     keys.add(titleKey(f.title));
   };
   const farEnough = (f: CandidateFile) =>
     !placed(f) ? false : picked.filter(placed).every((p) => haversineKm(f, p) >= sep);
   const fresh = (f: CandidateFile) => !keys.has(titleKey(f.title));
-  const newAuthor = (f: CandidateFile) => !authors.has(normaliseAuthor(f.author));
+  const underCap = (f: CandidateFile) => (authors.get(normaliseAuthor(f.author)) ?? 0) < MAX_PER_AUTHOR;
   const unpicked = () => ranked.filter((f) => !picked.includes(f));
 
-  // Pass 1 — a different photographer, a different photograph, somewhere else in the county.
+  // Pass 1 — under the photographer's cap, a different photograph, somewhere else in the county.
   for (const f of unpicked()) {
     if (picked.length >= n) break;
-    if (newAuthor(f) && fresh(f) && farEnough(f)) take(f);
+    if (underCap(f) && fresh(f) && farEnough(f)) take(f);
   }
   // Pass 2 — drop the distance rule first. A small county may have nowhere else to be.
   for (const f of unpicked()) {
     if (picked.length >= n) break;
-    if (newAuthor(f) && fresh(f)) take(f);
+    if (underCap(f) && fresh(f)) take(f);
   }
   // Pass 3 — drop the photographer rule. 88 counties cannot satisfy it at all.
   for (const f of unpicked()) {

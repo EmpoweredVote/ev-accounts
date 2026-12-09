@@ -45,6 +45,8 @@ export interface RechoiceOutcome {
   after: string[];
   /** Superseded options removed from the review table, so the page shows one shortlist. */
   pruned?: string[];
+  /** Set when the prune was refused — the county then shows BOTH pages until it is fixed. */
+  pruneError?: string;
 }
 
 /** The selection, as the pipeline would make it today. Pure, so it can be tested. */
@@ -168,7 +170,19 @@ export async function rechooseState(
     // 🔴 ONLY AFTER A REAL WRITE. A dry run must not touch production, and an unchanged
     // county has nothing superseded to take away.
     if (r.changed && !(opts.dryRun ?? false)) {
-      r.pruned = await pruneSupersededCandidates(deps.query, r.geoid, r.after);
+      // 🔴 A FAILED PRUNE MUST NOT COST THE REST OF THE STATE. The selection is already
+      // written and its frames rendered by this point; the prune is cleanup. Measured
+      // 2026-12-09: `ev_api` holds INSERT, SELECT and UPDATE on county_banner_candidates
+      // and NOT DELETE, so the first real multi-county run died on a 42501 after one
+      // county and never reported what it had done to the other nine.
+      //
+      // ⚠ IT IS REPORTED, NEVER SWALLOWED. A county whose prune failed still shows the
+      // old page beside the new one, and the caller has to be able to see that.
+      try {
+        r.pruned = await pruneSupersededCandidates(deps.query, r.geoid, r.after);
+      } catch (e) {
+        r.pruneError = (e as Error).message;
+      }
     }
     results.push(r);
   }

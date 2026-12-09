@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { rankCandidates, selectSpread, spreadKmFor, selectDiverse, normaliseAuthor, titleKey, PAGE_SIZE } from './rank.js';
+import { rankCandidates, selectSpread, spreadKmFor, selectDiverse, normaliseAuthor, titleKey, MAX_PER_AUTHOR, PAGE_SIZE } from './rank.js';
 import type { CandidateFile } from './types.js';
 
 const c = (title: string, width: number, height: number): CandidateFile => ({
@@ -267,5 +267,55 @@ describe('rankCandidates — demotion', () => {
       c('Birmingham skyline.jpg', 3000, 2000),
     ];
     expect(rankCandidates(items)).toHaveLength(3);
+  });
+});
+
+describe('selectDiverse — the photographer cap is 2, not 1', () => {
+  /**
+   * 🔴 THE POLK COUNTY REGRESSION, as a test. Two panoramas by one photographer at the top of
+   * the ranking, then weaker options by three other people. A cap of 1 kept one panorama and
+   * filled the rest of the page with the weaker options; a cap of 2 keeps both.
+   */
+  it('keeps a photographer\'s SECOND photograph ahead of a stranger\'s fourth-best', () => {
+    const pool = [
+      ca('Bartow Thompson Cigar Factory pano01.jpg', 'Ebyabe'),
+      ca('Davenport Hist Dist City Hall pano01.jpg', 'Ebyabe'),
+      ca('Haines City Police FL - dodge Charger.jpg', 'Someone'),
+      ca('Burlington Coat Factory - Lakeland Square Mall.jpg', 'Another'),
+      ca('Legoland Florida 14 (6827665345).jpg', 'Third'),
+      ca('Fantasy of Flight Golden Hill.jpg', 'Fourth'),
+    ];
+    const page = selectDiverse(rankCandidates(pool), 5).map((f) => f.title);
+    expect(page).toContain('Davenport Hist Dist City Hall pano01.jpg');
+    expect(page).toContain('Bartow Thompson Cigar Factory pano01.jpg');
+  });
+
+  /**
+   * 🔴 THE FIXTURE MUST PUT THE PROLIFIC PHOTOGRAPHER AT THE TOP OF THE RANKING, or the cap is
+   * not what the test is reading. Its first version gave every file identical geometry, so the
+   * TITLE TIEBREAK decided the order — "Courthouse" sorts above "Scene 0" — and the three
+   * strangers came first whether a cap existed or not. Removing the cap entirely left it green.
+   * Here the prolific one's files are larger, so without a cap they take all five slots.
+   */
+  it('still refuses to let one photographer own the page', () => {
+    const big = (title: string, author: string) => ({ ...ca(title, author), width: 4000, height: 2600 });
+    const small = (title: string, author: string) => ({ ...ca(title, author), width: 1800, height: 1180 });
+    const pool = [
+      ...Array.from({ length: 10 }, (_, i) => big(`Scene ${i} by the prolific one.jpg`, 'Prolific')),
+      small('Courthouse.jpg', 'B'), small('Riverfront.jpg', 'C'), small('Main Street.jpg', 'D'),
+    ];
+    // The control: the prolific photographer really does hold the top of the ranking.
+    expect(rankCandidates(pool).slice(0, 5).every((f) => normaliseAuthor(f.author) === 'prolific')).toBe(true);
+
+    const page = selectDiverse(rankCandidates(pool), 5);
+    const fromProlific = page.filter((f) => normaliseAuthor(f.author) === 'prolific').length;
+    expect(fromProlific).toBe(MAX_PER_AUTHOR);
+    expect(new Set(page.map((f) => normaliseAuthor(f.author))).size).toBe(4);
+  });
+
+  /** ⚠ The cap must never cost a county its page; the relaxing passes still run. */
+  it('fills the page from one photographer when there is nobody else', () => {
+    const pool = Array.from({ length: 9 }, (_, i) => ca(`Scene ${i}.jpg`, 'Only One'));
+    expect(selectDiverse(rankCandidates(pool), 5)).toHaveLength(5);
   });
 });
