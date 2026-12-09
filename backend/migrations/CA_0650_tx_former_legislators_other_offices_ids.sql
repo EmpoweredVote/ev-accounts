@@ -1,6 +1,15 @@
 -- CA_0650_tx_former_legislators_other_offices_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history combined follow-ups
 -- run, worker A2: 4x-tx-followups item 4 = 9x-tx-people-leads items 1-2).
+-- APPLIED to prod 2026-12-09 under Chris's blanket permission for the combined follow-ups run (apply-migration-file.mjs;
+-- 8 inserted; a re-run inserts 0). Then, read back by politician_id:
+--   openstates-import.ts --only-people (851, 86, 87, 871-873, 881-884): +8,662 member votes (86: Goldman 1,223, Israel 1,477,
+--     Krause 1,479, Watson 284, Buckingham 286; 87: Goldman 1,191, Israel 1,231, Krause 1,232, Buckingham 259), cosponsorships
+--     and sponsors of their bills; the before/after check passed in every session.
+--   legiscan-supplement.ts re-run (--no-chamber; 851, 86, 87, 872, 873, 881-884): +9,319 LegiScan member votes, all three House
+--     members' (Goldman 3,398, Israel 2,962, Krause 2,959), all on House roll calls; the rollback is each run's `added` list.
+--   legiscan-member-fill.ts --from-disk, 88th Regular (LegiScan 2003, the weekly job's): Goldman and Julie Johnson (CA_0645)
+--     3,238 votes each, 215 cosponsor rows offered, 122 primary sponsors filled.
 --
 -- =============================================================================
 -- CA_0650: Open States ids for five former Texas legislators who hold another office we track, and LegiScan ids for the
