@@ -619,6 +619,23 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   `<st>-legislature` rows and roll calls equal the plan, every other source's rows and the session's bills are
   unchanged, and no `<st>-legislature` row of the session is outside the plan (such a row is refused, not deleted).
   The holder importers' read-backs count their own rows and accept a legislature's fill beside them.
+- **Texas Senate Journal (follow-ups run 2, 2026-12-09; Chris's decision 4).** The 85th Regular Session's Senate votes come
+  from the Senate Journal itself (`scripts/bill-history/tx-senate-journal.ts`, parser `src/lib/openstates/txSenateJournal.ts`):
+  no source we trust holds them (the Open States dump holds the session empty; LegiScan files about a quarter of its Senate
+  record votes under another bill). The journal prints the ayes only on a divided vote; otherwise the ayes are **inferred**:
+  the session's roster less the named nays, absentees (Absent, Absent-excused) and present-not-voting (Chris: inferred ayes
+  count as votes). Every vote, printed or inferred, must give exactly the journal's printed tally, or it is refused and
+  listed; "(Same as previous roll call)" copies the page's previous record vote only when the tallies agree; a viva voce
+  vote is not a record vote. A vote's bill is the one bill named in its own context or its section heading; several
+  bills, none, or a disagreement are refused, never guessed. Labels reach a person through a hand-checked map
+  (`data/bill-history/tx-senate-labels.tsv`: the Legislative Reference Library's member record for the seat, the one Open
+  States senator of that district), then the trusted id map as everywhere. A roll call's address is the journal page plus
+  its order on the page (`…/85RSJ04-18-F.HTM#rv3`); its date is the sitting's (the page title), so a vote after midnight
+  keeps the day the sitting began. Second source: LegiScan's 512 roll calls the journal already confirms (tally and nays on
+  the right bill, no unsettled look-alike group) paired 511, and all 6,891 member positions both sides link agreed.
+- **Seats (2026-12-09).** A holder roll call of unknown chamber whose yeas and nays exceed the supplement chamber's seats
+  (`CHAMBER_SEATS`, Texas only so far) is not a possible copy: the 85th Regular's LegiScan House questions name no chamber,
+  and without this every House vote near a Senate Journal vote on the same bill stopped the gate (92 of 2,539).
 - The values already in use stay as they are: `legiscan`, `house-clerk`, `voteview` and others. No
   CHECK constraint lists the values. Code that filters by source names the values it reads.
 
