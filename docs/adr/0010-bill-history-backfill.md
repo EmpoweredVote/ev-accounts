@@ -727,6 +727,19 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   filed under the whole legislature, which the check cannot pair); every 2017 and 2022R1 link is a person we do not hold.
   A 2023R1 list read for 2021R1 stops `--override-routes`. Open States' own links compare nothing in Oregon (it never
   links these labels), so that check was not used.
+- **North Dakota: the CO/HI/MN form (added 2026-12-09, 4x ND follow-ups item 3; decided under Chris's blanket permission,
+  for his review).** The 65th Assembly's (2017) dump votes with no person id (27,683) carry the journal's family name, with
+  an initial where two members of a chamber share it (`Anderson, B.`, `Nelson, J.`, `Klein`). The list is the Assembly's
+  member list by district, `ndlegis.gov/assembly/65-2017/regular/members/members-by-district` (one page, both chambers:
+  `Representative` / `Senator`, full name, district), the one the record reader (`stateRollCallEvidence.ts`) already reads.
+  Rules 1–6 as for CO/HI/MN, in the roll call's chamber. The family name is the full name's last word (a suffix dropped),
+  so a two-word family name (`Shannon Roers Jones`) fits no label; a list whose title names another Assembly stops
+  `--override-routes`. Record check (`check_official_list_links.py` against the supplement's 39 journal roll calls of the
+  65th): 456 linked votes compared, all agree; trading two linked people on one roll call stops it. Linked 19,764 votes of
+  23 people, 10,366 of them for the 12 we hold. Labels left: `Becker, Rich S.` / `Becker, Rick C.` (a given name, not an
+  initial), `Speaker Bellew`, `Schreiber- Beck`, one garbled label (4 votes), and `Hatlestad`, `Davison`, `Keiser`,
+  `Trottier`, `Roers`, `Johnson, M.`, whose member has two Open States records (rule 2 refuses them; a hand-checked `name_overrides.json`
+  entry may settle them).
 - **California: a list that prints the label (added 2026-12-08, bill-history 4.x CA; decided overnight under Chris's
   blanket permission, for his review).** The Legislature's PUBINFO download holds LEGISLATOR_TBL: each member of a
   two-year session by the label its roll calls print (`author_name`: `Fong`, `Gonzalez Fletcher`), with first and last
