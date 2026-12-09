@@ -62,6 +62,8 @@
 # in a browser 2026-12-09) lists NAYS Morefield, Bloxom, McLaughlin and NOT VOTING Knight; LegiScan lists Fowler, Austin and
 # Wiley as nays, McLaughlin absent, Morefield, Bloxom and Knight yea (same tally). Open States agrees with LIS. Stored 2237 rows
 # corrected by CA_0667.
+# member + tally (combined follow-ups B6, 2026-12-08): ID 2025 (LegiScan 2168) H 230 House third reading 2025-02-24. The bill page
+# lists Green among the 11 NAYS (PASSED 54-11-5); LegiScan has her yea and 55-10. Stored rows set by CA_0671.
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -766,3 +768,5 @@ member	2237	1622324	HB554	2026-02-03	16072	Hyland Fowler	Nay	Yea	Yea			https://l
 member	2237	1622324	HB554	2026-02-03	16075	Terry Austin	Nay	Yea	Yea			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
 member	2237	1622324	HB554	2026-02-03	22455	Bill Wiley	Nay	Yea	Yea			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
 member	2237	1622324	HB554	2026-02-03	1469	Barry Knight	Yea	NV	Not Voting			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
+member	2168	1498007	H230	2025-02-24	21009	Brooke Green	Yea	Nay	Nays			https://legislature.idaho.gov/sessioninfo/2025/legislation/H0230/
+tally	2168	1498007	H230	2025-02-24						54	11	https://legislature.idaho.gov/sessioninfo/2025/legislation/H0230/
