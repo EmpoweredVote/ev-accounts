@@ -672,6 +672,24 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   no record prints by full name, so no roll call pairs there; Hawaii is checked instead against Open States' own
   links of the same label, chamber and session (`check_official_list_own_links.py`: its linker does not use the
   list), where it holds them, and the cross-session print for the rest. A trade of two labels' people must stop it.
+- **Oregon: a list that prints the full name (added 2026-12-08, 4x OR follow-ups item 2; decided under Chris's blanket
+  permission, for his review).** The dump prints the Oregon voters it left without a person id by their full name
+  (`Kate Lieber`, `Sara Gelser Blouin`; 2021 Regular Session 21,964 votes). The list is the Legislature's Open Data
+  Service, `Legislators?$filter=SessionKey eq '<key>'` (FirstName, LastName, Chamber, DistrictNumber), the one the record
+  reader (`stateRollCallEvidence.ts`) already reads. Rules 2 and 3–6 stand (as for CO/HI/MN: one Open States person by
+  names and district, no shared person, hand-checked entries first, same bytes, votes only). Rule 1 reads instead:
+  1. **One list row.** The label, letters only, is exactly one row's `FirstName LastName`, in the roll call's chamber
+     (the whole list for a roll call filed under the whole legislature: 2017, 2018, joint committees). The routes file
+     records `full_name`. A code label (`Rep Leif`, `Sen Winters`) fits no row and links no one. The list gives a
+     member's name of today and holds only the members seated at the session's end, so a renamed member, or one who left
+     during the session, fits no row and stays unlinked.
+
+  Record check (`check_official_list_links.py`, OLIS floor votes for 20 + 10 + 10 sampled bills fetched into a scratch
+  work folder): 2021 Regular Session 366 linked votes, 2023R1 18, 2024R1 106, 2022R1 2, all agree; the swap control
+  stops 2021 and 2024R1 (2023R1: too few people on a paired roll call to swap). 2017 pairs nothing (its roll calls are
+  filed under the whole legislature, which the check cannot pair); every 2017 and 2022R1 link is a person we do not hold.
+  A 2023R1 list read for 2021R1 stops `--override-routes`. Open States' own links compare nothing in Oregon (it never
+  links these labels), so that check was not used.
 - **California: a list that prints the label (added 2026-12-08, bill-history 4.x CA; decided overnight under Chris's
   blanket permission, for his review).** The Legislature's PUBINFO download holds LEGISLATOR_TBL: each member of a
   two-year session by the label its roll calls print (`author_name`: `Fong`, `Gonzalez Fletcher`), with first and last
