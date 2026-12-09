@@ -271,7 +271,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   console.log(`  sponsors: fill ${plan.sponsors.sponsorFills.length} (refused, already a cosponsor ${plan.sponsors.fillRefused.length}) · different, stored kept ${plan.sponsorDiffers.length} · cosponsor links add ${n(plan.sponsors.cosponsorAdds.length)} (held ${n(plan.sponsors.heldCosponsor.length)}, the lead ${plan.sponsors.leadNotCosponsor.length}) + new bills' own`);
   console.log(`  roll calls with a held voter: LegiScan ${n(c.lsRollCalls)} · stored (other sources) ${n(c.baseRollCalls)} · ${JSON.stringify(c.byDecision)}`);
   if (totalsUnknown) console.log(`  stored totals unknown (--stored-totals-unknown): paired on members ${n(c.pairedByMembers)} · stored unknown-total roll calls refused by that rule ${JSON.stringify(c.unknownTotalsRefused)} · roll-call-pairs.tsv ${decidedPairs.size} listed, ${unusedPairs.length} not made${unusedPairs.length ? ` (${unusedPairs.map(([os, ls]) => `${ls}=${os}: ${plan.rollCalls.get(ls)?.decision ?? 'not planned'}`).join(', ')})` : ''}`);
-  console.log(`  member votes: candidates ${n(c.lsVotes)} → add ${n(c.adds)} (whole roll calls ${n(c.addsWhole)}, members missing from a paired roll call ${n(c.addsOnPaired)}) · Open States holds ${n(c.osHolds)} · on refused roll calls ${n(c.refusedVotes)} · already held ${n(c.held)} · carry-over repeats ${n(c.carryRepeat)}`);
+  console.log(`  member votes: candidates ${n(c.lsVotes)} → add ${n(c.adds)} (whole roll calls ${n(c.addsWhole)}, members missing from a paired roll call ${n(c.addsOnPaired)}) · Open States holds ${n(c.osHolds)} · on refused roll calls ${n(c.refusedVotes)} · already held ${n(c.held)} · same core text held that day ${n(c.coreHeld)} · carry-over repeats ${n(c.carryRepeat)}`);
   console.log(`  disagreements (Open States wins, listed): ${plan.disagreements.length} · stored LegiScan rows the plan does not name: ${plan.storedLsNotPlanned.length}`);
   console.log(`  wrong_bill roll calls (corrections file, dropped whole): ${disk.wrongBill.length} · their stored LegiScan rows, left for the clean-up: ${plan.storedLsWrongBill.length}`);
   const dc = disk.counts;
@@ -398,6 +398,8 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
       cosponsors: rows.cosponsors.map((x) => ({ id: x.id, bill_id: x.billId, politician_id: x.politicianId })),
       votes: rows.votes.map((v) => ({ id: v.id, external_vote_id: v.externalVoteId, politician_id: v.politicianId })),
     } : undefined,
+    // A dry run lists the member votes it would add (roll call|politician), so a sample can be checked before --apply.
+    plannedVotes: apply ? undefined : plan.voteAdds.map(({ vote: v }) => `${v.externalVoteId}|${v.politicianId}`).sort(),
   };
   if (out) { fs.writeFileSync(out, JSON.stringify(report, null, 1), { flag: 'wx' }); console.log(`  wrote ${out}`); }
   if (!apply) return 0;
