@@ -274,6 +274,23 @@ describe('planSupplement: roll calls', () => {
     expect(p.rollCalls.get('legiscan-100')?.decision).toBe('write');
   });
 
+  it('stored rows of a wrong_bill roll call (dropped from the disk plan) are listed apart, not as rows the plan does not name', () => {
+    const inp = base({
+      storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [
+        sVote('legiscan-100', 'b1', 'A', 'yea', { source: 'legiscan', voteQuestion: 'House: Third Reading' }),
+        sVote('legiscan-200', 'b1', 'A', 'nay', { source: 'legiscan', voteQuestion: 'House: Third Reading' }),
+        sVote('legiscan-300', 'b1', 'B', 'nay', { source: 'legiscan', voteQuestion: 'House: Third Reading' }),
+      ],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea')],
+    });
+    expect(planSupplement(inp).storedLsNotPlanned.sort()).toEqual(['legiscan-200|A', 'legiscan-300|B']);
+    const p = planSupplement({ ...inp, wrongBill: new Set(['legiscan-200']) });
+    expect(p.storedLsNotPlanned).toEqual(['legiscan-300|B']);
+    expect(p.storedLsWrongBill).toEqual(['legiscan-200|A']);
+    expect(planSupplement(inp).storedLsWrongBill).toEqual([]);
+  });
+
   it('leaves out a carry-over repeat of the same member', () => {
     const carry = { sessionStartYear: 2018, held: new Set([`A|${legiscanCarryKey('HB1', '2017-03-01', 'House: Third Reading', 2, 0)}`]) };
     const p = planSupplement(base({

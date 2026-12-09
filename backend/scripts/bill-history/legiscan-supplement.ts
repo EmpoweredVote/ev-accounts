@@ -45,8 +45,10 @@
  *
  * People attach only through TRUSTED `legiscan` rows of the id map ('seat', 'id_crosswalk', 'manual') and the reviewed
  * rows of legiscan-session-person-routes.tsv. Values the official roll call contradicts are corrected from
- * legiscan-corrections.tsv. Reads: the session's bills and votes by session_id (each EXPLAINed first: a sequential scan on a
- * bill table stops the run), the id map by id_value. Never an unfiltered aggregate. Never reads party.
+ * legiscan-corrections.tsv; a `wrong_bill` roll call there (the journal shows it is another bill's vote) is dropped whole, and
+ * its stored rows are reported apart ("left for the clean-up"), not counted as rows the plan does not name. Reads: the
+ * session's bills and votes by session_id (each EXPLAINed first: a sequential scan on a bill table stops the run), the id map
+ * by id_value. Never an unfiltered aggregate. Never reads party.
  */
 import 'dotenv/config';
 import fs from 'node:fs';
@@ -194,6 +196,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const plan = planSupplement({
     state, storedBills, storedVotes, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
     lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag,
+    wrongBill: new Set(disk.wrongBill),
   });
   const c = plan.counts;
   const before = tally((await explained(q, READBACK_SQL, [sessionId])).rows);
@@ -205,6 +208,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   console.log(`  roll calls with a held voter: LegiScan ${n(c.lsRollCalls)} · stored (other sources) ${n(c.baseRollCalls)} · ${JSON.stringify(c.byDecision)}`);
   console.log(`  member votes: candidates ${n(c.lsVotes)} → add ${n(c.adds)} (whole roll calls ${n(c.addsWhole)}, members missing from a paired roll call ${n(c.addsOnPaired)}) · Open States holds ${n(c.osHolds)} · on refused roll calls ${n(c.refusedVotes)} · already held ${n(c.held)} · carry-over repeats ${n(c.carryRepeat)}`);
   console.log(`  disagreements (Open States wins, listed): ${plan.disagreements.length} · stored LegiScan rows the plan does not name: ${plan.storedLsNotPlanned.length}`);
+  console.log(`  wrong_bill roll calls (corrections file, dropped whole): ${disk.wrongBill.length} · their stored LegiScan rows, left for the clean-up: ${plan.storedLsWrongBill.length}`);
   const dc = disk.counts;
   console.log(`  people skipped (no trusted id): ${dc.unmatchedPeople} — votes ${n(dc.votesSkipped.not_held + dc.votesSkipped.two_people)}, sponsorships ${n(dc.sponsorshipsSkipped.not_held + dc.sponsorshipsSkipped.two_people)}`);
 
@@ -219,7 +223,8 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
     const untrusted = storedLs.filter((r) => !linked.has(r.politicianId));
     const byStricter = storedLs.filter((r) => linked.has(r.politicianId) && stricter(r.externalVoteId));
     console.log(`  CONTROL scope: stored LegiScan rows of people with no trusted id (never candidates) ${n(untrusted.length)} · on roll calls a stricter rule refuses ${n(byStricter.length)} (${new Set(byStricter.map((r) => r.externalVoteId)).size} roll calls: ${JSON.stringify(byStricter.reduce<Record<string, number>>((m, r) => { const d = plan.rollCalls.get(r.externalVoteId)!.decision; m[d] = (m[d] ?? 0) + 1; return m; }, {}))})`);
-    const expect = new Map(storedLs.filter((r) => linked.has(r.politicianId) && !stricter(r.externalVoteId)).map((r) => [`${r.externalVoteId}|${r.politicianId}`, f(r)]));
+    const wrongBill = new Set(disk.wrongBill);
+    const expect = new Map(storedLs.filter((r) => linked.has(r.politicianId) && !stricter(r.externalVoteId) && !wrongBill.has(r.externalVoteId)).map((r) => [`${r.externalVoteId}|${r.politicianId}`, f(r)]));
     const rows = supplementRows(plan, () => 'x');
     const got = new Map(rows.votes.map((r) => [`${r.externalVoteId}|${r.politicianId}`, f(r)]));
     const lacking = [...expect.keys()].filter((k) => !got.has(k));
@@ -318,7 +323,8 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const report = {
     state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, before, counts: c,
     bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, refusedBills: plan.refusedBills, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
-    refusedRollCalls: refused, disagreements: plan.disagreements, storedLsNotPlanned: plan.storedLsNotPlanned, skippedPeople: leads,
+    refusedRollCalls: refused, disagreements: plan.disagreements, storedLsNotPlanned: plan.storedLsNotPlanned,
+    wrongBill: disk.wrongBill, storedLsWrongBill: plan.storedLsWrongBill, skippedPeople: leads,
     added: apply ? {
       bills: rows.bills.map((b) => ({ id: b.id, external_id: b.externalId })), sponsorFills: rows.sponsorFills.map(([id, p]) => ({ id, old: null, new: p })),
       cosponsors: rows.cosponsors.map((x) => ({ id: x.id, bill_id: x.billId, politician_id: x.politicianId })),
