@@ -39,10 +39,10 @@ BEGIN
   SELECT count(*),
          count(*) FILTER (WHERE c.source = 'legiscan' AND c.roll_call_id IS NULL AND c.confirmed_from IS NULL),
          count(*) FILTER (WHERE EXISTS (
-           SELECT 1 FROM essentials.legislative_votes o
-            WHERE o.session_id = c.session_id AND o.politician_id = c.politician_id AND o.bill_id = c.bill_id
-              AND o.position = c.position
-              AND o.external_vote_id IN ('ocd-vote/28460891-ca0e-43d8-bbf8-af3f38686744', 'legiscan-1167294')))
+           SELECT 1 FROM essentials.legislative_votes k
+            WHERE k.session_id = c.session_id AND k.politician_id = c.politician_id AND k.bill_id = c.bill_id
+              AND k.position = c.position
+              AND k.external_vote_id IN ('ocd-vote/28460891-ca0e-43d8-bbf8-af3f38686744', 'legiscan-1167294')))
     INTO v_n, v_plain, v_twin
     FROM essentials.legislative_votes c
    WHERE c.session_id = 'b4514b22-c0fa-4880-8029-e01bdc624999' AND c.external_vote_id = 'legiscan-1167295';
