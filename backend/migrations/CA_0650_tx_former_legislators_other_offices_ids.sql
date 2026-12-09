@@ -128,7 +128,9 @@ BEGIN
      AND ((m.id_type, m.id_value) IN (SELECT id_type, id_value FROM ca_0650_rows)
           OR m.politician_id IN (SELECT politician_id FROM ca_0650_rows))
      AND NOT (m.match_method = 'manual' AND m.source LIKE '%(CA_0650)'
-              AND (m.politician_id, m.id_type, m.id_value) IN (SELECT politician_id, id_type, id_value FROM ca_0650_rows));
+              AND (m.politician_id, m.id_type, m.id_value) IN (SELECT politician_id, id_type, id_value FROM ca_0650_rows))
+     -- the senators' LegiScan rows CA_0654 added later (manual, tagged) keep a re-run idempotent
+     AND NOT (m.id_type = 'legiscan' AND m.match_method = 'manual' AND m.source LIKE '%(CA_0654)');
   IF v_bad IS NOT NULL THEN RAISE EXCEPTION 'CA_0650 PRE: id or person already mapped: %', v_bad; END IF;
 END $$;
 
@@ -150,8 +152,10 @@ BEGIN
   IF v_bad IS NOT NULL THEN RAISE EXCEPTION 'CA_0650 POST: not exactly one manual row on the right person for: %', v_bad; END IF;
   SELECT count(*) INTO v_n FROM essentials.legislative_politician_id_map WHERE source LIKE '%(CA_0650)';
   IF v_n <> 8 THEN RAISE EXCEPTION 'CA_0650 POST: % map rows carry the CA_0650 tag, expected 8', v_n; END IF;
+  -- CA_0654 (2026-12-09, after the wrong_bill guard PR #2067 merged) adds the two senators' LegiScan rows: only those may exist.
   SELECT count(*) INTO v_n FROM essentials.legislative_politician_id_map
-   WHERE id_type = 'legiscan' AND politician_id IN ('d3e165d2-27df-4c27-a2b7-807013c20bba', 'b207a60b-0879-4135-b6d3-164c5d5c5701');
+   WHERE id_type = 'legiscan' AND politician_id IN ('d3e165d2-27df-4c27-a2b7-807013c20bba', 'b207a60b-0879-4135-b6d3-164c5d5c5701')
+     AND source NOT LIKE '%(CA_0654)';
   IF v_n <> 0 THEN RAISE EXCEPTION 'CA_0650 POST: a senator (Watson, Buckingham) holds a LegiScan id: waits for the wrong-bill guard'; END IF;
   RAISE NOTICE 'CA_0650 OK: Goldman, Israel, Krause, Watson, Buckingham hold their Open States ids; the three House members their LegiScan ids (manual)';
 END $$;
