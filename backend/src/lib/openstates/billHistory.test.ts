@@ -934,6 +934,7 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'TN 114S2 upper 8765a8d9>80bf42b1',
       'NC 2025 lower 37e615d5>11c5404c', // 4x NC item 3: House "Johnson" is Rep. Jake Johnson, not Sen. Todd Johnson
       'NC 2025E1 upper 11c5404c>37e615d5', // and the Senate "Johnson" of 2025E1 is Todd Johnson, not Jake Johnson
+      'WI 2025 upper 17b43cb0>eba6f26b', // 4x WI item 4: Senate "Johnson" of 2025 is LaTonya Johnson, not Rep. Tara Johnson (sv0202)
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
