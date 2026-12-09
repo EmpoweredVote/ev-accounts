@@ -35,11 +35,15 @@
 -- ⚠ A re-run of openstates-import.ts --apply on MD 2022 writes the dump's legislative dates back (ON CONFLICT ... vote_date =
 --   EXCLUDED.vote_date): re-apply this file after any such run.
 --
+-- TIMEOUT: the role's statement_timeout is 2 min; this file's UPDATE ran past it on 2026-12-08 (rolled back), so it sets
+--   statement_timeout = '10min' for its own transaction only (SET LOCAL; CA_0539 precedent).
 -- IO: filtered by session_id (idx_leg_votes_session leads with it); one session per file, 131,839 rows rewritten.
 -- DRY RUN: node --env-file=.env scripts/dry-run-migration.mjs migrations/CA_0675_md_2022_roll_calls_calendar_dates.sql
 -- =============================================================================
 
 BEGIN;
+
+SET LOCAL statement_timeout = '10min';
 
 CREATE TEMP TABLE ca_0675_dates (external_vote_id text PRIMARY KEY, old_date date NOT NULL, new_date date NOT NULL) ON COMMIT DROP;
 INSERT INTO ca_0675_dates (external_vote_id, old_date, new_date) VALUES
