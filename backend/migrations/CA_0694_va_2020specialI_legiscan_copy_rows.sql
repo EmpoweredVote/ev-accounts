@@ -1,5 +1,6 @@
 -- CA_0694_va_2020specialI_legiscan_copy_rows.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2, A6).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; DELETE=54) under Chris's blanket yes (follow-ups run 2).
 --
 -- =====================================================================================================================
 -- CA_0694: delete 54 LegiScan member votes in VA 2020 Special Session I that repeat the same member's vote on LegiScan's record of the same LIS vote
