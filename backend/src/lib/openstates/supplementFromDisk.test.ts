@@ -247,6 +247,39 @@ describe('planSupplement: roll calls', () => {
     expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/1' });
   });
 
+  it('VA: pairs on LIS\'s action text before totals, so a same-tally roll call of another action is not a pair', () => {
+    // VA 2022 HB 1060 2022-02-03 (LIS HV0406 block vote, Hope not voting; HV0441 Passage #2). Open States' totals leave out the
+    // Speaker. On totals alone LegiScan's block vote paired Open States' Passage #2: Hope "disagreed", and LegiScan members
+    // missing from Passage #2 but held on the block vote were added beside their own row (2022: 98 member votes twice).
+    const q1 = 'House: VOTE: Block Vote Passage (99-Y 0-N)', q2 = 'House: VOTE: Passage #2 (100-Y 0-N)';
+    const inp = base({
+      state: 'VA', storedBills: [sBill('b1', 'HB 1060')], lsBills: [lsBill('9', 'HB1060')],
+      storedVotes: [sVote('ocd-vote/block', 'b1', 'H', 'not_voting', { yeaCount: 98, voteQuestion: q1 }), sVote('ocd-vote/block', 'b1', 'D', 'yea', { yeaCount: 98, voteQuestion: q1 }),
+        sVote('ocd-vote/pass2', 'b1', 'H', 'yea', { yeaCount: 99, voteQuestion: q2 })],
+      lsVotes: [lsVote('100', '9', 'HB1060', 'H', 'absent', { yeaCount: 99, voteQuestion: q1 }), lsVote('100', '9', 'HB1060', 'D', 'yea', { yeaCount: 99, voteQuestion: q1 }),
+        lsVote('100', '9', 'HB1060', 'R', 'yea', { yeaCount: 99, voteQuestion: q1 }), lsVote('101', '9', 'HB1060', 'H', 'yea', { yeaCount: 100, voteQuestion: q2 })],
+    });
+    const p = planSupplement(inp);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/block' });
+    expect(p.rollCalls.get('legiscan-101')).toEqual({ decision: 'supplement', against: 'ocd-vote/pass2' });
+    expect(p.disagreements).toEqual([]);
+    expect(keys(p)).toEqual(['legiscan-100|R']);
+    // Another state pairs on totals as before (the old pairing: D added beside its own block-vote row).
+    expect(keys(planSupplement({ ...inp, state: 'GA' }))).toContain('legiscan-100|D');
+  });
+
+  it('VA: a real difference on a text pair is still listed (control: the text pass does not hide disagreements)', () => {
+    const q = 'House: VOTE: Passage (51-Y 49-N)';
+    const p = planSupplement(base({
+      state: 'VA', storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', { yeaCount: 50, nayCount: 49, voteQuestion: q })],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'nay', { yeaCount: 51, nayCount: 49, voteQuestion: q }), lsVote('100', '9', 'HB1', 'B', 'yea', { yeaCount: 51, nayCount: 49, voteQuestion: q })],
+    }));
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/1' });
+    expect(p.disagreements).toEqual([expect.objectContaining({ politicianId: 'A', osVote: 'yea', lsVote: 'nay' })]);
+    expect(keys(p)).toEqual(['legiscan-100|B']);
+  });
+
   it('refuses the members missing on a paired roll call where two or more members disagree (os_disagree), and lists them', () => {
     // TX 86th, SB 21 2019-04-09 (Senate, 20-11): one bill, one day, several roll calls with the same tally. The Open States
     // roll call paired with LegiScan's "Read 3rd time", yet 9 of its 15 members hold the opposite value: its values are
