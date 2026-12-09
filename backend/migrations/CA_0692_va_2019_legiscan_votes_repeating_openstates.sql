@@ -1,5 +1,6 @@
 -- CA_0692_va_2019_legiscan_votes_repeating_openstates.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2, A5).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; DELETE=120) under Chris's blanket yes (follow-ups run 2).
 --
 -- =============================================================================
 -- CA_0692: delete 120 LegiScan member votes in VA 2019 that repeat the same member's Open States vote of one LIS action
