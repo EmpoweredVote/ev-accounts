@@ -1,5 +1,6 @@
 -- CA_0691_va_2026_six_committee_votes_from_lis.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2, A5).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; UPDATE=43, UPDATE=123) under Chris's blanket yes (follow-ups run 2).
 --
 -- =============================================================================
 -- CA_0691: VA 2026 (LegiScan 2237): six committee roll calls set to LIS's record (43 member votes, 123 rows' tallies)
