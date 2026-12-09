@@ -21,6 +21,7 @@
 import { FALLBACK_EXCLUDED_MTFCC_SQL_LIST } from './geoIdGuard.js';
 import { PHOTO_RESTRICTION_SELECT_SQL } from './photoRestriction.js';
 import { IS_INCUMBENT_SELECT_SQL } from './incumbency.js';
+import { SEAT_TRANSITION_SELECT_SQL, SEAT_TRANSITION_JOINS_SQL } from './transitionQuery.js';
 
 /**
  * Next primary/general date per office, as a lateral so a politician with no
@@ -117,39 +118,7 @@ export const DISTRICT_SELECT_FIELDS = `
     -- could not be keyed on anything at all, and it reached voters as a blank card. Selected on
     -- every politician query, held or not, so one shape answers both.
     o.id AS office_id,
-    -- 🔴 CC_0341 TRANSITION FIELDS, AND THE ADDRESS PATH IS THE SURFACE THEY EXIST FOR. They were
-    -- added to getPoliticiansFlatList only, so for a while /politicians returned
-    -- incoming_on = '2027-01-05' for the Los Angeles judge while an LA ADDRESS returned null for
-    -- the same person — two endpoints, same seat, contradictory transition state, and the null
-    -- was indistinguishable from "nobody is coming". Same lesson as office_description above:
-    -- THE DATA WAS CORRECT AND THE READ PATH WAS NOT. This select is office-rooted
-    -- (DISTINCT ON (o.id)) and office_next_term is one row per office, so the join cannot fan out.
-    ont.politician_id AS incoming_holder_id,
-    inc.full_name AS incoming_holder_name,
-    -- 🔴🔴 THIS WAS SERVING "Fri Nov 13" TO VOTERS — a weekday with no year. Measured live on
-    -- 2026-11-10 for a Reno address: City Attorney and Mayor both returned
-    -- incoming_on: "Fri Nov 13". The column was selected raw, node-postgres turned the 'date'
-    -- into a JS Date, and the mapper's String(row.incoming_on).slice(0, 10) cut up the Date's
-    -- human-readable form instead of an ISO string. The slice is harmless now that SQL emits
-    -- text, and it stays as a guard in case this ever selects a timestamp.
-    -- ▶ A FIELD CAN BE POPULATED, NON-NULL AND STILL NONSENSE. Nothing was null, nothing errored,
-    -- CI was green, and the value was unusable.
-    to_char(ont.term_start, 'YYYY-MM-DD') AS incoming_on,
-    -- 🔴 CC_0458: WHO WON, FOR THE SEATS THAT HAVE NO TERM ROW AT ALL. 1,334 offices carry a
-    -- recorded election winner and no office_terms row for the new term, so the three fields
-    -- above are NULL for every one of them and a voter sees only the person who is leaving.
-    -- This is a DIFFERENT CLAIM and it stays in different fields: incoming_on says when somebody
-    -- TAKES OFFICE, pending_* says only that they won a count. A certified result is not a fact
-    -- about who holds the seat, and 1,943 of the 1,945 November winners are not even certified —
-    -- they are 'called', which a canvass can reverse. pending_certainty is what the renderer
-    -- hedges the sentence on; it is not decoration.
-    -- The two views are disjoint by construction (office_pending_winner excludes anything in
-    -- office_next_term), so no office ever populates both sets of fields.
-    -- Same to_char rule as above, for the same reason.
-    to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
-    opw.certainty AS pending_certainty,
-    opw.seats AS pending_seats,
-    opw.winners AS pending_winners,
+${SEAT_TRANSITION_SELECT_SQL},
     -- 🔴 THE GROUP PAYLOAD RIDES ON EVERY SIBLING OFFICE ROW, BECAUSE THIS RESPONSE IS FLAT AND
     -- ONE ROW PER OFFICE. A multi-seat race attaches ALL its winners to ONE office row — Maryland
     -- House District 13 elects three delegates from one race — so the sibling seats carry no
@@ -200,24 +169,14 @@ export const DISTRICT_JOINS = `
     -- the expired holder; such a seat now correctly reads as vacant.
     LEFT JOIN essentials.office_current_holder och ON och.office_id = o.id
     LEFT JOIN essentials.politicians p ON p.id = och.politician_id
-    -- CC_0341: the successor who has not taken office yet. LEFT JOIN, and it must stay one —
-    -- almost no office has a successor waiting, so an inner join would empty every address
-    -- result. One row per office, so no fan-out, and no condition on it may constrain the match.
-    LEFT JOIN essentials.office_next_term ont ON ont.office_id = o.id
-    LEFT JOIN essentials.politicians inc ON inc.id = ont.politician_id
-    -- CC_0458: the election result, for seats with no dated term. Both of these are LEFT JOINs
-    -- and must stay LEFT JOINs — 1,334 offices of 11,155 have a pending winner, so an inner join
-    -- would empty almost every address result, which is the same hazard the office_next_term
-    -- join above carries.
-    -- 🔴 NEITHER MAY FAN THE RESULT SET OUT. office_pending_winner is exactly one row per office
-    -- (DISTINCT ON (o.id) inside the view) and district_seat_group is exactly one row per
-    -- (district_id, chamber_id), both gated at zero in CC_0458's post-verify. The DISTINCT ON
-    -- below must remain the thing that GUARANTEES one row per office, never a thing papering
-    -- over a duplicate these joins introduced.
+${SEAT_TRANSITION_JOINS_SQL}
+    -- 🔴 district_seat_group is exactly one row per (district_id, chamber_id), gated at zero in
+    -- CC_0458's post-verify, so it cannot fan out either. The DISTINCT ON below must remain the
+    -- thing that GUARANTEES one row per office, never a thing papering over a duplicate these
+    -- joins introduced.
     -- 🔴 IS NOT DISTINCT FROM, never a plain equality. A seat whose chamber_id is NULL never
     -- matches an = comparison, so equality silently drops the group for those rows and the body
     -- reads to a voter as having nothing coming.
-    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
     LEFT JOIN essentials.district_seat_group dsg
       ON dsg.district_id = o.district_id
       AND dsg.chamber_id IS NOT DISTINCT FROM o.chamber_id
