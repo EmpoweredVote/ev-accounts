@@ -32,6 +32,9 @@
  *   On the regular session such a bill is refused with all its roll calls (`special_series`, listed) before any shadow rule
  *   sees it (TN 112 HJR 7005 has HJR 54's summary and date and is a real 112S1 resolution), and a roll call on a regular bill
  *   dated inside a held special's dates is refused (`special_window`: TN 111 SB 1, 2, 5 on 2020-08-12 are 111S2's).
+ *   Virginia, a special session folded into the regular one (`foldedFrom`, --folded-from): LegiScan keeps VA 2021 Special
+ *   Session I apart (1828) and repeats the regular session's roll calls on continued bills in it under new ids; a roll call
+ *   dated before the special began is refused (`before_special`).
  *   TERM_DATED_STATES (TN): a roll call dated before the session row's first year or after its last day is another
  *   assembly's (`outside_term`; TN 111 HB 1490 2018-02-12, SB 280 2015-03-31), as the Open States import leaves it out.
  * Roll calls (the first rule that fits decides):
@@ -78,8 +81,8 @@ export interface StoredVote {
   yeaCount: number; nayCount: number; voteQuestion: string; source: string;
 }
 
-export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'os_holds' | 'members_missing' | 'held' | 'carry_repeat' | 'prior_session' | 'special_series' | 'special_window' | 'outside_term' | 'unpaired';
-export type RollCallDecision = 'write' | 'supplement' | 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'prior_session' | 'special_series' | 'special_window' | 'outside_term' | 'unpaired';
+export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'os_holds' | 'members_missing' | 'held' | 'carry_repeat' | 'prior_session' | 'special_series' | 'special_window' | 'outside_term' | 'unpaired' | 'before_special';
+export type RollCallDecision = 'write' | 'supplement' | 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'prior_session' | 'special_series' | 'special_window' | 'outside_term' | 'unpaired' | 'before_special';
 
 /**
  * States whose LegiScan General Assembly dataset also holds the assembly's extraordinary sessions, which Open States (and the
@@ -108,6 +111,13 @@ export interface SupplementInput {
   firstYear?: number;
   /** --carry-over (VA): a LegiScan roll call dated before `firstYear` repeats the previous session's and is refused whole. */
   refuseBeforeFirstYear?: boolean;
+  /**
+   * A special session LegiScan keeps apart while Open States folds it into this row's session (VA 2021 Special Session I,
+   * LegiScan 1828, inside Open States "2021"): the day the special began. LegiScan's special dataset repeats the regular
+   * session's roll calls on continued bills under new ids; every roll call dated before this day is refused
+   * (`before_special`): the regular session's own dataset offers it.
+   */
+  foldedFrom?: string;
   /**
    * A regular session whose dataset also holds its assembly's extraordinary sessions (SPECIAL_SERIES_FROM): a bill numbered
    * `seriesFrom` or above is refused with its roll calls (`special_series`), and a roll call on another bill dated inside a
@@ -294,6 +304,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     if (priorRc.has(r.id) || (on('prior_session') && inp.refuseBeforeFirstYear && inp.firstYear && r.date && Number(r.date.slice(0, 4)) < inp.firstYear)) {
       decisions.set(r.id, { decision: 'prior_session' }); continue;
     }
+    if (on('before_special') && inp.foldedFrom && r.date && r.date < inp.foldedFrom) { decisions.set(r.id, { decision: 'before_special' }); continue; }
     if (on('outside_term') && inp.term && termVerdict(inp.term.start, inp.term.end, r.date) !== 'keep') { decisions.set(r.id, { decision: 'outside_term' }); continue; }
     if (specialRc.has(r.id)) { decisions.set(r.id, { decision: 'special_series' }); continue; }
     const win = on('special_window') && r.date ? inp.specials?.windows.find((w) => w.start <= r.date! && r.date! <= w.end) : undefined;
@@ -372,7 +383,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   const storedLsNotPlanned = [...storedLsKeys].filter((k) => !candKeys.has(k) && !isWrongBill(k));
   const storedLsWrongBill = [...storedLsKeys].filter((k) => !candKeys.has(k) && isWrongBill(k)).sort();
 
-  const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0, os_disagree: 0, prior_session: 0, special_series: 0, special_window: 0, outside_term: 0, unpaired: 0 } as Record<RollCallDecision, number>;
+  const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0, os_disagree: 0, prior_session: 0, special_series: 0, special_window: 0, outside_term: 0, unpaired: 0, before_special: 0 } as Record<RollCallDecision, number>;
   for (const d of decisions.values()) byDecision[d.decision]++;
   return {
     newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned, storedLsWrongBill,
