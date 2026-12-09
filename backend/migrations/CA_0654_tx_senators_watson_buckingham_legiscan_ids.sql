@@ -1,6 +1,8 @@
 -- CA_0654_tx_senators_watson_buckingham_legiscan_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history combined follow-ups
 -- run, worker A1c: 9x-tx-people-leads item 4 / 4x-tx-followups item 4, the "Waiting on: #2067" step).
+-- APPLIED to prod 2026-12-09 under Chris's blanket permission for the combined follow-ups run (apply-migration-file.mjs;
+-- 2 inserted; gate passed). The supplement re-runs that follow are recorded in the follow-up files.
 --
 -- =============================================================================
 -- CA_0654: LegiScan ids for two former Texas senators who hold another office we track: Kirk Watson (Mayor of Austin) and
