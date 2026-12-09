@@ -28,7 +28,8 @@
  *                       Open States dump gives no counts) on bill + date + chamber and their members (rollCallPairing.ts
  *                       pairUnknownTotals; the planner header has the rule). The members LegiScan lists per roll call, trusted
  *                       or not, are read from the dataset's vote files. Without it such a roll call refuses LegiScan's (os_loose).
- *   --out               the report: counts, every refused roll call with its rule, disagreements (Open States wins), sponsor
+ *   --out               the report: counts, every roll call written whole (to check a sample on the legislature's record:
+ *                       LegiScan files some under a neighbouring bill), every refused roll call with its rule, disagreements (Open States wins), sponsor
  *                       differences, skipped people (with whether our seat history could pair them: a lead, never a link)
  *                       and, with --apply, every inserted row's id (the rollback: a keyed delete). Written BEFORE the
  *                       transaction; refuses to overwrite a file.
@@ -358,6 +359,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
     state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, pairedOnly, storedTotalsUnknown: totalsUnknown, before, counts: c,
     pairedByMembers: [...plan.rollCalls].filter(([, d]) => d.by === 'members').map(([id, d]) => ({ legiscan: id, stored: d.against })),
     bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, refusedBills: plan.refusedBills, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
+    wholeRollCalls: [...plan.rollCalls].filter(([, d]) => d.decision === 'write').map(([id]) => id).sort(),
     refusedRollCalls: refused, disagreements: plan.disagreements, storedLsNotPlanned: plan.storedLsNotPlanned,
     wrongBill: disk.wrongBill, storedLsWrongBill: plan.storedLsWrongBill, skippedPeople: leads,
     added: apply ? {
