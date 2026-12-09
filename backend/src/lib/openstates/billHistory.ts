@@ -28,7 +28,7 @@ import type { CrosswalkRow } from './crosswalk.js';
 import type { OverrideRoutes } from './overrideRoutes.js';
 import { fixedPerson, loadChamberPersonFixes, type ChamberPersonFix } from './chamberPersonFixes.js';
 import { loadBillCopies, sourceKey, type BillCopy } from './billCopies.js';
-import { copyCandidates, partOf, sameVoters, sessionCopies, undecided, type CopyCandidateGroup, type CopyDecision } from './rollCallCopies.js';
+import { copyCandidates, partOf, sameVoters, sameVotersBySurname, sessionCopies, undecided, type CopyCandidateGroup, type CopyDecision } from './rollCallCopies.js';
 import { resolveMemberIds } from '../memberIds.js';
 import { STATE_NAMES, jurisdictionFor, normalizeVoteCast, parseIsoDate } from '../legiscan/helpers.js';
 
@@ -238,7 +238,13 @@ export function voterKey(name: string): string {
   return t.length ? `${t[0]} ${t[t.length - 1]}` : name;
 }
 
-interface CopyEvent { plan: SessionPlan; billId: string; date: string | null; org: string; motion: string; allCounts: string[]; voters: Map<string, string>; createdAt: number | null }
+interface CopyEvent { plan: SessionPlan; billId: string; date: string | null; org: string; motion: string; allCounts: string[]; voters: Map<string, string>; createdAt: number | null; rawMotion: string }
+/**
+ * A roll call of a session NOT planned, read only because roll-call-copies.tsv names it as the kept roll call of a copy in
+ * a planned session (Oregon 2018 Regular Session repeats two 2017 SB 689 roll calls under new ids, still dated 2017; the
+ * Legislature lists SB 689 only under 2017R1, its 2018 veto motion included). Never written: the earlier session's load wrote it.
+ */
+export interface KeptElsewhere { sessionStart: string | null; sessionIdentifier: string; billNumber: string; date: string | null; org: string; rawMotion: string; allCounts: string[]; voters: Map<string, string> }
 const rollCallKey = (e: CopyEvent) => [e.billId, e.date, e.org, e.motion].join('|');
 const copyKey = (e: CopyEvent) => [rollCallKey(e), [...e.allCounts].sort().join(',')].join('|');
 
@@ -248,7 +254,8 @@ const copyKey = (e: CopyEvent) => [rollCallKey(e), [...e.allCounts].sort().join(
  * session, a listed copy that is not the same roll call as the one it names (key and voters), and a listed partial
  * that is not an incomplete listing of it (bill, date, chamber, motion, and partOf).
  */
-function planCopies(state: string, plans: SessionPlan[], events: Map<string, CopyEvent>, decisions: CopyDecision[]): Set<string> {
+function planCopies(state: string, plans: SessionPlan[], events: Map<string, CopyEvent>, decisions: CopyDecision[],
+  elsewhere: Map<string, KeptElsewhere> = new Map(), billNumber: (billId: string) => string = () => ''): Set<string> {
   const dropped = new Set<string>();
   for (const plan of plans) {
     if (plan.status !== 'load') continue;
@@ -257,6 +264,26 @@ function planCopies(state: string, plans: SessionPlan[], events: Map<string, Cop
     const byId = new Map(mine);
     for (const [copy, kept] of decided.copies) {
       const c = byId.get(copy), k = byId.get(kept);
+      const other = k ? undefined : events.get(kept); // the kept roll call in another session planned in the same run
+      const far: KeptElsewhere | undefined = k ? undefined : other ? {
+        sessionStart: other.plan.session?.startDate ?? null, sessionIdentifier: other.plan.identifier, billNumber: billNumber(other.billId),
+        date: other.date, org: other.org, rawMotion: other.rawMotion, allCounts: other.allCounts, voters: other.voters,
+      } : elsewhere.get(kept);
+      if (c && far) {
+        // The kept roll call is in another session: it must be an EARLIER one, and the copy must be the same roll call by
+        // bill number (two bill objects), date, chamber organization, the dump's own motion, every total and every voter
+        // (a departed member renamed "Rep <Surname>" by the later scrape matches by surname: sameVotersBySurname).
+        if (decided.partial.has(copy)) throw new Error(`roll-call-copies: ${copy} is listed partial of ${kept}, which is in another session (${far.sessionIdentifier}); only "copy" can name a roll call of an earlier session`);
+        const start = plan.session?.startDate ?? null;
+        if (!far.sessionStart || !start || far.sessionStart >= start) {
+          throw new Error(`roll-call-copies: ${state} ${plan.identifier}: ${kept} is in ${far.sessionIdentifier}, which is not an earlier session; a copy names the earlier listing as the one kept`);
+        }
+        const same = billNumber(c.billId) === far.billNumber && c.date === far.date && c.org === far.org && c.rawMotion === far.rawMotion
+          && [...c.allCounts].sort().join(',') === [...far.allCounts].sort().join(',') && sameVotersBySurname(far.voters, c.voters);
+        if (!same) throw new Error(`roll-call-copies: ${copy} is not the same roll call as ${kept} of ${far.sessionIdentifier} (bill number, date, chamber, motion, totals or voters differ)`);
+        dropped.add(copy);
+        continue;
+      }
       if (!c || !k) throw new Error(`roll-call-copies: ${state} ${plan.identifier}: this extract does not hold ${!c ? copy : kept}`);
       if (decided.partial.has(copy)) {
         if (rollCallKey(c) !== rollCallKey(k) || !partOf(c.voters, k.voters)) throw new Error(`roll-call-copies: ${copy} is not an incomplete listing of ${kept} (bill, date, chamber or motion differ, a member voted differently, or ${kept} names no more members)`);
@@ -737,10 +764,14 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     }
   }
   const previousBillNumber = new Map<string, string>(); // bill uuid → number, for the previous sessions' roll calls
+  // bill uuid → number of the sessions not planned, kept only when roll-call-copies.tsv names a planned session (KeptElsewhere)
+  const keptElsewhereBills = (opts.copies ?? []).some((d) => d.state === state && d.source === 'openstates' && d.decision !== 'real'
+    && [...loadBySessionUuid.values()].some((p) => p.identifier === d.session));
+  const otherBillNumber = new Map<string, string>();
   for await (const r of rows('bill')) {
     if (carry && previousOf.has(r.legislative_session_id!)) previousBillNumber.set(r.id!, r.identifier ?? '');
     const plan = loadBySessionUuid.get(r.legislative_session_id!);
-    if (!plan) continue;
+    if (!plan) { if (keptElsewhereBills) otherBillNumber.set(r.id!, r.identifier ?? ''); continue; }
     bills.set(r.id!, {
       plan, sessionUuid: r.legislative_session_id!, classes: new Set(), passed: !!r.latest_passage_date, sources: new Set(), sponsorships: [],
       bill: {
@@ -813,12 +844,20 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     plan: SessionPlan; billId: string; motion: string; date: string | null; result: string; chamber: string | null; yes: number; no: number;
     /** For the copy test (rollCallCopies.ts): organization, every count, every voter by name, the scrape time. */
     org: string; allCounts: string[]; voters: Map<string, string>; createdAt: number | null;
+    /** The dump's own motion text, before a size rule rewrites `motion` (compared with a roll call of another session). */
+    rawMotion: string;
     /** The copy bill this roll call was listed on (bill-copies.tsv), now planned on the kept bill. */
     fromCopy?: string;
   }
   const chambers = new Map<string, string>();
   for await (const r of rows('organization')) if (r.classification === 'lower' || r.classification === 'upper') chambers.set(r.id!, r.classification);
   const events = new Map<string, EventWork>();
+  // Kept roll calls of copies (roll-call-copies.tsv) that sit in a session not planned (an earlier one): read, never written.
+  const plannedIdentifiers = new Set([...loadBySessionUuid.values()].map((p) => p.identifier));
+  const keptElsewhereIds = new Set((opts.copies ?? []).filter((d) => d.state === state && d.source === 'openstates'
+    && d.decision !== 'real' && plannedIdentifiers.has(d.session)).map((d) => d.keptId));
+  const elsewhere = new Map<string, KeptElsewhere>();
+  const sessionByUuid = new Map([...dumpSessions.values()].map((d) => [d.id!, d]));
   const previousKeys = new Map<string, Set<string>>(); // planned session uuid → carryKey of the previous session's roll calls
   for await (const r of rows('voteevent')) {
     const later = carry ? previousOf.get(r.legislative_session_id!) : undefined;
@@ -828,7 +867,17 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       previousKeys.set(later, set);
     }
     const plan = loadBySessionUuid.get(r.legislative_session_id!);
-    if (!plan) continue;
+    if (!plan) {
+      if (keptElsewhereIds.has(r.id!)) {
+        const s = sessionByUuid.get(r.legislative_session_id!);
+        elsewhere.set(r.id!, {
+          sessionStart: day(s?.start_date ?? null), sessionIdentifier: s?.identifier ?? r.legislative_session_id!,
+          billNumber: (r.bill_id && otherBillNumber.get(r.bill_id)) || '', date: day(r.start_date), org: r.organization_id ?? '',
+          rawMotion: r.motion_text || 'Vote', allCounts: [], voters: new Map(),
+        });
+      }
+      continue;
+    }
     const fromCopy = r.bill_id && copyOf.has(r.bill_id) ? r.bill_id : undefined;
     const billId = fromCopy ? copyOf.get(fromCopy)! : r.bill_id;
     const b = billId ? bills.get(billId) : undefined;
@@ -838,6 +887,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     events.set(r.id!, {
       fromCopy, plan, billId, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), chamber: (r.organization_id && chambers.get(r.organization_id)) || null, yes: 0, no: 0,
       org: r.organization_id ?? '', allCounts: [], voters: new Map(), createdAt: Number.isFinite(created) ? created : null,
+      rawMotion: r.motion_text || 'Vote',
     });
   }
   if (carry) {
@@ -862,6 +912,8 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     }
   }
   for await (const r of rows('votecount')) {
+    const far = elsewhere.get(r.vote_event_id!);
+    if (far) far.allCounts.push(`${r.option}=${r.value}`);
     const e = events.get(r.vote_event_id!);
     if (!e) continue;
     e.allCounts.push(`${r.option}=${r.value}`);
@@ -877,7 +929,10 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
       e.voters.set(voterKey(r.voter_name ?? ''), r.option ?? '');
       voters.set(r.vote_event_id!, (voters.get(r.vote_event_id!) ?? 0) + 1);
     }
-    else seenRows.votes.add(r.id!);
+    else {
+      elsewhere.get(r.vote_event_id!)?.voters.set(voterKey(r.voter_name ?? ''), r.option ?? '');
+      seenRows.votes.add(r.id!);
+    }
   }
   // A roll call whose listed voters leave out a whole side its totals count (TALLY_CHECKED_STATES): left out, with its votes.
   if (TALLY_CHECKED_STATES.has(state)) {
@@ -990,7 +1045,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     }
   }
 
-  const dropped = planCopies(state, [...loadBySessionUuid.values()], events, opts.copies ?? []);
+  const dropped = planCopies(state, [...loadBySessionUuid.values()], events, opts.copies ?? [], elsewhere, (id) => bills.get(id)?.bill.number ?? '');
 
   // --- Who we hold. One lookup for every person id the plan names.
   const personIds = new Set<string>();

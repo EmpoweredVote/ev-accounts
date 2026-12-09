@@ -14,6 +14,13 @@
  *   - or both rows cite one roll call of the legislature (LegiScan `state_link`, Maine's "RC #").
  * Each decision is a row of backend/data/bill-history/roll-call-copies.tsv, with the record it was read from.
  *
+ * Across sessions (2026-12-08, Oregon 2018 Regular Session): the dump can repeat a roll call of an EARLIER session under a
+ * later one, with new ids and the old date (SB 689's two 2017 third readings, listed again in 2018; the Legislature lists
+ * SB 689 only under 2017R1). A `copy` row names the later session, the repeat as copy_id and the earlier roll call as
+ * kept_id. The planner reads the kept roll call from the extract and compares it by bill number (the two sessions hold two
+ * bill objects), date, chamber, the dump's motion, every total and every voter; a kept roll call in a later session, or a
+ * `partial` across sessions, is refused (billHistory.ts planCopies, KeptElsewhere).
+ *
  * `partial` (2026-12-07, Ohio 135th): an INCOMPLETE listing of one roll call, beside the full one. Ohio's website vote
  * page leaves out some members who have since left (HB 269, Senate, 2024-02-28: the journal lists one passage vote,
  * 32-0, naming every senator; a later Open States scrape of the website holds it as 30-0 without Johnson and Kunze).
@@ -126,6 +133,32 @@ export function sameVoters(a: Map<string, string>, b: Map<string, string>, renam
   for (const [v, p] of b) if (!a.has(v)) onlyB.push(p);
   if (onlyA.length > renames || onlyB.length > renames) return false;
   return onlyA.sort().join() === onlyB.sort().join();
+}
+
+/**
+ * For a roll call of an EARLIER session repeated under a later one (cross-session copy rows only): every member named on
+ * both sides voted the same, and each member named only by the later listing is matched to exactly one member named only
+ * by the earlier one, by surname (the last word of the voter key) and with the same vote. Oregon's 2018 re-scrape prints
+ * the five House members who had left by then as "Rep Bentz", "Rep Hack" … beside the 2017 listing's full names. No count
+ * cap (unlike sameVoters), because each rename must name its own member.
+ */
+export function sameVotersBySurname(kept: Map<string, string>, later: Map<string, string>): boolean {
+  const onlyKept: Array<[string, string]> = [];
+  for (const [v, p] of kept) {
+    const q = later.get(v);
+    if (q === undefined) onlyKept.push([v, p]);
+    else if (q !== p) return false;
+  }
+  const onlyLater = [...later].filter(([v]) => !kept.has(v));
+  if (onlyKept.length !== onlyLater.length) return false;
+  const surname = (v: string) => v.split(' ').pop() ?? v;
+  const used = new Set<string>();
+  for (const [v, p] of onlyLater) {
+    const hits = onlyKept.filter(([k]) => surname(k) === surname(v));
+    if (hits.length !== 1 || hits[0][1] !== p || used.has(hits[0][0])) return false;
+    used.add(hits[0][0]);
+  }
+  return true;
 }
 
 /**
