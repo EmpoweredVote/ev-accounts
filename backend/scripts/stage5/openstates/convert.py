@@ -276,7 +276,8 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
                     "ks_bill_page": True, "ks_texts": True},
              "CO": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "co_texts": True,
                     "member_list_votes": True},
-             "ND": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nd_links": True},
+             "ND": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nd_links": True,
+                    "member_list_votes": True},
              "MN": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "member_list_votes": True},
              "NV": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nv_links": True,
                     "https_texts": True},
@@ -1124,8 +1125,51 @@ def or_list_rows(body, url, ch):
              "district": district_key(str(r["DistrictNumber"])), "full": f"{r['FirstName'].strip()} {r['LastName'].strip()}"} for r in got]
 
 
+# North Dakota (ADR 0010 § 5, added 2026-12-09, 4x ND follow-ups item 3). The 65th Assembly's dump votes with no person id
+# carry the family name the journal prints, with an initial where two members share it ("Anderson, B.", "Nelson, J.",
+# "Klein"), as Colorado's, Hawaii's and Minnesota's do. The Legislative Branch lists each Assembly's members by district,
+# ndlegis.gov/assembly/65-2017/regular/members/members-by-district: one page, both chambers, each member as
+# "Representative" / "Senator", the full name ("Jon O. Nelson", "Howard C. Anderson, Jr.", "Karla Rose Hanson") and
+# "District 14". The family name is read as the name's last word (a suffix dropped), so a two-word family name
+# ("Shannon Roers Jones") fits no label of its own; the row's names and district must still fit one Open States person.
+ND_MEMBER = re.compile(r'<li class="member-item[^"]*">([\s\S]*?)</li>')
+
+
+def nd_list_urls(ident):
+    n = int(ident) if re.fullmatch(r"\d{2}", ident or "") else None
+    return [(f"https://ndlegis.gov/assembly/{n}-{2017 + 2 * (n - 65)}/regular/members/members-by-district", None)] if n and n >= 60 else []
+
+
+def split_full(name):
+    """"Given [Middle] Family[, Jr.]" -> (family, given words, known): a suffix dropped; a quoted nickname kept as known."""
+    s = _text(name)
+    known = QUOTED.findall(s)
+    w = [x for x in re.split(r"[\s,]+", QUOTED.sub(" ", s)) if x and not NAME_SUFFIX.match(x)]
+    return (w[-1], w[:-1], known) if len(w) >= 2 else None
+
+
+def nd_list_rows(body, url, ch):
+    n = re.search(r"/assembly/(\d+)-", url).group(1)
+    title = re.search(r"<title>\s*(\d+)(?:st|nd|rd|th) Legislative Assembly Members\b", body)
+    if not title or title.group(1) != n:
+        sys.exit(f"{url}: the member list is of {title.group(1) + 'th Assembly' if title else 'no Assembly'}, not the {n}th")
+    out = []
+    for it in ND_MEMBER.findall(body):
+        c = re.search(r'member-chamber">\s*(Representative|Senator)\s*<', it)
+        nm = re.search(r'member-name">([^<]+)<', it)
+        d = re.search(r">\s*District (\d+[AB]?)\s*\|", it)   # 4A / 4B: the two House subdistricts of 2023 on
+        sp = split_full(nm.group(1)) if nm else None
+        if not c or not d or not sp:
+            sys.exit(f"{url}: a member the reader cannot read: {_text(it)[:120]!r}")
+        out.append({"family": sp[0], "given": sp[1], "known": sp[2], "chamber": "H" if c.group(1) == "Representative" else "S",
+                    "district": district_key(d.group(1))})
+    if not out:
+        sys.exit(f"{url}: the member list holds no member")
+    return out
+
+
 MEMBER_LISTS = {"CO": (co_list_urls, co_list_rows), "HI": (hi_list_urls, hi_list_rows), "MN": (mn_list_urls, mn_list_rows),
-                "OR": (or_list_urls, or_list_rows)}
+                "OR": (or_list_urls, or_list_rows), "ND": (nd_list_urls, nd_list_rows)}
 MEMBER_LIST_ROWS = {}   # session id -> the rows of every list of the session, or None when one is not on disk
 
 
