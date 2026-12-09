@@ -675,7 +675,33 @@ export async function getCouncilRecordByPolitician(
        JOIN essentials.legislative_roll_calls r ON r.id = v.roll_call_id
        JOIN essentials.legislative_bills b ON b.id = r.bill_id
        LEFT JOIN essentials.local_record_source_documents sd ON sd.id = r.confirmed_from
-       WHERE v.politician_id = $1 AND r.state = 'confirmed'
+       -- 🔴🔴 "v.roll_call_id IS NOT NULL" IS LOAD-BEARING AND LOOKS REDUNDANT. The inner join
+       -- below already discards a NULL roll_call_id, so this changes no row. What it changes is
+       -- the PLAN, and without it this endpoint took 30 SECONDS AND THEN 500ed in production.
+       --
+       -- DISTINCT ON (r.id) ... ORDER BY r.id asks for roll-call order, so the planner reached
+       -- for the only index that supplies it, idx_leg_votes_roll_call_id, and demoted
+       -- politician_id to a FILTER — walking the whole 1.5 GB index for every profile:
+       --
+       --   Index Scan using idx_leg_votes_roll_call_id  (cost=0.44..1179239.55)
+       --         Filter: (politician_id = $1)
+       --
+       -- Only ~5,070 rows in legislative_votes carry a roll_call_id at all (city roll calls are
+       -- a tiny corner of a table that is mostly state and federal votes). Saying so lets the
+       -- planner BitmapAnd that index against idx_leg_vote, which LEADS with politician_id:
+       --
+       --   BitmapAnd  (cost=171.51..171.51)
+       --         Bitmap Index Scan on idx_leg_votes_roll_call_id   (roll_call_id IS NOT NULL)
+       --         Bitmap Index Scan on idx_leg_vote                 (politician_id = $1)
+       --
+       -- Estimated cost 1,179,239 -> 178. 🔴 This is the rule in CLAUDE.md, in production: a
+       -- filter only saves reads when an index LEADS with the filtered column. Postgres 17
+       -- cannot skip into the middle of a composite index.
+       --
+       -- ⚠ It is a PLANNER CHOICE, not a guarantee. If this endpoint slows again, the durable
+       -- answer is a partial index — (politician_id, roll_call_id) WHERE roll_call_id IS NOT
+       -- NULL, about 5,000 entries — not another predicate.
+       WHERE v.politician_id = $1 AND v.roll_call_id IS NOT NULL AND r.state = 'confirmed'
        ORDER BY r.id`,
       [politicianId],
     )
