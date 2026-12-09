@@ -176,7 +176,7 @@ describe('corrections from the official roll call', () => {
   it("sets a held member's position and the roll call's tally to the official values", () => {
     const p = run([fix({}), fix({ kind: 'tally', peopleId: null, legiscanVote: '', officialVote: '', officialYea: 69, officialNay: 28 })]);
     expect(p.votes.map((v) => [v.politicianId, v.position, v.yeaCount, v.nayCount])).toEqual([['pol-1', 'yea', 69, 28], ['pol-2', 'yea', 69, 28]]);
-    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0 });
+    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, wrongPersonMoved: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0 });
   });
 
   it('checks a correction for a member we do not hold against the dataset, and writes no row', () => {
@@ -197,6 +197,23 @@ describe('corrections from the official roll call', () => {
     expect(p.corrected).toMatchObject({ wrongPersonDropped: 1, membersApplied: 0 });
     expect(() => run([fix({ kind: 'wrong_person', peopleId: 1, legiscanVote: 'Nay', officialVote: '' })])).toThrow(/dataset says Yea.*stale/);
     expect(() => run([fix({ kind: 'wrong_person', peopleId: 1, rollCallId: 777, legiscanVote: 'Yea', officialVote: '' })])).toThrow(/match nothing/);
+  });
+
+  it('moves a wrong_person row to the member the record names (official_people_id: MI 2021 Outman, Ricky -> Pat)', () => {
+    // 501 (Senate) lists only people 3, Yea; the record says the vote is people 1's.
+    const move = (o: Partial<Correction> = {}) =>
+      fix({ kind: 'wrong_person', rollCallId: 501, peopleId: 3, legiscanVote: 'Yea', officialVote: '', officialPeopleId: 1, ...o });
+    const p = run([move()]);
+    expect(p.votes.filter((v) => v.externalVoteId === 'legiscan-501').map((v) => [v.politicianId, v.position])).toEqual([['pol-1', 'yea']]);
+    expect(p.corrected).toMatchObject({ wrongPersonDropped: 0, wrongPersonMoved: 1 });
+    // the person the record names already has a row on the roll call: refused (a second row would count the member twice)
+    expect(() => run([move({ rollCallId: 500, officialPeopleId: 2 })])).toThrow(/already lists 2/);
+    // the dataset changed: stale
+    expect(() => run([move({ legiscanVote: 'Nay' })])).toThrow(/dataset says Yea.*stale/);
+    // a person we do not hold: no row, counted as skipped
+    const q = run([move({ officialPeopleId: 3333 })]);
+    expect(q.votes.some((v) => v.externalVoteId === 'legiscan-501')).toBe(false);
+    expect(q.corrected).toMatchObject({ wrongPersonMoved: 0, wrongPersonDropped: 1 });
   });
 
   it('drops a not_a_bill row: a bill number the legislature does not hold (TN 110 HB2730), only when it has no roll call', () => {
@@ -285,6 +302,20 @@ describe('corrections from the official roll call', () => {
     expect(parseCorrections(ok).map((c) => [c.kind, c.peopleId, c.legiscanVote, c.officialVote])).toEqual([['wrong_person', 10852, 'Yea', '']]);
     expect(() => parseCorrections(ok.replace('\tYea\t\tOutman', '\tYea\tNay\tOutman'))).toThrow(/wrong_person/);
     expect(() => parseCorrections(ok.replace('\t10852\t', '\t\t'))).toThrow(/wrong_person/);
+  });
+
+  it('parses official_people_id, a 14th column given only on a wrong_person row', () => {
+    const head = 'kind\tlegiscan_session_id\troll_call_id\tbill\tdate\tpeople_id\tmember\tlegiscan_vote\tofficial_vote\tofficial_label\tofficial_yea\tofficial_nay\tofficial_url\tofficial_people_id';
+    const wp = 'wrong_person\t1808\t987357\tHR0002\t2021-01-13\t10852\tRicky Outman\tYea\t\tOutman\t\t\thttps://www.legislature.mi.gov/a.htm';
+    const mb = 'member\t1408\t500\tHB1001\t2017-02-27\t2\tHeld Two\tNay\tYea\tYea\t\t\thttps://iga.in.gov/a.pdf';
+    const ok = `${head}\n${wp}\t22747\n${mb}\n`;
+    expect(parseCorrections(ok).map((c) => [c.kind, c.peopleId, c.officialPeopleId])).toEqual([['wrong_person', 10852, 22747], ['member', 2, null]]);
+    expect(parseCorrections(`${head}\n${wp}\t\n`)[0].officialPeopleId).toBeNull();
+    expect(() => parseCorrections(`${head}\n${mb}\t22747\n`)).toThrow(/official_people_id/);
+    expect(() => parseCorrections(`${head}\n${wp}\tPat\n`)).toThrow(/official_people_id/);
+    expect(() => parseCorrections(`${head}\n${wp}\t10852\n`)).toThrow(/official_people_id/);
+    // the 13-column header still reads; a 14th field then is refused
+    expect(() => parseCorrections(`${head.replace('\tofficial_people_id', '')}\n${wp}\t22747\n`)).toThrow(/14 fields/);
   });
 
   it('parses the corrections file strictly', () => {

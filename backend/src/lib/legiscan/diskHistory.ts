@@ -107,6 +107,10 @@ export function diskSessionName(state: string, entry: Pick<DatasetListEntry, 'ye
  * `member`: one member's position; `tally`: the roll call's official yea and nay counts; `wrong_person`: the dataset names a
  * member the official roll call shows is someone else (MI 2021: a senator's id on two House roll calls, where the House Journal
  * lists the representative of that name) — the row is dropped, written for nobody (a refusal: the right member's vote waits).
+ * A wrong_person row may name the record's member (`official_people_id`, the file's optional 14th column; follow-ups run 2,
+ * 2026-12-09, MI Pat Outman): the dataset's row is then planned for that member, with the dataset's value, as if LegiScan had
+ * filed it under them. Refused (throws) when the dataset already lists that member on the roll call: two rows would count them
+ * twice. A member we do not hold gets no row (the drop stands). The weekly job (weeklyGuard.ts) still only drops the row.
  * `not_a_bill`: a bill number the legislature does not hold (TN 110: LegiScan's HB2728–HB2819, filed 2018-02-01, are second records of
  * HB2428–HB2519; the General Assembly's bill search answers "Bill not found") — the bill is dropped from the plan. Only a bill with no
  * roll call: one that carries votes throws (never guess where its votes go).
@@ -135,20 +139,27 @@ export interface Correction {
   officialYea: number | null;
   officialNay: number | null;
   url: string;
+  /** wrong_person only: the LegiScan people id of the member the record names (the 14th column); null: drop the row. */
+  officialPeopleId?: number | null;
 }
 
 const CORRECTION_HEADER = ['kind', 'legiscan_session_id', 'roll_call_id', 'bill', 'date', 'people_id', 'member', 'legiscan_vote',
   'official_vote', 'official_label', 'official_yea', 'official_nay', 'official_url'];
+/** The optional 14th column: a header may name it; rows of a 14-column file may leave it off. */
+const OPTIONAL_COLUMN = 'official_people_id';
 
 /** Parse the corrections file strictly: a malformed row throws, because a dropped row would load a known-wrong vote. */
 export function parseCorrections(text: string): Correction[] {
   const lines = text.split('\n').map((l) => l.replace(/\r$/, '')).filter((l) => l.trim() && !l.startsWith('#'));
-  if (lines[0]?.split('\t').join('|') !== CORRECTION_HEADER.join('|')) throw new Error(`corrections: header must be ${CORRECTION_HEADER.join(' | ')}`);
+  const header = lines[0]?.split('\t').join('|');
+  const wide = header === [...CORRECTION_HEADER, OPTIONAL_COLUMN].join('|');
+  if (header !== CORRECTION_HEADER.join('|') && !wide) throw new Error(`corrections: header must be ${CORRECTION_HEADER.join(' | ')} [| ${OPTIONAL_COLUMN}]`);
   const seen = new Set<string>();
   return lines.slice(1).map((line, i) => {
     const f = line.split('\t');
     const where = `corrections row ${i + 2}`;
-    if (f.length !== CORRECTION_HEADER.length) throw new Error(`${where}: ${f.length} fields`);
+    if (f.length !== CORRECTION_HEADER.length && !(wide && f.length === CORRECTION_HEADER.length + 1)) throw new Error(`${where}: ${f.length} fields`);
+    const toPid = (f[CORRECTION_HEADER.length] ?? '').trim();
     const [kind, sid, rc, bill, , pid, , lsVote, offVote, , yea, nay, url] = f.map((x) => x.trim());
     const date = f[4].trim();
     if (kind !== 'member' && kind !== 'tally' && kind !== 'wrong_person' && kind !== 'not_a_bill' && kind !== 'wrong_bill' && kind !== 'date') throw new Error(`${where}: kind ${kind}`);
@@ -160,6 +171,7 @@ export function parseCorrections(text: string): Correction[] {
     if (kind === 'member' && (!/^\d+$/.test(pid) || !lsVote || !['Yea', 'Nay', 'Absent', 'NV'].includes(offVote))) throw new Error(`${where}: member row needs people_id, legiscan_vote and official_vote (Yea|Nay|Absent|NV)`);
     if (kind === 'wrong_person' && (!/^\d+$/.test(pid) || !lsVote || offVote)) throw new Error(`${where}: wrong_person row needs people_id and legiscan_vote, and no official_vote`);
     if (kind === 'tally' && (!/^\d+$/.test(yea) || !/^\d+$/.test(nay))) throw new Error(`${where}: tally row needs official_yea and official_nay`);
+    if (toPid && (kind !== 'wrong_person' || !/^\d+$/.test(toPid) || toPid === pid)) throw new Error(`${where}: official_people_id is a LegiScan people id, given only on a wrong_person row, never the row's own`);
     const key = kind === 'not_a_bill' ? `${kind}|${bill}` : `${kind}|${rc}|${pid}`;
     if (seen.has(key)) throw new Error(`${where}: listed twice`);
     seen.add(key);
@@ -167,6 +179,7 @@ export function parseCorrections(text: string): Correction[] {
       kind, sessionId: Number(sid), rollCallId: kind === 'not_a_bill' ? 0 : Number(rc), billNumber: bill, date,
       peopleId: kind === 'member' || kind === 'wrong_person' ? Number(pid) : null, legiscanVote: lsVote,
       officialVote: offVote, officialYea: kind === 'tally' ? Number(yea) : null, officialNay: kind === 'tally' ? Number(nay) : null, url,
+      officialPeopleId: toPid ? Number(toPid) : null,
     } as Correction;
   });
 }
@@ -211,6 +224,8 @@ export interface CorrectionCounts {
   rowsRetallied: number;
   /** Dataset member votes dropped by a wrong_person correction. */
   wrongPersonDropped: number;
+  /** Dataset member votes a wrong_person correction planned for the member the record names (official_people_id). */
+  wrongPersonMoved: number;
   /** Dataset bills dropped by a not_a_bill correction. */
   notABillDropped: number;
   /** Dataset roll calls dropped whole by a wrong_bill correction. */
@@ -244,7 +259,7 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   const dateFix = new Map(corrections.filter((c) => c.kind === 'date').map((c) => [c.rollCallId, c]));
   const wrongBillIds: string[] = [];
   const usedFix = new Set<Correction>();
-  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0 };
+  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0, wrongPersonMoved: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0 };
   if (entry.session_id !== ds.sessionId) throw new Error(`list entry is session ${entry.session_id}, folder is ${ds.sessionId}`);
   if (entry.dataset_hash !== ds.hash) throw new Error(`${state}-${ds.sessionId}: folder hash ${ds.hash} is not the listed hash ${entry.dataset_hash}`);
 
@@ -378,15 +393,24 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
       const tally = tallyFix.get(rcId);
       if (tally) { usedFix.add(tally); corrected.talliesApplied++; }
       for (const mv of rc.votes ?? []) {
-        const pid = Number(mv.people_id);
+        let pid = Number(mv.people_id);
         const wrong = wrongFix.get(`${rcId}|${pid}`);
         if (wrong) {
           if (String(mv.vote_text) !== wrong.legiscanVote) {
             throw new Error(`correction ${rcId}/${pid}: the dataset says ${mv.vote_text}, the corrections file says ${wrong.legiscanVote}; the file is stale`);
           }
           usedFix.add(wrong);
-          corrected.wrongPersonDropped++;
-          continue;
+          const to = wrong.officialPeopleId ?? null;
+          if (to !== null && (rc.votes ?? []).some((o: Json) => Number(o.people_id) === to)) {
+            throw new Error(`correction ${rcId}/${pid}: the dataset already lists ${to} on this roll call; moving the row would count them twice`);
+          }
+          if (to === null || !held(to)) {
+            if (to !== null) counts.votesSkipped[skip(to, 'votes')]++;
+            corrected.wrongPersonDropped++;
+            continue;
+          }
+          corrected.wrongPersonMoved++;
+          pid = to;
         }
         const fix = memberFix.get(`${rcId}|${pid}`);
         if (fix) {
