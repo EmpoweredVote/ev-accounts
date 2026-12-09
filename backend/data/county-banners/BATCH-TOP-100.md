@@ -1,0 +1,172 @@
+# County banners — the top-100-by-population batch, opened 2026-12-09
+
+**One job: put a photograph behind the 100 uncovered counties that the most people live in.
+That single batch moves the programme from 17.6% of Americans to about 51%.**
+
+This file is the batch's own record: what was measured to choose it, what is in it, how it runs,
+and the traps found on the way. The programme-wide notes stay where they are
+(`NE/PICKUP.md` for the method, the memory index for the doorbell).
+
+---
+
+## Why this batch exists: the denominator was wrong
+
+Counting counties made the programme look stalled — 248 of 3,144 is 7.9%, and 2,896 counties
+sounds like years of work. Counting **people** tells a different story, because Loving County,
+Texas has 48 residents and Los Angeles has 9.8 million.
+
+Measured 2026-12-09 by running the real `getBuildingImages()` resolver over all 3,144 counties in
+the Census file `co-est2024-alldata.csv` (`POPESTIMATE2024`), with one county that must resolve
+(31109 Lancaster NE) and one that must not (48301 Loving TX) as controls:
+
+| | |
+| --- | --- |
+| counties that resolve to a local banner | **248** — 225 county tier, 23 through a city key |
+| **people behind them** | **59.8M of 340.1M — 17.6%** |
+
+And the curve ahead is steep, because county population is extremely skewed:
+
+| next uncovered counties, in population order | cumulative reach |
+| --- | --- |
+| **+100** | **51.3%** |
+| +200 | 63.8% |
+| **+300** | 71.2% |
+| +500 | 80.1% |
+| +1,000 | 90.5% |
+
+🔴 **Working alphabetically through whole states is the most expensive possible order.**
+Nebraska's 93 counties bought 1.6 million people. Cook County alone buys 5.2 million.
+
+## Why the human stays in the loop: the ranker cannot pick
+
+Measured over all 229 `keep` rows in `essentials.county_banner_review`, matching each
+`chosen_title` against the saved sweep's own shortlist by `md5` (226 of 229 had a sweep file on
+this machine; the other 3 are Delaware, which was never swept here):
+
+| the operator chose the ranker's… | share |
+| --- | --- |
+| #1 | **23.0%** |
+| #2 | 23.9% |
+| #3 | 17.3% |
+| #4 | 17.7% |
+| #5 | 12.4% |
+| outside the shortlist of 5 | 5.8% |
+
+🔴 **That spread is flat. The ranker's ORDER inside its own shortlist carries no signal about
+which photograph is right** — picking its #1 automatically would be wrong three times in four.
+
+🟢 **But the shortlist itself is excellent: the right photograph is inside those five 94.2% of the
+time, out of a mean 544 files the sweep examined per county.** That is the division of labour the
+programme should keep: the machine narrows 544 to 5, and only a person can choose between the 5.
+
+## And the choosing is not the bottleneck
+
+From the gaps between consecutive `decided_at` values, excluding gaps over 10 minutes as breaks:
+
+| state | decisions in session | median gap | p90 | real working time |
+| --- | --- | --- | --- | --- |
+| California | 50 | **14 s** | 26 s | **14 minutes** |
+| Nebraska | 88 | **14 s** | 43 s | **33 minutes** |
+
+California's 58 decisions looked like they spanned two days. They were 14 minutes of work and
+three breaks. At 14 seconds a county, **every remaining county in the United States is about 12
+hours of review in total.**
+
+🔴 **The cost is everything AROUND the decision.** The 57 California and Delaware decisions sat
+three days with no images behind them, because cropping, uploading, writing the registry, writing
+the tests and opening the PR is a session of work per state. That gap — not the reviewing — is
+what makes the programme feel slow.
+
+---
+
+## What is in the batch
+
+**100 counties · 115,893,442 people · 33 states.** The smallest is Lancaster County, PA at
+563,293. The list is `uncovered`, sorted by `POPESTIMATE2024` descending.
+
+Two counties were deliberately handled differently:
+
+- **47037 Davidson County, TN was taken OUT.** ⚠ The Census calls it "Davidson County"; our own
+  government row calls it "Nashville, TN", and that is the string the browse path passes to the
+  resolver — so it already matches the `nashville` city key and shows Nashville's banner. A scan
+  keyed on Census names cannot see this. The 101st county took its place.
+- **06071 San Bernardino County, CA is IN the batch but is NOT re-swept.** It was swept on
+  2026-12-06 and already carries five candidates; it needs a different pick, not a new search.
+  🔴 Its row still reads `keep` with the photograph that was rejected — a bright yellow border
+  baked into the source. It is a re-decision, not a dead end.
+
+### Precondition, checked before any machine time was spent
+
+`listCounties()` refuses a state with no `G4020` polygons rather than reporting zero candidates
+for a state it cannot test against. All 52 state/territory FIPS codes hold complete, valid county
+polygons — **0 null, 0 invalid** — and **all 100 batch geoids resolve to one**, Connecticut's
+three planning regions (09110, 09170, 09190) and Baltimore city (24510) included. The check was
+run with a deliberate miss (`99999`) present, and reported it.
+
+### The counties, by state
+
+```
+AL 01073                                     MO 29189,29095
+AZ 04013                                     NC 37183,37119
+CA 06071  (already swept — re-decide only)   NJ 34003,34023,34013,34017,34029,34025,34039
+CO 08031,08005,08059                         NM 35001
+CT 09110,09190,09170                         NV 32003
+DC 11001                                     NY 36047,36081,36061,36103,36059,36005,36119,36029,36055
+FL 12086,12057,12095,12031,12103,            OH 39049,39035,39061
+   12071,12105,12101,12009,12127             OK 40109,40143
+GA 13121,13135,13067,13089                   OR 41051,41067
+IL 17031,17043,17097,17197                   PA 42101,42003,42091,42017,42045,42071
+KS 20091                                     RI 44007
+KY 21111                                     SC 45045
+MA 25017,25009,25025,25021,25005             TN 47157
+MD 24031,24033,24005,24003,24510             TX 48201,48113,48439,48029,48085,48121,
+MI 26163,26125,26099,26081                      48157,48215,48141,48339,48491
+MN 27053                                     UT 49035,49049
+                                             VA 51059
+                                             WA 53053,53061
+                                             WI 55079
+```
+
+## How it runs
+
+Two commands per state, both already in the repo:
+
+```
+npm run banners:candidates --prefix backend -- <ST> data/county-banners/<ST> --only <geoids>
+npm run banners:import     --prefix backend -- <ST> data/county-banners/<ST>
+```
+
+The import is run **per state, as soon as that state's sweep finishes**, so the review queue
+fills while the rest is still searching. A re-import cannot erase a decision: the upsert's `SET`
+list names only the sweep's own columns.
+
+⏱ **Measured on DC, the smoke test: 3m 12s for one county, 6,579 files swept, 5 candidates,
+5 frames uploaded.** On that rate the 98 counties still to sweep are roughly 5–8 hours of
+unattended machine time.
+
+🔴 **A green exit code is not evidence a state did anything.** The per-state counts
+(`N counties, N swept, N with at least one candidate`) go to the batch log and must be read.
+
+## ⚠ A caveat on "population", written down before anyone quotes it
+
+A county banner is only shown where **no city key matched** — a city banner always wins. So an
+address inside a curated city never sees its county's banner, and the people a county banner
+actually reaches is the county's population **minus** the curated cities inside it. The batch is
+still ordered correctly (Cook County has millions outside Chicago), but 51% is the upper bound of
+the reach, not a measurement of it.
+
+## ⚠ Three counties are showing another place's photograph — found, not fixed
+
+Loose substring keys in `CURATED_LOCAL` fire on county names that contain a curated city's name:
+
+| county | people | shows | why |
+| --- | --- | --- | --- |
+| **Parker County, TX** | 179,707 | `cities/parker.jpg` | Parker is a city in COLLIN county, 50 miles away |
+| Austin County, TX | 32,546 | `cities/austin.jpg` | the county is near Houston, not Austin |
+| Boise County, ID | 8,581 | `cities/boise.jpg` | Boise is in ADA county; `boise` is deliberately loose because the city's legal name is "Boise City" |
+
+Worcester County, MA → `cities/worcester.jpg` is the same mechanism but defensible: the city is
+in the county.
+
+🔴 **The fix is `match: 'exact'` on those keys, which changes behaviour for the CITIES too — it is
+not a one-line edit, and it is not part of this batch.**
