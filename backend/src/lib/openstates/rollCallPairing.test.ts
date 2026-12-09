@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pairRollCalls, pairUnknownTotals, totalsUnknown, type RollCall } from './rollCallPairing.js';
+import { actionText, pairRollCalls, pairUnknownTotals, totalsUnknown, type RollCall } from './rollCallPairing.js';
 
 // Side A: stored roll calls whose totals are 0-0 although members voted (KY 2020RS-2024RS: the Open States dump gives no
 // counts). Side B: LegiScan's, with totals. Members are politician ids.
@@ -91,5 +91,43 @@ describe('pairUnknownTotals', () => {
   it('ignoreChamber pairs a roll call that names no chamber', () => {
     const p = pairUnknownTotals(m(rc('os1', { P: 'yea' }, { chamber: null })), m(rc('ls1', { P: 'yea' }, { yea: 1 })), { ignoreChamber: true });
     expect(pairsOf(p)).toEqual(['os1=ls1']);
+  });
+});
+
+describe('pairRollCalls with the legislature\'s action text (VA)', () => {
+  // VA 2022 HB 1060, 2022-02-03, House: LIS HV0406 "Block Vote Passage (99-Y 0-N)" (Hope not voting) and HV0441 "Passage #2
+  // (100-Y 0-N)". Open States stores the Speaker-less totals (98-0 and 99-0), so on totals alone LegiScan's block vote (99-0)
+  // paired Open States' Passage #2 (99-0): 20 false "disagreements" on Hope, and members added beside their own row.
+  const os1 = rc('os-block', { H: 'not_voting', P: 'yea' }, { yea: 98, question: 'House: VOTE: Block Vote Passage (99-Y 0-N)' });
+  const os2 = rc('os-pass2', { H: 'yea', P: 'yea' }, { yea: 99, question: 'House: VOTE: Passage #2 (100-Y 0-N)' });
+  const ls1 = rc('ls-block', { H: 'absent', P: 'yea', R: 'yea' }, { yea: 99, question: 'House: VOTE: Block Vote Passage (99-Y 0-N)' });
+  const ls2 = rc('ls-pass2', { H: 'yea', P: 'yea', R: 'yea' }, { yea: 100, question: 'House: VOTE: Passage #2 (100-Y 0-N)' });
+  const pairs = (p: ReturnType<typeof pairRollCalls>) => p.pairs.map((x) => `${x.a.id}=${x.b.id}:${x.pass}`).sort();
+
+  it('actionText: the question with its LIS tally, committee prefix and "RC #" aside; null without a tally', () => {
+    expect(actionText('House Committee: Reported from Finance (21-Y 0-N)')).toBe('House: Reported from Finance (21-Y 0-N)');
+    expect(actionText('House: VOTE: Agree To (52-Y 46-N 1-A) RC #12')).toBe('House: VOTE: Agree To (52-Y 46-N 1-A)');
+    expect(actionText('House: Third Reading')).toBeNull();
+  });
+
+  it('without it the totals pass pairs the wrong roll call (the defect)', () => {
+    expect(pairs(pairRollCalls(m(os1, os2), m(ls1, ls2)))).toEqual(['os-block=ls-pass2:totals_differ', 'os-pass2=ls-block:exact']);
+  });
+
+  it('with it the same text pairs first, whatever the stored totals; differing texts never pair', () => {
+    expect(pairs(pairRollCalls(m(os1, os2), m(ls1, ls2), { text: (r) => actionText(r.question) }))).toEqual(['os-block=ls-block:text', 'os-pass2=ls-pass2:text']);
+    // Only Passage #2 stored: the block vote has no partner (its text differs), though the totals agree.
+    expect(pairs(pairRollCalls(m(os2), m(ls1), { text: (r) => actionText(r.question) }))).toEqual([]);
+  });
+
+  it('two roll calls with one text on a side are left to the totals pass (a repeat LIS lists twice)', () => {
+    const a = rc('os-a', { P: 'yea' }, { yea: 1, question: 'House: Passed (1-Y 0-N)' }), b = rc('os-b', { P: 'yea' }, { yea: 1, question: 'House: Passed (1-Y 0-N)' });
+    const p = pairRollCalls(m(a, b), m(rc('ls-a', { P: 'yea' }, { yea: 1, question: 'House: Passed (1-Y 0-N)' })), { text: (r) => actionText(r.question) });
+    expect(pairs(p)).toEqual(['os-a=ls-a:exact']);
+  });
+
+  it('a side with no tally in its text pairs on totals as before', () => {
+    const a = rc('os-a', { P: 'yea' }, { yea: 1, question: 'House: Passage' });
+    expect(pairs(pairRollCalls(m(a), m(rc('ls-a', { P: 'yea' }, { yea: 1, question: 'House: Passed (1-Y 0-N)' })), { text: (r) => actionText(r.question) }))).toEqual(['os-a=ls-a:exact']);
   });
 });

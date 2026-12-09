@@ -39,7 +39,10 @@
  *   no_date      no date to pair on.
  *   ls_twin      another LegiScan roll call agrees on bill, date, chamber, totals and question (its "RC #" aside), and the
  *                file has not decided the pair `real`.
- *   supplement   the merge's exact pass (rollCallPairing.ts) pairs it with a stored roll call: Open States stands. A member
+ *   supplement   the merge's exact pass (rollCallPairing.ts) pairs it with a stored roll call: Open States stands. Virginia
+ *                (ACTION_TEXT_STATES): LIS's action text, which both sources carry, pairs first, and two differing texts
+ *                never pair (Open States' House floor totals leave out the Speaker: VA 2022 HB 1060's LegiScan block vote
+ *                paired Open States' Passage #2 on totals). A member
  *                with a stored vote on that roll call is not written (Open States holds it; a different value is listed as
  *                a disagreement, Open States wins); a member without one is written (the "members missing" supplement).
  *                With `storedTotalsUnknown` (opt-in; KY 2020RS-2024RS, where the Open States dump gives no counts and every
@@ -66,7 +69,7 @@
 import { termVerdict, type BillPlan, type SessionPlan, type VotePlan } from './billHistory.js';
 import { writeSubjectsAndQueue } from './billHistoryWrite.js';
 import { aliasNumber, lsChamber, mergeBillKey, planAddOnlySponsors, questionSansRc, type LsBillRow, type SponsorAddOnlyPlan } from './mergeHeld.js';
-import { coarse, disagreementCount, groupRollCalls, pairRollCalls, pairUnknownTotals, type Chamber, type RollCall } from './rollCallPairing.js';
+import { ACTION_TEXT_STATES, actionText, coarse, disagreementCount, groupRollCalls, pairRollCalls, pairUnknownTotals, type Chamber, type RollCall } from './rollCallPairing.js';
 import { isCarryRepeat, type CarryOverFilter } from '../legiscan/carryOver.js';
 
 export interface StoredBill { id: string; externalId: string; number: string; source: string; sponsorId: string | null; cosponsorIds: string[] }
@@ -315,9 +318,11 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     restBase = new Map([...baseRc].filter(([id]) => !pairedBase.has(id)));
     restLive = new Map([...live].filter(([id]) => !byMembers.has(id)));
   }
-  const pairing = pairRollCalls(restBase, restLive, { ignoreChamber: inp.ignoreChamber });
+  // ACTION_TEXT_STATES (VA): LIS's action text pairs first, and two known texts that differ never pair (rollCallPairing.ts).
+  const text = ACTION_TEXT_STATES.has(state) ? (r: RollCall) => actionText(r.question) : undefined;
+  const pairing = pairRollCalls(restBase, restLive, { ignoreChamber: inp.ignoreChamber, text });
   for (const p of pairing.pairs) {
-    if (p.pass === 'exact') { exactOf.set(p.b.id, p.a); pairedBase.add(p.a.id); continue; }
+    if (p.pass === 'exact' || p.pass === 'text') { exactOf.set(p.b.id, p.a); pairedBase.add(p.a.id); continue; }
     if (on('os_loose')) decisions.set(p.b.id, { decision: 'os_loose', against: p.a.id });
   }
   const unpairedBase = [...baseRc.values()].filter((o) => !pairedBase.has(o.id));
