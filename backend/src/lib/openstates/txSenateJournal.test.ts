@@ -33,6 +33,17 @@ describe('parseTxSenateJournalDay', () => {
     expect(b.lists).toEqual({});
   });
 
+  it('takes the motion from the nearest paragraph that moves it, past the bill caption printed after it', () => {
+    const day = parseTxSenateJournalDay(page(TITLE,
+      H('SENATE BILL 10 ON SECOND READING'),
+      P('Senator Ames moved to suspend the regular order of business to take up for consideration <b>SB&nbsp;10</b> at this time on its second reading:'),
+      P('<b>SB 10</b>, Relating to reporting requirements.'),
+      P('The motion prevailed by the following vote:&nbsp;&nbsp;Yeas&nbsp;5, Nays&nbsp;0.'),
+    ), 'x.HTM');
+    expect(day.votes[0].motion).toMatch(/^Senator Ames moved to suspend the regular order of business/);
+    expect(questionFor(day.votes[0].sentence, day.votes[0].motion).question).toBe('Senate: Rules suspended-Regular order of business');
+  });
+
   it('is not a record vote: a viva voce vote with "deemed" exceptions', () => {
     const day = parseTxSenateJournalDay(page(TITLE,
       H('SENATE BILL 1345 ON SECOND READING'),

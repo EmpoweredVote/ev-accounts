@@ -42,7 +42,7 @@ export interface JournalVote {
   refusal: BillRefusal | null;
   /** The vote paragraph up to "by the following vote". */
   sentence: string;
-  /** The paragraph before the vote paragraph (the motion it decides), when there is one since the last vote. */
+  /** The motion the vote decides: the nearest paragraph since the last vote that moves one, else the paragraph before. */
   motion: string;
   yea: number;
   nay: number;
@@ -130,7 +130,10 @@ export function parseTxSenateJournalDay(html: string, file: string): JournalDay 
       if (lists[name]) throw new Error(`${file}: vote ${votes.length + 1} prints "${name}:" twice`);
       lists[name] = l[2].split(',').map((x) => x.trim()).filter(Boolean);
     }
-    const motion = context.length ? context[context.length - 1].text : '';
+    // The motion: the nearest paragraph since the last vote or heading that moves one ("Senator X moved …", "On motion of …");
+    // a bill's caption is often printed between it and the vote. Otherwise the paragraph just before the vote.
+    const mover = [...context].reverse().find((q) => /\bmoved\b|\bOn motion of\b/.test(q.text));
+    const motion = (mover ?? context[context.length - 1])?.text ?? '';
     votes.push({
       seq: votes.length + 1, heading, bill, billFrom, refusal, sentence: p.text.slice(0, m.index).replace(/\s+$/, ''), motion,
       yea: Number(m[1]), nay: Number(m[2]), pnv: m[3] === undefined ? null : Number(m[3]), lists, sameAsPrevious: /\(Same as previous roll call\)/.test(p.text),
