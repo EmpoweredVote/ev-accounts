@@ -1,5 +1,11 @@
 -- CA_0666_va_former_legislators_legiscan_ids.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 UTC (combined follow-ups run, A5).
+-- APPLIED to prod 2026-12-09 ~02:55 UTC (INSERT=4, UPDATE=1; read back 5 manual) under Chris's blanket yes (combined follow-ups run).
+-- Fills then applied: legiscan-supplement.ts --paired-only for VA 2017-2024 Open States-held sessions (with the PR #2085
+-- pairing; adds include these five and members newly paired by action text) and legiscan-member-fill.ts --from-disk for
+-- 2149 (McGuire 112, Subramanyam 157 votes; Hashmi's 4,062 were already stored) and 2237 (Hashmi 20, already stored).
+-- Roll calls written whole (2017-2019 Senate and committees, 2020, 2023, specials) are NOT filled for them yet: they wait on
+-- the superseded-copies audit (2026-12-09-bill-history-9x-va-legiscan-superseded-copies.md).
 --
 -- =============================================================================
 -- CA_0666: trusted LegiScan ids for five Virginia legislators of 2017-2024 who hold an office we track now

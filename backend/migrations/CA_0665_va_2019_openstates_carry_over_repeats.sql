@@ -1,5 +1,6 @@
 -- CA_0665_va_2019_openstates_carry_over_repeats.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 UTC (combined follow-ups run, A5).
+-- APPLIED to prod 2026-12-09 ~02:55 UTC (apply-migration-file.mjs; DELETE=749) under Chris's blanket yes (combined follow-ups run).
 --
 -- =============================================================================
 -- CA_0665: delete 749 Open States member votes stored in VA 2019 that repeat VA 2018's (a carried bill's 2018 roll calls)

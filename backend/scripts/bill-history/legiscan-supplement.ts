@@ -90,6 +90,8 @@ import { SPECIAL_SERIES_FROM, datasetYearsFit, planSupplement, supplementRows, w
 
 type Q = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[]; rowCount?: number | null }>;
 const TRUSTED = ['seat', 'id_crosswalk', 'manual'];
+/** Specials supplemented into a row with --folded-from (state|identifier -> LegiScan datasets): VA 2021 SS I (task 9x VA). */
+const FOLDED_SPECIALS: Readonly<Record<string, number[]>> = { 'VA|2021': [1828] };
 const CORRECTIONS = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../data/bill-history/legiscan-corrections.tsv');
 
 async function explained(q: Q, sql: string, params: unknown[]) {
@@ -203,7 +205,13 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   // --folded-from: the row's own dataset's LegiScan rows are not this dataset's; leave them out of held / not-named checks
   // (the base is every non-LegiScan row either way).
   const thisDataset = new Set(lsListed.keys());
-  const storedScoped = foldedFrom !== undefined ? storedAll.filter((r) => r.source !== 'legiscan' || thisDataset.has(r.externalVoteId)) : storedAll;
+  // And on the row's own run, the rows a folded special's run wrote (FOLDED_SPECIALS) are that dataset's, not stale rows.
+  const foldedIds = new Set<string>();
+  if (foldedFrom === undefined) for (const f of FOLDED_SPECIALS[`${state}|${identifier}`] ?? []) {
+    for (const v of openDiskDataset(root, state, f).voteFiles) foldedIds.add(`legiscan-${path.basename(v, '.json')}`);
+  }
+  const storedScoped = foldedFrom !== undefined ? storedAll.filter((r) => r.source !== 'legiscan' || thisDataset.has(r.externalVoteId))
+    : storedAll.filter((r) => r.source !== 'legiscan' || !foldedIds.has(r.externalVoteId));
   const storedLs = storedScoped.filter((r) => r.source === 'legiscan');
   const storedVotes = control ? storedScoped.filter((r) => r.source !== 'legiscan') : storedScoped;
 

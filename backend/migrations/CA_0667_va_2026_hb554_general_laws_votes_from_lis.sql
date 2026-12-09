@@ -1,5 +1,6 @@
 -- CA_0667_va_2026_hb554_general_laws_votes_from_lis.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 UTC (combined follow-ups run, A5).
+-- APPLIED to prod 2026-12-09 ~02:55 UTC (UPDATE=6) under Chris's blanket yes (combined follow-ups run).
 --
 -- =============================================================================
 -- CA_0667: VA 2026 HB 554, House General Laws 2026-02-03 (18-Y 3-N): six stored LegiScan member votes set to LIS's record

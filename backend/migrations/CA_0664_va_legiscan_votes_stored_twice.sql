@@ -1,5 +1,6 @@
 -- CA_0664_va_legiscan_votes_stored_twice.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 UTC (combined follow-ups run, A5).
+-- APPLIED to prod 2026-12-09 ~02:55 UTC (apply-migration-file.mjs; DELETE=756) under Chris's blanket yes (combined follow-ups run).
 --
 -- =============================================================================
 -- CA_0664: delete 756 LegiScan member votes stored twice in VA 2021, 2022 and 2024 (Open States base + LegiScan supplement)
