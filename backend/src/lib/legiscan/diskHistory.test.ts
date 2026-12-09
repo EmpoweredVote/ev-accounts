@@ -8,7 +8,7 @@ const HASH = '0123456789abcdef0123456789abcdef';
 let root: string;
 
 /** A LegiScan dataset folder as research saved it: .legiscan.json, IN/<session>/{bill,vote,people}, hash.md5. */
-function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: string; voteless?: boolean } = {}): string {
+function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: string; voteless?: boolean; twins?: boolean } = {}): string {
   root = fs.mkdtempSync(path.join(os.tmpdir(), 'ls-disk-'));
   const sid = opts.sessionId ?? 1408;
   const dir = path.join(root, `IN-${sid}`);
@@ -29,7 +29,8 @@ function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: strin
       { people_id: 2, sponsor_order: 1 }, { people_id: 1, sponsor_order: 2 }, { people_id: 3, sponsor_order: 3 },
       { people_id: 90, sponsor_order: 4, committee_sponsor: 1, committee_id: 77 }, { people_id: 4, sponsor_order: 5 },
     ],
-    votes: [{ roll_call_id: 500 }, { roll_call_id: 500 }, { roll_call_id: 501 }, { roll_call_id: 999 }],
+    votes: [{ roll_call_id: 500 }, { roll_call_id: 500 }, { roll_call_id: 501 }, { roll_call_id: 999 },
+      ...(opts.twins ? [{ roll_call_id: 504 }, { roll_call_id: 505 }, { roll_call_id: 506 }] : [])],
   });
   bill(101, 'HB1002', { sponsors: [{ people_id: 3, sponsor_order: 1 }], votes: [{ roll_call_id: 502 }] });
   if (opts.voteless) bill(102, 'HB1003', { sponsors: [{ people_id: 1, sponsor_order: 1 }], votes: [] });
@@ -42,6 +43,16 @@ function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: strin
   rc(501, 100, { date: '', desc: 'Senate - Third reading', yea: 40, nay: 9, passed: 0, chamber: 'S', votes: [{ people_id: 3, vote_text: 'Yea' }] });
   rc(502, 999, { date: '2017-03-01', votes: [{ people_id: 1, vote_text: 'Yea' }] }); // names another bill
   rc(503, 100, { date: '2017-03-02', votes: [{ people_id: 1, vote_text: 'Yea' }] }); // no bill points at it
+  if (opts.twins) {
+    // 504: a look-alike of 500 (same bill, date, chamber, totals and question but its "RC #"); 506: the same key, no voter;
+    // 505: a Senate roll call.
+    rc(504, 100, {
+      date: '2017-02-27', desc: 'House - Third reading RC # 12', yea: 68, nay: 29, passed: 1, chamber: 'H',
+      votes: [{ people_id: 1, vote_text: 'Yea' }, { people_id: 2, vote_text: 'Nay' }],
+    });
+    rc(506, 100, { date: '2017-02-27', desc: 'House - Third reading', yea: 68, nay: 29, passed: 1, chamber: 'H', votes: [] });
+    rc(505, 100, { date: '2017-03-05', desc: 'Read 3rd time', yea: 20, nay: 11, passed: 1, chamber: 'S', votes: [{ people_id: 1, vote_text: 'Nay' }] });
+  }
   return root;
 }
 
@@ -110,6 +121,47 @@ describe('planDiskSession', () => {
 
   it('names a special session by its LegiScan tag', () => {
     expect(diskSessionName('IN', { year_start: 2018, year_end: 2018, special: 1, session_tag: '1st Special Session' })).toBe('2018 Indiana 1st Special Session');
+  });
+});
+
+describe('look-alike roll calls (roll-call-copies.tsv) and --chamber', () => {
+  const plan = (extra: Partial<Parameters<typeof planDiskSession>[0]> = {}) =>
+    planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset({ twins: true }), 'IN', 1408), entry, bridge, ...extra });
+  const rcs = (p: ReturnType<typeof plan>) => [...new Set(p.votes.map((v) => v.externalVoteId))].sort();
+
+  const none = { copies: new Map<string, string>(), partial: new Set<string>(), real: new Set<string>() };
+  it('plans every roll call when no decisions are passed (legiscan-supplement.ts applies its own ls_twin rule)', () => {
+    const p = plan();
+    expect(rcs(p)).toEqual(['legiscan-500', 'legiscan-504', 'legiscan-505']);
+    expect(p.lookalike).toMatchObject({ listedCopies: 0, undecidedRollCalls: 0 });
+  });
+
+  it('refuses an undecided group whole: two roll calls with one key and no decision in the file (TX 85R)', () => {
+    const p = plan({ copies: none });
+    expect(rcs(p)).toEqual(['legiscan-505']);
+    expect(p.lookalike).toEqual({ listedCopies: 0, undecidedRollCalls: 2, undecided: ['legiscan-500', 'legiscan-504'], chamberLeftOut: 0 });
+    expect(p.counts.rollCalls).toBe(1);
+  });
+
+  it('drops a listed copy and writes the roll call it copies', () => {
+    const copies = { copies: new Map([['legiscan-504', 'legiscan-500']]), partial: new Set<string>(), real: new Set<string>() };
+    const p = plan({ copies });
+    expect(rcs(p)).toEqual(['legiscan-500', 'legiscan-505']);
+    expect(p.lookalike).toMatchObject({ listedCopies: 1, undecidedRollCalls: 0 });
+  });
+
+  it('writes both roll calls of a pair decided real; a roll call with no voter is never part of a group', () => {
+    const copies = { copies: new Map<string, string>(), partial: new Set<string>(), real: new Set(['legiscan-500|legiscan-504', 'legiscan-504|legiscan-500']) };
+    const p = plan({ copies });
+    expect(rcs(p)).toEqual(['legiscan-500', 'legiscan-504', 'legiscan-505']);
+    expect(p.lookalike).toMatchObject({ listedCopies: 0, undecidedRollCalls: 0 });
+  });
+
+  it('plans only the chambers asked for (--chamber lower: LegiScan files TX Senate votes under the wrong bill)', () => {
+    const real = { copies: new Map<string, string>(), partial: new Set<string>(), real: new Set(['legiscan-500|legiscan-504', 'legiscan-504|legiscan-500']) };
+    const p = plan({ copies: real, chambers: new Set(['lower']) });
+    expect(rcs(p)).toEqual(['legiscan-500', 'legiscan-504']);
+    expect(p.lookalike.chamberLeftOut).toBe(2); // 501 and 505
   });
 });
 
