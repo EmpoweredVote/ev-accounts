@@ -913,6 +913,15 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'TX 892 upper d9f32e07>98bef50a',
       'WI 2023S1 lower eba6f26b>ce3fcf14', // disk-gaps W8: Assembly "Johnson" is Rep. Scott Johnson, not Sen. LaTonya Johnson
       'WI 2026S1 upper 17b43cb0>eba6f26b', // and the Senate "Johnson" of 2026S1 is LaTonya Johnson, not Rep. Tara Johnson
+      'FL 2021 upper 846cffa2>afd55a58', // 9x FL: Senate "Rodriguez" is Sen. Ana Maria Rodriguez, not Rep. Anthony Rodriguez
+      'FL 2021A upper 846cffa2>afd55a58',
+      'FL 2021B upper 846cffa2>afd55a58',
+      'FL 2022 upper 846cffa2>afd55a58',
+      'FL 2022A upper 846cffa2>afd55a58',
+      'FL 2022A lower 3b65ecb0>f0ceb5da', // House "Garcia" of 2022A is Rep. Alina García (HD-115), not Sen. Ileana Garcia
+      'FL 2022C upper 846cffa2>afd55a58',
+      'FL 2022D upper 846cffa2>afd55a58',
+      'FL 2024 upper f0ceb5da>3b65ecb0', // and the Senate "Garcia" of 2024 is Ileana, not Alina
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
