@@ -97,6 +97,95 @@ describe('planSupplement: bills', () => {
     expect(p.newBills.map((b) => b.externalId).sort()).toEqual(['legiscan-12', 'legiscan-13', 'legiscan-14']);
   });
 
+  it('TN: a bill of an extraordinary session\'s number series is refused with its roll calls (special_series), before any shadow rule', () => {
+    // TN 112: LegiScan's General Assembly dataset (1777) also holds the extraordinary sessions' bills, numbered from 7001, 8001
+    // and 9001. HJR 7005 (112S1, adopted 2021-01-21) has HJR 54's summary and introduction date, and is a real resolution
+    // (capitol.tn.gov): summary_shadow must never see it, and none of these may be written under the regular session.
+    const sum = 'Tennessee Farm Bureau Federation, 100th anniversary';
+    const p = planSupplement(base({
+      state: 'TN', ignoreChamber: true, specials: { seriesFrom: 7000, windows: [] }, storedBills: [sBill('b1', 'HJR 54')],
+      lsBills: [lsBill('9', 'HJR0054', { summary: sum, introducedAt: '2021-01-21' }), lsBill('10', 'HJR7005', { summary: sum, introducedAt: '2021-01-21' }),
+        lsBill('11', 'SB8001'), lsBill('12', 'HB9050'), lsBill('13', 'HB2932')],
+      lsVotes: [lsVote('100', '10', 'HJR7005', 'A', 'yea', { voteDate: '2021-01-25' }), lsVote('100', '10', 'HJR7005', 'B', 'yea', { voteDate: '2021-01-25' }),
+        lsVote('101', '13', 'HB2932', 'A', 'yea', { voteDate: '2022-03-01' })],
+    }));
+    expect(p.refusedBills).toEqual([
+      { externalId: 'legiscan-10', number: 'HJR7005', reason: 'special_series', stored: 'number 7000 or above: an extraordinary session\'s' },
+      { externalId: 'legiscan-11', number: 'SB8001', reason: 'special_series', stored: 'number 7000 or above: an extraordinary session\'s' },
+      { externalId: 'legiscan-12', number: 'HB9050', reason: 'special_series', stored: 'number 7000 or above: an extraordinary session\'s' },
+    ]);
+    expect(p.newBills.map((b) => b.externalId)).toEqual(['legiscan-13']);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'special_series' });
+    expect(keys(p)).toEqual(['legiscan-101|A']);
+    expect(p.counts.refusedVotes).toBe(2);
+    expect(p.counts.byDecision.special_series).toBe(1);
+    // Without the input (another state, or the rule off) the session is refused as before: HJR7005 is a summary_shadow with a roll call.
+    expect(() => planSupplement(base({ state: 'TN', ignoreChamber: true, storedBills: [sBill('b1', 'HJR 54')],
+      lsBills: [lsBill('9', 'HJR0054', { summary: sum, introducedAt: '2021-01-21' }), lsBill('10', 'HJR7005', { summary: sum, introducedAt: '2021-01-21' })],
+      lsVotes: [lsVote('100', '10', 'HJR7005', 'A', 'yea', { voteDate: '2021-01-25' })] }))).toThrow(/HJR7005 stands for the stored HJR 54/);
+    const off = planSupplement(base({ state: 'TN', ignoreChamber: true, specials: { seriesFrom: 7000, windows: [] }, disable: new Set(['special_series']),
+      lsBills: [lsBill('11', 'SB8001')], lsVotes: [lsVote('102', '11', 'SB8001', 'A', 'yea')] }));
+    expect(off.newBills.map((b) => b.externalId)).toEqual(['legiscan-11']);
+    expect(keys(off)).toEqual(['legiscan-102|A']);
+  });
+
+  it('TN: a roll call on a regular-numbered bill dated inside a held special session\'s dates is refused (special_window)', () => {
+    // TN 111: LegiScan files 15 roll calls of 2020-08-12 (the Second Extraordinary Session, 2020-08-11..12) under SB 1, SB 2
+    // and SB 5. Open States' 111 leaves its copies out by date and 111S2 holds them: written here they would count twice.
+    const w = { seriesFrom: 7000, windows: [{ session: '111S2', start: '2020-08-11', end: '2020-08-12' }] };
+    const inp = base({
+      state: 'TN', ignoreChamber: true, specials: w, storedBills: [sBill('b1', 'SB 5')],
+      lsBills: [lsBill('9', 'SB0005')],
+      lsVotes: [lsVote('100', '9', 'SB0005', 'A', 'yea', { voteDate: '2020-08-12' }), lsVote('101', '9', 'SB0005', 'A', 'yea', { voteDate: '2020-08-10' }),
+        lsVote('102', '9', 'SB0005', 'B', 'nay', { voteDate: '2020-08-11' }), lsVote('103', '9', 'SB0005', 'A', 'yea', { voteDate: '2020-08-13' })],
+    });
+    const p = planSupplement(inp);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'special_window', against: '111S2' });
+    expect(p.rollCalls.get('legiscan-102')).toEqual({ decision: 'special_window', against: '111S2' });
+    expect(keys(p)).toEqual(['legiscan-101|A', 'legiscan-103|A']);
+    expect(p.counts.byDecision.special_window).toBe(2);
+    const off = planSupplement({ ...inp, disable: new Set(['special_window']) });
+    expect(keys(off)).toEqual(['legiscan-100|A', 'legiscan-101|A', 'legiscan-102|B', 'legiscan-103|A']);
+  });
+
+  it('TN (TERM_DATED_STATES): a roll call dated before the session\'s first year or after its last day is refused (outside_term)', () => {
+    // TN 111: LegiScan files HB 1490's 2018-02-12 roll call (the 110th's) and SB 280's of 2015-03-31 (the 109th's) under the
+    // 111th's bills of those numbers, as the Open States dump does (billHistory.ts termVerdict leaves its copies out).
+    const inp = base({
+      state: 'TN', ignoreChamber: true, term: { start: '2019-01-08', end: '2020-06-19' }, storedBills: [sBill('b1', 'HB 1490')],
+      lsBills: [lsBill('9', 'HB1490')],
+      lsVotes: [lsVote('100', '9', 'HB1490', 'A', 'yea', { voteDate: '2018-02-12' }), lsVote('101', '9', 'HB1490', 'A', 'yea', { voteDate: '2019-01-02' }),
+        lsVote('102', '9', 'HB1490', 'A', 'yea', { voteDate: '2020-06-19' }), lsVote('103', '9', 'HB1490', 'A', 'yea', { voteDate: '2020-06-20' })],
+    });
+    const p = planSupplement(inp);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'outside_term' });
+    expect(p.rollCalls.get('legiscan-103')).toEqual({ decision: 'outside_term' });
+    // The year, not the day, opens the term (termVerdict): 2019-01-02 is the 111th's prefiling year.
+    expect(keys(p)).toEqual(['legiscan-101|A', 'legiscan-102|A']);
+    expect(p.counts.byDecision.outside_term).toBe(2);
+    expect(keys(planSupplement({ ...inp, disable: new Set(['outside_term']) }))).toHaveLength(4);
+    expect(keys(planSupplement({ ...inp, term: undefined }))).toHaveLength(4);
+  });
+
+  it('pairedOnly: a roll call no stored roll call pairs is refused (unpaired), members missing on a paired one are still written', () => {
+    // TN 111/112: 8 of the 16 roll calls the supplement would write whole are not votes on the bill LegiScan files them under
+    // (capitol.tn.gov bill histories: consent-calendar votes on resolutions objected off the calendar, House votes on the
+    // substituted Senate companion). A pair with Open States (same bill, day, totals, members agreeing) vouches for the bill.
+    const inp = base({
+      storedBills: [sBill('b1', 'HB 1'), sBill('b2', 'HB 2')],
+      storedVotes: [sVote('os-1', 'b1', 'A', 'yea')],
+      lsBills: [lsBill('9', 'HB1'), lsBill('10', 'HB2')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea'), lsVote('100', '9', 'HB1', 'B', 'yea'), lsVote('101', '10', 'HB2', 'A', 'yea', { yeaCount: 1 })],
+      pairedOnly: true,
+    });
+    const p = planSupplement(inp);
+    expect(p.rollCalls.get('legiscan-101')).toEqual({ decision: 'unpaired' });
+    expect(p.rollCalls.get('legiscan-100')?.decision).toBe('supplement');
+    expect(keys(p)).toEqual(['legiscan-100|B']);
+    expect(p.counts.byDecision.unpaired).toBe(1);
+    expect(keys(planSupplement({ ...inp, pairedOnly: false }))).toEqual(['legiscan-100|B', 'legiscan-101|A']);
+  });
+
   it('a LegiScan-only bill introduced before the session\'s first year is refused with its roll calls (prior_session)', () => {
     // VA 2017: LegiScan's 2017 dataset carries 242 bills of the 2016 session (introduced 2015-2016, every roll call 2016);
     // Virginia numbers the biennium's bills in one series, so they pair nothing. They are the 2016 session's, not 2017's.

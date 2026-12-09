@@ -22,6 +22,8 @@
  *                       row of the year before) must be held, and a member's vote it holds on the same bill (state alias),
  *                       date, chamber word and totals is not written (carryOver.ts), and every LegiScan roll call dated before
  *                       the row's first year is refused whole (`prior_session`). CARRY_OVER_STATES (HI) get the member filter only.
+ *   --paired-only       write only members missing from a roll call Open States holds (an exact pair); refuse every roll call
+ *                       that would be written whole (`unpaired`). TN 111/112: half of those are filed under the wrong bill.
  *   --stored-totals-unknown  pair stored roll calls whose totals are 0-0 although members voted (KY 2020RS-2024RS: the
  *                       Open States dump gives no counts) on bill + date + chamber and their members (rollCallPairing.ts
  *                       pairUnknownTotals; the planner header has the rule). The members LegiScan lists per roll call, trusted
@@ -42,6 +44,11 @@
  *   --control-off <rules>  with --control: switch planner rules off (os_holds, os_loose, os_near, ls_twin, …) to watch the
  *                       control fail.
  *
+ * Tennessee (SPECIAL_SERIES_FROM): on a regular (primary) row, the dataset's extraordinary-session bills (7000 and up) and
+ * every roll call dated inside a crosswalk special row's stored dates (the same assembly's years) are refused; a special row of
+ * those years with no session row or no dates refuses the run. TERM_DATED_STATES: a roll call dated before the session row's
+ * first year or after its end date is refused (`outside_term`), as the Open States import leaves it out.
+ *
  * Refused: a session the weekly LegiScan job owns (a legiscan_dataset_state row, or one of the two newest regular sessions
  * in the saved list), a made-up session id, a folder whose hash differs, a bill key that does not pair one to one, a
  * LegiScan roll call with no chamber (without --no-chamber), a carry-over state whose previous session we do not hold,
@@ -61,7 +68,7 @@ import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
-import { CARRY_OVER_STATES } from '../../src/lib/openstates/billHistory.js';
+import { CARRY_OVER_STATES, TERM_DATED_STATES } from '../../src/lib/openstates/billHistory.js';
 import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 import { openDiskDataset, parseCorrections, planDiskSession, readPeople } from '../../src/lib/legiscan/diskHistory.js';
@@ -72,7 +79,7 @@ import { pairLegiscanPerson } from '../../src/lib/legiscanSeatCheck.js';
 import { heldKeys, type HeldVote } from '../../src/lib/legiscan/carryOver.js';
 import { aliasNumber } from '../../src/lib/openstates/mergeHeld.js';
 import { familyAgrees } from '../../src/lib/legislatorSeatMatch.js';
-import { datasetYearsFit, planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementRule } from '../../src/lib/openstates/supplementFromDisk.js';
+import { SPECIAL_SERIES_FROM, datasetYearsFit, planSupplement, supplementRows, writeSupplement, type StoredBill, type StoredVote, type SupplementRule } from '../../src/lib/openstates/supplementFromDisk.js';
 
 type Q = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[]; rowCount?: number | null }>;
 const TRUSTED = ['seat', 'id_crosswalk', 'manual'];
@@ -105,6 +112,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const control = argv.includes('--control');
   const ignoreChamber = argv.includes('--no-chamber');
   const carryFlag = argv.includes('--carry-over');
+  const pairedOnly = argv.includes('--paired-only');
   const totalsUnknown = argv.includes('--stored-totals-unknown');
   const off = new Set((arg('--control-off') ?? '').split(',').filter(Boolean) as SupplementRule[]);
   const lsFlag = arg('--legiscan-session');
@@ -151,9 +159,13 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   // The session row: Open States' (a Phase 4 session), or for the control the merged LegiScan one.
   const s = control
     ? await q(`SELECT id::text, source FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, String(lsId)])
-    : await q(`SELECT id::text, source FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, `openstates:${identifier}`]);
+    : await q(`SELECT id::text, source, to_char(start_date, 'YYYY-MM-DD') AS s, to_char(end_date, 'YYYY-MM-DD') AS e FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, `openstates:${identifier}`]);
   if (s.rows.length !== 1 || s.rows[0].source !== (control ? 'legiscan' : 'openstates')) { console.error(`refused: ${state} ${identifier}: ${s.rows.length} session row(s) of the expected source`); return 1; }
   const sessionId = String(s.rows[0].id);
+  // TERM_DATED_STATES: the session row's dates (the dump's, corrected by the crosswalk's date-fix) bound its roll calls.
+  const term = !control && TERM_DATED_STATES.has(state) ? { start: (s.rows[0].s as string) ?? null, end: (s.rows[0].e as string) ?? null } : undefined;
+  if (term && (!term.start || !term.end)) { console.error(`refused: ${state} ${identifier} is term-dated and its session row has no start or end date`); return 1; }
+  if (term) console.log(`  term-dated (TERM_DATED_STATES): roll calls outside ${term.start.slice(0, 4)}..${term.end} refused`);
 
   // People: trusted id-map rows, then this session's reviewed routes.
   const people = readPeople(ds);
@@ -201,17 +213,30 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
     } else carry = await heldVotesFilter(String(ps.rows[0].id), cw.startYear);
   }
 
+  // Extraordinary sessions folded into a General Assembly dataset (TN): their number series, and each held special's dates.
+  let specials: { seriesFrom: number; windows: Array<{ session: string; start: string; end: string }> } | undefined;
+  if (SPECIAL_SERIES_FROM[state] !== undefined && cw.classification === 'primary') {
+    const rows = loadCrosswalk().filter((r) => r.state === state && r.classification === 'special' && r.startYear >= cw.startYear && r.endYear <= cw.endYear);
+    const windows: Array<{ session: string; start: string; end: string }> = [];
+    for (const r of rows) {
+      const w = await q(`SELECT to_char(start_date, 'YYYY-MM-DD') AS s, to_char(end_date, 'YYYY-MM-DD') AS e FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, `openstates:${r.identifier}`]);
+      if (w.rows.length !== 1 || !w.rows[0].s || !w.rows[0].e) { console.error(`refused: special ${state} ${r.identifier} has ${w.rows.length} session row(s) or no dates; its window is unknown`); return 1; }
+      windows.push({ session: r.identifier, start: String(w.rows[0].s), end: String(w.rows[0].e) });
+    }
+    specials = { seriesFrom: SPECIAL_SERIES_FROM[state], windows };
+    console.log(`  extraordinary sessions in the dataset: bills numbered ${specials.seriesFrom}+ refused; windows ${windows.map((w) => `${w.session} ${w.start}..${w.end}`).join(', ') || 'none'}`);
+  }
   const plan = planSupplement({
-    state, storedBills, storedVotes, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
+    state, storedBills, storedVotes, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber, specials, term, pairedOnly,
     lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag,
     wrongBill: new Set(disk.wrongBill), storedTotalsUnknown: totalsUnknown, lsListed,
   });
   const c = plan.counts;
   const before = tally((await explained(q, READBACK_SQL, [sessionId])).rows);
-  console.log(`${state} ${identifier} (LegiScan ${lsId}, session ${sessionId}) — ${control ? 'CONTROL' : apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}`);
+  console.log(`${state} ${identifier} (LegiScan ${lsId}, session ${sessionId}) — ${control ? 'CONTROL' : apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}${pairedOnly ? ', paired only' : ''}`);
   console.log(`  dataset ${path.relative(root, ds.sessionDir)} hash ${ds.hash}: ${n(ds.billFiles.length)} bills · ${n(ds.voteFiles.length)} roll calls · people with a trusted id ${n(bridge.size)} (routes ${routed.length}, on two people ${ambiguous.size}) · corrections ${corrections.length}`);
   console.log(`  stored now: ${JSON.stringify(before)}`);
-  console.log(`  bills: LegiScan ${n(c.lsBills)} · paired with a stored bill ${n(plan.matchedBills)} · new (LegiScan only) ${n(plan.newBills.length)} · refused ${plan.refusedBills.length}${plan.refusedBills.length ? ` (${plan.refusedBills.map((b) => `${b.number} ${b.reason}: ${b.stored}`).join(', ')})` : ''} · stored ${n(storedBills.length)}`);
+  console.log(`  bills: LegiScan ${n(c.lsBills)} · paired with a stored bill ${n(plan.matchedBills)} · new (LegiScan only) ${n(plan.newBills.length)} · refused ${plan.refusedBills.length}${plan.refusedBills.length ? ` (${plan.refusedBills.filter((b) => b.reason !== 'special_series').map((b) => `${b.number} ${b.reason}: ${b.stored}`).concat(plan.refusedBills.some((b) => b.reason === 'special_series') ? [`special_series ${plan.refusedBills.filter((b) => b.reason === 'special_series').length}, listed in --out`] : []).join(', ')})` : ''} · stored ${n(storedBills.length)}`);
   console.log(`  sponsors: fill ${plan.sponsors.sponsorFills.length} (refused, already a cosponsor ${plan.sponsors.fillRefused.length}) · different, stored kept ${plan.sponsorDiffers.length} · cosponsor links add ${n(plan.sponsors.cosponsorAdds.length)} (held ${n(plan.sponsors.heldCosponsor.length)}, the lead ${plan.sponsors.leadNotCosponsor.length}) + new bills' own`);
   console.log(`  roll calls with a held voter: LegiScan ${n(c.lsRollCalls)} · stored (other sources) ${n(c.baseRollCalls)} · ${JSON.stringify(c.byDecision)}`);
   if (totalsUnknown) console.log(`  stored totals unknown (--stored-totals-unknown): paired on members ${n(c.pairedByMembers)} · stored unknown-total roll calls refused by that rule ${JSON.stringify(c.unknownTotalsRefused)}`);
@@ -288,7 +313,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
         tv = [...storedVotes, ...fake];
         if (tv.length !== storedVotes.length + targets.length || !targets.length) { console.log(`  TAMPER ${t}: NOT APPLIED`); tamperOk = false; continue; }
       }
-      const tp = planSupplement({ state, storedBills, storedVotes: tv, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber,
+      const tp = planSupplement({ state, storedBills, storedVotes: tv, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber, specials, term, pairedOnly,
         lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag });
       const td = decided(tp);
       const want = t === 'near' ? 'os_near' : 'os_loose';
@@ -330,7 +355,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const rows = supplementRows(plan, randomUUID);
   const refused = [...plan.rollCalls].filter(([, d]) => d.decision !== 'write' && d.decision !== 'supplement').map(([id, d]) => ({ id, ...d }));
   const report = {
-    state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, storedTotalsUnknown: totalsUnknown, before, counts: c,
+    state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, pairedOnly, storedTotalsUnknown: totalsUnknown, before, counts: c,
     pairedByMembers: [...plan.rollCalls].filter(([, d]) => d.by === 'members').map(([id, d]) => ({ legiscan: id, stored: d.against })),
     bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, refusedBills: plan.refusedBills, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
     refusedRollCalls: refused, disagreements: plan.disagreements, storedLsNotPlanned: plan.storedLsNotPlanned,
