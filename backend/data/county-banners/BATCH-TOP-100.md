@@ -210,3 +210,75 @@ Connecticut row — not the state. Had the staging leaked, two more CT rows woul
 
 Mean about **5 minutes a county**, but the spread is wide and this batch is almost all large
 metropolitan counties. Budget **8 hours or more** for the 92 remaining.
+
+## The batch finished — 2026-12-09 14:11
+
+**75 of 75 counties, 0 failed.** The per-county runner survived three background-kill
+notifications, none of which reached the process. That is worth recording on its own: the
+notification said the job was stopped and the job was running each time, so the kill report is
+not evidence and the log is.
+
+## The end-of-sweep re-choice
+
+`banners:rechoose` ran over every state holding swept counties, after `MAX_PER_AUTHOR` was
+corrected from an implicit 1 to 2.
+
+| | counties |
+| --- | --- |
+| left alone — the operator had already decided them | **259** |
+| already correct, swept after the rules changed | **74** |
+| re-chosen | **9** |
+
+The 9: `06037` Los Angeles, `06065` Riverside, `06087` Santa Cruz, `48439` Tarrant,
+`12105` Polk FL, `36081` Queens, `42101` Philadelphia, `26163` Wayne MI, `13089` DeKalb GA.
+
+Polk FL got **Davenport City Hall** back — the photograph the cap-of-1 bug had displaced with a
+police car. That is the fix doing exactly what it was written for.
+
+### 🔴 A RE-CHOICE IS NOT FINISHED UNTIL THE IMPORT RUNS
+
+`rechoose` rewrites the shortlist on disk and PRUNES the superseded rows from
+`county_banner_candidates`. It does not INSERT the new option. Measured straight after the run:
+all six re-chosen counties that already had rows showed **four**, not five — the option that
+left had been pruned and the option that arrived had never been written. The three California
+counties showed **zero** rows.
+
+▶ Stage each re-chosen county and run `banners:import` on it, exactly as the batch runner does.
+After that: 5 rows at 5 distinct ranks on all nine.
+
+### 🔴 COMMONS RATE-LIMITS A RE-CHOICE THAT FOLLOWS A SWEEP
+
+The first live run died on **HTTP 429** in five of seven states, minutes after a 75-county sweep
+finished. `renderFrame` throws on `!res.ok`, so the run stops mid-county.
+
+⚠ **The frame loop writes before the JSON does.** Frames are written one at a time and the JSON
+only after all five succeed, so a 429 on frame *i* leaves frames `0..i-1` holding the NEW
+photographs while the JSON still names the OLD ones. Polk FL was left in exactly that state —
+frame 0 rewritten at 14:44, JSON still from 09:03. Nothing detects this but a timestamp
+comparison. ▶ After any interrupted re-choice, compare each county's frame mtimes against its
+JSON mtime, and re-run the state.
+
+The limit cleared in about 30 minutes. A single probe fetch tells you, and costs one request.
+
+## What the review table holds now
+
+| status | counties |
+| --- | --- |
+| keep | 249 |
+| pending | 81 |
+| exhausted | 13 |
+| needs another look | 1 |
+
+**Every pending county holds exactly 5 options at 5 distinct ranks.** 44 counties carry more
+than five candidate rows and 19 carry two at one rank — all of them already `keep`, so they are
+untidy rather than harmful, and the decision lives in `chosen_title` either way.
+
+## 🔴 The subject filter still does not know what a photograph is OF
+
+Looked at, not inferred. The re-chosen Los Angeles page offers **a parked blue Toyota pickup**
+at slot 1, and Philadelphia offers **a 1915 World Series ticket stub** at slot 0. The filter
+dropped 62 Los Angeles files as not-a-place and what survived is still not a banner.
+
+Title rules cannot fix this. `TOYOTA Hi-LUX.jpg` and `19151009WSG2PHILA.jpg` name no retailer,
+no event and no drawing. The only thing that would catch them is looking at the rendered frame
+and asking whether it shows a place — the same hole the headshot programme has.
