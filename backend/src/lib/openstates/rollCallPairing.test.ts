@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { actionText, pairRollCalls, pairUnknownTotals, totalsUnknown, type RollCall } from './rollCallPairing.js';
+import { actionText, coreText, pairRollCalls, pairUnknownTotals, totalsUnknown, type RollCall } from './rollCallPairing.js';
 
 // Side A: stored roll calls whose totals are 0-0 although members voted (KY 2020RS-2024RS: the Open States dump gives no
 // counts). Side B: LegiScan's, with totals. Members are politician ids.
@@ -162,5 +162,57 @@ describe('pairRollCalls with the legislature\'s action text (VA)', () => {
   it('a side with no tally in its text pairs on totals as before', () => {
     const a = rc('os-a', { P: 'yea' }, { yea: 1, question: 'House: Passage' });
     expect(pairs(pairRollCalls(m(a), m(rc('ls-a', { P: 'yea' }, { yea: 1, question: 'House: Passed (1-Y 0-N)' })), { text: (r) => actionText(r.question) }))).toEqual(['os-a=ls-a:exact']);
+  });
+});
+
+describe('pairRollCalls with core text where one side carries no tally (VA 2017-2019 Open States questions)', () => {
+  // VA 2019 SJ 292, 2019-01-21, Senate: Open States' 2017-2019 questions carry no tally ("Senate: Engrossment reconsidered by
+  // Senate"), so the text pass cannot run and the totals pass paired LegiScan's "Agreed to by Senate (38-Y 0-N)" (SV0112) with
+  // Open States' "Engrossment reconsidered by Senate" (SV0109): same totals, same members, ties broken by id. The members
+  // LegiScan held and Open States lacked were then written beside their own rows on the true twin (CA_0692 deleted 120).
+  const osEng = rc('os-a', { P: 'yea', Q: 'yea' }, { chamber: 'upper', yea: 38, question: 'Senate: Engrossment reconsidered by Senate' });
+  const osAgr = rc('os-b', { P: 'yea', Q: 'yea' }, { chamber: 'upper', yea: 38, question: 'Senate: Agreed to by Senate' });
+  const lsAgr = rc('ls-a', { P: 'yea', Q: 'yea', R: 'yea' }, { chamber: 'upper', yea: 38, question: 'Senate: Agreed to by Senate (38-Y 0-N)' });
+  const lsEng = rc('ls-b', { P: 'yea', Q: 'yea', R: 'yea' }, { chamber: 'upper', yea: 38, question: 'Senate: Engrossment reconsidered by Senate (38-Y 0-N)' });
+  const opts = { text: (r: RollCall) => actionText(r.question), core: (r: RollCall) => coreText(r.question) };
+  const pairs = (p: ReturnType<typeof pairRollCalls>) => p.pairs.map((x) => `${x.a.id}=${x.b.id}:${x.pass}`).sort();
+
+  it('coreText: the action text with its tally, committee prefix and "RC #" aside; null when empty', () => {
+    expect(coreText('House Committee: Reported from Finance (21-Y 0-N)')).toBe('House: Reported from Finance');
+    expect(coreText('Senate: Engrossment reconsidered by Senate')).toBe('Senate: Engrossment reconsidered by Senate');
+    expect(coreText('House: VOTE: Agree To (52-Y 46-N 1-A) RC #12')).toBe('House: VOTE: Agree To');
+    expect(coreText('  ')).toBeNull();
+  });
+
+  it('without it the totals pass pairs across actions (the defect)', () => {
+    expect(pairs(pairRollCalls(m(osEng, osAgr), m(lsAgr, lsEng), { text: opts.text }))).toEqual(['os-a=ls-a:exact', 'os-b=ls-b:exact']);
+  });
+
+  it('with it the same core text pairs first, before the totals', () => {
+    expect(pairs(pairRollCalls(m(osEng, osAgr), m(lsAgr, lsEng), opts))).toEqual(['os-a=ls-b:core', 'os-b=ls-a:core']);
+  });
+
+  it('pairs on core text even when the totals differ (Open States leaves out the Speaker)', () => {
+    expect(pairs(pairRollCalls(m({ ...osAgr, yea: 37 }), m(lsAgr), opts))).toEqual(['os-b=ls-a:core']);
+  });
+
+  it('two roll calls of one core text on a side (a vote and its reconsideration) are not paired by the core pass', () => {
+    const osAgr2 = { ...osAgr, id: 'os-c', yea: 20, nay: 18 };
+    const lsAgr2 = { ...lsAgr, id: 'ls-c', yea: 20, nay: 18, question: 'Senate: Agreed to by Senate (20-Y 18-N)' };
+    expect(pairs(pairRollCalls(m(osAgr, osAgr2), m(lsAgr, lsAgr2), opts))).toEqual(['os-b=ls-a:exact', 'os-c=ls-c:exact']);
+  });
+
+  it('in a later pass a candidate with the same core text is preferred over a lower id', () => {
+    // Core pass skips the group (two Open States roll calls of one core text); the exact pass then has three candidates.
+    const osAgrDup = { ...osAgr, id: 'os-0' };
+    const p = pairRollCalls(m(osEng, osAgr, osAgrDup), m(lsEng), opts);
+    expect(pairs(p)).toEqual(['os-a=ls-b:core']);
+    const p2 = pairRollCalls(m(osAgr, osAgrDup, osEng), m(lsAgr), opts);
+    expect(pairs(p2)).toEqual(['os-0=ls-a:exact']);
+  });
+
+  it('a different core text still pairs on totals when nothing better exists (a wording variant is the same vote)', () => {
+    const os = rc('os-a', { P: 'yea' }, { yea: 1, question: 'House: Passage' });
+    expect(pairs(pairRollCalls(m(os), m(rc('ls-a', { P: 'yea' }, { yea: 1, question: 'House: Passed (1-Y 0-N)' })), opts))).toEqual(['os-a=ls-a:exact']);
   });
 });
