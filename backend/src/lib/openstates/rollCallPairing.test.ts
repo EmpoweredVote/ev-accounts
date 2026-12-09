@@ -88,6 +88,39 @@ describe('pairUnknownTotals', () => {
     expect(p.refused.get('os1')).toBe('known_in_group');
   });
 
+  describe('decided pairs (roll-call-pairs.tsv: read on the legislature\'s record)', () => {
+    // KY 2021RS SR 101, 2021-03-30: RSN# 1854 and RSN# 1917, both 38-0 with the same members. The members cannot tell them
+    // apart; the record's clock time (Open States' start_date) and LegiScan's RSN# can.
+    const a1 = rc('os1', { P: 'yea' }), a2 = rc('os2', { P: 'yea' });
+    const b1 = rc('ls1', { P: 'yea', R: 'yea' }, { yea: 2 }), b2 = rc('ls2', { P: 'yea', R: 'yea' }, { yea: 2 });
+
+    it('pairs an indistinguishable same-day group as the file says, in either order', () => {
+      expect(pairUnknownTotals(m(a1, a2), m(b1, b2)).pairs).toEqual([]);
+      const p = pairUnknownTotals(m(a1, a2), m(b1, b2), { decided: new Map([['os1', 'ls2'], ['os2', 'ls1']]) });
+      expect(pairsOf(p)).toEqual(['os1=ls2', 'os2=ls1']);
+      expect(p.pairs.every((x) => x.pass === 'members')).toBe(true);
+      expect(pairsOf(pairUnknownTotals(m(a1, a2), m(b1, b2), { decided: new Map([['os1', 'ls1'], ['os2', 'ls2']]) }))).toEqual(['os1=ls1', 'os2=ls2']);
+    });
+
+    it('still refuses a decided pair whose members disagree (the file never overrides the member check)', () => {
+      const p = pairUnknownTotals(m(rc('os1', { P: 'nay' })), m(b1), { decided: new Map([['os1', 'ls1']]) });
+      expect(p.pairs).toEqual([]);
+      expect(p.refused.get('os1')).toBe('decided_misfit');
+    });
+
+    it('refuses a decided pair whose LegiScan roll call is not in the same bill, date and chamber group', () => {
+      const p = pairUnknownTotals(m(a1), m(rc('ls9', { P: 'yea' }, { yea: 1, date: '2022-03-02' })), { decided: new Map([['os1', 'ls9']]) });
+      expect(p.pairs).toEqual([]);
+      expect(p.refused.get('os1')).toBe('decided_absent');
+    });
+
+    it('takes a decided LegiScan roll call out of the other stored roll calls\' candidates', () => {
+      // os2 alone would be ambiguous between ls1 and ls2; ls2 is decided for os1, so os2 has one candidate left.
+      const p = pairUnknownTotals(m(a1, a2), m(b1, b2), { decided: new Map([['os1', 'ls2']]) });
+      expect(pairsOf(p)).toEqual(['os1=ls2', 'os2=ls1']);
+    });
+  });
+
   it('ignoreChamber pairs a roll call that names no chamber', () => {
     const p = pairUnknownTotals(m(rc('os1', { P: 'yea' }, { chamber: null })), m(rc('ls1', { P: 'yea' }, { yea: 1 })), { ignoreChamber: true });
     expect(pairsOf(p)).toEqual(['os1=ls1']);

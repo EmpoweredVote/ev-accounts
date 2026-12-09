@@ -53,7 +53,9 @@
  *                paired first by pairUnknownTotals: same bill, date and chamber, no member disagreement, LegiScan holding at
  *                least half its members, its yeas and nays inside LegiScan's totals, its members LegiScan does not hold
  *                within the members LegiScan lists with no trusted id (`lsListed`), and the match unique both ways in its
- *                same-day group. Such a pair is `supplement` (`by: 'members'`); every other one goes on to the passes below.
+ *                same-day group, or the pair listed in roll-call-pairs.tsv (`decidedPairs`, read on the record: KY same-day
+ *                votes with the same members). Such a pair is `supplement` (`by: 'members'`); every other one goes on to the
+ *                passes below.
  *   os_disagree  an exact pair on which two or more members held by both sides disagree: the pair may be the wrong one of a
  *                same-tally group (TX 86th SB 21, 2019-04-09: 9 of 15 members opposite, the values of another roll call that
  *                day), so no member is added to it; its disagreements are listed. One member's difference stays `supplement`.
@@ -140,6 +142,9 @@ export interface SupplementInput {
   storedTotalsUnknown?: boolean;
   /** LegiScan roll call id -> how many members it lists, trusted or not (the dataset's vote file). For storedTotalsUnknown. */
   lsListed?: ReadonlyMap<string, number>;
+  /** roll-call-pairs.tsv, this LegiScan session: stored id -> LegiScan id, read on the record. For storedTotalsUnknown only:
+   *  a same-day group the members cannot separate pairs as listed, if the pair still passes every member check. */
+  decidedPairs?: ReadonlyMap<string, string>;
   /** CONTROL ONLY: rules switched off, to watch the control fail. Never set on a real run (the script refuses --apply). */
   disable?: ReadonlySet<SupplementRule>;
   /** Roll calls legiscan-corrections.tsv marks `wrong_bill` (planDiskSession's `wrongBill`): dropped from the plan, so their
@@ -323,7 +328,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   const unknownTotalsRefused: Record<string, number> = {};
   let restBase = baseRc, restLive = live;
   if (inp.storedTotalsUnknown) {
-    const u = pairUnknownTotals(baseRc, live, { ignoreChamber: inp.ignoreChamber, listed: inp.lsListed });
+    const u = pairUnknownTotals(baseRc, live, { ignoreChamber: inp.ignoreChamber, listed: inp.lsListed, decided: inp.decidedPairs });
     for (const r of u.refused.values()) unknownTotalsRefused[r] = (unknownTotalsRefused[r] ?? 0) + 1;
     for (const p of u.pairs) { exactOf.set(p.b.id, p.a); pairedBase.add(p.a.id); byMembers.add(p.b.id); }
     restBase = new Map([...baseRc].filter(([id]) => !pairedBase.has(id)));
