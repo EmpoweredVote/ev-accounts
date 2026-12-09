@@ -27,7 +27,8 @@
  *                       no chamber on its roll calls (IN 2017 and 2018). Measured, not assumed: the run prints how many
  *                       Open States roll calls lack a chamber, and key collisions are reported as usual.
  *
- * Roll calls are paired by bill number + date + chamber + yea and nay totals, never by order. A key shared by several
+ * Roll calls are paired by bill number + date + chamber + yea and nay totals, never by order (in ACTION_TEXT_STATES, VA, by the
+ * legislature's action text first: rollCallPairing.ts). A key shared by several
  * roll calls on one side (two amendments on one day with the same tally) is paired by fewest member disagreements and
  * reported as a collision. Roll calls left over go through two looser passes, each reported by name: same bill,
  * chamber and totals within 3 days ("date differs"), then same bill, chamber and date ("totals differ").
@@ -48,7 +49,7 @@ import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { billKey as sharedBillKey } from '../../src/lib/legiscanSeatCheck.js';
 import { aliasNumber } from '../../src/lib/openstates/mergeHeld.js';
 import type { BillPlan, VotePlan } from '../../src/lib/openstates/billHistory.js';
-import { coarse, groupRollCalls as group, pairRollCalls, pairUnknownTotals, type Chamber, type PairPass, type RollCall } from '../../src/lib/openstates/rollCallPairing.js';
+import { ACTION_TEXT_STATES, actionText, coarse, groupRollCalls as group, pairRollCalls, pairUnknownTotals, type Chamber, type PairPass, type RollCall } from '../../src/lib/openstates/rollCallPairing.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
@@ -145,7 +146,11 @@ console.log(`Open States roll calls with no chamber: ${osNoChamber} of ${osRc.si
 
 // --- Pairing (src/lib/openstates/rollCallPairing.ts; the legislature loader's gate pairs the same way).
 interface Pair { os: RollCall; ls: RollCall; pass: PairPass; collision: boolean }
-const pairing = pairRollCalls(osRc, lsRc, { ignoreChamber: noChamber });
+// ACTION_TEXT_STATES (VA): both sides carry LIS's action text with its tally; it pairs first, and two differing texts never
+// pair (Open States' House floor totals leave out the Speaker, so totals alone pair the wrong roll call; rollCallPairing.ts).
+const byText = ACTION_TEXT_STATES.has(state);
+if (byText) console.log(`${state}: pairing on the legislature's action text first (ACTION_TEXT_STATES)`);
+const pairing = pairRollCalls(osRc, lsRc, { ignoreChamber: noChamber, text: byText ? (r) => actionText(r.question) : undefined });
 const pairs: Pair[] = pairing.pairs.map((p) => ({ os: p.a, ls: p.b, pass: p.pass, collision: p.collision }));
 const freeOs = pairing.freeA;
 const freeLs = pairing.freeB;
@@ -240,7 +245,7 @@ const n = (x: number) => x.toLocaleString('en-US');
 const byPass = (p: Pair['pass']) => pairs.filter((x) => x.pass === p).length;
 console.log(`Overlap check ${state} ${identifier}: Open States (emitted, ${path.basename(osVotesFile)}) vs LegiScan session ${cw.legiscanSessionId} (${sessionUuid})`);
 console.log(`\nRoll calls: Open States ${n(osRc.size)} · LegiScan ${n(lsRc.size)} (chamber from dataset ${n(chamberFrom.dataset)}, from question ${n(chamberFrom.question)}, unknown ${n(chamberFrom.none)})`);
-console.log(`  paired ${n(pairs.length)}: exact ${n(byPass('exact'))} · date differs ≤3 days ${n(byPass('date_differs'))} · totals differ ${n(byPass('totals_differ'))} · in a key collision ${n(pairs.filter((p) => p.collision).length)} (${n(collisionGroups)} groups)`);
+console.log(`  paired ${n(pairs.length)}: ${byText ? `action text ${n(byPass('text'))} · ` : ''}exact ${n(byPass('exact'))} · date differs ≤3 days ${n(byPass('date_differs'))} · totals differ ${n(byPass('totals_differ'))} · in a key collision ${n(pairs.filter((p) => p.collision).length)} (${n(collisionGroups)} groups)`);
 console.log(`  unpaired LegiScan ${n(lsLeft.length)}:`);
 for (const [why, c] of tally(lsLeft.map(whyLs))) console.log(`    ${n(c).padStart(6)}  ${why}`);
 console.log(`  unpaired Open States ${n(osLeft.length)}:`);
@@ -259,10 +264,10 @@ const out = arg('--out');
 if (out) {
   fs.writeFileSync(out, JSON.stringify({
     state, identifier, legiscanSession: cw.legiscanSessionId, votesFile: osVotesFile,
-    rollCalls: { os: osRc.size, ls: lsRc.size, paired: pairs.length, exact: byPass('exact'), dateDiffers: byPass('date_differs'), totalsDiffer: byPass('totals_differ'), collisionGroups },
+    rollCalls: { os: osRc.size, ls: lsRc.size, paired: pairs.length, text: byPass('text'), exact: byPass('exact'), dateDiffers: byPass('date_differs'), totalsDiffer: byPass('totals_differ'), collisionGroups },
     unpairedLs: lsLeft.map((r) => ({ id: r.id, bill: r.bill, date: r.date, chamber: r.chamber, yea: r.yea, nay: r.nay, question: r.question, why: whyLs(r) })),
     unpairedOs: osLeft.map((r) => ({ id: r.id, bill: r.bill, date: r.date, chamber: r.chamber, yea: r.yea, nay: r.nay, question: r.question, why: whyOs(r) })),
-    looserPairs: pairs.filter((p) => p.pass !== 'exact').map((p) => ({ pass: p.pass, os: { id: p.os.id, date: p.os.date, yea: p.os.yea, nay: p.os.nay, q: p.os.question }, ls: { id: p.ls.id, date: p.ls.date, yea: p.ls.yea, nay: p.ls.nay, q: p.ls.question }, bill: p.os.bill })),
+    looserPairs: pairs.filter((p) => p.pass !== 'exact' && p.pass !== 'text').map((p) => ({ pass: p.pass, os: { id: p.os.id, date: p.os.date, yea: p.os.yea, nay: p.os.nay, q: p.os.question }, ls: { id: p.ls.id, date: p.ls.date, yea: p.ls.yea, nay: p.ls.nay, q: p.ls.question }, bill: p.os.bill })),
     memberVotes: { compared, disagreements: disagreeList, labelOnly, osOnlyMembers, lsOnlyMembers, osOnlyByPid: Object.fromEntries(osOnlyByPid), lsOnlyByPid: Object.fromEntries(lsOnlyByPid) },
     bills: { os: osBills.length, ls: lsBills.length, both: both.length, osOnly: [...osByNum.keys()].filter((k) => !lsByNum.has(k)), lsOnly: [...lsByNum.keys()].filter((k) => !osByNum.has(k)) },
     sponsors: { same: sponsorSame, different: sponsorDiff, osOnly: sponsorOsOnly, lsOnly: sponsorLsOnly, diffs: sponsorDiffs, peopleCompared: heldBoth.size, coSame, coOsOnly, coLsOnly },
