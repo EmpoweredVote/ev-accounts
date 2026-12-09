@@ -491,6 +491,10 @@ refuses, no swap.** No LegiScan API call and no counted download.
   set to 0-0) reproduced 855 of the 886 exact pairs, none paired differently, 31 refused as ambiguous; swapping members
   between same-bill roll calls fails it, swapping across bills is refused. It also refused the 450 House roll calls on which
   the 2026RS dump files six senators of House members' surnames, which the exact pass had paired by totals.
+  A same-day group the members cannot separate (two Senate votes minutes apart with the same members) is decided on the
+  record in `data/bill-history/roll-call-pairs.tsv` (follow-ups run 2, 2026-12-09): the stored roll call's Open States
+  `start_date` carries the record roll call's clock time, LegiScan's description its RCS#/RSN#. A listed pair is made only if
+  it still passes every member check above, and `--apply` is refused while a listed pair of the session is not made.
 - **Storage** is the merge's for a kept LegiScan vote: `source = 'legiscan'`, external_vote_id `legiscan-<roll_call_id>`,
   LegiScan's question, date, totals and result, on the session's bill row. On a paired roll call the members Open States
   holds keep their Open States rows and the members it lacks get LegiScan rows; one row per member, never two.

@@ -344,6 +344,20 @@ describe('planSupplement: roll calls', () => {
       expect(p.rollCalls.get('legiscan-100')?.decision).toBe('supplement');
       expect(keys(p)).toEqual(['legiscan-100|C']);
     });
+
+    it('with decidedPairs (roll-call-pairs.tsv) pairs a same-day group the members cannot separate, as the record says', () => {
+      // KY 2021RS SR 101: RSN# 1854 and RSN# 1917 the same day, same members, both 38-0 (here A yea, C yea).
+      const two = [sVote('ocd-vote/1', 'b1', 'A', 'yea', zero), sVote('ocd-vote/2', 'b1', 'A', 'yea', zero)];
+      const ls2 = ['100', '101'].flatMap((rc) => ['A', 'C'].map((pid) => lsVote(rc, '9', 'HB1', pid, 'yea', { voteQuestion: `House: Third Reading RCS# ${rc}` })));
+      const off = planSupplement(inp({ storedTotalsUnknown: true, storedVotes: two, lsVotes: ls2 }));
+      expect(off.rollCalls.get('legiscan-100')?.decision).toBe('os_loose');
+      expect(keys(off)).toEqual([]);
+      const p = planSupplement(inp({ storedTotalsUnknown: true, storedVotes: two, lsVotes: ls2,
+        decidedPairs: new Map([['ocd-vote/1', 'legiscan-101'], ['ocd-vote/2', 'legiscan-100']]) }));
+      expect(p.rollCalls.get('legiscan-101')).toEqual({ decision: 'supplement', against: 'ocd-vote/1', by: 'members' });
+      expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/2', by: 'members' });
+      expect(keys(p)).toEqual(['legiscan-100|C', 'legiscan-101|C']);
+    });
   });
 
   it('writes a roll call whole when Open States holds none on its bill within 3 days', () => {

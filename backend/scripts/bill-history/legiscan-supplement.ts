@@ -34,6 +34,9 @@
  *                       Open States dump gives no counts) on bill + date + chamber and their members (rollCallPairing.ts
  *                       pairUnknownTotals; the planner header has the rule). The members LegiScan lists per roll call, trusted
  *                       or not, are read from the dataset's vote files. Without it such a roll call refuses LegiScan's (os_loose).
+ *                       With it, data/bill-history/roll-call-pairs.tsv (rollCallPairsFile.ts) decides the same-day groups the
+ *                       members cannot separate, read on the record; every listed pair of the session must end `supplement`
+ *                       against its stored roll call, or --apply is refused (a listed pair that no longer fits is a finding).
  *   --out               the report: counts, every roll call written whole (to check a sample on the legislature's record:
  *                       LegiScan files some under a neighbouring bill), every refused roll call with its rule, disagreements (Open States wins), sponsor
  *                       differences, skipped people (with whether our seat history could pair them: a lead, never a link)
@@ -77,6 +80,7 @@ import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { CARRY_OVER_STATES, TERM_DATED_STATES } from '../../src/lib/openstates/billHistory.js';
 import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
+import { loadPairs, sessionPairs } from '../../src/lib/openstates/rollCallPairsFile.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 import { openDiskDataset, parseCorrections, planDiskSession, readPeople } from '../../src/lib/legiscan/diskHistory.js';
 import { heldVotesFilter, loadSeatCandidates } from '../../src/lib/legiscan/importer.js';
@@ -216,6 +220,8 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const storedVotes = control ? storedScoped.filter((r) => r.source !== 'legiscan') : storedScoped;
 
   const copies = sessionCopies(loadCopies(), state, 'legiscan', String(lsId));
+  const decidedPairs = sessionPairs(loadPairs(), state, String(lsId));
+  if (decidedPairs.size && !totalsUnknown) { console.error(`refused: roll-call-pairs.tsv lists ${decidedPairs.size} pair(s) for ${state} ${lsId}; they are read only with --stored-totals-unknown`); return 1; }
   let carry;
   if (CARRY_OVER_STATES.has(state) || carryFlag) {
     // The year before's primary row; a special session the dump gives no class is primary too (VA 2020specialI), so the
@@ -252,9 +258,11 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const plan = planSupplement({
     state, storedBills, storedVotes, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber, specials, term, pairedOnly,
     lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag,
-    wrongBill: new Set(disk.wrongBill), storedTotalsUnknown: totalsUnknown, lsListed, foldedFrom,
+    wrongBill: new Set(disk.wrongBill), storedTotalsUnknown: totalsUnknown, lsListed, foldedFrom, decidedPairs,
   });
   const c = plan.counts;
+  // Every pair roll-call-pairs.tsv lists for this session must be made as listed: a row that no longer fits is a finding.
+  const unusedPairs = [...decidedPairs].filter(([os, ls]) => { const d = plan.rollCalls.get(ls); return !(d?.decision === 'supplement' && d.against === os); });
   const before = tally((await explained(q, READBACK_SQL, [sessionId])).rows);
   console.log(`${state} ${identifier} (LegiScan ${lsId}, session ${sessionId}) — ${control ? 'CONTROL' : apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}${pairedOnly ? ', paired only' : ''}${foldedFrom ? `, folded special from ${foldedFrom}` : ''}`);
   console.log(`  dataset ${path.relative(root, ds.sessionDir)} hash ${ds.hash}: ${n(ds.billFiles.length)} bills · ${n(ds.voteFiles.length)} roll calls · people with a trusted id ${n(bridge.size)} (routes ${routed.length}, on two people ${ambiguous.size}) · corrections ${corrections.length}`);
@@ -262,7 +270,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   console.log(`  bills: LegiScan ${n(c.lsBills)} · paired with a stored bill ${n(plan.matchedBills)} · new (LegiScan only) ${n(plan.newBills.length)} · refused ${plan.refusedBills.length}${plan.refusedBills.length ? ` (${plan.refusedBills.filter((b) => b.reason !== 'special_series').map((b) => `${b.number} ${b.reason}: ${b.stored}`).concat(plan.refusedBills.some((b) => b.reason === 'special_series') ? [`special_series ${plan.refusedBills.filter((b) => b.reason === 'special_series').length}, listed in --out`] : []).join(', ')})` : ''} · stored ${n(storedBills.length)}`);
   console.log(`  sponsors: fill ${plan.sponsors.sponsorFills.length} (refused, already a cosponsor ${plan.sponsors.fillRefused.length}) · different, stored kept ${plan.sponsorDiffers.length} · cosponsor links add ${n(plan.sponsors.cosponsorAdds.length)} (held ${n(plan.sponsors.heldCosponsor.length)}, the lead ${plan.sponsors.leadNotCosponsor.length}) + new bills' own`);
   console.log(`  roll calls with a held voter: LegiScan ${n(c.lsRollCalls)} · stored (other sources) ${n(c.baseRollCalls)} · ${JSON.stringify(c.byDecision)}`);
-  if (totalsUnknown) console.log(`  stored totals unknown (--stored-totals-unknown): paired on members ${n(c.pairedByMembers)} · stored unknown-total roll calls refused by that rule ${JSON.stringify(c.unknownTotalsRefused)}`);
+  if (totalsUnknown) console.log(`  stored totals unknown (--stored-totals-unknown): paired on members ${n(c.pairedByMembers)} · stored unknown-total roll calls refused by that rule ${JSON.stringify(c.unknownTotalsRefused)} · roll-call-pairs.tsv ${decidedPairs.size} listed, ${unusedPairs.length} not made${unusedPairs.length ? ` (${unusedPairs.map(([os, ls]) => `${ls}=${os}: ${plan.rollCalls.get(ls)?.decision ?? 'not planned'}`).join(', ')})` : ''}`);
   console.log(`  member votes: candidates ${n(c.lsVotes)} → add ${n(c.adds)} (whole roll calls ${n(c.addsWhole)}, members missing from a paired roll call ${n(c.addsOnPaired)}) · Open States holds ${n(c.osHolds)} · on refused roll calls ${n(c.refusedVotes)} · already held ${n(c.held)} · carry-over repeats ${n(c.carryRepeat)}`);
   console.log(`  disagreements (Open States wins, listed): ${plan.disagreements.length} · stored LegiScan rows the plan does not name: ${plan.storedLsNotPlanned.length}`);
   console.log(`  wrong_bill roll calls (corrections file, dropped whole): ${disk.wrongBill.length} · their stored LegiScan rows, left for the clean-up: ${plan.storedLsWrongBill.length}`);
@@ -380,6 +388,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const report = {
     state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, pairedOnly, carryOver: carryFlag, foldedFrom: foldedFrom ?? null, storedTotalsUnknown: totalsUnknown, before, counts: c,
     pairedByMembers: [...plan.rollCalls].filter(([, d]) => d.by === 'members').map(([id, d]) => ({ legiscan: id, stored: d.against })),
+    decidedPairs: { listed: decidedPairs.size, notMade: unusedPairs.map(([stored, legiscan]) => ({ stored, legiscan, decision: plan.rollCalls.get(legiscan)?.decision ?? null })) },
     bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, refusedBills: plan.refusedBills, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
     wholeRollCalls: [...plan.rollCalls].filter(([, d]) => d.decision === 'write').map(([id]) => id).sort(),
     refusedRollCalls: refused, disagreements: plan.disagreements, storedLsNotPlanned: plan.storedLsNotPlanned,
@@ -392,6 +401,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   };
   if (out) { fs.writeFileSync(out, JSON.stringify(report, null, 1), { flag: 'wx' }); console.log(`  wrote ${out}`); }
   if (!apply) return 0;
+  if (unusedPairs.length) { console.error(`refused: ${unusedPairs.length} pair(s) roll-call-pairs.tsv lists for this session were not made as listed (e.g. ${unusedPairs[0].join(' = ')})`); return 1; }
   if (plan.storedLsNotPlanned.length) { console.error(`refused: the session holds ${plan.storedLsNotPlanned.length} LegiScan row(s) the dataset plan does not name (e.g. ${plan.storedLsNotPlanned[0]})`); return 1; }
   if (!rows.bills.length && !rows.votes.length && !rows.cosponsors.length && !rows.sponsorFills.length) { console.log('  nothing to write'); return 0; }
 

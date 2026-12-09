@@ -120,7 +120,7 @@ export function pairRollCalls(aRc: Map<string, RollCall>, bRc: Map<string, RollC
 /** A 0-0 roll call on which a member voted yea or nay: its totals are unknown, not zero (the KY Open States dump, 2020RS-2024RS). */
 export const totalsUnknown = (r: RollCall): boolean => r.yea === 0 && r.nay === 0 && [...r.votes.values()].some((p) => coarse(p) !== 'did_not_vote');
 
-export type UnknownTotalsRefusal = 'no_candidate' | 'ambiguous' | 'known_in_group';
+export type UnknownTotalsRefusal = 'no_candidate' | 'ambiguous' | 'known_in_group' | 'decided_misfit' | 'decided_absent';
 export interface UnknownTotalsPairing { pairs: Pair[]; refused: Map<string, UnknownTotalsRefusal> }
 
 /**
@@ -135,8 +135,12 @@ export interface UnknownTotalsPairing { pairs: Pair[]; refused: Map<string, Unkn
  * A pair is made only when `a` has exactly one candidate and that candidate has exactly one (`a`): a same-day group whose
  * members cannot tell its roll calls apart is refused (`ambiguous`), never guessed. A key on which side A also holds a
  * roll call with known totals is left alone (`known_in_group`: the exact pass decides it). Pass name: `members`.
+ * `decided` (roll-call-pairs.tsv, read on the legislature's record; stored id -> LegiScan id): a same-day group the members
+ * cannot tell apart (KY: two Senate passage votes minutes apart, same members) pairs as the file says, and only if the pair
+ * still passes every member check above (else `decided_misfit`) and the LegiScan roll call is in the same group (else
+ * `decided_absent`). A decided LegiScan roll call is no other stored roll call's candidate; the rest of the group pairs as usual.
  */
-export function pairUnknownTotals(aRc: Map<string, RollCall>, bRc: Map<string, RollCall>, opts: { ignoreChamber?: boolean; listed?: ReadonlyMap<string, number> } = {}): UnknownTotalsPairing {
+export function pairUnknownTotals(aRc: Map<string, RollCall>, bRc: Map<string, RollCall>, opts: { ignoreChamber?: boolean; listed?: ReadonlyMap<string, number>; decided?: ReadonlyMap<string, string> } = {}): UnknownTotalsPairing {
   const key = (r: RollCall) => (r.date && (opts.ignoreChamber || r.chamber) ? `${r.bill}|${r.date}|${opts.ignoreChamber ? '*' : r.chamber}` : null);
   const groups = new Map<string, { a: RollCall[]; b: RollCall[] }>();
   for (const [side, m] of [['a', aRc], ['b', bRc]] as const) for (const r of m.values()) {
@@ -161,11 +165,23 @@ export function pairUnknownTotals(aRc: Map<string, RollCall>, bRc: Map<string, R
     const unknown = g.a.filter(totalsUnknown);
     if (!unknown.length) continue;
     if (unknown.length !== g.a.length) { for (const a of unknown) refused.set(a.id, 'known_in_group'); continue; }
-    const candA = new Map(g.a.map((a) => [a.id, g.b.filter((b) => fits(a, b))]));
+    const collision = g.a.length > 1 || g.b.length > 1;
+    const taken = new Set<string>();
+    const open: RollCall[] = [];
+    for (const a of g.a) {
+      const want = opts.decided?.get(a.id);
+      if (want === undefined) { open.push(a); continue; }
+      const b = g.b.find((x) => x.id === want);
+      if (!b) { refused.set(a.id, 'decided_absent'); continue; }
+      taken.add(b.id);
+      if (!fits(a, b)) { refused.set(a.id, 'decided_misfit'); continue; }
+      pairs.push({ a, b, pass: 'members', collision });
+    }
+    const freeB = g.b.filter((b) => !taken.has(b.id));
+    const candA = new Map(open.map((a) => [a.id, freeB.filter((b) => fits(a, b))]));
     const candB = new Map<string, number>();
     for (const cs of candA.values()) for (const b of cs) candB.set(b.id, (candB.get(b.id) ?? 0) + 1);
-    const collision = g.a.length > 1 || g.b.length > 1;
-    for (const a of g.a) {
+    for (const a of open) {
       const cs = candA.get(a.id)!;
       if (!cs.length) { refused.set(a.id, 'no_candidate'); continue; }
       if (cs.length > 1 || candB.get(cs[0].id)! > 1) { refused.set(a.id, 'ambiguous'); continue; }
