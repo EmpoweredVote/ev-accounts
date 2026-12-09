@@ -1,5 +1,10 @@
 -- CA_0693_or_legiscan_ids_by_seat_16.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (follow-ups run 2, worker B7).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; 16 rows) under Chris's blanket permission (follow-ups run 2). Then
+-- filled from disk (legiscan-member-fill.ts --from-disk, LEGISCAN_API_KEY blanked, no LegiScan query): session 2252 votes
+-- 0 -> 3,456 (cosponsor rows offered 417, primary sponsors filled 30 on 30 distinct bills that had none). Dry run = an
+-- independent count of the vote files, person by person; read back by session_id + politician_id equal (16 people);
+-- control David Gomberg (linked, untouched) 228 before and after.
 -- Inserts only; overwrites nothing, so there are no old values to record. Rollback:
 --   DELETE FROM essentials.legislative_politician_id_map WHERE id_type = 'legiscan' AND source LIKE '%(CA_0693)';
 --   (then the votes the fill added: DELETE FROM essentials.legislative_votes WHERE session_id =
