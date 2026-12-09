@@ -740,6 +740,24 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   initial), `Speaker Bellew`, `Schreiber- Beck`, one garbled label (4 votes), and `Hatlestad`, `Davison`, `Keiser`,
   `Trottier`, `Roers`, `Johnson, M.`, whose member has two Open States records (rule 2 refuses them; a hand-checked `name_overrides.json`
   entry may settle them).
+- **Idaho: the CO/HI/MN form, both chambers' lists read whole, from archived copies (added 2026-12-09, 4x ID follow-ups
+  item 4; decided under Chris's blanket permission, for his review).** The dump's Idaho votes with no person id (2017–2024)
+  carry the journal's family name (`Anthon`, `Den Hartog`, `Harris`, `Mr. Speaker`). The list is the Legislature's House and
+  Senate membership pages (`legislature.idaho.gov/house/membership/`, `/senate/membership/`): a card per member with the name
+  (parts two spaces apart: `Lori  Den Hartog`), the chamber's e-mail address, `District 14` linked as `?yr=<year>`, and a
+  representative's `House Seat A` (Open States' post `14A`). The site serves only the current year, so the list is the
+  Wayback Machine's raw (`id_`) capture of each page during that year's session; `convert.py` names the captures
+  (`ID_CAPTURES`) and the routes file records their bytes. Rules 2 and 4–6 as for CO/HI/MN; rule 1 reads the year's two lists
+  **whole**, as Colorado's, because the dump files many Idaho roll calls under the wrong chamber (2021: Sen. Kevin Cook's
+  votes on "lower" roll calls), so a family name a representative and a senator share (`Harris`) links no one. A page of
+  another year, of the other chamber (e-mail domain), or a House card with no seat stops `--override-routes`. Special
+  sessions (2020spcl, 2022spcl) get no list. Open States never links these labels in the same session, so neither the record
+  check nor the own-links check compares anything (the latter prints only "no own link"); the record pages print the same
+  family names. Checks used instead: the cross-session print (four labels, each another member of another year: `Bayer`
+  Clifford 2017–18 / Regina later, `Davis`, `Hill` Brent 2017–20 / Ted 2023); and a term check — every linked vote falls in an
+  Open States membership of the linked person (29,406 of 29,831; the 425 outside are Sue Chew 2024 and one Regina Bayer vote,
+  people we do not hold, so nothing is written for them); moving 2023 `Hill`'s 406 votes to Brent Hill stops it. Linked
+  29,831 votes; 17,135 of them for 27 people we hold.
 - **California: a list that prints the label (added 2026-12-08, bill-history 4.x CA; decided overnight under Chris's
   blanket permission, for his review).** The Legislature's PUBINFO download holds LEGISLATOR_TBL: each member of a
   two-year session by the label its roll calls print (`author_name`: `Fong`, `Gonzalez Fletcher`), with first and last

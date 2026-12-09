@@ -288,7 +288,8 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
              "CA": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "https_texts": True,
                     "ca_official_members": True},
              "HI": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "hi_links": True,
-                    "https_texts": True, "member_list_votes": True}}
+                    "https_texts": True, "member_list_votes": True},
+             "ID": {"member_list_votes": True}}
 RULES = SRC_RULES.get(ST, {})
 
 
@@ -1168,8 +1169,57 @@ def nd_list_rows(body, url, ch):
     return out
 
 
+# Idaho (ADR 0010 § 5, added 2026-12-09, 4x ID follow-ups item 4). The dump's Idaho votes with no person id carry the
+# family name the journal prints ("Anthon", "Den Hartog", "Harris"). The Legislature's House and Senate membership pages
+# (legislature.idaho.gov/house/membership/, /senate/membership/) list the year's members as cards: the name with its parts
+# two spaces apart ("Lori  Den Hartog", "Mathew  W.  “Mat”  Erpelding"), the chamber's e-mail address, "District 14" linked
+# as ?yr=<year>&district=14, and a representative's "House Seat A" (Open States' post "14A"). The site no longer serves past years, so the list is the Wayback Machine's capture of each
+# page during that year's session (ID_CAPTURES; raw "id_" copies, the publisher's bytes). The dump files many roll calls
+# under the wrong chamber (2021: a senator's votes on "lower" roll calls), so the year's two lists are read whole, as
+# Colorado's: a family name a representative and a senator share ("Harris") links no one. Special sessions get no list.
+ID_CAPTURES = {"2017": ("20170202123448", "20170204123950"), "2018": ("20180319020636", "20180319035808"),
+               "2019": ("20190304020936", "20190304035704"), "2020": ("20200205021045", "20200205024551"),
+               "2021": ("20210225161936", "20210201080402"), "2022": ("20220312033900", "20220313190520"),
+               "2023": ("20230204152736", "20230204154457"), "2024": ("20240302101421", "20240303093038")}
+ID_CARD = re.compile(r'<strong>([^<]+)</strong>\s*\((?:R|D|I|L|C)\)\s*<br\s*/?>\s*<strong>\s*<a href="mailto:[^"@]+@(house|senate)\.idaho\.gov"'
+                     r'[\s\S]{0,300}?\?yr=(\d{4})(?:&#0?38;|&amp;|&)district=(\d+)"[^>]*>\s*District (\d+)\s*</a>\s*(?:<br\s*/?>\s*House Seat ([AB])\b)?')
+
+
+def id_list_urls(ident):
+    ts = ID_CAPTURES.get(ident or "")
+    return [(f"https://web.archive.org/web/{t}id_/https://legislature.idaho.gov/{w}/membership/", c)
+            for t, w, c in ((ts[0], "house", "H"), (ts[1], "senate", "S"))] if ts else []
+
+
+def id_list_rows(body, url, ch):
+    y = next(k for k, v in ID_CAPTURES.items() if url.split("/")[4][:-3] in v)
+    word = "house" if ch == "H" else "senate"
+    cards = ID_CARD.findall(body)
+    if not cards:
+        sys.exit(f"{url}: the member list holds no member")
+    out = []
+    for name, chw, yr, d1, d2, seat in cards:
+        parts = [p.strip() for p in re.split(r"\s{2,}", html_text_keep_spaces(name)) if p.strip()]
+        known = QUOTED.findall(" ".join(parts))
+        parts = [p for p in (QUOTED.sub("", p).strip() for p in parts) if p and not NAME_SUFFIX.match(p)]
+        if chw != word or d1 != d2 or len(parts) < 2 or bool(seat) != (ch == "H"):
+            sys.exit(f"{url}: a member card the reader cannot read, or of the other chamber: {_text(name)!r}")
+        if yr != y:
+            sys.exit(f"{url}: the member list is of {yr}, not {y}")
+        out.append({"family": parts[-1], "given": " ".join(parts[:-1]).split(), "known": known, "chamber": None, "district": district_key(d1 + seat)})
+    if body.count("?yr=") != len(cards):
+        sys.exit(f"{url}: {len(cards)} member cards read of {body.count('?yr=')}")
+    return out
+
+
+def html_text_keep_spaces(s):
+    """Tags dropped and entities read, keeping runs of spaces (an Idaho card parts a name with two of them)."""
+    import html as html_
+    return html_.unescape(re.sub(r"<[^>]+>", " ", s or "")).replace("\xa0", " ")
+
+
 MEMBER_LISTS = {"CO": (co_list_urls, co_list_rows), "HI": (hi_list_urls, hi_list_rows), "MN": (mn_list_urls, mn_list_rows),
-                "OR": (or_list_urls, or_list_rows), "ND": (nd_list_urls, nd_list_rows)}
+                "OR": (or_list_urls, or_list_rows), "ND": (nd_list_urls, nd_list_rows), "ID": (id_list_urls, id_list_rows)}
 MEMBER_LIST_ROWS = {}   # session id -> the rows of every list of the session, or None when one is not on disk
 
 
