@@ -232,6 +232,17 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
     for (const c of rows) expect(guard.knownBad({ roll_call_id: c.rollCallId, date: c.date }, c.billNumber)).toBe('wrong_bill');
   });
 
+  it('TX 88R (2003) and 89R (2160): the 394 wrong_bill Senate roll calls are refused (CA_0685 deleted their rows)', () => {
+    for (const [sid, n] of [[2003, 138], [2160, 256]] as const) {
+      expect(weekly.get(sid)).toBe('TX');
+      const rows = all.filter((c) => c.sessionId === sid && c.kind === 'wrong_bill');
+      expect(rows).toHaveLength(n);
+      const guard = new WeeklyGuard('TX', sid, all, copies);
+      for (const c of rows) expect(guard.knownBad({ roll_call_id: c.rollCallId, date: c.date }, c.billNumber)).toBe('wrong_bill');
+      expect(guard.tally.stale).toEqual([]);
+    }
+  });
+
   it('AK 34 (2171): the 92 listed copies are refused, and the 3 real repeats are not', () => {
     expect(weekly.get(2171)).toBe('AK');
     const mine = copies.filter((d) => d.state === 'AK' && d.source === 'legiscan' && d.session === '2171');
