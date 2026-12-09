@@ -36,12 +36,19 @@
  * A carry-over state's second-year session (Hawaii, CARRY_OVER_STATES) lists the first year's roll calls again under new
  * ids; a member's vote the previous session already holds is left out (carryOver.ts, bill-history task 46). The row's
  * `carry_repeats_skipped` counts them.
+ *
+ * Every session is loaded through backend/data/bill-history/legiscan-corrections.tsv and roll-call-copies.tsv (weeklyGuard.ts):
+ * a roll call the record shows is another bill's vote (`wrong_bill`) or a listed copy is never written, and a corrected
+ * member, tally or date is written as the record has it, so a refresh does not undo a correction or a clean-up. The row's
+ * `guard_*` fields count them; `guard_stale` lists a correction row the dataset no longer matches (still refused; read it).
  */
 import { pool } from '../db.js';
 import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
 import { STATE_NAMES, type SessionLabel } from './helpers.js';
 import { archiveMetrics, drainHeld, newArchiveTally } from './archive.js';
 import { emptyResult, importState, statesWithLegislators, type AddOnlyTally } from './importer.js';
+import { addGuardTally, loadLegiscanCorrections } from './weeklyGuard.js';
+import { loadCopies } from '../openstates/rollCallCopies.js';
 import { legiscanSessionsHandedToOpenStates, legiscanSessionsMerged, legiscanSessionsMovedWhole, loadCrosswalk } from '../openstates/crosswalk.js';
 
 const truthy = (v: string | undefined) => !!v && !['0', 'false', 'no', ''].includes(v.toLowerCase());
@@ -64,6 +71,10 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   const handedToOpenStates = addOnly ? legiscanSessionsMovedWhole(crosswalk) : legiscanSessionsHandedToOpenStates(crosswalk);
   const mergedSessions = addOnly ? legiscanSessionsMerged(crosswalk) : new Set<number>();
   // Special sessions are loaded from Open States, not here; the run lists any the crosswalk does not name yet.
+  // The corrections and copies files, read once. One that will not parse stops the run before any state, like the crosswalk:
+  // loading without them would write back values the record contradicts.
+  const corrections = loadLegiscanCorrections();
+  const copies = loadCopies();
   const crosswalkLegiscanIds = new Set(crosswalk.filter((r) => r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
 
   const states = process.env.LEGISCAN_STATES
@@ -84,13 +95,14 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
 
   for (const state of states) {
     try {
-      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates, mergedSessions, archiveTally, crosswalkLegiscanIds });
+      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates, mergedSessions, archiveTally, crosswalkLegiscanIds, corrections, copies });
       total.bridgeRows += r.bridgeRows; total.bills += r.bills; total.votes += r.votes;
       total.cosponsors += r.cosponsors; total.committees += r.committees;
       total.sessionsSkipped += r.sessionsSkipped;
       total.carryRepeatsSkipped += r.carryRepeatsSkipped;
       total.specialsNotInCrosswalk.push(...r.specialsNotInCrosswalk);
       addAddOnly(total.addOnly, r.addOnly);
+      addGuardTally(total.guard, r.guard);
       if (r.errors.length) {
         failed.push(state);
         console.error(`[legiscan] ${state}: ${r.errors.length} errors, first: ${r.errors.slice(0, 3).join(' | ')}`);
@@ -119,12 +131,19 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
       add_only_sessions: total.addOnly.sessions, add_only_roll_calls: total.addOnly.rollCallsWritten,
       add_only_votes: total.addOnly.votes, add_only_refused: total.addOnly.refused,
       add_only_refused_list: total.addOnly.refusedList, add_only_written_list: total.addOnly.writtenList,
+      guard_wrong_bill: total.guard.wrongBill, guard_listed_copy: total.guard.listedCopy,
+      guard_members_corrected: total.guard.membersCorrected, guard_members_left_out: total.guard.membersLeftOut,
+      guard_tallies: total.guard.talliesApplied, guard_dates: total.guard.datesApplied, guard_not_a_bill: total.guard.notABill,
+      guard_stale: total.guard.stale.slice(0, 50),
     });
   }
   console.info(
     `[legiscan] done: ${total.bills} bills, ${total.votes} vote rows, ${total.cosponsors} cosponsors, ` +
     `${total.sessionsSkipped} sessions unchanged, ${total.carryRepeatsSkipped} carry-over repeats left out. ` +
     `Merged sessions loaded add-only: ${total.addOnly.sessions} (${total.addOnly.rollCallsWritten} roll calls, ${total.addOnly.votes} vote rows; refused ${JSON.stringify(total.addOnly.refused)}). ` +
+    `Corrections/copies files: left out ${total.guard.wrongBill} wrong-bill and ${total.guard.listedCopy} copied roll calls; ` +
+    `${total.guard.membersCorrected} member rows and ${total.guard.talliesApplied} tallies written as the record has them; ` +
+    `${total.guard.stale.length} stale rows${total.guard.stale.length ? ` (${total.guard.stale.slice(0, 5).join(' | ')})` : ''}. ` +
     `Queries this month: ${used}/${MONTHLY_QUERY_CAP}. ` +
     `Problem states: ${failed.length ? failed.join(' ') : 'none'}. ` +
     `Special sessions in no crosswalk row (load from Open States): ${total.specialsNotInCrosswalk.length ? total.specialsNotInCrosswalk.join(', ') : 'none'}`,
