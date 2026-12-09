@@ -281,7 +281,7 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
              "NV": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nv_links": True,
                     "https_texts": True},
              "OR": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "or_links": True,
-                    "https_texts": True},
+                    "https_texts": True, "member_list_votes": True, "or_full_names": True},
              "ME": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "me_links": True,
                     "https_texts": True},
              "CA": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "https_texts": True,
@@ -1091,7 +1091,41 @@ def mn_list_rows(body, url, ch):
     return out
 
 
-MEMBER_LISTS = {"CO": (co_list_urls, co_list_rows), "HI": (hi_list_urls, hi_list_rows), "MN": (mn_list_urls, mn_list_rows)}
+# Oregon (ADR 0010 § 5, added 2026-12-08, 4x OR follow-ups item 2). The dump prints the voters it left without a person
+# id by their full name ("Kate Lieber", "Sara Gelser Blouin"). The Legislature's Open Data Service lists each session's
+# members, Legislators?$filter=SessionKey eq '2021R1' (FirstName, LastName, Chamber H/S, DistrictNumber), the list the
+# evidence reader (src/lib/stateRollCallEvidence.ts, orQuery) reads. A label links only when it is exactly one row's
+# "FirstName LastName" (letters only) in the roll call's chamber, the whole list when the roll call is filed under the
+# whole legislature; then the row's names and district must fit one Open States person, as for CO/HI/MN. The list gives
+# a member's name of today and holds the members seated at the session's end, so a renamed member or one who left
+# during the session fits no row and links no one. OR_SESSIONS: a copy of stateRollCallEvidence.ts's.
+OR_SESSIONS = {"2017 Regular Session": "2017R1", "2018 Regular Session": "2018R1", "2018 Special Session": "2018S1",
+               "2019 Regular Session": "2019R1", "2020 Regular Session": "2020R1", "2020S1": "2020S1", "2020S2": "2020S2",
+               "2020S3": "2020S3", "2021 Regular Session": "2021R1", "2021S1": "2021S1", "2021S2": "2021S2", "2022R1": "2022R1",
+               "2023R1": "2023R1", "2024R1": "2024R1", "2024S1": "2024S1", "2025R1": "2025R1", "2025S1": "2025S1", "2026R1": "2026R1"}
+
+
+def or_list_urls(ident):
+    k = OR_SESSIONS.get(ident)
+    return [(f"https://api.oregonlegislature.gov/odata/ODataService.svc/Legislators?$filter=SessionKey%20eq%20'{k}'&$format=json", None)] if k else []
+
+
+def or_list_rows(body, url, ch):
+    k = re.search(r"SessionKey%20eq%20'(20\d{2}[RS]\d)'", url).group(1)
+    try:
+        got = json.loads(body).get("value")
+    except (ValueError, AttributeError):
+        got = None
+    ok = lambda r: (isinstance(r, dict) and r.get("SessionKey") == k and r.get("Chamber") in ("H", "S") and (r.get("FirstName") or "").strip()
+                    and (r.get("LastName") or "").strip() and re.fullmatch(r"\d{1,2}", str(r.get("DistrictNumber") or "")))
+    if not isinstance(got, list) or not got or not all(ok(r) for r in got):
+        sys.exit(f"{url}: not the member list of OR {k}")
+    return [{"family": r["LastName"].strip(), "given": r["FirstName"].split(), "known": [], "chamber": r["Chamber"],
+             "district": district_key(str(r["DistrictNumber"])), "full": f"{r['FirstName'].strip()} {r['LastName'].strip()}"} for r in got]
+
+
+MEMBER_LISTS = {"CO": (co_list_urls, co_list_rows), "HI": (hi_list_urls, hi_list_rows), "MN": (mn_list_urls, mn_list_rows),
+                "OR": (or_list_urls, or_list_rows)}
 MEMBER_LIST_ROWS = {}   # session id -> the rows of every list of the session, or None when one is not on disk
 
 
@@ -1143,12 +1177,18 @@ def initials_fit(r, ini):
 def member_list_person(sid, ch, label):
     """(person id, "surname" | "surname_initials", family-name key) the member list links this label to, or None. See above."""
     rows_ = member_list_rows(sid)
-    nm = label_name(label) if rows_ else None
-    if not nm:
-        return None
-    fam, ini = nm
-    in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]
-    fit = [r for r in in_ch if norm(r["family"]) == norm(fam) and initials_fit(r, ini)]
+    if rows_ and RULES.get("or_full_names"):   # Oregon: the label is the member's full name (see or_list_rows)
+        fam, ini, rule = label, [], "full_name"
+        in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]
+        fit = [r for r in in_ch if norm(label) and norm(r["full"]) == norm(label)]
+    else:
+        nm = label_name(label) if rows_ else None
+        if not nm:
+            return None
+        fam, ini = nm
+        rule = "surname_initials" if ini else "surname"
+        in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]
+        fit = [r for r in in_ch if norm(r["family"]) == norm(fam) and initials_fit(r, ini)]
     if len(fit) != 1 or not fit[0]["district"]:
         return None
     r = fit[0]
@@ -1160,7 +1200,7 @@ def member_list_person(sid, ch, label):
             continue
         if r["district"] in {district_key(posts[m_["post_id"]]["label"]) for m_ in memberships.get(p, []) if m_["post_id"] in posts}:
             who.append(p)
-    return (who[0], "surname_initials" if ini else "surname", norm(fam)) if len(who) == 1 else None
+    return (who[0], rule, norm(fam)) if len(who) == 1 else None
 
 
 MS_SUFFIX =re.compile(r"[\s,]+(?:jr|sr|ii|iii|iv|v)\.?$", re.I)
