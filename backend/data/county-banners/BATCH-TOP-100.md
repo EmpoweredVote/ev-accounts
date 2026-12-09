@@ -170,3 +170,43 @@ in the county.
 
 🔴 **The fix is `match: 'exact'` on those keys, which changes behaviour for the CITIES too — it is
 not a one-line edit, and it is not part of this batch.**
+
+---
+
+## 🔴 The runner imports PER COUNTY, not per state — and why that changed
+
+The first runner swept a whole state, then imported it. It was stopped part-way through
+Connecticut, and **09110 Capitol Planning Region was fully searched on disk and delivered
+nothing to the review queue**, because its state's import had not run yet. An interruption must
+never cost review work that has already been paid for.
+
+⚠ **`banners:import <ST> <dir>` walks the WHOLE directory and re-uploads every frame in it.**
+Importing the state directory after each county would re-upload the whole state each time — 330
+frame uploads instead of 55 for Texas. So each county is staged alone first, in the shape the
+importer expects:
+
+```
+<stage>/<geoid>/<geoid>.json
+<stage>/<geoid>/img/<geoid>-<i>.jpg
+```
+
+and imported from there. The state directory still accumulates every county, which is what a
+later re-import or a sweep diff needs.
+
+**Positive control, run before the batch resumed:** 09110 was already swept, so the sweep
+correctly did nothing, and the staged import took **4 seconds** and wrote **exactly one**
+Connecticut row — not the state. Had the staging leaked, two more CT rows would have appeared.
+
+**Counties run in population order**, so an interruption keeps the biggest wins.
+
+## Timing, measured rather than guessed
+
+| county | time |
+| --- | --- |
+| Jefferson, AL | 1m 52s |
+| **Maricopa, AZ** | **15m 48s** |
+| Denver + Arapahoe + Jefferson, CO | 7m 37s for three |
+| District of Columbia | 3m 12s |
+
+Mean about **5 minutes a county**, but the spread is wide and this batch is almost all large
+metropolitan counties. Budget **8 hours or more** for the 92 remaining.
