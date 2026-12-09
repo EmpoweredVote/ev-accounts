@@ -62,6 +62,16 @@
 # in a browser 2026-12-09) lists NAYS Morefield, Bloxom, McLaughlin and NOT VOTING Knight; LegiScan lists Fowler, Austin and
 # Wiley as nays, McLaughlin absent, Morefield, Bloxom and Knight yea (same tally). Open States agrees with LIS. Stored 2237 rows
 # corrected by CA_0667.
+# member + tally (combined follow-ups B6, 2026-12-08): ID 2025 (LegiScan 2168) H 230 House third reading 2025-02-24. The bill page
+# lists Green among the 11 NAYS (PASSED 54-11-5); LegiScan has her yea and 55-10. Stored rows set by CA_0671.
+# member (combined follow-ups B5 + B7, 2026-12-08): MS 2026 (LegiScan 2249), 54 member votes where the Legislature's vote sheet
+# (billstatus.ls.state.ms.us/2026/pdf/votes/<chamber>/<seq>.pdf, fetched 2026-12-08; sha256 in
+# .planning/research/bill-history/followups/ms/sheets/INDEX.txt) agrees with Open States and not LegiScan. Every sheet's lists were
+# counted against its printed totals and the whole chamber. Stored rows corrected by CA_0663 (old values in its header). No 2249
+# dataset is on disk: legiscan_vote is LegiScan's value as the weekly job stored it (yea -> Yea, nay -> Nay, not_voting -> NV; the
+# importer maps Absent to absent, so a stored not_voting was NV), and people_id is the politician's one legiscan id-map row. A later
+# dataset that says otherwise makes the planner throw (stale), never write. MS sheets have one list "Absent and those not voting":
+# official NV. ⚠ The weekly job does not read this file; re-apply CA_0663 after a refresh rewrites one of these rows.
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -766,3 +776,59 @@ member	2237	1622324	HB554	2026-02-03	16072	Hyland Fowler	Nay	Yea	Yea			https://l
 member	2237	1622324	HB554	2026-02-03	16075	Terry Austin	Nay	Yea	Yea			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
 member	2237	1622324	HB554	2026-02-03	22455	Bill Wiley	Nay	Yea	Yea			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
 member	2237	1622324	HB554	2026-02-03	1469	Barry Knight	Yea	NV	Not Voting			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
+member	2168	1498007	H230	2025-02-24	21009	Brooke Green	Yea	Nay	Nays			https://legislature.idaho.gov/sessioninfo/2025/legislation/H0230/
+tally	2168	1498007	H230	2025-02-24						54	11	https://legislature.idaho.gov/sessioninfo/2025/legislation/H0230/
+member	2249	1633306	SB2587	2026-02-13	21466	Mike Thompson	Yea	NV	Absent and those not voting			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0390003.pdf
+member	2249	1664785	SB2824	2026-03-17	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0710006.pdf
+member	2249	1645456	SB2824	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510004.pdf
+member	2249	1645650	SB2867	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510005.pdf
+member	2249	1664071	SB3110	2026-03-17	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0710010.pdf
+member	2249	1653049	SB2018	2026-03-04	13776	Carolyn Crawford	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0580013.pdf
+member	2249	1645267	SB2840	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510008.pdf
+member	2249	1625156	HB981	2026-02-05	21644	Troy Smith	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0310027.pdf
+member	2249	1645332	SB2868	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510010.pdf
+member	2249	1628638	HB672	2026-02-10	6500	Lester Carpenter	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0360011.pdf
+member	2249	1655241	SB2110	2026-03-05	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590030.pdf
+member	2249	1655379	SB3111	2026-03-05	13776	Carolyn Crawford	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590014.pdf
+member	2249	1644215	HB4040	2026-02-25	6524	Omeria Scott	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510017.pdf
+member	2249	1672308	SB3070	2026-03-29	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830055.pdf
+member	2249	1643609	SB3105	2026-02-24	17749	Juan Barnett	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0500004.pdf
+member	2249	1630558	HB1597	2026-02-11	23164	Jeffrey Hulum III	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0370006.pdf
+member	2249	1633517	SB2208	2026-02-13	21466	Mike Thompson	Yea	NV	Absent and those not voting			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0390002.pdf
+member	2249	1618573	HB1117	2026-01-28	25109	Brad Mattox	Yea	NV	Absent or those not voting			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0230009.pdf
+member	2249	1623753	HB1665	2026-02-04	25105	Keith Jackson	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0300038.pdf
+member	2249	1655218	SB2432	2026-03-05	26472	Gregory Elliott	Nay	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590032.pdf
+member	2249	1655218	SB2432	2026-03-05	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590032.pdf
+member	2249	1663531	HB4003	2026-03-16	17853	Mark Tullos	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0700005.pdf
+member	2249	1645464	SB3227	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510015.pdf
+member	2249	1653647	SB2288	2026-03-04	13776	Carolyn Crawford	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0580044.pdf
+member	2249	1645248	SB3109	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510006.pdf
+member	2249	1645386	SB3116	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510018.pdf
+member	2249	1649991	HB1758	2026-03-02	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0560002.pdf
+member	2249	1655704	SB2314	2026-03-05	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590031.pdf
+member	2249	1672255	HB1912	2026-03-29	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830019.pdf
+member	2249	1645502	SB3229	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510017.pdf
+member	2249	1644579	HB4060	2026-02-25	6524	Omeria Scott	NV	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510019.pdf
+member	2249	1675123	SB2828	2026-04-01	6577	Earle S. Banks	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0860011.pdf
+member	2249	1675123	SB2828	2026-04-01	20630	Jeffery Harness	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0860011.pdf
+member	2249	1675123	SB2828	2026-04-01	6584	John W. Hines, Sr.	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0860011.pdf
+member	2249	1645108	SB3124	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510014.pdf
+member	2249	1672208	SB3111	2026-03-29	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830067.pdf
+member	2249	1664068	SB3229	2026-03-17	13776	Carolyn Crawford	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0710004.pdf
+member	2249	1673966	HB1662	2026-03-31	19482	Stacey Hobgood-Wilkes	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0850014.pdf
+member	2249	1673966	HB1662	2026-03-31	21485	Jansen T. Owen	Yea	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0850014.pdf
+member	2249	1654866	SB2835	2026-03-05	13776	Carolyn Crawford	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590009.pdf
+member	2249	1655011	SB2873	2026-03-05	13776	Carolyn Crawford	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590012.pdf
+member	2249	1663442	HB4112	2026-03-16	17853	Mark Tullos	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0700006.pdf
+member	2249	1673172	HB1896	2026-03-30	16103	Jeramey Anderson	Yea	NV	Absent or those not voting			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0840042.pdf
+member	2249	1644109	HB4065	2026-02-25	6524	Omeria Scott	NV	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510020.pdf
+member	2249	1645124	SB3110	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510012.pdf
+member	2249	1642807	SB3104	2026-02-24	17749	Juan Barnett	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0500003.pdf
+member	2249	1672287	HB1989	2026-03-29	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830062.pdf
+member	2249	1645573	SB3228	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510016.pdf
+member	2249	1655378	SB2471	2026-03-05	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590033.pdf
+member	2249	1645406	SB3191	2026-02-25	21464	Jeff Tate	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510020.pdf
+member	2249	1618663	HB565	2026-01-28	25109	Brad Mattox	Yea	NV	Absent or those not voting			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0230010.pdf
+member	2249	1644092	HB1945	2026-02-25	6524	Omeria Scott	NV	Nay	Nays			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510024.pdf
+member	2249	1672222	SB2726	2026-03-29	19482	Stacey Hobgood-Wilkes	NV	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830071.pdf
+member	2249	1615370	HB534	2026-01-21	21486	Daryl Porter	Nay	Yea	Yeas			https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0160003.pdf
