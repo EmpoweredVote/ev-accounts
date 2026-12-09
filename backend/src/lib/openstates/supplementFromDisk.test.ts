@@ -442,6 +442,20 @@ describe('planSupplement: roll calls', () => {
     expect(p.rollCalls.get('legiscan-100')?.decision).toBe('write');
   });
 
+  it('VA folded special (foldedFrom): a roll call dated before the special began is the regular session\'s (before_special)', () => {
+    // VA 2021 Special Session I (LegiScan 1828) began 2021-02-10. Open States folds its bills and roll calls into "2021";
+    // LegiScan keeps it apart and repeats 2,687 of the regular session's roll calls (2021-01..02-09) under new ids. Those
+    // are LegiScan 1759's (already supplemented): only the special's own roll calls may be offered.
+    const inp = base({
+      state: 'VA', storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea', { voteDate: '2021-02-09' }), lsVote('101', '9', 'HB1', 'A', 'yea', { voteDate: '2021-02-10' })],
+    });
+    expect(keys(planSupplement(inp))).toEqual(['legiscan-100|A', 'legiscan-101|A']);
+    const p = planSupplement({ ...inp, foldedFrom: '2021-02-10' });
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'before_special' });
+    expect(keys(p)).toEqual(['legiscan-101|A']);
+  });
+
   it('stored rows of a wrong_bill roll call (dropped from the disk plan) are listed apart, not as rows the plan does not name', () => {
     const inp = base({
       storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],

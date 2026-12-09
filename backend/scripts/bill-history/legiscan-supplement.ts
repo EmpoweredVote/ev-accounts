@@ -22,6 +22,12 @@
  *                       row of the year before) must be held, and a member's vote it holds on the same bill (state alias),
  *                       date, chamber word and totals is not written (carryOver.ts), and every LegiScan roll call dated before
  *                       the row's first year is refused whole (`prior_session`). CARRY_OVER_STATES (HI) get the member filter only.
+ *   --folded-from <YYYY-MM-DD>  with --legiscan-session naming ANOTHER dataset than the row's: a special session LegiScan
+ *                       keeps apart while Open States folds it into this row's session (VA 2021 Special Session I = LegiScan
+ *                       1828, inside Open States "2021", whose row names 1759). The day the special began: every roll call of
+ *                       that dataset dated earlier is refused (`before_special`; LegiScan repeats the regular session's roll
+ *                       calls on continued bills there). Stored LegiScan rows of other datasets (the row's own) are left out
+ *                       of the plan's held / not-named checks. --apply still needs the row held_by openstates+legiscan.
  *   --paired-only       write only members missing from a roll call Open States holds (an exact pair); refuse every roll call
  *                       that would be written whole (`unpaired`). TN 111/112: half of those are filed under the wrong bill.
  *   --stored-totals-unknown  pair stored roll calls whose totals are 0-0 although members voted (KY 2020RS-2024RS: the
@@ -114,6 +120,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const ignoreChamber = argv.includes('--no-chamber');
   const carryFlag = argv.includes('--carry-over');
   const pairedOnly = argv.includes('--paired-only');
+  const foldedFrom = arg('--folded-from');
   const totalsUnknown = argv.includes('--stored-totals-unknown');
   const off = new Set((arg('--control-off') ?? '').split(',').filter(Boolean) as SupplementRule[]);
   const lsFlag = arg('--legiscan-session');
@@ -125,12 +132,15 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
 
   const cw = loadCrosswalk().find((r) => r.state === state && r.identifier === identifier);
   if (!cw) { console.error(`refused: no crosswalk row for ${state} ${identifier}`); return 1; }
-  if (lsFlag && cw.legiscanSessionId !== null && Number(lsFlag) !== cw.legiscanSessionId) { console.error(`refused: --legiscan-session ${lsFlag}, the crosswalk row names ${cw.legiscanSessionId}`); return 1; }
-  const lsId = cw.legiscanSessionId ?? (lsFlag ? Number(lsFlag) : null);
+  if (foldedFrom !== undefined && (!/^\d{4}-\d{2}-\d{2}$/.test(foldedFrom) || !lsFlag || Number(lsFlag) === cw.legiscanSessionId || control)) {
+    console.error('refused: --folded-from YYYY-MM-DD goes with --legiscan-session naming a dataset other than the row\'s (not with --control)'); return 2;
+  }
+  if (lsFlag && cw.legiscanSessionId !== null && Number(lsFlag) !== cw.legiscanSessionId && foldedFrom === undefined) { console.error(`refused: --legiscan-session ${lsFlag}, the crosswalk row names ${cw.legiscanSessionId}`); return 1; }
+  const lsId = foldedFrom !== undefined ? Number(lsFlag) : cw.legiscanSessionId ?? (lsFlag ? Number(lsFlag) : null);
   if (!lsId || !Number.isInteger(lsId)) { console.error(`refused: ${state} ${identifier}: no LegiScan session (the crosswalk row says none; name it with --legiscan-session for a dry run)`); return 1; }
   if (cw.heldBy === 'legiscan') { console.error(`refused: ${state} ${identifier} is held by LegiScan (the disk loader's, not this tool's)`); return 1; }
   if (control && cw.heldBy !== 'openstates+legiscan') { console.error('refused: --control runs on a § 3a-merged session (openstates+legiscan)'); return 1; }
-  if (apply && (cw.heldBy !== 'openstates+legiscan' || cw.legiscanSessionId !== lsId)) {
+  if (apply && (cw.heldBy !== 'openstates+legiscan' || (cw.legiscanSessionId !== lsId && foldedFrom === undefined))) {
     console.error(`refused: --apply needs the crosswalk row held_by openstates+legiscan naming LegiScan session ${lsId} (it is ${cw.heldBy}, ${cw.legiscanSessionId ?? 'none'})`); return 1;
   }
   const jurisdiction = jurisdictionFor(state);
@@ -190,8 +200,12 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
     id: String(r.id), politicianId: String(r.politician_id), billId: String(r.bill_id), externalVoteId: String(r.external_vote_id), position: String(r.position),
     voteDate: (r.vote_date as string) ?? null, yeaCount: Number(r.yea_count), nayCount: Number(r.nay_count), voteQuestion: String(r.vote_question ?? ''), source: String(r.source ?? ''),
   }));
-  const storedLs = storedAll.filter((r) => r.source === 'legiscan');
-  const storedVotes = control ? storedAll.filter((r) => r.source !== 'legiscan') : storedAll;
+  // --folded-from: the row's own dataset's LegiScan rows are not this dataset's; leave them out of held / not-named checks
+  // (the base is every non-LegiScan row either way).
+  const thisDataset = new Set(lsListed.keys());
+  const storedScoped = foldedFrom !== undefined ? storedAll.filter((r) => r.source !== 'legiscan' || thisDataset.has(r.externalVoteId)) : storedAll;
+  const storedLs = storedScoped.filter((r) => r.source === 'legiscan');
+  const storedVotes = control ? storedScoped.filter((r) => r.source !== 'legiscan') : storedScoped;
 
   const copies = sessionCopies(loadCopies(), state, 'legiscan', String(lsId));
   let carry;
@@ -230,11 +244,11 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const plan = planSupplement({
     state, storedBills, storedVotes, lsBills: disk.bills, lsVotes: disk.votes, ignoreChamber, specials, term, pairedOnly,
     lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, carry, disable: off, firstYear: cw.startYear, refuseBeforeFirstYear: carryFlag,
-    wrongBill: new Set(disk.wrongBill), storedTotalsUnknown: totalsUnknown, lsListed,
+    wrongBill: new Set(disk.wrongBill), storedTotalsUnknown: totalsUnknown, lsListed, foldedFrom,
   });
   const c = plan.counts;
   const before = tally((await explained(q, READBACK_SQL, [sessionId])).rows);
-  console.log(`${state} ${identifier} (LegiScan ${lsId}, session ${sessionId}) — ${control ? 'CONTROL' : apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}${pairedOnly ? ', paired only' : ''}`);
+  console.log(`${state} ${identifier} (LegiScan ${lsId}, session ${sessionId}) — ${control ? 'CONTROL' : apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}${pairedOnly ? ', paired only' : ''}${foldedFrom ? `, folded special from ${foldedFrom}` : ''}`);
   console.log(`  dataset ${path.relative(root, ds.sessionDir)} hash ${ds.hash}: ${n(ds.billFiles.length)} bills · ${n(ds.voteFiles.length)} roll calls · people with a trusted id ${n(bridge.size)} (routes ${routed.length}, on two people ${ambiguous.size}) · corrections ${corrections.length}`);
   console.log(`  stored now: ${JSON.stringify(before)}`);
   console.log(`  bills: LegiScan ${n(c.lsBills)} · paired with a stored bill ${n(plan.matchedBills)} · new (LegiScan only) ${n(plan.newBills.length)} · refused ${plan.refusedBills.length}${plan.refusedBills.length ? ` (${plan.refusedBills.filter((b) => b.reason !== 'special_series').map((b) => `${b.number} ${b.reason}: ${b.stored}`).concat(plan.refusedBills.some((b) => b.reason === 'special_series') ? [`special_series ${plan.refusedBills.filter((b) => b.reason === 'special_series').length}, listed in --out`] : []).join(', ')})` : ''} · stored ${n(storedBills.length)}`);
@@ -356,7 +370,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const rows = supplementRows(plan, randomUUID);
   const refused = [...plan.rollCalls].filter(([, d]) => d.decision !== 'write' && d.decision !== 'supplement').map(([id, d]) => ({ id, ...d }));
   const report = {
-    state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, pairedOnly, storedTotalsUnknown: totalsUnknown, before, counts: c,
+    state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, pairedOnly, foldedFrom: foldedFrom ?? null, storedTotalsUnknown: totalsUnknown, before, counts: c,
     pairedByMembers: [...plan.rollCalls].filter(([, d]) => d.by === 'members').map(([id, d]) => ({ legiscan: id, stored: d.against })),
     bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, refusedBills: plan.refusedBills, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
     wholeRollCalls: [...plan.rollCalls].filter(([, d]) => d.decision === 'write').map(([id]) => id).sort(),
