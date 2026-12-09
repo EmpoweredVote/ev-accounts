@@ -34,3 +34,32 @@ export function narrowPlanToPeople(
     sponsored: p.bills.filter((b) => b.sponsorId && people.has(b.sponsorId)).length,
   };
 }
+
+/** The key a stored LegiScan row and a planned Open States vote share: person, Open States bill id, day (YYYY-MM-DD). */
+export function legiScanHoldsKey(politicianId: string, billExternalId: string, date: string): string {
+  return `${politicianId}|${billExternalId}|${date.slice(0, 10)}`;
+}
+
+/**
+ * --only-people on a session that holds a LegiScan supplement (ADR 0010 § 3a; 4x TN follow-ups item 2, 2026-12-09). The
+ * supplement wrote the members missing from Open States' roll calls; a vote Open States left with no person id that a
+ * member list now links (convert.py --override-routes, `official_list`) is that same member's vote, and written again it
+ * would count twice. A planned vote is left out when the session holds a LegiScan row of the same person on the same bill
+ * and day (`held`: legiScanHoldsKey of each stored row). Two roll calls of one bill and day both go (a refusal only delays
+ * a gain); a vote with no date is kept (no stored row can share its day), and so is a vote the session already stores as
+ * an Open States row (`stored`: "<politician>|<external_vote_id>"; the read-back counts it). In place; returns what was dropped.
+ */
+export function dropVotesLegiScanHolds(
+  p: SessionPlan, held: Set<string>, stored: Set<string> = new Set(),
+): { dropped: number; perPerson: Record<string, number> } {
+  const perPerson: Record<string, number> = {};
+  let dropped = 0;
+  p.votes = p.votes.filter((v) => {
+    if (stored.has(`${v.politicianId}|${v.externalVoteId}`)) return true;
+    if (!v.voteDate || !held.has(legiScanHoldsKey(v.politicianId, v.billExternalId, v.voteDate))) return true;
+    perPerson[v.politicianId] = (perPerson[v.politicianId] ?? 0) + 1;
+    dropped++;
+    return false;
+  });
+  return { dropped, perPerson };
+}
