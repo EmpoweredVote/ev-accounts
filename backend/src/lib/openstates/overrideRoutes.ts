@@ -43,8 +43,9 @@ export interface OverrideRoute {
   by: 'label' | 'person' | 'official_list';
   /** For `official_list`: the list printed the label (`label`), or the label's "Surname (First)" found the row
    *  (`first_name`), both South Dakota; elsewhere the label's family name alone (`surname`) or with the initials it
-   *  prints (`surname_initials`) fit one row; Oregon the label as the member's full name (`full_name`). */
-  rule?: 'label' | 'first_name' | 'surname' | 'surname_initials' | 'full_name';
+   *  prints (`surname_initials`) fit one row; Oregon the label as the member's full name (`full_name`); Tennessee a
+   *  "Mr. Speaker <family name>" label, the row the list marks Speaker when two share the name (`speaker`). */
+  rule?: 'label' | 'first_name' | 'surname' | 'surname_initials' | 'full_name' | 'speaker';
 }
 
 /** South Dakota (task 39): the dump's sponsorship row of a bill's lead sponsor, as the legislature's record names it
