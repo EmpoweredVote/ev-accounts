@@ -758,6 +758,27 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   Open States membership of the linked person (29,406 of 29,831; the 425 outside are Sue Chew 2024 and one Regina Bayer vote,
   people we do not hold, so nothing is written for them); moving 2023 `Hill`'s 406 votes to Brent Hill stops it. Linked
   29,831 votes; 17,135 of them for 27 people we hold.
+- **Tennessee: a list per assembly and chamber, and the Speaker's label (added 2026-12-09, 4x TN follow-ups item 2; decided
+  under Chris's blanket permission, for his review).** The dump prints the Tennessee voters it left without a person id as
+  the journals print them: a family name, with the first initial when two members of the chamber share it (`Sexton C`,
+  `Hill T.`, `Johnson G`), and the presiding officer as `Mr. Speaker Sexton C`, `Madame Speaker Harwell`, `Mr. Speaker
+  McNally` (110th-112th and their specials: about 230,000 votes). The lists are the General Assembly's own, per chamber:
+  `capitol.tn.gov/{house,senate}/archives/<GA>GA/members/index.html` for the 110th-112th and
+  `wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=<H|S>&ga=113` for the 113th ("Family, Given", district, the
+  Speaker marked in the name: `Sexton, Cameron Speaker`, `McNally, Lt. Gov. Randy`). A special session reads its assembly's
+  lists. Rules 1-6 as for CO/HI/MN, plus: a `Mr./Madam(e) Speaker <family name>` label is read as that family name, and when
+  two rows of the chamber share it the row the list marks Speaker is taken (`speaker`); a vacancy row is skipped; the 113th
+  directory lists the Lieutenant Governor with no district, so his row links no one. The lists are taken at the assembly's
+  end: a member who left during it fits no row. Record check (`followups/tn/tools/check_tn_routes.py`): every linked vote
+  on a roll call the LegiScan supplement paired (110: 40,521; 111: 34,430; 112: 30,805) has LegiScan's own member, reached
+  through LegiScan's people id and the trusted id map, as the same politician, 0 of another politician of the family
+  name, 0 positions differ; a swap of two people of one family name stops it (thousands of disagreements). Every linked vote
+  of a held person inside the session's years falls in that person's Open States membership of the chamber. No person is
+  linked twice on a roll call. 🔴 **On a session with a LegiScan supplement these links are the members the supplement
+  already added** (it filled exactly the votes Open States left without a person id on paired roll calls), so
+  `openstates-import.ts --only-people` leaves out a named person's planned vote when the session holds a LegiScan row of
+  that person on the same bill and day (`dropVotesLegiScanHolds`, onlyPeoplePlan.ts; a vote already stored as an Open
+  States row is kept). Two roll calls of one bill and day both go: a refusal only delays a gain.
 - **California: a list that prints the label (added 2026-12-08, bill-history 4.x CA; decided overnight under Chris's
   blanket permission, for his review).** The Legislature's PUBINFO download holds LEGISLATOR_TBL: each member of a
   two-year session by the label its roll calls print (`author_name`: `Fong`, `Gonzalez Fletcher`), with first and last
