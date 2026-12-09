@@ -1,0 +1,95 @@
+import { describe, expect, it } from 'vitest';
+import { pairRollCalls, pairUnknownTotals, totalsUnknown, type RollCall } from './rollCallPairing.js';
+
+// Side A: stored roll calls whose totals are 0-0 although members voted (KY 2020RS-2024RS: the Open States dump gives no
+// counts). Side B: LegiScan's, with totals. Members are politician ids.
+const rc = (id: string, votes: Record<string, string>, o: Partial<RollCall> = {}): RollCall => ({
+  id, bill: 'HB1', date: '2022-03-01', chamber: 'lower', yea: 0, nay: 0, question: 'House: Passage', votes: new Map(Object.entries(votes)), ...o,
+});
+const m = (...rs: RollCall[]) => new Map(rs.map((r) => [r.id, r]));
+const pairsOf = (p: ReturnType<typeof pairUnknownTotals>) => p.pairs.map((x) => `${x.a.id}=${x.b.id}`).sort();
+
+describe('totalsUnknown', () => {
+  it('is a 0-0 roll call on which a member voted yea or nay', () => {
+    expect(totalsUnknown(rc('a', { P: 'yea' }))).toBe(true);
+    expect(totalsUnknown(rc('a', { P: 'absent' }))).toBe(false);
+    expect(totalsUnknown(rc('a', { P: 'yea' }, { yea: 1 }))).toBe(false);
+  });
+});
+
+describe('pairUnknownTotals', () => {
+  it('the exact pass cannot pair a 0-0 roll call; this pairs it on bill, date, chamber and agreeing members', () => {
+    const a = rc('os1', { P: 'yea', Q: 'nay' });
+    const b = rc('ls1', { P: 'yea', Q: 'nay', R: 'yea' }, { yea: 2, nay: 1 });
+    expect(pairRollCalls(m(a), m(b)).pairs.filter((p) => p.pass === 'exact')).toHaveLength(0);
+    const p = pairUnknownTotals(m(a), m(b));
+    expect(pairsOf(p)).toEqual(['os1=ls1']);
+    expect(p.pairs[0].pass).toBe('members');
+  });
+
+  it('refuses a pair with one member disagreement', () => {
+    const p = pairUnknownTotals(m(rc('os1', { P: 'yea', Q: 'yea' })), m(rc('ls1', { P: 'yea', Q: 'nay', R: 'yea' }, { yea: 2, nay: 1 })));
+    expect(p.pairs).toEqual([]);
+    expect(p.refused.get('os1')).toBe('no_candidate');
+  });
+
+  it('refuses when fewer than half the stored voters are held by LegiScan', () => {
+    const p = pairUnknownTotals(m(rc('os1', { P: 'yea', Q: 'yea', S: 'yea' })), m(rc('ls1', { P: 'yea', R: 'yea' }, { yea: 4, nay: 0 })), { listed: new Map([['ls1', 4]]) });
+    expect(p.pairs).toEqual([]);
+  });
+
+  it('refuses when the stored yeas or nays exceed LegiScan\'s totals', () => {
+    const a = rc('os1', { P: 'yea', Q: 'nay', S: 'nay' });
+    const b = rc('ls1', { P: 'yea', Q: 'nay' }, { yea: 2, nay: 1 });
+    expect(pairUnknownTotals(m(a), m(b), { listed: new Map([['ls1', 3]]) }).pairs).toEqual([]);
+    expect(pairsOf(pairUnknownTotals(m(a), m({ ...b, nay: 2 }), { listed: new Map([['ls1', 3]]) }))).toEqual(['os1=ls1']);
+  });
+
+  it('a stored voter LegiScan does not hold must fit among the members LegiScan lists with no trusted id', () => {
+    const a = rc('os1', { P: 'yea', Q: 'yea', S: 'yea' });
+    const b = rc('ls1', { P: 'yea', Q: 'yea' }, { yea: 3, nay: 0 });
+    expect(pairUnknownTotals(m(a), m(b)).pairs).toEqual([]); // listed unknown: LegiScan's trusted voters are all it lists
+    expect(pairUnknownTotals(m(a), m(b), { listed: new Map([['ls1', 2]]) }).pairs).toEqual([]);
+    expect(pairsOf(pairUnknownTotals(m(a), m(b), { listed: new Map([['ls1', 3]]) }))).toEqual(['os1=ls1']);
+  });
+
+  it('never pairs across bill, date or chamber', () => {
+    const a = rc('os1', { P: 'yea' });
+    for (const o of [{ bill: 'HB2' }, { date: '2022-03-02' }, { chamber: 'upper' as const }]) {
+      expect(pairUnknownTotals(m(a), m(rc('ls1', { P: 'yea' }, { yea: 1, ...o }))).pairs).toEqual([]);
+    }
+  });
+
+  it('pairs within a same-day group only where the match is unique both ways', () => {
+    // Two House votes on HB 1 that day: an amendment (P yea, Q nay) and passage (P yea, Q yea).
+    const a1 = rc('os1', { P: 'yea', Q: 'nay' }), a2 = rc('os2', { P: 'yea', Q: 'yea' });
+    const b1 = rc('ls1', { P: 'yea', Q: 'nay', R: 'nay' }, { yea: 1, nay: 2 }), b2 = rc('ls2', { P: 'yea', Q: 'yea', R: 'yea' }, { yea: 3, nay: 0 });
+    expect(pairsOf(pairUnknownTotals(m(a1, a2), m(b1, b2)))).toEqual(['os1=ls1', 'os2=ls2']);
+  });
+
+  it('TAMPER: two same-day roll calls whose stored members cannot tell them apart are refused, not guessed', () => {
+    const a1 = rc('os1', { P: 'yea' }), a2 = rc('os2', { P: 'yea' });
+    const b1 = rc('ls1', { P: 'yea', R: 'nay' }, { yea: 1, nay: 1 }), b2 = rc('ls2', { P: 'yea', R: 'yea' }, { yea: 2, nay: 0 });
+    const p = pairUnknownTotals(m(a1, a2), m(b1, b2));
+    expect(p.pairs).toEqual([]);
+    expect(p.refused.get('os1')).toBe('ambiguous');
+  });
+
+  it('TAMPER: swapping two same-day roll calls\' stored members swaps the pairs (the members decide, never the order)', () => {
+    const a1 = rc('os1', { P: 'yea', Q: 'yea' }), a2 = rc('os2', { P: 'yea', Q: 'nay' });
+    const b1 = rc('ls1', { P: 'yea', Q: 'nay', R: 'nay' }, { yea: 1, nay: 2 }), b2 = rc('ls2', { P: 'yea', Q: 'yea', R: 'yea' }, { yea: 3, nay: 0 });
+    expect(pairsOf(pairUnknownTotals(m(a1, a2), m(b1, b2)))).toEqual(['os1=ls2', 'os2=ls1']);
+  });
+
+  it('leaves a group alone when a stored roll call in it has known totals (the exact pass decides it)', () => {
+    const a1 = rc('os1', { P: 'yea' }), a2 = rc('os2', { P: 'nay' }, { yea: 0, nay: 1 });
+    const p = pairUnknownTotals(m(a1, a2), m(rc('ls1', { P: 'yea' }, { yea: 1 }), rc('ls2', { P: 'nay' }, { nay: 1 })));
+    expect(p.pairs).toEqual([]);
+    expect(p.refused.get('os1')).toBe('known_in_group');
+  });
+
+  it('ignoreChamber pairs a roll call that names no chamber', () => {
+    const p = pairUnknownTotals(m(rc('os1', { P: 'yea' }, { chamber: null })), m(rc('ls1', { P: 'yea' }, { yea: 1 })), { ignoreChamber: true });
+    expect(pairsOf(p)).toEqual(['os1=ls1']);
+  });
+});

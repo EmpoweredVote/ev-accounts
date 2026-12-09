@@ -42,6 +42,12 @@
  *   supplement   the merge's exact pass (rollCallPairing.ts) pairs it with a stored roll call: Open States stands. A member
  *                with a stored vote on that roll call is not written (Open States holds it; a different value is listed as
  *                a disagreement, Open States wins); a member without one is written (the "members missing" supplement).
+ *                With `storedTotalsUnknown` (opt-in; KY 2020RS-2024RS, where the Open States dump gives no counts and every
+ *                stored roll call is 0-0), a stored roll call whose totals are unknown (rollCallPairing.ts totalsUnknown) is
+ *                paired first by pairUnknownTotals: same bill, date and chamber, no member disagreement, LegiScan holding at
+ *                least half its members, its yeas and nays inside LegiScan's totals, its members LegiScan does not hold
+ *                within the members LegiScan lists with no trusted id (`lsListed`), and the match unique both ways in its
+ *                same-day group. Such a pair is `supplement` (`by: 'members'`); every other one goes on to the passes below.
  *   os_disagree  an exact pair on which two or more members held by both sides disagree: the pair may be the wrong one of a
  *                same-tally group (TX 86th SB 21, 2019-04-09: 9 of 15 members opposite, the values of another roll call that
  *                day), so no member is added to it; its disagreements are listed. One member's difference stays `supplement`.
@@ -60,7 +66,7 @@
 import { termVerdict, type BillPlan, type SessionPlan, type VotePlan } from './billHistory.js';
 import { writeSubjectsAndQueue } from './billHistoryWrite.js';
 import { aliasNumber, lsChamber, mergeBillKey, planAddOnlySponsors, questionSansRc, type LsBillRow, type SponsorAddOnlyPlan } from './mergeHeld.js';
-import { coarse, disagreementCount, groupRollCalls, pairRollCalls, type Chamber, type RollCall } from './rollCallPairing.js';
+import { coarse, disagreementCount, groupRollCalls, pairRollCalls, pairUnknownTotals, type Chamber, type RollCall } from './rollCallPairing.js';
 import { isCarryRepeat, type CarryOverFilter } from '../legiscan/carryOver.js';
 
 export interface StoredBill { id: string; externalId: string; number: string; source: string; sponsorId: string | null; cosponsorIds: string[] }
@@ -117,8 +123,16 @@ export interface SupplementInput {
    * them under (capitol.tn.gov bill histories), as in TX (9x-tx-senate-wrong-bill); a pair with Open States vouches for the bill.
    */
   pairedOnly?: boolean;
+  /** Pair stored roll calls with unknown totals (0-0, members voted) on their members (pairUnknownTotals). Opt-in. */
+  storedTotalsUnknown?: boolean;
+  /** LegiScan roll call id -> how many members it lists, trusted or not (the dataset's vote file). For storedTotalsUnknown. */
+  lsListed?: ReadonlyMap<string, number>;
   /** CONTROL ONLY: rules switched off, to watch the control fail. Never set on a real run (the script refuses --apply). */
   disable?: ReadonlySet<SupplementRule>;
+  /** Roll calls legiscan-corrections.tsv marks `wrong_bill` (planDiskSession's `wrongBill`): dropped from the plan, so their
+   *  stored rows (written before the correction) are listed apart as `storedLsWrongBill`, left for a keyed clean-up, and do not
+   *  make --apply refuse. */
+  wrongBill?: ReadonlySet<string>;
 }
 
 export interface VoteAdd { vote: VotePlan; billRef: { storedBillId: string } | { newBill: string } }
@@ -132,14 +146,18 @@ export interface SupplementPlan {
   sponsors: SponsorAddOnlyPlan;
   sponsorDiffers: Array<{ billId: string; stored: string; legiscan: string }>;
   voteAdds: VoteAdd[];
-  rollCalls: Map<string, { decision: RollCallDecision; against?: string }>;
+  rollCalls: Map<string, { decision: RollCallDecision; against?: string; by?: 'members' }>;
   disagreements: SupplementDisagreement[];
   /** Stored LegiScan rows no candidate names (an earlier run wrote them; the dataset or the id map changed since). */
   storedLsNotPlanned: string[];
+  /** Stored LegiScan rows of `wrong_bill` roll calls (`roll call|politician`): known wrong, left for the clean-up. */
+  storedLsWrongBill: string[];
   counts: {
     lsBills: number; lsVotes: number; lsRollCalls: number; baseRollCalls: number;
     byDecision: Record<RollCallDecision, number>; refusedVotes: number;
     osHolds: number; held: number; carryRepeat: number; adds: number; addsOnPaired: number; addsWhole: number; pairedCollisionGroups: number;
+    /** storedTotalsUnknown: roll calls paired on their members, and stored unknown-total roll calls refused by that rule (by reason). */
+    pairedByMembers: number; unknownTotalsRefused: Record<string, number>;
   };
 }
 
@@ -262,7 +280,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     if (none) throw new Error(`${state}: ${none} LegiScan roll call(s) name no chamber; run without the chamber (--no-chamber)`);
   }
 
-  const decisions = new Map<string, { decision: RollCallDecision; against?: string }>();
+  const decisions = new Map<string, { decision: RollCallDecision; against?: string; by?: 'members' }>();
   const lsCopies = inp.lsCopies ?? new Set<string>();
   const lsReal = inp.lsReal ?? new Set<string>();
   const twinKey = (r: RollCall) => [r.bill, r.date ?? '', inp.ignoreChamber ? '*' : r.chamber ?? '', r.yea, r.nay, questionSansRc(r.question)].join('|');
@@ -284,9 +302,20 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     live.set(r.id, r);
   }
 
-  const pairing = pairRollCalls(baseRc, live, { ignoreChamber: inp.ignoreChamber });
   const exactOf = new Map<string, RollCall>(); // LegiScan id -> stored roll call
   const pairedBase = new Set<string>();
+  // storedTotalsUnknown: stored 0-0 roll calls pair on their members first; what pairs leaves the exact and loose passes.
+  const byMembers = new Set<string>();
+  const unknownTotalsRefused: Record<string, number> = {};
+  let restBase = baseRc, restLive = live;
+  if (inp.storedTotalsUnknown) {
+    const u = pairUnknownTotals(baseRc, live, { ignoreChamber: inp.ignoreChamber, listed: inp.lsListed });
+    for (const r of u.refused.values()) unknownTotalsRefused[r] = (unknownTotalsRefused[r] ?? 0) + 1;
+    for (const p of u.pairs) { exactOf.set(p.b.id, p.a); pairedBase.add(p.a.id); byMembers.add(p.b.id); }
+    restBase = new Map([...baseRc].filter(([id]) => !pairedBase.has(id)));
+    restLive = new Map([...live].filter(([id]) => !byMembers.has(id)));
+  }
+  const pairing = pairRollCalls(restBase, restLive, { ignoreChamber: inp.ignoreChamber });
   for (const p of pairing.pairs) {
     if (p.pass === 'exact') { exactOf.set(p.b.id, p.a); pairedBase.add(p.a.id); continue; }
     if (on('os_loose')) decisions.set(p.b.id, { decision: 'os_loose', against: p.a.id });
@@ -295,6 +324,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   for (const l of live.values()) {
     if (decisions.has(l.id)) continue;
     const o = exactOf.get(l.id);
+    if (o && byMembers.has(l.id)) { decisions.set(l.id, { decision: 'supplement', against: o.id, by: 'members' }); continue; }
     if (o) { decisions.set(l.id, { decision: on('os_disagree') && disagreementCount(o, l) >= 2 ? 'os_disagree' : 'supplement', against: o.id }); continue; }
     const near = on('os_near') ? unpairedBase.find((b) => b.bill === l.bill && days(b.date, l.date) <= 3
       && (inp.ignoreChamber || b.chamber === null || l.chamber === null || b.chamber === l.chamber)) : undefined;
@@ -332,15 +362,19 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     voteAdds.push({ vote: v, billRef: billRow.get(v.billExternalId)! });
     if (d.decision === 'supplement') addsOnPaired++;
   }
-  const storedLsNotPlanned = [...storedLsKeys].filter((k) => !candKeys.has(k));
+  const wrongBill = inp.wrongBill ?? new Set<string>();
+  const isWrongBill = (k: string) => wrongBill.has(k.slice(0, k.lastIndexOf('|')));
+  const storedLsNotPlanned = [...storedLsKeys].filter((k) => !candKeys.has(k) && !isWrongBill(k));
+  const storedLsWrongBill = [...storedLsKeys].filter((k) => !candKeys.has(k) && isWrongBill(k)).sort();
 
   const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0, os_disagree: 0, prior_session: 0, special_series: 0, special_window: 0, outside_term: 0, unpaired: 0 } as Record<RollCallDecision, number>;
   for (const d of decisions.values()) byDecision[d.decision]++;
   return {
-    newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned,
+    newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned, storedLsWrongBill,
     counts: {
       lsBills: inp.lsBills.length, lsVotes: inp.lsVotes.length, lsRollCalls: lsAll.size, baseRollCalls: baseRc.size, byDecision, refusedVotes,
       osHolds, held, carryRepeat, adds: voteAdds.length, addsOnPaired, addsWhole: voteAdds.length - addsOnPaired, pairedCollisionGroups: pairing.collisionGroups,
+      pairedByMembers: byMembers.size, unknownTotalsRefused,
     },
   };
 }

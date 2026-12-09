@@ -110,14 +110,20 @@ export function diskSessionName(state: string, entry: Pick<DatasetListEntry, 'ye
  * `not_a_bill`: a bill number the legislature does not hold (TN 110: LegiScan's HB2728–HB2819, filed 2018-02-01, are second records of
  * HB2428–HB2519; the General Assembly's bill search answers "Bill not found") — the bill is dropped from the plan. Only a bill with no
  * roll call: one that carries votes throws (never guess where its votes go).
+ * `wrong_bill`: a roll call the official journal shows is ANOTHER bill's record vote (TX Senate: LegiScan files a neighbouring
+ * bill's tally and named nays under this bill, while the journal shows a different vote for it) — the roll call is dropped whole,
+ * written for nobody. The row names the dataset's bill and date, and planning throws if the dataset no longer files the roll call
+ * under them (stale). The ids are returned (`wrongBill`) so a caller can tell stored rows of these roll calls from other strays.
  */
 export interface Correction {
-  kind: 'member' | 'tally' | 'wrong_person' | 'not_a_bill';
+  kind: 'member' | 'tally' | 'wrong_person' | 'not_a_bill' | 'wrong_bill';
   sessionId: number;
   /** 0 for not_a_bill. */
   rollCallId: number;
   /** The dataset's bill number (the `bill` column); the key of a not_a_bill row. */
   billNumber: string;
+  /** The dataset's date of the roll call (the `date` column); checked for a wrong_bill row. */
+  date?: string;
   peopleId: number | null;
   /** What the dataset says (vote_text), checked before the correction is applied. */
   legiscanVote: string;
@@ -141,7 +147,9 @@ export function parseCorrections(text: string): Correction[] {
     const where = `corrections row ${i + 2}`;
     if (f.length !== CORRECTION_HEADER.length) throw new Error(`${where}: ${f.length} fields`);
     const [kind, sid, rc, bill, , pid, , lsVote, offVote, , yea, nay, url] = f.map((x) => x.trim());
-    if (kind !== 'member' && kind !== 'tally' && kind !== 'wrong_person' && kind !== 'not_a_bill') throw new Error(`${where}: kind ${kind}`);
+    const date = f[4].trim();
+    if (kind !== 'member' && kind !== 'tally' && kind !== 'wrong_person' && kind !== 'not_a_bill' && kind !== 'wrong_bill') throw new Error(`${where}: kind ${kind}`);
+    if (kind === 'wrong_bill' && (!bill || !/^\d{4}-\d{2}-\d{2}$/.test(date) || pid || lsVote || offVote || yea || nay)) throw new Error(`${where}: wrong_bill row needs the roll call, bill and date, and no people_id or votes`);
     if (kind === 'not_a_bill' && (rc || !bill || pid || lsVote || offVote || yea || nay)) throw new Error(`${where}: not_a_bill row needs the bill column and no roll call, people_id or votes`);
     if (!/^\d+$/.test(sid) || (kind !== 'not_a_bill' && !/^\d+$/.test(rc))) throw new Error(`${where}: session or roll call id`);
     if (!/^https:\/\//.test(url)) throw new Error(`${where}: an official https url is required`);
@@ -152,8 +160,8 @@ export function parseCorrections(text: string): Correction[] {
     if (seen.has(key)) throw new Error(`${where}: listed twice`);
     seen.add(key);
     return {
-      kind, sessionId: Number(sid), rollCallId: kind === 'not_a_bill' ? 0 : Number(rc), billNumber: bill,
-      peopleId: kind !== 'tally' && kind !== 'not_a_bill' ? Number(pid) : null, legiscanVote: lsVote,
+      kind, sessionId: Number(sid), rollCallId: kind === 'not_a_bill' ? 0 : Number(rc), billNumber: bill, date,
+      peopleId: kind === 'member' || kind === 'wrong_person' ? Number(pid) : null, legiscanVote: lsVote,
       officialVote: offVote, officialYea: kind === 'tally' ? Number(yea) : null, officialNay: kind === 'tally' ? Number(nay) : null, url,
     } as Correction;
   });
@@ -201,6 +209,8 @@ export interface CorrectionCounts {
   wrongPersonDropped: number;
   /** Dataset bills dropped by a not_a_bill correction. */
   notABillDropped: number;
+  /** Dataset roll calls dropped whole by a wrong_bill correction. */
+  wrongBillDropped: number;
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -214,7 +224,7 @@ const emptyCounts = (): SessionCounts => ({
 const chamberOf = (c: unknown): string | null => (c === 'H' || c === 'A' ? 'lower' : c === 'S' ? 'upper' : null);
 
 /** Plan one LegiScan session from its folder. Reads files only. */
-export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected: CorrectionCounts; lookalike: LookalikeCounts } {
+export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected: CorrectionCounts; lookalike: LookalikeCounts; wrongBill: string[] } {
   const { state, dataset: ds, entry, bridge } = input;
   const ambiguous = input.ambiguous ?? new Set<number>();
   const corrections = input.corrections ?? [];
@@ -224,8 +234,10 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   const tallyFix = new Map(corrections.filter((c) => c.kind === 'tally').map((c) => [c.rollCallId, c]));
   const wrongFix = new Map(corrections.filter((c) => c.kind === 'wrong_person').map((c) => [`${c.rollCallId}|${c.peopleId}`, c]));
   const notABill = new Map(corrections.filter((c) => c.kind === 'not_a_bill').map((c) => [c.billNumber, c]));
+  const wrongBill = new Map(corrections.filter((c) => c.kind === 'wrong_bill').map((c) => [c.rollCallId, c]));
+  const wrongBillIds: string[] = [];
   const usedFix = new Set<Correction>();
-  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0, notABillDropped: 0 };
+  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0, notABillDropped: 0, wrongBillDropped: 0 };
   if (entry.session_id !== ds.sessionId) throw new Error(`list entry is session ${entry.session_id}, folder is ${ds.sessionId}`);
   if (entry.dataset_hash !== ds.hash) throw new Error(`${state}-${ds.sessionId}: folder hash ${ds.hash} is not the listed hash ${entry.dataset_hash}`);
 
@@ -325,6 +337,16 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
       seenStubs.add(rcId);
       usedRollCalls.add(rcId);
       if (Number(rc.bill_id) !== Number(bill.bill_id)) { counts.rollCallsOtherSession++; continue; }
+      const wb = wrongBill.get(rcId);
+      if (wb) {
+        if (wb.billNumber !== String(bill.bill_number ?? '') || wb.date !== String(rc.date ?? '')) {
+          throw new Error(`correction wrong_bill ${rcId}: the dataset files it under ${bill.bill_number} on ${rc.date}, the corrections file says ${wb.billNumber} on ${wb.date}; the file is stale`);
+        }
+        usedFix.add(wb);
+        corrected.wrongBillDropped++;
+        wrongBillIds.push(`legiscan-${rcId}`);
+        continue;
+      }
       if (copies.copies.has(`legiscan-${rcId}`)) { lookalike.listedCopies++; continue; }
       if (refusedRc.has(rcId)) { lookalike.undecidedRollCalls++; continue; }
       if (input.chambers && !input.chambers.has(chamberOf(rc.chamber) ?? '')) { lookalike.chamberLeftOut++; continue; }
@@ -371,7 +393,7 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   }
   const unused = corrections.filter((c) => !usedFix.has(c));
   if (unused.length) {
-    throw new Error(`${unused.length} correction(s) match nothing in the dataset (first: ${unused[0].kind} ${unused[0].kind === 'not_a_bill' ? unused[0].billNumber : `${unused[0].rollCallId}/${unused[0].peopleId ?? '-'}`})`);
+    throw new Error(`${unused.length} correction(s) match nothing in the dataset (first: ${unused[0].kind} ${unused[0].kind === 'not_a_bill' ? unused[0].billNumber : unused[0].kind === 'wrong_bill' ? unused[0].rollCallId : `${unused[0].rollCallId}/${unused[0].peopleId ?? '-'}`})`);
   }
   counts.rollCallsNoBill = [...rollCalls.keys()].filter((id) => !usedRollCalls.has(id)).length;
   counts.rollCalls = rollCallsWithRows.size;
@@ -390,6 +412,7 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
     unmatched: [...skipped.values()].sort((a, b) => b.votes + b.sponsorships - (a.votes + a.sponsorships)),
     corrected,
     lookalike,
+    wrongBill: wrongBillIds.sort(),
   };
 }
 
