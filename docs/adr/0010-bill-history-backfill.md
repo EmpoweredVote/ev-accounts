@@ -169,6 +169,12 @@ reader never has to choose between two copies of one bill or one vote.
     ids; it lists the people it skipped and whether our seat history could pair them. That list is a lead for a
     reviewed migration, never a link: in Indiana it offered two namesakes (a father matched to the son, and to
     the daughter, who hold his old seat now), refused in `CA_0524`.
+  - Look-alike roll calls (§ "One roll call listed twice by one source"; 2026-12-08, TX 85th Regular): the loader
+    reads `roll-call-copies.tsv`. A listed copy is not planned; a group the file has not decided (one bill, date,
+    chamber, totals and question, each with a voter) is refused whole and listed. `--chamber lower|upper` plans one
+    chamber's roll calls only (bills, sponsors and subjects stay whole): LegiScan files many Texas Senate record votes
+    under the wrong bill (668 of 3,428 checked on 104 Senate Journal days carry another bill's tally and named nays),
+    while its House roll calls matched the House Journal 440 of 440, so TX 85R loads its House roll calls only.
   - Before a load, the session is compared with Open States (`overlap-check.ts --legiscan-emit`), and every
     disagreement is settled on the official roll call (Chris, 2026-12-05: check them all before loading). Indiana
     2017–2023: 2,639 roll calls in both, 71,978 member votes compared, 20 disagree; comparing every member on the
