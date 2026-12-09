@@ -17,6 +17,12 @@
  *               wrong bill; its House roll calls match the House Journal, 2026-12-08). Bills and sponsors are planned whole.
  *   roll-call-copies.tsv (always read): a listed LegiScan copy is not planned; a look-alike group the file has not
  *               decided (one bill, date, chamber, totals and question, each with a voter) is refused whole and listed.
+ *   --only-people  politician ids (uuid, comma-separated): plan the session as usual (same --chamber as its load), but
+ *               write only these people's member votes, cosponsor links and primary sponsorships (a sponsorship only fills
+ *               a NULL). For people whose trusted LegiScan id was added after the session was loaded (ADR 0010 § 5; TX 85th
+ *               Regular, CA_0650). The read-back still compares the session with the FULL plan, so it passes only when the
+ *               stored rows plus these people's rows make the whole session. Refused for a person with no trusted
+ *               LegiScan id in the dataset (src/lib/legiscan/diskOnlyPeople.ts), and with --emit.
  *   --apply     write each session in one transaction (openstates/billHistoryWrite.ts, rows with source 'legiscan'),
  *               then read it back by session_id and fail unless the stored counts equal the plan. Every bill goes on
  *               the topic queue (reason 'legiscan-backfill', task 1.4) and its LegiScan subjects are stored.
@@ -49,6 +55,7 @@ import { openDiskDataset, parseCorrections, planDiskSession, readPeople, type Co
 import { loadSeatCandidates } from '../../src/lib/legiscan/importer.js';
 import { isCommitteeRecord, jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
 import { pairLegiscanPerson } from '../../src/lib/legiscanSeatCheck.js';
+import { narrowDiskPlanToPeople } from '../../src/lib/legiscan/diskOnlyPeople.js';
 import { familyAgrees } from '../../src/lib/legislatorSeatMatch.js';
 
 const argv = process.argv.slice(2);
@@ -59,6 +66,8 @@ const sessionIds = (arg('--sessions') ?? '').split(',').map((s) => s.trim()).fil
 const apply = argv.includes('--apply');
 const emitDir = arg('--emit');
 const chamberArg = arg('--chamber');
+const onlyPeople = arg('--only-people') !== undefined ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
+if (onlyPeople && emitDir) { console.error('--only-people writes a part of the plan: not with --emit'); process.exit(2); }
 if (chamberArg !== undefined && chamberArg !== 'lower' && chamberArg !== 'upper') { console.error('--chamber must be lower or upper'); process.exit(2); }
 if (!state || !/^[A-Z]{2}$/.test(state) || !root || !sessionIds.length || sessionIds.some((s) => !Number.isInteger(s) || s <= 0)) {
   console.error('usage: --state XX --datasets <dir> --sessions <id,id> [--chamber lower|upper] [--json <file>] [--emit <dir>] [--apply]');
@@ -122,6 +131,11 @@ async function main(): Promise<number> {
       copies: sessionCopies(loadCopies(), state!, 'legiscan', String(sid)), chambers: chamberArg ? new Set([chamberArg]) : undefined,
     });
     plans.push(plan);
+    if (onlyPeople) {
+      // plan.counts stay the FULL plan's (the read-back target, and what the lines below print); only the rows to write narrow.
+      const r = narrowDiskPlanToPeople(plan, onlyPeople, bridge);
+      console.log(`--only-people ${sid}: writing ${n(r.votes)} member votes (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${n(r.perPerson[id] ?? 0)}`).join(', ')}), ${n(r.cosponsorships)} cosponsorships, ${n(r.sponsored)} bills they sponsor (fills a NULL only)`);
+    }
 
     // Leads: who among the skipped people our seat history could pair. A report only; nothing is written.
     const byPerson = new Map(people.map((p) => [Number(p.people_id), p]));
@@ -189,7 +203,7 @@ async function applyPlans(plans: SessionPlan[]): Promise<boolean> {
     try {
       await client.query('BEGIN');
       const t0 = Date.now();
-      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p);
+      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p, { fillSponsorOnly: !!onlyPeople });
       const rb = (await client.query(
         `WITH b AS (SELECT id, sponsor_id, source FROM essentials.legislative_bills WHERE session_id = $1)
          SELECT (SELECT count(*) FROM b) AS bills,
