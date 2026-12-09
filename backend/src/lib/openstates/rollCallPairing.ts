@@ -10,6 +10,8 @@
  *   3. totals_differ: bill, date, chamber.
  * A key shared by several roll calls on one side (two amendments on one day with the same tally) is a collision: it
  * is paired by fewest member disagreements, ties by id, so the result does not depend on input order.
+ * A roll call stored with totals 0-0 although its members voted has unknown totals: pairUnknownTotals (opt-in) pairs it on
+ * bill + date + chamber and its members instead (pass `members`).
  */
 
 export type Chamber = 'lower' | 'upper' | null;
@@ -27,7 +29,7 @@ export interface RollCall {
   votes: Map<string, string>;
 }
 
-export type PairPass = 'exact' | 'date_differs' | 'totals_differ';
+export type PairPass = 'exact' | 'date_differs' | 'totals_differ' | 'members';
 export interface Pair { a: RollCall; b: RollCall; pass: PairPass; collision: boolean }
 
 export interface Pairing {
@@ -87,6 +89,64 @@ export function pairRollCalls(aRc: Map<string, RollCall>, bRc: Map<string, RollC
   pass('date_differs', (r) => (ch(r) ? `${r.bill}|${ch(r)}|${r.yea}|${r.nay}` : null), (a, b) => days(a.date, b.date) <= 3);
   pass('totals_differ', (r) => (r.date && ch(r) ? `${r.bill}|${r.date}|${ch(r)}` : null));
   return { pairs, freeA, freeB, collisionGroups };
+}
+
+/** A 0-0 roll call on which a member voted yea or nay: its totals are unknown, not zero (the KY Open States dump, 2020RS-2024RS). */
+export const totalsUnknown = (r: RollCall): boolean => r.yea === 0 && r.nay === 0 && [...r.votes.values()].some((p) => coarse(p) !== 'did_not_vote');
+
+export type UnknownTotalsRefusal = 'no_candidate' | 'ambiguous' | 'known_in_group';
+export interface UnknownTotalsPairing { pairs: Pair[]; refused: Map<string, UnknownTotalsRefusal> }
+
+/**
+ * Pair side A's roll calls whose totals are unknown (totalsUnknown) with side B's, where the exact pass cannot: the tally
+ * cannot help, so the members decide. Pure. Within one bill + date + chamber key (chamber '*' with ignoreChamber), A's
+ * roll call `a` and B's `b` are candidates when all of these hold:
+ *   - no member both hold differs in coarse position (yea / nay / did not vote);
+ *   - B holds at least half of a's members (and at least one);
+ *   - a's yeas and nays fit inside b's totals;
+ *   - a's members B does not hold fit among the members B's roll call lists with no trusted id: `listed` (every member
+ *     the LegiScan roll call names) minus b's held members. Without `listed`, b's held members are all it lists.
+ * A pair is made only when `a` has exactly one candidate and that candidate has exactly one (`a`): a same-day group whose
+ * members cannot tell its roll calls apart is refused (`ambiguous`), never guessed. A key on which side A also holds a
+ * roll call with known totals is left alone (`known_in_group`: the exact pass decides it). Pass name: `members`.
+ */
+export function pairUnknownTotals(aRc: Map<string, RollCall>, bRc: Map<string, RollCall>, opts: { ignoreChamber?: boolean; listed?: ReadonlyMap<string, number> } = {}): UnknownTotalsPairing {
+  const key = (r: RollCall) => (r.date && (opts.ignoreChamber || r.chamber) ? `${r.bill}|${r.date}|${opts.ignoreChamber ? '*' : r.chamber}` : null);
+  const groups = new Map<string, { a: RollCall[]; b: RollCall[] }>();
+  for (const [side, m] of [['a', aRc], ['b', bRc]] as const) for (const r of m.values()) {
+    const k = key(r); if (k === null) continue;
+    const g = groups.get(k) ?? { a: [], b: [] }; g[side].push(r); groups.set(k, g);
+  }
+  const fits = (a: RollCall, b: RollCall) => {
+    let shared = 0, missing = 0, yea = 0, nay = 0;
+    for (const [pid, p] of a.votes) {
+      const c = coarse(p); if (c === 'yea') yea++; else if (c === 'nay') nay++;
+      const q = b.votes.get(pid);
+      if (q === undefined) { missing++; continue; }
+      if (coarse(q) !== c) return false;
+      shared++;
+    }
+    const slack = (opts.listed?.get(b.id) ?? b.votes.size) - b.votes.size;
+    return shared > 0 && shared * 2 >= a.votes.size && yea <= b.yea && nay <= b.nay && missing <= Math.max(0, slack);
+  };
+  const pairs: Pair[] = [];
+  const refused = new Map<string, UnknownTotalsRefusal>();
+  for (const g of groups.values()) {
+    const unknown = g.a.filter(totalsUnknown);
+    if (!unknown.length) continue;
+    if (unknown.length !== g.a.length) { for (const a of unknown) refused.set(a.id, 'known_in_group'); continue; }
+    const candA = new Map(g.a.map((a) => [a.id, g.b.filter((b) => fits(a, b))]));
+    const candB = new Map<string, number>();
+    for (const cs of candA.values()) for (const b of cs) candB.set(b.id, (candB.get(b.id) ?? 0) + 1);
+    const collision = g.a.length > 1 || g.b.length > 1;
+    for (const a of g.a) {
+      const cs = candA.get(a.id)!;
+      if (!cs.length) { refused.set(a.id, 'no_candidate'); continue; }
+      if (cs.length > 1 || candB.get(cs[0].id)! > 1) { refused.set(a.id, 'ambiguous'); continue; }
+      pairs.push({ a, b: cs[0], pass: 'members', collision });
+    }
+  }
+  return { pairs, refused };
 }
 
 /** Group vote rows into roll calls keyed by roll call id. */
