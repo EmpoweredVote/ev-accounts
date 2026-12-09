@@ -17,6 +17,15 @@ status: accepted
 > loaded, through a trusted id like anyone else (§ 5). "Former members we do not hold" below now means
 > people with no politician row we track in office.
 >
+> **Amended 2026-12-09 (Chris Andrews, follow-ups run 2 decision 1): no rows for former members; auto-fill on add.**
+> A former legislator who holds no office we track gets no politician row. The votes and sponsorships the loaders skip
+> for them are kept in `backend/data/bill-history/skipped-people.tsv` (per state, session and loader, with the source
+> person ids; built by `scripts/bill-history/skipped-people.ts` from the loaders' reports). When a migration or the
+> seat sync later links one of those ids, `scripts/bill-history/fill-on-add.ts` loads their past votes (Open States
+> `--only-people` first, then the LegiScan supplement or disk `--only-people`), and the weekly `member-ids` step counts
+> anyone linked whose votes have not loaded (`skipped_votes_not_loaded`; job-health rule (j) emails on a rise). See
+> `backend/src/lib/billHistory/skippedPeople.ts`. Sessions the weekly LegiScan job owns are not in the list.
+
 > **Amended 2026-12-05 (Chris Andrews, task 4.IN-b): LegiScan from disk where it holds more.** Where a LegiScan
 > dataset already saved on disk holds clearly more than Open States for a closed session (Indiana 2017–2023: 2–15
 > times the roll calls), that session is loaded from the dataset folder, not from Open States. See § 3,

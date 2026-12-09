@@ -19,6 +19,10 @@
  *   congress_no_bioguide           sitting members of Congress (not the 'Candidate for …' placeholder seats, not DC's
  *                                  shadow senators) with no bioguide id of any match method.
  *   name_rows:<id_type>            rows made by name, per id type. Nothing treats them as links (memberIds.ts).
+ *   skipped_votes_not_loaded       (added by runMemberIdsJob, not by measureMemberIdHealth) people in
+ *                                  data/bill-history/skipped-people.tsv whose id is now linked but whose skipped past votes
+ *                                  have not loaded ("auto-fill on add", src/lib/billHistory/skippedVotesCheck.ts). A rise
+ *                                  means someone was added and fill-on-add.ts was not run for them.
  *   (bioguide_column_differs, which compared politicians.bioguide_id with the map, went with the column: CA_0550.)
  *
  * Every query reads the id map (~10k rows), politicians (~91k) and the current-holder views; none touches a table on
@@ -26,6 +30,7 @@
  */
 import type { Pool, PoolClient } from 'pg';
 import { syncMemberIds } from './memberIdSync.js';
+import { measureSkippedVotes } from './billHistory/skippedVotesCheck.js';
 
 type Db = Pick<PoolClient, 'query'> | Pick<Pool, 'query'>;
 
@@ -130,6 +135,11 @@ export async function runMemberIdsJob(pool: Pool): Promise<void> {
   let healthError: string | null = null;
   try {
     health = await measureMemberIdHealth(pool);
+    // Auto-fill on add (bill-history run 2, decision 1). A check that cannot run fails the health check: never a silent pass.
+    const sv = await measureSkippedVotes(pool).catch((err: Error) => { throw new Error(`skipped-votes check: ${err.message}`); });
+    health.counts.skipped_votes_not_loaded = sv.count;
+    health.examples.skipped_votes_not_loaded = sv.examples.slice(0, EXAMPLES_PER_COUNT);
+    console.info(`[member-ids] skipped votes (skipped-people.tsv): linked and loaded ${sv.loaded} rows · waiting for a link ${sv.waiting} rows · linked, not loaded ${sv.count} people`);
     for (const line of formatMemberIdHealth(health)) console.info(`[member-ids] health: ${line}`);
   } catch (err) {
     healthError = (err as Error).message;
