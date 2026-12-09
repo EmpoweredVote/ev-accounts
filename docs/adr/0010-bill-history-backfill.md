@@ -199,6 +199,13 @@ reader never has to choose between two copies of one bill or one vote.
     record vote (LegiScan files a neighbouring bill's tally and named nays under this bill); the row names the
     dataset's bill and date and is refused if the dataset no longer files the roll call there. The supplement
     reports stored rows of such roll calls apart ("left for the clean-up"), so they do not make `--apply` refuse.
+  - The weekly LegiScan job reads the same file, and `roll-call-copies.tsv`, for every session it loads (2026-12-09,
+    Chris: "fix the job first, then delete"; `src/lib/legiscan/weeklyGuard.ts`). A `wrong_bill` roll call or a listed
+    copy is never written; a `member`, `tally` or `date` row is written as the record has it; `wrong_person` leaves the
+    member out; `not_a_bill` is never created. So a refresh does not write LegiScan's value back over a corrected row
+    or re-add a roll call a clean-up deleted. Where a row no longer matches the dataset, the job still refuses (it does
+    not throw: one state would fail every week) and lists the row in its log row's `guard_stale`.
+    `legiscan-member-fill.ts` reads them the same way.
     ⚠ A Senate motion naming several bills (a Motion In Writing) is one record vote filed under each bill: that is
     LegiScan's right filing, not `wrong_bill`; and an overnight sitting is filed under the day it convened.
   - ⚠ The check reaches only roll calls both sources hold. In Indiana 2017–2023, 1.3% of paired roll calls

@@ -5,7 +5,7 @@ const query = vi.fn();
 vi.mock('./importer.js', () => ({
   importState: (...a: unknown[]) => importState(...a),
   statesWithLegislators: async () => ['CA', 'IN', 'TX'],
-  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, carryRepeatsSkipped: 0, specialsNotInCrosswalk: [], addOnly: { sessions: 0, rollCallsWritten: 0, votes: 0, refused: {}, refusedList: [], writtenList: [] }, errors: []}),
+  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, carryRepeatsSkipped: 0, specialsNotInCrosswalk: [], addOnly: { sessions: 0, rollCallsWritten: 0, votes: 0, refused: {}, refusedList: [], writtenList: [] }, guard: { wrongBill: 0, listedCopy: 0, membersCorrected: 0, membersLeftOut: 0, talliesApplied: 0, datesApplied: 0, notABill: 0, stale: [] }, errors: []}),
 }));
 vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015, useProductionShare: () => {} }));
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
@@ -41,6 +41,17 @@ describe('runLegiscanRefresh writes one ops.job_run_log row per run (job-health 
     process.env.LEGISCAN_API_KEY = 'test';
     delete process.env.LEGISCAN_STATES;
     delete process.env.LEGISCAN_DRY_RUN;
+  });
+
+  it('hands every state the parsed corrections and copies files, and logs what they kept out (weeklyGuard.ts)', async () => {
+    importState.mockResolvedValue(ok({ guard: { wrongBill: 2, listedCopy: 3, membersCorrected: 1, membersLeftOut: 0, talliesApplied: 1, datesApplied: 0, notABill: 0, stale: ['ND 2140 wrong_bill 1: x'] } }));
+    await runLegiscanRefresh();
+    for (const call of importState.mock.calls) {
+      const opts = call[2] as { corrections: unknown[]; copies: unknown[] };
+      expect(opts.corrections.length).toBeGreaterThan(400); // the real file, parsed
+      expect(opts.copies.length).toBeGreaterThan(1000);
+    }
+    expect(logged().metrics).toMatchObject({ guard_wrong_bill: 6, guard_listed_copy: 9, guard_members_corrected: 3, guard_tallies: 3, guard_stale: ['ND 2140 wrong_bill 1: x'] });
   });
 
   it('an all-unchanged week logs every state as loaded', async () => {
