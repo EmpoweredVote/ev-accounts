@@ -34,6 +34,8 @@ import { archiveDataset } from '../../src/lib/legiscan/archive.js';
 import { jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planMemberFill, type DbBill } from '../lib/legiscanMemberFill.js';
+import { WeeklyGuard, loadLegiscanCorrections } from '../../src/lib/legiscan/weeklyGuard.js';
+import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { diskDatasetReader, openDiskDataset } from '../../src/lib/legiscan/diskHistory.js';
 import { applySessionPersonRoutes, loadSessionPersonRoutes } from '../../src/lib/legiscan/sessionPersonRoutes.js';
 
@@ -150,7 +152,11 @@ async function main(): Promise<number> {
           console.log(`  carry-over: checked against ${prev.rows[0].name} (${carry.heldRows} member votes held)`);
         }
       }
-      const plan = planMemberFill(bills(), (id) => reader.readRollCall(id), people, dbBills, sessionId, carry);
+      // The weekly job's reading of legiscan-corrections.tsv and roll-call-copies.tsv (weeklyGuard.ts): no wrong_bill roll call or
+      // listed copy, and a corrected member, tally or date as the record has it.
+      const guard = new WeeklyGuard(STATE!, sid, loadLegiscanCorrections(), loadCopies());
+      const plan = planMemberFill(bills(), (id) => reader.readRollCall(id), people, dbBills, sessionId, carry, guard);
+      console.log(`  corrections/copies: left out ${guard.tally.wrongBill} wrong-bill and ${guard.tally.listedCopy} copied roll calls; ${guard.tally.membersCorrected} member rows corrected; stale ${guard.tally.stale.length}${guard.tally.stale.length ? `: ${guard.tally.stale.join(' | ')}` : ''}`);
       if (carry) console.log(`  carry-over repeats left out: ${plan.carryRepeatsSkipped}`);
       console.log(`session ${sid} (dataset ${ds.dataset_hash}): ${reader.billIds.length} bills in dataset, ${dbBills.size} in the database`);
       for (const [lid, pid] of people) {

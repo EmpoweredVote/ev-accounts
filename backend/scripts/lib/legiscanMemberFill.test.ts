@@ -22,6 +22,19 @@ const plan = (bills: Array<[number, unknown]>, db: Record<string, DbBill>) =>
   planMemberFill(bills, (id) => rolls.get(id), people, new Map(Object.entries(db)), 'sess');
 
 describe('planMemberFill', () => {
+  it('reads the corrections and copies files as the weekly job does: no wrong_bill roll call, the record\'s position', async () => {
+    const { WeeklyGuard } = await import('../../src/lib/legiscan/weeklyGuard.js');
+    const { parseCorrections } = await import('../../src/lib/legiscan/diskHistory.js');
+    const H = 'kind\tlegiscan_session_id\troll_call_id\tbill\tdate\tpeople_id\tmember\tlegiscan_vote\tofficial_vote\tofficial_label\tofficial_yea\tofficial_nay\tofficial_url';
+    const U = 'https://example.gov/r';
+    const fixes = parseCorrections([H, `member\t2140\t1\tHB7\t2023-03-01\t20641\tMe\tYea\tNay\tNay\t\t\t${U}`].join('\n'));
+    const b = { ...bill([]), bill_number: 'HB7' };
+    const db = new Map(Object.entries({ 'legiscan-10': { id: 'b10', sponsor_id: null } as DbBill }));
+    const corrected = planMemberFill([[10, b]], (id) => rolls.get(id), people, db, 'sess', undefined, new WeeklyGuard('ND', 2140, fixes, []));
+    expect(corrected.votes.map((r) => r[5])).toEqual(['nay']);
+    const wrong = parseCorrections([H, `wrong_bill\t2140\t1\tHB7\t2023-03-01\t\t\t\t\t\t\t\t${U}`].join('\n'));
+    expect(planMemberFill([[10, b]], (id) => rolls.get(id), people, db, 'sess', undefined, new WeeklyGuard('ND', 2140, wrong, [])).votes).toEqual([]);
+  });
   it('a carry-over state\'s second-year session: leaves out the vote the previous session holds for the person (task 46)', () => {
     const held = heldKeys([{ politician_id: ME, number: 'HB 7', date: '2023-03-01', question: 'Final Passage', yea: 90, nay: 5 }]);
     const b = { ...bill([]), bill_number: 'HB7' };

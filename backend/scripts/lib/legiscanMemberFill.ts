@@ -9,6 +9,7 @@
  */
 import { VoteBuffer, queueRollCall } from '../../src/lib/legiscan/importer.js';
 import type { CarryOverFilter } from '../../src/lib/legiscan/carryOver.js';
+import type { WeeklyGuard } from '../../src/lib/legiscan/weeklyGuard.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
@@ -40,6 +41,7 @@ export function planMemberFill(
   dbBills: Map<string, DbBill>, // `legiscan-<bill_id>` -> bill row of THIS session
   sessionId: string,
   carry?: CarryOverFilter, // a carry-over state's second-year session: leave out what the previous session holds
+  guard?: WeeklyGuard, // legiscan-corrections.tsv and roll-call-copies.tsv, as the weekly job reads them (weeklyGuard.ts)
 ): MemberFillPlan {
   const cap = new Capture();
   const plan: MemberFillPlan = { votes: [], cosponsors: [], sponsorFills: [], sponsorConflicts: [], billsNotInDb: 0, perPerson: new Map(), carryRepeatsSkipped: 0 };
@@ -56,9 +58,11 @@ export function planMemberFill(
       || rolls.some((rc: Json) => (rc.votes ?? []).some((mv: Json) => people.has(mv.people_id)));
     if (!db) { if (names) plan.billsNotInDb++; continue; }
     for (const rc of rolls) {
+      // A wrong_bill roll call or a listed copy is never written, as in the weekly job: a clean-up deleted its rows.
+      if (guard?.knownBad(rc, String(bill.bill_number ?? ''))) continue;
       const before = cap.captured.length;
       queueRollCall(rc, db.id, sessionId, people, cap, false,
-        carry && typeof bill.bill_number === 'string' ? { filter: carry, billNumber: bill.bill_number, tally: carryTally } : undefined);
+        carry && typeof bill.bill_number === 'string' ? { filter: carry, billNumber: bill.bill_number, tally: carryTally } : undefined, guard);
       for (const r of cap.captured.slice(before)) tally(r[0], 'votes');
     }
     for (const sp of bill.sponsors ?? []) {

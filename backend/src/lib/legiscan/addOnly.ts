@@ -16,6 +16,7 @@
  *   bill_not_held Its bill is not a LegiScan bill row of the session. Add-only mode writes votes only, never a bill: a
  *                 new LegiScan bill could be the twin of an Open States bill the merge inserted (one bill, two rows).
  *   listed_copy   roll-call-copies.tsv lists it as a copy (or a partial listing) of another roll call.
+ *   wrong_bill    legiscan-corrections.tsv lists it as another bill's vote (the journal shows it; weeklyGuard.ts).
  *   os_same_key   A stored roll call of another source (Open States, or any non-LegiScan row) has its bill, date, yea and
  *                 nay: Open States holds it. This is the merge's exact pass (rollCallPairing.ts) without the chamber,
  *                 because stored Open States rows carry none; so it refuses at least everything the merge would pair,
@@ -68,7 +69,7 @@ export interface StoredRollCall {
   question: string;
 }
 
-export type AddOnlyReason = 'held' | 'no_date' | 'bill_not_held' | 'listed_copy' | 'os_same_key' | 'os_near' | 'ls_twin';
+export type AddOnlyReason = 'held' | 'no_date' | 'bill_not_held' | 'listed_copy' | 'wrong_bill' | 'os_same_key' | 'os_near' | 'ls_twin';
 
 export interface AddOnlyDecision {
   id: number;
@@ -87,6 +88,8 @@ export interface AddOnlyInput {
   /** roll-call-copies.tsv, this session's LegiScan decisions (sessionCopies): copy ids, and pairs decided real. */
   lsCopies?: ReadonlySet<string>;
   lsReal?: ReadonlySet<string>;
+  /** legiscan-corrections.tsv `wrong_bill` roll calls of this session (`legiscan-<id>`): another bill's vote, never written. */
+  lsWrongBill?: ReadonlySet<string>;
 }
 
 export interface AddOnlyResult {
@@ -112,6 +115,7 @@ export function planWeeklyAddOnly(inp: AddOnlyInput): AddOnlyResult {
   const heldLs = new Set(storedLs.map((r) => r.externalVoteId));
   const lsCopies = inp.lsCopies ?? new Set<string>();
   const lsReal = inp.lsReal ?? new Set<string>();
+  const lsWrongBill = inp.lsWrongBill ?? new Set<string>();
 
   // Every LegiScan roll call we know of: the dataset's, and stored ones the dataset no longer lists.
   const lsAll = new Map<string, { bill: string; date: string | null; yea: number; nay: number; twin: string }>();
@@ -154,6 +158,7 @@ export function planWeeklyAddOnly(inp: AddOnlyInput): AddOnlyResult {
     if (!r.date) { refuse('no_date'); continue; }
     if (!inp.heldLegiscanBills.has(`legiscan-${r.billId}`)) { refuse('bill_not_held'); continue; }
     if (lsCopies.has(id)) { refuse('listed_copy'); continue; }
+    if (lsWrongBill.has(id)) { refuse('wrong_bill'); continue; }
     const bill = key(r.billNumber);
     const same = otherByKey.get(exactKey(bill, r.date, r.yea, r.nay));
     if (same?.length) { refuse('os_same_key', same[0]); continue; }
@@ -167,7 +172,7 @@ export function planWeeklyAddOnly(inp: AddOnlyInput): AddOnlyResult {
   const write = new Set(decisions.filter((d) => d.write).map((d) => d.id));
   crossCheckWithMergePairing(state, others, lsAll, write);
 
-  const counts = { held: 0, no_date: 0, bill_not_held: 0, listed_copy: 0, os_same_key: 0, os_near: 0, ls_twin: 0, write: 0 } as AddOnlyResult['counts'];
+  const counts = { held: 0, no_date: 0, bill_not_held: 0, listed_copy: 0, wrong_bill: 0, os_same_key: 0, os_near: 0, ls_twin: 0, write: 0 } as AddOnlyResult['counts'];
   for (const d of decisions) counts[d.write ? 'write' : d.reason!]++;
   return { decisions, write, counts };
 }

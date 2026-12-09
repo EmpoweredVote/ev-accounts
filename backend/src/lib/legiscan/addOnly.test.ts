@@ -97,7 +97,7 @@ describe('the other refusals', () => {
   });
   it('counts every decision once', () => {
     const r = plan([ls(1), ls(2, { billNumber: 'HB11', billId: 11 }), ls(3, { billId: 99 })], [heldLs(1), os('ocd-vote/x', { billNumber: 'HB 11' })]);
-    expect(r.counts).toEqual({ held: 1, no_date: 0, bill_not_held: 1, listed_copy: 0, os_same_key: 1, os_near: 0, ls_twin: 0, write: 0 });
+    expect(r.counts).toEqual({ held: 1, no_date: 0, bill_not_held: 1, listed_copy: 0, wrong_bill: 0, os_same_key: 1, os_near: 0, ls_twin: 0, write: 0 });
   });
 });
 
