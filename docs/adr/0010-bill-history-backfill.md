@@ -283,8 +283,12 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
      the paired roll call (a disagreement keeps LegiScan's value, so the overlap disagreements are settled on the record
      first, a correction going into `legiscan-corrections.tsv` and a migration), or on the same bill and day (the
      `--only-people` guard of task 4x TN item 2). It writes the roll calls LegiScan lacks and the members Open States adds to a
-     paired roll call; a LegiScan twin group stays as stored and no longer blocks the run (nothing is replaced). TN 113:
-     the guard left out 88,847 Open States votes, nearly all on roll calls the dump lists twice ("Passed" / "Passed (1)").
+     paired roll call; a LegiScan twin group stays as stored and no longer blocks the run (nothing is replaced). An unpaired
+     Open States roll call is also not written when it has an Open States twin (same bill, day, chamber, tally: TN's dump lists
+     ~1,400 roll calls twice, "Passed" / "Passed (1)") or when LegiScan holds that day a roll call with its tally and the same
+     member votes under another bill (a companion bill: SB 217 = HB 563, 2023-04-03). TN 113 (2026-12-09): of 632,162 planned
+     Open States votes, 63 written (two Senate roll calls LegiScan lacks, 8 members it leaves out), each checked on the bill
+     pages; six wrong-chamber namesake links (Powers, Stevens, White) moved by `chamber-person-fixes.tsv` first.
 5. **The weekly LegiScan job.** Add only what is missing, never overwrite. A plain reload would re-create the LegiScan
    rows the merge deleted, so the weekly refresh loads a session marked `openstates+legiscan` in add-only mode (below;
    built 2026-12-08, task 49). `legiscan-member-fill`, the disk loader and the legislature loader still refuse such a

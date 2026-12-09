@@ -57,7 +57,9 @@
  *   --keep-legiscan  the merge with every stored LegiScan row kept (Chris Andrews 2026-12-09, TN 113; mergeHeld.ts keepLegiScan):
  *                 the same plan, but no LegiScan row is deleted. An Open States vote is left out when LegiScan holds that member on
  *                 the paired roll call (a disagreement keeps LegiScan's value: settle it on the record first) or on the same bill
- *                 and day (the --only-people guard of #2121). Written: Open States roll calls LegiScan lacks, members Open States
+ *                 and day (the --only-people guard of #2121); an unpaired roll call is not written when it has an Open States
+ *                 twin (same bill, day, chamber, tally) or LegiScan holds it under another bill (same day, tally, member votes).
+ *                 Written: Open States roll calls LegiScan lacks, members Open States
  *                 adds to a paired roll call, bills/sponsor fills/cosponsor links as the merge plans them. Refused if the plan
  *                 deletes a listed copy, and with --add-only, --control or --prior-rollback (a first run only; a second run is
  *                 refused anyway once the session holds Open States votes). --rollback then lists the cosponsor links and
@@ -467,7 +469,7 @@ async function main(): Promise<number> {
     lsCopies: lsDecided.copies, lsReal: lsDecided.real, osCopies: osDecided.copies, osStored,
     osPartialKept: new Set([...osDecided.partial].map((id) => osDecided.copies.get(id)!)),
   });
-  const kept = keepLs ? keepLegiScan(fullPlan, lsVotes) : null;
+  const kept = keepLs ? keepLegiScan(fullPlan, lsVotes, osPlan.votes) : null;
   const plan = kept ?? (prior.length ? rebaseOnPriorDeletes(fullPlan, priorIds) : fullPlan);
   const c = plan.counts;
   const flaggedBy = plan.flagged.reduce<Record<string, number>>((a, f) => ({ ...a, [f.kind]: (a[f.kind] ?? 0) + 1 }), {});
@@ -481,7 +483,8 @@ async function main(): Promise<number> {
   console.log(`                Open States written ${c.osWritten} · after ${c.after} (change ${signed(c.after - totalBefore)} on ${totalBefore} now)`);
   if (kept) {
     console.log(`  KEEP LEGISCAN: no LegiScan row deleted · Open States votes left out: member LegiScan holds on the paired roll call ${kept.keep.heldOnPairedRollCall}` +
-      ` · member LegiScan holds on the same bill and day ${kept.keep.sameBillAndDay}`);
+      ` · member LegiScan holds on the same bill and day ${kept.keep.sameBillAndDay} · unpaired roll call with an Open States twin ${kept.keep.openStatesTwin}` +
+      ` · unpaired roll call LegiScan holds under another bill ${kept.keep.legiScanUnderOtherBill}`);
     console.log(`  disagreements (LegiScan value kept, Open States value listed): ${plan.disagreements.length}`);
   } else console.log(`  disagreements (Open States wins, LegiScan value listed): ${plan.disagreements.length} · LegiScan votes lost: 0 (asserted)`);
   const osOpen = (osPlan.copies?.candidates ?? []).filter((g) => g.undecided.length);
