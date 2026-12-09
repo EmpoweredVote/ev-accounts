@@ -92,6 +92,20 @@
 --   · with the GRANT removed      — refused: "ev_api still cannot DELETE …"
 --   · with review ALSO granted    — refused: "ev_api gained DELETE on county_banner_review"
 --
+-- ✅ APPLIED TO PRODUCTION 2026-12-09 through the Supabase MCP, post-verify passed.
+--
+--   has_table_privilege('ev_api', 'essentials.county_banner_candidates', 'DELETE')  true
+--   has_table_privilege('ev_api', 'essentials.county_banner_review',     'DELETE')  false
+--   anon/authenticated grants on both tables                                        0
+--   RLS on candidates                                                               enabled
+--   policies on candidates                                                          2
+--
+-- ⚠ AND VERIFIED THROUGH THE REAL CONNECTION, not only by reading the catalogue. Connected as
+-- ev_api, a zero-row DELETE on county_banner_candidates ran; the SAME shape of zero-row DELETE
+-- on county_banner_review was refused with 42501. The second arm is the control: it shows that
+-- a zero-row DELETE still checks the table privilege, so the first arm succeeding is a real
+-- permission rather than a query that simply matched nothing.
+--
 -- Idempotent: GRANT is a no-op when the privilege is already held.
 
 BEGIN;
