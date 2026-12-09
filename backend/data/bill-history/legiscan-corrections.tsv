@@ -32,6 +32,9 @@
 # Writing) is LegiScan's right filing and is NOT listed. 301 roll calls (5,010 stored member votes, PR #2058), the 10-case hand
 # read and the controls: .planning/todos/2026-12-08-bill-history-9x-tx-senate-wrong-bill.md "Step 0 result"; tools and journal
 # copies in .planning/research/bill-history/followups/tx/ (swb/reclass.py, pages/). official_label: the bill's own journal votes.
+# member (combined follow-ups B3, 2026-12-08): IN 2024 HB 1284, House Roll Call 245 (Motion to Concur, 2024-02-28, 66-20): LegiScan 1397555
+# has Gregory Porter Nay and Carey Hamilton Yea; the official roll call (read as a page image) lists Porter under Yea and Hamilton
+# under Nay, as Open States does. Stored rows are Open States' and right; these rows keep LegiScan's swap out of any later load.
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -431,3 +434,5 @@ wrong_bill	2102	1356006	SB4	2023-10-12					Senate Journal: SB4's record votes 29
 wrong_bill	2221	1599265	SB9	2025-08-06					Senate Journal: SB9's record votes 18-3; LegiScan's 19-2 with its nays is SB7's vote			https://journals.senate.texas.gov/SJRNL/891/HTML/89S1SJ08-06-F.HTM
 wrong_bill	2221	1599285	SB16	2025-08-12					Senate Journal: SB16's record votes 28-0; LegiScan's 23-5 with its nays is SB8's vote			https://journals.senate.texas.gov/SJRNL/891/HTML/89S1SJ08-12-F.HTM
 wrong_bill	2223	1600157	SB54	2025-08-27					Senate Journal: SB54's record votes 19-8, 19-7; LegiScan's 7-19 with its nays is HB26's vote			https://journals.senate.texas.gov/SJRNL/892/HTML/89S2SJ08-27-F.HTM
+member	2106	1397555	HB1284	2024-02-28	5566	Gregory Porter	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/123/2024/house/bills/HB1284/rollcalls/HB1284.245_H.pdf
+member	2106	1397555	HB1284	2024-02-28	18543	Carey Hamilton	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/123/2024/house/bills/HB1284/rollcalls/HB1284.245_H.pdf
