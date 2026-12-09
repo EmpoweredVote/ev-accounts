@@ -121,6 +121,8 @@ export const MEMBER_ID_HEALTH_LABELS: Record<string, string> = {
   people_two_ids_one_type: 'people holding two ids of one type',
   state_legislators_no_openstates: 'sitting state legislators with no trusted Open States id',
   congress_no_bioguide: 'sitting members of Congress with no bioguide id',
+  skipped_votes_not_loaded: 'people newly linked whose skipped past votes have not loaded (action: in backend/, run ' +
+    '`npx tsx scripts/bill-history/fill-on-add.ts`, read the dry run, then add --apply)',
 };
 
 export function memberIdHealthLabel(key: string): string {
