@@ -922,6 +922,16 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'FL 2022C upper 846cffa2>afd55a58',
       'FL 2022D upper 846cffa2>afd55a58',
       'FL 2024 upper f0ceb5da>3b65ecb0', // and the Senate "Garcia" of 2024 is Ileana, not Alina
+      'TN 114S1 upper 4dbbf89b>83e732c5', // Senate "Johnson" is Sen. Jack Johnson, not Rep. Gloria Johnson (Senate roll calls, capitol.tn.gov)
+      'TN 114S1 upper 67643e56>46b6a1b2',
+      'TN 114S1 upper f7006293>fa4bd8d0',
+      'TN 114S1 upper c8be1020>cb6c477c',
+      'TN 114S1 upper 8765a8d9>80bf42b1',
+      'TN 114S2 upper 4dbbf89b>83e732c5',
+      'TN 114S2 upper 67643e56>46b6a1b2',
+      'TN 114S2 upper f7006293>fa4bd8d0',
+      'TN 114S2 upper c8be1020>cb6c477c',
+      'TN 114S2 upper 8765a8d9>80bf42b1',
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
