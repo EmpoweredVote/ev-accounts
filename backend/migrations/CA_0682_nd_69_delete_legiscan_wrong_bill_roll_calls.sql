@@ -1,6 +1,7 @@
 -- CA_0682_nd_69_delete_legiscan_wrong_bill_roll_calls.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2,
 -- worker A1).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; DELETE=451) under Chris's blanket yes (follow-ups run 2).
 --
 -- =============================================================================
 -- CA_0682: ND 69 (2025-26, LegiScan 2140) — delete the 451 stored LegiScan member votes of 7 roll calls filed under the
