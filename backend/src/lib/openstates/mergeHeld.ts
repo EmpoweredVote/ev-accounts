@@ -334,6 +334,46 @@ export function planMerge(inp: MergeInput): MergePlan {
 }
 
 /**
+ * § 3a with every stored LegiScan row kept (4x TN item 3, Chris Andrews 2026-12-09, TN 113): "Open States as base, LegiScan's
+ * stored rows kept, no swap, no deletes of LegiScan rows to load Open States instead". The merge's plan is made as usual (same
+ * pairing, hold-backs, bills, sponsor fills, cosponsor links), then:
+ *   - no LegiScan row is deleted: an Open States vote whose member LegiScan already holds on the paired roll call is left out
+ *     (a disagreement keeps LegiScan's value and stays listed; settle it on the record before the run, a correction goes into
+ *     legiscan-corrections.tsv and a migration);
+ *   - the double-count guard of openstates-import.ts --only-people (#2121, onlyPeoplePlan.ts dropVotesLegiScanHolds): an Open
+ *     States vote is left out when LegiScan holds a row of the same member on the same bill and day (a roll call the exact pass
+ *     did not pair, e.g. one LegiScan filed with other totals). A refusal only delays a gain; a wrong write counts a vote twice.
+ * What is written: Open States roll calls LegiScan lacks, and members Open States adds to a paired roll call.
+ * Refused when the plan deletes a listed copy (LegiScan or Open States): a delete is outside this mode.
+ */
+export interface KeepLegiScanPlan extends MergePlan { keep: { heldOnPairedRollCall: number; sameBillAndDay: number } }
+export function keepLegiScan(plan: MergePlan, lsVotes: LsVoteRow[]): KeepLegiScanPlan {
+  if (plan.lsCopyDeletes.length || plan.osCopyDeletes.length) {
+    throw new Error(`keep-LegiScan: the plan deletes ${plan.lsCopyDeletes.length} LegiScan and ${plan.osCopyDeletes.length} Open States copy row(s); a delete is outside this mode`);
+  }
+  const onRollCall = new Set(lsVotes.map((r) => `${r.externalVoteId}|${r.politicianId}`));
+  const onBillDay = new Set(lsVotes.map((r) => `${r.billId}|${r.voteDate}|${r.politicianId}`));
+  const partner = new Map(plan.pairs);
+  const osWrites: OsVoteWrite[] = [];
+  let heldOnPairedRollCall = 0, sameBillAndDay = 0;
+  for (const w of plan.osWrites) {
+    const ls = partner.get(w.vote.externalVoteId);
+    if (ls && onRollCall.has(`${ls}|${w.vote.politicianId}`)) { heldOnPairedRollCall++; continue; }
+    if ('lsBillId' in w.billRef && onBillDay.has(`${w.billRef.lsBillId}|${w.vote.voteDate}|${w.vote.politicianId}`)) { sameBillAndDay++; continue; }
+    osWrites.push(w);
+  }
+  const paired = new Set(plan.pairs.map(([, l]) => l));
+  return {
+    ...plan, osWrites, lsDeletes: [],
+    keep: { heldOnPairedRollCall, sameBillAndDay },
+    counts: {
+      ...plan.counts, lsKept: lsVotes.length, lsKeptOnPaired: lsVotes.filter((r) => paired.has(r.externalVoteId)).length,
+      osWritten: osWrites.length, after: lsVotes.length + osWrites.length,
+    },
+  };
+}
+
+/**
  * A re-run on a session an earlier run already merged. The plan must be made against the ORIGINAL LegiScan rows (those
  * in the database now plus the earlier run's rollback file), never against what is left: with its LegiScan partner
  * deleted, an Open States roll call paired last time looks unpaired, may be held back, and the rows it wrote would no

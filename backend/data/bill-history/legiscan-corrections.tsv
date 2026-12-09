@@ -1379,3 +1379,23 @@ member	2237	1624745	HB1380	2026-02-05	16093	Sam Rasoul	Absent	Yea	Yea			https://
 member	2237	1624745	HB1380	2026-02-05	25020	Tim Griffin	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
 member	2237	1624745	HB1380	2026-02-05	21449	Wendell Walker	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
 tally	2237	1624745	HB1380	2026-02-05						22	0	https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+# member, tally (4x TN follow-ups item 3, follow-ups run 2, 2026-12-09): TN 113th (LegiScan 2002). The overlap check
+# (research/bill-history/4-tn/overlap-113.log) listed 13 member disagreements with Open States. Each roll call was read from the
+# bill's page on wapp.capitol.tn.gov (BillInfo/Default?BillNumber=<bill>&ga=113; it lists every floor and committee roll call by
+# name), fetched 2026-12-09, sha256 in .planning/research/bill-history/followups/tn/113/pages/INDEX.txt. On six roll calls the
+# record agrees with Open States and not LegiScan (7 members: on SB 269 LegiScan swaps Hensley and Jack Johnson; on SB 2820 it
+# also leaves out Oliver, a No, so its tally is 26-0 for the record's 25-2). The other 7 disagreements (SB 898 House 2024-04-23)
+# are Open States' error: it files the House Government Operations Committee vote of 2023-03-27 on HB 521 (8-10) under SB 898's
+# floor vote; LegiScan's 92-0 is the record's. Stored rows corrected by CA_0699.
+member	2002	1281539	SB269	2023-03-21	7202	Joseph Hensley	Yea	Nay	No			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0269&ga=113
+member	2002	1281539	SB269	2023-03-21	7298	Jack Johnson	Nay	Yea	Aye			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0269&ga=113
+member	2002	1291803	SB276	2023-04-03	20338	Mark Cochran	Nay	Yea	Aye			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0276&ga=113
+member	2002	1434708	SB2820	2024-04-23	17141	Jeff Yarbro	Yea	Nay	No			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2820&ga=113
+member	2002	1289341	SB600	2023-03-30	7214	Susan Lynn	Nay	Yea	Aye			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0600&ga=113
+member	2002	1308470	HB100	2023-04-21	20192	London Lamar	NV	Yea	Aye			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0100&ga=113
+member	2002	1269737	SB621	2023-03-06	10589	Ferrell Haile	Yea	NV	Present and not voting			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0621&ga=113
+tally	2002	1291803	SB276	2023-04-03						75	19	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0276&ga=113
+tally	2002	1434708	SB2820	2024-04-23						25	2	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2820&ga=113
+tally	2002	1289341	SB600	2023-03-30						66	22	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0600&ga=113
+tally	2002	1308470	HB100	2023-04-21						27	0	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0100&ga=113
+tally	2002	1269737	SB621	2023-03-06						9	18	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0621&ga=113
