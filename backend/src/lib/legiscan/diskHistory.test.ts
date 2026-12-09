@@ -8,7 +8,7 @@ const HASH = '0123456789abcdef0123456789abcdef';
 let root: string;
 
 /** A LegiScan dataset folder as research saved it: .legiscan.json, IN/<session>/{bill,vote,people}, hash.md5. */
-function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: string; voteless?: boolean; twins?: boolean } = {}): string {
+function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: string; voteless?: boolean; twins?: boolean; undated?: boolean } = {}): string {
   root = fs.mkdtempSync(path.join(os.tmpdir(), 'ls-disk-'));
   const sid = opts.sessionId ?? 1408;
   const dir = path.join(root, `IN-${sid}`);
@@ -37,7 +37,7 @@ function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: strin
   const rc = (id: number, billId: number, body: object) =>
     fs.writeFileSync(path.join(ses, 'vote', `${id}.json`), JSON.stringify({ roll_call: { roll_call_id: id, bill_id: billId, ...body } }));
   rc(500, 100, {
-    date: '2017-02-27', desc: 'House - Third reading', yea: 68, nay: 29, passed: 1, chamber: 'H',
+    date: opts.undated ? '0000-00-00' : '2017-02-27', desc: 'House - Third reading', yea: 68, nay: 29, passed: 1, chamber: 'H',
     votes: [{ people_id: 1, vote_text: 'Yea' }, { people_id: 2, vote_text: 'Nay' }, { people_id: 3, vote_text: 'Yea' }, { people_id: 4, vote_text: 'Yea' }],
   });
   rc(501, 100, { date: '', desc: 'Senate - Third reading', yea: 40, nay: 9, passed: 0, chamber: 'S', votes: [{ people_id: 3, vote_text: 'Yea' }] });
@@ -176,7 +176,7 @@ describe('corrections from the official roll call', () => {
   it("sets a held member's position and the roll call's tally to the official values", () => {
     const p = run([fix({}), fix({ kind: 'tally', peopleId: null, legiscanVote: '', officialVote: '', officialYea: 69, officialNay: 28 })]);
     expect(p.votes.map((v) => [v.politicianId, v.position, v.yeaCount, v.nayCount])).toEqual([['pol-1', 'yea', 69, 28], ['pol-2', 'yea', 69, 28]]);
-    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, notABillDropped: 0, wrongBillDropped: 0 });
+    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0 });
   });
 
   it('checks a correction for a member we do not hold against the dataset, and writes no row', () => {
@@ -226,6 +226,37 @@ describe('corrections from the official roll call', () => {
     expect(() => run([wb({ billNumber: 'HB1002' })])).toThrow(/wrong_bill 500.*HB1001.*stale/);
     expect(() => run([wb({ date: '2017-02-28' })])).toThrow(/wrong_bill 500.*2017-02-27.*stale/);
     expect(() => run([wb({ rollCallId: 777 })])).toThrow(/match nothing.*wrong_bill 777/);
+  });
+
+  it('dates an undated roll call from the official journal (MO 2024: every House roll call 0000-00-00)', () => {
+    const runU = (corrections: Correction[]) =>
+      planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset({ undated: true }), 'IN', 1408), entry, bridge, ambiguous: new Set([4]), corrections });
+    const dt = (o: Partial<Correction> = {}) => fix({ kind: 'date', peopleId: null, legiscanVote: '', officialVote: '', date: '2017-02-28', ...o });
+    expect(runU([]).votes.filter((v) => v.externalVoteId === 'legiscan-500').map((v) => v.voteDate)).toEqual([null, null]);
+    const p = runU([dt()]);
+    expect(p.votes.filter((v) => v.externalVoteId === 'legiscan-500').map((v) => [v.politicianId, v.position, v.voteDate])).toEqual([['pol-1', 'yea', '2017-02-28'], ['pol-2', 'nay', '2017-02-28']]);
+    expect(p.corrected).toMatchObject({ datesApplied: 1 });
+  });
+
+  it('refuses a date row on a roll call the dataset already dates, under another bill, or that does not exist', () => {
+    const dt = (o: Partial<Correction> = {}) => fix({ kind: 'date', peopleId: null, legiscanVote: '', officialVote: '', date: '2017-02-28', ...o });
+    expect(() => run([dt()])).toThrow(/date 500.*already dated 2017-02-27.*stale/);
+    const runU = (corrections: Correction[]) =>
+      planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset({ undated: true }), 'IN', 1408), entry, bridge, ambiguous: new Set([4]), corrections });
+    expect(() => runU([dt({ billNumber: 'HB1002' })])).toThrow(/date 500.*HB1001.*stale/);
+    expect(() => runU([dt({ rollCallId: 777 })])).toThrow(/match nothing.*date 777/);
+  });
+
+  it('parses a date row: roll call, bill and the official date, no people or votes', () => {
+    const head = 'kind\tlegiscan_session_id\troll_call_id\tbill\tdate\tpeople_id\tmember\tlegiscan_vote\tofficial_vote\tofficial_label\tofficial_yea\tofficial_nay\tofficial_url';
+    const ok = `${head}\ndate\t2122\t1383986\tHB2062\t2024-02-07\t\t\t\t\tHouse Journal day 21, 97-44, every member equal\t\t\thttps://documents.house.mo.gov/billtracking/bills241/jrnpdf/jrn021.pdf\n`;
+    expect(parseCorrections(ok).map((c) => [c.kind, c.rollCallId, c.billNumber, c.date, c.peopleId])).toEqual([['date', 1383986, 'HB2062', '2024-02-07', null]]);
+    expect(() => parseCorrections(ok.replace('\t2024-02-07\t', '\t\t'))).toThrow(/date row/);
+    expect(() => parseCorrections(ok.replace('\t2024-02-07\t', '\t0000-00-00\t'))).toThrow(/date row/);
+    expect(() => parseCorrections(ok.replace('\tHB2062\t', '\t\t'))).toThrow(/date row/);
+    expect(() => parseCorrections(ok.replace('2024-02-07\t\t', '2024-02-07\t5\t'))).toThrow(/date row/);
+    expect(() => parseCorrections(ok.replace('\t\t\thttps', '\t97\t44\thttps'))).toThrow(/date row/);
+    expect(() => parseCorrections(ok + ok.split('\n')[1] + '\n')).toThrow(/twice/);
   });
 
   it('parses a wrong_bill row: roll call, bill and date, no people or votes', () => {
