@@ -3,7 +3,7 @@
  *
  *   npx tsx scripts/bill-history/openstates-import.ts --state WA --extract <dir> \
  *     [--sessions 2017-2018,2019-2020 | before-legiscan] [--dry-run] [--json <out.json>] [--crosscheck <dir>]
- *     [--include-held] [--emit <dir>] [--apply | --subjects-only] [--only-people <ids> | --bills-only]
+ *     [--include-held] [--emit <dir>] [--apply | --subjects-only] [--only-people <ids> [--no-votes] | --bills-only]
  *
  *   --extract     one state's extract of the monthly dump (scripts/stage5/openstates/extract.py writes
  *                 <work dir>/extracts/<YYYY-MM>/<st>/). Open States' own ids are read from it.
@@ -32,6 +32,10 @@
  *                 the Open States plan, so the read-back compares it before and after the write instead
  *                 (src/lib/openstates/onlyPeopleReadback.ts: only the named people's rows changed), before COMMIT and again after.
  *                 Only --only-people plans a session held `openstates+legiscan` (mergedForPeople); every other run skips it.
+ *   --no-votes    with --only-people: write the named people's sponsorships and cosponsor links but none of their member
+ *                 votes. For a person whose votes the session already holds from a LegiScan supplement (ADR 0010 § 3a):
+ *                 their Open States votes would be a second row on each roll call the supplement paired
+ *                 (src/lib/openstates/onlyPeoplePlan.ts; GA Freddie Powell Sims, 4x GA follow-ups 2026-12-08).
  *   --bills-only  as --only-people with no one: upsert every bill (setting its primary sponsor; a stored cosponsor link
  *                 of that sponsor is dropped, billHistoryWrite.ts), write no member vote or cosponsorship. For a sponsor
  *                 fix on a loaded session (South Dakota leads, task 39). The read-back compares with the full plan.
@@ -68,6 +72,7 @@ import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstate
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 import { onlyPeopleDiffs, snapshotSession, type SessionSnapshot } from '../../src/lib/openstates/onlyPeopleReadback.js';
+import { narrowPlanToPeople } from '../../src/lib/openstates/onlyPeoplePlan.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
@@ -92,6 +97,8 @@ if (apply && subjectsOnly) {
 const emitDir = arg('--emit');
 const billsOnly = argv.includes('--bills-only');
 if (billsOnly && arg('--only-people')) { console.error('--bills-only and --only-people are separate runs.'); process.exit(2); }
+const noVotes = argv.includes('--no-votes');
+if (noVotes && !arg('--only-people')) { console.error('--no-votes goes with --only-people.'); process.exit(2); }
 // --bills-only = --only-people with no one: every bill is upserted (its sponsor set), no member vote or cosponsorship written.
 const onlyPeople = billsOnly ? new Set<string>() : arg('--only-people') ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
 if (onlyPeople && (includeHeld || emitDir)) {
@@ -132,15 +139,10 @@ const cc = crosscheck(arg('--crosscheck'));
 // --only-people: keep the full plan's counts (the read-back target), write only the named people's rows.
 if (onlyPeople) {
   for (const p of plans) {
-    p.votes = p.votes.filter((v) => onlyPeople.has(v.politicianId));
-    for (const b of p.bills) b.cosponsorIds = b.cosponsorIds.filter((id) => onlyPeople.has(id));
     // A named person's sponsorship fills a NULL sponsor_id; every other bill keeps its stored sponsor (fillSponsorOnly), so a
     // LegiScan sponsor fill (ADR 0010 § 3a supplement) is never written back to NULL. --bills-only keeps the old upsert.
-    if (!billsOnly) for (const b of p.bills) if (b.sponsorId && !onlyPeople.has(b.sponsorId)) b.sponsorId = null;
-    const per = new Map<string, number>();
-    for (const v of p.votes) per.set(v.politicianId, (per.get(v.politicianId) ?? 0) + 1);
-    const sponsored = p.bills.filter((b) => b.sponsorId && onlyPeople.has(b.sponsorId)).length;
-    console.log(`--only-people ${p.identifier}: writing ${p.votes.length} member votes (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${per.get(id) ?? 0}`).join(', ')}), ${p.bills.reduce((a, b) => a + b.cosponsorIds.length, 0)} cosponsorships, ${sponsored} bills they sponsor`);
+    const r = narrowPlanToPeople(p, onlyPeople, { billsOnly, noVotes });
+    console.log(`--only-people ${p.identifier}: writing ${r.votes} member votes${noVotes ? ' (--no-votes)' : ''} (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${r.perPerson[id] ?? 0}`).join(', ')}), ${r.cosponsorships} cosponsorships, ${r.sponsored} bills they sponsor`);
   }
 }
 
