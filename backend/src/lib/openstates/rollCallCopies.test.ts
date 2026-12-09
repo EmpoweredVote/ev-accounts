@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { copyCandidates, loadCopies, parseCopies, partOf, sameVoters, sessionCopies } from './rollCallCopies.js';
+import { copyCandidates, loadCopies, parseCopies, partOf, sameVoters, sameVotersBySurname, sessionCopies } from './rollCallCopies.js';
 
 const H = 'state\tsource\tsession\tcopy_id\tkept_id\tdecision\tevidence\tchecked\tnote';
 const r = (copy: string, kept: string, decision = 'copy', evidence = 'https://example.org') => `NV\tlegiscan\t1981\t${copy}\t${kept}\t${decision}\t${evidence}\t2026-12-07\t`;
@@ -36,6 +36,23 @@ describe('sameVoters / copyCandidates', () => {
     expect(sameVoters(m({ a: 'yes', b: 'yes' }), m({ a: 'yes', b: 'no' }))).toBe(false);
     expect(sameVoters(m({ a: 'yes', b: 'yes' }), m({ a: 'yes', c: 'no' }))).toBe(false);
     expect(sameVoters(m({ a: 'yes', b: 'yes' }), m({ a: 'yes', c: 'yes' }), 0)).toBe(false);
+  });
+  it('sameVotersBySurname: a later scrape prints departed members as "Rep <Surname>" (OR 2018 SB 689, five House members)', () => {
+    const kept = m({ 'cliff bentz': 'yes', 'jodi hack': 'yes', 'ann lininger': 'yes', 'paul evans': 'yes', 'tina kotek': 'absent' });
+    const later = m({ 'rep bentz': 'yes', 'rep hack': 'yes', 'rep lininger': 'yes', 'paul evans': 'yes', 'tina kotek': 'absent' });
+    expect(sameVoters(kept, later)).toBe(false); // three renames: over sameVoters' two
+    expect(sameVotersBySurname(kept, later)).toBe(true);
+    // a renamed member who voted differently
+    expect(sameVotersBySurname(kept, m({ ...Object.fromEntries(later), 'rep hack': 'no' }))).toBe(false);
+    // a rename whose surname matches no member of the kept roll call
+    const other = new Map(later); other.delete('rep hack'); other.set('rep smith', 'yes');
+    expect(sameVotersBySurname(kept, other)).toBe(false);
+    // a surname two members of the kept list share is ambiguous
+    const two = m({ 'cliff bentz': 'yes', 'amy bentz': 'yes', 'paul evans': 'yes' });
+    expect(sameVotersBySurname(two, m({ 'rep bentz': 'yes', 'sen bentz': 'yes', 'paul evans': 'yes' }))).toBe(false);
+    // a member left out of the later listing
+    const fewer = new Map(later); fewer.delete('rep hack');
+    expect(sameVotersBySurname(kept, fewer)).toBe(false);
   });
   it('marks a group whose rows were created hours apart, and not one created seconds apart', () => {
     const v = m({ a: 'yes' });

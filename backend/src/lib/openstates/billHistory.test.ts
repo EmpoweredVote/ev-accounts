@@ -742,6 +742,89 @@ describe('planOpenStatesImport: one roll call listed several times (roll-call-co
   });
 });
 
+describe('planOpenStatesImport: a roll call of an earlier session listed again under a later one (roll-call-copies.tsv)', () => {
+  // Oregon 2018 Regular Session: OLIS files the 2017 SB 689 again under 2018R1 (a veto motion), and the dump repeats its two
+  // 2017 roll calls under new ids in 2018, still dated 2017. The kept roll call is in the earlier session; the row names
+  // the session of the copy.
+  const CW = [HEADER, 'WA\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t', 'WA\t2023-2024\tprimary\t2023\t2024\tnone\topenstates\t'].join('\n');
+  function laterExtract(opts: { copyVote?: string; copyNumber?: string; copyYes?: string; copyDate?: string } = {}) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-later-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const bill = fs.readFileSync(path.join(FIXTURE, 'bill.tsv'), 'utf8').trimEnd();
+    fs.writeFileSync(path.join(dir, 'bill.tsv'), bill + `\nx\tocd-bill/b9\t${opts.copyNumber ?? 'HB 1001'}\tConcerning tabs.\t{bill}\t{}\tsess-2\t2023-01-12T05:00:00+00:00\t2023-01-12\tVeto motion tabled.\t\\N\n`);
+    const ve = fs.readFileSync(path.join(FIXTURE, 'voteevent.tsv'), 'utf8').trimEnd();
+    fs.writeFileSync(path.join(dir, 'voteevent.tsv'), ve + `\n.\tocd-vote/again\t\t3rd Reading & Final Passage\t{}\t${opts.copyDate ?? '2019-03-01'}\tpass\tocd-bill/b9\t\\N\tsess-2\tocd-organization/house\n`);
+    const vc = fs.readFileSync(path.join(FIXTURE, 'votecount.tsv'), 'utf8').trimEnd().split('\n');
+    const v1 = vc.slice(1).filter((l) => l.endsWith('\tocd-vote/v1'));
+    expect(v1.length).toBeGreaterThan(0);
+    const again = v1.map((l, i) => {
+      const f = l.split('\t');
+      return [`again-c${i}`, f[1], f[1] === 'yes' && opts.copyYes ? opts.copyYes : f[2], 'ocd-vote/again'].join('\t');
+    });
+    fs.writeFileSync(path.join(dir, 'votecount.tsv'), [...vc, ...again].join('\n') + '\n');
+    const pv = fs.readFileSync(path.join(FIXTURE, 'personvote.tsv'), 'utf8').trimEnd().split('\n');
+    const pv1 = pv.slice(1).filter((l) => l.split('\t')[4] === 'ocd-vote/v1');
+    expect(pv1[1].split('\t')[2]).toBe('Beta'); // the tamper below flips Beta's vote
+    const pagain = pv1.map((l, i) => {
+      const f = l.split('\t');
+      return [`again-p${i}`, i === 1 && opts.copyVote ? opts.copyVote : f[1], f[2], f[3], 'ocd-vote/again', f[5]].join('\t');
+    });
+    fs.writeFileSync(path.join(dir, 'personvote.tsv'), [...pv, ...pagain].join('\n') + '\n');
+    return dir;
+  }
+  const run = (dir: string, sessions: string[], copies?: string) => planOpenStatesImport({
+    state: 'WA', extractDir: dir, sessions, crosswalk: parseCrosswalk(CW), query: fakeQuery([]).query,
+    copies: copies === undefined ? undefined : parseCopies(copies),
+  });
+  const FILE = (rows: string[]) => ['state\tsource\tsession\tcopy_id\tkept_id\tdecision\tevidence\tchecked\tnote', ...rows].join('\n');
+  const row = (session: string, copy: string, kept: string) => `WA\topenstates\t${session}\t${copy}\t${kept}\tcopy\thttps://example.org/olis\t2026-12-08\t`;
+  const LATER = row('2023-2024', 'ocd-vote/again', 'ocd-vote/v1');
+
+  it('without a decision the repeat is planned in the later session: its members count twice (the defect)', async () => {
+    const [p] = await run(laterExtract(), ['2023-2024']);
+    expect(p.votes.some((v) => v.externalVoteId === 'ocd-vote/again')).toBe(true);
+  });
+
+  it('with the row, the repeat is not planned; the earlier session still plans the kept roll call', async () => {
+    const [p] = await run(laterExtract(), ['2023-2024'], FILE([LATER]));
+    expect(p.votes.some((v) => v.externalVoteId === 'ocd-vote/again')).toBe(false);
+    expect(p.copies?.dropped).toBe(1);
+    const [early] = await run(laterExtract(), ['2019-2020'], FILE([LATER]));
+    expect(early.votes.some((v) => v.externalVoteId === 'ocd-vote/v1')).toBe(true);
+  });
+
+  it('the same when both sessions are planned in one run', async () => {
+    const plans = await run(laterExtract(), ['2019-2020', '2023-2024'], FILE([LATER]));
+    expect(only(plans, '2023-2024').votes.some((v) => v.externalVoteId === 'ocd-vote/again')).toBe(false);
+    expect(only(plans, '2019-2020').votes.some((v) => v.externalVoteId === 'ocd-vote/v1')).toBe(true);
+    await expect(run(laterExtract({ copyVote: 'yes' }), ['2019-2020', '2023-2024'], FILE([LATER]))).rejects.toThrow(/not the same roll call/);
+  });
+
+  it('refuses the row when a member voted differently on the repeat', async () => {
+    await expect(run(laterExtract({ copyVote: 'yes' }), ['2023-2024'], FILE([LATER]))).rejects.toThrow(/not the same roll call/);
+  });
+
+  it('refuses the row when the totals differ', async () => {
+    await expect(run(laterExtract({ copyYes: '99' }), ['2023-2024'], FILE([LATER]))).rejects.toThrow(/not the same roll call/);
+  });
+
+  it('refuses the row when the bill number differs (another bill of the later session)', async () => {
+    await expect(run(laterExtract({ copyNumber: 'HB 1002' }), ['2023-2024'], FILE([LATER]))).rejects.toThrow(/not the same roll call/);
+  });
+
+  it('refuses the row when the date differs', async () => {
+    await expect(run(laterExtract({ copyDate: '2023-03-01' }), ['2023-2024'], FILE([LATER]))).rejects.toThrow(/not the same roll call/);
+  });
+
+  it('refuses a kept roll call in a LATER session than the copy (the earlier listing is the original)', async () => {
+    await expect(run(laterExtract(), ['2019-2020'], FILE([row('2019-2020', 'ocd-vote/v1', 'ocd-vote/again')]))).rejects.toThrow(/earlier session/);
+  });
+
+  it('still refuses a kept roll call the extract holds in no session', async () => {
+    await expect(run(laterExtract(), ['2023-2024'], FILE([row('2023-2024', 'ocd-vote/again', 'ocd-vote/nowhere')]))).rejects.toThrow(/does not hold/);
+  });
+});
+
 describe('planOpenStatesImport: an incomplete listing of one roll call (decision "partial")', () => {
   // Ohio 135th HB 269, Senate, 2024-02-28: the journal lists one passage vote, 32-0. Open States holds it twice: 32-0 with
   // every senator, and a later scrape of the website's vote page, 30-0, that leaves out two senators.
