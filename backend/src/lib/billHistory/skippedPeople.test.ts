@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   findPending, formatSkippedList, mergeLists, parseSkippedList, planFills, rowsFromDiskImportReport,
-  rowsFromOpenStatesPlans, rowsFromSupplementReport, type SkippedRow,
+  linkedNotLoadedRows, rowsFromOpenStatesPlans, rowsFromSupplementReport, type SkippedRow,
 } from './skippedPeople.js';
 
 const S1 = '11111111-0000-0000-0000-000000000001';
@@ -104,6 +104,25 @@ describe('rows from the importers\' reports', () => {
     const regular = row({ legiscanSession: '1759', personId: '1' });
     const special = row({ legiscanSession: '1828', personId: '2', flags: '--legiscan-session 1828 --folded-from 2021-03-31' });
     expect(mergeLists([regular], [special]).map((r) => r.personId).sort()).toEqual(['1', '2']);
+  });
+
+  it('a disk-loaded session lists people linked after its load whose votes it lacks (a fresh dry run counts them as held)', () => {
+    const rows = linkedNotLoadedRows({
+      state: 'WI', session: '1737', sessionId: S2, flags: '', report: 'audit',
+      people: [
+        { peopleId: '13308', name: 'Chris Taylor', role: 'Rep', district: 'HD-076', votes: 2 },
+        { peopleId: '15', name: 'Held And Loaded', role: 'Rep', district: 'HD-001', votes: 2 },
+        { peopleId: '16', name: 'Not Linked', role: 'Rep', district: 'HD-002', votes: 2 },
+        { peopleId: '17', name: 'No Votes', role: 'Rep', district: 'HD-003', votes: 0 },
+      ],
+      bridge: new Map([['13308', P1], ['15', P2], ['17', P1]]),
+      storedVotes: new Map([[P2, 2]]),
+    });
+    expect(rows).toEqual([{
+      state: 'WI', source: 'legiscan', loader: 'legiscan-disk-import', sessionId: S2, session: '1737', legiscanSession: '1737',
+      flags: '', personId: '13308', name: 'Chris Taylor', role: 'Rep', district: 'HD-076', votes: 2, sponsorships: 0,
+      reason: 'linked_not_loaded', report: 'audit',
+    }]);
   });
 
   it('a new report replaces its own session\'s rows and keeps every other session', () => {

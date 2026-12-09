@@ -170,6 +170,23 @@ export function rowsFromDiskImportReport(r: DiskImportReport, sessionIds: Map<st
   return out;
 }
 
+/**
+ * A disk-loaded session's people linked AFTER its load whose votes it still lacks. A fresh dry run counts them as held, so
+ * they appear in no skipped list (WI 2020S1 Chris Taylor, IN 2017-2023 Alting and Barrett, found 2026-12-09). The build
+ * adds them from the dataset's own vote counts and the stored votes by politician (reason `linked_not_loaded`).
+ */
+export function linkedNotLoadedRows(a: {
+  state: string; session: string; sessionId: string; flags: string; report: string;
+  people: { peopleId: string; name: string; role: string; district: string; votes: number }[];
+  bridge: Map<string, string>; storedVotes: Map<string, number>;
+}): SkippedRow[] {
+  return a.people.filter((p) => p.votes > 0 && a.bridge.has(p.peopleId) && !((a.storedVotes.get(a.bridge.get(p.peopleId)!) ?? 0) > 0)).map((p) => ({
+    state: a.state, source: 'legiscan', loader: 'legiscan-disk-import', sessionId: a.sessionId, session: a.session,
+    legiscanSession: a.session, flags: a.flags, personId: p.peopleId, name: p.name, role: p.role, district: p.district,
+    votes: p.votes, sponsorships: 0, reason: 'linked_not_loaded', report: a.report,
+  }));
+}
+
 // ---------- who is pending ----------
 
 export const TRUSTED_METHODS = ['seat', 'id_crosswalk', 'manual'];

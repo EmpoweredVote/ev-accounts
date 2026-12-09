@@ -20,7 +20,8 @@
  * legiscan-supplement.ts on an `openstates+legiscan` session (add-only; one run covers every linked person) or
  * legiscan-disk-import.ts --only-people on a disk-loaded session, each with the flags its own load used. An Open States
  * fill for a person the session already holds from LegiScan gets --no-votes. Refused (printed, never run): Open States
- * loads on MD 2020-2024 (old dates) and SD (needs the routes file). Stops at the first loader that fails.
+ * loads on MD 2020-2024 (old dates) and SD (needs the routes file). A failed session (each is one transaction, rolled
+ * back) skips that session's later step; the others go on.
  *
  * Reads: the id map by id_value; votes by politician_id; bills and cosponsors by sponsor / politician (all indexed).
  */
@@ -63,12 +64,18 @@ async function main(argv: string[]): Promise<number> {
   for (const c of commands) console.log(`  npx tsx ${c.args.join(' ')}`);
   if (argv.includes('--print')) return 0;
   fs.mkdirSync(outDir, { recursive: true });
+  // Each loader run is its own transaction. A failed session skips that session's later step (the LegiScan step after
+  // Open States), and the other sessions go on; the exit code is 1 if anything failed or was refused.
+  const failed = new Set<string>();
   for (const c of commands) {
+    const key = `${c.state}|${c.session}`;
+    if (failed.has(key)) { console.log(`\n=== ${c.state} ${c.session} ${c.loader}: SKIPPED (an earlier step of this session failed)`); continue; }
     console.log(`\n=== ${c.state} ${c.session} ${c.loader}`);
     const r = spawnSync('npx', ['tsx', ...c.args], { stdio: 'inherit', cwd: path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..') });
-    if (r.status !== 0) { console.error(`stopped: ${c.loader} ${c.state} ${c.session} exited ${r.status}`); return 1; }
+    if (r.status !== 0) { console.error(`FAILED: ${c.loader} ${c.state} ${c.session} exited ${r.status}`); failed.add(key); }
   }
-  return refused.length ? 1 : 0;
+  if (failed.size) console.error(`\n${failed.size} session(s) failed: ${[...failed].join(', ')}`);
+  return refused.length || failed.size ? 1 : 0;
 }
 
 main(process.argv.slice(2)).then((c) => process.exit(c), (e) => { console.error(e); process.exit(1); });
