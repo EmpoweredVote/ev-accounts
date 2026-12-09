@@ -176,7 +176,7 @@ describe('corrections from the official roll call', () => {
   it("sets a held member's position and the roll call's tally to the official values", () => {
     const p = run([fix({}), fix({ kind: 'tally', peopleId: null, legiscanVote: '', officialVote: '', officialYea: 69, officialNay: 28 })]);
     expect(p.votes.map((v) => [v.politicianId, v.position, v.yeaCount, v.nayCount])).toEqual([['pol-1', 'yea', 69, 28], ['pol-2', 'yea', 69, 28]]);
-    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, notABillDropped: 0 });
+    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, notABillDropped: 0, wrongBillDropped: 0 });
   });
 
   it('checks a correction for a member we do not hold against the dataset, and writes no row', () => {
@@ -209,6 +209,34 @@ describe('corrections from the official roll call', () => {
     expect(p.corrected).toMatchObject({ notABillDropped: 1 });
     expect(() => runV([nab('HB1002')])).toThrow(/HB1002.*roll call/);
     expect(() => runV([nab('HB9999')])).toThrow(/match nothing.*HB9999/);
+  });
+
+  it('drops a wrong_bill roll call whole: the official journal shows it is another bill\'s vote (TX Senate 2019 HB 548)', () => {
+    const wb = (o: Partial<Correction> = {}) => fix({ kind: 'wrong_bill', peopleId: null, legiscanVote: '', officialVote: '', date: '2017-02-27', ...o });
+    expect(run([]).votes.filter((v) => v.externalVoteId === 'legiscan-500')).toHaveLength(2);
+    const p = run([wb()]);
+    expect(p.votes.filter((v) => v.externalVoteId === 'legiscan-500')).toEqual([]);
+    expect(p.corrected).toMatchObject({ wrongBillDropped: 1 });
+    expect(p.wrongBill).toEqual(['legiscan-500']);
+    expect(run([]).wrongBill).toEqual([]);
+  });
+
+  it('refuses a wrong_bill row the dataset no longer holds: another bill, another date, or no such roll call', () => {
+    const wb = (o: Partial<Correction> = {}) => fix({ kind: 'wrong_bill', peopleId: null, legiscanVote: '', officialVote: '', date: '2017-02-27', ...o });
+    expect(() => run([wb({ billNumber: 'HB1002' })])).toThrow(/wrong_bill 500.*HB1001.*stale/);
+    expect(() => run([wb({ date: '2017-02-28' })])).toThrow(/wrong_bill 500.*2017-02-27.*stale/);
+    expect(() => run([wb({ rollCallId: 777 })])).toThrow(/match nothing.*wrong_bill 777/);
+  });
+
+  it('parses a wrong_bill row: roll call, bill and date, no people or votes', () => {
+    const head = 'kind\tlegiscan_session_id\troll_call_id\tbill\tdate\tpeople_id\tmember\tlegiscan_vote\tofficial_vote\tofficial_label\tofficial_yea\tofficial_nay\tofficial_url';
+    const ok = `${head}\nwrong_bill\t1611\t871863\tHB548\t2019-05-20\t\t\t\t\tjournal: 31-0 (three day), 31-0 (third reading); LegiScan 29-2 is another bill's\t\t\thttps://journals.senate.texas.gov/SJRNL/86R/HTML/86RSJ05-20-F1.HTM\n`;
+    expect(parseCorrections(ok).map((c) => [c.kind, c.rollCallId, c.billNumber, c.date, c.peopleId])).toEqual([['wrong_bill', 871863, 'HB548', '2019-05-20', null]]);
+    expect(() => parseCorrections(ok.replace('\t2019-05-20\t', '\t\t'))).toThrow(/wrong_bill/);
+    expect(() => parseCorrections(ok.replace('\tHB548\t', '\t\t'))).toThrow(/wrong_bill/);
+    expect(() => parseCorrections(ok.replace('2019-05-20\t\t', '2019-05-20\t5\t'))).toThrow(/wrong_bill/);
+    expect(() => parseCorrections(ok.replace('\t\t\thttps', '\t29\t2\thttps'))).toThrow(/wrong_bill/);
+    expect(() => parseCorrections(ok + ok.split('\n')[1] + '\n')).toThrow(/twice/);
   });
 
   it('parses a not_a_bill row: the bill column, no roll call, people or votes', () => {

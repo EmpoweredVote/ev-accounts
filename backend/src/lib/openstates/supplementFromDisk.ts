@@ -96,6 +96,10 @@ export interface SupplementInput {
   lsListed?: ReadonlyMap<string, number>;
   /** CONTROL ONLY: rules switched off, to watch the control fail. Never set on a real run (the script refuses --apply). */
   disable?: ReadonlySet<SupplementRule>;
+  /** Roll calls legiscan-corrections.tsv marks `wrong_bill` (planDiskSession's `wrongBill`): dropped from the plan, so their
+   *  stored rows (written before the correction) are listed apart as `storedLsWrongBill`, left for a keyed clean-up, and do not
+   *  make --apply refuse. */
+  wrongBill?: ReadonlySet<string>;
 }
 
 export interface VoteAdd { vote: VotePlan; billRef: { storedBillId: string } | { newBill: string } }
@@ -113,6 +117,8 @@ export interface SupplementPlan {
   disagreements: SupplementDisagreement[];
   /** Stored LegiScan rows no candidate names (an earlier run wrote them; the dataset or the id map changed since). */
   storedLsNotPlanned: string[];
+  /** Stored LegiScan rows of `wrong_bill` roll calls (`roll call|politician`): known wrong, left for the clean-up. */
+  storedLsWrongBill: string[];
   counts: {
     lsBills: number; lsVotes: number; lsRollCalls: number; baseRollCalls: number;
     byDecision: Record<RollCallDecision, number>; refusedVotes: number;
@@ -310,12 +316,15 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     voteAdds.push({ vote: v, billRef: billRow.get(v.billExternalId)! });
     if (d.decision === 'supplement') addsOnPaired++;
   }
-  const storedLsNotPlanned = [...storedLsKeys].filter((k) => !candKeys.has(k));
+  const wrongBill = inp.wrongBill ?? new Set<string>();
+  const isWrongBill = (k: string) => wrongBill.has(k.slice(0, k.lastIndexOf('|')));
+  const storedLsNotPlanned = [...storedLsKeys].filter((k) => !candKeys.has(k) && !isWrongBill(k));
+  const storedLsWrongBill = [...storedLsKeys].filter((k) => !candKeys.has(k) && isWrongBill(k)).sort();
 
   const byDecision = { write: 0, supplement: 0, listed_copy: 0, no_date: 0, ls_twin: 0, os_loose: 0, os_near: 0, os_disagree: 0, prior_session: 0 } as Record<RollCallDecision, number>;
   for (const d of decisions.values()) byDecision[d.decision]++;
   return {
-    newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned,
+    newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned, storedLsWrongBill,
     counts: {
       lsBills: inp.lsBills.length, lsVotes: inp.lsVotes.length, lsRollCalls: lsAll.size, baseRollCalls: baseRc.size, byDecision, refusedVotes,
       osHolds, held, carryRepeat, adds: voteAdds.length, addsOnPaired, addsWhole: voteAdds.length - addsOnPaired, pairedCollisionGroups: pairing.collisionGroups,
