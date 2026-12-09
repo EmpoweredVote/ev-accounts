@@ -464,6 +464,17 @@ refuses, no swap.** No LegiScan API call and no counted download.
   `os_loose` (the merge's loose passes) and `os_near` (an unpaired stored roll call of the same bill within 3 days) refuse,
   because the merge would have held the Open States roll call back and here it is already stored; otherwise the roll call
   is written whole. A row the session already holds, and a carry-over repeat (Hawaii), is not written.
+- **Stored totals unknown** (`--stored-totals-unknown`, opt-in; combined follow-ups run, 2026-12-08, task 9x KY). The
+  Open States dump gives no counts for Kentucky 2020RS–2024RS and the 2021 and 2022 specials, so every stored roll call
+  there is 0-0 although its members voted, and the exact pass can pair none of them. With the flag, such a roll call
+  (`totalsUnknown`) is paired first on its members (`rollCallPairing.ts` `pairUnknownTotals`): same bill, date and chamber;
+  no member held by both sides differs; LegiScan holds at least half its members; its yeas and nays fit inside LegiScan's
+  totals; its members LegiScan does not hold fit among the members LegiScan's vote file lists with no trusted id; and the
+  match is unique both ways in its same-day group (else `ambiguous`, refused — a refusal only delays a gain). The pair is
+  then an exact pair for every rule above. Control: `overlap-check.ts --zero-os-totals` on KY 2026RS (Open States totals
+  set to 0-0) reproduced 855 of the 886 exact pairs, none paired differently, 31 refused as ambiguous; swapping members
+  between same-bill roll calls fails it, swapping across bills is refused. It also refused the 450 House roll calls on which
+  the 2026RS dump files six senators of House members' surnames, which the exact pass had paired by totals.
 - **Storage** is the merge's for a kept LegiScan vote: `source = 'legiscan'`, external_vote_id `legiscan-<roll_call_id>`,
   LegiScan's question, date, totals and result, on the session's bill row. On a paired roll call the members Open States
   holds keep their Open States rows and the members it lacks get LegiScan rows; one row per member, never two.
