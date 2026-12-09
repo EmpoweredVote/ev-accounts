@@ -1,5 +1,6 @@
 -- CA_0696_va_2023_legiscan_copy_rows.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2, A6).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; DELETE=200) under Chris's blanket yes (follow-ups run 2).
 --
 -- =====================================================================================================================
 -- CA_0696: delete 200 LegiScan member votes in VA 2023 Regular Session that repeat the same member's vote on LegiScan's record of the same LIS vote
