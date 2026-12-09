@@ -119,7 +119,8 @@
     "banners:import": "node --import ./scripts/lib/main-checkout-fallback.mjs --import tsx scripts/county-banners/import-state.ts",
     "check:user-agents": "node scripts/check-user-agent-privacy.mjs",
     "check:geo-overlap-store": "tsx scripts/check-geo-overlap-store.mjs",
-    "check:geo-overlap-store:selftest": "tsx scripts/check-geo-overlap-store.mjs --selftest"
+    "check:geo-overlap-store:selftest": "tsx scripts/check-geo-overlap-store.mjs --selftest",
+    "banners:rechoose": "node --import ./scripts/lib/main-checkout-fallback.mjs --import tsx scripts/county-banners/rechoose.ts"
   },
   "overrides": {
     "qs": "^6.17.1",
