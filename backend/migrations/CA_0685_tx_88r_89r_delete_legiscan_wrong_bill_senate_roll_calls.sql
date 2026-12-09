@@ -1,6 +1,7 @@
 -- CA_0685_tx_88r_89r_delete_legiscan_wrong_bill_senate_roll_calls.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2,
 -- worker A1).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; DELETE 2,865 + 5,745) under Chris's blanket yes (follow-ups run 2).
 --
 -- =============================================================================
 -- CA_0685: TX 88R (LegiScan 2003) and 89R (2160) — delete the 8,610 stored LegiScan member votes of 392 Senate roll calls that
