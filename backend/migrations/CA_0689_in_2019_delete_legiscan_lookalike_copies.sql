@@ -1,6 +1,7 @@
 -- CA_0689_in_2019_delete_legiscan_lookalike_copies.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2,
 -- worker B4).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; DELETE=60) under Chris's blanket yes (follow-ups run 2).
 --
 -- =============================================================================
 -- CA_0689: IN 2019 (LegiScan 1631) — delete the 60 member votes of two LegiScan roll calls that copy another roll call:
