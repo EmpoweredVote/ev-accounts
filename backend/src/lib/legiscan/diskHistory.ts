@@ -114,15 +114,18 @@ export function diskSessionName(state: string, entry: Pick<DatasetListEntry, 'ye
  * bill's tally and named nays under this bill, while the journal shows a different vote for it) — the roll call is dropped whole,
  * written for nobody. The row names the dataset's bill and date, and planning throws if the dataset no longer files the roll call
  * under them (stale). The ids are returned (`wrongBill`) so a caller can tell stored rows of these roll calls from other strays.
+ * `date`: the official date of a roll call the dataset leaves undated (MO 2024: LegiScan dates every House roll call 0000-00-00;
+ * the House Journal day whose roll call lists every member the same way). The `date` column is the OFFICIAL date. Only fills a
+ * missing date: planning throws if the dataset dates the roll call (stale) or files it under another bill.
  */
 export interface Correction {
-  kind: 'member' | 'tally' | 'wrong_person' | 'not_a_bill' | 'wrong_bill';
+  kind: 'member' | 'tally' | 'wrong_person' | 'not_a_bill' | 'wrong_bill' | 'date';
   sessionId: number;
   /** 0 for not_a_bill. */
   rollCallId: number;
   /** The dataset's bill number (the `bill` column); the key of a not_a_bill row. */
   billNumber: string;
-  /** The dataset's date of the roll call (the `date` column); checked for a wrong_bill row. */
+  /** wrong_bill: the dataset's date of the roll call, checked. date: the official date the undated roll call gets. */
   date?: string;
   peopleId: number | null;
   /** What the dataset says (vote_text), checked before the correction is applied. */
@@ -148,7 +151,8 @@ export function parseCorrections(text: string): Correction[] {
     if (f.length !== CORRECTION_HEADER.length) throw new Error(`${where}: ${f.length} fields`);
     const [kind, sid, rc, bill, , pid, , lsVote, offVote, , yea, nay, url] = f.map((x) => x.trim());
     const date = f[4].trim();
-    if (kind !== 'member' && kind !== 'tally' && kind !== 'wrong_person' && kind !== 'not_a_bill' && kind !== 'wrong_bill') throw new Error(`${where}: kind ${kind}`);
+    if (kind !== 'member' && kind !== 'tally' && kind !== 'wrong_person' && kind !== 'not_a_bill' && kind !== 'wrong_bill' && kind !== 'date') throw new Error(`${where}: kind ${kind}`);
+    if (kind === 'date' && (!bill || !/^\d{4}-\d{2}-\d{2}$/.test(date) || date.startsWith('0000') || pid || lsVote || offVote || yea || nay)) throw new Error(`${where}: date row needs the roll call, bill and the official date, and no people_id or votes`);
     if (kind === 'wrong_bill' && (!bill || !/^\d{4}-\d{2}-\d{2}$/.test(date) || pid || lsVote || offVote || yea || nay)) throw new Error(`${where}: wrong_bill row needs the roll call, bill and date, and no people_id or votes`);
     if (kind === 'not_a_bill' && (rc || !bill || pid || lsVote || offVote || yea || nay)) throw new Error(`${where}: not_a_bill row needs the bill column and no roll call, people_id or votes`);
     if (!/^\d+$/.test(sid) || (kind !== 'not_a_bill' && !/^\d+$/.test(rc))) throw new Error(`${where}: session or roll call id`);
@@ -211,6 +215,8 @@ export interface CorrectionCounts {
   notABillDropped: number;
   /** Dataset roll calls dropped whole by a wrong_bill correction. */
   wrongBillDropped: number;
+  /** Undated dataset roll calls given their official date by a date correction. */
+  datesApplied: number;
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -235,9 +241,10 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   const wrongFix = new Map(corrections.filter((c) => c.kind === 'wrong_person').map((c) => [`${c.rollCallId}|${c.peopleId}`, c]));
   const notABill = new Map(corrections.filter((c) => c.kind === 'not_a_bill').map((c) => [c.billNumber, c]));
   const wrongBill = new Map(corrections.filter((c) => c.kind === 'wrong_bill').map((c) => [c.rollCallId, c]));
+  const dateFix = new Map(corrections.filter((c) => c.kind === 'date').map((c) => [c.rollCallId, c]));
   const wrongBillIds: string[] = [];
   const usedFix = new Set<Correction>();
-  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0, notABillDropped: 0, wrongBillDropped: 0 };
+  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0, wrongPersonDropped: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0 };
   if (entry.session_id !== ds.sessionId) throw new Error(`list entry is session ${entry.session_id}, folder is ${ds.sessionId}`);
   if (entry.dataset_hash !== ds.hash) throw new Error(`${state}-${ds.sessionId}: folder hash ${ds.hash} is not the listed hash ${entry.dataset_hash}`);
 
@@ -259,6 +266,15 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   for (const f of ds.voteFiles) {
     const rc = readJson(f).roll_call ?? readJson(f);
     if (rc?.roll_call_id) rollCalls.set(Number(rc.roll_call_id), rc);
+  }
+  // date corrections: give an undated roll call its official date before anything keys on the date (look-alike groups, the
+  // supplement's rules). The bill is checked where the bill files are read.
+  for (const [rcId, dc] of dateFix) {
+    const rc = rollCalls.get(rcId);
+    if (!rc) continue; // reported below as matching nothing
+    const have = String(rc.date ?? '');
+    if (have && !have.startsWith('0000')) throw new Error(`correction date ${rcId}: the dataset already dated ${have}; the corrections file is stale`);
+    rc.date = dc.date;
   }
 
   // Look-alike groups: one bill, date, chamber, totals and question ("RC #" aside), each with a voter. A roll call with
@@ -337,6 +353,14 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
       seenStubs.add(rcId);
       usedRollCalls.add(rcId);
       if (Number(rc.bill_id) !== Number(bill.bill_id)) { counts.rollCallsOtherSession++; continue; }
+      const dc = dateFix.get(rcId);
+      if (dc) {
+        if (dc.billNumber !== String(bill.bill_number ?? '')) {
+          throw new Error(`correction date ${rcId}: the dataset files it under ${bill.bill_number}, the corrections file says ${dc.billNumber}; the file is stale`);
+        }
+        usedFix.add(dc);
+        corrected.datesApplied++;
+      }
       const wb = wrongBill.get(rcId);
       if (wb) {
         if (wb.billNumber !== String(bill.bill_number ?? '') || wb.date !== String(rc.date ?? '')) {
@@ -393,7 +417,7 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   }
   const unused = corrections.filter((c) => !usedFix.has(c));
   if (unused.length) {
-    throw new Error(`${unused.length} correction(s) match nothing in the dataset (first: ${unused[0].kind} ${unused[0].kind === 'not_a_bill' ? unused[0].billNumber : unused[0].kind === 'wrong_bill' ? unused[0].rollCallId : `${unused[0].rollCallId}/${unused[0].peopleId ?? '-'}`})`);
+    throw new Error(`${unused.length} correction(s) match nothing in the dataset (first: ${unused[0].kind} ${unused[0].kind === 'not_a_bill' ? unused[0].billNumber : unused[0].kind === 'wrong_bill' || unused[0].kind === 'date' ? unused[0].rollCallId : `${unused[0].rollCallId}/${unused[0].peopleId ?? '-'}`})`);
   }
   counts.rollCallsNoBill = [...rollCalls.keys()].filter((id) => !usedRollCalls.has(id)).length;
   counts.rollCalls = rollCallsWithRows.size;
