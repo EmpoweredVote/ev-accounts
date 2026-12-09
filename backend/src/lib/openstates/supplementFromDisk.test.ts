@@ -178,6 +178,52 @@ describe('planSupplement: roll calls', () => {
     expect(off.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/1' });
   });
 
+  describe('storedTotalsUnknown (KY 2020RS-2024RS: every stored Open States roll call is 0-0)', () => {
+    const zero = { yeaCount: 0, nayCount: 0 };
+    const inp = (o: Partial<SupplementInput> = {}) => base({
+      state: 'KY', storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],
+      storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', zero), sVote('ocd-vote/1', 'b1', 'B', 'nay', zero)],
+      lsVotes: [lsVote('100', '9', 'HB1', 'A', 'yea', { yeaCount: 2, nayCount: 1 }), lsVote('100', '9', 'HB1', 'B', 'nay', { yeaCount: 2, nayCount: 1 }),
+        lsVote('100', '9', 'HB1', 'C', 'yea', { yeaCount: 2, nayCount: 1 })],
+      ...o,
+    });
+
+    it('without the flag a 0-0 stored roll call refuses LegiScan\'s (os_loose), as before', () => {
+      const p = planSupplement(inp());
+      expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'os_loose', against: 'ocd-vote/1' });
+      expect(keys(p)).toEqual([]);
+    });
+
+    it('with the flag pairs it on agreeing members and writes only the member Open States lacks', () => {
+      const p = planSupplement(inp({ storedTotalsUnknown: true }));
+      expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/1', by: 'members' });
+      expect(keys(p)).toEqual(['legiscan-100|C']);
+      expect(p.counts.pairedByMembers).toBe(1);
+      expect(p.counts.osHolds).toBe(2);
+    });
+
+    it('with the flag still refuses on one member disagreement (os_loose, nothing written)', () => {
+      const p = planSupplement(inp({ storedTotalsUnknown: true, storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', zero), sVote('ocd-vote/1', 'b1', 'B', 'yea', zero)] }));
+      expect(p.rollCalls.get('legiscan-100')?.decision).toBe('os_loose');
+      expect(keys(p)).toEqual([]);
+    });
+
+    it('with the flag a stored roll call with real totals still goes through the exact pass only', () => {
+      const p = planSupplement(inp({ storedTotalsUnknown: true, storedVotes: [sVote('ocd-vote/1', 'b1', 'A', 'yea', { yeaCount: 9, nayCount: 1 }), sVote('ocd-vote/1', 'b1', 'B', 'nay', { yeaCount: 9, nayCount: 1 })] }));
+      expect(p.rollCalls.get('legiscan-100')?.decision).toBe('os_loose');
+      expect(p.counts.pairedByMembers).toBe(0);
+    });
+
+    it('with the flag uses lsListed: a stored voter LegiScan lists with no trusted id fits only within that slack', () => {
+      const three = [sVote('ocd-vote/1', 'b1', 'A', 'yea', zero), sVote('ocd-vote/1', 'b1', 'B', 'nay', zero), sVote('ocd-vote/1', 'b1', 'D', 'yea', zero)];
+      const ls = (y: number) => ['A', 'B', 'C'].map((pid, i) => lsVote('100', '9', 'HB1', pid, i === 1 ? 'nay' : 'yea', { yeaCount: y, nayCount: 1 }));
+      expect(planSupplement(inp({ storedTotalsUnknown: true, storedVotes: three, lsVotes: ls(3) })).rollCalls.get('legiscan-100')?.decision).toBe('os_loose');
+      const p = planSupplement(inp({ storedTotalsUnknown: true, storedVotes: three, lsVotes: ls(3), lsListed: new Map([['legiscan-100', 4]]) }));
+      expect(p.rollCalls.get('legiscan-100')?.decision).toBe('supplement');
+      expect(keys(p)).toEqual(['legiscan-100|C']);
+    });
+  });
+
   it('writes a roll call whole when Open States holds none on its bill within 3 days', () => {
     const p = planSupplement(base({
       storedBills: [sBill('b1', 'HB 1')], lsBills: [lsBill('9', 'HB1')],

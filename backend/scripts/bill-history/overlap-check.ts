@@ -16,6 +16,13 @@
  *   --legiscan-emit     read the LegiScan side from the folder legiscan-disk-import.ts --emit wrote
  *                       (<legiscan session id>.bills.jsonl, .votes.jsonl) instead of the database: for a session not yet
  *                       loaded (task 4.IN-b). Then the database is not read at all.
+ *   --zero-os-totals    control for the supplement's --stored-totals-unknown rule (rollCallPairing.ts pairUnknownTotals):
+ *                       after the usual pairing, set every Open States roll call's totals to 0-0, pair again on members,
+ *                       and print how many of the exact pairs it reproduces, pairs differently, adds, or refuses (by reason).
+ *                       With --legiscan-dataset, the members each LegiScan roll call lists are read from its vote file.
+ *                       Exit 1 on any pair the exact pass did not make (paired differently, or paired where it made
+ *                       none) or on no pair at all; an exact pair refused (ambiguous) is counted, not a failure. Watch it
+ *                       fail with a tampered --votes file.
  *   --no-chamber        pair without the chamber (bill, date and totals only), for sessions where Open States records
  *                       no chamber on its roll calls (IN 2017 and 2018). Measured, not assumed: the run prints how many
  *                       Open States roll calls lack a chamber, and key collisions are reported as usual.
@@ -41,7 +48,7 @@ import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { billKey as sharedBillKey } from '../../src/lib/legiscanSeatCheck.js';
 import { aliasNumber } from '../../src/lib/openstates/mergeHeld.js';
 import type { BillPlan, VotePlan } from '../../src/lib/openstates/billHistory.js';
-import { coarse, groupRollCalls as group, pairRollCalls, type Chamber, type PairPass, type RollCall } from '../../src/lib/openstates/rollCallPairing.js';
+import { coarse, groupRollCalls as group, pairRollCalls, pairUnknownTotals, type Chamber, type PairPass, type RollCall } from '../../src/lib/openstates/rollCallPairing.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
@@ -144,6 +151,33 @@ const freeOs = pairing.freeA;
 const freeLs = pairing.freeB;
 const collisionGroups = pairing.collisionGroups;
 
+// --- Control for the supplement's --stored-totals-unknown rule: the exact pairs must come back from members alone.
+let zeroControlFailed = false;
+if (argv.includes('--zero-os-totals')) {
+  const exact = new Map(pairing.pairs.filter((p) => p.pass === 'exact').map((p) => [p.a.id, p.b.id]));
+  const zeroed = new Map([...osRc].map(([id, r]) => [id, { ...r, yea: 0, nay: 0 }]));
+  const listed = new Map<string, number>();
+  if (lsDataset) for (const id of lsRc.keys()) {
+    const f = path.join(lsDataset, 'vote', `${id.replace(/^legiscan-/, '')}.json`);
+    if (fs.existsSync(f)) { const v = JSON.parse(fs.readFileSync(f, 'utf8')).roll_call?.votes; if (Array.isArray(v)) listed.set(id, v.length); }
+  }
+  const u = pairUnknownTotals(zeroed, lsRc, { ignoreChamber: noChamber, listed });
+  const got = new Map(u.pairs.map((p) => [p.a.id, p.b.id]));
+  const reproduced = [...exact].filter(([a, b]) => got.get(a) === b).length;
+  const differently = [...exact].filter(([a, b]) => got.has(a) && got.get(a) !== b);
+  const extra = [...got.keys()].filter((a) => !exact.has(a));
+  const reasons: Record<string, number> = {};
+  for (const [a, r] of u.refused) if (exact.has(a)) reasons[r] = (reasons[r] ?? 0) + 1;
+  // A refusal only delays a gain (same-day roll calls whose members cannot tell them apart); a pair the exact pass did
+  // not make is a wrong write. So: fails on any pair made differently or where the exact pass made none, or on no pair at all.
+  zeroControlFailed = reproduced === 0 || differently.length > 0 || extra.length > 0;
+  console.log(`ZERO-TOTALS CONTROL: Open States totals set to 0-0 (${zeroed.size} roll calls; LegiScan listed counts from the dataset ${listed.size} of ${lsRc.size})`);
+  console.log(`  exact pairs ${exact.size} · paired again on members ${u.pairs.length} · reproduced ${reproduced} · paired differently ${differently.length} · paired where the exact pass did not ${extra.length} · exact pairs refused ${JSON.stringify(reasons)}`);
+  for (const [a, b] of differently.slice(0, 10)) console.log(`    differently ${a}: exact ${b}, members ${got.get(a)}`);
+  for (const a of extra.slice(0, 10)) console.log(`    extra ${a} = ${got.get(a)}`);
+  console.log(`  ZERO-TOTALS CONTROL ${zeroControlFailed ? 'FAILED' : 'PASSED'}`);
+}
+
 // --- Member votes on paired roll calls.
 interface Disagreement { politicianId: string; bill: string; date: string | null; chamber: Chamber; osVote: string; lsVote: string; osRollCall: string; lsRollCall: string; pass: Pair['pass'] }
 const disagreeList: Disagreement[] = [];
@@ -235,3 +269,4 @@ if (out) {
   }, null, 1));
   console.log(`\nwrote ${out}`);
 }
+if (zeroControlFailed) process.exitCode = 1;
