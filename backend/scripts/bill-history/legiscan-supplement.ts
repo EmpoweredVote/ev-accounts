@@ -378,7 +378,7 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
   const rows = supplementRows(plan, randomUUID);
   const refused = [...plan.rollCalls].filter(([, d]) => d.decision !== 'write' && d.decision !== 'supplement').map(([id, d]) => ({ id, ...d }));
   const report = {
-    state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, pairedOnly, foldedFrom: foldedFrom ?? null, storedTotalsUnknown: totalsUnknown, before, counts: c,
+    state, identifier, legiscanSession: lsId, sessionId, datasetHash: ds.hash, mode: apply ? 'apply' : 'dry-run', ignoreChamber, pairedOnly, carryOver: carryFlag, foldedFrom: foldedFrom ?? null, storedTotalsUnknown: totalsUnknown, before, counts: c,
     pairedByMembers: [...plan.rollCalls].filter(([, d]) => d.by === 'members').map(([id, d]) => ({ legiscan: id, stored: d.against })),
     bills: { legiscan: c.lsBills, matched: plan.matchedBills, new: plan.newBills.length }, refusedBills: plan.refusedBills, sponsorDiffers: plan.sponsorDiffers, fillRefused: plan.sponsors.fillRefused,
     wholeRollCalls: [...plan.rollCalls].filter(([, d]) => d.decision === 'write').map(([id]) => id).sort(),

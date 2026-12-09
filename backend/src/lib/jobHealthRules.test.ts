@@ -332,6 +332,7 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
     'name_rows:legiscan': 247,
     'name_rows:legistar': 5,
     'name_rows:onboard': 9,
+    skipped_votes_not_loaded: 0,
   };
   const examples = { people_two_ids_one_type: ['Mike Thompson (legiscan 21512, 24862)'] };
   const run = (finishedAt: Date, counts: Record<string, number> | null, ex: Record<string, string[]> = examples) =>
@@ -355,6 +356,7 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
     ['congress_no_bioguide', /sitting members of Congress with no bioguide id rose from 0 to 1/],
     ['name_rows:legiscan', /'legiscan' id rows made by name rose from 247 to 248/],
     ['name_rows:bioguide', /'bioguide' id rows made by name rose from 60 to 61/],
+    ['skipped_votes_not_loaded', /people newly linked whose skipped past votes have not loaded \(action: .*fill-on-add\.ts.*\) rose from 0 to 1/],
   ])('flags a rise in %s', (key, what) => {
     const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, [key]: standing[key] + 1 }), last] });
     expect(problems).toHaveLength(1);
