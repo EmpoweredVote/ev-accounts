@@ -640,6 +640,17 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
 - **Seats (2026-12-09).** A holder roll call of unknown chamber whose yeas and nays exceed the supplement chamber's seats
   (`CHAMBER_SEATS`, Texas only so far) is not a possible copy: the 85th Regular's LegiScan House questions name no chamber,
   and without this every House vote near a Senate Journal vote on the same bill stopped the gate (92 of 2,539).
+- **Alaska House and Senate Journals (follow-ups run 2, 2026-12-09; Chris's ruling on 9x AK 34 item B).** In the 34th
+  Legislature (2025-2026, LegiScan 2171, LegiScan-held) LegiScan holds as many roll calls per bill and day as the Journal, but
+  some slots repeat a neighbouring vote, so the vote that belongs there is missing. Those roll calls come from the Journal
+  (`scripts/bill-history/ak-journal.ts`, parser `src/lib/openstates/akJournal.ts`) as `ak-legislature` fills. The reader reads
+  saved Journal windows (the bill's part of one day), asserts every member list against its printed total, and reads a name
+  only as the one label of `data/bill-history/ak-journal-labels.tsv` seated in that chamber that day (seat dates; Rep. Frier
+  was printed "Burke" in 2025; plain "Nelson" is David Nelson until Garret Nelson's oath on 2025-12-30). Two rules the gate
+  needed: (1) party-line amendment votes share tally and members, so for Alaska the pairing ranks a holder roll call with the
+  same caption first (`CAPTION_KEY_STATES`; without it a fill would carry the twin amendment's caption); (2) a roll call whose
+  caption names no bill (a motion to adjourn LegiScan files under a bill) is `pairOnly`: paired and compared, never filled.
+  Every LegiScan holder roll call within 3 days of a fill was read on the Journal too, so the near check pairs it.
 - The values already in use stay as they are: `legiscan`, `house-clerk`, `voteview` and others. No
   CHECK constraint lists the values. Code that filters by source names the values it reads.
 

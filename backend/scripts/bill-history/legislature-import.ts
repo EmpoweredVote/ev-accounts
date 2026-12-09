@@ -185,7 +185,7 @@ function report(p: LegislaturePlan, fetchedAt: string, holderNoChamber: number):
   for (const r of p.labels.refusedList) console.log(`    refused ${r.chamber} "${r.label}" -> ${r.person ?? '(no link)'} [${r.kind ?? '-'}]: ${r.reason}, ${r.votes} votes`);
   console.log(`  member votes not usable: ${Object.entries(p.skipped).map(([k, v]) => `${k} ${n(v)}`).join(' · ') || 'none'}`);
   const pr = p.pairing;
-  console.log(`  holder roll calls ${n(pr.holderRollCalls)}${holderNoChamber ? ` (${n(holderNoChamber)} with no chamber)` : ''} · paired ${n(pr.paired)} (exact ${n(pr.byPass.exact)}, date differs ${n(pr.byPass.date_differs)}, totals differ ${n(pr.byPass.totals_differ)}; key collisions ${pr.collisionGroups}) · supplement only ${n(pr.supplementOnly)} · holder only ${n(pr.holderOnly)}`);
+  console.log(`  holder roll calls ${n(pr.holderRollCalls)}${holderNoChamber ? ` (${n(holderNoChamber)} with no chamber)` : ''} · paired ${n(pr.paired)} (${pr.byPass.core ? `caption ${n(pr.byPass.core)}, ` : ''}exact ${n(pr.byPass.exact)}, date differs ${n(pr.byPass.date_differs)}, totals differ ${n(pr.byPass.totals_differ)}; key collisions ${pr.collisionGroups}) · supplement only ${n(pr.supplementOnly)} · holder only ${n(pr.holderOnly)}`);
   const g = p.gate;
   console.log(`\nGATE: member votes compared ${n(g.compared)} · findings ${g.findings.length} (open ${g.findings.filter((f) => f.status === 'open').length}, settled ${g.findings.filter((f) => f.status === 'settled').length}, reader wrong ${g.findings.filter((f) => f.status === 'reader_wrong').length}) · settled rows unused ${g.settledUnused.length} · presence not checkable ${n(g.uncheckablePresence)} → ${g.ok ? 'PASS' : 'STOP'}`);
   for (const f of g.findings.slice(0, 40)) console.log(`    [${f.status}] ${f.kind} ${f.bill} ${f.date} ${f.label ?? ''} ${f.politicianId ?? ''}: supplement ${f.supplementValue}, holder ${f.holderValue} (${f.rollCall} / ${f.holderRollCall})`);
@@ -193,7 +193,7 @@ function report(p: LegislaturePlan, fetchedAt: string, holderNoChamber: number):
   for (const s of g.settledUnused) console.log(`    settled row unused (stale): ${s.rollCall} ${s.politicianId} ${s.kind}`);
   const weak = g.labelChecks.filter((c) => c.couldShowWrongLink === 0);
   console.log(`  person check: ${g.labelChecks.length} accepted labels compared with the holder; ${weak.length} of them only on roll calls where every member voted alike (a wrong link could not show); ${g.labelsNeverCompared} accepted labels never compared (the holder has no row for the person)`);
-  console.log(`\nFILL (${source}): roll calls ${n(p.fill.rollCalls)} · member votes ${n(p.fill.votes.length)} · roll calls with no held voter ${n(p.fill.rollCallsNoHeldVoter)}`);
+  console.log(`\nFILL (${source}): roll calls ${n(p.fill.rollCalls)} · member votes ${n(p.fill.votes.length)} · roll calls with no held voter ${n(p.fill.rollCallsNoHeldVoter)}${p.fill.pairOnlyUnpaired ? ` · pair-only roll calls the holder lacks (not filled) ${n(p.fill.pairOnlyUnpaired)}` : ''}`);
   for (const l of p.fill.listed.slice(0, 15)) console.log(`    ${l.bill} ${l.date} ${l.chamber} ${l.yea}-${l.nay}: ${l.heldVoters} held voters  ${l.rollCall}`);
   if (p.fill.listed.length > 15) console.log(`    … ${n(p.fill.listed.length - 15)} more (see --json)`);
   for (const b of p.refusedBills) console.log(`  refused bill ${b.bill}: ${b.rollCalls} roll call(s), ${b.why}`);
