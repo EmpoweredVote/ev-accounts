@@ -17,6 +17,12 @@
  *     weekly importer pairs new people by seat and writes the row itself. Here a person with no trusted row is
  *     skipped and reported, and a reviewed migration adds the row.
  *   - A roll call with no date keeps a null date (the importer writes today's date).
+ *   - Look-alike roll calls (ADR 0010 "One roll call listed twice by one source"): two or more roll calls of one bill with
+ *     one date, chamber, totals and question (its "RC #" aside) and at least one voter each. A copy listed in
+ *     roll-call-copies.tsv is not planned; a group the file has not decided (a pair neither listed real nor resolved by a
+ *     listed copy) is refused whole, listed, never written: LegiScan's TX 85R dataset holds 180 such groups (2026-12-08).
+ *   - `chambers` (optional) plans only the roll calls of those chambers: LegiScan files many TX Senate record votes under
+ *     the wrong bill (Senate Journal check 2026-12-08), while its House roll calls match the House Journal.
  *
  * Antipartisan rule: party fields in LegiScan's people records are never read.
  */
@@ -28,6 +34,8 @@ import {
 } from './helpers.js';
 import { legiscanSubjectRows } from '../recordTopics/sourceSubjects.js';
 import type { BillPlan, SessionCounts, SessionPlan, UnmatchedPerson, VotePlan } from '../openstates/billHistory.js';
+import { questionSansRc } from '../openstates/mergeHeld.js';
+import type { sessionCopies } from '../openstates/rollCallCopies.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
@@ -162,6 +170,23 @@ export interface DiskPlanInput {
   ambiguous?: Set<number>;
   /** Corrections for THIS session. Each must match the dataset and be used, or planning throws. */
   corrections?: Correction[];
+  /** roll-call-copies.tsv decisions for THIS LegiScan session (sessionCopies(..., 'legiscan', String(session_id))). Given:
+   *  listed copies are left out and undecided look-alike groups refused. Absent: every roll call is planned (the supplement
+   *  decides look-alikes itself). */
+  copies?: ReturnType<typeof sessionCopies>;
+  /** Plan only roll calls of these chambers (`lower`, `upper`); others are left out and counted. Default: every chamber. */
+  chambers?: ReadonlySet<string>;
+}
+
+export interface LookalikeCounts {
+  /** Roll calls roll-call-copies.tsv lists as a copy (or partial): not planned. */
+  listedCopies: number;
+  /** Roll calls of look-alike groups the file has not decided: refused whole. */
+  undecidedRollCalls: number;
+  /** Their ids (`legiscan-<roll_call_id>`), sorted. */
+  undecided: string[];
+  /** Roll calls of a chamber not asked for (`chambers`). */
+  chamberLeftOut: number;
 }
 
 export interface CorrectionCounts {
@@ -189,7 +214,7 @@ const emptyCounts = (): SessionCounts => ({
 const chamberOf = (c: unknown): string | null => (c === 'H' || c === 'A' ? 'lower' : c === 'S' ? 'upper' : null);
 
 /** Plan one LegiScan session from its folder. Reads files only. */
-export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected: CorrectionCounts } {
+export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected: CorrectionCounts; lookalike: LookalikeCounts } {
   const { state, dataset: ds, entry, bridge } = input;
   const ambiguous = input.ambiguous ?? new Set<number>();
   const corrections = input.corrections ?? [];
@@ -223,6 +248,27 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
     const rc = readJson(f).roll_call ?? readJson(f);
     if (rc?.roll_call_id) rollCalls.set(Number(rc.roll_call_id), rc);
   }
+
+  // Look-alike groups: one bill, date, chamber, totals and question ("RC #" aside), each with a voter. A roll call with
+  // no voter writes no row, so it is never part of a group (ADR 0010, AZ 2026-12-08).
+  // Only when the caller passes the file's decisions (legiscan-disk-import.ts): legiscan-supplement.ts plans through here too
+  // and applies its own ls_twin rule (supplementFromDisk.ts, with --no-chamber's key), so it passes none and sees every roll call.
+  const copies = input.copies ?? { copies: new Map<string, string>(), partial: new Set<string>(), real: new Set<string>() };
+  const lookalike: LookalikeCounts = { listedCopies: 0, undecidedRollCalls: 0, undecided: [], chamberLeftOut: 0 };
+  const refusedRc = new Set<number>();
+  const byKey = new Map<string, number[]>();
+  for (const [id, rc] of rollCalls) {
+    if (copies.copies.has(`legiscan-${id}`)) continue;
+    if (!(rc.votes ?? []).length) continue;
+    const k = [rc.bill_id, rc.date ?? '', rc.chamber ?? '', Number(rc.yea ?? 0), Number(rc.nay ?? 0), questionSansRc(String(rc.desc ?? ''))].join('|');
+    byKey.set(k, [...(byKey.get(k) ?? []), id]);
+  }
+  for (const ids of input.copies ? byKey.values() : []) {
+    if (ids.length < 2) continue;
+    const open = ids.some((a, i) => ids.slice(i + 1).some((b) => !copies.real.has(`legiscan-${a}|legiscan-${b}`)));
+    if (open) for (const id of ids) refusedRc.add(id);
+  }
+  lookalike.undecided = [...refusedRc].sort((a, b) => a - b).map((id) => `legiscan-${id}`);
 
   const bills: BillPlan[] = [];
   const votes: VotePlan[] = [];
@@ -279,6 +325,9 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
       seenStubs.add(rcId);
       usedRollCalls.add(rcId);
       if (Number(rc.bill_id) !== Number(bill.bill_id)) { counts.rollCallsOtherSession++; continue; }
+      if (copies.copies.has(`legiscan-${rcId}`)) { lookalike.listedCopies++; continue; }
+      if (refusedRc.has(rcId)) { lookalike.undecidedRollCalls++; continue; }
+      if (input.chambers && !input.chambers.has(chamberOf(rc.chamber) ?? '')) { lookalike.chamberLeftOut++; continue; }
       let rows = 0;
       const tally = tallyFix.get(rcId);
       if (tally) { usedFix.add(tally); corrected.talliesApplied++; }
@@ -340,6 +389,7 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
     bills, votes, counts,
     unmatched: [...skipped.values()].sort((a, b) => b.votes + b.sponsorships - (a.votes + a.sponsorships)),
     corrected,
+    lookalike,
   };
 }
 
