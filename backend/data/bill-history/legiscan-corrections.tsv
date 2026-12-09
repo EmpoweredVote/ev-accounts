@@ -44,6 +44,19 @@
 # then "truly agreed to and finally passed", same members) are both on the bill and day. Controls: one member flipped on 20 roll
 # calls -> those 20 stop matching; without the Speaker reading no roll call matches. The row's date is the OFFICIAL date; the
 # loader only fills a missing date. Tool and files: .planning/research/bill-history/followups/mo/ (bin/match_2024.py, match-2024.tsv).
+# member (combined follow-ups B5, 2026-12-08): NC 2025-2026 (LegiScan 2189), nine House member votes where ncleg.gov's roll-call
+# transcript (fetched 2026-12-08, all 120 members listed by section; sha256 in .planning/research/bill-history/followups/nc/pages/)
+# agrees with Open States and not LegiScan. Found by pairing every Open States roll call with LegiScan's by the official URL (774 of
+# 774 pair; 68,811 member votes compared; the overlap gate's other 74 "disagreements" were its pairing of a different roll call of
+# the same bill and day). Stored rows corrected by CA_0662. LegiScan also leaves the transcript's "(Unaffiliated)" members out of its
+# 2026 House roll calls (Cunningham, Majeed), so its totals run 1-3 low there: not listed here (no tally row), a gap for the merge.
+# wrong_bill (combined follow-ups B5, 2026-12-08): LegiScan ND 2140 (69th, 2025) files 7 roll calls under the wrong bill: each one's
+# members equal, member for member, ANOTHER bill's final-passage vote the same day and chamber (0 of 46 or 89 members differ), and
+# the named bill's own vote that day has other totals (the overlap gate's 68 disagreements on ND 69 are all on these 7). LegiScan
+# also holds each of those other votes under its own bill (SB 2192, SB 2157 three times, SB 2301, SB 2147, SB 2396). Read
+# 2026-12-08 from the bill-actions pages' vote lists (ndlegis.gov/assembly/69-2025/regular/bill-actions/ba<n>.html; copies with
+# sha256 in .planning/research/bill-history/followups/nd/pages/). No dataset for 2140 is on disk: these rows keep the 7 out of any
+# later disk load or supplement; the stored rows (the weekly job's) are a separate decision (todos/2026-12-08-bill-history-9x-nd-69-legiscan-wrong-bill.md).
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -720,8 +733,24 @@ date	2122	1442730	HR4266	2024-05-13					House Journal day 73 (2024-05-13): AYES 
 date	2122	1443643	HB2062	2024-05-16					House Journal day 76 (2024-05-16): AYES 109 NOES 37, every member's position equal (162)			https://documents.house.mo.gov/billtracking/bills241/jrnpdf/jrn076.pdf
 date	2122	1443644	HB2062	2024-05-16					House Journal day 76 (2024-05-16): AYES 145 NOES 1, every member's position equal (162); same-day pair, both votes on this bill			https://documents.house.mo.gov/billtracking/bills241/jrnpdf/jrn076.pdf
 date	2122	1443645	HB2062	2024-05-16					House Journal day 76 (2024-05-16): AYES 145 NOES 1, every member's position equal (162); same-day pair, both votes on this bill			https://documents.house.mo.gov/billtracking/bills241/jrnpdf/jrn076.pdf
+member	2189	1549116	H479	2025-04-15	24202	Maria Cervania	NV	Yea	Aye			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/128
+member	2189	1550039	H244	2025-04-16	2077	Mary Harrison	NV	Nay	No			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/130
+member	2189	1690498	H696	2026-04-28	20512	Edward Goodwin	Nay	Yea	Aye			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/637
+member	2189	1707342	H1029	2026-06-09	20515	Zack Forde-Hawkins	Nay	Yea	Aye			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/689
+member	2189	1707343	S889	2026-06-09	18451	Mary Belk	Yea	Nay	No			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/690
+member	2189	1707957	S889	2026-06-10	24202	Maria Cervania	Yea	Nay	No			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/702
+member	2189	1708030	S587	2026-06-10	2031	Hugh Blackwell	NV	Yea	Aye			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/696
+member	2189	1716499	S445	2026-08-04	20509	Allison Dahle	Nay	Yea	Aye			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/797
+member	2189	1716499	S445	2026-08-04	25213	Tracy Clark	Nay	Yea	Aye			https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/797
 wrong_bill	2012	1316988	SB139	2023-05-02					House Journal day 64 (2023-05-02): two 135-0 votes; this roll call lists every member as the motion to reconsider the vote on the title of SS SB 13, not SB 139 (1316987 equals SS SB 139 third reading)			https://documents.house.mo.gov/billtracking/bills231/jrnpdf/jrn064.pdf
 wrong_bill	2216	1590953	SB4	2025-03-13					House Journal day 39 of the 2025 REGULAR session (2025-03-13): previous question on SS#2 SB 4, 99-44, every member equal; not a vote of the 1st Extraordinary Session			https://documents.house.mo.gov/billtracking/bills251/jrnpdf/jrn039.pdf
 wrong_bill	2216	1590954	SB4	2025-03-13					House Journal day 39 of the 2025 REGULAR session (2025-03-13): SS#2 SB 4 truly agreed to and finally passed, 96-44, every member equal; not a vote of the 1st Extraordinary Session			https://documents.house.mo.gov/billtracking/bills251/jrnpdf/jrn039.pdf
 wrong_bill	2216	1590975	SB3	2025-05-15					House Journal day 72 of the 2025 REGULAR session (2025-05-15): SCS SB 3 truly agreed to and finally passed, 131-18, every member equal; not a vote of the 1st Extraordinary Session			https://documents.house.mo.gov/billtracking/bills251/jrnpdf/jrn072.pdf
 wrong_bill	2216	1591013	SB1	2025-04-23					House Journal day 58 of the 2025 REGULAR session (2025-04-23): SS SB 1 truly agreed to and finally passed, 125-23, every member equal; not a vote of the 1st Extraordinary Session			https://documents.house.mo.gov/billtracking/bills251/jrnpdf/jrn058.pdf
+wrong_bill	2140	1490668	SB2274	2025-02-14					ndlegis.gov: SB 2274's Senate final passage 42-2 (02:26 PM); LegiScan's 13-31 with its members is SB 2192's vote (02:24 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2274.html
+wrong_bill	2140	1487970	SB2279	2025-02-12					ndlegis.gov: SB 2279's Senate final passage 6-41 (02:00 PM, yeas incl. Boehm, Schaible); LegiScan's 6-41 with its members is SB 2301's vote (01:58 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2279.html
+wrong_bill	2140	1494017	SB2380	2025-02-19					ndlegis.gov: SB 2380's Senate final passage 47-0 (01:33 PM); LegiScan's 46-1 (Mathern nay) with its members is SB 2396's vote (01:27 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2380.html
+wrong_bill	2140	1520236	SB2290	2025-03-18					ndlegis.gov: SB 2290's House final passage 88-5 (01:36 PM); LegiScan's 86-7 with its members is SB 2157's vote (12:48 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2290.html
+wrong_bill	2140	1520370	HB1551	2025-03-18					ndlegis.gov: HB 1551's House final passage 89-4 (02:01 PM); LegiScan's 86-7 with its members is SB 2157's vote (12:48 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1551.html
+wrong_bill	2140	1520595	HB1080	2025-03-18					ndlegis.gov: HB 1080's House final passage 93-0 (01:56 PM); LegiScan's 86-7 with its members is SB 2157's vote (12:48 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1080.html
+wrong_bill	2140	1558336	HB1168	2025-04-25					ndlegis.gov: HB 1168's Senate final passage 45-0 (01:31 PM); LegiScan's 41-4 with its members is SB 2147's vote (01:43 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1168.html
