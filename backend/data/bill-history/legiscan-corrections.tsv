@@ -75,6 +75,15 @@
 # importer maps Absent to absent, so a stored not_voting was NV), and people_id is the politician's one legiscan id-map row. A later
 # dataset that says otherwise makes the planner throw (stale), never write. MS sheets have one list "Absent and those not voting":
 # official NV. ⚠ The weekly job does not read this file; re-apply CA_0663 after a refresh rewrites one of these rows.
+# member + tally (follow-ups run 2, A5, 2026-12-09): VA 2026 (LegiScan 2237), six committee roll calls the overlap gate paired only
+# loosely (totals differ; 42 disagreements, Chris's decision 8). Each was read on its LIS vote page in a browser on 2026-12-09
+# (URL in the row): SB 449 Senate Privileges and Elections 2026-01-20 (8-Y 7-N; LegiScan 15-0, the 7 nays as yeas; 19473 is
+# Emily Brewer, now Emily Jordan, CA_0570); HB 550 House Finance 2026-01-28 (15-Y 7-N; LegiScan 22-0); SB 446 House
+# Transportation 2026-03-05 (15-Y 6-N; LegiScan 10-6, five yeas as absent); SJ 139 and SJ 140 House Privileges and Elections
+# 2026-03-12 (22-Y 0-N; LegiScan 21-0, Convirs-Fowler absent); HB 1380 House Health and Human Services 2026-02-05 (22-Y 0-N;
+# LegiScan 0-0, all 22 absent; LIS's page labels the committee "Appropriations", the bill's next referral, but its 22 names are
+# HHS's, chaired by Willett, and match Open States). LegiScan's member lists equal LIS's on all six; only positions differ.
+# Open States agrees with LIS on all 42. legiscan_vote is the 2237 dataset on disk. Stored rows corrected by CA_0691.
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url	official_people_id
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -1284,3 +1293,52 @@ wrong_bill	1610	933268	SB2628	2020-02-24					Senate Journal 2020-02-24: SB 2628 
 wrong_bill	1777	1186841	HJR1091	2022-04-11					House Journal 2022-04-11: objection filed to HJR 1091 on the Consent Calendar (Rep. Todd); the 92-0 consent motion is the other items'			https://capitol.tn.gov/bills/112/House/Journals/04112022RD63.pdf
 wrong_bill	1777	1169481	HJR0680	2022-03-14					House Journal 2022-03-14: SJR 854 substituted for HJR 680 on the Consent Calendar; the consent vote concurred in SJR 854			https://capitol.tn.gov/bills/112/House/Journals/03142022RD55.pdf
 wrong_bill	1777	1178155	HJR0973	2022-03-28					House Journal 2022-03-28: SJR 1368 substituted for HJR 973 on the Consent Calendar; the consent vote concurred in SJR 1368			https://capitol.tn.gov/bills/112/House/Journals/03282022RD59.pdf
+member	2237	1614388	SB449	2026-01-20	16066	Bill DeSteph	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	25022	Danny Diggs	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	19473	Emily Brewer	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	26324	Luther Cifers	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	25043	Tammy Brankley Mulchi	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	23029	Tara Durant	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	22910	Travis Hackworth	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+tally	2237	1614388	SB449	2026-01-20						8	7	https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1618661	HB550	2026-01-28	21411	Chris Runion	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	16072	Hyland Fowler	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	20158	Joseph McNamara	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	758	Lee Ware	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	13783	Thomas Garrett	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	21449	Wendell Walker	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	25037	Will Davis	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+tally	2237	1618661	HB550	2026-01-28						15	7	https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1654261	SB446	2026-03-05	1465	Delores McQuinn	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1654261	SB446	2026-03-05	19440	Elizabeth Guzman	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1654261	SB446	2026-03-05	23040	Jackie Glass	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1654261	SB446	2026-03-05	756	Jeion Ward	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1654261	SB446	2026-03-05	24973	Michael Feggans	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+tally	2237	1654261	SB446	2026-03-05						15	6	https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1661275	SJ140	2026-03-12	19454	Kelly Convirs-Fowler	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SJ140/20261/H18V2614150
+tally	2237	1661275	SJ140	2026-03-12						22	0	https://lis.virginia.gov/vote-details/SJ140/20261/H18V2614150
+member	2237	1661279	SJ139	2026-03-12	19454	Kelly Convirs-Fowler	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SJ139/20261/H18V2614149
+tally	2237	1661279	SJ139	2026-03-12						22	0	https://lis.virginia.gov/vote-details/SJ139/20261/H18V2614149
+member	2237	1624745	HB1380	2026-02-05	18551	C.E. Hayes	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	894	Charniele Herring	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	25008	Debra Gardner	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	26614	Garrett McGuire	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	23037	Irene Shin	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	24977	Joshua Cole	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	19508	Kathy Tran	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	13731	Keith Hodges	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	24979	Laura Jane Cohen	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	17806	Marcia Price	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	26522	Mark Downey	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	23018	Mike Cherry	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	26520	Mitchell Cornett	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	26519	Nicole Cole	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	23016	Otto Wachsmann	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	1472	Patrick Hope	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	22995	Phillip Scott	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	21409	Rodney Willett	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	24980	Rozia Henson	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	16093	Sam Rasoul	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	25020	Tim Griffin	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	21449	Wendell Walker	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+tally	2237	1624745	HB1380	2026-02-05						22	0	https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
