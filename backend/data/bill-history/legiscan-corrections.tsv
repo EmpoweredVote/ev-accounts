@@ -1234,3 +1234,13 @@ wrong_bill	2160	1594547	SB3047	2025-05-30					Senate Journal: SB3047's record vo
 wrong_bill	2160	1598971	HB40	2025-05-28					Senate Journal: HB40's record votes 24-7, 25-6; LegiScan's 0-1 with its nays is HB4144/HB2655/HB121/HB2217's vote			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
 wrong_bill	2160	1599051	HB426	2025-05-28					Senate Journal: HB426's record votes 26-5, 27-4; LegiScan's 24-7 with its nays is HB40's vote			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
 wrong_bill	2160	1599053	HB4449	2025-05-27					Senate Journal: HB4449's record votes 28-3; LegiScan's 21-10 with its nays is HB521's vote			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+# member/tally (follow-ups run 2, A3, 2026-12-09): MO 2019 Senate look-alike groups read on the Senate Journal. LegiScan files the adoption of
+# a House substitute with the passage vote's member list (SB 210: Hegeman voted no on the adoption; SB 203: Eigel), and leaves a lone nay out
+# of some roll calls (HB 113 Libla, SB 203 Burlison: those members' votes stay missing; the tallies are the Journal's).
+member	1640	866486	SB210	2019-05-16	16833	Daniel Hegeman	Yea	Nay	Nay			https://www.senate.mo.gov/19info/pdf-jrnl/DAY68.pdf
+tally	1640	866486	SB210	2019-05-16						29	4	https://www.senate.mo.gov/19info/pdf-jrnl/DAY68.pdf
+tally	1640	867491	HB113	2019-05-17						33	1	https://www.senate.mo.gov/19info/pdf-jrnl/DAY69.pdf
+tally	1640	867992	HB113	2019-05-17						33	1	https://www.senate.mo.gov/19info/pdf-jrnl/DAY69.pdf
+member	1640	867724	SB203	2019-05-17	18105	William Eigel	Yea	Nay	Nay			https://www.senate.mo.gov/19info/pdf-jrnl/DAY69.pdf
+tally	1640	867724	SB203	2019-05-17						30	2	https://www.senate.mo.gov/19info/pdf-jrnl/DAY69.pdf
+tally	1640	867723	SB203	2019-05-17						31	1	https://www.senate.mo.gov/19info/pdf-jrnl/DAY69.pdf
