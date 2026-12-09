@@ -1,6 +1,7 @@
 -- CA_0683_ak_34_delete_legiscan_copied_roll_calls.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2,
 -- worker A1).
+-- APPLIED to prod 2026-12-09 (apply-migration-file.mjs; DELETE=2970) under Chris's blanket yes (follow-ups run 2).
 --
 -- =============================================================================
 -- CA_0683: AK 34th (2025-26, LegiScan 2171) — delete the 2,970 stored LegiScan member votes of 92 roll calls LegiScan holds twice
