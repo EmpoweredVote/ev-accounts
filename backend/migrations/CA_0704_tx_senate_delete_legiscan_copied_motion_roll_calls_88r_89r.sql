@@ -1,6 +1,9 @@
 -- CA_0704_tx_senate_delete_legiscan_copied_motion_roll_calls_88r_89r.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 3,
 -- worker B2: 9x TX wrong-bill leftovers (a)).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=9851; gates passed) under Chris's blanket yes (follow-ups run 3).
+-- Re-run deletes 0. After: the supplement dry runs of 883 and 892 show "plan does not name: 0" and add 0; the 86 and 87
+-- supplement re-runs (applied, add-only) wrote 11 + 3 member votes on the journal-matched roll calls (follow-up file, item b).
 --
 -- =============================================================================
 -- CA_0704: TX Senate — delete the 9,851 stored LegiScan member votes of 582 roll calls that repeat another roll call's vote,
