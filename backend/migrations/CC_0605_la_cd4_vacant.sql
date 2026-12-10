@@ -41,21 +41,31 @@
 --   CD4  office  e65417cf-03c4-4d6f-886e-3f7cae97e728
 --        term    4a431c0e-8f2b-4272-a7cb-8811d43818f6 — Nithya Raman
 --                (politician 26dbe16a-9dff-42c0-939f-5b5e529063ca)
---        term_start NULL · term_end NULL · start_precision 'unknown'
+--        term_start 2024-12-09 · term_end NULL · start_precision 'day'
 --        how_started NULL · how_ended NULL
---        source: 'backfill from essentials.offices.politician_id (ADR 0002 phase 2, migration
---                 1459) | CC_0394: term_start 2022-12-12 (day precision) carried over from the
---                 deprecated politicians.valid_from snapshot … | CC_0397: term start RETURNED TO
---                 UNDATED, because the CC_0394 date was the start of a later term or is not
---                 sourced. District 4 since Dec 2020 per table; stored 2022-12-12 is wrong.'
+--        source: 'CC_0606: City of Los Angeles, Office of the City Clerk - Election Division,
+--                 "Current Elected Officials" … Supersedes: backfill from
+--                 essentials.offices.politician_id (ADR 0002 phase 2, migration 1459) | CC_0394 …
+--                 | CC_0397: term start RETURNED TO UNDATED …'
 --        offices.is_vacant false · vacant_since NULL · description '' (empty)
 --
--- ⚠ THE UNDATED `term_start` IS DELIBERATE AND THIS FILE LEAVES IT ALONE. CC_0394 backfilled a
---   date here from the deprecated `politicians.valid_from` snapshot and CC_0397 took it back out
---   because it was not sourced and was wrong — Raman has represented District 4 since December
---   2020, not 2022. Closing a term does not require knowing when it began, and
---   `office_terms_dates_sane` passes on a NULL start. Any future backfill of this row's
---   `term_start` is a separate, SOURCED act, and this file must not be read as licence for it.
+-- 🔴 THE PRE-IMAGE ABOVE WAS RE-MEASURED 2026-12-10, AND IT IS NOT WHAT THIS FILE FIRST RECORDED.
+--    As written on 2026-12-09 this header said `term_start NULL · start_precision 'unknown'`, and
+--    P2 refused anything else. **CC_0606 was applied to production on 2026-12-09** and wrote a
+--    SOURCED `term_start` 2024-12-09 at 'day' precision onto this very row — so P2 began refusing
+--    this file, correctly: its header had stopped describing the database. Nothing is wrong with
+--    either migration; they simply touch the same row and CC_0606 landed first.
+--    ⚠ ONLY THE RECORDED PRE-IMAGE CHANGED. The gate is not loosened — P2 below still pins
+--      term_start, term_end, start_precision and how_ended to exact values, so a THIRD change to
+--      this row still stops the file. What this file WRITES is unchanged: it closes the term at
+--      2026-12-13 and leaves term_start alone.
+--
+-- ⚠ THE `term_start` IS NOT THIS FILE'S TO TOUCH, DATED OR NOT. CC_0394 backfilled 2022-12-12 here
+--   from the deprecated `politicians.valid_from` snapshot and CC_0397 took it back out as unsourced
+--   and wrong for an EVEN-numbered district. CC_0606 then set 2024-12-09 from the City Clerk's
+--   roster — the commencement of the term class whose expiry the roster prints against this seat.
+--   Closing a term does not require knowing when it began, and `office_terms_dates_sane` passes on
+--   either a NULL or a dated start. This file still writes nothing to that column.
 --
 -- ─────────────────────────────────────────────────────────────────────────────────────────────
 -- THE DATE, AND WHY IT IS NOT AN INDEPENDENT CLAIM
@@ -134,7 +144,10 @@ BEGIN
 END $$;
 
 -- ── P2 — the CD4 term row is EXACTLY the pre-image recorded in the header ─────────────────────
---    If any of it has moved since 2026-12-09, this file's header is lying and it must not run.
+--    If any of it has moved since the header was RE-MEASURED on 2026-12-10, this file's header is
+--    lying and it must not run. 🔴 It moved once already: CC_0606 wrote term_start 2024-12-09 at
+--    'day' precision onto this row, and this gate is what caught it. Still an equality on all four
+--    fields, so the next change stops the file too.
 DO $$
 DECLARE r record; v_n int;
 BEGIN
@@ -150,9 +163,9 @@ BEGIN
 
   IF r.id IS DISTINCT FROM (SELECT cd4_term FROM cc0605_ids)
      OR r.politician_id IS DISTINCT FROM (SELECT raman FROM cc0605_ids)
-     OR r.term_start IS NOT NULL
+     OR r.term_start IS DISTINCT FROM DATE '2024-12-09'
      OR r.term_end IS NOT NULL
-     OR r.start_precision IS DISTINCT FROM 'unknown'
+     OR r.start_precision IS DISTINCT FROM 'day'
      OR r.how_ended IS NOT NULL THEN
     RAISE EXCEPTION 'P2: CD4 term pre-image moved — id=% politician=% start=% end=% precision=% how_ended=%',
       r.id, r.politician_id, r.term_start, r.term_end, r.start_precision, coalesce(r.how_ended, '(null)');
