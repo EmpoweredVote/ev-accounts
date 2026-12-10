@@ -808,7 +808,11 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   already added** (it filled exactly the votes Open States left without a person id on paired roll calls), so
   `openstates-import.ts --only-people` leaves out a named person's planned vote when the session holds a LegiScan row of
   that person on the same bill and day (`dropVotesLegiScanHolds`, onlyPeoplePlan.ts; a vote already stored as an Open
-  States row is kept). Two roll calls of one bill and day both go: a refusal only delays a gain.
+  States row is kept). Two roll calls of one bill and day both go: a refusal only delays a gain. **Within 3 days, not the
+  same day (amended 2026-12-10, 9x TX Birdwell):** one vote can carry two dates (Texas 87R HB 558: LegiScan dates the
+  Senate's third reading 2021-05-25, Open States 2021-05-26; the supplement refused that pair as `os_loose`, so a same-day
+  key let a newly linked senator's Open States vote through as a second row). The window is the supplement's own `os_near`
+  window (`NEAR_DAYS`).
 - **California: a list that prints the label (added 2026-12-08, bill-history 4.x CA; decided overnight under Chris's
   blanket permission, for his review).** The Legislature's PUBINFO download holds LEGISLATOR_TBL: each member of a
   two-year session by the label its roll calls print (`author_name`: `Fong`, `Gonzalez Fletcher`), with first and last
