@@ -643,6 +643,24 @@ export async function getOverlappingGeoIdsForGovernments(
 }
 
 /**
+ * 🔴 THE KEY A ROW IS DE-DUPLICATED ON, AND WHY IT CANNOT BE `row.id` ALONE.
+ *
+ * Both browse paths merge several sources and drop repeats with a Set. A VACANT SEAT HAS NO
+ * POLITICIAN, so every vacant row carries `id = null` and the first one would swallow all the
+ * others — an area with four empty seats would show one. `o.id AS office_id` is the only key such
+ * a row has; districtQueries.ts says so in those words, and getRepresentativesByJurisdiction on
+ * the address lane has keyed vacant rows this way since the day vacant rows existed.
+ *
+ * ⚖ A HELD row still keys on the PERSON, which is what keeps browse's long-standing behaviour:
+ * somebody holding two offices in one area stays one row, as they were before vacant seats were
+ * admitted. The `office:` prefix keeps the two namespaces apart even though both are uuids.
+ */
+function rowDedupKey(row: Record<string, unknown>): string {
+  const id = row.id as string | null;
+  return id ?? `office:${(row.office_id as string | null) ?? ''}`;
+}
+
+/**
  * Find all politicians whose districts overlap with a given area boundary.
  * Uses the same bidirectional PostGIS intersection logic as the Go backend.
  *
@@ -710,7 +728,7 @@ export async function getPoliticiansByArea(
 
   // Step 2: Find politicians in matched districts
   const politicianQuery = `
-    SELECT DISTINCT ON (p.id)
+    SELECT DISTINCT ON (COALESCE(p.id::text, o.id::text))
            p.id, p.external_id, p.full_name, p.first_name, p.last_name, p.middle_initial,
            p.preferred_name, p.name_suffix, p.party, COALESCE(p.photo_custom_url, p.photo_origin_url, '') AS photo_origin_url, p.web_form_url,
            ${PHOTO_RESTRICTION_SELECT_SQL},
@@ -727,7 +745,7 @@ export async function getPoliticiansByArea(
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
     -- ⚠ Person-rooted read, so the per-person fields only: NO district_seat_group here. A
-    -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
+    -- seat group is a fact about a BODY and this query still keys a HELD row on p.id, so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
 ${OFFICE_DESCRIPTION_SELECT_SQL},
@@ -748,8 +766,8 @@ ${OFFICE_DESCRIPTION_SELECT_SQL},
     JOIN unnest($1::text[], $2::text[]) AS gp(geo_id, mtfcc)
       ON gp.geo_id = d.geo_id AND ${MTFCC_DISTRICT_TYPE_GUARD}
     JOIN essentials.offices o ON o.district_id = d.id
-    JOIN essentials.office_current_holder och ON och.office_id = o.id
-    JOIN essentials.politicians p ON p.id = och.politician_id
+    LEFT JOIN essentials.office_current_holder och ON och.office_id = o.id
+    LEFT JOIN essentials.politicians p ON p.id = och.politician_id
 ${SEAT_TRANSITION_JOINS_SQL}
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -757,12 +775,12 @@ ${SEAT_TRANSITION_JOINS_SQL}
       ON gvb.state = d.state
       AND gvb.geo_id = d.geo_id
       AND gvb.body_key = COALESCE(NULLIF(ch.name_formal, ''), ch.name, '')
-    WHERE p.is_active = true
+    WHERE (p.is_active = true OR o.is_vacant = true)
       -- Candidate placeholder offices (mig 196) sit on real statewide districts, which
       -- overlap every area — without this exclusion they leak here even though Step 3
       -- filters them (the 0fc58bb6 fix missed this query; Talarico/Paxton via Allen, TX).
       AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
-    ORDER BY p.id
+    ORDER BY COALESCE(p.id::text, o.id::text)
   `;
 
   const { rows: polRows } = await pool.query(politicianQuery, [pairGeoIds, pairMtfccs]);
@@ -776,7 +794,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
   let statewideRows: typeof polRows = [];
   if (stateAbbrev) {
     const statewideQuery = `
-      SELECT DISTINCT ON (p.id)
+      SELECT DISTINCT ON (COALESCE(p.id::text, o.id::text))
              p.id, p.external_id, p.full_name, p.first_name, p.last_name, p.middle_initial,
              p.preferred_name, p.name_suffix, p.party, COALESCE(p.photo_custom_url, p.photo_origin_url, '') AS photo_origin_url, p.web_form_url,
              ${PHOTO_RESTRICTION_SELECT_SQL},
@@ -793,7 +811,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
            COALESCE(p.appointment_date::text, '') AS appointment_date,
              o.id AS office_id,
     -- ⚠ Person-rooted read, so the per-person fields only: NO district_seat_group here. A
-    -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
+    -- seat group is a fact about a BODY and this query still keys a HELD row on p.id, so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
 ${OFFICE_DESCRIPTION_SELECT_SQL},
@@ -812,8 +830,8 @@ ${OFFICE_DESCRIPTION_SELECT_SQL},
              COALESCE(ch.website_url, '') AS chamber_url
       FROM essentials.districts d
       JOIN essentials.offices o ON o.district_id = d.id
-      JOIN essentials.office_current_holder och ON och.office_id = o.id
-    JOIN essentials.politicians p ON p.id = och.politician_id
+      LEFT JOIN essentials.office_current_holder och ON och.office_id = o.id
+    LEFT JOIN essentials.politicians p ON p.id = och.politician_id
 ${SEAT_TRANSITION_JOINS_SQL}
       LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
       LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -823,12 +841,12 @@ ${SEAT_TRANSITION_JOINS_SQL}
         AND gvb.body_key = COALESCE(NULLIF(ch.name_formal, ''), ch.name, '')
       WHERE d.district_type IN ('NATIONAL_UPPER', 'STATE_EXEC', 'NATIONAL_EXEC')
       AND (d.state = $1 OR d.district_type = 'NATIONAL_EXEC')
-      AND p.is_active = true
+      AND (p.is_active = true OR o.is_vacant = true)
       -- Candidate placeholder offices (mig 196 pattern, e.g. "Candidate for U.S. Senate — Texas")
       -- exist for compass/stance reachability only; their holders can be incumbents of OTHER
       -- offices (Talarico TX House, Paxton AG), so holding a seat alone cannot exclude them.
       AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
-      ORDER BY p.id
+      ORDER BY COALESCE(p.id::text, o.id::text)
     `;
     const result = await pool.query(statewideQuery, [stateAbbrev]);
     statewideRows = result.rows;
@@ -838,9 +856,9 @@ ${SEAT_TRANSITION_JOINS_SQL}
   const allRows = [...polRows, ...statewideRows];
   const seen = new Set<string>();
   const uniqueRows = allRows.filter((r) => {
-    const id = r.id as string;
-    if (seen.has(id)) return false;
-    seen.add(id);
+    const key = rowDedupKey(r);
+    if (seen.has(key)) return false;
+    seen.add(key);
     return true;
   });
 
@@ -850,13 +868,14 @@ ${SEAT_TRANSITION_JOINS_SQL}
     seat_status: row.id ? 'held' : 'vacant',
     // 2026-12-08: the three incoming_* fields are sourced HERE TOO, and the note that used to sit
     // here was wrong on its own terms. It reasoned that a browse row only exists when somebody
-    // sits in the seat -- true, these queries INNER JOIN office_current_holder -- and concluded
+    // sits in the seat -- true when it was written, and these queries did INNER JOIN office_current_holder until
+    // 2026-12-10 -- and concluded
     // that office_next_term therefore belonged to the office-rooted address paths alone. But a
     // successor is a fact about an OCCUPIED seat: all 2,006 office_next_term rows sit on a seat
     // with a current holder (measured 2026-12-08), so the inner join excluded none of them. The
     // result was that Bass -> Raman showed on an address search and vanished on browse.
     // 🔴 seat_group IS DELIBERATELY NULL ON EVERY PERSON-ROOTED READ. A seat group is a fact
-    // about a BODY and this query is DISTINCT ON (p.id); a group belonging to one of a person's
+    // about a BODY and this query still keys a HELD row on p.id; a group belonging to one of a person's
     // offices would be reported for all of them. The browse pages therefore show the per-person
     // result only, never the group-to-group arrow.
     ...mapTransitionFields(row),
@@ -915,7 +934,10 @@ ${SEAT_TRANSITION_JOINS_SQL}
 
   // Batch-fetch images and committees
   if (politicians.length > 0) {
-    const ids = politicians.map((p) => p.id);
+    // ⚠ A vacant row has no politician id. Filtering is not cosmetic: `= ANY($1)` with a NULL
+    // in the array matches nothing but still ships the null to Postgres, and both maps below are
+    // keyed on a politician id that such a row does not have.
+    const ids = politicians.map((p) => p.id).filter((id): id is string => id != null);
     const [{ rows: imgRows }, { rows: commRows }] = await Promise.all([
       pool.query(
         `SELECT id, politician_id, url, type, COALESCE(photo_license, '') AS photo_license, focal_point
@@ -967,7 +989,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
 // District-politician SELECT shared by the geofence-resolved lookups. Identical
 // to getPoliticiansByArea's Step 2 projection so both produce the same shape.
 const DISTRICT_POLITICIAN_SELECT = `
-  DISTINCT ON (p.id)
+  DISTINCT ON (COALESCE(p.id::text, o.id::text))
   p.id, p.external_id, p.full_name, p.first_name, p.last_name, p.middle_initial,
   p.preferred_name, p.name_suffix, p.party,
   COALESCE(p.photo_custom_url, p.photo_origin_url, '') AS photo_origin_url, p.web_form_url,
@@ -985,7 +1007,7 @@ const DISTRICT_POLITICIAN_SELECT = `
   COALESCE(p.appointment_date::text, '') AS appointment_date,
   o.id AS office_id,
     -- ⚠ Person-rooted read, so the per-person fields only: NO district_seat_group here. A
-    -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
+    -- seat group is a fact about a BODY and this query still keys a HELD row on p.id, so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
 ${OFFICE_DESCRIPTION_SELECT_SQL},
@@ -1016,8 +1038,8 @@ async function fetchDistrictPoliticianRows(geoPairs: GeoPair[]): Promise<Record<
       JOIN unnest($1::text[], $2::text[]) AS gp(geo_id, mtfcc)
         ON gp.geo_id = d.geo_id AND ${MTFCC_DISTRICT_TYPE_GUARD}
       JOIN essentials.offices o ON o.district_id = d.id
-      JOIN essentials.office_current_holder och ON och.office_id = o.id
-    JOIN essentials.politicians p ON p.id = och.politician_id
+      LEFT JOIN essentials.office_current_holder och ON och.office_id = o.id
+    LEFT JOIN essentials.politicians p ON p.id = och.politician_id
 ${SEAT_TRANSITION_JOINS_SQL}
       LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
       LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -1025,9 +1047,9 @@ ${SEAT_TRANSITION_JOINS_SQL}
         ON gvb.state = d.state
         AND gvb.geo_id = d.geo_id
         AND gvb.body_key = COALESCE(NULLIF(ch.name_formal, ''), ch.name, '')
-      WHERE p.is_active = true
+      WHERE (p.is_active = true OR o.is_vacant = true)
         AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
-      ORDER BY p.id
+      ORDER BY COALESCE(p.id::text, o.id::text)
     `,
     [geoPairs.map((p) => p.geo_id), geoPairs.map((p) => p.mtfcc)]
   );
@@ -1071,7 +1093,7 @@ export async function getPoliticiansByGovernmentList(
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
     -- ⚠ Person-rooted read, so the per-person fields only: NO district_seat_group here. A
-    -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
+    -- seat group is a fact about a BODY and this query still keys a HELD row on p.id, so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
 ${OFFICE_DESCRIPTION_SELECT_SQL},
@@ -1106,22 +1128,22 @@ ${OFFICE_DESCRIPTION_SELECT_SQL},
     FROM essentials.governments g
     JOIN essentials.chambers ch ON ch.government_id = g.id
     JOIN essentials.offices o ON o.chamber_id = ch.id
-    JOIN essentials.office_current_holder och ON och.office_id = o.id
-    JOIN essentials.politicians p ON p.id = och.politician_id
+    LEFT JOIN essentials.office_current_holder och ON och.office_id = o.id
+    LEFT JOIN essentials.politicians p ON p.id = och.politician_id
 ${SEAT_TRANSITION_JOINS_SQL}
     LEFT JOIN essentials.districts d ON d.id = o.district_id
     WHERE g.geo_id = ANY($1)
-      AND p.is_active = true
+      AND (p.is_active = true OR o.is_vacant = true)
       AND p.is_vacant = false
       AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
-    ORDER BY p.id
+    ORDER BY COALESCE(p.id::text, o.id::text)
   `, [governmentGeoIds]);
 
   // Supplemental query: add state-wide and federal officials (same as by-area Step 3)
   let statewideRows: typeof rows = [];
   if (stateAbbrev) {
     const { rows: swRows } = await pool.query<Record<string, unknown>>(`
-      SELECT DISTINCT ON (p.id)
+      SELECT DISTINCT ON (COALESCE(p.id::text, o.id::text))
              p.id, p.external_id, p.full_name, p.first_name, p.last_name, p.middle_initial,
              p.preferred_name, p.name_suffix, p.party,
              COALESCE(p.photo_custom_url, p.photo_origin_url, '') AS photo_origin_url,
@@ -1139,7 +1161,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
              COALESCE(p.appointment_date::text, '') AS appointment_date,
              o.id AS office_id,
     -- ⚠ Person-rooted read, so the per-person fields only: NO district_seat_group here. A
-    -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
+    -- seat group is a fact about a BODY and this query still keys a HELD row on p.id, so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
 ${OFFICE_DESCRIPTION_SELECT_SQL},
@@ -1156,8 +1178,8 @@ ${OFFICE_DESCRIPTION_SELECT_SQL},
              COALESCE(ch.website_url, '') AS chamber_url
       FROM essentials.districts d
       JOIN essentials.offices o ON o.district_id = d.id
-      JOIN essentials.office_current_holder och ON och.office_id = o.id
-    JOIN essentials.politicians p ON p.id = och.politician_id
+      LEFT JOIN essentials.office_current_holder och ON och.office_id = o.id
+    LEFT JOIN essentials.politicians p ON p.id = och.politician_id
 ${SEAT_TRANSITION_JOINS_SQL}
       LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
       LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -1167,12 +1189,12 @@ ${SEAT_TRANSITION_JOINS_SQL}
         AND gvb.body_key = COALESCE(NULLIF(ch.name_formal, ''), ch.name, '')
       WHERE d.district_type IN ('NATIONAL_UPPER', 'STATE_EXEC', 'NATIONAL_EXEC', 'NATIONAL_JUDICIAL')
         AND (d.state = $1 OR d.district_type IN ('NATIONAL_EXEC', 'NATIONAL_JUDICIAL'))
-        AND p.is_active = true
+        AND (p.is_active = true OR o.is_vacant = true)
       -- Candidate placeholder offices (mig 196 pattern, e.g. "Candidate for U.S. Senate — Texas")
       -- exist for compass/stance reachability only; their holders can be incumbents of OTHER
       -- offices (Talarico TX House, Paxton AG), so holding a seat alone cannot exclude them.
       AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
-      ORDER BY p.id
+      ORDER BY COALESCE(p.id::text, o.id::text)
     `, [stateAbbrev]);
     statewideRows = swRows;
   }
@@ -1194,12 +1216,12 @@ ${SEAT_TRANSITION_JOINS_SQL}
     districtRows = await fetchDistrictPoliticianRows(districtPairs);
   }
 
-  // Merge and deduplicate by politician ID
+  // Merge and deduplicate: by politician where there is one, by office where the seat is empty.
   const seen = new Set<string>();
   const allRows = [...rows, ...statewideRows, ...districtRows].filter((r) => {
-    const id = r.id as string;
-    if (seen.has(id)) return false;
-    seen.add(id);
+    const key = rowDedupKey(r);
+    if (seen.has(key)) return false;
+    seen.add(key);
     return true;
   });
 
@@ -1209,13 +1231,14 @@ ${SEAT_TRANSITION_JOINS_SQL}
     seat_status: row.id ? 'held' : 'vacant',
     // 2026-12-08: the three incoming_* fields are sourced HERE TOO, and the note that used to sit
     // here was wrong on its own terms. It reasoned that a browse row only exists when somebody
-    // sits in the seat -- true, these queries INNER JOIN office_current_holder -- and concluded
+    // sits in the seat -- true when it was written, and these queries did INNER JOIN office_current_holder until
+    // 2026-12-10 -- and concluded
     // that office_next_term therefore belonged to the office-rooted address paths alone. But a
     // successor is a fact about an OCCUPIED seat: all 2,006 office_next_term rows sit on a seat
     // with a current holder (measured 2026-12-08), so the inner join excluded none of them. The
     // result was that Bass -> Raman showed on an address search and vanished on browse.
     // 🔴 seat_group IS DELIBERATELY NULL ON EVERY PERSON-ROOTED READ. A seat group is a fact
-    // about a BODY and this query is DISTINCT ON (p.id); a group belonging to one of a person's
+    // about a BODY and this query still keys a HELD row on p.id; a group belonging to one of a person's
     // offices would be reported for all of them. The browse pages therefore show the per-person
     // result only, never the group-to-group arrow.
     ...mapTransitionFields(row),
@@ -1309,13 +1332,14 @@ function mapBrowseRow(row: Record<string, unknown>): PoliticianFlatRecord {
     seat_status: row.id ? 'held' : 'vacant',
     // 2026-12-08: the three incoming_* fields are sourced HERE TOO, and the note that used to sit
     // here was wrong on its own terms. It reasoned that a browse row only exists when somebody
-    // sits in the seat -- true, these queries INNER JOIN office_current_holder -- and concluded
+    // sits in the seat -- true when it was written, and these queries did INNER JOIN office_current_holder until
+    // 2026-12-10 -- and concluded
     // that office_next_term therefore belonged to the office-rooted address paths alone. But a
     // successor is a fact about an OCCUPIED seat: all 2,006 office_next_term rows sit on a seat
     // with a current holder (measured 2026-12-08), so the inner join excluded none of them. The
     // result was that Bass -> Raman showed on an address search and vanished on browse.
     // 🔴 seat_group IS DELIBERATELY NULL ON EVERY PERSON-ROOTED READ. A seat group is a fact
-    // about a BODY and this query is DISTINCT ON (p.id); a group belonging to one of a person's
+    // about a BODY and this query still keys a HELD row on p.id; a group belonging to one of a person's
     // offices would be reported for all of them. The browse pages therefore show the per-person
     // result only, never the group-to-group arrow.
     ...mapTransitionFields(row),
@@ -1375,7 +1399,8 @@ function mapBrowseRow(row: Record<string, unknown>): PoliticianFlatRecord {
 
 async function attachBrowseImages(politicians: PoliticianFlatRecord[]): Promise<void> {
   if (politicians.length === 0) return;
-  const ids = politicians.map((p) => p.id);
+  const ids = politicians.map((p) => p.id).filter((id): id is string => id != null);
+  if (ids.length === 0) return;
   const { rows: imgRows } = await pool.query(
     `SELECT id, politician_id, url, type, COALESCE(photo_license, '') AS photo_license, focal_point FROM essentials.politician_images WHERE politician_id = ANY($1)`,
     [ids]
@@ -1394,7 +1419,7 @@ export async function getStatewideOfficials(stateAbbrev: string): Promise<Politi
   if (!abbrev || !ABBREV_TO_FIPS[abbrev]) return [];
 
   const { rows } = await pool.query<Record<string, unknown>>(`
-    SELECT DISTINCT ON (p.id)
+    SELECT DISTINCT ON (COALESCE(p.id::text, o.id::text))
            p.id, p.external_id, p.full_name, p.first_name, p.last_name, p.middle_initial,
            p.preferred_name, p.name_suffix, p.party,
            COALESCE(p.photo_custom_url, p.photo_origin_url, '') AS photo_origin_url,
@@ -1412,7 +1437,7 @@ export async function getStatewideOfficials(stateAbbrev: string): Promise<Politi
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
     -- ⚠ Person-rooted read, so the per-person fields only: NO district_seat_group here. A
-    -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
+    -- seat group is a fact about a BODY and this query still keys a HELD row on p.id, so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
 ${OFFICE_DESCRIPTION_SELECT_SQL},
@@ -1429,8 +1454,8 @@ ${OFFICE_DESCRIPTION_SELECT_SQL},
            COALESCE(ch.website_url, '') AS chamber_url
     FROM essentials.districts d
     JOIN essentials.offices o ON o.district_id = d.id
-    JOIN essentials.office_current_holder och ON och.office_id = o.id
-    JOIN essentials.politicians p ON p.id = och.politician_id
+    LEFT JOIN essentials.office_current_holder och ON och.office_id = o.id
+    LEFT JOIN essentials.politicians p ON p.id = och.politician_id
 ${SEAT_TRANSITION_JOINS_SQL}
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -1449,12 +1474,12 @@ ${SEAT_TRANSITION_JOINS_SQL}
         OR (lower(d.state) = 'dc' AND d.geo_id IN ('dc-council-at-large', 'dc-sboe-at-large'))
       )
       AND (d.state = $1 OR d.district_type IN ('NATIONAL_EXEC', 'NATIONAL_JUDICIAL'))
-      AND p.is_active = true
+      AND (p.is_active = true OR o.is_vacant = true)
       -- Candidate placeholder offices (mig 196 pattern, e.g. "Candidate for U.S. Senate — Texas")
       -- exist for compass/stance reachability only; their holders can be incumbents of OTHER
       -- offices (Talarico TX House, Paxton AG), so holding a seat alone cannot exclude them.
       AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
-    ORDER BY p.id
+    ORDER BY COALESCE(p.id::text, o.id::text)
   `, [abbrev]);
 
   const politicians = rows.map(mapBrowseRow);
@@ -1476,7 +1501,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
 
 export async function getFederalOfficials(): Promise<PoliticianFlatRecord[]> {
   const { rows } = await pool.query<Record<string, unknown>>(`
-    SELECT DISTINCT ON (p.id)
+    SELECT DISTINCT ON (COALESCE(p.id::text, o.id::text))
            p.id, p.external_id, p.full_name, p.first_name, p.last_name, p.middle_initial,
            p.preferred_name, p.name_suffix, p.party,
            COALESCE(p.photo_custom_url, p.photo_origin_url, '') AS photo_origin_url,
@@ -1494,7 +1519,7 @@ export async function getFederalOfficials(): Promise<PoliticianFlatRecord[]> {
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
     -- ⚠ Person-rooted read, so the per-person fields only: NO district_seat_group here. A
-    -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
+    -- seat group is a fact about a BODY and this query still keys a HELD row on p.id, so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
 ${OFFICE_DESCRIPTION_SELECT_SQL},
@@ -1511,8 +1536,8 @@ ${OFFICE_DESCRIPTION_SELECT_SQL},
            COALESCE(ch.website_url, '') AS chamber_url
     FROM essentials.districts d
     JOIN essentials.offices o ON o.district_id = d.id
-    JOIN essentials.office_current_holder och ON och.office_id = o.id
-    JOIN essentials.politicians p ON p.id = och.politician_id
+    LEFT JOIN essentials.office_current_holder och ON och.office_id = o.id
+    LEFT JOIN essentials.politicians p ON p.id = och.politician_id
 ${SEAT_TRANSITION_JOINS_SQL}
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -1521,12 +1546,12 @@ ${SEAT_TRANSITION_JOINS_SQL}
       AND gvb.geo_id = d.geo_id
       AND gvb.body_key = COALESCE(NULLIF(ch.name_formal, ''), ch.name, '')
     WHERE d.district_type IN ('NATIONAL_EXEC', 'NATIONAL_JUDICIAL', 'NATIONAL_UPPER', 'NATIONAL_LOWER')
-      AND p.is_active = true
+      AND (p.is_active = true OR o.is_vacant = true)
       -- Candidate placeholder offices (mig 196 pattern, e.g. "Candidate for U.S. Senate — Texas")
       -- exist for compass/stance reachability only; their holders can be incumbents of OTHER
       -- offices (Talarico TX House, Paxton AG), so holding a seat alone cannot exclude them.
       AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
-    ORDER BY p.id
+    ORDER BY COALESCE(p.id::text, o.id::text)
   `);
 
   const politicians = rows.map(mapBrowseRow);
