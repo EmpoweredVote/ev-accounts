@@ -11,10 +11,30 @@ const load = (n: string) => readFileSync(new URL(`./__fixtures__/${n}.txt`, impo
 const DIGITAL = ['2025-02-11', '2025-04-08', '2025-04-22', '2026-05-12', '2026-05-26', '2026-06-23', '2026-07-14', '2026-07-28'];
 
 describe('names.json (Monroe County)', () => {
-  it('is for county:18105 and lists seven members, ids not yet filled', () => {
+  it('is for county:18105 and lists seven members', () => {
     expect(names.city).toBe('county:18105');
     expect(names.members).toHaveLength(7);
-    expect(names.members.every((m) => m.politicianId === null)).toBe(true);
+  });
+
+  it('every member has a politician id, and no two members share one', () => {
+    const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
+    const missing = names.members.filter((m) => typeof m.politicianId !== 'string' || !UUID.test(m.politicianId)).map((m) => m.key);
+    expect(missing).toEqual([]);
+    expect(new Set(names.members.map((m) => m.politicianId)).size).toBe(7);
+  });
+
+  it('carries the ids from the production lookup of 2026-12-10, matched by id and not by name', () => {
+    expect(Object.fromEntries(names.members.map((m) => [m.key, m.politicianId]))).toEqual({
+      crossley: '30753c4d-e145-417f-8448-c2192e010a14',
+      iversen: '10c70231-d5a0-48c3-ac29-1480b2eaa6db',
+      deckard: 'db4e6911-9dbb-430e-831c-08be094fd637',
+      feitl: 'b3830ff1-3b9b-463a-bb7d-311bf1bf0168',
+      hawk: '78ab8148-5919-46b1-8de3-74d9467c3357',
+      henry: '0be7d42f-9363-40ad-bbc5-733c862f4395',
+      wiltz: '73855d5c-f1f3-4701-90af-997d26fbe0df',
+    });
+    // 6972209b-... is an empty duplicate "Martha Hawk" row with no seat (CA_0124 seeded it); it must never be used.
+    expect(names.members.map((m) => m.politicianId)).not.toContain('6972209b-13b7-4595-b7f1-8f6df06de1e9');
   });
 
   it('no variant names two members', () => {

@@ -1,6 +1,6 @@
 {
   "city": "county:18105",
-  "source": "The masthead (right-hand column of page 1) of the council's own minutes, read 2026-12-10. Not from the web. politicianId stays null until the read-only lookup in PR #2149 is run on Chris's Mac.",
+  "source": "The masthead (right-hand column of page 1) of the council's own minutes, read 2026-12-10. Not from the web. politicianId comes from Chris's read-only production lookup of 2026-12-10 (PR #2149): all 7 hold a seat in the one chamber monroe-county-council. Matched by id, never by name: our rows say \"Peter James Iversen\" and \"David G Henry\". Hawk is 78ab8148-..., NOT 6972209b-... (an empty duplicate \"Martha Hawk\" row with no seat).",
   "mastheads": [
     {
       "seen": ["2025-01-14"],
@@ -21,12 +21,12 @@
     }
   ],
   "members": [
-    { "key": "crossley", "name": "Jennifer Crossley", "politicianId": null, "onboardId": null, "variants": ["Jennifer Crossley", "Crossley"] },
-    { "key": "iversen", "name": "Peter Iversen", "politicianId": null, "onboardId": null, "variants": ["Peter Iversen", "Iversen"] },
-    { "key": "deckard", "name": "Trent Deckard", "politicianId": null, "onboardId": null, "variants": ["Trent Deckard", "Deckard"] },
-    { "key": "feitl", "name": "Liz Feitl", "politicianId": null, "onboardId": null, "variants": ["Liz Feitl", "Feitl"] },
-    { "key": "hawk", "name": "Marty Hawk", "politicianId": null, "onboardId": null, "variants": ["Marty Hawk", "Hawk"] },
-    { "key": "henry", "name": "David G. Henry", "politicianId": null, "onboardId": null, "variants": ["David G. Henry", "David Henry", "Henry"] },
-    { "key": "wiltz", "name": "Kate Wiltz", "politicianId": null, "onboardId": null, "variants": ["Kate Wiltz", "Wiltz"] }
+    { "key": "crossley", "name": "Jennifer Crossley", "politicianId": "30753c4d-e145-417f-8448-c2192e010a14", "onboardId": null, "variants": ["Jennifer Crossley", "Crossley"] },
+    { "key": "iversen", "name": "Peter Iversen", "politicianId": "10c70231-d5a0-48c3-ac29-1480b2eaa6db", "onboardId": null, "variants": ["Peter Iversen", "Iversen"] },
+    { "key": "deckard", "name": "Trent Deckard", "politicianId": "db4e6911-9dbb-430e-831c-08be094fd637", "onboardId": null, "variants": ["Trent Deckard", "Deckard"] },
+    { "key": "feitl", "name": "Liz Feitl", "politicianId": "b3830ff1-3b9b-463a-bb7d-311bf1bf0168", "onboardId": null, "variants": ["Liz Feitl", "Feitl"] },
+    { "key": "hawk", "name": "Marty Hawk", "politicianId": "78ab8148-5919-46b1-8de3-74d9467c3357", "onboardId": null, "variants": ["Marty Hawk", "Hawk"] },
+    { "key": "henry", "name": "David G. Henry", "politicianId": "0be7d42f-9363-40ad-bbc5-733c862f4395", "onboardId": null, "variants": ["David G. Henry", "David Henry", "Henry"] },
+    { "key": "wiltz", "name": "Kate Wiltz", "politicianId": "73855d5c-f1f3-4701-90af-997d26fbe0df", "onboardId": null, "variants": ["Kate Wiltz", "Wiltz"] }
   ]
 }
