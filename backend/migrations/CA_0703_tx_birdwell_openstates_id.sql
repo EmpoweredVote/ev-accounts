@@ -1,6 +1,14 @@
 -- CA_0703_tx_birdwell_openstates_id.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 3,
 -- worker B2: 9x-tx-birdwell-openstates-id).
+-- APPLIED to prod 2026-12-10 under Chris's blanket permission for follow-ups run 3 (apply-migration-file.mjs; 1 inserted; gate
+-- passed). Then, read back by politician_id:
+--   legislature-import.ts --state TX --session 85 --apply (85R Senate Journal, tx-legislature): +2,539 member votes, one per
+--     roll call; all 2,539 positions equal the journal's reading (2,359 yea, 176 nay, 4 not voting). The labels file was
+--     rebuilt first (tx-senate-journal.ts; the supplement's content unchanged, only the name_overrides hash).
+--   openstates-import.ts --only-people (851, 86, 87, 871-873, 881-884, 891, 892): +133 member votes (86 87 · 87 12 · 892 34;
+--     the guard left out 494 he holds from LegiScan), 87 primary sponsors filled, 51 cosponsor links. After: 0 of his 133 Open
+--     States rows has a LegiScan row of his on the same bill within 3 days (control: 60 days finds 9).
 --
 -- =============================================================================
 -- CA_0703: Brian Birdwell's Open States id (former Texas Senator, District 22)
