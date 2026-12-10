@@ -86,6 +86,15 @@
 -- Idempotent: CREATE OR REPLACE. Safe to run twice.
 -- No table or view is created in `public`. The post-verify uses one TEMP table, which
 -- lives in `pg_temp` and disappears with the session.
+--
+-- 🔴 THE TEMP TABLE IS DROPPED BY ITS UNQUALIFIED NAME, AND MUST STAY THAT WAY.
+-- An earlier draft wrote `DROP TABLE IF EXISTS pg_temp.cc0608_rpc;`. That is correct SQL and
+-- `scripts/lib/migration-file-guards.mjs` refuses it: a DROP TABLE is allowed only when every
+-- name it lists is UNQUALIFIED and appears in a CREATE TEMP TABLE in the same file, because a
+-- qualified name is how this repo tells a temp table apart from a real one (1818/1819 dropped
+-- `app_auth.sessions` and `app_auth.users` for real). Writing `pg_temp.` put this file in the
+-- refused list and turned `ci ok` red. The unqualified drop resolves through `pg_temp` first
+-- regardless, so nothing about the behaviour changed.
 
 BEGIN;
 
@@ -187,7 +196,7 @@ AS $function$
 --                  fallback direction; only reading the output can.
 -- Each check refuses a verdict when its own scan is blind.
 
-DROP TABLE IF EXISTS pg_temp.cc0608_rpc;
+DROP TABLE IF EXISTS cc0608_rpc;
 CREATE TEMP TABLE cc0608_rpc (id uuid, display_name text);
 
 DO $post$
@@ -311,6 +320,6 @@ BEGIN
 END;
 $post$;
 
-DROP TABLE IF EXISTS pg_temp.cc0608_rpc;
+DROP TABLE IF EXISTS cc0608_rpc;
 
 COMMIT;
