@@ -1453,3 +1453,38 @@ tally	2249	1672208	SB3111	2026-03-29						99	12	https://billstatus.ls.state.ms.u
 tally	2249	1673172	HB1896	2026-03-30						118	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0840042.pdf
 tally	2249	1673966	HB1662	2026-03-31						90	10	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0850014.pdf
 tally	2249	1675123	SB2828	2026-04-01						94	21	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0860011.pdf
+# member, tally (4x OR follow-ups item 3, follow-ups run 3, 2026-12-10): OR 2025 Regular Session (LegiScan 2191). The overlap check
+# (research/bill-history/4-or/overlap-2025.log) listed 17 member disagreements with Open States on 14 roll calls. Each was read from
+# the Legislature's Open Data Service (MeasureVotes / CommitteeVotes per bill, the record OLIS shows on the bill's page), fetched
+# 2026-12-10, sha256 in .planning/research/bill-history/followups/or/fu3/pages/INDEX.txt. Every stored LegiScan row of the 14 roll
+# calls was compared by member (364 rows): the 17 are the only differences, and in all 17 the record agrees with Open States. On 12
+# roll calls LegiScan's tally is off by the same members. OLIS "Excused" is LegiScan's Absent. Stored rows corrected by CA_0700.
+member	2191	1487088	HB2463	2025-02-11	22315	Jason Kropf	Yea	Absent	Excused	7	0	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2463
+member	2191	1487088	HB2463	2025-02-11	26274	Willy Chotzen	Absent	Yea	Aye	7	0	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2463
+member	2191	1507235	HB3175	2025-03-06	26277	Darin Harbick	Nay	Yea	Aye	47	9	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3175
+member	2191	1517073	SB451	2025-03-11	26284	Diane Linthicum	Yea	Nay	Nay	4	1	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB451
+member	2191	1526984	SB528	2025-03-25	16818	Cedric Hayden	Yea	Nay	Nay	3	2	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB528
+member	2191	1542011	HB2949	2025-04-08	26283	Alek Skarlatos	Yea	Nay	Nay	6	1	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2949
+member	2191	1542015	HB2995	2025-04-08	16808	Paul Evans	Nay	Yea	Aye	4	3	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2995
+member	2191	1542015	HB2995	2025-04-08	19312	Rick Lewis	Yea	Nay	Nay	4	3	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2995
+member	2191	1543833	SB906	2025-04-10	6275	Fred Girod	Nay	Yea	Aye	20	7	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB906
+member	2191	1575350	HB3426	2025-05-21	10752	Mike McLane	Yea	Nay	Nay	5	1	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3426
+member	2191	1590950	HB2957	2025-06-16	24887	Court Boice	Nay	Yea	Aye	36	18	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2957
+member	2191	1590963	SB838	2025-06-16	16818	Cedric Hayden	Yea	Nay	Nay	27	1	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB838
+member	2191	1593311	HB3746	2025-06-20	23847	Ben Bowman	Yea	Nay	Nay	42	7	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3746
+member	2191	1593311	HB3746	2025-06-20	23063	Travis Nelson	Yea	Nay	Nay	42	7	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3746
+member	2191	1593324	HB3954	2025-06-20	22950	Anna Scharf	Yea	Absent	Excused	31	16	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3954
+member	2191	1594211	SB5534	2025-06-24	20618	Shelly Boshart Davis	Nay	Yea	Aye	50	0	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB5534
+member	2191	1595861	HB2005	2025-06-27	19312	Rick Lewis	Yea	Nay	Nay	38	11	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2005
+tally	2191	1507235	HB3175	2025-03-06						47	9	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3175
+tally	2191	1517073	SB451	2025-03-11						4	1	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB451
+tally	2191	1526984	SB528	2025-03-25						3	2	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB528
+tally	2191	1542011	HB2949	2025-04-08						6	1	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2949
+tally	2191	1543833	SB906	2025-04-10						20	7	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB906
+tally	2191	1575350	HB3426	2025-05-21						5	1	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3426
+tally	2191	1590950	HB2957	2025-06-16						36	18	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2957
+tally	2191	1590963	SB838	2025-06-16						27	1	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB838
+tally	2191	1593311	HB3746	2025-06-20						42	7	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3746
+tally	2191	1593324	HB3954	2025-06-20						31	16	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3954
+tally	2191	1594211	SB5534	2025-06-24						50	0	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB5534
+tally	2191	1595861	HB2005	2025-06-27						38	11	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2005
