@@ -44,7 +44,7 @@ import 'dotenv/config';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
-import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
+import { legiscanSessionExternalId, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { billKey as sharedBillKey } from '../../src/lib/legiscanSeatCheck.js';
 import { aliasNumber } from '../../src/lib/openstates/mergeHeld.js';
@@ -92,7 +92,7 @@ if (lsEmit) {
 } else try {
   const s = await pool.query(
     "SELECT id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'",
-    [jurisdictionFor(state), String(cw.legiscanSessionId)],
+    [jurisdictionFor(state), legiscanSessionExternalId(cw)],
   );
   if (s.rows.length !== 1) throw new Error(`LegiScan session ${cw.legiscanSessionId}: ${s.rows.length} rows in legislative_sessions`);
   sessionUuid = s.rows[0].id;

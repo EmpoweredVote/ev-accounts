@@ -131,6 +131,23 @@ describe('the importer names the lead sponsor the routes file gives (leads)', ()
       .rejects.toThrow(/two leads|2 leads/);
     await expect(planIn(dir, { ...ROUTES, leads: { gone: { session: '2019-2020', bill: 'SB 5002' } } })).rejects.toThrow(/gone/);
   });
+
+  // North Dakota's 67th (4x ND item 5): the dump marks NO sponsor primary; the routes file names the lead from the API file.
+  it('takes a non-primary lead only on a bill whose dump marks no primary person', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'leads-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const sp = path.join(dir, 'billsponsorship.tsv');
+    fs.writeFileSync(sp, fs.readFileSync(sp, 'utf8').replace('sp4\tXavier\tperson\tt\tprimary', 'sp4\tXavier\tperson\tf\tcosponsor'));
+    const none = await planIn(dir, ROUTES);
+    expect(none.bills.find((b) => b.externalId === 'ocd-bill/b2')!.sponsorId).toBeNull();
+    const led = await planIn(dir, { ...ROUTES, leads: { sp5: { session: '2019-2020', bill: 'SB 5002' } } });
+    const sb = led.bills.find((b) => b.externalId === 'ocd-bill/b2')!;
+    expect(sb.sponsorId).toBe('pol-B');
+    expect(sb.cosponsorIds).toEqual(['pol-D']);
+    expect(led.counts.leadsFromRecord).toBe(1);
+    // HB 1001 still has its primary (Alpha): a non-primary lead there is refused
+    await expect(planIn(dir, { ...ROUTES, leads: { sp2: { session: '2019-2020', bill: 'HB 1001' } } })).rejects.toThrow(/sp2.*primary/);
+  });
 });
 
 describe('readOverrideRoutes', () => {

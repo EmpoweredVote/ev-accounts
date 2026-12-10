@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { SessionPlan } from './billHistory.js';
-import { BILL_BATCH, LEGISCAN_DISK_QUEUE_REASON, QUEUE_REASON, VOTE_BATCH, writeSessionPlan, writeSubjectsAndQueue } from './billHistoryWrite.js';
+import { BILL_BATCH, LEGISCAN_DISK_QUEUE_REASON, QUEUE_REASON, VOTE_BATCH, sessionIdShapeOk, writeSessionPlan, writeSubjectsAndQueue } from './billHistoryWrite.js';
 
 function plan(votes = 2): SessionPlan {
   const bill = (id: string, sponsorId: string | null, cosponsorIds: string[], subjects: string[] = []) => ({
@@ -151,6 +151,14 @@ describe('writeSessionPlan with a LegiScan disk plan (task 4.IN-b)', () => {
     await expect(writeSessionPlan(fakeDb().query, b)).rejects.toThrow(/not a legiscan session row/);
     const c = plan(); c.session!.externalId = '2017';
     await expect(writeSessionPlan(fakeDb().query, c)).rejects.toThrow(/not a openstates session row/);
+  });
+
+  it('takes a LegiScan series session id `<id>:<from>-<to>` (TN 112S1, CA_0705), with the same made-up-id rule', () => {
+    expect(sessionIdShapeOk('legiscan', '1777:7000-7999')).toBe(true);
+    expect(sessionIdShapeOk('legiscan', '1777')).toBe(true);
+    for (const bad of ['900001:7000-7999', '1777:7999-7000', '1777:7000', '1777:x-y', '1777:7000-7999x']) {
+      expect(sessionIdShapeOk('legiscan', bad)).toBe(false);
+    }
   });
 });
 
