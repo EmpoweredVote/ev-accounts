@@ -77,7 +77,7 @@ import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { pool } from '../../src/lib/db.js';
-import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
+import { legiscanSessionExternalId, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { CARRY_OVER_STATES, TERM_DATED_STATES } from '../../src/lib/openstates/billHistory.js';
 import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { loadPairs, sessionPairs } from '../../src/lib/openstates/rollCallPairsFile.js';
@@ -248,7 +248,9 @@ export async function runSupplementCli(argv: string[]): Promise<number> {
     const rows = loadCrosswalk().filter((r) => r.state === state && r.classification === 'special' && r.startYear >= cw.startYear && r.endYear <= cw.endYear);
     const windows: Array<{ session: string; start: string; end: string }> = [];
     for (const r of rows) {
-      const w = await q(`SELECT to_char(start_date, 'YYYY-MM-DD') AS s, to_char(end_date, 'YYYY-MM-DD') AS e FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, `openstates:${r.identifier}`]);
+      // A special held by LegiScan from the GA dataset's number series (crosswalk [series FROM-TO], 112S1) has its own session id.
+      const extId = r.heldBy === 'legiscan' ? legiscanSessionExternalId(r) : `openstates:${r.identifier}`;
+      const w = await q(`SELECT to_char(start_date, 'YYYY-MM-DD') AS s, to_char(end_date, 'YYYY-MM-DD') AS e FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, extId]);
       if (w.rows.length !== 1 || !w.rows[0].s || !w.rows[0].e) { console.error(`refused: special ${state} ${r.identifier} has ${w.rows.length} session row(s) or no dates; its window is unknown`); return 1; }
       windows.push({ session: r.identifier, start: String(w.rows[0].s), end: String(w.rows[0].e) });
     }

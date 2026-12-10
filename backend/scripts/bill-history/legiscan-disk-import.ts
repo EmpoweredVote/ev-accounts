@@ -23,6 +23,11 @@
  *               Regular, CA_0650). The read-back still compares the session with the FULL plan, so it passes only when the
  *               stored rows plus these people's rows make the whole session. Refused for a person with no trusted
  *               LegiScan id in the dataset (src/lib/legiscan/diskOnlyPeople.ts), and with --emit.
+ *   --series FROM-TO  load only the bills numbered FROM..TO of the (one) session named, for the crosswalk row that names the
+ *               dataset with `[series FROM-TO]` (9x TN item 3: TN 112S1 = LegiScan 1777's 7000 series; Open States holds none of it).
+ *               The session row is `<id>:<FROM>-<TO>` (crosswalk.ts legiscanSessionExternalId), dated by the series' roll calls.
+ *               Refused unless the state's regular supplement refuses the series (SPECIAL_SERIES_FROM, so no roll call is
+ *               stored twice) and no planned bill is stored in another session.
  *   --apply     write each session in one transaction (openstates/billHistoryWrite.ts, rows with source 'legiscan'),
  *               then read it back by session_id and fail unless the stored counts equal the plan. Every bill goes on
  *               the topic queue (reason 'legiscan-backfill', task 1.4) and its LegiScan subjects are stored.
@@ -47,13 +52,14 @@ import 'dotenv/config';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
-import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
+import { legiscanSessionExternalId, loadCrosswalk, rowForLegiscanSession, type Series } from '../../src/lib/openstates/crosswalk.js';
+import { SPECIAL_SERIES_FROM } from '../../src/lib/openstates/supplementFromDisk.js';
 import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import type { SessionPlan } from '../../src/lib/openstates/billHistory.js';
 import { writeSessionPlan } from '../../src/lib/openstates/billHistoryWrite.js';
 import { openDiskDataset, parseCorrections, planDiskSession, readPeople, type Correction } from '../../src/lib/legiscan/diskHistory.js';
 import { loadSeatCandidates } from '../../src/lib/legiscan/importer.js';
-import { isCommitteeRecord, jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
+import { STATE_NAMES, isCommitteeRecord, jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
 import { pairLegiscanPerson } from '../../src/lib/legiscanSeatCheck.js';
 import { narrowDiskPlanToPeople } from '../../src/lib/legiscan/diskOnlyPeople.js';
 import { familyAgrees } from '../../src/lib/legislatorSeatMatch.js';
@@ -66,13 +72,19 @@ const sessionIds = (arg('--sessions') ?? '').split(',').map((s) => s.trim()).fil
 const apply = argv.includes('--apply');
 const emitDir = arg('--emit');
 const chamberArg = arg('--chamber');
+const seriesArg = arg('--series');
+const seriesM = seriesArg?.match(/^(\d+)-(\d+)$/);
+if (seriesArg !== undefined && (!seriesM || Number(seriesM[1]) > Number(seriesM[2]))) { console.error('--series must be FROM-TO (from <= to)'); process.exit(2); }
+const series: Series | null = seriesM ? { from: Number(seriesM[1]), to: Number(seriesM[2]) } : null;
 const onlyPeople = arg('--only-people') !== undefined ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
 if (onlyPeople && emitDir) { console.error('--only-people writes a part of the plan: not with --emit'); process.exit(2); }
 if (chamberArg !== undefined && chamberArg !== 'lower' && chamberArg !== 'upper') { console.error('--chamber must be lower or upper'); process.exit(2); }
 if (!state || !/^[A-Z]{2}$/.test(state) || !root || !sessionIds.length || sessionIds.some((s) => !Number.isInteger(s) || s <= 0)) {
-  console.error('usage: --state XX --datasets <dir> --sessions <id,id> [--chamber lower|upper] [--json <file>] [--emit <dir>] [--apply]');
+  console.error('usage: --state XX --datasets <dir> --sessions <id,id> [--series FROM-TO] [--chamber lower|upper] [--json <file>] [--emit <dir>] [--apply]');
   process.exit(2);
 }
+if (series && sessionIds.length !== 1) { console.error('--series names one session'); process.exit(2); }
+if (series && onlyPeople) { console.error('--series with --only-people is not built'); process.exit(2); }
 const TRUSTED = ['seat', 'id_crosswalk', 'manual'];
 const n = (x: number) => x.toLocaleString('en-US');
 const jurisdiction = jurisdictionFor(state);
@@ -97,17 +109,25 @@ async function main(): Promise<number> {
   const candidates = await loadSeatCandidates(state!);
 
   for (const sid of sessionIds) {
-    const cw = crosswalk.find((r) => r.legiscanSessionId === sid);
+    const cw = rowForLegiscanSession(crosswalk, state!, sid, series);
     if (!cw || cw.heldBy !== 'legiscan') {
-      console.error(`refused: ${state} LegiScan session ${sid} has no crosswalk row held by legiscan (data/bill-history/session-crosswalk.tsv)`);
+      console.error(`refused: ${state} LegiScan session ${sid}${series ? ` series ${series.from}-${series.to}` : ''} has no crosswalk row held by legiscan (data/bill-history/session-crosswalk.tsv)`);
       return 1;
     }
+    // A series row shares its dataset with the regular row, whose supplement must refuse these bills (special_series),
+    // or a roll call would be stored in both sessions.
+    const seriesFrom = SPECIAL_SERIES_FROM[state!];
+    if (series && (seriesFrom === undefined || series.from < seriesFrom)) {
+      console.error(`refused: series ${series.from}-${series.to}: the ${state} regular supplement refuses only bills numbered ${seriesFrom ?? '(no SPECIAL_SERIES_FROM)'}+`);
+      return 1;
+    }
+    const sessionExternalId = legiscanSessionExternalId(cw);
     const entry = entries.get(sid);
     if (!entry) { console.error(`refused: session ${sid} is not in the saved dataset list`); return 1; }
     const owned = await pool.query('SELECT 1 FROM essentials.legiscan_dataset_state WHERE legiscan_session_id = $1', [sid]);
     if (owned.rows.length) { console.error(`refused: session ${sid} is loaded by the weekly LegiScan job (legiscan_dataset_state row)`); return 1; }
     const other = await pool.query(
-      `SELECT source FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, String(sid)]);
+      `SELECT source FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`, [jurisdiction, sessionExternalId]);
     if (other.rows.some((r) => r.source !== 'legiscan')) { console.error(`refused: session ${sid} exists with source ${other.rows[0].source}`); return 1; }
 
     const ds = openDiskDataset(root!, state!, sid);
@@ -129,7 +149,21 @@ async function main(): Promise<number> {
     const plan = planDiskSession({
       state: state!, dataset: ds, entry, bridge, ambiguous, corrections: allCorrections.filter((x) => x.sessionId === sid),
       copies: sessionCopies(loadCopies(), state!, 'legiscan', String(sid)), chambers: chamberArg ? new Set([chamberArg]) : undefined,
+      series: series ? { ...series, name: `${cw.identifier} ${STATE_NAMES[state!] ?? state} Special Session` } : undefined,
     });
+    if (series) {
+      // A planned bill stored in another session would be moved by the write (ON CONFLICT (external_id, jurisdiction)): refuse.
+      const elsewhere = await pool.query(
+        `SELECT b.external_id, s.external_id AS session FROM essentials.legislative_bills b
+           JOIN essentials.legislative_sessions s ON s.id = b.session_id
+          WHERE b.jurisdiction = $1 AND b.external_id = ANY($2::text[]) AND s.external_id <> $3`,
+        [jurisdiction, plan.bills.map((b) => b.externalId), sessionExternalId]);
+      if (elsewhere.rows.length) {
+        console.error(`refused: ${elsewhere.rows.length} planned bill(s) are stored in another session (first ${elsewhere.rows[0].external_id} in ${elsewhere.rows[0].session})`);
+        return 1;
+      }
+      console.log(`  series ${series.from}-${series.to}: left out ${n(plan.seriesLeftOut.bills)} bills and ${n(plan.seriesLeftOut.rollCalls)} roll calls of the rest of the dataset; session ${sessionExternalId} dated ${plan.session!.startDate ?? '?'}..${plan.session!.endDate ?? '?'}`);
+    }
     plans.push(plan);
     if (onlyPeople) {
       // plan.counts stay the FULL plan's (the read-back target, and what the lines below print); only the rows to write narrow.
