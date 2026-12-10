@@ -108,6 +108,8 @@ try {
     if (driftOnly) { for (const l of before.slice(0, 40)) console.log(`  ${l}`); if (before.length) exitCode = 1; continue; }
     const bc = p.billCopies;
     if (!bc) { console.log('  no bill-copies.tsv pair in this session: nothing to do'); continue; }
+    const cross = bc.pairs.filter((x) => x.keptSession);
+    if (cross.length) throw new Error(`${cross.length} bill-copies.tsv row(s) name a kept bill of another session (kept_session, e.g. ${cross[0].copyBill} = ${cross[0].keptSession} ${cross[0].keptBill}): this tool only cleans pairs within one session; remove those stored copies with a reviewed migration`);
 
     const client: PoolClient = await pool.connect();
     const q: Q = (s, x) => client.query(s, x);

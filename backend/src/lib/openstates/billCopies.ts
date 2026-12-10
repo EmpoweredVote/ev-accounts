@@ -47,33 +47,45 @@ export interface BillCopy {
   evidence: string;
   checked: string;
   note: string;
+  /**
+   * The session of the kept bill, when it is not the copy's (`kept_session`, optional 8th column; ND 2021: the dump files
+   * the 21 bills of the 2021 special session under the regular session 67 too). A copy across sessions is only left out:
+   * it must carry no roll call (moving a roll call across sessions is refused), and when the kept session is planned in the
+   * same run its bill must be one object with the same title.
+   */
+  keptSession?: string;
 }
 
 export const BILL_COPIES_FILE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../data/bill-history/bill-copies.tsv');
 const HEADER = ['state', 'session', 'copy_bill', 'kept_bill', 'evidence', 'checked', 'note'];
+/** The header with the optional `kept_session` column; a row may then leave it out (same session). */
+const HEADER_KEPT_SESSION = [...HEADER, 'kept_session'];
 
 /** Parse the file. Refuses a malformed row, a bill listed twice, and a bill listed both as a copy and as kept. */
 export function parseBillCopies(text: string): BillCopy[] {
   const lines = text.split('\n').filter((l) => l.trim() && !l.startsWith('#'));
   if (!lines.length) return [];
-  if (lines[0] !== HEADER.join('\t')) throw new Error(`bill-copies: header must be ${HEADER.join(', ')}`);
+  const withKept = lines[0] === HEADER_KEPT_SESSION.join('\t');
+  if (!withKept && lines[0] !== HEADER.join('\t')) throw new Error(`bill-copies: header must be ${HEADER_KEPT_SESSION.join(', ')} (kept_session optional)`);
   const out: BillCopy[] = [];
   const copies = new Set<string>();
   const kept = new Set<string>();
   for (const [i, line] of lines.slice(1).entries()) {
     const f = line.split('\t');
     const where = `bill-copies line ${i + 2}`;
-    if (f.length !== HEADER.length) throw new Error(`${where}: ${f.length} fields, want ${HEADER.length}`);
+    if (f.length !== HEADER.length && !(withKept && f.length === HEADER_KEPT_SESSION.length)) throw new Error(`${where}: ${f.length} fields, want ${HEADER.length}${withKept ? ` or ${HEADER_KEPT_SESSION.length}` : ''}`);
     const [state, session, copyBill, keptBill, evidence, checked, note] = f;
+    const keptSession = f[7]?.trim() || undefined;
     if (!/^[A-Z]{2}$/.test(state)) throw new Error(`${where}: state ${state}`);
     if (!session) throw new Error(`${where}: no session`);
-    if (!copyBill.trim() || !keptBill.trim() || copyBill === keptBill) throw new Error(`${where}: copy_bill and kept_bill must be two bill identifiers`);
+    if (keptSession === session) throw new Error(`${where}: kept_session equals session; leave it empty`);
+    if (!copyBill.trim() || !keptBill.trim() || (copyBill === keptBill && !keptSession)) throw new Error(`${where}: copy_bill and kept_bill must be two bill identifiers`);
     if (!/^https?:\/\//.test(evidence)) throw new Error(`${where}: evidence must be the legislature's page (a URL)`);
-    const c = `${state}|${session}|${copyBill}`, k = `${state}|${session}|${keptBill}`;
+    const c = `${state}|${session}|${copyBill}`, k = `${state}|${keptSession ?? session}|${keptBill}`;
     if (copies.has(c)) throw new Error(`${where}: ${c} is listed twice as a copy`);
     if (kept.has(k)) throw new Error(`${where}: ${k} is listed twice as kept`);
     copies.add(c); kept.add(k);
-    out.push({ state, session, copyBill, keptBill, evidence, checked, note });
+    out.push({ state, session, copyBill, keptBill, evidence, checked, note, ...(keptSession ? { keptSession } : {}) });
   }
   for (const r of out) {
     if (kept.has(`${r.state}|${r.session}|${r.copyBill}`)) throw new Error(`bill-copies: ${r.state} ${r.session} ${r.copyBill} is listed both as a copy and as kept`);

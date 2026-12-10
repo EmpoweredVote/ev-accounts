@@ -1160,6 +1160,60 @@ describe('planOpenStatesImport: one bill under two bill objects (bill-copies.tsv
   });
 });
 
+describe('planOpenStatesImport: a copy of a bill of another session (bill-copies.tsv kept_session, ND 2021 special)', () => {
+  // The dump files ND's 2021 special-session bills under the regular session 67 too. Here the fixture session 2019-2020 holds
+  // "HB 1001" of a special session (ocd-bill/bs1) beside its own bills; the kept bill is in a session not planned.
+  function crossExtract(o: { withVote?: boolean } = {}) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-billcopy-x-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const add = (f: string, lines: string[]) => fs.appendFileSync(path.join(dir, `${f}.tsv`), lines.join('\n') + '\n');
+    add('bill', ['x\tocd-bill/bs1\tHB 1504\tConcerning a special session.\t{bill}\t{}\tsess-1\t2019-11-08T05:00:00+00:00\t2019-11-12\tFiled.\t\\N']);
+    add('billsource', ['ss1\t\thttps://www.ndlegis.gov/assembly/67-2021/special/bill-overview/bo1504.html\tocd-bill/bs1']);
+    add('billsponsorship', ['sps1\tAlpha\tperson\tf\tcosponsor\tocd-bill/bs1\t\\N\tocd-person/A']);
+    if (o.withVote) {
+      add('voteevent', ['.\tocd-vote/vs1\t\tPassage\t{}\t2019-11-10\tpass\tocd-bill/bs1\t\\N\tsess-1\tocd-organization/house']);
+      add('votecount', ['cs1\tyes\t1\tocd-vote/vs1']);
+      add('personvote', ['ps1\tyes\tAlpha\t\tocd-vote/vs1\tocd-person/A']);
+    }
+    return dir;
+  }
+  const ROW: BillCopy = { state: 'WA', session: '2019-2020', copyBill: 'HB 1504', keptBill: 'HB 1504', keptSession: '2019S1', evidence: 'https://www.ndlegis.gov/assembly/67-2021/special/bill-overview/bo1504.html', checked: '2026-12-10', note: '' };
+  const run = (dir: string, billCopies: BillCopy[]) => planOpenStatesImport({
+    state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query, billCopies,
+  });
+
+  it('leaves the copy out of its session (bill, sponsors); the rest of the plan is unchanged', async () => {
+    const [base] = await run(FIXTURE, []);
+    const [p] = await run(crossExtract(), [ROW]);
+    expect(p.bills).toEqual(base.bills);
+    expect(p.votes).toEqual(base.votes);
+    expect(p.counts.cosponsors).toBe(base.counts.cosponsors);
+    expect(p.billCopies).toEqual({ bills: 1, rollCallsDropped: 0, rollCallsMoved: 0, pairs: [{
+      copyBill: 'HB 1504', keptBill: 'HB 1504', keptSession: '2019S1', copyExternalId: 'ocd-bill/bs1', keptExternalId: '', droppedRollCalls: {}, movedRollCalls: [] }] });
+  });
+
+  it('control: without the row the copy is planned as a bill of the session', async () => {
+    const [p] = await run(crossExtract(), []);
+    expect(p.bills.map((b) => b.number)).toContain('HB 1504');
+    expect(p.billCopies).toBeUndefined();
+  });
+
+  it('refuses a copy that carries a roll call (never moved across sessions), and a row naming a bill the session lacks', async () => {
+    await expect(run(crossExtract({ withVote: true }), [ROW])).rejects.toThrow(/carries roll call ocd-vote\/vs1; a roll call is never moved across sessions/);
+    await expect(run(crossExtract(), [{ ...ROW, copyBill: 'HB 9999', keptBill: 'HB 9999' }])).rejects.toThrow(/holds 0 bill object\(s\) HB 9999 in this session/);
+  });
+
+  it('parses kept_session (optional 8th column) and refuses kept_session equal to session', () => {
+    const H8 = 'state\tsession\tcopy_bill\tkept_bill\tevidence\tchecked\tnote\tkept_session';
+    const r7 = 'IN\t2024\tSJ 19\tSJR 19\thttps://iga.in.gov/x\t2026-12-08\tn';
+    const r8 = (k = '67S1') => `ND\t67\tHB 1504\tHB 1504\thttps://ndlegis.gov/x\t2026-12-10\tn\t${k}`;
+    expect(parseBillCopies([H8, r7, r8()].join('\n')).map((r) => r.keptSession)).toEqual([undefined, '67S1']);
+    expect(() => parseBillCopies([H8, r8('67')].join('\n'))).toThrow(/kept_session equals session/);
+    expect(() => parseBillCopies(['state\tsession\tcopy_bill\tkept_bill\tevidence\tchecked\tnote', r8()].join('\n'))).toThrow(/8 fields, want 7/);
+    expect(() => parseBillCopies([H8, r8(), r8()].join('\n'))).toThrow(/listed twice/);
+  });
+});
+
 /**
  * A roll call whose listed voters leave out a whole side its own totals count (Idaho, bill-history 4.x ID, 2026-12-08): on
  * a tie, the dump lists the ayes as "no" and drops the nays (2024 S 1323, Senate veto override, 17-17-1: the 17 "no" voters

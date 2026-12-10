@@ -15,7 +15,10 @@
 # pre-filed number of HJR 5001 (first read 2022-01-11). Both cite sdlegislature.gov bill 22633; the legislature's API
 # files bill 22633 as HJR 5001, and its 2022 bill list (session 64) holds no HJR 1 (joint resolutions HJR 5001-5003,
 # SJR 501-503). HJR 1 lists 14 of HJR 5001's sponsors. Saved: research/bill-history/night-looks/evidence/ (SHA256SUMS).
-state	session	copy_bill	kept_bill	evidence	checked	note
+# kept_session (optional, empty = the same session): the kept bill is in ANOTHER session. The copy is only left out of its
+# session (bill, sponsors, cosponsors); a copy carrying a roll call stops the plan. ND 2021: the dump files the 21 bills of
+# the 2021 special session (67S1) under the regular session 67 too; ndlegis.gov files them under the special session only.
+state	session	copy_bill	kept_bill	evidence	checked	note	kept_session
 IN	2024	HC 1	HCR 1	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/1	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 1 (2023-11-23)
 IN	2024	HC 2	HCR 2	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/2	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 2 (2024-01-06); its one roll call only it carries moves to HCR 2
 IN	2024	HC 3	HCR 3	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/3	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 3 (2024-01-06); its one roll call only it carries moves to HCR 3

@@ -226,6 +226,8 @@ export function seatsOn(rows: Array<Record<string, unknown>>, pid: string, chamb
 
 export interface BillCopyPair {
   copyBill: string; keptBill: string; copyExternalId: string; keptExternalId: string;
+  /** A copy of a bill of another session (bill-copies.tsv kept_session): left out; keptExternalId is empty unless that session is planned. */
+  keptSession?: string;
   /** Roll calls of the copy that are the same roll call as one of the kept bill: copy id → kept id. */
   droppedRollCalls: Record<string, string>;
   /** Roll calls only the copy carries, planned on the kept bill. */
@@ -853,6 +855,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   const copyOf = new Map<string, string>(); // copy bill uuid → kept bill uuid
   const sponsorChecks: Array<{ where: string; copy: BillWork; kept: BillWork }> = [];
   const copyPairs = new Map<string, BillCopyPair>(); // by copy bill uuid
+  const crossCopies = new Map<string, string>(); // copy bill uuid → row label, for a copy of a bill of another session
   const billCopyRows = (opts.billCopies ?? loadBillCopies()).filter((c) => c.state === state);
   for (const plan of loadBySessionUuid.values()) {
     const rowsHere = billCopyRows.filter((c) => c.session === plan.identifier);
@@ -861,6 +864,27 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     for (const [id, b] of bills) if (b.plan === plan) byNumber.set(b.bill.number, [...(byNumber.get(b.bill.number) ?? []), id]);
     const sponsorSet = (b: BillWork) => b.sponsorships.filter((s) => s.entity === 'person').map((s) => `${s.personId ?? s.name}|${s.primary}`).sort().join(',');
     for (const c of rowsHere) {
+      if (c.keptSession) {
+        // A copy of a bill of ANOTHER session (ND 2021: the special session's bills filed under 67 too): left out, never moved.
+        const where = `bill-copies.tsv: ${state} ${c.session} ${c.copyBill} = ${c.keptSession} ${c.keptBill}`;
+        const ci = byNumber.get(c.copyBill) ?? [];
+        if (ci.length !== 1) throw new Error(`${where}: the extract holds ${ci.length} bill object(s) ${c.copyBill} in this session, want one. Re-check the row.`);
+        const keptPlan = [...loadBySessionUuid.values()].find((p) => p.identifier === c.keptSession);
+        let keptId = '';
+        if (keptPlan) {
+          const ki = [...bills].filter(([, b]) => b.plan === keptPlan && b.bill.number === c.keptBill).map(([id]) => id);
+          if (ki.length !== 1) throw new Error(`${where}: the extract holds ${ki.length} bill object(s) ${c.keptBill} in ${c.keptSession}, want one. Re-check the row.`);
+          if (bills.get(ci[0])!.bill.title !== bills.get(ki[0])!.bill.title) throw new Error(`${where}: the titles differ, so they are not shown to be one bill. Re-check the row.`);
+          keptId = ki[0];
+        }
+        crossCopies.set(ci[0], where);
+        copyPairs.set(ci[0], { copyBill: c.copyBill, keptBill: c.keptBill, keptSession: c.keptSession, copyExternalId: ci[0], keptExternalId: keptId, droppedRollCalls: {}, movedRollCalls: [] });
+        bills.delete(ci[0]);
+        plan.billCopies ??= { bills: 0, rollCallsDropped: 0, rollCallsMoved: 0, pairs: [] };
+        plan.billCopies.bills++;
+        plan.billCopies.pairs.push(copyPairs.get(ci[0])!);
+        continue;
+      }
       const where = `bill-copies.tsv: ${state} ${c.session} ${c.copyBill} = ${c.keptBill}`;
       const ci = byNumber.get(c.copyBill) ?? [], ki = byNumber.get(c.keptBill) ?? [];
       if (ci.length !== 1 || ki.length !== 1) throw new Error(`${where}: the extract holds ${ci.length} bill object(s) ${c.copyBill} and ${ki.length} ${c.keptBill} in this session, want one each. Re-check the row.`);
@@ -918,6 +942,9 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         });
       }
       continue;
+    }
+    if (r.bill_id && crossCopies.has(r.bill_id)) {
+      throw new Error(`${crossCopies.get(r.bill_id)}: the copy carries roll call ${r.id}; a roll call is never moved across sessions. Decide it on the legislature's record first.`);
     }
     const fromCopy = r.bill_id && copyOf.has(r.bill_id) ? r.bill_id : undefined;
     const billId = fromCopy ? copyOf.get(fromCopy)! : r.bill_id;
