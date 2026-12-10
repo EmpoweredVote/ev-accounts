@@ -25,6 +25,7 @@ import {
   getStatewideOfficials,
   getFederalOfficials,
   getPoliticiansByGovernmentList,
+  getPoliticiansByArea,
 } from './essentialsBrowseService.js';
 
 const read = (rel: string) => fs.readFileSync(path.resolve(__dirname, rel), 'utf-8');
@@ -669,5 +670,139 @@ describe('office_description reaches every browse read path', () => {
     const [rec] = await getStatewideOfficials('CA');
 
     expect(rec.office_description).toBe('');
+  });
+});
+
+/**
+ * 🔴 A VACANT SEAT ON THE BROWSE LANE.
+ *
+ * Measured read-only on production 2026-12-10, the same county asked both ways:
+ *
+ *     BROWSE  by-area(18097 Marion County, IN):  185 rows; Sheriff rows = 0
+ *     ADDRESS by-jurisdiction(county=18097):      46 rows; Sheriff rows = 1 (vacant, 156-char desc)
+ *
+ * Every browse query INNER JOINed essentials.office_current_holder, so a seat with no holder had
+ * no row to return — not an empty card, nothing. 70 of the 71 offices flagged vacant that day had
+ * no holder, 28 of them carrying a description nobody could reach by browsing. The address lane
+ * (districtQueries.ts) LEFT JOINs the holder and admits `o.is_vacant = true`, which is how a
+ * vacant row arrives there with `id = null` and `seat_status = 'vacant'`.
+ *
+ * ⚠ THE DEDUP KEY IS THE OTHER HALF, AND IT IS THE HALF THAT BITES SILENTLY. Both browse paths
+ * merge their sources with `new Set()` on `row.id`. Every vacant row has `id = null`, so the
+ * FIRST vacant seat in an area would swallow all the others and the bug would read as "browse
+ * shows one vacant seat" rather than as a crash. `o.id AS office_id` is the only key such a row
+ * has — districtQueries.ts says so in those words.
+ *
+ * ⚖ HELD ROWS ARE DELIBERATELY UNCHANGED. The DISTINCT ON stays person-rooted for anyone who
+ * holds the seat — `COALESCE(p.id::text, o.id::text)` — so a person holding two offices still
+ * collapses to one browse row exactly as before. Re-rooting browse onto the office would have
+ * changed what every area page returns for those people, which is a product change nobody asked
+ * for; admitting vacant seats does not require it.
+ */
+describe('a vacant seat reaches the browse lane', () => {
+  beforeEach(() => {
+    vi.mocked(pool.query).mockReset();
+  });
+
+  it('🔴 no browse query that returns people may INNER JOIN the current holder', () => {
+    // The one survivor is getStatesWithData, which COUNTS PEOPLE per state. A seat with nobody in
+    // it has no person to count, so an inner join is right there and only there.
+    const inner = [...SOURCE.matchAll(/\n\s+JOIN essentials\.office_current_holder/g)].length;
+    const left = [...SOURCE.matchAll(/LEFT JOIN essentials\.office_current_holder/g)].length;
+
+    expect(inner).toBe(1);
+    expect(left).toBe(7);
+  });
+
+  it('🔴 every one of those seven admits a seat flagged vacant', () => {
+    expect([...SOURCE.matchAll(/OR o\.is_vacant = true/g)].length).toBe(7);
+    // and the politician join must be LEFT too, or the vacant office is dropped one join later
+    expect([...SOURCE.matchAll(/LEFT JOIN essentials\.politicians p ON p\.id = och\.politician_id/g)].length).toBe(7);
+  });
+
+  it('🔴 no query still de-duplicates on the politician id alone', () => {
+    expect(SOURCE).not.toMatch(/^\s*(SELECT )?DISTINCT ON \(p\.id\)/m);
+    expect(SOURCE).not.toMatch(/^\s*ORDER BY p\.id$/m);
+  });
+
+  it('getStatewideOfficials returns a seat nobody holds, as a vacant row', async () => {
+    vi.mocked(pool.query)
+      .mockResolvedValueOnce({
+        rows: [{ id: null, office_id: 'o-sheriff', office_title: 'Sheriff', is_vacant: true, office_description: 'The chief law enforcement official.' }],
+      } as never)
+      .mockResolvedValueOnce({ rows: [] } as never);
+
+    const [rec] = await getStatewideOfficials('CA');
+
+    expect(rec.id).toBeNull();
+    expect(rec.seat_status).toBe('vacant');
+    expect(rec.office_id).toBe('o-sheriff');
+    expect(rec.is_vacant).toBe(true);
+    expect(rec.office_description).toBe('The chief law enforcement official.');
+    expect(rec.images).toEqual([]); // no person, so nothing to attach and nothing to crash on
+  });
+
+  it('🔴 TWO vacant seats in one area are TWO rows, not one', async () => {
+    // The null-id collapse. Both rows carry id = null; only office_id tells them apart.
+    warmStore('1836003', 'G4110', []);
+    vi.mocked(pool.query).mockImplementation((q: unknown) => {
+      const sql = String(q);
+      if (sql.includes('FROM essentials.geofence_boundaries WHERE geo_id')) {
+        return Promise.resolve({ rows: [] }) as never; // no state resolved -> statewide leg skipped
+      }
+      if (sql.includes('FROM essentials.districts d')) {
+        return Promise.resolve({
+          rows: [
+            { id: null, office_id: 'o-sheriff', office_title: 'Sheriff', is_vacant: true },
+            { id: null, office_id: 'o-assessor', office_title: 'Assessor', is_vacant: true },
+          ],
+        }) as never;
+      }
+      return Promise.resolve({ rows: [] }) as never;
+    });
+
+    const recs = await getPoliticiansByArea('1836003', 'G4110');
+
+    expect(recs.map((r) => r.office_id).sort()).toEqual(['o-assessor', 'o-sheriff']);
+    expect(recs.every((r) => r.seat_status === 'vacant')).toBe(true);
+  });
+
+  it('🔴 TWO vacant seats on a government list are TWO rows, not one', async () => {
+    vi.mocked(pool.query).mockImplementation((q: unknown) => {
+      const sql = String(q);
+      if (sql.includes('JOIN essentials.offices o ON o.chamber_id = ch.id')) {
+        return Promise.resolve({
+          rows: [
+            { id: null, office_id: 'o-d1', office_title: 'Council Member (District 1)', is_vacant: true },
+            { id: null, office_id: 'o-d3', office_title: 'Council Member (District 3)', is_vacant: true },
+          ],
+        }) as never;
+      }
+      return Promise.resolve({ rows: [] }) as never;
+    });
+
+    const recs = await getPoliticiansByGovernmentList(['0602252'], 'CA', { skipOverlap: true });
+
+    expect(recs.map((r) => r.office_id).sort()).toEqual(['o-d1', 'o-d3']);
+    expect(recs.every((r) => r.seat_status === 'vacant')).toBe(true);
+  });
+
+  it('CONTROL: one PERSON arriving from two sources is still ONE row', async () => {
+    // Held rows keep their person-rooted dedup. If this ever fails, the fix re-rooted browse onto
+    // the office and every area page grew duplicate people.
+    vi.mocked(pool.query).mockImplementation((q: unknown) => {
+      const sql = String(q);
+      if (sql.includes('JOIN essentials.offices o ON o.chamber_id = ch.id')) {
+        return Promise.resolve({ rows: [{ id: 'p-1', office_id: 'o-mayor', full_name: 'A Mayor' }] }) as never;
+      }
+      if (sql.includes('NATIONAL_UPPER')) {
+        return Promise.resolve({ rows: [{ id: 'p-1', office_id: 'o-other', full_name: 'A Mayor' }] }) as never;
+      }
+      return Promise.resolve({ rows: [] }) as never;
+    });
+
+    const recs = await getPoliticiansByGovernmentList(['0602252'], 'CA', { skipOverlap: true });
+
+    expect(recs.filter((r) => r.id === 'p-1')).toHaveLength(1);
   });
 });
