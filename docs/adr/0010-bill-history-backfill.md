@@ -802,6 +802,32 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   `openstates-import.ts --only-people` leaves out a named person's planned vote when the session holds a LegiScan row of
   that person on the same bill and day (`dropVotesLegiScanHolds`, onlyPeoplePlan.ts; a vote already stored as an Open
   States row is kept). Two roll calls of one bill and day both go: a refusal only delays a gain.
+- **Utah: the CO/HI/MN form, one list a year for both chambers, and the seat when a nickname hides the name (added
+  2026-12-10, 4x UT no-person-id follow-up; decided under Chris's blanket permission, for his review; Chris 2026-12-10: the
+  Legislature's own pages before any LegiScan route).** The dump gives no person id to any Utah voter of 2017–2020 (about
+  395,000 votes) and to some of 2021–2024, and prints each as the roll calls print them: a family name and initials
+  (`Kennedy, M.`, `Buxton, D. G.`, `Maloy, A.C.`, `Strong M.A.`, `Kyle, J`), once with a given name (`King, Brian S.`). The
+  list is the Legislature's "Legislators By Year" page, `le.utah.gov/asp/roster/roster.asp?year=<year>` (robots.txt allows
+  it; read at its 10-second crawl delay): both chambers, "Family, Given M.", Representative / Senator, district. It holds
+  everyone who sat that year, a mid-year successor beside the member they replaced, except members seated late in the
+  year (2018S2 `Judkins, M.`, 2019S1 `Christiansen, S.`: they fit no row and link no one); 2018's "Citizen Initiative"
+  row (District 99) is no member and is skipped. A session reads its year's list. Rules 3–6 as for CO/HI/MN. Rule 1: the
+  family name and every initial fit exactly one row, in the roll call's chamber for a floor vote (its address says
+  `house=H|S`) and in the **whole list for a committee vote** (`mtgvotes.jsp`: the dump files it under the bill's chamber,
+  not the committee's); `Kyle, J` is read as `Kyle, J.`; `King, Brian S.` fits the row whose family name and first given
+  name are those (`surname_given`). Rule 2 as for CO/HI/MN, the given name after an initial counting as a given name
+  (`Maloy, A. Cory`), plus: **when no Open States person fits by name**, because Open States stores the name a member goes
+  by (`Mike Kennedy` for `Kennedy, Michael S.`, `Gregg Buxton` for `Buxton, David G.`, `Jay Cobb` for `Cobb, James F.`),
+  the row's seat decides — exactly one Open States person of the family name has a membership in the row's chamber and
+  district during the list's year, and that person's given name starts with an initial of the row's given names (routes
+  record `person_by: "seat"`). Two Open States records for one member still refuse (`Owens, D.`, `Coleman, K.`: a
+  hand-checked `name_overrides.json` entry may settle them). Checks (no record pairs by person: the floor-vote pages,
+  `svotes.jsp`, are disallowed by robots.txt): Open States' own link of the same label and chamber in any other session,
+  by politician — 311,578 linked votes agree, 0 differ, 115,686 have no other link; trading two labels' people stops it;
+  a term check (every linked vote of a person we hold falls in an Open States membership; the 5,598 outside are three
+  people we do not hold); no person twice on a roll call; and a sample of 25 committee pages (`mtgvotes.jsp`, allowed),
+  whose names and positions equal the dump's and whose committee's chamber is the linked person's. Linked 427,264 votes
+  of 171 people, about 192,000 of them for the 80 we hold.
 - **California: a list that prints the label (added 2026-12-08, bill-history 4.x CA; decided overnight under Chris's
   blanket permission, for his review).** The Legislature's PUBINFO download holds LEGISLATOR_TBL: each member of a
   two-year session by the label its roll calls print (`author_name`: `Fong`, `Gonzalez Fletcher`), with first and last
