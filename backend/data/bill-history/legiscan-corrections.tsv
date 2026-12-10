@@ -1399,3 +1399,57 @@ tally	2002	1434708	SB2820	2024-04-23						25	2	https://wapp.capitol.tn.gov/apps/
 tally	2002	1289341	SB600	2023-03-30						66	22	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0600&ga=113
 tally	2002	1308470	HB100	2023-04-21						27	0	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0100&ga=113
 tally	2002	1269737	SB621	2023-03-06						9	18	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0621&ga=113
+# tally (follow-ups run 3, B1, 2026-12-10; 4x MS item 2): MS 2026 (LegiScan 2249), 50 roll calls whose yea and nay totals on the
+# Legislature's vote sheet (read by word coordinates; every list's length equals its printed total and the sheet lists the whole
+# chamber; sha256 in .planning/research/bill-history/followups/ms/sheets/INDEX.txt and .../ms/fu3/sheets/INDEX.txt) equal Open States'
+# and not LegiScan's. Stored rows corrected by CA_0701 (old values in its header), before the keep-LegiScan merge of MS 2026.
+tally	2249	1615370	HB534	2026-01-21						97	17	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0160003.pdf
+tally	2249	1618573	HB1117	2026-01-28						114	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0230009.pdf
+tally	2249	1618663	HB565	2026-01-28						116	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0230010.pdf
+tally	2249	1623753	HB1665	2026-02-04						79	38	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0300038.pdf
+tally	2249	1625156	HB981	2026-02-05						105	12	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0310027.pdf
+tally	2249	1628638	HB672	2026-02-10						61	48	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0360011.pdf
+tally	2249	1630558	HB1597	2026-02-11						99	17	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0370006.pdf
+tally	2249	1633517	SB2208	2026-02-13						38	12	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0390002.pdf
+tally	2249	1633306	SB2587	2026-02-13						37	13	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0390003.pdf
+tally	2249	1642807	SB3104	2026-02-24						49	2	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0500003.pdf
+tally	2249	1643609	SB3105	2026-02-24						51	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0500004.pdf
+tally	2249	1644092	HB1945	2026-02-25						112	1	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510024.pdf
+tally	2249	1644215	HB4040	2026-02-25						120	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510017.pdf
+tally	2249	1644579	HB4060	2026-02-25						115	1	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510019.pdf
+tally	2249	1644109	HB4065	2026-02-25						113	4	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0510020.pdf
+tally	2249	1645456	SB2824	2026-02-25						46	3	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510004.pdf
+tally	2249	1645267	SB2840	2026-02-25						49	1	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510008.pdf
+tally	2249	1645650	SB2867	2026-02-25						49	1	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510005.pdf
+tally	2249	1645332	SB2868	2026-02-25						50	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510010.pdf
+tally	2249	1645248	SB3109	2026-02-25						50	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510006.pdf
+tally	2249	1645124	SB3110	2026-02-25						44	6	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510012.pdf
+tally	2249	1645386	SB3116	2026-02-25						46	4	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510018.pdf
+tally	2249	1645108	SB3124	2026-02-25						46	4	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510014.pdf
+tally	2249	1645406	SB3191	2026-02-25						50	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510020.pdf
+tally	2249	1645464	SB3227	2026-02-25						50	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510015.pdf
+tally	2249	1645573	SB3228	2026-02-25						50	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510016.pdf
+tally	2249	1645502	SB3229	2026-02-25						50	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0510017.pdf
+tally	2249	1649991	HB1758	2026-03-02						51	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0560002.pdf
+tally	2249	1653049	SB2018	2026-03-04						121	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0580013.pdf
+tally	2249	1653647	SB2288	2026-03-04						118	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0580044.pdf
+tally	2249	1655241	SB2110	2026-03-05						119	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590030.pdf
+tally	2249	1655704	SB2314	2026-03-05						120	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590031.pdf
+tally	2249	1655218	SB2432	2026-03-05						86	32	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590032.pdf
+tally	2249	1655378	SB2471	2026-03-05						118	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590033.pdf
+tally	2249	1654866	SB2835	2026-03-05						119	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590009.pdf
+tally	2249	1655011	SB2873	2026-03-05						118	1	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590012.pdf
+tally	2249	1655379	SB3111	2026-03-05						96	14	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0590014.pdf
+tally	2249	1663531	HB4003	2026-03-16						114	2	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0700005.pdf
+tally	2249	1663442	HB4112	2026-03-16						115	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0700006.pdf
+tally	2249	1664785	SB2824	2026-03-17						118	1	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0710006.pdf
+tally	2249	1664071	SB3110	2026-03-17						122	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0710010.pdf
+tally	2249	1664068	SB3229	2026-03-17						116	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0710004.pdf
+tally	2249	1672255	HB1912	2026-03-29						116	2	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830019.pdf
+tally	2249	1672287	HB1989	2026-03-29						99	11	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830062.pdf
+tally	2249	1672222	SB2726	2026-03-29						118	1	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830071.pdf
+tally	2249	1672308	SB3070	2026-03-29						118	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830055.pdf
+tally	2249	1672208	SB3111	2026-03-29						99	12	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0830067.pdf
+tally	2249	1673172	HB1896	2026-03-30						118	0	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0840042.pdf
+tally	2249	1673966	HB1662	2026-03-31						90	10	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0850014.pdf
+tally	2249	1675123	SB2828	2026-04-01						94	21	https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0860011.pdf

@@ -15,13 +15,14 @@ import { openDiskDataset, parseCorrections, planDiskSession, type Correction } f
 const here = path.dirname(fileURLToPath(import.meta.url));
 const CORRECTIONS = path.resolve(here, '../../../data/bill-history/legiscan-corrections.tsv');
 const CA_0663 = path.resolve(here, '../../../migrations/CA_0663_ms_2026_member_votes_from_vote_sheets.sql');
+const CA_0701 = path.resolve(here, '../../../migrations/CA_0701_ms_2026_legiscan_tallies_from_vote_sheets.sql');
 const HASH = 'fedcba9876543210fedcba9876543210';
 const BYSTANDER = 999_999;
 let root: string | undefined;
 afterEach(() => { if (root) fs.rmSync(root, { recursive: true, force: true }); root = undefined; });
 
 function ms2249(): Correction[] {
-  return parseCorrections(fs.readFileSync(CORRECTIONS, 'utf8')).filter((c) => c.sessionId === 2249);
+  return parseCorrections(fs.readFileSync(CORRECTIONS, 'utf8')).filter((c) => c.sessionId === 2249 && c.kind === 'member');
 }
 
 /** A 2249 dataset folder holding one roll call per corrected roll call, each member voting what LegiScan said. */
@@ -101,5 +102,32 @@ describe('MS 2026 (LegiScan 2249) corrections: the 54 CA_0663 votes', () => {
     const rows = ms2249();
     const tampered = rows.map((r, i) => (i === 0 ? { ...r, legiscanVote: r.legiscanVote === 'Yea' ? 'Nay' : 'Yea' } : r));
     expect(() => plan(tampered, rows)).toThrow(/stale/);
+  });
+});
+
+describe('MS 2026 (LegiScan 2249) corrections: the 50 CA_0701 tallies', () => {
+  const tallies = () => parseCorrections(fs.readFileSync(CORRECTIONS, 'utf8')).filter((c) => c.sessionId === 2249 && c.kind === 'tally');
+
+  it("holds 50 tally rows, one per roll call, and says what CA_0701's header and VALUES say (roll call, bill, date, the sheet's totals)", () => {
+    const rows = tallies();
+    expect(rows).toHaveLength(50);
+    expect(new Set(rows.map((r) => r.rollCallId)).size).toBe(50);
+    expect(rows.every((r) => /^https:\/\/billstatus\.ls\.state\.ms\.us\/2026\/pdf\/votes\/(house|senate)\/\d+\.pdf$/.test(r.url))).toBe(true);
+    const sql = fs.readFileSync(CA_0701, 'utf8');
+    const head = sql.split('\n')
+      .map((l) => l.match(/^--\s+legiscan-(\d+)\s+(\S+)\s+(\d{4}-\d\d-\d\d)\s+(House|Senate)\s+(\d+)-(\d+)\s+->\s+(\d+)-(\d+)\s+\((\d+) rows\)\s+(house|senate)\/(\d+)\.pdf/))
+      .filter((m): m is RegExpMatchArray => !!m);
+    expect(head).toHaveLength(50);
+    const values = [...sql.matchAll(/\('legiscan-(\d+)', (\d+), (\d+), (\d+), (\d+), (\d+)\)/g)];
+    expect(values).toHaveLength(50);
+    const fromHead = head.map((m) => [m[1], m[2], m[3], m[7], m[8], `${m[10]}/${m[11]}`].join('|')).sort();
+    const fromValues = values.map((v) => [v[1], v[5], v[6]].join('|')).sort();
+    const fromFile = rows.map((r) => [r.rollCallId, r.billNumber, r.date, r.officialYea, r.officialNay, r.url.split('/votes/')[1].replace('.pdf', '')].join('|')).sort();
+    expect(fromFile).toEqual(fromHead);
+    expect(rows.map((r) => [r.rollCallId, r.officialYea, r.officialNay].join('|')).sort()).toEqual(fromValues);
+    // header old -> new = VALUES old -> new, and every listed roll call changes
+    const hv = new Map(head.map((m) => [m[1], [m[5], m[6], m[7], m[8], m[9]].join('|')]));
+    for (const v of values) expect(hv.get(v[1])).toBe([v[3], v[4], v[5], v[6], v[2]].join('|'));
+    expect(head.every((m) => m[5] !== m[7] || m[6] !== m[8])).toBe(true);
   });
 });
