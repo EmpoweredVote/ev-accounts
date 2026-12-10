@@ -1,0 +1,32 @@
+{
+  "city": "county:18105",
+  "source": "The masthead (right-hand column of page 1) of the council's own minutes, read 2026-12-10. Not from the web. politicianId stays null until the read-only lookup in PR #2149 is run on Chris's Mac.",
+  "mastheads": [
+    {
+      "seen": ["2025-01-14"],
+      "printed": ["Trent Deckard", "Jennifer Crossley", "Marty Hawk", "David G. Henry", "Peter Iversen", "Kate Wiltz", "Vacant"],
+      "note": "Six members and a vacant seat, no officer titles. Read from the scan as an image (no text layer)."
+    },
+    {
+      "seen": [
+        "2025-01-28", "2025-02-11", "2025-02-25", "2025-03-11", "2025-03-25", "2025-04-08", "2025-04-22", "2025-12-09",
+        "2026-01-13", "2026-01-27", "2026-02-10", "2026-02-24", "2026-03-10", "2026-03-24", "2026-04-14", "2026-04-28",
+        "2026-05-12", "2026-05-26", "2026-06-23", "2026-07-14", "2026-07-28", "2026-08-11", "2026-08-25"
+      ],
+      "printed": [
+        "Jennifer Crossley, President", "Peter Iversen, President Pro Tempore", "Trent Deckard", "Liz Feitl",
+        "Marty Hawk", "David G. Henry", "Kate Wiltz"
+      ],
+      "note": "Liz Feitl fills the seat printed Vacant on 2025-01-14. Digital files read as text; scans read as images. On 2026-04-14 and 2026-04-28 the first line was cut by the scan's offset in the image read; the other six lines match."
+    }
+  ],
+  "members": [
+    { "key": "crossley", "name": "Jennifer Crossley", "politicianId": null, "onboardId": null, "variants": ["Jennifer Crossley", "Crossley"] },
+    { "key": "iversen", "name": "Peter Iversen", "politicianId": null, "onboardId": null, "variants": ["Peter Iversen", "Iversen"] },
+    { "key": "deckard", "name": "Trent Deckard", "politicianId": null, "onboardId": null, "variants": ["Trent Deckard", "Deckard"] },
+    { "key": "feitl", "name": "Liz Feitl", "politicianId": null, "onboardId": null, "variants": ["Liz Feitl", "Feitl"] },
+    { "key": "hawk", "name": "Marty Hawk", "politicianId": null, "onboardId": null, "variants": ["Marty Hawk", "Hawk"] },
+    { "key": "henry", "name": "David G. Henry", "politicianId": null, "onboardId": null, "variants": ["David G. Henry", "David Henry", "Henry"] },
+    { "key": "wiltz", "name": "Kate Wiltz", "politicianId": null, "onboardId": null, "variants": ["Kate Wiltz", "Wiltz"] }
+  ]
+}

@@ -62,7 +62,8 @@ describe('parseMinutesListing on the 2026-12-10 page', () => {
 
 describe('meetingsToRead', () => {
   it('keeps one copy per council or special meeting, newest first: 40 on this page', () => {
-    const picked = meetingsToRead(parseMinutesListing(PAGE).entries);
+    const { meetings: picked, conflicts } = meetingsToRead(parseMinutesListing(PAGE).entries);
+    expect(conflicts).toEqual([]);
     expect(picked).toHaveLength(40);
     expect(new Set(picked.map((p) => p.date)).size).toBe(40);
     expect(picked.every((p) => p.kind === 'council' || p.kind === 'special')).toBe(true);
@@ -78,7 +79,7 @@ describe('meetingsToRead', () => {
       '<p><strong><a href="https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/UNSIGNEDTWIN?e=x" target="_blank">2026-02-10 Council Meeting Minutes</a></strong></p>';
     // Signed listed first, then unsigned; and the reverse order. Both must pick the unsigned copy.
     for (const page of [tamper(PAGE, signedLink, signedLink + twin), tamper(PAGE, signedLink, twin + signedLink)]) {
-      const picked = meetingsToRead(parseMinutesListing(page).entries).filter((p) => p.date === '2026-02-10');
+      const picked = meetingsToRead(parseMinutesListing(page).entries).meetings.filter((p) => p.date === '2026-02-10');
       expect(picked).toHaveLength(1);
       expect(picked[0].signed).toBe(false);
       expect(picked[0].url).toContain('UNSIGNEDTWIN');
@@ -87,17 +88,20 @@ describe('meetingsToRead', () => {
   });
 
   it('keeps the SIGNED copy when it is the only one', () => {
-    const picked = meetingsToRead(parseMinutesListing(PAGE).entries).find((p) => p.date === '2026-02-10')!;
+    const picked = meetingsToRead(parseMinutesListing(PAGE).entries).meetings.find((p) => p.date === '2026-02-10')!;
     expect(picked.signed).toBe(true);
     expect(picked.otherCopies).toEqual([]);
   });
 
-  it('two unsigned copies of one meeting are a problem, not a silent pick', () => {
+  it('two unsigned copies of one meeting are a conflict, not a silent pick; the meeting is not read', () => {
     const link =
       '<p><strong><a href="https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQAcMVcJbIzmS49hQWMBtCbSAXyPkCCmYRczEqWUafQ3pZg?e=nlhGcr" target="_blank" rel="noopener">2026-07-28 Council Meeting Minutes</a></strong></p>';
     const twin = '<p><strong><a href="https://monroecounty99.sharepoint.com/:b:/s/X/SECOND?e=1">2026-07-28 Council Meeting Minutes</a></strong></p>';
     const entries = parseMinutesListing(tamper(PAGE, link, link + twin)).entries;
-    expect(() => meetingsToRead(entries)).toThrow(/2026-07-28.*two copies/);
+    const r = meetingsToRead(entries);
+    expect(r.meetings.some((m) => m.date === '2026-07-28')).toBe(false);
+    expect(r.meetings).toHaveLength(39);
+    expect(r.conflicts).toEqual([{ date: '2026-07-28', kind: 'council', urls: [expect.stringContaining('nlhGcr'), expect.stringContaining('SECOND')] }]);
   });
 });
 

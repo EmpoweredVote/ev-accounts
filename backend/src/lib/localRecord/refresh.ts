@@ -15,19 +15,32 @@ import { sameItem, storedForm } from './itemNumber.js';
 import { pickRecordBills, type HeadingSeen } from './recordBills.js';
 import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from './write.js';
 import { EXCEPTION_CAUSES } from './types.js';
+import { fetchListingPage, fetchSharePointFile } from './monroeCounty/fetch.js';
+import { countyPdfText } from './monroeCounty/pdf.js';
+import { COUNTY_READER, runCounty, type CountyMeetingReport } from './monroeCounty/run.js';
+import { sqlCountyStore } from './monroeCounty/sqlStore.js';
 import type { CheckResult, CityScope, ExceptionCause, FeedItem, MinutesParse, ResolvedVote } from './types.js';
 
 export interface CityConfig {
   scope: CityScope;
   slug: string;
+  /** Which reader runs this city: 'onboard' (Bloomington's OnBoard feeds) or 'monroe-county-minutes'. See READERS. */
   reader: string;
   base: string;
   /** chambers.slug of the council; its offices are read for terms. */
   chamberSlug: string;
   /** offices.normalized_position_name of the council's seats. The chamber also holds the clerk, who is no seat. */
   seatPositionName: string;
-  committeeId: number;
-  trust: { file: string; sha256: string; date: string };
+  /** OnBoard committee id. Required by the onboard reader only. */
+  committeeId?: number;
+  /** The minutes list page. Required by the monroe-county-minutes reader only. */
+  listUrl?: string;
+  trust?: { file: string; sha256: string; date: string } | null;
+  /**
+   * Fields whose values are a best guess not yet checked against the database. While this list is non-empty the job
+   * refuses the city even when enabled, and the API does not read the row.
+   */
+  unverified?: string[];
   /** Flips to true only in the go-live PR. */
   enabled: boolean;
 }
@@ -63,6 +76,8 @@ export interface RunSummary {
     packetIgnored: Record<IgnoredSponsorLine['reason'], number>;
     /** New exceptions recorded this run (one already logged with the same detail is not new). */
     exceptions: Record<ExceptionCause, number>;
+    /** County reader only: what happened to each listed meeting. */
+    meetings?: CountyMeetingReport[];
   }[];
 }
 
@@ -99,6 +114,13 @@ export interface RefreshDeps {
   loadNames(city: CityConfig): NameFile;
   /** Council terms from office_terms, as spans. */
   loadTerms(db: Queryable, city: CityConfig): Promise<TermSpan[]>;
+  /** What the monroe-county-minutes reader downloads and reads. `only` limits the meetings read (stand-in runs). */
+  county?: {
+    fetchListing(url: string): Promise<string>;
+    fetchFile(url: string): Promise<Uint8Array>;
+    pdfText(bytes: Uint8Array): Promise<{ text: string; pageCount: number }>;
+    only?: string[];
+  };
 }
 
 const BUCKET = 'local-record-sources';
@@ -248,6 +270,7 @@ export async function productionDeps(): Promise<RefreshDeps> {
     loadNames: (city) =>
       JSON.parse(readFileSync(new URL(`../../../data/local-record/${city.slug}/names.json`, import.meta.url), 'utf8')),
     loadTerms: loadCouncilTerms,
+    county: { fetchListing: (url) => fetchListingPage(url), fetchFile: (url) => fetchSharePointFile(url), pdfText: countyPdfText },
   };
 }
 
@@ -422,6 +445,8 @@ interface CityRun {
   exceptions: Record<ExceptionCause, number>;
   /** Set when the control re-parse disagreed: the city is rolled back and nothing else ran. */
   controlFailed: { subject: string; detail: unknown } | null;
+  /** County reader only. */
+  meetings?: CountyMeetingReport[];
 }
 
 /** A sponsor sentence that cannot be tied to an item or a date: raised as sponsor_unresolved, never written. */
@@ -602,6 +627,7 @@ export async function readFeeds(
   const feeds: { year: number; url: string; bytes: Uint8Array }[] = [];
   /** The feed year each item was read from. The year read last wins when an item is in two (by default that is last year). */
   const itemYear = new Map<number, number>();
+  if (city.committeeId === undefined) throw new Error(`cities.json: ${city.slug} has no committeeId (the onboard reader needs one)`);
   for (const y of years ?? [year, year - 1]) {
     const root = `${city.base}/onboard/committees/${city.committeeId}`;
     const url = `${root}/legislation?year=${y};format=json`;
@@ -1053,6 +1079,35 @@ async function runCity(
   return run;
 }
 
+/** The Monroe County Council reader (monroeCounty/run.ts) in the job's per-city shape. */
+async function runCountyCity(db: Queryable, city: CityConfig, runId: string, now: Date, deps: RefreshDeps): Promise<CityRun> {
+  if (!deps.county) throw new Error(`${city.scope}: the ${COUNTY_READER} reader has no download functions`);
+  const names = deps.loadNames(city);
+  const terms = await deps.loadTerms(db, city);
+  const r = await runCounty(
+    sqlCountyStore(db, deps.storage, city.scope, runId),
+    { scope: city.scope, slug: city.slug, listUrl: city.listUrl },
+    runId,
+    now,
+    { ...deps.county, names, terms },
+    { only: deps.county.only },
+  );
+  const exceptions = zeroCounts();
+  for (const [cause, n] of Object.entries(r.exceptions)) exceptions[cause as ExceptionCause] += n ?? 0;
+  return {
+    pendingAdded: 0, rollCallsConfirmed: r.rollCallsConfirmed, votesWritten: r.votesWritten, sponsorshipsWritten: 0,
+    sponsorshipsKept: 0, packetsRead: 0, packetsSkipped: 0, packetSkips: [],
+    packetIgnored: { nested: 0, no_title: 0, withdrawn: 0, not_applicable: 0 }, exceptions, controlFailed: r.controlFailed,
+    meetings: r.meetings,
+  };
+}
+
+/** One function per `reader` value in cities.json. A new reader is a new entry here, not a copy of runCity. */
+const READERS: Record<string, (db: Queryable, city: CityConfig, runId: string, now: Date, deps: RefreshDeps) => Promise<CityRun>> = {
+  onboard: runCity,
+  [COUNTY_READER]: runCountyCity,
+};
+
 export async function runLocalRecordRefresh(
   opts: { dryRun: boolean; now?: Date },
   deps?: RefreshDeps,
@@ -1067,12 +1122,14 @@ export async function runLocalRecordRefresh(
 
   for (const city of d.loadCities()) {
     if (!city.enabled) continue;
-    if (city.reader !== 'onboard') { failures.push(`${city.scope}: unknown reader "${city.reader}"`); continue; }
+    const reader = READERS[city.reader];
+    if (!reader) { failures.push(`${city.scope}: unknown reader "${city.reader}"`); continue; }
+    if (city.unverified?.length) { failures.push(`${city.scope}: cities.json lists unverified fields: ${city.unverified.join(', ')}`); continue; }
     let conn: Connection | undefined;
     try {
       conn = await d.connect();
       await conn.query('BEGIN');
-      const run = await runCity(conn, city, runId, now, d);
+      const run = await reader(conn, city, runId, now, d);
       if (run.controlFailed) {
         await conn.query('ROLLBACK');
         // Always new: the rolled-back city wrote nothing, so a control failure must fail the job every time it happens.
@@ -1091,6 +1148,7 @@ export async function runLocalRecordRefresh(
         votesWritten: run.votesWritten, sponsorshipsWritten: run.sponsorshipsWritten, sponsorshipsKept: run.sponsorshipsKept,
         packetsRead: run.packetsRead, packetsSkipped: run.packetsSkipped, packetSkips: run.packetSkips,
         packetIgnored: run.packetIgnored, exceptions: run.exceptions,
+        ...(run.meetings ? { meetings: run.meetings } : {}),
       });
     } catch (e) {
       await conn?.query('ROLLBACK').catch(() => undefined);

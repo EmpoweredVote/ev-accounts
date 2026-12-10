@@ -103,9 +103,13 @@ export function parseMinutesListing(html: string): MinutesListing {
 /**
  * The council and special meetings to read, newest first, one copy each. When a meeting has a signed and an unsigned
  * copy, the unsigned one is read: so far every signed copy is a copier scan, and the unsigned one may be digital.
- * Two unsigned (or two signed) copies of one meeting throw: which one governs is a person's call.
+ * Two unsigned (or two signed) copies of one meeting are a conflict and the meeting is not read: which one governs is
+ * a person's call.
  */
-export function meetingsToRead(entries: ListedMinutes[]): MeetingToRead[] {
+export function meetingsToRead(entries: ListedMinutes[]): {
+  meetings: MeetingToRead[];
+  conflicts: { date: string; kind: ListedKind; urls: string[] }[];
+} {
   const byMeeting = new Map<string, ListedMinutes[]>();
   for (const e of entries) {
     if (e.kind !== 'council' && e.kind !== 'special') continue;
@@ -113,13 +117,15 @@ export function meetingsToRead(entries: ListedMinutes[]): MeetingToRead[] {
     byMeeting.set(key, [...(byMeeting.get(key) ?? []), e]);
   }
   const out: MeetingToRead[] = [];
-  for (const [key, copies] of byMeeting) {
+  const conflicts: { date: string; kind: ListedKind; urls: string[] }[] = [];
+  for (const copies of byMeeting.values()) {
     const unsigned = copies.filter((c) => !c.signed);
     const pool = unsigned.length ? unsigned : copies;
     if (pool.length > 1) {
-      throw new Error(`Monroe County minutes list: ${key} has two copies of the same kind: ${pool.map((c) => c.url).join(' , ')}`);
+      conflicts.push({ date: pool[0].date, kind: pool[0].kind, urls: pool.map((c) => c.url) });
+      continue;
     }
     out.push({ ...pool[0], otherCopies: copies.filter((c) => c !== pool[0]) });
   }
-  return out.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return { meetings: out.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)), conflicts };
 }

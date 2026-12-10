@@ -13,5 +13,20 @@
       "date": "2026-11-25"
     },
     "enabled": true
+  },
+  {
+    "scope": "county:18105",
+    "slug": "monroe-county-in",
+    "reader": "monroe-county-minutes",
+    "base": "https://www.in.gov",
+    "listUrl": "https://www.in.gov/counties/monroe/Departments/council/county-council-meeting-minutes",
+    "chamberSlug": "monroe-county-council",
+    "seatPositionName": "County Council",
+    "unverified": [
+      "chamberSlug",
+      "seatPositionName"
+    ],
+    "trust": null,
+    "enabled": false
   }
 ]
