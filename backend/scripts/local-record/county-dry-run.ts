@@ -4,8 +4,10 @@
 //
 // Always a dry run: runLocalRecordRefresh({ dryRun: true }) opens one transaction for the county and ROLLS IT BACK,
 // and the storage upload is a no-op. It runs only the county:18105 row, with `enabled` forced on in memory (cities.json
-// is not changed). It refuses while cities.json still lists unverified fields or names.json still has a member with
-// no politicianId: fill those from the lookup in PR #2149 first. Prints the run summary (per-meeting results included).
+// is not changed). It refuses while cities.json still lists unverified fields, while names.json still has a member with
+// no politicianId, and while the job's term loader (loadCouncilTerms, which skips a term with no term_start) finds no
+// term for a member: a run then would place none of that member's votes. Prints the run summary (per-meeting results
+// included).
 import { readFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { parseCityConfigs, productionDeps, runLocalRecordRefresh } from '../../src/lib/localRecord/refresh.js';
@@ -27,6 +29,19 @@ async function main() {
 
   const deps = await productionDeps();
   if (!deps.county) throw new Error('productionDeps has no county functions');
+  const conn = await deps.connect();
+  let seated: Set<string>;
+  try {
+    seated = new Set((await deps.loadTerms(conn, city)).map((t) => t.politicianId));
+  } finally {
+    conn.release();
+  }
+  const unseated = names.members.filter((m) => !seated.has(m.politicianId!)).map((m) => m.key);
+  if (unseated.length) {
+    throw new Error(
+      `no dated term for: ${unseated.join(', ')} (loadCouncilTerms skips a NULL term_start). Land the term-date migration first.`,
+    );
+  }
   const summary = await runLocalRecordRefresh(
     { dryRun: true, now: values.now ? new Date(`${values.now}T12:00:00Z`) : undefined },
     { ...deps, loadCities: () => [{ ...city, enabled: true }], county: { ...deps.county, only } },

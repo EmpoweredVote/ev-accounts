@@ -5,9 +5,12 @@
 //
 // It runs the production code: the real list page, real SharePoint downloads (fetchSharePointFile), the job's own
 // PDF text (countyPdfText, pdfjs), the reader, the checks and runCounty. Only the store is the stand-in
-// (monroeCounty/recordingStore.ts). names.json has no politician ids until the lookup in PR #2149 is run, so each
-// member gets a stand-in id ('standin-<key>') seated from 2025-01-01: the stand-in proves the reading and the checks,
-// not the seat lookup.
+// (monroeCounty/recordingStore.ts). names.json carries the real politician ids (production lookup, 2026-12-10), but
+// their office_terms rows have no term_start yet, so the job's term loader would place no votes: here every member
+// is seated from 2025-01-01. The stand-in proves the reading, the checks and the labels, not the term dates.
+//
+//   --twice          run a second time over the same store (as next week's job would) and report what is new
+//   --labels <date>  print each roll call's label and verbatim motion for one meeting
 //
 // In a cloud session Node's fetch needs the proxy: NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=<bundle>.
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -23,7 +26,9 @@ const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.
 
 async function main() {
   const { values } = parseArgs({
-    options: { dates: { type: 'string' }, now: { type: 'string' }, out: { type: 'string' } },
+    options: {
+      dates: { type: 'string' }, now: { type: 'string' }, out: { type: 'string' }, twice: { type: 'boolean' }, labels: { type: 'string' },
+    },
   });
   if (!values.dates) throw new Error('--dates is required (comma-separated meeting dates)');
   const only = values.dates.split(',').map((s) => s.trim());
@@ -69,6 +74,30 @@ async function main() {
       `${kinds.roll_call ?? 0} roll calls, ${result.votesWritten} votes, ${kinds.exception ?? 0} exceptions ` +
       `(new by cause: ${JSON.stringify(result.exceptions)})`,
   );
+  if (values.labels) {
+    console.log(`labels, ${values.labels}:`);
+    for (const { rollCall: w } of store.rollCalls.values()) {
+      if (w.meetingDate !== values.labels) continue;
+      console.log(`  ${w.bill.number.replace(/^.* item /, '').padEnd(4)} ${w.outcome.padEnd(6)} ${w.question}\n         motion: ${w.motion ?? '(none printed)'}`);
+    }
+  }
+  if (values.twice) {
+    const before = store.writes.length;
+    const again = await runCounty(
+      store,
+      { scope: city.scope, slug: city.slug, listUrl: city.listUrl },
+      `standin-2-${now.toISOString()}`,
+      now,
+      { fetchListing: fetchListingPage, fetchFile: (u) => fetchSharePointFile(u), pdfText: countyPdfText, names, terms },
+      { only },
+    );
+    const w2 = store.writes.slice(before).reduce<Record<string, number>>((a, w) => ({ ...a, [w.kind]: (a[w.kind] ?? 0) + 1 }), {});
+    console.log(
+      `second run: control ${again.controlFailed ? 'FAILED' : 'ok'}; new exceptions ${JSON.stringify(again.exceptions)}; ` +
+        `writes ${JSON.stringify(w2)}; statuses ${again.meetings.map((m) => `${m.date} ${m.status}`).join(', ')}`,
+    );
+    console.log(`the job would exit ${Object.values(again.exceptions).some((n) => (n ?? 0) > 0) || again.controlFailed ? 'non-zero' : '0'}`);
+  }
   if (values.out) {
     writeFileSync(
       values.out,

@@ -16,6 +16,7 @@ also run into.
 | `textLayer.ts` | `text`, `needs_ocr` or `empty`, from the text and the page count |
 | `minutes.ts` | Parses one meeting: masthead, attendance, roll calls, voice votes, member notes, unparsed lines |
 | `check.ts` | Checks each roll call: tally, bracket list, member count, outcome |
+| `labels.ts` | A short readable label for each roll call, made from its motion sentence |
 | `run.ts` | One run over the listing, against a `CountyStore` |
 | `sqlStore.ts` / `recordingStore.ts` | The production store and an in-memory stand-in that records what would be written |
 
@@ -47,4 +48,27 @@ also run into.
 - **Titles vary:** "COUNTY COUNCIL MEETING MINUTES", "... SUMMARY MINUTES", and once "MIINUTES".
 - **Cause names are a closed list in the database** (`EXCEPTION_CAUSES` in `../types.ts`, CHECK constraint from
   CA_0428 and CA_0436). The county's own causes are mapped onto that list in `run.ts` (`COUNTY_CAUSE_STORED`) and
-  kept in the exception's `detail.countyCause`. Adding a stored cause needs a migration.
+  kept in the exception's `detail.countyCause`. Adding a stored cause needs a migration (Chris, 2026-12-10: keep the
+  mapping, no migration).
+
+## How the job treats what it writes (Chris's rulings, 2026-12-10)
+
+- **Scans: digital files first.** A scan is recorded once as `needs_ocr` (stored as `unparsed_roll_call`), keyed by
+  the file's sha256: subject `needs OCR <sha256>`. The detail holds only what cannot change while the bytes stay the
+  same (sha256, meeting date, pages), never the URL or the run id. An exception counts as new, and so fails the job,
+  only when its detail changes; anything run-specific in the detail would fail the job every week. So a known scan
+  never fails the job again, even under a new link; a different file (a rescan) is a new record. The first run over
+  a list with scans on it does fail once, on those new records.
+- **Labels.** `question` is a short label from the motion sentence (`labels.ts`): "Approve Resolution 2026-23B",
+  "Approve Highway Department request: additional appropriation of $200,000", "Table items 8H and 8I". The verbatim
+  sentence is kept on the write (`motion`) and in the bill summary. A motion to split the motion is procedure: the
+  roll call after it is on part of the item, so it is labelled from the agenda heading ("Vote on Health Department").
+  A label is cut at 90 characters. A motion with more than one dollar amount gets no amount in its label.
+- **One bill per agenda item, and its summary is every motion sentence of the item, in order.** A summary set per
+  roll call would rewrite the bill on each roll call of a two-vote item, and requeue it for topic tagging every run.
+- **Topic tagging.** A bill the write makes, or whose title or summary it changes, goes on
+  `essentials.bill_topic_queue` through `queueBills`, as Bloomington's do (reason `minutes`). record-topics reads a
+  `county:` jurisdiction as local.
+- **Terms with no start date are skipped by the job's term loader** (`loadCouncilTerms`: `term_start IS NOT NULL`).
+  A member seated with a NULL `term_start` gets every vote raised as `not_seated`, never written.
+  `scripts/local-record/county-dry-run.ts` refuses to run while any member has no dated term.
