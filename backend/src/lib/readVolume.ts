@@ -11,7 +11,15 @@
  * roles' query ids or text: ops.statement_read_counters() (numbers only) and ops.statement_query_text(ids) (text, for
  * the queries over the line only). Both read pg_stat_statements' shared memory and its query-text file: no table.
  *
- * Alerts only when actionable: an email line only for a query over the line, or for a check that could not run.
+ * Alerts only when actionable (Chris, 2026-12-10): the email names only NEW offenders. A query (keyed on its queryid
+ * alone) is emailed
+ *   - the first time it reads more than 1 GiB in a window ("new"), and
+ *   - again only when its DAILY read reaches READ_VOLUME_JUMP_FACTOR (3x) the daily read it was last emailed at ("jump").
+ * The daily read is the window's growth divided by the window's length in days, so the first run (a window of several
+ * days since the counters' reset) is comparable with the daily runs after it. Every other query over the line
+ * ("repeat") goes to the job log only. What was emailed is kept in ops.statement_read_reported (CA_0710), written only
+ * after the email went out, so a failed email re-reports the same offenders next day. A check that could not run is
+ * always emailed.
  */
 
 /** 1 GiB in 8 kB blocks. */
@@ -20,6 +28,11 @@ export const READ_VOLUME_ALERT_BLOCKS = 131_072;
 export const READ_VOLUME_TEXT_CHARS = 300;
 /** At most this many queries are listed one per line; the rest are counted. */
 export const READ_VOLUME_MAX_LINES = 10;
+
+/** A query already reported is emailed again when its daily read is at least this many times the one last emailed. */
+export const READ_VOLUME_JUMP_FACTOR = 3;
+/** A window shorter than this is measured as this long, so a short window cannot inflate a daily rate. */
+const MIN_WINDOW_DAYS = 1 / 24;
 
 export const READ_VOLUME_JOB = 'database read volume (pg_stat_statements)';
 
@@ -63,6 +76,33 @@ export interface ReadVolumeResult {
   examined: number;
 }
 
+/** A row of ops.statement_read_reported: a query already emailed, and the daily read it was emailed at. */
+export interface ReportedRow {
+  queryid: string;
+  firstReportedAt: Date;
+  lastReportedAt: Date;
+  reportedDailyBlocks: number;
+}
+
+/** The hits of one query id, summed over roles, with its daily read and whether it is emailed. */
+export interface ClassifiedHit {
+  queryid: string;
+  blocks: number;
+  calls: number;
+  rolnames: string[];
+  dailyBlocks: number;
+  kind: 'new' | 'jump' | 'repeat';
+  /** For a query already reported: the daily read it was last emailed at. */
+  previousDailyBlocks?: number;
+}
+
+export interface ClassifiedHits {
+  /** Emailed: new offenders and jumps, biggest first. */
+  alert: ClassifiedHit[];
+  /** Logged only: queries already reported that did not jump, biggest first. */
+  repeat: ClassifiedHit[];
+}
+
 const keyOf = (r: { userid: number; dbid: number; queryid: string; toplevel: boolean }) =>
   `${r.userid}|${r.dbid}|${r.queryid}|${r.toplevel}`;
 
@@ -91,6 +131,33 @@ export function readVolumeDeltas(previous: SnapshotRow[], current: ReadCounter[]
   return { basis, since, hits, examined: current.length };
 }
 
+/** Split the hits into the ones to email (new, jump) and the ones to log (repeat). Pure. */
+export function classifyReadHits(result: ReadVolumeResult, reported: ReportedRow[], now: Date): ClassifiedHits {
+  const windowDays = result.since ? Math.max((now.getTime() - result.since.getTime()) / 86_400_000, MIN_WINDOW_DAYS) : 1;
+  const byQuery = new Map<string, { blocks: number; calls: number; rolnames: Set<string> }>();
+  for (const h of result.hits) {
+    const g = byQuery.get(h.queryid) ?? { blocks: 0, calls: 0, rolnames: new Set<string>() };
+    g.blocks += h.blocks;
+    g.calls += h.calls;
+    g.rolnames.add(h.rolname ?? `role ${h.userid}`);
+    byQuery.set(h.queryid, g);
+  }
+  const known = new Map(reported.map((r) => [r.queryid, r]));
+  const out: ClassifiedHits = { alert: [], repeat: [] };
+  for (const [queryid, g] of byQuery) {
+    const dailyBlocks = g.blocks / windowDays;
+    const base = { queryid, blocks: g.blocks, calls: g.calls, rolnames: [...g.rolnames].sort(), dailyBlocks };
+    const prev = known.get(queryid);
+    if (!prev) out.alert.push({ ...base, kind: 'new' });
+    else if (dailyBlocks >= READ_VOLUME_JUMP_FACTOR * prev.reportedDailyBlocks) {
+      out.alert.push({ ...base, kind: 'jump', previousDailyBlocks: prev.reportedDailyBlocks });
+    } else out.repeat.push({ ...base, kind: 'repeat', previousDailyBlocks: prev.reportedDailyBlocks });
+  }
+  out.alert.sort((a, b) => b.blocks - a.blocks);
+  out.repeat.sort((a, b) => b.blocks - a.blocks);
+  return out;
+}
+
 /** Query text fit for an email: a password literal blanked, whitespace collapsed, cut to `max` characters. */
 export function redactQueryText(text: string, max = READ_VOLUME_TEXT_CHARS): string {
   const t = text.replace(/(PASSWORD\s+)'(?:[^']|'')*'/gi, "$1'***'").replace(/\s+/g, ' ').trim();
@@ -99,8 +166,10 @@ export function redactQueryText(text: string, max = READ_VOLUME_TEXT_CHARS): str
 
 const gb = (blocks: number) => ((blocks * 8192) / 1e9).toFixed(1);
 
-/** Job-health problems for this check (rule (l)). */
-export function readVolumeProblems(input: { result?: ReadVolumeResult; texts?: Map<string, string>; error?: string }): Array<{ job: string; what: string; since: Date | null }> {
+/** Job-health problems for this check (rule (l)): only new offenders and jumps, and a check that could not run. */
+export function readVolumeProblems(input: {
+  result?: ReadVolumeResult; classified?: ClassifiedHits; texts?: Map<string, string>; error?: string;
+}): Array<{ job: string; what: string; since: Date | null }> {
   if (input.error) {
     return [{ job: READ_VOLUME_JOB, what: `could not run the daily read-volume check: ${input.error.slice(0, 200)}`, since: null }];
   }
@@ -114,23 +183,44 @@ export function readVolumeProblems(input: { result?: ReadVolumeResult; texts?: M
       since: null,
     }];
   }
-  const window = r.basis === 'snapshot' ? 'since the last daily check' : 'since pg_stat_statements was last reset';
-  const out = r.hits.slice(0, READ_VOLUME_MAX_LINES).map((h) => ({
+  // Without a reported list every hit is new (the read-only script's --all view).
+  const classified = input.classified ?? classifyReadHits(r, [], r.since ?? new Date());
+  const window = windowText(r);
+  const out = classified.alert.slice(0, READ_VOLUME_MAX_LINES).map((h) => ({
     job: READ_VOLUME_JOB,
     what:
-      `one query read ${gb(h.blocks)} GB from disk (${h.blocks.toLocaleString('en-US')} blocks of 8 kB) in ${h.calls} ` +
-      `call${h.calls === 1 ? '' : 's'} ${window}, as ${h.rolname ?? `role ${h.userid}`}: ` +
+      (h.kind === 'jump'
+        ? `jumped: a query already reported went from ${gb(h.previousDailyBlocks ?? 0)} GB a day to ${gb(h.dailyBlocks)} GB a day ` +
+          `(${READ_VOLUME_JUMP_FACTOR}x or more); it read ${gb(h.blocks)} GB`
+        : `new: one query read ${gb(h.blocks)} GB from disk (${h.blocks.toLocaleString('en-US')} blocks of 8 kB)`) +
+      ` in ${h.calls} call${h.calls === 1 ? '' : 's'} ${window}, as ${h.rolnames.join(', ')}: ` +
       `"${redactQueryText(input.texts?.get(h.queryid) ?? '(text not available)')}". Action: find what ran it (a migration, ` +
-      'a script or a job); if it will run again, give it a filter an index LEADS and EXPLAIN it first (CLAUDE.md "Never ' +
-      'aggregate the big tables")',
+      'a script, a job or an app query); if it will run again, give it a filter an index LEADS and EXPLAIN it first ' +
+      '(CLAUDE.md "Never aggregate the big tables")',
     since: r.since,
   }));
-  const more = r.hits.length - READ_VOLUME_MAX_LINES;
+  const more = classified.alert.length - READ_VOLUME_MAX_LINES;
   if (more > 0) {
-    out.push({ job: READ_VOLUME_JOB, what: `and ${more} more quer${more === 1 ? 'y' : 'ies'} over 1 GB ${window}`, since: r.since });
+    out.push({
+      job: READ_VOLUME_JOB,
+      what: `and ${more} more new or jumped quer${more === 1 ? 'y' : 'ies'} over 1 GB ${window}; they are listed in the next ` +
+        'emails (or now: npx tsx scripts/read-volume-check.ts in backend/)',
+      since: r.since,
+    });
   }
   return out;
 }
+
+/** The log-only lines: queries over the line that were already reported and did not jump. */
+export function readVolumeLogLines(classified: ClassifiedHits, texts?: Map<string, string>): string[] {
+  return classified.repeat.map((h) =>
+    `read volume (already reported ${gb(h.previousDailyBlocks ?? 0)} GB a day; not emailed): ${gb(h.blocks)} GB, ` +
+    `${gb(h.dailyBlocks)} GB a day, ${h.calls} calls, as ${h.rolnames.join(', ')}, queryid ${h.queryid}: ` +
+    `"${redactQueryText(texts?.get(h.queryid) ?? '(text not available)', 120)}"`);
+}
+
+const windowText = (r: ReadVolumeResult) =>
+  r.basis === 'snapshot' ? 'since the last daily check' : 'since pg_stat_statements was last reset';
 
 interface Queryable {
   query<T = Record<string, unknown>>(text: string, values?: unknown[]): Promise<{ rows: T[] }>;
@@ -195,13 +285,66 @@ export async function saveSnapshot(pool: PoolLike, counters: ReadCounter[], take
   }
 }
 
-/** Read counters and snapshot, compute the growth, fetch the text of the queries over the line. Writes nothing. */
-export async function runReadVolumeCheck(db: Queryable, thresholdBlocks = READ_VOLUME_ALERT_BLOCKS): Promise<{
-  counters: ReadCounter[]; result: ReadVolumeResult; texts: Map<string, string>;
+/** The queries already emailed (CA_0710). */
+export async function fetchReported(db: Queryable): Promise<ReportedRow[]> {
+  const { rows } = await db.query<{ queryid: string; first_reported_at: Date; last_reported_at: Date; reported_daily_blocks: string }>(
+    'SELECT queryid::text AS queryid, first_reported_at, last_reported_at, reported_daily_blocks FROM ops.statement_read_reported',
+  );
+  return rows.map((r) => ({
+    queryid: r.queryid, firstReportedAt: r.first_reported_at, lastReportedAt: r.last_reported_at, reportedDailyBlocks: Number(r.reported_daily_blocks),
+  }));
+}
+
+/**
+ * Record what this run emailed (the listed new offenders and jumps: their daily read becomes the base for the next jump)
+ * and when each repeat was last seen. Call only after the email went out.
+ */
+export async function saveReported(pool: PoolLike, emailed: ClassifiedHit[], repeats: ClassifiedHit[], texts: Map<string, string>, now: Date): Promise<void> {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    if (emailed.length > 0) {
+      await client.query(
+        `INSERT INTO ops.statement_read_reported (queryid, first_reported_at, last_reported_at, reported_daily_blocks, reason, query_text)
+         SELECT q, $4, $4, b, k, t FROM unnest($1::bigint[], $2::bigint[], $3::text[], $5::text[]) AS x(q, b, k, t)
+         ON CONFLICT (queryid) DO UPDATE
+           SET last_reported_at = EXCLUDED.last_reported_at, reported_daily_blocks = EXCLUDED.reported_daily_blocks,
+               reason = EXCLUDED.reason, query_text = COALESCE(EXCLUDED.query_text, ops.statement_read_reported.query_text)`,
+        [
+          emailed.map((h) => h.queryid), emailed.map((h) => Math.max(1, Math.round(h.dailyBlocks))), emailed.map((h) => h.kind), now,
+          emailed.map((h) => (texts.has(h.queryid) ? redactQueryText(texts.get(h.queryid) as string, 500) : null)),
+        ],
+      );
+    }
+    if (repeats.length > 0) {
+      await client.query(
+        `UPDATE ops.statement_read_reported r SET last_seen_at = $3, last_seen_daily_blocks = x.b
+           FROM unnest($1::bigint[], $2::bigint[]) AS x(q, b) WHERE r.queryid = x.q`,
+        [repeats.map((h) => h.queryid), repeats.map((h) => Math.round(h.dailyBlocks)), now],
+      );
+    }
+    await client.query('COMMIT');
+  } catch (err) {
+    await client.query('ROLLBACK').catch(() => {});
+    throw err;
+  } finally {
+    client.release();
+  }
+}
+
+/**
+ * Read counters, snapshot and the reported list; compute the growth; split it into emailed and logged; fetch the text
+ * of the queries over the line. Writes nothing.
+ */
+export async function runReadVolumeCheck(db: Queryable, thresholdBlocks = READ_VOLUME_ALERT_BLOCKS, now = new Date()): Promise<{
+  counters: ReadCounter[]; result: ReadVolumeResult; classified: ClassifiedHits; texts: Map<string, string>;
 }> {
   const counters = await fetchReadCounters(db);
   const previous = await fetchSnapshot(db);
+  const reported = await fetchReported(db);
   const result = readVolumeDeltas(previous, counters, thresholdBlocks);
-  const texts = await fetchQueryTexts(db, [...new Set(result.hits.slice(0, READ_VOLUME_MAX_LINES).map((h) => h.queryid))]);
-  return { counters, result, texts };
+  const classified = classifyReadHits(result, reported, now);
+  const ids = [...classified.alert.slice(0, READ_VOLUME_MAX_LINES), ...classified.repeat].map((h) => h.queryid);
+  const texts = await fetchQueryTexts(db, [...new Set(ids)]);
+  return { counters, result, classified, texts };
 }
