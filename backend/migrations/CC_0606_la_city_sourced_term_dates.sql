@@ -111,6 +111,36 @@
 -- of them sits OUTSIDE the 2026-06-02 and 2026-11-03 elections the reconciler can still see; no
 -- incumbency answer should move. The gate below is what proves that rather than asserting it.
 -- ─────────────────────────────────────────────────────────────────────────────────────────────
+--
+-- ✅ APPLIED TO PRODUCTION 2026-12-09, as `ev_api` over DATABASE_URL (pure DML — no DDL, so the
+--    API role with BYPASSRLS is the documented connection; see scripts/_apply-file.ts).
+--    UPDATE reported **11 rows**, which is the plan's full count and no more.
+--
+--    Every gate ran and passed inside the one transaction:
+--      P1  11 pinned rows present, each on the named LA office and person
+--      P2  all 11 pre-images matched EXACTLY — nothing had moved since the header was written
+--      P3  "LA already stores 6 row(s) at 2022-12-12 and 2 at 2024-12-09"   (floor: 6 and 2)
+--      P4  no term_end inside a year, so no seat could empty
+--      B   incumbency guard: 11 planned, 4 people with a race row in the last year (5 rows);
+--          ZERO newly-drifted — `check:incumbency` will not change its answer
+--      V1  9 starts and 5 ends landed; every started row reads 'day'; no unowned term_end moved
+--      V2  "offices_missing_terms unflagged 235 -> 235"  (unchanged, as required)
+--      V3  "all 11 touched seats still resolve to a current holder"
+--
+-- ⚠ VERIFIED AFTERWARDS ON A SEPARATE READ-ONLY CONNECTION, not on the absence of an error — the
+--   rule from migration 1592, where an RLS-blinded role updated 0 rows and still printed OK. All
+--   11 rows re-read: term_start set, start_precision 'day', source stamped 'CC_0606:' on each.
+--     Feldstein Soto 2022-12-12 | Mejia 2022-12-12 | Rodriguez 2022-12-12 | Price 2022-12-12
+--     Blumenfield 2022-12-12 | Raman 2024-12-09 | Nazarian 2024-12-09 +2028-12-10
+--     Hutt 2024-12-09 +2028-12-10 | Harris-Dawson 2024-12-09 +2028-12-10
+--     Jurado 2024-12-09 +2028-12-10 | Lee 2024-12-09 +2028-12-10
+--
+-- 🔴 STILL TRUE AFTER THIS APPLY, and both are owed:
+--     · District 4's term_end is STILL NULL. CC_0605 (ev-accounts #2122) owns it and has NOT been
+--       applied — it must not be, until essentials #308 has DEPLOYED.
+--     · The seven seats expiring 2026-12-13 remain untouched and go STALE after that date. The
+--       repair is close-then-open in one file, off LA County RR/CC certified results.
+--     · CD6 Padilla (the one tenure-shaped LA row) is still unruled and still unsplit.
 
 BEGIN;
 
