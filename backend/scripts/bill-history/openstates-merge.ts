@@ -74,7 +74,7 @@ import 'dotenv/config';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
-import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
+import { legiscanSessionExternalId, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { planOpenStatesImport } from '../../src/lib/openstates/billHistory.js';
 import { keepLegiScan, planAddOnly, planAddOnlySponsors, planMerge, rebaseOnPriorDeletes, sponsorControl, writeMerge, type LsBillRow, type LsVoteRow } from '../../src/lib/openstates/mergeHeld.js';
@@ -399,7 +399,7 @@ async function main(): Promise<number> {
     : '  name_overrides.json NOT applied (no --override-routes): the rows it moves are skipped');
   if (osPlan.counts.chamberPersonFixes) console.log(`  Open States member votes moved by chamber-person-fixes.tsv (right name, wrong chamber): ${osPlan.counts.chamberPersonFixes}`);
 
-  const s = await q(`SELECT id::text FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'`, [jurisdiction, String(cw.legiscanSessionId)]);
+  const s = await q(`SELECT id::text FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'`, [jurisdiction, legiscanSessionExternalId(cw)]);
   if (s.rows.length !== 1) {
     const os = await q(`SELECT 1 FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'openstates'`, [jurisdiction, `openstates:${identifier}`]);
     if (os.rows.length) {

@@ -28,7 +28,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pool } from '../../src/lib/db.js';
-import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
+import { legiscanSessionExternalId, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { resolveMemberIds } from '../../src/lib/memberIds.js';
 import type { BillPlan, VotePlan } from '../../src/lib/openstates/billHistory.js';
@@ -77,7 +77,7 @@ async function main(): Promise<number> {
     return 1;
   }
   const holderSource = cw.heldBy;
-  const holderExternalId = holderSource === 'openstates' ? `openstates:${identifier}` : String(cw.legiscanSessionId);
+  const holderExternalId = holderSource === 'openstates' ? `openstates:${identifier}` : legiscanSessionExternalId(cw);
 
   const supFile = path.join(work!, 'supplements', state!, `${identifier}.json`);
   const labFile = path.join(work!, 'supplements', state!, `${identifier}.labels.json`);

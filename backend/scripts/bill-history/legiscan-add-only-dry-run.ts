@@ -127,7 +127,7 @@ function zipPeople(file: string): Json[] {
 
 async function main(): Promise<number> {
   const cw = loadCrosswalk();
-  const row = cw.find((r) => r.legiscanSessionId === session);
+  const row = cw.find((r) => r.legiscanSessionId === session && r.series === null);
   if (!row || row.state !== state) { console.error(`refused: no crosswalk row for ${state} LegiScan ${session}`); return 2; }
   if (row.heldBy !== 'openstates+legiscan' && !pretend) { console.error(`refused: ${state} ${session} is held_by ${row.heldBy}, not merged (use --pretend-merged for a control)`); return 2; }
   const jurisdiction = jurisdictionFor(state);

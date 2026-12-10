@@ -36,6 +36,7 @@ import { legiscanSubjectRows } from '../recordTopics/sourceSubjects.js';
 import type { BillPlan, SessionCounts, SessionPlan, UnmatchedPerson, VotePlan } from '../openstates/billHistory.js';
 import { questionSansRc } from '../openstates/mergeHeld.js';
 import type { sessionCopies } from '../openstates/rollCallCopies.js';
+import { billInSeries } from '../openstates/crosswalk.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
@@ -201,6 +202,13 @@ export interface DiskPlanInput {
   copies?: ReturnType<typeof sessionCopies>;
   /** Plan only roll calls of these chambers (`lower`, `upper`); others are left out and counted. Default: every chamber. */
   chambers?: ReadonlySet<string>;
+  /**
+   * Load only bills numbered `from`..`to` (a crosswalk `[series FROM-TO]` row, 9x TN item 3: TN 112S1 is LegiScan 1777's
+   * 7000 series). The session row is `<session_id>:<from>-<to>`, named `name`, dated by the series' first and last roll
+   * call. Other bills and their roll calls are left out and counted (seriesLeftOut); a correction on them is not this
+   * plan's (it belongs to the dataset's whole row). A series holding no bill refuses.
+   */
+  series?: { from: number; to: number; name: string };
 }
 
 export interface LookalikeCounts {
@@ -245,7 +253,7 @@ const emptyCounts = (): SessionCounts => ({
 const chamberOf = (c: unknown): string | null => (c === 'H' || c === 'A' ? 'lower' : c === 'S' ? 'upper' : null);
 
 /** Plan one LegiScan session from its folder. Reads files only. */
-export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected: CorrectionCounts; lookalike: LookalikeCounts; wrongBill: string[] } {
+export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected: CorrectionCounts; lookalike: LookalikeCounts; wrongBill: string[]; seriesLeftOut: { bills: number; rollCalls: number } } {
   const { state, dataset: ds, entry, bridge } = input;
   const ambiguous = input.ambiguous ?? new Set<number>();
   const corrections = input.corrections ?? [];
@@ -319,10 +327,23 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   const usedRollCalls = new Set<number>();
   const rollCallsWithRows = new Set<number>();
   const matched = new Set<string>();
+  const series = input.series;
+  const seriesLeftOut = { bills: 0, rollCalls: 0 };
+  const outBills = new Set<number>();
+  const seriesDates: string[] = [];
 
   for (const f of ds.billFiles) {
     const bill = readJson(f).bill ?? readJson(f);
     if (!bill?.bill_id) continue;
+    if (series && !billInSeries(String(bill.bill_number ?? ''), series)) {
+      seriesLeftOut.bills++;
+      outBills.add(Number(bill.bill_id));
+      for (const stub of bill.votes ?? []) {
+        const id = Number(stub.roll_call_id);
+        if (rollCalls.has(id) && !usedRollCalls.has(id)) { usedRollCalls.add(id); seriesLeftOut.rollCalls++; }
+      }
+      continue;
+    }
     const externalId = `legiscan-${bill.bill_id}`;
     const status = bill.status ?? 1;
     const dropBill = notABill.get(String(bill.bill_number ?? ''));
@@ -368,6 +389,7 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
       seenStubs.add(rcId);
       usedRollCalls.add(rcId);
       if (Number(rc.bill_id) !== Number(bill.bill_id)) { counts.rollCallsOtherSession++; continue; }
+      if (series && /^\d{4}-\d{2}-\d{2}$/.test(String(rc.date ?? '')) && !String(rc.date).startsWith('0000')) seriesDates.push(String(rc.date));
       const dc = dateFix.get(rcId);
       if (dc) {
         if (dc.billNumber !== String(bill.bill_number ?? '')) {
@@ -439,7 +461,11 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
       if (rows) rollCallsWithRows.add(rcId); else counts.rollCallsNoHeldVoter++;
     }
   }
-  const unused = corrections.filter((c) => !usedFix.has(c));
+  // With a series, a correction on a bill outside it is the dataset's whole row's, not this plan's.
+  const outside = (c: Correction) => !!series && (c.kind === 'not_a_bill'
+    ? !billInSeries(c.billNumber ?? '', series)
+    : outBills.has(Number(rollCalls.get(c.rollCallId!)?.bill_id)));
+  const unused = corrections.filter((c) => !usedFix.has(c) && !outside(c));
   if (unused.length) {
     throw new Error(`${unused.length} correction(s) match nothing in the dataset (first: ${unused[0].kind} ${unused[0].kind === 'not_a_bill' ? unused[0].billNumber : unused[0].kind === 'wrong_bill' || unused[0].kind === 'date' ? unused[0].rollCallId : `${unused[0].rollCallId}/${unused[0].peopleId ?? '-'}`})`);
   }
@@ -448,19 +474,24 @@ export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected
   counts.memberVotes = votes.length;
   counts.matchedPeople = matched.size;
   counts.unmatchedPeople = skipped.size;
+  if (series && !counts.bills) throw new Error(`series ${series.from}-${series.to} holds no bill of LegiScan session ${ds.sessionId}`);
+  seriesDates.sort();
 
   return {
     identifier: String(ds.sessionId),
     status: 'load',
     session: {
-      externalId: String(ds.sessionId), jurisdiction: jurisdictionFor(state), name: diskSessionName(state, entry),
-      startDate: null, endDate: null, isCurrent: false, source: 'legiscan',
+      externalId: series ? `${ds.sessionId}:${series.from}-${series.to}` : String(ds.sessionId), jurisdiction: jurisdictionFor(state),
+      name: series ? series.name : diskSessionName(state, entry),
+      startDate: series ? seriesDates[0] ?? null : null, endDate: series ? seriesDates[seriesDates.length - 1] ?? null : null,
+      isCurrent: false, source: 'legiscan',
     },
     bills, votes, counts,
     unmatched: [...skipped.values()].sort((a, b) => b.votes + b.sponsorships - (a.votes + a.sponsorships)),
     corrected,
     lookalike,
     wrongBill: wrongBillIds.sort(),
+    seriesLeftOut,
   };
 }
 

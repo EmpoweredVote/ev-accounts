@@ -119,6 +119,30 @@ describe('planDiskSession', () => {
       .toThrow(/not the listed hash/);
   });
 
+  it('loads only a bill-number series into a session of its own, dated by its roll calls (TN 112S1, [series FROM-TO])', () => {
+    const p = planDiskSession({
+      state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry, bridge, ambiguous: new Set([4]),
+      series: { from: 1001, to: 1001, name: '2017 Indiana First Extraordinary Session' },
+    });
+    expect(p.session).toEqual({
+      externalId: '1408:1001-1001', jurisdiction: 'indiana', name: '2017 Indiana First Extraordinary Session',
+      startDate: '2017-02-27', endDate: '2017-02-27', isCurrent: false, source: 'legiscan',
+    });
+    expect(p.bills.map((b) => b.externalId)).toEqual(['legiscan-100']);
+    expect([...new Set(p.votes.map((v) => v.externalVoteId))]).toEqual(['legiscan-500']);
+    // HB1002 (and its roll call 502) is the regular session's: left out and counted, not "another session's roll call"
+    expect(p.seriesLeftOut).toEqual({ bills: 1, rollCalls: 1 });
+    expect(p.counts).toMatchObject({ bills: 1, rollCallsOtherSession: 0, rollCallsNoBill: 1 });
+    // without a series nothing is left out and the session is the dataset's own
+    const whole = planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry, bridge });
+    expect([whole.session?.externalId, whole.seriesLeftOut]).toEqual(['1408', { bills: 0, rollCalls: 0 }]);
+  });
+
+  it('refuses a series that holds no bill of the dataset', () => {
+    expect(() => planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry, bridge, series: { from: 7000, to: 7999, name: 'x' } }))
+      .toThrow(/series 7000-7999 holds no bill/);
+  });
+
   it('names a special session by its LegiScan tag', () => {
     expect(diskSessionName('IN', { year_start: 2018, year_end: 2018, special: 1, session_tag: '1st Special Session' })).toBe('2018 Indiana 1st Special Session');
   });
@@ -177,6 +201,17 @@ describe('corrections from the official roll call', () => {
     const p = run([fix({}), fix({ kind: 'tally', peopleId: null, legiscanVote: '', officialVote: '', officialYea: 69, officialNay: 28 })]);
     expect(p.votes.map((v) => [v.politicianId, v.position, v.yeaCount, v.nayCount])).toEqual([['pol-1', 'yea', 69, 28], ['pol-2', 'yea', 69, 28]]);
     expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, wrongPersonMoved: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0 });
+  });
+
+  it('with a series, leaves a correction on a bill outside it to the whole row, and still uses one inside it', () => {
+    const series = { from: 1002, to: 1002, name: 's' };
+    const outsideOnly = planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry, bridge, corrections: [fix({})], series });
+    expect(outsideOnly.corrected.membersApplied).toBe(0);
+    // a correction that matches nothing anywhere still refuses
+    expect(() => planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry, bridge, corrections: [fix({ rollCallId: 777 })], series }))
+      .toThrow(/match nothing/);
+    const inside = planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry, bridge, corrections: [fix({})], series: { from: 1001, to: 1001, name: 's' } });
+    expect(inside.corrected.membersApplied).toBe(1);
   });
 
   it('checks a correction for a member we do not hold against the dataset, and writes no row', () => {

@@ -132,6 +132,13 @@ the form `2023-2024 Washington Regular Session` and the LegiScan id.
   2022 Second Regular Session is classed special in the dump). The importer refuses a fix the dump no longer needs.
 - Special sessions are sessions in their own right. They are never folded into the regular session of
   the same year.
+- **A special session inside a regular dataset (amended 2026-12-10, 9x TN item 3).** Tennessee's LegiScan General
+  Assembly dataset also holds the assembly's extraordinary sessions as bill-number series (7001+, 8001+, 9001+). Where
+  Open States holds no such special (TN 112S1), its row may name the regular row's dataset with a `[series FROM-TO]`
+  token in the note: held_by `legiscan`, class special, one dataset per whole row plus disjoint series. The disk loader
+  (`legiscan-disk-import.ts --series FROM-TO`) loads only those bills, into a session of its own whose external_id is
+  `<id>:<FROM>-<TO>`, dated by the series' roll calls. It refuses unless the state's regular supplement refuses the series
+  (`SPECIAL_SERIES_FROM`), so no roll call is stored in both sessions, and unless no planned bill is stored elsewhere.
 
 ## 3. Precedence
 
