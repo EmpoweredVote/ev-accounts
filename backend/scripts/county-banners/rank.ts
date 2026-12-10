@@ -240,12 +240,45 @@ export function titleKey(title: string): string {
  */
 export const MAX_PER_AUTHOR = 2;
 
-export function selectDiverse(ranked: CandidateFile[], n: number = PAGE_SIZE): CandidateFile[] {
+/**
+ * 🔴🔴 `avoid` IS WHAT THE OPERATOR HAS ALREADY TURNED DOWN, AND IGNORING IT MADE PAGE TWO
+ * REPEAT PAGE ONE.
+ *
+ * Measured by LOOKING AT THE FRAMES, 2026-12-09, on the first real second page ever built —
+ * Polk County, Florida. Page one offered `Legoland Florida 14`, which the operator rejected.
+ * Page two offered `Dragon's Den`: a food stall inside the same theme park, a few hundred
+ * metres away. Nothing stopped it. Every diversity rule here — distance, photographer,
+ * near-duplicate title — compares a candidate only against the OTHER FOUR ON ITS OWN PAGE.
+ * Across pages they were blind, so "find five more that are different" quietly meant
+ * "different from each other", not different from what was refused.
+ *
+ * So the rejected files are seeded into all three rules: their photographers count against
+ * the cap, their title keys are taken, and a new option must be `sep` away from them as well
+ * as from its page-mates.
+ *
+ * 🟢 AND IT CANNOT STARVE A COUNTY, because the relax ladder below is unchanged. A county
+ * whose photographs all sit in one town falls through to pass 2; one with a single
+ * photographer falls through to pass 3; and pass 4 still fills from rank order. `avoid` makes
+ * the FIRST pass stricter, never the last one.
+ */
+export function selectDiverse(
+  ranked: CandidateFile[],
+  n: number = PAGE_SIZE,
+  avoid: CandidateFile[] = [],
+): CandidateFile[] {
   if (ranked.length <= n) return [...ranked];
-  const sep = spreadKmFor(ranked);
+  // ⚠ The separation is scaled to where the county's photographs ACTUALLY LIE, so the
+  // rejected ones belong in that measurement too — they are part of the same corpus.
+  const sep = spreadKmFor([...ranked, ...avoid]);
   const picked: CandidateFile[] = [];
   const authors = new Map<string, number>();
   const keys = new Set<string>();
+  for (const a of avoid) {
+    const who = normaliseAuthor(a.author);
+    authors.set(who, (authors.get(who) ?? 0) + 1);
+    keys.add(titleKey(a.title));
+  }
+  const avoidPlaced = avoid.filter(placed);
 
   const take = (f: CandidateFile) => {
     picked.push(f);
@@ -254,7 +287,8 @@ export function selectDiverse(ranked: CandidateFile[], n: number = PAGE_SIZE): C
     keys.add(titleKey(f.title));
   };
   const farEnough = (f: CandidateFile) =>
-    !placed(f) ? false : picked.filter(placed).every((p) => haversineKm(f, p) >= sep);
+    !placed(f) ? false : picked.filter(placed).every((p) => haversineKm(f, p) >= sep)
+      && avoidPlaced.every((p) => haversineKm(f, p) >= sep);
   const fresh = (f: CandidateFile) => !keys.has(titleKey(f.title));
   const underCap = (f: CandidateFile) => (authors.get(normaliseAuthor(f.author)) ?? 0) < MAX_PER_AUTHOR;
   const unpicked = () => ranked.filter((f) => !picked.includes(f));

@@ -163,3 +163,53 @@ describe('the statements this tool writes with', () => {
     expect(SERVED_RANK_LIMIT).toBe(9000);
   });
 });
+
+/**
+ * 🔴🔴 THE FINDING THAT ONLY LOOKING AT THE PICTURES COULD HAVE PRODUCED. Polk County's page
+ * one offered `Legoland Florida 14`, which was rejected. Page two offered `Dragon's Den` — a
+ * food stall inside the same theme park. Every diversity rule compared a candidate only
+ * against its own page-mates, so across pages they were blind.
+ *
+ * 🔴 THE FIXTURE NAMES THE PARK SHOTS SO THEY SORT **FIRST**. An earlier version called them
+ * "Theme Park …" against "Courthouse …", and rank order alone then kept them off the page —
+ * the test passed without the rule under test doing anything at all. The control below is
+ * what caught that: it could not reproduce the defect, because the fixture had hidden it.
+ */
+describe('planNextPage — different from what was REJECTED, not just from itself', () => {
+  const at = (title: string, lat: number, lon: number, author = 'Someone'): CandidateFile => ({
+    title: `File:${title}`, url: `https://upload.example/${title}`,
+    width: 3200, height: 1000, licence: 'CC BY-SA 4.0', author, lat, lon,
+  } as unknown as CandidateFile);
+
+  // 'A…' and 'B…' sort ahead of 'C Courthouse …' on the title tiebreak, so these two are the
+  // top of the rank order and reach the page unless something stops them.
+  const gate = at('A Theme Park main gate', 28.350, -81.650, 'Park Photographer');
+  const stall = at('B Theme Park food stall', 28.351, -81.651, 'Park Photographer');
+  const elsewhere = Array.from({ length: 8 }, (_, i) =>
+    at(`C Courthouse ${i}`, 28.0 + i * 0.4, -81.0 - i * 0.4, `Photographer ${i}`));
+
+  it('does not offer a second photograph from the spot whose first was turned down', () => {
+    const next = planNextPage([gate, stall, ...elsewhere], [gate.title], [], null)
+      .nextPage.map((c) => c.title);
+    expect(next).not.toContain(stall.title);
+    expect(next).toHaveLength(PAGE_SIZE);
+  });
+
+  /**
+   * 🔴 THE CONTROL, AND IT IS THE REASON THE TEST ABOVE MEANS ANYTHING. The same pool with
+   * nothing rejected DOES put the stall on the page — the defect, reproduced. If this ever
+   * stops reproducing, the test above has stopped testing the rule.
+   */
+  it('offers it when nothing has been rejected — the defect, reproduced', () => {
+    const next = planNextPage([stall, ...elsewhere], [], [], null).nextPage.map((c) => c.title);
+    expect(next).toContain(stall.title);
+  });
+
+  /** ⚠ It must not starve a county that has nowhere else to be. The relax ladder still runs. */
+  it('still fills a full page when every photograph is in one place', () => {
+    const oneTown = Array.from({ length: 12 }, (_, i) =>
+      at(`Scene ${i}`, 28.35 + i * 0.0001, -81.65, `Photographer ${i}`));
+    const plan = planNextPage(oneTown, [oneTown[0].title, oneTown[1].title], [], null);
+    expect(plan.nextPage).toHaveLength(PAGE_SIZE);
+  });
+});

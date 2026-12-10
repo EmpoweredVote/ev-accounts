@@ -95,7 +95,12 @@ export function planNextPage(
   if (chosenTitle) seen.add(chosenTitle);
 
   const unseen = pool.filter((f) => isUsableSubject(f.title) && !seen.has(f.title));
-  const nextPage = selectDiverse(rankCandidates(unseen), PAGE_SIZE);
+  // 🔴 THE REJECTED FILES ARE HANDED TO THE SELECTION, NOT JUST SUBTRACTED FROM IT. Removing
+  // them by title is not enough: Polk County's page two offered a food stall inside the same
+  // theme park whose photograph had just been refused. `avoid` makes the new page spread away
+  // from what was turned down, as well as from itself.
+  const rejected = pool.filter((f) => seen.has(f.title));
+  const nextPage = selectDiverse(rankCandidates(unseen), PAGE_SIZE, rejected);
   return {
     toMark,
     nextPage,
@@ -207,7 +212,7 @@ export async function keepLookingCounty(
   dir: string,
   geoid: string,
   deps: KeepLookingDeps,
-  opts: { dryRun?: boolean } = {},
+  opts: { dryRun?: boolean; rebuild?: boolean } = {},
 ): Promise<KeepLookingOutcome> {
   const review = (await deps.query(REVIEW_SQL, [geoid]))[0];
   if (!review) throw new Error(`${geoid} has no review row — import the state first`);
@@ -219,7 +224,13 @@ export async function keepLookingCounty(
   };
   const pool = row.allCandidates ?? [];
 
-  const served = (await deps.query(SERVED_SQL, [geoid])).map((r) => String(r.commons_title));
+  // 🔴 `rebuild` REBUILDS THE CURRENT PAGE AND RECORDS NO REJECTION. It is for the case where
+  // the SELECTION RULES changed after a page was built — the operator has not seen this page
+  // yet, so treating it as rejected would throw away options nobody ever looked at. Passing an
+  // empty `served` is the whole of it: planNextPage then has nothing new to mark.
+  const served = opts.rebuild
+    ? []
+    : (await deps.query(SERVED_SQL, [geoid])).map((r) => String(r.commons_title));
   const already = (await deps.query(PASSED_OVER_SQL, [geoid])).map((r) => String(r.commons_title));
 
   const plan = planNextPage(pool, served, already, chosenTitle);
@@ -279,7 +290,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const usps = (args[0] ?? '').toUpperCase();
   const geoid = args[1] ?? '';
   if (!usps || !/^\d{5}$/.test(geoid)) {
-    process.stderr.write('usage: banners:keep-looking <ST> <geoid> [--dry-run]\n');
+    process.stderr.write('usage: banners:keep-looking <ST> <geoid> [--dry-run] [--rebuild]\n');
     process.exit(2);
   }
   const dir = path.join('data', 'county-banners', usps);
@@ -287,8 +298,15 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const pool = new Pool({ connectionString: process.env.DATABASE_URL });
   const query: QueryFn = async (sql, params) => (await pool.query(sql, params as unknown[])).rows;
   try {
-    const r = await keepLookingCounty(usps, dir, geoid, { query }, { dryRun: args.includes('--dry-run') });
+    const rebuild = args.includes('--rebuild');
+    const r = await keepLookingCounty(usps, dir, geoid, { query }, {
+      dryRun: args.includes('--dry-run'), rebuild,
+    });
     const dry = args.includes('--dry-run') ? ' (dry run — nothing written)' : '';
+    if (rebuild) {
+      process.stdout.write('\n  --rebuild: the CURRENT page is being rebuilt. Nothing is recorded\n'
+        + '  as rejected, because the operator has not seen this page yet.\n');
+    }
     process.stdout.write(`\n${r.geoid} ${r.countyName} — status ${r.status}${dry}\n`);
     if (r.chosenTitle) {
       process.stdout.write(`  staying up meanwhile: ${r.chosenTitle.replace(/^File:/, '')}\n`);
