@@ -224,12 +224,23 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
     expect(guard.tally.stale).toEqual([]);
   });
 
-  it('ND 69 (2140): the 7 wrong_bill roll calls are refused', () => {
+  it('ND 69 (2140): the 36 wrong_bill roll calls are refused (7 by CA_0682, 29 committee-report copies by CA_0697)', () => {
     expect(weekly.get(2140)).toBe('ND');
     const rows = all.filter((c) => c.sessionId === 2140 && c.kind === 'wrong_bill');
-    expect(rows.map((c) => c.rollCallId).sort()).toEqual([1487970, 1490668, 1494017, 1520236, 1520370, 1520595, 1558336]);
+    const seven = [1487970, 1490668, 1494017, 1520236, 1520370, 1520595, 1558336];
+    const copies29 = [1471307, 1471309, 1471310, 1471311, 1471313, 1471319, 1471328, 1471330, 1471333, 1471335, 1471338, 1471427, 1471430, 1471445, 1471447, 1471449, 1471478, 1471569, 1471571, 1471579, 1471586, 1471588, 1471590, 1471592, 1471595, 1471597, 1471599, 1471609, 1471645];
+    expect(copies29).toHaveLength(29);
+    expect(rows.map((c) => c.rollCallId).sort((a, b) => a - b)).toEqual([...seven, ...copies29].sort((a, b) => a - b));
     const guard = new WeeklyGuard('ND', 2140, all, copies);
     for (const c of rows) expect(guard.knownBad({ roll_call_id: c.rollCallId, date: c.date }, c.billNumber)).toBe('wrong_bill');
+  });
+
+  it('ND 69 (2140): the 15 committee-report copies of a bill\'s own floor vote are refused as listed copies (CA_0698)', () => {
+    const listed = copies.filter((d) => d.state === 'ND' && d.source === 'legiscan' && d.session === '2140');
+    expect(listed).toHaveLength(15);
+    const guard = new WeeklyGuard('ND', 2140, all, copies);
+    for (const d of listed) expect(guard.knownBad({ roll_call_id: Number(d.copyId.slice(9)), date: '2025-01-10' }, 'X')).toBe('listed_copy');
+    for (const d of listed) expect(guard.knownBad({ roll_call_id: Number(d.keptId.slice(9)), date: '2025-01-10' }, 'X')).toBeNull();
   });
 
   it('TX 88R (2003) and 89R (2160): the 394 wrong_bill Senate roll calls are refused (CA_0685 deleted their rows)', () => {

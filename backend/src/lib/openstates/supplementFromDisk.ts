@@ -45,7 +45,9 @@
  *   supplement   the merge's exact pass (rollCallPairing.ts) pairs it with a stored roll call: Open States stands. Virginia
  *                (ACTION_TEXT_STATES): LIS's action text, which both sources carry, pairs first, and two differing texts
  *                never pair (Open States' House floor totals leave out the Speaker: VA 2022 HB 1060's LegiScan block vote
- *                paired Open States' Passage #2 on totals). A member
+ *                paired Open States' Passage #2 on totals). Where one side's text carries no tally (Open States'
+ *                VA 2017-2019 questions), the core text (tally aside) pairs next, one roll call a side (VA 2019 SJ 292:
+ *                "Agreed to by Senate (38-Y 0-N)" had paired "Engrossment reconsidered by Senate" on totals; CA_0692). A member
  *                with a stored vote on that roll call is not written (Open States holds it; a different value is listed as
  *                a disagreement, Open States wins); a member without one is written (the "members missing" supplement).
  *                With `storedTotalsUnknown` (opt-in; KY 2020RS-2024RS, where the Open States dump gives no counts and every
@@ -64,6 +66,9 @@
  *   os_near      an unpaired stored roll call of the same bill within 3 days (chamber compatible): the same reason.
  *   write        none of the above: written whole (with --paired-only refused instead: `unpaired`).
  * Per member: a row the session already holds (`held`, a re-run) and a carry-over repeat (carryOver.ts) are not written.
+ * Virginia (ACTION_TEXT_STATES) also: a member who holds a stored row on the same bill and day whose action text, tally set
+ * aside ("with amendments" read as "with amendment"), equals the LegiScan question's (`core_held`: LegiScan keeps another
+ * record of the same LIS vote, or Open States' 2017-2019 question carries no tally; 9x VA superseded copies, 2026-12-09).
  * Every doubt refuses: a refusal only delays a gain; a wrong write counts a vote twice.
  *
  * Storage: a written row is the row the § 3a merge keeps for a LegiScan vote: `source = 'legiscan'`, external_vote_id
@@ -74,7 +79,7 @@
 import { termVerdict, type BillPlan, type SessionPlan, type VotePlan } from './billHistory.js';
 import { writeSubjectsAndQueue } from './billHistoryWrite.js';
 import { aliasNumber, lsChamber, mergeBillKey, planAddOnlySponsors, questionSansRc, type LsBillRow, type SponsorAddOnlyPlan } from './mergeHeld.js';
-import { ACTION_TEXT_STATES, actionText, coarse, disagreementCount, groupRollCalls, pairRollCalls, pairUnknownTotals, type Chamber, type RollCall } from './rollCallPairing.js';
+import { ACTION_TEXT_STATES, actionText, coarse, coreText, disagreementCount, groupRollCalls, pairRollCalls, pairUnknownTotals, type Chamber, type RollCall } from './rollCallPairing.js';
 import { isCarryRepeat, type CarryOverFilter } from '../legiscan/carryOver.js';
 
 export interface StoredBill { id: string; externalId: string; number: string; source: string; sponsorId: string | null; cosponsorIds: string[] }
@@ -83,7 +88,7 @@ export interface StoredVote {
   yeaCount: number; nayCount: number; voteQuestion: string; source: string;
 }
 
-export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'os_holds' | 'members_missing' | 'held' | 'carry_repeat' | 'prior_session' | 'special_series' | 'special_window' | 'outside_term' | 'unpaired' | 'before_special';
+export type SupplementRule = 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'os_holds' | 'members_missing' | 'held' | 'core_held' | 'carry_repeat' | 'prior_session' | 'special_series' | 'special_window' | 'outside_term' | 'unpaired' | 'before_special';
 export type RollCallDecision = 'write' | 'supplement' | 'listed_copy' | 'no_date' | 'ls_twin' | 'os_loose' | 'os_near' | 'os_disagree' | 'prior_session' | 'special_series' | 'special_window' | 'outside_term' | 'unpaired' | 'before_special';
 
 /**
@@ -173,7 +178,7 @@ export interface SupplementPlan {
   counts: {
     lsBills: number; lsVotes: number; lsRollCalls: number; baseRollCalls: number;
     byDecision: Record<RollCallDecision, number>; refusedVotes: number;
-    osHolds: number; held: number; carryRepeat: number; adds: number; addsOnPaired: number; addsWhole: number; pairedCollisionGroups: number;
+    osHolds: number; held: number; coreHeld: number; carryRepeat: number; adds: number; addsOnPaired: number; addsWhole: number; pairedCollisionGroups: number;
     /** storedTotalsUnknown: roll calls paired on their members, and stored unknown-total roll calls refused by that rule (by reason). */
     pairedByMembers: number; unknownTotalsRefused: Record<string, number>;
   };
@@ -336,9 +341,10 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   }
   // ACTION_TEXT_STATES (VA): LIS's action text pairs first, and two known texts that differ never pair (rollCallPairing.ts).
   const text = ACTION_TEXT_STATES.has(state) ? (r: RollCall) => actionText(r.question) : undefined;
-  const pairing = pairRollCalls(restBase, restLive, { ignoreChamber: inp.ignoreChamber, text });
+  const core = text ? (r: RollCall) => coreText(r.question) : undefined; // VA 2017-2019: Open States questions carry no tally
+  const pairing = pairRollCalls(restBase, restLive, { ignoreChamber: inp.ignoreChamber, text, core });
   for (const p of pairing.pairs) {
-    if (p.pass === 'exact' || p.pass === 'text') { exactOf.set(p.b.id, p.a); pairedBase.add(p.a.id); continue; }
+    if (p.pass === 'exact' || p.pass === 'text' || p.pass === 'core') { exactOf.set(p.b.id, p.a); pairedBase.add(p.a.id); continue; }
     if (on('os_loose')) decisions.set(p.b.id, { decision: 'os_loose', against: p.a.id });
   }
   const unpairedBase = [...baseRc.values()].filter((o) => !pairedBase.has(o.id));
@@ -357,7 +363,15 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
   const voteAdds: VoteAdd[] = [];
   const disagreements: SupplementDisagreement[] = [];
   const candKeys = new Set<string>();
-  let osHolds = 0, held = 0, carryRepeat = 0, refusedVotes = 0, addsOnPaired = 0;
+  let osHolds = 0, held = 0, coreHeld = 0, carryRepeat = 0, refusedVotes = 0, addsOnPaired = 0;
+  // ACTION_TEXT_STATES (VA): bill|day|member|core text of every stored row. A member who holds one is not written on a LegiScan
+  // roll call of the same core text (another record of the same LIS vote: "with amendment" beside "with amendments", or a
+  // stored Open States question with no tally that the pairing could not reach). `core_held`.
+  const coreKey = (billId: string, date: string | null, pid: string, q: string) => {
+    const c = coreText(q); return date && c ? `${billId}|${date.slice(0, 10)}|${pid}|${c.replace(/ with amendments\b/g, ' with amendment')}` : null;
+  };
+  const storedCore = new Set<string>();
+  if (text) for (const r of inp.storedVotes) { const k = coreKey(r.billId, r.voteDate, r.politicianId, r.voteQuestion); if (k) storedCore.add(k); }
   for (const v of inp.lsVotes) {
     const key = `${v.externalVoteId}|${v.politicianId}`;
     candKeys.add(key);
@@ -379,6 +393,11 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
       if (os === undefined && !on('members_missing')) { refusedVotes++; continue; }
     }
     if (on('held') && storedLsKeys.has(key)) { held++; continue; }
+    if (text && on('core_held')) {
+      const ref = billRow.get(v.billExternalId);
+      const k = ref && 'storedBillId' in ref ? coreKey(ref.storedBillId, v.voteDate, v.politicianId, v.voteQuestion) : null;
+      if (k && storedCore.has(k)) { coreHeld++; continue; }
+    }
     if (on('carry_repeat') && inp.carry && isCarryRepeat(inp.carry, v.politicianId, aliasNumber(state, v.billNumber), v.voteDate, v.voteQuestion, v.yeaCount, v.nayCount)) { carryRepeat++; continue; }
     voteAdds.push({ vote: v, billRef: billRow.get(v.billExternalId)! });
     if (d.decision === 'supplement') addsOnPaired++;
@@ -394,7 +413,7 @@ export function planSupplement(inp: SupplementInput): SupplementPlan {
     newBills, refusedBills, matchedBills: matched.length, sponsors, sponsorDiffers, voteAdds, rollCalls: decisions, disagreements, storedLsNotPlanned, storedLsWrongBill,
     counts: {
       lsBills: inp.lsBills.length, lsVotes: inp.lsVotes.length, lsRollCalls: lsAll.size, baseRollCalls: baseRc.size, byDecision, refusedVotes,
-      osHolds, held, carryRepeat, adds: voteAdds.length, addsOnPaired, addsWhole: voteAdds.length - addsOnPaired, pairedCollisionGroups: pairing.collisionGroups,
+      osHolds, held, coreHeld, carryRepeat, adds: voteAdds.length, addsOnPaired, addsWhole: voteAdds.length - addsOnPaired, pairedCollisionGroups: pairing.collisionGroups,
       pairedByMembers: byMembers.size, unknownTotalsRefused,
     },
   };

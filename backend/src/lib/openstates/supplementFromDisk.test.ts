@@ -268,6 +268,42 @@ describe('planSupplement: roll calls', () => {
     expect(keys(planSupplement({ ...inp, state: 'GA' }))).toContain('legiscan-100|D');
   });
 
+  it('VA 2017-2019: Open States\' question has no tally, so the core text pairs first; nothing is added beside the true twin', () => {
+    // VA 2019 SJ 292 2019-01-21 (Senate): Open States "Engrossment reconsidered by Senate" (SV0109) and "Agreed to by Senate"
+    // (SV0112), both 38-0 with no tally in the text. On totals alone LegiScan's "Agreed to by Senate (38-Y 0-N)" paired the
+    // engrossment roll call (ids sort first), and its member Open States lacked there was written beside her own row on the
+    // true twin (CA_0692 deleted 120 such rows).
+    const eng = 'Senate: Engrossment reconsidered by Senate', agr = 'Senate: Agreed to by Senate';
+    const sen = { chamber: 'upper' as const, yeaCount: 38 };
+    const inp = base({
+      state: 'VA', storedBills: [sBill('b1', 'SJ 292')], lsBills: [lsBill('9', 'SJR292')],
+      storedVotes: [sVote('ocd-vote/a-eng', 'b1', 'P', 'yea', { ...sen, voteQuestion: eng }),
+        sVote('ocd-vote/b-agr', 'b1', 'P', 'yea', { ...sen, voteQuestion: agr }), sVote('ocd-vote/b-agr', 'b1', 'M', 'not_voting', { ...sen, voteQuestion: agr })],
+      lsVotes: [lsVote('100', '9', 'SJR292', 'P', 'yea', { ...sen, voteQuestion: `${agr} (38-Y 0-N)` }), lsVote('100', '9', 'SJR292', 'M', 'absent', { ...sen, voteQuestion: `${agr} (38-Y 0-N)` })],
+    });
+    const p = planSupplement(inp);
+    expect(p.rollCalls.get('legiscan-100')).toEqual({ decision: 'supplement', against: 'ocd-vote/b-agr' });
+    expect(keys(p)).toEqual([]);
+  });
+
+  it('VA: a member who already holds a row of the same core text on that bill and day is not written again (core_held)', () => {
+    // VA 2019 SB 1468 2019-01-16: McClellan holds LegiScan's "Reported from Transportation with amendment (10-Y 0-N)";
+    // LegiScan's other roll call of that vote reads "with amendments". Writing her row on it would count her vote twice.
+    const q = 'Senate: Reported from Transportation with amendments (10-Y 0-N)';
+    const inp = base({
+      state: 'VA', storedBills: [sBill('b1', 'SB 1468')], lsBills: [lsBill('9', 'SB1468')],
+      storedVotes: [sVote('legiscan-50', 'b1', 'M', 'yea', { source: 'legiscan', voteQuestion: 'Senate: Reported from Transportation with amendment (10-Y 0-N)' })],
+      lsVotes: [lsVote('100', '9', 'SB1468', 'M', 'yea', { chamber: 'upper', voteQuestion: q }), lsVote('100', '9', 'SB1468', 'N', 'yea', { chamber: 'upper', voteQuestion: q })],
+    });
+    expect(keys(planSupplement(inp))).toEqual(['legiscan-100|N']);
+    expect(planSupplement(inp).counts.coreHeld).toBe(1);
+    // Another day, or another action, is another vote.
+    expect(keys(planSupplement({ ...inp, storedVotes: [{ ...inp.storedVotes[0], voteDate: '2017-03-02' }] }))).toEqual(['legiscan-100|M', 'legiscan-100|N']);
+    expect(keys(planSupplement({ ...inp, storedVotes: [{ ...inp.storedVotes[0], voteQuestion: 'Senate: Passed Senate (10-Y 0-N)' }] }))).toEqual(['legiscan-100|M', 'legiscan-100|N']);
+    // Outside ACTION_TEXT_STATES the rule does not run.
+    expect(keys(planSupplement({ ...inp, state: 'GA' }))).toEqual(['legiscan-100|M', 'legiscan-100|N']);
+  });
+
   it('VA: a real difference on a text pair is still listed (control: the text pass does not hide disagreements)', () => {
     const q = 'House: VOTE: Passage (51-Y 49-N)';
     const p = planSupplement(base({

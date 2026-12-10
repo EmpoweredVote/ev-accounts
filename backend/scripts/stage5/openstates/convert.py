@@ -289,7 +289,8 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
                     "ca_official_members": True},
              "HI": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "hi_links": True,
                     "https_texts": True, "member_list_votes": True},
-             "ID": {"member_list_votes": True}}
+             "ID": {"member_list_votes": True},
+             "TN": {"member_list_votes": True, "tn_speaker": True}}
 RULES = SRC_RULES.get(ST, {})
 
 
@@ -1218,8 +1219,69 @@ def html_text_keep_spaces(s):
     return html_.unescape(re.sub(r"<[^>]+>", " ", s or "")).replace("\xa0", " ")
 
 
+
+
+# Tennessee (ADR 0010 § 5, added 2026-12-09, 4x TN follow-ups item 2). The dump prints the voters it left without a person
+# id as the journals print them: a family name, with the first initial when two members of the chamber share it ("Sexton C",
+# "Hill T.", "Johnson G"), and the presiding officer as "Mr. Speaker Sexton C", "Madame Speaker Harwell", "Mr. Speaker
+# McNally". The General Assembly keeps each assembly's member list per chamber: the archive pages for the 110th-112th
+# (capitol.tn.gov/{house,senate}/archives/<GA>GA/members/index.html) and the directory for the 113th
+# (wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=<H|S>&ga=113): "Family, Given", district, the Speaker marked in
+# the name ("Sexton, Cameron Speaker", "Harwell, Speaker Beth", "McNally, Lt. Gov. Randy": the Lieutenant Governor is the
+# Speaker of the Senate). A special session reads its assembly's lists. The lists are taken at the assembly's end, so a member
+# who left during it fits no row and links no one. The rule is CO/HI/MN's (family name and initials, one row in the roll
+# call's chamber), plus: a "Mr./Madam(e) Speaker" label is read as its family name, and when two rows share that name the
+# one the list marks Speaker is taken (rule "speaker"). A vacancy row ("Vacant") is skipped. The 111th Senate page heads
+# itself "Senate (11th GA)": TN_HEAD_TYPOS.
+TN_GA = re.compile(r"^(11[0-3])(?:S\d)?$")
+TN_HEAD_TYPOS = {("S", 111): 11}
+TN_SPEAKER_LABEL = re.compile(r"^(?:Mr\.?|Madame?)\s+Speaker\s+(.+)$", re.I)
+TN_TITLE = re.compile(r"\b(?:Lt\.\s*Gov(?:\.|ernor)|Speaker)(?=\s|$)\s*", re.I)
+
+
+def tn_list_urls(ident):
+    m = TN_GA.match(ident or "")
+    if not m:
+        return []
+    ga = int(m.group(1))
+    if ga == 113:
+        return [(f"https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber={c}&ga=113", c) for c in "HS"]
+    return [(f"https://www.capitol.tn.gov/{'house' if c == 'H' else 'senate'}/archives/{ga}GA/members/index.html", c) for c in "HS"]
+
+
+def tn_list_rows(body, url, ch):
+    m = re.search(r"/(\d{3})GA/|ga=(\d{3})", url)
+    ga = int(m.group(1) or m.group(2))
+    word = "House" if ch == "H" else "Senate"
+    head = re.search(r"<h1[^>]*>\s*(House of Representatives|Senate(?: Members)?)\s*\((\d+)\s*(?:st|nd|rd|th) GA\)", body)
+    if not head or head.group(1).split()[0] != word or int(head.group(2)) not in (ga, TN_HEAD_TYPOS.get((ch, ga))):
+        sys.exit(f"{url}: not the {word} member list of the {ga}th General Assembly")
+    tbody = re.search(r"<tbody>([\s\S]*?)</tbody>", re.sub(r"<!--[\s\S]*?-->", "", body))   # the 112th leaves template comments
+    out = []
+    for tr in re.findall(r"<tr[\s\S]*?</tr>", tbody.group(1) if tbody else ""):
+        cells = [_text(c) for c in re.findall(r"<td[^>]*>([\s\S]*?)</td>", tr)]
+        if not cells:
+            continue
+        d = [re.fullmatch(r"District (\d{1,2})", c) for c in cells]
+        d = [x.group(1) for x in d if x]
+        name = cells[1] if len(cells) > 1 else ""
+        if name == "Vacant":
+            continue
+        speaker = bool(TN_TITLE.search(name))
+        sp = split_printed(TN_TITLE.sub("", name))
+        # the 113th directory lists the Lieutenant Governor with no district: his row links no one (rule 2 needs one)
+        if len(d) > 1 or not sp or (not d and not speaker):
+            sys.exit(f"{url}: a member row the reader cannot read: {cells[:5]!r}")
+        out.append({"family": sp[0], "given": sp[1], "known": sp[2], "chamber": ch, "district": district_key(d[0]) if d else None,
+                    "speaker": speaker})
+    if not out or len(out) > (99 if ch == "H" else 33) or sum(r["speaker"] for r in out) > 1:
+        sys.exit(f"{url}: {len(out)} member rows read ({sum(r['speaker'] for r in out)} marked Speaker): not a Tennessee member list")
+    return out
+
+
 MEMBER_LISTS = {"CO": (co_list_urls, co_list_rows), "HI": (hi_list_urls, hi_list_rows), "MN": (mn_list_urls, mn_list_rows),
-                "OR": (or_list_urls, or_list_rows), "ND": (nd_list_urls, nd_list_rows), "ID": (id_list_urls, id_list_rows)}
+                "OR": (or_list_urls, or_list_rows), "ND": (nd_list_urls, nd_list_rows), "ID": (id_list_urls, id_list_rows),
+                "TN": (tn_list_urls, tn_list_rows)}
 MEMBER_LIST_ROWS = {}   # session id -> the rows of every list of the session, or None when one is not on disk
 
 
@@ -1276,13 +1338,16 @@ def member_list_person(sid, ch, label):
         in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]
         fit = [r for r in in_ch if norm(label) and norm(r["full"]) == norm(label)]
     else:
-        nm = label_name(label) if rows_ else None
+        spk = TN_SPEAKER_LABEL.match((label or "").strip()) if RULES.get("tn_speaker") else None
+        nm = label_name(spk.group(1) if spk else label) if rows_ else None
         if not nm:
             return None
         fam, ini = nm
-        rule = "surname_initials" if ini else "surname"
+        rule = "speaker" if spk else "surname_initials" if ini else "surname"
         in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]
         fit = [r for r in in_ch if norm(r["family"]) == norm(fam) and initials_fit(r, ini)]
+        if spk and len(fit) > 1:   # Tennessee: "Mr. Speaker Sexton" where two Sextons sit: the row the list marks Speaker
+            fit = [r for r in fit if r.get("speaker")]
     if len(fit) != 1 or not fit[0]["district"]:
         return None
     r = fit[0]
@@ -1661,6 +1726,7 @@ def choose_person(sid, pid, name, ch, vote=False, stats=None):
     count = stats is not None
     stats = stats if count else collections.Counter()
     how = None
+    dump_pid = pid
     if pid and vote and seated_in(pid, sid, ch) is False:
         # a roll-call link to someone seated in the other chamber is wrong (TN 113); match by name instead
         stats["voter_link_other_chamber_redone"] += 1
@@ -1684,10 +1750,15 @@ def choose_person(sid, pid, name, ch, vote=False, stats=None):
                 stats["name_resolved_in_other_chamber"] += 1
         if pid:
             stats["name_only_resolved"] += 1
+    # A person entry moves the rows the dump ties to a person (or a label entry names). A row with no person id that the
+    # roster linked by NAME to that person is swapped in the dataset folders too, but `how` stays None, so
+    # --override-routes does not list it: the database never links by name (ADR 0010 § 5). Follow-ups run 2 (B6): an
+    # entry for an older Open States record of a member (MI, MO) would otherwise have routed such rows.
+    by_name = how is None and pid is not None and pid != dump_pid
     swapped = person_override(sid, pid, ("vote" if vote else "sponsor or committee vote") if count else None, name)
     if swapped != pid:
         stats["person_override_applied"] += 1
-        pid, how = swapped, "person"
+        pid, how = swapped, (None if by_name else "person")
     return pid, how
 
 

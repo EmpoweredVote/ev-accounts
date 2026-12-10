@@ -19,6 +19,12 @@
  * are both known and differ are never a pair. Why: Open States' VA House floor totals leave out the Speaker (it stores 99-0 for
  * LIS's 100-Y), so on totals alone LegiScan's "Block Vote Passage (99-Y 0-N)" paired Open States' "Passage #2 (100-Y 0-N)" (VA
  * 2022 HB 1060 and 19 more bills on 2022-02-03; bill-history 9x VA people leads, 2026-12-08).
+ * Core text (opt-in, `core`): where one side's text carries no tally (Open States' VA 2017-2019 questions: "Senate: Engrossment
+ * reconsidered by Senate"), the text pass cannot key it, so a pass `core` runs next: bill + date + chamber + the text with its
+ * tally aside, one roll call on each side only. In every later pass a candidate of the same core text is taken first. A
+ * different core text still pairs on totals (a wording variant is the same vote). Why: on totals alone VA 2019 SJ 292's
+ * LegiScan "Agreed to by Senate (38-Y 0-N)" paired Open States' "Engrossment reconsidered by Senate" (ties broken by id), and
+ * members were written beside their own row on the true twin (CA_0692 deleted 120; 9x VA superseded copies, 2026-12-09).
  */
 
 export type Chamber = 'lower' | 'upper' | null;
@@ -36,7 +42,7 @@ export interface RollCall {
   votes: Map<string, string>;
 }
 
-export type PairPass = 'text' | 'exact' | 'date_differs' | 'totals_differ' | 'members';
+export type PairPass = 'text' | 'core' | 'exact' | 'date_differs' | 'totals_differ' | 'members';
 
 /** States whose two sources both carry the legislature's action text with its tally (see the header). */
 export const ACTION_TEXT_STATES: ReadonlySet<string> = new Set(['VA']);
@@ -49,6 +55,16 @@ export const ACTION_TEXT_STATES: ReadonlySet<string> = new Set(['VA']);
 export function actionText(question: string | null | undefined): string | null {
   const q = (question ?? '').replace(/\s*\bRC\s*#\s*\d*\s*$/i, '').replace(/^(House|Senate) Committee:/, '$1:').replace(/\s+/g, ' ').trim();
   return /\(\d+-Y \d+-N(?: \d+-A)?\)$/.test(q) ? q : null;
+}
+/**
+ * The core of an action text: actionText's normalisation with the tally ("(21-Y 0-N)") set aside, so a text without a tally
+ * (Open States' VA 2017-2019 questions: "Senate: Engrossment reconsidered by Senate") can be compared with LegiScan's. Null
+ * when empty. Used by pairRollCalls' `core` pass (see there).
+ */
+export function coreText(question: string | null | undefined): string | null {
+  const q = (question ?? '').replace(/\s*\bRC\s*#\s*\d*\s*$/i, '').replace(/^(House|Senate) Committee:/, '$1:').replace(/\s+/g, ' ').trim()
+    .replace(/\s*\(\d+-Y \d+-N(?: \d+-A)?\)$/, '').trim();
+  return q === '' ? null : q;
 }
 export interface Pair { a: RollCall; b: RollCall; pass: PairPass; collision: boolean }
 
@@ -77,12 +93,16 @@ const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.par
  * Pair side A's roll calls with side B's. `ignoreChamber` pairs on bill, date and totals only (overlap-check
  * --no-chamber, for sessions where one side records no chamber).
  */
-export function pairRollCalls(aRc: Map<string, RollCall>, bRc: Map<string, RollCall>, opts: { ignoreChamber?: boolean; text?: (r: RollCall) => string | null } = {}): Pairing {
+export function pairRollCalls(aRc: Map<string, RollCall>, bRc: Map<string, RollCall>, opts: { ignoreChamber?: boolean; text?: (r: RollCall) => string | null; core?: (r: RollCall) => string | null } = {}): Pairing {
   const ch = (r: RollCall) => (opts.ignoreChamber ? '*' : r.chamber);
   const textOf = new Map<RollCall, string | null>();
   const text = (r: RollCall) => { if (!opts.text) return null; if (!textOf.has(r)) textOf.set(r, opts.text(r)); return textOf.get(r)!; };
   // Two known texts that differ are two actions: never a pair, in any pass.
   const textsAllow = (a: RollCall, b: RollCall) => { const x = text(a), y = text(b); return x === null || y === null || x === y; };
+  const coreOf = new Map<RollCall, string | null>();
+  const core = (r: RollCall) => { if (!opts.core) return null; if (!coreOf.has(r)) coreOf.set(r, opts.core(r)); return coreOf.get(r)!; };
+  // 0 when both core texts are known and equal: such a candidate goes first in every totals pass.
+  const coreRank = (a: RollCall, b: RollCall) => { const x = core(a), y = core(b); return x !== null && x === y ? 0 : 1; };
   const pairs: Pair[] = [];
   const freeA = new Set(aRc.keys());
   const freeB = new Set(bRc.keys());
@@ -98,11 +118,11 @@ export function pairRollCalls(aRc: Map<string, RollCall>, bRc: Map<string, RollC
     for (const g of byKey.values()) {
       if (!g.a.length || !g.b.length) continue;
       const collision = g.a.length > 1 || g.b.length > 1;
-      if (collision && name === 'text') continue; // one text twice on a side (a repeat): the totals passes decide
+      if (collision && (name === 'text' || name === 'core')) continue; // one text twice on a side (a repeat): the totals passes decide
       if (collision && name === 'exact') collisionGroups++;
-      const cands: Array<{ a: RollCall; b: RollCall; d: number }> = [];
-      for (const a of g.a) for (const b of g.b) if ((!near || near(a, b)) && textsAllow(a, b)) cands.push({ a, b, d: disagreementCount(a, b) });
-      cands.sort((x, y) => x.d - y.d || x.a.id.localeCompare(y.a.id) || x.b.id.localeCompare(y.b.id));
+      const cands: Array<{ a: RollCall; b: RollCall; d: number; c: number }> = [];
+      for (const a of g.a) for (const b of g.b) if ((!near || near(a, b)) && textsAllow(a, b)) cands.push({ a, b, d: disagreementCount(a, b), c: coreRank(a, b) });
+      cands.sort((x, y) => x.c - y.c || x.d - y.d || x.a.id.localeCompare(y.a.id) || x.b.id.localeCompare(y.b.id));
       for (const c of cands) {
         if (!freeA.has(c.a.id) || !freeB.has(c.b.id)) continue;
         freeA.delete(c.a.id); freeB.delete(c.b.id);
@@ -111,6 +131,9 @@ export function pairRollCalls(aRc: Map<string, RollCall>, bRc: Map<string, RollC
     }
   }
   if (opts.text) pass('text', (r) => { const t = text(r); return r.date && ch(r) && t !== null ? `${r.bill}|${r.date}|${ch(r)}|${t}` : null; });
+  // Core text, where one side's text carries no tally (so the text pass could not key it): bill + date + chamber + core text,
+  // one roll call on each side only. A group where both sides carry a tally is the text pass's, and stays unpaired here.
+  if (opts.core) pass('core', (r) => { const c = core(r); return r.date && ch(r) && c !== null ? `${r.bill}|${r.date}|${ch(r)}|${c}` : null; }, (a, b) => text(a) === null || text(b) === null);
   pass('exact', (r) => (r.date && ch(r) ? `${r.bill}|${r.date}|${ch(r)}|${r.yea}|${r.nay}` : null));
   pass('date_differs', (r) => (ch(r) ? `${r.bill}|${ch(r)}|${r.yea}|${r.nay}` : null), (a, b) => days(a.date, b.date) <= 3);
   pass('totals_differ', (r) => (r.date && ch(r) ? `${r.bill}|${r.date}|${ch(r)}` : null));

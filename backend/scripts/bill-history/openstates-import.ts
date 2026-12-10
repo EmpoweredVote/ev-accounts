@@ -32,6 +32,9 @@
  *                 the Open States plan, so the read-back compares it before and after the write instead
  *                 (src/lib/openstates/onlyPeopleReadback.ts: only the named people's rows changed), before COMMIT and again after.
  *                 Only --only-people plans a session held `openstates+legiscan` (mergedForPeople); every other run skips it.
+ *                 On such a session a named person's planned vote is left out when LegiScan already holds a row of that
+ *                 person on the same bill and day (dropVotesLegiScanHolds, onlyPeoplePlan.ts; 4x TN item 2): the member-list
+ *                 links of votes Open States left with no person id are the members the supplement added.
  *   --no-votes    with --only-people: write the named people's sponsorships and cosponsor links but none of their member
  *                 votes. For a person whose votes the session already holds from a LegiScan supplement (ADR 0010 § 3a):
  *                 their Open States votes would be a second row on each roll call the supplement paired
@@ -72,7 +75,7 @@ import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstate
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 import { onlyPeopleDiffs, snapshotSession, type SessionSnapshot } from '../../src/lib/openstates/onlyPeopleReadback.js';
-import { narrowPlanToPeople } from '../../src/lib/openstates/onlyPeoplePlan.js';
+import { dropVotesLegiScanHolds, legiScanHoldsKey, narrowPlanToPeople } from '../../src/lib/openstates/onlyPeoplePlan.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
@@ -142,6 +145,28 @@ if (onlyPeople) {
     // A named person's sponsorship fills a NULL sponsor_id; every other bill keeps its stored sponsor (fillSponsorOnly), so a
     // LegiScan sponsor fill (ADR 0010 § 3a supplement) is never written back to NULL. --bills-only keeps the old upsert.
     const r = narrowPlanToPeople(p, onlyPeople, { billsOnly, noVotes });
+    // A session with a LegiScan supplement (ADR 0010 § 3a): a named person's vote LegiScan already holds on the same bill and
+    // day would be a second row for that roll call (dropVotesLegiScanHolds). Read by session_id, the named people only.
+    if (p.status === 'load' && p.votes.length) {
+      const sid = (await pool.query(
+        `SELECT id FROM essentials.legislative_sessions WHERE external_id = $1 AND jurisdiction = $2 AND source = 'openstates'`,
+        [p.session!.externalId, p.session!.jurisdiction])).rows[0]?.id;
+      if (sid) {
+        const held = await pool.query(
+          `SELECT v.politician_id::text AS pid, b.external_id, to_char(v.vote_date AT TIME ZONE 'UTC', 'YYYY-MM-DD') AS d
+             FROM essentials.legislative_votes v JOIN essentials.legislative_bills b ON b.id = v.bill_id
+            WHERE v.session_id = $1 AND v.source = 'legiscan' AND v.politician_id = ANY($2::uuid[]) AND v.vote_date IS NOT NULL`,
+          [sid, [...onlyPeople]]);
+        const stored = await pool.query(
+          `SELECT politician_id::text AS pid, external_vote_id FROM essentials.legislative_votes
+            WHERE session_id = $1 AND source = 'openstates' AND politician_id = ANY($2::uuid[])`, [sid, [...onlyPeople]]);
+        const d = dropVotesLegiScanHolds(p, new Set(held.rows.map((x) => legiScanHoldsKey(x.pid, x.external_id, x.d))),
+          new Set(stored.rows.map((x) => `${x.pid}|${x.external_vote_id}`)));
+        r.votes -= d.dropped;
+        for (const [id, k] of Object.entries(d.perPerson)) r.perPerson[id] -= k;
+        console.log(`--only-people ${p.identifier}: ${held.rowCount} stored LegiScan rows of the named people; left out ${d.dropped} planned votes LegiScan holds (same person, bill and day)`);
+      }
+    }
     console.log(`--only-people ${p.identifier}: writing ${r.votes} member votes${noVotes ? ' (--no-votes)' : ''} (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${r.perPerson[id] ?? 0}`).join(', ')}), ${r.cosponsorships} cosponsorships, ${r.sponsored} bills they sponsor`);
   }
 }

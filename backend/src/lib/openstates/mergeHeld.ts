@@ -334,6 +334,82 @@ export function planMerge(inp: MergeInput): MergePlan {
 }
 
 /**
+ * § 3a with every stored LegiScan row kept (4x TN item 3, Chris Andrews 2026-12-09, TN 113): "Open States as base, LegiScan's
+ * stored rows kept, no swap, no deletes of LegiScan rows to load Open States instead". The merge's plan is made as usual (same
+ * pairing, hold-backs, bills, sponsor fills, cosponsor links), then:
+ *   - no LegiScan row is deleted: an Open States vote whose member LegiScan already holds on the paired roll call is left out
+ *     (a disagreement keeps LegiScan's value and stays listed; settle it on the record before the run, a correction goes into
+ *     legiscan-corrections.tsv and a migration);
+ *   - the double-count guard of openstates-import.ts --only-people (#2121, onlyPeoplePlan.ts dropVotesLegiScanHolds): an Open
+ *     States vote is left out when LegiScan holds a row of the same member on the same bill and day (a roll call the exact pass
+ *     did not pair, e.g. one LegiScan filed with other totals). A refusal only delays a gain; a wrong write counts a vote twice.
+ *   - an unpaired Open States roll call is not written when it has an Open States twin (same bill, day, chamber and tally), or
+ *     when LegiScan holds, that day, a roll call with its tally on which every member both hold votes the same (the vote filed
+ *     under a companion bill).
+ * What is written: Open States roll calls LegiScan lacks, and members Open States adds to a paired roll call.
+ * Refused when the plan deletes a listed copy (LegiScan or Open States): a delete is outside this mode.
+ */
+export interface KeepLegiScanPlan extends MergePlan {
+  keep: { heldOnPairedRollCall: number; sameBillAndDay: number; openStatesTwin: number; legiScanUnderOtherBill: number };
+}
+export function keepLegiScan(plan: MergePlan, lsVotes: LsVoteRow[], osVotes: VotePlan[]): KeepLegiScanPlan {
+  if (plan.lsCopyDeletes.length || plan.osCopyDeletes.length) {
+    throw new Error(`keep-LegiScan: the plan deletes ${plan.lsCopyDeletes.length} LegiScan and ${plan.osCopyDeletes.length} Open States copy row(s); a delete is outside this mode`);
+  }
+  const onRollCall = new Set(lsVotes.map((r) => `${r.externalVoteId}|${r.politicianId}`));
+  const onBillDay = new Set(lsVotes.map((r) => `${r.billId}|${r.voteDate}|${r.politicianId}`));
+  const partner = new Map(plan.pairs);
+  // An Open States twin: another Open States roll call of the session with the same bill, day, chamber, yea and nay (TN 113:
+  // the dump lists ~1,400 roll calls twice, "Passed" and "Passed (1)"). An unpaired one is never written: if its twin paired,
+  // the paired one carries the members LegiScan lacks; if neither paired, which one the record holds is not known here.
+  const osKey = (v: VotePlan) => [v.billExternalId, v.voteDate, v.chamber, v.yeaCount, v.nayCount].join('|');
+  const osRcByKey = new Map<string, Set<string>>();
+  for (const v of osVotes) { const k = osKey(v); if (!osRcByKey.has(k)) osRcByKey.set(k, new Set()); osRcByKey.get(k)!.add(v.externalVoteId); }
+  // The same roll call under another bill (a companion bill: TN substitutes one chamber's bill for the other's, and the two
+  // sources may file the vote under different numbers): LegiScan holds, on the same day, a roll call with the same yea and nay
+  // on which every member both sources hold votes the same. An unpaired Open States roll call like that is not written.
+  const lsByDayTally = new Map<string, Map<string, Map<string, string>>>(); // day|yea|nay -> LegiScan roll call -> member -> vote
+  for (const r of lsVotes) {
+    const k = `${r.voteDate}|${r.yeaCount}|${r.nayCount}`;
+    if (!lsByDayTally.has(k)) lsByDayTally.set(k, new Map());
+    const rc = lsByDayTally.get(k)!; if (!rc.has(r.externalVoteId)) rc.set(r.externalVoteId, new Map());
+    rc.get(r.externalVoteId)!.set(r.politicianId, coarse(r.position));
+  }
+  const osRcVotes = new Map<string, Map<string, string>>();
+  for (const v of osVotes) { if (!osRcVotes.has(v.externalVoteId)) osRcVotes.set(v.externalVoteId, new Map()); osRcVotes.get(v.externalVoteId)!.set(v.politicianId, coarse(v.position)); }
+  const underOtherBill = new Map<string, boolean>();
+  const isUnderOtherBill = (v: VotePlan) => {
+    if (underOtherBill.has(v.externalVoteId)) return underOtherBill.get(v.externalVoteId)!;
+    const mine = osRcVotes.get(v.externalVoteId)!;
+    const hit = [...(lsByDayTally.get(`${v.voteDate}|${v.yeaCount}|${v.nayCount}`)?.values() ?? [])].some((ls) => {
+      const both = [...mine].filter(([pid]) => ls.has(pid));
+      return both.length > 0 && both.every(([pid, pos]) => ls.get(pid) === pos);
+    });
+    underOtherBill.set(v.externalVoteId, hit);
+    return hit;
+  };
+  const osWrites: OsVoteWrite[] = [];
+  let heldOnPairedRollCall = 0, sameBillAndDay = 0, openStatesTwin = 0, legiScanUnderOtherBill = 0;
+  for (const w of plan.osWrites) {
+    const ls = partner.get(w.vote.externalVoteId);
+    if (ls && onRollCall.has(`${ls}|${w.vote.politicianId}`)) { heldOnPairedRollCall++; continue; }
+    if ('lsBillId' in w.billRef && onBillDay.has(`${w.billRef.lsBillId}|${w.vote.voteDate}|${w.vote.politicianId}`)) { sameBillAndDay++; continue; }
+    if (!ls && (osRcByKey.get(osKey(w.vote))?.size ?? 0) > 1) { openStatesTwin++; continue; }
+    if (!ls && isUnderOtherBill(w.vote)) { legiScanUnderOtherBill++; continue; }
+    osWrites.push(w);
+  }
+  const paired = new Set(plan.pairs.map(([, l]) => l));
+  return {
+    ...plan, osWrites, lsDeletes: [],
+    keep: { heldOnPairedRollCall, sameBillAndDay, openStatesTwin, legiScanUnderOtherBill },
+    counts: {
+      ...plan.counts, lsKept: lsVotes.length, lsKeptOnPaired: lsVotes.filter((r) => paired.has(r.externalVoteId)).length,
+      osWritten: osWrites.length, after: lsVotes.length + osWrites.length,
+    },
+  };
+}
+
+/**
  * A re-run on a session an earlier run already merged. The plan must be made against the ORIGINAL LegiScan rows (those
  * in the database now plus the earlier run's rollback file), never against what is left: with its LegiScan partner
  * deleted, an Open States roll call paired last time looks unpaired, may be held back, and the rows it wrote would no

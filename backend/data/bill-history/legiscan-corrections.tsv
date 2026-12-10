@@ -60,6 +60,14 @@
 # 2026-12-08 from the bill-actions pages' vote lists (ndlegis.gov/assembly/69-2025/regular/bill-actions/ba<n>.html; copies with
 # sha256 in .planning/research/bill-history/followups/nd/pages/). No dataset for 2140 is on disk: these rows keep the 7 out of any
 # later disk load or supplement; the stored rows (the weekly job's) are a separate decision (todos/2026-12-08-bill-history-9x-nd-69-legiscan-wrong-bill.md).
+# wrong_bill (follow-ups run 2, 2026-12-09, Chris's ruling of that day): 29 more ND 2140 roll calls, each filed under a bill whose
+# only action that day is a committee report ("Reported back, do pass, place on calendar 6 0 0"), which LegiScan stores as a
+# whole-chamber roll call copied from a floor vote of the same day: member for member, SB 2038's final passage (2025-01-10,
+# 202501S00013), HB 1030's (2025-01-10, 202501H00011), SB 2052's (2025-01-13, 202501S00022; SB 2061's 202501S00021 has the same
+# members) or HB 1051's (2025-01-13, 202501H00023; HB 1090's 202501H00024 has the same members). Read 2026-12-09 from freshly
+# fetched bill-actions pages (copies with sha256 in .planning/research/bill-history/followups/nd/fu2/pages-fresh/; tool cmp29.py
+# there): 0 members differ from that vote, and the named bill has no floor vote that day. Listed here, not in roll-call-copies.tsv:
+# that file is for one bill's roll call listed twice. Stored rows deleted by CA_0697.
 # member (combined follow-ups A5, 2026-12-09): VA 2026 HB 554, House General Laws 2026-02-03, "Reported from General Laws with
 # amendment(s) (18-Y 3-N)" (LegiScan 1622324): the LIS vote page (lis.virginia.gov vote-details HB554/20261/H11V2611616, read
 # in a browser 2026-12-09) lists NAYS Morefield, Bloxom, McLaughlin and NOT VOTING Knight; LegiScan lists Fowler, Austin and
@@ -75,6 +83,15 @@
 # importer maps Absent to absent, so a stored not_voting was NV), and people_id is the politician's one legiscan id-map row. A later
 # dataset that says otherwise makes the planner throw (stale), never write. MS sheets have one list "Absent and those not voting":
 # official NV. ⚠ The weekly job does not read this file; re-apply CA_0663 after a refresh rewrites one of these rows.
+# member + tally (follow-ups run 2, A5, 2026-12-09): VA 2026 (LegiScan 2237), six committee roll calls the overlap gate paired only
+# loosely (totals differ; 42 disagreements, Chris's decision 8). Each was read on its LIS vote page in a browser on 2026-12-09
+# (URL in the row): SB 449 Senate Privileges and Elections 2026-01-20 (8-Y 7-N; LegiScan 15-0, the 7 nays as yeas; 19473 is
+# Emily Brewer, now Emily Jordan, CA_0570); HB 550 House Finance 2026-01-28 (15-Y 7-N; LegiScan 22-0); SB 446 House
+# Transportation 2026-03-05 (15-Y 6-N; LegiScan 10-6, five yeas as absent); SJ 139 and SJ 140 House Privileges and Elections
+# 2026-03-12 (22-Y 0-N; LegiScan 21-0, Convirs-Fowler absent); HB 1380 House Health and Human Services 2026-02-05 (22-Y 0-N;
+# LegiScan 0-0, all 22 absent; LIS's page labels the committee "Appropriations", the bill's next referral, but its 22 names are
+# HHS's, chaired by Willett, and match Open States). LegiScan's member lists equal LIS's on all six; only positions differ.
+# Open States agrees with LIS on all 42. legiscan_vote is the 2237 dataset on disk. Stored rows corrected by CA_0691.
 kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url	official_people_id
 member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
 member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
@@ -772,6 +789,35 @@ wrong_bill	2140	1520236	SB2290	2025-03-18					ndlegis.gov: SB 2290's House final
 wrong_bill	2140	1520370	HB1551	2025-03-18					ndlegis.gov: HB 1551's House final passage 89-4 (02:01 PM); LegiScan's 86-7 with its members is SB 2157's vote (12:48 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1551.html
 wrong_bill	2140	1520595	HB1080	2025-03-18					ndlegis.gov: HB 1080's House final passage 93-0 (01:56 PM); LegiScan's 86-7 with its members is SB 2157's vote (12:48 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1080.html
 wrong_bill	2140	1558336	HB1168	2025-04-25					ndlegis.gov: HB 1168's Senate final passage 45-0 (01:31 PM); LegiScan's 41-4 with its members is SB 2147's vote (01:43 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1168.html
+wrong_bill	2140	1471307	SB2086	2025-01-10					ndlegis.gov: SB 2086 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 5 0 0"); LegiScan's Senate 46-0 with its members is SB 2038's final passage (202501S00013, 12:46 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2086.html
+wrong_bill	2140	1471309	SB2052	2025-01-10					ndlegis.gov: SB 2052 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 7 0 0"); LegiScan's Senate 46-0 with its members is SB 2038's final passage (202501S00013, 12:46 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2052.html
+wrong_bill	2140	1471310	HB1093	2025-01-10					ndlegis.gov: HB 1093 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 89-1 with its members is HB 1030's final passage (202501H00011, 12:42 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1093.html
+wrong_bill	2140	1471311	SB2028	2025-01-10					ndlegis.gov: SB 2028 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 5 0 0"); LegiScan's Senate 46-0 with its members is SB 2038's final passage (202501S00013, 12:46 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2028.html
+wrong_bill	2140	1471313	HB1051	2025-01-10					ndlegis.gov: HB 1051 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 89-1 with its members is HB 1030's final passage (202501H00011, 12:42 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1051.html
+wrong_bill	2140	1471319	HB1092	2025-01-10					ndlegis.gov: HB 1092 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 89-1 with its members is HB 1030's final passage (202501H00011, 12:42 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1092.html
+wrong_bill	2140	1471328	SB2061	2025-01-10					ndlegis.gov: SB 2061 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 6 0 0"); LegiScan's Senate 46-0 with its members is SB 2038's final passage (202501S00013, 12:46 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2061.html
+wrong_bill	2140	1471330	HB1091	2025-01-10					ndlegis.gov: HB 1091 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 13 0 1"); LegiScan's House 89-1 with its members is HB 1030's final passage (202501H00011, 12:42 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1091.html
+wrong_bill	2140	1471333	HB1090	2025-01-10					ndlegis.gov: HB 1090 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 13 0 1"); LegiScan's House 89-1 with its members is HB 1030's final passage (202501H00011, 12:42 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1090.html
+wrong_bill	2140	1471335	SB2068	2025-01-10					ndlegis.gov: SB 2068 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 6 0 0"); LegiScan's Senate 46-0 with its members is SB 2038's final passage (202501S00013, 12:46 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2068.html
+wrong_bill	2140	1471338	SB2064	2025-01-10					ndlegis.gov: SB 2064 has no floor vote on 2025-01-10 (its action that day is the committee report "Reported back, do pass, place on calendar 7 0 0"); LegiScan's Senate 46-0 with its members is SB 2038's final passage (202501S00013, 12:46 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2064.html
+wrong_bill	2140	1471427	SB2060	2025-01-13					ndlegis.gov: SB 2060 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 6 0 0"); LegiScan's Senate 47-0 with its members is SB 2052's (and SB 2061's, 202501S00021, also 47-0 with the same members) final passage (202501S00022, 01:14 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2060.html
+wrong_bill	2140	1471430	HB1124	2025-01-13					ndlegis.gov: HB 1124 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 12 0 2"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1124.html
+wrong_bill	2140	1471445	HB1081	2025-01-13					ndlegis.gov: HB 1081 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1081.html
+wrong_bill	2140	1471447	HB1083	2025-01-13					ndlegis.gov: HB 1083 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 11 0 3"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1083.html
+wrong_bill	2140	1471449	SB2085	2025-01-13					ndlegis.gov: SB 2085 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 5 0 1"); LegiScan's Senate 47-0 with its members is SB 2052's (and SB 2061's, 202501S00021, also 47-0 with the same members) final passage (202501S00022, 01:14 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2085.html
+wrong_bill	2140	1471478	HB1082	2025-01-13					ndlegis.gov: HB 1082 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 12 0 2"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1082.html
+wrong_bill	2140	1471569	HB1073	2025-01-13					ndlegis.gov: HB 1073 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1073.html
+wrong_bill	2140	1471571	HB1056	2025-01-13					ndlegis.gov: HB 1056 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1056.html
+wrong_bill	2140	1471579	HB1069	2025-01-13					ndlegis.gov: HB 1069 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 12 0 1"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1069.html
+wrong_bill	2140	1471586	HB1079	2025-01-13					ndlegis.gov: HB 1079 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1079.html
+wrong_bill	2140	1471588	HB1074	2025-01-13					ndlegis.gov: HB 1074 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1074.html
+wrong_bill	2140	1471590	HB1055	2025-01-13					ndlegis.gov: HB 1055 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 14 0 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1055.html
+wrong_bill	2140	1471592	SB2063	2025-01-13					ndlegis.gov: SB 2063 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 5 0 0"); LegiScan's Senate 47-0 with its members is SB 2052's (and SB 2061's, 202501S00021, also 47-0 with the same members) final passage (202501S00022, 01:14 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2063.html
+wrong_bill	2140	1471595	HB1052	2025-01-13					ndlegis.gov: HB 1052 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do not pass, placed on calendar 13 1 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1052.html
+wrong_bill	2140	1471597	SB2078	2025-01-13					ndlegis.gov: SB 2078 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 6 0 0"); LegiScan's Senate 47-0 with its members is SB 2052's (and SB 2061's, 202501S00021, also 47-0 with the same members) final passage (202501S00022, 01:14 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2078.html
+wrong_bill	2140	1471599	SB2040	2025-01-13					ndlegis.gov: SB 2040 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 6 0 0"); LegiScan's Senate 47-0 with its members is SB 2052's (and SB 2061's, 202501S00021, also 47-0 with the same members) final passage (202501S00022, 01:14 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba2040.html
+wrong_bill	2140	1471609	HB1054	2025-01-13					ndlegis.gov: HB 1054 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do not pass, placed on calendar 13 1 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1054.html
+wrong_bill	2140	1471645	HB1038	2025-01-13					ndlegis.gov: HB 1038 has no floor vote on 2025-01-13 (its action that day is the committee report "Reported back, do pass, place on calendar 23 0 0"); LegiScan's House 91-0 with its members is HB 1051's (and HB 1090's, 202501H00024, also 91-0 with the same members) final passage (202501H00023, 01:10 PM)			https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1038.html
 member	2237	1622324	HB554	2026-02-03	1479	James Morefield	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
 member	2237	1622324	HB554	2026-02-03	16226	Robert Bloxom	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
 member	2237	1622324	HB554	2026-02-03	24376	Ellen McLaughlin	Absent	Nay	Nay			https://lis.virginia.gov/vote-details/HB554/20261/H11V2611616
@@ -1284,3 +1330,72 @@ wrong_bill	1610	933268	SB2628	2020-02-24					Senate Journal 2020-02-24: SB 2628 
 wrong_bill	1777	1186841	HJR1091	2022-04-11					House Journal 2022-04-11: objection filed to HJR 1091 on the Consent Calendar (Rep. Todd); the 92-0 consent motion is the other items'			https://capitol.tn.gov/bills/112/House/Journals/04112022RD63.pdf
 wrong_bill	1777	1169481	HJR0680	2022-03-14					House Journal 2022-03-14: SJR 854 substituted for HJR 680 on the Consent Calendar; the consent vote concurred in SJR 854			https://capitol.tn.gov/bills/112/House/Journals/03142022RD55.pdf
 wrong_bill	1777	1178155	HJR0973	2022-03-28					House Journal 2022-03-28: SJR 1368 substituted for HJR 973 on the Consent Calendar; the consent vote concurred in SJR 1368			https://capitol.tn.gov/bills/112/House/Journals/03282022RD59.pdf
+member	2237	1614388	SB449	2026-01-20	16066	Bill DeSteph	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	25022	Danny Diggs	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	19473	Emily Brewer	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	26324	Luther Cifers	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	25043	Tammy Brankley Mulchi	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	23029	Tara Durant	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1614388	SB449	2026-01-20	22910	Travis Hackworth	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+tally	2237	1614388	SB449	2026-01-20						8	7	https://lis.virginia.gov/vote-details/SB449/20261/S8V384
+member	2237	1618661	HB550	2026-01-28	21411	Chris Runion	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	16072	Hyland Fowler	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	20158	Joseph McNamara	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	758	Lee Ware	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	13783	Thomas Garrett	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	21449	Wendell Walker	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1618661	HB550	2026-01-28	25037	Will Davis	Yea	Nay	Nay			https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+tally	2237	1618661	HB550	2026-01-28						15	7	https://lis.virginia.gov/vote-details/HB550/20261/H10V2610711
+member	2237	1654261	SB446	2026-03-05	1465	Delores McQuinn	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1654261	SB446	2026-03-05	19440	Elizabeth Guzman	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1654261	SB446	2026-03-05	23040	Jackie Glass	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1654261	SB446	2026-03-05	756	Jeion Ward	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1654261	SB446	2026-03-05	24973	Michael Feggans	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+tally	2237	1654261	SB446	2026-03-05						15	6	https://lis.virginia.gov/vote-details/SB446/20261/H19V2614055
+member	2237	1661275	SJ140	2026-03-12	19454	Kelly Convirs-Fowler	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SJ140/20261/H18V2614150
+tally	2237	1661275	SJ140	2026-03-12						22	0	https://lis.virginia.gov/vote-details/SJ140/20261/H18V2614150
+member	2237	1661279	SJ139	2026-03-12	19454	Kelly Convirs-Fowler	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/SJ139/20261/H18V2614149
+tally	2237	1661279	SJ139	2026-03-12						22	0	https://lis.virginia.gov/vote-details/SJ139/20261/H18V2614149
+member	2237	1624745	HB1380	2026-02-05	18551	C.E. Hayes	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	894	Charniele Herring	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	25008	Debra Gardner	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	26614	Garrett McGuire	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	23037	Irene Shin	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	24977	Joshua Cole	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	19508	Kathy Tran	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	13731	Keith Hodges	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	24979	Laura Jane Cohen	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	17806	Marcia Price	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	26522	Mark Downey	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	23018	Mike Cherry	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	26520	Mitchell Cornett	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	26519	Nicole Cole	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	23016	Otto Wachsmann	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	1472	Patrick Hope	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	22995	Phillip Scott	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	21409	Rodney Willett	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	24980	Rozia Henson	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	16093	Sam Rasoul	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	25020	Tim Griffin	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+member	2237	1624745	HB1380	2026-02-05	21449	Wendell Walker	Absent	Yea	Yea			https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+tally	2237	1624745	HB1380	2026-02-05						22	0	https://lis.virginia.gov/vote-details/HB1380/20261/H24V2611909
+# member, tally (4x TN follow-ups item 3, follow-ups run 2, 2026-12-09): TN 113th (LegiScan 2002). The overlap check
+# (research/bill-history/4-tn/overlap-113.log) listed 13 member disagreements with Open States. Each roll call was read from the
+# bill's page on wapp.capitol.tn.gov (BillInfo/Default?BillNumber=<bill>&ga=113; it lists every floor and committee roll call by
+# name), fetched 2026-12-09, sha256 in .planning/research/bill-history/followups/tn/113/pages/INDEX.txt. On six roll calls the
+# record agrees with Open States and not LegiScan (7 members: on SB 269 LegiScan swaps Hensley and Jack Johnson; on SB 2820 it
+# also leaves out Oliver, a No, so its tally is 26-0 for the record's 25-2). The other 7 disagreements (SB 898 House 2024-04-23)
+# are Open States' error: it files the House Government Operations Committee vote of 2023-03-27 on HB 521 (8-10) under SB 898's
+# floor vote; LegiScan's 92-0 is the record's. Stored rows corrected by CA_0699.
+member	2002	1281539	SB269	2023-03-21	7202	Joseph Hensley	Yea	Nay	No			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0269&ga=113
+member	2002	1281539	SB269	2023-03-21	7298	Jack Johnson	Nay	Yea	Aye			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0269&ga=113
+member	2002	1291803	SB276	2023-04-03	20338	Mark Cochran	Nay	Yea	Aye			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0276&ga=113
+member	2002	1434708	SB2820	2024-04-23	17141	Jeff Yarbro	Yea	Nay	No			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2820&ga=113
+member	2002	1289341	SB600	2023-03-30	7214	Susan Lynn	Nay	Yea	Aye			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0600&ga=113
+member	2002	1308470	HB100	2023-04-21	20192	London Lamar	NV	Yea	Aye			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0100&ga=113
+member	2002	1269737	SB621	2023-03-06	10589	Ferrell Haile	Yea	NV	Present and not voting			https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0621&ga=113
+tally	2002	1291803	SB276	2023-04-03						75	19	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0276&ga=113
+tally	2002	1434708	SB2820	2024-04-23						25	2	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2820&ga=113
+tally	2002	1289341	SB600	2023-03-30						66	22	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0600&ga=113
+tally	2002	1308470	HB100	2023-04-21						27	0	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0100&ga=113
+tally	2002	1269737	SB621	2023-03-06						9	18	https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0621&ga=113

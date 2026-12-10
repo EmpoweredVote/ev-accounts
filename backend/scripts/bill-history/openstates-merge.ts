@@ -54,6 +54,16 @@
  *                 session Open States holds gets LegiScan's missing rows from its dataset on disk. Runs
  *                 scripts/bill-history/legiscan-supplement.ts with the same arguments (--state, --identifier, …; see its header).
  *                 --add-only and a merge re-run refuse such a session: re-run the supplement instead.
+ *   --keep-legiscan  the merge with every stored LegiScan row kept (Chris Andrews 2026-12-09, TN 113; mergeHeld.ts keepLegiScan):
+ *                 the same plan, but no LegiScan row is deleted. An Open States vote is left out when LegiScan holds that member on
+ *                 the paired roll call (a disagreement keeps LegiScan's value: settle it on the record first) or on the same bill
+ *                 and day (the --only-people guard of #2121); an unpaired roll call is not written when it has an Open States
+ *                 twin (same bill, day, chamber, tally) or LegiScan holds it under another bill (same day, tally, member votes).
+ *                 Written: Open States roll calls LegiScan lacks, members Open States
+ *                 adds to a paired roll call, bills/sponsor fills/cosponsor links as the merge plans them. Refused if the plan
+ *                 deletes a listed copy, and with --add-only, --control or --prior-rollback (a first run only; a second run is
+ *                 refused anyway once the session holds Open States votes). --rollback then lists the cosponsor links and
+ *                 sponsor fills it adds; undo = delete the session's `openstates` vote (and bill) rows plus those.
  *   Flags are read once each: a flag given twice is refused (src/lib/openstates/cliArgs.ts).
  *
  * Reads: the session row; its bills (idx_leg_bills_session) with cosponsors (uq_leg_bill_cosponsors); its votes
@@ -67,7 +77,7 @@ import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { planOpenStatesImport } from '../../src/lib/openstates/billHistory.js';
-import { planAddOnly, planAddOnlySponsors, planMerge, rebaseOnPriorDeletes, sponsorControl, writeMerge, type LsBillRow, type LsVoteRow } from '../../src/lib/openstates/mergeHeld.js';
+import { keepLegiScan, planAddOnly, planAddOnlySponsors, planMerge, rebaseOnPriorDeletes, sponsorControl, writeMerge, type LsBillRow, type LsVoteRow } from '../../src/lib/openstates/mergeHeld.js';
 import { diskDatasetReader, openDiskDataset } from '../../src/lib/legiscan/diskHistory.js';
 import { planMemberFill, type DbBill } from '../lib/legiscanMemberFill.js';
 import { randomUUID } from 'node:crypto';
@@ -98,6 +108,7 @@ const control = arg('--control')?.split(',').filter(Boolean).map(Number) ?? [];
 const fromDisk = arg('--from-disk');
 const sponsorsMode = argv.includes('--sponsors');
 const routesFile = arg('--override-routes');
+const keepLs = argv.includes('--keep-legiscan');
 if (!state || !extract || !identifier) {
   console.error('usage: --state XX --extract <dir> --identifier <openstates session> [--no-chamber] [--override-routes <file>] [--out <file>] [--apply --rollback <file>]');
   process.exit(2);
@@ -109,6 +120,7 @@ if ((addOnly.length || control.length) && (!fromDisk || !priorRollback.length)) 
 if (addOnly.length && control.length) { console.error('--add-only and --control are separate runs'); process.exit(2); }
 if (sponsorsMode && !addOnly.length && !control.length) { console.error('--sponsors goes with --add-only or --control'); process.exit(2); }
 if (control.length && apply) { console.error('--control never writes'); process.exit(2); }
+if (keepLs && (addOnly.length || control.length || priorRollback.length)) { console.error('--keep-legiscan is a first merge of a session: it goes with neither --add-only, --control nor --prior-rollback'); process.exit(2); }
 if ([...addOnly, ...control].some((n) => !Number.isInteger(n) || n <= 0)) { console.error('--add-only / --control take LegiScan people ids'); process.exit(2); }
 
 type Q = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[]; rowCount?: number | null }>;
@@ -457,7 +469,8 @@ async function main(): Promise<number> {
     lsCopies: lsDecided.copies, lsReal: lsDecided.real, osCopies: osDecided.copies, osStored,
     osPartialKept: new Set([...osDecided.partial].map((id) => osDecided.copies.get(id)!)),
   });
-  const plan = prior.length ? rebaseOnPriorDeletes(fullPlan, priorIds) : fullPlan;
+  const kept = keepLs ? keepLegiScan(fullPlan, lsVotes, osPlan.votes) : null;
+  const plan = kept ?? (prior.length ? rebaseOnPriorDeletes(fullPlan, priorIds) : fullPlan);
   const c = plan.counts;
   const flaggedBy = plan.flagged.reduce<Record<string, number>>((a, f) => ({ ...a, [f.kind]: (a[f.kind] ?? 0) + 1 }), {});
   console.log(`${state} ${identifier} (LegiScan ${cw.legiscanSessionId}, ${sessionId}) — ${apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}`);
@@ -468,7 +481,12 @@ async function main(): Promise<number> {
   console.log(`  flagged, not paired: ${JSON.stringify(flaggedBy)} · Open States roll calls held back ${plan.heldBackOsRollCalls.length} (${c.heldBackVotes} votes)`);
   console.log(`  member votes: LegiScan ${lsNow.length}${prior.length ? ` now (+${prior.length} deleted by the earlier run)` : ''} → deleted (Open States replaces) ${plan.lsDeletes.length} · kept ${c.lsKept} (on paired roll calls ${c.lsKeptOnPaired})`);
   console.log(`                Open States written ${c.osWritten} · after ${c.after} (change ${signed(c.after - totalBefore)} on ${totalBefore} now)`);
-  console.log(`  disagreements (Open States wins, LegiScan value listed): ${plan.disagreements.length} · LegiScan votes lost: 0 (asserted)`);
+  if (kept) {
+    console.log(`  KEEP LEGISCAN: no LegiScan row deleted · Open States votes left out: member LegiScan holds on the paired roll call ${kept.keep.heldOnPairedRollCall}` +
+      ` · member LegiScan holds on the same bill and day ${kept.keep.sameBillAndDay} · unpaired roll call with an Open States twin ${kept.keep.openStatesTwin}` +
+      ` · unpaired roll call LegiScan holds under another bill ${kept.keep.legiScanUnderOtherBill}`);
+    console.log(`  disagreements (LegiScan value kept, Open States value listed): ${plan.disagreements.length}`);
+  } else console.log(`  disagreements (Open States wins, LegiScan value listed): ${plan.disagreements.length} · LegiScan votes lost: 0 (asserted)`);
   const osOpen = (osPlan.copies?.candidates ?? []).filter((g) => g.undecided.length);
   const lsDouble = plan.copyCandidates.filter((g) => g.doubleCounts);
   console.log(`  one roll call listed twice (roll-call-copies.tsv): LegiScan copies ${lsDecided.copies.size} (rows deleted ${plan.lsCopyDeletes.length}) · ` +
@@ -476,13 +494,16 @@ async function main(): Promise<number> {
   console.log(`  stored Open States rows outside the plan: ${plan.osStrays.length} · undecided: LegiScan groups ${plan.copyCandidates.filter((g) => g.undecided.length).length} (a twin kept whole beside a paired one: ${lsDouble.length}) · ` +
     `Open States groups ${osOpen.length} (from several scrapes: ${osOpen.filter((g) => g.severalScrapes).length})`);
   if (out) {
-    fs.writeFileSync(out, JSON.stringify({ state, identifier, legiscanSession: cw.legiscanSessionId, sessionId, ignoreChamber, before, billsBefore, counts: c,
+    fs.writeFileSync(out, JSON.stringify({ state, identifier, legiscanSession: cw.legiscanSessionId, sessionId, ignoreChamber, keepLegiScan: kept?.keep ?? null, before, billsBefore, counts: c,
       newBills: plan.newBills.map((b) => ({ id: b.externalId, number: b.number })), sponsorFills: plan.sponsorFills.length, sponsorDiffers: plan.sponsorDiffers,
       cosponsorAdds: plan.cosponsorAdds.length, disagreements: plan.disagreements, flagged: plan.flagged, heldBack: plan.heldBackOsRollCalls,
       priorRollback, priorDeleted: prior.length, lsCopyDeletes: plan.lsCopyDeletes.length, osCopyDeletes: plan.osCopyDeletes.length,
       copyCandidates: plan.copyCandidates, osCopyCandidates: osPlan.copies?.candidates ?? [],
       lsNowByPid: lsNow.reduce<Record<string, number>>((m, r) => ({ ...m, [r.politicianId]: (m[r.politicianId] ?? 0) + 1 }), {}),
       lsKeptByPid: (() => { const del = new Set(plan.lsDeletes); return lsNow.filter((r) => !del.has(r.id)).reduce<Record<string, number>>((m, r) => ({ ...m, [r.politicianId]: (m[r.politicianId] ?? 0) + 1 }), {}); })(),
+      // keep-LegiScan: every Open States vote it writes (few), with its LegiScan partner roll call if paired.
+      keepWrites: kept ? (() => { const pr = new Map(plan.pairs); return plan.osWrites.map((w) => ({ rc: w.vote.externalVoteId, pid: w.vote.politicianId,
+        position: w.vote.position, date: w.vote.voteDate, bill: w.vote.billNumber, ls: pr.get(w.vote.externalVoteId) ?? null })); })() : undefined,
       osWrittenByPid: plan.osWrites.reduce<Record<string, number>>((a, w) => ({ ...a, [w.vote.politicianId]: (a[w.vote.politicianId] ?? 0) + 1 }), {}),
     }, null, 1));
     console.log(`  wrote ${out}`);
@@ -492,7 +513,11 @@ async function main(): Promise<number> {
     console.error(`refused: ${plan.osStrays.length} stored Open States row(s) are neither in the plan nor listed copies (e.g. ${plan.osStrays.slice(0, 3).map((r) => `${r.externalVoteId} ${r.politicianId}`).join('; ')})`);
     return 1;
   }
-  const blocking = [...lsDouble.map((g) => `LegiScan ${g.ids.join(', ')}`), ...osOpen.filter((g) => g.severalScrapes).map((g) => `Open States ${g.ids.join(', ')}`)];
+  // --keep-legiscan replaces no twin, so a LegiScan twin group adds no double count here: both twins stay as stored (any double
+  // count among them is already in the database and needs its own decision), and the members it lacks are written once (the
+  // twins agree on every member). Listed, not blocking. An Open States group from several scrapes still blocks.
+  if (kept) for (const g of lsDouble) console.log(`  LegiScan twin group kept as stored (not changed by --keep-legiscan): ${g.ids.join(', ')}`);
+  const blocking = [...(kept ? [] : lsDouble).map((g) => `LegiScan ${g.ids.join(', ')}`), ...osOpen.filter((g) => g.severalScrapes).map((g) => `Open States ${g.ids.join(', ')}`)];
   if (blocking.length) {
     console.error(`refused: ${blocking.length} undecided group(s) would count one roll call twice; check each on the legislature's record and add it to roll-call-copies.tsv`);
     for (const b of blocking.slice(0, 10)) console.error(`  ${b}`);
@@ -507,6 +532,14 @@ async function main(): Promise<number> {
     const rows = (await explained(q, 'SELECT * FROM essentials.legislative_votes WHERE id = ANY($1::uuid[])', [part])).rows;
     if (rows.length !== part.length) throw new Error(`rollback read ${rows.length} of ${part.length}`);
     fs.writeSync(rb, rows.map((r) => JSON.stringify(r)).join('\n') + '\n');
+  }
+  if (kept) {
+    // Nothing is deleted; the file lists what the run adds besides the Open States votes (the session held none before:
+    // undo = delete the session's source 'openstates' vote rows, these cosponsor links, set these sponsor_ids back to NULL).
+    // Lines without `source` are refused by --prior-rollback, so the file cannot be mistaken for a merge's.
+    const lines = [...plan.cosponsorAdds.map(([b, p]) => JSON.stringify({ op: 'insert', table: 'essentials.legislative_bill_cosponsors', bill_id: b, politician_id: p })),
+      ...plan.sponsorFills.map((f) => JSON.stringify({ op: 'fill', table: 'essentials.legislative_bills', id: f.billId, column: 'sponsor_id', old: null, new: f.sponsorId }))];
+    if (lines.length) fs.writeSync(rb, lines.join('\n') + '\n');
   }
   fs.closeSync(rb);
   console.log(`  rollback: ${allDeletes.length} rows saved to ${rollback} (LegiScan replaced ${plan.lsDeletes.length}, LegiScan copies ${plan.lsCopyDeletes.length}, Open States copies ${plan.osCopyDeletes.length})`);
