@@ -20,13 +20,14 @@
       "note": "Liz Feitl fills the seat printed Vacant on 2025-01-14. Digital files read as text; scans read as images. On 2026-04-14 and 2026-04-28 the first line was cut by the scan's offset in the image read; the other six lines match."
     }
   ],
+  "terms": "termStart and termEnd copy the office_terms rows CA_0708 wrote (PR #2159, applied 2026-12-10), for reading and for the stand-in run. The job does not read them: it reads office_terms (loadCouncilTerms). Deckard leaves on 2027-01-01 (last meeting 2026-12-08); his termEnd stays null until the database closes his term.",
   "members": [
-    { "key": "crossley", "name": "Jennifer Crossley", "politicianId": "30753c4d-e145-417f-8448-c2192e010a14", "onboardId": null, "variants": ["Jennifer Crossley", "Crossley"] },
-    { "key": "iversen", "name": "Peter Iversen", "politicianId": "10c70231-d5a0-48c3-ac29-1480b2eaa6db", "onboardId": null, "variants": ["Peter Iversen", "Iversen"] },
-    { "key": "deckard", "name": "Trent Deckard", "politicianId": "db4e6911-9dbb-430e-831c-08be094fd637", "onboardId": null, "variants": ["Trent Deckard", "Deckard"] },
-    { "key": "feitl", "name": "Liz Feitl", "politicianId": "b3830ff1-3b9b-463a-bb7d-311bf1bf0168", "onboardId": null, "variants": ["Liz Feitl", "Feitl"] },
-    { "key": "hawk", "name": "Marty Hawk", "politicianId": "78ab8148-5919-46b1-8de3-74d9467c3357", "onboardId": null, "variants": ["Marty Hawk", "Hawk"] },
-    { "key": "henry", "name": "David G. Henry", "politicianId": "0be7d42f-9363-40ad-bbc5-733c862f4395", "onboardId": null, "variants": ["David G. Henry", "David Henry", "Henry"] },
-    { "key": "wiltz", "name": "Kate Wiltz", "politicianId": "73855d5c-f1f3-4701-90af-997d26fbe0df", "onboardId": null, "variants": ["Kate Wiltz", "Wiltz"] }
+    { "key": "crossley", "name": "Jennifer Crossley", "politicianId": "30753c4d-e145-417f-8448-c2192e010a14", "termStart": "2021-12-19", "termEnd": null, "onboardId": null, "variants": ["Jennifer Crossley", "Crossley"] },
+    { "key": "iversen", "name": "Peter Iversen", "politicianId": "10c70231-d5a0-48c3-ac29-1480b2eaa6db", "termStart": "2019-11-14", "termEnd": null, "onboardId": null, "variants": ["Peter Iversen", "Iversen"] },
+    { "key": "deckard", "name": "Trent Deckard", "politicianId": "db4e6911-9dbb-430e-831c-08be094fd637", "termStart": "2019-01-13", "termEnd": null, "onboardId": null, "variants": ["Trent Deckard", "Deckard"] },
+    { "key": "feitl", "name": "Liz Feitl", "politicianId": "b3830ff1-3b9b-463a-bb7d-311bf1bf0168", "termStart": "2025-01-19", "termEnd": null, "onboardId": null, "variants": ["Liz Feitl", "Feitl"] },
+    { "key": "hawk", "name": "Marty Hawk", "politicianId": "78ab8148-5919-46b1-8de3-74d9467c3357", "termStart": "1999-01-01", "termEnd": null, "onboardId": null, "variants": ["Marty Hawk", "Hawk"] },
+    { "key": "henry", "name": "David G. Henry", "politicianId": "0be7d42f-9363-40ad-bbc5-733c862f4395", "termStart": "2025-01-01", "termEnd": null, "onboardId": null, "variants": ["David G. Henry", "David Henry", "Henry"] },
+    { "key": "wiltz", "name": "Kate Wiltz", "politicianId": "73855d5c-f1f3-4701-90af-997d26fbe0df", "termStart": "2019-01-01", "termEnd": null, "onboardId": null, "variants": ["Kate Wiltz", "Wiltz"] }
   ]
 }

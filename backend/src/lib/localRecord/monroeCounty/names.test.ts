@@ -6,7 +6,7 @@ import { parseCountyMinutes } from './minutes.js';
 
 const names = JSON.parse(
   readFileSync(new URL('../../../../data/local-record/monroe-county-in/names.json', import.meta.url), 'utf8'),
-) as { city: string; members: { key: string; name: string; variants: string[]; politicianId: string | null; onboardId: string | null }[] };
+) as { city: string; members: { key: string; name: string; variants: string[]; politicianId: string | null; onboardId: string | null; termStart?: string; termEnd?: string | null }[] };
 const load = (n: string) => readFileSync(new URL(`./__fixtures__/${n}.txt`, import.meta.url), 'utf8');
 const DIGITAL = ['2025-02-11', '2025-04-08', '2025-04-22', '2026-05-12', '2026-05-26', '2026-06-23', '2026-07-14', '2026-07-28'];
 
@@ -35,6 +35,18 @@ describe('names.json (Monroe County)', () => {
     });
     // 6972209b-... is an empty duplicate "Martha Hawk" row with no seat (CA_0124 seeded it); it must never be used.
     expect(names.members.map((m) => m.politicianId)).not.toContain('6972209b-13b7-4595-b7f1-8f6df06de1e9');
+  });
+
+  it('carries each member\'s term start from CA_0708 (applied 2026-12-10), with no end yet', () => {
+    expect(Object.fromEntries(names.members.map((m) => [m.key, [m.termStart, m.termEnd]]))).toEqual({
+      iversen: ['2019-11-14', null],
+      wiltz: ['2019-01-01', null],
+      hawk: ['1999-01-01', null],
+      crossley: ['2021-12-19', null],
+      deckard: ['2019-01-13', null],
+      henry: ['2025-01-01', null],
+      feitl: ['2025-01-19', null],
+    });
   });
 
   it('no variant names two members', () => {
