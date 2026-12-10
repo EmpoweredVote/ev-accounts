@@ -114,6 +114,36 @@
 -- race row's incumbency should move; the gate below is what proves that rather than assuming it.
 -- ─────────────────────────────────────────────────────────────────────────────────────────────
 
+-- ✅ APPLIED TO PRODUCTION 2026-12-10, as `ev_api` over DATABASE_URL (pure DML; `vacate_office`
+--    is a function call, no DDL). Every gate passed; the final notice read:
+--      "CC_0605 OK — LA CD4 closed 2026-12-13 (resigned), vacant since 2026-12-14, no successor;
+--       Raman holds Mayor from 2026-12-14; missing-terms unflagged steady at 235"
+--    incumbency guard: 1 person planned, 1 with a race row in the last year (2 rows), ZERO drift.
+--
+-- ⚠ VERIFIED AFTERWARDS ON A SEPARATE READ-ONLY CONNECTION (the migration-1592 rule — an
+--   RLS-blinded role once updated 0 rows and still printed OK):
+--     CD4 term  2024-12-09 → 2026-12-13, how_ended 'resigned', precision 'day'
+--     CD4 office is_vacant=true, vacant_since=2026-12-14, description 151 chars
+--     office_holders_as_of(2026-12-13):  CD4 Nithya Raman   · Mayor Karen Ruth Bass
+--     office_holders_as_of(2026-12-14):  CD4 (VACANT)       · Mayor Nithya Raman
+--     office_next_term rows for CD4: 0  (no successor claimed, as intended)
+--
+-- 🔴 THE ORDERING HELD, AND IT WAS LOAD-BEARING. Measured on the live API minutes after applying,
+--    CD4 now serves `seat_status: 'held'` WHILE `is_vacant: true` — the two signals genuinely
+--    disagree today. essentials #308 (merged b2a7e0ed, deployed live 01:33:54Z, confirmed by
+--    grepping the served bundle) is what makes the card read the derived value, so the seat still
+--    shows Raman. Applied before that deploy, this file would have published District 4 as
+--    "Vacant" for five days while she still held it.
+--
+-- 🔴 THE DESCRIPTION REACHES THE ADDRESS PATH ONLY — THE BROWSE LANE STILL DROPS IT.
+--    Verified on a CD4 coordinate: `office_description` = the full 151 chars. But
+--    `/essentials/browse/by-area` returns `''` for the same office, because
+--    `backend/src/lib/essentialsBrowseService.ts` HARD-CODES `office_description: ''` at lines
+--    904, 1260 and 1360. `districtQueries.ts` fixed exactly this for the address path and the
+--    browse service was never given the same treatment. So a resident who reaches CD4 by address
+--    sees the explanation and one who reaches it by browsing does not. Same family as CC_0299's
+--    "THE DATA WAS CORRECT AND THE READ PATH WAS NOT" — not a defect in this file, and OWED.
+
 BEGIN;
 
 -- ── Fixed identifiers, so this file is deterministic and re-runnable ──────────────────────────
