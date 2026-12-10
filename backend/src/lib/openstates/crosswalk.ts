@@ -47,6 +47,54 @@ export interface CrosswalkRow {
    * the dump's. Null when the note has none.
    */
   classFix: ClassFix | null;
+  /**
+   * A bill-number series inside the named LegiScan dataset, written in the note as `[series FROM-TO]` (9x TN item 3):
+   * Tennessee's General Assembly dataset also holds the assembly's extraordinary sessions, numbered 7001+, 8001+, 9001+.
+   * Only on a LegiScan-held special row; the regular row keeps the whole dataset (its supplement refuses the series,
+   * SPECIAL_SERIES_FROM). The disk loader loads only bills numbered FROM..TO, into a session of their own whose
+   * external_id is legiscanSessionExternalId(row). Null when the note has none.
+   */
+  series: Series | null;
+}
+
+export interface Series { from: number; to: number }
+
+const SERIES = /\[series ([^\]]*)\]/g;
+
+/** The `[series FROM-TO]` token of a note; throws on a malformed one, or two. */
+export function parseSeries(note: string, where: string): Series | null {
+  const all = [...note.matchAll(SERIES)];
+  if (!all.length) {
+    if (note.includes('[series')) throw new Error(`${where}: malformed [series …]`);
+    return null;
+  }
+  if (all.length > 1) throw new Error(`${where}: two series tokens`);
+  const b = all[0][1].trim().match(/^(\d+)-(\d+)$/);
+  if (!b || Number(b[1]) > Number(b[2])) throw new Error(`${where}: malformed [series …]; write [series 7000-7999] (from <= to)`);
+  return { from: Number(b[1]), to: Number(b[2]) };
+}
+
+/** Whether a bill number's trailing digits lie in the series (HB7001, SJR 7005). A number with no digits is in none. */
+export function billInSeries(billNumber: string, series: Series): boolean {
+  const m = String(billNumber ?? '').match(/(\d+)\s*$/);
+  if (!m) return false;
+  const n = Number(m[1]);
+  return n >= series.from && n <= series.to;
+}
+
+/**
+ * The legislative_sessions.external_id of a LegiScan-held row: the LegiScan id, or `<id>:<from>-<to>` for a series row, so
+ * a series session never shares the dataset's own session row (the weekly job and the other tools key on the bare id).
+ */
+export function legiscanSessionExternalId(row: Pick<CrosswalkRow, 'legiscanSessionId' | 'series' | 'state' | 'identifier'>): string {
+  if (row.legiscanSessionId === null) throw new Error(`${row.state} ${row.identifier}: no LegiScan session`);
+  return row.series ? `${row.legiscanSessionId}:${row.series.from}-${row.series.to}` : String(row.legiscanSessionId);
+}
+
+/** The row a disk load of one LegiScan dataset means: the whole row when `series` is null, else the row of that series. */
+export function rowForLegiscanSession(rows: CrosswalkRow[], state: string, legiscanSessionId: number, series: Series | null): CrosswalkRow | undefined {
+  return rows.find((r) => r.state === state && r.legiscanSessionId === legiscanSessionId
+    && (series ? r.series?.from === series.from && r.series?.to === series.to : r.series === null));
 }
 
 export interface ClassFix { from: 'primary' | 'special'; to: 'primary' | 'special'; source: string }
@@ -100,6 +148,7 @@ export function parseCrosswalk(text: string): CrosswalkRow[] {
   const rows: CrosswalkRow[] = [];
   const seen = new Set<string>();
   const seenLegiscan = new Map<number, string>();
+  const seenSeries = new Map<number, Array<Series & { key: string }>>();
   for (const [i, line] of lines.slice(1).entries()) {
     const where = `session crosswalk row ${i + 2}`;
     const f = line.split('\t');
@@ -119,7 +168,14 @@ export function parseCrosswalk(text: string): CrosswalkRow[] {
     if (seen.has(key)) throw new Error(`${where}: ${state} ${identifier} listed twice`);
     seen.add(key);
     const legiscanSessionId = ls === 'none' ? null : Number(ls);
-    if (legiscanSessionId !== null) {
+    const series = parseSeries(note, where);
+    if (series) {
+      if (heldBy !== 'legiscan' || legiscanSessionId === null) throw new Error(`${where}: a [series …] row must be held_by legiscan and name the dataset`);
+      if (cls !== 'special') throw new Error(`${where}: a [series …] row must be a special session`);
+      const other = (seenSeries.get(legiscanSessionId) ?? []).find((o) => o.from <= series.to && series.from <= o.to);
+      if (other) throw new Error(`${where}: series ${series.from}-${series.to} overlaps ${other.key}'s ${other.from}-${other.to} of LegiScan session ${legiscanSessionId}`);
+      seenSeries.set(legiscanSessionId, [...(seenSeries.get(legiscanSessionId) ?? []), { ...series, key }]);
+    } else if (legiscanSessionId !== null) {
       if (seenLegiscan.has(legiscanSessionId)) {
         throw new Error(`${where}: LegiScan session ${legiscanSessionId} already matched to ${seenLegiscan.get(legiscanSessionId)}`);
       }
@@ -128,6 +184,7 @@ export function parseCrosswalk(text: string): CrosswalkRow[] {
     rows.push({
       state, identifier, classification: cls, startYear: Number(sy), endYear: Number(ey),
       legiscanSessionId, heldBy, note, dateFixes: parseDateFixes(note, where), classFix: parseClassFix(note, cls, where),
+      series,
     });
   }
   return rows;
