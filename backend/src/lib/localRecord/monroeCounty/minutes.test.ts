@@ -203,9 +203,11 @@ describe('parseCountyMinutes strictness', () => {
     const t28 = load('2026-07-28');
     const bad = t28.replace('Hawk left the meeting at 7:57 PM.', 'Hawk departed the meeting early, at 7:57 PM.');
     expect(bad).not.toBe(t28);
-    // "departed" is not in NOTE_LIKE's verb list, so this pins what happens to a verb nobody thought of: it stays prose,
-    // and the member-count check (not the parser) is what catches it. See check.test.ts "departure note removed".
+    // "departed" is in no verb list. The line starts with a member's surname and holds "meeting" and a clock time, so
+    // it is unparsed rather than prose. (A shape that escapes both is still caught by the member-count check: see
+    // check.test.ts "departure note removed".)
     expect(parseCountyMinutes(bad).notes.map((n) => n.surname)).not.toContain('Hawk');
+    expect(parseCountyMinutes(bad).unparsed).toEqual(['Hawk departed the meeting early, at 7:57 PM.']);
     const odd = t28.replace('Hawk left the meeting at 7:57 PM.', 'Hawk left the meeting shortly before 8 PM.');
     expect(odd).not.toBe(t28);
     expect(parseCountyMinutes(odd).unparsed).toEqual(['Hawk left the meeting shortly before 8 PM.']);
@@ -217,5 +219,101 @@ describe('parseCountyMinutes strictness', () => {
     const p = parseCountyMinutes(bad);
     expect(p.rollCalls).toHaveLength(13);
     expect(p.unparsed).toEqual(['Motion Failed; 3-4; Majority [Crossley, Deckard, Feitl]']);
+  });
+});
+
+describe('parseCountyMinutes 2026-05-12 (title without "SUMMARY", members not present, "joined")', () => {
+  const p = parseCountyMinutes(load('2026-05-12'));
+
+  it('reads the "COUNTY COUNCIL MEETING MINUTES" title and its date', () => {
+    expect(p.meetingDate).toBe('2026-05-12');
+    expect(p.masthead).toEqual(MASTHEAD);
+  });
+
+  it('reads "Not Present" lines, with or without the leading "*", as not present', () => {
+    expect(p.attendance).toEqual([
+      { nameAsPrinted: 'Peter Iversen', mode: 'in_person' },
+      { nameAsPrinted: 'Liz Feitl', mode: 'in_person' },
+      { nameAsPrinted: 'David Henry', mode: 'in_person' },
+      { nameAsPrinted: 'Kate Wiltz', mode: 'in_person' },
+      { nameAsPrinted: 'Jennifer Crossley', mode: 'not_present' },
+      { nameAsPrinted: 'Trent Deckard', mode: 'not_present' },
+      { nameAsPrinted: 'Marty Hawk', mode: 'not_present' },
+    ]);
+  });
+
+  it('finds the 10 roll calls and 1 voice vote counted by hand; nothing unparsed', () => {
+    expect(p.rollCalls.map((r) => r.line)).toEqual([80, 110, 141, 172, 209, 243, 280, 314, 350, 420]);
+    expect(p.voiceVotes).toHaveLength(1);
+    expect(p.unparsed).toEqual([]);
+  });
+
+  it('reads "*Hawk joined the meeting" and a "returned" line with no final period', () => {
+    expect(p.notes.map((n) => [n.kind, n.surname, n.time])).toEqual([
+      ['joined', 'Hawk', '5:03 PM'],
+      ['left', 'Henry', '5:40 PM'],
+      ['returned', 'Henry', '5:41 PM'],
+      ['joined', 'Crossley', '6:23 PM'],
+      ['left', 'Iversen', '8:41 PM'],
+      ['returned', 'Iversen', '8:44 PM'],
+    ]);
+  });
+
+  it('a member not present at the start is out of the room until the note that they joined', () => {
+    expect(p.rollCalls[0].departedBefore.sort()).toEqual(['Crossley', 'Deckard']);
+    expect(p.rollCalls[0].votes).toHaveLength(5);
+    const last = p.rollCalls.at(-1)!;
+    expect(last.departedBefore).toEqual(['Deckard']);
+    expect(last.votes.map((v) => v.nameAsPrinted)).toContain('Crossley');
+  });
+});
+
+describe('parseCountyMinutes 2026-05-26 and 2026-06-23', () => {
+  it('05-26: 11 roll calls, 2 voice votes; Henry joined virtually', () => {
+    const p = parseCountyMinutes(load('2026-05-26'));
+    expect(p.meetingDate).toBe('2026-05-26');
+    expect(p.rollCalls).toHaveLength(11);
+    expect(p.voiceVotes).toHaveLength(2);
+    expect(p.unparsed).toEqual([]);
+    expect(p.notes[0]).toMatchObject({ kind: 'joined', surname: 'Henry', time: '5:04 PM' });
+  });
+
+  it('06-23: 23 roll calls; "left the meetings at 6:58 pm." is read, not dropped (17 notes in the text)', () => {
+    const p = parseCountyMinutes(load('2026-06-23'));
+    expect(p.rollCalls).toHaveLength(23);
+    expect(p.voiceVotes).toHaveLength(2);
+    expect(p.unparsed).toEqual([]);
+    expect(p.notes).toHaveLength(17);
+    expect(p.notes[0]).toMatchObject({ kind: 'left', surname: 'Crossley', time: '6:58 PM' });
+  });
+
+  it('a departure sentence with "meetings" in an unknown shape is unparsed, not prose', () => {
+    const t = load('2026-06-23');
+    const odd = t.replace('Crossley left the meetings at 6:58 pm.', 'Crossley left the meetings briefly.');
+    expect(odd).not.toBe(t);
+    expect(parseCountyMinutes(odd).unparsed).toEqual(['Crossley left the meetings briefly.']);
+  });
+});
+
+describe('parseCountyMinutes 2026-05-26 notes and voice votes', () => {
+  const t = load('2026-05-26');
+  const p = parseCountyMinutes(t);
+
+  it('reads "Henry Left the meeting" (capital L, no period) and "Hawk leaves the meeting"', () => {
+    expect(p.notes.map((n) => [n.kind, n.surname, n.time])).toEqual([
+      ['joined', 'Henry', '5:04 PM'],
+      ['left', 'Henry', '8:14 PM'],
+      ['left', 'Hawk', '8:29 PM'],
+    ]);
+  });
+
+  it('reads "asked for a Voice Vote to adopt the agenda as presented." with its result on the next line', () => {
+    expect(p.voiceVotes.map((v) => [v.agendaItem, v.result.verbatim])).toContainEqual(['3', 'Motion passed; 6-0; Unanimous']);
+  });
+
+  it('a sentence naming a member, "meeting" and a clock time, in no known shape, is unparsed', () => {
+    const odd = t.replace('Hawk leaves the meeting at 8:29 PM.', 'Hawk stepped out of the meeting at 8:29 PM.');
+    expect(odd).not.toBe(t);
+    expect(parseCountyMinutes(odd).unparsed).toEqual(['Hawk stepped out of the meeting at 8:29 PM.']);
   });
 });

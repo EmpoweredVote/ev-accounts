@@ -121,3 +121,60 @@ describe('two members sharing a surname never resolve', () => {
     expect(r.exceptions.find((e) => e.cause === 'ambiguous_name')?.detail).toMatch(/Marty Hawk.*Jane Hawk/);
   });
 });
+
+describe('checkRollCall on the May and June fixtures', () => {
+  for (const [name, count] of [['2026-05-12', 10], ['2026-05-26', 11], ['2026-06-23', 23]] as const) {
+    it(`${name}: all ${count} roll calls pass every check`, () => {
+      const p = parseCountyMinutes(load(name));
+      const results = checkAll(p);
+      expect(results).toHaveLength(count);
+      expect(results.map(causes)).toEqual(results.map(() => []));
+    });
+  }
+});
+
+describe('tamper controls: members not present at the start', () => {
+  const t12 = load('2026-05-12');
+  const last = (t: string) => {
+    const p = parseCountyMinutes(t);
+    return checkRollCall(p.rollCalls.at(-1)!, p.masthead, p.attendance);
+  };
+
+  it('baseline: the last roll call (Crossley on it) passes', () => {
+    expect(causes(last(t12))).toEqual([]);
+  });
+
+  it('the "joined" note removed: Crossley is on the roll but not in the room, so only the member gate fires', () => {
+    const t = tamper(t12, '*Crossley joined the meeting at 6:23 PM.\n', '\n');
+    expect(causes(last(t))).toEqual(['member_count_mismatch']);
+  });
+
+  it('Deckard printed In Person instead of Not Present: he is expected and missing on every roll call', () => {
+    const t = tamper(t12, 'Not Present – Trent Deckard', 'In Person – Trent Deckard');
+    const p = parseCountyMinutes(t);
+    const all = checkAll(p).map(causes);
+    expect(all).toHaveLength(10);
+    expect(all.every((c) => c.length === 1 && c[0] === 'member_count_mismatch')).toBe(true);
+  });
+});
+
+describe('tamper controls: brackets on a failed motion name the losing side', () => {
+  // 05-12 8I prints "Motion Failed; 1-5; Majority [Iversen]": Iversen alone voted Yes.
+  const t12 = load('2026-05-12');
+  const eightI = (t: string) => {
+    const p = parseCountyMinutes(t);
+    const rc = p.rollCalls.find((r) => r.agendaItem === '8I')!;
+    expect(rc.result.outcome).toBe('failed');
+    return checkRollCall(rc, p.masthead, p.attendance);
+  };
+
+  it('baseline: 8I passes', () => {
+    expect(causes(eightI(t12))).toEqual([]);
+  });
+
+  it('the bracket names a No voter instead of the Yes voter: only the bracket gate fires', () => {
+    expect(causes(eightI(tamper(t12, 'Motion Failed; 1-5; Majority [Iversen]', 'Motion Failed; 1-5; Majority [Wiltz]')))).toEqual([
+      'bracket_mismatch',
+    ]);
+  });
+});

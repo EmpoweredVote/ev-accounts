@@ -16,12 +16,13 @@ export interface MastheadMember {
 /** One line of the "Members" attendance block: "In Person – David Henry" / "Virtual – Peter Iversen, ...". */
 export interface CountyAttendance {
   nameAsPrinted: string;
-  mode: 'in_person' | 'virtual';
+  /** 'not_present': printed "Not Present" (05-12, 05-26). Such a member is out of the room until a "joined" note. */
+  mode: 'in_person' | 'virtual' | 'not_present';
 }
 
-/** "Hawk left the meeting at 7:57 PM." / "Iversen returned to the meeting at 9:34 PM." */
+/** "Hawk left the meeting at 7:57 PM." / "Iversen returned to the meeting at 9:34 PM." / "*Hawk joined the meeting at 5:03 PM." */
 export interface CountyMeetingNote {
-  kind: 'left' | 'returned';
+  kind: 'left' | 'returned' | 'joined';
   surname: string;
   /** Printed time, e.g. '7:57 PM'. */
   time: string;
@@ -73,7 +74,10 @@ export interface CountyRollCall {
   motionsBefore: number;
   votes: CountyVoteLine[];
   result: CountyResult;
-  /** Surnames that left the meeting (and had not returned) before this roll call, from the printed notes. */
+  /**
+   * Surnames out of the room at this roll call: printed "Not Present" at the start and not yet joined, or left and not
+   * yet returned, from the printed notes.
+   */
   departedBefore: string[];
   /** "Second reading required due to lack of a unanimous vote." printed right after the result. */
   secondReadingRequired: boolean;

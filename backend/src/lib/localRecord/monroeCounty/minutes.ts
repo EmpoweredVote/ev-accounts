@@ -66,7 +66,8 @@ export function stripRunningHeaders(text: string): NumberedLine[] {
 // Title block: masthead, date, attendance
 // ---------------------------------------------------------------------------------------------------------------
 
-const TITLE = /^\s*COUNTY COUNCIL MEETING SUMMARY MINUTES\s*$/;
+/** May 2026 and earlier print "COUNTY COUNCIL MEETING MINUTES"; June on adds "SUMMARY". The running header says "Summary" in both. */
+const TITLE = /^\s*COUNTY COUNCIL MEETING (?:SUMMARY )?MINUTES\s*$/;
 /** Masthead names are right-aligned; anything starting left of this column is the address block. */
 const MASTHEAD_COL = 60;
 const PERSON = /^([A-Z][A-Za-z'’-]+(?: [A-Z]\.)?(?: [A-Z][A-Za-z'’-]+)+)(?:, (.+))?$/;
@@ -105,7 +106,8 @@ function readMeetingDate(lines: NumberedLine[]): string {
   return `${m[3]}-${mm}-${m[2].padStart(2, '0')}`;
 }
 
-const ATTENDANCE_LINE = /^(In Person|Virtual) [–-] ([^,]+?)\s*(?:,.*)?$/;
+/** "*Not Present – Jennifer Crossley, President": the "*" marks a member who joined later (a "joined" note follows). */
+const ATTENDANCE_LINE = /^\*?(In Person|Virtual|Not Present) [–-] ([^,]+?)\s*(?:,.*)?$/;
 
 function readAttendance(lines: NumberedLine[], unparsed: string[]): CountyAttendance[] {
   const start = lines.findIndex((l) => l.text.trim() === 'Members');
@@ -117,7 +119,7 @@ function readAttendance(lines: NumberedLine[], unparsed: string[]): CountyAttend
       unparsed.push(`attendance: ${lines[i].text.trim()}`);
       continue;
     }
-    out.push({ nameAsPrinted: m[2], mode: m[1] === 'Virtual' ? 'virtual' : 'in_person' });
+    out.push({ nameAsPrinted: m[2], mode: m[1] === 'Virtual' ? 'virtual' : m[1] === 'Not Present' ? 'not_present' : 'in_person' });
   }
   return out;
 }
@@ -132,16 +134,31 @@ const SECTION = /^(\d{1,2})\.\s+(\S.*)$/;
 const LETTERED = /^([A-Z])\.\s+(\S.*)$/;
 const SEPARATOR = /^\s*(?:_{10,}|(?:<>){4,})\s*$/;
 const ROLL_REQUEST = /^([A-Z][A-Za-z'’-]+) asked for a roll call vote(?: on item (\d{1,2}[A-Z]?))?\.$/i;
-const VOICE_REQUEST = /^([A-Z][A-Za-z'’-]+) asked for a Voice Vote(?: on .+)?\.$/i;
+/** 05-26 prints "asked for a Voice Vote to adopt the agenda as presented." */
+const VOICE_REQUEST = /^([A-Z][A-Za-z'’-]+) asked for a Voice Vote(?: (?:on|to) .+)?\.$/i;
 const ROLL_CALLED = /^[A-Z][A-Za-z'’-]+ called the Roll\.$/i;
 const MEMBER_LINE = /^([A-Z][A-Za-z'’-]+)\s{2,}(Yes|No|Abstain|Absent)$/;
 const RESULT_LIKE = /^Motion (?:passed|failed|carried)\b/i;
 const RESULT =
   /^Motion (passed|failed); (\d+)-(\d+)(?:-(\d+)(?: abstain(?:ed|ing|s)?)?)?; (Unanimous|Majority)(?: ?\[([^\]]*)\])?$/i;
-/** "at" is optional: 07-28 prints "Feitl returned to the meeting 6:42 PM." */
-const NOTE = /^([A-Z][A-Za-z'’-]+) (left|returned to) the meeting (?:at )?(\d{1,2}:\d{2} [AP]M)\.$/;
-/** Any other sentence about a member leaving or returning goes to `unparsed`: it changes who is on the roll. */
-const NOTE_LIKE = /^[A-Z][A-Za-z'’-]+ (?:left|returned|arrived|rejoined|joined)\b.*\bmeeting\b/;
+/**
+ * Printed variants, all real: "at" is optional (07-28 "Feitl returned to the meeting 6:42 PM."), the final period
+ * is optional (05-12 "Henry returned to the meeting at 5:41 PM"), "meetings" and a lower-case "pm" occur (06-23
+ * "Crossley left the meetings at 6:58 pm."), and a member not present at the start "joined", sometimes "virtually",
+ * with a leading "*" (05-12 "*Hawk joined the meeting at 5:03 PM."). The verb's case and tense vary (05-26
+ * "Henry Left the meeting at 8:14 PM", "Hawk leaves the meeting at 8:29 PM.").
+ */
+const NOTE =
+  /^\*?([A-Z][A-Za-z'’-]+) ([Ll]eft|[Ll]eaves|[Rr]eturned to|[Rr]eturns to|[Jj]oined|[Rr]ejoined) the meetings?(?: virtually)? (?:at )?(\d{1,2}:\d{2} [AaPp][Mm])\.?$/;
+/**
+ * Any other sentence about a member leaving or returning goes to `unparsed`: it changes who is on the roll. Two
+ * shapes: a known verb in any case, or (for a verb nobody listed) a member's surname first with "meeting" and a
+ * clock time in the same line. A miss here is not silent: the member-count check fails the roll calls it affects.
+ */
+const NOTE_VERB = /^\*?[A-Z][A-Za-z'’-]+ (?:left|leaves|leaving|returned|returns|arrived|arrives|rejoined|joined|joins)\b.*\bmeetings?\b/i;
+const CLOCK = /\b\d{1,2}:\d{2}\s*[AaPp]\.?[Mm]\b/;
+/** "Crossley called the meeting to order at 7:57 PM." / "... to recess at 8:01 PM": the chair, not attendance. */
+const CHAIR_CALL = /^[A-Z][A-Za-z'’-]+ called the meeting (?:back )?to (?:order|recess)\b/;
 const MOTION_START = /^([A-Z][A-Za-z'’-]+) moved to /;
 const MOTION_SECONDER = / ([A-Z][A-Za-z'’-]+) seconded\.$/;
 const SECOND_READING = /^Second reading required\b/;
@@ -208,8 +225,11 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
     const motion = open.pop() ?? null;
     return { motion, before };
   };
+  /** Members out of the room now: not present at the start, or left, and not since joined or returned. */
   const departed = (): string[] => {
-    const gone = new Set<string>();
+    const gone = new Set<string>(
+      attendance.filter((a) => a.mode === 'not_present').map((a) => a.nameAsPrinted.trim().split(/\s+/).at(-1)!),
+    );
     for (const n of notes) {
       if (n.kind === 'left') gone.add(n.surname);
       else gone.delete(n.surname);
@@ -251,11 +271,18 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
     const note = NOTE.exec(t);
     if (note) {
       flushParagraph();
-      notes.push({ kind: note[2] === 'left' ? 'left' : 'returned', surname: note[1], time: note[3], line: all[i].line });
+      const verb = note[2].toLowerCase();
+      const kind = verb === 'left' || verb === 'leaves' ? 'left' : verb === 'joined' ? 'joined' : 'returned';
+      notes.push({ kind, surname: note[1], time: note[3].toUpperCase(), line: all[i].line });
       continue;
     }
 
-    if (NOTE_LIKE.test(t)) {
+    const firstWord = /^\*?([A-Z][A-Za-z'’-]+)\s/.exec(t)?.[1];
+    const noteLike =
+      NOTE_VERB.test(t) ||
+      (firstWord !== undefined && masthead.some((m) => m.surname === firstWord) && /\bmeetings?\b/i.test(t) && CLOCK.test(t) &&
+        t.length < 120 && !CHAIR_CALL.test(t));
+    if (noteLike) {
       flushParagraph();
       unparsed.push(t);
       continue;
