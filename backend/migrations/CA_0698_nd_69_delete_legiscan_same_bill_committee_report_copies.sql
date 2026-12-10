@@ -1,5 +1,6 @@
 -- CA_0698_nd_69_delete_legiscan_same_bill_committee_report_copies.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-09 (bill-history follow-ups run 2).
+-- APPLIED to prod 2026-12-09 (DELETE=984) by the head session, on Chris's yes to these 15 copies. Rollback: .planning/research/bill-history/followups/nd/fu2/ca0698-rollback.jsonl.
 --
 -- =============================================================================
 -- CA_0698: ND 69 (2025-26, LegiScan 2140) — delete the 984 stored LegiScan member votes of 15 committee-report roll calls that
