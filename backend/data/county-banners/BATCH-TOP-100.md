@@ -282,3 +282,83 @@ dropped 62 Los Angeles files as not-a-place and what survived is still not a ban
 Title rules cannot fix this. `TOYOTA Hi-LUX.jpg` and `19151009WSG2PHILA.jpg` name no retailer,
 no event and no drawing. The only thing that would catch them is looking at the rendered frame
 and asking whether it shows a place — the same hole the headshot programme has.
+
+---
+
+## ✅ "KEEP LOOKING" NOW DOES SOMETHING — 2026-12-09 (CC_0607)
+
+**Standing instruction, Chris Cantrell, 2026-12-09:** *"When I say we need to keep looking
+for options, I'd love to remember the 5 we passed on, find 5 more that are different and hit
+our criteria, and update the options. If one is selected in the meantime, then that can stay
+up as the temporary one, but if none are selected, it just remains blank."*
+
+### 🔴🔴 IT HAD NEVER CHANGED WHAT THE OPERATOR WAS SHOWN
+
+`choose` is a pure function of the stored pool, so re-choosing a county whose pool has not
+moved returns the same page. The only reason a re-choice ever moved anything is that the
+selection RULES changed underneath it earlier the same day. Measured on Polk County FL:
+
+```
+pool 1,557 files · re-choose gives 5 of 5 IDENTICAL
+```
+
+So `needs_another_look` was a label, not an action, and nothing anywhere recorded a rejection
+— `county_banner_review.rejected` is the SWEEP's reject histogram, not a memory of what a
+person turned down. 🔴 **Do not confuse those two columns.**
+
+### What exists now
+
+`essentials.county_banner_candidates.passed_over_at` (CC_0607), and
+`npm run banners:keep-looking --prefix backend -- <ST> <geoid> [--dry-run] [--rebuild]`,
+which marks the page the operator saw, chooses the next page from what is left, renders it,
+writes it **and imports it** — because a re-choice that was never imported is not finished,
+which cost nine counties this morning.
+
+- ⚠ **`passed_over_at` IS NOT `ARCHIVED_RANK`.** The archive records "a later sweep stopped
+  offering this", and import-state.ts explicitly lets such a file back. An operator rejection
+  must never come back. A rank cannot hold both facts.
+- 🟢 **NO NEW STATUS AND NO CHANGE TO THE BLANK RULING WERE NEEDED.** A `keep` county's chosen
+  photograph is refused by `MARK_SQL` (read fresh from the review table, not trusted from the
+  caller), so it stays live and the importer carries it onto the new page at
+  `CARRIED_CHOICE_RANK` — which is the 2026-12-06 requirement already answered. A county with
+  no choice still ships blank.
+- 🔴 **IT WRITES NO STATUS.** `exhausted` is a recorded human decision (CC_0602). When nothing
+  is left the tool says so and stops.
+- 🔴 **A SHORT SECOND PAGE IS ALLOWED, DELIBERATELY.** On a first page a thin page reads as
+  "this county has little"; on a second page three options is a true fact, and padding could
+  only re-offer a rejection. **313 of 350 stored pools (89%) can fill a second page; 37
+  cannot.**
+- 🔴 **THE DELETE IS GONE AGAIN.** CC_0607 revokes the grant CC_0604 added. Archiving to
+  `ARCHIVED_RANK` does the job with UPDATE alone and loses no evidence. A test now asserts the
+  property — no `DELETE FROM essentials.county_banner_*` anywhere in these scripts — with a
+  control that finds a planted one and ignores prose about it.
+
+### 🔴🔴 PAGE TWO WAS REPEATING PAGE ONE, AND ONLY THE FRAMES SHOWED IT
+
+The first page two ever built offered **`Dragon's Den`** — a food stall inside the same theme
+park whose photograph, `Legoland Florida 14`, had just been rejected — and at rank 0 an empty
+**Sears car park at Lakeland Square Mall**, the same mall as the rejected Burlington Coat
+Factory. Every diversity rule compared a candidate only against its own page-mates. Across
+pages they were blind.
+
+`selectDiverse` now takes an `avoid` list, seeded from the rejections into all three rules.
+The relax ladder is untouched, so a county with one photographer or one town still gets five.
+
+### 🔴 WHAT THE FIVE ACTUALLY LOOK LIKE — LOOKED AT, NOT INFERRED
+
+Polk County's page two after the fix. **Two of five are usable.**
+
+| # | file | what the frame shows |
+| --- | --- | --- |
+| 0 | Fantasy of Flight Golden Hill | an **aircraft boneyard** — gutted fuselages in a weedy field. The title gave no sign. |
+| 1 | Publix Corporate Headquarters | a dark, backlit office block **shot through a chain-link fence** |
+| 2 | RP Funding Center | the Lakeland arena. Plausible. |
+| 3 | Lake Wales, FL | actually the **Holy Spirit Parish Center**, a plain church hall. Weak. |
+| 4 | **Lily Lake, Frostproof** | **a lake at sunset, pink cloud mirrored in still water. A real banner.** |
+
+🔴 **THE MEMORY WORKS AND THE SELECTION STILL CANNOT TELL A BANNER FROM A CAR PARK.** Nothing
+in the pipeline reads the picture, so page two is no better than page one on that axis. The
+specimen rule added here (`casent\d+`, `antweb`, `holotype`, `paratype` — 16 of 648,678 titles,
+0 false positives) removed a photograph of **the pin label under a dead ant** from a page
+offered for a county of 725,000 people. It is a term with a count behind it, and it is not the
+real fix. ▶ **The real fix is still a rule that looks at the rendered frame.**
