@@ -48,7 +48,8 @@
  *                 Refused unless written for this extract and the work folder's name_overrides.json bytes (the work
  *                 folder holds extracts/: three levels above --extract). Without it those rows are skipped, as before.
  *                 South Dakota: the file also names each bill's lead sponsor from the legislature's record (`leads`,
- *                 task 39), so a run without it plans no lead and writes sponsor_id NULL over the stored lead.
+ *                 task 39), so a run without it plans no lead and writes sponsor_id NULL over the stored lead. North
+ *                 Dakota likewise, from the Legislative Branch's API file (65th-67th, 4x ND item 5).
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *

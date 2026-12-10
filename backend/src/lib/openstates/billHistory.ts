@@ -1136,13 +1136,15 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     bill.statusLabel = statusFromActions(b.classes, b.passed);
     const primaries = b.sponsorships.filter((s) => s.primary && s.entity === 'person');
     if (primaries.length > 1) plan.counts.billsSeveralPrimaries++;
-    // The lead the routes file names (South Dakota, from the legislature's record): the one sponsor, the rest cosponsors.
+    // The lead the routes file names (South Dakota, from the legislature's record; North Dakota, from the Legislative Branch's
+    // API file): the one sponsor, the rest cosponsors.
     const leads = b.sponsorships.filter((s) => opts.routes?.leads?.[s.rowId]);
     if (leads.length > 1) throw new Error(`${state} ${plan.identifier} ${bill.number}: the routes file names ${leads.length} leads (${leads.map((s) => s.rowId).join(', ')}). Re-run convert.py --override-routes.`);
     const lead = leads[0];
     if (lead) {
       const l = opts.routes!.leads![lead.rowId];
-      if (lead.entity !== 'person' || !lead.primary || l.session !== plan.identifier) {
+      // A non-primary lead only where the dump marks no primary person on the bill (North Dakota's 67th: none marked).
+      if (lead.entity !== 'person' || (!lead.primary && primaries.length > 0) || l.session !== plan.identifier) {
         throw new Error(`${state} ${plan.identifier} ${bill.number}: the routes file names sponsorship row ${lead.rowId} as the lead (${l.session} ${l.bill}), but the extract has it as a ${lead.primary ? 'primary' : 'non-primary'} ${lead.entity} row of ${plan.identifier}. Re-run convert.py --override-routes.`);
       }
       plan.counts.leadsFromRecord++;
