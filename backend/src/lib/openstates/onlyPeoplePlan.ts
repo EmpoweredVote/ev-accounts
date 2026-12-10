@@ -41,6 +41,13 @@ export function legiScanHoldsKey(politicianId: string, billExternalId: string, d
 }
 
 /**
+ * The supplement's own near window (supplementFromDisk.ts `os_near`: a stored roll call of the same bill within 3 days). One
+ * vote can carry two dates: LegiScan dates a Texas Senate vote after midnight by the calendar, Open States by the journal's
+ * sitting day (TX 87R HB 558: LegiScan 2021-05-25, Open States 2021-05-26; 9x TX Birdwell, 2026-12-10).
+ */
+export const NEAR_DAYS = 3;
+
+/**
  * --only-people on a session that holds a LegiScan supplement (ADR 0010 § 3a; 4x TN follow-ups item 2, 2026-12-09). The
  * supplement wrote the members missing from Open States' roll calls; a vote Open States left with no person id that a
  * member list now links (convert.py --override-routes, `official_list`) is that same member's vote, and written again it
@@ -48,15 +55,23 @@ export function legiScanHoldsKey(politicianId: string, billExternalId: string, d
  * and day (`held`: legiScanHoldsKey of each stored row). Two roll calls of one bill and day both go (a refusal only delays
  * a gain); a vote with no date is kept (no stored row can share its day), and so is a vote the session already stores as
  * an Open States row (`stored`: "<politician>|<external_vote_id>"; the read-back counts it). In place; returns what was dropped.
+ * `windowDays` widens "the same day" to that many days either side (openstates-import.ts passes NEAR_DAYS).
  */
 export function dropVotesLegiScanHolds(
-  p: SessionPlan, held: Set<string>, stored: Set<string> = new Set(),
+  p: SessionPlan, held: Set<string>, stored: Set<string> = new Set(), windowDays = 0,
 ): { dropped: number; perPerson: Record<string, number> } {
   const perPerson: Record<string, number> = {};
   let dropped = 0;
+  const heldNear = (pid: string, bill: string, date: string): boolean => {
+    const t = Date.parse(`${date.slice(0, 10)}T00:00:00Z`);
+    for (let k = -windowDays; k <= windowDays; k++) {
+      if (held.has(legiScanHoldsKey(pid, bill, new Date(t + k * 86_400_000).toISOString()))) return true;
+    }
+    return false;
+  };
   p.votes = p.votes.filter((v) => {
     if (stored.has(`${v.politicianId}|${v.externalVoteId}`)) return true;
-    if (!v.voteDate || !held.has(legiScanHoldsKey(v.politicianId, v.billExternalId, v.voteDate))) return true;
+    if (!v.voteDate || !heldNear(v.politicianId, v.billExternalId, v.voteDate)) return true;
     perPerson[v.politicianId] = (perPerson[v.politicianId] ?? 0) + 1;
     dropped++;
     return false;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dropVotesLegiScanHolds, legiScanHoldsKey, narrowPlanToPeople } from './onlyPeoplePlan.js';
+import { dropVotesLegiScanHolds, legiScanHoldsKey, narrowPlanToPeople, NEAR_DAYS } from './onlyPeoplePlan.js';
 import type { SessionPlan } from './billHistory.js';
 
 const A = 'aaaaaaaa-0000-0000-0000-000000000000';
@@ -70,5 +70,20 @@ describe('dropVotesLegiScanHolds (--only-people on a session with a LegiScan sup
     const r = dropVotesLegiScanHolds(p, new Set([legiScanHoldsKey(A, 'b1', '2019-03-11')]), new Set([`${A}|amend`]));
     expect(p.votes).toEqual([v(A, 'b1', '2019-03-11', 'amend')]);
     expect(r.dropped).toBe(1);
+  });
+  it('with a window, drops a vote LegiScan holds for the person and bill within that many days (one vote, two dates)', () => {
+    // TX 87R HB 558 (9x TX Birdwell, 2026-12-10): LegiScan dates the Senate's third reading 2021-05-25, Open States 2021-05-26;
+    // the supplement refused that pair (os_loose), and a same-day key would let a linked member's Open States vote through as a
+    // second row. NEAR_DAYS is the supplement's own os_near window.
+    expect(NEAR_DAYS).toBe(3);
+    const p = { votes: [v(A, 'b1', '2021-05-26'), v(A, 'b1', '2021-05-22'), v(A, 'b1', '2021-05-29'), v(A, 'b1', '2021-05-21'), v(A, 'b2', '2021-05-25'), v(B, 'b1', '2021-05-25')] } as unknown as SessionPlan;
+    const r = dropVotesLegiScanHolds(p, new Set([legiScanHoldsKey(A, 'b1', '2021-05-25')]), new Set(), NEAR_DAYS);
+    expect(p.votes).toEqual([v(A, 'b1', '2021-05-29'), v(A, 'b1', '2021-05-21'), v(A, 'b2', '2021-05-25'), v(B, 'b1', '2021-05-25')]);
+    expect(r).toEqual({ dropped: 2, perPerson: { [A]: 2 } });
+  });
+  it('the window crosses a month and a year end', () => {
+    const p = { votes: [v(A, 'b1', '2021-01-01'), v(A, 'b1', '2021-03-02')] } as unknown as SessionPlan;
+    const r = dropVotesLegiScanHolds(p, new Set([legiScanHoldsKey(A, 'b1', '2020-12-30'), legiScanHoldsKey(A, 'b1', '2021-02-27')]), new Set(), NEAR_DAYS);
+    expect(r.dropped).toBe(2);
   });
 });
