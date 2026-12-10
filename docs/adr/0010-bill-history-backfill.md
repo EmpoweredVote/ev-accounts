@@ -289,6 +289,13 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
      member votes under another bill (a companion bill: SB 217 = HB 563, 2023-04-03). TN 113 (2026-12-09): of 632,162 planned
      Open States votes, 63 written (two Senate roll calls LegiScan lacks, 8 members it leaves out), each checked on the bill
      pages; six wrong-chamber namesake links (Powers, Stevens, White) moved by `chamber-person-fixes.tsv` first.
+     MS 2026 (2026-12-10, Chris: the 14 sitting members with no LegiScan id get their votes from Open States): 13,344 Open
+     States votes written, 0 LegiScan rows deleted. First the overlap disagreements were settled on the vote sheets (CA_0663,
+     CA_0702), 50 LegiScan tallies set to the sheets (CA_0701; the exact pass pairs only on equal totals), and 8 House-surname
+     links moved. 17 roll calls stay held back (the sheet equals LegiScan; Open States' count is wrong), and 89 Senate
+     confirmation roll calls (unanimous, LegiScan holds no nominations) are left out by the companion-bill rule, because
+     LegiScan holds a bill vote that day with the same tally and member votes: both need a second keep-LegiScan pass, which
+     this one-shot form refuses (4x MS follow-ups).
 5. **The weekly LegiScan job.** Add only what is missing, never overwrite. A plain reload would re-create the LegiScan
    rows the merge deleted, so the weekly refresh loads a session marked `openstates+legiscan` in add-only mode (below;
    built 2026-12-08, task 49). `legiscan-member-fill`, the disk loader and the legislature loader still refuse such a
