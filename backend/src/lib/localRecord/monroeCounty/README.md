@@ -72,3 +72,14 @@ also run into.
 - **Terms with no start date are skipped by the job's term loader** (`loadCouncilTerms`: `term_start IS NOT NULL`).
   A member seated with a NULL `term_start` gets every vote raised as `not_seated`, never written.
   `scripts/local-record/county-dry-run.ts` refuses to run while any member has no dated term.
+- **Roster check** (`roster.ts`): before any roll call of a meeting is written, the masthead must be exactly the
+  members seated on the meeting date by office_terms. A printed member with no term, a printed name not in
+  `names.json`, or a seated member not printed stops the whole meeting with one `not_seated` record
+  (`roster_mismatch`). A masthead line "Vacant" is an empty seat, not a member.
+- **Hold** (`cities.json` `holdFrom`, `holdReason`): meetings on or after the date are not downloaded or read; each is
+  recorded once as `held` (stored `not_seated`), so the first run that meets one fails once. Use it while a seat
+  change is not yet in office_terms.
+- **A digital file can end in pages with no text layer** (`text_then_blank`: at least 3 text pages from page 1, then
+  only blank pages). The text is read and the tail recorded once per file (`trailing_blank_pages`). A typed cover on
+  a scan (1-2 text pages) is still `needs_ocr`. pdfjs and `pdftotext` disagree on such pages: `pdftotext` returned
+  garbled glyphs where pdfjs returned nothing, so a check run only on `pdftotext` text missed this.

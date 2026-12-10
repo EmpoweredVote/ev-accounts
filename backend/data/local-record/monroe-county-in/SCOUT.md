@@ -23,7 +23,7 @@ Text layer, all 24 council minutes downloaded (2025-01-14 to 2026-08-25):
 
 | Text layer | Meetings |
 |---|---|
-| Digital (8) | 2025-02-11, 2025-04-08, 2025-04-22, 2026-05-12, 2026-05-26, 2026-06-23, 2026-07-14, 2026-07-28 |
+| Digital (8) | 2025-02-11, 2025-04-08, 2025-04-22 (pages 1-14; pages 15-33 are an attached slide deck with no text layer), 2026-05-12, 2026-05-26, 2026-06-23, 2026-07-14, 2026-07-28 |
 | Scan, needs OCR (16) | 2025-01-14 (SIGNED), 2025-01-28, 2025-02-25, 2025-03-11, 2025-03-25, 2025-12-09 (SIGNED), 2026-01-13, 2026-01-27, 2026-02-10 (SIGNED), 2026-02-24, 2026-03-10, 2026-03-24, 2026-04-14, 2026-04-28, 2026-08-11, 2026-08-25 |
 
 Scans are Toshiba or Ricoh copier output, 5 to 11 MB each.
@@ -99,10 +99,18 @@ Not measured in this run. The newest minutes on the list on 2026-12-10 are from 
   "County Legislative Fiscal Authority Board", not "County Council". The first guess, from CA_0124 and CA_0208, was
   per-seat chambers and a "County Council" position; both were wrong, and the `unverified` marker kept that guess
   out of the job and the API until the lookup replaced it.
-- **Every member's `office_terms` row has a NULL `term_start`** (2026-12-10). The job's term loader skips those, so a
-  real run would place no votes. Chris is writing a sourced migration for the dates; the dry run waits for it.
-- **Deckard sits at large and ran for County Commissioner District 1 in 2026** (CA_0124). If he moves seats, his council
-  term needs an end date before the next roll call he is not on.
+- **Term dates** were NULL until CA_0708 (PR #2159, applied 2026-12-10). Starts: Hawk 1999-01-01, Wiltz 2019-01-01,
+  Deckard 2019-01-13, Iversen 2019-11-14, Crossley 2021-12-19, Henry 2025-01-01, Feitl 2025-01-19; no end dates.
+  `names.json` keeps a copy (`termStart`, `termEnd`) for the stand-in run; the job reads office_terms.
+- **Feitl starts 2025-01-19, so the 2025-01-14 masthead prints her seat "Vacant".** The reader counts "Vacant" as an
+  empty seat, and the roster check passes six printed against six seated. That file is a scan, so today it is
+  recorded as `needs_ocr` and the check is exercised only on a test copy.
+- **Deckard leaves the council on 2027-01-01 to become a county commissioner** (last meeting 2026-12-08). His term is
+  still open in office_terms, so the database would still seat him in 2027. `cities.json` holds the county from
+  2027-01-01 (`holdFrom`): those meetings are recorded once as `held` and not read. Remove the hold after his term is
+  closed and his replacement seated. The roster check is the second guard: a 2027 masthead without him is refused.
+- **2025-04-22 carries a 19-page slide deck after the signature block** (pages 15-33), in a font pdfjs reads as
+  nothing. The file is read as minutes and the blank tail is recorded once (`trailing_blank_pages`).
 - **A "split the motion" sentence comes between a consent motion and its roll calls** (2026-07-14 item 6A). The roll
   call is on part A of the consent agenda, not on the split.
 - **Link text runs together**: "2026-08-11Council Meeting Minutes" has no space after the date.

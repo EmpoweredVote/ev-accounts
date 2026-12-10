@@ -5,9 +5,8 @@
 //
 // It runs the production code: the real list page, real SharePoint downloads (fetchSharePointFile), the job's own
 // PDF text (countyPdfText, pdfjs), the reader, the checks and runCounty. Only the store is the stand-in
-// (monroeCounty/recordingStore.ts). names.json carries the real politician ids (production lookup, 2026-12-10), but
-// their office_terms rows have no term_start yet, so the job's term loader would place no votes: here every member
-// is seated from 2025-01-01. The stand-in proves the reading, the checks and the labels, not the term dates.
+// (monroeCounty/recordingStore.ts). The terms are names.json's termStart/termEnd, a copy of the office_terms rows
+// CA_0708 wrote (the job itself reads office_terms). The cities.json hold (holdFrom) applies as in the job.
 //
 //   --twice          run a second time over the same store (as next week's job would) and report what is new
 //   --labels <date>  print each roll call's label and verbatim motion for one meeting
@@ -38,18 +37,21 @@ async function main() {
   if (!city?.listUrl) throw new Error('cities.json has no county:18105 row with a listUrl');
   const file = JSON.parse(readFileSync(data(`${city.slug}/names.json`), 'utf8')) as {
     city: string;
-    members: { key: string; politicianId: string | null; onboardId: string | null; variants: string[] }[];
+    members: { key: string; politicianId: string | null; onboardId: string | null; variants: string[]; termStart?: string; termEnd?: string | null }[];
   };
   const names: NameFile = {
     city: file.city,
     members: file.members.map((m) => ({ politicianId: m.politicianId ?? `standin-${m.key}`, onboardId: null, variants: m.variants })),
   };
-  const terms: TermSpan[] = names.members.map((m) => ({ politicianId: m.politicianId!, start: '2025-01-01', end: null }));
+  const terms: TermSpan[] = file.members.map((m) => {
+    if (!m.politicianId || !m.termStart) throw new Error(`names.json: ${m.key} has no politicianId or termStart`);
+    return { politicianId: m.politicianId, start: m.termStart, end: m.termEnd ?? null };
+  });
 
   const store = recordingStore();
   const result = await runCounty(
     store,
-    { scope: city.scope, slug: city.slug, listUrl: city.listUrl },
+    { scope: city.scope, slug: city.slug, listUrl: city.listUrl, holdFrom: city.holdFrom, holdReason: city.holdReason },
     `standin-${now.toISOString()}`,
     now,
     { fetchListing: fetchListingPage, fetchFile: (u) => fetchSharePointFile(u), pdfText: countyPdfText, names, terms },
@@ -85,7 +87,7 @@ async function main() {
     const before = store.writes.length;
     const again = await runCounty(
       store,
-      { scope: city.scope, slug: city.slug, listUrl: city.listUrl },
+      { scope: city.scope, slug: city.slug, listUrl: city.listUrl, holdFrom: city.holdFrom, holdReason: city.holdReason },
       `standin-2-${now.toISOString()}`,
       now,
       { fetchListing: fetchListingPage, fetchFile: (u) => fetchSharePointFile(u), pdfText: countyPdfText, names, terms },
