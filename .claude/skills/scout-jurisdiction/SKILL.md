@@ -23,6 +23,8 @@ body. Expect the learning step at the end to change it.**
    `backend/src/lib/localRecord/` if one fits, else "new reader needed".
 4. **Vote shape** — quote two real roll calls verbatim, with document and page. Say whether members are named,
    how (surname only? full name?), and whether a printed total or dissenter list exists to check against.
+   Say exactly whom a printed name list covers (No votes only, or abstentions too), and how the minutes print a
+   member leaving or returning mid-meeting: both change what a reader can check.
 5. **Budget changes** — whether the body votes on money moves, where they are listed (agenda, state site), and the
    codes they carry (fund, account).
 6. **Lag** — how long after a meeting each document appears.
@@ -75,3 +77,5 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | Minutes posted months after the meeting | Monroe County IN | Record the lag; an agenda or a state notice can be earlier |
 | Roll call split across a page break with a running header between names | Monroe County IN | Note it in Traps; the reader must strip headers before pairing |
 | Agenda packets print the meeting's Teams ID and passcode | Monroe County IN | Never copy them into our files |
+| Printed "[name]" after a tally lists abstainers as well as No votes | Monroe County IN | Record whom the list covers in Vote shape |
+| A member leaves mid-meeting, so later roll calls have fewer names | Monroe County IN | Record the departure wording in Vote shape |
