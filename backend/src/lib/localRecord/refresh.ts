@@ -35,6 +35,9 @@ export interface CityConfig {
   committeeId?: number;
   /** The minutes list page. Required by the monroe-county-minutes reader only. */
   listUrl?: string;
+  /** monroe-county-minutes reader only: meetings on or after this date are held, not read (see monroeCounty/run.ts). */
+  holdFrom?: string;
+  holdReason?: string;
   trust?: { file: string; sha256: string; date: string } | null;
   /**
    * Fields whose values are a best guess not yet checked against the database. While this list is non-empty the job
@@ -1086,7 +1089,7 @@ async function runCountyCity(db: Queryable, city: CityConfig, runId: string, now
   const terms = await deps.loadTerms(db, city);
   const r = await runCounty(
     sqlCountyStore(db, deps.storage, city.scope, runId),
-    { scope: city.scope, slug: city.slug, listUrl: city.listUrl },
+    { scope: city.scope, slug: city.slug, listUrl: city.listUrl, holdFrom: city.holdFrom, holdReason: city.holdReason },
     runId,
     now,
     { ...deps.county, names, terms },

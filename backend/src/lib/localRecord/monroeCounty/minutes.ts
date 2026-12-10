@@ -75,8 +75,12 @@ const TITLE = /^\s*COUNTY COUNCIL MEETING (?:SUMMARY )?MI+NUTES\s*$/;
 const MASTHEAD_COL = 60;
 const PERSON = /^([A-Z][A-Za-z'’-]+(?: [A-Z]\.)?(?: [A-Z][A-Za-z'’-]+)+)(?:, (.+))?$/;
 
-function readMasthead(lines: NumberedLine[], unparsed: string[]): MastheadMember[] {
+/** An empty seat in the masthead: 2025-01-14 prints "Vacant" for the seat Liz Feitl took on 2025-01-19. */
+const VACANT = /^Vacant$/i;
+
+function readMasthead(lines: NumberedLine[], unparsed: string[]): { members: MastheadMember[]; vacantSeats: number } {
   const members: MastheadMember[] = [];
+  let vacantSeats = 0;
   for (const { text } of lines) {
     if (TITLE.test(text)) break;
     // Take the right-most run of text after a gap of 3+ spaces (or after the indent).
@@ -88,6 +92,10 @@ function readMasthead(lines: NumberedLine[], unparsed: string[]): MastheadMember
     while ((g = gap.exec(line))) start = g.index + g[0].length;
     if (start < MASTHEAD_COL) continue;
     const seg = line.slice(start);
+    if (VACANT.test(seg)) {
+      vacantSeats++;
+      continue;
+    }
     const p = PERSON.exec(seg);
     if (!p) {
       unparsed.push(`masthead: ${seg}`);
@@ -96,7 +104,7 @@ function readMasthead(lines: NumberedLine[], unparsed: string[]): MastheadMember
     const fullName = p[1];
     members.push({ fullName, surname: fullName.split(' ').at(-1)!, title: p[2] ?? null });
   }
-  return members;
+  return { members, vacantSeats };
 }
 
 const DATE_LINE = new RegExp(`^\\s*${WEEKDAY}, (${MONTH}) (\\d{1,2})(?:st|nd|rd|th)?, (\\d{4})\\b`);
@@ -203,7 +211,7 @@ function readMotion(paragraph: string[]): CountyMotion | null {
 export function parseCountyMinutes(text: string): CountyMinutesParse {
   const unparsed: string[] = [];
   const all = stripRunningHeaders(text);
-  const masthead = readMasthead(all, unparsed);
+  const { members: masthead, vacantSeats } = readMasthead(all, unparsed);
   const meetingDate = readMeetingDate(all);
   const attendance = readAttendance(all, unparsed);
 
@@ -384,5 +392,5 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
   }
   flushParagraph();
 
-  return { meetingDate, masthead, attendance, notes, rollCalls, voiceVotes, unparsed };
+  return { meetingDate, masthead, vacantSeats, attendance, notes, rollCalls, voiceVotes, unparsed };
 }

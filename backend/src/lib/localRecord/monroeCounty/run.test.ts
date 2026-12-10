@@ -98,6 +98,37 @@ describe('runCounty with the recording store', () => {
     expect(nineZ[0].bill.summary.split('\n')).toEqual(nineZ.map((x) => x.motion));
   });
 
+  it('a meeting whose masthead is not the seated council is not written: one roster exception, no roll call', async () => {
+    // Feitl's term ends 2026-06-30 here, so on 2026-07-14 the masthead prints a member who is not seated.
+    const ended = terms.map((t) => (t.politicianId === 'p-feitl' ? { ...t, end: '2026-06-30' } : t));
+    const store = recordingStore();
+    const r = await run(store, deps({ terms: ended }), ['2026-07-14']);
+    expect(r.meetings).toEqual([expect.objectContaining({ date: '2026-07-14', status: 'blocked', reason: 'masthead is not the seated council', confirmed: 0 })]);
+    expect(store.writes.filter((w) => w.kind === 'roll_call')).toEqual([]);
+    expect([...store.exceptions.values()]).toEqual([
+      expect.objectContaining({
+        cause: 'not_seated', subject: '2026-07-14 roster',
+        detail: expect.objectContaining({ countyCause: 'roster_mismatch', problems: ['Liz Feitl: printed in the masthead, but no term on 2026-07-14'] }),
+      }),
+    ]);
+  });
+
+  it('meetings on or after holdFrom are held: not downloaded, recorded once, nothing new on the next run', async () => {
+    const store = recordingStore();
+    const d = deps();
+    const held = { ...CITY, holdFrom: '2026-07-01', holdReason: 'test hold' };
+    const r = await runCounty(store, held, 'run-1', NOW, d, { only: ['2026-07-14', '2026-05-12'] });
+    expect(r.meetings.map((m) => [m.date, m.status])).toEqual([['2026-07-14', 'held'], ['2026-05-12', 'read']]);
+    expect(d.fetched).toEqual([urlOf('2026-05-12')]);
+    expect([...store.exceptions.values()]).toEqual([
+      expect.objectContaining({ cause: 'not_seated', subject: '2026-07-14 held', detail: { countyCause: 'held', holdFrom: '2026-07-01', reason: 'test hold' } }),
+    ]);
+    expect(r.exceptions).toEqual({ not_seated: 1 });
+    const r2 = await runCounty(store, held, 'run-2', NOW, d, { only: ['2026-07-14'] });
+    expect(r2.meetings[0].status).toBe('held');
+    expect(r2.exceptions).toEqual({});
+  });
+
   it('members out of the room get a row: absent when printed Not Present and not yet joined, not_voting after leaving', async () => {
     const store = recordingStore();
     await run(store, deps(), ['2026-05-12', '2026-07-28']);
@@ -120,6 +151,23 @@ describe('runCounty with the recording store', () => {
       expect.objectContaining({
         cause: 'unparsed_roll_call', subject: `needs OCR ${SCAN_SHA}`,
         detail: { countyCause: 'needs_ocr', sha256: SCAN_SHA, meetingDate: '2026-08-25', pages: 15, blankPages: 15 },
+      }),
+    ]);
+    expect(r.exceptions).toEqual({ unparsed_roll_call: 1 });
+  });
+
+  it('digital minutes with a blank tail (an attachment with no text): read in full, and the tail recorded once by sha256', async () => {
+    // The 2025-04-22 shape (14 text pages, then a 19-page slide deck with no text), built on 07-14: its 11 pages, then 15 blank.
+    const tail = TEXT['2026-07-14'].replace(/\f*$/, '') + '\f'.repeat(16);
+    const d = deps({ pdfText: async () => ({ text: tail, pageCount: 26 }) });
+    const store = recordingStore();
+    const r = await run(store, d, ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'read', confirmed: 13 });
+    const sha = createHash('sha256').update(bytesFor('2026-07-14')).digest('hex');
+    expect([...store.exceptions.values()]).toEqual([
+      expect.objectContaining({
+        cause: 'unparsed_roll_call', subject: `blank pages after the minutes ${sha}`,
+        detail: { countyCause: 'trailing_blank_pages', sha256: sha, meetingDate: '2026-07-14', pages: 26, leadingTextPages: 10, blankPages: 16 },
       }),
     ]);
     expect(r.exceptions).toEqual({ unparsed_roll_call: 1 });
@@ -205,11 +253,14 @@ describe('runCounty with the recording store', () => {
     expect(store.writes.length).toBe(writes);
   });
 
-  it('a member missing from the names file: unknown_name for each roll call they sat on, and those are not written', async () => {
+  it('a member missing from the names file: the roster check stops the whole meeting, and nothing is written', async () => {
     const store = recordingStore();
     const r = await run(store, deps({ names: names('Wiltz') }), ['2026-07-14']);
-    expect(r.meetings[0]).toMatchObject({ rollCalls: 13, confirmed: 0 });
-    expect(r.exceptions).toEqual({ unknown_name: 13 });
+    expect(r.meetings[0]).toMatchObject({ status: 'blocked', rollCalls: 13, confirmed: 0 });
+    expect(r.exceptions).toEqual({ not_seated: 1 });
+    expect([...store.exceptions.values()][0].detail.problems).toEqual([
+      'Kate Wiltz: printed in the masthead, but unknown_name: no listed variant matches "Kate Wiltz"',
+    ]);
   });
 
   it('a check failure is stored under the closed cause list with the county cause in the detail', async () => {

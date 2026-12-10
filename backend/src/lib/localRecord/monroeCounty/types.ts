@@ -99,6 +99,8 @@ export interface CountyMinutesParse {
   /** ISO date from the title block ("Tuesday, July 14th, 2026, at 5:00 PM"). */
   meetingDate: string;
   masthead: MastheadMember[];
+  /** Masthead seats printed "Vacant" (not members). */
+  vacantSeats: number;
   attendance: CountyAttendance[];
   notes: CountyMeetingNote[];
   rollCalls: CountyRollCall[];
@@ -139,9 +141,16 @@ export type CountyCheckResult =
 
 /** Whether pdftotext output carries a text layer. */
 export interface TextLayerReport {
-  status: 'text' | 'needs_ocr' | 'empty';
+  /**
+   * `text_then_blank`: a run of at least 3 text pages from page 1, then only blank pages, and most pages blank. Seen on
+   * 2025-04-22: 14 pages of digital minutes, then a 19-page slide deck with no usable text. The text is read; the
+   * blank tail is recorded for a person to confirm it holds no minutes.
+   */
+  status: 'text' | 'text_then_blank' | 'needs_ocr' | 'empty';
   pages: number;
   /** Pages with fewer than the minimum printable characters. */
   blankPages: number;
+  /** Text pages from page 1 up to the first blank page. */
+  leadingTextPages: number;
   printableChars: number;
 }

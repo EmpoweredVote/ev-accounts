@@ -356,3 +356,25 @@ describe('parseCountyMinutes 2025 layouts (signed, digital)', () => {
     ]);
   });
 });
+
+describe('parseCountyMinutes: a masthead seat printed "Vacant" (2025-01-14 prints one; that file is a scan)', () => {
+  // The only real "Vacant" masthead is a scan, so this takes the 2025-02-11 text and prints Feitl's line as "Vacant".
+  const original = load('2025-02-11');
+  const vacant = original.replace(/(100 W Kirkwood Avenue {10,})Liz Feitl/, '$1Vacant');
+
+  it('the tamper applied: one masthead line changed', () => {
+    expect(vacant).not.toBe(original);
+    expect(vacant.split('\n')[3]).toMatch(/ Vacant$/);
+  });
+
+  it('is an empty seat: not a member, counted in vacantSeats, and not an unparsed line', () => {
+    const p = parseCountyMinutes(vacant);
+    expect(p.masthead.map((m) => m.surname)).toEqual(['Crossley', 'Iversen', 'Deckard', 'Hawk', 'Henry', 'Wiltz']);
+    expect(p.vacantSeats).toBe(1);
+    expect(p.unparsed.filter((u) => u.startsWith('masthead:'))).toEqual([]);
+  });
+
+  it('a full masthead has no vacant seat', () => {
+    expect(parseCountyMinutes(original).vacantSeats).toBe(0);
+  });
+});

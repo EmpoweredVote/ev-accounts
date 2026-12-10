@@ -79,6 +79,13 @@ describe('runLocalRecordRefresh picks the reader by the cities.json `reader` fie
     expect(db.calls.filter((x) => /INSERT INTO essentials\.legislative_roll_calls/.test(x.text))).toHaveLength(13);
   });
 
+  it('passes the cities.json hold to the county reader: a meeting on or after holdFrom is held, not read', async () => {
+    const db = stubDb();
+    const summary = await runLocalRecordRefresh({ dryRun: true, now: NOW }, deps(db, [county({ holdFrom: '2026-07-01', holdReason: 'x' })]));
+    expect(summary.cities[0].meetings).toEqual([expect.objectContaining({ date: '2026-07-14', status: 'held' })]);
+    expect(summary.cities[0].rollCallsConfirmed).toBe(0);
+  });
+
   it('a dry run rolls the county back', async () => {
     const db = stubDb();
     await runLocalRecordRefresh({ dryRun: true, now: NOW }, deps(db, [county()]));
@@ -201,5 +208,8 @@ describe('the real cities.json', () => {
     expect(c.chamberSlug).toBe('monroe-county-council');
     expect(c.seatPositionName).toBe('County Legislative Fiscal Authority Board');
     expect(c.unverified ?? []).toEqual([]);
+    // Deckard leaves 2027-01-01 and his term is still open in office_terms: 2027 meetings wait (Chris, 2026-12-10).
+    expect(c.holdFrom).toBe('2027-01-01');
+    expect(c.holdReason).toMatch(/Deckard/);
   });
 });

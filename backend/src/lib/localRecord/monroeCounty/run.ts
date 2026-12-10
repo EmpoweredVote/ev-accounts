@@ -13,6 +13,7 @@ import { checkRollCall } from './check.js';
 import { motionLabel } from './labels.js';
 import { meetingsToRead, parseMinutesListing, type MeetingToRead } from './listing.js';
 import { parseCountyMinutes } from './minutes.js';
+import { checkRoster } from './roster.js';
 import { detectTextLayer } from './textLayer.js';
 import type { CountyCheckCause, CountyMinutesParse, CountyRollCall, CountyVote } from './types.js';
 
@@ -21,7 +22,7 @@ export const COUNTY_SOURCE = 'monroe-county-minutes';
 const REFETCH_DAYS = 90;
 
 /** Where each county cause is stored, under the database's closed list. */
-export const COUNTY_CAUSE_STORED: Record<CountyCheckCause | 'needs_ocr' | 'listing', ExceptionCause> = {
+export const COUNTY_CAUSE_STORED: Record<CountyCheckCause | 'needs_ocr' | 'listing' | 'roster_mismatch' | 'held' | 'trailing_blank_pages', ExceptionCause> = {
   tally_mismatch: 'tally_mismatch',
   // The bracketed names are a second printed count of the same vote.
   bracket_mismatch: 'tally_mismatch',
@@ -33,6 +34,12 @@ export const COUNTY_CAUSE_STORED: Record<CountyCheckCause | 'needs_ocr' | 'listi
   outcome_conflict: 'outcome_conflict',
   needs_ocr: 'unparsed_roll_call',
   listing: 'inventory_disagrees',
+  // Digital minutes followed by pages with no text layer (textLayer.ts `text_then_blank`).
+  trailing_blank_pages: 'unparsed_roll_call',
+  // The masthead is not the council seated on the meeting date (roster.ts).
+  roster_mismatch: 'not_seated',
+  // A meeting on or after cities.json holdFrom: who sits is not settled in the database yet.
+  held: 'not_seated',
 };
 
 export interface CountyCityConfig {
@@ -40,6 +47,13 @@ export interface CountyCityConfig {
   slug: string;
   /** The minutes list page. */
   listUrl?: string;
+  /**
+   * Meetings on or after this date (YYYY-MM-DD) are not downloaded or read; each is recorded once as `held`.
+   * Set while a seat change is not yet in office_terms (Deckard leaves 2027-01-01; his term is still open).
+   */
+  holdFrom?: string;
+  /** Why, kept in the held record. */
+  holdReason?: string;
 }
 
 /** One member's vote as it would be written. */
@@ -107,7 +121,7 @@ export interface CountyMeetingReport {
   date: string;
   url: string;
   signed: boolean;
-  status: 'read' | 'needs_ocr' | 'skipped' | 'blocked' | 'error';
+  status: 'read' | 'needs_ocr' | 'skipped' | 'blocked' | 'held' | 'error';
   /** Why it was skipped, blocked or failed. */
   reason?: string;
   rollCalls: number;
@@ -302,6 +316,12 @@ export async function runCounty(
 
   async function readMeeting(m: MeetingToRead, report: CountyMeetingReport): Promise<void> {
     const d = m.date;
+    if (city.holdFrom && d >= city.holdFrom) {
+      report.status = 'held';
+      report.reason = `on or after holdFrom ${city.holdFrom}`;
+      await raise(COUNTY_CAUSE_STORED.held, `${d} held`, { countyCause: 'held', holdFrom: city.holdFrom, reason: city.holdReason ?? null });
+      return;
+    }
     if (blocked.some((s) => s.startsWith(`${d} `))) {
       report.status = 'blocked';
       report.reason = 'an open file_changed exception: a person must look first';
@@ -347,7 +367,14 @@ export async function runCounty(
 
     const { text, pageCount } = await deps.pdfText(bytes);
     const layer = detectTextLayer(text, pageCount);
-    if (layer.status !== 'text') {
+    if (layer.status === 'text_then_blank') {
+      // Minutes with a text layer, then pages with none (2025-04-22: a 19-page slide deck after the signature block).
+      // The text is read; the tail is recorded once per file, as with a scan, for a person to confirm it holds no minutes.
+      await raise(COUNTY_CAUSE_STORED.trailing_blank_pages, `blank pages after the minutes ${saved.sha256}`, {
+        countyCause: 'trailing_blank_pages', sha256: saved.sha256, meetingDate: d, pages: layer.pages,
+        leadingTextPages: layer.leadingTextPages, blankPages: layer.blankPages,
+      });
+    } else if (layer.status !== 'text') {
       report.status = 'needs_ocr';
       // One record per scanned FILE: the subject is its sha256 and the detail holds nothing that can change while
       // the bytes stay the same (no URL, no run id). So a scan already recorded is never new again, whatever link it
@@ -374,6 +401,16 @@ export async function runCounty(
     }
     report.rollCalls = parse.rollCalls.length;
     report.voiceVotes = parse.voiceVotes.length;
+    // Who the masthead prints must be who is seated that day; otherwise no vote of this meeting can be placed safely.
+    const roster = checkRoster(d, parse.masthead, deps.names, deps.terms);
+    if (roster.length) {
+      report.status = 'blocked';
+      report.reason = 'masthead is not the seated council';
+      await raise(COUNTY_CAUSE_STORED.roster_mismatch, `${d} roster`, {
+        countyCause: 'roster_mismatch', problems: roster, vacantSeats: parse.vacantSeats, url: m.url,
+      });
+      return;
+    }
     for (const u of parse.unparsed) {
       await raise('unparsed_roll_call', `${d} ${sha256Hex(new TextEncoder().encode(u)).slice(0, 12)}`, { countyCause: 'unparsed', text: u, url: m.url });
     }
