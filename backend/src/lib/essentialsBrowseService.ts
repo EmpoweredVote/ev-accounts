@@ -31,6 +31,7 @@ import {
 import { PHOTO_RESTRICTION_SELECT_SQL, type PhotoRestriction } from './photoRestriction.js';
 import { IS_INCUMBENT_SELECT_SQL } from './incumbency.js';
 import { SEAT_TRANSITION_SELECT_SQL, SEAT_TRANSITION_JOINS_SQL } from './transitionQuery.js';
+import { OFFICE_DESCRIPTION_SELECT_SQL } from './officeDescriptionQuery.js';
 
 // Overlap resolution is pure geometry — it only changes when geofence boundaries
 // are (re)loaded, which happens during seeding, not at request time. Caching the
@@ -729,6 +730,7 @@ export async function getPoliticiansByArea(
     -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
+${OFFICE_DESCRIPTION_SELECT_SQL},
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -794,6 +796,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
     -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
+${OFFICE_DESCRIPTION_SELECT_SQL},
              o.title AS office_title, o.representing_state, o.representing_city,
              o.voting_powers, o.representation_note,
              o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -901,7 +904,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
     term_end: row.term_end ?? '',
     term_date_precision: row.term_date_precision ?? '',
     appointment_date: row.appointment_date ?? '',
-    office_description: '',
+    office_description: row.office_description ?? '',
     is_vacant: row.is_vacant ?? false,
     vacant_since: row.vacant_since ?? null,
     next_primary_date: row.next_primary_date ?? '',
@@ -985,6 +988,7 @@ const DISTRICT_POLITICIAN_SELECT = `
     -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
+${OFFICE_DESCRIPTION_SELECT_SQL},
   o.title AS office_title, o.representing_state, o.representing_city,
   o.voting_powers, o.representation_note,
   o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -1070,6 +1074,7 @@ export async function getPoliticiansByGovernmentList(
     -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
+${OFFICE_DESCRIPTION_SELECT_SQL},
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -1137,6 +1142,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
     -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
+${OFFICE_DESCRIPTION_SELECT_SQL},
              o.title AS office_title, o.representing_state, o.representing_city,
              o.voting_powers, o.representation_note,
              o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -1257,7 +1263,7 @@ ${SEAT_TRANSITION_JOINS_SQL}
     term_end: row.term_end as string ?? '',
     term_date_precision: row.term_date_precision as string ?? '',
     appointment_date: row.appointment_date as string ?? '',
-    office_description: '',
+    office_description: row.office_description as string ?? '',
     next_primary_date: '',
     next_general_date: '',
     images: [],
@@ -1357,7 +1363,7 @@ function mapBrowseRow(row: Record<string, unknown>): PoliticianFlatRecord {
     term_end: (row.term_end as string) ?? '',
     term_date_precision: (row.term_date_precision as string) ?? '',
     appointment_date: (row.appointment_date as string) ?? '',
-    office_description: '',
+    office_description: (row.office_description as string) ?? '',
     next_primary_date: '',
     next_general_date: '',
     images: [],
@@ -1409,6 +1415,7 @@ export async function getStatewideOfficials(stateAbbrev: string): Promise<Politi
     -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
+${OFFICE_DESCRIPTION_SELECT_SQL},
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -1490,6 +1497,7 @@ export async function getFederalOfficials(): Promise<PoliticianFlatRecord[]> {
     -- seat group is a fact about a BODY and this query is DISTINCT ON (p.id), so a group
     -- attached to one of a person's offices would be reported for all of them.
 ${SEAT_TRANSITION_SELECT_SQL},
+${OFFICE_DESCRIPTION_SELECT_SQL},
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
