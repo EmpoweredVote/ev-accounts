@@ -208,12 +208,14 @@ describe('importAddOnly reads them too (a merged session)', () => {
 describe('the real files: the job keeps what the clean-ups and corrections set', () => {
   const all = loadLegiscanCorrections();
   const copies = loadCopies();
-  const weekly = new Map(loadCrosswalk().filter((r) => r.heldBy === 'legiscan' && r.legiscanSessionId).map((r) => [r.legiscanSessionId!, r.state]));
+  // Sessions the weekly job loads: upsert while LegiScan holds them, add-only once merged (openstates+legiscan, e.g. MS 2249 from
+  // 2026-12-10); both paths read the guard.
+  const weekly = new Map(loadCrosswalk().filter((r) => (r.heldBy === 'legiscan' || r.heldBy === 'openstates+legiscan') && r.legiscanSessionId).map((r) => [r.legiscanSessionId!, r.state]));
 
   it.each([
     ['NC', 2189, 'CA_0662'], ['MS', 2249, 'CA_0663'], ['VA', 2237, 'CA_0667'], ['ID', 2168, 'CA_0671'],
   ])('%s %i (%s): every member row, fed LegiScan\'s value, writes the official one', (st, sid) => {
-    expect(weekly.get(sid)).toBe(st); // a LegiScan-held session: the weekly job's upsert path
+    expect(weekly.get(sid)).toBe(st); // a session the weekly job loads
     const rows = all.filter((c) => c.sessionId === sid && c.kind === 'member');
     expect(rows.length).toBeGreaterThan(0);
     const guard = new WeeklyGuard(st, sid, all, copies);

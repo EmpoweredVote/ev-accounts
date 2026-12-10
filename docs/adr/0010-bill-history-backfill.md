@@ -289,6 +289,13 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
      member votes under another bill (a companion bill: SB 217 = HB 563, 2023-04-03). TN 113 (2026-12-09): of 632,162 planned
      Open States votes, 63 written (two Senate roll calls LegiScan lacks, 8 members it leaves out), each checked on the bill
      pages; six wrong-chamber namesake links (Powers, Stevens, White) moved by `chamber-person-fixes.tsv` first.
+     MS 2026 (2026-12-10, Chris: the 14 sitting members with no LegiScan id get their votes from Open States): 13,344 Open
+     States votes written, 0 LegiScan rows deleted. First the overlap disagreements were settled on the vote sheets (CA_0663,
+     CA_0702), 50 LegiScan tallies set to the sheets (CA_0701; the exact pass pairs only on equal totals), and 8 House-surname
+     links moved. 17 roll calls stay held back (the sheet equals LegiScan; Open States' count is wrong), and 89 Senate
+     confirmation roll calls (unanimous, LegiScan holds no nominations) are left out by the companion-bill rule, because
+     LegiScan holds a bill vote that day with the same tally and member votes: both need a second keep-LegiScan pass, which
+     this one-shot form refuses (4x MS follow-ups).
 5. **The weekly LegiScan job.** Add only what is missing, never overwrite. A plain reload would re-create the LegiScan
    rows the merge deleted, so the weekly refresh loads a session marked `openstates+legiscan` in add-only mode (below;
    built 2026-12-08, task 49). `legiscan-member-fill`, the disk loader and the legislature loader still refuse such a
@@ -801,7 +808,11 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   already added** (it filled exactly the votes Open States left without a person id on paired roll calls), so
   `openstates-import.ts --only-people` leaves out a named person's planned vote when the session holds a LegiScan row of
   that person on the same bill and day (`dropVotesLegiScanHolds`, onlyPeoplePlan.ts; a vote already stored as an Open
-  States row is kept). Two roll calls of one bill and day both go: a refusal only delays a gain.
+  States row is kept). Two roll calls of one bill and day both go: a refusal only delays a gain. **Within 3 days, not the
+  same day (amended 2026-12-10, 9x TX Birdwell):** one vote can carry two dates (Texas 87R HB 558: LegiScan dates the
+  Senate's third reading 2021-05-25, Open States 2021-05-26; the supplement refused that pair as `os_loose`, so a same-day
+  key let a newly linked senator's Open States vote through as a second row). The window is the supplement's own `os_near`
+  window (`NEAR_DAYS`).
 - **Utah: the CO/HI/MN form, one list a year for both chambers, and the seat when a nickname hides the name (added
   2026-12-10, 4x UT no-person-id follow-up; decided under Chris's blanket permission, for his review; Chris 2026-12-10: the
   Legislature's own pages before any LegiScan route).** The dump gives no person id to any Utah voter of 2017–2020 (about

@@ -33,7 +33,8 @@
  *                 (src/lib/openstates/onlyPeopleReadback.ts: only the named people's rows changed), before COMMIT and again after.
  *                 Only --only-people plans a session held `openstates+legiscan` (mergedForPeople); every other run skips it.
  *                 On such a session a named person's planned vote is left out when LegiScan already holds a row of that
- *                 person on the same bill and day (dropVotesLegiScanHolds, onlyPeoplePlan.ts; 4x TN item 2): the member-list
+ *                 person on the same bill within NEAR_DAYS (3) days (dropVotesLegiScanHolds, onlyPeoplePlan.ts; 4x TN item 2;
+ *                 the window: 9x TX Birdwell, one Senate vote dated a day apart by the two sources): the member-list
  *                 links of votes Open States left with no person id are the members the supplement added.
  *   --no-votes    with --only-people: write the named people's sponsorships and cosponsor links but none of their member
  *                 votes. For a person whose votes the session already holds from a LegiScan supplement (ADR 0010 § 3a):
@@ -75,7 +76,7 @@ import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstate
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 import { onlyPeopleDiffs, snapshotSession, type SessionSnapshot } from '../../src/lib/openstates/onlyPeopleReadback.js';
-import { dropVotesLegiScanHolds, legiScanHoldsKey, narrowPlanToPeople } from '../../src/lib/openstates/onlyPeoplePlan.js';
+import { dropVotesLegiScanHolds, legiScanHoldsKey, narrowPlanToPeople, NEAR_DAYS } from '../../src/lib/openstates/onlyPeoplePlan.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
@@ -161,10 +162,10 @@ if (onlyPeople) {
           `SELECT politician_id::text AS pid, external_vote_id FROM essentials.legislative_votes
             WHERE session_id = $1 AND source = 'openstates' AND politician_id = ANY($2::uuid[])`, [sid, [...onlyPeople]]);
         const d = dropVotesLegiScanHolds(p, new Set(held.rows.map((x) => legiScanHoldsKey(x.pid, x.external_id, x.d))),
-          new Set(stored.rows.map((x) => `${x.pid}|${x.external_vote_id}`)));
+          new Set(stored.rows.map((x) => `${x.pid}|${x.external_vote_id}`)), NEAR_DAYS);
         r.votes -= d.dropped;
         for (const [id, k] of Object.entries(d.perPerson)) r.perPerson[id] -= k;
-        console.log(`--only-people ${p.identifier}: ${held.rowCount} stored LegiScan rows of the named people; left out ${d.dropped} planned votes LegiScan holds (same person, bill and day)`);
+        console.log(`--only-people ${p.identifier}: ${held.rowCount} stored LegiScan rows of the named people; left out ${d.dropped} planned votes LegiScan holds (same person and bill, within ${NEAR_DAYS} days)`);
       }
     }
     console.log(`--only-people ${p.identifier}: writing ${r.votes} member votes${noVotes ? ' (--no-votes)' : ''} (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${r.perPerson[id] ?? 0}`).join(', ')}), ${r.cosponsorships} cosponsorships, ${r.sponsored} bills they sponsor`);

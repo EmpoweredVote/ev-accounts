@@ -1035,6 +1035,14 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'TN 113 upper 67643e56>46b6a1b2', // and its Senate Powers, Stevens, White the senators (SB 269 roll calls)
       'TN 113 upper c8be1020>cb6c477c',
       'TN 113 upper 8765a8d9>80bf42b1',
+      'MS 2026 lower fcb35ef2>9b8df60b', // 4x MS item 2: the House's bare Barnett, Blackmon, Blackwell, Johnson, Ladner, Taylor,
+      'MS 2026 lower 3b2b3cb2>c38da14f', // Thompson and Williams are the representatives, not the senators (HB 534 House sheet)
+      'MS 2026 lower b58c7115>4a046f0b',
+      'MS 2026 lower 20510bb3>0de22359',
+      'MS 2026 lower 7aef9236>53869ff4',
+      'MS 2026 lower b273517c>74ef0a3e',
+      'MS 2026 lower eaa39996>f8b65fd8',
+      'MS 2026 lower 5f65f3a3>c730cb69',
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
