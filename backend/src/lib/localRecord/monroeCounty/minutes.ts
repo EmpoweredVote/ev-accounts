@@ -66,8 +66,11 @@ export function stripRunningHeaders(text: string): NumberedLine[] {
 // Title block: masthead, date, attendance
 // ---------------------------------------------------------------------------------------------------------------
 
-/** May 2026 and earlier print "COUNTY COUNCIL MEETING MINUTES"; June on adds "SUMMARY". The running header says "Summary" in both. */
-const TITLE = /^\s*COUNTY COUNCIL MEETING (?:SUMMARY )?MINUTES\s*$/;
+/**
+ * Three printed forms: "COUNTY COUNCIL MEETING SUMMARY MINUTES" (June 2026 on), "... MEETING MINUTES" (Dec 2025 to
+ * May 2026) and "... SUMMARY MIINUTES" (early 2025, a typo kept for months). The running header says "Summary" in all.
+ */
+const TITLE = /^\s*COUNTY COUNCIL MEETING (?:SUMMARY )?MI+NUTES\s*$/;
 /** Masthead names are right-aligned; anything starting left of this column is the address block. */
 const MASTHEAD_COL = 60;
 const PERSON = /^([A-Z][A-Za-z'’-]+(?: [A-Z]\.)?(?: [A-Z][A-Za-z'’-]+)+)(?:, (.+))?$/;
@@ -107,7 +110,7 @@ function readMeetingDate(lines: NumberedLine[]): string {
 }
 
 /** "*Not Present – Jennifer Crossley, President": the "*" marks a member who joined later (a "joined" note follows). */
-const ATTENDANCE_LINE = /^\*?(In Person|Virtual|Not Present) [–-] ([^,]+?)\s*(?:,.*)?$/;
+const ATTENDANCE_LINE = /^\*?(In Person|Virtual|Not Present)\s*(?:--|[–-])\s*([^,]+?)\s*(?:,.*)?$/;
 
 function readAttendance(lines: NumberedLine[], unparsed: string[]): CountyAttendance[] {
   const start = lines.findIndex((l) => l.text.trim() === 'Members');
@@ -133,23 +136,25 @@ const SECTION = /^(\d{1,2})\.\s+(\S.*)$/;
 /** "A.     HEALTH DEPARTMENT, Lori Kelley" at column 0. Indented "A." lines inside a motion are not headings. */
 const LETTERED = /^([A-Z])\.\s+(\S.*)$/;
 const SEPARATOR = /^\s*(?:_{10,}|(?:<>){4,})\s*$/;
-const ROLL_REQUEST = /^([A-Z][A-Za-z'’-]+) asked for a roll call vote(?: on item (\d{1,2}[A-Z]?))?\.$/i;
+/** 2025-02-11 also prints "asked for a roll call vote to table item." */
+const ROLL_REQUEST = /^([A-Z][A-Za-z'’-]+) asked for a roll call vote(?: on item (\d{1,2}[A-Z]?)| to [^.]+)?\.$/i;
 /** 05-26 prints "asked for a Voice Vote to adopt the agenda as presented." */
 const VOICE_REQUEST = /^([A-Z][A-Za-z'’-]+) asked for a Voice Vote(?: (?:on|to) .+)?\.$/i;
 const ROLL_CALLED = /^[A-Z][A-Za-z'’-]+ called the Roll\.$/i;
 const MEMBER_LINE = /^([A-Z][A-Za-z'’-]+)\s{2,}(Yes|No|Abstain|Absent)$/;
 const RESULT_LIKE = /^Motion (?:passed|failed|carried)\b/i;
 const RESULT =
-  /^Motion (passed|failed); (\d+)-(\d+)(?:-(\d+)(?: abstain(?:ed|ing|s)?)?)?; (Unanimous|Majority)(?: ?\[([^\]]*)\])?$/i;
+  /^Motion (passed|failed); (\d+)-(\d+)(?:-(\d+)(?: abstain(?:ed|ing|s)?)?)?; (Unanimous|Majority)((?: ?\[[^\]]*\])*)$/i;
 /**
  * Printed variants, all real: "at" is optional (07-28 "Feitl returned to the meeting 6:42 PM."), the final period
  * is optional (05-12 "Henry returned to the meeting at 5:41 PM"), "meetings" and a lower-case "pm" occur (06-23
  * "Crossley left the meetings at 6:58 pm."), and a member not present at the start "joined", sometimes "virtually",
  * with a leading "*" (05-12 "*Hawk joined the meeting at 5:03 PM."). The verb's case and tense vary (05-26
- * "Henry Left the meeting at 8:14 PM", "Hawk leaves the meeting at 8:29 PM.").
+ * "Henry Left the meeting at 8:14 PM", "Hawk leaves the meeting at 8:29 PM."), and "the meeting" can be missing
+ * (2025-02-11 "*Hawk joined virtually at 5:57 PM.").
  */
 const NOTE =
-  /^\*?([A-Z][A-Za-z'’-]+) ([Ll]eft|[Ll]eaves|[Rr]eturned to|[Rr]eturns to|[Jj]oined|[Rr]ejoined) the meetings?(?: virtually)? (?:at )?(\d{1,2}:\d{2} [AaPp][Mm])\.?$/;
+  /^\*?([A-Z][A-Za-z'’-]+) ([Ll]eft|[Ll]eaves|[Rr]eturned to|[Rr]eturns to|[Jj]oined|[Rr]ejoined)(?: the meetings?)?(?: virtually)? (?:at )?(\d{1,2}:\d{2} [AaPp][Mm])\.?$/;
 /**
  * Any other sentence about a member leaving or returning goes to `unparsed`: it changes who is on the roll. Two
  * shapes: a known verb in any case, or (for a verb nobody listed) a member's surname first with "meeting" and a
@@ -173,8 +178,11 @@ export function parseResultLine(text: string): CountyResult | null {
   const m = RESULT.exec(text.trim().replace(/\s+/g, ' '));
   if (!m) return null;
   const tally: PrintedTally = { yes: Number(m[2]), no: Number(m[3]), abstain: m[4] ? Number(m[4]) : 0 };
-  const bracketNames =
-    m[6] === undefined ? null : m[6].split(/\s*,\s*|\s+and\s+/).map((s) => s.trim()).filter(Boolean);
+  // 2025-04-08 prints the No and the abstention in two brackets: "Majority [Hawk] [Henry]". All groups are read.
+  const groups = [...(m[6] ?? '').matchAll(/\[([^\]]*)\]/g)].map((g) => g[1]);
+  const bracketNames = groups.length
+    ? groups.flatMap((g) => g.split(/\s*,\s*|\s+and\s+/)).map((s) => s.trim()).filter(Boolean)
+    : null;
   return {
     outcome: m[1].toLowerCase() as 'passed' | 'failed',
     tally,

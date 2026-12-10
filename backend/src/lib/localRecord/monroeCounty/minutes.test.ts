@@ -317,3 +317,42 @@ describe('parseCountyMinutes 2026-05-26 notes and voice votes', () => {
     expect(parseCountyMinutes(odd).unparsed).toEqual(['Hawk stepped out of the meeting at 8:29 PM.']);
   });
 });
+
+describe('parseCountyMinutes 2025 layouts (signed, digital)', () => {
+  it('02-11: reads the "SUMMARY MIINUTES" title, "--" attendance and "joined virtually" with no "the meeting"', () => {
+    const p = parseCountyMinutes(load('2025-02-11'));
+    expect(p.meetingDate).toBe('2025-02-11');
+    expect(p.masthead).toEqual(MASTHEAD);
+    expect(p.attendance).toHaveLength(7);
+    expect(p.attendance.at(-1)).toEqual({ nameAsPrinted: 'Marty Hawk', mode: 'not_present' });
+    expect(p.attendance.slice(0, 6).every((a) => a.mode === 'in_person')).toBe(true);
+    expect(p.notes.map((n) => [n.kind, n.surname, n.time])).toEqual([
+      ['joined', 'Hawk', '5:57 PM'],
+      ['left', 'Iversen', '6:41 PM'],
+      ['returned', 'Iversen', '6:43 PM'],
+      ['left', 'Henry', '6:45 PM'],
+      ['returned', 'Henry', '6:47 PM'],
+    ]);
+    // Line 198 asks "for a roll call vote to table item."
+    expect(p.rollCalls.map((r) => r.line)).toEqual([153, 176, 198, 219, 243, 262, 314, 356, 381, 410, 542, 584, 612, 645, 689]);
+    expect(p.unparsed).toEqual([]);
+  });
+
+  it('04-08: "Majority [Hawk] [Henry]" prints the No and the abstention in two brackets; both are read', () => {
+    const p = parseCountyMinutes(load('2025-04-08'));
+    expect(p.rollCalls).toHaveLength(7);
+    expect(p.unparsed).toEqual([]);
+    const r = p.rollCalls.find((x) => x.result.tally.abstain === 1)!;
+    expect(r.result.verbatim).toBe('Motion Passed; 5-1-1; Majority [Hawk] [Henry]');
+    expect(r.result.bracketNames).toEqual(['Hawk', 'Henry']);
+  });
+
+  it('04-22: 13 roll calls; "*Hawk left the meeting" with a "*" is a note', () => {
+    const p = parseCountyMinutes(load('2025-04-22'));
+    expect(p.rollCalls).toHaveLength(13);
+    expect(p.unparsed).toEqual([]);
+    expect(p.notes.map((n) => [n.kind, n.surname])).toEqual([
+      ['joined', 'Hawk'], ['left', 'Hawk'], ['joined', 'Hawk'], ['left', 'Hawk'],
+    ]);
+  });
+});

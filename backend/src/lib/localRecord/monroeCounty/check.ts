@@ -62,17 +62,22 @@ export function checkRollCall(
     );
   }
 
-  // 3. Brackets: the printed names are the members not on the winning side. On a passed motion that is everyone who
-  //    did not vote Yes (07-28 item 8M prints "6-0-1 abstained; Majority [Henry]" for an abstention). On a failed
-  //    motion it is everyone who did not vote No (05-12 item 8I prints "Motion Failed; 1-5; Majority [Iversen]" for
-  //    the one Yes). No document yet shows an abstention on a failed motion; this counts it with the losing side.
-  const winning = rc.result.outcome === 'passed' ? 'yes' : 'no';
-  const notYes = rc.votes.filter((v) => v.vote !== winning && v.vote !== 'absent').map((v) => v.nameAsPrinted);
+  // 3. Brackets. On a passed motion they name everyone who did not vote Yes (07-28 item 8M prints "6-0-1 abstained;
+  //    Majority [Henry]" for an abstention; 2025-04-08 prints "5-1-1; Majority [Hawk] [Henry]"). On a failed motion the
+  //    clerk has printed both sides: 2026-05-12 8I "Motion Failed; 1-5; Majority [Iversen]" names the one Yes, and
+  //    2025-04-22 "Motion Failed; 2-5; Majority [Crossley, Feitl, Iversen, Hawk, Henry]" names the five No. So a
+  //    failed motion's bracket must be exactly one whole side: everyone not voting No, or everyone not voting Yes.
+  const names = (pred: (v: CountyVote) => boolean) => rc.votes.filter((v) => v.vote !== 'absent' && pred(v.vote)).map((v) => v.nameAsPrinted);
+  const notYes = names((v) => v !== 'yes');
+  const notNo = names((v) => v !== 'no');
   const bracket = rc.result.bracketNames;
-  if (bracket === null ? notYes.length > 0 : !sameSet(bracket, notYes)) {
+  const accepted = rc.result.outcome === 'passed' ? [notYes] : [notNo, notYes];
+  const matches = bracket === null ? accepted.some((side) => side.length === 0) : accepted.some((side) => sameSet(bracket, side));
+  if (!matches) {
     fail(
       'bracket_mismatch',
-      `bracket ${bracket === null ? 'not printed' : `[${bracket.join(', ')}]`}, lines not ${winning === 'yes' ? 'Yes' : 'No'}: [${notYes.join(', ')}]`,
+      `bracket ${bracket === null ? 'not printed' : `[${bracket.join(', ')}]`}, lines not Yes: [${notYes.join(', ')}]` +
+        (rc.result.outcome === 'failed' ? `, lines not No: [${notNo.join(', ')}]` : ''),
     );
   }
 

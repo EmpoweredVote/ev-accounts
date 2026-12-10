@@ -178,3 +178,39 @@ describe('tamper controls: brackets on a failed motion name the losing side', ()
     ]);
   });
 });
+
+describe('checkRollCall on the 2025 fixtures', () => {
+  for (const [name, count] of [['2025-02-11', 15], ['2025-04-08', 7], ['2025-04-22', 13]] as const) {
+    it(`${name}: all ${count} roll calls pass every check`, () => {
+      const p = parseCountyMinutes(load(name));
+      const results = checkAll(p);
+      expect(results).toHaveLength(count);
+      expect(results.map(causes)).toEqual(results.map(() => []));
+    });
+  }
+});
+
+describe('tamper controls: a failed motion may bracket either whole side, never part of one', () => {
+  // 2025-04-22 brackets the five No voters on a 2-5 failure; 2026-05-12 brackets the one Yes voter on a 1-5 failure.
+  const t22 = load('2025-04-22');
+  const failed = (t: string) => {
+    const p = parseCountyMinutes(t);
+    const rc = p.rollCalls.find((r) => r.result.outcome === 'failed')!;
+    return checkRollCall(rc, p.masthead, p.attendance);
+  };
+  const LINE = 'Motion Failed; 2-5; Majority [Crossley, Feitl, Iversen, Hawk, Henry]';
+
+  it('baseline: the 2-5 failure bracketing the No side passes', () => {
+    expect(causes(failed(t22))).toEqual([]);
+  });
+
+  it('the Yes side bracketed instead also passes (the 2026 convention)', () => {
+    expect(causes(failed(tamper(t22, LINE, 'Motion Failed; 2-5; Majority [Deckard, Wiltz]')))).toEqual([]);
+  });
+
+  it('one name dropped from the No side: only the bracket gate fires', () => {
+    expect(causes(failed(tamper(t22, LINE, 'Motion Failed; 2-5; Majority [Crossley, Feitl, Iversen, Hawk]')))).toEqual([
+      'bracket_mismatch',
+    ]);
+  });
+});
