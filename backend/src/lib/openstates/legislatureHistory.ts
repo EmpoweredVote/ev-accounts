@@ -48,6 +48,12 @@ export interface SupplementRollCall {
   passed: number;
   /** Printed labels under each group: Yea, Nay, "Absent or not voting". */
   groups: Record<string, string[]>;
+  /**
+   * Read only to pair with the holder's roll call, never filled: a roll call the record prints in the bill's section but
+   * whose own caption names no bill (AK 34: a motion to adjourn that LegiScan files under HB 53). Paired, it is compared and
+   * clears the near check for the fills beside it; unpaired, it is counted (fill.pairOnlyUnpaired) and not written.
+   */
+  pairOnly?: boolean;
 }
 
 export interface Supplement {
@@ -159,6 +165,18 @@ export function tooBigForChamber(state: string, supplementChamber: Chamber, hold
   return !!seats && !!supplementChamber && holderYea + holderNay > seats[supplementChamber];
 }
 
+/**
+ * States whose record prints a caption both sources share, used to break ties when pairing (rollCallPairing.ts `core`).
+ * Alaska (34th, 2026-12-09): party-line amendment votes share tally AND members (19-21, the same 40 names), so the holder's
+ * roll call pairs with whichever twin comes first by id, and the fill would carry the other amendment's caption and page.
+ * The Journal prints "Second Reading / Amendment No. 18"; LegiScan's question is "House: Second Reading Amendment No. 18"
+ * (381 of 383 paired captions agree once a trailing "?" the Senate Journal prints is dropped). A caption that differs still
+ * pairs on the tally (ranked after an equal caption).
+ */
+export const CAPTION_KEY_STATES: Record<string, (question: string) => string | null> = {
+  AK: (q) => q.replace(/^(House|Senate):\s*/, '').replace(/\?\s*$/, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() || null,
+};
+
 // ---------------------------------------------------------------- the settled file
 
 export interface SettledRow {
@@ -254,7 +272,7 @@ export interface LegislaturePlan {
   skipped: Record<string, number>;
   pairing: { paired: number; byPass: Record<PairPass, number>; collisionGroups: number; holderRollCalls: number; supplementOnly: number; holderOnly: number };
   gate: { ok: boolean; compared: number; findings: GateFinding[]; settledUnused: SettledRow[]; uncheckablePresence: number; labelChecks: Array<{ label: string; chamber: string; compared: number; couldShowWrongLink: number }>; labelsNeverCompared: number };
-  fill: { votes: FillVote[]; rollCalls: number; rollCallsNoHeldVoter: number; listed: Array<{ rollCall: string; bill: string; date: string | null; chamber: string; yea: number; nay: number; heldVoters: number }> };
+  fill: { votes: FillVote[]; rollCalls: number; rollCallsNoHeldVoter: number; pairOnlyUnpaired: number; listed: Array<{ rollCall: string; bill: string; date: string | null; chamber: string; yea: number; nay: number; heldVoters: number }> };
   refusedBills: Array<{ bill: string; rollCalls: number; why: string }>;
 }
 
@@ -352,7 +370,8 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
 
   // --- Pairing and the gate.
   const supRcs = new Map([...sup].map(([k, s]) => [k, s.rc]));
-  const pairing = pairRollCalls(supRcs, holderRc);
+  const captionKey = CAPTION_KEY_STATES[sp.state];
+  const pairing = pairRollCalls(supRcs, holderRc, captionKey ? { core: (r) => captionKey(r.question) } : {});
   const findings: GateFinding[] = [];
   const settledUsed = new Set<SettledRow>();
   const settle = (f: Omit<GateFinding, 'status'>): GateFinding => {
@@ -404,10 +423,11 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
   const fillVotes: FillVote[] = [];
   const listed: LegislaturePlan['fill']['listed'] = [];
   const refusedBills = new Map<string, { rollCalls: number; why: string }>();
-  let fillRollCalls = 0, fillNoHeld = 0;
+  let fillRollCalls = 0, fillNoHeld = 0, pairOnlyUnpaired = 0;
   const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
   for (const id of pairing.freeA) {
     const s = sup.get(id)!;
+    if (s.raw.pairOnly) { pairOnlyUnpaired++; continue; }
     const near = holderFree.find((h) => h.bill === s.rc.bill && (h.chamber === s.rc.chamber || (h.chamber === null && !/\bCommittee\b/i.test(h.question))) && days(h.date, s.rc.date) <= 3
       && !committeeNotFloor(sp.state, h.question, s.rc.yea + s.rc.nay)
       && !(h.chamber === null && tooBigForChamber(sp.state, s.rc.chamber, h.yea, h.nay)));
@@ -435,7 +455,7 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
 
   const settledHere = settled.filter((x) => x.state === sp.state && x.session === sp.session);
   const settledUnused = settledHere.filter((x) => !settledUsed.has(x));
-  const byPass = { exact: 0, date_differs: 0, totals_differ: 0 } as Record<PairPass, number>;
+  const byPass = { core: 0, exact: 0, date_differs: 0, totals_differ: 0 } as Record<PairPass, number>;
   for (const p of pairing.pairs) byPass[p.pass]++;
   const labelChecks = [...pairedOf].map(([k, n]) => ({ chamber: k.split('|')[0], label: k.slice(k.indexOf('|') + 1), compared: n, couldShowWrongLink: couldShow.get(k) ?? 0 }));
   const acceptedLabels = [...verdict.values()].filter((v) => v.ok).length;
@@ -449,7 +469,7 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
       ok: findings.every((f) => f.status === 'settled') && settledUnused.length === 0,
       compared, findings, settledUnused, uncheckablePresence, labelChecks, labelsNeverCompared: pairing.pairs.length ? acceptedLabels - labelChecks.length : 0,
     },
-    fill: { votes: fillVotes, rollCalls: fillRollCalls, rollCallsNoHeldVoter: fillNoHeld, listed },
+    fill: { votes: fillVotes, rollCalls: fillRollCalls, rollCallsNoHeldVoter: fillNoHeld, pairOnlyUnpaired, listed },
     refusedBills: [...refusedBills].map(([bill, r]) => ({ bill, ...r })),
   };
 }

@@ -1029,6 +1029,12 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'KY 2026RS lower 42b259db>ec846db3',
       'KY 2026RS lower 6aa07729>66619aa2',
       'KY 2026RS lower 64af8584>716d7b2c',
+      'TN 113 lower 46b6a1b2>67643e56', // 4x TN item 3: 113's House Powers, Stevens, White are the representatives
+      'TN 113 lower cb6c477c>c8be1020',
+      'TN 113 lower 80bf42b1>8765a8d9',
+      'TN 113 upper 67643e56>46b6a1b2', // and its Senate Powers, Stevens, White the senators (SB 269 roll calls)
+      'TN 113 upper c8be1020>cb6c477c',
+      'TN 113 upper 8765a8d9>80bf42b1',
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';

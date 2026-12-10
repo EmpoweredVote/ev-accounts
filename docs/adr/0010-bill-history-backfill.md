@@ -277,6 +277,18 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
 4. **Person ids.** Unchanged (§ 5). Open States rows through trusted `openstates` ids; LegiScan rows through trusted
    `legiscan` ids. A LegiScan member vote on a paired roll call is deleted only when the same politician has an Open
    States vote on it; otherwise it stays as the supplement.
+   - **Keep-LegiScan form (Chris Andrews, 2026-12-09, TN 113).** "Open States as base, LegiScan's stored rows kept, no swap, no
+     deletes of LegiScan rows to load Open States instead." `openstates-merge.ts --keep-legiscan` (`mergeHeld.ts keepLegiScan`)
+     makes the same plan and then deletes no LegiScan row: an Open States vote is left out when LegiScan holds that member on
+     the paired roll call (a disagreement keeps LegiScan's value, so the overlap disagreements are settled on the record
+     first, a correction going into `legiscan-corrections.tsv` and a migration), or on the same bill and day (the
+     `--only-people` guard of task 4x TN item 2). It writes the roll calls LegiScan lacks and the members Open States adds to a
+     paired roll call; a LegiScan twin group stays as stored and no longer blocks the run (nothing is replaced). An unpaired
+     Open States roll call is also not written when it has an Open States twin (same bill, day, chamber, tally: TN's dump lists
+     ~1,400 roll calls twice, "Passed" / "Passed (1)") or when LegiScan holds that day a roll call with its tally and the same
+     member votes under another bill (a companion bill: SB 217 = HB 563, 2023-04-03). TN 113 (2026-12-09): of 632,162 planned
+     Open States votes, 63 written (two Senate roll calls LegiScan lacks, 8 members it leaves out), each checked on the bill
+     pages; six wrong-chamber namesake links (Powers, Stevens, White) moved by `chamber-person-fixes.tsv` first.
 5. **The weekly LegiScan job.** Add only what is missing, never overwrite. A plain reload would re-create the LegiScan
    rows the merge deleted, so the weekly refresh loads a session marked `openstates+legiscan` in add-only mode (below;
    built 2026-12-08, task 49). `legiscan-member-fill`, the disk loader and the legislature loader still refuse such a
@@ -640,6 +652,17 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
 - **Seats (2026-12-09).** A holder roll call of unknown chamber whose yeas and nays exceed the supplement chamber's seats
   (`CHAMBER_SEATS`, Texas only so far) is not a possible copy: the 85th Regular's LegiScan House questions name no chamber,
   and without this every House vote near a Senate Journal vote on the same bill stopped the gate (92 of 2,539).
+- **Alaska House and Senate Journals (follow-ups run 2, 2026-12-09; Chris's ruling on 9x AK 34 item B).** In the 34th
+  Legislature (2025-2026, LegiScan 2171, LegiScan-held) LegiScan holds as many roll calls per bill and day as the Journal, but
+  some slots repeat a neighbouring vote, so the vote that belongs there is missing. Those roll calls come from the Journal
+  (`scripts/bill-history/ak-journal.ts`, parser `src/lib/openstates/akJournal.ts`) as `ak-legislature` fills. The reader reads
+  saved Journal windows (the bill's part of one day), asserts every member list against its printed total, and reads a name
+  only as the one label of `data/bill-history/ak-journal-labels.tsv` seated in that chamber that day (seat dates; Rep. Frier
+  was printed "Burke" in 2025; plain "Nelson" is David Nelson until Garret Nelson's oath on 2025-12-30). Two rules the gate
+  needed: (1) party-line amendment votes share tally and members, so for Alaska the pairing ranks a holder roll call with the
+  same caption first (`CAPTION_KEY_STATES`; without it a fill would carry the twin amendment's caption); (2) a roll call whose
+  caption names no bill (a motion to adjourn LegiScan files under a bill) is `pairOnly`: paired and compared, never filled.
+  Every LegiScan holder roll call within 3 days of a fill was read on the Journal too, so the near check pairs it.
 - The values already in use stay as they are: `legiscan`, `house-clerk`, `voteview` and others. No
   CHECK constraint lists the values. Code that filters by source names the values it reads.
 
