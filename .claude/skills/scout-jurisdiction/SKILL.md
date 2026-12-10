@@ -9,8 +9,8 @@ argument-hint: "\"Body name, place, state\" (e.g. \"Monroe County Council, IN\")
 You find out, from the body's own documents, what it publishes and how a reader could get it. You write one
 scout file and change no code and no database. Onboarding and reader building are separate jobs.
 
-**Status: draft (2026-12-10), written from one real run (Monroe County Council, IN). Not yet tested on a second
-body. Expect the learning step at the end to change it.**
+**Status: draft (2026-12-10), written from one real run (Monroe County Council, IN) and revised after building
+its reader. Not yet tested on a second body. Expect the learning step at the end to change it.**
 
 ## Output: one file, these sections in this order
 
@@ -48,7 +48,9 @@ body. Expect the learning step at the end to change it.**
    2 recent minutes, 1 older minutes, 1 agenda or packet from the same meeting as one of the minutes. If the script
    is refused or a page needs sign-in, stop and ask Chris to download them; do not find another route.
 4. **Extract and read.** `pdftotext -layout`. A multi-page PDF with almost no text is a scan
-   (`pdfinfo` Creator often names a copier): record it as needing OCR, never as "no votes".
+   (`pdfinfo` Creator often names a copier): record it as needing OCR, never as "no votes". Check the text layer of
+   **every** file on the list, not a sample: a file name or a "signed" label does not tell you which ones are scans.
+   Record the count of digital and scanned files per year in Sources.
 5. **Budget changes.** Indiana: every unit posts proposed additional appropriations on
    `budgetnotices.in.gov` (unit page `Unit_View.aspx?unit_id=<n>`; find the id from the county list). Download one
    notice and record its codes. Transfers between lines inside a fund are not on that site: look in the packets.
@@ -75,9 +77,13 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | Trap | Seen at | What to do |
 |---|---|---|
 | SharePoint share link shows a sign-in page to a client without cookies | Monroe County IN | The script keeps a cookie jar and refuses a sign-in page; a sign-in page is not proof the file is private |
-| Signed minutes are copier scans with no text layer | Monroe County IN | Record `needs OCR`; prefer an unsigned digital copy when both exist |
+| A "SIGNED" label does not mean a scan, and an unsigned copy can be a scan | Monroe County IN | The three 2025 SIGNED copies read were digital; 9 of the 14 unsigned 2026 council minutes checked were scans. Test each file's text layer; prefer the unsigned copy only when both exist and both have text |
+| Production reads PDFs with pdfjs, not `pdftotext` | every body | A reader tested only on `pdftotext` text can fail in the job. Run one real PDF through `extractPdfItems` + `layoutPages`. A scan gives no text runs at all, so take the page count from the PDF itself, or a scan reads as an empty file instead of `needs OCR` |
+| A reader drops a line it does not recognise, and nothing errors | every body | Every line that looks like a vote, a motion or a member note must either parse or go to an "unparsed" list the job reports. Run the reader over every digital file on the list, not the two you scouted |
+| The body's own spelling of a member differs from ours | Monroe County IN | Minutes print "Marty Hawk" and "Peter Iversen"; our seed has "Martha Hawk" and "Peter James Iversen". Take names from the minutes masthead and match the database row by id, not by name |
+| The listing page's menus link to other files on the same file host | Monroe County IN | Bound the listing by the page's own sections (one block per year), never by host alone |
+| A roll call can be split by a running page header between two names | Monroe County IN | Strip headers before pairing names with votes (2026-05-12, page 8) |
 | Minutes posted months after the meeting | Monroe County IN | Record the lag; an agenda or a state notice can be earlier |
-| Roll call split across a page break with a running header between names | Monroe County IN | Note it in Traps; the reader must strip headers before pairing |
 | Agenda packets print the meeting's Teams ID and passcode | Monroe County IN | Never copy them into our files |
-| Printed "[name]" after a tally lists abstainers as well as No votes | Monroe County IN | Record whom the list covers in Vote shape |
+| Printed "[name]" after a tally lists abstainers as well as No votes, and on a failed motion it can name either side | Monroe County IN | Record whom the list covers in Vote shape, separately for passed and failed motions |
 | A member leaves mid-meeting, so later roll calls have fewer names | Monroe County IN | Record the departure wording in Vote shape |
