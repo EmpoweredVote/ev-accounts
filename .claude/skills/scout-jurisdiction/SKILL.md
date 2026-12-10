@@ -41,10 +41,12 @@ body. Expect the learning step at the end to change it.**
    member name, date, count or quote from a fetch summary: it can be invented. Every fact in the scout file comes
    from a document you downloaded and read.
 3. **Download real documents** with `bash .claude/skills/scout-jurisdiction/scripts/fetch-public-record.sh <url>
-   <file under .planning/research/<slug>/raw/>`. It only fetches hosts on its list; add the body's file host to
-   `ALLOWED_HOSTS` first, with a comment naming the body. Get at least: 2 recent minutes, 1 older minutes, 1 agenda
-   or packet from the same meeting as one of the minutes. If the script is refused or a page needs sign-in, stop
-   and ask Chris to download them; do not find another route.
+   <file>`, saving under `.scout-cache/<slug>/` (git-ignored; on Chris's Mac `.planning/research/<slug>/raw/` also
+   works). It fetches only hosts in `backend/data/local-record/allowed-hosts.txt`: add the body's hosts there first,
+   with a comment naming the body. In a cloud session the same hosts must also be in the environment's Network access
+   list, which only Chris can edit: if a fetch fails with a DNS or proxy error, ask him to add the host. Get at least:
+   2 recent minutes, 1 older minutes, 1 agenda or packet from the same meeting as one of the minutes. If the script
+   is refused or a page needs sign-in, stop and ask Chris to download them; do not find another route.
 4. **Extract and read.** `pdftotext -layout`. A multi-page PDF with almost no text is a scan
    (`pdfinfo` Creator often names a copier): record it as needing OCR, never as "no votes".
 5. **Budget changes.** Indiana: every unit posts proposed additional appropriations on

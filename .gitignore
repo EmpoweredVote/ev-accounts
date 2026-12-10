@@ -224,3 +224,6 @@ backend/data/seed-ms-2026/_assets/*.html
 # YuNet face-detection model, downloaded and checksummed on first use by
 # backend/scripts/lib/headshot_image.py
 backend/.cache/
+
+# scout-jurisdiction downloads (fetch-public-record.sh)
+/.scout-cache/
