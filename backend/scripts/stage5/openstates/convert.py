@@ -278,7 +278,7 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
              "CO": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "co_texts": True,
                     "member_list_votes": True},
              "ND": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nd_links": True,
-                    "member_list_votes": True},
+                    "member_list_votes": True, "nd_leads_from_api": True},
              "MN": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "member_list_votes": True},
              "NV": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nv_links": True,
                     "https_texts": True},
@@ -939,6 +939,88 @@ def sd_lead_row(bid):
         return None, f"the lead fits {len(rows_)} dump rows"
     if rows_[0]["primary"] != "t":
         return None, "the lead's dump row is not primary"
+    return rows_[0], None
+
+
+# North Dakota (--override-routes `leads`, 4x ND follow-ups item 5, follow-ups run 3): the dump names no lead sponsor (the
+# 65th, 66th and 2021 special session mark every sponsor primary, the 67th none). The Legislative Branch's API file for the
+# Assembly (ndlegis.gov/api/assembly/<n>-<year>/data/bills.json, saved in supplements/ND/raw/ under the sha256 of its
+# address) marks exactly one sponsor `primary` per bill. That member's dump row is the lead: see nd_lead_row.
+ND_API = {}       # (assembly number, "Regular" | "Special") -> {bill number without spaces: API bill}
+ND_API_FILE = {}  # session identifier -> (url, path)
+ND_API_NAME = re.compile(r"^(?:Rep\.|Sen\.)\s+(.+?),\s*(.+)$")
+
+
+def nd_api_url(n):
+    return f"https://ndlegis.gov/api/assembly/{n}-{2017 + 2 * (n - 65)}/data/bills.json"
+
+
+def nd_api_bills(ident):
+    """(url, path, {bill number: API bill}) for a session identifier ("65", "67S1"), or None when no file is on disk."""
+    m = re.fullmatch(r"(\d{2})(S\d+)?", ident or "")
+    if not m:
+        return None
+    n, kind = int(m.group(1)), ("Special" if m.group(2) else "Regular")
+    url = nd_api_url(n)
+    path = os.path.join(WORK, "supplements", ST, "raw", hashlib.sha256(url.encode()).hexdigest()[:24])
+    if not os.path.exists(path):
+        return None
+    if (n, kind) not in ND_API:
+        j = json.load(open(path, encoding="utf-8"))
+        if j.get("assembly") != n:
+            sys.exit(f"{url} ({path}): the API file is of Assembly {j.get('assembly')}, not the {n}th")
+        ND_API[(n, kind)] = {re.sub(r"\s+", "", b["name"]): b for b in j["bills"].values() if kind in (b.get("session_name") or "")}
+    return url, path, ND_API[(n, kind)]
+
+
+def nd_row_fits(label, person_id, family, given):
+    """Whether a dump sponsorship row is the API's member (family, given): the label carries the family name and agrees
+    with any initial or given name it prints ("B. Anderson", "Rick C. Becker", "Roers Jones"); a row with a person id also
+    needs that person's family name, and the first two letters of the given name, to agree (Ron / Ronald, not Rick / Rich)."""
+    k = lambda t: re.sub(r"[^a-z]", "", (t or "").lower())
+    lab = _text(label or "").strip()
+    gl, il = None, None
+    if k(lab) == k(family):
+        fl = lab
+    elif (m := re.fullmatch(r"([A-Z])\.\s+(.+)", lab)):
+        il, fl = m.group(1), m.group(2)
+    elif (m := re.fullmatch(r"(\S+)(?:\s+[A-Z]\.)?\s+(\S+)", lab)):
+        gl, fl = m.group(1), m.group(2)
+    else:
+        fl = lab
+    if k(fl) != k(family):
+        return False
+    if il and not k(given).startswith(il.lower()):
+        return False
+    if gl and k(gl) != k(given.split()[0] if given.split() else ""):
+        return False
+    if person_id:
+        pr = persons.get(person_id)
+        if not pr or k(pr.get("family_name")) != k(family) or k(pr.get("given_name"))[:2] != k(given)[:2]:
+            return False
+    return True
+
+
+def nd_lead_row(bid, ident):
+    """North Dakota: (the dump's sponsorship row of the bill's lead, None) or (None, why). See ND_API above."""
+    got = nd_api_bills(ident)
+    if not got:
+        return None, "no API file"
+    ab = got[2].get(re.sub(r"\s+", "", bills[bid]["identifier"]))
+    if ab is None:
+        return None, "the API file holds no such bill"
+    prim = [x for x in ab.get("sponsors") or [] if x.get("primary")]
+    if len(prim) != 1:
+        return None, f"the API marks {len(prim)} primary sponsors"
+    if prim[0].get("type") != "legislator":
+        return None, "the lead is a committee"
+    m = ND_API_NAME.match(prim[0].get("name") or "")
+    if not m:
+        return None, "the API name is not 'Rep.|Sen. Family, Given'"
+    family, given = m.group(1), m.group(2)
+    rows_ = [r for r in by_bill[bid]["billsponsorship"] if r["entity_type"] == "person" and nd_row_fits(r["name"], r.get("person_id"), family, given)]
+    if len(rows_) != 1:
+        return None, f"the lead fits {len(rows_)} dump rows"
     return rows_[0], None
 
 
@@ -1948,6 +2030,26 @@ if a.override_routes:
             leads[row["id"]] = {"session": ident, "bill": b["identifier"]}
             used_records.add(ident)
             n[("leads", "record")] += 1
+    # North Dakota: the lead from the Legislative Branch's API file (nd_lead_row), where the dump names no single primary.
+    if RULES.get("nd_leads_from_api"):
+        for bid, b in bills.items():
+            sid = b["legislative_session_id"]
+            ident = sessions[sid]["identifier"]
+            if want and ident not in want:
+                continue
+            people = [r for r in by_bill[bid]["billsponsorship"] if r["entity_type"] == "person"]
+            if not people or sum(1 for r in people if r["primary"] == "t") == 1:
+                continue
+            row, why = nd_lead_row(bid, ident)
+            if row is None:
+                if why != "no API file":
+                    n[("leads", f"none: {why}")] += 1
+                continue
+            leads[row["id"]] = {"session": ident, "bill": b["identifier"]}
+            ND_API_FILE[ident] = nd_api_bills(ident)[:2]
+            n[("leads", "api")] += 1
+    record_files = {i: {"path": SD_SP_FILE[i], "sha256": sha256_of(SD_SP_FILE[i])} for i in sorted(used_records)}
+    record_files.update({i: {"path": p, "url": u, "sha256": sha256_of(p)} for i, (u, p) in sorted(ND_API_FILE.items())})
     counts = {f"{k} by {h}": c for (k, h), c in sorted(n.items())}
     json.dump({"state": ST, "extract": os.path.relpath(X, WORK), "extract_meta": {"dump": meta.get("dump"), "extracted_at": meta.get("extracted_at")},
                "name_overrides_sha256": sha256_of(OVR_PATH), "sessions": sorted(want) or None,
@@ -1958,8 +2060,7 @@ if a.override_routes:
                                       [{"url": u, "path": f, "sha256": sha256_of(f)} for u, f in OFFICIAL_LIST_FILES[i]])
                                   for i in sorted(used_lists)},
                "counts": counts, **out,
-               **({"leads": leads, "record_files": {i: {"path": SD_SP_FILE[i], "sha256": sha256_of(SD_SP_FILE[i])} for i in sorted(used_records)}}
-                  if leads else {})}, open(a.override_routes, "w"), indent=1, ensure_ascii=False)
+               **({"leads": leads, "record_files": record_files} if leads else {})}, open(a.override_routes, "w"), indent=1, ensure_ascii=False)
     print(f"--override-routes: {a.override_routes}: " + (", ".join(f"{k} {v}" for k, v in counts.items()) or "no row moved"), flush=True)
     sys.exit(0)
 

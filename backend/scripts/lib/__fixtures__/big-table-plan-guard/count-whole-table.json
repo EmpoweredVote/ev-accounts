@@ -1,0 +1,86 @@
+[
+  {
+    "Plan": {
+      "Node Type": "Aggregate",
+      "Strategy": "Plain",
+      "Partial Mode": "Finalize",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 922251.16,
+      "Total Cost": 922251.17,
+      "Plan Rows": 1,
+      "Plan Width": 8,
+      "Output": [
+        "count(*)"
+      ],
+      "Plans": [
+        {
+          "Node Type": "Gather",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 922251.05,
+          "Total Cost": 922251.16,
+          "Plan Rows": 1,
+          "Plan Width": 8,
+          "Output": [
+            "(PARTIAL count(*))"
+          ],
+          "Workers Planned": 1,
+          "Single Copy": false,
+          "Plans": [
+            {
+              "Node Type": "Aggregate",
+              "Strategy": "Plain",
+              "Partial Mode": "Partial",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 921251.05,
+              "Total Cost": 921251.06,
+              "Plan Rows": 1,
+              "Plan Width": 8,
+              "Output": [
+                "PARTIAL count(*)"
+              ],
+              "Plans": [
+                {
+                  "Node Type": "Seq Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": true,
+                  "Async Capable": false,
+                  "Relation Name": "legislative_votes",
+                  "Schema": "essentials",
+                  "Alias": "legislative_votes",
+                  "Startup Cost": 0,
+                  "Total Cost": 883980.04,
+                  "Plan Rows": 14908404,
+                  "Plan Width": 0,
+                  "Output": [
+                    "id",
+                    "politician_id",
+                    "bill_id",
+                    "session_id",
+                    "external_vote_id",
+                    "vote_question",
+                    "\"position\"",
+                    "vote_date",
+                    "result",
+                    "yea_count",
+                    "nay_count",
+                    "source",
+                    "roll_call_id",
+                    "name_as_printed",
+                    "worked_out",
+                    "confirmed_from"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "Query Identifier": -3621057271136582700
+  }
+]

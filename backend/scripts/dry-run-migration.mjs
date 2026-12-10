@@ -25,14 +25,31 @@
  *   node scripts/dry-run-migration.mjs migrations/1842_foo.sql --verify - <<'SQL'
  *     SELECT result, count(*) FROM essentials.race_candidates GROUP BY 1;
  *   SQL
+ *
+ * 🔴 READ GUARD (2026-12-10, after CA_0704 full-scanned legislative_votes four times, ~22 GB): every statement is
+ * EXPLAINed (never ANALYZEd) before it runs, and the run is REFUSED if a plan reads a whole big table. The connection
+ * also carries a 30 s statement_timeout. Flags, both optional:
+ *   --allow-big-table-read "<reason>"   run a refused statement anyway (printed and recorded in the output)
+ *   --statement-timeout 10min           change the timeout (30s default; 0 = none)
+ * What the plan check cannot see (DO blocks, reads inside functions): scripts/lib/big-table-plan-guard.mjs.
  */
 import 'dotenv/config';
 import { readFileSync } from 'node:fs';
 import { Pool } from 'pg';
 
 import { assertSingleTransaction, stripOwnTransaction } from './lib/migration-file-guards.mjs';
+import {
+  guardSummary, loadIndexLeads, parseGuardArgs, runGuardedSql, setStatementTimeout, timeoutHint,
+} from './lib/big-table-plan-guard.mjs';
 
-const argv = process.argv.slice(2);
+let guard;
+try {
+  guard = parseGuardArgs(process.argv.slice(2));
+} catch (err) {
+  console.error(err.message);
+  process.exit(2);
+}
+const argv = guard.rest;
 const vi = argv.indexOf('--verify');
 const verifyArg = vi === -1 ? null : argv[vi + 1];
 // Guard the vi === -1 case: without it, `vi + 1` is 0 and the migration path itself is filtered out.
@@ -64,26 +81,34 @@ const client = await pool.connect();
 client.on('notice', (n) => console.log(`  NOTICE: ${String(n.message).trim()}`));
 let failed = false;
 try {
+  // Session-level, on this connection only — never ALTER ROLE (Supabase internals run as postgres).
+  await setStatementTimeout(client, guard.statementTimeout);
+  const indexLeads = await loadIndexLeads(client);
   await client.query('BEGIN');
-  const res = await client.query(sql);
-  const counts = (Array.isArray(res) ? res : [res])
+  const run = await runGuardedSql(client, sql, { indexLeads, allowReason: guard.allowReason });
+  const counts = run.results
     .map((r, i) => (r.rowCount == null ? null : `stmt${i}:${r.command ?? '?'}=${r.rowCount}`))
     .filter(Boolean);
   console.log(`DRY RUN OK — ${file}`);
   if (counts.length) console.log(`  ${counts.join('  ')}`);
   console.log('  all assertions inside the migration passed against real data');
   if (verifySql) {
-    const v = await client.query(verifySql);
-    for (const r of Array.isArray(v) ? v : [v]) {
+    // The read-back goes through the same plan check: a verify query can full-scan a big table as easily.
+    const v = await runGuardedSql(client, verifySql, { indexLeads, allowReason: guard.allowReason, label: 'verify' });
+    for (const r of v.results) {
       if (!r.rows || !r.rows.length) continue;
       console.log('  VERIFY:');
       console.table(r.rows);
     }
+    console.log(guardSummary(v, guard.statementTimeout, guard.allowReason).replace('read guard:', 'read guard (verify):'));
   }
+  console.log(guardSummary(run, guard.statementTimeout, guard.allowReason));
 } catch (e) {
   failed = true;
   console.error(`DRY RUN FAILED — ${file}`);
   console.error(`  ${e.message}`);
+  const hint = timeoutHint(e, guard.statementTimeout);
+  if (hint) console.error(`  ${hint}`);
 } finally {
   await client.query('ROLLBACK');
   console.log('  ROLLED BACK — prod is unchanged.');

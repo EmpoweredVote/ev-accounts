@@ -1,0 +1,43 @@
+[
+  {
+    "Plan": {
+      "Node Type": "Aggregate",
+      "Strategy": "Plain",
+      "Partial Mode": "Simple",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Startup Cost": 732252.07,
+      "Total Cost": 732252.08,
+      "Plan Rows": 1,
+      "Plan Width": 8,
+      "Output": [
+        "count(*)"
+      ],
+      "Plans": [
+        {
+          "Node Type": "Index Only Scan",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Scan Direction": "Forward",
+          "Index Name": "idx_leg_vote",
+          "Relation Name": "legislative_votes",
+          "Schema": "essentials",
+          "Alias": "legislative_votes",
+          "Startup Cost": 0.56,
+          "Total Cost": 732250.4,
+          "Plan Rows": 669,
+          "Plan Width": 0,
+          "Output": [
+            "politician_id",
+            "bill_id",
+            "session_id",
+            "external_vote_id"
+          ],
+          "Index Cond": "((legislative_votes.bill_id = '3b7fbda6-b88c-4723-9889-3e9faef11013'::uuid) AND (legislative_votes.session_id IS NOT NULL))"
+        }
+      ]
+    },
+    "Query Identifier": 1873902826780192300
+  }
+]
