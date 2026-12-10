@@ -13,6 +13,7 @@
  * Spec: docs/superpowers/specs/2026-11-19-county-banner-sourcing-design.md
  */
 import type { CandidateFile } from './types.js';
+import { demotionReason } from './subject.js';
 
 /** How many options the operator sees at once. The rest stay retrievable. */
 export const PAGE_SIZE = 5;
@@ -150,11 +151,193 @@ export function selectSpread(ranked: CandidateFile[], n: number = PAGE_SIZE): Ca
   return picked.sort((a, b) => (order.get(a.title) ?? 0) - (order.get(b.title) ?? 0));
 }
 
+/**
+ * Commons' `Artist` field is HTML — `<a href="...">treegrow</a>` — so two files by one
+ * person compare as different strings until the markup is taken off.
+ */
+export function normaliseAuthor(author: string | null | undefined): string {
+  if (!author) return '';
+  return author
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&[a-z]+;|&#\d+;/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+/**
+ * A key that collapses re-uploads of ONE photograph.
+ *
+ * District of Columbia's top twenty held the same frame four times, as `03728-HDR`,
+ * `-Edit`, `-Edit-Edit` and `-Edit-Edit-Edit-Edit`, each with its own Flickr id.
+ *
+ * 🔴 A BARE TRAILING NUMBER IS NEVER STRIPPED. Only a PARENTHESISED one. `Interstate 5`
+ * and `Interstate 80` are different roads; `Loop 202 and US 60 Interchange (3)` and `(7)`
+ * are two frames of one junction.
+ */
+export function titleKey(title: string): string {
+  let t = title.replace(/^File:/i, '').replace(/\.[a-z0-9]{2,5}$/i, '');
+  let before = '';
+  while (before !== t) {
+    before = t;
+    t = t
+      .replace(/\s*\(\d{5,}\)\s*$/, '')
+      .replace(/\s*\(\d{1,3}\)\s*$/, '')
+      .replace(/(?:[-_ ]?Edit)+\s*$/i, '')
+      .replace(/\s*\((?:cropped|stitched|reconstructed)\)\s*$/i, '');
+  }
+  return t.replace(/[^a-z0-9]+/gi, ' ').trim().toLowerCase();
+}
+
+/**
+ * The page the operator sees: rank order, spread across the county, and across the people
+ * who took the photographs.
+ *
+ * 🔴🔴 ONE PHOTOGRAPHER CAN OWN A COUNTY. Jefferson County, Colorado had ten of its top
+ * twenty as classic cars, all by one uploader documenting the Golden Super Cruise. The
+ * distance rule could not help: car shows happen at different venues, so every one of them
+ * counted as "spread out".
+ *
+ * 🔴🔴 AND A STRICT RULE WOULD HAVE GUTTED THE COUNTRYSIDE. Measured across all 253 stored
+ * pools before this was written:
+ *
+ *   Indiana      median pool 25 files, median 5 distinct photographers
+ *   Nebraska     median pool 21 files, median 4 distinct photographers
+ *   88 of 253 counties (34.8%) hold FEWER THAN FIVE photographers in the whole pool
+ *   52 of 253 (20.6%) already had all five options from ONE person
+ *
+ *   against: Maricopa 482 photographers, Cook 737, District of Columbia 308.
+ *
+ * So uniqueness is a PREFERENCE THAT RELAXES, never a gate. The passes run in order and
+ * stop as soon as the page is full, so a metropolitan county never gets past pass 1 and a
+ * county with one photographer falls through to the last pass and still gets five options.
+ *
+ * 🔴 IT STILL NEVER SHIPS A SHORT PAGE, for the reason selectSpread gives: a thin page
+ * reads to the operator as "this county has little", which would be a lie told by a
+ * selection rule rather than a fact about the county.
+ */
+/**
+ * How many of a page's options one photographer may hold.
+ *
+ * 🔴🔴 THIS WAS 1, AND 1 WAS WRONG. A cap of one is not "variety", it is variety bought at any
+ * price: it takes EVERY option by an unused photographer before it will take a SECOND option
+ * from one already on the page, however much better that second option is. Measured on live
+ * pages within an hour of shipping it, twice:
+ *
+ *   Polk County, FL   `Davenport Hist Dist City Hall pano01` was dropped, and the page led
+ *                     instead with `Haines City Police FL - dodge Charger`. Both panoramas
+ *                     were by the same photographer; the cap kept one and threw the other out
+ *                     in favour of a police car by somebody new.
+ *   South Central CT  `Totoket Mountain RWA Vista Trail View West` was dropped the same way.
+ *
+ * So the cap is TWO, and the walk is in rank order: a photographer cannot own a page, and the
+ * second-best photograph in the county is no longer beaten by the fourth-best.
+ *
+ * ⚠ THIS DOES NOT WEAKEN THE CAR-SHOW FIX, which was never the cap's job. Jefferson County's
+ * ten cars are held back by Tier B DEMOTION (subject.ts) — they sort behind everything that is
+ * not an event, so the page fills with landscapes first and reaches a car only if nothing else
+ * is left. The cap handles ordinary repetition; demotion handles the series.
+ */
+export const MAX_PER_AUTHOR = 2;
+
+/**
+ * 🔴🔴 `avoid` IS WHAT THE OPERATOR HAS ALREADY TURNED DOWN, AND IGNORING IT MADE PAGE TWO
+ * REPEAT PAGE ONE.
+ *
+ * Measured by LOOKING AT THE FRAMES, 2026-12-09, on the first real second page ever built —
+ * Polk County, Florida. Page one offered `Legoland Florida 14`, which the operator rejected.
+ * Page two offered `Dragon's Den`: a food stall inside the same theme park, a few hundred
+ * metres away. Nothing stopped it. Every diversity rule here — distance, photographer,
+ * near-duplicate title — compares a candidate only against the OTHER FOUR ON ITS OWN PAGE.
+ * Across pages they were blind, so "find five more that are different" quietly meant
+ * "different from each other", not different from what was refused.
+ *
+ * So the rejected files are seeded into all three rules: their photographers count against
+ * the cap, their title keys are taken, and a new option must be `sep` away from them as well
+ * as from its page-mates.
+ *
+ * 🟢 AND IT CANNOT STARVE A COUNTY, because the relax ladder below is unchanged. A county
+ * whose photographs all sit in one town falls through to pass 2; one with a single
+ * photographer falls through to pass 3; and pass 4 still fills from rank order. `avoid` makes
+ * the FIRST pass stricter, never the last one.
+ */
+export function selectDiverse(
+  ranked: CandidateFile[],
+  n: number = PAGE_SIZE,
+  avoid: CandidateFile[] = [],
+): CandidateFile[] {
+  if (ranked.length <= n) return [...ranked];
+  // ⚠ The separation is scaled to where the county's photographs ACTUALLY LIE, so the
+  // rejected ones belong in that measurement too — they are part of the same corpus.
+  const sep = spreadKmFor([...ranked, ...avoid]);
+  const picked: CandidateFile[] = [];
+  const authors = new Map<string, number>();
+  const keys = new Set<string>();
+  for (const a of avoid) {
+    const who = normaliseAuthor(a.author);
+    authors.set(who, (authors.get(who) ?? 0) + 1);
+    keys.add(titleKey(a.title));
+  }
+  const avoidPlaced = avoid.filter(placed);
+
+  const take = (f: CandidateFile) => {
+    picked.push(f);
+    const a = normaliseAuthor(f.author);
+    authors.set(a, (authors.get(a) ?? 0) + 1);
+    keys.add(titleKey(f.title));
+  };
+  const farEnough = (f: CandidateFile) =>
+    !placed(f) ? false : picked.filter(placed).every((p) => haversineKm(f, p) >= sep)
+      && avoidPlaced.every((p) => haversineKm(f, p) >= sep);
+  const fresh = (f: CandidateFile) => !keys.has(titleKey(f.title));
+  const underCap = (f: CandidateFile) => (authors.get(normaliseAuthor(f.author)) ?? 0) < MAX_PER_AUTHOR;
+  const unpicked = () => ranked.filter((f) => !picked.includes(f));
+
+  // Pass 1 — under the photographer's cap, a different photograph, somewhere else in the county.
+  for (const f of unpicked()) {
+    if (picked.length >= n) break;
+    if (underCap(f) && fresh(f) && farEnough(f)) take(f);
+  }
+  // Pass 2 — drop the distance rule first. A small county may have nowhere else to be.
+  for (const f of unpicked()) {
+    if (picked.length >= n) break;
+    if (underCap(f) && fresh(f)) take(f);
+  }
+  // Pass 3 — drop the photographer rule. 88 counties cannot satisfy it at all.
+  for (const f of unpicked()) {
+    if (picked.length >= n) break;
+    if (fresh(f) && farEnough(f)) take(f);
+  }
+  for (const f of unpicked()) {
+    if (picked.length >= n) break;
+    if (fresh(f)) take(f);
+  }
+  // Pass 4 — rank order, so the page is never short. Near-duplicates are only reached here.
+  for (const f of unpicked()) {
+    if (picked.length >= n) break;
+    take(f);
+  }
+
+  const order = new Map(ranked.map((f, i) => [f.title, i]));
+  return picked.sort((a, b) => (order.get(a.title) ?? 0) - (order.get(b.title) ?? 0));
+}
+
 export function rankCandidates(files: CandidateFile[]): CandidateFile[] {
   return [...files].sort((a, b) => {
     // 1. Can the operator reframe it at all?
     const adequate = Number(slack(b) >= MIN_SLACK) - Number(slack(a) >= MIN_SLACK);
     if (adequate !== 0) return adequate;
+    // 1b. Among equally croppable options, anything whose own title says it is an event, a
+    //     chain store or a building site goes behind everything else. It is NOT removed —
+    //     see subject.ts, Tier B — so a county whose only photographs are shopfronts still
+    //     gets a full page.
+    //
+    //     🔴 DELIBERATELY BELOW THE SLACK KEY, NOT ABOVE IT. Slack is about whether the
+    //     operator can move the crop at all; an uncroppable landscape is not a better
+    //     offer than a croppable high street. Demotion orders what is usable, it does not
+    //     promote what is not.
+    const demoted = Number(demotionReason(a.title) !== null) - Number(demotionReason(b.title) !== null);
+    if (demoted !== 0) return demoted;
     // 2. Among those, the closest to the banner's own shape -- which puts an ordinary
     //    landscape above an ordinary portrait instead of below it.
     const d = shapeDistance(a) - shapeDistance(b);
