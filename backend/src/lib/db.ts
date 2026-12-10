@@ -1,6 +1,10 @@
 import { type ClientBase } from 'pg';
 import { env } from './env.js';
 import { SessionPoolerPool } from './sessionPoolerPool.js';
+import { sessionStatementTimeoutSql } from './dbSessionTimeout.js';
+
+// Opt-in only (unset on Render): DB_STATEMENT_TIMEOUT=30s for a script run by hand. See dbSessionTimeout.ts.
+const STATEMENT_TIMEOUT_SQL = sessionStatementTimeoutSql();
 
 // Session Pooler (pooler.supabase.com:5432) — sticky sessions, compatible with
 // pg.Pool BEGIN/COMMIT and SET search_path. Routes over IPv6 (no Render IPv4 add-on needed).
@@ -35,6 +39,13 @@ async function setSearchPath(client: ClientBase): Promise<void> {
     await client.query('SET search_path TO "$user", public, extensions');
   } catch (err) {
     console.error('[pool] failed to set search_path:', (err as Error).message);
+  }
+  if (STATEMENT_TIMEOUT_SQL) {
+    try {
+      await client.query(STATEMENT_TIMEOUT_SQL);
+    } catch (err) {
+      console.error('[pool] failed to set DB_STATEMENT_TIMEOUT:', (err as Error).message);
+    }
   }
 }
 

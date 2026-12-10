@@ -27,6 +27,11 @@
  *     Render, not Resend) reaches the admins. A pg_cron-triggered run had no such path —
  *     a throw became an HTTP 500 that only this check reads.
  *
+ *   - Disk reads (rule (l), big-table read guard 3, 2026-12-10): any query whose pg_stat_statements block-read count grew by
+ *     more than 1 GiB since the last daily check (src/lib/readVolume.ts, CA_0706). Today's counters are saved for
+ *     tomorrow only after the run ends cleanly (not in a JOB_HEALTH_STALE_OVERRIDE_MINUTES test run), so a run whose
+ *     email failed re-reports the same reads next day.
+ *
  * Proof-of-run signals come from the manifest in docs/JOB-API-SPLIT.md; keep RENDER_PROOFS in
  * step with it.
  */
@@ -34,6 +39,7 @@ import { pool } from './db.js';
 import { sendEmail } from './emailService.js';
 import { BURST_WINDOW_START_SQL } from './fecBurstResume.js';
 import { probeResendKey } from './resendKeyCheck.js';
+import { readVolumeProblems, runReadVolumeCheck, saveSnapshot } from './readVolume.js';
 import {
   evaluate,
   LEGISCAN_EMPTY_RUNS,
@@ -288,7 +294,27 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
   const resendKey = await probeResendKey();
   if (resendKey.state === 'unknown') console.warn(`[job-health] could not tell whether Resend accepts the key: ${resendKey.detail}`);
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, archiveGaps, archiveHeld, archiveCheckError, staleOverrideMinutes });
+  // Rule (l): disk reads per query since the last daily check. A failed read is reported as a problem, never skipped.
+  let readVolume: Awaited<ReturnType<typeof runReadVolumeCheck>> | null = null;
+  let readVolumeError: string | undefined;
+  try {
+    readVolume = await runReadVolumeCheck(pool);
+  } catch (err) {
+    readVolumeError = (err as Error).message;
+  }
+  const saveReadSnapshot = async () => {
+    if (!readVolume || staleOverrideMinutes !== undefined) return;
+    try {
+      await saveSnapshot(pool, readVolume.counters, now);
+    } catch (err) {
+      console.error(`[job-health] could not save the read-volume snapshot (tomorrow's window will be longer): ${(err as Error).message}`);
+    }
+  };
+
+  const problems = [
+    ...evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, archiveGaps, archiveHeld, archiveCheckError, staleOverrideMinutes }),
+    ...readVolumeProblems(readVolume ? { result: readVolume.result, texts: readVolume.texts } : { error: readVolumeError }),
+  ];
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +
@@ -299,11 +325,18 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
         ? ', dataset copies NOT checked'
         : `, dataset copies: ${archiveGaps.length} missing (${archiveGaps.filter((g) => g.held).length} held, ` +
           `${archiveBacklog(archiveGaps, now)} backlog), ${archiveHeld.length} in the hold`) +
+      (readVolume
+        ? `, read volume: ${readVolume.result.hits.length} quer${readVolume.result.hits.length === 1 ? 'y' : 'ies'} over 1 GiB ` +
+          `of ${readVolume.result.examined} (${readVolume.result.basis})`
+        : ', read volume NOT checked') +
       ` — ${problems.length} problem(s)`,
   );
   for (const line of lines) console.warn(`[job-health] ${line}`);
 
-  if (problems.length === 0) return { problems, lines, emailed: false };
+  if (problems.length === 0) {
+    await saveReadSnapshot();
+    return { problems, lines, emailed: false };
+  }
 
   // Comma-separated list. JOB_HEALTH_ALERT_TO wins; ADMIN_EMAIL is the fallback.
   const to = (process.env.JOB_HEALTH_ALERT_TO || process.env.ADMIN_EMAIL || '')
@@ -321,6 +354,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     throw new Error(`[job-health] ${problems.length} problem(s) found but the alert email was not sent:\n${lines.join('\n')}`);
   }
   console.info(`[job-health] alert emailed to ${to.join(', ')}`);
+  await saveReadSnapshot();
   return { problems, lines, emailed: true };
 }
 

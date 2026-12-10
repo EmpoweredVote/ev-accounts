@@ -103,6 +103,7 @@ number, write, dry-run or apply a migration.**
 - No `schema_migrations` table and no runner: each migration is applied once, by hand. Write it idempotent, end with a `DO $$ … $$` post-verify gate, and dry-run in `BEGIN; … ROLLBACK;` first.
 - 🔴 **A migration that overwrites a value records the old value in its own header.** 🔴 Without it, the claim behind the overwrite can never be checked again (`CA_0335` cost a full production clone).
 - 🔴🔴 **The dry-run and apply tools already exist** (`backend/scripts/dry-run-migration.mjs`, `apply-migration-file.mjs`). 🔴🔴 **One migration per file — never concatenate** (the dry run once committed the second one to prod).
+  - 🟢 **They refuse a statement whose plan reads a whole big table, and time out at 30 s** (CA_0704 full-scanned `legislative_votes` 4 times). ▶ Filter with a literal `session_id` list, never a subquery over a temp table. Override, recorded in the output: `--allow-big-table-read "<reason>"`; `--statement-timeout 10min`. ⚠ DO blocks are not plan-checked.
 - 🔴 **"Applied to prod" is not "on master".** Check the PR, not just the data.
 - 🔴 **`ev_api` cannot reach every schema** (`civic_spaces`): apply those through the Supabase MCP.
 - Renumbering drifts filenames, comment cross-references and numbers already written into prod data.
