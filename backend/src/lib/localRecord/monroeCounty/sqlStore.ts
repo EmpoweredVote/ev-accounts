@@ -4,8 +4,10 @@
 //   - bill     legislative_bills     external_id 'monroe-county-minutes:<date>:<item>', one per meeting and agenda item
 //   - roll call legislative_roll_calls city_scope 'county:18105', external_vote_id 'monroe-county-<date>-item-<i>-roll-call-NN'
 //   - votes    legislative_votes     one per member, source 'monroe-county-minutes'
-// Bills are not queued for topic tagging (recordTopics): whether county agenda items should be is an open question in
-// PR #2149.
+// A bill the write makes, or whose title or summary it changes, is queued for topic tagging (essentials.bill_topic_queue)
+// through the same queueBills Bloomington's writer uses (write.ts), so record-topics codes county items too (Chris,
+// 2026-12-10). An unchanged bill is not queued again.
+import { queueBills } from '../../recordTopics/sourceSubjects.js';
 import { recordException } from '../write.js';
 import { saveDocument, sha256Hex, type Queryable, type StorageLike } from '../store.js';
 import type { CountyRollCallWrite, CountyStore, StoredRollCall } from './run.js';
@@ -55,13 +57,17 @@ export function sqlCountyStore(
          ON CONFLICT (external_id, jurisdiction) DO UPDATE SET title = EXCLUDED.title, summary = EXCLUDED.summary
          WHERE (lb.title, lb.summary) IS DISTINCT FROM (EXCLUDED.title, EXCLUDED.summary)
          RETURNING id)
-       SELECT id FROM up
+       SELECT id, true AS topic_inputs_changed FROM up
        UNION ALL
-       SELECT id FROM essentials.legislative_bills WHERE external_id = $2 AND jurisdiction = $3
+       SELECT id, false AS topic_inputs_changed FROM essentials.legislative_bills
+        WHERE external_id = $2 AND jurisdiction = $3 AND NOT EXISTS (SELECT 1 FROM up)
        LIMIT 1`,
       [sessionId, b.externalId, scope, b.number, b.title, b.summary, COUNTY_SOURCE],
     );
-    return r.rows[0].id as string;
+    const id = r.rows[0].id as string;
+    // A row from the upsert means the bill is new, or its title or summary (what the topic classifier reads) changed.
+    if (r.rows[0].topic_inputs_changed) await queueBills(db, [id], 'minutes');
+    return id;
   }
 
   return {

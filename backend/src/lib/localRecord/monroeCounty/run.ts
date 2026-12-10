@@ -10,6 +10,7 @@ import { resolveName, sharedVariantsError, type NameFile, type TermSpan } from '
 import { sha256Hex } from '../store.js';
 import type { ExceptionCause, Position } from '../types.js';
 import { checkRollCall } from './check.js';
+import { motionLabel } from './labels.js';
 import { meetingsToRead, parseMinutesListing, type MeetingToRead } from './listing.js';
 import { parseCountyMinutes } from './minutes.js';
 import { detectTextLayer } from './textLayer.js';
@@ -52,8 +53,10 @@ export interface CountyVoteWrite {
 export interface CountyRollCallWrite {
   externalVoteId: string;
   meetingDate: string;
-  /** e.g. 'Roll call 01': the order of this roll call inside its agenda item. */
+  /** A short readable label made from the motion (labels.ts), e.g. 'Approve Resolution 2026-23B'. */
   question: string;
+  /** The motion sentence as printed, verbatim, for audit; null when the minutes print none before the roll call. */
+  motion: string | null;
   /** Position among the meeting's roll calls, from 0. */
   questionOrder: number;
   outcome: 'passed' | 'failed';
@@ -142,6 +145,15 @@ export function countyWrites(
   const writes: CountyRollCallWrite[] = [];
   const problems: { rc: CountyRollCall; cause: ExceptionCause; countyCause: string; detail: string }[] = [];
   const perItem = new Map<string, number>();
+  // One bill row per agenda item, so its summary is every motion sentence of the item, in order: the same text on
+  // every roll call of the item (a per-roll-call summary would rewrite the bill, and requeue it, on each write).
+  const itemMotions = new Map<string, string[]>();
+  for (const rc of parse.rollCalls) {
+    const item = rc.agendaItem ?? 'none';
+    const list = itemMotions.get(item) ?? [];
+    if (rc.motion && !list.includes(rc.motion.sentence)) list.push(rc.motion.sentence);
+    itemMotions.set(item, list);
+  }
   for (const rc of parse.rollCalls) {
     const item = rc.agendaItem ?? 'none';
     const k = (perItem.get(item) ?? 0) + 1;
@@ -177,7 +189,8 @@ export function countyWrites(
     writes.push({
       externalVoteId: `monroe-county-${date}-item-${slug(item)}-roll-call-${two(k)}`,
       meetingDate: date,
-      question: `Roll call ${two(k)}`,
+      question: motionLabel(rc.motion?.sentence ?? null, rc.agendaHeading),
+      motion: rc.motion?.sentence ?? null,
       questionOrder: rc.index,
       outcome: rc.result.outcome,
       tally: rc.result.tally,
@@ -186,7 +199,7 @@ export function countyWrites(
         externalId: `monroe-county-minutes:${date}:${item}`,
         number: `${date} item ${item}`,
         title: heading,
-        summary: rc.motion?.sentence ?? '',
+        summary: (itemMotions.get(item) ?? []).join('\n'),
         year: date.slice(0, 4),
       },
       votes,
@@ -336,8 +349,11 @@ export async function runCounty(
     const layer = detectTextLayer(text, pageCount);
     if (layer.status !== 'text') {
       report.status = 'needs_ocr';
-      await raise(COUNTY_CAUSE_STORED.needs_ocr, `${d} needs OCR`, {
-        countyCause: 'needs_ocr', url: m.url, signed: m.signed, pages: layer.pages, blankPages: layer.blankPages, sha256: saved.sha256,
+      // One record per scanned FILE: the subject is its sha256 and the detail holds nothing that can change while
+      // the bytes stay the same (no URL, no run id). So a scan already recorded is never new again, whatever link it
+      // is listed under, and only a new kind of problem fails the job. The URL is on the saved document row.
+      await raise(COUNTY_CAUSE_STORED.needs_ocr, `needs OCR ${saved.sha256}`, {
+        countyCause: 'needs_ocr', sha256: saved.sha256, meetingDate: d, pages: layer.pages, blankPages: layer.blankPages,
       });
       return;
     }

@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { NameFile, TermSpan } from '../names.js';
@@ -14,6 +15,7 @@ const TEXT: Record<string, string> = Object.fromEntries(
 );
 // The 15-page copier scan of 2026-08-25: pdftotext gives one form feed per page and nothing else.
 const SCAN = readFileSync(fx('2026-08-25-scanned.txt'), 'utf8');
+const SCAN_SHA = createHash('sha256').update(new TextEncoder().encode('%PDF-stub scan')).digest('hex');
 const urlOf = (date: string) => meetingsToRead(parseMinutesListing(PAGE).entries).meetings.find((m) => m.date === date)!.url;
 
 const KEYS = ['Crossley', 'Iversen', 'Deckard', 'Feitl', 'Hawk', 'Henry', 'Wiltz'];
@@ -76,6 +78,26 @@ describe('runCounty with the recording store', () => {
     expect(sixA.bill.title).toBe('HEALTH DEPARTMENT, Lori Kelley');
   });
 
+  it('each roll call is labelled from its motion, and the verbatim motion sentence is kept with the write', async () => {
+    const store = recordingStore();
+    await run(store, deps(), ['2026-07-14']);
+    const rc = [...store.rollCalls.values()].map((x) => x.rollCall);
+    const eightA = rc.find((x) => x.bill.number === '2026-07-14 item 8A')!;
+    expect(eightA.question).toBe('Approve Resolution 2026-23B');
+    expect(eightA.motion).toBe('Feitl moved to approve Resolution 2026-23B, Part 2 Approval of Tax Abatement for Scientia, LLC. Wiltz seconded.');
+    expect(rc.find((x) => x.bill.number === '2026-07-14 item 6A')!.question).toBe('Vote on Health Department');
+    expect(rc.filter((x) => /^Roll call/.test(x.question))).toEqual([]);
+  });
+
+  it('an agenda item with two roll calls gives one bill summary, holding both motions in order', async () => {
+    const store = recordingStore();
+    await run(store, deps(), ['2026-06-23']);
+    const nineZ = [...store.rollCalls.values()].map((x) => x.rollCall).filter((x) => x.bill.number === '2026-06-23 item 9Z');
+    expect(nineZ.map((x) => x.question)).toEqual(['Approve Resolution 2026-26', 'Approve Council Office request: additional appropriation of $47,123']);
+    expect(new Set(nineZ.map((x) => x.bill.summary)).size).toBe(1);
+    expect(nineZ[0].bill.summary.split('\n')).toEqual(nineZ.map((x) => x.motion));
+  });
+
   it('members out of the room get a row: absent when printed Not Present and not yet joined, not_voting after leaving', async () => {
     const store = recordingStore();
     await run(store, deps(), ['2026-05-12', '2026-07-28']);
@@ -96,11 +118,32 @@ describe('runCounty with the recording store', () => {
     const ex = [...store.exceptions.values()];
     expect(ex).toEqual([
       expect.objectContaining({
-        cause: 'unparsed_roll_call', subject: '2026-08-25 needs OCR',
-        detail: expect.objectContaining({ countyCause: 'needs_ocr', pages: 15, blankPages: 15, signed: false }),
+        cause: 'unparsed_roll_call', subject: `needs OCR ${SCAN_SHA}`,
+        detail: { countyCause: 'needs_ocr', sha256: SCAN_SHA, meetingDate: '2026-08-25', pages: 15, blankPages: 15 },
       }),
     ]);
     expect(r.exceptions).toEqual({ unparsed_roll_call: 1 });
+  });
+
+  it('a scan is recorded once per file (sha256): the same file under a new link raises nothing new', async () => {
+    const store = recordingStore();
+    await run(store, deps(), ['2026-08-25']);
+    const moved = 'https://monroecounty99.sharepoint.com/:b:/s/Council/moved-copy-of-2026-08-25';
+    const page2 = PAGE.replace(urlOf('2026-08-25'), moved);
+    const r2 = await run(store, deps({ fetchListing: async () => page2 }, { [moved]: 'scan' }), ['2026-08-25'], NOW, 'run-2');
+    expect(r2.meetings[0]).toMatchObject({ status: 'needs_ocr', url: moved });
+    expect(r2.exceptions).toEqual({});
+    expect([...store.exceptions.values()]).toHaveLength(1);
+  });
+
+  it('a different scanned file is a new record, even for the same meeting date', async () => {
+    const store = recordingStore();
+    await run(store, deps(), ['2026-08-25']);
+    const other = 'https://monroecounty99.sharepoint.com/:b:/s/Council/rescan-of-2026-08-25';
+    const page2 = PAGE.replace(urlOf('2026-08-25'), other);
+    const r2 = await run(store, deps({ fetchListing: async () => page2 }, { [other]: 'scan-rescan' }), ['2026-08-25'], NOW, 'run-2');
+    expect(r2.exceptions).toEqual({ unparsed_roll_call: 1 });
+    expect([...store.exceptions.values()]).toHaveLength(2);
   });
 
   it('control: a scan whose page count is lost (text "" and 0 pages) is still not read as "no votes"', async () => {
