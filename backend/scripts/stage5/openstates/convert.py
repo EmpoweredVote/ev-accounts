@@ -264,7 +264,8 @@ DUMP_EVENTS = {eid: (e, list(vsrc.get(eid, [])), list(pvotes.get(eid, []))) for 
 #    archive page); the texts (/session2018/bills/..., /sessions/session2024/bills/...) are read from the data host,
 #    data.capitol.hawaii.gov/sessions/session<year>/bills/<file>, as Open States already gives them for 2025-2026: the
 #    main host answers bots 403 (runner, 2026-11-21: read the data host).
-SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": re.compile(r"/mtgvotes\.jsp"), "https": True},
+SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": re.compile(r"/mtgvotes\.jsp"), "https": True,
+                    "member_list_votes": True, "ut_labels": True, "committee_whole_list": True},
              "OH": {"committee": re.compile(r"/cmtevotes/?$"), "committee_motion": re.compile(r"^Reported\b"), "oh_votes_page": True,
                     "oh_text_v2": True, "record_replaces_dump": True},
              "SD": {"https": True, "sd_vote_page": True, "record_replaces_dump": True, "sd_record_is_the_floor": True,
@@ -942,9 +943,10 @@ def sd_lead_row(bid):
 
 
 def official_list_person(sid, ch, label):
-    """(person id, rule, key) a legislature's member list links this printed label to, or None. `key` is what the "no
-    shared person" rule compares: the printed label in South Dakota, the label's family name in the states below
-    ("Rhoads" and "K. Rhoads" are one member printed two ways, not two labels)."""
+    """(person id, rule, key[, "seat"]) a legislature's member list links this printed label to, or None. `key` is what the
+    "no shared person" rule compares: the printed label in South Dakota, the label's family name in the states below
+    ("Rhoads" and "K. Rhoads" are one member printed two ways, not two labels). A fourth item, "seat", says the Open States
+    person was found by the row's seat, not its names (Utah)."""
     if RULES.get("member_list_votes"):
         return member_list_person(sid, ch, label)
     got = sd_official_list_person(sid, ch, label)
@@ -1279,9 +1281,49 @@ def tn_list_rows(body, url, ch):
     return out
 
 
+# Utah (ADR 0010 § 5, added 2026-12-10, 4x UT no-person-id follow-up). The dump gives no person id to any Utah voter of
+# 2017-2020 (and to some of 2021-2024) and prints each as the roll calls print them: a family name and initials ("Kennedy,
+# M.", "Buxton, D. G.", "Maloy, A.C.", "Strong M.A.", "Kyle, J"), once with a given name ("King, Brian S."). The Legislature
+# lists each year's members, both chambers on one page: le.utah.gov/asp/roster/roster.asp?year=<year> ("Family, Given M.",
+# Representative / Senator, party, district; robots.txt allows it). A session reads its year's list (2018S2: 2018). The
+# list holds everyone who sat that year (a mid-year successor beside the member replaced), except members seated late in
+# the year (2018S2 "Judkins, M.", 2019S1 "Christiansen, S."): they fit no row and link no one. A floor vote reads the
+# roll call's chamber (its address: house=H / house=S); a committee vote (mtgvotes.jsp), which the dump files under the
+# bill's chamber, reads the whole list ("committee_whole_list"). The given name the list prints after an initial ("A. Cory"
+# Maloy, "V. Lowry" Snow) is also a name the Open States person may carry ("ut_labels").
+UT_ROW = re.compile(r'<tr><th scope="row" class="rowheader">([^<]*)</th><td>([^<]*)</td><td>([^<]*)</td><td>([^<]*)</td></tr>', re.I)
+
+
+def ut_list_urls(ident):
+    y = _year_of(ident) if re.fullmatch(r"20\d{2}(?:S\d[HS]?)?", ident or "") else None
+    return [(f"https://le.utah.gov/asp/roster/roster.asp?year={y}", None)] if y else []
+
+
+def ut_list_rows(body, url, ch):
+    y = re.search(r"year=(20\d{2})$", url).group(1)
+    head = re.search(r'<h2 id="year-heading">\s*(\d{4}) Legislators\s*</h2>', body)
+    chosen = re.search(r"<option\s+selected\s+value\s*=\s*(\d{4})\b", body, re.I)
+    if not head or not chosen or head.group(1) != y or chosen.group(1) != y:
+        sys.exit(f"{url}: the member list is of {head.group(1) if head else 'no year'}, not {y}")
+    out, skipped = [], 0
+    for name, title, _party, d in UT_ROW.findall(body):
+        if _text(name) == "Citizen Initiative":   # 2018: the sponsor of the year's initiative bills, "District 99"; no member
+            skipped += 1
+            continue
+        sp = split_printed(name)
+        if not sp or title.strip() not in ("Representative", "Senator") or not re.fullmatch(r"\d{1,2}", d.strip()):
+            sys.exit(f"{url}: a member row the reader cannot read: {_text(name)!r} {title!r} {d!r}")
+        out.append({"family": sp[0], "given": sp[1], "known": sp[2], "chamber": "H" if title.strip() == "Representative" else "S",
+                    "district": district_key(d.strip())})
+    seen = len(re.findall(r'<th scope="row"', body))
+    if not out or len(out) + skipped != seen:
+        sys.exit(f"{url}: {len(out)} member rows read of {seen}: a member row the reader cannot read")
+    return out
+
+
 MEMBER_LISTS = {"CO": (co_list_urls, co_list_rows), "HI": (hi_list_urls, hi_list_rows), "MN": (mn_list_urls, mn_list_rows),
                 "OR": (or_list_urls, or_list_rows), "ND": (nd_list_urls, nd_list_rows), "ID": (id_list_urls, id_list_rows),
-                "TN": (tn_list_urls, tn_list_rows)}
+                "TN": (tn_list_urls, tn_list_rows), "UT": (ut_list_urls, ut_list_rows)}
 MEMBER_LIST_ROWS = {}   # session id -> the rows of every list of the session, or None when one is not on disk
 
 
@@ -1330,16 +1372,28 @@ def initials_fit(r, ini):
     return True
 
 
+UT_GIVEN_LABEL = re.compile(r"^([^,.]+),\s*([A-Z][a-z]+)((?:\s+[A-Z]\.?)*)$")   # Utah "King, Brian S."
+UT_BARE_INITIAL = re.compile(r"^([^,.]+),\s*([A-Z])$")                            # Utah "Kyle, J"
+
+
 def member_list_person(sid, ch, label):
-    """(person id, "surname" | "surname_initials", family-name key) the member list links this label to, or None. See above."""
+    """(person id, "surname" | "surname_initials" | "surname_given" | ..., family-name key) the member list links this label
+    to, or None. See above."""
     rows_ = member_list_rows(sid)
-    if rows_ and RULES.get("or_full_names"):   # Oregon: the label is the member's full name (see or_list_rows)
+    ut_given = UT_GIVEN_LABEL.match((label or "").strip()) if RULES.get("ut_labels") else None
+    if rows_ and ut_given:   # Utah: the family name, the given name the list prints first, and any initials after it
+        fam, ini, rule = ut_given.group(1).strip(), re.findall(r"[A-Z]", ut_given.group(3)), "surname_given"
+        in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]
+        fit = [r for r in in_ch if norm(r["family"]) == norm(fam) and r["given"] and norm(r["given"][0]) == norm(ut_given.group(2))
+               and initials_fit({**r, "given": r["given"][1:], "known": []}, ini)]
+    elif rows_ and RULES.get("or_full_names"):   # Oregon: the label is the member's full name (see or_list_rows)
         fam, ini, rule = label, [], "full_name"
         in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]
         fit = [r for r in in_ch if norm(label) and norm(r["full"]) == norm(label)]
     else:
         spk = TN_SPEAKER_LABEL.match((label or "").strip()) if RULES.get("tn_speaker") else None
-        nm = label_name(spk.group(1) if spk else label) if rows_ else None
+        bare = UT_BARE_INITIAL.match((label or "").strip()) if RULES.get("ut_labels") else None
+        nm = label_name(spk.group(1) if spk else f"{bare.group(1)}, {bare.group(2)}." if bare else label) if rows_ else None
         if not nm:
             return None
         fam, ini = nm
@@ -1352,6 +1406,8 @@ def member_list_person(sid, ch, label):
         return None
     r = fit[0]
     firsts = {norm(r["given"][0]), norm(" ".join(r["given"]))} | {norm(k) for k in r["known"]}
+    if RULES.get("ut_labels"):   # Utah: "Maloy, A. Cory": the given name after the initial
+        firsts |= {norm(g) for g in r["given"][1:] if len(norm(g)) > 1}
     who = []
     for p, x in persons.items():
         given = (x["given_name"] or x["name"].split()[0]).strip()
@@ -1359,6 +1415,20 @@ def member_list_person(sid, ch, label):
             continue
         if r["district"] in {district_key(posts[m_["post_id"]]["label"]) for m_ in memberships.get(p, []) if m_["post_id"] in posts}:
             who.append(p)
+    if not who and RULES.get("ut_labels") and r["chamber"]:
+        # Utah: Open States often stores the name a member goes by ("Mike Kennedy", "Gregg Buxton") where the list prints the
+        # legal one ("Kennedy, Michael S.", "Buxton, David G."). When no person fits by name, the seat decides: exactly one
+        # person of the family name holds a membership in the row's chamber and district during the list's year, and that
+        # person's given name starts with an initial of the row's given names. Two records for one member still refuse.
+        y = str(_year_of(sessions[sid]["identifier"]))
+        inits = {norm(g)[:1] for g in r["given"] + r["known"] if norm(g)}
+        seat_ = [p for p, x in persons.items()
+                 if norm(x["family_name"] or x["name"].split()[-1]) == norm(r["family"])
+                 and norm(x["given_name"] or x["name"].split()[0])[:1] in inits
+                 and any(m_["post_id"] in posts and district_key(posts[m_["post_id"]]["label"]) == r["district"]
+                         and chamber_of(m_["organization_id"]) == r["chamber"]
+                         and (m_["start_date"] or "0000")[:4] <= y <= (m_["end_date"] or "9999")[:4] for m_ in memberships.get(p, []))]
+        return (seat_[0], rule, norm(fam), "seat") if len(seat_) == 1 else None
     return (who[0], rule, norm(fam)) if len(who) == 1 else None
 
 
@@ -1801,13 +1871,14 @@ if a.override_routes:
                 n[("votes", how)] += 1
             if not v["voter_id"]:
                 no_id_sessions.add(sid)
-                got = official_list_person(sid, ch, v["voter_name"])
+                # Utah: a committee vote is filed under the bill's chamber, not the committee's: the whole list is read
+                got = official_list_person(sid, None if RULES.get("committee_whole_list") and not vote else ch, v["voter_name"])
                 if got:
                     ident = sessions[sid]["identifier"]
-                    by_list.append((v["id"], ident, ch, v["voter_name"], got[0], got[1]))
+                    by_list.append((v["id"], ident, ch, v["voter_name"], got[0], got[1], got[3] if len(got) > 3 else None))
                     list_people[(ident, got[0])].add(got[2])
     disagree, agree = collections.Counter(), 0
-    for vid, ident, ch, label, pid, rule in by_list:
+    for vid, ident, ch, label, pid, rule, person_by in by_list:
         if len(list_people[(ident, pid)]) > 1:
             n[("votes", "official_list refused: two labels give one person")] += 1
             continue
@@ -1817,7 +1888,8 @@ if a.override_routes:
             else:
                 agree += 1
             continue
-        out["votes"][vid] = {"session": ident, "from": None, "to": pid, "by": "official_list", "rule": rule}
+        out["votes"][vid] = {"session": ident, "from": None, "to": pid, "by": "official_list", "rule": rule,
+                             **({"person_by": person_by} if person_by else {})}
         n[("votes", "official_list")] += 1
     if by_list:
         print(f"  official list agrees with name_overrides.json on {agree} vote(s), disagrees on {sum(disagree.values())}", flush=True)
@@ -1836,7 +1908,7 @@ if a.override_routes:
                 if v["voter_id"]:
                     own[v["voter_name"]][v["voter_id"]].add(sessions[events[eid]["legislative_session_id"]]["identifier"])
         shown = set()
-        for vid, ident, ch, label, pid, rule in by_list:
+        for vid, ident, ch, label, pid, rule, _ in by_list:
             if out["votes"].get(vid, {}).get("by") != "official_list" or (ident, label) in shown:
                 continue
             shown.add((ident, label))
