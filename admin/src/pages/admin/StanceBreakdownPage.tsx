@@ -142,7 +142,7 @@ function ExpandedDetail({ topic, cohort }: { topic: TopicBreakdown; cohort: Coho
   const max = Math.max(...rows.map((r) => r[cohort]), 1);
   return (
     <div className="border-t border-gray-100 px-4 py-3 dark:border-gray-800">
-      <div className="mb-1 flex items-center gap-3 text-[10px] font-medium uppercase tracking-wide text-gray-400 dark:text-gray-500">
+      <div className="mb-1 flex items-center gap-3 text-[10px] font-medium uppercase tracking-wide text-gray-500 dark:text-gray-400">
         <span className="w-10 shrink-0" />
         <span className="flex-1" />
         <span className="w-24 shrink-0 text-right">{cohort === 'users' ? 'users' : 'politicians'}</span>
@@ -214,7 +214,7 @@ function TopicRow({
         className="flex w-full items-center gap-3 rounded-lg px-4 py-2.5 text-left hover:bg-gray-50 dark:hover:bg-gray-800/60"
       >
         <span
-          className={`shrink-0 text-gray-400 transition-transform dark:text-gray-500 ${expanded ? 'rotate-90' : ''}`}
+          className={`shrink-0 text-gray-500 dark:text-gray-400 transition-transform ${expanded ? 'rotate-90' : ''}`}
         >
           ▸
         </span>
@@ -313,7 +313,7 @@ export function StanceBreakdownPage() {
       aria-pressed={cohort === value}
       className={`px-3 py-1.5 text-sm font-medium ${
         cohort === value
-          ? 'bg-ev-blue text-white'
+          ? 'bg-ev-blue-strong text-white'
           : 'bg-white text-gray-600 hover:bg-gray-50 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700'
       }`}
     >
@@ -333,7 +333,7 @@ export function StanceBreakdownPage() {
         both cohorts.
       </p>
 
-      {error && <p className="mb-4 text-ev-red">{error}</p>}
+      {error && <p className="mb-4 text-red-700 dark:text-ev-red">{error}</p>}
       {!report && !error && <p className="text-gray-600 dark:text-gray-300">Loading…</p>}
 
       {report && (
@@ -387,7 +387,7 @@ export function StanceBreakdownPage() {
             <button
               type="button"
               onClick={toggleAll}
-              className="text-sm text-ev-blue hover:underline"
+              className="text-sm text-blue-700 dark:text-blue-400 hover:underline"
             >
               {allVisibleExpanded ? 'Collapse all' : 'Expand all'}
             </button>

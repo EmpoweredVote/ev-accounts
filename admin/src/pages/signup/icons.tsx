@@ -23,7 +23,7 @@ export function TwoOfFour() {
   return (
     <span aria-hidden="true" className="inline-flex gap-1">
       {[true, true, false, false].map((on, i) => (
-        <span key={i} className={`inline-flex h-5 w-5 items-center justify-center rounded-full ${on ? 'bg-ev-teal text-white' : 'bg-gray-200 text-gray-400 dark:bg-gray-700 dark:text-gray-500'}`}>
+        <span key={i} className={`inline-flex h-5 w-5 items-center justify-center rounded-full ${on ? 'bg-ev-teal text-white' : 'bg-gray-200 text-gray-600 dark:bg-gray-700 dark:text-gray-300'}`}>
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" className="h-3 w-3">
             <path d={ICON.person} />
           </svg>

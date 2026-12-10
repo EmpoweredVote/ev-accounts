@@ -1,26 +1,42 @@
 /**
  * CLI: build the candidate set for one state.
  *
- *   npm run banners:candidates --prefix backend -- NE [outDir]
+ *   npm run banners:candidates --prefix backend -- NE [outDir] [--only 31047,31121]
  *
  * Resumable. Re-running picks up only counties left unswept by an earlier run.
+ *
+ * `--only` narrows that further to the geoids given. Use it to re-run a county without
+ * dragging an expensive neighbour along — never by hand-editing `swept`, which is the
+ * field that keeps "found nothing" honest about being different from "never looked".
  */
 import 'dotenv/config';
 import path from 'node:path';
 import pg from 'pg';
 import { buildStateCandidates } from './build-state-candidates.js';
 
-const [, , stateArg, outArg] = process.argv;
+const argv = process.argv.slice(2);
+const onlyIdx = argv.findIndex((a) => a === '--only');
+const only = onlyIdx >= 0
+  ? (argv[onlyIdx + 1] ?? '').split(',').map((s) => s.trim()).filter(Boolean)
+  : undefined;
+if (onlyIdx >= 0 && (!only || only.length === 0)) {
+  process.stderr.write('--only needs a comma-separated list of geoids, e.g. --only 06001,06059\n');
+  process.exit(2);
+}
+const positional = onlyIdx >= 0 ? [...argv.slice(0, onlyIdx), ...argv.slice(onlyIdx + 2)] : argv;
+const [stateArg, outArg] = positional;
 if (!stateArg) {
-  process.stderr.write('usage: banners:candidates <STATE_USPS> [outDir]\n');
+  process.stderr.write('usage: banners:candidates <STATE_USPS> [outDir] [--only <geoid,geoid>]\n');
   process.exit(2);
 }
 const outDir = outArg ?? path.join('data', 'county-banners', stateArg.toUpperCase());
 
 const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 try {
+  if (only) process.stdout.write(`restricted to ${only.length} county/counties: ${only.join(', ')}\n`);
   const rows = await buildStateCandidates(stateArg, outDir, {
     query: async (sql, params) => (await pool.query(sql, params as unknown[])).rows,
+    only,
   });
   const swept = rows.filter((r) => r.swept).length;
   const withCandidates = rows.filter((r) => r.candidates.length > 0).length;

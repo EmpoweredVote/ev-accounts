@@ -73,6 +73,26 @@ describe('recordDecision', () => {
     }, 'tester', db)).rejects.toThrow(/blank/i);
   });
 
+  it('refuses an exhausted county that names a candidate', async () => {
+    // 🔴 The same blank ruling, for the status that CLOSES the task (CC_0602). There is no
+    // "nothing here works, and here is what we chose".
+    const db = fakeDb([geometryCandidate, savedRow]);
+    await expect(recordDecision('10001', {
+      status: 'exhausted', chosenTitle: 'File:A.jpg',
+      verticalAnchor: null, focus: null, captionSighted: false,
+    }, 'tester', db)).rejects.toThrow(/blank/i);
+  });
+
+  it('accepts an exhausted county that ships blank', async () => {
+    // ⚠ The positive half. Without it the test above would pass against a service that refused
+    // EVERY exhausted decision, which is a different bug with the same green tick.
+    const db = fakeDb([savedRow]);
+    await expect(recordDecision('10001', {
+      status: 'exhausted', chosenTitle: null,
+      verticalAnchor: null, focus: null, captionSighted: false,
+    }, 'tester', db)).resolves.toBeDefined();
+  });
+
   it('refuses a vertical anchor outside 0..1', async () => {
     const db = fakeDb([geometryCandidate, savedRow]);
     await expect(recordDecision('10001', { ...KEEP, verticalAnchor: 1.4 }, 'tester', db))
@@ -134,9 +154,9 @@ describe('reads', () => {
   });
 
   it('listStates counts each status separately', async () => {
-    const db = fakeDb([[{ state_usps: 'DE', counties: '3', pending: '2', keep: '1', needs_another_look: '0' }]]);
+    const db = fakeDb([[{ state_usps: 'DE', counties: '4', pending: '2', keep: '1', needs_another_look: '0', exhausted: '1' }]]);
     const rows = await listStates(db);
-    expect(rows[0]).toEqual({ stateUsps: 'DE', counties: 3, pending: 2, keep: 1, needsAnotherLook: 0 });
+    expect(rows[0]).toEqual({ stateUsps: 'DE', counties: 4, pending: 2, keep: 1, needsAnotherLook: 0, exhausted: 1 });
   });
 
   it('getStateCounties returns camelCase rows carrying their candidates', async () => {

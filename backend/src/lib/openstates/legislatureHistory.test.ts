@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
-  acceptLabel, parseSettled, planLegislatureSession, readSupplementAndLabels, sha256File,
+  acceptLabel, committeeNotFloor, parseSettled, planLegislatureSession, readSupplementAndLabels, sha256File,
   type HolderVote, type LabelRow, type LabelsFile, type LegislaturePlanInput, type Supplement,
 } from './legislatureHistory.js';
 import { writeLegislatureVotes } from './billHistoryWrite.js';
@@ -126,12 +126,115 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
     expect(planLegislatureSession(i).gate.findings.map((f) => f.kind)).toEqual(['totals_differ']);
   });
 
+  it('a pair-only roll call (AK: a motion to adjourn the holder files under a bill) pairs and is compared, and is never filled', () => {
+    const i = input();
+    // Paired: the holder's legiscan-9 is that roll call; it clears the near check for the fill #2 beside it.
+    i.supplement.bills['H 1'][0].pairOnly = true;
+    let p = planLegislatureSession(i);
+    expect(p.pairing.paired).toBe(1);
+    expect(p.gate).toMatchObject({ ok: true, compared: 3 });
+    expect(p.fill.rollCalls).toBe(1);
+    // Unpaired: counted, not filled (without the flag it would be filled).
+    const j = input();
+    j.supplement.bills['H 1'][1].pairOnly = true;
+    p = planLegislatureSession(j);
+    expect(p.fill).toMatchObject({ rollCalls: 0, votes: [], pairOnlyUnpaired: 1 });
+    expect(planLegislatureSession(input()).fill).toMatchObject({ rollCalls: 1, pairOnlyUnpaired: 0 });
+  });
+
+  it('AK: two roll calls with the same tally and members pair by their caption, not by id (CONTROL: MA keeps the id order)', () => {
+    // Two party-line amendment votes, same tally and members; the holder holds the second one only.
+    const twin = (state: string) => {
+      const i = input();
+      i.supplement.state = state;
+      i.source = `${state.toLowerCase()}-legislature`;
+      const [a] = i.supplement.bills['H 1'];
+      i.supplement.bills['H 1'] = [
+        { ...a, url: 'https://x/1', question: 'House: Second Reading Amendment No. 18' },
+        { ...a, url: 'https://x/2', question: 'House: Second Reading Amendment No. 24?' },
+      ];
+      i.holderVotes = i.holderVotes.map((v) => ({ ...v, voteQuestion: 'House: Second Reading Amendment No. 24' }));
+      return planLegislatureSession(i);
+    };
+    const ak = twin('AK');
+    expect(ak.gate.ok).toBe(true);
+    expect(ak.fill.listed.map((l) => l.rollCall)).toEqual(['ak-legislature:https://x/1']);
+    expect(twin('MA').fill.listed.map((l) => l.rollCall)).toEqual(['ma-legislature:https://x/2']);
+  });
+
   it('a fill near an unpaired holder roll call of the same bill and chamber stops the gate and is not filled', () => {
     const i = input();
     i.holderVotes.push(...['pol-a', 'pol-b', 'pol-c'].map((pid) => ({ ...i.holderVotes[0], politicianId: pid, externalVoteId: 'legiscan-11', voteDate: '2018-06-02', yeaCount: 9, nayCount: 0 })));
     const p = planLegislatureSession(i);
     expect(p.gate.findings.map((f) => [f.kind, f.holderRollCall])).toEqual([['near_unpaired_holder', 'legiscan-11']]);
     expect(p.fill.votes).toEqual([]);
+  });
+
+  it('CONTROL (SD double count): a holder copy with no chamber cannot pair, so it stops the gate instead of being filled again', () => {
+    // Open States rows read back from the database carry the motion ("Do Pass"), so their chamber is unknown.
+    const i = input();
+    i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Do Pass' }));
+    const p = planLegislatureSession(i);
+    expect(p.pairing.paired).toBe(0);
+    expect(p.gate.findings.map((f) => [f.kind, f.rollCall, f.holderRollCall])).toEqual([['near_unpaired_holder', 'ma-legislature:https://x/1.pdf', 'legiscan-9']]);
+    expect(p.gate.ok).toBe(false);
+    expect(p.fill.votes.map((v) => v.externalVoteId)).not.toContain('ma-legislature:https://x/1.pdf');
+  });
+
+  it('a committee roll call with no chamber is not a copy of a floor vote: it does not stop the gate (SD joint committees)', () => {
+    const i = input();
+    i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Committee: Do Pass', yeaCount: 5, nayCount: 0 }));
+    const p = planLegislatureSession(i);
+    expect(p.gate.findings).toEqual([]);
+  });
+
+  describe('a holder roll call with more voters than the chamber has seats is not a copy (TX 85th: LegiScan House questions name no chamber)', () => {
+    // TX 85R is held by LegiScan, loaded House-only; its House questions ("Read 3rd time RV#735") carry no chamber word, so
+    // every House roll call within 3 days of a Senate Journal vote on the same bill stopped the gate (92 of 2,539).
+    const tx = (yea: number, nay: number) => {
+      const i = input();
+      i.supplement = { ...i.supplement, state: 'TX', bills: { 'H 1': i.supplement.bills['H 1'].map((rc) => ({ ...rc, chamber: 'S' })) } };
+      i.source = 'tx-legislature';
+      i.labels = { ...i.labels, labels: i.labels.labels.map((l) => ({ ...l, chamber: 'S' })) };
+      i.holderVotes = ['pol-a', 'pol-b', 'pol-c'].map((pid) => ({ ...i.holderVotes[0], politicianId: pid, chamber: null, voteQuestion: 'Read 3rd time RV#735', voteDate: '2018-05-02', yeaCount: yea, nayCount: nay }));
+      return planLegislatureSession(i);
+    };
+    it('TX: a 145-0 roll call of unknown chamber is not near a Senate vote (31 seats)', () => {
+      expect(tx(145, 0).gate.findings).toEqual([]);
+      expect(tx(16, 125).gate.findings).toEqual([]);
+    });
+    it('CONTROL: one that fits the Senate still stops the gate', () => {
+      expect(tx(29, 2).gate.findings.map((f) => f.kind)).toContain('near_unpaired_holder');
+      expect(tx(31, 0).gate.findings.map((f) => f.kind)).toContain('near_unpaired_holder');
+    });
+    it('CONTROL: a state with no seat count is unchanged (MA, 145-0 of unknown chamber still stops)', () => {
+      const i = input();
+      i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Do Pass', voteDate: '2018-05-02', yeaCount: 145, nayCount: 0 }));
+      expect(planLegislatureSession(i).gate.findings.map((f) => f.kind)).toContain('near_unpaired_holder');
+    });
+  });
+
+  describe('a committee vote by size is not a copy of a floor vote (SD consent calendars, 2026-12-07)', () => {
+    // SD Vote/68609: a Senate consent calendar, 31-0, passing 11 bills; Open States has no consent-calendar roll
+    // call, only the bill's committee vote (5-0) a day earlier, which the size rule labels "Senate Committee: …".
+    it('SD: a committee roll call by size, against a floor-sized record vote, is a different vote', () => {
+      expect(committeeNotFloor('SD', 'Senate Committee: Do Pass', 31)).toBe(true);
+      expect(committeeNotFloor('SD', 'Committee: Do Pass', 69)).toBe(true);
+    });
+    it('CONTROL: a state with no size rule never says so', () => {
+      expect(committeeNotFloor('MA', 'Senate Committee: Do Pass', 31)).toBe(false);
+    });
+    it('CONTROL: SD never says so of a floor roll call, or of a committee-sized record vote', () => {
+      expect(committeeNotFloor('SD', 'Senate: Do Pass', 31)).toBe(false);
+      expect(committeeNotFloor('SD', 'Do Pass', 31)).toBe(false);
+      expect(committeeNotFloor('SD', 'Senate Committee: Do Pass', 20)).toBe(false);
+      expect(committeeNotFloor('SD', 'Committee of the Whole: Do Pass', 31)).toBe(false);
+    });
+    it('CA: an Assembly committee seats up to 40 by the rule, so only a bigger record vote is a different vote', () => {
+      expect(committeeNotFloor('CA', 'House Committee: Do pass.', 41)).toBe(true);
+      expect(committeeNotFloor('CA', 'House Committee: Do pass.', 32)).toBe(false);
+      expect(committeeNotFloor('CA', 'Senate Committee: Do pass.', 32)).toBe(false);
+    });
   });
 
   it('CONTROL: a label with no accepted link is skipped and counted, never loaded by name', () => {
@@ -162,6 +265,22 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
     const again = input();
     again.holderVotes.push(...first.fill.votes.map((v) => ({ politicianId: v.politicianId, externalVoteId: v.externalVoteId, position: v.position, voteDate: v.voteDate, yeaCount: v.yeaCount, nayCount: v.nayCount, voteQuestion: v.voteQuestion, billNumber: 'H1', chamber: 'lower' as const })));
     expect(planLegislatureSession(again).fill.votes).toEqual(first.fill.votes);
+  });
+
+  it('CONTROL (SD double count, 2026-12-07): a grown supplement keeps the id an earlier fill stored for the same bill and roll call', () => {
+    // First run: roll call 2 is listed under H 1 only, so its id has no "#bill". The supplement then grows: the same
+    // roll call (a consent calendar) is listed under H 2 too, which would rename H 1's copy "…/2.pdf#H1" and load it twice.
+    const first = planLegislatureSession(input());
+    const grown = input({ holderBills: [{ externalId: 'legiscan-77', number: 'H1', rowId: 'bill-row-1' }, { externalId: 'legiscan-78', number: 'H2', rowId: 'bill-row-2' }] });
+    grown.supplement.bills['H 2'] = [{ ...grown.supplement.bills['H 1'][1] }];
+    grown.holderVotes.push(...first.fill.votes.map((v) => ({ politicianId: v.politicianId, externalVoteId: v.externalVoteId, position: v.position, voteDate: v.voteDate, yeaCount: v.yeaCount, nayCount: v.nayCount, voteQuestion: v.voteQuestion, billNumber: 'H1', chamber: 'lower' as const })));
+    const ids = (bill: string) => [...new Set(planLegislatureSession(grown).fill.votes.filter((v) => v.billRowId === bill).map((v) => v.externalVoteId))];
+    expect(ids('bill-row-1')).toEqual(['ma-legislature:https://x/2.pdf']);
+    expect(ids('bill-row-2')).toEqual(['ma-legislature:https://x/2.pdf#H2']);
+    // and with no earlier fill, both copies carry the bill
+    const fresh = input({ holderBills: grown.holderBills });
+    fresh.supplement.bills['H 2'] = [{ ...fresh.supplement.bills['H 1'][1] }];
+    expect([...new Set(planLegislatureSession(fresh).fill.votes.map((v) => v.externalVoteId))].sort()).toEqual(['ma-legislature:https://x/2.pdf#H1', 'ma-legislature:https://x/2.pdf#H2']);
   });
 
   it('refuses a label the labels file does not hold, a tally the groups do not add up to, and a wrong source', () => {

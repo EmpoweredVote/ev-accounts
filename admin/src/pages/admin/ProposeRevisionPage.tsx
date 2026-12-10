@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
 import { apiFetch } from '../../lib/api';
+import { OPT_COLORS, optChipText } from '../../lib/optionColors';
 import { InlineDiff } from '../../components/wordDiffView';
 import {
   buildProposalPayload,
@@ -22,7 +23,6 @@ import {
  * editor does not offer it.
  */
 
-const OPT_COLORS = ['#2f6fb0', '#59B0C4', '#9ca3af', '#e0a63a', '#FF5740'];
 
 const CHANGE_CLASSES: { value: ChangeClass; label: string; hint: string }[] = [
   { value: 'editorial', label: 'Editorial', hint: 'Typos and formatting. Meaning untouched. No version bump.' },
@@ -153,7 +153,7 @@ export function ProposeRevisionPage() {
             {edited.rungs.map((text, i) => (
               <div key={i} className="grid grid-cols-[26px_1fr] gap-3">
                 <span
-                  className="mt-1.5 flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-gray-950"
+                  className={`mt-1.5 flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold ${optChipText(i + 1)}`}
                   style={{ background: OPT_COLORS[i] }}
                 >
                   {i + 1}
@@ -242,7 +242,7 @@ export function ProposeRevisionPage() {
           <button
             onClick={() => void submit()}
             disabled={busy}
-            className="rounded bg-ev-red px-4 py-2 font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50"
+            className="rounded bg-ev-red px-4 py-2 font-semibold text-ev-black transition-colors hover:opacity-90 disabled:opacity-50"
           >
             {busy ? 'Filing…' : 'File for review'}
           </button>

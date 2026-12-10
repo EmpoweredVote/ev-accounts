@@ -573,7 +573,173 @@
           "sha256": "bfa22c6da1b64f4da5e61fbe84d7eaa5df9caa24c39f98535162f56a6285db91"
         }
       }
+    },
+    {
+      "id": "504c38bf313c49467dbccc5faf45db168f85f6661092777a36b512744658c49c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0445.html",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-445-2025",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2025-02-26: yea (tally 57–14); census gate: none.",
+      "subjects": [
+        "5 p.m. Monday cure deadline for a voter without ID who cast a provisional ballot at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2025/bills/introduced/HB0445S02.pdf (Open States text id 90107367))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-445-2025.comm-sub.pdf",
+          "sha256": "da86fc3ddecb03954103c52c02d5e83f2fcd0a3a391e3fc3b6c07c06a43ca236"
+        }
+      }
+    },
+    {
+      "id": "71da668d7475e06d12503c186607d066be7edf18214f95e1fe102b02d4e6accc",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "House House/ concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ concurs with Senate amendment, 2026-03-05: yea (tally 51–16); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "86e44612f4c7147fa6edfb615b2549829c60dc37e2bf54cb2a6ab671883332ac",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0479.html",
+      "date": "2026-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-479-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-02: yea (tally 42–30); census gate: none.",
+      "subjects": [
+        "valid voter identification list narrowed (utility bill, bank statement removed)",
+        "ID shown to return a mail ballot at a drop box",
+        "provisional ballot and ID cure deadline of noon before canvass"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2026/bills/introduced/HB0479S03.pdf (Open States text id 90115695))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-479-2026.comm-sub.pdf",
+          "sha256": "4dff6c330541910800b743485deabbb0ba2e6044545f480271fd599739f5ca29"
+        }
+      }
+    },
+    {
+      "id": "cab089c90fe48ba23459dc6e33a92894d5206766fe59b945d64a23c5b663e0d3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-194-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-06: yea (tally 63–7); census gate: multi-subject.",
+      "subjects": [
+        "utility and bank statements struck from the two-document ID list",
+        "last four digits of an ID number on the mail-ballot envelope, plus signature check",
+        "copy of ID in the return envelope for voters not yet identified"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf (Open States text id 90116285))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-SB-194-2026.enrolled.pdf",
+          "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
+        }
+      }
+    },
+    {
+      "id": "0ef233aeb47ef9b8adba5c3a02531af01969de57fdb32fe64d3cee5f8078f9cb",
+      "kind": "own-words",
+      "url": "https://app.indigov.com/pub/outreach/fca30cfa-180f-4cb0-9cfd-509850c1e07e",
+      "date": "2026-01",
+      "date_precision": "month",
+      "passage": "Utahns deserve a government they can trust. We’re working to restore confidence through greater transparency, stronger election integrity, and accountability across all branches of government—so the people’s voice always comes first.",
+      "note": "Legislative-priorities newsletter sent in her name as a House member before the 2026 session. Mentions election integrity in general terms; names no ID or citizenship measure. Exact send date not shown on the page; it precedes the January 20 session start.",
+      "subjects": [
+        "election integrity in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:50:03.414Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to vote",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.votekoford.com (home page and issues path read; no text on the subject)",
+        "House member newsletter https://app.indigov.com/pub/outreach/fca30cfa-180f-4cb0-9cfd-509850c1e07e",
+        "https://www.sltrib.com/news/politics/2026/10/12/jill-koford-faces-cj-hernandez/ (confirms Senate District 5 race on the 2026 ballot; nothing on the subject)",
+        "web search on name plus voter ID and mail ballot (nothing in her own words)",
+        "not reviewed: https://ballotpedia.org/Jill_Koford",
+        "not reviewed: https://house.utleg.gov member page (fetch did not reach her page)"
+      ],
+      "found": 1,
+      "at": "2026-11-23T21:50:03.414Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  evaluate, FEC_COVERAGE_MIN_SHARE, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
+  archiveBacklog, evaluate, FEC_COVERAGE_MIN_SHARE, HOLD_CAP_BYTES, type ArchiveGap, type HeldDataset, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
 } from './jobHealthRules.js';
 
 const now = new Date('2026-10-26T13:00:00Z');
@@ -332,7 +332,7 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
     'name_rows:legiscan': 247,
     'name_rows:legistar': 5,
     'name_rows:onboard': 9,
-    bioguide_column_differs: 0,
+    skipped_votes_not_loaded: 0,
   };
   const examples = { people_two_ids_one_type: ['Mike Thompson (legiscan 21512, 24862)'] };
   const run = (finishedAt: Date, counts: Record<string, number> | null, ex: Record<string, string[]> = examples) =>
@@ -356,7 +356,7 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
     ['congress_no_bioguide', /sitting members of Congress with no bioguide id rose from 0 to 1/],
     ['name_rows:legiscan', /'legiscan' id rows made by name rose from 247 to 248/],
     ['name_rows:bioguide', /'bioguide' id rows made by name rose from 60 to 61/],
-    ['bioguide_column_differs', /bioguide_id column differs from the id map rose from 0 to 1/],
+    ['skipped_votes_not_loaded', /people newly linked whose skipped past votes have not loaded \(action: .*fill-on-add\.ts.*\) rose from 0 to 1/],
   ])('flags a rise in %s', (key, what) => {
     const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, [key]: standing[key] + 1 }), last] });
     expect(problems).toHaveLength(1);
@@ -380,8 +380,7 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
   });
 
   it('waits a week for the baseline of a count the earlier run did not have', () => {
-    const { bioguide_column_differs: _dropped, ...before } = standing;
-    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, bioguide_column_differs: 5 }), run(dec6, before)] })).toEqual([]);
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, a_count_added_later: 5 }), run(dec6, standing)] })).toEqual([]);
   });
 
   it('is silent with one run, no runs, or a run that logged no health', () => {
@@ -397,5 +396,72 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
       'sitting members of Congress with no bioguide id',
       'outside ids held by two people (the unique index uq_leg_id_map_type_value should refuse this)',
     ]);
+  });
+});
+
+describe('rule (k): dataset copies missing from the legiscan-datasets bucket (ops.legiscan_archive_gaps, CA_0576)', () => {
+  // now = 2026-10-26T13:00Z in this file, before the hold existed (HOLD_SINCE), so these tests use their own clock.
+  const now2 = new Date('2026-12-08T12:00:00Z');
+  const base2 = { ...base, now: now2 };
+  const gap = (over: Partial<ArchiveGap> = {}): ArchiveGap => ({
+    jurisdiction: 'federal', sessionId: 2199, hash: '3c8e5cb2cd0a', importedAt: new Date('2026-12-06T14:27:41Z'), held: false, ...over,
+  });
+  const heldRow = (over: Partial<HeldDataset> = {}): HeldDataset => ({
+    state: 'US', sessionId: 2199, hash: '3c8e5cb2cd0a', heldAt: new Date('2026-12-06T14:20:00Z'), attempts: 0,
+    lastError: '413: Payload too large', bytes: 66_000_000, ...over,
+  });
+
+  // A copy lost after the hold went live means the hold itself failed: that is the action.
+  const afterHold = new Date('2026-12-13T14:27:41Z');
+  const now3 = new Date('2026-12-14T13:00:00Z');
+
+  it('a copy lost after the hold went live raises exactly one problem, naming the dataset and the action', () => {
+    const problems = evaluate({ ...base2, now: now3, archiveGaps: [gap({ importedAt: afterHold })] });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].job).toBe('ev-jobs-legiscan (dataset copies)');
+    expect(problems[0].what).toMatch(/federal session 2199/);
+    expect(problems[0].what).toMatch(/hold did not keep it/);
+    expect(problems[0].since).toEqual(afterHold);
+  });
+
+  it('a copy lost before the hold existed (US 2199 on 2026-12-06) is backlog: nothing to do, so no email', () => {
+    expect(evaluate({ ...base2, archiveGaps: [gap()] })).toEqual([]);
+    expect(archiveBacklog([gap()], now2)).toBe(1);
+  });
+
+  it('no gaps and an empty hold raise none', () => {
+    expect(evaluate({ ...base2, archiveGaps: [], archiveHeld: [] })).toEqual([]);
+  });
+
+  it('a gap that is held and not yet retried raises none: the next run saves it', () => {
+    expect(evaluate({ ...base2, archiveGaps: [gap({ held: true })], archiveHeld: [heldRow()] })).toEqual([]);
+  });
+
+  it('a held dataset refused again on retry raises one problem with the reason', () => {
+    const problems = evaluate({ ...base2, archiveGaps: [gap({ held: true })], archiveHeld: [heldRow({ attempts: 2, lastError: '413: still too large' })] });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].what).toMatch(/US 2199/);
+    expect(problems[0].what).toMatch(/2 retries/);
+    expect(problems[0].what).toMatch(/still too large/);
+  });
+
+  it('a lost copy older than the alert window, or imported before saving began, is backlog: no problem, but counted', () => {
+    const old = gap({ importedAt: new Date('2026-12-13T14:00:00Z') }); // after the hold, but past the window below
+    const pre = gap({ sessionId: 2008, importedAt: new Date('2026-10-08T00:00:00Z') });
+    const later = new Date('2026-12-25T00:00:00Z');
+    expect(evaluate({ ...base2, now: later, archiveGaps: [old, pre] })).toEqual([]);
+    expect(archiveBacklog([old, pre, gap(), gap({ held: true })], later)).toBe(3);
+  });
+
+  it('a hold near its cap raises one problem', () => {
+    const problems = evaluate({ ...base2, archiveHeld: [heldRow({ bytes: Math.ceil(HOLD_CAP_BYTES * 0.8) })] });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].what).toMatch(/cap/);
+  });
+
+  it('a check that could not run is itself a problem, never a silent pass', () => {
+    const problems = evaluate({ ...base2, archiveCheckError: 'function ops.legiscan_archive_gaps() does not exist' });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].what).toMatch(/could not check/);
   });
 });

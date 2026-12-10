@@ -4,7 +4,7 @@
  * Any refusal rolls back everything, including merges.
  *
  * The duplicate-name rule mirrors on-the-record `duplicate_named_speakers` (src/review.py: names
- * normalized lower/strip; non_speaker/unidentified are placeholders, here already NULL names) plus
+ * normalized lower/strip; non_speaker/unidentified are placeholders, skipped by label) plus
  * the publish_meeting exemption for groups that were all resolved via the Congressional Record.
  */
 import { pool } from '../db.js';
@@ -13,7 +13,7 @@ import { applyMerge } from './merge.js';
 export interface ApproveOptions { publish: boolean; forceGate: boolean; actor: string }
 export type ApproveResult =
   | { ok: true; approvedLabels: string[]; mergesApplied: number; status: string; forcedGate: boolean; skippedMerges: string[]; unappliedLabels: string[] }
-  | { ok: false; code: 'GATE_BLOCKED'; verdict: string | null }
+  | { ok: false; code: 'GATE_BLOCKED'; verdict: string | null; unreviewedLabels: string[] }
   | { ok: false; code: 'DUPLICATE_NAMES'; groups: Record<string, string[]> };
 
 interface ReviewRow {
@@ -27,6 +27,10 @@ interface ReviewRow {
 
 // Names the pipeline gives unreviewed placeholder speakers (review.py); not identities, so never duplicates.
 const PLACEHOLDER_NAMES = new Set(['unidentified speaker', 'non-speaker']);
+
+/** The public name of a marked speaker: the same placeholders on-the-record's review.py writes
+ *  (mark_unidentified / mark_non_speaker). A NULL name makes the public page show the raw label. */
+const MARKED_NAME = { unidentified: 'Unidentified Speaker', non_speaker: 'Non-speaker' } as const;
 
 export async function approveMeeting(meetingId: string, opts: ApproveOptions): Promise<ApproveResult> {
   const client = await pool.connect();
@@ -97,9 +101,11 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
         unappliedLabels.push(r.label);
         continue;
       }
-      // A marked speaker (unidentified / non_speaker) carries no identity at all: name and links are NULL.
+      // A marked speaker (unidentified / non_speaker) carries no identity: links are NULL and the
+      // review row's name is NULL. The speaker and its segments get the placeholder name.
       const marked = r.speaker_status !== null;
       const name = marked ? null : r.display_name;
+      const publicName = r.speaker_status !== null ? MARKED_NAME[r.speaker_status] : name;
       const politicianId = marked ? null : r.politician_id;
       const localSlug = marked ? null : r.local_slug;
       let slug = marked ? null : r.politician_slug;
@@ -123,11 +129,11 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
             SET display_name = $1, politician_id = $2, politician_slug = $3, local_slug = $4,
                 id_method = 'human_review', confidence = 1.0
           WHERE id = $5`,
-        [name, politicianId, slug, localSlug, sp[0].id]
+        [publicName, politicianId, slug, localSlug, sp[0].id]
       );
       await client.query(
         `UPDATE meetings.segments SET speaker_name = $1, politician_slug = $2 WHERE meeting_id = $3 AND speaker_id = $4`,
-        [name, slug, meetingId, sp[0].id]
+        [publicName, slug, meetingId, sp[0].id]
       );
       // The review row keeps exactly what was written (filled slug, cleared links when marked), so a
       // later pipeline re-publish from speaker_reviews does not blank or resurrect anything.
@@ -168,13 +174,30 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
       return { ok: false, code: 'DUPLICATE_NAMES', groups };
     }
 
-    // 4. Publish. A meeting with no gate_verdict at all (older, non-floor) counts as pass.
+    // 4. Publish. A meeting with no gate_verdict at all (older, non-floor) counts as pass. A 'review'
+    // verdict asks for a person to check the meeting; an approval in which every speaker has an
+    // approved review row (step 2 has just approved the proposed ones) is that check, so it publishes
+    // without forceGate. Any other verdict ('failed') still needs forceGate. forcedGate is true only
+    // when the override was what let the meeting publish.
     let forcedGate = false;
     if (opts.publish) {
-      const gatePassed = verdict === null || verdict === 'pass';
+      let gatePassed = verdict === null || verdict === 'pass';
+      let unreviewedLabels: string[] = [];
+      if (verdict === 'review') {
+        const { rows } = await client.query<{ label: string }>(
+          `SELECT s.label FROM meetings.speakers s
+            WHERE s.meeting_id = $1
+              AND NOT EXISTS (SELECT 1 FROM meetings.speaker_reviews r
+                               WHERE r.meeting_id = s.meeting_id AND r.label = s.label AND r.status = 'approved')
+            ORDER BY s.label`,
+          [meetingId]
+        );
+        unreviewedLabels = rows.map((r) => r.label);
+        gatePassed = unreviewedLabels.length === 0;
+      }
       if (!gatePassed && !opts.forceGate) {
         await client.query('ROLLBACK');
-        return { ok: false, code: 'GATE_BLOCKED', verdict };
+        return { ok: false, code: 'GATE_BLOCKED', verdict, unreviewedLabels };
       }
       forcedGate = !gatePassed;
       await client.query(`UPDATE meetings.meetings SET status = 'published', updated_at = now() WHERE id = $1`, [meetingId]);

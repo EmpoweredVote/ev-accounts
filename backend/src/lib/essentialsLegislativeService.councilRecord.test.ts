@@ -55,6 +55,58 @@ beforeEach(() => {
   mockQuery.mockReset();
 });
 
+/**
+ * 🔴🔴 THE SLOW PLAN IS NOT VISIBLE TO A MOCKED TEST, SO GUARD THE TEXT.
+ *
+ * On 2026-12-09 this endpoint took 30 SECONDS and then 500ed in production, for every
+ * politician — a council member, a state representative and a county judge alike. The profile
+ * page waits on it, so a voter opening any officeholder's page saw a blank screen for about
+ * half a minute, measured in a browser against the live site at 24 s.
+ *
+ * Nothing in this suite went red, and nothing could: the pool is mocked, so the SQL is never
+ * planned and never run. What was wrong was the PLAN. DISTINCT ON (r.id) ... ORDER BY r.id
+ * asks for roll-call order, so Postgres took idx_leg_votes_roll_call_id and demoted
+ * politician_id to a filter, walking the whole 1.5 GB index on every request.
+ *
+ * `v.roll_call_id IS NOT NULL` fixes it and changes no row — the inner join already discards
+ * NULL. Verified on production: Matt Flaherty has 572 votes, 0 with a null roll_call_id, and
+ * the fixed query returns 572. Estimated cost 1,179,239 -> 179.
+ *
+ * ▶ So the only thing a test here CAN assert is that the words are still in the query. That
+ * is a weak guarantee and it is the right one: it stops the line being "tidied away" as
+ * redundant, which is exactly what it looks like.
+ */
+describe('the council-record query keeps the predicate that makes it fast', () => {
+  it('filters legislative_votes on roll_call_id IS NOT NULL', async () => {
+    const seen: string[] = [];
+    mockQuery.mockImplementation(async (sql: string) => {
+      seen.push(sql);
+      return { rows: [] };
+    });
+    await getCouncilRecordByPolitician(PID, 50, 0, { cities: [CITY], today: TODAY });
+
+    const votesQuery = seen.find((q) => q.includes('essentials.legislative_votes'));
+    // the positive control: a test that found no query would pass every assertion below
+    expect(votesQuery, 'no query against legislative_votes was issued at all').toBeDefined();
+
+    expect(votesQuery).toContain('v.roll_call_id IS NOT NULL');
+    // and it must be in the WHERE, not only in the explanatory comment above it
+    const where = votesQuery!.slice(votesQuery!.indexOf('WHERE v.politician_id'));
+    expect(where).toContain('v.roll_call_id IS NOT NULL');
+  });
+
+  it('still filters on the politician, which is the point of the index it uses', async () => {
+    const seen: string[] = [];
+    mockQuery.mockImplementation(async (sql: string) => { seen.push(sql); return { rows: [] }; });
+    await getCouncilRecordByPolitician(PID, 50, 0, { cities: [CITY], today: TODAY });
+    const votesQuery = seen.find((q) => q.includes('essentials.legislative_votes'));
+    expect(votesQuery).toBeDefined();
+    // idx_leg_vote is (politician_id, bill_id, session_id, external_vote_id) — it is only
+    // reachable while politician_id is an equality on the leading column.
+    expect(votesQuery).toContain('v.politician_id = $1');
+  });
+});
+
 describe('parseCouncilCities', () => {
   it('keeps scope, chamberSlug and seatPositionName', () => {
     expect(parseCouncilCities([{ ...CITY, enabled: false }])).toEqual([CITY]);

@@ -261,7 +261,7 @@ function FeatureTile({ feature, href, dotClass, borderHover, vr, vrPercent, read
     >
       {locked && (
         <span
-          className="absolute top-2 right-2 inline-flex items-center justify-center w-5 h-5 rounded-full bg-ev-yellow/20 dark:bg-ev-yellow/15 border border-ev-yellow/50 text-yellow-700 dark:text-ev-yellow"
+          className="absolute top-2 right-2 inline-flex items-center justify-center w-5 h-5 rounded-full bg-ev-yellow/20 dark:bg-ev-yellow/15 border border-ev-yellow/50 text-yellow-800 dark:text-ev-yellow"
           aria-label="Observe access only — Connect your account to participate"
           title="Observe access only"
         >
@@ -291,8 +291,8 @@ function FeatureTile({ feature, href, dotClass, borderHover, vr, vrPercent, read
           )}
           {showVr && (
             <>
-              <p className="text-xs text-gray-400">
-                <span className="text-white font-semibold tabular-nums">{vr}</span>
+              <p className="text-xs text-gray-500 dark:text-gray-400">
+                <span className="text-gray-900 dark:text-white font-semibold tabular-nums">{vr}</span>
                 <span> / 150 verification rating</span>
               </p>
               <div className="h-1 rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden">
@@ -302,8 +302,8 @@ function FeatureTile({ feature, href, dotClass, borderHover, vr, vrPercent, read
           )}
           {showReadRank && readRankStats && (
             <>
-              <p className="text-xs text-gray-400">
-                <span className="text-white font-semibold tabular-nums">{readRankStats.ranked}</span>
+              <p className="text-xs text-gray-500 dark:text-gray-400">
+                <span className="text-gray-900 dark:text-white font-semibold tabular-nums">{readRankStats.ranked}</span>
                 <span> / {readRankStats.total} stances ranked</span>
               </p>
               <div className="h-1 rounded-full bg-gray-200 dark:bg-gray-700 overflow-hidden">
@@ -313,7 +313,7 @@ function FeatureTile({ feature, href, dotClass, borderHover, vr, vrPercent, read
           )}
           {showCompass && compassStats && (
             <>
-              <p className="text-xs text-gray-400">
+              <p className="text-xs text-gray-500 dark:text-gray-400">
                 <span className="text-gray-900 dark:text-white font-semibold tabular-nums">{compassStats.answered}</span>
                 <span> / {compassStats.total} stances calibrated</span>
               </p>
@@ -388,20 +388,20 @@ function CivicSpacesTile({
               <button
                 type="submit"
                 disabled={address.trim().length === 0 || locationLoading}
-                className="bg-ev-teal-light text-white text-xs font-medium px-2.5 py-1 rounded-lg disabled:opacity-50 transition-colors"
+                className="bg-ev-teal-light text-ev-black text-xs font-medium px-2.5 py-1 rounded-lg disabled:opacity-50 transition-colors"
               >
                 {locationLoading ? 'Setting…' : 'Set'}
               </button>
               <button
                 type="button"
                 onClick={() => onToggleForm()}
-                className="text-xs text-gray-400 hover:text-white px-1.5 py-1"
+                className="text-xs text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white px-1.5 py-1"
               >
                 Cancel
               </button>
             </div>
-            {locationSuccess && <p className="text-[11px] text-green-400">Updated!</p>}
-            {locationError && <p className="text-[11px] text-ev-red">{locationError}</p>}
+            {locationSuccess && <p className="text-[11px] text-green-700 dark:text-green-400">Updated!</p>}
+            {locationError && <p className="text-[11px] text-red-700 dark:text-ev-red">{locationError}</p>}
           </form>
         )}
       </div>
@@ -471,9 +471,9 @@ function PostHistory() {
               <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">{post.communityName}</p>
               <a href={`https://fc.empowered.vote/communities/${post.communitySlug}/threads/${post.threadId}`} target="_blank" rel="noopener noreferrer" className="block text-sm font-semibold text-ev-teal-light hover:underline">{post.threadTitle}</a>
               <p className="text-sm text-white leading-snug">{post.postExcerpt}</p>
-              <div className="flex items-center gap-2 text-xs text-gray-500 pt-0.5">
+              <div className="flex items-center gap-2 text-xs text-gray-400 pt-0.5">
                 <span className="font-medium">{post.authorPseudonym}</span>
-                <span className="text-gray-700">&bull;</span>
+                <span className="text-gray-300">&bull;</span>
                 <time dateTime={post.createdAt} className="tabular-nums">{new Date(post.createdAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}</time>
                 {post.isEdited && <span className="ml-1 text-[11px] font-medium text-gray-400 italic">(edited)</span>}
               </div>
@@ -720,7 +720,7 @@ export default function ProfilePage() {
 
       {profileError && (
         <div className="px-4 sm:px-8 lg:px-16 pt-6">
-          <p className="text-sm text-gray-400 italic">Could not load profile details. Try refreshing.</p>
+          <p className="text-sm text-gray-500 dark:text-gray-400 italic">Could not load profile details. Try refreshing.</p>
         </div>
       )}
 
@@ -743,7 +743,7 @@ export default function ProfilePage() {
                         ? profile.tier === 'inform'
                           ? 'border-ev-yellow text-ev-black dark:text-ev-yellow'
                           : 'border-ev-teal-light text-ev-teal dark:text-ev-teal-light'
-                        : 'border-transparent text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300'
+                        : 'border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-600 dark:hover:text-gray-300'
                     }`}
                   >
                     {tab === 'referrals' ? 'Referrals' : tab === 'posts' ? 'Posts' : tab === 'contributor' ? 'Contributor' : tab === 'location' ? 'Location' : 'Profile'}
@@ -766,8 +766,8 @@ export default function ProfilePage() {
                 onClick={() => setExplainerOpen(true)}
                 className={`border text-xs font-semibold px-3 py-1 rounded-full flex-shrink-0 mb-px cursor-pointer transition-colors ${
                   profile.tier === 'empowered'
-                    ? 'border-ev-red/40 text-ev-red hover:bg-ev-red/10'
-                    : 'border-ev-blue/40 text-ev-blue dark:border-ev-blue/30 dark:text-ev-blue/80 hover:bg-ev-blue/10'
+                    ? 'border-ev-red/40 text-red-700 dark:text-ev-red hover:bg-ev-red/10'
+                    : 'border-ev-blue/40 text-blue-700 dark:border-ev-blue/30 dark:text-blue-400 hover:bg-ev-blue/10'
                 }`}
                 aria-label="Learn about account tiers"
               >
@@ -797,7 +797,7 @@ export default function ProfilePage() {
                   )}
                   {cp && xp ? (
                     <div className="flex items-center justify-between">
-                      <span className="bg-ev-blue text-white text-xs font-bold px-2.5 py-1 rounded-full">Level {xp.level}</span>
+                      <span className="bg-ev-blue-strong text-white text-xs font-bold px-2.5 py-1 rounded-full">Level {xp.level}</span>
                       {(cp.gems.yellow > 0 || cp.gems.blue > 0 || cp.gems.red > 0) && (
                         <div className="flex items-center gap-3">
                           {cp.gems.yellow > 0 && <GemPip count={cp.gems.yellow} tooltip="Yellow Gems validate facts." gemStyle={{ borderRadius: '4px', background: 'linear-gradient(145deg, #FFE566 0%, #FFB800 55%, #E07000 100%)', boxShadow: '0 0 8px rgba(255,184,0,0.4)' }} />}
@@ -864,8 +864,8 @@ export default function ProfilePage() {
                     )}
                   </div>
                   {!cp && (
-                    <p className="text-xs text-gray-600 dark:text-gray-500 mb-3 leading-relaxed">
-                      You can browse the below features as an <span className="text-yellow-700 dark:text-ev-yellow font-semibold">observer</span>, but must first <a href="/signup" className="text-ev-teal dark:text-ev-teal-light font-medium hover:underline">authenticate your identity in order to Connect your Account</a>. This unlocks social features, with members able to vote on our internal deliberations.
+                    <p className="text-xs text-gray-600 dark:text-gray-400 mb-3 leading-relaxed">
+                      You can browse the below features as an <span className="text-yellow-800 dark:text-ev-yellow font-semibold">observer</span>, but must first <a href="/signup" className="text-ev-teal dark:text-ev-teal-light font-medium hover:underline">authenticate your identity in order to Connect your Account</a>. This unlocks social features, with members able to vote on our internal deliberations.
                     </p>
                   )}
                   <div className="grid gap-2" style={{ gridTemplateColumns: 'repeat(auto-fill, 15rem)' }}>
@@ -918,7 +918,7 @@ export default function ProfilePage() {
 
               {!signupRedesignEnabled && profile.tier === 'inform' && (
                 <div className="text-center py-4 space-y-1.5">
-                  <p className="text-xs text-gray-500 dark:text-gray-600">
+                  <p className="text-xs text-gray-500 dark:text-gray-400">
                     Ready to participate? Connect your account when you are —
                   </p>
                   <button
@@ -1015,13 +1015,13 @@ export default function ProfilePage() {
                       <button
                         type="submit"
                         disabled={address.trim().length === 0 || locationLoading}
-                        className="bg-ev-teal-light text-white text-sm font-medium px-4 py-2 rounded-lg disabled:opacity-50 hover:bg-ev-teal transition-colors"
+                        className="bg-ev-teal-light text-ev-black text-sm font-medium px-4 py-2 rounded-lg disabled:opacity-50 hover:bg-ev-teal hover:text-white transition-colors"
                       >
                         {locationLoading ? 'Setting…' : 'Set'}
                       </button>
                     </div>
-                    {locationSuccess && <p className="text-xs text-green-400 mt-1.5">Updated!</p>}
-                    {locationError && <p className="text-xs text-ev-red mt-1.5">{locationError}</p>}
+                    {locationSuccess && <p className="text-xs text-green-700 dark:text-green-400 mt-1.5">Updated!</p>}
+                    {locationError && <p className="text-xs text-red-700 dark:text-ev-red mt-1.5">{locationError}</p>}
                   </form>
                 </div>
               )}
@@ -1032,7 +1032,7 @@ export default function ProfilePage() {
           {activeTab === 'referrals' && cp && (
             <div className="max-w-2xl space-y-4">
               <div className="bg-gray-900 rounded-2xl border border-gray-800 p-5 space-y-5">
-                <p className="text-xs text-gray-500 uppercase tracking-widest font-medium">Invite Friends</p>
+                <p className="text-xs text-gray-400 uppercase tracking-widest font-medium">Invite Friends</p>
                 {!inviteesData ? (
                   <p className="text-sm text-gray-400">Loading…</p>
                 ) : (
@@ -1057,7 +1057,7 @@ export default function ProfilePage() {
                         <button onClick={handleGenerate} disabled={generatingCode} className="w-full py-2.5 px-4 bg-ev-teal text-white rounded-xl text-sm font-semibold hover:bg-ev-teal/90 transition-colors disabled:opacity-50">{generatingCode ? 'Generating…' : 'Generate Invite Code'}</button>
                       </div>
                     ) : (
-                      <p className="text-xs text-gray-500 leading-relaxed">All invite slots filled. Level up to earn more, or wait for an invitee to reach level 2.</p>
+                      <p className="text-xs text-gray-400 leading-relaxed">All invite slots filled. Level up to earn more, or wait for an invitee to reach level 2.</p>
                     )}
                     {inviteesData.invitees.some((i) => i.status === 'pending') && (
                       <div className="border-t border-gray-800 -mx-5 px-5 pt-4">
@@ -1090,9 +1090,9 @@ export default function ProfilePage() {
                                 <div className="flex items-center justify-between gap-2">
                                   <p className={`text-sm font-medium truncate ${invitee.graduated ? 'text-gray-400' : 'text-white'}`}>{invitee.display_name ?? invitee.label ?? '—'}</p>
                                   <div className="flex items-center gap-2 flex-shrink-0">
-                                    {invitee.graduated ? <span className="text-xs font-medium text-ev-teal bg-ev-teal/10 px-2 py-0.5 rounded-full">Graduated ✓</span>
+                                    {invitee.graduated ? <span className="text-xs font-medium text-ev-teal-light bg-ev-teal/10 px-2 py-0.5 rounded-full">Graduated ✓</span>
                                       : invitee.account_standing === 'suspended' ? <span className="text-xs font-medium text-ev-red bg-ev-red/10 px-2 py-0.5 rounded-full">Suspended</span>
-                                      : <span className="flex items-center gap-1 text-xs text-gray-500"><span className="w-1.5 h-1.5 rounded-full bg-green-400" />Active</span>}
+                                      : <span className="flex items-center gap-1 text-xs text-gray-400"><span className="w-1.5 h-1.5 rounded-full bg-green-400" />Active</span>}
                                     {isLocked && <span className="text-xs font-medium text-ev-red bg-ev-red/10 px-2 py-0.5 rounded-full">Slot locked</span>}
                                   </div>
                                 </div>
@@ -1128,11 +1128,11 @@ export default function ProfilePage() {
           {activeTab === 'contributor' && cp && (
             <div className="max-w-2xl space-y-4">
               <div className="bg-gray-900 rounded-2xl border border-gray-800 p-5">
-                <p className="text-xs text-gray-500 uppercase tracking-widest font-medium mb-4">Contributor Roles</p>
+                <p className="text-xs text-gray-400 uppercase tracking-widest font-medium mb-4">Contributor Roles</p>
                 {roles.length === 0 ? (
                   <div className="space-y-1">
                     <p className="text-sm text-gray-400">No contributor roles assigned yet.</p>
-                    <p className="text-xs text-gray-600">Roles are granted by the Empowered Vote team.</p>
+                    <p className="text-xs text-gray-400">Roles are granted by the Empowered Vote team.</p>
                   </div>
                 ) : (
                   <div className="divide-y divide-gray-800">
@@ -1154,11 +1154,11 @@ export default function ProfilePage() {
                                 {meta?.description ?? role.feature_scope}
                               </p>
                               {role.jurisdiction_geoid && (
-                                <p className="text-[11px] text-gray-600">
+                                <p className="text-[11px] text-gray-400">
                                   Jurisdiction: {role.jurisdiction_geoid}
                                 </p>
                               )}
-                              <p className="text-[11px] text-gray-600 tabular-nums">
+                              <p className="text-[11px] text-gray-400 tabular-nums">
                                 Granted {new Date(role.granted_at).toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' })}
                                 {role.granted_by_display_name && ` by ${role.granted_by_display_name}`}
                               </p>

@@ -12,24 +12,6 @@
       "verdict": "different_people",
       "note": "Different people, 2026-11-28 (CC_0523). 00482c08 is an Antelope Valley Joint Union High School District trustee, Trustee Area 3, LA County (CA_0158, avdistrict.org board roster). f4f88028 is the elected City Clerk of Indio, Riverside County, since 2004 (indio.org Other Elected Officials page). Different bodies, counties and roles."
     },
-    "006cec13-0c52-46b2-a509-703826a0f06b|04afc704-a4eb-42f7-bae4-dcacd6490e09": {
-      "names": "Lawrence J Demoss ~ Lawrence Demoss",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "01eac4cc-d6f2-4b33-ab5f-c3d4d2b93dc0|ddca5584-3a27-48d4-9b1a-92af7a47573f": {
-      "names": "Doug Fiefia ~ Doug Fiefia",
-      "state": "ut",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "02ff3b3f-11e6-5b11-a0a0-f142a381522d|0b37fd1e-30be-419e-8633-38ea12cf598b": {
       "names": "David Williams ~ David Williams",
       "state": "fl",
@@ -60,33 +42,6 @@
       "verdict": "different_people",
       "note": "Different people, checked 2026-11-25 (CA_0417). 04151fc7 William Emerson is Hammond City Council District 4; Lake County 2023 municipal results list the winner as \"William J Emerson Sr.\" (lakecountyin.gov 2023MunicipalElectionResults Lake_PrecSumm_139-H4-07). 2d3df431 Bill Emerson Jr. is the Lake County Surveyor (\"Bill Emerson, Jr. P.E.\", lakecountyin.gov/departments/surveyor). Sr. and Jr., same county, two separate offices."
     },
-    "04ff9d00-cf63-4d3b-875a-48c027a46a37|755f24a5-2330-4546-9679-d5f7fa94aaa9": {
-      "names": "John Braun ~ John Braun",
-      "state": "wa",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "05e42e3c-3510-479d-b00f-f557dbb272f5|408224f0-7405-4ed5-99da-694a56941c7b": {
-      "names": "Daniel Cayem ~ Dan Cayem",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "091c923c-0141-47c1-bf51-f9c6617eed60|73457c02-d058-44cb-ac56-c5120284553b": {
-      "names": "Hopi Stosberg ~ Hopi H Stosberg",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "0a377424-7b2a-4e2a-b28f-b872373ce5ec|bb04f55d-57f1-4efa-bb9a-47fe0d81f77b": {
       "names": "Michael R Moore ~ Mike Moore",
       "state": "in",
@@ -106,15 +61,6 @@
       "split": true,
       "verdict": "different_people",
       "note": "Different people, checked 2026-10-22 while merging the officeholder/candidate splits (migration 1937). 0a377424 Michael R Moore is the BROWN COUNTY CORONER. c554cb1f Mike Moore is a first-time candidate for Indiana House District 60 from MARTINSVILLE (Morgan County), age 53, a police officer at Indianapolis International Airport since 1998 (dailyjournal.net 2026-04-07 and 2026-04-10; ballotpedia Indiana_House_of_Representatives_District_60). Different county, different occupation. The coroner row carries preferred_name = Mike, which is what made this pair look like the six real splits merged in 1937 - the surname-plus-nickname shape, not evidence."
-    },
-    "0a90ac77-c426-4f4e-add8-f5454c42229f|b8175280-a47e-45f4-8ee4-594330e348cd": {
-      "names": "Todd Warner ~ Todd Warner",
-      "state": "tn",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
     },
     "0b37fd1e-30be-419e-8633-38ea12cf598b|2a7dc23a-34be-5633-a690-8fde1077f727": {
       "names": "David Williams ~ David Williams",
@@ -146,15 +92,6 @@
       "verdict": "different_people",
       "note": "Different people, checked 2026-11-07. 0cb83889 is Lauren \"Bubba\" McDonald Jr., Georgia Public Service Commissioner, District 4, seated by CC_0366. c9aaf920 is his son, Lauren McDonald III, a member of the Georgia House of Representatives. Father and son share a name and a state; they hold different offices."
     },
-    "101a4057-f3e4-4345-a5f9-92722049fb53|a9233775-b8af-423e-aea6-734c2855e5ac": {
-      "names": "Tim Peck ~ Timothy Peck",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "102b239c-0a3d-44b9-ae32-88d8179197e2|ed4afee7-4b45-52a5-9ffc-e67bcfea87bc": {
       "names": "Todd Young ~ Todd Young",
       "state": "in",
@@ -175,15 +112,6 @@
       "verdict": "different_people",
       "note": "DIFFERENT PEOPLE, checked 2026-10-22. 2717ff94 is U.S. SENATOR Alex Padilla (California); 123c9a42 is Alex Padilla, COUNCILMEMBER for Inglewood District 2. Migrations 1647, 1649 and 1651 were spent DE-CONFLATING these two after the councilmember email, urls, bio and term dates were found sitting on the senator record. Their apparent stance contradiction (Economic Development 3.0 vs 2.0, Transportation 3.0 vs 2.0) is simply two people holding different views. NEVER MERGE. Inglewood council is nonpartisan so party cannot disambiguate them."
     },
-    "125c4d54-6b38-4ccc-a05c-b119f1ea34de|a42744c4-d87e-48b4-aa2c-98b9744601a0": {
-      "names": "Noelle M Conyer ~ Noelle Conyer",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "12a26953-cf65-5cca-acd3-7c73c20ad4e4|3bff6be0-a190-530e-9f85-af6eec9b47a1": {
       "names": "Mike Morris ~ Mike Morris",
       "state": "in",
@@ -193,33 +121,6 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Knox County council D2 (CC_0544) and Vigo County commissioner D3 (CC_0547): two county offices in two counties, each requiring residence in its county."
-    },
-    "14166b49-c09e-4792-8300-e622b2e0acb2|6caa511c-7051-4974-b86f-f112ca3ada2b": {
-      "names": "Jay Thrasher ~ Jay M Thrasher",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "1635074f-3b7b-4d8c-a12d-e99367f99561|db1917eb-521c-4f77-ae01-42596fde5ca0": {
-      "names": "Gavin Solomon ~ Gavin Solomon",
-      "state": "ks",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "18d6f09f-69f7-454a-b2a3-8924fe0f1fb2|aeaf9686-bb46-4c9e-be64-38b86688f30b": {
-      "names": "Dwight Williams ~ Dwight A Williams",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
     },
     "1b4fb2a8-5a93-58b1-9768-7a9c2067606d|d401fa15-bb26-518c-a319-183098dba658": {
       "names": "Mike Watkins ~ Mike Watkins",
@@ -241,15 +142,6 @@
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Warren County prosecuting attorney (CC_0545) and Union County council at-large (CC_0545): different counties."
     },
-    "28411ed8-614d-4da0-b3e5-fde6084e4a21|cad0a17b-1c71-4c4e-9c45-c20c0eaac9d7": {
-      "names": "Rob Lucero ~ Robert George Lucero Jr.",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "28a5f098-7f90-4fa9-af7e-c034d49cb538|8bfb459b-9823-4b0d-81f4-49cb97831a80": {
       "names": "Robert Garcia ~ Robert Garcia",
       "state": "ca",
@@ -257,7 +149,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. 28a5f098 is U.S. Rep. Robert Garcia, CA-42 (robertgarcia.house.gov: \"former Mayor of Long Beach, currently serving his second term representing Long Beach to Southeast Los Angeles in Congress\"). 8bfb459b is Assemblymember Robert Garcia, AD50 (assembly.ca.gov: \"Garcia, Robert District: 50 Democrat\"). Both sit at once in different legislatures."
     },
     "2a7dc23a-34be-5633-a690-8fde1077f727|7c6be1d8-f01a-49b3-bf42-b161fdcebbfe": {
       "names": "David Williams ~ David Williams",
@@ -276,52 +169,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
-    },
-    "2d6a4519-d5fe-4c11-9fca-00ee0b31cac6|9a83c931-0295-40a9-aaa3-95eb10e1c236": {
-      "names": "Kevin Craig ~ Kevin Craig",
-      "state": "mo",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "3027f573-6851-4746-989d-13b08cb55d81|5b0b5b19-3fe0-44da-becb-c607e1291707": {
-      "names": "Jose Gonzalez ~ Jose R. Gonzalez",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "3079710f-a2bc-4e9d-a72a-69ba41722966|715f33be-f879-4d31-ba5e-197438689dc3": {
-      "names": "Kelda Roys ~ Kelda Roys",
-      "state": "wi",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "34266501-a4d8-4d2c-83c6-ee49335cf0b9|60870f17-4e23-4f5a-9cf4-8d37870206f8": {
-      "names": "Johnny Garrett ~ Johnny Garrett",
-      "state": "tn",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "344e7d4a-0a61-44d3-a2ca-df80e3757728|49b806b1-f15d-4998-a94e-de542d9e323e": {
-      "names": "Warren Petersen ~ Warren Petersen",
-      "state": "az",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. RR/CC Nov 2018 candidate list (election 3861) lists both as incumbents in separate contests: Hacienda La Puente USD \"*JOSEPH K. CHANG ... Boardmember/Math Professor / HACIENDA HEIGHTS, CA 91745\" (c5f6d8ec) and San Marino USD \"*C JOSEPH CHANG / 1842 WEST DR / Incumbent / SAN MARINO, CA 91108\" (2bba1c13; smusd.us: \"C. Joseph Chang, Member\")."
     },
     "388be49c-5449-4391-8863-2904fc9a9c71|f4ee71a6-8a14-4727-aa39-716fae402f60": {
       "names": "Michael Cook ~ Mike Cook",
@@ -330,7 +179,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. 388be49c is a Plano ISD trustee (pisd.edu trustee profiles: \"Michael Cook / Board Member, / Place 5 ~ 2023-2027\" — our row says Place 4, a separate fix). f4ee71a6 is a City of Lavon council member (lavontx.gov/city-council: \"Council Place 2 / Mike Cook\"). Different bodies and cities; nothing links them."
     },
     "39bbfc36-b2b3-457c-9623-623edde00a0f|826c4446-701b-5414-b5a6-8cbe4c1cfb7c": {
       "names": "Kenneth R. Freeman ~ Kenny Freeman",
@@ -352,15 +202,6 @@
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0550). Father and son in Dearborn County IN: 3a358925 Dennis Kraus Sr. is council District 4; 8493e61c Dennis A. Kraus Jr. is the county surveyor (county staff directory: \"Kraus Jr., Dennis A. Dearborn County Surveyor\")."
     },
-    "3ac86254-fdc1-4b92-b9d8-6365f2846f70|92b03e09-8251-4eb8-a50e-966d52a592e1": {
-      "names": "Ralph Heap ~ Ralph Heap",
-      "state": "az",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "3b82d9c2-7d70-45c1-a4c2-bcb4bfe0e565|eec9f16b-b418-562f-a60a-bf5963f5d5dd": {
       "names": "David Willis ~ David (Buzz) Willis",
       "state": "nc",
@@ -378,7 +219,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. 3d8050a4 is on the Nebo School District board, Utah County (orator.nebo.edu/board-education: \"John Taylor / Board Member ... District 6: Spanish Fork ... Springville\"). c7490e09 was on the Iron County School District board (utah.gov/pmn notice 1119255, 2026-10-30: \"District 1 (formerly held by John Taylor)\" — that seat is now vacant, a separate fix). Different districts and counties."
     },
     "3eeeb55c-122e-5cee-ac1a-2aece375c081|a5038d57-2108-5994-8bd6-65a4c22f7edf": {
       "names": "Bryan Alexander ~ Bryan Alexander",
@@ -437,7 +279,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. scstatehouse.gov member 1510227092: \"Representative Luke S. Rankin Home County: LAURENS House District 14 ... Born Aug. 16, 1997, in Greenville Son of Gregory Rankin\" (page now headed \"Former Representative\"). Member 1511363455: \"Senator Luke A. Rankin ... Republican - Horry District 33 ... Born April 9, 1962 in Horry County\"."
     },
     "5249613b-40df-4458-830d-cdbb121961dc|ba3e17b7-219a-4700-bb39-01e49998ad80": {
       "names": "David Cook ~ David Cook",
@@ -446,25 +289,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
-    },
-    "536512af-e485-40a5-baf9-eb0ec63d6d97|664899b9-9002-410b-b42a-40dbaf050d12": {
-      "names": "Kenny Bryant ~ Kenny L Bryant",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "53a867be-2009-4139-aca4-6371dd05cb6a|fd6ea4fe-e8a3-42fc-ba3c-3d9ff1ae1665": {
-      "names": "David B Willibey ~ David Willibey",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. 5249613b is the sitting State Representative, TX House District 96 (house.texas.gov: \"Rep. Cook, David - District 96 ... District Address: 309 E. Broad Street, Mansfield\"). ba3e17b7 is the sitting judge (tarrantcountytx.gov: \"County Criminal Court No. 1 / Judge David Cook / ... Tim Curry Criminal Justice Center\"). One person cannot hold both offices at once."
     },
     "546e468b-c0c6-4ece-84a5-0342024aff9a|7fff38d8-5025-549b-9d5b-91300e19afc9": {
       "names": "Randy May ~ Randy May",
@@ -496,24 +322,6 @@
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). 5780646e is an Indian Wells CA councilmember (CC_0534); 5bede2b5 is the Jefferson County IN council D1 member-elect (CC_0544)."
     },
-    "59b23844-46ec-5224-80aa-a861a55f1f74|6b41a3e1-a79d-4589-a1bf-d616f754b8d2": {
-      "names": "Kenneth J. Petersen ~ Ken Petersen",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "59c8b352-1ffb-44fc-89c2-68627ade8a8c|f297e12a-2fac-4de4-b2d1-0ee1c769f93d": {
-      "names": "Isaac E. Barrón ~ Isaac Barron",
-      "state": "nv",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "5b79e946-5a4b-5c9f-a54c-30ba0e230a1d|856009a9-d2f9-4984-bbe9-76c261c72f94": {
       "names": "Scott Hawkins ~ Scott Hawkins",
       "state": "in",
@@ -522,7 +330,7 @@
       ],
       "split": false,
       "verdict": "unreviewed",
-      "note": "UNRESOLVED 2026-11-29: Clark County commissioner-elect D3 Scott Hawkins (CC_0543, 2026 result Scott Hawkins 18,565 over Sandy Basham) vs Jeffersonville at-large councilmember Scott Hawkins. Jeffersonville is in Clark County, so it is plausible, but no page read (county site, WVPE/LPM searches, Clark County clerk) says they are one man. Left unreviewed on purpose; merge if a source confirms."
+      "note": "UNRESOLVED 2026-11-29: Clark County commissioner-elect D3 Scott Hawkins (CC_0543, 2026 result Scott Hawkins 18,565 over Sandy Basham) vs Jeffersonville at-large councilmember Scott Hawkins. Jeffersonville is in Clark County, so it is plausible, but no page read (county site, WVPE/LPM searches, Clark County clerk) says they are one man. Left unreviewed on purpose; merge if a source confirms. | Re-checked 2026-12-05: 856009a9 is Jeffersonville council at-large (Clark County Clerk elected-officials list 2025-10-29: \"Scott A Hawkins Party: Republican ... Elected In: 2023 ... Next Election Year: 2027\"); 5b79e946 won Clark County Commissioner District 3 on 2026-11-03 (county official results: \"SCOTT HAWKINS (REP) 18,565\"). Very likely one man (same county and party; news reports say the councilman ran for IN House 71 in 2022 and 2024), but no official page links the two roles. Missing: an official source naming the commissioner-elect as the councilman. | Re-checked 2026-12-06, still no official link: the Clark County Clerk elected-officials list of July 2026 (elected-officials-7-26.pdf) gives the councilman as \"Scott A Hawkins / 3415 Gander Dr / Jeffersonville IN 47130 ... Elected In: 2023\". The county campaign-finance portal (clarkcountyin.easyvotecampaignfinance.com) has exactly one filer \"Hawkins, Scott / City Council / Candidate / Inactive\" and no commissioner committee. No county or state page found that gives the commissioner candidate's address. Missing: the 2026 CAN-2 filing or a state candidate list with an address, or a Jeffersonville vacancy notice after 2027-01-01."
     },
     "63f28d32-13b6-5070-b163-ff7d78f2ff16|985ae648-b4d2-52f1-bf96-13eb3247be86": {
       "names": "Kevin Myers ~ Kevin Myers",
@@ -544,15 +352,6 @@
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Crawford County council at-large (CC_0547) and Madison County circuit court clerk (CC_0544): different counties."
     },
-    "7736eecd-7c77-4de7-b2e4-ba0bf1aac7ec|f07bf4ef-4e79-4e25-b7a6-27c8ff49d286": {
-      "names": "Matt Boehnke ~ Matt Boehnke",
-      "state": "wa",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "78f3bb2d-90e4-4263-925e-6203385bc6eb|a0e4e813-6c10-45d8-8f59-f444c6747b61": {
       "names": "William C. Galvin ~ William Francis Galvin",
       "state": "ma",
@@ -560,25 +359,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
-    },
-    "7b574d95-952c-476a-b2eb-b9f1493c090c|ad773a1b-a007-4b7f-a1fe-2091db751d0d": {
-      "names": "Jerry Ayers ~ Jerry W Ayers",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "7e182df3-32e1-47df-a855-bbb60941bdb9|e06d325b-1a12-4ff9-a87e-18a73c2c233a": {
-      "names": "Jose M Rios ~ Jose M. Rios",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. 78f3bb2d is a state representative (malegislature.gov: \"Representative William C. Galvin ... Democrat - 6th Norfolk\"). a0e4e813 is the Secretary of the Commonwealth (sec.state.ma.us: \"William Francis Galvin\"). Different middle names and offices."
     },
     "7f6c4fa3-192b-4abf-885b-2006c43a3fc9|e4a6ffc5-4cb7-41f8-9f28-b9bbf6da642a": {
       "names": "Andrew K. Kim ~ Andrew C. Kim",
@@ -590,15 +372,6 @@
       "verdict": "different_people",
       "note": "Different people, re-confirmed 2026-09-30. Andrew C. Kim (e4a6ffc5) is the SEATED Judge of the Los Angeles County Superior Court. Andrew K. Kim (7f6c4fa3) ran for LOS ANGELES MAYOR in the 2026 LA County Primary (2026-06-02) and LOST; he carries 5 Season-1 stances and no seat. Different middle initial, different office. The \"split\" here is BENIGN: a seated judge and a defeated mayoral candidate are supposed to look like this."
     },
-    "81917154-ced7-5743-8d63-f2ecfb15c29d|e54f6ad7-900d-46eb-bdd6-19d0028b176b": {
-      "names": "Gina Almanza-Ramirez ~ Gina Ramirez",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "88216292-7a3c-4e49-ac4a-722a1b3764e4|dd088bfc-1d4d-476d-b16f-0d4da6ea88b6": {
       "names": "Maria G. Lopez ~ Maria Isabel López",
       "state": "ca",
@@ -606,43 +379,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
-    },
-    "88216292-7a3c-4e49-ac4a-722a1b3764e4|fa143456-4ab3-4d2b-923b-be2b01835cb4": {
-      "names": "Maria G. Lopez ~ Maria G. Lopez",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "89ef426b-e838-4b0d-8c43-e299384c0ea5|b8d4f904-23c8-4baa-8426-fbc44aafdf88": {
-      "names": "Ruben Marte' ~ Ruben D Marte",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "8b15f324-ed8b-4cc9-92b4-fdaf07896b20|cb370677-36db-44b0-ae74-ebb6ae4a3d33": {
-      "names": "Anna Caballero ~ Anna M. Caballero",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "8d51edfa-596b-4fb4-9069-6a4f3ef0b0e9|92929f0b-934b-40fe-b97b-aa98a70cb14c": {
-      "names": "Kim Repecka ~ Kimberly Repecka",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. 88216292 is Lynwood USD trustee Maria G. Lopez (mylusd.org: \"Maria G. Lopez - Vice President\"; RR/CC Nov 2024: \"*MARIA G. LÓPEZ ... Lynwood Unified\"). dd088bfc is Long Beach USD District 1 member Maria Isabel López (lbschools.net: \"Maria Isabel López serves District 1\"; RR/CC Nov 2022, LBUSD District 001: \"MARIA ISABEL LOPEZ ... LAKEWOOD, CA 90712\"). Different middle names, districts and elections."
     },
     "949199d0-3c83-5f6f-9f1c-4401f6da5abd|db6db0c9-2eb5-474f-bb91-ca6ac9750dbf": {
       "names": "Elizabeth Jones ~ Elizabeth L Jones",
@@ -653,24 +391,6 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Orange County circuit court clerk (CC_0547); the other is Monroe County commissioner D1. Different counties; county officers must reside in their county."
-    },
-    "95860909-eb07-4ed4-bea1-54081d92ce8d|b90cc4e4-57f3-41b2-9a19-64c218164466": {
-      "names": "David Argudo ~ David E. Argudo",
-      "state": "ca",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
-    "9664affa-96b6-461f-976e-6cdf077cbf11|c7088ceb-3326-40ac-81b7-d93926c6060f": {
-      "names": "Scott Harriman ~ Scott A. Harriman",
-      "state": "me",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
     },
     "a123c59e-694b-43cc-af03-6610b645e6d2|cde0a592-b775-45dc-bd27-a76e3de8802b": {
       "names": "Mónica García ~ Monica García",
@@ -699,7 +419,8 @@
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "Different people, 2026-12-05. ae4d08d2 is the Indiana Democrat who ran for State Representative District 17 in 2022 (Indiana Election Division 2022 General Candidate List: \"James (Jim) White Democratic State Representative, District 017\"). cfa073a3 is Maine Rep. James Lee White (legislature.maine.gov profile 1466: \"Party: Republican / District: House District 30 ... Residence: Guilford\"). Different states and parties."
     },
     "bb04f55d-57f1-4efa-bb9a-47fe0d81f77b|c554cb1f-cfd4-40b0-b430-9535b31e347d": {
       "names": "Mike Moore ~ Mike Moore",
@@ -731,15 +452,6 @@
       "verdict": "different_people",
       "note": "Different people, 2026-10-14. James Davidson (bee3de29) is FEC candidate H6IN09275, James Logan Davidson of Salem, Indiana, a 2026 Democratic challenger for IN-9 (FEC address, filed 2025-06-17); the row carries no state of its own, so the gate paired it by name with the Texas row. Jim Davidson (e038ab5a) is Katy ISD (Texas) Board Position 4, sworn in 2026-05-11 (katyisd.org board announcement). Different state and different office."
     },
-    "c2e83228-1f15-4fb6-a1a2-8b11714afe4c|e4e0051a-d7ef-462a-8e1a-24ffda9b3573": {
-      "names": "Sean P Hall ~ Sean Hall",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
-    },
     "c731a248-87a1-433a-8b19-9bb5eef2a505|c8e9e575-b632-4f50-916a-70c9660cbb15": {
       "names": "Bill Brown ~ William Brown Jr.",
       "state": "ca",
@@ -760,23 +472,15 @@
       "verdict": "different_people",
       "note": "Different people, checked 2026-10-21. FEC H6CO06165 is CLARK, JASON, Republican, Colorado District 06, first filed 2026-06-13 (api.open.fec.gov/v1/candidate/H6CO06165). Jason Clark (d71c4160) is on the CO 2026 general ballot for U.S. Representative District 6 and holds the confirmed link. Lawrence Kyle Clark (ce8aef29, created by CC_0276) is on the same ballot for District 7; FEC has no Clark filing for CO-07. His fec_house link is a needs_research surname guess (score 0.6, written 2026-10-21 06:03) and is wrong: do not confirm it."
     },
-    "dd088bfc-1d4d-476d-b16f-0d4da6ea88b6|fa143456-4ab3-4d2b-923b-be2b01835cb4": {
-      "names": "Maria Isabel López ~ Maria G. Lopez",
-      "state": "ca",
+    "8b253307-7d21-5a64-8660-ebf104ed0d95|9e65a60c-4016-44f5-a830-c8562f08a7ac": {
+      "names": "James Burns ~ James Mikell \"Mike\" Burns",
+      "state": "sc",
       "why": [
         "NAME_STATE"
       ],
       "split": false,
-      "verdict": "unreviewed"
-    },
-    "dfe4ad6a-6017-4dc6-a2e9-a609bb7c232e|f1212497-7049-413a-ac19-81c5baba900d": {
-      "names": "Francesca Hong ~ Francesca Hong",
-      "state": "wi",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed"
+      "verdict": "different_people",
+      "note": "DIFFERENT PEOPLE, checked 2026-12-06 against both SC Legislature member pages (fetched directly, not summarised). James Burns (8b253307, seated by CA_0546) is Senator, District 15 - York County: born March 29, 1983, car dealer, Rock Hill, Rock Hill School Board trustee, married Jennifer Wallace Burns, no prior House service (scstatehouse.gov/member.php?code=0230113610, sha256 5c8fea4b7bfc...). James Mikell \"Mike\" Burns (9e65a60c) is Representative, District 17 - Greenville County: born June 9, 1952 in Columbia, businessman, Tigerville, married Anne Marie Park, \"House of Representatives, March 12, 2013 - Present\" (scstatehouse.gov/member.php?code=0257954515, sha256 adc8f76518fc...). The House list for the 2027-2028 session still shows him in District 17. Nobody moved House -> Senate: no merge, and House 17 is not vacant."
     }
   }
 }

@@ -60,13 +60,13 @@ export function InviteOverridesPage() {
           <tbody className="divide-y divide-gray-100 dark:divide-gray-800">
             {overrides === null ? (
               <tr>
-                <td colSpan={6} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                <td colSpan={6} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                   Loading...
                 </td>
               </tr>
             ) : overrides.length === 0 ? (
               <tr>
-                <td colSpan={6} className="px-4 py-8 text-center text-gray-400 dark:text-gray-500">
+                <td colSpan={6} className="px-4 py-8 text-center text-gray-500 dark:text-gray-400">
                   No invite overrides set.
                 </td>
               </tr>
@@ -76,7 +76,7 @@ export function InviteOverridesPage() {
                   <td className="px-4 py-3 text-sm text-gray-900 dark:text-white">
                     <Link
                       to={`/admin/accounts/${row.user_id}`}
-                      className="text-ev-teal hover:underline font-medium"
+                      className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium"
                     >
                       {row.display_name}
                     </Link>
@@ -84,7 +84,7 @@ export function InviteOverridesPage() {
                   <td className="px-4 py-3 text-sm text-gray-600 dark:text-gray-300">{row.email}</td>
                   <td className="px-4 py-3 text-sm text-gray-900 dark:text-white">{row.current_level}</td>
                   <td className="px-4 py-3 text-sm text-gray-600 dark:text-gray-300">{row.level_cap}</td>
-                  <td className="px-4 py-3 text-sm font-medium text-ev-red">{formatOverride(row.invite_cap_override)}</td>
+                  <td className="px-4 py-3 text-sm font-medium text-red-700 dark:text-ev-red">{formatOverride(row.invite_cap_override)}</td>
                   <td className="px-4 py-3 text-sm font-semibold text-gray-900 dark:text-white">{formatCap(row.effective_cap)}</td>
                 </tr>
               ))

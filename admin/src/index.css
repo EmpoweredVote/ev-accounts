@@ -2,17 +2,256 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* 🔴🔴 NO TEXT COLOUR IN THIS APP IS SAFE ON BOTH A LIGHT CARD AND A DARK ONE. Not one of
+   the 64 in use. So on a surface that FLIPS with the theme, a resting colour needs BOTH
+   halves — and an unpaired one is wrong by construction, not by taste.
+
+   🔴 A PAIR IS NOT A PASS. The app's own muted convention was
+       text-gray-400 dark:text-gray-500      2.60:1 light  ·  3.67:1 dark
+   on 74 class attributes: both halves wrong, in both themes, for years. Three more of its
+   conventions were the same shape. The muted pair is now the other way round, which is what
+   the other 287 attributes already did:
+       text-gray-500 dark:text-gray-400      4.84:1 light  ·  6.82:1 dark
+   ▶ A convention is evidence of intent. It is not evidence of contrast. Measure it.
+
+   The ladders, measured on a white card and a gray-900 one:
+       muted      text-gray-500  dark:text-gray-400     4.84 / 6.82
+       secondary  text-gray-600  dark:text-gray-400     7.56 / 6.82
+       body       text-gray-700  dark:text-gray-300    10.30 / 12.05
+       primary    text-gray-900  dark:text-white       17.75 / 17.75
+       red        text-red-600   dark:text-red-400      4.77 / 6.14
+       green      text-green-700 dark:text-green-400    4.95 / 9.98
+       blue       text-blue-600  dark:text-blue-400     5.25 / 6.72
+       amber      text-amber-700 dark:text-amber-400    5.03 / 10.30
+       yellow     text-yellow-700 dark:text-ev-yellow   4.93 / 12.15
+       teal       text-ev-teal   dark:text-ev-teal-light 6.66 / 7.13
+
+   🔴 ON A SURFACE THAT DOES NOT FLIP, THE PAIR IS THE BUG. ProfilePage's panels are
+   `bg-gray-900` in both themes; there gray-500 is 3.67:1 and gray-600 is 2.35:1, and the
+   answer is bare `text-gray-400` with NO variant. A `dark:` half still fires on a surface
+   that never changes, so it would recolour text for no reason. ▶ Read the element's
+   background before you pair a colour.
+
+   ⚠ AND A COLOUR IS NOT ALWAYS THE THING THAT MOVES. White on a green-600 button is
+   3.22:1, and a dark label on saturated green reads as disabled — so the FIELD moved to
+   green-700 (4.95:1) and its hover with it. Same for orange-600 at 3.58:1.
+
+   🔴 A TERNARY IS NOT ONE ELEMENT. `cond ? 'bg-green-700 text-white' : 'bg-ev-yellow
+   text-ev-black'` offers two dressings, each with its own background AND its own label.
+   Judging the worst surface against the worst label crosses them and invents
+   white-on-ev-yellow at 1.46:1 — a pairing that never renders. Six "failures" were exactly
+   that. ▶ Where a branch carries both, read them together.
+
+   ⚠ A `dark:text-*` with no light half is not unpaired — in light mode it INHERITS, and the
+   inherited colour belongs to whichever ancestor sets it. 32 form inputs were reported as
+   failures for a colour that was never theirs.
+
+   🔴🔴 AND FINDING THE SURFACE IS THE WHOLE JOB. Everything above depends on knowing which
+   element encloses which, and a search through the file's TEXT cannot know that:
+     - a panel whose attributes wrap puts `<div` on one line and its `className` five lines
+       later, so a line-based walk never sees its background and takes the next one up —
+       DeleteAccount.tsx was judged against the modal's `bg-black/60` overlay and SEVEN
+       correct pairs were collapsed into one grey, an error message among them;
+     - a background on the same line can belong to a CHILD (a status dot inside a label);
+     - a ternary's two dressings are two surfaces, not one.
+   ▶ Read the element tree with a parser, not the file with a regex. Three attempts to patch
+   the text search each moved the error somewhere new.
+
+   🔴🔴 AND A COLOUR CLASS DOES NOT HAVE TO BE IN A className TO REACH THE SCREEN. The admin
+   dashboard passes one as a PROP — <StatCard color="text-gray-900" /> — and renders it inside a
+   card that is `bg-white dark:bg-gray-900`. Every scan in #1916 and #1918 read className
+   attributes, so all eight were invisible to the measurement, and one of them was invisible on
+   the page: gray-900 on gray-900, 1.00:1, a number nobody could read. The same blind spot
+   covers class strings kept in lookup tables (`TIER_BADGE`, `STATUS_CHIP`).
+   ▶ The only reading with no blind spot is the rendered page. Measure the DOM, in both themes,
+     with transitions disabled — a colour read straight after a theme switch is a frame of the
+     ANIMATION, which made a correct sidebar look like 23 failures. */
+
+/* 🔴🔴 AND IT DOES NOT HAVE TO BE A CLASS AT ALL. The invite tree colours its nodes with an
+   inline style object built in JavaScript — `style: { background: TIER_COLORS[tier], color:
+   '#fff' }` — so there is no class to grep for AND no `dark:` half to reach for. Thirteen
+   node labels sat at 3.68:1 in BOTH themes. One value has to serve both canvases, which
+   turns the choice from a direction into a WINDOW:
+
+       dark enough for a 12px white label      4.5:1   caps the fill at L 0.183
+       light enough to keep its own edge       3:1     floors it at L 0.121 (the DARK canvas)
+
+   The window is ONE Tailwind step wide. slate-500 / blue-600 / green-700 sit in it; one step
+   lighter loses the label (2.56, 3.68, 2.28) and one step darker loses the canvas (2.43,
+   2.75, 2.58). The three that shipped were all a step too light.
+
+   🔴 AND THE SURFACE CAME FROM A THIRD PARTY, KEYED ON SOMETHING THIS APP NEVER WRITES.
+   @xyflow/react ships a light theme and a dark one, and the build collapses them onto
+   `color-scheme` rather than onto `.dark`. So the graph canvas IS #ffffff in light and
+   #141414 in dark — it flips correctly, by a route no class name in this repo mentions, and
+   to a black the palette does not contain. Reading the library's source would have said
+   `.react-flow.dark`, which is not what the built stylesheet does.
+   ▶ The surface is a fact about the rendered page. Measure it there, even when you have the
+     library's own CSS open in front of you.
+
+   🔴🔴 AND #1918 HAD ALREADY MADE THIS MISTAKE IN THE OPPOSITE DIRECTION, four times. The
+   compass rung chips on ProposeRevisionPage and SeasonCompositionPage take their background
+   from OPT_COLORS as an inline style, so that pass read their ancestors, saw a card that
+   flips, and PAIRED the label: `text-gray-900 dark:text-white`. In dark mode that put white
+   on a fixed pastel chip — 2.17, 2.49, 2.54 and 3.14:1 on four of the five. They had been a
+   bare `text-gray-950` before, which was the right SHAPE and wrong only on option 1.
+   ▶ A `dark:` half on an inline-style surface is not a fix; it is the same bug backwards.
+   ⚠ And no ONE label colour serves a palette that crosses the light/dark midpoint: #2f6fb0
+   needs white (5.22:1) where the other four need near-black. The pick now lives beside the
+   swatch in admin/src/lib/optionColors.ts, which also ended the second copy of the array.
+
+   ⚠ The legend beside the graph kept its own copy of the three hex values. It imports them
+   now. A legend with a second copy is one that can go on describing colours nothing draws. */
+
+/* 🔴🔴 A `hover:text-*` IS A SECOND FOREGROUND ON A SECOND SURFACE, AND NEITHER HALF CARRIES
+   OVER FROM THE RESTING STATE. Of the 47 hover text colours in this app, 11 failed and the
+   resting colour beside them was fine in 9 of those. The four ways they fail:
+
+   1. NO `dark:` HALF. `hover:text-ev-red` is 3.14:1 on a white card; `hover:text-red-500` is
+      3.50–3.81:1 on one. Both are dark-mode reds. Pair them: `hover:text-red-700
+      dark:hover:text-ev-red`, `hover:text-red-700 dark:hover:text-red-400`.
+   2. THE RAMP RUNS THE WRONG WAY IN DARK MODE. A red that DARKENS on hover (red-600 →
+      red-800) reads as deliberate on white and disappears on a gray-900 card: 2.12:1. In
+      dark mode the hover must get LIGHTER. The four-class shape at RolesTab.tsx:128 —
+      `text-red-600 hover:text-red-800 dark:text-red-400 dark:hover:text-red-300` — measures
+      clean in all four states and is the shape to copy. ▶ The resting colour and the hover
+      colour are ONE choice; half a ramp cannot be made correct on its own.
+   3. THE ELEMENT BRINGS ITS OWN FIELD. `hover:bg-red-50 hover:text-ev-red` is not the card
+      any more once the cursor is on it — it is a pale red chip, where ev-red is 2.87:1.
+      Read `hover:bg-*` and `hover:text-*` together, in both themes.
+   4. 🔴 AN ANCESTOR LIGHTS UP. ProfilePage's address card is `bg-gray-50 … hover:bg-gray-100`
+      and the cancel link inside it was `hover:text-white` — 1.10:1, the worst reading in
+      that pass. Hovering a child hovers its parents, so the card that brightens under the
+      cursor IS the surface the child's hover colour sits on. ⚠ That link looked safe because
+      ProfilePage reads like a dark page; its shell is `bg-gray-50 dark:bg-gray-950` and only
+      SOME of its panels are dark in both themes.
+
+   ▶ 36 of the 47 are correct and a sweep would break them — most are already paired, and
+   some sit on a surface that never flips. A check names every one it is allowed to find.
+
+   ⚠ A hover state cannot be read off the class name, and it cannot be read with the cursor
+   parked on the element either — three readings in #1915 were the hover state reported as
+   the rest state. Assert `:hover` before trusting either. */
+
 @theme {
   /* Empowered Vote brand colors */
-  --color-ev-red: #FF5740;        /* Empower features */
-  --color-ev-teal: #00657C;       /* Connect (dark / primary) */
-  --color-ev-teal-light: #59B0C4; /* Connect (light mode / resonant votes) */
-  --color-ev-yellow: #FED12E;     /* Inform features and Gems */
+  /* 🔴 A DARK-MODE TEXT COLOUR AND A BACKGROUND. NOT LIGHT-MODE TEXT. #FF5740 as text is
+     2.79–3.14:1 on this app's light surfaces and 4.67–6.41:1 on its dark ones. The rule
+     for text on a surface that FLIPS with the theme is `text-red-700 dark:text-ev-red`.
+
+     🔴 THE RULE IS ABOUT THE SURFACE, NOT THE TOKEN, AND THREE PLACES NEED THE OPPOSITE
+     ANSWER. ProfilePage's posts panel and its invitee chips are `bg-gray-900`/`bg-gray-800`
+     with NO `dark:` counterpart — dark in BOTH themes. There ev-red already passes
+     (5.11–5.65:1) and adding `text-red-700` for light mode would drop it to 2.50:1. They
+     are listed by name in the guard so they cannot be "fixed" by a sweep. ▶ Read the
+     element's background before you pair a colour; a token cannot tell you what it sits on.
+
+     ⚠ The same trap runs the other way in ConnectedExplainerModal's tier cards, whose
+     headers are fixed LIGHT pastels. ev-red was 2.26:1 there in both themes, so no pair
+     helps; that one subtitle takes a hand-picked dark coral, as the Inform card beside it
+     already did. As a BACKGROUND (`bg-ev-red`) the coral is kept exactly — see
+     --color-ev-black, the label weight that made that possible. */
+  --color-ev-red: #FF5740;        /* Empower features; dark-mode text, or a background */
+  /* 🔴🔴 THESE TWO ARE ONE PAIR, NOT TWO COLOURS. ev-teal is DARK text and ev-teal-light is
+     LIGHT text, so between them they cover both themes and neither covers both alone:
+
+         ev-teal       #00657C   6.66:1 on white   ·  2.66:1 on a gray-900 card   FAILS DARK
+         ev-teal-light #59B0C4   2.49:1 on white   ·  7.13:1 on a gray-900 card   FAILS LIGHT
+
+     On a surface that FLIPS the answer is always `text-ev-teal dark:text-ev-teal-light`.
+     Which half is wrong today tells you nothing except which way round the mistake was.
+
+     🔴 ON A SURFACE THAT DOES NOT FLIP, PICK THE ONE THAT SUITS IT AND USE NO VARIANT.
+     Seven places are right precisely because they are unpaired, and the pair would break
+     every one of them: the Connect tier card's fixed LIGHT pastel keeps ev-teal (4.82:1;
+     the light teal would be 1.80:1), and six fixed DARK panels keep ev-teal-light (7.13:1;
+     ev-teal would be 2.66:1). They are named in full in the guard. ▶ Read the element's
+     background before you pair a colour.
+
+     🔴 AS A FIELD THEY INVERT AGAIN. White on ev-teal is 6.66:1; white on ev-teal-light is
+     2.49:1 and is forbidden — use ev-black (6.84:1), which is what every other light-teal
+     field here already does. A check refuses `text-white` on a `bg-ev-teal-light` field.
+
+     🔴🔴 AND A FIELD THAT CHANGES UNDER THE CURSOR NEEDS BOTH STATES CHECKED. ProfilePage's
+     "Set" button is `bg-ev-teal-light … hover:bg-ev-teal`, so the field INVERTS on hover and
+     no single label colour can serve it: white was 2.49:1 at rest, and ev-black would have
+     been 2.56:1 on hover. The label has to move WITH the field —
+     `text-ev-black hover:text-white` — which keeps the original hover design exactly
+     (6.84:1 resting, 6.66:1 hovering). A check refuses a light-teal field whose hover swaps
+     it to the dark teal with no `hover:text-*` alongside. ▶ A hover that changes a
+     background is a second surface, and it needs measuring like one. */
+  --color-ev-teal: #00657C;       /* Connect — light-mode text, or a field behind white */
+  --color-ev-teal-light: #59B0C4; /* Connect — dark-mode text, or a field behind ev-black */
+  /* 🔴🔴 THE WORST TEXT COLOUR IN THIS APP ON A LIGHT SURFACE: 1.46:1. #FED12E is a bright
+     yellow — against white it is all but invisible, and the "Yellow:" gem balance shipped
+     that way. Against a dark surface the same value is excellent, 9.20–12.92:1. The rule
+     for text on a surface that FLIPS with the theme is
+     `text-yellow-700 dark:text-ev-yellow`.
+
+     🔴 AS A BACKGROUND IT IS THE REVERSE, AND THAT IS WHY `bg-ev-yellow` KEEPS ITS LABELS.
+     33 places use it as a field; every one carries ev-black (11.66:1), yellow-900 (5.93:1)
+     or yellow-950 (9.93:1). WHITE on it is 1.46:1 — the same invisible pair, the other way
+     round. A second check refuses any `text-white` on a `bg-ev-yellow` field; there are
+     none today and that is what keeps it true.
+
+     🔴 Two places keep the bare token and must: SeasonCompositionPage's "Changed" chip
+     (#3d2c07) and its board presentation view (#17181a) are dark in both themes, where
+     ev-yellow is 9.20 and 12.16:1. Pairing them would take them to 2.73 and 3.60:1. They
+     are named in full in the guard. ▶ Read the element's background before you pair a
+     colour; a token cannot tell you what it sits on.
+
+     ⚠ yellow-700 clears AA at 4.93:1 on white — a real pass, but the thinnest margin of
+     any choice in this series. It is used because the app already pairs exactly these two
+     (ProfilePage:264, ProfilePage:868), and a third yellow doing one job would be worse
+     than the margin. yellow-800 is 6.84:1 if more room is ever wanted. */
+  --color-ev-yellow: #FED12E;     /* Inform features and Gems; dark-mode text, or a field */
   --color-ev-inform-section: #F5D356;  /* Inform section background */
   --color-ev-connect-section: #7DD4E8; /* Connect section background */
   --color-ev-black: #1c1c1c;
   /* v2.0 Civic Account Experience */
-  --color-ev-blue: #3B82F6;       /* v2.0 primary CTA / focus ring */
+  /* 🔴 AN ACCENT, NOT A TEXT COLOUR. #3B82F6 as text is 3.34–3.68:1 on this app's light
+     surfaces and 3.99:1 on a dark gray-800 chip — it fails AA in both themes depending on
+     what it sits on. Nothing uses `text-ev-blue` any more (links take
+     `text-blue-700 dark:text-blue-400`, which clears 4.5:1 on page, card AND chip in both
+     themes). Keep this for dots, progress bars, borders and focus rings, where the lighter
+     value is what is wanted and no contrast rule for text applies. */
+  --color-ev-blue: #3B82F6;       /* v2.0 accent: dots, bars, borders, focus ring */
+
+  /* 🔴 THE SOLID BUTTON WEIGHT FOR ev-blue, NOT A SECOND BRAND COLOUR. White on #3B82F6 is
+     3.68:1 and fails AA; on this it is 5.25:1. Use it ONLY as a background behind white
+     text. It is a separate token rather than a redefinition of --color-ev-blue because the
+     two jobs want different values: a button needs a dark enough field for white text, and
+     an accent dot wants the brighter blue. */
+  --color-ev-blue-strong: #155dfc;
+}
+
+/* 🔴🔴 THE DEFAULT TEXT COLOUR. THIS APP HAD NONE, AND DARK IS THE DEFAULT THEME.
+   Without this rule, any element that names no `text-*` colour inherits the browser
+   default — BLACK — and the pages render on gray-950 (#030712) or #141414. Measured
+   2026-12-06: 1.04:1. Three pages shipped that way, and theme-init.js makes dark the
+   default unless the person has chosen light, so it was the ORDINARY experience and not
+   an edge case. Fixed page by page twice (#1861, #1864) before being fixed here, which
+   is where it belonged: a page should not have to remember.
+
+   ⚠ Tailwind's preflight gives form controls `color: inherit`, so this also decides the
+   colour of text the operator TYPES. On the Read & Rank search box that was 1.43:1 — you
+   could not read your own query.
+
+   🔴 This is INHERITED, so every `text-*` utility still wins: a utility is declared on the
+   element, and an inherited value never beats a declared one, whatever the specificity.
+   Verified in a real browser, both themes, against the built stylesheet — not assumed.
+
+   🔴 ONE SHAPE COULD BREAK UNDER THIS: a LIGHT background with no `dark:` counterpart
+   whose text names no colour. It reads today on inherited black and would vanish on
+   inherited light. Measured across 71 files and 2,497 class strings before this landed:
+   ZERO exist. The control was watched firing — the shape was planted into a copy of a
+   real file and found — before the zero was believed. ▶ If you add such an element, give
+   it its own colour. */
+body {
+  color: var(--color-gray-900);
+}
+.dark body {
+  color: var(--color-gray-100);
 }
 
 /* Auth pages: subtle brand-tinted background wash (see AuthShell.tsx) */

@@ -1,5 +1,5 @@
 import { useParams } from 'react-router';
-import { InviteTree } from '../../components/InviteTree';
+import { InviteTree, TIER_COLORS } from '../../components/InviteTree';
 
 export function InviteTreePage() {
   const { userId } = useParams<{ userId?: string }>();
@@ -11,15 +11,15 @@ export function InviteTreePage() {
         </h1>
         <div className="flex gap-4">
           <div className="flex items-center gap-2">
-            <span className="inline-block w-4 h-4 rounded" style={{ background: '#94a3b8' }}></span>
+            <span className="inline-block w-4 h-4 rounded" style={{ background: TIER_COLORS.inform }}></span>
             <span className="text-sm text-gray-600 dark:text-gray-400">Inform</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="inline-block w-4 h-4 rounded" style={{ background: '#3b82f6' }}></span>
+            <span className="inline-block w-4 h-4 rounded" style={{ background: TIER_COLORS.connected }}></span>
             <span className="text-sm text-gray-600 dark:text-gray-400">Connected</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="inline-block w-4 h-4 rounded" style={{ background: '#22c55e' }}></span>
+            <span className="inline-block w-4 h-4 rounded" style={{ background: TIER_COLORS.empowered }}></span>
             <span className="text-sm text-gray-600 dark:text-gray-400">Empowered</span>
           </div>
           <div className="flex items-center gap-2">

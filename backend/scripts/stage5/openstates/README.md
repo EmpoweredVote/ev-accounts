@@ -63,6 +63,50 @@ for the state. The votes then sit under the member's own Open States person, whi
 Measured 2026-12-05 over 14 pilot states: 107 such records, about 4,500 of 7.3 million member votes (most: Ohio 1.3%,
 South Dakota 1.2%).
 
+A voter printed with a title ("Representative Bert Anderson", North Dakota) or a middle initial the dump's name lacks
+("Paul J. Thomas" for "Paul Thomas") is read without it by `convert.py`, against the session's roster of that chamber,
+and only when one member fits (task ID-8, 2026-12-06). `link_check.py` also makes a lead of a name-only label that fits
+one member by family name and the start of the given name ("Jensen (Kevin)", Hawaii's bare "NAKAMURA"), and of a line
+the old `idmap.tsv` held that the map does not take over; a lead stays in the file until its record is linked.
+
+A voter Open States tied to the **wrong** person is out of reach of the label form: `convert.py` reads a label entry
+only for a voter with no person id, and a sponsor row carries the bill's chamber, not the member's. South Dakota's
+2019-2020 House "Hansen" and "Perry" are tied to Tom Hansen and Tad Perry, members until 2012, whose memberships end
+then, so no rule sees the link is wrong. For such a case write a person entry,
+`"<ST>:<session>:person:<wrong ocd-person id>": "<right ocd-person id>"`, with its `_<ST>_<why>` note. It moves that
+session's votes and sponsorships, in every chamber, and is applied after every other rule, so the other-chamber rule
+cannot undo it (Open States seats Carl Perry in the Senate from 2019; he sat in the House until 2025). The run prints
+each move, lists them in `.openstates.json` under `person_overrides_applied`, names an entry that moved nothing, and
+stops on an entry naming a person the extract does not hold. Tests: `test_convert_person_override.py`.
+
+A person entry also serves a member Open States keeps under two records (an older one the id map does not hold, a
+newer one it does; Michigan and Missouri re-scraped their members in 2023): one entry per session moves the older
+record's rows to the newer. `--override-routes` lists only rows the dump itself ties to the older record. A row with no
+person id that convert.py's roster links to it by name is swapped in the dataset folders but not routed, so the
+database never takes it (ADR 0010 § 5; follow-ups run 2, B6).
+
+When the wrong person also holds rows that are rightly theirs, narrow the entry to the printed name:
+`"<ST>:<session>:person:<wrong ocd-person id>:<printed name>": "<right ocd-person id>"`. Only rows of that session tied
+to that person AND printing exactly that name move; it is read before a bare person entry for the same person. Utah
+2024–2026 (task 80): the dump ties every sponsorship printed "Peterson, Thomas W." to Karen M. Peterson, whose own rows
+("Peterson, Karen M.") are tied right, so a bare entry would have moved hers too. An entry that moves nothing is
+named in the run's output, and one with an empty name stops the run.
+
+The database loader for the dump (`scripts/bill-history/openstates-import.ts`) reads the dump's own person ids and
+would skip these rows. So that it keeps them, with the same rules, run
+`convert.py <extract> --override-routes <file>`: it writes, by Open States row id, every dump vote and sponsorship an
+entry moves (label or person form, through the other-chamber rule and roll calls filed under the whole legislature
+alike), and stops without writing a dataset folder or touching the registry. Rows the other rules (roster, bridge)
+settle are not listed: the database never links by name. Pass the file to the importer as `--override-routes <file>`;
+it refuses a file written for another extract or other `name_overrides.json` bytes, and a row the extract ties to
+someone else. Re-run it after every change to `name_overrides.json`. Measured on South Dakota 2017–2026 (2026-12-07):
+8,545 member votes and 1,580 sponsorships kept that were skipped before. Tests:
+`test_convert_override_routes.py`, `src/lib/openstates/overrideRoutes.test.ts`.
+The merge for a session we hold from LegiScan (`scripts/bill-history/openstates-merge.ts`, Open States base) takes the same
+file as `--override-routes` (task 64, Nevada 82nd/83rd: 2,002 votes printed with a name and no person id). It also refuses
+a route whose member the extract seats in no chamber during the route's session. Once a session holds routed rows, every
+later merge run on it needs the flag, or the routed rows read as strays and `--apply` is refused.
+
 ## A session whose roll calls the dump does not hold
 
 A dump can hold a session's bills and none of its roll calls. Utah's 2025 General Session is one: 959 bills and 0
@@ -136,6 +180,13 @@ the bills under `rollcalls_from_legislature`.
   floor amendment or motion (`MD_MOTION_ACTION`), and stops on any other action or a vote link of a shape it does not
   know (2018 onward writes `href=" /2018RS/votes/..."`, with a space). The reader reads the vote's PDF (2017: a
   page, `.htm`) with the chamber's standing committee pages for that session, which give each member's full name.
+  🔴 Those pages list the members as the site holds them NOW, not on the vote's day: the 2025 Senate's pages (read
+  2026-11) name Carl Jackson, seated 2025-02-05, and not Michael A. Jackson, whose "Jackson" the 2025-01-30 vote on
+  SB 180 prints. So the reader then reads each named member's own page for that session
+  (`/mgawebsite/Members/Details/<key>?ys=2025RS`, which serves former members too) and names a member only on a
+  vote on or after the day the page says they were seated; an earlier vote keeps the label as printed. A page whose
+  Tenure entry it cannot read (wordings it knows: `mdTenure`), or that gives only the vote's own year, refuses the
+  vote. One request per named member and session (about 140 for a House session, 47 for a Senate one), kept on disk.
   2013 (read for SB 281, the Firearm Safety Act, 2026-11-18): the bill page links no vote file, only the day's
   Proceedings page (`MD_LINKLESS_SESSIONS`). The fetch sends each tallied floor action to that page and takes the one
   vote link printed under the bill with the same motion and tally (`mdVoteFromProceedings`; none or two stop it). Its
@@ -322,7 +373,7 @@ npx tsx scripts/bill-history/legislature-import.ts --state UT --session 2025S1 -
    group holds the count its heading prints and the counts are the printed tally. Utah, Ohio, South Dakota,
    Mississippi, Maryland, Kansas, Colorado, North Dakota, Minnesota, Nevada, Oregon, California and Maine are the entries so far; Ohio's reader reads three documents per vote, South Dakota's cites a
    script-shell page and reads the vote's data, Mississippi's reads a PDF with the bill's history and two member
-   lists, Maryland's reads a PDF (some printed sideways) with the chamber's committee pages, Kansas's reads one page in
+   lists, Maryland's reads a PDF (some printed sideways) with the chamber's committee pages and each named member's page, Kansas's reads one page in
    two layouts and names each member from the member id in the link, Colorado's reads one page with the session's member list, North Dakota's reads the day's journal PDF with the Assembly's member list, Minnesota's reads the day's House journal page or Senate journal PDF with the LRL member list, Nevada's reads the vote's member list with the bill's vote list and the bill's page, Oregon's reads the vote's rows, its history action and two sessions' legislator lists from the Open Data Service, California's reads a bill's vote file and the session's member list from the PUBINFO copy on this machine, Maine's reads a House or Senate roll-call PDF by the position of each mark, with the Senate's member list (see the file's header).
 2. **Its rules in `SRC_RULES` in `convert.py`**, when its Open States rows are wrong about something the roll-call
    address states. Utah: the rows carry the bill's chamber, not the chamber that voted, and nothing marks a committee

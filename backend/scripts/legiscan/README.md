@@ -34,11 +34,41 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   Research reads that copy instead of downloading the dataset again: on 2026-11-13 LegiScan
   paused our key for repeat downloads of unchanged datasets, because research and this job share
   one key. A failed save is logged and never fails the import.
+  A ZIP over 45 MiB is kept instead as `<dataset_hash>.tar.zst`, the same files repacked
+  (`src/lib/legiscan/compactArchive.ts`, migration CA_0573): Storage's project-wide 50 MB upload
+  limit refused the US Congress ZIP (≥ 63.5 MiB), which repacks to about 6 MiB. Unpack with
+  `zstd -d -c <file> | tar -x`; research's `fetch.py` reads both forms.
+- 🔴 **A refused save is never retried by downloading again** (that is the repeat download that got
+  the key paused). Instead (migration CA_0576, `src/lib/legiscan/archive.ts`): the upload is tried up
+  to 3 times for a brief failure (network, 5xx, 429); a ZIP still refused is kept in
+  `ops.legiscan_archive_hold` (capped at 256 MiB); every `legiscan` run first saves each held ZIP to the
+  bucket and deletes it from the hold. Nobody has to do anything; fix the cause of a lasting refusal and
+  the next run saves it. job-health rule (k) reads `ops.legiscan_archive_gaps()` (every imported dataset
+  with no copy in the bucket) daily. `fetch.py` also saves a dataset research downloads from LegiScan to
+  the bucket (up to 45 MiB), so that version is never downloaded again by anyone.
 - Data is CC BY 4.0. Pages showing it must credit LegiScan (`essentials`
   `LegiScanAttribution.jsx`). Never read or store a legislator's party.
 - Legislators are matched by name inside their own state only. A name with 2 or more
   candidates is skipped and logged, never guessed.
 - LegiScan has no Puerto Rico dataset.
+
+## Research downloads: `fetch.py`
+
+`fetch.py` is the only way research should get a LegiScan dataset. Its header lists the rules.
+It reads production's saved copy in `legiscan-datasets` first (`.zip`, or `.tar.zst` for a
+dataset over 45 MiB), and it refuses repeat downloads. Every API call is counted
+(CA_0459). With no `--go` it only prints what it would do.
+
+    python3 scripts/legiscan/fetch.py US --sessions 2199          # plan only, no LegiScan call
+    python3 scripts/legiscan/fetch.py WA --from 2023 --go --max 1
+
+- Works on Mac and Windows: Python 3.12+ and `psql` on PATH. A `.tar.zst` copy needs zstd:
+  built into Python 3.14+, else `pip install zstandard` or the `zstd` command-line tool.
+- Keys: `backend/.env` (override `LEGISCAN_ENV_FILE`). Cache: `LEGISCAN_CACHE`, else the nearest
+  `.planning/research/legiscan-cache/datasets` above the repo; it stops if it finds neither.
+- Moved here from the local-only `.planning/research/legiscan-cache/` on 2026-12-07 so every
+  machine runs the same copy; the file there forwards to this one.
+- Tests (no network, no key): `python3 -I scripts/legiscan/test_fetch.py`.
 
 ## Known limits
 - New legislators get old votes only after a `LEGISCAN_FORCE=1` run.

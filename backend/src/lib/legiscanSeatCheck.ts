@@ -22,6 +22,9 @@
  * the evidence. A seat with neither a number nor a word gives no verdict.
  */
 
+import { getNameVariants } from './legiscan/helpers.js';
+import { nameWords } from './legislatorSeatMatch.js';
+
 export type Chamber = 'upper' | 'lower';
 
 export interface Seat { chamber: Chamber; num: string | null; words: string[] }
@@ -207,6 +210,56 @@ export function billsVerdict(
 // primary id by seat, never by name alone).
 // ---------------------------------------------------------------------------------------------------------------
 
+export interface LegiscanPersonName { name: string; first_name?: string; nickname?: string }
+
+/**
+ * Can LegiScan's given name be our politician's? The seat and the family name say "this seat, this family"; on
+ * 2026-12-06 that alone linked NC Rep. John L. Lowery to Jarrod Lowery (HD-47 before him) and OH Gayle Manning to
+ * Sen. Nathan Manning (SD-13, which she held until 2018), and each took the other person's votes.
+ *
+ * 'disagree' when both sides name a given name of two letters or more and no pair of them matches: equal,
+ * one a prefix of the other (3+ letters: Jen ~ Jennifer), or a nickname pair (getNameVariants: Bob ~ Robert).
+ * A single letter matches any given name with that first letter ("R. Lee James" ~ Robert, "J.M. Lozano" ~ Jose
+ * Manuel, "Robert B Johnson" ~ Blake): John L. Lowery vs Jarrod is still a disagreement (no J. initial, no L. name).
+ * 'disagree' also when both sides give initials only and share none ("G.A." vs "T.J.").
+ * 'unknown' when either side has no given name: no verdict, and the caller does not refuse on it.
+ */
+export function givenAgrees(ourFullName: string, theirs: LegiscanPersonName): 'agree' | 'disagree' | 'unknown' {
+  const ours = nameWords(ourFullName);
+  const theirAll = nameWords(theirs.name);
+  if (ours.length < 2) return 'unknown';
+  // The last word on each side is the family name ("A. Cory Maloy": Cory is given, not a second family word).
+  const ourGiven = ours.slice(0, -1);
+  const theirGiven = [
+    ...nameWords(theirs.first_name ?? ''),
+    ...theirAll.slice(0, -1),
+    ...nameWords(theirs.nickname ?? ''),
+  ];
+  if (!theirGiven.length || theirAll.length < 2 && !theirs.first_name) return 'unknown';
+  const full = (w: string[]) => w.filter((x) => x.length > 1);
+  if (!full(ourGiven).length && !full(theirGiven).length) {
+    // Initials only on both sides: two sets with no letter in common name two people (TN HD-93, task 63: LegiScan
+    // 7170 "G.A. Hardaway" is not our "T.J. Hardaway"; Open States holds them as two). A shared letter decides
+    // nothing ("J." may be "J.M.").
+    const o = new Set(ourGiven), t = new Set(theirGiven);
+    return [...o].some((x) => t.has(x)) ? 'unknown' : 'disagree';
+  }
+  const same = (a: string, b: string): boolean => {
+    if (a === b) return true;
+    const [s, l] = a.length <= b.length ? [a, b] : [b, a];
+    if (s.length >= 3 && l.startsWith(s)) return true;
+    return getNameVariants(a).includes(b) || getNameVariants(b).includes(a);
+  };
+  for (const a of full(ourGiven)) for (const b of full(theirGiven)) if (same(a, b)) return 'agree';
+  // An initial on either side stands for any given name with that letter: legislators go by a middle name
+  // (IN Rep. "Robert B Johnson" is LegiScan's "Blake Johnson") or by initials ("J.M. Lozano").
+  const inits = (w: string[]) => new Set(w.filter((x) => x.length === 1));
+  const oi = inits(ourGiven), ti = inits(theirGiven);
+  if (full(theirGiven).some((b) => oi.has(b[0])) || full(ourGiven).some((a) => ti.has(a[0]))) return 'agree';
+  if (!full(ourGiven).length || !full(theirGiven).length) return 'unknown';
+  return 'disagree';
+}
+
 export interface SeatCandidate {
   politicianId: string;
   fullName: string;
@@ -222,12 +275,13 @@ export type PairResult =
 
 /**
  * Pair a LegiScan person with one of our politicians: their LegiScan seat must equal a seat the politician holds or
- * held, their family names must agree, exactly one politician may qualify, and that politician must already carry a
+ * held, their family names must agree, exactly one politician may qualify, its given name must not disagree
+ * (givenAgrees), and that politician must already carry a
  * trusted Open States id (the weekly member-ids sync, which runs first in the same cron, gives one to every seated
  * member it can match by seat). Anything else is unmatched and is logged, never guessed.
  */
 export function pairLegiscanPerson(
-  person: { role: string; district: string; name: string },
+  person: { role: string; district: string } & LegiscanPersonName,
   candidates: SeatCandidate[],
   familyAgrees: (ourFullName: string, theirName: string) => boolean,
 ): PairResult {
@@ -239,6 +293,9 @@ export function pairLegiscanPerson(
   if (!named.length) return { ok: false, reason: `${seatText(seat)} is held by ${atSeat.map((c) => c.fullName).join('; ')}; no family name agrees` };
   if (named.length > 1) return { ok: false, reason: `${named.length} politicians at ${seatText(seat)} share the family name (${named.map((c) => c.fullName).join('; ')})` };
   const [c] = named;
+  if (givenAgrees(c.fullName, person) === 'disagree') {
+    return { ok: false, reason: `${seatText(seat)}: ${c.fullName} shares the family name but not the given name (LegiScan: ${person.name})` };
+  }
   if (!c.hasTrustedOpenStatesId) return { ok: false, reason: `${c.fullName} has no trusted Open States id yet` };
   return { ok: true, politicianId: c.politicianId, rule: `LegiScan seat ${seatText(seat)} = a seat held by the politician; family name agrees; politician has a seat-matched Open States id` };
 }

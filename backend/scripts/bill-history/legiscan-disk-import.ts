@@ -2,7 +2,7 @@
  * legiscan-disk-import.ts — bill history from LegiScan dataset FOLDERS already on disk (task 4.IN-b; ADR 0010
  * amendment "LegiScan from disk where it holds more"). Dry run by default. Never calls LegiScan: no counted query.
  *
- *   npx tsx scripts/bill-history/legiscan-disk-import.ts --state IN --datasets <dir> --sessions 1408,1526 \
+ *   npx tsx scripts/bill-history/legiscan-disk-import.ts --state IN --datasets <dir> --sessions 1408,1526 [--chamber lower] \
  *     [--json <out.json>] [--emit <dir>] [--apply]
  *
  *   --datasets  the folder holding `<ST>-<session_id>/` dataset folders and `_lists/<ST>.json` (the saved dataset list),
@@ -13,6 +13,16 @@
  *   --corrections  backend/data/bill-history/legiscan-corrections.tsv: values the official roll call contradicts. Applied
  *               to the plan before writing; a row that no longer matches its dataset, or matches nothing, refuses the
  *               load. Every row for a requested session must be used.
+ *   --chamber   lower|upper: plan only that chamber's roll calls (TX: LegiScan files many Senate record votes under the
+ *               wrong bill; its House roll calls match the House Journal, 2026-12-08). Bills and sponsors are planned whole.
+ *   roll-call-copies.tsv (always read): a listed LegiScan copy is not planned; a look-alike group the file has not
+ *               decided (one bill, date, chamber, totals and question, each with a voter) is refused whole and listed.
+ *   --only-people  politician ids (uuid, comma-separated): plan the session as usual (same --chamber as its load), but
+ *               write only these people's member votes, cosponsor links and primary sponsorships (a sponsorship only fills
+ *               a NULL). For people whose trusted LegiScan id was added after the session was loaded (ADR 0010 § 5; TX 85th
+ *               Regular, CA_0650). The read-back still compares the session with the FULL plan, so it passes only when the
+ *               stored rows plus these people's rows make the whole session. Refused for a person with no trusted
+ *               LegiScan id in the dataset (src/lib/legiscan/diskOnlyPeople.ts), and with --emit.
  *   --apply     write each session in one transaction (openstates/billHistoryWrite.ts, rows with source 'legiscan'),
  *               then read it back by session_id and fail unless the stored counts equal the plan. Every bill goes on
  *               the topic queue (reason 'legiscan-backfill', task 1.4) and its LegiScan subjects are stored.
@@ -38,12 +48,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
+import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import type { SessionPlan } from '../../src/lib/openstates/billHistory.js';
 import { writeSessionPlan } from '../../src/lib/openstates/billHistoryWrite.js';
 import { openDiskDataset, parseCorrections, planDiskSession, readPeople, type Correction } from '../../src/lib/legiscan/diskHistory.js';
 import { loadSeatCandidates } from '../../src/lib/legiscan/importer.js';
 import { isCommitteeRecord, jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
 import { pairLegiscanPerson } from '../../src/lib/legiscanSeatCheck.js';
+import { narrowDiskPlanToPeople } from '../../src/lib/legiscan/diskOnlyPeople.js';
 import { familyAgrees } from '../../src/lib/legislatorSeatMatch.js';
 
 const argv = process.argv.slice(2);
@@ -53,8 +65,12 @@ const root = arg('--datasets');
 const sessionIds = (arg('--sessions') ?? '').split(',').map((s) => s.trim()).filter(Boolean).map(Number);
 const apply = argv.includes('--apply');
 const emitDir = arg('--emit');
+const chamberArg = arg('--chamber');
+const onlyPeople = arg('--only-people') !== undefined ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
+if (onlyPeople && emitDir) { console.error('--only-people writes a part of the plan: not with --emit'); process.exit(2); }
+if (chamberArg !== undefined && chamberArg !== 'lower' && chamberArg !== 'upper') { console.error('--chamber must be lower or upper'); process.exit(2); }
 if (!state || !/^[A-Z]{2}$/.test(state) || !root || !sessionIds.length || sessionIds.some((s) => !Number.isInteger(s) || s <= 0)) {
-  console.error('usage: --state XX --datasets <dir> --sessions <id,id> [--json <file>] [--emit <dir>] [--apply]');
+  console.error('usage: --state XX --datasets <dir> --sessions <id,id> [--chamber lower|upper] [--json <file>] [--emit <dir>] [--apply]');
   process.exit(2);
 }
 const TRUSTED = ['seat', 'id_crosswalk', 'manual'];
@@ -110,8 +126,16 @@ async function main(): Promise<number> {
     const ambiguous = new Set<number>();
     for (const [id, pids] of byId) { if (pids.size === 1) bridge.set(id, [...pids][0]); else ambiguous.add(id); }
 
-    const plan = planDiskSession({ state: state!, dataset: ds, entry, bridge, ambiguous, corrections: allCorrections.filter((x) => x.sessionId === sid) });
+    const plan = planDiskSession({
+      state: state!, dataset: ds, entry, bridge, ambiguous, corrections: allCorrections.filter((x) => x.sessionId === sid),
+      copies: sessionCopies(loadCopies(), state!, 'legiscan', String(sid)), chambers: chamberArg ? new Set([chamberArg]) : undefined,
+    });
     plans.push(plan);
+    if (onlyPeople) {
+      // plan.counts stay the FULL plan's (the read-back target, and what the lines below print); only the rows to write narrow.
+      const r = narrowDiskPlanToPeople(plan, onlyPeople, bridge);
+      console.log(`--only-people ${sid}: writing ${n(r.votes)} member votes (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${n(r.perPerson[id] ?? 0)}`).join(', ')}), ${n(r.cosponsorships)} cosponsorships, ${n(r.sponsored)} bills they sponsor (fills a NULL only)`);
+    }
 
     // Leads: who among the skipped people our seat history could pair. A report only; nothing is written.
     const byPerson = new Map(people.map((p) => [Number(p.people_id), p]));
@@ -122,7 +146,7 @@ async function main(): Promise<number> {
         peopleId: Number(u.personId), name: String(p.name ?? '?'), role: String(p.role ?? ''), district: String(p.district ?? ''),
         votes: 0, sponsorships: 0,
         seatPair: (() => {
-          const r = pairLegiscanPerson({ role: String(p.role ?? ''), district: String(p.district ?? ''), name: String(p.name ?? '') }, candidates, familyAgrees);
+          const r = pairLegiscanPerson({ role: String(p.role ?? ''), district: String(p.district ?? ''), name: String(p.name ?? ''), first_name: String(p.first_name ?? ''), nickname: String(p.nickname ?? '') }, candidates, familyAgrees);
           return r.ok ? `pairs by seat with ${r.politicianId} (${r.rule})` : `no seat pair: ${r.reason}`;
         })(),
       };
@@ -138,6 +162,10 @@ async function main(): Promise<number> {
     const k = plan.corrected;
     if (corrFile) console.log(`  corrections (official roll call): members ${k.membersApplied} applied + ${k.membersNotHeld} checked, not held · tallies ${k.talliesApplied} (${n(k.rowsRetallied)} rows)`);
     console.log(`  roll calls left out: no held voter ${n(c.rollCallsNoHeldVoter)} · on no bill of the dataset ${n(c.rollCallsNoBill)} · bill mismatch ${n(c.rollCallsOtherSession)}`);
+    const la = plan.lookalike;
+    console.log(`  look-alikes (roll-call-copies.tsv): listed copies ${n(la.listedCopies)} · undecided groups' roll calls refused ${n(la.undecidedRollCalls)}` +
+      (chamberArg ? ` · other chamber left out ${n(la.chamberLeftOut)} (--chamber ${chamberArg})` : ''));
+    if (la.undecided.length) console.log(`    undecided: ${la.undecided.slice(0, 12).join(' ')}${la.undecided.length > 12 ? ` … (+${la.undecided.length - 12}; --json lists all)` : ''}`);
   }
 
   const leadList = [...leads.values()].sort((a, b) => b.votes - a.votes);
@@ -157,7 +185,7 @@ async function main(): Promise<number> {
   const jsonOut = arg('--json');
   if (jsonOut) {
     fs.writeFileSync(jsonOut, JSON.stringify({
-      state, sessions: plans.map((p) => ({ identifier: p.identifier, session: p.session, counts: p.counts, unmatched: p.unmatched })), leads: leadList,
+      state, sessions: plans.map((p) => ({ identifier: p.identifier, session: p.session, counts: p.counts, unmatched: p.unmatched, lookalike: (p as { lookalike?: unknown }).lookalike })), leads: leadList,
     }, null, 1));
     console.log(`wrote ${jsonOut}`);
   }
@@ -175,7 +203,7 @@ async function applyPlans(plans: SessionPlan[]): Promise<boolean> {
     try {
       await client.query('BEGIN');
       const t0 = Date.now();
-      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p);
+      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p, { fillSponsorOnly: !!onlyPeople });
       const rb = (await client.query(
         `WITH b AS (SELECT id, sponsor_id, source FROM essentials.legislative_bills WHERE session_id = $1)
          SELECT (SELECT count(*) FROM b) AS bills,

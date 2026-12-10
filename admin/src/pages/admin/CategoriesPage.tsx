@@ -53,7 +53,7 @@ function CategoryCard({
     <div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-lg p-4">
       <div className="flex items-center justify-between mb-3">
         <h3 className="text-sm font-semibold text-gray-900 dark:text-white">{category.title}</h3>
-        <span className="text-xs text-gray-400 dark:text-gray-500">
+        <span className="text-xs text-gray-500 dark:text-gray-400">
           {category.topics.length} topic{category.topics.length !== 1 ? 's' : ''}
         </span>
       </div>
@@ -191,7 +191,7 @@ export function CategoriesPage() {
           ))}
         </div>
       ) : categories.length === 0 ? (
-        <p className="text-sm text-gray-400 dark:text-gray-500">No categories yet.</p>
+        <p className="text-sm text-gray-500 dark:text-gray-400">No categories yet.</p>
       ) : (
         <div className="space-y-4">
           {categories.map((category) => (

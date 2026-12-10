@@ -20,7 +20,7 @@ function plan(votes = 2): SessionPlan {
 }
 
 /** A fake database. `held` names the tables where another source's row blocks the upsert. */
-function fakeDb(held: Partial<Record<'sessions' | 'bills' | 'votes', boolean>> = {}) {
+function fakeDb(held: Partial<Record<'sessions' | 'bills' | 'votes' | 'staleCosponsor', boolean>> = {}) {
   const calls: Array<{ sql: string; params: unknown[] }> = [];
   const query = async (sql: string, params: unknown[]) => {
     calls.push({ sql, params });
@@ -31,6 +31,7 @@ function fakeDb(held: Partial<Record<'sessions' | 'bills' | 'votes', boolean>> =
       return { rows };
     }
     if (sql.includes('INTO essentials.legislative_bill_cosponsors')) return { rows: [], rowCount: params.length / 2 };
+    if (sql.includes('DELETE FROM essentials.legislative_bill_cosponsors')) return { rows: [], rowCount: held.staleCosponsor ? 1 : 0 };
     if (sql.includes('INTO essentials.legislative_votes')) return { rows: [], rowCount: params.length / 10 - (held.votes ? 1 : 0) };
     if (sql.includes('essentials.bill_source_subjects')) {
       const rows = JSON.parse(params[0] as string) as unknown[];
@@ -46,10 +47,24 @@ describe('writeSessionPlan (ADR 0010 § 3)', () => {
   it('writes the session, bills with sponsor, cosponsors and votes, on Open States ids only', async () => {
     const db = fakeDb();
     const w = await writeSessionPlan(db.query, plan());
-    expect(w).toEqual({ sessionId: 'ses-1', bills: 2, sponsors: 1, cosponsorsInserted: 1, votes: 2, subjectsAdded: 2, subjectsRemoved: 0, queued: 2 });
+    expect(w).toEqual({ sessionId: 'ses-1', bills: 2, sponsors: 1, cosponsorsInserted: 1, cosponsorsDroppedAsSponsor: 0, votes: 2, subjectsAdded: 2, subjectsRemoved: 0, queued: 2 });
     for (const c of db.calls.filter((x) => /DO UPDATE/.test(x.sql))) expect(c.sql).toMatch(/WHERE essentials\.legislative_\w+\.source = 'openstates'/);
     const vote = db.calls.find((c) => c.sql.includes('INTO essentials.legislative_votes'))!;
     expect(vote.params.slice(0, 4)).toEqual(['pol-0', 'row-ocd-bill/1', 'ses-1', 'ocd-vote/1']);
+  });
+
+  // A lead named later (South Dakota from the record, task 39) was stored as a cosponsor by the earlier run: a bill's
+  // sponsor is never also its cosponsor (both importers keep them apart), so that one link goes, for planned pairs only.
+  it('drops a stored cosponsor link of the bill\'s planned sponsor, on this source\'s bills, and counts it', async () => {
+    const db = fakeDb({ staleCosponsor: true });
+    const w = await writeSessionPlan(db.query, plan());
+    expect(w.cosponsorsDroppedAsSponsor).toBe(1);
+    const del = db.calls.filter((c) => c.sql.includes('DELETE FROM essentials.legislative_bill_cosponsors'));
+    expect(del).toHaveLength(1);
+    expect(del[0].params).toEqual(['row-ocd-bill/1', 'pol-A']);
+    expect(del[0].sql).toMatch(/b\.source = 'openstates'/);
+    const at = (needle: string) => db.calls.findIndex((c) => c.sql.includes(needle));
+    expect(at('DELETE FROM essentials.legislative_bill_cosponsors')).toBeGreaterThan(at('INTO essentials.legislative_bills'));
   });
 
   it('stores subjects as source openstates and queues EVERY bill written, subjects or not (task 1.4)', async () => {
@@ -136,5 +151,32 @@ describe('writeSessionPlan with a LegiScan disk plan (task 4.IN-b)', () => {
     await expect(writeSessionPlan(fakeDb().query, b)).rejects.toThrow(/not a legiscan session row/);
     const c = plan(); c.session!.externalId = '2017';
     await expect(writeSessionPlan(fakeDb().query, c)).rejects.toThrow(/not a openstates session row/);
+  });
+});
+
+// task 9x FL follow-ups (2026-12-08): --only-people on a session a LegiScan supplement filled must not write the plan's
+// NULL over a stored sponsor, and drops a cosponsor link only where the stored sponsor is the planned one.
+describe('writeSessionPlan fillSponsorOnly (--only-people on a supplemented session)', () => {
+  it('by default sets the planned sponsor (a NULL included) over the stored one', async () => {
+    const db = fakeDb();
+    await writeSessionPlan(db.query, plan());
+    const bills = db.calls.find((c) => c.sql.includes('INTO essentials.legislative_bills'))!;
+    expect(bills.sql).toMatch(/sponsor_id = EXCLUDED\.sponsor_id,/);
+  });
+  it('with fillSponsorOnly keeps a stored sponsor and fills only a NULL', async () => {
+    const db = fakeDb();
+    await writeSessionPlan(db.query, plan(), { fillSponsorOnly: true });
+    const bills = db.calls.find((c) => c.sql.includes('INTO essentials.legislative_bills'))!;
+    expect(bills.sql).toMatch(/sponsor_id = COALESCE\(essentials\.legislative_bills\.sponsor_id, EXCLUDED\.sponsor_id\),/);
+    expect(bills.sql).not.toMatch(/sponsor_id = EXCLUDED\.sponsor_id/);
+  });
+  it('with fillSponsorOnly drops a cosponsor link only where the stored sponsor is the planned one', async () => {
+    const db = fakeDb({ staleCosponsor: true });
+    await writeSessionPlan(db.query, plan(), { fillSponsorOnly: true });
+    const del = db.calls.find((c) => c.sql.includes('DELETE FROM essentials.legislative_bill_cosponsors'))!;
+    expect(del.sql).toMatch(/AND b\.sponsor_id = v\.politician_id/);
+    const plain = fakeDb({ staleCosponsor: true });
+    await writeSessionPlan(plain.query, plan());
+    expect(plain.calls.find((c) => c.sql.includes('DELETE FROM essentials.legislative_bill_cosponsors'))!.sql).not.toMatch(/b\.sponsor_id = v\.politician_id/);
   });
 });

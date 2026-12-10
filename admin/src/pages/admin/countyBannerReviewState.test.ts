@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   emptyKind, keepBlocker, savingLineText, saveStampText, frameStatus, creditLine, mergeSaved,
+  splitOptions, filterCounties, filterCounts, emptyFilterText, CARRIED_CHOICE_RANK,
   type CountyReviewRow, type CandidateRow,
 } from './countyBannerReviewState';
 
@@ -197,5 +198,95 @@ describe('keepBlocker and the frame (review I8)', () => {
   it('still allows a keep when the frame is fine', () => {
     const c = county({ focus: '50% 30%', verticalAnchor: 0.3 });
     expect(keepBlocker(c, 'File:A.jpg', false, new Set())).toBeNull();
+  });
+});
+
+describe('splitOptions — the carried-over choice (the 6th option)', () => {
+  it('leaves an ordinary page alone and carries nothing', () => {
+    const c = county({ candidates: [candidate(), candidate({ commonsTitle: 'File:B.jpg', rankPosition: 1 })] });
+    const { page, carried } = splitOptions(c);
+    expect(page).toHaveLength(2);
+    expect(carried).toBeNull();
+  });
+
+  it('splits off a kept photograph the new sweep no longer offers', () => {
+    // The exact shape a re-sweep produces: five fresh options, plus the operator's own choice
+    // carried on at CARRIED_CHOICE_RANK because the new page does not contain it.
+    const old = candidate({ commonsTitle: 'File:OLD.jpg', rankPosition: CARRIED_CHOICE_RANK });
+    const c = county({
+      status: 'keep', chosenTitle: 'File:OLD.jpg',
+      candidates: [candidate(), candidate({ commonsTitle: 'File:B.jpg', rankPosition: 1 }), old],
+    });
+    const { page, carried } = splitOptions(c);
+    expect(carried).toBe(old);
+    expect(page.map((p) => p.commonsTitle)).toEqual(['File:A.jpg', 'File:B.jpg']);
+  });
+
+  it('stops calling it the current choice once the operator has chosen something else', () => {
+    // 🔴 The rank alone must not make it theirs. After they keep a different photograph,
+    // chosen_title has moved and this is just a stale option awaiting the next import.
+    const old = candidate({ commonsTitle: 'File:OLD.jpg', rankPosition: CARRIED_CHOICE_RANK });
+    const c = county({ status: 'keep', chosenTitle: 'File:A.jpg', candidates: [candidate(), old] });
+    expect(splitOptions(c).carried).toBeNull();
+    expect(splitOptions(c).page).toHaveLength(2);
+  });
+
+  it('does not carry a high-ranked option that was never chosen', () => {
+    const c = county({ chosenTitle: null, candidates: [candidate({ rankPosition: CARRIED_CHOICE_RANK })] });
+    expect(splitOptions(c).carried).toBeNull();
+  });
+});
+
+describe('filterCounties / filterCounts — finding the counties still unanswered', () => {
+  const rows = [
+    county({ geoid: '06001', status: 'keep' }),
+    county({ geoid: '06003', status: 'pending' }),
+    county({ geoid: '06005', status: 'needs_another_look' }),
+    county({ geoid: '06007', status: 'pending' }),
+  ];
+
+  it('counts every status separately', () => {
+    expect(filterCounts(rows)).toEqual({ pending: 2, needs_another_look: 1, keep: 1, all: 4 });
+  });
+
+  it('shows only the undecided ones', () => {
+    expect(filterCounties(rows, 'pending').map((r) => r.geoid)).toEqual(['06003', '06007']);
+  });
+
+  it('keeps needs_another_look OUT of pending — it is a decision, not a gap', () => {
+    // The blank ruling: "those choices I would rather have blank than to use the provided
+    // options". Folding it into "unanswered" would report the operator's decision back to
+    // them as unfinished work.
+    expect(filterCounties(rows, 'pending').map((r) => r.geoid)).not.toContain('06005');
+    expect(filterCounties(rows, 'needs_another_look').map((r) => r.geoid)).toEqual(['06005']);
+  });
+
+  it('shows everything under all', () => {
+    expect(filterCounties(rows, 'all')).toHaveLength(4);
+  });
+
+  it('keeps a county decided in this session on screen so its save stamp can be read', () => {
+    // 🔴 Without this the card vanishes the instant the save returns, taking the only
+    // evidence the write landed with it.
+    const after = rows.map((r) => (r.geoid === '06003' ? { ...r, status: 'keep' as const } : r));
+    expect(filterCounties(after, 'pending', new Set(['06003'])).map((r) => r.geoid))
+      .toEqual(['06003', '06007']);
+  });
+});
+
+describe('emptyFilterText — an empty list must say which kind of empty', () => {
+  it('says the work is finished rather than showing nothing', () => {
+    const counts = { pending: 0, needs_another_look: 0, keep: 58, all: 58 };
+    expect(emptyFilterText('pending', counts)).toMatch(/Nothing left to decide/i);
+  });
+
+  it('says the state is not loaded when there are genuinely no rows', () => {
+    const counts = { pending: 0, needs_another_look: 0, keep: 0, all: 0 };
+    expect(emptyFilterText('pending', counts)).toMatch(/no counties in the review table/i);
+  });
+
+  it('is null when the filter has something to show', () => {
+    const counts = { pending: 3, needs_another_look: 0, keep: 55, all: 58 };
+    expect(emptyFilterText('pending', counts)).toBeNull();
   });
 });

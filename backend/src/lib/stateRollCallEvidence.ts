@@ -71,7 +71,7 @@ import { ME_HOUSE_ROSTERS, ME_SENATE_LISTS, type MeHouseMember } from './maineLe
 
 export const STATE_VOTES = ['Yea', 'Nay', 'Absent or not voting'] as const;
 export type StateVote = (typeof STATE_VOTES)[number];
-type Chamber = 'House' | 'Senate';
+export type Chamber = 'House' | 'Senate';
 
 export interface StateRollCallRef { state: string; stateName: string; chamber: Chamber; session: string; rollNum: number }
 
@@ -1127,8 +1127,147 @@ function mdMember(listed: string): { sur: string; given: string[]; full: string 
   return { sur: fold(m[1]), given: fold(m[2].replace(/["“][^"”]*["”]/g, ' ')).split(' ').filter(Boolean), full: squash(`${m[2]} ${m[1]}${m[3] ? ` ${m[3]}` : ''}`) };
 }
 
+/** A member's own page as of a session: it says when they were seated (mdSeatedOn). */
+function mdMemberPage(key: string, session: string): string {
+  return `${MD_SITE}mgawebsite/Members/Details/${encodeURIComponent(key)}?ys=${session}`;
+}
+
+const MD_MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+/** A day as a member page prints it: "February 5, 2025" (to the day) or "2015" (the year only). */
+interface MdDay { y: number; m?: number; d?: number }
+const MD_FULL_DAY = `(?:${MD_MONTH_NAMES.join('|')}) \\d{1,2},? \\d{4}`;
+const MD_DAY = `(?:${MD_FULL_DAY}|\\d{4})`;
+function mdDay(s: string): MdDay {
+  const m = new RegExp(`^(${MD_MONTH_NAMES.join('|')}) (\\d{1,2}),? (\\d{4})$`, 'i').exec(s);
+  return m ? { y: Number(m[3]), m: MD_MONTH_NAMES.findIndex((n) => n.toLowerCase() === m[1].toLowerCase()) + 1, d: Number(m[2]) } : { y: Number(s) };
+}
+/** -1, 0 or 1 when the vote's day is surely before, on or after the printed day; null when the printed year is the vote's year and no day is printed. */
+function mdCompare(vote: string, day: MdDay): number | null {
+  const [y, m, d] = vote.split('-').map(Number);
+  if (y !== day.y) return y < day.y ? -1 : 1;
+  if (day.m === undefined) return null;
+  return Math.sign((m - day.m!) * 40 + (d - day.d!));
+}
+/** Misspellings a member page prints, each read on a page (2026-12-07): "Januaey 11, 2023" (taveras01, 2026RS). */
+const MD_TENURE_TYPOS: [RegExp, string][] = [[/\bJanuaey\b/g, 'January']];
+
+/**
+ * When a member was in a chamber, from the Tenure entry of their page as of the session. The pages say it in many
+ * ways; only these are read (each seen on a 2013-2026 member page, 2026-12-07), and any other sentence is passed
+ * over. Where the chamber is printed it may be "Maryland Senate", "Senate", "Maryland House of Delegates", "House of
+ * Delegates" or "House".
+ *  A start (the member sits from that day on):
+ *  - "Member of the Senate since February 5, 2025" (or "since 2015")
+ *  - "Sworn into the Maryland Senate on January 8, 2020"; "Sworn in as a member of the House on March 10, 2003";
+ *    "Appointed and sworn in as a member of the House of Delegates, June 12, 2006"
+ *  - "[First] appointed to the Senate [on|,] June 22, 2009"; "Appointed to the Senate and sworn in on February 2, 2015"
+ *  - "Appointed to the Maryland Senate February 3, 2016. Sworn in February 4, 2016"; "Member of the Senate since
+ *    2007. Sworn in on September 5, 2007"
+ *  - "First elected to the Maryland Senate in 2014. Member since 2015"
+ *  - "Member of the House ... Representing District 31B, Anne Arundel County, beginning January 14, 2015" (or "from")
+ *  - where the entry names neither chamber: "Member of the Maryland General Assembly since January 12, 2022" (with
+ *    "First elected to the House" beside it, it names the House: then it is the House's), "Appointed November 8,
+ *    2013, and sworn in on November 19, 2013"
+ *  A past stint: "Member of the House [of Delegates][,|-] [representing District 3A,] 2015-2023" (or "1999 to 2015"),
+ *  "Member of the House of Delegates [from] May 16, 2019 to January 8, 2025".
+ */
+export function mdTenure(raw: string, chamber: Chamber): { from: MdDay; to?: MdDay }[] {
+  const text = MD_TENURE_TYPOS.reduce((t, [re, to]) => t.replace(re, to), raw);
+  const c = chamber === 'Senate' ? '(?:Maryland )?Senate' : '(?:Maryland )?House(?: of Delegates)?';
+  const other = chamber === 'Senate' ? /\bHouse\b|\bDelegates?\b/ : /\bSenate\b|\bSenator\b/;
+  const spans: { from: MdDay; to?: MdDay }[] = [];
+  const all = (re: string, f: (m: RegExpExecArray) => { from: MdDay; to?: MdDay }): void => {
+    for (const m of text.matchAll(new RegExp(re, 'gi'))) spans.push(f(m as RegExpExecArray));
+  };
+  const from = (m: RegExpExecArray) => ({ from: mdDay(m[1]) });
+  all(`Member of the ${c} since (${MD_DAY})\\b`, from);
+  all(`Sworn into the ${c} on (${MD_FULL_DAY})`, from);
+  all(`Sworn in as a member of the ${c},? (?:on )?(${MD_FULL_DAY})`, from);
+  all(`(?:First )?Appointed to the ${c}(?:,| on)? (${MD_FULL_DAY})`, from);
+  all(`Appointed to the ${c}[^.]*? sworn in (?:on )?(${MD_FULL_DAY})`, from);
+  all(`(?:Appointed to the ${c}|Member of the ${c} since)[^.]*\\. Sworn in (?:on )?(${MD_FULL_DAY})`, from);
+  all(`First elected to the ${c}[^.]*\\. Member since (${MD_DAY})\\b`, from);
+  all(`Member of the ${c}[^.]*\\. Representing District [^.]*? (?:beginning|from) (${MD_FULL_DAY})`, from);
+  if (!other.test(text)) {
+    all(`Member of the (?:Maryland )?General Assembly since (${MD_DAY})\\b`, from);
+    if (!new RegExp(c, 'i').test(text)) all(`^Appointed ${MD_FULL_DAY},? and sworn in (?:on )?(${MD_FULL_DAY})`, from);
+  }
+  all(`Member of the ${c}(?:,|-| -)? (?:representing [^,]+, )?(\\d{4}) ?(?:-|–| to ) ?(\\d{4})\\b`, (m) => ({ from: mdDay(m[1]), to: mdDay(m[2]) }));
+  all(`Member of the ${c} (?:representing [^,]*? )?(?:from )?(${MD_FULL_DAY}) to (${MD_FULL_DAY})`, (m) => ({ from: mdDay(m[1]), to: mdDay(m[2]) }));
+  return spans;
+}
+
+/**
+ * Was the member seated in the vote's chamber on its day? Read from their own page as of the session: true or false,
+ * or why it cannot be told (a page that is not theirs or not the session's, no tenure the reader knows, or a
+ * year-only date in the vote's own year). A member first seated after the vote (Carl Jackson, seated 2025-02-05,
+ * named by the committee pages for a 2025-01-30 vote that was Michael Jackson's) is not the label's.
+ */
+function mdSeatedOn(html: string, key: string, r: MdVoteRef, date: string): boolean | string {
+  const sel = /<select[^>]*id="valueSessions"[^>]*>\s*<option[^>]*>([^<]*)<\/option>\s*<\/select>/.exec(html);
+  const photo = [...html.matchAll(/<img [^>]*src="\/(\d{4})RS\/images\/([^"/]+)\.jpg"/g)];
+  if (!sel || squash(sel[1]) !== `${r.session.slice(0, 4)} Regular Session` || !photo.length
+    || photo.some((p) => decodeURIComponent(p[2]).toLowerCase() !== key || `${p[1]}RS` !== r.session)) return `the member page ${key} is not that member's page for this session`;
+  const ten = /<dt>\s*Tenure\s*<\/dt>\s*<dd>([\s\S]*?)<\/dd>/.exec(html);
+  const spans = ten ? mdTenure(htmlText(ten[1]), r.chamber) : [];
+  if (!spans.length) return `the member page ${key} says nothing the reader knows of when the member was seated in the ${r.chamber}`;
+  // several starts tell of one stint (appointed, then sworn in): the member is seated from the latest of them
+  const key3 = (d: MdDay): number => d.y * 10_000 + (d.m ?? 0) * 100 + (d.d ?? 0);
+  const open = spans.filter((s) => !s.to).sort((a, b) => key3(b.from) - key3(a.from));
+  let unsure = false;
+  for (const s of [...open.slice(0, 1), ...spans.filter((x) => x.to)]) {
+    const a = mdCompare(date, s.from);
+    const b = s.to ? mdCompare(date, s.to) : -1;
+    if (a === null || b === null) { if (a !== -1 && b !== 1) unsure = true; continue; }
+    if (a >= 0 && b <= 0) return true;
+  }
+  if (unsure) return `the member page ${key} gives only a year, the vote's own, for when the member was in the ${r.chamber}`;
+  // The committee pages list the member for this session, so a member not seated on the day joined after it or left
+  // before it, that year. Any other answer is a sentence the reader did not understand (fisher, 2026RS: "Representing
+  // District 27C, Calvert County, from January 14, 2015", before "from" was read): refused, never kept as printed.
+  const year = Number(date.slice(0, 4));
+  if (open.slice(0, 1).some((s) => s.from.y === year) || spans.some((s) => s.to && s.to.y === year)) return false;
+  return `the member page ${key} does not place the member in the ${r.chamber} in ${year}, and the committee pages list them`;
+}
+
+/** The members a vote's labels name, by key, in the order their pages are read: after the vote and its committee pages. */
+function mdNamedKeys(taken: Map<string, string>): string[] {
+  return [...new Set(taken.values())].sort();
+}
+
 /** The vote, or why it was refused (the first check that failed). */
 function readMaryland(bodies: string[], r: MdVoteRef): MdVoteRecord | { refused: string } {
+  const fail = (refused: string): { refused: string } => ({ refused });
+  const n = 1 + mdCommittees(r.chamber, Number(r.session.slice(0, 4))).length;
+  const named = mdNamed(bodies.slice(0, n), r);
+  if ('refused' in named) return named;
+  const keys = mdNamedKeys(named.taken);
+  if (bodies.length !== n + keys.length) return fail('not the vote, its committee pages and the page of each member it names');
+  // a member seated after the vote's day is not the label's: the label is kept as printed
+  const seated = new Set<string>();
+  for (const [i, key] of keys.entries()) {
+    const s = mdSeatedOn(bodies[n + i], key, r, named.vote.date);
+    if (typeof s === 'string') return fail(s);
+    if (s) seated.add(key);
+  }
+  const { labels, members, taken, vote } = named;
+  const name = (l: string): string => (taken.has(l) && seated.has(taken.get(l)!) ? members.get(taken.get(l)!)!.full : l);
+  const groups = Object.fromEntries(MD_VOTES.map((v) => [v, labels[v].map(name)])) as Record<MdVote, string[]>;
+  return { ...vote, groups };
+}
+
+/** The member pages to read after the vote and its committee pages ([] when those do not read: the reader then says why). */
+export function marylandMemberDocs(bodies: string[], url: string): string[] {
+  const r = parseMarylandVoteUrl(url);
+  if (!r) return [];
+  try {
+    const named = mdNamed(bodies, r);
+    return 'refused' in named ? [] : mdNamedKeys(named.taken).map((k) => mdMemberPage(k, r.session));
+  } catch { return []; }
+}
+
+/** The vote's labels and the committee members they name, from the vote and its committee pages; or why not. */
+function mdNamed(bodies: string[], r: MdVoteRef): { vote: Omit<MdVoteRecord, 'groups'>; labels: Record<MdVote, string[]>; members: Map<string, { sur: string; given: string[]; full: string }>; taken: Map<string, string> } | { refused: string } {
   const fail = (refused: string): { refused: string } => ({ refused });
   const committees = mdCommittees(r.chamber, Number(r.session.slice(0, 4)));
   if (bodies.length !== 1 + committees.length) return fail('not the vote and its committee pages');
@@ -1245,8 +1384,7 @@ function readMaryland(bodies: string[], r: MdVoteRef): MdVoteRecord | { refused:
     }
   }
   if (new Set(taken.values()).size !== taken.size) return fail('two labels name one member');
-  const groups = Object.fromEntries(MD_VOTES.map((v) => [v, labels[v].map((l) => (taken.has(l) ? members.get(taken.get(l)!)!.full : l))])) as Record<MdVote, string[]>;
-  return { state: 'MD', stateName: 'Maryland', chamber: r.chamber, session: r.session, seq: r.seq, bill, question, date, groups };
+  return { vote: { state: 'MD', stateName: 'Maryland', chamber: r.chamber, session: r.session, seq: r.seq, bill, question, date }, labels, members, taken };
 }
 
 const MD_SAID: Record<MdVote, string> = { Yea: 'voted Yea', Nay: 'voted Nay', 'Not voting': 'did not vote', Excused: 'was excused from voting', Absent: 'was absent' };
@@ -5066,13 +5204,22 @@ export function stateRollCallDocs(url: string): string[] | null {
   return formatOf(url) ? [url.trim()] : null;
 }
 
+/**
+ * The documents to fetch after those of stateRollCallDocs, given their bodies, before the vote can be read: for
+ * Maryland, the page of each member its labels name (marylandMemberDocs), which says when the member was seated.
+ * Empty for every other address. The reader takes all the bodies in order: stateRollCallDocs', then these.
+ */
+export function stateRollCallMoreDocs(bodies: string[], url: string): string[] {
+  return parseMarylandVoteUrl(url) ? marylandMemberDocs(bodies, url) : [];
+}
+
 /** A vote whose documents are all files on this machine (California's PUBINFO copy): read with no request at all. */
 export function isLocalStateRollCallUrl(url: string): boolean {
   const docs = parseCaliforniaVoteUrl(url) ? stateRollCallDocs(url) : null;
   return !!docs && docs.every((d) => d.startsWith(CA_DOC));
 }
 
-/** The render of the vote an address names, from the bodies of stateRollCallDocs(url) in order; null when any check fails. */
+/** The render of the vote an address names, from the bodies of stateRollCallDocs(url) and then stateRollCallMoreDocs, in order; null when any check fails. */
 export function readStateRollCallDocs(bodies: string[], url: string): string | null {
   const oh = parseOhioVoteUrl(url);
   if (oh) {

@@ -573,7 +573,86 @@
           "sha256": "bfa22c6da1b64f4da5e61fbe84d7eaa5df9caa24c39f98535162f56a6285db91"
         }
       }
+    },
+    {
+      "id": "504c38bf313c49467dbccc5faf45db168f85f6661092777a36b512744658c49c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0445.html",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-445-2025",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2025-02-26: yea (tally 57–14); census gate: none.",
+      "subjects": [
+        "5 p.m. Monday cure deadline for a voter without ID who cast a provisional ballot at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2025/bills/introduced/HB0445S02.pdf (Open States text id 90107367))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-445-2025.comm-sub.pdf",
+          "sha256": "da86fc3ddecb03954103c52c02d5e83f2fcd0a3a391e3fc3b6c07c06a43ca236"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://sltrib.com/news/politics/2026/10/12/david-shallenberger-faces-karli/ (confirms sitting House District 58 member on the 2026 general-election ballot; nothing on the subject)",
+        "https://sltrib.com/news/politics/2024/10/17/david-shallenberger-joshua (2024 candidate questionnaire; nothing on the subject)",
+        "https://ivoterguide.com/candidate/80677/race/15814/election/1233 (voter-guide profile; photo-ID question marked did not answer)",
+        "official House member page: https://house.utleg.gov/rep/shallenberger/ (page did not identify the member; nothing on the subject)",
+        "blocked: https://ballotpedia.org/David_Shallenberger",
+        "campaign site: none found in search",
+        "news searches on name plus voter ID, mail ballot, proof of citizenship: no quote from him found",
+        "le.utah.gov bill pages: not reviewed beyond bills already on file"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:54:26.616Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity laws",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.david4utah.com (home and about pages read; nothing on the subject)",
+        "official member page https://house.utleg.gov/rep/shallenberger/ (page had no member content; nothing on the subject)",
+        "https://www.sltrib.com/news/politics/2026/10/12/david-shallenberger-faces-karli/ (confirms he is on the 2026 general-election ballot for House District 58; he did not return the questionnaire; nothing on the subject)",
+        "blocked: https://ballotpedia.org/David_Shallenberger (fetch returned empty)",
+        "https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (PDF text unreadable; sponsor role not confirmed)",
+        "web search on his name plus voter ID, mail ballot and election integrity: nothing on the subject in his own words",
+        "not reviewed: https://www.billtrack50.com/legislatordetail/29498",
+        "not reviewed: https://legiscan.com/UT/people/david-shallenberger/id/25728"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:23:52.435Z",
+      "by": "source-collector"
+    }
+  ]
 }

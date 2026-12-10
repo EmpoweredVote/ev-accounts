@@ -63,6 +63,37 @@ describe('assignToCounties', () => {
     await expect(assignToCounties([f('a.jpg', 40.8, -99.7)], '31', q)).rejects.toBeInstanceOf(MissingPolygonError);
   });
 
+  it('batches the containment query so a dense county cannot hit the statement timeout', async () => {
+    // Unbatched, this query's cost is linear in the point count with no index to hide
+    // behind: ~1 ms a point measured on prod, so Los Angeles' 35,727 points would be a
+    // ~38 s query against role timeouts of 8-30 s. Latent, not observed — the CA counties
+    // that came back empty were Commons 429s, not this. See locate.ts.
+    const sizes: number[] = [];
+    const q: QueryFn = async (sql: string, params?: unknown[]) => {
+      if (!/ST_Contains/i.test(sql)) return NE;
+      sizes.push((params![1] as string[]).length);
+      return [];
+    };
+    const files = Array.from({ length: 2300 }, (_, i) => f(`f${i}.jpg`, 40.8, -99.7));
+    await assignToCounties(files, '31', q);
+    expect(sizes).toEqual([1000, 1000, 300]);
+    expect(Math.max(...sizes)).toBeLessThanOrEqual(1000);
+  });
+
+  it('still returns every match when the points span several batches', async () => {
+    // A batched query that dropped results between chunks would look exactly like a
+    // county whose photographs are all outside it.
+    const q: QueryFn = async (sql: string, params?: unknown[]) => {
+      if (!/ST_Contains/i.test(sql)) return NE;
+      // Every point in the chunk lands in Dawson.
+      return (params![1] as string[]).map((title) => ({ geo_id: '31047', title }));
+    };
+    const files = Array.from({ length: 2300 }, (_, i) => f(`f${i}.jpg`, 40.8, -99.7));
+    const r = await assignToCounties(files, '31', q);
+    expect(r.located.get('31047')).toHaveLength(2300);
+    expect(r.outside).toHaveLength(0);
+  });
+
   it("filters on (mtfcc, geo_id), not geo_id alone", async () => {
     let seen = '';
     const q: QueryFn = async (sql: string) => { seen += sql; return /ST_Contains/i.test(sql) ? [] : NE; };

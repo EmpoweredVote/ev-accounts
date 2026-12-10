@@ -46,7 +46,7 @@ function LiveToggle({ topic, onUpdate }: { topic: Topic; onUpdate: () => void })
       onClick={handleToggle}
       disabled={saving}
       className={`px-2 py-0.5 rounded-full text-xs font-medium shrink-0 ml-2 ${
-        isLive ? 'bg-green-100 text-green-700' : 'bg-gray-100 text-gray-500'
+        isLive ? 'bg-green-100 text-green-800' : 'bg-gray-100 text-gray-600'
       } disabled:opacity-50`}
     >
       {isLive ? 'Live' : 'Draft'}
@@ -113,7 +113,7 @@ export function TopicsPage() {
             ))}
           </div>
         ) : topics.length === 0 ? (
-          <p className="text-sm text-gray-400 dark:text-gray-500 px-3 py-2">No topics yet.</p>
+          <p className="text-sm text-gray-500 dark:text-gray-400 px-3 py-2">No topics yet.</p>
         ) : (
           <div className="flex flex-col gap-1">
             {topics.map((t) => (
@@ -122,7 +122,7 @@ export function TopicsPage() {
                 onClick={() => setSelectedId(t.id)}
                 className={`cursor-pointer flex items-center justify-between px-3 py-2 rounded-md border ${
                   selectedId === t.id
-                    ? 'bg-yellow-50 border-ev-yellow'
+                    ? 'bg-yellow-50 dark:bg-yellow-950/40 border-ev-yellow'
                     : 'border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800'
                 }`}
               >
@@ -215,7 +215,7 @@ function SaveButton({
       disabled={state === 'saving'}
       className={`px-3 py-1.5 text-sm rounded-md font-medium transition-colors ${
         state === 'done'
-          ? 'bg-green-600 text-white'
+          ? 'bg-green-700 text-white'
           : state === 'error'
             ? 'bg-red-600 text-white'
             : 'bg-ev-yellow text-ev-black hover:bg-yellow-400 disabled:opacity-50'
@@ -288,7 +288,7 @@ function TopicDetailPanel({
           Assigned lenses
         </label>
         {lenses.length === 0 ? (
-          <p className="text-sm text-gray-400 dark:text-gray-500">Not in any lens.</p>
+          <p className="text-sm text-gray-500 dark:text-gray-400">Not in any lens.</p>
         ) : (
           <div className="flex flex-wrap gap-1.5">
             {lenses.map((lens) => (
@@ -327,7 +327,7 @@ function TopicDetailPanel({
           <div className="space-y-2">
             {stances.map((stance) => (
               <div key={stance.id} className="flex items-center gap-3">
-                <span className="w-5 shrink-0 text-sm font-medium text-gray-400 dark:text-gray-500">
+                <span className="w-5 shrink-0 text-sm font-medium text-gray-500 dark:text-gray-400">
                   {stance.value}
                 </span>
                 <input
@@ -425,7 +425,7 @@ function CreateTopicModal({
             {/* Title */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                Title <span className="text-red-500">*</span>
+                Title <span className="text-red-600 dark:text-red-400">*</span>
               </label>
               <input
                 type="text"
@@ -439,7 +439,7 @@ function CreateTopicModal({
             {/* Question text */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                Question Text <span className="text-red-500">*</span>
+                Question Text <span className="text-red-600 dark:text-red-400">*</span>
               </label>
               <textarea
                 rows={3}
@@ -455,7 +455,7 @@ function CreateTopicModal({
             {/* Short title */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                Short Title <span className="text-gray-400">(optional)</span>
+                Short Title <span className="text-gray-500 dark:text-gray-400">(optional)</span>
               </label>
               <input
                 type="text"
@@ -469,9 +469,9 @@ function CreateTopicModal({
 
             {/* Stances */}
             <div>
-              <label className="block text-xs font-medium text-gray-700 mb-2">
-                Stances <span className="text-red-500">*</span>{' '}
-                <span className="text-gray-400 font-normal">(all 5 required)</span>
+              <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-2">
+                Stances <span className="text-red-600 dark:text-red-400">*</span>{' '}
+                <span className="text-gray-500 dark:text-gray-400 font-normal">(all 5 required)</span>
               </label>
               <div className="flex flex-col gap-2">
                 {form.stances.map((text, i) => (

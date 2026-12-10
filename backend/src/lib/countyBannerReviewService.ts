@@ -23,7 +23,13 @@
 import type { Queryable } from './seasonService.js';
 
 export interface Decision {
-  status: 'keep' | 'needs_another_look';
+  /**
+   * 🔴 `exhausted` IS NOT `needs_another_look`. Both ship a blank banner; the difference is
+   * whether anyone should look again. needs_another_look is an OPEN task, exhausted is a CLOSED
+   * one — somebody came back and there is nothing usable. A queue that cannot say "done" grows
+   * a backlog of work that is already finished (CC_0602).
+   */
+  status: 'keep' | 'needs_another_look' | 'exhausted';
   chosenTitle: string | null;
   verticalAnchor: number | null;
   /** A CSS object-position string, e.g. '50% 30%'. Stored and returned verbatim. */
@@ -51,7 +57,7 @@ export interface CountyReviewRow {
   geoid: string;
   stateUsps: string;
   countyName: string;
-  status: 'pending' | 'keep' | 'needs_another_look';
+  status: 'pending' | 'keep' | 'needs_another_look' | 'exhausted';
   chosenTitle: string | null;
   verticalAnchor: number | null;
   focus: string | null;
@@ -74,6 +80,8 @@ export interface StateSummary {
   pending: number;
   keep: number;
   needsAnotherLook: number;
+  /** Looked at, nothing usable. Counted apart from needsAnotherLook so "open" stays honest. */
+  exhausted: number;
 }
 
 /** A refusal the operator is meant to read. Routes turn this into a 400, never a 500. */
@@ -110,16 +118,32 @@ const STATES_SQL = `
          count(*)                                              AS counties,
          count(*) FILTER (WHERE status = 'pending')            AS pending,
          count(*) FILTER (WHERE status = 'keep')               AS keep,
-         count(*) FILTER (WHERE status = 'needs_another_look') AS needs_another_look
+         count(*) FILTER (WHERE status = 'needs_another_look') AS needs_another_look,
+         count(*) FILTER (WHERE status = 'exhausted')           AS exhausted
     FROM essentials.county_banner_review
    GROUP BY state_usps
    ORDER BY state_usps`;
+
+/**
+ * 🔴 ARCHIVED OPTIONS ARE NOT SERVED, AND THE FILTER IS THE WHOLE OF IT.
+ *
+ * A re-sweep moves every option it no longer offers to rank ARCHIVED_RANK or above rather than
+ * deleting it (ev_api holds no DELETE on that table, by design — see CC_0457 and the band
+ * comment in scripts/county-banners/import-state.ts). Those rows stay as evidence of what an
+ * earlier sweep found. Without this bound they would come straight back onto the review page,
+ * and the operator would be choosing between the new page AND every page before it.
+ *
+ * The one rank BETWEEN the page and the archive is CARRIED_CHOICE_RANK (900): an option the
+ * operator already kept that this sweep no longer offers. It is under the bound deliberately,
+ * so it is still served — last, after the page — and the page labels it.
+ */
+const SERVED_RANK_LIMIT = 9000;
 
 const STATE_COUNTIES_SQL = `
   SELECT r.*,
          (SELECT json_agg(c ORDER BY c.rank_position)
             FROM essentials.county_banner_candidates c
-           WHERE c.geoid = r.geoid) AS candidates
+           WHERE c.geoid = r.geoid AND c.rank_position < ${SERVED_RANK_LIMIT}) AS candidates
     FROM essentials.county_banner_review r
    WHERE r.state_usps = $1
    ORDER BY r.county_name`;
@@ -165,7 +189,7 @@ const DECIDE_SQL = `
   SELECT u.*,
          (SELECT json_agg(c ORDER BY c.rank_position)
             FROM essentials.county_banner_candidates c
-           WHERE c.geoid = u.geoid) AS candidates
+           WHERE c.geoid = u.geoid AND c.rank_position < ${SERVED_RANK_LIMIT}) AS candidates
     FROM upd u`;
 
 const WRITABLE_SQL = `
@@ -229,6 +253,7 @@ export async function listStates(db?: Queryable): Promise<StateSummary[]> {
     pending: num(r.pending),
     keep: num(r.keep),
     needsAnotherLook: num(r.needs_another_look),
+    exhausted: num(r.exhausted),
   }));
 }
 
@@ -252,6 +277,15 @@ export async function recordDecision(
   if (status === 'needs_another_look' && chosenTitle !== null) {
     throw new CountyBannerDecisionError(
       'A county that needs another look ships blank. Clear the chosen option, or mark it a keep.',
+    );
+  }
+
+  // ⚠ The same rule, for the same reason: there is no "nothing here works, and here is what we
+  // chose". The database enforces it too (county_banner_review_blank_ships_blank, widened by
+  // CC_0602); this exists so the operator gets a sentence instead of a constraint violation.
+  if (status === 'exhausted' && chosenTitle !== null) {
+    throw new CountyBannerDecisionError(
+      'A county with nothing usable ships blank. Clear the chosen option, or mark it a keep.',
     );
   }
 

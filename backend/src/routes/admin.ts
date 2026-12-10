@@ -1464,7 +1464,7 @@ router.post('/evidence/:id/rehome', async (req: any, res) => {
 // log rather than in the response.
 
 const countyBannerDecisionSchema = z.object({
-  status: z.enum(['keep', 'needs_another_look']),
+  status: z.enum(['keep', 'needs_another_look', 'exhausted']),
   chosenTitle: z.string().min(1).nullable(),
   verticalAnchor: z.number().min(0).max(1).nullable(),
   focus: z.string().min(1).nullable(),

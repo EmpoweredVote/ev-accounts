@@ -56,7 +56,7 @@ interface Topic {
 type StatusFilter = 'all' | 'green' | 'flagged';
 
 const BADGE_STYLE: Record<'green' | 'flagged', string> = {
-  green: 'bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400',
+  green: 'bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400',
   flagged: 'bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300',
 };
 
@@ -247,7 +247,7 @@ export function EvidenceReviewPage() {
 
       <div className="flex gap-6 items-start">
         <aside className="w-64 shrink-0">
-          <h2 className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-2">
+          <h2 className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-2">
             Candidates
           </h2>
           {candidatesLoading ? (
@@ -271,7 +271,7 @@ export function EvidenceReviewPage() {
                   <p className="text-sm font-medium text-gray-900 dark:text-white truncate">{c.name}</p>
                   <div className="mt-1 flex gap-1.5 flex-wrap">
                     {c.pendingGreen > 0 && (
-                      <span className="text-xs px-1.5 py-0.5 rounded bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400">
+                      <span className="text-xs px-1.5 py-0.5 rounded bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400">
                         {c.pendingGreen} green
                       </span>
                     )}
@@ -302,7 +302,7 @@ export function EvidenceReviewPage() {
                     placeholder="Filter by issue…"
                     className="w-full border border-gray-300 dark:border-gray-600 rounded px-3 py-1.5 text-sm bg-white dark:bg-gray-800 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-ev-blue"
                   />
-                  <p className="mt-0.5 text-[11px] text-gray-400 dark:text-gray-500">Exact match</p>
+                  <p className="mt-0.5 text-[11px] text-gray-500 dark:text-gray-400">Exact match</p>
                 </div>
                 <button
                   type="submit"
@@ -314,7 +314,7 @@ export function EvidenceReviewPage() {
                   <button
                     type="button"
                     onClick={() => { setIssueInput(''); setAppliedIssue(''); }}
-                    className="text-xs text-gray-500 dark:text-gray-400 hover:text-ev-red transition-colors"
+                    className="text-xs text-gray-500 dark:text-gray-400 hover:text-red-700 dark:hover:text-ev-red transition-colors"
                   >
                     Clear
                   </button>
@@ -381,10 +381,10 @@ function MetricsPanel({
   return (
     <section className="mb-6 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 p-4">
       <div className="flex items-center justify-between">
-        <h2 className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider">
+        <h2 className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider">
           Review accuracy
         </h2>
-        {loading && <span className="text-xs text-gray-400 dark:text-gray-500">Loading…</span>}
+        {loading && <span className="text-xs text-gray-500 dark:text-gray-400">Loading…</span>}
       </div>
 
       {error && <LoadError message={error} onRetry={onRetry} />}
@@ -412,7 +412,7 @@ function MetricsPanel({
                     key={r.reason}
                     className="text-xs px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300"
                   >
-                    {r.reason} <span className="text-gray-400 dark:text-gray-500">×{r.n}</span>
+                    {r.reason} <span className="text-gray-600 dark:text-gray-400">×{r.n}</span>
                   </span>
                 ))}
               </div>
@@ -433,7 +433,7 @@ function MetricsPanel({
                 {metrics.byIssue.map((i) => (
                   <li key={i.issue} className="text-xs text-gray-600 dark:text-gray-300 flex justify-between gap-2">
                     <span className="truncate">{i.issue}</span>
-                    <span className="shrink-0 text-gray-400 dark:text-gray-500">
+                    <span className="shrink-0 text-gray-500 dark:text-gray-400">
                       {pct(i.precision)} · {i.accepted}/{i.rejected}
                     </span>
                   </li>
@@ -446,7 +446,7 @@ function MetricsPanel({
                 {metrics.byModel.map((m) => (
                   <li key={m.model ?? 'unknown'} className="text-xs text-gray-600 dark:text-gray-300 flex justify-between gap-2">
                     <span className="truncate">{m.model ?? 'unknown'}</span>
-                    <span className="shrink-0 text-gray-400 dark:text-gray-500">
+                    <span className="shrink-0 text-gray-500 dark:text-gray-400">
                       {pct(m.precision)} · {m.accepted}/{m.rejected}
                     </span>
                   </li>
@@ -496,10 +496,10 @@ function EvidenceCard({
           </div>
           <p className="mt-1.5 text-sm font-medium text-gray-900 dark:text-white">
             {item.issue}
-            {topicTitle && <span className="font-normal text-gray-400 dark:text-gray-500"> · {topicTitle}</span>}
+            {topicTitle && <span className="font-normal text-gray-500 dark:text-gray-400"> · {topicTitle}</span>}
           </p>
         </div>
-        <p className="shrink-0 text-xs text-gray-400 dark:text-gray-500">
+        <p className="shrink-0 text-xs text-gray-500 dark:text-gray-400">
           {new Date(item.createdAt).toLocaleDateString()}
         </p>
       </div>
@@ -515,7 +515,7 @@ function EvidenceCard({
             href={item.deepLink!}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-xs text-ev-blue hover:underline"
+            className="text-xs text-blue-700 dark:text-blue-400 hover:underline"
           >
             View source ↗
           </a>
@@ -530,14 +530,14 @@ function EvidenceCard({
         ))}
       </div>
 
-      {error && <p className="mt-2 text-xs text-ev-red">{error}</p>}
+      {error && <p className="mt-2 text-xs text-red-700 dark:text-ev-red">{error}</p>}
 
       {mode === 'idle' && (
         <div className="mt-3 flex gap-2">
           <button
             onClick={onAccept}
             disabled={saving}
-            className="px-3 py-1.5 rounded bg-green-600 hover:bg-green-700 disabled:opacity-40 text-white text-xs font-medium transition-colors"
+            className="px-3 py-1.5 rounded bg-green-700 hover:bg-green-800 disabled:opacity-40 text-white text-xs font-medium transition-colors"
           >
             {saving ? 'Saving…' : 'Accept'}
           </button>
@@ -616,7 +616,7 @@ function EvidenceCard({
             <button
               onClick={() => onRehome(rehomeTopicId || null, rehomeIssue)}
               disabled={saving || rehomeIssue.trim() === ''}
-              className="px-3 py-1.5 rounded bg-ev-blue hover:bg-ev-blue/90 disabled:opacity-40 text-white text-xs font-medium transition-colors"
+              className="px-3 py-1.5 rounded bg-ev-blue-strong hover:bg-ev-blue-strong/90 disabled:opacity-40 text-white text-xs font-medium transition-colors"
             >
               {saving ? 'Moving…' : 'Confirm re-home'}
             </button>

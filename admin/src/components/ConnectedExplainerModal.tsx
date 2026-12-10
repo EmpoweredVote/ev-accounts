@@ -69,27 +69,27 @@ function TierCard({ headerBg, circleBg, icon, name, subtitle, subtitleClass, ide
         <div className={`w-11 h-11 rounded-full flex items-center justify-center mb-4 ${circleBg}`}>
           {icon}
         </div>
-        <h3 className="text-xl font-bold text-gray-900 tracking-tight mb-0.5">{name}</h3>
+        <h3 className="text-xl font-bold text-gray-900 dark:text-white tracking-tight mb-0.5">{name}</h3>
         <p className={`text-xs font-semibold ${subtitleClass}`}>{subtitle}</p>
       </div>
       {/* Detail area — dark in dark mode, light in light mode */}
       <div className="bg-gray-50 dark:bg-[#1e1e1e] flex-1 p-4 space-y-3">
         <div>
-          <span className="block text-[9px] font-bold tracking-widest uppercase text-gray-400 dark:text-[#4a4a4a] mb-1">IDENTITY</span>
+          <span className="block text-[9px] font-bold tracking-widest uppercase text-gray-500 dark:text-gray-400 mb-1">IDENTITY</span>
           <span className="inline-flex items-center gap-1.5 bg-white dark:bg-[#2a2a2a] border border-gray-200 dark:border-gray-700 rounded-full px-2.5 py-0.5 text-xs text-gray-700 dark:text-gray-300 font-medium">
             <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 ${dotBg}`} />
             {identity}
           </span>
         </div>
         <div>
-          <span className="block text-[9px] font-bold tracking-widest uppercase text-gray-400 dark:text-[#4a4a4a] mb-1">LOGIN</span>
+          <span className="block text-[9px] font-bold tracking-widest uppercase text-gray-500 dark:text-gray-400 mb-1">LOGIN</span>
           <p className="text-xs text-gray-700 dark:text-gray-300">{login}</p>
         </div>
         <div>
-          <span className="block text-[9px] font-bold tracking-widest uppercase text-gray-400 dark:text-[#4a4a4a] mb-1">INTERACTION</span>
+          <span className="block text-[9px] font-bold tracking-widest uppercase text-gray-500 dark:text-gray-400 mb-1">INTERACTION</span>
           <p className="text-xs text-gray-700 dark:text-gray-300">{interaction}</p>
         </div>
-        <p className="text-[11px] text-gray-400 dark:text-gray-500 leading-relaxed">
+        <p className="text-[11px] text-gray-500 dark:text-gray-400 leading-relaxed">
           <span className="font-semibold text-gray-500 dark:text-gray-400">Why: </span>{whyExists}
         </p>
       </div>
@@ -124,7 +124,7 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
 
             {/* Header */}
             <div className="px-8 pt-8 pb-5 text-center">
-              <p className="text-[10px] font-bold tracking-widest uppercase text-ev-teal-light mb-2">
+              <p className="text-[10px] font-bold tracking-widest uppercase text-ev-teal dark:text-ev-teal-light mb-2">
                 EMPOWERED VOTE · PLATFORM OVERVIEW
               </p>
               <h2 className="text-3xl font-bold text-gray-900 dark:text-white tracking-tight mb-1.5">
@@ -142,7 +142,7 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
                 <div className="flex-1 rounded-full bg-ev-teal-light" />
                 <div className="flex-1 rounded-full" style={{ background: '#FF7A65' }} />
               </div>
-              <div className="flex text-[8.5px] font-bold tracking-wider uppercase text-gray-400 dark:text-gray-500">
+              <div className="flex text-[8.5px] font-bold tracking-wider uppercase text-gray-500 dark:text-gray-400">
                 <span className="flex-1 text-center">ANONYMOUS</span>
                 <span className="flex-1 text-center">VERIFIED &amp; PRIVATE</span>
                 <span className="flex-1 text-center">PUBLIC &amp; TRANSPARENT</span>
@@ -183,7 +183,7 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
                 icon={<BullhornIcon />}
                 name="Empower"
                 subtitle="Choose public visibility"
-                subtitleClass="text-ev-red"
+                subtitleClass="text-[#993426]"
                 identity="Public · real name"
                 dotBg="bg-ev-red"
                 login="Yes — authenticated"
@@ -195,15 +195,15 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
             {/* Bottom tagline */}
             <div className="px-8 pt-4 pb-5 flex items-center border-t border-gray-100 dark:border-gray-800">
               <div className="flex-1 flex flex-col items-center gap-0.5">
-                <span className="text-[9px] font-bold tracking-widest uppercase text-ev-yellow">INFORM</span>
+                <span className="text-[9px] font-bold tracking-widest uppercase text-yellow-700 dark:text-ev-yellow">INFORM</span>
                 <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Explore freely</span>
               </div>
-              <span className="text-gray-300 dark:text-gray-600 px-1 text-lg leading-none">→</span>
+              <span className="text-gray-500 dark:text-gray-400 px-1 text-lg leading-none">→</span>
               <div className="flex-1 flex flex-col items-center gap-0.5">
-                <span className="text-[9px] font-bold tracking-widest uppercase text-ev-teal-light">CONNECT</span>
+                <span className="text-[9px] font-bold tracking-widest uppercase text-ev-teal dark:text-ev-teal-light">CONNECT</span>
                 <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Join the conversation</span>
               </div>
-              <span className="text-gray-300 dark:text-gray-600 px-1 text-lg leading-none">→</span>
+              <span className="text-gray-500 dark:text-gray-400 px-1 text-lg leading-none">→</span>
               <div className="flex-1 flex flex-col items-center gap-0.5">
                 <span className="text-[9px] font-bold tracking-widest uppercase" style={{ color: '#FF7A65' }}>EMPOWER</span>
                 <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Lead publicly</span>
@@ -264,7 +264,7 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
               <button
                 type="button"
                 onClick={handleClose}
-                className="block w-full text-center py-2 text-sm text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
+                className="block w-full text-center py-2 text-sm text-gray-500 dark:text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
               >
                 Close
               </button>

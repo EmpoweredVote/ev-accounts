@@ -26,6 +26,55 @@
       "found": 0,
       "at": "2026-11-15T21:13:46.026Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity"
+      ],
+      "places": [
+        "status: candidate for Utah State Board of Education District 11, on the November 2026 general ballot per a Salt Lake Tribune story of 2026-10-12 (https://www.sltrib.com/news/politics/2026/10/12/tracy-nuttall-faces-lacey-peterson/); the office has no votes or bill sponsorships on this subject",
+        "On the Record (0 meetings)",
+        "campaign site: blocked: https://www.voteteamnuttall.com",
+        "blocked: https://www.voteteamnuttall.com/issues",
+        "blocked: https://ballotpedia.org/Tracy_Nuttall",
+        "Utah Policy candidacy announcement (https://utahpolicy.com/?p=76260): read, nothing on the subject",
+        "Salt Lake Tribune candidate story: read, she did not take part in its questionnaire; nothing on the subject",
+        "https://ivoterguide.com/candidate/92068/race/33699/election/1486: read, she did not answer its voting question",
+        "web search on name plus voter ID and election integrity: nothing on the subject",
+        "not reviewed: Vote Smart, Utah Debate Commission, social posts"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:47:43.140Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://utahpolicy.com/?p=76260 (her candidacy announcement for State Board of Education District 11; nothing on the subject)",
+        "https://www.sltrib.com/news/politics/2026/10/12/tracy-nuttall-faces-lacey-peterson/ (confirms she is on the 2026 general ballot for State Board of Education District 11; she declined the paper's survey; nothing on the subject)",
+        "blocked: https://www.voteteamnuttall.com (campaign site, 403 Forbidden)",
+        "blocked: https://ballotpedia.org/Tracy_Nuttall (fetch returned empty; search result shows she is a candidate with no completed candidate survey)",
+        "https://ivoterguide.com/candidate/92068/race/33699/election/1486 (profile page, no answers readable)",
+        "not reviewed: her Facebook and Instagram pages",
+        "nothing on the subject: web search on her name plus voter ID words; state board seat has no vote or bill role on voter ID, so no legislative record searched"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:22:53.654Z",
+      "by": "source-collector"
     }
   ]
 }

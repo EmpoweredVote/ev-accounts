@@ -44,6 +44,93 @@
         "fetched_at": "2026-11-15T21:13:36.814Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f86462883c2ba3ea4a414ab987ddf8fbced2ca5779b1e54c738a9bf296214028",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/gov-cox-speaks-support-save-221650588.html",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "passage": "I'm very supportive of Sen. Lee and the concepts behind the Save Act. I think it's critical, no one should want those who are here illegally voting in our elections,",
+      "note": "Quoted by Deseret News (via Yahoo) at his monthly press conference on the federal SAVE Act, which would require proof of citizenship to register.",
+      "subjects": [
+        "SAVE Act",
+        "proof of citizenship to register",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:19:05.408Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c0c4063cb660b71165b2ca1b9b167152961ff4cb7eca60847cdf8ec69b4bfaf8",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/gov-cox-speaks-support-save-221650588.html",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "passage": "I think the question is, how you do that in a way that makes it so people who should be able to vote can vote and some of those details still need to be worked out, and will be worked out as it moves through Congress,",
+      "note": "Quoted by Deseret News at the same press conference: says the details of the SAVE Act still have to be worked out so eligible voters are not shut out.",
+      "subjects": [
+        "SAVE Act",
+        "proof of citizenship to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:19:05.408Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42684a186f8ecbbb328f136201028a122ad1008b61bd268367779e28c4a6e795",
+      "kind": "record",
+      "url": "https://www.ksl.com/article/51283605/governor-inks-127m-income-tax-cut-bill-phasing-out-automatic-vote-by-mail",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-300-2025",
+      "act": "signed",
+      "note": "Governor signed H.B. 300: voters write the last four digits of a state ID on the mail ballot, and automatic mail ballots become opt-in by 2029. KSL reports the signing.",
+      "subjects": [
+        "mail-ballot ID",
+        "ID number with mail ballot"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:19:05.408Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "49ca395c7501656f39bdb3f009edb928d4eb6a0db9a981815f64d6a631362502",
+      "kind": "record",
+      "url": "https://news.ballotpedia.org/2026/04/08/utah-enacts-proof-of-citizenship-bill-13-other-election-related-bills-during-2026-session/",
+      "date": "2026-03-25",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "signed",
+      "note": "Governor signed H.B. 209, requiring documentary proof of citizenship to vote a full ballot; per a Ballotpedia roundup that says he signed all 14 election bills in March 2026.",
+      "subjects": [
+        "proof of citizenship to register",
+        "proof of citizenship to vote"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:19:05.408Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -70,6 +157,31 @@
       ],
       "found": 2,
       "at": "2026-11-15T21:13:36.814Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "blocked: https://governor.utah.gov/?s=voter+ID",
+        "blocked: https://governor.utah.gov/?s=election+integrity",
+        "Ballotpedia news roundup of the 2026 Utah election bills (read; shows signing dates)",
+        "news search: governor plus mail-ballot ID, HB 300, HB 209, SAVE Act (2 outlets quoted him; read 5 stories)",
+        "not reviewed: https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (bill already on file)",
+        "no campaign site: sitting governor, term runs to 2029, not on the 2026 ballot",
+        "not reviewed: Vote Smart, social posts, op-eds (search allowance used on news and official pages)"
+      ],
+      "found": 4,
+      "at": "2026-11-24T16:19:05.408Z",
       "by": "source-collector"
     }
   ]

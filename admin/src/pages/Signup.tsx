@@ -269,7 +269,7 @@ export default function Signup() {
                 Resend code
               </button>
               {codeResent && (
-                <p className="mt-1 text-xs text-green-600 dark:text-green-400">A new code is on its way.</p>
+                <p className="mt-1 text-xs text-green-700 dark:text-green-400">A new code is on its way.</p>
               )}
             </div>
           </form>
@@ -290,7 +290,7 @@ export default function Signup() {
               <span className="text-green-700 dark:text-green-400">Another email is on its way.</span>
             ) : (
               <>Didn't get it?{' '}
-                <button type="button" onClick={handleResend} className="text-ev-teal hover:underline font-medium">
+                <button type="button" onClick={handleResend} className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium">
                   Resend email
                 </button>
               </>
@@ -300,7 +300,7 @@ export default function Signup() {
             Already confirmed?{' '}
             <button
               onClick={() => navigate(loginHref)}
-              className="text-ev-teal hover:underline font-medium"
+              className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium"
             >
               Sign in
             </button>
@@ -314,14 +314,14 @@ export default function Signup() {
     <>
     <AuthShell width="md" heading="Create your Connected Account">
         {appName && (
-          <div className="mb-4 p-3 bg-ev-teal/10 border border-ev-teal/20 rounded text-sm text-ev-teal text-center">
+          <div className="mb-4 p-3 bg-ev-teal/10 border border-ev-teal/20 rounded text-sm text-ev-teal dark:text-ev-teal-light text-center">
             You'll be returned to {appName} after signing in
           </div>
         )}
 
         {/* Covenant callout */}
         <div className="mb-5 p-4 bg-ev-teal-light/10 border border-ev-teal-light/30 rounded-md">
-          <p className="text-sm font-semibold text-ev-teal mb-1">One Account, One Voice</p>
+          <p className="text-sm font-semibold text-ev-teal dark:text-ev-teal-light mb-1">One Account, One Voice</p>
           <p className="text-xs text-gray-600 dark:text-gray-400">
             This will be your only Empowered Vote account — one person, one voice. Your data is
             private by default.
@@ -355,7 +355,7 @@ export default function Signup() {
               <label htmlFor="password" className="block text-sm font-medium text-gray-700 dark:text-gray-300">
                 Password
               </label>
-              <button type="button" onClick={() => setShowPassword(v => !v)} className="text-xs text-ev-teal hover:underline">
+              <button type="button" onClick={() => setShowPassword(v => !v)} className="text-xs text-ev-teal dark:text-ev-teal-light hover:underline">
                 {showPassword ? 'Hide' : 'Show'}
               </button>
             </div>
@@ -377,7 +377,7 @@ export default function Signup() {
               <label htmlFor="confirmPassword" className="block text-sm font-medium text-gray-700 dark:text-gray-300">
                 Confirm password
               </label>
-              <button type="button" onClick={() => setShowConfirmPassword(v => !v)} className="text-xs text-ev-teal hover:underline">
+              <button type="button" onClick={() => setShowConfirmPassword(v => !v)} className="text-xs text-ev-teal dark:text-ev-teal-light hover:underline">
                 {showConfirmPassword ? 'Hide' : 'Show'}
               </button>
             </div>
@@ -456,14 +456,14 @@ export default function Signup() {
             <button
               type="button"
               onClick={() => setModalOpen(true)}
-              className="text-ev-teal hover:underline font-medium"
+              className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium"
             >
               Request access
             </button>
           </p>
           <p className="text-sm text-gray-500 dark:text-gray-400">
             Already have an account?{' '}
-            <Link to={loginHref} className="text-ev-teal hover:underline font-medium">
+            <Link to={loginHref} className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium">
               Sign in
             </Link>
           </p>
@@ -508,7 +508,7 @@ export default function Signup() {
                 </p>
 
                 {requestStatus === 'done' ? (
-                  <p className="text-sm text-green-700 font-medium text-center py-2">
+                  <p className="text-sm text-green-700 dark:text-green-400 font-medium text-center py-2">
                     Request submitted! We'll be in touch.
                   </p>
                 ) : (

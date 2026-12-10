@@ -6,8 +6,10 @@
  *     --people 20641,3523 --cache <abs dir> [--apply]
  *
  * Each person must already have a trusted LegiScan row in essentials.legislative_politician_id_map ('seat',
- * 'id_crosswalk' or 'manual'; written by a reviewed migration). Each session must be a LegiScan session we hold
- * (legislative_sessions.source = 'legiscan') that the session crosswalk has not handed to Open States.
+ * 'id_crosswalk' or 'manual'; written by a reviewed migration), or a row for the session in
+ * backend/data/bill-history/legiscan-session-person-routes.tsv, which overrides the id map in its session (task 87).
+ * Each session must be a LegiScan session we hold (legislative_sessions.source = 'legiscan') that the session crosswalk
+ * has not handed to Open States.
  *
  * --from-disk <datasets root> (task 4.IN-b): read each session from its LegiScan dataset FOLDER on disk
  * (.planning/research/legiscan-cache/datasets/<ST>-<id>/) instead of a ZIP. No LegiScan query, no archive upload. The
@@ -26,12 +28,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { legiscanQuery, legiscanDatasetZip } from '../../src/lib/legiscan/client.js';
-import { readDatasetZip } from '../../src/lib/legiscan/importer.js';
+import { heldVotesFilter, readDatasetZip } from '../../src/lib/legiscan/importer.js';
+import { CARRY_OVER_STATES } from '../../src/lib/openstates/billHistory.js';
 import { archiveDataset } from '../../src/lib/legiscan/archive.js';
 import { jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planMemberFill, type DbBill } from '../lib/legiscanMemberFill.js';
+import { WeeklyGuard, loadLegiscanCorrections } from '../../src/lib/legiscan/weeklyGuard.js';
+import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { diskDatasetReader, openDiskDataset } from '../../src/lib/legiscan/diskHistory.js';
+import { applySessionPersonRoutes, loadSessionPersonRoutes } from '../../src/lib/legiscan/sessionPersonRoutes.js';
 
 const args = process.argv.slice(2);
 const opt = (k: string) => (args.includes(k) ? args[args.indexOf(k) + 1] : undefined);
@@ -78,21 +84,34 @@ async function main(): Promise<number> {
     const map = await client.query(
       `SELECT id_value, politician_id::text AS pid, match_method FROM essentials.legislative_politician_id_map
         WHERE id_type = 'legiscan' AND id_value = ANY($1::text[])`, [PEOPLE.map(String)]);
-    const people = new Map<number, string>();
-    for (const r of map.rows) if (['seat', 'id_crosswalk', 'manual'].includes(r.match_method)) people.set(Number(r.id_value), r.pid);
-    const missing = PEOPLE.filter((p) => !people.has(p));
-    if (missing.length) { console.error(`refused: no trusted id-map row for LegiScan people ${missing.join(', ')}`); return 1; }
+    const mapped = new Map<number, string>();
+    for (const r of map.rows) if (['seat', 'id_crosswalk', 'manual'].includes(r.match_method)) mapped.set(Number(r.id_value), r.pid);
+    // A reviewed session route (legiscan-session-person-routes.tsv, task 87) overrides the id map's row in its session.
+    const routes = loadSessionPersonRoutes();
+    for (const sid of SESSIONS) {
+      const routed = new Set(routes.filter((r) => r.legiscanSessionId === sid).map((r) => r.peopleId));
+      const missing = PEOPLE.filter((p) => !mapped.has(p) && !routed.has(p));
+      if (missing.length) { console.error(`refused: no trusted id-map row or session ${sid} route for LegiScan people ${missing.join(', ')}`); return 1; }
+    }
 
     const handed = legiscanSessionsHandedToOpenStates(loadCrosswalk());
     const list = FROM_DISK ? [] : await datasetList();
     let failed = false;
     for (const sid of SESSIONS) {
-      if (handed.has(sid)) { console.error(`refused: session ${sid} is handed to Open States (crosswalk)`); return 1; }
+      if (handed.has(sid)) {
+        console.error(`refused: session ${sid} is handed to Open States (crosswalk). If it is merged (openstates+legiscan), ` +
+          'fill newly linked people with openstates-merge.ts --add-only (ADR 0010 § 3a item 5)');
+        return 1;
+      }
       const s = await client.query(
         `SELECT id::text AS id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'`,
         [jurisdiction, String(sid)]);
       if (s.rows.length !== 1) { console.error(`refused: no LegiScan session ${sid} for ${jurisdiction}`); return 1; }
       const sessionId: string = s.rows[0].id;
+      const people = new Map<number, string>([...mapped].filter(([lid]) => PEOPLE.includes(lid)));
+      for (const r of applySessionPersonRoutes(people, routes.filter((x) => PEOPLE.includes(x.peopleId)), sid)) {
+        console.log(`  session ${sid}: LegiScan ${r.peopleId} (${r.legiscanRecord}) routed to ${r.toName} ${r.toPoliticianId}`);
+      }
       let ds: DatasetListEntry | undefined;
       let zip: Buffer | null = null;
       let reader: Pick<Awaited<ReturnType<typeof readDatasetZip>>, 'billIds' | 'readBills' | 'readRollCall'>;
@@ -119,7 +138,26 @@ async function main(): Promise<number> {
         const ids = [...reader.billIds].sort((x, y) => x - y);
         for (let i = 0; i < ids.length; i += 400) yield* reader.readBills(ids.slice(i, i + 400));
       }
-      const plan = planMemberFill(bills(), (id) => reader.readRollCall(id), people, dbBills, sessionId);
+      // A carry-over state's second-year session repeats the first year's roll calls (task 46): leave out what the
+      // previous session (named "<year - 1> … Regular Session", any source) holds for these people.
+      let carry: Awaited<ReturnType<typeof heldVotesFilter>> | undefined;
+      if (CARRY_OVER_STATES.has(STATE!)) {
+        const year = Number(String((await client.query(`SELECT name FROM essentials.legislative_sessions WHERE id = $1`, [sessionId])).rows[0]?.name).slice(0, 4));
+        const prev = await client.query(
+          `SELECT id::text AS id, name FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND name LIKE $2`,
+          [jurisdiction, `${year - 1} % Regular Session`]);
+        if (!(year > 2000) || prev.rows.length > 1) { console.error(`refused: cannot tell the session before ${sid} (year ${year}, ${prev.rows.length} candidates)`); return 1; }
+        if (prev.rows.length) {
+          carry = await heldVotesFilter(prev.rows[0].id, year);
+          console.log(`  carry-over: checked against ${prev.rows[0].name} (${carry.heldRows} member votes held)`);
+        }
+      }
+      // The weekly job's reading of legiscan-corrections.tsv and roll-call-copies.tsv (weeklyGuard.ts): no wrong_bill roll call or
+      // listed copy, and a corrected member, tally or date as the record has it.
+      const guard = new WeeklyGuard(STATE!, sid, loadLegiscanCorrections(), loadCopies());
+      const plan = planMemberFill(bills(), (id) => reader.readRollCall(id), people, dbBills, sessionId, carry, guard);
+      console.log(`  corrections/copies: left out ${guard.tally.wrongBill} wrong-bill and ${guard.tally.listedCopy} copied roll calls; ${guard.tally.membersCorrected} member rows corrected; stale ${guard.tally.stale.length}${guard.tally.stale.length ? `: ${guard.tally.stale.join(' | ')}` : ''}`);
+      if (carry) console.log(`  carry-over repeats left out: ${plan.carryRepeatsSkipped}`);
       console.log(`session ${sid} (dataset ${ds.dataset_hash}): ${reader.billIds.length} bills in dataset, ${dbBills.size} in the database`);
       for (const [lid, pid] of people) {
         const t = plan.perPerson.get(pid) ?? { votes: 0, cosponsors: 0, sponsors: 0 };

@@ -301,7 +301,7 @@ export function TopicRevisionReviewPage() {
               type="button"
               disabled={busy}
               onClick={() => act(() => apiFetch(`/compass/revisions/${detail.id}/approve`, { method: 'POST' }), 'Approved.')}
-              className="rounded bg-ev-red px-4 py-2 font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50"
+              className="rounded bg-ev-red px-4 py-2 font-semibold text-ev-black transition-colors hover:opacity-90 disabled:opacity-50"
             >
               Approve
             </button>
@@ -328,7 +328,7 @@ export function TopicRevisionReviewPage() {
                 true
               )
             }
-            className="rounded bg-ev-red px-4 py-2 font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50"
+            className="rounded bg-ev-red px-4 py-2 font-semibold text-ev-black transition-colors hover:opacity-90 disabled:opacity-50"
           >
             Publish
           </button>
@@ -398,7 +398,7 @@ function BackLink() {
   return (
     <Link
       to="/admin/review?tab=topics"
-      className="mb-4 inline-block text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white"
+      className="mb-4 inline-block text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
     >
       &larr; Review Queue
     </Link>

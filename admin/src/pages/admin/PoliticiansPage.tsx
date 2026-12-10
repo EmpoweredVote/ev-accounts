@@ -106,7 +106,7 @@ export function PoliticiansPage() {
             ))}
           </div>
         ) : politicians.length === 0 ? (
-          <p className="text-sm text-gray-400 dark:text-gray-500 px-3 py-2">No politicians yet.</p>
+          <p className="text-sm text-gray-500 dark:text-gray-400 px-3 py-2">No politicians yet.</p>
         ) : (
           <div className="flex flex-col gap-1">
             {politicians.map((p) => (
@@ -117,7 +117,7 @@ export function PoliticiansPage() {
                   !p.is_active ? 'opacity-50' : ''
                 } ${
                   selectedId === p.id
-                    ? 'bg-yellow-50 border-ev-yellow'
+                    ? 'bg-yellow-50 dark:bg-yellow-950/40 border-ev-yellow'
                     : 'border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800'
                 }`}
               >
@@ -125,14 +125,14 @@ export function PoliticiansPage() {
                   <span className="text-sm font-medium text-gray-900 dark:text-white truncate">
                     {p.full_name || `${p.first_name} ${p.last_name}`}
                     {!p.is_active && (
-                      <span className="ml-1 text-xs text-gray-400 dark:text-gray-500">(inactive)</span>
+                      <span className="ml-1 text-xs text-gray-500 dark:text-gray-400">(inactive)</span>
                     )}
                   </span>
                   {p.office_title && (
                     <span className="text-xs text-gray-500 dark:text-gray-400 truncate">{p.office_title}</span>
                   )}
                 </div>
-                <span className="ml-2 text-xs text-gray-400 dark:text-gray-500 shrink-0">
+                <span className="ml-2 text-xs text-gray-500 dark:text-gray-400 shrink-0">
                   {p.answer_count} answers
                 </span>
               </div>
@@ -242,7 +242,7 @@ function CreatePoliticianModal({
             {/* First name */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                First Name <span className="text-red-500">*</span>
+                First Name <span className="text-red-600 dark:text-red-400">*</span>
               </label>
               <input
                 type="text"
@@ -256,7 +256,7 @@ function CreatePoliticianModal({
             {/* Last name */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                Last Name <span className="text-red-500">*</span>
+                Last Name <span className="text-red-600 dark:text-red-400">*</span>
               </label>
               <input
                 type="text"
@@ -270,7 +270,7 @@ function CreatePoliticianModal({
             {/* Preferred name */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                Preferred Name <span className="text-gray-400">(optional)</span>
+                Preferred Name <span className="text-gray-500 dark:text-gray-400">(optional)</span>
               </label>
               <input
                 type="text"
@@ -283,7 +283,7 @@ function CreatePoliticianModal({
             {/* Full name */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                Full Name <span className="text-gray-400">(optional, overrides first+last)</span>
+                Full Name <span className="text-gray-500 dark:text-gray-400">(optional, overrides first+last)</span>
               </label>
               <input
                 type="text"
@@ -296,7 +296,7 @@ function CreatePoliticianModal({
             {/* Office title */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                Office Title <span className="text-gray-400">(optional)</span>
+                Office Title <span className="text-gray-500 dark:text-gray-400">(optional)</span>
               </label>
               <input
                 type="text"
@@ -310,7 +310,7 @@ function CreatePoliticianModal({
             {/* Photo URL */}
             <div>
               <label className="block text-xs font-medium text-gray-700 dark:text-gray-300 mb-1">
-                Photo URL <span className="text-gray-400">(optional)</span>
+                Photo URL <span className="text-gray-500 dark:text-gray-400">(optional)</span>
               </label>
               <input
                 type="url"
@@ -389,7 +389,7 @@ function SaveButton({
       disabled={state === 'saving'}
       className={`px-3 py-1.5 text-sm rounded-md font-medium transition-colors ${
         state === 'done'
-          ? 'bg-green-600 text-white'
+          ? 'bg-green-700 text-white'
           : state === 'error'
             ? 'bg-red-600 text-white'
             : 'bg-ev-yellow text-ev-black hover:bg-yellow-400 disabled:opacity-50'
@@ -428,7 +428,7 @@ function SourcesList({
           <span className="flex-1 text-xs text-gray-600 dark:text-gray-400 truncate">{src}</span>
           <button
             onClick={() => onChange(sources.filter((_, j) => j !== i))}
-            className="text-xs text-red-500 hover:text-red-700 shrink-0"
+            className="text-xs text-red-600 hover:text-red-800 dark:text-red-400 dark:hover:text-red-300 shrink-0"
           >
             Remove
           </button>
@@ -475,11 +475,11 @@ function StanceSelector({
           value={stance.value}
           className={({ checked }: { checked: boolean }) =>
             `flex items-start gap-3 p-2.5 rounded-md border cursor-pointer text-sm ${
-              checked ? 'border-ev-yellow bg-yellow-50' : 'border-gray-200 dark:border-gray-700 hover:border-gray-300 dark:hover:border-gray-600'
+              checked ? 'border-ev-yellow bg-yellow-50 dark:bg-yellow-950/40' : 'border-gray-200 dark:border-gray-700 hover:border-gray-300 dark:hover:border-gray-600'
             }`
           }
         >
-          <span className="font-medium text-gray-400 dark:text-gray-500 w-4 shrink-0 mt-0.5">{stance.value}</span>
+          <span className="font-medium text-gray-500 dark:text-gray-400 w-4 shrink-0 mt-0.5">{stance.value}</span>
           <span className="text-gray-800 dark:text-gray-200">{stance.text}</span>
         </Radio>
       ))}
@@ -540,7 +540,7 @@ function TopicAnswerRow({
     <Disclosure>
       <DisclosureButton className="w-full flex items-center justify-between px-4 py-2.5 bg-gray-50 dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700 text-sm font-medium text-left rounded-md border border-gray-200 dark:border-gray-700 text-gray-900 dark:text-white">
         <span>{topic.title}</span>
-        <span className="text-xs text-gray-400 dark:text-gray-500 ml-2 shrink-0">
+        <span className="text-xs text-gray-500 dark:text-gray-400 ml-2 shrink-0">
           {existingAnswer ? `Stance ${existingAnswer.value}` : 'Not answered'}
         </span>
       </DisclosureButton>
@@ -616,7 +616,7 @@ function PoliticianDetailPanel({
           <p className="text-sm text-gray-500 dark:text-gray-400 mt-0.5">{politician.office_title}</p>
         )}
         {!politician.is_active && (
-          <span className="inline-block mt-1 text-xs text-red-600 bg-red-50 px-2 py-0.5 rounded">
+          <span className="inline-block mt-1 text-xs text-red-700 bg-red-50 px-2 py-0.5 rounded">
             Inactive
           </span>
         )}
@@ -656,7 +656,7 @@ function PoliticianDetailPanel({
               />
             ))}
             {filteredTopics.length === 0 && (
-              <p className="text-sm text-gray-400 dark:text-gray-500 py-4 text-center">
+              <p className="text-sm text-gray-500 dark:text-gray-400 py-4 text-center">
                 No topics match &quot;{topicSearch}&quot;
               </p>
             )}

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  billKey, billsVerdict, pairLegiscanPerson, parseLegiscanSeat, parseOurSeat, seatsAgree, sponsorTotals,
+  billKey, billsVerdict, givenAgrees, pairLegiscanPerson, parseLegiscanSeat, parseOurSeat, seatsAgree, sponsorTotals,
   type SeatCandidate,
 } from './legiscanSeatCheck.js';
 import { familyAgrees } from './legislatorSeatMatch.js';
@@ -150,7 +150,69 @@ describe('pairLegiscanPerson', () => {
     expect(r).toMatchObject({ ok: false });
     if (!r.ok) expect(r.reason).toMatch(/Open States/);
   });
+  it('refuses a same-seat, same-family predecessor with another given name (NC HD-47, OH SD-13, 2026-12-06)', () => {
+    const nc = [cand('john', 'John L. Lowery', 'lower', 'State House District 47')];
+    const r = pairLegiscanPerson({ role: 'Rep', district: 'HD-047', name: 'Jarrod Lowery', first_name: 'Jarrod' }, nc, familyAgrees);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.reason).toMatch(/given name/);
+    expect(pairLegiscanPerson({ role: 'Rep', district: 'HD-047', name: 'John Lowery', first_name: 'John' }, nc, familyAgrees))
+      .toMatchObject({ ok: true, politicianId: 'john' });
+    const oh = [cand('gayle', 'Gayle Manning', 'upper', 'State Senate District 13')];
+    expect(pairLegiscanPerson({ role: 'Sen', district: 'SD-013', name: 'Nathan Manning' }, oh, familyAgrees).ok).toBe(false);
+  });
+  it('refuses a same-seat, same-family member whose initials differ (TN HD-93, task 63)', () => {
+    // LegiScan 7170 "G.A. Hardaway" sat in TN HD-93; our "T.J. Hardaway" is a different person (Open States holds two).
+    const tn = [cand('tj', 'T.J. Hardaway', 'lower', 'State House District 93')];
+    const r = pairLegiscanPerson({ role: 'Rep', district: 'HD-093', name: 'G.A. Hardaway', first_name: 'G.A.' }, tn, familyAgrees);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.reason).toMatch(/given name/);
+    expect(pairLegiscanPerson({ role: 'Rep', district: 'HD-093', name: 'T.J. Hardaway', first_name: 'T.J.' }, tn, familyAgrees))
+      .toMatchObject({ ok: true, politicianId: 'tj' });
+  });
   it('refuses a record with no seat', () => {
     expect(pairLegiscanPerson({ role: 'Jnt', district: '', name: 'Joint Committee on Rules' }, ca, familyAgrees).ok).toBe(false);
+  });
+});
+
+describe('givenAgrees', () => {
+  it('disagrees only when both sides name a given name and none of them can be the other', () => {
+    expect(givenAgrees('John L. Lowery', { name: 'Jarrod Lowery', first_name: 'Jarrod' })).toBe('disagree');
+    expect(givenAgrees('Gayle Manning', { name: 'Nathan Manning' })).toBe('disagree');
+  });
+  it('accepts the spellings seen on real links (2026-12-06 run and CA_0531)', () => {
+    expect(givenAgrees('César Blanco', { name: 'Cesar Blanco' })).toBe('agree'); // accent
+    expect(givenAgrees('Jose Manuel Lozano', { name: 'J.M. Lozano', first_name: 'J.M.' })).toBe('agree'); // initials
+    expect(givenAgrees('R. Lee James', { name: 'Robert James', first_name: 'Robert' })).toBe('agree'); // leading initial
+    expect(givenAgrees('A. Cory Maloy', { name: 'Cory Maloy' })).toBe('agree'); // middle name used
+    expect(givenAgrees('Jen Plumb', { name: 'Jennifer Plumb' })).toBe('agree'); // short form, prefix
+    expect(givenAgrees('Robert Smith', { name: 'Bob Smith' })).toBe('agree'); // nickname table
+    expect(givenAgrees('Robert Smith', { name: 'Rob Smith', nickname: 'Bob' })).toBe('agree');
+    expect(givenAgrees('Sylvia Wayfer Baker', { name: 'Sylvia Baker' })).toBe('agree');
+  });
+  it('gives no verdict when one side has no given name', () => {
+    expect(givenAgrees('Lowery', { name: 'Jarrod Lowery' })).toBe('unknown');
+    expect(givenAgrees('John Lowery', { name: 'Lowery' })).toBe('unknown');
+  });
+  it('lets an initial stand for the name a legislator goes by, and still refuses other names', () => {
+    expect(givenAgrees('Robert B Johnson', { name: 'Blake Johnson', first_name: 'Blake' })).toBe('agree'); // IN HD-100
+    expect(givenAgrees('John L. Lowery', { name: 'Jarrod Lowery' })).toBe('disagree');
+  });
+  it('disagrees when both sides give initials only and no initial is shared (TN "G.A." vs "T.J.", task 63)', () => {
+    expect(givenAgrees('T.J. Hardaway', { name: 'G.A. Hardaway', first_name: 'G.A.' })).toBe('disagree');
+    expect(givenAgrees('G. A. Hardaway', { name: 'T.J. Hardaway' })).toBe('disagree');
+    // A shared initial is no verdict either way: "J." may be "J.M.".
+    expect(givenAgrees('J. Smith', { name: 'J.M. Smith', first_name: 'J.M.' })).not.toBe('disagree');
+    expect(givenAgrees('T.J. Hardaway', { name: 'T.J. Hardaway', first_name: 'T.J.' })).not.toBe('disagree');
+  });
+  it('still accepts initials against full names and the nicknames tonight\'s links rest on (task 63)', () => {
+    expect(givenAgrees('Cory Maloy', { name: 'A. Cory Maloy', first_name: 'A.' })).toBe('agree');
+    expect(givenAgrees('Cheryl Acton', { name: 'Cheryl K. Acton', first_name: 'Cheryl K.' })).toBe('agree');
+    expect(givenAgrees('Shane Massey', { name: 'A. Shane Massey', first_name: 'A.' })).toBe('agree');
+    expect(givenAgrees('Robert B Johnson', { name: 'Blake Johnson', first_name: 'Blake' })).toBe('agree');
+    expect(givenAgrees('T.J. Hardaway', { name: 'Thomas Hardaway', first_name: 'Thomas' })).toBe('agree');
+  });
+  it('knows Judy ~ Judith (PA Sens. Schwank and Ward)', () => {
+    expect(givenAgrees('Judith L. Schwank', { name: 'Judy Schwank' })).toBe('agree');
+    expect(givenAgrees('Judy Ward', { name: 'Judith Ward' })).toBe('agree');
   });
 });

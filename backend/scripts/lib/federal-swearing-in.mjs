@@ -30,8 +30,54 @@
  * No weekday arithmetic, deliberately. If this function ever grows a weekday adjustment, the
  * test that pins 2027-01-03 — a Sunday — is what should stop it.
  */
-export function federalTermStart(electionYear) {
+export function federalTermStart(electionYear, { special = false } = {}) {
+  if (special) {
+    // 🔴 A special election fills the rest of a term that has ALREADY begun, so § 1 does not
+    // date it. Use federalSpecialTermStart with the oath date read from the Congressional Record.
+    throw new Error(
+      'federalTermStart: a special election (unexpired term) does not begin on 3 January; ' +
+        'use federalSpecialTermStart with the sourced oath date',
+    );
+  }
   return `${electionYear + 1}-01-03`;
+}
+
+/**
+ * The date a SPECIAL-election winner takes a federal seat: the day the oath is administered.
+ *
+ * A special election fills the rest of a term that began long ago, so amend. XX § 1 has nothing to
+ * say about it. The winner takes the seat when the chamber receives the state's certificate of
+ * election for the unexpired term and swears them in (Senate: the Vice President or presiding
+ * officer administers the oath on the floor; the Daily Digest records "Swearing In of Senator …").
+ * 2026 case: Ashley Moody (FL, unexpired term to 2029-01-03) and Kevin Hern (OK, unexpired term to
+ * 2027-01-03), both sworn 2026-11-30, Congressional Record S5854–55 (CA_0621, CA_0622).
+ *
+ * There is no formula here on purpose: the date is a fact that only the Record publishes, and it
+ * does not exist until the oath happens (Ohio, Brown, was unsworn on 2026-12-08). So this refuses
+ * rather than guess, and above all it never falls back to 3 January.
+ *
+ * Where the same winner also won the regular six-year term on the same ballot (Oklahoma 2026), the
+ * seat is still taken at the oath; the six-year term follows on 3 January with no break.
+ *
+ * @param {{electionDate: string, oathDate: string|null|undefined, source?: string}} args
+ * @returns {string} oathDate, validated
+ */
+export function federalSpecialTermStart({ electionDate, oathDate, source } = {}) {
+  if (!oathDate) {
+    throw new Error(
+      'federalSpecialTermStart: no oath date — a special-election winner has not taken the seat until sworn in; leave the date unset',
+    );
+  }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(oathDate) || !/^\d{4}-\d{2}-\d{2}$/.test(electionDate ?? '')) {
+    throw new Error('federalSpecialTermStart: dates must be YYYY-MM-DD');
+  }
+  if (!source || !String(source).trim()) {
+    throw new Error('federalSpecialTermStart: an oath date needs its source (Congressional Record page or Daily Digest)');
+  }
+  if (oathDate <= electionDate) {
+    throw new Error('federalSpecialTermStart: the oath must fall after the election day');
+  }
+  return oathDate;
 }
 
 export const US_FEDERAL_RULE = {
@@ -41,4 +87,13 @@ export const US_FEDERAL_RULE = {
     'U.S. Const. amend. XX, § 1 — the terms of Senators and Representatives end at noon on the 3d day of January, and the terms of their successors then begin',
   source: 'https://constitution.congress.gov/constitution/amendment-20/ (read 2026-11-04)',
   compute: federalTermStart,
+};
+
+export const US_SENATE_SPECIAL_RULE = {
+  id: 'us-senate-special-unexpired-term-oath',
+  label: 'United States Senators elected to an unexpired term (special election)',
+  authority:
+    'Special election to an unexpired term: the winner takes the seat when the Senate receives the certificate of election for the unexpired term and administers the oath (certificate forms: Senate Manual, S. Doc. No. 118-1, Rule II, 3); amend. XX § 1 dates only regular terms',
+  source: 'Congressional Record (https://www.govinfo.gov/app/collection/crec), the day of the oath',
+  compute: federalSpecialTermStart,
 };

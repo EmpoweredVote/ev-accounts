@@ -1,0 +1,98 @@
+# One bill that the Open States dump holds under two bill objects (task 75, 2026-12-08). Read by
+# src/lib/openstates/billCopies.ts: planOpenStatesImport (openstates-import.ts, openstates-merge.ts) plans only kept_bill;
+# each roll call of copy_bill moves to kept_bill, and one that is the same roll call as a kept_bill roll call (same source
+# page, date, chamber, motion, counts and voters) is left out. The planner refuses a row unless the extract holds one
+# object of each identifier in the session with the same title and the same source page, and refuses a row that names a
+# bill the extract does not hold. Sponsors listed differently are allowed only if every sponsorship of the copy that
+# resolves to a member we hold is one of the kept bill's, with the same primary flag (task 85). Matching data alone never
+# proves a pair: every row names the legislature's page both objects cite.
+#   copy_bill / kept_bill: the bill identifiers as the dump prints them.
+# IN 2024: a re-scrape on 2024-11-01 added each resolution again under its short identifier (SJ/SC/HJ/HC n) beside the
+# 2023-24 object (SJR/SCR/HJR/HCR n). iga.in.gov files SJR 19 as SJ0019: one resolution. The long form is kept (the
+# convention of IN 2021-2026 in the dump and of LegiScan). Roll-call PDFs for SJR 19 (RC 80) and SCR 17 (RC 245), which
+# both objects cite: .planning/research/bill-history/72/evidence/ (SHA256SUMS). Pair checks: research/bill-history/75/.
+# SD 2022 (task 85): the dump's HJR 1 (scraped 2022-01-08, last updated 2022-01-11, no actions or roll calls) is the
+# pre-filed number of HJR 5001 (first read 2022-01-11). Both cite sdlegislature.gov bill 22633; the legislature's API
+# files bill 22633 as HJR 5001, and its 2022 bill list (session 64) holds no HJR 1 (joint resolutions HJR 5001-5003,
+# SJR 501-503). HJR 1 lists 14 of HJR 5001's sponsors. Saved: research/bill-history/night-looks/evidence/ (SHA256SUMS).
+state	session	copy_bill	kept_bill	evidence	checked	note
+IN	2024	HC 1	HCR 1	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/1	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 1 (2023-11-23)
+IN	2024	HC 2	HCR 2	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/2	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 2 (2024-01-06); its one roll call only it carries moves to HCR 2
+IN	2024	HC 3	HCR 3	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/3	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 3 (2024-01-06); its one roll call only it carries moves to HCR 3
+IN	2024	HC 4	HCR 4	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/4	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 4 (2024-01-06); its one roll call only it carries moves to HCR 4
+IN	2024	HC 5	HCR 5	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/5	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 5 (2024-01-06); its one roll call only it carries moves to HCR 5
+IN	2024	HC 6	HCR 6	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/6	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 6 (2024-01-08)
+IN	2024	HC 7	HCR 7	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/7	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 7 (2024-01-08)
+IN	2024	HC 8	HCR 8	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/8	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 8 (2024-01-09)
+IN	2024	HC 9	HCR 9	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/9	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 9 (2024-01-10)
+IN	2024	HC 10	HCR 10	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/10	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 10 (2024-01-10)
+IN	2024	HC 11	HCR 11	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/11	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 11 (2024-01-11)
+IN	2024	HC 12	HCR 12	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/12	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 12 (2024-01-17)
+IN	2024	HC 13	HCR 13	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/13	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 13 (2024-01-22)
+IN	2024	HC 14	HCR 14	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/14	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 14 (2024-01-22)
+IN	2024	HC 15	HCR 15	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/15	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 15 (2024-01-22)
+IN	2024	HC 16	HCR 16	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/16	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 16 (2024-01-24)
+IN	2024	HC 17	HCR 17	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/17	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 17 (2024-01-24)
+IN	2024	HC 18	HCR 18	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/18	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 18 (2024-01-25)
+IN	2024	HC 19	HCR 19	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/19	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 19 (2024-01-25)
+IN	2024	HC 20	HCR 20	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/20	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 20 (2024-01-30)
+IN	2024	HC 21	HCR 21	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/21	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 21 (2024-01-31)
+IN	2024	HC 22	HCR 22	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/22	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 22 (2024-01-31)
+IN	2024	HC 23	HCR 23	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/23	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 23 (2024-02-05)
+IN	2024	HC 24	HCR 24	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/24	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 24 (2024-02-15)
+IN	2024	HC 25	HCR 25	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/25	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 25 (2024-02-15)
+IN	2024	HC 26	HCR 26	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/26	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 26 (2024-02-15)
+IN	2024	HC 27	HCR 27	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/27	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 27 (2024-02-15)
+IN	2024	HC 28	HCR 28	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/28	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 28 (2024-02-20)
+IN	2024	HC 29	HCR 29	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/29	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 29 (2024-02-22)
+IN	2024	HC 30	HCR 30	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/30	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 30 (2024-02-22)
+IN	2024	HC 31	HCR 31	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/31	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 31 (2024-02-27)
+IN	2024	HC 32	HCR 32	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/32	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 32 (2024-02-27)
+IN	2024	HC 33	HCR 33	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/33	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 33 (2024-02-27)
+IN	2024	HC 34	HCR 34	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/34	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 34 (2024-02-27)
+IN	2024	HC 35	HCR 35	https://iga.in.gov/legislative/2024/resolutions/house/concurrent/35	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HCR 35 (2024-03-06)
+IN	2024	HJ 1	HJR 1	https://iga.in.gov/legislative/2024/resolutions/house/joint/1	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HJR 1 (2024-01-05)
+IN	2024	HJ 2	HJR 2	https://iga.in.gov/legislative/2024/resolutions/house/joint/2	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HJR 2 (2024-01-05)
+IN	2024	HJ 3	HJR 3	https://iga.in.gov/legislative/2024/resolutions/house/joint/3	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as HJR 3 (2024-01-11); its roll call is the same roll call as HJR 3's (same source page) and is left out
+IN	2024	SC 2	SCR 2	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/2	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 2 (2024-01-09)
+IN	2024	SC 3	SCR 3	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/3	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 3 (2024-01-11)
+IN	2024	SC 4	SCR 4	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/4	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 4 (2024-01-16)
+IN	2024	SC 5	SCR 5	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/5	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 5 (2024-01-18)
+IN	2024	SC 6	SCR 6	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/6	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 6 (2024-01-18)
+IN	2024	SC 7	SCR 7	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/7	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 7 (2024-01-18); its roll call is the same roll call as SCR 7's (same source page) and is left out
+IN	2024	SC 8	SCR 8	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/8	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 8 (2024-01-18)
+IN	2024	SC 9	SCR 9	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/9	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 9 (2024-01-18)
+IN	2024	SC 10	SCR 10	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/10	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 10 (2024-01-18); its roll call is the same roll call as SCR 10's (same source page) and is left out
+IN	2024	SC 11	SCR 11	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/11	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 11 (2024-01-18)
+IN	2024	SC 12	SCR 12	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/12	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 12 (2024-02-20)
+IN	2024	SC 13	SCR 13	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/13	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 13 (2024-01-24)
+IN	2024	SC 14	SCR 14	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/14	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 14 (2024-01-24)
+IN	2024	SC 15	SCR 15	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/15	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 15 (2024-01-24)
+IN	2024	SC 16	SCR 16	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/16	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 16 (2024-01-30)
+IN	2024	SC 17	SCR 17	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/17	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 17 (2024-01-31); its roll call is the same roll call as SCR 17's (same source page) and is left out
+IN	2024	SC 18	SCR 18	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/18	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 18 (2024-02-06)
+IN	2024	SC 19	SCR 19	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/19	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 19 (2024-02-12)
+IN	2024	SC 20	SCR 20	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/20	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 20 (2024-02-12)
+IN	2024	SC 21	SCR 21	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/21	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 21 (2024-02-20)
+IN	2024	SC 22	SCR 22	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/22	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 22 (2024-02-13)
+IN	2024	SC 23	SCR 23	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/23	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 23 (2024-02-19)
+IN	2024	SC 24	SCR 24	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/24	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 24 (2024-02-27)
+IN	2024	SC 25	SCR 25	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/25	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 25 (2024-03-04)
+IN	2024	SC 26	SCR 26	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/26	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 26 (2024-03-05)
+IN	2024	SC 27	SCR 27	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/27	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 27 (2024-03-05)
+IN	2024	SC 28	SCR 28	https://iga.in.gov/legislative/2024/resolutions/senate/concurrent/28	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SCR 28 (2024-03-05)
+IN	2024	SJ 6	SJR 6	https://iga.in.gov/legislative/2024/resolutions/senate/joint/6	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 6 (2023-12-22)
+IN	2024	SJ 7	SJR 7	https://iga.in.gov/legislative/2024/resolutions/senate/joint/7	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 7 (2023-12-22)
+IN	2024	SJ 8	SJR 8	https://iga.in.gov/legislative/2024/resolutions/senate/joint/8	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 8 (2023-12-22)
+IN	2024	SJ 9	SJR 9	https://iga.in.gov/legislative/2024/resolutions/senate/joint/9	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 9 (2023-12-22)
+IN	2024	SJ 10	SJR 10	https://iga.in.gov/legislative/2024/resolutions/senate/joint/10	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 10 (2023-12-22)
+IN	2024	SJ 11	SJR 11	https://iga.in.gov/legislative/2024/resolutions/senate/joint/11	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 11 (2023-12-22)
+IN	2024	SJ 12	SJR 12	https://iga.in.gov/legislative/2024/resolutions/senate/joint/12	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 12 (2023-12-22)
+IN	2024	SJ 13	SJR 13	https://iga.in.gov/legislative/2024/resolutions/senate/joint/13	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 13 (2023-12-22)
+IN	2024	SJ 14	SJR 14	https://iga.in.gov/legislative/2024/resolutions/senate/joint/14	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 14 (2023-12-22)
+IN	2024	SJ 15	SJR 15	https://iga.in.gov/legislative/2024/resolutions/senate/joint/15	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 15 (2023-12-22)
+IN	2024	SJ 16	SJR 16	https://iga.in.gov/legislative/2024/resolutions/senate/joint/16	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 16 (2023-12-22)
+IN	2024	SJ 17	SJR 17	https://iga.in.gov/legislative/2024/resolutions/senate/joint/17	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 17 (2024-01-09)
+IN	2024	SJ 18	SJR 18	https://iga.in.gov/legislative/2024/resolutions/senate/joint/18	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 18 (2024-01-09)
+IN	2024	SJ 19	SJR 19	https://iga.in.gov/legislative/2024/resolutions/senate/joint/19	2026-12-08	re-scrape 2024-11-01; same title, sponsors and page as SJR 19 (2024-01-10); its roll call is the same roll call as SJR 19's (same source page) and is left out
+SD	2022	HJR 1	HJR 5001	https://sdlegislature.gov/Session/Bill/22633	2026-12-08	pre-filed number of HJR 5001: the legislature's bill 22633 is HJR 5001 and its 2022 list has no HJR 1; same title and page; HJR 1 lists 14 of HJR 5001's 31 sponsors (Charlie Hoffman by person id there, by name only on HJR 5001) and carries no roll call

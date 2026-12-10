@@ -270,7 +270,97 @@
           "sha256": "bfa22c6da1b64f4da5e61fbe84d7eaa5df9caa24c39f98535162f56a6285db91"
         }
       }
+    },
+    {
+      "id": "df7296a8e9580826f93f0f28f3cf5e2f3e4cf80d27742588fecccbf6614053ec",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0479.html",
+      "date": "2026-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-479-2026",
+      "act": "nay",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-02: nay (tally 42–30); census gate: none.",
+      "subjects": [
+        "valid voter identification list narrowed (utility bill, bank statement removed)",
+        "ID shown to return a mail ballot at a drop box",
+        "provisional ballot and ID cure deadline of noon before canvass"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2026/bills/introduced/HB0479S03.pdf (Open States text id 90115695))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-479-2026.comm-sub.pdf",
+          "sha256": "4dff6c330541910800b743485deabbb0ba2e6044545f480271fd599739f5ca29"
+        }
+      }
+    },
+    {
+      "id": "9d60155915e45694c003210feea4f6ce6aaae4862ee25f9abadeb386de237bab",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-194-2026",
+      "act": "nay",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-06: nay (tally 63–7); census gate: multi-subject.",
+      "subjects": [
+        "utility and bank statements struck from the two-document ID list",
+        "last four digits of an ID number on the mail-ballot envelope, plus signature check",
+        "copy of ID in the return envelope for voters not yet identified"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf (Open States text id 90116285))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-SB-194-2026.enrolled.pdf",
+          "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "web search: name plus voter ID, mail ballot and citizenship words; nothing quoting her on the subject",
+        "campaign site https://leahforutah.com (read; bio and goals only, nothing on the subject)",
+        "her Substack https://leahforutah.substack.com (one 'coming soon' post, nothing on the subject)",
+        "https://www.leahhansen.com (a different person, a retreats business; not used)",
+        "https://www.ksl.com/article/51460123/utah-gop-lawmaker-casts-most-no-votes-in-20-years--and-its-not-even-close (read; her stated voting approach in general, nothing on the subject)",
+        "https://lehifreepress.com/2026/01/01/saratoga-springs-and-west-lehi-rep-leah-hansen-announces-reelection-bid/ (read; confirms House District 51 re-election run, nothing on the subject)",
+        "https://www.sltrib.com/news/politics/2026/10/12/leah-hansen-faces-brett-nielsen/ (not reviewed: page text not readable by fetch)",
+        "blocked: https://ballotpedia.org/Leah_Hansen (no page text returned)",
+        "blocked: https://house.utleg.gov/house-members/ (no member text returned); le.utah.gov legislator pages returned 404",
+        "sponsorships on the subject: none found; votes already on file"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:53:53.844Z",
+      "by": "source-collector"
+    }
+  ]
 }

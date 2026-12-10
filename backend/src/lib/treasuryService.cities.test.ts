@@ -260,6 +260,59 @@ describe('getCities — entity_type / state / county_id filters', () => {
   });
 });
 
+describe('getCities — the geoid a consumer joins on', () => {
+  /**
+   * 🔴 A COLUMN IN THE PROJECTION IS NOT A COLUMN IN THE RESPONSE. This service maps
+   * every field EXPLICITLY, so a new column that is selected but not named in mapCity
+   * is dropped silently — the response is simply missing it, and nothing errors. Both
+   * halves are asserted here because only together do they mean "served".
+   *
+   * Treasury Tracker resolves county banners from Essentials' shared library, which is
+   * keyed by exactly this geoid. Without it the only join left is the entity's NAME,
+   * and a name join misses by construction: Essentials stores Palm Beach County as
+   * `palm-beach-fl` and Adams County as `adams-county-ne`.
+   */
+  it('selects geoid in full and summary mode', async () => {
+    for (const mode of ['full', 'summary'] as const) {
+      query.mockReset();
+      query.mockResolvedValue(NO_ROWS);
+      await getCities(mode);
+      expect(sql(), mode).toContain('m.geoid');
+    }
+  });
+
+  it('returns the geoid it selected, rather than dropping it in the mapping', async () => {
+    query.mockResolvedValue({
+      rows: [{
+        id: 'a', name: 'Adams County', state: 'NE', entity_type: 'county', geoid: '31001',
+        population: '31196', population_year: '2024', county_id: null, hero_image_url: null,
+        created_at: 'x', updated_at: 'y', available_datasets: [], dataset_summary: null,
+      }],
+    });
+    const [row] = (await getCities('full')) as Array<{ geoid: string | null }>;
+    expect(row!.geoid).toBe('31001');
+  });
+
+  it('returns null, not undefined, when the entity has no geoid', async () => {
+    // A special district or nonprofit has none. `undefined` would vanish from the JSON
+    // body entirely, so a consumer could not tell "no geoid" from "old API".
+    query.mockResolvedValue({
+      rows: [{
+        id: 'b', name: 'Some District', state: 'CA', entity_type: 'special_district', geoid: null,
+        population: null, population_year: null, county_id: null, hero_image_url: null,
+        created_at: 'x', updated_at: 'y', available_datasets: [], dataset_summary: null,
+      }],
+    });
+    const [row] = (await getCities('full')) as Array<{ geoid: string | null }>;
+    expect(row!.geoid).toBeNull();
+  });
+
+  it('leaves ?fields=index alone — it is a different, deliberately narrow shape', async () => {
+    await getCities('full', undefined, { fields: 'index' });
+    expect(sql()).not.toContain('m.geoid');
+  });
+});
+
 describe('getCities — ?fields=index', () => {
   it('selects only the index columns and a has_data flag', async () => {
     await getCities('summary', undefined, { fields: 'index' });

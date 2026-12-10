@@ -514,6 +514,120 @@
           "sha256": "10e67fa240541e3a2129ea42e896085448ef7d9db61d1c43c183e1fc8d27968d"
         }
       }
+    },
+    {
+      "id": "504c38bf313c49467dbccc5faf45db168f85f6661092777a36b512744658c49c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0445.html",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-445-2025",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2025-02-26: yea (tally 57–14); census gate: none.",
+      "subjects": [
+        "5 p.m. Monday cure deadline for a voter without ID who cast a provisional ballot at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2025/bills/introduced/HB0445S02.pdf (Open States text id 90107367))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-445-2025.comm-sub.pdf",
+          "sha256": "da86fc3ddecb03954103c52c02d5e83f2fcd0a3a391e3fc3b6c07c06a43ca236"
+        }
+      }
+    },
+    {
+      "id": "71da668d7475e06d12503c186607d066be7edf18214f95e1fe102b02d4e6accc",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "House House/ concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ concurs with Senate amendment, 2026-03-05: yea (tally 51–16); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "86e44612f4c7147fa6edfb615b2549829c60dc37e2bf54cb2a6ab671883332ac",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0479.html",
+      "date": "2026-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-479-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-02: yea (tally 42–30); census gate: none.",
+      "subjects": [
+        "valid voter identification list narrowed (utility bill, bank statement removed)",
+        "ID shown to return a mail ballot at a drop box",
+        "provisional ballot and ID cure deadline of noon before canvass"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2026/bills/introduced/HB0479S03.pdf (Open States text id 90115695))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-479-2026.comm-sub.pdf",
+          "sha256": "4dff6c330541910800b743485deabbb0ba2e6044545f480271fd599739f5ca29"
+        }
+      }
+    },
+    {
+      "id": "ec0587993a8c6a41ffc089a82e370cb33af4099125e46525d14f0309856916f2",
+      "kind": "own-words",
+      "url": "https://www.kristenforutah.com/issues",
+      "date": "2026-11-23",
+      "date_precision": "year",
+      "passage": "We must increase security and integrity by returning to same-day, in-person, auditable balloting, with absentee ballots mailed out by request to those who cannot vote in person.",
+      "note": "Campaign site issues page, under Election Integrity. Page is undated; the date is when it was read. Calls for same-day in-person voting and absentee ballots sent only on request. It names no ID or citizenship rule.",
+      "subjects": [
+        "election integrity",
+        "absentee ballots by request",
+        "in-person voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:53:48.269Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -542,6 +656,33 @@
       ],
       "found": 0,
       "at": "2026-11-15T21:16:04.989Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "absentee ballots by request",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.kristenforutah.com (campaign home page and issues page read)",
+        "https://en.wikipedia.org/wiki/Kristen_Chevrier (confirms House District 54 incumbent)",
+        "blocked: https://ballotpedia.org/Kristen_Chevrier",
+        "a news story on the 2026 District 54 race: she did not answer the questionnaire; nothing on the subject",
+        "a local news story on her re-election filing: nothing on the subject",
+        "https://house.utleg.gov/?p=15436: does not mention her",
+        "blocked: https://le.utah.gov/~2026/bills/static/HB0209.html (sponsor info empty in capture)",
+        "web searches on her name plus voter ID, proof of citizenship, election integrity, mail ballot: nothing from her found beyond the campaign site",
+        "not reviewed: https://le.utah.gov/av/committeeArchive.jsp?mtgID=19155 (audio, linked from campaign site)"
+      ],
+      "found": 1,
+      "at": "2026-11-23T21:53:48.269Z",
       "by": "source-collector"
     }
   ]

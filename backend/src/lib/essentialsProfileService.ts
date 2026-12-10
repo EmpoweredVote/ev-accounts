@@ -41,7 +41,12 @@ export async function getEndorsementsByPolitician(
       COALESCE(org.name, '') AS organization_name,
       COALESCE(org.description, '') AS organization_description,
       COALESCE(org.logo_url, '') AS organization_logo_url,
-      COALESCE(org.issue, '') AS organization_issue
+      -- 🔴 THE COLUMN IS issue_name. It has been "org.issue" since this file was written, so
+      -- GET /politicians/:id/endorsements has answered 500 for EVERY politician since the day
+      -- it shipped — "42703: column org.issue does not exist", on every request. Nothing caught
+      -- it: the frontend's publicFetch returns { data, error } and the profile page renders
+      -- without endorsements, so a whole endpoint was dead and every page looked fine.
+      COALESCE(org.issue_name, '') AS organization_issue
     FROM essentials.endorsements e
     LEFT JOIN essentials.endorser_organizations org ON org.id = e.organization_id
     WHERE e.politician_id = $1

@@ -23,13 +23,21 @@ import {
   parseIsoDate,
   pickSessionDatasets,
   sessionName,
+  specialsNotInCrosswalk,
   type DatasetListEntry,
   type SessionLabel,
 } from './helpers.js';
-import { archiveDataset } from './archive.js';
+import { saveOrHold, tallyArchive, type ArchiveTally } from './archive.js';
 import { pairLegiscanPerson, parseOurSeat, type Chamber, type SeatCandidate } from '../legiscanSeatCheck.js';
+import { applySessionPersonRoutes, loadSessionPersonRoutes, routesForSession, type SessionPersonRoute } from './sessionPersonRoutes.js';
 import { familyAgrees } from '../legislatorSeatMatch.js';
 import { legiscanSubjectRows, syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
+import { CARRY_OVER_STATES } from '../openstates/billHistory.js';
+import { heldKeys, isCarryRepeat, type CarryOverFilter, type HeldVote } from './carryOver.js';
+import { planWeeklyAddOnly, type AddOnlyReason, type DatasetRollCall, type StoredRollCall } from './addOnly.js';
+import { loadCopies, sessionCopies, type CopyDecision } from '../openstates/rollCallCopies.js';
+import type { Correction } from './diskHistory.js';
+import { WeeklyGuard, emptyGuardTally, loadLegiscanCorrections, type GuardTally } from './weeklyGuard.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
@@ -43,6 +51,40 @@ export interface ImportOptions {
    * ADR 0010 § 3). Never loaded: loading one would re-create the rows the swap migration deleted.
    */
   handedToOpenStates?: ReadonlySet<number>;
+  /** Each downloaded dataset's save outcome is added here (refresh.ts logs it; job-health rule (k)). */
+  archiveTally?: ArchiveTally;
+  /**
+   * Every LegiScan session id a row of the session crosswalk names. Given, the result lists the state's special
+   * sessions no row names (specialsNotInCrosswalk): sessions we load from Open States, not from this job.
+   */
+  crosswalkLegiscanIds?: ReadonlySet<number>;
+  /**
+   * LegiScan session ids the crosswalk marks `openstates+legiscan` (merged: Open States base, LegiScan supplement, ADR 0010
+   * § 3a). Loaded in add-only mode (importAddOnly): only roll calls Open States holds no pair for, votes only, insert-only.
+   * A session in handedToOpenStates too is skipped.
+   */
+  mergedSessions?: ReadonlySet<number>;
+  /**
+   * legiscan-corrections.tsv and roll-call-copies.tsv, parsed (weeklyGuard.ts). Absent: read from backend/data/bill-history.
+   * Every session is loaded through them: a wrong_bill roll call or a listed copy is never written, a corrected member,
+   * tally or date is written as the record has it.
+   */
+  corrections?: Correction[];
+  copies?: CopyDecision[];
+}
+
+/** What add-only mode did across a state's merged sessions (bill-history task 49). */
+export interface AddOnlyTally {
+  sessions: number;
+  rollCallsWritten: number;
+  /** Member vote rows queued (written unless a dry run). Also counted in ImportResult.votes. */
+  votes: number;
+  /** Roll calls not written, by reason (addOnly.ts). `held` is the usual case: the session already holds it. */
+  refused: Record<string, number>;
+  /** The refusals worth a look (not `held`, `os_same_key` or `listed_copy`): `<ST> <session> legiscan-<id> <reason> <against>`. */
+  refusedList: string[];
+  /** The roll calls written: `<ST> <session> legiscan-<id>`. */
+  writtenList: string[];
 }
 
 export interface ImportResult {
@@ -52,12 +94,25 @@ export interface ImportResult {
   cosponsors: number;
   committees: number;
   sessionsSkipped: number;
+  /**
+   * Member votes left out because a carry-over state's second-year session repeats a first-year roll call the previous
+   * session holds for that member (carryOver.ts, bill-history task 46).
+   */
+  carryRepeatsSkipped: number;
+  /** Special sessions no crosswalk row names, as `<ST> <session_id> <year>` (only with opts.crosswalkLegiscanIds). */
+  specialsNotInCrosswalk: string[];
+  /** Merged sessions loaded in add-only mode (opts.mergedSessions). */
+  addOnly: AddOnlyTally;
+  /** What legiscan-corrections.tsv and roll-call-copies.tsv kept out or corrected (weeklyGuard.ts). */
+  guard: GuardTally;
   errors: string[];
 }
 
+export const emptyAddOnlyTally = (): AddOnlyTally => ({ sessions: 0, rollCallsWritten: 0, votes: 0, refused: {}, refusedList: [], writtenList: [] });
+
 const emptyResult = (): ImportResult => ({
   bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0,
-  sessionsSkipped: 0, errors: [],
+  sessionsSkipped: 0, carryRepeatsSkipped: 0, specialsNotInCrosswalk: [], addOnly: emptyAddOnlyTally(), guard: emptyGuardTally(), errors: [],
 });
 
 const log = (msg: string) => console.info(`[legiscan] ${msg}`);
@@ -300,7 +355,7 @@ function zipBufferFrom(data: Json, sessionId: number): Buffer {
 export async function openDataset(
   apiKey: string,
   ds: DatasetListEntry,
-  archive?: { state: string; dryRun: boolean },
+  archive?: { state: string; dryRun: boolean; tally?: ArchiveTally },
 ): Promise<DatasetReader> {
   const zip = zipBufferFrom(
     await legiscanQuery(apiKey, 'getDataset', {
@@ -310,7 +365,11 @@ export async function openDataset(
     ds.session_id,
   );
   // Keep a copy so research reads ours instead of downloading it again (archive.ts says why).
-  if (archive) await archiveDataset(archive.state, ds, zip, { dryRun: archive.dryRun });
+  // A refused save never fails the import: the ZIP is held in our database for the next run to save (archive.ts).
+  if (archive) {
+    const outcome = await saveOrHold(archive.state, ds, zip, { dryRun: archive.dryRun });
+    if (archive.tally) tallyArchive(archive.tally, archive.state, ds.session_id, outcome);
+  }
   const reader = await readDatasetZip(zip);
   const { entries, bytesScanned, fullParseFallbacks } = reader.indexStats;
   log(
@@ -404,8 +463,22 @@ export async function buildLegislatorBridge(
 ): Promise<{ bridge: Map<number, string>; people: Json[]; unmatched: string[] }> {
   const data = await legiscanQuery(apiKey, 'getSessionPeople', { id: String(legiscanSessionId) });
   const people: Json[] = data?.sessionpeople?.people ?? [];
+  return bridgeFromPeople(people, legiscanSessionId, stateCode, dryRun);
+}
+
+/**
+ * The bridge from LegiScan people records already fetched (buildLegislatorBridge), or read from a dataset on disk
+ * (scripts/bill-history/legiscan-add-only-dry-run.ts, which never calls LegiScan). With dryRun, no id-map row is written.
+ */
+export async function bridgeFromPeople(
+  people: Json[], legiscanSessionId: number, stateCode: string, dryRun: boolean,
+  routes: readonly SessionPersonRoute[] = loadSessionPersonRoutes(),
+): Promise<{ bridge: Map<number, string>; people: Json[]; unmatched: string[] }> {
   const bridge = new Map<number, string>();
   const unmatched: string[] = [];
+  // A people_id whose records in THIS session belong to someone else (sessionPersonRoutes.ts, task 87) is routed by its
+  // reviewed row: never bridged through the id map's row for it, never paired by seat, never written to the id map.
+  const routed = routesForSession(routes, legiscanSessionId);
 
   // One query for every bridge that already exists.
   const existing = await query(
@@ -423,13 +496,15 @@ export async function buildLegislatorBridge(
   for (const person of people) {
     // A committee listed as a sponsor is not a legislator, even if an old id row points at it.
     if (isCommitteeRecord(person)) continue;
+    if (routed.has(Number(person.people_id))) continue;
 
     const prior = known.get(String(person.people_id));
     if (prior) { bridge.set(person.people_id, prior); alreadyBridged++; continue; }
 
     candidates ??= await loadSeatCandidates(stateCode);
     const r = pairLegiscanPerson(
-      { role: String(person.role ?? ''), district: String(person.district ?? ''), name: String(person.name ?? '') },
+      { role: String(person.role ?? ''), district: String(person.district ?? ''), name: String(person.name ?? ''),
+        first_name: String(person.first_name ?? ''), nickname: String(person.nickname ?? '') },
       candidates, familyAgrees,
     );
     if (!r.ok) {
@@ -448,7 +523,10 @@ export async function buildLegislatorBridge(
       );
     }
   }
-  log(`bridge ${stateCode}: ${matched} new (by seat), ${alreadyBridged} existing, ${unmatched.length} unmatched`);
+  for (const r of applySessionPersonRoutes(bridge, routes, legiscanSessionId)) {
+    log(`bridge ${stateCode}: session ${legiscanSessionId} routes LegiScan ${r.peopleId} (${r.legiscanRecord}) to ${r.toName} ${r.toPoliticianId}`);
+  }
+  log(`bridge ${stateCode}: ${matched} new (by seat), ${alreadyBridged} existing, ${routed.size} routed, ${unmatched.length} unmatched`);
   for (const u of unmatched) log(`  unmatched LegiScan person ${u}`);
   return { bridge, people, unmatched };
 }
@@ -491,7 +569,8 @@ export const MAX_ROWS_PER_STATEMENT = 5000;
 export class VoteBuffer {
   private rows = new Map<string, VoteRow>();
   written = 0;
-  constructor(private batchSize = 1000) {}
+  /** insertOnly: ON CONFLICT DO NOTHING (add-only mode never overwrites a stored row). Default: refresh the row. */
+  constructor(private batchSize = 1000, private insertOnly = false) {}
 
   add(rows: VoteRow[]): void {
     for (const r of rows) this.rows.set(`${r[0]}|${r[1]}|${r[2]}|${r[3]}`, r);
@@ -519,8 +598,10 @@ export class VoteBuffer {
            (id, politician_id, bill_id, session_id, external_vote_id, vote_question, position,
             vote_date, result, yea_count, nay_count, source)
          VALUES ${tuples.join(', ')}
-         ON CONFLICT (politician_id, bill_id, session_id, external_vote_id) DO UPDATE SET
-           position = EXCLUDED.position, vote_question = EXCLUDED.vote_question, result = EXCLUDED.result`,
+         ${this.insertOnly
+           ? 'ON CONFLICT (politician_id, bill_id, session_id, external_vote_id) DO NOTHING'
+           : `ON CONFLICT (politician_id, bill_id, session_id, external_vote_id) DO UPDATE SET
+           position = EXCLUDED.position, vote_question = EXCLUDED.vote_question, result = EXCLUDED.result`}`,
         params,
       );
       this.written += batch.length;
@@ -528,21 +609,39 @@ export class VoteBuffer {
   }
 }
 
-/** Queue the vote rows of one roll call for our legislators. Returns how many rows. */
+/** A carry-over state's filter for one session, the bill's number, and a tally of the member votes it left out. */
+export interface CarryContext {
+  filter: CarryOverFilter;
+  billNumber: string;
+  tally: { skipped: number };
+}
+
+/**
+ * Queue the vote rows of one roll call for our legislators. Returns how many rows.
+ * With `carry`, a member's vote the previous session already holds (a carry-over repeat, carryOver.ts) is left out.
+ */
 export function queueRollCall(
   rc: Json, billDbId: string, sessionId: string, bridge: Map<number, string>, buffer: VoteBuffer,
-  dryRun: boolean,
+  dryRun: boolean, carry?: CarryContext, guard?: WeeklyGuard,
 ): number {
-  const voteDate = parseIsoDate(rc.date) ?? new Date().toISOString().slice(0, 10);
+  const voteDate = parseIsoDate(rc.date) ?? guard?.officialDate(rc) ?? new Date().toISOString().slice(0, 10);
   const result = rc.passed === 1 ? 'passed' : 'failed';
+  const official = guard?.officialTally(Number(rc.roll_call_id));
   const rows: VoteRow[] = [];
   for (const mv of rc.votes ?? []) {
     const politicianId = bridge.get(mv.people_id);
     if (!politicianId) continue;
+    if (carry && isCarryRepeat(carry.filter, politicianId, carry.billNumber, voteDate, rc.desc ?? 'Vote', rc.yea ?? 0, rc.nay ?? 0)) {
+      carry.tally.skipped++;
+      continue;
+    }
+    // legiscan-corrections.tsv (weeklyGuard.ts): the record's position, or no row for a wrong_person or stale member row.
+    const voteText = guard ? guard.memberVote(Number(rc.roll_call_id), Number(mv.people_id), String(mv.vote_text)) : mv.vote_text;
+    if (voteText === null) continue;
     rows.push([
       politicianId, billDbId, sessionId, `legiscan-${rc.roll_call_id}`,
-      rc.desc ?? 'Vote', normalizeVoteCast(mv.vote_text), voteDate, result,
-      rc.yea ?? 0, rc.nay ?? 0,
+      rc.desc ?? 'Vote', normalizeVoteCast(voteText), voteDate, result,
+      official ? official.yea : rc.yea ?? 0, official ? official.nay : rc.nay ?? 0,
     ]);
   }
   if (!dryRun) buffer.add(rows);
@@ -601,8 +700,8 @@ function placeholders(rows: number, width: number, startAt = 1): string {
 
 async function importBills(
   reader: DatasetReader, sessionId: string, jurisdiction: string,
-  bridge: Map<number, string>, dryRun: boolean,
-): Promise<{ bills: number; votes: number; cosponsors: number; committees: Map<number, string>; errors: string[] }> {
+  bridge: Map<number, string>, dryRun: boolean, carryFilter?: CarryOverFilter, guard?: WeeklyGuard,
+): Promise<{ bills: number; votes: number; cosponsors: number; committees: Map<number, string>; errors: string[]; carryRepeatsSkipped: number }> {
   const existingRows = await query(
     `SELECT external_id, id, raw_status, coalesce(summary, '') = '' AS no_summary
        FROM essentials.legislative_bills
@@ -629,12 +728,20 @@ async function importBills(
   // and the bills themselves are read a slice at a time inside the loops below.
   const sortedIds = [...reader.billIds].sort((a, b) => a - b);
   const freshIds = sortedIds.filter((id) => !existing.has(`legiscan-${id}`));
+  // A not_a_bill row (legiscan-corrections.tsv) is a bill number the legislature does not hold: never created.
+  const realBill = (bill: Json) => !guard?.notABill(String(bill.bill_number ?? bill.number ?? ''));
   const knownIds = sortedIds.filter((id) => existing.has(`legiscan-${id}`));
 
+  const carryTally = { skipped: 0 };
   const queueVotes = (bill: Json, billDbId: string) => {
+    const carry = carryFilter && typeof bill.bill_number === 'string'
+      ? { filter: carryFilter, billNumber: bill.bill_number, tally: carryTally } : undefined;
     for (const stub of bill.votes ?? []) {
       const rc = stub.roll_call_id ? reader.readRollCall(stub.roll_call_id) : undefined;
-      if (rc) votes += queueRollCall(rc, billDbId, sessionId, bridge, buffer, dryRun);
+      if (!rc) continue;
+      // A wrong_bill roll call or a listed copy (weeklyGuard.ts) is never written: a clean-up deleted its rows.
+      if (guard?.knownBad(rc, String(bill.bill_number ?? bill.number ?? ''))) continue;
+      votes += queueRollCall(rc, billDbId, sessionId, bridge, buffer, dryRun, carry, guard);
     }
   };
 
@@ -665,7 +772,7 @@ async function importBills(
   // nothing inside the loop reads it. The one visible difference is the error path: an import
   // that gives up after 20 errors no longer leaves later slices' committees written.
   for (const groupIds of chunk(freshIds, BILL_CHUNK)) {
-    const group = [...reader.readBills(groupIds).entries()];
+    const group = [...reader.readBills(groupIds).entries()].filter(([, bill]) => realBill(bill));
     if (!group.length) continue;
 
     const sliceCommittees = new Map<number, Json>();
@@ -780,8 +887,9 @@ async function importBills(
       errors.push(`record-topic inputs: ${(err as Error).message}`);
     }
   }
-  log(`bills processed ${count} (${statusUpdates.length} status changes), ${votes} vote rows, ${errors.length} errors`);
-  return { bills: count, votes, cosponsors, committees, errors };
+  log(`bills processed ${count} (${statusUpdates.length} status changes), ${votes} vote rows, ${errors.length} errors` +
+    (carryFilter ? `, ${carryTally.skipped} carry-over repeats left out (the previous session holds them)` : ''));
+  return { bills: count, votes, cosponsors, committees, errors, carryRepeatsSkipped: carryTally.skipped };
 }
 
 // ---------------------------------------------------------------------------
@@ -807,11 +915,22 @@ export async function importState(
   let datasets: DatasetListEntry[] = list?.datasetlist ?? [];
   if (!Array.isArray(datasets)) datasets = Object.values(datasets);
 
+  if (opts.crosswalkLegiscanIds) {
+    for (const d of specialsNotInCrosswalk(datasets, opts.crosswalkLegiscanIds)) {
+      log(`${stateCode}: special session ${d.session_id} (${d.year_start}) is in no session-crosswalk row: not loaded by this job; load it from Open States once a monthly dump holds it`);
+      result.specialsNotInCrosswalk.push(`${stateCode} ${d.session_id} ${d.year_start}`);
+    }
+  }
+  // Read once per state: a file that will not parse stops the state before any write (a dropped row would undo a correction).
+  const corrections = opts.corrections ?? loadLegiscanCorrections();
+  const copyDecisions = opts.copies ?? loadCopies();
   const allPicks = pickSessionDatasets(datasets, opts.sessions);
   const picks = withoutHandedOver(allPicks, opts.handedToOpenStates);
   for (const { label, dataset } of allPicks) {
     if (!picks.some((p) => p.dataset === dataset)) {
       log(`${stateCode} ${label}: session ${dataset.session_id} is held by Open States (session crosswalk), skipped`);
+    } else if (opts.mergedSessions?.has(dataset.session_id)) {
+      log(`${stateCode} ${label}: session ${dataset.session_id} is merged (Open States base, LegiScan supplement): add-only mode`);
     }
   }
   if (!allPicks.length) {
@@ -835,7 +954,7 @@ export async function importState(
       continue;
     }
 
-    const reader = await openDataset(apiKey, ds, { state: stateCode, dryRun });
+    const reader = await openDataset(apiKey, ds, { state: stateCode, dryRun, tally: opts.archiveTally });
     const sessionId = await getOrCreateSession(
       jurisdiction, sessionName(stateName, ds), ds.session_id, label === 'current',
     );
@@ -846,7 +965,26 @@ export async function importState(
       continue;
     }
 
-    const r = await importBills(reader, sessionId, jurisdiction, bridge, dryRun);
+    const carry = CARRY_OVER_STATES.has(stateCode) ? await carryOverFilterFor(jurisdiction, ds, datasets) : undefined;
+    const guard = new WeeklyGuard(stateCode, ds.session_id, corrections, copyDecisions, result.guard);
+    if (guard.size) log(`${stateCode} ${label}: ${guard.size} rows of legiscan-corrections.tsv / roll-call-copies.tsv apply to session ${ds.session_id}`);
+    if (opts.mergedSessions?.has(ds.session_id)) {
+      // Merged session (ADR 0010 § 3a item 5): add only what Open States lacks; never a bill, never an overwrite.
+      // A refusal of the whole session (the second check in addOnly.ts) is this session's error: the state's other
+      // session still loads, and the dataset is not marked imported, so next week tries again.
+      try {
+        const a = await importAddOnly(reader, sessionId, stateCode, ds.session_id, bridge, dryRun, carry, result.addOnly, guard);
+        result.carryRepeatsSkipped += a.carryRepeatsSkipped;
+        result.votes += a.votes;
+        result.errors.push(...a.errors);
+        if (!dryRun && a.errors.length === 0) await markImported(ds.session_id, jurisdiction, ds.dataset_hash, bridge.size, reader.billIds.length);
+      } catch (err) {
+        result.errors.push(`${stateCode} ${ds.session_id} add-only: ${(err as Error).message}`);
+      }
+      continue;
+    }
+    const r = await importBills(reader, sessionId, jurisdiction, bridge, dryRun, carry, guard);
+    result.carryRepeatsSkipped += r.carryRepeatsSkipped;
     result.bills += r.bills;
     result.votes += r.votes;
     result.cosponsors += r.cosponsors;
@@ -861,6 +999,152 @@ export async function importState(
     }
   }
   return result;
+}
+
+// ---------------------------------------------------------------------------
+// Add-only mode for a merged session (ADR 0010 § 3a item 5, bill-history task 49)
+// ---------------------------------------------------------------------------
+
+/** Every roll call of one merged session, any source, one row per roll call (idx_leg_votes_session). */
+export const STORED_ROLL_CALLS_SQL = `SELECT v.external_vote_id, v.source, coalesce(b.number, '') AS number,
+       to_char(v.vote_date, 'YYYY-MM-DD') AS date, v.yea_count AS yea, v.nay_count AS nay, coalesce(v.vote_question, '') AS question
+  FROM essentials.legislative_votes v
+  LEFT JOIN essentials.legislative_bills b ON b.id = v.bill_id
+ WHERE v.session_id = $1
+ GROUP BY 1, 2, 3, 4, 5, 6, 7`;
+
+/** The refusals worth a look in the run's log row; the rest are the expected case. */
+const NOTABLE: ReadonlySet<AddOnlyReason> = new Set(['no_date', 'bill_not_held', 'os_near', 'ls_twin']);
+const LIST_CAP = 50;
+
+/**
+ * Load one merged session in add-only mode: write the member votes of each LegiScan roll call addOnly.ts decides
+ * `write` (Open States holds no roll call it pairs with), insert-only. Writes no bill, sponsor, cosponsor, status,
+ * subject or summary: the merge decided the session's bills (§ 3a item 3), and add-only means nothing stored changes.
+ * Reads the session's bills and its roll calls (one row each) by session_id. Adds its counts to `tally`.
+ */
+export async function importAddOnly(
+  reader: Pick<DatasetReader, 'billIds' | 'readBills' | 'readRollCall'>, sessionId: string, stateCode: string, legiscanSessionId: number,
+  bridge: Map<number, string>, dryRun: boolean, carryFilter: CarryOverFilter | undefined, tally: AddOnlyTally,
+  guard?: WeeklyGuard,
+): Promise<{ votes: number; carryRepeatsSkipped: number; errors: string[]; decisions: ReturnType<typeof planWeeklyAddOnly> }> {
+  const bills = await query(
+    `SELECT external_id, id FROM essentials.legislative_bills WHERE session_id = $1 AND source = 'legiscan'`, [sessionId]);
+  const billRow = new Map<string, string>(bills.rows.map((r) => [r.external_id, r.id]));
+  const stored: StoredRollCall[] = (await query(STORED_ROLL_CALLS_SQL, [sessionId])).rows.map((r) => ({
+    externalVoteId: r.external_vote_id, source: r.source, billNumber: r.number, date: r.date,
+    yea: Number(r.yea), nay: Number(r.nay), question: r.question,
+  }));
+
+  // Pass 1: every roll call of the dataset, light (no member votes kept).
+  const dataset: DatasetRollCall[] = [];
+  const billOf = new Map<number, { billId: number; number: string }>();
+  const wrongBill = new Set<string>();
+  for (const groupIds of chunk([...reader.billIds].sort((a, b) => a - b), BILL_CHUNK)) {
+    for (const [billId, bill] of reader.readBills(groupIds)) {
+      const number = String(bill.bill_number ?? bill.number ?? '');
+      for (const stub of bill.votes ?? []) {
+        const rc = stub.roll_call_id ? reader.readRollCall(stub.roll_call_id) : undefined;
+        if (!rc) continue;
+        if (guard?.knownBad(rc, number) === 'wrong_bill') wrongBill.add(`legiscan-${rc.roll_call_id}`);
+        dataset.push({ id: Number(rc.roll_call_id), billId, billNumber: number, date: parseIsoDate(rc.date), question: rc.desc ?? 'Vote', yea: rc.yea ?? 0, nay: rc.nay ?? 0 });
+        if (!billOf.has(Number(rc.roll_call_id))) billOf.set(Number(rc.roll_call_id), { billId, number });
+      }
+    }
+  }
+  const copies = sessionCopies(loadCopies(), stateCode, 'legiscan', String(legiscanSessionId));
+  const plan = planWeeklyAddOnly({
+    state: stateCode, dataset, stored, heldLegiscanBills: new Set(billRow.keys()),
+    lsCopies: new Set(copies.copies.keys()), lsReal: copies.real, lsWrongBill: wrongBill,
+  });
+
+  // Pass 2: the roll calls to write, member votes through the bridge (a carry-over repeat still left out), insert-only.
+  const buffer = new VoteBuffer(1000, true);
+  const carryTally = { skipped: 0 };
+  const errors: string[] = [];
+  let votes = 0;
+  for (const id of [...plan.write].sort((a, b) => a - b)) {
+    const rc = reader.readRollCall(id);
+    const b = billOf.get(id)!;
+    const billDbId = billRow.get(`legiscan-${b.billId}`)!;
+    const carry = carryFilter ? { filter: carryFilter, billNumber: b.number, tally: carryTally } : undefined;
+    votes += queueRollCall(rc, billDbId, sessionId, bridge, buffer, dryRun, carry, guard);
+    if (!dryRun && buffer.full) await buffer.flush();
+  }
+  if (!dryRun) {
+    try { await buffer.flush(); } catch (err) { errors.push(`add-only flush: ${(err as Error).message}`); }
+  }
+
+  tally.sessions++;
+  tally.rollCallsWritten += plan.write.size;
+  tally.votes += votes;
+  for (const [k, n] of Object.entries(plan.counts)) if (k !== 'write' && n) tally.refused[k] = (tally.refused[k] ?? 0) + n;
+  for (const d of plan.decisions) {
+    if (d.write && tally.writtenList.length < LIST_CAP) tally.writtenList.push(`${stateCode} ${legiscanSessionId} legiscan-${d.id}`);
+    if (!d.write && NOTABLE.has(d.reason!) && tally.refusedList.length < LIST_CAP) {
+      tally.refusedList.push(`${stateCode} ${legiscanSessionId} legiscan-${d.id} ${d.reason}${d.against ? ` ${d.against}` : ''}`);
+    }
+  }
+  const c = plan.counts;
+  log(`${stateCode} ${legiscanSessionId} add-only: ${dataset.length} dataset roll calls, ${stored.length} stored; ` +
+    `write ${c.write} (${votes} member votes${carryFilter ? `, ${carryTally.skipped} carry-over repeats left out` : ''}); ` +
+    `refused: held ${c.held}, Open States same key ${c.os_same_key}, Open States within 3 days ${c.os_near}, LegiScan twin ${c.ls_twin}, ` +
+    `listed copy ${c.listed_copy}, wrong bill ${c.wrong_bill}, bill not held ${c.bill_not_held}, no date ${c.no_date}`);
+  for (const d of plan.decisions) {
+    if (d.write) log(`  add-only write legiscan-${d.id}`);
+    else if (NOTABLE.has(d.reason!)) log(`  add-only refused legiscan-${d.id}: ${d.reason}${d.against ? ` (${d.against})` : ''}`);
+  }
+  return { votes, carryRepeatsSkipped: carryTally.skipped, errors, decisions: plan };
+}
+
+// ---------------------------------------------------------------------------
+// Carry-over states (bill-history task 46)
+// ---------------------------------------------------------------------------
+
+/**
+ * The regular session one year before `ds`, among ALL the state's datasets: not only the two the job loads (in 2027
+ * Hawaii 2026 is the job's 'previous' session and still needs 2025), whatever LEGISCAN_SESSIONS picked, and even when
+ * the crosswalk handed it to Open States (Hawaii 2025 is merged, task 45).
+ */
+export function previousYearDataset(ds: DatasetListEntry, datasets: DatasetListEntry[]): DatasetListEntry | undefined {
+  return datasets.find((d) => (d.special ?? 0) === 0 && d.session_id !== ds.session_id && d.year_start === ds.year_start - 1);
+}
+
+/**
+ * The carry-over filter for `ds`: its first year and every member vote the previous session holds, from any source.
+ * None when there is no previous-year session, or we hold none (then the second-year listing is the only copy: keep it).
+ * Reads the previous session's rows by session_id (idx_leg_votes_session; Hawaii 2025 ~40k rows).
+ */
+export async function carryOverFilterFor(jurisdiction: string, ds: DatasetListEntry, datasets: DatasetListEntry[]): Promise<CarryOverFilter | undefined> {
+  const prev = previousYearDataset(ds, datasets);
+  if (!prev) return undefined;
+  const s = await query(
+    `SELECT id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2`,
+    [jurisdiction, String(prev.session_id)],
+  );
+  if (!s.rows.length) {
+    log(`carry-over: previous session ${prev.session_id} (${prev.year_start}) is not held; nothing to repeat, every roll call kept`);
+    return undefined;
+  }
+  const f = await heldVotesFilter(s.rows[0].id, ds.year_start);
+  log(`carry-over: session ${ds.session_id} (${ds.year_start}) checked against ${prev.session_id} (${prev.year_start}): ${f.heldRows} member votes held`);
+  return f;
+}
+
+/**
+ * The carry-over filter for a session starting `sessionStartYear`, from the stored member votes of the session before
+ * it (`previousSessionId`, a legislative_sessions uuid), every source. Also used by legiscan-member-fill.ts.
+ */
+export async function heldVotesFilter(previousSessionId: string, sessionStartYear: number): Promise<CarryOverFilter & { heldRows: number }> {
+  const { rows } = await query(
+    `SELECT v.politician_id, b.number, to_char(v.vote_date, 'YYYY-MM-DD') AS date, v.vote_question AS question,
+            v.yea_count AS yea, v.nay_count AS nay
+       FROM essentials.legislative_votes v
+       JOIN essentials.legislative_bills b ON b.id = v.bill_id
+      WHERE v.session_id = $1`,
+    [previousSessionId],
+  );
+  return { sessionStartYear, held: heldKeys(rows as HeldVote[]), heldRows: rows.length };
 }
 
 // ---------------------------------------------------------------------------

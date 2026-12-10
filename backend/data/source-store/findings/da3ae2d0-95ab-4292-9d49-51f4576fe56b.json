@@ -2150,6 +2150,246 @@
         "fetched_at": "2026-11-15T21:15:29.398Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "504c38bf313c49467dbccc5faf45db168f85f6661092777a36b512744658c49c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0445.html",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-445-2025",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2025-02-26: yea (tally 57–14); census gate: none.",
+      "subjects": [
+        "5 p.m. Monday cure deadline for a voter without ID who cast a provisional ballot at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2025/bills/introduced/HB0445S02.pdf (Open States text id 90107367))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-445-2025.comm-sub.pdf",
+          "sha256": "da86fc3ddecb03954103c52c02d5e83f2fcd0a3a391e3fc3b6c07c06a43ca236"
+        }
+      }
+    },
+    {
+      "id": "71da668d7475e06d12503c186607d066be7edf18214f95e1fe102b02d4e6accc",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "House House/ concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ concurs with Senate amendment, 2026-03-05: yea (tally 51–16); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "cd2cfb9a28fbcde4f41fd8ce942e2aa5110382e4ea28c3c565b53d82a8eb9e5f",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0313.html",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-313-2022",
+      "act": "yea",
+      "motion": "House concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House concurs with Senate amendment, 2022-03-03: yea (tally 56–14); census gate: none.",
+      "subjects": [
+        "ID required before voting from a voter who gave none at registration",
+        "copy of ID in the mail-ballot return envelope when required"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/~2022/bills/hbillenr/HB0313.pdf (Open States text id 90099385))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-313-2022.enrolled.pdf",
+          "sha256": "575ade73c9ee1ef2705e2a21ec49aa257e825bdbc7edfe3932cfbcb43425d32a"
+        }
+      }
+    },
+    {
+      "id": "15aa1d9c55418ff49d6092fb32405b3d316a36596d9799a311b0472695210e14",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0036.html",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-36-2020",
+      "act": "yea",
+      "motion": "House concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "UT House, House concurs with Senate amendment, 2020-02-11: yea (tally 73–0); census gate: near-unanimous.",
+      "subjects": [
+        "list of accepted voter IDs (photo, tribal, or two non-photo documents)",
+        "show ID at the polling place, else provisional ballot cured by the Monday after",
+        "copy of ID with a returned mail ballot for a voter required to show ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/~2020/bills/hbillenr/HB0036.pdf (Open States text id 90095660))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-36-2020.enrolled.pdf",
+          "sha256": "4418f5785add34d0b166c6a44572e59b9ad1a1cec31529e1a5bad1ee34df17bd"
+        }
+      }
+    },
+    {
+      "id": "86e44612f4c7147fa6edfb615b2549829c60dc37e2bf54cb2a6ab671883332ac",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0479.html",
+      "date": "2026-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-479-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-02: yea (tally 42–30); census gate: none.",
+      "subjects": [
+        "valid voter identification list narrowed (utility bill, bank statement removed)",
+        "ID shown to return a mail ballot at a drop box",
+        "provisional ballot and ID cure deadline of noon before canvass"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2026/bills/introduced/HB0479S03.pdf (Open States text id 90115695))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-479-2026.comm-sub.pdf",
+          "sha256": "4dff6c330541910800b743485deabbb0ba2e6044545f480271fd599739f5ca29"
+        }
+      }
+    },
+    {
+      "id": "f3adde579f28634692ef042c1ef383051ed7b7a4d1f7d1f6c59a6d0eb6702b3e",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/news/politics/utah-lawmaker-mulling-legislation-requiring-proof-of-citizenship-to-register-to-vote/51362386",
+      "date": "2025-08-18",
+      "date_precision": "day",
+      "passage": "Just making sure that voters' will is reflected in elections is my goal, and I think it's everybody's goal in this room, right? We just don't want to have elections ... where people are turning an election and they shouldn't,",
+      "note": "Quoted by KSL at an immigration forum in Layton, explaining why she wants proof of citizenship to register. The story was published 2025-08-19 and the forum was the Monday before.",
+      "subjects": [
+        "proof of citizenship to register",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:50:29.617Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "51c0d7b7fca32812ee55a0212556a1a4832baf81a3ab1a5ee1e71bdc0639b86b",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/news/politics/utah-lawmaker-mulling-legislation-requiring-proof-of-citizenship-to-register-to-vote/51362386",
+      "date": "2025-08-18",
+      "date_precision": "day",
+      "passage": "He was interested in finding out about voting, and the woman at the front desk replied, 'You can register to vote right now as long as you have an ID that shows that you're at least 18 years old,'",
+      "note": "KSL quotes her retelling an account from a man who said a local official told him he could register as a non-citizen with an ID showing he was 18. She used it to show a gap in current law.",
+      "subjects": [
+        "proof of citizenship to register",
+        "non-citizen voting",
+        "ID to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:50:29.617Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "00561a183f454c34785f34caf2b6ad7184290f36bc19657621b2afd092298784",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51254027",
+      "date": "2025-02-14",
+      "date_precision": "day",
+      "passage": "We have a voter roll maintenance problem in the state of Utah; this bill fixes that problem,",
+      "note": "KSL quotes her on the House floor on 2025 H.B. 332 (Voter Registration Data Amendments), which leaves the ERIC voter-roll system. A later substitute of it also had a proof-of-citizenship-to-vote part. The date is the Friday before KSL's 2025-02-18 follow-up and should be checked.",
+      "subjects": [
+        "voter-roll checks",
+        "election integrity laws"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:50:29.617Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ee6d31b08ff17e9642a94838c84f4180148822e2b9af66db56ce2c8cd2795e5",
+      "kind": "record",
+      "url": "https://le.utah.gov/Session/2025/bills/introduced/HB0332S05.pdf",
+      "date": "2025-02-14",
+      "date_precision": "month",
+      "instrument_id": "UT-HB-332-2025",
+      "act": "sponsor",
+      "note": "She sponsored 2025 H.B. 332. The fifth substitute would require proof of U.S. citizenship to vote in a state election, with a federal-only ballot for a voter who does not give proof. It also removes Utah from ERIC. The House passed it, per KSL. The Senate outcome was not found.",
+      "subjects": [
+        "proof of citizenship to vote",
+        "voter-roll checks",
+        "election integrity laws"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:50:29.617Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2177,6 +2417,31 @@
       ],
       "found": 2,
       "at": "2026-11-15T21:15:29.398Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll maintenance",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://house.utleg.gov/rep/lisonbee (member page, fetched, no readable text on the subject)",
+        "blocked: https://ballotpedia.org/Karianne_Lisonbee",
+        "campaign site: not found by search",
+        "le.utah.gov bill text for 2025 H.B. 332 (introduced and fifth substitute)",
+        "news search: KSL (two stories read), Deseret News, Herald Extra (leads only)",
+        "nothing on the subject: voter ID at the polls or mail-ballot ID in her own words, not found",
+        "not reviewed: https://kslnewsradio.com/?p=2238828",
+        "not reviewed: Vote Smart, Utah Debate Commission questionnaires, social posts"
+      ],
+      "found": 4,
+      "at": "2026-11-23T21:50:29.617Z",
       "by": "source-collector"
     }
   ]

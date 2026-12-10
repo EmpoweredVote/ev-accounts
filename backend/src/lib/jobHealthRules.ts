@@ -5,6 +5,7 @@
  * so the rules can be unit-tested without secrets (CI's unit step runs without them).
  */
 import type { ResendKeyResult } from './resendKeyCheck.js';
+import { HOLD_CAP_BYTES } from './legiscan/archive.js';
 
 export interface Problem {
   /** The job as a person would look it up: pg_cron jobname or Render cron service name. */
@@ -120,13 +121,68 @@ export const MEMBER_ID_HEALTH_LABELS: Record<string, string> = {
   people_two_ids_one_type: 'people holding two ids of one type',
   state_legislators_no_openstates: 'sitting state legislators with no trusted Open States id',
   congress_no_bioguide: 'sitting members of Congress with no bioguide id',
-  bioguide_column_differs: 'politicians whose bioguide_id column differs from the id map',
+  skipped_votes_not_loaded: 'people newly linked whose skipped past votes have not loaded (action: in backend/, run ' +
+    '`npx tsx scripts/bill-history/fill-on-add.ts`, read the dry run, then add --apply)',
 };
 
 export function memberIdHealthLabel(key: string): string {
   const t = /^name_rows:(.+)$/.exec(key)?.[1];
   if (t) return `'${t}' id rows made by name`;
   return MEMBER_ID_HEALTH_LABELS[key] ?? key;
+}
+
+/**
+ * An imported LegiScan dataset with no copy in the legiscan-datasets bucket, from ops.legiscan_archive_gaps()
+ * (CA_0576). It reads the bucket itself, so it sees a gap from any cause, not only the ones a run logged. Rule (k).
+ */
+export interface ArchiveGap {
+  /** essentials.legiscan_dataset_state.jurisdiction: a lowercase state name, or 'federal'. */
+  jurisdiction: string;
+  sessionId: number;
+  hash: string;
+  importedAt: Date;
+  /** Kept in ops.legiscan_archive_hold, so a run will save it without asking LegiScan. */
+  held: boolean;
+}
+
+/** A row of ops.legiscan_archive_hold (without the ZIP). */
+export interface HeldDataset {
+  state: string;
+  sessionId: number;
+  hash: string;
+  heldAt: Date;
+  /** Retries after the run that held it; 0 = the next legiscan run has not tried yet. */
+  attempts: number;
+  lastError: string | null;
+  bytes: number;
+}
+
+export { HOLD_CAP_BYTES };
+
+/**
+ * When ops.legiscan_archive_hold went live (CA_0576 applied 2026-12-07 ~03:20 UTC; no LegiScan run between then and
+ * this instant). From then on a refused copy is held, so a lost one means the hold itself failed (full, or the write
+ * errored): something a person can fix. A copy lost before then (US 2199 on 2026-12-06, and every dataset imported
+ * before saving began on 2026-11-13) has nothing to fix: LegiScan's next version fills it. That is backlog, counted in
+ * the job-health log line and never emailed (alerts are for things a person can act on).
+ */
+export const HOLD_SINCE = new Date('2026-12-07T03:30:00Z');
+
+/**
+ * A lost copy is alerted on for this long after its import, then counted as backlog: the action (fix the hold) is
+ * the same for every loss, so a week of emails is enough to reach a person.
+ */
+export const LOST_COPY_ALERT_DAYS = 8;
+
+/** The hold alerts once it holds this share of HOLD_CAP_BYTES. */
+export const HOLD_ALERT_SHARE = 0.75;
+
+const lostCopyIsRecent = (g: ArchiveGap, now: Date) =>
+  g.importedAt >= HOLD_SINCE && now.getTime() - g.importedAt.getTime() <= LOST_COPY_ALERT_DAYS * 24 * 3_600_000;
+
+/** Lost copies rule (k) does not email (old, or lost before the hold existed). Logged, so they stay visible. */
+export function archiveBacklog(gaps: ArchiveGap[], now: Date): number {
+  return gaps.filter((g) => !g.held && !lostCopyIsRecent(g, now)).length;
 }
 
 /** How many sources the last complete FEC burst window covered (see FEC_COVERAGE_MIN_SHARE). */
@@ -216,6 +272,12 @@ export function evaluate(input: {
   legiscanRuns?: LegiscanRunRow[];
   /** The two newest member-ids runs, newest first (rule (j)). */
   memberIdHealthRuns?: MemberIdHealthRun[];
+  /** Imported datasets with no copy in the bucket (rule (k)). */
+  archiveGaps?: ArchiveGap[];
+  /** ops.legiscan_archive_hold, without the ZIPs (rule (k)). */
+  archiveHeld?: HeldDataset[];
+  /** Set when the rule (k) reads failed: reported as a problem, never a silent pass. */
+  archiveCheckError?: string;
   staleOverrideMinutes?: number;
 }): Problem[] {
   const { now, staleOverrideMinutes } = input;
@@ -366,6 +428,50 @@ export function evaluate(input: {
         since: newestIds.finishedAt,
       });
     }
+  }
+
+  // (k) LegiScan dataset copies (CA_0576). A refused save is held in our database and saved by the next legiscan run,
+  // never downloaded again (that got our key paused on 2026-11-13). Alert only when a person has something to learn:
+  // a copy lost since the hold existed (the hold failed), a held one refused again on retry, a hold near its cap, or a
+  // check that failed. Losses from before the hold have nothing to fix: backlog, logged only.
+  const copies = 'ev-jobs-legiscan (dataset copies)';
+  if (input.archiveCheckError) {
+    problems.push({ job: copies, what: `could not check the legiscan-datasets bucket for missing copies: ${input.archiveCheckError.slice(0, 200)}`, since: null });
+  }
+  for (const g of input.archiveGaps ?? []) {
+    if (g.held || !lostCopyIsRecent(g, now)) continue;
+    problems.push({
+      job: copies,
+      what:
+        `LegiScan dataset ${g.jurisdiction} session ${g.sessionId} (hash ${g.hash.slice(0, 10)}) was imported, the ` +
+        `legiscan-datasets bucket refused its copy, and the hold did not keep it either. Action: read the Render log ` +
+        `line "[legiscan-archive] … NOT held" for why (the hold full, or its write failed) and fix that, so the next ` +
+        `refused copy is kept. This copy cannot be recovered without a repeat download, which the jobs never make; ` +
+        `LegiScan's next version fills it. Alerted for ${LOST_COPY_ALERT_DAYS} days`,
+      since: g.importedAt,
+    });
+  }
+  for (const h of input.archiveHeld ?? []) {
+    if (h.attempts < 1) continue;
+    problems.push({
+      job: copies,
+      what:
+        `held dataset ${h.state} ${h.sessionId} was refused again by the legiscan-datasets bucket after ${h.attempts} ` +
+        `${h.attempts === 1 ? 'retry' : 'retries'} (${(h.lastError ?? 'no reason logged').slice(0, 200)}). It is safe in ` +
+        `ops.legiscan_archive_hold; fix the cause and the next legiscan run saves it, with no LegiScan download`,
+      since: h.heldAt,
+    });
+  }
+  const heldBytes = (input.archiveHeld ?? []).reduce((n, h) => n + h.bytes, 0);
+  if (heldBytes >= HOLD_ALERT_SHARE * HOLD_CAP_BYTES) {
+    const mib = (n: number) => Math.round(n / 1_048_576);
+    problems.push({
+      job: copies,
+      what:
+        `ops.legiscan_archive_hold holds ${mib(heldBytes)} MiB of its ${mib(HOLD_CAP_BYTES)} MiB cap; ` +
+        `once full, a refused copy is lost instead of held`,
+      since: null,
+    });
   }
 
   // HTTP triggers that pg_cron recorded as 'succeeded' but the API refused or never answered.

@@ -142,6 +142,23 @@ export interface TreasuryCity {
   name: string;
   state: string;
   entity_type: string | null;
+  /**
+   * Census FIPS geoid: 5 digits for a county, 7 for a place. NULL where the entity
+   * has not been matched to one (special districts, nonprofits, some school districts).
+   *
+   * 🔴 SERVED SO A CONSUMER CAN JOIN ON A KEY INSTEAD OF ON A NAME. Treasury Tracker
+   * resolves a place banner from Essentials' shared library, whose county tier is keyed
+   * by exactly this geoid. Without it the only join available is the entity's NAME, and
+   * a name join is where this family of bugs lives: Essentials stores Palm Beach County
+   * as `palm-beach-fl` and Adams County as `adams-county-ne`, so a slug built from our
+   * own name matches one and misses the other, silently, with no error anywhere.
+   * `(mtfcc, geo_id)` is the real key elsewhere in this codebase for the same reason.
+   *
+   * ⚠ It costs ~5 bytes a row on a list the finance page already downloads whole. That
+   * was weighed against the alternative, which is every consumer writing its own
+   * name-to-slug guess — the thing SLUG_SQL exists to stop.
+   */
+  geoid: string | null;
   population: number | null;
   population_year: number | null;
   county_id: string | null;
@@ -280,6 +297,7 @@ interface CityRow {
   name: string;
   state: string;
   entity_type: string | null;
+  geoid: string | null;
   population: string | null; // bigint returned as string by pg driver
   population_year: string | null; // INTEGER returned as string by node-postgres
   county_id: string | null;
@@ -414,6 +432,7 @@ function mapCity(row: CityRow, mode: DatasetsMode = 'full'): TreasuryCity {
     name: row.name,
     state: row.state,
     entity_type: row.entity_type,
+    geoid: row.geoid ?? null,
     population: row.population !== null ? Number(row.population) : null,
     population_year: row.population_year !== null ? Number(row.population_year) : null,
     county_id: row.county_id ?? null,
@@ -759,7 +778,7 @@ export async function getCities(
 
   const projection = index
     ? COLUMNS_INDEX
-    : `m.id, m.name, m.state, m.entity_type, m.population, m.population_year, m.county_id, m.hero_image_url,
+    : `m.id, m.name, m.state, m.entity_type, m.geoid, m.population, m.population_year, m.county_id, m.hero_image_url,
             m.created_at, m.updated_at,
             ${mode === 'summary' ? DATASETS_SUMMARY : DATASETS_FULL}`;
 

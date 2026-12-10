@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { californiaBillIdOf, pubinfoBody, nvBillUrlFromList, nvFollow, nvListUrl, nvReadVotes, alsoVotes, buildRollCall, CO_FLOOR_ACTION, CO_MOTION_ACTION, INDEX, ndAssembly, mnLegislature, mnResolverUrl, mnVoteFromResolver, KS_MOTION_ACTION, mdVoteFromProceedings, sdIntroducedText, sdNamedOnText, sdRecordSponsors, sdSameMember, sdSessionMembers, sdSponsorsOnText, type IndexedVote, meFollow, meHouseListUrl, meListDay, meRecordFiles, meHousePdfs, meHouseRows, meListMotionIsOnTheBill, meReadVotes, meSenateBlockedRows, meSenateRows, hiReadBillPage, hiYear, maCourt, maFollow, maHistoryUrl, maReadHistory } from './fetch-legislature-rollcalls.js';
 import { maItemsBody } from '../../../src/lib/maRollCallEvidence.js';
+import { stateRollCallMoreDocs } from '../../../src/lib/stateRollCallEvidence.js';
 import { ME_SENATE_LISTS } from '../../../src/lib/maineLegislatureMembers.js';
 
 // The saved Utah House page: roll call 100 of the 2025 General Session, HB 237, 71 yeas, 0 nays, 4 absent.
@@ -355,6 +356,9 @@ describe('the legislature\'s own vote list — Mississippi', () => {
 // 2023 SB 1 (8 Senate and 4 House floor amendments, a previous-question vote, three votes on the bill) and 2017 HB 760
 // (two votes on pages). The 2026 House vote and its committee pages are the reader's fixtures.
 const MD_FIX = (f: string): string => readFileSync(fileURLToPath(new URL(`../../../src/lib/__fixtures__/stateRollCall/${f}`, import.meta.url)), 'utf8');
+/** The vote's documents, then the page of each member it names (stateRollCallMoreDocs), from the saved member pages. */
+const mdWithMembers = (docs: string[], url: string): string[] => [...docs, ...stateRollCallMoreDocs(docs, url)
+  .map((u) => /Details\/([^?]+)\?ys=(\d{4}RS)$/.exec(u)!).map((m) => MD_FIX(`md-members/${m[2]}/${m[1].replace(/%/g, '%25')}.html`))];
 const MD_SB1 = MD_FIX('md-2023-sb0001-bill.html');
 const MD_HB760 = MD_FIX('md-2017-hb0760-bill.html');
 const MD_HB1302 = MD_FIX('md-2018-hb1302-bill.html');
@@ -453,13 +457,14 @@ describe('the legislature\'s own vote list — Maryland', () => {
       .replace('On Third Reading\t(Emerg)', 'Shall the Bill pass notwithstanding the objections\nof the Chief Executive?');
     expect(t0).toContain('2025 VETOED');
     const v = { url: `${MD}2026RS/votes/house/1104.pdf#2025-SB128`, motion: 'Overridden', tally: [132, 0, -1] as [number, number, number] };
-    expect(buildRollCall('SB 128', v, [t0, ...docs.slice(1)])).toMatchObject({ yea: 132, nay: 0 });
-    expect(buildRollCall('SB 129', v, [t0, ...docs.slice(1)])).toEqual({ refused: 'the page is for SB 128 of 2025, not SB 129' });
+    expect(buildRollCall('SB 128', v, mdWithMembers([t0, ...docs.slice(1)], v.url))).toMatchObject({ yea: 132, nay: 0 });
+    expect(buildRollCall('SB 129', v, mdWithMembers([t0, ...docs.slice(1)], v.url))).toEqual({ refused: 'the page is for SB 128 of 2025, not SB 129' });
   });
 
   it('builds the roll call when the vote and the bill page agree on yeas and nays; the third figure is not compared', () => {
     const docs = ['md-2026-house-1104.txt', ...['app', 'ecm', 'ent', 'jud', 'wm', 'hru', 'hlt', 'gvc'].map((c) => `md-cm-H-2026-${c}.html`)].map(MD_FIX);
     const v = { url: `${MD}2026RS/votes/house/1104.pdf#SB128`, motion: 'Third Reading Passed', tally: [132, 0, -1] as [number, number, number] };
+    docs.push(...mdWithMembers(docs, v.url).slice(docs.length));
     expect(buildRollCall('SB 128', v, docs)).toMatchObject({ date: '2026-04-08', chamber: 'H', yea: 132, nay: 0, absent: 9, question: 'On Third Reading', passed: 1 });
     expect(buildRollCall('SB 128', { ...v, tally: [131, 0, -1] }, docs)).toEqual({ refused: 'the page\'s tally 132-0-9 is not the bill file\'s 131-0--1' });
     expect(buildRollCall('SB 128', v, [docs[0].replace('SEQ NO. 1104', 'SEQ NO. 1105'), ...docs.slice(1)]))

@@ -16,7 +16,9 @@
  *     lacks is a FILL: its votes are written on the holder's bill.
  *   - The gate: any member who votes differently on a paired roll call, any member one side has and the other lacks
  *     when both sides know that person, any pair found only by "totals differ", and any fill that sits near an
- *     unpaired holder roll call of the same bill and chamber, stops the session, unless a row of the settled file
+ *     unpaired holder roll call of the same bill and chamber (or of no known chamber: a holder copy whose chamber is
+ *     unknown cannot pair, so it would be written twice; SD 2026-12-07; a roll call labelled a committee's is not one),
+ *     stops the session, unless a row of the settled file
  *     (data/bill-history/legislature-settled.tsv) records the official page's value and that value is the
  *     supplement's. A settled value that is the holder's means our reader is wrong: the session stays stopped.
  *   - People: a label becomes a person only through an ACCEPTED link (acceptLabel), then only through ONE politician
@@ -29,6 +31,7 @@ import crypto from 'node:crypto';
 import { billKey } from '../legiscanSeatCheck.js';
 import type { MemberIdResolution } from '../memberIds.js';
 import { coarse, pairRollCalls, type Chamber, type PairPass, type RollCall } from './rollCallPairing.js';
+import { SIZE_RULES } from './billHistory.js';
 
 // ---------------------------------------------------------------- input files
 
@@ -45,6 +48,12 @@ export interface SupplementRollCall {
   passed: number;
   /** Printed labels under each group: Yea, Nay, "Absent or not voting". */
   groups: Record<string, string[]>;
+  /**
+   * Read only to pair with the holder's roll call, never filled: a roll call the record prints in the bill's section but
+   * whose own caption names no bill (AK 34: a motion to adjourn that LegiScan files under HB 53). Paired, it is compared and
+   * clears the near check for the fills beside it; unpaired, it is counted (fill.pairOnlyUnpaired) and not written.
+   */
+  pairOnly?: boolean;
 }
 
 export interface Supplement {
@@ -127,6 +136,46 @@ export function acceptLabel(row: LabelRow, opts: { strictKinds?: boolean } = {})
   }
   return { ok: false, reason: row.kind === 'ms_rule' ? 'kind_ms_rule' : 'kind_full_name' };
 }
+
+/**
+ * A holder roll call the state's size rule labelled a committee vote ("House Committee: …", billHistory.ts
+ * rollCallBySize) is never the same event as a record vote too big for a committee. SD's record holds consent
+ * calendars (one floor roll call passing several bills, Vote/68609 31-0 on 11 bills) that Open States lacks; each sits
+ * a day or two after the bill's committee vote, so without this every one stops the gate as a "near" holder vote.
+ * A state with no size rule is unchanged.
+ */
+export function committeeNotFloor(state: string, holderQuestion: string, recordVoters: number): boolean {
+  const rule = SIZE_RULES[state];
+  return !!rule && /^(?:House |Senate )?Committee: /.test(holderQuestion) && recordVoters > Math.max(rule.committeeMax, rule.lowerCommitteeMax ?? -1);
+}
+
+/**
+ * Seats per chamber, for a state whose holder rows can carry no chamber (TX 85th Regular: LegiScan's House questions,
+ * "Read 3rd time RV#735", name none, so every House roll call near a Senate Journal vote on the same bill stopped the
+ * gate; follow-ups run 2, 2026-12-09). A holder roll call of unknown chamber whose yeas and nays together exceed the
+ * supplement chamber's seats cannot be that chamber's vote. A state not listed is unchanged.
+ */
+export const CHAMBER_SEATS: Record<string, { upper: number; lower: number }> = {
+  TX: { upper: 31, lower: 150 },
+};
+
+/** True when a holder roll call of unknown chamber is too big to be a vote of the supplement's chamber. */
+export function tooBigForChamber(state: string, supplementChamber: Chamber, holderYea: number, holderNay: number): boolean {
+  const seats = CHAMBER_SEATS[state];
+  return !!seats && !!supplementChamber && holderYea + holderNay > seats[supplementChamber];
+}
+
+/**
+ * States whose record prints a caption both sources share, used to break ties when pairing (rollCallPairing.ts `core`).
+ * Alaska (34th, 2026-12-09): party-line amendment votes share tally AND members (19-21, the same 40 names), so the holder's
+ * roll call pairs with whichever twin comes first by id, and the fill would carry the other amendment's caption and page.
+ * The Journal prints "Second Reading / Amendment No. 18"; LegiScan's question is "House: Second Reading Amendment No. 18"
+ * (381 of 383 paired captions agree once a trailing "?" the Senate Journal prints is dropped). A caption that differs still
+ * pairs on the tally (ranked after an equal caption).
+ */
+export const CAPTION_KEY_STATES: Record<string, (question: string) => string | null> = {
+  AK: (q) => q.replace(/^(House|Senate):\s*/, '').replace(/\?\s*$/, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() || null,
+};
 
 // ---------------------------------------------------------------- the settled file
 
@@ -223,7 +272,7 @@ export interface LegislaturePlan {
   skipped: Record<string, number>;
   pairing: { paired: number; byPass: Record<PairPass, number>; collisionGroups: number; holderRollCalls: number; supplementOnly: number; holderOnly: number };
   gate: { ok: boolean; compared: number; findings: GateFinding[]; settledUnused: SettledRow[]; uncheckablePresence: number; labelChecks: Array<{ label: string; chamber: string; compared: number; couldShowWrongLink: number }>; labelsNeverCompared: number };
-  fill: { votes: FillVote[]; rollCalls: number; rollCallsNoHeldVoter: number; listed: Array<{ rollCall: string; bill: string; date: string | null; chamber: string; yea: number; nay: number; heldVoters: number }> };
+  fill: { votes: FillVote[]; rollCalls: number; rollCallsNoHeldVoter: number; pairOnlyUnpaired: number; listed: Array<{ rollCall: string; bill: string; date: string | null; chamber: string; yea: number; nay: number; heldVoters: number }> };
   refusedBills: Array<{ bill: string; rollCalls: number; why: string }>;
 }
 
@@ -254,6 +303,18 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
   const skip = (why: MemberSkip) => { skipped[why] = (skipped[why] ?? 0) + 1; };
   const urlCount = new Map<string, number>();
   for (const rcs of Object.values(sp.bills)) for (const rc of rcs) urlCount.set(rc.url, (urlCount.get(rc.url) ?? 0) + 1);
+  // An id carries "#<bill>" only while the supplement lists its roll call under several bills, so a supplement that grows
+  // (SD consent calendars, 2026-12-07) would rename a roll call an earlier fill stored without it, and the writer, which
+  // upserts on the id, would load it twice. The id our own earlier fill stored for a bill and roll call is kept.
+  const earlierId = new Map<string, Set<string>>();
+  for (const v of input.holderVotes) {
+    if (!v.externalVoteId.startsWith(`${source}:`)) continue;
+    const bill = billKey(v.billNumber);
+    const url = v.externalVoteId.slice(source.length + 1).replace(new RegExp(`#${bill.replace(/[^A-Za-z0-9]/g, '\\$&')}$`), '');
+    const k = `${bill}|${url}`;
+    if (!earlierId.has(k)) earlierId.set(k, new Set());
+    earlierId.get(k)!.add(v.externalVoteId);
+  }
   interface SupRc { rc: RollCall; raw: SupplementRollCall; billLabel: string; labelOf: Map<string, string> }
   const sup = new Map<string, SupRc>();
   let memberVotes = 0;
@@ -266,7 +327,9 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
       const counted = [raw.groups.Yea?.length ?? 0, raw.groups.Nay?.length ?? 0, raw.groups['Absent or not voting']?.length ?? 0];
       if (counted.join('-') !== [raw.yea, raw.nay, raw.absent].join('-')) throw new Error(`${raw.url}: members listed ${counted.join('-')} are not the tally ${raw.yea}-${raw.nay}-${raw.absent}`);
       const bill = billKey(billLabel);
-      const id = `${source}:${raw.url}${(urlCount.get(raw.url) ?? 0) > 1 ? `#${bill}` : ''}`;
+      const earlier = earlierId.get(`${bill}|${raw.url}`);
+      if (earlier && earlier.size > 1) throw new Error(`${raw.url} on ${billLabel}: an earlier fill stored it under ${earlier.size} ids (${[...earlier].join(', ')})`);
+      const id = earlier ? [...earlier][0] : `${source}:${raw.url}${(urlCount.get(raw.url) ?? 0) > 1 ? `#${bill}` : ''}`;
       const rc: RollCall = { id, bill, date: raw.date, chamber: chamberOf(raw.chamber), yea: raw.yea, nay: raw.nay, question: raw.question || raw.motion, votes: new Map() };
       const labelOf = new Map<string, string>();
       for (const [group, names] of Object.entries(raw.groups)) {
@@ -307,7 +370,8 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
 
   // --- Pairing and the gate.
   const supRcs = new Map([...sup].map(([k, s]) => [k, s.rc]));
-  const pairing = pairRollCalls(supRcs, holderRc);
+  const captionKey = CAPTION_KEY_STATES[sp.state];
+  const pairing = pairRollCalls(supRcs, holderRc, captionKey ? { core: (r) => captionKey(r.question) } : {});
   const findings: GateFinding[] = [];
   const settledUsed = new Set<SettledRow>();
   const settle = (f: Omit<GateFinding, 'status'>): GateFinding => {
@@ -359,11 +423,14 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
   const fillVotes: FillVote[] = [];
   const listed: LegislaturePlan['fill']['listed'] = [];
   const refusedBills = new Map<string, { rollCalls: number; why: string }>();
-  let fillRollCalls = 0, fillNoHeld = 0;
+  let fillRollCalls = 0, fillNoHeld = 0, pairOnlyUnpaired = 0;
   const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
   for (const id of pairing.freeA) {
     const s = sup.get(id)!;
-    const near = holderFree.find((h) => h.bill === s.rc.bill && h.chamber === s.rc.chamber && days(h.date, s.rc.date) <= 3);
+    if (s.raw.pairOnly) { pairOnlyUnpaired++; continue; }
+    const near = holderFree.find((h) => h.bill === s.rc.bill && (h.chamber === s.rc.chamber || (h.chamber === null && !/\bCommittee\b/i.test(h.question))) && days(h.date, s.rc.date) <= 3
+      && !committeeNotFloor(sp.state, h.question, s.rc.yea + s.rc.nay)
+      && !(h.chamber === null && tooBigForChamber(sp.state, s.rc.chamber, h.yea, h.nay)));
     if (near) {
       findings.push({ kind: 'near_unpaired_holder', rollCall: id, holderRollCall: near.id, bill: s.rc.bill, date: s.rc.date, politicianId: null, label: null,
         supplementValue: `${s.rc.yea}-${s.rc.nay} ${s.rc.date}`, holderValue: `${near.yea}-${near.nay} ${near.date}`, status: 'open' });
@@ -388,7 +455,7 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
 
   const settledHere = settled.filter((x) => x.state === sp.state && x.session === sp.session);
   const settledUnused = settledHere.filter((x) => !settledUsed.has(x));
-  const byPass = { exact: 0, date_differs: 0, totals_differ: 0 } as Record<PairPass, number>;
+  const byPass = { core: 0, exact: 0, date_differs: 0, totals_differ: 0 } as Record<PairPass, number>;
   for (const p of pairing.pairs) byPass[p.pass]++;
   const labelChecks = [...pairedOf].map(([k, n]) => ({ chamber: k.split('|')[0], label: k.slice(k.indexOf('|') + 1), compared: n, couldShowWrongLink: couldShow.get(k) ?? 0 }));
   const acceptedLabels = [...verdict.values()].filter((v) => v.ok).length;
@@ -402,7 +469,7 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
       ok: findings.every((f) => f.status === 'settled') && settledUnused.length === 0,
       compared, findings, settledUnused, uncheckablePresence, labelChecks, labelsNeverCompared: pairing.pairs.length ? acceptedLabels - labelChecks.length : 0,
     },
-    fill: { votes: fillVotes, rollCalls: fillRollCalls, rollCallsNoHeldVoter: fillNoHeld, listed },
+    fill: { votes: fillVotes, rollCalls: fillRollCalls, rollCallsNoHeldVoter: fillNoHeld, pairOnlyUnpaired, listed },
     refusedBills: [...refusedBills].map(([bill, r]) => ({ bill, ...r })),
   };
 }

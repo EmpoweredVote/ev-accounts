@@ -80,7 +80,7 @@ describe('importState', () => {
     const summary = await importState('DE', dir, { query, upload: async () => 'https://x/f.jpg' });
 
     expect(summary.counties).toBe(1);
-    const review = statements.find((s) => s.sql.includes('county_banner_review'));
+    const review = statements.find((s) => s.sql.includes('INSERT INTO essentials.county_banner_review'));
     expect(review).toBeDefined();
     expect(review!.params).toContain('10001');
     expect(review!.params).toContain('DE');
@@ -129,7 +129,7 @@ describe('importState', () => {
     const { query, statements } = fakeQuery();
     await importState('DE', dir, { query, upload: async () => 'https://x/f.jpg' });
 
-    const review = statements.find((s) => s.sql.includes('county_banner_review'))!;
+    const review = statements.find((s) => s.sql.includes('INSERT INTO essentials.county_banner_review'))!;
     // 🔴 NORMALISE THE WHITESPACE FIRST. The SET list is column-aligned with runs of spaces, so
     // a raw `not.toContain('status =')` matches nothing whether or not the column is there —
     // the assertion passes vacuously and the guard it is supposed to be is blind. Caught when
@@ -280,7 +280,11 @@ describe('the importer cannot quietly undermine a decision or a state (review I1
     const seen: string[] = [];
     const summary = await importState('DE', dir, {
       query: async (sql: string, p: unknown[] = []) => {
-        if (sql.includes('county_banner_candidates') && String(p[1]).includes('BAD')) {
+        // Models a per-row CHECK violation, so it fires on the INSERT and nothing else:
+        // the re-rank statement also names this table and would otherwise be caught by a
+        // looser match, which would stop this test saying what it means to say.
+        if (sql.includes('INSERT INTO essentials.county_banner_candidates')
+            && String(p[1]).includes('BAD')) {
           throw new Error('violates check constraint "county_banner_candidates_credited"');
         }
         seen.push(sql);
@@ -311,5 +315,114 @@ describe('descriptionPageUrl survives awkward titles (review M3)', () => {
   it('keeps the namespace colon readable, as Commons writes it', () => {
     expect(descriptionPageUrl('File:Kent County Courthouse.jpg'))
       .toBe('https://commons.wikimedia.org/wiki/File:Kent_County_Courthouse.jpg');
+  });
+});
+
+describe('a re-sweep must not orphan a decision, and must not leave stale options behind', () => {
+  /** A fake whose RERANK statement reports back which rows it moved. */
+  function rerankQuery(moved: Array<{ commons_title: string; rank_position: number }>) {
+    const statements: Array<{ sql: string; params: unknown[] }> = [];
+    const query = async (sql: string, params: unknown[] = []) => {
+      statements.push({ sql, params });
+      if (sql.includes('SET rank_position')) return moved as Array<Record<string, unknown>>;
+      return [] as Array<Record<string, unknown>>;
+    };
+    return { query, statements };
+  }
+
+  it('moves every option this sweep no longer offers out of the page', async () => {
+    writeCounty(countyRow({ candidates: [candidate({ title: 'File:NEW.jpg' })] }));
+    const { query, statements } = rerankQuery([
+      { commons_title: 'File:GONE.jpg', rank_position: 9000 },
+    ]);
+    const s = await importState('DE', dir, { query, upload: async () => 'https://x/f.jpg' });
+
+    const rerank = statements.find((st) => st.sql.includes('SET rank_position'));
+    expect(rerank).toBeDefined();
+    // The page's own titles are what it spares, and they are passed as an array.
+    expect(rerank!.params[1]).toEqual(['File:NEW.jpg']);
+    expect(s.archived).toBe(1);
+    expect(s.carriedChoices).toEqual([]);
+  });
+
+  it('CARRIES the operator\'s existing choice onto the new page instead of dropping it', async () => {
+    // 🔴 The regression this exists for. Measured on California 2026-12-06: a spatial-spread
+    // re-sweep would have dropped the operator's own chosen photograph off the page in 13 of
+    // 52 decided counties. The database answers with the carried rank; the summary must NAME
+    // the county rather than fold it into a count.
+    writeCounty(countyRow({ candidates: [candidate({ title: 'File:NEW.jpg' })] }));
+    const { query } = rerankQuery([{ commons_title: 'File:KEPT.jpg', rank_position: 900 }]);
+    const s = await importState('DE', dir, { query, upload: async () => 'https://x/f.jpg' });
+
+    expect(s.carriedChoices).toEqual([{ geoid: '10001', chosenTitle: 'File:KEPT.jpg' }]);
+    expect(s.archived).toBe(0);
+  });
+
+  it('leaves the existing options ALONE when the sweep found nothing', async () => {
+    // 🔴 An empty page is far more often a failed sweep than a county that lost its
+    // photographs — five California counties wrote `candidates: []` under Commons 429s.
+    // Re-ranking on that would take the operator's options away on the strength of a failure.
+    fs.writeFileSync(
+      path.join(dir, '10001.json'),
+      JSON.stringify(countyRow({ candidates: [], allCandidates: [] })),
+    );
+    const { query, statements } = rerankQuery([]);
+    await importState('DE', dir, { query, upload: async () => 'https://x/f.jpg' });
+
+    expect(statements.find((st) => st.sql.includes('SET rank_position'))).toBeUndefined();
+  });
+
+  it('never moves a row that is already archived', async () => {
+    // Without the bound, a re-run would keep rewriting archived rows — and would promote an
+    // archived row back onto the page every time it happened to be the chosen one.
+    writeCounty(countyRow());
+    const { query, statements } = rerankQuery([]);
+    await importState('DE', dir, { query, upload: async () => 'https://x/f.jpg' });
+
+    const rerank = statements.find((st) => st.sql.includes('SET rank_position'))!;
+    expect(rerank.sql).toMatch(/rank_position\s*<\s*\$4/);
+    expect(rerank.params[3]).toBe(9000);
+    expect(rerank.params[2]).toBe(900);
+  });
+
+  it('reads chosen_title from the review table rather than trusting the caller', async () => {
+    writeCounty(countyRow());
+    const { query, statements } = rerankQuery([]);
+    await importState('DE', dir, { query, upload: async () => 'https://x/f.jpg' });
+
+    const rerank = statements.find((st) => st.sql.includes('SET rank_position'))!;
+    expect(rerank.sql).toMatch(/county_banner_review/);
+    expect(rerank.sql).toMatch(/chosen_title/);
+  });
+});
+
+describe('a refused re-rank costs the tidying, never the state', () => {
+  it('reports a refusal and still writes the county, and still imports later counties', async () => {
+    // 🔴 THE RE-RANK IS THE ONE STATEMENT HERE THAT NEEDS MORE THAN INSERT. ev_api holds
+    // SELECT, INSERT and UPDATE on this table and CC_0457 revoked DELETE deliberately, so a
+    // privilege or constraint refusal is a live possibility rather than a hypothetical. An
+    // unguarded throw would have cost this county's review row AND every county after it,
+    // with no summary printed at all. Caught by the existing suite when this was first
+    // written unguarded.
+    writeCounty(countyRow());
+    fs.writeFileSync(
+      path.join(dir, '10003.json'),
+      JSON.stringify(countyRow({ geoid: '10003', name: 'Sussex County' })),
+    );
+    fs.writeFileSync(path.join(dir, 'img', '10003-0.jpg'), 'bytes');
+
+    const summary = await importState('DE', dir, {
+      query: async (sql: string) => {
+        if (sql.includes('SET rank_position')) throw new Error('permission denied for table');
+        return [];
+      },
+      upload: async () => 'https://x/f.jpg',
+    });
+
+    expect(summary.counties).toBe(2);              // both counties still landed
+    expect(summary.rejectedRows).toHaveLength(2);  // one refusal reported per county
+    expect(summary.rejectedRows[0]).toMatch(/re-rank of stale options: permission denied/);
+    expect(summary.carriedChoices).toEqual([]);
+    expect(summary.archived).toBe(0);
   });
 });

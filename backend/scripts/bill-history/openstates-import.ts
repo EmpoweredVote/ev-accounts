@@ -3,7 +3,7 @@
  *
  *   npx tsx scripts/bill-history/openstates-import.ts --state WA --extract <dir> \
  *     [--sessions 2017-2018,2019-2020 | before-legiscan] [--dry-run] [--json <out.json>] [--crosscheck <dir>]
- *     [--include-held] [--emit <dir>] [--apply | --subjects-only]
+ *     [--include-held] [--emit <dir>] [--apply | --subjects-only] [--only-people <ids> [--no-votes] | --bills-only]
  *
  *   --extract     one state's extract of the monthly dump (scripts/stage5/openstates/extract.py writes
  *                 <work dir>/extracts/<YYYY-MM>/<st>/). Open States' own ids are read from it.
@@ -26,9 +26,38 @@
  *                 member votes and cosponsorships (bills are still upserted, which sets their primary sponsor). For people
  *                 whose trusted Open States id was added after the session was loaded (task 3.5: a record follows the
  *                 official). The read-back still compares the session's totals with the FULL plan, so it passes only
- *                 when the stored rows plus these people's rows make the whole session.
+ *                 when the stored rows plus these people's rows make the whole session. A stored primary sponsor is
+ *                 kept: a named person's sponsorship only fills a NULL (fillSponsorOnly, billHistoryWrite.ts). On a session
+ *                 that holds rows of another source (a LegiScan supplement from disk, ADR 0010 § 3a) the session cannot equal
+ *                 the Open States plan, so the read-back compares it before and after the write instead
+ *                 (src/lib/openstates/onlyPeopleReadback.ts: only the named people's rows changed), before COMMIT and again after.
+ *                 Only --only-people plans a session held `openstates+legiscan` (mergedForPeople); every other run skips it.
+ *                 On such a session a named person's planned vote is left out when LegiScan already holds a row of that
+ *                 person on the same bill and day (dropVotesLegiScanHolds, onlyPeoplePlan.ts; 4x TN item 2): the member-list
+ *                 links of votes Open States left with no person id are the members the supplement added.
+ *   --no-votes    with --only-people: write the named people's sponsorships and cosponsor links but none of their member
+ *                 votes. For a person whose votes the session already holds from a LegiScan supplement (ADR 0010 § 3a):
+ *                 their Open States votes would be a second row on each roll call the supplement paired
+ *                 (src/lib/openstates/onlyPeoplePlan.ts; GA Freddie Powell Sims, 4x GA follow-ups 2026-12-08).
+ *   --bills-only  as --only-people with no one: upsert every bill (setting its primary sponsor; a stored cosponsor link
+ *                 of that sponsor is dropped, billHistoryWrite.ts), write no member vote or cosponsorship. For a sponsor
+ *                 fix on a loaded session (South Dakota leads, task 39). The read-back compares with the full plan.
+ *   --override-routes  the file `convert.py --override-routes <file>` wrote for this extract (task ID-8 step 6): the
+ *                 rows name_overrides.json moves are kept under the member it names (by the id map, like any row).
+ *                 Refused unless written for this extract and the work folder's name_overrides.json bytes (the work
+ *                 folder holds extracts/: three levels above --extract). Without it those rows are skipped, as before.
+ *                 South Dakota: the file also names each bill's lead sponsor from the legislature's record (`leads`,
+ *                 task 39), so a run without it plans no lead and writes sponsor_id NULL over the stored lead.
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
+ *
+ * One bill under two bill objects (src/lib/openstates/billCopies.ts): a pair backend/data/bill-history/bill-copies.tsv
+ * lists is planned as the kept bill only; the copy's roll calls move to it, and one the kept bill also carries is left out.
+ *
+ * One roll call listed several times (src/lib/openstates/rollCallCopies.ts): the roll calls
+ * backend/data/bill-history/roll-call-copies.tsv lists as a copy are never planned. Every other group of roll calls that
+ * agree on bill, date, chamber, motion, totals and voters is printed; --apply is refused while a group whose rows came
+ * from several scrapes (a probable copy, Ohio 135th) is undecided. Check it on the legislature's record and add a row.
  *
  * Reads the database for the session list of the state and the `openstates` rows of
  * essentials.legislative_politician_id_map (both small); with --apply, also each written session by session_id
@@ -41,10 +70,15 @@ import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates/billHistory.js';
+import { readOverrideRoutes, type OverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
 import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
+import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
+import { flagValue } from '../../src/lib/openstates/cliArgs.js';
+import { onlyPeopleDiffs, snapshotSession, type SessionSnapshot } from '../../src/lib/openstates/onlyPeopleReadback.js';
+import { dropVotesLegiScanHolds, legiScanHoldsKey, narrowPlanToPeople } from '../../src/lib/openstates/onlyPeoplePlan.js';
 
 const argv = process.argv.slice(2);
-const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
+const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
 const state = arg('--state')?.toUpperCase();
 const extract = arg('--extract');
 const sessionsArg = arg('--sessions') ?? 'before-legiscan';
@@ -64,18 +98,28 @@ if (apply && subjectsOnly) {
   process.exit(2);
 }
 const emitDir = arg('--emit');
-const onlyPeople = arg('--only-people') ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
+const billsOnly = argv.includes('--bills-only');
+if (billsOnly && arg('--only-people')) { console.error('--bills-only and --only-people are separate runs.'); process.exit(2); }
+const noVotes = argv.includes('--no-votes');
+if (noVotes && !arg('--only-people')) { console.error('--no-votes goes with --only-people.'); process.exit(2); }
+// --bills-only = --only-people with no one: every bill is upserted (its sponsor set), no member vote or cosponsorship written.
+const onlyPeople = billsOnly ? new Set<string>() : arg('--only-people') ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
 if (onlyPeople && (includeHeld || emitDir)) {
-  console.error('--only-people is for writing a load; it is refused with --include-held and --emit.');
+  console.error('--only-people / --bills-only is for writing a load; it is refused with --include-held and --emit.');
   process.exit(2);
 }
 
 const sessions = sessionsArg === 'before-legiscan' ? 'before-legiscan' as const : sessionsArg.split(',').map((s) => s.trim()).filter(Boolean);
 const query = async (sql: string, params: unknown[]) => pool.query(sql, params);
 
+const routesFile = arg('--override-routes');
 let plans: SessionPlan[];
 try {
-  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld });
+  const overridesFile = path.resolve(extract, '..', '..', '..', 'name_overrides.json');
+  const routes: OverrideRoutes | undefined = routesFile ? readOverrideRoutes(routesFile, state, path.resolve(extract), overridesFile) : undefined;
+  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld, routes, copies: loadCopies(),
+    // --only-people may fill a session with a LegiScan supplement (openstates+legiscan); a full --apply never writes one.
+    mergedForPeople: !!onlyPeople && !billsOnly });
 } catch (err) {
   await pool.end();
   throw err;
@@ -98,17 +142,38 @@ const cc = crosscheck(arg('--crosscheck'));
 // --only-people: keep the full plan's counts (the read-back target), write only the named people's rows.
 if (onlyPeople) {
   for (const p of plans) {
-    p.votes = p.votes.filter((v) => onlyPeople.has(v.politicianId));
-    for (const b of p.bills) b.cosponsorIds = b.cosponsorIds.filter((id) => onlyPeople.has(id));
-    const per = new Map<string, number>();
-    for (const v of p.votes) per.set(v.politicianId, (per.get(v.politicianId) ?? 0) + 1);
-    const sponsored = p.bills.filter((b) => b.sponsorId && onlyPeople.has(b.sponsorId)).length;
-    console.log(`--only-people ${p.identifier}: writing ${p.votes.length} member votes (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${per.get(id) ?? 0}`).join(', ')}), ${p.bills.reduce((a, b) => a + b.cosponsorIds.length, 0)} cosponsorships, ${sponsored} bills they sponsor`);
+    // A named person's sponsorship fills a NULL sponsor_id; every other bill keeps its stored sponsor (fillSponsorOnly), so a
+    // LegiScan sponsor fill (ADR 0010 § 3a supplement) is never written back to NULL. --bills-only keeps the old upsert.
+    const r = narrowPlanToPeople(p, onlyPeople, { billsOnly, noVotes });
+    // A session with a LegiScan supplement (ADR 0010 § 3a): a named person's vote LegiScan already holds on the same bill and
+    // day would be a second row for that roll call (dropVotesLegiScanHolds). Read by session_id, the named people only.
+    if (p.status === 'load' && p.votes.length) {
+      const sid = (await pool.query(
+        `SELECT id FROM essentials.legislative_sessions WHERE external_id = $1 AND jurisdiction = $2 AND source = 'openstates'`,
+        [p.session!.externalId, p.session!.jurisdiction])).rows[0]?.id;
+      if (sid) {
+        const held = await pool.query(
+          `SELECT v.politician_id::text AS pid, b.external_id, to_char(v.vote_date AT TIME ZONE 'UTC', 'YYYY-MM-DD') AS d
+             FROM essentials.legislative_votes v JOIN essentials.legislative_bills b ON b.id = v.bill_id
+            WHERE v.session_id = $1 AND v.source = 'legiscan' AND v.politician_id = ANY($2::uuid[]) AND v.vote_date IS NOT NULL`,
+          [sid, [...onlyPeople]]);
+        const stored = await pool.query(
+          `SELECT politician_id::text AS pid, external_vote_id FROM essentials.legislative_votes
+            WHERE session_id = $1 AND source = 'openstates' AND politician_id = ANY($2::uuid[])`, [sid, [...onlyPeople]]);
+        const d = dropVotesLegiScanHolds(p, new Set(held.rows.map((x) => legiScanHoldsKey(x.pid, x.external_id, x.d))),
+          new Set(stored.rows.map((x) => `${x.pid}|${x.external_vote_id}`)));
+        r.votes -= d.dropped;
+        for (const [id, k] of Object.entries(d.perPerson)) r.perPerson[id] -= k;
+        console.log(`--only-people ${p.identifier}: ${held.rowCount} stored LegiScan rows of the named people; left out ${d.dropped} planned votes LegiScan holds (same person, bill and day)`);
+      }
+    }
+    console.log(`--only-people ${p.identifier}: writing ${r.votes} member votes${noVotes ? ' (--no-votes)' : ''} (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${r.perPerson[id] ?? 0}`).join(', ')}), ${r.cosponsorships} cosponsorships, ${r.sponsored} bills they sponsor`);
   }
 }
 
 const n = (x: number) => x.toLocaleString('en-US');
 console.log(`Open States → bill tables, ${state}, ${apply ? 'PLAN (written below)' : subjectsOnly ? 'PLAN (subjects and queue written below)' : 'DRY RUN (nothing written)'}. Extract: ${path.resolve(extract)}`);
+console.log(routesFile ? `name_overrides.json applied from ${path.resolve(routesFile)} (convert.py --override-routes)` : 'name_overrides.json NOT applied (no --override-routes): the rows it moves are skipped');
 for (const p of plans) {
   if (p.status === 'skip_held') {
     console.log(`\n${p.identifier}: SKIPPED, already held by LegiScan (${p.reason})`);
@@ -121,10 +186,31 @@ for (const p of plans) {
   console.log(`  subjects ${n(c.subjectRows)} on ${n(c.billsWithSubjects)} of ${n(c.bills)} bills · every bill goes on the topic queue`);
   console.log(`  people matched ${n(c.matchedPeople)} · unmatched members ${n(c.unmatchedPeople)} (skipped, ADR 0010 § 5)`);
   console.log(`  member votes skipped: not held ${n(vs.not_held)} · name row only ${n(vs.name_only)} · one id on two people ${n(vs.two_people)} · no person id ${n(vs.no_person_id)}`);
+  if (routesFile) console.log(`  moved by name_overrides.json before the id map: member votes ${n(c.overrideRoutes.votes)} · sponsorships ${n(c.overrideRoutes.sponsorships)}`);
+  if (routesFile) console.log(`  linked by the legislature's member list (votes with no person id): member votes ${n(c.officialListVotes)}`);
+  if (c.chamberPersonFixes) console.log(`  moved by chamber-person-fixes.tsv (right name, wrong chamber): member votes ${n(c.chamberPersonFixes)}`);
+  const bc = p.billCopies;
+  if (bc) {
+    console.log(`  one bill under two bill objects (bill-copies.tsv): copy objects left out ${n(bc.bills)} · their roll calls the kept bill also carries, left out ${n(bc.rollCallsDropped)} · roll calls only the copy carries, planned on the kept bill ${n(bc.rollCallsMoved)}`);
+    for (const x of bc.pairs.filter((q) => Object.keys(q.droppedRollCalls).length || q.movedRollCalls.length)) {
+      console.log(`    ${x.copyBill} → ${x.keptBill}: ${Object.entries(x.droppedRollCalls).map(([c, k]) => `${c} = ${k} (left out)`).concat(x.movedRollCalls.map((m) => `${m} (moved)`)).join('; ')}`);
+    }
+  }
   console.log(`  sponsorships skipped: not held ${n(ss.not_held)} · name row only ${n(ss.name_only)} · one id on two people ${n(ss.two_people)} · no person id ${n(ss.no_person_id)} · committee sponsor ${n(ss.organization)}`);
   console.log(`  roll calls left out: no held voter ${n(c.rollCallsNoHeldVoter)} · no bill ${n(c.rollCallsNoBill)} · bill in another session ${n(c.rollCallsOtherSession)} · bills with several primary sponsors ${n(c.billsSeveralPrimaries)}`);
+  if (c.leadsFromRecord) console.log(`  lead sponsor named by the routes file (the legislature's record): ${n(c.leadsFromRecord)} bills`);
+  if (c.rollCallsCarryRepeat || c.rollCallsBeforeTerm) console.log(`  carry-over (CARRY_OVER_STATES): first-year roll calls the previous session holds, left out ${n(c.rollCallsCarryRepeat)} · dated before the term, left out ${n(c.rollCallsBeforeTerm)}`);
+  if (c.rollCallsAfterTerm) console.log(`  dated after the session ended (TERM_DATED_STATES), left out ${n(c.rollCallsAfterTerm)}`);
+  if (c.rollCallsMissingSide) console.log(`  roll calls whose listed voters leave out a whole side their totals count (TALLY_CHECKED_STATES), left out ${n(c.rollCallsMissingSide)}`);
+  if (c.rollCallsCommittee || c.rollCallsChamberFromSize) console.log(`  size rule (SIZE_RULES): committee roll calls ${n(c.rollCallsCommittee)} · floor roll calls given a chamber by size ${n(c.rollCallsChamberFromSize)}`);
   const x = cc.get(p.identifier);
   if (x) console.log(`  cross-check, convert.py folder: bills ${n(x.bills ?? 0)} · roll calls ${n(x.rollcalls ?? 0)} · member votes ${n(x.member_votes ?? 0)} (every voter, held or not)`);
+  const cp = p.copies;
+  if (cp) {
+    const open = cp.candidates.filter((g) => g.undecided.length);
+    console.log(`  one roll call listed twice (roll-call-copies.tsv): copies left out ${n(cp.dropped)} (${n(cp.votesDropped)} member votes) · undecided groups ${n(open.length)}, from several scrapes ${n(open.filter((g) => g.severalScrapes).length)}`);
+    for (const g of open.filter((x) => x.severalScrapes).slice(0, 5)) console.log(`    probable copy, undecided: ${g.ids.join(', ')}`);
+  }
   const top = p.unmatched.slice(0, 5).map((u) => `${u.name} (${u.reason}, ${u.votes} votes)`).join('; ');
   if (top) console.log(`  most-skipped unmatched: ${top}`);
 }
@@ -155,13 +241,33 @@ async function applyPlans(): Promise<boolean> {
   for (const p of plans.filter((x) => x.status === 'load')) {
     const client = await pool.connect();
     let sessionId: string;
+    let before: SessionSnapshot | undefined, after: SessionSnapshot | undefined;
+    let written: Awaited<ReturnType<typeof writeSessionPlan>> | undefined;
     try {
       await client.query('BEGIN');
       const t0 = Date.now();
-      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p);
+      const named = onlyPeople && !billsOnly ? [...onlyPeople] : null;
+      if (named) {
+        const sid = (await client.query(
+          `SELECT id FROM essentials.legislative_sessions WHERE external_id = $1 AND jurisdiction = $2 AND source = 'openstates'`,
+          [p.session!.externalId, p.session!.jurisdiction],
+        )).rows[0]?.id;
+        if (!sid) throw new Error(`session ${p.session!.externalId} is not loaded: --only-people fills a loaded session`);
+        before = await snapshotSession((sql, params) => client.query(sql, params), String(sid), named);
+      }
+      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p, { fillSponsorOnly: !!named });
+      written = w;
+      if (named) {
+        after = await snapshotSession((sql, params) => client.query(sql, params), w.sessionId, named);
+        const per: Record<string, number> = Object.fromEntries(named.map((id) => [id, 0]));
+        for (const v of p.votes) per[v.politicianId] = (per[v.politicianId] ?? 0) + 1;
+        const diffs = onlyPeopleDiffs(before!, after, { planBills: p.counts.bills, perPerson: per, cosponsorsInserted: w.cosponsorsInserted, cosponsorsDropped: w.cosponsorsDroppedAsSponsor });
+        console.log(`  --only-people check before COMMIT (onlyPeopleReadback.ts): ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'only the named people\'s rows changed'}`);
+        if (diffs.length) throw new Error('--only-people check failed');
+      }
       await client.query('COMMIT');
       sessionId = w.sessionId;
-      console.log(`\nAPPLIED ${p.identifier} (session ${w.sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: bills ${n(w.bills)} · sponsors ${n(w.sponsors)} · cosponsors inserted ${n(w.cosponsorsInserted)} · member votes ${n(w.votes)} · subjects +${n(w.subjectsAdded)} −${n(w.subjectsRemoved)} · newly queued ${n(w.queued)}`);
+      console.log(`\nAPPLIED ${p.identifier} (session ${w.sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: bills ${n(w.bills)} · sponsors ${n(w.sponsors)} · cosponsors inserted ${n(w.cosponsorsInserted)} · cosponsor links of the sponsor dropped ${n(w.cosponsorsDroppedAsSponsor)} · member votes ${n(w.votes)} · subjects +${n(w.subjectsAdded)} −${n(w.subjectsRemoved)} · newly queued ${n(w.queued)}`);
     } catch (err) {
       await client.query('ROLLBACK').catch(() => {});
       console.error(`\nFAILED ${p.identifier}, rolled back: ${(err as Error).message}`);
@@ -187,8 +293,20 @@ async function applyPlans(): Promise<boolean> {
     const c = p.counts;
     const want = { bills: c.bills, sponsors: c.sponsors, cosponsors: c.cosponsors, votes: c.memberVotes, roll_calls: c.rollCalls, votes_other_source: 0, bills_other_source: 0 };
     const diffs = Object.entries(want).filter(([k, v]) => Number(rb[k]) !== v).map(([k, v]) => `${k} stored ${rb[k]} planned ${v}`);
-    console.log(`  read back: ${Object.keys(want).map((k) => `${k} ${n(Number(rb[k]))}`).join(' · ')} → ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'equal to the plan'}`);
-    if (diffs.length) ok = false;
+    // A session holding rows of another source (a LegiScan supplement, ADR 0010 § 3a) cannot equal the Open States plan;
+    // --only-people there is judged by the before/after check above, run again after COMMIT.
+    const otherSource = before && (before.votesOther > 0 || before.billsOther > 0);
+    if (otherSource) {
+      const again = await snapshotSession((sql, params) => pool.query(sql, params), sessionId, [...onlyPeople!]);
+      const per: Record<string, number> = Object.fromEntries([...onlyPeople!].map((id) => [id, 0]));
+      for (const v of p.votes) per[v.politicianId] = (per[v.politicianId] ?? 0) + 1;
+      const d2 = onlyPeopleDiffs(before!, again, { planBills: c.bills, perPerson: per, cosponsorsInserted: written!.cosponsorsInserted, cosponsorsDropped: written!.cosponsorsDroppedAsSponsor });
+      console.log(`  read back: rows of another source held (votes ${n(before!.votesOther)}, bills ${n(before!.billsOther)}), so not compared with the full plan (${diffs.join('; ') || 'no difference'}); before/after after COMMIT → ${d2.length ? 'MISMATCH: ' + d2.join('; ') : 'only the named people\'s rows changed'}`);
+      if (d2.length) ok = false;
+    } else {
+      console.log(`  read back: ${Object.keys(want).map((k) => `${k} ${n(Number(rb[k]))}`).join(' · ')} → ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'equal to the plan'}`);
+      if (diffs.length) ok = false;
+    }
     if (!(await readBackSubjectsAndQueue(sessionId, p))) ok = false;
   }
   const after = await dbBytes();
@@ -254,6 +372,14 @@ async function subjectsOnlyPlans(): Promise<boolean> {
 }
 
 let exitCode = 0;
+const probable = plans.flatMap((p) => (p.copies?.candidates ?? []).filter((g) => g.severalScrapes && g.undecided.length).map((g) => `${p.identifier}: ${g.ids.join(', ')}`));
+if (apply && probable.length) {
+  console.error(`\nrefused: ${probable.length} group(s) of roll calls from several scrapes are undecided (probable copies; each would count twice). ` +
+    'Check them on the legislature\'s record and add them to backend/data/bill-history/roll-call-copies.tsv (copy or real).');
+  for (const x of probable.slice(0, 10)) console.error(`  ${x}`);
+  await pool.end();
+  process.exit(1);
+}
 try {
   if (apply) exitCode = (await applyPlans()) ? 0 : 1;
   else if (subjectsOnly) exitCode = (await subjectsOnlyPlans()) ? 0 : 1;

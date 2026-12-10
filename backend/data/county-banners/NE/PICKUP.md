@@ -12,6 +12,235 @@ the next state will need it.
 
 ---
 
+## ✅✅ 80 ASSETS ARE CROPPED AND LIVE ON THE CDN — 2026-12-07
+
+**`politician_photos/counties/<slug>-county-ne.jpg`, 80 of them, all 1700x540, all 80
+distinct, every one re-downloaded from the public URL and compared byte for byte against the
+local crop.** The per-asset record — slug, bucket path, sha256, source file, source size,
+licence, author, the operator's anchor and focus — is `shipped-assets.json`, beside this file.
+
+Built by the Essentials repo's own `scripts/banners/process_banner.py` and uploaded by its
+`scripts/banners/upload_banner.py`, the same two scripts that shipped Indiana's 92, so these
+assets went through the EXIF step that caught `cities/glendora.jpg` upside down.
+
+🟢 **The negative control was taken BEFORE the uploads and it was cold:** every
+`counties/*-county-ne.jpg` key answered HTTP 400 with an 88-byte JSON body, while
+`counties/adams-county-in.jpg` answered a 278KB JPEG. So "it serves" afterwards is evidence
+of this upload and not of something that was already there. ▶ `pawnee-county-ne` is STILL
+cold, deliberately, and it is the control that keeps this sweep honest.
+
+### 🔴🔴 PAWNEE COUNTY'S PHOTOGRAPH IS OF COLORADO, AND THE COUNTY HAS NOTHING
+
+`File:Pawnee Butte Nebraska.jpg` is **the Pawnee Buttes, in the Pawnee National Grassland —
+Weld County, COLORADO.** Its own Commons categories say so (`Pawnee National Grassland`), and
+the Flickr original it was copied from is titled *"pawnee buttes | northeastern colorado,
+closer to nebraska th…"*. The Commons re-upload's description turned that into *"The Pawnee
+Buttes in Nebraska"*, and somebody filed it under
+`Category:Geography of Pawnee County, Nebraska` on the strength of it.
+
+🔴 **IT IS THE ONLY ONE OF THE 81 THAT WAS NOT PLACED BY COORDINATE.** Measured:
+`located_by = 'geometry'` for 80, `'caption'` for 1 — and the 1 is this. The file carries no
+coordinates at all (`lat`/`lon` NULL), so the polygon gate never had anything to refuse. The
+design doc's rule was right and is now paid for: *"Commons category traversal is useful for
+recall and is not evidence of location."*
+
+🔴🔴 **AND THIS WAS THE CAPTION LANE'S FIRST LIVE PROMOTION. ONE OF ONE IS WRONG.** The lane
+was never exercised before — Delaware's three counties filled every slot from geometry — and
+Nebraska's thin counties are what finally ran it. Its second leg is a "confirming source", and
+the confirming source here is the Flickr page that says **Colorado**. ▶ **The leg checks that
+a second source MENTIONS the place name, not that it PLACES the photograph there.** A page
+titled "northeastern colorado, closer to nebraska" contains "nebraska" and passes.
+
+**Pawnee has three candidates and not one is a banner.** All three were cropped and looked at:
+
+| Candidate | | Why not |
+| --- | --- | --- |
+| Pawnee Butte Nebraska | 1478x1971 | **Colorado.** Also 222px narrower than the banner |
+| Barneston bridge | 4288x2848 | A **STOP sign** with ROAD CLOSED and BRIDGE OUT across a derelict crossing — signage, not a place (Howard County's failure mode) |
+| Mission Bridge | 1200x1800 | Brush and a creek, no subject, and 500px too narrow |
+
+✅ **RULED 2026-12-07: PAWNEE IS `exhausted`.** The operator read the finding and marked it.
+`CC_0603` moves 31133 `keep` → `exhausted` and clears `chosen_title`, `vertical_anchor` and
+`focus` — the `blank_ships_blank` guard refuses an exhausted row that still names a
+photograph, so the status change alone would abort. Nebraska now reads **80 shipping / 13 with
+nothing**, and nothing in the state is open.
+
+⚠ **Three things were deliberately LEFT ALONE, and each is evidence:**
+
+- `caption_sighted`, `decided_at` and `decided_by` still carry the 2026-12-06 review stamp. The
+  operator did look at the caption. The caption is what lied, and erasing the stamp would erase
+  the record of how this got in.
+- **The three candidate rows are NOT deleted.** An exhausted county with a full shortlist of
+  unusable photographs is the ordinary case — Howard County's five licence plates are still
+  there. Deleting is for a candidate that can never be a banner for ANYBODY (`CC_0600`'s
+  orbital frames), not for one that is merely bad here.
+- `counties/pawnee-county-ne.jpg` is still cold. Nothing was uploaded, so there is nothing to
+  withdraw, and the key stays usable as the negative control for the next upload sweep.
+
+🔴 **The credit line is withdrawn, not shipped.** `credit-lines.md` says DO NOT PASTE it.
+
+### What is left after this
+
+1. The Essentials PR: 80 `CURATED_COUNTY` entries keyed by geoid, each above its credit line,
+   plus the coverage rows. 🔴 Three artifacts, not one — image, credit line, coverage row.
+2. `node scripts/gen-banners-json.mjs` and **read the counts**: `credited` must rise by 80 and
+   `uncredited` must not move.
+3. Deploy Essentials, then check a rendered `<img>`, not the API.
+
+---
+
+## ✅✅ THE REVIEW HAS SINCE BEEN DONE ON THE PAGE — MEASURED ON PROD 2026-12-07
+
+🔴 **READ THIS BEFORE THE 2026-12-05 SECTION BELOW, WHICH IS NOW HISTORY.** That section ends
+"Next step is unchanged: import, then the operator re-decides the 47." The import ran on
+2026-12-05 and the re-deciding has largely happened: decisions were recorded on
+`/admin/county-banners` by a single reviewer account between **2026-12-06 06:02** and
+**2026-12-07 15:11 UTC**.
+
+| `essentials.county_banner_review` where geoid LIKE '31%' | |
+|---|---|
+| rows | **93** (every Nebraska county) |
+| `keep`, with a chosen title | **81** |
+| `needs_another_look` | **11** |
+| `pending` | **1** (Pierce) |
+
+🟢 **ALL 81 KEEPS STILL NAME A PHOTOGRAPH THAT IS ON OFFER TODAY.** Checked by joining
+`chosen_title` to `county_banner_candidates` on the normalised title — the `File:` prefix and
+underscores stripped on both sides, because that trap is what this file warns about — with a
+fabricated title planted as a control, which the join correctly reported as absent. **0 of 81
+name a photograph that is gone.** The Allen County shape has not happened here.
+
+### 🔴 FIVE COUNTIES NOW HAVE NOTHING TO REVIEW, AND THREE OF THEM ARE `CC_0600`'S DOING
+
+The candidate count fell from the 416 this file records at import to **399 across 88 counties**.
+The difference is exactly the 17 orbital frames `CC_0600` deleted, and it emptied three counties:
+
+| County | geoid | status | candidates at import | today |
+|---|---|---|---|---|
+| Arthur | 31005 | needs_another_look | 1 | **0** |
+| Logan | 31113 | needs_another_look | 1 | **0** |
+| Pierce | 31139 | **pending** | 5 | **0** |
+| Loup | 31115 | needs_another_look | 0 | 0 |
+| Stanton | 31167 | needs_another_look | 0 | 0 |
+
+⚠ **PIERCE IS STILL `pending`, NOT `needs_another_look`** — it had five options, all five were
+NASA frames, and the migration took them after the row was created. Nobody declined it; there is
+simply nothing on its page. ▶ These five are the caption lane's and the map tier's case. They
+are NOT a review task and must not be counted as one.
+
+🟢 **The orbital filter is clean now:** `commons_title ~* '^File:(ISS|STS|SL|AS)[0-9]+-(E-)?[0-9]+'`
+returns **0** rows for Nebraska.
+
+### ✅ THE SEVEN WERE REVIEWED AND ALL SEVEN WERE DECLINED — 2026-12-07
+
+🔴🔴 **AN AERIAL PHOTOGRAPH IS NOT A BANNER, AND THAT IS WHY THESE SEVEN WERE THE LEFTOVERS.**
+All 23 remaining candidates were rendered in the 1700x540 band and looked at. Two were put to
+the operator — Frontier's Harry Strunk Lake and Blaine's Purdum Sandhills — and both were
+declined in one line: *"none work for a banner"*, then *"the two you suggested were ariel
+photos."*
+
+Both proposals measured clean: inside their own county, correctly licensed, large enough to
+crop without upscaling, rendered before they were proposed. **Every measurement passed and the
+subject was still wrong.** Nothing in this pipeline asks whether a photograph is of a PLACE.
+
+🟢 **THE RULE WAS ALREADY IN THE DATA AND NOBODY HAD TO WRITE IT DOWN.** Of the 81 banners the
+operator had already chosen for Nebraska, **not one is an aerial**. The only title that matches
+an aerial pattern — Keya Paha's `Keya Paha River from above Lewis Bridge` — was shot from the
+bridge. Streets, bridges, rivers, main streets, courthouses: ground level, all 81.
+▶ **Read what a programme has already ACCEPTED before proposing anything to it.**
+
+⚠ **AND THE RANKER PUSHES TOWARD THE REJECTED THING.** Ranking is shape, size and geotag
+precision. An airplane-window frame is wide, enormous and precisely placed, so it rises to the
+top. Eight of these 23 are aerials; they were ranked first and are unusable.
+
+| County | geoid | options | why none works |
+| --- | --- | --- | --- |
+| Blaine | 31009 | 1 | aerial |
+| Frontier | 31063 | 2 | aerials |
+| Gosper | 31073 | 1 | aerial — **and its title names FURNAS County**, centred on Arapahoe, which is Furnas's own chosen banner |
+| Greeley | 31077 | 4 | aerials; two are half cloud, two name Ord and eastern **Valley** County |
+| Howard | 31093 | 5 | **five photographs of licence plates**, each filling the frame |
+| Dixon | 31051 | 5 | one car show, one afternoon — and all five are **red/cyan anaglyph 3D** |
+| Box Butte | 31013 | 5 | **one indoor USDA press visit** to a feed store; two are posed portraits of identifiable private people, one including a child |
+
+Contact sheet with every frame, the two rendered bands and the reasons:
+**https://claude.ai/artifact/GEHcL3q36fTHvkKJogNuVW**
+
+### ✅ TWELVE OF 93 COUNTIES HAVE NOTHING, AND THE SCHEMA CAN NOW SAY SO — `CC_0602`, APPLIED 2026-12-07
+
+`county_banner_review.status` allows only `pending`, `keep` and `needs_another_look`
+(`county_banner_review_status_check`). **There is no value for "looked at, nothing usable",**
+so a county that has been exhaustively reviewed reads exactly like one nobody has opened. All
+seven above are still `needs_another_look`, and nothing in the database distinguishes them
+from a county awaiting a first look. ⚠ This is the same shape as the Marion Superior trap: a
+finished state that no detector we own can see.
+
+✅ **FIXED THE SAME DAY. `CC_0602` ADDED AN `exhausted` STATUS AND MARKED ALL TWELVE** (#1940,
+merged `99c4c9995`, applied 2026-12-07). The live page now reads **NE 81/93 kept · 0 to do ·
+12 exhausted**, where it used to read "1 to do" — the count had been wrong as well, because
+"to do" counted only `pending` and ignored every `needs_another_look`.
+
+🔴 **`ev_api` CANNOT RUN THIS CLASS OF MIGRATION.** `apply-migration-file.mjs` connects as
+`ev_api` and failed with `must be owner of table county_banner_review`, rolling back cleanly.
+DDL goes through the Supabase MCP as `postgres`, which is how `CC_0600` was applied too.
+
+⚠ The old `needs_another_look` reading is gone from Nebraska entirely, so a future reviewer
+opening this state sees nothing waiting. That is the point: these twelve are finished work.
+
+| | counties |
+| --- | --- |
+| keep, with a photograph | **81** |
+| no candidate at all | 5 — Arthur, Logan, Pierce, Loup, Stanton |
+| candidates, none usable | 7 — Blaine, Box Butte, Dixon, Frontier, Gosper, Greeley, Howard |
+| **nothing to ship** | **12 of 93** |
+
+### 🔴 Four things the sweep cannot currently see
+
+1. **An aerial ranks well and is always rejected.** Title tells: `Aerial view`, `View down from
+   an airplane`, a Famartin `YYYY-MM-DD HH MM SS Aerial view …` filename.
+2. **An object close-up passes.** Howard's whole shortlist is licence plates.
+3. **An anaglyph 3D image passes.** Dixon's five are red/cyan and unusable without glasses; a
+   colour-cast check would catch them and there is none.
+4. **A title naming a DIFFERENT county is not read.** Gosper's only option says "Furnas County";
+   two of Greeley's say "Valley County".
+
+⚠ The geographic-spread rule cannot help a county whose whole corpus is one cluster: Box Butte's
+five all come from a single venue, so there was nowhere to spread to.
+
+---
+
+### The seven that wanted another look — the options as they stood
+
+Blaine 31009 (1 option) · Gosper 31073 (1) · Frontier 31063 (2) · Greeley 31077 (4) ·
+Box Butte 31013 (5) · Dixon 31051 (5) · Howard 31093 (5).
+
+### ✅ THE CREDIT LINES ARE WRITTEN — `credit-lines.md`, beside this file (2026-12-07)
+
+All 81, stripped from raw HTML and each parsed back with the generator's own reading rules
+before it was written. Reproduce with `npm run banners:credits --prefix backend -- <rows.json>`;
+the formatter and its 35 tests are `scripts/county-banners/creditLine.ts`.
+
+🔴 **PAWNEE COUNTY (31133) CANNOT MAKE A 1700x540 BANNER.** Its chosen source is 1478x1971 —
+portrait, and 222px narrower than the banner itself. Measured against all 81: it is the ONLY
+one that cannot be cropped without upscaling. The crop step has to deal with it; the credit
+line exists because the photograph was chosen.
+
+⚠ **AND THE SIZE IS THE SMALLER OF ITS TWO PROBLEMS — the photograph is of COLORADO.** Found
+on 2026-12-07 by looking at the crop. See the section at the top of this file; the line stays
+here, struck through in effect, until the operator rules on the county.
+
+#### What the credit lines were made from
+
+### 🔴 THE CREDIT LINES ARE NOT READY, AND THAT BLOCKS THE STEP AFTER THIS
+
+Of the 81 chosen photographs, **76 carry an author that is still raw HTML** (`<a ...>Name</a>`)
+and **9 of those contain a `redlink` anchor**. None is missing an author or a licence. The
+credit line is load-bearing — `generate-banners.mjs` drops any asset whose path is in
+`uncredited` — so every one needs stripping to `title | author | licence` before upload.
+▶ This is a known, measured blocker, not a surprise to discover during the upload.
+
+---
+
 ## ✅ THE MEASUREMENT IS DONE — 2026-12-05
 
 Fresh sweep: **93 counties, 93 swept, 91 with at least one candidate, 0 category errors, none
@@ -80,7 +309,11 @@ genuinely absent title in a prefixed corpus that must STAY gone, so normalising 
   before anything is uploaded.
 - ✅ The sweep did not touch the decisions file, as promised: git reports it unmodified.
 
-**Next step is unchanged: import, then the operator re-decides the 47.**
+❌ **SUPERSEDED 2026-12-07 — this line said "Next step is unchanged: import, then the operator
+re-decides the 47." BOTH HALVES HAVE SINCE HAPPENED.** The import ran on 2026-12-05 and 92 of
+93 counties were decided on the page by 2026-12-07. Read the 2026-12-07 section at the top of
+this file for the measured state. 🔴 A stale "next step" is the shape that poisoned a whole
+session once already, two sections below this one.
 
 ---
 

@@ -14,6 +14,8 @@ export interface SpeakerReview {
   localSlug: string | null;
   learnVoice: boolean;
   acceptedSuggestion: boolean;
+  /** The suggested name a reviewer rejected for this speaker; null when none is rejected. */
+  rejectedSuggestion: string | null;
   proposedBy: string | null;
   proposedAt: string | null;
   approvedBy: string | null;
@@ -23,7 +25,7 @@ export interface SpeakerReview {
 export type ReviewPatch = Partial<
   Pick<
     SpeakerReview,
-    'speakerStatus' | 'displayName' | 'politicianId' | 'politicianSlug' | 'localSlug' | 'learnVoice' | 'acceptedSuggestion'
+    'speakerStatus' | 'displayName' | 'politicianId' | 'politicianSlug' | 'localSlug' | 'learnVoice' | 'acceptedSuggestion' | 'rejectedSuggestion'
   >
 >;
 
@@ -49,6 +51,7 @@ interface ReviewRow {
   local_slug: string | null;
   learn_voice: boolean;
   accepted_suggestion: boolean;
+  rejected_suggestion: string | null;
   proposed_by: string | null;
   proposed_at: Date | string | null;
   approved_by: string | null;
@@ -70,7 +73,7 @@ const iso = (v: Date | string | null): string | null =>
   v == null ? null : v instanceof Date ? v.toISOString() : new Date(v).toISOString();
 
 const REVIEW_COLUMNS = `meeting_id, label, status, speaker_status, display_name, politician_id,
-  politician_slug, local_slug, learn_voice, accepted_suggestion,
+  politician_slug, local_slug, learn_voice, accepted_suggestion, rejected_suggestion,
   proposed_by, proposed_at, approved_by, approved_at`;
 
 const MERGE_COLUMNS = `id, meeting_id, source_label, target_label, similarity, verdict, proposed_by, applied_at`;
@@ -87,6 +90,7 @@ function mapReview(r: ReviewRow): SpeakerReview {
     localSlug: r.local_slug,
     learnVoice: r.learn_voice,
     acceptedSuggestion: r.accepted_suggestion,
+    rejectedSuggestion: r.rejected_suggestion,
     proposedBy: r.proposed_by,
     proposedAt: iso(r.proposed_at),
     approvedBy: r.approved_by,
@@ -115,6 +119,7 @@ const PATCH_COLUMNS: Record<keyof ReviewPatch, string> = {
   localSlug: 'local_slug',
   learnVoice: 'learn_voice',
   acceptedSuggestion: 'accepted_suggestion',
+  rejectedSuggestion: 'rejected_suggestion',
 };
 
 export async function listReviews(meetingId: string): Promise<SpeakerReview[]> {
@@ -145,7 +150,9 @@ export async function proposeChange(
   // The first proposal seeds the row with the speaker's current identity (patch wins), so a
   // later null means "cleared", not "untouched". ON CONFLICT only writes the patch columns.
   const allKeys = Object.keys(PATCH_COLUMNS) as (keyof ReviewPatch)[];
-  const inserted: ReviewPatch = { ...seed, ...effective };
+  // A new row learns no voice unless the patch asks for it (on-the-record#325): written here,
+  // not left to the column default. Insert-only, so an edit never resets a row's existing choice.
+  const inserted: ReviewPatch = { learnVoice: false, ...seed, ...effective };
   const patchKeys = allKeys.filter((k) => effective[k] !== undefined);
   const insertKeys = allKeys.filter((k) => inserted[k] !== undefined);
   const cols = patchKeys.map((k) => PATCH_COLUMNS[k]);
@@ -169,6 +176,33 @@ export async function proposeChange(
      ON CONFLICT (meeting_id, label) DO UPDATE SET ${updates.join(', ')}
      RETURNING ${REVIEW_COLUMNS}`,
     params
+  );
+  return mapReview(rows[0]);
+}
+
+/**
+ * Records (a name) or clears (null) a rejected suggestion WITHOUT touching the review status:
+ * rejecting a suggestion changes nothing that is published, so it neither needs approval nor
+ * sends an approved speaker back to 'proposed'. A first write seeds the row with the speaker's
+ * current identity (status 'unreviewed', learn voice off) so the row never blanks the name.
+ */
+export async function setRejectedSuggestion(
+  meetingId: string,
+  label: string,
+  rejected: string | null,
+  seed: ReviewPatch = {}
+): Promise<SpeakerReview> {
+  const inserted: ReviewPatch = { learnVoice: false, ...seed, rejectedSuggestion: rejected };
+  const keys = (Object.keys(PATCH_COLUMNS) as (keyof ReviewPatch)[]).filter((k) => inserted[k] !== undefined);
+  const cols = ['meeting_id', 'label', 'status', 'updated_at', ...keys.map((k) => PATCH_COLUMNS[k])];
+  const vals = ['$1', '$2', `'unreviewed'`, 'now()', ...keys.map((_, i) => `$${i + 3}`)];
+  const { rows } = await pool.query<ReviewRow>(
+    `INSERT INTO meetings.speaker_reviews (${cols.join(', ')})
+     VALUES (${vals.join(', ')})
+     ON CONFLICT (meeting_id, label) DO UPDATE
+       SET rejected_suggestion = EXCLUDED.rejected_suggestion, updated_at = now()
+     RETURNING ${REVIEW_COLUMNS}`,
+    [meetingId, label, ...keys.map((k) => inserted[k])]
   );
   return mapReview(rows[0]);
 }

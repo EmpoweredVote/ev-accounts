@@ -68,6 +68,9 @@ const NICKNAME_GROUPS: Array<[string, string]> = [
   // gun-policy federal, 2026-12-02: LegiScan prints Sen. Bernie Sanders as "Bernard Sanders" (people_id 9434) on the
   // 2013 S. 649 amendment roll calls (e.g. roll call 267231).
   ['bernie', 'bernard'],
+  // task 35, 2026-12-06: LegiScan prints PA Sen. Judith L. Schwank as "Judy" (people_id 13010) and PA Sen. Judy Ward
+  // as "Judith" (17529); found by the given-name check (legiscanSeatCheck.givenAgrees) over every link on disk.
+  ['judy', 'judith'],
 ];
 
 const NICKNAME_MAP: Map<string, Set<string>> = (() => {
@@ -173,6 +176,22 @@ export function pickSessionDatasets(
     .slice(0, 2)
     .map((dataset, i) => ({ label: labels[i], dataset }))
     .filter((p) => wanted.includes(p.label));
+}
+
+/**
+ * Special sessions the weekly job does not load (pickSessionDatasets takes regular sessions only) and no row of the
+ * session crosswalk names by its LegiScan id, in the years the job covers (from the older of the two newest regular
+ * sessions on), oldest first. Read from the getDatasetList answer the job already has: no extra query. Each one is a
+ * session to load from Open States once a monthly dump holds it, then record in the crosswalk with this id
+ * (Chris 2026-12-07, bill-history 4.x CO: special sessions come from Open States, not the weekly LegiScan feed).
+ */
+export function specialsNotInCrosswalk(datasets: DatasetListEntry[], crosswalkIds: ReadonlySet<number>): DatasetListEntry[] {
+  const window = pickSessionDatasets(datasets);
+  if (!window.length) return [];
+  const from = Math.min(...window.map((p) => p.dataset.year_start));
+  return datasets
+    .filter((d) => (d.special ?? 0) !== 0 && d.year_start >= from && !crosswalkIds.has(d.session_id))
+    .sort((a, b) => a.year_start - b.year_start || a.session_id - b.session_id);
 }
 
 export function sessionName(stateName: string, ds: Pick<DatasetListEntry, 'year_start' | 'year_end'>): string {

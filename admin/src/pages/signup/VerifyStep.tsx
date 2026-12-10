@@ -54,7 +54,7 @@ export default function VerifyStep({ email, password, step, onVerified, onBack, 
       </form>
       <div className="text-center space-y-2">
         <button type="button" onClick={resend} className="text-xs text-ev-teal dark:text-ev-teal-light hover:underline">Resend code</button>
-        {resent && <p role="status" className="text-xs text-green-600 dark:text-green-400">A new code is on its way.</p>}
+        {resent && <p role="status" className="text-xs text-green-700 dark:text-green-400">A new code is on its way.</p>}
         <div>
           <button type="button" onClick={onBack} className="text-xs text-gray-500 dark:text-gray-400 hover:underline">{backLabel}</button>
         </div>

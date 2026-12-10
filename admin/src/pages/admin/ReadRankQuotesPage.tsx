@@ -196,7 +196,7 @@ export function ReadRankQuotesPage() {
       </div>
 
       {loadingList && <p className="text-gray-500 dark:text-gray-400">Loading…</p>}
-      {listError && <p className="text-ev-red mb-4">{listError}</p>}
+      {listError && <p className="text-red-700 dark:text-ev-red mb-4">{listError}</p>}
 
       {!loadingList && filtered.length === 0 && !listError && (
         <p className="text-gray-500 dark:text-gray-400">No politicians found.</p>
@@ -231,7 +231,7 @@ export function ReadRankQuotesPage() {
                     </span>
                   )}
                   <svg
-                    className={`w-4 h-4 text-gray-400 transition-transform ${expandedId === p.id ? 'rotate-180' : ''}`}
+                    className={`w-4 h-4 text-gray-500 dark:text-gray-400 transition-transform ${expandedId === p.id ? 'rotate-180' : ''}`}
                     fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}
                   >
                     <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
@@ -243,7 +243,7 @@ export function ReadRankQuotesPage() {
             {expandedId === p.id && (
               <div className="mt-1 ml-4 pl-4 border-l-2 border-gray-200 dark:border-gray-700">
                 {loadingTopics && <p className="py-3 text-sm text-gray-500 dark:text-gray-400">Loading quotes…</p>}
-                {topicsError && <p className="py-2 text-sm text-ev-red">{topicsError}</p>}
+                {topicsError && <p className="py-2 text-sm text-red-700 dark:text-ev-red">{topicsError}</p>}
                 {topics && topics.length === 0 && (
                   <p className="py-3 text-sm text-gray-500 dark:text-gray-400">No quotes for this politician.</p>
                 )}
@@ -260,7 +260,7 @@ export function ReadRankQuotesPage() {
                       </div>
                       {t.quotes.some((q) => q.readrankSelected) && (
                         <button
-                          className="text-xs shrink-0 text-gray-500 dark:text-gray-400 hover:text-ev-red hover:underline disabled:opacity-50"
+                          className="text-xs shrink-0 text-gray-500 dark:text-gray-400 hover:text-red-700 dark:hover:text-ev-red hover:underline disabled:opacity-50"
                           disabled={savingTopic === t.key}
                           onClick={() => clearSelection(t)}
                           title={t.questionId
@@ -331,7 +331,7 @@ export function ReadRankQuotesPage() {
                                 </div>
                                 <div className="flex gap-2 pt-1">
                                   <button
-                                    className="text-xs px-3 py-1 rounded bg-ev-blue text-white hover:bg-ev-blue/90 disabled:opacity-50"
+                                    className="text-xs px-3 py-1 rounded bg-ev-blue-strong text-white hover:bg-ev-blue-strong/90 disabled:opacity-50"
                                     disabled={savingId === q.id || editForm.quoteText.trim() === ''}
                                     onClick={() => saveEdit(q.id)}
                                   >
@@ -350,7 +350,7 @@ export function ReadRankQuotesPage() {
                               <>
                                 <p className="text-sm text-gray-900 dark:text-white">
                                   {q.deidentifiedText ?? (
-                                    <span className="italic text-gray-400 dark:text-gray-500">(no de-identified text)</span>
+                                    <span className="italic text-gray-500 dark:text-gray-400">(no de-identified text)</span>
                                   )}
                                 </p>
                                 <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">verbatim: {q.quoteText}</p>
@@ -361,19 +361,19 @@ export function ReadRankQuotesPage() {
                                 )}
                                 <div className="flex items-center gap-3 mt-1">
                                   {q.sourceUrl && (
-                                    <a className="text-xs text-ev-blue hover:underline" href={q.sourceUrl} target="_blank" rel="noreferrer">
+                                    <a className="text-xs text-blue-700 dark:text-blue-400 hover:underline" href={q.sourceUrl} target="_blank" rel="noreferrer">
                                       {q.sourceName ?? q.sourceUrl}
                                     </a>
                                   )}
                                   <button
-                                    className="text-xs text-ev-blue hover:underline disabled:opacity-50 ml-auto"
+                                    className="text-xs text-blue-700 dark:text-blue-400 hover:underline disabled:opacity-50 ml-auto"
                                     disabled={savingId === q.id}
                                     onClick={() => startEdit(q)}
                                   >
                                     Edit
                                   </button>
                                   <button
-                                    className="text-xs text-ev-red hover:underline disabled:opacity-50"
+                                    className="text-xs text-red-700 dark:text-ev-red hover:underline disabled:opacity-50"
                                     disabled={savingId === q.id}
                                     onClick={() => remove(q.id)}
                                   >

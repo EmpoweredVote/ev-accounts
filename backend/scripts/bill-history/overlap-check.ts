@@ -16,11 +16,19 @@
  *   --legiscan-emit     read the LegiScan side from the folder legiscan-disk-import.ts --emit wrote
  *                       (<legiscan session id>.bills.jsonl, .votes.jsonl) instead of the database: for a session not yet
  *                       loaded (task 4.IN-b). Then the database is not read at all.
+ *   --zero-os-totals    control for the supplement's --stored-totals-unknown rule (rollCallPairing.ts pairUnknownTotals):
+ *                       after the usual pairing, set every Open States roll call's totals to 0-0, pair again on members,
+ *                       and print how many of the exact pairs it reproduces, pairs differently, adds, or refuses (by reason).
+ *                       With --legiscan-dataset, the members each LegiScan roll call lists are read from its vote file.
+ *                       Exit 1 on any pair the exact pass did not make (paired differently, or paired where it made
+ *                       none) or on no pair at all; an exact pair refused (ambiguous) is counted, not a failure. Watch it
+ *                       fail with a tampered --votes file.
  *   --no-chamber        pair without the chamber (bill, date and totals only), for sessions where Open States records
  *                       no chamber on its roll calls (IN 2017 and 2018). Measured, not assumed: the run prints how many
  *                       Open States roll calls lack a chamber, and key collisions are reported as usual.
  *
- * Roll calls are paired by bill number + date + chamber + yea and nay totals, never by order. A key shared by several
+ * Roll calls are paired by bill number + date + chamber + yea and nay totals, never by order (in ACTION_TEXT_STATES, VA, by the
+ * legislature's action text first: rollCallPairing.ts). A key shared by several
  * roll calls on one side (two amendments on one day with the same tally) is paired by fewest member disagreements and
  * reported as a collision. Roll calls left over go through two looser passes, each reported by name: same bill,
  * chamber and totals within 3 days ("date differs"), then same bill, chamber and date ("totals differ").
@@ -39,8 +47,9 @@ import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { billKey as sharedBillKey } from '../../src/lib/legiscanSeatCheck.js';
+import { aliasNumber } from '../../src/lib/openstates/mergeHeld.js';
 import type { BillPlan, VotePlan } from '../../src/lib/openstates/billHistory.js';
-import { coarse, groupRollCalls as group, pairRollCalls, type Chamber, type PairPass, type RollCall } from '../../src/lib/openstates/rollCallPairing.js';
+import { ACTION_TEXT_STATES, actionText, coarse, coreText, groupRollCalls as group, pairRollCalls, pairUnknownTotals, type Chamber, type PairPass, type RollCall } from '../../src/lib/openstates/rollCallPairing.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
@@ -103,7 +112,8 @@ if (lsEmit) {
 // --- Roll calls on each side.
 // Shared key: drops spaces and punctuation and a number's leading zeros (LegiScan writes IN Senate bills "SB0465",
 // Open States "SB 465"; measured on IN 2025, where the old space-only key left 781 bills unpaired).
-const billKey = sharedBillKey;
+// Then the state's alias (mergeHeld.aliasNumber): CO's Open States numbers carry the year ("HB 25-1031" = "HB1031").
+const billKey = (n: string) => sharedBillKey(aliasNumber(state!, n));
 const lsDataset = arg('--legiscan-dataset');
 function lsChamber(externalVoteId: string, question: string): { chamber: Chamber; from: 'dataset' | 'question' | 'none' } {
   const id = externalVoteId.replace(/^legiscan-/, '');
@@ -136,11 +146,42 @@ console.log(`Open States roll calls with no chamber: ${osNoChamber} of ${osRc.si
 
 // --- Pairing (src/lib/openstates/rollCallPairing.ts; the legislature loader's gate pairs the same way).
 interface Pair { os: RollCall; ls: RollCall; pass: PairPass; collision: boolean }
-const pairing = pairRollCalls(osRc, lsRc, { ignoreChamber: noChamber });
+// ACTION_TEXT_STATES (VA): both sides carry LIS's action text with its tally; it pairs first, and two differing texts never
+// pair (Open States' House floor totals leave out the Speaker, so totals alone pair the wrong roll call; rollCallPairing.ts).
+const byText = ACTION_TEXT_STATES.has(state);
+if (byText) console.log(`${state}: pairing on the legislature's action text first (ACTION_TEXT_STATES)`);
+const pairing = pairRollCalls(osRc, lsRc, { ignoreChamber: noChamber, text: byText ? (r) => actionText(r.question) : undefined, core: byText ? (r) => coreText(r.question) : undefined });
 const pairs: Pair[] = pairing.pairs.map((p) => ({ os: p.a, ls: p.b, pass: p.pass, collision: p.collision }));
 const freeOs = pairing.freeA;
 const freeLs = pairing.freeB;
 const collisionGroups = pairing.collisionGroups;
+
+// --- Control for the supplement's --stored-totals-unknown rule: the exact pairs must come back from members alone.
+let zeroControlFailed = false;
+if (argv.includes('--zero-os-totals')) {
+  const exact = new Map(pairing.pairs.filter((p) => p.pass === 'exact').map((p) => [p.a.id, p.b.id]));
+  const zeroed = new Map([...osRc].map(([id, r]) => [id, { ...r, yea: 0, nay: 0 }]));
+  const listed = new Map<string, number>();
+  if (lsDataset) for (const id of lsRc.keys()) {
+    const f = path.join(lsDataset, 'vote', `${id.replace(/^legiscan-/, '')}.json`);
+    if (fs.existsSync(f)) { const v = JSON.parse(fs.readFileSync(f, 'utf8')).roll_call?.votes; if (Array.isArray(v)) listed.set(id, v.length); }
+  }
+  const u = pairUnknownTotals(zeroed, lsRc, { ignoreChamber: noChamber, listed });
+  const got = new Map(u.pairs.map((p) => [p.a.id, p.b.id]));
+  const reproduced = [...exact].filter(([a, b]) => got.get(a) === b).length;
+  const differently = [...exact].filter(([a, b]) => got.has(a) && got.get(a) !== b);
+  const extra = [...got.keys()].filter((a) => !exact.has(a));
+  const reasons: Record<string, number> = {};
+  for (const [a, r] of u.refused) if (exact.has(a)) reasons[r] = (reasons[r] ?? 0) + 1;
+  // A refusal only delays a gain (same-day roll calls whose members cannot tell them apart); a pair the exact pass did
+  // not make is a wrong write. So: fails on any pair made differently or where the exact pass made none, or on no pair at all.
+  zeroControlFailed = reproduced === 0 || differently.length > 0 || extra.length > 0;
+  console.log(`ZERO-TOTALS CONTROL: Open States totals set to 0-0 (${zeroed.size} roll calls; LegiScan listed counts from the dataset ${listed.size} of ${lsRc.size})`);
+  console.log(`  exact pairs ${exact.size} · paired again on members ${u.pairs.length} · reproduced ${reproduced} · paired differently ${differently.length} · paired where the exact pass did not ${extra.length} · exact pairs refused ${JSON.stringify(reasons)}`);
+  for (const [a, b] of differently.slice(0, 10)) console.log(`    differently ${a}: exact ${b}, members ${got.get(a)}`);
+  for (const a of extra.slice(0, 10)) console.log(`    extra ${a} = ${got.get(a)}`);
+  console.log(`  ZERO-TOTALS CONTROL ${zeroControlFailed ? 'FAILED' : 'PASSED'}`);
+}
 
 // --- Member votes on paired roll calls.
 interface Disagreement { politicianId: string; bill: string; date: string | null; chamber: Chamber; osVote: string; lsVote: string; osRollCall: string; lsRollCall: string; pass: Pair['pass'] }
@@ -204,7 +245,7 @@ const n = (x: number) => x.toLocaleString('en-US');
 const byPass = (p: Pair['pass']) => pairs.filter((x) => x.pass === p).length;
 console.log(`Overlap check ${state} ${identifier}: Open States (emitted, ${path.basename(osVotesFile)}) vs LegiScan session ${cw.legiscanSessionId} (${sessionUuid})`);
 console.log(`\nRoll calls: Open States ${n(osRc.size)} · LegiScan ${n(lsRc.size)} (chamber from dataset ${n(chamberFrom.dataset)}, from question ${n(chamberFrom.question)}, unknown ${n(chamberFrom.none)})`);
-console.log(`  paired ${n(pairs.length)}: exact ${n(byPass('exact'))} · date differs ≤3 days ${n(byPass('date_differs'))} · totals differ ${n(byPass('totals_differ'))} · in a key collision ${n(pairs.filter((p) => p.collision).length)} (${n(collisionGroups)} groups)`);
+console.log(`  paired ${n(pairs.length)}: ${byText ? `action text ${n(byPass('text'))} · core text ${n(byPass('core'))} · ` : ''}exact ${n(byPass('exact'))} · date differs ≤3 days ${n(byPass('date_differs'))} · totals differ ${n(byPass('totals_differ'))} · in a key collision ${n(pairs.filter((p) => p.collision).length)} (${n(collisionGroups)} groups)`);
 console.log(`  unpaired LegiScan ${n(lsLeft.length)}:`);
 for (const [why, c] of tally(lsLeft.map(whyLs))) console.log(`    ${n(c).padStart(6)}  ${why}`);
 console.log(`  unpaired Open States ${n(osLeft.length)}:`);
@@ -223,13 +264,14 @@ const out = arg('--out');
 if (out) {
   fs.writeFileSync(out, JSON.stringify({
     state, identifier, legiscanSession: cw.legiscanSessionId, votesFile: osVotesFile,
-    rollCalls: { os: osRc.size, ls: lsRc.size, paired: pairs.length, exact: byPass('exact'), dateDiffers: byPass('date_differs'), totalsDiffer: byPass('totals_differ'), collisionGroups },
+    rollCalls: { os: osRc.size, ls: lsRc.size, paired: pairs.length, text: byPass('text'), exact: byPass('exact'), dateDiffers: byPass('date_differs'), totalsDiffer: byPass('totals_differ'), collisionGroups },
     unpairedLs: lsLeft.map((r) => ({ id: r.id, bill: r.bill, date: r.date, chamber: r.chamber, yea: r.yea, nay: r.nay, question: r.question, why: whyLs(r) })),
     unpairedOs: osLeft.map((r) => ({ id: r.id, bill: r.bill, date: r.date, chamber: r.chamber, yea: r.yea, nay: r.nay, question: r.question, why: whyOs(r) })),
-    looserPairs: pairs.filter((p) => p.pass !== 'exact').map((p) => ({ pass: p.pass, os: { id: p.os.id, date: p.os.date, yea: p.os.yea, nay: p.os.nay, q: p.os.question }, ls: { id: p.ls.id, date: p.ls.date, yea: p.ls.yea, nay: p.ls.nay, q: p.ls.question }, bill: p.os.bill })),
+    looserPairs: pairs.filter((p) => p.pass !== 'exact' && p.pass !== 'text' && p.pass !== 'core').map((p) => ({ pass: p.pass, os: { id: p.os.id, date: p.os.date, yea: p.os.yea, nay: p.os.nay, q: p.os.question }, ls: { id: p.ls.id, date: p.ls.date, yea: p.ls.yea, nay: p.ls.nay, q: p.ls.question }, bill: p.os.bill })),
     memberVotes: { compared, disagreements: disagreeList, labelOnly, osOnlyMembers, lsOnlyMembers, osOnlyByPid: Object.fromEntries(osOnlyByPid), lsOnlyByPid: Object.fromEntries(lsOnlyByPid) },
     bills: { os: osBills.length, ls: lsBills.length, both: both.length, osOnly: [...osByNum.keys()].filter((k) => !lsByNum.has(k)), lsOnly: [...lsByNum.keys()].filter((k) => !osByNum.has(k)) },
     sponsors: { same: sponsorSame, different: sponsorDiff, osOnly: sponsorOsOnly, lsOnly: sponsorLsOnly, diffs: sponsorDiffs, peopleCompared: heldBoth.size, coSame, coOsOnly, coLsOnly },
   }, null, 1));
   console.log(`\nwrote ${out}`);
 }
+if (zeroControlFailed) process.exitCode = 1;

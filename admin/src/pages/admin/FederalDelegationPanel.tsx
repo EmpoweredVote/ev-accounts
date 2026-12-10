@@ -65,7 +65,7 @@ function TierSection({ tier, members }: { tier: FederalTier; members: FederalMem
         <td colSpan={6} className="px-3 py-1.5">
           <button
             onClick={() => setOpen((o) => !o)}
-            className="flex w-full items-center justify-between text-xs font-semibold uppercase tracking-wide text-gray-400 hover:text-gray-600 dark:text-gray-500 dark:hover:text-gray-300"
+            className="flex w-full items-center justify-between text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 hover:text-gray-600 dark:hover:text-gray-300"
           >
             <span>
               {TIER_LABEL[tier]} <span className="font-normal normal-case">({members.length})</span>
@@ -131,12 +131,12 @@ export function FederalDelegationPanel({ stateCode, stateName }: Props) {
       <div className="flex items-center justify-between border-b border-gray-100 px-4 py-3 dark:border-gray-800">
         <h2 className="text-sm font-semibold text-gray-900 dark:text-white">
           {stateName} — federal &amp; state officials{' '}
-          <span className="font-normal text-gray-400">({members.length})</span>
+          <span className="font-normal text-gray-500 dark:text-gray-400">({members.length})</span>
         </h2>
-        <span className="text-xs text-gray-400">✓ = has photo / stances researched / donor data</span>
+        <span className="text-xs text-gray-500 dark:text-gray-400">✓ = has photo / stances researched / donor data</span>
       </div>
       {members.length === 0 ? (
-        <p className="px-4 py-6 text-center text-sm text-gray-400">No federal or state officials loaded.</p>
+        <p className="px-4 py-6 text-center text-sm text-gray-500 dark:text-gray-400">No federal or state officials loaded.</p>
       ) : (
         <div className="overflow-x-auto">
           <table className="w-full text-sm">

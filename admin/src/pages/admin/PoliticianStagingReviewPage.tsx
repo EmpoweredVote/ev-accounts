@@ -86,7 +86,7 @@ function Field({ label, value }: { label: string; value?: string | null }) {
   if (!value) return null;
   return (
     <div>
-      <span className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider">
+      <span className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider">
         {label}
       </span>
       <p className="text-sm text-gray-700 dark:text-gray-300 mt-0.5">{value}</p>
@@ -97,7 +97,7 @@ function Field({ label, value }: { label: string; value?: string | null }) {
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="space-y-3">
-      <p className="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-wider border-b border-gray-100 dark:border-gray-800 pb-1">
+      <p className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider border-b border-gray-100 dark:border-gray-800 pb-1">
         {title}
       </p>
       {children}
@@ -306,7 +306,7 @@ export function PoliticianStagingReviewPage() {
     return (
       <div>
         <p className="text-sm text-red-600 dark:text-red-400">{error ?? 'Politician not found'}</p>
-        <Link to="/admin/review?tab=politicians" className="mt-2 text-sm text-gray-500 underline">
+        <Link to="/admin/review?tab=politicians" className="mt-2 text-sm text-gray-500 dark:text-gray-400 underline">
           Back to queue
         </Link>
       </div>
@@ -318,7 +318,7 @@ export function PoliticianStagingReviewPage() {
       <div className="mb-6">
         <Link
           to="/admin/review?tab=politicians"
-          className="text-sm text-gray-500 hover:text-gray-900 dark:hover:text-white transition-colors"
+          className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors"
         >
           ← Review Queue
         </Link>
@@ -425,7 +425,7 @@ export function PoliticianStagingReviewPage() {
                     <strong>{exp.title}</strong>
                     {exp.organization ? ` at ${exp.organization}` : ''}
                     {(exp.start || exp.end) && (
-                      <span className="text-gray-500"> ({exp.start ?? '?'} – {exp.end ?? 'present'})</span>
+                      <span className="text-gray-500 dark:text-gray-400"> ({exp.start ?? '?'} – {exp.end ?? 'present'})</span>
                     )}
                   </p>
                 ))}
@@ -436,7 +436,7 @@ export function PoliticianStagingReviewPage() {
               <button
                 onClick={handleApprove}
                 disabled={saving || !lockAcquired}
-                className="px-4 py-2 bg-green-600 hover:bg-green-700 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
+                className="px-4 py-2 bg-green-700 hover:bg-green-800 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
               >
                 {saving ? 'Saving...' : 'Approve'}
               </button>
@@ -461,7 +461,7 @@ export function PoliticianStagingReviewPage() {
         {mode === 'reject' && (
           <>
             <div>
-              <label className="block text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider mb-1">
+              <label className="block text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">
                 Reason (optional)
               </label>
               <textarea
@@ -549,21 +549,21 @@ export function PoliticianStagingReviewPage() {
             </div>
 
             <div>
-              <p className="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-wider border-b border-gray-100 dark:border-gray-800 pb-1 mb-2">Contacts</p>
+              <p className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider border-b border-gray-100 dark:border-gray-800 pb-1 mb-2">Contacts</p>
               {contacts.map((c, i) => (
                 <div key={i} className="flex gap-2 mb-2">
                   <select value={c.type} onChange={(e) => updateContact(i, 'type', e.target.value)} className="w-28 px-2 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs">
                     {CONTACT_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
                   </select>
                   <input type="text" value={c.value} onChange={(e) => updateContact(i, 'value', e.target.value)} placeholder="Value" className="flex-1 px-3 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-sm" />
-                  <button onClick={() => removeContact(i)} className="text-gray-400 hover:text-red-500 px-1 text-lg leading-none">×</button>
+                  <button onClick={() => removeContact(i)} className="text-gray-500 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-400 px-1 text-lg leading-none">×</button>
                 </div>
               ))}
               <button onClick={addContact} className="text-sm text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white">+ Add contact</button>
             </div>
 
             <div>
-              <p className="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-wider border-b border-gray-100 dark:border-gray-800 pb-1 mb-2">Education</p>
+              <p className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider border-b border-gray-100 dark:border-gray-800 pb-1 mb-2">Education</p>
               {degrees.map((d, i) => (
                 <div key={i} className="grid grid-cols-4 gap-2 mb-2">
                   <input placeholder="Degree" value={d.degree} onChange={(e) => updateDegree(i, 'degree', e.target.value)} className="px-2 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs" />
@@ -571,7 +571,7 @@ export function PoliticianStagingReviewPage() {
                   <input placeholder="School" value={d.school} onChange={(e) => updateDegree(i, 'school', e.target.value)} className="px-2 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs" />
                   <div className="flex gap-1">
                     <input placeholder="Year" value={d.grad_year ?? ''} onChange={(e) => updateDegree(i, 'grad_year', e.target.value)} className="w-full px-2 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs" />
-                    <button onClick={() => removeDegree(i)} className="text-gray-400 hover:text-red-500 px-1 text-lg leading-none">×</button>
+                    <button onClick={() => removeDegree(i)} className="text-gray-500 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-400 px-1 text-lg leading-none">×</button>
                   </div>
                 </div>
               ))}
@@ -579,7 +579,7 @@ export function PoliticianStagingReviewPage() {
             </div>
 
             <div>
-              <p className="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-wider border-b border-gray-100 dark:border-gray-800 pb-1 mb-2">Experience</p>
+              <p className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider border-b border-gray-100 dark:border-gray-800 pb-1 mb-2">Experience</p>
               {experiences.map((exp, i) => (
                 <div key={i} className="grid grid-cols-5 gap-2 mb-2">
                   <input placeholder="Title" value={exp.title} onChange={(e) => updateExperience(i, 'title', e.target.value)} className="col-span-2 px-2 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs" />
@@ -588,7 +588,7 @@ export function PoliticianStagingReviewPage() {
                     <select value={exp.type ?? 'work'} onChange={(e) => updateExperience(i, 'type', e.target.value)} className="w-full px-1 py-2 bg-gray-50 dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-md text-xs">
                       {EXPERIENCE_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
                     </select>
-                    <button onClick={() => removeExperience(i)} className="text-gray-400 hover:text-red-500 px-1 text-lg leading-none">×</button>
+                    <button onClick={() => removeExperience(i)} className="text-gray-500 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-400 px-1 text-lg leading-none">×</button>
                   </div>
                 </div>
               ))}
@@ -606,7 +606,7 @@ export function PoliticianStagingReviewPage() {
               <button
                 onClick={handleEditAndApprove}
                 disabled={saving || !fullName.trim() || !office || !state}
-                className="px-4 py-2 bg-green-600 hover:bg-green-700 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
+                className="px-4 py-2 bg-green-700 hover:bg-green-800 disabled:opacity-40 text-white text-sm font-medium rounded-md transition-colors"
               >
                 {saving ? 'Saving...' : 'Save & Approve'}
               </button>
