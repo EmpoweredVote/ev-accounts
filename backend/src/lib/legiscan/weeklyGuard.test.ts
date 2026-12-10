@@ -235,6 +235,14 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
     for (const c of rows) expect(guard.knownBad({ roll_call_id: c.rollCallId, date: c.date }, c.billNumber)).toBe('wrong_bill');
   });
 
+  it('ND 69 (2140): the 15 committee-report copies of a bill\'s own floor vote are refused as listed copies (CA_0698)', () => {
+    const listed = copies.filter((d) => d.state === 'ND' && d.source === 'legiscan' && d.session === '2140');
+    expect(listed).toHaveLength(15);
+    const guard = new WeeklyGuard('ND', 2140, all, copies);
+    for (const d of listed) expect(guard.knownBad({ roll_call_id: Number(d.copyId.slice(9)), date: '2025-01-10' }, 'X')).toBe('listed_copy');
+    for (const d of listed) expect(guard.knownBad({ roll_call_id: Number(d.keptId.slice(9)), date: '2025-01-10' }, 'X')).toBeNull();
+  });
+
   it('TX 88R (2003) and 89R (2160): the 394 wrong_bill Senate roll calls are refused (CA_0685 deleted their rows)', () => {
     for (const [sid, n] of [[2003, 138], [2160, 256]] as const) {
       expect(weekly.get(sid)).toBe('TX');
