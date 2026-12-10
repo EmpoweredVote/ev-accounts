@@ -22,6 +22,9 @@ import {
   resolveOverlappingGeoPairs,
   OVERLAP_QUERY_FINGERPRINT,
   OWN_GOVERNMENT_FOR_PLACE,
+  getStatewideOfficials,
+  getFederalOfficials,
+  getPoliticiansByGovernmentList,
 } from './essentialsBrowseService.js';
 
 const read = (rel: string) => fs.readFileSync(path.resolve(__dirname, rel), 'utf-8');
@@ -556,3 +559,115 @@ describe('a consolidated government is labelled by its city on the city page', (
   });
 });
 
+
+/**
+ * 🔴 office_description ON THE BROWSE LANE — the third turn of the same screw.
+ *
+ * CC_0299 wrote a sentence onto a seat, probed the live endpoint and got "" back: the mapper read
+ * row.office_description and the ADDRESS select never produced it (districtQueries.ts:144 fixed
+ * that). CC_0341's successor fields were the same shape one layer over: the browse paths called
+ * mapTransitionFields and never joined office_next_term (transitionQuery.ts fixed that). This is
+ * the third: the browse paths do not even call a mapper here — all three of them assign the
+ * literal '' — so `essentials.offices.description` is dropped on the floor for every browse row.
+ *
+ * Measured on the live API 2026-12-10, minutes after CC_0605 applied: LA City Council District 4
+ * returns its full 151-character description ("This seat is vacant because Nithya Raman resigned
+ * …") through a coordinate lookup, and '' for the SAME office through /essentials/browse/by-area.
+ * A resident who reaches the seat by address is told why it is empty; one who browses to it is not.
+ *
+ * ⚠ THE RULE IS `o.description`, NOT THE FULL COALESCE. The ?q= list and detail paths in
+ * essentialsService.ts fall back to position_descriptions; districtQueries.ts deliberately does
+ * not, because the fallback would hand a generic blurb to ~10.6k held rows at once — a product
+ * change, not a bug fix. Browse follows the address path it is supposed to agree with.
+ */
+describe('office_description reaches every browse read path', () => {
+  beforeEach(() => {
+    vi.mocked(pool.query).mockReset();
+  });
+
+  // 🔴 COUNT, DO NOT just toContain. The defect was never "the column is missing everywhere" —
+  // it is that SOME select lists have a field and others do not, and a toContain() passes on the
+  // first one while six lanes stay broken. Every list in this file that produces office_title
+  // reads the same office row, so every one of them can produce office_description.
+  it('🔴 every SELECT list that produces office_title also produces office_description', () => {
+    const titleSelects = [...SOURCE.matchAll(/o\.title AS office_title/g)].length;
+    const descriptionSelects = [...SOURCE.matchAll(/\$\{OFFICE_DESCRIPTION_SELECT_SQL\}/g)].length;
+
+    expect(titleSelects).toBeGreaterThanOrEqual(7); // the file had 7 when this was written
+    expect(descriptionSelects).toBe(titleSelects);
+  });
+
+  it('🔴 no browse mapper hard-codes it to empty', () => {
+    // The three literals this file shipped with: getPoliticiansByArea, getPoliticiansByGovernmentList
+    // and mapBrowseRow (statewide + federal). A hard-coded '' is indistinguishable, to a reader,
+    // from an office nobody has written a description for.
+    expect(SOURCE).not.toMatch(/office_description:\s*''/);
+    expect([...SOURCE.matchAll(/office_description: \(?row\.office_description/g)].length).toBe(3);
+  });
+
+  it('getStatewideOfficials carries the description through to the record', async () => {
+    vi.mocked(pool.query)
+      .mockResolvedValueOnce({
+        rows: [{ id: 'p-gov', office_id: 'o-gov', office_description: 'Runs the executive branch.' }],
+      } as never)
+      .mockResolvedValueOnce({ rows: [] } as never); // attachBrowseImages
+
+    const [rec] = await getStatewideOfficials('CA');
+
+    expect(rec.office_description).toBe('Runs the executive branch.');
+  });
+
+  it('getStatewideOfficials asks the database for it', async () => {
+    vi.mocked(pool.query)
+      .mockResolvedValueOnce({ rows: [] } as never)
+      .mockResolvedValueOnce({ rows: [] } as never);
+
+    await getStatewideOfficials('CA');
+
+    // 🔑 The pair matters. A mapper that reads a column the SQL never selects is the CC_0299 bug
+    // again, and it is silent: row.office_description is undefined, `?? ''` swallows it, and the
+    // record looks exactly like an office with nothing written about it.
+    expect(String(vi.mocked(pool.query).mock.calls[0][0])).toContain('o.description AS office_description');
+  });
+
+  it('getFederalOfficials carries the description through to the record', async () => {
+    vi.mocked(pool.query)
+      .mockResolvedValueOnce({
+        rows: [{ id: 'p-sen', office_id: 'o-sen', office_description: 'One of two senators.' }],
+      } as never)
+      .mockResolvedValueOnce({ rows: [] } as never);
+
+    const [rec] = await getFederalOfficials();
+
+    expect(rec.office_description).toBe('One of two senators.');
+    expect(String(vi.mocked(pool.query).mock.calls[0][0])).toContain('o.description AS office_description');
+  });
+
+  it('getPoliticiansByGovernmentList carries the description through to the record', async () => {
+    // Keyed on the SQL rather than call order: this function fires the government-rooted read,
+    // the statewide read and the overlap stack, and only the first is the subject here.
+    vi.mocked(pool.query).mockImplementation((q: unknown) => {
+      const sql = String(q);
+      if (sql.includes('JOIN essentials.offices o ON o.chamber_id = ch.id')) {
+        return Promise.resolve({
+          rows: [{ id: 'p-mayor', office_id: 'o-mayor', office_description: 'Presides over the council.' }],
+        }) as never;
+      }
+      return Promise.resolve({ rows: [] }) as never;
+    });
+
+    const recs = await getPoliticiansByGovernmentList(['0644000'], 'CA', { skipOverlap: true });
+
+    expect(recs.find((r) => r.id === 'p-mayor')?.office_description).toBe('Presides over the council.');
+  });
+
+  it('CONTROL: an office with no description still reads as empty, not undefined', async () => {
+    vi.mocked(pool.query)
+      .mockResolvedValueOnce({ rows: [{ id: 'p-x', office_id: 'o-x', office_description: null }] } as never)
+      .mockResolvedValueOnce({ rows: [] } as never);
+
+    const [rec] = await getStatewideOfficials('CA');
+
+    expect(rec.office_description).toBe('');
+  });
+});
