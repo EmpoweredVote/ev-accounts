@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { choose, rechooseCounty, pruneSupersededCandidates, FRESH_FILE_MS } from './rechoose.js';
+import { choose, rechooseCounty, FRESH_FILE_MS } from './rechoose.js';
 import type { CandidateFile } from './types.js';
 
 const f = (title: string, author = 'A'): CandidateFile => ({
@@ -108,35 +108,45 @@ describe('which counties count as settled', () => {
 });
 
 /**
- * 🔴🔴 GATES ON THE DELETE STATEMENT'S TEXT. This is the only statement in the programme that
- * removes a row from production, and a result-shaped test cannot see a WHERE clause that
- * quietly lost a guard.
+/**
+ * 🔴🔴 THE DESIGN PROPERTY, NOT A STATEMENT'S TEXT. This file used to hold a PRUNE_SQL that
+ * DELETEd a county's superseded options, gated by four assertions on that statement's text.
+ * The statement is gone (CC_0607): archiving to ARCHIVED_RANK in import-state.ts does the
+ * same job with UPDATE alone, loses no evidence, and carries the operator's own choice
+ * forward instead of removing it.
+ *
+ * So the test that replaced those four asserts the property they were protecting — that
+ * NOTHING in this programme removes a candidate row. A text gate on one statement cannot see
+ * a DELETE added to a different file; this can.
  */
-describe('pruneSupersededCandidates', () => {
-  const src = () => fs.readFileSync(new URL('./rechoose.ts', import.meta.url), 'utf8');
-  const sql = () => /const PRUNE_SQL = `([^`]*)`/.exec(src())?.[1] ?? '';
+describe('no tool in this programme deletes a candidate row', () => {
+  const dir = new URL('.', import.meta.url);
+  const DELETE_SHAPE = /DELETE[\s]+FROM[\s]+essentials\.county_banner/i;
 
-  it('is scoped to one county and one explicit keep list', () => {
-    expect(sql()).toContain('c.geoid = $1');
-    expect(sql()).toContain('c.commons_title <> ALL($2::text[])');
+  it('has no DELETE against a county_banner table anywhere in these scripts', () => {
+    const offenders: string[] = [];
+    for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.ts') && !n.endsWith('.test.ts'))) {
+      if (DELETE_SHAPE.test(fs.readFileSync(new URL(f, dir), 'utf8'))) offenders.push(f);
+    }
+    expect(offenders).toEqual([]);
   });
 
-  it('refuses a decided county inside the statement, not only in the caller', () => {
-    expect(sql()).toContain("r.status NOT IN ('keep', 'exhausted')");
+  /**
+   * 🔴 A CONTROL, BECAUSE "NOTHING FOUND" IS WHAT A BROKEN SEARCH ALSO SAYS. The same pattern
+   * must find the statement when it is there, and must NOT fire on prose about it — these
+   * files discuss the DELETE at length and a looser pattern would flag every one of them.
+   */
+  it('finds the statement when it is planted, and ignores prose about it', () => {
+    expect(DELETE_SHAPE.test('const X = `DELETE FROM essentials.county_banner_candidates WHERE geoid = $1`;')).toBe(true);
+    expect(DELETE_SHAPE.test('// 🔴 we must never DELETE a candidate row from essentials')).toBe(false);
   });
 
-  it('never deletes the row a decision points at', () => {
-    expect(sql()).toContain('c.commons_title <> r.chosen_title');
-  });
-
-  it('returns what it removed, so a silent delete is impossible', () => {
-    expect(sql()).toContain('RETURNING c.commons_title');
-  });
-
-  it('does nothing at all when the keep list is empty, which would mean the whole county', async () => {
-    let called = false;
-    const query = (async () => { called = true; return []; }) as unknown as Parameters<typeof pruneSupersededCandidates>[0];
-    expect(await pruneSupersededCandidates(query, '08005', [])).toEqual([]);
-    expect(called).toBe(false);
+  /** The scan must actually read files, or it passes by looking at nothing. */
+  it('read every non-test source file in this directory', () => {
+    const scanned = fs.readdirSync(dir).filter((n) => n.endsWith('.ts') && !n.endsWith('.test.ts'));
+    expect(scanned.length).toBeGreaterThan(10);
+    expect(scanned).toContain('rechoose.ts');
+    expect(scanned).toContain('import-state.ts');
+    expect(scanned).toContain('keep-looking.ts');
   });
 });

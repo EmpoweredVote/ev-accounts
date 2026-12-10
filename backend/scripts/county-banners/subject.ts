@@ -94,6 +94,26 @@ const DRAWING = /\b(track map|right-of-way and|blueprint|floor ?plans?|site plan
 const STUDIO_GRAPHIC = /\b(mixed icons|icon set|android figure|wordmark|infographic|screenshot)\b/i;
 
 /**
+ * Museum type specimens and their catalogue plates, geotagged to where the animal was collected.
+ *
+ * 🔴 FOUND BY LOOKING AT THE SECOND PAGE, WHICH NOTHING HAD EVER DONE. `Pheidole navigans
+ * casent0104526 label 1.jpg` — a photograph of the pin label under a dead ant — was option 4
+ * of the next page for Polk County, Florida, a county of 725,000 people. It is a real
+ * photograph, it carries coordinates, it is large and well licensed, and no rule here could
+ * see it: it is not a drawing, not a chain store, not an event.
+ *
+ * ⚠ MEASURED BEFORE IT WAS WRITTEN, over all 648,678 distinct titles in every stored pool:
+ * 16 matches, ALL SIXTEEN museum type specimens (AntWeb CASENT plates, three holotypes), ZERO
+ * false positives. Four of the sixteen had already reached a page-2 slot.
+ *
+ * 🔴 `specimen` ON ITS OWN IS NOT IN HERE AND MUST NOT BE. The corpus holds "Joshua Tree
+ * specimen", "the large historic and specimen trees provide shade in the Picnic Grove", and a
+ * stock certificate marked Specimen. A specimen tree is a place. A CASENT number is a museum
+ * catalogue id and cannot be anything else.
+ */
+const SPECIMEN_PLATE = /(casent\d{4,}|\bantweb\b|\bholo-?type\b|\bparatype\b)/i;
+
+/**
  * An event, not a place. The photographer named the event in the title.
  *
  * Ten of Jefferson County Colorado's top twenty. Every one of the ten carried an event term,
@@ -130,7 +150,7 @@ const SITE_WORKS = /\b(under construction|demolition|being demolished|retaining 
  * before the operator ever sees it.
  */
 export function isPlaceSubject(title: string): boolean {
-  return !DRAWING.test(title) && !STUDIO_GRAPHIC.test(title);
+  return !DRAWING.test(title) && !STUDIO_GRAPHIC.test(title) && !SPECIMEN_PLATE.test(title);
 }
 
 /**
@@ -146,7 +166,7 @@ export function demotionReason(title: string): DemotionReason | null {
 }
 
 /** Exported for the corpus probe and the tests, so a rule can be counted, not asserted. */
-export const SUBJECT_RULES = { DRAWING, STUDIO_GRAPHIC, EVENT, RETAIL, SITE_WORKS };
+export const SUBJECT_RULES = { DRAWING, STUDIO_GRAPHIC, SPECIMEN_PLATE, EVENT, RETAIL, SITE_WORKS };
 
 /**
  * Tier A, plus the screen the CATEGORY LANE never had.

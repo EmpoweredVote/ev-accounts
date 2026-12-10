@@ -43,10 +43,6 @@ export interface RechoiceOutcome {
   dropped: number;
   before: string[];
   after: string[];
-  /** Superseded options removed from the review table, so the page shows one shortlist. */
-  pruned?: string[];
-  /** Set when the prune was refused — the county then shows BOTH pages until it is fixed. */
-  pruneError?: string;
 }
 
 /** The selection, as the pipeline would make it today. Pure, so it can be tested. */
@@ -115,43 +111,22 @@ export async function rechooseCounty(
  * and moving it off the page is damage; an exhausted county has already been through this.
  */
 /**
- * 🔴🔴 A RE-CHOICE THAT ONLY INSERTS LEAVES THE OLD PAGE IN PLACE.
+ * 🔴🔴 THE DELETE THAT USED TO LIVE HERE IS GONE (CC_0607, 2026-12-09), AND ITS JOB BELONGS
+ * TO THE IMPORTER.
  *
- * `county_banner_candidates` is keyed (geoid, commons_title) and the importer upserts, so it has
- * no idea an option can LEAVE a shortlist. Measured 2026-12-09, straight after the first real
- * re-choice: Arapahoe and Jefferson, Colorado each ended up with TEN rows and TWO candidates at
- * every rank_position — the demolition photograph and its replacement both sitting at 0. The
- * review page reads every row for the county with no limit, so the operator would have been
- * handed both pages at once, interleaved.
+ * This file briefly held a PRUNE_SQL that DELETEd a county’s superseded options, and CC_0604
+ * granted ev_api the DELETE to make it work. Both were written without knowing that master
+ * had already solved the same problem the other way on 2026-12-06: import-state.ts moves a
+ * superseded option to ARCHIVED_RANK instead, which needs only UPDATE, loses no evidence and
+ * is reversible. That design is live — 71 archived rows across 43 counties — and it carries a
+ * standing requirement a DELETE cannot: the operator’s own kept photograph is carried onto
+ * the new page at CARRIED_CHOICE_RANK rather than removed from it.
  *
- * 🔴 TWO GUARDS, BECAUSE THIS DELETES FROM PRODUCTION:
- *   1. the county's status must not be a keep or an exhausted — the caller already selects on
- *      that, and this re-checks it inside the same statement rather than trusting the caller;
- *   2. a row whose title is the county's own `chosen_title` is never deleted, whatever its
- *      status. A decision must survive a tool that was not thinking about it.
+ * 🔴 SO A RE-CHOICE IS A DISK OPERATION AND NOTHING ELSE. It writes no row and removes none.
+ * The database catches up when `banners:import` runs, which is where the archiving happens.
+ * ⚠ Until it does, the county still serves the OLD page — measured 2026-12-09, when nine
+ * re-chosen counties all served their old options because nothing had imported them.
  */
-const PRUNE_SQL = `
-  DELETE FROM essentials.county_banner_candidates c
-   USING essentials.county_banner_review r
-   WHERE r.geoid = c.geoid
-     AND c.geoid = $1
-     AND c.commons_title <> ALL($2::text[])
-     AND r.status NOT IN ('keep', 'exhausted')
-     AND (r.chosen_title IS NULL OR c.commons_title <> r.chosen_title)
-  RETURNING c.commons_title`;
-
-/** Remove a county's superseded options. Returns the titles it took away. */
-export async function pruneSupersededCandidates(
-  query: QueryFn,
-  geoid: string,
-  keepTitles: string[],
-): Promise<string[]> {
-  // An empty keep list would delete the whole county. There is no case for it.
-  if (keepTitles.length === 0) return [];
-  const rows = await query(PRUNE_SQL, [geoid, keepTitles]);
-  return rows.map((r) => String(r.commons_title));
-}
-
 const DECIDED_SQL = `SELECT geoid FROM essentials.county_banner_review WHERE status IN ('keep', 'exhausted')`;
 
 export async function rechooseState(
@@ -167,23 +142,6 @@ export async function rechooseState(
     const r = await rechooseCounty(dir, f.replace('.json', ''), {
       decided, all: opts.all ?? false, dryRun: opts.dryRun ?? false,
     });
-    // 🔴 ONLY AFTER A REAL WRITE. A dry run must not touch production, and an unchanged
-    // county has nothing superseded to take away.
-    if (r.changed && !(opts.dryRun ?? false)) {
-      // 🔴 A FAILED PRUNE MUST NOT COST THE REST OF THE STATE. The selection is already
-      // written and its frames rendered by this point; the prune is cleanup. Measured
-      // 2026-12-09: `ev_api` holds INSERT, SELECT and UPDATE on county_banner_candidates
-      // and NOT DELETE, so the first real multi-county run died on a 42501 after one
-      // county and never reported what it had done to the other nine.
-      //
-      // ⚠ IT IS REPORTED, NEVER SWALLOWED. A county whose prune failed still shows the
-      // old page beside the new one, and the caller has to be able to see that.
-      try {
-        r.pruned = await pruneSupersededCandidates(deps.query, r.geoid, r.after);
-      } catch (e) {
-        r.pruneError = (e as Error).message;
-      }
-    }
     results.push(r);
   }
   return results;
