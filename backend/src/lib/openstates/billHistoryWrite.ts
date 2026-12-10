@@ -50,9 +50,15 @@ export const LEGISCAN_DISK_QUEUE_REASON = 'legiscan-backfill';
 type HistorySource = 'openstates' | 'legiscan';
 const sourceOf = (plan: SessionPlan): HistorySource => (plan.session?.source === 'legiscan' ? 'legiscan' : 'openstates');
 
-/** The session external_id each source writes (ADR 0010 § 2); the database CHECK legislative_sessions_external_id_shape agrees. */
+/**
+ * The session external_id each source writes (ADR 0010 § 2); the database CHECK legislative_sessions_external_id_shape agrees.
+ * A LegiScan row is the dataset id below 900001 (CA_0480), or `<id>:<from>-<to>` for one bill-number series of the dataset
+ * (crosswalk `[series FROM-TO]`, TN 112S1; CA_0705).
+ */
 export function sessionIdShapeOk(source: HistorySource, externalId: string): boolean {
-  return source === 'openstates' ? externalId.startsWith('openstates:') : /^[1-9][0-9]{0,5}$/.test(externalId) && Number(externalId) < 900001;
+  if (source === 'openstates') return externalId.startsWith('openstates:');
+  const m = externalId.match(/^([1-9][0-9]{0,5})(?::([0-9]{1,6})-([0-9]{1,6}))?$/);
+  return !!m && Number(m[1]) < 900001 && (m[2] === undefined || Number(m[2]) <= Number(m[3]));
 }
 
 /**
