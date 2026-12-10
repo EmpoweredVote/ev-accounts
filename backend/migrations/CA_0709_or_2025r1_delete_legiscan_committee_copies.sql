@@ -1,6 +1,7 @@
 -- CA_0709_or_2025r1_delete_legiscan_committee_copies.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 3,
 -- worker B4a).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=15) under Chris's yes of 2026-12-10.
 --
 -- =============================================================================
 -- CA_0709: OR 2025R1 (LegiScan 2191) — delete the 15 stored LegiScan member votes of 3 committee roll calls LegiScan holds twice
