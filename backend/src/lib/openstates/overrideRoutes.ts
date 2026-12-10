@@ -20,6 +20,10 @@
  * convert.py sd_lead_row names, by sponsorship row id, the prime sponsor the bill's introduced text names (the record's
  * `sponsors` in supplements/SD/<session>.json), for bills with several primary sponsors only. The file names each
  * supplement by path and sha256 (`record_files`); it is re-read here and the file refused when it is gone or changed.
+ * North Dakota (4x ND item 5): the dump names no lead (65th, 66th, 67S1 mark every sponsor primary, the 67th none);
+ * convert.py nd_lead_row names the row of the one sponsor the Legislative Branch's API file marks primary
+ * (ndlegis.gov/api/assembly/<n>-<year>/data/bills.json, in `record_files` with its url). On a bill whose dump marks no
+ * primary person, the lead row may be non-primary (billHistory.ts).
  *
  * `routesToUnseated` (openstates-merge.ts --override-routes, task 64): a route whose member the extract does not seat in
  * the route's session (no membership of the legislature or a chamber whose dates overlap the session's, as convert.py
