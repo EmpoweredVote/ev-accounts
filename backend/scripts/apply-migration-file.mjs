@@ -14,6 +14,13 @@
  * ⚠ Verify AFTER anyway. A clean exit means the SQL ran, not that the data is what you meant.
  *
  *   node scripts/apply-migration-file.mjs migrations/1712_....sql
+ *
+ * 🔴 READ GUARD (2026-12-10, after CA_0704 full-scanned legislative_votes four times, ~22 GB): every statement is
+ * EXPLAINed (never ANALYZEd) before it runs, and the apply is REFUSED, and rolled back, if a plan reads a whole big
+ * table. The connection also carries a 30 s statement_timeout. Flags, both optional:
+ *   --allow-big-table-read "<reason>"   run a refused statement anyway (printed and recorded in the output)
+ *   --statement-timeout 10min           change the timeout (30s default; 0 = none)
+ * What the plan check cannot see (DO blocks, reads inside functions): scripts/lib/big-table-plan-guard.mjs.
  */
 // dotenv, not a hardcoded path. This script previously read the connection string from
 // 'C:/EV-Accounts/backend/.env', which exists on exactly one machine and throws ENOENT on every
@@ -25,9 +32,22 @@ import fs from 'node:fs';
 import pg from 'pg';
 
 import { assertSingleTransaction, stripOwnTransaction, unsafeDropTargets } from './lib/migration-file-guards.mjs';
+import {
+  guardSummary, loadIndexLeads, parseGuardArgs, runGuardedSql, setStatementTimeout, timeoutHint,
+} from './lib/big-table-plan-guard.mjs';
 
-const file = process.argv[2];
-if (!file) { console.error('usage: node scripts/apply-migration-file.mjs <migration.sql>'); process.exit(2); }
+let guard;
+try {
+  guard = parseGuardArgs(process.argv.slice(2));
+} catch (err) {
+  console.error(err.message);
+  process.exit(2);
+}
+const file = guard.rest[0];
+if (!file || guard.rest.length > 1) {
+  console.error('usage: node scripts/apply-migration-file.mjs <migration.sql> [--allow-big-table-read "<reason>"] [--statement-timeout 30s]');
+  process.exit(2);
+}
 
 const raw = fs.readFileSync(file, 'utf8');
 // 🔴 One migration per file — a second COMMIT; would commit mid-run. See assertSingleTransaction.
@@ -67,18 +87,23 @@ const client = await pool.connect();
 let notices = [];
 client.on('notice', (n) => notices.push(n.message));
 try {
+  // Session-level, on this connection only — never ALTER ROLE (Supabase internals run as postgres).
+  await setStatementTimeout(client, guard.statementTimeout);
+  const indexLeads = await loadIndexLeads(client);
   await client.query('BEGIN');
-  const res = await client.query(sql);
-  const counts = (Array.isArray(res) ? res : [res])
+  const run = await runGuardedSql(client, sql, { indexLeads, allowReason: guard.allowReason });
+  const counts = run.results
     .map((r, i) => (r.rowCount != null ? `stmt${i}:${r.command}=${r.rowCount}` : null))
     .filter(Boolean).join('  ');
   await client.query('COMMIT');
   console.log(`APPLIED — ${file}`);
   console.log(`  ${counts}`);
   for (const n of notices) console.log(`  NOTICE: ${n}`);
+  console.log(guardSummary(run, guard.statementTimeout, guard.allowReason));
 } catch (e) {
-  await client.query('ROLLBACK');
-  console.error(`FAILED — ${file}\n  ${e.message}\n  ROLLED BACK, prod unchanged.`);
+  await client.query('ROLLBACK').catch(() => {});
+  const hint = timeoutHint(e, guard.statementTimeout);
+  console.error(`FAILED — ${file}\n  ${e.message}${hint ? `\n  ${hint}` : ''}\n  ROLLED BACK, prod unchanged.`);
   process.exitCode = 1;
 } finally {
   client.release();

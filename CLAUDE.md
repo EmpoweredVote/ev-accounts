@@ -142,6 +142,12 @@ table uses gigabytes of it; in November 2026 audit scripts and ad-hoc counts use
   `raw_record`: a new direct JSON read returns NULL for ~28M FEC rows after that.
 - After adding a script or job that reads the database, run it once and check `extensions.pg_stat_statements`
   (`shared_blks_read`, `temp_blks_written`).
+- 🟢 **Guards (2026-12-10, after CA_0704 read ~22 GB):** `dry-run-migration.mjs` and `apply-migration-file.mjs` EXPLAIN
+  each statement and refuse a whole-table read of the tables above (list: `backend/scripts/lib/big-table-plan-guard.mjs`),
+  and run with a 30 s `statement_timeout` (`--statement-timeout 10min`). Deliberate read: `--allow-big-table-read "<reason>"`,
+  printed in the output. ⚠ DO blocks and reads inside functions are not plan-checked: EXPLAIN them by hand. job-health
+  emails any query that read > 1 GiB since the day before (rule (l), CA_0706). `DB_STATEMENT_TIMEOUT=30s` opts a script
+  on the shared pool in.
 
 ## Repo facts worth knowing — in `backend/src/CLAUDE.md`
 

@@ -1,0 +1,183 @@
+[
+  {
+    "Plan": {
+      "Node Type": "Hash Join",
+      "Parallel Aware": false,
+      "Async Capable": false,
+      "Join Type": "Inner",
+      "Startup Cost": 11774.18,
+      "Total Cost": 1012129.67,
+      "Plan Rows": 32906,
+      "Plan Width": 101,
+      "Output": [
+        "v.id",
+        "v.session_id",
+        "v.external_vote_id",
+        "v.source",
+        "v.roll_call_id",
+        "v.confirmed_from",
+        "(ANY (v.external_vote_id = (hashed SubPlan 1).col1))"
+      ],
+      "Inner Unique": true,
+      "Hash Cond": "(v.external_vote_id = ca0704_rc.copy_id)",
+      "Plans": [
+        {
+          "Node Type": "Gather",
+          "Parent Relationship": "Outer",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 11677.58,
+          "Total Cost": 1008783.13,
+          "Plan Rows": 1206636,
+          "Plan Width": 100,
+          "Output": [
+            "v.id",
+            "v.session_id",
+            "v.external_vote_id",
+            "v.source",
+            "v.roll_call_id",
+            "v.confirmed_from"
+          ],
+          "Workers Planned": 1,
+          "Single Copy": false,
+          "Plans": [
+            {
+              "Node Type": "Bitmap Heap Scan",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": true,
+              "Async Capable": false,
+              "Relation Name": "legislative_votes",
+              "Schema": "essentials",
+              "Alias": "v",
+              "Startup Cost": 10677.58,
+              "Total Cost": 887119.53,
+              "Plan Rows": 709786,
+              "Plan Width": 100,
+              "Output": [
+                "v.id",
+                "v.session_id",
+                "v.external_vote_id",
+                "v.source",
+                "v.roll_call_id",
+                "v.confirmed_from"
+              ],
+              "Recheck Cond": "(v.session_id = ANY ('{28f0def6-0ea6-4747-990c-d23f211bd98f,32eef902-6dbe-4c3a-a227-c98a89c4baf2,3b7fbda6-b88c-4723-9889-3e9faef11013,69e2abe1-cfde-476a-983b-5e2c58c4a0de}'::uuid[]))",
+              "Plans": [
+                {
+                  "Node Type": "Bitmap Index Scan",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Index Name": "idx_leg_votes_session",
+                  "Startup Cost": 0,
+                  "Total Cost": 10375.92,
+                  "Plan Rows": 1206636,
+                  "Plan Width": 0,
+                  "Index Cond": "(v.session_id = ANY ('{28f0def6-0ea6-4747-990c-d23f211bd98f,32eef902-6dbe-4c3a-a227-c98a89c4baf2,3b7fbda6-b88c-4723-9889-3e9faef11013,69e2abe1-cfde-476a-983b-5e2c58c4a0de}'::uuid[]))"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Node Type": "Hash",
+          "Parent Relationship": "Inner",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Startup Cost": 59.6,
+          "Total Cost": 59.6,
+          "Plan Rows": 1440,
+          "Plan Width": 32,
+          "Output": [
+            "ca0704_rc.copy_id"
+          ],
+          "Plans": [
+            {
+              "Node Type": "Aggregate",
+              "Strategy": "Hashed",
+              "Partial Mode": "Simple",
+              "Parent Relationship": "Outer",
+              "Parallel Aware": false,
+              "Async Capable": false,
+              "Startup Cost": 45.2,
+              "Total Cost": 59.6,
+              "Plan Rows": 1440,
+              "Plan Width": 32,
+              "Output": [
+                "ca0704_rc.copy_id"
+              ],
+              "Group Key": [
+                "ca0704_rc.copy_id"
+              ],
+              "Planned Partitions": 0,
+              "Plans": [
+                {
+                  "Node Type": "Append",
+                  "Parent Relationship": "Outer",
+                  "Parallel Aware": false,
+                  "Async Capable": false,
+                  "Startup Cost": 0,
+                  "Total Cost": 41.6,
+                  "Plan Rows": 1440,
+                  "Plan Width": 32,
+                  "Subplans Removed": 0,
+                  "Plans": [
+                    {
+                      "Node Type": "Seq Scan",
+                      "Parent Relationship": "Member",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Relation Name": "ca0704_rc",
+                      "Schema": "pg_temp",
+                      "Alias": "ca0704_rc",
+                      "Startup Cost": 0,
+                      "Total Cost": 17.2,
+                      "Plan Rows": 720,
+                      "Plan Width": 32,
+                      "Output": [
+                        "ca0704_rc.copy_id"
+                      ]
+                    },
+                    {
+                      "Node Type": "Seq Scan",
+                      "Parent Relationship": "Member",
+                      "Parallel Aware": false,
+                      "Async Capable": false,
+                      "Relation Name": "ca0704_rc",
+                      "Schema": "pg_temp",
+                      "Alias": "ca0704_rc_1",
+                      "Startup Cost": 0,
+                      "Total Cost": 17.2,
+                      "Plan Rows": 720,
+                      "Plan Width": 32,
+                      "Output": [
+                        "ca0704_rc_1.kept_id"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Node Type": "Seq Scan",
+          "Parent Relationship": "SubPlan",
+          "Subplan Name": "SubPlan 1",
+          "Parallel Aware": false,
+          "Async Capable": false,
+          "Relation Name": "ca0704_rc",
+          "Schema": "pg_temp",
+          "Alias": "ca0704_rc_2",
+          "Startup Cost": 0,
+          "Total Cost": 17.2,
+          "Plan Rows": 720,
+          "Plan Width": 32,
+          "Output": [
+            "ca0704_rc_2.copy_id"
+          ]
+        }
+      ]
+    }
+  }
+]
