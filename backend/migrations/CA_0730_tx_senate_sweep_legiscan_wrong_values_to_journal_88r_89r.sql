@@ -1,6 +1,12 @@
 -- CA_0730_tx_senate_sweep_legiscan_wrong_values_to_journal_88r_89r.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 4,
 -- worker C1c: 9x TX "(Same as previous roll call)" sweep, Chris's ruling of 2026-12-10 and the head's go of that day).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; UPDATE positions 297, tallies 952 rows of which 275 already held the journal's
+-- counts; gates passed). Re-run: positions 0.
+-- IO (pg_stat_statements, the three migrations): ~18 MB read; the sweep's reads ~61 MB. DB size 43 GB before and after.
+-- Weekly replay after apply (the job's own queueRollCall with the guard; 88R disk folder 6913b0f5…, 89R our bucket ZIP 30609b2c…):
+-- 0 of 750 (88R) and 0 of 1,177 (89R) compared rows changed, 0 copy rows written; without the guard 636 and 1,062 changed and the
+-- copies written again (control).
 --
 -- =============================================================================
 -- CA_0730: TX Senate, 88th (LegiScan 2003) and 89th (2160) Regular — 36 LegiScan roll calls whose members the Senate Journal contradicts, set to the journal (297 positions, 952 tallies)

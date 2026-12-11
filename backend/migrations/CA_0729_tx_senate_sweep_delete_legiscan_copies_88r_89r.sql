@@ -1,6 +1,11 @@
 -- CA_0729_tx_senate_sweep_delete_legiscan_copies_88r_89r.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 4,
 -- worker C1c: 9x TX "(Same as previous roll call)" sweep, Chris's ruling of 2026-12-10 and the head's go of that day).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=301; gates passed). Re-run (dry run after apply): deletes 0.
+-- IO (pg_stat_statements, the three migrations): ~18 MB read; the sweep's reads ~61 MB. DB size 43 GB before and after.
+-- Weekly replay after apply (the job's own queueRollCall with the guard; 88R disk folder 6913b0f5…, 89R our bucket ZIP 30609b2c…):
+-- 0 of 750 (88R) and 0 of 1,177 (89R) compared rows changed, 0 copy rows written; without the guard 636 and 1,062 changed and the
+-- copies written again (control).
 --
 -- =============================================================================
 -- CA_0729: TX Senate, 88th (LegiScan 2003) and 89th (2160) Regular — 11 LegiScan copy roll calls deleted (301 rows)
