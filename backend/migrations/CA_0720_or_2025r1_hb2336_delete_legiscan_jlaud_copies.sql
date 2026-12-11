@@ -57,10 +57,10 @@ BEGIN
      WHERE session_id = '315ea6b6-7adb-4a01-90ee-a796c6d86d82'
        AND external_vote_id IN ('legiscan-1504182', 'legiscan-1516939', 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1')
   )
-  SELECT count(*) INTO v_unmatched FROM r l
-   WHERE l.external_vote_id <> 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1'
-     AND NOT EXISTS (SELECT 1 FROM r o WHERE o.external_vote_id = 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1'
-                       AND o.politician_id = l.politician_id AND o.bill_id = l.bill_id AND o.position = l.position);
+  SELECT count(*) INTO v_unmatched FROM r lsv
+   WHERE lsv.external_vote_id <> 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1'
+     AND NOT EXISTS (SELECT 1 FROM r osv WHERE osv.external_vote_id = 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1'
+                       AND osv.politician_id = lsv.politician_id AND osv.bill_id = lsv.bill_id AND osv.position = lsv.position);
   IF v_unmatched > 0 THEN RAISE EXCEPTION 'CA_0720 PRE: % LegiScan rows have no same-member, same-position Open States row', v_unmatched; END IF;
 END $$;
 
