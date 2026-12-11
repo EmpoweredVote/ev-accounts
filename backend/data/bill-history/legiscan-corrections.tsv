@@ -1488,3 +1488,11 @@ tally	2191	1593311	HB3746	2025-06-20						42	7	https://olis.oregonlegislature.go
 tally	2191	1593324	HB3954	2025-06-20						31	16	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3954
 tally	2191	1594211	SB5534	2025-06-24						50	0	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB5534
 tally	2191	1595861	HB2005	2025-06-27						38	11	https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2005
+# wrong_bill (follow-ups run 3, worker B6, 2026-12-10, Chris's yes of that day): LegiScan VA 1718 (2020) swaps two House
+# Appropriations votes of 2020-02-19. LIS (legacylis legp604.exe 201+sum+SB935 / 201+sum+SB580; vote pages H02V0374, H02V0375,
+# read 2026-12-09/10, copies in .planning/research/bill-history/followups/va/pages/) lists SB 935's vote as 13-Y 9-N (H02V0374) and
+# SB 580's as 22-Y 0-N (H02V0375). LegiScan files the 13-9 vote under SB580 (927472, same 22 names and positions as H02V0374) and
+# the 22-0 vote under SB935 (926851); it also files the 22-0 vote under SB580 itself (927906). CA_0719 moved 927472's stored rows to
+# SB 935; 926851's stored rows stay on SB 935 (each collides with the member's 927906 row on SB 580: Needs Chris, delete).
+wrong_bill	1718	927472	SB580	2020-02-19					LIS: SB 580's Appropriations vote that day is 22-Y 0-N (H02V0375); LegiScan's 13-9 is SB 935's vote (H02V0374), stored rows moved to SB 935 by CA_0719			https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+vot+H02V0374+SB0935
+wrong_bill	1718	926851	SB935	2020-02-19					LIS: SB 935's Appropriations vote that day is 13-Y 9-N (H02V0374); LegiScan's 22-0 is SB 580's vote (H02V0375), which LegiScan also files under SB580 as 927906			https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+vot+H02V0375+SB0580
