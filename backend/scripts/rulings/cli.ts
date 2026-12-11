@@ -11,7 +11,8 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { runCoderDiff } from './coder-diff.js';
 import { runFind } from './find.js';
-import { renderRulingsMd } from './render.js';
+import { scanNames } from './names.js';
+import { renderDrafterRulebook, renderRulingsMd } from './render.js';
 import { runProposals } from './proposals.js';
 import { annexGaps, roleSheet, SHEET_ROLES, writeCoderRulings } from './sheets.js';
 import { defaultLocalRoot, flag, loadStore, repoGitRoot, REPO_ROOT, validate, type Problem } from './store.js';
@@ -27,15 +28,26 @@ function renderFromRoot(repoRoot: string): { page: string; text: string } | null
   return { page: join(repoRoot, '..', 'RULINGS.md'), text: renderRulingsMd(readFileSync(frame, 'utf8'), rulings) };
 }
 
-/** The role sheets, rendered from the repo root alone. They sit in `sheets/`, beside the rulings folder. */
-function renderSheets(repoRoot: string): { path: string; text: string }[] {
-  if (!existsSync(join(repoRoot, '_frame.md'))) return [];
+/**
+ * The role sheets and the drafter rulebook (RULINGS.md without rulings that name an instrument), rendered from the
+ * repo root alone. They sit in `sheets/`, beside the rulings folder.
+ */
+export function renderSheets(repoRoot: string): { path: string; text: string }[] {
+  const frame = join(repoRoot, '_frame.md');
+  if (!existsSync(frame)) return [];
   const { rulings } = loadStore({ repoRoot });
-  return SHEET_ROLES.map((role) => ({
-    path: join(repoRoot, '..', 'sheets', `${role}.md`),
-    text: roleSheet(rulings, role, { full: true }),
-  }));
+  return [
+    ...SHEET_ROLES.map((role) => ({
+      path: join(repoRoot, '..', 'sheets', `${role}.md`),
+      text: roleSheet(rulings, role, { full: true }),
+    })),
+    { path: join(repoRoot, '..', 'sheets', DRAFTER_RULEBOOK), text: renderDrafterRulebook(readFileSync(frame, 'utf8'), rulings) },
+  ];
 }
+
+/** The generated files a blind drafter may read (templates/drafter-prompt.md "You may read"). */
+export const DRAFTER_RULEBOOK = 'drafter-rulebook.md';
+export const DRAFTER_READABLE = ['drafter.md', DRAFTER_RULEBOOK];
 
 /** `build --coder-sheet <stage5 dir> --topic <key>`: write the topic's generated coder-rulings.md. */
 function runCoderSheet(args: string[], stage5: string): number {
@@ -81,6 +93,12 @@ export function runCheck(args: string[]): number {
   const localRoot = resolve(flag(args, '--local-root') ?? defaultLocalRoot());
   const { rulings, localPresent } = loadStore({ repoRoot, localRoot });
   const problems: Problem[] = validate(rulings, { localPresent });
+  // A missing root or frame would check nothing and still pass ("checked 0 rulings"): refuse it (D1).
+  if (!existsSync(repoRoot)) problems.push({ path: repoRoot, message: 'the repo rulings root does not exist; nothing to check' });
+  else if (!existsSync(join(repoRoot, '_frame.md'))) {
+    problems.push({ path: join(repoRoot, '_frame.md'), message: 'not found: the repo rulings root has no _frame.md, so RULINGS.md and the sheets cannot be checked' });
+  }
+  problems.push(...scanNames(repoRoot, rulings));
   const rendered = renderFromRoot(repoRoot);
   if (rendered) {
     const current = existsSync(rendered.page) ? readFileSync(rendered.page, 'utf8') : null;

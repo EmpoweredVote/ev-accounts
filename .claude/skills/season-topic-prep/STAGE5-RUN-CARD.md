@@ -40,7 +40,7 @@ cited at the write). Steps A8 and B1 write it for you. Open one bill's text only
 | 10 | 3 link | a member has no vote line | Add the line by id; never by name only. Resume `--from 3`. |
 | 10 | 5 texts | no `fetch_texts_xx.py` | Write the state's text fetch (which version to read is a fact of the legislature). |
 | 10 | 6 fill | no fill brief, or a quote the text lacks | Write `FILL-BRIEF-xx.md`; fix the quote. A passing control is a blind check: tell the runner. |
-| 4 | 8 table | flags to settle | Read the bill brief. `bill_table.py settle <id>… --answer "<ruling>"` for what the rulings settle; the rest go to the runner on the stop 1 sheet. |
+| 4 | 8 table | flags to settle | Read the bill brief. `bill_table.py settle <id>… --answer "<ruling>"` for what the rulings settle; the rest go to the runner on the stop 1 sheet. Both-sides people are one-person cases, not questions. |
 
 Mechanical, never a step of yours: roster, scan, store copy, merge, table join, check and its control, questions.
 
@@ -76,6 +76,22 @@ python3 -I scripts/stage5/run_state.py --profile $P --state xx --round <name> --
 python3 -I scripts/stage5/bill_table.py affected <table> <late bill ids…> --ids <ids file> --out <file>   # who a late bill moves
 ```
 
+## One-person cases never stop a run
+
+A disagreement about where one person sits is listed in `<stage5>/one-person-cases.tsv`. A seat cause
+(`yes-both-sides-of-middle`, `coders-disagree`, `fresh-vs-saved-code`) holds the person: not coded, not written, so the
+spoke stays blank (STAGE5 §4b). `summary-checkers-disagree` does not hold; the summary is withheld instead. `bill_table.py questions` and `summary-write.ts` add theirs; add any other by hand
+(coders who still disagree: `--cause coders-disagree`; a re-test whose fresh code disagrees with the saved one: `--cause fresh-vs-saved-code`).
+
+```bash
+python3 -I scripts/stage5/one_person.py add --stage5 <stage5> --person <id> --unit xx --cause <key> --findings id,id --sides "<code>|<why>" "<code>|<why>" --from <tool>
+python3 -I scripts/stage5/one_person.py group --stage5 <stage5>       # end of each state, before the lessons step; --min 1 when Chris asks about a small group
+python3 -I scripts/stage5/one_person.py held --stage5 <stage5>        # who the hold keeps out of coding and the write
+python3 -I scripts/stage5/one_person.py recode --stage5 <stage5> --cause <key> --out <ids file>   # only once the ruling is active: releases the hold
+```
+
+`group` prints a `npm run rulings -- propose` command for each group of 3+ people with no proposal: replace every `<SESSION WRITES ...>`, run it.
+
 ## Write
 
 ```bash
@@ -90,7 +106,7 @@ read-back and approval commands whole.
 ```bash
 python3 -I scripts/stage5/bill_table.py check <table> --ids <ids file>     # also run by A8 and B1
 python3 -I scripts/stage5/check_fill_quotes.py …                           # quote check; A6 runs it with its control
-python3 -I scripts/stage5/check_tools.py                                   # the tools' own checks (88)
+python3 -I scripts/stage5/check_tools.py                                   # the tools' own checks (123)
 git add --pathspec-from-file=<list> && git commit -F <message file>        # explicit paths; never `git add -A`
 git diff --cached | grep -iE "api[_-]?key|secret|token|password"          # secret scan: expect no output; .env stays ignored
 ```

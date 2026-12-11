@@ -283,9 +283,12 @@ jobs:
       - name: Unit tests
         run: npm run test:unit
 
-      # The rulings store (.claude/skills/season-topic-prep/rulings/): one file per ruling, so a bad
-      # id, a stale coder line or a person's name in this public repo fails here, not in a coder's
-      # sheet. The local root (never pushed) is absent in CI; the check says so and still passes.
+      # The rulings store (.claude/skills/season-topic-prep/rulings/): one file per ruling. Fails on a
+      # bad id or field, a stale coder line, a ruling marked names_people in the repo root, a generated
+      # page or sheet (RULINGS.md, sheets/*.md) that differs from its render, a missing rulings root or
+      # _frame.md, and, by a mechanical scan of rulings/ and lessons/, a UUID or an office title followed
+      # by a capitalised word ("Sen. Smith"; exceptions in rulings/_names-allowed.tsv). It cannot see a
+      # bare name. The local root (never pushed) is absent in CI; the check says so and still passes.
       - name: Rulings store check
         run: npm run check:rulings
 

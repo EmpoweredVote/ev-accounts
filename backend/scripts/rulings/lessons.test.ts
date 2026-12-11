@@ -41,6 +41,19 @@ describe('lessons add', () => {
     expect(() => runLessons(addArgs(dir, { '--change': '  ' }))).toThrow(/change/);
     expect(readdirSync(dir)).toEqual([]);
   });
+  it('refuses a titled name or a UUID in what, change or unit (the repo is public); writes nothing', () => {
+    const dir = tmp();
+    for (const over of [
+      { '--what': 'Sen. Smith objected' },
+      { '--change': 'ask Representative Jones first' },
+      { '--what': 'person 00000000-0000-4000-8000-00000000000a stalled' },
+      { '--unit': 'Gov. Zedlander' },
+    ]) {
+      expect(() => runLessons(addArgs(dir, over)), JSON.stringify(over)).toThrow(/names a person/);
+    }
+    expect(readdirSync(dir)).toEqual([]);
+    expect(runLessons(addArgs(dir, { '--what': 'the senate journal lagged' }))).toBe(0);
+  });
   it('refuses a missing topic', () => {
     expect(() => runLessons(addArgs(tmp(), { '--topic': '' }))).toThrow(/topic/);
   });

@@ -5,10 +5,14 @@
  *   npx tsx scripts/stage5/record-script.ts plan --config <stage5>/coder-config.json --rulings <stage5>/coder-rulings.md \
  *     --roster <tsv> --ids <ids file> --unit state:xx --bill-table <stage5>/bill-table-xx.json --sides 1,2,3/4,5 \
  *     --name xx-rec --out <stage5>/record-briefs-xx [--check 10] [--skip-rungs 5,2] [--seed <text>] [--store <dir>]
+ *     [--cases <stage5>/one-person-cases.tsv]
  *   npx tsx scripts/stage5/record-script.ts adopt --out <stage5>/record-briefs-xx --name xx-rec --codes <stage5>/record-codes
  *
  * plan   Exit 6, with the files written but not to be used, when over half the people with a record (of 10 or more)
  *        went to Opus for an act on a FLAGGED bill: the bill table's flags were never closed (bill_table.py settle).
+ * plan   One-person cases first (lib/stage5OnePerson.ts): a person with an unreleased row in --cases (default
+ *        one-person-cases.tsv beside --config) is held: not decided, not coded, not seated, and listed with the causes in
+ *        <name>-held.tsv. No cases file: no holds; a malformed one: an error.
  * plan   Decides each person with a record. A PLAIN case gets a script-made code in <out>/script-codes/ (a holding
  *        folder: nothing downstream reads it). Everyone else is listed for Opus with the reason:
  *          <name>-lanes.tsv        every person: script or opus, and why
@@ -31,14 +35,16 @@
  * `checkCode` refuses a script-made code with no `script_check`, at ingest, in the report and at write time.
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { collapseBatch, collapsedRoundTripProblems, expandCollapsed, isPlainRecord, onTopic, type RosterRow } from '../lib/stage5CoderInputs.js';
 import { NEEDS_STANDING_CHECK, SCRIPT_CODER, type Stage5Code } from '../lib/stage5Code.js';
 import { checkAtIngest, finalizeCode, rungTextsFromLadder } from '../lib/stage5Ingest.js';
 import { LANE_WORDS, decideRecord, namedInRulings, rulingsNameText, seededSample, standingCheckDifferences, unitSections, wordsFor, type Lane, type RuleBill, type RuleBillRow } from '../lib/stage5RecordRule.js';
 import type { PersonFindings } from '../lib/sourceStore.js';
+import { CASES_FILE, heldTsv, readHolds, splitHeld } from '../lib/stage5OnePerson.js';
 import { STORE, instrumentIndex, instrumentTexts, parseArgs, readConfig, readPersonFindings, readRosters } from './coder-io.js';
 import { sweepHit } from './lib.js';
+import { readGeneratedCoderRulings } from '../rulings/sheets.js';
 
 const USAGE = 'record-script.ts plan --config <json> --rulings <md> --roster <tsv> --ids <file> --unit state:xx --bill-table <json> --sides 1,2,3/4,5 --name <prefix> --out <dir> [--check 10] [--skip-rungs 5,2] [--seed <text>] [--store <dir>]\n'
   + '       record-script.ts adopt --out <dir> --name <prefix> --codes <dir>';
@@ -63,12 +69,14 @@ function plan(flags: Map<string, string[]>): number {
   const nCheck = Number(one('check', '10'));
   const skipRungs = new Set(one('skip-rungs', '').split(',').filter(Boolean).map(Number));
   const rosters = readRosters((flags.get('roster') ?? []).flatMap((r) => r.split(',')));
-  const listed = readFileSync(one('ids'), 'utf8').split(/\s+/).filter(Boolean);
-  const off = listed.filter((p) => !rosters.has(p));
+  const listed0 = readFileSync(one('ids'), 'utf8').split(/\s+/).filter(Boolean);
+  const off = listed0.filter((p) => !rosters.has(p));
   if (off.length) throw new Error(`not on any roster: ${off.join(', ')}`);
+  // One-person cases: the spoke stays blank. Held people are never decided, coded or seated (spec 6.4).
+  const { kept: listed, held } = splitHeld(listed0, readHolds(one('cases', join(dirname(one('config')), CASES_FILE))));
   const table = (JSON.parse(readFileSync(one('bill-table'), 'utf8')) as { bills: Record<string, RuleBillRow> }).bills;
   const prefix = unit === 'federal' ? 'US-' : `${unit.replace(/^state:/, '').toUpperCase()}-`;
-  const rawSection = unitSections(readFileSync(one('rulings'), 'utf8'), unit);
+  const rawSection = unitSections(readGeneratedCoderRulings(one('rulings')), unit);
   const section = rulingsNameText(rawSection, table, prefix);
   const seed = one('seed', `${name}|${config.topic_key}|${config.season}`);
   const index = instrumentIndex(store);
@@ -153,6 +161,7 @@ function plan(flags: Map<string, string[]>): number {
   const opus = rows.filter((r) => r.by === 'opus').map((r) => r.pid);
   const check = seededSample(script, Math.min(nCheck, script.length), seed, new Set(script.filter((p) => skipRungs.has(seats.get(p) ?? -1) || byNewRule.named.has(p) || byNewRule.sponsor.has(p) || byNewRule.uncounted.has(p))));
   const p = (f: string) => join(out, `${name}-${f}`);
+  writeFileSync(p('held.tsv'), heldTsv(held));
   writeFileSync(p('lanes.tsv'), ['politician_id\tfull_name\tcoded_by\tscript_result\twhy', ...rows.map((r) => `${r.pid}\t${r.name}\t${r.by}\t${r.result}\t${r.why}`)].join('\n') + '\n');
   writeFileSync(p('opus-ids.txt'), opus.join('\n') + (opus.length ? '\n' : ''));
   writeFileSync(p('check-ids.txt'), check.join('\n') + (check.length ? '\n' : ''));
@@ -169,6 +178,7 @@ function plan(flags: Map<string, string[]>): number {
   writeFileSync(p('script-summary.json'), JSON.stringify(summary, null, 1) + '\n');
   const withRecord = script.length + opus.length;
   console.log(`${unit}: ${listed.length} people, ${summary.no_record} with no record (search list, as before)`);
+  if (held.length) console.log(`held, one-person cases (spoke stays blank; not coded): ${held.length} -> ${p('held.tsv')}: ${held.map((h) => `${h.pid} (${h.causes.join(', ')})`).join('; ')}`);
   console.log(`record pass: ${withRecord} people -> script ${script.length} (${withRecord ? Math.round((100 * script.length) / withRecord) : 0}%), Opus ${opus.length}`);
   console.log(`  script seats by rung: ${JSON.stringify(bySeat)}; blanks: ${summary.script_blanks}`);
   console.log(`  coded by the 2026-11-16 rules: ${byNewRule.named.size} named beside a settled bill, ${byNewRule.sponsor.size} with a sponsorship that supports no rung; by the 2026-11-18 rule: ${byNewRule.uncounted.size} with votes that do not count and nothing else`);

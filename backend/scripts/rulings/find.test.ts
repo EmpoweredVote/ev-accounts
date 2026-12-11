@@ -3,7 +3,8 @@ import { describe, it, expect } from 'vitest';
 import { spawnSync } from 'node:child_process';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { find, runFind } from './find.js';
 import type { Ruling } from './store.js';
 
@@ -102,7 +103,10 @@ describe('runFind refuses bad flags', () => {
     expect(() => runFind(['resolution', '--kind', 'nonsense', ...dirs()])).toThrow(/--kind.*ladder/);
   });
   it('exits 2 from the command line', () => {
-    const r = spawnSync('node_modules/.bin/tsx', ['scripts/rulings/cli.ts', 'find', 'x', '--limit', 'abc'], { encoding: 'utf8' });
+    const r = spawnSync(process.execPath, ['--import', 'tsx', 'scripts/rulings/cli.ts', 'find', 'x', '--limit', 'abc'], {
+      encoding: 'utf8',
+      cwd: join(dirname(fileURLToPath(import.meta.url)), '..', '..'),
+    });
     expect(r.status).toBe(2);
     expect(r.stderr).toMatch(/--limit/);
   });

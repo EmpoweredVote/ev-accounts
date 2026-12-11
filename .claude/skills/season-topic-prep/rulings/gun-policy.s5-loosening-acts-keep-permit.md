@@ -12,7 +12,7 @@ roles:
   - coder
 names_instruments: true
 names_people: false
-coder_line: "SUPERSEDED IN PART 2026-11-21 (Rung review 2 rulings, B, at the end of this file): lowering the carry-licence age for adults in general (MA-HD-4389-2025) is now a rung 4 act; the rest of this line stands. Loosening acts that keep the permit stay direction-only under annex Q4: lowering the carry-licence age (MA-HD-4389-2025) and repealing Ch.135 s.44 so the ID card covers semi-automatic long guns again (MA-H-2711-2025, MA-S-1677-2025) (runner, 2026-11-03)."
+coder_line: "SUPERSEDED IN PART 2026-11-21 (Rung review 2 rulings, B, [gun-policy.s5-rr2-b-lower-licence-age]): lowering the carry-licence age for adults in general (MA-HD-4389-2025) is now a rung 4 act; the rest of this line stands. Loosening acts that keep the permit stay direction-only under annex Q4: lowering the carry-licence age (MA-HD-4389-2025) and repealing Ch.135 s.44 so the ID card covers semi-automatic long guns again (MA-H-2711-2025, MA-S-1677-2025) (runner, 2026-11-03)."
 coder_line_hash: 2a9114de4e8dfd35469a02324188c7d5609712c95214ac1cbc51146623c74f72
 status: active
 ruled:

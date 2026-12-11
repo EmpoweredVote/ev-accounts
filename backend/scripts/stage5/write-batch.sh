@@ -4,7 +4,8 @@
 #   zsh scripts/stage5/write-batch.sh <stage5 dir> <batch dir> <topic> <units> [N]    # dry run N (default 0)
 #   zsh scripts/stage5/write-batch.sh <stage5 dir> <batch dir> <topic> <units> apply  # 🛑 only after the runner's yes
 #
-# Writes <batch>/skip-ids.txt (every id in <batch>/held.txt and <batch>/moved.txt; either may be absent) and passes it
+# Writes <batch>/skip-ids.txt (every id in <batch>/held.txt and <batch>/moved.txt, either may be absent, and every person
+# a one-person seat case holds: one_person.py held; exit 6 when that file cannot be read) and passes it
 # to the writer as --skip-ids, so those people are left out without touching <stage5>/codes. (Until 2026-11-12 their
 # code files were moved aside and back, which a session's permission check refused in mo-01, and which another
 # session's run could catch half done.) Runs the writer from this worktree's backend (its .env must link to
@@ -14,7 +15,13 @@
 set -u
 S=${1:?stage5 dir}; W=${2:?batch dir}; T=${3:?topic}; U=${4:?units, e.g. state:in}; M=${5:-0}
 BACKEND=${0:A:h:h:h}
-ids=( ${(f)"$(cat $W/held.txt $W/moved.txt 2>/dev/null | sed '/^[[:space:]]*$/d')"} )
+# One-person seat cases (spec 6.4): every person the hold keeps out (one_person.py held) is skipped too, even with a
+# code file on disk. An unreadable cases or release file stops the write.
+if ! oneperson=$(python3 -I ${0:A:h}/one_person.py held --stage5 $S); then
+  print -u2 "REFUSED: one-person cases could not be read (one_person.py held, above); nothing written. Fix $S/one-person-cases.tsv or one-person-released.tsv."
+  exit 6
+fi
+ids=( ${(f)"$( { cat $W/held.txt $W/moved.txt 2>/dev/null; print -r -- $oneperson | cut -f1; } | sed '/^[[:space:]]*$/d' | sort -u)"} )
 print -l -- $ids > $W/skip-ids.txt
 if [[ -f $W/pids.txt ]]; then
   if (( ${#ids} )); then grep -vxF -f $W/skip-ids.txt $W/pids.txt > $W/pids-write.txt; else cp $W/pids.txt $W/pids-write.txt; fi

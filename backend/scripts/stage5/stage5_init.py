@@ -23,7 +23,7 @@ It writes nothing to the database. --print shows what it would write and writes 
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import csv, json, re, subprocess
+import csv, json, re, shutil, subprocess
 from collections import Counter
 from next_step import BACKEND, RESEARCH, S3, SKILL, db_json, sh
 
@@ -93,8 +93,11 @@ def coder_rulings(S, key, dry):
         open(notes, 'w').write(
             f'<!-- {key}: notes and bill readings for this topic go below, one `## <title> {{all}}` or `{{xx}}` section each. '
             'Nothing here is copied from another topic. -->\n')
-    # An argument list, not a shell string: a path with spaces stays one argument.
-    p = subprocess.run(['npm', 'run', '-s', '--prefix', BACKEND, 'rulings', '--', 'build', '--coder-sheet', S, '--topic', key],
+    # An argument list, not a shell string: a path with spaces stays one argument. shutil.which finds npm.cmd on
+    # Windows, where a bare 'npm' in an argument list is not found (CreateProcess does not try .cmd).
+    npm = shutil.which('npm')
+    if not npm: raise SystemExit('npm not found on PATH; cannot build coder-rulings.md')
+    p = subprocess.run([npm, 'run', '-s', '--prefix', BACKEND, 'rulings', '--', 'build', '--coder-sheet', S, '--topic', key],
                        capture_output=True, text=True, cwd=BACKEND)
     out = (p.stdout + p.stderr).strip()
     if p.returncode: raise SystemExit(f'building coder-rulings.md failed: {out[-400:]}')

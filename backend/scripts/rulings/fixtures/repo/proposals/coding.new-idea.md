@@ -3,7 +3,7 @@ id: coding.new-idea
 title: New idea
 question: Should a veto count as an act?
 kind: coding
-section: Coding
+section: coding-rulings
 order: 2
 scope:
   topics: [gun-policy]

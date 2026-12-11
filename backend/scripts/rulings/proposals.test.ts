@@ -3,7 +3,7 @@ import { describe, it, expect } from 'vitest';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { activate, answer, openProposals, propose } from './proposals.js';
+import { activate, answer, openProposals, propose, runProposals } from './proposals.js';
 import { loadStore, parseRuling, validate } from './store.js';
 
 function roots() {
@@ -28,6 +28,7 @@ const base = (over: Record<string, unknown> = {}) => ({
   searched: 'find "resolution seat chair"',
   nearest: [{ id: 'x', why: 'covers bills, not resolutions' }],
   namesPeople: false,
+  namesInstruments: false,
   ...over,
 });
 const acc = (over = {}) => ({ decision: 'accept' as const, words: 'Yes, B.', by: 'Chris Andrews' as const, section: 'coding-rulings', date: '2026-12-12', ...over });
@@ -43,6 +44,41 @@ describe('propose', () => {
     expect(rulings[0].proposal?.searched).toContain('resolution');
     expect(validate(rulings).filter((x) => !x.warning)).toEqual([]);
   });
+  it('refuses any field still holding a <SESSION WRITES …> placeholder (one_person.py group prints them)', () => {
+    const P = '<SESSION WRITES reading A>';
+    const cases: Record<string, unknown>[] = [
+      { question: P }, { title: P }, { quote: P }, { readings: ['A: yes', P] }, { recommend: P }, { cost: P }, { searched: P },
+      { nearest: [{ id: '<SESSION WRITES the nearest ruling as id', why: 'why, or none>' }] }, { nearest: [{ id: 'x', why: `see ${P}` }] },
+    ];
+    for (const over of cases) {
+      const r = roots();
+      expect(() => propose(base(over), r.localRoot), JSON.stringify(over)).toThrow(/SESSION WRITES/);
+      expect(existsSync(join(r.localRoot, 'proposals', 'p-one.md'))).toBe(false);
+    }
+  });
+  it('names_instruments is the proposer\'s answer, and accept keeps it (I4)', () => {
+    for (const ni of [true, false]) {
+      const r = roots();
+      propose(base({ namesInstruments: ni }), r.localRoot, r.repoRoot);
+      expect(loadStore(r).rulings[0].names_instruments).toBe(ni);
+      const out = answer('p-one', acc(), r);
+      expect(parseRuling(readFileSync(out, 'utf8'), out, 'repo').names_instruments).toBe(ni);
+    }
+    const r = roots();
+    expect(() => propose(base({ namesInstruments: undefined }), r.localRoot, r.repoRoot)).toThrow(/namesInstruments must be true or false/);
+  });
+
+  it('the command refuses a propose without --names-instruments true|false; nothing written', () => {
+    const r = roots();
+    const args = ['--id', 'p-cli', '--question', 'Q?', '--kind', 'coding', '--topic', 'all', '--reading', 'A: a', '--recommend', 'A',
+      '--cost', 'none', '--searched', 'find q', '--nearest', 'none', '--names-people', 'false', '--repo-root', r.repoRoot, '--local-root', r.localRoot];
+    expect(() => runProposals('propose', args)).toThrow(/--names-instruments must be true or false/);
+    expect(() => runProposals('propose', [...args, '--names-instruments', 'yes'])).toThrow(/--names-instruments must be true or false/);
+    expect(existsSync(join(r.localRoot, 'proposals', 'p-cli.md'))).toBe(false);
+    expect(runProposals('propose', [...args, '--names-instruments', 'true'])).toBe(0);
+    expect(loadStore(r).rulings.find((x) => x.id === 'p-cli')?.names_instruments).toBe(true);
+  });
+
   it('without searched is refused', () => {
     const r = roots();
     expect(() => propose(base({ searched: '  ' }), r.localRoot)).toThrow(/searched/);
@@ -101,7 +137,9 @@ describe('answer', () => {
   it('accept keeps a names_people proposal in the local root, out of proposals/', () => {
     const r = roots();
     propose(base({ namesPeople: true }), r.localRoot);
-    const out = answer('p-one', acc(), r);
+    // A local ruling never sits in a coder-brief section (RULINGS.md does not carry it): stage5-topic-coder-rulings.
+    expect(() => answer('p-one', acc(), r)).toThrow(/local-root ruling must not sit in a section of the coder brief/);
+    const out = answer('p-one', acc({ section: 'stage5-topic-coder-rulings' }), r);
     expect(out.startsWith(r.localRoot)).toBe(true);
     expect(existsSync(join(r.localRoot, 'proposals', 'p-one.md'))).toBe(false);
     expect(existsSync(join(r.repoRoot, 'p-one.md'))).toBe(false);

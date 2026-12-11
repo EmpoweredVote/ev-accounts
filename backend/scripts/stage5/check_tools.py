@@ -2,10 +2,25 @@
 a tool is run as a subprocess, the way a batch runs it.
 python3 -I scripts/stage5/check_tools.py [--tools <dir>]   (default: this folder; point it at a tampered copy to watch
 a check fail). Exit 1 when any check fails. Needs no database, network or node_modules."""
-import csv, glob, hashlib, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
+import csv, datetime, glob, hashlib, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = sys.argv[sys.argv.index('--tools') + 1] if '--tools' in sys.argv else HERE
+# Every tool run by a check inherits this: close_state.py and scorecard.py refuse their default scorecard path under it,
+# so a check can never add a row to the real ~/Documents/GitHub/.planning/research/scorecard.tsv (final review I6).
+os.environ['STAGE5_TEST'] = '1'
+# CHECK_TOOLS_ONLY=<substring>: run only the checks whose name holds it (the scorecard guard always runs).
+ONLY = os.environ.get('CHECK_TOOLS_ONLY', '')
+SCORECARD_DEFAULT = os.path.expanduser('~/Documents/GitHub/.planning/research/scorecard.tsv')   # scorecard.py DEFAULT_OUT
+
+
+def file_state(path):
+    """(exists, size, sha256) of a file, to see whether a run changed it."""
+    if not os.path.exists(path): return (False, 0, '')
+    b = open(path, 'rb').read(); return (True, len(b), hashlib.sha256(b).hexdigest())
+
+
+SCORECARD_BEFORE = file_state(SCORECARD_DEFAULT)
 RU = 'source_url_'
 
 
@@ -1011,9 +1026,9 @@ def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
         f = f'{S}/findings/{pid}.json'; d = json.load(open(f)); d['findings'][1]['against_bill'] = True; json.dump(d, open(f, 'w'))
     json.dump({'topic_key': 'tp', 'bills': {'XX-HB-1-2025': {'rung': 4}, 'XX-HB-2-2025': {'rung': 2}}}, open(f'{t}/t.json', 'w'))
     open(f'{t}/ids', 'w').write('a b\n')
-    run('bill_table.py', 'questions', f'{t}/t.json', '--store', S, '--ids', f'{t}/ids', '--out', f'{t}/q.md')
-    md = open(f'{t}/q.md').read()
-    assert '- b: XX-HB-2-2025 r2 nay (against the bill) | XX-HB-1-2025 r4 yea' in md and '- a:' not in md, md
+    run('bill_table.py', 'questions', f'{t}/t.json', '--store', S, '--ids', f'{t}/ids', '--out', f'{t}/q.md', '--state', 'xx')
+    rows = op_rows(t)   # a both-sides person is a one-person case, not a question (spec 6.4)
+    assert [(r['person'], r['side_a'], r['side_b']) for r in rows] == [('b', 'r2|Yes on XX-HB-2-2025 r2 nay (against the bill)', 'r4|Yes on XX-HB-1-2025 r4 yea')], rows
     p = run('bill_table.py', 'affected', f'{t}/t.json', 'XX-HB-2-2025', '--ids', f'{t}/ids', '--store', S, '--out', f'{t}/again.txt')
     assert open(f'{t}/again.txt').read().split() == ['b'], open(f'{t}/again.txt').read()
     sys.path.insert(0, TOOLS); import _against
@@ -1038,10 +1053,11 @@ def bill_table_questions_find_both_sides_and_skip_gated(t):
               {'XX-HB-1-2025': 'x', 'XX-HB-2-2025': 'y'})
     json.dump({'topic_key': 'tp', 'bills': {'XX-HB-1-2025': {'rung': 4}, 'XX-HB-2-2025': {'rung': 2, 'flag': 'Is a fee cut rung 4?'}}}, open(f'{t}/t.json', 'w'))
     open(f'{t}/ids', 'w').write('a b c\n')
-    p = run('bill_table.py', 'questions', f'{t}/t.json', '--store', S, '--ids', f'{t}/ids', '--out', f'{t}/q.md')
+    p = run('bill_table.py', 'questions', f'{t}/t.json', '--store', S, '--ids', f'{t}/ids', '--out', f'{t}/q.md', '--state', 'xx')
     md = open(f'{t}/q.md').read()
-    assert 'Is a fee cut rung 4?' in md and '- a:' in md and '- b:' not in md and '- c:' not in md, md
-    assert '1 flagged bill(s), 1 both-sides person(s)' in p.stdout, p.stdout
+    assert 'Is a fee cut rung 4?' in md, md
+    assert [r['person'] for r in op_rows(t)] == ['a'], op_rows(t)
+    assert '1 flagged bill(s)' in p.stdout and '1 one-person case(s)' in p.stdout, p.stdout
 
 
 def code(d, pid, outcome, value=None, basis='record'):
@@ -1456,10 +1472,21 @@ def close_state_measures_whole_sessions_waits_and_refuses_to_replace_hand_work(t
     json.dump({'session_id': 'cccc'}, open(f'{S}/waves/zz-search/out/find-a.result.json', 'w'))
     json.dump({'session_id': 'dddd'}, open(f'{S}/waves/yy-search/out/find-z.result.json', 'w'))
     step = 100 + 0.1 * 1000 + 5 * 10  # one made-up step, in weighted units
-    args = ['--profile', P, '--state', 'zz', '--projects', f'{t}/proj']
+    # Final review I6: never the real scorecard. I7: the row's one_person, proposal_ids and question-file counts.
+    UTC = {'TZ': 'UTC'}   # the case rows' days are local days: pin the zone so the window is 1 Jan wherever this runs
+    args = ['--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', f'{t}/scorecard.tsv', '--local-root', f'{t}/local']
+    open(f'{S}/one-person-cases.tsv', 'w').write('date\tperson\tunit\tcause\tfindings\tside_a\tside_b\tfrom\n' + ''.join(
+        f'{d}\t{p}\t{u}\tcoders-disagree\tf\t5|a\t3|b\tx\n' for d, p, u in
+        [('2026-01-01', 'a', 'zz'), ('2026-01-01', 'b', 'zz'), ('2025-12-31', 'c', 'zz'), ('2026-01-01', 'd', 'yy')]))  # 2 in zz's window
+    os.makedirs(f'{t}/local/proposals'); os.makedirs(f'{S}/zz/desk')
+    at = lambda h, m: datetime.datetime(2026, 1, 1, h, m, tzinfo=datetime.timezone.utc).timestamp()
+    for path, when in [(f'{t}/local/proposals/p-in.md', at(1, 40)), (f'{t}/local/proposals/p-out.md', at(5, 0)), (f'{S}/zz/desk/QUESTION-1.md', at(2, 30)), (f'{S}/zz/desk/QUESTION-0.md', at(0, 30))]:
+        open(path, 'w').write('x\n'); os.utime(path, (when, when))
     run('close_state.py', *args, '--session', A, '--leg', 'A')
     assert json.load(open(f'{S}/zz/usage-A.json'))['main_units'] == 3 * step and not os.path.exists(f'{S}/search-effect-zz.json')
-    run('close_state.py', *args, '--session', A, '--session', B)
+    run('close_state.py', *args, '--session', A, '--session', B, env=UTC)
+    row = dict(zip(*[l.split('\t') for l in open(f'{t}/scorecard.tsv').read().splitlines()[:2]]))
+    assert (row['one_person'], row['proposal_ids'], row['questions']) == ('2', 'p-in', '2'), ('2 zz cases dated in the window; p-in only; 1 AskUserQuestion + 1 question file in the window', row)
     u = json.load(open(f'{S}/zz/usage-zz.json'))
     assert u['main_units'] == 6 * step and u['total_units'] == 7 * step and u['people'] == 4, 'both sessions, this state\'s wave only'
     assert list(u['waves']) == ['zz-search'] and u['waves']['zz-search']['agents'] == 1, u['waves']
@@ -1468,19 +1495,40 @@ def close_state_measures_whole_sessions_waits_and_refuses_to_replace_hand_work(t
     md = open(f'{S}/zz/MEASURES.md').read()
     assert f'{7 * step / 4:,.0f}' in md and 'Carry on?' in md and 'made-up-topic' in md and '| Gate runs | __' in md, md[:400]
     assert os.path.exists(f'{S}/zz/HANDOVER-B-skeleton.md')
-    run('close_state.py', *args, '--session', A, '--session', B)  # its own page may be written again
+    run('close_state.py', *args, '--session', A, '--session', B, env=UTC)  # its own page may be written again
     # Ohio 2026-11-16: the desk's second run wiped the rows the leg had filled in. A filled row survives a re-run.
     page = open(f'{S}/zz/MEASURES.md').read(); gate_row = next(l for l in page.split('\n') if l.startswith('| Gate runs |'))
     assert '__' in gate_row, gate_row
     open(f'{S}/zz/MEASURES.md', 'w').write(page.replace(gate_row, '| Gate runs | 3 (30, 18, 0) |'))
-    run('close_state.py', *args, '--session', A, '--session', B)
+    run('close_state.py', *args, '--session', A, '--session', B, env=UTC)
     again = open(f'{S}/zz/MEASURES.md').read()
     assert '| Gate runs | 3 (30, 18, 0) |' in again and '| Runner stops | __' in again, 'a filled row is kept; an unfilled one is still asked for'
     open(f'{S}/zz/MEASURES.md', 'w').write('# written by hand\n')
-    r = run('close_state.py', *args, '--session', A, '--session', B, ok=False)
+    r = run('close_state.py', *args, '--session', A, '--session', B, ok=False, env=UTC)
     assert r.returncode != 0 and open(f'{S}/zz/MEASURES.md').read() == '# written by hand\n', 'a hand-written page is never replaced'
     assert run('close_state.py', *args, '--session', f'{t}/proj/main/none.jsonl', ok=False).returncode != 0
 
+
+
+@check
+def close_state_counts_one_person_rows_by_the_local_day(t):
+    """one_person.py dates a case row with the LOCAL day (date.today()). An evening session in New York runs past UTC
+    midnight, so its window must be read as local days too: rows dated 2026-01-01 (before local midnight) count,
+    the row dated 2026-01-02 (after it) does not. Read as UTC days the window is 2026-01-02 and the count is wrong."""
+    P = profile(t); S = f'{t}/research/stage5'
+    os.makedirs(f'{S}/batches'); os.makedirs(f'{S}/waves/zz-search/out')
+    open(f'{S}/batches/zz-ids.txt', 'w').write('a\nb\n')
+    T = lambda d, h, m: f'2026-01-{d:02d}T{h:02d}:{m:02d}:00.000Z'
+    A = f'{t}/proj/main/aaaa.jsonl'
+    transcript(A, [('say', T(2, 0, 30), 'go'), ('step', T(2, 1, 0), 0), ('step', T(2, 2, 0), 0)])  # 19:30-21:00 New York, 1 Jan
+    transcript(f'{t}/proj/agents/cccc.jsonl', [('say', T(2, 0, 40), 'search'), ('step', T(2, 0, 41), 0)])
+    json.dump({'session_id': 'cccc'}, open(f'{S}/waves/zz-search/out/find-a.result.json', 'w'))
+    open(f'{S}/one-person-cases.tsv', 'w').write('date\tperson\tunit\tcause\tfindings\tside_a\tside_b\tfrom\n' + ''.join(
+        f'{d}\t{p}\tzz\tcoders-disagree\tf\t5|a\t3|b\tx\n' for d, p in [('2026-01-01', 'a'), ('2026-01-01', 'b'), ('2026-01-02', 'c')]))
+    run('close_state.py', '--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', f'{t}/scorecard.tsv',
+        '--local-root', f'{t}/local', '--session', A, env={'TZ': 'America/New_York'})
+    row = dict(zip(*[l.split('\t') for l in open(f'{t}/scorecard.tsv').read().splitlines()[:2]]))
+    assert row['one_person'] == '2', ('the two rows dated 1 Jan (local) count; the 2 Jan row does not', row)
 
 
 @check
@@ -3639,12 +3687,18 @@ def stage5_init_builds_the_coder_sheet_from_the_store_and_writes_notes_once(t):
         assert 'would' in si.coder_rulings(S, 'tp', True) and not ran and not os.path.exists(f'{S}/coder-notes.md'), '--print writes and runs nothing'
         si.coder_rulings(S, 'tp', False)
         assert len(ran) == 1 and isinstance(ran[0], list) and S in ran[0] and ran[0][ran[0].index('--coder-sheet') + 1] == S and ran[0][-1] == 'tp', ran
+        import shutil
+        assert ran[0][0] == shutil.which('npm') and os.path.isabs(ran[0][0]), ('npm is resolved with shutil.which (npm.cmd on Windows)', ran[0][0])
         assert 'notes and bill readings' in open(f'{S}/coder-notes.md').read()
         open(f'{S}/coder-notes.md', 'w').write('mine\n'); si.coder_rulings(S, 'tp', False)
         assert open(f'{S}/coder-notes.md').read() == 'mine\n', 'never over the runner\'s notes'
         fake.rc = 1
         try: si.coder_rulings(S, 'tp', False); raise AssertionError('a failed build must stop the set-up')
         except SystemExit as e: assert 'refused' in str(e), e
+        fake.rc = 0; real_which = si.shutil.which; si.shutil.which = lambda name: None
+        try: si.coder_rulings(S, 'tp', False); raise AssertionError('no npm on PATH must stop the set-up')
+        except SystemExit as e: assert 'npm not found' in str(e), e
+        finally: si.shutil.which = real_which
     finally: si.subprocess.run = real
 
 
@@ -3759,6 +3813,20 @@ def scorecard_writes_header_once_and_appends(t):
 
 
 @check
+def scorecard_and_close_state_refuse_the_default_scorecard_in_a_check_run(t):
+    """Final review I6: under STAGE5_TEST=1 (set for this whole run) scorecard.py without --out and close_state.py leg B
+    without --scorecard-out exit 2 and write nothing. HOME points into the check's folder, so a broken refusal would
+    write there, never to the real scorecard."""
+    os.makedirs(t); open(f'{t}/s.jsonl', 'w').write('')
+    home = {'HOME': t}; default = f'{t}/Documents/GitHub/.planning/research/scorecard.tsv'
+    p = run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--session', f'{t}/s.jsonl', ok=False, env=home)
+    assert p.returncode == 2 and 'STAGE5_TEST' in p.stderr and not os.path.exists(default), (p.returncode, p.stderr)
+    P = profile(t)
+    p = run('close_state.py', '--profile', P, '--state', 'zz', '--session', f'{t}/s.jsonl', ok=False, env=home)
+    assert p.returncode == 2 and 'STAGE5_TEST' in p.stderr and not os.path.exists(default), (p.returncode, p.stderr)
+
+
+@check
 def scorecard_leaves_unknown_counts_empty(t):
     """A count nobody gave is an empty cell, never 0 (a 0 would read as a measured zero)."""
     os.makedirs(t); fake_session(f'{t}/s.jsonl'); out = f'{t}/sc.tsv'
@@ -3795,6 +3863,277 @@ def scorecard_out_flag_without_value_is_refused(t):
     assert p.returncode == 2 and '--scorecard-out' in (p.stderr + p.stdout), (p.returncode, p.stderr)
 
 
+OP_HEAD = 'date\tperson\tunit\tcause\tfindings\tside_a\tside_b\tfrom'
+
+
+def op_add(S, pid, cause, unit='xx', a='5|a reason', b='0|b reason', src='test', ok=True):
+    return run('one_person.py', 'add', '--stage5', S, '--person', pid, '--unit', unit, '--cause', cause, '--findings', f'{pid}1,{pid}2',
+               '--sides', a, b, '--from', src, ok=ok)
+
+
+def op_rows(S): return [dict(zip(OP_HEAD.split('\t'), l.split('\t'))) for l in open(f'{S}/one-person-cases.tsv').read().splitlines()[1:]]
+
+
+@check
+def one_person_add_appends_a_row(t):
+    """`add` writes the header once and appends one row per case: person id, unit, cause, finding ids, both sides and the
+    tool. The same case added again is not a second row (a dry run re-run must not double a group), and a person given
+    as a name (anything with a space) or a side with no `|` is refused (exit 2) with nothing written."""
+    os.makedirs(t)
+    op_add(t, 'p1', 'two-sided', a='5|Yes on a ban\tand more', b='2|Yes on carry')
+    op_add(t, 'p2', 'two-sided')
+    op_add(t, 'p1', 'two-sided', a='5|Yes on a ban\tand more', b='2|Yes on carry')   # the same case again
+    L = open(f'{t}/one-person-cases.tsv').read().splitlines()
+    assert L[0] == OP_HEAD and len(L) == 3, L
+    r = op_rows(t)[0]
+    assert re.fullmatch(r'\d{4}-\d\d-\d\d', r['date']) and (r['person'], r['unit'], r['cause'], r['findings'], r['from']) == ('p1', 'xx', 'two-sided', 'p11,p12', 'test'), r
+    assert r['side_a'] == '5|Yes on a ban and more' and r['side_b'] == '2|Yes on carry', r
+    for bad in (dict(pid='Ann Able'), dict(pid='p3', a='no bar here')):
+        p = op_add(t, bad.get('pid', 'p3'), 'two-sided', a=bad.get('a', '5|x'), ok=False)
+        assert p.returncode == 2, (bad, p.returncode, p.stderr)
+    assert len(open(f'{t}/one-person-cases.tsv').read().splitlines()) == 3
+
+
+@check
+def one_person_group_orders_largest_first(t):
+    """`group` writes one-person-cases.md with one section per cause, largest group first, each listing its rows.
+    The causes are named so that neither the order they were added nor their names sort them by size."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    for pid in ('a1',): op_add(t, pid, 'alpha')
+    for pid in ('b1', 'b2', 'b3'): op_add(t, pid, 'zeta')
+    for pid in ('c1', 'c2'): op_add(t, pid, 'mid')
+    run('one_person.py', 'group', '--stage5', t, '--local-root', f'{t}/local', '--repo-root', f'{t}/repo')
+    md = open(f'{t}/one-person-cases.md').read()
+    heads = re.findall(r'^## (\S+) \((\d+) people\)', md, re.M)
+    assert heads == [('zeta', '3'), ('mid', '2'), ('alpha', '1')], heads
+    assert md.index('b3') < md.index('c1') < md.index('a1'), md
+
+
+@check
+def one_person_group_prints_a_propose_command_only_at_three_or_more(t):
+    """A group of 3+ with no proposal yet gets the whole `npm run rulings -- propose` command, with the id, topic, cause,
+    count and two example rows filled in and placeholders for what the session must write. A group of 2 gets none, and
+    neither does a group whose proposal file (id `one-person.<topic>.<cause>`) is already open in the local root.
+    `group` never writes a proposal itself."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    for pid in ('b1', 'b2', 'b3'): op_add(t, pid, 'big', a='5|fresh code', b='3|saved code')
+    for pid in ('c1', 'c2'): op_add(t, pid, 'middle')
+    G = lambda: run('one_person.py', 'group', '--stage5', t, '--local-root', f'{t}/local', '--repo-root', f'{t}/repo').stdout
+    out = G()
+    cmds = [l for l in out.splitlines() if l.startswith('npm run rulings -- propose')]
+    assert len(cmds) == 1, out
+    a = shlex.split(cmds[0])
+    val = lambda k: a[a.index(k) + 1]
+    assert val('--id') == 'one-person.tp.big' and val('--topic') == 'tp' and val('--kind') == 'coding', a
+    assert val('--names-people') == 'true' and val('--names-instruments') == 'true', ('propose needs both (final review I4)', a)
+    q = val('--question')
+    assert 'big' in q and '3 ' in q and 'b1' in q and 'b2' in q and 'b3' not in q and 'fresh code' in q, q
+    for k in ('--reading', '--recommend', '--cost', '--searched', '--nearest'): assert val(k).startswith('<SESSION WRITES'), (k, a)
+    assert not os.path.exists(f'{t}/local/proposals'), 'group wrote a proposal'
+    os.makedirs(f'{t}/local/proposals')
+    open(f'{t}/local/proposals/one-person.tp.big.md', 'w').write('---\nid: one-person.tp.big\nstatus: proposed\n---\n- **Question:** x\n')
+    out = G()
+    assert 'npm run rulings -- propose' not in out and 'one-person.tp.big' in out and 'open' in out, out
+
+
+def op_ruling(t, cause, status, extra=''):
+    os.makedirs(f'{t}/local', exist_ok=True)
+    open(f'{t}/local/one-person.tp.{cause}.md', 'w').write(f'---\nid: one-person.tp.{cause}\nstatus: {status}\n{extra}---\n- **Question:** x\n')
+
+
+@check
+def one_person_recode_writes_only_that_causes_ids(t):
+    """`recode` writes the person ids of one cause, once each, and nobody from another cause, and releases them in
+    one-person-released.tsv; only when the group's ruling is active. Not active (no file, waiting, proposed): exit 2,
+    no ids file, nothing released. The cases stay in the TSV."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    for pid, cause in (('a1', 'x'), ('b1', 'y'), ('a2', 'x'), ('a1', 'x')): op_add(t, pid, cause, a=f'5|{pid}{cause}{len(pid)}')
+    op_add(t, 'a1', 'x', a='4|another finding')   # a second case for the same person
+    R = lambda: run('one_person.py', 'recode', '--stage5', t, '--cause', 'x', '--out', f'{t}/ids.txt', '--local-root', f'{t}/local', '--repo-root', f'{t}/repo', ok=False)
+    for status in (None, 'proposed', 'waiting'):
+        if status: op_ruling(t, 'x', status, 'takes_effect_with: rev-9\n' if status == 'waiting' else '')
+        p = R()
+        assert p.returncode == 2 and not os.path.exists(f'{t}/ids.txt') and not os.path.exists(f'{t}/one-person-released.tsv'), (status, p.returncode, p.stderr)
+    op_ruling(t, 'x', 'active')
+    # Final review I1: active is not enough; the coder sheet must carry the ruling's id, or the re-code runs without it.
+    for sheet in (None, '<!-- generated -->\n## Topic rulings (generated) {all}\n- [one-person.tp.y] other\n'):
+        if sheet: open(f'{t}/coder-rulings.md', 'w').write(sheet)
+        p = R()
+        assert p.returncode == 2 and 'does not carry [one-person.tp.x]' in p.stderr and not os.path.exists(f'{t}/ids.txt') \
+            and not os.path.exists(f'{t}/one-person-released.tsv'), (sheet, p.returncode, p.stderr)
+    open(f'{t}/coder-rulings.md', 'a').write('- [one-person.tp.x] the group ruling\n')
+    assert R().returncode == 0
+    assert open(f'{t}/ids.txt').read().split() == ['a1', 'a2'], open(f'{t}/ids.txt').read()
+    rel = [l.split('\t') for l in open(f'{t}/one-person-released.tsv').read().splitlines()]
+    assert rel[0] == ['date', 'person', 'cause', 'ruling', 'rows'] and [r[1:] for r in rel[1:]] == [['a1', 'x', 'one-person.tp.x', '4'], ['a2', 'x', 'one-person.tp.x', '4']], rel
+    assert R().returncode == 0 and len(open(f'{t}/one-person-released.tsv').read().splitlines()) == 3, 'a second recode releases no one twice'
+    assert len(op_rows(t)) == 4, 'the cases stay in the TSV'
+
+
+@check
+def one_person_group_counts_people_not_rows(t):
+    """Three rows of one person are one person: no propose command, heading "(1 people)", one row shown (the newest).
+    A group of three people whose examples must be two different people."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    for i in range(3): op_add(t, 'a1', 'same', a=f'5|case {i}')
+    G = lambda: run('one_person.py', 'group', '--stage5', t, '--local-root', f'{t}/local', '--repo-root', f'{t}/repo').stdout
+    out = G()
+    md = open(f'{t}/one-person-cases.md').read()
+    assert 'npm run rulings -- propose' not in out, out
+    assert '## same (1 people)' in md and md.count('| a1 |') == 1 and '5/case 2' in md, md
+    for pid in ('a2', 'a3'): op_add(t, pid, 'same')
+    a = shlex.split([l for l in G().splitlines() if l.startswith('npm run rulings -- propose')][0])
+    q = a[a.index('--question') + 1]
+    assert q.startswith('3 people') and q.count('a1 (') == 1 and 'a2 (' in q, q
+
+
+@check
+def one_person_group_names_each_proposal_state(t):
+    """active -> recode; waiting -> accepted, waits for its revision, do not re-code; refused -> refused. No command."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    for cause in ('ca', 'cw', 'cr'):
+        for pid in ('p1', 'p2', 'p3'): op_add(t, pid, cause)
+    op_ruling(t, 'ca', 'active'); op_ruling(t, 'cw', 'waiting', 'takes_effect_with: rev-9\n'); op_ruling(t, 'cr', 'refused')
+    out = run('one_person.py', 'group', '--stage5', t, '--local-root', f'{t}/local', '--repo-root', f'{t}/repo').stdout
+    line = lambda c: [l for l in out.splitlines() if l.startswith(f'{c}:')][0]
+    assert 'npm run rulings -- propose' not in out, out
+    assert 'is active' in line('ca') and 'recode' in line('ca'), line('ca')
+    assert 'accepted, waits for rev-9; do not re-code yet' in line('cw') and 'recode' not in line('cw'), line('cw')
+    assert 'was refused' in line('cr') and 'a new proposal needs a new cause key' in line('cr') and 'recode' not in line('cr'), line('cr')
+
+
+@check
+def one_person_refuses_a_row_with_the_wrong_number_of_columns(t):
+    """group and recode refuse a TSV row that does not have 8 columns, naming its line (exit 2)."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    op_add(t, 'a1', 'x')
+    open(f'{t}/one-person-cases.tsv', 'a').write('2026-12-11\ta2\txx\tx\n')
+    for args in (('group',), ('recode', '--cause', 'x', '--out', f'{t}/ids.txt')):
+        p = run('one_person.py', *args, '--stage5', t, '--local-root', f'{t}/local', '--repo-root', f'{t}/repo', ok=False)
+        assert p.returncode == 2 and 'line 3' in p.stderr and '4 columns' in p.stderr, (args, p.returncode, p.stderr)
+
+
+OP_FIX = os.path.join(TOOLS, 'fixtures', 'one-person-holds')
+
+
+@check
+def one_person_holds_match_the_shared_fixture(t):
+    """The hold rule in Python (one_person.py held, read by run_recipe.py and write-batch.sh) is the rule in
+    lib/stage5OnePerson.ts: the same fixture, checked by onePersonHold.test.ts too. Only seat causes hold
+    (summary-checkers-disagree does not); an unknown cause holds, with a warning; a release holds no case dated on or
+    before it, and a newer case holds again."""
+    want = json.load(open(f'{OP_FIX}/expected.json'))
+    p = run('one_person.py', 'held', '--stage5', OP_FIX)
+    got = {l.split('\t')[0]: l.split('\t')[1].split(',') for l in p.stdout.splitlines() if l.strip()}
+    assert got == want['held'], got
+    for c in want['warn_causes']: assert c in p.stderr and 'warning' in p.stderr.lower(), p.stderr
+
+
+@check
+def one_person_hold_keeps_a_held_person_out_of_the_write(t):
+    """A held person who already has a code file (a fresh-vs-saved-code re-test) is not in pids.txt (run_recipe.py
+    write_pids) and is in skip-ids.txt, which write-batch.sh passes to the writer (a stub npx: no writer runs)."""
+    S, B = f'{t}/stage5', f'{t}/stage5/write/xx-01'
+    os.makedirs(f'{S}/codes'); os.makedirs(B)
+    for pid in ('a', 'b', 'c'): json.dump({'politician_id': pid}, open(f'{S}/codes/{pid}.json', 'w'))
+    open(f'{S}/roster.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\n' + ''.join(f'{p}\t{p.upper()}\tstate\txx\n' for p in 'abc'))
+    open(f'{S}/one-person-cases.tsv', 'w').write(OP_HEAD + '\n' + '2026-12-11\ta\txx\tfresh-vs-saved-code\tf\t5|x\t3|y\tretest\n'
+                                              + '2026-12-11\tc\txx\tsummary-checkers-disagree\tf\tpass|x\tfail|y\tsummary-write\n')
+    sys.path.insert(0, TOOLS)
+    import importlib; rr = importlib.import_module('run_recipe')
+    rr.write_pids({'codes': f'{S}/codes', 'roster': f'{S}/roster.tsv', 'level': 'state', 'state': 'xx', 'stage5': S}, B)
+    assert open(f'{B}/pids.txt').read().split() == ['b', 'c'], open(f'{B}/pids.txt').read()
+    bin_ = f'{t}/bin'; os.makedirs(bin_); open(f'{bin_}/npx', 'w').write('#!/bin/sh\nexit 0\n'); os.chmod(f'{bin_}/npx', 0o755)
+    p = subprocess.run(['zsh', os.path.join(TOOLS, 'write-batch.sh'), S, B, 'tp', 'state:xx', '0'], capture_output=True, text=True,
+                       env={**os.environ, 'PATH': f'{bin_}:{os.environ["PATH"]}'})
+    assert p.returncode == 0, p.stderr
+    assert open(f'{B}/skip-ids.txt').read().split() == ['a'], open(f'{B}/skip-ids.txt').read()
+    assert open(f'{B}/pids-write.txt').read().split() == ['b', 'c'], open(f'{B}/pids-write.txt').read()
+    open(f'{S}/one-person-cases.tsv', 'a').write('2026-12-11\tb\txx\n')   # malformed: the write must not run
+    p = subprocess.run(['zsh', os.path.join(TOOLS, 'write-batch.sh'), S, B, 'tp', 'state:xx', '0'], capture_output=True, text=True,
+                       env={**os.environ, 'PATH': f'{bin_}:{os.environ["PATH"]}'})
+    assert p.returncode != 0 and 'one-person' in p.stderr, (p.returncode, p.stderr)
+
+
+@check
+def one_person_group_min_asks_for_a_smaller_group(t):
+    """`group --min 1` prints the propose command for a group of one person; the default (3) does not."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    op_add(t, 'a1', 'lonely')
+    G = lambda *x: run('one_person.py', 'group', '--stage5', t, '--local-root', f'{t}/local', '--repo-root', f'{t}/repo', *x).stdout
+    assert 'npm run rulings -- propose' not in G()
+    out = G('--min', '1')
+    assert 'npm run rulings -- propose --id one-person.tp.lonely' in out, out
+
+
+@check
+def one_person_recode_refuses_a_malformed_release_file(t):
+    """recode checks every row of one-person-released.tsv has 5 columns and a whole-number rows cell before appending
+    (exit 2, nothing written); an old 4-column file (released by date) is refused with its own message."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    op_add(t, 'a1', 'x'); op_ruling(t, 'x', 'active'); open(f'{t}/coder-rulings.md', 'w').write('- [one-person.tp.x] r\n')
+    H = 'date\tperson\tcause\truling\trows\n'
+    for rel, want in ((H + '2026-12-11\ta9\tx\n', 'line 2'), (H + '2026-12-11\ta9\tx\tone-person.tp.x\tmany\n', 'not a whole number'),
+                      ('date\tperson\tcause\truling\n2026-12-11\ta9\tx\tone-person.tp.x\n', 'old release file')):
+        open(f'{t}/one-person-released.tsv', 'w').write(rel)
+        p = run('one_person.py', 'recode', '--stage5', t, '--cause', 'x', '--out', f'{t}/ids.txt', '--local-root', f'{t}/local', '--repo-root', f'{t}/repo', ok=False)
+        assert p.returncode == 2 and want in p.stderr and not os.path.exists(f'{t}/ids.txt'), (want, p.returncode, p.stderr)
+        assert open(f'{t}/one-person-released.tsv').read() == rel
+        assert run('one_person.py', 'held', '--stage5', t, ok=False).returncode == 2, 'held refuses the same file'
+
+
+@check
+def one_person_release_is_by_row_position_and_add_after_it_holds_again(t):
+    """Final review I2: a release records the case rows at that moment; a row after it holds again, even dated the
+    same day. `add` drops a repeat only among the rows after the latest release of that person and cause, so the same
+    case found again after a release is a new row and holds; bill_table.py questions (keep_released) never re-adds a
+    released person for the same findings."""
+    os.makedirs(t); json.dump({'topic_key': 'tp'}, open(f'{t}/topic-profile.json', 'w'))
+    op_add(t, 'a1', 'x'); op_add(t, 'b1', 'x'); op_ruling(t, 'x', 'active'); open(f'{t}/coder-rulings.md', 'w').write('- [one-person.tp.x] r\n')
+    held = lambda: run('one_person.py', 'held', '--stage5', t).stdout.split()
+    assert held() == ['a1', 'x', 'b1', 'x'], held()
+    run('one_person.py', 'recode', '--stage5', t, '--cause', 'x', '--out', f'{t}/ids.txt', '--local-root', f'{t}/local', '--repo-root', f'{t}/repo')
+    assert held() == [], held()
+    op_add(t, 'a1', 'x')   # the same case again, the same day, after the release: a new row that holds again
+    assert len(op_rows(t)) == 3 and held() == ['a1', 'x'], (op_rows(t), held())
+    op_add(t, 'a1', 'x')   # and once held, a repeat is dropped again
+    assert len(op_rows(t)) == 3, op_rows(t)
+    sys.path.insert(0, TOOLS)
+    import importlib; op = importlib.import_module('one_person'); importlib.reload(op)
+    sys.path.remove(TOOLS)
+    assert op.add(t, 'b1', 'xx', 'x', ['b12', 'b11'], '5|b', '0|b', 'bill_table', keep_released=True) is False, 'released, same findings: not re-added'
+    assert op.add(t, 'b1', 'xx', 'x', ['b13'], '5|b', '0|b', 'bill_table', keep_released=True) is True, 'new findings: a new case'
+    assert held() == ['a1', 'x', 'b1', 'x'], held()
+
+
+@check
+def bill_table_questions_lists_two_sided_people_as_cases_not_questions(t):
+    """A person with Yes acts on both sides of the middle rung is a one-person case (spec 6.4): a row in
+    <stage5>/one-person-cases.tsv (cause yes-both-sides-of-middle, the state as unit, both sides' acts), and not a
+    question in the --out file. A flagged bill is still a question there."""
+    S = store(t, {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'sponsor', 'none')],
+                  'c': [('XX-HB-1-2025', 'yea', 'none')]},
+              {'XX-HB-1-2025': 'x', 'XX-HB-2-2025': 'y'})
+    os.makedirs(f'{t}/s5')
+    json.dump({'topic_key': 'tp', 'bills': {'XX-HB-1-2025': {'rung': 4}, 'XX-HB-2-2025': {'rung': 2, 'flag': 'Is a fee cut rung 4?'}}}, open(f'{t}/s5/bill-table-xx.json', 'w'))
+    open(f'{t}/ids', 'w').write('a c\n')
+    p = run('bill_table.py', 'questions', f'{t}/s5/bill-table-xx.json', '--store', S, '--ids', f'{t}/ids', '--out', f'{t}/q.md')
+    md = open(f'{t}/q.md').read()
+    assert 'Is a fee cut rung 4?' in md and '- a:' not in md and 'a: ' not in md, md
+    rows = op_rows(f'{t}/s5')
+    assert [(r['person'], r['unit'], r['cause'], r['from']) for r in rows] == [('a', 'xx', 'yes-both-sides-of-middle', 'bill_table')], rows
+    assert sorted(rows[0]['findings'].split(',')) == ['a0', 'a1'], rows
+    assert 'XX-HB-2-2025 r2 sponsor' in rows[0]['side_a'] and 'XX-HB-1-2025 r4 yea' in rows[0]['side_b'], rows
+    assert '1 flagged bill(s)' in p.stdout and '1 one-person case(s)' in p.stdout, p.stdout
+    # Final review I2: once released (recode under an active ruling on the sheet), a re-run of questions on the same
+    # findings does not add the person again, so they stay released.
+    op_ruling(f'{t}/s5', 'yes-both-sides-of-middle', 'active'); open(f'{t}/s5/coder-rulings.md', 'w').write('- [one-person.tp.yes-both-sides-of-middle] r\n')
+    run('one_person.py', 'recode', '--stage5', f'{t}/s5', '--cause', 'yes-both-sides-of-middle', '--topic', 'tp', '--out', f'{t}/ids.txt',
+        '--local-root', f'{t}/s5/local', '--repo-root', f'{t}/s5/repo')
+    run('bill_table.py', 'questions', f'{t}/s5/bill-table-xx.json', '--store', S, '--ids', f'{t}/ids', '--out', f'{t}/q.md')
+    assert len(op_rows(f'{t}/s5')) == 1 and run('one_person.py', 'held', '--stage5', f'{t}/s5').stdout.strip() == '', op_rows(f'{t}/s5')
+
+
 @check
 def next_step_self_test_passes(t):
     """next_step.py's positive control (a fake topic folder walks every stage; each stage file removed alone must be
@@ -3802,7 +4141,16 @@ def next_step_self_test_passes(t):
     r = run('next_step.py', '--self-test', ok=False)
     assert r.returncode == 0 and 'all checks pass' in r.stdout, r.stdout + r.stderr
 
+@check
+def check_run_left_the_default_scorecard_alone(t):
+    """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
+    from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)
+    assert now == from_, f'this check run created or changed {SCORECARD_DEFAULT} (before {from_[:2]}, after {now[:2]}): a check ran close_state.py or scorecard.py without --scorecard-out / --out'
+
+
 fails = 0
+GUARD = 'check_run_left_the_default_scorecard_alone'
+CHECKS = [f for f in CHECKS if not ONLY or ONLY in f.__name__ or f.__name__ == GUARD]
 with tempfile.TemporaryDirectory() as root:
     for i, f in enumerate(CHECKS):
         try:
