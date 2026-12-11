@@ -112,7 +112,7 @@ describe('OCR gives the pinned text on this machine (2025-10-14, pages 1, 3 and 
   const scan = new URL('./__fixtures__/scans/2025-10-14.pdf', import.meta.url);
   const pinned = readFileSync(new URL('./__fixtures__/ocr/2025-10-14-pages-1-3-4.txt', import.meta.url), 'utf8');
 
-  it('the job forces plain SIMD, the build whose results the WebAssembly spec fixes on every CPU', () => {
+  it('the job names one wasm build (simd-lstm) instead of letting tesseract.js detect one per machine', () => {
     expect(OCR_CORE_BUILD).toBe('simd-lstm');
   });
 
