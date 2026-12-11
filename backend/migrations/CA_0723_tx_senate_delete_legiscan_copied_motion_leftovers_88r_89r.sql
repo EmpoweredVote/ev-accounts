@@ -1,6 +1,8 @@
 -- CA_0723_tx_senate_delete_legiscan_copied_motion_leftovers_88r_89r.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 4,
 -- worker C1: 9x TX wrong-bill leftovers — the 46 groups run 3 left undecided).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=1542; gates passed) under Chris's blanket yes (follow-ups run 4).
+-- Re-run deletes 0. IO (pg_stat_statements, this file's statements, dry runs and apply together): ~70 MB read. DB size unchanged.
 --
 -- =============================================================================
 -- CA_0723: TX Senate — delete the 1,542 stored LegiScan member votes of 63 roll calls that re-add another stored roll call of
