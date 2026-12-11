@@ -128,6 +128,29 @@ One plain question per ruling, each with a recommendation. Never a batch of opti
 > Reading A: it is a separate subject, so the vote cannot seat. Reading B: it is part of the same subject.
 > **Recommend A**, because … . Cost: 6 rows stay blank.
 
-Ask, then wait. Record the answer, the date and the runner's name in the stage file's "Rulings" section. If it
-generalises beyond this topic, propose a line for RULINGS.md in the next PR; if it does not, it goes in the topic's
-Season annex.
+**Look up before you ask.** Run `npm run rulings --prefix backend -- find "<the question in plain words>" --topic <topic> --stage <stage> --kind <kind>`.
+If a ruling settles it, apply it and cite its id in your output. Do not ask.
+
+If none does, write the question down as a proposal, then ask:
+
+```
+npm run rulings --prefix backend -- propose --id <short-id> --question "…" --kind <kind> --topic <topic|all> \
+  --quote "…" --reading "A: …" --reading "B: …" --recommend "…" --cost "…" \
+  --searched "<the find you ran>" --nearest "<id>:<why it does not settle this>" --names-people <true|false>
+```
+
+Give `--nearest none` only when the search found nothing close. A proposal without `--searched` is refused. A proposal
+never seats or blanks anyone until its status is `active`.
+
+Ask, then wait. Record Chris's answer with the tool, never by editing `RULINGS.md`:
+
+```
+npm run rulings --prefix backend -- answer <id> --accept|--refuse|--already <ruling-id> \
+  --by "Chris Andrews" --words "<his words>" --section <section> [--roles drafter,coder --coder-line "…"] [--takes-effect-with <revision>]
+```
+
+`--by` is exactly `Chris Andrews` or `Chris Cantrell`. `--already <ruling-id>` closes the proposal without a new
+ruling when Chris says it was already ruled. A second answer to the same id is refused. After an accept, run
+`npm run rulings --prefix backend -- build` and commit the new ruling file and `RULINGS.md` in the same PR. A
+proposal that names a person stays in the local root and is never committed. Also note the answer in the stage
+file's "Rulings" section. `npm run rulings --prefix backend -- open` lists what still waits on Chris.

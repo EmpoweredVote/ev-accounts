@@ -115,6 +115,8 @@ second run OK, the voter-answer dispositions the gate printed, rollback confirme
 ### 7. Apply and record
 Apply the file once. Read back the new revision id and write it into the file header ("APPLIED …"), the annex, the
 README row, `stage4/README.md` and the PR. Push the update to the PR.
+Then switch on the rulings that waited for this revision: `npm run rulings --prefix backend -- activate --revision <id>`,
+then `npm run rulings --prefix backend -- build`, and commit the changed ruling files and `RULINGS.md` to the PR.
 
 ### 8. Merge and confirm the slot
 🛑 **Yes #3: merge.** Mark the PR ready and merge on the runner's yes. Then
