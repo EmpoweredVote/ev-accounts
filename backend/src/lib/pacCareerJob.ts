@@ -5,7 +5,7 @@
  * Disk IO (ev-cto decision 0038): nothing here reads transparent_motivations.contributions or any other big
  * table. The heavy reading — FEC's daily e-filing zips (up to ~1 GB on a deadline day) and committee master
  * files — happens in this process, streamed; the database receives a few hundred rows a night. The verdict
- * rebuild reads fec_pac_gifts (~60–80 MB at full size) and runs only when something changed.
+ * rebuild reads fec_pac_gifts in batches of people (computeAllCareers) and runs only when something changed.
  *
  *   nightly (end of ev-jobs-fec-burst): syncLinkedIds -> ccl (current cycle) -> daily e-filing zips ->
  *                                        committee codes -> rebuild verdicts if anything changed
@@ -436,8 +436,19 @@ export async function refreshTotals(opts: { maxIds: number; staleDays: number })
 // Verdicts
 // ---------------------------------------------------------------------------------------------------------------
 
-/** Reads everything the verdicts need, once, and computes every person. Reads ~60–80 MB at full size. */
-export async function computeAllCareers(db: Queryable = pool): Promise<CareerResult[]> {
+/**
+ * People per batch in computeAllCareers. Each batch holds only its own people's reports and gifts in memory.
+ * Measured 2026-12-11 on 1,650 people and 956k gift rows: reading every gift at once peaked at 368 MB of heap and
+ * crashed both Render crons (starter plan, ~256 MB heap) on every run from 2026-11-21. Lower it if gifts grow.
+ */
+export const CAREER_BATCH = 100;
+
+/**
+ * Computes every person's verdict. The small tables (ids, totals, committees, committee codes) are read once; the
+ * reports and gifts are read per batch of CAREER_BATCH people, by committee id (both primary keys lead with
+ * committee_id), so the whole run reads each row once and never holds all 956k gifts.
+ */
+export async function computeAllCareers(db: Queryable = pool, batchSize = CAREER_BATCH): Promise<CareerResult[]> {
   const ids = (await db.query<{ politician_id: string; id: string; status: 'confirmed' | 'needs_review'; fetched: boolean }>(
     `SELECT politician_id, fec_candidate_id AS id, status, totals_fetched_at IS NOT NULL AS fetched
        FROM ${TM}.fec_candidate_ids WHERE status <> 'rejected'`)).rows;
@@ -451,10 +462,6 @@ export async function computeAllCareers(db: Queryable = pool): Promise<CareerRes
         AND t.cycle ~ '^[0-9]{4}$'`)).rows;
   const committees = (await db.query<{ id: string; cycle: number; committee_id: string }>(
     `SELECT fec_candidate_id AS id, cycle, committee_id FROM ${TM}.fec_candidate_committees`)).rows;
-  const reports = (await db.query<{ committee_id: string; report_key: string; cycle: number; source: 'efiling' | 'api'; i11: string; i20: string }>(
-    `SELECT committee_id, report_key, cycle, source, line11c_itemized AS i11, line20c_itemized AS i20 FROM ${TM}.fec_pac_reports`)).rows;
-  const gifts = (await db.query<{ committee_id: string; report_key: string; giver_key: string; giver_id: string | null; giver_name: string | null; received: string; refunded: string }>(
-    `SELECT committee_id, report_key, giver_key, giver_id, giver_name, received, refunded FROM ${TM}.fec_pac_gifts`)).rows;
   const kindRows = (await db.query<{ committee_id: string; cycle: number; cmte_tp: string | null; cmte_dsgn: string | null; org_tp: string | null }>(
     `SELECT committee_id, cycle, cmte_tp, cmte_dsgn, org_tp FROM ${TM}.fec_committee_kinds`)).rows;
 
@@ -466,25 +473,37 @@ export async function computeAllCareers(db: Queryable = pool): Promise<CareerRes
   const num = (s: string | null) => (s == null ? null : Number(s));
   const totalsById = group(totals, (t) => t.id);
   const cmtesById = group(committees, (c) => c.id);
-  const reportsByCmte = group(reports, (r) => r.committee_id);
-  const giftsByCmte = group(gifts, (g) => g.committee_id);
 
-  const people = group(ids, (r) => r.politician_id);
+  const people = [...group(ids, (r) => r.politician_id)];
   const out: CareerResult[] = [];
-  for (const [pid, rows] of people) {
-    const idInputs: IdInput[] = rows.map((r) => ({ id: r.id, status: r.status, shared: (owners.get(r.id)?.size ?? 0) > 1, totalsFetched: r.fetched }));
-    const myIds = new Set(rows.map((r) => r.id));
-    const tIn: TotalsInput[] = [...myIds].flatMap((id) => (totalsById.get(id) ?? []).map((t) => ({
-      id, cycle: Number(t.cycle), receipts: num(t.receipts), pac: num(t.pac), pacRefunds: num(t.refunds), coverageEnd: t.through })));
-    const cIn = [...myIds].flatMap((id) => (cmtesById.get(id) ?? []).map((c) => ({ id, cycle: Number(c.cycle), committeeId: c.committee_id })));
-    const myCmtes = new Set(cIn.map((c) => c.committeeId));
-    const rIn: ReportInput[] = [...myCmtes].flatMap((c) => (reportsByCmte.get(c) ?? []).map((r) => ({
-      committeeId: c, reportKey: r.report_key, cycle: Number(r.cycle), source: r.source, itemized11c: Number(r.i11), itemized20c: Number(r.i20) })));
-    const gIn: GiftInput[] = [...myCmtes].flatMap((c) => (giftsByCmte.get(c) ?? []).map((g) => ({
-      committeeId: c, reportKey: g.report_key, giverKey: g.giver_key, giverId: g.giver_id, giverName: g.giver_name,
-      received: Number(g.received), refunded: Number(g.refunded) })));
-    const input: PersonInput = { politicianId: pid, ids: idInputs, totals: tIn, committees: cIn, reports: rIn, gifts: gIn };
-    out.push(computeCareer(input, kinds));
+  for (let i = 0; i < people.length; i += batchSize) {
+    const batch = people.slice(i, i + batchSize);
+    const batchCmtes = new Set<string>();
+    for (const [, rows] of batch) for (const r of rows) for (const c of cmtesById.get(r.id) ?? []) batchCmtes.add(c.committee_id);
+    const cmteList = [...batchCmtes];
+    const reports = (await db.query<{ committee_id: string; report_key: string; cycle: number; source: 'efiling' | 'api'; i11: string; i20: string }>(
+      `SELECT committee_id, report_key, cycle, source, line11c_itemized AS i11, line20c_itemized AS i20
+         FROM ${TM}.fec_pac_reports WHERE committee_id = ANY($1::text[])`, [cmteList])).rows;
+    const gifts = (await db.query<{ committee_id: string; report_key: string; giver_key: string; giver_id: string | null; giver_name: string | null; received: string; refunded: string }>(
+      `SELECT committee_id, report_key, giver_key, giver_id, giver_name, received, refunded
+         FROM ${TM}.fec_pac_gifts WHERE committee_id = ANY($1::text[])`, [cmteList])).rows;
+    const reportsByCmte = group(reports, (r) => r.committee_id);
+    const giftsByCmte = group(gifts, (g) => g.committee_id);
+    for (const [pid, rows] of batch) {
+      const idInputs: IdInput[] = rows.map((r) => ({ id: r.id, status: r.status, shared: (owners.get(r.id)?.size ?? 0) > 1, totalsFetched: r.fetched }));
+      const myIds = new Set(rows.map((r) => r.id));
+      const tIn: TotalsInput[] = [...myIds].flatMap((id) => (totalsById.get(id) ?? []).map((t) => ({
+        id, cycle: Number(t.cycle), receipts: num(t.receipts), pac: num(t.pac), pacRefunds: num(t.refunds), coverageEnd: t.through })));
+      const cIn = [...myIds].flatMap((id) => (cmtesById.get(id) ?? []).map((c) => ({ id, cycle: Number(c.cycle), committeeId: c.committee_id })));
+      const myCmtes = new Set(cIn.map((c) => c.committeeId));
+      const rIn: ReportInput[] = [...myCmtes].flatMap((c) => (reportsByCmte.get(c) ?? []).map((r) => ({
+        committeeId: c, reportKey: r.report_key, cycle: Number(r.cycle), source: r.source, itemized11c: Number(r.i11), itemized20c: Number(r.i20) })));
+      const gIn: GiftInput[] = [...myCmtes].flatMap((c) => (giftsByCmte.get(c) ?? []).map((g) => ({
+        committeeId: c, reportKey: g.report_key, giverKey: g.giver_key, giverId: g.giver_id, giverName: g.giver_name,
+        received: Number(g.received), refunded: Number(g.refunded) })));
+      const input: PersonInput = { politicianId: pid, ids: idInputs, totals: tIn, committees: cIn, reports: rIn, gifts: gIn };
+      out.push(computeCareer(input, kinds));
+    }
   }
   return out;
 }
@@ -602,6 +621,7 @@ export async function runPacCareerNightly(): Promise<void> {
   } else {
     console.log('[pac-career] nothing changed — verdicts not rebuilt');
   }
+  await logFinishedRun('pac-career-nightly', { days: days.length, changed, seconds: Math.round((Date.now() - t0) / 1000) });
   console.log(`[pac-career] nightly done in ${Math.round((Date.now() - t0) / 1000)}s`);
 }
 
@@ -613,4 +633,14 @@ export async function runPacCareerWeekly(): Promise<void> {
   const tally = await rebuildCareers();
   console.log(`[pac-career] verdicts: ${JSON.stringify(tally)}`);
   if (r.failed > 0) throw new Error(`${r.failed} FEC totals request(s) failed`);
+  await logFinishedRun('pac-career-weekly', { ids: r.ids, rows: r.rows, failed: r.failed });
+}
+
+/**
+ * The proof of run job-health reads (rule: RENDER_PROOFS). Written LAST, only when the run got to the end: the
+ * tables these jobs fill are written early in the run, so from 2026-11-21 to 2026-12-11 both jobs crashed every
+ * run (out of memory in rebuildCareers) while their early writes told job-health they were fine.
+ */
+async function logFinishedRun(job: 'pac-career-nightly' | 'pac-career-weekly', metrics: Record<string, unknown>): Promise<void> {
+  await pool.query(`INSERT INTO ops.job_run_log (job, ok, metrics) VALUES ($1, true, $2::jsonb)`, [job, JSON.stringify(metrics)]);
 }
