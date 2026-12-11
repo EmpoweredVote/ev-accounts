@@ -8,11 +8,9 @@ order: 6
 scope:
   topics: all
 roles:
-  - coder
+  - desk
 names_instruments: false
 names_people: false
-coder_line: The early check stops the run when "doesn't fit" is more than 1 in 5 of the people with any on-topic evidence, or any single theme holds more than 1 in 10 of them. Cases whose only record is a No vote (`nay-only`) or a gated vote are counted apart and left out of both bars.
-coder_line_hash: 9e72d5ad292f27a8814f892379fb3eba09feb867a9ca82753b8da1fb708d738c
 status: active
 ruled:
   date: 2026-10-22

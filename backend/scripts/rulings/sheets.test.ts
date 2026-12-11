@@ -12,7 +12,7 @@ function mk(id: string, over: Partial<Ruling> = {}): Ruling {
     title: id.toUpperCase(),
     question: `Question ${id}?`,
     kind: 'coding',
-    section: 'coding-rulings',
+    section: 'stage5-topic-coder-rulings',
     order: 1,
     scope: { topics: 'all' },
     roles: ['coder'],
@@ -46,7 +46,7 @@ describe('annexGaps', () => {
 describe('coderSheet', () => {
   it('coder sheet puts a state-scoped ruling under {state:xx}', () => {
     const out = coderSheet(
-      [mk('a'), mk('oh1', { scope: { topics: 'all', states: ['oh'] } }), mk('fed', { scope: { topics: 'all', levels: ['federal'] } })],
+      [mk('a', { scope: { topics: ['t'] } }), mk('oh1', { scope: { topics: ['t'], states: ['oh'] } }), mk('fed', { scope: { topics: ['t'], levels: ['federal'] } })],
       't',
     );
     const secs = out.split(/(?=^## )/m);
@@ -60,7 +60,7 @@ describe('coderSheet', () => {
   });
 
   it('coder sheet carries coder_line, not body', () => {
-    const out = coderSheet([mk('a')], 't');
+    const out = coderSheet([mk('a', { scope: { topics: ['t'] } })], 't');
     expect(out).toContain('- [a] Line for a.');
     expect(out).not.toContain('FULL BODY');
   });
@@ -109,12 +109,13 @@ describe('writeCoderRulings', () => {
     const d = tmp();
     const notes = '## My note {all}\nKeep   this  EXACT.\n';
     writeFileSync(join(d, 'coder-notes.md'), notes);
-    writeCoderRulings(d, 't', [mk('a')]);
+    const rs = [mk('a', { scope: { topics: ['t'] } })];
+    writeCoderRulings(d, 't', rs);
     const out = readFileSync(join(d, 'coder-rulings.md'), 'utf8');
     expect(out.startsWith('<!-- generated')).toBe(true);
     expect(out.endsWith(notes)).toBe(true);
     expect(out).toContain('- [a] Line for a.');
-    writeCoderRulings(d, 't', [mk('a')]); // rebuilding its own output is fine
+    writeCoderRulings(d, 't', rs); // rebuilding its own output is fine
   });
 
   it('writeCoderRulings refuses a hand-edited file', () => {
@@ -142,7 +143,7 @@ describe('writeCoderRulings', () => {
   it('writeCoderRulings refuses to write local rulings inside the public repo', () => {
     const pub = tmp();
     const inside = join(pub, 'stage5');
-    const rs = [mk('loc', { root: 'local', names_people: true })];
+    const rs = [mk('loc', { root: 'local', names_people: true, scope: { topics: ['t'] } })];
     expect(() => writeCoderRulings(inside, 't', rs, { localPresent: true, publicRoot: pub })).toThrow(/public/);
     expect(() => writeCoderRulings(tmp(), 't', rs, { localPresent: true, publicRoot: pub })).not.toThrow();
     // repo-only rulings may be written anywhere, even inside the repo
@@ -160,12 +161,44 @@ describe('writeCoderRulings', () => {
   });
 
   it('coder sheet leaves local-only rulings off the state and federal sheets', () => {
-    const out = coderSheet([mk('a'), mk('loc', { scope: { topics: 'all', levels: ['local'] } })], 't');
+    const out = coderSheet([mk('a', { scope: { topics: ['t'] } }), mk('loc', { scope: { topics: ['t'], levels: ['local'] } })], 't');
     expect(out).toContain('[a]');
     expect(out).not.toContain('[loc]');
   });
 
+  it('coder sheet carries only rulings scoped to its topic: all-topic rulings stay off (size cap, 2026-12-11)', () => {
+    // A coder reads the all-topic rulings in the RULINGS.md parts its brief names (stage5RulingsParts.ts).
+    const out = coderSheet([mk('general'), mk('mine', { scope: { topics: ['t'] } }), mk('both', { scope: { topics: ['t', 'u'] } })], 't');
+    expect(out).not.toContain('[general]');
+    expect(out).toContain('[mine]');
+    expect(out).toContain('[both]');
+    expect(out).toContain('## Topic rulings (generated) {all}');
+  });
+
+  it('coder sheet says so when no ruling is scoped to the topic', () => {
+    const out = coderSheet([mk('general')], 't');
+    expect(out).toContain('## Topic rulings (generated) {all}');
+    expect(out).toContain('No ruling is scoped to this topic yet');
+    expect(out).not.toContain('[general]');
+  });
+
+  it('coder sheet leaves off a topic ruling the brief already reads in RULINGS.md (no double read, 2026-12-11)', () => {
+    const out = coderSheet(
+      [
+        mk('reading', { section: 'topic-scoped-readings', title: 't — a reading', scope: { topics: ['t'] } }),
+        mk('other-topic-title', { section: 'topic-scoped-readings', title: 'u — a reading', scope: { topics: ['t'] } }),
+        mk('coding', { section: 'coding-rulings', scope: { topics: ['t'] } }),
+        mk('s5', { section: 'stage5-topic-coder-rulings', title: 't — from the coder sheet', scope: { topics: ['t'] } }),
+      ],
+      't',
+    );
+    expect(out).not.toContain('[reading]'); // in the brief's "Topic-scoped readings" part for t
+    expect(out).not.toContain('[coding]'); // "Coding rulings" is a brief part
+    expect(out).toContain('[other-topic-title]'); // a "u — " entry is not in t's part, so the sheet must carry it
+    expect(out).toContain('[s5]'); // its section is not a brief part
+  });
+
   it('coder sheet names the ruling when its coder_line is missing', () => {
-    expect(() => coderSheet([mk('bad', { coder_line: undefined })], 't')).toThrow(/bad.*coder_line/);
+    expect(() => coderSheet([mk('bad', { coder_line: undefined, scope: { topics: ['t'] } })], 't')).toThrow(/bad.*coder_line/);
   });
 });

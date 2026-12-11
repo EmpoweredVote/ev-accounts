@@ -8,11 +8,10 @@ order: 4
 scope:
   topics: all
 roles:
-  - coder
+  - desk
+  - validator
 names_instruments: true
 names_people: false
-coder_line: A seat on own words alone keeps the `statement-evidence` human hold until a blind gold sample of own-words seats on that topic agrees with the coder at the Stage 3 bar (95% or more). The hold is retired per topic; it is retired for `voting-rights` and `gun-policy`, and other topics keep it.
-coder_line_hash: bcc2267debcf4ae2a9b179eb7d35e141f89f00c8fbeca7ca1e71845cfc4838c4
 status: active
 ruled:
   date: 2026-10-22

@@ -8,11 +8,9 @@ order: 13
 scope:
   topics: all
 roles:
-  - coder
+  - desk
 names_instruments: false
 names_people: false
-coder_line: Once a person's Stage 5 research is written to the draft season, it stays even if they lose their race. Losing only takes them out of the next round's search and coding.
-coder_line_hash: 5e1ccc65ea797a2327c5c5d46ff6e39eae2ac6f707665240259ee71472614c5e
 status: active
 ruled:
   date: 2026-11-06

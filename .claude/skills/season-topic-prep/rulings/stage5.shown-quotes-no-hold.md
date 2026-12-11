@@ -8,11 +8,10 @@ order: 3
 scope:
   topics: all
 roles:
-  - coder
+  - desk
+  - validator
 names_instruments: true
 names_people: false
-coder_line: A person's own words shown as "own words, not on the scale" go live without human review once the AI quote check confirms the passage is on its source page word for word, is their own words, and is on the topic. A failed check keeps it off the page.
-coder_line_hash: e5b38804061caf116e9765f36cab535d66a81cc460ab8378598b4f5eac550c3f
 status: active
 ruled:
   date: 2026-10-22

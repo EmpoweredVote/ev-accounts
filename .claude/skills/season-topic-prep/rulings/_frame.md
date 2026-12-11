@@ -45,6 +45,13 @@ These change how a general rule reads for **one topic only**. They are not gener
 topic; if a topic seems to need the same reading, ask for a ruling and point to the entry here.
 
 <!-- entries: topic-scoped-readings -->
+## Stage 5 topic coder rulings (from coder sheets)
+
+Rulings Chris Andrews made in one topic's hand-written Stage 5 coder sheet, converted 2026-12-11. Each applies to
+that topic only. A Stage 5 coder reads them as lines on the topic's generated `coder-rulings.md`, so the coder
+brief does not point here. Rulings that name a person are kept in the local store, not on this page.
+
+<!-- entries: stage5-topic-coder-rulings -->
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from

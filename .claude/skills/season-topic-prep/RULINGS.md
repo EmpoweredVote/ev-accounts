@@ -973,6 +973,158 @@ topic; if a topic seems to need the same reading, ask for a ruling and point to 
 - **Scope:** the Season 3 revision 4 of `gun-policy` only (CA_0338).
 - **Contrast:** the strict single-subject test (codebook V4.1).
 
+## Stage 5 topic coder rulings (from coder sheets)
+
+Rulings Chris Andrews made in one topic's hand-written Stage 5 coder sheet, converted 2026-12-11. Each applies to
+that topic only. A Stage 5 coder reads them as lines on the topic's generated `coder-rulings.md`, so the coder
+brief does not point here. Rulings that name a person are kept in the local store, not on this page.
+
+### gun-policy — police-carry bills are out of scope
+- Police-carry bills (US-HR-354-2024, US-HR-2243-2025, and any bill that only widens where serving or retired law-enforcement officers may carry) are out of scope (`adjacent`): a vote or sponsorship on them neither seats nor blanks anyone, and does not make a record mixed.
+### voting-rights — W3-R13: joint statements
+- **Joint statements (W3-R13):** a statement put out jointly by a small, named group (for example two senators, or two
+  caucus chairs) counts as each signer's own words. A statement from a whole party or caucus, or a letter signed by
+  dozens of members, does not.
+### gun-policy — one named professional group carrying for its work
+- The same holds for a bill that only lets one named professional group carry for its work (NC-H-194-2021: federal judges and US attorneys who hold a permit; NC-H-48-2021: emergency medical staff serving with a police tactical team): out of scope (`adjacent`), not rung 4. [Ruling 2026-11-06, runner, North Carolina: "like police carry"]
+### voting-rights — W3-R14: "I would have voted"
+- **"I would have voted" (W3-R14):** a statement that only says how the member would have voted on a broad election
+  bill ("I was absent ... I would have voted no") names no proof of identity or citizenship: it is off this question
+  and cannot seat.
+### gun-policy — teachers or school staff carrying at school
+- Teachers or other school staff carrying on school grounds (a voter-guide Yes to teacher carry; WI-SB-256-2023 school-employee part) is the same: one named group carrying for its work, out of scope (`adjacent`), not rung 4. Other parts of such a bill (for example a carry-licence fee waiver) are read on their own. [Ruling 2026-11-10, runner, Wisconsin: "Out of scope"]
+### voting-rights — W3-R16: finding aids
+- **Finding aids (W3-R16):** OnTheIssues and Wikipedia are never evidence: a finding resting only on them counts for
+  nothing.
+### gun-policy — R5-L: bans on a gun-owner list where none exists; bars on enforcing federal rules
+- A law that forbids a government list of gun owners, or a gun registry, where no registration requirement exists (e.g. WI-SB-466-2023; in Arizona the registry parts of AZ-SB-1058-2026 and AZ-SB-1143-2025) repeals nothing, so it is NOT a rung 5 act: code it direction-only (loosening side), like annex Q2/Q4. Card-payment merchant-code parts stay adjacent (a dealer business rule). Bars on enforcing federal gun rules (AZ-HB-2111-2021, AZ-HB-2394-2023, AZ-HB-2544-2023) stay under closure C2: not on-question (adjacent), so a vote or sponsorship on them neither seats anyone nor makes a record two-sided. Repealing an EXISTING registration requirement is still rung 5 (S8). [Ruling R5-L 2026-11-10, runner: "Rule A: keep wording"; annex R5-L]
+### voting-rights — W3-R17: candidate surveys
+- **Candidate surveys (W3-R17):** a candidate's own answers on Ballotpedia's Candidate Connection survey count as their
+  own words; Ballotpedia's own summary text does not.
+### gun-policy — suppressors or short-barrel guns off a state ban as rung 5 (superseded)
+- SUPERSEDED 2026-11-21 (Rung review 2 rulings, suppressors, at the end of this file): a bill that takes suppressors or short-barrel guns off a state ban is now direction only, loosening side, not rung 5. TX-SB-1596-2025 (short-barrel firearms dropped from the Texas ban whose only exception is federal registration) is rung 5: removing a type of firearm from a registration law (annex). Not annex Q4.
+### voting-rights — newest record wins
+- **Newest record (runner, 2026-10-30):** the newest record wins even when two records are one day apart.
+### gun-policy — a permit repeal limited to one setting
+- A permit repeal limited to one setting (PA-HB-2599-2025: no licence needed to carry in a vehicle) is rung 4 (makes carrying easier), not rung 5: the permit to carry itself stays.
+### voting-rights — W3-R20: non-photo cards
+- **Non-photo cards (W3-R20):** a MassHealth, Medicaid or Medicare card on an accepted-ID list is a non-photo document.
+### gun-policy — an undated page from the live 2026 race
+- An undated campaign page or voter-guide answer that belongs to the live 2026 race counts as current-campaign words (V5 in-term). Say in the reasoning that the date comes from the 2026 race.
+### voting-rights — W3-R22: amendments on the ID provision
+- **Amendments on the ID provision (W3-R22):** a vote on an amendment that rewrites a bill's ID provision is read on the
+  amendment's own text, not as part of the broad bill. PA SB 224 (2023) House amendment A02365 (adopted 2023-10-04)
+  accepts at the polls photo ID, or alone a non-photo document, a voucher or a signed affirmation form: rung 2. Its
+  mail part only sets how a missing ID is cured, so rung 4 branch (b) is not met. Newest-record-wins applies; any
+  rung-5 record still governs (F-Q2).
+### gun-policy — only third-person findings
+- If the only on-topic findings are not the person's own words (third-person text, a summary), the outcome is `doesnt-fit` (not `no-stance`): name the attribution problem in the open_note, blank_class `wording`.
+### voting-rights — W3-R23: newer own words backing a named bill
+- **Newer own words backing a named bill (W3-R23):** newer own words that back a named bill are read on that bill's
+  text and govern over an older vote on another rung (an exception to "a chair-shaped record wins over a conflicting
+  statement"). The reasoning must name the discrepancy: the older vote and its rung.
+### gun-policy — records on both sides of the middle
+- [Narrowed 2026-11-03 by the licence rule below] Records on both sides of the middle (e.g. a type ban and a carry widening) are a two-sided record: `doesnt-fit` (adjacent-chairs), blank_class `wording`. A newer vote does not supersede an older one unless it acts on the same thing in the other direction.
+### voting-rights — W3-R24: praise of current law said against a stricter bill
+- **Praise of current law said against a stricter bill (W3-R24):** words that back the state's current ID law seat on that law's rung only when they are not said to oppose a stricter bill. Words that cite the current law only to argue against a stricter bill meet no rung.
+### gun-policy — only rung acts make a record two-sided
+- [Ghost-gun example superseded 2026-11-03: PA-HB-777 and PA-HB-1065 are now rung 3 acts] Only rung acts make a record two-sided. A direction-only act (e.g. a Yea on PA-HB-777-2023 or PA-HB-1065-2025, unserialized guns) does not: a rung 4 or 5 act beside it still seats at that rung.
+### voting-rights — W4-R1: a resolution urging Congress to pass a named bill
+- **A resolution urging Congress to pass a named bill (W4-R1):** a Yes vote on a resolution that only urges Congress to pass a named bill is read on that bill's text, as own words backing a named bill are. A No shows a side only. "The SAVE Act" is read as H.R. 22 (2025), given below when a finding names it.
+### gun-policy — a No on a different bill
+- A No on a different bill does not cancel a Yea, even on a similar subject (e.g. a Yea on TX-HB-302-2019, tenant carry, stands beside a No on TX-SB-20-2021, hotel carry). Only a vote on the same bill or provision in the other direction supersedes.
+### voting-rights — W4-R2: reinstatement only on proof of citizenship
+- **Reinstatement only on proof of citizenship (W4-R2):** a bill that lets a voter removed from the roll return only by providing proof of citizenship sets a voter-side proof-of-citizenship rule on this question: a Yes vote or sponsorship is read on that text. Which rung it meets is your call under the digest (W3-R2 still applies). Kansas HB 2437 (2025-26), HB 2020 (2025) and HB 2143 (2025) carry this rule.
+### gun-policy — a state copy of a federal ban
+- A state law that copies a ban federal law already has is not a rung 3 act (same as a restated federal dealer check): IN-SB-119-2019 (felony to transfer a machine gun to anyone under 18) and IN-SB-344-2017 (unlawfully present aliens barred from guns). A vote or sponsorship on them neither seats anyone nor makes a record two-sided.
+### voting-rights — W4-R3: reinstatement-only proof meets no rung
+- **Reinstatement-only proof meets no rung (W4-R3, 2026-11-05):** when a bill's only proof rule is that a voter removed after a records check must show proof of citizenship to return to the roll (Kansas HB 2020, HB 2437, HB 2143), a Yes vote or sponsorship meets no rung: doesnt-fit, blank class wording.
+### gun-policy — a sponsorship of a multi-subject bill
+- A sponsorship of a multi-subject bill is read like a vote on one (V4.1, H18): it shows a direction only, cannot seat anyone, and does not make a record two-sided (e.g. IN-SB-158-2023, IN-SB-335).
+### voting-rights — W4-R4: flagged-only proof plus repeal of the naturalized-citizen papers rule
+- **Flagged-only proof plus repeal of the naturalized-citizen papers rule (W4-R4, 2026-11-05):** Mississippi HB 586 (2021), HB 1510 (2022), HB 1281 (2020) and HB 950 (2022) ask documentary proof of citizenship only of voters a records check flags AND repeal the old rule that every naturalized citizen show naturalization papers. A Yes vote, a No vote or a sponsorship on such a bill meets no rung and shows no side: doesnt-fit, blank class wording, no direction-only tag, shows_side false.
+### gun-policy — words praising a multi-subject law
+- Words praising a multi-subject law (e.g. Chapter 135 of the Acts of 2024 / MA-H-4885-2024) that name no single provision show a direction only. They are not read as backing current law (annex Q2) and cannot seat anyone (e.g. "a national leader on gun safety", "our latest gun safety law", "want it to take effect").
+### voting-rights — W4-R5: a proof condition on one optional registration channel
+- **A proof condition on one optional registration channel (W4-R5, 2026-11-06):** a bill that gates only one optional way to register (online, electronic or BMV registration) on proof of citizenship or ID, while any voter can still register with no proof, sets no proof a voter must show: it is off this question (Ohio HB 54 of 2025 and similar bills are stored as off-topic).
+### gun-policy — undetectable-firearm bans in ghost-gun bills
+- Bans on undetectable firearms in the ghost-gun bills (MA-H-2360, MA-H-4869, S.1496) copy a ban federal law already has: not a rung 2 act. The rest of each bill is ghost-gun rules (annex Q6): direction-only.
+### voting-rights — W2-R8: list-wideners
+- **List-wideners (W2-R8):** a bill that only adds IDs to an existing accepted list neither sets nor narrows the list: a Yes vote or sponsorship meets no rung and shows direction only (doesnt-fit, tag direction-only, blank class gate, shows_side true). It is not read on the whole list it adds to.
+### gun-policy — only Yeas on multi-subject bills
+- If a person's only gun acts are Yeas on multi-subject bills (e.g. MA-H-4139-2023, MA-H-4376-2013), code doesnt-fit, tag direction-only, blank_class gate, shows_side true (H18).
+### voting-rights — W3-R3: unchanged reprints
+- **Unchanged reprints (W3-R3):** a bill that reprints an existing accepted-ID list unchanged, to change where, when or how ID is shown, neither sets nor narrows the list: direction only, as W2-R8. A bill that SETS or NARROWS the list is still read on its printed list (H-Q4).
+### gun-policy — Massachusetts dockets
+- {state:ma} A docket (MA-HD-<n>, a filed petition that never got a bill number) whose file is in the store with its text is a bill for coding: its petitioners are sponsors and it can seat (runner, 2026-11-03).
+### voting-rights — W4-R6: reprints that only widen or change the cure
+- **Reprints that only widen or change the cure (W4-R6, 2026-11-06):** a bill that reprints the photo-ID section while only widening what counts as a valid ID or changing the cure deadline or procedure is direction only, as W2-R8 and W3-R3, and it is not a newer record that supersedes an older one.
+### gun-policy — a ban on manufacturing a type
+- A ban on MANUFACTURING a type of firearm or magazine (e.g. MA-H-1650-2025) is a rung 2 act, like a ban on its sale or possession (runner, 2026-11-03).
+### voting-rights — W4-R7: newer stated remedy
+- **Newer stated remedy (W4-R7, 2026-11-06):** when a newer record states a different remedy for voters without ID than an older record, the newer record governs (tag superseded-by-later); H-P1 applies only when the newer photo-ID record is silent on voters without ID.
+### gun-policy — a voluntary do-not-sell list
+- A voluntary do-not-sell list (a person enrols themselves and is then barred; MA-H-2695-2025, MA-H-2399-2023, MA-H-3846-2021) is NOT rung 3: rung 3 limits people who did not choose it. Direction-only, restriction side (runner, 2026-11-03).
+### voting-rights — W5-R1: ID number or copy on the absentee application
+- **ID number or copy on the absentee application (W5-R1, 2026-11-10):** an ID number or a copy of an ID on the absentee application meets rung 4(b) when the law makes it a condition of being allowed to vote by mail (officials verify identity from it before the voter is found eligible) and states no sworn fallback ("correct the problem" is a cure, not a sworn path). South Carolina H 4162 (2021) is this shape.
+### voting-rights — W5-R2: proof of citizenship that a bare licence or ID-card number satisfies
+- **Proof of citizenship that a bare licence or ID-card number satisfies (W5-R2, 2026-11-10):** when a bill's list of "satisfactory proof of United States citizenship" accepts the number of a driver's licence or other photo ID, a records match can satisfy it (W3-R2): it meets no citizenship rung and the person sits on their other records. Not this shape: a bill that asks the registrant to provide the licence or ID card itself among documents of every registrant (birth certificate, passport and the like), which stays 5 (W3-R4).
+### voting-rights — T2: ID on one optional way to vote
+- **ID on one optional way to vote (ruling T2, 2026-11-12):** unlike W4-R5 (registration channels), a bill that requires photo ID (or a copy) for one optional way to VOTE, such as no-excuse mail voting or a first-time registrant's absentee application, is on this question: ID for a mail ballot or its application. Read it on its text.
+### gun-policy — the main-subject ruling
+- Main-subject ruling (runner, 2026-11-03; gun-policy only; narrows census Q1 kind 2): a part that creates or changes a crime whose act is using, firing, carrying, possessing or trafficking a gun (a gun crime), or a part that only changes a word or cross-reference in another law, does NOT make a firearms bill multi-subject. Parts that change bail, detention or sentencing for crimes in general or for non-gun crimes still do. The store now reads these as single-subject: MA-H-4885-2024 and MA-ACTS-C135-2024 (the 2024 law: a Yea is its furthest act, rung 2), MA-H-3980-2023 (sponsorship can seat at 2), MA-H-639-2011, MA-H-3236-2013, MA-H-1656-2025, MA-H-2618-2025, MA-S-1671-2025, MA-H-4135-AMDT-4-2023, MA-H-4135-AMDT-22-2023, MA-S-2572-AMDT-63-2024, US-HR-7910-2022, MD-SB-281-2013, NC-S-50-2025, SC-H-3594-2024, TN-SB-765-2021. Still multi-subject: MA-H-4139-2023, MA-H-4376-2013, MA-S-2572-AMDT-6-2024, PA-HB-1587-2021 and the others whose store verdict says multi. Words praising Chapter 135 as a whole still show a direction only. A gun crime alone (e.g. MA-H-1656-2025) is sentencing, adjacent, not a rung act.
+### voting-rights — T9: photo ID issued on proof of citizenship
+- **Photo ID issued on proof of citizenship (ruling T9, 2026-11-12):** a bill that requires a photo ID that was itself issued on proof of citizenship is photo ID at the polls (rung 4 branch (a) when its text states no sworn path), not rung 5: the citizenship papers go to the ID office, not to election officials.
+### gun-policy — loosening acts that keep the permit (annex Q4)
+- SUPERSEDED IN PART 2026-11-21 (Rung review 2 rulings, B, at the end of this file): lowering the carry-licence age for adults in general (MA-HD-4389-2025) is now a rung 4 act; the rest of this line stands. Loosening acts that keep the permit stay direction-only under annex Q4: lowering the carry-licence age (MA-HD-4389-2025) and repealing Ch.135 s.44 so the ID card covers semi-automatic long guns again (MA-H-2711-2025, MA-S-1677-2025) (runner, 2026-11-03).
+### gun-policy — rung 3 acts under revision 5
+- Rung 3 is the revision 5 text shown in the ladder (CA_0356, applied 2026-11-03). Rung 3 acts now also include: a ban on carrying a gun in named places (hospitals, schools, college buildings, polling places, government buildings); a waiting period or a limit on how many guns one buyer may buy; serial numbers required on every gun made or sold, a ban on selling or having unserialised frames, receivers or kits, or a licence to make a gun (replaces annex Q6). An undetectable-gun ban still copies federal law and is no rung act. Storage rules stay adjacent.
+### gun-policy — a permit kept but easier to get
+- Rung 4 also covers a law that keeps the carry permit but makes it easier to get: more training courses that count, applying online or at a nearer office, a lower fee or a fee waiver. VA-HB-5020-SP1-2020 and VA-SB-61-2022 (permit holders exempt from local carry bans) stay rung 4.
+### gun-policy — auto-sear bans
+- A ban on auto sears or other parts that convert a gun to automatic fire (VA-HB-22-2024, VA-SB-210-2024) copies the federal machine-gun ban: no rung act and no direction, like IN-SB-119-2019. A person whose other records are all No votes is then nay-only.
+### gun-policy — the sponsorship gate
+- Sponsorship gate (runner, 2026-11-03): a sponsorship of a bill whose every counted final floor vote is near-unanimous (10% No or less) is gated like the vote: it cannot seat anyone and does not make a record two-sided (e.g. VA-HB-101-2026, 99-0 and 39-0). Code it as a gated act (blank_class gate when it is the person's only usable act; nay-only when every other counted act is a No). A sponsorship of a bill with no floor vote on file is not gated.
+### gun-policy — the licence rule
+- Licence rule: a rung 4 act that keeps the permit (honoring other states' permits, carry in more places for licence holders, lifting a carry ban during a declared emergency, tenant or hotel carry, an easier permit) does NOT conflict with a rung 3 act that limits who may have a gun or how guns are bought or made (checks, red-flag orders, minimum ages, licences to buy, waiting periods, purchase limits, serial-number and unserialised-gun rules). A record that holds both sits at rung 3; say so in the reasoning. It DOES conflict with a type ban (rungs 1-2): those records stay two-sided (doesnt-fit, adjacent-chairs, blank_class wording). [Ruling 2026-11-05, runner, Michigan] It does NOT conflict with a ban on carrying in named places (polling places, ballot-counting places, the Capitol): a record that holds a place ban and a permit-keeping easing (a fee cut, an any-county application, a free re-application, a narrow carry widening such as a pistol while bow hunting) sits at rung 3; say so in the reasoning. A rung 5 act (repealing the permit) conflicts with every rung 1-3 act.
+### gun-policy — named officials at the state capitol
+- Named officials at the state capitol are out of scope (adjacent): a bill that only lets state officers, lawmakers or their staff carry at the capitol lets one named group carry for its work. It neither seats anyone nor makes a record two-sided (like the 2026-11-06 named-group ruling). E.g. IN-SB-43-2017; the capitol part of IN-HB-1084-2024.
+### gun-policy — "easier to get" means pay, prove or do less
+- "Easier to get" means the applicant must pay, prove or do less. Still rung 4: a lower fee or a fee waiver, more training courses that count, a training waiver (MI-HB-4030-2021, MI-HB-4284-2025, VA-HB-2767-2025, NC-H-49-2021; a carry-licence fee waiver for one group of applicants, WI-SB-256-2023, reads the same way). The runner confirmed this part on 2026-11-12: "Settled as written".
+### gun-policy — paperwork changes and one narrow situation
+- Direction only (loosening side; seats no one and does not make a record two-sided): a change to how or where the paperwork is handled (apply in any county, MI-HB-4980-2025; nearest sheriff, PA-HB-1953-2025; free re-application after an error, MI-HB-5113-2025), and a carry change for one narrow situation (a pistol while bow hunting, MI-HB-4855-2025; protection-order holders, IN-HB-1071-2017, VA-HB-540-2026). This replaces "applying online or at a nearer office" in the 2026-11-03 ruling.
+### gun-policy — emergency-powers bills
+- Emergency-powers bills are direction only (loosening side): stopping a governor or agency from limiting gun sales, carry or permits in a declared emergency eases no rule in normal times (MI-HB-5187-2021, MI-SB-11-2021). Exception: a bill that repeals an emergency carry limit already in law is rung 4 (PA-HB-1747-2019); read its text first.
+### gun-policy — carry in one more kind of place
+- Carry allowed in one more kind of place stays rung 4, mirroring the place-ban ruling at rung 3 (NC-H-134-2021, NC-H-174-2017, NC-H-49-2023, NC-S-43-2021, WI-AB-801-2023).
+### gun-policy — reciprocity and more places stay rung 4
+- Not in question, still rung 4: honoring other states' permits; permit holders carrying in more places.
+### gun-policy — rate-of-fire accessory bans
+- A ban on a rate-of-fire accessory (bump stocks, burst triggers, trigger cranks, binary or forced-reset triggers; "multiburst trigger activators") is direction only (restriction side). A Yes or sponsorship shows the restricting side but seats no one and does not make a record two-sided. This clarifies annex S3 ("not rung 2"): it is a real restriction, but it does not say which chair a person holds, and people who otherwise ease gun laws have backed such bans. Runner's answer: "Direction only". E.g. CA-SB-1346-2018, MO-SB-1561-2026, WI-AB-717-2023, US-HR-396-2023. A ban on auto sears or other parts that convert a gun to automatic fire still copies the federal ban: no rung and no direction (S3); in a bill with both parts (VA-HB-22-2024, VA-SB-210-2024) the trigger-activator part shows the restricting side.
+### gun-policy — rung 4 wording, first choice of 2026-11-21 (replaced)
+- Not a coder rule yet: the runner chose the rung 4 wording "Make buying, having or carrying a gun easier, such as honoring carry permits from other states or ending a waiting period." (same day). The ladder is unchanged until a revision is applied, so buying-and-having cut-backs (pattern C) stay direction only for now.
+### gun-policy — suppressors and short-barrel guns show a side only
+- **Suppressors and short-barrel guns (runner, 2026-11-21, word for word: "Shows a side only (Recommended)").** A bill that takes suppressors or short-barrel guns off a state ban, or ends the state crime of having one, is direction only, loosening side, like the accessory ruling of 2026-11-13. It is NOT a rung 5 act, even where the ban's only exception was federal registration: it repeals no permit or registration a gun owner must hold, and people who back red-flag laws and type bans have voted for these bills. This reverses R5-AZ (2026-11-11), the Texas reading (TX-SB-1596-2025), and every line above that put such a bill at rung 5. Bills: KS-HB-2501-2025, MO-HB-548-2025, MO-SB-273-2025, MO-HB-1730-2026, MO-SB-1055-2026, MS-HB-912-2023, MS-SB-2246-2023, MS-HB-656-2023, OH-HB-331-2025, OH-SB-214-2025, SD-SB-2-2026, TN-HB-11-2017, TN-HB-2509-2021, TN-SB-921-2017, TN-SB-2628-2022 (bill-table rows changed 2026-11-21), and in states with no bill table TX-SB-1596-2025, GA-SB-499-2025, GA-HB-1324-2025 and the Arizona suppressor bills. A person whose only rung 5 act was such a bill is no longer at rung 5: the record sits at rung 4 if it holds a rung 4 act, and otherwise shows the loosening side only. Because the act has no rung, it no longer makes a record two-sided.
+### gun-policy — rung review 2, other answers (city rules, one place ban beside rung 5, storage)
+- **Other answers, same day (runner, word for word).** Washington HB 1319 (2019) and SB 5568 (2021): "Keep: side only (Recommended)"; the city writes its own rule, so they are not a state-defined ban. A rung 5 record plus one Yes on a ban on guns in a named place: "Keep the blank (Recommended)". Storage: "No, out of scope (Recommended)"; a duty to lock up a gun regulates how a gun is kept, not who may buy, have or carry one, so it is out of scope (adjacent).
+### gun-policy — short-barrel guns under the reworded rung 4 (waiting)
+- **Short-barrel guns under the reworded rung 4 (runner, 2026-11-22, word for word: "I do think ending a state ban on short-barrel guns counts as rung 4").** NOT A CODER RULE YET: it takes effect when the rung 4 rewording ("Make buying, having or carrying a gun easier, ...") is applied as a ladder revision. From then, a bill that takes short-barrel rifles or shotguns off a state ban, or ends the state crime of having one, is a rung 4 act (a cut-back of a type ban), whether or not it also covers suppressors: KS-HB-2501-2025, OH-SB-214-2025, TN-HB-2509-2021, TN-SB-2628-2022, TX-SB-1596-2025. A suppressor-only bill stays direction only, loosening side (2026-11-21). Until the revision is applied, the 2026-11-21 line above stands for all of them.
+### gun-policy — suppressor-only bills under the reworded rung 4
+- **Suppressor-only bills under the reworded rung 4 (runner, 2026-11-22, word for word: "Yes, side only").** A bill that only takes suppressors off a state ban stays direction only, loosening side, under the new wording too.
+### gun-policy — rung 4 wording, final (waiting)
+- **Rung 4 wording, final (runner, 2026-11-22, word for word: "C: both examples").** "Make buying, having or carrying a gun easier, such as honoring carry permits from other states, ending a waiting period or ending a red-flag law." This replaces the 2026-11-21 choice. Not a coder rule until the revision is applied.
+### gun-policy — revision 6: counts as a rung 4 act
+- **Counts as a rung 4 act:** a bill that removes or cuts back a general limit on buying or having a gun, for the public or for a broad class such as carry-permit holders: a buyer check, a waiting period, a buying age, a permit to buy, a red-flag law, a type ban (a short-barrel rifle or shotgun taken off a state ban included; runner 2026-11-22). Every carrying act that was rung 4 before still is.
+### gun-policy — revision 6: does not count as rung 4
+- **Does not count (direction only, loosening side, unless an older ruling says adjacent):** gun rights given back to people barred for a record or an order (felony, juvenile, cannabis); an exemption for one named group or one narrow kind of transfer (museums, curios, raffles, a short hand-over, replacing a lost gun); a change to who runs a check; a suppressor-only bill (runner 2026-11-22: "Yes, side only"); a bar on a law that does not exist; a drafting-error fix (OH-HB-86-2019, OH-SB-53-2019); a county opt-out (OR-HB-3445-2023); a State selling machine guns under a federal exemption (KY-HB-749-2026, MO-SB-1769-2026).
+### gun-policy — revision 6: own words
+- **Own words:** a person's own in-term words that name a limit on buying or having and call for its repeal or cut-back meet rung 4 the same way. Words against "gun control" that name no law still seat no one.
+### gun-policy — revision 6: conflicts
+- **Conflicts:** a rung 4 act of this new kind is a loosening act. Beside a counted rung 1, 2 or 3 act it makes the record two-sided, except where the licence rule or ruling D (2026-11-21) already says a named pair does not conflict; those rules were written for carry acts and are NOT widened to buying-or-having acts.
+### gun-policy — revision 6: rung 5 is unchanged
+- **Rung 5 is unchanged:** a repeal of a permit or registration a gun owner must hold (the permit to buy included, where it is repealed outright) is still rung 5. Easing or exempting from a permit to buy while keeping it is rung 4.
+### gun-policy — federal suppressor bills show a side only
+- **A federal bill that takes suppressors out of the federal registration law shows a side only (runner, 2026-11-22, word for word: "Side only (Recommended)").** H.R. 850 (119th, SHUSH Act) and bills like it (the Hearing Protection Act) strike silencers from the National Firearms Act and void state registration rules for them. A suppressor is an accessory, not a gun: direction only, loosening side, like the state suppressor bills (2026-11-21). It is not a rung 5 act and does not make a record two-sided. A person whose only rung 5 act was such a bill sits at rung 4 if the record holds a rung 4 act, and otherwise shows the loosening side only.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from

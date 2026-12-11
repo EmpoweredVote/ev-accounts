@@ -3,4 +3,49 @@
 
 Generated from `rulings/`. A ruling here is applied, not re-argued.
 
-No active ruling carries the `validator` role yet.
+### Exposure (coding.exposure)
+- **Ruling:** an instrument the live ladder or its annex names is exposed. Its items stay in the test set and are
+  scored apart from T1 and T3.
+- **Date and source:** J1, 2026-10-20, Chris Andrews (`.planning/research/s3-prep-voting-rights/stage1/rulings.md`).
+- **Scope:** every topic.
+
+### Exposure — a gold-row person drawn into the test set (coding.exposure-gold-row)
+- **Ruling:** a person with a gold row on the topic (`inform.stance_gold_labels`) who is drawn into the Stage 1 set
+  stays in it with status `exposed`, and their items are scored apart from T1 and T3, as an exposed instrument's
+  are. The draw pools are never filtered for exposure before the draw; exposure is marked after it.
+- **Date and source:** J2, 2026-12-04, Chris Andrews (`.planning/research/s3-prep-abortion/stage1/rulings.md`).
+- **Scope:** every Stage 1.
+
+### Shown quotes need no human hold (stage5.shown-quotes-no-hold)
+- **Ruling:** a person's own words shown to voters as "own words, not on the scale" go live without human review,
+  once the AI quote check confirms the passage is on its source page word for word, is the person's own words
+  (codebook V1), and is on the topic. A failed check keeps it off the page.
+- **Date and source:** 2026-10-22, Chris Andrews, Stage 5 ruling 2a (design §9).
+- **Scope:** every topic.
+
+### Own-words seats: the hold ends after a blind check (stage5.own-words-hold)
+- **Ruling:** a seat placed on own words alone keeps the `statement-evidence` human hold until a blind gold sample
+  of own-words seats on that topic agrees with the coder at the Stage 3 validation bar (≥ 95%). When it passes, the
+  hold is retired for that topic, and CLAUDE.md's "separate reliability stratum" rule is updated in the same PR.
+- **Date and source:** 2026-10-22, Chris Andrews, Stage 5 ruling 2b (design §9).
+- **Scope:** every topic, decided per topic.
+- **Retired for `voting-rights`** (2026-10-31, Chris Andrews: "Run 4 confirmation"): blind check run 4 agreed on
+  35 of 35 own-words seats; the pass mark (34 of 35) was set before the draw, with the setup unchanged from run 3.
+  Runs 2 (69%) and 3 (89.5%) failed; their misses led to setup fixes (bill texts named only in words, rulings given
+  without names) and ruling W3-R24, so run 4 confirms repeatability on the same seats rather than testing new ones.
+  Record: the local planning folder `s3-prep-voting-rights/stage5/blind-check/` (runs 2 to 4).
+- **Retired for `gun-policy`** (2026-11-04, Chris Andrews: "Approve"): blind check run 1 agreed on 24 of 24
+  own-words seats (every one in the codes: 20 written and pending review, 4 held or moved); the pass mark (23 of 24)
+  was set before the draw. Six blind Opus coders used the Stage 5 coder brief (revision 5) with their output sent
+  elsewhere. Two blind codes reached the same rung on a joint basis (a vote as support); agreement counts the rung.
+  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`. Other topics keep the hold.
+
+### A vote on the record carries a joint seat (stage5.joint-seat)
+- **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
+  or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
+  not take the `statement-evidence` hold. Only a seat on own words alone, or own words with a local record, keeps
+  the hold until the topic's blind check passes.
+- **Date and source:** 2026-10-23, Chris Andrews, Stage 5 Phase B review (`backend/scripts/lib/stage5Write.ts`
+  `planBatch`: `evidence_type = record` when any cited finding is a non-local record).
+- **Scope:** every topic.
+

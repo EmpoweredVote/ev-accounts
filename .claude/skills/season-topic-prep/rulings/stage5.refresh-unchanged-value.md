@@ -8,11 +8,9 @@ order: 14
 scope:
   topics: all
 roles:
-  - coder
+  - desk
 names_instruments: false
 names_people: false
-coder_line: When a re-code keeps a person's stance value but changes the reasoning, sources or evidence, the write batch refreshes that row without a new review row. The value is never written, and the old text goes to a refresh-undo file first. A row with a written position summary, or a pair with a pending review row, is left alone.
-coder_line_hash: 36b04c9705522942e6087bc19476e379ca91369aa18f8d8b67ad47cce31cb776
 status: active
 ruled:
   date: 2026-12-01
