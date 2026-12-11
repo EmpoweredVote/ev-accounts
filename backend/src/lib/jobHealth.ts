@@ -28,8 +28,10 @@
  *     a throw became an HTTP 500 that only this check reads.
  *
  *   - Disk reads (rule (l), big-table read guard 3, 2026-12-10): any query whose pg_stat_statements block-read count grew by
- *     more than 1 GiB since the last daily check (src/lib/readVolume.ts, CA_0706). Today's counters are saved for
- *     tomorrow only after the run ends cleanly (not in a JOB_HEALTH_STALE_OVERRIDE_MINUTES test run), so a run whose
+ *     more than 1 GiB since the last daily check (src/lib/readVolume.ts, CA_0706). Emailed only for a NEW offender
+ *     or a query whose daily read jumped to 3x what it was last emailed at; a repeat goes to the log only (Chris,
+ *     2026-12-10; the emailed list is ops.statement_read_reported, CA_0710). Today's counters and the emailed list are
+ *     saved only after the run ends cleanly (not in a JOB_HEALTH_STALE_OVERRIDE_MINUTES test run), so a run whose
  *     email failed re-reports the same reads next day.
  *
  * Proof-of-run signals come from the manifest in docs/JOB-API-SPLIT.md; keep RENDER_PROOFS in
@@ -39,7 +41,7 @@ import { pool } from './db.js';
 import { sendEmail } from './emailService.js';
 import { BURST_WINDOW_START_SQL } from './fecBurstResume.js';
 import { probeResendKey } from './resendKeyCheck.js';
-import { readVolumeProblems, runReadVolumeCheck, saveSnapshot } from './readVolume.js';
+import { READ_VOLUME_MAX_LINES, readVolumeLogLines, readVolumeProblems, runReadVolumeCheck, saveReported, saveSnapshot } from './readVolume.js';
 import {
   evaluate,
   LEGISCAN_EMPTY_RUNS,
@@ -298,7 +300,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
   let readVolume: Awaited<ReturnType<typeof runReadVolumeCheck>> | null = null;
   let readVolumeError: string | undefined;
   try {
-    readVolume = await runReadVolumeCheck(pool);
+    readVolume = await runReadVolumeCheck(pool, undefined, now);
   } catch (err) {
     readVolumeError = (err as Error).message;
   }
@@ -309,11 +311,19 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     } catch (err) {
       console.error(`[job-health] could not save the read-volume snapshot (tomorrow's window will be longer): ${(err as Error).message}`);
     }
+    try {
+      const { alert, repeat } = readVolume.classified;
+      await saveReported(pool, alert.slice(0, READ_VOLUME_MAX_LINES), repeat, readVolume.texts, now);
+    } catch (err) {
+      console.error(`[job-health] could not save the read-volume reported list (the same queries will be emailed again): ${(err as Error).message}`);
+    }
   };
 
   const problems = [
     ...evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, archiveGaps, archiveHeld, archiveCheckError, staleOverrideMinutes }),
-    ...readVolumeProblems(readVolume ? { result: readVolume.result, texts: readVolume.texts } : { error: readVolumeError }),
+    ...readVolumeProblems(
+      readVolume ? { result: readVolume.result, classified: readVolume.classified, texts: readVolume.texts } : { error: readVolumeError },
+    ),
   ];
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
@@ -326,12 +336,14 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
         : `, dataset copies: ${archiveGaps.length} missing (${archiveGaps.filter((g) => g.held).length} held, ` +
           `${archiveBacklog(archiveGaps, now)} backlog), ${archiveHeld.length} in the hold`) +
       (readVolume
-        ? `, read volume: ${readVolume.result.hits.length} quer${readVolume.result.hits.length === 1 ? 'y' : 'ies'} over 1 GiB ` +
-          `of ${readVolume.result.examined} (${readVolume.result.basis})`
+        ? `, read volume: ${readVolume.result.hits.length} counter(s) over 1 GiB of ${readVolume.result.examined} ` +
+          `(${readVolume.result.basis}): ${readVolume.classified.alert.length} new or jumped (emailed), ` +
+          `${readVolume.classified.repeat.length} already reported (log only)`
         : ', read volume NOT checked') +
       ` — ${problems.length} problem(s)`,
   );
   for (const line of lines) console.warn(`[job-health] ${line}`);
+  if (readVolume) for (const line of readVolumeLogLines(readVolume.classified, readVolume.texts)) console.info(`[job-health] ${line}`);
 
   if (problems.length === 0) {
     await saveReadSnapshot();

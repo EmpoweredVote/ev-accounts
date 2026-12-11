@@ -1,10 +1,17 @@
 import { describe, it, expect } from 'vitest';
 import {
   READ_VOLUME_ALERT_BLOCKS,
+  READ_VOLUME_JUMP_FACTOR,
+  classifyReadHits,
   readVolumeDeltas,
+  readVolumeLogLines,
+  runReadVolumeCheck,
+  saveReported,
   readVolumeProblems,
   redactQueryText,
   type ReadCounter,
+  type ReadVolumeResult,
+  type ReportedRow,
   type SnapshotRow,
 } from './readVolume.js';
 
@@ -138,6 +145,135 @@ describe('readVolumeProblems', () => {
   it('says when the window is "since the counters were reset" rather than since yesterday', () => {
     const p = readVolumeProblems({ result: { basis: 'no-snapshot', since: RESET, hits: [hit], examined: 5 }, texts: new Map() });
     expect(p[0].what).toMatch(/since pg_stat_statements was last reset/);
+  });
+});
+
+// Chris, 2026-12-10: email only NEW offenders. A query (queryid) is emailed the first time it reads more than 1 GiB in a
+// window, and again only when its daily read reaches READ_VOLUME_JUMP_FACTOR (3x) the daily read it was last emailed at.
+// Everything else over the line goes to the job log. The reported list is ops.statement_read_reported (CA_0710).
+describe('classifyReadHits', () => {
+  const hitOf = (queryid: string, blocks: number, over: Partial<ReadVolumeResult['hits'][number]> = {}) =>
+    ({ userid: 10, dbid: 5, queryid, toplevel: true, blocks, calls: 100, rolname: 'ev_api', ...over });
+  const result = (hits: ReadVolumeResult['hits'], since: Date | null = YESTERDAY): ReadVolumeResult =>
+    ({ basis: 'snapshot', since, hits, examined: 3000 });
+  const reported = (queryid: string, dailyBlocks: number): ReportedRow =>
+    ({ queryid, firstReportedAt: YESTERDAY, lastReportedAt: YESTERDAY, reportedDailyBlocks: dailyBlocks });
+
+  it('is a factor of 3', () => expect(READ_VOLUME_JUMP_FACTOR).toBe(3));
+
+  it('a query never reported is new and emailed', () => {
+    const c = classifyReadHits(result([hitOf('a', 2 * GB)]), [], NOW);
+    expect(c.alert.map((h) => [h.queryid, h.kind])).toEqual([['a', 'new']]);
+    expect(c.repeat).toEqual([]);
+  });
+
+  it('a query already reported, reading about the same, goes to the log only', () => {
+    const c = classifyReadHits(result([hitOf('a', 2 * GB)]), [reported('a', 2 * GB)], NOW);
+    expect(c.alert).toEqual([]);
+    expect(c.repeat.map((h) => [h.queryid, h.kind])).toEqual([['a', 'repeat']]);
+  });
+
+  it('a query already reported that now reads 3x its reported daily read or more is a jump and emailed', () => {
+    const c = classifyReadHits(result([hitOf('a', 6 * GB), hitOf('b', 6 * GB - 1)]), [reported('a', 2 * GB), reported('b', 2 * GB)], NOW);
+    expect(c.alert.map((h) => [h.queryid, h.kind, h.previousDailyBlocks])).toEqual([['a', 'jump', 2 * GB]]);
+    expect(c.repeat.map((h) => h.queryid)).toEqual(['b']);
+  });
+
+  it('measures a daily read: a window of several days is divided by its length', () => {
+    // 2026-12-08T02:38 to 2026-12-10T13:00 is ~2.43 days; 24.3 GB in it is ~10 GB a day, not 24.3.
+    const c = classifyReadHits({ basis: 'no-snapshot', since: RESET, hits: [hitOf('a', Math.round(24.3 * GB))], examined: 5 }, [reported('a', 4 * GB)], NOW);
+    expect(c.repeat[0].dailyBlocks / GB).toBeCloseTo(10, 0);
+    expect(c.repeat.map((h) => h.kind)).toEqual(['repeat']);
+  });
+
+  it('keys on the query id alone: the same query under two roles is one offender, its reads summed', () => {
+    const c = classifyReadHits(result([hitOf('a', 2 * GB, { userid: 10 }), hitOf('a', 3 * GB, { userid: 99, rolname: 'postgres' })]), [], NOW);
+    expect(c.alert).toHaveLength(1);
+    expect(c.alert[0].blocks).toBe(5 * GB);
+    expect(c.alert[0].rolnames).toEqual(['ev_api', 'postgres']);
+  });
+
+  it('sorts each list biggest first', () => {
+    const c = classifyReadHits(result([hitOf('s', 2 * GB), hitOf('b', 9 * GB)]), [], NOW);
+    expect(c.alert.map((h) => h.queryid)).toEqual(['b', 's']);
+  });
+});
+
+describe('readVolumeProblems with the reported list (email only new offenders)', () => {
+  const NEW = { queryid: 'n', blocks: 2 * GB, calls: 7, rolnames: ['ev_api'], dailyBlocks: 2 * GB, kind: 'new' as const };
+  const JUMP = { queryid: 'j', blocks: 9 * GB, calls: 7, rolnames: ['ev_api'], dailyBlocks: 9 * GB, kind: 'jump' as const, previousDailyBlocks: 2 * GB };
+  const REPEAT = { queryid: 'r', blocks: 70 * GB, calls: 2280, rolnames: ['ev_api'], dailyBlocks: 70 * GB, kind: 'repeat' as const };
+  const res: ReadVolumeResult = { basis: 'snapshot', since: YESTERDAY, hits: [], examined: 3000 };
+
+  it('emails a new offender and says it is new', () => {
+    const p = readVolumeProblems({ result: res, classified: { alert: [NEW], repeat: [REPEAT] }, texts: new Map() });
+    expect(p).toHaveLength(1);
+    expect(p[0].what).toMatch(/^new: /);
+  });
+
+  it('emails a jump with the old and new daily read', () => {
+    const p = readVolumeProblems({ result: res, classified: { alert: [JUMP], repeat: [] }, texts: new Map() });
+    expect(p).toHaveLength(1);
+    expect(p[0].what).toMatch(/jumped.*2\.1 GB a day.*9\.7 GB a day/);
+  });
+
+  it('repeats alone: no email', () => {
+    expect(readVolumeProblems({ result: res, classified: { alert: [], repeat: [REPEAT] }, texts: new Map() })).toEqual([]);
+  });
+
+  it('repeats go to the log, one line each, with the text', () => {
+    const lines = readVolumeLogLines({ alert: [], repeat: [REPEAT] }, new Map([['r', 'SELECT 1 FROM essentials.geofence_boundaries']]));
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toMatch(/already reported/);
+    expect(lines[0]).toMatch(/geofence_boundaries/);
+  });
+
+  it('a check that could not run is still emailed', () => {
+    expect(readVolumeProblems({ error: 'relation "ops.statement_read_reported" does not exist' })[0].what).toMatch(/could not run/);
+  });
+});
+
+describe('runReadVolumeCheck and saveReported (database edges)', () => {
+  const fakeDb = (reportedRows: unknown[] | Error) => ({
+    query: async <T,>(sql: string): Promise<{ rows: T[] }> => ({ rows: (await answer(sql, reportedRows)) as T[] }),
+  });
+  const answer = async (sql: string, reportedRows: unknown[] | Error): Promise<unknown[]> => {
+    const r = await (async () => {
+      if (sql.includes('statement_read_counters')) {
+        return { rows: [{ userid: 10, dbid: 5, queryid: 'a', toplevel: true, shared_blks_read: String(3 * GB), calls: '5', rolname: 'ev_api', stats_reset: RESET }] };
+      }
+      if (sql.includes('statement_read_snapshot')) return { rows: [] };
+      if (sql.includes('statement_read_reported')) {
+        if (reportedRows instanceof Error) throw reportedRows;
+        return { rows: reportedRows };
+      }
+      if (sql.includes('statement_query_text')) return { rows: [{ queryid: 'a', query: 'SELECT 1' }] };
+      throw new Error(`unexpected ${sql}`);
+    })();
+    return r.rows;
+  };
+
+  it('reads the reported list: a reported query is a repeat', async () => {
+    const r = await runReadVolumeCheck(fakeDb([{ queryid: 'a', first_reported_at: YESTERDAY, last_reported_at: YESTERDAY, reported_daily_blocks: String(2 * GB) }]), GB, NOW);
+    expect(r.classified.alert).toEqual([]);
+    expect(r.classified.repeat.map((h) => h.queryid)).toEqual(['a']);
+    expect(r.texts.get('a')).toBe('SELECT 1');
+  });
+
+  it('a reported list it cannot read fails the check (which is then emailed), never treats everything as known', async () => {
+    await expect(runReadVolumeCheck(fakeDb(new Error('relation "ops.statement_read_reported" does not exist')), GB, NOW)).rejects.toThrow(/does not exist/);
+  });
+
+  it('saveReported writes the emailed rows with their daily read and kind, and the repeats\' sighting, in one transaction', async () => {
+    const calls: Array<[string, unknown[] | undefined]> = [];
+    const client = { query: async <T,>(sql: string, v?: unknown[]): Promise<{ rows: T[] }> => { calls.push([sql.trim().split(/\s+/)[0], v]); return { rows: [] }; }, release: () => {} };
+    const pool = { query: client.query, connect: async () => client };
+    const emailed = [{ queryid: 'n', blocks: 2 * GB, calls: 1, rolnames: ['ev_api'], dailyBlocks: 2 * GB + 0.4, kind: 'new' as const }];
+    const repeats = [{ queryid: 'r', blocks: GB * 70, calls: 1, rolnames: ['ev_api'], dailyBlocks: 70 * GB, kind: 'repeat' as const, previousDailyBlocks: 60 * GB }];
+    await saveReported(pool, emailed, repeats, new Map([['n', "ALTER ROLE x PASSWORD 'p'"]]), NOW);
+    expect(calls.map((c) => c[0])).toEqual(['BEGIN', 'INSERT', 'UPDATE', 'COMMIT']);
+    expect(calls[1][1]).toEqual([['n'], [2 * GB], ['new'], NOW, ["ALTER ROLE x PASSWORD '***'"]]);
+    expect(calls[2][1]).toEqual([['r'], [70 * GB], NOW]);
   });
 });
 
