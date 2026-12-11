@@ -115,7 +115,7 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
 
 - **Refused roll calls have no review path yet.** Each one is an open exception (`OCR roll call not clean …`,
   `unparsed_roll_call`) with the verbatim text and causes in its detail, but nothing lets a person confirm a reading
-  and import it. For Monroe the count is `totals.refused` in `expected-summary.json`. Planned: a `triage-import` skill.
+  and import it. Monroe has 140 on the 2026-12-11 listing (`totals.refused` in `expected-summary.json`). Planned: a `triage-import` skill.
 - **Seat changes need a person.** A departure or appointment is a term-date migration plus removing `holdFrom`;
   nothing detects it except the roster check refusing a masthead that no longer matches.
 - **Re-reading older scans is by hand** (`local-record-reread-scans`); the weekly job re-reads only the last 90 days.
