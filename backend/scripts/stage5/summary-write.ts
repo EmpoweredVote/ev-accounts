@@ -445,7 +445,7 @@ export function addWithheldCases(stage5: string, unit: string, rows: Evaluated[]
       out = execFileSync('python3', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
     } catch (err) {
       const x = err as { status?: number; stderr?: string; message: string };
-      throw new Error(`could not add ${e.summary.politician_id} to one-person-cases.tsv (one_person.py exit ${x.status ?? '?'}: ${(x.stderr || x.message).replace(/\s+/g, ' ').trim()}); nothing written`);
+      throw new Error(`could not add ${e.summary.politician_id} to one-person-cases.tsv (one_person.py exit ${x.status ?? '?'}: ${(x.stderr || x.message).replace(/\s+/g, ' ').trim()}); nothing written`, { cause: err });
     }
     if (out.startsWith('added')) added += 1; else listed += 1;
   }
