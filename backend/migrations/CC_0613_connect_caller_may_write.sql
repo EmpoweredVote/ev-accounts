@@ -99,31 +99,28 @@
 --
 -- THE TWO HOLES CLOSED ON 2026-12-11 (code review of #2186, findings 1 and 2)
 -- ------------------------------------------------------------------------------
--- Both were the SAME FAULT as the one this file exists to close: a gate that answers "yes"
--- when it cannot tell. Neither was ever applied — the file had not been run on prod.
+-- Both were the SAME FAULT this file exists to close: a gate that answers "yes" when it cannot
+-- tell. Neither was ever applied — the file had not been run on prod.
 --
--- 🔴 (1) A DELETED ACCOUNT WAS ADMITTED. auth.ts refuses on three conditions; this function
---     mirrored one. public.users.deleted_at and the existence of the row itself are now part of
---     the predicate (step 4). The hard-delete case was the sharper one: deleteAccountCompletely
---     CASCADES the connect.connected_profiles row away, so the standing term read NOT EXISTS =
---     "not suspended" = may write, forever. For a Civic Spaces write our API is not in the path
---     at all, so this predicate is the ONLY gate those eleven paths have. Gate I, controls 11-12.
---     ⚠ Still NOT mirrored, and not mirrorable: auth.ts:199 refuses a token revoked by logout.
---       isTokenRevoked reads Upstash Redis over HTTP. SQL cannot see it. Named in step 4.
+-- (1) A DELETED ACCOUNT WAS ADMITTED. auth.ts refuses on three conditions; this function mirrored
+--     one. The hard-delete case is the sharper half: deleteAccountCompletely CASCADES the
+--     connect.connected_profiles row away, so the standing term read NOT EXISTS = "not suspended"
+--     = may write, permanently. For a Civic Spaces write our API is not in the path at all, so
+--     this predicate is the ONLY gate those paths have. Step 4; gate I; controls 11 and 12.
+--     NOT mirrored and not mirrorable: auth.ts:199 refuses a token revoked by logout.
+--     isTokenRevoked reads Upstash Redis over HTTP, so SQL cannot see it. Named in step 4.
 --
--- 🔴 (2) AN UNLINKED WorkOS TOKEN WAS ADMITTED UNCONDITIONALLY. The non-uuid branch returned
---     TRUE on the reasoning that a non-uuid id is a civic_spaces persona. The other value that
---     arrives there is a WorkOS `sub` on a token whose external_id was never written
---     (workosProvisionService.ts:155) — an Accounts account we FAILED TO RESOLVE, which our own
---     API refuses outright (tokenIdentity.test.ts:106-109). Claim POSITION cannot separate them:
---     both arrive in `sub`. So the branch now fails closed. Nothing is lost — ACCOUNTS-REPLY-6
---     §3 measured all four persona ids as absent from public.users and from auth, so none of
---     them can present a token. Gate F, control 10.
+-- (2) AN UNLINKED WorkOS TOKEN WAS ADMITTED UNCONDITIONALLY. The non-uuid branch returned TRUE on
+--     the reasoning "not an Accounts account, so not a suspended one". True of a civic_spaces
+--     persona id, FALSE of the other value that reaches it: a WorkOS sub on a token whose
+--     external_id was never written (workosProvisionService.ts:155), which our own API refuses
+--     (tokenIdentity.test.ts:106-109). Claim POSITION cannot separate them — both arrive in sub.
+--     The branch now fails closed. Nothing is lost: ACCOUNTS-REPLY-6 S3 measured all four persona
+--     ids as absent from public.users and from auth, so none can present a token. Gate F,
+--     control 10.
 --
--- 🔴 THE SCOPE THIS GUARDS GREW ON THE SAME DAY. Civic Spaces note 7 §6 rules ELEVEN write paths
---    behind this predicate, moderation included (action_log_insert_moderator,
---    flags_update_moderator), with flags_insert_own, both blocks paths and notifications_update_own
---    deliberately left open. Their earlier inventory said eight.
+-- SCOPE GREW THE SAME DAY: Civic Spaces note 7 S6 rules ELEVEN write paths behind this predicate,
+-- moderation included, where their earlier inventory said eight.
 --
 -- CONTROLS — every gate below was WATCHED FAILING before this file was trusted.
 -- ------------------------------------------------------------------------------
@@ -533,115 +530,7 @@ BEGIN
   -- Every non-uuid id actually present in their directory.
   FOR v_persona IN
     SELECT user_id FROM civic_spaces.connected_profiles
-     WHERE user_id !~* '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}
-
--- Gate G — 🔴🔴 IT FAILS CLOSED. Absent, blank, malformed and identity-less claims all return
--- FALSE. This is the gate a future "simplification" would trip, and control 2 proves it fires.
-DO $gate_g$
-DECLARE v_r boolean;
-BEGIN
-  PERFORM set_config('request.jwt.claims', '', true);
-  v_r := connect.caller_may_write();
-  IF v_r IS DISTINCT FROM false THEN
-    RAISE EXCEPTION 'CC_0613 gate G: blank claims returned % — the predicate FAILS OPEN', v_r;
-  END IF;
-
-  PERFORM set_config('request.jwt.claims', 'this is not json', true);
-  v_r := connect.caller_may_write();
-  IF v_r IS DISTINCT FROM false THEN
-    RAISE EXCEPTION 'CC_0613 gate G: malformed claims returned % — the predicate FAILS OPEN', v_r;
-  END IF;
-
-  PERFORM set_config('request.jwt.claims', '{"role":"authenticated"}', true);
-  v_r := connect.caller_may_write();
-  IF v_r IS DISTINCT FROM false THEN
-    RAISE EXCEPTION 'CC_0613 gate G: claims with no external_id and no sub returned % — the predicate FAILS OPEN', v_r;
-  END IF;
-
-  PERFORM set_config('request.jwt.claims', '{"sub":"","external_id":"   "}', true);
-  v_r := connect.caller_may_write();
-  IF v_r IS DISTINCT FROM false THEN
-    RAISE EXCEPTION 'CC_0613 gate G: blank-string claims returned % — the predicate FAILS OPEN', v_r;
-  END IF;
-
-  PERFORM set_config('request.jwt.claims', '', true);
-  RAISE NOTICE 'CC_0613 gate G ok: absent, blank, malformed and identity-less claims all refuse';
-END;
-$gate_g$;
-
--- Gate H — AS THE REAL ROLE, WITH THE REAL TOKEN SHAPE.
--- Gates A-G run as the migration's own superuser role, which can call anything and bypasses RLS.
--- They cannot see a missing GRANT, and they cannot see a function that only works because the
--- caller was privileged.
--- 🔴🔴 THE CLAIM SHAPE IS THE POINT. Production sends external_id = our uuid and sub = `user_01…`
---      (a WorkOS id). An earlier draft of this gate fabricated a uuid `sub`, which NO REAL TOKEN
---      HAS — and with that shape the gate PASSED against a SECURITY INVOKER function, because
---      auth.uid() parses a uuid sub happily. Measured 2026-12-11: auth.uid() returns the uuid for
---      a uuid sub, and RAISES 22P02 for `user_01…` — and it reads `sub` only, ignoring
---      external_id, so the realistic shape raises too. A control set uniform in a property the
---      thing under test depends on cannot test that property.
--- 🔴 With the realistic shape this gate catches a missing SECURITY DEFINER on its own (control 9),
---    independently of gate A, because the RLS policy on connect.connected_profiles calls auth.uid().
--- 🔴🔴 WHAT IT STILL CANNOT PROVE: that an INSERT is stopped. That needs a policy, and the
---      policies are Civic Spaces'. See the header for the end-to-end proof run in the dry run.
-DO $gate_h$
-DECLARE v_id uuid; v_claims text; v_active boolean; v_susp boolean;
-BEGIN
-  SELECT user_id INTO v_id
-    FROM connect.connected_profiles
-   WHERE account_standing = 'active' AND deleted_at IS NULL
-   ORDER BY user_id LIMIT 1;
-  IF v_id IS NULL THEN
-    RAISE EXCEPTION 'CC_0613 gate H: no account to test with — gate examined nothing';
-  END IF;
-
-  -- The production shape: the uuid in external_id, a WorkOS id in sub.
-  v_claims := json_build_object('external_id', v_id::text, 'sub', 'user_01GATEHPROBE000000')::text;
-  PERFORM set_config('request.jwt.claims', v_claims, true);
-
-  SET LOCAL ROLE authenticated;
-  v_active := connect.caller_may_write();
-  RESET ROLE;
-
-  UPDATE connect.connected_profiles SET account_standing = 'suspended' WHERE user_id = v_id;
-  IF (SELECT account_standing FROM connect.connected_profiles WHERE user_id = v_id) <> 'suspended' THEN
-    RAISE EXCEPTION 'CC_0613 gate H: the test suspension did not take — refusing to read a verdict from it';
-  END IF;
-
-  SET LOCAL ROLE authenticated;
-  v_susp := connect.caller_may_write();
-  RESET ROLE;
-
-  UPDATE connect.connected_profiles SET account_standing = 'active' WHERE user_id = v_id;
-  PERFORM set_config('request.jwt.claims', '', true);
-
-  IF v_active IS DISTINCT FROM true THEN
-    RAISE EXCEPTION 'CC_0613 gate H: as `authenticated` with a real token shape, an ACTIVE account returned % — this would lock everyone out', v_active;
-  END IF;
-  IF v_susp IS DISTINCT FROM false THEN
-    RAISE EXCEPTION 'CC_0613 gate H: as `authenticated` with a real token shape, a SUSPENDED account returned % — the predicate does not work for the role that calls it', v_susp;
-  END IF;
-  IF (SELECT account_standing FROM connect.connected_profiles WHERE user_id = v_id) <> 'active' THEN
-    RAISE EXCEPTION 'CC_0613 gate H: failed to restore the test account to active';
-  END IF;
-  RAISE NOTICE 'CC_0613 gate H ok: as `authenticated`, with external_id/sub shaped as production sends them, active may write and suspended may not';
-END;
-$gate_h$;
-
--- Closing notice.
-DO $notice$
-DECLARE v_suspended integer; v_profiles integer;
-BEGIN
-  SELECT count(*) FILTER (WHERE account_standing <> 'active'), count(*)
-    INTO v_suspended, v_profiles
-    FROM connect.connected_profiles
-   WHERE deleted_at IS NULL;
-  RAISE NOTICE 'CC_0613 done: connect.caller_may_write() is live. % of % live Accounts profiles are suspended. The predicate is ready; Civic Spaces'' policies are what make it bite.', v_suspended, v_profiles;
-END;
-$notice$;
-
-COMMIT;
-
+     WHERE user_id !~* '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
   LOOP
     PERFORM set_config('request.jwt.claims', json_build_object('sub', v_persona)::text, true);
     IF connect.caller_may_write() THEN
