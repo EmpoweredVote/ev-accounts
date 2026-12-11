@@ -146,8 +146,25 @@ also run into.
   older than 90 days, with the same checks. Roll calls already stored for the file must come out the same, or nothing
   of the file is written and `OCR reading disagrees <sha256>` is raised; newly clean roll calls are added. Digital
   files are not re-read. The stand-in takes `--reread-scans` (with `--twice`) to try it without a database.
-- **The engine is not bit-for-bit portable.** tesseract.js picks a wasm build by CPU feature (relaxed SIMD, SIMD or
-  plain), and the text copy records which. The same file may read differently on another machine.
+- **The OCR reading depends on the machine that renders the page, not on the engine build.** Measured 2026-12-12
+  after Chris's Mac (Apple Silicon, Node 26) read three scans differently from x86 Linux (Node 22): 345 roll calls
+  written against 348. The suspected cause, tesseract.js's relaxed-SIMD build, was not it: `simd-lstm`,
+  `relaxedsimd-lstm` and `lstm` give byte-identical text on x86 and on ARM Linux. The page images differ before
+  Tesseract reads them:
+  - **Node major version.** From Node 26 (which has `Float16Array`) pdfjs stores font glyph paths as Float16, which
+    moves pixels on scans carrying a copier's invisible text layer (2025-10-28, 2025-11-18). Deleting
+    `globalThis.Float16Array` before loading pdfjs under Node 26 restores the Node 22 image.
+  - **CPU architecture.** 2025-01-14 (no text layer) renders differently on ARM than on x86 on Node 22 and 26.
+
+  None of these differences wrote a wrong vote; each refused or admitted a roll call on a misread heading or line. So:
+  the job names its build (`OCR_CORE_BUILD = 'simd-lstm'`, same speed as relaxed SIMD, about 3.1 s a page; plain
+  `lstm` is about 9 s). The text copy's header records the build (`engine`) and what drew the images (`render`:
+  pdfjs version, Node major, CPU). The stand-in and dry run refuse a Node major other than `backend/.node-version`
+  (`--any-node` overrides), and each architecture has its own expected summary (`expected-summary.json` for x64, as
+  on Render; `expected-summary-arm64.json` for Apple Silicon). `ocr.test.ts` pins three pages of 2025-10-14 byte for
+  byte, and CI (x86 Linux, Node 22) runs it on every push. `scripts/local-record/ocr-fingerprint.ts` says whether a
+  difference on a new machine is in the page images or in the engine. ⚠ Raising `.node-version` to 26 changes the
+  reading of some scans: re-make both expected summaries and run `local-record-reread-scans` in the same change.
 
 ## How the job treats what it writes (Chris's rulings, 2026-12-10)
 

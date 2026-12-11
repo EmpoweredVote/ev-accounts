@@ -126,7 +126,7 @@ export interface CountyOcrOutput {
   text: string;
   pageCount: number;
   pages: { page: number; words: number; meanConfidence: number }[];
-  engine: { name: string; version: string; core: string; model: string; dpi: number; mastheadDpi: number };
+  engine: { name: string; version: string; core: string; model: string; dpi: number; mastheadDpi: number; render?: string };
 }
 
 export interface CountyDeps {
@@ -439,6 +439,7 @@ export function ocrTextCopy(url: string, sha256: string, d: Extract<CountyDocTex
     `source_url: ${url}`,
     `source_sha256: ${sha256}`,
     `engine: ${e.name} ${e.version} (core ${e.core}), model ${e.model}, ${e.dpi} dpi (masthead at ${e.mastheadDpi} dpi)`,
+    `render: ${e.render ?? 'not recorded'}`,
     `copier_text_layer: ${d.copierTextLayer ? 'present, not used' : 'none'}`,
     `page_confidence: ${conf}`,
     `name_reads (closed list, edit distance 1): ${nameLine}`,
@@ -692,7 +693,7 @@ export async function runCounty(
     const d = m.date;
     report.textSource = 'ocr';
     const e = doc.ocr.engine;
-    const engine = `${e.name} ${e.version} core ${e.core} ${e.model} ${e.dpi} dpi, masthead ${e.mastheadDpi}`;
+    const engine = `${e.name} ${e.version} core ${e.core} ${e.model} ${e.dpi} dpi, masthead ${e.mastheadDpi}${e.render ? `, render ${e.render}` : ''}`;
     report.ocr = { core: e.core, textSha256: sha256Hex(new TextEncoder().encode(doc.text)) };
     let parse: CountyMinutesParse | null = null;
     let reads: NameRead[] = [];

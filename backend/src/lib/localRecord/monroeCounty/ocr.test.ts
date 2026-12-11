@@ -102,11 +102,12 @@ describe('wordsToItems + ocrLayoutText', () => {
   });
 });
 
-// Cross-machine determinism (2026-12-12). The same scans read differently on Chris's Apple Silicon Mac and on x86
-// Linux when tesseract.js picked its relaxed-SIMD build by itself; the job now forces OCR_CORE_BUILD. These pages are
-// pinned byte for byte from that build, and CI's backend job (x86 Linux, Node 22, as on Render) runs them on every
-// push. A different text here means this machine's OCR is not the one the expected summary was made with:
-// scripts/local-record/ocr-fingerprint.ts says whether the page images or the engine differ.
+// Cross-machine determinism (2026-12-12). Chris's Apple Silicon Mac on Node 26 read three scans differently from x86
+// Linux on Node 22. The cause was the page images (pdfjs under Node 26, and ARM), not the wasm build: see
+// OCR_CORE_BUILD. These pages are pinned byte for byte from x86 Linux on Node 22, the machine Render runs, and CI's
+// backend job (x86 Linux, Node 22) runs them on every push. A different text here means this machine's OCR is not the
+// one the expected summary was made with: scripts/local-record/ocr-fingerprint.ts says whether the page images or the
+// engine differ.
 describe('OCR gives the pinned text on this machine (2025-10-14, pages 1, 3 and 4)', () => {
   const scan = new URL('./__fixtures__/scans/2025-10-14.pdf', import.meta.url);
   const pinned = readFileSync(new URL('./__fixtures__/ocr/2025-10-14-pages-1-3-4.txt', import.meta.url), 'utf8');
@@ -139,6 +140,7 @@ describe('the OCR engine on a real scan (2025-08-26, 2 pages)', () => {
   it('reads its model from node_modules, never the network', () => {
     expect(existsSync(`${modelDir()}/eng.traineddata.gz`)).toBe(true);
     expect(ocrEngine()).toMatchObject({ name: 'tesseract.js', model: 'eng 4.0.0_best_int', dpi: 300, mastheadDpi: 600 });
+    expect(ocrEngine().render).toBe(`pdfjs 6.5.438, node ${process.versions.node.split('.')[0]}, ${process.arch}`);
   });
 
   it('refuses to start when the model directory is missing (no fallback download)', async () => {

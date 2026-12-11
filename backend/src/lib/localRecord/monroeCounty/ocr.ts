@@ -57,6 +57,12 @@ export interface OcrEngine {
   model: string;
   dpi: number;
   mastheadDpi: number;
+  /**
+   * What drew the page images Tesseract read: the pdfjs version, the Node major version and the CPU architecture.
+   * The same file can render to different pixels under another Node major or on another architecture (see
+   * OCR_CORE_BUILD), and different pixels can read as different text, so this is recorded beside the engine.
+   */
+  render: string;
 }
 
 export interface OcrPage {
@@ -97,25 +103,32 @@ const require = createRequire(import.meta.url);
 export type CoreBuild = 'simd-lstm' | 'lstm' | 'relaxedsimd-lstm';
 /**
  * The wasm build every OCR run loads, on every machine. tesseract.js on its own picks the build by CPU feature
- * (worker-script/node/getCore.js: relaxed SIMD when the runtime has it, else SIMD, else plain). Relaxed SIMD
- * instructions are allowed by the WebAssembly spec to give different results on different CPUs (the int8 dot product
- * and the fused multiply-add are implementation-defined), and Tesseract's integer LSTM runs on exactly those. On
- * 2026-12-12 the same three scans read differently on Chris's Apple Silicon Mac and on x86 Linux, both on
- * `relaxedsimd-lstm` (2025-01-14, 2025-10-28, 2025-11-18). Plain SIMD is deterministic by the spec, so the job forces
- * it. Fixed-width SIMD is in every Node the job can run on (Node 16.4 on); if it were missing the worker fails to
- * start instead of falling back silently.
+ * (worker-script/node/getCore.js: relaxed SIMD when the runtime has it, else SIMD, else plain). The job names it
+ * instead, so the build is the same everywhere and is recorded.
+ *
+ * Measured 2026-12-12 (PR #2195): the build is NOT what made Chris's Apple Silicon Mac read three scans differently.
+ * `simd-lstm`, `relaxedsimd-lstm` and `lstm` gave byte-identical text on x86 here, on CI x86 and on CI ARM Linux. The
+ * difference is in the page images, before Tesseract sees them:
+ *   - Node major version. Under Node 26, which has `Float16Array`, pdfjs stores font glyph paths as Float16
+ *     (`FeatureTest.isFloat16ArraySupported`). That moves pixels on scans that carry a copier's invisible text layer
+ *     (2025-10-28, 2025-11-18). Deleting `globalThis.Float16Array` before loading pdfjs under Node 26 gives the
+ *     Node 22 image again. Render runs Node 22 (`backend/.node-version`).
+ *   - CPU architecture. 2025-01-14 (no text layer) renders differently on ARM than on x86 under both Node 22 and 26.
+ * ARM Linux on Node 26 reproduced the Mac's three meetings exactly. Speed: simd-lstm and relaxedsimd-lstm both take
+ * about 3.1 s a page on x86; plain lstm about 9 s.
  */
 export const OCR_CORE_BUILD: CoreBuild = 'simd-lstm';
 
 /**
  * The engine as recorded on every OCR text copy. `core` names the tesseract.js-core version and the wasm build the
- * worker loaded (`OCR_CORE_BUILD`, never detected per machine). Builds may differ in output, so it is recorded.
+ * worker loaded (`OCR_CORE_BUILD`, never detected per machine); `render` names what drew the page images.
  */
 export function ocrEngine(build: string = OCR_CORE_BUILD): OcrEngine {
   const v = (p: string) => (require(p) as { version: string }).version;
   return {
     name: 'tesseract.js', version: v('tesseract.js/package.json'), core: `${v('tesseract.js-core/package.json')} ${build}`, model: `eng ${OCR_MODEL}`,
     dpi: OCR_DPI, mastheadDpi: OCR_MASTHEAD_DPI,
+    render: `pdfjs ${v('pdfjs-dist/package.json')}, node ${process.versions.node.split('.')[0]}, ${process.arch}`,
   };
 }
 

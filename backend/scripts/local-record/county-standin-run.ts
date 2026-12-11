@@ -21,6 +21,7 @@
 //                    county-dry-run.ts --summary writes; compare two with county-summary-compare.ts
 //   --reread-scans   read again every scan already OCR'd, outside the re-check window too (runCounty rereadScans), as
 //                    the local-record-reread-scans job does. Only meaningful with --twice: the second run re-reads.
+//   --any-node       run on a Node major other than backend/.node-version (refused by default, see render-environment.ts)
 //
 // In a cloud session Node's fetch needs the proxy: NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=<bundle>.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -36,6 +37,7 @@ import { runCounty, type CountyDeps } from '../../src/lib/localRecord/monroeCoun
 import { detectScan } from '../../src/lib/localRecord/monroeCounty/scanDetect.js';
 import { countySummary } from '../../src/lib/localRecord/monroeCounty/summary.js';
 import { parseCityConfigs } from '../../src/lib/localRecord/refresh.js';
+import { checkRenderEnvironment } from './render-environment.js';
 
 const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.url);
 
@@ -43,9 +45,10 @@ async function main() {
   const { values } = parseArgs({
     options: {
       dates: { type: 'string' }, now: { type: 'string' }, out: { type: 'string' }, summary: { type: 'string' }, twice: { type: 'boolean' }, labels: { type: 'string' },
-      all: { type: 'boolean' }, 'no-ocr': { type: 'boolean' }, cache: { type: 'string' }, 'reread-scans': { type: 'boolean' },
+      all: { type: 'boolean' }, 'no-ocr': { type: 'boolean' }, cache: { type: 'string' }, 'reread-scans': { type: 'boolean' }, 'any-node': { type: 'boolean' },
     },
   });
+  if (!values['no-ocr']) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
   if (!values.dates && !values.all) throw new Error('--dates (comma-separated meeting dates) or --all is required');
   const only = values.all ? undefined : values.dates!.split(',').map((s) => s.trim());
   const now = new Date(`${values.now ?? new Date().toISOString().slice(0, 10)}T12:00:00Z`);
@@ -98,7 +101,7 @@ async function main() {
   );
 
   if (values.summary) {
-    const sum = countySummary(result.meetings, { scope: city.scope, now: now.toISOString().slice(0, 10), producedBy: 'stand-in' });
+    const sum = countySummary(result.meetings, { scope: city.scope, now: now.toISOString().slice(0, 10), producedBy: `stand-in, node ${process.versions.node} ${process.arch}` });
     writeFileSync(values.summary, `${JSON.stringify(sum, null, 2)}\n`);
     console.log(`wrote summary ${values.summary}`);
   }
