@@ -135,6 +135,16 @@ const day = (votes: Array<Partial<JournalDay['votes'][number]>>, file = '85RSJ04
 
 describe('buildTxSenateSupplement', () => {
   const base = 'https://journals.senate.texas.gov/SJRNL/85R/HTML/';
+  it('keeps two senators of one surname apart by the initial the journal prints (89R "A. Hinojosa" and "J. Hinojosa")', () => {
+    // 89RSJ04-28-F.HTM #rv67 (SB 1395 amendment): J. Hinojosa yea, A. Hinojosa nay. Keyed on the surname, the two would merge.
+    const roster = ['A. Hinojosa', 'Ames', 'Burr', 'J. Hinojosa'];
+    const r = buildTxSenateSupplement([day([{ yea: 3, nay: 1, lists: { Nays: ['A. Hinojosa'] } }])], { roster, state: 'TX', session: '89', baseUrl: base, fetchedAt: 'x' });
+    expect(r.supplement.bills['SB 1'][0].groups).toEqual({ Yea: ['Ames', 'Burr', 'J. Hinojosa'], Nay: ['A. Hinojosa'], 'Absent or not voting': [] });
+    const p = parseTxSenateJournalDay(page(TITLE, H('SENATE BILL 1 ON THIRD READING'),
+      P('The bill was read third time and was passed by the following vote:&nbsp;&nbsp;Yeas&nbsp;3, Nays&nbsp;1.'), P('Nays:&nbsp;&nbsp;A. Hinojosa.')), 'x.HTM');
+    expect(p.votes[0].lists).toEqual({ Nays: ['A. Hinojosa'] });
+  });
+
   it('infers the ayes (roster less nays, absentees and present-not-voting) and checks them against the printed tally', () => {
     const r = buildTxSenateSupplement([day([{ yea: 3, nay: 1, lists: { Nays: ['Cole'], 'Absent-excused': ['Taylor of Collin'] } }])], { roster: ROSTER, state: 'TX', session: '85', baseUrl: base, fetchedAt: '2026-12-09' });
     const rc = r.supplement.bills['SB 1'][0];
