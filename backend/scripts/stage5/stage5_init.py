@@ -9,7 +9,9 @@ until every file exists and the profile carries the runner's "set_up_ok".
 Writes into `<research root>/s3-prep-<key>/stage5/`, never over an existing file:
   roster.tsv          topic:stage5-roster (read-only against the database)
   coder-config.json   the draft season's pinned revision: question, rungs, codebook version
-  coder-rulings.md    the topic-neutral standing rules only (templates/stage5-coder-rulings-standing.md)
+  coder-notes.md      the runner's own notes (written once, never generated)
+  coder-rulings.md    generated from the rulings store: `npm run rulings -- build --coder-sheet <stage5> --topic <key>`,
+                      then coder-notes.md verbatim. Edit coder-notes.md, never this file.
   topic-profile.json  from templates/stage5-topic-profile.example.json: no skip rule, no record script, no sides,
                       search lists marked DRAFT (one line per rung, to be rewritten by the session from the ladder)
   STATE-QUEUE.md      every state with 20 or more sitting state-level people on the roster: states with a
@@ -21,7 +23,7 @@ It writes nothing to the database. --print shows what it would write and writes 
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import csv, json, re
+import csv, json, re, subprocess
 from collections import Counter
 from next_step import BACKEND, RESEARCH, S3, SKILL, db_json, sh
 
@@ -83,6 +85,22 @@ def link_queue(S, key, H, dry):
     os.symlink(src, dst); return f'linked {dst} -> {src} (where NEXT.md reads the queue)'
 
 
+def coder_rulings(S, key, dry):
+    """coder-notes.md (the runner's own notes, never generated), then the generated coder-rulings.md built from the rulings store."""
+    notes = os.path.join(S, 'coder-notes.md')
+    if dry: return 'would write coder-notes.md and build coder-rulings.md from the rulings store'
+    if not os.path.exists(notes):
+        open(notes, 'w').write(
+            f'<!-- {key}: notes and bill readings for this topic go below, one `## <title> {{all}}` or `{{xx}}` section each. '
+            'Nothing here is copied from another topic. -->\n')
+    # An argument list, not a shell string: a path with spaces stays one argument.
+    p = subprocess.run(['npm', 'run', '-s', '--prefix', BACKEND, 'rulings', '--', 'build', '--coder-sheet', S, '--topic', key],
+                       capture_output=True, text=True, cwd=BACKEND)
+    out = (p.stdout + p.stderr).strip()
+    if p.returncode: raise SystemExit(f'building coder-rulings.md failed: {out[-400:]}')
+    return 'wrote coder-notes.md; built coder-rulings.md from the rulings store: ' + ' '.join(out.splitlines()[-2:])[:300]
+
+
 def main():
     key = opt('--topic', required=True, usage=USAGE); dry = '--print' in sys.argv
     R = os.path.join(RESEARCH, f's3-prep-{key}'); S = os.path.join(R, 'stage5'); did = []
@@ -105,9 +123,7 @@ def main():
             'date': sh('date +%Y-%m-%d')[1], 'ladder_text': text, 'evidence_basis_by_level': EVIDENCE,
             'coder_summaries': True}, indent=1) + '\n')
     if not have('coder-rulings.md'):
-        std = open(os.path.join(ROOT, SKILL, 'templates', 'stage5-coder-rulings-standing.md')).read()
-        write('coder-rulings.md', std.rstrip() + '\n\n' + f'<!-- {key}: rulings for this topic go below, one `## <title> {{all}}` or `{{xx}}` section each. '
-              'Nothing here is copied from another topic. -->\n')
+        did.append(coder_rulings(S, key, dry))
     if not have('topic-profile.json'):
         p = json.load(open(os.path.join(ROOT, SKILL, 'templates', 'stage5-topic-profile.example.json')))
         p.update({'topic_key': key, 'label': f'{key} S3 Stage 5', 'topic_name': lad[0]['title'].lower(), 'research': R, 'stage5': S,

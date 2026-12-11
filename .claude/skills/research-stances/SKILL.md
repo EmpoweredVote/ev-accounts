@@ -29,14 +29,13 @@ ev-accounts repo. If you are reading this anywhere else, stop and use the ev-acc
 
 ## 🔴 Rules that hold at every step
 
-1. **Research inline, one politician per run** (ruling 2026-08-24, reaffirmed 2026-09-23). Never
-   dispatch a sub-agent for research, for the 4a(ii) judgment pass, or for the 4e audit judgment.
-   `politician-stance-researcher` is a reference file to Read, not an agent to launch.
+Read `../season-topic-prep/sheets/researcher.md` first: it is generated from the rulings store and holds the full text of the dated rulings (rules 1, 3 and 8).
+
+1. **Research inline, one politician per run** — a dated ruling; full text in `../season-topic-prep/sheets/researcher.md`.
 2. **Rung text comes only from the bundle's `TOPIC SCALE REFERENCE`** (the open season's served text).
    Never `inform.compass_stances` (frozen at v1), never an `is_live` filter, never a ladder from memory
    or a file. Never assume polarity: value 1 is not "conservative"; read each ladder.
-3. **Review-all is the default; nothing auto-publishes** (ruling 2026-09-22). `--auto-push` only as a
-   deliberate, per-run operator decision. No env var turns it on.
+3. **Review-all is the default; nothing auto-publishes** — a dated ruling; full text in `../season-topic-prep/sheets/researcher.md`.
 4. **Never edit past the gate.** Never edit `value`, `reasoning`, `evidence_type`, source URLs or
    snippets to clear a finding: re-research the pair. **One row per (full_name, topic_key)**: a
    re-research REPLACES the pair's rows in research.csv and evidence.csv; never append a second row.
@@ -44,8 +43,7 @@ ev-accounts repo. If you are reading this anywhere else, stop and use the ev-acc
    verbatim snippet of 25+ contiguous words. A search result is only a lead. No Playwright.
 6. **Party is never evidence.** Never name a party, label or party-typical position in reasoning.
 7. **No vote411.org or thevoterguide.org URL in any source_url** (LWV terms) — pointer only.
-8. **Ballotpedia only as a Candidate Connection `#Campaign_themes` deep link** (ruling 2026-11-02),
-   never Ballotpedia alone, and never hand-append the anchor.
+8. **Ballotpedia only as a Candidate Connection deep link** — a dated ruling; full text in `../season-topic-prep/sheets/researcher.md`.
 9. **Evidence must describe THIS chair, not a direction.** If two or three chairs fit, leave it blank.
    "The least extreme chair" is a tiebreaker, not evidence. A blank says why.
 10. **Quotes go in as DRAFTS (`readrank_selected=false`), then `audit-quotes --include-drafts`, then

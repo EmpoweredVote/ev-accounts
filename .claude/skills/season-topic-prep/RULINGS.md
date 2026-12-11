@@ -973,6 +973,24 @@ topic; if a topic seems to need the same reading, ask for a ruling and point to 
 - **Scope:** the Season 3 revision 4 of `gun-policy` only (CA_0338).
 - **Contrast:** the strict single-subject test (codebook V4.1).
 
+## Research-stances rulings
+
+Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
+these entries with their full text.
+
+### Research inline, one politician per run
+**Research inline, one politician per run** (ruling 2026-08-24, reaffirmed 2026-09-23). Never
+dispatch a sub-agent for research, for the 4a(ii) judgment pass, or for the 4e audit judgment.
+`politician-stance-researcher` is a reference file to Read, not an agent to launch.
+
+### Review-all is the default; nothing auto-publishes
+**Review-all is the default; nothing auto-publishes** (ruling 2026-09-22). `--auto-push` only as a
+deliberate, per-run operator decision. No env var turns it on.
+
+### Ballotpedia only as a Candidate Connection deep link
+**Ballotpedia only as a Candidate Connection `#Campaign_themes` deep link** (ruling 2026-11-02),
+never Ballotpedia alone, and never hand-append the anchor.
+
 ## How to add a ruling
 
 Rulings are files in `rulings/`, one per ruling. This page is built from them. Never edit it by hand.

@@ -24,7 +24,7 @@ stage starts, never before, and do not work a stage from this card alone.
 
 ## Before every stage
 
-1. Read the parts of [RULINGS.md](RULINGS.md) your stage needs, not the whole file. A ruling there is applied, not
+1. Read your role's sheet in [sheets/](sheets/) (`census.md`, `drafter.md`, `validator.md`, `desk.md`, `researcher.md`): it is generated from the rulings store. For any other question run `npm run rulings --prefix backend -- find "<question>"`. [RULINGS.md](RULINGS.md) stays the full reference: read the parts your stage needs, not the whole file. A ruling there is applied, not
    re-argued. Always: its opening lines, "The ladder rulebook", "Coding rulings" and your topic's entries under
    "Topic-scoped readings". Also: "Census and test-set rulings" for Stages 0a–1 and the Source path; "Process
    rulings" for Stages 2–4; "Stage 5 rulings" and "Census and test-set rulings" for Stage 5. When a step cites a
