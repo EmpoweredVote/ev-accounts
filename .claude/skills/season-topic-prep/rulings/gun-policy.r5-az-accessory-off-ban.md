@@ -14,7 +14,8 @@ names_instruments: true
 names_people: false
 coder_line: 'Reversed by "revision 6" (2026-11-21 and 2026-11-22): suppressors now show a side only and short-barrel guns are rung 4. Kept for the record; do not apply the old rung 5 reading.'
 coder_line_hash: c15abb9c72a08deb58450f389aa332a0ddd2440897738a05903df8530f4f8c46
-status: active
+status: replaced
+replaced_by: gun-policy.revision-6-rung4
 ruled:
   date: 2026-11-11
   by: Chris Andrews

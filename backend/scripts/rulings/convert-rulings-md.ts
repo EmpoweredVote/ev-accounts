@@ -183,6 +183,10 @@ const SECTION_ROLES: Record<string, string[]> = {
   'local-rulings': ['coder'],
   'topic-scoped-readings': ['coder'],
 };
+/** Entries the page itself says are reversed: stored as replaced (spec §6.1), still rendered. id -> replaced_by. */
+const REPLACED_BY: Record<string, string> = {
+  'gun-policy.r5-az-accessory-off-ban': 'gun-policy.revision-6-rung4',
+};
 const TOPIC_KEYS = ['gun-policy', 'education-equity-programs', 'voting-rights'];
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -257,7 +261,8 @@ export function convert(md: string, outDir: string): { id: string; title: string
       names_instruments: INSTRUMENT.test(e.body),
       names_people: false,
       ...(roles.includes('coder') ? { coder_line: drafted, coder_line_hash: bodyHash(e.body) } : {}),
-      status: 'active',
+      status: REPLACED_BY[id] ? 'replaced' : 'active',
+      ...(REPLACED_BY[id] ? { replaced_by: REPLACED_BY[id] } : {}),
       ruled: { date: id === 'local.lr1' ? '2026-12-06' : date, by, source: block },
     };
     if (roles.includes('coder') && !drafted) throw new Error(`${id}: coder entry without coder_line`);
