@@ -24,6 +24,9 @@
  * convert.py nd_lead_row names the row of the one sponsor the Legislative Branch's API file marks primary
  * (ndlegis.gov/api/assembly/<n>-<year>/data/bills.json, in `record_files` with its url). On a bill whose dump marks no
  * primary person, the lead row may be non-primary (billHistory.ts).
+ * Michigan (4x MI item 6): the dump marks no 2017-2018 or 2019-2020 sponsor primary; convert.py mi_lead_row names the row of
+ * the LegiScan dataset's sponsor_order 1 (the dataset already on disk, ADR 0010 source order 2), the dataset named in
+ * `record_files` by its hash.md5. Written with --only-people <the leads' people> --no-votes, which fills a NULL sponsor only.
  *
  * `routesToUnseated` (openstates-merge.ts --override-routes, task 64): a route whose member the extract does not seat in
  * the route's session (no membership of the legislature or a chamber whose dates overlap the session's, as convert.py
