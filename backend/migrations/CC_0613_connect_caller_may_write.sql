@@ -97,6 +97,34 @@
 --    zero arguments and a caller-resolved identity an anon call is harmless in substance, which is
 --    exactly why it would never be noticed. Gate B is the control.
 --
+-- THE TWO HOLES CLOSED ON 2026-12-11 (code review of #2186, findings 1 and 2)
+-- ------------------------------------------------------------------------------
+-- Both were the SAME FAULT as the one this file exists to close: a gate that answers "yes"
+-- when it cannot tell. Neither was ever applied — the file had not been run on prod.
+--
+-- 🔴 (1) A DELETED ACCOUNT WAS ADMITTED. auth.ts refuses on three conditions; this function
+--     mirrored one. public.users.deleted_at and the existence of the row itself are now part of
+--     the predicate (step 4). The hard-delete case was the sharper one: deleteAccountCompletely
+--     CASCADES the connect.connected_profiles row away, so the standing term read NOT EXISTS =
+--     "not suspended" = may write, forever. For a Civic Spaces write our API is not in the path
+--     at all, so this predicate is the ONLY gate those eleven paths have. Gate I, controls 11-12.
+--     ⚠ Still NOT mirrored, and not mirrorable: auth.ts:199 refuses a token revoked by logout.
+--       isTokenRevoked reads Upstash Redis over HTTP. SQL cannot see it. Named in step 4.
+--
+-- 🔴 (2) AN UNLINKED WorkOS TOKEN WAS ADMITTED UNCONDITIONALLY. The non-uuid branch returned
+--     TRUE on the reasoning that a non-uuid id is a civic_spaces persona. The other value that
+--     arrives there is a WorkOS `sub` on a token whose external_id was never written
+--     (workosProvisionService.ts:155) — an Accounts account we FAILED TO RESOLVE, which our own
+--     API refuses outright (tokenIdentity.test.ts:106-109). Claim POSITION cannot separate them:
+--     both arrive in `sub`. So the branch now fails closed. Nothing is lost — ACCOUNTS-REPLY-6
+--     §3 measured all four persona ids as absent from public.users and from auth, so none of
+--     them can present a token. Gate F, control 10.
+--
+-- 🔴 THE SCOPE THIS GUARDS GREW ON THE SAME DAY. Civic Spaces note 7 §6 rules ELEVEN write paths
+--    behind this predicate, moderation included (action_log_insert_moderator,
+--    flags_update_moderator), with flags_insert_own, both blocks paths and notifications_update_own
+--    deliberately left open. Their earlier inventory said eight.
+--
 -- CONTROLS — every gate below was WATCHED FAILING before this file was trusted.
 -- ------------------------------------------------------------------------------
 --   #  tamper (ONE change each)                      fired on   what it printed
@@ -121,15 +149,33 @@
 --                                                      (NOT H)
 --   9  SECURITY DEFINER dropped, GATE A NOT RUN        gate H     22P02 'invalid input syntax for
 --                                                                  type uuid: user_01GATEHPROBE…'
+--  10  non-uuid branch restored to RETURN true          gate F     'an UNLINKED WorkOS sub was
+--      (the 2026-12-10 shipping behaviour)                          admitted. A suspension cannot
+--                                                                   reach that caller'
+--  11  public.users existence term removed              gate I     'a uuid with NO public.users
+--                                                                   row was admitted'
+--  12  deleted_at term removed, existence term kept     gate I     'a SOFT-DELETED account was
+--                                                      (arm 1       admitted. auth.ts answers 401
+--                                                       PASSED)     and this predicate answered
+--                                                                   yes'
+--
+-- 🔴 CONTROLS 11 AND 12 ARE BOTH NEEDED, AND 11 ALONE WOULD HAVE HIDDEN 12. Arm 1 of gate I
+--    passes with the deleted_at term gone, because a soft-deleted user still HAS a public.users
+--    row. Two arms of one gate, each with its own tamper. Same lesson as controls 4 and 6.
 --
 -- 🔴 CONTROL 6 EXISTS BECAUSE GATES D AND E LOOK REDUNDANT AND ARE NOT. Control 4 trips both, so
 --    it cannot tell them apart. Control 6 is the fault D CANNOT SEE — every account answers "may
 --    write", which is the correct answer for every active account D examines. D passed it. A
 --    suspension silently failing to register is the exact failure this file exists to prevent.
--- 🔴 CONTROL 7 EXISTS BECAUSE THE SAFE-LOOKING CHOICE IS THE BREAKING ONE. A non-uuid id is a
---    civic_spaces-only member (4 of 11 rows on prod). "Unknown, so refuse" reads as the cautious
---    branch and would lock every one of them out of their own product, permanently, with a 42501
---    and no explanation. Not-an-Accounts-account cannot be a suspended Accounts account.
+-- 🔴🔴 CONTROL 7 WAS WRONG, AND IT IS WHY THE NON-UUID BRANCH NOW FAILS CLOSED. It read "a
+--      non-uuid id is a civic_spaces-only member, so refusing would lock all 4 of them out", and
+--      every word of the premise was checkable and unchecked. ACCOUNTS-REPLY-6 §3 measured those
+--      four rows on 2026-12-10: non-uuid ids, in NO public.users row and NO auth account, created
+--      2026-03-28 in the pre-fold-in id space. **They cannot present a token at all.** So control
+--      7 exercised the branch only with identities that can never reach it — a control that could
+--      not fail for the reason the branch existed — while the shape that DOES reach it, an
+--      unlinked WorkOS `sub`, was admitted unconditionally. Control 10 is its replacement, and
+--      gate F now asserts the refusal with a live account as the positive control.
 -- 🔴 CONTROL 8 WAS WRITTEN EXPECTING GATE H AND FIRED ON GATE B. Recorded as observed, not as
 --    predicted. Two gates reading the same ACL is why H needed control 9 to reach it at all.
 -- 🔴🔴 CONTROL 9 IS WHY GATE H USES THE PRODUCTION TOKEN SHAPE. With a fabricated uuid `sub` —
@@ -199,18 +245,49 @@ BEGIN
     RETURN false;
   END IF;
 
-  -- 3. An id that is not a uuid is not an Accounts account, so it cannot be a SUSPENDED Accounts
-  --    account. 🔴 TRUE, not false — see control 7 in the header.
+  -- 3. 🔴 A NON-UUID ID IS REFUSED. This branch returned TRUE until 2026-12-11; see "THE TWO
+  --    HOLES CLOSED ON 2026-12-11" in the header. The old reasoning was "not an Accounts account,
+  --    so not a suspended one", which is sound for a civic_spaces persona id and FALSE for the
+  --    one other value that arrives here: a WorkOS `sub` (user_01…) on a token whose external_id
+  --    is missing or blank. That is an Accounts account we FAILED TO RESOLVE, not a foreign one,
+  --    and it was waved through unconditionally. Claim position cannot tell the two apart —
+  --    civic_spaces.current_user_id() resolves external_id then sub, so a persona and an unlinked
+  --    WorkOS token both arrive in `sub`.
+  --    Nothing is locked out by refusing: the 4 non-uuid rows in civic_spaces.connected_profiles
+  --    hold ids that are in NO public.users row and NO auth account (measured 2026-12-10, reported
+  --    in ACCOUNTS-REPLY-6 §3), so none of them can present a token at all. Gate F is the control.
   IF NOT pg_input_is_valid(v_who, 'uuid') THEN
-    RETURN true;
+    RETURN false;
   END IF;
 
-  -- 4. Mirrors backend/src/middleware/auth.ts:224 exactly, and both choices there are load-bearing:
-  --      * NO ROW means Inform tier, not suspension. Absence is not suspension.
-  --      * deleted_at is IGNORED, so soft-deleting a profile cannot lift a suspension.
+  -- 4. 🔴 THE ACCOUNT MUST STILL EXIST. auth.ts refuses on THREE conditions, not one, and until
+  --    2026-12-11 this function mirrored only the third. public.users is the existence test:
+  --      * NO ROW   -> hard-deleted (or never ours). auth.ts:218 answers 401. So: FALSE.
+  --        🔴 deleteAccountCompletely CASCADES the connect.connected_profiles row away, so the
+  --        standing term below reads NOT EXISTS = "not suspended" = TRUE on a deleted account.
+  --        The existence test is what stops that, and it must come FIRST.
+  --      * deleted_at SET -> soft-deleted. auth.ts:218 answers 401. So: FALSE.
+  --    Gate I is the control for both arms.
+  --
+  --    ⚠ WHAT THIS STILL DOES NOT MIRROR, AND CANNOT: auth.ts:199 also refuses a token revoked by
+  --    logout (isTokenRevoked). That state lives in Upstash Redis, reached over HTTP, and is not
+  --    readable from SQL at all — so a signed-out token still satisfies this predicate until it
+  --    expires. Named here rather than left to be discovered. Closing it would mean writing
+  --    logout state to Postgres, which is a product decision and not this file's.
+  --
+  --    The standing term mirrors backend/src/middleware/auth.ts:224, and both choices there are
+  --    load-bearing:
+  --      * NO connected_profiles ROW means Inform tier, not suspension. Absence is not suspension.
+  --      * connected_profiles.deleted_at is IGNORED, so soft-deleting a PROFILE cannot lift a
+  --        suspension. (public.users.deleted_at above is a different column and a different act.)
   --    account_standing is NOT NULL DEFAULT 'active' (measured 2026-12-10), so <> 'active' is the
   --    whole of the condition and no NULL case can reach here.
-  RETURN NOT EXISTS (
+  RETURN EXISTS (
+    SELECT 1
+      FROM public.users u
+     WHERE u.id = v_who::uuid
+       AND u.deleted_at IS NULL
+  ) AND NOT EXISTS (
     SELECT 1
       FROM connect.connected_profiles cp
      WHERE cp.user_id = v_who::uuid
@@ -225,8 +302,10 @@ GRANT EXECUTE ON FUNCTION connect.caller_may_write() TO authenticated;
 COMMENT ON FUNCTION connect.caller_may_write() IS
   'May the CALLING account write? TRUE = yes. Resolves its own caller from request.jwt.claims '
   '(external_id, then sub), identically to civic_spaces.current_user_id(). FALSE when suspended '
-  'per connect.connected_profiles.account_standing, and FALSE when no identity can be resolved '
-  '(fails closed). TRUE for a non-uuid id: not an Accounts account, so not a suspended one. '
+  'per connect.connected_profiles.account_standing, FALSE when the account is deleted (no '
+  'public.users row, or users.deleted_at set), and FALSE when no identity can be resolved '
+  '(fails closed). FALSE for a non-uuid id — it cannot be shown to be a live Accounts account. '
+  'DOES NOT see a token revoked by logout: that state is in Redis, not SQL. '
   'Absence of a row = Inform tier = not suspended. Soft-delete does not lift a suspension. '
   'Zero arguments on purpose: an id parameter would let any caller enumerate who is suspended. '
   'SECURITY DEFINER because the table RLS calls auth.uid(), which raises 22P02 on WorkOS tokens. '
@@ -436,15 +515,137 @@ $gate_e$;
 -- 🔴 Tested against ids taken from the live data as well as a literal: if the personas are ever
 --    deleted the gate says so instead of quietly passing on a literal it made up.
 DO $gate_f$
-DECLARE v_persona text; v_n integer := 0;
+DECLARE v_persona text; v_n integer := 0; v_live uuid;
 BEGIN
+  -- 🔴 THE CONTROL COMES FIRST. Every assertion below is a REFUSAL, and a predicate that refuses
+  --    everyone would satisfy all of them vacuously. Prove it can still say yes.
+  SELECT user_id INTO v_live FROM connect.connected_profiles
+   WHERE account_standing = 'active' AND deleted_at IS NULL ORDER BY user_id LIMIT 1;
+  IF v_live IS NULL THEN
+    RAISE EXCEPTION 'CC_0613 gate F: no live account to control with. This gate examined NOTHING and refuses a verdict';
+  END IF;
+  PERFORM set_config('request.jwt.claims',
+    json_build_object('external_id', v_live::text, 'sub', 'user_01GATEFCONTROL000')::text, true);
+  IF NOT connect.caller_may_write() THEN
+    RAISE EXCEPTION 'CC_0613 gate F: the control failed - a LIVE account was refused, so the refusals below prove nothing';
+  END IF;
+
+  -- Every non-uuid id actually present in their directory.
   FOR v_persona IN
     SELECT user_id FROM civic_spaces.connected_profiles
-     WHERE user_id !~* '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$'
+     WHERE user_id !~* '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}
+
+-- Gate G — 🔴🔴 IT FAILS CLOSED. Absent, blank, malformed and identity-less claims all return
+-- FALSE. This is the gate a future "simplification" would trip, and control 2 proves it fires.
+DO $gate_g$
+DECLARE v_r boolean;
+BEGIN
+  PERFORM set_config('request.jwt.claims', '', true);
+  v_r := connect.caller_may_write();
+  IF v_r IS DISTINCT FROM false THEN
+    RAISE EXCEPTION 'CC_0613 gate G: blank claims returned % — the predicate FAILS OPEN', v_r;
+  END IF;
+
+  PERFORM set_config('request.jwt.claims', 'this is not json', true);
+  v_r := connect.caller_may_write();
+  IF v_r IS DISTINCT FROM false THEN
+    RAISE EXCEPTION 'CC_0613 gate G: malformed claims returned % — the predicate FAILS OPEN', v_r;
+  END IF;
+
+  PERFORM set_config('request.jwt.claims', '{"role":"authenticated"}', true);
+  v_r := connect.caller_may_write();
+  IF v_r IS DISTINCT FROM false THEN
+    RAISE EXCEPTION 'CC_0613 gate G: claims with no external_id and no sub returned % — the predicate FAILS OPEN', v_r;
+  END IF;
+
+  PERFORM set_config('request.jwt.claims', '{"sub":"","external_id":"   "}', true);
+  v_r := connect.caller_may_write();
+  IF v_r IS DISTINCT FROM false THEN
+    RAISE EXCEPTION 'CC_0613 gate G: blank-string claims returned % — the predicate FAILS OPEN', v_r;
+  END IF;
+
+  PERFORM set_config('request.jwt.claims', '', true);
+  RAISE NOTICE 'CC_0613 gate G ok: absent, blank, malformed and identity-less claims all refuse';
+END;
+$gate_g$;
+
+-- Gate H — AS THE REAL ROLE, WITH THE REAL TOKEN SHAPE.
+-- Gates A-G run as the migration's own superuser role, which can call anything and bypasses RLS.
+-- They cannot see a missing GRANT, and they cannot see a function that only works because the
+-- caller was privileged.
+-- 🔴🔴 THE CLAIM SHAPE IS THE POINT. Production sends external_id = our uuid and sub = `user_01…`
+--      (a WorkOS id). An earlier draft of this gate fabricated a uuid `sub`, which NO REAL TOKEN
+--      HAS — and with that shape the gate PASSED against a SECURITY INVOKER function, because
+--      auth.uid() parses a uuid sub happily. Measured 2026-12-11: auth.uid() returns the uuid for
+--      a uuid sub, and RAISES 22P02 for `user_01…` — and it reads `sub` only, ignoring
+--      external_id, so the realistic shape raises too. A control set uniform in a property the
+--      thing under test depends on cannot test that property.
+-- 🔴 With the realistic shape this gate catches a missing SECURITY DEFINER on its own (control 9),
+--    independently of gate A, because the RLS policy on connect.connected_profiles calls auth.uid().
+-- 🔴🔴 WHAT IT STILL CANNOT PROVE: that an INSERT is stopped. That needs a policy, and the
+--      policies are Civic Spaces'. See the header for the end-to-end proof run in the dry run.
+DO $gate_h$
+DECLARE v_id uuid; v_claims text; v_active boolean; v_susp boolean;
+BEGIN
+  SELECT user_id INTO v_id
+    FROM connect.connected_profiles
+   WHERE account_standing = 'active' AND deleted_at IS NULL
+   ORDER BY user_id LIMIT 1;
+  IF v_id IS NULL THEN
+    RAISE EXCEPTION 'CC_0613 gate H: no account to test with — gate examined nothing';
+  END IF;
+
+  -- The production shape: the uuid in external_id, a WorkOS id in sub.
+  v_claims := json_build_object('external_id', v_id::text, 'sub', 'user_01GATEHPROBE000000')::text;
+  PERFORM set_config('request.jwt.claims', v_claims, true);
+
+  SET LOCAL ROLE authenticated;
+  v_active := connect.caller_may_write();
+  RESET ROLE;
+
+  UPDATE connect.connected_profiles SET account_standing = 'suspended' WHERE user_id = v_id;
+  IF (SELECT account_standing FROM connect.connected_profiles WHERE user_id = v_id) <> 'suspended' THEN
+    RAISE EXCEPTION 'CC_0613 gate H: the test suspension did not take — refusing to read a verdict from it';
+  END IF;
+
+  SET LOCAL ROLE authenticated;
+  v_susp := connect.caller_may_write();
+  RESET ROLE;
+
+  UPDATE connect.connected_profiles SET account_standing = 'active' WHERE user_id = v_id;
+  PERFORM set_config('request.jwt.claims', '', true);
+
+  IF v_active IS DISTINCT FROM true THEN
+    RAISE EXCEPTION 'CC_0613 gate H: as `authenticated` with a real token shape, an ACTIVE account returned % — this would lock everyone out', v_active;
+  END IF;
+  IF v_susp IS DISTINCT FROM false THEN
+    RAISE EXCEPTION 'CC_0613 gate H: as `authenticated` with a real token shape, a SUSPENDED account returned % — the predicate does not work for the role that calls it', v_susp;
+  END IF;
+  IF (SELECT account_standing FROM connect.connected_profiles WHERE user_id = v_id) <> 'active' THEN
+    RAISE EXCEPTION 'CC_0613 gate H: failed to restore the test account to active';
+  END IF;
+  RAISE NOTICE 'CC_0613 gate H ok: as `authenticated`, with external_id/sub shaped as production sends them, active may write and suspended may not';
+END;
+$gate_h$;
+
+-- Closing notice.
+DO $notice$
+DECLARE v_suspended integer; v_profiles integer;
+BEGIN
+  SELECT count(*) FILTER (WHERE account_standing <> 'active'), count(*)
+    INTO v_suspended, v_profiles
+    FROM connect.connected_profiles
+   WHERE deleted_at IS NULL;
+  RAISE NOTICE 'CC_0613 done: connect.caller_may_write() is live. % of % live Accounts profiles are suspended. The predicate is ready; Civic Spaces'' policies are what make it bite.', v_suspended, v_profiles;
+END;
+$notice$;
+
+COMMIT;
+
   LOOP
     PERFORM set_config('request.jwt.claims', json_build_object('sub', v_persona)::text, true);
-    IF NOT connect.caller_may_write() THEN
-      RAISE EXCEPTION 'CC_0613 gate F: a civic_spaces-only member (%) was refused. Every one of them would be locked out', v_persona;
+    IF connect.caller_may_write() THEN
+      RAISE EXCEPTION 'CC_0613 gate F: a non-uuid id (%) was ADMITTED. The predicate fails open on an identity it could not resolve', v_persona;
     END IF;
     v_n := v_n + 1;
   END LOOP;
@@ -453,14 +654,87 @@ BEGIN
     RAISE EXCEPTION 'CC_0613 gate F: no non-uuid id left in civic_spaces.connected_profiles. This gate examined NOTHING and refuses a verdict';
   END IF;
 
-  PERFORM set_config('request.jwt.claims', json_build_object('sub', 'not-a-uuid-at-all')::text, true);
-  IF NOT connect.caller_may_write() THEN
-    RAISE EXCEPTION 'CC_0613 gate F: a literal non-uuid id was refused';
+  -- 🔴 THE SHAPE THIS GATE EXISTS FOR, and the one the old gate could not distinguish: a WorkOS
+  --    token whose external_id never got written (workosProvisionService.ts:155 documents the
+  --    case; tokenIdentity.test.ts:106-109 pins it as one our own API refuses). It arrives in
+  --    `sub`, exactly where a persona id arrives, and it IS an Accounts account.
+  PERFORM set_config('request.jwt.claims', json_build_object('sub', 'user_01UNLINKEDPROBE00')::text, true);
+  IF connect.caller_may_write() THEN
+    RAISE EXCEPTION 'CC_0613 gate F: an UNLINKED WorkOS sub was admitted. A suspension cannot reach that caller';
   END IF;
+
+  -- and the same account one step earlier: external_id present but blank, falling through to sub.
+  PERFORM set_config('request.jwt.claims',
+    json_build_object('external_id', '', 'sub', 'user_01UNLINKEDPROBE00')::text, true);
+  IF connect.caller_may_write() THEN
+    RAISE EXCEPTION 'CC_0613 gate F: a BLANK external_id fell through to a WorkOS sub and was admitted';
+  END IF;
+
   PERFORM set_config('request.jwt.claims', '', true);
-  RAISE NOTICE 'CC_0613 gate F ok: % live civic_spaces-only members and a literal non-uuid may all write', v_n;
+  RAISE NOTICE 'CC_0613 gate F ok: % non-uuid directory ids refused, plus an unlinked WorkOS sub and a blank external_id, with a live account admitted as the control', v_n;
 END;
 $gate_f$;
+
+-- ---------------------------------------------------------------------------------------------
+-- Gate I — a DELETED account may not write (both arms), and the probe does not persist
+-- ---------------------------------------------------------------------------------------------
+-- 🔴 auth.ts refuses a deleted account at :218 with a 401, BEFORE it ever reaches the suspension
+--    check at :224. This function mirrored only :224 until 2026-12-11. For a Civic Spaces write
+--    our API is not in the path at all, so this predicate is the ONLY gate those paths have.
+-- 🔴 The soft-delete arm writes public.users.deleted_at on a REAL member. It does so inside a
+--    plpgsql subtransaction that always rolls back, so the write never reaches the migration's
+--    own transaction, and the verdict survives in a plpgsql variable, which a rollback does not
+--    touch. The row is re-read AFTERWARDS and the gate fails if the probe persisted.
+DO $gate_i$
+DECLARE
+  v_id uuid; v_live boolean; v_deleted boolean;
+  v_absent constant uuid := '00000000-0000-4000-8000-0000deadbeef';
+BEGIN
+  -- Arm 1: hard-deleted = no public.users row. Assert the PREMISE before reading a verdict.
+  IF EXISTS (SELECT 1 FROM public.users WHERE id = v_absent) THEN
+    RAISE EXCEPTION 'CC_0613 gate I: the absent-uuid premise is false - % exists. Refusing a verdict', v_absent;
+  END IF;
+  PERFORM set_config('request.jwt.claims', json_build_object('external_id', v_absent::text)::text, true);
+  IF connect.caller_may_write() THEN
+    RAISE EXCEPTION 'CC_0613 gate I: a uuid with NO public.users row was admitted. deleteAccountCompletely cascades the profile away, so the standing term reads "not suspended" on a deleted account';
+  END IF;
+
+  -- Arm 2: soft-deleted = users.deleted_at set.
+  SELECT user_id INTO v_id FROM connect.connected_profiles
+   WHERE account_standing = 'active' AND deleted_at IS NULL ORDER BY user_id LIMIT 1;
+  IF v_id IS NULL THEN
+    RAISE EXCEPTION 'CC_0613 gate I: no live account to test with. This gate examined NOTHING and refuses a verdict';
+  END IF;
+  PERFORM set_config('request.jwt.claims',
+    json_build_object('external_id', v_id::text, 'sub', 'user_01GATEIPROBE0000')::text, true);
+  v_live := connect.caller_may_write();
+
+  BEGIN
+    UPDATE public.users SET deleted_at = now() WHERE id = v_id;
+    IF (SELECT deleted_at FROM public.users WHERE id = v_id) IS NULL THEN
+      RAISE EXCEPTION 'CC_0613 gate I: the test soft-delete did not apply - a tamper that did not land proves nothing';
+    END IF;
+    v_deleted := connect.caller_may_write();
+    RAISE EXCEPTION 'CC_0613_GATE_I_ROLLBACK';
+  EXCEPTION WHEN OTHERS THEN
+    IF SQLERRM <> 'CC_0613_GATE_I_ROLLBACK' THEN RAISE; END IF;
+  END;
+
+  -- The subtransaction is gone. Prove it is gone before reading anything from it.
+  IF (SELECT deleted_at FROM public.users WHERE id = v_id) IS NOT NULL THEN
+    RAISE EXCEPTION 'CC_0613 gate I: the test soft-delete did NOT roll back - a real member (%) is marked deleted', v_id;
+  END IF;
+  IF NOT v_live THEN
+    RAISE EXCEPTION 'CC_0613 gate I: the control failed - a LIVE account was refused, so the refusal below proves nothing';
+  END IF;
+  IF v_deleted THEN
+    RAISE EXCEPTION 'CC_0613 gate I: a SOFT-DELETED account was admitted. auth.ts answers 401 and this predicate answered yes';
+  END IF;
+
+  PERFORM set_config('request.jwt.claims', '', true);
+  RAISE NOTICE 'CC_0613 gate I ok: a missing public.users row and a soft-deleted account are both refused, a live account is admitted, and the probe rolled back';
+END;
+$gate_i$;
 
 -- Gate G — 🔴🔴 IT FAILS CLOSED. Absent, blank, malformed and identity-less claims all return
 -- FALSE. This is the gate a future "simplification" would trip, and control 2 proves it fires.
