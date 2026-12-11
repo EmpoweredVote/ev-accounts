@@ -106,6 +106,11 @@ The merge for a session we hold from LegiScan (`scripts/bill-history/openstates-
 file as `--override-routes` (task 64, Nevada 82nd/83rd: 2,002 votes printed with a name and no person id). It also refuses
 a route whose member the extract seats in no chamber during the route's session. Once a session holds routed rows, every
 later merge run on it needs the flag, or the routed rows read as strays and `--apply` is refused.
+🔴 Every session whose stored rows came through a routes file is listed in `backend/data/bill-history/required-routes.tsv`
+(ND 65–67S1 and MI 2017–2020 lead sponsors, SD 2017s–2024 leads, UT 2026, NV 82/83 and a census: 90 sessions in 19 states): the
+importer, the merge and `bill-copies-cleanup.ts` refuse a run over one unless `--override-routes` names a file holding
+that session's rows (leads, where the row says `leads`); the refusal names the file. Add a row in the PR of any load
+that writes a session with a routes file. A deliberate run without it: `--without-required-routes "<written reason>"`.
 
 ## A session whose roll calls the dump does not hold
 
