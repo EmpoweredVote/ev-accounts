@@ -57,8 +57,8 @@ describe('the checked-in registry names the sessions run 3 left a trap in', () =
   it('ND 65th-67S1 and MI 2017-2020 need their lead-sponsor routes files (CA_0718, CA_0721)', () => {
     for (const id of ['65', '66', '67', '67S1']) expect(need('ND', id), `ND ${id}`).toBe('leads');
     for (const id of ['2017-2018', '2019-2020']) expect(need('MI', id), `MI ${id}`).toBe('leads');
-    expect(rows.find((r) => r.state === 'ND' && r.identifier === '65')!.routesFile).toMatch(/followups\/nd\/fu6-routes\/nd-routes\.json$/);
-    expect(rows.find((r) => r.state === 'MI' && r.identifier === '2019-2020')!.routesFile).toMatch(/followups\/mi\/fu6-routes\/mi-routes\.json$/);
+    expect(rows.find((r) => r.state === 'ND' && r.identifier === '65')!.routesFile).toMatch(/followups\/nd\/fu6-statefp\/nd-routes\.json$/);
+    expect(rows.find((r) => r.state === 'MI' && r.identifier === '2019-2020')!.routesFile).toMatch(/followups\/mi\/fu6-statefp\/mi-routes\.json$/);
   });
   it('SD 2018-2024 leads (task 39), UT 2026 (CA_0610) and NV 82/83 (task 64)', () => {
     for (const id of ['2018', '2019', '2020', '2021', '2022', '2023', '2024']) expect(need('SD', id), `SD ${id}`).toBe('leads');

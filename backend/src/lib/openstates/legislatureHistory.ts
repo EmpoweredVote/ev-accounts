@@ -87,6 +87,8 @@ export interface LabelsFile {
   session: string;
   supplement_sha256: string;
   name_overrides_sha256: string | null;
+  /** nameOverridesStateSha256 of the state, when the writer recorded it (fu6 on); then the only name file check. */
+  name_overrides_state_sha256?: string | null;
   extract: string;
   labels: LabelRow[];
 }
@@ -94,12 +96,48 @@ export interface LabelsFile {
 export const sha256File = (file: string): string | null =>
   (fs.existsSync(file) ? crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex') : null);
 
+/**
+ * The fingerprint of ONE state's entries of name_overrides.json (keys "<ST>:…"; notes, "_…", and other states left
+ * out): sha256 of the JSON array of [key, value] pairs sorted by key, compact, UTF-8. convert.py computes the same value
+ * (name_overrides_state_sha256) and writes it into each routes and labels file. A file is stale when its state's
+ * entries change, not when another state's do: before fu6 one MS entry staled all 19 other states' routes files.
+ * Null when the file is missing.
+ */
+export function nameOverridesStateSha256(file: string, state: string): string | null {
+  if (!fs.existsSync(file)) return null;
+  const all = JSON.parse(fs.readFileSync(file, 'utf8')) as Record<string, unknown>;
+  const byCodePoint = (a: string, b: string): number => {
+    const x = Array.from(a), y = Array.from(b);
+    for (let i = 0; i < Math.min(x.length, y.length); i++) {
+      if (x[i] !== y[i]) return x[i].codePointAt(0)! - y[i].codePointAt(0)!;
+    }
+    return x.length - y.length;
+  };
+  const pairs = Object.keys(all).filter((k) => k.startsWith(`${state}:`)).sort(byCodePoint).map((k) => [k, all[k]]);
+  return crypto.createHash('sha256').update(Buffer.from(JSON.stringify(pairs), 'utf8')).digest('hex');
+}
+
+/**
+ * Why a file written by convert.py is stale against this name_overrides.json, or null when it is current. A file that
+ * names its state's fingerprint is compared on that alone; an older file, on the whole file's bytes.
+ */
+export function nameOverridesStaleReason(
+  rec: { name_overrides_sha256?: string | null; name_overrides_state_sha256?: string | null },
+  overridesFile: string, state: string,
+): string | null {
+  if (rec.name_overrides_state_sha256 != null) {
+    return rec.name_overrides_state_sha256 === nameOverridesStateSha256(overridesFile, state)
+      ? null : `written for other ${state} entries of name_overrides.json (stale)`;
+  }
+  return rec.name_overrides_sha256 === sha256File(overridesFile) ? null : 'written for other name_overrides.json bytes (stale)';
+}
+
 /** The supplement groups, and the position each is stored as (normalizeVoteCast's words). */
 export const GROUP_POSITION: Record<string, string> = { Yea: 'yea', Nay: 'nay', 'Absent or not voting': 'not_voting' };
 
 /**
  * Read a supplement and its labels file, and refuse stale links: the labels file must name this supplement's bytes
- * and this name_overrides.json's bytes. Throws; never guesses.
+ * and this name_overrides.json (its state's entries when the file names their fingerprint, else its bytes). Throws; never guesses.
  */
 export function readSupplementAndLabels(supplementFile: string, labelsFile: string, overridesFile: string): { supplement: Supplement; labels: LabelsFile } {
   const supplement = JSON.parse(fs.readFileSync(supplementFile, 'utf8')) as Supplement;
@@ -109,7 +147,8 @@ export function readSupplementAndLabels(supplementFile: string, labelsFile: stri
     throw new Error(`${labelsFile}: names ${labels.state} ${labels.session}, the supplement ${supplement.state} ${supplement.session}`);
   }
   if (labels.supplement_sha256 !== sha256File(supplementFile)) throw new Error(`${labelsFile}: written for other supplement bytes (stale). Re-run convert.py --labels-only.`);
-  if (labels.name_overrides_sha256 !== sha256File(overridesFile)) throw new Error(`${labelsFile}: written for other name_overrides.json bytes (stale). Re-run convert.py --labels-only.`);
+  const stale = nameOverridesStaleReason(labels, overridesFile, labels.state);
+  if (stale) throw new Error(`${labelsFile}: ${stale}. Re-run convert.py --labels-only.`);
   return { supplement, labels };
 }
 

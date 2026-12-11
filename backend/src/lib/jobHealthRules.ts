@@ -25,6 +25,13 @@ export interface PgCronRow {
   first_fail_at: Date | null;
   newest_fail_at: Date | null;
   newest_fail_message: string | null;
+  /**
+   * True when the job's most recent run failed, however long ago (read over a longer window than `fails`). A weekly
+   * job's failure leaves the 24h window after one day while the job is still broken (frozen-invariant-assert,
+   * 2026-12-07). Unset = not known (treated as false).
+   */
+  latest_run_failed?: boolean;
+  latest_fail_message?: string | null;
 }
 
 export interface ProofRow {
@@ -34,6 +41,12 @@ export interface ProofRow {
   newest: Date | null;
   /** Older than this = stale. */
   maxAgeMinutes: number;
+  /**
+   * Set when the service is suspended on purpose in Render (suspension is not a blueprint field, so the code has to
+   * be told). Staleness is not reported; a proof NEWER than this is, because it means the job was resumed and the
+   * mark is stale.
+   */
+  suspendedSince?: Date;
 }
 
 export interface HttpRow {
@@ -295,6 +308,14 @@ export function evaluate(input: {
       });
     }
     if (!j.active) continue; // a paused job is a decision, not a fault
+    if (j.fails === 0 && j.latest_run_failed && j.last_start) {
+      const msg = (j.latest_fail_message ?? '').replace(/\s+/g, ' ').trim().slice(0, 200);
+      problems.push({
+        job: j.jobname,
+        what: `its latest run (${j.last_start.toISOString()}) failed and none has passed since — ${msg || '(no message)'}`,
+        since: j.last_start,
+      });
+    }
     const interval = scheduleIntervalMinutes(j.schedule);
     if (interval === null && staleOverrideMinutes === undefined) continue;
     const limit = staleOverrideMinutes ?? STALE_INTERVALS * (interval as number);
@@ -316,6 +337,17 @@ export function evaluate(input: {
   // (c) Render cron proof-of-run staleness.
   for (const p of input.proofs) {
     const limit = staleOverrideMinutes ?? p.maxAgeMinutes;
+    if (p.suspendedSince) {
+      if (p.newest && p.newest > p.suspendedSince) {
+        problems.push({
+          job: p.job,
+          what: `marked suspended since ${p.suspendedSince.toISOString()} but it ran at ${p.newest.toISOString()}: ` +
+            'if it was resumed, remove suspendedSince from its RENDER_PROOFS entry (jobHealth.ts) so its staleness is watched again',
+          since: p.newest,
+        });
+      }
+      continue;
+    }
     if (!p.newest) {
       problems.push({ job: p.job, what: 'no proof it has ever run', since: null });
     } else if (ageMin(p.newest) > limit) {

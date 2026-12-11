@@ -18,7 +18,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { buildAkJournalLabels, buildAkJournalSupplement, parseAkLabelMap, type AkWindow } from '../../src/lib/openstates/akJournal.js';
-import { sha256File } from '../../src/lib/openstates/legislatureHistory.js';
+import { nameOverridesStateSha256, sha256File } from '../../src/lib/openstates/legislatureHistory.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const argv = process.argv.slice(2);
@@ -70,6 +70,8 @@ const labels = buildAkJournalLabels(supplement, map, {
   supplementSha256: sha256File(supFile)!, nameOverridesSha256: sha256File(path.join(work, 'name_overrides.json')),
   extract: `ak-journal.ts: ${windows.length} windows (sha256 ${pageSha.digest('hex')}), label map ${path.basename(labelsFile)} sha256 ${sha256File(labelsFile)}`,
 });
+// fu6: checked on this state's entries alone (legislatureHistory.ts nameOverridesStaleReason).
+labels.name_overrides_state_sha256 = nameOverridesStateSha256(path.join(work, 'name_overrides.json'), supplement.state);
 fs.writeFileSync(path.join(dir, `${session}.labels.json`), JSON.stringify(labels, null, 1));
 
 const by = votes.reduce<Record<string, number>>((a, v) => { a[v.status] = (a[v.status] ?? 0) + 1; return a; }, {});
