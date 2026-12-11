@@ -1,6 +1,8 @@
-# TEMPORARY (PR #2195, 2026-12-12): the full Monroe County stand-in run on x86 and on ARM Linux, both on Node 22
-# (backend/.node-version). Probe 2 showed ARM reads 2025-01-14 differently even on Node 22; this makes the expected
-# summary for each architecture, so a dry run on Chris's Apple Silicon Mac can be compared exactly. Removed once read.
+# TEMPORARY (PR #2195, 2026-12-12). Probe 4. (a) The full Monroe County stand-in run on ARM Linux, Node 22, printing
+# the whole summary JSON into the log (artifact downloads are not reachable from the session that reads this), for
+# expected-summary-arm64.json. (b) The byte-for-byte OCR test in ocr.test.ts on x86 Linux: on Node 26 (expected to
+# fail: pdfjs renders glyph paths as Float16 there), and on Node 22 with OCR_CORE_BUILD switched back to relaxed SIMD
+# (one change; expected to pass, since the builds give identical text). Removed once read.
 name: ocr probe (temporary)
 on:
   push:
@@ -10,12 +12,8 @@ on:
 permissions:
   contents: read
 jobs:
-  probe:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-latest, ubuntu-24.04-arm]
-    runs-on: ${{ matrix.os }}
+  arm-summary:
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 90
     defaults:
       run:
@@ -24,19 +22,35 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version-file: backend/.node-version
           cache: npm
           cache-dependency-path: backend/package-lock.json
       - run: npm ci
-      - name: full listing, twice, re-reading scans
-        run: |
-          node -e "console.log(process.version, process.arch, require('os').cpus()[0].model)"
-          npx tsx scripts/local-record/county-standin-run.ts --all --now 2026-12-11 --twice --reread-scans --summary /tmp/summary.json --out /tmp/out.json 2>&1 | grep -v -E "Image too small|Line cannot"
-          node -e "const s=require('/tmp/summary.json'); console.log(JSON.stringify(s.totals)); for (const m of s.meetings) console.log(m.date, m.source, m.status, m.rollCallsFound, m.written, m.votes, m.ocrTextSha256 ?? '', JSON.stringify(m.refusalReasons))"
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - run: |
+          npx tsx scripts/local-record/county-standin-run.ts --all --now 2026-12-11 --twice --reread-scans --summary /tmp/summary.json 2>&1 | grep -v -E "Image too small|Line cannot"
+          echo "SUMMARY-JSON-BEGIN"; base64 -w0 /tmp/summary.json; echo; echo "SUMMARY-JSON-END"
+  byte-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [node26, relaxed]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          name: summary-${{ matrix.os }}
-          path: |
-            /tmp/summary.json
-            /tmp/out.json
+          node-version: ${{ matrix.case == 'node26' && '26' || '22' }}
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - if: matrix.case == 'relaxed'
+        run: |
+          sed -i "s/export const OCR_CORE_BUILD: CoreBuild = 'simd-lstm';/export const OCR_CORE_BUILD: CoreBuild = 'relaxedsimd-lstm';/" src/lib/localRecord/monroeCounty/ocr.ts
+          grep -c "OCR_CORE_BUILD: CoreBuild = 'relaxedsimd-lstm';" src/lib/localRecord/monroeCounty/ocr.ts
+      - run: |
+          node --version
+          npx vitest run src/lib/localRecord/monroeCounty/ocr.test.ts -t "pinned text on this machine" 2>&1 | grep -v -E "Image too small|Line cannot" | tail -40
