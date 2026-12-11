@@ -132,7 +132,7 @@ async function main() {
     const w2 = store.writes.slice(before).reduce<Record<string, number>>((a, w) => ({ ...a, [w.kind]: (a[w.kind] ?? 0) + 1 }), {});
     console.log(
       `second run: control ${again.controlFailed ? 'FAILED' : 'ok'}; new exceptions ${JSON.stringify(again.exceptions)}; ` +
-        `writes ${JSON.stringify(w2)}; statuses ${again.meetings.map((m) => `${m.date} ${m.status}`).join(', ')}`,
+        `writes ${JSON.stringify(w2)}; statuses ${again.meetings.map((m) => `${m.date} ${m.status}${m.status === 'error' || m.status === 'blocked' ? ` (${m.reason ?? 'no reason'})` : ''}`).join(', ')}`,
     );
     console.log(`the job would exit ${Object.values(again.exceptions).some((n) => (n ?? 0) > 0) || again.controlFailed ? 'non-zero' : '0'}`);
   }
