@@ -283,6 +283,12 @@ jobs:
       - name: Unit tests
         run: npm run test:unit
 
+      # The rulings store (.claude/skills/season-topic-prep/rulings/): one file per ruling, so a bad
+      # id, a stale coder line or a person's name in this public repo fails here, not in a coder's
+      # sheet. The local root (never pushed) is absent in CI; the check says so and still passes.
+      - name: Rulings store check
+        run: npm run check:rulings
+
       # The two ../tests/** files that read source text only — no database, no secrets, no app —
       # so they can run on every PR, unlike the rest of that suite. They ride this job for its
       # node_modules (vitest); a job of their own would pay a second `npm ci` for under a second

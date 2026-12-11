@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { GENERATED_BANNER } from '../rulings/render.js';
 import { rulingsParts, rulingsPartsText } from './stage5RulingsParts.js';
 
 const rulingsPath = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'RULINGS.md');
@@ -44,6 +45,11 @@ describe('rulingsParts', () => {
       else if (section === 'Topic-scoped readings') expect(inside(n), l).toBe(l.startsWith('### gun-policy — '));
       else expect(inside(n), l).toBe(false);
     });
+    // RULINGS.md is generated: line 1 is exactly the build's banner (required), line 2 the page title.
+    expect(lines[0]).toBe(GENERATED_BANNER);
+    expect(lines[1]).toMatch(/^# Standing rulebook/);
+    // The banner is for people editing the page, never for a coder: no part contains it.
+    for (const p of parts) expect(slice(p)).not.toContain(GENERATED_BANNER);
     expect(slice(parts[0])).toMatch(/^# Standing rulebook/);
   });
 });
