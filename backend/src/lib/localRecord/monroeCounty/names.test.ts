@@ -33,7 +33,7 @@ describe('names.json (Monroe County)', () => {
       henry: '0be7d42f-9363-40ad-bbc5-733c862f4395',
       wiltz: '73855d5c-f1f3-4701-90af-997d26fbe0df',
     });
-    // 6972209b-... is an empty duplicate "Martha Hawk" row with no seat (CA_0124 seeded it); it must never be used.
+    // 6972209b-... was a duplicate "Martha Hawk" row with no seat (CA_0124 seeded it; CA_0716 merged and deleted it).
     expect(names.members.map((m) => m.politicianId)).not.toContain('6972209b-13b7-4595-b7f1-8f6df06de1e9');
   });
 

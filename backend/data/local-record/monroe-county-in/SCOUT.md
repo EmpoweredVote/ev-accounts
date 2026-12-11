@@ -93,8 +93,8 @@ Not measured in this run. The newest minutes on the list on 2026-12-10 are from 
   fills that seat and Crossley and Iversen carry titles. Unchanged through 2026-08-25.
 - **Our database spells members differently from the minutes**, and holds a namesake. Chris's production lookup
   (2026-12-10) gave the ids now in `names.json`. Hawk is `78ab8148-5919-46b1-8de3-74d9467c3357`. The row
-  `6972209b-13b7-4595-b7f1-8f6df06de1e9` ("Martha Hawk", the one CA_0124 seeded and typo-fixed) is an empty
-  duplicate with no seat: never use it. Henry's row reads "David G Henry". Link members by id, never by name.
+  `6972209b-13b7-4595-b7f1-8f6df06de1e9` ("Martha Hawk", the one CA_0124 seeded and typo-fixed) was a duplicate
+  with no seat: never use it. CA_0716 (PR #2169, applied 2026-12-10) merged it into `78ab8148` and deleted it. Henry's row reads "David G Henry". Link members by id, never by name.
 - **All 7 seats are in ONE chamber** (`monroe-county-council`), and the seat's `normalized_position_name` is
   "County Legislative Fiscal Authority Board", not "County Council". The first guess, from CA_0124 and CA_0208, was
   per-seat chambers and a "County Council" position; both were wrong, and the `unverified` marker kept that guess

@@ -1,6 +1,6 @@
 {
   "city": "county:18105",
-  "source": "The masthead (right-hand column of page 1) of the council's own minutes, read 2026-12-10. Not from the web. politicianId comes from Chris's read-only production lookup of 2026-12-10 (PR #2149): all 7 hold a seat in the one chamber monroe-county-council. Matched by id, never by name: our rows say \"Peter James Iversen\" and \"David G Henry\". Hawk is 78ab8148-..., NOT 6972209b-... (an empty duplicate \"Martha Hawk\" row with no seat).",
+  "source": "The masthead (right-hand column of page 1) of the council's own minutes, read 2026-12-10. Not from the web. politicianId comes from Chris's read-only production lookup of 2026-12-10 (PR #2149): all 7 hold a seat in the one chamber monroe-county-council. Matched by id, never by name: our rows say \"Peter James Iversen\" and \"David G Henry\". Hawk is 78ab8148-..., NOT 6972209b-... (a duplicate \"Martha Hawk\" row with no seat, merged into 78ab8148 and deleted by CA_0716).",
   "mastheads": [
     {
       "seen": ["2025-01-14"],
