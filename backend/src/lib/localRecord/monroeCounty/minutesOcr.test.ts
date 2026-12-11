@@ -7,6 +7,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkRollCall } from './check.js';
 import { agendaOrderProblems, parseCountyMinutes, parseResultLine } from './minutes.js';
+import { closedListMatcher } from './ocrNames.js';
 
 const pad = (s: string) => ' '.repeat(80) + s;
 const MASTHEAD = ['Jennifer Crossley, President', 'Peter Iversen, President Pro Tempore', 'Trent Deckard', 'Liz Feitl', 'Marty Hawk', 'David G. Henry', 'Kate Wiltz'].map(pad);
@@ -173,11 +174,46 @@ describe('roll calls and notes first printed in the scans', () => {
     expect(parseCountyMinutes(doc([...BODY, '', 'of new roll-off containers to replace old ones.'])).unparsed).toEqual([]);
   });
 
-  it('a "Pass" vote is never read as a vote: the whole block is unparsed (2026-02-10 7A, 2026-08-25 8G)', () => {
-    const votes: [string, string][] = ALL_YES.map(([n]) => [n, n === 'Hawk' ? 'Pass' : 'Yes']);
-    const p = parseCountyMinutes(doc([...BODY.slice(0, 6), ...roll(votes, 'Motion Passed; 6-0-1; Majority [Hawk-Pass]'), ...BODY.slice(-2)]));
-    expect(p.rollCalls).toHaveLength(0);
-    expect(p.unparsed.join('\n')).toMatch(/Hawk\s+Pass/);
+  describe('"Pass" (ruling: Chris, PR #2195): not voting only when the tally prints a fourth number counting it', () => {
+    const withPass = (votes: Record<string, string>, result: string) => {
+      const p = parseCountyMinutes(doc([...BODY.slice(0, 6), ...roll(ALL_YES.map(([n]) => [n, votes[n] ?? 'Yes']), result), ...BODY.slice(-2)]));
+      expect(p.unparsed).toEqual([]);
+      expect(p.rollCalls).toHaveLength(1);
+      const r = checkRollCall(p.rollCalls[0], p.masthead, p.attendance);
+      return { p, r, causes: r.ok ? [] : r.exceptions.map((e) => e.cause) };
+    };
+
+    it('2026-08-25 8G "4-0-2-1 [Hawk - Pass; Henry, Wiltz — Abstain]": the fourth number counts the Pass, so it reads', () => {
+      const { p, r } = withPass({ Hawk: 'Pass', Henry: 'Abstain', Wiltz: 'Abstain', Iversen: 'Abstain' },
+        'Motion  Passed; 3-0-3-1; Majority [Hawk - Pass; Henry, Wiltz, Iversen — Abstain]');
+      expect(p.rollCalls[0].result.passCount).toBe(1);
+      expect(r.ok && r.votes.find((v) => v.member.surname === 'Hawk')?.vote).toBe('pass');
+    });
+
+    it('2025-10-14 9C "5-0-1 [Wiltz]" with Wiltz Pass: the tally counts the Pass as an abstention, so it is refused', () => {
+      expect(withPass({ Wiltz: 'Pass' }, 'Motion  Passed; 6-0-1 [Wiltz]; Majority').causes).toEqual(['tally_mismatch', 'pass_not_counted']);
+    });
+
+    it('2026-02-10 7A "4-1-1 [Hawk-Pass; Wiltz-No]": refused the same way', () => {
+      expect(withPass({ Hawk: 'Pass', Wiltz: 'No' }, 'Motion  Passed; 5-1-1; Majority [Hawk-Pass; Wiltz-No]').causes)
+        .toEqual(['tally_mismatch', 'pass_not_counted']);
+    });
+
+    it('control for gate 2b alone: a Pass the tally leaves out ("6-0 [Hawk]") agrees with every count and is still refused', () => {
+      expect(withPass({ Hawk: 'Pass' }, 'Motion  Passed; 6-0; Majority [Hawk]').causes).toEqual(['pass_not_counted']);
+    });
+
+    it('control for the fourth number: it must equal the Pass lines ("4-0-2-2" over one Pass)', () => {
+      expect(withPass({ Hawk: 'Pass', Henry: 'Abstain', Wiltz: 'Abstain' }, 'Motion  Passed; 4-0-2-2; Majority [Hawk - Pass; Henry, Wiltz — Abstain]').causes)
+        .toEqual(['tally_mismatch']);
+      // and with no Pass at all, a fourth number is a tally the lines do not add up to
+      expect(withPass({ Hawk: 'Abstain', Henry: 'Abstain', Wiltz: 'Abstain' }, 'Motion  Passed; 4-0-2-1; Majority [Hawk, Henry, Wiltz — Abstain]').causes)
+        .toEqual(['tally_mismatch']);
+    });
+
+    it('"Unanimous" with a Pass counted is a conflict', () => {
+      expect(withPass({ Hawk: 'Pass' }, 'Motion  Passed; 6-0-0-1; Unanimous [Hawk - Pass]').causes).toEqual(['outcome_conflict']);
+    });
   });
 
   it('reads "Feitl returned 7:52 PM." without "to the meeting" (2026-02-10 page 8)', () => {
@@ -286,5 +322,61 @@ describe('labelled brackets ("[Henry- Abstain]", scans only)', () => {
   it('a mix of labelled and plain groups is not a result line', () => {
     const p = withResult('Motion Passed; 5-1-1; Majority [Hawk] [Henry - Abstain]');
     expect(p.rollCalls).toHaveLength(0);
+  });
+});
+
+describe('closed-list names in the parser (ocrNames.ts; OCR text only)', () => {
+  const members = [
+    { id: 'crossley', names: ['Jennifer Crossley', 'Crossley'] }, { id: 'iversen', names: ['Peter Iversen', 'Iversen'] },
+    { id: 'deckard', names: ['Trent Deckard', 'Deckard'] }, { id: 'feitl', names: ['Liz Feitl', 'Feitl'] },
+    { id: 'hawk', names: ['Marty Hawk', 'Hawk'] }, { id: 'henry', names: ['David G. Henry', 'David Henry', 'Henry'] },
+    { id: 'wiltz', names: ['Kate Wiltz', 'Wiltz'] },
+  ];
+  const ocr = (text: string) => {
+    const m = closedListMatcher(members);
+    return { p: parseCountyMinutes(text, { matchName: m.matchName }), reads: m.reads };
+  };
+  const hawkNo = ALL_YES.map(([n, v]) => [n === 'Hawk' ? 'Hawlk' : n, n === 'Hawk' ? 'No' : v] as [string, string]);
+  const body = (result: string, votes = hawkNo, extra: string[] = []) =>
+    doc([...BODY.slice(0, 5), ...extra, '', ...roll(votes, result), ...BODY.slice(-2)]);
+
+  it('reads a slipped name on a roll-call line and in the bracket as the one member near it', () => {
+    const { p, reads } = ocr(body('Motion  Passed; 6-1; Majority [Hawik]'));
+    const r = checkRollCall(p.rollCalls[0], p.masthead, p.attendance);
+    expect(r.ok).toBe(true);
+    expect(reads.filter((x) => x.read !== x.printed).map((x) => [x.kind, x.printed, x.read])).toEqual([['vote', 'Hawlk', 'Hawk'], ['bracket', 'Hawik', 'Hawk']]);
+  });
+
+  it('a refused name can never be accepted by a check: it is kept as "?name?" and fails unknown_name', () => {
+    const votes = ALL_YES.map(([n, v]) => [n === 'Hawk' ? 'Hwak' : n, v] as [string, string]);
+    const { p } = ocr(body('Motion  Passed; 7-0; Unanimous', votes));
+    expect(p.rollCalls[0].votes.map((v) => v.nameAsPrinted)).toContain('?Hwak?');
+    const r = checkRollCall(p.rollCalls[0], p.masthead, p.attendance);
+    expect(r.ok ? [] : r.exceptions.map((e) => e.cause)).toEqual(['unknown_name']);
+  });
+
+  it('an ambiguous name is refused even when it is exact for one member (seated "Hawk" and a hypothetical "Hank")', () => {
+    const m = closedListMatcher([...members, { id: 'hank', names: ['Ann Hank', 'Hank'] }]);
+    const p = parseCountyMinutes(body('Motion  Passed; 7-0; Unanimous', ALL_YES), { matchName: m.matchName });
+    expect(m.reads.find((x) => x.kind === 'vote' && x.printed === 'Hawk')).toMatchObject({ read: null, refused: 'ambiguous' });
+    const r = checkRollCall(p.rollCalls[0], p.masthead, p.attendance);
+    expect(r.ok ? [] : r.exceptions.map((e) => e.cause)).toEqual(['unknown_name']);
+  });
+
+  it('reads a slipped name in a note, and refuses a note whose name is two edits away (it goes to unparsed as a note)', () => {
+    const left = ocr(body('Motion  Passed; 6-0; Unanimous', ALL_YES.filter(([n]) => n !== 'Hawk'), ['Hawik left the meeting at 6:01 PM.']));
+    expect(left.p.notes.map((n) => [n.kind, n.surname])).toEqual([['left', 'Hawk']]);
+    // A slip that is not a letter ("Feit!") is read too; the digital pattern would not even see a name there.
+    const glyph = ocr(body('Motion  Passed; 6-0; Unanimous', ALL_YES.filter(([n]) => n !== 'Feitl'), ['Feit! left the meeting at 6:01 PM.']));
+    expect(glyph.p.notes.map((n) => [n.kind, n.surname])).toEqual([['left', 'Feitl']]);
+    const bad = ocr(body('Motion  Passed; 6-0; Unanimous', ALL_YES.filter(([n]) => n !== 'Hawk'), ['Hwak left the meeting at 6:01 PM.']));
+    expect(bad.p.notes).toEqual([]);
+    expect(bad.p.unparsedAt.map((u) => u.kind)).toEqual(['note']);
+  });
+
+  it('control: digital text (no matcher) takes names exactly as printed, so the same slip is not a vote line', () => {
+    const p = parseCountyMinutes(body('Motion  Passed; 6-1; Majority [Hawk]', hawkNo.map(([n, v]) => [n === 'Hawlk' ? 'Hawl!' : n, v] as [string, string])));
+    expect(p.rollCalls).toHaveLength(0);
+    expect(p.unparsedAt.map((u) => u.kind)).toEqual(['vote']);
   });
 });

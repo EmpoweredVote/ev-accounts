@@ -14,13 +14,20 @@
 //   --labels <date>  print each roll call's label and verbatim motion for one meeting
 //   --all            every meeting the page lists, as the weekly job reads them (instead of --dates)
 //   --no-ocr         leave OCR out, as the job ran before OCR: scans come out needs_ocr
+//   --cache <dir>    keep each download (by URL) and each OCR result (by the file's sha256 and the engine) in <dir>, and
+//                    reuse them on the next run. For working on the reader without 25 minutes of OCR per run; a report
+//                    that measures OCR itself must run without it.
+//   --reread-scans   read again every scan already OCR'd, outside the re-check window too (runCounty rereadScans), as
+//                    the local-record-reread-scans job does. Only meaningful with --twice: the second run re-reads.
 //
 // In a cloud session Node's fetch needs the proxy: NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=<bundle>.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import type { NameFile, TermSpan } from '../../src/lib/localRecord/names.js';
 import { fetchListingPage, fetchSharePointFile } from '../../src/lib/localRecord/monroeCounty/fetch.js';
-import { ocrPdf } from '../../src/lib/localRecord/monroeCounty/ocr.js';
+import { ocrEngine, ocrPdf } from '../../src/lib/localRecord/monroeCounty/ocr.js';
 import { countyPdfText } from '../../src/lib/localRecord/monroeCounty/pdf.js';
 import { recordingStore } from '../../src/lib/localRecord/monroeCounty/recordingStore.js';
 import { runCounty, type CountyDeps } from '../../src/lib/localRecord/monroeCounty/run.js';
@@ -33,7 +40,7 @@ async function main() {
   const { values } = parseArgs({
     options: {
       dates: { type: 'string' }, now: { type: 'string' }, out: { type: 'string' }, twice: { type: 'boolean' }, labels: { type: 'string' },
-      all: { type: 'boolean' }, 'no-ocr': { type: 'boolean' },
+      all: { type: 'boolean' }, 'no-ocr': { type: 'boolean' }, cache: { type: 'string' }, 'reread-scans': { type: 'boolean' },
     },
   });
   if (!values.dates && !values.all) throw new Error('--dates (comma-separated meeting dates) or --all is required');
@@ -55,9 +62,27 @@ async function main() {
     return { politicianId: m.politicianId, start: m.termStart, end: m.termEnd ?? null };
   });
 
+  const cache = values.cache;
+  if (cache) mkdirSync(cache, { recursive: true });
+  const hex = (b: Uint8Array | string) => createHash('sha256').update(b).digest('hex');
+  const fetchFile = async (u: string): Promise<Uint8Array> => {
+    const f = cache ? join(cache, `file-${hex(u)}.pdf`) : null;
+    if (f && existsSync(f)) return new Uint8Array(readFileSync(f));
+    const b = await fetchSharePointFile(u);
+    if (f) writeFileSync(f, b);
+    return b;
+  };
+  const engineKey = JSON.stringify(ocrEngine());
+  const ocrText = async (bytes: Uint8Array) => {
+    const f = cache ? join(cache, `ocr-${hex(bytes)}-${hex(engineKey).slice(0, 12)}.json`) : null;
+    if (f && existsSync(f)) return JSON.parse(readFileSync(f, 'utf8'));
+    const out = await ocrPdf(bytes);
+    if (f) writeFileSync(f, JSON.stringify(out));
+    return out;
+  };
   const deps: CountyDeps = {
-    fetchListing: fetchListingPage, fetchFile: (u) => fetchSharePointFile(u), pdfText: countyPdfText, names, terms,
-    ...(values['no-ocr'] ? {} : { detectScan, ocrText: (bytes: Uint8Array) => ocrPdf(bytes) }),
+    fetchListing: fetchListingPage, fetchFile, pdfText: countyPdfText, names, terms,
+    ...(values['no-ocr'] ? {} : { detectScan, ocrText }),
   };
   const store = recordingStore();
   const result = await runCounty(
@@ -102,7 +127,7 @@ async function main() {
       `standin-2-${now.toISOString()}`,
       now,
       deps,
-      { only },
+      { only, rereadScans: values['reread-scans'] },
     );
     const w2 = store.writes.slice(before).reduce<Record<string, number>>((a, w) => ({ ...a, [w.kind]: (a[w.kind] ?? 0) + 1 }), {});
     console.log(

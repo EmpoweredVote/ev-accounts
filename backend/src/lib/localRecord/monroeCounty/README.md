@@ -66,14 +66,19 @@ also run into.
 - **One glyph decides a name, and it flips with resolution.** On 2026-08-25 "Liz Feitl" in the attendance list read
   "Feit!" at 300 dpi, "Feitl" at 400 and "Feit]" at 450. Over page 1 of all 28 scans the masthead read cleanly on
   22 at 450 dpi, 20 at 600 and 19 at 800, and the failing files differ at each (450 breaks 2026-02-24, which is
-  clean at 600). Do not tune the resolution to one file; let the roster and member-count checks refuse the misread.
+  clean at 600). Do not tune the resolution to one file. Closed-list name matching (below) reads a one-glyph slip as
+  the one member it can be; anything further off is refused.
 - **OCR confuses heading marks in a few fixed ways**: "C." as "C:", "I." as "l.", "O." as "0.", "4." as "4,", "1."
   as "1", and a heading one column in. The parser accepts those forms only before a gap and a capitalised word,
   and only OCR text is held to unbroken agenda order, which refuses any that land wrong.
 - **Labelled brackets.** A minute can print who voted what inside the brackets: "[Hawk - Pass; Henry, Wiltz –
   Abstain]". The parser reads the labels and `check.ts` requires each label to match that member's printed vote.
-- **"Pass" is a printed vote the reader does not record.** A roll call with a member voting "Pass" stays unread
-  (unparsed) until someone rules what a pass is.
+- **"Pass" is written as not voting only when the printed result counts it** (Chris, 2026-12-11). The result line
+  must print a fourth number equal to the Pass lines: 2026-08-25 8G "4-0-2-1 [Hawk - Pass; Henry, Wiltz – Abstain]"
+  is written, Hawk as `not_voting`. Where the clerk counts the Pass inside another figure, the roll call is refused
+  (`pass_not_counted`, stored `tally_mismatch`): 2025-10-14 12C "5-0-1 [Wiltz]" over "Wiltz Pass", and 2026-02-10 7A
+  "4-1-1; Majority [Hawk-Pass; Wiltz-No]", both put the Pass in the abstain column. A fourth number with no Pass, or
+  a different count, fails the tally. "Unanimous" with a Pass conflicts.
 - **The clerk's own numbering is irregular in digital files** (2025-04-08 prints section 6 twice and no 10;
   2026-06-23 runs past 9Z to "AA."). So the agenda-order check runs on OCR text only, where a gap is far more likely
   an OCR slip than the clerk's.
@@ -107,21 +112,40 @@ also run into.
 - **Which files.** `scanDetect.ts` decides, not the text layer: copier scans can carry the copier's own OCR as a text
   layer, and that layer reads as digital (see below). Without the OCR deps (`detectScan`, `ocrText`) the run behaves
   as before OCR: a scan with no text layer is `needs_ocr`.
-- **Same parser, same checks, plus three more, and all or nothing.** (The parser rules added for scans apply to
-  digital text too. Over the 12 born-digital files the one change is that 2025-06-24 now reads a roll call it used
-  to drop: 3 of 3, where it had 2 and one unparsed block.) OCR text goes through `parseCountyMinutes` and
-  `countyWrites` exactly like digital text. On top (`scanProblems` in `run.ts`): no unparsed line at all, no line
-  shaped like a heading left unread (`headingLike`), and agenda headings in unbroken order (`agendaOrderProblems`).
-  A scan is written only when every roll call passes and none of those fires. One problem anywhere and nothing of
-  the file is written: one exception `OCR not clean <sha256>` (stored `unparsed_roll_call`, county cause
-  `ocr_unclean`) lists every problem. An OCR slip can sit anywhere, and a misread heading or name moves a vote to
-  the wrong item or person without failing that vote's own checks.
+- **Same parser, same checks, plus more, written one roll call at a time** (Chris, 2026-12-11; replaced
+  all-or-nothing). (The parser rules added for scans apply to digital text too. Over the 12 born-digital files the one
+  change is that 2025-06-24 now reads a roll call it used to drop: 3 of 3, where it had 2 and one unparsed block.) OCR
+  text goes through `parseCountyMinutes` and `countyWrites` exactly like digital text; `scanRead` in `run.ts` adds:
+  - *The whole file is refused* (one exception `OCR not clean <sha256>`, status `ocr_unclean`) when the date is not
+    the listed date, the masthead roster does not resolve to the seated members, a masthead or attendance line is
+    left unread, or an attendance name does not resolve.
+  - *One roll call is refused* (its own exception `OCR roll call not clean <sha256> <roll call id>`, county cause
+    `ocr_roll_call`; the rest are written, status `ocr_partial`) when it fails any digital check, has no heading,
+    its heading or the next one breaks unbroken agenda order (`agendaOrderFlags`), a heading-shaped line or an
+    unparsed vote line sits inside its heading's span, or an unread member note ("left the meeting") sits anywhere
+    before it, since a lost departure changes who is in the room for every later roll call.
+  - *Leftovers* near no roll call (for example the signature page after the last item) are listed in one exception
+    `OCR lines not read <sha256>` (county cause `ocr_lines`) and hold nothing back.
+  All three are stored as `unparsed_roll_call`. A misread heading moves a vote to the wrong item without failing that
+  vote's own checks, which is why the span and order checks exist.
+- **Closed-list names** (`ocrNames.ts`, Chris, 2026-12-11). In OCR text every member name (masthead, attendance,
+  vote lines, brackets, member notes) is matched against the members seated on the listed meeting date
+  (`names.json` variants and terms), never against anyone else. A name is read only when exactly one member is within
+  edit distance 1, case-insensitive, with l/I/1 and !/l counting as the same glyph; two edits away, or one edit from
+  two members, is refused, and a refused vote or bracket name stays unknown so its roll call fails. Surnames are
+  compared with one-word variants, full names with multi-word ones. Digital text is not matched. Every read that
+  changed a name is listed on the audit copy's `name_reads` line.
 - **Audit copy.** The OCR text is saved as a document beside the scan, at the scan's URL plus `#ocr-text`
   (`text/plain`), whether or not it was written: a header (source URL, sha256, engine, core build, per-page
-  confidence) and then exactly the text the parser read. Votes hang off the PDF document, as for a digital file.
-- **Re-reads.** The control re-reads a confirmed scan by OCR and requires it to read clean again. An unclean scan
-  inside the 90-day window is OCRed again every week. A change of engine output on the same bytes changes the
-  exception's detail, so it is a new record and fails the job once.
+  confidence, the `name_reads` line) and then exactly the text the parser read. Votes hang off the PDF document, as for a digital file.
+- **Re-reads.** The control re-reads a confirmed scan by OCR and requires the roll calls it confirmed to come out
+  the same. A scan with refusals inside the 90-day window is OCRed again every week. A change of engine output on
+  the same bytes changes the exception's detail, so it is a new record and fails the job once.
+- **Re-reading older scans after an OCR change.** `node dist/jobs/run.js local-record-reread-scans` (run by hand,
+  not scheduled; `LOCAL_RECORD_DRY_RUN=1` for a dry run) reads every scan the job has seen before, including those
+  older than 90 days, with the same checks. Roll calls already stored for the file must come out the same, or nothing
+  of the file is written and `OCR reading disagrees <sha256>` is raised; newly clean roll calls are added. Digital
+  files are not re-read. The stand-in takes `--reread-scans` (with `--twice`) to try it without a database.
 - **The engine is not bit-for-bit portable.** tesseract.js picks a wasm build by CPU feature (relaxed SIMD, SIMD or
   plain), and the text copy records which. The same file may read differently on another machine.
 

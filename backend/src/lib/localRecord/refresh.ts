@@ -128,6 +128,8 @@ export interface RefreshDeps {
     detectScan?: CountyDeps['detectScan'];
     ocrText?: CountyDeps['ocrText'];
     only?: string[];
+    /** Read again every scan already OCR'd, outside the 90-day window too (job local-record-reread-scans). */
+    rereadScans?: boolean;
   };
 }
 
@@ -1101,7 +1103,7 @@ async function runCountyCity(db: Queryable, city: CityConfig, runId: string, now
     runId,
     now,
     { ...deps.county, names, terms },
-    { only: deps.county.only },
+    { only: deps.county.only, rereadScans: deps.county.rereadScans },
   );
   const exceptions = zeroCounts();
   for (const [cause, n] of Object.entries(r.exceptions)) exceptions[cause as ExceptionCause] += n ?? 0;
@@ -1120,12 +1122,13 @@ const READERS: Record<string, (db: Queryable, city: CityConfig, runId: string, n
 };
 
 export async function runLocalRecordRefresh(
-  opts: { dryRun: boolean; now?: Date },
+  opts: { dryRun: boolean; now?: Date; rereadScans?: boolean },
   deps?: RefreshDeps,
 ): Promise<RunSummary> {
   const real = deps ?? (await productionDeps());
   // A dry run writes nothing anywhere, the private bucket included; downloads still work.
-  const d: RefreshDeps = opts.dryRun ? { ...real, storage: { ...real.storage, upload: async () => undefined, download: (p) => real.storage.download(p) } } : real;
+  let d: RefreshDeps = opts.dryRun ? { ...real, storage: { ...real.storage, upload: async () => undefined, download: (p) => real.storage.download(p) } } : real;
+  if (opts.rereadScans && d.county) d = { ...d, county: { ...d.county, rereadScans: true } };
   const now = opts.now ?? new Date();
   const runId = `local-record-${now.toISOString()}`;
   const summary: RunSummary = { runId, cities: [] };
@@ -1172,10 +1175,14 @@ export async function runLocalRecordRefresh(
   return summary;
 }
 
-/** The scheduled job: fails (non-zero exit) when the run recorded any new exception. */
-export async function runLocalRecordJob(deps?: RefreshDeps): Promise<RunSummary> {
+/**
+ * The scheduled job: fails (non-zero exit) when the run recorded any new exception. `rereadScans` is the
+ * local-record-reread-scans job, run by hand after an OCR or reader change: the same run, except that every Monroe
+ * County scan already OCR'd is read again whatever its date (monroeCounty/run.ts runCounty).
+ */
+export async function runLocalRecordJob(deps?: RefreshDeps, opts: { rereadScans?: boolean } = {}): Promise<RunSummary> {
   const dryRun = ['1', 'true', 'yes'].includes((process.env.LOCAL_RECORD_DRY_RUN ?? '').toLowerCase());
-  const summary = await runLocalRecordRefresh({ dryRun }, deps);
+  const summary = await runLocalRecordRefresh({ dryRun, rereadScans: opts.rereadScans }, deps);
   const fresh = summary.cities.flatMap((c) =>
     Object.entries(c.exceptions).filter(([, n]) => n > 0).map(([cause, n]) => `${c.scope} ${cause} x${n}`),
   );

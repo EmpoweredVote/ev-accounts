@@ -21,6 +21,18 @@ import type {
   CountyVoteLine,
   MastheadMember,
 } from './types.js';
+import type { NameKind } from './ocrNames.js';
+
+/**
+ * OCR text only (run.ts passes it for a scan): every member name read from the text goes through `matchName`, which
+ * returns the seated member's name or null to refuse it (ocrNames.ts, closed-list matching). Without it, names are
+ * taken exactly as printed, as for digital minutes.
+ */
+export interface ParseOptions {
+  matchName?: (printed: string, kind: NameKind, line: number) => string | null;
+}
+
+type Bad = (text: string, line: number, kind: 'header' | 'note' | 'vote') => void;
 
 export interface NumberedLine {
   /** 1-based line number in the original text. */
@@ -82,10 +94,10 @@ const PERSON = /^([A-Z][A-Za-z'’-]+(?: [A-Z]\.)?(?: [A-Z][A-Za-z'’-]+)+)(?:,
 /** An empty seat in the masthead: 2025-01-14 prints "Vacant" for the seat Liz Feitl took on 2025-01-19. */
 const VACANT = /^Vacant$/i;
 
-function readMasthead(lines: NumberedLine[], unparsed: string[]): { members: MastheadMember[]; vacantSeats: number } {
+function readMasthead(lines: NumberedLine[], bad: Bad, opts: ParseOptions): { members: MastheadMember[]; vacantSeats: number } {
   const members: MastheadMember[] = [];
   let vacantSeats = 0;
-  for (const { text } of lines) {
+  for (const { text, line: at } of lines) {
     if (TITLE.test(text)) break;
     // Take the right-most run of text after a gap of 3+ spaces (or after the indent).
     const line = text.replace(/\s+$/, '');
@@ -100,9 +112,20 @@ function readMasthead(lines: NumberedLine[], unparsed: string[]): { members: Mas
       vacantSeats++;
       continue;
     }
+    if (opts.matchName) {
+      // OCR: the name before the first comma is matched against the seated council; the rest is the title.
+      const [printed, ...title] = seg.split(/\s*,\s*/);
+      const read = opts.matchName(printed, 'masthead', at);
+      if (read === null) {
+        bad(`masthead: ${seg}`, at, 'header');
+        continue;
+      }
+      members.push({ fullName: read, surname: read.split(' ').at(-1)!, title: title.length ? title.join(', ') : null });
+      continue;
+    }
     const p = PERSON.exec(seg);
     if (!p) {
-      unparsed.push(`masthead: ${seg}`);
+      bad(`masthead: ${seg}`, at, 'header');
       continue;
     }
     const fullName = p[1];
@@ -125,17 +148,22 @@ function readMeetingDate(lines: NumberedLine[]): string {
 /** Scans print "--" (2025) and OCR can read the en dash as an em dash; all three are the same separator. */
 const ATTENDANCE_LINE = /^\*?(In Person|Virtual|Not Present)\s*(?:--|[–—-])\s*([^,]+?)\s*(?:,.*)?$/;
 
-function readAttendance(lines: NumberedLine[], unparsed: string[]): CountyAttendance[] {
+function readAttendance(lines: NumberedLine[], bad: Bad, opts: ParseOptions): CountyAttendance[] {
   const start = lines.findIndex((l) => l.text.trim() === 'Members');
   if (start < 0) return [];
   const out: CountyAttendance[] = [];
   for (let i = start + 1; i < lines.length && lines[i].text.trim(); i++) {
     const m = ATTENDANCE_LINE.exec(lines[i].text.trim());
     if (!m) {
-      unparsed.push(`attendance: ${lines[i].text.trim()}`);
+      bad(`attendance: ${lines[i].text.trim()}`, lines[i].line, 'header');
       continue;
     }
-    out.push({ nameAsPrinted: m[2], mode: m[1] === 'Virtual' ? 'virtual' : m[1] === 'Not Present' ? 'not_present' : 'in_person' });
+    const name = opts.matchName ? opts.matchName(m[2], 'attendance', lines[i].line) : m[2];
+    if (name === null) {
+      bad(`attendance: ${lines[i].text.trim()}`, lines[i].line, 'header');
+      continue;
+    }
+    out.push({ nameAsPrinted: name, mode: m[1] === 'Virtual' ? 'virtual' : m[1] === 'Not Present' ? 'not_present' : 'in_person' });
   }
   return out;
 }
@@ -171,10 +199,13 @@ const ROLL_REQUEST = /^([A-Z][A-Za-z'’-]+) asked for a roll call vote(?: on it
 /** 05-26 prints "asked for a Voice Vote to adopt the agenda as presented."; 2025-01-14 "... Voice Vote for the amendment." */
 const VOICE_REQUEST = /^([A-Z][A-Za-z'’-]+) asked for a Voice Vote(?: (?:on|to|for) .+)?\.$/i;
 const ROLL_CALLED = /^[A-Z][A-Za-z'’-]+ called the Roll\.$/i;
-const MEMBER_LINE = /^([A-Z][A-Za-z'’-]+)\s{2,}(Yes|No|Abstain|Absent)$/;
+const MEMBER_LINE = /^([A-Z][A-Za-z'’-]+)\s{2,}(Yes|No|Abstain|Absent|Pass)$/;
+/** OCR text: the name is any one token ("Feit!   Yes"); closed-list matching decides who it is, or refuses it. */
+const MEMBER_LINE_OCR = /^(\S+)\s{2,}(Yes|No|Abstain|Absent|Pass)$/;
 const RESULT_LIKE = /^Motion (?:passed|failed|carried)\b/i;
+/** "6-0-1 abstained"; "4-0-2-1" prints a fourth number, the Passes (2026-08-25). */
 const RESULT =
-  /^Motion (passed|failed); (\d+)-(\d+)(?:-(\d+)(?: abstain(?:ed|ing|s)?)?)?((?: ?\[[^\]]*\])*); (Unanimous|Majority)((?: ?\[[^\]]*\])*)\.?$/i;
+  /^Motion (passed|failed); (\d+)-(\d+)(?:-(\d+)(?:-(\d+))?(?: abstain(?:ed|ing|s)?)?)?((?: ?\[[^\]]*\])*); (Unanimous|Majority)((?: ?\[[^\]]*\])*)\.?$/i;
 /**
  * Printed variants, all real: "at" is optional (07-28 "Feitl returned to the meeting 6:42 PM."), the final period
  * is optional (05-12 "Henry returned to the meeting at 5:41 PM"), "meetings" and a lower-case "pm" occur (06-23
@@ -183,6 +214,10 @@ const RESULT =
  * "Henry Left the meeting at 8:14 PM", "Hawk leaves the meeting at 8:29 PM."), and "the meeting" can be missing
  * (2025-02-11 "*Hawk joined virtually at 5:57 PM.").
  */
+const NOTE_VERBS =
+  "([Ll]eft|[Ll]eaves|[Rr]eturned(?: to)?|[Rr]eturns(?: to)?|[Jj]oined|[Rr]ejoined)(?: the meetings?)?(?: virtually)? (?:at |by )?(\\d{1,2}:\\d{2} [AaPp][Mm])\\.?$";
+/** OCR text: the name is any one token; closed-list matching decides who it is, or refuses the note. */
+const NOTE_OCR = new RegExp(`^\\*?([^\\s*]\\S*) ${NOTE_VERBS}`);
 const NOTE =
   /^\*?([A-Z][A-Za-z'’-]+) ([Ll]eft|[Ll]eaves|[Rr]eturned(?: to)?|[Rr]eturns(?: to)?|[Jj]oined|[Rr]ejoined)(?: the meetings?)?(?: virtually)? (?:at |by )?(\d{1,2}:\d{2} [AaPp][Mm])\.?$/;
 /**
@@ -212,7 +247,7 @@ const MEMBER_LIKE = /^\S+\s{2,}(?:Yes|No|Abstain|Absent|Pass)\.?$/i;
 /** "roll call" or "the Roll", but not "roll-off containers" (2026-06-23). */
 const ROLL_WORD = /\broll\s*call\b|\bthe\s+roll\b/i;
 
-const VOTE_WORD: Record<string, CountyVote> = { yes: 'yes', no: 'no', abstain: 'abstain', absent: 'absent' };
+const VOTE_WORD: Record<string, CountyVote> = { yes: 'yes', no: 'no', abstain: 'abstain', absent: 'absent', pass: 'pass' };
 
 function headingText(s: string): string {
   return s.replace(/\s+[–—-]+\s*\d{1,2}:\d{2}\s*[AaPp][Mm]\S*\s*$/, '').replace(/\s+/g, ' ').trim();
@@ -222,12 +257,13 @@ export function parseResultLine(text: string): CountyResult | null {
   const m = RESULT.exec(text.trim().replace(/\s+/g, ' '));
   if (!m) return null;
   const tally: PrintedTally = { yes: Number(m[2]), no: Number(m[3]), abstain: m[4] ? Number(m[4]) : 0 };
+  const passCount = m[5] ? Number(m[5]) : null;
   // 2025-04-08 prints the No and the abstention in two brackets: "Majority [Hawk] [Henry]". All groups are read.
   // Most of 2025 prints the bracket before the word: "Motion Passed; 6-1 [Hawk]; Majority" (2025-06-24, 2025-10-14).
   // Brackets on both sides is not a shape we have seen, so it fails to parse.
-  if (m[5] && m[7]) return null;
-  const groups = [...(m[5] || m[7] || '').matchAll(/\[([^\]]*)\]/g)].map((g) => g[1]);
-  if (!groups.length) return { outcome: m[1].toLowerCase() as 'passed' | 'failed', tally, label: m[6], bracketNames: null, bracketLabels: null, verbatim: text.trim() };
+  if (m[6] && m[8]) return null;
+  const groups = [...(m[6] || m[8] || '').matchAll(/\[([^\]]*)\]/g)].map((g) => g[1]);
+  if (!groups.length) return { outcome: m[1].toLowerCase() as 'passed' | 'failed', tally, passCount, label: m[7], bracketNames: null, bracketLabels: null, verbatim: text.trim() };
   // The scanned minutes label each name with its vote: "[Henry- Abstain]" (2026-02-10), "[Hawk-Pass; Wiltz-No]",
   // "[Hawk - Pass; Henry, Wiltz – Abstain]" (2026-08-25). A label covers the names before it back to the previous
   // label. Either every group carries labels or none does; a mix is not a shape we have seen, so it fails to parse.
@@ -252,7 +288,8 @@ export function parseResultLine(text: string): CountyResult | null {
   return {
     outcome: m[1].toLowerCase() as 'passed' | 'failed',
     tally,
-    label: m[6],
+    passCount,
+    label: m[7],
     bracketNames: names,
     bracketLabels: labelled ? labels : null,
     verbatim: text.trim(),
@@ -267,12 +304,21 @@ function readMotion(paragraph: string[]): CountyMotion | null {
   return { sentence, mover: start[1], seconder: sec ? sec[1] : null };
 }
 
-export function parseCountyMinutes(text: string): CountyMinutesParse {
+export function parseCountyMinutes(text: string, opts: ParseOptions = {}): CountyMinutesParse {
   const unparsed: string[] = [];
+  const unparsedAt: CountyMinutesParse['unparsedAt'] = [];
+  const bad: Bad = (t, line, kind) => {
+    unparsed.push(t);
+    unparsedAt.push({ line, kind });
+  };
   const all = stripRunningHeaders(text);
-  const { members: masthead, vacantSeats } = readMasthead(all, unparsed);
+  const { members: masthead, vacantSeats } = readMasthead(all, bad, opts);
   const meetingDate = readMeetingDate(all);
-  const attendance = readAttendance(all, unparsed);
+  const attendance = readAttendance(all, bad, opts);
+  /** A surname read from the body: as printed, or (OCR) the seated member it matches; refused is marked so no check can accept it. */
+  const surname = (printed: string, kind: NameKind, line: number): string | null =>
+    opts.matchName ? opts.matchName(printed, kind, line) : printed;
+  const memberLine = opts.matchName ? MEMBER_LINE_OCR : MEMBER_LINE;
 
   const notes: CountyMeetingNote[] = [];
   const rollCalls: CountyRollCall[] = [];
@@ -360,22 +406,24 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
 
     // OCR layout can leave two spaces between words of a sentence ("Henry  left the meeting at 6:28 PM.").
     const oneSpaced = t.replace(/\s+/g, ' ');
-    const note = NOTE.exec(oneSpaced);
+    const note = (opts.matchName ? NOTE_OCR : NOTE).exec(oneSpaced);
     if (note) {
       flushParagraph();
       const verb = note[2].toLowerCase();
       const kind = verb === 'left' || verb === 'leaves' ? 'left' : verb === 'joined' ? 'joined' : 'returned';
-      notes.push({ kind, surname: note[1], time: note[3].toUpperCase(), line: all[i].line });
+      const who = surname(note[1], 'note', all[i].line);
+      if (who === null) bad(t, all[i].line, 'note');
+      else notes.push({ kind, surname: who, time: note[3].toUpperCase(), line: all[i].line });
       continue;
     }
 
     const recLeft = RECORD_LEFT.exec(oneSpaced);
     if (recLeft) {
       flushParagraph();
-      const who = recLeft[1].split(/\s*,\s*|\s+and\s+/).map((x) => x.trim()).filter(Boolean);
-      if (who.every((w) => masthead.some((m) => m.surname === w))) {
-        for (const w of who) notes.push({ kind: 'left', surname: w, time: 'recess', line: all[i].line });
-      } else unparsed.push(t);
+      const who = recLeft[1].split(/\s*,\s*|\s+and\s+/).map((x) => x.trim()).filter(Boolean).map((w) => surname(w, 'note', all[i].line));
+      if (who.every((w) => w !== null && masthead.some((m) => m.surname === w))) {
+        for (const w of who) notes.push({ kind: 'left', surname: w!, time: 'recess', line: all[i].line });
+      } else bad(t, all[i].line, 'note');
       continue;
     }
 
@@ -386,7 +434,7 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
         t.length < 120 && !CHAIR_CALL.test(t));
     if (noteLike) {
       flushParagraph();
-      unparsed.push(t);
+      bad(t, all[i].line, 'note');
       continue;
     }
 
@@ -406,20 +454,27 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
       while (ok && j < all.length) {
         const lt = all[j].text.trim();
         // OCR line spacing can leave one blank line between two member lines (2026-04-28). Skip it only there.
-        if (!lt && j + 1 < all.length && MEMBER_LINE.test(all[j + 1].text.trim())) {
+        if (!lt && j + 1 < all.length && memberLine.test(all[j + 1].text.trim())) {
           j++;
           continue;
         }
-        const mem = MEMBER_LINE.exec(lt);
+        const mem = memberLine.exec(lt);
         if (mem) {
           block.push(lt);
-          votes.push({ nameAsPrinted: mem[1], vote: VOTE_WORD[mem[2].toLowerCase()], printed: mem[2] });
+          // A refused name keeps its printed form inside "?...?", which no member's surname can equal, so every
+          // check that needs the name fails (unknown_name) instead of reading the vote as someone else's.
+          const who = surname(mem[1], 'vote', all[j].line) ?? `?${mem[1]}?`;
+          votes.push({ nameAsPrinted: who, vote: VOTE_WORD[mem[2].toLowerCase()], printed: mem[2] });
           j++;
           continue;
         }
         block.push(lt);
         result = parseResultLine(lt);
         if (!result) ok = false;
+        else if (result.bracketNames && opts.matchName) {
+          const line = all[j].line;
+          result = { ...result, bracketNames: result.bracketNames.map((n) => surname(n, 'bracket', line) ?? `?${n}?`) };
+        }
         break;
       }
       if (!ok || !result || votes.length === 0) {
@@ -428,7 +483,7 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
           j++;
           block.push(all[j].text.trim());
         }
-        unparsed.push(block.join('\n'));
+        bad(block.join('\n'), all[i].line, 'vote');
         i = j;
         continue;
       }
@@ -461,7 +516,7 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
       const j = nextNonBlank(i + 1);
       const result = j < all.length ? parseResultLine(all[j].text) : null;
       if (!result) {
-        unparsed.push([t, j < all.length ? all[j].text.trim() : ''].join('\n'));
+        bad([t, j < all.length ? all[j].text.trim() : ''].join('\n'), all[i].line, 'vote');
         i = j;
         continue;
       }
@@ -477,7 +532,7 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
     // turn a vote line into prose. "roll" anywhere is a roll call the request pattern did not recognise.
     if (RESULT_LIKE.test(t) || MEMBER_LIKE.test(t) || ROLL_WORD.test(t)) {
       flushParagraph();
-      unparsed.push(t);
+      bad(t, all[i].line, 'vote');
       continue;
     }
 
@@ -485,7 +540,7 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
   }
   flushParagraph();
 
-  return { meetingDate, masthead, vacantSeats, attendance, notes, rollCalls, voiceVotes, agendaHeadings, headingLike, unparsed };
+  return { meetingDate, masthead, vacantSeats, attendance, notes, rollCalls, voiceVotes, agendaHeadings, headingLike, unparsed, unparsedAt };
 }
 
 /**
@@ -500,7 +555,20 @@ export function parseCountyMinutes(text: string): CountyMinutesParse {
  * cannot be told from a misread, so the scan is not written.
  */
 export function agendaOrderProblems(headings: { item: string; line: number }[]): string[] {
-  const out: string[] = [];
+  return agendaOrderReport(headings).flatMap((r) => (r ? [r] : []));
+}
+
+/**
+ * One flag per heading: true when it does not follow the heading before it (a gap, a repeat, or no section yet).
+ * A scan writes a roll call only when the heading it sits under is not flagged and neither is the next one
+ * (run.ts scanRead), so a gap anywhere else does not hold it back.
+ */
+export function agendaOrderFlags(headings: { item: string; line: number }[]): boolean[] {
+  return agendaOrderReport(headings).map((r) => r !== null);
+}
+
+function agendaOrderReport(headings: { item: string; line: number }[]): (string | null)[] {
+  const out: (string | null)[] = [];
   let section = 0;
   let letter = 0;
   for (const h of headings) {
@@ -510,17 +578,19 @@ export function agendaOrderProblems(headings: { item: string; line: number }[]):
       continue;
     }
     const n = Number(m[1]);
+    let problem: string | null = null;
     if (!m[2]) {
-      if (n !== section + 1) out.push(`line ${h.line}: section ${n} after section ${section}`);
+      if (n !== section + 1) problem = `line ${h.line}: section ${n} after section ${section}`;
       section = n;
       letter = 0;
     } else {
       const k = m[2].charCodeAt(0) - 64;
       if (n !== section || k !== letter + 1) {
-        out.push(`line ${h.line}: item ${h.item} after ${section}${letter ? String.fromCharCode(64 + letter) : ''}`);
+        problem = `line ${h.line}: item ${h.item} after ${section}${letter ? String.fromCharCode(64 + letter) : ''}`;
       }
       letter = k;
     }
+    out.push(problem);
   }
   return out;
 }

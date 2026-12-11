@@ -47,6 +47,24 @@ export function sqlCountyStore(
     return id;
   }
 
+  /** The confirmed roll calls written from one saved document, with each member's position. */
+  async function storedFor(documentId: string): Promise<StoredRollCall[]> {
+    const r = await db.query(
+      `SELECT r.external_vote_id, r.outcome, r.yes_count, r.no_count, r.abstain_count,
+              COALESCE(json_agg(json_build_object('politicianId', v.politician_id, 'position', v.position))
+                       FILTER (WHERE v.id IS NOT NULL), '[]'::json) AS votes
+       FROM essentials.legislative_roll_calls r
+       LEFT JOIN essentials.legislative_votes v ON v.roll_call_id = r.id
+       WHERE r.city_scope = $1 AND r.confirmed_from = $2::uuid AND r.state = 'confirmed'
+       GROUP BY r.id`,
+      [scope, documentId],
+    );
+    return r.rows.map((x: any) => ({
+      externalVoteId: x.external_vote_id, outcome: x.outcome, yes: x.yes_count, no: x.no_count, abstain: x.abstain_count,
+      votes: Array.isArray(x.votes) ? x.votes : JSON.parse(x.votes ?? '[]'),
+    }));
+  }
+
   async function billFor(b: CountyRollCallWrite['bill']): Promise<string> {
     const sessionId = await sessionFor(b.year);
     const r = await db.query(
@@ -172,6 +190,10 @@ export function sqlCountyStore(
       return !known;
     },
 
+    async storedRollCalls(documentId) {
+      return storedFor(documentId);
+    },
+
     async controlCandidate(seed) {
       const cand = await db.query(
         `SELECT DISTINCT to_char(r.meeting_date, 'YYYY-MM-DD') AS meeting_date, d.id AS doc_id, d.storage_path
@@ -183,20 +205,7 @@ export function sqlCountyStore(
       );
       if (!cand.rows.length) return null;
       const pick = cand.rows[parseInt(sha256Hex(new TextEncoder().encode(seed)).slice(0, 8), 16) % cand.rows.length];
-      const r = await db.query(
-        `SELECT r.external_vote_id, r.outcome, r.yes_count, r.no_count, r.abstain_count,
-                COALESCE(json_agg(json_build_object('politicianId', v.politician_id, 'position', v.position))
-                         FILTER (WHERE v.id IS NOT NULL), '[]'::json) AS votes
-         FROM essentials.legislative_roll_calls r
-         LEFT JOIN essentials.legislative_votes v ON v.roll_call_id = r.id
-         WHERE r.city_scope = $1 AND r.confirmed_from = $2::uuid AND r.state = 'confirmed'
-         GROUP BY r.id`,
-        [scope, pick.doc_id],
-      );
-      const stored: StoredRollCall[] = r.rows.map((x: any) => ({
-        externalVoteId: x.external_vote_id, outcome: x.outcome, yes: x.yes_count, no: x.no_count, abstain: x.abstain_count,
-        votes: Array.isArray(x.votes) ? x.votes : JSON.parse(x.votes ?? '[]'),
-      }));
+      const stored = await storedFor(pick.doc_id);
       return { date: pick.meeting_date, documentId: pick.doc_id, bytes: await storage.download(pick.storage_path), stored };
     },
   };

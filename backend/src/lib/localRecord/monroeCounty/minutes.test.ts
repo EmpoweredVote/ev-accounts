@@ -66,6 +66,7 @@ describe('parseCountyMinutes 2026-07-14', () => {
     expect(r.result).toEqual({
       outcome: 'passed',
       tally: { yes: 7, no: 0, abstain: 0 },
+      passCount: null,
       label: 'Unanimous',
       bracketNames: null,
       bracketLabels: null,

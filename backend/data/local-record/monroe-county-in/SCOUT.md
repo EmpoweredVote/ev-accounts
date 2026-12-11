@@ -135,18 +135,36 @@ Not measured in this run. The newest minutes on the list on 2026-12-10 are from 
   bill number for that roll call would be wrong. Not fixed here (no scan of that date reads clean anyway).
 - **The adjournment heading on 2025-01-14 prints a struck-through 13 before 14** (OCR: "1314."). The parser never
   sees an ADJOURNMENT heading, so it reads on into the Chamber exhibit and the signature page, whose lines look like
-  headings, and the scan stays an exception (`heading_unread`), though all six of its roll calls pass.
+  headings. Since per-roll-call writing (2026-12-11) all six roll calls are written and the five heading-shaped lines
+  after the last one are one `OCR lines not read` exception.
 - **2025-10-14 item 10A: the clerk's tally disagrees with the roll.** It prints "Motion Passed; 5-2 [Iversen;
   Wiltz]; Majority" over a roll listing Wiltz Yes (page 5 image). Same file, 11B amendment: "Feitl returned to the
   meeting at 8:54 PM", then a six-name roll without her. The checks refuse both; neither is an OCR error.
+- **A roll call can be printed out of the order it was taken.** 2025-10-14 item 12E was voted at 7:08 PM (moved up
+  by an agenda motion) but is printed after 12D, after "Hawk left the meeting at 9:16 PM", and its roll lists Hawk.
+  Read in page order, the roll holds a member who is out of the room, so the member count refuses it. That is the
+  intended result: the reader follows the page, and a time stamp in the text does not reorder roll calls.
+- **Lettered items indented under a numbered heading lose their letter.** 2025-10-14 pages 3-4: "A." and "B." of
+  Ordinance 2025-37 are indented under section 9 in the scan, so OCR gives no heading line for them and both roll
+  calls (different motions, one each) are filed under item 9. The votes are right (6-1, Hawk No, both checked on the
+  page images); the item label is coarser than the clerk's. Not fixed: the span check passes, because no line is
+  left unread.
 - **2025 minutes print the bracket before the word** ("6-1 [Hawk]; Majority") and end voice-vote results with a
   period; 2026 prints "6-1; Majority [Hawk]". 2025-11-18 has "Turner-King called the Roll." (Legal called the roll).
 - **The roll call after two headings is filed under the second.** 2026-02-24: headings H and I (both Clerk's
   Office) are printed together, then one motion and a roll call on H's hiring-freeze request. The reader files it as
   item 9I. Same in digital text; the bill number for that roll call is the clerk's last heading, not its subject.
 - **"Pass" votes.** 2026-08-25 item 8G ("Hawk Pass", tally "4-0-2-1", bracket "[Hawk - Pass; Henry, Wiltz –
-  Abstain]"), 2026-02-10 item 7A, 2025-10-14 item 12C ("Wiltz Pass", "5-0-1 [Wiltz]"). The reader records no
-  "Pass" position, so each such roll call is unparsed and its whole scan stays an exception.
+  Abstain]"), 2026-02-10 item 7A ("4-1-1; Majority [Hawk-Pass; Wiltz-No]"), 2025-10-14 item 12C ("Wiltz Pass",
+  "5-0-1 [Wiltz]"). Ruled 2026-12-11: a Pass is written as not voting only where the result prints a fourth number
+  counting it (8G); 7A and 12C count it as an abstention and stay refused (`pass_not_counted`).
+- **The special budget meeting has its own title, and OCR can break it.** 2025-10-08 is titled "COUNTY COUNCIL
+  SPECIAL BUDGET MEETING SUMMARY MINUTES". The title pattern in `minutes.ts` (`TITLE`) knows "MEETING" and "SPECIAL
+  MEETING" but not "SPECIAL BUDGET MEETING", and the OCR text also dropped the "SU" of SUMMARY ("MMARY"), so it would
+  fail even with "BUDGET" added. The date is read below that title, so no meeting date was found and the whole file
+  was refused as `parse_error` before any roll call was read. A scout for any body should list every title form the
+  clerk uses (regular, special, budget, joint) and test the date finder on each; an OCR'd title needs the same slack
+  the heading marks get, or the file is refused at the first line.
 
 ## 8. Open questions for Chris
 
@@ -154,4 +172,5 @@ Answered 2026-12-10: digital files first, scans recorded once and kept out of th
 stay mapped onto the existing ones (no migration); county bills are queued for topic tagging; roll-call labels come
 from the motion text, with the sentence kept verbatim.
 
-- OCR for the scans: built 2026-12-11 (draft PR). See the open questions in that PR.
+- OCR for the scans: built 2026-12-11 (draft PR #2195). Answered 2026-12-11: the Pass rule, per-roll-call writing,
+  closed-list names, exact version pins, and a by-hand re-read job (`local-record-reread-scans`).
