@@ -116,6 +116,13 @@ export interface MergeInput {
   osPartialKept?: Set<string>;
   /** Open States vote rows already stored in the session (an earlier merge), for deleting listed copies. */
   osStored?: Array<{ id: string; politicianId: string; externalVoteId: string }>;
+  /**
+   * roll-call-pairs.tsv, this LegiScan session: Open States roll call -> LegiScan roll call, read on the legislature's record
+   * (9x MS 2026 second pass: the vote sheet equals LegiScan's totals and Open States miscounts). Paired although the totals
+   * differ; the bill, day and chamber must agree, and every member both hold must vote the same (the file decides WHICH roll
+   * call, never that the members agree). The Open States votes written on it carry the LegiScan (= record) totals.
+   */
+  decidedPairs?: Map<string, string>;
 }
 
 export interface OsVoteWrite { vote: VotePlan; billRef: { lsBillId: string } | { osExternalId: string } }
@@ -145,7 +152,7 @@ export interface MergePlan {
   copyCandidates: Array<{ ids: string[]; undecided: string[]; doubleCounts: boolean }>;
   counts: {
     lsVotes: number; lsRollCalls: number; osVotes: number; osRollCalls: number;
-    pairedExact: number; pairedPartial: number; collisionGroups: number; lsUnpairedRollCalls: number; lsKeptOnPaired: number;
+    pairedExact: number; pairedPartial: number; pairedDecided: number; collisionGroups: number; lsUnpairedRollCalls: number; lsKeptOnPaired: number;
     lsKept: number; osWritten: number; heldBackVotes: number; after: number;
   };
 }
@@ -239,7 +246,26 @@ export function planMerge(inp: MergeInput): MergePlan {
     if (fits.length === 1) partialPairs.push({ a: o, b: fits[0], pass: 'exact', collision: false });
   }
   exact.push(...partialPairs);
-  const partialIds = new Set(partialPairs.flatMap((p) => [p.a.id, p.b.id]));
+  // Pairs read on the record (roll-call-pairs.tsv): made despite the totals, after every check that does not read them.
+  const decidedPairs: typeof exact = [];
+  for (const [osId, lsId] of inp.decidedPairs ?? new Map<string, string>()) {
+    const o = osRc.get(osId), l = lsRc.get(lsId);
+    if (!o || !l) throw new Error(`${state}: roll-call-pairs lists ${osId} = ${lsId}; the session does not hold ${!o ? osId : lsId}`);
+    const already = exact.find((p) => p.a.id === osId || p.b.id === lsId);
+    if (already) {
+      if (already.a.id === osId && already.b.id === lsId) continue;
+      throw new Error(`${state}: roll-call-pairs lists ${osId} = ${lsId}, but ${already.a.id} already paired with ${already.b.id}`);
+    }
+    if (o.bill !== l.bill || o.date !== l.date || (!inp.ignoreChamber && o.chamber !== l.chamber)) {
+      throw new Error(`${state}: roll-call-pairs lists ${osId} = ${lsId}, which differ in bill, day or chamber`);
+    }
+    const differ = [...o.votes].filter(([pid, pos]) => l.votes.has(pid) && coarse(l.votes.get(pid)!) !== coarse(pos)).map(([pid]) => pid);
+    if (differ.length) throw new Error(`${state}: roll-call-pairs lists ${osId} = ${lsId}, but ${differ.length} member(s) both hold vote differently (e.g. ${differ[0]}); settle them on the record first`);
+    decidedPairs.push({ a: o, b: l, pass: 'exact', collision: false });
+  }
+  exact.push(...decidedPairs);
+  const decidedOs = new Set(decidedPairs.map((p) => p.a.id));
+  const partialIds = new Set([...partialPairs, ...decidedPairs].flatMap((p) => [p.a.id, p.b.id]));
   const flagged: Flagged[] = pairing.pairs.filter((p) => p.pass !== 'exact' && !partialIds.has(p.a.id) && !partialIds.has(p.b.id)).map((p) => ({
     kind: p.pass as 'date_differs' | 'totals_differ', os: p.a.id, ls: p.b.id, bill: p.a.bill, osDate: p.a.date, lsDate: p.b.date,
   }));
@@ -273,8 +299,10 @@ export function planMerge(inp: MergeInput): MergePlan {
   let heldBackVotes = 0;
   for (const v of inp.osVotes) {
     if (heldBack.has(v.externalVoteId)) { heldBackVotes++; continue; }
-    osWrites.push({ vote: v, billRef: billRef(v) });
     const partner = pairedOs.get(v.externalVoteId);
+    // A decided pair: the record's totals are LegiScan's (the file says so; the totals are what the pair was decided on).
+    const vote = partner && decidedOs.has(v.externalVoteId) ? { ...v, yeaCount: partner.yea, nayCount: partner.nay } : v;
+    osWrites.push({ vote, billRef: billRef(v) });
     if (!partner) continue;
     const l = lsRow.get(`${partner.id}|${v.politicianId}`);
     if (!l) continue;
@@ -327,7 +355,7 @@ export function planMerge(inp: MergeInput): MergePlan {
     heldBackOsRollCalls: [...heldBack], pairs: exact.map((p) => [p.a.id, p.b.id] as [string, string]), lsCopyDeletes, osCopyDeletes, osStrays, copyCandidates: copyCands,
     counts: {
       lsVotes: inp.lsVotes.length, lsRollCalls: lsRc.size, osVotes: inp.osVotes.length, osRollCalls: osRc.size,
-      pairedExact: exact.length - partialPairs.length, pairedPartial: partialPairs.length, collisionGroups: pairing.collisionGroups, lsUnpairedRollCalls: unpairedLs.length, lsKeptOnPaired,
+      pairedExact: exact.length - partialPairs.length - decidedPairs.length, pairedPartial: partialPairs.length, pairedDecided: decidedPairs.length, collisionGroups: pairing.collisionGroups, lsUnpairedRollCalls: unpairedLs.length, lsKeptOnPaired,
       lsKept, osWritten: osWrites.length, heldBackVotes, after: lsKept + osWrites.length,
     },
   };
@@ -345,14 +373,18 @@ export function planMerge(inp: MergeInput): MergePlan {
  *     did not pair, e.g. one LegiScan filed with other totals). A refusal only delays a gain; a wrong write counts a vote twice.
  *   - an unpaired Open States roll call is not written when it has an Open States twin (same bill, day, chamber and tally), or
  *     when LegiScan holds, that day, a roll call with its tally on which every member both hold votes the same (the vote filed
- *     under a companion bill).
+ *     under a companion bill). With `lsBills`, that last rule skips a roll call on a bill kind (the number's letters: SN, HB)
+ *     no LegiScan bill of the session has: LegiScan cannot hold it under a companion of its own kind (9x MS 2026: 89 Senate
+ *     confirmation roll calls on SN bills, unanimous like the bill votes that day; LegiScan holds no nomination).
  * What is written: Open States roll calls LegiScan lacks, and members Open States adds to a paired roll call.
  * Refused when the plan deletes a listed copy (LegiScan or Open States): a delete is outside this mode.
  */
 export interface KeepLegiScanPlan extends MergePlan {
-  keep: { heldOnPairedRollCall: number; sameBillAndDay: number; openStatesTwin: number; legiScanUnderOtherBill: number };
+  keep: { heldOnPairedRollCall: number; sameBillAndDay: number; openStatesTwin: number; legiScanUnderOtherBill: number; billKindLegiScanLacks: number };
 }
-export function keepLegiScan(plan: MergePlan, lsVotes: LsVoteRow[], osVotes: VotePlan[]): KeepLegiScanPlan {
+/** The letters of a bill number after the state's alias (`SN 12` -> SN, `HB1` -> HB). */
+const billKind = (state: string, number: string) => mergeBillKey(state, number).match(/^[A-Z]*/)![0];
+export function keepLegiScan(plan: MergePlan, lsVotes: LsVoteRow[], osVotes: VotePlan[], lsBills?: LsBillRow[], state = ''): KeepLegiScanPlan {
   if (plan.lsCopyDeletes.length || plan.osCopyDeletes.length) {
     throw new Error(`keep-LegiScan: the plan deletes ${plan.lsCopyDeletes.length} LegiScan and ${plan.osCopyDeletes.length} Open States copy row(s); a delete is outside this mode`);
   }
@@ -388,24 +420,66 @@ export function keepLegiScan(plan: MergePlan, lsVotes: LsVoteRow[], osVotes: Vot
     underOtherBill.set(v.externalVoteId, hit);
     return hit;
   };
+  const lsKinds = lsBills ? new Set(lsBills.map((b) => billKind(state, b.number))) : null;
+  const kindLacking = (v: VotePlan) => lsKinds !== null && !lsKinds.has(billKind(state, v.billNumber));
   const osWrites: OsVoteWrite[] = [];
-  let heldOnPairedRollCall = 0, sameBillAndDay = 0, openStatesTwin = 0, legiScanUnderOtherBill = 0;
+  let heldOnPairedRollCall = 0, sameBillAndDay = 0, openStatesTwin = 0, legiScanUnderOtherBill = 0, billKindLegiScanLacks = 0;
   for (const w of plan.osWrites) {
     const ls = partner.get(w.vote.externalVoteId);
     if (ls && onRollCall.has(`${ls}|${w.vote.politicianId}`)) { heldOnPairedRollCall++; continue; }
     if ('lsBillId' in w.billRef && onBillDay.has(`${w.billRef.lsBillId}|${w.vote.voteDate}|${w.vote.politicianId}`)) { sameBillAndDay++; continue; }
     if (!ls && (osRcByKey.get(osKey(w.vote))?.size ?? 0) > 1) { openStatesTwin++; continue; }
-    if (!ls && isUnderOtherBill(w.vote)) { legiScanUnderOtherBill++; continue; }
+    if (!ls && isUnderOtherBill(w.vote)) {
+      if (!kindLacking(w.vote)) { legiScanUnderOtherBill++; continue; }
+      billKindLegiScanLacks++;
+    }
     osWrites.push(w);
   }
   const paired = new Set(plan.pairs.map(([, l]) => l));
   return {
     ...plan, osWrites, lsDeletes: [],
-    keep: { heldOnPairedRollCall, sameBillAndDay, openStatesTwin, legiScanUnderOtherBill },
+    keep: { heldOnPairedRollCall, sameBillAndDay, openStatesTwin, legiScanUnderOtherBill, billKindLegiScanLacks },
     counts: {
       ...plan.counts, lsKept: lsVotes.length, lsKeptOnPaired: lsVotes.filter((r) => paired.has(r.externalVoteId)).length,
       osWritten: osWrites.length, after: lsVotes.length + osWrites.length,
     },
+  };
+}
+
+/**
+ * A second keep-LegiScan pass (9x MS 2026, follow-ups run 4): the session was merged with --keep-legiscan once and holds that
+ * run's Open States rows; a later change (a decided pair, the bill-kind rule) lets the plan write more. Nothing is deleted and
+ * nothing stored is written again: the plan is made exactly as the first pass made it (same LegiScan rows: keep-LegiScan
+ * deleted none), then
+ *   - every stored Open States row must be one the plan writes (else the plan is not the first pass plus additions: refused);
+ *   - the rows already stored are left out; the rest are written;
+ *   - the plan's new (Open States only) bills must be exactly the session's stored Open States bills: their ids are used, none
+ *     is inserted again;
+ *   - votes only: a sponsor fill or cosponsor link left in the plan is refused (the first pass wrote them).
+ */
+export interface SecondPassPlan extends KeepLegiScanPlan {
+  heldBillIds: Map<string, string>;
+  secondPass: { storedOs: number; alreadyStored: number; toWrite: number };
+}
+export function planSecondPass(plan: KeepLegiScanPlan, stored: { osKeys: Set<string>; osBills: Map<string, string> }): SecondPassPlan {
+  if (plan.sponsorFills.length || plan.cosponsorAdds.length) {
+    throw new Error(`second pass: the plan still has ${plan.sponsorFills.length} sponsor fill(s) and ${plan.cosponsorAdds.length} cosponsor link(s); a second pass writes votes only`);
+  }
+  if (plan.lsDeletes.length || plan.lsCopyDeletes.length || plan.osCopyDeletes.length) throw new Error('second pass: the plan deletes rows; a second pass never deletes');
+  const planned = new Set(plan.osWrites.map((w) => `${w.vote.externalVoteId}|${w.vote.politicianId}`));
+  const notPlanned = [...stored.osKeys].filter((k) => !planned.has(k));
+  if (notPlanned.length) throw new Error(`second pass: ${notPlanned.length} stored Open States row(s) not in the plan (e.g. ${notPlanned[0]}); the plan is not the first pass plus additions`);
+  const newIds = new Set(plan.newBills.map((b) => b.externalId));
+  const missing = [...newIds].filter((id) => !stored.osBills.has(id));
+  const extra = [...stored.osBills.keys()].filter((id) => !newIds.has(id));
+  if (missing.length || extra.length) {
+    throw new Error(`second pass: the plan's new bills are not the stored Open States bills (${missing.length} not stored, e.g. ${missing[0] ?? '-'}; ${extra.length} stored, not planned, e.g. ${extra[0] ?? '-'})`);
+  }
+  const osWrites = plan.osWrites.filter((w) => !stored.osKeys.has(`${w.vote.externalVoteId}|${w.vote.politicianId}`));
+  return {
+    ...plan, osWrites, newBills: [], heldBillIds: new Map(stored.osBills),
+    secondPass: { storedOs: stored.osKeys.size, alreadyStored: plan.osWrites.length - osWrites.length, toWrite: osWrites.length },
+    counts: { ...plan.counts, osWritten: osWrites.length, after: plan.counts.lsKept + stored.osKeys.size + osWrites.length },
   };
 }
 
@@ -623,8 +697,9 @@ const BILL_BATCH = 1000, PAIR_BATCH = 5000, VOTE_BATCH = 5000, DELETE_BATCH = 50
 
 export interface MergeWriteResult { newBills: number; sponsorsFilled: number; cosponsorsInserted: number; deleted: number; osVotes: number; subjectsAdded: number; queued: number }
 
-export async function writeMerge(query: Query, sessionId: string, jurisdiction: string, identifier: string, plan: MergePlan): Promise<MergeWriteResult> {
-  // New Open States bills, in the LegiScan session.
+export async function writeMerge(query: Query, sessionId: string, jurisdiction: string, identifier: string, plan: MergePlan,
+  heldBillIds?: Map<string, string>): Promise<MergeWriteResult> {
+  // New Open States bills, in the LegiScan session. A second pass (planSecondPass) inserts none: its bills are stored (heldBillIds).
   const billIds = new Map<string, string>();
   const CASTS = ['uuid', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'uuid', 'timestamptz', 'timestamptz', 'timestamptz', 'text'];
   for (let i = 0; i < plan.newBills.length; i += BILL_BATCH) {
@@ -703,7 +778,7 @@ export async function writeMerge(query: Query, sessionId: string, jurisdiction: 
     const part = rows.slice(i, i + VOTE_BATCH);
     const params: unknown[] = [];
     for (const { vote: v, billRef } of part) {
-      const billId = 'lsBillId' in billRef ? billRef.lsBillId : billIds.get(billRef.osExternalId);
+      const billId = 'lsBillId' in billRef ? billRef.lsBillId : billIds.get(billRef.osExternalId) ?? heldBillIds?.get(billRef.osExternalId);
       if (!billId) throw new Error(`${identifier}: vote ${v.externalVoteId} has no bill row`);
       params.push(v.politicianId, billId, sessionId, v.externalVoteId, v.voteQuestion, v.position, v.voteDate, v.result, v.yeaCount, v.nayCount);
     }
