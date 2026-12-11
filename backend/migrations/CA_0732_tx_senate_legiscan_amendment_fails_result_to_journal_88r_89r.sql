@@ -1,6 +1,8 @@
 -- CA_0732_tx_senate_legiscan_amendment_fails_result_to_journal_88r_89r.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-11 (bill-history follow-ups run 5:
 -- the TX `result` guard, handoff-after-run4 § 1).
+-- APPLIED to prod 2026-12-11 (apply-migration-file.mjs; UPDATE 194; PRE and POST passed). Read back: 194 rows failed, no other row of
+-- the 7 roll calls.
 --
 -- =============================================================================
 -- CA_0732: TX Senate, 88th (LegiScan 2003) and 89th (2160) Regular — 7 "Amendment fails of adoption" LegiScan roll calls: stored result passed -> failed (Senate Journal)
