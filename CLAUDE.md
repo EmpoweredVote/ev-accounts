@@ -21,7 +21,7 @@ docs, code comments, commit messages, and page copy follow this repo's own conve
 
 `essentials.offices` is a SEAT and holds no occupant; occupancy is a dated row in `essentials.office_terms`, read
 through `essentials.office_current_holder` (ADR 0002). The full rules — reading in both join directions, the
-three-part drift measurement and its 235 baseline, seating and vacating helpers, sourcing a seat, the `is_vacant`
+three-part drift measurement and its 231 baseline, seating and vacating helpers, sourcing a seat, the `is_vacant`
 trap — moved to [`backend/migrations/CLAUDE.md`](backend/migrations/CLAUDE.md) (loaded automatically under
 `backend/migrations/` and `backend/src/`). 🔴 Read it before any query or migration that touches offices, terms,
 vacancies or politicians. Its hardest traps, in one line each:

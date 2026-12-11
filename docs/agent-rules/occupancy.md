@@ -70,10 +70,13 @@ does not move; was `295 / 57 / 238` on 2026-10-26, and `433 / 194 / 239` on 2026
 are all 17 Maine cities being seated — `CC_0282` Augusta, `CC_0283` Westbrook, `CC_0291` Bath,
 `CC_0292` the nine all-at-large, `CC_0293` the final five). The Knight trackers report it in
 exactly this `total / flagged / unflagged` form — see `.planning/knight-foundation/fl.md`
-§"Flagging is load-bearing twice over". **Baseline, LOWERED to 235 UNFLAGGED on 2026-12-05** by seating
-three seats that were unflagged and unseated: `CA_0497` the Polk Township Trustee (238 -> 237) and `CA_0517`
-Ellettsville Town Council Wards 4 and 5 (237 -> 235); measured `273 / 38 / 235` after both. (238 from
-`CC_0296` on 2026-10-26; 239 from 2026-09-29 before that.) **Treat a count above 235 unflagged as new drift.**
+§"Flagging is load-bearing twice over". **Baseline, LOWERED to 231 UNFLAGGED on 2026-12-10** by `CA_0715`,
+which resolved four unflagged Monroe County IN council seats the `CC_0296` way: they were termless duplicate office
+rows of four seated seats, and merging them onto the seated rows took them out of the view (235 -> 231; measured
+`251 / 16 / 235` before and `247 / 16 / 231` after, gated on the delta in the migration). It was LOWERED to 235 on
+2026-12-05 by seating three seats that were unflagged and unseated: `CA_0497` the Polk Township Trustee (238 -> 237)
+and `CA_0517` Ellettsville Town Council Wards 4 and 5 (237 -> 235); measured `273 / 38 / 235` after both. (238 from
+`CC_0296` on 2026-10-26; 239 from 2026-09-29 before that.) **Treat a count above 231 unflagged as new drift.**
 A flagged seat is a *declared vacancy* and is deliberately not drift.
 
 ⚠ **ONLY THE UNFLAGGED NUMBER IS A BASELINE — THE OTHER TWO ARE DATED OBSERVATIONS.** Seating a
@@ -98,13 +101,13 @@ session reported "433 against a baseline of 239, +194 of drift". The +194 it had
 flagged population itself — the metric was intact and nothing was wrong.
 
 The St. Louis city Sheriff seat (`CC_0178`) is unseated and unflagged by ruling and is counted in
-that 235; it is not drift. Lower this number whenever a change shrinks it — a stale, high baseline
+that 231; it is not drift. Lower this number whenever a change shrinks it — a stale, high baseline
 hides drift, and 🔴 **never raise it to clear a red.**
 
 ⚠ **THE FLAGGED BUCKET IS NOT AUDITED, AND IT HIDES THINGS.** Measured 2026-10-26, across every
 `is_vacant` office and not just those in the view: **63 flagged, 41 dated, 22 undated** (was
 65 / 24 / 41 before `CC_0298`, and 64 / 40 / 24 before `CC_0301`). An undated flag asserts a
-vacancy to voters and keeps the row out of the drift metric. **Do not read a stable 235 as
+vacancy to voters and keeps the row out of the drift metric. **Do not read a stable 231 as
 "occupancy is clean".**
 
 🔴 **AN UNDATED FLAG CANNOT TELL YOU WHICH KIND OF THING IT IS, AND THERE ARE FOUR KINDS.**

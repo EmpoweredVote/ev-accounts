@@ -29,9 +29,9 @@ it before any query or migration that touches offices, terms, vacancies or polit
 ### Writing
 
 - **An office with no `office_terms` row is invisible, and nothing errors.** Watch `essentials.offices_missing_terms`.
-- 🔴 **Drift is a three-part measurement (`total / flagged / unflagged`); only UNFLAGGED is the baseline: 235** (lowered from 238 on 2026-12-05 by CA_0497 and CA_0517). A count above 235 unflagged is new drift. ⚠ The other two numbers move between sessions: gate a migration on the delta it creates. ⚠ Reading the total against the baseline raises a false alarm.
+- 🔴 **Drift is a three-part measurement (`total / flagged / unflagged`); only UNFLAGGED is the baseline: 231** (lowered from 235 on 2026-12-10 by CA_0715; from 238 on 2026-12-05 by CA_0497 and CA_0517). A count above 231 unflagged is new drift. ⚠ The other two numbers move between sessions: gate a migration on the delta it creates. ⚠ Reading the total against the baseline raises a false alarm.
   - 🔴 **It falls only by seating a seat that was unflagged and unseated. Never lower it to match a measurement; never raise it at all**, least of all to clear a red.
-  - ⚠ The flagged bucket is not audited; a stable 235 is not "occupancy is clean".
+  - ⚠ The flagged bucket is not audited; a stable 231 is not "occupancy is clean".
 - 🔴 **An undated flag can be four kinds of thing** (real vacancy with or without a published date, a holder exists, awaiting its first election). 🔴 Unproven ones are a queue of singletons: check each against its body's own roster.
 - 🔴 **Read what a source's date is a date OF before adjusting it** (last day served vs vacancy effective).
 - 🔴🔴 **A seat awaiting its first election looks exactly like a vacancy: read its races first.** 🔴 A count can be right and mean something else.
