@@ -256,12 +256,12 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
     }
   });
 
-  it('AK 34 (2171): the 92 listed copies are refused, and the 3 real repeats are not', () => {
+  it('AK 34 (2171): the 93 listed copies are refused (92 run 1 + legiscan-1700381, CA_0713), and the 3 real repeats are not', () => {
     expect(weekly.get(2171)).toBe('AK');
     const mine = copies.filter((d) => d.state === 'AK' && d.source === 'legiscan' && d.session === '2171');
     const guard = new WeeklyGuard('AK', 2171, all, copies);
     const copyIds = mine.filter((d) => d.decision === 'copy').map((d) => Number(d.copyId.slice(9)));
-    expect(copyIds).toHaveLength(92);
+    expect(copyIds).toHaveLength(93);
     for (const id of copyIds) expect(guard.knownBad({ roll_call_id: id }, 'X')).toBe('listed_copy');
     for (const d of mine.filter((x) => x.decision === 'real')) {
       expect(guard.knownBad({ roll_call_id: Number(d.copyId.slice(9)) }, 'X')).toBeNull();
