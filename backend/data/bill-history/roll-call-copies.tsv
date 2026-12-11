@@ -4,6 +4,8 @@
 # roll call it copies). 🔴 Matching data never proves a copy: two real roll calls can agree on bill, date, chamber,
 # motion, totals and every vote (the `real` rows below). Every row names the legislature's record it was checked on.
 #   decision copy: copy_id is the same roll call as kept_id; the legislature lists fewer roll calls than the source holds.
+#     kept_id may be on ANOTHER bill of the session (the source files one vote under a second bill): the planner then compares
+#     everything but the bill (date, chamber, motion, totals, voters). MS 20251E HB 11 (follow-ups run 4, C2b).
 #   decision real: copy_id and kept_id are two roll calls; the legislature lists both.
 #   decision partial: copy_id is an incomplete listing of kept_id (some members left out); the journal lists one roll call, with kept_id's tally and members.
 #   session: Open States session identifier (openstates), or LegiScan session id (legiscan): the session of the COPY.
@@ -4737,3 +4739,8 @@ VA	legiscan	2149	legiscan-1471565	legiscan-1471564	copy	https://lis.virginia.gov
 VA	legiscan	2149	legiscan-1471568	legiscan-1471567	copy	https://lis.virginia.gov/bill-details/20251/SR209	2026-12-10	SR209 2025-01-14: third record "Blank Action (37-Y 0-N)": LIS lists two votes that day (SV19 rules suspended, SV23 election), held as 1471566 and 1471567. Kept: legiscan-1471567 SR209. 9x VA superseded copies, run 4 C2b (Chris's ruling of 2026-12-10); the migration of that PR deletes its 37 stored rows
 VA	legiscan	2149	legiscan-1474432	legiscan-1474433	copy	https://lis.virginia.gov/vote-details/SB894/20251/SV127	2026-12-10	SB894 2025-01-24: other wording ("Engrossment reconsidered by Senate") of the one LIS vote that day, SV127 "Reconsideration of Committee substitute (37-Y 0-N)", held as 1474433 "Committee substitute reconsidered" (same 37 names). Kept: legiscan-1474433 SB894. 9x VA superseded copies, run 4 C2b (Chris's ruling of 2026-12-10); the migration of that PR deletes its 39 stored rows
 VA	legiscan	1261	legiscan-573808	legiscan-574489	copy	https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0079+HB2323	2026-12-10	HB2323 2017-01-31: other record ("recommends reporting (4-Y 2-N)") of the one LIS vote that day, "failed to recommend reporting (2-Y 4-N)", held as 574489 with LIS's names; no LIS vote has 573808's lineup. Kept: legiscan-574489 HB2323. 9x VA superseded copies, run 4 C2b (Chris's ruling of 2026-12-10); the migration of that PR deletes its 5 stored rows
+# MS openstates 20251E (follow-ups run 4, worker C2b, 2026-12-10, Chris's ruling of that day): the dump files the House's SB 2050 vote of
+# 2025-05-28 twice, under SB 2050 (failed) and under HB 11 (marked passed); same date, motion, totals (47-64) and all 120 voters. The
+# Legislature's sheet 0010012 is headed "S. B. No. 2050 failed to pass"; HB 11's own House vote sheet is not on the site. CA_0727
+# deletes the copy's 116 stored rows.
+MS	openstates	20251E	ocd-vote/dfa204b9-345e-4496-a300-85f23ff790b9	ocd-vote/3df4c723-93b3-4e6d-8834-37e0a9ab07a3	copy	https://billstatus.ls.state.ms.us/20251E/pdf/votes/house/0010012.pdf	2026-12-10	HB 11 2025-05-28 House Passage 47-64: wrong bill: the sheet is SB 2050's failed passage vote, which the dump also files under SB 2050 (kept, same 120 voters and positions); HB 11's own House passage vote stays missing (not on the site). 9x MS surname, run 4 C2b

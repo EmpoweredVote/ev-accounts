@@ -742,6 +742,54 @@ describe('planOpenStatesImport: one roll call listed several times (roll-call-co
   });
 });
 
+describe('planOpenStatesImport: another bill\'s roll call filed under a second bill (roll-call-copies.tsv, MS 20251E HB 11)', () => {
+  // MS 2025 1st Extraordinary: the House's vote sheet 0010012 is "S. B. No. 2050 failed to pass" (47-64). The dump files it twice: under
+  // SB 2050 (failed) and under HB 11 (marked passed), same date, chamber, motion, totals and voters. The HB 11 listing is the copy.
+  function wrongBillExtract(opts: { copyVote?: string; copyDate?: string } = {}) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-wrongbill-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const ve = fs.readFileSync(path.join(FIXTURE, 'voteevent.tsv'), 'utf8').trimEnd().split('\n');
+    const ev = (id: string, bill: string, result: string, date = '2019-03-01') => `2025-05-31 05:59:5${id.length % 10}.1+00\t${id}\t\tPassage\t{passage}\t${date}\t${result}\t${bill}\t\\N\tsess-1\tocd-organization/house`;
+    fs.writeFileSync(path.join(dir, 'voteevent.tsv'), [ve[0], ...ve.slice(1).filter((l) => !l.includes('ocd-vote/v1\t')),
+      ev('ocd-vote/own', 'ocd-bill/b2', 'fail'), ev('ocd-vote/filed', 'ocd-bill/b1', 'pass', opts.copyDate),
+    ].join('\n') + '\n');
+    const counts = ['id\toption\tvalue\tvote_event_id'];
+    const people = ['id\toption\tvoter_name\tnote\tvote_event_id\tvoter_id'];
+    for (const v of ['own', 'filed']) {
+      counts.push(`${v}y\tyes\t1\tocd-vote/${v}`, `${v}n\tno\t1\tocd-vote/${v}`);
+      people.push(`${v}a\t${v === 'filed' ? opts.copyVote ?? 'yes' : 'yes'}\tAlpha\t\tocd-vote/${v}\tocd-person/A`, `${v}b\tno\tBeta\t\tocd-vote/${v}\tocd-person/B`);
+    }
+    fs.writeFileSync(path.join(dir, 'votecount.tsv'), counts.join('\n') + '\n');
+    fs.writeFileSync(path.join(dir, 'personvote.tsv'), people.join('\n') + '\n');
+    return dir;
+  }
+  const run = (dir: string, copies?: string) => planOpenStatesImport({
+    state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query,
+    copies: copies === undefined ? undefined : parseCopies(copies),
+  });
+  const FILE = (rows: string[]) => ['state\tsource\tsession\tcopy_id\tkept_id\tdecision\tevidence\tchecked\tnote', ...rows].join('\n');
+  const row = (copy: string, kept: string) => `WA\topenstates\t2019-2020\t${copy}\t${kept}\tcopy\thttps://example.org/votes/0010012.pdf\t2026-12-10\t`;
+
+  it('without a decision both are written: each member holds one vote on two bills (the defect)', async () => {
+    const [p] = await run(wrongBillExtract());
+    expect([...new Set(p.votes.map((v) => v.externalVoteId))].sort()).toEqual(['ocd-vote/filed', 'ocd-vote/own']);
+  });
+
+  it('writes a listed copy on another bill nowhere, and keeps the vote on its own bill', async () => {
+    const [p] = await run(wrongBillExtract(), FILE([row('ocd-vote/filed', 'ocd-vote/own')]));
+    expect([...new Set(p.votes.map((v) => v.externalVoteId))]).toEqual(['ocd-vote/own']);
+    expect(p.copies).toMatchObject({ dropped: 1 });
+  });
+
+  it('refuses it when a member voted differently on the two listings', async () => {
+    await expect(run(wrongBillExtract({ copyVote: 'no' }), FILE([row('ocd-vote/filed', 'ocd-vote/own')]))).rejects.toThrow(/not the same roll call/);
+  });
+
+  it('refuses it when the two listings are on different days', async () => {
+    await expect(run(wrongBillExtract({ copyDate: '2019-03-02' }), FILE([row('ocd-vote/filed', 'ocd-vote/own')]))).rejects.toThrow(/not the same roll call/);
+  });
+});
+
 describe('planOpenStatesImport: a roll call of an earlier session listed again under a later one (roll-call-copies.tsv)', () => {
   // Oregon 2018 Regular Session: OLIS files the 2017 SB 689 again under 2018R1 (a veto motion), and the dump repeats its two
   // 2017 roll calls under new ids in 2018, still dated 2017. The kept roll call is in the earlier session; the row names

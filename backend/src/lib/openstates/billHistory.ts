@@ -295,6 +295,13 @@ interface CopyEvent { plan: SessionPlan; billId: string; date: string | null; or
 export interface KeptElsewhere { sessionStart: string | null; sessionIdentifier: string; billNumber: string; date: string | null; org: string; rawMotion: string; allCounts: string[]; voters: Map<string, string> }
 const rollCallKey = (e: CopyEvent) => [e.billId, e.date, e.org, e.motion].join('|');
 const copyKey = (e: CopyEvent) => [rollCallKey(e), [...e.allCounts].sort().join(',')].join('|');
+/**
+ * The key a listed `copy` is compared on. A copy may name a kept roll call on ANOTHER bill of the same session: the dump files one
+ * vote under a second bill (MS 2025 1st Extraordinary, the House's SB 2050 vote sheet listed again under HB 11, follow-ups run 4,
+ * Chris's ruling of 2026-12-10). Then everything but the bill must still agree: date, chamber, the dump's motion, every total and
+ * (checked by the caller) every voter. Called as sameRollCallKey(copy, kept) and sameRollCallKey(kept, kept).
+ */
+const sameRollCallKey = (e: CopyEvent, kept: CopyEvent) => copyKey({ ...e, billId: kept.billId });
 
 /**
  * Apply roll-call-copies.tsv to the planned sessions and list the candidates (rollCallCopies.ts). Returns the ids of
@@ -335,7 +342,7 @@ function planCopies(state: string, plans: SessionPlan[], events: Map<string, Cop
       if (!c || !k) throw new Error(`roll-call-copies: ${state} ${plan.identifier}: this extract does not hold ${!c ? copy : kept}`);
       if (decided.partial.has(copy)) {
         if (rollCallKey(c) !== rollCallKey(k) || !partOf(c.voters, k.voters)) throw new Error(`roll-call-copies: ${copy} is not an incomplete listing of ${kept} (bill, date, chamber or motion differ, a member voted differently, or ${kept} names no more members)`);
-      } else if (copyKey(c) !== copyKey(k) || !sameVoters(c.voters, k.voters)) throw new Error(`roll-call-copies: ${copy} is not the same roll call as ${kept} (bill, date, chamber, motion, totals or voters differ)`);
+      } else if (sameRollCallKey(c, k) !== sameRollCallKey(k, k) || !sameVoters(c.voters, k.voters)) throw new Error(`roll-call-copies: ${copy} is not the same roll call as ${kept} (bill, date, chamber, motion, totals or voters differ)`);
       dropped.add(copy);
     }
     const groups = copyCandidates(mine.map(([id, e]) => ({ id, key: copyKey(e), voters: e.voters, createdAt: e.createdAt })));
