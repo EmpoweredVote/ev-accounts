@@ -79,15 +79,18 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
             AND started_at > now() - interval '60 days'`,
   },
   {
-    // Written for every daily zip read, even one with nothing kept (CA_0392). FEC posts a zip every day.
+    // Logged as the LAST step of a run that got to the end (pacCareerJob.ts logFinishedRun). It used to read
+    // fec_pac_efiling_days, which the run writes early: from 2026-11-21 to 2026-12-11 the job crashed every night
+    // (out of memory) after that write, and this check called it healthy.
     job: 'ev-jobs-pac-career-nightly',
     maxAgeMinutes: 48 * HOURS,
-    sql: `SELECT max(loaded_at) AS newest FROM transparent_motivations.fec_pac_efiling_days`,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'pac-career-nightly' AND ok`,
   },
   {
+    // Same as the nightly: it used to read fec_candidate_ids.totals_fetched_at, written before the crash.
     job: 'ev-jobs-pac-career-weekly',
     maxAgeMinutes: 9 * DAYS,
-    sql: `SELECT max(totals_fetched_at) AS newest FROM transparent_motivations.fec_candidate_ids`,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'pac-career-weekly' AND ok`,
   },
   {
     job: 'ev-jobs-trivia-pipeline',
