@@ -1,6 +1,7 @@
-# TEMPORARY (PR #2195, 2026-12-12): does tesseract.js OCR give the same text on ARM as on x86?
-# Runs the fingerprint script with all three core builds, the byte-for-byte OCR test, and the one-change tamper
-# (OCR_CORE_BUILD switched back to relaxed SIMD) on x86 Linux, ARM Linux and Apple Silicon macOS. Removed once read.
+# TEMPORARY (PR #2195, 2026-12-12): does tesseract.js OCR give the same text on ARM as on x86, and on Node 26?
+# Probe 2: the three meetings Chris's Mac read differently (2025-01-14, 2025-10-28, 2025-11-18), downloaded from the
+# county site and read end to end by the stand-in run, once with the forced build and once with OCR_CORE_BUILD
+# switched back to relaxed SIMD (one change). Prints each summary. Removed once read.
 name: ocr probe (temporary)
 on:
   push:
@@ -14,13 +15,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { os: ubuntu-latest, node: '22' }
-          - { os: ubuntu-24.04-arm, node: '22' }
-          - { os: macos-14, node: '22' }
-          - { os: macos-14, node: '26' }
+        os: [ubuntu-latest, ubuntu-24.04-arm]
+        node: ['22', '26']
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 30
+    timeout-minutes: 40
     defaults:
       run:
         working-directory: backend
@@ -32,13 +30,13 @@ jobs:
           cache: npm
           cache-dependency-path: backend/package-lock.json
       - run: npm ci
-      - name: fingerprints, all three builds
-        run: npx tsx scripts/local-record/ocr-fingerprint.ts --builds simd-lstm,relaxedsimd-lstm,lstm 2>&1 | grep -v -E "Image too small|Line cannot"
-      - name: byte-for-byte OCR test, forced build
-        run: npx vitest run src/lib/localRecord/monroeCounty/ocr.test.ts
-      - name: tamper - OCR_CORE_BUILD back to relaxed SIMD, byte-for-byte test only
-        continue-on-error: true
+      - name: three meetings, forced build
+        run: |
+          npx tsx scripts/local-record/county-standin-run.ts --dates 2025-01-14,2025-10-28,2025-11-18 --now 2026-12-11 --summary /tmp/forced.json 2>&1 | grep -v -E "Image too small|Line cannot"
+          node -e "for (const m of require('/tmp/forced.json').meetings) console.log('FORCED', m.date, m.ocrCore, m.rollCallsFound, m.written, m.votes, m.ocrTextSha256, JSON.stringify(m.refusalReasons))"
+      - name: three meetings, relaxed SIMD (one-change tamper)
         run: |
           sed -i.bak "s/export const OCR_CORE_BUILD: CoreBuild = 'simd-lstm';/export const OCR_CORE_BUILD: CoreBuild = 'relaxedsimd-lstm';/" src/lib/localRecord/monroeCounty/ocr.ts
           grep -c "OCR_CORE_BUILD: CoreBuild = 'relaxedsimd-lstm';" src/lib/localRecord/monroeCounty/ocr.ts
-          npx vitest run src/lib/localRecord/monroeCounty/ocr.test.ts -t "byte for byte"
+          npx tsx scripts/local-record/county-standin-run.ts --dates 2025-01-14,2025-10-28,2025-11-18 --now 2026-12-11 --summary /tmp/relaxed.json 2>&1 | grep -v -E "Image too small|Line cannot"
+          node -e "for (const m of require('/tmp/relaxed.json').meetings) console.log('RELAXED', m.date, m.ocrCore, m.rollCallsFound, m.written, m.votes, m.ocrTextSha256, JSON.stringify(m.refusalReasons))"
