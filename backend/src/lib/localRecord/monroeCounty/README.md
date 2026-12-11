@@ -99,7 +99,10 @@ also run into.
   wasm build; model package 14 MB; library 1.7 MB).
 - **Cost per file.** About 3.1 s a page at 300 dpi on one core (471 pages of 28 scans, measured in this container, 3
   files in parallel on 4 cores, so a single job process should be no slower). The compiled build run with plain `node`
-  (`dist/`, as the job runs) gives the same text byte for byte as tsx on the 2-page fixture. A 15-page file takes about 50 s. Peak memory is under 1 GB
+  (`dist/`, as the job runs) gives the same text byte for byte as tsx on the 2-page fixture.
+  The stand-in over the whole listing (2026-12-11, 40 files, 28 scans OCR'd one after another) took 26 minutes; the
+  second pass skipped every file because all of them were older than the 90-day re-check window. So the first real run
+  costs about 25 minutes of OCR, and after that only scans inside the window are read again. A 15-page file takes about 50 s. Peak memory is under 1 GB
   per file (0.8-1.0 GB measured under tsx). The job runs as one step of `ev-jobs-legiscan` on a 1-CPU, 2 GB plan.
 - **Which files.** `scanDetect.ts` decides, not the text layer: copier scans can carry the copier's own OCR as a text
   layer, and that layer reads as digital (see below). Without the OCR deps (`detectScan`, `ocrText`) the run behaves
