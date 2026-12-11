@@ -1543,13 +1543,8 @@ tally	2160	1569017	HB166	2025-05-09						30	1	https://journals.senate.texas.gov/
 # "failed to recommend reporting (2-Y 5-N)", McQuinn and Aird yea; LegiScan 568821 "recommends reporting with substitute (5-Y 2-N)"
 # lists every one of the seven members with the opposite position. SB 1124 Senate Courts of Justice 2017-01-25: LIS 10-Y 4-N with
 # Lucas among the nays; LegiScan 571233 has her yea (11-3). Stored rows corrected by the migration of that PR (old values in its header).
-member	1261	568821	HB2129	2017-01-19	760	Thomas Wright	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
-member	1261	568821	HB2129	2017-01-19	889	Richard Bell	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
-member	1261	568821	HB2129	2017-01-19	1465	Delores McQuinn	Nay	Yea	Yea			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
-member	1261	568821	HB2129	2017-01-19	1469	Barry Knight	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
-member	1261	568821	HB2129	2017-01-19	13731	Keith Hodges	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
-member	1261	568821	HB2129	2017-01-19	16092	James Leftwich	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
-member	1261	568821	HB2129	2017-01-19	17733	Lashrecse Aird	Nay	Yea	Yea			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+# HB 2129's rows were removed again (fu4 C5b, 2026-12-10): once corrected, 568821 equals 569333 (LIS's same vote), so it is listed
+# as a copy in roll-call-copies.tsv and its 5 stored rows were deleted (CA_0728). The disk planner skips a listed copy before
+# reading its corrections and refuses corrections that match nothing. The 8 removed rows (7 member, tally 2-5) are in CA_0728's header.
 member	1261	571233	SB1124	2017-01-25	773	Louise Lucas	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+S03V0140+SB1124
-tally	1261	568821	HB2129	2017-01-19						2	5	https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
 tally	1261	571233	SB1124	2017-01-25						10	4	https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+S03V0140+SB1124
