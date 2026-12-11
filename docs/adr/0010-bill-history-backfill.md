@@ -852,6 +852,39 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   people we do not hold); no person twice on a roll call; and a sample of 25 committee pages (`mtgvotes.jsp`, allowed),
   whose names and positions equal the dump's and whose committee's chamber is the linked person's. Linked 427,264 votes
   of 171 people, about 192,000 of them for the 80 we hold.
+- **Kansas: South Dakota's printed-label rule, from archived member pages, and the seat for the person (added 2026-12-10,
+  bill-history follow-ups run 4, 9x KS member list; decided under Chris's blanket permission, for his review).** The dump
+  leaves some Kansas voters of 2017-2018 … 2021S1 with no person id (25,574 votes) and prints each as the Legislature's
+  member list prints the member: the family name (`Thompson`, `Ryckman`), with an initial where two members of a chamber
+  share it (`Smith, A.`), once a short form (`Lee` for Rep. Lee-Hahn). Where the printed label carried an initial, the dump
+  kept only the initial (`A.`, `W.`, `V.`: 7,519 votes); such a label fits no row and links no one. Measured: a bare
+  initial follows a no-id family name in voter order 1,054 times, always an alphabetical neighbour (`Ryckman` then `A.`
+  for Smith, `Carlson` then `B.` for Carpenter), never the same member split in two. The list is the biennium's members
+  page, `kslegislature.org/<li>/<biennium>/members/`: both chambers, each member printed `Rep. <label>` / `Sen. <label>`
+  and linked to the member's page `…/members/<rep|sen>_<family words>_<given>_<n>/`; no district. The host no longer
+  serves past bienniums (kslegislature.gov answers 404), and the newer captures load the names from a data file the
+  Wayback Machine holds only for 2017-2018, so the list is the Wayback Machine's raw (`id_`) capture of the page taken
+  just after each biennium (`KS_CAPTURES`: 2019-01-18, 2021-01-17, 2023-01-17); it holds the members seated at the
+  biennium's end, so a member who left during it fits no row (`Estes` on the 2021 Senate's roll calls before Ron Ryckman
+  took the seat). A special session reads its biennium's list. Rules 3–6 as for South Dakota. Rule 1: the label is one
+  row's printed label, in the roll call's chamber, and in the **whole list** for a roll call filed under the whole
+  legislature (all of 2017-2018), so `Kelly` (Rep. Jim and Sen. Laura) links no one there. Rule 2, the list printing no
+  district: the row's family name (the page address's family words, a suffix dropped: `ryckman_jr`) and given name fit
+  exactly one Open States person **who holds a seat in the row's chamber during the session**; when no person fits by
+  name (`kenneth` Collins, `ronald` Ryckman, `suzi` Carlson for Open States' `Ken`, `Ron`, `Suzan`), exactly one person
+  of the family name with such a seat whose given name starts with the row's initial (routes record `person_by:
+  "seat"`). Two Open States records for one member refuse. A page of another biennium, a `Rep.` printed on a senator's
+  page, or an address of another form stops `--override-routes`. Left unlinked: `Owens` (Open States holds no House seat
+  for Stephen Owens), `Highberger` (Open States' `Boog`, the list's `dennis`), `Sutton`, `Weber`, `Wolfe` (Wolfe Moore),
+  `Clifford`. Checks: the Legislature's own vote page for 37 sampled roll calls (per session and chamber the two
+  with the most links and two at random), which links every voter to the same member page as the list: 207
+  linked votes compared, all stand in the dump's group; trading two labels' people, and flipping one vote, each stop it.
+  A term check (every linked vote falls in a seat of the person in the roll call's chamber) and a twice check (no person
+  twice on a roll call) find nothing. Open States' own link of the same label and chamber in other sessions: 27 labels
+  agree; 11 differ, each a namesake of another term (`Esau` Keith 2017-2018 / Charlotte later; `Thompson` Kent in the
+  House, and Rep. Mike Thompson of 2023-2026, whom Open States also gives the 2025-2026 Senate's `Thompson`) or Open
+  States' own slip (2021S1's Senate `Ryckman` linked to the House Speaker). Linked 13,172 votes of 28 people, 3,347 of them
+  for the 10 we hold.
 - **California: a list that prints the label (added 2026-12-08, bill-history 4.x CA; decided overnight under Chris's
   blanket permission, for his review).** The Legislature's PUBINFO download holds LEGISLATOR_TBL: each member of a
   two-year session by the label its roll calls print (`author_name`: `Fong`, `Gonzalez Fletcher`), with first and last
