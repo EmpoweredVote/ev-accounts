@@ -1143,7 +1143,7 @@ describe('planOpenStatesImport: one bill under two bill objects (bill-copies.tsv
   });
 
   it('parses the reviewed file (IN 2024: 79 resolutions, short form left out; SD 2022: HJR 1 = HJR 5001) and refuses malformed rows', () => {
-    const rows = loadBillCopies();
+    const rows = loadBillCopies().filter((r) => !r.keptSession);
     expect(rows.length).toBe(80);
     const inRows = rows.filter((r) => r.state === 'IN');
     expect(inRows.length).toBe(79);
@@ -1201,6 +1201,12 @@ describe('planOpenStatesImport: a copy of a bill of another session (bill-copies
   it('refuses a copy that carries a roll call (never moved across sessions), and a row naming a bill the session lacks', async () => {
     await expect(run(crossExtract({ withVote: true }), [ROW])).rejects.toThrow(/carries roll call ocd-vote\/vs1; a roll call is never moved across sessions/);
     await expect(run(crossExtract(), [{ ...ROW, copyBill: 'HB 9999', keptBill: 'HB 9999' }])).rejects.toThrow(/holds 0 bill object\(s\) HB 9999 in this session/);
+  });
+
+  it('the reviewed file: ND 67 lists the 21 bills of the 2021 special session (kept in 67S1), each the same number', () => {
+    const nd = loadBillCopies().filter((r) => r.keptSession);
+    expect(nd.length).toBe(21);
+    expect(nd.every((r) => r.state === 'ND' && r.session === '67' && r.keptSession === '67S1' && r.copyBill === r.keptBill && r.evidence.includes('/67-2021/special/'))).toBe(true);
   });
 
   it('parses kept_session (optional 8th column) and refuses kept_session equal to session', () => {
