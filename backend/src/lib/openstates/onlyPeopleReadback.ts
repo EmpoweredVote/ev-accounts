@@ -67,6 +67,19 @@ export function onlyPeopleDiffs(before: SessionSnapshot, after: SessionSnapshot,
   return d;
 }
 
+/**
+ * The named people's Open States votes the session should hold after the write: the plan's, person by person; with
+ * --no-votes (the run writes no member vote) what the session already holds. A sponsor-only fill of people whose votes are
+ * stored would otherwise fail the read-back (MI lead sponsors, follow-ups run 3).
+ */
+export function expectedPerPerson(
+  named: string[], planVotes: { politicianId: string }[], before: SessionSnapshot, noVotes: boolean,
+): Record<string, number> {
+  const per: Record<string, number> = Object.fromEntries(named.map((id) => [id, noVotes ? (before.perPerson[id] ?? 0) : 0]));
+  if (!noVotes) for (const v of planVotes) per[v.politicianId] = (per[v.politicianId] ?? 0) + 1;
+  return per;
+}
+
 /** The snapshot's two reads; both lead with session_id or (politician_id, …) as ADR 0010 § 7 asks. */
 export const SNAPSHOT_SQL = `SELECT
    (SELECT count(*) FROM essentials.legislative_bills WHERE session_id = $1)::int AS bills,
