@@ -183,21 +183,36 @@ async function upsertSliceMember(userId: string, sliceId: string, retries = 3): 
 async function upsertConnectedProfile(
   userId: string,
   displayName: string,
-  accountStanding: string
+  accountStanding: string,
+  tier: 'inform' | 'connected' | 'empowered'
 ): Promise<void> {
   // Second guard behind getAccountMe (watchlist #70): the target column is NOT NULL, so a
   // blank must never reach it even if a caller passes one. getAccountMe already guarantees a
   // non-blank name; this keeps upsertConnectedProfile safe on its own too.
   const safeName = firstNonBlank(displayName) ?? deterministicAutoName(userId)
+  // 🔴 `tier` IS NAMED HERE ON PURPOSE. It used to be omitted, and the column carries
+  // DEFAULT 'connected' — so every row in the directory read `connected` because of a column
+  // default, not because anyone had decided it, and the ON CONFLICT branch never touched it
+  // again. The consequence was visible: Civic Spaces renders an EmpoweredBadge on
+  // `tier === 'empowered'`, which could not fire for anyone, ever, under the old writer.
+  //
+  // ⚠ This column is a CACHE of a DERIVED value, and this upsert is its only writer. The tier
+  // itself is computed in backend/src/lib/profileService.ts — presence of an active
+  // empower.empowered_profiles row, else presence of a connect.connected_profiles row — which
+  // is the model empowered-vote-primer.md § Account Architecture states: "Presence of a child
+  // record IS the tier." Nothing in `connect` stores a tier column and nothing should.
+  // Read the tier from the API; read this column only to render a row we just refreshed.
+  //
   // updated_at is maintained by the trg_connected_profiles_updated_at BEFORE UPDATE trigger,
   // so it is deliberately not set here (matches the standalone's supabase upsert).
   await pool.query(
-    `INSERT INTO connected_profiles (user_id, display_name, account_standing)
-     VALUES ($1, $2, $3)
+    `INSERT INTO connected_profiles (user_id, display_name, account_standing, tier)
+     VALUES ($1, $2, $3, $4)
      ON CONFLICT (user_id) DO UPDATE
        SET display_name = EXCLUDED.display_name,
-           account_standing = EXCLUDED.account_standing`,
-    [userId, safeName, accountStanding]
+           account_standing = EXCLUDED.account_standing,
+           tier = EXCLUDED.tier`,
+    [userId, safeName, accountStanding, tier]
   )
 }
 

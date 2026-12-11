@@ -27,6 +27,11 @@ router.post('/assign', requireAuth, async (req, res: Response): Promise<void> =>
       checkVolunteerRole(userId),
     ])
 
+    // 🔴 THIS 403 IS A SECURITY CONTROL, NOT A VALIDATION NICETY. It is the only thing between
+    // an Inform account and a Connected-looking row in the Civic Spaces member directory:
+    // upsertConnectedProfile below INSERTs when no row exists, and every row in that table is
+    // rendered as a member. Removing this check, or moving the upsert above it, grants Connected
+    // standing in that product by side effect. Found by Civic Spaces, 2026-12-10.
     if (accountData.tier === 'inform') {
       res.status(403).json({ error: 'Connected tier required' })
       return
@@ -35,7 +40,8 @@ router.post('/assign', requireAuth, async (req, res: Response): Promise<void> =>
     await upsertConnectedProfile(
       accountData.id,
       accountData.display_name,
-      accountData.account_standing
+      accountData.account_standing,
+      accountData.tier
     )
 
     const assigned: string[] = []
