@@ -48,9 +48,12 @@ its reader. Not yet tested on a second body. Expect the learning step at the end
    2 recent minutes, 1 older minutes, 1 agenda or packet from the same meeting as one of the minutes. If the script
    is refused or a page needs sign-in, stop and ask Chris to download them; do not find another route.
 4. **Extract and read.** `pdftotext -layout`. A multi-page PDF with almost no text is a scan
-   (`pdfinfo` Creator often names a copier): record it as needing OCR, never as "no votes". Check the text layer of
-   **every** file on the list, not a sample: a file name or a "signed" label does not tell you which ones are scans.
-   Record the count of digital and scanned files per year in Sources.
+   (`pdfinfo` Creator often names a copier): record it as needing OCR, never as "no votes". Check **every** file on
+   the list, not a sample: a file name or a "signed" label does not tell you which ones are scans. **A file that
+   gives text can still be a scan**: copiers put their own OCR in as a text layer. Decide by what page 1 draws (a
+   full-page image means a scan; `backend/src/lib/localRecord/monroeCounty/scanDetect.ts` does this), and read a
+   few lines of the text for split words ("Jennife r Cross ley"). Record the count of digital and scanned files per
+   year in Sources.
 5. **Budget changes.** Indiana: every unit posts proposed additional appropriations on
    `budgetnotices.in.gov` (unit page `Unit_View.aspx?unit_id=<n>`; find the id from the county list). Download one
    notice and record its codes. Transfers between lines inside a fund are not on that site: look in the packets.
@@ -92,3 +95,6 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | Agenda packets print the meeting's Teams ID and passcode | Monroe County IN | Never copy them into our files |
 | Printed "[name]" after a tally lists abstainers as well as No votes, and on a failed motion it can name either side | Monroe County IN | Record whom the list covers in Vote shape, separately for passed and failed motions |
 | A member leaves mid-meeting, so later roll calls have fewer names | Monroe County IN | Record the departure wording in Vote shape |
+| A copier scan carries the copier's own OCR as a text layer, so a text-layer test calls it digital | Monroe County IN | 9 of 28 scans did (Adobe Paper Capture draws invisible text; Toshiba draws text behind the page image). The 2026-12-10 scout counted 8 digital of 24; the true count was 12 digital of 40, with 28 scans. Classify by what page 1 draws, and recount every file before planning OCR work |
+| OCR misreads one glyph of a name, and which glyph depends on the resolution | Monroe County IN | "Feitl" read "Feit!", "Feitl" and "Feit]" at 300, 400 and 450 dpi. Never correct OCR words or tune settings to one file; run OCR text through the digital checks and write a scan only when the whole file reads clean (`monroeCounty/README.md` § OCR) |
+| Hand counts from page images find vote shapes the digital files never showed | Monroe County IN | "Pass" votes, labelled brackets ("[Hawk - Pass; Henry, Wiltz – Abstain]"), a struck-through section number, a roll call that omits a member the notes say returned. Before building OCR or a reader, render 4-6 scans of different years to images and count roll calls by eye |

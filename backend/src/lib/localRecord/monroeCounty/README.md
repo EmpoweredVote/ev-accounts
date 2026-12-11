@@ -14,6 +14,8 @@ also run into.
 | `fetch.ts` | Downloads the list page and SharePoint guest links (cookie jar across redirects; refuses a sign-in page) |
 | `pdf.ts` | PDF bytes to text with pdfjs, the same text the job sees; returns the PDF's own page count |
 | `textLayer.ts` | `text`, `needs_ocr` or `empty`, from the text and the page count |
+| `scanDetect.ts` | Whether a PDF is a copier scan, from what its pages draw (a full-page image on page 1 and on half of all pages), whatever text layer it carries |
+| `ocr.ts` | OCR of a scan inside the job: pdfjs renders each page onto @napi-rs/canvas, tesseract.js reads it, and the words go through the same `layoutPages` as digital text |
 | `minutes.ts` | Parses one meeting: masthead, attendance, roll calls, voice votes, member notes, unparsed lines |
 | `check.ts` | Checks each roll call: tally, bracket list, member count, outcome |
 | `labels.ts` | A short readable label for each roll call, made from its motion sentence |
@@ -46,15 +48,85 @@ also run into.
 - **Attendance shapes vary within a year:** "In Person -- Name", "Virtual – Name", "*Not Present -- Name". An asterisk
   marks attendance and arrival or departure notes ("*Hawk joined virtually at 5:57 PM."). A member listed Not Present is out of the room until a "joined" note.
 - **Titles vary:** "COUNTY COUNCIL MEETING MINUTES", "... SUMMARY MINUTES", and once "MIINUTES".
+- **A copier scan can carry a text layer and look digital.** Adobe Paper Capture draws the copier's OCR as invisible
+  text over the page image; the Toshiba converter draws it as ordinary text behind the image. `detectTextLayer` calls
+  both `text`, and the words are the copier's OCR ("Jennife r Cross ley"), with roll calls dropped or misread. Decide
+  "scan" from what the page draws (`scanDetect.ts`), never from whether text comes out.
+- **OCR layout traps.** (1) Stray "|" marks from the scan edge sit left of the margin and shifted every column: drop
+  edge noise and measure each page from its own margin, the leftmost column at least three rows start in. (2) Lay
+  out each page on its own; one word kept left of the margin on one page moved every page. (3) An isolated speck
+  far from the rest of its row (";" at 82% confidence, "f" at 10%) was added to a tally line: drop isolated marks
+  with no letter or digit, and low-confidence 1-2 character marks. (4) The masthead's small grey list runs into the
+  address block and the seal under page-wide segmentation ("David G. Henry" read "Cie"): read the masthead box
+  alone, at 600 dpi, replacing words by their centres. The attendance list is read again at 600 dpi too ("Liz
+  Feitl" read "Feit!" at 300 dpi on 13 of 28 scans, failing every roll call's member count), replacing whole lines
+  by their middles: per word, a title line at the box edge came out twice. (5) Tesseract's segmentation mode must be set once: switching it between calls changed later
+  pages ("Iversen" read "lversen"). (6) Two specks near each other must not count as each other's neighbours, and
+  a lone stroke ("I", "i", "l", "1") far out on a row is the binding, at any confidence.
+- **One glyph decides a name, and it flips with resolution.** On 2026-08-25 "Liz Feitl" in the attendance list read
+  "Feit!" at 300 dpi, "Feitl" at 400 and "Feit]" at 450. Over page 1 of all 28 scans the masthead read cleanly on
+  22 at 450 dpi, 20 at 600 and 19 at 800, and the failing files differ at each (450 breaks 2026-02-24, which is
+  clean at 600). Do not tune the resolution to one file; let the roster and member-count checks refuse the misread.
+- **OCR confuses heading marks in a few fixed ways**: "C." as "C:", "I." as "l.", "O." as "0.", "4." as "4,", "1."
+  as "1", and a heading one column in. The parser accepts those forms only before a gap and a capitalised word,
+  and only OCR text is held to unbroken agenda order, which refuses any that land wrong.
+- **Labelled brackets.** A minute can print who voted what inside the brackets: "[Hawk - Pass; Henry, Wiltz –
+  Abstain]". The parser reads the labels and `check.ts` requires each label to match that member's printed vote.
+- **"Pass" is a printed vote the reader does not record.** A roll call with a member voting "Pass" stays unread
+  (unparsed) until someone rules what a pass is.
+- **The clerk's own numbering is irregular in digital files** (2025-04-08 prints section 6 twice and no 10;
+  2026-06-23 runs past 9Z to "AA."). So the agenda-order check runs on OCR text only, where a gap is far more likely
+  an OCR slip than the clerk's.
+- **2025 prints the bracket before the word**: "Motion Passed; 6-1 [Hawk]; Majority". 2026 prints it after:
+  "Motion Passed; 6-1; Majority [Hawk]". Both are read; brackets on both sides are refused. 2025 also ends voice-vote
+  results with a period ("Unanimous.") and prints "returned to the meeting by 9:06 PM".
+- **The clerk's own figures can disagree with the roll.** 2025-10-14 item 10A prints "5-2 [Iversen; Wiltz]" over a
+  roll that lists Wiltz Yes (checked on the page image). Tally and bracket checks refuse it, as they should.
+- **A roll call list can disagree with the member notes around it.** 2025-10-14, the 11B amendment: "Feitl returned
+  to the meeting at 8:54 PM", then a 6-name roll call without Feitl and "6-0; Unanimous". The member-count check
+  refuses it; that is right.
 - **Cause names are a closed list in the database** (`EXCEPTION_CAUSES` in `../types.ts`, CHECK constraint from
   CA_0428 and CA_0436). The county's own causes are mapped onto that list in `run.ts` (`COUNTY_CAUSE_STORED`) and
   kept in the exception's `detail.countyCause`. Adding a stored cause needs a migration (Chris, 2026-12-10: keep the
   mapping, no migration).
 
+## OCR of scans (added 2026-12-11)
+
+- **What runs.** tesseract.js 7.0.0 (Tesseract compiled to WebAssembly) with the English model from the npm package
+  `@tesseract.js-data/eng` (`4.0.0_best_int`), read from `node_modules`. `cacheMethod: 'none'` and a local
+  `langPath`: nothing is downloaded or written at run time, and a missing model fails the worker instead of falling
+  back to the CDN. No system binary. It adds about 60 MB to `node_modules` (core 44 MB, of which the job loads one
+  wasm build; model package 14 MB; library 1.7 MB).
+- **Cost per file.** About 3.1 s a page at 300 dpi on one core (471 pages of 28 scans, measured in this container, 3
+  files in parallel on 4 cores, so a single job process should be no slower). The compiled build run with plain `node`
+  (`dist/`, as the job runs) gives the same text byte for byte as tsx on the 2-page fixture. A 15-page file takes about 50 s. Peak memory is under 1 GB
+  per file (0.8-1.0 GB measured under tsx). The job runs as one step of `ev-jobs-legiscan` on a 1-CPU, 2 GB plan.
+- **Which files.** `scanDetect.ts` decides, not the text layer: copier scans can carry the copier's own OCR as a text
+  layer, and that layer reads as digital (see below). Without the OCR deps (`detectScan`, `ocrText`) the run behaves
+  as before OCR: a scan with no text layer is `needs_ocr`.
+- **Same parser, same checks, plus three more, and all or nothing.** (The parser rules added for scans apply to
+  digital text too. Over the 12 born-digital files the one change is that 2025-06-24 now reads a roll call it used
+  to drop: 3 of 3, where it had 2 and one unparsed block.) OCR text goes through `parseCountyMinutes` and
+  `countyWrites` exactly like digital text. On top (`scanProblems` in `run.ts`): no unparsed line at all, no line
+  shaped like a heading left unread (`headingLike`), and agenda headings in unbroken order (`agendaOrderProblems`).
+  A scan is written only when every roll call passes and none of those fires. One problem anywhere and nothing of
+  the file is written: one exception `OCR not clean <sha256>` (stored `unparsed_roll_call`, county cause
+  `ocr_unclean`) lists every problem. An OCR slip can sit anywhere, and a misread heading or name moves a vote to
+  the wrong item or person without failing that vote's own checks.
+- **Audit copy.** The OCR text is saved as a document beside the scan, at the scan's URL plus `#ocr-text`
+  (`text/plain`), whether or not it was written: a header (source URL, sha256, engine, core build, per-page
+  confidence) and then exactly the text the parser read. Votes hang off the PDF document, as for a digital file.
+- **Re-reads.** The control re-reads a confirmed scan by OCR and requires it to read clean again. An unclean scan
+  inside the 90-day window is OCRed again every week. A change of engine output on the same bytes changes the
+  exception's detail, so it is a new record and fails the job once.
+- **The engine is not bit-for-bit portable.** tesseract.js picks a wasm build by CPU feature (relaxed SIMD, SIMD or
+  plain), and the text copy records which. The same file may read differently on another machine.
+
 ## How the job treats what it writes (Chris's rulings, 2026-12-10)
 
-- **Scans: digital files first.** A scan is recorded once as `needs_ocr` (stored as `unparsed_roll_call`), keyed by
-  the file's sha256: subject `needs OCR <sha256>`. The detail holds only what cannot change while the bytes stay the
+- **Scans: digital files first.** (Before OCR, 2026-12-10; still how a run without the OCR deps behaves.) A scan is
+  recorded once as `needs_ocr` (stored as `unparsed_roll_call`), keyed by the file's sha256: subject
+  `needs OCR <sha256>`. The detail holds only what cannot change while the bytes stay the
   same (sha256, meeting date, pages), never the URL or the run id. An exception counts as new, and so fails the job,
   only when its detail changes; anything run-specific in the detail would fail the job every week. So a known scan
   never fails the job again, even under a new link; a different file (a rescan) is a new record. The first run over

@@ -12,17 +12,20 @@ import type { ExceptionCause, Position } from '../types.js';
 import { checkRollCall } from './check.js';
 import { motionLabel } from './labels.js';
 import { meetingsToRead, parseMinutesListing, type MeetingToRead } from './listing.js';
-import { parseCountyMinutes } from './minutes.js';
+import { agendaOrderProblems, parseCountyMinutes } from './minutes.js';
 import { checkRoster } from './roster.js';
 import { detectTextLayer } from './textLayer.js';
-import type { CountyCheckCause, CountyMinutesParse, CountyRollCall, CountyVote } from './types.js';
+import type { CountyCheckCause, CountyMinutesParse, CountyRollCall, CountyVote, TextLayerReport } from './types.js';
 
 export const COUNTY_READER = 'monroe-county-minutes';
 export const COUNTY_SOURCE = 'monroe-county-minutes';
 const REFETCH_DAYS = 90;
 
 /** Where each county cause is stored, under the database's closed list. */
-export const COUNTY_CAUSE_STORED: Record<CountyCheckCause | 'needs_ocr' | 'listing' | 'roster_mismatch' | 'held' | 'trailing_blank_pages', ExceptionCause> = {
+export const COUNTY_CAUSE_STORED: Record<
+  CountyCheckCause | 'needs_ocr' | 'ocr_unclean' | 'listing' | 'roster_mismatch' | 'held' | 'trailing_blank_pages',
+  ExceptionCause
+> = {
   tally_mismatch: 'tally_mismatch',
   // The bracketed names are a second printed count of the same vote.
   bracket_mismatch: 'tally_mismatch',
@@ -33,6 +36,8 @@ export const COUNTY_CAUSE_STORED: Record<CountyCheckCause | 'needs_ocr' | 'listi
   member_count_mismatch: 'unplaced_note',
   outcome_conflict: 'outcome_conflict',
   needs_ocr: 'unparsed_roll_call',
+  // A scan whose OCR text did not pass every check: nothing of it is written (scanProblems).
+  ocr_unclean: 'unparsed_roll_call',
   listing: 'inventory_disagrees',
   // Digital minutes followed by pages with no text layer (textLayer.ts `text_then_blank`).
   trailing_blank_pages: 'unparsed_roll_call',
@@ -94,8 +99,11 @@ export interface StoredRollCall {
 
 /** The database step. Production: sqlStore.ts. Stand-in: recordingStore.ts. */
 export interface CountyStore {
-  /** Same contract as store.ts saveDocument: same URL and bytes -> same id, isNew false. */
-  saveDocument(doc: { url: string; bytes: Uint8Array; cityFileId: string | null }): Promise<{ id: string; sha256: string; isNew: boolean }>;
+  /**
+   * Same contract as store.ts saveDocument: same URL and bytes -> same id, isNew false. `contentType` 'text/plain'
+   * saves a text copy (the OCR text of a scan, under the scan's URL plus OCR_TEXT_SUFFIX).
+   */
+  saveDocument(doc: { url: string; bytes: Uint8Array; cityFileId: string | null; contentType?: 'text/plain' }): Promise<{ id: string; sha256: string; isNew: boolean }>;
   knownUrls(): Promise<Set<string>>;
   /** Meeting dates that already have confirmed roll calls, with the document they were confirmed from. */
   confirmedMeetings(): Promise<Map<string, { documentId: string; url: string }>>;
@@ -108,10 +116,25 @@ export interface CountyStore {
   controlCandidate(seed: string): Promise<{ date: string; documentId: string; bytes: Uint8Array; stored: StoredRollCall[] } | null>;
 }
 
+/** What OCR gives back (ocr.ts ocrPdf): layout text in countyPdfText's shape, and what read it. */
+export interface CountyOcrOutput {
+  text: string;
+  pageCount: number;
+  pages: { page: number; words: number; meanConfidence: number }[];
+  engine: { name: string; version: string; core: string; model: string; dpi: number; mastheadDpi: number };
+}
+
 export interface CountyDeps {
   fetchListing(url: string): Promise<string>;
   fetchFile(url: string): Promise<Uint8Array>;
   pdfText(bytes: Uint8Array): Promise<{ text: string; pageCount: number }>;
+  /**
+   * Whether the PDF is a copier scan (scanDetect.ts), whatever text layer it carries. Used only with `ocrText`.
+   * Without both, a scan with no text layer is recorded as needs_ocr and nothing is read from it, as before OCR.
+   */
+  detectScan?(bytes: Uint8Array): Promise<{ scan: boolean; pages: number; imagePages: number[] }>;
+  /** OCR of every page (ocr.ts ocrPdf). */
+  ocrText?(bytes: Uint8Array): Promise<CountyOcrOutput>;
   names: NameFile;
   terms: TermSpan[];
 }
@@ -121,7 +144,10 @@ export interface CountyMeetingReport {
   date: string;
   url: string;
   signed: boolean;
-  status: 'read' | 'needs_ocr' | 'skipped' | 'blocked' | 'held' | 'error';
+  /** `ocr_unclean`: a scan whose OCR text failed a check; recorded once by sha256, nothing written. */
+  status: 'read' | 'needs_ocr' | 'ocr_unclean' | 'skipped' | 'blocked' | 'held' | 'error';
+  /** Where the text came from: the PDF's own text layer, or OCR of a scan. Unset when no text was read. */
+  textSource?: 'text' | 'ocr';
   /** Why it was skipped, blocked or failed. */
   reason?: string;
   rollCalls: number;
@@ -223,6 +249,84 @@ export function countyWrites(
   return { writes, problems };
 }
 
+/** A scan's OCR text copy is saved under the scan's own URL plus this, so the two sit side by side. */
+export const OCR_TEXT_SUFFIX = '#ocr-text';
+
+/** The text of one minutes file, and where it came from. */
+export type CountyDocText =
+  | { source: 'text'; text: string; pageCount: number; layer: TextLayerReport }
+  | { source: 'ocr'; text: string; pageCount: number; ocr: CountyOcrOutput; copierTextLayer: boolean }
+  | { source: 'needs_ocr'; pageCount: number; layer: TextLayerReport };
+
+/**
+ * The weekly run and the control both read a file through this, so a confirmed scan is re-read by OCR too.
+ * A copier scan goes to OCR even when it carries a text layer: that layer is the copier's own OCR (scanDetect.ts).
+ */
+export async function countyDocumentText(bytes: Uint8Array, deps: CountyDeps): Promise<CountyDocText> {
+  const scan = deps.detectScan && deps.ocrText ? await deps.detectScan(bytes) : null;
+  if (scan?.scan) {
+    const ocr = await deps.ocrText!(bytes);
+    const { text } = await deps.pdfText(bytes);
+    return { source: 'ocr', text: ocr.text, pageCount: ocr.pageCount, ocr, copierTextLayer: detectTextLayer(text, ocr.pageCount).status !== 'needs_ocr' };
+  }
+  const { text, pageCount } = await deps.pdfText(bytes);
+  const layer = detectTextLayer(text, pageCount);
+  if (layer.status === 'needs_ocr' || layer.status === 'empty') {
+    if (!deps.ocrText) return { source: 'needs_ocr', pageCount: layer.pages, layer };
+    const ocr = await deps.ocrText(bytes);
+    return { source: 'ocr', text: ocr.text, pageCount: ocr.pageCount, ocr, copierTextLayer: false };
+  }
+  return { source: 'text', text, pageCount, layer };
+}
+
+/** One reason a scan's OCR text is not written. */
+export interface ScanProblem {
+  cause: string;
+  /** Where: 'item 8G line 412', 'line 30', 'document'. */
+  at: string;
+  detail: string;
+}
+
+/**
+ * Everything that stops a scan being written. A digital file writes every roll call that passes; a scan writes
+ * nothing unless the whole document reads clean, because an OCR slip can hide anywhere (a misread heading moves
+ * every later roll call to the wrong item). On top of the digital checks (tally, brackets, members, outcome, names,
+ * roster, unparsed lines), OCR text must have its agenda headings in unbroken order and no heading-shaped line left
+ * unread (minutes.ts agendaOrderProblems, headingLike).
+ */
+export function scanProblems(
+  parse: CountyMinutesParse,
+  listedDate: string,
+  names: NameFile,
+  terms: TermSpan[],
+): { problems: ScanProblem[]; writes: CountyRollCallWrite[] } {
+  const problems: ScanProblem[] = [];
+  if (parse.meetingDate !== listedDate) problems.push({ cause: 'other_date', at: 'document', detail: `the text prints ${parse.meetingDate}` });
+  for (const r of checkRoster(listedDate, parse.masthead, names, terms)) problems.push({ cause: 'roster_mismatch', at: 'masthead', detail: r });
+  for (const u of parse.unparsed) problems.push({ cause: 'unparsed', at: 'text', detail: u });
+  for (const h of parse.headingLike) problems.push({ cause: 'heading_unread', at: 'text', detail: h });
+  for (const o of agendaOrderProblems(parse.agendaHeadings)) problems.push({ cause: 'agenda_order', at: 'text', detail: o });
+  const { writes, problems: rc } = countyWrites(parse, names, terms);
+  for (const p of rc) problems.push({ cause: p.countyCause, at: `item ${p.rc.agendaItem ?? 'none'} line ${p.rc.line}`, detail: p.detail });
+  return { problems, writes: problems.length ? [] : writes };
+}
+
+/** The OCR text copy saved beside a scan: a header naming the file and what read it, then the text the parser read. */
+export function ocrTextCopy(url: string, sha256: string, d: Extract<CountyDocText, { source: 'ocr' }>): string {
+  const e = d.ocr.engine;
+  const conf = d.ocr.pages.map((p) => `${p.page}:${p.meanConfidence}`).join(' ');
+  return [
+    'OCR text of a scanned minutes file, made by the local-record job. The county did not print this text.',
+    `source_url: ${url}`,
+    `source_sha256: ${sha256}`,
+    `engine: ${e.name} ${e.version} (core ${e.core}), model ${e.model}, ${e.dpi} dpi (masthead at ${e.mastheadDpi} dpi)`,
+    `copier_text_layer: ${d.copierTextLayer ? 'present, not used' : 'none'}`,
+    `page_confidence: ${conf}`,
+    '',
+    d.text,
+  ].join('\n');
+}
+
 /** Compare a stored roll call with a fresh read of the same document; empty when they agree. */
 function differences(stored: StoredRollCall, w: CountyRollCallWrite): string[] {
   const out: string[] = [];
@@ -245,8 +349,15 @@ async function control(store: CountyStore, runId: string, deps: CountyDeps): Pro
   const subject = `control ${cand.date} ${cand.documentId}`;
   let writes: CountyRollCallWrite[];
   try {
-    const { text } = await deps.pdfText(cand.bytes);
-    writes = countyWrites(parseCountyMinutes(text), deps.names, deps.terms).writes;
+    const doc = await countyDocumentText(cand.bytes, deps);
+    if (doc.source === 'needs_ocr') return { subject, detail: { document: cand.documentId, error: 'the saved copy has no text and no OCR is available' } };
+    const parse = parseCountyMinutes(doc.text);
+    if (doc.source === 'ocr') {
+      // A confirmed scan must still read clean, end to end, by the same OCR.
+      const s = scanProblems(parse, cand.date, deps.names, deps.terms);
+      if (s.problems.length) return { subject, detail: { document: cand.documentId, problems: s.problems.map((p) => `${p.at}: ${p.cause}: ${p.detail}`) } };
+      writes = s.writes;
+    } else writes = countyWrites(parse, deps.names, deps.terms).writes;
   } catch (e) {
     return { subject, detail: { document: cand.documentId, error: (e as Error).message } };
   }
@@ -365,8 +476,23 @@ export async function runCounty(
       return;
     }
 
-    const { text, pageCount } = await deps.pdfText(bytes);
-    const layer = detectTextLayer(text, pageCount);
+    const doc = await countyDocumentText(bytes, deps);
+    if (doc.source === 'ocr') {
+      await readScan(m, report, saved, doc);
+      return;
+    }
+    if (doc.source === 'needs_ocr') {
+      report.status = 'needs_ocr';
+      // One record per scanned FILE: the subject is its sha256 and the detail holds nothing that can change while
+      // the bytes stay the same (no URL, no run id). So a scan already recorded is never new again, whatever link it
+      // is listed under, and only a new kind of problem fails the job. The URL is on the saved document row.
+      await raise(COUNTY_CAUSE_STORED.needs_ocr, `needs OCR ${saved.sha256}`, {
+        countyCause: 'needs_ocr', sha256: saved.sha256, meetingDate: d, pages: doc.layer.pages, blankPages: doc.layer.blankPages,
+      });
+      return;
+    }
+    const { text, layer } = doc;
+    report.textSource = 'text';
     if (layer.status === 'text_then_blank') {
       // Minutes with a text layer, then pages with none (2025-04-22: a 19-page slide deck after the signature block).
       // The text is read; the tail is recorded once per file, as with a scan, for a person to confirm it holds no minutes.
@@ -374,15 +500,6 @@ export async function runCounty(
         countyCause: 'trailing_blank_pages', sha256: saved.sha256, meetingDate: d, pages: layer.pages,
         leadingTextPages: layer.leadingTextPages, blankPages: layer.blankPages,
       });
-    } else if (layer.status !== 'text') {
-      report.status = 'needs_ocr';
-      // One record per scanned FILE: the subject is its sha256 and the detail holds nothing that can change while
-      // the bytes stay the same (no URL, no run id). So a scan already recorded is never new again, whatever link it
-      // is listed under, and only a new kind of problem fails the job. The URL is on the saved document row.
-      await raise(COUNTY_CAUSE_STORED.needs_ocr, `needs OCR ${saved.sha256}`, {
-        countyCause: 'needs_ocr', sha256: saved.sha256, meetingDate: d, pages: layer.pages, blankPages: layer.blankPages,
-      });
-      return;
     }
     let parse: CountyMinutesParse;
     try {
@@ -419,6 +536,59 @@ export async function runCounty(
       await raise(p.cause, `${d} item ${p.rc.agendaItem ?? 'none'} line ${p.rc.line} ${p.countyCause}`, {
         countyCause: p.countyCause, detail: p.detail, url: m.url, verbatim: p.rc.verbatim,
       });
+    }
+    for (const w of writes) {
+      await store.writeRollCall(w, saved.id);
+      report.confirmed++;
+      report.votes += w.votes.length;
+      result.rollCallsConfirmed++;
+      result.votesWritten += w.votes.length;
+    }
+  }
+
+  /**
+   * A scan, read by OCR. Its text goes through the same parser and checks as a digital file, and more
+   * (scanProblems). Only a scan with no problem at all is written; otherwise one record per file, keyed by sha256
+   * like needs_ocr, lists every problem. Its detail holds only what the bytes and the OCR engine decide, so the same
+   * file read by the same engine never fails the job twice; a new engine version or a new reader rule that changes
+   * the reading is a new record, which a person should look at. The OCR text is saved beside the scan either way.
+   */
+  async function readScan(
+    m: MeetingToRead,
+    report: CountyMeetingReport,
+    saved: { id: string; sha256: string },
+    doc: Extract<CountyDocText, { source: 'ocr' }>,
+  ): Promise<void> {
+    const d = m.date;
+    report.textSource = 'ocr';
+    const copy = new TextEncoder().encode(ocrTextCopy(m.url, saved.sha256, doc));
+    const textDoc = await store.saveDocument({ url: `${m.url}${OCR_TEXT_SUFFIX}`, bytes: copy, cityFileId: null, contentType: 'text/plain' });
+    let parse: CountyMinutesParse | null = null;
+    let found: ScanProblem[];
+    let writes: CountyRollCallWrite[] = [];
+    try {
+      parse = parseCountyMinutes(doc.text);
+      const s = scanProblems(parse, d, deps.names, deps.terms);
+      found = s.problems;
+      writes = s.writes;
+    } catch (e) {
+      found = [{ cause: 'parse_error', at: 'document', detail: (e as Error).message }];
+    }
+    report.rollCalls = parse?.rollCalls.length ?? 0;
+    report.voiceVotes = parse?.voiceVotes.length ?? 0;
+    if (found.length) {
+      report.status = 'ocr_unclean';
+      const causes: Record<string, number> = {};
+      for (const p of found) causes[p.cause] = (causes[p.cause] ?? 0) + 1;
+      report.reason = Object.entries(causes).map(([c, n]) => `${c} ${n}`).join(', ');
+      const e = doc.ocr.engine;
+      await raise(COUNTY_CAUSE_STORED.ocr_unclean, `OCR not clean ${saved.sha256}`, {
+        countyCause: 'ocr_unclean', sha256: saved.sha256, meetingDate: d, pages: doc.pageCount,
+        engine: `${e.name} ${e.version} core ${e.core} ${e.model} ${e.dpi} dpi, masthead ${e.mastheadDpi}`,
+        ocrTextSha256: textDoc.sha256, rollCallsFound: report.rollCalls,
+        rollCallsPassing: parse ? countyWrites(parse, deps.names, deps.terms).writes.length : 0, causes, problems: found,
+      });
+      return;
     }
     for (const w of writes) {
       await store.writeRollCall(w, saved.id);

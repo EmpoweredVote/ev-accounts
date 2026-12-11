@@ -73,6 +73,18 @@ export function checkRollCall(
   const bracket = rc.result.bracketNames;
   const accepted = rc.result.outcome === 'passed' ? [notYes] : [notNo, notYes];
   const matches = bracket === null ? accepted.some((side) => side.length === 0) : accepted.some((side) => sameSet(bracket, side));
+  // 3b. Labels ("[Henry- Abstain]"): each labelled name's own line must print that vote. A second printed read of
+  //     the same vote, so an OCR slip in either the line or the label fails here instead of becoming a vote.
+  const labels = rc.result.bracketLabels;
+  if (bracket && labels) {
+    bracket.forEach((name, k) => {
+      const lines = rc.votes.filter((v) => v.nameAsPrinted === name);
+      const want = labels[k].toLowerCase().replace(/ed$/, '');
+      if (lines.length === 1 && lines[0].printed.toLowerCase() !== want) {
+        fail('bracket_mismatch', `bracket labels ${name} "${labels[k]}", the line prints "${lines[0].printed}"`);
+      }
+    });
+  }
   if (!matches) {
     fail(
       'bracket_mismatch',

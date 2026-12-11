@@ -7,7 +7,7 @@ import { sha256Hex } from '../store.js';
 import type { CountyRollCallWrite, CountyStore, StoredRollCall } from './run.js';
 
 export type RecordedWrite =
-  | { kind: 'document'; url: string; sha256: string; id: string; bytes: number }
+  | { kind: 'document'; url: string; sha256: string; id: string; bytes: number; contentType?: string }
   | { kind: 'roll_call'; documentId: string; rollCall: CountyRollCallWrite }
   | { kind: 'exception'; cause: ExceptionCause; subject: string; detail: Record<string, unknown>; isNew: boolean };
 
@@ -38,14 +38,14 @@ export function recordingStore(): RecordingStore {
 
   return {
     writes, documents, rollCalls, exceptions,
-    async saveDocument({ url, bytes }) {
+    async saveDocument({ url, bytes, contentType }) {
       const sha256 = sha256Hex(bytes);
       const same = documents.find((d) => d.url === url && d.sha256 === sha256);
       const wasCurrent = same?.current ?? false;
       const doc = same ?? { id: `doc-${++n}`, url, sha256, bytes, current: true };
       if (!same) {
         documents.push(doc);
-        writes.push({ kind: 'document', url, sha256, id: doc.id, bytes: bytes.byteLength });
+        writes.push({ kind: 'document', url, sha256, id: doc.id, bytes: bytes.byteLength, ...(contentType ? { contentType } : {}) });
       }
       for (const d of documents) if (d.url === url) d.current = d === doc;
       return { id: doc.id, sha256, isNew: !same || !wasCurrent };

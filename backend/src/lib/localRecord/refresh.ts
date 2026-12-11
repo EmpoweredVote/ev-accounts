@@ -17,7 +17,9 @@ import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills,
 import { EXCEPTION_CAUSES } from './types.js';
 import { fetchListingPage, fetchSharePointFile } from './monroeCounty/fetch.js';
 import { countyPdfText } from './monroeCounty/pdf.js';
-import { COUNTY_READER, runCounty, type CountyMeetingReport } from './monroeCounty/run.js';
+import { ocrPdf } from './monroeCounty/ocr.js';
+import { detectScan } from './monroeCounty/scanDetect.js';
+import { COUNTY_READER, runCounty, type CountyDeps, type CountyMeetingReport } from './monroeCounty/run.js';
 import { sqlCountyStore } from './monroeCounty/sqlStore.js';
 import type { CheckResult, CityScope, ExceptionCause, FeedItem, MinutesParse, ResolvedVote } from './types.js';
 
@@ -122,6 +124,9 @@ export interface RefreshDeps {
     fetchListing(url: string): Promise<string>;
     fetchFile(url: string): Promise<Uint8Array>;
     pdfText(bytes: Uint8Array): Promise<{ text: string; pageCount: number }>;
+    /** Scan detection and OCR (monroeCounty/scanDetect.ts, ocr.ts). Without them a scan is recorded as needs_ocr. */
+    detectScan?: CountyDeps['detectScan'];
+    ocrText?: CountyDeps['ocrText'];
     only?: string[];
   };
 }
@@ -273,7 +278,10 @@ export async function productionDeps(): Promise<RefreshDeps> {
     loadNames: (city) =>
       JSON.parse(readFileSync(new URL(`../../../data/local-record/${city.slug}/names.json`, import.meta.url), 'utf8')),
     loadTerms: loadCouncilTerms,
-    county: { fetchListing: (url) => fetchListingPage(url), fetchFile: (url) => fetchSharePointFile(url), pdfText: countyPdfText },
+    county: {
+      fetchListing: (url) => fetchListingPage(url), fetchFile: (url) => fetchSharePointFile(url), pdfText: countyPdfText,
+      detectScan, ocrText: (bytes) => ocrPdf(bytes),
+    },
   };
 }
 

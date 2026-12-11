@@ -2,23 +2,29 @@
 // that records what WOULD be written. Nothing touches the database or the storage bucket.
 //
 //   npx tsx scripts/local-record/county-standin-run.ts --dates 2026-05-12,2026-08-25 [--now 2026-12-10] [--out file.json]
+//   npx tsx scripts/local-record/county-standin-run.ts --all [--no-ocr]
 //
 // It runs the production code: the real list page, real SharePoint downloads (fetchSharePointFile), the job's own
-// PDF text (countyPdfText, pdfjs), the reader, the checks and runCounty. Only the store is the stand-in
+// PDF text (countyPdfText, pdfjs), scan detection and OCR (scanDetect.ts, ocr.ts, as refresh.ts wires them), the
+// reader, the checks and runCounty. Only the store is the stand-in
 // (monroeCounty/recordingStore.ts). The terms are names.json's termStart/termEnd, a copy of the office_terms rows
 // CA_0708 wrote (the job itself reads office_terms). The cities.json hold (holdFrom) applies as in the job.
 //
 //   --twice          run a second time over the same store (as next week's job would) and report what is new
 //   --labels <date>  print each roll call's label and verbatim motion for one meeting
+//   --all            every meeting the page lists, as the weekly job reads them (instead of --dates)
+//   --no-ocr         leave OCR out, as the job ran before OCR: scans come out needs_ocr
 //
 // In a cloud session Node's fetch needs the proxy: NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=<bundle>.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import type { NameFile, TermSpan } from '../../src/lib/localRecord/names.js';
 import { fetchListingPage, fetchSharePointFile } from '../../src/lib/localRecord/monroeCounty/fetch.js';
+import { ocrPdf } from '../../src/lib/localRecord/monroeCounty/ocr.js';
 import { countyPdfText } from '../../src/lib/localRecord/monroeCounty/pdf.js';
 import { recordingStore } from '../../src/lib/localRecord/monroeCounty/recordingStore.js';
-import { runCounty } from '../../src/lib/localRecord/monroeCounty/run.js';
+import { runCounty, type CountyDeps } from '../../src/lib/localRecord/monroeCounty/run.js';
+import { detectScan } from '../../src/lib/localRecord/monroeCounty/scanDetect.js';
 import { parseCityConfigs } from '../../src/lib/localRecord/refresh.js';
 
 const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.url);
@@ -27,10 +33,11 @@ async function main() {
   const { values } = parseArgs({
     options: {
       dates: { type: 'string' }, now: { type: 'string' }, out: { type: 'string' }, twice: { type: 'boolean' }, labels: { type: 'string' },
+      all: { type: 'boolean' }, 'no-ocr': { type: 'boolean' },
     },
   });
-  if (!values.dates) throw new Error('--dates is required (comma-separated meeting dates)');
-  const only = values.dates.split(',').map((s) => s.trim());
+  if (!values.dates && !values.all) throw new Error('--dates (comma-separated meeting dates) or --all is required');
+  const only = values.all ? undefined : values.dates!.split(',').map((s) => s.trim());
   const now = new Date(`${values.now ?? new Date().toISOString().slice(0, 10)}T12:00:00Z`);
 
   const city = parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))).find((c) => c.scope === 'county:18105');
@@ -48,24 +55,28 @@ async function main() {
     return { politicianId: m.politicianId, start: m.termStart, end: m.termEnd ?? null };
   });
 
+  const deps: CountyDeps = {
+    fetchListing: fetchListingPage, fetchFile: (u) => fetchSharePointFile(u), pdfText: countyPdfText, names, terms,
+    ...(values['no-ocr'] ? {} : { detectScan, ocrText: (bytes: Uint8Array) => ocrPdf(bytes) }),
+  };
   const store = recordingStore();
   const result = await runCounty(
     store,
     { scope: city.scope, slug: city.slug, listUrl: city.listUrl, holdFrom: city.holdFrom, holdReason: city.holdReason },
     `standin-${now.toISOString()}`,
     now,
-    { fetchListing: fetchListingPage, fetchFile: (u) => fetchSharePointFile(u), pdfText: countyPdfText, names, terms },
+    deps,
     { only },
   );
 
-  const missing = only.filter((d) => !result.meetings.some((m) => m.date === d));
+  const missing = (only ?? []).filter((d) => !result.meetings.some((m) => m.date === d));
   console.log(`control: ${result.controlFailed ? JSON.stringify(result.controlFailed) : 'nothing confirmed yet, no control to run'}`);
   if (missing.length) console.log(`not on the page as a council or special meeting: ${missing.join(', ')}`);
-  console.log('date        status     signed  roll calls  passed  votes  voice  exceptions');
+  console.log('date        status       source  signed  roll calls  passed  votes  voice  exceptions');
   for (const m of result.meetings) {
     const ex = m.exceptions.length ? m.exceptions.join('; ') : '-';
     console.log(
-      `${m.date}  ${m.status.padEnd(9)}  ${String(m.signed).padEnd(6)}  ${String(m.rollCalls).padStart(10)}  ${String(m.confirmed).padStart(6)}  ${String(m.votes).padStart(5)}  ${String(m.voiceVotes).padStart(5)}  ${ex}${m.reason ? ` (${m.reason})` : ''}`,
+      `${m.date}  ${m.status.padEnd(11)}  ${(m.textSource ?? '-').padEnd(6)}  ${String(m.signed).padEnd(6)}  ${String(m.rollCalls).padStart(10)}  ${String(m.confirmed).padStart(6)}  ${String(m.votes).padStart(5)}  ${String(m.voiceVotes).padStart(5)}  ${ex}${m.reason ? ` (${m.reason})` : ''}`,
     );
   }
   const kinds = store.writes.reduce<Record<string, number>>((a, w) => ({ ...a, [w.kind]: (a[w.kind] ?? 0) + 1 }), {});
@@ -90,7 +101,7 @@ async function main() {
       { scope: city.scope, slug: city.slug, listUrl: city.listUrl, holdFrom: city.holdFrom, holdReason: city.holdReason },
       `standin-2-${now.toISOString()}`,
       now,
-      { fetchListing: fetchListingPage, fetchFile: (u) => fetchSharePointFile(u), pdfText: countyPdfText, names, terms },
+      deps,
       { only },
     );
     const w2 = store.writes.slice(before).reduce<Record<string, number>>((a, w) => ({ ...a, [w.kind]: (a[w.kind] ?? 0) + 1 }), {});
@@ -105,7 +116,7 @@ async function main() {
       values.out,
       JSON.stringify(
         {
-          ranAt: new Date().toISOString(), now: now.toISOString(), dates: only, meetings: result.meetings,
+          ranAt: new Date().toISOString(), now: now.toISOString(), dates: only ?? 'all', meetings: result.meetings,
           writes: store.writes.map((w) => (w.kind === 'document' ? w : w.kind === 'roll_call' ? { kind: w.kind, documentId: w.documentId, ...w.rollCall } : w)),
         },
         null,

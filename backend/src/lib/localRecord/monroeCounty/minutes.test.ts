@@ -68,6 +68,7 @@ describe('parseCountyMinutes 2026-07-14', () => {
       tally: { yes: 7, no: 0, abstain: 0 },
       label: 'Unanimous',
       bracketNames: null,
+      bracketLabels: null,
       verbatim: 'Motion Passed; 7-0; Unanimous',
     });
     expect(r.verbatim).not.toMatch(/Page 1/);

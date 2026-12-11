@@ -284,3 +284,136 @@ describe('runCounty with the recording store', () => {
     expect(r.exceptions).toEqual({ inventory_disagrees: 1 });
   });
 });
+
+describe('runCounty: scans read by OCR', () => {
+  const ENGINE = { name: 'tesseract.js', version: '7.0.0', core: '7.0.0 simd-lstm', model: 'eng 4.0.0_best_int', dpi: 300, mastheadDpi: 600 };
+  const keyOf = (bytes: Uint8Array) => new TextDecoder().decode(bytes).replace('%PDF-stub ', '');
+  // The OCR stub stands in for ocrPdf: 'scan-ok' reads as the clean 07-14 text, 'scan-bad' as that text with one
+  // bracket name changed, 'scan-bad2' with a different one. Anything else reads as nothing.
+  const OCR: Record<string, string> = {
+    'scan-ok': TEXT['2026-07-14'],
+    'scan-bad': TEXT['2026-07-14'].replace('Majority [Hawk]\n\nCrossley asked for a roll call vote on item 6B.', 'Majority [Wiltz]\n\nCrossley asked for a roll call vote on item 6B.'),
+    'scan-bad2': TEXT['2026-07-14'].replace('Majority [Hawk]\n\nCrossley asked for a roll call vote on item 6B.', 'Majority [Henry]\n\nCrossley asked for a roll call vote on item 6B.'),
+  };
+  // 'copier' files carry a text layer (the copier's own OCR): pdfText returns the 07-14 text with Hawk's vote
+  // flipped, so a run that trusted the layer would store a wrong vote.
+  const COPIER_LAYER = TEXT['2026-07-14'].replace('Hawk             No\n', 'Hawk             Yes\n');
+  let ocrCalls = 0;
+  const ocrDeps = (file: string, over: Partial<CountyDeps> = {}) =>
+    deps(
+      {
+        detectScan: async (b) => ({ scan: keyOf(b).startsWith('scan') || keyOf(b).startsWith('copier'), pages: 11, imagePages: [] }),
+        ocrText: async (b) => {
+          ocrCalls++;
+          const k = keyOf(b).replace(/^copier-/, 'scan-');
+          const text = OCR[k] ?? '';
+          return { text, pageCount: 11, pages: [{ page: 1, words: 100, meanConfidence: 91.5, droppedLeftOfMargin: 0, droppedSpecks: 0 }], engine: ENGINE, ms: 1 };
+        },
+        pdfText: async (b) => (keyOf(b).startsWith('copier') ? { text: COPIER_LAYER, pageCount: 11 } : { text: '\f'.repeat(11), pageCount: 11 }),
+        ...over,
+      },
+      { [urlOf('2026-07-14')]: file },
+    );
+
+  it('a clean scan is read like a digital file: every roll call written, text source ocr, OCR text saved beside it', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-ok'), ['2026-07-14']);
+    expect(r.meetings).toEqual([expect.objectContaining({ date: '2026-07-14', status: 'read', textSource: 'ocr', rollCalls: 13, confirmed: 13, votes: 91, exceptions: [] })]);
+    const docs = store.writes.filter((w) => w.kind === 'document');
+    expect(docs.map((w) => [w.url, (w as { contentType?: string }).contentType])).toEqual([
+      [urlOf('2026-07-14'), undefined],
+      [`${urlOf('2026-07-14')}#ocr-text`, 'text/plain'],
+    ]);
+    // Votes hang off the PDF, not the OCR text copy.
+    const pdfId = store.documents.find((d) => d.url === urlOf('2026-07-14'))!.id;
+    expect(new Set([...store.rollCalls.values()].map((x) => x.documentId))).toEqual(new Set([pdfId]));
+    expect(r.exceptions).toEqual({});
+  });
+
+  it('the OCR text copy names the file, its sha256 and the engine, then holds exactly the text the parser read', async () => {
+    const store = recordingStore();
+    await run(store, ocrDeps('scan-ok'), ['2026-07-14']);
+    const sha = createHash('sha256').update(bytesFor('scan-ok')).digest('hex');
+    const copy = store.documents.find((d) => d.url.endsWith('#ocr-text'))!;
+    const text = new TextDecoder().decode(copy.bytes);
+    expect(text).toContain(`source_url: ${urlOf('2026-07-14')}`);
+    expect(text).toContain(`source_sha256: ${sha}`);
+    expect(text).toContain('engine: tesseract.js 7.0.0 (core 7.0.0 simd-lstm), model eng 4.0.0_best_int, 300 dpi (masthead at 600 dpi)');
+    expect(text.endsWith(TEXT['2026-07-14'])).toBe(true);
+  });
+
+  it('one check failing anywhere in a scan writes nothing from it: one exception by sha256, every problem listed', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-bad'), ['2026-07-14']);
+    expect(r.meetings).toEqual([expect.objectContaining({ status: 'ocr_unclean', textSource: 'ocr', rollCalls: 13, confirmed: 0, votes: 0 })]);
+    expect(store.writes.filter((w) => w.kind === 'roll_call')).toEqual([]);
+    const sha = createHash('sha256').update(bytesFor('scan-bad')).digest('hex');
+    const ex = [...store.exceptions.values()];
+    expect(ex).toEqual([
+      expect.objectContaining({
+        cause: 'unparsed_roll_call', subject: `OCR not clean ${sha}`,
+        detail: expect.objectContaining({ countyCause: 'ocr_unclean', sha256: sha, meetingDate: '2026-07-14', rollCallsFound: 13, rollCallsPassing: 12 }),
+      }),
+    ]);
+    expect(ex[0].detail.causes).toEqual({ bracket_mismatch: 1 });
+    expect(r.exceptions).toEqual({ unparsed_roll_call: 1 });
+    // The OCR text is still saved, so a person can read what OCR saw.
+    expect(store.documents.some((d) => d.url.endsWith('#ocr-text'))).toBe(true);
+  });
+
+  it('the same unclean scan on the next run raises nothing new; a different misread of it is a new record', async () => {
+    const store = recordingStore();
+    await run(store, ocrDeps('scan-bad'), ['2026-07-14']);
+    const r2 = await run(store, ocrDeps('scan-bad'), ['2026-07-14'], NOW, 'run-2');
+    expect(r2.meetings[0].status).toBe('ocr_unclean');
+    expect(r2.exceptions).toEqual({});
+    // Same bytes, read differently (an engine change): the detail changes, so a person is told again.
+    const misread = ocrDeps('scan-bad', {
+      ocrText: async () => ({ text: OCR['scan-bad2'], pageCount: 11, pages: [], engine: ENGINE, ms: 1 }),
+    });
+    const r3 = await run(store, misread, ['2026-07-14'], NOW, 'run-3');
+    expect(r3.exceptions).toEqual({ unparsed_roll_call: 1 });
+  });
+
+  it('a copier scan with a text layer is read by OCR, never from its layer (control: without OCR deps the layer is read)', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('copier-ok'), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'read', textSource: 'ocr', confirmed: 13 });
+    const sixA = [...store.rollCalls.values()].map((x) => x.rollCall).find((x) => x.bill.number === '2026-07-14 item 6A')!;
+    expect(sixA.votes.find((v) => v.politicianId === 'p-hawk')!.position).toBe('nay');
+    // Control: the same file with no scan detection reads the copier's layer, where Hawk's vote is flipped.
+    const store2 = recordingStore();
+    const r2 = await run(store2, ocrDeps('copier-ok', { detectScan: undefined }), ['2026-07-14']);
+    expect(r2.meetings[0]).toMatchObject({ textSource: 'text' });
+    const sixA2 = [...store2.rollCalls.values()].map((x) => x.rollCall).find((x) => x.bill.number === '2026-07-14 item 6A');
+    expect(sixA2?.votes.find((v) => v.politicianId === 'p-hawk')?.position).not.toBe('nay');
+  });
+
+  it('control re-read: a confirmed scan is OCRed again, and fails the control when the OCR text no longer reads clean', async () => {
+    const store = recordingStore();
+    await run(store, ocrDeps('scan-ok'), ['2026-07-14']);
+    const writes = store.writes.length;
+    ocrCalls = 0;
+    // Same bytes, but this engine now misreads a bracket: the control must catch it before anything is written.
+    const drifted = ocrDeps('scan-ok', {
+      ocrText: async () => {
+        ocrCalls++;
+        return { text: OCR['scan-bad'], pageCount: 11, pages: [], engine: ENGINE, ms: 1 };
+      },
+    });
+    const r2 = await run(store, drifted, ['2026-05-26'], NOW, 'run-2');
+    expect(ocrCalls).toBe(1);
+    expect(r2.controlFailed?.subject).toMatch(/^control 2026-07-14 /);
+    expect(JSON.stringify(r2.controlFailed?.detail)).toContain('bracket_mismatch');
+    expect(store.writes.length).toBe(writes);
+    // Positive side: the unchanged OCR passes the control.
+    const r3 = await run(store, ocrDeps('scan-ok'), ['2026-05-26'], NOW, 'run-3');
+    expect(r3.controlFailed).toBeNull();
+  });
+
+  it('without OCR deps a scan is still needs_ocr, exactly as before OCR existed', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-ok', { detectScan: undefined, ocrText: undefined }), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'needs_ocr', rollCalls: 0 });
+  });
+});

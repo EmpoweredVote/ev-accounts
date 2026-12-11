@@ -71,7 +71,12 @@ export function sqlCountyStore(
   }
 
   return {
-    saveDocument: (doc) => saveDocument(db, storage, { city: scope, kind: 'minutes', url: doc.url, cityFileId: doc.cityFileId, bytes: doc.bytes }),
+    saveDocument: (doc) =>
+      saveDocument(db, storage, {
+        city: scope, kind: 'minutes', url: doc.url, cityFileId: doc.cityFileId, bytes: doc.bytes,
+        // A scan's OCR text copy (run.ts OCR_TEXT_SUFFIX): stored as .txt beside the PDF.
+        ...(doc.contentType ? { contentType: doc.contentType } : {}),
+      }),
 
     async knownUrls() {
       const r = await db.query(`SELECT DISTINCT source_url FROM essentials.local_record_source_documents WHERE city_scope = $1`, [scope]);

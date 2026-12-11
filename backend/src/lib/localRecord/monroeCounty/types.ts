@@ -55,6 +55,11 @@ export interface CountyResult {
   label: string;
   /** Names inside the brackets, or null when the line prints no brackets. */
   bracketNames: string[] | null;
+  /**
+   * The vote word printed after each bracket name ("[Henry- Abstain]" -> ['Abstain']), in the order of
+   * `bracketNames`; null when the brackets print names only. Scanned minutes print labels; digital ones do not.
+   */
+  bracketLabels: string[] | null;
   verbatim: string;
 }
 
@@ -105,6 +110,10 @@ export interface CountyMinutesParse {
   notes: CountyMeetingNote[];
   rollCalls: CountyRollCall[];
   voiceVotes: CountyVoiceVote[];
+  /** Every agenda heading read, in order: '1', '2', '7', '7A', '7B', ... (see agendaOrderProblems). */
+  agendaHeadings: { item: string; line: number }[];
+  /** Column-0 lines shaped like a heading that did not read as one ("2       PLEDGE ..."). Held against OCR text only. */
+  headingLike: string[];
   /** Blocks that look like a vote but could not be read, verbatim. Nothing in here was guessed at. */
   unparsed: string[];
 }
