@@ -25,6 +25,8 @@
  *   --drift-only  read-only: print the differences between the stored session and the plan (the same comparison).
  *   --override-routes  the routes file the session was loaded with (openstates-import.ts --override-routes; South Dakota's
  *                 lead sponsors come from it). Without it the plan differs from what the import stored, and the gate stops.
+ *                 A session listed in backend/data/bill-history/required-routes.tsv is refused before that without a routes
+ *                 file holding its rows (src/lib/openstates/requiredRoutes.ts; --without-required-routes "<written reason>").
  *
  * Reads: the session's bills and votes by session_id (idx_leg_bills_session, idx_leg_votes_session), cosponsors and the
  * bill_id tables by bill_id. Each read of votes or bills is EXPLAINed first and the run stops on a sequential scan.
@@ -39,6 +41,7 @@ import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 import { readOverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
+import { RequiredRoutesError, WAIVER_FLAG } from '../../src/lib/openstates/requiredRoutes.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n);
@@ -96,7 +99,14 @@ function summarize(lines: string[]): string {
 
 const routesFile = arg('--override-routes');
 const routes = routesFile ? readOverrideRoutes(routesFile, state, path.resolve(extract), path.resolve(extract, '..', '..', '..', 'name_overrides.json')) : undefined;
-const plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query: (s, p) => pool.query(s, p), copies: loadCopies(), routes });
+let plans: SessionPlan[];
+try {
+  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query: (s, p) => pool.query(s, p), copies: loadCopies(), routes, routesWaiver: arg(WAIVER_FLAG) });
+} catch (err) {
+  await pool.end();
+  if (err instanceof RequiredRoutesError) { console.error(err.message); process.exit(1); }
+  throw err;
+}
 let exitCode = 0;
 try {
   for (const p of plans.filter((x) => x.status === 'load')) {

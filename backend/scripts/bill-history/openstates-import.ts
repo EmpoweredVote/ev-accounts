@@ -50,6 +50,11 @@
  *                 South Dakota: the file also names each bill's lead sponsor from the legislature's record (`leads`,
  *                 task 39), so a run without it plans no lead and writes sponsor_id NULL over the stored lead. North
  *                 Dakota likewise, from the Legislative Branch's API file (65th-67th, 4x ND item 5).
+ *                 🔴 A session listed in backend/data/bill-history/required-routes.tsv (its stored leads or routed rows came
+ *                 from such a file: ND 65-67S1, MI 2017-2020, SD 2017s-2024, ...) is refused without a routes file holding
+ *                 that session's rows (src/lib/openstates/requiredRoutes.ts; run 4 T1). The refusal names the file to pass.
+ *   --without-required-routes "<reason>"  plan a listed session without its routes file anyway (a control or a look at the
+ *                 plan without the routes), for a written reason of 20 characters or more; each waived session is printed.
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *
@@ -73,6 +78,7 @@ import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates/billHistory.js';
 import { readOverrideRoutes, type OverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
+import { RequiredRoutesError, WAIVER_FLAG } from '../../src/lib/openstates/requiredRoutes.js';
 import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
@@ -115,15 +121,17 @@ const sessions = sessionsArg === 'before-legiscan' ? 'before-legiscan' as const 
 const query = async (sql: string, params: unknown[]) => pool.query(sql, params);
 
 const routesFile = arg('--override-routes');
+const routesWaiver = arg(WAIVER_FLAG);
 let plans: SessionPlan[];
 try {
   const overridesFile = path.resolve(extract, '..', '..', '..', 'name_overrides.json');
   const routes: OverrideRoutes | undefined = routesFile ? readOverrideRoutes(routesFile, state, path.resolve(extract), overridesFile) : undefined;
   plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld, routes, copies: loadCopies(),
     // --only-people may fill a session with a LegiScan supplement (openstates+legiscan); a full --apply never writes one.
-    mergedForPeople: !!onlyPeople && !billsOnly });
+    mergedForPeople: !!onlyPeople && !billsOnly, routesWaiver });
 } catch (err) {
   await pool.end();
+  if (err instanceof RequiredRoutesError) { console.error(err.message); process.exit(1); }
   throw err;
 }
 
