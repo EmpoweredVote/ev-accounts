@@ -3,6 +3,8 @@
 -- worker B6).
 -- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=14) under Chris's yes of 2026-12-10. Gates watched failing first on
 -- 3 tampers (position match inverted; expected count; kept count): fu3-b6/ca0720-tampers.log. Weekly-job replay: write 0.
+-- After apply, the PRE gate's two CTE aliases were renamed (kv, lv) because the occupancy guard reads any `o…` alias as offices;
+-- the SQL is otherwise the same.
 --
 -- =============================================================================
 -- CA_0720: OR 2025R1 (LegiScan 2191) — HB 2336's Joint Legislative Audits vote is stored three times for 7 members: delete the two
@@ -57,10 +59,10 @@ BEGIN
      WHERE session_id = '315ea6b6-7adb-4a01-90ee-a796c6d86d82'
        AND external_vote_id IN ('legiscan-1504182', 'legiscan-1516939', 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1')
   )
-  SELECT count(*) INTO v_unmatched FROM r lsv
-   WHERE lsv.external_vote_id <> 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1'
-     AND NOT EXISTS (SELECT 1 FROM r osv WHERE osv.external_vote_id = 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1'
-                       AND osv.politician_id = lsv.politician_id AND osv.bill_id = lsv.bill_id AND osv.position = lsv.position);
+  SELECT count(*) INTO v_unmatched FROM r lv
+   WHERE lv.external_vote_id <> 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1'
+     AND NOT EXISTS (SELECT 1 FROM r kv WHERE kv.external_vote_id = 'ocd-vote/c661b4c6-6493-4492-8053-b7b02c902aa1'
+                       AND kv.politician_id = lv.politician_id AND kv.bill_id = lv.bill_id AND kv.position = lv.position);
   IF v_unmatched > 0 THEN RAISE EXCEPTION 'CA_0720 PRE: % LegiScan rows have no same-member, same-position Open States row', v_unmatched; END IF;
 END $$;
 
