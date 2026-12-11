@@ -22,7 +22,7 @@ BEGIN;
 --
 -- ROLLBACK: UPDATE essentials.legislative_service SET service_start = NULL, start_precision = 'unknown',
 --   source = split_part(source, ' | start dated', 1) WHERE state_usps = 'MI' AND source LIKE '% | CA_0721';
--- STATUS: not applied.
+-- STATUS: APPLIED 2026-12-10 (follow-ups run 3, worker B4): 51 rows updated, post-verify passed.
 -- =============================================================================
 
 CREATE TEMP TABLE ca_0721_rows (politician_id uuid, chamber text, district_label text, service_end date, new_start date, list_session text) ON COMMIT DROP;
