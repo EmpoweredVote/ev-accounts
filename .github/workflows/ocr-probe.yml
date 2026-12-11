@@ -1,0 +1,44 @@
+# TEMPORARY (PR #2195, 2026-12-12): does tesseract.js OCR give the same text on ARM as on x86?
+# Runs the fingerprint script with all three core builds, the byte-for-byte OCR test, and the one-change tamper
+# (OCR_CORE_BUILD switched back to relaxed SIMD) on x86 Linux, ARM Linux and Apple Silicon macOS. Removed once read.
+name: ocr probe (temporary)
+on:
+  push:
+    branches: [claude/ecstatic-turing-9zgel3]
+    paths: ['.github/workflows/ocr-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, node: '22' }
+          - { os: ubuntu-24.04-arm, node: '22' }
+          - { os: macos-14, node: '22' }
+          - { os: macos-14, node: '26' }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - name: fingerprints, all three builds
+        run: npx tsx scripts/local-record/ocr-fingerprint.ts --builds simd-lstm,relaxedsimd-lstm,lstm 2>&1 | grep -v -E "Image too small|Line cannot"
+      - name: byte-for-byte OCR test, forced build
+        run: npx vitest run src/lib/localRecord/monroeCounty/ocr.test.ts
+      - name: tamper - OCR_CORE_BUILD back to relaxed SIMD, byte-for-byte test only
+        continue-on-error: true
+        run: |
+          sed -i.bak "s/export const OCR_CORE_BUILD: CoreBuild = 'simd-lstm';/export const OCR_CORE_BUILD: CoreBuild = 'relaxedsimd-lstm';/" src/lib/localRecord/monroeCounty/ocr.ts
+          grep -c "OCR_CORE_BUILD: CoreBuild = 'relaxedsimd-lstm';" src/lib/localRecord/monroeCounty/ocr.ts
+          npx vitest run src/lib/localRecord/monroeCounty/ocr.test.ts -t "byte for byte"

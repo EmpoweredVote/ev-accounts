@@ -7,7 +7,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseCountyMinutes } from './minutes.js';
-import { modelDir, ocrEngine, ocrLayoutText, ocrPdf, wordsToItems, type OcrWord } from './ocr.js';
+import { OCR_CORE_BUILD, modelDir, ocrEngine, ocrLayoutText, ocrPdf, ocrWorkerUrl, wordsToItems, type OcrWord } from './ocr.js';
 
 const SCALE = 300 / 72;
 const H = 792;
@@ -99,6 +99,36 @@ describe('wordsToItems + ocrLayoutText', () => {
     // Control: laid out as one page, the stray word (kept: it is a letter) moves page 1's rows right.
     const merged = ocrLayoutText([...p1, ...wordsToItems([...body, word('X', 5, 300)], 2, SCALE, H).items.map((i) => ({ ...i, page: 1 }))], 1).split('\f')[0];
     expect(merged).not.toBe(alone);
+  });
+});
+
+// Cross-machine determinism (2026-12-12). The same scans read differently on Chris's Apple Silicon Mac and on x86
+// Linux when tesseract.js picked its relaxed-SIMD build by itself; the job now forces OCR_CORE_BUILD. These pages are
+// pinned byte for byte from that build, and CI's backend job (x86 Linux, Node 22, as on Render) runs them on every
+// push. A different text here means this machine's OCR is not the one the expected summary was made with:
+// scripts/local-record/ocr-fingerprint.ts says whether the page images or the engine differ.
+describe('OCR gives the pinned text on this machine (2025-10-14, pages 1, 3 and 4)', () => {
+  const scan = new URL('./__fixtures__/scans/2025-10-14.pdf', import.meta.url);
+  const pinned = readFileSync(new URL('./__fixtures__/ocr/2025-10-14-pages-1-3-4.txt', import.meta.url), 'utf8');
+
+  it('the job forces plain SIMD, the build whose results the WebAssembly spec fixes on every CPU', () => {
+    expect(OCR_CORE_BUILD).toBe('simd-lstm');
+  });
+
+  it('reads the pinned text byte for byte, with the forced build', async () => {
+    const r = await ocrPdf(new Uint8Array(readFileSync(scan)), { onlyPages: [1, 3, 4] });
+    expect(r.engine.core).toBe(`7.0.0 ${OCR_CORE_BUILD}`);
+    expect(r.text).toBe(pinned);
+    // The pages hold what the hand count says: the masthead names and the item 8 and 9 roll calls.
+    expect(r.text).toContain('Peter lversen');
+    expect(r.text.match(/called the Roll/g)?.length).toBe(3);
+  }, 120_000);
+
+  it('the worker really runs the build it is given (a build missing from the package fails, not falls back)', () => {
+    expect(() => ocrWorkerUrl('no-such-build' as never)).toThrow(/Cannot find module/);
+    const code = decodeURIComponent(ocrWorkerUrl('simd-lstm').href.slice('data:text/javascript,'.length));
+    expect(code).toContain('tesseract-core-simd-lstm');
+    expect(code).not.toContain('relaxedsimd');
   });
 });
 

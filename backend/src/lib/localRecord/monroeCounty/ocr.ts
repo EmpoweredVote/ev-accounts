@@ -93,13 +93,25 @@ export interface OcrWord {
 
 const require = createRequire(import.meta.url);
 
+/** The tesseract.js-core wasm builds this module can load (LSTM-only, as the job uses only the LSTM engine). */
+export type CoreBuild = 'simd-lstm' | 'lstm' | 'relaxedsimd-lstm';
+/**
+ * The wasm build every OCR run loads, on every machine. tesseract.js on its own picks the build by CPU feature
+ * (worker-script/node/getCore.js: relaxed SIMD when the runtime has it, else SIMD, else plain). Relaxed SIMD
+ * instructions are allowed by the WebAssembly spec to give different results on different CPUs (the int8 dot product
+ * and the fused multiply-add are implementation-defined), and Tesseract's integer LSTM runs on exactly those. On
+ * 2026-12-12 the same three scans read differently on Chris's Apple Silicon Mac and on x86 Linux, both on
+ * `relaxedsimd-lstm` (2025-01-14, 2025-10-28, 2025-11-18). Plain SIMD is deterministic by the spec, so the job forces
+ * it. Fixed-width SIMD is in every Node the job can run on (Node 16.4 on); if it were missing the worker fails to
+ * start instead of falling back silently.
+ */
+export const OCR_CORE_BUILD: CoreBuild = 'simd-lstm';
+
 /**
  * The engine as recorded on every OCR text copy. `core` names the tesseract.js-core version and the wasm build the
- * worker loads, which tesseract.js picks by CPU feature (worker-script/node/getCore.js: relaxed SIMD, else SIMD, else
- * plain; the LSTM-only build, as the job uses only the LSTM engine). Builds may differ in output, so it is recorded.
- * `build` is passed in by ocrPdf, which detects it the same way tesseract.js does.
+ * worker loaded (`OCR_CORE_BUILD`, never detected per machine). Builds may differ in output, so it is recorded.
  */
-export function ocrEngine(build = 'build not detected'): OcrEngine {
+export function ocrEngine(build: string = OCR_CORE_BUILD): OcrEngine {
   const v = (p: string) => (require(p) as { version: string }).version;
   return {
     name: 'tesseract.js', version: v('tesseract.js/package.json'), core: `${v('tesseract.js-core/package.json')} ${build}`, model: `eng ${OCR_MODEL}`,
@@ -107,13 +119,36 @@ export function ocrEngine(build = 'build not detected'): OcrEngine {
   };
 }
 
-/** Which tesseract.js-core wasm build the worker will load on this machine (the same test getCore.js makes). */
-export async function coreBuild(): Promise<string> {
+/**
+ * Which build tesseract.js would pick by itself on this machine (the test getCore.js makes). Not used to choose the
+ * build any more; kept so a run can report what auto-detection would have done.
+ */
+export async function detectedCoreBuild(): Promise<string> {
   const req = createRequire(require.resolve('tesseract.js/package.json'));
   const { simd, relaxedSimd } = req('wasm-feature-detect') as { simd(): Promise<boolean>; relaxedSimd(): Promise<boolean> };
   if (await relaxedSimd()) return 'relaxedsimd-lstm';
   if (await simd()) return 'simd-lstm';
   return 'lstm';
+}
+
+/**
+ * A worker script for tesseract.js that loads one named core build instead of detecting one. It is the package's own
+ * node worker (worker-script/node/index.js) with `getCore` replaced, passed as a `data:` URL so nothing is written to
+ * disk and the compiled job and tsx load it the same way. Every `require` resolves from the package's own directory.
+ */
+export function ocrWorkerUrl(build: CoreBuild): URL {
+  const script = require.resolve('tesseract.js/src/worker-script/node/index.js');
+  const core = require.resolve(`tesseract.js-core/tesseract-core-${build}`);
+  const code = [
+    `import { createRequire } from 'node:module';`,
+    `const require = createRequire(${JSON.stringify(script)});`,
+    `const { parentPort } = require('worker_threads');`,
+    `const worker = require('..');`,
+    `const core = require(${JSON.stringify(core)});`,
+    `worker.setAdapter({ getCore: async () => core, gunzip: require('./gunzip'), fetch: globalThis.fetch, ...require('./cache') });`,
+    `parentPort.on('message', (packet) => worker.dispatchHandlers(packet, (obj) => parentPort.postMessage(obj)));`,
+  ].join('\n');
+  return new URL(`data:text/javascript,${encodeURIComponent(code)}`);
 }
 
 /** The local model directory. Throws when the package is not installed, so a missing model is loud. */
@@ -241,6 +276,10 @@ export async function ocrPdf(
     onPage?: (p: OcrPage) => void;
     /** Tests only: another model directory, to show a missing model fails instead of downloading one. */
     modelPath?: string;
+    /** Measurement only: another core build (the job always uses OCR_CORE_BUILD). */
+    build?: CoreBuild;
+    /** Diagnostics only: every image handed to Tesseract (the page at `dpi`, then page 1's fine-pass crops). */
+    onImage?: (img: { page: number; part: 'page' | 'fine'; png: Buffer }) => void;
   } = {},
 ): Promise<OcrResult> {
   const started = Date.now();
@@ -252,7 +291,8 @@ export async function ocrPdf(
   // A missing model must fail here. tesseract.js reports it from its worker thread as an uncaught exception and
   // createWorker never settles (measured 2026-12-11): the job would hang or die instead of raising an error.
   if (!existsSync(join(langPath, 'eng.traineddata.gz'))) throw new Error(`OCR model missing: ${join(langPath, 'eng.traineddata.gz')}`);
-  const worker = await createWorker('eng', 1, { langPath, cacheMethod: 'none', gzip: true });
+  const build = opts.build ?? OCR_CORE_BUILD;
+  const worker = await createWorker('eng', 1, { langPath, cacheMethod: 'none', gzip: true, workerPath: ocrWorkerUrl(build) as never });
   await worker.setParameters({ tessedit_pageseg_mode: PSM_SINGLE_BLOCK as never });
   const task = getDocument({ data: new Uint8Array(bytes), verbosity: 0 });
   const items: PdfTextItem[] = [];
@@ -289,6 +329,7 @@ export async function ocrPdf(
       else if (sheet.canvas.width !== w || sheet.canvas.height !== h) factory.reset(sheet, w, h);
       await page.render({ canvas: sheet.canvas, canvasContext: sheet.context, viewport: vp } as never).promise;
       const png = sheet.canvas.toBuffer('image/png');
+      opts.onImage?.({ page: n, part: 'page', png });
       lineId = 0;
       const { data } = await worker.recognize(png, {}, { blocks: true, text: false });
       let words = collect(data.blocks as TessBlock[] | null);
@@ -307,6 +348,7 @@ export async function ocrPdf(
             canvas: crop.canvas, canvasContext: crop.context, viewport: mvp, transform: [1, 0, 0, 1, -box.left * k, -box.top * k],
           } as never).promise;
           const cropPng = crop.canvas.toBuffer('image/png');
+          opts.onImage?.({ page: n, part: 'fine', png: cropPng });
           factory.reset(crop, 1, 1);
           const read = await worker.recognize(cropPng, {}, { blocks: true, text: false });
           // Only the inner part of the box is replaced (`band`, a share of the page height, off its top and bottom):
@@ -367,5 +409,5 @@ export async function ocrPdf(
     await task.destroy();
     await worker.terminate();
   }
-  return { text: ocrLayoutText(items, pageCount), pageCount, pages, engine: ocrEngine(await coreBuild()), ms: Date.now() - started };
+  return { text: ocrLayoutText(items, pageCount), pageCount, pages, engine: ocrEngine(build), ms: Date.now() - started };
 }
