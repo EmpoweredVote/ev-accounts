@@ -17,6 +17,8 @@
 //   --cache <dir>    keep each download (by URL) and each OCR result (by the file's sha256 and the engine) in <dir>, and
 //                    reuse them on the next run. For working on the reader without 25 minutes of OCR per run; a report
 //                    that measures OCR itself must run without it.
+//   --summary <file> write the per-meeting summary of the first run (monroeCounty/summary.ts), the same JSON
+//                    county-dry-run.ts --summary writes; compare two with county-summary-compare.ts
 //   --reread-scans   read again every scan already OCR'd, outside the re-check window too (runCounty rereadScans), as
 //                    the local-record-reread-scans job does. Only meaningful with --twice: the second run re-reads.
 //
@@ -32,6 +34,7 @@ import { countyPdfText } from '../../src/lib/localRecord/monroeCounty/pdf.js';
 import { recordingStore } from '../../src/lib/localRecord/monroeCounty/recordingStore.js';
 import { runCounty, type CountyDeps } from '../../src/lib/localRecord/monroeCounty/run.js';
 import { detectScan } from '../../src/lib/localRecord/monroeCounty/scanDetect.js';
+import { countySummary } from '../../src/lib/localRecord/monroeCounty/summary.js';
 import { parseCityConfigs } from '../../src/lib/localRecord/refresh.js';
 
 const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.url);
@@ -39,7 +42,7 @@ const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.
 async function main() {
   const { values } = parseArgs({
     options: {
-      dates: { type: 'string' }, now: { type: 'string' }, out: { type: 'string' }, twice: { type: 'boolean' }, labels: { type: 'string' },
+      dates: { type: 'string' }, now: { type: 'string' }, out: { type: 'string' }, summary: { type: 'string' }, twice: { type: 'boolean' }, labels: { type: 'string' },
       all: { type: 'boolean' }, 'no-ocr': { type: 'boolean' }, cache: { type: 'string' }, 'reread-scans': { type: 'boolean' },
     },
   });
@@ -94,6 +97,11 @@ async function main() {
     { only },
   );
 
+  if (values.summary) {
+    const sum = countySummary(result.meetings, { scope: city.scope, now: now.toISOString().slice(0, 10), producedBy: 'stand-in' });
+    writeFileSync(values.summary, `${JSON.stringify(sum, null, 2)}\n`);
+    console.log(`wrote summary ${values.summary}`);
+  }
   const missing = (only ?? []).filter((d) => !result.meetings.some((m) => m.date === d));
   console.log(`control: ${result.controlFailed ? JSON.stringify(result.controlFailed) : 'nothing confirmed yet, no control to run'}`);
   if (missing.length) console.log(`not on the page as a council or special meeting: ${missing.join(', ')}`);

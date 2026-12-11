@@ -166,6 +166,14 @@ export interface CountyMeetingReport {
   voiceVotes: number;
   /** Exceptions raised for this meeting, by stored cause, county cause in brackets when it differs. */
   exceptions: string[];
+  /** Scans only: roll calls refused, and every problem that refused a roll call or the file, by cause. */
+  refused?: number;
+  refusals?: Record<string, number>;
+  /**
+   * Scans only: the OCR core build and the sha256 of the OCR text (form feeds included), so two runs on different
+   * machines can tell "the engine read differently" from "the reader treated the same text differently".
+   */
+  ocr?: { core: string; textSha256: string };
 }
 
 export interface CountyRunResult {
@@ -685,6 +693,7 @@ export async function runCounty(
     report.textSource = 'ocr';
     const e = doc.ocr.engine;
     const engine = `${e.name} ${e.version} core ${e.core} ${e.model} ${e.dpi} dpi, masthead ${e.mastheadDpi}`;
+    report.ocr = { core: e.core, textSha256: sha256Hex(new TextEncoder().encode(doc.text)) };
     let parse: CountyMinutesParse | null = null;
     let reads: NameRead[] = [];
     let read: ScanRead;
@@ -709,6 +718,8 @@ export async function runCounty(
       report.status = 'ocr_unclean';
       const causes = count(read.fileProblems);
       report.reason = summary(causes);
+      report.refused = report.rollCalls; // the whole file is refused
+      report.refusals = causes;
       await raise(COUNTY_CAUSE_STORED.ocr_unclean, `OCR not clean ${saved.sha256}`, {
         countyCause: 'ocr_unclean', sha256: saved.sha256, meetingDate: d, pages: doc.pageCount, engine,
         ocrTextSha256: textDoc.sha256, rollCallsFound: report.rollCalls, causes, problems: read.fileProblems,
@@ -756,5 +767,7 @@ export async function runCounty(
       report.status = report.confirmed ? 'ocr_partial' : 'ocr_unclean';
       report.reason = `${read.refused.length} roll call(s) refused; ${summary(count(left))}`;
     }
+    report.refused = read.refused.length;
+    report.refusals = count(left);
   }
 }
