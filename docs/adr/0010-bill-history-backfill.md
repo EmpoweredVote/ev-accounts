@@ -303,6 +303,12 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
      confirmation roll calls (unanimous, LegiScan holds no nominations) are left out by the companion-bill rule, because
      LegiScan holds a bill vote that day with the same tally and member votes: both need a second keep-LegiScan pass, which
      this one-shot form refuses (4x MS follow-ups).
+     **Second pass (follow-ups run 4, 2026-12-10):** `--keep-legiscan --second-pass` plans the session as the first pass did,
+     requires every stored Open States row to be in the plan, and writes only the rest, on the stored bill rows, votes only
+     (`mergeHeld.ts planSecondPass`). A pair read on the record goes into `roll-call-pairs.tsv` and is made although the totals
+     differ (bill, day, chamber and every member both hold must agree; the votes carry LegiScan's totals, which the sheet shows
+     are the record's). The companion-bill rule skips a bill kind no LegiScan bill of the session has (SN): LegiScan cannot hold
+     a nomination vote under a companion it does not have.
 5. **The weekly LegiScan job.** Add only what is missing, never overwrite. A plain reload would re-create the LegiScan
    rows the merge deleted, so the weekly refresh loads a session marked `openstates+legiscan` in add-only mode (below;
    built 2026-12-08, task 49). `legiscan-member-fill`, the disk loader and the legislature loader still refuse such a
