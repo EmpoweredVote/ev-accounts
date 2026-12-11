@@ -51,7 +51,7 @@ export interface BillCopy {
    * The session of the kept bill, when it is not the copy's (`kept_session`, optional 8th column; ND 2021: the dump files
    * the 21 bills of the 2021 special session under the regular session 67 too). A copy across sessions is only left out:
    * it must carry no roll call (moving a roll call across sessions is refused), and when the kept session is planned in the
-   * same run its bill must be one object with the same title.
+   * same run its bill must be one object there (titles are not compared: the two scrapes title it differently).
    */
   keptSession?: string;
 }

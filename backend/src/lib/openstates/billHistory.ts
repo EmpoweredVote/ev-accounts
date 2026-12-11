@@ -874,7 +874,8 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         if (keptPlan) {
           const ki = [...bills].filter(([, b]) => b.plan === keptPlan && b.bill.number === c.keptBill).map(([id]) => id);
           if (ki.length !== 1) throw new Error(`${where}: the extract holds ${ki.length} bill object(s) ${c.keptBill} in ${c.keptSession}, want one. Re-check the row.`);
-          if (bills.get(ci[0])!.bill.title !== bills.get(ki[0])!.bill.title) throw new Error(`${where}: the titles differ, so they are not shown to be one bill. Re-check the row.`);
+          // No title test: two scrapes title one bill differently (ND 2021: the summary under 67, the act title under 67S1).
+          // The identity rests on the reviewed row and its legislature page.
           keptId = ki[0];
         }
         crossCopies.set(ci[0], where);
