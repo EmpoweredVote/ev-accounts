@@ -256,6 +256,29 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
     }
   });
 
+  it('TX 88R (2003) and 89R (2160): the Senate Journal values CA_0725 set are what the job writes, and its 9 copies are refused', () => {
+    const fix = all.filter((c) => (c.sessionId === 2003 || c.sessionId === 2160) && c.kind === 'member' && c.url.includes('journals.senate.texas.gov'));
+    expect(fix).toHaveLength(15);
+    const who = all.filter((c) => c.sessionId === 2160 && c.kind === 'wrong_person');
+    expect(who.map((c) => [c.rollCallId, c.peopleId, c.officialPeopleId])).toEqual([[1574727, 25224, 26344], [1569017, 21679, 25224]]);
+    const listed = copies.filter((d) => d.state === 'TX' && d.source === 'legiscan' && d.note.includes('run 4 C1b; CA_0725 deletes its stored rows'));
+    expect(listed.map((d) => d.copyId).sort()).toEqual(['legiscan-1294478', 'legiscan-1294479', 'legiscan-1324638', 'legiscan-1324639',
+      'legiscan-1528672', 'legiscan-1559343', 'legiscan-1572685', 'legiscan-1574911', 'legiscan-1579786']);
+    for (const sid of [2003, 2160]) {
+      const guard = new WeeklyGuard('TX', sid, all, copies);
+      for (const c of fix.filter((x) => x.sessionId === sid)) expect(guard.memberVote(c.rollCallId, c.peopleId!, c.legiscanVote)).toBe(c.officialVote);
+      for (const c of who.filter((x) => x.sessionId === sid)) expect(guard.memberVote(c.rollCallId, c.peopleId!, c.legiscanVote)).toBeNull();
+      const tallies = all.filter((x) => x.sessionId === sid && x.kind === 'tally');
+      expect(tallies).toHaveLength(sid === 2003 ? 7 : 10);
+      for (const c of tallies) expect(guard.officialTally(c.rollCallId)).toEqual({ yea: c.officialYea, nay: c.officialNay });
+      for (const d of listed.filter((x) => x.session === String(sid))) {
+        expect(guard.knownBad({ roll_call_id: Number(d.copyId.slice(9)) }, 'X')).toBe('listed_copy');
+        expect(guard.knownBad({ roll_call_id: Number(d.keptId.slice(9)) }, 'X')).toBeNull();
+      }
+      expect(guard.tally.stale).toEqual([]);
+    }
+  });
+
   it('AK 34 (2171): the 93 listed copies are refused (92 run 1 + legiscan-1700381, CA_0713), and the 3 real repeats are not', () => {
     expect(weekly.get(2171)).toBe('AK');
     const mine = copies.filter((d) => d.state === 'AK' && d.source === 'legiscan' && d.session === '2171');

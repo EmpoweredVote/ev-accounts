@@ -1496,3 +1496,44 @@ tally	2191	1595861	HB2005	2025-06-27						38	11	https://olis.oregonlegislature.g
 # SB 935; 926851's stored rows stay on SB 935 (each collides with the member's 927906 row on SB 580: Needs Chris, delete).
 wrong_bill	1718	927472	SB580	2020-02-19					LIS: SB 580's Appropriations vote that day is 22-Y 0-N (H02V0375); LegiScan's 13-9 is SB 935's vote (H02V0374), stored rows moved to SB 935 by CA_0719			https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+vot+H02V0374+SB0935
 wrong_bill	1718	926851	SB935	2020-02-19					LIS: SB 935's Appropriations vote that day is 13-Y 9-N (H02V0374); LegiScan's 22-0 is SB 580's vote (H02V0375), which LegiScan also files under SB580 as 927906			https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+vot+H02V0375+SB0580
+# member + wrong_person + tally (follow-ups run 4, worker C1b, 2026-12-10, Chris's ruling of that day): TX Senate 88R (LegiScan 2003)
+# and 89R (2160), roll calls whose values the Senate Journal contradicts (journals.senate.texas.gov, pages read 2026-12-08/10, copies in
+# .planning/research/bill-history/followups/tx/pages/; "(Same as previous roll call)" read as the vote printed before it). One member
+# wrong on 14 roll calls (SB 1933 West; SB 2112 and SJR 82 Nichols; SB 1395 and SB 2322 Blanco; SB 15 Zaffirini), and three 0-1
+# listings naming the wrong senator (HB 5342 Cook for Hagenbuch, HB 166 Eckhardt for Cook; HB 3254 Eckhardt for Hancock, who has no
+# politician row, so Eckhardt's own Yea is listed). Stored rows corrected by CA_0725 (old values in its header); the tally rows give
+# the journal's counts. LegiScan's values: the dataset the weekly job last loaded (88R disk folder 6913b0f5, 89R bucket ZIP 30609b2c).
+member	2003	1300786	SB1933	2023-04-13	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F1.HTM
+member	2003	1300787	SB1933	2023-04-13	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F1.HTM
+member	2003	1300788	SB1933	2023-04-13	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F.HTM
+member	2003	1310569	SB2112	2023-04-25	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+member	2003	1310570	SB2112	2023-04-25	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+member	2003	1310545	SJR82	2023-04-25	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+member	2003	1310546	SJR82	2023-04-25	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+member	2160	1559639	SB1395	2025-04-28	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1559641	SB1395	2025-04-28	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1522227	SB15	2025-03-19	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522228	SB15	2025-03-19	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522229	SB15	2025-03-19	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1559262	SB2322	2025-04-28	16834	Cesar Blanco	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1559263	SB2322	2025-04-28	16834	Cesar Blanco	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1579604	HB3254	2025-05-26	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+wrong_person	2160	1574727	HB5342	2025-05-20	25224	Molly Cook	Nay		Hagenbuch			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM	26344
+wrong_person	2160	1569017	HB166	2025-05-09	21679	Sarah Eckhardt	Nay		Cook			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM	25224
+tally	2003	1300786	SB1933	2023-04-13						18	12	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F1.HTM
+tally	2003	1300787	SB1933	2023-04-13						18	12	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F1.HTM
+tally	2003	1300788	SB1933	2023-04-13						18	12	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F.HTM
+tally	2003	1310569	SB2112	2023-04-25						27	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310570	SB2112	2023-04-25						27	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310545	SJR82	2023-04-25						27	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310546	SJR82	2023-04-25						27	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2160	1559639	SB1395	2025-04-28						21	10	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1559641	SB1395	2025-04-28						21	10	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1522227	SB15	2025-03-19						29	2	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+tally	2160	1522228	SB15	2025-03-19						29	2	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+tally	2160	1522229	SB15	2025-03-19						29	2	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+tally	2160	1559262	SB2322	2025-04-28						20	11	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1559263	SB2322	2025-04-28						20	11	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1579604	HB3254	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1574727	HB5342	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1569017	HB166	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
