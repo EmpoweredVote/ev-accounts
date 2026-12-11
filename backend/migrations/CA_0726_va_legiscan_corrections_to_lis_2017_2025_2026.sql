@@ -1,6 +1,10 @@
 -- CA_0726_va_legiscan_corrections_to_lis_2017_2025_2026.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 4,
 -- worker C2b: 9x VA superseded copies, the 14 groups run-4 worker C2 left to Chris; Chris's ruling of 2026-12-10, run-4 rule 12).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=236, UPDATE 6 + 14 + 5; gates passed). Re-run (dry run after apply):
+-- deletes 0, the updates rewrite the same values. IO (pg_stat_statements, this file's statements): ~1,000 blocks read (~8 MB). DB size
+-- unchanged (46.558 GB). Weekly replay after apply (job's queueRollCall + guard, datasets 2149 8735ba8e / 2237 82d2ea17 / 1261 disk):
+-- 0 rows changed, 0 copy rows written; without the guard: 1261 14 rows changed back to LegiScan's, 2149 187 and 2237 213 copy rows written.
 --
 -- =====================================================================================================================
 -- CA_0726: VA LegiScan records LIS contradicts, corrected to LIS: 236 copy rows deleted (8 roll calls), 6 member positions,
@@ -61,7 +65,7 @@
 -- GATES: PRE — the plan tables hold 236/6/14/5 rows; every row to delete is stored as read (roll call, member, position, plain
 -- LegiScan row) or none is (re-run); each has a row of the same member and day on its kept roll call (same position for the two
 -- wrong-bill copies); positions, tallies and results are all old (first run) or all new (re-run); rows to update are plain LegiScan
--- rows. POST — no row to delete remains, every kept row stands, every position, tally and result is LIS's. Re-run: 0 and 0.
+-- rows. POST — no row to delete remains, every kept row stands, every position, tally and result is LIS's. Re-run: deletes 0.
 -- DRY RUN: node --env-file=.env scripts/dry-run-migration.mjs migrations/CA_0726_va_legiscan_corrections_to_lis_2017_2025_2026.sql
 -- Tools, lists, controls: .planning/research/bill-history/followups/va/fu4-c2b/ (README.md).
 -- =====================================================================================================================
