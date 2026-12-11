@@ -133,7 +133,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
       add_only_refused_list: total.addOnly.refusedList, add_only_written_list: total.addOnly.writtenList,
       guard_wrong_bill: total.guard.wrongBill, guard_listed_copy: total.guard.listedCopy,
       guard_members_corrected: total.guard.membersCorrected, guard_members_left_out: total.guard.membersLeftOut,
-      guard_tallies: total.guard.talliesApplied, guard_dates: total.guard.datesApplied, guard_not_a_bill: total.guard.notABill,
+      guard_tallies: total.guard.talliesApplied, guard_dates: total.guard.datesApplied, guard_results: total.guard.resultsApplied, guard_not_a_bill: total.guard.notABill,
       guard_stale: total.guard.stale.slice(0, 50),
     });
   }
@@ -142,7 +142,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
     `${total.sessionsSkipped} sessions unchanged, ${total.carryRepeatsSkipped} carry-over repeats left out. ` +
     `Merged sessions loaded add-only: ${total.addOnly.sessions} (${total.addOnly.rollCallsWritten} roll calls, ${total.addOnly.votes} vote rows; refused ${JSON.stringify(total.addOnly.refused)}). ` +
     `Corrections/copies files: left out ${total.guard.wrongBill} wrong-bill and ${total.guard.listedCopy} copied roll calls; ` +
-    `${total.guard.membersCorrected} member rows and ${total.guard.talliesApplied} tallies written as the record has them; ` +
+    `${total.guard.membersCorrected} member rows, ${total.guard.talliesApplied} tallies and ${total.guard.resultsApplied} results written as the record has them; ` +
     `${total.guard.stale.length} stale rows${total.guard.stale.length ? ` (${total.guard.stale.slice(0, 5).join(' | ')})` : ''}. ` +
     `Queries this month: ${used}/${MONTHLY_QUERY_CAP}. ` +
     `Problem states: ${failed.length ? failed.join(' ') : 'none'}. ` +

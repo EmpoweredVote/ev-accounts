@@ -89,6 +89,15 @@ describe('WeeklyGuard', () => {
     expect(guard.notABill('HB10')).toBe(false);
     expect(new WeeklyGuard('UT', 2214, FILE, []).size).toBe(6);
   });
+  it('a result row writes the official result while LegiScan still says the other; once LegiScan agrees, its own value stands', () => {
+    const guard = new WeeklyGuard('UT', 2214, [...FILE, ...corr([`result\t2214\t3\tHB10\t2026-02-10\t\t\tpassed\tfailed\tfailed\t\t\t${URL}`])], COPIES);
+    expect(guard.officialResult(vote(3))).toBe('failed');
+    expect(guard.officialResult(vote(3))).toBe('failed'); // asked twice, counted once
+    expect(guard.officialResult(vote(4))).toBeNull(); // not listed
+    expect(guard.officialResult(vote(3, { passed: 0 }))).toBeNull(); // LegiScan now says failed: nothing to correct
+    expect(guard.tally).toMatchObject({ resultsApplied: 1, stale: [] });
+    expect(guard.size).toBe(8);
+  });
 });
 
 describe('queueRollCall with a guard', () => {
@@ -105,6 +114,17 @@ describe('queueRollCall with a guard', () => {
     rows.length = 0;
     queueRollCall(vote(5, { date: '0000-00-00' }), 'bill-10', 'sess', bridge, buf as never, false, undefined, guard);
     expect(rows.map((r) => r[6])).toEqual(['2026-02-12', '2026-02-12']);
+  });
+  it('writes the official result in place of LegiScan\'s `passed` (TX "Amendment fails of adoption"); control: no row, LegiScan\'s', () => {
+    const rows: unknown[][] = [];
+    const buf = new (class extends VoteBuffer { override add(r: unknown[][]) { rows.push(...r); } })();
+    const bridge = new Map([[1, 'pol-1'], [2, 'pol-2']]);
+    const withRow = new WeeklyGuard('UT', 2214, [...FILE, ...corr([`result\t2214\t3\tHB10\t2026-02-10\t\t\tpassed\tfailed\tfailed\t\t\t${URL}`])], COPIES);
+    queueRollCall(vote(3), 'bill-10', 'sess', bridge, buf as never, false, undefined, withRow);
+    expect(rows.map((r) => r[7])).toEqual(['failed', 'failed']);
+    rows.length = 0;
+    queueRollCall(vote(3), 'bill-10', 'sess', bridge, buf as never, false, undefined, new WeeklyGuard('UT', 2214, FILE, COPIES));
+    expect(rows.map((r) => r[7])).toEqual(['passed', 'passed']);
   });
   it('control: without a guard the same roll call writes LegiScan\'s values', () => {
     const rows: unknown[][] = [];
@@ -301,6 +321,26 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
       .map((c) => [c.peopleId, c.legiscanVote, c.officialVote]).sort();
     expect(hin(1522172)).toEqual([[26345, 'Yea', 'Nay'], [6014, 'Yea', 'Nay']].sort());
     expect(hin(1545749)).toEqual([[6014, 'Nay', 'Yea']]);
+  });
+
+  it('TX 88R (2003) and 89R (2160): the 7 "Amendment fails of adoption" roll calls LegiScan marks passed are written failed (run 5)', () => {
+    const rows = all.filter((c) => c.kind === 'result' && (c.sessionId === 2003 || c.sessionId === 2160));
+    expect(rows.map((c) => [c.sessionId, c.rollCallId, c.billNumber]).sort()).toEqual([
+      [2003, 1279276, 'SB610'], [2003, 1324636, 'HB19'], [2003, 1330704, 'HB1526'],
+      [2160, 1522172, 'SB3'], [2160, 1528506, 'SB24'], [2160, 1561430, 'SB2253'], [2160, 1578467, 'HB18'],
+    ]);
+    for (const sid of [2003, 2160]) {
+      const guard = new WeeklyGuard('TX', sid, all, copies);
+      for (const c of rows.filter((x) => x.sessionId === sid)) {
+        expect([c.legiscanVote, c.officialVote]).toEqual(['passed', 'failed']);
+        // the journal's tally (a tally row of the same roll call) must agree: fewer yeas than nays
+        const t = all.find((x) => x.kind === 'tally' && x.sessionId === sid && x.rollCallId === c.rollCallId)!;
+        expect(t.officialYea!).toBeLessThan(t.officialNay!);
+        expect(t.url).toBe(c.url);
+        expect(guard.officialResult({ roll_call_id: c.rollCallId, passed: 1 })).toBe('failed');
+      }
+      expect(guard.tally.stale).toEqual([]);
+    }
   });
 
   it('AK 34 (2171): the 93 listed copies are refused (92 run 1 + legiscan-1700381, CA_0713), and the 3 real repeats are not', () => {

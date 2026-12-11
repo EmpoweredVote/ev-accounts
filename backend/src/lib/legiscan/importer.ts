@@ -625,7 +625,8 @@ export function queueRollCall(
   dryRun: boolean, carry?: CarryContext, guard?: WeeklyGuard,
 ): number {
   const voteDate = parseIsoDate(rc.date) ?? guard?.officialDate(rc) ?? new Date().toISOString().slice(0, 10);
-  const result = rc.passed === 1 ? 'passed' : 'failed';
+  // legiscan-corrections.tsv `result` rows (weeklyGuard.ts): the record's outcome where LegiScan's `passed` flag says the other.
+  const result = guard?.officialResult(rc) ?? (rc.passed === 1 ? 'passed' : 'failed');
   const official = guard?.officialTally(Number(rc.roll_call_id));
   const rows: VoteRow[] = [];
   for (const mv of rc.votes ?? []) {
