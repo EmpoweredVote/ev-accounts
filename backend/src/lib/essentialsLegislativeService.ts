@@ -540,7 +540,9 @@ interface CouncilTerm {
 let councilCitiesCache: CouncilCity[] | null = null;
 /** A city without seatPositionName would match no office (NULL), so it fails loudly instead. */
 export function parseCouncilCities(raw: unknown): CouncilCity[] {
-  return (raw as CouncilCity[]).map((c) => {
+  // A row whose seat keys are still a guess (cities.json `unverified`, e.g. Monroe County until its lookup is run)
+  // would read the wrong offices, or a real county's offices before its record exists: it is not read at all.
+  return (raw as (CouncilCity & { unverified?: string[] })[]).filter((c) => !c.unverified?.length).map((c) => {
     if (typeof c.seatPositionName !== 'string' || c.seatPositionName === '') {
       throw new Error(`cities.json: city ${c.scope} has no seatPositionName`);
     }

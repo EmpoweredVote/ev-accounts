@@ -114,6 +114,11 @@ describe('parseCouncilCities', () => {
   it('throws a clear error when a city lacks seatPositionName', () => {
     expect(() => parseCouncilCities([{ scope: 'place:x', chamberSlug: 'x-council' }])).toThrow(/place:x.*seatPositionName/);
   });
+  it('skips a row whose seat keys are still unverified (Monroe County until the lookup in PR #2149 is run)', () => {
+    const county = { scope: 'county:18105', chamberSlug: 'monroe-county-council', seatPositionName: 'County Council', unverified: ['chamberSlug', 'seatPositionName'] };
+    expect(parseCouncilCities([{ ...CITY, enabled: true }, county])).toEqual([CITY]);
+    expect(parseCouncilCities([{ ...county, unverified: [] }])).toEqual([{ scope: 'county:18105', chamberSlug: 'monroe-county-council', seatPositionName: 'County Council' }]);
+  });
 });
 
 describe('getCouncilRecordByPolitician', () => {
