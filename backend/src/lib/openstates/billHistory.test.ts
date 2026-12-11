@@ -921,7 +921,7 @@ describe('carry-over (HI: the second year repeats the first year\'s roll calls)'
     return dir;
   }
   const CW = parseCrosswalk([HEADER, 'HI\t2017 Regular Session\tprimary\t2017\t2017\tnone\topenstates\t', 'HI\t2018 Regular Session\tprimary\t2018\t2018\tnone\topenstates\t'].join('\n'));
-  const run = (dir: string) => planOpenStatesImport({ state: 'HI', extractDir: dir, sessions: ['2018 Regular Session'], crosswalk: CW, query: fakeQuery([]).query });
+  const run = (dir: string) => planOpenStatesImport({ state: 'HI', extractDir: dir, sessions: ['2018 Regular Session'], crosswalk: CW, query: fakeQuery([]).query, requiredRoutes: [] });
 
   it('leaves out of the even year the roll call the odd-year session holds (read from the dump, not planned), and the one before the term', async () => {
     const [p] = await run(hiExtract('The committee  on WAM recommends')); // spacing differs, as in the dump

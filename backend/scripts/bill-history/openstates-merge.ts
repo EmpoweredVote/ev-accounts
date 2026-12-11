@@ -24,6 +24,9 @@
  *                 extract does not seat in it (no chamber membership overlapping the session, routesToUnseated) refuses
  *                 the run. 🔴 Once a session holds routed rows, every later run on it (re-run, --add-only, --control) needs
  *                 the flag too: a stored Open States row the plan does not write is a stray, and --apply is refused.
+ *                 🔴 A session listed in backend/data/bill-history/required-routes.tsv (UT 2026, NV 82/83, MI 2017-2020, ...)
+ *                 is refused without a routes file holding its rows (src/lib/openstates/requiredRoutes.ts); a deliberate run
+ *                 without it: --without-required-routes "<written reason>".
  *   --out         write the full report (counts, disagreements, flagged and held-back roll calls, sponsor differences).
  *   --apply       write the plan in one transaction (src/lib/openstates/mergeHeld.ts writeMerge), read the session back
  *                 by session_id before COMMIT and after. Needs the crosswalk row held_by `openstates+legiscan`, and
@@ -84,6 +87,7 @@ import { randomUUID } from 'node:crypto';
 import { loadCopies, sessionCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
 import { peopleSeatedInSession, readOverrideRoutes, routesToUnseated, type OverrideRoutes } from '../../src/lib/openstates/overrideRoutes.js';
+import { RequiredRoutesError, WAIVER_FLAG } from '../../src/lib/openstates/requiredRoutes.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => flagValue(argv, n); // refuses a flag given twice
@@ -108,6 +112,7 @@ const control = arg('--control')?.split(',').filter(Boolean).map(Number) ?? [];
 const fromDisk = arg('--from-disk');
 const sponsorsMode = argv.includes('--sponsors');
 const routesFile = arg('--override-routes');
+const routesWaiver = arg(WAIVER_FLAG);
 const keepLs = argv.includes('--keep-legiscan');
 if (!state || !extract || !identifier) {
   console.error('usage: --state XX --extract <dir> --identifier <openstates session> [--no-chamber] [--override-routes <file>] [--out <file>] [--apply --rollback <file>]');
@@ -392,7 +397,7 @@ async function main(): Promise<number> {
       return 1;
     }
   }
-  const [osPlan] = await planOpenStatesImport({ state: state!, extractDir: extract!, sessions: [identifier!], crosswalk: loadCrosswalk(), query: q as never, includeHeld: true, routes, copies });
+  const [osPlan] = await planOpenStatesImport({ state: state!, extractDir: extract!, sessions: [identifier!], crosswalk: loadCrosswalk(), query: q as never, includeHeld: true, routes, copies, routesWaiver });
   if (!osPlan || osPlan.status !== 'load') { console.error(`refused: no Open States plan for ${state} ${identifier}`); return 1; }
   console.log(routesFile
     ? `  name_overrides.json applied from ${path.resolve(routesFile)}: member votes moved ${osPlan.counts.overrideRoutes.votes} · sponsorships moved ${osPlan.counts.overrideRoutes.sponsorships} · votes linked by the legislature's member list ${osPlan.counts.officialListVotes}`
@@ -577,4 +582,4 @@ async function main(): Promise<number> {
   return 0;
 }
 
-main().then((code) => pool.end().then(() => process.exit(code))).catch((e) => { console.error(e); pool.end().then(() => process.exit(1)); });
+main().then((code) => pool.end().then(() => process.exit(code))).catch((e) => { console.error(e instanceof RequiredRoutesError ? e.message : e); pool.end().then(() => process.exit(1)); });

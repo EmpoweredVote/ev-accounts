@@ -25,6 +25,7 @@
 import path from 'node:path';
 import { readCopyTsv } from './copyTsv.js';
 import type { CrosswalkRow } from './crosswalk.js';
+import { checkRequiredRoutes, loadRequiredRoutes, type RequiredRoute } from './requiredRoutes.js';
 import type { OverrideRoutes } from './overrideRoutes.js';
 import { fixedPerson, loadChamberPersonFixes, type ChamberPersonFix } from './chamberPersonFixes.js';
 import { loadBillCopies, sourceKey, type BillCopy } from './billCopies.js';
@@ -262,6 +263,10 @@ export interface PlanOptions {
   chamberFixes?: ChamberPersonFix[];
   /** Reviewed pairs of bill objects that are one bill (billCopies.ts). Default: the file. */
   billCopies?: BillCopy[];
+  /** Sessions that must be planned with a routes file (requiredRoutes.ts). Default: backend/data/bill-history/required-routes.tsv. */
+  requiredRoutes?: RequiredRoute[];
+  /** `--without-required-routes "<reason>"`: plan a listed session without its routes file, for a written reason. */
+  routesWaiver?: string;
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -705,6 +710,15 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
 
   const wanted = opts.sessions === 'before-legiscan' ? sessionsBeforeLegiscan(crosswalk, state) : opts.sessions;
   if (!wanted.length) throw new Error(`no sessions to plan for ${state}`);
+
+  // A session whose stored rows came through a routes file is refused without one (requiredRoutes.ts), before the dump or
+  // the database is read. Only the sessions this run plans: one it skips as held (below) writes nothing.
+  const toPlan = wanted.filter((id) => {
+    const cw = crosswalk.find((r) => r.state === state && r.identifier === id);
+    return !cw || cw.heldBy === 'openstates' || opts.includeHeld || (opts.mergedForPeople && cw.heldBy === 'openstates+legiscan');
+  });
+  const waived = checkRequiredRoutes({ state, identifiers: toPlan, routes: opts.routes, registry: opts.requiredRoutes ?? loadRequiredRoutes(), waiver: opts.routesWaiver });
+  for (const w of waived) console.warn(`WITHOUT REQUIRED ROUTES (${JSON.stringify(opts.routesWaiver)}): ${w}`);
 
   // --- The dump's sessions, checked against the crosswalk.
   const dumpSessions = new Map<string, Record<string, string | null>>();
