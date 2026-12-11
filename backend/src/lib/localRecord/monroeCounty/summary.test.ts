@@ -66,12 +66,23 @@ describe('county run summary', () => {
     expect(() => compareSummaries(a, { ...a, kind: 'other' } as unknown as RunSummaryFile)).toThrow(/not a monroe-county-run-summary/);
   });
 
-  it('the committed expected summary is a summary of the whole listing', () => {
-    const e = JSON.parse(
-      readFileSync(new URL('../../../../data/local-record/monroe-county-in/expected-summary.json', import.meta.url), 'utf8'),
-    ) as RunSummaryFile;
+  const expected = (f: string) =>
+    JSON.parse(readFileSync(new URL(`../../../../data/local-record/monroe-county-in/${f}`, import.meta.url), 'utf8')) as RunSummaryFile;
+
+  it.each(['expected-summary.json', 'expected-summary-arm64.json'])('the committed %s is a summary of the whole listing', (f) => {
+    const e = expected(f);
     expect(compareSummaries(e, e)).toEqual([]);
     expect(e.totals.meetings).toBe(40);
     expect(e.meetings.filter((m) => m.source === 'ocr').every((m) => m.ocrCore?.endsWith(' simd-lstm'))).toBe(true);
+  });
+
+  // The two architectures read the same scans to different text on 7 of 28 scans (measured 2026-12-11, CI x86 and
+  // ARM Linux, Node 22); of what is written, only 2025-01-14 differs (ARM misses item 8's two roll calls). A new
+  // difference means one file was re-made without the other.
+  it('x64 and arm64 expected summaries differ only where the architectures were measured to differ', () => {
+    const d = compareSummaries(expected('expected-summary.json'), expected('expected-summary-arm64.json'));
+    const dates = [...new Set(d.filter((l) => !l.startsWith('totals')).map((l) => l.slice(0, 10)))].sort();
+    expect(dates).toEqual(['2025-01-14', '2025-01-28', '2025-02-25', '2025-03-11', '2025-03-25', '2025-07-22', '2026-04-14']);
+    expect(d.filter((l) => / (written|votes):/.test(l) && !l.startsWith('totals'))).toEqual(['2025-01-14 written: 6 vs 4', '2025-01-14 votes: 36 vs 24']);
   });
 });

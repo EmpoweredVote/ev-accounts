@@ -155,6 +155,9 @@ also run into.
     moves pixels on scans carrying a copier's invisible text layer (2025-10-28, 2025-11-18). Deleting
     `globalThis.Float16Array` before loading pdfjs under Node 26 restores the Node 22 image.
   - **CPU architecture.** 2025-01-14 (no text layer) renders differently on ARM than on x86 on Node 22 and 26.
+  - Over the whole listing on Node 22 (CI, 2026-12-11), ARM reads 7 of 28 scans to different text from x86; only
+    2025-01-14 changes what is written (ARM misses item 8's two roll calls: 346 roll calls and 2,418 votes against
+    348 and 2,430). Every roll call written on both has identical votes. x86 on CI (Intel) and here (AMD) agree.
 
   None of these differences wrote a wrong vote; each refused or admitted a roll call on a misread heading or line. So:
   the job names its build (`OCR_CORE_BUILD = 'simd-lstm'`, same speed as relaxed SIMD, about 3.1 s a page; plain

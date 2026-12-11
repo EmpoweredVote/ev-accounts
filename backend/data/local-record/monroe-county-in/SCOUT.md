@@ -165,6 +165,15 @@ Not measured in this run. The newest minutes on the list on 2026-12-10 are from 
   was refused as `parse_error` before any roll call was read. A scout for any body should list every title form the
   clerk uses (regular, special, budget, joint) and test the date finder on each; an OCR'd title needs the same slack
   the heading marks get, or the file is refused at the first line.
+- **These scans read differently on another machine, and the reason was not the suspected one.** Chris's dry run on
+  Apple Silicon with Node 26 (2026-12-12) differed from the x86 Node 22 stand-in on 2025-01-14, 2025-10-28 and
+  2025-11-18. The tesseract.js wasm build was suspected (relaxed SIMD); measured, the three builds give identical text.
+  The page images differ: pdfjs under Node 26 moves glyph pixels on the Toshiba scans with an invisible text layer
+  (10-28, 11-18), and ARM renders 2025-01-14 differently. On Node 22, ARM still reads 7 of 28 scans to different
+  text, and only 2025-01-14 changes what is written (item 8's two roll calls). Each difference toggled a roll call
+  between written and refused; none changed a vote. Hand-checked on the page images: 2025-11-18 11A (7-0, written on
+  Node 26 only) and 2025-10-28 7A (6-1, Hawk No) and 8A (7-0, both written on Node 22 only) are all correct. Use
+  `expected-summary.json` on x64 and `expected-summary-arm64.json` on ARM, both from Node 22.
 
 ## 8. Open questions for Chris
 
