@@ -80,6 +80,24 @@ describe('validate', () => {
     expect(validate([mk({ names_people: true, root: 'local' })])).toEqual([]);
   });
 
+  it('names_people / names_instruments that are not real booleans', () => {
+    for (const field of ['names_people', 'names_instruments']) {
+      for (const bad of ['true', 'yes', undefined]) {
+        const out = msgs([mk({ [field]: bad } as Partial<Ruling>)]);
+        expect(out.some((m) => m.includes(field) && /boolean/.test(m))).toBe(true);
+      }
+    }
+  });
+
+  it('parseRuling keeps a string "true" for names_people so validate can refuse it', () => {
+    const r = parseRuling(
+      '---\nid: a.b\ntitle: T\nquestion: Q?\nkind: coding\nsection: S\norder: 1\nscope:\n  topics: all\nroles: [drafter]\nnames_instruments: false\nnames_people: yes\nstatus: active\n---\nB\n',
+      'a.b.md',
+      'repo',
+    );
+    expect(validate([r]).some((p) => /names_people.*boolean/.test(p.message))).toBe(true);
+  });
+
   it('waiting without takes_effect_with', () => {
     expect(msgs([mk({ status: 'waiting' })]).some((m) => /takes_effect_with/.test(m))).toBe(true);
   });
@@ -192,7 +210,7 @@ describe('loadStore', () => {
 
 describe('cli check', () => {
   const run = (...args: string[]) =>
-    spawnSync('npx', ['tsx', join(HERE, 'cli.ts'), 'check', ...args], { encoding: 'utf8', cwd: tmpdir() });
+    spawnSync(join(HERE, '../../node_modules/.bin/tsx'), [join(HERE, 'cli.ts'), 'check', ...args], { encoding: 'utf8', cwd: tmpdir() });
 
   it('an empty repo root prints checked 0 rulings and exits 0', () => {
     const empty = mkdtempSync(join(tmpdir(), 'rulings-empty-'));

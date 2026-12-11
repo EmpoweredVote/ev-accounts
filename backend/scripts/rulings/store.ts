@@ -88,8 +88,9 @@ export function parseRuling(text: string, path: string, root: 'repo' | 'local'):
     order: typeof f.order === 'number' ? f.order : Number(f.order ?? 0),
     scope: (f.scope as Ruling['scope']) ?? { topics: 'all' },
     roles: (f.roles as Role[]) ?? [],
-    names_instruments: f.names_instruments === true,
-    names_people: f.names_people === true,
+    // Raw values: validate() refuses anything that is not a real boolean (never coerce to false).
+    names_instruments: f.names_instruments as boolean,
+    names_people: f.names_people as boolean,
     body: m[2],
     root,
     path,
@@ -144,6 +145,11 @@ export function validate(rulings: Ruling[], opts: { localPresent?: boolean } = {
     }
     if (r.answer && !(RULERS as readonly string[]).includes(r.answer.by)) {
       add(r, `answer.by "${r.answer.by}" must be one of: ${RULERS.join(', ')}`);
+    }
+    for (const field of ['names_people', 'names_instruments'] as const) {
+      if (typeof r[field] !== 'boolean') {
+        add(r, `${field} must be a boolean (true or false), got ${JSON.stringify(r[field])}`);
+      }
     }
     if (r.names_people && r.root === 'repo') {
       add(r, 'names_people is true but the ruling is in the repo root; move it to the local root');
