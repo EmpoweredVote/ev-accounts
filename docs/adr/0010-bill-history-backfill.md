@@ -876,8 +876,8 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
   "seat"`). Two Open States records for one member refuse. A page of another biennium, a `Rep.` printed on a senator's
   page, or an address of another form stops `--override-routes`. Left unlinked: `Owens` (Open States holds no House seat
   for Stephen Owens), `Highberger` (Open States' `Boog`, the list's `dennis`), `Sutton`, `Weber`, `Wolfe` (Wolfe Moore),
-  `Clifford`. Checks: the Legislature's own vote page for RECORD_PAGES sampled roll calls (per session and chamber the two
-  with the most links and two at random), which links every voter to the same member page as the list: RECORD_VOTES
+  `Clifford`. Checks: the Legislature's own vote page for 37 sampled roll calls (per session and chamber the two
+  with the most links and two at random), which links every voter to the same member page as the list: 207
   linked votes compared, all stand in the dump's group; trading two labels' people, and flipping one vote, each stop it.
   A term check (every linked vote falls in a seat of the person in the roll call's chamber) and a twice check (no person
   twice on a roll call) find nothing. Open States' own link of the same label and chamber in other sessions: 27 labels
