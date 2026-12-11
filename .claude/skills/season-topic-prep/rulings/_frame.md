@@ -45,6 +45,12 @@ These change how a general rule reads for **one topic only**. They are not gener
 topic; if a topic seems to need the same reading, ask for a ruling and point to the entry here.
 
 <!-- entries: topic-scoped-readings -->
+## Research-stances rulings
+
+Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
+these entries with their full text.
+
+<!-- entries: research-stances-rulings -->
 ## How to add a ruling
 
 Rulings are files in `rulings/`, one per ruling. This page is built from them. Never edit it by hand.

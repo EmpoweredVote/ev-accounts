@@ -7,6 +7,8 @@ section: local-rulings
 order: 15
 scope:
   topics: all
+  levels:
+    - local
 roles:
   - coder
 names_instruments: false

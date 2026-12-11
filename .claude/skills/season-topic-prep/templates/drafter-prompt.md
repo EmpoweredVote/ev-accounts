@@ -6,7 +6,9 @@
 - Fill `{{FORBIDDEN_PATHS}}` with an explicit list of absolute paths. Do not rely on a glob: search the research
   root for every `s3-census-*`, `s3-pilot-*` and `s3-prep-*` folder for this topic (by topic key and short name) and
   list each one, plus this trail's `stage0a/rows.tsv`, `stage0/`, `stage1/`, `stage3/`, the source store, the
-  side-session notes folders, the shadow-run folders and the named memory notes.
+  side-session notes folders, the shadow-run folders, the named memory notes, and the rulings store
+  (`.claude/skills/season-topic-prep/rulings/`, `rulings-local/`, `one-person-cases.*`, and every file in
+  `.claude/skills/season-topic-prep/sheets/` except `drafter.md`: `census.md` and `desk.md` name instruments).
 - Fill `{{ALLOWED_SEARCH_ROOTS}}` with an explicit list of absolute folders the drafter may search: the codebook, the
   annex, `docs/superpowers/specs` and the topic's ladder and revision sources. Never the research root, the source
   store or any folder that contains a forbidden path. The blindness check treats a pathless Grep, `**` Glob or

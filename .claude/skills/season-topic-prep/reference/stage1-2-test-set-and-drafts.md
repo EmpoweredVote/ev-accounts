@@ -24,7 +24,9 @@
    each rung checked against L1–L10 and T6, with annex lines, evidence-by-level tables, a named risk list and open
    questions with recommendations, and the axis name and the two poles (`axis`, `pole_1`, `pole_5`). Fill
    `{{ALLOWED_SEARCH_ROOTS}}` alongside `{{FORBIDDEN_PATHS}}`, and `{{DRAFTER_SCRATCH}}` with
-   `<research folder>/stage2/tools/` (create it first; it holds nothing named). `--cwd` on the blindness check only
+   `<research folder>/stage2/tools/` (create it first; it holds nothing named). 🔴 The forbidden list also holds
+   `.claude/skills/season-topic-prep/rulings/`, `rulings-local/`, `one-person-cases.*` and every file in
+   `.claude/skills/season-topic-prep/sheets/` except `drafter.md`: those name the instruments the drafter must not see. `--cwd` on the blindness check only
    affects how relative paths resolve and does not make a pathless search safe.
 2. When it finishes, run the blindness check on its transcript
    (`~/.claude/projects/<project-key>/<session-id>/subagents/agent-<agentId>.jsonl`), with every forbidden path from
