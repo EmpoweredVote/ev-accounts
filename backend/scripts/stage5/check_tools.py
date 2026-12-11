@@ -3731,6 +3731,70 @@ def search_everyone_skips_people_already_searched_for_the_topic_this_season(t):
 
 
 
+def fake_session(path, asks=0):
+    """A tiny main transcript: two assistant turns an hour apart, `asks` AskUserQuestion calls."""
+    L = [{'type': 'user', 'timestamp': '2026-12-01T10:00:00Z', 'message': {'content': 'go'}}]
+    for i in range(asks):
+        L.append({'type': 'assistant', 'timestamp': '2026-12-01T10:0%d:00Z' % (i + 1), 'message': {'id': f'q{i}', 'model': 'claude-opus-4', 'usage': {'input_tokens': 10, 'output_tokens': 2},
+                  'content': [{'type': 'tool_use', 'id': f'u{i}', 'name': 'AskUserQuestion', 'input': {'questions': [{'question': 'Which?'}]}}]}})
+    L.append({'type': 'assistant', 'timestamp': '2026-12-01T11:00:00Z', 'message': {'id': 'last', 'model': 'claude-opus-4', 'usage': {'input_tokens': 100, 'output_tokens': 10}, 'content': []}})
+    open(path, 'w').write('\n'.join(json.dumps(x) for x in L) + '\n')
+
+
+@check
+def scorecard_writes_header_once_and_appends(t):
+    """Two adds make one header and two rows; hours and questions come from the transcript; a different header is refused."""
+    os.makedirs(t); fake_session(f'{t}/s.jsonl', asks=2); out = f'{t}/sc.tsv'
+    run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--unit', 'xx', '--session', f'{t}/s.jsonl', '--in-scope', '40', '--proposals', 'a,b', '--out', out)
+    run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--unit', 'yy', '--session', f'{t}/s.jsonl', '--out', out)
+    L = open(out).read().split('\n')[:-1]
+    assert L[0] == '\t'.join('date topic stage unit sessions weighted_units hours questions proposal_ids waits_5min in_scope placed blank one_person lessons'.split()), L[0]
+    assert len(L) == 3 and L[1].split('\t')[3] == 'xx' and L[2].split('\t')[3] == 'yy', L
+    r = {h: v for h, v in zip(L[0].split('\t'), L[1].split('\t'))}
+    assert r['hours'] == '1.0' and r['questions'] == '2' and r['proposal_ids'] == 'a,b' and r['in_scope'] == '40' and r['sessions'] == '1', r
+    open(out, 'w').write('date\ttopic\n')
+    p = run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--session', f'{t}/s.jsonl', '--out', out, ok=False)
+    assert p.returncode == 2 and 'header' in (p.stderr + p.stdout), p.stderr
+    assert open(out).read() == 'date\ttopic\n', 'a refused add must not touch the file'
+
+
+@check
+def scorecard_leaves_unknown_counts_empty(t):
+    """A count nobody gave is an empty cell, never 0 (a 0 would read as a measured zero)."""
+    os.makedirs(t); fake_session(f'{t}/s.jsonl'); out = f'{t}/sc.tsv'
+    run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--session', f'{t}/s.jsonl', '--in-scope', '12', '--blank', '0', '--out', out)
+    L = open(out).read().split('\n')
+    r = dict(zip(L[0].split('\t'), L[1].split('\t')))
+    assert r['placed'] == '' and r['one_person'] == '' and r['lessons'] == '' and r['unit'] == '' and r['proposal_ids'] == '', r
+    assert r['blank'] == '0' and r['in_scope'] == '12', r   # a given zero stays a zero
+
+
+@check
+def scorecard_hours_span_two_sessions_and_counts_waits(t):
+    """hours runs from the earliest first turn to the latest last turn across sessions (they may overlap or leave a gap);
+    a runner message after 5+ minutes of silence counts one wait."""
+    os.makedirs(t); out = f'{t}/sc.tsv'
+    def sess(path, turns):
+        L = [{'type': k, 'timestamp': ts_, 'message': {'id': ts_, 'model': 'claude-opus-4', 'usage': {'input_tokens': 1, 'output_tokens': 1}, 'content': 'go' if k == 'user' else []}} for k, ts_ in turns]
+        open(path, 'w').write('\n'.join(json.dumps(x) for x in L) + '\n')
+    # A: 10:00-10:30, with a 20-minute gap ended by a runner message at 10:30. B: 09:00-09:45 (starts earlier, ends before A does)
+    sess(f'{t}/a.jsonl', [('user', '2026-12-01T10:00:00Z'), ('assistant', '2026-12-01T10:10:00Z'), ('user', '2026-12-01T10:30:00Z'), ('assistant', '2026-12-01T10:30:30Z')])
+    sess(f'{t}/b.jsonl', [('user', '2026-12-01T09:00:00Z'), ('assistant', '2026-12-01T09:45:00Z')])
+    run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--session', f'{t}/a.jsonl', '--session', f'{t}/b.jsonl', '--out', out)
+    L = open(out).read().split('\n')
+    r = dict(zip(L[0].split('\t'), L[1].split('\t')))
+    assert r['hours'] == '1.51' and r['sessions'] == '2', r      # 09:00 to 10:30:30
+    assert r['waits_5min'] == '1', r
+
+
+@check
+def scorecard_out_flag_without_value_is_refused(t):
+    """close_state.py must refuse a bare --scorecard-out (exit 2) instead of writing the real default scorecard.
+    It is refused before any session file is read, so no profile or batch is needed."""
+    p = run('close_state.py', '--profile', f'{t}/none.json', '--state', 'xx', '--session', f'{t}/none.jsonl', '--scorecard-out', ok=False)
+    assert p.returncode == 2 and '--scorecard-out' in (p.stderr + p.stdout), (p.returncode, p.stderr)
+
+
 @check
 def next_step_self_test_passes(t):
     """next_step.py's positive control (a fake topic folder walks every stage; each stage file removed alone must be

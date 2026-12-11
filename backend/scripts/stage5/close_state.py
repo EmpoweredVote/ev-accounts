@@ -4,6 +4,7 @@ earlier misses the close-out (Missouri 1.4M weighted units, California 1.0M, Was
 
 usage: python3 -I scripts/stage5/close_state.py --profile <topic-profile.json> --state xx --session <main .jsonl>...
                                                 [--leg A|B] [--batch xx-01] [--out <dir>] [--projects <dir>]... [--force]
+                                                [--scorecard-out <tsv>]
 
 --profile  the topic's profile (see session_card.py). It gives the topic key and the stage5 folder; nothing here
            names a topic, a ladder side or a rung.
@@ -11,6 +12,9 @@ usage: python3 -I scripts/stage5/close_state.py --profile <topic-profile.json> -
 --leg      A = after set-up (usage only, written as usage-A.json); B (default) = after approval (everything).
 --batch    the written batch under <stage5>/write/, for the approval time and the held list.
 --out      default <stage5>/<xx>.
+
+Leg B then appends one row to the scorecard (scorecard.py; --scorecard-out overrides the file). A failed row is a
+warning and a non-zero exit AFTER the files below are written.
 
 It reads files only and writes four, all under --out or <stage5>:
   usage-<xx>.json (or usage-A.json)   stage5_usage.py's own output, plus each session and each wave folder apart
@@ -104,6 +108,8 @@ def m(n): return f'{n / 1e6:.2f}M'
 
 
 def main():
+    if '--scorecard-out' in sys.argv and not opt('--scorecard-out'):
+        print('--scorecard-out needs a file path; refusing rather than writing the default scorecard.', file=sys.stderr); return 2
     prof = load_profile(os.path.abspath(opt('--profile', required=True, usage=USAGE)))
     xx = opt('--state', required=True, usage=USAGE).lower()
     leg = (opt('--leg') or 'B').upper()
@@ -251,6 +257,16 @@ def main():
     open(sk, 'w').write('\n'.join(H))
     print(f'{topic} state:{xx} leg {leg}: {m(total)}, {k(total / people)} per person; main session {100 * main_u / total:.0f}%')
     print(f'wrote {usage_path}, {path}, {sk}' + (f', {effect_path}' if effect else ''))
+    # 6. the scorecard row, last, so a failure here never loses the files above (spec 2026-12-11 section 6.7). Placed and
+    # blank are not measured here: they stay empty.
+    if leg == 'B':
+        sc = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'scorecard.py'), 'add', '--topic', topic, '--stage', '5', '--unit', xx,
+                             '--in-scope', str(people), *[x for s in sessions for x in ('--session', s)],
+                             *(['--out', opt('--scorecard-out')] if opt('--scorecard-out') else [])], capture_output=True, text=True)
+        print((sc.stdout or '').strip())
+        if sc.returncode != 0:
+            print(f'WARNING: the scorecard row was NOT added (exit {sc.returncode}): {(sc.stderr or sc.stdout)[-400:].strip()}. The files above are written; fix it and run scorecard.py add by hand.', file=sys.stderr)
+            return 1
     return 0
 
 

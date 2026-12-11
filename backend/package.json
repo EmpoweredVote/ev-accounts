@@ -40,6 +40,7 @@
     "check:migrations": "node scripts/check-migration-numbers.mjs",
     "check:reservations": "node scripts/check-migration-reservations.mjs",
     "rulings": "tsx scripts/rulings/cli.ts",
+    "lessons": "tsx scripts/rulings/lessons.ts",
     "check:rulings": "tsx scripts/rulings/cli.ts check",
     "check:deletable": "node scripts/check-worktree-deletable.mjs",
     "install:hooks": "git -C .. config core.hooksPath .githooks",

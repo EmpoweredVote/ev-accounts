@@ -43,3 +43,5 @@ the next run. It is only useful if every session that changes any of that update
    revision or re-coding round, a topic started, parked or cut, a lens change, a local step, the next prompt), set
    `updated` to today, run `build-data.mjs`, and republish the page to its URL.
 2. The folder is local to one machine and is never committed. If it is not there, say so in one line and carry on.
+
+Last: the lessons step and the scorecard row (reference/lessons-and-scorecard.md)
