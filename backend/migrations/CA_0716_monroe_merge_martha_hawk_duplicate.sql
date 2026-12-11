@@ -43,7 +43,9 @@
 --     notes {CA_0182's duplicate note}.
 --
 -- No office_terms, race or race_candidates write. Operator decision (Chris Andrews, 2026-12-10): merge, keep the photo.
--- STATUS: NOT APPLIED. Dry run 2026-12-10: UPDATE 3 stances, DELETE 2 + UPDATE 1 images, UPDATE 1 person, INSERT 1 merge,
+-- STATUS: APPLIED to prod 2026-12-10 (operator approval: Chris Andrews), every gate passed. Read back: one Hawk
+--   row (Marty Hawk, alternate_names {Martha Hawk}, county headshot); check:duplicate-people and check:stance-sources OK.
+--   Dry run 2026-12-10: UPDATE 3 stances, DELETE 2 + UPDATE 1 images, UPDATE 1 person, INSERT 1 merge,
 --   DELETE 1 person; every gate passed; ROLLED BACK. Tamper controls (one change each, each fired its own gate):
 --   dup first name -> pre (a); seated row not the holder -> pre (b); a contact row on the dup -> pre (c), naming the table;
 --   kept image licence -> pre (c2); a stance pre-moved -> pre (d); old image types -> pre (e); dup not deleted -> post (1);

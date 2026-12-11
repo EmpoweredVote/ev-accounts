@@ -415,7 +415,8 @@ constitutional officers, and the board is the 21. Fixed in place. Same subtree r
 
 Also still unmapped but **out of scope and hiding nobody**: 4 Monroe County IN council districts
 (`18105-mcc-d1..d4`) with **0 active officeholders**. They now resolve cleanly if anyone is ever
-seated in them.
+seated in them. (2026-12-10: they were duplicates of the seated districts `1810500001..04`; `CA_0715`
+moved their races onto the seated offices and deleted them.)
 
 #### CITY_COUNCIL + SCHOOL_BOARD finished — 2026-07-28 (18 districts / 24 officials, all DC)
 

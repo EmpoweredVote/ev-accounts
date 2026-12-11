@@ -77,12 +77,18 @@
 --
 -- AFTER APPLYING (from backend/)
 --   1. Warm the overlap store (CC_0511):
---        npx tsx -e "const {warmGeoOverlapPairs}=await import('./src/lib/geoOverlapWarm.ts'); console.log(await warmGeoOverlapPairs())"
+--        npx tsx --env-file=.env -e "import('./src/lib/geoOverlapWarm.ts').then(m=>m.warmGeoOverlapPairs()).then(r=>{console.log(r);process.exit(0)})"
+--      (⚠ the top-level-await form in CC_0524's header fails under tsx -e: "Top-level await is currently not supported
+--      with the cjs output format", and it does not load .env.)
 --   2. node scripts/check-address-reachability.mjs --verbose  -> DEAD_GEOGRAPHY in|COUNTY gone; REMOVE that bucket
 --      from data/address-reachability-baseline.json (removed, not lowered) with a dated _comment line.
 --   3. Baseline 235 -> 231 in docs/agent-rules/occupancy.md and backend/migrations/CLAUDE.md.
 --
--- STATUS: NOT APPLIED. Dry run 2026-12-10: UPDATE 8 + 8, DELETE 4 + 4 + 4, every gate passed, unflagged 235 -> 231,
+-- STATUS: APPLIED to prod 2026-12-10 (operator approval: Chris Andrews): UPDATE 8 + 8, DELETE 4 + 4 + 4, every gate
+--   passed. Read back: 8 races on Council - District 1..4 (X0001), flags true; 0 '18105-mcc%' boundaries; drift
+--   251 / 16 / 235 -> 247 / 16 / 231. Overlap store warmed at geofence_version 37 (computed 53, failed 0).
+--   check:reachability DEAD_GEOGRAPHY 4 -> 0; check:incumbency drift 0.
+--   Dry run 2026-12-10: UPDATE 8 + 8, DELETE 4 + 4 + 4, every gate passed, unflagged 235 -> 231,
 --   geofence_version 36 -> 37, ROLLED BACK. Tamper controls (one change each, each fired its own gate, all rolled back):
 --   dup title -> pre (a); holder not the planned member -> pre (b); geometry tolerance 1e-15 -> pre (c);
 --   one flag pre-set true -> pre (d); boundaries not deleted -> post (1); one race moved to the at-large seat -> post (2);

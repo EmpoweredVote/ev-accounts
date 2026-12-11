@@ -38,7 +38,9 @@
 -- @incumbency-decision: no-effect — writes no office_terms row and no is_incumbent value. The post-verify still asserts
 --   all 11 rows agree with office_terms (reconcile-incumbency.mjs's expression).
 --
--- STATUS: NOT APPLIED. Dry run 2026-12-10 (before CA_0715): UPDATE 11 + 1, every gate passed, ROLLED BACK. Tamper controls (one
+-- STATUS: APPLIED to prod 2026-12-10 after CA_0715 and CA_0716 (operator approval: Chris Andrews): UPDATE 11 + 1,
+--   every gate passed; read back 11 rows with result and 'called'; check:incumbency drift 0.
+--   Dry run 2026-12-10 (before CA_0715): UPDATE 11 + 1, every gate passed, ROLLED BACK. Tamper controls (one
 --   change each, each fired its own gate): wrong politician id -> pre (a); an extra candidate in a race -> pre (b); one vote
 --   count mistyped in the plan -> post (1b) (post (1) alone missed it: it reads the plan it checks, so (1b) re-types the
 --   county figures); Henry also 'won' -> post (2); spelling update skipped -> post (3); a flag drifted -> post (4).
