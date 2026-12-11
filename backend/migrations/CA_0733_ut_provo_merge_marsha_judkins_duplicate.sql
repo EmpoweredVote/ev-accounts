@@ -46,7 +46,10 @@
 -- No write to the seated row, office_terms, races or votes. Scope: Judkins only. The other nine retired cohort-A rows
 -- of migration 1496 (Ogden, West Jordan, Salt Lake City, St. George, Layton, West Valley City, Orem, Sandy, Lehi) are
 -- left as they are.
--- STATUS: NOT APPLIED. Dry run 2026-12-11: DELETE 1 image, INSERT 1 merge, DELETE 1 person; every gate passed; ROLLED
+-- STATUS: APPLIED to prod 2026-12-11 (operator approval: Chris Andrews), every gate passed. Read back: one Marsha
+--   Judkins row (a6225b20…, active), merge recorded, her 5,668 votes unchanged; check:stance-sources and
+--   check:duplicate-people OK; drift 247 / 16 / 231 unflagged (baseline unchanged).
+--   Dry run 2026-12-11: DELETE 1 image, INSERT 1 merge, DELETE 1 person; every gate passed; ROLLED
 --   BACK; read back inside the run: one Marsha Judkins row (a6225b20…, active) with its one default portrait.
 --   Tamper controls (one change each, each fired its own gate; files in
 --   .planning/research/bill-history/followups/fu6-routes/judkins-controls/): duplicate first name -> pre (a); kept
