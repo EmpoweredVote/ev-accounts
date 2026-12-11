@@ -258,7 +258,7 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
 
   it('TX 88R (2003) and 89R (2160): the Senate Journal values CA_0725 set are what the job writes, and its 9 copies are refused', () => {
     const fix = all.filter((c) => (c.sessionId === 2003 || c.sessionId === 2160) && c.kind === 'member' && c.url.includes('journals.senate.texas.gov'));
-    expect(fix).toHaveLength(15);
+    expect(fix).toHaveLength(15 + 297); // CA_0725 15, CA_0730 297 (run 4 C1c sweep, the next test)
     const who = all.filter((c) => c.sessionId === 2160 && c.kind === 'wrong_person');
     expect(who.map((c) => [c.rollCallId, c.peopleId, c.officialPeopleId])).toEqual([[1574727, 25224, 26344], [1569017, 21679, 25224]]);
     const listed = copies.filter((d) => d.state === 'TX' && d.source === 'legiscan' && d.note.includes('run 4 C1b; CA_0725 deletes its stored rows'));
@@ -269,7 +269,7 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
       for (const c of fix.filter((x) => x.sessionId === sid)) expect(guard.memberVote(c.rollCallId, c.peopleId!, c.legiscanVote)).toBe(c.officialVote);
       for (const c of who.filter((x) => x.sessionId === sid)) expect(guard.memberVote(c.rollCallId, c.peopleId!, c.legiscanVote)).toBeNull();
       const tallies = all.filter((x) => x.sessionId === sid && x.kind === 'tally');
-      expect(tallies).toHaveLength(sid === 2003 ? 7 : 10);
+      expect(tallies).toHaveLength(sid === 2003 ? 7 + 234 : 10 + 324); // CA_0725, then CA_0730 + CA_0731 (run 4 C1c)
       for (const c of tallies) expect(guard.officialTally(c.rollCallId)).toEqual({ yea: c.officialYea, nay: c.officialNay });
       for (const d of listed.filter((x) => x.session === String(sid))) {
         expect(guard.knownBad({ roll_call_id: Number(d.copyId.slice(9)) }, 'X')).toBe('listed_copy');
@@ -277,6 +277,30 @@ describe('the real files: the job keeps what the clean-ups and corrections set',
       }
       expect(guard.tally.stale).toEqual([]);
     }
+  });
+
+  it('TX 88R (2003) and 89R (2160): the C1c sweep (CA_0729-CA_0731) — its 11 copies are refused, their kept roll calls are not, and the two 89R Hinojosas stay two people', () => {
+    const listed = copies.filter((d) => d.state === 'TX' && d.source === 'legiscan' && d.note.includes('run 4 C1c; CA migration deletes its stored rows'));
+    expect(listed.map((d) => d.copyId).sort()).toEqual(['legiscan-1294626', 'legiscan-1297189', 'legiscan-1297190', 'legiscan-1297359',
+      'legiscan-1336835', 'legiscan-1336836', 'legiscan-1533571', 'legiscan-1537232', 'legiscan-1557661', 'legiscan-1557662', 'legiscan-1572638']);
+    for (const sid of [2003, 2160]) {
+      const guard = new WeeklyGuard('TX', sid, all, copies);
+      for (const d of listed.filter((x) => x.session === String(sid))) {
+        expect(guard.knownBad({ roll_call_id: Number(d.copyId.slice(9)) }, 'X')).toBe('listed_copy');
+        expect(guard.knownBad({ roll_call_id: Number(d.keptId.slice(9)) }, 'X')).toBeNull();
+      }
+    }
+    // The three named roll calls: HB 19 1324636 and SB 1349 1557133 take the journal's values; SB 2015 1294626 is a copy.
+    const g88 = new WeeklyGuard('TX', 2003, all, copies), g89 = new WeeklyGuard('TX', 2160, all, copies);
+    expect(g88.officialTally(1324636)).toEqual({ yea: 11, nay: 19 });
+    expect(g89.officialTally(1557133)).toEqual({ yea: 11, nay: 20 });
+    expect(g89.memberVote(1557133, 25224, 'Nay')).toBe('Yea'); // Molly Cook (25224) voted for the amendment
+    // 89R prints "A. Hinojosa" (Adam, LegiScan 26345) and "J. Hinojosa" (Juan, 6014): keyed on the surname alone, one man's journal vote
+    // would be given to the other. SB 3 1522172 corrects both (journal: both nay on the amendment); SB 95 1545749 corrects Juan only.
+    const hin = (rc: number) => all.filter((c) => c.sessionId === 2160 && c.kind === 'member' && c.rollCallId === rc && (c.peopleId === 26345 || c.peopleId === 6014))
+      .map((c) => [c.peopleId, c.legiscanVote, c.officialVote]).sort();
+    expect(hin(1522172)).toEqual([[26345, 'Yea', 'Nay'], [6014, 'Yea', 'Nay']].sort());
+    expect(hin(1545749)).toEqual([[6014, 'Nay', 'Yea']]);
   });
 
   it('AK 34 (2171): the 93 listed copies are refused (92 run 1 + legiscan-1700381, CA_0713), and the 3 real repeats are not', () => {
