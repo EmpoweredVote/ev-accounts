@@ -48,7 +48,8 @@ describe('rulingsParts', () => {
     // RULINGS.md is generated: line 1 is exactly the build's banner (required), line 2 the page title.
     expect(lines[0]).toBe(GENERATED_BANNER);
     expect(lines[1]).toMatch(/^# Standing rulebook/);
-    // "the opening" part starts at line 1, so today it carries the banner line too (an HTML comment).
-    expect(slice(parts[0]).startsWith(`${GENERATED_BANNER}\n# Standing rulebook`)).toBe(true);
+    // The banner is for people editing the page, never for a coder: no part contains it.
+    for (const p of parts) expect(slice(p)).not.toContain(GENERATED_BANNER);
+    expect(slice(parts[0])).toMatch(/^# Standing rulebook/);
   });
 });

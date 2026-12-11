@@ -11,6 +11,8 @@
  * It throws when a section it needs is missing or renamed: a brief that pointed at nothing would look fine.
  */
 
+import { GENERATED_BANNER } from '../rulings/render.js';
+
 export interface RulingsPart { from: number; to: number; label: string }
 
 const NEEDED = ['Coding rulings', 'Stage 5 rulings', 'Topic-scoped readings'] as const;
@@ -30,7 +32,9 @@ export function rulingsParts(md: string, topicKey: string): RulingsPart[] {
   for (const t of NEEDED) find(t);
   if (!h2.length) throw new Error('RULINGS.md has no "## " sections');
 
-  const parts: RulingsPart[] = [{ from: 1, to: h2[0].line - 1, label: 'the opening' }];
+  // RULINGS.md is generated: its line 1 is the build's banner, which is for editors, never for a coder.
+  const first = lines[0] === GENERATED_BANNER ? 2 : 1;
+  const parts: RulingsPart[] = [{ from: first, to: h2[0].line - 1, label: 'the opening' }];
   for (const t of ['Coding rulings', 'Stage 5 rulings']) { const h = find(t); parts.push({ from: h.line, to: endOf(h.line), label: `"${t}"` }); }
 
   const ts = find('Topic-scoped readings'); const tsEnd = endOf(ts.line);
