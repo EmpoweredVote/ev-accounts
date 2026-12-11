@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GENERATED_BANNER } from '../rulings/render.js';
-import { rulingsParts, rulingsPartsText } from './stage5RulingsParts.js';
+import { BRIEF_SECTIONS, briefIncludesEntry, rulingsParts, rulingsPartsText } from './stage5RulingsParts.js';
 
 const rulingsPath = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'RULINGS.md');
 const real = readFileSync(rulingsPath, 'utf8');
@@ -27,6 +27,22 @@ describe('rulingsParts', () => {
 
   it('throws when a needed section is renamed (positive control)', () => {
     expect(() => rulingsParts(FIXTURE.replace('## Stage 5 rulings', '## Stage five rulings'), 'gun-policy')).toThrow(/Stage 5 rulings/);
+  });
+
+  it('briefIncludesEntry agrees with rulingsParts on every ### entry of the fixture', () => {
+    const fl = FIXTURE.split('\n');
+    const p = rulingsParts(FIXTURE, 'gun-policy');
+    let section = '';
+    let n = 0;
+    fl.forEach((l, i) => {
+      if (l.startsWith('## ')) section = l.slice(3).trim();
+      if (!l.startsWith('### ')) return;
+      n++;
+      const inPart = p.some((x) => i + 1 >= x.from && i + 1 <= x.to);
+      expect(briefIncludesEntry(section, l.slice(4).trim(), 'gun-policy'), l).toBe(inPart);
+    });
+    expect(n).toBe(5);
+    expect(BRIEF_SECTIONS).toEqual(['Coding rulings', 'Stage 5 rulings', 'Topic-scoped readings']);
   });
 
   it('says so when a topic has no topic-scoped reading', () => {

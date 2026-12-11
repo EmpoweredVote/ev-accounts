@@ -3,11 +3,13 @@
  *   npm run rulings -- build [--repo-root <dir>]   (also writes the role sheets)
  *   npm run rulings -- build --coder-sheet <stage5 dir> --topic <key> [--local-root <dir>] [--repo-only]
  *   npm run rulings -- find|propose|answer|activate|open   (see proposals.ts)
+ *   npm run rulings -- coder-diff <old coder-rulings.md> <new coder-rulings.md> [--bill-table <json>]…  (coder-diff.ts)
  *   npm run check:rulings -- [--repo-root <dir>] [--local-root <dir>]
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runCoderDiff } from './coder-diff.js';
 import { runFind } from './find.js';
 import { renderRulingsMd } from './render.js';
 import { runProposals } from './proposals.js';
@@ -114,8 +116,9 @@ function main(): void {
     if (cmd === 'check') process.exit(runCheck(rest));
     if (cmd === 'build') process.exit(runBuild(rest));
     if (cmd === 'find') process.exit(runFind(rest));
+    if (cmd === 'coder-diff') process.exit(runCoderDiff(rest));
     if (cmd && ['propose', 'answer', 'activate', 'open'].includes(cmd)) process.exit(runProposals(cmd, rest));
-    console.error('usage: rulings check|build|find|propose|answer|activate|open [--repo-root <dir>] [--local-root <dir>]');
+    console.error('usage: rulings check|build|find|coder-diff|propose|answer|activate|open [--repo-root <dir>] [--local-root <dir>]');
     process.exit(2);
   } catch (e) {
     console.error((e as Error).message);

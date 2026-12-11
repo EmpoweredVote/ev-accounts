@@ -8,11 +8,9 @@ order: 7
 scope:
   topics: all
 roles:
-  - coder
+  - desk
 names_instruments: false
 names_people: false
-coder_line: When a unit is large, the early check may run on a seeded random sample, with the seed and draw recorded before the draw. The rest of the unit is researched after the check passes.
-coder_line_hash: 0a6e7af4ac72823ac00ec35835bda2fac5d48d78dbdcdd50abd655fa8a97b5cc
 status: active
 ruled:
   date: 2026-10-22

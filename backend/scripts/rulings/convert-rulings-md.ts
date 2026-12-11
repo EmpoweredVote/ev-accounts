@@ -183,6 +183,29 @@ const SECTION_ROLES: Record<string, string[]> = {
   'local-rulings': ['coder'],
   'topic-scoped-readings': ['coder'],
 };
+/**
+ * Per-ruling role overrides (review of Task 6, fix round 1, 2026-12-11): rulings that govern the validator or the
+ * desk, not the coder, so they stay off coder sheets. A ruling with no coder role carries no coder_line.
+ */
+const ROLE_OVERRIDES: Record<string, string[]> = {
+  'coding.exposure': ['validator'],
+  'coding.exposure-gold-row': ['validator'],
+  'stage5.early-check-bar': ['desk'],
+  'stage5.early-check-sample': ['desk'],
+  'stage5.losers-research-stays': ['desk'],
+  'stage5.refresh-unchanged-value': ['desk'],
+  'stage5.own-words-hold': ['desk', 'validator'],
+  'stage5.shown-quotes-no-hold': ['desk', 'validator'],
+  'stage5.joint-seat': ['desk', 'validator'],
+  'stage5.position-summaries': ['desk'],
+};
+/** Rulings that apply to local bodies only (`scope.levels`): kept off state and federal coder sheets. */
+const LOCAL_ONLY_IDS = new Set([
+  'coding.small-body',
+  'coding.higher-law-duty',
+  'coding.gating',
+  ...Array.from({ length: 18 }, (_, i) => `local.lr${i + 1}`),
+]);
 /** Entries the page itself says are reversed: stored as replaced (spec §6.1), still rendered. id -> replaced_by. */
 const REPLACED_BY: Record<string, string> = {
   'gun-policy.r5-az-accessory-off-ban': 'gun-policy.revision-6-rung4',
@@ -248,7 +271,7 @@ export function convert(md: string, outDir: string): { id: string; title: string
     else if (!/Chris Andrews|runner/.test(block)) defaulted = true;
 
     const topic = TOPIC_KEYS.find((t) => e.section === 'topic-scoped-readings' && e.title.startsWith(t + ' '));
-    const roles = SECTION_ROLES[e.section];
+    const roles = ROLE_OVERRIDES[id] ?? SECTION_ROLES[e.section];
     const fm: Record<string, unknown> = {
       id,
       title: e.title,
@@ -256,7 +279,10 @@ export function convert(md: string, outDir: string): { id: string; title: string
       kind: SECTION_KIND[e.section],
       section: e.section,
       order: idx + 1,
-      scope: { topics: e.section === 'topic-scoped-readings' ? [topic ?? e.title.split(' ')[0]] : 'all' },
+      scope: {
+        topics: e.section === 'topic-scoped-readings' ? [topic ?? e.title.split(' ')[0]] : 'all',
+        ...(LOCAL_ONLY_IDS.has(id) ? { levels: ['local'] } : {}),
+      },
       roles,
       names_instruments: INSTRUMENT.test(e.body),
       names_people: false,

@@ -9,6 +9,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative, resolve, isAbsolute } from 'node:path';
+import { BRIEF_SECTIONS, briefIncludesEntry } from '../lib/stage5RulingsParts.js';
 import type { Role, Ruling } from './store.js';
 
 const SECTION_RANK = [
@@ -18,6 +19,7 @@ const SECTION_RANK = [
   'stage-5-rulings',
   'local-rulings',
   'topic-scoped-readings',
+  'stage5-topic-coder-rulings',
   'research-stances-rulings',
 ];
 const rank = (r: Ruling) => {
@@ -55,17 +57,34 @@ export function roleSheet(rulings: Ruling[], role: Role, opts: { full: boolean }
 
 const FEDERAL_ONLY = (r: Ruling) => !!r.scope.levels?.length && r.scope.levels.every((l) => l === 'federal');
 
+/** The store section id of a RULINGS.md `## ` title (the converter's ids are these slugs). */
+const sectionId = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** True when the coder brief already includes this ruling's RULINGS.md entry (stage5RulingsParts.ts). */
+const IN_BRIEF = (r: Ruling, topic: string) => {
+  const title = BRIEF_SECTIONS.find((t) => sectionId(t) === r.section);
+  return !!title && briefIncludesEntry(title, r.title, topic);
+};
+
+const NO_TOPIC_RULINGS =
+  'No ruling is scoped to this topic yet. The rulings for every topic are in RULINGS.md, in the parts your brief names.\n';
+
 const LOCAL_ONLY = (r: Ruling) => !!r.scope.levels?.length && r.scope.levels.every((l) => l === 'local');
 
 /**
  * The coder's sections in today's tag syntax. One line each: `- [<id>] <coder_line>`.
  * `standing` (the standing template, `templates/stage5-coder-rulings-standing.md`) goes first, verbatim.
- * Rulings whose levels are local only stay off these state and federal sheets.
+ * Only rulings scoped to THIS topic go on the sheet (size cap, controller ruling 2026-12-11): a coder reads the
+ * all-topic rulings in the RULINGS.md parts the brief names ("Coding rulings", "Stage 5 rulings";
+ * `lib/stage5RulingsParts.ts`, used by `stage5/coder-inputs.ts`). Rulings whose levels are local only stay off
+ * these state and federal sheets. A topic ruling whose RULINGS.md entry the brief already includes (a `<topic> — `
+ * entry under "Topic-scoped readings") stays off too, so a coder never reads it twice.
  */
 export function coderSheet(rulings: Ruling[], topic: string, standing = ''): string {
   const mine = rulings
     .filter((r) => r.status === 'active' && r.roles.includes('coder') && !LOCAL_ONLY(r))
-    .filter((r) => r.scope.topics === 'all' || r.scope.topics.includes(topic))
+    .filter((r) => r.scope.topics !== 'all' && r.scope.topics.includes(topic))
+    .filter((r) => !IN_BRIEF(r, topic)) // no double read: the brief already includes its RULINGS.md entry
     .sort(byPlace);
   const line = (r: Ruling) => {
     if (!r.coder_line?.trim()) throw new Error(`${r.path}: ruling "${r.id}" has the coder role but no coder_line`);
@@ -75,7 +94,7 @@ export function coderSheet(rulings: Ruling[], topic: string, standing = ''): str
   const all = mine.filter((r) => noStates(r) && !FEDERAL_ONLY(r));
   const federal = mine.filter((r) => noStates(r) && FEDERAL_ONLY(r));
   const states = [...new Set(mine.flatMap((r) => r.scope.states ?? []))].sort();
-  let out = standing + (standing && !standing.endsWith('\n\n') ? (standing.endsWith('\n') ? '\n' : '\n\n') : '') + `## Standing rulings (generated) {all}\n${all.map(line).join('')}\n`;
+  let out = standing + (standing && !standing.endsWith('\n\n') ? (standing.endsWith('\n') ? '\n' : '\n\n') : '') + `## Topic rulings (generated) {all}\n${all.length ? all.map(line).join('') : NO_TOPIC_RULINGS}\n`;
   if (federal.length) out += `## Rulings (generated) {federal}\n${federal.map(line).join('')}\n`;
   for (const xx of states) {
     const rs = mine.filter((r) => r.scope.states?.includes(xx));

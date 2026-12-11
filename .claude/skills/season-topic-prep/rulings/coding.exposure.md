@@ -8,11 +8,9 @@ order: 11
 scope:
   topics: all
 roles:
-  - coder
+  - validator
 names_instruments: true
 names_people: false
-coder_line: An instrument the live ladder or its annex names is exposed. Its items stay in the test set and are scored apart from T1 and T3.
-coder_line_hash: f62a2d3ba3efdfffd52bc46820ece4442c70d1580dbfb55601d481761e0cd218
 status: active
 ruled:
   date: 2026-10-20

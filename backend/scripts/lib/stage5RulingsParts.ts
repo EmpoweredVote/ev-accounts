@@ -15,7 +15,20 @@ import { GENERATED_BANNER } from '../rulings/render.js';
 
 export interface RulingsPart { from: number; to: number; label: string }
 
-const NEEDED = ['Coding rulings', 'Stage 5 rulings', 'Topic-scoped readings'] as const;
+/** The RULINGS.md `## ` sections a Stage 5 coder brief includes (the topic one only in part; see briefIncludesEntry). */
+export const BRIEF_SECTIONS = ['Coding rulings', 'Stage 5 rulings', 'Topic-scoped readings'] as const;
+const NEEDED = BRIEF_SECTIONS;
+
+/**
+ * Whether the brief includes a `### <entryTitle>` entry of the `## <sectionTitle>` section, for this topic.
+ * "Coding rulings" and "Stage 5 rulings" are read whole; in "Topic-scoped readings" only `<topic> — ` entries.
+ * The generated coder sheet uses this to leave off what a coder already reads here (sheets.ts).
+ */
+export function briefIncludesEntry(sectionTitle: string, entryTitle: string, topicKey: string): boolean {
+  if (sectionTitle === 'Coding rulings' || sectionTitle === 'Stage 5 rulings') return true;
+  if (sectionTitle === 'Topic-scoped readings') return entryTitle.startsWith(`${topicKey} — `);
+  return false;
+}
 
 export function rulingsParts(md: string, topicKey: string): RulingsPart[] {
   const lines = md.split('\n');
@@ -41,10 +54,8 @@ export function rulingsParts(md: string, topicKey: string): RulingsPart[] {
   const h3: number[] = [];
   for (let i = ts.line; i < tsEnd; i++) if (/^### /.test(lines[i])) h3.push(i + 1);
   parts.push({ from: ts.line, to: (h3[0] ?? tsEnd + 1) - 1, label: '"Topic-scoped readings" (its opening)' });
-  const esc = topicKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const mine = new RegExp(`^### ${esc} — `);
   h3.forEach((start, k) => {
-    if (!mine.test(lines[start - 1])) return;
+    if (!briefIncludesEntry('Topic-scoped readings', lines[start - 1].slice(4), topicKey)) return;
     const to = (h3[k + 1] ?? tsEnd + 1) - 1;
     parts.push({ from: start, to, label: `"${lines[start - 1].slice(4).trim()}"` });
   });

@@ -55,3 +55,177 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - **Date and source:** 2026-10-26, Chris Andrews (`voting-rights` revision 5, CA_0334, replacing revision 4).
 - **Scope:** every topic.
 
+### Shown quotes need no human hold (stage5.shown-quotes-no-hold)
+- **Ruling:** a person's own words shown to voters as "own words, not on the scale" go live without human review,
+  once the AI quote check confirms the passage is on its source page word for word, is the person's own words
+  (codebook V1), and is on the topic. A failed check keeps it off the page.
+- **Date and source:** 2026-10-22, Chris Andrews, Stage 5 ruling 2a (design §9).
+- **Scope:** every topic.
+
+### Own-words seats: the hold ends after a blind check (stage5.own-words-hold)
+- **Ruling:** a seat placed on own words alone keeps the `statement-evidence` human hold until a blind gold sample
+  of own-words seats on that topic agrees with the coder at the Stage 3 validation bar (≥ 95%). When it passes, the
+  hold is retired for that topic, and CLAUDE.md's "separate reliability stratum" rule is updated in the same PR.
+- **Date and source:** 2026-10-22, Chris Andrews, Stage 5 ruling 2b (design §9).
+- **Scope:** every topic, decided per topic.
+- **Retired for `voting-rights`** (2026-10-31, Chris Andrews: "Run 4 confirmation"): blind check run 4 agreed on
+  35 of 35 own-words seats; the pass mark (34 of 35) was set before the draw, with the setup unchanged from run 3.
+  Runs 2 (69%) and 3 (89.5%) failed; their misses led to setup fixes (bill texts named only in words, rulings given
+  without names) and ruling W3-R24, so run 4 confirms repeatability on the same seats rather than testing new ones.
+  Record: the local planning folder `s3-prep-voting-rights/stage5/blind-check/` (runs 2 to 4).
+- **Retired for `gun-policy`** (2026-11-04, Chris Andrews: "Approve"): blind check run 1 agreed on 24 of 24
+  own-words seats (every one in the codes: 20 written and pending review, 4 held or moved); the pass mark (23 of 24)
+  was set before the draw. Six blind Opus coders used the Stage 5 coder brief (revision 5) with their output sent
+  elsewhere. Two blind codes reached the same rung on a joint basis (a vote as support); agreement counts the rung.
+  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`. Other topics keep the hold.
+
+### A vote on the record carries a joint seat (stage5.joint-seat)
+- **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
+  or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
+  not take the `statement-evidence` hold. Only a seat on own words alone, or own words with a local record, keeps
+  the hold until the topic's blind check passes.
+- **Date and source:** 2026-10-23, Chris Andrews, Stage 5 Phase B review (`backend/scripts/lib/stage5Write.ts`
+  `planBatch`: `evidence_type = record` when any cited finding is a non-local record).
+- **Scope:** every topic.
+
+### The Stage 5 early-check bar (stage5.early-check-bar)
+- **Ruling:** the early check stops the run and asks whether to fix the rungs when "doesn't fit" is more than 1 in 5
+  of the people with any on-topic evidence, **or** any single theme from the theme pass holds more than 1 in 10 of
+  them. Doesn't-fit cases whose only record is a No vote (`nay-only`) or a gated vote (`gate`) are counted and
+  reported apart, and left out of both sides of both bars: no rung change can seat them.
+- **Date and source:** 2026-10-22, Chris Andrews, Stage 5 ruling 3 (design §6); the No-vote and gated cases ruled
+  apart the same day, after the `voting-rights` pilot (`.planning/research/s3-prep-voting-rights/stage5/`).
+- **Scope:** every topic.
+
+### The early check may run on a seeded sample (stage5.early-check-sample)
+- **Ruling:** when a unit is large, the early check may run on a seeded random sample of it (the seed and the draw
+  recorded before the draw). The rest of the unit is researched after the check passes; nothing found is wasted.
+- **Date and source:** 2026-10-22, Chris Andrews, `voting-rights` run: 300 of 1,452 federal people, plus every
+  state legislator in IN, NC and MA.
+- **Scope:** every topic.
+
+### A loser's written research stays (stage5.losers-research-stays)
+- **Ruling:** once a person's Stage 5 research is written to the draft season, it stays even if they lose their race:
+  their outcome rows, passages and review rows are never removed. Losing only takes a person out of the next round's
+  search and coding ("After the results", STAGE5.md). The record is kept in case they run for another office later.
+- **Date and source:** 2026-11-06, Chris Andrews, gun-policy North Carolina ("we aren't going to remove their rows,
+  even if they lose"), on batch `nc-01-close`: four legislators in races not yet called (Britt, Reeder, Blust,
+  Pickett) were written and approved before the results, on the runner's instruction
+  (`.planning/research/s3-prep-gun-policy/stage5/write/nc-01-close/PREVIEW.md`).
+- **Scope:** every topic.
+
+### A refresh of an unchanged value is not sent back to review (stage5.refresh-unchanged-value)
+- **Ruling:** when a re-code keeps a person's stance value but changes the reasoning, sources or evidence, the write
+  batch refreshes that row (`refresh` in `verify-stance-research.ts`) without a new review row. The batch's own yes
+  (PREVIEW.md, step 13) covers the new wording. The value is never written. The old reasoning, sources and evidence go
+  to `<batch>/refresh-undo-<batch>.jsonl` before any write. A row that holds a written position summary
+  (`summary_sha256` set, Stage 7b) and a pair with a pending review row are left alone.
+- **Date and source:** 2026-12-01, Chris Andrews ("we should allow rewrites of evidence or summaries even if the
+  stance itself did not change"; option A chosen over B, a `reasoning-refresh` review row), after the gun-policy
+  re-code of 13 stale codes (`.planning/research/s3-prep-gun-policy/stage5/recode-stale-2026-12-01.md`). Built in
+  PR #1698; first used on batch `mn-03-stale`.
+- **Scope:** every topic.
+
+### Position summaries (three rulings, all topics) (stage5.position-summaries)
+- **Ruling 1, our own words with numbered citations:** everyone with saved evidence on a topic gets a short summary
+  written in our own words, as part of the placement process: "everyone should get a summary as part of our placement
+  process". Every sentence ends in numbered citations, and the tool builds the reference list from the findings' own
+  URLs. A summary needs a passing check on its exact text (sha256) before it is written.
+- **Ruling 2, no direction marker, no compass effect:** no label, badge or half-filled spoke shows a direction; the
+  summary's words carry it: "We haven't built a way to show a direction and I don't think we want to right now."
+  A person with no rung keeps an empty spoke, and a summary never counts in a voter's match.
+- **Ruling 3, a second opinion until the runner retires it:** no blind check and no human review ("No time to do a
+  blind check"). Instead every summary the Claude check passes is also checked by one GPT and one Gemini model
+  through OpenCode, and any failed sentence holds the summary. The runner retires the second opinion: "Just until we
+  feel confident with the level of quality and accuracy we're getting." The batch's agreement rate is how the runner
+  judges that.
+  - **Amended 2026-12-01:** the GPT and Gemini checks are replaced by a second Claude check. The runner: "do two
+    claude checks instead". Every summary needs two independent Claude checks on its exact text, both passing; any
+    failed sentence still holds it. The batch prints how often the two Claude checks agree.
+- **Ruling 4, one sentence is enough:** a summary is one to five sentences (the lint floor was two). The runner said
+  one piece of evidence is often enough, so a person with one supported finding gets a one-sentence summary rather
+  than none.
+- **Ruling 5, a summary of the person, not a list of bills:** after reading the first 20 samples the runner said each
+  sentence "feels like a summary sentence of a single bill. And it should feel like a summary of the person's stance
+  on that topic." So a summary opens, when the findings support one, with a line in **plain direction** (the
+  runner's choice over naming the compass position, which would put rung wording back in): no marker, resting on
+  every finding the summary cites. Acts follow grouped by what they do, each part with its own markers ("he voted to
+  end the license requirement [1, 2] and to honor more licenses [3]"). Bill numbers stay out of the text and live in
+  the references. A vote is described as a vote, never as a law, unless a finding shows the bill became law.
+- **Date and source:** 2026-11-22, Chris Andrews
+  (`docs/superpowers/specs/2026-11-22-position-summaries-and-local-officials-design.md` §2, §5, §6; ruling 5 in
+  conversation after sample batch `sample-01`).
+- **Scope:** every topic; gun-policy is first. The recipe is STAGE5.md section 7b.
+- **Contrast:** the Stage 5 coder and its blind check are unchanged; a summary describes, it never seats.
+- **Ruling 6, the opening line says which way they lean, or that the record is mixed:** after sample batch
+  `sample-02` (19 of 36 passed; 4 of Claude's 9 fails were opening lines that overstated the record) the runner
+  asked that a citizen could "understand quickly how that person would feel about gun policy based on the evidence
+  that we have". So every summary of two or more sentences opens with that line (the lint now refuses one without
+  it). It names a lean only when the findings that show a position point that way, never counting a gated vote; a
+  record that runs both ways is called mixed, with both sides named. A summary does not explain why someone has no
+  compass position ("I think that will probably get more confusing"). On bills: "voted for a bill to raise
+  penalties" is right whether or not it became law, and needs no note that it did not; only "which raised penalties"
+  claims a law. Each bill is described exactly as its finding's title and text show.
+- **Date and source:** 2026-11-22, Chris Andrews, in conversation after `sample-02`.
+- **Amended the same day after `sample-03`** (Claude passed 20 of 36; 8 of its fails came from two rules written
+  too strictly): (a) a doesnt-fit person is not always mixed; whether a record is mixed depends on its findings, not
+  the seat. (b) The opening line may sum up in general words ("if it's still accurate that he did vote to loosen
+  limits on guns in both chambers, then we should keep that line"); a finding that shows no direction does not block
+  it. (c) A bill is never described only by its subject ("We should never say relating to firearms without giving a
+  little bit more detail"): say what it does from its text, or leave it out. The writer and checker now see each
+  cited bill's stored text, capped, as the coder did. (d) Of a bill with several parts, name the parts about guns;
+  the background check system (NICS) counts.
+- **Ruling 7, a short bill description may leave things out, if what it says is true:** after `sample-04` (Claude
+  passed 21 of 36), 4 fails were descriptions that were true but left out exceptions or other groups the bill also
+  covers ("a background check before any firearm sale", when the bill exempts sales to buy-back programs). The runner
+  chose "Yes, if still true". A description still fails when it says something the text does not, adds a condition,
+  or narrows whom the bill covers in a way that changes its meaning ("government lists" for a bill that bars lists
+  kept by anyone).
+- **Date and source:** 2026-11-22, Chris Andrews, in conversation after `sample-04`.
+- **Ruling 8, readings settled from two answer keys:** the checker gave different verdicts on the same text, so the
+  runner was shown every disputed claim with its finding and bill text, twice: 21 claims from `sample-04` and 11 kinds
+  of fail from a Nevada trial. Claude proposed a reading for each and the runner accepted them ("Labels are fine";
+  "Readings are fine"). The ones that change how a rule is read:
+  - **A gated vote beside a sponsorship.** "Co-sponsored and voted for a bill to …" is fine when the vote is gated and
+    the sponsorship of the same bill is cited with it: the sponsorship shows the position. A gated vote cited alone is
+    still never described by the bill's gun part.
+  - **"Sponsored" and "voted" are claims.** "Co-sponsored and voted for bills to …" says both of every bill that
+    follows; a bill with only one of the two findings makes it a fail. The lint now refuses the clear cases.
+  - **A technical limit on the kind of gun may be left out.** "Semiautomatic rifles" for a bill on semiautomatic
+    centerfire rifles, or a rifle described without its caliber limit, is a detail left out under Ruling 7. Who the
+    bill covers, what it does, and when or where it applies must still match.
+  - **A plain name is not a new fact.** "Concealed-carry permit" for "a permit" under the concealed firearm permit
+    section is the everyday name of the same thing.
+  - **A claim the evidence does not show is held, even when it is probably true.** The checker uses no outside
+    knowledge. The evidence for what a bill does is its stored excerpt and the bill reading's subject lines
+    (`subjects.json`), which writer and checker both see; where they differ, the excerpt decides.
+  - **Still real errors:** a condition the bill does not have ("during an emergency" when the text adds "or at any
+    other time"); a different act ("funding their own" for "accepting a grant"); a bill said to set standards it
+    only requires others to meet; a qualifier dropped from a person's own words; an added word of size or degree
+    ("large").
+  - **Amended 2026-12-01 (voting rights, Utah answer key): a requirement stated bigger than the text is a real error.**
+    "Requires ID numbers on mail ballot envelopes" for a bill that asks for "the last four digits" of an ID is a fail:
+    how much a voter must give is part of what the bill does. Runner: "Yes, an error". Say "the last four digits of
+    an ID number". Leaving out an alternative (a photocopy for a voter with no state ID) is still fine under Ruling 7.
+  - **Amended 2026-12-01: what a bill does needs the bill text.** A bill described only from a finding's note, with no
+    bill text stored, is a real error, even when the note is probably right. Runner: "No, needs bill text". Cite a
+    bill whose text is stored, or say only how the person voted or what they said.
+  - **Amended 2026-12-01 (gun policy, Oregon batch `or-01`): explaining a legal term the text does not define is a
+    real error.** OR HB 2005 (2023) bans an "undetectable firearm"; "a bill to ban guns that metal detectors cannot
+    find" adds a definition the stored text does not show. The checks split on it (10 disagreements and 3 fails of
+    78), and 24 of 78 drafts used the phrase, because the writer template gave it as its example. Runner: "Error,
+    rewrite 12". Say "undetectable guns". The writer template's example and rule now say so. This is not the
+    plain-name reading: a plain name says the same thing in everyday words; an explanation adds what the thing is.
+- **Date and source:** 2026-11-22, Chris Andrews, in conversation, on the answer keys in
+  `.planning/research/s3-prep-gun-policy/stage5/summaries/consistency-test/key/` and `…/trial-nv/key.html`.
+- **Ruling 9, a doesn't-fit summary gets its own blank rows:** the summary design assumed Stage 5 gives every
+  `doesnt-fit` person a `value = 0` answer and a `politician_context` row. It does not: in Season 3 gun-policy, 72 of
+  828 had them on 2026-12-01 (each made when a review row for a person with an older answer was approved); 756 had
+  neither, so their checked summaries had nowhere to go. The summary write now creates both rows for such a person,
+  with the summary and its `summary_sha256`, when the database records the same `doesnt-fit` outcome for the season
+  and the person has no answer for the topic in any season. A person with an older answer still goes through the
+  review queue, and a seated person with no row is still refused: a summary never creates a seat. Runner: "Yes, plan
+  that fix".
+- **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
+  passed summaries were refused for having no context row.
+

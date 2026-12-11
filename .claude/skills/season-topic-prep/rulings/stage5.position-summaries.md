@@ -8,11 +8,9 @@ order: 18
 scope:
   topics: all
 roles:
-  - coder
+  - desk
 names_instruments: true
 names_people: false
-coder_line: A position summary is a short text in our own words, with numbered citations, for everyone with saved evidence on the topic. It shows no direction marker and has no compass effect. Every sentence needs a passing check on its exact text (two independent Claude checks). It is one to five sentences, opens with a plain line on which way the person leans or that the record is mixed, and describes bills only as their stored text shows. It never seats anyone.
-coder_line_hash: ae9caaee6f00ae518d42ed8387a081edecc91077afde2bd9cef2d7d3ced142cb
 status: active
 ruled:
   date: 2026-11-22

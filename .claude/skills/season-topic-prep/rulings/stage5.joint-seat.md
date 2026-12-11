@@ -8,11 +8,10 @@ order: 5
 scope:
   topics: all
 roles:
-  - coder
+  - desk
+  - validator
 names_instruments: false
 names_people: false
-coder_line: A seat on own words together with a legislative record (a vote, sponsorship or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does not take the `statement-evidence` hold. Own words alone, or with a local record, keep the hold.
-coder_line_hash: bb13cc7e1c7ed2d35c8172b4049e42e33b64383b1b4f19fb9d9622d8426f8cc3
 status: active
 ruled:
   date: 2026-10-23
