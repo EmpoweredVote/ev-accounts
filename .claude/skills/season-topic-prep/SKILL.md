@@ -88,7 +88,7 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 | 0 census, with a gate pre-screen | [reference/stage0-census.md](reference/stage0-census.md) | each ruling the census raises |
 | 1 frozen test set; 2 blind drafts | [reference/stage1-2-test-set-and-drafts.md](reference/stage1-2-test-set-and-drafts.md) | judgment calls; each open question |
 | 3 seatability test and adversarial check | [reference/stage3-seatability.md](reference/stage3-seatability.md) | each ruling and dispute |
-| End of every stage: Monday step, then tracker step | [reference/monday-and-tracker.md](reference/monday-and-tracker.md) | — |
+| End of every stage: Monday step, then tracker step. Last: the lessons step and the scorecard row | [reference/monday-and-tracker.md](reference/monday-and-tracker.md), [reference/lessons-and-scorecard.md](reference/lessons-and-scorecard.md) | — |
 
 ## Local topics (city councils and mayors)
 

@@ -143,6 +143,8 @@ drafts with the script in the file; run `audit-quotes` (`scripts.audit --race <r
 --include-drafts`) inline; promote Read & Rank picks only once the audit is clean, through the
 leak-check script; then report with the 4g template.
 
+**Every run ends here, after STEP 4 and whether or not shadow coding runs.** Last: the lessons step and the scorecard row (`../season-topic-prep/reference/lessons-and-scorecard.md`)
+
 ## Shadow coding (P1) — only when asked → Read `reference/shadow-coding.md`
 
 Runs after the normal pipeline for the same politician. Measures; publishes nothing. `--apply` only

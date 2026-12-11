@@ -15,3 +15,5 @@ You finish a written state: late bills, held people, and the batch that writes t
    `STOP write <that batch>/PREVIEW.md`. Nothing to write: end `DONE {{JOB}}`.
 4. When started again after the desk's write: commit by pathspec, write `{{DESK}}/HANDOVER-{{JOB}}.md` (who was
    written, who stays held and why), end `DONE {{JOB}}`.
+
+Last: the lessons step and the scorecard row (reference/lessons-and-scorecard.md)
