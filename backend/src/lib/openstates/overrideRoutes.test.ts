@@ -9,6 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { planOpenStatesImport, type PlanOptions } from './billHistory.js';
+import { nameOverridesStateSha256 } from './legislatureHistory.js';
 import { parseCrosswalk } from './crosswalk.js';
 import { peopleSeatedInSession, readOverrideRoutes, routesToUnseated, type OverrideRoutes } from './overrideRoutes.js';
 
@@ -176,6 +177,32 @@ describe('readOverrideRoutes', () => {
     const s = setup();
     s.write({});
     fs.appendFileSync(s.overrides, ' ');
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/name_overrides\.json/);
+  });
+
+  // A file that also names its state's fingerprint (name_overrides_state_sha256) goes stale only when THAT state's
+  // entries change: an entry added for another state (MS Barnett, fu5) staled every routes file before fu6.
+  const withState = (s: ReturnType<typeof setup>) =>
+    s.write({ name_overrides_state_sha256: nameOverridesStateSha256(s.overrides, 'WA') });
+
+  it('reads a file with a state fingerprint after another state\'s entry and a note are added', () => {
+    const s = setup();
+    withState(s);
+    fs.writeFileSync(s.overrides, '{"WA:2019-2020:H:Alpha": "ocd-person/D", "MS:20171E:L:Barnett": "ocd-person/B", "_MS_note": "x"}');
+    expect(readOverrideRoutes(s.file, 'WA', s.extract, s.overrides).votes.p4.to).toBe('ocd-person/D');
+  });
+
+  it('refuses a file with a state fingerprint after an entry of its own state changes', () => {
+    const s = setup();
+    withState(s);
+    fs.writeFileSync(s.overrides, '{"WA:2019-2020:H:Alpha": "ocd-person/D", "WA:2019-2020:H:Beta": "ocd-person/E"}');
+    expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/WA entries of name_overrides\.json/);
+  });
+
+  it('refuses a file without a state fingerprint after another state\'s entry is added (older files: whole-file bytes)', () => {
+    const s = setup();
+    s.write({});
+    fs.writeFileSync(s.overrides, '{"WA:2019-2020:H:Alpha": "ocd-person/D", "MS:20171E:L:Barnett": "ocd-person/B"}');
     expect(() => readOverrideRoutes(s.file, 'WA', s.extract, s.overrides)).toThrow(/name_overrides\.json/);
   });
 
