@@ -1125,6 +1125,7 @@ describe('planOpenStatesImport: a member vote tied to the right name in the wron
       'MS 20261E lower eaa39996>f8b65fd8',
       'MS 20261E lower 5f65f3a3>c730cb69',
       'KS 2021S1 upper d0726d0a>43caafd7',
+      'MS 20171E upper 9b8df60b>fcb35ef2', // fu5: the one Legislature "Barnett" label, routed to Shane; Senate rows are Juan's
     ]);
     const H = 'state\tsession\tchamber\tfrom_person\tto_person\tevidence\tchecked\tnote';
     const a = 'ocd-person/12d661c2-2391-4504-973d-e905022d3134', b = 'ocd-person/3484e323-b1a2-4c41-ad9f-8153445f8cd4';
