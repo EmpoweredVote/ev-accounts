@@ -76,7 +76,7 @@ import { readOverrideRoutes, type OverrideRoutes } from '../../src/lib/openstate
 import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
 import { loadCopies } from '../../src/lib/openstates/rollCallCopies.js';
 import { flagValue } from '../../src/lib/openstates/cliArgs.js';
-import { onlyPeopleDiffs, snapshotSession, type SessionSnapshot } from '../../src/lib/openstates/onlyPeopleReadback.js';
+import { expectedPerPerson, onlyPeopleDiffs, snapshotSession, type SessionSnapshot } from '../../src/lib/openstates/onlyPeopleReadback.js';
 import { dropVotesLegiScanHolds, legiScanHoldsKey, narrowPlanToPeople, NEAR_DAYS } from '../../src/lib/openstates/onlyPeoplePlan.js';
 
 const argv = process.argv.slice(2);
@@ -261,8 +261,7 @@ async function applyPlans(): Promise<boolean> {
       written = w;
       if (named) {
         after = await snapshotSession((sql, params) => client.query(sql, params), w.sessionId, named);
-        const per: Record<string, number> = Object.fromEntries(named.map((id) => [id, 0]));
-        for (const v of p.votes) per[v.politicianId] = (per[v.politicianId] ?? 0) + 1;
+        const per = expectedPerPerson(named, p.votes, before!, noVotes);
         const diffs = onlyPeopleDiffs(before!, after, { planBills: p.counts.bills, perPerson: per, cosponsorsInserted: w.cosponsorsInserted, cosponsorsDropped: w.cosponsorsDroppedAsSponsor });
         console.log(`  --only-people check before COMMIT (onlyPeopleReadback.ts): ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'only the named people\'s rows changed'}`);
         if (diffs.length) throw new Error('--only-people check failed');

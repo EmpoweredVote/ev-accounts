@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { onlyPeopleDiffs, type SessionSnapshot } from './onlyPeopleReadback.js';
+import { expectedPerPerson, onlyPeopleDiffs, type SessionSnapshot } from './onlyPeopleReadback.js';
 
 const A = 'aaaaaaaa-0000-0000-0000-000000000000';
 const B = 'bbbbbbbb-0000-0000-0000-000000000000';
@@ -37,5 +37,18 @@ describe('onlyPeopleDiffs (--only-people on a session holding rows of another so
   });
   it('fails when cosponsor links change by more than the writer reports', () => {
     expect(onlyPeopleDiffs(before, { ...good, cosponsors: 299 }, want).join(' ')).toMatch(/cosponsor links 300 → 299/);
+  });
+});
+
+describe('expectedPerPerson (the named people\'s Open States votes after the write)', () => {
+  const stored: SessionSnapshot = { ...before, votesOpenstates: 5000, perPerson: { [A]: 1137 } };
+  it('is the plan\'s votes per person when the run writes votes', () => {
+    expect(expectedPerPerson([A, B], [{ politicianId: A }, { politicianId: A }], stored, false)).toEqual({ [A]: 2, [B]: 0 });
+  });
+  it('with --no-votes is what the session already stores: the run writes none (MI leads, follow-ups run 3)', () => {
+    expect(expectedPerPerson([A, B], [], stored, true)).toEqual({ [A]: 1137, [B]: 0 });
+    // and the read-back then passes a sponsor-only fill of a person with stored votes
+    const after: SessionSnapshot = { ...stored, sponsors: 81, namedSponsored: 1, cosponsors: 299 };
+    expect(onlyPeopleDiffs(stored, after, { planBills: 100, perPerson: expectedPerPerson([A, B], [], stored, true), cosponsorsInserted: 0, cosponsorsDropped: 1 })).toEqual([]);
   });
 });
