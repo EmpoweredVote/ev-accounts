@@ -1,7 +1,6 @@
-# TEMPORARY (PR #2195, 2026-12-12): does tesseract.js OCR give the same text on ARM as on x86, and on Node 26?
-# Probe 2: the three meetings Chris's Mac read differently (2025-01-14, 2025-10-28, 2025-11-18), downloaded from the
-# county site and read end to end by the stand-in run, once with the forced build and once with OCR_CORE_BUILD
-# switched back to relaxed SIMD (one change). Prints each summary. Removed once read.
+# TEMPORARY (PR #2195, 2026-12-12): the full Monroe County stand-in run on x86 and on ARM Linux, both on Node 22
+# (backend/.node-version). Probe 2 showed ARM reads 2025-01-14 differently even on Node 22; this makes the expected
+# summary for each architecture, so a dry run on Chris's Apple Silicon Mac can be compared exactly. Removed once read.
 name: ocr probe (temporary)
 on:
   push:
@@ -16,9 +15,8 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, ubuntu-24.04-arm]
-        node: ['22', '26']
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 40
+    timeout-minutes: 90
     defaults:
       run:
         working-directory: backend
@@ -26,17 +24,19 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: ${{ matrix.node }}
+          node-version: '22'
           cache: npm
           cache-dependency-path: backend/package-lock.json
       - run: npm ci
-      - name: three meetings, forced build
+      - name: full listing, twice, re-reading scans
         run: |
-          npx tsx scripts/local-record/county-standin-run.ts --dates 2025-01-14,2025-10-28,2025-11-18 --now 2026-12-11 --summary /tmp/forced.json 2>&1 | grep -v -E "Image too small|Line cannot"
-          node -e "for (const m of require('/tmp/forced.json').meetings) console.log('FORCED', m.date, m.ocrCore, m.rollCallsFound, m.written, m.votes, m.ocrTextSha256, JSON.stringify(m.refusalReasons))"
-      - name: three meetings, relaxed SIMD (one-change tamper)
-        run: |
-          sed -i.bak "s/export const OCR_CORE_BUILD: CoreBuild = 'simd-lstm';/export const OCR_CORE_BUILD: CoreBuild = 'relaxedsimd-lstm';/" src/lib/localRecord/monroeCounty/ocr.ts
-          grep -c "OCR_CORE_BUILD: CoreBuild = 'relaxedsimd-lstm';" src/lib/localRecord/monroeCounty/ocr.ts
-          npx tsx scripts/local-record/county-standin-run.ts --dates 2025-01-14,2025-10-28,2025-11-18 --now 2026-12-11 --summary /tmp/relaxed.json 2>&1 | grep -v -E "Image too small|Line cannot"
-          node -e "for (const m of require('/tmp/relaxed.json').meetings) console.log('RELAXED', m.date, m.ocrCore, m.rollCallsFound, m.written, m.votes, m.ocrTextSha256, JSON.stringify(m.refusalReasons))"
+          node -e "console.log(process.version, process.arch, require('os').cpus()[0].model)"
+          npx tsx scripts/local-record/county-standin-run.ts --all --now 2026-12-11 --twice --reread-scans --summary /tmp/summary.json --out /tmp/out.json 2>&1 | grep -v -E "Image too small|Line cannot"
+          node -e "const s=require('/tmp/summary.json'); console.log(JSON.stringify(s.totals)); for (const m of s.meetings) console.log(m.date, m.source, m.status, m.rollCallsFound, m.written, m.votes, m.ocrTextSha256 ?? '', JSON.stringify(m.refusalReasons))"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: summary-${{ matrix.os }}
+          path: |
+            /tmp/summary.json
+            /tmp/out.json
