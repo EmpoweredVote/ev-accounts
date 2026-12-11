@@ -1,6 +1,7 @@
 -- CA_0713_ak_34_delete_legiscan_copy_hb263.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 3,
 -- worker B4a).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=36) under Chris's yes of 2026-12-10.
 --
 -- =============================================================================
 -- CA_0713: AK 34th (2025-26, LegiScan 2171) — delete the 36 stored LegiScan member votes of copy roll call legiscan-1700381 (HB 263)
