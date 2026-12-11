@@ -4,8 +4,12 @@
 # rows (needs=leads: at least one lead sponsor of it; needs=routes: at least one vote, sponsorship or lead row of it).
 # A deliberate run without it: --without-required-routes "<written reason>" (20 characters or more).
 # Add a row in the same PR as any load or fill that writes a session with a routes file.
-# routes_file: the reviewed file the session was last written with, from ~/Documents/GitHub. A file written before the
-# current name_overrides.json is refused as stale by readOverrideRoutes: rebuild it with convert.py --override-routes.
+# routes_file: the reviewed file the session was last written with, from ~/Documents/GitHub. readOverrideRoutes refuses
+# a stale file: one with name_overrides_state_sha256 (convert.py from fu6, 2026-12-11) when ITS state's entries of
+# name_overrides.json changed; an older file when any byte of name_overrides.json changed.
+# 🔴 Same PR rule: a change to a state's name_overrides.json entries rebuilds that state's routes file
+# (convert.py <extract> --override-routes <new file>, same --sessions scope as the old one), shows its maps differ from
+# the old file only by those entries' rows, and repoints that state's rows here, in the same PR. Other states stay current.
 # Rows marked "census fu4-t1": each state's newest routes file, per session, counted (a) routed sponsorships that are
 # their bill's one primary person row and whose bill holds a stored sponsor today (read back by external_id), and
 # (b) routed votes the dump ties to another person. Sessions with only label-routed votes (no person id) are not listed:

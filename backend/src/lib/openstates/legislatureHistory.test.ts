@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
-  acceptLabel, committeeNotFloor, parseSettled, planLegislatureSession, readSupplementAndLabels, sha256File,
+  acceptLabel, committeeNotFloor, nameOverridesStateSha256, parseSettled, planLegislatureSession, readSupplementAndLabels, sha256File,
   type HolderVote, type LabelRow, type LabelsFile, type LegislaturePlanInput, type Supplement,
 } from './legislatureHistory.js';
 import { writeLegislatureVotes } from './billHistoryWrite.js';
@@ -308,6 +308,49 @@ describe('readSupplementAndLabels', () => {
     expect(() => readSupplementAndLabels(sup, lab, ovr)).toThrow(/name_overrides.json bytes \(stale\)/);
     fs.writeFileSync(lab, JSON.stringify({ ...good, name_overrides_sha256: sha256File(ovr), supplement_sha256: 'other' }));
     expect(() => readSupplementAndLabels(sup, lab, ovr)).toThrow(/other supplement bytes \(stale\)/);
+  });
+
+  it('with a state fingerprint, goes stale only when that state\'s entries change', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'leg-'));
+    const sup = path.join(dir, '190th.json'), lab = path.join(dir, '190th.labels.json'), ovr = path.join(dir, 'name_overrides.json');
+    fs.writeFileSync(sup, JSON.stringify(input().supplement));
+    fs.writeFileSync(ovr, '{"MA:190th:H:X": "ocd-person/1"}');
+    const state = input().labels.state;
+    expect(state).toBe('MA');
+    fs.writeFileSync(lab, JSON.stringify({ ...input().labels, supplement_sha256: sha256File(sup), name_overrides_sha256: sha256File(ovr),
+      name_overrides_state_sha256: nameOverridesStateSha256(ovr, state) }));
+    fs.writeFileSync(ovr, '{"MA:190th:H:X": "ocd-person/1", "MS:20171E:L:Barnett": "ocd-person/B", "_note": "x"}');
+    expect(readSupplementAndLabels(sup, lab, ovr).labels.labels).toHaveLength(3);
+    fs.writeFileSync(ovr, '{"MA:190th:H:X": "ocd-person/2"}');
+    expect(() => readSupplementAndLabels(sup, lab, ovr)).toThrow(/MA entries of name_overrides\.json/);
+  });
+});
+
+describe('nameOverridesStateSha256', () => {
+  const file = (body: string) => {
+    const f = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'ovr-')), 'name_overrides.json');
+    fs.writeFileSync(f, body);
+    return f;
+  };
+
+  // Pinned from convert.py's own computation (python3: json.dumps(sorted pairs, separators=(",", ":"),
+  // ensure_ascii=False), UTF-8, sha256), so the Python writer and this reader cannot drift apart unseen.
+  it('matches the value convert.py computes, keys in any order, other states and notes left out', () => {
+    expect(nameOverridesStateSha256(file('{"_note":"x","WA:2019-2020:H:Muñoz":"ocd-person/D","WA:2019-2020:H:Alpha":"ocd-person/A","OR:2019:H:Beta":"ocd-person/B"}'), 'WA'))
+      .toBe('170c655803ce6db0f1379e11a65cc73e77b1ae3d3839155ffba64007b3185d48');
+    expect(nameOverridesStateSha256(file('{"WA:2019-2020:H:Alpha": "ocd-person/A",\n "WA:2019-2020:H:Muñoz": "ocd-person/D"}'), 'WA'))
+      .toBe('170c655803ce6db0f1379e11a65cc73e77b1ae3d3839155ffba64007b3185d48');
+  });
+
+  it('changes with any entry of the state, and not with a prefix that only looks alike', () => {
+    const base = nameOverridesStateSha256(file('{"WA:1:H:A":"p1"}'), 'WA');
+    expect(nameOverridesStateSha256(file('{"WA:1:H:A":"p2"}'), 'WA')).not.toBe(base);
+    expect(nameOverridesStateSha256(file('{"WA:1:H:A":"p1","WA:1:person:p9":"p1"}'), 'WA')).not.toBe(base);
+    expect(nameOverridesStateSha256(file('{"WA:1:H:A":"p1","WAX:1:H:A":"p3","wa:1:H:A":"p4"}'), 'WA')).toBe(base);
+  });
+
+  it('is null when there is no name_overrides.json', () => {
+    expect(nameOverridesStateSha256('/nonexistent/name_overrides.json', 'WA')).toBeNull();
   });
 });
 
