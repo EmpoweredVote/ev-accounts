@@ -51,15 +51,27 @@ export function checkRollCall(
     seen.add(r.member.fullName);
   }
 
-  // 2. Tally: per-member counts equal the printed tally.
+  // 2. Tally: per-member counts equal the printed tally, the Passes included when the line prints a fourth number.
   const count = (side: CountyVote) => rc.votes.filter((v) => v.vote === side).length;
-  const counted = { yes: count('yes'), no: count('no'), abstain: count('abstain') };
-  const { tally } = rc.result;
-  if (counted.yes !== tally.yes || counted.no !== tally.no || counted.abstain !== tally.abstain) {
+  const counted = { yes: count('yes'), no: count('no'), abstain: count('abstain'), pass: count('pass') };
+  const { tally, passCount } = rc.result;
+  if (
+    counted.yes !== tally.yes || counted.no !== tally.no || counted.abstain !== tally.abstain ||
+    (passCount !== null && counted.pass !== passCount)
+  ) {
+    const four = (a: number, b: number, c: number, d: number | null) => `${a}-${b}-${c}${d === null ? '' : `-${d}`}`;
     fail(
       'tally_mismatch',
-      `lines count ${counted.yes}-${counted.no}-${counted.abstain}, printed ${tally.yes}-${tally.no}-${tally.abstain}`,
+      `lines count ${four(counted.yes, counted.no, counted.abstain, passCount === null ? null : counted.pass)}, ` +
+        `printed ${four(tally.yes, tally.no, tally.abstain, passCount)}`,
     );
+  }
+  // 2b. "Pass" (scans only so far). Written as not voting ONLY when the printed tally counts the Passes apart, as a
+  //     fourth number: 2026-08-25 "4-0-2-1 [Hawk - Pass; Henry, Wiltz — Abstain]". Where the clerk prints three numbers
+  //     the Pass sits in one of them (2025-10-14 "5-0-1 [Wiltz]" with Wiltz Pass; 2026-02-10 "4-1-1 [Hawk-Pass;
+  //     Wiltz-No]"): the printed record counts it as an abstention, and we do not overrule it. Ruling: Chris, PR #2195.
+  if (counted.pass > 0 && passCount === null) {
+    fail('pass_not_counted', `${counted.pass} printed Pass, and the tally prints no fourth number counting the Passes`);
   }
 
   // 3. Brackets. On a passed motion they name everyone who did not vote Yes (07-28 item 8M prints "6-0-1 abstained;
@@ -73,6 +85,18 @@ export function checkRollCall(
   const bracket = rc.result.bracketNames;
   const accepted = rc.result.outcome === 'passed' ? [notYes] : [notNo, notYes];
   const matches = bracket === null ? accepted.some((side) => side.length === 0) : accepted.some((side) => sameSet(bracket, side));
+  // 3b. Labels ("[Henry- Abstain]"): each labelled name's own line must print that vote. A second printed read of
+  //     the same vote, so an OCR slip in either the line or the label fails here instead of becoming a vote.
+  const labels = rc.result.bracketLabels;
+  if (bracket && labels) {
+    bracket.forEach((name, k) => {
+      const lines = rc.votes.filter((v) => v.nameAsPrinted === name);
+      const want = labels[k].toLowerCase().replace(/ed$/, '');
+      if (lines.length === 1 && lines[0].printed.toLowerCase() !== want) {
+        fail('bracket_mismatch', `bracket labels ${name} "${labels[k]}", the line prints "${lines[0].printed}"`);
+      }
+    });
+  }
   if (!matches) {
     fail(
       'bracket_mismatch',
@@ -98,8 +122,8 @@ export function checkRollCall(
   }
 
   // 5. Outcome: the printed words agree with the printed numbers.
-  if (/^unanimous$/i.test(rc.result.label) && (tally.no > 0 || tally.abstain > 0)) {
-    fail('outcome_conflict', `"${rc.result.label}" printed with ${tally.no} No and ${tally.abstain} Abstain`);
+  if (/^unanimous$/i.test(rc.result.label) && (tally.no > 0 || tally.abstain > 0 || (passCount ?? 0) > 0)) {
+    fail('outcome_conflict', `"${rc.result.label}" printed with ${tally.no} No, ${tally.abstain} Abstain and ${passCount ?? 0} Pass`);
   } else if (rc.result.outcome === 'passed' && tally.yes <= tally.no) {
     fail('outcome_conflict', `"passed" printed on ${tally.yes}-${tally.no}`);
   }

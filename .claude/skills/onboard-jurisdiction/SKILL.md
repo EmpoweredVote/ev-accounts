@@ -1,0 +1,146 @@
+---
+name: onboard-jurisdiction
+description: "Use after a body has been scouted (its SCOUT.md exists) and a reader can read its minutes, to take it from 'reader works on a branch' to 'the weekly local-record job writes its votes': member and seat lookup, sourced term dates, duplicate cleanup, stand-in run, Mac dry run with the summary comparison, enabling the cities.json row, and watching the first live run. Triggers on: 'onboard', 'enable a county', 'enable a council', 'turn on the local record for', 'go live with', 'dry run the county'."
+argument-hint: "\"Body name, place, state\" and its scope key (e.g. \"Monroe County Council, IN county:18105\")"
+---
+
+# /onboard-jurisdiction — run card
+
+You take one local body from a working reader to a live weekly import. Scouting it is a separate job
+(`/scout-jurisdiction`), and so is building its reader. This card covers the steps between.
+
+**Status: draft (2026-12-12), written from one real run: Monroe County Council, IN (`county:18105`), PRs #2149
+(reader), #2159 (term dates, CA_0708), #2169 (duplicates, CA_0715 to CA_0717) and #2195 (OCR of scans). Not yet
+tested on a second body. Expect the learning step at the end to change it.**
+
+## Who can do which step
+
+The database is reachable only from Chris's Mac. A cloud session cannot read or write production, cannot reach the
+migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the real dry run.
+
+| Step | Where |
+|---|---|
+| 1. Member and seat lookup | **Mac** (production read) |
+| 2. Sourced term-date migration | research and draft: cloud; slot number, dry run and apply: **Mac** |
+| 3. Duplicate cleanup | find and draft: cloud, from what step 1 printed; slot, dry run and apply: **Mac** |
+| 4. Job config (`cities.json`, `names.json`) | cloud |
+| 5. Stand-in run and hand checks, `expected-summary.json` | cloud |
+| 6. Dry run and the summary comparison | **Mac** |
+| 7. Enable the row | cloud drafts the PR; Chris merges |
+| 8. Watch the first live run | **Mac** (Render logs, the exception report) |
+
+## Before you start
+
+- `backend/data/local-record/<slug>/SCOUT.md` exists and its Traps section is current. Read it and the reader's
+  `README.md` in full.
+- Read `backend/migrations/CLAUDE.md` (occupancy and migrations) and `CLAUDE.md` § Verification. Every rule there
+  applies; the steps below only point at them.
+- Decide the migration author before any number: Chris Andrews is `CA_`, Chris Cantrell is `CC_`. Ask if you cannot
+  tell.
+
+## Steps
+
+1. **Member and seat lookup (Mac).** For the body's chamber, read `essentials.office_current_holder` office-rooted
+   (one row per seat) and print, per seat: office id, chamber slug, `normalized_position_name`, holder politician
+   id and full name, `term_start`, `start_precision`. Also search `essentials.politicians` for every surname the
+   minutes masthead prints, to find namesakes. Record the result in `names.json` (politician id, the minutes'
+   spellings as `variants`, `termStart`/`termEnd`) and in the `cities.json` row (`chamberSlug`,
+   `seatPositionName`).
+   - Link members **by id, never by name**. Monroe's database spelled two members differently from the minutes and
+     held a seatless namesake ("Martha Hawk") with its own id.
+   - Until the lookup is in, list every guessed key under `unverified` in the `cities.json` row: the job and the
+     API both refuse such a row. Monroe's first guess (one chamber per seat, position "County Council") was wrong in
+     both parts.
+2. **Term dates (cloud researches, Mac applies).** The job's term loader skips a term with a NULL `term_start`, so
+   an undated member gets no votes and nothing errors. For each seated member, find the start of their **tenure** in
+   the seat (ADR 0002), from the body's own record first (minutes of the swearing-in, a caucus result), else
+   statute plus an election result, else news (Chris's ruling, 2026-12-10). Write one migration (CA_0708 is the
+   model): the old values in its header, the source per row, `start_precision`, the incumbency guard template, a
+   post-verify gate. Dry-run with `backend/scripts/dry-run-migration.mjs`, watch each gate fail under a one-change
+   tamper, then apply with `apply-migration-file.mjs` after Chris's yes. Copy the dates into `names.json` for the
+   stand-in run.
+3. **Duplicate cleanup (cloud finds, Mac applies).** Look for: duplicate seat rows that carry the races (Monroe had
+   four chamberless `18105-mcc-dN` offices, so no race met its incumbent); namesake politicians (merge with
+   `politician_merges`, move stances, swap the merged-away id in `stance-source-baseline.json` in the same PR);
+   missing or misspelled results. One migration per fix, each dry-run, tamper-checked and applied separately
+   (CA_0715, CA_0716, CA_0717). Measure the drift numbers before and after and gate on the delta; lower a baseline
+   only by what the migration earned.
+4. **Job config (cloud).** The `cities.json` row stays `"enabled": false` until step 7. Set `holdFrom` (with
+   `holdReason`) for any announced seat change the database does not hold yet (Monroe: Deckard leaves 2027-01-01);
+   meetings from that date are recorded once as `held` and not read.
+5. **Stand-in run (cloud).** The production code end to end, with the database replaced by a recording store:
+
+   ```bash
+   cd backend && NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt \
+     npx tsx scripts/local-record/county-standin-run.ts --all --now <YYYY-MM-DD> --twice --reread-scans \
+     --summary data/local-record/<slug>/expected-summary.json
+   ```
+
+   - Run it **without `--cache`** for the committed summary: a measurement of OCR must run OCR.
+   - Hand-check against page images (render with pdfjs at about 110 dpi and read them): every roll call of at least
+     three files, and every roll call whose result changed since the last committed summary. Report any vote that
+     disagrees.
+   - `--twice` must report no new exceptions and "control ok" on the second run.
+   - Commit `expected-summary.json` with the PR. Record the `--now` you used in the PR body.
+   - OCR'd scans read differently on ARM, so when the body has scans also make `expected-summary-arm64.json` for
+     Chris's Apple Silicon Mac: the same command on a GitHub `ubuntu-24.04-arm` runner, Node `backend/.node-version`,
+     through a temporary workflow that uploads the summary as an artifact (PR #2195 did this; remove the workflow in
+     the same PR). Compare the two summaries and explain every difference before committing them.
+6. **Dry run and comparison (Mac).** The real write against production, in one transaction that is rolled back:
+
+   ```bash
+   cd backend && npx tsx scripts/local-record/county-dry-run.ts --all --now <same date as step 5> --summary /tmp/mine.json
+   npx tsx scripts/local-record/county-summary-compare.ts <the expected summary the dry run printed> /tmp/mine.json
+   ```
+
+   Run it on the job's Node major (`backend/.node-version`); both scripts refuse another one, because pdfjs renders
+   scans differently from Node 26. The dry run prints which expected summary fits this CPU (`expected-summary.json`
+   on x64, `expected-summary-arm64.json` on Apple Silicon).
+
+   Exit 0 means every meeting agrees on every field. For each difference: if `ocrTextSha256` differs, the OCR engine
+   read the page differently on the two machines; run `npx tsx scripts/local-record/ocr-fingerprint.ts` on both to
+   see whether the page images or the engine differ. If it is equal, the same text was treated differently, so look
+   at terms, ids or the database state (a `not_seated` record means `names.json` and `office_terms` disagree).
+   Afterwards check `extensions.pg_stat_statements` for the run (`shared_blks_read`, `temp_blks_written`).
+7. **Enable the row (cloud drafts, Chris merges).** One PR that only sets `"enabled": true`, citing the comparison
+   result. The first live run fails once, on the new exceptions it records (every refused roll call and each scan
+   problem is a new record); the second run must raise nothing new.
+8. **Watch the first live run (Mac).** The job runs as one step of `ev-jobs-legiscan` (Render, 1 CPU, 2 GB; OCR
+   peaks near 1 GB per file). Read the job log for the per-meeting summary and memory, then
+   `npm run local-record:report --prefix backend` for the open exceptions. Compare the run's written totals with
+   `expected-summary.json`. After an OCR change, re-read older refused scans by hand:
+   `node dist/jobs/run.js local-record-reread-scans` (`LOCAL_RECORD_DRY_RUN=1` first).
+
+## Known gaps
+
+- **Refused roll calls have no review path yet.** Each one is an open exception (`OCR roll call not clean …`,
+  `unparsed_roll_call`) with the verbatim text and causes in its detail, but nothing lets a person confirm a reading
+  and import it. Monroe has 140 on the 2026-12-11 listing (`totals.refused` in `expected-summary.json`). Planned: a `triage-import` skill.
+- **Seat changes need a person.** A departure or appointment is a term-date migration plus removing `holdFrom`;
+  nothing detects it except the roster check refusing a masthead that no longer matches.
+- **Re-reading older scans is by hand** (`local-record-reread-scans`); the weekly job re-reads only the last 90 days.
+- **The OCR text depends on the engine build and machine.** The job forces one build (`OCR_CORE_BUILD`), and CI pins
+  OCR text byte for byte on x86 Linux. A different machine is checked only by step 6's comparison.
+
+## Learning step (required, last)
+
+List every surprise from this run. For each, write where it belongs, then make the edit in the same branch:
+
+| The lesson applies to | Put it in |
+|---|---|
+| Every body | this skill |
+| Every body on the same software or host | that reader's notes file |
+| Only this body | its `SCOUT.md` § Traps |
+
+Report the list and the edits to Chris. A lesson that changes a step of this skill goes in a PR he reviews.
+
+## Known traps (from runs so far)
+
+| Trap | Seen at | What to do |
+|---|---|---|
+| A member with no dated term gets no votes, and nothing errors | Monroe County IN | The term loader skips NULL `term_start`. `county-dry-run.ts` refuses to run until every `names.json` member has a dated term; date them first (step 2) |
+| The seats that carry races are not the seats that carry terms | Monroe County IN | Four chamberless duplicate offices held the 2026 races, so `is_incumbent` was false for sitting members. Check both in step 1; move races onto the real seats before deleting duplicates (CA_0715) |
+| A namesake with no seat has its own politician id | Monroe County IN | "Martha Hawk" vs "Marty Hawk". Take the id from the seat's term, merge the namesake (CA_0716), and swap the id in `stance-source-baseline.json` in the same PR |
+| The same OCR'd scan reads differently on another machine | Monroe County IN | Chris's Mac (Apple Silicon, Node 26) wrote 345 roll calls where x86 Node 22 wrote 348. Not the tesseract.js build (measured identical): pdfjs draws glyph paths as Float16 on Node 26, and ARM renders one plain scan differently. Run the dry run on the job's Node (`backend/.node-version`; the scripts refuse another major) and compare with the expected summary for your CPU (the script prints which). Never accept a difference without reading it |
+| A dry-run "match" is only as good as the comparison | Monroe County IN | Comparing totals by eye missed which meetings differed. Use the summary files and `county-summary-compare.ts`, which compares every field of every meeting |
+| A stand-in run on a cache measures the cache | every body | `--cache` reuses OCR by file and engine. Commit only a summary from a run without it |

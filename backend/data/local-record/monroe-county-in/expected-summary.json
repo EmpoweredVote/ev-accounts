@@ -1,0 +1,855 @@
+{
+  "kind": "monroe-county-run-summary",
+  "version": 1,
+  "scope": "county:18105",
+  "now": "2026-12-11",
+  "producedBy": "stand-in, node 22.23.5 x64",
+  "totals": {
+    "meetings": 40,
+    "rollCallsFound": 488,
+    "written": 348,
+    "refused": 140,
+    "votes": 2430
+  },
+  "meetings": [
+    {
+      "date": "2026-08-25",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQAsMEHHROEPQJzD9Y87i_rSARjHbQ47LEoJBqnVyK8FrvU?e=IsivAT",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 11,
+      "written": 11,
+      "refused": 0,
+      "votes": 77,
+      "voiceVotes": 3,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "70d6e82cc3d9078a3c54b95853da517b70c20c33f58941396512d353a8288319"
+    },
+    {
+      "date": "2026-08-11",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQCPGoUh-Zx5QZeDIGzBu7dAASYGn1THLtxutWBOdELFAIo?e=HohKz7",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 11,
+      "written": 11,
+      "refused": 0,
+      "votes": 77,
+      "voiceVotes": 4,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "b789225443aff8febb0fdd34f059db90da4e6cc93bc346b2a3a061fda2a70e56"
+    },
+    {
+      "date": "2026-07-28",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQAcMVcJbIzmS49hQWMBtCbSAXyPkCCmYRczEqWUafQ3pZg?e=nlhGcr",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 17,
+      "written": 17,
+      "refused": 0,
+      "votes": 119,
+      "voiceVotes": 5,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2026-07-14",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQDUFGv_YNwdSp0BNP_dHtNvAfZVYqc1wsu3SKg_Urtv-uQ?e=RwwUgG",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 13,
+      "written": 13,
+      "refused": 0,
+      "votes": 91,
+      "voiceVotes": 0,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2026-06-23",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQAgFxyFu5ASRZxmTu64iRjPAdOUgK7tGrA0_qOq7UClnMk?e=K3uZkm",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 23,
+      "written": 23,
+      "refused": 0,
+      "votes": 161,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2026-05-26",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQADhXE6UX_tTbDLqCUG0z7hAcSB4bDCs-snecyNJL2J_AI?e=Hh6WDq",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 11,
+      "written": 11,
+      "refused": 0,
+      "votes": 77,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2026-05-12",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQCrGOgeCk00RIVI79oBTZoWAeIf2MULqMX6FJ8Kvv4lOns?e=iLk53C",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 10,
+      "written": 10,
+      "refused": 0,
+      "votes": 70,
+      "voiceVotes": 1,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2026-04-28",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQAwkum8gSNcS5UurGH8eYwlAWaZpmdgOZOVJWdJfUSAOik?e=AKgfFh",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 14,
+      "written": 12,
+      "refused": 2,
+      "votes": 84,
+      "voiceVotes": 3,
+      "refusalReasons": {
+        "bracket_mismatch": 1,
+        "heading_unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "ea916e757e553b76f73e526a0ace13298c9d03b596b803ec33a4bccd4f56c813"
+    },
+    {
+      "date": "2026-04-14",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQDJgUkBItN2RbBWM_abdVLyASaxJ74yqyNR5t39p3Is2oI?e=i3OUhb",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 14,
+      "written": 13,
+      "refused": 1,
+      "votes": 91,
+      "voiceVotes": 4,
+      "refusalReasons": {
+        "agenda_order": 2,
+        "heading_unread": 1,
+        "unparsed": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "1b02353100fca78f4b25e18f4d82c9c43d54876254abaa4e7ee942720e3fffcd"
+    },
+    {
+      "date": "2026-03-24",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQDGdAxi8w67S5Epgal24nI7AShrL-tfEF1_RT2VHoV6WZ0?e=Vv4JX9",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 11,
+      "written": 5,
+      "refused": 6,
+      "votes": 35,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "agenda_order": 6,
+        "heading_unread": 2,
+        "unparsed_note": 12
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "3cb154bf29f9d5583e9563d12523ec43f1f1adffa915d30920b5b46e1280391e"
+    },
+    {
+      "date": "2026-03-10",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQDw5tFRBH20SbMyl5rSfmWaAUQsb-EZJ7rllO-AN8BCzXw?e=mPKPRT",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 0,
+      "refused": 4,
+      "votes": 0,
+      "voiceVotes": 1,
+      "refusalReasons": {
+        "agenda_order": 8,
+        "member_count_mismatch": 4,
+        "unparsed": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "e330fbb341152cc23812e11a7d6f397891f030004c72cd683b23343f0a9fe759"
+    },
+    {
+      "date": "2026-02-24",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQCFdFXf6Un1TKKLbWzY6kM9AeCS8LZwhrWPycVSv62OEqk?e=nyCV2D",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 18,
+      "written": 18,
+      "refused": 0,
+      "votes": 126,
+      "voiceVotes": 7,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "4e12946de147ca594b41ca4a05c9eb04dcd8f4512ef6f695763577012a6559ed"
+    },
+    {
+      "date": "2026-02-10",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQDF-EmqBg0fSbkyS7zssEm4AbepjPL9sAz6uQQ-mh6n4XQ?e=5Mbteb",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 10,
+      "written": 9,
+      "refused": 1,
+      "votes": 63,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "pass_not_counted": 1,
+        "tally_mismatch": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "2d2f17f1e2f30d6e00207e337f4725541de6b30f9879ccceb6eb687786a1560e"
+    },
+    {
+      "date": "2026-01-27",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQDkFhIVvoIFQ6vs80tKuCTaAY88sX6WdQoe4373CGSdYO4?e=sgvrlc",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 36,
+      "written": 18,
+      "refused": 18,
+      "votes": 126,
+      "voiceVotes": 1,
+      "refusalReasons": {
+        "agenda_order": 12,
+        "bracket_mismatch": 1,
+        "heading_unread": 47,
+        "outcome_conflict": 2
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "e649ca781f741dd13ba1d018373720be11ee9a6dbacee591bdb61856265d93f6"
+    },
+    {
+      "date": "2026-01-13",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQA3n9-5Cr_aQYN8lADpG4TYAeb_lBem9oCoSEVv_ncur58?e=iQM00d",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 8,
+      "written": 8,
+      "refused": 0,
+      "votes": 56,
+      "voiceVotes": 3,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "a427a18c845a7c54276e043d801b9b66b0b0e35aeaa8dbcec43a829723360fb9"
+    },
+    {
+      "date": "2025-12-16",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQAqV-jovqU6QI_4GGFTzgT6ATFmz6qc6BnvDja3N0SQrBg?e=i0RMZC",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 18,
+      "written": 12,
+      "refused": 6,
+      "votes": 84,
+      "voiceVotes": 0,
+      "refusalReasons": {
+        "agenda_order": 8,
+        "heading_unread": 2
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "d0df71188f55e0fb39e243e8ee814ecdd658b3bb8468c0c29cec699f9cbfa090"
+    },
+    {
+      "date": "2025-12-09",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQB1xicoS8jFSrjw_c5oER9mAUHW-hsVbTU9dgT_Yzc5qk4?e=IaPW1P",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 23,
+      "written": 0,
+      "refused": 23,
+      "votes": 0,
+      "voiceVotes": 7,
+      "refusalReasons": {
+        "agenda_order": 5,
+        "heading_unread": 7,
+        "member_count_mismatch": 17,
+        "pass_not_counted": 3,
+        "tally_mismatch": 3,
+        "unparsed": 1,
+        "unparsed_note": 23
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "d889b6bd40a1d54b7974b0a64fb1728f75c660e405d3c5c08b9a99e1cdb4bdde"
+    },
+    {
+      "date": "2025-11-18",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQBOAimgrolZQpEeD-zpn_EQAam7XA5iA9eF2lpzTkBHIeg?e=8JXtCy",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 25,
+      "written": 18,
+      "refused": 7,
+      "votes": 126,
+      "voiceVotes": 4,
+      "refusalReasons": {
+        "agenda_order": 6,
+        "heading_unread": 1,
+        "unparsed": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "5d9937c5d8e598ac1696926a61f5e417bd5c8f9e9b28edf6b13bbb5997b486b9"
+    },
+    {
+      "date": "2025-11-10",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQASMunGh8DxQYqloSa_sBnwAU-yPRxhUmatO0Xbz9-Qhc0?e=XbZb67",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 12,
+      "written": 12,
+      "refused": 0,
+      "votes": 84,
+      "voiceVotes": 1,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "6ddd49c98efd2a5a9836ce222f3cbcfd63604e14d239cabf63498443a5cb3b0d"
+    },
+    {
+      "date": "2025-10-28",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQDgCZAsDLXZQLKxM-fA2RV7ARVj4Tlh_sBPuc3-lR2U7dw?e=WTg9VD",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 15,
+      "written": 9,
+      "refused": 6,
+      "votes": 63,
+      "voiceVotes": 5,
+      "refusalReasons": {
+        "heading_unread": 2,
+        "member_count_mismatch": 2,
+        "outcome_conflict": 1,
+        "unparsed": 63
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "b6f5e86471b82ed00b24dfc03a05c474b4bb6da16c7b7d463a43a3230f6dadd9"
+    },
+    {
+      "date": "2025-10-14",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQB1U07OIGHgSZMmP6LKAT9hAYxSPH9eTGSEF5hsh6M9d54?e=dx62bT",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 13,
+      "written": 9,
+      "refused": 4,
+      "votes": 63,
+      "voiceVotes": 4,
+      "refusalReasons": {
+        "bracket_mismatch": 1,
+        "member_count_mismatch": 2,
+        "pass_not_counted": 1,
+        "tally_mismatch": 2
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "9a2ee7a495ce6fb942ca7c3f28c19a5b4bbf6903ca73e03f1ef9c1a4547dc714"
+    },
+    {
+      "date": "2025-10-08",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQB541AMjRw3SoWaTQJCJk9KATCkxpguw1iRwR1xY8Snr2E?e=bzrVxP",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 0,
+      "written": 0,
+      "refused": 0,
+      "votes": 0,
+      "voiceVotes": 0,
+      "refusalReasons": {
+        "parse_error": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_unclean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "fdeee44cb3587f867efb650607927fd60ea2e47ecac93d2cccdcf5486df85ef4"
+    },
+    {
+      "date": "2025-09-30",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQCyxGQIqRb6RqZsIalUr7yTAWOGWrHRcCJddhlYjiYC_Rk?e=ILtFWc",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 11,
+      "written": 0,
+      "refused": 11,
+      "votes": 0,
+      "voiceVotes": 3,
+      "refusalReasons": {
+        "header_unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_unclean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "2b6cf7bafcaeea9e61c68652e44083d24d34b6950f7d8d2db758eb93b3bfd762"
+    },
+    {
+      "date": "2025-09-23",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQCY8pIawmj1Q4eu8TGO-RuSASZdkzCNwbGDv-ZqKlF4Wak?e=lIbqpy",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 19,
+      "written": 5,
+      "refused": 14,
+      "votes": 35,
+      "voiceVotes": 4,
+      "refusalReasons": {
+        "agenda_order": 13,
+        "member_count_mismatch": 14
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "59dd5587c17589466bdd4219e7c2df729f3477e8f9231cce873b54ec24790090"
+    },
+    {
+      "date": "2025-08-26",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EdjtRKK3F3pFgVHqtMXeNzUB-5qhf10Fn2auIm3qvSqGvQ?e=E88mdy",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 0,
+      "written": 0,
+      "refused": 0,
+      "votes": 0,
+      "voiceVotes": 0,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "180980b7a1a2f53aea3aa4b234fdbc740ec336e19573d1e5884935ae2082cd1c"
+    },
+    {
+      "date": "2025-08-12",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EQKBy_v_yChOqjoyATt7gfQBkQvtxy5P1SBzNXVIsDcgCQ?e=eDdVvf",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 24,
+      "written": 18,
+      "refused": 6,
+      "votes": 126,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "agenda_order": 6,
+        "heading_unread": 5,
+        "member_count_mismatch": 1,
+        "unparsed": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "3c2f6d4b06a8920ffcac5a1dba034573946da09869c27cdd9eaa2aadc9ef161a"
+    },
+    {
+      "date": "2025-07-22",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/Edugvb7Bbt9Og1HybL6E0rkBiy2V6Dh2NzSnD_EwTg75Kw?e=lgEFqK",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 12,
+      "written": 0,
+      "refused": 12,
+      "votes": 0,
+      "voiceVotes": 1,
+      "refusalReasons": {
+        "header_unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_unclean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "a32cadbe5583405db5dc89abaebdbda55fccd4710723d6ab53db3097f20049ce"
+    },
+    {
+      "date": "2025-07-08",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EVR_09Lra2NFiN9EYAQ-YdoB4Z7XpNFwu92AxRi7kOriYw?e=5qGhFQ",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 1,
+      "refused": 3,
+      "votes": 7,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "agenda_order": 3,
+        "heading_unread": 2,
+        "unparsed": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "b077afaef7589b74836c46f3a384a36b3d5265019fade1123636984c9f512333"
+    },
+    {
+      "date": "2025-06-24",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EYpd7QbFEvhMgohN5EskIFEBS89TibMPs4diaUk_POu3Jg?e=Bt8Ns9",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 3,
+      "written": 3,
+      "refused": 0,
+      "votes": 21,
+      "voiceVotes": 3,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2025-06-10",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EXq_phObsvJAvE5OES5FtSABIq8MBns24ZoPjE0zW0r9dQ?e=eJkYtp",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 6,
+      "written": 6,
+      "refused": 0,
+      "votes": 42,
+      "voiceVotes": 0,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2025-05-27",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/ERJhsGIE4p9GteFAHXNmvO0BIu3RXp_J3q1gtHW_-yRnfA?e=ylYZvF",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 10,
+      "written": 10,
+      "refused": 0,
+      "votes": 70,
+      "voiceVotes": 3,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2025-05-13",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EYghKqEAy1lBpqIlHKzDNuUBbkKyZladUm3tcHPxTdhklw?e=3ea77j",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 19,
+      "written": 18,
+      "refused": 1,
+      "votes": 126,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [
+        "tally_mismatch",
+        "unplaced_note (member_count_mismatch)"
+      ],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2025-04-22",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/ERQbIbqgaldBvG9a4lC-okoBwA9QTgoOGBnYvH-nklvSkw?e=igAmRh",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 13,
+      "written": 13,
+      "refused": 0,
+      "votes": 91,
+      "voiceVotes": 5,
+      "refusalReasons": {},
+      "exceptions": [
+        "unparsed_roll_call (trailing_blank_pages)"
+      ],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2025-04-08",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EY-Sr3uGrL9FmRxxh97THqcBDQjkJYkeLZ_qImTGIRu1Cw?e=trA7lj",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 7,
+      "written": 7,
+      "refused": 0,
+      "votes": 49,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2025-03-25",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EVY2LUTQuRNAkUCb9KoG-IkBUnOVEK1t2fjlLkQr6HuNxQ?e=kzAPy8",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 7,
+      "written": 0,
+      "refused": 7,
+      "votes": 0,
+      "voiceVotes": 0,
+      "refusalReasons": {
+        "member_count_mismatch": 7
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "1734a888abeaf6f653c075b4f09106b087a9a2a8fc3fdf4ea8945a47a5a2da66"
+    },
+    {
+      "date": "2025-03-11",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/ERDh_KayGMZDpzuoeSNh9lsBdv4ex9PDjpxW0OheVICrYw?e=ts6243",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 1,
+      "written": 0,
+      "refused": 1,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "heading_unread": 1,
+        "member_count_mismatch": 1,
+        "unparsed": 13
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "e14a59bcd45106bf5e70aafa072f4bd5ddbec9a818d153f14cacd3fbcf038cc4"
+    },
+    {
+      "date": "2025-02-25",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EeppV8QBwZNFsYNBS_s-mggBCJTBIMfaJOmqESlBjIBwaA?e=T5mhN5",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 6,
+      "written": 2,
+      "refused": 4,
+      "votes": 14,
+      "voiceVotes": 3,
+      "refusalReasons": {
+        "agenda_order": 1,
+        "heading_unread": 4,
+        "unparsed": 3
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "954e8701a977055a6a5c51f988179f4ff5dd4ebc949427ed31ba2fb2c55db769"
+    },
+    {
+      "date": "2025-02-11",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EbBI8le7fTpPqOldfLSFXwsB5spfUyw7E79h7PF1zVQvkg?e=IIIvIr",
+      "status": "read",
+      "source": "text",
+      "rollCallsFound": 15,
+      "written": 15,
+      "refused": 0,
+      "votes": 105,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": null,
+      "ocrTextSha256": null
+    },
+    {
+      "date": "2025-01-28",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EUIR_AOIKWxPipJ72uzijmABLktu570VMyp1P-SbGN5qow?e=UL6AIu",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 8,
+      "written": 5,
+      "refused": 3,
+      "votes": 35,
+      "voiceVotes": 1,
+      "refusalReasons": {
+        "agenda_order": 4,
+        "heading_unread": 3
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)",
+        "unparsed_roll_call (ocr_roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "394ca94b272adf1381d65cc1d1d7c41fb22fd6fa891d79ce8cf39375e7c9f46c"
+    },
+    {
+      "date": "2025-01-14",
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EdxkLvnzW9FLqBjem2Mw820B7x6N0QX2Efljmvx4fQZmnQ?e=LgzST1",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 6,
+      "written": 6,
+      "refused": 0,
+      "votes": 36,
+      "voiceVotes": 3,
+      "refusalReasons": {
+        "heading_unread": 5
+      },
+      "exceptions": [
+        "unparsed_roll_call (ocr_lines)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "5fe43ecfda87d4521f22641df6e572db0209229b076a3adaad479f9a36c9e104"
+    }
+  ]
+}

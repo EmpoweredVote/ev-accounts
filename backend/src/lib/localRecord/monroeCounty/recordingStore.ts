@@ -7,7 +7,7 @@ import { sha256Hex } from '../store.js';
 import type { CountyRollCallWrite, CountyStore, StoredRollCall } from './run.js';
 
 export type RecordedWrite =
-  | { kind: 'document'; url: string; sha256: string; id: string; bytes: number }
+  | { kind: 'document'; url: string; sha256: string; id: string; bytes: number; contentType?: string }
   | { kind: 'roll_call'; documentId: string; rollCall: CountyRollCallWrite }
   | { kind: 'exception'; cause: ExceptionCause; subject: string; detail: Record<string, unknown>; isNew: boolean };
 
@@ -35,17 +35,24 @@ export function recordingStore(): RecordingStore {
   const rollCalls = new Map<string, { documentId: string; rollCall: CountyRollCallWrite }>();
   const exceptions = new Map<string, { cause: ExceptionCause; subject: string; detail: Record<string, unknown>; status: 'open' | 'resolved' }>();
   let n = 0;
+  const storedFor = (documentId: string): StoredRollCall[] =>
+    [...rollCalls.values()]
+      .filter((r) => r.documentId === documentId)
+      .map(({ rollCall: w }) => ({
+        externalVoteId: w.externalVoteId, outcome: w.outcome, yes: w.tally.yes, no: w.tally.no, abstain: w.tally.abstain,
+        votes: w.votes.map((v) => ({ politicianId: v.politicianId, position: v.position })),
+      }));
 
   return {
     writes, documents, rollCalls, exceptions,
-    async saveDocument({ url, bytes }) {
+    async saveDocument({ url, bytes, contentType }) {
       const sha256 = sha256Hex(bytes);
       const same = documents.find((d) => d.url === url && d.sha256 === sha256);
       const wasCurrent = same?.current ?? false;
       const doc = same ?? { id: `doc-${++n}`, url, sha256, bytes, current: true };
       if (!same) {
         documents.push(doc);
-        writes.push({ kind: 'document', url, sha256, id: doc.id, bytes: bytes.byteLength });
+        writes.push({ kind: 'document', url, sha256, id: doc.id, bytes: bytes.byteLength, ...(contentType ? { contentType } : {}) });
       }
       for (const d of documents) if (d.url === url) d.current = d === doc;
       return { id: doc.id, sha256, isNew: !same || !wasCurrent };
@@ -75,17 +82,14 @@ export function recordingStore(): RecordingStore {
       writes.push({ kind: 'exception', cause, subject, detail, isNew });
       return isNew;
     },
+    async storedRollCalls(documentId) {
+      return storedFor(documentId);
+    },
     async controlCandidate(seed) {
       const dates = [...new Set([...rollCalls.values()].map((r) => `${r.rollCall.meetingDate}\u0000${r.documentId}`))].sort();
       if (!dates.length) return null;
       const [date, documentId] = dates[parseInt(sha256Hex(new TextEncoder().encode(seed)).slice(0, 8), 16) % dates.length].split('\u0000');
-      const stored: StoredRollCall[] = [...rollCalls.values()]
-        .filter((r) => r.documentId === documentId)
-        .map(({ rollCall: w }) => ({
-          externalVoteId: w.externalVoteId, outcome: w.outcome, yes: w.tally.yes, no: w.tally.no, abstain: w.tally.abstain,
-          votes: w.votes.map((v) => ({ politicianId: v.politicianId, position: v.position })),
-        }));
-      return { date, documentId, bytes: documents.find((d) => d.id === documentId)!.bytes, stored };
+      return { date, documentId, bytes: documents.find((d) => d.id === documentId)!.bytes, stored: storedFor(documentId) };
     },
   };
 }

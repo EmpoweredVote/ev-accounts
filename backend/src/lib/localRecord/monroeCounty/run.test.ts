@@ -25,7 +25,8 @@ const FULL: Record<string, string> = {
 };
 const names = (skip?: string, idOf = (k: string) => `p-${k.toLowerCase()}`): NameFile => ({
   city: 'county:18105',
-  members: KEYS.filter((k) => k !== skip).map((k) => ({ politicianId: idOf(k), onboardId: null, variants: [FULL[k], k] })),
+  // Henry's "David Henry" as names.json lists it: the attendance list prints that form, and a scan's names must resolve.
+  members: KEYS.filter((k) => k !== skip).map((k) => ({ politicianId: idOf(k), onboardId: null, variants: k === 'Henry' ? [FULL[k], 'David Henry', k] : [FULL[k], k] })),
 });
 const terms: TermSpan[] = KEYS.map((k) => ({ politicianId: `p-${k.toLowerCase()}`, start: '2025-01-01', end: null }));
 
@@ -282,5 +283,263 @@ describe('runCounty with the recording store', () => {
     const r = await run(store, deps({ fetchListing: async () => page }), ['2026-07-28']);
     expect(r.meetings).toEqual([]);
     expect(r.exceptions).toEqual({ inventory_disagrees: 1 });
+  });
+});
+
+/** Replace the first occurrence, and refuse a replacement that did not apply (a tamper that did not apply proves nothing). */
+function once(text: string, from: string, to: string): string {
+  if (!text.includes(from)) throw new Error(`tamper target not found: ${JSON.stringify(from)}`);
+  return text.replace(from, to);
+}
+
+describe('runCounty: scans read by OCR', () => {
+  const ENGINE = { name: 'tesseract.js', version: '7.0.0', core: '7.0.0 simd-lstm', model: 'eng 4.0.0_best_int', dpi: 300, mastheadDpi: 600 };
+  const keyOf = (bytes: Uint8Array) => new TextDecoder().decode(bytes).replace('%PDF-stub ', '');
+  // The OCR stub stands in for ocrPdf: 'scan-ok' reads as the clean 07-14 text, 'scan-bad' as that text with one
+  // bracket name changed, 'scan-bad2' with a different one. Anything else reads as nothing.
+  const OCR: Record<string, string> = {
+    'scan-ok': TEXT['2026-07-14'],
+    'scan-bad': TEXT['2026-07-14'].replace('Majority [Hawk]\n\nCrossley asked for a roll call vote on item 6B.', 'Majority [Wiltz]\n\nCrossley asked for a roll call vote on item 6B.'),
+    'scan-bad2': TEXT['2026-07-14'].replace('Majority [Hawk]\n\nCrossley asked for a roll call vote on item 6B.', 'Majority [Henry]\n\nCrossley asked for a roll call vote on item 6B.'),
+    // An attendance name two edits from every seated member: the header did not read, so nothing is written.
+    'scan-hdr': once(TEXT['2026-07-14'], 'In Person – Kate Wiltz', 'In Person – Kate Wxltq'),
+    // A junk line inside an otherwise complete attendance list: every roll call would pass its own checks, so only the
+    // header condition can refuse this file.
+    'scan-hdr2': once(TEXT['2026-07-14'], 'In Person – Kate Wiltz\n', 'In Person – Kate Wiltz\nln Persan ~ ~\n'),
+    // A vote-looking line left unread inside 8A: 8A alone is refused.
+    'scan-span': once(TEXT['2026-07-14'], 'A.      LEGAL DEPARTMENT – 5:35 PM\n', 'A.      LEGAL DEPARTMENT – 5:35 PM\nMotion carried.\n'),
+    // A sentence about a member leaving, unread, after 8A's result: every later roll call is refused.
+    'scan-note': once(TEXT['2026-07-14'], 'Motion Passed; 7-0; Unanimous\n\n<><><><><><><><><><><><>\n\nB.      RECORDER’S OFFICE – 5:42 PM',
+      'Motion Passed; 7-0; Unanimous\nHawk stepped out of the meeting at 5:40 PM.\n\n<><><><><><><><><><><><>\n\nB.      RECORDER’S OFFICE – 5:42 PM'),
+    // Heading 8B misread as section "8.": 8A (the heading after it is out of order), 8B (filed under a heading out of
+    // order) and 8C (its heading does not follow) are refused; 8D on is sound again.
+    'scan-order': once(TEXT['2026-07-14'], 'B.      RECORDER’S OFFICE – 5:42 PM', '8.      RECORDER’S OFFICE – 5:42 PM'),
+    // One-glyph OCR slips in Feitl's name, in the masthead, the attendance list and a roll-call line: all read.
+    'scan-feit': once(once(once(TEXT['2026-07-14'], 'Liz Feitl\n', 'Liz Feit!\n'), 'In Person – Liz Feitl', 'In Person – Liz Feit'), 'Feitl            Yes\n', 'Feit!            Yes\n'),
+    // Control: the roll-call slip two edits away ("Fextz"): that roll call alone is refused.
+    'scan-feit2': once(TEXT['2026-07-14'], 'Feitl            Yes\n', 'Fextz            Yes\n'),
+  };
+  // 'copier' files carry a text layer (the copier's own OCR): pdfText returns the 07-14 text with Hawk's vote
+  // flipped, so a run that trusted the layer would store a wrong vote.
+  const COPIER_LAYER = TEXT['2026-07-14'].replace('Hawk             No\n', 'Hawk             Yes\n');
+  let ocrCalls = 0;
+  const ocrDeps = (file: string, over: Partial<CountyDeps> = {}) =>
+    deps(
+      {
+        detectScan: async (b) => ({ scan: keyOf(b).startsWith('scan') || keyOf(b).startsWith('copier'), pages: 11, imagePages: [] }),
+        ocrText: async (b) => {
+          ocrCalls++;
+          const k = keyOf(b).replace(/^copier-/, 'scan-');
+          const text = OCR[k] ?? '';
+          return { text, pageCount: 11, pages: [{ page: 1, words: 100, meanConfidence: 91.5, droppedLeftOfMargin: 0, droppedSpecks: 0 }], engine: ENGINE, ms: 1 };
+        },
+        pdfText: async (b) => (keyOf(b).startsWith('copier') ? { text: COPIER_LAYER, pageCount: 11 } : { text: '\f'.repeat(11), pageCount: 11 }),
+        ...over,
+      },
+      { [urlOf('2026-07-14')]: file },
+    );
+
+  it('a clean scan is read like a digital file: every roll call written, text source ocr, OCR text saved beside it', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-ok'), ['2026-07-14']);
+    expect(r.meetings).toEqual([expect.objectContaining({ date: '2026-07-14', status: 'read', textSource: 'ocr', rollCalls: 13, confirmed: 13, votes: 91, exceptions: [] })]);
+    const docs = store.writes.filter((w) => w.kind === 'document');
+    expect(docs.map((w) => [w.url, (w as { contentType?: string }).contentType])).toEqual([
+      [urlOf('2026-07-14'), undefined],
+      [`${urlOf('2026-07-14')}#ocr-text`, 'text/plain'],
+    ]);
+    // Votes hang off the PDF, not the OCR text copy.
+    const pdfId = store.documents.find((d) => d.url === urlOf('2026-07-14'))!.id;
+    expect(new Set([...store.rollCalls.values()].map((x) => x.documentId))).toEqual(new Set([pdfId]));
+    expect(r.exceptions).toEqual({});
+  });
+
+  it('the OCR text copy names the file, its sha256 and the engine, then holds exactly the text the parser read', async () => {
+    const store = recordingStore();
+    await run(store, ocrDeps('scan-ok'), ['2026-07-14']);
+    const sha = createHash('sha256').update(bytesFor('scan-ok')).digest('hex');
+    const copy = store.documents.find((d) => d.url.endsWith('#ocr-text'))!;
+    const text = new TextDecoder().decode(copy.bytes);
+    expect(text).toContain(`source_url: ${urlOf('2026-07-14')}`);
+    expect(text).toContain(`source_sha256: ${sha}`);
+    expect(text).toContain('engine: tesseract.js 7.0.0 (core 7.0.0 simd-lstm), model eng 4.0.0_best_int, 300 dpi (masthead at 600 dpi)');
+    expect(text.endsWith(TEXT['2026-07-14'])).toBe(true);
+  });
+
+  it('a roll call failing its own checks is refused on its own: the other 12 are written, it is its own exception', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-bad'), ['2026-07-14']);
+    expect(r.meetings).toEqual([expect.objectContaining({ status: 'ocr_partial', textSource: 'ocr', rollCalls: 13, confirmed: 12, votes: 84 })]);
+    expect([...store.rollCalls.keys()]).not.toContain('monroe-county-2026-07-14-item-6a-roll-call-01');
+    const sha = createHash('sha256').update(bytesFor('scan-bad')).digest('hex');
+    const ex = [...store.exceptions.values()];
+    expect(ex).toEqual([
+      expect.objectContaining({
+        cause: 'unparsed_roll_call', subject: `OCR roll call not clean ${sha} monroe-county-2026-07-14-item-6a-roll-call-01`,
+        detail: expect.objectContaining({ countyCause: 'ocr_roll_call', sha256: sha, meetingDate: '2026-07-14', causes: { bracket_mismatch: 1 } }),
+      }),
+    ]);
+    expect(r.exceptions).toEqual({ unparsed_roll_call: 1 });
+    expect(store.documents.some((d) => d.url.endsWith('#ocr-text'))).toBe(true);
+  });
+
+  it('a header that does not read writes nothing of the file: one exception by sha256 (an attendance name two edits away)', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-hdr'), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'ocr_unclean', confirmed: 0 });
+    expect(store.writes.filter((w) => w.kind === 'roll_call')).toEqual([]);
+    const sha = createHash('sha256').update(bytesFor('scan-hdr')).digest('hex');
+    const ex = [...store.exceptions.values()];
+    expect(ex.map((e) => e.subject)).toEqual([`OCR not clean ${sha}`]);
+    expect(ex[0].detail.causes).toEqual({ header_unread: 1 });
+    expect(JSON.stringify(ex[0].detail.problems)).toContain('Kate Wxltq');
+    // Control: the same file with the name as printed writes all 13 (scan-ok, above).
+  });
+
+  it('a header line left unread refuses the whole file even when every roll call passes its own checks', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-hdr2'), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'ocr_unclean', rollCalls: 13, confirmed: 0 });
+    const ex = [...store.exceptions.values()];
+    expect(ex).toHaveLength(1);
+    expect(ex[0].detail.causes).toEqual({ header_unread: 1 });
+  });
+
+  it('a vote-looking line left unread under a heading refuses the roll call under that heading, and only it', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-span'), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'ocr_partial', rollCalls: 13, confirmed: 12 });
+    const refused = [...store.exceptions.values()].filter((e) => e.subject.startsWith('OCR roll call not clean'));
+    expect(refused.map((e) => e.detail.rollCall)).toEqual(['monroe-county-2026-07-14-item-8a-roll-call-01']);
+    expect(refused[0].detail.causes).toEqual({ unparsed: 1 });
+  });
+
+  it('a heading out of order refuses the roll calls on either side of it, and only those', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-order'), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'ocr_partial', rollCalls: 13, confirmed: 10 });
+    const refused = [...store.exceptions.values()].filter((e) => e.subject.startsWith('OCR roll call not clean'));
+    expect(refused.map((e) => e.detail.rollCall)).toEqual([
+      'monroe-county-2026-07-14-item-8a-roll-call-01', 'monroe-county-2026-07-14-item-8-roll-call-01', 'monroe-county-2026-07-14-item-8c-roll-call-01',
+    ]);
+    expect(refused.map((e) => Object.keys(e.detail.causes as Record<string, number>))).toEqual([['agenda_order'], ['agenda_order'], ['agenda_order']]);
+  });
+
+  it('an unread sentence about a member leaving refuses every roll call after it, and none before', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-note'), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'ocr_partial', rollCalls: 13, confirmed: 6 });
+    expect([...store.rollCalls.values()].map((x) => x.rollCall.bill.number.replace('2026-07-14 item ', ''))).toEqual(['3', '6A', '6B', '7A', '7B', '8A']);
+  });
+
+  it('closed-list names: one-glyph slips of a seated member are read as that member, and the text copy lists them', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-feit'), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'read', confirmed: 13, votes: 91 });
+    const three = [...store.rollCalls.values()].map((x) => x.rollCall).find((x) => x.bill.number === '2026-07-14 item 3')!;
+    expect(three.votes.find((v) => v.politicianId === 'p-feitl')).toEqual({ politicianId: 'p-feitl', nameAsPrinted: 'Feitl', position: 'yea' });
+    const copy = new TextDecoder().decode(store.documents.find((d) => d.url.endsWith('#ocr-text'))!.bytes);
+    expect(copy).toMatch(/name_reads \(closed list, edit distance 1\): line 4 masthead "Liz Feit!" -> "Liz Feitl"; line 20 attendance "Liz Feit" -> "Liz Feitl"; line 50 vote "Feit!" -> "Feitl"/);
+    // Control: two edits away, the line is refused and so is its roll call (unknown_name), never read as Feitl.
+    const store2 = recordingStore();
+    const r2 = await run(store2, ocrDeps('scan-feit2'), ['2026-07-14']);
+    expect(r2.meetings[0]).toMatchObject({ status: 'ocr_partial', confirmed: 12 });
+    const ex = [...store2.exceptions.values()].find((e) => e.subject.includes('item-3-roll-call-01'))!;
+    expect(ex.detail.causes).toMatchObject({ unknown_name: 1 });
+  });
+
+  it('the same scan on the next run raises nothing new; a different misread of it, re-read, is a new record', async () => {
+    const store = recordingStore();
+    await run(store, ocrDeps('scan-bad'), ['2026-07-14']);
+    const r2 = await run(store, ocrDeps('scan-bad'), ['2026-07-14'], NOW, 'run-2');
+    expect(r2.exceptions).toEqual({});
+    // Same bytes, read differently (an engine change) and re-read on purpose: the refused roll call's detail changes.
+    const misread = ocrDeps('scan-bad', { ocrText: async () => ({ text: OCR['scan-bad2'], pageCount: 11, pages: [], engine: ENGINE, ms: 1 }) });
+    const r3 = await runCounty(store, CITY, 'run-3', NOW, misread, { only: ['2026-07-14'], rereadScans: true });
+    expect(r3.controlFailed).toBeNull();
+    expect(r3.exceptions).toEqual({ unparsed_roll_call: 1 });
+    const r4 = await runCounty(store, CITY, 'run-4', NOW, misread, { only: ['2026-07-14'], rereadScans: true });
+    expect(r4.exceptions).toEqual({});
+  });
+
+  it('a copier scan with a text layer is read by OCR, never from its layer (control: without OCR deps the layer is read)', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('copier-ok'), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'read', textSource: 'ocr', confirmed: 13 });
+    const sixA = [...store.rollCalls.values()].map((x) => x.rollCall).find((x) => x.bill.number === '2026-07-14 item 6A')!;
+    expect(sixA.votes.find((v) => v.politicianId === 'p-hawk')!.position).toBe('nay');
+    // Control: the same file with no scan detection reads the copier's layer, where Hawk's vote is flipped.
+    const store2 = recordingStore();
+    const r2 = await run(store2, ocrDeps('copier-ok', { detectScan: undefined }), ['2026-07-14']);
+    expect(r2.meetings[0]).toMatchObject({ textSource: 'text' });
+    const sixA2 = [...store2.rollCalls.values()].map((x) => x.rollCall).find((x) => x.bill.number === '2026-07-14 item 6A');
+    expect(sixA2?.votes.find((v) => v.politicianId === 'p-hawk')?.position).not.toBe('nay');
+  });
+
+  it('control re-read: a confirmed scan is OCRed again, and fails the control when a roll call written from it no longer reads', async () => {
+    const store = recordingStore();
+    await run(store, ocrDeps('scan-ok'), ['2026-07-14']);
+    const writes = store.writes.length;
+    ocrCalls = 0;
+    // Same bytes, but this engine now misreads 6A's bracket: the control must catch it before anything is written.
+    const drifted = ocrDeps('scan-ok', {
+      ocrText: async () => {
+        ocrCalls++;
+        return { text: OCR['scan-bad'], pageCount: 11, pages: [], engine: ENGINE, ms: 1 };
+      },
+    });
+    const r2 = await run(store, drifted, ['2026-05-26'], NOW, 'run-2');
+    expect(ocrCalls).toBe(1);
+    expect(r2.controlFailed?.subject).toMatch(/^control 2026-07-14 /);
+    expect(JSON.stringify(r2.controlFailed?.detail)).toContain('item-6a-roll-call-01: not confirmed from the saved copy');
+    expect(store.writes.length).toBe(writes);
+    // Positive side: the unchanged OCR passes the control.
+    const r3 = await run(store, ocrDeps('scan-ok'), ['2026-05-26'], NOW, 'run-3');
+    expect(r3.controlFailed).toBeNull();
+  });
+
+  describe('re-reading refused scans outside the 90-day window (local-record-reread-scans)', () => {
+    const LATER = new Date('2027-01-15T12:00:00Z'); // 07-14 is now older than the window
+    const reread = (store: RecordingStore, d: CountyDeps, runId: string, rereadScans = true) =>
+      runCounty(store, CITY, runId, LATER, d, { only: ['2026-07-14'], rereadScans });
+
+    it('an improved reading reaches an old scan: the weekly run skips it, the re-read writes the roll call it refused', async () => {
+      const store = recordingStore();
+      await runCounty(store, CITY, 'run-1', NOW, ocrDeps('scan-bad'), { only: ['2026-07-14'] });
+      expect(store.rollCalls.size).toBe(12);
+      const weekly = await reread(store, ocrDeps('scan-bad', { ocrText: async () => ({ text: OCR['scan-ok'], pageCount: 11, pages: [], engine: ENGINE, ms: 1 }) }), 'run-2', false);
+      expect(weekly.meetings.find((m) => m.date === '2026-07-14')).toMatchObject({ status: 'skipped' });
+      const improved = await reread(store, ocrDeps('scan-bad', { ocrText: async () => ({ text: OCR['scan-ok'], pageCount: 11, pages: [], engine: ENGINE, ms: 1 }) }), 'run-3');
+      expect(improved.controlFailed).toBeNull();
+      expect(improved.meetings.find((m) => m.date === '2026-07-14')).toMatchObject({ status: 'read', confirmed: 13 });
+      expect(store.rollCalls.size).toBe(13);
+    });
+
+    it('control: a digital file is not re-read, only scans whose OCR text copy is saved', async () => {
+      const store = recordingStore();
+      await runCounty(store, CITY, 'run-1', NOW, deps(), { only: ['2026-07-28'] });
+      const r = await runCounty(store, CITY, 'run-2', LATER, deps(), { only: ['2026-07-28'], rereadScans: true });
+      expect(r.meetings[0]).toMatchObject({ status: 'skipped' });
+    });
+
+    it('a re-read that disagrees with a roll call already written from the same copy writes nothing of the file', async () => {
+      const store = recordingStore();
+      await runCounty(store, CITY, 'run-1', NOW, ocrDeps('scan-ok'), { only: ['2026-07-14'] });
+      const before = store.writes.filter((w) => w.kind === 'roll_call').length;
+      // The control would catch this drift first; take it out of the way to show this guard on its own.
+      const noControl: RecordingStore = { ...store, controlCandidate: async () => null };
+      const worse = ocrDeps('scan-ok', { ocrText: async () => ({ text: OCR['scan-feit2'], pageCount: 11, pages: [], engine: ENGINE, ms: 1 }) });
+      const r = await reread(noControl, worse, 'run-2');
+      expect(r.meetings.find((m) => m.date === '2026-07-14')).toMatchObject({ status: 'blocked', confirmed: 0 });
+      expect(store.writes.filter((w) => w.kind === 'roll_call').length).toBe(before);
+      const ex = [...store.exceptions.values()].find((e) => e.subject.startsWith('OCR reading disagrees'))!;
+      expect(ex.detail.problems).toEqual(['monroe-county-2026-07-14-item-3-roll-call-01: written before, not confirmed by this reading']);
+    });
+  });
+
+  it('without OCR deps a scan is still needs_ocr, exactly as before OCR existed', async () => {
+    const store = recordingStore();
+    const r = await run(store, ocrDeps('scan-ok', { detectScan: undefined, ocrText: undefined }), ['2026-07-14']);
+    expect(r.meetings[0]).toMatchObject({ status: 'needs_ocr', rollCalls: 0 });
   });
 });

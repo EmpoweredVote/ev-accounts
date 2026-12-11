@@ -1,0 +1,160 @@
+{
+  "about": "Roll calls counted by eye from page images of six scanned minutes (2026-12-11), against which OCR is measured. Each OCR text beside this file is what ocr.ts gave for that PDF; the PDF itself is in ../scans/ only where it is small. To get any PDF again: .claude/skills/scout-jurisdiction/scripts/fetch-public-record.sh <url>, then compare its sha256.",
+  "files": [
+    {
+      "date": "2026-08-25",
+      "signed": false,
+      "pages": 15,
+      "minutesPages": "1-11",
+      "pdfInRepo": false,
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQAsMEHHROEPQJzD9Y87i_rSARjHbQ47LEoJBqnVyK8FrvU?e=IsivAT",
+      "sha256": "0d56ab4c446440b5eb187f6b97b133cd0769f20f09fdd23f3c293fd44811d132",
+      "rollCalls": 11,
+      "perPage": {
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 2,
+        "9": 1,
+        "10": 2
+      },
+      "mustRefuse": [
+        "8G: 'Hawk Pass', tally 4-0-2-1, bracket [Hawk - Pass; Henry, Wiltz – Abstain]: the reader records no Pass"
+      ]
+    },
+    {
+      "date": "2026-08-11",
+      "signed": false,
+      "pages": 59,
+      "minutesPages": "1-14 (14 is the signature page)",
+      "pdfInRepo": false,
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQCPGoUh-Zx5QZeDIGzBu7dAASYGn1THLtxutWBOdELFAIo?e=HohKz7",
+      "sha256": "2c34cbf15b300c37ac8d4762cf47bf54f774fa4d29dcfa896925b0e2a8de3296",
+      "rollCalls": 11,
+      "perPage": {
+        "4": 2,
+        "5": 1,
+        "6": 2,
+        "8": 1,
+        "9": 1,
+        "10": 2,
+        "11": 1,
+        "12": 1
+      },
+      "notes": "Hawk not present all meeting; every roll call 6-0 Unanimous with 6 names. 7A runs from page 3 onto page 4 (counted on 4, where its tally is), as does 8D from 9 onto 10.",
+      "mustRefuse": []
+    },
+    {
+      "date": "2026-02-10",
+      "signed": true,
+      "pages": 10,
+      "minutesPages": "1-9",
+      "pdfInRepo": false,
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQDF-EmqBg0fSbkyS7zssEm4AbepjPL9sAz6uQQ-mh6n4XQ?e=5Mbteb",
+      "sha256": "c82e1f4e9e607c21b437309278d17fc0e4b984a9b3186a2eea0acb0951c9298a",
+      "rollCalls": 10,
+      "perPage": {
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "notes": "Iversen not present all meeting. Page 5 roll call is 'on the amendment'. 'Feitl returned 7:52 PM.' has no 'to the meeting'. The footer prints the year 2025.",
+      "mustRefuse": [
+        "7A: 'Hawk Pass', tally 4-1-1, bracket [Hawk-Pass; Wiltz-No]: the reader records no Pass"
+      ]
+    },
+    {
+      "date": "2026-02-24",
+      "signed": false,
+      "pages": 19,
+      "minutesPages": "1-15",
+      "pdfInRepo": false,
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQCFdFXf6Un1TKKLbWzY6kM9AeCS8LZwhrWPycVSv62OEqk?e=nyCV2D",
+      "sha256": "efed8296d54ee1f7c9b084e8e908243e6cbc28245aa9797eae08ad201d3677f0",
+      "rollCalls": 18,
+      "perPage": {
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 2,
+        "14": 3
+      },
+      "votes": "Every roll call 7-0 except: 9A and 9E 6-1 (Hawk No); from 9L on Hawk has left (7:50 PM), so 6-0, and 11B 'strike item 1' failed 2-4 (Deckard, Crossley, Feitl, Henry No; Iversen, Wiltz Yes). 9Q runs from page 12 onto 13 (counted on 13). The roll call after headings H and I is on H's hiring-freeze request; the parser files it under 9I, the last heading printed.",
+      "mustRefuse": []
+    },
+    {
+      "date": "2025-10-14",
+      "signed": true,
+      "pages": 12,
+      "minutesPages": "1-12 (12 is the signature page)",
+      "pdfInRepo": true,
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/IQB1U07OIGHgSZMmP6LKAT9hAYxSPH9eTGSEF5hsh6M9d54?e=dx62bT",
+      "sha256": "3766d525f4e392343dc482a20429d2624abc626d097cb3f8fafc4512e4105a30",
+      "rollCalls": 13,
+      "perPage": {
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "8": 1,
+        "9": 1,
+        "10": 2,
+        "11": 1
+      },
+      "notes": "A Toshiba copier scan that carries the copier's own OCR as a text layer. Item 12E is printed after 12D though the agenda motion moved it.",
+      "mustRefuse": [
+        "12C: 'Wiltz Pass', tally 5-0-1 [Wiltz]: the reader records no Pass",
+        "11B amendment (page 8): 'Feitl returned to the meeting at 8:54 PM', then a 6-name roll call without Feitl, '6-0; Unanimous': the list disagrees with the notes"
+      ]
+    },
+    {
+      "date": "2025-08-26",
+      "signed": true,
+      "pages": 2,
+      "minutesPages": "1-2",
+      "pdfInRepo": true,
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EdjtRKK3F3pFgVHqtMXeNzUB-5qhf10Fn2auIm3qvSqGvQ?e=E88mdy",
+      "sha256": "a7cc2f32cf484c67f6e54d21c1cbe948e9bab6be220e93ee452caef9c4ca1267",
+      "rollCalls": 0,
+      "perPage": {},
+      "notes": "Special meeting, 4:01 PM. No roll call.",
+      "mustRefuse": []
+    },
+    {
+      "date": "2025-01-14",
+      "signed": true,
+      "pages": 17,
+      "minutesPages": "1-8, signature page 17 (pages 9-16 are a Chamber of Commerce exhibit)",
+      "pdfInRepo": false,
+      "url": "https://monroecounty99.sharepoint.com/:b:/s/TSDHelpdesk/EdxkLvnzW9FLqBjem2Mw820B7x6N0QX2Efljmvx4fQZmnQ?e=LgzST1",
+      "sha256": "91c62c20ae1fa8e135f582c6fc3ae67b9bb8e13fbea861142a69353e5df4afc2",
+      "rollCalls": 6,
+      "perPage": {
+        "4": 1,
+        "5": 2,
+        "6": 1,
+        "7": 2
+      },
+      "notes": "The masthead prints 'Vacant' (Feitl starts 2025-01-19). All six roll calls 5-0 Unanimous. 'ADDED: Item 8F' is not a heading, so the parser files the 8F roll call under 8E. The adjournment heading prints '13 14.' (a struck-through 13).",
+      "mustRefuse": [
+        "the whole file: the struck-through '13 14.' heading breaks agenda order"
+      ]
+    }
+  ]
+}

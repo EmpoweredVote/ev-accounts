@@ -116,6 +116,10 @@ export const JOBS: Record<string, JobFn> = {
   // before anything is confirmed. A city runs only when `enabled` in data/local-record/cities.json. Fails (non-zero
   // exit) when a NEW exception is logged, so job health shows it. LOCAL_RECORD_DRY_RUN=1 rolls every city back.
   'local-record': () => runLocalRecordJob(),
+  // By hand, not scheduled: the same run, but every Monroe County scan already OCR'd is read again whatever its date,
+  // so an OCR or reader change reaches the older refused scans. Same checks; a roll call already written must read the
+  // same or nothing of that file is written. LOCAL_RECORD_DRY_RUN=1 works as for local-record.
+  'local-record-reread-scans': () => runLocalRecordJob(undefined, { rereadScans: true }),
   // Topic tags for bills, votes and council items (CA_0440, design docs/superpowers/specs/2026-11-29-record-topic-tags-
   // design.md). Drains essentials.bill_topic_queue, which legiscan, federal-bills and local-record fill. Every bill,
   // federal included since 2026-12-01, is coded by the AI model against the subject list. The model runs on the

@@ -30,13 +30,17 @@ export interface CountyMeetingNote {
   line: number;
 }
 
-/** A vote as printed on a roll-call line. 'absent' is accepted because the county may print it; neither fixture does. */
-export type CountyVote = Side | 'absent';
+/**
+ * A vote as printed on a roll-call line. 'absent' is accepted because the county may print it; neither fixture does.
+ * 'pass' is printed on scans (2025-10-14, 2026-02-10, 2026-08-25). It is written as not voting only when the result
+ * line prints a fourth number counting the Passes (check.ts gate 2b); otherwise the roll call is refused.
+ */
+export type CountyVote = Side | 'absent' | 'pass';
 
 export interface CountyVoteLine {
   nameAsPrinted: string;
   vote: CountyVote;
-  /** The vote word exactly as printed ('Yes', 'No', 'Abstain', 'Absent'). */
+  /** The vote word exactly as printed ('Yes', 'No', 'Abstain', 'Absent', 'Pass'). */
   printed: string;
 }
 
@@ -51,10 +55,20 @@ export interface CountyMotion {
 export interface CountyResult {
   outcome: 'passed' | 'failed';
   tally: PrintedTally;
+  /**
+   * A fourth printed number, "4-0-2-1" (2026-08-25: 4 Yes, 0 No, 2 Abstain, 1 Pass), or null when the line prints
+   * three or fewer. The only printed form that counts a Pass apart from Yes, No and Abstain.
+   */
+  passCount: number | null;
   /** 'Unanimous' | 'Majority' as printed (case kept). */
   label: string;
   /** Names inside the brackets, or null when the line prints no brackets. */
   bracketNames: string[] | null;
+  /**
+   * The vote word printed after each bracket name ("[Henry- Abstain]" -> ['Abstain']), in the order of
+   * `bracketNames`; null when the brackets print names only. Scanned minutes print labels; digital ones do not.
+   */
+  bracketLabels: string[] | null;
   verbatim: string;
 }
 
@@ -105,8 +119,19 @@ export interface CountyMinutesParse {
   notes: CountyMeetingNote[];
   rollCalls: CountyRollCall[];
   voiceVotes: CountyVoiceVote[];
+  /** Every agenda heading read, in order: '1', '2', '7', '7A', '7B', ... (see agendaOrderProblems). */
+  agendaHeadings: { item: string; line: number }[];
+  /** Column-0 lines shaped like a heading that did not read as one ("2       PLEDGE ..."). Held against OCR text only. */
+  headingLike: string[];
   /** Blocks that look like a vote but could not be read, verbatim. Nothing in here was guessed at. */
   unparsed: string[];
+  /**
+   * Where each `unparsed` entry was, in the same order: its first line, and what kind of text it was. 'header': the
+   * masthead or the attendance list (who is a member, who is in the room); 'note': a sentence about a member leaving
+   * or returning (it changes who is on every later roll); 'vote': anything else that looks like a vote. A scan writes
+   * a roll call only when none of these is near it (run.ts scanRead).
+   */
+  unparsedAt: { line: number; kind: 'header' | 'note' | 'vote' }[];
 }
 
 /** Why a roll call failed its checks. */
@@ -123,6 +148,8 @@ export type CountyCheckCause =
   | 'duplicate_member'
   /** The members on the roll differ from those present (attendance minus departures). */
   | 'member_count_mismatch'
+  /** A member printed "Pass" and the tally prints no fourth number counting it apart (gate 2b). */
+  | 'pass_not_counted'
   /** The printed outcome or label contradicts the tally ("Failed" on 7-0, "Unanimous" with a No). */
   | 'outcome_conflict';
 
