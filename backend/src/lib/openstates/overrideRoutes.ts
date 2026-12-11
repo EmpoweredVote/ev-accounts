@@ -7,8 +7,9 @@
  * convert.py alone (choose_person). convert.py writes, by Open States row id, each dump row an entry moves; the
  * importer keeps that row under the member it names (billHistory.ts). No rule is copied here.
  *
- * The file must be written for this extract and these name_overrides.json bytes, or it is refused: a stale list
- * would move rows by entries that are gone.
+ * The file must be written for this extract and this name_overrides.json, or it is refused: a stale list would move
+ * rows by entries that are gone. A file that names name_overrides_state_sha256 (convert.py, fu6 on) is checked against
+ * its own state's entries only; an older file, against the whole file's bytes.
  *
  * `by: "official_list"` (ADR 0010 § 5, "A vote with no person id", amended 2026-12-07): a dump vote with no person id
  * that the legislature's own member list for the session links (convert.py official_list_person). Votes only. The file
@@ -35,7 +36,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { sha256File } from './legislatureHistory.js';
+import { nameOverridesStaleReason, sha256File } from './legislatureHistory.js';
 import { readCopyTsv } from './copyTsv.js';
 
 export interface OverrideRoute {
@@ -86,9 +87,8 @@ export function readOverrideRoutes(file: string, state: string, extractDir: stri
   if (j.extract_meta?.extracted_at !== meta.extracted_at || j.extract_meta?.dump !== meta.dump) {
     throw new Error(`${file}: written for another extract (${j.extract_meta?.dump} ${j.extract_meta?.extracted_at}; this one ${meta.dump} ${meta.extracted_at}). Re-run convert.py --override-routes.`);
   }
-  if (j.name_overrides_sha256 !== sha256File(overridesFile)) {
-    throw new Error(`${file}: written for other name_overrides.json bytes (stale). Re-run convert.py --override-routes.`);
-  }
+  const stale = nameOverridesStaleReason(j, overridesFile, state);
+  if (stale) throw new Error(`${file}: ${stale}. Re-run convert.py --override-routes.`);
   type ListFile = { url?: string; path?: string; sha256?: string };
   const lists: Record<string, ListFile[]> = {};
   for (const [session, l] of Object.entries((j.official_lists ?? {}) as Record<string, ListFile | ListFile[]>)) {

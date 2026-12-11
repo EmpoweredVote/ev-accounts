@@ -6,7 +6,8 @@
 # was then compared on all 34 roll calls where the two differ (40 member differences). Each roll call was read from the
 # official iga.in.gov PDF as a page image (not extracted text), on 2026-12-05. In all 40 the official roll call agrees
 # with Open States, not LegiScan; all 34 official tallies equal Open States' tallies. All 34 are House roll calls.
-# kind: member (one member's position) | tally (the roll call's official yea and nay counts, written on every stored row).
+# kind: member (one member's position) | tally (the roll call's official yea and nay counts, written on every stored row) | result
+# (the official outcome, passed or failed, where LegiScan's passed flag says the other; legiscan_vote = LegiScan's, official_vote = the record's).
 # official_vote uses LegiScan's own labels (Yea, Nay, Absent = the journal's Excused, NV = Not Voting); official_label is
 # the journal's word.
 # wrong_person (disk-gaps W4, 2026-12-08): LegiScan MI 1808 lists Ricky Outman (people 10852, Senate SD-33) on House roll calls
@@ -2408,3 +2409,15 @@ tally	2160	1599007	HB42	2025-05-27						30	1	https://journals.senate.texas.gov/S
 tally	2160	1599012	HB2240	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
 tally	2160	1599013	HB2240	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
 tally	2160	1599019	HB26	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+# result (follow-ups run 5, 2026-12-11): TX 88R (2003) / 89R (2160) Senate. Seven "Amendment fails of adoption" roll calls that
+# LegiScan marks passed (passed = 1). The Senate Journal prints "The amendment ... was read and failed of adoption by the following
+# vote" with fewer yeas than nays (each roll call's tally row above, from the same page). The weekly job writes `result` from LegiScan's
+# flag on every refresh, so it rewrote any fix; a result row makes it (and the disk planner) write the journal's outcome. The stored
+# rows were set to `failed` by a migration of this run (old values in its header). Found by run 4 C1c (9x-tx-same-as-previous, decision 3).
+result	2003	1279276	SB610	2023-03-20			passed	failed	failed of adoption, Yeas 8, Nays 23			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+result	2003	1324636	HB19	2023-05-12			passed	failed	failed of adoption, Yeas 11, Nays 19			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+result	2003	1330704	HB1526	2023-05-21			passed	failed	failed of adoption, Yeas 10, Nays 21			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+result	2160	1522172	SB3	2025-03-19			passed	failed	failed of adoption, Yeas 8, Nays 23			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+result	2160	1528506	SB24	2025-03-26			passed	failed	failed of adoption, Yeas 9, Nays 18			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+result	2160	1561430	SB2253	2025-04-29			passed	failed	failed of adoption, Yeas 11, Nays 17			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+result	2160	1578467	HB18	2025-05-25			passed	failed	failed of adoption, Yeas 9, Nays 22			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM

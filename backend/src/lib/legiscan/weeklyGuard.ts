@@ -17,6 +17,7 @@
  *   member       a member's position: the official value is written in place of LegiScan's.
  *   tally        the roll call's yea and nay: the official counts are written.
  *   date         an undated roll call gets its official date (the importer would write today's).
+ *   result       the roll call's official outcome (passed/failed) where LegiScan's `passed` flag says the other: written on every row.
  *   not_a_bill   a bill number the legislature does not hold: the bill is not created.
  *
  * One difference, on purpose. The disk planner throws when a row no longer matches its dataset ("stale"): a person runs it
@@ -56,6 +57,8 @@ export interface GuardTally {
   /** Roll calls written with the official yea and nay. */
   talliesApplied: number;
   datesApplied: number;
+  /** Roll calls written with the official result in place of LegiScan's (result rows). */
+  resultsApplied: number;
   /** Bills not created (not_a_bill). */
   notABill: number;
   /** Rows that no longer match the dataset: `<ST> <session> <kind> <roll call>[/<people_id>]: <why>`. */
@@ -63,7 +66,7 @@ export interface GuardTally {
 }
 
 export const emptyGuardTally = (): GuardTally => ({
-  wrongBill: 0, listedCopy: 0, membersCorrected: 0, membersLeftOut: 0, talliesApplied: 0, datesApplied: 0, notABill: 0, stale: [],
+  wrongBill: 0, listedCopy: 0, membersCorrected: 0, membersLeftOut: 0, talliesApplied: 0, datesApplied: 0, resultsApplied: 0, notABill: 0, stale: [],
 });
 
 /** Adds one tally into another (the run's totals). */
@@ -71,6 +74,7 @@ export function addGuardTally(into: GuardTally, from: GuardTally | undefined): v
   if (!from) return;
   into.wrongBill += from.wrongBill; into.listedCopy += from.listedCopy; into.membersCorrected += from.membersCorrected;
   into.membersLeftOut += from.membersLeftOut; into.talliesApplied += from.talliesApplied; into.datesApplied += from.datesApplied;
+  into.resultsApplied += from.resultsApplied ?? 0;
   into.notABill += from.notABill;
   for (const s of from.stale) if (!into.stale.includes(s)) into.stale.push(s);
 }
@@ -83,6 +87,7 @@ export class WeeklyGuard {
   private readonly tallyFix = new Map<number, Correction>();
   private readonly wrongBill = new Map<number, Correction>();
   private readonly dateFix = new Map<number, Correction>();
+  private readonly resultFix = new Map<number, Correction>();
   private readonly notABillFix = new Map<string, Correction>();
   private readonly copies: Set<string>;
   private readonly counted = new Set<string>();
@@ -96,6 +101,7 @@ export class WeeklyGuard {
       else if (c.kind === 'tally') this.tallyFix.set(c.rollCallId, c);
       else if (c.kind === 'wrong_bill') this.wrongBill.set(c.rollCallId, c);
       else if (c.kind === 'date') this.dateFix.set(c.rollCallId, c);
+      else if (c.kind === 'result') this.resultFix.set(c.rollCallId, c);
       else if (c.kind === 'not_a_bill') this.notABillFix.set(c.billNumber, c);
     }
     this.copies = new Set(sessionCopies(copies, state, 'legiscan', String(sessionId)).copies.keys());
@@ -104,7 +110,7 @@ export class WeeklyGuard {
   /** Rows this guard holds for its session (0: the guard changes nothing). */
   get size(): number {
     return this.memberFix.size + this.wrongPerson.size + this.tallyFix.size + this.wrongBill.size + this.dateFix.size +
-      this.notABillFix.size + this.copies.size;
+      this.resultFix.size + this.notABillFix.size + this.copies.size;
   }
 
   private once(key: string, bump: () => void): void {
@@ -171,6 +177,20 @@ export class WeeklyGuard {
     if (!t) return null;
     this.once(`tl|${rcId}`, () => this.tally.talliesApplied++);
     return { yea: t.officialYea!, nay: t.officialNay! };
+  }
+
+  /**
+   * The official result to write in place of LegiScan's, or null (LegiScan's own stands). Applied only while LegiScan still gives
+   * the value the row names: once LegiScan's `passed` flag agrees with the record, its own value is the record's (nothing to
+   * correct, nothing stale; the flag has only the two values).
+   */
+  officialResult(rc: Json): string | null {
+    const id = Number(rc.roll_call_id);
+    const r = this.resultFix.get(id);
+    if (!r) return null;
+    if ((rc.passed === 1 ? 'passed' : 'failed') !== r.legiscanVote) return null;
+    this.once(`rs|${id}`, () => this.tally.resultsApplied++);
+    return r.officialVote;
   }
 
   /** The official date of an undated roll call, or null (the dataset's own date stands). */

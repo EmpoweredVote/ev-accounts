@@ -200,7 +200,35 @@ describe('corrections from the official roll call', () => {
   it("sets a held member's position and the roll call's tally to the official values", () => {
     const p = run([fix({}), fix({ kind: 'tally', peopleId: null, legiscanVote: '', officialVote: '', officialYea: 69, officialNay: 28 })]);
     expect(p.votes.map((v) => [v.politicianId, v.position, v.yeaCount, v.nayCount])).toEqual([['pol-1', 'yea', 69, 28], ['pol-2', 'yea', 69, 28]]);
-    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, wrongPersonMoved: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0 });
+    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2, wrongPersonDropped: 0, wrongPersonMoved: 0, notABillDropped: 0, wrongBillDropped: 0, datesApplied: 0, resultsApplied: 0 });
+  });
+
+  it('writes the official result of a roll call LegiScan marks the other way (TX Senate 88R SB 610: "Amendment fails", passed 1)', () => {
+    const rs = (o: Partial<Correction> = {}) => fix({ kind: 'result', peopleId: null, legiscanVote: 'passed', officialVote: 'failed', ...o });
+    expect(run([]).votes.filter((v) => v.externalVoteId === 'legiscan-500').map((v) => v.result)).toEqual(['passed', 'passed']);
+    const p = run([rs()]);
+    expect(p.votes.filter((v) => v.externalVoteId === 'legiscan-500').map((v) => [v.politicianId, v.position, v.result])).toEqual([['pol-1', 'yea', 'failed'], ['pol-2', 'nay', 'failed']]);
+    expect(p.corrected).toMatchObject({ resultsApplied: 1 });
+  });
+
+  it('refuses a result row the dataset no longer matches (LegiScan now gives the official result, or another bill), or that matches nothing', () => {
+    const rs = (o: Partial<Correction> = {}) => fix({ kind: 'result', peopleId: null, legiscanVote: 'passed', officialVote: 'failed', ...o });
+    expect(() => run([rs({ rollCallId: 501 })])).toThrow(/result 501.*dataset says failed.*stale/);
+    expect(() => run([rs({ billNumber: 'HB1002' })])).toThrow(/result 500.*HB1001.*stale/);
+    expect(() => run([rs({ rollCallId: 777 })])).toThrow(/match nothing.*result 777/);
+  });
+
+  it('parses a result row: roll call, bill, LegiScan\'s result and the official one (passed|failed, different), no people or tally', () => {
+    const head = 'kind\tlegiscan_session_id\troll_call_id\tbill\tdate\tpeople_id\tmember\tlegiscan_vote\tofficial_vote\tofficial_label\tofficial_yea\tofficial_nay\tofficial_url';
+    const ok = `${head}\nresult\t2003\t1279276\tSB610\t2023-03-20\t\t\tpassed\tfailed\tfailed of adoption, Yeas 8, Nays 23\t\t\thttps://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM\n`;
+    expect(parseCorrections(ok).map((c) => [c.kind, c.rollCallId, c.billNumber, c.peopleId, c.legiscanVote, c.officialVote])).toEqual([['result', 1279276, 'SB610', null, 'passed', 'failed']]);
+    expect(() => parseCorrections(ok.replace('\tSB610\t', '\t\t'))).toThrow(/result row/);
+    expect(() => parseCorrections(ok.replace('2023-03-20\t\t', '2023-03-20\t5\t'))).toThrow(/result row/);
+    expect(() => parseCorrections(ok.replace('\tpassed\tfailed\t', '\tfailed\tfailed\t'))).toThrow(/result row/);
+    expect(() => parseCorrections(ok.replace('\tpassed\tfailed\t', '\tpassed\tFails\t'))).toThrow(/result row/);
+    expect(() => parseCorrections(ok.replace('\tpassed\tfailed\t', '\t\tfailed\t'))).toThrow(/result row/);
+    expect(() => parseCorrections(ok.replace('\t\t\thttps', '\t8\t23\thttps'))).toThrow(/result row/);
+    expect(() => parseCorrections(ok + ok.split('\n')[1] + '\n')).toThrow(/twice/);
   });
 
   it('with a series, leaves a correction on a bill outside it to the whole row, and still uses one inside it', () => {

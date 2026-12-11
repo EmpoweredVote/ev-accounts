@@ -2034,6 +2034,17 @@ def sha256_of(path):
     return hashlib.sha256(open(path, "rb").read()).hexdigest() if os.path.exists(path) else None
 
 
+def name_overrides_state_sha256(path, st):
+    """The fingerprint of ONE state's entries of name_overrides.json (keys "<ST>:…"; notes and other states left out):
+    sha256 of the JSON array of [key, value] pairs sorted by key, compact, UTF-8. The importer computes the same value
+    (legislatureHistory.ts nameOverridesStateSha256) and checks a routes or labels file on it alone, so an entry added
+    for another state no longer stales this state's files (fu6: one MS entry staled 19 routes files). None if missing."""
+    if not os.path.exists(path):
+        return None
+    pairs = sorted([k, v] for k, v in json.load(open(path, encoding="utf-8")).items() if k.startswith(st + ":"))
+    return hashlib.sha256(json.dumps(pairs, separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
 def choose_person(sid, pid, name, ch, vote=False, stats=None):
     """The person convert.py puts on one row: a member vote (vote=True), or a sponsorship or committee vote, given the
     person Open States tied it to (pid, or None), the printed name and the chamber. Returns (person id or None, how
@@ -2235,7 +2246,8 @@ if a.override_routes:
                          for i, d in sorted(MI_DS.items()) if d and any(l["session"] == i for l in leads.values())})
     counts = {f"{k} by {h}": c for (k, h), c in sorted(n.items())}
     json.dump({"state": ST, "extract": os.path.relpath(X, WORK), "extract_meta": {"dump": meta.get("dump"), "extracted_at": meta.get("extracted_at")},
-               "name_overrides_sha256": sha256_of(OVR_PATH), "sessions": sorted(want) or None,
+               "name_overrides_sha256": sha256_of(OVR_PATH), "name_overrides_state_sha256": name_overrides_state_sha256(OVR_PATH, ST),
+               "sessions": sorted(want) or None,
                "written_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
                # one list a session (South Dakota), or one a chamber (Colorado's one list stands for both: a list of one)
                "official_lists": {i: ({"url": OFFICIAL_LIST_FILES[i][0], "path": OFFICIAL_LIST_FILES[i][1], "sha256": sha256_of(OFFICIAL_LIST_FILES[i][1])}
@@ -2290,6 +2302,7 @@ if a.labels_only:
         out = f[:-len(".json")] + ".labels.json"
         json.dump({"state": ST, "session": sp["session"],
                    "supplement_sha256": sha256_of(f), "name_overrides_sha256": sha256_of(OVR_PATH),
+                   "name_overrides_state_sha256": name_overrides_state_sha256(OVR_PATH, ST),
                    "extract": os.path.relpath(X, WORK), "extract_meta": meta,
                    "written_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
                    "kinds": dict(collections.Counter(str(r["kind"]) for r in rows_out)),

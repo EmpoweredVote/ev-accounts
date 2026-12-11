@@ -5,7 +5,7 @@ lists, by Open States row id, the rows name_overrides.json moves to another pers
 convert.py's own rules: a label entry for a voter or sponsor with no person id (a sponsor row through the other-chamber
 rule too), a person entry for a row tied to the wrong person. Rows another rule (the roster) settles are not listed.
 Reuses the made-up extract of test_convert_person_override.py; nothing outside a temporary folder is read or written."""
-import copy, json, os, subprocess, sys
+import copy, hashlib, json, os, subprocess, sys
 
 import test_convert_person_override as base
 
@@ -74,3 +74,25 @@ def test_no_overrides_no_routes(tmp_path):
     assert r.returncode == 0, r.stdout + r.stderr
     j = json.load(open(f))
     assert j["votes"] == {} and j["sponsorships"] == {} and "no row moved" in r.stdout
+
+
+def state_sha(pairs):
+    """The state fingerprint restated: sha256 of the sorted [key, value] pairs as compact UTF-8 JSON (the importer's
+    legislatureHistory.ts nameOverridesStateSha256 pins the same value for a shared fixture)."""
+    return hashlib.sha256(json.dumps(sorted([k, v] for k, v in pairs.items()), separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest()
+
+
+def test_records_the_fingerprint_of_its_own_state_entries_only(tmp_path):
+    # fu6 (2026-12-11): one MS entry staled every other state's routes file, because each recorded the whole file's
+    # bytes. The file now also records its own state's entries' fingerprint, which the importer checks instead.
+    own = {**base.SWAPS, **LABEL}
+    r, f, _ = routes(str(tmp_path / "a"), own)
+    assert r.returncode == 0, r.stdout + r.stderr
+    a = json.load(open(f))["name_overrides_state_sha256"]
+    assert a == state_sha({k: v for k, v in own.items() if k.startswith("ZZ:")})
+    r, f, _ = routes(str(tmp_path / "b"), {**own, "MS:20171E:L:Barnett": "ocd-person/other", "_MS_note": "x"})
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert json.load(open(f))["name_overrides_state_sha256"] == a
+    r, f, _ = routes(str(tmp_path / "c"), {**own, "ZZ:2019:H:Other": ANN})
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert json.load(open(f))["name_overrides_state_sha256"] != a

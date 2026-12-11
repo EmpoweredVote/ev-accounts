@@ -98,8 +98,12 @@ would skip these rows. So that it keeps them, with the same rules, run
 entry moves (label or person form, through the other-chamber rule and roll calls filed under the whole legislature
 alike), and stops without writing a dataset folder or touching the registry. Rows the other rules (roster, bridge)
 settle are not listed: the database never links by name. Pass the file to the importer as `--override-routes <file>`;
-it refuses a file written for another extract or other `name_overrides.json` bytes, and a row the extract ties to
-someone else. Re-run it after every change to `name_overrides.json`. Measured on South Dakota 2017–2026 (2026-12-07):
+it refuses a file written for another extract or for other entries of its state in `name_overrides.json`, and a row
+the extract ties to someone else. The file records `name_overrides_state_sha256`, the fingerprint of its own state's
+entries only (`<ST>:…` keys; notes and other states left out), so an entry added for one state leaves every other
+state's file current (fu6, 2026-12-11: before it, one MS entry staled 19 files). A file written before that field
+is checked on the whole file's bytes. Re-run it, and repoint `backend/data/bill-history/required-routes.tsv`, in the
+same PR as every change to that state's entries. `--labels-only` files carry the same field and the same check. Measured on South Dakota 2017–2026 (2026-12-07):
 8,545 member votes and 1,580 sponsorships kept that were skipped before. Tests:
 `test_convert_override_routes.py`, `src/lib/openstates/overrideRoutes.test.ts`.
 The merge for a session we hold from LegiScan (`scripts/bill-history/openstates-merge.ts`, Open States base) takes the same

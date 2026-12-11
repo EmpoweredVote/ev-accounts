@@ -19,7 +19,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { buildTxSenateLabels, buildTxSenateSupplement, parseLabelMap, parseTxSenateJournalDay, type JournalDay } from '../../src/lib/openstates/txSenateJournal.js';
-import { sha256File } from '../../src/lib/openstates/legislatureHistory.js';
+import { nameOverridesStateSha256, sha256File } from '../../src/lib/openstates/legislatureHistory.js';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const argv = process.argv.slice(2);
@@ -56,6 +56,8 @@ const labels = buildTxSenateLabels(supplement, map, {
   supplementSha256: sha256File(supFile)!, nameOverridesSha256: sha256File(path.join(work, 'name_overrides.json')),
   extract: `tx-senate-journal.ts: ${files.length} pages (sha256 ${pageSha.digest('hex')}), label map ${path.basename(labelsFile)} sha256 ${sha256File(labelsFile)}`,
 });
+// fu6: checked on this state's entries alone (legislatureHistory.ts nameOverridesStaleReason).
+labels.name_overrides_state_sha256 = nameOverridesStateSha256(path.join(work, 'name_overrides.json'), supplement.state);
 fs.writeFileSync(path.join(dir, `${session}.labels.json`), JSON.stringify(labels, null, 1));
 
 const by = (k: (v: (typeof votes)[number]) => string) => votes.reduce<Record<string, number>>((a, v) => { a[k(v)] = (a[k(v)] ?? 0) + 1; return a; }, {});
