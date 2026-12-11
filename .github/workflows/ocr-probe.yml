@@ -1,5 +1,5 @@
 # TEMPORARY (PR #2195, 2026-12-12). Probe 4. (a) The full Monroe County stand-in run on ARM Linux, Node 22, printing
-# the whole summary JSON into the log (artifact downloads are not reachable from the session that reads this), for
+# the whole summary JSON and every written roll call's votes into the log (artifact downloads are not reachable from the session that reads this), for
 # expected-summary-arm64.json. (b) The byte-for-byte OCR test in ocr.test.ts on x86 Linux: on Node 26 (expected to
 # fail: pdfjs renders glyph paths as Float16 there), and on Node 22 with OCR_CORE_BUILD switched back to relaxed SIMD
 # (one change; expected to pass, since the builds give identical text). Removed once read.
@@ -27,8 +27,10 @@ jobs:
           cache-dependency-path: backend/package-lock.json
       - run: npm ci
       - run: |
-          npx tsx scripts/local-record/county-standin-run.ts --all --now 2026-12-11 --twice --reread-scans --summary /tmp/summary.json 2>&1 | grep -v -E "Image too small|Line cannot"
+          npx tsx scripts/local-record/county-standin-run.ts --all --now 2026-12-11 --twice --reread-scans --summary /tmp/summary.json --out /tmp/out.json 2>&1 | grep -v -E "Image too small|Line cannot"
           echo "SUMMARY-JSON-BEGIN"; base64 -w0 /tmp/summary.json; echo; echo "SUMMARY-JSON-END"
+          node -e "const o=require('/tmp/out.json'); const r=o.writes.filter(w=>w.kind==='roll_call').map(w=>[w.externalVoteId,w.outcome,w.votes.map(v=>v.nameAsPrinted+':'+v.position).join(',')].join(' ')); require('fs').writeFileSync('/tmp/rc.txt', r.join('\\n'))"
+          echo "ROLLCALLS-BEGIN"; base64 -w0 /tmp/rc.txt; echo; echo "ROLLCALLS-END"
   byte-test:
     strategy:
       fail-fast: false
