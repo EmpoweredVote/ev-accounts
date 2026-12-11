@@ -299,8 +299,7 @@ async function applyPlans(): Promise<boolean> {
     const otherSource = before && (before.votesOther > 0 || before.billsOther > 0);
     if (otherSource) {
       const again = await snapshotSession((sql, params) => pool.query(sql, params), sessionId, [...onlyPeople!]);
-      const per: Record<string, number> = Object.fromEntries([...onlyPeople!].map((id) => [id, 0]));
-      for (const v of p.votes) per[v.politicianId] = (per[v.politicianId] ?? 0) + 1;
+      const per = expectedPerPerson([...onlyPeople!], p.votes, before!, noVotes);
       const d2 = onlyPeopleDiffs(before!, again, { planBills: c.bills, perPerson: per, cosponsorsInserted: written!.cosponsorsInserted, cosponsorsDropped: written!.cosponsorsDroppedAsSponsor });
       console.log(`  read back: rows of another source held (votes ${n(before!.votesOther)}, bills ${n(before!.billsOther)}), so not compared with the full plan (${diffs.join('; ') || 'no difference'}); before/after after COMMIT → ${d2.length ? 'MISMATCH: ' + d2.join('; ') : 'only the named people\'s rows changed'}`);
       if (d2.length) ok = false;
