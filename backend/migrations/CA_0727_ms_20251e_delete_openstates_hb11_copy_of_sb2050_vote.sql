@@ -1,6 +1,8 @@
 -- CA_0727_ms_20251e_delete_openstates_hb11_copy_of_sb2050_vote.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 4,
 -- worker C2b: 9x MS no-id surnames, 20251E SB 2050 / HB 11; Chris's ruling of 2026-12-10, run-4 rule 12).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=116; gates passed). Re-run (dry run after apply): delete 0.
+-- Read back: no dfa204b9 row left; 3df4c723 holds 45 yea, 62 nay, 9 not voting. IO ~560 blocks read (~4.5 MB). DB size unchanged.
 --
 -- =====================================================================================================================
 -- CA_0727: MS 2025 1st Extraordinary (20251E) — delete the 116 stored rows of Open States roll call ocd-vote/dfa204b9-345e-4496-a300-85f23ff790b9:
