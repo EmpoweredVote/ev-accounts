@@ -78,6 +78,42 @@ describe('evaluate', () => {
     expect(problems[0].what).toMatch(/failed run/);
   });
 
+  // frozen-invariant-assert (weekly) failed 2026-12-07 06:33; the 24h window showed it in ONE email, then it
+  // vanished for the six days until its next run, still broken.
+  it('keeps reporting a job whose latest run failed after the 24h window has passed', () => {
+    const weekly = job({
+      jobname: 'frozen-invariant-assert', schedule: '33 6 * * 1', last_start: ago(4 * 1440), fails: 0,
+      latest_run_failed: true, latest_fail_message: 'ERROR:  frozen invariant NOT OK\n ROWS NOT REGISTERED',
+    });
+    const [p, ...rest] = evaluate({ ...base, pgCron: [weekly] });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('frozen-invariant-assert');
+    expect(p.what).toBe(`its latest run (${ago(4 * 1440).toISOString()}) failed and none has passed since — ERROR: frozen invariant NOT OK ROWS NOT REGISTERED`);
+    expect(p.since).toEqual(ago(4 * 1440));
+  });
+
+  it('reports a latest-run failure inside the 24h window once, as the 24h line', () => {
+    const problems = evaluate({ ...base, pgCron: [job({ fails: 1, first_fail_at: ago(60), newest_fail_at: ago(60), newest_fail_message: 'boom', latest_run_failed: true, latest_fail_message: 'boom' })] });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].what).toMatch(/^1 failed run in the last 24h/);
+  });
+
+  it('does not report an old failure once a later run passed, nor the latest failure of a paused job', () => {
+    expect(evaluate({ ...base, pgCron: [job({ latest_run_failed: false })] })).toEqual([]);
+    expect(evaluate({ ...base, pgCron: [job({ active: false, last_start: ago(99_999), latest_run_failed: true, latest_fail_message: 'x' })] })).toEqual([]);
+  });
+
+  // ev-jobs-trivia-pipeline was suspended on purpose 2026-12-09 (ev-infra #36), and job-health reported it every day.
+  it('stays silent on a Render job marked suspended, until it runs again', () => {
+    const suspendedSince = ago(3 * 1440);
+    const quiet = { job: 'ev-jobs-trivia-pipeline', newest: ago(3 * 1440 + 30), maxAgeMinutes: 9 * 1440, suspendedSince };
+    expect(evaluate({ ...base, proofs: [{ ...quiet, newest: ago(99 * 1440) }] })).toEqual([]);
+    expect(evaluate({ ...base, proofs: [{ ...quiet, newest: null }] })).toEqual([]);
+    const [p] = evaluate({ ...base, proofs: [{ ...quiet, newest: ago(60) }] });
+    expect(p.job).toBe('ev-jobs-trivia-pipeline');
+    expect(p.what).toMatch(/^marked suspended since .* but it ran at .*: if it was resumed, remove suspendedSince/);
+  });
+
   it('flags stale and missing Render proofs', () => {
     const problems = evaluate({
       ...base,

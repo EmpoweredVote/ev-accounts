@@ -67,10 +67,13 @@ const DAYS = 24 * HOURS;
 /**
  * Render cron jobs and the durable write that proves each one ran.
  *
+ * A service suspended on purpose carries `suspendedSince`: its staleness is not reported, but a run after that
+ * date is (the mark is then stale).
+ *
  * Deliberately NOT here — Render's own failure email is its only watcher:
  *  - ev-jobs-trivia-election-detection: writes nothing on a day with zero races.
  */
-const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> = [
+const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; suspendedSince?: Date }> = [
   {
     job: 'ev-jobs-fec-burst',
     maxAgeMinutes: 48 * HOURS,
@@ -90,9 +93,13 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
     sql: `SELECT max(totals_fetched_at) AS newest FROM transparent_motivations.fec_candidate_ids`,
   },
   {
+    // 🔴 SUSPENDED in Render 2026-12-09 16:26 UTC on purpose (ev-infra #36: almost nobody plays Civic Trivia), and
+    // weekly (Mondays 07:00 UTC) since ev-infra #34. Suspension is not a blueprint field, so this mark is how the
+    // check knows. If the job runs again, job-health reports this mark as stale: then delete suspendedSince.
     job: 'ev-jobs-trivia-pipeline',
-    maxAgeMinutes: 48 * HOURS,
+    maxAgeMinutes: 9 * DAYS,
     sql: `SELECT max(created_at) AS newest FROM trivia.generation_jobs`,
+    suspendedSince: new Date('2026-12-09T16:26:47Z'),
   },
   {
     // Advances on an unchanged (304) day too: markNotModified sets last_sync_at.
@@ -215,6 +222,16 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
   }
 
   const pgCron = (await pool.query<PgCronRow>(`SELECT * FROM ops.pg_cron_health()`)).rows;
+  // Read again over 35 days (covers a monthly job) for one fact the 24h read cannot give: did the LATEST run fail.
+  // newest_fail_at equals last_start exactly when the newest run is a failure (both are its start_time).
+  const latest = (await pool.query<{ jobname: string; last_start: Date | null; newest_fail_at: Date | null; newest_fail_message: string | null }>(
+    `SELECT jobname, last_start, newest_fail_at, newest_fail_message FROM ops.pg_cron_health(interval '35 days')`)).rows;
+  const latestByName = new Map(latest.map((r) => [r.jobname, r]));
+  for (const j of pgCron) {
+    const l = latestByName.get(j.jobname);
+    j.latest_run_failed = !!(l?.newest_fail_at && l.last_start && l.newest_fail_at.getTime() >= l.last_start.getTime());
+    j.latest_fail_message = j.latest_run_failed ? l!.newest_fail_message : null;
+  }
   const http = (await pool.query<HttpRow>(`SELECT * FROM ops.http_trigger_health()`)).rows;
   const stranded = (
     await pool.query<StrandedRow>(
@@ -227,7 +244,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
   const proofs: ProofRow[] = [];
   for (const p of RENDER_PROOFS) {
     const { rows } = await pool.query<{ newest: Date | null }>(p.sql);
-    proofs.push({ job: p.job, newest: rows[0]?.newest ?? null, maxAgeMinutes: p.maxAgeMinutes });
+    proofs.push({ job: p.job, newest: rows[0]?.newest ?? null, maxAgeMinutes: p.maxAgeMinutes, suspendedSince: p.suspendedSince });
   }
 
   const fecCoverage = (await pool.query<FecCoverageRow>(FEC_COVERAGE_SQL)).rows[0] ?? null;
