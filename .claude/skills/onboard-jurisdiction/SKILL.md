@@ -82,12 +82,20 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
      disagrees.
    - `--twice` must report no new exceptions and "control ok" on the second run.
    - Commit `expected-summary.json` with the PR. Record the `--now` you used in the PR body.
+   - OCR'd scans read differently on ARM, so when the body has scans also make `expected-summary-arm64.json` for
+     Chris's Apple Silicon Mac: the same command on a GitHub `ubuntu-24.04-arm` runner, Node `backend/.node-version`,
+     through a temporary workflow that uploads the summary as an artifact (PR #2195 did this; remove the workflow in
+     the same PR). Compare the two summaries and explain every difference before committing them.
 6. **Dry run and comparison (Mac).** The real write against production, in one transaction that is rolled back:
 
    ```bash
    cd backend && npx tsx scripts/local-record/county-dry-run.ts --all --now <same date as step 5> --summary /tmp/mine.json
-   npx tsx scripts/local-record/county-summary-compare.ts data/local-record/<slug>/expected-summary.json /tmp/mine.json
+   npx tsx scripts/local-record/county-summary-compare.ts <the expected summary the dry run printed> /tmp/mine.json
    ```
+
+   Run it on the job's Node major (`backend/.node-version`); both scripts refuse another one, because pdfjs renders
+   scans differently from Node 26. The dry run prints which expected summary fits this CPU (`expected-summary.json`
+   on x64, `expected-summary-arm64.json` on Apple Silicon).
 
    Exit 0 means every meeting agrees on every field. For each difference: if `ocrTextSha256` differs, the OCR engine
    read the page differently on the two machines; run `npx tsx scripts/local-record/ocr-fingerprint.ts` on both to
@@ -107,7 +115,7 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
 
 - **Refused roll calls have no review path yet.** Each one is an open exception (`OCR roll call not clean …`,
   `unparsed_roll_call`) with the verbatim text and causes in its detail, but nothing lets a person confirm a reading
-  and import it. Monroe has 149 refused roll calls on the 2026-12-11 listing. Planned: a `triage-import` skill.
+  and import it. For Monroe the count is `totals.refused` in `expected-summary.json`. Planned: a `triage-import` skill.
 - **Seat changes need a person.** A departure or appointment is a term-date migration plus removing `holdFrom`;
   nothing detects it except the roster check refusing a masthead that no longer matches.
 - **Re-reading older scans is by hand** (`local-record-reread-scans`); the weekly job re-reads only the last 90 days.
@@ -133,6 +141,6 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | A member with no dated term gets no votes, and nothing errors | Monroe County IN | The term loader skips NULL `term_start`. `county-dry-run.ts` refuses to run until every `names.json` member has a dated term; date them first (step 2) |
 | The seats that carry races are not the seats that carry terms | Monroe County IN | Four chamberless duplicate offices held the 2026 races, so `is_incumbent` was false for sitting members. Check both in step 1; move races onto the real seats before deleting duplicates (CA_0715) |
 | A namesake with no seat has its own politician id | Monroe County IN | "Martha Hawk" vs "Marty Hawk". Take the id from the seat's term, merge the namesake (CA_0716), and swap the id in `stance-source-baseline.json` in the same PR |
-| The same OCR'd scan reads differently on another machine | Monroe County IN | tesseract.js picked relaxed SIMD by itself; its results are CPU-dependent, and Chris's Apple Silicon Mac wrote 345 roll calls where x86 wrote 348. The job now forces `simd-lstm`. Never accept a dry run whose summary differs from the stand-in without reading the difference |
+| The same OCR'd scan reads differently on another machine | Monroe County IN | Chris's Mac (Apple Silicon, Node 26) wrote 345 roll calls where x86 Node 22 wrote 348. Not the tesseract.js build (measured identical): pdfjs draws glyph paths as Float16 on Node 26, and ARM renders one plain scan differently. Run the dry run on the job's Node (`backend/.node-version`; the scripts refuse another major) and compare with the expected summary for your CPU (the script prints which). Never accept a difference without reading it |
 | A dry-run "match" is only as good as the comparison | Monroe County IN | Comparing totals by eye missed which meetings differed. Use the summary files and `county-summary-compare.ts`, which compares every field of every meeting |
 | A stand-in run on a cache measures the cache | every body | `--cache` reuses OCR by file and engine. Commit only a summary from a run without it |
