@@ -1,7 +1,10 @@
 -- CA_0725_tx_senate_legiscan_wrong_values_to_journal_88r_89r.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 4,
 -- worker C1b: 9x TX wrong-bill leftovers, Chris's ruling of 2026-12-10, run-4 rule 11).
--- NOT YET APPLIED.
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=193, UPDATE 15 + 2 + 388; gates passed) under Chris's ruling of that
+-- day. Re-run (dry run after apply): deletes 0, updates 0. IO (pg_stat_statements: the id reads, dry runs and apply): ~30 MB read.
+-- DB size unchanged (46.554 GB). Weekly replay after apply: 88R 0 of 182 compared rows changed, 89R 0 of 233; 0 copy rows written
+-- (without the guard: 182 and 204 changed, and the copies written again).
 --
 -- =============================================================================
 -- CA_0725: TX Senate, 88th (LegiScan 2003) and 89th (2160) Regular — LegiScan roll calls whose values the Senate Journal
