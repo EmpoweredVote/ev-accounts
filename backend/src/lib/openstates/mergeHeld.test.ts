@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { BillPlan, VotePlan } from './billHistory.js';
-import { aliasNumber, keepLegiScan, mergeBillKey, planAddOnly, planAddOnlySponsors, planMerge, rebaseOnPriorDeletes, sponsorControl, type LsBillRow, type LsVoteRow } from './mergeHeld.js';
+import { aliasNumber, keepLegiScan, mergeBillKey, planAddOnly, planAddOnlySponsors, planMerge, planSecondPass, rebaseOnPriorDeletes, sponsorControl, type LsBillRow, type LsVoteRow } from './mergeHeld.js';
 
 const osBill = (id: string, number: string, extra: Partial<BillPlan> = {}): BillPlan => ({
   externalId: id, number, title: number, summary: null, rawStatus: null, statusLabel: 'x', introducedAt: null, passedAt: null,
@@ -425,7 +425,7 @@ describe('keepLegiScan (§ 3a with every stored LegiScan row kept; 4x TN item 3,
     const plan = keepLegiScan(full, inp.lsVotes, inp.osVotes);
     expect(plan.lsDeletes).toEqual([]);
     expect(plan.osWrites.map((w) => w.vote.politicianId)).toEqual(['C']);
-    expect(plan.keep).toEqual({ heldOnPairedRollCall: 2, sameBillAndDay: 0, openStatesTwin: 0, legiScanUnderOtherBill: 0 });
+    expect(plan.keep).toEqual({ heldOnPairedRollCall: 2, sameBillAndDay: 0, openStatesTwin: 0, legiScanUnderOtherBill: 0, billKindLegiScanLacks: 0 });
     expect(plan.counts).toMatchObject({ lsKept: 2, osWritten: 1, after: 3, lsKeptOnPaired: 2 });
   });
 
@@ -451,7 +451,7 @@ describe('keepLegiScan (§ 3a with every stored LegiScan row kept; 4x TN item 3,
       lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'yea'), lsVote('legiscan-1', 'b1', 'B', 'yea')] };
     const plan = keepLegiScan(planMerge(inp), inp.lsVotes, inp.osVotes);
     expect(plan.osWrites.map((w) => `${w.vote.externalVoteId} ${w.vote.politicianId}`).sort()).toEqual(['ocd-v2 D', 'ocd-v3 A']);
-    expect(plan.keep).toEqual({ heldOnPairedRollCall: 2, sameBillAndDay: 1, openStatesTwin: 0, legiScanUnderOtherBill: 0 });
+    expect(plan.keep).toEqual({ heldOnPairedRollCall: 2, sameBillAndDay: 1, openStatesTwin: 0, legiScanUnderOtherBill: 0, billKindLegiScanLacks: 0 });
     expect(plan.counts.after).toBe(4);
   });
 
@@ -496,5 +496,112 @@ describe('keepLegiScan (§ 3a with every stored LegiScan row kept; 4x TN item 3,
       osVotes: [osVote('ocd-v1', 'ocd-1', 'SB 1', 'A', 'yea', { yeaCount: 1 })],
       lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'yea', { yeaCount: 1 }), lsVote('legiscan-2', 'b1', 'A', 'yea', { yeaCount: 1 })] };
     expect(() => keepLegiScan(planMerge(inp), inp.lsVotes, inp.osVotes)).toThrow(/copy/);
+  });
+});
+
+describe('decided pairs (roll-call-pairs.tsv, read on the record): pair despite totals (9x MS 2026 second pass)', () => {
+  // MS 2026: the vote sheet = LegiScan's 45-7; Open States counts 46-7 (a member split in two). Only the record decides the pair.
+  const inp = (o: Partial<Parameters<typeof planMerge>[0]> = {}) => ({
+    state: 'MS', ignoreChamber: false, osBills: [osBill('ocd-1', 'SB 2838')], lsBills: [lsBill('b1', 'SB2838')],
+    osVotes: [osVote('ocd-v1', 'ocd-1', 'SB 2838', 'A', 'yea', { yeaCount: 3 }), osVote('ocd-v1', 'ocd-1', 'SB 2838', 'B', 'yea', { yeaCount: 3 }),
+      osVote('ocd-v1', 'ocd-1', 'SB 2838', 'N', 'yea', { yeaCount: 3 })],
+    lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'yea'), lsVote('legiscan-1', 'b1', 'B', 'yea')],
+    ...o,
+  });
+
+  it('without the file: totals differ, held back (control)', () => {
+    const plan = planMerge(inp());
+    expect(plan.heldBackOsRollCalls).toEqual(['ocd-v1']);
+    expect(plan.osWrites).toEqual([]);
+  });
+
+  it('with the file: paired, not flagged, and every Open States vote written with the record\'s (LegiScan\'s) totals', () => {
+    const plan = planMerge(inp({ decidedPairs: new Map([['ocd-v1', 'legiscan-1']]) }));
+    expect(plan.pairs).toEqual([['ocd-v1', 'legiscan-1']]);
+    expect(plan.flagged).toEqual([]);
+    expect(plan.heldBackOsRollCalls).toEqual([]);
+    expect(plan.counts.pairedDecided).toBe(1);
+    expect(plan.osWrites.map((w) => [w.vote.politicianId, w.vote.yeaCount, w.vote.nayCount])).toEqual([['A', 2, 0], ['B', 2, 0], ['N', 2, 0]]);
+  });
+
+  it('keep-LegiScan on a decided pair writes only the member LegiScan lacks, with the record\'s totals', () => {
+    const i = inp({ decidedPairs: new Map([['ocd-v1', 'legiscan-1']]) });
+    const plan = keepLegiScan(planMerge(i), i.lsVotes, i.osVotes);
+    expect(plan.osWrites.map((w) => [w.vote.politicianId, w.vote.yeaCount, w.vote.nayCount])).toEqual([['N', 2, 0]]);
+    expect(plan.lsDeletes).toEqual([]);
+  });
+
+  it('refuses a listed pair on another bill, day or chamber, a roll call the session lacks, and a member the two record differently', () => {
+    expect(() => planMerge(inp({ decidedPairs: new Map([['ocd-v1', 'legiscan-9']]) }))).toThrow(/legiscan-9/);
+    expect(() => planMerge(inp({ decidedPairs: new Map([['ocd-v1', 'legiscan-1']]),
+      lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'yea', { voteDate: '2025-03-02' })] }))).toThrow(/bill, day or chamber/);
+    expect(() => planMerge(inp({ decidedPairs: new Map([['ocd-v1', 'legiscan-1']]),
+      lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'yea', { voteQuestion: 'Senate Passed' })] }))).toThrow(/bill, day or chamber/);
+    expect(() => planMerge(inp({ decidedPairs: new Map([['ocd-v1', 'legiscan-1']]),
+      lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'nay'), lsVote('legiscan-1', 'b1', 'B', 'yea')] }))).toThrow(/differently/);
+  });
+
+  it('refuses a listed pair when either roll call already paired exactly with another', () => {
+    const i = inp({
+      osVotes: [...inp().osVotes, osVote('ocd-v2', 'ocd-1', 'SB 2838', 'A', 'yea'), osVote('ocd-v2', 'ocd-1', 'SB 2838', 'B', 'yea')],
+      decidedPairs: new Map([['ocd-v1', 'legiscan-1']]) });
+    expect(() => planMerge(i)).toThrow(/already paired/);
+  });
+});
+
+describe('keepLegiScan: a bill kind LegiScan does not hold has no LegiScan companion (MS Senate nominations, SN)', () => {
+  // A unanimous confirmation (SN 12) the same day as a unanimous bill vote LegiScan holds (SB 1): same tally, same members.
+  const inp = {
+    state: 'MS', ignoreChamber: false, osBills: [osBill('ocd-1', 'SB 1'), osBill('ocd-2', 'SN 12')], lsBills: [lsBill('b1', 'SB1')],
+    osVotes: [osVote('ocd-v1', 'ocd-1', 'SB 1', 'A', 'yea', { chamber: 'upper' }), osVote('ocd-v1', 'ocd-1', 'SB 1', 'B', 'yea', { chamber: 'upper' }),
+      osVote('ocd-sn', 'ocd-2', 'SN 12', 'A', 'yea', { chamber: 'upper' }), osVote('ocd-sn', 'ocd-2', 'SN 12', 'B', 'yea', { chamber: 'upper' })],
+    lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'yea', { voteQuestion: 'Senate Passed' })],
+  };
+  it('without the LegiScan bills: left out as a companion-bill vote (the old rule; control)', () => {
+    const plan = keepLegiScan(planMerge(inp), inp.lsVotes, inp.osVotes);
+    expect(plan.osWrites.map((w) => `${w.vote.externalVoteId} ${w.vote.politicianId}`)).toEqual(['ocd-v1 B']);
+    expect(plan.keep.legiScanUnderOtherBill).toBe(2);
+  });
+  it('with the LegiScan bills: written, since LegiScan holds no SN bill in the session', () => {
+    const plan = keepLegiScan(planMerge(inp), inp.lsVotes, inp.osVotes, inp.lsBills);
+    expect(plan.osWrites.map((w) => `${w.vote.externalVoteId} ${w.vote.politicianId}`).sort()).toEqual(['ocd-sn A', 'ocd-sn B', 'ocd-v1 B']);
+    expect(plan.keep).toMatchObject({ legiScanUnderOtherBill: 0, billKindLegiScanLacks: 2 });
+  });
+  it('a bill kind LegiScan holds keeps the companion rule', () => {
+    const i = { ...inp, lsBills: [lsBill('b1', 'SB1'), lsBill('b9', 'SN9')] };
+    const plan = keepLegiScan(planMerge(i), i.lsVotes, i.osVotes, i.lsBills);
+    expect(plan.keep).toMatchObject({ legiScanUnderOtherBill: 2, billKindLegiScanLacks: 0 });
+  });
+});
+
+describe('planSecondPass: a second keep-LegiScan pass writes only what the session does not hold', () => {
+  const inp = {
+    state: 'MS', ignoreChamber: false, osBills: [osBill('ocd-1', 'SB 1'), osBill('ocd-2', 'SN 12')], lsBills: [lsBill('b1', 'SB1')],
+    osVotes: [osVote('ocd-v1', 'ocd-1', 'SB 1', 'A', 'yea'), osVote('ocd-v1', 'ocd-1', 'SB 1', 'N', 'yea'),
+      osVote('ocd-sn', 'ocd-2', 'SN 12', 'A', 'yea', { yeaCount: 1, nayCount: 1 }), osVote('ocd-sn', 'ocd-2', 'SN 12', 'N', 'nay', { yeaCount: 1, nayCount: 1 })],
+    lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'yea')],
+  };
+  const kept = () => keepLegiScan(planMerge(inp), inp.lsVotes, inp.osVotes, inp.lsBills);
+  const stored = (keys: string[], bills: Array<[string, string]> = [['ocd-2', 'bill-sn']]) => ({ osKeys: new Set(keys), osBills: new Map(bills) });
+
+  it('leaves out every row the first pass stored and writes the rest on the stored bill rows', () => {
+    const p = planSecondPass(kept(), stored(['ocd-v1|N']));
+    expect(p.osWrites.map((w) => `${w.vote.externalVoteId}|${w.vote.politicianId}`).sort()).toEqual(['ocd-sn|A', 'ocd-sn|N']);
+    expect(p.newBills).toEqual([]);
+    expect(p.heldBillIds.get('ocd-2')).toBe('bill-sn');
+    expect(p.secondPass).toEqual({ storedOs: 1, alreadyStored: 1, toWrite: 2 });
+    expect(p.counts.osWritten).toBe(2);
+  });
+  it('refuses a stored Open States row the plan does not write (the plan is not the first pass plus additions)', () => {
+    expect(() => planSecondPass(kept(), stored(['ocd-v1|N', 'ocd-v1|Z']))).toThrow(/not in the plan/);
+  });
+  it('refuses a new bill the first pass did not store, and a stored Open States bill the plan lacks', () => {
+    expect(() => planSecondPass(kept(), stored([], []))).toThrow(/bill/);
+    expect(() => planSecondPass(kept(), stored([], [['ocd-2', 'bill-sn'], ['ocd-9', 'x']]))).toThrow(/bill/);
+  });
+  it('refuses sponsor fills or cosponsor links (a second pass writes votes only)', () => {
+    const p = kept();
+    expect(() => planSecondPass({ ...p, sponsorFills: [{ billId: 'b1', sponsorId: 'A' }] }, stored([]))).toThrow(/votes only/);
+    expect(() => planSecondPass({ ...p, cosponsorAdds: [['b1', 'A']] }, stored([]))).toThrow(/votes only/);
   });
 });

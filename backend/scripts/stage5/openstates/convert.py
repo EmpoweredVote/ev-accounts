@@ -274,7 +274,7 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
              "MD": {"https": True, "md_vote_page": True, "record_replaces_dump": True, "record_is_the_floor": True, "chamber": re.compile(r"/votes/(house|senate)/\d{4}\.(?:pdf|htm)#", re.I),
                     "md_bill_page": True, "https_texts": True, "ms_full_names": True},
              "KS": {"https": True, "ks_vote_page": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True,
-                    "ks_bill_page": True, "ks_texts": True},
+                    "ks_bill_page": True, "ks_texts": True, "member_list_votes": True, "ks_labels": True},
              "CO": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "co_texts": True,
                     "member_list_votes": True},
              "ND": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "nd_links": True,
@@ -1497,9 +1497,77 @@ def ut_list_rows(body, url, ch):
     return out
 
 
+# Kansas (ADR 0010 § 5, added 2026-12-10, bill-history follow-ups run 4, 9x KS member list). The dump leaves some Kansas
+# voters of 2017-2018 ... 2021S1 with no person id and prints each as the Legislature's member list prints the member: the
+# family name ("Thompson", "Ryckman"), with an initial where two members of a chamber share it ("Smith, A."), and once a
+# short form ("Lee" for Rep. Lee-Hahn). Where the printed label carried an initial, the dump kept only the initial ("A.",
+# "W.", "V."): such a label fits no row and links no one. The list is the biennium's members page,
+# kslegislature.org/<li>/<biennium>/members/: both chambers, each member printed "Rep. <label>" / "Sen. <label>" and linked
+# to the member's page .../members/<rep|sen>_<family words>_<given>_<n>/ (no district). The host no longer serves past
+# bienniums (kslegislature.gov answers 404), so the list is the Wayback Machine's raw (id_) capture taken just after the
+# biennium (KS_CAPTURES); a special session reads its biennium's list. Rule 1 is South Dakota's (the label is one row's
+# printed label), in the roll call's chamber, and in the whole list for a roll call filed under the whole legislature (all
+# of 2017-2018). The list prints no district, so rule 2 reads the seat instead ("ks_labels", ks_list_person): the row's
+# family and given names fit exactly one Open States person who holds a seat in the row's chamber during the session; when
+# no person fits by name (the page address gives Sen. Ryckman as "ronald", Open States as "Ron"), exactly one person of the
+# family name with such a seat, whose given name starts with the row's initial ("person_by": "seat").
+KS_CAPTURES = {"li_2018": ("20190118121022", "kslegislature.org", "b2017_18"), "li_2020": ("20210117121257", "kslegislature.org", "b2019_20"),
+               "li_2022": ("20230117145314", "www.kslegislature.org", "b2021_22")}
+KS_LIST_OF = {"2017-2018": "li_2018", "2019-2020": "li_2020", "2020S1": "li_2020", "2021-2022": "li_2022", "2021S1": "li_2022"}
+KS_TITLE = re.compile(r'<a class="module-title" href="([^"]*)">([^<]*)</a>')
+KS_PAGE = re.compile(r"^/(li_20\d{2})/(b20\d{2}_\d{2})/members/(rep|sen)_([a-z][a-z_-]*?)_([a-z]+)_(\d+)/$")
+
+
+def ks_list_urls(ident):
+    li = KS_LIST_OF.get(ident or "")
+    if not li:
+        return []
+    ts, host, b = KS_CAPTURES[li]
+    return [(f"https://web.archive.org/web/{ts}id_/http://{host}/{li}/{b}/members/", None)]
+
+
+def ks_list_rows(body, url, ch):
+    li, b = re.search(r"/(li_20\d{2})/(b20\d{2}_\d{2})/members/$", url).groups()
+    out = []
+    for href, shown in KS_TITLE.findall(body):
+        m = KS_PAGE.match(href)
+        if m and (m.group(1), m.group(2)) != (li, b):
+            sys.exit(f"{url}: not the member list of {li}: a member page of {m.group(1)}/{m.group(2)} ({href})")
+        t = re.match(r"^(Rep|Sen)\. (\S.*)$", _text(shown))
+        if not m or not t or t.group(1).lower() != m.group(3):
+            sys.exit(f"{url}: a member row the reader cannot read: {href!r} {_text(shown)!r}")
+        family = [w for w in m.group(4).replace("-", "_").split("_") if w and not NAME_SUFFIX.match(w)]
+        out.append({"label": t.group(2), "family": "".join(family), "given": [m.group(5)], "known": [],
+                    "chamber": "H" if m.group(3) == "rep" else "S", "district": None})
+    nh, ns, seen = sum(r["chamber"] == "H" for r in out), sum(r["chamber"] == "S" for r in out), body.count('class="module-title"')
+    if not out or len(out) != seen or not 0 < nh <= 125 or not 0 < ns <= 40:
+        sys.exit(f"{url}: {nh} House and {ns} Senate member rows read of {seen}: not a Kansas member list")
+    return out
+
+
+def ks_list_person(sid, ch, label, rows_):
+    """Kansas: (person id, "label", label key[, "seat"]) the member list links this printed label to, or None. See above."""
+    fit = [r for r in rows_ if (ch not in ("H", "S") or r["chamber"] == ch) and norm(r["label"]) and norm(r["label"]) == norm(label)]
+    if len(fit) != 1:
+        return None
+    r, s = fit[0], sessions[sid]
+    s0, s1 = s["start_date"] or "0000", s["end_date"] or "9999"
+
+    def seated(p):
+        return any(m_["post_id"] in posts and chamber_of(m_["organization_id"]) == r["chamber"]
+                   and (m_["start_date"] or "0000") <= s1 and (m_["end_date"] or "9999") >= s0 for m_ in memberships.get(p, []))
+    fam = [p for p, x in persons.items() if norm(x["family_name"] or x["name"].split()[-1]) == r["family"] and seated(p)]
+    given = lambda x: (x["given_name"] or x["name"].split()[0]).strip()
+    who = [p for p in fam if r["given"][0] in {norm(given(persons[p])), norm(given(persons[p]).split()[0])}]
+    if who:
+        return (who[0], "label", norm(label)) if len(who) == 1 else None
+    seat_ = [p for p in fam if norm(given(persons[p]))[:1] == r["given"][0][:1]]
+    return (seat_[0], "label", norm(label), "seat") if len(seat_) == 1 else None
+
+
 MEMBER_LISTS = {"CO": (co_list_urls, co_list_rows), "HI": (hi_list_urls, hi_list_rows), "MN": (mn_list_urls, mn_list_rows),
                 "OR": (or_list_urls, or_list_rows), "ND": (nd_list_urls, nd_list_rows), "ID": (id_list_urls, id_list_rows),
-                "TN": (tn_list_urls, tn_list_rows), "UT": (ut_list_urls, ut_list_rows)}
+                "TN": (tn_list_urls, tn_list_rows), "UT": (ut_list_urls, ut_list_rows), "KS": (ks_list_urls, ks_list_rows)}
 MEMBER_LIST_ROWS = {}   # session id -> the rows of every list of the session, or None when one is not on disk
 
 
@@ -1556,7 +1624,9 @@ def member_list_person(sid, ch, label):
     """(person id, "surname" | "surname_initials" | "surname_given" | ..., family-name key) the member list links this label
     to, or None. See above."""
     rows_ = member_list_rows(sid)
-    ut_given = UT_GIVEN_LABEL.match((label or "").strip()) if RULES.get("ut_labels") else None
+    if RULES.get("ks_labels"):
+        return ks_list_person(sid, ch, label, rows_) if rows_ else None
+    ut_given =UT_GIVEN_LABEL.match((label or "").strip()) if RULES.get("ut_labels") else None
     if rows_ and ut_given:   # Utah: the family name, the given name the list prints first, and any initials after it
         fam, ini, rule = ut_given.group(1).strip(), re.findall(r"[A-Z]", ut_given.group(3)), "surname_given"
         in_ch = [r for r in rows_ if r["chamber"] is None or ch not in ("H", "S") or r["chamber"] == ch]

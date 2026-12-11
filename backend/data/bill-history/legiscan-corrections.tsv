@@ -1496,3 +1496,915 @@ tally	2191	1595861	HB2005	2025-06-27						38	11	https://olis.oregonlegislature.g
 # SB 935; 926851's stored rows stay on SB 935 (each collides with the member's 927906 row on SB 580: Needs Chris, delete).
 wrong_bill	1718	927472	SB580	2020-02-19					LIS: SB 580's Appropriations vote that day is 22-Y 0-N (H02V0375); LegiScan's 13-9 is SB 935's vote (H02V0374), stored rows moved to SB 935 by CA_0719			https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+vot+H02V0374+SB0935
 wrong_bill	1718	926851	SB935	2020-02-19					LIS: SB 935's Appropriations vote that day is 13-Y 9-N (H02V0374); LegiScan's 22-0 is SB 580's vote (H02V0375), which LegiScan also files under SB580 as 927906			https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+vot+H02V0375+SB0580
+# member + wrong_person + tally (follow-ups run 4, worker C1b, 2026-12-10, Chris's ruling of that day): TX Senate 88R (LegiScan 2003)
+# and 89R (2160), roll calls whose values the Senate Journal contradicts (journals.senate.texas.gov, pages read 2026-12-08/10, copies in
+# .planning/research/bill-history/followups/tx/pages/; "(Same as previous roll call)" read as the vote printed before it). One member
+# wrong on 14 roll calls (SB 1933 West; SB 2112 and SJR 82 Nichols; SB 1395 and SB 2322 Blanco; SB 15 Zaffirini), and three 0-1
+# listings naming the wrong senator (HB 5342 Cook for Hagenbuch, HB 166 Eckhardt for Cook; HB 3254 Eckhardt for Hancock, who has no
+# politician row, so Eckhardt's own Yea is listed). Stored rows corrected by CA_0725 (old values in its header); the tally rows give
+# the journal's counts. LegiScan's values: the dataset the weekly job last loaded (88R disk folder 6913b0f5, 89R bucket ZIP 30609b2c).
+member	2003	1300786	SB1933	2023-04-13	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F1.HTM
+member	2003	1300787	SB1933	2023-04-13	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F1.HTM
+member	2003	1300788	SB1933	2023-04-13	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F.HTM
+member	2003	1310569	SB2112	2023-04-25	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+member	2003	1310570	SB2112	2023-04-25	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+member	2003	1310545	SJR82	2023-04-25	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+member	2003	1310546	SJR82	2023-04-25	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+member	2160	1559639	SB1395	2025-04-28	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1559641	SB1395	2025-04-28	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1522227	SB15	2025-03-19	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522228	SB15	2025-03-19	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522229	SB15	2025-03-19	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1559262	SB2322	2025-04-28	16834	Cesar Blanco	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1559263	SB2322	2025-04-28	16834	Cesar Blanco	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1579604	HB3254	2025-05-26	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+wrong_person	2160	1574727	HB5342	2025-05-20	25224	Molly Cook	Nay		Hagenbuch			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM	26344
+wrong_person	2160	1569017	HB166	2025-05-09	21679	Sarah Eckhardt	Nay		Cook			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM	25224
+tally	2003	1300786	SB1933	2023-04-13						18	12	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F1.HTM
+tally	2003	1300787	SB1933	2023-04-13						18	12	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F1.HTM
+tally	2003	1300788	SB1933	2023-04-13						18	12	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-13-F.HTM
+tally	2003	1310569	SB2112	2023-04-25						27	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310570	SB2112	2023-04-25						27	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310545	SJR82	2023-04-25						27	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310546	SJR82	2023-04-25						27	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2160	1559639	SB1395	2025-04-28						21	10	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1559641	SB1395	2025-04-28						21	10	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1522227	SB15	2025-03-19						29	2	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+tally	2160	1522228	SB15	2025-03-19						29	2	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+tally	2160	1522229	SB15	2025-03-19						29	2	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+tally	2160	1559262	SB2322	2025-04-28						20	11	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1559263	SB2322	2025-04-28						20	11	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1579604	HB3254	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1574727	HB5342	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1569017	HB166	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+# member + tally (follow-ups run 4, worker C2b, 2026-12-10, Chris's ruling of that day): VA 2017 (LegiScan 1261), two House/Senate
+# committee roll calls read on LIS's legacy vote pages (legacylis legp604.exe 171+vot+<vote>+<bill>, read 2026-12-09/10, copies in
+# .planning/research/bill-history/followups/va/pages/vot2/; names by position). HB 2129 House Courts subcommittee 2017-01-19: LIS
+# "failed to recommend reporting (2-Y 5-N)", McQuinn and Aird yea; LegiScan 568821 "recommends reporting with substitute (5-Y 2-N)"
+# lists every one of the seven members with the opposite position. SB 1124 Senate Courts of Justice 2017-01-25: LIS 10-Y 4-N with
+# Lucas among the nays; LegiScan 571233 has her yea (11-3). Stored rows corrected by the migration of that PR (old values in its header).
+# HB 2129's rows were removed again (fu4 C5b, 2026-12-10): once corrected, 568821 equals 569333 (LIS's same vote), so it is listed
+# as a copy in roll-call-copies.tsv and its 5 stored rows were deleted (CA_0728). The disk planner skips a listed copy before
+# reading its corrections and refuses corrections that match nothing. The 8 removed rows (7 member, tally 2-5) are in CA_0728's header.
+member	1261	571233	SB1124	2017-01-25	773	Louise Lucas	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+S03V0140+SB1124
+tally	1261	571233	SB1124	2017-01-25						10	4	https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+S03V0140+SB1124
+# member + tally (follow-ups run 4, worker C1c, 2026-12-10): TX 88R (2003) / 89R (2160) Senate sweep against the Senate Journal (Chris's
+# ruling of 2026-12-10, the head's go). 297 member rows: LegiScan roll calls carrying a nearby vote's member list (the journal prints
+# the vote "(Same as previous roll call)" or names no members); 558 tally rows: those 36 roll calls plus 522 LegiScan one-member listings
+# stored 0-1 where the journal prints e.g. 30-1. Stored rows corrected by CA_0730 and CA_0731 (old values in their headers). Lists and
+# tools: .planning/research/bill-history/followups/tx/fu4-c1c/ (sweep2.py, plan.py).
+member	2003	1279276	SB610	2023-03-20	15077	Donna Campbell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	6015	Joan Huffman	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	24827	Kevin Sparks	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	6019	Robert Nichols	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	19686	Peter Flores	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	5933	Lois Kolkhorst	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	5904	Roland Gutierrez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	5929	Phil King	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	19730	Angela Paxton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	5962	Tan Parker	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	6014	Juan Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	5850	Carol Alvarado	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	20805	Nathan Johnson	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	11020	Brian Birdwell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	5949	Jose Menendez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	11015	Charles Schwertner	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1279276	SB610	2023-03-20	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+member	2003	1286794	SB921	2023-03-28	6032	Judith Zaffirini	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+member	2003	1286794	SB921	2023-03-28	5904	Roland Gutierrez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+member	2003	1286794	SB921	2023-03-28	6014	Juan Hinojosa	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+member	2003	1286794	SB921	2023-03-28	11599	Borris Miles	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+member	2003	1286794	SB921	2023-03-28	5850	Carol Alvarado	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+member	2003	1286794	SB921	2023-03-28	20805	Nathan Johnson	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+member	2003	1286794	SB921	2023-03-28	5949	Jose Menendez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+member	2003	1288972	SB1318	2023-03-29	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-29-F.HTM
+member	2003	1302513	HB1	2023-04-17	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	6029	Royce West	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	16834	Cesar Blanco	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	5904	Roland Gutierrez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	6014	Juan Hinojosa	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	5850	Carol Alvarado	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	20805	Nathan Johnson	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1302513	HB1	2023-04-17	5949	Jose Menendez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+member	2003	1304139	SB1750	2023-04-18	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+member	2003	1304139	SB1750	2023-04-18	6014	Juan Hinojosa	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+member	2003	1305983	SB874	2023-04-19	6029	Royce West	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+member	2003	1305983	SB874	2023-04-19	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+member	2003	1305983	SB874	2023-04-19	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+member	2003	1305983	SB874	2023-04-19	19730	Angela Paxton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+member	2003	1305983	SB874	2023-04-19	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+member	2003	1305983	SB874	2023-04-19	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+member	2003	1305983	SB874	2023-04-19	5949	Jose Menendez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+member	2003	1324636	HB19	2023-05-12	15077	Donna Campbell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	6015	Joan Huffman	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	24827	Kevin Sparks	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	6019	Robert Nichols	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	6029	Royce West	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	19686	Peter Flores	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	5933	Lois Kolkhorst	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	5904	Roland Gutierrez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	5929	Phil King	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	19730	Angela Paxton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	5962	Tan Parker	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	20805	Nathan Johnson	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	11020	Brian Birdwell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	11015	Charles Schwertner	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324636	HB19	2023-05-12	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324646	HB4964	2023-05-12	20015	Mayes Middleton	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1324646	HB4964	2023-05-12	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+member	2003	1326636	HB2024	2023-05-16	21679	Sarah Eckhardt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+member	2003	1326636	HB2024	2023-05-16	19686	Peter Flores	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+member	2003	1326636	HB2024	2023-05-16	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+member	2003	1326636	HB2024	2023-05-16	5904	Roland Gutierrez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+member	2003	1326636	HB2024	2023-05-16	11020	Brian Birdwell	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+member	2003	1329566	HB1558	2023-05-18	19730	Angela Paxton	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+member	2003	1329566	HB1558	2023-05-18	11015	Charles Schwertner	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+member	2003	1329566	HB1558	2023-05-18	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+member	2003	1330704	HB1526	2023-05-21	15077	Donna Campbell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	6015	Joan Huffman	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	24827	Kevin Sparks	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	6019	Robert Nichols	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	6029	Royce West	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	19686	Peter Flores	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	5933	Lois Kolkhorst	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	5904	Roland Gutierrez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	5929	Phil King	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	19730	Angela Paxton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	5962	Tan Parker	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	6014	Juan Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	5850	Carol Alvarado	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	20805	Nathan Johnson	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	11020	Brian Birdwell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	5949	Jose Menendez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	11015	Charles Schwertner	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1330704	HB1526	2023-05-21	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+member	2003	1332305	HB3899	2023-05-22	6032	Judith Zaffirini	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	6029	Royce West	Yea	NV	NV			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	21679	Sarah Eckhardt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	5933	Lois Kolkhorst	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	5904	Roland Gutierrez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	6014	Juan Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	11599	Borris Miles	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	5850	Carol Alvarado	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	20805	Nathan Johnson	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	5921	Bryan Hughes	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	20015	Mayes Middleton	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1332305	HB3899	2023-05-22	5949	Jose Menendez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+member	2003	1339311	SB532	2023-05-26	15077	Donna Campbell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-26-F.HTM
+member	2003	1339311	SB532	2023-05-26	24827	Kevin Sparks	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-26-F.HTM
+member	2003	1339311	SB532	2023-05-26	5933	Lois Kolkhorst	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-26-F.HTM
+member	2003	1339311	SB532	2023-05-26	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-26-F.HTM
+member	2160	1520297	SB412	2025-03-18	6032	Judith Zaffirini	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-18-F.HTM
+member	2160	1520297	SB412	2025-03-18	5904	Roland Gutierrez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-18-F.HTM
+member	2160	1520297	SB412	2025-03-18	5850	Carol Alvarado	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-18-F.HTM
+member	2160	1522172	SB3	2025-03-19	15077	Donna Campbell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	6015	Joan Huffman	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	26345	Adam Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	24827	Kevin Sparks	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	6019	Robert Nichols	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	19686	Peter Flores	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	5933	Lois Kolkhorst	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	5929	Phil King	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	19730	Angela Paxton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	5962	Tan Parker	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	6014	Juan Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	5850	Carol Alvarado	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	11020	Brian Birdwell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	5949	Jose Menendez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	26344	Brent Hagenbuch	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	25224	Molly Cook	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	11015	Charles Schwertner	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1522172	SB3	2025-03-19	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+member	2160	1523088	SB18	2025-03-19	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F.HTM
+member	2160	1523088	SB18	2025-03-19	5921	Bryan Hughes	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F.HTM
+member	2160	1525392	SB840	2025-03-24	20805	Nathan Johnson	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+member	2160	1528506	SB24	2025-03-26	15077	Donna Campbell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	6015	Joan Huffman	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	26345	Adam Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	24827	Kevin Sparks	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	6019	Robert Nichols	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	6029	Royce West	Yea	Absent	Absent			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	19686	Peter Flores	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	5933	Lois Kolkhorst	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	5929	Phil King	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	19730	Angela Paxton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	5962	Tan Parker	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	11599	Borris Miles	Nay	Absent	Absent			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	11020	Brian Birdwell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	26344	Brent Hagenbuch	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	25224	Molly Cook	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	11015	Charles Schwertner	Yea	Absent	Absent			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1528506	SB24	2025-03-26	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+member	2160	1530182	SB840	2025-03-24	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+member	2160	1530182	SB840	2025-03-24	6019	Robert Nichols	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+member	2160	1530182	SB840	2025-03-24	6029	Royce West	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+member	2160	1530182	SB840	2025-03-24	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+member	2160	1530182	SB840	2025-03-24	5904	Roland Gutierrez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+member	2160	1530182	SB840	2025-03-24	20805	Nathan Johnson	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+member	2160	1539982	SB609	2025-04-08	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-08-F.HTM
+member	2160	1540213	SB241	2025-04-08	6032	Judith Zaffirini	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-08-F.HTM
+member	2160	1540213	SB241	2025-04-08	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-08-F.HTM
+member	2160	1540213	SB241	2025-04-08	5850	Carol Alvarado	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-08-F.HTM
+member	2160	1544652	SB311	2025-04-10	24827	Kevin Sparks	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	21679	Sarah Eckhardt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	5904	Roland Gutierrez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	17365	Bob Hall	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	11599	Borris Miles	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	20805	Nathan Johnson	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	5921	Bryan Hughes	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	20015	Mayes Middleton	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	5949	Jose Menendez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	26344	Brent Hagenbuch	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1544652	SB311	2025-04-10	25224	Molly Cook	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+member	2160	1545749	SB95	2025-04-10	16834	Cesar Blanco	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F.HTM
+member	2160	1545749	SB95	2025-04-10	6014	Juan Hinojosa	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F.HTM
+member	2160	1549051	SB819	2025-04-15	6029	Royce West	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-15-F.HTM
+member	2160	1549051	SB819	2025-04-15	21679	Sarah Eckhardt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-15-F.HTM
+member	2160	1549051	SB819	2025-04-15	16834	Cesar Blanco	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-15-F.HTM
+member	2160	1549051	SB819	2025-04-15	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-15-F.HTM
+member	2160	1549051	SB819	2025-04-15	5949	Jose Menendez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-15-F.HTM
+member	2160	1550475	SB2122	2025-04-16	6015	Joan Huffman	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	6032	Judith Zaffirini	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	5933	Lois Kolkhorst	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	5904	Roland Gutierrez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	5850	Carol Alvarado	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	20805	Nathan Johnson	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	5949	Jose Menendez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	25224	Molly Cook	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550475	SB2122	2025-04-16	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550709	SB22	2025-04-16	5904	Roland Gutierrez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550709	SB22	2025-04-16	17365	Bob Hall	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550709	SB22	2025-04-16	11599	Borris Miles	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550709	SB22	2025-04-16	20805	Nathan Johnson	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550709	SB22	2025-04-16	5921	Bryan Hughes	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550709	SB22	2025-04-16	20015	Mayes Middleton	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550709	SB22	2025-04-16	5949	Jose Menendez	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1550709	SB22	2025-04-16	25224	Molly Cook	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+member	2160	1556322	SB2010	2025-04-23	6032	Judith Zaffirini	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+member	2160	1557133	SB1349	2025-04-24	25224	Molly Cook	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-24-F1.HTM
+member	2160	1559558	SB3031	2025-04-28	6032	Judith Zaffirini	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1559558	SB3031	2025-04-28	6029	Royce West	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1559558	SB3031	2025-04-28	5850	Carol Alvarado	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+member	2160	1561430	SB2253	2025-04-29	15077	Donna Campbell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	6015	Joan Huffman	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	26345	Adam Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	24827	Kevin Sparks	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	6019	Robert Nichols	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	19686	Peter Flores	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	5933	Lois Kolkhorst	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	5929	Phil King	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	19730	Angela Paxton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	5962	Tan Parker	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	11020	Brian Birdwell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	5921	Bryan Hughes	Nay	Absent	Absent			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	11015	Charles Schwertner	Yea	Absent	Absent			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1561430	SB2253	2025-04-29	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+member	2160	1566022	SB1035	2025-05-05	20805	Nathan Johnson	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-05-F.HTM
+member	2160	1566022	SB1035	2025-05-05	25224	Molly Cook	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-05-F.HTM
+member	2160	1574798	HB107	2025-05-20	5933	Lois Kolkhorst	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+member	2160	1574798	HB107	2025-05-20	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+member	2160	1574798	HB107	2025-05-20	5929	Phil King	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+member	2160	1574798	HB107	2025-05-20	26344	Brent Hagenbuch	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+member	2160	1574798	HB107	2025-05-20	11015	Charles Schwertner	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+member	2160	1578467	HB18	2025-05-25	15077	Donna Campbell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	6015	Joan Huffman	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	26345	Adam Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	24827	Kevin Sparks	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	6019	Robert Nichols	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	21679	Sarah Eckhardt	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	19686	Peter Flores	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	5933	Lois Kolkhorst	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	5929	Phil King	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	19730	Angela Paxton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	5962	Tan Parker	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	6014	Juan Hinojosa	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	20805	Nathan Johnson	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	11020	Brian Birdwell	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	5949	Jose Menendez	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	26344	Brent Hagenbuch	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	25224	Molly Cook	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	11015	Charles Schwertner	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	11013	Charles Perry	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578467	HB18	2025-05-25	16267	Paul Bettencourt	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578529	HB4396	2025-05-25	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1578529	HB4396	2025-05-25	26344	Brent Hagenbuch	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+member	2160	1582377	HB1052	2025-05-28	6019	Robert Nichols	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582377	HB1052	2025-05-28	5933	Lois Kolkhorst	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582377	HB1052	2025-05-28	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582377	HB1052	2025-05-28	11020	Brian Birdwell	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582377	HB1052	2025-05-28	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582377	HB1052	2025-05-28	11015	Charles Schwertner	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582863	HB5666	2025-05-28	24827	Kevin Sparks	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582863	HB5666	2025-05-28	5933	Lois Kolkhorst	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582863	HB5666	2025-05-28	17365	Bob Hall	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582863	HB5666	2025-05-28	11599	Borris Miles	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582863	HB5666	2025-05-28	11020	Brian Birdwell	Nay	Yea	Yea			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582863	HB5666	2025-05-28	5921	Bryan Hughes	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+member	2160	1582863	HB5666	2025-05-28	20015	Mayes Middleton	Yea	Nay	Nay			https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2003	1277193	SB599	2023-03-16						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-16-F.HTM
+tally	2003	1277194	SB599	2023-03-16						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-16-F.HTM
+tally	2003	1278474	SB643	2023-03-16						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-16-F.HTM
+tally	2003	1279276	SB610	2023-03-20						8	23	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+tally	2003	1279288	SJR44	2023-03-20						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+tally	2003	1279289	SJR44	2023-03-20						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-20-F.HTM
+tally	2003	1285778	SJR35	2023-03-27						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-27-F.HTM
+tally	2003	1286079	SJR35	2023-03-27						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-27-F.HTM
+tally	2003	1286794	SB921	2023-03-28						21	9	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+tally	2003	1287004	SB1089	2023-03-28						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+tally	2003	1287005	SB1089	2023-03-28						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-28-F.HTM
+tally	2003	1288970	SB1602	2023-03-29						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-29-F.HTM
+tally	2003	1288971	SB1602	2023-03-29						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-29-F.HTM
+tally	2003	1288972	SB1318	2023-03-29						11	20	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-29-F.HTM
+tally	2003	1288973	SB1318	2023-03-29						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-29-F.HTM
+tally	2003	1290512	SB895	2023-03-30						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-30-F.HTM
+tally	2003	1290513	SB895	2023-03-30						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ03-30-F.HTM
+tally	2003	1291869	SB1236	2023-04-03						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-03-F.HTM
+tally	2003	1291870	SB1236	2023-04-03						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-03-F.HTM
+tally	2003	1293009	SB2014	2023-04-04						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-04-F.HTM
+tally	2003	1294406	SB386	2023-04-05						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-05-F.HTM
+tally	2003	1294407	SB386	2023-04-05						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-05-F.HTM
+tally	2003	1294575	SB23	2023-04-05						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-05-F.HTM
+tally	2003	1294576	SB23	2023-04-05						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-05-F.HTM
+tally	2003	1294632	SB426	2023-04-05						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-05-F.HTM
+tally	2003	1294633	SB426	2023-04-05						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-05-F.HTM
+tally	2003	1294664	SB7	2023-04-05						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-05-F.HTM
+tally	2003	1298135	SB1427	2023-04-11						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-11-F.HTM
+tally	2003	1298136	SB1427	2023-04-11						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-11-F.HTM
+tally	2003	1298140	SB1909	2023-04-06						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-06-F1.HTM
+tally	2003	1298141	SB1909	2023-04-06						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-06-F1.HTM
+tally	2003	1298154	SB19	2023-04-11						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-11-F.HTM
+tally	2003	1298155	SB19	2023-04-11						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-11-F.HTM
+tally	2003	1298537	SJR5	2023-04-11						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-11-F.HTM
+tally	2003	1298538	SJR5	2023-04-11						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-11-F.HTM
+tally	2003	1302446	SB1484	2023-04-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+tally	2003	1302447	SB1484	2023-04-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+tally	2003	1302513	HB1	2023-04-17						31	0	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+tally	2003	1302766	SB200	2023-04-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+tally	2003	1302767	SB200	2023-04-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+tally	2003	1302853	SB1083	2023-04-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+tally	2003	1302854	SB1083	2023-04-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-17-F.HTM
+tally	2003	1303852	SB1243	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1303853	SB1243	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1303860	SB1269	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1303861	SB1269	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1304089	SB926	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1304090	SB926	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1304139	SB1750	2023-04-18						20	11	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1304220	SB553	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1304221	SB553	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1304480	SB526	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1304481	SB526	2023-04-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-18-F.HTM
+tally	2003	1305597	SB267	2023-04-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+tally	2003	1305598	SB267	2023-04-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+tally	2003	1305669	SB785	2023-04-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+tally	2003	1305670	SB785	2023-04-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+tally	2003	1305685	SB1710	2023-04-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+tally	2003	1305686	SB1710	2023-04-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+tally	2003	1305983	SB874	2023-04-19						27	4	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-19-F1.HTM
+tally	2003	1308624	SB2315	2023-04-24						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-24-F.HTM
+tally	2003	1308625	SB2315	2023-04-24						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-24-F.HTM
+tally	2003	1309217	SB2171	2023-04-24						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-24-F.HTM
+tally	2003	1309218	SB2171	2023-04-24						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-24-F.HTM
+tally	2003	1310448	SB1404	2023-04-25						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310449	SB1404	2023-04-25						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310482	SB2468	2023-04-25						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310483	SB2468	2023-04-25						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1310564	SB2120	2023-04-25						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-25-F.HTM
+tally	2003	1311511	SB1050	2023-04-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-26-F.HTM
+tally	2003	1311512	SB1050	2023-04-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-26-F.HTM
+tally	2003	1311577	SB997	2023-04-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-26-F.HTM
+tally	2003	1311578	SB997	2023-04-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-26-F.HTM
+tally	2003	1311581	SB1075	2023-04-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-26-F.HTM
+tally	2003	1311582	SB1075	2023-04-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-26-F.HTM
+tally	2003	1312026	SB1794	2023-04-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-26-F.HTM
+tally	2003	1312027	SB1794	2023-04-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-26-F.HTM
+tally	2003	1315178	SB2017	2023-04-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-27-F.HTM
+tally	2003	1315179	SB2017	2023-04-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-27-F.HTM
+tally	2003	1315291	SB577	2023-04-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-27-F.HTM
+tally	2003	1315292	SB577	2023-04-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-27-F.HTM
+tally	2003	1315386	SB1592	2023-04-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-27-F.HTM
+tally	2003	1315387	SB1592	2023-04-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-27-F.HTM
+tally	2003	1315426	SB1098	2023-04-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-27-F.HTM
+tally	2003	1315913	SB1341	2023-05-01						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-01-F.HTM
+tally	2003	1315914	SB1341	2023-05-01						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-01-F.HTM
+tally	2003	1317022	SB2612	2023-05-02						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-02-F.HTM
+tally	2003	1317023	SB2612	2023-05-02						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-02-F.HTM
+tally	2003	1317101	SB2200	2023-05-02						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-02-F.HTM
+tally	2003	1317102	SB2200	2023-05-02						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-02-F.HTM
+tally	2003	1318113	SB2250	2023-05-03						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-03-F.HTM
+tally	2003	1318114	SB2250	2023-05-03						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-03-F.HTM
+tally	2003	1318135	SB418	2023-05-03						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-03-F.HTM
+tally	2003	1318136	SB418	2023-05-03						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-03-F.HTM
+tally	2003	1318731	HB2308	2023-05-04						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-04-F.HTM
+tally	2003	1318732	HB2308	2023-05-04						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-04-F.HTM
+tally	2003	1318946	SB1664	2023-05-04						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-04-F.HTM
+tally	2003	1318947	SB1664	2023-05-04						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-04-F.HTM
+tally	2003	1319419	SB1098	2023-04-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ04-27-F.HTM
+tally	2003	1320181	SB1251	2023-05-08						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-08-F.HTM
+tally	2003	1320182	SB1251	2023-05-08						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-08-F.HTM
+tally	2003	1321320	HJR3	2023-05-09						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-09-F.HTM
+tally	2003	1321321	HJR3	2023-05-09						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-09-F.HTM
+tally	2003	1321348	HB1595	2023-05-09						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-09-F.HTM
+tally	2003	1321349	HB1595	2023-05-09						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-09-F.HTM
+tally	2003	1321457	HB2371	2023-05-09						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-09-F.HTM
+tally	2003	1321458	HB2371	2023-05-09						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-09-F.HTM
+tally	2003	1322819	HB492	2023-05-10						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-10-F.HTM
+tally	2003	1322820	HB492	2023-05-10						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-10-F.HTM
+tally	2003	1322837	HB2759	2023-05-10						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-10-F.HTM
+tally	2003	1322838	HB2759	2023-05-10						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-10-F.HTM
+tally	2003	1322997	SB1430	2023-05-10						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-10-F.HTM
+tally	2003	1322998	SB1430	2023-05-10						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-10-F.HTM
+tally	2003	1323011	HB2899	2023-05-10						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-10-F.HTM
+tally	2003	1323012	HB2899	2023-05-10						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-10-F.HTM
+tally	2003	1323676	HB2015	2023-05-11						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-11-F.HTM
+tally	2003	1323677	HB2015	2023-05-11						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-11-F.HTM
+tally	2003	1324531	HB4553	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324532	HB4553	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324535	HB3731	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324536	HB3731	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324550	HB1602	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324551	HB1602	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324623	HB567	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324624	HB567	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324636	HB19	2023-05-12						11	19	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324646	HB4964	2023-05-12						28	2	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1324735	HB3647	2023-05-12						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-12-F1.HTM
+tally	2003	1325558	HB367	2023-05-15						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-15-F.HTM
+tally	2003	1325559	HB367	2023-05-15						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-15-F.HTM
+tally	2003	1325614	SB2428	2023-05-15						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-15-F.HTM
+tally	2003	1325615	SB2428	2023-05-15						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-15-F.HTM
+tally	2003	1325686	HB1297	2023-05-15						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-15-F.HTM
+tally	2003	1325687	HB1297	2023-05-15						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-15-F.HTM
+tally	2003	1325989	HB1442	2023-05-15						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-15-F.HTM
+tally	2003	1325990	HB1442	2023-05-15						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-15-F.HTM
+tally	2003	1326251	HB4443	2023-05-16						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+tally	2003	1326268	HB6	2023-05-16						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+tally	2003	1326269	HB6	2023-05-16						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+tally	2003	1326631	HB1959	2023-05-16						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+tally	2003	1326636	HB2024	2023-05-16						22	9	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+tally	2003	1326853	HB4700	2023-05-16						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+tally	2003	1327149	HB4443	2023-05-16						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-16-F.HTM
+tally	2003	1327684	HB3599	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1327685	HB3599	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1327696	HB3223	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1327697	HB3223	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1327712	HB4141	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1327713	HB4141	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1328753	HB3096	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1328754	HB3096	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1328958	SB2102	2023-05-17						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-17-F.HTM
+tally	2003	1329353	HB4034	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329354	HB4034	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329392	HB9	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329393	HB9	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329458	HB1631	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329459	HB1631	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329470	HJR125	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329471	HJR125	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329477	HB639	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329488	HB2660	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329489	HB2660	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329497	HB2194	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329498	HB2194	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329548	HB4906	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329549	HB4906	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329552	HB671	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329553	HB671	2023-05-18						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329566	HB1558	2023-05-18						26	5	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-18-F.HTM
+tally	2003	1329688	HB3485	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1329689	HB3485	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1329720	HB3697	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1329721	HB3697	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1329762	HB4128	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1329792	HB471	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1329793	HB471	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1329848	HB3288	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1329849	HB3288	2023-05-19						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-19-F.HTM
+tally	2003	1330371	HB711	2023-05-21						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+tally	2003	1330372	HB711	2023-05-21						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+tally	2003	1330704	HB1526	2023-05-21						10	21	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+tally	2003	1330934	HB3956	2023-05-21						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+tally	2003	1330935	HB3956	2023-05-21						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-21-F.HTM
+tally	2003	1332305	HB3899	2023-05-22						19	11	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1332400	HB617	2023-05-22						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1332401	HB617	2023-05-22						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1332721	HB4087	2023-05-22						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1332722	HB4087	2023-05-22						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1332744	HB3224	2023-05-22						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1332745	HB3224	2023-05-22						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1332888	HB3130	2023-05-22						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1332889	HB3130	2023-05-22						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-22-F.HTM
+tally	2003	1334037	HB4835	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334038	HB4835	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334080	HB4843	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334081	HB4843	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334087	HB2478	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334088	HB2478	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334109	HB1590	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334110	HB1590	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334111	HB4997	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334112	HB4997	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334115	HB4256	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334116	HB4256	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334130	HB3456	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334131	HB3456	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334140	HB4635	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334141	HB4635	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334213	HB2488	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334214	HB2488	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334221	HB299	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334222	HB299	2023-05-23						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F1.HTM
+tally	2003	1334529	HB5202	2023-05-24						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F.HTM
+tally	2003	1334649	HB1432	2023-05-24						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F1.HTM
+tally	2003	1334650	HB1432	2023-05-24						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F1.HTM
+tally	2003	1334660	HB2285	2023-05-24						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F1.HTM
+tally	2003	1334684	HB1998	2023-05-24						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F1.HTM
+tally	2003	1334685	HB1998	2023-05-24						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F1.HTM
+tally	2003	1334854	HB4183	2023-05-24						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F.HTM
+tally	2003	1334855	HB4183	2023-05-24						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F.HTM
+tally	2003	1334941	HB114	2023-05-24						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F.HTM
+tally	2003	1334942	HB114	2023-05-24						29	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F.HTM
+tally	2003	1336676	SB386	2023-05-25						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-25-F.HTM
+tally	2003	1339311	SB532	2023-05-26						28	3	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-26-F.HTM
+tally	2003	1340235	SR658	2023-05-26						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-26-F.HTM
+tally	2003	1340612	HB1595	2023-05-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-27-F.HTM
+tally	2003	1340803	HJR3	2023-05-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-27-F.HTM
+tally	2003	1340940	SB1098	2023-05-27						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-27-F.HTM
+tally	2003	1343324	HJR125	2023-05-28						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-28-F.HTM
+tally	2003	1343374	HB4635	2023-05-28						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-28-F.HTM
+tally	2003	1343566	HB4443	2023-05-28						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-28-F.HTM
+tally	2003	1345239	HB2285	2023-05-24						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-24-F1.HTM
+tally	2003	1345340	HB5202	2023-05-24						30	1	https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ05-23-F.HTM
+tally	2160	1516381	SB293	2025-03-12						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-12-F.HTM
+tally	2160	1516382	SB293	2025-03-12						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-12-F.HTM
+tally	2160	1520297	SB412	2025-03-18						21	9	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-18-F.HTM
+tally	2160	1522101	SCR13	2025-03-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+tally	2160	1522172	SB3	2025-03-19						8	23	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F1.HTM
+tally	2160	1523088	SB18	2025-03-19						20	11	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-19-F.HTM
+tally	2160	1525392	SB840	2025-03-24						24	6	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+tally	2160	1528482	SB1198	2025-03-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+tally	2160	1528506	SB24	2025-03-26						9	18	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-26-F.HTM
+tally	2160	1530182	SB840	2025-03-24						30	0	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-24-F.HTM
+tally	2160	1531196	SB686	2025-03-31						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-31-F.HTM
+tally	2160	1531197	SB686	2025-03-31						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-31-F.HTM
+tally	2160	1531341	SB1697	2025-03-31						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-31-F.HTM
+tally	2160	1531342	SB1697	2025-03-31						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-31-F.HTM
+tally	2160	1531522	SJR57	2025-03-31						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-31-F.HTM
+tally	2160	1531523	SJR57	2025-03-31						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ03-31-F.HTM
+tally	2160	1533808	SB1021	2025-04-01						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-01-F1.HTM
+tally	2160	1533809	SB1021	2025-04-01						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-01-F1.HTM
+tally	2160	1538741	SB568	2025-04-07						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-07-F.HTM
+tally	2160	1538832	SB1029	2025-04-07						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-07-F.HTM
+tally	2160	1538833	SB1029	2025-04-07						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-07-F.HTM
+tally	2160	1539016	SB1610	2025-04-07						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-07-F.HTM
+tally	2160	1539017	SB1610	2025-04-07						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-07-F.HTM
+tally	2160	1539411	SB568	2025-04-07						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-07-F.HTM
+tally	2160	1539982	SB609	2025-04-08						22	8	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-08-F.HTM
+tally	2160	1540213	SB241	2025-04-08						22	8	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-08-F.HTM
+tally	2160	1542157	SB693	2025-04-09						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-09-F.HTM
+tally	2160	1542158	SB693	2025-04-09						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-09-F.HTM
+tally	2160	1542355	SB1008	2025-04-09						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-09-F.HTM
+tally	2160	1542356	SB1008	2025-04-09						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-09-F.HTM
+tally	2160	1542374	SB1809	2025-04-09						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-09-F.HTM
+tally	2160	1542375	SB1809	2025-04-09						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-09-F.HTM
+tally	2160	1544652	SB311	2025-04-10						23	7	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+tally	2160	1544855	SB365	2025-04-10						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+tally	2160	1544856	SB365	2025-04-10						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F1.HTM
+tally	2160	1545749	SB95	2025-04-10						21	9	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-10-F.HTM
+tally	2160	1548149	SB1320	2025-04-14						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-14-F.HTM
+tally	2160	1548150	SB1320	2025-04-14						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-14-F.HTM
+tally	2160	1548209	SB326	2025-04-14						29	2	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-14-F.HTM
+tally	2160	1548231	SB1567	2025-04-14						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-14-F.HTM
+tally	2160	1548232	SB1567	2025-04-14						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-14-F.HTM
+tally	2160	1548529	SB605	2025-04-14						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-14-F.HTM
+tally	2160	1549051	SB819	2025-04-15						22	9	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-15-F.HTM
+tally	2160	1550475	SB2122	2025-04-16						23	8	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1550513	SB2425	2025-04-16						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1550514	SB2425	2025-04-16						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1550594	SB1806	2025-04-16						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1550595	SB1806	2025-04-16						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1550609	SB2420	2025-04-16						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1550610	SB2420	2025-04-16						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1550709	SB22	2025-04-16						26	5	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1554205	SB2252	2025-04-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-22-F.HTM
+tally	2160	1554206	SB2252	2025-04-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-22-F.HTM
+tally	2160	1554665	SB1150	2025-04-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-22-F.HTM
+tally	2160	1554666	SB1150	2025-04-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-22-F.HTM
+tally	2160	1554682	SB1184	2025-04-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-22-F.HTM
+tally	2160	1554683	SB1184	2025-04-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-22-F.HTM
+tally	2160	1554943	SB217	2025-04-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-22-F.HTM
+tally	2160	1554944	SB217	2025-04-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-22-F.HTM
+tally	2160	1555680	SB826	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1555681	SB826	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1555823	SB2626	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1555824	SB2626	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556013	SB2024	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556222	SB23	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556223	SB23	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556262	SB844	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556263	SB844	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556279	SB957	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556280	SB957	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556322	SB2010	2025-04-23						22	9	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1556932	SB2024	2025-04-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-23-F.HTM
+tally	2160	1557133	SB1349	2025-04-24						11	20	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-24-F1.HTM
+tally	2160	1557134	SB1349	2025-04-24						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-24-F1.HTM
+tally	2160	1557453	SB843	2025-04-24						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-24-F1.HTM
+tally	2160	1557454	SB843	2025-04-24						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-24-F1.HTM
+tally	2160	1557830	SB1577	2025-04-16						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1557831	SB1577	2025-04-16						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-16-F1.HTM
+tally	2160	1559558	SB3031	2025-04-28						26	5	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1559563	SB1558	2025-04-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1559564	SB1558	2025-04-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-28-F.HTM
+tally	2160	1561337	SB2623	2025-04-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561338	SB2623	2025-04-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561376	SB2314	2025-04-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561377	SB2314	2025-04-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561407	SB1137	2025-04-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561408	SB1137	2025-04-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561430	SB2253	2025-04-29						11	17	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561441	SB647	2025-04-29						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561442	SB647	2025-04-29						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561466	SB482	2025-04-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1561467	SB482	2025-04-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-29-F.HTM
+tally	2160	1563208	SB1980	2025-04-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-30-F1.HTM
+tally	2160	1563209	SB1980	2025-04-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-30-F1.HTM
+tally	2160	1563210	SB1049	2025-04-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-30-F1.HTM
+tally	2160	1563211	SB1049	2025-04-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-30-F1.HTM
+tally	2160	1563278	SB2807	2025-04-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-30-F1.HTM
+tally	2160	1563279	SB2807	2025-04-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-30-F1.HTM
+tally	2160	1563291	SB1383	2025-04-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-30-F1.HTM
+tally	2160	1563292	SB1383	2025-04-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ04-30-F1.HTM
+tally	2160	1564081	SB2695	2025-05-01						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-01-F.HTM
+tally	2160	1564082	SB2695	2025-05-01						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-01-F.HTM
+tally	2160	1565539	SB1806	2025-05-05						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-05-F.HTM
+tally	2160	1565638	SB2480	2025-05-05						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-05-F.HTM
+tally	2160	1565639	SB2480	2025-05-05						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-05-F.HTM
+tally	2160	1566022	SB1035	2025-05-05						29	2	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-05-F.HTM
+tally	2160	1566070	SB1585	2025-05-05						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-05-F.HTM
+tally	2160	1566071	SB1585	2025-05-05						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-05-F.HTM
+tally	2160	1566168	SB2199	2025-05-06						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-06-F.HTM
+tally	2160	1566169	SB2199	2025-05-06						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-06-F.HTM
+tally	2160	1566363	SB1012	2025-05-06						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-06-F.HTM
+tally	2160	1566364	SB1012	2025-05-06						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-06-F.HTM
+tally	2160	1566764	SB456	2025-05-06						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-06-F.HTM
+tally	2160	1566765	SB456	2025-05-06						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-06-F.HTM
+tally	2160	1568105	SB1212	2025-05-07						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-07-F.HTM
+tally	2160	1568106	SB1212	2025-05-07						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-07-F.HTM
+tally	2160	1568113	SB1588	2025-05-07						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-07-F.HTM
+tally	2160	1568114	SB1588	2025-05-07						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-07-F.HTM
+tally	2160	1568311	SB1525	2025-05-07						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-07-F.HTM
+tally	2160	1568312	SB1525	2025-05-07						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-07-F.HTM
+tally	2160	1568722	SB571	2025-05-08						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-08-F1.HTM
+tally	2160	1568723	SB571	2025-05-08						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-08-F1.HTM
+tally	2160	1568819	SB2782	2025-05-08						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-08-F1.HTM
+tally	2160	1568820	SB2782	2025-05-08						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-08-F1.HTM
+tally	2160	1568983	HB1399	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+tally	2160	1568984	HB1399	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+tally	2160	1568999	HB2018	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+tally	2160	1569000	HB2018	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+tally	2160	1569016	HB166	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+tally	2160	1569030	HJR99	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+tally	2160	1569031	HJR99	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+tally	2160	1570231	SB1723	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570232	SB1723	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570289	SB2794	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570290	SB2794	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570298	SB2203	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570299	SB2203	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570366	SB1400	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570367	SB1400	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570393	SB466	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570394	SB466	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570404	SB2017	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570405	SB2017	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570468	SB2446	2025-05-13						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-13-F.HTM
+tally	2160	1570469	SB2446	2025-05-13						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-13-F.HTM
+tally	2160	1570478	HB2081	2025-05-13						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-13-F.HTM
+tally	2160	1570479	HB2081	2025-05-13						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-13-F.HTM
+tally	2160	1570523	SB1273	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570836	SB1946	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570837	SB1946	2025-05-12						29	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-12-F.HTM
+tally	2160	1570863	SB1163	2025-05-13						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-13-F.HTM
+tally	2160	1570864	SB1163	2025-05-13						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-13-F.HTM
+tally	2160	1570905	SB2600	2025-05-13						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-13-F.HTM
+tally	2160	1570906	SB2600	2025-05-13						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-13-F.HTM
+tally	2160	1571692	HB21	2025-05-14						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-14-F.HTM
+tally	2160	1571693	HB21	2025-05-14						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-14-F.HTM
+tally	2160	1572323	HB1593	2025-05-15						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-15-F.HTM
+tally	2160	1572324	HB1593	2025-05-15						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-15-F.HTM
+tally	2160	1572448	SB2696	2025-05-15						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-15-F.HTM
+tally	2160	1572449	SB2696	2025-05-15						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-15-F.HTM
+tally	2160	1573361	HB4804	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573362	HB4804	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573431	HB2894	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573467	HB4885	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573468	HB4885	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573472	SB2969	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573473	SB2969	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573586	HB677	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573587	HB677	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573667	HB3041	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573668	HB3041	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573695	HB2029	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573696	HB2029	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573719	HB48	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573720	HB48	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573723	HB3560	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573724	HB3560	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573734	HB791	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1573735	HB791	2025-05-19						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-19-F.HTM
+tally	2160	1574539	HB923	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1574540	HB923	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1574625	HB4783	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1574626	HB4783	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1574720	HB132	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1574721	HB132	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1574726	HB5342	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1574773	HB4850	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1574798	HB107	2025-05-20						25	6	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1575031	HB4850	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
+tally	2160	1575434	HB1584	2025-05-21						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-21-F.HTM
+tally	2160	1575435	HB1584	2025-05-21						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-21-F.HTM
+tally	2160	1575546	SB1383	2025-05-21						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-21-F.HTM
+tally	2160	1575658	HB762	2025-05-21						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-21-F.HTM
+tally	2160	1575666	HB2340	2025-05-21						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-21-F.HTM
+tally	2160	1575704	HB4809	2025-05-21						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-21-F.HTM
+tally	2160	1575705	HB4809	2025-05-21						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-21-F.HTM
+tally	2160	1576978	HB2467	2025-05-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-22-F.HTM
+tally	2160	1576979	HB2467	2025-05-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-22-F.HTM
+tally	2160	1577987	HB3800	2025-05-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-22-F.HTM
+tally	2160	1577988	HB3800	2025-05-22						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-22-F.HTM
+tally	2160	1578169	HB5246	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578170	HB5246	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578179	HB4413	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578180	HB4413	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578193	HB2492	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578194	HB2492	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578201	HB2001	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578202	HB2001	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578205	HB2402	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578215	HB1024	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578216	HB1024	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578229	HB4996	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578230	HB4996	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1578421	HB3062	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578422	HB3062	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578457	HB3250	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578458	HB3250	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578467	HB18	2025-05-25						9	22	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578483	HB3071	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578484	HB3071	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578493	HB1732	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578494	HB1732	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578496	HB43	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578497	HB43	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578506	HB3214	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578507	HB3214	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578522	HB4903	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578523	HB4903	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578529	HB4396	2025-05-25						25	6	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578574	HB2310	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578575	HB2310	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578598	HB103	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578599	HB103	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578600	HB413	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578601	HB413	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578677	HB5693	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578678	HB5693	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578685	HB1562	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578686	HB1562	2025-05-25						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-25-F.HTM
+tally	2160	1578708	HB2402	2025-05-23						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-23-F.HTM
+tally	2160	1579555	HB2038	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579556	HB2038	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579596	HB2427	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579597	HB2427	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579618	HB26	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579643	HB2593	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579644	HB2593	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579646	HB2306	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579675	HB4486	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579676	HB4486	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579689	HB3928	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579690	HB3928	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579703	HB4281	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579704	HB4281	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579735	HB2818	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579736	HB2818	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579931	HB5308	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1579932	HB5308	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1581014	HB4134	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581015	HB4134	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581049	HB3057	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581050	HB3057	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581065	HB4211	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581066	HB4211	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581180	HB3372	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1581217	HB3812	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581218	HB3812	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581237	HB4623	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581238	HB4623	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581278	HB1690	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581279	HB1690	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581317	HB5629	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581318	HB5629	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581323	HB42	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581324	HB42	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581433	HB4134	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1581434	HB4134	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1581459	HB3057	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1581460	HB3057	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1581470	HB4211	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1581471	HB4211	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1581822	HB2240	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1581823	HB2240	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1582372	HB2757	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582377	HB1052	2025-05-28						28	3	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582386	HB2488	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582387	HB2488	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582434	HB1532	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582534	HB4144	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582542	HB121	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582545	HB4848	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582572	HB2217	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582679	SB1621	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582680	HB2655	2025-05-28						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582863	HB5666	2025-05-28						27	4	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-28-F.HTM
+tally	2160	1582925	HB4690	2025-05-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-29-F.HTM
+tally	2160	1582926	HB4690	2025-05-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-29-F.HTM
+tally	2160	1582973	SB23	2025-05-29						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-29-F.HTM
+tally	2160	1583934	SB1946	2025-05-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-30-F.HTM
+tally	2160	1583937	SB785	2025-05-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-30-F.HTM
+tally	2160	1583994	SB1567	2025-05-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-30-F.HTM
+tally	2160	1584154	SB1198	2025-05-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-30-F.HTM
+tally	2160	1584172	SB571	2025-05-30						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-30-F.HTM
+tally	2160	1585465	HB3071	2025-05-31						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-31-F.HTM
+tally	2160	1585493	SB568	2025-05-31						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-31-F.HTM
+tally	2160	1587254	SB2024	2025-06-01						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ06-01-F.HTM
+tally	2160	1587394	SB1610	2025-06-01						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ06-01-F.HTM
+tally	2160	1588578	HB3372	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F1.HTM
+tally	2160	1592105	HB119	2025-06-01						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ06-01-F.HTM
+tally	2160	1594302	HB762	2025-05-21						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-21-F.HTM
+tally	2160	1594714	HB2306	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
+tally	2160	1596995	HB1690	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1596996	HB1690	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1598936	HB4623	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1598937	HB4623	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1598989	HB3812	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1598990	HB3812	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1599002	HB5629	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1599003	HB5629	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1599006	HB42	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1599007	HB42	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1599012	HB2240	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1599013	HB2240	2025-05-27						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-27-F.HTM
+tally	2160	1599019	HB26	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM

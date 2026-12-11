@@ -4,6 +4,8 @@
  * Open States dump gives no totals; 9x-ky-ambiguous-roll-calls, 2026-12-09). Read by legiscan-supplement.ts with
  * --stored-totals-unknown and handed to rollCallPairing.ts pairUnknownTotals (`decided`), which still applies every member
  * check to a listed pair: the file decides only WHICH roll call, never that the members agree.
+ * Also read by openstates-merge.ts (mergeHeld.ts planMerge `decidedPairs`; 9x MS 2026): a listed pair is made although its
+ * totals differ, the bill, day, chamber and members both hold still checked, and the votes written carry LegiScan's totals.
  * 🔴 Matching data never decides a row. Each row names the record roll call (RCS#/RSN#) and the record it was read on.
  */
 import fs from 'node:fs';

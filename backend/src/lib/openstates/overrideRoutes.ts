@@ -49,14 +49,16 @@ export interface OverrideRoute {
    *  `official_list`: the legislature's member list for the session (votes with no person id only). */
   by: 'label' | 'person' | 'official_list';
   /** For `official_list`: the list printed the label (`label`), or the label's "Surname (First)" found the row
-   *  (`first_name`), both South Dakota; elsewhere the label's family name alone (`surname`) or with the initials it
+   *  (`first_name`), both South Dakota (Kansas: `label` too); elsewhere the label's family name alone (`surname`) or with the initials it
    *  prints (`surname_initials`) fit one row; Oregon the label as the member's full name (`full_name`); Tennessee a
    *  "Mr. Speaker <family name>" label, the row the list marks Speaker when two share the name (`speaker`); Utah a
    *  "Family, Given I." label, the family name and the given name the list prints first (`surname_given`). */
   rule?: 'label' | 'first_name' | 'surname' | 'surname_initials' | 'full_name' | 'speaker' | 'surname_given';
   /** Utah: `seat` when no Open States person fit the list row by name and the row's seat found the person (one person of
    *  the family name in the row's chamber and district during the list's year, given name starting with an initial of
-   *  the row's). Absent when the names found the person. Recorded for review; the importer reads only `to`. */
+   *  the row's). Kansas: the same, its list printing no district (one person of the family name with a seat in the
+   *  row's chamber during the session). Absent when the names found the person. Recorded for review; the importer reads
+   *  only `to`. */
   person_by?: 'seat';
 }
 

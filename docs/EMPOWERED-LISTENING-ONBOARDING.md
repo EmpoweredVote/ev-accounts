@@ -448,7 +448,13 @@ This returns politicians for the user's stored jurisdiction (no geocoding needed
 
 If Empowered Listening has a concept of a "session host" or "moderator," use the platform role system rather than building a separate permissions layer.
 
-**Requesting a role slug:** Contact the Empowered Accounts maintainer to register a new role (e.g., `listening_host`, `listening_moderator`). The admin UI will then be able to grant/revoke it.
+**Requesting a role slug:** Contact the Empowered Accounts maintainer to register a new role (e.g., `listening_moderator`). The admin UI will then be able to grant/revoke it.
+
+> 🔴 **The live moderator slug is `listening_moderator`.** A second role, `listening_host`, was
+> created alongside it on 2026-04-21 and was never granted to anyone. Versions of this document
+> before 2026-12-10 told you to check `listening_host` in both samples below. That was wrong: a
+> check against it fails for every real moderator, and nothing errors. `listening_host` was
+> deactivated on 2026-12-10 (`CC_0609`) and can no longer be granted.
 
 **Checking a role in your backend:**
 
@@ -460,7 +466,7 @@ const res = await fetch('https://api.empowered.vote/api/roles/check', {
     'Content-Type': 'application/json',
   },
   body: JSON.stringify({
-    feature_scope: 'listening_host',
+    feature_scope: 'listening_moderator',
     jurisdiction_geoid: userJurisdictionGeoid, // or omit for unrestricted check
   }),
 });
@@ -476,7 +482,7 @@ GET /api/roles/me
 Authorization: Bearer <access_token>   (Connected required)
 ```
 
-Returns all of the user's active role grants. Scan for `role_slug === 'listening_host'`.
+Returns all of the user's active role grants. Scan for `role_slug === 'listening_moderator'`.
 
 ---
 
@@ -490,7 +496,7 @@ The admin system is shared across the platform. Empowered Accounts admins can al
 |-------|-------------|
 | `GET /api/admin/accounts/:userId` | Full user detail (tolerance_rating, legal_name, all roles) |
 | `POST /api/admin/accounts/:userId/suspend` | Suspend an account platform-wide |
-| `POST /api/admin/roles/grant` | Grant `listening_host` or `listening_moderator` to a user |
+| `POST /api/admin/roles/grant` | Grant `listening_moderator` to a user |
 | `POST /api/admin/roles/revoke` | Revoke a role |
 
 If Listening needs its own admin UI for session management (scheduling sessions, managing participants, reviewing flagged posts), build it in your own admin tool and call the shared admin API for any user-level actions. The auth pattern for admin routes is `requireAuth` + `requireAdmin`, same as accounts.
@@ -566,7 +572,7 @@ Work through this before going live:
 - [ ] Request your app's domain added to `CORS_ORIGIN` on the Render deployment
 - [ ] Request a blue gem service key (`LISTENING_GEM_KEY`)
 - [ ] Request an XP service key + source slug if Listening awards XP
-- [ ] Request role slugs for any Listening-specific roles (e.g., `listening_host`)
+- [ ] Request role slugs for any Listening-specific roles (e.g., `listening_moderator`)
 
 **Authentication:**
 - [ ] SSO redirect implemented — users login at `accounts.empowered.vote/login?redirect=...`

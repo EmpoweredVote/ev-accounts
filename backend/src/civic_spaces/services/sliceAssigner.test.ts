@@ -144,15 +144,38 @@ describe('upsertConnectedProfile display_name guard', () => {
     // The target column civic_spaces.connected_profiles.display_name is NOT NULL — a blank
     // must never reach it (watchlist #70).
     queryMock.mockResolvedValue({ rows: [] })
-    await upsertConnectedProfile('user-123', '   ', 'active')
+    await upsertConnectedProfile('user-123', '   ', 'active', 'connected')
     const params = queryMock.mock.calls[0][1] as unknown[]
     expect(params[1]).toMatch(/^[A-Z][a-z]+[A-Z][a-z]+$/) // deterministic AdjectiveAnimal
   })
 
   it('passes a real name through unchanged', async () => {
     queryMock.mockResolvedValue({ rows: [] })
-    await upsertConnectedProfile('user-123', 'Explorer', 'active')
+    await upsertConnectedProfile('user-123', 'Explorer', 'active', 'connected')
     const params = queryMock.mock.calls[0][1] as unknown[]
     expect(params[1]).toBe('Explorer')
+  })
+})
+
+describe('upsertConnectedProfile tier', () => {
+  beforeEach(() => queryMock.mockReset())
+
+  // The column carries DEFAULT 'connected'. Omitting it from the INSERT made every directory
+  // row read `connected` by inheritance, and the ON CONFLICT branch never refreshed it — so an
+  // EmpoweredBadge keyed on `tier === 'empowered'` could not fire for anyone, ever. These tests
+  // guard the SQL text as well as the parameter, because a mocked pool cannot see the statement.
+  it('writes the caller-supplied tier, not the column default', async () => {
+    queryMock.mockResolvedValue({ rows: [] })
+    await upsertConnectedProfile('user-123', 'Explorer', 'active', 'empowered')
+    const params = queryMock.mock.calls[0][1] as unknown[]
+    expect(params[3]).toBe('empowered')
+  })
+
+  it('names tier in the INSERT and refreshes it on conflict', async () => {
+    queryMock.mockResolvedValue({ rows: [] })
+    await upsertConnectedProfile('user-123', 'Explorer', 'active', 'connected')
+    const sql = queryMock.mock.calls[0][0] as string
+    expect(sql).toMatch(/INSERT INTO connected_profiles \([^)]*\btier\b/)
+    expect(sql).toMatch(/tier = EXCLUDED\.tier/)
   })
 })
