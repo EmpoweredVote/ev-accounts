@@ -1537,3 +1537,19 @@ tally	2160	1559263	SB2322	2025-04-28						20	11	https://journals.senate.texas.go
 tally	2160	1579604	HB3254	2025-05-26						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-26-F.HTM
 tally	2160	1574727	HB5342	2025-05-20						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-20-F.HTM
 tally	2160	1569017	HB166	2025-05-09						30	1	https://journals.senate.texas.gov/SJRNL/89R/HTML/89RSJ05-09-F.HTM
+# member + tally (follow-ups run 4, worker C2b, 2026-12-10, Chris's ruling of that day): VA 2017 (LegiScan 1261), two House/Senate
+# committee roll calls read on LIS's legacy vote pages (legacylis legp604.exe 171+vot+<vote>+<bill>, read 2026-12-09/10, copies in
+# .planning/research/bill-history/followups/va/pages/vot2/; names by position). HB 2129 House Courts subcommittee 2017-01-19: LIS
+# "failed to recommend reporting (2-Y 5-N)", McQuinn and Aird yea; LegiScan 568821 "recommends reporting with substitute (5-Y 2-N)"
+# lists every one of the seven members with the opposite position. SB 1124 Senate Courts of Justice 2017-01-25: LIS 10-Y 4-N with
+# Lucas among the nays; LegiScan 571233 has her yea (11-3). Stored rows corrected by the migration of that PR (old values in its header).
+member	1261	568821	HB2129	2017-01-19	760	Thomas Wright	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+member	1261	568821	HB2129	2017-01-19	889	Richard Bell	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+member	1261	568821	HB2129	2017-01-19	1465	Delores McQuinn	Nay	Yea	Yea			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+member	1261	568821	HB2129	2017-01-19	1469	Barry Knight	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+member	1261	568821	HB2129	2017-01-19	13731	Keith Hodges	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+member	1261	568821	HB2129	2017-01-19	16092	James Leftwich	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+member	1261	568821	HB2129	2017-01-19	17733	Lashrecse Aird	Nay	Yea	Yea			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+member	1261	571233	SB1124	2017-01-25	773	Louise Lucas	Yea	Nay	Nay			https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+S03V0140+SB1124
+tally	1261	568821	HB2129	2017-01-19						2	5	https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+H1104V0030+HB2129
+tally	1261	571233	SB1124	2017-01-25						10	4	https://legacylis.virginia.gov/cgi-bin/legp604.exe?171+vot+S03V0140+SB1124
