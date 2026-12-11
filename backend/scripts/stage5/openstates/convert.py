@@ -291,6 +291,7 @@ SRC_RULES = {"UT": {"chamber": re.compile(r"[?&]house=([HS])\b"), "committee": r
              "HI": {"https": True, "record_replaces_dump": True, "record_is_the_floor": True, "ms_full_names": True, "hi_links": True,
                     "https_texts": True, "member_list_votes": True},
              "ID": {"member_list_votes": True},
+             "MI": {"mi_leads_from_legiscan": True},
              "TN": {"member_list_votes": True, "tn_speaker": True}}
 RULES = SRC_RULES.get(ST, {})
 
@@ -1022,6 +1023,99 @@ def nd_lead_row(bid, ident):
     if len(rows_) != 1:
         return None, f"the lead fits {len(rows_)} dump rows"
     return rows_[0], None
+
+
+# Michigan (--override-routes `leads`, 4x MI follow-ups item 6, follow-ups run 3): the dump names no lead sponsor in 2017-2018
+# and 2019-2020 (every sponsor row a cosponsor). The legislature's bill page names the sponsor first; the LegiScan dataset
+# already on disk (<legiscan-root>/MI-<id>/MI/<session>_<n>th_Legislature/bill/, ADR 0010 source order 2; never downloaded
+# here) gives the same member sponsor_order 1 (30 of 30 bill pages agreed). That member's dump row is the lead: see
+# mi_lead_row. The routes file names the dataset by its hash.md5 (LegiScan's dataset hash), and the bill files' bytes.
+MI_DS = {}  # session identifier -> (hash.md5 path, sha256 over the bill files, {bill key: LegiScan bill}) or None
+
+
+def mi_bill_key(number):
+    """'HB 4001', 'HB4001', 'SB0014' -> 'HB4001', 'SB14'; 'HJR A' -> 'HJRA'."""
+    m = re.fullmatch(r"([A-Z]+?)0*(\d+)", re.sub(r"\s+", "", number or ""))
+    return f"{m.group(1)}{m.group(2)}" if m else re.sub(r"\s+", "", number or "")
+
+
+def mi_dataset(ident):
+    if ident in MI_DS:
+        return MI_DS[ident]
+    dirs = sorted(glob.glob(os.path.join(a.legiscan_root, f"{ST}-*", ST, f"{ident}_*")))
+    if len(dirs) > 1:
+        sys.exit(f"two LegiScan datasets on disk for {ident}: {', '.join(dirs)}")
+    MI_DS[ident] = None
+    if dirs and os.path.exists(os.path.join(dirs[0], "hash.md5")):
+        h, by = hashlib.sha256(), {}
+        for f in sorted(glob.glob(os.path.join(dirs[0], "bill", "*.json"))):
+            raw = open(f, "rb").read()
+            h.update(raw)
+            b = json.loads(raw)["bill"]
+            by[mi_bill_key(b["bill_number"])] = b
+        MI_DS[ident] = (os.path.join(dirs[0], "hash.md5"), h.hexdigest(), by)
+    return MI_DS[ident]
+
+
+MI_SUFFIX = re.compile(r",?\s+(?:jr|sr|ii|iii|iv)\.?$", re.I)
+
+
+def mi_lead_row(bid, ident):
+    """Michigan: (the dump's sponsorship row of the bill's lead, None) or (None, why). The lead is LegiScan's one sponsor of
+    sponsor_order 1, marked primary (type 1) and not a committee. A dump row is a candidate when its family name (the
+    person's, or the label's last word when the row has no person id; "Jr." and the like left off) is LegiScan's. A candidate
+    fits by its given name (the first two letters of LegiScan's first name or nickname) or, for a person the extract seats,
+    by its seat (LegiScan's chamber and district during the session). LegiScan prints the member's latest seat (Rebekah
+    Warren: Senate district on her House bills), so a seat alone never refuses. Exactly one row may fit; when two fit, the
+    one that fits both ways, if it is the only one sitting in the seat."""
+    ds = mi_dataset(ident)
+    if not ds:
+        return None, "no dataset"
+    lb = ds[2].get(mi_bill_key(bills[bid]["identifier"]))
+    if lb is None:
+        return None, "the dataset holds no such bill"
+    sp = lb.get("sponsors") or []
+    if not sp:
+        return None, "the dataset names no sponsor"
+    lo = min(x.get("sponsor_order") or 0 for x in sp)
+    first = [x for x in sp if (x.get("sponsor_order") or 0) == lo]
+    if len(first) != 1:
+        return None, f"the dataset names {len(first)} first sponsors"
+    f = first[0]
+    if f.get("committee_sponsor"):
+        return None, "the lead is a committee"
+    if f.get("sponsor_type_id") != 1:
+        return None, "the first sponsor is not primary"
+    ch = {"Rep": "H", "Sen": "S"}.get(f.get("role"))
+    dist = district_key(re.sub(r"^[HS]D-", "", f.get("district") or ""))
+    givens = {norm(f.get("first_name"))[:2], norm(f.get("nickname"))[:2]} - {""}
+    family = norm(MI_SUFFIX.sub("", f.get("last_name") or ""))
+    sess = sessions[bills[bid]["legislative_session_id"]]
+    by_given, by_seat = [], []
+    for r in by_bill[bid]["billsponsorship"]:
+        if r["entity_type"] != "person":
+            continue
+        pr = persons.get(r.get("person_id") or "")
+        if pr:
+            fam, giv = pr.get("family_name"), pr.get("given_name")
+        else:
+            words = MI_SUFFIX.sub("", _text(r.get("name") or "").strip()).split()
+            if len(words) < 2:
+                continue
+            fam, giv = words[-1], words[0]
+        if not family or norm(MI_SUFFIX.sub("", fam or "")) != family:
+            continue
+        if norm(giv)[:2] in givens:
+            by_given.append(r)
+        st = seat(r["person_id"], sess) if pr else None
+        if st and st[0] == ch and district_key(st[1]) == dist:
+            by_seat.append(r)
+    fit = by_given + [r for r in by_seat if r not in by_given]
+    if len(fit) > 1 and len(by_seat) == 1 and by_seat[0] in by_given:
+        fit = by_seat
+    if len(fit) != 1:
+        return None, f"the lead fits {len(fit)} dump rows"
+    return fit[0], None
 
 
 def official_list_person(sid, ch, label):
@@ -2048,8 +2142,27 @@ if a.override_routes:
             leads[row["id"]] = {"session": ident, "bill": b["identifier"]}
             ND_API_FILE[ident] = nd_api_bills(ident)[:2]
             n[("leads", "api")] += 1
+    # Michigan: the lead from the LegiScan dataset on disk (mi_lead_row), where the dump marks no primary person.
+    if RULES.get("mi_leads_from_legiscan"):
+        for bid, b in bills.items():
+            sid = b["legislative_session_id"]
+            ident = sessions[sid]["identifier"]
+            if want and ident not in want:
+                continue
+            people = [r for r in by_bill[bid]["billsponsorship"] if r["entity_type"] == "person"]
+            if not people or any(r["primary"] == "t" for r in people):
+                continue
+            row, why = mi_lead_row(bid, ident)
+            if row is None:
+                if why != "no dataset":
+                    n[("leads", f"none: {why}")] += 1
+                continue
+            leads[row["id"]] = {"session": ident, "bill": b["identifier"]}
+            n[("leads", "legiscan_disk")] += 1
     record_files = {i: {"path": SD_SP_FILE[i], "sha256": sha256_of(SD_SP_FILE[i])} for i in sorted(used_records)}
     record_files.update({i: {"path": p, "url": u, "sha256": sha256_of(p)} for i, (u, p) in sorted(ND_API_FILE.items())})
+    record_files.update({i: {"path": d[0], "sha256": sha256_of(d[0]), "bills_sha256": d[1]}
+                         for i, d in sorted(MI_DS.items()) if d and any(l["session"] == i for l in leads.values())})
     counts = {f"{k} by {h}": c for (k, h), c in sorted(n.items())}
     json.dump({"state": ST, "extract": os.path.relpath(X, WORK), "extract_meta": {"dump": meta.get("dump"), "extracted_at": meta.get("extracted_at")},
                "name_overrides_sha256": sha256_of(OVR_PATH), "sessions": sorted(want) or None,
