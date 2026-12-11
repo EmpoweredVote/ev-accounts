@@ -200,9 +200,9 @@ describe('the real cities.json', () => {
     expect(b).toMatchObject({ reader: 'onboard', enabled: true, committeeId: 1, chamberSlug: 'bloomington-common-council' });
   });
 
-  it('has Monroe County on its own reader, disabled, with the seat keys from the production lookup', () => {
+  it('has Monroe County on its own reader, enabled, with the seat keys from the production lookup', () => {
     const c = cities.find((x) => x.scope === 'county:18105')!;
-    expect(c).toMatchObject({ reader: COUNTY_READER, slug: 'monroe-county-in', enabled: false });
+    expect(c).toMatchObject({ reader: COUNTY_READER, slug: 'monroe-county-in', enabled: true });
     expect(c.listUrl).toBe('https://www.in.gov/counties/monroe/Departments/council/county-council-meeting-minutes');
     // All 7 seats are one chamber (lookup of 2026-12-10), so the shared term loader reads them all.
     expect(c.chamberSlug).toBe('monroe-county-council');
