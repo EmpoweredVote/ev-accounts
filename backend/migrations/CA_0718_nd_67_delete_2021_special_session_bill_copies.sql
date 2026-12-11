@@ -1,6 +1,7 @@
 -- CA_0718_nd_67_delete_2021_special_session_bill_copies.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-10 (bill-history follow-ups run 3,
 -- worker B4a).
+-- APPLIED to prod 2026-12-10 (apply-migration-file.mjs; DELETE=54 cosponsor links, DELETE=21 bills) under Chris's yes of 2026-12-10.
 --
 -- =============================================================================
 -- CA_0718: ND — delete the 21 copies of the 2021 special session's bills stored under the regular session 67
