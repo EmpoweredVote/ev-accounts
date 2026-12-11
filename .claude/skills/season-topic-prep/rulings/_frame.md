@@ -47,12 +47,19 @@ topic; if a topic seems to need the same reading, ask for a ruling and point to 
 <!-- entries: topic-scoped-readings -->
 ## How to add a ruling
 
-1. A ruling enters this file only when the runner made it, it is dated, and it applies beyond one topic. A reading
-   for one topic goes in that topic's Season annex (`docs/codebook/annex/season3/<topic>.md`); if it narrows a
-   general rule, also list it under "Topic-scoped readings" above.
-2. Propose the line in the same PR as the revision or stage that produced it. Say in the PR which section it joins.
-3. Write it as the entries above: **Ruling** (plain words, one rule), **Date and source** (date, who ruled, the file
-   that records it), **Scope** (every topic, every census, or one topic).
-4. If a new ruling changes or replaces an older one, edit the older entry and say what replaced it and when. Do
-   not leave two entries that disagree.
-5. If it changes coding results, the codebook needs a line too (and maybe a version bump). Ask; the codebook wins.
+Rulings are files in `rulings/`, one per ruling. This page is built from them. Never edit it by hand.
+
+1. Look the question up first: `npm run rulings --prefix backend -- find "<question>"`. If a ruling settles it, apply
+   it and cite its id.
+2. If none does, write a proposal: `npm run rulings --prefix backend -- propose …`. It records the question, the
+   readings, your recommendation, what you searched and the nearest rulings. Ask Chris.
+3. Record his answer with `npm run rulings --prefix backend -- answer <id> --accept|--refuse|--already <ruling-id>
+   --by "<Chris Andrews|Chris Cantrell>" --words "<his words>" --section <section>`. An accepted ruling that names no
+   person joins the section as the last entry. One that names a person stays in the local root.
+4. If the ruling takes effect only with a Season revision, add `--takes-effect-with <revision>`. After the revision is
+   applied, run `npm run rulings --prefix backend -- activate --revision <id>`.
+5. If a new ruling replaces an older one, set `status: replaced` and `replaced_by` on the older file. Do not leave
+   two active rulings that disagree.
+6. Run `npm run rulings --prefix backend -- build`, then `npm run check:rulings --prefix backend`. Commit the ruling
+   file and this page in the same PR as the revision or stage that produced it.
+7. If it changes coding results, the codebook needs a line too (and maybe a version bump). Ask; the codebook wins.

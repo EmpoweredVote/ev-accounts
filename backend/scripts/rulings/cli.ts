@@ -1,33 +1,16 @@
 /**
  * Rulings store CLI. `check` validates the store and that RULINGS.md matches its render; `build` writes RULINGS.md.
  *   npm run rulings -- build [--repo-root <dir>]
+ *   npm run rulings -- find|propose|answer|activate|open   (see proposals.ts)
  *   npm run check:rulings -- [--repo-root <dir>] [--local-root <dir>]
  */
-import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
+import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runFind } from './find.js';
 import { renderRulingsMd } from './render.js';
-import { defaultLocalRoot, loadStore, REPO_ROOT, validate, type Problem } from './store.js';
-
-const HERE = dirname(fileURLToPath(import.meta.url));
-
-/** The git repo root, found from this file's folder, never from CWD (CI runs from backend/). */
-export function repoGitRoot(): string {
-  try {
-    return execFileSync('git', ['rev-parse', '--show-toplevel'], { cwd: HERE, encoding: 'utf8' }).trim();
-  } catch {
-    return resolve(HERE, '../../..');
-  }
-}
-
-function flag(args: string[], name: string): string | undefined {
-  const i = args.indexOf(name);
-  if (i === -1) return undefined;
-  const v = args[i + 1];
-  if (!v || v.startsWith('--')) throw new Error(`${name} needs a value`);
-  return v;
-}
+import { runProposals } from './proposals.js';
+import { defaultLocalRoot, flag, loadStore, repoGitRoot, REPO_ROOT, validate, type Problem } from './store.js';
 
 /**
  * RULINGS.md is rendered from the repo root alone (never the local root: ev-accounts is public).
@@ -75,7 +58,9 @@ function main(): void {
   try {
     if (cmd === 'check') process.exit(runCheck(rest));
     if (cmd === 'build') process.exit(runBuild(rest));
-    console.error('usage: rulings check|build [--repo-root <dir>] [--local-root <dir>]');
+    if (cmd === 'find') process.exit(runFind(rest));
+    if (cmd && ['propose', 'answer', 'activate', 'open'].includes(cmd)) process.exit(runProposals(cmd, rest));
+    console.error('usage: rulings check|build|find|propose|answer|activate|open [--repo-root <dir>] [--local-root <dir>]');
     process.exit(2);
   } catch (e) {
     console.error((e as Error).message);

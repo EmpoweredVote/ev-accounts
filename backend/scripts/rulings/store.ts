@@ -5,10 +5,12 @@
  * - repo root: rulings that name no person; every change is a reviewed diff.
  * - local root: rulings that name a person; never pushed (ev-accounts is public).
  */
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { homedir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { JSON_SCHEMA, load as yamlLoad } from 'js-yaml';
 
 export const KINDS = ['ladder', 'record-kind', 'coding', 'census', 'process', 'local', 'source'] as const;
@@ -64,6 +66,38 @@ export type Problem = { path: string; message: string; warning?: boolean };
 /** From the repo root. */
 export const REPO_ROOT = '.claude/skills/season-topic-prep/rulings';
 export const defaultLocalRoot = () => join(homedir(), 'Documents/GitHub/.planning/research/rulings-local');
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+
+/** The git repo root, found from this file's folder, never from CWD (CI runs from backend/). */
+export function repoGitRoot(): string {
+  try {
+    return execFileSync('git', ['rev-parse', '--show-toplevel'], { cwd: HERE, encoding: 'utf8' }).trim();
+  } catch {
+    return resolve(HERE, '../../..');
+  }
+}
+
+/** The value after `--name`, or undefined when the flag is absent. A flag with no value is an error. */
+export function flag(args: string[], name: string): string | undefined {
+  const i = args.indexOf(name);
+  if (i === -1) return undefined;
+  const v = args[i + 1];
+  if (!v || v.startsWith('--')) throw new Error(`${name} needs a value`);
+  return v;
+}
+
+/** Every value of a repeatable flag, in order. */
+export function flagAll(args: string[], name: string): string[] {
+  const out: string[] = [];
+  args.forEach((a, i) => {
+    if (a !== name) return;
+    const v = args[i + 1];
+    if (!v || v.startsWith('--')) throw new Error(`${name} needs a value`);
+    out.push(v);
+  });
+  return out;
+}
 
 export const ID_PATTERN = /^[a-z0-9][a-z0-9.-]*$/;
 
