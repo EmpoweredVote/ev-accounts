@@ -9,6 +9,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { levelOfJurisdiction } from './jurisdiction.js';
 
 export interface CodebookTopic {
   topic_key: string;
@@ -112,12 +113,15 @@ export interface BillInput {
 
 const MAX_SUMMARY = 3000;
 
+
 /** The user message. Never carries a sponsor, a party or a vote (codebook rule 8). */
 export function renderBill(b: BillInput): string {
   const j = b.jurisdiction.trim();
-  const where = j === 'federal' ? 'US Congress'
-    // Council rows carry a place key ('place:1805860') or a city slug ('bloomington-in'); state rows a state name.
-    : /^(place|county|ocd-division):/.test(j) || /-[a-z]{2}$/.test(j) ? 'City or county council'
+  // Local rows carry a place or county key, an OCD division below the state, or a city slug; state rows a state
+  // name. An unknown key throws (jurisdiction.ts) rather than being read as a state legislature.
+  const level = levelOfJurisdiction(j);
+  const where = level === 'federal' ? 'US Congress'
+    : level === 'local' ? (j.startsWith('ocd-division/') ? 'Local governing body' : 'City or county council')
     : `${j.replace(/\b\w/g, (ch) => ch.toUpperCase())} state legislature`;
   const lines = [`Body: ${where}`, `Number: ${b.number}`, `Title: ${b.title.trim()}`];
   const summary = b.summary.trim();

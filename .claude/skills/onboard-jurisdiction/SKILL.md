@@ -10,8 +10,11 @@ You take one local body from a working reader to a live weekly import. Scouting 
 (`/scout-jurisdiction`), and so is building its reader. This card covers the steps between.
 
 **Status: draft (2026-12-12), written from one real run: Monroe County Council, IN (`county:18105`), PRs #2149
-(reader), #2159 (term dates, CA_0708), #2169 (duplicates, CA_0715 to CA_0717) and #2195 (OCR of scans). Not yet
-tested on a second body. Expect the learning step at the end to change it.**
+(reader), #2159 (term dates, CA_0708), #2169 (duplicates, CA_0715 to CA_0717) and #2195 (OCR of scans). Second body,
+through step 5 and a drafted step 2: the MCCSC Board of School Trustees, IN (BoardDocs reader and its term-date
+migration, PR #2220), the first body that is not a council; its lessons are in steps 1, 2, 5 and 6, Known gaps and
+the traps table. Expect the learning step at the end
+to change it.**
 
 ## Who can do which step
 
@@ -51,11 +54,50 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
    - Until the lookup is in, list every guessed key under `unverified` in the `cities.json` row: the job and the
      API both refuse such a row. Monroe's first guess (one chamber per seat, position "County Council") was wrong in
      both parts.
+   - **Before writing the query, read every migration that names the body** (`grep -ril "<body>" backend/migrations`),
+     newest last. The seats may not be where a council's are. MCCSC: CA_0127 put each seat in its own chamber,
+     CA_0286 moved all seven onto one district and one chamber, and migration 264 renamed the departed member's
+     politician row ("Brandon Shurr") to his successor's name, so the successor's id is the predecessor's row. For
+     such a body, query office-rooted by district (`o.district_id = '<id>'`) as well as by chamber, and print every
+     chamber slug and position name found.
+   - 🔴 **A migration's own `STATUS` line can be stale. Production decides what was applied, not the header.**
+     CA_0286's header says "DRAFT, NOT APPLIED"; Chris's lookup (2026-12-12) showed it applied, and with it the
+     one-chamber layout that settled the question the cloud run had sent to Chris as a decision. Reading the
+     migrations tells you what to ask; it does not answer it. From the cloud, write the lookup query, ask Chris to
+     run it, and plan nothing on a migration's status until the result is in (no `DATABASE_URL` in the cloud).
+   - 🔴 **Print `normalized_position_name` for every seat, and check that it is the same on all of them.** The term
+     loader and the API filter on (`chamberSlug`, `seatPositionName`) with `=`, so a seat whose position name is
+     NULL or `''` is dropped and its member gets no votes, with no error. MCCSC: "Local School Board" on four seats,
+     empty on three. Set the missing ones in the term-date migration (step 2), recording the old value, and have
+     its post-verify run the loader's own query (MCCSC's V5).
+   - **A body that is not a council:** also record how its seats are elected (by district, at large, or residency
+     districts elected at large; `backend/src/CLAUDE.md` on districts in a seat's title).
 2. **Term dates (cloud researches, Mac applies).** The job's term loader skips a term with a NULL `term_start`, so
    an undated member gets no votes and nothing errors. For each seated member, find the start of their **tenure** in
    the seat (ADR 0002), from the body's own record first (minutes of the swearing-in, a caucus result), else
-   statute plus an election result, else news (Chris's ruling, 2026-12-10). Write one migration (CA_0708 is the
-   model): the old values in its header, the source per row, `start_precision`, the incumbency guard template, a
+   statute plus an election result, else news (Chris's ruling, 2026-12-10).
+   - A re-elected member's tenure starts at their FIRST oath, not the latest one: one `office_terms` row per tenure.
+     Read back through the body's January organizational meetings until each member's first oath appears (MCCSC:
+     2021 to 2025). An appointee's tenure starts at the oath, not the vote that appointed them; minutes usually
+     give both.
+   - Minutes name a seat's district for appointments and vacancies, rarely for an election. Where a member's
+     earlier term names no district, do not write it on the current seat: start at the first term the record ties
+     to the seat, and say so in the source (MCCSC: Shurr's 2019-2022 term).
+   - A departure date may not be in the minutes (MCCSC: the last meeting a member attended and the first meeting
+     that calls the seat vacant are 13 days apart). Then read local news, and read what each date is a date OF:
+     a resignation takes effect when filed with the proper officer, not when announced (Indiana: the circuit court
+     clerk, IC 5-8-4-4). MCCSC's member wrote of his "intent" on March 13, and one paper turned that into "resigned
+     March 13"; the board received the clerk's notice on March 19 and counted the vacancy from then, so that is the
+     first empty day written. Never take a date from a search-engine summary; open the page.
+   - No vacancy row for a gap whose first day is unknown.
+   - **No `DATABASE_URL`, no slot:** the cloud cannot reach the allocator. Write the file outside
+     `backend/migrations/` as `CA_PENDING_<name>.sql` next to the body's `SCOUT.md`, with `CA_PENDING` in every
+     source string, and give Chris the `steward slot` command and the rename in the PR. Never number it by hand.
+   - The cloud can still watch every gate fail: a scratch Postgres (`/usr/lib/postgresql/16/bin`, run as the
+     `postgres` user under `/tmp`) with a minimal copy of the tables the file touches and a `run.sh` of one-change
+     tampers (MCCSC: `backend/data/local-record/mccsc-in/migration-controls/`). It is not production: the Mac dry run
+     is still the test.
+   Write one migration (CA_0708 is the model): the old values in its header, the source per row, `start_precision`, the incumbency guard template, a
    post-verify gate. Dry-run with `backend/scripts/dry-run-migration.mjs`, watch each gate fail under a one-change
    tamper, then apply with `apply-migration-file.mjs` after Chris's yes. Copy the dates into `names.json` for the
    stand-in run.
@@ -72,14 +114,23 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
 
    ```bash
    cd backend && NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt \
-     npx tsx scripts/local-record/county-standin-run.ts --all --now <YYYY-MM-DD> --twice --reread-scans \
+     npx tsx scripts/local-record/county-standin-run.ts --scope '<cities.json scope>' --all --now <YYYY-MM-DD> --twice \
      --summary data/local-record/<slug>/expected-summary.json
    ```
+
+   The script runs the reader the `cities.json` row names (`--scope`, default Monroe County); add `--reread-scans`
+   for a reader with OCR. It does not need the row enabled. A `names.json` member with no politician id yet stands in
+   as `standin-<key>`; a body whose terms are not in the database yet can give stand-in-only dates in `names.json`
+   (MCCSC's `standIn` block says where each came from). Say in the PR that the stand-in's terms are not the job's.
 
    - Run it **without `--cache`** for the committed summary: a measurement of OCR must run OCR.
    - Hand-check against page images (render with pdfjs at about 110 dpi and read them): every roll call of at least
      three files, and every roll call whose result changed since the last committed summary. Report any vote that
-     disagrees.
+     disagrees. For an HTML reader (BoardDocs), hand-count from the text (`grep` over the file, or read it), never
+     from the parser's own output.
+   - **Read every exception the run records, one by one, before calling the reader done.** On MCCSC the first run
+     recorded 29; 12 of them were the reader's own matching rule (the two records name different movers for one
+     vote), not the minutes. A count of exceptions says nothing about which kind they are.
    - `--twice` must report no new exceptions and "control ok" on the second run.
    - Commit `expected-summary.json` with the PR. Record the `--now` you used in the PR body.
    - OCR'd scans read differently on ARM, so when the body has scans also make `expected-summary-arm64.json` for
@@ -89,12 +140,13 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
 6. **Dry run and comparison (Mac).** The real write against production, in one transaction that is rolled back:
 
    ```bash
-   cd backend && npx tsx scripts/local-record/county-dry-run.ts --all --now <same date as step 5> --summary /tmp/mine.json
+   cd backend && npx tsx scripts/local-record/county-dry-run.ts --scope '<cities.json scope>' --all --now <same date as step 5> --summary /tmp/mine.json
    npx tsx scripts/local-record/county-summary-compare.ts <the expected summary the dry run printed> /tmp/mine.json
    ```
 
-   Run it on the job's Node major (`backend/.node-version`); both scripts refuse another one, because pdfjs renders
-   scans differently from Node 26. The dry run prints which expected summary fits this CPU (`expected-summary.json`
+   Run it on the job's Node major (`backend/.node-version`); for a reader with OCR both scripts refuse another one,
+   because pdfjs renders scans differently from Node 26. The dry run refuses while `cities.json` lists unverified
+   fields, while a `names.json` member has no politician id, and while a member has no dated term. The dry run prints which expected summary fits this CPU (`expected-summary.json`
    on x64, `expected-summary-arm64.json` on Apple Silicon).
 
    Exit 0 means every meeting agrees on every field. For each difference: if `ocrTextSha256` differs, the OCR engine
@@ -112,6 +164,22 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
    `node dist/jobs/run.js local-record-reread-scans` (`LOCAL_RECORD_DRY_RUN=1` first).
 
 ## Known gaps
+
+- **The shared parts of a minutes reader still live in `monroeCounty/`.** The stand-in and dry-run scripts pick the
+  reader from the `cities.json` row since PR #2220, and the BoardDocs reader writes through the county store
+  (`sqlStore.ts`, `recordingStore.ts`), reports in its shape and uses its summary (`summary.ts`, whose `kind` still
+  reads `monroe-county-run-summary`). It imports them from `monroeCounty/` rather than copying them; moving them to a
+  shared folder is a rename-only PR of its own.
+- **The seat keys assume one chamber and one position name.** `loadCouncilTerms` (job) and the API's council record
+  read seats by one `chamberSlug` plus one `seatPositionName`. A body whose seats sit in several chambers, or carry
+  different position names, cannot go live until the data or both readers change. (MCCSC looked like the first case
+  from the migrations; production showed one chamber, and three seats with no position name, fixed in data.)
+- **The summary carries no politician ids.** `expected-summary.json` counts votes per meeting, so a member mapped to
+  the wrong id, or every member still on a stand-in id, compares as "no differences". Check ids separately: count
+  the votes per `politicianId` in the stand-in run's `--out` file (MCCSC: six members 163 each, Jester 132, Shurr 24,
+  and 7 roll calls with neither while District 7 was empty).
+- **The summary and the recording store key meetings by date.** Two meetings on one day (a work session and a
+  special meeting) would both be read, but the summary comparison keeps one.
 
 - **Refused roll calls have no review path yet.** Each one is an open exception (`OCR roll call not clean …`,
   `unparsed_roll_call`) with the verbatim text and causes in its detail, but nothing lets a person confirm a reading
@@ -143,4 +211,10 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | A namesake with no seat has its own politician id | Monroe County IN | "Martha Hawk" vs "Marty Hawk". Take the id from the seat's term, merge the namesake (CA_0716), and swap the id in `stance-source-baseline.json` in the same PR |
 | The same OCR'd scan reads differently on another machine | Monroe County IN | Chris's Mac (Apple Silicon, Node 26) wrote 345 roll calls where x86 Node 22 wrote 348. Not the tesseract.js build (measured identical): pdfjs draws glyph paths as Float16 on Node 26, and ARM renders one plain scan differently. Run the dry run on the job's Node (`backend/.node-version`; the scripts refuse another major) and compare with the expected summary for your CPU (the script prints which). Never accept a difference without reading it |
 | A dry-run "match" is only as good as the comparison | Monroe County IN | Comparing totals by eye missed which meetings differed. Use the summary files and `county-summary-compare.ts`, which compares every field of every meeting |
-| A stand-in run on a cache measures the cache | every body | `--cache` reuses OCR by file and engine. Commit only a summary from a run without it |
+| A stand-in run on a cache measures the cache | every body | `--cache` reuses OCR by file and engine, and BoardDocs downloads by request. Commit only a summary from a run without it |
+| An older migration renamed a departed member's politician row to the successor | MCCSC IN (264: Shurr → Jester) | The successor's id is the predecessor's row and may carry his old terms. Never map the predecessor's printed name to it; give him his own row or leave his votes refused |
+| Every term of the body has a NULL `term_start` | MCCSC IN (CA_0136, CA_0286) | No vote is placed and nothing errors. Step 2 applies to every member, not to newcomers only |
+| A migration header says "DRAFT, NOT APPLIED" and it was applied | MCCSC IN (CA_0286) | The cloud run planned a loader change around the header. Ask Chris for the production lookup before planning around any migration's status (step 1) |
+| Some seats have no `normalized_position_name` | MCCSC IN (D1, D3, D7) | The loader drops them with no error. Print it per seat; set it in the term-date migration; post-verify with the loader's own query |
+| The stand-in summary matched, with every member on the wrong id | MCCSC IN | The summary has no ids. Count votes per id in the `--out` file (Known gaps) |
+| The allocator needs `DATABASE_URL`, which the cloud lacks | MCCSC IN | Write `CA_PENDING_<name>.sql` outside `migrations/`; Chris takes the slot and renames it (step 2) |

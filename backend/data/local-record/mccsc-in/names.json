@@ -1,0 +1,18 @@
+{
+  "city": "ocd-division/country:us/state:in/school_district:monroe_county_community_school_corporation",
+  "source": "Every name form the board's own minutes and agenda motion blocks print for each member, 2025-01-07 to 2026-10-27, read 2026-12-12 from BoardDocs (go.boarddocs.com/in/mccsc). Not from the web. The reader drops 'Dr.' before matching, so 'Dr. Tiana Iruoje' needs no variant. Typos are listed only when the minutes print them and they name one member: 'Aja Jeser' (votes of 2026-09-22 and 2026-10-27), 'April Hennesey' (absent line of 2025-05-20), 'Ashley Pirnai' (absent line of 2025-04-29). Two members are called Erin (Cooperman, Wyatt), so no variant is a first name alone. politicianId comes from Chris's read-only production lookup of 2026-12-12 (PR #2220): all seven sitting members hold a seat in the one chamber monroe-county-community-school-corporation, each the only politician row with that name (the other rows with these surnames are different people). Matched by id, never by name: our row says 'Tiana Williams Iruoje'. Jester's row b3799cb0 was Brandon Shurr's until migration 264 renamed it (external_id 437675 kept), so Shurr gets his own new row, e78cc39a, created by the MCCSC term migration (backend/migrations/CA_0737_mccsc_board_term_dates.sql) and absent from production until it is applied.",
+  "standIn": {
+    "note": "termStart/termEnd here are a copy of the office_terms rows the MCCSC term migration writes, for the stand-in run only (scripts/local-record/county-standin-run.ts); the job reads office_terms. Shurr's termEnd is the day before 2025-03-19, the date the board counted his vacancy from (see the migration header). Meetings from 2027-01-01 are held (cities.json holdFrom).",
+    "fromMinutes": true
+  },
+  "members": [
+    { "key": "cooperman", "politicianId": "e0714c0f-5691-4f55-99b0-8ca5f72777ab", "onboardId": null, "variants": ["Erin Cooperman"], "termStart": "2021-04-27", "termEnd": null },
+    { "key": "grimes", "politicianId": "c062b964-c7bb-4258-8b3f-462f4d5527ae", "onboardId": null, "variants": ["Ross Grimes"], "termStart": "2022-01-25", "termEnd": null },
+    { "key": "hennessey", "politicianId": "2bf43cdc-5580-4288-ad1e-2c2bd1d40511", "onboardId": null, "variants": ["April Hennessey", "April Hennesey"], "termStart": "2021-01-05", "termEnd": null },
+    { "key": "iruoje", "politicianId": "a167974b-4419-4346-acfb-606842ed963d", "onboardId": null, "variants": ["Tiana Iruoje"], "termStart": "2025-01-07", "termEnd": null },
+    { "key": "jester", "politicianId": "b3799cb0-d361-4405-b82e-59031c5ffe73", "onboardId": null, "variants": ["Aja Jester", "Aja Jeser"], "termStart": "2025-04-22", "termEnd": null },
+    { "key": "pirani", "politicianId": "556a7d23-3acb-4068-a7bc-cecf5194296c", "onboardId": null, "variants": ["Ashley Pirani", "Ashley Pirnai"], "termStart": "2023-01-01", "termEnd": null },
+    { "key": "shurr", "politicianId": "e78cc39a-23ac-42c3-b10d-384289d690f4", "onboardId": null, "variants": ["Brandon Shurr"], "termStart": "2023-01-03", "termEnd": "2025-03-18" },
+    { "key": "wyatt", "politicianId": "760e1b7d-022c-4c70-b605-07b6fea2384b", "onboardId": null, "variants": ["Erin Wyatt"], "termStart": "2023-01-01", "termEnd": null }
+  ]
+}

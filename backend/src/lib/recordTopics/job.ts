@@ -342,6 +342,9 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
       const hash = inputHash({ codebookHash: hashKey, method: 'model', model, bill: modelInput(bill) });
       if (hash === bill.priorHash && !isForcedReread(bill.reason)) { res.unchanged++; dequeue.push(bill.id); continue; }
       if (calls >= maxCalls) { res.left++; continue; }
+      // Render first: a jurisdiction key renderBill cannot place throws (jurisdiction.ts). Refuse that one bill here,
+      // logged as a model error and left queued, so it cannot fail the other bills of its batch.
+      try { renderBill(modelInput(bill)); } catch (err) { res.modelErrors++; log(`refused ${bill.id}: ${(err as Error).message.slice(0, 200)}`); res.left++; continue; }
       calls++;
       forModel.push({ bill, hash });
     }

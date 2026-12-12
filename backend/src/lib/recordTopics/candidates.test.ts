@@ -4,7 +4,7 @@ vi.mock('../db.js', () => ({ pool: { query: vi.fn() } }));
 
 import { CANDIDATES_SQL, PERSON_ACTS_SQL, jurisdictionLevel, orderCandidates, type Candidate } from './candidates.js';
 import { isForcedReread } from './job.js';
-import { loadCodebook } from './codebook.js';
+import { loadCodebook, renderBill } from './codebook.js';
 import { loadSubjectList, parseLabels, rowsForDecision } from './subjects.js';
 
 const { codebook: cb } = loadCodebook();
@@ -20,6 +20,25 @@ describe('jurisdictionLevel', () => {
     expect(jurisdictionLevel('county:06037')).toBe('local');
     expect(jurisdictionLevel('bloomington-in')).toBe('local');
     expect(jurisdictionLevel(null)).toBe('state');
+  });
+});
+
+describe('jurisdictionLevel: the scope keys the local record writes', () => {
+  const MCCSC = 'ocd-division/country:us/state:in/school_district:monroe_county_community_school_corporation';
+  it('reads an OCD division below the state as local (school boards and other non-council bodies)', () => {
+    expect(jurisdictionLevel(MCCSC)).toBe('local');
+    expect(renderBill({ jurisdiction: MCCSC, number: '2026-10-27 item 5.01', title: 'X', summary: '', subjects: [] }))
+      .toContain('Body: Local governing body');
+  });
+  it('reads a state legislature only from a state name it knows', () => {
+    expect(jurisdictionLevel('new hampshire')).toBe('state');
+    expect(renderBill({ jurisdiction: 'indiana', number: 'HB1', title: 'X', summary: '', subjects: [] })).toContain('Body: Indiana state legislature');
+  });
+  it('refuses a key it cannot place, instead of calling it a state legislature', () => {
+    for (const j of ['school_district:1800630', 'township:123', 'ocd-division/country:us/state:in', 'Indiana', 'narnia']) {
+      expect(() => jurisdictionLevel(j), j).toThrow(/unknown jurisdiction/);
+      expect(() => renderBill({ jurisdiction: j, number: '1', title: 'X', summary: '', subjects: [] }), j).toThrow(/unknown jurisdiction/);
+    }
   });
 });
 

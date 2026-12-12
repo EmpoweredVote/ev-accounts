@@ -153,8 +153,10 @@ export interface CountyMeetingReport {
    * `ocr_partial`: a scan with some roll calls written and some refused (each refused one is its own exception).
    * `ocr_unclean`: a scan of which nothing was written: its header or date did not read cleanly, or every roll call
    * was refused, or it held no roll call and something else failed.
+   * `not_posted` (BoardDocs reader only): the site says the minutes are not posted yet. Not an exception; the meeting
+   * is asked for again next run.
    */
-  status: 'read' | 'needs_ocr' | 'ocr_partial' | 'ocr_unclean' | 'skipped' | 'blocked' | 'held' | 'error';
+  status: 'read' | 'needs_ocr' | 'ocr_partial' | 'ocr_unclean' | 'skipped' | 'blocked' | 'held' | 'error' | 'not_posted';
   /** Where the text came from: the PDF's own text layer, or OCR of a scan. Unset when no text was read. */
   textSource?: 'text' | 'ocr';
   /** Why it was skipped, blocked or failed. */

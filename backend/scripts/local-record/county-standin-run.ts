@@ -1,22 +1,28 @@
-// Monroe County Council: run the weekly job's county path end to end, with the database step replaced by a stand-in
-// that records what WOULD be written. Nothing touches the database or the storage bucket.
+// Run one minutes reader end to end (Monroe County Council's PDF minutes, or any board on BoardDocs), with the
+// database step replaced by a stand-in that records what WOULD be written. Nothing touches the database or the
+// storage bucket. The reader is the one the cities.json row names (`reader`), as in the weekly job.
 //
 //   npx tsx scripts/local-record/county-standin-run.ts --dates 2026-05-12,2026-08-25 [--now 2026-12-10] [--out file.json]
 //   npx tsx scripts/local-record/county-standin-run.ts --all [--no-ocr]
+//   npx tsx scripts/local-record/county-standin-run.ts --scope <cities.json scope> --all --summary mine.json
 //
-// It runs the production code: the real list page, real SharePoint downloads (fetchSharePointFile), the job's own
-// PDF text (countyPdfText, pdfjs), scan detection and OCR (scanDetect.ts, ocr.ts, as refresh.ts wires them), the
-// reader, the checks and runCounty. Only the store is the stand-in
-// (monroeCounty/recordingStore.ts). The terms are names.json's termStart/termEnd, a copy of the office_terms rows
-// CA_0708 wrote (the job itself reads office_terms). The cities.json hold (holdFrom) applies as in the job.
+//   --scope <scope>  the cities.json row to run (default county:18105, Monroe County). The row need not be enabled.
+//
+// It runs the production code. Monroe County: the real list page, real SharePoint downloads (fetchSharePointFile),
+// the job's own PDF text (countyPdfText, pdfjs), scan detection and OCR (scanDetect.ts, ocr.ts, as refresh.ts wires
+// them), the reader, the checks and runCounty. BoardDocs: the real meeting list, minutes and agendas
+// (boardDocs/fetch.ts) and runBoardDocs. Only the store is the stand-in (monroeCounty/recordingStore.ts). The terms
+// are names.json's termStart/termEnd (the job itself reads office_terms): for Monroe County a copy of the rows CA_0708
+// wrote; for a body whose names.json has a `standIn` block, dates read from the minutes for this run only. A member
+// with no politicianId stands in as "standin-<key>". The cities.json hold (holdFrom) applies as in the job.
 //
 //   --twice          run a second time over the same store (as next week's job would) and report what is new
 //   --labels <date>  print each roll call's label and verbatim motion for one meeting
 //   --all            every meeting the page lists, as the weekly job reads them (instead of --dates)
-//   --no-ocr         leave OCR out, as the job ran before OCR: scans come out needs_ocr
-//   --cache <dir>    keep each download (by URL) and each OCR result (by the file's sha256 and the engine) in <dir>, and
-//                    reuse them on the next run. For working on the reader without 25 minutes of OCR per run; a report
-//                    that measures OCR itself must run without it.
+//   --no-ocr         leave OCR out, as the job ran before OCR: scans come out needs_ocr (Monroe County only)
+//   --cache <dir>    keep each download (by URL or request) and each OCR result (by the file's sha256 and the engine)
+//                    in <dir>, and reuse them on the next run. For working on the reader without 25 minutes of OCR per
+//                    run; a report that measures OCR, or what the site serves today, must run without it.
 //   --summary <file> write the per-meeting summary of the first run (monroeCounty/summary.ts), the same JSON
 //                    county-dry-run.ts --summary writes; compare two with county-summary-compare.ts
 //   --reread-scans   read again every scan already OCR'd, outside the re-check window too (runCounty rereadScans), as
@@ -36,7 +42,11 @@ import { recordingStore } from '../../src/lib/localRecord/monroeCounty/recording
 import { runCounty, type CountyDeps } from '../../src/lib/localRecord/monroeCounty/run.js';
 import { detectScan } from '../../src/lib/localRecord/monroeCounty/scanDetect.js';
 import { countySummary } from '../../src/lib/localRecord/monroeCounty/summary.js';
-import { parseCityConfigs } from '../../src/lib/localRecord/refresh.js';
+import { parseCityConfigs, type CityConfig } from '../../src/lib/localRecord/refresh.js';
+import { fetchBoardDocsAgenda, fetchBoardDocsMeetings, fetchBoardDocsMinutes } from '../../src/lib/localRecord/boardDocs/fetch.js';
+import { BOARDDOCS_READER, runBoardDocs } from '../../src/lib/localRecord/boardDocs/run.js';
+import { COUNTY_READER } from '../../src/lib/localRecord/monroeCounty/run.js';
+import type { CountyRunResult, CountyStore } from '../../src/lib/localRecord/monroeCounty/run.js';
 import { checkRenderEnvironment } from './render-environment.js';
 
 const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.url);
@@ -46,26 +56,29 @@ async function main() {
     options: {
       dates: { type: 'string' }, now: { type: 'string' }, out: { type: 'string' }, summary: { type: 'string' }, twice: { type: 'boolean' }, labels: { type: 'string' },
       all: { type: 'boolean' }, 'no-ocr': { type: 'boolean' }, cache: { type: 'string' }, 'reread-scans': { type: 'boolean' }, 'any-node': { type: 'boolean' },
+      scope: { type: 'string' },
     },
   });
-  if (!values['no-ocr']) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
+  const scope = values.scope ?? 'county:18105';
   if (!values.dates && !values.all) throw new Error('--dates (comma-separated meeting dates) or --all is required');
   const only = values.all ? undefined : values.dates!.split(',').map((s) => s.trim());
   const now = new Date(`${values.now ?? new Date().toISOString().slice(0, 10)}T12:00:00Z`);
 
-  const city = parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))).find((c) => c.scope === 'county:18105');
-  if (!city?.listUrl) throw new Error('cities.json has no county:18105 row with a listUrl');
+  const city = parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))).find((c) => c.scope === scope);
+  if (!city) throw new Error(`cities.json has no ${scope} row`);
+  if (city.reader === COUNTY_READER && !values['no-ocr']) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
   const file = JSON.parse(readFileSync(data(`${city.slug}/names.json`), 'utf8')) as {
     city: string;
     members: { key: string; politicianId: string | null; onboardId: string | null; variants: string[]; termStart?: string; termEnd?: string | null }[];
   };
+  const idOf = (m: { key: string; politicianId: string | null }) => m.politicianId ?? `standin-${m.key}`;
   const names: NameFile = {
     city: file.city,
-    members: file.members.map((m) => ({ politicianId: m.politicianId ?? `standin-${m.key}`, onboardId: null, variants: m.variants })),
+    members: file.members.map((m) => ({ politicianId: idOf(m), onboardId: null, variants: m.variants })),
   };
   const terms: TermSpan[] = file.members.map((m) => {
-    if (!m.politicianId || !m.termStart) throw new Error(`names.json: ${m.key} has no politicianId or termStart`);
-    return { politicianId: m.politicianId, start: m.termStart, end: m.termEnd ?? null };
+    if (!m.termStart) throw new Error(`names.json: ${m.key} has no termStart`);
+    return { politicianId: idOf(m), start: m.termStart, end: m.termEnd ?? null };
   });
 
   const cache = values.cache;
@@ -78,27 +91,9 @@ async function main() {
     if (f) writeFileSync(f, b);
     return b;
   };
-  const engineKey = JSON.stringify(ocrEngine());
-  const ocrText = async (bytes: Uint8Array) => {
-    const f = cache ? join(cache, `ocr-${hex(bytes)}-${hex(engineKey).slice(0, 12)}.json`) : null;
-    if (f && existsSync(f)) return JSON.parse(readFileSync(f, 'utf8'));
-    const out = await ocrPdf(bytes);
-    if (f) writeFileSync(f, JSON.stringify(out));
-    return out;
-  };
-  const deps: CountyDeps = {
-    fetchListing: fetchListingPage, fetchFile, pdfText: countyPdfText, names, terms,
-    ...(values['no-ocr'] ? {} : { detectScan, ocrText }),
-  };
+  const runOnce = standinRunner(city, names, terms, { cache, noOcr: values['no-ocr'] ?? false, fetchFile });
   const store = recordingStore();
-  const result = await runCounty(
-    store,
-    { scope: city.scope, slug: city.slug, listUrl: city.listUrl, holdFrom: city.holdFrom, holdReason: city.holdReason },
-    `standin-${now.toISOString()}`,
-    now,
-    deps,
-    { only },
-  );
+  const result = await runOnce(store, `standin-${now.toISOString()}`, now, { only });
 
   if (values.summary) {
     const sum = countySummary(result.meetings, { scope: city.scope, now: now.toISOString().slice(0, 10), producedBy: `stand-in, node ${process.versions.node} ${process.arch}` });
@@ -107,7 +102,7 @@ async function main() {
   }
   const missing = (only ?? []).filter((d) => !result.meetings.some((m) => m.date === d));
   console.log(`control: ${result.controlFailed ? JSON.stringify(result.controlFailed) : 'nothing confirmed yet, no control to run'}`);
-  if (missing.length) console.log(`not on the page as a council or special meeting: ${missing.join(', ')}`);
+  if (missing.length) console.log(`not among the meetings the reader lists: ${missing.join(', ')}`);
   console.log('date        status       source  signed  roll calls  passed  votes  voice  exceptions');
   for (const m of result.meetings) {
     const ex = m.exceptions.length ? m.exceptions.join('; ') : '-';
@@ -132,14 +127,7 @@ async function main() {
   }
   if (values.twice) {
     const before = store.writes.length;
-    const again = await runCounty(
-      store,
-      { scope: city.scope, slug: city.slug, listUrl: city.listUrl, holdFrom: city.holdFrom, holdReason: city.holdReason },
-      `standin-2-${now.toISOString()}`,
-      now,
-      deps,
-      { only, rereadScans: values['reread-scans'] },
-    );
+    const again = await runOnce(store, `standin-2-${now.toISOString()}`, now, { only, rereadScans: values['reread-scans'] });
     const w2 = store.writes.slice(before).reduce<Record<string, number>>((a, w) => ({ ...a, [w.kind]: (a[w.kind] ?? 0) + 1 }), {});
     console.log(
       `second run: control ${again.controlFailed ? 'FAILED' : 'ok'}; new exceptions ${JSON.stringify(again.exceptions)}; ` +
@@ -161,6 +149,62 @@ async function main() {
     );
     console.log(`wrote ${values.out}`);
   }
+}
+
+/** The run of the reader the cities.json row names, with the stand-in's own downloads (cache) wired in. */
+function standinRunner(
+  city: CityConfig,
+  names: NameFile,
+  terms: TermSpan[],
+  o: { cache: string | undefined; noOcr: boolean; fetchFile: (u: string) => Promise<Uint8Array> },
+): (store: CountyStore, runId: string, now: Date, opts: { only?: string[]; rereadScans?: boolean }) => Promise<CountyRunResult> {
+  const hex = (b: Uint8Array | string) => createHash('sha256').update(b).digest('hex');
+  if (city.reader === COUNTY_READER) {
+    if (!city.listUrl) throw new Error(`cities.json: ${city.scope} has no listUrl`);
+    const engineKey = JSON.stringify(ocrEngine());
+    const ocrText = async (bytes: Uint8Array) => {
+      const f = o.cache ? join(o.cache, `ocr-${hex(bytes)}-${hex(engineKey).slice(0, 12)}.json`) : null;
+      if (f && existsSync(f)) return JSON.parse(readFileSync(f, 'utf8'));
+      const out = await ocrPdf(bytes);
+      if (f) writeFileSync(f, JSON.stringify(out));
+      return out;
+    };
+    const deps: CountyDeps = {
+      fetchListing: fetchListingPage, fetchFile: o.fetchFile, pdfText: countyPdfText, names, terms,
+      ...(o.noOcr ? {} : { detectScan, ocrText }),
+    };
+    const cfg = { scope: city.scope, slug: city.slug, listUrl: city.listUrl, holdFrom: city.holdFrom, holdReason: city.holdReason };
+    return (store, runId, now, opts) => runCounty(store, cfg, runId, now, deps, opts);
+  }
+  if (city.reader === BOARDDOCS_READER) {
+    const bd = city.boardDocs;
+    if (!bd) throw new Error(`cities.json: ${city.scope} has no boardDocs block`);
+    // One cache file per request: "not posted" is cached too, so a cached run asks nothing of the site.
+    const cached = async <T>(key: string, get: () => Promise<T>): Promise<T> => {
+      const f = o.cache ? join(o.cache, `boarddocs-${hex(key)}.json`) : null;
+      if (f && existsSync(f)) return JSON.parse(readFileSync(f, 'utf8')) as T;
+      const v = await get();
+      if (f) writeFileSync(f, JSON.stringify(v));
+      return v;
+    };
+    const cfg = {
+      scope: city.scope, slug: city.slug, site: bd.site, committeeId: bd.committeeId, fromDate: bd.fromDate, idPrefix: bd.idPrefix,
+      holdFrom: city.holdFrom, holdReason: city.holdReason,
+    };
+    return (store, runId, now, opts) =>
+      runBoardDocs(
+        store, cfg, runId, now,
+        {
+          // The meeting list is never cached: it is what tells a run which meetings exist today.
+          fetchMeetings: fetchBoardDocsMeetings,
+          fetchMinutes: (s, c, id) => cached(`minutes ${s} ${c} ${id}`, () => fetchBoardDocsMinutes(s, c, id)),
+          fetchAgenda: (s, c, id) => cached(`agenda ${s} ${c} ${id}`, () => fetchBoardDocsAgenda(s, c, id)),
+          names, terms,
+        },
+        { only: opts.only },
+      );
+  }
+  throw new Error(`the stand-in run has no reader "${city.reader}" (${city.scope})`);
 }
 
 main().catch((e) => {
