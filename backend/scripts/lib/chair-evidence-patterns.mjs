@@ -170,6 +170,13 @@
 //   · `H.J.Res. <n>` / `H. J. RES. <n>` / `HJRES <n>`, and the same for `S.J.Res.`.
 // The Michigan letter form `HJR B` no longer reads the `ES` of `HJRES` as a letter, so a bare `HJRES` with no
 // number is refused. stanceGate's INSTRUMENT_IDENTIFIER_PATTERNS takes the same two changes.
+// ⚠ FOURTEENTH WIDENING (2026-12-11, ruling record-kind.federal-resolutions, answer B). A federal simple or
+// concurrent resolution can seat a chair when it states an act on the ladder, and the record script now writes it as
+// Congress prints it (billName): `H.Res. 5`, `S.Res. 682`, `H.Con.Res. 14`, `S.Con.Res. 3`. This pattern saw none of
+// them, so a sponsorship line failed record-no-instrument. One addition, identifier-bearing — a number is required:
+//   · `H.Res. <n>` / `H. RES. <n>` / `HRES <n>`, and `H.Con.Res.` / `HCONRES`, and the same for S.
+// Refused: "the S.Res. was agreed to", "HRES rules apply" (no number). stanceGate's INSTRUMENT_IDENTIFIER_PATTERNS
+// takes the Senate forms; its case-insensitive H pattern already read the House ones.
 // ⚠ THIRTEENTH WIDENING (2026-12-03, Indianapolis municipal slice). INDIANAPOLIS NUMBERS ITS COUNCIL
 // LEGISLATION BY PROPOSAL, and that is the identifier its own record is keyed on: the City-County
 // Council's public API searches, returns and links everything by `proposal_number` + year, and the
@@ -187,7 +194,7 @@
 //    or an agenda line as often as it is a council instrument, and admitting it would make passing
 //    this gate mean less. Refused: `Proposal No. 30` with no year, and a bare `Proposal`.
 export const NAMES_INSTRUMENT =
-  /(\bHB\s?\d|\bSB\s?\d|\b(?:House|Senate) Bill \d{1,4}\b|\bS\.L\. 20\d{2}-\d{1,4}\b|\bH\.R\.|\bS\.J\.Res|\bAB-?\s?\d|\bLD\s?\d|\bSJR\s?\d|\b[HS]JR(?!ES\b)\s?[A-Z]{1,2}\b|\bHR\s?\d|\b[HS]\.?\s?J\.?\s?(?:Res|RES)\.?\s?\d|\b(?:House|Senate) Joint Resolution [A-Z]{1,2}\b|\bSR\s?\d{1,4}\b|\bSenate Resolution \d{1,4}\b|\bAct\b|\bOrdinance\b|[Vv]oted (YES|Yes|NO|No|Yea|YEA|Nay|NAY|AYE|Aye)|[Rr]oll [Cc]all|Chapter \d|Resolution No\.|Ordinance No\.|referrals? (approved|adopted|considered)|recorded roll call|Measure \d+\.\d+|\bO-\d{4,5}\b|\bR-\d{5,6}\b|\bProposition [A-Z0-9]{1,3}\b|Commissioners Court (approved|adopted|voted)|(?<![A-Za-z]\.)\bS\.\s?\d{1,4}\b|\bBan of (?:19|20)\d{2}\b|\bR-\d{1,4}-\d{2}\b|\b(?:Senate|House) File (?:No\. )?\d{1,4}\b|\b[SH]F\s?\d{1,4}\b|\bH\.\d{3,5}\b|(?<![A-Za-z]\.)\b[HS] \d{2,4}\b|\bBill (?:No\.\s?|#)\d{6}\b|\bExecutive Order (?:No\.\s?)?\d{1,4}-\d{2}\b|\b[HS]\.\s?B\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS]\.\s?[JC]\.\s?R\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS][JC]R\s?\d{1,4}\b|\bProposal No\.\s?\d{1,4}[,\s(]+20\d{2}\b)/;
+  /(\bHB\s?\d|\bSB\s?\d|\b(?:House|Senate) Bill \d{1,4}\b|\bS\.L\. 20\d{2}-\d{1,4}\b|\bH\.R\.|\bS\.J\.Res|\bAB-?\s?\d|\bLD\s?\d|\bSJR\s?\d|\b[HS]JR(?!ES\b)\s?[A-Z]{1,2}\b|\bHR\s?\d|\b[HS]\.?\s?J\.?\s?(?:Res|RES)\.?\s?\d|\b[HS]\.?\s?(?:Con\.?\s?|CON\.?\s?)?(?:Res|RES)\.?\s?\d|\b(?:House|Senate) Joint Resolution [A-Z]{1,2}\b|\bSR\s?\d{1,4}\b|\bSenate Resolution \d{1,4}\b|\bAct\b|\bOrdinance\b|[Vv]oted (YES|Yes|NO|No|Yea|YEA|Nay|NAY|AYE|Aye)|[Rr]oll [Cc]all|Chapter \d|Resolution No\.|Ordinance No\.|referrals? (approved|adopted|considered)|recorded roll call|Measure \d+\.\d+|\bO-\d{4,5}\b|\bR-\d{5,6}\b|\bProposition [A-Z0-9]{1,3}\b|Commissioners Court (approved|adopted|voted)|(?<![A-Za-z]\.)\bS\.\s?\d{1,4}\b|\bBan of (?:19|20)\d{2}\b|\bR-\d{1,4}-\d{2}\b|\b(?:Senate|House) File (?:No\. )?\d{1,4}\b|\b[SH]F\s?\d{1,4}\b|\bH\.\d{3,5}\b|(?<![A-Za-z]\.)\b[HS] \d{2,4}\b|\bBill (?:No\.\s?|#)\d{6}\b|\bExecutive Order (?:No\.\s?)?\d{1,4}-\d{2}\b|\b[HS]\.\s?B\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS]\.\s?[JC]\.\s?R\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS][JC]R\s?\d{1,4}\b|\bProposal No\.\s?\d{1,4}[,\s(]+20\d{2}\b)/;
 // A source that could carry such an instrument, as opposed to a bio or an aggregator profile.
 export const INSTRUMENT_SRC =
   /(legislature|mgaleg|leginfo|congress\.gov|govtrack|clerk\.house|senate\.gov\/legislative|\/bill|\/legislation|rollcall|roll_call|ordinance|agenda|minutes|\.pdf|capitol|legiscan)/i;

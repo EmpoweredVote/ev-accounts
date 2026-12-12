@@ -11,7 +11,9 @@ B = positional(1, USAGE)[0]; ST = opt('--state', required=True, usage=USAGE)
 O = json.load(open(f'{B}/overrides.json')) if os.path.exists(f'{B}/overrides.json') else {'trims': []}
 # Federal bills as Congress prints them, the same as billName (stage5RecordRule.ts FEDERAL_BILL_TYPE): the gate reads
 # neither "HR 1674" nor "HJRES 44" as a bill (gun-policy federal-06-finish, 2026-12-02).
-FEDERAL = {'HR': 'H.R.', 'S': 'S.', 'HJRES': 'H.J.Res.', 'SJRES': 'S.J.Res.'}
+FEDERAL = {'HR': 'H.R.', 'S': 'S.', 'HJRES': 'H.J.Res.', 'SJRES': 'S.J.Res.',
+           # simple and concurrent resolutions (ruling record-kind.federal-resolutions, 2026-12-11)
+           'HRES': 'H.Res.', 'SRES': 'S.Res.', 'HCONRES': 'H.Con.Res.', 'SCONRES': 'S.Con.Res.'}
 rx = re.compile(re.escape(ST) + r'-([A-Z]+)-(\d+)(?:-SP(\d))?(?:-AMDT-[\w-]+?)?-(\d{4})\b')
 n = 0
 for r in csv.DictReader(open(f'{B}/research.csv')):
