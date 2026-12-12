@@ -940,7 +940,29 @@ def desk_write_auto_files_held_fault_and_row_held_items(t):
     F['dk'].sh = named
     try: assert go('--auto') == 4, F['said'][0]
     finally: F['dk'].sh = orig
-    h = item('batch-held.tp.xx.xx-01'); assert h['closed'] is None and 'pid-b' in h['what'] and 'Bo B' not in h['what'] and h['people'] == ['pid-b'], h
+    h = item('batch-held.tp.xx.xx-01'); assert h['closed'] is None and 'Bo B' not in h['what'] and 'own-words-skipped-unless-blind-check-passed' in h['what'] and 'not retired' not in h['what'], h
+    assert f'{B}/auto-yes-batch-approve.json' in h['what'], 'the item points at the local log that holds the detail'
+    # a vote left unmapped for a person in no name list, in unmapped.json's own form: only the condition's name is filed
+    run('waiting.py', 'close', '--research', t, '--id', 'batch-held.tp.xx.xx-01', '--by', 'test', '--how', 'next case')
+    B = fresh(); json.dump([{'full_name': 'Bo B', 'politician_id': 'pid-b'}], open(f'{B}/politicians.json', 'w'))
+    def unmapped(cmd, cwd=None, env=None):
+        rc, out = orig(cmd, cwd, env)
+        return (1, out + '\n- recipe-checks: step 7: votes/unmapped.json lists Doe, J. (XX-HB-1, yea); no-line.json lists Roe, K.') if 'check batch-write' in cmd else (rc, out)
+    F['dk'].sh = unmapped
+    try: assert go('--auto') == 4, F['said'][0]
+    finally: F['dk'].sh = orig
+    h = item('batch-held.tp.xx.xx-01'); assert h['closed'] is None and 'batch-write recipe-checks' in h['what'], h
+    assert not any(x in json.dumps(h) for x in ('Doe', 'Roe', 'unmapped', 'step 7')), ('the detail stays in the local log', h)
+    # the scrub maps a held person (only in politicians-before-held.json) to the id; the backstop refuses what is left
+    dk = F['dk']; json.dump([{'full_name': 'Gus G', 'politician_id': 'pid-g'}], open(f'{B}/politicians-before-held.json', 'w'))
+    open(f'{B}/research.csv', 'w').write('full_name,topic_key\nHal H,tp\n')
+    assert dk.scrub('Gus G was held; Bo B too', dk.name_ids(B)) == ('pid-g was held; pid-b too', ['pid-g', 'pid-b'])
+    import io, contextlib
+    for text, filed in (('row of Gus G refused', True), ('row of hal h refused', False), ('Smith, A. refused', False), ('Bo B refused', True)):
+        buf = io.StringIO(); n = len(wl_lines(t))
+        with contextlib.redirect_stdout(buf): dk.file_item(t, B, kind='row-held', topic='tp', unit='xx', short=f'xx-01-t{n}', blocks='none', what=text, answer_with='x')
+        assert (len(wl_lines(t)) == n + 1) == filed and (filed or 'NOT filed: text may name a person' in buf.getvalue()), (text, buf.getvalue())
+    assert wl_lines(t)[-1]['people'] == ['pid-b'] and wl_lines(t)[-2]['people'] == ['pid-g'] and wl_lines(t)[-2]['what'] == 'row of pid-g refused'
     text = open(f'{t}/waiting.jsonl').read()
     assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
     # the batch is written and approved: a list that does not read, or a read-back that does not parse, never changes that
