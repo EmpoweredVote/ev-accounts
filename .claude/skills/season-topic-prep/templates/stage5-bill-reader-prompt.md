@@ -4,7 +4,8 @@ Filled by `python3 -I scripts/stage5/bill_readers.py prompts` (one bill, two cop
 writes). The card runs the two readers through `wave.py` as two separate agents, with the Write tool only, so a reader
 can open nothing but what is below: never the bill table, the store, the roster or the other reader's file.
 Blindness: this prompt never holds a person (id or name), the other reader's answer, or the table author's guess
-(`why`, the proposed rung, `deciding_words`). `bill_readers.py` refuses to write a prompt that does.
+(`why`, the proposed rung, `deciding_words`, and the flag's own words: {{QUESTION}} is one fixed line chosen by the
+flag's category). `bill_readers.py` refuses to write a prompt that holds a person or the `why`.
 Slots: {{TOPIC_KEY}} {{LADDER_TEXT}} {{RUNGS}} {{RULINGS}} {{BILL_ID}} {{QUESTION}} {{TEXT_KIND}} {{TITLE}} {{TEXT}} {{OUT}}
 -->
 # Read one bill: which rung does a Yes support?
@@ -27,8 +28,7 @@ apply by the id in square brackets at the start of its line.
 
 - Bill: {{BILL_ID}}
 - Title: {{TITLE}}
-- Why it was sent to you (the question the bill table raised; any proposed answer has been removed):
-  {{QUESTION}}
+- Why it was sent to you: {{QUESTION}} (The bill table's own words are not shown, so that you read the bill fresh.)
 
 {{TEXT_KIND}}
 

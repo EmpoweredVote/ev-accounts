@@ -6,7 +6,7 @@ usage: python3 -I scripts/stage5/bill_readers.py prompts   --profile <json> --ta
                                                            [--store <dir>] [--state xx] [--worktree <dir>]
        python3 -I scripts/stage5/bill_readers.py settle    --profile <json> --table <bill-table-xx.json> --dir <dir>
                                                            --research <dir> [--store <dir>] [--state xx]
-       python3 -I scripts/stage5/bill_readers.py calibrate --truth <tsv> --dir <dir>
+       python3 -I scripts/stage5/bill_readers.py calibrate --truth <tsv> --dir <dir> (--profile <json> | --rungs <n>)
 
 prompts    for every bill still flagged in the table, writes <out>/<bill>/reader-1.md and reader-2.md from
            templates/stage5-bill-reader-prompt.md, and <out>/jobs.tsv (also printed on stdout) for wave.py: two
@@ -14,12 +14,16 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            card A step A5 has settled the flags the rulings in coder-rulings.md settle (`bill_table.py settle`), so
            what is still flagged is what the rulings do not settle. Run the wave with `--add-dir <out>`.
            Each prompt holds the ladder (<stage5>/coder-config.json), the coder sheet's {all} sections and the unit's
-           own ({state:xx}, or {federal} for us), the bill's id, title and flag, and its operative text (or the saved
-           summary, said as such). Blindness: it never holds a person, the other reader's answer, or the table
+           own ({state:xx}, or {federal} for us), the bill's id and title, its operative text (or the saved summary,
+           said as such), and one fixed line for why it was sent: "The bill table found no readable operative text."
+           (a summary-only or empty text) or "The bill table could not place this bill on the ladder." Never the flag's
+           own words: on real flags the author's answer survived any redaction (fix round 1, 149 of 377 rows).
+           A flag about a vote on an earlier version (the row has per_vote, or the flag says "earlier version",
+           "earlier text", "amended version" or "per_vote") is out of the readers' scope: no prompt, printed as
+           "left for the runner: <bill>". Blindness: it never holds a person, the other reader's answer, or the table
            author's guess. People: every id and name in <stage5>/roster.tsv and <stage5>/batches/*-roster.tsv, and
            every name or id in the bill's own record (votes, sponsors), is replaced by "[a person]"; surnames too, in
-           the rulings and the flag. The author's guess: `why`, `rung` and `deciding_words` are never put in; in the
-           flag, a sentence with "best answer" or "recommend" is dropped and a rung number is replaced by "?". The
+           the rulings. The author's guess: `why`, `rung`, `deciding_words` and the flag are never put in. The
            prompt is then checked: an id, a full name or the row's `why` still in it is exit 2, and nothing is
            written. No roster: exit 2 (the scrub would be blind). A bill with no instrument file: exit 2. A prompt
            over 400,000 bytes (the wave passes it on the command line) is skipped with a warning: that bill stays
@@ -29,15 +33,19 @@ settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill sti
            agree       `bill_table.py settle <bill> --answer "readers agree: <answer>" --by readers --quotes <dir>/<bill>`,
                        with `--rung <n|none> --deciding-words "<a reader's quote>"` when the agreed rung differs from
                        the row's (reader 1's quote, then reader 2's, when check refuses the first).
-           both cannot-read  settled with no rung, as stop 1 answered unreadable bills (Hawaii 2026-11-21, "leave rung
-                       null"): a Yes on the bill seats no one.
+           both cannot-read  NOT settled: the bill's people are held as today. The flag stays (so they stay out of the
+                       record script and the write), the row gets `readers: {"answer": "cannot-read", "quotes": <dir>}`,
+                       and a `fault` item (blocks none) names the `bill_table.py settle … --by "<Chris …>"` command:
+                       hold, drop the rung or build a path is Chris's call (card A5).
            disagree    `waiting.py add --kind bill-split --blocks none --bills <bill>`; the flag stays.
            no verdict  a reader file missing or malformed (not JSON, another bill, an answer not in the list), or the
                        agreed words not in the operative text: nothing settled, no list item; reported. One reader is
                        never enough.
            Refused (exit 2) unless the profile says "bill_readers_calibrated": true (set by the calibration run,
-           plan Task 12). Exit 0 when every flagged bill was settled or split, 1 when any had no verdict.
-calibrate  --truth is a TSV with the header `bill  chris_answer_value  chris_words`: Chris's past stop-1 answer on
+           plan Task 12). A bill left for the runner (as in prompts) is listed, not read. Exit 0 when every flagged
+           bill was settled, split, held or left for the runner; 1 when any had no verdict.
+calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --profile (coder-config.json) or
+           --rungs; neither given is exit 2. --truth is a TSV with the header `bill  chris_answer_value  chris_words`: Chris's past stop-1 answer on
            each bill, as one of the reader values, with his words beside it. For each truth bill it reads both reader
            files in --dir and prints:
              examined                every truth bill (a bill with a missing or malformed reader file is examined
@@ -68,13 +76,13 @@ def die(msg, code=2):
     print(msg, file=sys.stderr); sys.exit(code)
 
 
-def answer_ok(a, rungs=5):
+def answer_ok(a, rungs):
     if a in ('no-rung', 'cannot-read'): return True
     m = re.fullmatch(r'rung ([1-9]\d*)', a or '')
     return bool(m) and 1 <= int(m.group(1)) <= rungs
 
 
-def read_answer(path, bill, rungs=5):
+def read_answer(path, bill, rungs):
     """(answer dict, None) or (None, why it is no verdict)."""
     if not os.path.exists(path): return None, f'{os.path.basename(path)} missing'
     try: d = json.load(open(path))
@@ -88,7 +96,7 @@ def read_answer(path, bill, rungs=5):
     return d, None
 
 
-def pair(folder, bill, rungs=5):
+def pair(folder, bill, rungs):
     """([answer 1, answer 2] or None, the no-verdict reasons)."""
     got = [read_answer(os.path.join(folder, f'reader-{n}.json'), bill, rungs) for n in (1, 2)]
     bad = [why for _, why in got if why]
@@ -147,13 +155,21 @@ def scrubber(ids, names):
     return scrub, full
 
 
-def redact_guess(flag):
-    """The flag is the author's question; drop the author's proposed answer from it."""
-    sents = re.split(r'(?<=[.?!])\s+', flag.strip())
-    sents = [s for s in sents if not re.search(r'best answer|recommend|proposed answer', s, re.I)]
-    text = ' '.join(sents)
-    text = re.sub(r'\b(rungs?)\s*(?:\d+|null|none)(?:\s*(?:or|and|to|/|,|-|–)\s*(?:\d+|null|none))*', r'\1 ?', text, flags=re.I)
-    return re.sub(r'\br(\d)\b', 'r?', text)
+NO_TEXT = 'The bill table found no readable operative text.'
+NOT_PLACED = 'The bill table could not place this bill on the ladder.'
+EARLIER = re.compile(r'earlier (?:version|text)|per_vote|amended version', re.I)
+
+
+def neutral_line(inst):
+    """What a reader is told about why the bill was sent: a fixed line by category, never the flag's words (fix round
+    1: on 149 of 377 past flags the author's answer survived any redaction). Category from structured fields only."""
+    summary = 'NO BILL TEXT READ' in str((inst.get('provenance') or {}).get('fetched_by') or '')
+    return NO_TEXT if summary or not (inst.get('operative_text') or '').strip() else NOT_PLACED
+
+
+def for_the_runner(row):
+    """A flag about a vote on an earlier version (a per_vote reading) is out of the readers' scope (spec §7)."""
+    return row.get('per_vote') is not None or bool(EARLIER.search(row.get('flag') or ''))
 
 
 def fill(T, vals):
@@ -175,6 +191,8 @@ def prompts():
     mine = '{federal}' if xx == 'us' else f'state:{xx}'
     secs = [s for s in re.split(r'(?m)^(?=## )', open(sheet).read()) if s.startswith('## ') and ('{all}' in s.splitlines()[0] or mine in s.splitlines()[0])]
     flagged = sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip())
+    runner = [b for b in flagged if for_the_runner(table['bills'][b])]
+    flagged = [b for b in flagged if b not in runner]
     gone = [b for b in flagged if b not in paths]
     if gone: die(f'{len(gone)} flagged bill(s) have no instrument file in {store}, e.g. {gone[0]}. Nothing written.')
     T = sp.template(sp.worktree(), TEMPLATE)
@@ -189,7 +207,7 @@ def prompts():
                 if summary else "The text below is the bill's operative text, as stored.")
         vals = {'TOPIC_KEY': prof['topic_key'], 'LADDER_TEXT': cfg['ladder_text'].strip(), 'RUNGS': str(cfg['rungs']),
                 'RULINGS': scrub('\n'.join(secs).strip(), True) or '(none)', 'BILL_ID': b,
-                'QUESTION': scrub(redact_guess(row['flag']), True) or '(no question text)', 'TEXT_KIND': kind,
+                'QUESTION': neutral_line(inst), 'TEXT_KIND': kind,
                 'TITLE': scrub(str(inst.get('title') or '')).replace('\n', ' '), 'TEXT': scrub(inst.get('operative_text') or '')}
         texts = {}
         for n in (1, 2):
@@ -214,6 +232,7 @@ def prompts():
     print('\n'.join(jobs))
     print(f'{len(made)} flagged bill(s), two readers each -> {out}/jobs.tsv; rulings sections {len(secs)}. '
           f'Run: python3 -I scripts/stage5/wave.py {out}/jobs.tsv --out {out}/wave --add-dir {out}', file=sys.stderr)
+    for b in runner: print(f'left for the runner: {b} (a reading of a vote on an earlier version: not the readers\' scope)', file=sys.stderr)
     for b in skipped: print(f'SKIPPED {b}: the prompt is over {MAX_PROMPT} bytes; it stays flagged for Chris', file=sys.stderr)
 
 
@@ -230,9 +249,10 @@ def settle():
     import stage5_prompts as sp, waiting
     rungs = sp.config(prof)['rungs']
     rung_of = lambda a: None if a in ('no-rung', 'cannot-read') else int(a.split()[1])
-    settled, splits, none = [], [], []
+    settled, splits, none, held, runner = [], [], [], [], []
     for b in sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip()):
         folder = os.path.join(D, b)
+        if for_the_runner(table['bills'][b]): runner.append(b); continue
         if not os.path.isdir(folder): none.append((b, 'no readers ran (no folder)')); continue
         ans, bad = pair(folder, b, rungs)
         if ans is None: none.append((b, '; '.join(bad))); continue
@@ -246,12 +266,24 @@ def settle():
             try: iid, _ = waiting.add(R, 'bill-split', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
             except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
             splits.append((b, a1, a2, iid)); continue
+        if a1 == 'cannot-read':
+            # spec §7: both cannot-read is agreement, and the bill's people are held as today: the flag stays (a flag
+            # keeps them out of the record script and the write), nothing is nulled, and Chris decides (card A5: hold
+            # them, drop the rung, or build a path)
+            what = (f'no readable text (both readers): {b}: the bill\'s people held; the flag stays. Readers\' files: {folder}.')
+            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your words: hold, drop the rung, or build a path>" '
+                   '--by "<Chris Andrews|Chris Cantrell>" [--rung <n|none> --deciding-words "<words of the bill>"]')
+            short = 'no-text-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
+            try: iid, _ = waiting.add(R, 'fault', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
+            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
+            table['bills'][b]['readers'] = {'answer': 'cannot-read', 'quotes': folder}
+            held.append((b, iid)); continue
         want, have = rung_of(a1), table['bills'][b].get('rung')
         base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'readers agree: {a1}',
                 '--by', 'readers', '--quotes', folder, '--store', store, '--rungs', str(rungs)]
         if want == have: tries = [base]
         else:
-            qs = [] if a1 == 'cannot-read' else [q.strip() for q in (ans[0].get('quote'), ans[1].get('quote')) if (q or '').strip()]
+            qs = [q.strip() for q in (ans[0].get('quote'), ans[1].get('quote')) if (q or '').strip()]
             qs = list(dict.fromkeys(qs)) + ([''] if want is None else [])
             tries = [base + ['--rung', 'none' if want is None else str(want), '--deciding-words', q] for q in qs]
         msgs = []
@@ -260,11 +292,17 @@ def settle():
             if p.returncode == 0: settled.append((b, a1, have, want)); break
             msgs.append((p.stdout + p.stderr).strip().replace('\n', ' | '))
         else: none.append((b, f'both say {a1}, but bill_table.py settle refused: ' + (' || '.join(msgs) or 'no quote to use')))
+    if held:   # the readers' answer on the held rows; re-read the table, since bill_table.py settle wrote it meanwhile
+        fresh = json.load(open(tpath))
+        for b, _ in held: fresh['bills'][b]['readers'] = table['bills'][b]['readers']
+        json.dump(fresh, open(tpath, 'w'), indent=1, ensure_ascii=False); open(tpath, 'a').write('\n')
     for b, a, have, want in settled:
         print(f'settled {b} by readers: {a}' + ('' if have == want else f' (rung {have} -> {"none" if want is None else want})'))
     for b, a1, a2, iid in splits: print(f'split {b}: reader 1 {a1}, reader 2 {a2} -> list item {iid} (still flagged)')
+    for b, iid in held: print(f'held {b}: both readers cannot-read; the flag stays (its people held) -> list item {iid}')
+    for b in runner: print(f'left for the runner: {b} (a reading of a vote on an earlier version)')
     for b, why in none: print(f'NO VERDICT {b}: {why} (still flagged; nothing settled)')
-    print(f'{len(settled)} settled by readers, {len(splits)} split, {len(none)} no verdict')
+    print(f'{len(settled)} settled by readers, {len(splits)} split, {len(held)} held (no readable text), {len(runner)} left for the runner, {len(none)} no verdict')
     sys.exit(1 if none else 0)
 
 
@@ -272,6 +310,14 @@ def settle():
 
 def calibrate():
     truth, D = opt('--truth', required=True, usage=USAGE), opt('--dir', required=True, usage=USAGE)
+    if opt('--rungs'):
+        if not opt('--rungs').isdigit() or int(opt('--rungs')) < 1: die(f'--rungs {opt("--rungs")!r}: the ladder length')
+        rungs = int(opt('--rungs'))
+    elif opt('--profile'):
+        import stage5_prompts as sp
+        from session_card import load_profile
+        rungs = sp.config(load_profile(os.path.abspath(opt('--profile'))))['rungs']
+    else: die('calibrate needs the ladder length: --profile <json> (its coder-config.json) or --rungs <n>')
     rows = list(csv.DictReader(open(truth), delimiter='\t'))
     head = ['bill', 'chris_answer_value', 'chris_words']
     if not rows or list(rows[0].keys())[:3] != head: die(f'{truth}: the header must be {" ".join(head)} (tab-separated), with one row per bill')
@@ -280,16 +326,16 @@ def calibrate():
         b, v, w = (r.get('bill') or '').strip(), (r.get('chris_answer_value') or '').strip(), (r.get('chris_words') or '').strip()
         if not b: bad.append(f'line {i}: no bill')
         elif b in seen: bad.append(f'line {i}: {b} twice')
-        if not answer_ok(v): bad.append(f'line {i}: {v!r} is not rung 1..rung 5, no-rung or cannot-read')
+        if not answer_ok(v, rungs): bad.append(f'line {i}: {v!r} is not rung 1..rung {rungs}, no-rung or cannot-read')
         if not w: bad.append(f'line {i}: no chris_words (his words go beside the mapping)')
         seen.add(b)
     if bad: die(f'{truth} does not read:\n  ' + '\n  '.join(bad))
     n, agree, settled, right, misses = len(rows), 0, 0, 0, []
     for r in rows:
         b, v, w = r['bill'].strip(), r['chris_answer_value'].strip(), r['chris_words'].strip()
-        ans, why = pair(os.path.join(D, b), b)
+        ans, why = pair(os.path.join(D, b), b, rungs)
         if ans is None:
-            got = [read_answer(os.path.join(D, b, f'reader-{k}.json'), b)[0] for k in (1, 2)]
+            got = [read_answer(os.path.join(D, b, f'reader-{k}.json'), b, rungs)[0] for k in (1, 2)]
             shown = [g['answer'] if g else '-' for g in got]
             misses.append(f'miss {b}: NO VERDICT ({"; ".join(why)}); reader 1 {shown[0]}; reader 2 {shown[1]}; Chris {v} ("{w}")'); continue
         a1, a2 = ans[0]['answer'], ans[1]['answer']
