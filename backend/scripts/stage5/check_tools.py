@@ -733,6 +733,8 @@ def desk_write_runs_the_write_stop_as_one_command_and_only_on_a_yes(t):
     B = fresh(); assert go('--yes', 'A: write (Recommended)') == 0 and wrote() and not approved(), ran
     pv = open(f'{B}/PREVIEW.md').read(); assert '## WRITTEN' in pv and '"A: write (Recommended)"' in pv and 'seated 2' in pv and 'matches' in pv and 'APPROVED' not in pv, pv
     assert any(ED in c and '--apply' in c for c in ran if 'verify-stance' in c), 'a person\'s write carries the person\'s editor id'
+    vc = next(c for c in ran if 'verify-stance' in c)
+    assert shlex.split(vc.split(' > ')[0])[-2:] == ['--yes', 'A: write (Recommended)'] and '--auto' not in vc, ('the verifier\'s draft --apply is told the runner\'s words', vc)
     assert not any('auto_yes.py' in c or 'standing_yes.py' in c for c in ran), 'the automatic check is for --auto only, and standing_yes.py is never called'
     n = len(ran); assert go('--yes', 'again') == 2 and len(ran) == n, 'a written batch is never written twice'
     assert go('--approve-yes', 'approve') == 0 and approved() and sum('write-batch.sh' in c for c in ran) == 1, 'the second yes approves, and does not write again'
@@ -764,6 +766,9 @@ def desk_write_auto_runs_checks_write_approve_in_order(t):
         assert f'- {word} (auto: {which} {sha})' in pv, (word, pv)
     assert 'approved 2, failed 0' in pv and pv.count('## WRITTEN') == 1, pv
     ap = next(c for c in ran if 'approve-batch.ts' in c)
+    vc = next(c for c in ran if 'verify-stance' in c)
+    assert shlex.split(vc.split(' > ')[0])[-2:] == ['--auto', f'{B}/auto-yes-batch-write.json'] and '--yes' not in vc, ('the verifier gets the batch-write log', vc)
+    assert shlex.split(ap.split(' > ')[0])[6:8] == ['--auto', f'{B}/auto-yes-batch-approve.json'], ('approve-batch gets the batch-approve log', ap)
     assert shlex.split(ap.split(' > ')[0])[-4:] == ['--skip', 'Bo B', '--skip', "Cy O'Neil"], 'the own-words seats auto_yes.py checked are left for a person'
     assert not any('standing_yes.py' in c for c in ran)
     assert go('--auto') == 2, 'written and approved once'

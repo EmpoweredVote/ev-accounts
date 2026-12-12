@@ -19,38 +19,90 @@
  * human-verified source, the same path the admin review page uses, and is stored with the snippet
  * "[Human verified during review]". A row citing no page or more than one is refused (handCheckedUrl). Use it only
  * on the runner's own statement that they checked that page (ruling 2026-11-11, Joe White, sc-01).
+ *
+ * --auto <batch dir>/auto-yes-batch-approve.json (stance-skills project 2, spec 2026-12-12 §5.2) stands in for the
+ * runner's "approve" on a DRAFT-season batch, on auto_yes.py's batch-approve check set. Refused, before the database
+ * module is even loaded, unless: one batch is named and the log sits in that batch's folder (its name is the batch
+ * id); the log passes verifyAutoLog (scripts/lib/autoYes.ts: set, every condition held, no hashed file changed, the
+ * switch process.draft-writes-free active); the editor uuid is the automatic writer's own (env EV_AUTO_EDITOR_ID,
+ * the service editor row, never a person's); and no --hand-checked or --unverifiable-blank is given (those need a
+ * person's statement and stay pending for Chris). Then, before any approval, the draft season is read
+ * (assertDraftSeason) and every pending row of the batch must belong to it. The output says
+ * `on: auto: batch-approve <sha256 of the log>`; each approved row records the service editor as resolved_by.
  */
-import { pool } from '../../src/lib/db.js';
-import { resolveResearchReview } from '../../src/lib/researchEvidenceService.js';
+import { basename, dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { handCheckedUrl, unverifiableNote } from './lib.js';
 import { refuseWriteInSlimSession } from '../lib/noWriteGuard.js';
+import { checkAuto } from '../lib/autoYes.js';
+import { assertDraftSeason } from '../lib/stage5Write.js';
+import { resolveSeasonTarget } from '../lib/seasonTarget.js';
 
 refuseWriteInSlimSession('approve-batch');
 
-const [editor, batches] = process.argv.slice(2);
-if (!editor || !batches || editor.startsWith('--')) {
-  console.error('usage: approve-batch.ts <editor uuid> <batch,...> [--skip "Full Name"]... [--unverifiable-blank "Full Name"]... [--hand-checked "Full Name"]...');
-  process.exit(2);
+const USAGE = 'usage: approve-batch.ts <editor uuid> <batch,...> [--skip "Full Name"]... [--unverifiable-blank "Full Name"]... [--hand-checked "Full Name"]... [--auto <batch dir>/auto-yes-batch-approve.json]';
+
+export interface ApproveArgs { editor: string; batches: string[]; skip: string[]; unverifiable: string[]; handChecked: string[]; auto?: { recorded: string } }
+
+/** The arguments, and the whole --auto refusal, with no database. Returns problems (exit 2) or the parsed run. */
+export function parseApproveArgs(argv: string[]): { ok: true; args: ApproveArgs } | { ok: false; problems: string[] } {
+  const [editor, batches] = argv;
+  if (!editor || !batches || editor.startsWith('--') || batches.startsWith('--')) return { ok: false, problems: [USAGE] };
+  const listed = (flag: string) => argv.flatMap((a, i) => (a === flag ? [argv[i + 1]] : []));
+  const args: ApproveArgs = { editor, batches: batches.split(','), skip: listed('--skip'), unverifiable: listed('--unverifiable-blank'), handChecked: listed('--hand-checked') };
+  if (!argv.includes('--auto')) return { ok: true, args };
+  const logs = listed('--auto');
+  const log = logs[0];
+  if (logs.length !== 1 || !log || log.startsWith('--')) return { ok: false, problems: ['--auto needs one path: <batch dir>/auto-yes-batch-approve.json'] };
+  const problems: string[] = [];
+  if (args.batches.length !== 1) problems.push(`--auto approves one batch, the one its log checked; got ${args.batches.length}`);
+  else if (basename(dirname(resolve(log))) !== args.batches[0]) problems.push(`the log ${log} is not in the folder of batch ${args.batches[0]}`);
+  if (args.handChecked.length || args.unverifiable.length) problems.push('--hand-checked and --unverifiable-blank need a person\'s statement: they are never used under --auto');
+  const r = checkAuto({ logPath: log, sets: ['batch-approve'], baseDir: dirname(resolve(log)), editorId: editor });
+  if (!r.ok) problems.push(...r.problems);
+  if (problems.length || !r.ok) return { ok: false, problems };
+  return { ok: true, args: { ...args, auto: { recorded: r.recorded } } };
 }
-const listed = (flag: string) => process.argv.flatMap((a, i) => (a === flag ? [process.argv[i + 1]] : []));
-const skip = listed('--skip');
-const unverifiable = listed('--unverifiable-blank');
-const handChecked = listed('--hand-checked');
-const rows = (await pool.query(
-  "SELECT id, full_name_raw, batch_id, evidence FROM inform.stance_research_review WHERE status = 'pending' AND batch_id = ANY($1) ORDER BY batch_id, full_name_raw",
-  [batches.split(',')])).rows;
-const missing = [...unverifiable, ...handChecked].filter((n) => !rows.some((r) => r.full_name_raw === n));
-if (missing.length) console.log('NOT PENDING in these batches (--unverifiable-blank / --hand-checked):', missing.join('; '));
-let ok = 0, bad = 0;
-for (const r of rows) {
-  if (skip.includes(r.full_name_raw)) { console.log('SKIP', r.full_name_raw); continue; }
-  const note = unverifiable.includes(r.full_name_raw) ? unverifiableNote(r.evidence) : undefined;
-  try {
-    const hand = handChecked.includes(r.full_name_raw) ? [handCheckedUrl(r.evidence)] : [];
-    await resolveResearchReview(r.id, editor, hand, undefined, undefined, undefined, { unverifiableBlankNote: note });
-    ok++; console.log(note ? 'DONE (no verified source)' : hand.length ? `DONE (hand-checked ${hand[0]})` : 'DONE', r.batch_id, r.full_name_raw);
+
+async function main(): Promise<void> {
+  const parsed = parseApproveArgs(process.argv.slice(2));
+  if (!parsed.ok) {
+    console.error(parsed.problems.length === 1 && parsed.problems[0] === USAGE ? USAGE : `--auto refused; nothing approved:\n- ${parsed.problems.join('\n- ')}`);
+    process.exit(2);
   }
-  catch (e: any) { bad++; console.log('FAIL', r.batch_id, r.full_name_raw, e.code, e.message); }
+  const { editor, batches, skip, unverifiable, handChecked, auto } = parsed.args;
+  const { pool } = await import('../../src/lib/db.js');
+  const { resolveResearchReview } = await import('../../src/lib/researchEvidenceService.js');
+  const rows = (await pool.query(
+    "SELECT id, full_name_raw, batch_id, evidence, season_id::text AS season_id FROM inform.stance_research_review WHERE status = 'pending' AND batch_id = ANY($1) ORDER BY batch_id, full_name_raw",
+    [batches])).rows;
+  if (auto) {
+    try {
+      const season = await resolveSeasonTarget('draft', (q, p) => pool.query(q, p));
+      assertDraftSeason(season);
+      const other = rows.filter((r) => r.season_id !== season.id);
+      if (other.length) throw new Error(`${other.length} pending row(s) of this batch are not in the draft season ${season.number}: ${other.slice(0, 5).map((r) => r.full_name_raw).join('; ')}`);
+    } catch (e) {
+      console.error(`--auto refused; nothing approved: ${(e as Error).message}`);
+      await pool.end(); process.exit(2);
+    }
+    console.log(`on: ${auto.recorded}`);
+  }
+  const missing = [...unverifiable, ...handChecked].filter((n) => !rows.some((r) => r.full_name_raw === n));
+  if (missing.length) console.log('NOT PENDING in these batches (--unverifiable-blank / --hand-checked):', missing.join('; '));
+  let ok = 0, bad = 0;
+  for (const r of rows) {
+    if (skip.includes(r.full_name_raw)) { console.log('SKIP', r.full_name_raw); continue; }
+    const note = unverifiable.includes(r.full_name_raw) ? unverifiableNote(r.evidence) : undefined;
+    try {
+      const hand = handChecked.includes(r.full_name_raw) ? [handCheckedUrl(r.evidence)] : [];
+      await resolveResearchReview(r.id, editor, hand, undefined, undefined, undefined, { unverifiableBlankNote: note });
+      ok++; console.log(note ? 'DONE (no verified source)' : hand.length ? `DONE (hand-checked ${hand[0]})` : 'DONE', r.batch_id, r.full_name_raw);
+    }
+    catch (e: any) { bad++; console.log('FAIL', r.batch_id, r.full_name_raw, e.code, e.message); }
+  }
+  console.log(`approved ${ok}, failed ${bad}`);
+  await pool.end();
 }
-console.log(`approved ${ok}, failed ${bad}`);
-await pool.end();
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main();

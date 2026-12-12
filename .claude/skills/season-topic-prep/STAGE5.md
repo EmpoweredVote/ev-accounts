@@ -746,8 +746,10 @@ Write nothing until the runner says yes **for this batch**.
    refuses to run while any code is refused: fix those codes and dry-run again first, or an earlier write for
    those people would stay live. Running it again for the same people replaces their outcome and their passages.
    It refuses any season but the draft one.
-2. `verify-stance-research.ts` with the step 12 flags plus `--apply --editor-id <editor uuid>`. It queues every row
-   for review (review-all), and rewrites each `refresh` row in place (step 12), with its undo file.
+2. `verify-stance-research.ts` with the step 12 flags plus `--apply --editor-id <editor uuid> --yes "<the runner's
+   words>"` (a draft-season `--apply` is refused without `--yes`, or `--auto <log>` on the automatic checks; `desk.py
+   write` passes the right one). It queues every row for review (review-all), and rewrites each `refresh` row in
+   place (step 12), with its undo file.
 3. Read back (`readback.ts --topic <key> <batch>/pids-write.txt --batch-id <batch>`): outcomes by type, passages, and review rows by status must
    match the preview.
 4. Add the counts to `PREVIEW.md` under "WRITTEN", and a line to the topic's hand-over log.

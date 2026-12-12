@@ -4,7 +4,7 @@
  * summaries, task 8).
  *
  *   npx tsx scripts/stage5/summary-write.ts --profile <stage5>/topic-profile.json --batch <name>
- *     [--check-db] [--apply --yes "<runner's words>"] [--editor-id <uuid>] [--unit <xx>]
+ *     [--check-db] [--apply (--yes "<runner's words>" | --auto <batch>/auto-yes-summary-write.json)] [--editor-id <uuid>] [--unit <xx>]
  *
  * The check set for each summary is one JSON file per Claude check in `<batch>/claude-checks/` (an object or an array;
  * a missing `checker` is filled with "claude-subagent:<file name>" and a missing `at` with the file's mtime; each must
@@ -35,6 +35,11 @@
  * Each is appended as a one-person case (`one_person.py add --cause summary-checkers-disagree`, unit `--unit`, default the
  * batch name) to `<stage5>/one-person-cases.tsv`; `review.md` is the case's evidence file. A ruling line in
  * `rulings.jsonl` still releases one exact text. If the case cannot be recorded, the run fails (exit 1) before any write.
+ * Auto (stance-skills project 2, spec 2026-12-12 §5.2): `--apply --auto <log>` in place of `--yes`, on auto_yes.py's
+ * summary-write check set. Refused, before any query and before the reports are rewritten (PREVIEW.md and held.md
+ * are hashed in the log), unless the log passes verifyAutoLog (scripts/lib/autoYes.ts) and --editor-id is the
+ * automatic writer's own (env EV_AUTO_EDITOR_ID); then the season must be the draft one (assertDraftSeason).
+ * write-log.jsonl's `yes` records `auto: summary-write <sha256 of the log>`, never a person's words.
  * Exit 2: bad arguments. Exit 1: refused.
  */
 import { z } from 'zod';
@@ -44,6 +49,7 @@ import { appendFileSync, existsSync, readFileSync, readdirSync, statSync, writeF
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { assertDraftSeason } from '../lib/stage5Write.js';
+import { checkAuto } from '../lib/autoYes.js';
 import { shownSha256 } from '../lib/stage5QuoteCheck.js';
 import { resolveSeasonTarget } from '../lib/seasonTarget.js';
 import { SummaryCheckSchema, agreementRate, missingChecks, summaryVerdict, type SummaryCheck } from '../lib/stage5Summary.js';
@@ -452,10 +458,27 @@ export function addWithheldCases(stage5: string, unit: string, rows: Evaluated[]
   return { added, listed };
 }
 
-export async function run(o: { profile: string; batch: string; q?: Query; apply?: boolean; yes?: string; editorId?: string; checkDb?: boolean; unit?: string }): Promise<RunResult> {
+/**
+ * What allows an --apply: the runner's words, or (`auto`) auto_yes.py's summary-write log for this batch, checked
+ * with no database: the log (verifyAutoLog) and the automatic writer's editor id. Throws when nothing allows it.
+ */
+export function allowApply(o: { apply?: boolean; checkDb?: boolean; yes?: string; auto?: string; editorId?: string }, dir: string): string | undefined {
+  if (o.auto !== undefined) {
+    if (o.yes !== undefined) throw new Error('--auto acts on auto_yes.py\'s checks, not on a person\'s words: pass --auto or --yes, not both; nothing written');
+    if (!o.apply || o.checkDb) throw new Error('--auto allows --apply only (not --check-db, not a dry run); nothing written');
+    const r = checkAuto({ logPath: o.auto, sets: ['summary-write'], baseDir: dir, editorId: o.editorId });
+    if (!r.ok) throw new Error(`--auto refused; nothing written:\n- ${r.problems.join('\n- ')}`);
+    return r.recorded;
+  }
+  if (o.apply && !(o.yes ?? '').trim()) throw new Error('--apply needs --yes "<the runner\'s words>" or --auto <auto_yes.py log>; nothing written');
+  return o.apply ? o.yes : undefined;
+}
+
+export async function run(o: { profile: string; batch: string; q?: Query; apply?: boolean; yes?: string; auto?: string; editorId?: string; checkDb?: boolean; unit?: string }): Promise<RunResult> {
   const profile = JSON.parse(readFileSync(o.profile, 'utf8')) as { topic_key: string; stage5: string };
-  if (o.apply && !(o.yes ?? '').trim()) throw new Error('--apply needs --yes "<the runner\'s words>"; nothing written');
   const dir = join(profile.stage5, 'summaries', o.batch);
+  // Before the reports are rewritten: PREVIEW.md and held.md are among the files an auto log hashes.
+  const allowedBy = allowApply(o, dir);
   const b = loadBatch(dir);
   const ev = evaluate(b.summaries, b.checks, REQUIRED, profile.topic_key, (pid) => readCodeRecord(join(profile.stage5, 'codes', `${pid}.json`)), b.rulings);
   const rep = writeReports(dir, b, ev, profile.topic_key);
@@ -475,7 +498,7 @@ export async function run(o: { profile: string; batch: string; q?: Query; apply?
     // write-log.jsonl also carries (written after COMMIT) names rows that exist. An undo trusts nothing else.
     const runId = randomUUID();
     result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId, runId });
-    appendFileSync(join(dir, 'write-log.jsonl'), JSON.stringify({ run_id: runId, at: new Date().toISOString(), yes: o.yes, written: result.written, created: result.created, refused: result.refused }) + '\n');
+    appendFileSync(join(dir, 'write-log.jsonl'), JSON.stringify({ run_id: runId, at: new Date().toISOString(), yes: allowedBy, written: result.written, created: result.created, refused: result.refused }) + '\n');
   }
   return { ...result, applied: !!o.apply, checkedDb: !!o.checkDb && !o.apply, ...rep, cases, problems: b.problems };
 }
@@ -484,17 +507,23 @@ async function main(argv: string[]): Promise<void> {
   const { flags } = parseArgs(argv);
   const last = (k: string) => flags.get(k)?.[flags.get(k)!.length - 1];
   const profile = last('profile'); const batch = last('batch');
-  if (!profile || !batch) { console.error('usage: summary-write.ts --profile <topic-profile.json> --batch <name> [--check-db] [--apply --yes "<runner\'s words>"] [--editor-id <uuid>] [--unit <xx>]'); process.exit(2); }
+  if (!profile || !batch) { console.error('usage: summary-write.ts --profile <topic-profile.json> --batch <name> [--check-db] [--apply (--yes "<runner\'s words>" | --auto <log>)] [--editor-id <uuid>] [--unit <xx>]'); process.exit(2); }
   const apply = flags.has('apply');
   const checkDb = flags.has('check-db');
   const editorId = last('editor-id');
   const unit = last('unit');
-  if (apply || checkDb) {
-    if (apply && !(last('yes') ?? '').trim()) { console.error('--apply needs --yes "<the runner\'s words>"; nothing written'); process.exit(1); }
+  const auto = flags.has('auto') ? (last('auto') ?? '') : undefined;
+  const yes = last('yes');
+  if (apply || checkDb || auto !== undefined) {
+    // The whole --auto refusal (log, editor id) and the --yes check, before any database connection.
+    try {
+      const prof = JSON.parse(readFileSync(profile, 'utf8')) as { stage5: string };
+      allowApply({ apply, checkDb, yes, auto, editorId }, join(prof.stage5, 'summaries', batch));
+    } catch (e) { console.error((e as Error).message); process.exit(1); }
     const { pool } = await import('../../src/lib/db.js');
     const client = await pool.connect();
     const q: Query = (sql, params) => client.query(sql, params as unknown[]);
-    try { await finish(await run({ profile, batch, q, apply, yes: last('yes'), editorId, checkDb, unit })); } finally { client.release(); await pool.end(); }
+    try { await finish(await run({ profile, batch, q, apply, yes, auto, editorId, checkDb, unit })); } finally { client.release(); await pool.end(); }
     return;
   }
   await finish(await run({ profile, batch, unit }));

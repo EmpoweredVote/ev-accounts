@@ -31,13 +31,15 @@ write   the write stop, as one command (2026-11-21: 18 to 24 desk steps and 0.37
     --yes "<words>"   the runner's own answer to this batch's preview, word for word; or
     --auto            no person's yes: a DRAFT-season batch, on auto_yes.py's check sets (stance-skills project 2,
                       replacing the retired standing yes, whose flag and --approve are refused, exit 2).
-  It runs write-batch.sh apply, the verifier with --apply, and the read-back, and then checks the read-back against
+  It runs write-batch.sh apply, the verifier with --apply (and --yes "<words>", or under --auto the batch-write log
+  as --auto <log>: the verifier refuses a draft-season --apply without one), and the read-back, and then checks the read-back against
   what the write wrote (auto_yes.approve_ok). It adds the WRITTEN lines to PREVIEW.md. With --approve-yes "<words>"
   (the runner's separate yes to approve), or under --auto, it goes on only when that check holds: approve-batch.ts,
   the read-back again, and the APPROVED line. Passed alone on a written batch, --approve-yes or --auto approves only.
   Under --auto the order is: `auto_yes.py check batch-write`, then verify_log on its log immediately before the
   write (a file changed since the check, or the switch process.draft-writes-free turned off, refuses), the write
   steps, `auto_yes.py check batch-approve`, verify_log again immediately before approve-batch.ts, which gets
+  `--auto <its log>` (it verifies the log again, and the editor id against EV_AUTO_EDITOR_ID) and
   `--skip "<name>"` for each name in <batch>/approve-skip.txt (the own-words seats that check found listed), then the
   read-back. PREVIEW.md says `- WRITTEN (auto: batch-write <sha256 of the log>)` and `- APPROVED (auto: batch-approve
   <sha256>)`. When a check fails (its exit 1) or gives no verdict (2), verify_log refuses, or the read-back does not
@@ -287,13 +289,15 @@ def write():
     env = {'ADMIN_INGEST_TOKEN': 'placeholder', **(onfile_env(c['stage5'], c.get('state', '')) if not c.get('legiscan_live') else {})}
     tsx = 'npx tsx --env-file=.env'
     back = lambda n: f"{tsx} scripts/stage5/readback.ts --topic {c['topic']} {B}/pids-write.txt --batch-id {batch} > {B}/readback-{n}.txt 2>&1"
+    # the verifier's --apply on the draft season names what allows it: the runner's words, or the batch-write log
+    allow = f'--auto {shlex.quote(B + "/auto-yes-batch-write.json")}' if auto else f'--yes {shlex.quote((yes or "").strip())}'
     steps = [('write', f"zsh scripts/stage5/write-batch.sh {c['stage5']} {B} {c['topic']} {c['unit']} apply"),
-             ('verify', f"{tsx} scripts/verify-stance-research.ts --dir {B} --season draft --threshold 1 --batch-id {batch} --apply --editor-id {editor} > {B}/verify-apply.txt 2>&1"),
+             ('verify', f"{tsx} scripts/verify-stance-research.ts --dir {B} --season draft --threshold 1 --batch-id {batch} --apply --editor-id {editor} {allow} > {B}/verify-apply.txt 2>&1"),
              ('read-back', back(1))]
     # under --auto the own-words seats auto_yes.py's batch-approve check found listed in approve-skip.txt stay pending
     # for a person: read the list after that check's log is verified, so the list passed is the list checked
     skips = lambda: ''.join(f' --skip {shlex.quote(n.strip())}' for n in read(f'{B}/approve-skip.txt').splitlines() if n.strip()) if auto else ''
-    more = lambda: [('approve', f"{tsx} scripts/stage5/approve-batch.ts {editor} {batch}{skips()} > {B}/approve.txt 2>&1"), ('read-back again', back(2))]
+    more = lambda: [('approve', f"{tsx} scripts/stage5/approve-batch.ts {editor} {batch}{' --auto ' + shlex.quote(B + '/auto-yes-batch-approve.json') if auto else ''}{skips()} > {B}/approve.txt 2>&1"), ('read-back again', back(2))]
     check = lambda which: f'python3 -I scripts/stage5/auto_yes.py check {which} {B}'
     if later: steps = []
     if dry:
