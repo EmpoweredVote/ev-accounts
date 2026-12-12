@@ -1,6 +1,6 @@
 # Stance-research skills that run without Chris: free draft writes, automatic checks, one list (project 2 of 4)
 
-Date: 2026-12-12. Owner: Chris Andrews. Status: draft for approval.
+Date: 2026-12-12. Owner: Chris Andrews. Status: approved by Chris Andrews, 2026-12-12.
 Builds on: `docs/superpowers/specs/2026-12-11-stance-skills-precedents-and-learning-design.md` (project 1: the
 rulings store, proposals, the one-person list, lessons and the scorecard; merged 2026-12-11).
 Skills and tools it changes: `.claude/skills/season-topic-prep/` (SKILL.md, STAGE5.md, the run card, the stage
