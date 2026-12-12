@@ -89,6 +89,26 @@ Moved verbatim from `backend/migrations/CLAUDE.md` § "Migrations" on 2026-12-01
   - 🔴 **It also destroyed the evidence for its own premise.** `CA_0335` said all four rows showed
     a real name. They did not — two were invented handles. Nobody could check, because the values
     were gone. **Write the old value down and the claim stays testable.**
+- 🟢 **FROM A CLOUD SESSION: THE `db migration` WORKFLOW** (`.github/workflows/db-migration.yml`, design
+  `docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md`, Phase 1). A cloud session cannot open a
+  Postgres connection, so the three steps that used to need Chris's Mac run in GitHub Actions, each behind an
+  approval click by Chris Andrews:
+  1. **Slot.** Commit the draft as `CA_PENDING_<name>.sql` (or `CC_`; `PENDING_<name>.sql` for the shared sequence),
+     with `CA_PENDING` wherever the slot will appear, and add the label `db:slot`. After approval on `db-rehearse`,
+     `steward slot` reserves the number for the PR's author and one commit renames the draft to
+     `backend/migrations/<slot>_<name>.sql`. 🔴 Pull before your next commit; that commit starts no CI run.
+  2. **Rehearse.** Label `db:rehearse`. After approval, `dry-run-migration.mjs` runs and rolls back; the output and
+     the file's sha256 are posted on the PR. A read-back query goes in `backend/scripts/verify/<migration>.verify.sql`
+     (not in `migrations/`, where the slot checks would read it as a second migration).
+  3. **Apply.** After merging: Actions → db migration → Run workflow on `master`, action `apply`, with the path and
+     the sha256 from the rehearsal comment. After approval on `db-write`, the dry run runs again and then
+     `apply-migration-file.mjs`.
+  - **R1** one migration (or one draft) per PR, else refused. **R2** the apply refuses unless master's file has that
+    sha256 and the PR carries a passing rehearsal comment from the workflow for it. **R3** one write at a time
+    (concurrency group `ev-db-write`; ⚠ a third waiting run replaces the second). **R4** a migration naming member
+    data (`backend/scripts/lib/member-data.mjs`) posts only counts and pass/fail lines and prints nothing to the log;
+    its error text is withheld, so a failing one is debugged on Chris's machine.
+  - ⚠ Not built yet: R5 (database size limit), R6 (jurisdiction-claim check), the bill-history loads (Phase 2).
 - 🔴🔴 **THE DRY-RUN AND APPLY TOOLS ALREADY EXIST — `ls backend/scripts/` BEFORE WRITING ONE.**
   `dry-run-migration.mjs` and `apply-migration-file.mjs`. They have been replaced with worse
   hand-rolled copies more than once.
