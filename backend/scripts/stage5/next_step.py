@@ -28,6 +28,7 @@ Exit 0: a step was printed (a hold is a step: the runner's ruling). Exit 2: it c
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
+from blocked import blocked_by
 import csv, glob, json, re, shutil, subprocess, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -158,7 +159,7 @@ def federal_open(stage5, have):
 def gather(key, pin, notes, root=RESEARCH, live=True):
     """Every fact decide() needs, from disk (and, with live=True, the database and progress.ts)."""
     R = os.path.join(root, f's3-prep-{key}'); S = os.path.join(R, 'stage5')
-    f = {'key': key, 'pin': pin, 'holds': notes_holds(key, notes), 'research': R, 'stage5': S,
+    f = {'key': key, 'pin': pin, 'holds': notes_holds(key, notes), 'blocked': blocked_by(key, R), 'research': R, 'stage5': S,
          'exists': os.path.isdir(R), 'trails': old_trails(key, root), 'trail_ruled': os.path.exists(os.path.join(R, 'TRAIL.md')),
          'files': {rel for _, rel, _, _ in WORDING if os.path.exists(os.path.join(R, rel))},
          'diagnosis': os.path.exists(os.path.join(R, 'stage0a', 'diagnosis.md')),
@@ -195,6 +196,8 @@ def decide(f):
     card = lambda c: f'/season-topic-prep {k}, then read {c} (the skill card names it for this stage)'
     if not pin or not pin.get('id3'):
         return step(f, 'HOLD', 'nothing runs', '', 'none', 'not in Season 3 (no draft-season pin)')
+    if f.get('blocked'):   # a question only the runner can answer waits on the list (spec 2026-12-12 §8): searching goes on in session B
+        return step(f, 'SKIP', 'nothing runs', '', 'your answer', f"waits on {f['blocked']}")
     if f['holds']:
         return step(f, 'HOLD', 'nothing runs', '', 'your ruling', '; '.join(f['holds']))
     if f['trails'] and not f['trail_ruled']:
@@ -258,6 +261,7 @@ def decide(f):
 
 
 def show(s):
+    if s['step'] == 'SKIP': return f"skip {s['topic']}: {s['why']}"
     L = [f"Next for {s['topic']}: {s['step']}.", f"Because: {s['why']}.", f"Runs in: {s['where']}."]
     if s['command']: L.append(f"Command or card: {s['command']}")
     L.append(f"Stops for you: {s['stops']}.")

@@ -65,6 +65,7 @@ import collections as C, csv, datetime, glob, json, os, re, shutil, subprocess, 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
 from session_card import control_args, load_profile, skip_rungs
+from blocked import blocked_by
 
 USAGE = ('run_state.py --profile <topic-profile.json> --state xx | --unit federal [--from N] [--to N | --until <step>] [--status] [--print] [--worktree <dir>] [--tools <dir>]\n'
          '       run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>] [--print]\n'
@@ -86,6 +87,8 @@ def sent_back(path):
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAMES = {1: 'record', 2: 'plan', 3: 'search', 4: 'recode', 5: 'code', 6: 'adopt', 7: 'check'}
 SEARCH_ALL = {1: 'search', 2: 'code', 3: 'check'}
+# A topic that waits on a ladder question (spec 2026-12-12 §8) still searches; these steps code or write, so they stop.
+CODING = ('recode', 'code', 'adopt', 'check')
 
 
 class Stop(Exception):
@@ -115,6 +118,16 @@ class Run:
         tb = f'{self.S}/bill-table-{self.xx}.json'
         self.table = f'--bill-table {tb}' if not self.search_all or os.path.exists(tb) else ''
         self.add = f'--add-dir {os.path.dirname(self.prof["research"].rstrip("/"))} --add-dir {self.wt}'
+
+    def blocked(self):
+        """The id of the item or open ladder proposal this topic waits on, or None (blocked.py)."""
+        return blocked_by(self.topic, self.prof['research'].rstrip('/'))
+
+    def guard(self, name):
+        """Stop with exit 4 at a coding step while the topic waits on a question only the runner can answer."""
+        if name in CODING:
+            b = self.blocked()
+            if b: raise Stop(4, f'topic waits on {b}: searching only')
 
     def sh(self, cmd, ok=(0,)):
         """Run one command from backend/, add its output to the step's log, and return (exit code, output)."""
@@ -422,6 +435,8 @@ def main():
     if opt('--wave'): print(r.wave_report(os.path.abspath(opt('--wave')))); return 0
     if '--line' in sys.argv: print(r.line()); return 0
     if opt('--round'):
+        b = r.blocked()
+        if b: print(f'STOP in round {opt("--round")}, exit 4:\ntopic waits on {b}: searching only'); return 4
         if not r.dry: os.makedirs(r.dir, exist_ok=True)
         try: print(r.round(opt('--round'), opt('--ids'), opt('--why'))); return 0
         except Stop as e: print(f'STOP in round {opt("--round")}, exit {e.code}:\n{e.msg}'); return e.code
@@ -432,7 +447,7 @@ def main():
         r.step = n
         if r.dry: print(f'# step {n}: {NAMES[n]}')
         elif os.path.exists(f'{r.dir}/step-{n}.log'): os.replace(f'{r.dir}/step-{n}.log', f'{r.dir}/step-{n}.log.prev')
-        try: summary = getattr(r, f'{r.f}{n}')()
+        try: r.guard(NAMES[n]); summary = getattr(r, f'{r.f}{n}')()
         except Stop as e:
             print(f'STOP at step {n} ({NAMES[n]}), exit {e.code}:\n{e.msg}'); print(r.report(e.code, n)); return e.code
         if not r.dry:

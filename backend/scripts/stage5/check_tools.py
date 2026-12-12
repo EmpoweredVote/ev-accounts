@@ -1903,7 +1903,7 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
     os.makedirs(t); P, S = topic_folder(t, sides='1/2,3', record_script=True, control_groups=['3:2', '1:2'])
     tools, bin_, C = f'{t}/tools', f'{t}/bin', f'{t}/stub'
     for d in (tools, bin_, C, f'{S}/record-briefs-zz', f'{S}/code-briefs', f'{S}/search-plan-zz'): os.makedirs(d)
-    for n in ('run_state.py', 'session_card.py', 'legislature.py', '_args.py'): shutil.copy(os.path.join(TOOLS, n), tools)
+    for n in ('run_state.py', 'session_card.py', 'legislature.py', '_args.py', 'blocked.py', 'waiting.py'): shutil.copy(os.path.join(TOOLS, n), tools)
     for n in ('wave.py', 'stage5_prompts.py', 'search_list.py', 'search_effect.py', 'roster_sync.py', 'bill_table.py'): open(f'{tools}/{n}', 'w').write(STUB)
     for n in ('npx', 'npm'):  # npx tsx scripts/stage5/<tool>.ts <args> ; npm run <script> --prefix <dir> -- <args>
         open(f'{bin_}/{n}', 'w').write(f'#!/bin/sh\nif [ "$1" = tsx ]; then shift; else shift; fi\nexec {sys.executable} -I {C}/stub.py "$@"\n'); os.chmod(f'{bin_}/{n}', 0o755)
@@ -4794,6 +4794,72 @@ def switch_reads_only_an_active_ruling_as_on(t):
     finally:
         if old is None: os.environ.pop('STAGE5_SWITCH_FILE', None)
         else: os.environ['STAGE5_SWITCH_FILE'] = old
+
+
+def _blocking_fixture(t, kind='waiting'):
+    """A topic `tp` whose research folder holds one blocking item (kind 'waiting') or whose rulings roots hold one open ladder
+    proposal (kind 'ladder'); returns (research folder, rulings env, the blocking id). Roots are temp folders (test mode)."""
+    R = f'{t}/s3-prep-tp'; os.makedirs(R, exist_ok=True); repo, local = f'{t}/rrepo', f'{t}/rlocal'
+    os.makedirs(repo, exist_ok=True); os.makedirs(f'{local}/proposals', exist_ok=True)
+    env = {'STAGE5_RULINGS_REPO': repo, 'STAGE5_RULINGS_LOCAL': local}
+    if kind == 'waiting':
+        run('waiting.py', 'add', '--research', R, '--kind', 'question', '--topic', 'tp', '--blocks', 'topic', '--short', 'q1',
+            '--what', 'which rung is a sunset clause', '--answer-with', 'x')
+        return R, env, 'question.tp.all.q1'
+    open(f'{local}/proposals/tp.ladder-q.md', 'w').write('---\nid: tp.ladder-q\nkind: ladder\nstatus: proposed\nscope:\n  topics:\n    - other\n    - tp\n---\n- body\n')
+    open(f'{local}/proposals/zz.other.md', 'w').write('---\nid: zz.other\nkind: ladder\nstatus: proposed\nscope:\n  topics:\n    - zz\n---\n- body\n')
+    open(f'{repo}/tp.census-q.md', 'w').write('---\nid: tp.census-q\nkind: census\nstatus: proposed\nscope:\n  topics: all\n---\n- body\n')
+    open(f'{repo}/tp.answered.md', 'w').write('---\nid: tp.answered\nkind: ladder\nstatus: active\nscope:\n  topics: all\n---\n- body\n')
+    return R, env, 'tp.ladder-q'
+
+
+@check
+def next_step_skips_a_topic_with_a_blocking_item(t):
+    """spec §8: a topic with an open `blocks: topic` item, or an open ladder proposal naming it (or `all`), is skipped with
+    `skip <topic>: waits on <id>`; an item that blocks something else, a non-ladder proposal, an answered ruling and another
+    topic's proposal do not block it."""
+    sys.path.insert(0, TOOLS)
+    import importlib, blocked, next_step
+    for m in (blocked, next_step): importlib.reload(m)
+    sys.path.remove(TOOLS)
+    pin = {'id3': 'b', 'id2': 'a', 'date3': '2026-11-01'}
+    def shown(root, env):
+        old = {k: os.environ.get(k) for k in env}; os.environ.update(env)
+        try: return next_step.show(next_step.decide(next_step.gather('tp', pin, {}, root=root, live=False)))
+        finally:
+            for k, v in old.items():
+                if v is None: os.environ.pop(k, None)
+                else: os.environ[k] = v
+    for kind in ('waiting', 'ladder'):
+        root = f'{t}/{kind}'; os.makedirs(root)
+        R, env, bid = _blocking_fixture(root, kind)
+        assert shown(root, env) == f'skip tp: waits on {bid}', (kind, shown(root, env))
+    root = f'{t}/none'; os.makedirs(root); R, env, _ = _blocking_fixture(root, 'ladder')
+    os.remove(f'{env["STAGE5_RULINGS_LOCAL"]}/proposals/tp.ladder-q.md')
+    run('waiting.py', 'add', '--research', f'{root}/s3-prep-tp', '--kind', 'fault', '--topic', 'tp', '--blocks', 'batch', '--short', 'f1', '--what', 'w', '--answer-with', 'x')
+    assert not shown(root, env).startswith('skip'), shown(root, env)
+    open(f'{env["STAGE5_RULINGS_REPO"]}/all.q.md', 'w').write('---\nid: all.q\nkind: ladder\nstatus: proposed\nscope:\n  topics: all\n---\n')
+    assert shown(root, env) == 'skip tp: waits on all.q', shown(root, env)
+
+
+@check
+def run_state_searches_but_does_not_code_while_a_ladder_question_waits(t):
+    """spec §8: with a blocking item or an open ladder proposal, steps record, plan and search run; recode, code, adopt and
+    check exit 4 printing exactly `topic waits on <id>: searching only`. An unblocked topic runs all seven."""
+    S = f'{t}/s3-prep-tp/stage5'; os.makedirs(S); prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': f'{t}/s3-prep-tp', 'stage5': S, 'control_groups': ['5,2:5']}, open(prof, 'w'))
+    rs = lambda env, *a: run('run_state.py', '--profile', prof, '--state', 'xx', '--print', *a, ok=False, env=env)
+    for kind in ('waiting', 'ladder'):
+        shutil.rmtree(f'{t}/s3-prep-tp', ignore_errors=True); os.makedirs(S)
+        R, env, bid = _blocking_fixture(t, kind)
+        p = rs(env, '--until', 'search'); assert p.returncode == 0 and '# step 3: search' in p.stdout, p.stdout + p.stderr
+        for step in ('recode', 'code', 'adopt', 'check'):
+            p = rs(env, '--from', {'recode': '4', 'code': '5', 'adopt': '6', 'check': '7'}[step], '--until', step)
+            assert p.returncode == 4 and f'\ntopic waits on {bid}: searching only\n' in p.stdout and 'python3 -I ' not in p.stdout, (kind, step, p.returncode, p.stdout)
+        p = rs(env, '--round', 'r1'); assert p.returncode == 4 and f'topic waits on {bid}: searching only' in p.stdout, p.stdout
+    empty = {'STAGE5_RULINGS_REPO': f'{t}/e1', 'STAGE5_RULINGS_LOCAL': f'{t}/e2'}
+    shutil.rmtree(f'{t}/s3-prep-tp', ignore_errors=True); os.makedirs(S)
+    p = rs(empty); assert p.returncode == 0 and '# step 7: check' in p.stdout, p.stdout
 
 
 @check
