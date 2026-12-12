@@ -96,6 +96,7 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | Trap | Seen at | What to do |
 |---|---|---|
 | BoardDocs answers a plain client with HTTP 403 "Request blocked" from CloudFront, on a host our proxy allows | MCCSC IN (2026-12-12) | A publisher firewall, not our network. Stop; Chris downloads on the Mac. In a cloud session, sending browser headers to pass it is refused by the permission check |
+| BoardDocs' Public page carries no meeting list | MCCSC IN | Fetched with browser headers (2026-12-12): 200, no dates; the list is loaded by `Board.nsf/javascript/meetings.js`. The page gives the committee id (`committeeid="…"`). Read that script for the list request; `fetch-public-record.sh` sends only plain GETs, so ask for approval for each further fetch in a cloud session |
 | The body's file host differs from its page host | MCCSC IN | BoardDocs pages: `go.boarddocs.com`; files: `www.boarddocs.com/<state>/<site>/Board.nsf/files/<id>/$file/<name>`. List both in `allowed-hosts.txt` and in the environment's network list before starting |
 | A scope prefix other than `place:`, `county:` or `ocd-division:` is tagged as a state legislature | every non-council body | Checked 2026-12-12 in `recordTopics/candidates.ts` and `codebook.ts`. Choose an accepted prefix, or change both functions with tests in the reader's PR |
 | A district's news "meeting summaries" read like minutes but carry no member votes | MCCSC IN | The 2026-11-17 post says only "unanimous" of an earlier vote. Use the minutes |

@@ -37,6 +37,12 @@ and attachments at `www.boarddocs.com/in/mccsc/Board.nsf/files/<id>/$file/<name>
 `backend/src/lib/localRecord/` reads BoardDocs: new reader needed. The district website itself is a ParentSquare
 SmartSites page (assets from `cdn.smartsites.parentsquare.com`) that only links out.
 
+**With a full browser header set** (one run approved by Chris, 2026-12-12), `go.boarddocs.com/in/mccsc/Board.nsf/Public`
+returned HTTP 200, 36,659 bytes. The page holds **no meeting list**: no dates, only empty containers (`#meetings`,
+`#meeting-content`) that its scripts fill after loading (`/in/mccsc/Board.nsf/javascript/meetings.js`,
+`agenda.js`). It names one committee: `AAL89X1D4770`, "Main Governing Board". A reader needs the request
+`meetings.js` makes, so the next step is to read that script, not the page.
+
 ## 4. Vote shape
 
 Not scouted. Whether votes are recorded per member is the open question this scout was meant to answer.
@@ -62,7 +68,8 @@ Not scouted. The newest summary post on 2026-12-12 is for the 2026-11-17 regular
 
 ## 8. Open questions for Chris
 
-1. **How do we get the minutes?** Either download them on the Mac (the BoardDocs public page, the minutes of 2
+1. **How do we get the minutes?** The headers work (one approved run returned the Public page). Each further
+   request needs the same headers: `meetings.js`, the meeting-list request it makes, and each minutes file. Either download them on the Mac (the BoardDocs public page, the minutes of 2
    recent and 1 older meeting, and one agenda from the same meeting as one of the minutes) into
    `.planning/research/mccsc-in/raw/`, or allow this session to fetch BoardDocs with a full browser header set (the
    `CC_0424` method). The network setting is already done.
