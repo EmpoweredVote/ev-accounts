@@ -1,6 +1,6 @@
 ---
 name: onboard-jurisdiction
-description: "Use after a body has been scouted (its SCOUT.md exists) and a reader can read its minutes, to take it from 'reader works on a branch' to 'the weekly local-record job writes its votes': member and seat lookup, sourced term dates, duplicate cleanup, stand-in run, Mac dry run with the summary comparison, enabling the cities.json row, and watching the first live run. Triggers on: 'onboard', 'enable a county', 'enable a council', 'turn on the local record for', 'go live with', 'dry run the county'."
+description: "Use after a body has been scouted (its SCOUT.md exists) and a reader can read its minutes, to take it from 'reader works on a branch' to 'the weekly local-record job writes its votes': member and seat lookup (db-lookup workflow), sourced term dates and duplicate cleanup (db-migration workflow), stand-in run, Mac dry run with the summary comparison, enabling the cities.json row, and watching the first live run. Triggers on: 'onboard', 'enable a county', 'enable a council', 'turn on the local record for', 'go live with', 'dry run the county'."
 argument-hint: "\"Body name, place, state\" and its scope key (e.g. \"Monroe County Council, IN county:18105\")"
 ---
 
@@ -18,19 +18,27 @@ to change it.**
 
 ## Who can do which step
 
-The database is reachable only from Chris's Mac. A cloud session cannot read or write production, cannot reach the
-migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the real dry run.
+A cloud session cannot open a database connection. Two GitHub Actions workflows do it instead (since PRs #2224 and
+#2230):
+
+- **`db lookup`** (label `db:lookup`): runs the PR's `backend/lookups/*.sql` as the read-only login `ev_ci_read` and
+  posts the rows on the PR. No approval. It reads only the tables granted to that login (`CA_0735`); a table it lacks
+  fails with `42501`, and a new grant is a migration. 🔴 The repo is public: the rows are published, and member data
+  is refused.
+- **`db migration`**: label `db:slot` takes the migration number, label `db:rehearse` runs the dry run, and after the
+  merge the `apply` run applies it. 🔴 **Each of these waits for Chris Andrews to approve it on GitHub.** That click
+  is the only part of steps 1 to 3 that still needs Chris.
 
 | Step | Where |
 |---|---|
-| 1. Member and seat lookup | **Mac** (production read) |
-| 2. Sourced term-date migration | research and draft: cloud; slot number, dry run and apply: **Mac** |
-| 3. Duplicate cleanup | find and draft: cloud, from what step 1 printed; slot, dry run and apply: **Mac** |
+| 1. Member and seat lookup | cloud, with `db:lookup` |
+| 2. Sourced term-date migration | cloud: research, draft, `db:slot`, `db:rehearse`, `apply`; **Chris approves** the slot, each rehearsal and the apply, and merges |
+| 3. Duplicate cleanup | the same as step 2, one PR per migration |
 | 4. Job config (`cities.json`, `names.json`) | cloud |
 | 5. Stand-in run and hand checks, `expected-summary.json` | cloud |
-| 6. Dry run and the summary comparison | **Mac** |
+| 6. Dry run and the summary comparison | **Mac** (no workflow runs `county-dry-run.ts` yet) |
 | 7. Enable the row | cloud drafts the PR; Chris merges |
-| 8. Watch the first live run | **Mac** (Render logs, the exception report) |
+| 8. Watch the first live run | **Mac** for the Render logs and `local-record:report` (it reads tables `ev_ci_read` is not granted) |
 
 ## Before you start
 
@@ -43,7 +51,8 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
 
 ## Steps
 
-1. **Member and seat lookup (Mac).** For the body's chamber, read `essentials.office_current_holder` office-rooted
+1. **Member and seat lookup (cloud, `db:lookup`).** Write the query as `backend/lookups/<date>-<slug>-seats.sql`
+   and add the label `db:lookup` (`backend/lookups/README.md`). For the body's chamber, read `essentials.office_current_holder` office-rooted
    (one row per seat) and print, per seat: office id, chamber slug, `normalized_position_name`, holder politician
    id and full name, `term_start`, `start_precision`. Also search `essentials.politicians` for every surname the
    minutes masthead prints, to find namesakes. Record the result in `names.json` (politician id, the minutes'
@@ -63,8 +72,8 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
    - 🔴 **A migration's own `STATUS` line can be stale. Production decides what was applied, not the header.**
      CA_0286's header says "DRAFT, NOT APPLIED"; Chris's lookup (2026-12-12) showed it applied, and with it the
      one-chamber layout that settled the question the cloud run had sent to Chris as a decision. Reading the
-     migrations tells you what to ask; it does not answer it. From the cloud, write the lookup query, ask Chris to
-     run it, and plan nothing on a migration's status until the result is in (no `DATABASE_URL` in the cloud).
+     migrations tells you what to ask; it does not answer it. Run the lookup (`db:lookup`) and plan nothing on a
+     migration's status until its comment is in.
    - 🔴 **Print `normalized_position_name` for every seat, and check that it is the same on all of them.** The term
      loader and the API filter on (`chamberSlug`, `seatPositionName`) with `=`, so a seat whose position name is
      NULL or `''` is dropped and its member gets no votes, with no error. MCCSC: "Local School Board" on four seats,
@@ -72,7 +81,7 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
      its post-verify run the loader's own query (MCCSC's V5).
    - **A body that is not a council:** also record how its seats are elected (by district, at large, or residency
      districts elected at large; `backend/src/CLAUDE.md` on districts in a seat's title).
-2. **Term dates (cloud researches, Mac applies).** The job's term loader skips a term with a NULL `term_start`, so
+2. **Term dates (cloud, Chris approves).** The job's term loader skips a term with a NULL `term_start`, so
    an undated member gets no votes and nothing errors. For each seated member, find the start of their **tenure** in
    the seat (ADR 0002), from the body's own record first (minutes of the swearing-in, a caucus result), else
    statute plus an election result, else news (Chris's ruling, 2026-12-10).
@@ -90,22 +99,30 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
      March 13"; the board received the clerk's notice on March 19 and counted the vacancy from then, so that is the
      first empty day written. Never take a date from a search-engine summary; open the page.
    - No vacancy row for a gap whose first day is unknown.
-   - **No `DATABASE_URL`, no slot:** the cloud cannot reach the allocator. Write the file outside
-     `backend/migrations/` as `CA_PENDING_<name>.sql` next to the body's `SCOUT.md`, with `CA_PENDING` in every
-     source string, and give Chris the `steward slot` command and the rename in the PR. Never number it by hand.
+   - **The slot comes from the `db:slot` label.** Write the file outside `backend/migrations/` as
+     `CA_PENDING_<name>.sql` next to the body's `SCOUT.md`, with `CA_PENDING` in every source string, and add the
+     label `db:slot`. Once Chris approves, the workflow reserves the number for the PR's author, renames the file to
+     `backend/migrations/CA_NNNN_<name>.sql`, replaces every `CA_PENDING` inside it, and commits. 🔴 Pull before your
+     next commit; the comment lists any other file that still says `CA_PENDING`. Never number it by hand.
    - The cloud can still watch every gate fail: a scratch Postgres (`/usr/lib/postgresql/16/bin`, run as the
      `postgres` user under `/tmp`) with a minimal copy of the tables the file touches and a `run.sh` of one-change
-     tampers (MCCSC: `backend/data/local-record/mccsc-in/migration-controls/`). It is not production: the Mac dry run
-     is still the test.
+     tampers (MCCSC: `backend/data/local-record/mccsc-in/migration-controls/`). It is not production: the `db:rehearse`
+     dry run is still the test.
    Write one migration (CA_0708 is the model): the old values in its header, the source per row, `start_precision`, the incumbency guard template, a
-   post-verify gate. Dry-run with `backend/scripts/dry-run-migration.mjs`, watch each gate fail under a one-change
-   tamper, then apply with `apply-migration-file.mjs` after Chris's yes. Copy the dates into `names.json` for the
-   stand-in run.
-3. **Duplicate cleanup (cloud finds, Mac applies).** Look for: duplicate seat rows that carry the races (Monroe had
+   post-verify gate, and a read-back query in `backend/scripts/verify/CA_NNNN_<name>.verify.sql`. Rehearse with the
+   label `db:rehearse` (it runs `dry-run-migration.mjs` against production and rolls back; Chris approves each run).
+   Watch each gate fail first: commit a one-change tamper, rehearse, read the failure, revert it, rehearse again.
+   After the merge, start the apply from the Actions tab (db migration → Run workflow on `master`, action `apply`,
+   with the path and sha256 from the passing rehearsal comment); Chris approves on `db-write`. A sha256 that is not
+   the passing rehearsal's is refused. Copy the dates into `names.json` for the stand-in run.
+   - One migration per PR: the workflow refuses a PR that adds two (rule R1).
+   - A migration that names member data (`public.users`, `app_auth`) gets counts and pass/fail lines only, with no
+     error text. Debug a failing one on Chris's machine.
+3. **Duplicate cleanup (cloud, Chris approves).** Look for: duplicate seat rows that carry the races (Monroe had
    four chamberless `18105-mcc-dN` offices, so no race met its incumbent); namesake politicians (merge with
    `politician_merges`, move stances, swap the merged-away id in `stance-source-baseline.json` in the same PR);
-   missing or misspelled results. One migration per fix, each dry-run, tamper-checked and applied separately
-   (CA_0715, CA_0716, CA_0717). Measure the drift numbers before and after and gate on the delta; lower a baseline
+   missing or misspelled results. One migration per fix, each in its own PR, taken through `db:slot`, `db:rehearse`
+   (tamper first) and `apply` as in step 2 (CA_0715, CA_0716, CA_0717 were done this way by hand on the Mac). Measure the drift numbers before and after and gate on the delta; lower a baseline
    only by what the migration earned.
 4. **Job config (cloud).** The `cities.json` row stays `"enabled": false` until step 7. Set `holdFrom` (with
    `holdReason`) for any announced seat change the database does not hold yet (Monroe: Deckard leaves 2027-01-01);
@@ -217,4 +234,4 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | A migration header says "DRAFT, NOT APPLIED" and it was applied | MCCSC IN (CA_0286) | The cloud run planned a loader change around the header. Ask Chris for the production lookup before planning around any migration's status (step 1) |
 | Some seats have no `normalized_position_name` | MCCSC IN (D1, D3, D7) | The loader drops them with no error. Print it per seat; set it in the term-date migration; post-verify with the loader's own query |
 | The stand-in summary matched, with every member on the wrong id | MCCSC IN | The summary has no ids. Count votes per id in the `--out` file (Known gaps) |
-| The allocator needs `DATABASE_URL`, which the cloud lacks | MCCSC IN | Write `CA_PENDING_<name>.sql` outside `migrations/`; Chris takes the slot and renames it (step 2) |
+| The allocator needs `DATABASE_URL`, which the cloud lacks | MCCSC IN | Write `CA_PENDING_<name>.sql` outside `migrations/` and add the label `db:slot`; the workflow takes the slot and renames it once Chris approves (step 2) |
