@@ -44,6 +44,11 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - **Ruling (five always in Season 3):** **Five always in Season 3, with no fewer-rung exception.** A topic that cannot reach five kinds of act on one axis is re-axed or retired. Fewer-rung ladders are a separate compass-shape decision, later. ⚠ The design spec's proposal (`2026-10-07-season3-design.md` §2) allowed fewer rungs; it was not adopted, and that difference has misled runners.
 - **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
 - **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### T6 — no silence-only boundary (ladder.t6-no-silence-only-boundary)
+- **Ruling:** two neighbouring rungs must differ by a stated act. A difference of "every time", "even with …" or "no exception" alone fails T6, because a record never states what it leaves out.
+- Learned from the sixth pilot (education-gender-identity: rungs 3 and 4 of draft A1, rungs 4 and 5 of draft A2b).
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Evidence rules, seatability test, pilots and the open", row "T6 addition (2026-10-08)".
+- **Scope:** every ladder.
 ### Exposure (coding.exposure)
 - **Ruling:** an instrument the live ladder or its annex names is exposed. Its items stay in the test set and are
   scored apart from T1 and T3.
@@ -57,6 +62,11 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - **Date and source:** J2, 2026-12-04, Chris Andrews (`.planning/research/s3-prep-abortion/stage1/rulings.md`).
 - **Scope:** every Stage 1.
 
+### Widening a rung (process.widening-rule)
+- **Ruling:** a change that widens a rung (for example, "A and B" becomes "A or B") is **clarifying** when no seat moves: every seated row still fits its rung, and no seated row now also fits a neighbouring rung. The proposal must state that check, with the seated-row count. Otherwise the change is material.
+- Most L6 fixes can be clarifying this way. L2, L3 and L4 (degree word to anchor), L8 (true defects) and L9 changes usually move a seat, so they are substantive.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings" (2026-10-08), "Widening rule"; it refines the 2026-08-28 rewording rule.
+- **Scope:** every revision that rewords a rung.
 ### Shown quotes need no human hold (stage5.shown-quotes-no-hold)
 - **Ruling:** a person's own words shown to voters as "own words, not on the scale" go live without human review,
   once the AI quote check confirms the passage is on its source page word for word, is the person's own words
