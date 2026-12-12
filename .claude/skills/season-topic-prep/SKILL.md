@@ -25,10 +25,7 @@ stage starts, never before, and do not work a stage from this card alone.
 ## Before every stage
 
 1. Read your role's sheet in [sheets/](sheets/) (`census.md`, `drafter.md`, `validator.md`, `desk.md`, `researcher.md`): it is generated from the rulings store. For any other question run `npm run rulings --prefix backend -- find "<question>"`. [RULINGS.md](RULINGS.md) stays the full reference: read the parts your stage needs, not the whole file. A blind drafter never reads it: it reads `sheets/drafter-rulebook.md` (the same page without the rulings that name an instrument). A ruling there is applied, not
-   re-argued. Always: its opening lines, "The ladder rulebook", "Coding rulings" and your topic's entries under
-   "Topic-scoped readings". Also: "Census and test-set rulings" for Stages 0a–1 and the Source path; "Process
-   rulings" for Stages 2–4; "Stage 5 rulings" and "Census and test-set rulings" for Stage 5. When a step cites a
-   ruling by name (RULINGS.md "…"), read that entry. A Stage 5 coder reads only the parts its brief lists.
+   re-argued. When a step cites a ruling by name (RULINGS.md "…"), read that entry. A Stage 5 coder reads only its sheet.
 2. Read the codebook `docs/codebook/stance-and-quote-codebook.md`. It wins over this skill. Record its version in
    the stage's output file.
 3. The rulebook as **ruled** is the tables in `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`
@@ -40,35 +37,34 @@ stage starts, never before, and do not work a stage from this card alone.
 
 ## Hard rules
 
-- 🔴 **No database write, revision row, migration or `--season draft` batch without the runner's explicit yes.**
-  Read-only `SELECT`s are fine. Never print `DATABASE_URL`.
+- 🔴 **Draft-season rows are written and approved without a per-batch yes only when the matching check set holds**
+  (`auto_yes.py`; ruling `process.draft-writes-free`, which is also the off switch). The open season, revision rows,
+  migrations and merges each still need the runner's explicit yes. Read-only `SELECT`s are fine. Never print `DATABASE_URL`.
 - Never seat by presuming what a source does not say. An absence read into silence is not evidence. A blank spoke
   is correct.
 - An item used to write a ladder never counts toward that ladder's test (exposure). List it in `EXCLUDE.txt`.
 - Never ask the runner to read a whole bill. Ask about one quoted sentence (see "How to ask for a ruling").
-- No party names and no partisan colours, anywhere.
+- No party names and no partisan colours.
 - Fetching manners: one item at a time for meeting and bill portals; no scripted bulk requests and no loops;
   respect robots and terms. One `curl` of one known document URL (then `pdftotext`, or `pdftoppm` to read
   strike-through) is fine when the fetch tool returns a binary PDF or an iframe. A blocked portal is a gap, never
   "none". Record it in the store's `dead-ends.jsonl`.
-- **Dry mode** (a run limited to research, or a test run of this skill): Stages 0a–3 and the Stage 4 package are
-  offline. The first write anywhere outside the research folder is the slot reservation (Stage 4 step 3), so a dry
-  run stops at yes #1. Write the source store as a staging copy (`--root <research folder>/<stage>/store-staging`)
-  and merge it into the repo store later with `npm run source-store --prefix backend -- merge --from <abs dir>`.
+- **Dry mode** (research only, or a test run of this skill) stops at Stage 4 yes #1, before the slot reservation.
+  Write the source store as a staging copy (`--root <research folder>/<stage>/store-staging`), merged later with
+  `source-store -- merge` (reference/settings-and-commands.md).
 - 🔴 **Keep files that name people or instruments out of the session scratchpad.** A subagent's scratchpad is the
   session's scratchpad, so a blind drafter that writes a helper there "touches" those files and is void. Keep
   named working files in the research folder.
 - 🔴 **Before creating any research folder, look for an existing trail** and never start a second trail for a topic
-  ([reference/settings-and-commands.md](reference/settings-and-commands.md)). 🔴 Every file path passed to the
-  CLIs (`npm run <name> --prefix backend -- …`) must be absolute. Repo changes go through your own worktree, a
+  ([reference/settings-and-commands.md](reference/settings-and-commands.md)). 🔴 Every file path passed to a
+  CLI (`npm run <name> --prefix backend`) must be absolute. Repo changes go through your own worktree, a
   branch and a PR, committed with an explicit pathspec.
 
 ## Settings and commands
 
 Read [reference/settings-and-commands.md](reference/settings-and-commands.md) at the first stage of each session:
-the settings file, the research folder, the source store, migration slots, the command table (`npm run
-topic:seat-rate`, `topic:ladder-lint`, `topic:blindness-check`, `source-store`, `db:ro`, `census:identity`, `scripts/census-votes.py`, the `local:` Stage L tools) and the
-`gates.tsv` columns.
+settings, research folder, source store, migration slots, every command (`npm run topic:seat-rate` and the rest) and
+the `gates.tsv` columns.
 
 **`rows.tsv` columns** (tab-separated, this header exactly): `politician_id`, `office_id`, `level`, `value`,
 `blank_reason`, `blank_class`, `record_kind`, `gate`. `level` is federal, state, local, judicial or school.
@@ -81,13 +77,13 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 
 ## Stages — read the file when the stage starts
 
-| Stage | Read | 🛑 Stops |
+| Stage | Read | 🛑 Chris's stops (list items; look the rulings up first) |
 |---|---|---|
-| Path decision, 0a audit and diagnose, splitting or merging a topic | [reference/stage0a-audit.md](reference/stage0a-audit.md) | path ruling when the table does not decide; a split or merge |
-| Source path (instead of Stages 1–4) | [reference/source-path.md](reference/source-path.md) | one yes per coding batch |
-| 0 census, with a gate pre-screen | [reference/stage0-census.md](reference/stage0-census.md) | each ruling the census raises |
-| 1 frozen test set; 2 blind drafts | [reference/stage1-2-test-set-and-drafts.md](reference/stage1-2-test-set-and-drafts.md) | judgment calls; each open question |
-| 3 seatability test and adversarial check | [reference/stage3-seatability.md](reference/stage3-seatability.md) | each ruling and dispute |
+| Path decision, 0a audit and diagnose, splitting or merging a topic | [reference/stage0a-audit.md](reference/stage0a-audit.md) | the season decision (keep, change, retire); a path the table does not decide; a split or merge |
+| Source path (instead of Stages 1–4) | [reference/source-path.md](reference/source-path.md) | a wording problem after draft rows exist |
+| 0 census, with a gate pre-screen | [reference/stage0-census.md](reference/stage0-census.md) | an unsettled ruling |
+| 1 frozen test set; 2 blind drafts | [reference/stage1-2-test-set-and-drafts.md](reference/stage1-2-test-set-and-drafts.md) | an unsettled judgment call; an open question |
+| 3 seatability test and adversarial check | [reference/stage3-seatability.md](reference/stage3-seatability.md) | no draft passes every bar; an unsettled ruling or dispute |
 | End of every stage: Monday step, then tracker step. Last: the lessons step and the scorecard row | [reference/monday-and-tracker.md](reference/monday-and-tracker.md), [reference/lessons-and-scorecard.md](reference/lessons-and-scorecard.md) | — |
 
 ## Local topics (city councils and mayors)
@@ -107,17 +103,26 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 Follow [STAGE4-RECIPE.md](STAGE4-RECIPE.md) and [templates/stage4-revision.sql](templates/stage4-revision.sql).
 It writes `stage4/README.md` (package, approvals owed, progress log) and `stage4/revision.md`.
 
-🛑 Stops, each a separate yes: the package (text, rung map, rationale, public note, annex lines); applying the
-migration on production; merging the PR. Then re-audit the carried seats (recipe step 9), propose RULINGS.md lines
-for any ruling that generalises (same PR), and 📋 Monday step with stage `done` and the revision id. The seat rate is
-re-measured only after Season 3 research has run on the topic; at apply, `--season draft` prints "no rows".
+🛑 Stops, each a separate yes: the package (text, rung map, rationale, public note, annex lines, Stage 5 triage
+sentences); applying the migration on production; merging the PR. Then re-audit the carried seats (recipe step 9;
+one that does not plainly carry is a one-person case), propose RULINGS.md lines for any ruling that generalises
+(same PR), and 📋 Monday step with stage `done` and the revision id.
 
 ## Stage 5 — code everyone
 
 After Stage 4, follow [STAGE5.md](STAGE5.md): build the roster of everyone the topic applies to, pre-fill from the
 roll calls on file, search each person once (own words for everyone), code from the saved findings, and stop at the
-early check after federal and two or three contrasting states. 🛑 No database write before the early check passes;
-then one yes per batch.
+early check after federal and two or three contrasting states. 🔴 No database write before the early check passes;
+then `desk.py write --auto` writes each batch when its check sets hold.
+
+## The list
+
+What waits on Chris is one list, `npm run waiting --prefix backend`; nothing waits in a chat. File an item with
+`scripts/stage5/waiting.py add` (write and reader tools file their own) and carry on with work that does not
+depend on it. Answers: a proposal, `rulings answer`; a `bill-split`, `bill_table.py settle --by "<Chris …>"`; a
+one-person group, `one_person.py recode` once its ruling is active; `batch-held` or `fault`, fix the cause, re-run the
+step; a hand-check `row-held`, Chris's `--hand-checked` or `--unverifiable-blank`; a `question` or `decision`,
+his words, then `waiting.py close`. A topic with a blocking item searches but does not code or write.
 
 ## How to ask for a ruling
 
@@ -131,7 +136,7 @@ One plain question per ruling, each with a recommendation. Never a batch of opti
 **Look up before you ask.** Run `npm run rulings --prefix backend -- find "<the question in plain words>" --topic <topic> --stage <stage> --kind <kind>`.
 If a ruling settles it, apply it and cite its id in your output. Do not ask.
 
-If none does, write the question down as a proposal, then ask:
+If none does, write the question down as a proposal:
 
 ```
 npm run rulings --prefix backend -- propose --id <short-id> --question "…" --kind <kind> --topic <topic|all> \
@@ -139,21 +144,17 @@ npm run rulings --prefix backend -- propose --id <short-id> --question "…" --k
   --searched "<the find you ran>" --nearest "<id>:<why it does not settle this>" --names-people <true|false> --names-instruments <true|false>
 ```
 
-Give `--nearest none` only when the search found nothing close. A proposal without `--searched` is refused. A proposal
-never seats or blanks anyone until its status is `active`.
-
-Ask, then wait. Record Chris's answer with the tool, never by editing `RULINGS.md`:
+Give `--nearest none` only when the search found nothing close. A proposal never seats or blanks anyone until its
+status is `active`. Write it, then add it to the list (an open proposal is listed by itself) and carry on with work
+that does not depend on it. Record Chris's answer with the tool, never by editing `RULINGS.md`:
 
 ```
 npm run rulings --prefix backend -- answer <id> --accept|--refuse|--already <ruling-id> \
   --by "Chris Andrews" --words "<his words>" --section <section> [--roles drafter,coder --coder-line "…"] [--takes-effect-with <revision>]
 ```
 
-`--by` is exactly `Chris Andrews` or `Chris Cantrell`. `--already <ruling-id>` closes the proposal without a new
-ruling when Chris says it was already ruled. A second answer to the same id is refused. After an accept, run
-`npm run rulings --prefix backend -- build` and commit the new ruling file and `RULINGS.md` in the same PR. Then, for
-every topic the ruling applies to that has a Stage 5 folder, rebuild its coder sheet:
-`npm run rulings --prefix backend -- build --coder-sheet <stage5 folder> --topic <key>`. Until then no coder reads it:
-coder briefs read only the generated `coder-rulings.md`, and `one_person.py recode` refuses a sheet without the ruling. A
-proposal that names a person stays in the local root and is never committed. Also note the answer in the stage
-file's "Rulings" section. `npm run rulings --prefix backend -- open` lists what still waits on Chris.
+`--by` is exactly `Chris Andrews` or `Chris Cantrell`; `--already <ruling-id>` closes it when Chris says it was
+already ruled. After an accept, run `npm run rulings --prefix backend -- build`, commit the ruling file and
+`RULINGS.md` in the same PR, and rebuild the coder sheet of every Stage 5 folder it applies to (`build --coder-sheet
+<stage5 folder> --topic <key>`): coders read only that sheet. A proposal that names a person is never committed. Note
+the answer in the stage file's "Rulings" section.

@@ -22,8 +22,8 @@ Fill [templates/stage4-facts.sql](templates/stage4-facts.sql) (topic id and key)
   and `{{S3_COUNT}}`;
 - seats on the topic in every season (`politician_answers`, `politician_context`, `stance_research_review`). The
   draft season must hold **no** politician answers on this topic. If it does (Source-path draft rows written before
-  a wording problem appeared), stop and ask the runner whether to withdraw those draft rows or defer the rewording
-  to the next season;
+  a wording problem appeared), withdraw them or defer the rewording to the next season: a ladder proposal, which
+  blocks the topic (SKILL.md "How to ask for a ruling");
 - **live voter answers as ROWS** of `inform.compass_responses` (not deleted), by the revision they were **given
   on** and value. The gate counts rows, so `{{EXPECTED_DISPOSITIONS}}` is worked out from this query by applying the
   rung map by hand. (`inform.compass_answer_dispositions` keeps only each voter's latest answer, so it can show
@@ -52,6 +52,9 @@ Fill [templates/stage4-facts.sql](templates/stage4-facts.sql) (topic id and key)
 - **Review ref** — the research folder paths of `stage3/results.md`, `stage2/drafts.md` and `stage4/`.
 - Season annex text for `docs/codebook/annex/season3/<topic_key>.md` (the topic's Season 2 annex stays as it is),
   and the row for the "Season 3 (draft)" table in `docs/codebook/annex/README.md`.
+- **Stage 5 triage sentences**, under "Stage 5 triage" in `README.md`: `rung_acts` (what a bill must do to carry
+  each rung, naming each as "rung <n>") and `no_rung_kinds` (the kinds of bill on the topic that carry none). The
+  Stage 5 profile copies them word for word; `stage5_init.py lint` checks that copy against this package.
 - A codebook line, if a ruling owes one (topic-scoped readings go in the codebook header and in RULINGS.md
   "Topic-scoped readings").
 - RULINGS.md lines for any ruling that generalises, in `stage4/rulings-proposed.md`, each marked **ruled** (a filing
@@ -68,8 +71,9 @@ Fill [templates/stage4-facts.sql](templates/stage4-facts.sql) (topic id and key)
   than** `{{REV_PREV_ID}}`, so a clarifying revision whose rungs are unchanged (only question, guidance or title
   change) still works: set `{{CHANGE_CLASS}}` to `clarifying` and `{{VERSION}}` to the control's version.
 
-🛑 **Yes #1: the package.** Ask for the text, the rung map, the rationale and public note, and the annex and codebook
-lines, as one plain question each where there is a choice; recommend.
+🛑 **Yes #1: the package.** Ask for the text, the rung map, the rationale and public note, the annex and codebook
+lines, and the Stage 5 triage sentences, as one plain question each where there is a choice; recommend. Log it in
+`README.md` as `- <date> — YES #1 … (Chris Andrews)`: the lint reads that line.
 
 ### 3. Reserve the slot (after yes #1)
 `npm run steward --prefix backend -- slot <CA|CC> --purpose "<topic_key> Season 3 revision"` in your **own**
@@ -94,8 +98,6 @@ set -a; . backend/.env; set +a      # in a worktree: the main checkout's backend
 psql "$DATABASE_URL" -X -v ON_ERROR_STOP=1 -f <absolute path>/stage4/dry-run.sql
 ```
 
-`ON_ERROR_STOP=1` makes psql stop at the forced RAISE (the expected last error) or at the first real failure.
-
 ```sql
 BEGIN;
 -- body (everything between the file's BEGIN; and COMMIT;), first run: proposes, approves, pins, gate passes
@@ -104,8 +106,7 @@ DO $$ BEGIN RAISE EXCEPTION 'dry run: forced rollback'; END $$;
 ROLLBACK;
 ```
 
-The forced `RAISE` makes sure nothing commits even if the client would otherwise commit each statement. Check
-that the output shows both gate passes and ends with `dry run: forced rollback`. Then confirm nothing persisted
+Check that the output shows both gate passes and ends with `dry run: forced rollback`. Then confirm nothing persisted
 with a read-only check in a new session (`psql "$DATABASE_URL" -X -c "SELECT …"`): the topic still has its old
 number of revisions, the draft season still pins the control revision, and no open revision exists. Record in the file header and `README.md`: gate OK, idempotent
 second run OK, the voter-answer dispositions the gate printed, rollback confirmed.
@@ -120,8 +121,8 @@ then `npm run rulings --prefix backend -- build`, and commit the changed ruling 
 
 ### 8. Merge and confirm the slot
 🛑 **Yes #3: merge.** Mark the PR ready and merge on the runner's yes. Then
-`npm run steward --prefix backend -- sync --apply` and confirm the slot's state is `written`. (`written` means the
-file exists, not that it ran; the apply is recorded in step 7.)
+`npm run steward --prefix backend -- sync --apply` and confirm the slot's state is `written` (the file exists; the
+apply is recorded in step 7).
 
 ### 9. Re-audit the carried seats
 The rung map carries existing seats into the new revision. A **material** rewrite (CLAUDE.md "Rewording a chair
@@ -131,8 +132,8 @@ longer exists, so re-audit every one against the new wording, one row at a time:
   (a person with no current office does not carry);
 - run `node backend/scripts/audit-chair-evidence.mjs --check <file>` on the rows; a fail there is either a row
   with no instrument named or a gap in the pattern (check the reasoning by reading before you call it a row fault);
-- 🛑 ask the runner one question per seat that does not plainly carry (or one question for a group with the same
-  reason), with a recommendation;
+- a seat that does not plainly carry is a one-person case: it goes on the list and stays blank in the new season
+  (`do_not_carry` below);
 - write `stage4/reaudit/seats.md` (one section per seat, the ruling at the end) and `stage4/reaudit/carry.json`:
   `{topic_id, season_id, topic_revision_id, ruled_by, ruled_at, carry: [{politician_id, name, rung, records:
   [{instrument_id, record, vote, source}]}], do_not_carry: [{politician_id, name, reason}]}`. Season 3 research
@@ -158,11 +159,8 @@ A clarifying rewording keeps the seats with no re-audit; say so in `README.md`.
   `{{OPEN_PIN_ID}}` ≠ `{{REV_PREV_ID}}`; fill `{{OPEN_PIN_ID}}` from the facts query's `pin` row, never by copying the
   control. Found on gun-policy (CA_0338, 2026-10-30: Season 2 pins revision 2, the control is revision 3); on that
   date 13 topics were in this state.
-- **Season question counts in the gate must be re-read** before the dry run and before applying (step 5).
 - **Approve, never publish.** Publishing would make the revision current in the open season. Opening the draft
   season publishes its pins.
 - **No `--season draft` research on the topic before the apply.** Rows written earlier pin the control revision in
   the draft season, and the precondition refuses to re-pin.
-- **An open revision blocks the propose.** Resolve any `draft` or `approved` revision on the topic first.
-- **Material rewording of seated chairs** needs the seated-row count in the rationale and a re-audit of what carries
-  forward (step 9; CLAUDE.md "Rewording a chair that already holds seated politicians").
+- **Material rewording of seated chairs** needs the seated-row count in the rationale and step 9's re-audit.
