@@ -4145,6 +4145,28 @@ def next_step_self_test_passes(t):
     assert r.returncode == 0 and 'all checks pass' in r.stdout, r.stdout + r.stderr
 
 @check
+def switch_reads_only_an_active_ruling_as_on(t):
+    """The draft-writes switch (process.draft-writes-free): only `status: active` is on; any other status or a missing
+    file is off and says why. Both readers (_switch.py, draftWritesSwitch.ts) honour STAGE5_SWITCH_FILE."""
+    sys.path.insert(0, TOOLS)
+    import _switch
+    os.makedirs(t, exist_ok=True)
+    def ruling(status):
+        p = f'{t}/{status}.md'; open(p, 'w').write(f'---\nid: process.draft-writes-free\nstatus: {status}\n---\n- body\n'); return p
+    old = os.environ.get('STAGE5_SWITCH_FILE')
+    try:
+        os.environ['STAGE5_SWITCH_FILE'] = ruling('active')
+        ok, why = _switch.draft_writes_free(); assert ok, why
+        os.environ['STAGE5_SWITCH_FILE'] = ruling('replaced')
+        ok, why = _switch.draft_writes_free(); assert not ok and 'replaced' in why, (ok, why)
+        os.environ['STAGE5_SWITCH_FILE'] = f'{t}/nope.md'
+        ok, why = _switch.draft_writes_free(); assert not ok and 'missing' in why, (ok, why)
+    finally:
+        if old is None: os.environ.pop('STAGE5_SWITCH_FILE', None)
+        else: os.environ['STAGE5_SWITCH_FILE'] = old
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)

@@ -133,6 +133,14 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - Most L6 fixes can be clarifying this way. L2, L3 and L4 (degree word to anchor), L8 (true defects) and L9 changes usually move a seat, so they are substantive.
 - **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings" (2026-10-08), "Widening rule"; it refines the 2026-08-28 rewording rule.
 - **Scope:** every revision that rewords a rung.
+### Draft-season rows are written and approved without a per-batch yes
+- **Ruling:** Skills may write and approve draft-season rows without a per-batch yes when the matching check set
+  holds. The open season, migrations and merges are unchanged: each still needs its own yes.
+- **Off switch:** Any status other than `active` (for example `replaced` or `refused`) turns every automatic write
+  off at once. The write tools read this file's status before each automatic write.
+- **Date and source:** 2026-12-11, Chris Andrews (`docs/superpowers/specs/2026-12-12-stance-skills-running-without-chris-design.md`
+  §2, §5.3; the project 1 design §1).
+- **Scope:** every topic.
 ## Stage 5 rulings
 
 ### A vote on the record carries a joint seat
