@@ -16,7 +16,10 @@ The ruled table is in `docs/superpowers/specs/2026-10-07-season3-ladder-evaluati
 Andrews, 2026-10-08). Quote it, not the design spec's proposal (`2026-10-07-season3-design.md` §2), where they differ.
 Two differences that have misled runners: **L10 is five rungs always in Season 3, with no fewer-rung exception**
 (a topic that cannot reach five kinds of act on one axis is re-axed or retired), and **E1 needs no second source**:
-a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second source; not adopted).
+a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second source; not adopted). E1 is under
+"Coding rulings".
+
+<!-- entries: ladder-rulebook -->
 
 ## Coding rulings
 

@@ -3,6 +3,11 @@
 
 Generated from `rulings/`. A ruling here is applied, not re-argued.
 
+### E1 — sponsorship alone (coding.e1-sponsorship-alone)
+- **Ruling (no tightening):** a co-sponsorship on a bill can seat a chair by itself, as before; no second source is needed. Research should still look for more sources, above all the person's own words: a second independent source gives the `corroborated` tier. The rest of E1 (prime author, as filed, the Yea cohort pass, the guards) is in the codebook. The sponsorship guards still apply: a near-unanimous or multi-subject bill does not seat on a sponsorship.
+- ⚠ The design spec (§3.1) proposed a second source; it was not adopted, and that difference has misled runners.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Evidence rules, seatability test, pilots and the open" (ruled 2026-10-08), ruling §3.1 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every topic and level.
 ### Research inline, one politician per run (research-stances.inline-one-per-run)
 **Research inline, one politician per run** (ruling 2026-08-24, reaffirmed 2026-09-23). Never
 dispatch a sub-agent for research, for the 4a(ii) judgment pass, or for the 4e audit judgment.
