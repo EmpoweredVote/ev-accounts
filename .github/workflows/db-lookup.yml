@@ -124,11 +124,13 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
           HEAD_SHA: ${{ steps.pr.outputs.head_sha }}
         run: |
+          # GitHub runs this as `bash -e`, so a bare `node ...; status=$?` never reaches the status line when node
+          # exits non-zero, and nothing after it runs. `|| status=$?` keeps the step alive to write the summary.
           set -uo pipefail
           mapfile -t files < "$RUNNER_TEMP/lookup-files.txt"
+          status=0
           node scripts/run-lookup.mjs --root "$RUNNER_TEMP/lookups" --pr "$PR" --head "$HEAD_SHA" --run-url "$RUN_URL" \
-            --out "$RUNNER_TEMP/comment.md" --summary "$RUNNER_TEMP/summary.md" "${files[@]}"
-          status=$?
+            --out "$RUNNER_TEMP/comment.md" --summary "$RUNNER_TEMP/summary.md" "${files[@]}" || status=$?
           [ -f "$RUNNER_TEMP/summary.md" ] && cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
           exit $status
 

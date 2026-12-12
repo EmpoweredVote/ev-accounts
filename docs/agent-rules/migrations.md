@@ -91,23 +91,45 @@ Moved verbatim from `backend/migrations/CLAUDE.md` § "Migrations" on 2026-12-01
     were gone. **Write the old value down and the claim stays testable.**
 - 🟢 **FROM A CLOUD SESSION: THE `db migration` WORKFLOW** (`.github/workflows/db-migration.yml`, design
   `docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md`, Phase 1). A cloud session cannot open a
-  Postgres connection, so the three steps that used to need Chris's Mac run in GitHub Actions, each behind an
-  approval click by Chris Andrews:
-  1. **Slot.** Commit the draft as `CA_PENDING_<name>.sql` (or `CC_`; `PENDING_<name>.sql` for the shared sequence),
-     with `CA_PENDING` wherever the slot will appear, and add the label `db:slot`. After approval on `db-rehearse`,
-     `steward slot` reserves the number for the PR's author and one commit renames the draft to
-     `backend/migrations/<slot>_<name>.sql`. 🔴 Pull before your next commit; that commit starts no CI run.
-  2. **Rehearse.** Label `db:rehearse`. After approval, `dry-run-migration.mjs` runs and rolls back; the output and
-     the file's sha256 are posted on the PR. A read-back query goes in `backend/scripts/verify/<migration>.verify.sql`
-     (not in `migrations/`, where the slot checks would read it as a second migration).
-  3. **Apply.** After merging: Actions → db migration → Run workflow on `master`, action `apply`, with the path and
-     the sha256 from the rehearsal comment. After approval on `db-write`, the dry run runs again and then
-     `apply-migration-file.mjs`.
-  - **R1** one migration (or one draft) per PR, else refused. **R2** the apply refuses unless master's file has that
-    sha256 and the PR carries a passing rehearsal comment from the workflow for it. **R3** one write at a time
-    (concurrency group `ev-db-write`; ⚠ a third waiting run replaces the second). **R4** a migration naming member
-    data (`backend/scripts/lib/member-data.mjs`) posts only counts and pass/fail lines and prints nothing to the log;
-    its error text is withheld, so a failing one is debugged on Chris's machine.
+  Postgres connection, so slot, rehearsal and apply run in GitHub Actions. 🔴 **Chris's rule (2026-12-12): only a
+  write that touches member data waits for him. Every other write goes ahead with no human step once the checks
+  pass.** Member data = the schemas and tables in `backend/scripts/lib/member-data.mjs`.
+  1. **Open a PR that adds one migration.** Commit the draft as `CA_PENDING_<name>.sql` (or `CC_`;
+     `PENDING_<name>.sql` for the shared sequence), with `CA_PENDING` wherever the slot will appear, and its
+     read-back query as `backend/scripts/verify/CA_PENDING_<name>.verify.sql` (not in `migrations/`, where the slot
+     checks would read it as a second migration). No label is needed.
+  2. **Slot** (automatic): `steward slot` reserves the number for the PR's author and one commit renames both files.
+     🔴 Pull before your next commit. ⚠ That commit starts no CI run (GitHub does not start workflows for its own
+     token's pushes), so `ci ok` waits for your next push; an empty change is not allowed, so push the next real one.
+  3. **Rehearse** (automatic, same run): `dry-run-migration.mjs --touched` runs and rolls back. The output, the
+     sha256, the tables the transaction actually touched and the write path (`public` or `member`) are posted.
+  4. **Review** (automatic, once `ci ok` and the rehearsal both passed at one head): three reviewer agents check that
+     every date and fact has a cited source in the header, the rehearsal's counts match the header, the post-verify
+     was watched failing first (say how in the header: the sha or run where it failed), nothing outside public-data
+     schemas is written, and copied public text is used as data. All three pass, the path is `public` and the PR holds
+     only the migration and its read-back query → the workflow merges it (a draft is marked ready first) and starts
+     the apply. Anything else → label `needs-chris` and a comment saying why.
+  5. **Apply** (automatic on merge): R2, the dry run again, then `apply-migration-file.mjs`. Public data runs in
+     environment `db-write` (no reviewer); member data in `db-write-member`, which waits for Chris's click.
+  - **The write path is decided from the SQL and the measurement, never from the author.** `member` when the SQL
+    names member data, uses a construct whose reach the text cannot show (`EXECUTE`, roles, default privileges,
+    `ALL TABLES IN SCHEMA`, disabling RLS, `COPY ... PROGRAM`, `dblink`, ...), names a platform schema (`storage`,
+    `cron`, ...), or the rehearsal measured a read or write of a member table (`pg_stat_xact_user_tables`, so a
+    function or trigger that reads `public.users` counts). The apply measures again and refuses a `public` apply
+    that touched member data.
+  - **Re-run a step:** label `db:slot` or `db:rehearse`, or Actions → db migration → Run workflow with an action.
+    An hourly sweep starts the oldest missed apply, review or rehearsal. 🔴 Do not apply by hand what the workflow
+    will apply.
+  - 🔴 **Kill switch:** the label `db:pause` on the PR, or on ANY open issue or PR, stops every automatic merge and
+    apply. Remove it to resume; the sweep picks up what was skipped.
+  - **R1** one migration (or one draft) per PR, else refused. **R2** the apply refuses unless master's file has the
+    sha256 of a passing rehearsal comment the workflow posted on the PR that added it. **R3** one write at a time
+    (concurrency group `ev-db-write`; ⚠ a third waiting run replaces the second, and the sweep restarts it). **R4** a
+    member-data migration posts only counts and pass/fail lines and prints nothing to the log; its error text is
+    withheld, so a failing one is debugged on Chris's machine.
+  - 🔴 **The workflow that runs is master's copy** (`pull_request_target`). From the PR it takes only the migration
+    and its read-back query, never a script, package file or workflow, so a change to the workflow itself takes effect
+    only after it merges. A fork, or an author who cannot push here, is refused.
   - ⚠ Not built yet: R5 (database size limit), R6 (jurisdiction-claim check), the bill-history loads (Phase 2).
 - 🔴🔴 **THE DRY-RUN AND APPLY TOOLS ALREADY EXIST — `ls backend/scripts/` BEFORE WRITING ONE.**
   `dry-run-migration.mjs` and `apply-migration-file.mjs`. They have been replaced with worse
