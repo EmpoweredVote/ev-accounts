@@ -1538,6 +1538,30 @@ def bill_readers_calibrate_takes_the_rung_count_from_the_profile(t):
 
 
 @check
+def bill_readers_prompts_drop_rulings_lines_that_name_the_bill(t):
+    """Fix round 2 (found in calibration): the unit's rulings sections can name the bill being read with an answer
+    ("CA-SB-915-2022 ... direction only"). Every rulings line naming that bill (its row key, or "HB 1" / "HB-1" /
+    "HB1" / "H.B. 1" / "H 1" as the sheets write it), with the bullet's continuation lines, is dropped from that bill's prompt;
+    a line naming another bill (HB 10, HB-2) stays; the guard refuses a prompt still naming the bill outside its own
+    header and text."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    lines = ['- XX-HB-1-2025 reads as direction only (runner, 2026-11-20): KEY-SENTINEL.',
+             '- Earlier answers on XX-SB-9-2024, XX-HB-1-2025 and others: LIST-SENTINEL',
+             '  continued: CONTINUATION-SENTINEL, the answer was no rung.',
+             '- HB 1 (2025): SPACE-SENTINEL.', '- HB-1: DASH-SENTINEL.', '- See HB1: NOSPACE-SENTINEL.', '- H.B. 1: DOTS-SENTINEL.', '- H 1 (no B): BLESS-SENTINEL.',
+             '- HB 10 is a different bill: TEN-KEEP.', '- XX-HB-2-2025 reads as rung 3: TWO-KEEP.']
+    open(f'{S5}/coder-rulings.md', 'a').write('\n## Xland notes again {state:xx}\n\n' + '\n'.join(lines) + '\n')
+    D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    one, two = open(f'{D}/XX-HB-1-2025/reader-1.md').read(), open(f'{D}/XX-HB-2-2025/reader-1.md').read()
+    for bad in ('KEY-SENTINEL', 'LIST-SENTINEL', 'CONTINUATION-SENTINEL', 'SPACE-SENTINEL', 'DASH-SENTINEL', 'NOSPACE-SENTINEL', 'DOTS-SENTINEL', 'BLESS-SENTINEL'):
+        assert bad not in one, bad
+        assert bad in two, ('a line about another bill stays in that bill\'s prompt', bad)
+    for keep in ('TEN-KEEP', 'TWO-KEEP', '[g.fees]'): assert keep in one, keep
+    assert 'TWO-KEEP' not in two, 'the second bill loses its own line too'
+    head = one.index('## The bill'); assert 'XX-HB-1-2025' not in one[:head] and not re.search(r'HB[ -]?1(?!\d)', one[:head]), 'the id stays only in the bill section'
+
+
+@check
 def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
     """Maine 2026-11-20 (runner: "Both, with the flag"): a Yea to accept a Majority Ought Not to Pass report is a vote
     against the bill. The finding keeps its literal act and carries `against_bill`; the bill table counts it as a No,
