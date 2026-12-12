@@ -11,8 +11,9 @@ You take one local body from a working reader to a live weekly import. Scouting 
 
 **Status: draft (2026-12-12), written from one real run: Monroe County Council, IN (`county:18105`), PRs #2149
 (reader), #2159 (term dates, CA_0708), #2169 (duplicates, CA_0715 to CA_0717) and #2195 (OCR of scans). Second body,
-through step 5 only: the MCCSC Board of School Trustees, IN (BoardDocs reader, PR #2220), the first body that is not
-a council; its lessons are in steps 1, 5 and 6, Known gaps and the traps table. Expect the learning step at the end
+through step 5 and a drafted step 2: the MCCSC Board of School Trustees, IN (BoardDocs reader and its term-date
+migration, PR #2220), the first body that is not a council; its lessons are in steps 1, 2, 5 and 6, Known gaps and
+the traps table. Expect the learning step at the end
 to change it.**
 
 ## Who can do which step
@@ -54,20 +55,46 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
      API both refuse such a row. Monroe's first guess (one chamber per seat, position "County Council") was wrong in
      both parts.
    - **Before writing the query, read every migration that names the body** (`grep -ril "<body>" backend/migrations`),
-     newest last. The seats may not be where a council's are. MCCSC: the 7 seats share one district but each has its
-     own chamber (the job's `loadCouncilTerms` and the API's council record both read ONE chamber slug, so neither
-     can read the board until the seats share a chamber or both read seats another way: Chris's call); a later
-     migration (CA_0286) merged two office schemes; and migration 264 renamed the departed member's politician row
-     ("Brandon Shurr") to his successor's name, so the successor's id is the predecessor's row. For such a body,
-     query office-rooted by district (`o.district_id = '<id>'`) as well as by chamber, and print every chamber slug
-     and position name found.
+     newest last. The seats may not be where a council's are. MCCSC: CA_0127 put each seat in its own chamber,
+     CA_0286 moved all seven onto one district and one chamber, and migration 264 renamed the departed member's
+     politician row ("Brandon Shurr") to his successor's name, so the successor's id is the predecessor's row. For
+     such a body, query office-rooted by district (`o.district_id = '<id>'`) as well as by chamber, and print every
+     chamber slug and position name found.
+   - 🔴 **A migration's own `STATUS` line can be stale. Production decides what was applied, not the header.**
+     CA_0286's header says "DRAFT, NOT APPLIED"; Chris's lookup (2026-12-12) showed it applied, and with it the
+     one-chamber layout that settled the question the cloud run had sent to Chris as a decision. Reading the
+     migrations tells you what to ask; it does not answer it. From the cloud, write the lookup query, ask Chris to
+     run it, and plan nothing on a migration's status until the result is in (no `DATABASE_URL` in the cloud).
+   - 🔴 **Print `normalized_position_name` for every seat, and check that it is the same on all of them.** The term
+     loader and the API filter on (`chamberSlug`, `seatPositionName`) with `=`, so a seat whose position name is
+     NULL or `''` is dropped and its member gets no votes, with no error. MCCSC: "Local School Board" on four seats,
+     empty on three. Set the missing ones in the term-date migration (step 2), recording the old value, and have
+     its post-verify run the loader's own query (MCCSC's V5).
    - **A body that is not a council:** also record how its seats are elected (by district, at large, or residency
      districts elected at large; `backend/src/CLAUDE.md` on districts in a seat's title).
 2. **Term dates (cloud researches, Mac applies).** The job's term loader skips a term with a NULL `term_start`, so
    an undated member gets no votes and nothing errors. For each seated member, find the start of their **tenure** in
    the seat (ADR 0002), from the body's own record first (minutes of the swearing-in, a caucus result), else
-   statute plus an election result, else news (Chris's ruling, 2026-12-10). Write one migration (CA_0708 is the
-   model): the old values in its header, the source per row, `start_precision`, the incumbency guard template, a
+   statute plus an election result, else news (Chris's ruling, 2026-12-10).
+   - A re-elected member's tenure starts at their FIRST oath, not the latest one: one `office_terms` row per tenure.
+     Read back through the body's January organizational meetings until each member's first oath appears (MCCSC:
+     2021 to 2025). An appointee's tenure starts at the oath, not the vote that appointed them; minutes usually
+     give both.
+   - Minutes name a seat's district for appointments and vacancies, rarely for an election. Where a member's
+     earlier term names no district, do not write it on the current seat: start at the first term the record ties
+     to the seat, and say so in the source (MCCSC: Shurr's 2019-2022 term).
+   - A departure date may not be in the minutes (MCCSC: the last meeting a member attended and the first meeting
+     that calls the seat vacant are 13 days apart). Write the last day the record proves, say in the header that it
+     is not the departure date, and never take a date from a search-engine summary.
+   - No vacancy row for a gap whose first day is unknown.
+   - **No `DATABASE_URL`, no slot:** the cloud cannot reach the allocator. Write the file outside
+     `backend/migrations/` as `CA_PENDING_<name>.sql` next to the body's `SCOUT.md`, with `CA_PENDING` in every
+     source string, and give Chris the `steward slot` command and the rename in the PR. Never number it by hand.
+   - The cloud can still watch every gate fail: a scratch Postgres (`/usr/lib/postgresql/16/bin`, run as the
+     `postgres` user under `/tmp`) with a minimal copy of the tables the file touches and a `run.sh` of one-change
+     tampers (MCCSC: `backend/data/local-record/mccsc-in/migration-controls/`). It is not production: the Mac dry run
+     is still the test.
+   Write one migration (CA_0708 is the model): the old values in its header, the source per row, `start_precision`, the incumbency guard template, a
    post-verify gate. Dry-run with `backend/scripts/dry-run-migration.mjs`, watch each gate fail under a one-change
    tamper, then apply with `apply-migration-file.mjs` after Chris's yes. Copy the dates into `names.json` for the
    stand-in run.
@@ -140,9 +167,14 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
   (`sqlStore.ts`, `recordingStore.ts`), reports in its shape and uses its summary (`summary.ts`, whose `kind` still
   reads `monroe-county-run-summary`). It imports them from `monroeCounty/` rather than copying them; moving them to a
   shared folder is a rename-only PR of its own.
-- **The seat keys assume one chamber.** `loadCouncilTerms` (job) and the API's council record read seats by one
-  `chamberSlug` plus `seatPositionName`. A body whose seats sit in several chambers (MCCSC: one per seat) cannot go
-  live until the data or both readers change.
+- **The seat keys assume one chamber and one position name.** `loadCouncilTerms` (job) and the API's council record
+  read seats by one `chamberSlug` plus one `seatPositionName`. A body whose seats sit in several chambers, or carry
+  different position names, cannot go live until the data or both readers change. (MCCSC looked like the first case
+  from the migrations; production showed one chamber, and three seats with no position name, fixed in data.)
+- **The summary carries no politician ids.** `expected-summary.json` counts votes per meeting, so a member mapped to
+  the wrong id, or every member still on a stand-in id, compares as "no differences". Check ids separately: count
+  the votes per `politicianId` in the stand-in run's `--out` file (MCCSC: six members 163 each, Jester 132, Shurr 24,
+  and 7 roll calls with neither while District 7 was empty).
 - **The summary and the recording store key meetings by date.** Two meetings on one day (a work session and a
   special meeting) would both be read, but the summary comparison keeps one.
 
@@ -179,4 +211,7 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | A stand-in run on a cache measures the cache | every body | `--cache` reuses OCR by file and engine, and BoardDocs downloads by request. Commit only a summary from a run without it |
 | An older migration renamed a departed member's politician row to the successor | MCCSC IN (264: Shurr → Jester) | The successor's id is the predecessor's row and may carry his old terms. Never map the predecessor's printed name to it; give him his own row or leave his votes refused |
 | Every term of the body has a NULL `term_start` | MCCSC IN (CA_0136, CA_0286) | No vote is placed and nothing errors. Step 2 applies to every member, not to newcomers only |
-| A body's seats each sit in their own chamber | MCCSC IN | See Known gaps. Print every chamber slug in step 1 |
+| A migration header says "DRAFT, NOT APPLIED" and it was applied | MCCSC IN (CA_0286) | The cloud run planned a loader change around the header. Ask Chris for the production lookup before planning around any migration's status (step 1) |
+| Some seats have no `normalized_position_name` | MCCSC IN (D1, D3, D7) | The loader drops them with no error. Print it per seat; set it in the term-date migration; post-verify with the loader's own query |
+| The stand-in summary matched, with every member on the wrong id | MCCSC IN | The summary has no ids. Count votes per id in the `--out` file (Known gaps) |
+| The allocator needs `DATABASE_URL`, which the cloud lacks | MCCSC IN | Write `CA_PENDING_<name>.sql` outside `migrations/`; Chris takes the slot and renames it (step 2) |

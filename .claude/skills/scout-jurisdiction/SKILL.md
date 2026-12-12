@@ -83,10 +83,12 @@ council). Expect the learning step at the end to change it.**
 6. **Compare with what we store.** Treasury: does `treasury.municipalities` have this body, which years, and do its
    categories carry the same fund and account codes? Read small tables only; follow the big-table rules in
    CLAUDE.md. **Seats:** without a database, `grep -ril "<body name>" backend/migrations` and read every migration
-   that names the body, newest last. For MCCSC this found what no download shows: each seat in its own chamber
-   (the job and the API read one chamber), every term with no start date, two office schemes merged by a later
-   migration, and an older migration that RENAMED a departed member's politician row to his successor's name.
-   Record each in § 1 and as an open question; the onboard skill's member lookup confirms them on production.
+   that names the body, newest last. For MCCSC this found what no download shows: every term with no start date,
+   two office schemes merged by a later migration, and an older migration that RENAMED a departed member's
+   politician row to his successor's name. It also got one thing wrong: the merging migration's header said "DRAFT,
+   NOT APPLIED", so the scout reported one chamber per seat, and production had it applied (one chamber). 🔴 A
+   migration's status line is a claim, not a measurement. Record each finding in § 1 as "from the migrations, not
+   measured" and as an open question; the onboard skill's member lookup on production decides.
 7. **Write `SCOUT.md`** in the order above.
 
 ## Known publishers
@@ -132,7 +134,7 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | A scope prefix topic tagging does not know was tagged as a state legislature, silently | every non-council body | Fixed 2026-12-12: `recordTopics/jurisdiction.ts` now throws on an unknown key. Use the district's `ocd_id` (step 1) |
 | Two records of one vote disagree | MCCSC IN | The agenda's motion block and the minutes named different abstainers (2026-07-28) and a vote only the agenda has (2025-03-25). When a body publishes votes twice, the reader checks one against the other and refuses a disagreement; record which document is the record |
 | An older migration renamed a departed member's politician row to the successor | MCCSC IN (migration 264: Shurr → Jester) | The successor's id is the predecessor's row. Never map the predecessor's printed name to it; his votes stay refused until he has his own row |
-| A body's seats each sit in their own chamber | MCCSC IN | The job's term loader and the API's council record read one chamber slug. Found in the migrations (step 6); a decision for Chris before go-live |
+| A migration's header says "DRAFT, NOT APPLIED", and production has it applied | MCCSC IN (CA_0286) | The scout reported one chamber per seat from an older migration; production had one chamber. Report what the migrations say as unmeasured, and let the production lookup decide (onboard step 1) |
 | A district's news "meeting summaries" read like minutes but carry no member votes | MCCSC IN | The 2026-11-17 post says only "unanimous" of an earlier vote. Use the minutes |
 | SharePoint share link shows a sign-in page to a client without cookies | Monroe County IN | The script keeps a cookie jar and refuses a sign-in page; a sign-in page is not proof the file is private |
 | A "SIGNED" label does not mean a scan, and an unsigned copy can be a scan | Monroe County IN | The three 2025 SIGNED copies read were digital; 9 of the 14 unsigned 2026 council minutes checked were scans. Test each file's text layer; prefer the unsigned copy only when both exist and both have text |

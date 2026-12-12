@@ -21,17 +21,27 @@ Monroe County Community School Corporation (MCCSC), Board of School Trustees, Bl
   District 1" … "District 7" in our offices; the board page links "Board Residential Districts"). Who votes for each
   seat (the district or the whole corporation) is not settled: `CA_0286` records sources that disagree and a
   2026-09-24 ruling to put every seat on the whole-corporation district.
-- **How our database holds the seats** (from the migrations, not measured; `CA_0286`'s header says DRAFT, NOT
-  APPLIED, so the Mac lookup must confirm what is live):
-  - the 7 offices sit on one district (`9bdc2b0f-6e27-4480-854b-be820d99013a`), but **each office has its own
-    chamber**, one per residence district (`CA_0127`: "MCCSC offices attach the existing per-district MCCSC
-    chambers"). The job's term loader and the API's council record both read seats by ONE chamber slug, so neither
-    can read this board as it stands. That is a decision for Chris (PR description), not a reader change;
-  - every term was written with `term_start` NULL / `start_precision 'unknown'` (`CA_0136`, `CA_0286`). The job's
-    term loader skips a NULL `term_start`, so it would seat no one;
+- **How our database holds the seats** (Chris's read-only production lookup, 2026-12-12, PR #2220). The migrations
+  read in the cloud gave the wrong picture: `CA_0127` put each seat in its own chamber, and `CA_0286` (which moves
+  them) says "DRAFT, NOT APPLIED" in its header, but it **was applied**:
+  - all 7 offices sit on district `9bdc2b0f-6e27-4480-854b-be820d99013a` (geo_id 1800630, `ocd_id` = the scope key)
+    in **one chamber**, slug `monroe-county-community-school-corporation`. The per-seat districts hold no office;
+  - `normalized_position_name` is "Local School Board" on D2, D4, D5, D6 and **empty on D1, D3, D7**, so the term
+    loader's (chamber, position) filter dropped three seats until the term migration sets them;
+  - every term has `term_start` NULL / `start_precision 'unknown'` (`CA_0136`, `CA_0286`), so the loader seated no
+    one. `CA_PENDING_mccsc_board_term_dates.sql` (this folder; slot to be taken on the Mac) dates all seven from the
+    minutes' oath records;
   - **migration 264 renamed the politician row "Brandon Shurr" to "Aja Jester"** (`UPDATE … SET full_name = 'Aja
     Jester' WHERE full_name = 'Brandon Shurr'`, external_id 437675 kept). Jester's row is Shurr's old row, and Shurr
-    has none. His 2025 votes must not be placed on it; until he has his own row, they are refused (unknown name).
+    had none; the term migration creates his row (`e78cc39a-…`) and his District 7 term;
+  - no namesakes: the only other rows with these surnames are different people (Elizabeth A. Grimes, Cole Jester,
+    Sammy Wyatt, Scott A. Wyatt).
+- **Tenure starts, from the minutes' oath records** (sources quoted in the migration header): Hennessey D2 2021-01-05;
+  Cooperman D5 2021-04-27 (court appointment to Klein's vacancy); Grimes D6 2022-01-25 (board appointment
+  2022-01-20, Gides' vacancy); Wyatt D1 and Pirani D3 2023-01-01; Iruoje D4 2025-01-07; Jester D7 2025-04-22 (board
+  appointment 2025-04-10). Shurr: oath 2019-01-08 for 2019-2022 (district not named) and 2023-01-03 for the term he
+  resigned from; last present 2025-03-12; the seat is vacant on 2025-03-25. **His resignation date is not in the
+  minutes.**
 - **Members on 2026-10-27** (minutes): Erin Cooperman (President), Ross Grimes (Vice President), Ashley Pirani,
   Tiana Iruoje, April Hennessey, Aja Jester, Erin Wyatt. In 2025: Brandon Shurr (District 7) until he resigned in
   March 2025; Aja Jester was chosen for District 7 at the 2025-04-10 special meeting and took the oath on 2025-04-22
@@ -184,7 +194,8 @@ agrees. `expected-summary.json` is that run. What the checks refused or reported
    (`boardDocs/fetch.ts`, the same set as Monroe County's SharePoint fetch); Node's fetch got through on 2026-12-12.
 3. How far back should the job read? The reader reads from `fromDate` in `cities.json`, set to 2025-01-01 (the
    2025-01-07 oath of office; every member since then is in `names.json`). Older minutes go back to 2011.
-4. The seats: one chamber per seat, and every term with no start date (section 1). The job cannot read this board
-   until either the seven seats share one chamber or the term loader and the API read seats another way.
-5. Shurr: create his own politician row (and a dated term ending in March 2025), or leave his three 2025 meetings
-   refused.
+4. ~~The seats: one chamber per seat.~~ Settled by the production lookup: one chamber; three seats lacked a position
+   name, set by the term migration.
+5. ~~Shurr's row.~~ Chris chose to create it (the term migration). Open: his resignation date. The minutes bound it
+   to 2025-03-12 .. 2025-03-24; news reports (www.ipm.org, bsquarebulletin.com, www.idsnews.com, not reachable from
+   the cloud session) would settle it. The migration writes 2025-03-12 and says so.
