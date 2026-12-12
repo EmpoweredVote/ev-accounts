@@ -1,4 +1,4 @@
--- CA_PENDING — MCCSC Board of School Trustees (Monroe County Community School Corporation, IN): a sourced start date
+-- CA_0737 — MCCSC Board of School Trustees (Monroe County Community School Corporation, IN): a sourced start date
 -- for each of the seven current terms, Brandon Shurr's own politician row and his District 7 term, and the position
 -- name on the three seats that lack it.
 --
@@ -6,7 +6,7 @@
 --   allocator was unreachable ("steward slot: DATABASE_URL is not set"), so this file is NOT in backend/migrations/ and
 --   carries no number: counting one by hand is the bug the allocator exists to stop. Before the dry run:
 --     npm run steward --prefix backend -- slot CA --purpose "MCCSC board: sourced term dates, Shurr's District 7 term"
---   then `git mv` this file to backend/migrations/CA_NNNN_mccsc_board_term_dates.sql and replace every `CA_PENDING`
+--   then `git mv` this file to backend/migrations/CA_NNNN_mccsc_board_term_dates.sql and replace every `CA_0737`
 --   below with the slot (the source strings carry it, so a later reader can find this file from a row).
 -- STATUS: NOT APPLIED. Dry-run order: this file first, then the reader's dry run (county-dry-run.ts, PR #2220), which
 --   reads office_terms and refuses while any member has no dated term. The reader dry run therefore needs this file
@@ -114,7 +114,7 @@
 --   2025-03-25 minutes misprint "Branson").
 --
 -- WHAT THIS FILE OVERWRITES (old values; read by Chris's lookup 2026-12-12, and printed again by the dry run's
---   NOTICE "CA_PENDING old:" lines, which record what the lookup did not: the old source and how_started):
+--   NOTICE "CA_0737 old:" lines, which record what the lookup did not: the old source and how_started):
 --   * office_terms, the one term on each of the seven offices above: term_start NULL -> the date above,
 --     start_precision 'unknown' -> 'day', how_started (old value in the NOTICE) -> 'elected'/'appointed',
 --     source S -> S || ' | ' || <new source>, so the old source survives as the prefix of the new one.
@@ -131,7 +131,7 @@
 --   DELETE FROM essentials.office_terms WHERE politician_id = 'e78cc39a-23ac-42c3-b10d-384289d690f4';
 --   DELETE FROM essentials.politicians WHERE id = 'e78cc39a-23ac-42c3-b10d-384289d690f4';
 --   UPDATE essentials.office_terms SET term_start = NULL, start_precision = 'unknown', how_started = <old>,
---          source = split_part(source, ' | CA_PENDING', 1)  -- the prefix before this file's appended text
+--          source = split_part(source, ' | CA_0737', 1)  -- the prefix before this file's appended text
 --    WHERE office_id IN (<the seven offices>);
 --   UPDATE essentials.offices SET normalized_position_name = <old, NULL or ''> WHERE id IN (<D1, D3, D7>);
 --
@@ -148,19 +148,19 @@ CREATE TEMP TABLE _mccsc_plan (
 ) ON COMMIT DROP;
 INSERT INTO _mccsc_plan VALUES
   ('D1', '8a8393ca-57af-46ce-b13e-d3e936640b85', '760e1b7d-022c-4c70-b605-07b6fea2384b', 'Erin Wyatt', DATE '2023-01-01', 'elected',
-   'CA_PENDING: MCCSC board minutes 2023-01-03 (BoardDocs in/mccsc CLENJA602172, read 2026-12-12): "New elected members Ashley Pirani and Erin Wyatt were sworn-in on January 1, 2023."'),
+   'CA_0737: MCCSC board minutes 2023-01-03 (BoardDocs in/mccsc CLENJA602172, read 2026-12-12): "New elected members Ashley Pirani and Erin Wyatt were sworn-in on January 1, 2023."'),
   ('D2', 'c64405e2-814c-4ec0-8fc2-2285c5974b54', '2bf43cdc-5580-4288-ad1e-2c2bd1d40511', 'April Hennessey', DATE '2021-01-05', 'elected',
-   'CA_PENDING: MCCSC board minutes 2021-01-05 (BoardDocs in/mccsc BVAHC647C6F6, read 2026-12-12): oath administered to "Cathy Fuentes-Rohwer, Jacinda Townsend Gides, April Hennessey and Keith Klein"; re-elected, oath 2025-01-07 (DB9J8Q4BFA64). Start of continuous tenure.'),
+   'CA_0737: MCCSC board minutes 2021-01-05 (BoardDocs in/mccsc BVAHC647C6F6, read 2026-12-12): oath administered to "Cathy Fuentes-Rohwer, Jacinda Townsend Gides, April Hennessey and Keith Klein"; re-elected, oath 2025-01-07 (DB9J8Q4BFA64). Start of continuous tenure.'),
   ('D3', 'a8fb059c-7060-47f2-9268-1e9071e437f6', '556a7d23-3acb-4068-a7bc-cecf5194296c', 'Ashley Pirani', DATE '2023-01-01', 'elected',
-   'CA_PENDING: MCCSC board minutes 2023-01-03 (BoardDocs in/mccsc CLENJA602172, read 2026-12-12): "New elected members Ashley Pirani and Erin Wyatt were sworn-in on January 1, 2023."'),
+   'CA_0737: MCCSC board minutes 2023-01-03 (BoardDocs in/mccsc CLENJA602172, read 2026-12-12): "New elected members Ashley Pirani and Erin Wyatt were sworn-in on January 1, 2023."'),
   ('D4', 'ad1ec584-a73c-4b02-bebc-eef60448d86a', 'a167974b-4419-4346-acfb-606842ed963d', 'Tiana Williams Iruoje', DATE '2025-01-07', 'elected',
-   'CA_PENDING: MCCSC board minutes 2025-01-07 (BoardDocs in/mccsc DB9J8Q4BFA64, read 2026-12-12): "Attorney Kate DeWeese presented the oath of office to elected board members April Hennessey, Erin Cooperman, Ross Grimes, and Tiana Iruoje." New member.'),
+   'CA_0737: MCCSC board minutes 2025-01-07 (BoardDocs in/mccsc DB9J8Q4BFA64, read 2026-12-12): "Attorney Kate DeWeese presented the oath of office to elected board members April Hennessey, Erin Cooperman, Ross Grimes, and Tiana Iruoje." New member.'),
   ('D5', '677b48eb-5b51-4d00-b2c2-6dbf94cf34b3', 'e0714c0f-5691-4f55-99b0-8ca5f72777ab', 'Erin Cooperman', DATE '2021-04-27', 'appointed',
-   'CA_PENDING: MCCSC board minutes 2021-04-27 (BoardDocs in/mccsc, read 2026-12-12): "Mr. Tom Bunger administered the oath of office to Ms. Erin Cooperman from District 5" (court appointment to the District 5 vacancy, minutes 2021-02-23); re-elected, oath 2025-01-07. Start of continuous tenure.'),
+   'CA_0737: MCCSC board minutes 2021-04-27 (BoardDocs in/mccsc, read 2026-12-12): "Mr. Tom Bunger administered the oath of office to Ms. Erin Cooperman from District 5" (court appointment to the District 5 vacancy, minutes 2021-02-23); re-elected, oath 2025-01-07. Start of continuous tenure.'),
   ('D6', '0e6e40f2-0aab-457f-b5b7-723fa24ad3ce', 'c062b964-c7bb-4258-8b3f-462f4d5527ae', 'Ross Grimes', DATE '2022-01-25', 'appointed',
-   'CA_PENDING: MCCSC board minutes 2022-01-25 (BoardDocs in/mccsc, read 2026-12-12): "Mr. Ross Grimes was administered the oath of office … approved unanimously by the Board of School Trustees at the Special Meeting on January 20, 2022 to fill the vacancy left by the resignation of Ms. Jacinda Townsend Gides"; re-elected, oath 2025-01-07. Start of continuous tenure.'),
+   'CA_0737: MCCSC board minutes 2022-01-25 (BoardDocs in/mccsc, read 2026-12-12): "Mr. Ross Grimes was administered the oath of office … approved unanimously by the Board of School Trustees at the Special Meeting on January 20, 2022 to fill the vacancy left by the resignation of Ms. Jacinda Townsend Gides"; re-elected, oath 2025-01-07. Start of continuous tenure.'),
   ('D7', 'd3e11729-0df8-424a-a777-d4bf655a0e84', 'b3799cb0-d361-4405-b82e-59031c5ffe73', 'Aja Jester', DATE '2025-04-22', 'appointed',
-   'CA_PENDING: MCCSC board minutes 2025-04-10 (BoardDocs in/mccsc DFDKAT50F9D6, read 2026-12-12): "Ms. Aja Jester was recommended to fill the vacancy in District 7", motion carried, "The oath of office will take place at the April 22, 2025 meeting"; minutes 2025-04-22 (DF5N7S5E6E48) list her present.');
+   'CA_0737: MCCSC board minutes 2025-04-10 (BoardDocs in/mccsc DFDKAT50F9D6, read 2026-12-12): "Ms. Aja Jester was recommended to fill the vacancy in District 7", motion carried, "The oath of office will take place at the April 22, 2025 meeting"; minutes 2025-04-22 (DF5N7S5E6E48) list her present.');
 
 CREATE TEMP TABLE _mccsc_k ON COMMIT DROP AS SELECT
   '9bdc2b0f-6e27-4480-854b-be820d99013a'::uuid AS district,
@@ -170,7 +170,7 @@ CREATE TEMP TABLE _mccsc_k ON COMMIT DROP AS SELECT
   'e78cc39a-23ac-42c3-b10d-384289d690f4'::uuid AS shurr,
   DATE '2023-01-03' AS shurr_start,
   DATE '2025-03-18' AS shurr_end,
-  'CA_PENDING: MCCSC board minutes (BoardDocs in/mccsc, read 2026-12-12). Start: 2023-01-03 (CLENJA602172) "Attorney Jim Whitlatch administered the Oath of Office to Brandon Shurr" (re-elected 2022; his 2019-2022 term is not written: no minutes read name its district). End: 2025-03-18, the day before 2025-03-19, the date the board counted the District 7 vacancy from (board president April Hennessey to The B Square Bulletin, 2025-03-26: Shurr wrote on March 13 of his intent to resign; "MCCSC received the official notice that was filed with county clerk Nicole Browne on March 19, beginning the 30-day clock"; WFIU/WTIU 2025-03-26 likewise). A resignation takes effect when filed with the circuit court clerk (IC 5-8-4-4, IC 5-8-3.5-1(a)(4); Indiana Election Division 2023 Vacancies Brochure); the filing day itself is not published. Minutes: present 2025-03-12 (DE9TFG76ED90), seat vacant 2025-03-25 (DE9TD576D036).'::text AS shurr_src;
+  'CA_0737: MCCSC board minutes (BoardDocs in/mccsc, read 2026-12-12). Start: 2023-01-03 (CLENJA602172) "Attorney Jim Whitlatch administered the Oath of Office to Brandon Shurr" (re-elected 2022; his 2019-2022 term is not written: no minutes read name its district). End: 2025-03-18, the day before 2025-03-19, the date the board counted the District 7 vacancy from (board president April Hennessey to The B Square Bulletin, 2025-03-26: Shurr wrote on March 13 of his intent to resign; "MCCSC received the official notice that was filed with county clerk Nicole Browne on March 19, beginning the 30-day clock"; WFIU/WTIU 2025-03-26 likewise). A resignation takes effect when filed with the circuit court clerk (IC 5-8-4-4, IC 5-8-3.5-1(a)(4); Indiana Election Division 2023 Vacancies Brochure); the filing day itself is not published. Minutes: present 2025-03-12 (DE9TFG76ED90), seat vacant 2025-03-25 (DE9TD576D036).'::text AS shurr_src;
 
 CREATE TEMP TABLE _mccsc_drift ON COMMIT DROP AS
 SELECT count(*) total, count(*) FILTER (WHERE o.is_vacant) flagged, count(*) FILTER (WHERE NOT o.is_vacant) unflagged
@@ -188,7 +188,7 @@ BEGIN
     JOIN essentials.chambers c ON c.id = o.chamber_id
    WHERE o.district_id = k.district AND c.slug = k.chamber_slug;
   IF n <> 7 OR (SELECT count(*) FROM essentials.offices WHERE district_id = k.district) <> 7 THEN
-    RAISE EXCEPTION 'CA_PENDING P1: % of the 7 pinned offices are on district % in chamber %, or the district holds other offices',
+    RAISE EXCEPTION 'CA_0737 P1: % of the 7 pinned offices are on district % in chamber %, or the district holds other offices',
       n, k.district, k.chamber_slug;
   END IF;
 
@@ -197,31 +197,31 @@ BEGIN
     JOIN essentials.office_terms t ON t.office_id = a.office_id
    WHERE t.politician_id = a.pid AND t.term_start IS NULL AND t.start_precision = 'unknown' AND t.term_end IS NULL;
   IF n <> 7 OR (SELECT count(*) FROM essentials.office_terms t JOIN _mccsc_plan a ON a.office_id = t.office_id) <> 7 THEN
-    RAISE EXCEPTION 'CA_PENDING P2: the seven offices do not each hold exactly one undated open term for the planned holder (% match)', n;
+    RAISE EXCEPTION 'CA_0737 P2: the seven offices do not each hold exactly one undated open term for the planned holder (% match)', n;
   END IF;
 
   -- P3: the planned holders carry the names the header records (Jester's row was Shurr's: assert it says Jester now).
   SELECT count(*) INTO n FROM _mccsc_plan a JOIN essentials.politicians p ON p.id = a.pid WHERE p.full_name = a.full_name;
-  IF n <> 7 THEN RAISE EXCEPTION 'CA_PENDING P3: % of 7 holders carry the expected full_name', n; END IF;
+  IF n <> 7 THEN RAISE EXCEPTION 'CA_0737 P3: % of 7 holders carry the expected full_name', n; END IF;
 
   -- P4: position names as the lookup read them: four 'Local School Board', three empty.
   SELECT count(*) INTO n FROM _mccsc_plan a JOIN essentials.offices o ON o.id = a.office_id
    WHERE (a.seat IN ('D2','D4','D5','D6') AND o.normalized_position_name = k.position)
       OR (a.seat IN ('D1','D3','D7') AND coalesce(o.normalized_position_name, '') = '');
-  IF n <> 7 THEN RAISE EXCEPTION 'CA_PENDING P4: position names are not as the header records (% of 7 match)', n; END IF;
+  IF n <> 7 THEN RAISE EXCEPTION 'CA_0737 P4: position names are not as the header records (% of 7 match)', n; END IF;
 
   -- P5: Shurr is new: uuid unused, no row with his surname.
   IF EXISTS (SELECT 1 FROM essentials.politicians WHERE id = k.shurr) THEN
-    RAISE EXCEPTION 'CA_PENDING P5: uuid % is already used', k.shurr;
+    RAISE EXCEPTION 'CA_0737 P5: uuid % is already used', k.shurr;
   END IF;
   SELECT count(*) INTO n FROM essentials.politicians p WHERE p.last_name ILIKE 'shurr' OR p.full_name ILIKE '%shurr%';
-  IF n <> 0 THEN RAISE EXCEPTION 'CA_PENDING P5: % politician row(s) already carry the name Shurr', n; END IF;
+  IF n <> 0 THEN RAISE EXCEPTION 'CA_0737 P5: % politician row(s) already carry the name Shurr', n; END IF;
 
   -- P6: print the values this file overwrites that the lookup did not record.
   FOR r IN SELECT a.seat, t.id, t.how_started, t.source, o.normalized_position_name
              FROM _mccsc_plan a JOIN essentials.office_terms t ON t.office_id = a.office_id
              JOIN essentials.offices o ON o.id = a.office_id ORDER BY a.seat LOOP
-    RAISE NOTICE 'CA_PENDING old: % term % how_started=% position=% source=%',
+    RAISE NOTICE 'CA_0737 old: % term % how_started=% position=% source=%',
       r.seat, r.id, quote_nullable(r.how_started), quote_nullable(r.normalized_position_name), quote_nullable(r.source);
   END LOOP;
 END $$;
@@ -354,26 +354,26 @@ BEGIN
   -- V1: each seat's own holder now has exactly the planned date, 'day', and the planned how_started.
   SELECT count(*) INTO n FROM _mccsc_plan a JOIN essentials.office_terms t ON t.office_id = a.office_id AND t.politician_id = a.pid
    WHERE t.term_start = a.term_start AND t.start_precision = 'day' AND t.how_started = a.how_started AND t.term_end IS NULL
-     AND t.source LIKE '% | CA_PENDING: %';
-  IF n <> 7 THEN RAISE EXCEPTION 'CA_PENDING V1: % of 7 tenures carry the planned date, precision, how_started and source', n; END IF;
+     AND t.source LIKE '% | CA_0737: %';
+  IF n <> 7 THEN RAISE EXCEPTION 'CA_0737 V1: % of 7 tenures carry the planned date, precision, how_started and source', n; END IF;
 
   -- V2: Shurr's District 7 term is closed, dated, resigned; District 7 holds exactly his and Jester's.
   SELECT count(*) INTO n FROM essentials.office_terms t
    WHERE t.office_id = k.d7 AND t.politician_id = k.shurr AND t.term_start = k.shurr_start AND t.term_end = k.shurr_end
      AND t.start_precision = 'day' AND t.how_started = 'elected' AND t.how_ended = 'resigned';
   IF n <> 1 OR (SELECT count(*) FROM essentials.office_terms WHERE office_id = k.d7) <> 2 THEN
-    RAISE EXCEPTION 'CA_PENDING V2: District 7 does not hold exactly Shurr''s closed term and Jester''s';
+    RAISE EXCEPTION 'CA_0737 V2: District 7 does not hold exactly Shurr''s closed term and Jester''s';
   END IF;
 
   -- V3: today the seven seats are held by the seven planned holders (count holders, never rows).
   SELECT count(och.politician_id) INTO n FROM _mccsc_plan a
     JOIN essentials.office_current_holder och ON och.office_id = a.office_id AND och.politician_id = a.pid;
-  IF n <> 7 THEN RAISE EXCEPTION 'CA_PENDING V3: % of 7 seats resolve to their planned holder today', n; END IF;
+  IF n <> 7 THEN RAISE EXCEPTION 'CA_0737 V3: % of 7 seats resolve to their planned holder today', n; END IF;
 
   -- V4: Shurr's row exists, named as the minutes print him, and no second Shurr appeared.
   SELECT count(*) INTO n FROM essentials.politicians WHERE id = k.shurr AND full_name = 'Brandon Shurr';
   IF n <> 1 OR (SELECT count(*) FROM essentials.politicians WHERE full_name ILIKE '%shurr%') <> 1 THEN
-    RAISE EXCEPTION 'CA_PENDING V4: Shurr''s row is missing, misnamed or duplicated';
+    RAISE EXCEPTION 'CA_0737 V4: Shurr''s row is missing, misnamed or duplicated';
   END IF;
 
   -- V5: the job's own term loader (refresh.ts loadCouncilTerms, character-identical WHERE) reads all eight terms with
@@ -389,7 +389,7 @@ BEGIN
     SELECT pid || '@' || to_char(term_start, 'YYYY-MM-DD') || '..' AS x FROM _mccsc_plan
     UNION ALL SELECT k.shurr || '@' || to_char(k.shurr_start, 'YYYY-MM-DD') || '..' || to_char(k.shurr_end, 'YYYY-MM-DD')) s;
   IF got IS DISTINCT FROM want THEN
-    RAISE EXCEPTION E'CA_PENDING V5: the term loader reads\n  %\nexpected\n  %', got, want;
+    RAISE EXCEPTION E'CA_0737 V5: the term loader reads\n  %\nexpected\n  %', got, want;
   END IF;
 
   -- V6: drift unchanged.
@@ -397,9 +397,9 @@ BEGIN
   SELECT count(*) INTO n FROM essentials.offices_missing_terms;
   IF n <> d.total
      OR (SELECT count(*) FROM essentials.offices_missing_terms m JOIN essentials.offices o ON o.id = m.office_id WHERE NOT o.is_vacant) <> d.unflagged THEN
-    RAISE EXCEPTION 'CA_PENDING V6: offices_missing_terms moved (before % / unflagged %)', d.total, d.unflagged;
+    RAISE EXCEPTION 'CA_0737 V6: offices_missing_terms moved (before % / unflagged %)', d.total, d.unflagged;
   END IF;
-  RAISE NOTICE 'CA_PENDING: 7 tenures dated, Shurr''s District 7 term written, 3 position names set; drift % / % / % unchanged',
+  RAISE NOTICE 'CA_0737: 7 tenures dated, Shurr''s District 7 term written, 3 position names set; drift % / % / % unchanged',
     d.total, d.flagged, d.unflagged;
 END $$;
 

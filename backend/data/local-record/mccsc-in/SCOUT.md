@@ -29,7 +29,7 @@ Monroe County Community School Corporation (MCCSC), Board of School Trustees, Bl
   - `normalized_position_name` is "Local School Board" on D2, D4, D5, D6 and **empty on D1, D3, D7**, so the term
     loader's (chamber, position) filter dropped three seats until the term migration sets them;
   - every term has `term_start` NULL / `start_precision 'unknown'` (`CA_0136`, `CA_0286`), so the loader seated no
-    one. `CA_PENDING_mccsc_board_term_dates.sql` (this folder; slot to be taken on the Mac) dates all seven from the
+    one. `backend/migrations/CA_0737_mccsc_board_term_dates.sql` dates all seven from the
     minutes' oath records;
   - **migration 264 renamed the politician row "Brandon Shurr" to "Aja Jester"** (`UPDATE … SET full_name = 'Aja
     Jester' WHERE full_name = 'Brandon Shurr'`, external_id 437675 kept). Jester's row is Shurr's old row, and Shurr

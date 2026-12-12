@@ -4,7 +4,7 @@
 # Each control names the gate it must fail on; a control that fails on another gate, or passes, is reported.
 set -uo pipefail
 here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-mig="$here/../CA_PENDING_mccsc_board_term_dates.sql"
+mig="$here/../../../../migrations/CA_0737_mccsc_board_term_dates.sql"
 work=$(mktemp -d)
 fails=0
 
