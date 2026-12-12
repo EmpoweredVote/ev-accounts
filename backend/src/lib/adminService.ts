@@ -217,6 +217,12 @@ export async function getAccountJurisdictions(userId: string): Promise<{
 
 /**
  * Set account standing (suspend or unsuspend a Connected account).
+ *
+ * `connect.connected_profiles` is the authoritative row. Civic Spaces' RLS policies read it
+ * live through `connect.caller_may_write()` (migration CC_0613), so enforcement is finished
+ * the moment the first statement commits. The second statement refreshes Civic Spaces' own
+ * cached copy of the value — see mirrorAccountStanding for why that cache exists, why it is
+ * written on a different pool, and why its failure is not this function's failure.
  */
 export async function setAccountStanding(
   userId: string,
@@ -226,6 +232,32 @@ export async function setAccountStanding(
     `UPDATE connect.connected_profiles SET account_standing = $2 WHERE user_id = $1`,
     [userId, standing]
   );
+
+  // Best-effort, and deliberately after the authoritative write. A mirror that cannot be
+  // written leaves a suspended member stopped by the policy but shown a bare 42501 instead of
+  // a sentence; failing the whole admin action here would instead report a suspension that
+  // did land as if it had not. Same shape as sanctionInvitee / clearSlotLock in the route.
+  // 🔴 Imported HERE, not at the top of the file. This module is the identity side of
+  // PRIVACY-ARCHITECTURE property A; the mirror runs on the civic_spaces_app pool, which is the
+  // other side of that wall. A static import would put the walled pool in the admin module's
+  // import graph, and so in every test that touches adminService — four existing suites died
+  // on it at once, because config/database.ts loads env.js, which exits under vitest. A
+  // dynamic import at the single call site keeps the crossing in one visible place. The pool
+  // is still built at boot by index.ts, which mounts the civic_spaces router, so nothing real
+  // is deferred.
+  try {
+    const { mirrorAccountStanding } = await import(
+      '../civic_spaces/services/accountStandingMirror.js'
+    );
+    await mirrorAccountStanding(userId, standing);
+  } catch (err) {
+    console.error(
+      '[admin/standing] civic_spaces mirror failed for',
+      userId,
+      `(standing is '${standing}' in connect and enforced there):`,
+      (err as Error).message
+    );
+  }
 }
 
 /**
