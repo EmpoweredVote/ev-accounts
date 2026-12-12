@@ -11,7 +11,8 @@ You take one local body from a working reader to a live weekly import. Scouting 
 
 **Status: draft (2026-12-12), written from one real run: Monroe County Council, IN (`county:18105`), PRs #2149
 (reader), #2159 (term dates, CA_0708), #2169 (duplicates, CA_0715 to CA_0717) and #2195 (OCR of scans). Not yet
-tested on a second body. Expect the learning step at the end to change it.**
+tested on a second body: the MCCSC school board (2026-12-12) stopped at scouting, before this card. What it found
+about this card's tools is under "Known gaps". Expect the learning step at the end to change it.**
 
 ## Who can do which step
 
@@ -112,6 +113,16 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
    `node dist/jobs/run.js local-record-reread-scans` (`LOCAL_RECORD_DRY_RUN=1` first).
 
 ## Known gaps
+
+- **The stand-in and dry-run scripts read Monroe County only.** `scripts/local-record/county-standin-run.ts` imports
+  Monroe's SharePoint fetcher and `runCounty` from `monroeCounty/`, and both scripts write `monroeCounty/summary.ts`
+  summaries (checked 2026-12-12). A second minutes reader needs them made reader-neutral (pick the reader from the
+  `cities.json` row, as `READERS` in `refresh.ts` does) in its own PR, before steps 5 and 6 can run. Its shared
+  parts (`pdf.ts`, `scanDetect.ts`, `ocr.ts`, `check.ts`, `roster.ts`) also sit in the county's folder: move them to
+  a shared folder rather than importing a second body's reader from `monroeCounty/`.
+- **Step 1 assumes a council chamber.** For a school board, library or township board, also record how its seats
+  are elected (by district, at large, or residency districts elected at large; see `backend/src/CLAUDE.md` on
+  districts in a seat's title). The MCCSC page links "Board Residential Districts", so check who votes for each seat.
 
 - **Refused roll calls have no review path yet.** Each one is an open exception (`OCR roll call not clean …`,
   `unparsed_roll_call`) with the verbatim text and causes in its detail, but nothing lets a person confirm a reading

@@ -9,14 +9,17 @@ argument-hint: "\"Body name, place, state\" (e.g. \"Monroe County Council, IN\")
 You find out, from the body's own documents, what it publishes and how a reader could get it. You write one
 scout file and change no code and no database. Onboarding and reader building are separate jobs.
 
-**Status: draft (2026-12-10), written from one real run (Monroe County Council, IN) and revised after building
-its reader. Not yet tested on a second body. Expect the learning step at the end to change it.**
+**Status: draft (2026-12-12), written from one real run (Monroe County Council, IN) and revised after building
+its reader. Second run (MCCSC Board of School Trustees, IN, 2026-12-12) stopped at step 3: BoardDocs refused the
+download. Its lessons are in steps 1-3 and the traps table. Expect the learning step at the end to change it.**
 
 ## Output: one file, these sections in this order
 
 `backend/data/local-record/<slug>/SCOUT.md`, slug = `<place>-<state>` lower-case (e.g. `monroe-county-in`).
 
-1. **Body** — name, scope key (`county:<FIPS>`, `place:<GEOID>`, …), level, seat count, who chairs.
+1. **Body** — name, scope key (`county:<FIPS>`, `place:<GEOID>`, …), level, seat count, who chairs. A body that
+   is neither a city nor a county (school board, library, township) has no agreed key yet: propose one in § 8 and
+   check it against topic tagging (step 1).
 2. **Sources** — one row per document kind (agenda, packet, minutes, legislation list, video, budget notices):
    listing URL, file host, file format, text layer or scan, earliest and latest date seen.
 3. **Software** — what serves the files, and the evidence (URL pattern, page text). Name an existing reader in
@@ -37,14 +40,27 @@ its reader. Not yet tested on a second body. Expect the learning step at the end
 1. **Read what we already know.** `backend/data/local-record/cities.json`, any folder for this place under
    `backend/data/local-record/`, and the reader notes for its likely software. For Indiana, also check the body's
    unit on budgetnotices.in.gov (step 5).
-2. **Locate the listing pages** with web search and fetches. Use fetches to find URLs only. 🔴 Never take a
+   **For a body that is not a city or county council**, check two things before any download. (a) The scope key:
+   topic tagging decides "local" from the key's prefix (`jurisdictionLevel` in
+   `backend/src/lib/recordTopics/candidates.ts`, `renderBill` in `codebook.ts`), and only `place:`, `county:`,
+   `ocd-division:` or a slug ending `-xx` count. Any other prefix is tagged as a state legislature, and nothing
+   errors. (b) The member pages: a school district's own website is often only a link hub to its board software.
+2. **Locate the listing pages** with web search and fetches. Write down **every host** the body uses before the
+   first download: the page host and the file host can differ (BoardDocs serves pages from `go.boarddocs.com` and
+   files from `www.boarddocs.com`), and each needs its own line in the allowlists. A district press post or
+   "meeting summary" is not minutes: check that it names members' votes before counting it as a source. Use fetches to find URLs only. 🔴 Never take a
    member name, date, count or quote from a fetch summary: it can be invented. Every fact in the scout file comes
    from a document you downloaded and read.
 3. **Download real documents** with `bash .claude/skills/scout-jurisdiction/scripts/fetch-public-record.sh <url>
    <file>`, saving under `.scout-cache/<slug>/` (git-ignored; on Chris's Mac `.planning/research/<slug>/raw/` also
    works). It fetches only hosts in `backend/data/local-record/allowed-hosts.txt`: add the body's hosts there first,
    with a comment naming the body. In a cloud session the same hosts must also be in the environment's Network access
-   list, which only Chris can edit: if a fetch fails with a DNS or proxy error, ask him to add the host. Get at least:
+   list, which only Chris can edit: if a fetch fails with a DNS or proxy error, ask him to add the host.
+   **Tell the two refusals apart.** Our proxy's refusal prints `[agent-proxy]` lines ("this session's network
+   settings don't allow this host"), and adding the host fixes it. A refusal from the publisher's own firewall comes
+   back from the site as an HTTP 403 (BoardDocs: a CloudFront page "Request blocked"); no allowlist entry fixes it.
+   In a cloud session do not change headers to get past a publisher's firewall (the permission check refuses it):
+   record it in Traps, list what Chris must download, and stop. Get at least:
    2 recent minutes, 1 older minutes, 1 agenda or packet from the same meeting as one of the minutes. If the script
    is refused or a page needs sign-in, stop and ask Chris to download them; do not find another route.
 4. **Extract and read.** `pdftotext -layout`. A multi-page PDF with almost no text is a scan
@@ -79,6 +95,10 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 
 | Trap | Seen at | What to do |
 |---|---|---|
+| BoardDocs answers a plain client with HTTP 403 "Request blocked" from CloudFront, on a host our proxy allows | MCCSC IN (2026-12-12) | A publisher firewall, not our network. Stop; Chris downloads on the Mac. In a cloud session, sending browser headers to pass it is refused by the permission check |
+| The body's file host differs from its page host | MCCSC IN | BoardDocs pages: `go.boarddocs.com`; files: `www.boarddocs.com/<state>/<site>/Board.nsf/files/<id>/$file/<name>`. List both in `allowed-hosts.txt` and in the environment's network list before starting |
+| A scope prefix other than `place:`, `county:` or `ocd-division:` is tagged as a state legislature | every non-council body | Checked 2026-12-12 in `recordTopics/candidates.ts` and `codebook.ts`. Choose an accepted prefix, or change both functions with tests in the reader's PR |
+| A district's news "meeting summaries" read like minutes but carry no member votes | MCCSC IN | The 2026-11-17 post says only "unanimous" of an earlier vote. Use the minutes |
 | SharePoint share link shows a sign-in page to a client without cookies | Monroe County IN | The script keeps a cookie jar and refuses a sign-in page; a sign-in page is not proof the file is private |
 | A "SIGNED" label does not mean a scan, and an unsigned copy can be a scan | Monroe County IN | The three 2025 SIGNED copies read were digital; 9 of the 14 unsigned 2026 council minutes checked were scans. Test each file's text layer; prefer the unsigned copy only when both exist and both have text |
 | Production reads PDFs with pdfjs, not `pdftotext` | every body | A reader tested only on `pdftotext` text can fail in the job. Run one real PDF through `extractPdfItems` + `layoutPages`. A scan gives no text runs at all, so take the page count from the PDF itself, or a scan reads as an empty file instead of `needs OCR` |
