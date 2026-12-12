@@ -84,8 +84,11 @@ migration allocator (`steward slot` needs `DATABASE_URL`), and cannot run the re
      earlier term names no district, do not write it on the current seat: start at the first term the record ties
      to the seat, and say so in the source (MCCSC: Shurr's 2019-2022 term).
    - A departure date may not be in the minutes (MCCSC: the last meeting a member attended and the first meeting
-     that calls the seat vacant are 13 days apart). Write the last day the record proves, say in the header that it
-     is not the departure date, and never take a date from a search-engine summary.
+     that calls the seat vacant are 13 days apart). Then read local news, and read what each date is a date OF:
+     a resignation takes effect when filed with the proper officer, not when announced (Indiana: the circuit court
+     clerk, IC 5-8-4-4). MCCSC's member wrote of his "intent" on March 13, and one paper turned that into "resigned
+     March 13"; the board received the clerk's notice on March 19 and counted the vacancy from then, so that is the
+     first empty day written. Never take a date from a search-engine summary; open the page.
    - No vacancy row for a gap whose first day is unknown.
    - **No `DATABASE_URL`, no slot:** the cloud cannot reach the allocator. Write the file outside
      `backend/migrations/` as `CA_PENDING_<name>.sql` next to the body's `SCOUT.md`, with `CA_PENDING` in every

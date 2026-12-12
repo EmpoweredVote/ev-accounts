@@ -77,21 +77,36 @@
 --   Hennessey, Klein D5) and the 2024 class sworn 2025-01-07 (Hennessey, Cooperman D5, Grimes D6, Iruoje) are the
 --   D2/D4/D5/D6 seats; the 2022 class sworn 2023 (Wyatt, Pirani, Shurr) is D1/D3/D7, the seats on the 2026-11-03 ballot.
 --
---   SHURR, District 7: 2023-01-03 'day' elected .. 2025-03-12, how_ended 'resigned'.
+--   SHURR, District 7: 2023-01-03 'day' elected .. 2025-03-18, how_ended 'resigned'.
 --   * START. 2023-01-03 is his oath for the term he resigned from (re-elected in 2022: the D1/D3/D7 class above). He
 --     also sat 2019-2022 (oath 2019-01-08 [B6PN3T5A02F5] "newly elected member, Brandon Shurr for the 2019-2022
 --     terms"), but no minutes read name his district before 2025, so that tenure is NOT written on District 7. Shurr
 --     holds no race row, so the incumbency guard cannot fire on him either way; a later file can widen the start to
 --     2019-01-08 if a source puts him on District 7 then.
---   * END. 🔴 NOT HIS RESIGNATION DATE, WHICH THE MINUTES DO NOT GIVE. 2025-03-12 is the last meeting the minutes print
---     him present; by 2025-03-25 the seat is vacant. The resignation date is therefore 2025-03-12 .. 2025-03-24. A web
---     search (2026-12-12) summarised news reports as "a letter of intent on March 13" and "official notice from Clerk of
---     Courts Nicole Browne on March 19"; those pages could not be opened from the session (hosts www.ipm.org,
---     bsquarebulletin.com, www.idsnews.com refused by its network), and a search summary is not a source, so neither date
---     is used. Correct term_end in a later file once a primary source is read. term_end is not used by the voting-record
---     reader for any meeting: none falls between 2025-03-12 and 2025-04-22.
---   * NO VACANCY ROW for 2025-03-13 .. 2025-04-21: its first day is not known (occupancy rules: never write a vacancy
---     span with an unknown start). The gap simply holds no row.
+--   * END 2025-03-18: the day before the vacancy date the board itself used. Sources, read 2026-12-12 (saved under
+--     .scout-cache/mccsc-in/news/):
+--     - Indiana Election Division, "2023 Vacancies Brochure" (secure.iot.in.gov/sos/elections/files/
+--       2023-Vacancies-Brochure.FINAL-8-22.pdf): "The elected official must submit a resignation in writing and may
+--       specify the date when the resignation takes effect. (IC 5-8-4-4) … All other local elected officials file
+--       their resignation with the circuit court clerk. (IC 5-8-3.5-1(a)(4))". So the resignation took effect when
+--       it was filed with the Monroe County clerk, unless it named a later date.
+--     - The B Square Bulletin, 2025-03-26, "MCCSC board seat open after Shurr resigns, applications due March 27"
+--       (bsquarebulletin.com): "In an email to the B Square, board president April Hennessey indicated that Shurr
+--       wrote on [March] 13th to indicate his intent to resign … MCCSC received the official notice that was filed
+--       with county clerk Nicole Browne on March 19, beginning the 30-day clock, which ends on April 18."
+--     - WFIU/WTIU (ipm.org), 2025-03-26, "Monroe County school board seeking new member": "Board president April
+--       Hennessey said the board received official notice from Clerk of Courts Nicole Browne on March 19."
+--     - Indiana Daily Student, 2025-03 (idsnews.com), says "resigned … March 13, according to B Square Bulletin";
+--       that is its reading of the B Square's "intent to resign", so it is not used as a separate source.
+--     WHAT IS AND IS NOT KNOWN. March 13 is the date of his written INTENT, not of the filed resignation. The day the
+--     resignation was filed with the clerk is not published; it is on or before 2025-03-19, when the board received
+--     the clerk's notice. The board counted the vacancy from 2025-03-19 (its 30-day appointment clock under
+--     IC 20-23-4-30 ends 2025-04-18 = 03-19 + 30), so this file takes 2025-03-19 as the first empty day, the
+--     body's own date, and closes his term the day before (vacant_since is departure + 1; CLAUDE.md occupancy
+--     rules). If the clerk's filing date is found and is earlier, correct term_end in a later file. No meeting
+--     falls between 2025-03-12 and 2025-03-25, so no vote depends on the exact day.
+--   * NO VACANCY ROW for 2025-03-19 .. 2025-04-21: its first day is the board's count, not a published filing date
+--     (occupancy rules: never write a vacancy span with an unknown start). The gap simply holds no row.
 --
 -- PEOPLE: Brandon Shurr, new row e78cc39a-23ac-42c3-b10d-384289d690f4. Lookup 2026-12-12: no politician row with the
 --   surname Shurr. Written is_active = true as CA_0605/CA_0616/CA_0617/CA_0619 write departed members; no party, no
@@ -154,8 +169,8 @@ CREATE TEMP TABLE _mccsc_k ON COMMIT DROP AS SELECT
   'd3e11729-0df8-424a-a777-d4bf655a0e84'::uuid AS d7,
   'e78cc39a-23ac-42c3-b10d-384289d690f4'::uuid AS shurr,
   DATE '2023-01-03' AS shurr_start,
-  DATE '2025-03-12' AS shurr_end,
-  'CA_PENDING: MCCSC board minutes (BoardDocs in/mccsc, read 2026-12-12). Start: 2023-01-03 (CLENJA602172) "Attorney Jim Whitlatch administered the Oath of Office to Brandon Shurr" (re-elected 2022; his 2019-2022 term is not written: no minutes read name its district). End: 2025-03-12 (DE9TFG76ED90) is the last meeting listing him present; 2025-03-25 (DE9TD576D036) "His resignation created a vacancy in District 7". The resignation date itself is not in the minutes.'::text AS shurr_src;
+  DATE '2025-03-18' AS shurr_end,
+  'CA_PENDING: MCCSC board minutes (BoardDocs in/mccsc, read 2026-12-12). Start: 2023-01-03 (CLENJA602172) "Attorney Jim Whitlatch administered the Oath of Office to Brandon Shurr" (re-elected 2022; his 2019-2022 term is not written: no minutes read name its district). End: 2025-03-18, the day before 2025-03-19, the date the board counted the District 7 vacancy from (board president April Hennessey to The B Square Bulletin, 2025-03-26: Shurr wrote on March 13 of his intent to resign; "MCCSC received the official notice that was filed with county clerk Nicole Browne on March 19, beginning the 30-day clock"; WFIU/WTIU 2025-03-26 likewise). A resignation takes effect when filed with the circuit court clerk (IC 5-8-4-4, IC 5-8-3.5-1(a)(4); Indiana Election Division 2023 Vacancies Brochure); the filing day itself is not published. Minutes: present 2025-03-12 (DE9TFG76ED90), seat vacant 2025-03-25 (DE9TD576D036).'::text AS shurr_src;
 
 CREATE TEMP TABLE _mccsc_drift ON COMMIT DROP AS
 SELECT count(*) total, count(*) FILTER (WHERE o.is_vacant) flagged, count(*) FILTER (WHERE NOT o.is_vacant) unflagged

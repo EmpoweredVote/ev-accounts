@@ -40,8 +40,10 @@ Monroe County Community School Corporation (MCCSC), Board of School Trustees, Bl
   Cooperman D5 2021-04-27 (court appointment to Klein's vacancy); Grimes D6 2022-01-25 (board appointment
   2022-01-20, Gides' vacancy); Wyatt D1 and Pirani D3 2023-01-01; Iruoje D4 2025-01-07; Jester D7 2025-04-22 (board
   appointment 2025-04-10). Shurr: oath 2019-01-08 for 2019-2022 (district not named) and 2023-01-03 for the term he
-  resigned from; last present 2025-03-12; the seat is vacant on 2025-03-25. **His resignation date is not in the
-  minutes.**
+  resigned from; last present 2025-03-12; the seat is vacant on 2025-03-25. The minutes give no resignation date.
+  News (2025-03-26, quoting the board president): he wrote of his intent to resign on March 13, and the board got
+  the county clerk's notice of the filed resignation on March 19 and counted the vacancy from then. The migration
+  ends his term on 2025-03-18; the filing day itself is not published.
 - **Members on 2026-10-27** (minutes): Erin Cooperman (President), Ross Grimes (Vice President), Ashley Pirani,
   Tiana Iruoje, April Hennessey, Aja Jester, Erin Wyatt. In 2025: Brandon Shurr (District 7) until he resigned in
   March 2025; Aja Jester was chosen for District 7 at the 2025-04-10 special meeting and took the oath on 2025-04-22
@@ -196,6 +198,5 @@ agrees. `expected-summary.json` is that run. What the checks refused or reported
    2025-01-07 oath of office; every member since then is in `names.json`). Older minutes go back to 2011.
 4. ~~The seats: one chamber per seat.~~ Settled by the production lookup: one chamber; three seats lacked a position
    name, set by the term migration.
-5. ~~Shurr's row.~~ Chris chose to create it (the term migration). Open: his resignation date. The minutes bound it
-   to 2025-03-12 .. 2025-03-24; news reports (www.ipm.org, bsquarebulletin.com, www.idsnews.com, not reachable from
-   the cloud session) would settle it. The migration writes 2025-03-12 and says so.
+5. ~~Shurr's row and resignation date.~~ Created by the term migration; term ends 2025-03-18, the day before the
+   board's own vacancy date (migration header).
