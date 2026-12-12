@@ -23,8 +23,10 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            "left for the runner: <bill>". Blindness: it never holds a person, the other reader's answer, or the table
            author's guess. People: every id and name in <stage5>/roster.tsv and <stage5>/batches/*-roster.tsv, and
            every name or id in the bill's own record (votes, sponsors), is replaced by "[a person]"; surnames too, in
-           the rulings. The author's guess: `why`, `rung`, `deciding_words` and the flag are never put in. The
-           prompt is then checked: an id, a full name or the row's `why` still in it is exit 2, and nothing is
+           the rulings. The author's guess: `why`, `rung`, `deciding_words` and the flag are never put in, and
+           every rulings line that names the bill being read (its row key, or "SB 915" / "SB-915" / "SB915" /
+           "S.B. 915" / "S 915"), with the bullet's continuation lines, is dropped (fix round 2: a sheet can hold an
+           earlier answer on that very bill). The prompt is then checked: an id, a full name or the row's `why` still in it is exit 2, and nothing is
            written. No roster: exit 2 (the scrub would be blind). A bill with no instrument file: exit 2. A prompt
            over 400,000 bytes (the wave passes it on the command line) is skipped with a warning: that bill stays
            flagged, and `settle` reports it.
@@ -167,6 +169,38 @@ def neutral_line(inst):
     return NO_TEXT if summary or not (inst.get('operative_text') or '').strip() else NOT_PLACED
 
 
+def bill_pattern(bill):
+    """A regex for every form the rulings sheets name `bill` in: the row key (case folded), and the human form, type
+    and number, as "SB 915", "SB-915", "SB915", "S.B. 915" or "H.R. 1" (leading zeros allowed). As in cite_named.py
+    (and strangeBills in stage5Ingest.ts), a House or Senate "B" may be left out: "S 915" is SB 915. The year is not
+    in the human form, so a same-numbered bill of another session is matched too: that drops a line too many, never
+    one too few."""
+    forms = [r'(?i:' + re.escape(bill) + r')']
+    m = re.match(r'([A-Z]{2})-([A-Z]+)-(\d+)-', bill)
+    if m:
+        typ, num = m.group(2), str(int(m.group(3)))
+        letters = lambda t: r'\.?\s?'.join(re.escape(c) for c in t) + r'\.?'
+        types = [letters(typ)] + ([letters(typ[0])] if re.fullmatch(r'[HS]B', typ) else [])
+        forms.append(r'(?<![A-Za-z0-9])(?:' + '|'.join(types) + r')[\s.-]*0*' + num + r'(?![\d])')
+    return re.compile('|'.join(forms))
+
+
+def drop_bill_lines(text, pat):
+    """The rulings text without every block that names the bill: a block is a bullet (or a paragraph line) with the
+    indented or wrapped lines that continue it, up to a blank line, a heading or the next bullet."""
+    out, block = [], []
+    def flush():
+        if block and not any(pat.search(l) for l in block): out.extend(block)
+        block.clear()
+    for l in text.split('\n'):
+        starts = not l.strip() or l.startswith('#') or re.match(r'\s*(?:[-*+]|\d+[.)])\s', l)
+        if starts: flush()
+        block.append(l)
+        if not l.strip() or l.startswith('#'): flush()
+    flush()
+    return '\n'.join(out)
+
+
 def for_the_runner(row):
     """A flag about a vote on an earlier version (a per_vote reading) is out of the readers' scope (spec §7)."""
     return row.get('per_vote') is not None or bool(EARLIER.search(row.get('flag') or ''))
@@ -203,10 +237,11 @@ def prompts():
         if not rosters: die(f'no roster in {S} (roster.tsv): the prompt cannot be proved to hold no person. Nothing written.')
         scrub, full = scrubber(ids, names)
         summary = 'NO BILL TEXT READ' in str((inst.get('provenance') or {}).get('fetched_by') or '')
+        pat = bill_pattern(b)
         kind = ("The text below is the legislature's own SUMMARY of the bill, not the bill's text: no bill text was read."
                 if summary else "The text below is the bill's operative text, as stored.")
         vals = {'TOPIC_KEY': prof['topic_key'], 'LADDER_TEXT': cfg['ladder_text'].strip(), 'RUNGS': str(cfg['rungs']),
-                'RULINGS': scrub('\n'.join(secs).strip(), True) or '(none)', 'BILL_ID': b,
+                'RULINGS': scrub(drop_bill_lines('\n'.join(secs), pat).strip(), True) or '(none)', 'BILL_ID': b,
                 'QUESTION': neutral_line(inst), 'TEXT_KIND': kind,
                 'TITLE': scrub(str(inst.get('title') or '')).replace('\n', ' '), 'TEXT': scrub(inst.get('operative_text') or '')}
         texts = {}
@@ -214,6 +249,9 @@ def prompts():
             vals['OUT'] = os.path.join(out, b, f'reader-{n}.json')
             texts[n] = fill(T, vals)
         why = (row.get('why') or '').strip()
+        # the bill may be named only in its own section (id, title, text, the file to write): render without those
+        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'OUT': ''})
+        if pat.search(rest): faults.append(f'{b}: the bill is still named outside its own section ("{pat.search(rest).group(0)}")')
         for n, text in texts.items():
             left = [p.pattern for p in full if p.search(text)]
             if left: faults.append(f'{b} reader-{n}: a person is still in the prompt ({len(left)} pattern(s))')
