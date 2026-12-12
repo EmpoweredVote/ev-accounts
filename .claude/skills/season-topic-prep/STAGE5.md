@@ -44,9 +44,9 @@ or refreshes it at hand-over. 🔴 It holds facts about the legislature only: ne
 
 **Slim sessions (ruling 2026-12-03, RULINGS.md "Stage 5 runs only as slim sessions").** Every Stage 5 run is a slim
 session, never a desktop one, started and resumed by a small desk session that runs in a terminal (`desk.py slim`): `session_card.py desk` writes the desk's card, and `leg.py` starts each leg (tools README,
-"slim"). A slim session cannot ask the runner anything, so it ends with a question file and the desk passes the
-answer back, word for word. 🔴 A slim session never writes the database: the write tools refuse it, and the desk
-runs the batch write and the approval, each on the runner's own yes for that batch.
+"slim"). A slim session cannot ask the runner anything: it ends with a question file, which the desk puts on
+the list, resuming the leg with `listed: <id>`. 🔴 A slim session never writes the database: the write tools refuse it, and the desk
+runs the batch write and the approval (`desk.py write --auto`).
 A leg is a chain of slim sessions (2026-11-14): each adds its log lines with `leg.py log`, which reports the
 session's size, and past the cap (100,000 tokens, or the profile's `slim_cap`) it writes a hand-over note and a
 fresh session carries on. Tennessee's two legs reached 322,000 and 233,000 tokens with no cap.
@@ -56,8 +56,9 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
 ## Hard rules
 
 - 🔴 **No database write before the early check passes.** Findings and codes stay in the research folder and the
-  source store until then, so a rung fix or a split leaves no draft-season rows to undo. After it passes, every
-  batch is written on the runner's yes, one batch at a time.
+  source store until then, so a rung fix or a split leaves no draft-season rows to undo (the `batch-write` check set
+  enforces it). After it passes, each batch is written and approved when its check sets hold (`auto_yes.py`, ruling
+  `process.draft-writes-free`), one batch at a time; what does not hold goes on the list (SKILL.md "The list").
 - `--season draft` on every step. Stage 5 never researches or writes the open season.
 - **Search each person once per topic per season.** Everyone on the roster gets an own-words search, including
   people a vote on file already places: a vote saves the record search, not the own-words search.
@@ -176,8 +177,8 @@ record would have seated).
 **Text fill only where it can matter (round three, 2026-11-13).** The triage answers `fill`, `stub` or `skip`. A
 `stub` is on the topic but its title shows no rung is possible (a dealer rule, a tax, a storage rule, a report); it is
 not filled, and `--write` lists it for the runner in `<write>.stubs.json`. 🔴 A bill a roster member voted on in a
-floor roll call is always filled: the tool turns that `stub` into `fill`, whatever the triage said. Show the runner
-the stub list with the bill questions (stop 1); any bill the runner doubts goes to a fill. Fill the prompt's
+floor roll call is always filled: the tool turns that `stub` into `fill`, whatever the triage said. The stub list is
+not asked: Stage 4 yes #1 approved the triage sentences that sort it. Fill the prompt's
 `{{RUNG_ACTS}}` and `{{NO_RUNG_KINDS}}` from the ladder and the topic's rulings.
 
 #### 3b. Bill table
@@ -191,8 +192,9 @@ python3 -I scripts/stage5/bill_table.py check <stage5>/bill-table-xx.json --ids 
 python3 -I scripts/stage5/bill_table.py questions <stage5>/bill-table-xx.json --ids <ids> --out <stage5>/bill-questions-xx.md
 ```
 
-`questions` lists the flagged bills. **The runner answers that file before coding starts** (a runner stop). The
-answers go into the coder rulings digest. A person with a Yes on both sides of the middle rung is not a question: the
+`questions` lists the flagged bills. They are settled before coding starts: by the rulings, then by the two bill
+readers (card A's A5; spec 2026-12-12 §7), or at stop 1 for a topic whose readers are not calibrated. A runner's
+answers go into `coder-notes.md`. A person with a Yes on both sides of the middle rung is not a question: the
 tool adds each to `<stage5>/one-person-cases.tsv` (cause `yes-both-sides-of-middle`) and the spoke stays blank (see
 "One-person cases" below).
 
@@ -213,7 +215,7 @@ tool adds each to `<stage5>/one-person-cases.tsv` (cause `yes-both-sides-of-midd
    <record-briefs-xx>` writes the script's codes into a holding folder and `<name>-coder-ids.txt`: the Opus lane plus
    the standing check (a seeded 10 of the script's people). Run step 1 on THAT ids file, with `--bill-table`. Then
    `record-script.ts adopt --out <record-briefs-xx> --name <name> --codes <stage5>/record-codes`. 🔴 Exit 4 = a check
-   person's blind Opus code differs from the script's: nothing is released; stop and show the runner. Never tell a
+   person's blind Opus code differs from the script's: nothing is released; Opus codes every script person and a `fault` item shows both codes. Never tell a
    coder which people are the check, and never show a coder the script's code.
 1. Code everyone from the record alone: `coder-inputs.ts ... --record-only --coded-dir <stage5>/record-coded`, then
    `split-codes.ts ... --codes <stage5>/record-codes`. A record-only coder never codes no-stance (nothing was searched
@@ -335,7 +337,8 @@ python3 -I scripts/stage5/one_person.py add --stage5 <stage5> --person <politici
   cases stay in `one-person-cases.tsv` after a release, and `recode` lists the whole group every time. A release covers
   that person's cases of that cause dated on or before it: a newer case holds them again, and a case of another seat
   cause still holds them.
-- Everything else that stops a run still stops it (flagged bills, the early check, a failed control).
+- Nothing else stops a run either: a flagged bill the readers split on is a `bill-split` item, an early check over its
+  bar a ladder proposal (blocks the topic), a failed control a `fault` item.
 
 ### 5. Early check (after federal and the first two or three states)
 
@@ -360,9 +363,9 @@ in, and grouped the notes without the ladder.
 evidence, or when **any one theme holds more than 1 in 10** of them (exit 4). Doesn't-fit cases whose only record
 is a No vote (`nay-only`) or a gated vote (`gate`) are reported apart and left out of both sides of both bars: no
 rung change can seat them. A large unit may be checked on a **seeded sample** (record the seed and the draw before
-drawing); the rest of the unit follows once the check passes. 🛑 Either way, show the runner the
-split and the themes. On a stop, ask one question: fix the rungs first (back to Stage 2, or a split), or carry on.
-Recommend one, with the cases that show why.
+drawing); the rest of the unit follows once the check passes. 🛑 Over the bar, file a ladder proposal (SKILL.md
+"How to ask for a ruling"): fix the rungs first (back to Stage 2, or a split), or carry on, with the split, the
+themes and the cases that show why. It blocks the topic's coding and writes; searching goes on.
 
 ### 6. Full report
 
@@ -373,8 +376,8 @@ cases), or split the topic. 📋 Monday step (SKILL.md), stage `5`.
 ### 7. Write and show (after the early check passes)
 
 Once the early check passes, the coded people are written one **batch** at a time: one unit (federal, or one state)
-per batch. Each batch is prepared as a dry run, shown to the runner, and written after the runner's yes for that
-batch. Voters see the result only when the draft season opens.
+per batch. Each batch is prepared as a dry run and written by `desk.py write --auto` when its check sets hold.
+Voters see the result only when the draft season opens.
 
 **First, once per topic, migration CA_0322.** It adds `inform.topic_research_outcomes` (the "we researched"
 marker, kept apart from `value = 0`) and `inform.own_words_passages` (which can hold only a passage with a passed
@@ -389,8 +392,9 @@ the file it leaves in the batch folder, `stage5/write/<unit>-NN/` (for example `
 🔴 **LegiScan is read from the datasets on disk, never from the live API by default** (2026-11-14: Tennessee, Kentucky
 and South Carolina each hit the monthly cap at step 7 with the datasets on disk). `run_recipe.py` and
 `write-batch.sh` set `LEGISCAN_DATASETS` themselves when `stage5/legiscan/ds` holds the state; step 7 prints which
-was read and the newest roll call on disk. The live API needs the runner's yes (`"legiscan_live": true` in
-`recipe.json`), and is for a vote later than the datasets or a bill they do not hold. Step 7 also stops on any vote or
+was read and the newest roll call on disk. The live API (`"legiscan_live": true` in `recipe.json`) is for a vote
+later than the datasets or a bill they do not hold; it runs inside the research share's counted gate (CA_0459), and a
+refusal is a `fault` item. Step 7 also stops on any vote or
 sponsorship that got no LegiScan line (`legiscan/no-line.json`): find the cause before holding the person.
 
 | # | Step | Leaves |
@@ -408,9 +412,9 @@ sponsorship that got no LegiScan line (`legiscan/no-line.json`): find the cause 
 | 10 | Party check on the research text | `party-sweep-research.jsonl` |
 | 11 | Audit | `audit-output.txt` |
 | 12 | Verifier dry run | `verify-dry-run.txt`, `publish-report.json` |
-| 13 | `PREVIEW.md` → 🛑 the runner's yes | `PREVIEW.md` |
-| 14 | Write, queue for review, read back | `stage5-write-apply.txt`, `verify-apply.txt`, `readback.txt` |
-| 15 | 🛑 Approve the review rows (a separate yes) | `review-apply.txt` |
+| 13 | `PREVIEW.md`, `approve-skip.txt`; the desk's `desk-check.json` | `PREVIEW.md` |
+| 14 | `auto_yes.py check batch-write`; write, queue for review, read back | `auto-yes-batch-write.json`, `stage5-write-apply.txt`, `verify-apply.txt`, `readback.txt` |
+| 15 | `auto_yes.py check batch-approve`; approve the review rows | `auto-yes-batch-approve.json`, `review-apply.txt` |
 
 Save a copy of `research.csv` and `evidence.csv` before each step that changes them (`research-pre-<step>.csv`), so
 any step can be undone and the diff can be read.
@@ -725,7 +729,7 @@ the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or 
 runner: "we should allow rewrites of evidence or summaries even if the stance itself did not change". `--apply`
 rewrites the context row's reasoning and sources and makes its evidence match the new verified snippets; 🔴 it never
 writes the value. Read `refresh-preview.md` (old and new reasoning, per person) and put the refresh count in the
-preview. A refresh is **not** queued for review: the value a person approved stands, and this batch's yes covers the
+preview. A refresh is **not** queued for review: the value a person approved stands, and this batch's write covers the
 new wording. It is left alone (`unchanged`, with the reason) for a row that holds a written position summary
 (`summary-written`; section 7b owns it) and for a pair with a pending review row (`pending-review`). A blank with no
 stored row stays `unchanged`: a refresh never creates a row. The old content goes to `refresh-undo-<batch>.jsonl`
@@ -733,30 +737,30 @@ before the write. Worked example: `s3-prep-gun-policy/stage5/write/mn-03-stale/r
 preview. A host whose certificate chain is incomplete needs `NODE_EXTRA_CA_CERTS` (Ohio,
 `write/federal-merrin/`).
 
-**13. `PREVIEW.md`, then the runner's yes.** One page: scope (roster count, coded, out of scope, leaving, held and
+**13. `PREVIEW.md`.** One page: scope (roster count, coded, out of scope, leaving, held and
 why); what it would write (outcomes by type, passages, seats by rung and what they rest on, hand rows); the quote
 check; evidence (missing pages by host, party sweep, roll calls and the cross-check, bill text, trims); gate, audit
-and verifier counts; old Season 1 sources; and the exact commands it will run on yes. 🛑 Show it to the runner.
-Write nothing until the runner says yes **for this batch**.
+and verifier counts; old Season 1 sources; and the exact commands the desk will run. Write `approve-skip.txt` (step 15).
 
-**14. Write, queue for review, read back.** On yes:
+**14. Write, queue for review, read back.** `desk.py write --auto` runs these, after `auto_yes.py check batch-write`
+holds (each condition is in its docstring; exit 4 = a `batch-held` item, nothing written):
 
 1. Run `topic:stage5-write` with `--apply` and without `--csv-out`, with held and moved people left out
    (`write-batch.sh <abs>/stage5 <abs batch> <key> state:xx apply`). It writes the outcomes and passages in one transaction. Exit 3 with "WROTE" is fine. It
    refuses to run while any code is refused: fix those codes and dry-run again first, or an earlier write for
    those people would stay live. Running it again for the same people replaces their outcome and their passages.
    It refuses any season but the draft one.
-2. `verify-stance-research.ts` with the step 12 flags plus `--apply --editor-id <editor uuid> --yes "<the runner's
-   words>"` (a draft-season `--apply` is refused without `--yes`, or `--auto <log>` on the automatic checks; `desk.py
-   write` passes the right one). It queues every row for review (review-all), and rewrites each `refresh` row in
+2. `verify-stance-research.ts` with the step 12 flags plus `--apply --editor-id <the automatic writer's id>
+   --auto <log>` (`desk.py write` passes them; `--yes "<words>"` only on a write Chris makes himself). It queues every row for review (review-all), and rewrites each `refresh` row in
    place (step 12), with its undo file.
 3. Read back (`readback.ts --topic <key> <batch>/pids-write.txt --batch-id <batch>`): outcomes by type, passages, and review rows by status must
    match the preview.
-4. Add the counts to `PREVIEW.md` under "WRITTEN", and a line to the topic's hand-over log.
+4. `desk.py write` adds the counts to `PREVIEW.md` under "WRITTEN".
 
-**15. Approve the review rows.** 🛑 A separate yes ("approve"). `approve-batch.ts <editor uuid> <batch>
-[--skip "Name"]…` resolves the pending rows. Skip every own-words seat while the topic's blind check (section 8) has not
-passed, unless the runner rules otherwise. Rows with no verified source cannot be approved. Read back again.
+**15. Approve the review rows.** After `auto_yes.py check batch-approve` holds, `approve-batch.ts <editor id> <batch>
+--auto <log> [--skip "Name"]…` resolves the pending rows, then a read-back. `approve-skip.txt` names every own-words
+seat (one full name per line) while the topic's blind check (section 8) has not passed; the check fails without it.
+A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
 
 **What voters see when the season opens.** The profile reads
 `GET /api/compass/politicians/:id/research-states` (and the candidate route). It shows:
@@ -788,9 +792,9 @@ leaves files in `<stage5>/summaries/<batch>/`.
 | 4 | Two Claude checks | one fresh subagent per file in `checker/` (template `templates/stage5-summary-checker.md`), never the writer: each person has `<politician_id>.md` and `<politician_id>.2.md`, identical but for the absolute path each names for its JSON. Run the two in separate subagents, so neither sees the other's verdict | `claude-checks/<politician_id>.1.json` and `.2.json` (a missing `checker` is filled from the file name, a missing `at` from its time) |
 | 5 | (retired) Second opinion | `summary-second-opinion.ts` is no longer a step (runner, 2026-12-01). Old `checks.jsonl` lines are still read | — |
 | 6 | Write, dry run | `summary-write.ts --profile … --batch <name> [--unit xx]` | `PREVIEW.md`, `held.md`, `review.md` (withheld), cases in `one-person-cases.tsv`; prints the all-pass rate and how often the two Claude checks agree |
-| 7 | 🛑 The runner's yes for this batch (the batch stop) | show `PREVIEW.md` and `held.md` | nothing |
-| 7b | Check the database | `summary-write.ts --profile … --batch <name> --check-db --editor-id <uuid>` | nothing; prints who would be updated, who would get blank rows, and who is refused, then rolls back |
-| 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>" --editor-id <uuid>` | `old-context.jsonl`, `created-rows.jsonl`, `write-log.jsonl` |
+| 7 | Check the database | `summary-write.ts --profile … --batch <name> --check-db --editor-id <uuid> > <batch dir>/check-db-<N>.txt` (N = 1, 2, … each run) | `check-db-<N>.txt`: who would be updated, get blank rows, or be refused; rolled back |
+| 7b | The check set | `auto_yes.py check summary-write <batch dir>` (exit 1 or 2: a `batch-held` item, no write) | `auto-yes-summary-write.json` |
+| 8 | Write | `summary-write.ts --profile … --batch <name> --apply --auto <batch dir>/auto-yes-summary-write.json --editor-id <the automatic writer's id>` | `old-context.jsonl`, `created-rows.jsonl`, `write-log.jsonl` |
 
 - **Step 3** sends a draft that fails the lint (a missing citation, an unknown finding id, a rung word, a party
   word) to `lint-refused.jsonl`. It never reaches a checker. A refused person, or one a checker failed, may be
@@ -868,14 +872,8 @@ leaves files in `<stage5>/summaries/<batch>/`.
   4.3 to 8.0, 4.7 and 11.3 (of 13, 14 and 14); what still fails is what the runner ruled a real error, chiefly one bill
   described as banning unserialized guns when it covers frames and receivers. On the 34 earlier summaries passes went
   from 17.0 to 22.7 a run, and every error in the agreed key that was caught before is still caught.
-- **Step 5 (retired 2026-12-01)** used `opencode-go/gpt-6-luna` and `opencode-go/gemini-4-argon`; kept for the record (the profile key
-  `second_opinion_models`). It ran locked down: a deny-all OpenCode config in an empty temp folder, and an
-  environment with secrets stripped. Never pass `--auto`. It appends to `checks.jsonl` and **skips every
-  (person, sha256, model) already there**, so re-running it for the whole batch is safe: it sends only text that has no
-  check yet (a rewrite has a new sha256), and never a second check on the same text. It refuses to send a
-  `checker/<politician_id>.md` whose embedded sha256 or person is not that person's row in `summaries.jsonl`: it
-  prints `REFUSED` and records nothing (re-run step 3). To redo failed calls, run it with `--retry-unusable`: it
-  re-runs just the calls that got no usable reply, never a judgement.
+- **Step 5 (retired 2026-12-01)** used two outside models through `summary-second-opinion.ts` (profile key
+  `second_opinion_models`); its header keeps how it ran. Old `checks.jsonl` lines are still read.
 - **The verdict** (`summary-write.ts`): two Claude checks on the same text must be present, with different `checker`
   names (two files that name the same checker count once), and both must pass (runner, 2026-12-01: "do two claude
   checks instead"; it replaced the GPT and Gemini checks of Ruling 3). One check misses a different subset of real
@@ -903,8 +901,8 @@ leaves files in `<stage5>/summaries/<batch>/`.
   season and the person has no answer for the topic in any season (otherwise: the review queue). That needs
   `--editor-id` (the editor uuid `approve-batch.ts` uses), and each pair goes to `created-rows.jsonl` first, with the run's `run_id`. A run
   that rolls back leaves its lines there, so an undo deletes only rows whose `run_id` is also in `write-log.jsonl`
-  (written after the commit). `--check-db` runs the same transaction and rolls it back; run it and show the runner the counts
-  before asking for the yes. It refuses a summary whose text no longer
+  (written after the commit). `--check-db` runs the same transaction and rolls it back; step 7b's check set reads its
+  saved output. It refuses a summary whose text no longer
   matches its sha256, an off-topic row, and a duplicated row.
 - 🔴 **Apply needs the `summary_sha256` column.** Its migration is applied on its own, with the runner's yes, before
   any `--apply`. Without it the write fails; do not work around it.
@@ -914,13 +912,8 @@ leaves files in `<stage5>/summaries/<batch>/`.
   agreement rate is the first sign the checker prompt or a new topic needs looking at. (Old GPT or Gemini lines in
   `checks.jsonl` still print their agreement with Claude.)
 
-🛑 **First-run stop, once per topic (gun-policy first).** Before the first write for a topic, show the runner **20
-passed summaries with their references**. Draw them so anyone can repeat the draw: write a seed (any short text) to
-`summaries/sample-seed.txt` first, then shuffle the `politician_id`s of the passed summaries of the batches built so
-far with that seed and take the first 20. One line to draw them (list the passed ids in `ids.txt` first):
-`sort ids.txt | python3 -c "import random,sys;i=sys.stdin.read().split();random.Random(open('summaries/sample-seed.txt').read().strip()).shuffle(i);print(*i[:20],sep=chr(10))"`.
-If fewer than 20 passed, show all of them. Write nothing until the runner has seen them and said yes. Then every
-batch still gets its own 🛑 (the batch stop, step 7): one yes covers one batch, never the next.
+**The first-run sample moved to the season page** (spec 2026-12-12 §9.1): 20 seeded summaries per topic, drawn when
+the season is made ready. No write waits for it.
 
 **Next use:** the local-officials pilot (spec §8, 100 people) is built in a later task.
 
@@ -944,6 +937,7 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    divided by sampled cases. Write `stage5/blind-check/result.md` with the count and every miss, each with both
    readings and the findings cited.
 4. **Decide.** At **95% or more**, open one PR that releases the hold for this topic and updates CLAUDE.md's
-   "separate reliability stratum" rule (ruling 2b). Below 95%, the hold stays. Report the misses to the runner and
-   recommend what to fix: the coder prompt, the annex, or the rungs.
+   "separate reliability stratum" rule (ruling 2b); merging it is the runner's yes. Below 95%, the hold stays (its
+   seats stay `row-held` items) and a `fault` item names the misses and the fix you recommend: the coder prompt, the
+   annex, or the rungs.
 
