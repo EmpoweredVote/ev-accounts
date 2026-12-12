@@ -77,7 +77,8 @@ Give exactly one outcome:
   not their record: state the rule in words instead.
 - **Name a bill as voters would.** Write "SB 1176 (2026)" or "HB 2057 (2016)": chamber letters, number, year in
   brackets. A federal bill is written as Congress prints it: "H.R. 1674 (2025)", "S. 65 (2025)", "H.J.Res. 44
-  (2023)", "S.J.Res. 20 (2023)". Never write a store id (`MO-SB-1176-2026`, `US-HJRES-44-2023`): the gate cannot
+  (2023)", "S.J.Res. 20 (2023)", and a simple or concurrent resolution "H.Res. 5 (2023)", "S.Res. 682 (2024)",
+  "H.Con.Res. 14 (2023)", "S.Con.Res. 3 (2023)". Never write a store id (`MO-SB-1176-2026`, `US-HJRES-44-2023`): the gate cannot
   read it as a bill.
 - **Quote marks are a promise.** Put them only round words copied exactly from a cited finding's `passage` or a
   cited bill's `operative_text` or title (or the rung text). Otherwise write without quote marks.

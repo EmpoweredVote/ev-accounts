@@ -242,7 +242,12 @@ export function decideRecord(input: RuleInput): RuleResult {
 
 /** A federal bill type as Congress prints it. Gun-policy federal-06-finish (2026-12-02): "HR 1674" failed the stance
  *  gate's record-no-instrument on 273 rows, and the ingest check read "HJRES 44" as a bare "HJRES". */
-export const FEDERAL_BILL_TYPE: Readonly<Record<string, string>> = { HR: 'H.R.', S: 'S.', HJRES: 'H.J.Res.', SJRES: 'S.J.Res.' };
+export const FEDERAL_BILL_TYPE: Readonly<Record<string, string>> = {
+  HR: 'H.R.', S: 'S.', HJRES: 'H.J.Res.', SJRES: 'S.J.Res.',
+  // Simple and concurrent resolutions (ruling record-kind.federal-resolutions, 2026-12-11): they seat when the bill
+  // table gives them a rung. Spelled "HRES 5" they failed record-no-instrument, and "SRES 682" was not read as a bill.
+  HRES: 'H.Res.', SRES: 'S.Res.', HCONRES: 'H.Con.Res.', SCONRES: 'S.Con.Res.',
+};
 
 /** `CA-AB-1127-2025` → `AB 1127 (2025)`, as the coder brief asks; undefined for ids the gate may not read.
  *  An older Colorado id keeps the year in the number (`CO-SB25-003-2025` → `SB 3 (2025)`); the gate reads it the same way (storeIdToken).

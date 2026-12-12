@@ -166,6 +166,11 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // Congress.gov's own id spelling, undotted: "SJRES 20" (2026-12-02, gun-policy federal-06-finish). "HJRES 44" is
   // read by the case-insensitive H pattern above. Both fold to "sjres20" / "hjres44", as storeIdToken does.
   /\bSJRES\s?\d+\b/,
+  // Senate simple and concurrent resolutions (2026-12-11, ruling record-kind.federal-resolutions): "S.Res. 682",
+  // "S. CON. RES. 3", "SRES 682", "SCONRES 3"; they fold to "sres682" / "sconres3", as storeIdToken does. The House
+  // forms ("H.Res. 5", "H.Con.Res. 14", "HRES 5") are read by the case-insensitive H pattern above. Case-sensitive, so
+  // the word "res" after a lone "s" is never read as a bill.
+  /\bS\.?\s?(?:Con\.?\s?|CON\.?\s?)?(?:Res|RES)\.?\s?\d+\b/,
   // Asymmetric on purpose: unlike HB/SB/HR above, the hyphen sits AFTER the optional periods ("A.B.-123"
   // as well as "AB-123"), because NAMES_INSTRUMENT's own AB form pairs the hyphen with the digits, not
   // with a period a reasoning-writer might also add — canonicalization strips both, so the extra
