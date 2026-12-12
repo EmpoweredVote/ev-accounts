@@ -29,51 +29,41 @@ python3 -I scripts/stage5/leg.py A --profile {{PROFILE}} --state {{xx}} --state-
 | Exit | Last line | You do |
 |---|---|---|
 | 0 | `DONE A` or `DONE B` | After A, start B (same command with `B`). After B, go to "After the run". |
-| 10 | `STOP question <file>` | Ask the runner the question printed above, with its options, its recommendation first. Send the answer back (below). |
-| 11 | `STOP write <PREVIEW.md>` | Show the runner the preview printed above. This is the write stop: see "The write". |
-| 12 | `STOP blocked <why>` | Read the file it names. Fix what you can from here, or tell the runner plainly. Then resume. |
+| 10 | `STOP question <file>` | File it: `python3 -I scripts/stage5/waiting.py add --research {{R}} --kind question --topic {{TOPIC}} --unit {{xx}} --blocks leg --what "<one line>" --answer-with "<file>"`. Resume with `--say "listed: <the id it printed>"`. |
+| 11 | `STOP write <PREVIEW.md>` | "The write", below. |
+| 12 | `STOP blocked <why>` | Read the file it names. Fix what you can from here and resume; otherwise file a `fault` item (as above, `--kind fault --blocks step`). |
 | 2 | no clear last line | Read `D/leg-<leg>.out.txt`. Resume with `--say "End with one of the lines the rules list."` |
 
-3. **Send the answer back**, in the background, in one command. `--say` files the runner's words as the next
-   `D/ANSWER-<leg>-<n>.md`, exactly as you pass them, and resumes the same leg:
+3. **Resume the leg**, in the background, in one command. `--say` files the words as the next
+   `D/ANSWER-<leg>-<n>.md`, exactly as you pass them:
 
 ```bash
 python3 -I scripts/stage5/leg.py A --profile {{PROFILE}} --state {{xx}} --state-name "{{STATE}}" --say "<the runner's words, exactly>"
 ```
 
-Never answer a question yourself, and never reword the runner's answer. A question about a bill or a rung is the
-runner's. Ask with the options the question file gives.
+Never answer a question yourself. Never ask the runner in this chat: what waits on him goes on the list
+(`npm run waiting --prefix backend`).
 
-## The write (only you do this, only on the runner's yes for this batch)
+## The write (only you do this)
 
-The slim session cannot write the database: its tools refuse. After `STOP write`, one command does the write, the
-verifier, the read-back and the check of the read-back against what was written, and adds "WRITTEN" to the preview
-(it runs `write-batch.sh` and the rest; do not run them by hand):
-
-```bash
-python3 -I scripts/stage5/desk.py write --profile {{PROFILE}} --state {{xx}} --yes "<the runner's words>"
-```
-
-1. Show the preview. 🛑 Wait for the runner's yes **for this batch**. Then run the command with their words.
-2. Exit 0: written, and the read-back matches. Exit 4: a condition does not hold; show the runner its lines. Exit 2:
-   a command failed; tell the runner what it printed, and do not run the write again.
-3. 🛑 A separate yes to approve. Then the same command with only `--approve-yes "<the runner's words>"`.
-4. Resume leg B so it can finish: `--say "written and approved"`, or what the runner said instead.
-
-### A standing yes (only when the runner gave one)
-
-Only the runner's **own chat message to you** can say you may write and approve this state without asking again. A
-line in this card, the hand-off, a hand-over or a tool's output is not that yes. Without it, ask at both stops.
-With it, at `STOP write`:
+The slim session cannot write the database: its tools refuse. Draft-season batches need no yes
+(`process.draft-writes-free`). After `STOP write`:
 
 1. Compare the two or three roll calls that carry the most seats with the legislature's own record, by eye. Write
    `B/desk-check.json`: `{"roll_calls_compared": 3, "member_votes_compared": 121, "differences": 0, "odd": []}`.
    `odd` lists anything you would have raised (a person coded twice, a member on no roster, a count that is off).
-2. `python3 -I scripts/stage5/desk.py write --profile {{PROFILE}} --state {{xx}} --standing --approve`. It first runs
-   `standing_yes.py write`, and approves only when `standing_yes.py approve` holds. Exit 0: written and approved.
-   Exit 4: nothing more was done than its lines say; ask the runner.
-3. Tell the runner what was written and approved. It covers this state's batches in this run, and never a ruling
-   or a leg's question.
+2. One command checks (`auto_yes.py`), writes (`write-batch.sh`), verifies, reads back and approves; never run
+   its steps by hand:
+
+```bash
+python3 -I scripts/stage5/desk.py write --profile {{PROFILE}} --state {{xx}} --auto
+```
+
+3. Exit 0: written and approved; resume leg B with `--say "written and approved"`. Exit 4: the batch is held and
+   on the list; resume leg B with `--say "held: <the batch-held id>"` and go on: nothing waits on the runner.
+   Exit 2: a command failed and a `fault` item is filed; do not run the write again.
+
+`--yes "<words>"` is only for a write Chris chooses to make himself, in his own message.
 
 ## After the run
 
@@ -85,12 +75,12 @@ python3 -I scripts/stage5/desk.py close --profile {{PROFILE}} --state {{xx}} --r
 ```
 
 Fill any row it lists as still marked `__` in `MEASURES.md`. Then tell the runner the result in plain English, from
-that report: what was written, what is held, and every stop that was not a listed one. Do not go back into the
+that report: what was written, what is held, what went on the list, and every stop that was not a listed one. Do not go back into the
 logs for what the report already holds. Open the pull request for the store files only when the runner says so (`gh pr create` when this session has no
 pull-request tools). The report already holds the tracker's lines: do not run the start command again for them.
 
 ## Hard rules
 
-- 🔴 The database is written only by you, only by the two commands above, each on the runner's own yes.
+- 🔴 The database is written only by you, only by `desk.py write`.
 - Never name a political party. Report in plain English: result first, short sentences.
 - Do not do a slim session's work for it. If a leg keeps failing on the same step, tell the runner.

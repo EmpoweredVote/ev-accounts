@@ -10,8 +10,7 @@ file, STAGE5.md, the runbook or the tools README from end to end: open only the 
 - Full text when a step says so: `{{SKILL}}/STAGE5.md` (cited as "STAGE5 §n") and
   `{{BACKEND}}/scripts/stage5/README.md` ("README").
 - Templates: `{{SKILL}}/templates/`.
-- This session ends with `{{S}}/{{xx}}/HANDOVER-A.md` and the runner's answers at stop 1. Session B is a separate
-  fresh session; its card is `{{CARD_B}}`.
+- This session ends with `{{S}}/{{xx}}/HANDOVER-A.md`. Session B is a separate fresh session; its card is `{{CARD_B}}`.
 
 ## Hard rules
 
@@ -21,8 +20,7 @@ file, STAGE5.md, the runbook or the tools README from end to end: open only the 
 - Own worktree; scan staged changes for secrets; commit by `--pathspec-from-file`; confirm with `git log -1 --stat`.
 - One folder per state for anything a tool writes in bulk: `{{S}}/{{xx}}/…`. Never import from a folder that holds
   other states' files.
-- A stop that is not listed below is a finding: write down what caused it.
-- Report in plain English, result first.
+- A stop that is not listed below is a finding: write down what caused it. Report in plain English, result first.
 
 ## This legislature
 
@@ -44,11 +42,11 @@ by hand and writes them down at hand-over (step A6).
 
 | # | When | The runner decides |
 |---|---|---|
-| 0 | At the start | One standing yes for the state: set up, search, add sponsored bills, code, prepare the preview. |
-| 1 | After the bill table | Every flagged bill and the stub list. (Both-sides people are one-person cases: never asked.) |
+| 1 | After the bill table, **only while** `{{PROFILE}}` lacks `"bill_readers_calibrated": true` | Every flagged bill the rulings do not settle. |
 
-**Never wait for stop 1 inside this session.** Write the question sheet and the hand-over first (step A6), ask, and
-apply the answers as the last act.
+With the readers calibrated there is no stop: what waits on the runner goes on the list (SKILL.md "The list").
+Both-sides people are one-person cases, never asked. Never wait for stop 1 inside this session: write the question
+sheet and the hand-over first (A6), ask, and apply the answers as the last act.
 
 ## Steps
 
@@ -80,45 +78,52 @@ a check that proved blind):
   rebuilt from the member-id map; never edit it. Check each lead in `{{S}}/legiscan/idmap-leads-{{xx}}.tsv` on name
   **and chamber** against the legislature's own list. Fix it with a `manual` map row (a migration) or a name override
   for `convert.py`, or write why not in its `decision` column (`refused: a namesake …`). A member seated after the newest dataset goes in
-  `{{S}}/{{xx}}/no-legiscan-record.tsv` (`<politician_id>\t<reason>`), and on the stop 1 sheet.
+  `{{S}}/{{xx}}/no-legiscan-record.tsv` (`<politician_id>\t<reason>`).
 - **4 sponsors.** Read the "re-file trim" line. A note for the triage agent about this state's titles goes in
-  `{{S}}/{{xx}}/triage-note.md` before the step. Stubs go to stop 1.
+  `{{S}}/{{xx}}/triage-note.md` before the step.
 - **5 texts.** The state's own text fetch, `{{S}}/legiscan/scripts/fetch_texts_{{xx}}.py`: write it if there is none
   (which version to read, and how new and struck words are marked, are this legislature's). Note both for the hand-over.
 - **6 fill.** `{{S}}/legiscan/FILL-BRIEF-{{xx}}.md`, in this legislature's own words. On a miss, fix the fetch or the
-  fill, never the check. The step plants one changed number itself and stops if the check passes it.
+  fill, never the check.
 - **7 store.** 🔴 **A core bill with no readable text is settled here, not in session B** (Colorado: 66 people coded
   again). Where `robots.txt` allows the bill's page, save the legislature's own summary and merge it as
-  `bill_merge.py`'s header says; `check` then wants its row flagged, and stop 1 asks if summaries may stand.
+  `bill_merge.py`'s header says; `check` then wants its row flagged for A5.
   After the pre-fill, every person it reports with no vote must be a non-legislator or in the no-record file.
 - **8 table.** A state's note on how its texts mark changes goes in `{{S}}/{{xx}}/billtable-note.md` before the step.
   `check` must end at 0 problems. Then:
 
-**A5. Flags and questions.** `{{S}}/bill-questions-{{xx}}.md` lists every flagged bill and bills older than the data
-on disk. 🔴 **Each of those goes on the stop 1 sheet with its people** (hold them, drop
-the rung, or build a path): a page the reader opens is not a vote the recipe can place (Oregon: 9 people held at
-step 7). Settle each flag the rulings in `{{S}}/coder-rulings.md` settle. Write the rest as grouped questions, each
-with the people it affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md`. Detail: STAGE5 §3b. Both-sides people are not in
-the file and never asked: `questions` adds them to `{{S}}/one-person-cases.tsv` (STAGE5 §4b).
+**A5. Flags.** `{{S}}/bill-questions-{{xx}}.md` lists every flagged bill and bills older than the data on disk.
+🔴 **A flag keeps that bill's people out of the record script; never write an answer into `flag`.** Detail: STAGE5 §3b.
 
-🔴 **A flag is an open question: any text in it keeps that bill's people out of the record script.** Close each
-one with `settle` (now for flags the rulings settle, after stop 1 for the rest); never write an answer into `flag`.
-Then `check` must print `0 flagged`:
+1. **First**, `settle` each flag the rulings in `{{S}}/coder-rulings.md` settle, citing the ruling id:
 
 ```bash
 python3 -I scripts/stage5/bill_table.py settle {{S}}/bill-table-{{xx}}.json <bill id>...|--all --answer "<the ruling, or the runner's words>"
 python3 -I scripts/stage5/bill_table.py check {{S}}/bill-table-{{xx}}.json --ids {{S}}/batches/{{xx}}-ids.txt
 ```
 
-**A5b. Before asking: probe the write.** Two checks that otherwise surface in session B:
+2. **Then, if the profile says `"bill_readers_calibrated": true`**, two blind Opus readers decide the rest:
 
-1. Can our reader open this legislature's roll-call pages? Read each host's `robots.txt` and fetch one roll-call
-   page. If not, put "where do we read roll calls" on the stop 1 sheet. (A host the profile marks
-   "blocked" needs no probe.)
+```bash
+python3 -I scripts/stage5/bill_readers.py prompts --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --out {{S}}/{{xx}}/readers --state {{xx}}
+python3 -I scripts/stage5/wave.py {{S}}/{{xx}}/readers/jobs.tsv --out {{S}}/waves/{{xx}}-readers --add-dir {{S}}/{{xx}}/readers
+python3 -I scripts/stage5/bill_readers.py settle --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers --research {{R}} --state {{xx}}
+```
+
+   Agreement settles the bill. A split (`bill-split`), two "cannot read" (`fault`) and a bill left for the runner
+   (a `question` item you file) stay flagged. Not calibrated: write the rest, with the people each
+   affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
+3. A bill older than the data on disk: a vote the recipe cannot place holds its person (Oregon: 9 held at step 7).
+
+**A5b. Probe the write.** Stubs and roll-call hosts are not asked: stubs stay unfilled (Stage 4 yes #1 approved the
+triage sentences that sort them), and roll calls are read from the hosts in the legislature profile.
+
+1. Read each host's `robots.txt` and fetch one roll-call page (a host the profile marks "blocked" needs no probe).
+   One the reader cannot open is a `fault` item (`waiting.py add --kind fault --blocks step`).
 2. Does every core-bill vote of an in-scope person carry a chamber, a date and a tally? List any without.
 
-**A6. Hand-over, then stop 1.** Write `{{S}}/{{xx}}/HANDOVER-A.md` (ten parts, below). 🛑 **Stop 1:** show the
-questions and the stub list. On the answers: write each one word for word under `## {{STATE}} notes {state:{{xx}}}`
+**A6. Hand-over, then stop 1 (only when not calibrated).** Write `{{S}}/{{xx}}/HANDOVER-A.md` (ten parts, below).
+🛑 **Stop 1:** show the questions. On the answers (or Chris's answer to a list item): write each one word for word under `## {{STATE}} notes {state:{{xx}}}`
 in `{{S}}/coder-notes.md` (never in `coder-rulings.md`: it is generated, and a hand edit there is refused), naming
 every person a ruling is about; then rebuild the sheet with `npm run rulings --prefix backend -- build --coder-sheet {{S}} --topic {{TOPIC}}`.
 An answer that is a general rule (it would settle the same question for another person, state or topic) is also
@@ -143,8 +148,8 @@ python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --
 4. Bills, with counts: scanned, core, sponsor candidates, triage fill / stub / skip, re-file trim, final core,
    texts filled and missing.
 5. Name fixes: each lead fixed (map row or name override) and each refused, from `idmap-leads-{{xx}}.tsv`.
-6. Bill table: path, `check` result, flagged, settled by earlier rulings, the runner's answers word for word with
-   the date, every `per_vote` entry, the stub list and the answer to it.
+6. Bill table: path, `check` result, flagged, settled by earlier rulings, settled by the readers, list items filed,
+   the runner's answers word for word with the date, every `per_vote` entry.
 7. Legislature quirks: "see `{{LEG_PATH}}`", plus only what is new or changed since it was verified, and the result
    of the two probes in A5b.
 8. Open items.

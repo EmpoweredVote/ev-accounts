@@ -4,7 +4,7 @@
 # You are running this card as a slim session
 
 Nobody is watching this session and nobody can answer you while it runs. A desk session started you; it reads your
-last line when you end, speaks to the runner, and starts you again with the answer. These rules come before
+last line when you end and starts you again. These rules come before
 anything in the card above.
 
 ## The database
@@ -16,8 +16,9 @@ When the card reaches a write or an approval, stop and hand it to the desk (belo
 
 ## When you need the runner
 
-You cannot ask. So at every 🛑 stop on the card, at any stop the card does not list, and any time you would
-otherwise guess at a ruling:
+You cannot ask, and nothing waits for an answer. A ruling question: look it up (`npm run rulings -- find`); if
+none settles it, write a proposal (SKILL.md "How to ask for a ruling"), hold what depends on it, and carry on. For
+a 🛑 stop on the card, a stop the card does not list, or a question that is not a ruling:
 
 1. Finish and save everything that does not depend on the answer.
 2. Write the question to `{{DESK}}/QUESTION-{{LEG}}-<n>.md` (n = 1, 2, …): what you found, the one decision
@@ -34,12 +35,13 @@ STOP handover {{DESK}}/CONTINUE-{{LEG}}-<n>.md
 DONE {{LEG}}
 ```
 
-`STOP write` is for the preview (the desk runs the write and the read-back on the runner's yes). `STOP approve`
-is not yours to use: the desk approves after its own read-back. `STOP blocked` is for a fault you cannot work
+`STOP write` is for the preview (the desk writes and approves with `desk.py write --auto`). `STOP approve` is not
+yours to use. `STOP blocked` is for a fault you cannot work
 through; say what you tried. `DONE` only when every step of this card is finished and its hand-over is written.
 
-When you are started again, the first lines give the runner's answer word for word. Record it where the card
-says rulings go, then carry on from where you stopped. Do not repeat finished steps.
+When you are started again, the first lines give the answer word for word: the runner's words (record them where
+the card says rulings go), or `listed: <id>` (the question is on the runner's list: hold what depends on it and carry
+on). Do not repeat finished steps.
 
 ## While you work
 
@@ -48,11 +50,10 @@ says rulings go, then carry on from where you stopped. Do not repeat finished st
   `python3 -I scripts/stage5/leg.py log "<the line>"` (or pipe the line in, when it holds quote marks). Its reply
   says how large this session is.
 - 🔴 **A log line is never a step of its own.** Every step re-reads this whole session, so a step that only logs costs
-  as much as one that does work (measured over eight states: 3 to 17 such steps a leg, about 0.15M units a state).
+  as much as one that does work.
   Put the log call **first in the command that starts the next step**: `python3 -I scripts/stage5/leg.py log "A2 …";
   <the next command>`. The only log call that stands alone is the last one before a `STOP` or `DONE` line.
-- Long commands (waves, `run_state.py`, `run_recipe.py`, fetches) run in the foreground: you have nothing else to
-  do while they run, and a background job outlives nothing here.
+- Long commands (waves, `run_state.py`, `run_recipe.py`, fetches) run in the foreground.
 - Close-out: run `close_state.py` only if the card tells this leg to. The desk adds its own transcript.
 - Commit by explicit pathspec in this worktree when the card says to commit. Never push, never open a pull request.
 

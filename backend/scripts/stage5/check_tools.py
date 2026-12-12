@@ -2517,7 +2517,9 @@ def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_s
     T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
     rules = open(f'{T}/stage5-slim-rules.md').read(); deskT = open(f'{T}/stage5-card-desk.md').read()
     for word in ('gun', 'firearm', 'voter', 'rung 5', '1,2,3'): assert word not in rules and word not in deskT, f'a slim-session template names {word!r}'
-    assert 'never write the database' in rules and 'only on the runner\'s yes' in deskT
+    assert 'never write the database' in rules and 'desk.py write --profile {{PROFILE}} --state {{xx}} --auto' in deskT and 'npm run waiting' in deskT
+    assert 'listed: <id>' in rules and 'listed: <the id it printed>' in deskT, 'a STOP question goes on the list and the leg resumes'
+    for gone in ('standing', '--approve-yes', "runner's yes for this batch"): assert gone not in deskT, f'the desk card still offers {gone!r}'
     def leg(reply, *a, which='A'):
         open(f'{C}/reply.txt', 'w').write(reply)
         for f in ('call.json', 'calls.jsonl', 'n.txt'):
@@ -2547,7 +2549,7 @@ def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_s
         p, c = leg(reply, which='B'); assert p.returncode == code, (reply, p.returncode, p.stdout)
     open(f'{t}/empty.md', 'w').write('  \n'); p, c = leg('DONE B', '--answer', f'{t}/empty.md', which='B'); assert p.returncode != 0 and c is None, 'an empty answer is not sent'
     run('session_card.py', 'desk', '--profile', P, '--state', 'zz', '--state-name', 'Zedland', '--out', f'{t}/desk.md')
-    d = open(f'{t}/desk.md').read(); assert '{{' not in d and f'{D}' in d and 'write-batch.sh' in d and 'leg.py A --profile' in d and 'standing_yes.py write' in d and "own chat message" in d and len(d) < 6500
+    d = open(f'{t}/desk.md').read(); assert '{{' not in d and f'{D}' in d and 'write-batch.sh' in d and 'leg.py A --profile' in d and 'desk.py write --profile' in d and '--auto' in d and 'waiting.py add' in d and '--kind question' in d and 'standing' not in d and len(d) < 6500
     # the write script itself refuses in a slim session, before it runs the writer
     open(f'{bin_}/npx', 'w').write('#!/bin/sh\necho ran >> "$STUB_DIR/npx.txt"\n'); os.chmod(f'{bin_}/npx', 0o755); os.makedirs(f'{t}/b')
     go = lambda mode, e: subprocess.run(['zsh', os.path.join(TOOLS, 'write-batch.sh'), S, f'{t}/b', 'made-up-topic', 'state:zz', mode], capture_output=True, text=True, env=e, cwd=t)

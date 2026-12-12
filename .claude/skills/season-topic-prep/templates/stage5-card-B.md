@@ -14,8 +14,8 @@ not read session A's history: open only the section a step names.
 
 ## Hard rules
 
-- 🔴 The only database writes are the batch write (stop 3) and the approval (stop 4), each on the runner's own yes
-  for this batch. `--season draft` on every step. No migration.
+- 🔴 The only database writes are the batch write and the approval, run by the desk (`desk.py write --auto`) after
+  `STOP write`. `--season draft` on every step. No migration.
 - 🔴 Opus is the coder for every judgment. Searchers save what they find and decide nothing. A coder reads only
   saved findings.
 - 🔴 Never show a coder its first code, the script's code, or which people are a check or a control.
@@ -46,9 +46,9 @@ by hand. Session A writes them down at hand-over (`legislature.py new {{xx}} --n
 
 | # | When | The runner decides |
 |---|---|---|
-| 2 | After the early check, only if it finds a problem | Fix the rungs first, or carry on. |
-| 3 | After `PREVIEW.md` | Write, for this batch. |
-| 4 | After the write and read-back | Approve. |
+| 2 | The early check over its bar | Fix the rungs first, or carry on: a ladder proposal on the list. |
+
+Anything else that waits on the runner is a list item (`waiting.py add`, SKILL.md "The list"); the run goes on.
 
 ## Steps
 
@@ -77,8 +77,8 @@ data: skip the legislature's own lists").
 
 When it stops, it prints why and the `--from N` to resume with. Read `{{S}}/{{xx}}/run/step-N.log`.
 
-- **Exit 4 at step 1:** the standing check failed. No script code was released. 🛑 Show the runner both codes
-  (an unlisted stop). Until the runner rules, Opus codes every script person.
+- **Exit 4 at step 1:** the standing check failed; no script code was released. Opus codes every script person, and
+  you file a `fault` item with both codes (`--blocks none`). No stop.
 - **Exit 10, codes sent back:** code those people again with one command, then resume. Never fix a code by hand,
   and never write a send-back prompt by hand: the round builds a brief that holds only those people.
 
@@ -90,10 +90,9 @@ python3 -I scripts/stage5/run_state.py --profile {{PROFILE}} --state {{xx}} --ro
   `--round r2 --ids <file of ids> --why <file: one or two sentences>`. Old codes are kept in
   `{{S}}/{{xx}}/codes-before-<name>/`.
 - **Exit 10, search files refused:** fix each file or brief that person again, import the folder again, resume.
-- **Exit 4 at step 6:** a control person changed. `reopened.tsv` lists the group to search and code after all.
-  Report it. A line "moved within the same side" is not a stop: report each such person (from, to, the source).
-- **Exit 4 at step 7:** 🛑 **stop 2.** Doesn't fit is over 1 in 5, or one theme is over 1 in 10. Show the split and
-  the themes, ask one question, recommend one answer. Detail: STAGE5 §5.
+- **Exit 4 at step 6:** a control person changed. Search and code the group in `reopened.tsv`; a line in your
+  report, no stop. So is each person "moved within the same side" (from, to, the source).
+- **Exit 4 at step 7:** stop 2, as B8.
 - **Exit 2:** a command failed. Fix the cause; do not work around the step by hand.
 
 Each step's own commands, if you must run one alone: `run_state.py … --print`. Write down the search target (the
@@ -108,7 +107,7 @@ its own measurement and the runner's ruling for this topic (STAGE5 "Pilot rule")
 {{/SKIP}}
 
 **B7. Bills the searchers named.** List bill ids in the new findings that have no stored bill. Fill those on the
-question and add their bill-table rows (settle any flag with the runner first). Run the pre-fill again (card A's
+question and add their bill-table rows (settle any flag as card A's A5 does). Run the pre-fill again (card A's
 A4 command): it writes the findings on the new bills, and until then nobody holds one. Then ask who can move:
 `bill_table.py affected {{S}}/bill-table-{{xx}}.json <new bill ids> --ids {{S}}/batches/{{xx}}-ids.txt --out <file>`.
 "NO VERDICT" means the pre-fill has not run. Re-code only the people it lists
@@ -124,8 +123,9 @@ npm run topic:stage5-theme-prompt --prefix backend -- --topic {{TOPIC}} --season
 ```
 
 Theme pass as one Opus agent; run the report again with `--themes`. Exit 3: fix the failed codes first.
-🛑 **Stop 2 only on exit 4** (doesn't fit over 1 in 5, or one theme over 1 in 10): show the split and the themes,
-ask one question, recommend one answer. Detail: STAGE5 §5.
+🛑 **Stop 2 only on exit 4** (doesn't fit over 1 in 5, or one theme over 1 in 10): file a ladder proposal (SKILL.md
+"How to ask for a ruling") with the split, the themes and one recommendation. It blocks the topic's coding and
+writes, so write the hand-over and end `DONE B`. Detail: STAGE5 §5.
 
 {{#LEG}}
 **B9. Write recipe.** Write `B/recipe.json` exactly as below (the votes mode and hosts come from the legislature
@@ -167,17 +167,15 @@ each hand fix. Detail: STAGE5 §7 "The recipe, in order".
 
 🔴 **LegiScan is read from the datasets on disk, not the live API.** `run_recipe.py` and `write-batch.sh` set this
 themselves whenever `{{S}}/legiscan/ds` holds this state, and step 7 prints which was read and the newest roll call on
-disk. Never ask the runner about the monthly cap while datasets exist. The live API is the exception: a vote later
-than the datasets, or a bill they do not hold. Stop and ask the runner then; on yes, add `"legiscan_live": true` to
-`recipe.json`. A step-7 stop on "NO LegiScan line" means find the cause first (`legiscan/no-line.json`), not hold.
+disk. The live API is for a vote later than the datasets or a bill they do not hold: add `"legiscan_live": true` to
+`recipe.json`; it runs inside the research share's counted gate (CA_0459), and a refusal is a `fault` item. A step-7 stop on "NO LegiScan line" means find the cause first (`legiscan/no-line.json`), not hold.
 
 **B10. Preview.** Write `B/PREVIEW.md` (STAGE5 §7 step 13). `run_recipe.py` ends by printing "On yes, the desk
-runs": copy those lines in as they are, never retype them. 🛑 **Stop 3.**
+runs": copy those lines in as they are, never retype them. Unless this topic's own-words hold is retired (STAGE5 §8),
+write `B/approve-skip.txt`: the full name of each own-words seat, one per line. End `STOP write {{S}}/write/{{xx}}-01/PREVIEW.md`.
 
-**B11. Write, read back, approve.** On yes: `write-batch.sh {{S}} {{S}}/write/{{xx}}-01 {{TOPIC}} state:{{xx}} apply`,
-the verifier with `--apply`, `readback.ts`. Counts must match the preview. 🛑 **Stop 4**, then `approve-batch.ts`
-and read back again. Skip own-words seats at approval unless this topic's blind check has passed (root CLAUDE.md lists the topics that have; check it before a PREVIEW says they are held)
-(STAGE5 §8). Detail: STAGE5 §7 steps 14 and 15.
+**B11. The desk writes and approves** (`desk.py write --auto`) and resumes you with what it did; a held batch is
+a list item. Detail: STAGE5 §7 steps 14 and 15.
 
 **B12. Close out, as the session's last act.**
 
