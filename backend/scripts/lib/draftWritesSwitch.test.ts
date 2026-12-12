@@ -30,6 +30,20 @@ describe('draftWritesFree (spec 5.3)', () => {
     const p = join(dir, 'quoted.md'); writeFileSync(p, '---\nstatus: "active"\n---\n');
     process.env.STAGE5_SWITCH_FILE = p; expect(draftWritesFree().ok).toBe(false);
   });
+  it('outside test mode an override is ignored and the real ruling is read', () => {
+    const saved = { V: process.env.VITEST, T: process.env.STAGE5_TEST };
+    try {
+      delete process.env.VITEST; delete process.env.STAGE5_TEST;
+      process.env.STAGE5_SWITCH_FILE = ruling('replaced');
+      const r = draftWritesFree();
+      expect(r.why).toContain('ignored outside test mode');
+      expect(r.why).not.toContain('replaced');
+      expect(r.why).not.toMatch(/missing|no front matter|not closed|no status line/);
+    } finally {
+      if (saved.V !== undefined) process.env.VITEST = saved.V;
+      if (saved.T !== undefined) process.env.STAGE5_TEST = saved.T;
+    }
+  });
   it('the real ruling parses and has a status line (any value)', () => {
     const r = draftWritesFree();
     expect(r.why).not.toMatch(/missing|no front matter|not closed|no status line/);

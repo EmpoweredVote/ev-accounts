@@ -21,8 +21,10 @@ means the check relied on the file not existing (a held.txt, a waiting.jsonl or 
 must make the log stale). `files` also holds the inputs the write itself reads that no condition opens (write_inputs).
 `globs` maps every pattern a condition searched (early-check reports, check-db-*, readback-*, claude-checks/*.json) to
 the files it matched: a file matching it later, or one gone, makes the log stale. `examined` is the count of rows or
-files the condition read. STAGE5_OWN_WORDS_FILE (tests and tool copies only) points the own-words condition at another
-ruling file; its path is printed in that condition's detail and the file is hashed.
+files the condition read. `rulings` records the ruling files read: {"switch": path, "own_words": path or null}.
+STAGE5_SWITCH_FILE and STAGE5_OWN_WORDS_FILE are honoured ONLY in test mode (STAGE5_TEST=1, set by check_tools.py);
+outside it a set override is ignored and the condition's detail says so, and verify_log refuses a log whose ruling
+files are not the repo's own.
 
 Every set has `switch` (process.draft-writes-free is active). The rest:
 
@@ -87,6 +89,7 @@ USAGE = 'auto_yes.py check batch-write|batch-approve|summary-write|source-batch 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OWN_WORDS_RULING = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))),
                                 '.claude', 'skills', 'season-topic-prep', 'rulings', 'stage5.own-words-hold.md')
+SWITCH_RULING = os.path.join(_switch._REPO, _switch.RULING)
 
 
 class NoVerdict(Exception):
@@ -378,8 +381,17 @@ def c_approve(x):
     return not bad, n, '; '.join(bad) or 'the write ran clean and the read-back equals it; every review row pending'
 
 
+def own_words_path():
+    """(the own-words ruling to read, a note when an override was set and ignored). STAGE5_OWN_WORDS_FILE is honoured
+    only in test mode (STAGE5_TEST=1), like STAGE5_SWITCH_FILE: outside it, one environment variable must not be able
+    to retire the own-words hold."""
+    o = os.environ.get('STAGE5_OWN_WORDS_FILE')
+    if o and _switch.test_mode(): return os.path.abspath(o), f' (ruling file {o}: STAGE5_OWN_WORDS_FILE, test mode)'
+    return OWN_WORDS_RULING, (' (STAGE5_OWN_WORDS_FILE is set but ignored outside test mode)' if o else '')
+
+
 def own_words_retired(topic):
-    p = watch(os.environ.get('STAGE5_OWN_WORDS_FILE') or OWN_WORDS_RULING)
+    p = watch(own_words_path()[0])
     if not os.path.exists(p): return False, f'{p} is missing'
     t = open(p, encoding='utf-8').read()
     fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
@@ -397,7 +409,7 @@ def c_own_words(x):
                     and (r.get('value') or '').strip() not in ('', '0')})
     topic = x.recipe.get('topic') or ''
     retired, why = own_words_retired(topic)
-    if os.environ.get('STAGE5_OWN_WORDS_FILE'): why += f' (ruling file {os.environ["STAGE5_OWN_WORDS_FILE"]}, STAGE5_OWN_WORDS_FILE)'
+    why += own_words_path()[1]
     watch(os.path.join(x.b, 'approve-skip.txt'))
     if not seats: return True, len(rows), f'no own-words seat in {len(rows)} row(s)'
     if retired: return True, len(rows), f'{len(seats)} own-words seat(s); {why}'
@@ -568,9 +580,9 @@ def write_inputs(which, x):
     if which in ('batch-write', 'batch-approve'):
         out = [os.path.join(b, f) for f in verify + ['skip-ids.txt', 'pids.txt', 'pids-write.txt']]
         if S:
-            out += [os.path.join(S, 'roster.tsv'), os.path.join(S, 'quote-checks.jsonl')]
-            p = os.path.join(b, 'pids-write.txt')
-            if os.path.exists(p): out += [os.path.join(S, 'codes', f'{l.strip()}.json') for l in open(p) if l.strip()]
+            # topic-stage5-write.ts reads and parses EVERY <research>/stage5/codes/*.json, then keeps the topic's codes of
+            # roster people: all are hashed, and the folder's listing is a glob, so a new code file stales the log too
+            out += [os.path.join(S, 'roster.tsv'), os.path.join(S, 'quote-checks.jsonl')] + gglob(os.path.join(S, 'codes', '*.json'))
         return out
     if which == 'summary-write':
         out = [os.path.join(b, f) for f in ('summaries.jsonl', 'people.json', 'checks.jsonl', 'rulings.jsonl')]
@@ -629,7 +641,9 @@ def main(argv=None):
     log = {'set': which, 'version': VERSION, 'ruling': RULING, 'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
            'conditions': [{'name': n, 'held': h, 'examined': k, 'detail': d} for n, h, k, d in conds],
            'files': {os.path.relpath(p, b): s for p, s in files.items()},
-           'globs': {os.path.relpath(g, b): [os.path.relpath(p, b) for p in fs] for g, fs in globs.items()}, 'ok': ok}
+           'globs': {os.path.relpath(g, b): [os.path.relpath(p, b) for p in fs] for g, fs in globs.items()},
+           'rulings': {'switch': os.path.abspath(_switch.ruling_path()[0]),
+                       'own_words': own_words_path()[0] if which == 'batch-approve' else None}, 'ok': ok}
     if not no_log:
         with open(log_path(b, which), 'w') as fh: json.dump(log, fh, indent=1); fh.write('\n')
     bad = [c for c in conds if not c[1]]
@@ -655,10 +669,12 @@ def verify_log(path, want_set):
     if not isinstance(conds, list) or not conds: bad.append('the log has no conditions')
     else:
         want_names = [n for n, _ in CONDITIONS.get(want_set, [])]
-        got_names = [c.get('name') for c in conds if isinstance(c, dict)]
+        got_names = [c.get('name') if isinstance(c, dict) else None for c in conds]
         if got_names != want_names:
             bad.append(f'the log lists conditions {got_names}, not every condition of {want_set}: {want_names}')
         for c in conds:
+            if not isinstance(c, dict):
+                bad.append(f'a condition entry is not an object: {str(c)[:60]}'); continue
             if not c.get('held'): bad.append(f'condition {c.get("name")} did not hold')
             if not (isinstance(c.get('examined'), int) and c['examined'] > 0): bad.append(f'condition {c.get("name")} examined nothing')
     if log.get('ok') is not True: bad.append('the log is not ok')
@@ -672,6 +688,13 @@ def verify_log(path, want_set):
                 if os.path.exists(p): bad.append(f'{rel} appeared since the check')
             elif not os.path.isfile(p): bad.append(f'{rel} is gone since the check')
             elif sha256(p) != want: bad.append(f'{rel} changed since the check')
+    rul = log.get('rulings')
+    if not isinstance(rul, dict) or not rul.get('switch'): bad.append('the log does not record its ruling files')
+    elif not _switch.test_mode():
+        if os.path.abspath(rul['switch']) != os.path.abspath(SWITCH_RULING): bad.append(f'the log read the switch from {rul["switch"]}, not the repo\'s ruling')
+        if rul.get('own_words') and os.path.abspath(rul['own_words']) != os.path.abspath(OWN_WORDS_RULING):
+            bad.append(f'the log read the own-words hold from {rul["own_words"]}, not the repo\'s ruling')
+    if want_set == 'batch-approve' and isinstance(rul, dict) and not rul.get('own_words'): bad.append('the log does not record the own-words ruling it read')
     globs = log.get('globs')
     if not isinstance(globs, dict): bad.append('the log has no globs map')
     else:

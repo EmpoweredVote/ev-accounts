@@ -3300,6 +3300,8 @@ def ay_batch(t):
     J('season.json', {'id': 's3', 'number': 3, 'name': 'Season 3', 'status': 'draft'})
     W('pids-write.txt', 'a\nb\nc\n')
     W('evidence.csv', 'full_name,topic_key,source_url,snippet,snippet_index\nAnn A,tp,https://x/1,voted yes,1\n')
+    os.makedirs(f'{S}/codes')
+    for pid in ('a', 'b', 'c', 'z'): json.dump({'politician_id': pid, 'topic_key': 'tp', 'outcome': 'seated', 'value': 3}, open(f'{S}/codes/{pid}.json', 'w'))
     open(f'{S}/early-check-xx1.md', 'w').write("# Stage 5 early check — tp (state:xx)\n\n**Continue.** Doesn't fit is 1 of 10 people with on-topic evidence (10%); no theme is over 1 in 10.\n")
     # a held person who is NOT in this batch, a closed bill split of a person who is, an open one of another person,
     # and an open item of another kind naming a person in the batch: none of them holds anyone here
@@ -3391,7 +3393,10 @@ def _ay_write_files(t, B, log):
     held = next(c for c in log['conditions'] if c['name'] == 'no-held-person'); assert held['examined'] == 3, held
     assert f['evidence.csv'] != 'absent' and f['stances.csv'] == 'absent' and f['legiscan/no-line.json'] != 'absent', 'the write\'s own inputs are hashed too'
     assert f['politicians-before-held.json'] == 'absent', 'a file held_names relied on being absent'
-    assert log['globs'] == {'../../early-check*.md': ['../../early-check-xx1.md']}, log['globs']
+    assert log['globs'] == {'../../early-check*.md': ['../../early-check-xx1.md'],
+                            '../../codes/*.json': [f'../../codes/{p}.json' for p in ('a', 'b', 'c', 'z')]}, log['globs']
+    assert '../../codes/z.json' in f, 'the write parses every code file, not only those of the ids it writes'
+    assert log['rulings'] == {'switch': os.path.abspath(f'{t}/switch-on.md'), 'own_words': None}, log['rulings']
 
 
 ay_clean('auto_yes_batch_write_holds_on_a_clean_batch_and_logs_hashes', 'batch-write', ay_batch, _ay_write_files)
@@ -3500,6 +3505,44 @@ def auto_yes_gives_no_verdict_on_an_empty_batch(t):
 
 
 @check
+def auto_yes_own_words_override_is_ignored_outside_test_mode(t):
+    """STAGE5_OWN_WORDS_FILE can retire the own-words hold for a topic; outside test mode (STAGE5_TEST=1) it is ignored,
+    the repo's ruling is read (topic tp is not retired there), the detail says so and the log names the real file."""
+    B, env = ay_batch(t)
+    p = ay('batch-approve', B, env={**env, 'STAGE5_TEST': ''})
+    log = ay_log(B, 'batch-approve'); ow = next(c for c in log['conditions'] if c['name'] == 'own-words-skipped-unless-blind-check-passed')
+    # (a tool copy run with --tools has no repo ruling beside it: there the real file reads as missing, still not retired)
+    assert not ow['held'] and 'ignored outside test mode' in ow['detail'] and ('not retired for tp' in ow['detail'] or TOOLS != HERE), ow
+    real = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'rulings', 'stage5.own-words-hold.md'))
+    if TOOLS == HERE: assert log['rulings']['own_words'] == real, log['rulings']
+    sw = next(c for c in log['conditions'] if c['name'] == 'switch'); assert 'ignored outside test mode' in sw['detail'], sw
+    assert p.returncode == 1, p.stdout
+
+
+@check
+def switch_override_is_ignored_outside_test_mode(t):
+    """STAGE5_SWITCH_FILE turns every automatic write on or off; it is honoured only in test mode (STAGE5_TEST=1).
+    Outside it, the real ruling is read, whatever the override says, and `why` says the override was ignored."""
+    sys.path.insert(0, TOOLS)
+    import importlib; sw = importlib.import_module('_switch'); importlib.reload(sw)
+    sys.path.remove(TOOLS)
+    os.makedirs(t); off = f'{t}/off.md'; open(off, 'w').write('---\nstatus: replaced\n---\n')
+    old = {k: os.environ.get(k) for k in ('STAGE5_SWITCH_FILE', 'STAGE5_TEST')}
+    try:
+        os.environ['STAGE5_SWITCH_FILE'] = off
+        ok, why = sw.draft_writes_free(); assert not ok and 'replaced' in why, (ok, why)
+        os.environ['STAGE5_TEST'] = ''
+        path, note = sw.ruling_path(); assert path == os.path.join(sw._REPO, sw.RULING) and 'ignored' in note, (path, note)
+        ok, why = sw.draft_writes_free()
+        real = open(path).read().split('---')[1] if os.path.exists(path) else ''
+        assert ok == bool(re.search(r'^status:\s*active\s*$', real, re.M)) and 'replaced' not in why and 'ignored outside test mode' in why, (ok, why)
+    finally:
+        for k, v in old.items():
+            if v is None: os.environ.pop(k, None)
+            else: os.environ[k] = v
+
+
+@check
 def standing_yes_alias_keeps_its_exit_codes(t):
     """standing_yes.py is now an alias for auto_yes.py's two old conditions: the same CLI, exit codes and messages,
     and none of the new conditions (no switch, season or early check needed)."""
@@ -3566,6 +3609,24 @@ def verify_log_refuses_a_changed_file_another_set_and_a_failed_condition(t):
         assert a.verify_log(A, 'batch-approve') == [], a.verify_log(A, 'batch-approve')
         shutil.copy(f'{B}/readback-1.txt', f'{B}/readback-2.txt')
         v = a.verify_log(A, 'batch-approve'); assert v == ['the files matching readback-*.txt changed since the check; new: readback-2.txt'], v
+        # every code file the write reads: another person's code edited, or a new code file, stales the log
+        p = ay('batch-write', B, env=env); assert p.returncode == 0, p.stdout
+        S5 = f'{t}/s3-prep-tp/stage5'; keep = open(f'{S5}/codes/z.json').read()
+        open(f'{S5}/codes/z.json', 'w').write(keep.replace('"value": 3', '"value": 5'))
+        assert a.verify_log(L, 'batch-write') == ['../../codes/z.json changed since the check'], a.verify_log(L, 'batch-write')
+        open(f'{S5}/codes/z.json', 'w').write(keep); open(f'{S5}/codes/y.json', 'w').write('{}')
+        v = a.verify_log(L, 'batch-write'); assert v == ['the files matching ../../codes/*.json changed since the check; new: ../../codes/y.json'], v
+        os.remove(f'{S5}/codes/y.json'); assert a.verify_log(L, 'batch-write') == []
+        # a malformed condition entry is refused, not raised
+        lg = json.load(open(L)); lg['conditions'].append('held'); json.dump(lg, open(L, 'w'))
+        v = a.verify_log(L, 'batch-write'); assert any('not an object' in x for x in v), v
+        # outside test mode, a log made from fixture ruling files is refused
+        p = ay('batch-approve', B, env=env); assert p.returncode == 0, p.stdout
+        os.environ['STAGE5_TEST'] = ''
+        try:
+            v = a.verify_log(A, 'batch-approve')
+            assert any('read the switch from' in x for x in v) and any('read the own-words hold from' in x for x in v), v
+        finally: os.environ['STAGE5_TEST'] = '1'
         open(L, 'w').write('{not json'); assert 'cannot be read' in a.verify_log(L, 'batch-write')[0]
     finally:
         if old is None: os.environ.pop('STAGE5_SWITCH_FILE', None)
