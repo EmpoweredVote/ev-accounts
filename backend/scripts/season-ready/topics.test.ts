@@ -259,6 +259,36 @@ describe('topic readiness (§9.2)', () => {
     expect(topicReadiness(snapTopic('cc', 7, REV(2)), ctx(r3.research)).reasons.join('\n')).toMatch(/2\. the Stage 5 queue lists no unit/);
   });
 
+  it('"no new people" needs every sign to agree: header-only queue, no written batch, no draft rows', () => {
+    const kk = (research: string) => decision(research, 'kk', 'keep', { audit: { revision_id: REV(1) } });
+    const zero = () => snapTopic('kk', 6, REV(1), {}, {});
+    // emptied file without its header: does not parse, not ready
+    const a = tempRoot(); kk(a.research);
+    put(join(a.research, 's3-prep-kk', 'stage5', 'STATE-QUEUE.md'), '# State queue\n\n(placeholder)\n');
+    const ta = topicReadiness(zero(), ctx(a.research));
+    expect(ta.facts.noNewPeople).toBe(false);
+    expect(ta.reasons.join('\n')).toMatch(/does not parse: no `\| Order \| State \| xx \|` header row/);
+    // header only, but a batch of this season is written
+    const b = tempRoot(); kk(b.research); queue(b.research, 'kk', []); batch(b.research, 'kk', 'ks-01');
+    const tb = topicReadiness(zero(), ctx(b.research));
+    expect(tb.facts.noNewPeople).toBe(false);
+    expect(tb.ready).toBe(false);
+    expect(tb.reasons.join('\n')).toMatch(/lists no unit, but the topic has written batches or draft-season rows/);
+    // header only, but the draft season holds outcomes for the topic
+    const c = tempRoot(); kk(c.research); queue(c.research, 'kk', []);
+    const tc = topicReadiness(snapTopic('kk', 6, REV(1), { seated: 4 }, {}), ctx(c.research));
+    expect(tc.facts.noNewPeople).toBe(false);
+    expect(tc.ready).toBe(false);
+    // ...or review rows
+    expect(topicReadiness(snapTopic('kk', 6, REV(1), {}, { resolved: 1 }), ctx(c.research)).ready).toBe(false);
+    // header only and nothing else: ready, and the page facts say why
+    const d = tempRoot(); kk(d.research); queue(d.research, 'kk', []);
+    const td = topicReadiness(zero(), ctx(d.research));
+    expect(td.reasons).toEqual([]);
+    expect(td.facts.noNewPeople).toBe(true);
+    expect(td.facts.noNewPeopleWhy).toMatch(/0 outcomes and 0 review rows; roster/);
+  });
+
   it('a decision with empty words fails item 0', () => {
     const r = tempRoot();
     keptTopic(r.research, 'aa');

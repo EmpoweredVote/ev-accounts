@@ -82,7 +82,7 @@ export function renderTopicPage(t: TopicState, sample: { seed: string; seats: st
     `- Full report's recommendation: ${f.recommendation ?? 'none in stage5/report.md'}`,
     `- Blind check for own-words seats: ${f.blindCheck}`,
     `- Audit (audit-chair-evidence.mjs): ${f.audit}`, '',
-    '## Stage 5 queue', '', ...(f.noNewPeople ? ['- no new people (queue empty)'] : f.units.length ? f.units.map((u) => `- ${u.unit}: ${u.status}`) : ['- no queue']), '',
+    '## Stage 5 queue', '', ...(f.noNewPeople ? [`- no new people (queue empty): ${f.noNewPeopleWhy}`] : f.units.length ? f.units.map((u) => `- ${u.unit}: ${u.status}`) : ['- no queue']), '',
     '## Bills the readers decided', '',
     ...(f.readerBills.length ? f.readerBills.flatMap((b) => [
       `- ${b.bill} (${b.table}): ${b.answered}; rung ${b.rung ?? 'none'}`,

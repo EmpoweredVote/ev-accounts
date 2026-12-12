@@ -14,7 +14,9 @@
  *     database in item 5 (no pending review row left unexplained), not from files: early batches were approved in
  *     bulk and carry no approval file of their own (voting-rights, gun-policy). A batch with no approval file is shown
  *     on the page.
- *     A kept topic whose queue file exists and lists no unit has no new people: items 2, 3 and the audit hold.
+ *     A kept topic has no new people (items 2, 3 and the audit hold) only when its queue file parses with its header
+ *     row and lists no unit, no batch of this season is written, and the snapshot holds 0 outcomes and 0 review rows.
+ *     A queue file without its header row does not parse: not ready.
  *  3. change/add: the early check passed (topic-profile.json `early_check_passed`, else an early-check*.md says
  *     **Continue.** and the newest is no STOP: auto_yes.py's reading) and `stage5/report.md` is written. keep: no early
  *     check; the doesn't-fit share of `stage5/report.md` is shown and one over the bar (more than 1 in 5) reopens the
@@ -51,6 +53,7 @@ export type Facts = {
   doesntFitShare: string | null;
   recommendation: string | null;
   noNewPeople: boolean;
+  noNewPeopleWhy: string | null;
   earlyCheck: string;
   fullReport: boolean;
   blindCheck: 'passed' | 'hold still on';
@@ -154,16 +157,19 @@ export function appliedRevisions(root: string, key: string) {
 }
 
 /** [order, xx, stopped] from a STATE-QUEUE.md table (desk.py queue_rows). */
-export function queueUnits(root: string, key: string): string[] | null {
+/** The queue's units, and whether its table header row (`| Order | State | xx | …`) is there; null when no file. */
+export function queueUnits(root: string, key: string): { units: string[]; header: boolean } | null {
   for (const q of [join(prepDir(root, key), 'stage5', 'STATE-QUEUE.md'), join(root, DESK_DIR, `STATE-QUEUE-${key}.md`)]) {
     const t = read(q);
     if (t === null) continue;
     const out: string[] = [];
+    let header = false;
     for (const line of t.split('\n')) {
       const c = line.split('|').map((x) => x.trim());
+      if (c.length > 4 && /^order$/i.test(c[1]) && /^xx$/i.test(c[3])) header = true;
       if (c.length > 4 && /^[a-z]{2}$/.test(c[3]) && (/^\d+$/.test(c[1]) || c[1].includes('🛑')) && !out.includes(c[3])) out.push(c[3]);
     }
-    return out;
+    return { units: out, header };
   }
   return null;
 }
@@ -358,6 +364,7 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
     doesntFitShare: df ? df[3] : null,
     recommendation: recommendationOf(report),
     noNewPeople: false,
+    noNewPeopleWhy: null,
     earlyCheck: ec.detail,
     fullReport: report !== null,
     blindCheck: ownWordsRetired(ctx.ownWordsRuling, key) ? 'passed' : 'hold still on',
@@ -398,12 +405,19 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
   }
 
   // 2. every queue unit written and approved, or held by an item that blocks nothing
-  const units = queueUnits(root, key);
-  // a kept topic whose queue file exists and lists no unit has no new people: items 2, 3 and the item-5 audit hold
-  const noNewPeople = kind === 'keep' && units !== null && units.length === 0;
+  const q = queueUnits(root, key);
+  const units = q && q.header ? q.units : null;
+  const total = (r: Record<string, number>) => Object.values(r).reduce((a, b) => a + b, 0);
+  // "No new people" (a kept topic skips items 2, 3 and the audit) only when every sign agrees: the queue file parses
+  // with its header and lists no unit, no batch of this season is written, and the draft season holds no outcome and
+  // no review row for the topic. Anything else is a normal kept topic.
+  const noNewPeople = kind === 'keep' && units !== null && units.length === 0 && !batches.some((b) => b.written)
+    && total(facts.outcomes) === 0 && total(facts.review) === 0;
   facts.noNewPeople = noNewPeople;
-  if (units === null) reasons.push('2. no Stage 5 queue (stage5/STATE-QUEUE.md)');
-  else if (!units.length && !noNewPeople) reasons.push('2. the Stage 5 queue lists no unit');
+  if (noNewPeople) facts.noNewPeopleWhy = `the queue file has its header and no unit, no batch of this season is written, and the draft season holds 0 outcomes and 0 review rows; roster ${facts.roster ?? 'not on file'}`;
+  if (q === null) reasons.push('2. no Stage 5 queue (stage5/STATE-QUEUE.md)');
+  else if (!q.header) reasons.push('2. the Stage 5 queue file does not parse: no `| Order | State | xx |` header row');
+  else if (!q.units.length && !noNewPeople) reasons.push('2. the Stage 5 queue lists no unit' + (kind === 'keep' ? ', but the topic has written batches or draft-season rows, so it is not "no new people"' : ''));
   for (const xx of units ?? []) {
     const bs = batches.filter((b) => ofUnit(b, xx));
     const written = bs.filter((b) => b.written);
@@ -454,7 +468,7 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
     : `${AUDIT_CHECK} is ${fresh ? 'without an "OK: all N" line' : 'older than a write'}: each written batch's audit-output.txt read instead`;
   for (const b of written) {
     const a = read(join(b.dir, 'audit-output.txt'));
-    if (perBatch && !auditOk(a)) reasons.push(`5. ${b.name}: audit-output.txt ${a === null ? 'is missing' : 'has no "OK: all N" line (N > 0), or a FAIL line'} (audit-chair-evidence.mjs)`);
+    if (perBatch && !auditOk(a)) reasons.push(`5. ${b.name}: audit-output.txt ${a === null ? 'is missing' : 'has no "OK: all N" line (N > 0), or a FAIL or ERROR line'} (audit-chair-evidence.mjs)`);
     const pr = readJson(join(b.dir, 'publish-report.json'));
     if (!Array.isArray(pr)) { reasons.push(`5. ${b.name}: publish-report.json is missing or not a list`); continue; }
     const bare = pr.filter((r: any) => r && r.value != null && Number(r.value) !== 0 && !(Array.isArray(r.verified_sources) && r.verified_sources.length));

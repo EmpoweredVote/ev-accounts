@@ -72,10 +72,13 @@ describe('the approval page', () => {
     const s = season(r.research);
     put(join(r.research, 's3-prep-changed', 'stage5', 'report.md'), "Doesn't fit is 1 of 50 people with on-topic evidence (2.0%).\n\n**Recommendation:** ship the rungs as they are.\n");
     decision(r.research, 'dropped', 'keep');
-    queue(r.research, 'kept', []);
-    writePages(evaluateSeason(s.input), r.out);
+    decision(r.research, 'quiet', 'keep', { audit: { revision_id: REV(1) } });
+    queue(r.research, 'quiet', []);
+    const input = { ...s.input, snapshot: { ...s.input.snapshot, topics: [...s.input.snapshot.topics, snapTopic('quiet', 9, REV(1), {}, {})] } };
+    writePages(evaluateSeason(input), r.out);
     expect(readFileSync(join(r.out, 'topics', 'changed.md'), 'utf8')).toMatch(/recommendation: ship the rungs as they are\./);
-    expect(readFileSync(join(r.out, 'topics', 'kept.md'), 'utf8')).toMatch(/no new people \(queue empty\)/);
+    expect(readFileSync(join(r.out, 'topics', 'quiet.md'), 'utf8')).toMatch(/no new people \(queue empty\): .*0 outcomes and 0 review rows; roster/);
+    expect(readFileSync(join(r.out, 'topics', 'kept.md'), 'utf8')).not.toMatch(/no new people/);
     expect(readFileSync(join(r.out, 'SEASON.md'), 'utf8')).toMatch(/dropped: a keep decision, and no pin in the draft season · removed by: not recorded/);
   });
 
