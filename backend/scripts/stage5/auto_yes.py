@@ -18,7 +18,11 @@ check needs is missing or unreadable, or a condition that would hold examined no
    "detail"}], "files": {"<path relative to the batch dir>": "<sha256>" | "absent"}, "ok"}
 `files` holds every file a condition opened, plus the files whose mtime or ABSENCE a condition relied on; "absent"
 means the check relied on the file not existing (a held.txt, a waiting.jsonl or a one-person case file written later
-must make the log stale). `examined` is the count of rows or files the condition read.
+must make the log stale). `files` also holds the inputs the write itself reads that no condition opens (write_inputs).
+`globs` maps every pattern a condition searched (early-check reports, check-db-*, readback-*, claude-checks/*.json) to
+the files it matched: a file matching it later, or one gone, makes the log stale. `examined` is the count of rows or
+files the condition read. STAGE5_OWN_WORDS_FILE (tests and tool copies only) points the own-words condition at another
+ruling file; its path is printed in that condition's detail and the file is hashed.
 
 Every set has `switch` (process.draft-writes-free is active). The rest:
 
@@ -122,6 +126,15 @@ def watch(p):
 def sha256(p): return hashlib.sha256(open(p, 'rb').read()).hexdigest()
 
 
+GLOBS = None   # pattern -> the files it matched, while a set runs: a file matching it later makes the log stale
+
+
+def gglob(pattern):
+    fs = sorted(glob.glob(pattern))
+    if GLOBS is not None: GLOBS[pattern] = fs
+    return fs
+
+
 # ---- today's standing_yes.py conditions, unchanged -------------------------------------------------------------------
 
 def read(b, f):
@@ -146,11 +159,11 @@ def held_names(b):
     for f in ('held.txt', 'moved.txt'):
         p = watch(os.path.join(b, f))
         if os.path.exists(p): ids |= {l.strip() for l in open(p) if l.strip()}
-    people = json.loads(read(b, 'politicians.json')) if os.path.exists(os.path.join(b, 'politicians.json')) else []
+    people = json.loads(read(b, 'politicians.json')) if os.path.exists(watch(os.path.join(b, 'politicians.json'))) else []
     names = {p['full_name'] for p in people if p.get('politician_id') in ids}
     # drop_held.py takes held people out of politicians.json, so their names are read from the roster too
     for f in ('politicians-before-held.json',):
-        p = os.path.join(b, f)
+        p = watch(os.path.join(b, f))
         if os.path.exists(p): names |= {x['full_name'] for x in json.load(open(p)) if x.get('politician_id') in ids}
     return ids, names
 
@@ -159,7 +172,7 @@ def votes_left(b, c):
     """Entries of unmapped.json and no-line.json that are NOT a held person's, as (file, person, bill or reason). None when an entry names no one."""
     ids, names = held_names(b); left = []
     for f in (f'{vote_dir(c)}/unmapped.json', 'legiscan/no-line.json'):
-        p = os.path.join(b, f)
+        p = watch(os.path.join(b, f))
         if not os.path.exists(p): continue
         for e in json.load(open(p)):
             who = e[0] if isinstance(e, list) and e else (e.get('full_name') or e.get('name') or e.get('politician_id')) if isinstance(e, dict) else None
@@ -178,6 +191,10 @@ def recipe_ok(b):
     if log.get('8_stale'): bad.append('the bill-text step is stale (step 7 ran after it)')
     if not missing and any(log[str(n)] > log['9'] for n in range(9)): bad.append('a step before 9 ran after the final gate: the gate output is older than the files')
     c = json.loads(read(b, 'recipe.json'))
+    for f in (f'{vote_dir(c)}/unmapped.json', 'legiscan/no-line.json', f'{vote_dir(c)}/crosscheck.json', 'party-sweep.jsonl',
+              'party-sweep-research.jsonl', 'gate-output-final.txt', 'verify-dry-run.txt', 'research.csv',
+              'held.txt', 'moved.txt', 'politicians.json', 'politicians-before-held.json'):   # held_names, when step 7 stops
+        watch(os.path.join(b, f))   # what checks 6, 7, 9, 10, 12 read, present or absent (run_recipe.read gives '' for absent)
     try: rr.check(7, c, b)
     except rr.Stop as s:
         # Step 7 stops while unmapped.json or no-line.json list anyone. A vote of a person already HELD out of the
@@ -227,7 +244,7 @@ def _approve(b):
     if not m: blind('verify-apply.txt has no SUMMARY line: the verifier did not finish.')
     if int(m.group(1)): bad.append(f'the verifier ended with errors={m.group(1)}')
     sent = re.search(r'\bREVIEW: (\d+)', v)
-    backs = sorted(glob.glob(os.path.join(b, 'readback-*.txt')), key=lambda p: int(re.search(r'readback-(\d+)', p).group(1)))
+    backs = sorted(gglob(os.path.join(b, 'readback-*.txt')), key=lambda p: int(re.search(r'readback-(\d+)', p).group(1)))
     if not backs: blind('no readback-N.txt: run the read-back after the write.')
     if os.path.getmtime(backs[-1]) < os.path.getmtime(os.path.join(b, 'verify-apply.txt')): bad.append('the newest read-back is older than the verifier\'s apply run')
     t = open(backs[-1]).read(); got = {}
@@ -303,7 +320,7 @@ def c_early(x):
     if os.path.exists(prof):
         pr = json.load(open(prof))
         if isinstance(pr, dict) and pr.get('early_check_passed') is True: return True, 1, 'topic-profile.json: early_check_passed is true'
-    reps = sorted(glob.glob(os.path.join(x.stage5, 'early-check*.md')), key=lambda p: (os.path.getmtime(p), p))
+    reps = sorted(gglob(os.path.join(x.stage5, 'early-check*.md')), key=lambda p: (os.path.getmtime(p), p))
     if not reps: return False, 0, f'no early-check*.md in {x.stage5} and no early_check_passed in the profile: no draft write before the early check passes'
     xx = unit_code(x.recipe.get('unit'))
     own = [p for p in reps if re.match(rf'^early-check-{re.escape(xx)}(\d+|-.+)?\.md$', os.path.basename(p))]
@@ -380,6 +397,8 @@ def c_own_words(x):
                     and (r.get('value') or '').strip() not in ('', '0')})
     topic = x.recipe.get('topic') or ''
     retired, why = own_words_retired(topic)
+    if os.environ.get('STAGE5_OWN_WORDS_FILE'): why += f' (ruling file {os.environ["STAGE5_OWN_WORDS_FILE"]}, STAGE5_OWN_WORDS_FILE)'
+    watch(os.path.join(x.b, 'approve-skip.txt'))
     if not seats: return True, len(rows), f'no own-words seat in {len(rows)} row(s)'
     if retired: return True, len(rows), f'{len(seats)} own-words seat(s); {why}'
     sk = watch(os.path.join(x.b, 'approve-skip.txt'))
@@ -392,7 +411,7 @@ def c_own_words(x):
 # summary-write
 
 def newest_check_db(b):
-    fs = glob.glob(os.path.join(b, 'check-db-*.txt'))
+    fs = gglob(os.path.join(b, 'check-db-*.txt'))
     num = lambda p: int(m.group(1)) if (m := re.search(r'check-db-(\d+)\.txt$', p)) else -1
     fs = [p for p in fs if num(p) >= 0]
     if not fs: blind('no check-db-<N>.txt: run summary-write.ts --check-db and save what it prints.')
@@ -418,7 +437,7 @@ def c_check_db_after(x):
     p = newest_check_db(x.b); t = open(p, encoding='utf-8').read()
     s = watch(os.path.join(x.b, 'summaries.jsonl'))
     if not os.path.exists(s): blind('summaries.jsonl is missing.')
-    later = [q for q in [s, *glob.glob(os.path.join(x.b, 'claude-checks', '*.json'))] if os.path.getmtime(q) > os.path.getmtime(p)]
+    later = [q for q in [s, *gglob(os.path.join(x.b, 'claude-checks', '*.json'))] if os.path.getmtime(q) > os.path.getmtime(p)]
     bad = []
     if 'check-db: rolled back' not in t: bad.append(f'{os.path.basename(p)} has no "check-db: rolled back" line: the check did not finish')
     if later: bad.append(f'{os.path.basename(p)} is older than {", ".join(os.path.relpath(q, x.b) for q in later[:3])}: run --check-db again')
@@ -448,7 +467,7 @@ def to_write(x):
 def c_two_checks(x):
     rows = to_write(x)
     by = {}
-    for f in sorted(glob.glob(os.path.join(x.b, 'claude-checks', '*.json'))):
+    for f in gglob(os.path.join(x.b, 'claude-checks', '*.json')):
         try: v = json.load(open(f, encoding='utf-8'))
         except ValueError: continue
         items = v if isinstance(v, list) else [v]
@@ -534,9 +553,39 @@ class Ctx:
         self.research = os.path.abspath(research) if research else (os.path.dirname(self.stage5) if self.stage5 else None)
 
 
+def write_inputs(which, x):
+    """Files the write itself reads that no condition opens, so an edit after the check makes the log stale.
+    batch-write / batch-approve: topic-stage5-write.ts (via write-batch.sh) reads <stage5>/roster.tsv, the code file of
+    each person written (<stage5>/codes/<id>.json for the ids in pids-write.txt), <stage5>/quote-checks.jsonl and the
+    batch's skip-ids.txt / pids.txt; verify-stance-research.ts --dir <batch> reads stances.csv, evidence.csv,
+    research.csv, gate-findings.json, topics.json and sources.json. (Each person's findings file in the shared source
+    store is read too; it lives outside the research folder and is not hashed.)
+    summary-write: summary-write.ts reads summaries.jsonl, people.json, checks.jsonl, claude-checks/*.json and
+    rulings.jsonl, and the code file of each summary's person.
+    source-batch: verify-stance-research.ts --dir <batch> as above."""
+    b, S = x.b, x.stage5
+    verify = ['stances.csv', 'evidence.csv', 'research.csv', 'gate-findings.json', 'topics.json', 'sources.json']
+    if which in ('batch-write', 'batch-approve'):
+        out = [os.path.join(b, f) for f in verify + ['skip-ids.txt', 'pids.txt', 'pids-write.txt']]
+        if S:
+            out += [os.path.join(S, 'roster.tsv'), os.path.join(S, 'quote-checks.jsonl')]
+            p = os.path.join(b, 'pids-write.txt')
+            if os.path.exists(p): out += [os.path.join(S, 'codes', f'{l.strip()}.json') for l in open(p) if l.strip()]
+        return out
+    if which == 'summary-write':
+        out = [os.path.join(b, f) for f in ('summaries.jsonl', 'people.json', 'checks.jsonl', 'rulings.jsonl')]
+        out += gglob(os.path.join(b, 'claude-checks', '*.json'))
+        if S and os.path.exists(os.path.join(b, 'summaries.jsonl')):
+            try: out += [os.path.join(S, 'codes', f'{r.get("politician_id")}.json') for r in summaries(b)]
+            except NoVerdict: pass
+        return out
+    return [os.path.join(b, f) for f in verify]
+
+
 def run_set(which, b, stage5=None, research=None):
-    """[(name, held, examined, detail)], {abs path: sha256 | 'absent'}. Raises NoVerdict."""
-    global TRACK
+    """[(name, held, examined, detail)], {abs path: sha256 | 'absent'}, {abs pattern: [abs paths]}. Raises NoVerdict."""
+    global TRACK, GLOBS
+    GLOBS = {}
     if not os.path.isdir(b): blind(f'{b} is not a folder.')
     if not [f for f in os.listdir(b) if not f.startswith('auto-yes-')]: blind(f'{b} is empty.')
     x = Ctx(b, stage5, research, need_recipe=which in ('batch-write', 'batch-approve'), summary=which == 'summary-write')
@@ -555,8 +604,10 @@ def run_set(which, b, stage5=None, research=None):
         if n is None: n = sum(1 for p in own if os.path.isfile(p))
         if held and n == 0: raise NoVerdict(f'{name}: it would hold, but it examined nothing.')
         out.append((name, bool(held), int(n), detail)); paths |= own
+    paths |= {os.path.abspath(p) for p in write_inputs(which, x)}
     files = {p: (sha256(p) if os.path.isfile(p) else 'absent') for p in sorted(paths) if not os.path.isdir(p)}
-    return out, files
+    globs, GLOBS = GLOBS, None
+    return out, files, globs
 
 
 def log_path(b, which): return os.path.join(b, f'auto-yes-{which}.json')
@@ -570,14 +621,15 @@ def main(argv=None):
     pos = [v for i, v in enumerate(a) if not v.startswith('--') and (i == 0 or a[i - 1] not in ('--stage5', '--research'))]
     if len(pos) != 3 or pos[0] != 'check' or pos[1] not in SETS: print(USAGE); sys.exit(2)
     which, b = pos[1], os.path.abspath(pos[2])
-    try: conds, files = run_set(which, b, stage5, research)
+    try: conds, files, globs = run_set(which, b, stage5, research)
     except NoVerdict as e:
         if os.path.isdir(b) and os.path.exists(log_path(b, which)) and not no_log: os.remove(log_path(b, which))
         print(f'auto yes ({which}): NO VERDICT. {e} Nothing may be written under this check set.'); sys.exit(2)
     ok = all(h for _, h, _, _ in conds)
     log = {'set': which, 'version': VERSION, 'ruling': RULING, 'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
            'conditions': [{'name': n, 'held': h, 'examined': k, 'detail': d} for n, h, k, d in conds],
-           'files': {os.path.relpath(p, b): s for p, s in files.items()}, 'ok': ok}
+           'files': {os.path.relpath(p, b): s for p, s in files.items()},
+           'globs': {os.path.relpath(g, b): [os.path.relpath(p, b) for p in fs] for g, fs in globs.items()}, 'ok': ok}
     if not no_log:
         with open(log_path(b, which), 'w') as fh: json.dump(log, fh, indent=1); fh.write('\n')
     bad = [c for c in conds if not c[1]]
@@ -602,6 +654,10 @@ def verify_log(path, want_set):
     conds = log.get('conditions')
     if not isinstance(conds, list) or not conds: bad.append('the log has no conditions')
     else:
+        want_names = [n for n, _ in CONDITIONS.get(want_set, [])]
+        got_names = [c.get('name') for c in conds if isinstance(c, dict)]
+        if got_names != want_names:
+            bad.append(f'the log lists conditions {got_names}, not every condition of {want_set}: {want_names}')
         for c in conds:
             if not c.get('held'): bad.append(f'condition {c.get("name")} did not hold')
             if not (isinstance(c.get('examined'), int) and c['examined'] > 0): bad.append(f'condition {c.get("name")} examined nothing')
@@ -616,6 +672,15 @@ def verify_log(path, want_set):
                 if os.path.exists(p): bad.append(f'{rel} appeared since the check')
             elif not os.path.isfile(p): bad.append(f'{rel} is gone since the check')
             elif sha256(p) != want: bad.append(f'{rel} changed since the check')
+    globs = log.get('globs')
+    if not isinstance(globs, dict): bad.append('the log has no globs map')
+    else:
+        base = os.path.dirname(os.path.abspath(path))
+        for pat, want in globs.items():
+            now = sorted(os.path.relpath(p, base) for p in glob.glob(os.path.join(base, pat)))
+            new, gone = sorted(set(now) - set(want or [])), sorted(set(want or []) - set(now))
+            if new or gone:
+                bad.append(f'the files matching {pat} changed since the check' + (f'; new: {", ".join(new[:3])}' if new else '') + (f'; gone: {", ".join(gone[:3])}' if gone else ''))
     ok, why = _switch.draft_writes_free()
     if not ok: bad.append(f'the switch is off: {why}')
     return bad

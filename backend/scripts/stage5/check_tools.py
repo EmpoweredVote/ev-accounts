@@ -3299,6 +3299,7 @@ def ay_batch(t):
     J('politicians.json', [{'full_name': 'Ann A', 'politician_id': 'a'}, {'full_name': 'Bo B', 'politician_id': 'b'}, {'full_name': 'Cy C', 'politician_id': 'c'}])
     J('season.json', {'id': 's3', 'number': 3, 'name': 'Season 3', 'status': 'draft'})
     W('pids-write.txt', 'a\nb\nc\n')
+    W('evidence.csv', 'full_name,topic_key,source_url,snippet,snippet_index\nAnn A,tp,https://x/1,voted yes,1\n')
     open(f'{S}/early-check-xx1.md', 'w').write("# Stage 5 early check — tp (state:xx)\n\n**Continue.** Doesn't fit is 1 of 10 people with on-topic evidence (10%); no theme is over 1 in 10.\n")
     # a held person who is NOT in this batch, a closed bill split of a person who is, an open one of another person,
     # and an open item of another kind naming a person in the batch: none of them holds anyone here
@@ -3388,6 +3389,9 @@ def _ay_write_files(t, B, log):
     assert f['../../one-person-released.tsv'] == 'absent' and f['held.txt'] == 'absent', 'a file the check relied on being absent is logged as absent'
     assert f['PREVIEW.md'] == hashlib.sha256(open(f'{B}/PREVIEW.md', 'rb').read()).hexdigest()
     held = next(c for c in log['conditions'] if c['name'] == 'no-held-person'); assert held['examined'] == 3, held
+    assert f['evidence.csv'] != 'absent' and f['stances.csv'] == 'absent' and f['legiscan/no-line.json'] != 'absent', 'the write\'s own inputs are hashed too'
+    assert f['politicians-before-held.json'] == 'absent', 'a file held_names relied on being absent'
+    assert log['globs'] == {'../../early-check*.md': ['../../early-check-xx1.md']}, log['globs']
 
 
 ay_clean('auto_yes_batch_write_holds_on_a_clean_batch_and_logs_hashes', 'batch-write', ay_batch, _ay_write_files)
@@ -3535,12 +3539,33 @@ def verify_log_refuses_a_changed_file_another_set_and_a_failed_condition(t):
         assert a.verify_log(L, 'batch-write') == ['held.txt appeared since the check'], a.verify_log(L, 'batch-write')
         os.remove(f'{B}/held.txt')
         os.remove(f'{t}/s3-prep-tp/stage5/early-check-xx1.md')
-        assert a.verify_log(L, 'batch-write') == ['../../early-check-xx1.md is gone since the check'], a.verify_log(L, 'batch-write')
+        assert a.verify_log(L, 'batch-write') == ['../../early-check-xx1.md is gone since the check',
+                                                  'the files matching ../../early-check*.md changed since the check; gone: ../../early-check-xx1.md'], a.verify_log(L, 'batch-write')
         os.environ['STAGE5_SWITCH_FILE'] = ay_switch_off(t, B)['STAGE5_SWITCH_FILE']
         assert any('switch is off' in x for x in a.verify_log(L, 'batch-write')), 'Review Focus 2: the switch off after the check'
         os.environ['STAGE5_SWITCH_FILE'] = env['STAGE5_SWITCH_FILE']
         p = ay('batch-write', B, env=env); assert p.returncode == 1, p.stdout
         v = a.verify_log(L, 'batch-write'); assert 'condition early-check-passed did not hold' in v and 'the log is not ok' in v, v
+        # Review Focus 1, by pattern: a file a condition's search would now find makes the log stale
+        open(f'{t}/s3-prep-tp/stage5/early-check-xx1.md', 'w').write('**Continue.**\n')
+        p = ay('batch-write', B, env=env); assert p.returncode == 0, p.stdout
+        assert a.verify_log(L, 'batch-write') == [], a.verify_log(L, 'batch-write')
+        open(f'{t}/s3-prep-tp/stage5/early-check-xx2.md', 'w').write('**STOP — ask whether to fix the rungs first.**\n')
+        v = a.verify_log(L, 'batch-write'); assert v == ['the files matching ../../early-check*.md changed since the check; new: ../../early-check-xx2.md'], v
+        os.remove(f'{t}/s3-prep-tp/stage5/early-check-xx2.md')
+        # an input only the write reads (verify-stance-research.ts --dir reads evidence.csv) is hashed too
+        open(f'{B}/evidence.csv', 'a').write('Bo B,tp,https://x/2,said so,1\n')
+        assert a.verify_log(L, 'batch-write') == ['evidence.csv changed since the check'], a.verify_log(L, 'batch-write')
+        # a log that leaves a condition out is refused, even with every listed condition held
+        p = ay('batch-write', B, env=env); assert p.returncode == 0, p.stdout
+        lg = json.load(open(L)); lg['conditions'] = [c for c in lg['conditions'] if c['name'] != 'no-held-person']; json.dump(lg, open(L, 'w'))
+        v = a.verify_log(L, 'batch-write'); assert len(v) == 1 and 'not every condition of batch-write' in v[0], v
+        # batch-approve: a new read-back after the check
+        A = f'{B}/auto-yes-batch-approve.json'
+        p = ay('batch-approve', B, env=env); assert p.returncode == 0, p.stdout + p.stderr
+        assert a.verify_log(A, 'batch-approve') == [], a.verify_log(A, 'batch-approve')
+        shutil.copy(f'{B}/readback-1.txt', f'{B}/readback-2.txt')
+        v = a.verify_log(A, 'batch-approve'); assert v == ['the files matching readback-*.txt changed since the check; new: readback-2.txt'], v
         open(L, 'w').write('{not json'); assert 'cannot be read' in a.verify_log(L, 'batch-write')[0]
     finally:
         if old is None: os.environ.pop('STAGE5_SWITCH_FILE', None)
