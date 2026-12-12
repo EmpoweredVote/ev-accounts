@@ -7,8 +7,9 @@
 -- WHY. This repo is public. `DATABASE_URL` was a repository-level Actions secret (set 2026-07-30), readable by any
 -- workflow run from any branch, including a workflow file the branch itself rewrote. Measured 2026-12-11 from
 -- Supabase's postgres log (a check-address-reachability.mjs query at 23:44 UTC): that secret logs in as `ev_api`,
--- which holds full DML on eight schemas, SELECT on app_auth.users and BYPASSRLS (migration 1386). So any branch
--- push could take a login that writes production. This file creates the login CI moves to instead, under a NEW
+-- which holds full DML on eight schemas and BYPASSRLS (migration 1386), and, measured 2026-12-11, can read AND
+-- write public.users and read inform.compass_responses (member data). So any branch push could take a login that
+-- writes production and reads member accounts. This file creates the login CI moves to instead, under a NEW
 -- secret, `DATABASE_URL_CI_READ`; the old secret is deleted once CI is green on it.
 --
 -- WHAT IT CAN DO. SELECT on exactly the relations the 29 CI steps read, listed below, and EXECUTE on one

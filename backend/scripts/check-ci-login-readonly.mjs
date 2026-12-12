@@ -5,8 +5,9 @@
  * WHY THIS EXISTS. This repo is public, and a repository secret is readable by any workflow run from any
  * branch, including a workflow file the branch itself changed. So the value behind
  * `secrets.DATABASE_URL_CI_READ` must be harmless in the wrong hands: a login that cannot write anywhere and
- * cannot read member data. Until 2026-12 that secret was `ev_api`, which can write eight schemas and read
- * `app_auth.users` (design: docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md, phase 0).
+ * cannot read member data. Until 2026-12 that secret was `ev_api`, which can write eight schemas, read and
+ * write `public.users` and read `inform.compass_responses` (measured 2026-12-11; design:
+ * docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md, phase 0).
  * This check is what notices if the secret is ever pointed back at a login like that.
  *
  * WHAT IT ASSERTS, in order. Each is read from the catalog, so nothing below can write:
@@ -19,11 +20,12 @@
  *      the system schemas. Table grants say nothing about these: they run with their OWNER's rights, and
  *      PUBLIC (so every login) holds EXECUTE on a new function unless it is revoked. Trigger functions are
  *      left out because a login cannot call one directly.
- *   4. It cannot SELECT anything in `app_auth`, nor the member-data tables listed in MEMBER_DATA, and it
+ *   4. It cannot SELECT anything in `app_auth` (empty on 2026-12-11, kept in case it fills), nor the
+ *      member-data tables listed in MEMBER_DATA, and it
  *      can SELECT nothing at all outside READABLE_SCHEMAS. An allowlist, not a denylist: a new schema
  *      holding member data is out of reach until someone grants it on purpose.
  *   5. THE REFUSAL ITSELF, watched. Only once 3 and 4 have proved it cannot succeed, it tries one INSERT
- *      (in a READ WRITE transaction that is rolled back) and one read of `app_auth.users`, and requires the
+ *      (in a READ WRITE transaction that is rolled back) and one read of `public.users`, and requires the
  *      database to answer 42501 (insufficient_privilege) to both. The login's default
  *      `default_transaction_read_only = on` would refuse the INSERT first with 25006 and prove nothing
  *      about privileges, so the transaction opts out of it explicitly.
@@ -47,7 +49,11 @@ import pg from 'pg';
 
 const EXPECTED_ROLE = 'ev_ci_read';
 
-/** Member data outside `app_auth`. Every table here must be unreadable to the CI login. */
+/**
+ * Member data. Every table here must be unreadable to the CI login. 🔴 Member accounts live in `public.users`:
+ * `app_auth` held no tables on 2026-12-11, and a read of `app_auth.users` fails 42P01 (no such table), which
+ * proves nothing about privileges. The first CI run of this check made exactly that mistake.
+ */
 const MEMBER_DATA = [
   'public.users',
   'inform.compass_responses',
@@ -194,8 +200,8 @@ try {
   } else {
     fail.push('the live INSERT attempt was NOT made: the catalog says it could succeed.');
   }
-  if (!readable.includes('app_auth.users') && me === EXPECTED_ROLE) {
-    await expectRefused('SELECT from app_auth.users', 'SELECT 1 FROM app_auth.users LIMIT 1');
+  if (!readable.includes('public.users') && present === MEMBER_DATA.length && me === EXPECTED_ROLE) {
+    await expectRefused('SELECT from public.users', 'SELECT 1 FROM public.users LIMIT 1');
   } else {
     fail.push('the live member-data read was NOT made: the catalog says it could succeed.');
   }
