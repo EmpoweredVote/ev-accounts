@@ -13,6 +13,7 @@ import { BRIEF_SECTIONS, briefIncludesEntry } from '../lib/stage5RulingsParts.js
 import { sectionId, type Role, type Ruling } from './store.js';
 
 const SECTION_RANK = [
+  'ladder-rulebook',
   'coding-rulings',
   'census-and-test-set-rulings',
   'process-rulings',

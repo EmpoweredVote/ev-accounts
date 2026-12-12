@@ -3,6 +3,47 @@
 
 Generated from `rulings/`. A ruling here is applied, not re-argued.
 
+### L1 — name the spectrum (ladder.l1-name-the-spectrum)
+- **Ruling (adopted, poles stored internally):** Every ladder gets two named poles, stored internally in a column (it needs a `CA_` migration). Coders, lexicon checks and orientation read them. They are **not shown to voters yet**, so the compass needs no UI change before the open. This replaces the open P4 orientation question. An off-axis ladder must get an honest pole pair or a re-axis.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L2 — one axis (ladder.l2-one-axis)
+- **Ruling (adopted):** A rung that mixes two axes is a defect. Known candidates when ruled: housing, redistricting, healthcare, civil-rights r5, voting-rights r5, rent-regulation r3, city-sanitation r2, misinformation r5.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L3 — kinds of act, with record anchors (ladder.l3-kinds-of-act)
+- **Ruling (adopted, with record anchors):** A rung names a kind of act, general in the kind. It may carry an **anchor a record can show** instead of an amount: relative to current law (raise, keep, cut) or a stated threshold (for example, index to inflation). Magnitude ladders keep five rungs this way.
+- **Clarification (2026-10-08): a bar is an act.** A law that forbids the other side's policy (for example, a state law that forbids forced-notification policies in schools) is a kind of act, and a rung may name it. Applies to every ladder. Ruled while preparing the education-gender-identity pilot.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L4 — no degree words (ladder.l4-no-degree-words)
+- **Ruling (adopted, with record anchors):** No vague degree word (high, significant, moderate, broadly, as far as possible, and the like) on any rung. Use an anchor (L3) instead.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L5 — no absence on middle rungs (ladder.l5-no-absence-middle)
+- **Ruling (adopted as written):** Poles may state an absence; middle rungs may not. A condition the law itself states is a clause, not an absence.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L6 — no "and"-compounds (ladder.l6-no-and-compounds)
+- **Ruling (adopted as written):** No "and"-compound rungs. Split the rung or drop a clause. Most L6 fixes can be clarifying under the widening rule (2026-10-08): a change that widens a rung is clarifying only when no seat moves, and the proposal states that check with the seated-row count.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L7 — "or" at one point only (ladder.l7-or-one-point)
+- **Ruling (adopted as written):** "Or" joins two ways of doing the same kind of act, never two positions.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L8 — level-neutral verbs (ladder.l8-level-neutral-verbs)
+- **Ruling (adopted, level relations excepted):** Verbs are level-neutral. A rung may name another level only when the relation between levels is the subject (cooperation with federal agents, preemption, state-drawn maps). True defects when ruled: minimum-wage r3, civil-rights r4, transportation-priorities r5, economic-development r2–3.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L9 — the object is what records act on (ladder.l9-object-records-act-on)
+- **Ruling (adopted):** A rung's object is what records act on. It is checked by the seatability test, not by a lint. Known cases when ruled: climate-change, ai-regulation, healthcare, medicare/aid.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
+### L10 — five distinct rungs (ladder.l10-five-rungs)
+- **Ruling (five always in Season 3):** **Five always in Season 3, with no fewer-rung exception.** A topic that cannot reach five kinds of act on one axis is re-axed or retired. Fewer-rung ladders are a separate compass-shape decision, later. ⚠ The design spec's proposal (`2026-10-07-season3-design.md` §2) allowed fewer rungs; it was not adopted, and that difference has misled runners.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings (Chris Andrews, 2026-10-08)", ruling the draft rulebook in §2 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
+- **Scope:** every ladder, from Season 3. A topic stays identity only if its ladder passes L1–L10 or Chris rules a written exception.
 ### Exposure (coding.exposure)
 - **Ruling:** an instrument the live ladder or its annex names is exposed. Its items stay in the test set and are
   scored apart from T1 and T3.
