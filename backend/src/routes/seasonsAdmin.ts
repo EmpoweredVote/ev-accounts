@@ -17,6 +17,8 @@ import {
   repinTopic,
   openSeason,
 } from '../lib/seasonCompositionService.js';
+import { pool } from '../lib/db.js';
+import { checkReadiness } from '../lib/seasonReadiness.js';
 
 /**
  * Season composition (ADR 0005: "how a season is authored", national set only).
@@ -256,6 +258,19 @@ router.post('/draft/:id/open', async (req: Request, res: Response): Promise<void
   if (!UUID_RE.test(id)) return invalidId(res, 'season id');
   const actorId = (req as AuthenticatedRequest).userId;
   try {
+    // Spec 2026-12-12 §9.3: open only when season:ready's newest readiness record for this season still matches the
+    // database (pins and draft-season counts, topic by topic). A failed check (for example the table missing before
+    // CA_0740 is applied) throws to sendRpcError: a 500, and admin_open_season is never called.
+    const ready = await checkReadiness(pool, id);
+    if (!ready.ok) {
+      await audit(actorId, 'compass:season:open-refused', {
+        season_id: id,
+        reasons: ready.reasons,
+        capacity: reviewerCapacity(req),
+      });
+      res.status(409).json({ error: 'SEASON_NOT_READY', reasons: ready.reasons });
+      return;
+    }
     const out = await openSeason(id, actorId);
     await audit(actorId, 'compass:season:open', {
       opened_season_id: out.opened_season_id,
