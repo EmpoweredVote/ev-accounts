@@ -846,6 +846,92 @@ def desk_write_auto_uses_the_auto_editor_id(t):
     G['fresh'](); assert G['go']('--yes', 'ok') == 0 and any(ED in c for c in G['ran'] if 'verify-stance' in c), 'a person\'s yes still uses editor_id'
 
 
+def wl_lines(R): return [json.loads(l) for l in open(f'{R}/waiting.jsonl').read().splitlines() if l.strip()] if os.path.exists(f'{R}/waiting.jsonl') else []
+
+
+@check
+def waiting_add_is_idempotent_and_close_appends(t):
+    """The list (spec 2026-12-12 §6): waiting.py add writes one JSON line per item; the same open id again is no new
+    line; close appends a line with `closed` set (append-only, the last line per id wins); open_items reads it back.
+    A person is an id, never a name; an unknown kind or blocks, or a missing --what, writes nothing."""
+    R = f'{t}/s3-prep-tp'; os.makedirs(R)
+    add = lambda *a, ok=True: run('waiting.py', 'add', '--research', R, *a, ok=ok)
+    base = ['--kind', 'batch-held', '--topic', 'tp', '--unit', 'xx', '--short', 'xx-01', '--blocks', 'batch', '--what', 'early check missing',
+            '--answer-with', 'python3 -I scripts/stage5/desk.py write --auto']
+    p = add(*base, '--people', 'p-1,p-2', '--bills', 'XX-HB-1'); assert p.stdout.strip() == 'batch-held.tp.xx.xx-01', p.stdout
+    L = wl_lines(R); assert len(L) == 1, L
+    it = L[0]
+    assert set(it) == {'id', 'kind', 'topic', 'unit', 'blocks', 'what', 'answer_with', 'people', 'bills', 'at', 'closed'}, sorted(it)
+    assert (it['kind'], it['topic'], it['unit'], it['blocks'], it['people'], it['bills'], it['closed']) == ('batch-held', 'tp', 'xx', 'batch', ['p-1', 'p-2'], ['XX-HB-1'], None), it
+    assert re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', it['at']), it['at']
+    p = add(*[v if v != 'early check missing' else 'another reason' for v in base]); assert p.stdout.strip() == 'batch-held.tp.xx.xx-01' and len(wl_lines(R)) == 1, 'the same open id is not a second line'
+    f = add('--kind', 'fault', '--topic', 'tp', '--blocks', 'step', '--what', 'host refused', '--answer-with', 'x').stdout.strip()
+    assert re.fullmatch(r'fault\.tp\.all\.[0-9a-f]{10}', f), f
+    assert add('--kind', 'fault', '--topic', 'tp', '--blocks', 'step', '--what', 'host refused', '--answer-with', 'x').stdout.strip() == f and len(wl_lines(R)) == 2
+    sys.path.insert(0, TOOLS)
+    import importlib; w = importlib.import_module('waiting'); importlib.reload(w); sys.path.remove(TOOLS)
+    assert sorted(i['id'] for i in w.open_items(R)) == sorted(['batch-held.tp.xx.xx-01', f])
+    run('waiting.py', 'close', '--research', R, '--id', 'batch-held.tp.xx.xx-01', '--by', 'Chris Andrews', '--how', 'fixed the early check')
+    L = wl_lines(R); assert len(L) == 3 and L[-1]['id'] == 'batch-held.tp.xx.xx-01' and L[-1]['closed']['by'] == 'Chris Andrews' and L[-1]['closed']['how'] == 'fixed the early check', L[-1]
+    assert L[0]['closed'] is None, 'closing never rewrites a line'
+    assert [i['id'] for i in w.open_items(R)] == [f]
+    run('waiting.py', 'close', '--research', R, '--id', 'batch-held.tp.xx.xx-01', '--by', 'x', '--how', 'y'); assert len(wl_lines(R)) == 3, 'closed once'
+    assert run('waiting.py', 'close', '--research', R, '--id', 'nope.tp.all.x', '--by', 'x', '--how', 'y', ok=False).returncode == 2 and len(wl_lines(R)) == 3
+    assert add(*base).stdout.strip() == 'batch-held.tp.xx.xx-01' and len(wl_lines(R)) == 4 and wl_lines(R)[-1]['closed'] is None, 'a closed id added again opens again'
+    for bad in (['--people', 'Ann Able'], ['--kind', 'nope'], ['--blocks', 'everything'], ['--what', ' '], ['--short', 'Has Space']):
+        args = list(base)
+        for i in range(0, len(bad), 2):
+            if bad[i] in args: args[args.index(bad[i]) + 1] = bad[i + 1]
+            else: args += bad[i:i + 2]
+        r = add(*args, ok=False); assert r.returncode == 2 and len(wl_lines(R)) == 4, (bad, r.stdout, r.stderr)
+    assert w.open_items(f'{t}/none') == [], 'no file is no items'
+    open(f'{R}/waiting.jsonl', 'a').write('not json\n')
+    try: w.open_items(R); raise AssertionError('a broken line must not read as no items')
+    except w.BadList as e: assert 'line 5' in str(e), e
+    assert add(*base, ok=False).returncode == 2
+
+
+@check
+def desk_write_auto_files_held_fault_and_row_held_items(t):
+    """Under --auto the desk files what it leaves for Chris: a `batch-held` item when a check holds the batch (closed
+    once a re-run approves it), a `fault` item when a command fails, and after the approval and its read-back, one
+    `row-held` item (blocks none, the person's id) for each review row left pending, with its reason. Never a name."""
+    F = desk_write_fixture(t); go, fresh, rc_of, after = F['go'], F['fresh'], F['rc_of'], F['after']
+    item = lambda id_: next((i for i in reversed(wl_lines(t)) if i['id'] == id_), None)
+    B = fresh(); rc_of['auto_yes.py check batch-write'] = 1
+    assert go('--auto') == 4
+    h = item('batch-held.tp.xx.xx-01'); assert h and h['blocks'] == 'batch' and h['closed'] is None and '--auto' in h['answer_with'] and 'early-check-passed' in h['what'], h
+    assert 'waiting item: filed' in F['said'][0], F['said'][0]
+    B = fresh(); assert go('--auto') == 0, F['said'][0]
+    h = item('batch-held.tp.xx.xx-01'); assert h['closed'] and h['closed']['by'].startswith('desk.py'), 'a re-run that approves the batch closes its held item'
+    for step, key in (('verify', 'verify-stance-research.ts'), ('approve', 'approve-batch.ts')):
+        B = fresh(); rc_of[key] = 1
+        assert go('--auto') == 2, F['said'][0]
+        f = item(f'fault.tp.xx.xx-01-{step}'); assert f and f['blocks'] == 'batch' and f['closed'] is None and step in f['what'] and 'written' in f['what'], (step, f)
+    B = fresh(); rc_of['verify-stance-research.ts'] = 1; assert go('--yes', 'ok') == 2
+    n = len(wl_lines(t)); assert n == len(wl_lines(t)) and not any(i['id'].startswith('row-held') for i in wl_lines(t)), 'a person\'s yes files nothing'
+    # the approval leaves four rows pending: an own-words seat (SKIP), a re-research row, a refused row, one with no reason
+    B = fresh()
+    json.dump([{'full_name': n, 'politician_id': p} for n, p in (('Ann A', 'pid-a'), ('Bo B', 'pid-b'), ('Cy C', 'pid-c'), ('Di D', 'pid-d'), ('Ed E', 'pid-e'))], open(f'{B}/politicians.json', 'w'))
+    json.dump([{'full_name': n, 'topic_key': 'tp', 'action': a} for n, a in (('Ann A', 'review'), ('Bo B', 'review'), ('Cy C', 're-research'), ('Di D', 'review'), ('Ed E', 'review'))],
+              open(f'{B}/publish-report.json', 'w'))
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\n')
+    after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('on: auto: batch-approve x\nSKIP Bo B\nDONE xx-01 Ann A\nFAIL xx-01 Cy C P0001 not verified\n'
+                                                                           'FAIL xx-01 Di D P0001 Di D has no verified source\napproved 1, failed 2\n')
+    after['readback-2.txt'] = lambda: open(f'{B}/readback-2.txt', 'w').write('outcomes [{"outcome":"seated","count":2}]\npassages [{"count":1}]\n'
+                                                                              'review [{"batch_id":"xx-01","status":"pending","count":5},{"batch_id":"xx-01","status":"resolved","count":1}]')
+    assert go('--auto') == 0, F['said'][0]
+    rows = {i['id']: i for i in wl_lines(t) if i['kind'] == 'row-held'}
+    assert sorted(rows) == ['row-held.tp.xx.xx-01-pending', 'row-held.tp.xx.xx-01-pid-b', 'row-held.tp.xx.xx-01-pid-c', 'row-held.tp.xx.xx-01-pid-d', 'row-held.tp.xx.xx-01-pid-e'], sorted(rows)
+    for pid, word in (('pid-b', 'own-words'), ('pid-c', 'more research'), ('pid-d', 'refused'), ('pid-e', 'no reason')):
+        r = rows[f'row-held.tp.xx.xx-01-{pid}']; assert r['people'] == [pid] and r['blocks'] == 'none' and r['unit'] == 'xx' and word in r['what'], (pid, r)
+    assert 'no verified source' in rows['row-held.tp.xx.xx-01-pid-d']['what'] and '--hand-checked' in rows['row-held.tp.xx.xx-01-pid-d']['answer_with']
+    assert rows['row-held.tp.xx.xx-01-pending']['people'] == [] and '1 more' in rows['row-held.tp.xx.xx-01-pending']['what'], 'the read-back counts a pending row no file explains'
+    text = open(f'{t}/waiting.jsonl').read()
+    assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
+    assert 'row-held' in F['said'][0], F['said'][0]
+
+
 @check
 def leg_takes_the_runners_words_and_prints_what_it_stopped_on(t):
     """Eight states, 2026-11-21: each stop cost the desk 4 to 5 steps (read the output, open the question, ask, write the

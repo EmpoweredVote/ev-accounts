@@ -258,8 +258,13 @@ export function activate(revision: string, roots: Roots): string[] {
   return ids;
 }
 
+/** The open proposals (status `proposed`) of both roots: what `open` prints and `npm run waiting` lists. */
+export function openProposalRulings(roots: Roots): Ruling[] {
+  return loadStore(roots).rulings.filter((r) => r.status === 'proposed');
+}
+
 export function openProposals(roots: Roots): string {
-  const open = loadStore(roots).rulings.filter((r) => r.status === 'proposed');
+  const open = openProposalRulings(roots);
   if (!open.length) return 'No open proposals.\n';
   const groups = new Map<string, Ruling[]>();
   for (const r of open) {
