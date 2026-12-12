@@ -1,5 +1,5 @@
 -- =============================================================================
--- CA_PENDING: no-op test of the db-migration workflow (slot, rehearse, apply)
+-- CA_0738: no-op test of the db-migration workflow (slot, rehearse, apply)
 -- =============================================================================
 -- Created 2026-12-12 for Chris Andrews. Design: docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md,
 -- Phase 1, "proved on one harmless migration".
@@ -17,8 +17,8 @@ DO $$
 DECLARE n int;
 BEGIN
   SELECT count(*) INTO n FROM essentials.offices WHERE false;
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_PENDING post-verify: expected 1 row, got %', n; END IF;
-  RAISE NOTICE 'CA_PENDING post-verify OK: no-op, % rows touched', n;
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0738 post-verify: expected 1 row, got %', n; END IF;
+  RAISE NOTICE 'CA_0738 post-verify OK: no-op, % rows touched', n;
 END $$;
 
 COMMIT;
