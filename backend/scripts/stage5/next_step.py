@@ -167,7 +167,7 @@ def gather(key, pin, notes, root=RESEARCH, live=True):
          'path': path_of(read(os.path.join(R, 'stage0a', 'diagnosis.md'))),
          'setup': {name: os.path.exists(os.path.join(S, rel)) for name, rel in SETUP}, 'queue': queue_file(key, S, root)}
     prof = json.loads(read(os.path.join(S, 'topic-profile.json')) or '{}')
-    f['setup']['your yes on sides and search subjects (profile "set_up_ok")'] = bool(prof.get('set_up_ok'))
+    f['setup']['set-up lint passed (profile "set_up_ok": stage5_init.py lint)'] = bool(prof.get('set_up_ok'))
     f['setup']['state queue'] = bool(f['queue'])
     if live:   # desk.py start refuses a topic whose lists are not on origin/master (PR #1749); report it here first
         from desk import missing_lists
@@ -230,13 +230,13 @@ def decide(f):
     if missing:
         return step(f, 'Stage 5 set-up', DESKTOP,
                     f'python3 -I scripts/stage5/stage5_init.py --topic {k}, then {SKILL}/STAGE5-NEW-TOPIC.md',
-                    'your yes on sides and the search subjects', 'missing: ' + ', '.join(missing))
+                    'none: stage5_init.py lint writes set_up_ok', 'missing: ' + ', '.join(missing))
     from desk import pick_state
     st, P = f['status'], f'{S}/topic-profile.json'
     waiting = sorted(x for x, s in st.items() if s == 'to approve')
     if waiting:
-        return step(f, 'HOLD', 'nothing runs', '', 'your yes to approve',
-                    f"{', '.join(waiting)} is written and waits for approval (desk.py write --approve-yes)")
+        return step(f, 'HOLD', 'nothing runs', '', 'none: the desk approves (desk.py write --auto); a held batch is on the list',
+                    f"{', '.join(waiting)} is written and waits for approval (desk.py write --auto approves it)")
     fed = f['federal_open'] or 0
     federal = step(f, 'Stage 5 federal', TERMINAL,
                    f'python3 -I scripts/stage5/run_setup.py --profile {P} --unit federal; then run_state.py --unit federal (STAGE5-RUN-CARD.md)',
@@ -249,7 +249,7 @@ def decide(f):
         nxt = os.path.join(RESEARCH, DESK_DIR, 'NEXT.md')
         cmd = f'python3 -I scripts/stage5/desk.py slim --profile {P} --queue {f["queue"]} --next {nxt}'
         s = step(f, f'Stage 5 {row[1]} ({row[2]})', TERMINAL, cmd + '   (prints the two terminal lines; run them)',
-                 'the desk asks in its terminal; the write and the approval, each on your yes', why)
+                 'none: the desk writes and approves with desk.py write --auto; what waits on you goes on the list (npm run waiting)', why)
         if fed: s['also'] = f'federal: {fed} sitting people owed'
         return s
     if fed: federal['also'] = why; return federal

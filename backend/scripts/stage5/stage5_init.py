@@ -1,6 +1,7 @@
 """Stage 5 set-up for a topic that has none yet: writes the five files the Stage 5 tools need, each only if missing.
 
   python3 -I scripts/stage5/stage5_init.py --topic <key> [--print]
+  python3 -I scripts/stage5/stage5_init.py lint --profile <stage5>/topic-profile.json [--print]
 
 Why (2026-12-03): voting-rights had to work out these files on its own, and gun-policy's were built by hand over weeks.
 The checklist is `.claude/skills/season-topic-prep/STAGE5-NEW-TOPIC.md`; next_step.py reports the set-up as open
@@ -17,9 +18,23 @@ Writes into `<research root>/s3-prep-<key>/stage5/`, never over an existing file
   STATE-QUEUE.md      every state with 20 or more sitting state-level people on the roster: states with a
                       legislature profile first (their readers exist), then by roster size. The runner reorders it.
                       Linked from process-efficiency-2026-11/STATE-QUEUE-<key>.md, the path NEXT.md reads.
-Then prints the stop sheet. 🛑 It never writes "set_up_ok": that is the runner's yes, recorded in their words.
+Then prints what the session must still fill. It never writes "set_up_ok": `lint` does, or the runner's own words.
 Nothing is copied from another topic: no settled line, skip rule, side or coder ruling carries over.
 It writes nothing to the database. --print shows what it would write and writes nothing.
+
+lint (spec 2026-12-12 §4 row 13: the set-up stop became this check). Writes "set_up_ok": "auto: lint, triage approved
+with Stage 4 yes #1 <date>" into the profile only when every condition holds; else prints each failed one as "- …",
+writes nothing and exits 1:
+  - summaries on: coder-config.json "coder_summaries" is true;
+  - every rung number of coder-config.json's ladder is named in triage.rung_acts as "rung <n>";
+  - nothing in "search" or "triage" says DRAFT, and both triage sentences are there;
+  - search.words has 4 to 8 entries;
+  - the state queue (<stage5>/STATE-QUEUE.md, or the older STATE-QUEUE-<key>.md) holds at least one state and no
+    federal (`us`) row: federal runs first, from next_step.py, before any queued state;
+  - <research>/stage4/README.md logs a dated yes #1 by Chris Andrews or Chris Cantrell, and both triage sentences
+    appear in the Stage 4 package (README.md or revision.md, spaces folded): the yes covered them. <date> is the
+    newest such yes. A Source-path topic has no Stage 4: its triage needs the runner's yes, in their words.
+A "set_up_ok" already in the profile is never replaced (exit 0). Exit 2: the profile or coder-config.json does not read.
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
@@ -28,7 +43,7 @@ from collections import Counter
 from next_step import BACKEND, RESEARCH, S3, SKILL, db_json, sh
 
 ROOT = os.path.dirname(BACKEND)
-USAGE = 'stage5_init.py --topic <key> [--print]'
+USAGE = 'stage5_init.py --topic <key> [--print] | lint --profile <topic-profile.json> [--print]'
 NAMES = dict(al='Alabama', ak='Alaska', az='Arizona', ar='Arkansas', ca='California', co='Colorado', ct='Connecticut',
              de='Delaware', fl='Florida', ga='Georgia', hi='Hawaii', id='Idaho', il='Illinois', in_='Indiana', ia='Iowa',
              ks='Kansas', ky='Kentucky', la='Louisiana', me='Maine', md='Maryland', ma='Massachusetts', mi='Michigan',
@@ -104,7 +119,57 @@ def coder_rulings(S, key, dry):
     return 'wrote coder-notes.md; built coder-rulings.md from the rulings store: ' + ' '.join(out.splitlines()[-2:])[:300]
 
 
+def fold(text): return ' '.join(str(text or '').split()).lower()
+
+
+def lint_problems(prof):
+    """(problems, date of the newest Stage 4 yes #1 or None). Raises SystemExit(2) when coder-config.json does not read."""
+    S, R, key = prof.get('stage5') or '', prof.get('research') or '', prof.get('topic_key') or ''
+    try: cfg = json.load(open(os.path.join(S, 'coder-config.json')))
+    except (OSError, ValueError) as e: print(f'NO VERDICT: {S}/coder-config.json does not read ({e})'); sys.exit(2)
+    rungs = [int(m) for m in re.findall(r'^\s*(\d+)\.\s', cfg.get('ladder_text', ''), re.M)]
+    if not rungs: print(f'NO VERDICT: {S}/coder-config.json holds no rungs'); sys.exit(2)
+    out, search, triage = [], prof.get('search') or {}, prof.get('triage') or {}
+    if cfg.get('coder_summaries') is not True: out.append('summaries are not on: coder-config.json "coder_summaries" is not true')
+    if 'DRAFT' in json.dumps(search) + json.dumps(triage): out.append('a DRAFT line is still in "search" or "triage": rewrite it from the ladder')
+    acts, kinds = triage.get('rung_acts') or '', triage.get('no_rung_kinds') or ''
+    if not acts.strip() or not kinds.strip(): out.append('triage: "rung_acts" or "no_rung_kinds" is empty')
+    gone = [n for n in rungs if not re.search(rf'\brung {n}\b', acts, re.I)]
+    if gone: out.append('triage.rung_acts names no ' + ', '.join(f'rung {n}' for n in gone) + ' (each rung as "rung <n>")')
+    words = search.get('words')
+    if not isinstance(words, list) or not 4 <= len(words) <= 8 or not all(isinstance(w, str) and w.strip() for w in words):
+        out.append(f'search.words must be 4 to 8 words to type into a site search (has {len(words) if isinstance(words, list) else "none"})')
+    from next_step import queue_file
+    from desk import queue_rows
+    q = queue_file(key, S, RESEARCH); rows = queue_rows(open(q).read()) if q else []
+    if not rows: out.append(f'no state queue with a state in it ({S}/STATE-QUEUE.md)')
+    elif any(r[2] == 'us' for r in rows): out.append(f'federal is a row of the state queue {q}: federal runs first, before any state, so take the row out')
+    readme = os.path.join(R, 'stage4', 'README.md'); text = open(readme).read() if os.path.exists(readme) else ''
+    dates = re.findall(r'^\s*-\s*(\d{4}-\d{2}-\d{2})\b.*\byes #1\b.*\(Chris (?:Andrews|Cantrell)\)', text, re.I | re.M)
+    pkg = fold(text + (open(os.path.join(R, 'stage4', 'revision.md')).read() if os.path.exists(os.path.join(R, 'stage4', 'revision.md')) else ''))
+    if not dates: out.append(f'no dated Stage 4 yes #1 by Chris Andrews or Chris Cantrell in {readme}: the triage sentences need the runner\'s yes')
+    elif acts.strip() and kinds.strip() and not (fold(acts) in pkg and fold(kinds) in pkg):
+        out.append('the triage sentences are not in the Stage 4 package (stage4/README.md or revision.md), so yes #1 did not cover them')
+    return out, (max(dates) if dates else None)
+
+
+def lint():
+    pfile = opt('--profile', required=True, usage=USAGE); dry = '--print' in sys.argv
+    try: prof = json.load(open(pfile))
+    except (OSError, ValueError) as e: print(f'NO VERDICT: {pfile} does not read ({e})'); sys.exit(2)
+    if prof.get('set_up_ok'):
+        print(f'set_up_ok is already there, left as it is: {prof["set_up_ok"]}'); return
+    probs, date = lint_problems(prof)
+    if probs:
+        print(f'set-up lint: {len(probs)} condition(s) do not hold; nothing written:'); print('\n'.join(f'- {p}' for p in probs)); sys.exit(1)
+    prof['set_up_ok'] = f'auto: lint, triage approved with Stage 4 yes #1 {date}'
+    if dry: print(f'would write "set_up_ok": "{prof["set_up_ok"]}"'); return
+    open(pfile, 'w').write(json.dumps(prof, indent=1, ensure_ascii=False) + '\n')
+    print(f'set-up lint: every condition holds; wrote "set_up_ok": "{prof["set_up_ok"]}"')
+
+
 def main():
+    if sys.argv[1:2] == ['lint']: return lint()
     key = opt('--topic', required=True, usage=USAGE); dry = '--print' in sys.argv
     R = os.path.join(RESEARCH, f's3-prep-{key}'); S = os.path.join(R, 'stage5'); did = []
     if not os.path.isdir(R): raise SystemExit(f'{R} does not exist: run next_step.py first (an old trail may need a ruling)')
@@ -151,13 +216,10 @@ def main():
     drafts = [k for k in ('search', 'triage') if 'DRAFT' in json.dumps(prof.get(k, ''))]
     print('\n'.join(did or ['every set-up file already exists; nothing written']))
     print('\n'.join([
-        '', f'STOP SHEET for {key} (STAGE5-NEW-TOPIC.md step 3). Ask the runner, one question each, with a recommendation:',
-        f'  1. search subjects and words{" (still DRAFT: rewrite them from the ladder first)" if "search" in drafts else ""}: {S}/topic-profile.json "search"',
-        f'  2. triage sentences{" (still DRAFT)" if "triage" in drafts else ""}: "rung_acts" and "no_rung_kinds"',
-        '  3. sides: null (recommended while there is no record script; a record script needs sides and its own measurement)',
-        '  4. coder-written summaries: on (recommended; both earlier topics ruled on)',
-        f'  5. the state order: {S}/STATE-QUEUE.md',
-        'On the runner\'s yes, add "set_up_ok": "<who>, <date>: <their words>" to the profile. Never add it without that yes.']))
+        '', f'NEXT for {key} (STAGE5-NEW-TOPIC.md steps 2 and 3):',
+        f'  1. search subjects and words{" (still DRAFT: rewrite them from the ladder)" if "search" in drafts else ""}: {S}/topic-profile.json "search"',
+        f'  2. triage sentences{" (still DRAFT: copy them from the Stage 4 package yes #1 approved)" if "triage" in drafts else ""}: "rung_acts" and "no_rung_kinds"',
+        f'  3. then: python3 -I scripts/stage5/stage5_init.py lint --profile {S}/topic-profile.json (it writes "set_up_ok")']))
 
 
 if __name__ == '__main__':

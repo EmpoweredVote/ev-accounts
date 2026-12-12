@@ -642,6 +642,69 @@ def stage5_init_links_the_queue_where_next_md_reads_it(t):
     assert si.link_queue(S, 'tp', H, dry=False) == '' and open(link).read() == 'hand-made\n', 'never over a file already there'
 
 
+LINT_ACTS = 'rung 1 and rung 2 ban a thing; rung 3 limits it; rung 4 and rung 5 loosen or repeal a limit'
+LINT_KINDS = 'a study, a report or a grant'
+
+
+def lint_fixture(root, **over):
+    """A topic whose set-up is clean for `stage5_init.py lint`; `over` changes one input. Returns (profile path, env)."""
+    R = f'{root}/s3-prep-tp'; S = f'{R}/stage5'; os.makedirs(S); os.makedirs(f'{R}/stage4')
+    ladder = '   Question: "Q?"\n' + '\n'.join(f'   {n}. rung text {n}' for n in range(1, 6))
+    json.dump({'topic_key': 'tp', 'ladder_text': ladder, 'coder_summaries': over.get('summaries', True)}, open(f'{S}/coder-config.json', 'w'))
+    prof = {'topic_key': 'tp', 'research': R, 'stage5': S, 'sides': None,
+            'search': {'subjects': ['a subject'], 'words': over.get('words', ['w1', 'w2', 'w3', 'w4', 'w5']), 'subject_examples': ['a tag']},
+            'triage': {'rung_acts': over.get('acts', LINT_ACTS), 'no_rung_kinds': LINT_KINDS}}
+    if 'set_up_ok' in over: prof['set_up_ok'] = over['set_up_ok']
+    json.dump(prof, open(f'{S}/topic-profile.json', 'w'))
+    rows = over.get('queue', [('1', 'Alpha', 'aa'), ('2', 'Beta', 'bb')])
+    if rows is not None:
+        open(f'{S}/STATE-QUEUE.md', 'w').write('| Order | State | xx | Reader | People |\n|---|---|---|---|---|\n' + ''.join(f'| {o} | {n} | {x} | r | 30 sitting |\n' for o, n, x in rows))
+    yes = over.get('yes1', '- 2026-10-30 — **YES #1 COMPLETE (Chris Andrews):** the package, with the Stage 5 triage sentences.')
+    open(f'{R}/stage4/README.md', 'w').write(f'# Stage 4\n\n## Stage 5 triage\n\n- rung_acts: {over.get("pkg_acts", LINT_ACTS)}\n- no_rung_kinds: {LINT_KINDS}\n\n## Log\n\n{yes}\n')
+    return f'{S}/topic-profile.json', {'EV_RESEARCH_ROOT': root}
+
+
+@check
+def stage5_init_lint_writes_set_up_ok_only_when_clean(t):
+    """Spec 2026-12-12 §4 row 13: the set-up stop is a lint. `stage5_init.py lint --profile P` writes "set_up_ok" (citing
+    the Stage 4 yes #1 that approved the triage sentences) only when every rung number is in rung_acts, search.words has
+    4 to 8 entries, nothing is DRAFT, summaries are on, the queue holds states only (federal runs first, before it), and
+    both triage sentences are in the Stage 4 package with a dated yes #1. Each tamper changes one input and must fail on
+    that condition alone, writing nothing."""
+    os.makedirs(t)
+    P, env = lint_fixture(f'{t}/clean')
+    p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 0, (p.returncode, p.stdout, p.stderr[-400:])
+    want = 'auto: lint, triage approved with Stage 4 yes #1 2026-10-30'
+    assert json.load(open(P))['set_up_ok'] == want and want in p.stdout, (json.load(open(P)), p.stdout)
+    before = open(P).read(); p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 0 and open(P).read() == before, 'a second run changes nothing'
+    tampers = [
+        ('acts', {'acts': LINT_ACTS.replace('rung 3', 'the middle'), 'pkg_acts': LINT_ACTS.replace('rung 3', 'the middle')}, lambda: 'rung 3' not in json.load(open(P))['triage']['rung_acts'], 'rung 3'),
+        ('draft', {'acts': 'DRAFT: ' + LINT_ACTS, 'pkg_acts': 'DRAFT: ' + LINT_ACTS}, lambda: 'DRAFT' in json.load(open(P))['triage']['rung_acts'], 'DRAFT'),
+        ('three-words', {'words': ['w1', 'w2', 'w3']}, lambda: len(json.load(open(P))['search']['words']) == 3, 'search.words'),
+        ('nine-words', {'words': [f'w{i}' for i in range(9)]}, lambda: len(json.load(open(P))['search']['words']) == 9, 'search.words'),
+        ('summaries-off', {'summaries': False}, lambda: json.load(open(f'{os.path.dirname(P)}/coder-config.json'))['coder_summaries'] is False, 'summaries'),
+        ('federal-in-queue', {'queue': [('1', 'Alpha', 'aa'), ('2', 'Congress', 'us')]}, lambda: '| us |' in open(f'{os.path.dirname(P)}/STATE-QUEUE.md').read(), 'federal'),
+        ('no-queue', {'queue': None}, lambda: not os.path.exists(f'{os.path.dirname(P)}/STATE-QUEUE.md'), 'queue'),
+        ('no-yes1', {'yes1': '- 2026-10-30 — Step 2: package written offline.'}, lambda: 'YES #1' not in open(f'{os.path.dirname(os.path.dirname(P))}/stage4/README.md').read().upper(), 'yes #1'),
+        ('acts-not-in-package', {'pkg_acts': 'something else'}, lambda: LINT_ACTS not in open(f'{os.path.dirname(os.path.dirname(P))}/stage4/README.md').read(), 'package'),
+    ]
+    for name, over, present, word in tampers:
+        P, env = lint_fixture(f'{t}/{name}', **over)
+        assert present(), f'{name}: the tamper is not in place'
+        p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+        probs = [l for l in p.stdout.splitlines() if l.startswith('- ')]
+        assert p.returncode == 1 and 'set_up_ok' not in json.load(open(P)), (name, p.returncode, p.stdout, p.stderr[-300:])
+        assert len(probs) == 1 and word.lower() in probs[0].lower(), (name, 'fails on that condition alone', probs)
+    P, env = lint_fixture(f'{t}/by-hand', set_up_ok='Chris Andrews, 2026-12-03: "Yes, both"', words=['w1'])
+    before = open(P).read(); p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert open(P).read() == before and p.returncode == 0 and 'already' in p.stdout, 'a set_up_ok a person wrote is never replaced'
+    P, _ = lint_fixture(f'{t}/no-config'); os.remove(f'{os.path.dirname(P)}/coder-config.json')
+    p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 2 and 'set_up_ok' not in json.load(open(P)), 'no coder-config.json is no verdict'
+
+
 @check
 def desk_start_refuses_a_topic_whose_lists_are_not_on_master(t):
     """Voting-rights Minnesota, 2026-12-03: the bill-scan keyword list sat on an unmerged branch, so leg A stopped to

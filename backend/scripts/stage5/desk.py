@@ -30,7 +30,7 @@ write   the write stop, as one command (2026-11-21: 18 to 24 desk steps and 0.37
   on one of two things, and says which:
     --yes "<words>"   the runner's own answer to this batch's preview, word for word; or
     --auto            no person's yes: a DRAFT-season batch, on auto_yes.py's check sets (stance-skills project 2,
-                      replacing the retired standing yes, whose flag and --approve are refused, exit 2).
+                      replacing the retired per-state flag; it and --approve are refused, exit 2).
   It runs write-batch.sh apply, the verifier with --apply (and --yes "<words>", or under --auto the batch-write log
   as --auto <log>: the verifier refuses a draft-season --apply without one), and the read-back, and then checks the read-back against
   what the write wrote (auto_yes.approve_ok). It adds the WRITTEN lines to PREVIEW.md. With --approve-yes "<words>"
@@ -541,7 +541,7 @@ def slim():
         f'git -C {repo} fetch -q origin && git -C {repo} worktree add -b {name} {wt} origin/master',
         f"cd {wt} && claude --model opus --tools {tools} --allowedTools {tools} --permission-mode acceptEdits --strict-mcp-config "
         f"--setting-sources '' --settings {shlex.quote(guard)} --disable-slash-commands --add-dir {os.path.dirname(prof['research'].rstrip('/'))} {json.dumps(first)}",
-        f'# Add your standing yes, or leave to open a pull request, to that first message in your own words if you mean to give them.',
+        f'# Draft writes need no yes from you: the desk runs desk.py write --auto. Add leave to open a pull request to that first message, in your own words, if you mean to give it.',
         f'# When the pull request has merged: git -C {repo} worktree remove {wt}']))
 
 
