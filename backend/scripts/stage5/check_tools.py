@@ -1401,10 +1401,11 @@ def bill_table_settle_by_readers_records_quotes_and_history(t):
     assert (row['flag'], row['rung'], row['deciding_words'], row['settled_by'], row['quotes'], row['answered']) == (
         '', 5, 'A permit is no longer required', 'readers', os.path.abspath(f'{D}/XX-HB-1-2025'), 'readers agree: rung 5'), row
     assert row['question'].startswith('Ann Quillfeather says') and row['why'] != RD_WHY, row
+    assert re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', row.get('settled_at', '')), ('settle records settled_at (iso UTC), close_state.py counts by it', row)
     h = row['history']; assert isinstance(h, list) and len(h) == 1 and (h[0]['rung'], h[0]['deciding_words'], h[0]['why']) == (3, RD_TEXT['XX-HB-1-2025'][:12], RD_WHY), h
     st('XX-HB-2-2025', '--answer', 'Runner, stop 1: rung 3 stands.', ok=True)
     row2 = json.load(open(T))['bills']['XX-HB-2-2025']
-    assert row2['settled_by'] == 'runner' and 'history' not in row2 and 'quotes' not in row2 and row2['rung'] == 3, row2
+    assert row2['settled_by'] == 'runner' and 'history' not in row2 and row2.get('settled_at') and 'quotes' not in row2 and row2['rung'] == 3, row2
     assert st('XX-HB-1-2025', '--answer', 'again', ok=False).returncode == 2, 'a settled bill is not settled again by the runner'
     r = st('XX-HB-1-2025', '--answer', 'Chris: rung 4, the fee waiver decides.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', 'Fees are waived', ok=True)
     row = json.load(open(T))['bills']['XX-HB-1-2025']
@@ -4855,7 +4856,7 @@ def close_state_counts_auto_writes_and_list_items(t):
     """Leg B fills the new cells: auto_writes = ok write-set logs of the batch that a `WRITTEN (auto:` PREVIEW line follows;
     checks_held/failed = ok true/false logs; list_items = waiting.jsonl items first raised inside the sessions' window
     (a closing line is no new item; a re-raised item is); blocking = those whose blocks is not none; bill_splits and
-    `questions` count kinds bill-split / question; reader_settled = bill-table rows settled by readers."""
+    `questions` count kinds bill-split / question; reader_settled = bill-table rows settled by readers with settled_at in the window (B2 outside, B5 undated: not counted)."""
     P = profile(t); S = f'{t}/research/stage5'; R = f'{t}/research'; Bd = f'{S}/write/zz-01'
     os.makedirs(f'{S}/batches'); os.makedirs(f'{S}/waves/zz-search/out'); os.makedirs(Bd)
     open(f'{S}/batches/zz-ids.txt', 'w').write('a\nb\n')
@@ -4874,14 +4875,16 @@ def close_state_counts_auto_writes_and_list_items(t):
         line('question.c', 'question', 'none', '2026-01-01T01:25:00Z'), line('fault.old', 'fault', 'leg', '2026-01-01T00:30:00Z'),
         line('fault.late', 'fault', 'leg', '2026-01-01T03:00:00Z'),
         line('bill-split.b', 'bill-split', 'step', '2026-01-01T01:20:00Z', {'at': '2026-01-01T01:30:00Z', 'by': 'x', 'how': 'y'})]) + '\n')
-    json.dump({'topic_key': 'made-up-topic', 'bills': {'B1': {'settled_by': 'readers'}, 'B2': {'settled_by': 'readers'}, 'B3': {'settled_by': 'Chris Andrews'}, 'B4': {}}},
+    json.dump({'topic_key': 'made-up-topic', 'bills': {'B1': {'settled_by': 'readers', 'settled_at': '2026-01-01T01:15:00Z'}, 'B2': {'settled_by': 'readers', 'settled_at': '2025-12-01T01:15:00Z'}, 'B5': {'settled_by': 'readers'}, 'B3': {'settled_by': 'Chris Andrews'}, 'B4': {}}},
               open(f'{S}/bill-table-zz.json', 'w'))
+    os.makedirs(f'{S}/zz/desk'); w = datetime.datetime(2026, 1, 1, 1, 12, tzinfo=datetime.timezone.utc).timestamp()   # the STOP file of question.c: one question, not two
+    open(f'{S}/zz/desk/QUESTION-1.md', 'w').write('x\n'); os.utime(f'{S}/zz/desk/QUESTION-1.md', (w, w))
     sc = f'{t}/scorecard.tsv'
     run('close_state.py', '--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', sc, '--local-root', f'{t}/local', '--batch', 'zz-01', '--session', A)
     L = open(sc).read().split('\n'); r = dict(zip(L[0].split('\t'), L[1].split('\t')))
     got = {c: r[c] for c in NEW_COLS}
-    assert got == {'auto_writes': '1', 'checks_held': '2', 'checks_failed': '1', 'list_items': '3', 'blocking_items': '2', 'reader_settled': '2', 'bill_splits': '1'}, got
-    assert r['questions'] == '2', ('the bill-split and the question item are questions', r['questions'])
+    assert got == {'auto_writes': '1', 'checks_held': '2', 'checks_failed': '1', 'list_items': '3', 'blocking_items': '2', 'reader_settled': '1', 'bill_splits': '1'}, got
+    assert r['questions'] == '2', ('max(1 file, 1 question item) + 1 bill-split item', r['questions'])
     # an ok write check that no automatic write followed (PREVIEW has no `WRITTEN (auto:` line) is a held check, not an auto write
     B2 = f'{S}/write/zz-02'; os.makedirs(B2); json.dump({'set': 'batch-write', 'ok': True}, open(f'{B2}/auto-yes-batch-write.json', 'w'))
     open(f'{B2}/PREVIEW.md', 'w').write('## On yes\n- WRITTEN (desk.py write, on the runner)\n')

@@ -51,6 +51,7 @@ settle     closes a flag: moves `flag` to `question`, writes --answer to `answer
            unknown bill or an empty answer is refused (exit 2) and nothing is written.
            `settle <table> <ids…> --answer "…" [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <path>]
            [--rung <n|none> --deciding-words "…" [--why "…"]] [--store <dir>]` (spec 2026-12-12 §7):
+           (every settle also writes `settled_at`, iso UTC, on the row.)
            --by       who settled it, written to `settled_by` (default `runner`, as before). `readers` needs --quotes:
                       the folder of both bill readers' answer files (bill_readers.py), written to `quotes` as an
                       absolute path. Chris Andrews or Chris Cantrell may also settle a bill that is no longer flagged
@@ -252,6 +253,7 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
         for x in bad or ['no bill is flagged']: print(' ', x)
         sys.exit(2)
     new = copy.deepcopy(rows); day = datetime.date.today().isoformat()
+    now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')   # settled_at: close_state.py counts a run's reader-settled bills by it
     for b in bills:
         r = new[b]; old = {}
         if flagged(b): r['question'] = r['flag'].strip(); r['flag'] = ''
@@ -260,7 +262,7 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
             old.update({k: r.get(k) for k in ('rung', 'deciding_words', 'why')})
             r['rung'], r['deciding_words'], r['why'] = new_rung, words.strip(), (why or answer).strip()
         if old: r.setdefault('history', []).append({**old, 'replaced': day})
-        r['answered'] = answer.strip(); r['settled_by'] = by
+        r['answered'] = answer.strip(); r['settled_by'] = by; r['settled_at'] = now
         if quotes: r['quotes'] = os.path.abspath(quotes)
         else: r.pop('quotes', None)
     if rung is not None:
