@@ -15,6 +15,6 @@ export function htmlLines(html: string): string[] {
   return $.root()
     .text()
     .split('\n')
-    .map((l) => l.replace(/[\s ]+/g, ' ').trim())
+    .map((l) => l.replace(/[\s\u00a0]+/g, ' ').trim())
     .filter((l) => l !== '');
 }
