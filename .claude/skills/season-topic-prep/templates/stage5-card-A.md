@@ -113,10 +113,11 @@ python3 -I scripts/stage5/bill_readers.py settle --profile {{PROFILE}} --table {
    Agreement settles the bill. A split (`bill-split`), two "cannot read" (`fault`) and a bill left for the runner
    (a `question` item you file) stay flagged. Not calibrated: write the rest, with the people each
    affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
-3. A bill older than the data on disk: a vote the recipe cannot place holds its person (Oregon: 9 held at step 7).
+3. A bill older than the data on disk holds its people (Oregon: 9 at step 7): a `fault` item (`--blocks none
+   --bills <id>`), answered by `bill_table.py settle <id> --by "<Chris …>"`.
 
-**A5b. Probe the write.** Stubs and roll-call hosts are not asked: stubs stay unfilled (Stage 4 yes #1 approved the
-triage sentences that sort them), and roll calls are read from the hosts in the legislature profile.
+**A5b. Probe the write.** Stubs and roll-call hosts are not asked: stubs stay unfilled (yes #1 approved the triage),
+and roll calls come from the legislature profile's hosts.
 
 1. Read each host's `robots.txt` and fetch one roll-call page (a host the profile marks "blocked" needs no probe).
    One the reader cannot open is a `fault` item (`waiting.py add --kind fault --blocks step`).

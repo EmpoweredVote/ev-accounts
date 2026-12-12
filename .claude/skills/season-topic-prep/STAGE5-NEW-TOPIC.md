@@ -20,8 +20,8 @@ Read this when `next_step.py` prints "Stage 5 set-up". It replaces working the s
    "auto: lint, triage approved with Stage 4 yes #1 <date>"` only when every rung number is in `rung_acts`,
    `search.words` has 4 to 8 entries, nothing is DRAFT, summaries are on and federal is not a queue row (it runs
    first); `sides` stays null. Exit 1 lists each failed condition: fix it and run it again. `next_step.py` treats the
-   set-up as open until `set_up_ok` is there. A Source-path topic has no yes #1: its triage sentences are a ladder
-   proposal.
+   set-up as open until `set_up_ok` is there. A Source-path topic has no yes #1: add `--triage-ruling <id>`, an
+   active ruling scoped to the topic that holds both sentences (propose one if none).
 4. Add the topic's bill-scan keyword list, `TOPICS["<key>"]` in `backend/scripts/stage5/scan_bills.py`, written from
    the approved search words, in a PR of its own. `desk.py start` refuses a topic whose lists are not on
    `origin/master` (desk.py `LISTS`), and `next_step.py` reports the gap as part of the set-up.

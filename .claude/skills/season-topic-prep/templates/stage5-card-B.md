@@ -93,6 +93,8 @@ python3 -I scripts/stage5/run_state.py --profile {{PROFILE}} --state {{xx}} --ro
 - **Exit 4 at step 6:** a control person changed. Search and code the group in `reopened.tsv`; a line in your
   report, no stop. So is each person "moved within the same side" (from, to, the source).
 - **Exit 4 at step 7:** stop 2, as B8.
+- **Exit 4, "topic waits on <id>: searching only"** (any coding step): searching is done; write the hand-over and end
+  `DONE B`.
 - **Exit 2:** a command failed. Fix the cause; do not work around the step by hand.
 
 Each step's own commands, if you must run one alone: `run_state.py … --print`. Write down the search target (the

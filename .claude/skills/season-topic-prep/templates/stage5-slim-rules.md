@@ -23,7 +23,7 @@ a 🛑 stop on the card, a stop the card does not list, or a question that is no
 1. Finish and save everything that does not depend on the answer.
 2. Write the question to `{{DESK}}/QUESTION-{{LEG}}-<n>.md` (n = 1, 2, …): what you found, the one decision
    needed, the options, the one you recommend and why, and what you will do on each answer. Plain English, result
-   first, short sentences, terms defined. Never name a party.
+   first, short sentences. Never name a party.
 3. End your turn. Your **last line** must be exactly one of:
 
 ```
@@ -37,7 +37,8 @@ DONE {{LEG}}
 
 `STOP write` is for the preview (the desk writes and approves with `desk.py write --auto`). `STOP approve` is not
 yours to use. `STOP blocked` is for a fault you cannot work
-through; say what you tried. `DONE` only when every step of this card is finished and its hand-over is written.
+through; say what you tried. `DONE` only when every step of this card is finished and its hand-over is written, or, in leg B, after a ladder
+proposal (stop 2) or a `searching only` stop, its hand-over saying what waits.
 
 When you are started again, the first lines give the answer word for word: the runner's words (record them where
 the card says rulings go), or `listed: <id>` (the question is on the runner's list: hold what depends on it and carry
@@ -59,7 +60,7 @@ on). Do not repeat finished steps.
 
 ## When the session is large
 
-Every step you take re-reads everything before it, so a long session costs more with each step. The cap for this
+The cap for this
 leg is {{CAP}} tokens. When a `leg.py log` reply says **HAND OVER NOW**, or before any `STOP` line when the last
 reply said so:
 

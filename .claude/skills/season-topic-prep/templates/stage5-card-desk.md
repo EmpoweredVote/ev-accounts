@@ -29,7 +29,7 @@ python3 -I scripts/stage5/leg.py A --profile {{PROFILE}} --state {{xx}} --state-
 | Exit | Last line | You do |
 |---|---|---|
 | 0 | `DONE A` or `DONE B` | After A, start B (same command with `B`). After B, go to "After the run". |
-| 10 | `STOP question <file>` | File it: `python3 -I scripts/stage5/waiting.py add --research {{R}} --kind question --topic {{TOPIC}} --unit {{xx}} --blocks leg --what "<one line>" --answer-with "<file>"`. Resume with `--say "listed: <the id it printed>"`. |
+| 10 | `STOP question <file>` | File it: `python3 -I scripts/stage5/waiting.py add --research {{R}} --kind question --topic {{TOPIC}} --unit {{xx}} --blocks none --what "<one line>" --answer-with "<file>"`. Resume with `--say "listed: <the id it printed>"`. |
 | 11 | `STOP write <PREVIEW.md>` | "The write", below. |
 | 12 | `STOP blocked <why>` | Read the file it names. Fix what you can from here and resume; otherwise file a `fault` item (as above, `--kind fault --blocks step`). |
 | 2 | no clear last line | Read `D/leg-<leg>.out.txt`. Resume with `--say "End with one of the lines the rules list."` |
@@ -60,8 +60,9 @@ python3 -I scripts/stage5/desk.py write --profile {{PROFILE}} --state {{xx}} --a
 ```
 
 3. Exit 0: written and approved; resume leg B with `--say "written and approved"`. Exit 4: the batch is held and
-   on the list; resume leg B with `--say "held: <the batch-held id>"` and go on: nothing waits on the runner.
-   Exit 2: a command failed and a `fault` item is filed; do not run the write again.
+   on the list; resume leg B with `--say "held: <the batch-held id>"`, then "After the run". The next `desk.py start`
+   skips this state while that item is open. Exit 2 after a step ran: a `fault` item is filed; never re-run the
+   write. Exit 2 before anything ran (a flag or id refused): nothing is filed; fix it and run it again.
 
 `--yes "<words>"` is only for a write Chris chooses to make himself, in his own message.
 

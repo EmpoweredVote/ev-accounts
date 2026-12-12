@@ -17,9 +17,8 @@ guard). Legs: `leg.py A|B --profile $P --state xx --state-name <Name>`. 🔴 A d
 python3 -I scripts/stage5/run_state.py --profile $P --state xx --status
 ```
 
-Prints people in scope, record codes, second-pass codes, search-plan counts, open flags, early-check file.
-Instead of inline Python: `--person <id or name>` (one person's codes, search file, batch rows, verdict),
-`--wave <dir>` (one line per agent, failures first), `--line` (the state's tracker row). Each at most 40 lines.
+Instead of inline Python: `--person <id or name>`, `--wave <dir>`, `--line` (the tracker row); each prints at most
+40 lines.
 
 ## Which bills matter (never page bill texts)
 
@@ -60,6 +59,7 @@ A topic with no control groups (no skip rule) runs 1 search, 2 code, 3 check ins
 | 10 | 3 / 4 search | the import refused search files | Fix the file or brief the person again; import; `--from 4`. |
 | 4 | 6 adopt | a control person changed | Search and code the people in `reopened.tsv`; run adopt again; a report line. No stop. |
 | 4 | 7 check | the early check is over its bar | A ladder proposal with the split, the themes and one recommendation. The topic's coding and writes wait; searching goes on. |
+| 4 | any coding step | topic waits on <id> | Searching is done; write the hand-over and end the leg (`DONE B`). |
 | 0 | end | nothing waiting | Bills the searchers named with no stored bill, then the write (`run_recipe.py <batch>`). |
 
 Coding a chair, ruling on a flag and writing a summary are the only judgment steps. Chair coding runs on Opus
