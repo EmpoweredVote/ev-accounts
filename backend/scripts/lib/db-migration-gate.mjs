@@ -1,18 +1,23 @@
 /**
  * The pure half of the db-migration workflow (.github/workflows/db-migration.yml): which file a run may touch,
- * what the approver is told, what reaches the PUBLIC comment, and how the apply finds the rehearsal it must equal.
+ * which write path it takes, what reaches the PUBLIC comment, and how an apply finds the rehearsal it must equal.
  * No network, no database; db-migration-gate.test.ts covers every rule.
  *
- * Design: docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md, Phase 1, rules R1-R4:
+ * Design: docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md, Phase 1, rules R1-R4, and Chris's rule of
+ * 2026-12-12: only a write that touches member data waits for him; every other write goes ahead once the checks pass.
  *   R1 one change per run          pickRehearsal / pickSlot refuse zero files or more than one
- *   R2 apply equals rehearsal      rehearsalMarker / findRehearsal: the apply refuses unless a rehearsal comment
+ *   R2 apply equals rehearsal      rehearsalMarker / findRehearsal: an apply refuses unless a rehearsal comment
  *                                  posted by this workflow recorded a passing dry run of the same path and sha256
  *   R3 one write at a time         the workflow's concurrency group (not here)
  *   R4 nothing private in logs     privateMode / privateLines: a migration naming member data posts counts and
  *                                  pass/fail lines only, and its raw output never reaches the log
+ *   route                          routeFor: `member` (environment db-write-member, Chris approves) when the SQL
+ *                                  names member data, uses a construct whose reach cannot be read from the text,
+ *                                  or the rehearsal measured a read or write of a member or platform table;
+ *                                  `public` (environment db-write, no human step) otherwise
  */
 import path from 'node:path';
-import { memberDataNames } from './member-data.mjs';
+import { MEMBER_DATA_SCHEMAS, MEMBER_DATA_TABLES, memberDataNames } from './member-data.mjs';
 
 export const COMMENT_CAP = 60000;
 
@@ -155,30 +160,182 @@ const PRIVATE_KEEP = [
   /^APPLIED — \S+$/,
   /^FAILED — \S+$/,
   /^\s+ROLLED BACK, prod unchanged\.$/,
+  /^\s+touched: (none|unknown \(\w+\)|[\w.]+\(seq=\d+ idx=\d+ ins=\d+ upd=\d+ del=\d+\)(, [\w.]+\(seq=\d+ idx=\d+ ins=\d+ upd=\d+ del=\d+\))*)$/,
 ];
 export function privateLines(raw) {
   const kept = String(raw).split('\n').filter((l) => PRIVATE_KEEP.some((re) => re.test(l)));
   return kept.join('\n');
 }
 
-/** R2: the marker a rehearsal comment carries. Only this workflow's comments (github-actions[bot]) count. */
-export function rehearsalMarker({ path: p, sha256, ok, headSha, runId }) {
-  return `<!-- db-migration:rehearsal path="${p}" sha256="${sha256}" result="${ok ? 'ok' : 'failed'}" head="${headSha}" run="${runId}" -->`;
+/**
+ * Schemas that belong to the platform (Supabase), not to this app's public data. A migration that reads or writes a
+ * table in one takes the member route: none of them is member data by name, but none is ours to change unseen
+ * either. `auth` and `vault` are in MEMBER_DATA_SCHEMAS already.
+ */
+export const PLATFORM_SCHEMAS = Object.freeze([
+  'storage', 'realtime', 'supabase_functions', 'supabase_migrations', 'graphql', 'graphql_public', 'net', 'cron',
+  'pgsodium', 'extensions',
+]);
+
+/**
+ * Constructs whose reach cannot be read from the SQL text, or that change who can read what. Each sends a migration
+ * to the member route (Chris approves). Measured 2026-12-12 on the 436 migrations CA_05xx-07xx and CC_03xx-04xx:
+ * see the test file for the count. GRANT, REVOKE and CREATE POLICY on a named table are NOT here: they are in most
+ * new-table migrations, and when they name member data the member-data check already catches them.
+ */
+export const ROUTE_CONSTRUCTS = Object.freeze([
+  { re: /\bEXECUTE\b(?!\s+(?:ON|FUNCTION|PROCEDURE)\b)/i,
+    why: 'dynamic SQL (EXECUTE): the tables it builds a statement for cannot be read from the text' },
+  { re: /\b(?:CREATE|ALTER|DROP)\s+(?:ROLE|USER)\b|\bSET\s+(?:LOCAL\s+|SESSION\s+)?ROLE\b|\bSESSION\s+AUTHORIZATION\b/i,
+    why: 'creates, changes or assumes a database role' },
+  { re: /\bALTER\s+DEFAULT\s+PRIVILEGES\b/i, why: 'changes the privileges every future table gets' },
+  { re: /\bALL\s+(?:TABLES|SEQUENCES|FUNCTIONS|ROUTINES)\s+IN\s+SCHEMA\b/i,
+    why: 'grants or revokes on every table in a schema, member tables included' },
+  { re: /\b(?:DISABLE|NO\s+FORCE)\s+ROW\s+LEVEL\s+SECURITY\b/i, why: 'turns row-level security off' },
+  { re: /\bALTER\s+SYSTEM\b|\bCREATE\s+EXTENSION\b|\bCREATE\s+SERVER\b|\bFOREIGN\s+DATA\s+WRAPPER\b|\bdblink\w*\s*\(|\blo_(?:import|export)\b|\bpg_read_(?:binary_)?file\b|\bset_config\s*\(/i,
+    why: 'reaches outside ordinary tables (server settings, extensions, files, other databases, session settings)' },
+  { re: /\bCOPY\b[^;]*\b(?:TO|FROM)\s+(?:PROGRAM\b|STDOUT\b|STDIN\b|')/, why: 'COPY to or from outside the database' },
+]);
+
+/** A platform schema named as a relation (`storage.objects`), after URLs and host names are taken out of the text. */
+function platformNames(text) {
+  const clean = String(text).replace(/https?:\/\/\S+/g, ' ').replace(/\b[\w-]+(?:\.[\w-]+)*\.(?:co|com|org|io|net|gov|edu|vote|in)\b/g, ' ');
+  const out = new Set();
+  for (const schema of PLATFORM_SCHEMAS) {
+    const re = new RegExp(`(^|[^A-Za-z0-9_$."])"?${schema}"?\\s*\\.\\s*"?[A-Za-z_]`, 'i');
+    if (re.test(clean)) out.add(`${schema}.*`);
+  }
+  return [...out];
 }
 
-const MARKER_RE = /<!-- db-migration:rehearsal path="([^"]+)" sha256="([0-9a-f]{64})" result="(ok|failed)" head="([^"]*)" run="([^"]*)" -->/;
+/**
+ * The `touched:` line of `dry-run-migration.mjs --touched`, parsed. Returns null when the output has no such line,
+ * 'unknown' when the measurement failed, else [{ schema, table, seq, idx, ins, upd, del }].
+ */
+export function parseTouched(raw) {
+  const line = String(raw ?? '').split('\n').map((l) => l.trim()).filter((l) => l.startsWith('touched: ')).at(-1);
+  if (!line) return null;
+  const rest = line.slice('touched: '.length);
+  if (rest === 'none') return [];
+  if (rest.startsWith('unknown')) return 'unknown';
+  const out = [];
+  for (const m of rest.matchAll(/([\w]+)\.([\w]+)\(seq=(\d+) idx=(\d+) ins=(\d+) upd=(\d+) del=(\d+)\)/g)) {
+    out.push({ schema: m[1], table: m[2], seq: +m[3], idx: +m[4], ins: +m[5], upd: +m[6], del: +m[7] });
+  }
+  return out;
+}
+
+/**
+ * The write path. `texts` are the migration and its read-back query; `touched` is parseTouched's answer for the
+ * rehearsal, or undefined before there is one (the plan reads the text only). Returns { route, reasons }.
+ * 🔴 Fails toward `member`: a missing or failed measurement is a reason, never a pass.
+ */
+export function routeFor({ texts, touched }) {
+  const reasons = [];
+  const names = privateMode(...texts);
+  if (names.length) reasons.push(`names member data: ${names.join(', ')}`);
+  for (const t of texts.filter(Boolean)) {
+    for (const c of ROUTE_CONSTRUCTS) if (c.re.test(t) && !reasons.includes(c.why)) reasons.push(c.why);
+  }
+  const plat = [...new Set(texts.filter(Boolean).flatMap(platformNames))];
+  if (plat.length) reasons.push(`names a platform schema: ${plat.join(', ')}`);
+  if (touched !== undefined) {
+    if (touched === null) reasons.push('the rehearsal did not report which tables it touched');
+    else if (touched === 'unknown') reasons.push('the rehearsal could not measure which tables it touched');
+    else {
+      const member = new Set(MEMBER_DATA_TABLES);
+      for (const t of touched) {
+        const q = `${t.schema}.${t.table}`;
+        const what = t.ins + t.upd + t.del > 0 ? 'wrote' : 'read';
+        if (member.has(q) || MEMBER_DATA_SCHEMAS.includes(t.schema)) reasons.push(`the rehearsal ${what} member data: ${q}`);
+        else if (PLATFORM_SCHEMAS.includes(t.schema)) reasons.push(`the rehearsal ${what} a platform table: ${q}`);
+      }
+    }
+  }
+  return { route: reasons.length ? 'member' : 'public', reasons };
+}
+
+/**
+ * Files that stop a PR from merging on its own. 🔴 The workflow merges with no human review, so the PR may carry
+ * nothing but the one migration and its read-back query (and the draft the slot step renamed away). Code, workflow,
+ * data or docs changes go through a person, even when the migration beside them is fine.
+ */
+export function autoMergeBlockers(files, { path: p, verifyPath }) {
+  const allowed = new Set([p, verifyPath].filter(Boolean));
+  return files.filter((f) => !allowed.has(f.filename) && !(f.status === 'removed' && PENDING_RE.test(f.filename)))
+    .map((f) => `${f.filename} (${f.status})`);
+}
+
+/** The draft read-back query that travels with a draft: backend/scripts/verify/<CA_|CC_|>PENDING_<name>.verify.sql. */
+export function pendingVerifyPathFor(ns, name) {
+  return `backend/scripts/verify/${ns ? `${ns}_` : ''}PENDING_${name}.verify.sql`;
+}
+
+/** Logins GitHub reports for people who can push here. A PR from anyone else is refused before any secret is used. */
+export const TRUSTED_ASSOCIATIONS = Object.freeze(['OWNER', 'MEMBER', 'COLLABORATOR']);
+
+/** The kill switch: `db:pause` on this PR, or on any open issue or PR in the repo, stops every apply and merge. */
+export const PAUSE_LABEL = 'db:pause';
+export function pausedBy({ prLabels = [], openPaused = [] }) {
+  if (prLabels.some((l) => (l.name ?? l) === PAUSE_LABEL)) return 'this PR carries `db:pause`';
+  if (openPaused.length) return `\`db:pause\` is on ${openPaused.map((i) => `#${i.number}`).join(', ')}`;
+  return null;
+}
+
+/**
+ * R2: the marker a rehearsal comment carries. Only this workflow's comments (github-actions[bot]) count. `route` is
+ * the write path the rehearsal measured; a marker without one (posted before 2026-12-12) reads as `member`.
+ */
+export function rehearsalMarker({ path: p, sha256, ok, route, headSha, runId }) {
+  return `<!-- db-migration:rehearsal path="${p}" sha256="${sha256}" result="${ok ? 'ok' : 'failed'}" ` +
+    `route="${route === 'public' ? 'public' : 'member'}" head="${headSha}" run="${runId}" -->`;
+}
+
+const MARKER_RE = /<!-- db-migration:rehearsal path="([^"]+)" sha256="([0-9a-f]{64})" result="(ok|failed)"(?: route="(public|member)")? head="([^"]*)" run="([^"]*)" -->/;
 export function parseRehearsalMarker(body) {
   const m = MARKER_RE.exec(String(body ?? ''));
-  return m ? { path: m[1], sha256: m[2], result: m[3], headSha: m[4], runId: m[5] } : null;
+  return m ? { path: m[1], sha256: m[2], result: m[3], route: m[4] ?? 'member', headSha: m[5], runId: m[6] } : null;
 }
 
-/** The rehearsal comment the apply must equal, or null. `comments` are GitHub issue comments. */
-export function findRehearsal(comments, { path: p, sha256 }) {
-  const hits = comments
-    .filter((c) => c.user?.login === 'github-actions[bot]' && c.user?.type === 'Bot')
+const fromThisWorkflow = (c) => c.user?.login === 'github-actions[bot]' && c.user?.type === 'Bot';
+
+/** Every rehearsal comment on a PR, oldest first: [{ url, createdAt, path, sha256, result, route, headSha, runId }]. */
+export function rehearsalHistory(comments) {
+  return comments.filter(fromThisWorkflow)
     .map((c) => ({ c, m: parseRehearsalMarker(c.body) }))
-    .filter(({ m }) => m && m.path === p && m.sha256 === sha256 && m.result === 'ok');
-  return hits.length ? { url: hits.at(-1).c.html_url, ...hits.at(-1).m } : null;
+    .filter(({ m }) => m)
+    .map(({ c, m }) => ({ url: c.html_url, createdAt: c.created_at, body: c.body, ...m }));
+}
+
+/**
+ * The passing rehearsal an apply (or a review) must equal, or null. Give sha256 to pin the file, headSha to pin the
+ * PR head the rehearsal ran at; the newest match wins.
+ */
+export function findRehearsal(comments, { path: p, sha256, headSha }) {
+  const hits = rehearsalHistory(comments).filter((h) => h.path === p && h.result === 'ok'
+    && (sha256 === undefined || h.sha256 === sha256) && (headSha === undefined || h.headSha === headSha));
+  return hits.length ? hits.at(-1) : null;
+}
+
+/** Has this workflow already posted a rehearsal (passing or not) for this PR head? */
+export function rehearsedAt(comments, headSha) {
+  return rehearsalHistory(comments).some((h) => h.headSha === headSha);
+}
+
+/** The apply comments on a PR: [{ path, sha256, result }]. */
+const APPLY_RE = /<!-- db-migration:apply path="([^"]+)" sha256="([0-9a-f]{64})" result="(applied|not-applied)" -->/;
+export function applyHistory(comments) {
+  return comments.filter(fromThisWorkflow).map((c) => APPLY_RE.exec(c.body ?? ''))
+    .filter(Boolean).map((m) => ({ path: m[1], sha256: m[2], result: m[3] }));
+}
+
+/** The marker of the agent review, so a head is reviewed once. */
+export function reviewMarker({ headSha, sha256, result }) {
+  return `<!-- db-migration:review head="${headSha}" sha256="${sha256}" result="${result}" -->`;
+}
+const REVIEW_RE = /<!-- db-migration:review head="([0-9a-f]{40})" sha256="([0-9a-f]{64})" result="(pass|doubt)" -->/;
+export function reviewedAt(comments, headSha) {
+  return comments.filter(fromThisWorkflow).some((c) => REVIEW_RE.exec(c.body ?? '')?.[1] === headSha);
 }
 
 /** R2 for an apply's inputs, before anything else is looked at. */
@@ -205,9 +362,19 @@ function fence(text) {
   return ['```', String(text).replace(/```/g, "'''").trimEnd(), '```'].join('\n');
 }
 
+/** A short key for a refusal's text, so an automatic run does not post the same refusal on every push. */
+export function refusalKey(title, refusals) {
+  let h = 0;
+  for (const ch of `${title}\n${refusals.join('\n')}`) h = (Math.imul(h, 31) + ch.codePointAt(0)) >>> 0;
+  return h.toString(16);
+}
+export function alreadyRefused(comments, key) {
+  return comments.filter(fromThisWorkflow).some((c) => (c.body ?? '').includes(`<!-- db-migration:refused key="${key}" -->`));
+}
+
 export function renderRefusal({ title, refusals, runUrl }) {
   return [
-    '<!-- db-migration:refused -->',
+    `<!-- db-migration:refused key="${refusalKey(title, refusals)}" -->`,
     `### ${title} — REFUSED`,
     '',
     'Nothing touched the database.',
@@ -242,10 +409,16 @@ export function renderWaiting({ kind, environment, path: p, sha256, verifyPath, 
   return out.join('\n');
 }
 
-export function renderRehearsal({ path: p, sha256, verifyPath, status, raw, priv, headSha, runId, runUrl }) {
+function routeLines(route, reasons) {
+  if (route === 'public') return ['- Write path: **public data** (environment `db-write`, no human step).'];
+  return ['- Write path: **member** (environment `db-write-member`; Chris merges and approves the apply), because:',
+    ...reasons.map((r) => `  - ${r}`)];
+}
+
+export function renderRehearsal({ path: p, sha256, verifyPath, status, raw, priv, route, reasons = [], headSha, runId, runUrl }) {
   const ok = status === 0;
   const out = [
-    rehearsalMarker({ path: p, sha256, ok, headSha, runId }),
+    rehearsalMarker({ path: p, sha256, ok, route, headSha, runId }),
     `### Rehearsal ${ok ? 'passed' : 'FAILED'} — \`${p}\``,
     '',
     `- sha256: \`${sha256}\``,
@@ -253,6 +426,7 @@ export function renderRehearsal({ path: p, sha256, verifyPath, status, raw, priv
   ];
   if (verifyPath) out.push(`- Read-back query: \`${verifyPath}\``);
   out.push('- Ran in one transaction that was rolled back. Production is unchanged.');
+  if (ok) out.push(...routeLines(route, reasons));
   out.push('');
   if (priv?.length) {
     out.push(`R4: this migration names member data (${priv.join(', ')}), so only counts and pass/fail lines are shown, and the ` +
@@ -263,19 +437,26 @@ export function renderRehearsal({ path: p, sha256, verifyPath, status, raw, priv
   } else {
     out.push(fence(raw));
   }
-  if (ok) {
-    out.push('');
-    out.push('To apply after this PR merges: Actions → **db migration** → Run workflow on `master`, action `apply`, with');
-    out.push(`path \`${p}\` and sha256 \`${sha256}\`.`);
+  out.push('');
+  if (!ok) out.push('Next: fix the migration and push. Every push to this PR rehearses it again.');
+  else if (route === 'public') {
+    out.push('Next, with no human step: when CI passes, three reviewer agents read the migration and this rehearsal. If all ' +
+      'three agree, this PR merges and the migration is applied to production (environment `db-write`). Add the label ' +
+      '`db:pause` to this PR, or to any open issue, to stop that.');
+  } else {
+    out.push('Next: the reviewer agents still read it, but this PR does not merge on its own. Chris merges it, and the apply ' +
+      'then waits for his approval on `db-write-member`.');
   }
   out.push('');
   out.push(`[Run](${runUrl})`);
   return capped(out.join('\n'), runUrl);
 }
 
-export function renderApply({ path: p, sha256, dryStatus, dryRaw, applyStatus, applyRaw, priv, rehearsalUrl, runUrl }) {
+export function renderApply({ path: p, sha256, dryStatus, dryRaw, applyStatus, applyRaw, priv, rehearsalUrl, runUrl, routeRefusal = [] }) {
   const applied = applyStatus === 0;
-  const title = dryStatus !== 0 ? 'NOT APPLIED — the dry run failed' : applied ? 'APPLIED' : 'APPLY FAILED — rolled back';
+  const title = dryStatus !== 0 ? 'NOT APPLIED — the dry run failed'
+    : routeRefusal.length ? 'NOT APPLIED — the dry run touched member data, and this was the public-data path'
+      : applied ? 'APPLIED' : 'APPLY FAILED — rolled back';
   const show = (raw) => fence(priv?.length ? (privateLines(raw) || '(no count or pass/fail line was printed)') : raw);
   const out = [
     `<!-- db-migration:apply path="${p}" sha256="${sha256}" result="${dryStatus === 0 && applied ? 'applied' : 'not-applied'}" -->`,
@@ -286,7 +467,12 @@ export function renderApply({ path: p, sha256, dryStatus, dryRaw, applyStatus, a
     '**Dry run, again, just before the apply:**',
     show(dryRaw),
   ];
-  if (dryStatus === 0) {
+  if (routeRefusal.length) {
+    out.push('');
+    out.push('The apply did not run. The dry run just before it measured:');
+    for (const r of routeRefusal) out.push(`- ${r}`);
+    out.push('Rehearse it again (push to a PR); it will take the member path, which Chris approves.');
+  } else if (dryStatus === 0) {
     out.push('');
     out.push('**Apply:**');
     out.push(show(applyRaw));
@@ -303,14 +489,15 @@ export function renderSlot({ slot, who, pendingPath, finalPath, replaced, otherM
     `### Reserved \`${slot}\` for ${who}`,
     '',
     `- Renamed \`${pendingPath}\` → \`${finalPath}\` and replaced ${replaced} placeholder(s) inside it, in one commit on this branch.`,
-    '- 🔴 Pull before your next commit. A commit pushed by this workflow starts no CI run, so CI runs on your next push.',
+    '- 🔴 Pull before your next commit. GitHub starts no CI run for a commit this workflow pushes, so this head has no ' +
+      '`ci ok` until the next push, and nothing merges before that. Push your next change (for example the read-back query) to start it.',
   ];
   if (otherMentions.length) {
     out.push('- These files still mention the placeholder; update them yourself:');
     for (const m of otherMentions) out.push(`  - \`${m}\``);
   }
   out.push('');
-  out.push('Next: add the label `db:rehearse` to dry-run it.');
+  out.push('Next: the same run rehearses the renamed file now; its result follows in the next comment.');
   out.push('');
   out.push(`[Run](${runUrl})`);
   return out.join('\n');
