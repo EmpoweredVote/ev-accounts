@@ -6,7 +6,7 @@ Every flag and every stop is in `.claude/skills/season-topic-prep/STAGE5-RUN-CAR
 
 1. Set-up: `python3 -I scripts/stage5/run_setup.py --profile {{PROFILE}} --unit federal`. Exit 4 at step 1 (executive
    officials, "Candidate for U.S. Senate" seats): look the kind of record up in the rulings; unsettled, propose it
-   and hold those people. Exit 4 at step 4: flags as card A's A5. Resume with `--from <step>`.
+   and hold those people. Exit 4 at step 4: flags as the run card's step 8. Resume with `--from <step>`.
 2. Run: `python3 -I scripts/stage5/run_state.py --profile {{PROFILE}} --unit federal`. Its exits are in the run card's
    Session B table; only the early check over its bar is the runner's (a ladder proposal). Codes sent back (exit 10):
    `--round <new name>`.
