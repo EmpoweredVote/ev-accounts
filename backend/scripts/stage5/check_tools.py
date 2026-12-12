@@ -4863,6 +4863,57 @@ def run_state_searches_but_does_not_code_while_a_ladder_question_waits(t):
 
 
 @check
+def a_topic_with_no_control_groups_is_guarded_at_its_own_step_names(t):
+    """A topic with no control groups runs search, code, check (steps 1-3): code and check stop, search runs."""
+    S = f'{t}/s3-prep-tp/stage5'; os.makedirs(S); prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': f'{t}/s3-prep-tp', 'stage5': S, 'control_groups': []}, open(prof, 'w'))
+    R, env, bid = _blocking_fixture(t, 'waiting')
+    rs = lambda *a: run('run_state.py', '--profile', prof, '--state', 'xx', '--print', *a, ok=False, env=env)
+    p = rs('--until', 'search'); assert p.returncode == 0 and '# step 1: search' in p.stdout, p.stdout + p.stderr
+    for n in ('2', '3'):
+        p = rs('--from', n, '--until', n)
+        assert p.returncode == 4 and f'topic waits on {bid}: searching only' in p.stdout and 'python3 -I ' not in p.stdout, (n, p.stdout)
+
+
+@check
+def an_unreadable_proposal_or_list_blocks_the_topic_and_says_why(t):
+    """A ruling file with no or an unclosed front-matter fence, no id, or a scope the reader does not know blocks with
+    `unreadable:<file>`; a broken waiting.jsonl skips that topic in next_step.py and stops run_state.py's coding steps."""
+    sys.path.insert(0, TOOLS)
+    import importlib, blocked, next_step
+    for m in (blocked, next_step): importlib.reload(m)
+    sys.path.remove(TOOLS)
+    pin = {'id3': 'b', 'id2': 'a', 'date3': '2026-11-01'}
+    bad = {'nofence': 'just text\n', 'unclosed': '---\nid: a.b\nstatus: active\n', 'noid': '---\nstatus: active\n---\n',
+           'badscope': '---\nid: a.b\nkind: ladder\nstatus: proposed\nscope:\n  levels: [local]\n---\n'}
+    for name, text in bad.items():
+        root = f'{t}/{name}'; os.makedirs(root); R, env, _ = _blocking_fixture(root, 'ladder')
+        os.remove(f'{env["STAGE5_RULINGS_LOCAL"]}/proposals/tp.ladder-q.md')
+        os.makedirs(f'{root}/s3-prep-tp', exist_ok=True)
+        open(f'{env["STAGE5_RULINGS_LOCAL"]}/proposals/{name}.md', 'w').write(text)
+        old = {k: os.environ.get(k) for k in env}; os.environ.update(env)
+        try: got = next_step.show(next_step.decide(next_step.gather('tp', pin, {}, root=root, live=False)))
+        finally:
+            for k, v in old.items():
+                if v is None: os.environ.pop(k, None)
+                else: os.environ[k] = v
+        assert got.startswith(f'skip tp: waits on unreadable:{name}.md (') , (name, got)
+    root = f'{t}/badlist'; os.makedirs(f'{root}/s3-prep-tp/stage5'); open(f'{root}/s3-prep-tp/waiting.jsonl', 'w').write('not json\n')
+    env = {'STAGE5_RULINGS_REPO': f'{t}/e1', 'STAGE5_RULINGS_LOCAL': f'{t}/e2'}
+    old = {k: os.environ.get(k) for k in env}; os.environ.update(env)
+    try: got = next_step.show(next_step.decide(next_step.gather('tp', pin, {}, root=root, live=False)))
+    finally:
+        for k, v in old.items():
+            if v is None: os.environ.pop(k, None)
+            else: os.environ[k] = v
+    assert got.startswith('skip tp: waiting.jsonl unreadable: ') and 'line 1' in got, got
+    prof = f'{root}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': f'{root}/s3-prep-tp', 'stage5': f'{root}/s3-prep-tp/stage5', 'control_groups': ['5,2:5']}, open(prof, 'w'))
+    p = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--from', '5', '--until', 'code', ok=False, env=env)
+    assert p.returncode == 4 and 'topic waits on unreadable:waiting.jsonl: searching only' in p.stdout and 'line 1' in p.stdout, p.stdout
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)

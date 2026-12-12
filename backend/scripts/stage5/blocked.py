@@ -36,16 +36,22 @@ def roots(repo_root=None, local_root=None):
     return repo, local
 
 
+class Unreadable(Exception):
+    pass
+
+
 def front(path):
-    """{id, status, kind, topics} from a ruling file's front matter; topics is 'all' or a list. None if unreadable."""
+    """{id, status, kind, topics} from a ruling file's front matter; topics is 'all' or a list. Raises Unreadable, saying
+    why, for a file store.ts would also refuse: unreadable, no opening or closing `---`, no id, or a scope.topics this
+    reader does not recognise (not `all`, not a non-empty list of names)."""
     try: lines = open(path, encoding='utf-8').read().split('\n')
-    except (OSError, ValueError): return None
-    if not lines or lines[0].strip() != '---': return None
+    except (OSError, ValueError) as e: raise Unreadable(f'cannot read the file: {e}')
+    if not lines or lines[0].strip() != '---': raise Unreadable('no front matter (the file must start with "---")')
     end = next((i for i in range(1, len(lines)) if lines[i].strip() == '---'), None)
-    if end is None: return None
-    fm, topics, i, body = {}, None, 1, lines[1:end]
+    if end is None: raise Unreadable('front matter is not closed with "---"')
+    fm, topics = {}, None
     in_scope = in_topics = False
-    for ln in body:
+    for ln in lines[1:end]:
         if re.match(r'\S', ln):
             in_scope, in_topics = ln.startswith('scope:'), False
             m = re.match(r'(id|status|kind):\s*(.*?)\s*$', ln)
@@ -63,24 +69,41 @@ def front(path):
         m = re.match(r'\s+-\s*(.*?)\s*$', ln)
         if m and in_topics and isinstance(topics, list): topics.append(m.group(1).strip('\'"'))
         elif re.match(r'\s+\S', ln): in_topics = False
+    if not fm.get('id'): raise Unreadable('no id line')
+    if fm.get('status') == 'proposed' and fm.get('kind') == 'ladder' and not (topics == 'all' or (isinstance(topics, list) and topics)):
+        raise Unreadable('scope.topics is not `all` or a list of topic keys')
     fm['topics'] = topics
     return fm
 
 
 def open_ladder_proposals(topic, repo_root=None, local_root=None):
-    """Sorted ids of the open (`status: proposed`) ladder proposals whose scope names <topic> or `all`."""
-    out = set()
+    """(sorted ids, {id: why}) of the open (`status: proposed`) ladder proposals whose scope names <topic> or `all`. A file
+    that does not read counts as blocking, with the id `unreadable:<file name>` and the reason in the dict."""
+    out, why = set(), {}
     for root in roots(repo_root, local_root):
-        for p in glob.glob(os.path.join(root, '*.md')) + glob.glob(os.path.join(root, 'proposals', '*.md')):
-            fm = front(p)
-            if not fm or fm.get('status') != 'proposed' or fm.get('kind') != 'ladder' or not fm.get('id'): continue
+        paths = glob.glob(os.path.join(root, '*.md')) + glob.glob(os.path.join(root, 'proposals', '*.md'))
+        for p in paths:
+            if os.path.basename(p) == '_frame.md': continue
+            try: fm = front(p)
+            except Unreadable as e:
+                uid = f'unreadable:{os.path.basename(p)}'; out.add(uid); why[uid] = f'{p}: {e}'; continue
+            if fm.get('status') != 'proposed' or fm.get('kind') != 'ladder': continue
             t = fm.get('topics')
             if t == 'all' or (isinstance(t, list) and topic in t): out.add(fm['id'])
-    return sorted(out)
+    return sorted(out), why
+
+
+def blocked_reason(topic, research, repo_root=None, local_root=None):
+    """(id, text) for a blocked topic, else (None, ''). text is the words after `skip <topic>: ` in next_step.py."""
+    try: items = waiting.open_items(research)
+    except waiting.BadList as e: return 'unreadable:waiting.jsonl', f'waiting.jsonl unreadable: {e}'
+    for it in items:
+        if it.get('blocks') == 'topic': return it['id'], f'waits on {it["id"]}'
+    ids, why = open_ladder_proposals(topic, repo_root, local_root)
+    if not ids: return None, ''
+    i = ids[0]
+    return i, f'waits on {i}' + (f' ({why[i]})' if i in why else '')
 
 
 def blocked_by(topic, research, repo_root=None, local_root=None):
-    for it in waiting.open_items(research):
-        if it.get('blocks') == 'topic': return it['id']
-    ids = open_ladder_proposals(topic, repo_root, local_root)
-    return ids[0] if ids else None
+    return blocked_reason(topic, research, repo_root, local_root)[0]
