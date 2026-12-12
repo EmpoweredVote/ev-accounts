@@ -125,6 +125,16 @@ describe('npm run waiting', () => {
     expect(f.topics.map((t: { topic: string }) => t.topic)).toEqual(['all', 'bb']);
   });
 
+  it('counts an item under two topics once in the totals', () => {
+    const r = root();
+    const local = join(r.research, 'rulings-local', 'proposals');
+    mkdirSync(local, { recursive: true });
+    writeFileSync(join(local, 'ladder.two.md'), proposal('ladder.two', 'ladder', 'aa', false, 'Two topics?').replace('    - aa\n', '    - aa\n    - bb\n'));
+    const j = JSON.parse(run(args(r, '--json')).out);
+    expect(j.topics.map((t: { topic: string; open: number }) => [t.topic, t.open])).toEqual([['aa', 1], ['bb', 1]]);
+    expect(j).toMatchObject({ open: 1, blocking: 1 });
+  });
+
   it('reports a list line it cannot read instead of dropping it silently, and still exits 0', () => {
     const r = root();
     writeFileSync(join(r.research, 's3-prep-aa', 'waiting.jsonl'), item('fault.aa.xx.f1') + '\nnot json\n');

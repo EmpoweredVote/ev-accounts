@@ -904,12 +904,12 @@ def desk_write_auto_files_held_fault_and_row_held_items(t):
     assert 'waiting item: filed' in F['said'][0], F['said'][0]
     B = fresh(); assert go('--auto') == 0, F['said'][0]
     h = item('batch-held.tp.xx.xx-01'); assert h['closed'] and h['closed']['by'].startswith('desk.py'), 'a re-run that approves the batch closes its held item'
+    n = len(wl_lines(t)); B = fresh(); rc_of['verify-stance-research.ts'] = 1; assert go('--yes', 'ok') == 2
+    assert len(wl_lines(t)) == n and not any(i['closed'] is None for i in {i['id']: i for i in wl_lines(t)}.values()), 'a person\'s failed write files nothing, not even a fault'
     for step, key in (('verify', 'verify-stance-research.ts'), ('approve', 'approve-batch.ts')):
         B = fresh(); rc_of[key] = 1
         assert go('--auto') == 2, F['said'][0]
         f = item(f'fault.tp.xx.xx-01-{step}'); assert f and f['blocks'] == 'batch' and f['closed'] is None and step in f['what'] and 'written' in f['what'], (step, f)
-    B = fresh(); rc_of['verify-stance-research.ts'] = 1; assert go('--yes', 'ok') == 2
-    n = len(wl_lines(t)); assert n == len(wl_lines(t)) and not any(i['id'].startswith('row-held') for i in wl_lines(t)), 'a person\'s yes files nothing'
     # the approval leaves four rows pending: an own-words seat (SKIP), a re-research row, a refused row, one with no reason
     B = fresh()
     json.dump([{'full_name': n, 'politician_id': p} for n, p in (('Ann A', 'pid-a'), ('Bo B', 'pid-b'), ('Cy C', 'pid-c'), ('Di D', 'pid-d'), ('Ed E', 'pid-e'))], open(f'{B}/politicians.json', 'w'))
@@ -930,6 +930,23 @@ def desk_write_auto_files_held_fault_and_row_held_items(t):
     text = open(f'{t}/waiting.jsonl').read()
     assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
     assert 'row-held' in F['said'][0], F['said'][0]
+    for step in ('verify', 'approve'): assert item(f'fault.tp.xx.xx-01-{step}')['closed'], 'a later --auto run that succeeds closes the batch\'s fault items'
+    # a check's failed condition names a person (c_own_words joins full names): the item carries the id, never the name
+    B = fresh(); json.dump([{'full_name': 'Bo B', 'politician_id': 'pid-b'}], open(f'{B}/politicians.json', 'w'))
+    orig = F['dk'].sh
+    def named(cmd, cwd=None, env=None):
+        rc, out = orig(cmd, cwd, env)
+        return (1, out + '\n- own-words-skipped-unless-blind-check-passed: the hold is not retired, and 1 own-words seat(s) are not in approve-skip.txt: Bo B') if 'check batch-approve' in cmd else (rc, out)
+    F['dk'].sh = named
+    try: assert go('--auto') == 4, F['said'][0]
+    finally: F['dk'].sh = orig
+    h = item('batch-held.tp.xx.xx-01'); assert h['closed'] is None and 'pid-b' in h['what'] and 'Bo B' not in h['what'] and h['people'] == ['pid-b'], h
+    text = open(f'{t}/waiting.jsonl').read()
+    assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
+    # the batch is written and approved: a list that does not read, or a read-back that does not parse, never changes that
+    B = fresh(); after['readback-2.txt'] = lambda: open(f'{B}/readback-2.txt', 'w').write('review [1, "x"]\n')
+    open(f'{t}/waiting.jsonl', 'a').write('not json\n')
+    assert go('--auto') == 0 and 'NOT closed' in F['said'][0] and 'WRITTEN and APPROVED' in F['said'][0], F['said'][0]
 
 
 @check

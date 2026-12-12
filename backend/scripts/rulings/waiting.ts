@@ -140,15 +140,17 @@ export function collect(o: { researchRoot: string; repoRoot?: string; localRoot?
 
 export function grouped(c: Collected) {
   const topics = [...new Set(c.items.map((i) => i.topic))].sort((a, b) => (a === 'all' ? -1 : b === 'all' ? 1 : a.localeCompare(b)));
-  const blocking = (xs: Item[]) => xs.filter((i) => i.blocks !== 'none').length;
+  // one item can sit under several topics (a proposal scoped to two): the totals count distinct ids, not lines
+  const ids = (xs: Item[]) => new Set(xs.map((i) => i.id)).size;
+  const blocking = (xs: Item[]) => ids(xs.filter((i) => i.blocks !== 'none'));
   return {
     research_root: c.researchRoot,
-    open: c.items.length,
+    open: ids(c.items),
     blocking: blocking(c.items),
     problems: c.problems,
     topics: topics.map((topic) => {
       const items = c.items.filter((i) => i.topic === topic);
-      return { topic, open: items.length, blocking: blocking(items), items };
+      return { topic, open: ids(items), blocking: blocking(items), items };
     }),
   };
 }
