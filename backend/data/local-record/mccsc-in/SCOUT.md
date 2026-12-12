@@ -10,7 +10,7 @@ stopped at BoardDocs' firewall; Chris approved the browser header set for BoardD
 Monroe County Community School Corporation (MCCSC), Board of School Trustees, Bloomington, Indiana.
 
 - **Scope key:** `ocd-division/country:us/state:in/school_district:monroe_county_community_school_corporation`.
-  Source: the id our `essentials.districts` row for MCCSC carries (`id 9bdc2b0f-68f2-4854-8406-de30081b6ae8`,
+  Source: the id our `essentials.districts` row for MCCSC carries (`id 9bdc2b0f-6e27-4480-854b-be820d99013a`,
   `geo_id 1800630`, district_type SCHOOL), written by `backfill-district-ocd.ts` on 2026-07-28: revert log
   `backend/data/coverage/revert-logs/backfill-log-school-in-2026-07-28.json` and `backend/data/coverage/README.md`
   § "IN SCHOOL". The same id is on the three MCCSC rows of the 2026-11-08 export
@@ -19,7 +19,19 @@ Monroe County Community School Corporation (MCCSC), Board of School Trustees, Bl
   lookup (PR description) reads it from production.
 - **Level:** school district. **Seats:** 7, one per residence district ("Monroe County Community School Board -
   District 1" … "District 7" in our offices; the board page links "Board Residential Districts"). Who votes for each
-  seat (the district or the whole corporation) is not scouted.
+  seat (the district or the whole corporation) is not settled: `CA_0286` records sources that disagree and a
+  2026-09-24 ruling to put every seat on the whole-corporation district.
+- **How our database holds the seats** (from the migrations, not measured; `CA_0286`'s header says DRAFT, NOT
+  APPLIED, so the Mac lookup must confirm what is live):
+  - the 7 offices sit on one district (`9bdc2b0f-6e27-4480-854b-be820d99013a`), but **each office has its own
+    chamber**, one per residence district (`CA_0127`: "MCCSC offices attach the existing per-district MCCSC
+    chambers"). The job's term loader and the API's council record both read seats by ONE chamber slug, so neither
+    can read this board as it stands. That is a decision for Chris (PR description), not a reader change;
+  - every term was written with `term_start` NULL / `start_precision 'unknown'` (`CA_0136`, `CA_0286`). The job's
+    term loader skips a NULL `term_start`, so it would seat no one;
+  - **migration 264 renamed the politician row "Brandon Shurr" to "Aja Jester"** (`UPDATE … SET full_name = 'Aja
+    Jester' WHERE full_name = 'Brandon Shurr'`, external_id 437675 kept). Jester's row is Shurr's old row, and Shurr
+    has none. His 2025 votes must not be placed on it; until he has his own row, they are refused (unknown name).
 - **Members on 2026-10-27** (minutes): Erin Cooperman (President), Ross Grimes (Vice President), Ashley Pirani,
   Tiana Iruoje, April Hennessey, Aja Jester, Erin Wyatt. In 2025: Brandon Shurr (District 7) until he resigned in
   March 2025; Aja Jester was chosen for District 7 at the 2025-04-10 special meeting and took the oath on 2025-04-22
@@ -45,8 +57,8 @@ Meeting", "Executive Session" and a cancelled entry. Executive sessions are clos
 ## 3. Software
 
 BoardDocs (Diligent), site path `in/mccsc`, page host `go.boarddocs.com`, file host `www.boarddocs.com`. No reader
-existed; the new one is `backend/src/lib/localRecord/boardDocs/`, written for any BoardDocs site (site path and
-committee id are inputs).
+existed; the new one is `backend/src/lib/localRecord/boardDocs/` (reader `boarddocs-minutes`), written for any
+BoardDocs site: site path and committee id are inputs (`cities.json` `boardDocs` block). See its README.
 
 ## 4. Vote shape
 
@@ -98,8 +110,18 @@ item on 2026-11-17), so about one meeting, 3 to 5 weeks.
   provider contracts after the president split the motion. None has an agenda block; the agenda carries one
   contracts vote. Agenda and minutes vote counts differ on 8 of 27 meetings. **The minutes are the record**; the
   blocks are a second document to check against.
-- **A split vote can drop a member with no word why.** 2026-03-24, "Covenant Christian Early Learning Place": six
-  names, Pirani missing, seven printed present. The present-members check refuses it.
+- **A name can carry a long note in brackets.** 2026-03-24, "Covenant Christian Early Learning Place": "Abstained:
+  Ashley Pirani (Board Secretary Pirani understands that the law states we can't decline to partner with an
+  organization even if it is a faith-based organization. …)". The note holds commas and quotes; split names only
+  outside brackets. (A first reading of this file cut the line and recorded Pirani as missing; the parser showed the
+  abstention. Read the line in full before calling a member missing.)
+- **A name list can wrap into the next paragraph.** 2026-01-27: "Yea: … Aja Jester and Erin" then a paragraph
+  "Wyatt". The reader does not join them: "Erin" names no one member, so the vote is refused.
+- **The result line can come after the names** ("Yea: …" then "Final Resolution: Motion Carries", 2026-03-24,
+  2026-04-28, 2026-05-19), or be missing (2026-03-24 "Compass Early Learning Center", 2026-05-19 Anti-Harassment
+  Policy). A vote with no printed result is refused.
+- **Motion lines with typos:** "Motion Erin Wyatt, seconded by …" (2026-08-25), "Motion: Ross Grimes, seconded by …"
+  (2026-09-22), "Motion by Ashley Pirnai" (2026-05-19).
 - **Consent items each carry a copy of the one consent vote** (3.01 to 3.09 on 2026-11-17, plus "Approval of Consent
   Agenda"). The minutes print it once. Read it once; refuse if the copies differ.
 - **Text pasted into an item's description can contain a vote.** Three "Final Resolution: Motion Carries" lines in
@@ -124,13 +146,45 @@ item on 2026-11-17), so about one meeting, 3 to 5 weeks.
   2027-01-01.
 - **BoardDocs' firewall** answers a plain client with HTTP 403 "Request blocked" (CloudFront), on both hosts. The
   browser header set works (approved by Chris for BoardDocs, 2026-12-12).
-- **Minutes not yet posted** answer HTTP 403 with the body "Minutes are not available." (95 bytes). That is "not yet",
-  not an error.
+- **Minutes not yet posted** answer HTTP 403 with the body
+  `<div class="minutes-unavailable" data-minutes-unavailable="1">Minutes are not available.</div>` (95 bytes). That
+  is "not yet", not an error. (A first reader matched the sentence alone and missed the element around it; the
+  real body is now a fixture.)
 
-## 8. Open questions for Chris
+## 8. What the reader found reading 2025-01-01 to 2026-12-12 (stand-in run, 2026-12-12)
+
+32 meetings listed (executive sessions left out): 28 with minutes, 4 "not available". 170 votes found, **163
+written** (1,134 member rows), 7 refused, 17 exceptions; a second run writes nothing new and its control re-read
+agrees. `expected-summary.json` is that run. What the checks refused or reported, each read by hand:
+
+- **The two records disagree on a vote.** 2026-07-28, Resolution 2026-07 (collective bargaining rights): the minutes
+  print "Nay: April Hennessey / Abstain: Aja Jester"; the agenda's motion block prints Hennessey Nay and **Pirani**
+  abstaining. Refused (agenda_disagrees) until a person reads the video or the approved minutes.
+- **A vote the minutes leave out.** 2025-03-25, agenda item 6.05 "Early Literacy Achievement Grant": the agenda block
+  records a vote (Grimes / Iruoje, all present Yea); the minutes print none. Reported (agenda_vote_not_in_minutes).
+- **Mover and seconder often differ between the two records** for the same vote (2026-06-23 Policy 5136: seconded by
+  Hennessey in the agenda, by Wyatt in the minutes; about one meeting in three). Movers are not written, so this is
+  no refusal; the check pairs those votes by positions instead.
+- **A vote's name list printed with the attendance label:** "Yea: Members present: Erin Cooperman, Ross Grimes, …"
+  (2026-07-28, Personnel Report). Refused (unknown name); nothing is guessed.
+- **A file can hold two meetings' minutes:** 2026-07-28 prints the executive session's minutes (with its own
+  "Board Members present / absent" lines) above the regular meeting's. The reader reads the attendance only when
+  every copy agrees.
+- **"Motion by second by"** (2026-01-06, both names left blank). Read as no mover.
+- **Votes on several items at once:** one motion for 2025-07-22 items 5.01 and 5.02, one for 2026-01-06 items 3.10
+  to 3.13. The agenda prints the same block on each item.
+- The orphan motion lines of 2025-01-28 and 2025-02-25 are motions superseded by a motion to table; the motion
+  typos of 2026-08-25 and 2026-09-22 are reported and their votes still written (the motion line is not a vote).
+
+## 9. Open questions for Chris
 
 1. Who won Districts 1, 3 and 7 in November 2026, and when do the new terms start? Until office_terms holds them,
    the job holds 2027 meetings.
-2. Should the weekly job fetch BoardDocs with the browser header set? It is the only way in (approved for scouting).
+2. Should the weekly job fetch BoardDocs with the browser header set? It is the only way in. The reader does
+   (`boardDocs/fetch.ts`, the same set as Monroe County's SharePoint fetch); Node's fetch got through on 2026-12-12.
 3. How far back should the job read? The reader reads from `fromDate` in `cities.json`, set to 2025-01-01 (the
    2025-01-07 oath of office; every member since then is in `names.json`). Older minutes go back to 2011.
+4. The seats: one chamber per seat, and every term with no start date (section 1). The job cannot read this board
+   until either the seven seats share one chamber or the term loader and the API read seats another way.
+5. Shurr: create his own politician row (and a dated term ending in March 2025), or leave his three 2025 meetings
+   refused.
