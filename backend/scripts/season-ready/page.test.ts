@@ -57,6 +57,28 @@ describe('the approval page', () => {
     expect(existsSync(join(r.out, 'topics', 'medicare'))).toBe(false);
   });
 
+  it('lists the draft-read checks under "checks you confirm by eye", by exact command, and does not gate on them', () => {
+    const r = tempRoot();
+    writePages(season(r.research), r.out);
+    const page = readFileSync(join(r.out, 'SEASON.md'), 'utf8');
+    const eye = page.slice(page.indexOf('## Checks you confirm by eye'));
+    expect(eye).toMatch(/does \*\*not\*\* gate on them/);
+    expect(eye).toContain('`npm run check:answer-seasons --prefix backend`');
+    expect(eye).toContain('`npm test --prefix backend -- src/lib/draftSeasonWrites.test.ts`');
+  });
+
+  it('shows the full report\'s recommendation, "no new people" for an empty keep queue, and who removed an unpinned topic', () => {
+    const r = tempRoot();
+    const s = season(r.research);
+    put(join(r.research, 's3-prep-changed', 'stage5', 'report.md'), "Doesn't fit is 1 of 50 people with on-topic evidence (2.0%).\n\n**Recommendation:** ship the rungs as they are.\n");
+    decision(r.research, 'dropped', 'keep');
+    queue(r.research, 'kept', []);
+    writePages(evaluateSeason(s.input), r.out);
+    expect(readFileSync(join(r.out, 'topics', 'changed.md'), 'utf8')).toMatch(/recommendation: ship the rungs as they are\./);
+    expect(readFileSync(join(r.out, 'topics', 'kept.md'), 'utf8')).toMatch(/no new people \(queue empty\)/);
+    expect(readFileSync(join(r.out, 'SEASON.md'), 'utf8')).toMatch(/dropped: a keep decision, and no pin in the draft season · removed by: not recorded/);
+  });
+
   it('lists every reader-settled bill with each reader\'s quote, on the topic page and the season page', () => {
     const r = tempRoot();
     writePages(season(r.research), r.out);

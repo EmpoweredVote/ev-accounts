@@ -14,6 +14,7 @@
  *     database in item 5 (no pending review row left unexplained), not from files: early batches were approved in
  *     bulk and carry no approval file of their own (voting-rights, gun-policy). A batch with no approval file is shown
  *     on the page.
+ *     A kept topic whose queue file exists and lists no unit has no new people: items 2, 3 and the audit hold.
  *  3. change/add: the early check passed (topic-profile.json `early_check_passed`, else an early-check*.md says
  *     **Continue.** and the newest is no STOP: auto_yes.py's reading) and `stage5/report.md` is written. keep: no early
  *     check; the doesn't-fit share of `stage5/report.md` is shown and one over the bar (more than 1 in 5) reopens the
@@ -21,8 +22,9 @@
  *  4. No open list item of the topic (or of "all") blocks anything.
  *  5. The snapshot's `pending` review rows are all covered by open row-held items (one per person, or the count a
  *     "N more pending" item names); the audit passes: `stage5/audit-check.txt` (audit-chair-evidence.mjs --check over
- *     the topic's draft seats, saved with 2>&1) when present, else every written batch's audit-output.txt, has an
- *     "OK: all N" line (N > 0) and no FAIL line; no publish-report.json row of a written batch is a seat (value not 0)
+ *     the topic's draft seats, saved with 2>&1) when it is newer than every written batch's stage5-write-apply.txt
+ *     and has an "OK: all N" line (N > 0) and no FAIL/ERROR (a fresh one with FAIL/ERROR fails the topic); otherwise
+ *     every written batch's audit-output.txt must have that line and no FAIL/ERROR; no publish-report.json row of a written batch is a seat (value not 0)
  *     without a verified source.
  * Shown, not gated: the blind check for own-words seats (the "Retired for `<key>`" line of the active ruling
  * stage5.own-words-hold, the source auto_yes.py reads; blind-check/result.md can be stale), seat rates, the
@@ -47,6 +49,8 @@ export type Facts = {
   seatRateBefore: string | null;
   seatRateNow: string | null;
   doesntFitShare: string | null;
+  recommendation: string | null;
+  noNewPeople: boolean;
   earlyCheck: string;
   fullReport: boolean;
   blindCheck: 'passed' | 'hold still on';
@@ -314,6 +318,16 @@ function totalRate(diag: string | null): string | null {
   return c[4] || null;
 }
 
+/** The full report's plain recommendation line (STAGE5.md §6), e.g. "**Recommendation:** ship the rungs as they are". */
+export function recommendationOf(report: string | null): string | null {
+  const m = report ? /^[\s>*-]*\**Recommendation\**\s*:?\s*\**\s*(.+)$/im.exec(report) : null;
+  return m ? m[1].replace(/\*+$/, '').trim() || null : null;
+}
+
+/** An audit-chair-evidence.mjs output passes: an "OK: all N" line with N > 0, and no line with FAIL or ERROR anywhere. */
+export const auditFails = (a: string) => /FAIL|ERROR/.test(a);
+export const auditOk = (a: string | null) => a !== null && Number((/OK: all (\d+)/.exec(a) ?? [, '0'])[1]) > 0 && !auditFails(a);
+
 /** How many pending review rows the open row-held items of a topic account for. */
 function rowHeldCover(items: Item[]): number {
   return items.filter((i) => i.kind === 'row-held').reduce((n, i) => {
@@ -342,6 +356,8 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
     seatRateBefore: totalRate(read(join(prepDir(root, key), 'stage0a', 'diagnosis.md'))),
     seatRateNow: report ? (/Seat rate: ([\d.]+%) of everyone researched/.exec(report) ?? [, null])[1]! : null,
     doesntFitShare: df ? df[3] : null,
+    recommendation: recommendationOf(report),
+    noNewPeople: false,
     earlyCheck: ec.detail,
     fullReport: report !== null,
     blindCheck: ownWordsRetired(ctx.ownWordsRuling, key) ? 'passed' : 'hold still on',
@@ -383,8 +399,11 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
 
   // 2. every queue unit written and approved, or held by an item that blocks nothing
   const units = queueUnits(root, key);
+  // a kept topic whose queue file exists and lists no unit has no new people: items 2, 3 and the item-5 audit hold
+  const noNewPeople = kind === 'keep' && units !== null && units.length === 0;
+  facts.noNewPeople = noNewPeople;
   if (units === null) reasons.push('2. no Stage 5 queue (stage5/STATE-QUEUE.md)');
-  else if (!units.length) reasons.push('2. the Stage 5 queue lists no unit');
+  else if (!units.length && !noNewPeople) reasons.push('2. the Stage 5 queue lists no unit');
   for (const xx of units ?? []) {
     const bs = batches.filter((b) => ofUnit(b, xx));
     const written = bs.filter((b) => b.written);
@@ -403,7 +422,7 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
   if (kind === 'change' || kind === 'add') {
     if (!ec.passed) reasons.push(`3. ${kind}: the early check has not passed (${ec.detail})`);
     if (!report) reasons.push(`3. ${kind}: the full report (stage5/report.md) is not written`);
-  } else if (kind === 'keep') {
+  } else if (kind === 'keep' && !noNewPeople) {
     if (!df) reasons.push('3. keep: stage5/report.md gives no doesn\'t-fit share for the new-people run');
     else if (Number(df[1]) / Math.max(1, Number(df[2])) > BAR) {
       const item = mine.find((i) => i.kind === 'decision');
@@ -419,15 +438,23 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
   const pending = facts.review.pending ?? 0;
   const cover = rowHeldCover(mine);
   if (pending > cover) reasons.push(`5. ${pending} pending review row(s) in the draft season, and ${cover} row-held item(s) explain them`);
-  const auditOk = (a: string | null) => a !== null && Number((/OK: all (\d+)/.exec(a) ?? [, '0'])[1]) > 0 && !/^FAIL/m.test(a);
-  const whole = read(join(stage5, AUDIT_CHECK));
-  if (whole !== null) {
-    facts.audit = `${AUDIT_CHECK}: ${auditOk(whole) ? 'passes' : 'FAILS'}`;
-    if (!auditOk(whole)) reasons.push(`5. stage5/${AUDIT_CHECK} has no "OK: all N" line (N > 0), or a FAIL line (audit-chair-evidence.mjs --check)`);
-  } else facts.audit = `no ${AUDIT_CHECK}: each written batch's audit-output.txt read instead`;
-  for (const b of batches.filter((x) => x.written)) {
+  const written = batches.filter((x) => x.written);
+  const wholePath = join(stage5, AUDIT_CHECK);
+  const whole = read(wholePath);
+  // accepted only when newer than every written batch's write output (a later write makes it stale)
+  const fresh = whole !== null && written.every((b) => statSync(wholePath).mtimeMs > statSync(join(b.dir, 'stage5-write-apply.txt')).mtimeMs);
+  let perBatch = true;
+  if (noNewPeople) { facts.audit = 'no new people (queue empty): no audit owed'; perBatch = false; }
+  else if (whole !== null && fresh && auditFails(whole)) {
+    facts.audit = `${AUDIT_CHECK}: FAILS`;
+    reasons.push(`5. stage5/${AUDIT_CHECK} has a FAIL or ERROR line (audit-chair-evidence.mjs --check)`);
+    perBatch = false;
+  } else if (whole !== null && fresh && auditOk(whole)) { facts.audit = `${AUDIT_CHECK}: passes (newer than every write)`; perBatch = false; }
+  else facts.audit = whole === null ? `no ${AUDIT_CHECK}: each written batch's audit-output.txt read instead`
+    : `${AUDIT_CHECK} is ${fresh ? 'without an "OK: all N" line' : 'older than a write'}: each written batch's audit-output.txt read instead`;
+  for (const b of written) {
     const a = read(join(b.dir, 'audit-output.txt'));
-    if (whole === null && !auditOk(a)) reasons.push(`5. ${b.name}: audit-output.txt ${a === null ? 'is missing' : 'has no "OK: all N" line (N > 0), or a FAIL line'} (audit-chair-evidence.mjs)`);
+    if (perBatch && !auditOk(a)) reasons.push(`5. ${b.name}: audit-output.txt ${a === null ? 'is missing' : 'has no "OK: all N" line (N > 0), or a FAIL line'} (audit-chair-evidence.mjs)`);
     const pr = readJson(join(b.dir, 'publish-report.json'));
     if (!Array.isArray(pr)) { reasons.push(`5. ${b.name}: publish-report.json is missing or not a list`); continue; }
     const bare = pr.filter((r: any) => r && r.value != null && Number(r.value) !== 0 && !(Array.isArray(r.verified_sources) && r.verified_sources.length));

@@ -86,7 +86,7 @@ export async function runSeasonReady(args: string[], deps: { query: Query; write
     if (!result.ready) { write('--write-record: the season is not ready; no record written\n'); return 1; }
     const sha = createHash('sha256').update(readFileSync(pages.season)).digest('hex');
     await writeReadinessRecord({ query: deps.query }, {
-      season_id: season.id, season_md_sha256: sha, snapshot,
+      season_id: season.id, created_by: 'season:ready', season_md_sha256: sha, snapshot,
       checks: { topics: result.topics.map((t) => ({ key: t.key, decision: t.decision?.decision ?? null, units: t.facts.units, reader_bills: t.facts.readerBills.length })), scorecard_rows: result.scorecard?.rows ?? 0 },
     });
     write(`readiness record written (SEASON.md sha256 ${sha})\n`);

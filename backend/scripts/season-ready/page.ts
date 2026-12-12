@@ -10,6 +10,13 @@ import type { Item } from '../rulings/waiting.js';
 import { draw, ensureSeed, METHOD } from './sample.js';
 import type { SeasonState, TopicState } from './topics.js';
 
+/** The draft-read checks (CLAUDE.md "Voters must not see draft rows"): both open the database or the source tree, so
+ * this tool only names them. Run from the repo root. */
+export const DRAFT_READ_CHECKS = [
+  'npm test --prefix backend -- src/lib/draftSeasonWrites.test.ts',
+  'npm run check:answer-seasons --prefix backend',
+];
+
 const clip = (s: string, n: number) => (s.length > n ? s.slice(0, n) + ' …' : s).replace(/\s+/g, ' ').trim();
 const who = (name: string | null, id: string) => (name ? `${name} (${id})` : id);
 const counts = (r: Record<string, number>) => Object.entries(r).sort().map(([k, v]) => `${k} ${v}`).join(', ') || 'none';
@@ -36,11 +43,14 @@ export function renderSeasonPage(s: SeasonState): string {
   if (other.length) L.push('### No answered decision', '', ...other.map(topicLine), '');
   L.push('### Retired', '', ...(s.retired.length ? s.retired.map((r) => `- ${r.key} (by ${r.decision.by}, ${r.decision.at}): not in the draft season`) : ['- none']), '');
   if (s.outside.length) {
-    L.push('### Not in the draft season', '', ...s.outside.map((o) => `- ${o.key}: a ${o.decision.decision} decision, and no pin in the draft season`), '');
+    L.push('### Not in the draft season', '', ...s.outside.map((o) => `- ${o.key}: a ${o.decision.decision} decision, and no pin in the draft season · removed by: not recorded`), '');
   }
   L.push('## Season-wide', '');
   L.push(...(s.reasons.length ? s.reasons.map((r) => `- ${r}`) : ['- the list reads; the scorecard has a row for every topic in the season']));
-  L.push('- draft-read checks (`check:answer-seasons` and the `@draft-reads` markers): CI runs them on master; this tool does not', '');
+  L.push('');
+  L.push('## Checks you confirm by eye', '',
+    'season:ready does **not** run these and does **not** gate on them. Run each on master before you press Open season:', '',
+    ...DRAFT_READ_CHECKS.map((c) => `- \`${c}\``), '');
   const sc = s.scorecard;
   L.push('## Scorecard', '', sc
     ? `Runs ${sc.rows} · questions to Chris ${sc.questions} · proposals ${sc.proposals} · waits of 5 min or more ${sc.waits} · cost ${sc.weightedUnits.toFixed(1)} weighted units · ${sc.hours.toFixed(1)} hours`
@@ -69,9 +79,10 @@ export function renderTopicPage(t: TopicState, sample: { seed: string; seats: st
     `- Draft-season outcomes: ${counts(f.outcomes)} · held (people in open items) ${f.held} · on the roster ${f.roster ?? 'no roster'}`,
     `- Review rows in the draft season: ${counts(f.review)}`,
     `- Early check: ${f.earlyCheck} · full report: ${f.fullReport ? 'stage5/report.md' : 'not written'} · doesn't-fit share: ${f.doesntFitShare ?? 'not on file'}`,
+    `- Full report's recommendation: ${f.recommendation ?? 'none in stage5/report.md'}`,
     `- Blind check for own-words seats: ${f.blindCheck}`,
     `- Audit (audit-chair-evidence.mjs): ${f.audit}`, '',
-    '## Stage 5 queue', '', ...(f.units.length ? f.units.map((u) => `- ${u.unit}: ${u.status}`) : ['- no queue']), '',
+    '## Stage 5 queue', '', ...(f.noNewPeople ? ['- no new people (queue empty)'] : f.units.length ? f.units.map((u) => `- ${u.unit}: ${u.status}`) : ['- no queue']), '',
     '## Bills the readers decided', '',
     ...(f.readerBills.length ? f.readerBills.flatMap((b) => [
       `- ${b.bill} (${b.table}): ${b.answered}; rung ${b.rung ?? 'none'}`,

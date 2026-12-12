@@ -57,6 +57,20 @@ describe('readinessSnapshot', () => {
     });
   });
 
+  it('is deterministic: ordered reads, topics by key, count keys sorted whatever order the rows arrive in', async () => {
+    const shuffled = {
+      ...ROWS,
+      'inform.topic_research_outcomes': [...ROWS['inform.topic_research_outcomes']].reverse(),
+    };
+    const a = await readinessSnapshot(fake(ROWS), SEASON.id);
+    const b = await readinessSnapshot(fake(shuffled), SEASON.id);
+    expect(JSON.stringify(b)).toBe(JSON.stringify(a));
+    expect(Object.keys(a.topics[0].outcomes)).toEqual(['no-stance', 'seated']);
+    expect(Object.keys(a.topics[0])).toEqual(['topic_id', 'key', 'revision_id', 'outcomes', 'review']);
+    expect(SNAPSHOT_SQL.outcomes).toMatch(/ORDER BY o\.topic_id, o\.outcome/);
+    expect(SNAPSHOT_SQL.review).toMatch(/ORDER BY r\.topic_id, r\.status/);
+  });
+
   it('a season with no pinned topic reads nothing more', async () => {
     const c = fake({});
     expect(await readinessSnapshot(c, SEASON.id)).toEqual({ season_id: SEASON.id, topics: [] });
@@ -68,10 +82,12 @@ describe('writeReadinessRecord', () => {
   it('inserts the season, the page hash, the snapshot and the checks into the readiness table', async () => {
     const c = fake({});
     const snap = { season_id: SEASON.id, topics: [] };
-    await writeReadinessRecord(c, { season_id: SEASON.id, season_md_sha256: 'f'.repeat(64), snapshot: snap, checks: { topics: [] } });
+    await writeReadinessRecord(c, { season_id: SEASON.id, created_by: 'season:ready', season_md_sha256: 'f'.repeat(64), snapshot: snap, checks: { topics: [] } });
     expect(c.calls).toHaveLength(1);
     expect(c.calls[0].sql).toMatch(new RegExp(`INSERT INTO ${READINESS_TABLE.replace('.', '\\.')}`));
-    expect(c.calls[0].params).toEqual([SEASON.id, 'f'.repeat(64), JSON.stringify(snap), JSON.stringify({ topics: [] })]);
+    expect(READINESS_TABLE).toBe('inform.season_readiness');
+    expect(c.calls[0].sql).toMatch(/\(season_id, created_by, season_md_sha256, snapshot, checks\)/);
+    expect(c.calls[0].params).toEqual([SEASON.id, 'season:ready', 'f'.repeat(64), JSON.stringify(snap), JSON.stringify({ topics: [] })]);
   });
 });
 

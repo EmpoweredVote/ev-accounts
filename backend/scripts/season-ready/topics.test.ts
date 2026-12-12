@@ -1,7 +1,8 @@
 /** season:ready, per-topic readiness from files (spec 2026-12-12 §9.2 items 0–5). */
 import { describe, it, expect } from 'vitest';
 import { join } from 'node:path';
-import { evaluateSeason, topicReadiness } from './topics.js';
+import { utimesSync } from 'node:fs';
+import { auditOk, evaluateSeason, recommendationOf, topicReadiness } from './topics.js';
 import { applied, batch, code, decision, earlyCheck, item, put, queue, report, REV, SEASON, snapTopic, tempRoot } from './testkit.js';
 
 const OWN_WORDS = (topics: string[]) =>
@@ -20,6 +21,9 @@ function changedTopic(research: string, key: string, rev = REV(2)) {
   queue(research, key, ['ks']);
   batch(research, key, 'ks-01');
 }
+
+const T0 = 1_800_000_000; // seconds
+const at = (p: string, t: number) => utimesSync(p, t, t);
 
 const ctx = (research: string, items = [] as ReturnType<typeof item>[]) => ({
   researchRoot: research, season: SEASON, items, ownWordsRuling: join(research, 'own-words.md'),
@@ -171,15 +175,100 @@ describe('topic readiness (§9.2)', () => {
     expect(topicReadiness(snapTopic('aa', 1), ctx(r.research)).reasons.join('\n')).toMatch(/verified source/);
   });
 
-  it('a topic-wide audit-check.txt replaces the per-batch audit files, both ways', () => {
+  it('a fresh audit-check.txt (newer than every write, with its OK line) replaces the per-batch audit files', () => {
     const r = tempRoot();
     keptTopic(r.research, 'aa');
-    batch(r.research, 'aa', 'ks-01', { audit: 'FAIL: 5 of 19 row(s) seat a chair on reasoning that names nothing.\n' });
+    const b = batch(r.research, 'aa', 'ks-01', { audit: 'FAIL: 5 of 19 row(s) seat a chair on reasoning that names nothing.\n' });
     const a = join(r.research, 's3-prep-aa', 'stage5', 'audit-check.txt');
     put(a, 'OK: all 32 valued row(s) name an instrument, act or vote.\n');
-    expect(topicReadiness(snapTopic('aa', 1), ctx(r.research)).reasons).toEqual([]);
+    at(join(b, 'stage5-write-apply.txt'), T0);
+    at(a, T0 + 60);
+    const t = topicReadiness(snapTopic('aa', 1), ctx(r.research));
+    expect(t.reasons).toEqual([]);
+    expect(t.facts.audit).toMatch(/passes/);
     put(a, 'OK: all 30 valued row(s)\nFAIL: 2 of 32 row(s) seat a chair on reasoning that names nothing.\n');
-    expect(topicReadiness(snapTopic('aa', 1), ctx(r.research)).reasons.join('\n')).toMatch(/audit-check\.txt/);
+    at(a, T0 + 60);
+    expect(topicReadiness(snapTopic('aa', 1), ctx(r.research)).reasons.join('\n')).toMatch(/audit-check\.txt has a FAIL or ERROR/);
+  });
+
+  it('a stale audit-check.txt (older than a write) is not used: the per-batch audit files are read', () => {
+    const r = tempRoot();
+    keptTopic(r.research, 'aa');
+    const b = batch(r.research, 'aa', 'ks-01', { audit: 'FAIL: 5 of 19 row(s) seat a chair on reasoning that names nothing.\n' });
+    const a = join(r.research, 's3-prep-aa', 'stage5', 'audit-check.txt');
+    put(a, 'OK: all 32 valued row(s) name an instrument, act or vote.\n');
+    at(a, T0);
+    at(join(b, 'stage5-write-apply.txt'), T0 + 60);
+    const t = topicReadiness(snapTopic('aa', 1), ctx(r.research));
+    expect(t.reasons.join('\n')).toMatch(/ks-01: audit-output\.txt/);
+    expect(t.facts.audit).toMatch(/older than a write/);
+    // stale, and the per-batch file passes: ready
+    batch(r.research, 'aa', 'ks-01');
+    at(join(b, 'stage5-write-apply.txt'), T0 + 60);
+    expect(topicReadiness(snapTopic('aa', 1), ctx(r.research)).reasons).toEqual([]);
+  });
+
+  it('an audit output fails on FAIL or ERROR anywhere, and needs its OK line', () => {
+    expect(auditOk('OK: all 3 valued row(s)\n')).toBe(true);
+    expect(auditOk('OK: all 3 valued row(s)\n  something FAILED to load\n')).toBe(false);
+    expect(auditOk('OK: all 3 valued row(s)\nERROR: connection refused\n')).toBe(false);
+    expect(auditOk('OK: all 0 valued row(s)\n')).toBe(false);
+    expect(auditOk('3 rows checked\n')).toBe(false);
+    expect(auditOk(null)).toBe(false);
+  });
+
+  it('add: the pin must be the applied Stage 4 revision, and the early check and full report must exist', () => {
+    const r = tempRoot();
+    decision(r.research, 'nw', 'add');
+    queue(r.research, 'nw', ['ks']);
+    batch(r.research, 'nw', 'ks-01');
+    const none = topicReadiness(snapTopic('nw', 5, REV(3)), ctx(r.research)).reasons.join('\n');
+    expect(none).toMatch(/1\. add: no Stage 4 file records an APPLIED revision/);
+    expect(none).toMatch(/3\. add: the early check has not passed/);
+    expect(none).toMatch(/3\. add: the full report/);
+    applied(r.research, 'nw', REV(3));
+    earlyCheck(r.research, 'nw', 'ks', 'Continue');
+    report(r.research, 'nw');
+    expect(topicReadiness(snapTopic('nw', 5, REV(3)), ctx(r.research)).reasons).toEqual([]);
+    expect(topicReadiness(snapTopic('nw', 5, REV(1)), ctx(r.research)).reasons.join('\n')).toMatch(/1\. add: the draft season pins/);
+  });
+
+  it('change with a passed early check but no report.md is not ready', () => {
+    const r = tempRoot();
+    changedTopic(r.research, 'bb');
+    earlyCheck(r.research, 'bb', 'ks', 'Continue');
+    const t = topicReadiness(snapTopic('bb', 2, REV(2)), ctx(r.research));
+    expect(t.reasons).toEqual(['3. change: the full report (stage5/report.md) is not written']);
+  });
+
+  it('keep with an empty queue file has no new people: items 2, 3 and the audit pass', () => {
+    const r = tempRoot();
+    decision(r.research, 'kk', 'keep', { audit: { revision_id: REV(1) } });
+    queue(r.research, 'kk', []);
+    const t = topicReadiness(snapTopic('kk', 6, REV(1), {}, {}), ctx(r.research));
+    expect(t.reasons).toEqual([]);
+    expect(t.facts.noNewPeople).toBe(true);
+    // a missing queue file still fails
+    const r2 = tempRoot();
+    decision(r2.research, 'kk', 'keep', { audit: { revision_id: REV(1) } });
+    expect(topicReadiness(snapTopic('kk', 6, REV(1), {}, {}), ctx(r2.research)).reasons.join('\n')).toMatch(/2\. no Stage 5 queue/);
+    // a changed topic with an empty queue is not "no new people"
+    const r3 = tempRoot();
+    changedTopic(r3.research, 'cc');
+    queue(r3.research, 'cc', []);
+    expect(topicReadiness(snapTopic('cc', 7, REV(2)), ctx(r3.research)).reasons.join('\n')).toMatch(/2\. the Stage 5 queue lists no unit/);
+  });
+
+  it('a decision with empty words fails item 0', () => {
+    const r = tempRoot();
+    keptTopic(r.research, 'aa');
+    decision(r.research, 'aa', 'keep', { words: '  ' });
+    expect(topicReadiness(snapTopic('aa', 1), ctx(r.research)).reasons.join('\n')).toMatch(/0\. season-3-decision\.json: Chris's words are empty/);
+  });
+
+  it('reads the recommendation line of the full report', () => {
+    expect(recommendationOf('# r\n\n**Recommendation:** ship the rungs as they are.\n')).toBe('ship the rungs as they are.');
+    expect(recommendationOf('# r\nno such line\n')).toBe(null);
   });
 
   it('reads the blind check from the own-words ruling, not from blind-check/result.md', () => {

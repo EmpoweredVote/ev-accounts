@@ -82,8 +82,9 @@ describe('season:ready', () => {
     expect(ins).toHaveLength(1);
     const sha = createHash('sha256').update(readFileSync(join(r.out, 'SEASON.md'))).digest('hex');
     expect(ins[0].params[0]).toBe(SEASON.id);
-    expect(ins[0].params[1]).toBe(sha);
-    expect(JSON.parse(String(ins[0].params[2])).topics[0].revision_id).toBe(REV(1));
+    expect(ins[0].params[1]).toBe('season:ready');
+    expect(ins[0].params[2]).toBe(sha);
+    expect(JSON.parse(String(ins[0].params[3])).topics[0].revision_id).toBe(REV(1));
   });
 
   it('--write-record writes nothing when the season is not ready', async () => {
