@@ -340,7 +340,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 ### gun-policy — suppressor-only bills under the reworded rung 4
 - **Suppressor-only bills under the reworded rung 4 (runner, 2026-11-22, word for word: "Yes, side only").** A bill that only takes suppressors off a state ban stays direction only, loosening side, under the new wording too.
 ### gun-policy — rung 4 wording, final
-- **Rung 4 wording, final (runner, 2026-11-22, word for word: "C: both examples").** "Make buying, having or carrying a gun easier, such as honoring carry permits from other states, ending a waiting period or ending a red-flag law." This replaces the 2026-11-21 choice. Not a coder rule until the revision is applied.
+- **Rung 4 wording, final (runner, 2026-11-22, word for word: "C: both examples").** "Make buying, having or carrying a gun easier, such as honoring carry permits from other states, ending a waiting period or ending a red-flag law." This replaces the 2026-11-21 choice. It was applied as revision 6 (CA_0412, 2026-11-22).
 ### gun-policy — revision 6: counts as a rung 4 act
 - **Counts as a rung 4 act:** a bill that removes or cuts back a general limit on buying or having a gun, for the public or for a broad class such as carry-permit holders: a buyer check, a waiting period, a buying age, a permit to buy, a red-flag law, a type ban (a short-barrel rifle or shotgun taken off a state ban included; runner 2026-11-22). Every carrying act that was rung 4 before still is.
 ### gun-policy — revision 6: own words
