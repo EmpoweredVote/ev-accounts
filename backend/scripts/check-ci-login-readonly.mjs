@@ -47,20 +47,17 @@
 import 'dotenv/config';
 import pg from 'pg';
 
+import { MEMBER_DATA_TABLES } from './lib/member-data.mjs';
+
 const EXPECTED_ROLE = 'ev_ci_read';
 
 /**
  * Member data. Every table here must be unreadable to the CI login. 🔴 Member accounts live in `public.users`:
  * `app_auth` held no tables on 2026-12-11, and a read of `app_auth.users` fails 42P01 (no such table), which
  * proves nothing about privileges. The first CI run of this check made exactly that mistake.
+ * The list lives in lib/member-data.mjs so the lookup workflow refuses the same tables this asserts unreadable.
  */
-const MEMBER_DATA = [
-  'public.users',
-  'inform.compass_responses',
-  'inform.compass_user_lenses',
-  'inform.compass_user_lens_history',
-  'inform.compass_lens_alert_acks',
-];
+const MEMBER_DATA = MEMBER_DATA_TABLES;
 
 /**
  * The only schemas the CI login may read anything in. Grants live in the migration that created the role

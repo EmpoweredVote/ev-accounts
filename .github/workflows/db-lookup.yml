@@ -1,0 +1,157 @@
+name: db lookup
+
+# Read-only lookups against production, for sessions that cannot reach the database.
+#
+# WHY. A Claude cloud session cannot open a Postgres connection (its sandbox passes HTTPS only; measured 2026-12-10,
+# docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md). Every "what does production say?" used to wait
+# for Chris's Mac. Now a session commits the query under backend/lookups/ on its PR and adds the label `db:lookup`;
+# this workflow runs it and posts the rows on the PR.
+#
+# HOW TO USE.
+#   1. Add backend/lookups/<date>-<topic>.sql to the PR (plain SELECT / WITH / VALUES / TABLE; up to 10 statements).
+#   2. Add the label `db:lookup` (or run this workflow by hand with the PR number). The label is removed when the run
+#      ends, so add it again to re-run after a change.
+#   3. Read the comment. Only files the PR ADDS OR CHANGES under backend/lookups/ are run.
+#
+# WHAT KEEPS IT SAFE. No approval: this can only read, and only public-record tables.
+#   - The login is `ev_ci_read` (secret DATABASE_URL_CI_READ, migration CA_0735): no write privilege anywhere, no
+#     member data, SELECT on an allowlist of relations. check-ci-login-readonly.mjs re-proves that before every run,
+#     and the lookup refuses to start if it fails.
+#   - run-lookup.mjs refuses, before connecting, any file naming member data (app_auth, auth, vault, public.users,
+#     the compass response and lens tables) and any statement that is not a plain read; it runs each file in a READ
+#     ONLY transaction with a 30 s statement_timeout, EXPLAINs each statement and refuses a whole-table read of the
+#     big tables (CLAUDE.md "Never aggregate the big tables in production"), and caps each statement at 200 rows.
+#   - 🔴 THIS REPO IS PUBLIC. The comment and the run page are readable by anyone. Never point this workflow at
+#     another secret.
+#   - A fork's PR is refused: forks get no secrets on `pull_request`, and the manual run would otherwise run a
+#     stranger's SQL with this repo's secret.
+#
+# ⚠ A table ev_ci_read is not granted fails with 42501, and the comment says so. A new grant is a migration (and,
+#   for a new schema, an entry in READABLE_SCHEMAS in check-ci-login-readonly.mjs).
+
+on:
+  pull_request:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: "PR number whose backend/lookups/*.sql files to run"
+        required: true
+        type: number
+
+permissions: {}
+
+concurrency:
+  group: db-lookup-${{ github.event.pull_request.number || inputs.pr }}
+  cancel-in-progress: false
+
+jobs:
+  lookup:
+    name: lookup
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'db:lookup'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+    env:
+      PR: ${{ github.event.pull_request.number || inputs.pr }}
+      REPO: ${{ github.repository }}
+      GH_TOKEN: ${{ github.token }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Find the PR's head and its lookup files
+        id: pr
+        run: |
+          set -euo pipefail
+          pr_json=$(gh api "repos/$REPO/pulls/$PR")
+          head_repo=$(jq -r '.head.repo.full_name // ""' <<<"$pr_json")
+          if [ "$head_repo" != "$REPO" ]; then
+            echo "::error::PR #$PR comes from '$head_repo', not $REPO. Lookups run only from this repository's own branches."
+            exit 1
+          fi
+          echo "head_sha=$(jq -r .head.sha <<<"$pr_json")" >> "$GITHUB_OUTPUT"
+          : > "$RUNNER_TEMP/lookup-files.txt"
+          for page in $(seq 1 30); do
+            batch=$(gh api "repos/$REPO/pulls/$PR/files?per_page=100&page=$page")
+            [ "$(jq length <<<"$batch")" -eq 0 ] && break
+            jq -r '.[] | select(.status == "added" or .status == "modified" or .status == "renamed") | .filename' <<<"$batch" \
+              | { grep -E '^backend/lookups/[^/]+\.sql$' || true; } >> "$RUNNER_TEMP/lookup-files.txt"
+          done
+          echo "Lookup files:"; cat "$RUNNER_TEMP/lookup-files.txt"
+
+      # The tools come from this run's own commit; the lookup files are read from the PR's head, as data.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Read the lookup files at the PR's head
+        env:
+          HEAD_SHA: ${{ steps.pr.outputs.head_sha }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin "$HEAD_SHA"
+          while IFS= read -r f; do
+            [ -n "$f" ] || continue
+            mkdir -p "$RUNNER_TEMP/lookups/$(dirname "$f")"
+            git show "$HEAD_SHA:$f" > "$RUNNER_TEMP/lookups/$f"
+          done < "$RUNNER_TEMP/lookup-files.txt"
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: backend/.node-version
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        working-directory: backend
+        run: npm ci
+
+      # The fence, re-proved before every lookup: the secret is ev_ci_read, it cannot write, it cannot read member
+      # data. If this fails, nothing is run.
+      - name: Confirm the login is read-only
+        id: login
+        working-directory: backend
+        run: node scripts/check-ci-login-readonly.mjs
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
+
+      - name: Run the lookups
+        id: run
+        working-directory: backend
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
+          HEAD_SHA: ${{ steps.pr.outputs.head_sha }}
+        run: |
+          set -uo pipefail
+          mapfile -t files < "$RUNNER_TEMP/lookup-files.txt"
+          node scripts/run-lookup.mjs --root "$RUNNER_TEMP/lookups" --pr "$PR" --head "$HEAD_SHA" --run-url "$RUN_URL" \
+            --out "$RUNNER_TEMP/comment.md" --summary "$RUNNER_TEMP/summary.md" "${files[@]}"
+          status=$?
+          [ -f "$RUNNER_TEMP/summary.md" ] && cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          exit $status
+
+      - name: Post the results on the PR
+        if: always() && steps.pr.outcome == 'success'
+        env:
+          LOGIN_OUTCOME: ${{ steps.login.outcome }}
+        run: |
+          set -euo pipefail
+          if [ ! -f "$RUNNER_TEMP/comment.md" ]; then
+            {
+              echo "<!-- db-lookup -->"
+              echo "### Database lookup — PR #$PR"
+              echo
+              if [ "$LOGIN_OUTCOME" = "failure" ]; then
+                echo "**REFUSED — nothing was run.** The database secret did not pass check-ci-login-readonly.mjs, so it may not be the read-only login. See the [run log]($RUN_URL)."
+              else
+                echo "**The lookup did not run.** See the [run log]($RUN_URL)."
+              fi
+            } > "$RUNNER_TEMP/comment.md"
+          fi
+          gh api "repos/$REPO/issues/$PR/comments" -F "body=@$RUNNER_TEMP/comment.md" --jq .html_url
+
+      - name: Remove the label so it can be added again
+        if: always() && github.event_name == 'pull_request'
+        run: gh api -X DELETE "repos/$REPO/issues/$PR/labels/db%3Alookup" --silent || true
