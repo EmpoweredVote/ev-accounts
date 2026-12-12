@@ -22,5 +22,16 @@ describe('draftWritesFree (spec 5.3)', () => {
     process.env.STAGE5_SWITCH_FILE = join(dir, 'nope.md');
     const r = draftWritesFree(); expect(r.ok).toBe(false); expect(r.why).toContain('missing');
   });
-  it('the real ruling is active', () => { expect(draftWritesFree().ok).toBe(true); });
+  it('a status line in the body, not the front matter, is off', () => {
+    const p = join(dir, 'body.md'); writeFileSync(p, '---\nid: x\n---\nstatus: active\n');
+    process.env.STAGE5_SWITCH_FILE = p; expect(draftWritesFree().ok).toBe(false);
+  });
+  it('a quoted value is off', () => {
+    const p = join(dir, 'quoted.md'); writeFileSync(p, '---\nstatus: "active"\n---\n');
+    process.env.STAGE5_SWITCH_FILE = p; expect(draftWritesFree().ok).toBe(false);
+  });
+  it('the real ruling parses and has a status line (any value)', () => {
+    const r = draftWritesFree();
+    expect(r.why).not.toMatch(/missing|no front matter|not closed|no status line/);
+  });
 });

@@ -4161,6 +4161,10 @@ def switch_reads_only_an_active_ruling_as_on(t):
         ok, why = _switch.draft_writes_free(); assert not ok and 'replaced' in why, (ok, why)
         os.environ['STAGE5_SWITCH_FILE'] = f'{t}/nope.md'
         ok, why = _switch.draft_writes_free(); assert not ok and 'missing' in why, (ok, why)
+        for name, body in (('body', b'---\nid: x\n---\nstatus: active\n'), ('quoted', b'---\nstatus: "active"\n---\n'),
+                           ('binary', b'---\nstatus: active\n\xff\xfe\n---\n')):
+            os.environ['STAGE5_SWITCH_FILE'] = f'{t}/{name}.md'; open(os.environ['STAGE5_SWITCH_FILE'], 'wb').write(body)
+            ok, why = _switch.draft_writes_free(); assert not ok, (name, ok, why)
     finally:
         if old is None: os.environ.pop('STAGE5_SWITCH_FILE', None)
         else: os.environ['STAGE5_SWITCH_FILE'] = old

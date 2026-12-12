@@ -11,9 +11,11 @@ RULING = os.path.join('.claude', 'skills', 'season-topic-prep', 'rulings', 'proc
 def draft_writes_free(repo_root=None):
     path = os.environ.get('STAGE5_SWITCH_FILE') or os.path.join(repo_root or _REPO, RULING)
     try:
-        text = open(path, encoding='utf-8').read()
+        with open(path, encoding='utf-8') as fh: text = fh.read()
     except OSError:
         return False, f'ruling file missing: {path}'
+    except ValueError:
+        return False, f'ruling file unreadable (not utf-8): {path}'
     lines = text.split('\n')
     if not lines or lines[0].strip() != '---': return False, f'no front matter in {path}'
     end = next((i for i in range(1, len(lines)) if lines[i].strip() == '---'), None)
