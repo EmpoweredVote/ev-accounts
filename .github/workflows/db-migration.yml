@@ -1,0 +1,455 @@
+name: db migration
+
+# Production migrations without Chris's Mac: take a slot, rehearse, apply. Every step that holds the write login
+# waits for an approval click. Design: docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md, Phase 1.
+#
+# THE THREE STEPS
+#   Slot      label `db:slot` on a PR that adds one draft named CA_PENDING_<name>.sql / CC_PENDING_<name>.sql /
+#             PENDING_<name>.sql (shared) under backend/. After approval on `db-rehearse`: `steward slot` reserves the
+#             next number for the PR's author, and one commit renames the draft to backend/migrations/<slot>_<name>.sql
+#             and replaces the placeholder inside it. That commit starts no CI run (GitHub does not start workflows
+#             for its own token's pushes); CI runs on the session's next push.
+#   Rehearse  label `db:rehearse` (or Run workflow, action `rehearse`, with the PR number). After approval on
+#             `db-rehearse`: scripts/dry-run-migration.mjs runs the migration in one transaction and rolls it back,
+#             with --verify backend/scripts/verify/<migration>.verify.sql when the PR carries one. The output and the
+#             file's sha256 are posted on the PR.
+#   Apply     after merging: Run workflow on master, action `apply`, with the path and the sha256 from the rehearsal
+#             comment. After approval on `db-write`: the dry run runs again, then scripts/apply-migration-file.mjs.
+#             The result is posted on the PR that added the file.
+#
+# THE RULES (design R1-R4; R5-R7 are not built yet, except timeouts)
+#   R1  One change per run: one migration, or one draft. More than one is refused (lib/db-migration-gate.mjs).
+#   R2  Apply equals rehearsal: the apply refuses unless the file on master has the sha256 given, AND the PR that
+#       added it carries a passing rehearsal comment posted by this workflow for that path and sha256. Checked in the
+#       plan job (before approval) and again after approval.
+#   R3  One write at a time: every job that holds the write login is in concurrency group `ev-db-write`,
+#       cancel-in-progress false. ⚠ GitHub keeps ONE pending run per group: a third run waiting behind the running
+#       one replaces the second, which is cancelled (it never touched the database; label it again).
+#   R4  Nothing private in logs: a migration (or read-back query) naming member data (lib/member-data.mjs) keeps its
+#       raw output out of the log and posts only count and pass/fail lines. No job uploads an artifact.
+#
+# WHAT THE APPROVER CHECKS. The plan job posts a "waiting for approval" comment: the file, its sha256, and 🔴 any
+# change this PR makes to a workflow, script or package file. On `pull_request` the workflow file and the tools come
+# from the PR's own merge commit, so a PR that edits them decides what runs with the write login. Read those files
+# before approving. (Follow-up worth making once this is on master: switch the label trigger to
+# `pull_request_target`, which runs master's copy of this file and its tools, so only the SQL comes from the PR.)
+#
+# SECRETS. DATABASE_URL_WRITE exists only in the environments `db-rehearse` and `db-write`, each with Chris Andrews
+# as required reviewer (`db-write`: master only). It is given to one step at a time, never to the plan job, and never
+# printed. The plan job and the report steps hold no database secret.
+
+on:
+  pull_request:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "rehearse (needs pr) or apply (on master; needs path and sha256)"
+        required: true
+        type: choice
+        options: [rehearse, apply]
+      pr:
+        description: "rehearse: the PR number"
+        required: false
+        type: string
+      path:
+        description: "apply: backend/migrations/<file>.sql"
+        required: false
+        type: string
+      sha256:
+        description: "apply: the sha256 from the rehearsal comment"
+        required: false
+        type: string
+
+permissions: {}
+
+jobs:
+  plan:
+    name: plan (no secrets)
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.label.name == 'db:rehearse' || github.event.label.name == 'db:slot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+      pr: ${{ steps.mode.outputs.pr || steps.plan.outputs.pr }}
+      path: ${{ steps.plan.outputs.path }}
+      verify_path: ${{ steps.plan.outputs.verify_path }}
+      sha256: ${{ steps.plan.outputs.sha256 }}
+      head_sha: ${{ steps.plan.outputs.head_sha }}
+      private: ${{ steps.plan.outputs.private }}
+      ns: ${{ steps.plan.outputs.ns }}
+      name: ${{ steps.plan.outputs.name }}
+      pending_path: ${{ steps.plan.outputs.pending_path }}
+      head_ref: ${{ steps.plan.outputs.head_ref }}
+      author_login: ${{ steps.plan.outputs.author_login }}
+      author_email: ${{ steps.plan.outputs.author_email }}
+      purpose: ${{ steps.plan.outputs.purpose }}
+      rehearsal_url: ${{ steps.plan.outputs.rehearsal_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Decide what this run is
+        id: mode
+        env:
+          EVENT: ${{ github.event_name }}
+          LABEL: ${{ github.event.label.name }}
+          ACTION: ${{ inputs.action }}
+          EVENT_PR: ${{ github.event.pull_request.number }}
+          INPUT_PR: ${{ inputs.pr }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" = "pull_request" ]; then
+            case "$LABEL" in db:rehearse) mode=rehearse ;; db:slot) mode=slot ;; *) exit 1 ;; esac
+            pr="$EVENT_PR"
+          else
+            mode="$ACTION"; pr="$INPUT_PR"
+            if [ "$mode" = "rehearse" ] && ! [[ "$pr" =~ ^[0-9]+$ ]]; then
+              echo "::error::action rehearse needs the PR number"; exit 1
+            fi
+            [ "$mode" = "apply" ] && pr=""
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          echo "pr=$pr" >> "$GITHUB_OUTPUT"
+          echo "mode=$mode pr=$pr"
+
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Fetch the PR's head
+        if: steps.mode.outputs.pr != ''
+        env:
+          PR: ${{ steps.mode.outputs.pr }}
+        run: git fetch --no-tags --depth=1 origin "+refs/pull/$PR/head:refs/remotes/pr/head"
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: backend/.node-version
+
+      # R1 (and R2 for an apply). Exits 1 with a refusal comment, or writes the "waiting for approval" comment.
+      - name: Check the rules
+        id: plan
+        working-directory: backend
+        env:
+          MODE: ${{ steps.mode.outputs.mode }}
+          PR: ${{ steps.mode.outputs.pr }}
+          APPLY_PATH: ${{ inputs.path }}
+          APPLY_SHA256: ${{ inputs.sha256 }}
+          COMMENT_FILE: ${{ runner.temp }}/plan-comment.md
+        run: node scripts/db-migration-gate.mjs "plan-$MODE"
+
+      - name: Post the plan on the PR
+        if: always()
+        env:
+          PR: ${{ steps.mode.outputs.pr || steps.plan.outputs.pr }}
+          COMMENT_FILE: ${{ runner.temp }}/plan-comment.md
+        run: |
+          [ -f "$COMMENT_FILE" ] || { echo "No plan comment was written (see the step above)."; exit 0; }
+          if [ -z "$PR" ]; then echo "No PR to post on:"; cat "$COMMENT_FILE"; exit 0; fi
+          gh api "repos/$REPO/issues/$PR/comments" -F "body=@$COMMENT_FILE" --jq .html_url
+
+  rehearse:
+    name: rehearse (db-rehearse, rolled back)
+    needs: plan
+    if: needs.plan.outputs.mode == 'rehearse'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: db-rehearse
+    concurrency:
+      group: ev-db-write
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      PR: ${{ needs.plan.outputs.pr }}
+      HEAD_SHA: ${{ needs.plan.outputs.head_sha }}
+      MIGRATION_PATH: ${{ needs.plan.outputs.path }}
+      VERIFY_PATH: ${{ needs.plan.outputs.verify_path }}
+      EXPECTED_SHA256: ${{ needs.plan.outputs.sha256 }}
+      PRIVATE: ${{ needs.plan.outputs.private }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      # The tools come from this run's commit; the migration (and read-back query) are taken from the planned PR head,
+      # the exact commit whose sha256 the approver saw.
+      - name: Take the migration from the planned PR head
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin "$HEAD_SHA"
+          git show "$HEAD_SHA:$MIGRATION_PATH" > "$MIGRATION_PATH"
+          if [ -n "$VERIFY_PATH" ]; then mkdir -p "$(dirname "$VERIFY_PATH")"; git show "$HEAD_SHA:$VERIFY_PATH" > "$VERIFY_PATH"; fi
+          actual=$(sha256sum "$MIGRATION_PATH" | cut -d' ' -f1)
+          if [ "$actual" != "$EXPECTED_SHA256" ]; then
+            echo "::error::$MIGRATION_PATH has sha256 $actual, not the planned $EXPECTED_SHA256. Nothing was run."; exit 1
+          fi
+          echo "sha256 $actual"
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: backend/.node-version
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        working-directory: backend
+        run: npm ci
+
+      - name: Dry run (rolled back)
+        id: dry
+        working-directory: backend
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL_WRITE }}
+        run: |
+          set -uo pipefail
+          rel="${MIGRATION_PATH#backend/}"
+          args=("$rel")
+          [ -n "$VERIFY_PATH" ] && args+=(--verify "${VERIFY_PATH#backend/}")
+          node scripts/dry-run-migration.mjs "${args[@]}" > "$RUNNER_TEMP/dry.txt" 2>&1
+          status=$?
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          if [ "$PRIVATE" = "1" ]; then
+            echo "R4: this migration names member data; its output is not printed here. Exit status $status."
+          else
+            cat "$RUNNER_TEMP/dry.txt"
+          fi
+          exit 0
+
+      - name: Post the rehearsal on the PR
+        working-directory: backend
+        env:
+          DRY_STATUS: ${{ steps.dry.outputs.status }}
+          DRY_RAW: ${{ runner.temp }}/dry.txt
+          COMMENT_FILE: ${{ runner.temp }}/rehearsal.md
+        run: |
+          set -euo pipefail
+          node scripts/db-migration-gate.mjs render-rehearsal
+          gh api "repos/$REPO/issues/$PR/comments" -F "body=@$COMMENT_FILE" --jq .html_url
+          [ "$DRY_STATUS" = "0" ] || { echo "::error::the dry run failed (exit $DRY_STATUS)"; exit 1; }
+
+  slot:
+    name: slot (db-rehearse)
+    needs: plan
+    if: needs.plan.outputs.mode == 'slot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: db-rehearse
+    concurrency:
+      group: ev-db-write
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      PR: ${{ needs.plan.outputs.pr }}
+      NS: ${{ needs.plan.outputs.ns }}
+      NAME: ${{ needs.plan.outputs.name }}
+      PENDING_PATH: ${{ needs.plan.outputs.pending_path }}
+      HEAD_REF: ${{ needs.plan.outputs.head_ref }}
+      HEAD_SHA: ${{ needs.plan.outputs.head_sha }}
+      AUTHOR_LOGIN: ${{ needs.plan.outputs.author_login }}
+      AUTHOR_EMAIL: ${{ needs.plan.outputs.author_email }}
+      PURPOSE: ${{ needs.plan.outputs.purpose }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.plan.outputs.head_ref }}
+
+      - name: Refuse if the branch moved since the plan
+        run: |
+          set -euo pipefail
+          now=$(git rev-parse HEAD)
+          if [ "$now" != "$HEAD_SHA" ]; then
+            echo "::error::$HEAD_REF is at $now, not the planned $HEAD_SHA. Nothing was reserved. Add the label again."; exit 1
+          fi
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: backend/.node-version
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        working-directory: backend
+        run: npm ci
+
+      # The reservation records `git config user.email`, and check:reservations later compares it with the author of
+      # the commit that adds the file. Both are the PR author's GitHub noreply address.
+      - name: Reserve the slot
+        id: reserve
+        working-directory: backend
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL_WRITE }}
+        run: |
+          set -euo pipefail
+          git config user.email "$AUTHOR_EMAIL"
+          git config user.name "$AUTHOR_LOGIN"
+          slot=$(node scripts/steward.mjs slot "${NS:-shared}" --purpose "$PURPOSE")
+          echo "slot=$slot" >> "$GITHUB_OUTPUT"
+          echo "reserved $slot"
+
+      - name: Rename the draft and commit
+        id: commit
+        working-directory: backend
+        env:
+          SLOT: ${{ steps.reserve.outputs.slot }}
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          set -euo pipefail
+          final=$(node scripts/db-migration-gate.mjs slotted-path)
+          cd ..
+          [ ! -e "$final" ] || { echo "::error::$final already exists"; exit 1; }
+          git mv "$PENDING_PATH" "$final"
+          replaced=$(FILE="$final" node backend/scripts/db-migration-gate.mjs fill)
+          others=$(git grep -lF "${NS:+${NS}_}PENDING_${NAME}" -- . ":!$final" || true)
+          git add -- "$final"
+          printf '%s\n\n%s\n' "chore(migrations): take slot $SLOT for $NAME" \
+            "Reserved by the db migration workflow for $AUTHOR_EMAIL (run $RUN_URL)." > "$RUNNER_TEMP/msg"
+          git commit -q --author="$AUTHOR_LOGIN <$AUTHOR_EMAIL>" -F "$RUNNER_TEMP/msg" -- "$PENDING_PATH" "$final"
+          git push origin "HEAD:refs/heads/$HEAD_REF"
+          {
+            echo "final=$final"
+            echo "replaced=$replaced"
+            echo "others<<EOF_OTHERS"; echo "$others"; echo "EOF_OTHERS"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Post the slot on the PR
+        if: always() && steps.reserve.outputs.slot != ''
+        working-directory: backend
+        env:
+          SLOT: ${{ steps.reserve.outputs.slot }}
+          FINAL_PATH: ${{ steps.commit.outputs.final }}
+          REPLACED: ${{ steps.commit.outputs.replaced }}
+          OTHER_MENTIONS: ${{ steps.commit.outputs.others }}
+          COMMIT_OUTCOME: ${{ steps.commit.outcome }}
+          COMMENT_FILE: ${{ runner.temp }}/slot.md
+        run: |
+          set -euo pipefail
+          if [ "$COMMIT_OUTCOME" = "success" ]; then
+            node scripts/db-migration-gate.mjs render-slot
+          else
+            printf '%s\n' "<!-- db-migration:slot -->" "### Reserved \`$SLOT\` for $AUTHOR_EMAIL, but the rename was NOT pushed" "" \
+              "Rename \`$PENDING_PATH\` to \`backend/migrations/${SLOT}_${NAME}.sql\` yourself, replace the placeholder inside it, and commit. Do not take another slot. [Run]($RUN_URL)" > "$COMMENT_FILE"
+          fi
+          gh api "repos/$REPO/issues/$PR/comments" -F "body=@$COMMENT_FILE" --jq .html_url
+
+  apply:
+    name: apply (db-write)
+    needs: plan
+    if: needs.plan.outputs.mode == 'apply' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: db-write
+    concurrency:
+      group: ev-db-write
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      PR: ${{ needs.plan.outputs.pr }}
+      APPLY_PATH: ${{ inputs.path }}
+      APPLY_SHA256: ${{ inputs.sha256 }}
+      PRIVATE: ${{ needs.plan.outputs.private }}
+      REHEARSAL_URL: ${{ needs.plan.outputs.rehearsal_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: R2 again, after approval
+        run: |
+          set -euo pipefail
+          actual=$(sha256sum "$APPLY_PATH" | cut -d' ' -f1)
+          if [ "$actual" != "$APPLY_SHA256" ]; then
+            echo "::error::$APPLY_PATH has sha256 $actual, not $APPLY_SHA256. Nothing was run."; exit 1
+          fi
+          echo "sha256 $actual"
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: backend/.node-version
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        working-directory: backend
+        run: npm ci
+
+      - name: Dry run again, then apply
+        id: run
+        working-directory: backend
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL_WRITE }}
+        run: |
+          set -uo pipefail
+          rel="${APPLY_PATH#backend/}"
+          node scripts/dry-run-migration.mjs "$rel" > "$RUNNER_TEMP/dry.txt" 2>&1
+          dry=$?
+          echo "dry=$dry" >> "$GITHUB_OUTPUT"
+          apply=""
+          if [ "$dry" = "0" ]; then
+            node scripts/apply-migration-file.mjs "$rel" > "$RUNNER_TEMP/apply.txt" 2>&1
+            apply=$?
+          fi
+          echo "apply=$apply" >> "$GITHUB_OUTPUT"
+          if [ "$PRIVATE" = "1" ]; then
+            echo "R4: this migration names member data; its output is not printed here. Dry run exit $dry, apply exit ${apply:-not run}."
+          else
+            cat "$RUNNER_TEMP/dry.txt"; [ -f "$RUNNER_TEMP/apply.txt" ] && cat "$RUNNER_TEMP/apply.txt"
+          fi
+          exit 0
+
+      - name: Post the result on the PR
+        working-directory: backend
+        env:
+          DRY_STATUS: ${{ steps.run.outputs.dry }}
+          APPLY_STATUS: ${{ steps.run.outputs.apply }}
+          DRY_RAW: ${{ runner.temp }}/dry.txt
+          APPLY_RAW: ${{ runner.temp }}/apply.txt
+          COMMENT_FILE: ${{ runner.temp }}/apply.md
+        run: |
+          set -euo pipefail
+          node scripts/db-migration-gate.mjs render-apply
+          gh api "repos/$REPO/issues/$PR/comments" -F "body=@$COMMENT_FILE" --jq .html_url
+          [ "$DRY_STATUS" = "0" ] && [ "$APPLY_STATUS" = "0" ] || { echo "::error::not applied"; exit 1; }
+
+  cleanup:
+    name: remove the label
+    needs: [plan, rehearse, slot]
+    if: always() && github.event_name == 'pull_request' && needs.plan.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+      LABEL: ${{ github.event.label.name }}
+    steps:
+      - run: gh api -X DELETE "repos/$REPO/issues/$PR/labels/${LABEL/:/%3A}" --silent || true
