@@ -48,11 +48,11 @@
  * 🔴 POSITIVE CONTROL — THE PROJECT'S RULE FOR ANY DETECTOR THAT REPORTS "NOTHING FOUND",
  * AND THERE IS NO STANDING EXAMPLE TO LEAN ON. Unlike check-rls-coverage, which always has
  * spatial_ref_sys sitting there, a healthy database contains zero orphans — so the control
- * has to be MANUFACTURED. Inside a transaction this script takes a real seated office that
- * HAS a chamber and whose district matches its government, sets `chamber_id = NULL`, and
- * re-runs the detector. If the planted orphan does not appear, the detector is blind and
- * the check ERRORS (exit 2) rather than passing. The transaction is ALWAYS rolled back;
- * this script cannot write.
+ * has to be MANUFACTURED. This script takes a real seated office that HAS a chamber and
+ * whose district matches its government, re-runs the detector with that office's
+ * `chamber_id` read as NULL (a query parameter, see DETECT_SQL), and checks it is reported.
+ * If the planted orphan does not appear, the detector is blind and the check ERRORS (exit 2)
+ * rather than passing. Nothing is written: CI's login (`ev_ci_read`) cannot write.
  *
  * Live-DB check, so like check-rls-coverage and check-spatial-ref-baseline it runs on the
  * daily SCHEDULE, not on push/PR: a commit here applies no migration, so a per-push run
@@ -71,7 +71,16 @@ import { Pool } from 'pg';
 
 const VERBOSE = process.argv.includes('--verbose');
 
-/** The detector. `seated` decides fail vs latent; everything else is identical. */
+/**
+ * The detector. `seated` decides fail vs latent; everything else is identical.
+ *
+ * 🔴 `$1` IS THE POSITIVE CONTROL, AND IT WRITES NOTHING. CI connects as `ev_ci_read`, a login
+ * that cannot UPDATE (design: docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md,
+ * phase 0). So the control no longer nulls a real office's chamber inside a rolled-back
+ * transaction: it nulls it IN THE QUERY, by reading `essentials.offices` through a subquery that
+ * reports office `$1` as chamber-less. The real run passes NULL, which matches no office, so the
+ * two runs are the same SQL text and differ only in that one parameter.
+ */
 const DETECT_SQL = `
   SELECT o.id            AS office_id,
          o.title,
@@ -80,7 +89,9 @@ const DETECT_SQL = `
          d.label         AS district_label,
          d.district_type,
          p.full_name     AS holder
-    FROM essentials.offices o
+    FROM (SELECT id, title, district_id,
+                 CASE WHEN id = $1::uuid THEN NULL ELSE chamber_id END AS chamber_id
+            FROM essentials.offices) o
     JOIN essentials.districts d   ON d.id = o.district_id
     JOIN essentials.governments g ON g.geo_id = d.geo_id
                                  AND g.mtfcc IS NOT DISTINCT FROM d.mtfcc
@@ -130,11 +141,9 @@ const pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejec
   let controlSaw = false;
 
   try {
-    // Everything happens inside one transaction that is ALWAYS rolled back, because the
-    // positive control has to write in order to exist.
-    await client.query('BEGIN');
-
-    offenders = (await client.query(DETECT_SQL)).rows;
+    // Nothing here writes: the control is a query parameter (see DETECT_SQL), so a read-only
+    // login can run the whole check.
+    offenders = (await client.query(DETECT_SQL, [null])).rows;
     latent = (await client.query(LATENT_SQL)).rows;
 
     // ── Positive control: manufacture an orphan and prove the detector sees it.
@@ -145,18 +154,14 @@ const pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejec
         'whose district matches a government row. That combination is the normal case, so its absence\n' +
         'means the join itself is wrong. Refusing to report a result.',
       );
-      await client.query('ROLLBACK');
       client.release();
       await pool.end();
       process.exit(2);
     }
     control = pick;
-    await client.query('UPDATE essentials.offices SET chamber_id = NULL WHERE id = $1', [pick.id]);
-    const after = (await client.query(DETECT_SQL)).rows;
+    const after = (await client.query(DETECT_SQL, [pick.id])).rows;
     controlSaw = after.some((r) => r.office_id === pick.id);
   } finally {
-    // Unconditional: the control must never survive, on any path.
-    try { await client.query('ROLLBACK'); } catch { /* connection already gone */ }
     client.release();
   }
 
@@ -165,7 +170,7 @@ const pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejec
       'FAIL (blind detector): a chamber was removed from a real seated office\n' +
       `  ${control.title} — ${control.government}\n` +
       'and the detector did not report it. An empty result therefore says nothing about the database.\n' +
-      'Fix the query before trusting a green run. (The change was rolled back; prod is unchanged.)',
+      'Fix the query before trusting a green run. (The control is a query parameter; nothing was written.)',
     );
     await pool.end();
     process.exit(2);
@@ -179,7 +184,7 @@ const pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejec
   if (offenders.length === 0) {
     console.log(
       `Chamber-less orphans OK — 0 seated office is hidden from its own government; ${latentNote}.\n` +
-      `  (control passed: planting one made the detector report it, then rolled back.)`,
+      `  (control passed: reading one seated office as chamber-less made the detector report it.)`,
     );
     if (VERBOSE && latentTotal > 0) {
       for (const r of latent) console.log(`    ${String(r.offices).padStart(4)}  ${r.government}`);
