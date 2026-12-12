@@ -1,0 +1,317 @@
+"""The two bill readers (stance-skills project 2, spec 2026-12-12 §7): a flagged bill the rulings do not settle is read
+by two separate Opus agents instead of stopping the run for Chris (stop 1). They must agree; a split goes on his list
+(waiting.py, kind bill-split) and the bill stays flagged, so its people stay out of the record script.
+
+usage: python3 -I scripts/stage5/bill_readers.py prompts   --profile <json> --table <bill-table-xx.json> --out <dir>
+                                                           [--store <dir>] [--state xx] [--worktree <dir>]
+       python3 -I scripts/stage5/bill_readers.py settle    --profile <json> --table <bill-table-xx.json> --dir <dir>
+                                                           --research <dir> [--store <dir>] [--state xx]
+       python3 -I scripts/stage5/bill_readers.py calibrate --truth <tsv> --dir <dir>
+
+prompts    for every bill still flagged in the table, writes <out>/<bill>/reader-1.md and reader-2.md from
+           templates/stage5-bill-reader-prompt.md, and <out>/jobs.tsv (also printed on stdout) for wave.py: two
+           separate jobs per bill, model opus, tool Write only (a reader can open nothing but its prompt). Run it after
+           card A step A5 has settled the flags the rulings in coder-rulings.md settle (`bill_table.py settle`), so
+           what is still flagged is what the rulings do not settle. Run the wave with `--add-dir <out>`.
+           Each prompt holds the ladder (<stage5>/coder-config.json), the coder sheet's {all} sections and the unit's
+           own ({state:xx}, or {federal} for us), the bill's id, title and flag, and its operative text (or the saved
+           summary, said as such). Blindness: it never holds a person, the other reader's answer, or the table
+           author's guess. People: every id and name in <stage5>/roster.tsv and <stage5>/batches/*-roster.tsv, and
+           every name or id in the bill's own record (votes, sponsors), is replaced by "[a person]"; surnames too, in
+           the rulings and the flag. The author's guess: `why`, `rung` and `deciding_words` are never put in; in the
+           flag, a sentence with "best answer" or "recommend" is dropped and a rung number is replaced by "?". The
+           prompt is then checked: an id, a full name or the row's `why` still in it is exit 2, and nothing is
+           written. No roster: exit 2 (the scrub would be blind). A bill with no instrument file: exit 2. A prompt
+           over 400,000 bytes (the wave passes it on the command line) is skipped with a warning: that bill stays
+           flagged, and `settle` reports it.
+settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill still flagged:
+             {"bill": str, "answer": "rung 1".."rung <rungs>"|"no-rung"|"cannot-read", "quote": str, "rulings": [id]}
+           agree       `bill_table.py settle <bill> --answer "readers agree: <answer>" --by readers --quotes <dir>/<bill>`,
+                       with `--rung <n|none> --deciding-words "<a reader's quote>"` when the agreed rung differs from
+                       the row's (reader 1's quote, then reader 2's, when check refuses the first).
+           both cannot-read  settled with no rung, as stop 1 answered unreadable bills (Hawaii 2026-11-21, "leave rung
+                       null"): a Yes on the bill seats no one.
+           disagree    `waiting.py add --kind bill-split --blocks none --bills <bill>`; the flag stays.
+           no verdict  a reader file missing or malformed (not JSON, another bill, an answer not in the list), or the
+                       agreed words not in the operative text: nothing settled, no list item; reported. One reader is
+                       never enough.
+           Refused (exit 2) unless the profile says "bill_readers_calibrated": true (set by the calibration run,
+           plan Task 12). Exit 0 when every flagged bill was settled or split, 1 when any had no verdict.
+calibrate  --truth is a TSV with the header `bill  chris_answer_value  chris_words`: Chris's past stop-1 answer on
+           each bill, as one of the reader values, with his words beside it. For each truth bill it reads both reader
+           files in --dir and prints:
+             examined                every truth bill (a bill with a missing or malformed reader file is examined
+                                     and counts as not agreed);
+             reader-reader agreement bills where both readers gave the same valid answer / examined;
+             reader-Chris agreement  bills the readers settled (both valid and equal) whose answer is Chris's / bills
+                                     the readers settled (blanks and splits are NOT in this denominator: they are in
+                                     the first rate's);
+           and every miss (a split, a no verdict, or a settled bill against Chris), with both readers' answers, Chris's
+           value and his words. Exit 0 only when examined >= 30 and both rates are >= 95%; 1 otherwise; 2 on a truth
+           file that does not read (wrong header, a value not in the list, a bill twice, empty words).
+"""
+import csv, glob, json, os, re, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
+from _args import opt
+import bill_table
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+USAGE = 'bill_readers.py prompts|settle|calibrate (see the file header)'
+TEMPLATE = 'stage5-bill-reader-prompt.md'
+MAX_PROMPT = 400_000
+PERSON = '[a person]'
+SUFFIX = {'jr', 'jr.', 'sr', 'sr.', 'ii', 'iii', 'iv', 'v'}
+MIN_EXAMINED, BAR = 30, 95
+
+
+def die(msg, code=2):
+    print(msg, file=sys.stderr); sys.exit(code)
+
+
+def answer_ok(a, rungs=5):
+    if a in ('no-rung', 'cannot-read'): return True
+    m = re.fullmatch(r'rung ([1-9]\d*)', a or '')
+    return bool(m) and 1 <= int(m.group(1)) <= rungs
+
+
+def read_answer(path, bill, rungs=5):
+    """(answer dict, None) or (None, why it is no verdict)."""
+    if not os.path.exists(path): return None, f'{os.path.basename(path)} missing'
+    try: d = json.load(open(path))
+    except (OSError, ValueError) as e: return None, f'{os.path.basename(path)} is not JSON ({e})'
+    if not isinstance(d, dict): return None, f'{os.path.basename(path)} is not an object'
+    if d.get('bill') != bill: return None, f'{os.path.basename(path)} is for {d.get("bill")!r}'
+    if not isinstance(d.get('answer'), str) or not answer_ok(d['answer'], rungs):
+        return None, f'{os.path.basename(path)} answer {d.get("answer")!r} is not rung 1..rung {rungs}, no-rung or cannot-read'
+    if not isinstance(d.get('quote', ''), str) or not isinstance(d.get('rulings', []), list):
+        return None, f'{os.path.basename(path)}: quote must be text and rulings a list'
+    return d, None
+
+
+def pair(folder, bill, rungs=5):
+    """([answer 1, answer 2] or None, the no-verdict reasons)."""
+    got = [read_answer(os.path.join(folder, f'reader-{n}.json'), bill, rungs) for n in (1, 2)]
+    bad = [why for _, why in got if why]
+    return (None if bad else [d for d, _ in got]), bad
+
+
+def unit_of(table_path):
+    st = opt('--state') or (re.match(r'bill-table-([a-z]{2})\.json$', os.path.basename(table_path)) or [None, None])[1]
+    if not st: die('the unit comes from --state xx or a table named bill-table-<xx>.json')
+    return st.lower()
+
+
+def load(prof_path, table_path):
+    from session_card import load_profile
+    prof = load_profile(os.path.abspath(prof_path))
+    table = json.load(open(table_path))
+    if table.get('topic_key') != prof['topic_key']: die(f'{table_path} is for {table.get("topic_key")!r}, the profile for {prof["topic_key"]!r}')
+    return prof, table
+
+
+# ---- prompts ----
+
+def people(S, inst):
+    """(ids, full names) the prompt must not hold: the rosters, and every name or id in the bill's own record."""
+    ids, names = set(), set()
+    rosters = [f for f in [os.path.join(S, 'roster.tsv')] + sorted(glob.glob(os.path.join(S, 'batches', '*-roster.tsv'))) if os.path.exists(f)]
+    for f in rosters:
+        for r in csv.DictReader(open(f), delimiter='\t'):
+            if (r.get('politician_id') or '').strip(): ids.add(r['politician_id'].strip())
+            if (r.get('full_name') or '').strip(): names.add(r['full_name'].strip())
+    def walk(x, key=''):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k not in ('operative_text', 'title'): walk(v, k)
+        elif isinstance(x, list):
+            for v in x: walk(v, key)
+        elif isinstance(x, str) and x.strip():
+            if key in ('politician_id', 'people_id', 'person_id'): ids.add(x.strip())
+            elif key in ('name', 'full_name', 'sponsor', 'member'): names.add(x.strip())
+    walk(inst)
+    return rosters, ids, names
+
+
+def scrubber(ids, names):
+    ids = sorted((i for i in ids if len(i) >= 3), key=len, reverse=True)
+    names = sorted((n for n in names if len(n) >= 3), key=len, reverse=True)
+    surnames = set()
+    for n in names:
+        parts = [p for p in re.split(r'[\s,]+', n) if p and p.lower() not in SUFFIX]
+        if len(parts) >= 2 and len(parts[-1]) >= 3: surnames.add(parts[-1])
+    full = [re.compile(r'(?<![\w-])' + re.escape(i) + r'(?![\w-])') for i in ids] + [re.compile(r'(?<!\w)' + re.escape(n) + r'(?!\w)', re.I) for n in names]
+    sur = [re.compile(r'(?<!\w)' + re.escape(s) + r"(?:'s)?(?!\w)") for s in sorted(surnames, key=len, reverse=True)]
+    def scrub(text, surnames_too=False):
+        for p in full + (sur if surnames_too else []): text = p.sub(PERSON, text)
+        return text
+    return scrub, full
+
+
+def redact_guess(flag):
+    """The flag is the author's question; drop the author's proposed answer from it."""
+    sents = re.split(r'(?<=[.?!])\s+', flag.strip())
+    sents = [s for s in sents if not re.search(r'best answer|recommend|proposed answer', s, re.I)]
+    text = ' '.join(sents)
+    text = re.sub(r'\b(rungs?)\s*(?:\d+|null|none)(?:\s*(?:or|and|to|/|,|-|–)\s*(?:\d+|null|none))*', r'\1 ?', text, flags=re.I)
+    return re.sub(r'\br(\d)\b', 'r?', text)
+
+
+def fill(T, vals):
+    slots = set(re.findall(r'\{\{([A-Z_]+)\}\}', T))
+    if slots - set(vals): die(f'{TEMPLATE}: slot(s) with no value: {", ".join(sorted(slots - set(vals)))}. Nothing written.')
+    if set(vals) - slots: die(f'{TEMPLATE}: the template lacks slot(s) {", ".join(sorted(set(vals) - slots))}. Nothing written.')
+    return re.sub(r'\{\{([A-Z_]+)\}\}', lambda m: vals[m.group(1)], T)   # one pass: a bill text holding "{{" is left as it is
+
+
+def prompts():
+    import stage5_prompts as sp
+    prof, table = load(opt('--profile', required=True, usage=USAGE), opt('--table', required=True, usage=USAGE))
+    out = os.path.abspath(opt('--out', required=True, usage=USAGE))
+    S, xx = prof['stage5'].rstrip('/'), unit_of(opt('--table'))
+    cfg = sp.config(prof)
+    store = opt('--store', bill_table.STORE); paths = bill_table.instrument_paths(store)
+    sheet = os.path.join(S, 'coder-rulings.md')
+    if not os.path.exists(sheet): die(f'{sheet} is missing: build it with `npm run rulings --prefix backend -- build --coder-sheet {S} --topic {prof["topic_key"]}`')
+    mine = '{federal}' if xx == 'us' else f'state:{xx}'
+    secs = [s for s in re.split(r'(?m)^(?=## )', open(sheet).read()) if s.startswith('## ') and ('{all}' in s.splitlines()[0] or mine in s.splitlines()[0])]
+    flagged = sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip())
+    gone = [b for b in flagged if b not in paths]
+    if gone: die(f'{len(gone)} flagged bill(s) have no instrument file in {store}, e.g. {gone[0]}. Nothing written.')
+    T = sp.template(sp.worktree(), TEMPLATE)
+    made, skipped, faults = {}, [], []
+    for b in flagged:
+        row, inst = table['bills'][b], json.load(open(paths[b]))
+        rosters, ids, names = people(S, inst)
+        if not rosters: die(f'no roster in {S} (roster.tsv): the prompt cannot be proved to hold no person. Nothing written.')
+        scrub, full = scrubber(ids, names)
+        summary = 'NO BILL TEXT READ' in str((inst.get('provenance') or {}).get('fetched_by') or '')
+        kind = ("The text below is the legislature's own SUMMARY of the bill, not the bill's text: no bill text was read."
+                if summary else "The text below is the bill's operative text, as stored.")
+        vals = {'TOPIC_KEY': prof['topic_key'], 'LADDER_TEXT': cfg['ladder_text'].strip(), 'RUNGS': str(cfg['rungs']),
+                'RULINGS': scrub('\n'.join(secs).strip(), True) or '(none)', 'BILL_ID': b,
+                'QUESTION': scrub(redact_guess(row['flag']), True) or '(no question text)', 'TEXT_KIND': kind,
+                'TITLE': scrub(str(inst.get('title') or '')).replace('\n', ' '), 'TEXT': scrub(inst.get('operative_text') or '')}
+        texts = {}
+        for n in (1, 2):
+            vals['OUT'] = os.path.join(out, b, f'reader-{n}.json')
+            texts[n] = fill(T, vals)
+        why = (row.get('why') or '').strip()
+        for n, text in texts.items():
+            left = [p.pattern for p in full if p.search(text)]
+            if left: faults.append(f'{b} reader-{n}: a person is still in the prompt ({len(left)} pattern(s))')
+            if len(why) >= 8 and why.lower() in text.lower(): faults.append(f'{b} reader-{n}: the table author\'s why is in the prompt')
+        if len(texts[1].encode()) > MAX_PROMPT: skipped.append(b); continue
+        made[b] = texts
+    if faults: die('blindness check failed:\n  ' + '\n  '.join(faults) + '\nNothing written.')
+    jobs = ['name\tprompt_file\tmodel\ttools']
+    for b, texts in made.items():
+        os.makedirs(os.path.join(out, b), exist_ok=True)
+        for n, text in texts.items():
+            f = os.path.join(out, b, f'reader-{n}.md'); open(f, 'w').write(text)
+            jobs.append(f'read-{b}-{n}\t{f}\topus\tWrite')
+    os.makedirs(out, exist_ok=True)
+    open(os.path.join(out, 'jobs.tsv'), 'w').write('\n'.join(jobs) + '\n')
+    print('\n'.join(jobs))
+    print(f'{len(made)} flagged bill(s), two readers each -> {out}/jobs.tsv; rulings sections {len(secs)}. '
+          f'Run: python3 -I scripts/stage5/wave.py {out}/jobs.tsv --out {out}/wave --add-dir {out}', file=sys.stderr)
+    for b in skipped: print(f'SKIPPED {b}: the prompt is over {MAX_PROMPT} bytes; it stays flagged for Chris', file=sys.stderr)
+
+
+# ---- settle ----
+
+def settle():
+    prof, table = load(opt('--profile', required=True, usage=USAGE), opt('--table', required=True, usage=USAGE))
+    if prof.get('bill_readers_calibrated') is not True:
+        die(f'{opt("--profile")}: "bill_readers_calibrated" is not true. The readers settle nothing until the calibration '
+            '(bill_readers.py calibrate on Chris\'s past answers) passes for this topic. Nothing written.')
+    tpath = os.path.abspath(opt('--table')); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
+    R = opt('--research', required=True, usage=USAGE); xx = unit_of(tpath)
+    store = opt('--store', bill_table.STORE)
+    import stage5_prompts as sp, waiting
+    rungs = sp.config(prof)['rungs']
+    rung_of = lambda a: None if a in ('no-rung', 'cannot-read') else int(a.split()[1])
+    settled, splits, none = [], [], []
+    for b in sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip()):
+        folder = os.path.join(D, b)
+        if not os.path.isdir(folder): none.append((b, 'no readers ran (no folder)')); continue
+        ans, bad = pair(folder, b, rungs)
+        if ans is None: none.append((b, '; '.join(bad))); continue
+        a1, a2 = ans[0]['answer'], ans[1]['answer']
+        if a1 != a2:
+            what = (f'The two bill readers disagree on {b}: reader 1 says {a1}, reader 2 says {a2}. Their quotes: {folder}. '
+                    'The bill stays flagged, so its people stay out of the record script and the write.')
+            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your reading>" --by "<Chris Andrews|Chris Cantrell>" '
+                   '[--rung <n|none> --deciding-words "<words of the bill>"]')
+            short = 'bill-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
+            try: iid, _ = waiting.add(R, 'bill-split', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
+            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
+            splits.append((b, a1, a2, iid)); continue
+        want, have = rung_of(a1), table['bills'][b].get('rung')
+        base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'readers agree: {a1}',
+                '--by', 'readers', '--quotes', folder, '--store', store, '--rungs', str(rungs)]
+        if want == have: tries = [base]
+        else:
+            qs = [] if a1 == 'cannot-read' else [q.strip() for q in (ans[0].get('quote'), ans[1].get('quote')) if (q or '').strip()]
+            qs = list(dict.fromkeys(qs)) + ([''] if want is None else [])
+            tries = [base + ['--rung', 'none' if want is None else str(want), '--deciding-words', q] for q in qs]
+        msgs = []
+        for cmd in tries:
+            p = subprocess.run(cmd, capture_output=True, text=True)
+            if p.returncode == 0: settled.append((b, a1, have, want)); break
+            msgs.append((p.stdout + p.stderr).strip().replace('\n', ' | '))
+        else: none.append((b, f'both say {a1}, but bill_table.py settle refused: ' + (' || '.join(msgs) or 'no quote to use')))
+    for b, a, have, want in settled:
+        print(f'settled {b} by readers: {a}' + ('' if have == want else f' (rung {have} -> {"none" if want is None else want})'))
+    for b, a1, a2, iid in splits: print(f'split {b}: reader 1 {a1}, reader 2 {a2} -> list item {iid} (still flagged)')
+    for b, why in none: print(f'NO VERDICT {b}: {why} (still flagged; nothing settled)')
+    print(f'{len(settled)} settled by readers, {len(splits)} split, {len(none)} no verdict')
+    sys.exit(1 if none else 0)
+
+
+# ---- calibrate ----
+
+def calibrate():
+    truth, D = opt('--truth', required=True, usage=USAGE), opt('--dir', required=True, usage=USAGE)
+    rows = list(csv.DictReader(open(truth), delimiter='\t'))
+    head = ['bill', 'chris_answer_value', 'chris_words']
+    if not rows or list(rows[0].keys())[:3] != head: die(f'{truth}: the header must be {" ".join(head)} (tab-separated), with one row per bill')
+    seen, bad = set(), []
+    for i, r in enumerate(rows, start=2):
+        b, v, w = (r.get('bill') or '').strip(), (r.get('chris_answer_value') or '').strip(), (r.get('chris_words') or '').strip()
+        if not b: bad.append(f'line {i}: no bill')
+        elif b in seen: bad.append(f'line {i}: {b} twice')
+        if not answer_ok(v): bad.append(f'line {i}: {v!r} is not rung 1..rung 5, no-rung or cannot-read')
+        if not w: bad.append(f'line {i}: no chris_words (his words go beside the mapping)')
+        seen.add(b)
+    if bad: die(f'{truth} does not read:\n  ' + '\n  '.join(bad))
+    n, agree, settled, right, misses = len(rows), 0, 0, 0, []
+    for r in rows:
+        b, v, w = r['bill'].strip(), r['chris_answer_value'].strip(), r['chris_words'].strip()
+        ans, why = pair(os.path.join(D, b), b)
+        if ans is None:
+            got = [read_answer(os.path.join(D, b, f'reader-{k}.json'), b)[0] for k in (1, 2)]
+            shown = [g['answer'] if g else '-' for g in got]
+            misses.append(f'miss {b}: NO VERDICT ({"; ".join(why)}); reader 1 {shown[0]}; reader 2 {shown[1]}; Chris {v} ("{w}")'); continue
+        a1, a2 = ans[0]['answer'], ans[1]['answer']
+        if a1 != a2: misses.append(f'miss {b}: readers split; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")'); continue
+        agree += 1; settled += 1
+        if a1 == v: right += 1
+        else: misses.append(f'miss {b}: settled against Chris; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")')
+    rate = lambda k, d: f'{k}/{d} = {100 * k / d:.1f}%' if d else f'{k}/0 = n/a'
+    ok = n >= MIN_EXAMINED and n and agree * 100 >= BAR * n and settled and right * 100 >= BAR * settled
+    print(f'examined {n} (every bill in the truth file; a bill with a missing or malformed reader file is examined and not agreed)')
+    print(f'reader-reader agreement: {rate(agree, n)} (denominator: every examined bill)')
+    print(f'reader-Chris agreement: {rate(right, settled)} (denominator: the {settled} bill(s) the readers settled, both valid and equal; splits and no verdicts are not in it)')
+    for m in misses: print(m)
+    print(f'{len(misses)} miss(es). ' + ('PASS: examined >= 30 and both rates >= 95%.' if ok else
+          f'NOT YET: needs examined >= {MIN_EXAMINED} and both rates >= {BAR}%. Stop 1 stays for this topic; file a step lesson on the reader prompt.'))
+    sys.exit(0 if ok else 1)
+
+
+def main():
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    {'prompts': prompts, 'settle': settle, 'calibrate': calibrate}.get(cmd, lambda: die('usage: ' + USAGE))()
+
+
+if __name__ == '__main__':
+    main()

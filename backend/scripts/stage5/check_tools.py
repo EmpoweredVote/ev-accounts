@@ -1266,6 +1266,200 @@ def bill_table_settle_closes_a_flag_and_check_refuses_an_answer_left_in_it(t):
     assert p.returncode == 0 and '0 flagged' in p.stdout and 'codes nobody' not in p.stdout, p.stdout
 
 
+# ---- the two bill readers (stance-skills project 2, spec 2026-12-12 §7) ----
+RD_PEOPLE = (('p-7f3a9c01', 'Ann Quillfeather'), ('p-2b8e4d77', 'Bob Marrowgate'))
+RD_TEXT = {'XX-HB-1-2025': 'A permit is no longer required to carry a handgun. Fees are waived for renewals.',
+           'XX-HB-2-2025': 'The waiting period is three days.', 'XX-HB-3-2025': 'Fees are set by rule.',
+           'XX-HB-4-2025': 'A report on widgets is due.', 'XX-HB-5-2025': 'Section 1 is amended as follows.',
+           'XX-HB-6-2025': 'A study is ordered.', 'XX-HB-7-2025': 'A study is ordered again.', 'XX-HB-8-2025': 'A tax on ammunition is repealed.'}
+RD_WHY = 'AUTHOR-GUESS-SENTINEL reads as a loosening'
+
+
+def readers_fixture(t, flagged=('XX-HB-1-2025', 'XX-HB-2-2025')):
+    """A topic 'tp' with a five-rung ladder, a coder sheet whose state notes name a person, a roster, a store whose
+    findings put both people on every bill, and bill-table-xx.json with `flagged` flagged (rung 3, the author's why)."""
+    S = store(t, {p: [(b, 'yea', 'none') for b in RD_TEXT] for p, _ in RD_PEOPLE}, RD_TEXT)
+    inst = f'{S}/instruments/state-xx/XX-HB-1-2025.json'; d = json.load(open(inst))
+    d['title'] = 'HB 1 (2025): Carry permits, by Ann Quillfeather'
+    d['votes'] = [{'members': [{'name': 'Bob Marrowgate', 'politician_id': 'p-2b8e4d77', 'vote': 'yea'}]}]; json.dump(d, open(inst, 'w'))
+    R = f'{t}/research'; S5 = f'{R}/stage5'; os.makedirs(S5)
+    P = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': R, 'stage5': S5, 'control_groups': []}, open(P, 'w'))
+    json.dump({'topic_key': 'tp', 'codebook': 'v1', 'ladder_text': 'Question: "How free is carry?"\n1. Ban.\n2. Strict.\n3. Middle.\n4. Loose.\n5. Free.\n'},
+              open(f'{S5}/coder-config.json', 'w'))
+    open(f'{S5}/coder-rulings.md', 'w').write('# rulings\n\n## General {all}\n\n- [g.fees] A fee waiver alone is direction only.\n\n'
+                                              '## Xland notes {state:xx}\n\n- Ann Quillfeather (p-7f3a9c01) voted twice; Quillfeather\'s second vote stands.\n\n'
+                                              '## Yland notes {state:yy}\n\n- YLAND-ONLY-NOTE\n')
+    open(f'{S5}/roster.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\tscope\n' + ''.join(f'{p}\t{n}\tstate\tXX\tsitting\n' for p, n in RD_PEOPLE))
+    T = f'{S5}/bill-table-xx.json'
+    json.dump({'topic_key': 'tp', 'bills': {b: {'rung': 3, 'deciding_words': RD_TEXT[b][:12], 'why': RD_WHY,
+                                                'flag': ('Ann Quillfeather says this is rung 4. Best answer: rung 4. Is it rung 4 or 3?' if b in flagged else '')}
+                                            for b in RD_TEXT}}, open(T, 'w'))
+    return P, S, S5, T, R
+
+
+def reader_answer(D, bill, n, answer, quote='', rulings=()):
+    os.makedirs(f'{D}/{bill}', exist_ok=True)
+    json.dump({'bill': bill, 'answer': answer, 'quote': quote, 'rulings': list(rulings)}, open(f'{D}/{bill}/reader-{n}.json', 'w'))
+
+
+@check
+def bill_table_settle_by_readers_records_quotes_and_history(t):
+    """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
+    rewrites keeps the old rung, words and why in the row's history. A plain settle still records `runner`. Chris
+    overturns a reader-settled bill (no flag left) with `--by "Chris Andrews"`; nobody else may settle an unflagged bill."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    D = f'{t}/readers'; reader_answer(D, 'XX-HB-1-2025', 1, 'rung 5', 'A permit is no longer required'); reader_answer(D, 'XX-HB-1-2025', 2, 'rung 5', 'no longer required')
+    st = lambda *a, ok=False: run('bill_table.py', 'settle', T, *a, '--store', S, ok=ok)
+    before = open(T).read()
+    for bad in (['XX-HB-1-2025', '--answer', 'readers agree: rung 5', '--by', 'readers'],                       # no --quotes
+                ['XX-HB-1-2025', '--answer', 'readers agree: rung 5', '--by', 'someone', '--quotes', f'{D}/XX-HB-1-2025'],
+                ['XX-HB-1-2025', '--answer', 'readers agree: rung 5', '--by', 'readers', '--quotes', f'{D}/nope']):
+        r = st(*bad); assert r.returncode == 2 and open(T).read() == before, (bad, r.returncode, r.stdout, r.stderr)
+    r = st('XX-HB-1-2025', '--answer', 'readers agree: rung 5', '--by', 'readers', '--quotes', f'{D}/XX-HB-1-2025',
+           '--rung', '5', '--deciding-words', 'A permit is no longer required', ok=True)
+    row = json.load(open(T))['bills']['XX-HB-1-2025']
+    assert (row['flag'], row['rung'], row['deciding_words'], row['settled_by'], row['quotes'], row['answered']) == (
+        '', 5, 'A permit is no longer required', 'readers', os.path.abspath(f'{D}/XX-HB-1-2025'), 'readers agree: rung 5'), row
+    assert row['question'].startswith('Ann Quillfeather says') and row['why'] != RD_WHY, row
+    h = row['history']; assert isinstance(h, list) and len(h) == 1 and (h[0]['rung'], h[0]['deciding_words'], h[0]['why']) == (3, RD_TEXT['XX-HB-1-2025'][:12], RD_WHY), h
+    st('XX-HB-2-2025', '--answer', 'Runner, stop 1: rung 3 stands.', ok=True)
+    row2 = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert row2['settled_by'] == 'runner' and 'history' not in row2 and 'quotes' not in row2 and row2['rung'] == 3, row2
+    assert st('XX-HB-1-2025', '--answer', 'again', ok=False).returncode == 2, 'a settled bill is not settled again by the runner'
+    r = st('XX-HB-1-2025', '--answer', 'Chris: rung 4, the fee waiver decides.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', 'Fees are waived', ok=True)
+    row = json.load(open(T))['bills']['XX-HB-1-2025']
+    assert (row['rung'], row['settled_by'], row['answered']) == (4, 'Chris Andrews', 'Chris: rung 4, the fee waiver decides.') and 'quotes' not in row, row
+    h = row['history']; assert len(h) == 2 and h[0]['why'] == RD_WHY and h[1]['rung'] == 5 and h[1]['settled_by'] == 'readers' and h[1]['answered'] == 'readers agree: rung 5', h
+    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
+
+
+@check
+def bill_table_settle_rung_refuses_words_not_in_the_text(t):
+    """`settle --rung` runs `check` on the rewritten row: deciding words not in the operative text, a rung out of range,
+    --rung over more than one bill or --deciding-words without --rung write nothing (exit 2)."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    D = f'{t}/readers'; reader_answer(D, 'XX-HB-1-2025', 1, 'rung 5', 'x')
+    before = open(T).read()
+    q = ['--by', 'readers', '--quotes', f'{D}/XX-HB-1-2025', '--store', S]
+    for bad in (['XX-HB-1-2025', '--answer', 'readers agree: rung 5', '--rung', '5', '--deciding-words', 'a permit is abolished'] + q,
+                ['XX-HB-1-2025', '--answer', 'readers agree: rung 9', '--rung', '9', '--deciding-words', 'A permit is no longer required'] + q,
+                ['XX-HB-1-2025', 'XX-HB-2-2025', '--answer', 'x', '--rung', '5', '--deciding-words', 'A permit is no longer required', '--store', S],
+                ['XX-HB-1-2025', '--answer', 'x', '--deciding-words', 'A permit is no longer required', '--store', S],
+                ['XX-HB-1-2025', '--answer', 'x', '--rung', 'five', '--deciding-words', 'A permit', '--store', S]):
+        r = run('bill_table.py', 'settle', T, *bad, ok=False)
+        assert r.returncode == 2 and open(T).read() == before, (bad, r.returncode, r.stdout, r.stderr)
+    r = run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'readers agree: rung 5', '--rung', '5', '--deciding-words', 'a permit is abolished', *q, ok=False)
+    assert 'not in the operative text' in r.stdout + r.stderr, r.stdout + r.stderr
+    r = run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'readers agree: no-rung', '--rung', 'none', '--deciding-words', '', *q)
+    row = json.load(open(T))['bills']['XX-HB-1-2025']
+    assert row['rung'] is None and row['deciding_words'] == '' and row['why'].strip() and row['history'][0]['why'] == RD_WHY, row
+
+
+@check
+def bill_readers_prompts_hold_no_people_and_no_guess(t):
+    """Spec §7 blindness: a reader's prompt holds the ladder, the coder sheet's {all} and own-state sections, the bill's
+    flag and its text, and never a person (id or name, from the roster), the other reader's answer, or the table
+    author's guess (why, proposed rung). Two Opus jobs per flagged bill, in a jobs.tsv wave.py takes; unflagged bills
+    get none."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    D = f'{t}/readers'; reader_answer(D, 'XX-HB-1-2025', 1, 'rung 2', 'OTHER-READER-SENTINEL')
+    # the tampers are present in the inputs, so their absence below is the scrub's doing
+    ins = open(f'{S5}/coder-rulings.md').read() + open(T).read() + open(f'{S}/instruments/state-xx/XX-HB-1-2025.json').read()
+    for want in ('Ann Quillfeather', 'p-7f3a9c01', 'Bob Marrowgate', 'p-2b8e4d77', RD_WHY, 'rung 4'): assert want in ins, want
+    p = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    for b in ('XX-HB-1-2025', 'XX-HB-2-2025'):
+        a, z = open(f'{D}/{b}/reader-1.md').read(), open(f'{D}/{b}/reader-2.md').read()
+        assert a.replace('reader-1.json', 'reader-2.json') == z, 'the two prompts differ only in the file each writes'
+        for text in (a, z):
+            for bad in ('Quillfeather', 'p-7f3a9c01', 'Marrowgate', 'p-2b8e4d77', RD_WHY, 'AUTHOR-GUESS', 'OTHER-READER-SENTINEL', 'rung 4', 'Best answer',
+                        'YLAND-ONLY-NOTE', '{{'):
+                assert bad not in text, (b, bad)
+            for want in ('How free is carry?', '5. Free.', '[g.fees] A fee waiver alone is direction only.', RD_TEXT[b], b, 'rung 1', 'no-rung', 'cannot-read',
+                         f'{D}/{b}/reader-'):
+                assert want in text, (b, want)
+    assert not os.path.exists(f'{D}/XX-HB-3-2025/reader-1.md'), 'an unflagged bill gets no reader'
+    assert json.load(open(f'{D}/XX-HB-1-2025/reader-1.json'))['quote'] == 'OTHER-READER-SENTINEL', 'prompts never touches an answer'
+    jobs = list(csv.DictReader(p.stdout.splitlines(), delimiter='\t'))
+    assert len(jobs) == 4 and {j['model'] for j in jobs} == {'opus'} and {j['tools'] for j in jobs} == {'Write'}, jobs
+    assert sorted(j['prompt_file'] for j in jobs) == sorted(f'{D}/{b}/reader-{n}.md' for b in ('XX-HB-1-2025', 'XX-HB-2-2025') for n in (1, 2)), jobs
+    assert open(f'{D}/jobs.tsv').read().strip() == p.stdout.strip()
+    w = run('wave.py', f'{D}/jobs.tsv', '--out', f'{t}/wave', '--print')
+    assert w.stdout.count('claude-opus-5-5') == 4, w.stdout
+    os.remove(f'{S5}/roster.tsv'); shutil.rmtree(D)
+    r = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, ok=False)
+    assert r.returncode == 2 and not os.path.exists(D), 'no roster: the scrub is blind, so nothing is written'
+
+
+@check
+def bill_readers_settle_agree_split_and_cannot_read(t):
+    """Agree: settled by readers (with --rung when the agreed rung differs). Both cannot-read: settled with no rung (as
+    stop 1 answered unreadable bills). Disagree: a bill-split item, the flag stays. A missing or malformed reader file,
+    or agreed words not in the text: no verdict, nothing settled, no item, exit 1. A topic whose profile does not say
+    the readers are calibrated settles nothing (exit 2)."""
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-4-2025', 'XX-HB-5-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025')
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    D = f'{t}/readers'
+    for n in (1, 2):
+        reader_answer(D, 'XX-HB-1-2025', n, 'rung 5', 'A permit is no longer required', ['g.fees'])
+        reader_answer(D, 'XX-HB-2-2025', n, 'rung 3', 'The waiting period is three days')
+        reader_answer(D, 'XX-HB-5-2025', n, 'cannot-read', '')
+        reader_answer(D, 'XX-HB-8-2025', n, 'rung 5', 'WORDS NOT IN THE BILL')
+    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report on widgets is due'); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report on widgets is due')
+    reader_answer(D, 'XX-HB-6-2025', 1, 'no-rung', 'A study is ordered')
+    reader_answer(D, 'XX-HB-7-2025', 1, 'no-rung', 'A study'); reader_answer(D, 'XX-HB-7-2025', 2, 'maybe', 'A study')
+    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
+    before = open(T).read(); p = go()
+    assert p.returncode == 2 and open(T).read() == before and not wl_lines(R), 'not calibrated for the topic: the readers settle nothing'
+    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
+    p = go(); assert p.returncode == 1, (p.returncode, p.stdout, p.stderr)
+    B = json.load(open(T))['bills']
+    assert (B['XX-HB-1-2025']['flag'], B['XX-HB-1-2025']['rung'], B['XX-HB-1-2025']['settled_by']) == ('', 5, 'readers') and B['XX-HB-1-2025']['history'][0]['rung'] == 3
+    assert B['XX-HB-1-2025']['answered'] == 'readers agree: rung 5' and B['XX-HB-1-2025']['quotes'] == os.path.abspath(f'{D}/XX-HB-1-2025')
+    assert (B['XX-HB-2-2025']['flag'], B['XX-HB-2-2025']['rung'], B['XX-HB-2-2025']['settled_by']) == ('', 3, 'readers') and 'history' not in B['XX-HB-2-2025']
+    assert (B['XX-HB-5-2025']['flag'], B['XX-HB-5-2025']['rung'], B['XX-HB-5-2025']['settled_by']) == ('', None, 'readers') and 'cannot-read' in B['XX-HB-5-2025']['answered']
+    for b in ('XX-HB-4-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025'): assert B[b]['flag'].strip() and B[b]['rung'] == 3, (b, B[b])
+    L = wl_lines(R); assert len(L) == 1, L
+    it = L[0]
+    assert (it['kind'], it['topic'], it['unit'], it['blocks'], it['bills'], it['people']) == ('bill-split', 'tp', 'xx', 'none', ['XX-HB-4-2025'], []), it
+    for bad in ('Quillfeather', 'p-7f3a9c01', 'Marrowgate', 'p-2b8e4d77'): assert bad not in json.dumps(it), bad
+    out = p.stdout + p.stderr
+    for b in ('XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025'): assert re.search(rf'no verdict[^\n]*{b}|{b}[^\n]*no verdict', out, re.I), (b, out)
+    p = go(); assert p.returncode == 1 and len(wl_lines(R)) == 1, 'run again: no second split item, settled bills skipped'
+    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
+
+
+@check
+def bill_readers_calibrate_needs_30_and_95(t):
+    """The readers are switched on only when, on 30 or more of Chris's past answers, they agree with each other on 95%
+    of the bills examined and with him on 95% of the bills they settled. Every miss is printed; a missing reader file
+    counts as examined and not agreed; a truth row with an unknown value stops the run (exit 2)."""
+    os.makedirs(t)
+    def case(name, n, split=(), against=(), missing=(), bad_truth=False):
+        D = f'{t}/{name}'; os.makedirs(D); rows = ['bill\tchris_answer_value\tchris_words']
+        for i in range(n):
+            b = f'XX-HB-{i + 1}-2025'; v = 'rung 3' if i % 2 else 'no-rung'
+            rows.append(f'{b}\t{"rung 9" if bad_truth and i == 0 else v}\tChris said {i}')
+            if i in missing: reader_answer(D, b, 1, v, 'q'); continue
+            a1 = ('rung 1' if v != 'rung 1' else 'rung 2') if i in against else v
+            reader_answer(D, b, 1, a1, 'q'); reader_answer(D, b, 2, 'cannot-read' if i in split else a1, 'q')
+        open(f'{D}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
+        return run('bill_readers.py', 'calibrate', '--truth', f'{D}/truth.tsv', '--dir', D, ok=False)
+    p = case('ok30', 30); assert p.returncode == 0 and re.search(r'examined 30\b', p.stdout), p.stdout
+    assert re.search(r'reader.reader[^\n]*30/30', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout) and 'denominator' in p.stdout, p.stdout
+    p = case('few', 29); assert p.returncode == 1 and re.search(r'examined 29\b', p.stdout), p.stdout
+    p = case('split', 30, split=(3, 4)); assert p.returncode == 1 and re.search(r'reader.reader[^\n]*28/30', p.stdout), p.stdout
+    assert re.search(r'reader.Chris[^\n]*28/28', p.stdout), 'the Chris rate is over the bills the readers settled, never over the splits'
+    for b in ('XX-HB-4-2025', 'XX-HB-5-2025'): assert re.search(rf'miss[^\n]*{b}[^\n]*cannot-read', p.stdout), (b, p.stdout)
+    p = case('against', 30, against=(6, 7)); assert p.returncode == 1 and re.search(r'reader.Chris[^\n]*28/30', p.stdout), p.stdout
+    assert re.search(r'miss[^\n]*XX-HB-7-2025[^\n]*rung 1[^\n]*rung 1[^\n]*no-rung', p.stdout), p.stdout
+    p = case('edge', 40, against=(6, 7)); assert p.returncode == 0 and re.search(r'reader.Chris[^\n]*38/40 = 95', p.stdout), p.stdout
+    p = case('missing', 31, missing=(5,)); assert p.returncode == 0 and re.search(r'examined 31\b', p.stdout) and re.search(r'reader.reader[^\n]*30/31', p.stdout), p.stdout
+    assert re.search(r'miss[^\n]*XX-HB-6-2025[^\n]*no verdict', p.stdout, re.I), p.stdout
+    p = case('missing2', 30, missing=(5, 6)); assert p.returncode == 1, p.stdout
+    p = case('bad', 30, bad_truth=True); assert p.returncode == 2, p.stdout + p.stderr
+
+
 @check
 def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
     """Maine 2026-11-20 (runner: "Both, with the flag"): a Yea to accept a Majority Ought Not to Pass report is a vote
