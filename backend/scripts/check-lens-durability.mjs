@@ -98,7 +98,8 @@
  * healthy, will not work until those rows are acked. Ack first, then selftest.
  *
  * RUN:
- *   npm run check:lens-durability                 # the nightly
+ *   npm run check:lens-durability -- --counts-only  # the nightly (CI): five numbers, no ids
+ *   npm run check:lens-durability                 # full report + parity with the counts function
  *   npm run check:lens-durability:selftest        # plant removals, watch it go red, ROLLBACK
  *   npm run check:lens-durability:ack -- <history-id>... --note "why"
  *   node scripts/check-lens-durability.mjs --allow-skip    # local, no DATABASE_URL
@@ -113,6 +114,19 @@ const argv = process.argv.slice(2);
 const ALLOW_SKIP = argv.includes('--allow-skip');
 const SELFTEST = argv.includes('--selftest');
 const ACK = argv.includes('--ack');
+/*
+ * 🔴 --counts-only IS WHAT CI RUNS, BECAUSE THIS REPO IS PUBLIC. The full report prints owner ids,
+ * lens keys and history ids, and a public workflow log is readable by anyone. CI also connects as
+ * `ev_ci_read`, which cannot read the lens tables or `public.users` at all (design:
+ * docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md, phase 0). So CI asks
+ * `inform.ci_lens_durability_counts()` (SECURITY DEFINER, counts only) and prints five numbers. A red
+ * count is acted on by re-running WITHOUT the flag on a machine with the full login.
+ *
+ * ⚠ THE FUNCTION RE-STATES BOTH CONDITIONS IN SQL, so there are two copies of the judgement. The full
+ * run keeps them honest: it calls the function too and FAILS if any of its five numbers differs from
+ * what findMultiDeleteOwners / findOrphanHardDeletes computed from the same window.
+ */
+const COUNTS_ONLY = argv.includes('--counts-only');
 
 /**
  * How far back an UNACKNOWLEDGED removal keeps this red.
@@ -422,6 +436,92 @@ function report(found) {
   }
 }
 
+/* ---------------------------------------------------------------- --counts-only ---- */
+
+const COUNTS_SQL = 'SELECT * FROM inform.ci_lens_durability_counts($1::int, $2::uuid)';
+
+/** The five numbers, or null when the function is not there yet (42883 = undefined function). */
+async function readCounts(client) {
+  try {
+    const { rows } = await client.query(COUNTS_SQL, [ALERT_WINDOW_DAYS, CI_OWNER_ID]);
+    return rows[0];
+  } catch (err) {
+    if (err.code === '42883') return null;
+    throw err;
+  }
+}
+
+/** What the full run computed, in the function's shape, for the parity check. */
+function countsOf(found) {
+  return {
+    removal_events: found.rows.length,
+    unacked: found.unacked.length,
+    ci_rows: found.ciRows.length,
+    multi_owner_groups: found.multi.length,
+    orphan_hard_deletes: found.orphans.length,
+  };
+}
+
+/**
+ * Selftest only: record whether the counts function agrees with the finders at one stage. Run
+ * inside the selftest's transaction, the SECURITY DEFINER function sees the planted rows too, so
+ * this is the function's own positive control: it must count them exactly as the finders do.
+ */
+async function parityAt(client, stage, found, out) {
+  const c = await readCounts(client);
+  if (!c) return;
+  const mine = countsOf(found);
+  const diffs = Object.keys(mine).filter((k) => Number(c[k]) !== mine[k]).map((k) => k + ' fn=' + c[k] + ' finders=' + mine[k]);
+  out.push({ stage, ok: diffs.length === 0, diffs, fnRed: c.multi_owner_groups > 0 || c.orphan_hard_deletes > 0 });
+}
+
+/** Five-number report for a public log. Returns the exit code. */
+async function countsOnly(client) {
+  const c = await readCounts(client);
+  if (!c) {
+    console.error('🔴 lens durability FAILED — inform.ci_lens_durability_counts() does not exist. NOTHING WAS MEASURED.');
+    return 1;
+  }
+  console.log(
+    'lens durability (counts only) — ' + c.removal_events + ' removal event(s) in the last ' + ALERT_WINDOW_DAYS +
+      ' days, ' + c.unacked + ' unacknowledged, ' + c.ci_rows + ' from the CI account',
+  );
+  const red = c.multi_owner_groups > 0 || c.orphan_hard_deletes > 0;
+  console.log((c.multi_owner_groups ? '🔴 ' : '✅ ') + c.multi_owner_groups + ' owner(s) lost more than one lens in the window');
+  console.log((c.orphan_hard_deletes ? '🔴 ' : '✅ ') + c.orphan_hard_deletes + ' hard delete(s) under a live account');
+  if (red) {
+    console.error('\n🔴 lens durability FAILED. This log is public, so it carries counts only.');
+    console.error('   Re-run on a machine with the full login to see the owners and the ids to ack:');
+    console.error('     npm run check:lens-durability --prefix backend');
+    console.error('   Backups are daily with 7-day retention and PITR is off. Act today.');
+    return 1;
+  }
+  console.log('\nlens durability OK');
+  return 0;
+}
+
+/**
+ * Full run only. 🔴 A MISMATCH IS A FAILURE, NOT A WARNING: CI trusts the function alone, so a
+ * function that drifted from the finders would turn CI blind without a word.
+ */
+async function parity(client, found) {
+  const c = await readCounts(client);
+  if (!c) {
+    console.log('⚠ parity not checked: inform.ci_lens_durability_counts() does not exist yet.');
+    return true;
+  }
+  const mine = countsOf(found);
+  const diffs = Object.keys(mine).filter((k) => Number(c[k]) !== mine[k]);
+  if (diffs.length) {
+    console.error('\n🔴 PARITY FAILED: the counts function and the finders disagree, so CI (which reads only the function) is not');
+    console.error('   asking the question this script asks. Fix the function before trusting a green CI run:');
+    for (const k of diffs) console.error('     ' + k + ': function ' + c[k] + ', finders ' + mine[k]);
+    return false;
+  }
+  console.log('✅ parity: the counts function agrees with the finders on all five numbers');
+  return true;
+}
+
 /* ----------------------------------------------------------------------- --ack ---- */
 
 /**
@@ -593,6 +693,7 @@ async function selftest(pool) {
   const client = await pool.connect();
   const results = [];
   const plantedIds = [];
+  const parityResults = [];
   try {
     // ── 1. The baseline must be GREEN. ──────────────────────────────────────
     // A tamper proves nothing against an already-red baseline: the check would
@@ -634,6 +735,7 @@ async function selftest(pool) {
     plantedIds.push(...soft.rows.map((r) => r.id));
 
     const afterSoft = await evaluate(client);
+    await parityAt(client, 'after two soft deletes', afterSoft, parityResults);
     const multiHit = afterSoft.multi.find((g) => g.ownerId === owner.id);
     results.push({
       condition: 'MULTI_DELETE',
@@ -652,6 +754,7 @@ async function selftest(pool) {
     plantedIds.push(hard.rows[0].id);
 
     const afterHard = await evaluate(client);
+    await parityAt(client, 'after the hard delete', afterHard, parityResults);
     results.push({
       condition: 'ORPHAN_HARD_DELETE',
       tamper: 'one hard_delete row under a live account, owner ' + shortId(owner.id),
@@ -684,6 +787,7 @@ async function selftest(pool) {
     await ackRows(client, ackedEarly);
 
     const afterPartial = await evaluate(client);
+    await parityAt(client, 'after a partial ack', afterPartial, parityResults);
     const partialHit = afterPartial.multi.find((g) => g.ownerId === owner.id);
     results.push({
       condition: 'MULTI_DELETE survives a PARTIAL ack',
@@ -712,6 +816,7 @@ async function selftest(pool) {
     }
     const afterAck = await evaluate(client);
     const ackWorked = !afterAck.red;
+    await parityAt(client, 'after the full ack', afterAck, parityResults);
 
     // ── 7. ROLLBACK, then PROVE it. ─────────────────────────────────────────
     await client.query('ROLLBACK');
@@ -753,13 +858,28 @@ async function selftest(pool) {
       ' planted history rows and 0 ack rows survived.');
     console.log('  inform.compass_user_lenses untouched: ' + lensesBefore + ' row(s) before and after.');
 
+    // The counts function CI reads. Absent (before the migration that creates it): said, not failed.
+    if (parityResults.length === 0) {
+      console.log('\n  ⚠ COUNTS FUNCTION: inform.ci_lens_durability_counts() does not exist; CI parity NOT tested.');
+    } else {
+      console.log('\n  COUNTS FUNCTION (what CI reads) against the finders, at each stage:');
+      for (const r of parityResults) {
+        console.log('  ' + (r.ok ? 'AGREES          ' : 'DISAGREES       ') + r.stage +
+          ' (function ' + (r.fnRed ? 'red' : 'green') + ')' + (r.ok ? '' : ': ' + r.diffs.join(', ')));
+      }
+    }
+    const parityBroken = parityResults.filter((r) => !r.ok);
+
     const blind = results.filter((r) => !r.red);
-    if (blind.length || !ackWorked) {
+    if (blind.length || !ackWorked || parityBroken.length) {
       console.error('\n🔴 FAIL: the check is not watching what it claims to watch.');
       if (blind.length) {
         console.error('   ' + blind.length + ' condition(s) stayed GREEN against planted removals.');
       }
       if (!ackWorked) console.error('   The ack path did not clear the finding.');
+      if (parityBroken.length) {
+        console.error('   The counts function CI reads disagreed with the finders at ' + parityBroken.length + ' stage(s).');
+      }
       return 1;
     }
     console.log('\nEvery condition went red against planted removals, green again once acked,');
@@ -797,15 +917,18 @@ async function main() {
     const client = await pool.connect();
     try {
       if (ACK) return await ack(client);
+      if (COUNTS_ONLY) return await countsOnly(client);
 
       const found = await evaluate(client);
       report(found);
+      const agreed = await parity(client, found);
       if (found.red) {
         console.error('\n🔴 lens durability FAILED. Somebody lost lenses and nobody has said they looked.');
         console.error('   Backups are daily with 7-day retention and PITR is off, so the `before`');
         console.error('   snapshots above and the backup are the whole recovery surface. Act today.');
         return 1;
       }
+      if (!agreed) return 1;
       console.log('\nlens durability OK');
       return 0;
     } finally {

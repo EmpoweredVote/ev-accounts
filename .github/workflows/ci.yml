@@ -652,7 +652,7 @@ jobs:
       - name: Check every added migration sits in a slot its author reserved
         run: npm run check:reservations -- --verbose
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
 
   reachability:
@@ -692,7 +692,7 @@ jobs:
       - name: Check every seeded officeholder is reachable by address
         run: npm run check:reachability
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # Rides this job for the same reasons as the step below it: same live DB, same non-PR
       # trigger, same `npm ci` already paid for (see the minutes budget at the top of this file).
@@ -713,7 +713,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm run check:body-completeness
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # Rides this job for the same reasons as the step above. A LOCAL geo_id with several labels
       # makes the member city-council resolver pick one at random (found 2026-12-04, 23 cases, each
@@ -723,7 +723,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm run check:council-labels
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # Rides this job for the same reasons as the step above. The member city-council resolver ranks every X
       # layer as a city ward map unless connect.council_layer_roles says otherwise (CA_0525). Four times a layer
@@ -735,7 +735,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm run check:council-layer-roles
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # Rides this job for the same three reasons as the step above: same live DB, same non-PR
       # trigger, same `npm ci` already paid for. `if: ${{ !cancelled() }}` so an earlier failure
@@ -756,7 +756,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm run check:incumbent-claims
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # Rides this job rather than taking a tenth one of its own: same live DB, same non-PR trigger,
       # same `npm ci` already paid for (see the minutes budget at the top of this file).
@@ -774,7 +774,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm run check:district-vintage
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # The other 97.9% of the routing surface. Where the check above gates 106 hand-picked local
       # upstreams one at a time, this diffs all 73,021 Census-sourced polygons wholesale against
@@ -796,7 +796,7 @@ jobs:
         if: ${{ !cancelled() && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
         run: npm run check:tiger-fidelity
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # The two seating invariants CC_0338 and CC_0341 depend on and do not check themselves.
       # CC_0338 ships NO post-verify gate, and its own header calls its DROP load-bearing: a
@@ -816,7 +816,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm run check:seating
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # 🔴 THE RECONCILER SHIPPED RUNNING NOWHERE. It was built, tested and controlled while
       # nothing invoked it, so incumbency drift would have accumulated silently again — the one
@@ -832,7 +832,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm run check:incumbency
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # Rides this job because it shares the trigger, not the database: it needs no
       # secrets, it just asks the live proxy whether its upstream is answering.
@@ -921,7 +921,7 @@ jobs:
       - name: Check the persisted child→county mapping is not stale
         run: npm run check:child-county
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   stance-sources:
     name: stance sourcing
@@ -983,7 +983,7 @@ jobs:
       - name: Check stance sourcing — no Ballotpedia-only rows, no known-fabricated citations
         run: npm run check:stance-sources
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   coverage-honesty:
     name: coverage honesty
@@ -1028,7 +1028,7 @@ jobs:
       - name: Check coverage honesty — no purple chip without rows behind it
         run: npm run check:coverage-honesty
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
 
   duplicate-people:
@@ -1064,7 +1064,7 @@ jobs:
       - name: Check duplicate people — no new unreviewed pair of active rows
         run: npm run check:duplicate-people
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   cal-access-attribution:
     name: cal-access attribution
@@ -1106,7 +1106,7 @@ jobs:
       - name: No new published CAL-ACCESS attribution without a trail
         run: npm run check:cal-access-attribution
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   instrument-topics:
     name: instrument-topic self-test
@@ -1157,7 +1157,7 @@ jobs:
       - name: Self-test the instrument-topic scorer against known bills
         run: npm run check:instrument-topics
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   answer-seasons:
     name: answer-season consumers
@@ -1231,7 +1231,7 @@ jobs:
       - name: Check every answer-table consumer names a season
         run: npm run check:answer-seasons
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   readrank-question-unit:
     name: read & rank question unit
@@ -1287,7 +1287,7 @@ jobs:
       - name: Check no race/topic serves quotes for more than one question
         run: npm run check:readrank-question-unit
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
       # 💰 A STEP IN AN EXISTING SCHEDULE-ONLY JOB, NOT A TENTH JOB. This file is
       # already ~800 minutes a month over the allowance and says to know the numbers
@@ -1303,7 +1303,7 @@ jobs:
       - name: Check curated lenses still hold topics this season asks
         run: npm run check:lens-freshness
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   season-corpus-floor:
     name: season corpus floor
@@ -1366,7 +1366,7 @@ jobs:
       - name: Check no season has lost answers
         run: npm run check:season-floor -- --verbose
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   spatial-ref-baseline:
     name: spatial_ref_sys baseline
@@ -1409,7 +1409,7 @@ jobs:
       - name: Check public.spatial_ref_sys has not been tampered with
         run: npm run check:spatial-ref
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   lens-durability:
     name: lens durability
@@ -1458,10 +1458,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # --counts-only: this repo is public, so the log may carry counts but never an owner id or a
+      # lens key. CI's login (ev_ci_read) cannot read the lens tables; it calls
+      # inform.ci_lens_durability_counts(), which returns counts only. A red run says to re-run the
+      # check locally, where the full report names the owners and the ids to ack.
       - name: Check no user's custom lenses have gone missing
-        run: npm run check:lens-durability
+        run: npm run check:lens-durability -- --counts-only
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   headshot-faces:
     name: headshot faces
@@ -1566,7 +1570,7 @@ jobs:
       - name: Check published headshots still contain a face, and still resolve
         shell: bash
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
         run: |
           set -uo pipefail
           if [ -z "${DATABASE_URL:-}" ]; then
@@ -1674,7 +1678,7 @@ jobs:
       - name: Check every published headshot is reachable by the face gate
         run: npm run check:headshot-column:verbose
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   chamberless-orphans:
     name: chamber-less orphans
@@ -1723,7 +1727,7 @@ jobs:
       - name: Check no seated office is hidden from its own government
         run: npm run check:chamberless-orphans:verbose
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   rls-coverage:
     name: rls coverage
@@ -1767,7 +1771,7 @@ jobs:
       - name: Check no anon-readable table has RLS off
         run: npm run check:rls-coverage
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   entity-types:
     name: entity_type whitelist drift
@@ -1815,7 +1819,46 @@ jobs:
       - name: Check the API whitelist still mirrors the CHECK constraint
         run: npm run check:entity-types
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
+
+  ci-login-readonly:
+    name: CI database login is read-only
+    runs-on: ubuntu-latest
+    # 🔴 THE SECRET EVERY LIVE CHECK ABOVE READS MUST BE HARMLESS IN THE WRONG HANDS. This repo is public,
+    # and a repository secret is readable by any workflow run from any branch — including a workflow the
+    # branch itself rewrote. So `DATABASE_URL_CI_READ` is the read-only login `ev_ci_read`: no write
+    # privilege anywhere, no owner-rights function that writes, nothing readable outside the schemas the
+    # checks need, nothing in `app_auth` or the member-data tables. Until 2026-12 the secret was `ev_api`,
+    # which writes eight schemas (design: docs/superpowers/specs/2026-12-10-db-approval-workflow-design.md,
+    # phase 0). This job is what goes red if the secret is ever pointed back at a login like that. It also
+    # watches the database refuse one INSERT and one member-data read, with 42501.
+    #
+    # 💰 SCHEDULE ONLY — NOT ON PUSH/PR. ~30 billed minutes a month (one nightly run at the one-minute
+    # minimum). What it measures changes when someone edits the secret or a grant — on the CALENDAR, not
+    # on our commits. Same reasoning as `entity-types` and `rls coverage`.
+    #
+    # Skips itself GREEN when DATABASE_URL is absent (forks / manual runs with no secret).
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          # Read the pin rather than repeating it (see the note on the other jobs).
+          node-version-file: backend/.node-version
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check CI's database login cannot write and cannot read member data
+        run: npm run check:ci-login-readonly
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   stance-audit:
     name: stance-read audit guard
@@ -1859,7 +1902,7 @@ jobs:
       - name: Check the stance-read audit is on and no new role can read stances
         run: npm run check:stance-audit
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   ocd-suffixes:
     name: state-leg OCD-ID suffixes
@@ -1911,7 +1954,7 @@ jobs:
       - name: Check no state-legislative OCD-ID drops a geo_id letter
         run: npm run check:ocd-suffixes
         env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
   # ──────────────────────────────────────── THE REQUIRED CHECK ────────────────────────────────────────
   # 🔴 REQUIRE THIS NAME (`ci ok`) IN BRANCH PROTECTION, NEVER THE INDIVIDUAL JOB NAMES.

@@ -57,14 +57,16 @@
  *
  * 🔴 POSITIVE CONTROL, MANUFACTURED — the project's rule for any detector whose healthy
  * answer is "nothing found". A clean database holds zero offenders, so there is no
- * standing example to lean on the way check-rls-coverage leans on spatial_ref_sys. Inside
- * a transaction that is ALWAYS rolled back, this script plants ONE OF EACH KIND on two
- * different real politicians — one NULL column, one off-CDN column — and re-runs the
- * detector. BOTH must come back, each under its own reason. One plant would not do: the
+ * standing example to lean on the way check-rls-coverage leans on spatial_ref_sys. This
+ * script plants ONE OF EACH KIND on two different real politicians — one NULL column, one
+ * off-CDN column — and re-runs the detector. The plants live in the QUERY, not the table:
+ * DETECT_SQL reads `essentials.politicians` through a subquery that reports politician `$3`
+ * with a NULL `photo_custom_url` and politician `$4` with `$5`. The real run passes NULL for
+ * both ids, which match nobody, so both runs are the same SQL text. BOTH must come back, each under its own reason. One plant would not do: the
  * two halves of condition 3 are separate SQL, and a typo in either could leave that half
  * matching nothing while the other half kept the check looking alive. If a plant is not
  * seen the check ERRORS (exit 2) rather than passing, because an empty result would then
- * be saying nothing. This script cannot write: the rollback is unconditional.
+ * be saying nothing. This script writes nothing: CI's login (`ev_ci_read`) cannot write.
  *
  * 🔴 `OURS` BELOW IS A COPY OF check-headshot-faces.py's CONSTANT OF THE SAME NAME, and
  * the two must stay in step — this check is only meaningful if it tests the same scope the
@@ -122,7 +124,11 @@ const DETECT_SQL = `
            WHERE pi.politician_id = p.id
            ORDER BY (pi.type = 'default') DESC, pi.id
            LIMIT 1) AS image_url
-    FROM essentials.politicians p
+    FROM (SELECT id, full_name, is_active, photo_origin_url,
+                 CASE WHEN id = $3::uuid THEN NULL
+                      WHEN id = $4::uuid THEN $5::text
+                      ELSE photo_custom_url END AS photo_custom_url
+            FROM essentials.politicians) p
    WHERE p.is_active = $1
      AND EXISTS (SELECT 1 FROM essentials.politician_images pi WHERE pi.politician_id = p.id)
      AND (NULLIF(p.photo_custom_url, '') IS NULL
@@ -152,8 +158,8 @@ const CONTROL_PICK_SQL = `
 
 /**
  * A value that is unmistakably not ours, for the OFF_CDN plant. `.invalid` is reserved by
- * RFC 2606 and can never resolve, so even if a rollback somehow failed this could not
- * quietly serve a real picture of someone else.
+ * RFC 2606 and can never resolve. It is only ever a query parameter, never written to a row;
+ * if it were ever written by mistake it still could not serve a real picture of someone else.
  */
 const PLANTED_OFF_CDN = 'https://control.invalid/check-headshot-column-positive-control.jpg';
 
@@ -256,26 +262,20 @@ const SELFTEST_ROWS = [
   let sawOffCdn = false;
 
   try {
-    // One transaction, ALWAYS rolled back, because the positive control has to write in
-    // order to exist. Nothing below this line can reach prod.
-    await client.query('BEGIN');
-
+    // Nothing here writes: the plants are query parameters (see DETECT_SQL), so a read-only
+    // login can run the whole check.
     corpus = (await client.query(CORPUS_SQL, [true])).rows[0].n;
-    offenders = (await client.query(DETECT_SQL, [true, OURS])).rows;
-    latent = (await client.query(DETECT_SQL, [false, OURS])).rows;
+    offenders = (await client.query(DETECT_SQL, [true, OURS, null, null, null])).rows;
+    latent = (await client.query(DETECT_SQL, [false, OURS, null, null, null])).rows;
 
     // ── Positive control: plant one of each reason and prove both are reported.
     picks = (await client.query(CONTROL_PICK_SQL, [OURS])).rows;
     if (picks.length === 2) {
-      await client.query('UPDATE essentials.politicians SET photo_custom_url = NULL WHERE id = $1', [picks[0].id]);
-      await client.query('UPDATE essentials.politicians SET photo_custom_url = $2 WHERE id = $1', [picks[1].id, PLANTED_OFF_CDN]);
-      const after = (await client.query(DETECT_SQL, [true, OURS])).rows;
+      const after = (await client.query(DETECT_SQL, [true, OURS, picks[0].id, picks[1].id, PLANTED_OFF_CDN])).rows;
       sawNull = after.some((r) => r.id === picks[0].id && r.reason === 'NULL');
       sawOffCdn = after.some((r) => r.id === picks[1].id && r.reason === 'OFF_CDN');
     }
   } finally {
-    // Unconditional: the plants must never survive, on any path.
-    try { await client.query('ROLLBACK'); } catch { /* connection already gone */ }
     client.release();
   }
 
@@ -306,7 +306,7 @@ const SELFTEST_ROWS = [
       `  NULL plant     ${picks[0].full_name} (${picks[0].id}) — ${sawNull ? 'seen' : 'MISSED'}\n` +
       `  OFF_CDN plant  ${picks[1].full_name} (${picks[1].id}) — ${sawOffCdn ? 'seen' : 'MISSED'}\n` +
       'An empty result therefore says nothing about the database. Fix the query before trusting a\n' +
-      'green run. (Both plants were rolled back; prod is unchanged.)',
+      'green run. (The plants are query parameters; nothing was written.)',
     );
     await pool.end();
     process.exit(2);
@@ -321,7 +321,7 @@ const SELFTEST_ROWS = [
     console.log(
       `Headshot column OK — all ${corpus} active politicians holding an image row set photo_custom_url\n` +
       `on our own storage path; ${latentNote}.\n` +
-      '  (control passed: a planted NULL and a planted off-CDN value were both reported, then rolled back.)',
+      '  (control passed: a planted NULL and a planted off-CDN value were both reported.)',
     );
     if (VERBOSE && latent.length > 0) for (const r of latent) console.log(describe(r));
     await pool.end();
