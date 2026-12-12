@@ -86,7 +86,7 @@ export function verifyAutoLog(logPath: string, wantSet: AutoSet, baseDir: string
     if (JSON.stringify(got) !== JSON.stringify(want)) bad.push(`the log lists conditions ${JSON.stringify(got)}, not every condition of ${wantSet}: ${JSON.stringify(want)}`);
     for (const c of conds) {
       if (!c || typeof c !== 'object' || Array.isArray(c)) { bad.push(`a condition entry is not an object: ${String(JSON.stringify(c)).slice(0, 60)}`); continue; }
-      if (!c.held) bad.push(`condition ${c.name} did not hold`);
+      if (c.held !== true) bad.push(`condition ${c.name} did not hold`);
       if (!(Number.isInteger(c.examined) && c.examined > 0)) bad.push(`condition ${c.name} examined nothing`);
     }
   }

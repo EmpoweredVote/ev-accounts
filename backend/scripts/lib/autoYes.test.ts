@@ -84,6 +84,13 @@ describe('verifyAutoLog (mirrors auto_yes.py verify_log)', () => {
     L = writeLog('summary-write', (l) => { l.conditions.pop(); });
     expect(problems(verifyAutoLog(L, 'summary-write', B)).join('\n')).toMatch(/not every condition of summary-write/);
   });
+  it('refuses a held or examined value that is only truthy (held "yes", examined 1.5 or "2")', () => {
+    const L = writeLog('summary-write', (l) => { l.conditions[1].held = 'yes'; l.conditions[2].examined = 1.5; l.conditions[3].examined = '2'; });
+    const p = problems(verifyAutoLog(L, 'summary-write', B));
+    expect(p).toContain('condition check-db-after-assemble did not hold');
+    expect(p).toContain('condition check-db-counts-match-preview examined nothing');
+    expect(p).toContain('condition two-claude-checks examined nothing');
+  });
   it('refuses a log that is not ok even when every condition held, and a wrong version or ruling', () => {
     const L = writeLog('summary-write', (l) => { l.ok = 'yes'; l.version = 2; l.ruling = 'other'; });
     const p = problems(verifyAutoLog(L, 'summary-write', B)).join('\n');

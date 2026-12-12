@@ -57,6 +57,14 @@ describe('approve-batch --auto (stance-skills project 2)', () => {
     writeFileSync(process.env.STAGE5_SWITCH_FILE!, '---\nstatus: replaced\n---\n');
     expect(parseApproveArgs([AE, 'xx-01', '--auto', L])).toMatchObject({ ok: false, problems: [expect.stringMatching(/switch is off/)] });
   });
+  it('under --auto every own-words name in approve-skip.txt (which the log hashed) must be passed as --skip', () => {
+    writeFileSync(join(B, 'approve-skip.txt'), 'Bo B\n\n  Cy O\'Neil  \n');
+    const log = JSON.parse(readFileSync(L, 'utf8')); log.files['approve-skip.txt'] = sha(join(B, 'approve-skip.txt')); writeFileSync(L, JSON.stringify(log));
+    const p = (...a: string[]) => { const r = parseApproveArgs(a); return r.ok ? 'OK' : r.problems.join('\n'); };
+    expect(p(AE, 'xx-01', '--auto', L)).toMatch(/approve-skip\.txt names Bo B; Cy O'Neil: pass each as --skip/);
+    expect(p(AE, 'xx-01', '--auto', L, '--skip', 'Bo B')).toMatch(/names Cy O'Neil: pass/);
+    expect(p(AE, 'xx-01', '--auto', L, '--skip', 'Bo B', '--skip', "Cy O'Neil")).toBe('OK');
+  });
   it('the script refuses --auto before it touches the database (a dead DATABASE_URL is never reached)', () => {
     let out = ''; let code = 0;
     try {

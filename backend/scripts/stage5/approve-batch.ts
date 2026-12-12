@@ -26,11 +26,13 @@
  * id); the log passes verifyAutoLog (scripts/lib/autoYes.ts: set, every condition held, no hashed file changed, the
  * switch process.draft-writes-free active); the editor uuid is the automatic writer's own (env EV_AUTO_EDITOR_ID,
  * the service editor row, never a person's); and no --hand-checked or --unverifiable-blank is given (those need a
- * person's statement and stay pending for Chris). Then, before any approval, the draft season is read
+ * person's statement and stay pending for Chris); and every name in the batch's approve-skip.txt (the own-words
+ * seats the log's check found listed) is passed as --skip. Then, before any approval, the draft season is read
  * (assertDraftSeason) and every pending row of the batch must belong to it. The output says
  * `on: auto: batch-approve <sha256 of the log>`; each approved row records the service editor as resolved_by.
  */
-import { basename, dirname, resolve } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { handCheckedUrl, unverifiableNote } from './lib.js';
 import { refuseWriteInSlimSession } from '../lib/noWriteGuard.js';
@@ -60,6 +62,13 @@ export function parseApproveArgs(argv: string[]): { ok: true; args: ApproveArgs 
   if (args.handChecked.length || args.unverifiable.length) problems.push('--hand-checked and --unverifiable-blank need a person\'s statement: they are never used under --auto');
   const r = checkAuto({ logPath: log, sets: ['batch-approve'], baseDir: dirname(resolve(log)), editorId: editor });
   if (!r.ok) problems.push(...r.problems);
+  // The log's own-words condition holds only because every own-words seat is in approve-skip.txt (hashed in the log,
+  // so the log vouches for its content): each name there must be passed as --skip, or it would be approved here.
+  const skipFile = join(dirname(resolve(log)), 'approve-skip.txt');
+  if (existsSync(skipFile)) {
+    const unskipped = readFileSync(skipFile, 'utf8').split('\n').map((n) => n.trim()).filter((n) => n && !args.skip.includes(n));
+    if (unskipped.length) problems.push(`approve-skip.txt names ${unskipped.join('; ')}: pass each as --skip "<name>" (own-words seats stay pending under --auto)`);
+  }
   if (problems.length || !r.ok) return { ok: false, problems };
   return { ok: true, args: { ...args, auto: { recorded: r.recorded } } };
 }
