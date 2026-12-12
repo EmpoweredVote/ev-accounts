@@ -20,8 +20,9 @@ What it reads, in this order; the first gap is the step:
   3. Stage 5 set-up (STAGE5-NEW-TOPIC.md): roster.tsv, topic-profile.json with "set_up_ok", coder-config.json,
      coder-rulings.md, a state queue (`<stage5>/STATE-QUEUE.md`, or the older STATE-QUEUE-<key>.md), and the topic's
      lists on origin/master (desk.py LISTS: today scan_bills.py TOPICS["<key>"]);
-  4. Stage 5: a state written and waiting for approval (hold); federal first while no state is written; then the
-     queue's first open state (desk.py's pick_state); then federal; then local, which runs on its own pipeline.
+  4. Stage 5 (desk.py's pick_state): a state written and not approved that no open list item holds (approve only,
+     desk.py write --auto); federal first while no state is written; then the queue's first open state, skipping a
+     state whose batch an open batch-held or fault item holds; then federal; then local, on its own pipeline.
 It writes nothing. The tracker in progress.ts output goes to a temporary file, not to PROGRESS.md.
 
 Exit 0: a step was printed (a hold is a step: the runner's ruling). Exit 2: it could not read what it needs.
@@ -169,6 +170,10 @@ def gather(key, pin, notes, root=RESEARCH, live=True):
     prof = json.loads(read(os.path.join(S, 'topic-profile.json')) or '{}')
     f['setup']['set-up lint passed (profile "set_up_ok": stage5_init.py lint)'] = bool(prof.get('set_up_ok'))
     f['setup']['state queue'] = bool(f['queue'])
+    from desk import held_units
+    import waiting
+    try: f['held'] = held_units(R)   # a list that does not read already blocks the topic (blocked_reason)
+    except waiting.BadList: f['held'] = {}
     if live:   # desk.py start refuses a topic whose lists are not on origin/master (PR #1749); report it here first
         from desk import missing_lists
         for gap in missing_lists(key, lambda path: sh(f'git show origin/master:{path}', os.path.dirname(BACKEND))):
@@ -233,10 +238,11 @@ def decide(f):
                     'none: stage5_init.py lint writes set_up_ok', 'missing: ' + ', '.join(missing))
     from desk import pick_state
     st, P = f['status'], f'{S}/topic-profile.json'
-    waiting = sorted(x for x, s in st.items() if s == 'to approve')
-    if waiting:
-        return step(f, 'HOLD', 'nothing runs', '', 'none: the desk approves (desk.py write --auto); a held batch is on the list',
-                    f"{', '.join(waiting)} is written and waits for approval (desk.py write --auto approves it)")
+    row, why = pick_state(f['rows_q'], st, f.get('held') or {})
+    if row and st.get(row[2].upper()) == 'to approve':   # written, no open item holds it (spec 2026-12-12 §5.1)
+        return step(f, f'Stage 5 approve {row[1] or row[2].upper()} ({row[2]})', TERMINAL,
+                    f'python3 -I scripts/stage5/desk.py write --profile {P} --state {row[2]} --auto',
+                    'none: it approves only; a held batch goes on the list', why)
     fed = f['federal_open'] or 0
     federal = step(f, 'Stage 5 federal', TERMINAL,
                    f'python3 -I scripts/stage5/run_setup.py --profile {P} --unit federal; then run_state.py --unit federal (STAGE5-RUN-CARD.md)',
@@ -244,7 +250,6 @@ def decide(f):
                    f'{fed} sitting federal people have no Season 3 outcome')
     if fed and not any(s in ('done', 'part') for s in st.values()):
         return federal   # a new topic's early check needs federal first
-    row, why = pick_state(f['rows_q'], st)
     if row:
         nxt = os.path.join(RESEARCH, DESK_DIR, 'NEXT.md')
         cmd = f'python3 -I scripts/stage5/desk.py slim --profile {P} --queue {f["queue"]} --next {nxt}'

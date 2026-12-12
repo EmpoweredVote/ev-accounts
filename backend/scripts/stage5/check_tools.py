@@ -560,7 +560,7 @@ def desk_start_picks_the_state_and_the_step_and_close_gathers_the_report(t):
     q = '| Order | State | xx | Site | Gaps |\n|---|---|---|---|---|\n| 1 | Kansas | ks | a | b |\n| 🛑 | Maine | me | blocked | |\n| 2 | North Dakota | nd | a | b |\n| 3 | Colorado | co | a | b |\n'
     rows = dk.queue_rows(q); assert [r[2] for r in rows] == ['ks', 'me', 'nd', 'co'] and rows[1][3] and not rows[2][3], rows
     assert dk.pick_state(rows, st)[0][2] == 'nd', 'the first open row in the queue\'s order: not the done one, not the 🛑 one'
-    row, why = dk.pick_state(rows, {**st, 'KS': 'to approve'}); assert row is None and 'waits for approval' in why
+    row, why = dk.pick_state(rows, {**st, 'KS': 'to approve'}); assert row[2] == 'ks' and 'approve only' in why, (row, why)
     row, why = dk.pick_state(rows, {'KS': 'done', 'ME': 'not started'}); assert row is None and 'Maine' in why, why
     f = {'lease': '', 'legiscan': False, 'openstates': True, 'profile': True, 'proved': True, 'reader': True}
     assert dk.decide_step(f)[0] == 'desk'
@@ -700,6 +700,22 @@ def stage5_init_lint_writes_set_up_ok_only_when_clean(t):
     P, env = lint_fixture(f'{t}/by-hand', set_up_ok='Chris Andrews, 2026-12-03: "Yes, both"', words=['w1'])
     before = open(P).read(); p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
     assert open(P).read() == before and p.returncode == 0 and 'already' in p.stdout, 'a set_up_ok a person wrote is never replaced'
+    # A Source-path topic: --triage-ruling <id> cites an ACTIVE store ruling scoped to the topic that holds both sentences.
+    rr, rl = f'{t}/rrepo', f'{t}/rlocal'; os.makedirs(rr); os.makedirs(f'{rl}/proposals')
+    renv = {'STAGE5_RULINGS_REPO': rr, 'STAGE5_RULINGS_LOCAL': rl}
+    rule = lambda status, topics='\n    - tp': (f'---\nid: tp.s5-triage\nkind: process\nstatus: {status}\nscope:\n  topics:{topics}\n---\n'
+                                              f'- rung_acts: {LINT_ACTS}\n- no_rung_kinds: {LINT_KINDS}\n')
+    for name, text, where, ok in (('ruling-active', rule('active'), rl, True), ('ruling-proposed', rule('proposed'), f'{rl}/proposals', False),
+                                  ('ruling-other-topic', rule('active', '\n    - zz'), rl, False)):
+        P, env = lint_fixture(f'{t}/{name}', yes1='- 2026-10-30 — Step 2: package written offline.')
+        open(f'{where}/tp.s5-triage.md', 'w').write(text); assert ('status: active' in text) == (name != 'ruling-proposed'), 'tamper in place'
+        p = run('stage5_init.py', 'lint', '--profile', P, '--triage-ruling', 'tp.s5-triage', env={**env, **renv}, ok=False)
+        for d in (rl, f'{rl}/proposals'):
+            if os.path.exists(f'{d}/tp.s5-triage.md'): os.remove(f'{d}/tp.s5-triage.md')
+        if ok: assert p.returncode == 0 and json.load(open(P))['set_up_ok'] == 'auto: lint, triage approved by ruling tp.s5-triage', (name, p.stdout)
+        else:
+            probs = [l for l in p.stdout.splitlines() if l.startswith('- ')]
+            assert p.returncode == 1 and 'set_up_ok' not in json.load(open(P)) and len(probs) == 1 and 'tp.s5-triage' in probs[0], (name, p.stdout)
     P, _ = lint_fixture(f'{t}/no-config'); os.remove(f'{os.path.dirname(P)}/coder-config.json')
     p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
     assert p.returncode == 2 and 'set_up_ok' not in json.load(open(P)), 'no coder-config.json is no verdict'
@@ -5147,6 +5163,47 @@ def _blocking_fixture(t, kind='waiting'):
     open(f'{repo}/tp.census-q.md', 'w').write('---\nid: tp.census-q\nkind: census\nstatus: proposed\nscope:\n  topics: all\n---\n- body\n')
     open(f'{repo}/tp.answered.md', 'w').write('---\nid: tp.answered\nkind: ladder\nstatus: active\nscope:\n  topics: all\n---\n- body\n')
     return R, env, 'tp.ladder-q'
+
+
+@check
+def a_held_batch_is_skipped_and_an_unheld_written_state_is_approved(t):
+    """Spec 2026-12-12 §5.1: on a held batch the desk files a batch-held item and moves on. desk.pick_state and
+    next_step.decide skip a state with an OPEN batch-held item, or a fault that blocks a batch (`skip <xx>: waits on
+    <id>`), and take the next; a written state with no open item is offered for `desk.py write --auto` (approve only),
+    never "tell the runner". A fault that blocks nothing, and a closed item, hold nothing."""
+    sys.path.insert(0, TOOLS)
+    import importlib, desk as dk, next_step, blocked
+    for m in (blocked, dk, next_step): importlib.reload(m)
+    sys.path.remove(TOOLS)
+    R = f'{t}/s3-prep-tp'; os.makedirs(f'{R}/stage5'); os.makedirs(f'{t}/rr'); os.makedirs(f'{t}/rl/proposals')
+    add = lambda kind, xx, short, blocks: run('waiting.py', 'add', '--research', R, '--kind', kind, '--topic', 'tp', '--unit', xx,
+                                              '--short', short, '--blocks', blocks, '--what', 'w', '--answer-with', 'a').stdout.strip()
+    rows = [('1', 'Kansas', 'ks', False), ('2', 'North Dakota', 'nd', False), ('3', 'Colorado', 'co', False)]
+    st = {'KS': 'to approve', 'ND': 'not started', 'CO': 'not started'}
+    def ns():
+        old = {k: os.environ.get(k) for k in ('STAGE5_RULINGS_REPO', 'STAGE5_RULINGS_LOCAL')}
+        os.environ.update({'STAGE5_RULINGS_REPO': f'{t}/rr', 'STAGE5_RULINGS_LOCAL': f'{t}/rl'})
+        try:
+            f = next_step.gather('tp', {'id3': 'b', 'id2': 'a', 'date3': '2026-11-01'}, {}, root=t, live=False)
+            f.update({'diagnosis': True, 'path': 'source', 'setup': {}, 'status': st, 'federal_open': 0, 'rows_q': rows, 'queue': f'{R}/stage5/STATE-QUEUE.md'})
+            return next_step.decide(f)
+        finally:
+            for k, v in old.items():
+                if v is None: os.environ.pop(k, None)
+                else: os.environ[k] = v
+    assert dk.held_units(R) == {}, 'no list, no holds'
+    row, why = dk.pick_state(rows, st, dk.held_units(R))
+    assert row[2] == 'ks' and 'desk.py write' in why and '--auto' in why and 'tell the runner' not in why, (row, why)
+    s = ns(); assert s['step'].startswith('Stage 5 approve') and '--state ks --auto' in s['command'] and 'your' not in s['stops'], s
+    hk = add('batch-held', 'ks', 'ks-01', 'batch')
+    assert dk.held_units(R) == {'ks': hk}, dk.held_units(R)
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'nd' and f'skip ks: waits on {hk}' in why, (row, why)
+    s = ns(); assert s['step'] == 'Stage 5 North Dakota (nd)' and f'skip ks: waits on {hk}' in s['why'], s
+    fn = add('fault', 'nd', 'nd-01-write', 'batch'); add('fault', 'co', 'co-x', 'none')
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'co' and f'skip nd: waits on {fn}' in why, (row, why)
+    run('waiting.py', 'close', '--research', R, '--id', hk, '--by', 'Chris Andrews', '--how', 'fixed')
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'ks' and '--auto' in why, 'a closed item holds nothing'
+    assert dk.pick_state(rows, {'KS': 'done', 'ND': 'not started'}, {'nd': fn})[0] is None, 'every open state held: nothing to start'
 
 
 @check

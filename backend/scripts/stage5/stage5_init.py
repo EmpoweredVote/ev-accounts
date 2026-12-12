@@ -1,7 +1,7 @@
 """Stage 5 set-up for a topic that has none yet: writes the five files the Stage 5 tools need, each only if missing.
 
   python3 -I scripts/stage5/stage5_init.py --topic <key> [--print]
-  python3 -I scripts/stage5/stage5_init.py lint --profile <stage5>/topic-profile.json [--print]
+  python3 -I scripts/stage5/stage5_init.py lint --profile <stage5>/topic-profile.json [--triage-ruling <id>] [--print]
 
 Why (2026-12-03): voting-rights had to work out these files on its own, and gun-policy's were built by hand over weeks.
 The checklist is `.claude/skills/season-topic-prep/STAGE5-NEW-TOPIC.md`; next_step.py reports the set-up as open
@@ -33,17 +33,19 @@ writes nothing and exits 1:
     federal (`us`) row: federal runs first, from next_step.py, before any queued state;
   - <research>/stage4/README.md logs a dated yes #1 by Chris Andrews or Chris Cantrell, and both triage sentences
     appear in the Stage 4 package (README.md or revision.md, spaces folded): the yes covered them. <date> is the
-    newest such yes. A Source-path topic has no Stage 4: its triage needs the runner's yes, in their words.
+    newest such yes. A Source-path topic has no Stage 4: --triage-ruling <id> names instead a ruling of the store
+    (repo or local root, as blocked.py reads them) that is `active`, names the topic in scope.topics, and holds both
+    triage sentences; "set_up_ok" then reads "auto: lint, triage approved by ruling <id>".
 A "set_up_ok" already in the profile is never replaced (exit 0). Exit 2: the profile or coder-config.json does not read.
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import csv, json, re, shutil, subprocess
+import csv, glob, json, re, shutil, subprocess
 from collections import Counter
 from next_step import BACKEND, RESEARCH, S3, SKILL, db_json, sh
 
 ROOT = os.path.dirname(BACKEND)
-USAGE = 'stage5_init.py --topic <key> [--print] | lint --profile <topic-profile.json> [--print]'
+USAGE = 'stage5_init.py --topic <key> [--print] | lint --profile <topic-profile.json> [--triage-ruling <id>] [--print]'
 NAMES = dict(al='Alabama', ak='Alaska', az='Arizona', ar='Arkansas', ca='California', co='Colorado', ct='Connecticut',
              de='Delaware', fl='Florida', ga='Georgia', hi='Hawaii', id='Idaho', il='Illinois', in_='Indiana', ia='Iowa',
              ks='Kansas', ky='Kentucky', la='Louisiana', me='Maine', md='Maryland', ma='Massachusetts', mi='Michigan',
@@ -122,8 +124,26 @@ def coder_rulings(S, key, dry):
 def fold(text): return ' '.join(str(text or '').split()).lower()
 
 
-def lint_problems(prof):
-    """(problems, date of the newest Stage 4 yes #1 or None). Raises SystemExit(2) when coder-config.json does not read."""
+def triage_ruling(rid, key, acts, kinds):
+    """Problems with --triage-ruling <rid>: it must be in the store, `active`, scoped to <key>, and hold both sentences."""
+    import blocked
+    for root in blocked.roots():
+        for p in glob.glob(os.path.join(root, '*.md')) + glob.glob(os.path.join(root, 'proposals', '*.md')):
+            try: fm = blocked.front(p)
+            except blocked.Unreadable: continue
+            if fm.get('id') != rid: continue
+            out = []
+            if fm.get('status') != 'active': out.append(f'ruling {rid} is {fm.get("status") or "without a status"}, not active')
+            if not (isinstance(fm.get('topics'), list) and key in fm['topics']): out.append(f'ruling {rid} is not scoped to {key}')
+            if acts.strip() and kinds.strip() and not (fold(acts) in fold(open(p).read()) and fold(kinds) in fold(open(p).read())):
+                out.append(f'the triage sentences are not in ruling {rid}, so it did not approve them')
+            return out
+    return [f'no ruling {rid} in the rulings store']
+
+
+def lint_problems(prof, ruling=None):
+    """(problems, citation: "Stage 4 yes #1 <date>" or "ruling <id>", or None). Raises SystemExit(2) when
+    coder-config.json does not read."""
     S, R, key = prof.get('stage5') or '', prof.get('research') or '', prof.get('topic_key') or ''
     try: cfg = json.load(open(os.path.join(S, 'coder-config.json')))
     except (OSError, ValueError) as e: print(f'NO VERDICT: {S}/coder-config.json does not read ({e})'); sys.exit(2)
@@ -144,13 +164,15 @@ def lint_problems(prof):
     q = queue_file(key, S, RESEARCH); rows = queue_rows(open(q).read()) if q else []
     if not rows: out.append(f'no state queue with a state in it ({S}/STATE-QUEUE.md)')
     elif any(r[2] == 'us' for r in rows): out.append(f'federal is a row of the state queue {q}: federal runs first, before any state, so take the row out')
+    if ruling:
+        return out + triage_ruling(ruling, key, acts, kinds), f'ruling {ruling}'
     readme = os.path.join(R, 'stage4', 'README.md'); text = open(readme).read() if os.path.exists(readme) else ''
     dates = re.findall(r'^\s*-\s*(\d{4}-\d{2}-\d{2})\b.*\byes #1\b.*\(Chris (?:Andrews|Cantrell)\)', text, re.I | re.M)
     pkg = fold(text + (open(os.path.join(R, 'stage4', 'revision.md')).read() if os.path.exists(os.path.join(R, 'stage4', 'revision.md')) else ''))
     if not dates: out.append(f'no dated Stage 4 yes #1 by Chris Andrews or Chris Cantrell in {readme}: the triage sentences need the runner\'s yes')
     elif acts.strip() and kinds.strip() and not (fold(acts) in pkg and fold(kinds) in pkg):
         out.append('the triage sentences are not in the Stage 4 package (stage4/README.md or revision.md), so yes #1 did not cover them')
-    return out, (max(dates) if dates else None)
+    return out, (f'Stage 4 yes #1 {max(dates)}' if dates else None)
 
 
 def lint():
@@ -159,10 +181,10 @@ def lint():
     except (OSError, ValueError) as e: print(f'NO VERDICT: {pfile} does not read ({e})'); sys.exit(2)
     if prof.get('set_up_ok'):
         print(f'set_up_ok is already there, left as it is: {prof["set_up_ok"]}'); return
-    probs, date = lint_problems(prof)
+    probs, cite = lint_problems(prof, opt('--triage-ruling'))
     if probs:
         print(f'set-up lint: {len(probs)} condition(s) do not hold; nothing written:'); print('\n'.join(f'- {p}' for p in probs)); sys.exit(1)
-    prof['set_up_ok'] = f'auto: lint, triage approved with Stage 4 yes #1 {date}'
+    prof['set_up_ok'] = f'auto: lint, triage approved with {cite}' if cite.startswith('Stage') else f'auto: lint, triage approved by {cite}'
     if dry: print(f'would write "set_up_ok": "{prof["set_up_ok"]}"'); return
     open(pfile, 'w').write(json.dumps(prof, indent=1, ensure_ascii=False) + '\n')
     print(f'set-up lint: every condition holds; wrote "set_up_ok": "{prof["set_up_ok"]}"')
