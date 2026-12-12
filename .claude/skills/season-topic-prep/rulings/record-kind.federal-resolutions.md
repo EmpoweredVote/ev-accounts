@@ -11,9 +11,9 @@ roles:
   - coder
 names_instruments: false
 names_people: false
-coder_line: A federal simple or concurrent resolution (H.Res., S.Res., H.Con.Res., S.Con.Res.) can seat a chair when it states an act on the ladder, the same way a statement resolution can for own words. Not in force until the record gate reads these resolutions.
+coder_line: A federal simple or concurrent resolution (H.Res., S.Res., H.Con.Res., S.Con.Res.) can seat a chair when it states an act on the ladder, the same way a statement resolution can for own words.
 coder_line_hash: 04cfe7052020e7b6a6c6a28805eeee8c884ba90541d8512e2bd5f079dd6f2483
-status: waiting
+status: active
 takes_effect_with: 'federal-resolutions record gate (billName and gate follow-up to PR #1724)'
 ruled:
   date: '2026-12-11'

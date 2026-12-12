@@ -600,7 +600,6 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Scope:** every topic; written for Maine's Legislative Record, the only reader that reads a concur so far.
 
 ### Can a federal simple or concurrent resolution (H.Res., S.Res., H.Con.Res., S.Con
-- **Waiting:** takes effect with federal-resolutions record gate (billName and gate follow-up to PR #1724); do not apply yet.
 - **Question:** Can a federal simple or concurrent resolution (H.Res., S.Res., H.Con.Res., S.Con.Res.) seat a chair?
 - **Ruling:** B (2026-12-11, in chat: "I'm leaning towards B", then "yes" to recording B as the answer). Yes, when it states an act on the ladder (as a statement resolution can for own words). Add them to billName and the gate (a small follow-up to PR #1724).
 - **Date and source:** 2026-12-11, Chris Andrews, proposal record-kind.federal-resolutions.
