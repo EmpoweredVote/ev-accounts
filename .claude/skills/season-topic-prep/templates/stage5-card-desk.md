@@ -64,7 +64,8 @@ python3 -I scripts/stage5/desk.py write --profile {{PROFILE}} --state {{xx}} --a
    skips this state while that item is open. Exit 2 after a step ran: a `fault` item is filed; never re-run the
    write. Exit 2 before anything ran (a flag or id refused): nothing is filed; fix it and run it again.
 
-`--yes "<words>"` is only for a write Chris chooses to make himself, in his own message.
+`--yes "<words>"` is only for a write Chris chooses to make himself, in his own message. When `desk.py start`
+exits 7 (approve only), run the `desk.py write --auto` command its last line prints, then "After the run".
 
 ## After the run
 

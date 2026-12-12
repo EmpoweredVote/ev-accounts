@@ -5204,6 +5204,12 @@ def a_held_batch_is_skipped_and_an_unheld_written_state_is_approved(t):
     run('waiting.py', 'close', '--research', R, '--id', hk, '--by', 'Chris Andrews', '--how', 'fixed')
     row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'ks' and '--auto' in why, 'a closed item holds nothing'
     assert dk.pick_state(rows, {'KS': 'done', 'ND': 'not started'}, {'nd': fn})[0] is None, 'every open state held: nothing to start'
+    src = open(os.path.join(TOOLS, 'desk.py')).read(); body = src[src.index('def start():'):src.index('def own_transcript')]
+    branch = body[body.index("if status.get(XX) == 'to approve':"):body.index('pf = os.path.join')]
+    assert 'APPROVE ONLY' in branch and 'sys.exit(7)' in branch and 'Exit 7: approve only' in dk.__doc__, 'approve only is exit 7, in the header'
+    for used in (2, 3, 4, 5, 6): assert f'sys.exit({used})' not in branch, f'exit {used} already means something else'
+    T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
+    assert 'exits 7 (approve only)' in open(f'{T}/stage5-card-desk.md').read(), 'the desk card says what to do on exit 7'
 
 
 @check

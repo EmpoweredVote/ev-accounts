@@ -23,9 +23,10 @@ start   does, in order, and prints one short report:
      2026-12-03: the bill-scan list sat on an unmerged branch and leg A stopped to patch scan_bills.py), then takes the
      steward lease (`--if-held fail`, never a takeover) and makes the desk card.
   A state with an open batch-held item, or a fault that blocks a batch, is skipped (`skip <xx>: waits on <id>`); a
-  state written and not approved with no such item comes first: exit 5, and the last line is the `write --auto`
-  command that approves it (no lease, no card).
+  state written and not approved with no such item comes first (no lease, no card).
   Exit 0: desk, card made, the last line names it. Exit 3: this is a reader session, the last line says so.
+  Exit 7: approve only; the last line is the `desk.py write --auto` command that approves the written batch (7, not
+  5: 5 is the write tools' STAGE5_NO_DB_WRITE refusal, 6 write-batch.sh's unreadable hold file).
   Exit 2: stop and tell the runner what the report says. It never asks which state, and never takes a held lease.
 
 write   the write stop, as one command (2026-11-21: 18 to 24 desk steps and 0.37M to 0.52M units in four states, most of
@@ -227,7 +228,7 @@ def start():
     if status.get(XX) == 'to approve':
         print('\n'.join(L + [f'Next for {topic}: {XX}. Step: approve only. Because: {why}.',
                               f'APPROVE ONLY: python3 -I scripts/stage5/desk.py write --profile {opt("--profile")} --state {xx} --auto']))
-        sys.exit(5)
+        sys.exit(7)
     pf = os.path.join(BACKEND, 'data', 'legislatures', f'{xx}.json')
     name = row[1] or (json.load(open(pf)).get('name') if os.path.exists(pf) else '') or XX
     ds = glob.glob(f'{S}/legiscan/ds/{XX}-*')

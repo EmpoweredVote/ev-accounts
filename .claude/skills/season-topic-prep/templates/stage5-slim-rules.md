@@ -36,9 +36,9 @@ DONE {{LEG}}
 ```
 
 `STOP write` is for the preview (the desk writes and approves with `desk.py write --auto`). `STOP approve` is not
-yours to use. `STOP blocked` is for a fault you cannot work
-through; say what you tried. `DONE` only when every step of this card is finished and its hand-over is written, or, in leg B, after a ladder
-proposal (stop 2) or a `searching only` stop, its hand-over saying what waits.
+yours to use. `STOP blocked` is for a fault you cannot work through; say what you tried. `DONE` only when every step
+of this card is finished and its hand-over is written, or, in leg B, after a ladder proposal (stop 2) or a `searching
+only` stop, its hand-over saying what waits.
 
 When you are started again, the first lines give the answer word for word: the runner's words (record them where
 the card says rulings go), or `listed: <id>` (the question is on the runner's list: hold what depends on it and carry

@@ -11,9 +11,11 @@ the topic's coding and writes.
 Stage 0a audits **every** topic at the start of each season and ends with one 🛑 recommendation in `diagnosis.md`:
 **keep** (seat rate, blank classes and restructure check all clear), **change** (the path below) or **retire**. All
 keep recommendations go in one item in the research root's list (`waiting.py add --research <research root> --kind
-decision --topic all --short season-<n>-keep --blocks none`, an audit line per topic); change and retire are one each. Write Chris's answer to `<research>/s3-prep-<key>/season-<n>-decision.json`
-(`{"decision", "by", "at", "words", "audit"}`), then `waiting.py close`. A **kept** topic skips Stages 1–4: its Stage 5
-roster is new people only (minus everyone with an outcome on this topic in an earlier season, as the federal set-up does), with no early check; a doesn't-fit share over the early check's bar adds a `decision` item that reopens it.
+decision --topic all --short season-<n>-keep --blocks none`, an audit line per topic); change and retire are one each.
+Write Chris's answer to `<research>/s3-prep-<key>/season-<n>-decision.json` (`{"decision", "by", "at", "words",
+"audit"}`), then `waiting.py close`. A **kept** topic skips Stages 1–4: its Stage 5 roster is new people only (minus
+everyone with an outcome on this topic in an earlier season, as the federal set-up does), with no early check; a
+doesn't-fit share over the early check's bar adds a `decision` item that reopens it.
 
 ## The path decision (Stage 0a decides it)
 
