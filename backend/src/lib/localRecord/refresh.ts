@@ -21,12 +21,17 @@ import { ocrPdf } from './monroeCounty/ocr.js';
 import { detectScan } from './monroeCounty/scanDetect.js';
 import { COUNTY_READER, runCounty, type CountyDeps, type CountyMeetingReport } from './monroeCounty/run.js';
 import { sqlCountyStore } from './monroeCounty/sqlStore.js';
+import { fetchBoardDocsAgenda, fetchBoardDocsMeetings, fetchBoardDocsMinutes } from './boardDocs/fetch.js';
+import { BOARDDOCS_READER, runBoardDocs, type BoardDocsDeps } from './boardDocs/run.js';
 import type { CheckResult, CityScope, ExceptionCause, FeedItem, MinutesParse, ResolvedVote } from './types.js';
 
 export interface CityConfig {
   scope: CityScope;
   slug: string;
-  /** Which reader runs this city: 'onboard' (Bloomington's OnBoard feeds) or 'monroe-county-minutes'. See READERS. */
+  /**
+   * Which reader runs this city: 'onboard' (Bloomington's OnBoard feeds), 'monroe-county-minutes' or
+   * 'boarddocs-minutes' (any board on BoardDocs; first MCCSC). See READERS.
+   */
   reader: string;
   base: string;
   /** chambers.slug of the council; its offices are read for terms. */
@@ -37,7 +42,12 @@ export interface CityConfig {
   committeeId?: number;
   /** The minutes list page. Required by the monroe-county-minutes reader only. */
   listUrl?: string;
-  /** monroe-county-minutes reader only: meetings on or after this date are held, not read (see monroeCounty/run.ts). */
+  /**
+   * boarddocs-minutes reader only (boardDocs/run.ts): the BoardDocs site path and committee id, the first meeting
+   * date read, the prefix of every id the body writes, and the name its yearly session takes ('<year> <sessionName>').
+   */
+  boardDocs?: { site: string; committeeId: string; fromDate: string; idPrefix: string; sessionName: string };
+  /** County and BoardDocs readers: meetings on or after this date are held, not read (see monroeCounty/run.ts). */
   holdFrom?: string;
   holdReason?: string;
   trust?: { file: string; sha256: string; date: string } | null;
@@ -131,6 +141,8 @@ export interface RefreshDeps {
     /** Read again every scan already OCR'd, outside the 90-day window too (job local-record-reread-scans). */
     rereadScans?: boolean;
   };
+  /** What the boarddocs-minutes reader downloads. `only` limits the meetings read (stand-in and dry runs). */
+  boardDocs?: Pick<BoardDocsDeps, 'fetchMeetings' | 'fetchMinutes' | 'fetchAgenda'> & { only?: string[] };
 }
 
 const BUCKET = 'local-record-sources';
@@ -284,6 +296,7 @@ export async function productionDeps(): Promise<RefreshDeps> {
       fetchListing: (url) => fetchListingPage(url), fetchFile: (url) => fetchSharePointFile(url), pdfText: countyPdfText,
       detectScan, ocrText: (bytes) => ocrPdf(bytes),
     },
+    boardDocs: { fetchMeetings: fetchBoardDocsMeetings, fetchMinutes: fetchBoardDocsMinutes, fetchAgenda: fetchBoardDocsAgenda },
   };
 }
 
@@ -1115,10 +1128,36 @@ async function runCountyCity(db: Queryable, city: CityConfig, runId: string, now
   };
 }
 
+/** A board on BoardDocs (boardDocs/run.ts), through the county reader's store and per-meeting report. */
+async function runBoardDocsCity(db: Queryable, city: CityConfig, runId: string, now: Date, deps: RefreshDeps): Promise<CityRun> {
+  if (!deps.boardDocs) throw new Error(`${city.scope}: the ${BOARDDOCS_READER} reader has no download functions`);
+  const bd = city.boardDocs;
+  if (!bd) throw new Error(`cities.json: ${city.slug} has no boardDocs block (the ${BOARDDOCS_READER} reader needs one)`);
+  const names = deps.loadNames(city);
+  const terms = await deps.loadTerms(db, city);
+  const r = await runBoardDocs(
+    sqlCountyStore(db, deps.storage, city.scope, runId, { sessionPrefix: bd.idPrefix, sessionName: bd.sessionName, source: BOARDDOCS_READER }),
+    { scope: city.scope, slug: city.slug, site: bd.site, committeeId: bd.committeeId, fromDate: bd.fromDate, idPrefix: bd.idPrefix, holdFrom: city.holdFrom, holdReason: city.holdReason },
+    runId,
+    now,
+    { ...deps.boardDocs, names, terms },
+    { only: deps.boardDocs.only },
+  );
+  const exceptions = zeroCounts();
+  for (const [cause, n] of Object.entries(r.exceptions)) exceptions[cause as ExceptionCause] += n ?? 0;
+  return {
+    pendingAdded: 0, rollCallsConfirmed: r.rollCallsConfirmed, votesWritten: r.votesWritten, sponsorshipsWritten: 0,
+    sponsorshipsKept: 0, packetsRead: 0, packetsSkipped: 0, packetSkips: [],
+    packetIgnored: { nested: 0, no_title: 0, withdrawn: 0, not_applicable: 0 }, exceptions, controlFailed: r.controlFailed,
+    meetings: r.meetings,
+  };
+}
+
 /** One function per `reader` value in cities.json. A new reader is a new entry here, not a copy of runCity. */
 const READERS: Record<string, (db: Queryable, city: CityConfig, runId: string, now: Date, deps: RefreshDeps) => Promise<CityRun>> = {
   onboard: runCity,
   [COUNTY_READER]: runCountyCity,
+  [BOARDDOCS_READER]: runBoardDocsCity,
 };
 
 export async function runLocalRecordRefresh(

@@ -9,14 +9,17 @@ argument-hint: "\"Body name, place, state\" (e.g. \"Monroe County Council, IN\")
 You find out, from the body's own documents, what it publishes and how a reader could get it. You write one
 scout file and change no code and no database. Onboarding and reader building are separate jobs.
 
-**Status: draft (2026-12-10), written from one real run (Monroe County Council, IN) and revised after building
-its reader. Not yet tested on a second body. Expect the learning step at the end to change it.**
+**Status: draft (2026-12-12), from two real runs, each revised after building its reader: Monroe County Council,
+IN (PDF minutes on SharePoint) and the MCCSC Board of School Trustees, IN (BoardDocs, the first body that is not a
+council). Expect the learning step at the end to change it.**
 
 ## Output: one file, these sections in this order
 
 `backend/data/local-record/<slug>/SCOUT.md`, slug = `<place>-<state>` lower-case (e.g. `monroe-county-in`).
 
-1. **Body** — name, scope key (`county:<FIPS>`, `place:<GEOID>`, …), level, seat count, who chairs.
+1. **Body** — name, scope key (`county:<FIPS>`, `place:<GEOID>`, …), level, seat count, who chairs. A body that
+   is neither a city nor a county (school board, library, township) has no agreed key yet: propose one in § 8 and
+   check it against topic tagging (step 1).
 2. **Sources** — one row per document kind (agenda, packet, minutes, legislation list, video, budget notices):
    listing URL, file host, file format, text layer or scan, earliest and latest date seen.
 3. **Software** — what serves the files, and the evidence (URL pattern, page text). Name an existing reader in
@@ -37,14 +40,33 @@ its reader. Not yet tested on a second body. Expect the learning step at the end
 1. **Read what we already know.** `backend/data/local-record/cities.json`, any folder for this place under
    `backend/data/local-record/`, and the reader notes for its likely software. For Indiana, also check the body's
    unit on budgetnotices.in.gov (step 5).
-2. **Locate the listing pages** with web search and fetches. Use fetches to find URLs only. 🔴 Never take a
+   **For a body that is not a city or county council**, check two things before any download. (a) The scope key:
+   topic tagging decides the level from the key (`levelOfJurisdiction` in
+   `backend/src/lib/recordTopics/jurisdiction.ts`). Local keys are `place:<digits>`, `county:<digits>`, an
+   `ocd-division/country:us/state:xx/…` id below the state, or a city slug ending `-xx`; any other key now throws
+   instead of being tagged as a state legislature. For a school district, library or other district, use the
+   `ocd_id` our `essentials.districts` row already carries, and cite where you read it (MCCSC: the 2026-07-28
+   backfill revert log under `backend/data/coverage/revert-logs/`). (b) The member pages: a school district's own
+   website is often only a link hub to its board software.
+2. **Locate the listing pages** with web search and fetches. Write down **every host** the body uses before the
+   first download: the page host and the file host can differ (BoardDocs serves pages from `go.boarddocs.com` and
+   files from `www.boarddocs.com`), and each needs its own line in the allowlists. A district press post or
+   "meeting summary" is not minutes: check that it names members' votes before counting it as a source. Use fetches to find URLs only. 🔴 Never take a
    member name, date, count or quote from a fetch summary: it can be invented. Every fact in the scout file comes
    from a document you downloaded and read.
 3. **Download real documents** with `bash .claude/skills/scout-jurisdiction/scripts/fetch-public-record.sh <url>
    <file>`, saving under `.scout-cache/<slug>/` (git-ignored; on Chris's Mac `.planning/research/<slug>/raw/` also
    works). It fetches only hosts in `backend/data/local-record/allowed-hosts.txt`: add the body's hosts there first,
    with a comment naming the body. In a cloud session the same hosts must also be in the environment's Network access
-   list, which only Chris can edit: if a fetch fails with a DNS or proxy error, ask him to add the host. Get at least:
+   list, which only Chris can edit: if a fetch fails with a DNS or proxy error, ask him to add the host.
+   **Tell the two refusals apart.** Our proxy's refusal prints `[agent-proxy]` lines ("this session's network
+   settings don't allow this host"), and adding the host fixes it. A refusal from the publisher's own firewall comes
+   back from the site as an HTTP 403 (BoardDocs: a CloudFront page "Request blocked"); no allowlist entry fixes it.
+   Without Chris's approval, do not change headers to get past a publisher's firewall (in a cloud session the
+   permission check refuses it): record it in Traps, list what Chris must download, and stop. With his approval for
+   that publisher, use or add a script for it under `scripts/` that sends the browser header set (CC_0424) to that
+   publisher's hosts only, with its inputs checked; never one-off `curl` calls. BoardDocs has one:
+   `fetch-boarddocs.sh` (see Known publishers). Get at least:
    2 recent minutes, 1 older minutes, 1 agenda or packet from the same meeting as one of the minutes. If the script
    is refused or a page needs sign-in, stop and ask Chris to download them; do not find another route.
 4. **Extract and read.** `pdftotext -layout`. A multi-page PDF with almost no text is a scan
@@ -60,8 +82,33 @@ its reader. Not yet tested on a second body. Expect the learning step at the end
    Other states: search for a state-run notice site before assuming there is none.
 6. **Compare with what we store.** Treasury: does `treasury.municipalities` have this body, which years, and do its
    categories carry the same fund and account codes? Read small tables only; follow the big-table rules in
-   CLAUDE.md.
+   CLAUDE.md. **Seats:** without a database, `grep -ril "<body name>" backend/migrations` and read every migration
+   that names the body, newest last. For MCCSC this found what no download shows: each seat in its own chamber
+   (the job and the API read one chamber), every term with no start date, two office schemes merged by a later
+   migration, and an older migration that RENAMED a departed member's politician row to his successor's name.
+   Record each in § 1 and as an open question; the onboard skill's member lookup confirms them on production.
 7. **Write `SCOUT.md`** in the order above.
+
+## Known publishers
+
+**BoardDocs (Diligent).** Recognise it by links to `go.boarddocs.com/<state>/<site>/Board.nsf/Public` (the district
+site links there; the pages are a script-driven app). Many school boards use it.
+
+- **Fetch** with `bash .claude/skills/scout-jurisdiction/scripts/fetch-boarddocs.sh`, which sends the browser header
+  set to the two BoardDocs hosts only (approved by Chris for BoardDocs, 2026-12-12): `page <site>` (the Public page:
+  its source gives the committee id, `committeeid="…"`), `meetings <site> <committee>` (the JSON list: `unique` is
+  the meeting id, `numberdate` the date), `minutes` and `agenda` (`PRINT-AgendaDetailed`, every item with its
+  "Motion & Voting" block) per meeting id, and `file` for an attachment.
+- **Reader:** `backend/src/lib/localRecord/boardDocs/` (`boarddocs-minutes`) reads any BoardDocs site from a
+  `cities.json` `boardDocs` block; its README says what to check on a new board. Read its stand-in run's exceptions
+  before trusting it: the minutes are pasted by a clerk, and their layout is the board's own.
+- **Traps:** CloudFront refuses a plain client with HTTP 403 "Request blocked" (on 200 too, sometimes: read the
+  body). The Public page holds no meetings. Minutes not yet posted answer HTTP 403 with a short
+  `data-minutes-unavailable` element: "not yet", not an error. The agenda's motion blocks are a second record of the
+  votes, not a complete one (votes under discussion items and split motions have none), and the two records can
+  disagree (MCCSC 2026-07-28: different abstainer; 2025-03-25: a vote the minutes leave out). A consent vote is
+  copied onto every consent item. A cancelled entry can hold another meeting's minutes. One minutes file can hold an
+  executive session's minutes above the meeting's.
 
 ## Learning step (required, last)
 
@@ -79,6 +126,14 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 
 | Trap | Seen at | What to do |
 |---|---|---|
+| A publisher firewall answers a plain client with HTTP 403, on a host our proxy allows | MCCSC IN (BoardDocs, CloudFront "Request blocked") | Not our network. Ask Chris; with his approval use the publisher's own fetch script (step 3, Known publishers) |
+| A script-driven site's landing page carries no documents | MCCSC IN (BoardDocs Public page) | Read the page's own scripts (`meetings.js`, `agenda.js`) for the requests they make, and add those requests to the publisher's fetch script; never guess an endpoint |
+| The body's file host differs from its page host | MCCSC IN | BoardDocs pages: `go.boarddocs.com`; files: `www.boarddocs.com/<state>/<site>/Board.nsf/files/<id>/$file/<name>`. List both in `allowed-hosts.txt` and in the environment's network list before starting |
+| A scope prefix topic tagging does not know was tagged as a state legislature, silently | every non-council body | Fixed 2026-12-12: `recordTopics/jurisdiction.ts` now throws on an unknown key. Use the district's `ocd_id` (step 1) |
+| Two records of one vote disagree | MCCSC IN | The agenda's motion block and the minutes named different abstainers (2026-07-28) and a vote only the agenda has (2025-03-25). When a body publishes votes twice, the reader checks one against the other and refuses a disagreement; record which document is the record |
+| An older migration renamed a departed member's politician row to the successor | MCCSC IN (migration 264: Shurr → Jester) | The successor's id is the predecessor's row. Never map the predecessor's printed name to it; his votes stay refused until he has his own row |
+| A body's seats each sit in their own chamber | MCCSC IN | The job's term loader and the API's council record read one chamber slug. Found in the migrations (step 6); a decision for Chris before go-live |
+| A district's news "meeting summaries" read like minutes but carry no member votes | MCCSC IN | The 2026-11-17 post says only "unanimous" of an earlier vote. Use the minutes |
 | SharePoint share link shows a sign-in page to a client without cookies | Monroe County IN | The script keeps a cookie jar and refuses a sign-in page; a sign-in page is not proof the file is private |
 | A "SIGNED" label does not mean a scan, and an unsigned copy can be a scan | Monroe County IN | The three 2025 SIGNED copies read were digital; 9 of the 14 unsigned 2026 council minutes checked were scans. Test each file's text layer; prefer the unsigned copy only when both exist and both have text |
 | Production reads PDFs with pdfjs, not `pdftotext` | every body | A reader tested only on `pdftotext` text can fail in the job. Run one real PDF through `extractPdfItems` + `layoutPages`. A scan gives no text runs at all, so take the page count from the PDF itself, or a scan reads as an empty file instead of `needs OCR` |

@@ -7,6 +7,9 @@
 // A bill the write makes, or whose title or summary it changes, is queued for topic tagging (essentials.bill_topic_queue)
 // through the same queueBills Bloomington's writer uses (write.ts), so record-topics codes county items too (Chris,
 // 2026-12-10). An unchanged bill is not queued again.
+//
+// Other minutes readers write through the same store (the BoardDocs reader, boardDocs/run.ts): `body` sets their
+// session id prefix, session name and source. Left out, it is Monroe County's, so the county's rows do not change.
 import { queueBills } from '../../recordTopics/sourceSubjects.js';
 import { recordException } from '../write.js';
 import { saveDocument, sha256Hex, type Queryable, type StorageLike } from '../store.js';
@@ -20,23 +23,34 @@ const canon = (v: unknown): string =>
       : x,
   );
 
+/** What names one body's rows: session `${sessionPrefix}-<year>` called `<year> ${sessionName}`, and the source. */
+export interface CountyStoreBody {
+  sessionPrefix: string;
+  sessionName: string;
+  source: string;
+}
+
+export const MONROE_COUNTY_BODY: CountyStoreBody = { sessionPrefix: 'monroe-county', sessionName: 'Monroe County Council', source: COUNTY_SOURCE };
+
 export function sqlCountyStore(
   db: Queryable,
   storage: StorageLike & { download(path: string): Promise<Uint8Array> },
   scope: string,
   runId: string,
+  body: CountyStoreBody = MONROE_COUNTY_BODY,
 ): CountyStore {
   const sessions = new Map<string, string>();
+  const SOURCE = body.source;
 
   async function sessionFor(year: string): Promise<string> {
     const cached = sessions.get(year);
     if (cached) return cached;
-    const ext = `monroe-county-${year}`;
+    const ext = `${body.sessionPrefix}-${year}`;
     await db.query(
       `INSERT INTO essentials.legislative_sessions (id, jurisdiction, name, external_id, is_current, source)
        SELECT gen_random_uuid(), $1, $2, $3, false, $4
        WHERE NOT EXISTS (SELECT 1 FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $3)`,
-      [scope, `${year} Monroe County Council`, ext, COUNTY_SOURCE],
+      [scope, `${year} ${body.sessionName}`, ext, SOURCE],
     );
     const found = await db.query(
       `SELECT id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 ORDER BY id LIMIT 1`,
@@ -80,7 +94,7 @@ export function sqlCountyStore(
        SELECT id, false AS topic_inputs_changed FROM essentials.legislative_bills
         WHERE external_id = $2 AND jurisdiction = $3 AND NOT EXISTS (SELECT 1 FROM up)
        LIMIT 1`,
-      [sessionId, b.externalId, scope, b.number, b.title, b.summary, COUNTY_SOURCE],
+      [sessionId, b.externalId, scope, b.number, b.title, b.summary, SOURCE],
     );
     const id = r.rows[0].id as string;
     // A row from the upsert means the bill is new, or its title or summary (what the topic classifier reads) changed.
@@ -170,7 +184,7 @@ export function sqlCountyStore(
              worked_out = EXCLUDED.worked_out, confirmed_from = EXCLUDED.confirmed_from`,
           [
             billId, rc.externalVoteId, rc.question, rc.meetingDate, rc.outcome, rc.tally.yes, rc.tally.no, rollCallId,
-            documentId, JSON.stringify(rows), COUNTY_SOURCE,
+            documentId, JSON.stringify(rows), SOURCE,
           ],
         );
       }

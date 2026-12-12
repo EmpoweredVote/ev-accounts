@@ -14,14 +14,13 @@
  * level of the ITEM, from legislative_bills.jurisdiction, never the person's current seat.
  */
 
-export type Level = 'federal' | 'state' | 'local';
+import { levelOfJurisdiction, type Level } from './jurisdiction.js';
 
-/** The level of an item from legislative_bills.jurisdiction (same reading as codebook.ts renderBill). */
+export type { Level };
+
+/** The level of an item from legislative_bills.jurisdiction (same reading as codebook.ts renderBill). Throws on a key it cannot place. */
 export function jurisdictionLevel(j: string | null | undefined): Level {
-  const s = (j ?? '').trim();
-  if (s === 'federal') return 'federal';
-  if (/^(place|county|ocd-division):/.test(s) || /-[a-z]{2}$/.test(s)) return 'local';
-  return 'state';
+  return levelOfJurisdiction(j);
 }
 
 /**
