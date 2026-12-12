@@ -402,11 +402,21 @@ GRANT EXECUTE ON FUNCTION connect.caller_may_write() TO authenticated;
 -- function caller_may_write" INSTEAD of a clean denial. An error naming our function, surfacing
 -- in their product, for a request that should simply have been refused.
 --
--- 🔴 This is live, not theoretical: Civic Spaces' note 7 §4 enumerated their write surface and
---    FOUR of the fifteen paths are `{public}` — follows_insert_empowered, follows_delete_own,
---    friendships_update_accept, friendships_delete_own. Both teams read that as a missing `TO`
---    clause to be closed on its own merits (their note 7 §4, our reply 8 §5). If any of those
---    four is the first to be put behind this predicate, THAT is the shape that breaks.
+-- ⚠ THIS IS A GUARD AGAINST A FUTURE GRANT, NOT A LIVE BREAK — AND THE HEADER SAID OTHERWISE
+--   UNTIL 2026-12-12. It read "This is live, not theoretical", naming four of Civic Spaces'
+--   `{public}` paths. That was WRONG, and they measured why (their note 9 §3, our reply 10 §1):
+--   the TABLE ACL is checked BEFORE the policy is planned, so for a role holding no grant on the
+--   table the policy's function is never called at all. Measured on prod 2026-12-12, from the
+--   catalog (aclexplode over pg_class.relacl and pg_attribute.attacl, NOT information_schema,
+--   which only shows grants involving a currently enabled role):
+--     anon privileges anywhere in civic_spaces -> 0 table, 0 column
+--     🔵 control, same query: authenticated -> 50 entries across 12 tables. The zero is real.
+--   For the 42501 to reach anyone, a role must hold a write grant AND lack BYPASSRLS AND lack
+--   EXECUTE on this function. On their database that set is EMPTY today.
+--   ▶ So the clause is defence against `anon` ever gaining a grant in their schema — the Phase 18
+--     fact most likely to be revisited — not against anything that can happen now. They closed it
+--     anyway, and found SIX policies rather than the four we named: two SELECT policies carry the
+--     same `{public}` role list (their PR #211, merged, not applied).
 --
 -- ⚠ THE CAUTIOUS-LOOKING FIX IS THE WRONG ONE. Granting EXECUTE to anon would make the error go
 --   away, and it would do it by handing an anon caller a SECURITY DEFINER function that reads
@@ -414,6 +424,22 @@ GRANT EXECUTE ON FUNCTION connect.caller_may_write() TO authenticated;
 --   no claims, so it always answers false — which is exactly why nobody would ever look at it
 --   again. The `TO authenticated` clause belongs in their policy. Gate B is what stops this file
 --   from quietly acquiring that grant later.
+
+-- 🔴🔴 THE CEILING: EIGHT ROLES CARRY BYPASSRLS, SO THIS GATE IS NOT EVALUATED FOR THEM AT ALL.
+-- ----------------------------------------------------------------------------------------------
+-- Measured on prod 2026-12-12 (pg_roles.rolbypassrls), independently of Civic Spaces' note 9 §6,
+-- which reported the same eight:
+--   civic_spaces_app, ev_api, ev_ci_read, postgres, service_role, supabase_admin,
+--   supabase_etl_admin, supabase_read_only_user
+-- 🔴 TWO OF THE EIGHT ARE THE APPLICATION LOGINS — `civic_spaces_app` and `ev_api`. So every
+--    server-side write either team makes is ungated by every policy either team writes, this
+--    predicate included. For those roles a policy is not evaluated-and-refused; it is NOT
+--    EVALUATED. Reply 5 named three roles and was short by five.
+-- ⚠ This is not a defect and nothing here proposes changing it: the standing mirror (#2196) and
+--   our own admin writes must work whatever the member's standing is, and the alternative is
+--   worse. It is in the header because a later reader would otherwise infer that a suspended
+--   account cannot be written FOR, and that is not what this file buys. What it buys is a gate on
+--   `authenticated` browser traffic, by construction.
 
 COMMENT ON FUNCTION connect.caller_may_write() IS
   'May the CALLING account write? TRUE = yes. Resolves its own caller from request.jwt.claims '
