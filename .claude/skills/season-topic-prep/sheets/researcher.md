@@ -8,6 +8,11 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - ⚠ The design spec (§3.1) proposed a second source; it was not adopted, and that difference has misled runners.
 - **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Evidence rules, seatability test, pilots and the open" (ruled 2026-10-08), ruling §3.1 of `docs/superpowers/specs/2026-10-07-season3-design.md`.
 - **Scope:** every topic and level.
+### E2 — joint evidence (coding.e2-joint-evidence)
+- **Ruling (adopted as written):** several instruments may together seat a compound rung that no one of them meets in full. Each clause of the rung must be met positively, with a verbatim quote; no clause of another rung on the same side may be met; no passage may contradict another; every passage used goes in `rests_on`; and the tier is always `single-source`. The six conditions, as the codebook states them, are in `docs/codebook/stance-and-quote-codebook.md` V4.2 "Joint evidence"; where this entry and the codebook differ, the codebook wins. A clause left unmet keeps the row BLANK `compound-partial`.
+- It changed coding results, so the codebook went to 0.5, with a small gold round on E2 cases.
+- **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Evidence rules, seatability test, pilots and the open" (ruled 2026-10-08), ruling §3 of `docs/superpowers/specs/2026-10-07-season3-design.md`; in the codebook from 0.5.
+- **Scope:** every topic and level.
 ### Research inline, one politician per run (research-stances.inline-one-per-run)
 **Research inline, one politician per run** (ruling 2026-08-24, reaffirmed 2026-09-23). Never
 dispatch a sub-agent for research, for the 4a(ii) judgment pass, or for the 4e audit judgment.
