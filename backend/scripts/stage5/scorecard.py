@@ -2,12 +2,17 @@
 every other stage calls it by hand at its lessons step.
 
 usage: python3 -I scripts/stage5/scorecard.py add --topic k --stage s [--unit xx] --session <jsonl>...
-           [--in-scope N --placed N --blank N] [--proposals id,id] [--one-person N] [--lessons N] [--out <tsv>]
+           [--in-scope N --placed N --blank N] [--proposals id,id] [--one-person N] [--lessons N] [--question-files N]
+           [--out <tsv>]
 
 --session   each main transcript of the run. Weighted units add up the sessions and their subagents; hours = the
-            last turn minus the first turn across the sessions; questions and waits of 5 minutes or more are what
+            last turn minus the first turn across the sessions; waits of 5 minutes or more are what
             close_state.read_session counts.
---out       default ~/Documents/GitHub/.planning/research/scorecard.tsv
+questions   AskUserQuestion calls in the --session transcripts (close_state.read_session), plus --question-files N
+            (the STOP question files the run wrote; close_state.py counts <xx>/desk/QUESTION-*.md written in the
+            sessions' window). A question asked in plain chat text is not counted.
+--out       default ~/Documents/GitHub/.planning/research/scorecard.tsv. Refused (exit 2) when STAGE5_TEST=1, which
+            check_tools.py sets for its whole run, so a check never writes the real scorecard.
 A count nobody gave is an empty cell, never 0. The header is written only when the file is new or empty; a file whose
 header differs is refused (exit 2) so rows never land misaligned.
 """
@@ -17,7 +22,7 @@ from _args import opt, opts
 import stage5_usage as U
 import close_state as CS
 
-USAGE = 'scorecard.py add --topic k --stage s [--unit xx] --session <jsonl>... [--in-scope N --placed N --blank N] [--proposals id,id] [--one-person N] [--lessons N] [--out <tsv>]'
+USAGE = 'scorecard.py add --topic k --stage s [--unit xx] --session <jsonl>... [--in-scope N --placed N --blank N] [--proposals id,id] [--one-person N] [--lessons N] [--question-files N] [--out <tsv>]'
 COLS = 'date topic stage unit sessions weighted_units hours questions proposal_ids waits_5min in_scope placed blank one_person lessons'.split()
 DEFAULT_OUT = '~/Documents/GitHub/.planning/research/scorecard.tsv'
 
@@ -39,6 +44,9 @@ def main():
     if not sessions: raise SystemExit(f'--session is required. usage: {USAGE}')
     for s in sessions:
         if not os.path.exists(s): raise SystemExit(f'--session {s}: no such file')
+    if not opt('--out') and os.environ.get('STAGE5_TEST') == '1':
+        print(f'STAGE5_TEST=1 (a check run): refusing the default scorecard {DEFAULT_OUT}; pass --out <tsv>. Nothing written.', file=sys.stderr)
+        return 2
     out = os.path.expanduser(opt('--out') or DEFAULT_OUT)
     header = '\t'.join(COLS)
     if os.path.exists(out) and os.path.getsize(out):
@@ -57,7 +65,7 @@ def main():
         asked += len(a); waits += len(w)
     hours = round((CS.ts(max(lasts)) - CS.ts(min(firsts))).total_seconds() / 3600, 2) if firsts and lasts else ''
     row = {'date': datetime.date.today().isoformat(), 'topic': topic, 'stage': stage, 'unit': opt('--unit') or '',
-           'sessions': len(sessions), 'weighted_units': round(total), 'hours': hours, 'questions': asked,
+           'sessions': len(sessions), 'weighted_units': round(total), 'hours': hours, 'questions': asked + int(count('--question-files') or 0),
            'proposal_ids': opt('--proposals') or '', 'waits_5min': waits, 'in_scope': count('--in-scope'),
            'placed': count('--placed'), 'blank': count('--blank'), 'one_person': count('--one-person'), 'lessons': count('--lessons')}
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)

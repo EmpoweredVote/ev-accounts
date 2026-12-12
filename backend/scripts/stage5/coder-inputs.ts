@@ -4,7 +4,11 @@
  *   npx tsx scripts/stage5/coder-inputs.ts --config <stage5>/coder-config.json --rulings <stage5>/coder-rulings.md \
  *     --roster <stage5>/roster.tsv [--roster <more.tsv>] --ids <ids file> --unit state:mo --name mo \
  *     --out <stage5>/code-briefs --coded-dir <stage5>/coded [--size 20] [--store <source-store dir>] [--record-only]
- *     [--bill-table <stage5>/bill-table-xx.json] [--with-summary [--sides "1,2,3/4,5"]]
+ *     [--bill-table <stage5>/bill-table-xx.json] [--with-summary [--sides "1,2,3/4,5"]] [--cases <stage5>/one-person-cases.tsv]
+ *
+ * One-person cases (spec 2026-12-11 section 6.4, lib/stage5OnePerson.ts): a person with an unreleased row in --cases
+ * (default one-person-cases.tsv beside --config) is held: in no batch, never coded, and listed with the causes in
+ * <out>/<name>-held.tsv. No cases file: no holds; a malformed one: an error.
  *
  * For each batch of `--size` people it writes, in `--out`:
  *   <name>-NN.findings.json  this topic's findings for the batch, compacted (lib/stage5CoderInputs.ts)
@@ -26,7 +30,9 @@ import { dirname, join } from 'node:path';
 import { summaryJobSection, withSummaryJob } from '../lib/stage5CoderSummary.js';
 import { batchLine, collapseBatch, collapsedRoundTripProblems, compactBatch, filterRulings, onTopic, roundTripProblems, type BillTableRow, type CollapsedBatch, type CompactBatch } from '../lib/stage5CoderInputs.js';
 import { rulingsPartsText } from '../lib/stage5RulingsParts.js';
+import { CASES_FILE, heldTsv, readHolds, splitHeld } from '../lib/stage5OnePerson.js';
 import { REPO, STORE, findingsFileSize, instrumentIndex, parseArgs, readConfig, readPersonFindings, readRosters } from './coder-io.js';
+import { readGeneratedCoderRulings } from '../rulings/sheets.js';
 
 const TEMPLATE = join(REPO, '.claude/skills/season-topic-prep/templates/stage5-coder-prompt.md');
 const RULINGS_MD = join(REPO, '.claude/skills/season-topic-prep/RULINGS.md');
@@ -88,6 +94,8 @@ function main() {
     return v;
   };
   const config = readConfig(one('config'));
+  // Only the generated sheet briefs a coder (final review I1): checked before anything is written.
+  const rulingsText = readGeneratedCoderRulings(one('rulings'));
   const unit = one('unit');
   const name = one('name');
   const out = one('out');
@@ -96,9 +104,14 @@ function main() {
   const store = one('store', STORE);
   const rosters = readRosters((flags.get('roster') ?? []).flatMap((r) => r.split(',')));
   if (!rosters.size) throw new Error('--roster is required');
-  const listed = readFileSync(one('ids'), 'utf8').split(/\s+/).filter(Boolean);
-  const missing = listed.filter((p) => !rosters.has(p));
+  const listed0 = readFileSync(one('ids'), 'utf8').split(/\s+/).filter(Boolean);
+  const missing = listed0.filter((p) => !rosters.has(p));
   if (missing.length) throw new Error(`not on any roster: ${missing.join(', ')}`);
+  // One-person cases: the spoke stays blank. A held person is in no batch (spec 6.4).
+  const { kept: listed, held } = splitHeld(listed0, readHolds(one('cases', join(dirname(one('config')), CASES_FILE))));
+  mkdirSync(out, { recursive: true });
+  writeFileSync(join(out, `${name}-held.tsv`), heldTsv(held));
+  if (held.length) console.log(`held, one-person cases (spoke stays blank; not coded): ${held.length} -> ${join(out, `${name}-held.tsv`)}: ${held.map((h) => `${h.pid} (${h.causes.join(', ')})`).join('; ')}`);
   const config0 = readConfig(one('config'));
   // The record-first pass codes only people with a record on file; the rest go straight to the search list.
   const ids = recordOnlyFlag(flags) ? listed.filter((p) => onTopic(readPersonFindings(store, p), config0.topic_key, new Set(['record'] as const)).length) : listed;
@@ -119,7 +132,7 @@ function main() {
     console.log(`warning: ${msg}; their brief lines name no office`);
   }
   const kinds = recordOnly ? new Set(['record'] as const) : undefined;
-  const rulings = filterRulings(readFileSync(one('rulings'), 'utf8'), unit);
+  const rulings = filterRulings(rulingsText, unit);
   if (recordOnly) rulings.text = RECORD_ONLY_NOTE + rulings.text;
   const tablePath = flags.get('bill-table')?.[0];
   const table = tablePath ? (JSON.parse(readFileSync(tablePath, 'utf8')) as { bills: Record<string, BillTableRow> }).bills : undefined;

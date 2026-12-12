@@ -198,6 +198,18 @@ describe('writeCoderRulings', () => {
     expect(out).toContain('[s5]'); // its section is not a brief part
   });
 
+  it('a local-root ruling is never "in the brief": RULINGS.md does not carry it, so the sheet must (I8)', () => {
+    const out = coderSheet(
+      [
+        mk('local-reading', { root: 'local', section: 'topic-scoped-readings', title: 't — a local reading', scope: { topics: ['t'] } }),
+        mk('local-coding', { root: 'local', section: 'coding-rulings', scope: { topics: ['t'] } }),
+      ],
+      't',
+    );
+    expect(out).toContain('[local-reading]');
+    expect(out).toContain('[local-coding]');
+  });
+
   it('coder sheet names the ruling when its coder_line is missing', () => {
     expect(() => coderSheet([mk('bad', { coder_line: undefined, scope: { topics: ['t'] } })], 't')).toThrow(/bad.*coder_line/);
   });

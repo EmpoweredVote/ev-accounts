@@ -4,7 +4,7 @@
  * summaries, task 8).
  *
  *   npx tsx scripts/stage5/summary-write.ts --profile <stage5>/topic-profile.json --batch <name>
- *     [--check-db] [--apply --yes "<runner's words>"] [--editor-id <uuid>]
+ *     [--check-db] [--apply --yes "<runner's words>"] [--editor-id <uuid>] [--unit <xx>]
  *
  * The check set for each summary is one JSON file per Claude check in `<batch>/claude-checks/` (an object or an array;
  * a missing `checker` is filled with "claude-subagent:<file name>" and a missing `at` with the file's mtime; each must
@@ -20,20 +20,28 @@
  * Dry run (default): writes PREVIEW.md (table, then each passed summary with numbered sources) and held.md (each held
  * or failed person, every failing sentence, every checker's reason) and prints the all-pass rate (both Claude checks
  * present and passing, no other check failing) and how often the two Claude checks agree (summary-level pass/fail),
- * plus each outside family's agreement with Claude where it checked anything. PREVIEW.md carries both. No writes.
+ * plus each outside family's agreement with Claude where it checked anything. PREVIEW.md carries both. No database
+ * writes; the only file outside the batch it touches is `<stage5>/one-person-cases.tsv` (withheld, below).
  * Apply: needs `--yes` with the runner's words; the season must be the draft one (assertDraftSeason). In ONE
  * transaction: SELECT each passed person's current reasoning/sources, append them to `old-context.jsonl`, then
  * `UPDATE ... WHERE politician_id, topic_id, season_id`. A person with no context row in the season is refused, except a
  * doesnt-fit person whose outcome the database records for this season and who has no answer for the topic in any
  * season: for them it INSERTs the blank answer (value 0) and the context row with the checked summary, needs
  * `--editor-id`, and records each pair first in `created-rows.jsonl` (ruling 2026-12-01). A summary never creates a seat.
- * Check-db (`--check-db`, no `--yes`): the same transaction and checks, then ROLLBACK; writes no file.
+ * Check-db (`--check-db`, no `--yes`): the same transaction and checks, then ROLLBACK; it writes no write-log file, but
+ * like every run it writes the reports and appends any withheld summary to `one-person-cases.tsv`.
+ * Withheld (spec 2026-12-11 section 6.4): when one Claude check passes a summary and the other fails it, and no other
+ * check failed, the summary is `withheld`: treated as not shown, nothing is written for it, and it never stops the run.
+ * Each is appended as a one-person case (`one_person.py add --cause summary-checkers-disagree`, unit `--unit`, default the
+ * batch name) to `<stage5>/one-person-cases.tsv`; `review.md` is the case's evidence file. A ruling line in
+ * `rulings.jsonl` still releases one exact text. If the case cannot be recorded, the run fails (exit 1) before any write.
  * Exit 2: bad arguments. Exit 1: refused.
  */
 import { z } from 'zod';
 import { randomUUID } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { appendFileSync, existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { assertDraftSeason } from '../lib/stage5Write.js';
 import { shownSha256 } from '../lib/stage5QuoteCheck.js';
@@ -62,16 +70,16 @@ type OutsideFamily = Exclude<Family, 'claude'>;
 export type FamilyAgreement = Record<Family, { agree: number; both: number }>;
 interface PersonRow { politician_id: string; name?: string; outcome?: string }
 export interface Batch { dir: string; summaries: SummaryRow[]; checks: SummaryCheck[]; people: Map<string, PersonRow>; problems: string[]; rulings: RunnerRuling[] }
-export type Verdict = 'passed' | 'held' | 'failed' | 'review';
+export type Verdict = 'passed' | 'held' | 'failed' | 'withheld';
 export interface Evaluated {
   summary: SummaryRow; verdict: Verdict; allAgree: boolean; problems: string[]; checks: SummaryCheck[];
-  /** The runner's ruling that settled a review, if any. */
+  /** Chris's ruling (rulings.jsonl) that released or failed a withheld summary, if any. */
   ruling?: RunnerRuling;
 }
 
 /**
- * The runner's ruling on a summary the two Claude checks disagreed on (`review`), one line of `<batch>/rulings.jsonl`.
- * It counts only for the exact text (`text_sha256`) and only on a `review` row; it never turns a `failed` or `held`
+ * A ruling on a summary the two Claude checks disagreed on (`withheld`), one line of `<batch>/rulings.jsonl`.
+ * It counts only for the exact text (`text_sha256`) and only on a `withheld` row; it never turns a `failed` or `held`
  * row into a pass. If any ruling for the text says fail, the row fails.
  */
 export const RunnerRulingSchema = z.object({
@@ -193,12 +201,13 @@ export function evaluate(summaries: SummaryRow[], checks: SummaryCheck[], requir
       .filter((c) => c.politician_id === s.politician_id && c.topic_key === s.topic_key && c.text_sha256 === real)
       .map((c) => requireCoverage(c, nSentences));
     let verdict: Verdict = problems.length ? 'held' : summaryVerdict(mine, real, required);
-    // The two Claude checks disagree and nothing else failed: the runner decides (review.md, rulings.jsonl).
+    // The two Claude checks disagree and nothing else failed: withheld, not shown, and listed as a one-person case
+    // (spec 6.4). review.md is the case's evidence; a rulings.jsonl line can still release this exact text.
     const claude = mine.filter((c) => c.family === 'claude');
     if (verdict === 'failed' && claude.some(failedCheck) && claude.some((c) => !failedCheck(c))
-      && !mine.some((c) => c.family !== 'claude' && failedCheck(c)) && missingChecks(mine, required).length === 0) verdict = 'review';
+      && !mine.some((c) => c.family !== 'claude' && failedCheck(c)) && missingChecks(mine, required).length === 0) verdict = 'withheld';
     let ruling: RunnerRuling | undefined;
-    if (verdict === 'review') {
+    if (verdict === 'withheld') {
       const mineR = rulings.filter((r) => r.politician_id === s.politician_id && r.text_sha256 === real);
       ruling = mineR.find((r) => r.decision === 'fail') ?? mineR.find((r) => r.decision === 'pass');
       if (ruling) verdict = ruling.decision === 'pass' ? 'passed' : 'failed';
@@ -257,14 +266,14 @@ export function familyAgreementText(fa: FamilyAgreement): string {
   return parts.join('; ');
 }
 
-export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: string): { agreement: number; familyAgreement: FamilyAgreement; passed: number; held: number; failed: number; review: number } {
+export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: string): { agreement: number; familyAgreement: FamilyAgreement; passed: number; held: number; failed: number; withheld: number } {
   const name = (id: string) => b.people.get(id)?.name ?? id;
   const outcome = (id: string) => b.people.get(id)?.outcome ?? '';
   const agreement = agreementRate(ev.map((e) => ({ all_agree: e.allAgree })));
   const fa = familyAgreement(ev);
   const passed = ev.filter((e) => e.verdict === 'passed');
   const notPassed = ev.filter((e) => e.verdict === 'held' || e.verdict === 'failed');
-  const inReview = ev.filter((e) => e.verdict === 'review');
+  const withheld = ev.filter((e) => e.verdict === 'withheld');
   const table = ['| Person | Outcome | Verdict | Every check agrees |', '| --- | --- | --- | --- |',
     ...ev.map((e) => `| ${name(e.summary.politician_id)} | ${outcome(e.summary.politician_id)} | ${e.verdict} | ${e.allAgree ? 'yes' : 'no'} |`)].join('\n');
   const preview = [
@@ -272,7 +281,7 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
     `${passed.length} of ${ev.length} passed every check. All-pass rate ${(agreement * 100).toFixed(0)}% (both Claude checks present and passing, and no other check failing).`, '',
     `Verdict agreement, per summary: ${familyAgreementText(fa)}.`, '', table, '',
     ...passed.flatMap((e) => [
-      `## ${name(e.summary.politician_id)}`, '', ...(e.ruling ? [`(The checks disagreed; runner ruled pass: ${e.ruling.reason})`, ''] : []), e.summary.text, '',
+      `## ${name(e.summary.politician_id)}`, '', ...(e.ruling ? [`(The checks disagreed; Chris ruled pass: ${e.ruling.reason})`, ''] : []), e.summary.text, '',
       ...e.summary.sources.map((u, i) => `${i + 1}. ${u}`), '',
     ]),
   ].join('\n');
@@ -294,11 +303,13 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
     })].join('\n');
   writeFileSync(join(dir, 'held.md'), heldMd);
 
-  // review.md: the two Claude checks disagreed. Per sentence any check failed, every check's verdict and reason.
-  const reviewMd = [`# Summaries for the runner to rule on: ${topicKey}`, '',
-    `${inReview.length} of ${ev.length}. The two Claude checks disagreed on each. To rule, add one line per person to`,
-    '`rulings.jsonl` in this folder and run the dry run again. A ruling counts only for this exact text.', '',
-    ...inReview.flatMap((e) => {
+  // review.md: the evidence for each withheld summary (the two Claude checks disagreed). Per sentence any check failed,
+  // every check's verdict and reason. Each is also a one-person case (one-person-cases.tsv); nothing is written for it.
+  const reviewMd = [`# Withheld summaries (the two Claude checks disagreed): ${topicKey}`, '',
+    `${withheld.length} of ${ev.length}. Each is not shown, and is listed in one-person-cases.tsv (cause summary-checkers-disagree).`,
+    'To release one text later, Chris adds one line per person to `rulings.jsonl` in this folder and the dry run is run',
+    'again. A ruling counts only for this exact text.', '',
+    ...withheld.flatMap((e) => {
       const sents = e.summary.sentences ?? splitSentences(e.summary.text);
       const lines = [`## ${name(e.summary.politician_id)} (${e.summary.politician_id})`, '', e.summary.text, ''];
       const failing = [...new Set(e.checks.flatMap((c) => c.sentences.filter((x) => x.verdict === 'fail').map((x) => x.index)))].sort((a, z) => a - z);
@@ -313,7 +324,7 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
       return lines;
     })].join('\n');
   writeFileSync(join(dir, 'review.md'), reviewMd);
-  return { agreement, familyAgreement: fa, passed: passed.length, held: ev.filter((e) => e.verdict === 'held').length, failed: ev.filter((e) => e.verdict === 'failed').length, review: inReview.length };
+  return { agreement, familyAgreement: fa, passed: passed.length, held: ev.filter((e) => e.verdict === 'held').length, failed: ev.filter((e) => e.verdict === 'failed').length, withheld: withheld.length };
 }
 
 export interface WriteResult { written: string[]; created: string[]; refused: { politician_id: string; reason: string }[] }
@@ -407,15 +418,49 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
   return { written, created, refused };
 }
 
-export interface RunResult extends WriteResult { applied: boolean; checkedDb: boolean; passed: number; held: number; failed: number; review: number; agreement: number; familyAgreement: FamilyAgreement; problems: string[] }
+export interface RunResult extends WriteResult { applied: boolean; checkedDb: boolean; passed: number; held: number; failed: number; withheld: number; cases: { added: number; listed: number }; agreement: number; familyAgreement: FamilyAgreement; problems: string[] }
 
-export async function run(o: { profile: string; batch: string; q?: Query; apply?: boolean; yes?: string; editorId?: string; checkDb?: boolean }): Promise<RunResult> {
+const ONE_PERSON = join(dirname(fileURLToPath(import.meta.url)), 'one_person.py');
+
+/**
+ * Append each withheld summary as a one-person case (cause summary-checkers-disagree): python3 -I one_person.py add,
+ * an argument list, no shell. Any failure throws, so the run stops before any write and no case is lost silently.
+ */
+export function addWithheldCases(stage5: string, unit: string, rows: Evaluated[]): { added: number; listed: number } {
+  let added = 0; let listed = 0;
+  for (const e of rows.filter((x) => x.verdict === 'withheld')) {
+    const sents = e.summary.sentences ?? splitSentences(e.summary.text);
+    const sha = shownSha256(e.summary.text).slice(0, 12);
+    const side = (code: 'pass' | 'fail', cs: SummaryCheck[]) => `${code}|` + cs.map((c) => {
+      const bad = c.sentences.filter((x) => x.verdict === 'fail');
+      return `${c.checker}: ` + (bad.length ? bad.map((x) => `sentence ${x.index + 1} "${(sents[x.index] ?? '').slice(0, 120)}": ${x.reason}`).join('; ') : 'every sentence shown');
+    }).join(' / ') + ` (text ${sha})`;
+    const claude = e.checks.filter((c) => c.family === 'claude');
+    const findings = [...new Set((e.summary.cites ?? []).flat())].join(',');
+    const args = ['-I', ONE_PERSON, 'add', '--stage5', stage5, '--person', e.summary.politician_id, '--unit', unit,
+      '--cause', 'summary-checkers-disagree', '--findings', findings,
+      '--sides', side('pass', claude.filter((c) => !failedCheck(c))), side('fail', claude.filter(failedCheck)), '--from', 'summary-write'];
+    let out: string;
+    try {
+      out = execFileSync('python3', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    } catch (err) {
+      const x = err as { status?: number; stderr?: string; message: string };
+      throw new Error(`could not add ${e.summary.politician_id} to one-person-cases.tsv (one_person.py exit ${x.status ?? '?'}: ${(x.stderr || x.message).replace(/\s+/g, ' ').trim()}); nothing written`, { cause: err });
+    }
+    if (out.startsWith('added')) added += 1; else listed += 1;
+  }
+  return { added, listed };
+}
+
+export async function run(o: { profile: string; batch: string; q?: Query; apply?: boolean; yes?: string; editorId?: string; checkDb?: boolean; unit?: string }): Promise<RunResult> {
   const profile = JSON.parse(readFileSync(o.profile, 'utf8')) as { topic_key: string; stage5: string };
   if (o.apply && !(o.yes ?? '').trim()) throw new Error('--apply needs --yes "<the runner\'s words>"; nothing written');
   const dir = join(profile.stage5, 'summaries', o.batch);
   const b = loadBatch(dir);
   const ev = evaluate(b.summaries, b.checks, REQUIRED, profile.topic_key, (pid) => readCodeRecord(join(profile.stage5, 'codes', `${pid}.json`)), b.rulings);
   const rep = writeReports(dir, b, ev, profile.topic_key);
+  // Before any write: a withheld summary that cannot be recorded as a case stops the run.
+  const cases = addWithheldCases(profile.stage5, o.unit ?? o.batch, ev);
   let result: WriteResult = { written: [], created: [], refused: [] };
   if (o.checkDb && !o.apply) {
     if (!o.q) throw new Error('--check-db needs a database connection');
@@ -432,43 +477,45 @@ export async function run(o: { profile: string; batch: string; q?: Query; apply?
     result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId, runId });
     appendFileSync(join(dir, 'write-log.jsonl'), JSON.stringify({ run_id: runId, at: new Date().toISOString(), yes: o.yes, written: result.written, created: result.created, refused: result.refused }) + '\n');
   }
-  return { ...result, applied: !!o.apply, checkedDb: !!o.checkDb && !o.apply, ...rep, problems: b.problems };
+  return { ...result, applied: !!o.apply, checkedDb: !!o.checkDb && !o.apply, ...rep, cases, problems: b.problems };
 }
 
 async function main(argv: string[]): Promise<void> {
   const { flags } = parseArgs(argv);
   const last = (k: string) => flags.get(k)?.[flags.get(k)!.length - 1];
   const profile = last('profile'); const batch = last('batch');
-  if (!profile || !batch) { console.error('usage: summary-write.ts --profile <topic-profile.json> --batch <name> [--check-db] [--apply --yes "<runner\'s words>"] [--editor-id <uuid>]'); process.exit(2); }
+  if (!profile || !batch) { console.error('usage: summary-write.ts --profile <topic-profile.json> --batch <name> [--check-db] [--apply --yes "<runner\'s words>"] [--editor-id <uuid>] [--unit <xx>]'); process.exit(2); }
   const apply = flags.has('apply');
   const checkDb = flags.has('check-db');
   const editorId = last('editor-id');
+  const unit = last('unit');
   if (apply || checkDb) {
     if (apply && !(last('yes') ?? '').trim()) { console.error('--apply needs --yes "<the runner\'s words>"; nothing written'); process.exit(1); }
     const { pool } = await import('../../src/lib/db.js');
     const client = await pool.connect();
     const q: Query = (sql, params) => client.query(sql, params as unknown[]);
-    try { await finish(await run({ profile, batch, q, apply, yes: last('yes'), editorId, checkDb })); } finally { client.release(); await pool.end(); }
+    try { await finish(await run({ profile, batch, q, apply, yes: last('yes'), editorId, checkDb, unit })); } finally { client.release(); await pool.end(); }
     return;
   }
-  await finish(await run({ profile, batch }));
+  await finish(await run({ profile, batch, unit }));
 }
 
 /** The run's one-line tally: counts, the all-pass rate, how often the two Claude checks agree, and any outside family's agreement. */
-export function summaryLine(r: Pick<RunResult, 'passed' | 'held' | 'failed' | 'agreement' | 'familyAgreement'> & { review?: number }): string {
-  return `passed ${r.passed}, held ${r.held}, failed ${r.failed}, for the runner to rule on ${r.review ?? 0}; all-pass rate ${(r.agreement * 100).toFixed(0)}%; ${familyAgreementText(r.familyAgreement)}`;
+export function summaryLine(r: Pick<RunResult, 'passed' | 'held' | 'failed' | 'agreement' | 'familyAgreement'> & { withheld?: number }): string {
+  return `passed ${r.passed}, held ${r.held}, failed ${r.failed}, withheld ${r.withheld ?? 0} (checks disagree: one-person cases, not shown); all-pass rate ${(r.agreement * 100).toFixed(0)}%; ${familyAgreementText(r.familyAgreement)}`;
 }
 
 function finish(r: RunResult): void {
   for (const p of r.problems) console.log(`WARNING: ${p}`);
   console.log(summaryLine(r));
+  if (r.withheld) console.log(`one-person cases: ${r.cases.added} added, ${r.cases.listed} already listed (one-person-cases.tsv; evidence in review.md)`);
   if (r.applied || r.checkedDb) {
     const would = r.checkedDb ? 'would ' : '';
     console.log(`${would}update ${r.written.length}: ${r.written.join(', ')}`);
     console.log(`${would}create blank rows for ${r.created.length}: ${r.created.join(', ')}`);
     for (const x of r.refused) console.log(`REFUSED ${x.politician_id}: ${x.reason}`);
     if (r.checkedDb) console.log('check-db: rolled back; nothing written to the database.');
-  } else console.log('dry run: nothing written to the database. See PREVIEW.md and held.md.');
+  } else console.log('dry run: nothing written to the database. See PREVIEW.md, held.md and review.md.');
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -10,6 +10,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { dump, JSON_SCHEMA, load as yamlLoad } from 'js-yaml';
+import { nameHits } from './names.js';
 import { flag, repoGitRoot } from './store.js';
 
 export const DUE_AT = 5;
@@ -43,6 +44,10 @@ function add(args: string[]): number {
   if (!safe.test(topic) || topic.includes('..')) throw new Error(`--topic "${topic}" must match ^[a-z0-9][a-z0-9._-]*$ (it goes in the file name)`);
   if (!safe.test(stage) || stage.includes('..')) throw new Error(`--stage "${stage}" must match ^[a-z0-9][a-z0-9._-]*$ (it goes in the file name)`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`--date "${date}" must be YYYY-MM-DD`);
+  for (const [name, v] of [['--what', what], ['--change', change], ['--unit', unit]] as const) {
+    const hits = nameHits(v);
+    if (hits.length) throw new Error(`${name} looks like it names a person (${hits.join('; ')}); the repo is public, so a lesson never names one. Nothing written.`);
+  }
   const dir = lessonsDir(args);
   mkdirSync(dir, { recursive: true });
   const stem = `${date}-${topic}-${stage}`;

@@ -4,7 +4,7 @@ earlier misses the close-out (Missouri 1.4M weighted units, California 1.0M, Was
 
 usage: python3 -I scripts/stage5/close_state.py --profile <topic-profile.json> --state xx --session <main .jsonl>...
                                                 [--leg A|B] [--batch xx-01] [--out <dir>] [--projects <dir>]... [--force]
-                                                [--scorecard-out <tsv>]
+                                                [--scorecard-out <tsv>] [--local-root <dir>]
 
 --profile  the topic's profile (see session_card.py). It gives the topic key and the stage5 folder; nothing here
            names a topic, a ladder side or a rung.
@@ -14,7 +14,12 @@ usage: python3 -I scripts/stage5/close_state.py --profile <topic-profile.json> -
 --out      default <stage5>/<xx>.
 
 Leg B then appends one row to the scorecard (scorecard.py; --scorecard-out overrides the file). A failed row is a
-warning and a non-zero exit AFTER the files below are written.
+warning and a non-zero exit AFTER the files below are written. With STAGE5_TEST=1 (check_tools.py sets it) leg B
+refuses to start without --scorecard-out, so a check never writes the real scorecard. The row carries, besides what
+the transcripts give: one_person = rows of <stage5>/one-person-cases.tsv for this unit dated (by local day) inside the
+sessions' window, first turn to last turn; proposal_ids = the proposal files under <local root>/proposals/ (default
+~/Documents/GitHub/.planning/research/rulings-local, --local-root) last changed inside that window, empty when the
+local root is absent; questions = AskUserQuestion calls plus the <xx>/desk/QUESTION-*.md files written in the window.
 
 It reads files only and writes four, all under --out or <stage5>:
   usage-<xx>.json (or usage-A.json)   stage5_usage.py's own output, plus each session and each wave folder apart
@@ -103,6 +108,40 @@ def run(tool, *args):
     return p.stdout
 
 
+LOCAL_ROOT = '~/Documents/GitHub/.planning/research/rulings-local'   # rulings/store.ts defaultLocalRoot
+CASES = 'one-person-cases.tsv'; CASES_HEADER = 'date\tperson\tunit\tcause\tfindings\tside_a\tside_b\tfrom'   # one_person.py
+
+
+def mtime(path): return datetime.datetime.fromtimestamp(os.path.getmtime(path), datetime.timezone.utc)
+
+
+def one_person_rows(S, xx, w0, w1):
+    """Rows of <stage5>/one-person-cases.tsv for unit xx whose date falls in the sessions' window, by LOCAL day (a case
+    row has a date, not a time, and one_person.py writes the local date). No file: 0. A header that differs: exit, naming the file."""
+    path = os.path.join(S, CASES)
+    if not os.path.exists(path) or not os.path.getsize(path): return 0
+    lines = open(path, encoding='utf-8').read().splitlines()
+    if lines[0] != CASES_HEADER: raise SystemExit(f'{path}: header is not the one-person header; the scorecard row was not added')
+    # one_person.py dates a row with the LOCAL day (date.today()), so read the window as local days too: an evening
+    # session in the Americas runs past UTC midnight.
+    d0, d1 = w0.astimezone().date().isoformat(), w1.astimezone().date().isoformat()
+    n = 0
+    for i, l in enumerate(lines[1:], start=2):
+        if not l.strip(): continue
+        v = l.split('\t')
+        if len(v) != 8: raise SystemExit(f'{path} line {i}: {len(v)} columns, not 8; the scorecard row was not added')
+        if v[2].lower() == xx and d0 <= v[0] <= d1: n += 1
+    return n
+
+
+def proposal_ids(local_root, w0, w1):
+    """Ids of the proposal files under <local root>/proposals/ last changed inside the window (raised or answered then).
+    None when the local root is absent (not measured). A proposal accepted in the window has left proposals/ and is not
+    counted here."""
+    if not os.path.isdir(local_root): return None
+    return sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(local_root, 'proposals', '*.md')) if w0 <= mtime(p) <= w1)
+
+
 def k(n): return f'{n:,.0f}'
 def m(n): return f'{n / 1e6:.2f}M'
 
@@ -113,6 +152,9 @@ def main():
     prof = load_profile(os.path.abspath(opt('--profile', required=True, usage=USAGE)))
     xx = opt('--state', required=True, usage=USAGE).lower()
     leg = (opt('--leg') or 'B').upper()
+    if leg == 'B' and not opt('--scorecard-out') and os.environ.get('STAGE5_TEST') == '1':
+        print('STAGE5_TEST=1 (a check run): leg B would add a row to the real scorecard; pass --scorecard-out <tsv>. Nothing written.', file=sys.stderr)
+        return 2
     sessions = [os.path.abspath(s) for s in opts('--session')]
     if not sessions or leg not in ('A', 'B'): raise SystemExit(USAGE)
     for s in sessions:
@@ -260,8 +302,16 @@ def main():
     # 6. the scorecard row, last, so a failure here never loses the files above (spec 2026-12-11 section 6.7). Placed and
     # blank are not measured here: they stay empty.
     if leg == 'B':
+        w0, w1 = ts(start), ts(max(p['last'] for p in per_session if p['last']))
+        one_person, proposals = one_person_rows(S, xx, w0, w1), proposal_ids(os.path.expanduser(opt('--local-root') or LOCAL_ROOT), w0, w1)
+        qnew = [q for q in qfiles if w0 <= mtime(q) <= w1]
+        print(f'scorecard: {one_person} one-person case row(s) for {xx} dated {w0.astimezone().date()}..{w1.astimezone().date()} (local); '
+              f'proposals in the window: {",".join(proposals) if proposals is not None else "local root absent, not counted"}; '
+              f'{len(qnew)} question file(s) written in the window')
         sc = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'scorecard.py'), 'add', '--topic', topic, '--stage', '5', '--unit', xx,
                              '--in-scope', str(people), *[x for s in sessions for x in ('--session', s)],
+                             '--one-person', str(one_person), '--question-files', str(len(qnew)),
+                             *(['--proposals', ','.join(proposals)] if proposals else []),
                              *(['--out', opt('--scorecard-out')] if opt('--scorecard-out') else [])], capture_output=True, text=True)
         print((sc.stdout or '').strip())
         if sc.returncode != 0:

@@ -45,7 +45,7 @@ by hand and writes them down at hand-over (step A6).
 | # | When | The runner decides |
 |---|---|---|
 | 0 | At the start | One standing yes for the state: set up, search, add sponsored bills, code, prepare the preview. |
-| 1 | After the bill table | Every flagged bill and both-sides pattern, and the stub list. |
+| 1 | After the bill table | Every flagged bill and the stub list. (Both-sides people are one-person cases: never asked.) |
 
 **Never wait for stop 1 inside this session.** Write the question sheet and the hand-over first (step A6), ask, and
 apply the answers as the last act.
@@ -94,11 +94,12 @@ a check that proved blind):
 - **8 table.** A state's note on how its texts mark changes goes in `{{S}}/{{xx}}/billtable-note.md` before the step.
   `check` must end at 0 problems. Then:
 
-**A5. Flags and questions.** `{{S}}/bill-questions-{{xx}}.md` lists every flagged bill, every both-sides person, and
-bills older than the data on disk. 🔴 **Each of those goes on the stop 1 sheet with its people** (hold them, drop
+**A5. Flags and questions.** `{{S}}/bill-questions-{{xx}}.md` lists every flagged bill and bills older than the data
+on disk. 🔴 **Each of those goes on the stop 1 sheet with its people** (hold them, drop
 the rung, or build a path): a page the reader opens is not a vote the recipe can place (Oregon: 9 people held at
 step 7). Settle each flag the rulings in `{{S}}/coder-rulings.md` settle. Write the rest as grouped questions, each
-with the people it affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md`. Detail: STAGE5 §3b.
+with the people it affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md`. Detail: STAGE5 §3b. Both-sides people are not in
+the file and never asked: `questions` adds them to `{{S}}/one-person-cases.tsv` (STAGE5 §4b).
 
 🔴 **A flag is an open question: any text in it keeps that bill's people out of the record script.** Close each
 one with `settle` (now for flags the rulings settle, after stop 1 for the rest); never write an answer into `flag`.
@@ -118,7 +119,11 @@ python3 -I scripts/stage5/bill_table.py check {{S}}/bill-table-{{xx}}.json --ids
 
 **A6. Hand-over, then stop 1.** Write `{{S}}/{{xx}}/HANDOVER-A.md` (ten parts, below). 🛑 **Stop 1:** show the
 questions and the stub list. On the answers: write each one word for word under `## {{STATE}} notes {state:{{xx}}}`
-in `{{S}}/coder-rulings.md`, naming every person a ruling is about; add a `per_vote` entry with `votes` (date, chamber, rung of each) to a bill-table
+in `{{S}}/coder-notes.md` (never in `coder-rulings.md`: it is generated, and a hand edit there is refused), naming
+every person a ruling is about; then rebuild the sheet with `npm run rulings --prefix backend -- build --coder-sheet {{S}} --topic {{TOPIC}}`.
+An answer that is a general rule (it would settle the same question for another person, state or topic) is also
+proposed (`npm run rulings --prefix backend -- propose …`, SKILL.md "How to ask for a ruling"), so it becomes a precedent.
+Add a `per_vote` entry with `votes` (date, chamber, rung of each) to a bill-table
 row when a ruling reads a vote differently; run `check` again; add the answers to the hand-over. Then write down what this session learned about the legislature, for
 every later topic: edit `{{LEG_PATH}}` (or start it with `python3 -I scripts/stage5/legislature.py new {{xx}} --name "{{STATE}}"`),
 set `verified` to today, and run `python3 -I scripts/stage5/legislature.py check {{xx}}`. Facts about the legislature

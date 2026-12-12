@@ -113,13 +113,13 @@ describe('summary-write', () => {
     expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('held');
   });
 
-  it('two Claude checks that disagree send the summary to review, not to failed', () => {
+  it('two Claude checks that disagree withhold the summary, not fail it', () => {
     const { dir } = setup({ skipClaude: ['p1'] });
     const sha = shownSha256(mkText('p1'));
     writeFileSync(join(dir, 'claude-checks', 'p1.1.json'), JSON.stringify({ ...check('p1', sha, 'claude'), checker: 'a' }));
     writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: 'b' }));
     const b = loadBatch(dir);
-    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('review');
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('withheld');
   });
 
   it('two failing Claude checks fail the summary; an outside fail beside a disagreement fails it too', () => {
@@ -136,10 +136,10 @@ describe('summary-write', () => {
     expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('failed');
   });
 
-  it('a runner ruling on the exact text settles a review; a ruling on other text does not', async () => {
+  it('a ruling on the exact text releases a withheld summary; a ruling on other text does not', async () => {
     const { profile, dir } = setup({ fails: { p2: 'claude', p3: 'claude' } });
     let r = await run({ profile, batch: 'b1' });
-    expect(r.review).toBe(2);
+    expect(r.withheld).toBe(2);
     const review = readFileSync(join(dir, 'review.md'), 'utf8');
     expect(review).toMatch(/Name p2[\s\S]*claude says unsupported[\s\S]*fine/);
     expect(review).toMatch(/rulings\.jsonl/);
@@ -149,12 +149,46 @@ describe('summary-write', () => {
     writeFileSync(join(dir, 'rulings.jsonl'), [rule('p2', 'pass'), rule('p3', 'pass', 'OTHER')].join('\n') + '\n');
     r = await run({ profile, batch: 'b1' });
     expect(r.passed).toBe(2);
-    expect(r.review).toBe(1);
-    expect(readFileSync(join(dir, 'PREVIEW.md'), 'utf8')).toMatch(/runner ruled pass: read it/);
+    expect(r.withheld).toBe(1);
+    expect(readFileSync(join(dir, 'PREVIEW.md'), 'utf8')).toMatch(/Chris ruled pass: read it/);
     writeFileSync(join(dir, 'rulings.jsonl'), [rule('p2', 'pass'), rule('p2', 'fail')].join('\n') + '\n');
     r = await run({ profile, batch: 'b1' });
     expect(r.passed).toBe(1);
     expect(r.failed).toBe(1);
+  });
+
+  it('two checks disagree → withheld and one case row', async () => {
+    const { profile, dir } = setup({ fails: { p2: 'claude' } });
+    const stage5 = JSON.parse(readFileSync(profile, 'utf8')).stage5 as string;
+    const tsv = join(stage5, 'one-person-cases.tsv');
+    const r = await run({ profile, batch: 'b1', unit: 'zz' });
+    expect(r.withheld).toBe(1);
+    expect(r.passed).toBe(2);
+    expect(summaryLine(r)).toMatch(/withheld 1/);
+    expect(summaryLine(r)).not.toMatch(/runner to rule/);
+    const lines = readFileSync(tsv, 'utf8').trim().split('\n');
+    expect(lines[0]).toBe('date\tperson\tunit\tcause\tfindings\tside_a\tside_b\tfrom');
+    expect(lines).toHaveLength(2);
+    const row = lines[1].split('\t');
+    expect(row.slice(1, 5)).toEqual(['p2', 'zz', 'summary-checkers-disagree', 'f1']);
+    expect(row[5]).toMatch(/^pass\|claude-b: /);
+    expect(row[6]).toMatch(/^fail\|claude-a: sentence 1 .*claude says unsupported/);
+    expect(row[7]).toBe('summary-write');
+    expect(lines.join('\n')).not.toMatch(/Name p2/);   // person ids only, never names
+    expect(existsSync(join(dir, 'review.md'))).toBe(true);
+    // A dry run run again lists the same case once.
+    const again = await run({ profile, batch: 'b1', unit: 'zz' });
+    expect(again.cases).toEqual({ added: 0, listed: 1 });
+    expect(readFileSync(tsv, 'utf8').trim().split('\n')).toHaveLength(2);
+  });
+
+  it('a case that cannot be recorded fails the run loudly, before any write', async () => {
+    const { profile } = setup({ fails: { p2: 'claude' } });
+    const stage5 = JSON.parse(readFileSync(profile, 'utf8')).stage5 as string;
+    writeFileSync(join(stage5, 'one-person-cases.tsv'), 'not the header\n');
+    const db = fakeDb();
+    await expect(run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go' })).rejects.toThrow(/could not add p2 to one-person-cases\.tsv \(one_person\.py exit 2: .*header is not.*\); nothing written/);
+    expect(db.log).toHaveLength(0);
   });
 
   it('a ruling never turns a failed summary (both checks fail) into a pass, and a bad ruling line is a problem', () => {

@@ -12,6 +12,7 @@ import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { JSON_SCHEMA, load as yamlLoad } from 'js-yaml';
+import { BRIEF_SECTIONS } from '../lib/stage5RulingsParts.js';
 
 export const KINDS = ['ladder', 'record-kind', 'coding', 'census', 'process', 'local', 'source'] as const;
 export const ROLES = ['coder', 'census', 'drafter', 'validator', 'desk', 'researcher'] as const;
@@ -153,6 +154,13 @@ export function loadStore(opts: { repoRoot: string; localRoot?: string }): { rul
   return { rulings, localPresent };
 }
 
+/** The store section id of a RULINGS.md `## ` title (the converter's ids are these slugs). */
+export const sectionId = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** Sections a Stage 5 coder brief reads whole (lib/stage5RulingsParts.ts); "Topic-scoped readings" only in part. */
+export const WHOLE_BRIEF_SECTION_IDS = ['Coding rulings', 'Stage 5 rulings'].map(sectionId);
+export const BRIEF_SECTION_IDS = BRIEF_SECTIONS.map(sectionId);
+const localLevel = (r: Ruling) => Array.isArray(r.scope?.levels) && r.scope.levels.length > 0 && r.scope.levels.every((l) => l === 'local');
+
 const normQuestion = (q: string) =>
   q.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, '').replace(/\s+/g, ' ').trim();
 
@@ -168,10 +176,23 @@ export function validate(rulings: Ruling[], opts: { localPresent?: boolean } = {
   }
 
   for (const r of rulings) {
+    const topics = r.scope?.topics;
+    const topicsOk = topics === 'all' || (Array.isArray(topics) && topics.length > 0 && topics.every((t) => typeof t === 'string' && t.trim() !== ''));
+    if (!topicsOk) add(r, `scope.topics must be 'all' or a list of topic keys, got ${JSON.stringify(topics)}`);
+    const rolesOk = Array.isArray(r.roles) && r.roles.every((x) => typeof x === 'string');
+    if (!rolesOk) add(r, `roles must be a list of role names, got ${JSON.stringify(r.roles)}`);
+    // A coder reads an all-topic ruling only through the brief's whole sections; anywhere else it reaches no coder (I8).
+    if (r.status === 'active' && rolesOk && r.roles.includes('coder') && topics === 'all' && !localLevel(r) && !WHOLE_BRIEF_SECTION_IDS.includes(r.section)) {
+      add(r, `an active all-topic coder ruling must sit in a section the coder brief reads (${WHOLE_BRIEF_SECTION_IDS.join(', ')}), not "${r.section}"; elsewhere no coder reads it`);
+    }
+    // RULINGS.md is rendered from the repo root alone: a local ruling in a brief section would reach no coder (I8).
+    if (r.root === 'local' && BRIEF_SECTION_IDS.includes(r.section)) {
+      add(r, `a local-root ruling must not sit in a section of the coder brief (${BRIEF_SECTION_IDS.join(', ')}): RULINGS.md never carries local rulings; use stage5-topic-coder-rulings`);
+    }
     if (!ID_PATTERN.test(r.id)) add(r, `id "${r.id}" must match ${ID_PATTERN.source}`);
     if (!(STATUSES as readonly string[]).includes(r.status)) add(r, `status "${r.status}" is not one of ${STATUSES.join(', ')}`);
     if (!(KINDS as readonly string[]).includes(r.kind)) add(r, `kind "${r.kind}" is not one of ${KINDS.join(', ')}`);
-    for (const role of r.roles ?? []) {
+    for (const role of rolesOk ? r.roles : []) {
       if (!(ROLES as readonly string[]).includes(role)) add(r, `role "${role}" is not one of ${ROLES.join(', ')}`);
     }
     if (r.ruled && !(RULERS as readonly string[]).includes(r.ruled.by)) {
@@ -199,7 +220,7 @@ export function validate(rulings: Ruling[], opts: { localPresent?: boolean } = {
         opts.localPresent === false,
       );
     }
-    if ((r.roles ?? []).includes('coder')) {
+    if (rolesOk && r.roles.includes('coder')) {
       if (!r.coder_line?.trim()) add(r, 'coder role without coder_line');
       else if (r.coder_line_hash !== bodyHash(r.body)) {
         add(r, 'coder_line stale: coder_line_hash does not match the ruling text; re-review the line, then update the hash');

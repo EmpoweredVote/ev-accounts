@@ -2,7 +2,8 @@
  * Proposals: how a question for Chris becomes a precedent. Spec §6.5.
  *
  *   npm run rulings -- propose --id x --question "…" --kind coding --topic all --reading "A: …" --reading "B: …" \
- *     --recommend "…" --cost "…" --searched "…" --nearest "<id>:<why>" (or --nearest none) --names-people false
+ *     --recommend "…" --cost "…" --searched "…" --nearest "<id>:<why>" (or --nearest none) --names-people false \
+ *     --names-instruments true|false
  *   npm run rulings -- answer <id> --accept|--refuse|--already <id> --by "Chris Andrews" --words "…" [--section s]
  *     [--roles drafter,coder --coder-line "…"] [--takes-effect-with <revision>]
  *   npm run rulings -- activate --revision <id>
@@ -49,6 +50,8 @@ export type ProposeArgs = {
   searched: string;
   nearest: { id: string; why: string }[] | 'none';
   namesPeople: boolean;
+  /** True when the text names a bill, roll call or person: keeps the ruling off drafter pages (spec §6.1). */
+  namesInstruments: boolean;
 };
 
 export type AnswerArgs = {
@@ -87,7 +90,15 @@ function assertValid(text: string, path: string, root: 'repo' | 'local', roots: 
   if (bad.length) throw new Error(`${path} would not validate: ${bad.map((b) => b.message).join('; ')}`);
 }
 
+/** What `one_person.py group` prints for the session to fill in; a proposal that still holds one is refused. */
+export const PLACEHOLDER = '<SESSION WRITES';
+
 export function propose(a: ProposeArgs, localRoot: string, repoRoot: string = join(repoGitRoot(), REPO_ROOT)): string {
+  const near = Array.isArray(a.nearest) ? a.nearest.flatMap((n) => [n.id, n.why]) : [];
+  for (const [k, v] of [['id', a.id], ['title', a.title], ['question', a.question], ['topic', a.topic], ['quote', a.quote],
+    ...a.readings.map((r) => ['reading', r]), ['recommend', a.recommend], ['cost', a.cost], ['searched', a.searched], ...near.map((x) => ['nearest', x])] as [string, string | undefined][]) {
+    if (v?.includes(PLACEHOLDER)) throw new Error(`${k} still holds a placeholder ("${v.slice(0, 60)}"): write it before proposing; nothing written`);
+  }
   if (!ID_PATTERN.test(a.id)) throw new Error(`id "${a.id}" must match ${ID_PATTERN.source}`);
   if (!(KINDS as readonly string[]).includes(a.kind)) throw new Error(`kind "${a.kind}" is not one of ${KINDS.join(', ')}`);
   need(a.question, 'question');
@@ -100,6 +111,7 @@ export function propose(a: ProposeArgs, localRoot: string, repoRoot: string = jo
     throw new Error('nearest must list at least one { id, why }, or be "none" (the only way to give none)');
   }
   if (typeof a.namesPeople !== 'boolean') throw new Error('namesPeople must be true or false');
+  if (typeof a.namesInstruments !== 'boolean') throw new Error('namesInstruments must be true or false (does the text name a bill, roll call or person?)');
   const nearest = a.nearest === 'none' ? [] : a.nearest;
   for (const n of nearest) if (!n.id?.trim() || !n.why?.trim()) throw new Error('every nearest entry needs an id and a why');
 
@@ -128,7 +140,7 @@ function writeNew(a: ProposeArgs, nearest: { id: string; why: string }[], path: 
     order: 0,
     scope: { topics: a.topic === 'all' ? 'all' : [a.topic] },
     roles: [],
-    names_instruments: false,
+    names_instruments: a.namesInstruments,
     names_people: a.namesPeople,
     status: 'proposed',
     proposal: {
@@ -281,6 +293,8 @@ export function runProposals(cmd: string, args: string[]): number {
   if (cmd === 'propose') {
     const np = flag(args, '--names-people');
     if (np !== 'true' && np !== 'false') throw new Error('--names-people must be true or false');
+    const ni = flag(args, '--names-instruments');
+    if (ni !== 'true' && ni !== 'false') throw new Error('--names-instruments must be true or false (does the text name a bill, roll call or person?)');
     const near = flagAll(args, '--nearest');
     const nearest =
       near.length === 1 && near[0] === 'none'
@@ -304,6 +318,7 @@ export function runProposals(cmd: string, args: string[]): number {
         searched: flag(args, '--searched') ?? '',
         nearest,
         namesPeople: np === 'true',
+        namesInstruments: ni === 'true',
       },
       roots.localRoot,
       roots.repoRoot,

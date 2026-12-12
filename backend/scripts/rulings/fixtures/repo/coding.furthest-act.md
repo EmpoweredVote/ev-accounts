@@ -3,7 +3,7 @@ id: coding.furthest-act
 title: Furthest act
 question: Which act does a coder pick when a politician did several?
 kind: coding
-section: Coding
+section: coding-rulings
 order: 1
 scope:
   topics: all

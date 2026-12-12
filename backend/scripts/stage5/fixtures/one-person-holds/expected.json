@@ -1,0 +1,20 @@
+{
+ "about": "Shared by lib/stage5OnePerson.ts (onePersonHold.test.ts) and one_person.py (check_tools.py): the two hold rules must agree. A release covers the first `rows` case rows (by position): p4's row 5 and p8's row 11 come after their releases and hold again, though p8's is dated on the release day (a date rule would release it).",
+ "held": {
+  "p1": [
+   "yes-both-sides-of-middle"
+  ],
+  "p4": [
+   "coders-disagree"
+  ],
+  "p5": [
+   "mystery-cause"
+  ],
+  "p8": [
+   "fresh-vs-saved-code"
+  ]
+ },
+ "warn_causes": [
+  "mystery-cause"
+ ]
+}

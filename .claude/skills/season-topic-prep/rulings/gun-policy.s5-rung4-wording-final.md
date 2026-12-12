@@ -1,6 +1,6 @@
 ---
 id: gun-policy.s5-rung4-wording-final
-title: "gun-policy — rung 4 wording, final (waiting)"
+title: "gun-policy — rung 4 wording, final"
 question: "On gun-policy, what is the final rung 4 wording chosen on 2026-11-22?"
 kind: ladder
 section: stage5-topic-coder-rulings
@@ -12,7 +12,7 @@ roles:
   - coder
 names_instruments: false
 names_people: false
-coder_line: "**Rung 4 wording, final (runner, 2026-11-22, word for word: \"C: both examples\").** \"Make buying, having or carrying a gun easier, such as honoring carry permits from other states, ending a waiting period or ending a red-flag law.\" This replaces the 2026-11-21 choice. Not a coder rule until the revision is applied."
+coder_line: "**Rung 4 wording, final (runner, 2026-11-22, word for word: \"C: both examples\").** \"Make buying, having or carrying a gun easier, such as honoring carry permits from other states, ending a waiting period or ending a red-flag law.\" This replaces the 2026-11-21 choice. It was applied as revision 6 (CA_0412, 2026-11-22)."
 coder_line_hash: 9d82aca161f815cca7bdc444da4aea546c8871f53f408f7e108a68f61d339131
 status: active
 takes_effect_with: "gun-policy Season 3 revision 6 (CA_0412, af752af5)"

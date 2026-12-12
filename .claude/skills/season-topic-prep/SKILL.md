@@ -24,7 +24,7 @@ stage starts, never before, and do not work a stage from this card alone.
 
 ## Before every stage
 
-1. Read your role's sheet in [sheets/](sheets/) (`census.md`, `drafter.md`, `validator.md`, `desk.md`, `researcher.md`): it is generated from the rulings store. For any other question run `npm run rulings --prefix backend -- find "<question>"`. [RULINGS.md](RULINGS.md) stays the full reference: read the parts your stage needs, not the whole file. A ruling there is applied, not
+1. Read your role's sheet in [sheets/](sheets/) (`census.md`, `drafter.md`, `validator.md`, `desk.md`, `researcher.md`): it is generated from the rulings store. For any other question run `npm run rulings --prefix backend -- find "<question>"`. [RULINGS.md](RULINGS.md) stays the full reference: read the parts your stage needs, not the whole file. A blind drafter never reads it: it reads `sheets/drafter-rulebook.md` (the same page without the rulings that name an instrument). A ruling there is applied, not
    re-argued. Always: its opening lines, "The ladder rulebook", "Coding rulings" and your topic's entries under
    "Topic-scoped readings". Also: "Census and test-set rulings" for Stages 0a–1 and the Source path; "Process
    rulings" for Stages 2–4; "Stage 5 rulings" and "Census and test-set rulings" for Stage 5. When a step cites a
@@ -136,7 +136,7 @@ If none does, write the question down as a proposal, then ask:
 ```
 npm run rulings --prefix backend -- propose --id <short-id> --question "…" --kind <kind> --topic <topic|all> \
   --quote "…" --reading "A: …" --reading "B: …" --recommend "…" --cost "…" \
-  --searched "<the find you ran>" --nearest "<id>:<why it does not settle this>" --names-people <true|false>
+  --searched "<the find you ran>" --nearest "<id>:<why it does not settle this>" --names-people <true|false> --names-instruments <true|false>
 ```
 
 Give `--nearest none` only when the search found nothing close. A proposal without `--searched` is refused. A proposal
@@ -151,6 +151,9 @@ npm run rulings --prefix backend -- answer <id> --accept|--refuse|--already <rul
 
 `--by` is exactly `Chris Andrews` or `Chris Cantrell`. `--already <ruling-id>` closes the proposal without a new
 ruling when Chris says it was already ruled. A second answer to the same id is refused. After an accept, run
-`npm run rulings --prefix backend -- build` and commit the new ruling file and `RULINGS.md` in the same PR. A
+`npm run rulings --prefix backend -- build` and commit the new ruling file and `RULINGS.md` in the same PR. Then, for
+every topic the ruling applies to that has a Stage 5 folder, rebuild its coder sheet:
+`npm run rulings --prefix backend -- build --coder-sheet <stage5 folder> --topic <key>`. Until then no coder reads it:
+coder briefs read only the generated `coder-rulings.md`, and `one_person.py recode` refuses a sheet without the ruling. A
 proposal that names a person stays in the local root and is never committed. Also note the answer in the stage
 file's "Rulings" section. `npm run rulings --prefix backend -- open` lists what still waits on Chris.

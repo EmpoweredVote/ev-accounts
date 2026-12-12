@@ -6,12 +6,14 @@ import { describe, it, expect } from 'vitest';
 import { spawnSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { mkdtempSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { bodyHash, loadStore, parseRuling, validate, type Ruling } from './store.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const FIX = join(HERE, 'fixtures');
+/** Spawned as `node --import tsx` from backend/ (works on Windows, where node_modules/.bin/tsx is a .cmd). */
+const BACKEND = join(HERE, '..', '..');
 
 const BODY = 'Pick the furthest act the record shows.';
 
@@ -44,6 +46,7 @@ describe('validate', () => {
       id: 'coding.b',
       question: 'Another question?',
       path: 'coding.b.md',
+      section: 'coding-rulings',
       roles: ['coder'],
       coder_line: 'Pick it.',
       coder_line_hash: bodyHash(BODY),
@@ -154,6 +157,39 @@ describe('validate', () => {
   });
 });
 
+describe('validate: shapes and brief sections (D3, I8)', () => {
+  const coder = (over: Partial<Ruling> = {}) =>
+    mk({ roles: ['coder'], coder_line: 'Pick it.', coder_line_hash: bodyHash(BODY), section: 'coding-rulings', ...over });
+
+  it('scope.topics must be "all" or a list of strings; roles a list of strings', () => {
+    for (const topics of ['gun-policy', [], [1], null, ['ok', '']] as unknown[]) {
+      expect(msgs([mk({ scope: { topics } as unknown as Ruling['scope'] })]).some((m) => /scope\.topics must be/.test(m)), JSON.stringify(topics)).toBe(true);
+    }
+    expect(msgs([mk({ scope: { topics: ['gun-policy'] } })])).toEqual([]);
+    for (const roles of ['coder', [3], null] as unknown[]) {
+      expect(msgs([mk({ roles: roles as Ruling['roles'] })]).some((m) => /roles must be a list/.test(m)), JSON.stringify(roles)).toBe(true);
+    }
+  });
+
+  it('an active all-topic coder ruling outside coding-rulings / stage-5-rulings is refused (no coder reads it)', () => {
+    expect(msgs([coder({ section: 'process-rulings' })]).some((m) => /must sit in a section the coder brief reads/.test(m))).toBe(true);
+    expect(msgs([coder({ section: 'stage-5-rulings' })])).toEqual([]);
+    expect(msgs([coder({ section: 'coding-rulings' })])).toEqual([]);
+    // local-level, topic-scoped, or not active: the rule does not apply
+    expect(msgs([coder({ section: 'local-rulings', scope: { topics: 'all', levels: ['local'] } })])).toEqual([]);
+    expect(msgs([coder({ section: 'stage5-topic-coder-rulings', scope: { topics: ['t'] } })])).toEqual([]);
+    expect(msgs([coder({ section: 'process-rulings', status: 'waiting', takes_effect_with: 'r' })])).toEqual([]);
+  });
+
+  it('a local-root ruling in a coder-brief section is refused', () => {
+    for (const section of ['coding-rulings', 'stage-5-rulings', 'topic-scoped-readings']) {
+      const r = mk({ root: 'local', section, scope: { topics: ['t'] } });
+      expect(msgs([r]).some((m) => /local-root ruling must not sit in a section of the coder brief/.test(m)), section).toBe(true);
+    }
+    expect(msgs([mk({ root: 'local', section: 'stage5-topic-coder-rulings', scope: { topics: ['t'] } })])).toEqual([]);
+  });
+});
+
 describe('parseRuling', () => {
   it('reads front matter and body; keeps dates as strings', () => {
     const r = parseRuling(
@@ -210,13 +246,49 @@ describe('loadStore', () => {
 
 describe('cli check', () => {
   const run = (...args: string[]) =>
-    spawnSync(join(HERE, '../../node_modules/.bin/tsx'), [join(HERE, 'cli.ts'), 'check', ...args], { encoding: 'utf8', cwd: tmpdir() });
+    spawnSync(process.execPath, ['--import', 'tsx', join(HERE, 'cli.ts'), 'check', ...args], { encoding: 'utf8', cwd: BACKEND });
 
-  it('an empty repo root prints checked 0 rulings and exits 0', () => {
+  it('a repo root with no _frame.md, or no repo root at all, is refused (never a silent "checked 0 rulings")', () => {
     const empty = mkdtempSync(join(tmpdir(), 'rulings-empty-'));
-    const r = run('--repo-root', empty, '--local-root', join(empty, 'none'));
+    let r = run('--repo-root', empty, '--local-root', join(empty, 'none'));
+    expect(r.stdout).toMatch(/_frame\.md: not found/);
+    expect(r.status).toBe(1);
+    r = run('--repo-root', join(empty, 'nope'), '--local-root', join(empty, 'none'));
+    expect(r.stdout).toMatch(/repo rulings root does not exist/);
+    expect(r.status).toBe(1);
+  });
+
+  it('a store with a frame and its built page passes', () => {
+    const root = mkdtempSync(join(tmpdir(), 'rulings-ok-'));
+    const repo = join(root, 'rulings');
+    mkdirSync(repo);
+    writeFileSync(join(repo, '_frame.md'), '# Page\n');
+    const b = spawnSync(process.execPath, ['--import', 'tsx', join(HERE, 'cli.ts'), 'build', '--repo-root', repo], { encoding: 'utf8', cwd: BACKEND });
+    expect(b.status, b.stderr).toBe(0);
+    const r = run('--repo-root', repo, '--local-root', join(root, 'none'));
     expect(r.stdout).toMatch(/^checked 0 rulings \(local root: absent\)/m);
-    expect(r.status).toBe(0);
+    expect(r.status, r.stdout).toBe(0);
+  });
+
+  it('the name guard: a titled name or a UUID in a repo ruling or lesson fails check; the allow-list lets one through', () => {
+    const root = mkdtempSync(join(tmpdir(), 'rulings-names-'));
+    const repo = join(root, 'rulings');
+    mkdirSync(repo);
+    mkdirSync(join(root, 'lessons'));
+    writeFileSync(join(repo, '_frame.md'), '# Page\n');
+    spawnSync(process.execPath, ['--import', 'tsx', join(HERE, 'cli.ts'), 'build', '--repo-root', repo], { encoding: 'utf8', cwd: BACKEND });
+    const check = () => run('--repo-root', repo, '--local-root', join(root, 'none'));
+    expect(check().status).toBe(0);
+    writeFileSync(join(repo, '_frame.md'), '# Page\n\nAs Rep. Smith said.\n');
+    let r = check();
+    expect(r.status).toBe(1);
+    expect(r.stdout).toMatch(/_frame\.md: name guard: line 3: a title and a name "Rep\. Smith"/);
+    writeFileSync(join(repo, '_names-allowed.tsv'), '_frame.md\tRep. Smith said\n');
+    expect(check().stdout).not.toMatch(/name guard/);
+    writeFileSync(join(root, 'lessons', 'x.md'), '---\nwhat_happened: 00000000-0000-4000-8000-00000000000a stalled\n---\n');
+    r = check();
+    expect(r.status).toBe(1);
+    expect(r.stdout).toMatch(/lessons\/x\.md: name guard: line 2: a UUID/);
   });
 
   it('a problem prints path: message and exits 1', () => {

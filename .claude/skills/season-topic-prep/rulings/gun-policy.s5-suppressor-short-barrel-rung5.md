@@ -12,7 +12,7 @@ roles:
   - coder
 names_instruments: true
 names_people: false
-coder_line: "SUPERSEDED 2026-11-21 (Rung review 2 rulings, suppressors, at the end of this file): a bill that takes suppressors or short-barrel guns off a state ban is now direction only, loosening side, not rung 5. TX-SB-1596-2025 (short-barrel firearms dropped from the Texas ban whose only exception is federal registration) is rung 5: removing a type of firearm from a registration law (annex). Not annex Q4."
+coder_line: "SUPERSEDED 2026-11-21 (Rung review 2 rulings, suppressors, [gun-policy.s5-suppressors-side-only]): a bill that takes suppressors or short-barrel guns off a state ban is now direction only, loosening side, not rung 5. TX-SB-1596-2025 (short-barrel firearms dropped from the Texas ban whose only exception is federal registration) is rung 5: removing a type of firearm from a registration law (annex). Not annex Q4."
 coder_line_hash: 55ffdac240daca347430f7993b1fbfb9ded77cee43ad3fea605e3e1356bf901d
 status: replaced
 replaced_by: gun-policy.s5-suppressors-side-only

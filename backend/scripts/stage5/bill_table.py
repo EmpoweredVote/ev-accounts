@@ -1,7 +1,7 @@
 """The bill table: one Opus reading of each core bill, made once per state before coding, then checked here.
 
 usage: python3 -I bill_table.py check <table.json> [--store <source-store dir>] [--ids <ids file>] [--rungs 5]
-       python3 -I bill_table.py questions <table.json> --ids <ids file> [--store <dir>] [--rungs 5] [--out <questions.md>]
+       python3 -I bill_table.py questions <table.json> --ids <ids file> [--store <dir>] [--rungs 5] [--out <questions.md>] [--state xx] [--stage5 <dir>]
        python3 -I bill_table.py join <table.json> <part file>... [--force]
        python3 -I bill_table.py settle <table.json> (<bill id>... | --all) --answer "<the ruling, or the runner's words>"
 
@@ -36,10 +36,15 @@ brief      one line per bill, so a session never pages full bill texts to find w
 check      validates the table against the store: each bill has an instrument file, each rung is in range, each
            `deciding_words` is found in the bill's operative_text (whitespace and case folded). With --ids it also lists
            every on-topic bill those people have a finding on that the table leaves out. Exit 2 on any problem.
-questions  writes the runner's questions: every flagged bill, then every person with a Yes act (yea, sponsor, author,
+questions  writes the runner's questions: every flagged bill. Every person with a Yes act (yea, sponsor, author,
            signed) on ungated bills on BOTH sides of the middle rung — e.g. a Yes on a rung 2 bill and a Yes on a
-           rung 4 bill. Gated votes (multi-subject, near-unanimous) are left out, as the coder leaves them out.
-           Exit 0 always; the count is printed. It also runs `votes` (below) and adds its lines to the file.
+           rung 4 bill — is a one-person case (spec 2026-12-11 section 6.4), not a question: each is appended to
+           <stage5>/one-person-cases.tsv (one_person.py add, cause yes-both-sides-of-middle, the state as unit; --stage5
+           defaults to the table's folder) and the file only counts them. A person already released (one_person.py
+           recode) for the same findings is not added again. The state comes from --state or the table's
+           name (bill-table-<xx>.json); with neither, both-sides people are refused (exit 1). Gated votes
+           (multi-subject, near-unanimous) are left out, as the coder leaves them out. Exit 0; the counts are printed.
+           It also runs `votes` (below) and adds its lines to the file.
 settle     closes a flag: moves `flag` to `question`, writes --answer to `answered`, and empties `flag`. Name the bills,
            or pass --all for every flagged bill (one answer that covers them all). A named bill with no flag, an
            unknown bill or an empty answer is refused (exit 2) and nothing is written. The rung is not changed: when
@@ -134,22 +139,28 @@ def check(table, store, ids, rungs):
 
 
 def questions(table, store, ids, rungs):
+    """The flagged bills (questions for the runner) and the people with Yes acts on both sides of the middle rung.
+    Spec 2026-12-11 section 6.4: a both-sides person is a one-person case, never a question: the caller adds each to
+    one-person-cases.tsv and the --out file names none of them."""
     mid, topic, out = (1 + rungs) / 2, table['topic_key'], []
     flagged = [(b, r) for b, r in table['bills'].items() if (r.get('flag') or '').strip()]
     out.append(f'# Bill table questions ({topic})\n\n## Flagged bills ({len(flagged)})\n')
     out += [f"- **{b}** (rung {r.get('rung')}): {r['flag'].strip()}" for b, r in flagged] or ['- none']
     both = []
     for pid in ids:
-        lo, hi = set(), set()
+        lo, hi, fids = set(), set(), set()
         for f in person_findings(store, pid, topic):
             row = table['bills'].get(f.get('instrument_id') or '')
             act = act_for_bill(f)  # a Yea to kill the bill is a No (_against.py)
             if not row or row.get('rung') is None or act not in YES or gated(f, topic): continue
-            (lo if row['rung'] < mid else hi if row['rung'] > mid else set()).add(f"{f['instrument_id']} r{row['rung']} {f['act']}" + (' (against the bill)' if f.get('against_bill') else ''))
-        if lo and hi: both.append((pid, sorted(lo), sorted(hi)))
-    out.append(f'\n## Yes on both sides of rung {mid:g} ({len(both)})\n')
-    out += [f"- {pid}: {', '.join(lo)} | {', '.join(hi)}" for pid, lo, hi in both] or ['- none']
-    return '\n'.join(out) + '\n', len(flagged), len(both)
+            side = lo if row['rung'] < mid else hi if row['rung'] > mid else None
+            if side is None: continue
+            side.add(f"{f['instrument_id']} r{row['rung']} {f['act']}" + (' (against the bill)' if f.get('against_bill') else ''))
+            if f.get('id'): fids.add(str(f['id']))
+        if lo and hi: both.append((pid, sorted(lo), sorted(hi), sorted(fids)))
+    out.append(f'\n## Yes on both sides of rung {mid:g}: one-person cases ({len(both)})\n')
+    out.append(f'- {len(both)} person(s) added to one-person-cases.tsv (cause yes-both-sides-of-middle); not questions.' if both else '- none')
+    return '\n'.join(out) + '\n', len(flagged), both
 
 
 def affected(table, store, ids, bills):
@@ -337,17 +348,27 @@ def main():
         print('\n'.join(L)); sys.exit(code)
     if cmd == 'questions':
         if not ids: raise SystemExit('questions needs --ids')
-        md, nf, nb = questions(table, store, ids, rungs)
+        md, nf, both = questions(table, store, ids, rungs)
         # the `votes` check rides along: the datasets sit beside the table (<stage5>/legiscan/ds) and the table is
         # bill-table-<xx>.json, unless --ds and --state say otherwise. Its lines join the questions file.
         ds = opt('--ds', os.path.join(os.path.dirname(os.path.abspath(path)), 'legiscan', 'ds'))
         st = opt('--state', (re.match(r'bill-table-([a-z]{2})\.json$', os.path.basename(path)) or [None, ''])[1])
+        if both:
+            # spec 6.4: each both-sides person is a one-person case (the spoke stays blank), never a runner question
+            if not st: raise SystemExit('questions: both-sides people need a unit for one-person-cases.tsv: name the table bill-table-<xx>.json or pass --state xx; nothing written')
+            import one_person
+            s5 = opt('--stage5', os.path.dirname(os.path.abspath(path)))
+            for pid, lo, hi, fids in both:
+                one_person.add(s5, pid, st, 'yes-both-sides-of-middle', fids, f"r{'/'.join(sorted({x.split()[1][1:] for x in lo}))}|Yes on {', '.join(lo)}",
+                               f"r{'/'.join(sorted({x.split()[1][1:] for x in hi}))}|Yes on {', '.join(hi)}", 'bill_table',
+                               keep_released=True)   # a person released for these same findings is not held again
         vl, vcode, _ = votes_report(table, store, ids, ds, st) if st and os.path.isdir(ds) else (['votes: NOT CHECKED (no --ds/--state, and none found beside the table).'], 2, set())
         md += '\n## Votes with no roll call on disk\n\n' + '\n'.join(vl) + '\n'
         dest = opt('--out')
         if dest: open(dest, 'w').write(md)
         else: print(md)
-        print(f'{nf} flagged bill(s), {nb} both-sides person(s)' + (f' -> {dest}' if dest else ''))
+        print(f'{nf} flagged bill(s)' + (f' -> {dest}' if dest else '') + f'; {len(both)} one-person case(s) (Yes on both sides of the middle)'
+              + (f" -> {os.path.join(opt('--stage5', os.path.dirname(os.path.abspath(path))), 'one-person-cases.tsv')}" if both else ''))
         if vcode: print('\n'.join(vl))
         return
     if cmd == 'settle':

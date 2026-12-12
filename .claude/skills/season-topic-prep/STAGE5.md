@@ -191,8 +191,10 @@ python3 -I scripts/stage5/bill_table.py check <stage5>/bill-table-xx.json --ids 
 python3 -I scripts/stage5/bill_table.py questions <stage5>/bill-table-xx.json --ids <ids> --out <stage5>/bill-questions-xx.md
 ```
 
-`questions` lists the flagged bills and every person with a Yes on both sides of the middle rung. **The runner
-answers that file before coding starts** (a runner stop). The answers go into the coder rulings digest.
+`questions` lists the flagged bills. **The runner answers that file before coding starts** (a runner stop). The
+answers go into the coder rulings digest. A person with a Yes on both sides of the middle rung is not a question: the
+tool adds each to `<stage5>/one-person-cases.tsv` (cause `yes-both-sides-of-middle`) and the spoke stays blank (see
+"One-person cases" below).
 
 #### Pilot rule: record first, search only where the record leaves the seat open — PILOT STATES ONLY
 
@@ -299,6 +301,41 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.
+
+### 4b. One-person cases (spec 2026-12-11 §6.4)
+
+A disagreement about where ONE person sits **never stops a run**. The case goes to `<stage5>/one-person-cases.tsv`
+(person ids only, never names). A **seat cause** holds the person, so the spoke stays blank: `record-script.ts plan`
+and `coder-inputs.ts` leave them out of every lane and batch (listed, with causes, in `<name>-held.tsv`), and
+`run_recipe.py` (pids.txt) and `write-batch.sh` (skip-ids.txt) leave them out of the write even when a code file
+exists. `one_person.py held --stage5 <stage5>` prints who is held. A malformed cases or release file stops all four
+tools; no file means no holds.
+
+```bash
+python3 -I scripts/stage5/one_person.py add --stage5 <stage5> --person <politician_id> --unit xx --cause <key> \
+  --findings id,id --sides "<code a>|<reason a>" "<code b>|<reason b>" --from <tool>
+```
+
+- **Seat causes (they hold):** `yes-both-sides-of-middle` (added by `bill_table.py questions`), `coders-disagree`
+  (coders who still disagree after the checks; add by hand) and `fresh-vs-saved-code` (a re-test whose fresh code
+  disagrees with the saved one, the voting-rights rung-5 kind; add by hand). **Not a hold:**
+  `summary-checkers-disagree` (added by `summary-write.ts`; the summary is withheld instead, the seat stands). Any
+  other cause holds too, with a warning: use the three keys above.
+- **At the end of each state, before the lessons step:** `one_person.py group --stage5 <stage5>`. It writes
+  `one-person-cases.md` (the group with the most people first; a group counts people, not rows) and, for each group of
+  3 or more people with no proposal yet (id `one-person.<topic>.<cause>`), prints the `npm run rulings -- propose`
+  command. Replace every `<SESSION WRITES ...>` (propose refuses one left in) and run it; it goes to Chris as a
+  proposal. It never answers anything. For a group with a file it prints its state: open, active (run `recode`),
+  accepted but waiting for its revision (do not re-code yet), or refused (a new proposal needs a new cause key).
+- **A group of one or two people** stays held until Chris rules on it. When he asks, `group --min 1` (or `--min 2`)
+  prints its propose command; it is answered and released exactly like a larger group.
+- **Release** only when the group's ruling is `active`: `one_person.py recode --stage5 <stage5> --cause <key> --out
+  <ids file>`. It refuses any other status. It writes the group's ids and appends each person still held for that
+  cause to `<stage5>/one-person-released.tsv`, which lifts the hold; then code those people again as a round. The
+  cases stay in `one-person-cases.tsv` after a release, and `recode` lists the whole group every time. A release covers
+  that person's cases of that cause dated on or before it: a newer case holds them again, and a case of another seat
+  cause still holds them.
+- Everything else that stops a run still stops it (flagged bills, the early check, a failed control).
 
 ### 5. Early check (after federal and the first two or three states)
 
@@ -748,7 +785,7 @@ leaves files in `<stage5>/summaries/<batch>/`.
 | 3 | Assemble | `summary-assemble.ts --profile … --batch <name>` | `summaries.jsonl` (with the code each summary is checked against), `lint-refused.jsonl`, `checker/<politician_id>.md` |
 | 4 | Two Claude checks | one fresh subagent per file in `checker/` (template `templates/stage5-summary-checker.md`), never the writer: each person has `<politician_id>.md` and `<politician_id>.2.md`, identical but for the absolute path each names for its JSON. Run the two in separate subagents, so neither sees the other's verdict | `claude-checks/<politician_id>.1.json` and `.2.json` (a missing `checker` is filled from the file name, a missing `at` from its time) |
 | 5 | (retired) Second opinion | `summary-second-opinion.ts` is no longer a step (runner, 2026-12-01). Old `checks.jsonl` lines are still read | — |
-| 6 | Write, dry run | `summary-write.ts --profile … --batch <name>` | `PREVIEW.md`, `held.md`; prints the all-pass rate and how often the two Claude checks agree |
+| 6 | Write, dry run | `summary-write.ts --profile … --batch <name> [--unit xx]` | `PREVIEW.md`, `held.md`, `review.md` (withheld), cases in `one-person-cases.tsv`; prints the all-pass rate and how often the two Claude checks agree |
 | 7 | 🛑 The runner's yes for this batch (the batch stop) | show `PREVIEW.md` and `held.md` | nothing |
 | 7b | Check the database | `summary-write.ts --profile … --batch <name> --check-db --editor-id <uuid>` | nothing; prints who would be updated, who would get blank rows, and who is refused, then rolls back |
 | 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>" --editor-id <uuid>` | `old-context.jsonl`, `created-rows.jsonl`, `write-log.jsonl` |
@@ -806,12 +843,15 @@ leaves files in `<stage5>/summaries/<batch>/`.
   two that passed both checks in round 5 (7377cc55, e6ed11d7). Not covered: a bill described in a sentence that cites
   only the person's own words, from the finding's note (Otterstrom, Cox's SAVE Act line); a word test for that refused
   context the checkers rightly passed and still missed two of three known cases, so the checker keeps it.
-- **Disagreements go to the runner** (2026-12-01). When one Claude check passes a summary and the other fails it, and no
-  other check failed, the verdict is `review`, not `failed`. `summary-write.ts` writes `review.md`: each disputed
-  sentence with both checkers' reasons, and the line to add. The runner rules by adding a line to `rulings.jsonl`
-  (`politician_id`, `text_sha256`, `decision` pass or fail, `reason`, `at`) and running the dry run again. A ruling
-  counts only for that exact text and only on a `review` row; any fail ruling wins; it never turns a summary both
-  checks failed into a pass. On round 5 of the gun-policy sample the two checks agreed on 30 of 33.
+- **Disagreements are one-person cases** (2026-12-11; from 2026-12-01 they went to the runner as `review`). When one
+  Claude check passes a summary and the other fails it, and no other check failed, the verdict is `withheld`: not
+  shown, nothing written, and the run does not stop. `summary-write.ts` adds the person to `one-person-cases.tsv`
+  (cause `summary-checkers-disagree`, `--unit xx`, default the batch name) and writes `review.md` as the evidence: each
+  disputed sentence with both checkers' reasons, and the line to add. If the case cannot be added, the run fails before
+  any write. To release one text later, Chris adds a line to `rulings.jsonl` (`politician_id`, `text_sha256`, `decision`
+  pass or fail, `reason`, `at`) and the dry run is run again. A ruling counts only for that exact text and only on a
+  `withheld` row; any fail ruling wins; it never turns a summary both checks failed into a pass. On round 5 of the
+  gun-policy sample the two checks agreed on 30 of 33.
 - **Bill text is shown up to 6,000 characters** (`BILL_TEXT_CAP`). The earlier 1,500 cut 100 of the 163 cited bills,
   and a true claim could then not be shown from the text. With the full text the checker caught four errors it had
   been missing some of the time, in every one of 3 runs.

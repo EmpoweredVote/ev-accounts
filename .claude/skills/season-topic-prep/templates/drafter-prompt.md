@@ -7,8 +7,10 @@
   root for every `s3-census-*`, `s3-pilot-*` and `s3-prep-*` folder for this topic (by topic key and short name) and
   list each one, plus this trail's `stage0a/rows.tsv`, `stage0/`, `stage1/`, `stage3/`, the source store, the
   side-session notes folders, the shadow-run folders, the named memory notes, and the rulings store
-  (`.claude/skills/season-topic-prep/rulings/`, `rulings-local/`, `one-person-cases.*`, and every file in
-  `.claude/skills/season-topic-prep/sheets/` except `drafter.md`: `census.md` and `desk.md` name instruments).
+  (`.claude/skills/season-topic-prep/RULINGS.md`, `.claude/skills/season-topic-prep/rulings/`, `rulings-local/`,
+  `one-person-cases.*`, and every file in `.claude/skills/season-topic-prep/sheets/` except `drafter.md` and
+  `drafter-rulebook.md`: the full rulebook, `census.md` and `desk.md` name instruments; the drafter reads
+  `drafter-rulebook.md` instead).
 - Fill `{{ALLOWED_SEARCH_ROOTS}}` with an explicit list of absolute folders the drafter may search: the codebook, the
   annex, `docs/superpowers/specs` and the topic's ladder and revision sources. Never the research root, the source
   store or any folder that contains a forbidden path. The blindness check treats a pathless Grep, `**` Glob or
@@ -47,7 +49,9 @@ You are not lowering the evidence standard.
   `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md` ("Rulebook rulings"; "Evidence rules,
   seatability test", including the T6 stated-act rule and the L3 "a bar is an act" clarification).
 - The codebook: `docs/codebook/stance-and-quote-codebook.md` (version {{CODEBOOK_VERSION}}).
-- The standing rulebook: `.claude/skills/season-topic-prep/RULINGS.md`.
+- The standing rulebook, as drafters get it: `.claude/skills/season-topic-prep/sheets/drafter-rulebook.md` (the
+  rulebook without the rulings that name an instrument) and `.claude/skills/season-topic-prep/sheets/drafter.md`.
+  Never open the full rulebook page beside them: it names instruments.
 - The topic's current annex: {{ANNEX_PATH}}.
 - The Stage 0a diagnosis: {{DIAGNOSIS_PATH}} (kinds of loss, no names).
 - Earlier pilots' Stage 2 drafts, for format only: {{FORMAT_PRECEDENT_PATHS}}.

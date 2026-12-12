@@ -149,9 +149,13 @@ def steps(c, b):
 
 
 def write_pids(c, b):
-    """pids.txt: roster ids at this level (and state) with a code file (STAGE5.md step 3)."""
+    """pids.txt: roster ids at this level (and state) with a code file (STAGE5.md step 3), less held.txt, moved.txt and
+    every person a one-person seat case holds."""
     have = {f[:-5] for f in os.listdir(c['codes']) if f.endswith('.json')}
     held = set(lines(b, 'held.txt')) | set(lines(b, 'moved.txt'))
+    # One-person seat cases (spec 6.4): a held person is never written, even with a code file on disk (one_person.py held).
+    import one_person
+    held |= set(one_person.held(c['stage5']))
     rows = [r for r in csv.DictReader(open(c['roster']), delimiter='\t')
             if r['level'] == c['level'] and (c['level'] != 'state' or r['state'].upper() == c['state'].upper())]
     ids = [r['politician_id'] for r in rows if r['politician_id'] in have and r['politician_id'] not in held]
