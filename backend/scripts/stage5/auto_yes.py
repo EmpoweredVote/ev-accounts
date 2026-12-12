@@ -1,0 +1,646 @@
+"""May a skill write, or approve, DRAFT-season rows without a per-batch yes? Only when the matching check set holds.
+
+  python3 -I scripts/stage5/auto_yes.py check <set> <batch dir> [--stage5 <dir>] [--research <dir>] [--no-log]
+
+  <set>  batch-write    a Stage 5 coding batch, before `desk.py write`        (<stage5>/write/<unit>-NN/)
+         batch-approve  the same batch, before approve-batch.ts
+         summary-write  a position-summary batch, before summary-write.ts --apply (<stage5>/summaries/<name>/)
+         source-batch   a Source-path / research-stances `--season draft` batch, before verify-stance-research --apply
+
+Spec: docs/superpowers/specs/2026-12-12-stance-skills-running-without-chris-design.md §5. The write is allowed by the
+ruling `process.draft-writes-free` (the switch, _switch.py) AND a log from this tool whose conditions all held and
+whose files have not changed since (verify_log). This tool is a pure check: the only file it writes is the log.
+
+Exit 0: every condition held. Exit 1: at least one did not; each is printed. Exit 2: no verdict (usage, a file the
+check needs is missing or unreadable, or a condition that would hold examined nothing). Exits 0 and 1 write
+`<batch>/auto-yes-<set>.json` unless --no-log; exit 2 writes none and removes an older log of that set:
+  {"set", "version": 1, "ruling": "process.draft-writes-free", "at", "conditions": [{"name", "held", "examined",
+   "detail"}], "files": {"<path relative to the batch dir>": "<sha256>" | "absent"}, "ok"}
+`files` holds every file a condition opened, plus the files whose mtime or ABSENCE a condition relied on; "absent"
+means the check relied on the file not existing (a held.txt, a waiting.jsonl or a one-person case file written later
+must make the log stale). `examined` is the count of rows or files the condition read.
+
+Every set has `switch` (process.draft-writes-free is active). The rest:
+
+batch-write
+  recipe-checks       today's standing_yes.py write conditions, unchanged, less the desk check: recipe steps 0-12
+                      logged, bill text not stale, no step up to 8 after step 9, recipe checks 6, 7, 9, 10, 12 pass on
+                      the files as they are, PREVIEW.md newer than gate-output-final.txt. A held person's unreadable
+                      vote does not fail it (Mississippi 2026-11-18).
+  desk-check          desk-check.json: >= 2 roll calls and > 0 member votes compared by eye, differences 0, odd [].
+  draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
+                      non-open season; no file = an open-season bundle = fails).
+  early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
+                      (run_state.py step 7 writes <stage5>/early-check-<xx>N.md, topic-stage5-report.ts --early): the
+                      newest report of the batch's own unit (xx = the state, `us` for federal) says **Continue.**;
+                      when the unit has none, some report says **Continue.** and the newest says no STOP.
+  no-held-person      no id in <batch>/pids-write.txt is held: one_person.held(<stage5>) (the `one_person.py held`
+                      rule), an id in <batch>/held.txt or moved.txt, or a person of an OPEN `bill-split` item in
+                      <research>/waiting.jsonl (last line per id wins; open = closed is null; no file = no items).
+                      <research> is --research, else the parent of <stage5>.
+batch-approve
+  write-and-readback  today's standing_yes.py approve conditions, unchanged. examined = rows of the newest read-back.
+  draft-season        as above.
+  own-words-skipped-unless-blind-check-passed
+                      an own-words seat (research.csv evidence_type `statement` with a value other than 0) may be
+                      approved only when the topic's own-words hold is retired: a line "**Retired for `<topic>`**" in
+                      the active ruling .claude/skills/season-topic-prep/rulings/stage5.own-words-hold.md
+                      (STAGE5_OWN_WORDS_FILE overrides the path, for tests). Otherwise every such person must be named
+                      in <batch>/approve-skip.txt (one full name per line), which the desk passes as `--skip "<name>"`.
+summary-write  (<stage5> is --stage5, else two folders up from the batch: <stage5>/summaries/<name>)
+  check-db-after-assemble   the newest `check-db-<N>.txt` (summary-write.ts --check-db's printed output, saved by the
+                      desk; the convention in s3-prep-gun-policy/stage5/summaries/*) ends with its rolled-back line and
+                      is newer than summaries.jsonl and every claude-checks/*.json.
+  check-db-counts-match-preview  its `passed P, held H, failed F, withheld W` line agrees with PREVIEW.md's "P of T
+                      passed every check" (P equal, T = P+H+F+W), and would-update + would-create + REFUSED = P.
+  two-claude-checks   every summary the check-db would write has two passing claude-checks/*.json on its text
+                      (text_sha256 = the summary's sha256) with different checker names (a missing checker is named
+                      after its file, as summary-write.ts does).
+  code-unchanged-since-check  no "code changed since check" in held.md or the check-db output, and each summary to
+                      write still carries the sha256 of <stage5>/codes/<id>.json as it is now.
+source-batch
+  verifier-dry-run    verify-dry-run.txt (verify-stance-research.ts without --apply): a dry run, review-all mode, its
+                      counts line present with RE-RESEARCH: 0.
+  stance-gate         gate-output-final.txt (stance-gate.ts): high=0.
+  audit-chair-evidence  audit-output.txt (audit-chair-evidence.mjs, stdout AND stderr: `2>&1`): an "OK: all N"
+                      line with N > 0 and no FAIL line. `--check` reads stored rows, so before the push this is the
+                      `--csv` run; after it, a `--check` run's output in the same file passes the same way.
+  draft-season        as above.
+
+verify_log(path, want_set) -> list of problems (empty = usable): used by the write tools' --auto.
+standing_main() keeps the old standing_yes.py CLI (recipe-checks + desk-check; write-and-readback), its messages and
+exit codes; standing_yes.py is an alias for it.
+"""
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
+import builtins, datetime, glob, hashlib, json, re
+
+import _switch
+
+VERSION = 1
+RULING = 'process.draft-writes-free'
+SETS = ('batch-write', 'batch-approve', 'summary-write', 'source-batch')
+USAGE = 'auto_yes.py check batch-write|batch-approve|summary-write|source-batch <batch dir> [--stage5 <dir>] [--research <dir>] [--no-log]'
+HERE = os.path.dirname(os.path.abspath(__file__))
+OWN_WORDS_RULING = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))),
+                                '.claude', 'skills', 'season-topic-prep', 'rulings', 'stage5.own-words-hold.md')
+
+
+class NoVerdict(Exception):
+    pass
+
+
+def blind(msg): raise NoVerdict(msg)
+
+
+# ---- what a condition read -----------------------------------------------------------------------------------------
+
+class Track:
+    """Records every file opened for reading while active, and the files a condition names with watch()."""
+    def __init__(self): self.paths = set()
+
+    def watch(self, p): self.paths.add(os.path.abspath(p)); return p
+
+    def __enter__(self):
+        self._open = builtins.open
+        def op(file, mode='r', *a, **k):
+            if isinstance(file, (str, bytes, os.PathLike)) and not any(c in mode for c in 'wax+'):
+                self.paths.add(os.path.abspath(os.fsdecode(file)))
+            return self._open(file, mode, *a, **k)
+        builtins.open = op; return self
+
+    def __exit__(self, *e): builtins.open = self._open
+
+
+TRACK = None   # the active Track, so the legacy conditions can watch() a file they only stat
+
+
+def watch(p):
+    if TRACK is not None: TRACK.watch(p)
+    return p
+
+
+def sha256(p): return hashlib.sha256(open(p, 'rb').read()).hexdigest()
+
+
+# ---- today's standing_yes.py conditions, unchanged -------------------------------------------------------------------
+
+def read(b, f):
+    p = os.path.join(b, f)
+    if not os.path.exists(p): blind(f'{f} is missing.')
+    return open(p).read()
+
+
+def dry_counts(b):
+    t = read(b, 'dry-run-1.txt')
+    m = re.search(r'^outcomes:\s+\d+ \(seated (\d+), doesnt-fit (\d+), no-stance (\d+)\)', t, re.M)
+    p = re.search(r'^passages:\s+(\d+)', t, re.M)
+    if not m or not p: blind('dry-run-1.txt has no outcomes or passages line.')
+    return {'seated': int(m.group(1)), 'doesnt-fit': int(m.group(2)), 'no-stance': int(m.group(3))}, int(p.group(1))
+
+
+def vote_dir(c): return {'iga': 'iga', 'ma': 'ma-rollcall', 'federal': 'federal'}.get(c.get('votes'), 'legiscan')
+
+
+def held_names(b):
+    ids = set()
+    for f in ('held.txt', 'moved.txt'):
+        p = watch(os.path.join(b, f))
+        if os.path.exists(p): ids |= {l.strip() for l in open(p) if l.strip()}
+    people = json.loads(read(b, 'politicians.json')) if os.path.exists(os.path.join(b, 'politicians.json')) else []
+    names = {p['full_name'] for p in people if p.get('politician_id') in ids}
+    # drop_held.py takes held people out of politicians.json, so their names are read from the roster too
+    for f in ('politicians-before-held.json',):
+        p = os.path.join(b, f)
+        if os.path.exists(p): names |= {x['full_name'] for x in json.load(open(p)) if x.get('politician_id') in ids}
+    return ids, names
+
+
+def votes_left(b, c):
+    """Entries of unmapped.json and no-line.json that are NOT a held person's, as (file, person, bill or reason). None when an entry names no one."""
+    ids, names = held_names(b); left = []
+    for f in (f'{vote_dir(c)}/unmapped.json', 'legiscan/no-line.json'):
+        p = os.path.join(b, f)
+        if not os.path.exists(p): continue
+        for e in json.load(open(p)):
+            who = e[0] if isinstance(e, list) and e else (e.get('full_name') or e.get('name') or e.get('politician_id')) if isinstance(e, dict) else None
+            if not who: return None
+            if who not in names and who not in ids: left.append((f, who, e[-1] if isinstance(e, list) and len(e) > 3 else ''))
+    return left
+
+
+def recipe_ok(b):
+    """standing_yes.py write, less the desk check (desk_check_ok): the recipe's own conditions."""
+    import run_recipe as rr
+    bad = []
+    log = json.loads(read(b, 'recipe-log.json'))
+    missing = [str(n) for n in range(13) if str(n) not in log]
+    if missing: bad.append(f'recipe steps not run: {", ".join(missing)}')
+    if log.get('8_stale'): bad.append('the bill-text step is stale (step 7 ran after it)')
+    if not missing and any(log[str(n)] > log['9'] for n in range(9)): bad.append('a step before 9 ran after the final gate: the gate output is older than the files')
+    c = json.loads(read(b, 'recipe.json'))
+    try: rr.check(7, c, b)
+    except rr.Stop as s:
+        # Step 7 stops while unmapped.json or no-line.json list anyone. A vote of a person already HELD out of the
+        # write is not a reason to ask again: the runner settled it when they were held (Mississippi 2026-11-18: two
+        # held people's unreadable votes failed this check, and the desk asked for both yeses). Anyone else still fails.
+        left = votes_left(b, c)
+        if left:
+            # Say which list and which people. The recipe's own message names the first list it meets, which may hold
+            # only held people (Maryland 2026-11-18: it named 20 held people's unmapped votes; the 2 that failed the
+            # check were other people's, in no-line.json).
+            bad.append(f'recipe step 7: {len(left)} vote(s) or sponsorship(s) of people who are NOT held have no readable line: '
+                       + '; '.join(f'{who} ({what or "?"}, {f})' for f, who, what in left[:6]) + (' …' if len(left) > 6 else ''))
+        elif left is None or rr.disagree(b, f'{vote_dir(c)}/crosscheck.json'): bad.append(f'recipe step 7: {str(s)[:200]}')
+        else: print(f'  (step 7: every unmapped or no-line vote belongs to a held person; {len(held_names(b)[0])} held or moved)')
+    for n in (6, 9, 10, 12):
+        try: rr.check(n, c, b)
+        except rr.Stop as s: bad.append(f'recipe step {n}: {str(s.msg if hasattr(s, "msg") else s)[:200]}')
+        except SystemExit as s: bad.append(f'recipe step {n}: {str(s)[:200]}')
+    prev, gate = watch(os.path.join(b, 'PREVIEW.md')), watch(os.path.join(b, 'gate-output-final.txt'))
+    if not os.path.exists(prev): bad.append('PREVIEW.md is not written')
+    elif os.path.exists(gate) and os.path.getmtime(prev) < os.path.getmtime(gate): bad.append('PREVIEW.md is older than the final gate output')
+    return bad
+
+
+def desk_check_ok(b):
+    bad = []
+    dc = watch(os.path.join(b, 'desk-check.json'))
+    if not os.path.exists(dc): bad.append('desk-check.json is missing: compare the roll calls that carry the most seats with the legislature\'s own record by eye first')
+    else:
+        d = json.load(open(dc))
+        if not (isinstance(d.get('roll_calls_compared'), int) and d['roll_calls_compared'] >= 2): bad.append('desk-check.json: fewer than 2 roll calls compared')
+        if not (isinstance(d.get('member_votes_compared'), int) and d['member_votes_compared'] > 0): bad.append('desk-check.json: no member vote compared')
+        if d.get('differences') != 0: bad.append(f'desk-check.json: differences is {d.get("differences")!r}, not 0')
+        if not isinstance(d.get('odd'), list): bad.append('desk-check.json: `odd` must be a list (empty when nothing is odd)')
+        elif d['odd']: bad.append(f'the desk found {len(d["odd"])} thing(s) to raise: ' + '; '.join(str(x)[:120] for x in d['odd'][:3]))
+    return bad
+
+
+def write_ok(b): return recipe_ok(b) + desk_check_ok(b)
+
+
+def _approve(b):
+    """(problems, rows read in the newest read-back): standing_yes.py approve, unchanged."""
+    bad = []
+    v = read(b, 'verify-apply.txt')
+    m = re.search(r'^SUMMARY:.*\berrors=(\d+)', v, re.M)
+    if not m: blind('verify-apply.txt has no SUMMARY line: the verifier did not finish.')
+    if int(m.group(1)): bad.append(f'the verifier ended with errors={m.group(1)}')
+    sent = re.search(r'\bREVIEW: (\d+)', v)
+    backs = sorted(glob.glob(os.path.join(b, 'readback-*.txt')), key=lambda p: int(re.search(r'readback-(\d+)', p).group(1)))
+    if not backs: blind('no readback-N.txt: run the read-back after the write.')
+    if os.path.getmtime(backs[-1]) < os.path.getmtime(os.path.join(b, 'verify-apply.txt')): bad.append('the newest read-back is older than the verifier\'s apply run')
+    t = open(backs[-1]).read(); got = {}
+    try:
+        for name in ('outcomes', 'passages', 'review'):
+            got[name] = json.loads(re.search(rf'^{name} (\[.*\])\s*$', t, re.M).group(1))
+    except (AttributeError, ValueError): blind(f'{os.path.basename(backs[-1])} does not read as a read-back.')
+    dry, passages = dry_counts(b)
+    # The dry run counts everyone coded; the write leaves out the held and the moved. The read-back must equal what the
+    # WRITE printed, and the write must equal the dry run less exactly the people left out (Mississippi: 177 and 175).
+    w = re.search(r'^outcomes:\s+(\d+) \(seated (\d+), doesnt-fit (\d+), no-stance (\d+)\)', read(b, 'stage5-write-apply.txt'), re.M)
+    if not w: blind('stage5-write-apply.txt has no outcomes line: the write did not finish.')
+    want = {'seated': int(w.group(2)), 'doesnt-fit': int(w.group(3)), 'no-stance': int(w.group(4))}
+    out_n = len(held_names(b)[0])
+    # (a person held before the dry run is already out of it, so the gap is at most the number left out)
+    if not 0 <= sum(dry.values()) - sum(want.values()) <= out_n:
+        bad.append(f'the write wrote {sum(want.values())} outcomes, the dry run had {sum(dry.values())}, and {out_n} are held or moved: the gap is more than the people left out')
+    if any(want[k] > dry[k] for k in want): bad.append(f'the write\'s outcomes {want} exceed the dry run\'s {dry}')
+    have = {k: 0 for k in want}; have.update({r['outcome']: int(r['count']) for r in got['outcomes']})
+    if have != want: bad.append(f'read-back outcomes {have} are not what the write wrote, {want}')
+    n = sum(int(r['count']) for r in got['passages'])
+    if n != passages: bad.append(f'read-back passages {n}, preview {passages}')
+    states = {r['status']: int(r['count']) for r in got['review']}
+    if set(states) - {'pending'}: bad.append(f'review rows are not all pending: {states}')
+    # a row sent back for more research also sits at pending; approve-batch.ts leaves it there
+    more = re.search(r'\bRE-RESEARCH: (\d+)', v); more = int(more.group(1)) if more else 0
+    if sent and states.get('pending', 0) != int(sent.group(1)) + more:
+        bad.append(f'{states.get("pending", 0)} review row(s) pending, but the verifier sent {sent.group(1)} to review and {more} back for more research')
+    if more: print(f'  ({more} row(s) need more research: they stay pending after the approval. Tell the runner who.)')
+    return bad, sum(len(got[k]) for k in got)
+
+
+def approve_ok(b): return _approve(b)[0]
+
+
+# ---- the new conditions ------------------------------------------------------------------------------------------
+
+def c_switch(x):
+    ok, why = _switch.draft_writes_free()
+    return ok, 1, why
+
+
+def c_recipe(x):
+    bad = recipe_ok(x.b)
+    return not bad, None, '; '.join(bad) or 'recipe steps 0-12 logged; checks 6, 7, 9, 10, 12 pass; PREVIEW.md newer than the gate'
+
+
+def c_desk(x):
+    bad = desk_check_ok(x.b)
+    return not bad, None, '; '.join(bad) or 'desk-check.json: roll calls compared by eye, 0 differences, nothing odd'
+
+
+def c_draft(x):
+    p = watch(os.path.join(x.b, 'season.json'))
+    if not os.path.exists(p): return False, 0, 'season.json is missing: an open-season bundle (build-stance-topic-bundle.ts writes it only for a non-open season)'
+    s = json.load(open(p))
+    st = s.get('status') if isinstance(s, dict) else None
+    return st == 'draft', 1, f'season.json: season {s.get("number") if isinstance(s, dict) else "?"} is {st!r}' + ('' if st == 'draft' else ', not draft')
+
+
+def unit_code(unit):
+    u = (unit or '').lower()
+    return 'us' if u == 'federal' else u.split(':', 1)[-1]
+
+
+def report_verdict(p):
+    t = open(p, encoding='utf-8').read()
+    return 'pass' if '**Continue.**' in t else 'stop' if '**STOP' in t else 'none'
+
+
+def c_early(x):
+    prof = watch(os.path.join(x.stage5, 'topic-profile.json'))
+    if os.path.exists(prof):
+        pr = json.load(open(prof))
+        if isinstance(pr, dict) and pr.get('early_check_passed') is True: return True, 1, 'topic-profile.json: early_check_passed is true'
+    reps = sorted(glob.glob(os.path.join(x.stage5, 'early-check*.md')), key=lambda p: (os.path.getmtime(p), p))
+    if not reps: return False, 0, f'no early-check*.md in {x.stage5} and no early_check_passed in the profile: no draft write before the early check passes'
+    xx = unit_code(x.recipe.get('unit'))
+    own = [p for p in reps if re.match(rf'^early-check-{re.escape(xx)}(\d+|-.+)?\.md$', os.path.basename(p))]
+    verdicts = {p: report_verdict(p) for p in reps}
+    if own:
+        v = verdicts[own[-1]]
+        return v == 'pass', len(reps), f'{os.path.basename(own[-1])} (the unit\'s newest early check) ' + ('says Continue' if v == 'pass' else 'says STOP' if v == 'stop' else 'gives no verdict')
+    passed = [p for p in reps if verdicts[p] == 'pass']
+    ok = bool(passed) and verdicts[reps[-1]] != 'stop'
+    return ok, len(reps), (f'no early check of {xx}; {os.path.basename(passed[-1])} says Continue and the newest report is no STOP' if ok
+                           else f'no early check of {xx}, and ' + ('the newest report says STOP' if passed else 'no report says Continue'))
+
+
+def open_bill_splits(research):
+    """{person id: [item id]} for every open bill-split item in <research>/waiting.jsonl (last line per id wins)."""
+    p = watch(os.path.join(research, 'waiting.jsonl'))
+    if not os.path.exists(p): return {}, 0
+    last = {}
+    for n, l in enumerate(open(p, encoding='utf-8').read().splitlines(), start=1):
+        if not l.strip(): continue
+        try: it = json.loads(l)
+        except ValueError: blind(f'{p} line {n} is not JSON.')
+        if not isinstance(it, dict) or not it.get('id'): blind(f'{p} line {n} has no id.')
+        last[it['id']] = it
+    out = {}
+    for it in last.values():
+        if it.get('kind') == 'bill-split' and it.get('closed') is None:
+            for pid in it.get('people') or []: out.setdefault(pid, []).append(it['id'])
+    return out, len(last)
+
+
+def c_held(x):
+    import one_person
+    p = os.path.join(x.b, 'pids-write.txt')
+    if not os.path.exists(p): blind('pids-write.txt is missing: run the dry run (write-batch.sh writes it) first.')
+    ids = [l.strip() for l in open(p) if l.strip()]
+    for f in ('one-person-cases.tsv', 'one-person-released.tsv'): watch(os.path.join(x.stage5, f))
+    cases = one_person.held(x.stage5)
+    splits, _ = open_bill_splits(x.research)
+    out = set()
+    for f in ('held.txt', 'moved.txt'):
+        q = watch(os.path.join(x.b, f))
+        if os.path.exists(q): out |= {l.strip() for l in open(q) if l.strip()}
+    bad = []
+    for pid in ids:
+        if pid in cases: bad.append(f'{pid} (one-person case: {",".join(cases[pid])})')
+        if pid in splits: bad.append(f'{pid} (open bill-split: {",".join(splits[pid])})')
+        if pid in out: bad.append(f'{pid} (in held.txt or moved.txt)')
+    return not bad, len(ids), (f'{len(bad)} held person(s) in pids-write.txt: ' + '; '.join(bad[:6]) + (' …' if len(bad) > 6 else '')) if bad \
+        else f'none of {len(ids)} id(s) in pids-write.txt is held'
+
+
+def c_approve(x):
+    bad, n = _approve(x.b)
+    return not bad, n, '; '.join(bad) or 'the write ran clean and the read-back equals it; every review row pending'
+
+
+def own_words_retired(topic):
+    p = watch(os.environ.get('STAGE5_OWN_WORDS_FILE') or OWN_WORDS_RULING)
+    if not os.path.exists(p): return False, f'{p} is missing'
+    t = open(p, encoding='utf-8').read()
+    fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
+    if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, 'stage5.own-words-hold is not active'
+    ok = re.search(rf'\*\*Retired for `{re.escape(topic)}`\*\*', t) is not None
+    return ok, f'the own-words hold is {"retired" if ok else "not retired"} for {topic}'
+
+
+def c_own_words(x):
+    import csv
+    p = os.path.join(x.b, 'research.csv')
+    if not os.path.exists(p): blind('research.csv is missing.')
+    rows = list(csv.DictReader(open(p, newline='')))
+    seats = sorted({r.get('full_name', '') for r in rows if (r.get('evidence_type') or '').strip() == 'statement'
+                    and (r.get('value') or '').strip() not in ('', '0')})
+    topic = x.recipe.get('topic') or ''
+    retired, why = own_words_retired(topic)
+    if not seats: return True, len(rows), f'no own-words seat in {len(rows)} row(s)'
+    if retired: return True, len(rows), f'{len(seats)} own-words seat(s); {why}'
+    sk = watch(os.path.join(x.b, 'approve-skip.txt'))
+    skip = {l.strip() for l in open(sk)} if os.path.exists(sk) else set()
+    left = [s for s in seats if s not in skip]
+    return not left, len(rows), (f'{why}, and {len(left)} own-words seat(s) are not in approve-skip.txt: ' + '; '.join(left[:6])) if left \
+        else f'{why}; all {len(seats)} own-words seat(s) are in approve-skip.txt'
+
+
+# summary-write
+
+def newest_check_db(b):
+    fs = glob.glob(os.path.join(b, 'check-db-*.txt'))
+    num = lambda p: int(m.group(1)) if (m := re.search(r'check-db-(\d+)\.txt$', p)) else -1
+    fs = [p for p in fs if num(p) >= 0]
+    if not fs: blind('no check-db-<N>.txt: run summary-write.ts --check-db and save what it prints.')
+    return max(fs, key=lambda p: (num(p), os.path.getmtime(p)))
+
+
+def summaries(b):
+    p = os.path.join(b, 'summaries.jsonl')
+    if not os.path.exists(p): blind('summaries.jsonl is missing.')
+    try: return [json.loads(l) for l in open(p, encoding='utf-8').read().splitlines() if l.strip()]
+    except ValueError: blind('summaries.jsonl is not JSON lines.')
+
+
+def check_db(b):
+    t = open(newest_check_db(b), encoding='utf-8').read()
+    m = re.search(r'^passed (\d+), held (\d+), failed (\d+), (?:withheld|for the runner to rule on) (\d+)', t, re.M)
+    if not m: blind(f'{os.path.basename(newest_check_db(b))} has no "passed P, held H, failed F" line.')
+    ids = lambda label: [s.strip() for s in (re.search(rf'^would {label} \d+:(.*)$', t, re.M) or [None, ''])[1].split(',') if s.strip()]
+    return t, [int(g) for g in m.groups()], ids('update'), ids('create blank rows for'), re.findall(r'^REFUSED (\S+):', t, re.M)
+
+
+def c_check_db_after(x):
+    p = newest_check_db(x.b); t = open(p, encoding='utf-8').read()
+    s = watch(os.path.join(x.b, 'summaries.jsonl'))
+    if not os.path.exists(s): blind('summaries.jsonl is missing.')
+    later = [q for q in [s, *glob.glob(os.path.join(x.b, 'claude-checks', '*.json'))] if os.path.getmtime(q) > os.path.getmtime(p)]
+    bad = []
+    if 'check-db: rolled back' not in t: bad.append(f'{os.path.basename(p)} has no "check-db: rolled back" line: the check did not finish')
+    if later: bad.append(f'{os.path.basename(p)} is older than {", ".join(os.path.relpath(q, x.b) for q in later[:3])}: run --check-db again')
+    return not bad, len(t.splitlines()), '; '.join(bad) or f'{os.path.basename(p)} ran after the newest assemble and check'
+
+
+def c_counts(x):
+    _, (p, h, f, w), upd, new, refused = check_db(x.b)
+    pv = open(os.path.join(x.b, 'PREVIEW.md'), encoding='utf-8').read() if os.path.exists(os.path.join(x.b, 'PREVIEW.md')) else blind('PREVIEW.md is missing.')
+    m = re.search(r'^(\d+) of (\d+) passed every check', pv, re.M)
+    if not m: blind('PREVIEW.md has no "P of T passed every check" line.')
+    pp, tt = int(m.group(1)), int(m.group(2))
+    bad = []
+    if pp != p or tt != p + h + f + w: bad.append(f'check-db says passed {p} of {p + h + f + w}, PREVIEW.md says {pp} of {tt}')
+    if len(upd) + len(new) + len(refused) != p: bad.append(f'check-db would update {len(upd)}, create {len(new)} and refuse {len(refused)}, but passed {p}')
+    return not bad, p + h + f + w, '; '.join(bad) or f'check-db and PREVIEW.md agree: {p} of {tt} passed'
+
+
+def to_write(x):
+    _, _, upd, new, _ = check_db(x.b)
+    rows = {r.get('politician_id'): r for r in summaries(x.b)}
+    missing = [i for i in upd + new if i not in rows]
+    if missing: blind(f'the check-db names {len(missing)} id(s) that are not in summaries.jsonl: {", ".join(missing[:3])}')
+    return [rows[i] for i in upd + new]
+
+
+def c_two_checks(x):
+    rows = to_write(x)
+    by = {}
+    for f in sorted(glob.glob(os.path.join(x.b, 'claude-checks', '*.json'))):
+        try: v = json.load(open(f, encoding='utf-8'))
+        except ValueError: continue
+        items = v if isinstance(v, list) else [v]
+        for i, c in enumerate(items):
+            if not isinstance(c, dict) or c.get('family') != 'claude': continue
+            name = c.get('checker') or f'claude-subagent:{os.path.basename(f)[:-5]}' + (f'#{i + 1}' if len(items) > 1 else '')
+            by.setdefault((c.get('politician_id'), c.get('text_sha256')), {})[name] = c.get('verdict') == 'pass' and all(
+                s.get('verdict') != 'fail' for s in c.get('sentences') or [])
+    bad = []
+    for r in rows:
+        got = by.get((r.get('politician_id'), r.get('sha256')), {})
+        passing = [k for k, ok in got.items() if ok]
+        if len(passing) < 2: bad.append(f'{r.get("politician_id")}: {len(passing)} passing claude check(s) on its text, not 2')
+    return not bad, len(rows), (f'{len(bad)} summary(ies) to write lack two Claude checks: ' + '; '.join(bad[:4])) if bad \
+        else f'each of {len(rows)} summary(ies) to write has two passing Claude checks'
+
+
+def c_code_unchanged(x):
+    rows = to_write(x)
+    bad = []
+    t = check_db(x.b)[0]
+    hm = watch(os.path.join(x.b, 'held.md'))
+    if 'code changed since check' in t or (os.path.exists(hm) and 'code changed since check' in open(hm, encoding='utf-8').read()):
+        bad.append('a "code changed since check" line in the check-db output or held.md')
+    for r in rows:
+        cp = os.path.join(x.stage5, 'codes', f'{r.get("politician_id")}.json')
+        if not os.path.exists(watch(cp)): bad.append(f'{r.get("politician_id")}: code file missing')
+        elif sha256(cp) != r.get('code_sha256'): bad.append(f'{r.get("politician_id")}: code file changed since summary-assemble')
+    return not bad, len(rows), '; '.join(bad[:5]) or f'the code of each of {len(rows)} summary(ies) to write is as it was checked'
+
+
+# source-batch
+
+def c_verifier(x):
+    t = read(x.b, 'verify-dry-run.txt')
+    m = re.search(r'AUTO-PUSH: (\d+)\s+UNCHANGED: (\d+)\s+REVIEW: (\d+)\s+RE-RESEARCH: (\d+)', t)
+    if not m: blind('verify-dry-run.txt has no counts line: the verifier did not finish.')
+    n = sum(int(g) for g in m.groups())
+    bad = []
+    if int(m.group(4)): bad.append(f'the verifier sent {m.group(4)} row(s) back for more research')
+    if '(dry-run' not in t: bad.append('verify-dry-run.txt is not a dry run')
+    if 'mode: --auto-push' in t: bad.append('the dry run used --auto-push: a draft batch is review-all')
+    return not bad, n, '; '.join(bad) or m.group(0)
+
+
+def c_gate(x):
+    t = read(x.b, 'gate-output-final.txt')
+    m = re.search(r'stance-gate: (\d+) rows · high=(\d+)', t)
+    if not m: blind('gate-output-final.txt has no stance-gate line.')
+    return int(m.group(2)) == 0, int(m.group(1)), m.group(0)
+
+
+def c_audit(x):
+    t = read(x.b, 'audit-output.txt')
+    ok = re.search(r'^OK: all (\d+) (?:valued )?row\(s\) name an instrument', t, re.M)
+    fail = re.search(r'^FAIL: .*', t, re.M)
+    n = int(ok.group(1)) if ok else 0
+    if fail: return False, max(n, 1), fail.group(0)[:200]
+    if not ok: return False, 0, 'audit-output.txt has no "OK: all N" line (save stdout and stderr: 2>&1)'
+    return True, n, ok.group(0)
+
+
+CONDITIONS = {
+    'batch-write': [('switch', c_switch), ('recipe-checks', c_recipe), ('desk-check', c_desk), ('draft-season', c_draft),
+                    ('early-check-passed', c_early), ('no-held-person', c_held)],
+    'batch-approve': [('switch', c_switch), ('write-and-readback', c_approve), ('draft-season', c_draft),
+                      ('own-words-skipped-unless-blind-check-passed', c_own_words)],
+    'summary-write': [('switch', c_switch), ('check-db-after-assemble', c_check_db_after), ('check-db-counts-match-preview', c_counts),
+                      ('two-claude-checks', c_two_checks), ('code-unchanged-since-check', c_code_unchanged)],
+    'source-batch': [('switch', c_switch), ('verifier-dry-run', c_verifier), ('stance-gate', c_gate),
+                     ('audit-chair-evidence', c_audit), ('draft-season', c_draft)],
+}
+
+
+class Ctx:
+    def __init__(self, b, stage5=None, research=None, need_recipe=True, summary=False):
+        self.b = b
+        self.recipe = {}
+        if need_recipe:
+            self.recipe = json.loads(read(b, 'recipe.json'))
+        s = stage5 or self.recipe.get('stage5') or (os.path.dirname(os.path.dirname(b)) if summary else None)
+        self.stage5 = os.path.abspath(s) if s else None
+        self.research = os.path.abspath(research) if research else (os.path.dirname(self.stage5) if self.stage5 else None)
+
+
+def run_set(which, b, stage5=None, research=None):
+    """[(name, held, examined, detail)], {abs path: sha256 | 'absent'}. Raises NoVerdict."""
+    global TRACK
+    if not os.path.isdir(b): blind(f'{b} is not a folder.')
+    if not [f for f in os.listdir(b) if not f.startswith('auto-yes-')]: blind(f'{b} is empty.')
+    x = Ctx(b, stage5, research, need_recipe=which in ('batch-write', 'batch-approve'), summary=which == 'summary-write')
+    if which in ('batch-write', 'summary-write') and not x.stage5: blind('no stage5 folder: give --stage5.')
+    out, paths = [], set()
+    for name, f in CONDITIONS[which]:
+        with Track() as tr:
+            TRACK = tr
+            try: held, n, detail = f(x)
+            except NoVerdict as e: raise NoVerdict(f'{name}: {e}')
+            except SystemExit as e: raise NoVerdict(f'{name}: a reader stopped (exit {e.code}).')
+            except Exception as e: raise NoVerdict(f'{name}: {type(e).__name__}: {e}')
+            finally: TRACK = None
+        # the switch is read again by every --auto write (verify_log), so its file is not hashed here
+        own = set() if name == 'switch' else {p for p in tr.paths if not os.path.basename(p).startswith('auto-yes-') and not p.endswith('.py')}
+        if n is None: n = sum(1 for p in own if os.path.isfile(p))
+        if held and n == 0: raise NoVerdict(f'{name}: it would hold, but it examined nothing.')
+        out.append((name, bool(held), int(n), detail)); paths |= own
+    files = {p: (sha256(p) if os.path.isfile(p) else 'absent') for p in sorted(paths) if not os.path.isdir(p)}
+    return out, files
+
+
+def log_path(b, which): return os.path.join(b, f'auto-yes-{which}.json')
+
+
+def main(argv=None):
+    a = list(sys.argv[1:] if argv is None else argv)
+    opt = lambda k: (a[a.index(k) + 1] if k in a and a.index(k) + 1 < len(a) else None)
+    no_log = '--no-log' in a
+    stage5, research = opt('--stage5'), opt('--research')
+    pos = [v for i, v in enumerate(a) if not v.startswith('--') and (i == 0 or a[i - 1] not in ('--stage5', '--research'))]
+    if len(pos) != 3 or pos[0] != 'check' or pos[1] not in SETS: print(USAGE); sys.exit(2)
+    which, b = pos[1], os.path.abspath(pos[2])
+    try: conds, files = run_set(which, b, stage5, research)
+    except NoVerdict as e:
+        if os.path.isdir(b) and os.path.exists(log_path(b, which)) and not no_log: os.remove(log_path(b, which))
+        print(f'auto yes ({which}): NO VERDICT. {e} Nothing may be written under this check set.'); sys.exit(2)
+    ok = all(h for _, h, _, _ in conds)
+    log = {'set': which, 'version': VERSION, 'ruling': RULING, 'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
+           'conditions': [{'name': n, 'held': h, 'examined': k, 'detail': d} for n, h, k, d in conds],
+           'files': {os.path.relpath(p, b): s for p, s in files.items()}, 'ok': ok}
+    if not no_log:
+        with open(log_path(b, which), 'w') as fh: json.dump(log, fh, indent=1); fh.write('\n')
+    bad = [c for c in conds if not c[1]]
+    for n, h, k, d in conds: print(f'  {"held" if h else "FAIL"}  {n} (examined {k}): {d}')
+    if bad:
+        print(f'auto yes ({which}): {len(bad)} condition(s) do NOT hold. Nothing may be written under this check set.')
+        for n, _, _, d in bad: print(f'- {n}: {d}')
+        sys.exit(1)
+    print(f'auto yes ({which}): every condition holds; {len(files)} file(s) hashed' + ('' if no_log else f' in {log_path(b, which)}') + '.')
+    sys.exit(0)
+
+
+def verify_log(path, want_set):
+    """Problems with using the log at `path` for a `want_set` write; [] = usable."""
+    try: log = json.load(open(path, encoding='utf-8'))
+    except (OSError, ValueError) as e: return [f'the log {path} cannot be read: {e}']
+    if not isinstance(log, dict): return [f'the log {path} is not an object']
+    bad = []
+    if log.get('set') != want_set: bad.append(f'the log is for {log.get("set")!r}, not {want_set!r}')
+    if log.get('version') != VERSION: bad.append(f'the log is version {log.get("version")!r}, not {VERSION}')
+    if log.get('ruling') != RULING: bad.append(f'the log names ruling {log.get("ruling")!r}, not {RULING}')
+    conds = log.get('conditions')
+    if not isinstance(conds, list) or not conds: bad.append('the log has no conditions')
+    else:
+        for c in conds:
+            if not c.get('held'): bad.append(f'condition {c.get("name")} did not hold')
+            if not (isinstance(c.get('examined'), int) and c['examined'] > 0): bad.append(f'condition {c.get("name")} examined nothing')
+    if log.get('ok') is not True: bad.append('the log is not ok')
+    files = log.get('files')
+    if not isinstance(files, dict) or not files: bad.append('the log hashed no file')
+    else:
+        base = os.path.dirname(os.path.abspath(path))
+        for rel, want in files.items():
+            p = os.path.normpath(os.path.join(base, rel))
+            if want == 'absent':
+                if os.path.exists(p): bad.append(f'{rel} appeared since the check')
+            elif not os.path.isfile(p): bad.append(f'{rel} is gone since the check')
+            elif sha256(p) != want: bad.append(f'{rel} changed since the check')
+    ok, why = _switch.draft_writes_free()
+    if not ok: bad.append(f'the switch is off: {why}')
+    return bad
+
+
+# ---- the old standing_yes.py CLI ---------------------------------------------------------------------------------
+
+STANDING_USAGE = 'standing_yes.py write|approve <batch dir>'
+
+
+def standing_main(argv=None):
+    a = [x for x in (sys.argv[1:] if argv is None else argv) if not x.startswith('--')]
+    if len(a) != 2 or a[0] not in ('write', 'approve'): print(STANDING_USAGE); sys.exit(2)
+    b = os.path.abspath(a[1])
+    try:
+        if not os.path.isdir(b): blind(f'{b} is not a folder.')
+        bad = write_ok(b) if a[0] == 'write' else approve_ok(b)
+    except NoVerdict as e:
+        print(f'standing yes: NO VERDICT. {e} Ask the runner.'); sys.exit(2)
+    if bad:
+        print(f'standing yes ({a[0]}): {len(bad)} condition(s) do NOT hold. Ask the runner; do not {a[0]}.')
+        for x in bad: print(f'- {x}')
+        sys.exit(1)
+    print(f'standing yes ({a[0]}): every condition holds. If, and only if, the runner\'s own message gave a standing yes for this state, {a[0]} now and tell them after.')
+    sys.exit(0)
+
+
+if __name__ == '__main__': main()

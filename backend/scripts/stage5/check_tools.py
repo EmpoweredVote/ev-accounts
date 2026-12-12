@@ -3257,6 +3257,296 @@ def standing_yes_holds_only_when_every_condition_does(t):
     held_case(lambda: wrote_less(4, 3, 3, more, 2)); p = sy('approve', ok=False); assert p.returncode == 1 and 'back for more research' in p.stdout, p.stdout
 
 
+# --- auto_yes.py (stance-skills project 2, Task 2): one check tool, a check set per kind of draft write, a log per run.
+# Each set is checked on a clean batch, then once per condition with ONE tamper: the tamper is asserted present first,
+# and the run must fail on that condition and no other (spec §5.4, verification.md).
+AY_COLS = 'date\tperson\tunit\tcause\tfindings\tside_a\tside_b\tfrom\n'
+
+
+def ay_rulings(t):
+    """The switch on, and the own-words hold retired for topic tp, as fixture files the tool is pointed at."""
+    os.makedirs(t, exist_ok=True)
+    open(f'{t}/switch-on.md', 'w').write('---\nid: process.draft-writes-free\nstatus: active\n---\n- body\n')
+    open(f'{t}/own-words.md', 'w').write('---\nid: stage5.own-words-hold\nstatus: active\n---\n- **Ruling:** hold.\n- **Retired for `tp`** (2026-11-04): passed.\n')
+    return {'STAGE5_SWITCH_FILE': f'{t}/switch-on.md', 'STAGE5_OWN_WORDS_FILE': f'{t}/own-words.md'}
+
+
+def ay_switch_off(t, B):
+    open(f'{t}/switch-off.md', 'w').write('---\nid: process.draft-writes-free\nstatus: replaced\n---\n- body\n')
+    return {'STAGE5_SWITCH_FILE': f'{t}/switch-off.md'}
+
+
+def ay_batch(t):
+    """The standing-yes fixture batch (standing_yes_holds_only_when_every_condition_does), placed where a real one sits:
+    <research>/stage5/write/xx-01, with what batch-write and batch-approve read besides."""
+    R = f'{t}/s3-prep-tp'; S = f'{R}/stage5'; B = f'{S}/write/xx-01'
+    os.makedirs(f'{B}/legiscan')
+    J = lambda f, x: json.dump(x, open(f'{B}/{f}', 'w'))
+    W = lambda f, x: open(f'{B}/{f}', 'w').write(x)
+    J('recipe.json', {'stage5': S, 'topic': 'tp', 'unit': 'state:xx', 'level': 'state', 'state': 'XX', 'roster': f'{S}/r.tsv', 'codes': f'{S}/codes', 'saved_root': t, 'votes': 'legiscan-plan'})
+    J('recipe-log.json', {**{str(n): f'2026-11-16T06:{n:02d}:00' for n in range(13)}, '8_stale': False})
+    W('party-sweep.jsonl', ''); W('party-sweep-research.jsonl', '')
+    W('research.csv', 'full_name,topic_key,value,reasoning,evidence_type\nAnn A,tp,3,voted yes,record\nBo B,tp,2,said so in a speech,statement\nCy C,tp,0,nothing found,blank\n')
+    J('legiscan/crosscheck.json', []); J('legiscan/unmapped.json', []); J('legiscan/no-line.json', [])
+    W('gate-output-final.txt', 'stance-gate: 3 rows · high=0 medium=1 · evidence rows=9\n')
+    W('verify-dry-run.txt', 'AUTO-PUSH: 0  UNCHANGED: 1  REVIEW: 2  RE-RESEARCH: 0  OUT-OF-SCOPE: 0\n')
+    W('dry-run-1.txt', 'x\noutcomes:  3 (seated 2, doesnt-fit 1, no-stance 0)\npassages:  1 (own-words 1, local-record 0)\n')
+    W('PREVIEW.md', '# preview\n'); os.utime(f'{B}/PREVIEW.md', (2e9, 2e9))
+    J('desk-check.json', {'roll_calls_compared': 3, 'member_votes_compared': 121, 'differences': 0, 'odd': []})
+    W('verify-apply.txt', 'AUTO-PUSH: 0  UNCHANGED: 1  REVIEW: 2  RE-RESEARCH: 0\nSUMMARY: pushed=0 reviewed=2 errors=0\n'); os.utime(f'{B}/verify-apply.txt', (1e9, 1e9))
+    W('readback-1.txt', 'outcomes [{"outcome":"doesnt-fit","count":1},{"outcome":"seated","count":2}]\npassages [{"count":1}]\nreview [{"batch_id":"b","status":"pending","count":2}]\n')
+    W('stage5-write-apply.txt', 'topic tp\noutcomes:  3 (seated 2, doesnt-fit 1, no-stance 0)\npassages:  1 (own-words 1, local-record 0)\n')
+    J('politicians.json', [{'full_name': 'Ann A', 'politician_id': 'a'}, {'full_name': 'Bo B', 'politician_id': 'b'}, {'full_name': 'Cy C', 'politician_id': 'c'}])
+    J('season.json', {'id': 's3', 'number': 3, 'name': 'Season 3', 'status': 'draft'})
+    W('pids-write.txt', 'a\nb\nc\n')
+    open(f'{S}/early-check-xx1.md', 'w').write("# Stage 5 early check — tp (state:xx)\n\n**Continue.** Doesn't fit is 1 of 10 people with on-topic evidence (10%); no theme is over 1 in 10.\n")
+    # a held person who is NOT in this batch, a closed bill split of a person who is, an open one of another person,
+    # and an open item of another kind naming a person in the batch: none of them holds anyone here
+    open(f'{S}/one-person-cases.tsv', 'w').write(AY_COLS + '2026-12-01\tq\txx\tyes-both-sides-of-middle\tf1\t2|x\t4|y\tbill_table\n')
+    item = lambda id_, kind, people, closed=None: json.dumps({'id': id_, 'kind': kind, 'topic': 'tp', 'unit': 'xx', 'blocks': 'step', 'what': 'w',
+                                                              'answer_with': 'x', 'people': people, 'bills': ['XX-HB-1'], 'at': '2026-12-12T00:00:00Z', 'closed': closed})
+    open(f'{R}/waiting.jsonl', 'w').write('\n'.join([item('bill-split.tp.xx.hb1', 'bill-split', ['a']), item('bill-split.tp.xx.hb2', 'bill-split', ['z']),
+                                                    item('fault.tp.xx.f', 'fault', ['a']),
+                                                    item('bill-split.tp.xx.hb1', 'bill-split', ['a'], {'at': '2026-12-12T01:00:00Z', 'by': 'reader', 'how': 'split read'})]) + '\n')
+    return B, ay_rulings(t)
+
+
+def ay_summary(t):
+    """A position-summary batch, <stage5>/summaries/sw-01, as summary-write.ts leaves it after a --check-db run."""
+    S = f'{t}/s3-prep-tp/stage5'; B = f'{S}/summaries/sw-01'
+    os.makedirs(f'{B}/claude-checks'); os.makedirs(f'{S}/codes')
+    rows = []
+    for pid, out in (('p1', 'seated'), ('p2', 'doesnt-fit')):
+        open(f'{S}/codes/{pid}.json', 'w').write(json.dumps({'outcome': out, 'value': 3 if out == 'seated' else None}))
+        rows.append({'politician_id': pid, 'topic_key': 'tp', 'text': f'{pid} said one thing [1].', 'sha256': f'h-{pid}', 'sources': ['https://x/1'], 'cites': [['f1']],
+                     'code_outcome': out, 'code_value': 3 if out == 'seated' else None, 'code_sha256': hashlib.sha256(open(f'{S}/codes/{pid}.json', 'rb').read()).hexdigest()})
+        for n in (1, 2):
+            json.dump({'politician_id': pid, 'topic_key': 'tp', 'text_sha256': f'h-{pid}', 'family': 'claude',
+                       'sentences': [{'index': 0, 'verdict': 'pass', 'reason': 'ok'}], 'verdict': 'pass'}, open(f'{B}/claude-checks/{pid}.{n}.json', 'w'))
+    open(f'{B}/summaries.jsonl', 'w').write(''.join(json.dumps(r) + '\n' for r in rows))
+    open(f'{B}/PREVIEW.md', 'w').write('# Position summaries to write: tp\n\n2 of 2 passed every check. All-pass rate 100%.\n')
+    open(f'{B}/held.md', 'w').write('# Held and failed summaries: tp\n\n0 of 2.\n')
+    open(f'{B}/check-db-1.txt', 'w').write('passed 2, held 0, failed 0, withheld 0 (checks disagree: one-person cases, not shown); all-pass rate 100%\n'
+                                          'would update 1: p1\nwould create blank rows for 1: p2\ncheck-db: rolled back; nothing written to the database.\n')
+    for f in [f'{B}/summaries.jsonl', *glob.glob(f'{B}/claude-checks/*.json')]: os.utime(f, (1.5e9, 1.5e9))
+    os.utime(f'{B}/check-db-1.txt', (1.6e9, 1.6e9))
+    return B, ay_rulings(t)
+
+
+def ay_source(t):
+    """A research-stances batch built with --season draft, after its gate, verifier dry run and audit."""
+    B = f'{t}/stance-research/2026-12-12-tp'; os.makedirs(B)
+    json.dump({'id': 's3', 'number': 3, 'name': 'Season 3', 'status': 'draft'}, open(f'{B}/season.json', 'w'))
+    open(f'{B}/gate-output-final.txt', 'w').write('stance-gate: 3 rows · high=0 medium=1 · evidence rows=9\n')
+    open(f'{B}/verify-dry-run.txt', 'w').write('mode: review-all (default)\nAUTO-PUSH: 0  UNCHANGED: 1  REVIEW: 2  RE-RESEARCH: 0  OUT-OF-SCOPE: 0  REFRESH: 0\n'
+                                               '  REVIEW      Ann A\ttp\tvalue=3\tverified=1\n\n(dry-run — pass --apply to write answers/context/evidence and review-queue rows)\n')
+    open(f'{B}/audit-output.txt', 'w').write('OK: all 2 valued row(s) name an instrument, act or vote.\nReminder: this is a lexical floor.\n')
+    return B, ay_rulings(t)
+
+
+def ay(which, B, *extra, env=None): return run('auto_yes.py', 'check', which, B, *extra, ok=False, env=env)
+def ay_log(B, which): return json.load(open(f'{B}/auto-yes-{which}.json'))
+
+
+def ay_clean(name, which, build, more=lambda t, B, log: None):
+    def f(t):
+        B, env = build(t); p = ay(which, B, env=env)
+        assert p.returncode == 0 and 'every condition holds' in p.stdout, (p.returncode, p.stdout, p.stderr[-600:])
+        log = ay_log(B, which)
+        assert log['ok'] is True and log['set'] == which and log['version'] == 1 and log['ruling'] == 'process.draft-writes-free', log
+        assert [c['name'] for c in log['conditions']][0] == 'switch' and all(c['held'] for c in log['conditions']), log['conditions']
+        assert all(c['examined'] > 0 for c in log['conditions']), [(c['name'], c['examined']) for c in log['conditions']]
+        assert all(re.fullmatch(r'[0-9a-f]{64}|absent', v) for v in log['files'].values()) and log['files'], log['files']
+        more(t, B, log)
+        os.remove(f'{B}/auto-yes-{which}.json'); p = ay(which, B, '--no-log', env=env)
+        assert p.returncode == 0 and not os.path.exists(f'{B}/auto-yes-{which}.json'), '--no-log writes no log'
+    f.__name__ = name; CHECKS.append(f)
+
+
+def ay_tamper(name, which, build, cond, tamper, present):
+    """One tamper; it must be in the file before the run, and the run must fail on `cond` and on no other condition."""
+    def f(t):
+        B, env = build(t); more = tamper(t, B); env = {**env, **(more if isinstance(more, dict) else {})}
+        assert present(t, B), f'{name}: the tamper is not in place, so this control would prove nothing'
+        p = ay(which, B, env=env)
+        assert p.returncode == 1 and 'do NOT hold' in p.stdout, (p.returncode, p.stdout, p.stderr[-600:])
+        log = ay_log(B, which)
+        assert log['ok'] is False and [c['name'] for c in log['conditions'] if not c['held']] == [cond], (cond, log['conditions'])
+        assert f'- {cond}:' in p.stdout, p.stdout
+    f.__name__ = name; CHECKS.append(f)
+
+
+def ay_w(path, text): open(path, 'w').write(text)
+def ay_has(path, text): return os.path.exists(path) and text in open(path).read()
+
+
+def _ay_write_files(t, B, log):
+    f = log['files']
+    for k in ('PREVIEW.md', 'pids-write.txt', 'season.json', 'desk-check.json', 'recipe-log.json', '../../early-check-xx1.md',
+              '../../one-person-cases.tsv', '../../../waiting.jsonl'):
+        assert k in f, (k, sorted(f))
+    assert f['../../one-person-released.tsv'] == 'absent' and f['held.txt'] == 'absent', 'a file the check relied on being absent is logged as absent'
+    assert f['PREVIEW.md'] == hashlib.sha256(open(f'{B}/PREVIEW.md', 'rb').read()).hexdigest()
+    held = next(c for c in log['conditions'] if c['name'] == 'no-held-person'); assert held['examined'] == 3, held
+
+
+ay_clean('auto_yes_batch_write_holds_on_a_clean_batch_and_logs_hashes', 'batch-write', ay_batch, _ay_write_files)
+ay_tamper('auto_yes_batch_write_fails_a_held_person_in_pids', 'batch-write', ay_batch, 'no-held-person',
+          lambda t, B: open(f'{t}/s3-prep-tp/stage5/one-person-cases.tsv', 'a').write('2026-12-12\tb\txx\tcoders-disagree\tf2\t2|x\t4|y\tcoder\n'),
+          lambda t, B: ay_has(f'{t}/s3-prep-tp/stage5/one-person-cases.tsv', '\tb\txx\tcoders-disagree') and 'b' in open(f'{B}/pids-write.txt').read().split())
+ay_tamper('auto_yes_batch_write_fails_a_person_in_an_open_bill_split', 'batch-write', ay_batch, 'no-held-person',
+          lambda t, B: open(f'{t}/s3-prep-tp/waiting.jsonl', 'a').write(json.dumps({'id': 'bill-split.tp.xx.hb9', 'kind': 'bill-split', 'topic': 'tp', 'unit': 'xx',
+                                                                                  'people': ['c'], 'bills': ['XX-HB-9'], 'closed': None}) + '\n'),
+          lambda t, B: ay_has(f'{t}/s3-prep-tp/waiting.jsonl', '"people": ["c"]'))
+ay_tamper('auto_yes_batch_write_fails_an_open_season', 'batch-write', ay_batch, 'draft-season',
+          lambda t, B: json.dump({'id': 's2', 'number': 2, 'status': 'open'}, open(f'{B}/season.json', 'w')),
+          lambda t, B: json.load(open(f'{B}/season.json'))['status'] == 'open')
+ay_tamper('auto_yes_batch_write_fails_no_early_check', 'batch-write', ay_batch, 'early-check-passed',
+          lambda t, B: os.remove(f'{t}/s3-prep-tp/stage5/early-check-xx1.md'),
+          lambda t, B: not glob.glob(f'{t}/s3-prep-tp/stage5/early-check*.md'))
+ay_tamper('auto_yes_batch_write_fails_an_early_check_that_says_stop', 'batch-write', ay_batch, 'early-check-passed',
+          lambda t, B: ay_w(f'{t}/s3-prep-tp/stage5/early-check-xx1.md', '# Stage 5 early check\n\n**STOP — ask whether to fix the rungs first.** doesn\'t fit is 4 of 10.\n'),
+          lambda t, B: ay_has(f'{t}/s3-prep-tp/stage5/early-check-xx1.md', '**STOP'))
+ay_tamper('auto_yes_batch_write_fails_a_desk_check_with_odd_lines', 'batch-write', ay_batch, 'desk-check',
+          lambda t, B: json.dump({'roll_calls_compared': 3, 'member_votes_compared': 121, 'differences': 0, 'odd': ['Russo is coded twice']}, open(f'{B}/desk-check.json', 'w')),
+          lambda t, B: json.load(open(f'{B}/desk-check.json'))['odd'] == ['Russo is coded twice'])
+ay_tamper('auto_yes_batch_write_fails_a_gate_high_in_the_recipe', 'batch-write', ay_batch, 'recipe-checks',
+          lambda t, B: (ay_w(f'{B}/gate-output-final.txt', 'stance-gate: 3 rows · high=2 medium=0 · evidence rows=9\n'), os.utime(f'{B}/gate-output-final.txt', (1.9e9, 1.9e9))),
+          lambda t, B: ay_has(f'{B}/gate-output-final.txt', 'high=2'))
+ay_tamper('auto_yes_batch_write_fails_switch_off', 'batch-write', ay_batch, 'switch', ay_switch_off,
+          lambda t, B: ay_has(f'{t}/switch-off.md', 'status: replaced'))
+
+ay_clean('auto_yes_batch_approve_holds_on_a_clean_batch', 'batch-approve', ay_batch)
+ay_tamper('auto_yes_batch_approve_fails_an_own_words_seat_before_blind_check', 'batch-approve', ay_batch, 'own-words-skipped-unless-blind-check-passed',
+          lambda t, B: ay_w(f'{t}/own-words.md', '---\nid: stage5.own-words-hold\nstatus: active\n---\n- **Ruling:** hold.\n- **Retired for `other-topic`** (2026-11-04).\n'),
+          lambda t, B: '`tp`' not in open(f'{t}/own-words.md').read() and ay_has(f'{B}/research.csv', ',statement'))
+ay_tamper('auto_yes_batch_approve_fails_a_read_back_unlike_the_write', 'batch-approve', ay_batch, 'write-and-readback',
+          lambda t, B: ay_w(f'{B}/readback-1.txt', 'outcomes [{"outcome":"seated","count":3}]\npassages [{"count":1}]\nreview [{"batch_id":"b","status":"pending","count":2}]\n'),
+          lambda t, B: ay_has(f'{B}/readback-1.txt', '"seated","count":3'))
+ay_tamper('auto_yes_batch_approve_fails_an_open_season', 'batch-approve', ay_batch, 'draft-season',
+          lambda t, B: os.remove(f'{B}/season.json'), lambda t, B: not os.path.exists(f'{B}/season.json'))
+ay_tamper('auto_yes_batch_approve_fails_switch_off', 'batch-approve', ay_batch, 'switch', ay_switch_off,
+          lambda t, B: ay_has(f'{t}/switch-off.md', 'status: replaced'))
+
+ay_clean('auto_yes_summary_write_holds_on_a_clean_batch', 'summary-write', ay_summary)
+ay_tamper('auto_yes_summary_write_fails_check_db_older_than_assemble', 'summary-write', ay_summary, 'check-db-after-assemble',
+          lambda t, B: os.utime(f'{B}/summaries.jsonl', (1.7e9, 1.7e9)),
+          lambda t, B: os.path.getmtime(f'{B}/summaries.jsonl') > os.path.getmtime(f'{B}/check-db-1.txt'))
+ay_tamper('auto_yes_summary_write_fails_a_missing_second_check', 'summary-write', ay_summary, 'two-claude-checks',
+          lambda t, B: os.remove(f'{B}/claude-checks/p1.2.json'),
+          lambda t, B: not os.path.exists(f'{B}/claude-checks/p1.2.json') and os.path.exists(f'{B}/claude-checks/p1.1.json'))
+ay_tamper('auto_yes_summary_write_fails_counts_unlike_the_preview', 'summary-write', ay_summary, 'check-db-counts-match-preview',
+          lambda t, B: ay_w(f'{B}/PREVIEW.md', '# Position summaries to write: tp\n\n1 of 2 passed every check.\n'),
+          lambda t, B: ay_has(f'{B}/PREVIEW.md', '1 of 2 passed'))
+ay_tamper('auto_yes_summary_write_fails_a_code_changed_since_check', 'summary-write', ay_summary, 'code-unchanged-since-check',
+          lambda t, B: ay_w(f'{t}/s3-prep-tp/stage5/codes/p1.json', json.dumps({'outcome': 'seated', 'value': 4})),
+          lambda t, B: ay_has(f'{t}/s3-prep-tp/stage5/codes/p1.json', '"value": 4'))
+ay_tamper('auto_yes_summary_write_fails_switch_off', 'summary-write', ay_summary, 'switch', ay_switch_off,
+          lambda t, B: ay_has(f'{t}/switch-off.md', 'status: replaced'))
+
+ay_clean('auto_yes_source_batch_holds_on_a_clean_batch', 'source-batch', ay_source)
+ay_tamper('auto_yes_source_batch_fails_a_gate_failure', 'source-batch', ay_source, 'stance-gate',
+          lambda t, B: ay_w(f'{B}/gate-output-final.txt', 'stance-gate: 3 rows · high=1 medium=1 · evidence rows=9\n'),
+          lambda t, B: ay_has(f'{B}/gate-output-final.txt', 'high=1'))
+ay_tamper('auto_yes_source_batch_fails_a_verifier_re_research', 'source-batch', ay_source, 'verifier-dry-run',
+          lambda t, B: ay_w(f'{B}/verify-dry-run.txt', open(f'{B}/verify-dry-run.txt').read().replace('RE-RESEARCH: 0', 'RE-RESEARCH: 1')),
+          lambda t, B: ay_has(f'{B}/verify-dry-run.txt', 'RE-RESEARCH: 1'))
+ay_tamper('auto_yes_source_batch_fails_an_audit_failure', 'source-batch', ay_source, 'audit-chair-evidence',
+          lambda t, B: ay_w(f'{B}/audit-output.txt', 'FAIL: 1 of 2 row(s) seat a chair on reasoning that names no instrument, act or vote.\n'),
+          lambda t, B: ay_has(f'{B}/audit-output.txt', 'FAIL: 1 of 2'))
+ay_tamper('auto_yes_source_batch_fails_an_open_season', 'source-batch', ay_source, 'draft-season',
+          lambda t, B: json.dump({'id': 's2', 'number': 2, 'status': 'open'}, open(f'{B}/season.json', 'w')),
+          lambda t, B: json.load(open(f'{B}/season.json'))['status'] == 'open')
+ay_tamper('auto_yes_source_batch_fails_switch_off', 'source-batch', ay_source, 'switch', ay_switch_off,
+          lambda t, B: ay_has(f'{t}/switch-off.md', 'status: replaced'))
+
+
+@check
+def auto_yes_batch_approve_holds_with_own_words_seats_named_to_skip(t):
+    """Before the topic's blind check passes, the automatic approval may run only when every own-words seat is left
+    pending (approve-skip.txt, passed to approve-batch.ts as --skip). One seat not named still fails."""
+    B, env = ay_batch(t)
+    open(f'{t}/own-words.md', 'w').write('---\nid: stage5.own-words-hold\nstatus: active\n---\n- **Ruling:** hold.\n')
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\n')
+    p = ay('batch-approve', B, env=env); assert p.returncode == 0, p.stdout + p.stderr
+    assert ay_log(B, 'batch-approve')['files']['approve-skip.txt'] != 'absent'
+    open(f'{B}/approve-skip.txt', 'w').write('Ann A\n')
+    p = ay('batch-approve', B, env=env); assert p.returncode == 1 and 'Bo B' in p.stdout, p.stdout
+
+
+@check
+def auto_yes_gives_no_verdict_on_an_empty_batch(t):
+    """Review Focus 3: a check that examined nothing must not pass. An empty folder gives no verdict in every set, and no
+    log; so does a read-back with zero rows on a write of zero rows (a condition that would hold having read nothing)."""
+    env = ay_rulings(t); os.makedirs(f'{t}/empty')
+    for which in ('batch-write', 'batch-approve', 'summary-write', 'source-batch'):
+        p = ay(which, f'{t}/empty', '--stage5', f'{t}/empty', env=env)
+        assert p.returncode == 2 and 'NO VERDICT' in p.stdout, (which, p.returncode, p.stdout, p.stderr[-400:])
+        assert os.listdir(f'{t}/empty') == [], (which, os.listdir(f'{t}/empty'))
+    B, env = ay_batch(f'{t}/zero')
+    open(f'{B}/dry-run-1.txt', 'w').write('outcomes:  0 (seated 0, doesnt-fit 0, no-stance 0)\npassages:  0 (own-words 0, local-record 0)\n')
+    open(f'{B}/stage5-write-apply.txt', 'w').write('outcomes:  0 (seated 0, doesnt-fit 0, no-stance 0)\n')
+    open(f'{B}/verify-apply.txt', 'w').write('REVIEW: 0  RE-RESEARCH: 0\nSUMMARY: pushed=0 reviewed=0 errors=0\n'); os.utime(f'{B}/verify-apply.txt', (1e9, 1e9))
+    open(f'{B}/readback-1.txt', 'w').write('outcomes []\npassages []\nreview []\n')
+    p = ay('batch-approve', B, env=env)
+    assert p.returncode == 2 and 'write-and-readback' in p.stdout and 'examined nothing' in p.stdout, (p.returncode, p.stdout)
+    assert not os.path.exists(f'{B}/auto-yes-batch-approve.json'), 'no verdict, no log'
+    p = ay('summary-write', f'{t}/nope', env=env); assert p.returncode == 2, p.stdout
+    p = run('auto_yes.py', 'check', 'batch-everything', B, ok=False); assert p.returncode == 2 and 'auto_yes.py check batch-write|' in p.stdout, p.stdout
+
+
+@check
+def standing_yes_alias_keeps_its_exit_codes(t):
+    """standing_yes.py is now an alias for auto_yes.py's two old conditions: the same CLI, exit codes and messages,
+    and none of the new conditions (no switch, season or early check needed)."""
+    B, _ = ay_batch(t)
+    for f in ('season.json', 'pids-write.txt'): os.remove(f'{B}/{f}')
+    p = run('standing_yes.py', 'write', B, ok=False)
+    assert p.returncode == 0 and 'standing yes (write): every condition holds' in p.stdout and "runner's own message" in p.stdout, p.stdout + p.stderr
+    p = run('standing_yes.py', 'approve', B, ok=False); assert p.returncode == 0, p.stdout + p.stderr
+    json.dump({'roll_calls_compared': 3, 'member_votes_compared': 121, 'differences': 0, 'odd': ['Russo is coded twice']}, open(f'{B}/desk-check.json', 'w'))
+    p = run('standing_yes.py', 'write', B, ok=False)
+    assert p.returncode == 1 and 'do NOT hold. Ask the runner; do not write.' in p.stdout and 'Russo is coded twice' in p.stdout, p.stdout
+    os.remove(f'{B}/recipe-log.json')
+    p = run('standing_yes.py', 'write', B, ok=False); assert p.returncode == 2 and 'standing yes: NO VERDICT. recipe-log.json is missing. Ask the runner.' in p.stdout, p.stdout
+    p = run('standing_yes.py', 'nope', B, ok=False); assert p.returncode == 2 and 'standing_yes.py write|approve' in p.stdout, p.stdout
+    assert len(open(os.path.join(TOOLS, 'standing_yes.py')).read().splitlines()) <= 12, 'the alias stays an alias'
+
+
+@check
+def verify_log_refuses_a_changed_file_another_set_and_a_failed_condition(t):
+    """verify_log is what a write's --auto runs: a log is usable only for its own set, with every condition held, every
+    hashed file unchanged (and every file it relied on being absent still absent), and the switch still on."""
+    B, env = ay_batch(t)
+    p = ay('batch-write', B, env=env); assert p.returncode == 0, p.stdout + p.stderr
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a)
+    sys.path.remove(TOOLS)
+    L = f'{B}/auto-yes-batch-write.json'
+    old = os.environ.get('STAGE5_SWITCH_FILE')
+    try:
+        os.environ['STAGE5_SWITCH_FILE'] = env['STAGE5_SWITCH_FILE']
+        assert a.verify_log(L, 'batch-write') == [], a.verify_log(L, 'batch-write')
+        assert any('not \'batch-approve\'' in x for x in a.verify_log(L, 'batch-approve')), a.verify_log(L, 'batch-approve')
+        keep = open(f'{B}/PREVIEW.md').read(); open(f'{B}/PREVIEW.md', 'a').write('edited\n')
+        assert a.verify_log(L, 'batch-write') == ['PREVIEW.md changed since the check'], a.verify_log(L, 'batch-write')
+        open(f'{B}/PREVIEW.md', 'w').write(keep); assert a.verify_log(L, 'batch-write') == []
+        open(f'{B}/held.txt', 'w').write('a\n')
+        assert a.verify_log(L, 'batch-write') == ['held.txt appeared since the check'], a.verify_log(L, 'batch-write')
+        os.remove(f'{B}/held.txt')
+        os.remove(f'{t}/s3-prep-tp/stage5/early-check-xx1.md')
+        assert a.verify_log(L, 'batch-write') == ['../../early-check-xx1.md is gone since the check'], a.verify_log(L, 'batch-write')
+        os.environ['STAGE5_SWITCH_FILE'] = ay_switch_off(t, B)['STAGE5_SWITCH_FILE']
+        assert any('switch is off' in x for x in a.verify_log(L, 'batch-write')), 'Review Focus 2: the switch off after the check'
+        os.environ['STAGE5_SWITCH_FILE'] = env['STAGE5_SWITCH_FILE']
+        p = ay('batch-write', B, env=env); assert p.returncode == 1, p.stdout
+        v = a.verify_log(L, 'batch-write'); assert 'condition early-check-passed did not hold' in v and 'the log is not ok' in v, v
+        open(L, 'w').write('{not json'); assert 'cannot be read' in a.verify_log(L, 'batch-write')[0]
+    finally:
+        if old is None: os.environ.pop('STAGE5_SWITCH_FILE', None)
+        else: os.environ['STAGE5_SWITCH_FILE'] = old
+
+
 @check
 def bill_table_votes_names_a_rung_bill_with_no_roll_call_on_disk(t):
     """Maryland 2026-11-18: 20 people held at the write, and a second batch, for votes on a 2013 bill older than the
