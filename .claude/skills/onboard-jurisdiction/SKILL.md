@@ -18,29 +18,28 @@ to change it.**
 
 ## Who can do which step
 
-A cloud session cannot open a database connection. Two GitHub Actions workflows do it instead (since PRs #2224 and
-#2230):
+A cloud session cannot open a database connection. Since 2026-12-12 the split is: **code and research in the cloud,
+data changes on Chris's Mac** (the automatic `db migration` GitHub workflow is switched off; it needs API credits).
 
 - **`db lookup`** (label `db:lookup`): runs the PR's `backend/lookups/*.sql` as the read-only login `ev_ci_read` and
   posts the rows on the PR. No approval. It reads only the tables granted to that login (`CA_0735`); a table it lacks
   fails with `42501`, and a new grant is a migration. 🔴 The repo is public: the rows are published, and member data
   is refused.
-- **`db migration`**: open a PR that adds one draft migration and the workflow does the rest with no label and no
-  click: it takes the number, rehearses (dry run, rolled back), has three reviewer agents check the header, merges
-  and applies. 🔴 **Only a migration that touches member data (`backend/scripts/lib/member-data.mjs`) waits for
-  Chris Andrews** (Chris's rule, 2026-12-12), and so does any PR the reviewers doubt (label `needs-chris`). Term
-  dates and duplicate cleanup touch public data only, so steps 1 to 3 normally need nobody. Kill switch: label
-  `db:pause` on any open issue or PR. Full flow: `docs/agent-rules/migrations.md` § "From a cloud session".
+- **Migrations:** the cloud writes and tests the file and opens the PR; a Mac session slots it and runs
+  `npm run db:apply-public -- migrations/<file>.sql`, which refuses member data, dry-runs and applies. 🔴 **Only a
+  migration that touches member data (`backend/scripts/lib/member-data.mjs`) needs Chris's yes** (his rule,
+  2026-12-12). Term dates and duplicate cleanup are public data: the Mac session applies them without asking and
+  reports. Full flow: `docs/agent-rules/migrations.md` § "Where database changes run".
 
 | Step | Where |
 |---|---|
 | 1. Member and seat lookup | cloud, with `db:lookup` |
-| 2. Sourced term-date migration | cloud: research and draft; the workflow slots, rehearses, reviews, merges and applies. Chris only if the reviewers label it `needs-chris` |
-| 3. Duplicate cleanup | the same as step 2, one PR per migration |
+| 2. Sourced term-date migration | cloud: research, draft, scratch-Postgres tests, PR. **Mac**: slot and `db:apply-public` |
+| 3. Duplicate cleanup | the same as step 2, one migration per fix |
 | 4. Job config (`cities.json`, `names.json`) | cloud |
 | 5. Stand-in run and hand checks, `expected-summary.json` | cloud |
-| 6. Dry run and the summary comparison | **Mac** (no workflow runs `county-dry-run.ts` yet) |
-| 7. Enable the row | cloud drafts the PR; Chris merges |
+| 6. Dry run and the summary comparison | **Mac** (`county-dry-run.ts`, `county-summary-compare.ts`) |
+| 7. Enable the row | cloud drafts the PR; merged after the Mac dry run matches |
 | 8. Watch the first live run | **Mac** for the Render logs and `local-record:report` (it reads tables `ev_ci_read` is not granted) |
 
 ## Before you start
@@ -102,34 +101,25 @@ A cloud session cannot open a database connection. Two GitHub Actions workflows 
      March 13"; the board received the clerk's notice on March 19 and counted the vacancy from then, so that is the
      first empty day written. Never take a date from a search-engine summary; open the page.
    - No vacancy row for a gap whose first day is unknown.
-   - **The slot is automatic.** Write the file as `backend/migrations/CA_PENDING_<name>.sql`, with `CA_PENDING` in
-     every source string, and its read-back query as `backend/scripts/verify/CA_PENDING_<name>.verify.sql`. When the
-     PR opens, the workflow reserves the number for the PR's author, renames both files to `CA_NNNN_<name>`, replaces
-     every `CA_PENDING` inside them, commits, and rehearses in the same run. 🔴 Pull before your next commit; the
-     comment lists any other file that still says `CA_PENDING`. Never number it by hand. ⚠ The rename commit starts
-     no CI run, so the review waits for your next push.
-   - 🔴 **The migration PR holds the migration and its read-back query and nothing else.** Any other file (the
-     `names.json` dates, a baseline) stops the automatic merge and labels it `needs-chris`. Put those in the next PR.
-   - The cloud can still watch every gate fail: a scratch Postgres (`/usr/lib/postgresql/16/bin`, run as the
-     `postgres` user under `/tmp`) with a minimal copy of the tables the file touches and a `run.sh` of one-change
-     tampers (MCCSC: `backend/data/local-record/mccsc-in/migration-controls/`). It is not production: the `db:rehearse`
-     dry run is still the test.
-   Write one migration (CA_0708 is the model): the old values in its header, the source per row, `start_precision`, the incumbency guard template, a
-   post-verify gate, and a read-back query in `backend/scripts/verify/CA_NNNN_<name>.verify.sql`. Rehearse with the
-   workflow: every push rehearses again (`dry-run-migration.mjs` against production, rolled back). Watch each gate
-   fail first: push a one-change tamper, read the failed rehearsal comment, revert it. 🔴 Say in the header where the
-   post-verify was watched failing (the commit or the run): the reviewers refuse a header that does not, and a header
-   date or fact with no cited source. Once CI and the rehearsal pass, the review runs; if all three reviewers pass, the
-   workflow merges and applies, and the apply comment is posted on the PR. A label `db:rehearse` re-runs a rehearsal.
-   Copy the dates into `names.json` for the stand-in run, in a separate PR.
-   - One migration per PR: the workflow refuses a PR that adds two (rule R1).
-   - A migration that names member data (`public.users`, `app_auth`), or whose rehearsal measured a read of it, goes
-     to `db-write-member` and waits for Chris; it gets counts and pass/fail lines only, with no error text. Debug a
-     failing one on Chris's machine.
+   - **The slot is taken on the Mac.** In the cloud, write the file as `CA_PENDING_<name>.sql` outside
+     `migrations/` (next to the body's `SCOUT.md`), with `CA_PENDING` in every source string. The Mac session takes
+     the slot (`npm run steward -- slot CA --purpose "..."`), moves it to `backend/migrations/CA_NNNN_<name>.sql`,
+     replaces every `CA_PENDING` (in the file and anything that names it), commits, then runs
+     `npm run db:apply-public -- migrations/CA_NNNN_<name>.sql` from `backend/`. Never number it by hand.
+   - The cloud can watch every gate fail: a scratch Postgres (`/usr/lib/postgresql/16/bin`, run as the `postgres`
+     user under `/tmp`) with a minimal copy of the tables the file touches and a `run.sh` of one-change tampers
+     (MCCSC: `backend/data/local-record/mccsc-in/migration-controls/`). It is not production: the Mac dry run is
+     still the test.
+   Write one migration (CA_0708 and CA_0737 are the models): the old values in its header, the source per row,
+   `start_precision`, the incumbency guard template, a post-verify gate, and a read-back query in
+   `backend/scripts/verify/CA_NNNN_<name>.verify.sql`. 🔴 Say in the header where the post-verify was watched failing.
+   Copy the dates into `names.json` for the stand-in run.
+   - A migration that touches member data (`public.users`, `app_auth`) is refused by `db:apply-public` (exit 3) and
+     waits for Chris's yes.
 3. **Duplicate cleanup (cloud).** Look for: duplicate seat rows that carry the races (Monroe had
    four chamberless `18105-mcc-dN` offices, so no race met its incumbent); namesake politicians (merge with
    `politician_merges`, move stances, swap the merged-away id in `stance-source-baseline.json` in the same PR);
-   missing or misspelled results. One migration per fix, each in its own PR, taken through the workflow
+   missing or misspelled results. One migration per fix, applied on the Mac with `db:apply-public`
    (tamper first) as in step 2 (CA_0715, CA_0716, CA_0717 were done this way by hand on the Mac). Measure the drift numbers before and after and gate on the delta; lower a baseline
    only by what the migration earned.
 4. **Job config (cloud).** The `cities.json` row stays `"enabled": false` until step 7. Set `holdFrom` (with
@@ -242,4 +232,4 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | A migration header says "DRAFT, NOT APPLIED" and it was applied | MCCSC IN (CA_0286) | The cloud run planned a loader change around the header. Ask Chris for the production lookup before planning around any migration's status (step 1) |
 | Some seats have no `normalized_position_name` | MCCSC IN (D1, D3, D7) | The loader drops them with no error. Print it per seat; set it in the term-date migration; post-verify with the loader's own query |
 | The stand-in summary matched, with every member on the wrong id | MCCSC IN | The summary has no ids. Count votes per id in the `--out` file (Known gaps) |
-| The allocator needs `DATABASE_URL`, which the cloud lacks | MCCSC IN | Commit `backend/migrations/CA_PENDING_<name>.sql`; the workflow takes the slot and renames it when the PR opens (step 2) |
+| The allocator needs `DATABASE_URL`, which the cloud lacks | MCCSC IN | Write `CA_PENDING_<name>.sql` outside `migrations/`; a Mac session takes the slot, renames it and runs `db:apply-public` |
