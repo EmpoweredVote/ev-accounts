@@ -1506,6 +1506,51 @@ def bill_readers_settle_agree_split_and_cannot_read(t):
 
 
 @check
+def bill_readers_prompts_show_the_whole_bill_with_change_marks(t):
+    """Second calibration (2026-12-12): the stored excerpt often lacked what decided Chris's answer, so a reader also gets
+    the saved copy of the whole bill, struck words as [-...-] and added words as {+...+}, with people scrubbed as in the
+    rest of the prompt. Whose copy it is comes from the file name: another state's bill is never shown (a STORE FAULT);
+    another bill of the same state is shown with a label (in Tennessee a bill and its companion share one printed
+    document) and a STORE NOTE."""
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-4-2025')
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    os.makedirs(f'{t}/copies')
+    open(f'{t}/copies/XX_HB1_item3.htm', 'w').write(
+        '<html><head><style>p{}</style></head><body><p>The chief <s>may</s> <u>shall</u> grant a licence.</p>'
+        '<p>Introduced by Ann Quillfeather &amp; others.</p></body></html>')
+    open(f'{t}/copies/YY-HB-2-2025.introduced.htm', 'w').write('<p>Another state.</p>')
+    open(f'{t}/copies/XX-SB-9-2025.draft.htm', 'w').write('<p>The companion text.</p>')
+    for b, rel in (('XX-HB-1-2025', 'copies/XX_HB1_item3.htm'), ('XX-HB-2-2025', 'copies/YY-HB-2-2025.introduced.htm'),
+                   ('XX-HB-4-2025', 'copies/XX-SB-9-2025.draft.htm')):
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': rel}}; json.dump(d, open(f, 'w'))
+    D = f'{t}/readers'
+    p = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', t)
+    a = open(f'{D}/XX-HB-1-2025/reader-1.md').read()
+    for want in ('The chief [-may-] {+shall+} grant a licence.', 'Struck words show as [-like this-]', '### The whole bill', '& others'):
+        assert want in a, (want, a[-900:])
+    assert 'Quillfeather' not in a and '<s>' not in a and 'filed as' not in a, a[-900:]
+    z = open(f'{D}/XX-HB-2-2025/reader-1.md').read()
+    assert "No whole-bill copy: the saved copy on file is another state's bill (YY-HB-2-2025.introduced.htm)." in z and 'Another state.' not in z, z[-600:]
+    c = open(f'{D}/XX-HB-4-2025/reader-1.md').read()
+    assert 'The companion text.' in c and 'This copy is filed as XX-SB-9-2025.draft.htm' in c, c[-700:]
+    assert 'STORE FAULT XX-HB-2-2025' in p.stderr and 'STORE NOTE XX-HB-4-2025' in p.stderr and 'XX-HB-1-2025' not in p.stderr.split('STORE')[-1], p.stderr
+
+
+@check
+def bill_readers_calibrate_holds_bills_both_readers_cannot_read(t):
+    """Both readers cannot-read: `settle` keeps the bill flagged for Chris, so `calibrate` counts it as held, not as a
+    bill the readers settled against him. It still counts as the readers agreeing with each other."""
+    os.makedirs(t); D = f'{t}/r'; rows = ['bill\tchris_answer_value\tchris_words']
+    for i in range(30):
+        b = f'XX-HB-{i + 1}-2025'; rows.append(f'{b}\trung 3\tChris said {i}')
+        for n in (1, 2): reader_answer(D, b, n, 'cannot-read' if i < 2 else 'rung 3', 'q')
+    open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
+    assert p.returncode == 0 and re.search(r'reader.reader[^\n]*30/30', p.stdout) and re.search(r'reader.Chris[^\n]*28/28', p.stdout), p.stdout
+    assert re.search(r'held: 2\b', p.stdout) and 'held XX-HB-1-2025: both readers cannot-read; Chris rung 3' in p.stdout and 'miss ' not in p.stdout, p.stdout
+
+
+@check
 def bill_readers_calibrate_needs_30_and_95(t):
     """The readers are switched on only when, on 30 or more of Chris's past answers, they agree with each other on 95%
     of the bills examined and with him on 95% of the bills they settled. Every miss is printed; a missing reader file

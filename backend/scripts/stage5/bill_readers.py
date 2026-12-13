@@ -15,7 +15,11 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            what is still flagged is what the rulings do not settle. Run the wave with `--add-dir <out>`.
            Each prompt holds the ladder (<stage5>/coder-config.json), the coder sheet's {all} sections and the unit's
            own ({state:xx}, or {federal} for us), the bill's id and title, its operative text (or the saved summary,
-           said as such), and one fixed line for why it was sent: "The bill table found no readable operative text."
+           said as such), the saved copy of the whole bill (provenance.saved_copy, relative to --saved-root, default
+           ~/Documents/GitHub; HTML keeps struck words as [-...-] and added words as {+...+}; a PDF or .txt copy is said
+           to carry no marks; cut at FULL_MAX characters; a file named for another state's bill is refused with a STORE
+           FAULT, one named for another bill of the same state is shown with a label and a STORE NOTE), and one fixed
+           line for why it was sent: "The bill table found no readable operative text."
            (a summary-only or empty text) or "The bill table could not place this bill on the ladder." Never the flag's
            own words: on real flags the author's answer survived any redaction (fix round 1, 149 of 377 rows).
            A flag about a vote on an earlier version (the row has per_vote, or the flag says "earlier version",
@@ -54,14 +58,16 @@ calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --
              examined                every truth bill (a bill with a missing or malformed reader file is examined
                                      and counts as not agreed);
              reader-reader agreement bills where both readers gave the same valid answer / examined;
-             reader-Chris agreement  bills the readers settled (both valid and equal) whose answer is Chris's / bills
-                                     the readers settled (blanks and splits are NOT in this denominator: they are in
-                                     the first rate's);
+             reader-Chris agreement  bills the readers settled (both valid and equal, and not cannot-read) whose
+                                     answer is Chris's / bills the readers settled (blanks, splits and held bills are
+                                     NOT in this denominator: they are in the first rate's);
+             held                    bills both readers called cannot-read: `settle` keeps them flagged for Chris,
+                                     so they are listed, never counted as settled against him;
            and every miss (a split, a no verdict, or a settled bill against Chris), with both readers' answers, Chris's
            value and his words. Exit 0 only when examined >= 30 and both rates are >= 95%; 1 otherwise; 2 on a truth
            file that does not read (wrong header, a value not in the list, a bill twice, empty words).
 """
-import csv, glob, json, os, re, subprocess, sys
+import csv, glob, html, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
 import bill_table
@@ -70,6 +76,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = 'bill_readers.py prompts|settle|calibrate (see the file header)'
 TEMPLATE = 'stage5-bill-reader-prompt.md'
 MAX_PROMPT = 400_000
+FULL_MAX = 60_000   # characters of the saved whole-bill copy put in a prompt (second calibration, 2026-12-12)
+SAVED_ROOT = os.path.expanduser('~/Documents/GitHub')   # a saved_copy path is relative to it (".planning/research/...")
 PERSON = '[a person]'
 SUFFIX = {'jr', 'jr.', 'sr', 'sr.', 'ii', 'iii', 'iv', 'v'}
 MIN_EXAMINED, BAR = 30, 95
@@ -163,6 +171,59 @@ NOT_PLACED = 'The bill table could not place this bill on the ladder.'
 EARLIER = re.compile(r'earlier (?:version|text)|per_vote|amended version', re.I)
 
 
+def html_marked(s):
+    """A saved HTML bill as text, with its change marks kept: struck words as [-...-], added words as {+...+}. The stored
+    operative text drops them, so a change of "may" to "shall" was invisible to the readers (HI-HB-1747-2024)."""
+    s = re.sub(r'(?is)<(script|style|head)\b.*?</\1\s*>', ' ', s)
+    for style, tag in (('line-through', 's'), ('underline', 'u')):
+        s = re.sub(r'(?is)<span\b[^>]*text-decoration\s*:[^>]*' + style + r'[^>]*>(.*?)</span\s*>', r'<' + tag + r'>\1</' + tag + '>', s)
+    s = re.sub(r'(?is)<(?:s|strike|del)\b[^>]*>', '\x01', s); s = re.sub(r'(?is)</(?:s|strike|del)\s*>', '\x02', s)
+    s = re.sub(r'(?is)<(?:u|ins)\b[^>]*>', '\x03', s); s = re.sub(r'(?is)</(?:u|ins)\s*>', '\x04', s)
+    s = re.sub(r'(?is)<br\s*/?>|</(?:p|div|tr|li|h\d)\s*>', '\n', s)
+    s = html.unescape(re.sub(r'(?s)<[^>]+>', '', s))
+    s = s.replace('\x01', '[-').replace('\x02', '-]').replace('\x03', '{+').replace('\x04', '+}')
+    s = re.sub(r'\[-\s*-\]|\{\+\s*\+\}', '', s)
+    lines = [re.sub(r'[ \t\xa0]+', ' ', l).strip() for l in s.split('\n')]
+    return re.sub(r'\n{3,}', '\n\n', '\n'.join(lines)).strip()
+
+
+def full_copy(inst, bill, root=None):
+    """(text, note, label) for the saved copy of the whole bill, or (None, why there is none, ''). The file name decides
+    whose copy it is: this bill's (any naming style: ME_LD652_item19.pdf is ME-LD-652), another bill of the same state
+    (shown, labelled: in Tennessee a bill and its companion share one printed document, so TN-SB-1568-2023's copy is
+    TN-HB-1575-2023's; the label tells the reader, and the run prints a STORE NOTE), or another state's (refused)."""
+    rel = ((inst.get('provenance') or {}).get('saved_copy') or {}).get('path')
+    if not rel: return None, 'no saved copy of the whole bill is on file', ''
+    path = rel if os.path.isabs(rel) else os.path.join(root or SAVED_ROOT, rel)
+    if not os.path.exists(path): return None, f'the saved copy is not on this machine ({rel})', ''
+    name = os.path.basename(path)
+    m = re.match(r'([A-Z]{2})-([A-Z]+)-0*(\d+)-', bill.upper())
+    compact = re.sub(r'[^A-Z0-9]', '', name.upper())
+    if name.upper().startswith(bill.upper() + '.') or (m and re.match(re.escape(m.group(1) + m.group(2)) + r'0*' + m.group(3) + r'(?!\d)', compact)):
+        label = ''
+    elif m and compact.startswith(m.group(1)):
+        label = f'This copy is filed as {name}, not under this bill\'s own number: in some legislatures a bill and its companion share one printed document. If it does not match the bill above, answer from the operative text. '
+    else: return None, f'the saved copy on file is another state\'s bill ({name})', ''
+    ext = name.rsplit('.', 1)[-1].lower()
+    if ext in ('htm', 'html'):
+        raw = open(path, 'rb').read()
+        try: page = raw.decode('utf-8')
+        except UnicodeDecodeError: page = raw.decode('cp1252', errors='replace')   # Hawaii's saved pages are Windows-1252
+        text = html_marked(page)
+        note = ('Struck words show as [-like this-] and added words as {+like this+}.' if ('[-' in text or '{+' in text)
+                else 'This copy shows no change marks, so a change may not show.')
+    elif ext == 'pdf':
+        r = subprocess.run(['pdftotext', '-enc', 'UTF-8', path, '-'], capture_output=True, text=True)
+        if r.returncode: return None, f'the saved PDF could not be read ({name})', ''
+        text, note = r.stdout.strip(), 'It comes from a PDF: struck and added words are NOT marked, so a change may not show.'
+    elif ext == 'txt':
+        text, note = open(path, errors='replace').read().strip(), 'It is plain text: struck and added words are NOT marked, so a change may not show.'
+    else: return None, f'the saved copy is a .{ext} file, which is not read', ''
+    if not text: return None, f'the saved copy is empty ({name})', ''
+    if len(text) > FULL_MAX: text, note = text[:FULL_MAX], note + f' It is cut at {FULL_MAX:,} characters.'
+    return text, label + note, label
+
+
 def neutral_line(inst):
     """What a reader is told about why the bill was sent: a fixed line by category, never the flag's words (fix round
     1: on 149 of 377 past flags the author's answer survived any redaction). Category from structured fields only."""
@@ -226,7 +287,7 @@ def prompts():
     gone = [b for b in flagged if b not in paths]
     if gone: die(f'{len(gone)} flagged bill(s) have no instrument file in {store}, e.g. {gone[0]}. Nothing written.')
     T = sp.template(sp.worktree(), TEMPLATE)
-    made, skipped, faults = {}, [], []
+    made, skipped, faults, faults_warn = {}, [], [], []
     for b in flagged:
         row, inst = table['bills'][b], json.load(open(paths[b]))
         rosters, ids, names = people(S, inst)
@@ -240,13 +301,18 @@ def prompts():
                 'RULINGS': scrub(redact_bill('\n'.join(secs), pat).strip(), True) or '(none)', 'BILL_ID': b,
                 'QUESTION': neutral_line(inst), 'TEXT_KIND': kind,
                 'TITLE': scrub(str(inst.get('title') or '')).replace('\n', ' '), 'TEXT': scrub(inst.get('operative_text') or '')}
+        whole, note, label = full_copy(inst, b, opt('--saved-root'))
+        if whole is None and 'another state' in note: faults_warn.append(f'STORE FAULT {b}: {note}: the readers get the stored text only')
+        if label: faults_warn.append(f'STORE NOTE {b}: {label.split(":")[0]}')
+        vals['FULL_KIND'] = (f'The whole bill, from the saved copy. {note}' if whole is not None else f'No whole-bill copy: {note}.')
+        vals['FULL'] = scrub(whole) if whole is not None else '(none)'
         texts = {}
         for n in (1, 2):
             vals['OUT'] = os.path.join(out, b, f'reader-{n}.json')
             texts[n] = fill(T, vals)
         why = (row.get('why') or '').strip()
         # the bill may be named only in its own section (id, title, text, the file to write): render without those
-        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'OUT': ''})
+        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'OUT': ''})
         if pat.search(rest): faults.append(f'{b}: the bill is still named outside its own section ("{pat.search(rest).group(0)}")')
         for n, text in texts.items():
             left = [p.pattern for p in full if p.search(text)]
@@ -268,6 +334,7 @@ def prompts():
           f'Run: python3 -I scripts/stage5/wave.py {out}/jobs.tsv --out {out}/wave --add-dir {out}', file=sys.stderr)
     for b in runner: print(f'left for the runner: {b} (a reading of a vote on an earlier version: not the readers\' scope)', file=sys.stderr)
     for b in skipped: print(f'SKIPPED {b}: the prompt is over {MAX_PROMPT} bytes; it stays flagged for Chris', file=sys.stderr)
+    for w in faults_warn: print(w, file=sys.stderr)
 
 
 # ---- settle ----
@@ -364,7 +431,7 @@ def calibrate():
         if not w: bad.append(f'line {i}: no chris_words (his words go beside the mapping)')
         seen.add(b)
     if bad: die(f'{truth} does not read:\n  ' + '\n  '.join(bad))
-    n, agree, settled, right, misses = len(rows), 0, 0, 0, []
+    n, agree, settled, right, misses, held = len(rows), 0, 0, 0, [], []
     for r in rows:
         b, v, w = r['bill'].strip(), r['chris_answer_value'].strip(), r['chris_words'].strip()
         ans, why = pair(os.path.join(D, b), b, rungs)
@@ -374,14 +441,19 @@ def calibrate():
             misses.append(f'miss {b}: NO VERDICT ({"; ".join(why)}); reader 1 {shown[0]}; reader 2 {shown[1]}; Chris {v} ("{w}")'); continue
         a1, a2 = ans[0]['answer'], ans[1]['answer']
         if a1 != a2: misses.append(f'miss {b}: readers split; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")'); continue
-        agree += 1; settled += 1
+        agree += 1
+        if a1 == 'cannot-read':   # both cannot-read: settle keeps the bill flagged for Chris (held), so it is not settled
+            held.append(f'held {b}: both readers cannot-read; Chris {v} ("{w}")'); continue
+        settled += 1
         if a1 == v: right += 1
         else: misses.append(f'miss {b}: settled against Chris; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")')
     rate = lambda k, d: f'{k}/{d} = {100 * k / d:.1f}%' if d else f'{k}/0 = n/a'
     ok = n >= MIN_EXAMINED and n and agree * 100 >= BAR * n and settled and right * 100 >= BAR * settled
     print(f'examined {n} (every bill in the truth file; a bill with a missing or malformed reader file is examined and not agreed)')
     print(f'reader-reader agreement: {rate(agree, n)} (denominator: every examined bill)')
-    print(f'reader-Chris agreement: {rate(right, settled)} (denominator: the {settled} bill(s) the readers settled, both valid and equal; splits and no verdicts are not in it)')
+    print(f'reader-Chris agreement: {rate(right, settled)} (denominator: the {settled} bill(s) the readers settled, both valid and equal and not cannot-read; splits, no verdicts and held bills are not in it)')
+    print(f'held: {len(held)} (both readers cannot-read: the bill stays flagged for Chris, as settle does)')
+    for h in held: print(h)
     for m in misses: print(m)
     print(f'{len(misses)} miss(es). ' + ('PASS: examined >= 30 and both rates >= 95%.' if ok else
           f'NOT YET: needs examined >= {MIN_EXAMINED} and both rates >= {BAR}%. Stop 1 stays for this topic; file a step lesson on the reader prompt.'))
