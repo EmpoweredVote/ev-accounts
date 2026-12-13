@@ -75,6 +75,22 @@ describe('2026-03-23: the attendance names two members both present and absent',
   });
 });
 
+describe('2024-11-12: the absent list after a colon ("Members   absent: Trevor Sager")', () => {
+  const p = parse('2024-11-12');
+  const PRESENT = ['Scott Oldham', 'Dan Swafford', 'William Ellis', 'Pamela Samples'];
+  it('reads Sager absent, not present, and the four roll calls: 4-0, then three 3-1 with Swafford voting no', () => {
+    expect(p.attendance.absent.map((r) => r.name)).toEqual(['Trevor Sager']);
+    expect(sorted(p.attendance.present.map((r) => r.name))).toEqual(sorted(PRESENT));
+    expect(p.rollCalls.map((rc) => checkRollCall(rc, PRESENT, 5))).toEqual([
+      { ok: true, tally: { yes: 4, no: 0, abstain: 0 } },
+      { ok: true, tally: { yes: 3, no: 1, abstain: 0 } },
+      { ok: true, tally: { yes: 3, no: 1, abstain: 0 } },
+      { ok: true, tally: { yes: 3, no: 1, abstain: 0 } },
+    ]);
+    expect(p.rollCalls[1].votes.find((v) => v.member.name === 'Dan Swafford')!.vote).toBe('no');
+  });
+});
+
 describe('2024-01-08: the organisational meeting', () => {
   const p = parse('2024-01-08');
   it('finds 15 roll calls', () => expect(p.rollCalls).toHaveLength(15));

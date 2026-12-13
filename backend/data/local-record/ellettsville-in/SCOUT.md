@@ -98,8 +98,17 @@ posted 2025-07-24. The 2024-08-26 entry (id 1524) is the same file as 2024-08-12
   1523/1524, 1526) are 1-bit **CCITT Group 4**: pdfjs rendered them pure white until `ocr.ts` gave `getDocument` a
   `wasmUrl` (a plain directory path; a `file://` URL fails in Node). Without it they read as blank scans and nothing
   errors. `monroeCounty/ocrCcitt.test.ts` pins it.
+- **The absent list can follow a colon:** "Members absent: Trevor Sager" (2024-11-12), "Absent Members: Pamela
+  Samples" (2025-04-14, 2025-05-12). The first reader split sentences on colons and read those members as present, so
+  every roll call of the file was refused as a count mismatch. Sentences now end at periods only (fixed after the
+  first stand-in run; test on 2024-11-12).
+- **"Supervisors" loses up to two letters** at the edge ("pervisors participating"); with only one allowed, the
+  attendance paragraph ran on into the motions and named members twice (2024-06-10, 2025-02-10).
+- **A present member can be missing from every later roll call with no departure printed:** 2025-05-12 lists Dan
+  Swafford present (page image checked) and leaves him out of all five roll calls. Refused as a count mismatch; the
+  minutes do not say whether he left or did not vote.
 - **The scan cuts characters at both page edges:** "oll Call", "illiam Ellis", "bsent", "Scot / Oldham", and the
-  semicolon between two voters. The parser finds voters by name, never by splitting on ";", and refuses anything
+  semicolon between two voters. On the page images a red ruled border line runs over the first letters of each line. The parser finds voters by name, never by splitting on ";", and refuses anything
   left over.
 - **Edge noise inside a name.** 2026-04-27 prints "William    LJ / Ellis" in the attendance (a scanner mark between
   the two words), so Ellis is read neither present nor absent and the whole file is refused (attendance_incomplete).

@@ -107,7 +107,9 @@ const ROLL_CALL_RE = new RegExp(
  * edge: "oll Call:", "Rall Call:", "Rdll Call:") to the staff list's "Supervisors" (also edge-cut: "upervisors").
  */
 const ATTENDANCE_RE = /\bMembers?\s+present\b/i;
-const ATTENDANCE_END_RE = /\b\S?upervisors?\b/i;
+// Up to two leading letters can be lost at the edge ("pervisors participating", 2024-06-10 and 2025-02-10); with one
+// allowed, the paragraph ran on into the motions and named members twice.
+const ATTENDANCE_END_RE = /(?<!\S)\S{0,2}pervisors?\b/i;
 /** The word before the result: "Motion", with OCR's edge cuts and slips ("otion", "tion", "Motiof]", "Motid"). */
 const MOTION_WORD_RE = /\b(?:M[o0]ti\S{0,3}|[o0]ti[o0]n|ti[o0]n)\s+(\S+)/gi;
 /** Result words. Matched within OCR edit distance 1 for words of five letters or more ("cafries"). */
@@ -245,7 +247,9 @@ export function parseEllettsvilleMinutes(text: string, opts: ParseOptions): Elle
   // Attendance: from "Members present" to "Supervisors", within 700 characters. A sentence that says "absent" (or "not
   // present", or "excused") lists absent members, whatever else it says ("were also present Pamela Samples and
   // President Scott Oldham were absent.", 2025-01-27); any other sentence naming members lists present ones. Staff are
-  // in the same paragraph but are not on the closed list, so they are never read as members.
+  // in the same paragraph but are not on the closed list, so they are never read as members. Sentences end at a period
+  // only: the clerk also writes the absent list after a colon ("Members absent: Trevor Sager", 2024-11-12; "Absent
+  // Members: Pamela Samples", 2025-04-14), and splitting there read those members as present.
   const attendance: EllettsvilleAttendance = { text: null, line: null, present: [], absent: [], unread: [] };
   const am = ATTENDANCE_RE.exec(s);
   if (am) {
@@ -256,7 +260,7 @@ export function parseEllettsvilleMinutes(text: string, opts: ParseOptions): Elle
     attendance.text = s.slice(from, to).trim();
     attendance.line = lineAt(from);
     let at = from;
-    for (const sentence of s.slice(from, to).split(/(?<=[.:])\s+/)) {
+    for (const sentence of s.slice(from, to).split(/(?<=\.)\s+/)) {
       const sFrom = s.indexOf(sentence, at);
       at = sFrom + sentence.length;
       const found = namesIn(tokens(s, sFrom, sFrom + sentence.length, lineAt), opts).map((x) => x.read);
