@@ -149,7 +149,7 @@ export function appliedRevisions(root: string, key: string) {
         if (!/^--.*\bAPPLIED\b/.test(l) || /\bNOT APPLIED\b/.test(l)) continue;
         const u = UUID.exec(l);
         if (!u) continue;
-        out.push({ date: (/\b(\d{4}-\d\d-\d\d)\b/.exec(l) ?? [, ''])[1]!, rev: u[0].toLowerCase(), file: `${d}/${f}` });
+        out.push({ date: /\b(\d{4}-\d\d-\d\d)\b/.exec(l)?.[1] ?? '', rev: u[0].toLowerCase(), file: `${d}/${f}` });
       }
     }
   }
@@ -332,7 +332,7 @@ export function recommendationOf(report: string | null): string | null {
 
 /** An audit-chair-evidence.mjs output passes: an "OK: all N" line with N > 0, and no line with FAIL or ERROR anywhere. */
 export const auditFails = (a: string) => /FAIL|ERROR/.test(a);
-export const auditOk = (a: string | null) => a !== null && Number((/OK: all (\d+)/.exec(a) ?? [, '0'])[1]) > 0 && !auditFails(a);
+export const auditOk = (a: string | null) => a !== null && Number(/OK: all (\d+)/.exec(a)?.[1] ?? '0') > 0 && !auditFails(a);
 
 /** How many pending review rows the open row-held items of a topic account for. */
 function rowHeldCover(items: Item[]): number {
@@ -360,7 +360,7 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
   const facts: Facts = {
     auditLine: null,
     seatRateBefore: totalRate(read(join(prepDir(root, key), 'stage0a', 'diagnosis.md'))),
-    seatRateNow: report ? (/Seat rate: ([\d.]+%) of everyone researched/.exec(report) ?? [, null])[1]! : null,
+    seatRateNow: report ? /Seat rate: ([\d.]+%) of everyone researched/.exec(report)?.[1] ?? null : null,
     doesntFitShare: df ? df[3] : null,
     recommendation: recommendationOf(report),
     noNewPeople: false,
