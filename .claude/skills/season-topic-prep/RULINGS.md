@@ -1258,6 +1258,10 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a ban on gun sales at a venue a rung act?
 - **Ruling:** Lets go with your recs
 - **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-venue-sale-ban.
+### gun-policy — a bar wider than federal law only through a state definition
+- **Question:** On gun-policy, is a state bar that copies a federal one but reaches a few more people through a state definition (OH-HB-354-2025: a first-degree domestic-violence misdemeanour under Ohio law, whose household-member definition may be wider than the federal one) a rung 3 act?
+- **Ruling:** A
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-state-definition-wider-than-federal.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
