@@ -13,8 +13,8 @@
 //                       data/local-record/monroe-county-in/expected-summary.json mine.json
 //                     (on Apple Silicon or other ARM: expected-summary-arm64.json; the script prints which)
 //   --any-node        run on a Node major other than backend/.node-version (refused by default: OCR'd scans read
-//                     differently under another Node major, see render-environment.ts). Checked for the county
-//                     reader only: the BoardDocs reader does no OCR.
+//                     differently under another Node major, see render-environment.ts). Checked for the readers
+//                     that OCR (county, Ellettsville): the BoardDocs reader does no OCR.
 //
 // Always a dry run: runLocalRecordRefresh({ dryRun: true }) opens one transaction for the county and ROLLS IT BACK,
 // and the storage upload is a no-op. It runs only the chosen row, with `enabled` forced on in memory (cities.json
@@ -28,6 +28,7 @@ import { countySummary } from '../../src/lib/localRecord/monroeCounty/summary.js
 import { checkRenderEnvironment } from './render-environment.js';
 import { parseCityConfigs, productionDeps, runLocalRecordRefresh } from '../../src/lib/localRecord/refresh.js';
 import { COUNTY_READER } from '../../src/lib/localRecord/monroeCounty/run.js';
+import { ELLETTSVILLE_READER } from '../../src/lib/localRecord/ellettsville/run.js';
 
 const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.url);
 
@@ -45,14 +46,14 @@ async function main() {
 
   const city = parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))).find((c) => c.scope === SCOPE);
   if (!city) throw new Error(`cities.json has no ${SCOPE} row`);
-  if (city.reader === COUNTY_READER) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
+  if (city.reader === COUNTY_READER || city.reader === ELLETTSVILLE_READER) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
   if (city.unverified?.length) throw new Error(`cities.json still lists unverified fields: ${city.unverified.join(', ')}`);
   const names = JSON.parse(readFileSync(data(`${city.slug}/names.json`), 'utf8')) as { members: { key: string; politicianId: string | null }[] };
   const missing = names.members.filter((m) => !m.politicianId).map((m) => m.key);
   if (missing.length) throw new Error(`names.json members with no politicianId: ${missing.join(', ')}`);
 
   const deps = await productionDeps();
-  if (!deps.county || !deps.boardDocs) throw new Error('productionDeps has no county or BoardDocs functions');
+  if (!deps.county || !deps.boardDocs || !deps.ellettsville) throw new Error('productionDeps has no county, BoardDocs or Ellettsville functions');
   const conn = await deps.connect();
   let seated: Set<string>;
   try {
@@ -68,7 +69,7 @@ async function main() {
   }
   const summary = await runLocalRecordRefresh(
     { dryRun: true, now },
-    { ...deps, loadCities: () => [{ ...city, enabled: true }], county: { ...deps.county, only }, boardDocs: { ...deps.boardDocs, only } },
+    { ...deps, loadCities: () => [{ ...city, enabled: true }], county: { ...deps.county, only }, boardDocs: { ...deps.boardDocs, only }, ellettsville: { ...deps.ellettsville, only } },
   );
   console.log(JSON.stringify(summary, null, 2));
   if (values.summary) {

@@ -8,7 +8,8 @@
 //
 //   --scope <scope>  the cities.json row to run (default county:18105, Monroe County). The row need not be enabled.
 //
-// It runs the production code. Monroe County: the real list page, real SharePoint downloads (fetchSharePointFile),
+// It runs the production code. Ellettsville: the real document-center listing and files (ellettsville/fetch.ts),
+// countyPdfText, scan detection and OCR, and runEllettsville. Monroe County: the real list page, real SharePoint downloads (fetchSharePointFile),
 // the job's own PDF text (countyPdfText, pdfjs), scan detection and OCR (scanDetect.ts, ocr.ts, as refresh.ts wires
 // them), the reader, the checks and runCounty. BoardDocs: the real meeting list, minutes and agendas
 // (boardDocs/fetch.ts) and runBoardDocs. Only the store is the stand-in (monroeCounty/recordingStore.ts). The terms
@@ -46,6 +47,8 @@ import { parseCityConfigs, type CityConfig } from '../../src/lib/localRecord/ref
 import { fetchBoardDocsAgenda, fetchBoardDocsMeetings, fetchBoardDocsMinutes } from '../../src/lib/localRecord/boardDocs/fetch.js';
 import { BOARDDOCS_READER, runBoardDocs } from '../../src/lib/localRecord/boardDocs/run.js';
 import { COUNTY_READER } from '../../src/lib/localRecord/monroeCounty/run.js';
+import { fetchEllettsvilleFile, fetchEllettsvilleText, fetchListing as fetchEllettsvilleListing } from '../../src/lib/localRecord/ellettsville/fetch.js';
+import { ELLETTSVILLE_READER, runEllettsville } from '../../src/lib/localRecord/ellettsville/run.js';
 import type { CountyRunResult, CountyStore } from '../../src/lib/localRecord/monroeCounty/run.js';
 import { checkRenderEnvironment } from './render-environment.js';
 
@@ -66,7 +69,7 @@ async function main() {
 
   const city = parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))).find((c) => c.scope === scope);
   if (!city) throw new Error(`cities.json has no ${scope} row`);
-  if (city.reader === COUNTY_READER && !values['no-ocr']) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
+  if ((city.reader === COUNTY_READER || city.reader === ELLETTSVILLE_READER) && !values['no-ocr']) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
   const file = JSON.parse(readFileSync(data(`${city.slug}/names.json`), 'utf8')) as {
     city: string;
     members: { key: string; politicianId: string | null; onboardId: string | null; variants: string[]; termStart?: string; termEnd?: string | null }[];
@@ -87,7 +90,7 @@ async function main() {
   const fetchFile = async (u: string): Promise<Uint8Array> => {
     const f = cache ? join(cache, `file-${hex(u)}.pdf`) : null;
     if (f && existsSync(f)) return new Uint8Array(readFileSync(f));
-    const b = await fetchSharePointFile(u);
+    const b = city.reader === ELLETTSVILLE_READER ? await fetchEllettsvilleFile(u) : await fetchSharePointFile(u);
     if (f) writeFileSync(f, b);
     return b;
   };
@@ -202,6 +205,30 @@ function standinRunner(
           names, terms,
         },
         { only: opts.only },
+      );
+  }
+  if (city.reader === ELLETTSVILLE_READER) {
+    const e = city.ellettsville;
+    if (!e || !city.listUrl) throw new Error(`cities.json: ${city.scope} needs listUrl and an ellettsville block`);
+    const engineKey = JSON.stringify(ocrEngine());
+    const ocrText = async (bytes: Uint8Array) => {
+      const f = o.cache ? join(o.cache, `ocr-${hex(bytes)}-${hex(engineKey).slice(0, 12)}.json`) : null;
+      if (f && existsSync(f)) return JSON.parse(readFileSync(f, 'utf8'));
+      const out = await ocrPdf(bytes);
+      if (f) writeFileSync(f, JSON.stringify(out));
+      return out;
+    };
+    const cfg = { scope: city.scope, slug: city.slug, listUrl: city.listUrl, fromDate: e.fromDate, idPrefix: e.idPrefix, holdFrom: city.holdFrom, holdReason: city.holdReason };
+    return (store, runId, now, opts) =>
+      runEllettsville(
+        store, cfg, runId, now,
+        {
+          // The listing is never cached: it is what tells a run which meetings exist today.
+          fetchListing: (u, stop) => fetchEllettsvilleListing(u, stop, (x) => fetchEllettsvilleText(x)),
+          fetchFile: o.fetchFile, pdfText: countyPdfText, names, terms,
+          ...(o.noOcr ? {} : { detectScan, ocrText }),
+        },
+        opts,
       );
   }
   throw new Error(`the stand-in run has no reader "${city.reader}" (${city.scope})`);
