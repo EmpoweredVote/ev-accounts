@@ -128,7 +128,31 @@ posted 2025-07-24. The 2024-08-26 entry (id 1524) is the same file as 2024-08-12
 
 ## 8. What the reader found reading 2024-01-01 to 2026-12-13 (stand-in run, 2026-12-13)
 
-STAND-IN RESULTS PENDING.
+43 meetings listed from 2024-01-01 (every file a scan, all OCR'd). **275 roll calls found, 117 written (585 member
+rows: each of the five members on every written roll call, 105 of them as absent), 158 refused**, 75 exceptions.
+A second run over the same store writes nothing new, raises nothing new, and its control re-read agrees.
+`expected-summary.json` is that run (x86-64, Node 22). Statuses: 8 meetings read clean, 16 partly, 19 with nothing
+written. Every refusal was read; none of the written votes was found wrong.
+
+- **Whole files refused (98 roll calls in 15 files).** The attendance does not name every member exactly once in 11
+  files (2024-04-22, 06-10, 06-24, 09-09, 10-14, 12-09, 12-23; 2025-02-10, 02-24; 2026-02-02, 04-27): mostly a name
+  cut at the scan's left edge ("Willia llis", "Scat ldham", "William LJ Ellis"), and in 2025-02-24 and 2025-02-10 the
+  minutes name a member neither present nor absent. 2026-03-23 names two members both present and absent (printed).
+  2025-06-09: the attendance line is interleaved with another line by OCR. 2024-05-28: OCR reads the year as 2624.
+  2024-08-26: the listed file is 2024-08-12's (identical bytes).
+- **2024-01-08 (15 roll calls):** the clerk printed "Dan Swafford - yes" twice in every roll call (page image
+  checked), plus one roll call with no result ("Will revisit"). All refused.
+- **45 single roll calls refused:** a member's name cut or misread past one edit ("Trever Sagor", "Scof", "Willig
+  Ellis"), a vote word lost ("yest", "ves;"), a member printed with no vote ("Pamela Samples:", 2026-03-09, checked
+  on the page image), a member present but left out of later roll calls with no departure printed (2025-05-12,
+  checked), and 8 roll calls with no printed result.
+- **Hand checks against page images:** 2024-03-25 page 1 (two roll calls, 5-0 each), 2026-03-09 page 2 (Oldham
+  abstains, 2-0), 2024-01-08 page 1 (duplicate Swafford), 2025-05-12 page 1, and 2024-09-23 page 3, the one written
+  failed motion (Rural Transit, 2-3, "Motion denied": Oldham, Ellis, Sager no; Swafford, Samples yes). The written
+  votes match the pages.
+- **Positions written:** 467 yea, 11 nay, 2 present (abstain), 105 absent. 116 passed, 1 failed.
+- **Fixed after the first stand-in run:** the absent list after a colon and the edge-cut "Supervisors" (§7). The first
+  run wrote 105 roll calls; the fix added 12, with no change to the 105.
 
 ## 9. Open questions for Chris
 
