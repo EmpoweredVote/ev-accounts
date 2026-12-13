@@ -68,9 +68,15 @@ describe('approve-batch --auto (stance-skills project 2)', () => {
   it('the script refuses --auto before it touches the database (a dead DATABASE_URL is never reached)', () => {
     let out = ''; let code = 0;
     try {
-      execFileSync('npx', ['tsx', 'scripts/stage5/approve-batch.ts', ED, 'xx-01', '--auto', L], {
-        cwd: BACKEND, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
-        env: { ...process.env, DATABASE_URL: 'postgres://nobody:x@127.0.0.1:1/none', EV_AUTO_EDITOR_ID: AE, STAGE5_TEST: '1' },
+      // Never the local backend/.env: placeholders for every variable src/lib/env.ts requires, a cwd with no .env.
+      execFileSync(join(BACKEND, 'node_modules', '.bin', 'tsx'), [join(BACKEND, 'scripts', 'stage5', 'approve-batch.ts'), ED, 'xx-01', '--auto', L], {
+        cwd: mkdtempSync(join(tmpdir(), 'approve-cwd-')), encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
+        env: {
+          PATH: process.env.PATH ?? '', HOME: tmpdir(), NODE_ENV: 'test',
+          DATABASE_URL: 'postgres://nobody:nothing@127.0.0.1:1/none', SUPABASE_URL: 'http://127.0.0.1:1', SUPABASE_ANON_KEY: 'x',
+          SUPABASE_SERVICE_ROLE_KEY: 'x', READRANK_TOKEN_SECRET: 'x', ADMIN_INGEST_TOKEN: 'x',
+          EV_AUTO_EDITOR_ID: AE, STAGE5_TEST: '1', STAGE5_SWITCH_FILE: process.env.STAGE5_SWITCH_FILE ?? '',
+        },
       });
     } catch (e) { const x = e as { status: number; stderr: string; stdout: string }; code = x.status; out = x.stderr + x.stdout; }
     expect(code).toBe(2);

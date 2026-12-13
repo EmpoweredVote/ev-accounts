@@ -29,11 +29,20 @@ beforeAll(() => {
 });
 afterAll(() => { rmSync(B, { recursive: true, force: true }); rmSync(sw, { force: true }); });
 
+// Never the local backend/.env: an explicit env with placeholders for every variable src/lib/env.ts requires, and a
+// cwd with no .env in it (the verifier loads dotenv/config from the cwd), as requiredRoutes.test.ts does.
+const ENV = {
+  PATH: process.env.PATH ?? '', HOME: tmpdir(), NODE_ENV: 'test',
+  DATABASE_URL: 'postgres://nobody:nothing@127.0.0.1:1/none', SUPABASE_URL: 'http://127.0.0.1:1', SUPABASE_ANON_KEY: 'x',
+  SUPABASE_SERVICE_ROLE_KEY: 'x', READRANK_TOKEN_SECRET: 'x', ADMIN_INGEST_TOKEN: 'x',
+};
+const TSX = join(BACKEND, 'node_modules', '.bin', 'tsx');
+
 function verify(...args: string[]): { code: number; out: string } {
   try {
-    const out = execFileSync('npx', ['tsx', 'scripts/verify-stance-research.ts', '--dir', B, ...args], {
-      cwd: BACKEND, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
-      env: { ...process.env, DATABASE_URL: 'postgres://nobody:x@127.0.0.1:1/none', EV_AUTO_EDITOR_ID: AE, STAGE5_TEST: '1', STAGE5_SWITCH_FILE: sw, STAGE5_NO_DB_WRITE: '' },
+    const out = execFileSync(TSX, [join(BACKEND, 'scripts', 'verify-stance-research.ts'), '--dir', B, ...args], {
+      cwd: mkdtempSync(join(tmpdir(), 'vsr-cwd-')), encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'],
+      env: { ...ENV, EV_AUTO_EDITOR_ID: AE, STAGE5_TEST: '1', STAGE5_SWITCH_FILE: sw },
     });
     return { code: 0, out };
   } catch (e) { const x = e as { status: number; stderr: string; stdout: string }; return { code: x.status, out: x.stdout + x.stderr }; }
