@@ -18,6 +18,8 @@ describe('render environment guard', () => {
   });
   it('points ARM at its own expected summary', () => {
     expect(expectedSummaryPath('arm64')).toBe('data/local-record/monroe-county-in/expected-summary-arm64.json');
+    expect(expectedSummaryPath('x64', 'ellettsville-in')).toBe('data/local-record/ellettsville-in/expected-summary.json');
+    expect(checkRenderEnvironment(false, '22.1.0', 'x64', 'mccsc-in')[0]).toMatch(/compare with data\/local-record\/mccsc-in\/expected-summary\.json$/);
     expect(checkRenderEnvironment(false, '22.1.0', 'arm64').join('\n')).toMatch(/expected-summary-arm64\.json is the expected summary for arm64/);
   });
 });

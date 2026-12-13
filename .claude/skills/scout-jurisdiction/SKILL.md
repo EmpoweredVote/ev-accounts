@@ -112,6 +112,19 @@ site links there; the pages are a script-driven app). Many school boards use it.
   copied onto every consent item. A cancelled entry can hold another meeting's minutes. One minutes file can hold an
   executive session's minutes above the meeting's.
 
+**Core Business Technologies eGov document center.** Recognise it by `/egov/apps/document/center.egov` links and
+`corebt.com` in the footer. Ellettsville IN (town council). Plain clients are served; `fetch-public-record.sh` works.
+
+- **Listing:** `center.egov?view=browse&eGov_searchType=<category>&eGov_searchDepartment=<dept>`; page n is the same
+  URL plus `&app=4&sect=content&path=&act=&id=&page=4_<n>&order=` (the request `searchForm` in
+  `/egov/include/js/public.js` builds). 25 rows a page, ordered by POSTING date, not meeting date. Files are
+  `center.egov?view=item&id=<n>`.
+- **Reader:** `backend/src/lib/localRecord/ellettsville/` reads Ellettsville's prose minutes; the listing and fetch
+  files are reusable for another eGov site, the parser is the town clerk's own prose.
+- **Traps:** a category can hold other bodies' files (a Redevelopment Commission file among council minutes). Two
+  listing entries can be one file (Ellettsville ids 1523 and 1524, identical sha256, the second titled two weeks
+  later): hash the files and read the date the text prints.
+
 ## Learning step (required, last)
 
 List every surprise from this run. For each, write where it belongs, then make the edit in the same branch:
@@ -157,4 +170,7 @@ Report the list and the edits to Chris. A lesson that changes a step of this ski
 | Hand counts from page images find vote shapes the digital files never showed | Monroe County IN | "Pass" votes, labelled brackets ("[Hawk - Pass; Henry, Wiltz – Abstain]"), a struck-through section number, a roll call that omits a member the notes say returned. Before building OCR or a reader, render 4-6 scans of different years to images and count roll calls by eye |
 | A meeting with its own title (special, budget, joint) breaks the date finder before any vote is read | Monroe County IN | 2025-10-08 "SPECIAL BUDGET MEETING SUMMARY MINUTES" matched no title pattern, and OCR also dropped two letters, so the whole file was refused as a parse error. List every title form on the listing and test the date finder on one file of each |
 | The same scan OCRs to different text on another machine, and the obvious suspect is not the cause | Monroe County IN | Chris's Mac (ARM, Node 26) wrote 345 roll calls where x86 Node 22 wrote 348. Relaxed SIMD was suspected; measured, all three tesseract.js builds give identical text. pdfjs renders glyph paths as Float16 on Node 26, and ARM renders one plain scan differently. Measure each layer separately (page image hash, then text hash: `ocr-fingerprint.ts`) before fixing one; run OCR on the job's Node major and compare per architecture |
+| pdfjs renders a 1-bit CCITT or JBIG2 scan as a WHITE page, and OCR reads it as blank | Ellettsville IN (five 2024 Epson scans, CCITTFaxDecode) | pdfjs decodes them with WebAssembly and needs `wasmUrl` as a plain directory path in Node (`pdfjsWasmDir()` in `monroeCounty/ocr.ts`; a `file://` URL fails). Count words per page on every scan; zero words on a page with ink is this |
+| Roll calls written as prose, cut at the scan's edges | Ellettsville IN | "Roll call vote: Scott Oldham – yes; …" on one run-on line, with characters lost at both edges ("oll Call", "Scot / Oldham", the ";" between voters). Find voters by member name against the seated list, never by splitting on punctuation, and refuse any word left over |
+| A member's earlier terms name no seat | Ellettsville IN (Oldham from 2008-09, Ellis by caucus 2019) | Start the tenure at the first term a source ties to the seat (a candidate list naming the ward), and say in the source what earlier service exists |
 | A minute can print a roll call after events that happened later | Monroe County IN | 2025-10-14 12E was voted at 7:08 PM but printed after a 9:16 PM departure, and its roll lists the member who left. Page order is what a reader follows; expect the member count to refuse such a roll call, and say so in the notes rather than loosening it |

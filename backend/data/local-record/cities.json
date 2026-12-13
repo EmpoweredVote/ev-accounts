@@ -45,5 +45,24 @@
     "holdReason": "Districts 1 (Wyatt), 3 (Pirani) and 7 (Jester) were on the 2026-11-03 ballot. Read 2027 meetings only after office_terms holds the winners and their term dates; then remove this hold.",
     "trust": null,
     "enabled": true
+  },
+  {
+    "scope": "place:1820800",
+    "slug": "ellettsville-in",
+    "reader": "ellettsville-minutes",
+    "base": "https://ellettsville.in.us",
+    "listUrl": "https://ellettsville.in.us/egov/apps/document/center.egov?view=browse&eGov_searchType=12&eGov_searchDepartment=11",
+    "ellettsville": {
+      "fromDate": "2024-01-01",
+      "idPrefix": "ellettsville",
+      "sessionName": "Ellettsville Town Council"
+    },
+    "chamberSlug": "ellettsville-town-council",
+    "seatPositionName": "City Legislature",
+    "holdFrom": "2027-01-01",
+    "holdReason": "Wards 4 (Swafford) and 5 (Samples) end 2026-12-31; the 2026 winners (Andrew Henry, Marv Ulmet) are not in office_terms (CA_0517 left them out: no certified result found). Read 2027 meetings only after office_terms seats them; then remove this hold.",
+    "trust": null,
+    "unverified": [],
+    "enabled": false
   }
 ]
