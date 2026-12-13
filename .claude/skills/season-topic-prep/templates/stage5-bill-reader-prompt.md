@@ -6,7 +6,9 @@ can open nothing but what is below: never the bill table, the store, the roster 
 Blindness: this prompt never holds a person (id or name), the other reader's answer, or the table author's guess
 (`why`, the proposed rung, `deciding_words`, and the flag's own words: {{QUESTION}} is one fixed line chosen by the
 flag's category). `bill_readers.py` refuses to write a prompt that holds a person or the `why`.
-Slots: {{TOPIC_KEY}} {{LADDER_TEXT}} {{RUNGS}} {{RULINGS}} {{BILL_ID}} {{QUESTION}} {{TEXT_KIND}} {{TITLE}} {{TEXT}} {{OUT}}
+Slots: {{TOPIC_KEY}} {{LADDER_TEXT}} {{RUNGS}} {{RULINGS}} {{BILL_ID}} {{QUESTION}} {{TEXT_KIND}} {{TITLE}} {{TEXT}} {{FULL_KIND}}
+{{FULL}} {{OUT}}. {{FULL}} is the saved copy of the whole bill, change marks kept where the copy has them (second
+calibration, 2026-12-12: the stored excerpt often lacked what decided the answer).
 -->
 # Read one bill: which rung does a Yes support?
 
@@ -36,16 +38,26 @@ apply by the id in square brackets at the start of its line.
 {{TEXT}}
 ```
 
+### The whole bill
+
+{{FULL_KIND}}
+
+```text
+{{FULL}}
+```
+
 ## What to answer
 
-Decide what a **Yes** on this bill supports, from the text above alone. Exactly one of:
+Decide what a **Yes** on this bill supports, from the text above alone: the operative text and the whole bill. Where the
+whole bill shows a change the operative text does not (a struck or added word), the whole bill decides. Exactly one of:
 
 - `rung 1` … `rung {{RUNGS}}`: a Yes supports that rung of the ladder.
 - `no-rung`: a Yes supports no rung (the bill shows a direction only, is off the question, or is too mixed to place).
-- `cannot-read`: the text above is not readable enough to decide (no operative words, only a title, or words that do
-  not show what changes).
+- `cannot-read`: the text above is not readable enough to decide (no operative words, only a title, words that do not
+  show what changes, or a repeal of a section whose words are not shown). A `cannot-read` keeps the bill for Chris.
 
-Then copy the **one sentence** of the text your answer rests on, word for word (for `cannot-read`, the words that
+Then copy the **one sentence** your answer rests on, word for word, from the operative text when it holds that sentence,
+otherwise from the whole bill (without the [- -] and {+ +} marks) (for `cannot-read`, the words that
 show the text cannot be read, or "" when there are none).
 
 ## Your output
