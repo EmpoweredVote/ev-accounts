@@ -24,9 +24,10 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            author's guess. People: every id and name in <stage5>/roster.tsv and <stage5>/batches/*-roster.tsv, and
            every name or id in the bill's own record (votes, sponsors), is replaced by "[a person]"; surnames too, in
            the rulings. The author's guess: `why`, `rung`, `deciding_words` and the flag are never put in, and
-           every rulings line that names the bill being read (its row key, or "SB 915" / "SB-915" / "SB915" /
-           "S.B. 915" / "S 915"), with the bullet's continuation lines, is dropped (fix round 2: a sheet can hold an
-           earlier answer on that very bill). The prompt is then checked: an id, a full name or the row's `why` still in it is exit 2, and nothing is
+           in the rulings the bill being read is never named: its row key, or "SB 915" / "SB-915" / "SB915" /
+           "S.B. 915" / "S 915", becomes "[a bill]" (one token for every bill), and the rest of the line stays (fix
+           rounds 2 and 3: a sheet can hold an earlier answer on that very bill, and a general rule can list it as
+           an example). The prompt is then checked: an id, a full name or the row's `why` still in it is exit 2, and nothing is
            written. No roster: exit 2 (the scrub would be blind). A bill with no instrument file: exit 2. A prompt
            over 400,000 bytes (the wave passes it on the command line) is skipped with a warning: that bill stays
            flagged, and `settle` reports it.
@@ -173,8 +174,8 @@ def bill_pattern(bill):
     """A regex for every form the rulings sheets name `bill` in: the row key (case folded), and the human form, type
     and number, as "SB 915", "SB-915", "SB915", "S.B. 915" or "H.R. 1" (leading zeros allowed). As in cite_named.py
     (and strangeBills in stage5Ingest.ts), a House or Senate "B" may be left out: "S 915" is SB 915. The year is not
-    in the human form, so a same-numbered bill of another session is matched too: that drops a line too many, never
-    one too few."""
+    in the human form, so a same-numbered bill of another session is matched too: it is redacted as well, which
+    hides one id too many, never one too few."""
     forms = [r'(?i:' + re.escape(bill) + r')']
     m = re.match(r'([A-Z]{2})-([A-Z]+)-(\d+)-', bill)
     if m:
@@ -185,20 +186,15 @@ def bill_pattern(bill):
     return re.compile('|'.join(forms))
 
 
-def drop_bill_lines(text, pat):
-    """The rulings text without every block that names the bill: a block is a bullet (or a paragraph line) with the
-    indented or wrapped lines that continue it, up to a blank line, a heading or the next bullet."""
-    out, block = [], []
-    def flush():
-        if block and not any(pat.search(l) for l in block): out.extend(block)
-        block.clear()
-    for l in text.split('\n'):
-        starts = not l.strip() or l.startswith('#') or re.match(r'\s*(?:[-*+]|\d+[.)])\s', l)
-        if starts: flush()
-        block.append(l)
-        if not l.strip() or l.startswith('#'): flush()
-    flush()
-    return '\n'.join(out)
+REDACTED_BILL = '[a bill]'   # one token for every redacted bill: the reader cannot tell which bill a line was about
+
+
+def redact_bill(text, pat):
+    """The rulings text with the bill's own id, in every form `pat` matches, replaced by "[a bill]". The line, its rule
+    text and its continuation lines stay. Fix round 3: dropping whole lines also dropped general rules that list
+    example bills ("new duties for people the law already bars ... are direction only. CA-AB-732-2023, ..."), and the
+    readers then read those bills at a rung (6 of 10 calibration-pilot misses)."""
+    return pat.sub(REDACTED_BILL, text)
 
 
 def for_the_runner(row):
@@ -241,7 +237,7 @@ def prompts():
         kind = ("The text below is the legislature's own SUMMARY of the bill, not the bill's text: no bill text was read."
                 if summary else "The text below is the bill's operative text, as stored.")
         vals = {'TOPIC_KEY': prof['topic_key'], 'LADDER_TEXT': cfg['ladder_text'].strip(), 'RUNGS': str(cfg['rungs']),
-                'RULINGS': scrub(drop_bill_lines('\n'.join(secs), pat).strip(), True) or '(none)', 'BILL_ID': b,
+                'RULINGS': scrub(redact_bill('\n'.join(secs), pat).strip(), True) or '(none)', 'BILL_ID': b,
                 'QUESTION': neutral_line(inst), 'TEXT_KIND': kind,
                 'TITLE': scrub(str(inst.get('title') or '')).replace('\n', ' '), 'TEXT': scrub(inst.get('operative_text') or '')}
         texts = {}
