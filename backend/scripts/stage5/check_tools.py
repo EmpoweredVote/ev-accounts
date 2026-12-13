@@ -1618,28 +1618,31 @@ def bill_readers_calibrate_takes_the_rung_count_from_the_profile(t):
 
 
 @check
-def bill_readers_prompts_drop_rulings_lines_that_name_the_bill(t):
-    """Fix round 2 (found in calibration): the unit's rulings sections can name the bill being read with an answer
-    ("CA-SB-915-2022 ... direction only"). Every rulings line naming that bill (its row key, or "HB 1" / "HB-1" /
-    "HB1" / "H.B. 1" / "H 1" as the sheets write it), with the bullet's continuation lines, is dropped from that bill's prompt;
-    a line naming another bill (HB 10, HB-2) stays; the guard refuses a prompt still naming the bill outside its own
-    header and text."""
+def bill_readers_prompts_redact_the_bill_in_rulings_lines(t):
+    """Fix rounds 2 and 3 (calibration): the unit's rulings sections can name the bill being read ("CA-SB-915-2022 ...
+    direction only"). Dropping those lines also dropped general rules that list example bills (6 of 10 pilot misses),
+    so the bill's own id, in every form the sheets write it (row key, "HB 1" / "HB-1" / "HB1" / "H.B. 1" / "H 1"), is
+    replaced by "[a bill]" inside the line, which keeps its rule text and continuation lines. Another bill's id (HB 10,
+    HB-2) stays; the guard refuses a prompt still naming the bill outside its own section."""
     os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
     lines = ['- XX-HB-1-2025 reads as direction only (runner, 2026-11-20): KEY-SENTINEL.',
-             '- Earlier answers on XX-SB-9-2024, XX-HB-1-2025 and others: LIST-SENTINEL',
-             '  continued: CONTINUATION-SENTINEL, the answer was no rung.',
+             '- New duties for people already barred are direction only: XX-SB-9-2024, XX-HB-1-2025 and others: LIST-SENTINEL',
+             '  continued: CONTINUATION-SENTINEL, they bar no one new.',
              '- HB 1 (2025): SPACE-SENTINEL.', '- HB-1: DASH-SENTINEL.', '- See HB1: NOSPACE-SENTINEL.', '- H.B. 1: DOTS-SENTINEL.', '- H 1 (no B): BLESS-SENTINEL.',
              '- HB 10 is a different bill: TEN-KEEP.', '- XX-HB-2-2025 reads as rung 3: TWO-KEEP.']
     open(f'{S5}/coder-rulings.md', 'a').write('\n## Xland notes again {state:xx}\n\n' + '\n'.join(lines) + '\n')
     D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
     one, two = open(f'{D}/XX-HB-1-2025/reader-1.md').read(), open(f'{D}/XX-HB-2-2025/reader-1.md').read()
-    for bad in ('KEY-SENTINEL', 'LIST-SENTINEL', 'CONTINUATION-SENTINEL', 'SPACE-SENTINEL', 'DASH-SENTINEL', 'NOSPACE-SENTINEL', 'DOTS-SENTINEL', 'BLESS-SENTINEL'):
-        assert bad not in one, bad
-        assert bad in two, ('a line about another bill stays in that bill\'s prompt', bad)
-    for keep in ('TEN-KEEP', 'TWO-KEEP', '[g.fees]'): assert keep in one, keep
-    assert 'TWO-KEEP' not in two, 'the second bill loses its own line too'
-    head = one.index('## The bill'); assert 'XX-HB-1-2025' not in one[:head] and not re.search(r'HB[ -]?1(?!\d)', one[:head]), 'the id stays only in the bill section'
-
+    want_one = ['- [a bill] reads as direction only (runner, 2026-11-20): KEY-SENTINEL.',
+                '- New duties for people already barred are direction only: XX-SB-9-2024, [a bill] and others: LIST-SENTINEL',
+                '  continued: CONTINUATION-SENTINEL, they bar no one new.',
+                '- [a bill] (2025): SPACE-SENTINEL.', '- [a bill]: DASH-SENTINEL.', '- See [a bill]: NOSPACE-SENTINEL.', '- [a bill]: DOTS-SENTINEL.',
+                '- [a bill] (no B): BLESS-SENTINEL.', '- HB 10 is a different bill: TEN-KEEP.', '- XX-HB-2-2025 reads as rung 3: TWO-KEEP.']
+    for l in want_one: assert l in one, ('the rule stays with the id redacted', l)
+    for l in lines[:-1]: assert l in two, ('a line about another bill is left as it is in that bill\'s prompt', l)
+    assert '- [a bill] reads as rung 3: TWO-KEEP.' in two and 'XX-HB-2-2025 reads' not in two
+    assert '[g.fees]' in one
+    head = one.index('## The bill'); assert 'XX-HB-1-2025' not in one[:head] and not re.search(r'H\.?B?\.?[ -]?1(?!\d)', one[:head]), 'the id stays only in the bill section'
 
 @check
 def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
