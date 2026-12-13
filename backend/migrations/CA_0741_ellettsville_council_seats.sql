@@ -1,10 +1,10 @@
--- CA_PENDING — Ellettsville Town Council (Monroe County, IN): put all five ward seats in one chamber with one position
+-- CA_0741 — Ellettsville Town Council (Monroe County, IN): put all five ward seats in one chamber with one position
 -- name, so the local-record job's term loader reads every member, and give the Ward 1-3 terms a sourced start date.
 --
 -- Author: Chris Andrews (CA_ namespace). 🔴 NO SLOT YET. Written 2026-12-13 in a cloud session (data changes run on
 -- Chris's Mac: docs/agent-rules/migrations.md § "Where database changes run"). The Mac session takes the slot
 -- (`npm run steward -- slot CA --purpose "Ellettsville council seats: one chamber, Ward 1-3 term dates"`), moves this
--- file to backend/migrations/CA_NNNN_ellettsville_council_seats.sql, replaces every CA_PENDING (here and in
+-- file to backend/migrations/CA_NNNN_ellettsville_council_seats.sql, replaces every CA_0741 (here and in
 -- backend/data/local-record/ellettsville-in/migration-controls/run.sh), commits, then runs
 -- `npm run db:apply-public -- migrations/CA_NNNN_ellettsville_council_seats.sql` from backend/.
 --
@@ -68,7 +68,7 @@
 --
 -- ROLLBACK (in this order):
 --   UPDATE essentials.office_terms SET term_start = NULL, start_precision = 'unknown', how_started = <old, from P7>,
---          source = split_part(source, ' | CA_PENDING', 1)
+--          source = split_part(source, ' | CA_0741', 1)
 --    WHERE office_id IN ('4811f04a-acc0-4345-85a7-5dce621025be','c309930d-b795-45e8-9db0-2e6deabbebd3','2494f42e-e58f-4411-8553-171788be9dc1');
 --   UPDATE essentials.offices SET normalized_position_name = NULL, chamber_id = NULL
 --    WHERE id IN ('7616b007-4e0d-4617-a80f-037ad30fc55a','adccb33f-579b-4378-975a-c6762fd47eb0');
@@ -102,7 +102,7 @@ CREATE TEMP TABLE _ell_k ON COMMIT DROP AS SELECT
   'Ellettsville Town Council'::text AS chamber_name,
   'City Legislature'::text AS position,
   DATE '2020-01-01' AS start_123,
-  'CA_PENDING: WFIU/WTIU (ipm.org) 2019-10-09 candidate list, read 2026-12-13: "TOWN COUNCIL WARD 1 Trevor Sager (R) TOWN COUNCIL WARD 2 William Ellis (R) TOWN COUNCIL WARD 3 Scott Oldham (R)", all unopposed; term from January 1 as the council page (ellettsville.in.us/council/) prints the next one ("Start 01-01-2024 to 12/31/2027"); day not published, so precision year. First term the record ties to this ward: earlier service (Oldham from 2008-09; Ellis by caucus for Scott Thomas''s vacancy, July 2019) names no ward.'::text AS src;
+  'CA_0741: WFIU/WTIU (ipm.org) 2019-10-09 candidate list, read 2026-12-13: "TOWN COUNCIL WARD 1 Trevor Sager (R) TOWN COUNCIL WARD 2 William Ellis (R) TOWN COUNCIL WARD 3 Scott Oldham (R)", all unopposed; term from January 1 as the council page (ellettsville.in.us/council/) prints the next one ("Start 01-01-2024 to 12/31/2027"); day not published, so precision year. First term the record ties to this ward: earlier service (Oldham from 2008-09; Ellis by caucus for Scott Thomas''s vacancy, July 2019) names no ward.'::text AS src;
 
 CREATE TEMP TABLE _ell_drift ON COMMIT DROP AS
 SELECT count(*) total, count(*) FILTER (WHERE o.is_vacant) flagged, count(*) FILTER (WHERE NOT o.is_vacant) unflagged
@@ -118,7 +118,7 @@ BEGIN
   SELECT count(*) INTO n FROM _ell_plan a JOIN essentials.offices o ON o.id = a.office_id
    WHERE o.district_id = k.district AND o.chamber_id IS NOT DISTINCT FROM a.old_chamber;
   IF n <> 5 OR (SELECT count(*) FROM essentials.offices WHERE district_id = k.district) <> 5 THEN
-    RAISE EXCEPTION 'CA_PENDING P1: % of the 5 pinned offices are on district % in the chamber the lookup read, or the district holds other offices',
+    RAISE EXCEPTION 'CA_0741 P1: % of the 5 pinned offices are on district % in the chamber the lookup read, or the district holds other offices',
       n, k.district;
   END IF;
 
@@ -129,37 +129,37 @@ BEGIN
                  WHERE c.id IN (SELECT old_chamber FROM _ell_plan WHERE old_chamber IS NOT NULL)) <> 1
      OR (SELECT count(*) FROM essentials.offices o
           WHERE o.chamber_id IN (SELECT old_chamber FROM _ell_plan WHERE old_chamber IS NOT NULL)) <> 3 THEN
-    RAISE EXCEPTION 'CA_PENDING P2: the three ward chambers are not as the lookup read them (% carry the slug)', n;
+    RAISE EXCEPTION 'CA_0741 P2: the three ward chambers are not as the lookup read them (% carry the slug)', n;
   END IF;
 
   -- P3: Wards 1-3 each hold exactly one term: their holder, undated, open.
   SELECT count(*) INTO n FROM _ell_plan a JOIN essentials.office_terms t ON t.office_id = a.office_id
    WHERE a.date_it AND t.politician_id = a.pid AND t.term_start IS NULL AND t.start_precision = 'unknown' AND t.term_end IS NULL;
   IF n <> 3 OR (SELECT count(*) FROM essentials.office_terms t JOIN _ell_plan a ON a.office_id = t.office_id AND a.date_it) <> 3 THEN
-    RAISE EXCEPTION 'CA_PENDING P3: Wards 1-3 do not each hold exactly one undated open term for the planned holder (% match)', n;
+    RAISE EXCEPTION 'CA_0741 P3: Wards 1-3 do not each hold exactly one undated open term for the planned holder (% match)', n;
   END IF;
 
   -- P4: Wards 4-5 hold their CA_0517 terms, dated, current.
   SELECT count(*) INTO n FROM _ell_plan a JOIN essentials.office_terms t ON t.office_id = a.office_id
    WHERE NOT a.date_it AND t.politician_id = a.pid AND t.term_start = DATE '2023-01-01' AND t.term_end = DATE '2026-12-31';
-  IF n <> 2 THEN RAISE EXCEPTION 'CA_PENDING P4: % of 2 Ward 4-5 terms are the CA_0517 terms', n; END IF;
+  IF n <> 2 THEN RAISE EXCEPTION 'CA_0741 P4: % of 2 Ward 4-5 terms are the CA_0517 terms', n; END IF;
 
   -- P5: the holders carry the names the header records.
   SELECT count(*) INTO n FROM _ell_plan a JOIN essentials.politicians p ON p.id = a.pid WHERE p.full_name = a.full_name;
-  IF n <> 5 THEN RAISE EXCEPTION 'CA_PENDING P5: % of 5 holders carry the expected full_name', n; END IF;
+  IF n <> 5 THEN RAISE EXCEPTION 'CA_0741 P5: % of 5 holders carry the expected full_name', n; END IF;
 
   -- P6: position names as the lookup read them: Wards 1-3 'City Legislature', Wards 4-5 NULL.
   SELECT count(*) INTO n FROM _ell_plan a JOIN essentials.offices o ON o.id = a.office_id
    WHERE (a.ward <= 3 AND o.normalized_position_name = k.position) OR (a.ward >= 4 AND o.normalized_position_name IS NULL);
-  IF n <> 5 THEN RAISE EXCEPTION 'CA_PENDING P6: position names are not as the header records (% of 5 match)', n; END IF;
+  IF n <> 5 THEN RAISE EXCEPTION 'CA_0741 P6: position names are not as the header records (% of 5 match)', n; END IF;
 
   -- P7: print the values this file overwrites that the lookup did not record.
   FOR r IN SELECT a.ward, t.id, t.how_started, t.source FROM _ell_plan a
              JOIN essentials.office_terms t ON t.office_id = a.office_id WHERE a.date_it ORDER BY a.ward LOOP
-    RAISE NOTICE 'CA_PENDING old: Ward % term % how_started=% source=%', r.ward, r.id, quote_nullable(r.how_started), quote_nullable(r.source);
+    RAISE NOTICE 'CA_0741 old: Ward % term % how_started=% source=%', r.ward, r.id, quote_nullable(r.how_started), quote_nullable(r.source);
   END LOOP;
   FOR r IN SELECT c.id, c.name, c.official_count FROM essentials.chambers c WHERE c.id = k.chamber LOOP
-    RAISE NOTICE 'CA_PENDING old: chamber % name=% official_count=%', r.id, quote_nullable(r.name), r.official_count;
+    RAISE NOTICE 'CA_0741 old: chamber % name=% official_count=%', r.id, quote_nullable(r.name), r.official_count;
   END LOOP;
 END $$;
 
@@ -290,19 +290,19 @@ BEGIN
   IF n <> 5 OR NOT EXISTS (SELECT 1 FROM essentials.chambers c WHERE c.id = k.chamber AND c.name = k.chamber_name AND c.official_count = 5)
      OR EXISTS (SELECT 1 FROM essentials.offices o
                  WHERE o.chamber_id IN (SELECT old_chamber FROM _ell_plan WHERE old_chamber IS NOT NULL AND old_chamber <> k.chamber)) THEN
-    RAISE EXCEPTION 'CA_PENDING V1: % of 5 offices in chamber %, or the chamber is misnamed, or an old ward chamber still holds an office', n, k.chamber;
+    RAISE EXCEPTION 'CA_0741 V1: % of 5 offices in chamber %, or the chamber is misnamed, or an old ward chamber still holds an office', n, k.chamber;
   END IF;
 
   -- V2: Wards 1-3 tenures carry the planned date, precision, how_started and source.
   SELECT count(*) INTO n FROM _ell_plan a JOIN essentials.office_terms t ON t.office_id = a.office_id AND t.politician_id = a.pid
    WHERE a.date_it AND t.term_start = k.start_123 AND t.start_precision = 'year' AND t.how_started = 'elected'
-     AND t.term_end IS NULL AND t.source LIKE '% | CA_PENDING: %';
-  IF n <> 3 THEN RAISE EXCEPTION 'CA_PENDING V2: % of 3 Ward 1-3 tenures carry the planned date, precision, how_started and source', n; END IF;
+     AND t.term_end IS NULL AND t.source LIKE '% | CA_0741: %';
+  IF n <> 3 THEN RAISE EXCEPTION 'CA_0741 V2: % of 3 Ward 1-3 tenures carry the planned date, precision, how_started and source', n; END IF;
 
   -- V3: today the five seats are held by the five planned holders (count holders, never rows).
   SELECT count(och.politician_id) INTO n FROM _ell_plan a
     JOIN essentials.office_current_holder och ON och.office_id = a.office_id AND och.politician_id = a.pid;
-  IF n <> 5 THEN RAISE EXCEPTION 'CA_PENDING V3: % of 5 seats resolve to their planned holder today', n; END IF;
+  IF n <> 5 THEN RAISE EXCEPTION 'CA_0741 V3: % of 5 seats resolve to their planned holder today', n; END IF;
 
   -- V4: the job's own term loader (refresh.ts loadCouncilTerms, same WHERE) reads all five terms with these dates.
   SELECT string_agg(x, ',' ORDER BY x) INTO got FROM (
@@ -316,14 +316,14 @@ BEGIN
     SELECT pid || '@' || CASE WHEN date_it THEN to_char(k.start_123, 'YYYY-MM-DD') || '..' ELSE '2023-01-01..2026-12-31' END AS x
       FROM _ell_plan) s;
   IF got IS DISTINCT FROM want THEN
-    RAISE EXCEPTION E'CA_PENDING V4: the term loader reads\n  %\nexpected\n  %', got, want;
+    RAISE EXCEPTION E'CA_0741 V4: the term loader reads\n  %\nexpected\n  %', got, want;
   END IF;
 
   -- V5: Wards 4-5 now carry the position name; no office outside the plan was given this chamber.
   SELECT count(*) INTO n FROM _ell_plan a JOIN essentials.offices o ON o.id = a.office_id
    WHERE a.ward >= 4 AND o.normalized_position_name = k.position;
   IF n <> 2 OR (SELECT count(*) FROM essentials.offices WHERE chamber_id = k.chamber) <> 5 THEN
-    RAISE EXCEPTION 'CA_PENDING V5: % of 2 Ward 4-5 offices carry the position name, or the chamber holds an office outside the plan', n;
+    RAISE EXCEPTION 'CA_0741 V5: % of 2 Ward 4-5 offices carry the position name, or the chamber holds an office outside the plan', n;
   END IF;
 
   -- V6: drift unchanged.
@@ -331,9 +331,9 @@ BEGIN
   SELECT count(*) INTO n FROM essentials.offices_missing_terms;
   IF n <> d.total
      OR (SELECT count(*) FROM essentials.offices_missing_terms m JOIN essentials.offices o ON o.id = m.office_id WHERE NOT o.is_vacant) <> d.unflagged THEN
-    RAISE EXCEPTION 'CA_PENDING V6: offices_missing_terms moved (before % / unflagged %)', d.total, d.unflagged;
+    RAISE EXCEPTION 'CA_0741 V6: offices_missing_terms moved (before % / unflagged %)', d.total, d.unflagged;
   END IF;
-  RAISE NOTICE 'CA_PENDING: 5 seats in one chamber, 2 position names set, 3 tenures dated; drift % / % / % unchanged',
+  RAISE NOTICE 'CA_0741: 5 seats in one chamber, 2 position names set, 3 tenures dated; drift % / % / % unchanged',
     d.total, d.flagged, d.unflagged;
 END $$;
 

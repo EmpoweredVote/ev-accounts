@@ -5,7 +5,7 @@
 # When the Mac takes the slot, point mig= at backend/migrations/CA_NNNN_ellettsville_council_seats.sql.
 set -uo pipefail
 here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-mig="$here/../CA_PENDING_ellettsville_council_seats.sql"
+mig="$here/../../../../migrations/CA_0741_ellettsville_council_seats.sql"
 work=$(mktemp -d)
 fails=0
 

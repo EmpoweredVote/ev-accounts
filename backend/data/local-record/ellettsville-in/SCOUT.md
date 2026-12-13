@@ -26,7 +26,7 @@ Town of Ellettsville (Monroe County, Indiana), Town Council.
     job's term loader skipped all three.
   - Wards 4-5 (`CA_0517`): no chamber and no position name, so the loader dropped them; terms dated 2023-01-01 to
     2026-12-31.
-  - `CA_PENDING_ellettsville_council_seats.sql` (next to this file) puts the five offices in one chamber, sets the
+  - `CA_0741_ellettsville_council_seats.sql` (next to this file) puts the five offices in one chamber, sets the
     position name on Wards 4-5 and dates the Ward 1-3 tenures. Until it is applied the job would write no vote.
   - Namesakes: only William Henry (`cfca3142`, inactive, never on this council).
 - **Tenure starts.** Wards 1-3: 2020-01-01, precision year. The 2019 candidate list (WFIU/WTIU, 2019-10-09) is the
