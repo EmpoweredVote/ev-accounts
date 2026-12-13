@@ -46,7 +46,7 @@ async function main() {
 
   const city = parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))).find((c) => c.scope === SCOPE);
   if (!city) throw new Error(`cities.json has no ${SCOPE} row`);
-  if (city.reader === COUNTY_READER || city.reader === ELLETTSVILLE_READER) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
+  if (city.reader === COUNTY_READER || city.reader === ELLETTSVILLE_READER) for (const l of checkRenderEnvironment(values['any-node'] ?? false, undefined, undefined, city.slug)) console.error(l);
   if (city.unverified?.length) throw new Error(`cities.json still lists unverified fields: ${city.unverified.join(', ')}`);
   const names = JSON.parse(readFileSync(data(`${city.slug}/names.json`), 'utf8')) as { members: { key: string; politicianId: string | null }[] };
   const missing = names.members.filter((m) => !m.politicianId).map((m) => m.key);

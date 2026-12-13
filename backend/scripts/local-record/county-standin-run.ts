@@ -69,7 +69,7 @@ async function main() {
 
   const city = parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))).find((c) => c.scope === scope);
   if (!city) throw new Error(`cities.json has no ${scope} row`);
-  if ((city.reader === COUNTY_READER || city.reader === ELLETTSVILLE_READER) && !values['no-ocr']) for (const l of checkRenderEnvironment(values['any-node'] ?? false)) console.error(l);
+  if ((city.reader === COUNTY_READER || city.reader === ELLETTSVILLE_READER) && !values['no-ocr']) for (const l of checkRenderEnvironment(values['any-node'] ?? false, undefined, undefined, city.slug)) console.error(l);
   const file = JSON.parse(readFileSync(data(`${city.slug}/names.json`), 'utf8')) as {
     city: string;
     members: { key: string; politicianId: string | null; onboardId: string | null; variants: string[]; termStart?: string; termEnd?: string | null }[];
