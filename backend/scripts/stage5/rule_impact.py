@@ -1,0 +1,211 @@
+"""Rule-change impact check: what a change to bill-table rungs would do to the people already coded, measured before
+the change is applied (Chris, 2026-12-12: "if a rule change has a lot of that ... might point us to an issue with our
+rules"). It reads votes and sponsorships only, never a model, so it is cheap to run on every rung change.
+
+usage: python3 -I scripts/stage5/rule_impact.py check  --stage5 <dir> --changes <tsv> --sides 1,2,3/4,5 [--topic <key>]
+                                                       [--store <source store>] [--out <run.json>] [--log <tsv>]
+       python3 -I scripts/stage5/rule_impact.py verify --run <run.json>
+
+--changes  one line per bill: `<bill id><TAB><new rung | none>`; `#` lines are notes. Every bill must be in a
+           <stage5>/bill-table-xx.json (backups and parts are not read).
+--sides    the ladder's two sides, as the topic profile's `sides` ("1,2,3/4,5"); a rung on neither side is middle.
+
+check   For every person with a counted Yes act (yea, sponsor, author, signed; not gated) on a changed bill, the seat
+        before and after under the plain rule: the furthest counted act when every act sits on one side, "two-sided"
+        when acts sit on both, "blank" when none has a rung. It prints, per changed bill, its backers and their codes
+        on file (<stage5>/codes/<id>.json), and these WARNING SIGNS, each with the people behind it:
+          two-sided    a record turns two-sided                                  (any)
+          seats-move   seats change rung or are lost                             (>= MOVES_MAX, or >= MOVES_SHARE of
+                                                                                  the bill's seated backers)
+          other-side   seated backers sit on the other side of the new rung      (>= OTHER_SIDE_SHARE of them)
+          new-seats    blanks would seat                                         (>= NEW_SEATS_MAX)
+          gated        most Yes acts on the bill are near-unanimous (gated): the bill does not separate stances
+                                                                                 (>= GATED_SHARE of them)
+          control      the plain rule's seat BEFORE the change matches the code on file for too few people, so the
+                       predictions cannot be trusted                             (< CONTROL_MIN)
+        A mismatch on one person is not an error in the code: own words, the licence rule, ruling D and per_vote
+        readings decide some seats. Those people are listed to be read by hand. The plain rule never applies those
+        exceptions, so `two-sided` may name a record the licence rule keeps seated: read each one.
+        Exit 0 no warning sign, 1 at least one (show Chris before applying), 2 bad input. --out saves the run for
+        `verify`; --log appends one row per run (date, topic, changes, people, control, signs, run file).
+verify  The learning measurement, run after the re-code round: for each person the run named, is the code on file
+        now the seat the run predicted? Exit 0 when every prediction outside the control mismatches held, 1 when one
+        did not (each printed). Each miss is a step lesson for the check (reference/rule-impact.md).
+
+The thresholds below are starting values (2026-12-12). The learning step moves them through step lessons, never by a
+silent edit: a lesson seen in two runs becomes a pull request that changes the number and says why.
+"""
+import csv, datetime, glob, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
+from _args import opt
+import bill_table
+
+USAGE = 'rule_impact.py check|verify (see the file header)'
+YES = bill_table.YES
+MOVES_MAX, MOVES_SHARE = 10, 0.25
+OTHER_SIDE_SHARE = 0.25
+NEW_SEATS_MAX = 10
+GATED_SHARE = 0.5
+CONTROL_MIN = 0.85
+BLANK_CODES = ('doesnt-fit', 'no-stance')
+
+
+def die(msg): print(msg, file=sys.stderr); sys.exit(2)
+
+
+def parse_sides(s):
+    try:
+        a, b = s.split('/')
+        return {int(x) for x in a.split(',')}, {int(x) for x in b.split(',')}
+    except Exception: die(f'--sides {s!r}: write it as the profile does, e.g. 1,2,3/4,5')
+
+
+def plain_seat(rungs, sides):
+    lo = [r for r in rungs if r in sides[0]]; hi = [r for r in rungs if r in sides[1]]
+    if lo and hi: return 'two-sided'
+    if lo: return min(lo)
+    if hi: return max(hi)
+    return 'blank'
+
+
+def code_on_file(S, pid):
+    p = os.path.join(S, 'codes', f'{pid}.json')
+    if not os.path.exists(p): return None
+    d = json.load(open(p))
+    return d.get('value') if d.get('outcome') == 'seated' else d.get('outcome')
+
+
+def agrees(seat, code):
+    return seat == code or (seat == 'blank' and code in BLANK_CODES) or (seat == 'two-sided' and code == 'doesnt-fit')
+
+
+def load_rows(S):
+    rows = {}
+    for f in sorted(glob.glob(os.path.join(S, 'bill-table-*.json'))):
+        if os.path.basename(f).count('.') != 1: continue   # bill-table-xx.json only: never a .bak, .part or .agent copy
+        t = json.load(open(f))
+        for b, r in t['bills'].items(): rows[b] = (r, t.get('topic_key'))
+    return rows
+
+
+def check():
+    S, CH = opt('--stage5', required=True, usage=USAGE), opt('--changes', required=True, usage=USAGE)
+    sides = parse_sides(opt('--sides', required=True, usage=USAGE))
+    store = opt('--store', bill_table.STORE)
+    rows = load_rows(S)
+    if not rows: die(f'no bill-table-xx.json in {S}')
+    changes = {}
+    for n, line in enumerate(open(CH), 1):
+        if not line.strip() or line.startswith('#'): continue
+        parts = line.rstrip('\n').split('\t')
+        if len(parts) < 2: die(f'{CH}:{n}: write <bill><TAB><new rung|none>')
+        b, new = parts[0].strip(), parts[1].strip().lower()
+        if b not in rows: die(f'{CH}:{n}: {b} is in no bill table in {S}')
+        if new != 'none' and not (new.isdigit() and int(new) in sides[0] | sides[1]): die(f'{CH}:{n}: {new!r} is not a rung or none')
+        changes[b] = None if new == 'none' else int(new)
+    if not changes: die(f'{CH}: no change')
+    topic = opt('--topic') or rows[next(iter(changes))][1]
+    rung = lambda b: changes[b] if b in changes else rows[b][0].get('rung')
+
+    people, backers, gated = [], {b: [] for b in changes}, {b: [0, 0] for b in changes}
+    for fp in sorted(glob.glob(os.path.join(store, 'findings', '*.json'))):
+        pid = os.path.basename(fp)[:-5]
+        counted = set()
+        for f in json.load(open(fp)).get('findings', []):
+            b = f.get('instrument_id')
+            if topic not in (f.get('topic_keys') or []) or b not in rows or (f.get('act') or '').lower() not in YES: continue
+            if b in changes: gated[b][1] += 1
+            if bill_table.gated(f, topic):
+                if b in changes: gated[b][0] += 1
+                continue
+            counted.add(b)
+        hit = sorted(counted & set(changes))
+        if not hit: continue
+        before = plain_seat([rows[b][0].get('rung') for b in counted], sides)
+        after = plain_seat([rung(b) for b in counted], sides)
+        code = code_on_file(S, pid)
+        per_vote = any(rows[b][0].get('per_vote') for b in counted)
+        p = {'pid': pid, 'changed': hit, 'acts': {b: rows[b][0].get('rung') for b in sorted(counted)}, 'code': code,
+             'before': before, 'after': after, 'control_ok': agrees(before, code) and not per_vote, 'per_vote': per_vote}
+        people.append(p)
+        for b in hit: backers[b].append(p)
+
+    def kind(p):
+        if p['before'] == p['after']: return 'same'
+        if p['after'] == 'two-sided': return 'two-sided'
+        if p['before'] in ('blank', 'two-sided'): return 'new-seat' if p['after'] not in ('blank', 'two-sided') else 'same'
+        return 'moves'
+
+    side_of = lambda r: 0 if r in sides[0] else 1 if r in sides[1] else None
+    signs = []
+    ok = sum(p['control_ok'] for p in people)
+    print(f'{len(changes)} change(s), topic {topic}: {len(people)} people hold a counted Yes act on a changed bill')
+    print(f'control: the plain rule matches the code on file for {ok}/{len(people)}' + (f' ({ok / len(people):.0%})' if people else ''))
+    if people and ok / len(people) < CONTROL_MIN: signs.append(('control', f'{ok}/{len(people)} below {CONTROL_MIN:.0%}', []))
+    for b, new in changes.items():
+        bs = backers[b]; seated = [p for p in bs if isinstance(p['code'], int)]
+        codes = {}
+        for p in bs: codes[str(p['code'])] = codes.get(str(p['code']), 0) + 1
+        print(f'\n{b}: {rows[b][0].get("rung")} -> {new}; {len(bs)} backer(s), codes on file {dict(sorted(codes.items()))}; '
+              f'{gated[b][0]} of {gated[b][1]} Yes act(s) gated')
+        if gated[b][1] and gated[b][0] / gated[b][1] >= GATED_SHARE:
+            signs.append(('gated', f'{b}: {gated[b][0]} of {gated[b][1]} Yes acts are near-unanimous', []))
+        if new is not None and seated:
+            other = [p for p in seated if side_of(p['code']) is not None and side_of(p['code']) != side_of(new)]
+            if len(other) / len(seated) >= OTHER_SIDE_SHARE:
+                signs.append(('other-side', f'{b}: {len(other)} of {len(seated)} seated backers sit on the other side of rung {new}', other))
+        moved = [p for p in bs if kind(p) == 'moves']
+        if moved and (len(moved) >= MOVES_MAX or (seated and len(moved) / len(seated) >= MOVES_SHARE)):
+            signs.append(('seats-move', f'{b}: {len(moved)} seat(s) change rung or are lost', moved))
+    two = [p for p in people if kind(p) == 'two-sided']
+    if two: signs.append(('two-sided', f'{len(two)} record(s) turn two-sided', two))
+    new_seats = [p for p in people if kind(p) == 'new-seat']
+    if len(new_seats) >= NEW_SEATS_MAX: signs.append(('new-seats', f'{len(new_seats)} blank(s) would seat', new_seats))
+
+    print('\nplain-rule outcome: ' + ', '.join(f'{k} {sum(kind(p) == k for p in people)}' for k in ('same', 'moves', 'two-sided', 'new-seat')))
+    print(f'\nWARNING SIGNS: {len(signs)}' + ('' if signs else ' (none: no record turns two-sided, no large move)'))
+    for name, what, who in signs:
+        print(f'  [{name}] {what}')
+        for p in who[:50]:
+            print(f'      {p["pid"]} code {p["code"]} plain {p["before"]} -> {p["after"]} via {",".join(p["changed"])}'
+                  + ('' if p['control_ok'] else '  (control mismatch: read by hand)'))
+        if len(who) > 50: print(f'      ... and {len(who) - 50} more (in --out)')
+    hand = [p for p in people if not p['control_ok'] and kind(p) != 'same']
+    if hand: print(f'\nread by hand (the plain rule does not match their code, and the change touches them): {len(hand)}')
+    for p in hand: print(f'  {p["pid"]} code {p["code"]} plain {p["before"]} -> {p["after"]}')
+
+    run = {'date': datetime.date.today().isoformat(), 'topic': topic, 'stage5': os.path.abspath(S), 'sides': opt('--sides'),
+           'changes': changes, 'people': people, 'signs': [{'sign': n, 'what': w, 'people': [p['pid'] for p in who]} for n, w, who in signs],
+           'thresholds': {'MOVES_MAX': MOVES_MAX, 'MOVES_SHARE': MOVES_SHARE, 'OTHER_SIDE_SHARE': OTHER_SIDE_SHARE,
+                          'NEW_SEATS_MAX': NEW_SEATS_MAX, 'GATED_SHARE': GATED_SHARE, 'CONTROL_MIN': CONTROL_MIN}}
+    out = opt('--out')
+    if out: json.dump(run, open(out, 'w'), indent=1)
+    log = opt('--log')
+    if log:
+        new_file = not os.path.exists(log)
+        with open(log, 'a', newline='') as fh:
+            w = csv.writer(fh, delimiter='\t')
+            if new_file: w.writerow(['date', 'topic', 'changes', 'people', 'control', 'signs', 'run'])
+            w.writerow([run['date'], topic, len(changes), len(people), f'{ok}/{len(people)}', ' '.join(n for n, _, _ in signs) or '-', os.path.abspath(out) if out else ''])
+    sys.exit(1 if signs else 0)
+
+
+def verify():
+    run = json.load(open(opt('--run', required=True, usage=USAGE)))
+    S = run['stage5']; checked, misses = 0, []
+    for p in run['people']:
+        if not p['control_ok']: continue          # the plain rule never predicted this person: read by hand, not scored
+        now = code_on_file(S, p['pid']); checked += 1
+        if not agrees(p['after'], now): misses.append((p, now))
+    print(f'verify {run["date"]} ({run["topic"]}): {checked - len(misses)}/{checked} predictions hold')
+    for p, now in misses:
+        print(f'  MISS {p["pid"]}: predicted {p["after"]}, code on file now {now} (via {",".join(p["changed"])})')
+    if misses: print('Each miss is a step lesson for the check: npm run lessons -- add --stage 5 --what "<the miss>" --change "<what the check should do>"')
+    sys.exit(1 if misses else 0)
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'check': check()
+    elif cmd == 'verify': verify()
+    else: die(f'usage: {USAGE}')

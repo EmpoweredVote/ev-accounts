@@ -74,6 +74,7 @@ federal: `leg.py job --card federal --profile $P --unit federal`; late bills and
 ```bash
 python3 -I scripts/stage5/run_state.py --profile $P --state xx --round <name> --ids <ids file> --why <why file>
 python3 -I scripts/stage5/bill_table.py affected <table> <late bill ids…> --ids <ids file> --out <file>   # who a late bill moves
+python3 -I scripts/stage5/rule_impact.py check --stage5 <stage5> --changes <tsv> --sides <profile sides> --out <run.json> --log <log.tsv>   # before ANY rung change: reference/rule-impact.md
 ```
 
 ## One-person cases never stop a run

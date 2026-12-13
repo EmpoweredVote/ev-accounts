@@ -12,6 +12,7 @@ Every stage of `season-topic-prep` and every `research-stances` run ends with th
    | one topic | the topic's notes in its research folder |
    | a rule Chris stated in passing | a proposal (§6.5), never a ruling |
    | a step of the skill, for every topic | a lesson file in `.claude/skills/season-topic-prep/lessons/` |
+| the impact check (a `verify` miss, an overruled sign, an unwarned seat move) | a lesson file, as [rule-impact.md](rule-impact.md) "Apply, then learn" says |
 
 3. The first four are edited in the same run. A step lesson is only filed: it records the run, what happened, and
    the change it suggests. File it with `npm run lessons -- add --topic <key> --stage <n> [--unit <u>] --what "<text>" --change "<text>"`
