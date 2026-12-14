@@ -36,6 +36,27 @@ const claimBodySchema = z.object({
   code: z.string().min(9).max(9),
 });
 
+/**
+ * Zod schema for POST /api/invites/generate.
+ *
+ * 🔴 THE 50-CHARACTER LIMIT LIVED ONLY IN THE BROWSER. `connect.invite_codes.label` is
+ * unbounded `text` and this route did not validate at all, so any API caller could store
+ * an essay against a code. The admin app's `maxLength={50}` is a courtesy, not a control.
+ */
+const generateBodySchema = z.object({
+  label: z.string().trim().max(50, 'That name is too long — 50 characters at most').nullish(),
+});
+
+/**
+ * The human half of every /generate failure. The `code` beside it is the stable
+ * identifier front ends branch on and is APPEND-ONLY (see middleware/tierGuards.ts);
+ * these strings are free to be reworded.
+ */
+const GENERATE_ERROR_MESSAGES: Record<string, string> = {
+  CAP_REACHED: 'You have no invite keys left right now',
+  NOT_CONNECTED: 'A verified Connected account is needed to invite someone',
+};
+
 // ---------------------------------------------------------------------------
 // POST /api/invites/send
 // ---------------------------------------------------------------------------
@@ -230,14 +251,31 @@ router.post(
   inviteSendLimiter,
   async (req: Request, res: Response): Promise<void> => {
     const { userId } = req as AuthenticatedRequest;
+
+    const parsed = generateBodySchema.safeParse(req.body ?? {});
+    if (!parsed.success) {
+      const firstIssue = parsed.error.issues[0];
+      res.status(422).json({
+        code: 'VALIDATION_ERROR',
+        message: firstIssue?.message ?? 'Invalid request body',
+      });
+      return;
+    }
+
     try {
-      const { label } = req.body as { label?: string };
-      const result = await generateInviteCodeIfAllowed(userId, label?.trim() || null);
+      const result = await generateInviteCodeIfAllowed(userId, parsed.data.label?.trim() || null);
       if (!result.ok) {
         const status = result.error === 'NOT_CONNECTED' ? 403 : 409;
-        res
-          .status(status)
-          .json({ code: result.error, active_count: result.active_count, cap: result.cap });
+        // 🔴 EVERY FAILURE CARRIES A `message`. The defect this route is being fixed for
+        // was invisible, not merely broken: the admin app's empty `catch` turned a 500 into
+        // a screen that did nothing. A `code` with no message makes the next silence just
+        // as easy — apiFetch falls back to "API error: 409", which tells a member nothing.
+        res.status(status).json({
+          code: result.error,
+          message: GENERATE_ERROR_MESSAGES[result.error ?? ''] ?? 'Your invite code could not be created',
+          active_count: result.active_count,
+          cap: result.cap,
+        });
         return;
       }
       res.status(201).json({ code: result.code, active_count: result.active_count, cap: result.cap });
