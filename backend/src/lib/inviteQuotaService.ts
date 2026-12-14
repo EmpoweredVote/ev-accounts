@@ -9,6 +9,30 @@
 
 import { withShownEmails } from './accountEmail.js';
 import { pool } from './db.js';
+import { generateInviteCode } from './inviteService.js';
+
+/**
+ * The unlimited sentinel, as an integer rather than Infinity.
+ *
+ * 🔴 IT IS 2147483647 BECAUSE THE ADMIN APP RENDERS "Unlimited" ON `cap >= 2147483647`
+ * (admin/src/pages/ProfilePage.tsx). It also has to survive JSON, which Infinity does not —
+ * `JSON.stringify(Infinity)` is `null`, and a null cap reads as "no cap known", not "no cap".
+ */
+export const UNLIMITED_CAP = 2147483647;
+
+/**
+ * The level → cap ladder, mirroring connect.get_invite_cap_for_level.
+ *
+ * Phase 0 changes no caps (see the plan's Global Constraints), so this is a transcription,
+ * not a decision. Phase 1 replaces the whole ladder with the settings table.
+ */
+export function inviteCapForLevel(level: number): number {
+  if (level <= 1) return 0;
+  if (level <= 5) return 3;
+  if (level <= 10) return 5;
+  if (level <= 20) return 10;
+  return 15;
+}
 
 interface GenerateResult {
   ok: boolean;
@@ -51,22 +75,119 @@ interface InviteOverride {
 }
 
 /**
- * Call the generate_invite_code_if_allowed RPC to produce a quota-aware invite code.
- * Returns ok=false with error='CAP_REACHED' when user is at their limit.
+ * The invitees that consume a slot, copied VERBATIM from the body of
+ * connect.generate_invite_code_if_allowed.
+ *
+ * 🔴 DO NOT "CORRECT" THIS PREDICATE IN PHASE 0. The `slot_locked_until < now()` reads
+ * backwards — an EXPIRED lock is what un-consumes the slot, so the NOT(...) keeps a slot
+ * consumed while the lock is still in the future, which is the intent. It is carried across
+ * unchanged on purpose: Phase 0 fixes a crash, and altering quota behaviour inside a crash
+ * fix would make the two indistinguishable in the data afterwards. Phase 1 re-opens it.
+ */
+const ACTIVE_INVITEE_COUNT_SQL = `
+  SELECT COUNT(*)::INT AS active_count
+  FROM connect.invite_chains ic
+  JOIN connect.invite_codes code ON code.id = ic.invite_code_id
+  JOIN connect.connected_profiles invitee ON invitee.user_id = ic.invitee_id
+  WHERE ic.inviter_id = $1
+    AND code.is_claimed = true
+    AND invitee.current_level < 2
+    AND NOT (
+      ic.slot_locked_until IS NOT NULL
+      AND ic.slot_locked_until < now()
+      AND invitee.account_standing = 'active'
+    )`;
+
+const MAX_CODE_ATTEMPTS = 3;
+
+/**
+ * Produce a quota-aware invite code.
+ *
+ * 🔴🔴 THIS REPLACED AN RPC THAT HAD NEVER ONCE SUCCEEDED IN PRODUCTION.
+ * `connect.generate_invite_code_if_allowed` is declared `SET search_path TO ''` and calls
+ * `gen_random_bytes(8)`, which exists only in the `extensions` schema, so every call since
+ * it shipped raised `42883`. The admin app's empty `catch` swallowed the 500 and the button
+ * did nothing at all. The function is left in place, unused, and dropped in Phase 3.
+ *
+ * Minting moved to Node for two reasons. It removes the unreachable call rather than patching
+ * its search_path, and `generateInviteCode()` draws on `crypto.randomBytes` with an unbiased
+ * 32-character alphabet, where the surviving SQL minter (`public.create_invite_codes`, which
+ * the admin panel still uses) draws on `random()`. A code is the gate on identity vouching,
+ * so the source of its randomness is not a detail.
+ *
+ * The transaction keeps exactly what must not race: the advisory lock is taken on the same
+ * key the SQL function used (`hashtext(user_id)`), so a half-deployed mix of the old and new
+ * paths would still serialise against each other.
+ *
+ * Returns ok=false with error='CAP_REACHED' when the user is at their limit, or
+ * 'NOT_CONNECTED' when they have no connected profile.
  */
 export async function generateInviteCodeIfAllowed(userId: string, label: string | null = null): Promise<GenerateResult> {
-  const { rows } = await pool.query(
-    'SELECT ok, code, error, active_count, cap FROM connect.generate_invite_code_if_allowed($1, $2)',
-    [userId, label],
-  );
-  const row = rows[0];
-  return {
-    ok: row.ok,
-    code: row.code ?? null,
-    error: row.error ?? null,
-    active_count: row.active_count,
-    cap: row.cap,
-  };
+  const cleanLabel = label?.trim() || null;
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    await client.query('SELECT pg_advisory_xact_lock(hashtext($1))', [userId]);
+
+    const profileRes = await client.query(
+      `SELECT cp.current_level, cp.invite_cap_override
+         FROM connect.connected_profiles cp
+        WHERE cp.user_id = $1
+          FOR UPDATE`,
+      [userId],
+    );
+    const profile = profileRes.rows[0];
+    if (!profile) {
+      await client.query('ROLLBACK');
+      return { ok: false, code: null, error: 'NOT_CONNECTED', active_count: 0, cap: 0 };
+    }
+
+    const override: number | null = profile.invite_cap_override ?? null;
+    const cap = override === -1
+      ? UNLIMITED_CAP
+      : Math.max(inviteCapForLevel(profile.current_level), override ?? 0);
+
+    const countRes = await client.query(ACTIVE_INVITEE_COUNT_SQL, [userId]);
+    const activeCount: number = countRes.rows[0]?.active_count ?? 0;
+
+    if (activeCount >= cap) {
+      await client.query('ROLLBACK');
+      return { ok: false, code: null, error: 'CAP_REACHED', active_count: activeCount, cap };
+    }
+
+    let code: string | null = null;
+    for (let attempt = 0; attempt < MAX_CODE_ATTEMPTS; attempt += 1) {
+      const candidate = generateInviteCode();
+      try {
+        await client.query(
+          `INSERT INTO connect.invite_codes (code, created_by, expires_at, label)
+           VALUES ($1, $2, now() + interval '30 days', $3)`,
+          [candidate, userId, cleanLabel],
+        );
+        code = candidate;
+        break;
+      } catch (err) {
+        // 23505 = unique_violation. Anything else is a real failure and must not be retried.
+        if ((err as { code?: string }).code !== '23505') throw err;
+      }
+    }
+
+    if (code === null) {
+      throw new Error(
+        `generateInviteCodeIfAllowed: could not generate a unique invite code after ${MAX_CODE_ATTEMPTS} attempts`,
+      );
+    }
+
+    await client.query('COMMIT');
+    return { ok: true, code, error: null, active_count: activeCount, cap };
+  } catch (err) {
+    // A ROLLBACK on a client whose connection already died throws again; swallowing that
+    // would hide the ORIGINAL error, which is the one worth reading.
+    await client.query('ROLLBACK').catch(() => {});
+    throw err;
+  } finally {
+    client.release();
+  }
 }
 
 /**
