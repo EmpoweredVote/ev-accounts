@@ -114,6 +114,20 @@ describe('evaluate', () => {
     expect(p.what).toMatch(/^marked suspended since .* but it ran at .*: if it was resumed, remove suspendedSince/);
   });
 
+  // ev-jobs-pac-career-weekly got a new proof (#2201) on Thu 2026-12-11, after that week's run, and job-health said
+  // "no proof it has ever run" every day until the next Wednesday.
+  it('waits one window after a proof went live before calling a job never run', () => {
+    const weekly = { job: 'ev-jobs-pac-career-weekly', newest: null, maxAgeMinutes: 9 * 1440 };
+    expect(evaluate({ ...base, proofs: [{ ...weekly, proofLiveSince: ago(3 * 1440) }] })).toEqual([]);
+    const [late] = evaluate({ ...base, proofs: [{ ...weekly, proofLiveSince: ago(10 * 1440) }] });
+    expect(late.what).toMatch(/^no proof it has ever run since its proof went live at .* \(expected within 9d\)/);
+    // The mark never hides a stale proof once one exists.
+    const [stale] = evaluate({ ...base, proofs: [{ ...weekly, newest: ago(10 * 1440), proofLiveSince: ago(3 * 1440) }] });
+    expect(stale.what).toMatch(/^no proof it ran since/);
+    // Without the mark, a missing proof is reported at once, as before.
+    expect(evaluate({ ...base, proofs: [weekly] })[0].what).toBe('no proof it has ever run');
+  });
+
   it('flags stale and missing Render proofs', () => {
     const problems = evaluate({
       ...base,

@@ -73,7 +73,7 @@ const DAYS = 24 * HOURS;
  * Deliberately NOT here — Render's own failure email is its only watcher:
  *  - ev-jobs-trivia-election-detection: writes nothing on a day with zero races.
  */
-const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; suspendedSince?: Date }> = [
+const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; suspendedSince?: Date; proofLiveSince?: Date }> = [
   {
     job: 'ev-jobs-fec-burst',
     maxAgeMinutes: 48 * HOURS,
@@ -91,9 +91,13 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; su
   },
   {
     // Same as the nightly: it used to read fec_candidate_ids.totals_fetched_at, written before the crash.
+    // proofLiveSince: the hand deploy of #2201 (auto-deploy is off), Thu 2026-12-11 20:14 UTC, after that week's
+    // Wednesday run. The first run that can write this proof is Wed 2026-12-16 15:00 UTC; until 9 days after the
+    // deploy, a missing row is not news. Remove the mark once a row exists.
     job: 'ev-jobs-pac-career-weekly',
     maxAgeMinutes: 9 * DAYS,
     sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'pac-career-weekly' AND ok`,
+    proofLiveSince: new Date('2026-12-11T20:14:00Z'),
   },
   {
     // 🔴 SUSPENDED in Render 2026-12-09 16:26 UTC on purpose (ev-infra #36: almost nobody plays Civic Trivia), and
@@ -247,7 +251,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
   const proofs: ProofRow[] = [];
   for (const p of RENDER_PROOFS) {
     const { rows } = await pool.query<{ newest: Date | null }>(p.sql);
-    proofs.push({ job: p.job, newest: rows[0]?.newest ?? null, maxAgeMinutes: p.maxAgeMinutes, suspendedSince: p.suspendedSince });
+    proofs.push({ job: p.job, newest: rows[0]?.newest ?? null, maxAgeMinutes: p.maxAgeMinutes, suspendedSince: p.suspendedSince, proofLiveSince: p.proofLiveSince });
   }
 
   const fecCoverage = (await pool.query<FecCoverageRow>(FEC_COVERAGE_SQL)).rows[0] ?? null;

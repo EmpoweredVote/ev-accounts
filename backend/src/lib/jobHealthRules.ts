@@ -47,6 +47,11 @@ export interface ProofRow {
    * mark is stale.
    */
   suspendedSince?: Date;
+  /**
+   * When this proof first went live (the deploy that started writing it). With no proof yet, "no proof it has ever
+   * run" waits until maxAgeMinutes after this date: the job may simply not have reached its schedule since then.
+   */
+  proofLiveSince?: Date;
 }
 
 export interface HttpRow {
@@ -349,7 +354,14 @@ export function evaluate(input: {
       continue;
     }
     if (!p.newest) {
-      problems.push({ job: p.job, what: 'no proof it has ever run', since: null });
+      if (p.proofLiveSince && ageMin(p.proofLiveSince) <= limit) continue;
+      problems.push({
+        job: p.job,
+        what: p.proofLiveSince
+          ? `no proof it has ever run since its proof went live at ${p.proofLiveSince.toISOString()} (expected within ${formatDuration(p.maxAgeMinutes)})`
+          : 'no proof it has ever run',
+        since: p.proofLiveSince ?? null,
+      });
     } else if (ageMin(p.newest) > limit) {
       problems.push({
         job: p.job,
