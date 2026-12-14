@@ -24,7 +24,19 @@ const BY_CODE: Record<string, string> = {
   CONNECTED_UNVERIFIED: 'Your Connected account is not verified yet, so it cannot invite anyone.',
   RATE_LIMIT_EXCEEDED: 'You have generated as many codes as you can today. Please try again tomorrow.',
   INTERNAL_ERROR: 'Something went wrong at our end. Please try again.',
+  VALIDATION_ERROR: 'That name could not be used. Please try a shorter one.',
 };
+
+/**
+ * Codes whose server sentence beats the canned line above.
+ *
+ * 🔴 ORDER MATTERS, AND THE OBVIOUS ORDER IS WRONG. The route answers a 422 with the
+ * specific reason ("That name is too long — 50 characters at most"). Looking the code up
+ * first would replace that precise sentence with the vaguer fallback, making the message
+ * worse for the one failure a member can actually fix themselves. The canned line is the
+ * safety net for when the server sends no usable sentence, not the preferred answer.
+ */
+const SERVER_MESSAGE_WINS = new Set(['VALIDATION_ERROR']);
 
 /** apiFetch's own last-resort string: a status code, not something to show a person. */
 const API_ERROR_FALLBACK = /^API error:\s*\d+$/;
@@ -37,6 +49,14 @@ export function inviteFeedbackMessage(err: unknown): string {
   if (err === null || typeof err !== 'object') return GENERIC;
 
   const code = readString((err as { code?: unknown }).code);
+  const serverMessage = readString((err as { message?: unknown }).message);
+  const usableServerMessage =
+    serverMessage && !API_ERROR_FALLBACK.test(serverMessage) ? serverMessage : null;
+
+  if (code && SERVER_MESSAGE_WINS.has(code)) {
+    return usableServerMessage ?? BY_CODE[code] ?? GENERIC;
+  }
+
   if (code) {
     const known = BY_CODE[code];
     if (known) return known;
@@ -44,8 +64,7 @@ export function inviteFeedbackMessage(err: unknown): string {
 
   // An unrecognised code still carries a server message written for a human — the season
   // RPCs, for instance, name the unblocking step. Prefer it over a generic line.
-  const message = readString((err as { message?: unknown }).message);
-  if (message && !API_ERROR_FALLBACK.test(message)) return message;
+  if (usableServerMessage) return usableServerMessage;
 
   return GENERIC;
 }

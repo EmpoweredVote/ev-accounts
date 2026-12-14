@@ -465,3 +465,129 @@ doing it earlier leaves members with no way to mint at all.
 5. **A suspended invitee pauses all of that inviter's invitee-derived grants for 60 days** (§8.4,
    operator decision 2026-12-14).
 6. **`invite_cap_override` keeps both meanings**, and unlimited holders still accrue a ledger (§8.5).
+
+---
+
+## 13. Addendum — measurements recorded after the Phase 0 review (2026-12-14)
+
+The whole-branch review asked for the production measurements that Phase 0's claims rest on. A
+claim nobody can re-run is an assertion, so each one is written down here with the query that
+produced it. All were read-only against prod (`kxsdzaojfaibhuzmclfq`).
+
+### 13.1 The broken routine, from its deployed definition
+
+The repo contains only a ONE-argument `connect.generate_invite_code_if_allowed(p_user_id uuid)`
+(`20260408000059_phase59_invite_quota.sql`). **Production has drifted from the repo**: the
+deployed routine takes two arguments. 🔴 Phase 3 must capture the live body before writing the
+drop, because this repo does not record what it is dropping.
+
+```sql
+SELECT p.oid::regprocedure::text, p.prosecdef, p.proconfig,
+       (pg_get_functiondef(p.oid) LIKE '%gen_random_bytes%')            AS calls_grb,
+       (pg_get_functiondef(p.oid) LIKE '%extensions.gen_random_bytes%') AS calls_grb_qualified
+  FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace
+ WHERE n.nspname = 'connect' AND p.proname = 'generate_invite_code_if_allowed';
+```
+
+| Field | Value |
+|---|---|
+| Signature | `connect.generate_invite_code_if_allowed(uuid, text)` |
+| `prosecdef` | `true` (SECURITY DEFINER) |
+| `proconfig` | `{search_path=""}` |
+| Body calls `gen_random_bytes` | **true** |
+| …schema-qualified | **false** |
+| `gen_random_bytes` lives in | `extensions` (only) |
+
+Those five rows together ARE the mechanism: an unqualified call, an empty `search_path`, and the
+function in a schema that search_path therefore cannot reach. The `42883` is a consequence, not
+the finding. `inviteQuota.db.test.ts` now asserts the error message names `gen_random_bytes`,
+because the SQLSTATE alone cannot tell "unreachable call" from "function does not exist".
+
+⚠ **Scope of the "never once succeeded" claim.** This measures the routine as deployed TODAY.
+Nothing here establishes that the deployed body never differed, and no such record exists. State
+it as "every call to the routine now in production raises 42883", which is measured, rather than
+"it has never once succeeded", which is not.
+
+### 13.2 Membership shape
+
+```sql
+SELECT current_level, invite_cap_override, account_standing, count(*)
+  FROM connect.connected_profiles WHERE deleted_at IS NULL GROUP BY 1,2,3;
+```
+
+| `current_level` | `invite_cap_override` | standing | members |
+|---|---|---|---|
+| 1 | `NULL` | active | **13** |
+| 4 | `-1` | active | **1** |
+
+So 13 of 14 members compute to a cap of **0** and cannot generate at all; one holds an unlimited
+override. This is why the cap ladder's real shape matters, and why the old `/generate` comment
+("Level 1 = 3") described the opposite of what almost every member meets.
+
+### 13.3 Nothing leaked from the opt-in control
+
+After the control ran roughly five times, each run minting codes inside a rolled-back
+transaction, measured on an independent connection:
+
+```sql
+SELECT count(*) AS total,
+       count(*) FILTER (WHERE created_at > now() - interval '1 hour') AS last_hour
+  FROM connect.invite_codes;
+```
+
+→ `total = 30`, `last_hour = 0`. Unchanged from the count taken before Phase 0 began.
+
+### 13.4 Backend unit suite baseline
+
+The repo memory records "9 files / 14 tests" for a worktree with no `.env` (2026-12-03). That
+record is stale and conflicts with what this branch measured; the FILE LIST is the durable claim,
+so it is written down here. Both runs are `npm run test:unit`, same worktree, `.env` present.
+
+| | Files failing | Tests failing |
+|---|---|---|
+| Base `f09931046` | 8 | 73 |
+| Branch `48afc434c` | 8 | 73 |
+
+Identical lists, verified by `diff`, not by counts:
+
+```
+scripts/local-inventory/blindness.test.ts     scripts/rulings/store.test.ts
+scripts/local-inventory/sample.test.ts        scripts/stage5/summaryWrite.test.ts
+scripts/local-inventory/store.test.ts         src/lib/localRecord/monroeCounty/ocr.test.ts
+scripts/local-inventory/trust.test.ts         src/lib/openstates/requiredRoutes.test.ts
+```
+
+None is touched by this branch. The branch adds 38 passing tests and introduces no failure.
+
+### 13.5 🔴 Carried forward to Phase 1 — the cap does not bound codes in hand
+
+Found by the Phase 0 review, confirmed against the schema. **This is pre-existing behaviour, not
+a Phase 0 regression**, and Phase 0 deliberately did not change it — but Phase 0 is what makes
+the path reachable for the first time, so Phase 1 inherits it.
+
+`ACTIVE_INVITEE_COUNT_SQL` counts rows in `connect.invite_chains` joined to **claimed** codes.
+`invite_chains` rows are written only at signup and promotion. A successful `/generate` writes
+only to `connect.invite_codes` and leaves the code **unclaimed**. Therefore:
+
+- **Minting does not move `active_count`.** The advisory lock serialises two concurrent requests
+  correctly, but both then read the same unchanged count and both pass the cap check. The plan's
+  Review Focus 2 ("expect exactly one code when the cap allows one") states an expectation the
+  design cannot meet, and no test in Phase 0 meets it. That item is **not covered**.
+- **Nothing limits unclaimed codes on this path.** `/send` refuses above 5 unclaimed
+  (`routes/invites.ts`); `/generate` has no such rule, and `/claim` never re-checks the inviter's
+  cap. The only bound is the shared 10-per-24-hour rate limit — so a member with a cap of 5 can
+  hold ten claimable codes.
+
+Exposure today is nil: 13 members have a cap of 0, and the fourteenth is unlimited, so no member
+can currently exceed a cap that binds them. **It becomes real the moment Phase 1 grants keys to
+ordinary members.** Phase 1 must decide what the cap counts — claimed invitees, or codes
+outstanding — and enforce it where the code is minted and again where it is claimed.
+
+### 13.6 Also carried forward
+
+- **One rate-limit budget covers `/send` and `/generate`** (10 per 24 h, shared instance). Ten
+  sends exhaust the generate button for the day, and the 429 line a member then reads says they
+  have "generated as many codes as you can today", which is not what happened. Pre-existing.
+- **The active-invitee rule has two live copies** — `connect.get_my_invitees` in SQL decides
+  whether the button renders; `inviteQuotaService.ts` decides whether minting is allowed. They
+  agree today by transcription only. Collapse them in Phase 1.

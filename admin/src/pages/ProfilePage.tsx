@@ -746,7 +746,7 @@ export default function ProfilePage() {
                 return (
                   <button
                     key={tab}
-                    onClick={() => setActiveTab(tab)}
+                    onClick={() => { setActiveTab(tab); setGenerateError(null); }}
                     className={`px-4 py-2.5 text-sm font-medium border-b-2 -mb-px transition-colors ${
                       isActive
                         ? profile.tier === 'inform'
@@ -1062,7 +1062,7 @@ export default function ProfilePage() {
                       </div>
                     ) : inviteesData.can_generate ? (
                       <div className="space-y-2">
-                        <input type="text" value={labelInput} onChange={(e) => setLabelInput(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && !generatingCode) handleGenerate(); }} placeholder="Who is this for? (optional)" maxLength={50} className="w-full px-3 py-2.5 text-sm border border-gray-700 rounded-xl bg-gray-800 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-ev-teal/30 focus:border-ev-teal transition-colors"/>
+                        <input type="text" value={labelInput} onChange={(e) => { setLabelInput(e.target.value); if (generateError) setGenerateError(null); }} onKeyDown={(e) => { if (e.key === 'Enter' && !generatingCode) handleGenerate(); }} placeholder="Who is this for? (optional)" maxLength={50} className="w-full px-3 py-2.5 text-sm border border-gray-700 rounded-xl bg-gray-800 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-ev-teal/30 focus:border-ev-teal transition-colors"/>
                         <button onClick={handleGenerate} disabled={generatingCode} className="w-full py-2.5 px-4 bg-ev-teal text-white rounded-xl text-sm font-semibold hover:bg-ev-teal/90 transition-colors disabled:opacity-50">{generatingCode ? 'Generating…' : 'Generate Invite Code'}</button>
                         {generateError && (
                           <p role="alert" className="text-sm text-ev-red bg-ev-red/10 border border-ev-red/30 rounded-xl px-3 py-2">{generateError}</p>

@@ -49,9 +49,18 @@ the code.
 1. **A label longer than the admin app's 50-character `maxLength`.** `invite_codes.label` is unbounded
    `text` and the route does not validate it, so any API caller can store an essay. Expect a 422, not a
    stored essay. — Task 2.
-2. **Two generate requests at once from two tabs.** Without the advisory lock both read the same
+2. ~~**Two generate requests at once from two tabs.** Without the advisory lock both read the same
    `active_count` and both pass a cap check that only one should. Expect exactly one code when the cap
-   allows one. — Task 1.
+   allows one.~~ — Task 1.
+
+   🔴 **WITHDRAWN AFTER THE PHASE 0 REVIEW. This item was wrong, and Phase 0 does not meet it.**
+   `active_count` counts *claimed* invitees via `connect.invite_chains`; minting writes an
+   *unclaimed* `invite_codes` row and does not move that number. So the advisory lock serialises
+   the two requests correctly and both still pass — the lock guards a count minting cannot change.
+   The cap never bounded codes in hand; it bounds invitees who signed up. That is pre-existing
+   behaviour, carried over deliberately, and it has no exposure today because 13 of 14 members have
+   a cap of 0 and the fourteenth is unlimited. **It becomes real in Phase 1**, which must decide
+   what the cap counts and enforce it at mint and at claim. See the design doc §13.5.
 3. **A generated code colliding with an existing code.** Expect a retry and a 201, never a 500. — Task 1.
 4. **`invite_cap_override = -1` read as a numeric cap of −1.** Expect unlimited, not "refuse everything":
    this is the operator's own account, so getting it wrong looks like the bug being fixed. — Task 1.

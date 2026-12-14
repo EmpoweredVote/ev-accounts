@@ -11,11 +11,21 @@
  * HOW IT IS SAFE TO POINT AT PROD. This follows compassRecalibration.db.test.ts, the house
  * pattern for a test that must touch real SQL:
  *
- *   - Opt-in only. It runs when INVITE_DB_TEST_URL is set, never on DATABASE_URL, so neither
- *     CI nor a developer's `npm test` reaches a database by accident.
+ *   - Opt-in only. It runs when INVITE_DB_TEST_URL is set, and nothing else sets it.
+ *     ⚠ BE PRECISE ABOUT THIS GUARD: it is "a variable someone set on purpose", NOT "a
+ *     different database". The documented invocation is literally
+ *     INVITE_DB_TEST_URL="$DATABASE_URL". Export that variable in a shell profile and every
+ *     `npm test` from then on writes-and-rolls-back against whatever DATABASE_URL points to.
+ *     Set it per command, never persistently.
  *   - Every case runs inside ONE outer transaction that always ends in ROLLBACK.
  *   - It CREATES NO USER AND NO PROFILE. It reads existing members as fixtures and writes
  *     only to connect.invite_codes, the table the feature owns.
+ *   - ⚠ IT IS INVISIBLE, NOT UNNOTICEABLE. Nothing it writes is ever visible to another
+ *     connection, which is not the same claim as "no other connection notices". While it
+ *     runs (~2 s) it holds pg_advisory_xact_lock and a FOR UPDATE row lock on a LIVE
+ *     member's profile — the one with the unlimited override. A real Generate from that
+ *     member, or an XP write to that row, blocks until this finishes. Do not run it in a
+ *     loop, and do not run it during a release.
  *
  * 🔴 WHY IT DOES NOT BUILD ITS OWN FIXTURE. connect.connected_profiles.user_id is a foreign
  * key to public.users(id), whose own id is a foreign key to auth.users(id) (measured on prod
@@ -46,7 +56,23 @@ const DB_URL = process.env.INVITE_DB_TEST_URL;
 interface SandboxClient {
   query: (sql: string, params?: unknown[]) => Promise<{ rows: Record<string, unknown>[] }>;
   release: () => void;
+  /** Open savepoint depth. 0 between cases; anything else means a BEGIN went unmatched. */
+  depth: () => number;
 }
+
+/**
+ * Transaction-control verbs the wrapper must intercept, matched with optional trailing
+ * noise (`COMMIT;`, `COMMIT WORK`, `ROLLBACK ;`).
+ *
+ * 🔴 AN EXACT STRING MATCH WOULD BE A HOLE. Anything not recognised here goes straight to
+ * the real connection, so a future `COMMIT;` — one character different — would commit the
+ * OUTER transaction and write a live invite code into production. Matching the verb rather
+ * than the exact string closes that, and afterAll asserts the depth returned to 0.
+ */
+const BEGIN_RE = /^BEGIN\b/;
+const COMMIT_RE = /^COMMIT\b/;
+// ROLLBACK TO [SAVEPOINT] x is a savepoint rewind, NOT a transaction end: it must pass through.
+const ROLLBACK_RE = /^ROLLBACK\b(?!\s+TO\b)/;
 
 const holder = vi.hoisted(() => ({ client: null as null | SandboxClient }));
 
@@ -59,6 +85,19 @@ vi.mock('./db.js', () => ({
     connect: async () => holder.client!,
   },
 }));
+
+/**
+ * A queue of codes the minter must hand out next, so a case can force a collision on
+ * purpose. Empty queue = the real crypto minter, which is what every other case uses.
+ */
+const mintQueue = vi.hoisted(() => ({ codes: [] as string[] }));
+vi.mock('./inviteService.js', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('./inviteService.js')>();
+  return {
+    ...actual,
+    generateInviteCode: () => mintQueue.codes.shift() ?? actual.generateInviteCode(),
+  };
+});
 
 /**
  * 🔴 IMPORTED INSIDE beforeAll, NOT AT MODULE LEVEL. inviteQuotaService pulls in
@@ -85,16 +124,16 @@ function sandboxed(real: pg.Client): SandboxClient {
   return {
     query: (sql: string, params?: unknown[]) => {
       const verb = typeof sql === 'string' ? sql.trim().toUpperCase() : '';
-      if (verb === 'BEGIN') {
+      if (BEGIN_RE.test(verb)) {
         depth += 1;
         return real.query(`SAVEPOINT sandbox_${depth}`) as never;
       }
-      if (verb === 'COMMIT') {
+      if (COMMIT_RE.test(verb)) {
         const at = depth;
         depth -= 1;
         return real.query(`RELEASE SAVEPOINT sandbox_${at}`) as never;
       }
-      if (verb === 'ROLLBACK') {
+      if (ROLLBACK_RE.test(verb)) {
         const at = depth;
         depth -= 1;
         return real.query(`ROLLBACK TO SAVEPOINT sandbox_${at}`) as never;
@@ -104,6 +143,7 @@ function sandboxed(real: pg.Client): SandboxClient {
     // The service releases the client in its finally block. Releasing the real one would
     // end the outer transaction, so this is deliberately inert.
     release: () => {},
+    depth: () => depth,
   };
 }
 
@@ -150,6 +190,11 @@ maybe('invite minting against a real database', () => {
     // Unconditional: nothing this file wrote may survive.
     await real.query('ROLLBACK');
     await real.end();
+
+    // A non-zero depth means a BEGIN the wrapper opened was never matched by a COMMIT or
+    // ROLLBACK it recognised — the shape a leak would take if an unrecognised verb ever
+    // reached the real connection. Asserted after the rollback so it cannot mask one.
+    expect(holder.client!.depth()).toBe(0);
   });
 
   it('mints a real code against a real database', async () => {
@@ -198,6 +243,33 @@ maybe('invite minting against a real database', () => {
     expect(result.code).toBeNull();
   });
 
+  it('retries past a code collision and still mints', async () => {
+    // 🔴 THIS CASE EXISTS BECAUSE THE MOCKED TEST FOR IT WAS LYING. A unique violation
+    // inside a transaction puts the whole transaction into the aborted state: every later
+    // statement raises 25P02 until a ROLLBACK or ROLLBACK TO SAVEPOINT. A stubbed client
+    // happily answers the second INSERT, so the mocked retry test passed against a retry
+    // that cannot execute. Only a real connection has the aborted state to get stuck in.
+    const userId = await pickMember(real, 'cp.invite_cap_override = -1', 'an unlimited override');
+
+    // Park a code in the table, then force the minter to hand out exactly that code first.
+    const taken = 'ZZZZ-9999';
+    await real.query(
+      `INSERT INTO connect.invite_codes (code, created_by, expires_at)
+       VALUES ($1, $2, now() + interval '30 days')`,
+      [taken, userId],
+    );
+    mintQueue.codes = [taken];
+
+    const result = await generateInviteCodeIfAllowed(userId, null);
+
+    expect(result.error).toBeNull();
+    expect(result.ok).toBe(true);
+    expect(result.code).toMatch(CODE_FORMAT);
+    expect(result.code).not.toBe(taken);
+    expect(mintQueue.codes).toHaveLength(0); // the forced collision really was consumed
+    minted.push(result.code!);
+  });
+
   it('refuses a user with no connected profile', async () => {
     const { rows } = await real.query('SELECT gen_random_uuid() AS id');
 
@@ -219,19 +291,30 @@ maybe('invite minting against a real database', () => {
     const userId = await pickMember(real, 'cp.invite_cap_override = -1', 'an unlimited override');
 
     await real.query('SAVEPOINT probe_old_path');
-    let raised: { code?: string } | null = null;
+    let raised: { code?: string; message?: string } | null = null;
     try {
       await real.query('SELECT * FROM connect.generate_invite_code_if_allowed($1, $2)', [
         userId,
         'probe',
       ]);
     } catch (err) {
-      raised = err as { code?: string };
+      raised = err as { code?: string; message?: string };
     }
     await real.query('ROLLBACK TO SAVEPOINT probe_old_path');
 
     expect(raised).not.toBeNull();
     expect(raised!.code).toBe('42883');
+
+    // 🔴 THE SQLSTATE ALONE IS NOT THE MECHANISM. 42883 is undefined_function, which a
+    // routine that does not exist AT ALL raises just as readily as one whose body reaches
+    // an unreachable gen_random_bytes. Pinning only the code would let "Phase 3 already
+    // dropped it" and "the bug is still here" look identical. The message names the call.
+    //
+    // Measured on prod 2026-12-14 from the DEPLOYED definition, not inferred: the function
+    // is connect.generate_invite_code_if_allowed(uuid, text), prosecdef = true,
+    // proconfig = {search_path=""}, its body calls gen_random_bytes UNQUALIFIED, and
+    // gen_random_bytes exists only in the `extensions` schema.
+    expect(raised!.message).toMatch(/gen_random_bytes/);
   });
 
   it('left nothing behind in production', async () => {

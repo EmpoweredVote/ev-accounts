@@ -78,11 +78,23 @@ interface InviteOverride {
  * The invitees that consume a slot, copied VERBATIM from the body of
  * connect.generate_invite_code_if_allowed.
  *
- * 🔴 DO NOT "CORRECT" THIS PREDICATE IN PHASE 0. The `slot_locked_until < now()` reads
- * backwards — an EXPIRED lock is what un-consumes the slot, so the NOT(...) keeps a slot
- * consumed while the lock is still in the future, which is the intent. It is carried across
- * unchanged on purpose: Phase 0 fixes a crash, and altering quota behaviour inside a crash
- * fix would make the two indistinguishable in the data afterwards. Phase 1 re-opens it.
+ * 🔴 DO NOT "CORRECT" THIS PREDICATE. It looks inverted at a glance and it is not. The
+ * migration states the intent eight lines above the SQL this was copied from
+ * (20260408000059_phase59_invite_quota.sql): a slot is freed only for an invitee whose lock
+ * has EXPIRED **and** who has returned to active standing — "an expired-lock + suspended
+ * invitee still holds the slot". So `slot_locked_until < now()` means the lock has run out,
+ * and the NOT(...) around it with `account_standing = 'active'` frees the slot exactly then.
+ * Both writers agree: sanctionInvitee sets a lock in the FUTURE, clearSlotLock nulls it.
+ *
+ * An earlier version of this comment called the line backwards. That was a misreading, and
+ * leaving it in place would have invited the very "fix" this paragraph warns against.
+ *
+ * ⚠ THIS RULE NOW LIVES IN TWO PLACES. connect.get_my_invitees computes active_count and
+ * cap in SQL, and that is what decides whether the button renders at all
+ * (admin ProfilePage, `inviteesData.can_generate`); this copy decides whether minting is
+ * allowed. They agree today by transcription. If one moves without the other, the screen
+ * and the service disagree — the button appears and refuses, or hides when minting would
+ * work. Phase 1 collapses them into one source.
  */
 const ACTIVE_INVITEE_COUNT_SQL = `
   SELECT COUNT(*)::INT AS active_count
@@ -158,15 +170,26 @@ export async function generateInviteCodeIfAllowed(userId: string, label: string 
     let code: string | null = null;
     for (let attempt = 0; attempt < MAX_CODE_ATTEMPTS; attempt += 1) {
       const candidate = generateInviteCode();
+
+      // 🔴🔴 THE SAVEPOINT IS WHAT MAKES THE RETRY A RETRY. A unique violation inside a
+      // transaction puts the WHOLE transaction into the aborted state: every later statement
+      // raises 25P02 ("current transaction is aborted") until a ROLLBACK or a ROLLBACK TO
+      // SAVEPOINT. Without this, attempt 2's INSERT could never run — it raised 25P02, which
+      // is not 23505, so it was rethrown as a 500. The loop looked like a retry and was not.
+      // Measured against a real database 2026-12-14; the mocked test could not see it,
+      // because a stub has no transaction state to get stuck in.
+      await client.query('SAVEPOINT mint_attempt');
       try {
         await client.query(
           `INSERT INTO connect.invite_codes (code, created_by, expires_at, label)
            VALUES ($1, $2, now() + interval '30 days', $3)`,
           [candidate, userId, cleanLabel],
         );
+        await client.query('RELEASE SAVEPOINT mint_attempt');
         code = candidate;
         break;
       } catch (err) {
+        await client.query('ROLLBACK TO SAVEPOINT mint_attempt');
         // 23505 = unique_violation. Anything else is a real failure and must not be retried.
         if ((err as { code?: string }).code !== '23505') throw err;
       }

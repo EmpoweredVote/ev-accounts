@@ -156,19 +156,30 @@ describe('generateInviteCodeIfAllowed', () => {
   it('retries on a 23505 unique violation and returns the second code', async () => {
     h.mintedCodes = ['AAAA-2222', 'BBBB-3333'];
     let attempts = 0;
-    use(makeClient({
+    const client = makeClient({
       profile: { current_level: 6, invite_cap_override: null },
       activeCount: 0,
       insert: () => {
         attempts += 1;
         if (attempts === 1) throw Object.assign(new Error('duplicate key'), { code: '23505' });
       },
-    }));
+    });
+    use(client);
 
     const result = await generateInviteCodeIfAllowed('user-1', null);
 
     expect(result.code).toBe('BBBB-3333');
     expect(attempts).toBe(2);
+
+    // 🔴 THE ASSERTIONS ABOVE PASSED AGAINST A RETRY THAT COULD NOT RUN. A stub has no
+    // transaction state, so it answers the second INSERT happily; a real Postgres puts the
+    // transaction into the aborted state on the first 23505 and raises 25P02 for everything
+    // after it. The savepoint is what makes the retry real, so the stub has to check that
+    // the savepoint is there — the outcome alone cannot tell the two implementations apart.
+    // The live proof is inviteQuota.db.test.ts, 'retries past a code collision'.
+    expect(client.sqls.filter((s) => /^\s*SAVEPOINT mint_attempt/i.test(s))).toHaveLength(2);
+    expect(client.sqls.some((s) => /ROLLBACK TO SAVEPOINT mint_attempt/i.test(s))).toBe(true);
+    expect(client.sqls.some((s) => /RELEASE SAVEPOINT mint_attempt/i.test(s))).toBe(true);
   });
 
   it('throws after 3 collisions rather than returning ok with no code', async () => {

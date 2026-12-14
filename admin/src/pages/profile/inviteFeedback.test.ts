@@ -39,12 +39,31 @@ describe('inviteFeedbackMessage', () => {
     expect(unverified).toMatch(/verif/i);
   });
 
-  it('maps VALIDATION_ERROR to the server message about the name', () => {
+  // ⚠ THIS TEST'S NAME USED TO OVERSTATE WHAT IT PROVED. VALIDATION_ERROR was not in the
+  // code map at all; the case passed through the generic message fallback. That worked only
+  // because the route happens to attach a human sentence, and it was one route change away
+  // from showing "Your invite code could not be created." for a name that is too long.
+  // The three cases below pin the behaviour the name claims.
+  it('prefers the server sentence for VALIDATION_ERROR, which names the actual problem', () => {
     const msg = inviteFeedbackMessage(
       apiError('That name is too long — 50 characters at most', { code: 'VALIDATION_ERROR', status: 422 }),
     );
 
     expect(msg).toMatch(/too long/i);
+  });
+
+  it('still says something specific for VALIDATION_ERROR with no server sentence', () => {
+    const msg = inviteFeedbackMessage(apiError('', { code: 'VALIDATION_ERROR', status: 422 }));
+
+    expect(msg).toMatch(/name/i);
+    expect(msg).not.toMatch(/could not be created/i); // not the catch-all line
+  });
+
+  it('does not show apiFetch\'s status-code fallback for VALIDATION_ERROR', () => {
+    const msg = inviteFeedbackMessage(apiError('API error: 422', { code: 'VALIDATION_ERROR', status: 422 }));
+
+    expect(msg).not.toMatch(/API error/i);
+    expect(msg).toMatch(/name/i);
   });
 
   it('maps NOT_CONNECTED to its own line', () => {
