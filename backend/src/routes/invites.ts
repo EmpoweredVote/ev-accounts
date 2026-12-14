@@ -238,9 +238,19 @@ router.get(
 /**
  * Connected user generates an invite code against their level-based quota.
  *
- * Unlike /send (which checks unclaimed pending codes), /generate uses the
- * connect.generate_invite_code_if_allowed RPC which enforces the active-invitee
- * cap (Level 1 = 3, Level 2 = 5, etc.) and respects invite_cap_override.
+ * Unlike /send (which checks unclaimed pending codes), /generate enforces the
+ * active-invitee cap and respects invite_cap_override.
+ *
+ * 🔴 THIS NO LONGER CALLS connect.generate_invite_code_if_allowed. That routine is
+ * declared `SET search_path TO ''` and reaches for gen_random_bytes, which lives only in
+ * the `extensions` schema, so every call it ever received raised 42883 and this endpoint
+ * has never once succeeded. Minting moved into generateInviteCodeIfAllowed (lib/
+ * inviteQuotaService.ts); the SQL routine is dropped in Phase 3.
+ *
+ * The cap ladder is level <= 1 -> 0, <= 5 -> 3, <= 10 -> 5, <= 20 -> 10, else 15. An
+ * earlier version of this comment said "Level 1 = 3, Level 2 = 5", which was wrong in the
+ * way that matters: a level 1 member has a cap of ZERO and cannot generate at all. Phase 1
+ * replaces the ladder with the settings table.
  *
  * Returns 409 with code=CAP_REACHED when the user is at their cap.
  */
