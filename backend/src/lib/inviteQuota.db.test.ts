@@ -60,7 +60,18 @@ vi.mock('./db.js', () => ({
   },
 }));
 
-const { generateInviteCodeIfAllowed } = await import('./inviteQuotaService.js');
+/**
+ * 🔴 IMPORTED INSIDE beforeAll, NOT AT MODULE LEVEL. inviteQuotaService pulls in
+ * accountEmail -> env.ts, which calls process.exit(1) when the environment is incomplete.
+ * At module level that kills the file before describe.skip can spare it, so an opt-in test
+ * would fail the default `npm run test:unit` on every machine without a full environment —
+ * measured 2026-12-14, it did exactly that. A skipped describe never runs its hooks, so
+ * loading the service here keeps the opt-in honest.
+ */
+let generateInviteCodeIfAllowed: (
+  userId: string,
+  label?: string | null,
+) => Promise<{ ok: boolean; code: string | null; error: string | null; cap: number }>;
 
 /** The minted-code shape: Crockford-style, no look-alike characters. */
 const CODE_FORMAT = /^[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/;
@@ -127,6 +138,8 @@ maybe('invite minting against a real database', () => {
   const minted: string[] = [];
 
   beforeAll(async () => {
+    ({ generateInviteCodeIfAllowed } = await import('./inviteQuotaService.js'));
+
     real = new pg.Client({ connectionString: DB_URL });
     await real.connect();
     await real.query('BEGIN');
