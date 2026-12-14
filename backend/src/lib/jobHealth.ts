@@ -73,7 +73,7 @@ const DAYS = 24 * HOURS;
  * Deliberately NOT here — Render's own failure email is its only watcher:
  *  - ev-jobs-trivia-election-detection: writes nothing on a day with zero races.
  */
-const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; suspendedSince?: Date; proofLiveSince?: Date }> = [
+export const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; suspendedSince?: Date; proofLiveSince?: Date }> = [
   {
     job: 'ev-jobs-fec-burst',
     maxAgeMinutes: 48 * HOURS,
@@ -143,6 +143,23 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; su
     sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'member-ids'`,
   },
   {
+    // Hourly at :40 (created 2026-11-25). The store it writes changes only when a boundary or the resolver moves, so
+    // each cron run logs a row instead (geoOverlapWarm.ts runGeoOverlapWarmJob). 3 hours is two missed runs.
+    job: 'ev-jobs-geo-overlap-warm',
+    maxAgeMinutes: 3 * HOURS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'geo-overlap-warm'`,
+  },
+  {
+    // Monthly, 1st at 14:00 UTC (decision 0043); logs a row after the email is sent (reachReportJob.ts). 40 days is
+    // one missed run plus slack. proofLiveSince: the first run is 2027-01-01, so until 40 days after this mark a
+    // missing row is not news. 🔴 Auto-deploy is OFF on this cron: it writes no row until someone deploys it by hand.
+    // Remove the mark once a row exists.
+    job: 'ev-jobs-reach-report',
+    maxAgeMinutes: 40 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'reach-report'`,
+    proofLiveSince: new Date('2026-12-14T00:00:00Z'),
+  },
+  {
     job: 'ev-jobs-la-county-netfile',
     maxAgeMinutes: 40 * DAYS,
     sql: `SELECT max(completed_at) AS newest FROM transparent_motivations.ingestion_runs
@@ -160,7 +177,7 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; su
  * What the newest logged run of a job read, against the range a healthy run reads (rule (f)). Reads one row per job
  * through the (job, finished_at) index of ops.job_run_log.
  */
-const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: number; sql: string }> = [
+export const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: number; sql: string }> = [
   {
     // 27 current federal leadership rows on 2026-11-29 (CA_0444). Far fewer means a broken read of our table; far more
     // means rows were added without old ones being ended.
@@ -182,6 +199,26 @@ const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: n
     max: 5,
     sql: `SELECT finished_at, (metrics->>'local_rows')::int AS value FROM ops.job_run_log
           WHERE job = 'leadership-drift' AND metrics ? 'local_rows' ORDER BY finished_at DESC LIMIT 1`,
+  },
+  {
+    // The 53 G4000 rows (the states and territories, plus `US`) the warm lists. Exactly 53 since 2026-11-24; fewer means a broken
+    // listing or a run that found no version (it logs 0). If a G4000 row is ever added or removed on purpose, change
+    // this range with it.
+    job: 'ev-jobs-geo-overlap-warm',
+    metric: 'state seeds',
+    min: 53,
+    max: 53,
+    sql: `SELECT finished_at, (metrics->>'seeds')::int AS value FROM ops.job_run_log
+          WHERE job = 'geo-overlap-warm' ORDER BY finished_at DESC LIMIT 1`,
+  },
+  {
+    // A seed whose compute threw is skipped and stays cold until a run computes it (geoOverlapWarm.ts).
+    job: 'ev-jobs-geo-overlap-warm',
+    metric: 'failed seeds',
+    min: 0,
+    max: 0,
+    sql: `SELECT finished_at, (metrics->>'failed')::int AS value FROM ops.job_run_log
+          WHERE job = 'geo-overlap-warm' ORDER BY finished_at DESC LIMIT 1`,
   },
 ];
 
