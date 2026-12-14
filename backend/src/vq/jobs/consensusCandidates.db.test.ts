@@ -27,7 +27,7 @@ const TAMPER = process.env.VQ_DB_TEST_TAMPER ?? '';
 
 const backendDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 
-/** The migration file: numbered in migrations/ once its slot is taken, CA_PENDING_ before that. */
+/** The migration file (CA_0742; the pattern also accepts the CA_PENDING_ name it had before its slot). */
 function migrationSql(): string {
   const migDir = path.join(backendDir, 'migrations');
   const numbered = readdirSync(migDir).filter((f) => /^CA_\d+_vq_consensus_candidate_quests\.sql$/.test(f));

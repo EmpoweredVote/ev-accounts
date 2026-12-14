@@ -1,5 +1,5 @@
--- CA_PENDING_vq_consensus_candidate_quests.sql
--- Author: Chris Andrews (CA_ namespace). Slot not yet reserved: rename into migrations/ once the allocator gives one.
+-- CA_0742_vq_consensus_candidate_quests.sql
+-- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-14 (#1614).
 --
 -- =============================================================================
 -- validation_quests.consensus_candidate_quests(p_min_submissions): the quests a consensus pass can change
