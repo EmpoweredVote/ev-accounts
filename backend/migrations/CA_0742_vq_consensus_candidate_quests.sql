@@ -1,5 +1,7 @@
 -- CA_0742_vq_consensus_candidate_quests.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-14 (#1614).
+-- APPLIED to prod 2026-12-14 (apply-migration-file.mjs, after Chris's yes: db:apply-public's text check refused the word
+-- EXECUTE from the GRANT). Post-verify passed: agrees with the independent query on the live rows. anon call: HTTP 401.
 --
 -- =============================================================================
 -- validation_quests.consensus_candidate_quests(p_min_submissions): the quests a consensus pass can change
