@@ -718,7 +718,8 @@ router.post(
     }
 
     // Record logout time so requireAuth can reject this token immediately,
-    // even before its cryptographic expiry (~1h window closed).
+    // even before its cryptographic expiry (that window is 300 s on WorkOS, 86,400 s on
+    // Supabase — measured 2026-12-13, docs/security/access-token-lifetimes.md).
     await recordLogout(userId, tokenExp);
 
     res.status(200).json({ message: 'Logged out successfully' });
