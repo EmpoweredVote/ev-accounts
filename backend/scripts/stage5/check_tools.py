@@ -1872,6 +1872,78 @@ def cited_law_needs_dates_from_dataset(t):
     cl = cited_law_module()
     assert cl.bill_date('FL-H-6009-2020', ds, None) == '2019-08-16' and cl.bill_date('FL-H-6009-2019', ds, None) == '2018-11-01'
     assert cl.bill_date('FL-H-6009-2021', ds, None) is None
+    src = [l for l in p.stderr.splitlines() if l.startswith('DATE ')]
+    assert sorted(src) == ['DATE FL-H-6009-2020 2019-08-16 texts', 'DATE FL-H-77-2020 2020-01-14 --dates'], ('the source of each date is said', src)
+
+
+CL_FILL = ('A county or municipality may adopt an ordinance that regulates the sale of firearms within its limits '
+           'provided that the ordinance is consistent with the constitution of this state and is posted at every '
+           'entrance of a building it covers and any such ordinance must be filed with the Department of State within '
+           'thirty days of adoption and is void if it is not so filed and the department shall keep a list of them')
+
+
+@check
+def cited_law_needs_bounds_a_which_clause(t):
+    """Fix round 1, I1: a ", which ...," clause before the removal verb counts with the citation only when it is short
+    (it describes the section, MS-HB-912-2023 at about 205 characters). A 400-character "which" clause is new words:
+    the section is a MISS, not a need."""
+    assert len(CL_FILL) >= 400, len(CL_FILL)
+    rows, p = cited_needs(t, 'fl', {'FL-H-11-2020': 'Section 790.33, Florida Statutes, which provides that ' + CL_FILL + ', is repealed.'}, '--audit')
+    assert rows == [], rows
+    assert [l.split(' ')[0] for l in p.stdout.splitlines() if l.startswith(('HIT ', 'MISS '))] == ['MISS'], p.stdout
+
+
+@check
+def cited_law_needs_ties_each_citation_to_its_verb(t):
+    """Fix round 1, I2: a citation is a need only when the verb that governs it removes it. In "790.33 is repealed, and
+    790.335 is amended to read: ..." only 790.33 is a need; a section deleted in part and amended in part keeps its
+    deletion (TN-SB-827-2023)."""
+    rows, p = cited_needs(t, 'fl', {'FL-H-12-2020': 'Section 790.33, Florida Statutes, is repealed, and section 790.335, Florida Statutes, is amended '
+                                                    'to read: 790.335 Prohibition. A person may not keep a list of gun owners.'})
+    assert [(r['citation_key'], r['kind']) for r in rows] == [('fl:790.33', 'repeal')], rows
+    rows, p = cited_needs(f'{t}/tn', 'tn', {'TN-SB-12-2023': 'SECTION 5 (TCA 39-17-1350): Tennessee Code Annotated Section 39-17-1350, is amended by '
+                                                             'deleting subsection (c) in its entirety, and is further amended in subsections (a) and (g), '
+                                                             'by deleting "subsection (c), federal law," and substituting instead "federal law".'})
+    assert [(r['citation_key'], r['unit'], r['kind']) for r in rows] == [('tn:39-17-1350', 'subsection (c)', 'delete-entire')], rows
+
+
+@check
+def cited_law_needs_prints_a_session_law_beside_a_section(t):
+    """Fix round 1, S1 (never dropped): a session law repealed beside a parsed section ("chapter 2011-109, Laws of
+    Florida") prints the section UNPARSED as well as giving the section's need."""
+    text = 'Section 790.33, Florida Statutes, and chapter 2011-109, Laws of Florida, are repealed.'
+    rows, p = cited_needs(t, 'fl', {'FL-H-13-2020': text})
+    assert [r['citation_key'] for r in rows] == ['fl:790.33'], rows
+    assert [l for l in p.stderr.splitlines() if l.startswith('UNPARSED ')] == [f'UNPARSED FL-H-13-2020 {text}'], p.stderr
+
+
+@check
+def cited_law_needs_prints_a_long_unparsed_removal(t):
+    """Fix round 1, S2 (never dropped): a removal section of 400 characters or more whose citation no grammar parses is
+    printed `UNPARSED-LONG <bill> <first 200 characters>`, not passed over in silence."""
+    text = 'Chapter 70-3 of the Code is repealed. ' + CL_FILL
+    rows, p = cited_needs(t, 'zz', {'ZZ-HB-3-2025': text})
+    assert rows == [], rows
+    err = p.stderr.splitlines()
+    assert [l for l in err if l.startswith('UNPARSED-LONG ')] == [f'UNPARSED-LONG ZZ-HB-3-2025 {text[:200]}'], p.stderr
+    assert not [l for l in err if l.startswith('UNPARSED ')], p.stderr
+
+
+@check
+def cited_law_needs_dates_from_history_for_one_text(t):
+    """Controller ruling R6: a dataset bill with exactly one text and no text date (our Open States conversions) is
+    dated by the earliest history[].date (the introduced date of an as-filed text), said as `history-first-action`.
+    Two or more texts with no text date stay NO DATE: which text the readers got is not known."""
+    ds = f'{t}/ds'; os.makedirs(f'{ds}/FL-900001/FL/2020-Regular/bill')
+    for num, texts in (('H100', [{'date': '', 'type': 'Introduced'}]), ('H200', [{'date': '', 'type': 'Introduced'}, {'date': '', 'type': 'Enrolled'}])):
+        json.dump({'bill': {'bill_number': num, 'session': {'year_start': 2020, 'year_end': 2020, 'special': 0}, 'texts': texts,
+                            'history': [{'date': '2020-01-14', 'action': 'Referred'}, {'date': '2020-01-10', 'action': 'Introduced'}, {'date': 'Jan 9', 'action': 'x'}]}},
+                  open(f'{ds}/FL-900001/FL/2020-Regular/bill/{num}.json', 'w'))
+    rows, p = cited_needs(t, 'fl', {'FL-H-100-2020': 'Section 790.33, Florida Statutes, is repealed.',
+                                    'FL-H-200-2020': 'Section 790.33, Florida Statutes, is repealed.'}, '--ds', ds)
+    assert sorted((r['bill'], r['bill_date']) for r in rows) == [('FL-H-100-2020', '2020-01-10'), ('FL-H-200-2020', '')], rows
+    err = p.stderr.splitlines()
+    assert 'DATE FL-H-100-2020 2020-01-10 history-first-action' in err and 'NO DATE FL-H-200-2020' in err, err
 
 
 @check

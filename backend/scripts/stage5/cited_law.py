@@ -15,15 +15,22 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
                        sunset of the bill's own words ("This section ... is repealed on January 1, 2030") is the
                        bill's text, not a cited unit: it is stripped before the test.
              no words  every stretch of the section's text outside its citations (before the first, between two,
-                       after the last) is under MAX_GAP (200) characters; a ", which ...," clause right before the
-                       removal verb only describes the section, and counts with the citation. A label the stored text gives the section
-                       ("Section 1 (s. 870.044, F.S.): ...") is not counted; its citations are used only when the
-                       section's own text cites nothing ("Sec. 1 (25 MRSA §2003-A): repealed.").
+                       after the last) is under MAX_GAP (200) characters; a ", which ...," clause of at most
+                       WHICH_MAX (300) characters right before the removal verb only describes the section, and counts
+                       with the citation. A label the stored text gives the section ("Section 1 (s. 870.044, F.S.):
+                       ...") is not counted; its citations are used only when the section's own text cites nothing
+                       ("Sec. 1 (25 MRSA §2003-A): repealed.").
+             its verb  each citation is a need only when the verb that governs it (the first after it, else the last
+                       before it, as in "is repealed: 237.115") removes it. In "790.33 is repealed, and 790.335 is
+                       amended to read: ..." 790.335 is changed, not removed (AMEND: amended, to read:, created,
+                       reenacted, added, enacted). Its kind is the governing verb's: delete-entire or repeal.
            Citations are read by a small grammar per state (GRAMMAR: fl tn me oh mn or ky ut sc wa ca us, and nv ms
            nd). A removal section no grammar parses (no grammar for the state, a chapter, a session law), under
-           MAX_UNPARSED (400) characters, is printed `UNPARSED <bill> <section text>` on stderr, never dropped; a session
-           law named next to a parsed citation ("ORS 166.435 and section 1, chapter 50, Oregon Laws 2015") prints the
-           section as UNPARSED too, besides the need.
+           MAX_UNPARSED (400) characters, is printed `UNPARSED <bill> <section text>` on stderr, never dropped; a longer
+           one `UNPARSED-LONG <bill> <first 200 characters>`. A removal section whose citations are all governed by
+           an amending verb is UNPARSED too. A session law named next to a parsed citation ("ORS 166.435 and section
+           1, chapter 50, Oregon Laws 2015", "chapter 2011-109, Laws of Florida") prints the section as UNPARSED too,
+           besides the need.
            Writes --out, a TSV with the header `bill scope citation_key citation unit kind bill_date`:
              citation_key  `<state>:<section>` (fl:790.33, tn:39-17-1313, me:25-2003-A, ca:penal-12021.5, us:18-922) or
                            `<state>:act-<n>-<year>`: the same section in any form is one key, so it is looked up once.
@@ -31,10 +38,14 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
              unit          section, subsection (h), subdivision (a)(4), subdivisions 1a, 1b, and 16, act: what the bill
                            removes, for the label.
              kind          repeal | delete-entire | act-repeal.
-             bill_date     the earliest texts[].date of the bill's LegiScan dataset file (<ds>/<XX>-<sid>/<XX>/*/bill/
-                           <number>.json; a dataset bill is our id as bill_skeletons.py builds it: <XX>-<type>-<n>-
-                           <session year_start>, plus -S<special>), else the --dates TSV (`bill  date  source`), else
-                           empty with `NO DATE <bill>` on stderr. Never from provenance prose. Step 3 refuses an empty one.
+             bill_date     the earliest texts[].date of the bill's dataset file, LegiScan or our Open States conversion
+                           (<ds>/<XX>-<sid>/<XX>/*/bill/<number>.json; a dataset bill is our id as bill_skeletons.py
+                           builds it: <XX>-<type>-<n>-<session year_start>, plus -S<special>); when that file has exactly
+                           one text and no text date, its earliest history[].date (the introduced date of an as-filed
+                           text; controller ruling R6, 2026-12-15); else the --dates TSV (`bill  date  source`); else
+                           empty with `NO DATE <bill>` on stderr. Each date found is printed `DATE <bill> <date> <source>`
+                           (texts | history-first-action | --dates). Never from provenance prose. Step 3 refuses an
+                           empty one.
            scope is state:<xx> (federal for us), xx from --state or the table's name. --audit prints every section
            scanned on stdout as `HIT|MISS <bill> <first 120 characters>`. A chosen bill with no instrument file is
            printed `NO INSTRUMENT <bill>`. Exit 0; 2 on a usage error.
@@ -51,19 +62,24 @@ COLS = ['bill', 'scope', 'citation_key', 'citation', 'unit', 'kind', 'bill_date'
 MAX_GAP = 200        # characters of text outside the citations: at or above this a section carries new words (spec step 1)
 MAX_UNPARSED = 400   # a removal section longer than this with no citation parsed is new words, not an UNPARSED citation
 AUDIT_CHARS = 120
+LONG_CHARS = 200     # characters of an UNPARSED-LONG section printed
 
 SPLIT = re.compile(r'(?:^|\n|(?<=\.)\s+)(?=(?:SECTION|Section|Sec\.|SEC\.)\s*\d)')
-HEAD = re.compile(r'(?:SECTION|Section|Sec\.|SEC\.)\s*\d+[A-Za-z]?\.?')
+HEAD = re.compile(r'(?:SECTION|Section|Sec\.|SEC\.)\s*\d+[A-Za-z]?(?![.-]?\d)\.?')   # a bill section number, not a cited 790.33 or 39-17-1313
 UNITS = r'(?:section|subsection|subdivision|subparagraph|paragraph|item|chapter|part|article)'
 DELETE = re.compile(rf'amended by deleting (?:the |said )?\s*{UNITS}s?\b[^.]*entirety|deleted in (?:its|their) entirety', re.I)
 REMOVE = re.compile(rf'(?:is|are)\s+(?:hereby\s+)?repealed|:\s*repealed\b|{DELETE.pattern}', re.I)
 DELETING = re.compile(rf'deleting (?:the |said )?({UNITS})s?\b\s*((?:\(\w{{1,5}}\))+)?', re.I)
 # a sunset of the bill's own words: "This chapter shall remain in effect only until January 1, 2030, and as of that date is repealed."
 SELF = re.compile(rf'\b[Tt]his {UNITS}\b(?:\s*\([\w()]+\))?(?:[^.]|\.(?=\d))*?\b(?:is|are)\s+(?:hereby\s+)?repealed(?:[^.]|\.(?=\d))*\.?')
-SESSION_LAW = re.compile(r'Oregon Laws \d{4}|Session Laws|Public Acts of \d{4}|Laws of \d{4}|Statutes of \d{4}|\b\d{4} c \d+ s \d+|\bP\.?L\.? \d{4}', re.I)
+SESSION_LAW = re.compile(r'Oregon Laws \d{4}|Session Laws|Public Acts of \d{4}|Laws of \d{4}|Laws of [A-Z][a-z]+|Statutes of \d{4}|\b\d{4} c \d+ s \d+|\bP\.?L\.? \d{4}', re.I)
 # a clause that only describes the cited section before its removal verb ("Section 97-37-31, ..., which creates the
 # misdemeanor offense of ..., is repealed."): counted with the citation, not as new words (MS-HB-912-2023, 2026-12-15)
-WHICH = re.compile(r',\s*which\b[^\n]*?,\s*(?=(?:is|are)\s+(?:hereby\s+)?repealed)')
+WHICH_MAX = 300      # a describing clause longer than this is new words (MS-HB-912-2023's is about 205; fix round 1, I1)
+WHICH = re.compile(rf',\s*which\b[^\n]{{0,{WHICH_MAX}}}?,\s*(?=(?:is|are)\s+(?:hereby\s+)?repealed)')
+# a verb that changes a unit rather than removing it: a citation it governs is not a need (fix round 1, I2)
+AMEND = re.compile(r'\b(?:is|are)\s+(?:hereby\s+)?(?:further\s+)?amended\b(?!\s+by\s+deleting\b[^.]*?entirety)|\bto read:|'
+                   r'\b(?:is|are)\s+(?:hereby\s+)?(?:created|reenacted|added|enacted)\b', re.I)
 AS_AMENDED = re.compile(r'as (?:amended|enacted|added|renumbered|repealed and replaced)(?: and \w+)? by [^,]*(?:,\s*(?:c\.|ch\.|§|s\.|sec\.|chapter|section)[^,]*)*,?', re.I)
 
 PAR = r'(?:\(\w{1,5}\))*'                      # (h)(1)(C)
@@ -204,8 +220,23 @@ def unit_of(body, extra, suf, act):
     return 'section'
 
 
+def verbs(text):
+    """[(start, end, removes, deletes)] of every removal or amending verb in text, in order."""
+    v = [(m.start(), m.end(), True, bool(DELETE.match(text, m.start()) or DELETE.fullmatch(m.group(0)))) for m in REMOVE.finditer(text)]
+    v += [(m.start(), m.end(), False, False) for m in AMEND.finditer(text)]
+    return sorted(v)
+
+
+def governing(vs, start, end):
+    """The verb that governs a citation at [start, end): the first after it, else the last before it ("is repealed: 237.115")."""
+    after = [x for x in vs if x[0] >= end]
+    if after: return after[0]
+    before = [x for x in vs if x[1] <= start]
+    return before[-1] if before else None
+
+
 def scan(bill, state, operative_text):
-    """[(needs, unparsed text or None, hit, section text)] for each section of the bill."""
+    """[(needs, (tag, text) or None, hit, section text)] for each section of the bill; tag UNPARSED or UNPARSED-LONG."""
     txt = (operative_text or '').strip()
     parts = [x.strip() for x in SPLIT.split(txt) if x.strip()] or [txt]
     out = []
@@ -214,31 +245,34 @@ def scan(bill, state, operative_text):
         rest = SELF.sub('', part)
         if not REMOVE.search(rest): out.append(([], None, False, part)); continue
         body_t = SELF.sub('', body)
-        cites, base = citations(state, body_t), body_t
+        cites, base, from_label = citations(state, body_t), body_t, False
+        if not cites: cites, from_label = citations(state, label), True
         if not cites:
-            cites = citations(state, label)
-            if not cites:
-                out.append(([], part if len(part) < MAX_UNPARSED else None, False, part)); continue
-            gaps = [body_t]
+            un = ('UNPARSED', part) if len(part) < MAX_UNPARSED else ('UNPARSED-LONG', one_line(part)[:LONG_CHARS])
+            out.append(([], un, False, part)); continue
+        if from_label: gaps = [body_t]
         else:
             spans = sorted([(c[0], c[1]) for c in cites] + [(m.start(), m.end()) for m in WHICH.finditer(base)])
             ends = [0] + [e for _, e in spans]; starts = [s for s, _ in spans] + [len(base)]
             gaps = [base[a:b] for a, b in zip(ends, starts) if b > a]
         if any(len(g.strip()) >= MAX_GAP for g in gaps): out.append(([], None, False, part)); continue
-        kind = 'delete-entire' if DELETE.search(rest) else 'repeal'
+        vs = verbs(rest) if from_label else verbs(base)   # a label's citation: the section's own verb (": repealed")
         needs = []
-        for _, _, key, raw, extra, suf in cites:
+        for start, end, key, raw, extra, suf in cites:
+            g = vs[0] if from_label and vs else governing(vs, start, end)
+            if not g or not g[2]: continue          # governed by an amending verb: the section changes it, not removes it
             act = extra == 'act'
             needs.append(dict(bill=bill, citation_key=key, citation=raw, unit=unit_of(body_t, '' if act else extra, suf, act),
-                              kind='act-repeal' if act else kind))
+                              kind='act-repeal' if act else ('delete-entire' if g[3] else 'repeal')))
+        if not needs: out.append(([], ('UNPARSED', part), False, part)); continue
         other = SESSION_LAW.search(AS_AMENDED.sub('', body_t))
-        out.append((needs, part if other else None, True, part))
+        out.append((needs, ('UNPARSED', part) if other else None, True, part))
     return out
 
 
-def find_needs(bill_id, operative_text, state=None):
+def find_needs(bill_id, operative_text, state=None, tagged=False):
     """(needs, unparsed section texts) of one bill; a Need is dict(bill, scope, citation_key, citation, unit, kind,
-    bill_date), bill_date left None (filled by bill_date())."""
+    bill_date), bill_date left None (filled by bill_date()). tagged: the unparsed come as (UNPARSED|UNPARSED-LONG, text)."""
     state = (state or bill_id.split('-')[0]).lower()
     scope = 'federal' if state == 'us' else f'state:{state}'
     needs, seen, unparsed = [], set(), []
@@ -247,7 +281,7 @@ def find_needs(bill_id, operative_text, state=None):
             k = (n['citation_key'], n['unit'], n['kind'])
             if k in seen: continue
             seen.add(k); needs.append({**n, 'scope': scope, 'bill_date': None})
-        if un: unparsed.append(un)
+        if un: unparsed.append(un if tagged else un[1])
     return needs, unparsed
 
 
@@ -262,22 +296,34 @@ def dataset_iid(b, XX):
     return f"{XX}-{m.group(1)}-{int(m.group(2))}-{s.get('year_start')}" + (f"-S{s['special']}" if s.get('special') else '')
 
 
-def bill_date(bill_id, ds_root, dates_tsv):
-    """Earliest texts[].date of the bill's dataset file under ds_root, else its --dates row, else None."""
+def bill_date_source(bill_id, ds_root, dates_tsv):
+    """(date, source) of a bill: source `texts` (the earliest texts[].date of its dataset file), `history-first-action`
+    (that file has exactly one text and no text date: the earliest history[].date, controller ruling R6), `--dates`
+    (its row there); (None, None) when none gives one."""
     m = ID.match(bill_id)
     if m and ds_root and os.path.isdir(ds_root):
         XX, typ, n = m.group(1), m.group(2), m.group(3)
-        got = []
+        got, hist = [], []
         for f in glob.glob(os.path.join(ds_root, f'{XX}-*', XX, '*', 'bill', f'{typ}*{n}.json')):
             try: b = json.load(open(f))['bill']
             except (OSError, ValueError, KeyError): continue
             if dataset_iid(b, XX) != bill_id: continue
-            got += [t['date'] for t in b.get('texts') or [] if DATE.match(str(t.get('date') or ''))]
-        if got: return min(got)
+            texts = b.get('texts') or []
+            dated = [t['date'] for t in texts if DATE.match(str(t.get('date') or ''))]
+            got += dated
+            if not dated and len(texts) == 1:
+                hist += [str(h.get('date')) for h in b.get('history') or [] if DATE.match(str(h.get('date') or ''))]
+        if got: return min(got), 'texts'
+        if hist: return min(hist), 'history-first-action'
     if dates_tsv and os.path.exists(dates_tsv):
         for r in csv.DictReader(open(dates_tsv), delimiter='\t'):
-            if (r.get('bill') or '').strip() == bill_id and DATE.match((r.get('date') or '').strip()): return r['date'].strip()
-    return None
+            if (r.get('bill') or '').strip() == bill_id and DATE.match((r.get('date') or '').strip()): return r['date'].strip(), '--dates'
+    return None, None
+
+
+def bill_date(bill_id, ds_root, dates_tsv):
+    """The date of bill_date_source(), or None."""
+    return bill_date_source(bill_id, ds_root, dates_tsv)[0]
 
 
 def one_line(s): return re.sub(r'\s+', ' ', s or '').strip()
@@ -308,11 +354,12 @@ def needs_cmd():
         text = json.load(open(paths[b])).get('operative_text') or ''
         if audit:
             for ns, un, hit, part in scan(b, st, text): print(f"{'HIT' if hit else 'MISS'} {b} {one_line(part)[:AUDIT_CHARS]}")
-        needs, unparsed = find_needs(b, text, st)
-        for u in unparsed: print(f'UNPARSED {b} {one_line(u)}', file=sys.stderr); n_un += 1
+        needs, unparsed = find_needs(b, text, st, tagged=True)
+        for tag, u in unparsed: print(f'{tag} {b} {one_line(u)}', file=sys.stderr); n_un += 1
         if not needs: continue
-        d = bill_date(b, ds, dates)
-        if not d: print(f'NO DATE {b}', file=sys.stderr); n_nodate += 1
+        d, src = bill_date_source(b, ds, dates)
+        if d: print(f'DATE {b} {d} {src}', file=sys.stderr)
+        else: print(f'NO DATE {b}', file=sys.stderr); n_nodate += 1
         for n in needs: rows.append({**n, 'bill_date': d or ''})
     with open(out, 'w') as fh:
         fh.write('\t'.join(COLS) + '\n')
