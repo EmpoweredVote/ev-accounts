@@ -12,6 +12,12 @@
  *                                  uq_leg_id_map_type_value (CA_0401) refuses it, so this count is a control on the index.
  *   people_two_ids_one_type        a politician holding two values of one id type. Id types of states that issue a new
  *                                  member id per session or per chamber move are exempt (UNSTABLE_ID_TYPE).
+ *                                  Only ids a sync or crosswalk made count: a 'manual' row is a person's checked
+ *                                  decision, with its source in `source`. Open States keeps two person records for one
+ *                                  real person in some states (a chamber move, a return after a gap), and the
+ *                                  bill-history work of 2026-12-07..09 linked both on purpose for 39 people, which
+ *                                  raised this count from 3 to 43 and alerted for nothing. Two automatic ids for one
+ *                                  person is still the defect this count watches.
  *   state_legislators_no_openstates sitting state legislators with no trusted (seat, id_crosswalk, manual) openstates
  *                                  id. The same rows as the view essentials.legislator_member_id_gaps (CA_0402); the
  *                                  SQL is written out here so the control can point it at a tampered copy of the map
@@ -81,7 +87,8 @@ export async function measureMemberIdHealth(db: Db, tables: MemberIdHealthTables
            string_agg(m.id_value, ', ' ORDER BY m.id_value) || ')' AS label
       FROM ${map} m LEFT JOIN ${pol} p ON p.id = m.politician_id
      WHERE m.id_type !~ $1
-     GROUP BY m.politician_id, p.full_name, m.id_type HAVING count(*) > 1 ORDER BY 1`, [UNSTABLE_ID_TYPE]);
+     GROUP BY m.politician_id, p.full_name, m.id_type
+    HAVING count(*) FILTER (WHERE m.match_method IS DISTINCT FROM 'manual') > 1 ORDER BY 1`, [UNSTABLE_ID_TYPE]);
 
   // The definition of essentials.legislator_member_id_gaps (CA_0402), against ${map}.
   await listed('state_legislators_no_openstates', `

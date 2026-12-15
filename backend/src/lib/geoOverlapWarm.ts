@@ -39,7 +39,8 @@
  *   in the table to list 53 state outlines.
  *
  * ⚠ Render cron schedules live in EmpoweredVote/ev-infra's render.yaml, never
- *   here. This module ships the job; its schedule is a PR to that repo.
+ *   here: `ev-jobs-geo-overlap-warm`, hourly at :40. The cron runs
+ *   runGeoOverlapWarmJob (below), which logs each run for job-health.
  *
  * Design: docs/superpowers/specs/2026-11-24-geo-overlap-precompute-design.md
  */
@@ -60,6 +61,8 @@ export interface WarmResult {
   version: string | null;
   /** The resolver fingerprint those rows were written under. */
   fingerprint: string;
+  /** Seeds listed (53 G4000 rows on prod). 0 when the version was unreadable and nothing was listed. */
+  seeds: number;
   /** Seeds computed and stored by this run. */
   computed: number;
   /** Seeds already stored at this (version, fingerprint) — the skipped ones. */
@@ -110,7 +113,7 @@ export async function warmGeoOverlapPairs(
         `[geo-overlap-warm] no geofence version readable — nothing warmed. ` +
           `This is the expected shape of a deploy that landed before CC_0511 was applied.`
       );
-      return { version: null, fingerprint, computed: 0, alreadyCurrent: 0, swept: 0, failed: 0 };
+      return { version: null, fingerprint, seeds: 0, computed: 0, alreadyCurrent: 0, swept: 0, failed: 0 };
     }
 
     // 2. The seeds.
@@ -184,6 +187,7 @@ export async function warmGeoOverlapPairs(
     const result: WarmResult = {
       version,
       fingerprint,
+      seeds: seeds.length,
       computed: entries.length,
       alreadyCurrent,
       swept,
@@ -222,4 +226,41 @@ export async function warmGeoOverlapPairs(
       db.release(true);
     }
   }
+}
+
+/**
+ * The Render cron entry point (`ev-jobs-geo-overlap-warm`, hourly at :40): warm, then write one ops.job_run_log row
+ * (CA_0446) so job-health can see the run — no row in 3 hours, fewer than 53 seeds or any failed seed is a problem
+ * there (jobHealth.ts). Only the cron logs a row: the boot warm and the boundary loaders call warmGeoOverlapPairs
+ * directly, and their runs prove nothing about the schedule.
+ *
+ * A row is written only when the warm returned. A run that threw writes none, so it reads as a missed run, and
+ * Render's failure email covers the throw itself.
+ */
+export async function runGeoOverlapWarmJob(
+  opts: {
+    warm?: () => Promise<WarmResult>;
+    recordRun?: (ok: boolean, metrics: Record<string, unknown>) => Promise<void>;
+  } = {}
+): Promise<WarmResult> {
+  const warm = opts.warm ?? (() => warmGeoOverlapPairs());
+  const recordRun =
+    opts.recordRun ??
+    (async (ok, metrics) => {
+      await pool.query(
+        `INSERT INTO ops.job_run_log (job, ok, metrics) VALUES ('geo-overlap-warm', $1, $2::jsonb)`,
+        [ok, JSON.stringify(metrics)]
+      );
+    });
+  const r = await warm();
+  await recordRun(r.version !== null && r.failed === 0, {
+    version: r.version,
+    fingerprint: r.fingerprint,
+    seeds: r.seeds,
+    computed: r.computed,
+    alreadyCurrent: r.alreadyCurrent,
+    swept: r.swept,
+    failed: r.failed,
+  });
+  return r;
 }
