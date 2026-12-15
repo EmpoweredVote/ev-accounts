@@ -678,8 +678,14 @@ def desk_write_fixture(t, prof=None):
         json.dump({'stage5': S, 'topic': 'tp', 'unit': 'state:xx', 'state': 'xx'}, open(f'{B}/recipe.json', 'w')); return B
     def log(B, which):
         keep = ['PREVIEW.md'] if which == 'batch-write' else ['readback-1.txt'] + (['approve-skip.txt'] if os.path.exists(f'{B}/approve-skip.txt') else [])
+        req = a.REQUIRED[which]   # a log verify_log accepts hashes every file the set must rest on
+        for f in req['files']:
+            if not os.path.exists(f'{B}/{f}'): open(f'{B}/{f}', 'w').write('x\n')
+        keep = sorted(set(keep) | set(req['files']))
+        absent = {f: 'absent' for f in ('held.txt', *req['maybe']) if not os.path.exists(f'{B}/{f}')}
         json.dump({'set': which, 'version': a.VERSION, 'ruling': a.RULING, 'conditions': [{'name': n, 'held': True, 'examined': 1, 'detail': 'ok'} for n, _ in a.CONDITIONS[which]],
-                   'files': {**{f: a.sha256(f'{B}/{f}') for f in keep}, 'held.txt': 'absent'}, 'globs': {},
+                   'files': {**absent, **{f: a.sha256(f'{B}/{f}') for f in keep}},
+                   'globs': {g: sorted(os.path.relpath(x, B) for x in glob.glob(f'{B}/{g}')) for g in req['globs']},
                    'rulings': {'switch': env['STAGE5_SWITCH_FILE'], 'own_words': env['STAGE5_OWN_WORDS_FILE'] if which == 'batch-approve' else None}, 'ok': True},
                   open(f'{B}/auto-yes-{which}.json', 'w'))
     def fake_sh(cmd, cwd=None, env=None):
@@ -3499,6 +3505,31 @@ def ay_tamper(name, which, build, cond, tamper, present):
     f.__name__ = name; CHECKS.append(f)
 
 
+@check
+def auto_yes_verify_log_refuses_a_log_that_skips_the_sets_own_files(t):
+    """Final review 2026-12-15: a hand-written log whose conditions all say held and which hashed one unrelated file
+    passed verify_log. Each set's log must hash the files that set rests on (REQUIRED). Control: the real log passes."""
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a); sys.path.remove(TOOLS)
+    B, env = ay_batch(t); old = {k: os.environ.get(k) for k in env}; os.environ.update(env)
+    try:
+        for which in ('batch-write', 'batch-approve'):
+            p = ay(which, B, env=env); assert p.returncode == 0, (which, p.stdout[-400:])
+            L = f'{B}/auto-yes-{which}.json'; assert a.verify_log(L, which) == [], (which, a.verify_log(L, which))
+            log = json.load(open(L)); open(f'{B}/unrelated.txt', 'w').write('u\n')
+            forged = {**log, 'files': {'unrelated.txt': a.sha256(f'{B}/unrelated.txt')}, 'globs': {}}
+            assert 'unrelated.txt' in forged['files'] and len(forged['files']) == 1, 'the forgery is in place'
+            json.dump(forged, open(L, 'w')); bad = a.verify_log(L, which)
+            assert any('does not hash research.csv' in x for x in bad), (which, bad)
+            if which == 'batch-approve': assert any('approve-skip.txt' in x for x in bad) and any('readback-*.txt' in x for x in bad), bad
+            missing = dict(log['files']); missing.pop('season.json'); json.dump({**log, 'files': missing}, open(L, 'w'))
+            assert [x for x in a.verify_log(L, which)] == [f'the log does not hash season.json, which every {which} check reads'], a.verify_log(L, which)
+    finally:
+        for k, v in old.items():
+            if v is None: os.environ.pop(k, None)
+            else: os.environ[k] = v
+
+
 def ay_w(path, text): open(path, 'w').write(text)
 def ay_has(path, text): return os.path.exists(path) and text in open(path).read()
 
@@ -3542,6 +3573,36 @@ ay_tamper('auto_yes_batch_write_fails_a_desk_check_with_odd_lines', 'batch-write
 ay_tamper('auto_yes_batch_write_fails_a_gate_high_in_the_recipe', 'batch-write', ay_batch, 'recipe-checks',
           lambda t, B: (ay_w(f'{B}/gate-output-final.txt', 'stance-gate: 3 rows · high=2 medium=0 · evidence rows=9\n'), os.utime(f'{B}/gate-output-final.txt', (1.9e9, 1.9e9))),
           lambda t, B: ay_has(f'{B}/gate-output-final.txt', 'high=2'))
+def _ay_federal(t, B, cross=None, unmapped=None):
+    """Make the fixture a federal batch (step 7 reads federal/ and LegiScan's lists both)."""
+    c = json.load(open(f'{B}/recipe.json')); c['votes'] = 'federal'; json.dump(c, open(f'{B}/recipe.json', 'w'))
+    os.makedirs(f'{B}/federal', exist_ok=True)
+    json.dump({'table': {'agree': 4, 'disagree': []}}, open(f'{B}/federal/crosscheck.json', 'w')); json.dump([], open(f'{B}/federal/unmapped.json', 'w'))
+    if cross is not None: json.dump(cross, open(f'{B}/legiscan/crosscheck.json', 'w'))
+    if unmapped is not None: json.dump(unmapped, open(f'{B}/legiscan/unmapped.json', 'w'))
+
+
+def _ay_gap(t, B):
+    """A held person's unmapped vote reaches step 7's held-person fallback; a cited LegiScan roll call the datasets on
+    disk do not hold must still fail it (gap_stop), with the datasets settings the desk passes."""
+    open(f'{B}/held.txt', 'w').write('b\n'); open(f'{B}/pids-write.txt', 'w').write('a\nc\n')   # drop_held.py took b out
+    json.dump([['Bo B', 'Rep', 'XX', 'XX-HB-1']], open(f'{B}/legiscan/unmapped.json', 'w'))
+    ds = f'{t}/ds/XX-1/XX/s1'; os.makedirs(f'{ds}/bill'); os.makedirs(f'{ds}/vote')
+    json.dump({'bill': {'bill_number': 'HB1', 'session': {'year_start': 2025, 'year_end': 2026, 'special': 0}}}, open(f'{ds}/bill/HB1.json', 'w'))
+    open(f'{B}/evidence.csv', 'a').write('Ann A,tp,https://legiscan.com/XX/rollcall/HB9/id/111,"LegiScan XX 2013 HB9, roll call 111 (House, 2013-04-17, ""x""): Ann A voted Yea.",2\n')
+    return {'LEGISCAN_DATASETS': f'{t}/ds', 'LEGISCAN_DATASET_STATES': 'XX'}
+
+
+# step 7's held-person fallback forgave every stop once no unheld person had an unmapped vote: a federal LegiScan
+# cross-check disagreement, a federal LegiScan unmapped vote and a datasets-on-disk gap each passed (final review 2026-12-15)
+ay_tamper('auto_yes_batch_write_fails_a_federal_legiscan_disagreement', 'batch-write', ay_batch, 'recipe-checks',
+          lambda t, B: _ay_federal(t, B, cross=[{'agree': False, 'name': 'Ann A'}]),
+          lambda t, B: '"agree": false' in open(f'{B}/legiscan/crosscheck.json').read())
+ay_tamper('auto_yes_batch_write_fails_an_unheld_federal_legiscan_unmapped_vote', 'batch-write', ay_batch, 'recipe-checks',
+          lambda t, B: _ay_federal(t, B, unmapped=[['Ann A', 'Rep', 'XX', 'XX-HB-1']]),
+          lambda t, B: 'Ann A' in open(f'{B}/legiscan/unmapped.json').read())
+ay_tamper('auto_yes_batch_write_fails_a_page_the_datasets_on_disk_lack', 'batch-write', ay_batch, 'recipe-checks', _ay_gap,
+          lambda t, B: '/id/111' in open(f'{B}/evidence.csv').read() and os.path.isdir(f'{t}/ds/XX-1'))
 ay_tamper('auto_yes_batch_write_fails_switch_off', 'batch-write', ay_batch, 'switch', ay_switch_off,
           lambda t, B: ay_has(f'{t}/switch-off.md', 'status: replaced'))
 

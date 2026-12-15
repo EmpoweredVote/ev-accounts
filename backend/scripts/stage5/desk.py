@@ -311,11 +311,11 @@ def write():
             rc, out = sh(f"python3 -I scripts/stage5/waiting.py add --research {q(prof.get('research') or os.path.dirname(S))} --kind batch-held --topic {q(topic)} "
                          f"--unit {q(xx)} --blocks batch --what {q(what)} --answer-with {q(rerun)}")
             print(f'waiting item: {"filed" if not rc else f"NOT filed (exit {rc}): {out[-300:]}"}')
-        stop(4, f'the automatic checks do not cover this step. {"Nothing more was written" if written or not steps else "Nothing was written"}. Re-run when fixed: {rerun}')
+        stop(4, f'the automatic checks do not cover this step. {"The batch is WRITTEN, not approved; nothing more was written" if written else "Nothing more was written" if not steps else "Nothing was written"}. Re-run when fixed: {rerun}')
 
     def gate(which):
         """auto_yes.py check <which>; a failed check or no verdict holds the batch."""
-        rc, out = sh(check(which)); print(out)
+        rc, out = sh(check(which), env=env); print(out)   # the steps' env: gap_stop reads the datasets-on-disk settings
         if rc: hold(failed_conditions(out, rc))
 
     def verified(which):
