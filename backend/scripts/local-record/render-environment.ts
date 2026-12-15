@@ -10,18 +10,23 @@ export function jobNodeMajor(): string {
   return readFileSync(new URL('../../.node-version', import.meta.url), 'utf8').trim().split('.')[0];
 }
 
-/** The expected summary to compare a run on this machine with, relative to backend/. */
-export function expectedSummaryPath(arch: string = process.arch): string {
+/** The expected summary of body `slug` (its data/local-record folder) to compare a run on this machine with, relative to backend/. */
+export function expectedSummaryPath(arch: string = process.arch, slug = 'monroe-county-in'): string {
   return arch === 'x64'
-    ? 'data/local-record/monroe-county-in/expected-summary.json'
-    : `data/local-record/monroe-county-in/expected-summary-${arch}.json`;
+    ? `data/local-record/${slug}/expected-summary.json`
+    : `data/local-record/${slug}/expected-summary-${arch}.json`;
 }
 
 /**
  * Refuses (throws) when this Node's major version is not the job's, unless `anyNode` is set; returns the lines to
  * print about this machine otherwise.
  */
-export function checkRenderEnvironment(anyNode: boolean, node: string = process.versions.node, arch: string = process.arch): string[] {
+export function checkRenderEnvironment(
+  anyNode: boolean,
+  node: string = process.versions.node,
+  arch: string = process.arch,
+  slug = 'monroe-county-in',
+): string[] {
   const major = node.split('.')[0];
   const want = jobNodeMajor();
   if (major !== want && !anyNode) {
@@ -31,8 +36,8 @@ export function checkRenderEnvironment(anyNode: boolean, node: string = process.
         `${want} (for example \`npx -y node@${want} ...\`, nvm or fnm), or pass --any-node to run anyway.`,
     );
   }
-  const lines = [`render environment: node ${node}, ${arch}; compare with ${expectedSummaryPath(arch)}`];
+  const lines = [`render environment: node ${node}, ${arch}; compare with ${expectedSummaryPath(arch, slug)}`];
   if (major !== want) lines.push(`WARNING: Node ${major} is not the job's Node ${want}; OCR'd scans may read differently.`);
-  if (arch !== 'x64') lines.push(`note: Render is x64. On ${arch}, scans may read differently from the job; ${expectedSummaryPath(arch)} is the expected summary for ${arch}.`);
+  if (arch !== 'x64') lines.push(`note: Render is x64. On ${arch}, scans may read differently from the job; ${expectedSummaryPath(arch, slug)} is the expected summary for ${arch}.`);
   return lines;
 }

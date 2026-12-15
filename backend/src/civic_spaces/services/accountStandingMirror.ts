@@ -32,6 +32,20 @@ export async function mirrorAccountStanding(
   // went through POST /api/civic-spaces/assign. Suspending an account that never joined must
   // not enter that person into the member directory. Matching no row is the correct outcome
   // and is reported, not thrown.
+  //
+  // 🔴🔴 NEVER NAME `is_suspended` HERE — IT IS A GENERATED COLUMN AND NAMING IT FAILS THE
+  // WHOLE STATEMENT, NOT JUST THAT ASSIGNMENT. Measured on prod 2026-12-12 from pg_attribute
+  // (Civic Spaces' note 10 §3, verified here before being written down):
+  //   civic_spaces.connected_profiles.is_suspended  attgenerated = 's'
+  //     GENERATED ALWAYS AS (account_standing = 'suspended') STORED
+  //   civic_spaces.connected_profiles.account_standing  attgenerated = (none), DEFAULT 'active'
+  // Postgres rejects any INSERT or UPDATE that names a generated column, including a
+  // `SET is_suspended = <the value it already holds>`. So the standing write stops working —
+  // it does not half-work.
+  // ⚠ THE FAILURE MODE IS A REFACTOR, NOT THIS CODE. `is_suspended` is in their table and in
+  // their TypeScript types, so the natural tidy-up — spelling out an explicit column list or a
+  // row constructor — pulls it in. The boolean cannot drift from `account_standing` and nothing
+  // can ever write it, so there is never a reason to name it. Set `account_standing` alone.
   const result = await pool.query(
     `UPDATE connected_profiles
         SET account_standing = $2
