@@ -33,11 +33,21 @@ import { cache } from './cache.js';
  * (plus a 60-second buffer for clock skew).
  *
  * Any token with iat < this timestamp will be rejected by requireAuth, even
- * if it is still cryptographically valid. This closes the ~1h window where a
+ * if it is still cryptographically valid. This closes the window where a
  * signed-out token could still be used against the API.
  *
+ * 🔴 THAT WINDOW IS NOT ONE HOUR, AND IT IS NOT ONE NUMBER. Measured 2026-12-13:
+ * WorkOS mints 300 s tokens (5 minutes), Supabase 86,400 s (24 hours) — 288x apart.
+ * The "~1h" this comment used to claim was never true of either; it came from the
+ * Supabase CLI scaffold default in supabase/config.toml, which is local-only.
+ * 🟢 Nothing here hardcodes a lifetime: the TTL below is derived from the token's
+ * OWN exp, so it is correct for whichever issuer minted it and needs no change when
+ * either issuer's setting moves. Do not replace it with a constant.
+ * See docs/security/access-token-lifetimes.md.
+ *
  * Errors are swallowed: if the cache write fails, the logout still succeeds
- * from the client's perspective. The token will expire naturally within ~1h.
+ * from the client's perspective. The token then expires naturally, at whichever
+ * of the two lifetimes above applies.
  */
 export async function recordLogout(userId: string, tokenExpAt: number): Promise<void> {
   const now = Math.floor(Date.now() / 1000);

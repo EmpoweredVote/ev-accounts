@@ -104,6 +104,15 @@ Moved here from the root `CLAUDE.md` (2026-11-12). The officeholder occupancy ru
   you create must be seated, or the 238 drift baseline rises. ▶ **Attach the race to the office of
   the member who is actually leaving**, sourced from the body's own term table; that office is what
   a seating pass replaces.
+- 🔴 **THERE IS NO SINGLE ACCESS-TOKEN LIFETIME, AND THE NUMBER IN `supabase/config.toml` IS
+  NEITHER OF THEM.** Measured 2026-12-13 off real tokens: **WorkOS 300 s (5 minutes), Supabase
+  86,400 s (24 hours)** — 288x apart. `config.toml`'s `jwt_expiry = 3600` is the Supabase CLI
+  scaffold default and has never been edited; it says nothing about production. 🟢 No code
+  hardcodes a lifetime (`recordLogout` derives its TTL from the token's own `exp`), so this binds
+  nothing in the read path — **but it does bind what you may claim in a comment or a note.**
+  🔴 A session begun before the 2026-08-28 WorkOS cutover **is refreshed as Supabase forever**,
+  so the OLDEST accounts — which are the admin accounts — carry the LONGEST-lived tokens.
+  [`docs/security/access-token-lifetimes.md`](../../docs/security/access-token-lifetimes.md)
 - The `essentials` frontend never queries `essentials.*` tables directly — it goes through this API.
 - **Not every seat is residency-based or full-voting.** Maine seats three non-voting *tribal*
   representatives; the territories and DC send non-voting delegates.

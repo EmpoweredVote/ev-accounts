@@ -195,7 +195,9 @@ export async function requireAuth(
   const tokenExp = typeof payload.exp === 'number' ? payload.exp : 0;
 
   // Revocation check — rejects tokens issued before the user's last logout.
-  // Closes the ~1h window where a signed-out JWT remains cryptographically valid.
+  // Closes the window where a signed-out JWT remains cryptographically valid. That
+  // window is 300 s on WorkOS and 86,400 s on Supabase (measured 2026-12-13); it was
+  // never the "~1h" this comment used to claim. docs/security/access-token-lifetimes.md
   if (await isTokenRevoked(userId, tokenIat)) {
     res.status(401).json({ error: 'Token has been revoked' });
     return;
