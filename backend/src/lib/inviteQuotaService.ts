@@ -276,10 +276,20 @@ export async function getMyInvitees(userId: string): Promise<MyInviteesResponse>
 /**
  * Call the sanction_invitee RPC to lock the inviter's slot and adjust their TR.
  * Called non-blockingly from the suspend route — failure is logged but not fatal.
+ *
+ * 🔴 THIS DEFAULT AND THE SQL DEFAULT IN CC_0614 MUST MOVE TOGETHER. This function always
+ * passes BOTH arguments, so `connect.sanction_invitee`'s own DEFAULT is never the value the
+ * live path uses: changing the migration alone would have been completely inert. The number
+ * below is the one that is actually charged. src/lib/toleranceScale.test.ts parses -1.00 out
+ * of this file and out of the migration and fails if they ever differ.
+ *
+ * The scale is 0–10 (connected_profiles.tolerance_rating is numeric(4,2) DEFAULT 10.00), so
+ * one sanction costs 1.00 and ten sanctioned invitees auto-suspend an inviter. Before CC_0614
+ * this was -0.25 against the same 0–10 column, which took forty.
  */
 export async function sanctionInvitee(
   inviteeId: string,
-  trDelta: number = -0.25,
+  trDelta: number = -1.0,
 ): Promise<void> {
   await pool.query('SELECT connect.sanction_invitee($1, $2)', [inviteeId, trDelta]);
 }
