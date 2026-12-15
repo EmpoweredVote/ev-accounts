@@ -4941,17 +4941,18 @@ def next_step_skips_a_topic_with_a_blocking_item(t):
 
 @check
 def run_state_searches_but_does_not_code_while_a_ladder_question_waits(t):
-    """spec §8: with a blocking item or an open ladder proposal, steps record, plan and search run; recode, code, adopt and
-    check exit 4 printing exactly `topic waits on <id>: searching only`. An unblocked topic runs all seven."""
+    """spec §8: with a blocking item or an open ladder proposal, steps plan and search run (on record codes that already
+    exist); record, recode, code, adopt and check exit 4 printing exactly `topic waits on <id>: searching only`. Step 1
+    (record) runs an Opus coding wave, so it stops too (Chris 2026-12-15). An unblocked topic runs all seven."""
     S = f'{t}/s3-prep-tp/stage5'; os.makedirs(S); prof = f'{t}/profile.json'
     json.dump({'topic_key': 'tp', 'label': 'tp', 'research': f'{t}/s3-prep-tp', 'stage5': S, 'control_groups': ['5,2:5']}, open(prof, 'w'))
     rs = lambda env, *a: run('run_state.py', '--profile', prof, '--state', 'xx', '--print', *a, ok=False, env=env)
     for kind in ('waiting', 'ladder'):
         shutil.rmtree(f'{t}/s3-prep-tp', ignore_errors=True); os.makedirs(S)
         R, env, bid = _blocking_fixture(t, kind)
-        p = rs(env, '--until', 'search'); assert p.returncode == 0 and '# step 3: search' in p.stdout, p.stdout + p.stderr
-        for step in ('recode', 'code', 'adopt', 'check'):
-            p = rs(env, '--from', {'recode': '4', 'code': '5', 'adopt': '6', 'check': '7'}[step], '--until', step)
+        p = rs(env, '--from', '2', '--until', 'search'); assert p.returncode == 0 and '# step 3: search' in p.stdout, p.stdout + p.stderr
+        for step in ('record', 'recode', 'code', 'adopt', 'check'):
+            p = rs(env, '--from', {'record': '1', 'recode': '4', 'code': '5', 'adopt': '6', 'check': '7'}[step], '--until', step)
             assert p.returncode == 4 and f'\ntopic waits on {bid}: searching only\n' in p.stdout and 'python3 -I ' not in p.stdout, (kind, step, p.returncode, p.stdout)
         p = rs(env, '--round', 'r1'); assert p.returncode == 4 and f'topic waits on {bid}: searching only' in p.stdout, p.stdout
     empty = {'STAGE5_RULINGS_REPO': f'{t}/e1', 'STAGE5_RULINGS_LOCAL': f'{t}/e2'}
