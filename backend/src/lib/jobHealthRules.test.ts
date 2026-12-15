@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  archiveBacklog, evaluate, FEC_COVERAGE_MIN_SHARE, HOLD_CAP_BYTES, type ArchiveGap, type HeldDataset, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
+  archiveBacklog, clearedLines, evaluate, FEC_COVERAGE_MIN_SHARE, HOLD_CAP_BYTES, type ArchiveGap, type HeldDataset, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
 } from './jobHealthRules.js';
 
 const now = new Date('2026-10-26T13:00:00Z');
@@ -90,6 +90,62 @@ describe('evaluate', () => {
     expect(p.job).toBe('frozen-invariant-assert');
     expect(p.what).toBe(`its latest run (${ago(4 * 1440).toISOString()}) failed and none has passed since — ERROR: frozen invariant NOT OK ROWS NOT REGISTERED`);
     expect(p.since).toEqual(ago(4 * 1440));
+  });
+
+  // 2026-12-14: both weekly asserts failed early morning; the causes were fixed by hand and the checks re-run (passing
+  // rows in treasury.anon_execute_runs / frozen_invariant_runs that afternoon), but the alert stayed until next Monday.
+  describe('an assert job fixed by hand (a passing results row newer than its failed run)', () => {
+    const failedWeekly = (over: Partial<PgCronRow>) => job({
+      jobname: 'frozen-invariant-assert', schedule: '33 6 * * 1', last_start: ago(1890), fails: 0,
+      latest_run_failed: true, latest_fail_message: 'ERROR:  frozen invariant NOT OK', ...over,
+    });
+
+    it('clears the latest-run failure', () => {
+      expect(evaluate({ ...base, pgCron: [failedWeekly({ newest_ok_result_at: ago(1260) })] })).toEqual([]);
+    });
+
+    it('clears a failure still inside the 24h window', () => {
+      const recent = failedWeekly({ last_start: ago(600), fails: 1, first_fail_at: ago(600), newest_fail_at: ago(600), newest_ok_result_at: ago(60) });
+      expect(evaluate({ ...base, pgCron: [recent] })).toEqual([]);
+    });
+
+    it('does not clear when the passing row is older than the failure, or the newest row failed (null)', () => {
+      for (const newest_ok_result_at of [ago(1891), null]) {
+        const [p, ...rest] = evaluate({ ...base, pgCron: [failedWeekly({ newest_ok_result_at })] });
+        expect(rest).toEqual([]);
+        expect(p.what).toMatch(/^its latest run .* failed and none has passed since/);
+      }
+    });
+
+    it('still alerts when the weekly assert job stops running (one missed run)', () => {
+      const missing = failedWeekly({ last_start: ago(9 * 1440 + 1), newest_ok_result_at: ago(9 * 1440 - 600) });
+      const [p, ...rest] = evaluate({ ...base, pgCron: [missing] });
+      expect(rest).toEqual([]);
+      expect(p.job).toBe('frozen-invariant-assert');
+      expect(p.what).toBe(`no run since ${ago(9 * 1440 + 1).toISOString()} (schedule 33 6 * * 1)`);
+      // Inside the 9 days (one weekly interval plus 2 days), a cleared job is quiet.
+      expect(evaluate({ ...base, pgCron: [failedWeekly({ last_start: ago(9 * 1440 - 1), newest_ok_result_at: ago(9 * 1440 - 600) })] })).toEqual([]);
+    });
+
+    it('logs one line for each cleared failure, and none when nothing was cleared', () => {
+      expect(clearedLines([failedWeekly({ newest_ok_result_at: ago(1260) })])).toEqual([
+        `frozen-invariant-assert — not alerted: its run at ${ago(1890).toISOString()} failed, but a passing check was ` +
+          `recorded at ${ago(1260).toISOString()} (fixed by hand); its next scheduled run confirms it`,
+      ]);
+      expect(clearedLines([
+        failedWeekly({ newest_ok_result_at: ago(1891) }), // passing row older than the failure
+        failedWeekly({ newest_ok_result_at: null }), // newest row failed
+        failedWeekly({ latest_run_failed: false, newest_ok_result_at: ago(60) }), // nothing failed
+        failedWeekly({ active: false, newest_ok_result_at: ago(60) }), // paused: rule (b) never alerted
+        job({ latest_run_failed: true, last_start: ago(60) }), // not a paired job
+      ])).toEqual([]);
+    });
+
+    it('uses one missed run for a daily assert too (interval plus 2 days)', () => {
+      const daily = (last: number) => failedWeekly({ jobname: 'zero-baseline-tie-assert', schedule: '40 3 * * *', last_start: ago(last), newest_ok_result_at: ago(last - 10) });
+      expect(evaluate({ ...base, pgCron: [daily(3 * 1440 - 1)] })).toEqual([]);
+      expect(evaluate({ ...base, pgCron: [daily(3 * 1440 + 1)] })[0].what).toMatch(/^no run since/);
+    });
   });
 
   it('reports a latest-run failure inside the 24h window once, as the 24h line', () => {
