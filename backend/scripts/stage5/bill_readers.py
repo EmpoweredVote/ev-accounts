@@ -158,7 +158,11 @@ def scrubber(ids, names):
     for n in names:
         parts = [p for p in re.split(r'[\s,]+', n) if p and p.lower() not in SUFFIX]
         if len(parts) >= 2 and len(parts[-1]) >= 3: surnames.add(parts[-1])
-    full = [re.compile(r'(?<![\w-])' + re.escape(i) + r'(?![\w-])') for i in ids] + [re.compile(r'(?<!\w)' + re.escape(n) + r'(?!\w)', re.I) for n in names]
+    # A name of one word (a surname-only roll call: "May", "Person", "Day") is matched with its case as written: matched
+    # without case it turned "such elector may vote" into "such elector [a person] vote" (GA-SB-84-2005). Names of two or
+    # more words still match in any case (final review 2026-12-15).
+    full = [re.compile(r'(?<![\w-])' + re.escape(i) + r'(?![\w-])') for i in ids] + [
+        re.compile(r'(?<!\w)' + re.escape(n) + r'(?!\w)', 0 if len(re.split(r'[\s,]+', n.strip())) == 1 else re.I) for n in names]
     sur = [re.compile(r'(?<!\w)' + re.escape(s) + r"(?:'s)?(?!\w)") for s in sorted(surnames, key=len, reverse=True)]
     def scrub(text, surnames_too=False):
         for p in full + (sur if surnames_too else []): text = p.sub(PERSON, text)
