@@ -1011,13 +1011,22 @@ row that exists. The hazard is latent, and the CHECK below is what keeps it late
 5. Retire `connect.adjust_inviter_tolerance_rating` and its unreachable wrapper
    `adjustInviterToleranceRating` at `backend/src/lib/enrollService.ts:98`.
 
-⚠ **Flagged assumption, not an operator ruling: the range chosen for `veracity_rating`.** The
-operator ruled on `tolerance_rating`'s scale. Nobody has ruled on `veracity_rating`'s, because it has
-never had a writer and all 14 rows are NULL. `0–10` is chosen **by analogy** — same type, same
-table, same missing constraint. `numeric(4,2)` permits up to 99.99, so this is a real narrowing.
-🔴 Confirm the range with the operator before the migration, or widen the CHECK to the type's own
-bound. Reply 14 §2.3 has already told Civic Spaces `0–10`; a change needs a one-line correction
-to them.
+🟢 **`veracity_rating`'s range is confirmed: `0–10`, operator ruling 2026-12-14 — "for now".**
+
+It was raised as an assumption rather than a ruling, because the operator had ruled only on
+`tolerance_rating`'s scale, and `veracity_rating` has never had a writer: all 14 rows are NULL.
+`0–10` was proposed **by analogy** — same type, same table, same missing constraint — and
+`numeric(4,2)` permits up to 99.99, so the CHECK is a real narrowing. The operator confirmed it.
+
+⚠ **"For now" is part of the ruling and belongs in the migration header.** The range is settled
+for a column with no writer. When `veracity_rating` gets its first writer — members posting
+"facts" that turn out not to be true (§15.5) — whoever builds that writer designs the scale and
+may need to widen the CHECK. A constraint is cheap to widen and the thing it is there to prevent
+is a writer on a *different* scale arriving unnoticed, which is exactly what happened to
+`tolerance_rating`.
+
+🟢 No correction to Civic Spaces is owed: reply 14 §2.3 already told them `0–10`, and this
+confirms it.
 
 ⚠ **One live consequence to state in the migration header.** All 14 accounts sit at 10.00, so nobody
 is closer to suspension after this than before. The change is entirely forward-looking. But anyone
@@ -1087,8 +1096,8 @@ because the account is uncapped, but it is the bug sitting in rows rather than i
 
 §14.15's list, plus:
 
-- **§15.3's migration** — the TR scale fix, two CHECK constraints, and retiring the dead function.
-  🔴 Confirm `veracity_rating`'s range first.
+- **§15.3's migration** — the TR scale fix, two CHECK constraints (**both `0–10`, confirmed**),
+  and retiring the dead function. Nothing in §15.3 is open.
 - **§15.4's `referral_joined` emit**, both directions, in the claim path.
 - **No expiry sweeper** (§15.1). The daily job exists for refunds only.
 - **Do not repair `slot_locked_until`** (§15.2). Its inertness is intended.
