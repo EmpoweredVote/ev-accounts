@@ -1977,7 +1977,7 @@ def cited_page_extracts_the_wording_between_anchors(t):
     # curly quotes, dashes and runs of spaces normalise the same way on anchors and page
     open(f'{t}/q.html', 'w').write('<p>790.33 Field – of   “regulation”' + ' ' * 5 + 'one two three</p>' + '<p>filler</p>' * 400)
     t2, _ = cp.page_text(f'{t}/q.html')
-    assert cp.extract(t2, '790.33', 'Field - of "regulation" one', 'two three') == 'Field - of "regulation" one two three'
+    assert cp.extract(t2, '790.33', 'Field - of "regulation" one', 'two three') == 'Field \u2013 of \u201cregulation\u201d one two three'
     # the change marks of a saved bill are reported
     open(f'{t}/m.html', 'w').write('<p>790.33 Field of <s>old</s> <u>new</u> words</p>' + '<p>filler</p>' * 400)
     assert cp.page_text(f'{t}/m.html')[1] is True
@@ -2027,16 +2027,16 @@ def cited_page_refuses_a_waf_page(t):
     open(f'{t}/waf.html', 'w').write(waf)
     open(f'{t}/cap.html', 'w').write('<html><body><p>Please complete the CAPTCHA to continue.</p>' + '<p>filler text here</p>' * 200 + '</body></html>')
     for name in ('tiny', 'waf', 'cap'):
-        try: cp.fetch(f'file://{t}/{name}.html', f'{t}/out', f'{name}.html')
+        try: cp.fetch(f'file://{t}/{name}.html', f'{t}/out', f'{name}.html', 'fl')
         except cp.ProofError: assert not os.path.exists(f'{t}/out/{name}.html'), f'{name}: a refused page was saved'
         else: raise AssertionError(f'fetch accepted the {name} page')
     page = cp_page(f'{t}/ok.html')
-    path, sha = cp.fetch(f'file://{page}', f'{t}/out', 'ok.html')
+    path, sha = cp.fetch(f'file://{page}', f'{t}/out', 'ok.html', 'fl')
     assert path == f'{t}/out/ok.html' and sha == hashlib.sha256(open(page, 'rb').read()).hexdigest() == hashlib.sha256(open(path, 'rb').read()).hexdigest(), (path, sha)
     # a bare 'captcha' inside a script of a real page does not refuse it (the page above carries one)
     old = os.environ.pop('STAGE5_TEST')
     try:
-        try: cp.fetch(f'file://{page}', f'{t}/out2', 'ok.html')
+        try: cp.fetch(f'file://{page}', f'{t}/out2', 'ok.html', 'fl')
         except cp.ProofError as e: assert 'file' in str(e), str(e)
         else: raise AssertionError('file:// was allowed outside test mode')
     finally: os.environ['STAGE5_TEST'] = old
@@ -2070,6 +2070,80 @@ def cited_page_cuts_at_12000(t):
     assert len(cp.extract(text, '790.33', CP_START, CP_END, cap=60000)) < 60000 and cp.CUT_NOTE % 60000 not in cp.extract(text, '790.33', CP_START, CP_END, cap=60000)
     short, _ = cp.page_text(cp_page(f'{t}/s.html'))
     assert cp.CUT_NOTE % 12000 not in cp.extract(short, '790.33', CP_START, CP_END)
+
+
+@check
+def cited_page_returns_the_pages_own_characters(t):
+    """Fix round 1 I1: anchors and heading are FOUND on the normalised text, but the wording returned is the page's own
+    characters: curly quotes, an em dash and a vulgar fraction come back unchanged; only whitespace runs collapse."""
+    cp = cited_page_module(); os.makedirs(t)
+    inner = 'the owner\u2019s \u201cfirearm\u201d \u2014 one \u00bd share\n   of the \ufb01nal  fee'
+    open(f'{t}/c.html', 'w').write(f'<h2>790.33 Field of regulation</h2><p>Begin {inner} end here.</p>' + '<p>filler</p>' * 400)
+    text, _ = cp.page_text(f'{t}/c.html')
+    got = cp.extract(text, '790.33', "Begin the owner's \"firearm\" - one \u00bd share", 'final fee end here.')
+    want = 'Begin the owner\u2019s \u201cfirearm\u201d \u2014 one \u00bd share of the \ufb01nal fee end here.'
+    assert got == want, (got, want)
+    assert cp.extract(text, '790.33', 'Begin', 'end here.') == want
+
+
+def cp_pdf(path, lines):
+    """A one-page PDF written by hand (Helvetica, one text line per entry), for the PDF path."""
+    stream = 'BT /F1 11 Tf 14 TL 40 740 Td ' + ' T* '.join('(' + l.replace('(', '\\(').replace(')', '\\)') + ') Tj' for l in lines) + ' ET'
+    objs = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
+            '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>',
+            f'<< /Length {len(stream)} >>\nstream\n{stream}\nendstream', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>']
+    out, offs = '%PDF-1.4\n', []
+    for i, o in enumerate(objs, 1): offs.append(len(out)); out += f'{i} 0 obj\n{o}\nendobj\n'
+    x = len(out); out += f'xref\n0 {len(objs) + 1}\n0000000000 65535 f \n' + ''.join(f'{o:010d} 00000 n \n' for o in offs)
+    out += f'trailer\n<< /Size {len(objs) + 1} /Root 1 0 R >>\nstartxref\n{x}\n%%EOF\n'
+    open(path, 'wb').write(out.encode('latin-1')); return path
+
+
+@check
+def cited_page_reads_a_pdf_and_refuses_a_missing_pdftotext(t):
+    """Fix round 1 I2: the PDF path extracts a section, refuses a PDF that is not the section, and a missing pdftotext
+    is a ProofError (not FileNotFoundError). Prints SKIP when pdftotext is not installed here."""
+    cp = cited_page_module(); os.makedirs(t)
+    lines = ['Online Sunshine Statutes', '790.33 Field of regulation of firearms.', '(1) The Legislature occupies the whole field of regulation.',
+             '(2) Any such regulation is void.', 'History. s. 1, ch. 87-23.']
+    pdf = cp_pdf(f'{t}/s.pdf', lines)
+    old = os.environ.get('PATH', '')
+    os.environ['PATH'] = f'{t}/nobin'
+    try:
+        try: cp.page_text(pdf)
+        except cp.ProofError as e: assert 'pdftotext' in str(e), str(e)
+        else: raise AssertionError('a missing pdftotext was not a ProofError')
+    finally: os.environ['PATH'] = old
+    if not shutil.which('pdftotext'): print('SKIP pdf extraction: pdftotext not installed'); return
+    text, marks = cp.page_text(pdf)
+    assert marks is False and 'Legislature occupies' in text, text
+    assert cp.extract(text, '790.33', 'Field of regulation of firearms.', 'is void.') == \
+        'Field of regulation of firearms. (1) The Legislature occupies the whole field of regulation. (2) Any such regulation is void.'
+    other = cp.page_text(cp_pdf(f'{t}/o.pdf', ['Search results', 'Statutes of Florida'] + lines[2:]))[0]
+    try: cp.extract(other, '790.33', 'The Legislature occupies', 'is void.')
+    except cp.ProofError as e: assert 'heading' in str(e), str(e)
+    else: raise AssertionError('a PDF that is not the section was accepted')
+
+
+@check
+def cited_page_refuses_a_redirect_off_the_list(t):
+    """Fix round 1 I3: fetch takes the state and checks the URL curl ENDED on (-w %{url_effective}), so an allowed host
+    that redirects off-list is refused and not saved. Offline, test mode lets STAGE5_TEST_EFFECTIVE stand in for the
+    effective URL of a file:// fetch; an allowed one is saved, an off-list one is refused, a bad start URL is refused."""
+    cp = cited_page_module(); os.makedirs(t)
+    page = cp_page(f'{t}/ok.html')
+    try:
+        os.environ['STAGE5_TEST_EFFECTIVE'] = 'https://law.justia.com/codes/florida/790.33'
+        try: cp.fetch(f'file://{page}', f'{t}/out', 'a.html', 'fl')
+        except cp.ProofError as e: assert 'justia' in str(e), str(e)
+        else: raise AssertionError('a redirect to an off-list host was accepted')
+        assert not os.path.exists(f'{t}/out/a.html'), 'the off-list page was saved'
+        os.environ['STAGE5_TEST_EFFECTIVE'] = 'https://www.flsenate.gov/Laws/Statutes/2019/790.33'
+        path, _ = cp.fetch(f'file://{page}', f'{t}/out', 'b.html', 'fl'); assert os.path.exists(path)
+    finally: os.environ.pop('STAGE5_TEST_EFFECTIVE', None)
+    try: cp.fetch('https://law.justia.com/x', f'{t}/out', 'c.html', 'fl')
+    except cp.ProofError as e: assert 'host' in str(e), str(e)
+    else: raise AssertionError('an off-list start URL was fetched')
 
 
 @check

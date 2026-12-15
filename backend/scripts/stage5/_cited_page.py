@@ -67,19 +67,27 @@ def visible(raw):
     return html.unescape(re.sub(r'(?s)<[^>]+>', ' ', s))
 
 
-def fetch(url, dest_dir, name):
-    """Save url as dest_dir/name; return (path, sha256). file:// is allowed only in test mode (STAGE5_TEST=1). A body
-    under MIN_BYTES, or an HTML page whose visible text holds a WAF phrase, is refused and not kept. Status is never read."""
-    if url.startswith('file://'):
+def fetch(url, dest_dir, name, state):
+    """Save url as dest_dir/name; return (path, sha256). The start URL and the URL curl ENDED on (after redirects,
+    -w %{url_effective}) must both pass host_ok(state, ...); an allowed host that redirects off the list is refused.
+    file:// is allowed only in test mode (STAGE5_TEST=1), where STAGE5_TEST_EFFECTIVE stands in for the effective URL.
+    A body under MIN_BYTES, or an HTML page whose visible text holds a WAF phrase, is refused and not kept. Status is
+    never read."""
+    local = url.startswith('file://')
+    if local:
         if os.environ.get('STAGE5_TEST') != '1': raise ProofError(f'file URL refused outside test mode: {url}')
-    elif not re.match(r'(?i)https?://', url): raise ProofError(f'not an http(s) URL: {url}')
+    elif not host_ok(state, url): raise ProofError(f'host not on the {state} list of official hosts: {url}')
     os.makedirs(dest_dir, exist_ok=True)
     path = os.path.join(dest_dir, name); tmp = path + '.part'
-    cmd = ['curl', '-sS', '-L', '--max-time', '90', '--max-redirs', '5', '--compressed', '-o', tmp]
+    cmd = ['curl', '-sS', '-L', '--max-time', '90', '--max-redirs', '5', '--compressed', '-o', tmp, '-w', '%{url_effective}']
     for k, v in BROWSER_HEADERS.items(): cmd += ['-H', f'{k}: {v}']
-    p = subprocess.run(cmd + ['--', url], capture_output=True, text=True)
     try:
+        try: p = subprocess.run(cmd + ['--', url], capture_output=True, text=True)
+        except OSError as e: raise ProofError(f'curl could not run: {e}')
         if p.returncode != 0 or not os.path.exists(tmp): raise ProofError(f'fetch failed ({p.returncode}): {p.stderr.strip()[:200]}')
+        eff = p.stdout.strip()
+        if local: eff = os.environ.get('STAGE5_TEST_EFFECTIVE') or ''
+        if (eff or not local) and not host_ok(state, eff): raise ProofError(f'redirected off the {state} list of official hosts: {eff}')
         body = open(tmp, 'rb').read()
         if len(body) < MIN_BYTES: raise ProofError(f'body is {len(body)} bytes, under the {MIN_BYTES}-byte floor (a block page is short)')
         if not body.startswith(b'%PDF'):
@@ -96,33 +104,52 @@ _QUOTES = {'‘': "'", '’': "'", '‚': "'", '‛': "'", '“': '"', '”': '"
            '‐': '-', '‑': '-', '‒': '-', '–': '-', '—': '-', '―': '-', '−': '-'}
 
 
+def _norm_map(s):
+    """(normalised string, raw start offsets, raw end offsets), one pair per normalised character. NFKC and the quote and
+    dash mapping run per whitespace-delimited token; a token whose length changes maps all its characters to the whole
+    token. Whitespace runs become one space and map to the run."""
+    out, starts, ends = [], [], []
+    for m in re.finditer(r'\s+|\S+', s):
+        tok = m.group()
+        if tok[0].isspace(): piece = ' '
+        else: piece = ''.join(_QUOTES.get(c, c) for c in unicodedata.normalize('NFKC', tok))
+        exact = len(piece) == len(tok) and tok[0] != ' ' and not tok[0].isspace()
+        for k, c in enumerate(piece):
+            out.append(c); starts.append(m.start() + k if exact else m.start()); ends.append(m.start() + k + 1 if exact else m.end())
+    return ''.join(out), starts, ends
+
+
 def norm(s):
-    """The single normaliser: NFKC, curly quotes and dashes to ASCII, every run of whitespace to one space."""
-    s = unicodedata.normalize('NFKC', s or '')
-    s = ''.join(_QUOTES.get(c, c) for c in s)
-    return re.sub(r'\s+', ' ', s).strip()
+    """The single normaliser, used for the anchors and the page alike when FINDING things: NFKC, curly quotes and dashes
+    to ASCII, every run of whitespace to one space."""
+    return _norm_map(s or '')[0].strip()
 
 
 def page_text(path):
-    """(normalised text of the saved page, has_marks). has_marks: change marks [- or {+ are in the text."""
+    """(the page's text with whitespace runs collapsed to one space, has_marks). Its own characters are kept: extract
+    finds the anchors on norm() of it and returns the page's characters. has_marks: change marks [- or {+ are in it."""
     raw = open(path, 'rb').read()
     if raw.startswith(b'%PDF') or path.lower().endswith('.pdf'):
-        p = subprocess.run(['pdftotext', '-enc', 'UTF-8', '-layout', path, '-'], capture_output=True)
+        try: p = subprocess.run(['pdftotext', '-enc', 'UTF-8', '-layout', path, '-'], capture_output=True)
+        except OSError as e: raise ProofError(f'pdftotext could not run on {path}: {e}')
         if p.returncode != 0: raise ProofError(f'pdftotext failed on {path}: {p.stderr.decode("utf-8", "replace")[:200]}')
         text = p.stdout.decode('utf-8', 'replace')
     else:
         from bill_readers import html_marked
         text = html_marked(raw.decode('utf-8', 'replace'))
-    text = norm(text)
+    text = re.sub(r'\s+', ' ', text).strip()
     return text, ('[-' in text or '{+' in text)
 
 
 def extract(text, number, start_words, end_words, cap=12_000):
-    """The page's own text from start_words through end_words, cut at cap characters (said so). ProofError unless each
-    anchor occurs exactly once on the page, the start comes first, and the cited number is in the heading: the
-    HEADING_WINDOW characters before start_words. A page that loads but is not the section (a search page, a block
-    page, an edition index) fails the last test."""
-    page, s, e = norm(text), norm(start_words), norm(end_words)
+    """The page's OWN text from start_words through end_words (its characters, whitespace runs collapsed to one space;
+    nothing else changed), cut at cap characters (said so). The anchors and the heading are found on norm() of the
+    page, then mapped back to the page's characters. ProofError unless each anchor occurs exactly once, the start
+    comes first, and the cited number is in the heading: the HEADING_WINDOW characters before start_words. A page that
+    loads but is not the section (a search page, a block page, an edition index) fails the last test."""
+    full, starts, ends = _norm_map(text or '')
+    page = full.strip(); lead = len(full) - len(full.lstrip())
+    s, e = norm(start_words), norm(end_words)
     for label, a in (('start_words', s), ('end_words', e)):
         if not a: raise ProofError(f'{label} is empty')
         n = page.count(a)
@@ -133,5 +160,5 @@ def extract(text, number, start_words, end_words, cap=12_000):
     num = norm(number)
     if not num or not re.search(r'(?<![\w.-])' + re.escape(num) + r'(?![\w-]|\.\d)', heading):
         raise ProofError(f'the cited number {number!r} is not in the heading ({HEADING_WINDOW} characters before start_words): not the section')
-    got = page[i:j + len(e)]
+    got = re.sub(r'\s+', ' ', (text or '')[starts[i + lead]:ends[j + lead + len(e) - 1]])
     return got if len(got) <= cap else got[:cap] + CUT_NOTE % cap
