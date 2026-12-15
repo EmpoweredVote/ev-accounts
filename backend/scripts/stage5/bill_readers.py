@@ -42,8 +42,8 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            "<citation>[, <unit>] — <proof detail>, before this bill (<date>).", its Source URL and its whole wording
            (for a deleted subsection, the whole section, labelled with the subsection); or, with a dead end younger
            than 183 days for that key, bill and date in <store>/dead-ends.jsonl, "not found ... answer cannot-read".
-           A bill with no needs gets "(none)". The block is cut at CITED_MAX (30,000) characters, said so, goes
-           through the person scrub, and counts as the bill's own section for the bill-naming check. A need with
+           A bill with no needs gets "(none)". The block is cut at CITED_MAX (30,000) characters, said so (the
+           note names each item cut short or left out), goes through the person scrub, and counts as the bill's own section for the bill-naming check. A need with
            neither a covering version nor a dead end means the lookup was skipped: exit 2, nothing written,
            "cited law not looked up for <bill>: <keys>. Run cited_law.py needs / locate / prove first."
 settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill still flagged:
@@ -297,12 +297,12 @@ def cited_block(bill, inst, store, ds, dates, state=None):
     stored version that _cited_proof.covers() the bill's date (its proof detail, source URL and whole wording: for a
     deleted subsection, the whole section, labelled with the subsection), or as "not found" when a dead end younger than
     183 days is on file for that key, bill and date (a bill with no date: its "no date" dead end). A need with neither is
-    unresolved: the lookup was skipped. Cut at CITED_MAX characters in all, said so."""
+    unresolved: the lookup was skipped. Cut at CITED_MAX characters in all, said so, naming the items cut."""
     import cited_law, _cited_proof as pf
     needs, _ = cited_law.find_needs(bill, inst.get('operative_text') or '', state)
     if not needs: return '(none)', []
     d = cited_law.bill_date(bill, ds, dates)
-    items, unresolved = [], []
+    items, labels, unresolved = [], [], []
     for n in needs:
         key, unit = n['citation_key'], n['unit']
         label = n['citation'] + ('' if unit in ('section', 'act') else f', {unit}')
@@ -312,15 +312,21 @@ def cited_block(bill, inst, store, ds, dates, state=None):
             v = max(vs, key=lambda v: (v.get('provenance') or {}).get('fetched_at') or '')
             body = '\n'.join('  ' + l if l else l for l in (v.get('text') or '').split('\n'))
             items.append(CITED_FOUND.format(label=label, detail=v['proof']['detail'], date=d)
-                         + f'\n  Source: {v["url"]}\n  ```text\n{body}\n  ```')
+                         + f'\n  Source: {v["url"]}\n  ```text\n{body}\n  ```'); labels.append(label)
         elif pf.recent_dead_end(store, key, bill, d):
-            items.append(CITED_NOT_FOUND.format(label=label))
+            items.append(CITED_NOT_FOUND.format(label=label)); labels.append(label)
         elif key not in unresolved: unresolved.append(key)
     block = '\n'.join(items)
     if len(block) > CITED_MAX:
+        # final review T6: the note names each item the cut shortens or drops, so none is lost without a word
+        at, cut = 0, []
+        for item, label in zip(items, labels):
+            if at + len(item) > CITED_MAX: cut.append(label)
+            at += len(item) + 1
         block = block[:CITED_MAX]
         if block.count('```') % 2: block += '\n  ```'
-        block += f'\n\n(The law above is cut at {CITED_MAX:,} characters; the rest is not shown.)'
+        block += (f'\n\n(The law above is cut at {CITED_MAX:,} characters; the rest is not shown. Cut short or left out: '
+                  f'{"; ".join(cut)}.)')
     return block, unresolved
 
 

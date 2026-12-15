@@ -7,7 +7,9 @@ usage: python3 -I scripts/stage5/cited_law.py needs --table <bill-table-xx.json>
        python3 -I scripts/stage5/cited_law.py locate --needs <needs.tsv> --out <run dir> [--store <dir>] [--tries-file <file>]
                                                     [--saved-root <dir>] [--worktree <dir>]
        python3 -I scripts/stage5/cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>]
-                                                    [--topic <key>]
+                                                    [--topic <key>] [--wave <dir>]
+
+Runbook: needs, then locate -> wave -> prove, repeated until locate writes no jobs (two rounds at most).
 
 needs      For each chosen bill of the table (--flagged: rows with a flag; --all; --bills: ids, comma-separated, the
            flag may repeat; --truth: the `bill` column of a tab-separated file, bills of other tables left out), reads
@@ -28,13 +30,16 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
                        before it, as in "is repealed: 237.115") removes it. In "790.33 is repealed, and 790.335 is
                        amended to read: ..." 790.335 is changed, not removed (AMEND: amended, to read:, created,
                        reenacted, added, enacted). Its kind is the governing verb's: delete-entire or repeal.
+             not one   Ohio's "That existing section(s) ... of the Revised Code is (are) hereby repealed", which repeals
+                       the old text of a section the bill's "amended to read" section replaces (OH_EXISTING).
            Citations are read by a small grammar per state (GRAMMAR: fl tn me oh mn or ky ut sc wa ca us, and nv ms
            nd). A removal section no grammar parses (no grammar for the state, a chapter, a session law), under
            MAX_UNPARSED (400) characters, is printed `UNPARSED <bill> <section text>` on stderr, never dropped; a longer
            one `UNPARSED-LONG <bill> <first 200 characters>`. A removal section whose citations are all governed by
            an amending verb is UNPARSED too. A repeal date the bill states, the verb followed straight by a date ("is
            repealed July 1, 2027", Utah's 63I-1-2xx repeal-date lists), removes nothing now: that section is printed
-           `SUNSET <bill> <section text>` instead ("is repealed on <date>" stays a need, OH-HB-319-2019). A session law named next to a parsed citation ("ORS 166.435 and section
+           `SUNSET <bill> <section text>` instead ("is repealed on <date>" stays a need, OH-HB-319-2019), also when
+           another citation of the same section is a need. A session law named next to a parsed citation ("ORS 166.435 and section
            1, chapter 50, Oregon Laws 2015", "chapter 2011-109, Laws of Florida") prints the section as UNPARSED too,
            besides the need.
            Writes --out, a TSV with the header `bill scope citation_key citation unit kind bill_date`:
@@ -42,7 +47,8 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
                            `<state>:act-<n>-<year>`: the same section in any form is one key, so it is looked up once.
                            A deleted subsection keys to its section.
              unit          section, subsection (h), subdivision (a)(4), subdivisions 1a, 1b, and 16, act: what the bill
-                           removes, for the label.
+                           removes, for the label. A leading form is read: "Subsection (3) of section 790.33" ->
+                           subsection (3).
              kind          repeal | delete-entire | act-repeal.
              bill_date     the earliest texts[].date of the bill's dataset file, LegiScan or our Open States conversion
                            (LegiScan's "0000-00-00" is no date) (<ds>/<XX>-<sid>/<XX>/*/bill/<number>.json; a dataset bill is our id as bill_skeletons.py
@@ -80,15 +86,13 @@ locate     For each need of --needs (one per bill and citation_key) with a bill_
                 no official hosts listed gets no job (`NO HOSTS`): prove writes its dead end.
            (a) and (b) write <run>/located/<key>@<bill_date>.json (the flat record prove reads) and print `LOCATED`; a
            failed (a) or (b) prints `NO STORE ACT|PATTERN FAILED <key>@<date>: <why>` and falls to (c).
-           The runaway guard counts collector RUNS per key in --tries-file (default <run>/tries.json): a run is
-           counted when wave.py's result for the key's job, <run>/collect/wave/collect-<key>.result.json, is on file
-           (printed `RAN`); the result is then moved aside (.result.run<n>.json) so the next wave runs the job again. A
-           job still pending is written again with no new count. A key with GUARD_TRIES (2) runs counted that still
-           needs a job is a fault: no job for it, `GUARD <key>` on stderr, exit 3 at the end; every other key's records
-           and jobs are still written. Runbook: run the wave (the printed NEXT command) and `prove` between two runs
-           of locate, and never run the wave for these jobs twice without locate in between (a second wave overwrites
-           the result file, and the guard counts one run where two happened). Exit 0; 2 on a broken needs file; 3 on
-           the guard.
+           The runaway guard counts collector RUNS per key from wave.py's result files on disk (collector_runs):
+           <run>/collect/wave/collect-<key>.result.json plus every .result.run<n>.json. For a key that needs a job: with
+           GUARD_TRIES (2) runs on file it is a fault: no job, `GUARD <key>` on stderr, exit 3 at the end (every other
+           key's records and jobs are still written); else a result on file is moved aside (.result.run<n>.json, with
+           its .err; printed `RAN`) so the next wave runs the job again, and the job prints `run <runs+1> of 2`.
+           --tries-file (default <run>/tries.json) only reports the counts. Exit 0; 2 on a broken needs file; 3 on the
+           guard.
 
 prove      For each need of --needs (one per bill and citation_key; a repeated pair is proven once), in order:
              1. the store (--store, default this checkout's source store): a version of law/<scope-dir>/<key>.json that
@@ -98,13 +102,20 @@ prove      For each need of --needs (one per bill and citation_key; a repeated p
                 fetches the page(s) itself into <research>/cited-law/raw/<scope-dir>/<key>@<date>.<sha8>.<ext> and
                 proves the wording is from before bill_date (edition: bracket or the no-session rule over the LegiScan datasets at --ds; history;
                 act). A proof writes or merges law/<scope-dir>/<key>.json.
-             3. a ProofError, no located record, a `none` record or an empty bill_date appends one dead end to
-                <store>/dead-ends.jsonl ({at, scope, topic_key (--topic), query_or_url "cited-law <key> for <bill>
-                (<bill_date>): <reason>", result nothing, by "cited_law.py prove"}), unless one younger than 183 days
-                for that key, bill and date is on file.
-           Prints one line per need: `PROVEN <bill> <key> <kind>: <detail>`, `REUSED <bill> <key>`, or `DEAD END <bill>
-           <key>: <reason>` (plus ` (already on file)`). Exit 0; 2 on a broken input (a needs file without the header or
-           with a row that does not parse, or a --located that is not a readable folder).
+             3. a ProofError or a `none` record appends one dead end to <store>/dead-ends.jsonl ({at, scope, topic_key
+                (--topic), query_or_url "cited-law <key> for <bill> (<bill_date>): <reason>", result nothing, by
+                "cited_law.py prove"}), unless one younger than 183 days for that key, bill and date is on file, in
+                these cases: an empty bill_date; a record locate wrote itself (<key>@<date>.json); a collector's record
+                (<key>.json) with 2 collector runs on file (collector_runs, in --wave, default
+                <dirname(located)>/collect/wave); no record at all, for a state with no official hosts or with 2 runs
+                on file. Otherwise no dead end is written (final review I1+I2): a collector's `none` or refused record
+                with fewer than 2 runs prints `RETRY <bill> <key>: <reason> (collector run <n> of 2)`, and the record is
+                moved aside (<key>.json.run<n>) after all needs so locate writes the job again; no record and fewer
+                than 2 runs prints `NOT LOOKED UP <bill> <key>` (never looked up: bill_readers.py prompts refuses it).
+           Prints one line per need: `PROVEN <bill> <key> <kind>: <detail>`, `REUSED <bill> <key>`, `DEAD END <bill>
+           <key>: <reason>` (plus ` (already on file)`), `RETRY ...` or `NOT LOOKED UP ...`. Exit 0; 4 when any RETRY or
+           NOT LOOKED UP was printed (run locate, the wave and prove again); 2 on a broken input (a needs file without
+           the header or with a row that does not parse, or a --located that is not a readable folder).
 """
 import csv, datetime, glob, hashlib, json, os, re, sys
 from urllib.parse import urlsplit
@@ -131,6 +142,13 @@ REMOVE = re.compile(rf'(?:is|are)\s+(?:hereby\s+)?repealed|:\s*repealed\b|{DELET
 DELETING = re.compile(rf'deleting (?:the |said )?({UNITS})s?\b\s*((?:\(\w{{1,5}}\))+)?', re.I)
 # a sunset of the bill's own words: "This chapter shall remain in effect only until January 1, 2030, and as of that date is repealed."
 SELF = re.compile(rf'\b[Tt]his {UNITS}\b(?:\s*\([\w()]+\))?(?:[^.]|\.(?=\d))*?\b(?:is|are)\s+(?:hereby\s+)?repealed(?:[^.]|\.(?=\d))*\.?')
+# Ohio's boilerplate after an amendment, "That existing sections 9.68 and 2923.12 of the Revised Code are hereby
+# repealed.", repeals the old text the bill's own "amended to read" section replaces: no section is removed, so it is
+# not a need (final review M4). "That section 9.68 of the Revised Code is hereby repealed" (no "existing") still is.
+OH_EXISTING = re.compile(r'\bThat existing sections?\b(?:[^.]|\.(?=\d))*?\bof the (?:Ohio )?Revised Code,?\s+(?:is|are)\s+hereby\s+repealed\.?', re.I)
+# the unit a citation's lead names: "Subsection (3) of section 790.33", "Paragraph (b) of subsection (3) of section ..."
+# (final review M1)
+LEAD = re.compile(r'((?:\b(?:sub)?(?:section|paragraph|subparagraph|division|subdivision)\s+(?:\(\w{1,5}\))+\s+of\s+)+)$', re.I)
 SESSION_LAW = re.compile(r'Oregon Laws \d{4}|Session Laws|Public Acts of \d{4}|Laws of \d{4}|Laws of [A-Z][a-z]+|Statutes of \d{4}|\b\d{4} c \d+ s \d+|\bP\.?L\.? \d{4}', re.I)
 # a clause that only describes the cited section before its removal verb ("Section 97-37-31, ..., which creates the
 # misdemeanor offense of ..., is repealed."): counted with the citation, not as new words (MS-HB-912-2023, 2026-12-15)
@@ -231,6 +249,9 @@ def _form(state, form, text):
             n, suf = _split_num(item)
             raw = m.group(0).strip().rstrip(',') if len(items) == 1 else fmt.format(n=n + suf)
             extra = ''
+            lead = LEAD.search(text[:m.start()]) if len(items) == 1 else None
+            if lead:   # "Subsection (3) of section 790.33, Florida Statutes, is repealed": the bill removes subsection (3)
+                extra = re.sub(r'\s+', ' ', re.sub(r'\s+of\s*$', '', lead.group(1))).strip().lower()
             if suf and re.match(r'\s*[Ss]ubsections?\b', m.group(0)):   # Utah: Subsections 53-5a-502(7) and (10)(d)
                 more = re.match(r'(?:,?\s*and\s+(?:\(\w{1,5}\))+)*', text[m.end():]).group(0)
                 extra = ('subsections ' if more else 'subsection ') + suf + more
@@ -284,10 +305,10 @@ def unit_of(body, extra, suf, act):
 
 
 def verbs(text):
-    """[(start, end, removes, deletes)] of every removal or amending verb in text, in order."""
-    v = [(m.start(), m.end(), not SUNSET.match(text, m.start()), bool(DELETE.match(text, m.start()) or DELETE.fullmatch(m.group(0))))
-         for m in REMOVE.finditer(text)]
-    v += [(m.start(), m.end(), False, False) for m in AMEND.finditer(text)]
+    """[(start, end, removes, deletes, sunset)] of every removal or amending verb in text, in order."""
+    v = [(m.start(), m.end(), not SUNSET.match(text, m.start()), bool(DELETE.match(text, m.start()) or DELETE.fullmatch(m.group(0))),
+          bool(SUNSET.match(text, m.start()))) for m in REMOVE.finditer(text)]
+    v += [(m.start(), m.end(), False, False, False) for m in AMEND.finditer(text)]
     return sorted(v)
 
 
@@ -299,38 +320,46 @@ def governing(vs, start, end):
     return before[-1] if before else None
 
 
+def own_words(text):
+    """text without the bill's own sunsets (SELF) and Ohio's "That existing sections ... are hereby repealed" (OH_EXISTING)."""
+    return OH_EXISTING.sub('', SELF.sub('', text))
+
+
 def scan(bill, state, operative_text):
-    """[(needs, (tag, text) or None, hit, section text)] for each section of the bill; tag UNPARSED, UNPARSED-LONG or SUNSET."""
+    """[(needs, [(tag, text)], hit, section text)] for each section of the bill; tag UNPARSED, UNPARSED-LONG or SUNSET.
+    A section with needs can carry tags too: a session law beside a parsed citation (UNPARSED), or a citation in it
+    whose verb is a repeal date the bill states (SUNSET; final review T7: never a silent skip)."""
     txt = (operative_text or '').strip()
     parts = [x.strip() for x in SPLIT.split(txt) if x.strip()] or [txt]
     out = []
     for part in parts:
         label, body = head_body(part)
-        rest = SELF.sub('', part)
-        if not REMOVE.search(rest): out.append(([], None, False, part)); continue
-        body_t = SELF.sub('', body)
+        rest = own_words(part)
+        if not REMOVE.search(rest): out.append(([], [], False, part)); continue
+        body_t = own_words(body)
         cites, base, from_label = citations(state, body_t), body_t, False
         if not cites: cites, from_label = citations(state, label), True
         if not cites:
             un = ('UNPARSED', part) if len(part) < MAX_UNPARSED else ('UNPARSED-LONG', one_line(part)[:LONG_CHARS])
-            out.append(([], un, False, part)); continue
+            out.append(([], [un], False, part)); continue
         if from_label: gaps = [body_t]
         else:
             spans = sorted([(c[0], c[1]) for c in cites] + [(m.start(), m.end()) for m in WHICH.finditer(base)])
             ends = [0] + [e for _, e in spans]; starts = [s for s, _ in spans] + [len(base)]
             gaps = [base[a:b] for a, b in zip(ends, starts) if b > a]
-        if any(len(g.strip()) >= MAX_GAP for g in gaps): out.append(([], None, False, part)); continue
+        if any(len(g.strip()) >= MAX_GAP for g in gaps): out.append(([], [], False, part)); continue
         vs = verbs(rest) if from_label else verbs(base)   # a label's citation: the section's own verb (": repealed")
-        needs = []
+        needs, sunset = [], False
         for start, end, key, raw, extra, suf in cites:
             g = vs[0] if from_label and vs else governing(vs, start, end)
+            if g and g[4]: sunset = True                # a repeal date the bill states: printed SUNSET below
             if not g or not g[2]: continue          # governed by an amending verb: the section changes it, not removes it
             act = extra == 'act'
             needs.append(dict(bill=bill, citation_key=key, citation=raw, unit=unit_of(body_t, '' if act else extra, suf, act),
                               kind='act-repeal' if act else ('delete-entire' if g[3] else 'repeal')))
-        if not needs: out.append(([], ('SUNSET' if SUNSET.search(base) else 'UNPARSED', part), False, part)); continue
+        if not needs: out.append(([], [('SUNSET' if SUNSET.search(base) else 'UNPARSED', part)], False, part)); continue
         other = SESSION_LAW.search(AS_AMENDED.sub('', body_t))
-        out.append((needs, ('UNPARSED', part) if other else None, True, part))
+        out.append((needs, ([('UNPARSED', part)] if other else []) + ([('SUNSET', part)] if sunset else []), True, part))
     return out
 
 
@@ -345,7 +374,7 @@ def find_needs(bill_id, operative_text, state=None, tagged=False):
             k = (n['citation_key'], n['unit'], n['kind'])
             if k in seen: continue
             seen.add(k); needs.append({**n, 'scope': scope, 'bill_date': None})
-        if un: unparsed.append(un if tagged else un[1])
+        for u in un: unparsed.append(u if tagged else u[1])
     return needs, unparsed
 
 
@@ -441,7 +470,8 @@ def needs_cmd():
           f'{len({r["citation_key"] for r in rows})} citation keys, {n_un} unparsed, {n_nodate} without a date -> {out}', file=sys.stderr)
 
 
-PROVE_USAGE = 'cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>] [--topic <key>]'
+PROVE_USAGE = ('cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>] [--topic <key>] '
+               '[--wave <dir>]')
 
 
 def load_needs(needs_f, cmd):
@@ -458,8 +488,9 @@ def load_needs(needs_f, cmd):
 
 
 def located_record(located, key, bill_date):
-    """The located record for key: <key>@<bill_date>.json first (a record for that bill's date), then <key>.json; None
-    when neither exists. A file that is not a JSON object for this key raises ProofError."""
+    """(record, file name) for key: <key>@<bill_date>.json first (a record locate wrote itself for that bill's date: the
+    store's act or the edition pattern), then <key>.json (a collector's); (None, None) when neither exists. A file that
+    is not a JSON object for this key raises ProofError."""
     base = key.replace(':', '-')
     for name in ([f'{base}@{bill_date}.json'] if bill_date else []) + [f'{base}.json']:
         p = os.path.join(located, name)
@@ -468,18 +499,20 @@ def located_record(located, key, bill_date):
         except (OSError, ValueError) as e: raise _cited_proof.ProofError(f'the located record {name} is unreadable: {e}')
         if not isinstance(rec, dict) or rec.get('citation_key') != key:
             raise _cited_proof.ProofError(f'the located record {name} is not for {key}')
-        return rec
-    return None
+        return rec, name
+    return None, None
 
 
 def prove_cmd():
     needs_f = opt('--needs', required=True, usage=PROVE_USAGE); located = opt('--located', required=True, usage=PROVE_USAGE)
     research = opt('--research', required=True, usage=PROVE_USAGE)
     store, ds, topic = opt('--store', bill_table.STORE), opt('--ds'), opt('--topic')
+    wave_dir = opt('--wave') or os.path.join(os.path.dirname(os.path.abspath(located)), 'collect', 'wave')
     rows = load_needs(needs_f, 'prove')
     if not os.path.isdir(located) or not os.access(located, os.R_OK | os.X_OK):
         print(f'cited_law prove: --located {located} is not a readable folder', file=sys.stderr); sys.exit(2)
-    seen, n = set(), {'PROVEN': 0, 'REUSED': 0, 'DEAD END': 0}
+    seen, n, retry = set(), {'PROVEN': 0, 'REUSED': 0, 'DEAD END': 0, 'RETRY': 0, 'NOT LOOKED UP': 0}, {}
+    recs = {}   # final review I1+I2: each key's record is read once
     for r in rows:
         bill, scope, key, d = r['bill'].strip(), r['scope'].strip(), r['citation_key'].strip(), (r['bill_date'] or '').strip()
         if (bill, key) in seen: continue
@@ -487,19 +520,45 @@ def prove_cmd():
         law = _cited_proof.load_law(store, scope, key)
         if d and law and any(_cited_proof.covers(v, d) for v in law['versions']):
             _cited_proof.add_cited_by(store, scope, key, bill); print(f'REUSED {bill} {key}'); n['REUSED'] += 1; continue
+        runs, name = collector_runs(wave_dir, key), None
         try:
             if not d: raise _cited_proof.ProofError('no bill_date (from a structured field only): cannot be proven')
-            loc = located_record(located, key, d)
-            if loc is None: raise _cited_proof.ProofError('no located record after the collector\'s tries')
+            if (key, d) not in recs:
+                try: recs[(key, d)] = located_record(located, key, d) + (None,)
+                except _cited_proof.ProofError as e: recs[(key, d)] = (None, f"{key.replace(':', '-')}.json", e)
+            loc, name, bad = recs[(key, d)]
+            if bad: raise bad
+            if loc is None:
+                # final review I1+I2: a need never looked up is not a dead end (spec anti-goal: no silent skip)
+                if not ALLOWED_HOSTS.get(key.split(':')[0]):
+                    raise _cited_proof.ProofError(f'no official hosts are listed for {key.split(":")[0]} (_cited_page.ALLOWED_HOSTS): nothing can be looked up')
+                if runs < GUARD_TRIES:
+                    print(f'NOT LOOKED UP {bill} {key}: no located record and {runs} collector run(s) on file ({wave_dir}): run locate and the wave')
+                    n['NOT LOOKED UP'] += 1; continue
+                raise _cited_proof.ProofError(f'no located record after {runs} collector runs')
             if 'none' in loc: raise _cited_proof.ProofError(f'the collector found nothing: {one_line(str(loc["none"]))}')
             v = _cited_proof.prove(loc, d, os.path.join(research, 'cited-law', 'raw', scope.replace(':', '-')), ds)
         except _cited_proof.ProofError as e:
             reason = one_line(str(e))
+            if name and '@' not in name and runs < GUARD_TRIES:
+                # a collector's record (undated <key>.json) that is `none` or refused, with its second try left
+                print(f'RETRY {bill} {key}: {reason} (collector run {runs} of {GUARD_TRIES})')
+                retry[key] = runs; n['RETRY'] += 1; continue
             got = _cited_proof.append_dead_end(store, scope, key, bill, d, reason, topic)
             print(f'DEAD END {bill} {key}: {reason}' + (' (already on file)' if got == 'already on file' else '')); n['DEAD END'] += 1; continue
         _cited_proof.upsert_law(store, scope, key, r['citation'].strip(), v, bill)
         print(f"PROVEN {bill} {key} {v['proof']['kind']}: {v['proof']['detail']}"); n['PROVEN'] += 1
-    print(f"cited_law prove: {len(seen)} needs, {n['PROVEN']} proven, {n['REUSED']} reused, {n['DEAD END']} dead ends -> {store}", file=sys.stderr)
+    for key, k in sorted(retry.items()):   # so locate writes the key's job again, for its second run
+        p = os.path.join(located, f"{key.replace(':', '-')}.json")
+        if os.path.exists(p):
+            to = f'{p}.run{k}'
+            while os.path.exists(to): to += '.again'
+            os.replace(p, to); print(f'MOVED ASIDE {key}: {os.path.basename(to)} (its second collector run comes next)')
+    print(f"cited_law prove: {len(seen)} needs, {n['PROVEN']} proven, {n['REUSED']} reused, {n['DEAD END']} dead ends, {n['RETRY']} to retry, "
+          f"{n['NOT LOOKED UP']} not looked up -> {store}", file=sys.stderr)
+    if n['RETRY'] or n['NOT LOOKED UP']:
+        print('cited_law prove: run locate, the wave and prove again (exit 4): bill_readers.py prompts refuses these needs until then', file=sys.stderr)
+        sys.exit(4)
 
 
 LOCATE_USAGE = ('cited_law.py locate --needs <needs.tsv> --out <run dir> [--store <dir>] [--tries-file <file>] [--saved-root <dir>] '
@@ -572,28 +631,19 @@ def _edition_page(url, pages, name, state):
     serves <dir>/<host>/<path>[__<query>] in place of the live page, with the real URL as the effective URL (so the host
     check still runs)."""
     root = os.environ.get('STAGE5_TEST_PAGES') if os.environ.get('STAGE5_TEST') == '1' else None
-    if not root: path, _ = fetch(url, pages, name, state)
+    if not root: path = fetch(url, pages, name, state)[0]
     else:
         u = urlsplit(url)
         local = os.path.join(root, u.hostname or '', u.path.lstrip('/')) + ('__' + re.sub(r'[^\w.=-]', '_', u.query) if u.query else '')
         old = os.environ.get('STAGE5_TEST_EFFECTIVE'); os.environ['STAGE5_TEST_EFFECTIVE'] = url
-        try: path, _ = fetch('file://' + local, pages, name, state)
+        try: path = fetch('file://' + local, pages, name, state)[0]
         finally:
             if old is None: os.environ.pop('STAGE5_TEST_EFFECTIVE', None)
             else: os.environ['STAGE5_TEST_EFFECTIVE'] = old
     return open(path, 'rb').read().decode('utf-8', 'replace'), page_text(path)[0]
 
 
-def _section_words(raw, num, site):
-    """The words of the section's text on an edition page, by the site's heading pattern: from after the heading's number
-    to the end pattern (Florida's History line, Minnesota's history block, the US Code's source credit)."""
-    from bill_readers import html_marked
-    m = re.search(site['start'](num), raw)
-    if not m: raise ProofError(f'the page has no section heading for {num} (the site\'s pattern)')
-    e = re.compile(site['end'], re.S).search(raw, m.end())
-    if not e: raise ProofError(f'the section {num} has no end on the page (the site\'s pattern)')
-    words = re.sub(r'\s+', ' ', html_marked(raw[m.end():e.end()])).strip().split(' ')
-    return [w for w in words if w]
+_section_words = _cited_proof.section_words   # the site's section pattern; prove checks the anchors against it too (final review I3)
 
 
 def edition_from_pattern(key, bill_date, pages):
@@ -627,8 +677,6 @@ def locate_cmd():
     located, collect, pages = (os.path.join(R, d) for d in ('located', 'collect', 'pages'))
     tries_f = opt('--tries-file') or os.path.join(R, 'tries.json')
     rows = load_needs(needs_f, 'locate')
-    try: tries = json.load(open(tries_f)) if os.path.exists(tries_f) else {}
-    except (OSError, ValueError) as e: print(f'cited_law locate: {tries_f} is unreadable: {e}', file=sys.stderr); sys.exit(2)
     records, jobs, seen, done = {}, {}, set(), set()
     for r in rows:
         bill, scope, key, d, kind = (r[c].strip() for c in ('bill', 'scope', 'citation_key', 'bill_date', 'kind'))
@@ -652,22 +700,23 @@ def locate_cmd():
         if why: print(f'{how} {key}@{d}: {one_line(why)}')
         if not ALLOWED_HOSTS.get(state): print(f'NO HOSTS {key}: no official hosts are listed for {state} (_cited_page.ALLOWED_HOSTS): prove writes its dead end'); continue
         j = jobs.setdefault(key, {'scope': scope, 'citation': r['citation'].strip(), 'dates': set()}); j['dates'].add(d)
-    # The guard counts collector RUNS (spec "Where it runs", Spend; fix round 1, I3): a run is counted when wave.py's
-    # result for the key's job (<run>/collect/wave/collect-<key>.result.json) is on file, and the result is then moved
-    # aside (.result.run<n>.json, with its .err) so the next wave runs the job again. A job still pending (no result)
-    # is written again without a new count.
+    # The guard counts collector RUNS from wave.py's result files on disk (final review I1+I2): collector_runs() counts
+    # <run>/collect/wave/collect-<key>.result.json and every .result.run<n>.json moved aside before. tries.json only
+    # reports those counts. A key that still needs a job after GUARD_TRIES runs is a fault. Otherwise a result on file
+    # is moved aside (with its .err) so the next wave runs the job again: wave.py skips a job whose result shows success.
     wave_dir = os.path.join(collect, 'wave')
-    counted = False
-    for key in sorted(jobs):
-        res = os.path.join(wave_dir, f"collect-{key.replace(':', '-')}.result.json")
-        if os.path.exists(res):
-            tries[key] = tries.get(key, 0) + 1; counted = True
-            stem, n = res[:-len('.result.json')], tries[key]
-            os.replace(res, f'{stem}.result.run{n}.json')
-            if os.path.exists(f'{stem}.err'): os.replace(f'{stem}.err', f'{stem}.err.run{n}')
-            print(f'RAN {key}: collector run {tries[key]} of {GUARD_TRIES} counted, and it left no located record')
-    over = sorted(k for k in jobs if tries.get(k, 0) >= GUARD_TRIES)
+    runs = {k: collector_runs(wave_dir, k) for k in jobs}
+    over = sorted(k for k in jobs if runs[k] >= GUARD_TRIES)
     for k in over: del jobs[k]
+    for key in sorted(jobs):
+        stem = os.path.join(wave_dir, f"collect-{key.replace(':', '-')}")
+        if os.path.exists(f'{stem}.result.json'):
+            n = runs[key]
+            while os.path.exists(f'{stem}.result.run{n}.json'): n += 1
+            os.replace(f'{stem}.result.json', f'{stem}.result.run{n}.json')
+            if os.path.exists(f'{stem}.err'): os.replace(f'{stem}.err', f'{stem}.err.run{n}')
+            print(f'RAN {key}: collector run {runs[key]} of {GUARD_TRIES} is on file and left no located record; its result is moved aside '
+                  f'({os.path.basename(stem)}.result.run{n}.json) so the wave runs the job again')
     os.makedirs(located, exist_ok=True); os.makedirs(collect, exist_ok=True)
     for name, rec in records.items(): _cited_proof._write(os.path.join(located, name), rec)
     T = sp.template(sp.worktree(), COLLECT_TEMPLATE) if jobs else ''
@@ -679,19 +728,29 @@ def locate_cmd():
                                             'BILL_DATE': min(j['dates']), 'HOSTS': ', '.join(ALLOWED_HOSTS[state]),
                                             'OUT': os.path.join(located, f'{base}.json')}, COLLECT_TEMPLATE))
         lines.append('\t'.join([f'collect-{base}', prompt, COLLECT_MODEL, COLLECT_TOOLS]))
-        tries.setdefault(key, 0)
-        print(f'COLLECT {key}: {prompt} (run {tries[key] + 1} of {GUARD_TRIES} when the wave runs it)')
+        print(f'COLLECT {key}: {prompt} (run {runs[key] + 1} of {GUARD_TRIES})')
     jobs_f = os.path.join(collect, 'jobs.tsv')
     open(jobs_f, 'w').write('\n'.join(lines) + '\n')
-    if jobs or counted: _cited_proof._write(tries_f, tries)
+    if runs:   # report only: the guard reads the result files, never this
+        try: tries = json.load(open(tries_f)) if os.path.exists(tries_f) else {}
+        except (OSError, ValueError): tries = {}
+        tries.update(runs); _cited_proof._write(tries_f, tries)
     if jobs:
-        print(f'NEXT python3 -I scripts/stage5/wave.py {jobs_f} --out {wave_dir} --add-dir {located}, then cited_law.py prove, '
-              f'before locate runs again. Never run this wave twice without locate in between: the guard would undercount.')
+        print(f'NEXT python3 -I scripts/stage5/wave.py {jobs_f} --out {wave_dir} --add-dir {located}, then cited_law.py prove, then '
+              f'locate again: repeat until locate writes no jobs (two rounds at most).')
     print(f'cited_law locate: {len(seen)} needs, {len(records)} located records, {len(jobs)} collector jobs, {len(over)} guarded -> {R}', file=sys.stderr)
     for k in over:
-        print(f'GUARD {k}: {tries[k]} collector runs were counted for it ({tries_f}) and it still has no located record, proof or dead '
+        print(f'GUARD {k}: {runs[k]} collector runs are on file for it ({wave_dir}) and it still has no located record, proof or dead '
               f'end. A fault, not a search to repeat: no job written for it, nothing spent on it.', file=sys.stderr)
     if over: sys.exit(3)
+
+
+def collector_runs(wave_dir, key):
+    """The collector runs on file for key (final review I1+I2): wave.py's result for its job,
+    <wave_dir>/collect-<key>.result.json, plus each .result.run<n>.json locate moved aside. Read by locate (the guard)
+    and prove (whether a failed collector record gets its second try)."""
+    stem = os.path.join(wave_dir, f"collect-{key.replace(':', '-')}")
+    return int(os.path.exists(f'{stem}.result.json')) + len(glob.glob(glob.escape(stem) + '.result.run*.json'))
 
 
 if __name__ == '__main__':

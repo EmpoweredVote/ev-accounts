@@ -6,10 +6,10 @@ WebSearch, WebFetch and Write only. The agent finds WHERE the wording is; it nev
 cited number in the heading before start_words, each anchor exactly once, and the proof. A field the page does not
 bear out is a dead end, never a guess shown to a reader.
 Slots: {{KEY}} {{CITATION}} {{STATE}} {{BILL_DATE}} {{HOSTS}} {{OUT}}.
-Runbook: run the wave (the NEXT command locate prints, --out <run>/collect/wave) and `cited_law.py prove` between two
-runs of `locate`. locate counts a collector run from the wave's result file; two counted runs that leave a key with no
-located record, proof or dead end stop it with GUARD (exit 3). Never run the wave for these jobs twice without
-`locate` in between: a second wave overwrites the result file and the guard undercounts.
+Runbook: locate -> wave -> prove, repeated until locate writes no jobs (two rounds at most). A citation gets two
+collector runs: when the first record is `none` or `prove` refuses it, `prove` prints RETRY (exit 4) and moves the
+record aside, and the next `locate` writes the job again. Runs are counted from the wave's result files on disk
+(<run>/collect/wave/collect-<key>.result*.json); a key that still needs a job after two is a fault (GUARD, exit 3).
 -->
 # Find where the official wording of one statute section can be read
 
@@ -33,15 +33,18 @@ the page before you name it.
 
 ## The three ways the wording can be proven (pick one)
 
-**edition.** Two official dated editions of the code hold the section with the same wording: edition N, whose
+**edition.** `edition` is accepted only for Florida, Minnesota and the US Code, whose edition cut-offs the script
+holds; for any other state an `edition` record is refused, whatever cut-offs it gives. Two official dated editions of
+the code hold the section with the same wording: edition N, whose
 cut-off (the date of the last law it includes) is before {{BILL_DATE}}, and edition N+1, whose cut-off is after it.
 Give edition N's page as `url` with its cut-off as `cutoff`, and edition N+1's page as `url2` with `cutoff2`. Each
-URL must name its edition year. When N+1 is not published, or no longer holds the section, leave `url2` and
+URL must name its edition year, and each cut-off must be exactly the script's date for that edition. When N+1 is not published, or no longer holds the section, leave `url2` and
 `cutoff2` out; the script then checks that no session of the legislature met between N's cut-off and the bill.
 
 **history.** The section's own history line on a page that shows the section as of a date at or after
-{{BILL_DATE}}: normally the state's current-law page for the section (Maine "SECTION HISTORY", Ohio "Effective:",
-Kentucky "History:", Utah's effective date). The script reads the history block itself: it runs from the end of the
+{{BILL_DATE}}: normally the state's current-law page for the section. The script accepts a current-law page only for
+Maine ("SECTION HISTORY"), Kentucky ("Effective:" / "History:") and Ohio (the "Available Versions" list after "Last
+updated"); Utah's current page carries no section text, and its dated version files are not today's law. The script reads the history block itself: it runs from the end of the
 section's text (your `end_words`) to the end of the page, or to a known end marker such as Maine's "The Revisor's
 Office cannot provide legal advice". **Every year in that whole block must be before the bill's year** and every
 full date before {{BILL_DATE}}; a year equal to the bill's year is not proof. Copy one line of that history as
@@ -67,7 +70,10 @@ Two examples from the design:
 
 - `start_words`: the first 8 to 15 words of the section's text, right after its heading (the heading holds the
   section number; the script checks that the cited number is in the 300 characters before `start_words`).
-- `end_words`: the last 8 to 15 words of the section's text (for `history`, the words just before the history block).
+- `end_words`: the last 8 to 15 words of the WHOLE section's text, never the end of one subsection (for `history`, the
+  words just before the history block: the script refuses the record unless the page's history marker follows them,
+  such as Maine's "SECTION HISTORY", Kentucky's "Effective:" or Ohio's "Last updated"; for `edition`, the last words of
+  the section's history line, as the site's own page marks the section).
 - Each must occur exactly once on the page. Copy them exactly as the page shows them; do not fix spelling, spacing or
   punctuation.
 

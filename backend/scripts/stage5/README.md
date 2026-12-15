@@ -297,29 +297,39 @@ prompts, in this order, from `backend/`. `<run>` is a new folder per run (for ex
 
 ```
 python3 -I scripts/stage5/cited_law.py needs --table <bill-table-xx.json> --flagged --ds <legiscan ds> [--dates <tsv>] --out <run>/needs.tsv
+# then locate -> wave -> prove, repeated until locate writes no jobs (two rounds at most):
 python3 -I scripts/stage5/cited_law.py locate --needs <run>/needs.tsv --out <run>
 python3 -I scripts/stage5/wave.py <run>/collect/jobs.tsv --out <run>/collect/wave --add-dir <run>/located     # only when locate wrote jobs
 python3 -I scripts/stage5/cited_law.py prove --needs <run>/needs.tsv --located <run>/located --research <research root> --ds <legiscan ds> --topic <key>
 ```
 
-then `bill_readers.py prompts ... --ds <legiscan ds> [--dates <tsv>]` as usual (the same `--ds` and `--dates`, so it
+then, once `prove` exits 0, `bill_readers.py prompts ... --ds <legiscan ds> [--dates <tsv>]` as usual (the same `--ds` and `--dates`, so it
 finds the same bill dates).
 
-- **needs** prints one line per bill date (`DATE <bill> <date> <source>`), and on stderr every removal it could not
-  turn into a need: `UNPARSED` (a session law, a chapter, a staff summary), `UNPARSED-LONG`, and `SUNSET` (a repeal
-  date the bill states, "is repealed July 1, 2027", as in Utah's 63I-1-2xx lists). `NO DATE <bill>`: no structured
+- **needs** prints on stderr one line per bill date (`DATE <bill> <date> <source>`, or `NO DATE <bill>`), and every
+  removal it could not turn into a need: `UNPARSED` (a session law, a chapter, a staff summary), `UNPARSED-LONG`, and
+  `SUNSET` (a repeal date the bill states, "is repealed July 1, 2027", as in Utah's 63I-1-2xx lists; also printed for
+  a section that has a need beside it). Ohio's "That existing sections ... are hereby repealed" (the old text of a
+  section the bill amends) is not a need. `NO DATE <bill>`: no structured
   date; give one in `--dates` (`bill  date  source`, the source naming the record, never prose) or leave it. Several
   tables: run it once per table and join the files under one header. `--truth <tsv>` picks the calibration bills.
 - **locate** writes `<run>/located/<key>@<bill_date>.json` itself for an act in the store and for the dated-edition
   states (Florida, Minnesota, US Code), fetching their pages into `<run>/pages`; every other citation gets one Sonnet
   collector job in `<run>/collect/jobs.tsv` (`<run>/collect/<key>.md`), which writes `<run>/located/<key>.json`. A
   collector never supplies the wording, only where to read it.
-- **prove** fetches each page itself, saves it under `<research root>/cited-law/raw/<scope-dir>/<key>@<date>.<sha8>.<ext>`
+- **prove** judges each page by the URL that served it, and refuses an edition proof outside Florida, Minnesota and
+  the US Code (a collector's cut-off is never proof) and anchors that do not span the whole section (the site's
+  section pattern, or Maine's, Kentucky's and Ohio's history marker right after `end_words`; Utah has none). It
+  fetches each page itself, saves it under `<research root>/cited-law/raw/<scope-dir>/<key>@<date>.<sha8>.<ext>`
   (not committed), and writes either a proven version to `backend/data/source-store/law/<scope-dir>/<key>.json` or a
   dead end to `backend/data/source-store/dead-ends.jsonl`. Commit both. `npm run source-store -- validate` checks them.
-- **The guard.** At most two collector runs per citation per `<run>` (`<run>/tries.json`); a third stops `locate`
-  with `GUARD <key>` and exit 3, and nothing more is spent. Never run the wave twice without `locate` in between. A
-  dead end is not looked up again for 183 days.
+- **Two runs per citation, then the guard.** A collector's `none` record, or one `prove` refuses, after its first run
+  is not a dead end: `prove` prints `RETRY <bill> <key>` (exit 4) and moves the record aside, and the next `locate`
+  writes the job again (`run 2 of 2`). A need with no record and no run is `NOT LOOKED UP` (exit 4), never a dead
+  end. After the second run `prove` writes the dead end. Runs are counted from the wave's result files
+  (`<run>/collect/wave/collect-<key>.result*.json`; `<run>/tries.json` only reports them). A key that still needs a
+  job after two runs stops `locate` with `GUARD <key>` and exit 3, and nothing more is spent. A dead end is not looked
+  up again for 183 days.
 - `prompts` refuses (exit 2) a flagged bill with a need that has neither a proven version nor a dead end: the lookup
   was skipped.
 - First live run (gun-policy truth bills, 2026-12-15): `.planning/research/cited-law/RESULTS.md`; limits met are in

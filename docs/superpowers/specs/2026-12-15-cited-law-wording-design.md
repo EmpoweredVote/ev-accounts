@@ -387,9 +387,11 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
 ### The runaway guard counts runs, not jobs written
 - Fix round 1 (I3): a collector run is counted when wave.py's result file for the job is on file
   (`<run>/collect/wave/collect-<key>.result.json`). Re-running `locate` before the wave writes the same job again
-  without a count. The runbook is: `locate`, the wave, `prove`, then `locate` again. Never run the wave twice
-  without `locate` in between: the second run overwrites the result file, and the guard counts one run where two
-  happened.
+  without a count.
+- **Superseded by the final review fix wave (I1+I2, 2026-12-15):** the count is the result files on disk
+  (`collect-<key>.result.json` plus each `.result.run<n>.json` that `locate` moved aside), read by `locate` and
+  `prove` alike; `tries.json` only reports it. The runbook is `locate` -> wave -> `prove`, repeated until `locate`
+  writes no jobs (two rounds at most).
 
 ### Utah: older versions are not plain pages
 - `le.utah.gov/xcode/...` loads its sections and their dated versions through scripts; plain fetches return the
@@ -458,13 +460,13 @@ Run folder `.planning/research/cited-law/run-2026-12-15/`, results in `.planning
   it, so both Kentucky collectors (KRS 237.115, KRS 65.870) wrote `none` without anchors. Not tried: giving the
   collector a PDF text tool, or a Kentucky `locate` pattern (chapter list to section id, anchors from `pdftotext`).
   KRS 237.115 would still meet the 2026 budget-reference limit above.
-- **A citation gets one collector try, not two.** `prove` turns a `none` record, or a record it refuses (Maine 25
+- **A citation gets one collector try, not two** (closed by the final review fix wave, below). `prove` turns a `none` record, or a record it refuses (Maine 25
   MRSA §2004: the collector's `end_words` occur twice on the page), into a dead end, and `locate` then skips the key
   for 183 days; the located record also stays on file in the run folder. So the second try the guard allows is never
   made, and the guard is never reached. §2004's own history ends "PL 2015, c. 327, §5 (AMD)", so a record with
   unique anchors would very likely prove it for both Maine bills. Not tried: letting `locate` re-run a key whose
   dead end this same run wrote from a collector record, while it has a try left.
-- **The guard's count skips keys that no longer need a job.** `locate` counts a collector run only for a key it
+- **The guard's count skips keys that no longer need a job** (closed by the final review fix wave, below). `locate` counts a collector run only for a key it
   is about to write a job for; a key whose collector left a record is skipped first (`ON FILE`). After this run's
   wave, `tries.json` still reads 0 for all 12 keys that ran once, and the 12 result files were not moved aside. No
   extra run follows from it here (the jobs file is rewritten empty), but the count is not a record of runs.
@@ -479,6 +481,48 @@ Run folder `.planning/research/cited-law/run-2026-12-15/`, results in `.planning
 - **ME-LD-1049-2025's date** came from `--dates`: the Open States 2026-11 dump's first action of the bill (2025-03-12,
   classification `receipt`, "Received by the Clerk of the House on March 12, 2025"). The legislature's own as-filed
   PDF (`getPDF.asp?paper=HP0678&item=1&snum=132`) says the same.
+
+### Final review fix wave (2026-12-15): limits met
+Second round of the same run folder, after the final whole-branch review's fixes (`final-fix-report.md` in the
+plan's working folder): the 21 collector-sourced dead ends of the first round were retired, then `prove` (all 9
+collector keys RETRY), `locate` (9 jobs, `run 2 of 2`), the wave (9 Sonnet collectors) and `prove`; a last `locate`
+wrote no jobs.
+
+- **An edition proof needs the site's own cut-offs.** A collector's `cutoff`/`cutoff2` is never proof: `edition` is
+  refused outside Florida, Minnesota and the US Code (EDITION_SITES), before any page is fetched. The reviewer's
+  repro (a Tennessee record with two identical pages and invented cut-offs) was PROVEN before. Check
+  `cited_proof_edition_refuses_a_collector_cutoff`.
+- **Anchors must span the whole section.** On an edition page the extract must equal the words the site's own
+  section pattern marks (heading to history line or source credit; for a history record, heading to where the
+  history element starts). On a current-law page the state's history marker must follow `end_words` straight away;
+  the markers were read off live pages with curl on 2026-12-15: Maine `SECTION HISTORY` after the last subsection's
+  bracketed note (`title25sec2003-A.html`, `title25sec2004.html`), Kentucky `Effective:` (KRS 275.345 `id=49020`,
+  KRS 237.115 `id=48603`, KRS 65.870 `id=40556`), Ohio `Last updated` (`section-9.68`, `section-2923.12`).
+  **Utah has no marker:** its current-law page (`xcode/Title76/Chapter10/76-10-S500.html`) is a script shell with no
+  section text, and a dated version file (`C76-7-S313_2023050320230503.html`) is not today's law (it stays the 2023
+  version after a later change), so CURRENT_PAGE now refuses that file form and every Utah history proof is refused.
+  Not tried: the version list behind `code.js` (it would date each version). Checks `cited_proof_refuses_a_cut_section`.
+- **The served URL is judged.** `fetch` returns curl's final URL; a page served from another edition year than its
+  record names is refused, and a current-page history must be served from the current-page form. Found on the live
+  run: `scstatehouse.gov` serves `bills/3594.htm` from `bills/3594`, so a URL year is read only when it is a
+  plausible year (19xx or 20xx), not a bill number. Check `cited_proof_judges_the_served_url`.
+- **Two collector runs per citation, and no silent skip.** `prove` writes a dead end for a collector's record only
+  after two runs are on file; before that it prints RETRY and moves the record aside, and a need with no record and
+  no run prints NOT LOOKED UP (exit 4; `bill_readers.py prompts` refuses it). Second-round results: Maine 25 MRSA
+  §2004 proven (history `PL 1985 ... PL 2015, c. 327, §5 (AMD)`, its new `end_words` end with the last subsection's
+  note), so both Maine bills now get both sections. The 5 Tennessee collectors, given the new template, wrote `none`
+  in 2 turns without a search (no proof kind is accepted for Tennessee). Kentucky: both collectors again could not
+  read the PDF (`none`). South Carolina Act 111: the second record also starts at "Be it enacted" and is refused by
+  the heading window, as foreseen. Cost of the round: 9 Sonnet agents, 0.06M weighted units, $0.35 (both rounds:
+  21 runs, 0.16M, $1.02).
+- **Tennessee "Title 39, Chapter 17, Part 13, is amended by deleting Section 39-17-1313 in its entirety"** (a part
+  named before the section) is printed `UNPARSED`, not a need: the Tennessee grammar reads "Tennessee Code
+  Annotated, Section n" and "TCA n" only. It is printed, so it is not lost. Not tried: a Tennessee form that names
+  the part first.
+- **Needs fixes with no change on the truth bills** (re-run over the 21 tables, identical needs and lines): a
+  section with a need and a repeal-date citation now also prints `SUNSET`; "Subsection (3) of section 790.33"
+  reads as unit `subsection (3)`; Ohio's "That existing sections ... are hereby repealed" (the old text of a section
+  the bill amends) is not a need.
 
 ### Things that are out of scope, not limits
 - Deleting stated words (the bill shows them); amendments that reprint the section (the whole-bill copy shows them).

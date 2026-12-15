@@ -2,7 +2,8 @@
 items 1-3). Only wording found word for word on a saved page from an allowed official host is ever shown.
 
   host_ok(state, url)   the URL is on the state's closed list of official hosts (the host itself or a subdomain of one)
-  fetch(url, dir, name) curl with the whole browser header set (CC_0424), saved under dir/name; (path, sha256).
+  fetch(url, dir, name) curl with the whole browser header set (CC_0424), saved under dir/name; (path, sha256, the
+                        URL curl ended on after redirects).
                         Judged by CONTENT, never by status: under 2,000 bytes, or a WAF / blocked page, is refused.
   page_text(path)       (normalised text, has_marks): HTML through bill_readers.html_marked, PDF through pdftotext
   norm(s)               the one normaliser, used for the anchors and the page alike
@@ -68,9 +69,11 @@ def visible(raw):
 
 
 def fetch(url, dest_dir, name, state):
-    """Save url as dest_dir/name; return (path, sha256). The start URL and the URL curl ENDED on (after redirects,
-    -w %{url_effective}) must both pass host_ok(state, ...); an allowed host that redirects off the list is refused.
-    file:// is allowed only in test mode (STAGE5_TEST=1), where STAGE5_TEST_EFFECTIVE stands in for the effective URL.
+    """Save url as dest_dir/name; return (path, sha256, final URL). The start URL and the URL curl ENDED on (after
+    redirects, -w %{url_effective}) must both pass host_ok(state, ...); an allowed host that redirects off the list is
+    refused. The final URL is returned so a proof judges the page by the URL that served it, not the one asked for
+    (final review I4). file:// is allowed only in test mode (STAGE5_TEST=1), where STAGE5_TEST_EFFECTIVE stands in for
+    the effective URL (with none set, the final URL is the file URL itself).
     A body under MIN_BYTES, or an HTML page whose visible text holds a WAF phrase, is refused and not kept. Status is
     never read."""
     local = url.startswith('file://')
@@ -97,7 +100,7 @@ def fetch(url, dest_dir, name, state):
         os.replace(tmp, path)
     finally:
         if os.path.exists(tmp): os.remove(tmp)
-    return path, hashlib.sha256(body).hexdigest()
+    return path, hashlib.sha256(body).hexdigest(), (eff or url)
 
 
 _QUOTES = {'‘': "'", '’': "'", '‚': "'", '‛': "'", '“': '"', '”': '"', '„': '"', '‟': '"',

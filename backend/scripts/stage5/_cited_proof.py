@@ -6,10 +6,14 @@ A located record (one per citation, written by `locate` or a collector; controll
    edition: url2 (edition N+1, may be absent), cutoff, cutoff2   history: quote, cutoff (only for an older edition)
    act: act_date}                                                 or {citation_key, none: "<what was tried>"}
 
-  prove_edition(loc, bill_date, pages, ds_root)  `cutoff < bill_date < cutoff2` and N's whole wording == N+1's under norm;
-                                                 else the no-session rule: sessions_active(...) == []
+  prove_edition(loc, bill_date, pages, ds_root)  only for EDITION_SITES cut-offs (never the collector's); `cutoff <
+                                                 bill_date < cutoff2` and N's whole wording == N+1's under norm; else the
+                                                 no-session rule: sessions_active(...) == []. On each page the anchors
+                                                 must span the whole section the site's pattern marks (whole_section)
   prove_history(loc, bill_date, pages, ds_root)  the page shows the section as of a date at or after bill_date, quote is
-                                                 on it, every year in quote < the bill's year, every full date < bill_date
+                                                 on it, every year in quote < the bill's year, every full date < bill_date;
+                                                 a current page needs its state's HISTORY_MARKER right after end_words
+  Every page is judged by the URL that served it (fetch's final URL; _save refuses another edition year).
   prove_act(loc, bill_date, pages, ds_root)      act_date < bill_date and on the page (the act's own text, cut at 60,000)
   covers(version, bill_date)                     the reuse rule (Review Focus 5, controller ruling R9)
   sessions_active(state, start, end, ds_root)    sessions with a bill action strictly inside (start, end), or None when
@@ -74,14 +78,22 @@ def full_dates(s):
 
 def _save(loc, pages, url, when):
     """Fetch url into pages as <key>@<when>.<sha8>.<ext> (the sha in the name: a refetch never overwrites the file an
-    older version's saved_copy points to); (page text, saved_copy dict)."""
+    older version's saved_copy points to); (page text, saved_copy dict, saved path, final URL). Final review I4: the
+    page is judged by the URL that served it. When that final URL names an edition year (edition_year) and it is not
+    the year the record's URL names, the page is another edition than the record claims: refused."""
+    state = loc['citation_key'].split(':')[0]
     ext = 'pdf' if url.lower().split('?')[0].endswith('.pdf') else 'html'
     base = f"{loc['citation_key'].replace(':', '-')}@{when}"
-    path, sha = fetch(url, pages, f'{base}.fetching.{ext}', loc['citation_key'].split(':')[0])
+    path, sha, final = fetch(url, pages, f'{base}.fetching.{ext}', state)
+    fy, ry = edition_year(state, final), edition_year(state, url)
+    if fy is not None and fy != ry:
+        os.remove(path)
+        raise ProofError(f'the page was served from {final}, which names the edition year {fy}, not the year of the record\'s URL '
+                         f'({ry or "none"}): {url}')
     name = f'{base}.{sha[:8]}.{ext}'
     os.replace(path, os.path.join(pages, name))
     rel = '/'.join(['cited-law', 'raw', os.path.basename(os.path.normpath(pages)), name])
-    return page_text(os.path.join(pages, name))[0], {'path': rel, 'sha256': sha}
+    return page_text(os.path.join(pages, name))[0], {'path': rel, 'sha256': sha}, os.path.join(pages, name), final
 
 
 def effective_url(url):
@@ -174,13 +186,14 @@ EDITION_SITES = {
     'fl': {'url': lambda y, s: f'https://www.flsenate.gov/Laws/Statutes/{y}/{s}', 'cutoff': FL_CUTOFF.get,
            'year_of': re.compile(r'/Laws/Statutes/(\d{4})/'),
            'start': lambda n: rf'<span class="SectionNumber">\s*{re.escape(n)}(?:&#x2003;|&#8195;|&nbsp;|\u2003|\s)*</span>',
-           'end': r'<div class="History">.*?</div>'},
+           'end': r'<div class="History">.*?</div>', 'hist': r'<div class="History">'},
     'mn': {'url': lambda y, s: f'https://www.revisor.mn.gov/statutes/{y}/cite/{s}', 'cutoff': MN_CUTOFF.get,
            'year_of': re.compile(r'/statutes/(\d{4})/cite/'),
-           'start': lambda n: rf'<h1 class="shn">\s*{re.escape(n)}\s+', 'end': r'<div class="history"[^>]*>.*?</div>'},
+           'start': lambda n: rf'<h1 class="shn">\s*{re.escape(n)}\s+', 'end': r'<div class="history"[^>]*>.*?</div>', 'hist': r'<div class="history"'},
     'us': {'url': lambda y, s: 'https://www.govinfo.gov/link/uscode/{}/{}?year={}&link-type=html'.format(*s.split('-', 1), y),
            'cutoff': US_CUTOFF.get, 'year_of': re.compile(r'[?&]year=(\d{4})(?:&|$)|/USCODE-(\d{4})-'),
-           'start': lambda n: rf'<h3 class="section-head">\s*(?:&sect;|§)\s*{re.escape(n)}\.\s*', 'end': r'<!-- field-end:sourcecredit -->'},
+           'start': lambda n: rf'<h3 class="section-head">\s*(?:&sect;|§)\s*{re.escape(n)}\.\s*', 'end': r'<!-- field-end:sourcecredit -->',
+           'hist': r'<!-- field-start:sourcecredit -->'},
     'or': {'url': lambda y, s: f'https://www.oregonlegislature.gov/bills_laws/Archive/{y}ors{int(s.split(".")[0]):03d}.pdf',
            'cutoff': lambda y: None, 'year_of': re.compile(r'/Archive/(\d{4})ors'), 'start': None, 'end': None, 'why_none': OR_WHY},
 }
@@ -192,7 +205,8 @@ def edition_year(state, url):
     site = EDITION_SITES.get(state)
     m = site and site['year_of'].search(url)
     if m: return next(g for g in m.groups() if g)
-    ys = sorted(set(url_years(url)))
+    # a plausible year only: scstatehouse.gov serves bills/3594.htm from bills/3594 (live, 2026-12-15), a bill number
+    ys = sorted(y for y in set(url_years(url)) if re.fullmatch(r'(?:19|20)\d\d', y))
     return ys[0] if len(ys) == 1 else None
 
 
@@ -211,10 +225,13 @@ def _edition_year(url, cutoff, which, state=''):
 
 
 def _site_cutoff(state, url, cutoff, which):
-    """Ruling R13a: for an EDITION_SITES state the record's cut-off must be the site's own for the edition year in the
-    URL; the day is never taken from the record."""
+    """Ruling R13a: the record's cut-off must be the site's own for the edition year in the URL; the day is never taken
+    from the record. Final review C1: a state with no verified cut-offs (not in EDITION_SITES, or its cut-off for that
+    year is None) has no edition proof at all: a collector's cut-off is never used."""
     site = EDITION_SITES.get(state)
-    if not site: return
+    if not site:
+        raise ProofError(f'no verified edition cut-offs for {state} (EDITION_SITES: {", ".join(sorted(EDITION_SITES))}): {which}\'s '
+                         f'cut-off would be the collector\'s own, which is never proof')
     y = edition_year(state, url)
     want = site['cutoff'](int(y)) if y else None
     if want is None:
@@ -222,6 +239,38 @@ def _site_cutoff(state, url, cutoff, which):
                          + (f' ({site["why_none"]})' if site.get('why_none') else ''))
     if cutoff != want:
         raise ProofError(f'{which}\'s cut-off {cutoff} is not the {state} {y} edition\'s cut-off {want} (EDITION_SITES, from the site\'s own statement)')
+
+
+def section_words(raw, num, site, history=False):
+    """The words of the section's text on an edition page, by the site's heading pattern: from after the heading's number
+    to the end pattern (Florida's History line, Minnesota's history block, the US Code's source credit). history=True:
+    only up to where the site's history element starts (site['hist']), the words a history record's anchors span."""
+    from bill_readers import html_marked
+    m = re.search(site['start'](num), raw)
+    if not m: raise ProofError(f'the page has no section heading for {num} (the site\'s pattern)')
+    e = re.compile(site['end'], re.S).search(raw, m.end())
+    if not e: raise ProofError(f'the section {num} has no end on the page (the site\'s pattern)')
+    stop = e.end()
+    if history:
+        h = re.compile(site['hist']).search(raw, m.end(), e.end())
+        if not h: raise ProofError(f'the section {num} has no history element on the page (the site\'s pattern)')
+        stop = h.start()
+    words = re.sub(r'\s+', ' ', html_marked(raw[m.end():stop])).strip().split(' ')
+    return [w for w in words if w]
+
+
+def whole_section(state, path, num, got, which, history=False):
+    """Final review I3: on an edition page the anchors must span the WHOLE section the site's own pattern marks (heading
+    to history line or source credit; for a history record, heading to where the history element starts). A
+    collector's anchors that stop at the end of subsection 1 would otherwise show part of the section as the whole.
+    The extract (got, uncapped) must equal the pattern's words under norm()."""
+    site = EDITION_SITES.get(state) or {}
+    if not site.get('start'): raise ProofError(f'no section pattern for {state} in EDITION_SITES: {which} cannot be shown to be the whole section')
+    raw = open(path, 'rb').read().decode('utf-8', 'replace')
+    want = norm(' '.join(section_words(raw, num, site, history)))
+    if norm(got) != want:
+        raise ProofError(f'{which}: the anchors do not span the whole section the site\'s pattern marks ({len(norm(got)):,} of {len(want):,} '
+                         f'characters; the section runs "{want[:60]} ... {want[-60:]}"): part of a section is never shown as the whole')
 
 
 def _need(loc, *fields):
@@ -246,13 +295,14 @@ def _version(loc, bill_date, proof, text, saved, covers_until=None):
 #   oh  https://codes.ohio.gov/ohio-revised-code/section-9.68 -> "Section 9.68 ... Effective: April 9, 2025 Latest
 #       Legislation: Senate Bill 58"
 #   ut  https://le.utah.gov/xcode/Title76/Chapter10/76-10-S500.html -> "Utah Code Section 76-10-500" (a dated version
-#       carries a ?v= query, which this form refuses)
+#       carries a ?v= query, or is a file named C<section>_<dates>.html, which this form refuses; the page itself is a
+#       script shell with no section text, so HISTORY_MARKER has no Utah entry and Utah proves nothing here today)
 # Florida, Minnesota, Oregon and the US Code publish by edition year: a history proof there needs `cutoff`.
 CURRENT_PAGE = {
     'me': re.compile(r'^https?://(?:www\.)?legislature\.maine\.gov/statutes/(\d+[A-Z-]*)/title\1sec[\w.-]+\.html$'),
     'ky': re.compile(r'^https?://apps\.legislature\.ky\.gov/law/statutes/statute\.aspx\?id=\d+$'),
     'oh': re.compile(r'^https?://codes\.ohio\.gov/ohio-revised-code/section-[\d.]+$'),
-    'ut': re.compile(r'^https?://le\.utah\.gov/xcode/Title\w+/Chapter\w+/[\w-]+\.html$'),
+    'ut': re.compile(r'^https?://le\.utah\.gov/xcode/Title\w+/Chapter\w+/(?![\w-]*_\d{8,})[\w-]+\.html$'),   # not a dated version file
 }
 HISTORY_CHARS = 2000   # a history block longer than this, with no end marker, is refused (fix round 2)
 # Where a site's page goes on, after a section's history, to page furniture that is not history: the history block ends
@@ -265,6 +315,37 @@ HISTORY_CHARS = 2000   # a history block longer than this, with no end marker, i
 # 2026 Ky. Acts ch. 168 ..."), with no furniture after them, so the page end closes the block. The notes are about the
 # section (a budget act can suspend it), so they stay in the block and their years count.
 HISTORY_END = {'me': ["The Revisor's Office cannot provide legal advice"]}
+# Final review I3: on a current-law page the collector's end_words must be the END of the section, not of one
+# subsection: the page's own history marker must follow them straight away. Each marker was read off the live page
+# with curl on 2026-12-15 (content judged; saved in the fix-wave report):
+#   me  title25sec2003-A.html: "... carrying a concealed handgun. [PL 2015, c. 327, §4 (NEW).] SECTION HISTORY PL 2015,
+#       c. 327, §4 (NEW)." and title25sec2004.html: "... may be adjudged. [PL 2015, c. 327, §5 (NEW).] SECTION HISTORY
+#       PL 1985 ...": the last subsection's bracketed history, then "SECTION HISTORY".
+#   ky  statute.aspx?id=49020 (KRS 275.345) and id=48603 (KRS 237.115), one-page PDFs: "... domestic nonprofit
+#       corporation. Effective: June 27, 2019 History: Amended 2019 Ky. Acts ...".
+#   oh  section-9.68 and section-2923.12: "... industrial uses. Last updated January 21, 2025 at 4:49 PM Available
+#       Versions of this Section ...".
+#   ut  none: the current-law page (xcode/Title76/Chapter10/76-10-S500.html) serves a script shell with no section text,
+#       and a dated version file (C76-7-S313_2023050320230503.html, "Amended by Chapter 330, 2023 General Session") is
+#       not today's law. A state with no marker here refuses every current-page history proof.
+HISTORY_MARKER = {
+    'me': re.compile(r'(?:\[[^\]]{0,300}\]\s*)?SECTION HISTORY\b'),
+    'ky': re.compile(r'(?:Effective|History):'),
+    'oh': re.compile(r'Last updated\b'),
+}
+
+
+def history_marker(text, state, end_words):
+    """ProofError unless the state's history marker (HISTORY_MARKER) follows end_words straight away on the page: the
+    anchors end at the end of the whole section (final review I3)."""
+    rx = HISTORY_MARKER.get(state)
+    if not rx: raise ProofError(f'no verified history marker for {state} (HISTORY_MARKER): the end of the section cannot be checked, so a '
+                                'current-page history proof is refused')
+    page, e = norm(text), norm(end_words)
+    rest = page[page.index(e) + len(e):].lstrip()
+    if not rx.match(rest):
+        raise ProofError(f'end_words is not the end of the section: the {state} history marker does not follow it (the page goes on '
+                         f'"{rest[:80]}"): part of a section is never shown as the whole')
 
 
 def history_block(text, key, end_words):
@@ -374,11 +455,15 @@ def sessions_active(state, start, end, ds_root):
 
 def prove_edition(loc, bill_date, pages, ds_root):
     """Edition N's wording, proven by the bracket (N+1 holds the same wording and bill_date < N+1's cut-off) or by the
-    no-session rule (no session met between N's cut-off and bill_date)."""
+    no-session rule (no session met between N's cut-off and bill_date). Final review C1: the cut-offs are the site's
+    own (EDITION_SITES), checked for N and N+1 before anything else; a state without verified cut-offs is refused.
+    Final review I3: on each edition page the anchors must span the whole section the site's pattern marks."""
     _need(loc, 'citation_key', 'url', 'start_words', 'end_words', 'cutoff')
+    num, state = section_number(loc['citation_key']), loc['citation_key'].split(':')[0]
+    _site_cutoff(state, loc['url'], loc['cutoff'], 'edition N')
+    if loc.get('url2') and loc.get('cutoff2'): _site_cutoff(state, loc['url2'], loc['cutoff2'], 'edition N+1')
     bill_date, cutoff = _day(bill_date, 'bill_date'), _day(loc['cutoff'], 'cutoff')
     if not cutoff < bill_date: raise ProofError(f'edition N\'s cut-off {cutoff} is not before the bill ({bill_date})')
-    num, state = section_number(loc['citation_key']), loc['citation_key'].split(':')[0]
     _edition_year(loc['url'], cutoff, 'edition N', state)
     if loc.get('url2'):
         if loc['url2'].strip() == loc['url'].strip(): raise ProofError('url2 is the same URL as url: one page cannot bracket a date')
@@ -389,11 +474,10 @@ def prove_edition(loc, bill_date, pages, ds_root):
                              f'{loc["url"] if y1 is None else loc["url2"]}')
         if not int(y2) > int(y1):
             raise ProofError(f'edition N+1\'s year {y2} is not after edition N\'s {y1}')
-    _site_cutoff(state, loc['url'], cutoff, 'edition N')
-    if loc.get('url2') and loc.get('cutoff2'): _site_cutoff(state, loc['url2'], loc['cutoff2'], 'edition N+1')
-    text, saved = _save(loc, pages, loc['url'], cutoff)
+    text, saved, path, _ = _save(loc, pages, loc['url'], cutoff)
     words = extract(text, num, loc['start_words'], loc['end_words'], SECTION_CAP)
     whole = extract(text, num, loc['start_words'], loc['end_words'], UNCAPPED)   # fix round 1 (Task 5), I2: compare it all
+    whole_section(state, path, num, whole, 'edition N')
     proof = {'kind': 'edition', 'from': cutoff, 'url': loc['url']}
     why = []
     if not loc.get('url2') or not loc.get('cutoff2'): why.append('no edition N+1 located')
@@ -401,11 +485,13 @@ def prove_edition(loc, bill_date, pages, ds_root):
         cutoff2 = _day(loc['cutoff2'], 'cutoff2')
         if not bill_date < cutoff2: why.append(f'the bill ({bill_date}) is not before edition N+1\'s cut-off {cutoff2}')
         else:
-            try: text2, saved2 = _save(loc, pages, loc['url2'], cutoff2)
-            except ProofError as e: text2, saved2 = None, None; why.append(f'edition N+1 did not load ({e})')
+            try: text2, saved2, path2, _ = _save(loc, pages, loc['url2'], cutoff2)
+            except ProofError as e: text2, saved2, path2 = None, None, None; why.append(f'edition N+1 did not load ({e})')
             if saved2 and saved2['sha256'] == saved['sha256']:
                 raise ProofError('editions N and N+1 are the same saved page (same sha256): one page cannot bracket a date')
-            try: words2 = extract(text2, num, loc['start_words'], loc['end_words'], UNCAPPED) if text2 is not None else None
+            try:
+                words2 = extract(text2, num, loc['start_words'], loc['end_words'], UNCAPPED) if text2 is not None else None
+                if words2 is not None: whole_section(state, path2, num, words2, 'edition N+1')
             except ProofError as e: words2 = None; why.append(f'edition N+1 does not hold the section ({e})')   # a gone section: the index, HTTP 200
             if words2 is not None:
                 if norm(words2) == norm(whole):   # the whole section: a change past the 12,000-character display cut counts
@@ -456,8 +542,15 @@ def prove_history(loc, bill_date, pages, ds_root=None):
             raise ProofError(f'no cutoff, and the URL is not the {state} current-law page form: {eff}')
         as_of = today()
     if as_of < bill_date: raise ProofError(f'the page is an edition with cut-off {as_of}, before the bill ({bill_date}): its history says nothing about later changes')
-    text, saved = _save(loc, pages, loc['url'], as_of)
-    words = extract(text, section_number(loc['citation_key']), loc['start_words'], loc['end_words'], SECTION_CAP)
+    text, saved, path, final = _save(loc, pages, loc['url'], as_of)
+    num = section_number(loc['citation_key'])
+    words = extract(text, num, loc['start_words'], loc['end_words'], SECTION_CAP)
+    if loc.get('cutoff'):   # an edition page: the anchors must span the whole section the site's pattern marks (final review I3)
+        whole_section(state, path, num, extract(text, num, loc['start_words'], loc['end_words'], UNCAPPED), 'the history page', history=True)
+    else:
+        if not CURRENT_PAGE[state].match(final):   # final review I4: the URL that served the page, not the one asked for
+            raise ProofError(f'the page was served from {final}, which is not the {state} current-law page form')
+        history_marker(text, state, loc['end_words'])
     block = history_block(text, loc['citation_key'], loc['end_words'])
     if norm(loc['quote']) not in block: raise ProofError(f'the history quote is not in the history block on the page after the section: {loc["quote"]!r}')
     bad = _quote_ok(block, bill_date)
@@ -475,7 +568,7 @@ def prove_act(loc, bill_date, pages, ds_root=None):
     if not m: raise ProofError(f'the act key {loc["citation_key"]} names no year (want <state>:act-<n>-<YYYY>)')
     if m.group(1) != act_date[:4]: raise ProofError(f'act_date {act_date} is not in the year of the act {loc["citation_key"]}')
     if not act_date < bill_date: raise ProofError(f'the act is dated {act_date}, not before the bill ({bill_date})')
-    text, saved = _save(loc, pages, loc['url'], act_date)
+    text, saved, _, _ = _save(loc, pages, loc['url'], act_date)
     words = extract(text, section_number(loc['citation_key']), loc['start_words'], loc['end_words'], ACT_CAP)
     if act_date not in full_dates(text):   # fix round 1 (Task 5): the date is the page's, never only the record's
         raise ProofError(f'act_date {act_date} is not written on the act\'s page (as YYYY-MM-DD, M/D/YYYY, "Month D, YYYY" or "Dth day of Month, YYYY")')
