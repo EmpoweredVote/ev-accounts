@@ -1460,6 +1460,19 @@ def bill_readers_prompts_hold_no_people_and_no_guess(t):
 
 
 @check
+def bill_readers_scrub_keeps_common_words_that_are_one_word_names(t):
+    """Final review 2026-12-15: a surname-only roll call lists a member "May"; the scrub matched names in any case and
+    turned "such elector may vote" into "such elector [a person] vote" (GA-SB-84-2005). A one-word name is matched with
+    its case as written; a name of two or more words still matches in any case."""
+    sys.path.insert(0, TOOLS); import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    scrub, full = br.scrubber({'p-123'}, {'May', 'Ann Quillfeather'})
+    out = scrub('Such elector may vote. Rep. May voted. ANN QUILLFEATHER and ann quillfeather spoke. p-123.')
+    assert 'elector may vote' in out, out
+    assert 'Rep. May' not in out and 'QUILLFEATHER' not in out and 'quillfeather' not in out and 'p-123' not in out, out
+    assert not any(p.search(out) for p in full), ('the blindness check finds no person left', out)
+
+
+@check
 def bill_readers_settle_agree_split_and_cannot_read(t):
     """Agree: settled by readers (with --rung when the agreed rung differs). Disagree: a bill-split item, the flag stays. A missing or malformed reader file,
     or agreed words not in the text: no verdict, nothing settled, no item, exit 1. A topic whose profile does not say
