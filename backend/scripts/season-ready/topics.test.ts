@@ -166,6 +166,13 @@ describe('topic readiness (§9.2)', () => {
     expect(ok.reasons).toEqual([]);
   });
 
+  it('an empty publish-report.json in a written batch is not ready (final review 2026-12-15)', () => {
+    const r = tempRoot();
+    keptTopic(r.research, 'aa');
+    batch(r.research, 'aa', 'ks-01', { publish: [] });
+    expect(topicReadiness(snapTopic('aa', 1), ctx(r.research)).reasons.join('\n')).toMatch(/publish-report\.json is an empty list/);
+  });
+
   it('a failed audit or a seat with no verified source in a written batch is not ready', () => {
     const r = tempRoot();
     keptTopic(r.research, 'aa');
