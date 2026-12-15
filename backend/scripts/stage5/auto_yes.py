@@ -361,21 +361,17 @@ def c_early(x):
 
 
 def open_bill_splits(research):
-    """{person id: [item id]} for every open bill-split item in <research>/waiting.jsonl (last line per id wins)."""
-    p = watch(os.path.join(research, 'waiting.jsonl'))
-    if not os.path.exists(p): return {}, 0
-    last = {}
-    for n, l in enumerate(open(p, encoding='utf-8').read().splitlines(), start=1):
-        if not l.strip(): continue
-        try: it = json.loads(l)
-        except ValueError: blind(f'{p} line {n} is not JSON.')
-        if not isinstance(it, dict) or not it.get('id'): blind(f'{p} line {n} has no id.')
-        last[it['id']] = it
+    """{person id: [item id]} for every open bill-split item in <research>/waiting.jsonl (waiting.open_items: last line
+    per id wins; open = closed is null; no file = no items). A line that does not read gives no verdict."""
+    import waiting
+    watch(waiting.path_of(research))
+    try: items = waiting.open_items(research)
+    except waiting.BadList as e: blind(str(e))
     out = {}
-    for it in last.values():
-        if it.get('kind') == 'bill-split' and it.get('closed') is None:
+    for it in items:
+        if it.get('kind') == 'bill-split':
             for pid in it.get('people') or []: out.setdefault(pid, []).append(it['id'])
-    return out, len(last)
+    return out
 
 
 def c_held(x):
@@ -385,7 +381,7 @@ def c_held(x):
     ids = [l.strip() for l in open(p) if l.strip()]
     for f in ('one-person-cases.tsv', 'one-person-released.tsv'): watch(os.path.join(x.stage5, f))
     cases = one_person.held(x.stage5)
-    splits, _ = open_bill_splits(x.research)
+    splits = open_bill_splits(x.research)
     out = set()
     for f in ('held.txt', 'moved.txt'):
         q = watch(os.path.join(x.b, f))

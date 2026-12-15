@@ -671,6 +671,8 @@ def desk_write_fixture(t, prof=None):
     S = f'{t}/stage5'; ED, AE = '11111111-2222-3333-4444-555555555555', '99999999-8888-7777-6666-555555555555'
     json.dump(prof if prof is not None else {'topic_key': 'tp', 'stage5': S, 'label': 'l', 'research': t, 'editor_id': ED, 'auto_editor_id': AE}, open(f'{t}/p.json', 'w'))
     env = ay_rulings(f'{t}/rulings'); off = ay_switch_off(f'{t}/rulings', None)['STAGE5_SWITCH_FILE']
+    # empty rulings roots: desk.py write --auto asks blocked.py, which must not read the machine's real store
+    env.update({'STAGE5_RULINGS_REPO': f'{t}/rroot', 'STAGE5_RULINGS_LOCAL': f'{t}/lroot'}); os.makedirs(f'{t}/rroot'); os.makedirs(f'{t}/lroot/proposals')
     ran, rc_of, after, said, mismatch = [], {}, {}, [''], []
     def fresh(batch='xx-01'):
         B = f'{S}/write/{batch}'; shutil.rmtree(B, ignore_errors=True); os.makedirs(B); ran.clear(); rc_of.clear(); after.clear(); mismatch.clear()
@@ -709,7 +711,7 @@ def desk_write_fixture(t, prof=None):
     dk.sh = fake_sh; dk.readback_problems = lambda B: list(mismatch)
     import io, contextlib
     def go(*args, env_=None):
-        keep = {k: os.environ.get(k) for k in ('STAGE5_NO_DB_WRITE', 'STAGE5_SWITCH_FILE', 'STAGE5_OWN_WORDS_FILE')}
+        keep = {k: os.environ.get(k) for k in ('STAGE5_NO_DB_WRITE', 'STAGE5_SWITCH_FILE', 'STAGE5_OWN_WORDS_FILE', 'STAGE5_RULINGS_REPO', 'STAGE5_RULINGS_LOCAL')}
         old = sys.argv; sys.argv = ['desk.py', 'write', '--profile', f'{t}/p.json', '--state', 'xx', *args]
         os.environ.pop('STAGE5_NO_DB_WRITE', None); os.environ.update(env); os.environ.update(env_ or {}); buf = io.StringIO()
         try:
@@ -786,6 +788,39 @@ def desk_write_auto_runs_checks_write_approve_in_order(t):
 
 
 @check
+def desk_write_auto_waits_while_the_topic_waits_on_a_ladder_question(t):
+    """Final review 2026-12-15, spec §8: an open ladder proposal blocks the topic's writes, not only its coding. Under
+    --auto the desk neither writes nor approves, files nothing (the question is already on the list) and exits 4. A
+    proposal for another topic does not stop it (control)."""
+    F = desk_write_fixture(t); go, fresh, ran = F['go'], F['fresh'], F['ran']; L = f'{t}/lroot/proposals'
+    open(f'{L}/zz.q.md', 'w').write('---\nid: zz.q\nkind: ladder\nstatus: proposed\nscope:\n  topics:\n    - zz\n---\n- body\n')
+    fresh(); assert go('--auto') == 0 and F['wrote']() and F['approved'](), ('another topic\'s question blocks nothing', ran)
+    open(f'{L}/tp.q.md', 'w').write('---\nid: tp.q\nkind: ladder\nstatus: proposed  # filed by hand\nscope:\n  topics:\n    - tp\n---\n- body\n')
+    assert os.path.exists(f'{L}/tp.q.md'), 'the tamper is in place'
+    B = fresh(); assert go('--auto') == 4 and not F['wrote']() and not F['approved'](), ran
+    assert 'topic waits on tp.q' in F['said'][0] and not os.path.exists(f'{t}/waiting.jsonl'), F['said'][0]
+
+
+@check
+def blocked_reads_a_commented_front_matter_and_the_research_roots_list(t):
+    """Final review 2026-12-15: `status: proposed  # waiting` read as `proposed  # waiting`, so a hand-edited ladder
+    proposal unblocked its topic in next_step and run_state while `npm run waiting` (js-yaml) listed it as blocking; and
+    a `blocks: topic` item in the research root's list (which waiting.ts reads) blocked nothing here."""
+    sys.path.insert(0, TOOLS); import importlib; bl = importlib.import_module('blocked'); importlib.reload(bl); sys.path.remove(TOOLS)
+    R = f'{t}/s3-prep-tp'; os.makedirs(R); repo, local = f'{t}/rr', f'{t}/rl'; os.makedirs(repo); os.makedirs(f'{local}/proposals')
+    assert bl.blocked_reason('tp', R, repo, local) == (None, ''), 'control: nothing blocks'
+    open(f'{local}/proposals/q.md', 'w').write('---\nid: tp.q # hand\nkind: ladder # yes\nstatus: proposed  # waiting\nscope:\n  topics:\n    - tp # added\n---\n')
+    assert bl.blocked_reason('tp', R, repo, local)[0] == 'tp.q', bl.blocked_reason('tp', R, repo, local)
+    os.remove(f'{local}/proposals/q.md')
+    run('waiting.py', 'add', '--research', t, '--kind', 'decision', '--topic', 'other', '--blocks', 'topic', '--short', 'd0', '--what', 'w', '--answer-with', 'x')
+    assert bl.blocked_reason('tp', R, repo, local) == (None, ''), 'a root item for another topic blocks nothing'
+    run('waiting.py', 'add', '--research', t, '--kind', 'decision', '--topic', 'tp', '--blocks', 'none', '--short', 'd1', '--what', 'w', '--answer-with', 'x')
+    assert bl.blocked_reason('tp', R, repo, local) == (None, ''), 'a root item that blocks nothing blocks nothing'
+    run('waiting.py', 'add', '--research', t, '--kind', 'decision', '--topic', 'tp', '--blocks', 'topic', '--short', 'd2', '--what', 'w', '--answer-with', 'x')
+    assert bl.blocked_reason('tp', R, repo, local)[0] == 'decision.tp.all.d2', bl.blocked_reason('tp', R, repo, local)
+
+
+@check
 def desk_write_auto_writes_nothing_when_the_check_fails(t):
     """A batch-write check that fails (exit 1) or gives no verdict (exit 2) writes nothing, files a batch-held item with
     the failed conditions, and exits 4. The same for the batch-approve check: written, never approved."""
@@ -850,6 +885,132 @@ def desk_write_auto_uses_the_auto_editor_id(t):
     G = desk_write_fixture(f'{t}/no-auto', prof={'topic_key': 'tp', 'stage5': f'{t}/no-auto/stage5', 'label': 'l', 'research': f'{t}/no-auto', 'editor_id': ED})
     G['fresh'](); assert G['go']('--auto') == 2 and not G['ran'] and 'auto_editor_id' in G['said'][0], G['said'][0]
     G['fresh'](); assert G['go']('--yes', 'ok') == 0 and any(ED in c for c in G['ran'] if 'verify-stance' in c), 'a person\'s yes still uses editor_id'
+
+
+def wl_lines(R): return [json.loads(l) for l in open(f'{R}/waiting.jsonl').read().splitlines() if l.strip()] if os.path.exists(f'{R}/waiting.jsonl') else []
+
+
+@check
+def waiting_add_is_idempotent_and_close_appends(t):
+    """The list (spec 2026-12-12 §6): waiting.py add writes one JSON line per item; the same open id again is no new
+    line; close appends a line with `closed` set (append-only, the last line per id wins); open_items reads it back.
+    A person is an id, never a name; an unknown kind or blocks, or a missing --what, writes nothing."""
+    R = f'{t}/s3-prep-tp'; os.makedirs(R)
+    add = lambda *a, ok=True: run('waiting.py', 'add', '--research', R, *a, ok=ok)
+    base = ['--kind', 'batch-held', '--topic', 'tp', '--unit', 'xx', '--short', 'xx-01', '--blocks', 'batch', '--what', 'early check missing',
+            '--answer-with', 'python3 -I scripts/stage5/desk.py write --auto']
+    p = add(*base, '--people', 'p-1,p-2', '--bills', 'XX-HB-1'); assert p.stdout.strip() == 'batch-held.tp.xx.xx-01', p.stdout
+    L = wl_lines(R); assert len(L) == 1, L
+    it = L[0]
+    assert set(it) == {'id', 'kind', 'topic', 'unit', 'blocks', 'what', 'answer_with', 'people', 'bills', 'at', 'closed'}, sorted(it)
+    assert (it['kind'], it['topic'], it['unit'], it['blocks'], it['people'], it['bills'], it['closed']) == ('batch-held', 'tp', 'xx', 'batch', ['p-1', 'p-2'], ['XX-HB-1'], None), it
+    assert re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', it['at']), it['at']
+    p = add(*[v if v != 'early check missing' else 'another reason' for v in base]); assert p.stdout.strip() == 'batch-held.tp.xx.xx-01' and len(wl_lines(R)) == 1, 'the same open id is not a second line'
+    f = add('--kind', 'fault', '--topic', 'tp', '--blocks', 'step', '--what', 'host refused', '--answer-with', 'x').stdout.strip()
+    assert re.fullmatch(r'fault\.tp\.all\.[0-9a-f]{10}', f), f
+    assert add('--kind', 'fault', '--topic', 'tp', '--blocks', 'step', '--what', 'host refused', '--answer-with', 'x').stdout.strip() == f and len(wl_lines(R)) == 2
+    sys.path.insert(0, TOOLS)
+    import importlib; w = importlib.import_module('waiting'); importlib.reload(w); sys.path.remove(TOOLS)
+    assert sorted(i['id'] for i in w.open_items(R)) == sorted(['batch-held.tp.xx.xx-01', f])
+    run('waiting.py', 'close', '--research', R, '--id', 'batch-held.tp.xx.xx-01', '--by', 'Chris Andrews', '--how', 'fixed the early check')
+    L = wl_lines(R); assert len(L) == 3 and L[-1]['id'] == 'batch-held.tp.xx.xx-01' and L[-1]['closed']['by'] == 'Chris Andrews' and L[-1]['closed']['how'] == 'fixed the early check', L[-1]
+    assert L[0]['closed'] is None, 'closing never rewrites a line'
+    assert [i['id'] for i in w.open_items(R)] == [f]
+    run('waiting.py', 'close', '--research', R, '--id', 'batch-held.tp.xx.xx-01', '--by', 'x', '--how', 'y'); assert len(wl_lines(R)) == 3, 'closed once'
+    assert run('waiting.py', 'close', '--research', R, '--id', 'nope.tp.all.x', '--by', 'x', '--how', 'y', ok=False).returncode == 2 and len(wl_lines(R)) == 3
+    assert add(*base).stdout.strip() == 'batch-held.tp.xx.xx-01' and len(wl_lines(R)) == 4 and wl_lines(R)[-1]['closed'] is None, 'a closed id added again opens again'
+    for bad in (['--people', 'Ann Able'], ['--kind', 'nope'], ['--blocks', 'everything'], ['--what', ' '], ['--short', 'Has Space']):
+        args = list(base)
+        for i in range(0, len(bad), 2):
+            if bad[i] in args: args[args.index(bad[i]) + 1] = bad[i + 1]
+            else: args += bad[i:i + 2]
+        r = add(*args, ok=False); assert r.returncode == 2 and len(wl_lines(R)) == 4, (bad, r.stdout, r.stderr)
+    assert w.open_items(f'{t}/none') == [], 'no file is no items'
+    open(f'{R}/waiting.jsonl', 'a').write('not json\n')
+    try: w.open_items(R); raise AssertionError('a broken line must not read as no items')
+    except w.BadList as e: assert 'line 5' in str(e), e
+    assert add(*base, ok=False).returncode == 2
+
+
+@check
+def desk_write_auto_files_held_fault_and_row_held_items(t):
+    """Under --auto the desk files what it leaves for Chris: a `batch-held` item when a check holds the batch (closed
+    once a re-run approves it), a `fault` item when a command fails, and after the approval and its read-back, one
+    `row-held` item (blocks none, the person's id) for each review row left pending, with its reason. Never a name."""
+    F = desk_write_fixture(t); go, fresh, rc_of, after = F['go'], F['fresh'], F['rc_of'], F['after']
+    item = lambda id_: next((i for i in reversed(wl_lines(t)) if i['id'] == id_), None)
+    B = fresh(); rc_of['auto_yes.py check batch-write'] = 1
+    assert go('--auto') == 4
+    h = item('batch-held.tp.xx.xx-01'); assert h and h['blocks'] == 'batch' and h['closed'] is None and '--auto' in h['answer_with'] and 'early-check-passed' in h['what'], h
+    assert 'waiting item: filed' in F['said'][0], F['said'][0]
+    B = fresh(); assert go('--auto') == 0, F['said'][0]
+    h = item('batch-held.tp.xx.xx-01'); assert h['closed'] and h['closed']['by'].startswith('desk.py'), 'a re-run that approves the batch closes its held item'
+    n = len(wl_lines(t)); B = fresh(); rc_of['verify-stance-research.ts'] = 1; assert go('--yes', 'ok') == 2
+    assert len(wl_lines(t)) == n and not any(i['closed'] is None for i in {i['id']: i for i in wl_lines(t)}.values()), 'a person\'s failed write files nothing, not even a fault'
+    for step, key in (('verify', 'verify-stance-research.ts'), ('approve', 'approve-batch.ts')):
+        B = fresh(); rc_of[key] = 1
+        assert go('--auto') == 2, F['said'][0]
+        f = item(f'fault.tp.xx.xx-01-{step}'); assert f and f['blocks'] == 'batch' and f['closed'] is None and step in f['what'] and 'written' in f['what'], (step, f)
+    # the approval leaves four rows pending: an own-words seat (SKIP), a re-research row, a refused row, one with no reason
+    B = fresh()
+    json.dump([{'full_name': n, 'politician_id': p} for n, p in (('Ann A', 'pid-a'), ('Bo B', 'pid-b'), ('Cy C', 'pid-c'), ('Di D', 'pid-d'), ('Ed E', 'pid-e'))], open(f'{B}/politicians.json', 'w'))
+    json.dump([{'full_name': n, 'topic_key': 'tp', 'action': a} for n, a in (('Ann A', 'review'), ('Bo B', 'review'), ('Cy C', 're-research'), ('Di D', 'review'), ('Ed E', 'review'))],
+              open(f'{B}/publish-report.json', 'w'))
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\n')
+    after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('on: auto: batch-approve x\nSKIP Bo B\nDONE xx-01 Ann A\nFAIL xx-01 Cy C P0001 not verified\n'
+                                                                           'FAIL xx-01 Di D P0001 Di D has no verified source\napproved 1, failed 2\n')
+    after['readback-2.txt'] = lambda: open(f'{B}/readback-2.txt', 'w').write('outcomes [{"outcome":"seated","count":2}]\npassages [{"count":1}]\n'
+                                                                              'review [{"batch_id":"xx-01","status":"pending","count":5},{"batch_id":"xx-01","status":"resolved","count":1}]')
+    assert go('--auto') == 0, F['said'][0]
+    rows = {i['id']: i for i in wl_lines(t) if i['kind'] == 'row-held'}
+    assert sorted(rows) == ['row-held.tp.xx.xx-01-pending', 'row-held.tp.xx.xx-01-pid-b', 'row-held.tp.xx.xx-01-pid-c', 'row-held.tp.xx.xx-01-pid-d', 'row-held.tp.xx.xx-01-pid-e'], sorted(rows)
+    for pid, word in (('pid-b', 'own-words'), ('pid-c', 'more research'), ('pid-d', 'refused'), ('pid-e', 'no reason')):
+        r = rows[f'row-held.tp.xx.xx-01-{pid}']; assert r['people'] == [pid] and r['blocks'] == 'none' and r['unit'] == 'xx' and word in r['what'], (pid, r)
+    assert 'no verified source' in rows['row-held.tp.xx.xx-01-pid-d']['what'] and '--hand-checked' in rows['row-held.tp.xx.xx-01-pid-d']['answer_with']
+    assert rows['row-held.tp.xx.xx-01-pending']['people'] == [] and '1 more' in rows['row-held.tp.xx.xx-01-pending']['what'], 'the read-back counts a pending row no file explains'
+    text = open(f'{t}/waiting.jsonl').read()
+    assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
+    assert 'row-held' in F['said'][0], F['said'][0]
+    for step in ('verify', 'approve'): assert item(f'fault.tp.xx.xx-01-{step}')['closed'], 'a later --auto run that succeeds closes the batch\'s fault items'
+    # a check's failed condition names a person (c_own_words joins full names): the item carries the id, never the name
+    B = fresh(); json.dump([{'full_name': 'Bo B', 'politician_id': 'pid-b'}], open(f'{B}/politicians.json', 'w'))
+    orig = F['dk'].sh
+    def named(cmd, cwd=None, env=None):
+        rc, out = orig(cmd, cwd, env)
+        return (1, out + '\n- own-words-skipped-unless-blind-check-passed: the hold is not retired, and 1 own-words seat(s) are not in approve-skip.txt: Bo B') if 'check batch-approve' in cmd else (rc, out)
+    F['dk'].sh = named
+    try: assert go('--auto') == 4, F['said'][0]
+    finally: F['dk'].sh = orig
+    h = item('batch-held.tp.xx.xx-01'); assert h['closed'] is None and 'Bo B' not in h['what'] and 'own-words-skipped-unless-blind-check-passed' in h['what'] and 'not retired' not in h['what'], h
+    assert f'{B}/auto-yes-batch-approve.json' in h['what'], 'the item points at the local log that holds the detail'
+    # a vote left unmapped for a person in no name list, in unmapped.json's own form: only the condition's name is filed
+    run('waiting.py', 'close', '--research', t, '--id', 'batch-held.tp.xx.xx-01', '--by', 'test', '--how', 'next case')
+    B = fresh(); json.dump([{'full_name': 'Bo B', 'politician_id': 'pid-b'}], open(f'{B}/politicians.json', 'w'))
+    def unmapped(cmd, cwd=None, env=None):
+        rc, out = orig(cmd, cwd, env)
+        return (1, out + '\n- recipe-checks: step 7: votes/unmapped.json lists Doe, J. (XX-HB-1, yea); no-line.json lists Roe, K.') if 'check batch-write' in cmd else (rc, out)
+    F['dk'].sh = unmapped
+    try: assert go('--auto') == 4, F['said'][0]
+    finally: F['dk'].sh = orig
+    h = item('batch-held.tp.xx.xx-01'); assert h['closed'] is None and 'batch-write recipe-checks' in h['what'], h
+    assert not any(x in json.dumps(h) for x in ('Doe', 'Roe', 'unmapped', 'step 7')), ('the detail stays in the local log', h)
+    # the scrub maps a held person (only in politicians-before-held.json) to the id; the backstop refuses what is left
+    dk = F['dk']; json.dump([{'full_name': 'Gus G', 'politician_id': 'pid-g'}], open(f'{B}/politicians-before-held.json', 'w'))
+    open(f'{B}/research.csv', 'w').write('full_name,topic_key\nHal H,tp\n')
+    assert dk.scrub('Gus G was held; Bo B too', dk.name_ids(B)) == ('pid-g was held; pid-b too', ['pid-g', 'pid-b'])
+    import io, contextlib
+    for text, filed in (('row of Gus G refused', True), ('row of hal h refused', False), ('Smith, A. refused', False), ('Bo B refused', True)):
+        buf = io.StringIO(); n = len(wl_lines(t))
+        with contextlib.redirect_stdout(buf): dk.file_item(t, B, kind='row-held', topic='tp', unit='xx', short=f'xx-01-t{n}', blocks='none', what=text, answer_with='x')
+        assert (len(wl_lines(t)) == n + 1) == filed and (filed or 'NOT filed: text may name a person' in buf.getvalue()), (text, buf.getvalue())
+    assert wl_lines(t)[-1]['people'] == ['pid-b'] and wl_lines(t)[-2]['people'] == ['pid-g'] and wl_lines(t)[-2]['what'] == 'row of pid-g refused'
+    text = open(f'{t}/waiting.jsonl').read()
+    assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
+    # the batch is written and approved: a list that does not read, or a read-back that does not parse, never changes that
+    # (the list goes bad after the write: one that is bad before it blocks the topic, blocked.py, and holds the batch)
+    B = fresh(); after['readback-2.txt'] = lambda: open(f'{B}/readback-2.txt', 'w').write('review [1, "x"]\n')
+    after['write-batch.sh'] = lambda: open(f'{t}/waiting.jsonl', 'a').write('not json\n')
+    assert go('--auto') == 0 and 'NOT closed' in F['said'][0] and 'WRITTEN and APPROVED' in F['said'][0], F['said'][0]
 
 
 @check
@@ -1784,7 +1945,7 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
     os.makedirs(t); P, S = topic_folder(t, sides='1/2,3', record_script=True, control_groups=['3:2', '1:2'])
     tools, bin_, C = f'{t}/tools', f'{t}/bin', f'{t}/stub'
     for d in (tools, bin_, C, f'{S}/record-briefs-zz', f'{S}/code-briefs', f'{S}/search-plan-zz'): os.makedirs(d)
-    for n in ('run_state.py', 'session_card.py', 'legislature.py', '_args.py'): shutil.copy(os.path.join(TOOLS, n), tools)
+    for n in ('run_state.py', 'session_card.py', 'legislature.py', '_args.py', 'blocked.py', 'waiting.py'): shutil.copy(os.path.join(TOOLS, n), tools)
     for n in ('wave.py', 'stage5_prompts.py', 'search_list.py', 'search_effect.py', 'roster_sync.py', 'bill_table.py'): open(f'{tools}/{n}', 'w').write(STUB)
     for n in ('npx', 'npm'):  # npx tsx scripts/stage5/<tool>.ts <args> ; npm run <script> --prefix <dir> -- <args>
         open(f'{bin_}/{n}', 'w').write(f'#!/bin/sh\nif [ "$1" = tsx ]; then shift; else shift; fi\nexec {sys.executable} -I {C}/stub.py "$@"\n'); os.chmod(f'{bin_}/{n}', 0o755)
@@ -4730,6 +4891,124 @@ def switch_reads_only_an_active_ruling_as_on(t):
     finally:
         if old is None: os.environ.pop('STAGE5_SWITCH_FILE', None)
         else: os.environ['STAGE5_SWITCH_FILE'] = old
+
+
+def _blocking_fixture(t, kind='waiting'):
+    """A topic `tp` whose research folder holds one blocking item (kind 'waiting') or whose rulings roots hold one open ladder
+    proposal (kind 'ladder'); returns (research folder, rulings env, the blocking id). Roots are temp folders (test mode)."""
+    R = f'{t}/s3-prep-tp'; os.makedirs(R, exist_ok=True); repo, local = f'{t}/rrepo', f'{t}/rlocal'
+    os.makedirs(repo, exist_ok=True); os.makedirs(f'{local}/proposals', exist_ok=True)
+    env = {'STAGE5_RULINGS_REPO': repo, 'STAGE5_RULINGS_LOCAL': local}
+    if kind == 'waiting':
+        run('waiting.py', 'add', '--research', R, '--kind', 'question', '--topic', 'tp', '--blocks', 'topic', '--short', 'q1',
+            '--what', 'which rung is a sunset clause', '--answer-with', 'x')
+        return R, env, 'question.tp.all.q1'
+    open(f'{local}/proposals/tp.ladder-q.md', 'w').write('---\nid: tp.ladder-q\nkind: ladder\nstatus: proposed\nscope:\n  topics:\n    - other\n    - tp\n---\n- body\n')
+    open(f'{local}/proposals/zz.other.md', 'w').write('---\nid: zz.other\nkind: ladder\nstatus: proposed\nscope:\n  topics:\n    - zz\n---\n- body\n')
+    open(f'{repo}/tp.census-q.md', 'w').write('---\nid: tp.census-q\nkind: census\nstatus: proposed\nscope:\n  topics: all\n---\n- body\n')
+    open(f'{repo}/tp.answered.md', 'w').write('---\nid: tp.answered\nkind: ladder\nstatus: active\nscope:\n  topics: all\n---\n- body\n')
+    return R, env, 'tp.ladder-q'
+
+
+@check
+def next_step_skips_a_topic_with_a_blocking_item(t):
+    """spec §8: a topic with an open `blocks: topic` item, or an open ladder proposal naming it (or `all`), is skipped with
+    `skip <topic>: waits on <id>`; an item that blocks something else, a non-ladder proposal, an answered ruling and another
+    topic's proposal do not block it."""
+    sys.path.insert(0, TOOLS)
+    import importlib, blocked, next_step
+    for m in (blocked, next_step): importlib.reload(m)
+    sys.path.remove(TOOLS)
+    pin = {'id3': 'b', 'id2': 'a', 'date3': '2026-11-01'}
+    def shown(root, env):
+        old = {k: os.environ.get(k) for k in env}; os.environ.update(env)
+        try: return next_step.show(next_step.decide(next_step.gather('tp', pin, {}, root=root, live=False)))
+        finally:
+            for k, v in old.items():
+                if v is None: os.environ.pop(k, None)
+                else: os.environ[k] = v
+    for kind in ('waiting', 'ladder'):
+        root = f'{t}/{kind}'; os.makedirs(root)
+        R, env, bid = _blocking_fixture(root, kind)
+        assert shown(root, env) == f'skip tp: waits on {bid}', (kind, shown(root, env))
+    root = f'{t}/none'; os.makedirs(root); R, env, _ = _blocking_fixture(root, 'ladder')
+    os.remove(f'{env["STAGE5_RULINGS_LOCAL"]}/proposals/tp.ladder-q.md')
+    run('waiting.py', 'add', '--research', f'{root}/s3-prep-tp', '--kind', 'fault', '--topic', 'tp', '--blocks', 'batch', '--short', 'f1', '--what', 'w', '--answer-with', 'x')
+    assert not shown(root, env).startswith('skip'), shown(root, env)
+    open(f'{env["STAGE5_RULINGS_REPO"]}/all.q.md', 'w').write('---\nid: all.q\nkind: ladder\nstatus: proposed\nscope:\n  topics: all\n---\n')
+    assert shown(root, env) == 'skip tp: waits on all.q', shown(root, env)
+
+
+@check
+def run_state_searches_but_does_not_code_while_a_ladder_question_waits(t):
+    """spec §8: with a blocking item or an open ladder proposal, steps plan and search run (on record codes that already
+    exist); record, recode, code, adopt and check exit 4 printing exactly `topic waits on <id>: searching only`. Step 1
+    (record) runs an Opus coding wave, so it stops too (Chris 2026-12-15). An unblocked topic runs all seven."""
+    S = f'{t}/s3-prep-tp/stage5'; os.makedirs(S); prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': f'{t}/s3-prep-tp', 'stage5': S, 'control_groups': ['5,2:5']}, open(prof, 'w'))
+    rs = lambda env, *a: run('run_state.py', '--profile', prof, '--state', 'xx', '--print', *a, ok=False, env=env)
+    for kind in ('waiting', 'ladder'):
+        shutil.rmtree(f'{t}/s3-prep-tp', ignore_errors=True); os.makedirs(S)
+        R, env, bid = _blocking_fixture(t, kind)
+        p = rs(env, '--from', '2', '--until', 'search'); assert p.returncode == 0 and '# step 3: search' in p.stdout, p.stdout + p.stderr
+        for step in ('record', 'recode', 'code', 'adopt', 'check'):
+            p = rs(env, '--from', {'record': '1', 'recode': '4', 'code': '5', 'adopt': '6', 'check': '7'}[step], '--until', step)
+            assert p.returncode == 4 and f'\ntopic waits on {bid}: searching only\n' in p.stdout and 'python3 -I ' not in p.stdout, (kind, step, p.returncode, p.stdout)
+        p = rs(env, '--round', 'r1'); assert p.returncode == 4 and f'topic waits on {bid}: searching only' in p.stdout, p.stdout
+    empty = {'STAGE5_RULINGS_REPO': f'{t}/e1', 'STAGE5_RULINGS_LOCAL': f'{t}/e2'}
+    shutil.rmtree(f'{t}/s3-prep-tp', ignore_errors=True); os.makedirs(S)
+    p = rs(empty); assert p.returncode == 0 and '# step 7: check' in p.stdout, p.stdout
+
+
+@check
+def a_topic_with_no_control_groups_is_guarded_at_its_own_step_names(t):
+    """A topic with no control groups runs search, code, check (steps 1-3): code and check stop, search runs."""
+    S = f'{t}/s3-prep-tp/stage5'; os.makedirs(S); prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': f'{t}/s3-prep-tp', 'stage5': S, 'control_groups': []}, open(prof, 'w'))
+    R, env, bid = _blocking_fixture(t, 'waiting')
+    rs = lambda *a: run('run_state.py', '--profile', prof, '--state', 'xx', '--print', *a, ok=False, env=env)
+    p = rs('--until', 'search'); assert p.returncode == 0 and '# step 1: search' in p.stdout, p.stdout + p.stderr
+    for n in ('2', '3'):
+        p = rs('--from', n, '--until', n)
+        assert p.returncode == 4 and f'topic waits on {bid}: searching only' in p.stdout and 'python3 -I ' not in p.stdout, (n, p.stdout)
+
+
+@check
+def an_unreadable_proposal_or_list_blocks_the_topic_and_says_why(t):
+    """A ruling file with no or an unclosed front-matter fence, no id, or a scope the reader does not know blocks with
+    `unreadable:<file>`; a broken waiting.jsonl skips that topic in next_step.py and stops run_state.py's coding steps."""
+    sys.path.insert(0, TOOLS)
+    import importlib, blocked, next_step
+    for m in (blocked, next_step): importlib.reload(m)
+    sys.path.remove(TOOLS)
+    pin = {'id3': 'b', 'id2': 'a', 'date3': '2026-11-01'}
+    bad = {'nofence': 'just text\n', 'unclosed': '---\nid: a.b\nstatus: active\n', 'noid': '---\nstatus: active\n---\n',
+           'badscope': '---\nid: a.b\nkind: ladder\nstatus: proposed\nscope:\n  levels: [local]\n---\n'}
+    for name, text in bad.items():
+        root = f'{t}/{name}'; os.makedirs(root); R, env, _ = _blocking_fixture(root, 'ladder')
+        os.remove(f'{env["STAGE5_RULINGS_LOCAL"]}/proposals/tp.ladder-q.md')
+        os.makedirs(f'{root}/s3-prep-tp', exist_ok=True)
+        open(f'{env["STAGE5_RULINGS_LOCAL"]}/proposals/{name}.md', 'w').write(text)
+        old = {k: os.environ.get(k) for k in env}; os.environ.update(env)
+        try: got = next_step.show(next_step.decide(next_step.gather('tp', pin, {}, root=root, live=False)))
+        finally:
+            for k, v in old.items():
+                if v is None: os.environ.pop(k, None)
+                else: os.environ[k] = v
+        assert got.startswith(f'skip tp: waits on unreadable:{name}.md (') , (name, got)
+    root = f'{t}/badlist'; os.makedirs(f'{root}/s3-prep-tp/stage5'); open(f'{root}/s3-prep-tp/waiting.jsonl', 'w').write('not json\n')
+    env = {'STAGE5_RULINGS_REPO': f'{t}/e1', 'STAGE5_RULINGS_LOCAL': f'{t}/e2'}
+    old = {k: os.environ.get(k) for k in env}; os.environ.update(env)
+    try: got = next_step.show(next_step.decide(next_step.gather('tp', pin, {}, root=root, live=False)))
+    finally:
+        for k, v in old.items():
+            if v is None: os.environ.pop(k, None)
+            else: os.environ[k] = v
+    assert got.startswith('skip tp: waiting.jsonl unreadable: ') and 'line 1' in got, got
+    prof = f'{root}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': f'{root}/s3-prep-tp', 'stage5': f'{root}/s3-prep-tp/stage5', 'control_groups': ['5,2:5']}, open(prof, 'w'))
+    p = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--from', '5', '--until', 'code', ok=False, env=env)
+    assert p.returncode == 4 and 'topic waits on unreadable:waiting.jsonl: searching only' in p.stdout and 'line 1' in p.stdout, p.stdout
 
 
 @check
