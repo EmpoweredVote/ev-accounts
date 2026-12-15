@@ -64,7 +64,8 @@ calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --
              held                    bills both readers called cannot-read: `settle` keeps them flagged for Chris,
                                      so they are listed, never counted as settled against him;
            and every miss (a split, a no verdict, or a settled bill against Chris), with both readers' answers, Chris's
-           value and his words. Exit 0 only when examined >= 30 and both rates are >= 95%; 1 otherwise; 2 on a truth
+           value and his words. Exit 0 only when the readers settled >= 30 bills, both rates are >= 95%, and at most
+           1 examined bill in 10 is held where Chris gave a reading (Chris 2026-12-15); 1 otherwise; 2 on a truth
            file that does not read (wrong header, a value not in the list, a bill twice, empty words).
 """
 import csv, glob, html, json, os, re, subprocess, sys
@@ -81,6 +82,9 @@ SAVED_ROOT = os.path.expanduser('~/Documents/GitHub')   # a saved_copy path is r
 PERSON = '[a person]'
 SUFFIX = {'jr', 'jr.', 'sr', 'sr.', 'ii', 'iii', 'iv', 'v'}
 MIN_EXAMINED, BAR = 30, 95
+# Chris 2026-12-15 (final review): the 30 counts bills the readers SETTLED, and at most 1 examined bill in 10 may be one
+# both readers could not read while Chris gave a reading (readers who duck the hard bills must not pass on the easy ones).
+MAX_DUCKED = 10   # percent
 
 
 def die(msg, code=2):
@@ -437,7 +441,7 @@ def calibrate():
         if not w: bad.append(f'line {i}: no chris_words (his words go beside the mapping)')
         seen.add(b)
     if bad: die(f'{truth} does not read:\n  ' + '\n  '.join(bad))
-    n, agree, settled, right, misses, held = len(rows), 0, 0, 0, [], []
+    n, agree, settled, right, misses, held, ducked = len(rows), 0, 0, 0, [], [], 0
     for r in rows:
         b, v, w = r['bill'].strip(), r['chris_answer_value'].strip(), r['chris_words'].strip()
         ans, why = pair(os.path.join(D, b), b, rungs)
@@ -449,20 +453,24 @@ def calibrate():
         if a1 != a2: misses.append(f'miss {b}: readers split; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")'); continue
         agree += 1
         if a1 == 'cannot-read':   # both cannot-read: settle keeps the bill flagged for Chris (held), so it is not settled
-            held.append(f'held {b}: both readers cannot-read; Chris {v} ("{w}")'); continue
+            held.append(f'held {b}: both readers cannot-read; Chris {v} ("{w}")')
+            if v != 'cannot-read': ducked += 1
+            continue
         settled += 1
         if a1 == v: right += 1
         else: misses.append(f'miss {b}: settled against Chris; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")')
     rate = lambda k, d: f'{k}/{d} = {100 * k / d:.1f}%' if d else f'{k}/0 = n/a'
-    ok = n >= MIN_EXAMINED and n and agree * 100 >= BAR * n and settled and right * 100 >= BAR * settled
+    ok = (settled >= MIN_EXAMINED and agree * 100 >= BAR * n and right * 100 >= BAR * settled and ducked * 100 <= MAX_DUCKED * n)
     print(f'examined {n} (every bill in the truth file; a bill with a missing or malformed reader file is examined and not agreed)')
     print(f'reader-reader agreement: {rate(agree, n)} (denominator: every examined bill)')
     print(f'reader-Chris agreement: {rate(right, settled)} (denominator: the {settled} bill(s) the readers settled, both valid and equal and not cannot-read; splits, no verdicts and held bills are not in it)')
-    print(f'held: {len(held)} (both readers cannot-read: the bill stays flagged for Chris, as settle does)')
+    print(f'held: {len(held)} (both readers cannot-read: the bill stays flagged for Chris, as settle does); '
+          f'{rate(ducked, n)} of the examined bills held where Chris gave a reading (at most {MAX_DUCKED}%)')
     for h in held: print(h)
     for m in misses: print(m)
-    print(f'{len(misses)} miss(es). ' + ('PASS: examined >= 30 and both rates >= 95%.' if ok else
-          f'NOT YET: needs examined >= {MIN_EXAMINED} and both rates >= {BAR}%. Stop 1 stays for this topic; file a step lesson on the reader prompt.'))
+    print(f'{len(misses)} miss(es). ' + (f'PASS: settled {settled} >= {MIN_EXAMINED}, both rates >= {BAR}%, held where Chris read <= {MAX_DUCKED}%.' if ok else
+          f'NOT YET: needs settled >= {MIN_EXAMINED} (now {settled}), both rates >= {BAR}%, and held where Chris read <= {MAX_DUCKED}%. '
+          'Stop 1 stays for this topic; file a step lesson on the reader prompt.'))
     sys.exit(0 if ok else 1)
 
 
