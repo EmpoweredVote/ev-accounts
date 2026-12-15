@@ -69,7 +69,8 @@ Exactly one of:
   show what changes, or a repeal of a section whose words are not shown). A `cannot-read` keeps the bill for Chris.
 
 Then copy the **one sentence** your answer rests on, word for word, from the operative text when it holds that sentence,
-otherwise from the whole bill (without the [- -] and {+ +} marks) (for `cannot-read`, the words that
+otherwise from the whole bill as it reads once passed: leave out struck [-words-], keep added {+words+} without
+the marks (for `cannot-read`, the words that
 show the text cannot be read, or "" when there are none).
 
 ## Your output

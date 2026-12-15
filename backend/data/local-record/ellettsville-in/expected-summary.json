@@ -1,0 +1,864 @@
+{
+  "kind": "monroe-county-run-summary",
+  "version": 1,
+  "scope": "place:1820800",
+  "now": "2026-12-13",
+  "producedBy": "stand-in, node 22.23.5 x64",
+  "totals": {
+    "meetings": 43,
+    "rollCallsFound": 275,
+    "written": 117,
+    "refused": 158,
+    "votes": 585
+  },
+  "meetings": [
+    {
+      "date": "2026-04-27",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1705",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 5,
+      "written": 0,
+      "refused": 5,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "785ddedb5cfa10cb235bbe559f60f81b2c63716d86ff647dd8eb5b7a50335e01"
+    },
+    {
+      "date": "2026-04-13",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1704",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 8,
+      "written": 7,
+      "refused": 1,
+      "votes": 35,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 1,
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "161a7e572d34c2ad999a47c1f74a080ac8a04b31f184cd592035aa738da5cd89"
+    },
+    {
+      "date": "2026-03-23",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1703",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 0,
+      "refused": 4,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_conflict": 2
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "3ebcc34edac492e10e3f8272b3faa5513201b73ae93cbcbba1b65294e4faba40"
+    },
+    {
+      "date": "2026-03-09",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1702",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 3,
+      "refused": 1,
+      "votes": 15,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 1,
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "5857a71f14126d409d713661a3d9465bd5c7d6ac6e6f6779b8d9e361dbf1c61a"
+    },
+    {
+      "date": "2026-02-23",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1701",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 6,
+      "written": 3,
+      "refused": 3,
+      "votes": 15,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 2,
+        "unread": 2
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unplaced_note (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "c0a335205ed646b52ba550eac1b2a1d60544dcf62d20cf5abd9ce536e74e9ee7"
+    },
+    {
+      "date": "2026-02-09",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1700",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 4,
+      "refused": 0,
+      "votes": 20,
+      "voiceVotes": 1,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "d7d59aca7212eca92c84ab3ac6addd900da432b08d5613c2ad5da03805688069"
+    },
+    {
+      "date": "2026-02-02",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1699",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 7,
+      "written": 0,
+      "refused": 7,
+      "votes": 0,
+      "voiceVotes": 3,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "ce4f5991ce2f0879054c5d4323e8885e184b588fef7f106c76ef97a8360fd366"
+    },
+    {
+      "date": "2026-01-12",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1698",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 10,
+      "written": 9,
+      "refused": 1,
+      "votes": 45,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 1
+      },
+      "exceptions": [
+        "unplaced_note (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "2f1971864d9a7362efd74986aa8a64d20ff278e18bb080875e19da0681dc5e32"
+    },
+    {
+      "date": "2025-06-09",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1543",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 5,
+      "written": 0,
+      "refused": 5,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "no_attendance": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "3a79cdd1bce1d3d9bb762ef3d4e2e1b3ef0e73dfe3fa84c9957e8df2d0c95480"
+    },
+    {
+      "date": "2025-05-27",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1542",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 2,
+      "written": 0,
+      "refused": 2,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 1,
+        "no_result": 1,
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "6633e8dc2c3f9c3c11e5c7f4ffa8c95f8770df179f06770a0f79db9cc54151a7"
+    },
+    {
+      "date": "2025-05-12",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1541",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 5,
+      "written": 0,
+      "refused": 5,
+      "votes": 0,
+      "voiceVotes": 1,
+      "refusalReasons": {
+        "member_count_mismatch": 5,
+        "no_result": 1,
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unplaced_note (roll_call)",
+        "unplaced_note (roll_call)",
+        "unplaced_note (roll_call)",
+        "unplaced_note (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "fb5f5c15e6744177f50e1469bf5f1e6d6817c8aabad79e419d49010f1056562d"
+    },
+    {
+      "date": "2025-04-28",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1540",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 2,
+      "refused": 2,
+      "votes": 10,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 1,
+        "no_result": 1,
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "c071005e334bd1e2bca3a12466715b1edd8a177cd6ef2390a1d1c283543173e6"
+    },
+    {
+      "date": "2025-04-14",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1539",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 8,
+      "written": 6,
+      "refused": 2,
+      "votes": 30,
+      "voiceVotes": 1,
+      "refusalReasons": {
+        "member_count_mismatch": 2,
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unplaced_note (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "989a66c48984495c27777ab3017c834cea140e8c7d5f1b0c952bd9cd5c1a0a36"
+    },
+    {
+      "date": "2025-03-24",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1538",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 2,
+      "written": 1,
+      "refused": 1,
+      "votes": 5,
+      "voiceVotes": 3,
+      "refusalReasons": {
+        "member_count_mismatch": 1,
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "7d0a2ad4443f3445447f301cf63aec6dbf068f6f9d1bbba0b7e18d04f8cad282"
+    },
+    {
+      "date": "2025-03-10",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1537",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 1,
+      "written": 0,
+      "refused": 1,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 1,
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "a55b8fad88aed86b9b6e0ce488d874af5b8d2184ae01c571c57eda3e847b072b"
+    },
+    {
+      "date": "2025-02-24",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1536",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 3,
+      "written": 0,
+      "refused": 3,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "275738da6c17cd05bac55bd40bc739d24a507fc7b17d019a5be728eb06d689f3"
+    },
+    {
+      "date": "2025-02-10",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1535",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 8,
+      "written": 0,
+      "refused": 8,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 2
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "9d31f2656c5074ce09cbc28f728494093ec9843925cf79024c094cef4a7c8855"
+    },
+    {
+      "date": "2025-01-27",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1534",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 7,
+      "written": 2,
+      "refused": 5,
+      "votes": 10,
+      "voiceVotes": 1,
+      "refusalReasons": {
+        "member_count_mismatch": 4,
+        "no_result": 1,
+        "unread": 4
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "cf6eddc0709a4b4fa9ff18bc579dd6b34d160bd81b24d21c4a766eaf2cae18ae"
+    },
+    {
+      "date": "2025-01-14",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1533",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 3,
+      "written": 3,
+      "refused": 0,
+      "votes": 15,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "e542931d42f18b72c25db4fc4ac6d988b713c790c26cc7172d9b8cb420f6ee64"
+    },
+    {
+      "date": "2024-12-23",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1532",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 7,
+      "written": 0,
+      "refused": 7,
+      "votes": 0,
+      "voiceVotes": 3,
+      "refusalReasons": {
+        "attendance_incomplete": 2
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "2089a265d33d85fe07f9b8769787ddf46973324be71a094649d38d7560a0a512"
+    },
+    {
+      "date": "2024-12-09",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1531",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 5,
+      "written": 0,
+      "refused": 5,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "89038aa4a60efa8b8a401ffb89bebf0b50afcf945a2b65d1fe0b6925890a4969"
+    },
+    {
+      "date": "2024-11-25",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1530",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 6,
+      "written": 1,
+      "refused": 5,
+      "votes": 5,
+      "voiceVotes": 1,
+      "refusalReasons": {
+        "member_count_mismatch": 5,
+        "unread": 5
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "7928bed14db62755b03698a347e4445714f3a77955e5fb01e5e6459e36bcd4fa"
+    },
+    {
+      "date": "2024-11-12",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1529",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 4,
+      "refused": 0,
+      "votes": 20,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "8a775926c78c254aa441204836c323edd8e33297a28554fbaa5e469c73ce9742"
+    },
+    {
+      "date": "2024-10-28",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1528",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 10,
+      "written": 10,
+      "refused": 0,
+      "votes": 50,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "aece6fd3a9a92eeeadd58440a8542cedbbf730a5a048578faa797c8f5560f389"
+    },
+    {
+      "date": "2024-10-14",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1527",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 13,
+      "written": 0,
+      "refused": 13,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "bbb96ece49deefb11e31863e0882f3ae2c8d13f7c249deff003b31c4119e89eb"
+    },
+    {
+      "date": "2024-09-23",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1526",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 11,
+      "written": 9,
+      "refused": 2,
+      "votes": 45,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 1,
+        "no_result": 1,
+        "unread": 2
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "ace339103d25949bb4a760a15a2732083a3aad4bc096d1c231b7a79df64ee502"
+    },
+    {
+      "date": "2024-09-09",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1525",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 5,
+      "written": 0,
+      "refused": 5,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "7db609f723ffebb36fa7946b4b845cc86958c8968b18f4a0fdc7b42ca0d4e730"
+    },
+    {
+      "date": "2024-08-26",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1524",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 13,
+      "written": 0,
+      "refused": 13,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "other_date": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "89d0c425241e7a6ba753227539f7998952e025cb945724b25bc75c8c2d066c06"
+    },
+    {
+      "date": "2024-08-12",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1523",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 13,
+      "written": 10,
+      "refused": 3,
+      "votes": 50,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 3,
+        "no_result": 1,
+        "unread": 2
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unplaced_note (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "89d0c425241e7a6ba753227539f7998952e025cb945724b25bc75c8c2d066c06"
+    },
+    {
+      "date": "2024-07-22",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1393",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 6,
+      "written": 5,
+      "refused": 1,
+      "votes": 25,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "unread": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "9df0f1a216456ca3c4b0b6f19fda6c84a2cbcca3de0ddda7ae3e0a4e6fb790c8"
+    },
+    {
+      "date": "2024-07-08",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1392",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 4,
+      "refused": 0,
+      "votes": 20,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "e2666ee166cc2c85814e6a525a47cdbb06a8bd952703dd321a365c75fc9668b6"
+    },
+    {
+      "date": "2024-06-24",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1391",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 7,
+      "written": 0,
+      "refused": 7,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "7748a57ddb0731d1016752b6822835ec9f4cf292765a02fdb345ac7e12d01236"
+    },
+    {
+      "date": "2024-06-10",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1390",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 3,
+      "written": 0,
+      "refused": 3,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "d64943892336cfb5867bf205f3f05683821e2e63ffb94f2875788b91e91d1002"
+    },
+    {
+      "date": "2024-05-28",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1357",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 2,
+      "written": 0,
+      "refused": 2,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "other_date": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "e1672f9d8055997026e64b890878cb15ac16c9e90c5bd39f1c537d9ee36ca04f"
+    },
+    {
+      "date": "2024-05-13",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1356",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 9,
+      "written": 8,
+      "refused": 1,
+      "votes": 40,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "no_result": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "11ac255ab41253568e5766ca8a1f297595c46e6eb7dd15371083e841458c866b"
+    },
+    {
+      "date": "2024-04-22",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1355",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 11,
+      "written": 0,
+      "refused": 11,
+      "votes": 0,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "attendance_incomplete": 1
+      },
+      "exceptions": [
+        "unplaced_note (file_not_clean)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "09c0f6fbac081d6df585338a6fce1cc9aafd6ccb394d141087ff301bf9e641ba"
+    },
+    {
+      "date": "2024-04-09",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1354",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 7,
+      "written": 7,
+      "refused": 0,
+      "votes": 35,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "d88bdf3853c78a512553b947034162969c659245bd91b1970b790bad63f6c03c"
+    },
+    {
+      "date": "2024-03-25",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1353",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 4,
+      "written": 4,
+      "refused": 0,
+      "votes": 20,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "5c7efef80903d68044e1a740d77df091ba602e629060e234102d9aba3f907862"
+    },
+    {
+      "date": "2024-03-11",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1352",
+      "status": "read",
+      "source": "ocr",
+      "rollCallsFound": 6,
+      "written": 6,
+      "refused": 0,
+      "votes": 30,
+      "voiceVotes": 2,
+      "refusalReasons": {},
+      "exceptions": [],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "fedc9bafaa570148a4303a1f143830856411a08654005b28514222ed6210598c"
+    },
+    {
+      "date": "2024-02-26",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1351",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 3,
+      "written": 2,
+      "refused": 1,
+      "votes": 10,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 1
+      },
+      "exceptions": [
+        "unplaced_note (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "f98bef4a51df94e01021d7b578500c47cb6add86b6087a478d0dba76114d3fc3"
+    },
+    {
+      "date": "2024-02-12",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1350",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 8,
+      "written": 2,
+      "refused": 6,
+      "votes": 10,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 6,
+        "stray_vote": 16,
+        "unread": 6
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "16cd6b9b66f62cd9b5f758b65e43e1d9674fa7a701dca8ac62e592ba0e693c32"
+    },
+    {
+      "date": "2024-01-22",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1349",
+      "status": "ocr_partial",
+      "source": "ocr",
+      "rollCallsFound": 7,
+      "written": 5,
+      "refused": 2,
+      "votes": 25,
+      "voiceVotes": 2,
+      "refusalReasons": {
+        "member_count_mismatch": 2,
+        "unread": 2
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "c15fdf41b444f0ed98ede8f66eea4d3cab4fa2f3916ab858af8f90152b4c805c"
+    },
+    {
+      "date": "2024-01-08",
+      "url": "https://ellettsville.in.us/egov/apps/document/center.egov?view=item&id=1348",
+      "status": "ocr_unclean",
+      "source": "ocr",
+      "rollCallsFound": 15,
+      "written": 0,
+      "refused": 15,
+      "votes": 0,
+      "voiceVotes": 3,
+      "refusalReasons": {
+        "duplicate_member": 14,
+        "no_result": 1
+      },
+      "exceptions": [
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)",
+        "unparsed_roll_call (roll_call)"
+      ],
+      "ocrCore": "7.0.0 simd-lstm",
+      "ocrTextSha256": "35cd6eb10e3e7a3a64270f4e8db5bb0eade328c22a9accba4f570e303793135e"
+    }
+  ]
+}

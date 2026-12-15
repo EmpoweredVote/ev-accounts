@@ -79,7 +79,7 @@ describe('a draft-season research write is not visible on any voter read', () =>
 
   it('the unguarded readers are exactly the editor surfaces, and each states why', () => {
     const marked = readers.filter((r) => !r.guarded && r.marker !== null).map((r) => r.rel).sort();
-    expect([...new Set(marked)]).toEqual(['lib/researchEvidenceService.ts', 'lib/seasonCompositionService.ts', 'lib/seasonService.ts']);
+    expect([...new Set(marked)]).toEqual(['lib/researchEvidenceService.ts', 'lib/seasonCompositionService.ts', 'lib/seasonReadiness.ts', 'lib/seasonService.ts']);
   });
 
   it('the public coverage maps and the compass politician list read published seasons only', () => {

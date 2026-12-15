@@ -15,7 +15,7 @@
    judgment calls you made. **Generate the counts table and the overlap line from the files** (a small script);
    never type them, because FROZEN.md is itself hashed and a wrong count can then only be fixed in a supplement.
    From here, nothing is edited; a later item goes in a labelled supplement.
-5. 🛑 The judgment calls, each as a ruling. An overrule reissues the set as v1b, never an edit. 📋 Monday step.
+5. 🛑 A judgment call not in the store: a proposal. An overrule reissues the set as v1b. 📋 Monday step.
 
 ## Stage 2 — blind drafts
 
@@ -35,4 +35,4 @@
    the prompt as a `--forbid`, and `--out <absolute path>/stage2/blindness-check.txt`. Exit 0 = PASS. Exit 1 = a
    forbidden read: **the draft is void**; delete it and start a fresh drafter. Exit 3 = no evidence: find the right
    transcript; a draft with no PASS is not used. Exit 2 = fix the flags and re-run.
-3. 🛑 Each open question in `drafts.md`, one at a time. Record the answers in its "Rulings" section. 📋 Monday step.
+3. 🛑 Each open question in `drafts.md`: a ladder proposal on the list. Answers go in its "Rulings" section. 📋 Monday step.

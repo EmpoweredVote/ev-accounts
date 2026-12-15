@@ -13,14 +13,18 @@
   "devDependencies": {
     "@types/jest": "^30",
     "@types/node": "^26.6.11",
+    "aws-cdk": "2.1149.0",
     "jest": "^30",
     "ts-jest": "^29",
-    "aws-cdk": "2.1149.0",
     "ts-node": "^10.9.2",
     "typescript": "~5.9.3"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.278.0",
+    "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.10"
   }
 }

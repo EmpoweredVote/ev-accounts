@@ -28,6 +28,23 @@ It reads files only and writes four, all under --out or <stage5>:
   MEASURES.md                         every number it can measure; `__` where a person must fill a row
   HANDOVER-<leg>-skeleton.md          headings with the paths filled in; never over a hand-written hand-over
 
+The scorecard's seven list and check columns (spec 2026-12-12 section 10) are measured in leg B like this. THE RUN WINDOW is
+the sessions' window above: the first session's first turn to the last session's last turn.
+  auto_writes     the ok:true logs <batch>/auto-yes-{batch-write,summary-write,source-batch}.json, counted only when
+                  <batch>/PREVIEW.md has a `WRITTEN (auto:` line, i.e. the automatic write really ran after the check.
+  checks_held / checks_failed   every <batch>/auto-yes-*.json with "ok": true / not true (an unreadable log counts as failed).
+  list_items      waiting.jsonl items (<research>/waiting.jsonl) of this unit or of none, raised in the window: lines with
+                  `closed` null whose `at` is in it, one per (id, at). A closing line is not a new item; an id closed and raised again is.
+  blocking_items  of those, the ones whose `blocks` is not `none`.        bill_splits  of those, kind `bill-split`.
+  questions       AskUserQuestion calls + max(STOP question files written in the window, `question` items raised in it)
+                  (the same question is a file AND an item under the new flow, so it is counted once) + `bill-split` items
+                  raised in it. Proposals are not in it: they go in `proposal_ids`, as before (spec §10 counts them
+                  among questions; the column keeps them apart).
+  reader_settled  rows of <stage5>/bill-table-<xx>.json with settled_by `readers` AND `settled_at` (written by
+                  bill_table.py settle) inside the window. A row with no settled_at (an older table) is NOT counted.
+No --batch (or a batch folder that is absent) leaves the three log cells empty; no bill table leaves reader_settled empty.
+A cell nobody could measure is empty, never 0.
+
 What it cannot know is left as `__` with the evidence beside it: the gate runs, and which runner questions were
 listed stops. It lists every question a session asked and every wait of five minutes or more that a runner message ended.
 MEASURES.md is refused when a file of that name exists that this tool did not write (pass --force).
@@ -36,6 +53,7 @@ import collections as C, csv, datetime, glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts
 import stage5_usage as U
+import waiting as W
 from session_card import load_profile
 
 USAGE = 'close_state.py --profile <topic-profile.json> --state xx --session <main .jsonl>... [--leg A|B] [--batch xx-01] [--out <dir>] [--force]'
@@ -140,6 +158,59 @@ def proposal_ids(local_root, w0, w1):
     counted here."""
     if not os.path.isdir(local_root): return None
     return sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(local_root, 'proposals', '*.md')) if w0 <= mtime(p) <= w1)
+
+
+WRITE_SETS = ('batch-write', 'summary-write', 'source-batch')
+
+
+def check_logs(B):
+    """(auto_writes, checks_held, checks_failed, notes) from <batch>/auto-yes-*.json; None for the counts when B is absent."""
+    if not B or not os.path.isdir(B): return None, None, None, []
+    preview = os.path.join(B, 'PREVIEW.md')
+    written = os.path.exists(preview) and 'WRITTEN (auto:' in open(preview, encoding='utf-8', errors='replace').read()
+    auto = held = failed = 0; notes = []
+    for f in sorted(glob.glob(os.path.join(B, 'auto-yes-*.json'))):
+        try: ok = json.load(open(f)).get('ok') is True
+        except (ValueError, AttributeError): ok = False; notes.append(f'{os.path.basename(f)} does not read: counted as failed')
+        held += ok; failed += not ok
+        if ok and written and os.path.basename(f)[len('auto-yes-'):-5] in WRITE_SETS: auto += 1
+    return auto, held, failed, notes
+
+
+def list_counts(research, w0, w1, unit=None):
+    """(items, blocking, bill_splits, question items) of the waiting.jsonl items raised in the window; see the docstring.
+    With `unit`, only items of that unit or of none (topic-wide): two states' windows can overlap, and each state's row
+    counted the other's items too (final review 2026-12-15)."""
+    p = W.path_of(research); seen = {}
+    if os.path.exists(p):
+        for n, l in enumerate(open(p, encoding='utf-8').read().splitlines(), start=1):
+            if not l.strip(): continue
+            try: it = json.loads(l)
+            except ValueError: raise SystemExit(f'{p} line {n} is not JSON; the scorecard row was not added')
+            if not isinstance(it, dict) or not it.get('id') or it.get('closed') is not None: continue
+            try: at = ts(it['at'])
+            except (KeyError, ValueError, TypeError): raise SystemExit(f'{p} line {n}: no readable `at`; the scorecard row was not added')
+            if unit and (it.get('unit') or 'all') not in (unit, 'all'): continue
+            if w0 <= at <= w1: seen[(it['id'], it['at'])] = it
+    its = list(seen.values())
+    return (len(its), sum(1 for i in its if i.get('blocks') != 'none'), sum(1 for i in its if i.get('kind') == 'bill-split'),
+            sum(1 for i in its if i.get('kind') == 'question'))
+
+
+def reader_settled(S, xx, w0, w1):
+    """Bills in <stage5>/bill-table-<xx>.json settled by the readers inside the window (`settled_at`); rows without
+    settled_at are not counted. None when the table is absent."""
+    p = f'{S}/bill-table-{xx}.json'
+    if not os.path.exists(p): return None
+    try: bills = json.load(open(p)).get('bills') or {}
+    except ValueError: raise SystemExit(f'{p} does not read; the scorecard row was not added')
+    n = 0
+    for r in bills.values():
+        if not isinstance(r, dict) or r.get('settled_by') != 'readers' or not r.get('settled_at'): continue
+        try:
+            if w0 <= ts(r['settled_at']) <= w1: n += 1
+        except (ValueError, TypeError): raise SystemExit(f'{p}: settled_at {r["settled_at"]!r} does not read; the scorecard row was not added')
+    return n
 
 
 def k(n): return f'{n:,.0f}'
@@ -305,12 +376,22 @@ def main():
         w0, w1 = ts(start), ts(max(p['last'] for p in per_session if p['last']))
         one_person, proposals = one_person_rows(S, xx, w0, w1), proposal_ids(os.path.expanduser(opt('--local-root') or LOCAL_ROOT), w0, w1)
         qnew = [q for q in qfiles if w0 <= mtime(q) <= w1]
+        auto_w, held_c, failed_c, notes = check_logs(B)
+        items, blocking, splits, qitems = list_counts(prof['research'], w0, w1, xx)
+        settled = reader_settled(S, xx, w0, w1)
+        if auto_w is None: print('WARNING: no --batch (or its folder is absent): auto_writes, checks_held and checks_failed are left empty.', file=sys.stderr)
+        for n in notes: print(f'WARNING: {n}', file=sys.stderr)
+        print(f'scorecard: list items in the window {items} (blocking {blocking}, bill splits {splits}, question kinds {qitems}); '
+              f'auto writes {auto_w}, checks held {held_c}, failed {failed_c}; reader-settled bills {settled}')
         print(f'scorecard: {one_person} one-person case row(s) for {xx} dated {w0.astimezone().date()}..{w1.astimezone().date()} (local); '
               f'proposals in the window: {",".join(proposals) if proposals is not None else "local root absent, not counted"}; '
               f'{len(qnew)} question file(s) written in the window')
         sc = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'scorecard.py'), 'add', '--topic', topic, '--stage', '5', '--unit', xx,
                              '--in-scope', str(people), *[x for s in sessions for x in ('--session', s)],
-                             '--one-person', str(one_person), '--question-files', str(len(qnew)),
+                             '--one-person', str(one_person), '--question-files', str(max(len(qnew), qitems) + splits),
+                             '--list-items', str(items), '--blocking-items', str(blocking), '--bill-splits', str(splits),
+                             *(['--auto-writes', str(auto_w), '--checks-held', str(held_c), '--checks-failed', str(failed_c)] if auto_w is not None else []),
+                             *(['--reader-settled', str(settled)] if settled is not None else []),
                              *(['--proposals', ','.join(proposals)] if proposals else []),
                              *(['--out', opt('--scorecard-out')] if opt('--scorecard-out') else [])], capture_output=True, text=True)
         print((sc.stdout or '').strip())

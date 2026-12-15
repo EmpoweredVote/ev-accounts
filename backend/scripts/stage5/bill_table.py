@@ -1,10 +1,13 @@
 """The bill table: one Opus reading of each core bill, made once per state before coding, then checked here.
 
-usage: python3 -I bill_table.py check <table.json> [--store <source-store dir>] [--ids <ids file>] [--rungs 5]
+usage: python3 -I bill_table.py check <table.json> [--store <source-store dir>] [--ids <ids file>] [--rungs 5] [--saved-root <dir>]
        python3 -I bill_table.py questions <table.json> --ids <ids file> [--store <dir>] [--rungs 5] [--out <questions.md>] [--state xx] [--stage5 <dir>]
        python3 -I bill_table.py join <table.json> <part file>... [--force]
        python3 -I bill_table.py settle <table.json> (<bill id>... | --all) --answer "<the ruling, or the runner's words>"
                                 [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <dir>] [--rung <n|none> --deciding-words "…"]
+                                [--saved-root <dir>]
+Deciding words must be in the operative text or, failing that, in the bill's own saved copy as it reads once passed
+(struck words dropped, added words kept; words_source). --saved-root is where saved_copy paths start (default ~/Documents/GitHub).
 
 <table.json> is what the bill-table prompt (templates/stage5-bill-table-prompt.md) writes:
   {"topic_key": "gun-policy", "bills": {"MO-HB-1-2025": {"rung": 4, "deciding_words": "...", "why": "...", "flag": ""}}}
@@ -51,6 +54,7 @@ settle     closes a flag: moves `flag` to `question`, writes --answer to `answer
            unknown bill or an empty answer is refused (exit 2) and nothing is written.
            `settle <table> <ids…> --answer "…" [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <path>]
            [--rung <n|none> --deciding-words "…" [--why "…"]] [--store <dir>]` (spec 2026-12-12 §7):
+           (every settle also writes `settled_at`, iso UTC, on the row.)
            --by       who settled it, written to `settled_by` (default `runner`, as before). `readers` needs --quotes:
                       the folder of both bill readers' answer files (bill_readers.py), written to `quotes` as an
                       absolute path. Chris Andrews or Chris Cantrell may also settle a bill that is not flagged:
@@ -91,6 +95,31 @@ YES = {'yea', 'sponsor', 'author', 'signed'}
 def fold(s): return re.sub(r'\s+', ' ', (s or '').replace('’', "'").replace('“', '"').replace('”', '"')).strip().lower()
 
 
+def as_passed(marked):
+    """A marked whole-bill copy as the bill reads once it passes: struck [-words-] dropped, added {+words+} kept without
+    their marks. A struck word is not law after the bill, so it can never be a deciding word."""
+    t = re.sub(r'(?s)\[-.*?-\]', ' ', marked or '')
+    return t.replace('{+', ' ').replace('+}', ' ')
+
+
+def words_source(inst, bid, words, saved_root=None):
+    """('operative text' | 'saved copy' | None, the pieces found in neither) for deciding words. The operative text is
+    tried first; then the bill's own saved copy, as passed (as_passed), which the readers see whole: a reader's sentence
+    from that copy could never settle before (HI-HB-1747-2024, may -> shall; final review 2026-12-15). A copy filed under
+    a companion bill's number (bill_readers.full_copy's label) is not this bill's text and is not used."""
+    pieces = [x for x in re.split(r'\s*(?:\.\.\.|…|\[…\])\s*', words) if x.strip()]
+    text = fold(inst.get('operative_text'))
+    missing = [x for x in pieces if fold(x) not in text]
+    if not missing: return 'operative text', []
+    import bill_readers   # here, not at the top: bill_readers imports this module
+    whole, _, label = bill_readers.full_copy(inst, bid, saved_root)
+    if whole and not label:
+        law = fold(as_passed(whole))
+        # a quote that kept the marks is read as passed too ("the sheriff [-may-] {+shall+} issue")
+        if all(fold(x) in text or fold(as_passed(x)) in law for x in pieces): return 'saved copy', []
+    return None, missing
+
+
 def instrument_paths(store):
     return {os.path.basename(p)[:-5]: p for p in glob.glob(os.path.join(store, 'instruments', '*', '*.json'))}
 
@@ -107,7 +136,7 @@ def person_findings(store, pid, topic):
 def gated(f, topic): return (f.get('gate_by_topic') or {}).get(topic, 'none') != 'none'
 
 
-def check(table, store, ids, rungs):
+def check(table, store, ids, rungs, saved_root=None):
     paths, problems = instrument_paths(store), []
     for bid, row in table['bills'].items():
         if bid not in paths: problems.append(f'{bid}: no instrument file in the store'); continue
@@ -139,10 +168,9 @@ def check(table, store, ids, rungs):
         words = (row.get('deciding_words') or '').strip()
         if r is not None and not words: problems.append(f'{bid}: rung {r} with no deciding_words')
         if words:
-            text = fold(json.load(open(paths[bid])).get('operative_text'))
-            for piece in re.split(r'\s*(?:\.\.\.|…|\[…\])\s*', words):
-                if piece.strip() and fold(piece) not in text:
-                    problems.append(f'{bid}: deciding_words not in the operative text: "{piece.strip()[:80]}"')
+            _, missing = words_source(json.load(open(paths[bid])), bid, words, saved_root)
+            for piece in missing:
+                problems.append(f'{bid}: deciding_words not in the operative text, nor in the bill\'s saved copy as passed: "{piece.strip()[:80]}"')
     if ids:
         seen = {}
         for pid in ids:
@@ -225,7 +253,7 @@ BY = ('runner', 'readers', 'Chris Andrews', 'Chris Cantrell')
 CHRIS = ('Chris Andrews', 'Chris Cantrell')
 
 
-def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5):
+def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5, saved_root=None):
     """Close the flags of `bills` (see the header). `rung` is the --rung text (None: not given). Exits 2, writing nothing,
     on any problem; returns the bills settled, the table changed in place."""
     import copy, datetime
@@ -253,24 +281,28 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
         for x in bad or ['no bill is flagged']: print(' ', x)
         sys.exit(2)
     new = copy.deepcopy(rows); day = datetime.date.today().isoformat()
+    now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')   # settled_at: close_state.py counts a run's reader-settled bills by it
     for b in bills:
         r = new[b]; old = {}
         if flagged(b): r['question'] = r['flag'].strip(); r['flag'] = ''
         else: old.update({k: r.get(k) for k in ('question', 'answered', 'settled_by', 'quotes')})
         if rung is not None:
-            old.update({k: r.get(k) for k in ('rung', 'deciding_words', 'why')})
+            old.update({k: r.get(k) for k in ('rung', 'deciding_words', 'why', 'deciding_source')})
             r['rung'], r['deciding_words'], r['why'] = new_rung, words.strip(), (why or answer).strip()
         if old: r.setdefault('history', []).append({**old, 'replaced': day})
-        r['answered'] = answer.strip(); r['settled_by'] = by
+        r['answered'] = answer.strip(); r['settled_by'] = by; r['settled_at'] = now
         if quotes: r['quotes'] = os.path.abspath(quotes)
         else: r.pop('quotes', None)
     if rung is not None:
         b = bills[0]
-        p = check({'topic_key': table['topic_key'], 'bills': {b: new[b]}}, store, [], rungs)
+        p = check({'topic_key': table['topic_key'], 'bills': {b: new[b]}}, store, [], rungs, saved_root)
         if p:
             for x in p: print(' ', x)
             print('settle: the rewritten row fails `check`; nothing written')
             sys.exit(2)
+        if new[b]['deciding_words']:   # which text the words were found in: the operative text, or the saved copy as passed
+            new[b]['deciding_source'] = words_source(json.load(open(instrument_paths(store)[b])), b, new[b]['deciding_words'], saved_root)[0]
+        else: new[b].pop('deciding_source', None)
     table['bills'] = new
     return bills
 
@@ -363,7 +395,7 @@ def main():
     store, rungs = opt('--store', STORE), int(opt('--rungs', '5'))
     ids = read_ids(opt('--ids')) if opt('--ids') else []
     if cmd == 'check':
-        p = check(table, store, ids, rungs)
+        p = check(table, store, ids, rungs, opt('--saved-root'))
         for x in p: print(' ', x)
         nf = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
         print(f"{len(table['bills'])} bills, {len(p)} problem(s), {nf} flagged (open questions)" + (': the record script codes nobody with an act on a flagged bill' if nf else ''))
@@ -429,7 +461,7 @@ def main():
         return
     if cmd == 'settle':
         done = settle(table, positional(2, USAGE)[2:], every, opt('--answer', ''), by=opt('--by', 'runner'), quotes=opt('--quotes'),
-                      rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs)
+                      rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs, saved_root=opt('--saved-root'))
         json.dump(table, open(path, 'w'), indent=1, ensure_ascii=False); open(path, 'a').write('\n')
         left = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
         print(f'settled {len(done)} bill(s); {left} still flagged')

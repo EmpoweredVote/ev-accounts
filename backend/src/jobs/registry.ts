@@ -33,7 +33,7 @@ import { refreshContributionTotals } from '../lib/contributionTotals.js';
 import { runNetfileIngestWithSummaries, runLocalFinanceSummaries } from '../lib/localFinanceSummary.js';
 import { runDistrictStalenessCheck } from '../lib/districtStalenessService.js';
 import { reapStaleIngestionRuns } from '../lib/reapStaleIngestionRuns.js';
-import { warmGeoOverlapPairs } from '../lib/geoOverlapWarm.js';
+import { runGeoOverlapWarmJob } from '../lib/geoOverlapWarm.js';
 import { runLocalRecordJob } from '../lib/localRecord/refresh.js';
 import { runConsensusPass } from '../vq/jobs/consensusBatchJob.js';
 import { runRotationPass } from '../vq/services/questRotation.js';
@@ -144,7 +144,8 @@ export const JOBS: Record<string, JobFn> = {
   //   alreadyCurrent=… swept=… in …ms
   // computed=0 with alreadyCurrent=53 is a HEALTHY run, not a no-op: it means nothing
   // moved. computed=53 means the geofence version or the resolver's SQL changed.
-  'geo-overlap-warm': () => warmGeoOverlapPairs(),
+  // Each run also writes one ops.job_run_log row, which job-health reads (stale after 3 hours; seeds 53, failed 0).
+  'geo-overlap-warm': () => runGeoOverlapWarmJob(),
   // Validation Quests (folded in) — no Lambda handler existed, so these are new entries.
   'vq-consensus': () => runConsensusPass(),
   'vq-rotation': () => runRotationPass(),

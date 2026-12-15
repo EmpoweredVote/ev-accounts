@@ -89,6 +89,26 @@ Moved verbatim from `backend/migrations/CLAUDE.md` § "Migrations" on 2026-12-01
   - 🔴 **It also destroyed the evidence for its own premise.** `CA_0335` said all four rows showed
     a real name. They did not — two were invented handles. Nobody could check, because the values
     were gone. **Write the old value down and the claim stays testable.**
+- 🟢 **WHERE DATABASE CHANGES RUN (2026-12-12): CODE IN THE CLOUD, DATA ON CHRIS'S MAC.** A cloud session cannot
+  open a Postgres connection. The automatic GitHub pipeline (`.github/workflows/db-migration.yml`, #2230/#2236) is
+  **switched off** (`gh workflow disable`): its review step needs Anthropic API credits we do not have. Its code
+  stays for later; do not re-enable it without Chris. 🔴 **Chris's rule: only a write that touches member data needs
+  his yes; every other write goes ahead once its checks pass.** Member data = the schemas and tables in
+  `backend/scripts/lib/member-data.mjs`.
+  - **Cloud session:** research and write the migration, its read-back query and its header sources; test its gates
+    on a scratch Postgres. Take no slot: name it `CA_PENDING_<name>.sql` outside `migrations/` (for example next to
+    the body's `SCOUT.md`). Read production through the `db lookup` workflow (label `db:lookup`,
+    `backend/lookups/README.md`). Open the PR, say it needs a Mac apply, and stop.
+  - **Mac session:** take the slot (`npm run steward -- slot CA --purpose "..."`), rename the file into
+    `migrations/`, commit and push, then from `backend/`: `npm run db:apply-public -- migrations/<file>.sql`. It
+    refuses member data twice (the text, then the tables the dry run actually touched), dry-runs (rolled back) and
+    applies only if every step passed. Exit 0 applied, 3 refused for member data, 4 the dry run or apply failed.
+    Do not ask Chris for public data; report what was applied. A Claude settings rule allows this command without a
+    prompt, so 🔴 never add a flag to it that skips the member-data checks.
+  - **Member data:** exit 3. Ask Chris; after his yes run `dry-run-migration.mjs` and `apply-migration-file.mjs` by
+    hand.
+  - 🔴 **Never write through the Supabase connector** (`execute_sql`, `apply_migration`): it skips every check.
+  - ⚠ Not built yet: R5 (database size limit), R6 (jurisdiction-claim check), the bill-history loads (Phase 2).
 - 🔴🔴 **THE DRY-RUN AND APPLY TOOLS ALREADY EXIST — `ls backend/scripts/` BEFORE WRITING ONE.**
   `dry-run-migration.mjs` and `apply-migration-file.mjs`. They have been replaced with worse
   hand-rolled copies more than once.

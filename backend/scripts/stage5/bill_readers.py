@@ -191,19 +191,90 @@ NOT_PLACED = 'The bill table could not place this bill on the ladder.'
 EARLIER = re.compile(r'earlier (?:version|text)|per_vote|amended version', re.I)
 
 
+_VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
+_BLOCK_END = {'p', 'div', 'tr', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'table', 'ul', 'ol'}
+
+
+def _change_classes(s):
+    """(struck, added) class names from the page's stylesheet. Struck: a rule that strikes text through (Arizona `O`,
+    Michigan `mibillstrike` and `FormattedStrike`, South Carolina `sc_strike`). Added: a rule that underlines, but only
+    on a page that also strikes by class (South Carolina `sc_insert`), and never a heading's class: Arizona `SECHEAD` and
+    Michigan `mibillheader` underline headings, not added words."""
+    struck, under = set(), set()
+    for css in re.findall(r'(?is)<style[^>]*>(.*?)</style\s*>', s):
+        for sel, body in re.findall(r'([^{}]+)\{([^}]*)\}', css):
+            names = {c.lower() for c in re.findall(r'\.([\w-]+)', sel)}
+            if re.search(r'(?i)line-through', body): struck |= names
+            elif re.search(r'(?i)text-decoration[^;]*underline', body): under |= names
+    added = {c for c in under if not re.search(r'head|title', c)} if struck else set()
+    return struck, added - struck
+
+
 def html_marked(s):
     """A saved HTML bill as text, with its change marks kept: struck words as [-...-], added words as {+...+}. The stored
-    operative text drops them, so a change of "may" to "shall" was invisible to the readers (HI-HB-1747-2024)."""
-    s = re.sub(r'(?is)<(script|style|head)\b.*?</\1\s*>', ' ', s)
-    for style, tag in (('line-through', 's'), ('underline', 'u')):
-        s = re.sub(r'(?is)<span\b[^>]*text-decoration\s*:[^>]*' + style + r'[^>]*>(.*?)</span\s*>', r'<' + tag + r'>\1</' + tag + '>', s)
-    s = re.sub(r'(?is)<(?:s|strike|del)\b[^>]*>', '\x01', s); s = re.sub(r'(?is)</(?:s|strike|del)\s*>', '\x02', s)
-    s = re.sub(r'(?is)<(?:u|ins)\b[^>]*>', '\x03', s); s = re.sub(r'(?is)</(?:u|ins)\s*>', '\x04', s)
-    s = re.sub(r'(?is)<br\s*/?>|</(?:p|div|tr|li|h\d)\s*>', '\n', s)
-    s = html.unescape(re.sub(r'(?s)<[^>]+>', '', s))
-    s = s.replace('\x01', '[-').replace('\x02', '-]').replace('\x03', '{+').replace('\x04', '+}')
-    s = re.sub(r'\[-\s*-\]|\{\+\s*\+\}', '', s)
-    lines = [re.sub(r'[ \t\xa0]+', ' ', l).strip() for l in s.split('\n')]
+    operative text drops them, so a change of "may" to "shall" was invisible to the readers (HI-HB-1747-2024).
+
+    Struck: <s>, <strike>, <del>, an inline `text-decoration: line-through`, or a class the page's stylesheet strikes
+    through. Added: <u>, <ins>, an inline `text-decoration: underline`, or an added-words class (_change_classes). Read with a parser that keeps the nesting, so
+    a span inside a struck span does not end the mark (Minnesota puts a line-number span inside each struck run:
+    MN-HF-1270-2023); screen-reader labels (`sr-only`, "deleted text begin") are dropped (final review 2026-12-15)."""
+    from html.parser import HTMLParser
+    strike_cls, add_cls = _change_classes(s)
+    # skipped only when the document closes them, as the regex this replaced did: Michigan's Acrobat HTML opens <HEAD>
+    # and never closes it (MI-SB-219-2017), and in Congress's bill XML <title> is a division of the bill, not a page title
+    hidden = {'script', 'style'} | ({'head'} if re.search(r'(?i)</head\s*>', s) else set())
+
+    class P(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.out, self.stack, self.strike, self.add, self.skip = [], [], 0, 0, 0
+
+        def handle_starttag(self, tag, attrs):
+            tag = tag.lower()
+            if tag == 'br': self.out.append('\n'); return
+            if tag in _VOID: return
+            a = {k.lower(): (v or '') for k, v in attrs}
+            style, cls = a.get('style', '').lower(), set(a.get('class', '').lower().split())
+            skip = tag in hidden or 'sr-only' in cls
+            st = tag in ('s', 'strike', 'del') or 'line-through' in style or bool(cls & strike_cls)
+            ad = not st and (tag in ('u', 'ins') or bool(re.search(r'text-decoration\s*:[^;]*underline', style)) or bool(cls & add_cls))
+            self.stack.append((tag, skip, st, ad))
+            self.skip += skip
+            if st:
+                if not self.strike and not self.skip: self.out.append('\x01')
+                self.strike += 1
+            if ad:
+                if not self.add and not self.skip: self.out.append('\x03')
+                self.add += 1
+
+        def handle_endtag(self, tag):
+            tag = tag.lower()
+            if tag in _VOID: return
+            if tag in _BLOCK_END and not self.skip: self.out.append('\n')   # every closing block breaks the line, as before
+            if not any(t == tag for t, *_ in self.stack): return   # a stray end tag closes nothing
+            while self.stack:
+                t, skip, st, ad = self.stack.pop()
+                if ad:
+                    self.add -= 1
+                    if not self.add and not self.skip: self.out.append('\x04')
+                if st:
+                    self.strike -= 1
+                    if not self.strike and not self.skip: self.out.append('\x02')
+                self.skip -= skip
+                if t == tag: break
+
+        def handle_data(self, data):
+            if not self.skip: self.out.append(data)
+
+    # html.parser reads <title> as raw text (its inner tags would print as words); renamed, its contents parse as markup
+    p = P(); p.feed(re.sub(r'(?i)<(/?)title\b', r'<\1x-title', s)); p.close()
+    while p.stack: p.handle_endtag(p.stack[-1][0])
+    t = ''.join(p.out)
+    # line breaks at a mark's edge go outside it ("[-(29)-]\n", not "[-(29)\n-]")
+    t = re.sub(r'([\x01\x03])(\n+)', r'\2\1', re.sub(r'(\n+)([\x02\x04])', r'\2\1', t))
+    t = t.replace('\x01', '[-').replace('\x02', '-]').replace('\x03', '{+').replace('\x04', '+}')
+    t = re.sub(r'\[-\s*-\]|\{\+\s*\+\}', '', t)
+    lines = [re.sub(r'[ \t\xa0]+', ' ', l).strip() for l in t.split('\n')]
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(lines)).strip()
 
 
@@ -453,7 +524,7 @@ def settle():
             held.append((b, iid)); continue
         want, have = rung_of(a1), table['bills'][b].get('rung')
         base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'readers agree: {a1}',
-                '--by', 'readers', '--quotes', folder, '--store', store, '--rungs', str(rungs)]
+                '--by', 'readers', '--quotes', folder, '--store', store, '--rungs', str(rungs)] + (['--saved-root', opt('--saved-root')] if opt('--saved-root') else [])
         if want == have: tries = [base]
         else:
             qs = [q.strip() for q in (ans[0].get('quote'), ans[1].get('quote')) if (q or '').strip()]

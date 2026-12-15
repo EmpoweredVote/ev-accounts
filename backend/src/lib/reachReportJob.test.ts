@@ -54,6 +54,21 @@ describe('runReachReportJob', () => {
     await expect(runReachReportJob({ db: fakeDb(), send: vi.fn(async () => false), env: { ADMIN_EMAIL: 'a@x.test' } })).rejects.toThrow(/not sent/);
   });
 
+  it('logs one ops.job_run_log row after the email is sent, for job-health (40-day window)', async () => {
+    const db = fakeDb();
+    await runReachReportJob({ db, send: vi.fn(async () => true), now: new Date(Date.UTC(2027, 0, 1, 14)), env: { ADMIN_EMAIL: 'a@x.test' } });
+    const inserts = db.query.mock.calls.filter((c) => String((c as unknown[])[0]).includes('ops.job_run_log'));
+    expect(inserts).toHaveLength(1);
+    expect(String((inserts[0] as unknown[])[0])).toMatch(/INSERT INTO ops\.job_run_log \(job, ok, metrics\) VALUES \('reach-report', true, \$1::jsonb\)/);
+    expect(JSON.parse(String(((inserts[0] as unknown[])[1] as unknown[])[0]))).toEqual({ month: '2026-12', recipients: 1, manual: false });
+  });
+
+  it('logs no row when the email was not sent', async () => {
+    const recordRun = vi.fn(async () => {});
+    await expect(runReachReportJob({ db: fakeDb(), send: vi.fn(async () => false), env: { ADMIN_EMAIL: 'a@x.test' }, recordRun })).rejects.toThrow(/not sent/);
+    expect(recordRun).not.toHaveBeenCalled();
+  });
+
   it('rejects a malformed REACH_REPORT_MONTH', async () => {
     await expect(runReachReportJob({ db: fakeDb(), send: vi.fn(async () => true), env: { ADMIN_EMAIL: 'a@x.test', REACH_REPORT_MONTH: 'December' } })).rejects.toThrow(/YYYY-MM/);
   });

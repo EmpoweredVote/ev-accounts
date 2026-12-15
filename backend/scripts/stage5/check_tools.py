@@ -560,7 +560,7 @@ def desk_start_picks_the_state_and_the_step_and_close_gathers_the_report(t):
     q = '| Order | State | xx | Site | Gaps |\n|---|---|---|---|---|\n| 1 | Kansas | ks | a | b |\n| 🛑 | Maine | me | blocked | |\n| 2 | North Dakota | nd | a | b |\n| 3 | Colorado | co | a | b |\n'
     rows = dk.queue_rows(q); assert [r[2] for r in rows] == ['ks', 'me', 'nd', 'co'] and rows[1][3] and not rows[2][3], rows
     assert dk.pick_state(rows, st)[0][2] == 'nd', 'the first open row in the queue\'s order: not the done one, not the 🛑 one'
-    row, why = dk.pick_state(rows, {**st, 'KS': 'to approve'}); assert row is None and 'waits for approval' in why
+    row, why = dk.pick_state(rows, {**st, 'KS': 'to approve'}); assert row[2] == 'ks' and 'approve only' in why, (row, why)
     row, why = dk.pick_state(rows, {'KS': 'done', 'ME': 'not started'}); assert row is None and 'Maine' in why, why
     f = {'lease': '', 'legiscan': False, 'openstates': True, 'profile': True, 'proved': True, 'reader': True}
     assert dk.decide_step(f)[0] == 'desk'
@@ -640,6 +640,85 @@ def stage5_init_links_the_queue_where_next_md_reads_it(t):
     assert si.link_queue(S, 'tp', H, dry=False) == '', 'a second run says nothing'
     os.remove(link); open(link, 'w').write('hand-made\n')
     assert si.link_queue(S, 'tp', H, dry=False) == '' and open(link).read() == 'hand-made\n', 'never over a file already there'
+
+
+LINT_ACTS = 'rung 1 and rung 2 ban a thing; rung 3 limits it; rung 4 and rung 5 loosen or repeal a limit'
+LINT_KINDS = 'a study, a report or a grant'
+
+
+def lint_fixture(root, **over):
+    """A topic whose set-up is clean for `stage5_init.py lint`; `over` changes one input. Returns (profile path, env)."""
+    R = f'{root}/s3-prep-tp'; S = f'{R}/stage5'; os.makedirs(S); os.makedirs(f'{R}/stage4')
+    ladder = '   Question: "Q?"\n' + '\n'.join(f'   {n}. rung text {n}' for n in range(1, 6))
+    json.dump({'topic_key': 'tp', 'ladder_text': ladder, 'coder_summaries': over.get('summaries', True)}, open(f'{S}/coder-config.json', 'w'))
+    prof = {'topic_key': 'tp', 'research': R, 'stage5': S, 'sides': None,
+            'search': {'subjects': ['a subject'], 'words': over.get('words', ['w1', 'w2', 'w3', 'w4', 'w5']), 'subject_examples': ['a tag']},
+            'triage': {'rung_acts': over.get('acts', LINT_ACTS), 'no_rung_kinds': LINT_KINDS}}
+    if 'set_up_ok' in over: prof['set_up_ok'] = over['set_up_ok']
+    json.dump(prof, open(f'{S}/topic-profile.json', 'w'))
+    rows = over.get('queue', [('1', 'Alpha', 'aa'), ('2', 'Beta', 'bb')])
+    if rows is not None:
+        open(f'{S}/STATE-QUEUE.md', 'w').write('| Order | State | xx | Reader | People |\n|---|---|---|---|---|\n' + ''.join(f'| {o} | {n} | {x} | r | 30 sitting |\n' for o, n, x in rows))
+    yes = over.get('yes1', '- 2026-10-30 — **YES #1 COMPLETE (Chris Andrews):** the package, with the Stage 5 triage sentences.')
+    open(f'{R}/stage4/README.md', 'w').write(f'# Stage 4\n\n## Stage 5 triage\n\n- rung_acts: {over.get("pkg_acts", LINT_ACTS)}\n- no_rung_kinds: {LINT_KINDS}\n\n## Log\n\n{yes}\n')
+    return f'{S}/topic-profile.json', {'EV_RESEARCH_ROOT': root}
+
+
+@check
+def stage5_init_lint_writes_set_up_ok_only_when_clean(t):
+    """Spec 2026-12-12 §4 row 13: the set-up stop is a lint. `stage5_init.py lint --profile P` writes "set_up_ok" (citing
+    the Stage 4 yes #1 that approved the triage sentences) only when every rung number is in rung_acts, search.words has
+    4 to 8 entries, nothing is DRAFT, summaries are on, the queue holds states only (federal runs first, before it), and
+    both triage sentences are in the Stage 4 package with a dated yes #1. Each tamper changes one input and must fail on
+    that condition alone, writing nothing."""
+    os.makedirs(t)
+    P, env = lint_fixture(f'{t}/clean')
+    p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 0, (p.returncode, p.stdout, p.stderr[-400:])
+    want = 'auto: lint, triage approved with Stage 4 yes #1 2026-10-30'
+    assert json.load(open(P))['set_up_ok'] == want and want in p.stdout, (json.load(open(P)), p.stdout)
+    before = open(P).read(); p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 0 and open(P).read() == before, 'a second run changes nothing'
+    tampers = [
+        ('acts', {'acts': LINT_ACTS.replace('rung 3', 'the middle'), 'pkg_acts': LINT_ACTS.replace('rung 3', 'the middle')}, lambda: 'rung 3' not in json.load(open(P))['triage']['rung_acts'], 'rung 3'),
+        ('draft', {'acts': 'DRAFT: ' + LINT_ACTS, 'pkg_acts': 'DRAFT: ' + LINT_ACTS}, lambda: 'DRAFT' in json.load(open(P))['triage']['rung_acts'], 'DRAFT'),
+        ('three-words', {'words': ['w1', 'w2', 'w3']}, lambda: len(json.load(open(P))['search']['words']) == 3, 'search.words'),
+        ('nine-words', {'words': [f'w{i}' for i in range(9)]}, lambda: len(json.load(open(P))['search']['words']) == 9, 'search.words'),
+        ('summaries-off', {'summaries': False}, lambda: json.load(open(f'{os.path.dirname(P)}/coder-config.json'))['coder_summaries'] is False, 'summaries'),
+        ('federal-in-queue', {'queue': [('1', 'Alpha', 'aa'), ('2', 'Congress', 'us')]}, lambda: '| us |' in open(f'{os.path.dirname(P)}/STATE-QUEUE.md').read(), 'federal'),
+        ('no-queue', {'queue': None}, lambda: not os.path.exists(f'{os.path.dirname(P)}/STATE-QUEUE.md'), 'queue'),
+        ('no-yes1', {'yes1': '- 2026-10-30 — Step 2: package written offline.'}, lambda: 'YES #1' not in open(f'{os.path.dirname(os.path.dirname(P))}/stage4/README.md').read().upper(), 'yes #1'),
+        ('acts-not-in-package', {'pkg_acts': 'something else'}, lambda: LINT_ACTS not in open(f'{os.path.dirname(os.path.dirname(P))}/stage4/README.md').read(), 'package'),
+    ]
+    for name, over, present, word in tampers:
+        P, env = lint_fixture(f'{t}/{name}', **over)
+        assert present(), f'{name}: the tamper is not in place'
+        p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+        probs = [l for l in p.stdout.splitlines() if l.startswith('- ')]
+        assert p.returncode == 1 and 'set_up_ok' not in json.load(open(P)), (name, p.returncode, p.stdout, p.stderr[-300:])
+        assert len(probs) == 1 and word.lower() in probs[0].lower(), (name, 'fails on that condition alone', probs)
+    P, env = lint_fixture(f'{t}/by-hand', set_up_ok='Chris Andrews, 2026-12-03: "Yes, both"', words=['w1'])
+    before = open(P).read(); p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert open(P).read() == before and p.returncode == 0 and 'already' in p.stdout, 'a set_up_ok a person wrote is never replaced'
+    # A Source-path topic: --triage-ruling <id> cites an ACTIVE store ruling scoped to the topic that holds both sentences.
+    rr, rl = f'{t}/rrepo', f'{t}/rlocal'; os.makedirs(rr); os.makedirs(f'{rl}/proposals')
+    renv = {'STAGE5_RULINGS_REPO': rr, 'STAGE5_RULINGS_LOCAL': rl}
+    rule = lambda status, topics='\n    - tp': (f'---\nid: tp.s5-triage\nkind: process\nstatus: {status}\nscope:\n  topics:{topics}\n---\n'
+                                              f'- rung_acts: {LINT_ACTS}\n- no_rung_kinds: {LINT_KINDS}\n')
+    for name, text, where, ok in (('ruling-active', rule('active'), rl, True), ('ruling-proposed', rule('proposed'), f'{rl}/proposals', False),
+                                  ('ruling-other-topic', rule('active', '\n    - zz'), rl, False)):
+        P, env = lint_fixture(f'{t}/{name}', yes1='- 2026-10-30 — Step 2: package written offline.')
+        open(f'{where}/tp.s5-triage.md', 'w').write(text); assert ('status: active' in text) == (name != 'ruling-proposed'), 'tamper in place'
+        p = run('stage5_init.py', 'lint', '--profile', P, '--triage-ruling', 'tp.s5-triage', env={**env, **renv}, ok=False)
+        for d in (rl, f'{rl}/proposals'):
+            if os.path.exists(f'{d}/tp.s5-triage.md'): os.remove(f'{d}/tp.s5-triage.md')
+        if ok: assert p.returncode == 0 and json.load(open(P))['set_up_ok'] == 'auto: lint, triage approved by ruling tp.s5-triage', (name, p.stdout)
+        else:
+            probs = [l for l in p.stdout.splitlines() if l.startswith('- ')]
+            assert p.returncode == 1 and 'set_up_ok' not in json.load(open(P)) and len(probs) == 1 and 'tp.s5-triage' in probs[0], (name, p.stdout)
+    P, _ = lint_fixture(f'{t}/no-config'); os.remove(f'{os.path.dirname(P)}/coder-config.json')
+    p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 2 and 'set_up_ok' not in json.load(open(P)), 'no coder-config.json is no verdict'
 
 
 @check
@@ -1364,10 +1443,11 @@ def bill_table_settle_by_readers_records_quotes_and_history(t):
     assert (row['flag'], row['rung'], row['deciding_words'], row['settled_by'], row['quotes'], row['answered']) == (
         '', 5, 'A permit is no longer required', 'readers', os.path.abspath(f'{D}/XX-HB-1-2025'), 'readers agree: rung 5'), row
     assert row['question'].startswith('Ann Quillfeather says') and row['why'] != RD_WHY, row
+    assert re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', row.get('settled_at', '')), ('settle records settled_at (iso UTC), close_state.py counts by it', row)
     h = row['history']; assert isinstance(h, list) and len(h) == 1 and (h[0]['rung'], h[0]['deciding_words'], h[0]['why']) == (3, RD_TEXT['XX-HB-1-2025'][:12], RD_WHY), h
     st('XX-HB-2-2025', '--answer', 'Runner, stop 1: rung 3 stands.', ok=True)
     row2 = json.load(open(T))['bills']['XX-HB-2-2025']
-    assert row2['settled_by'] == 'runner' and 'history' not in row2 and 'quotes' not in row2 and row2['rung'] == 3, row2
+    assert row2['settled_by'] == 'runner' and 'history' not in row2 and row2.get('settled_at') and 'quotes' not in row2 and row2['rung'] == 3, row2
     assert st('XX-HB-1-2025', '--answer', 'again', ok=False).returncode == 2, 'a settled bill is not settled again by the runner'
     r = st('XX-HB-1-2025', '--answer', 'Chris: rung 4, the fee waiver decides.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', 'Fees are waived', ok=True)
     row = json.load(open(T))['bills']['XX-HB-1-2025']
@@ -1537,6 +1617,61 @@ def bill_readers_prompts_show_the_whole_bill_with_change_marks(t):
     c = open(f'{D}/XX-HB-4-2025/reader-1.md').read()
     assert 'The companion text.' in c and 'This copy is filed as XX-SB-9-2025.draft.htm' in c, c[-700:]
     assert 'STORE FAULT XX-HB-2-2025' in p.stderr and 'STORE NOTE XX-HB-4-2025' in p.stderr and 'XX-HB-1-2025' not in p.stderr.split('STORE')[-1], p.stderr
+
+
+@check
+def bill_readers_html_marked_keeps_nesting_class_marks_and_the_whole_text(t):
+    """Final review 2026-12-15: html_marked was a set of regexes. A span inside a struck span ended the mark (Minnesota's
+    line-number spans: MN-HF-1270-2023 showed "has expired" as live text); a class the stylesheet strikes through was
+    not read (Arizona `O`, Michigan `mibillstrike`, South Carolina `sc_strike`/`sc_insert`). Its parser replacement must
+    also keep what the regexes kept: the text after an unclosed <HEAD> (MI-SB-219-2017), a <title> that is a division of
+    Congress's bill XML, and a line break at every closing block even when the nesting is broken (CA-AB-1420-2023)."""
+    sys.path.insert(0, TOOLS); import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    m = br.html_marked
+    mn = m('<p>(7) <span class="sr-only">deleted text begin </span><span style="text-decoration: line-through" class="del">my sentence'
+           '<br/><span id="pl.1" class="pl"> </span>has expired</span><span class="sr-only">deleted text end </span><ins style="text-decoration: underline">'
+           ' am not<br/><span class="pl"> </span>incarcerated</ins>; and</p>')
+    assert '[-my sentence\nhas expired-]' in mn and '{+ am not\nincarcerated+}' in mn and 'text begin' not in mn and 'text end' not in mn, repr(mn)
+    css = ('<style>span.O {text-decoration:line-through} span.SECHEAD {text-decoration:underline} .sc_strike {text-decoration: line-through;}'
+           ' .sc_insert {text-decoration: underline;} p.mibillheader {text-decoration:underline}</style>')
+    az = m(f'<html><head>{css}</head><body><p><span class=SECHEAD>Sec. 1.</span> A person <span class=O>may</span> carry.</p>'
+           '<p class=mibillheader>Act No. 1</p><p>not more than <span class="sc_strike">five</span> <span class="sc_insert">ten </span>years</p></body></html>')
+    assert 'A person [-may-] carry.' in az and '[-five-] {+ten+}years' in az.replace('{+ten +}', '{+ten+}'), repr(az)
+    assert '{+Sec. 1.+}' not in az and '{+Act No. 1+}' not in az and 'Sec. 1.' in az, ('a heading class is not added words', repr(az))
+    assert m('<html><head><style>.x{}</style><title>Page</title></head><body><p>Body</p></body></html>') == 'Body', 'a closed head is still dropped'
+    mi = m('<HTML>\n<HEAD>\n<META name="g" content="Acrobat" >\n<DIV class="Sect"><P align="center">Act No. 95</P><P>Public Acts of 2017</P></DIV>')
+    assert 'Act No. 95' in mi and 'Public Acts of 2017' in mi, repr(mi)
+    us = m('<bill><title><enum>I</enum><header>Law-Enforcement</header></title><section><enum>101.</enum><header>Short title</header></section></bill>')
+    assert 'Law-Enforcement' in us and 'Short title' in us and '<' not in us, repr(us)
+    ca = m('<div>(28)\xa0Purchaser.</div><font><strike><strike><p>(29)</strike></p><div></div></strike></font><div>(30) Yes</div>')
+    assert 'Purchaser.\n' in ca and '[-(29)-]' in ca, repr(ca)
+
+
+@check
+def bill_table_check_reads_deciding_words_from_the_bills_own_copy_as_passed(t):
+    """Final review 2026-12-15: readers may quote the whole-bill copy, but `check` read the operative text only, so a rung
+    decided by the copy (HI-HB-1747-2024, may -> shall) never settled. Words are accepted from the bill's own saved copy as
+    it reads once passed (struck words dropped, added kept), and settle records which text held them. A struck word, and
+    a copy filed under a companion bill's number, are refused."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); os.makedirs(f'{t}/copies')
+    open(f'{t}/copies/XX-HB-5-2025.htm', 'w').write('<p>The chief <s>may</s> <u>shall</u> issue a permit to any applicant.</p>')
+    open(f'{t}/copies/XX-SB-9-2025.htm', 'w').write('<p>The chief shall issue a permit to any applicant.</p>')
+    for b, rel in (('XX-HB-5-2025', 'copies/XX-HB-5-2025.htm'), ('XX-HB-6-2025', 'copies/XX-SB-9-2025.htm')):
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': rel}}; json.dump(d, open(f, 'w'))
+    assert 'shall issue' not in RD_TEXT['XX-HB-5-2025'], 'the words are in the copy only'
+    st = lambda b, words, *more: run('bill_table.py', 'settle', T, b, '--answer', 'x', '--by', 'Chris Andrews', '--rung', '4',
+                                     '--deciding-words', words, '--store', S, '--saved-root', t, *more, ok=False)
+    for b, words in (('XX-HB-5-2025', 'The chief may issue a permit'),        # struck: not law once the bill passes
+                     ('XX-HB-6-2025', 'The chief shall issue a permit')):      # a companion's copy is not this bill's text
+        before = open(T).read(); p = st(b, words)
+        assert p.returncode == 2 and 'nor in the bill\'s saved copy as passed' in p.stdout and open(T).read() == before, (b, p.stdout)
+    for words in ('The chief shall issue a permit', 'The chief [-may-] {+shall+} issue a permit'):
+        p = st('XX-HB-5-2025', words); assert p.returncode == 0, (words, p.stdout, p.stderr)
+        row = json.load(open(T))['bills']['XX-HB-5-2025']; assert (row['rung'], row['deciding_source']) == (4, 'saved copy'), row
+    p = st('XX-HB-2-2025', 'The waiting period is three days'); assert p.returncode == 0, p.stdout
+    assert json.load(open(T))['bills']['XX-HB-2-2025']['deciding_source'] == 'operative text'
+    assert run('bill_table.py', 'check', T, '--store', S, '--saved-root', t).returncode == 0
+    assert 'XX-HB-5-2025' in run('bill_table.py', 'check', T, '--store', S, '--saved-root', f'{t}/nowhere', ok=False).stdout, 'no copy: the words are not found'
 
 
 @check
@@ -4218,7 +4353,9 @@ def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_s
     T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
     rules = open(f'{T}/stage5-slim-rules.md').read(); deskT = open(f'{T}/stage5-card-desk.md').read()
     for word in ('gun', 'firearm', 'voter', 'rung 5', '1,2,3'): assert word not in rules and word not in deskT, f'a slim-session template names {word!r}'
-    assert 'never write the database' in rules and 'only on the runner\'s yes' in deskT
+    assert 'never write the database' in rules and 'desk.py write --profile {{PROFILE}} --state {{xx}} --auto' in deskT and 'npm run waiting' in deskT
+    assert 'listed: <id>' in rules and 'listed: <the id it printed>' in deskT, 'a STOP question goes on the list and the leg resumes'
+    for gone in ('standing', '--approve-yes', "runner's yes for this batch"): assert gone not in deskT, f'the desk card still offers {gone!r}'
     def leg(reply, *a, which='A'):
         open(f'{C}/reply.txt', 'w').write(reply)
         for f in ('call.json', 'calls.jsonl', 'n.txt'):
@@ -4248,7 +4385,7 @@ def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_s
         p, c = leg(reply, which='B'); assert p.returncode == code, (reply, p.returncode, p.stdout)
     open(f'{t}/empty.md', 'w').write('  \n'); p, c = leg('DONE B', '--answer', f'{t}/empty.md', which='B'); assert p.returncode != 0 and c is None, 'an empty answer is not sent'
     run('session_card.py', 'desk', '--profile', P, '--state', 'zz', '--state-name', 'Zedland', '--out', f'{t}/desk.md')
-    d = open(f'{t}/desk.md').read(); assert '{{' not in d and f'{D}' in d and 'write-batch.sh' in d and 'leg.py A --profile' in d and 'standing_yes.py write' in d and "own chat message" in d and len(d) < 6500
+    d = open(f'{t}/desk.md').read(); assert '{{' not in d and f'{D}' in d and 'write-batch.sh' in d and 'leg.py A --profile' in d and 'desk.py write --profile' in d and '--auto' in d and 'waiting.py add' in d and '--kind question' in d and 'standing' not in d and len(d) < 6500
     # the write script itself refuses in a slim session, before it runs the writer
     open(f'{bin_}/npx', 'w').write('#!/bin/sh\necho ran >> "$STUB_DIR/npx.txt"\n'); os.chmod(f'{bin_}/npx', 0o755); os.makedirs(f'{t}/b')
     go = lambda mode, e: subprocess.run(['zsh', os.path.join(TOOLS, 'write-batch.sh'), S, f'{t}/b', 'made-up-topic', 'state:zz', mode], capture_output=True, text=True, env=e, cwd=t)
@@ -6521,7 +6658,8 @@ def scorecard_writes_header_once_and_appends(t):
     run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--unit', 'xx', '--session', f'{t}/s.jsonl', '--in-scope', '40', '--proposals', 'a,b', '--out', out)
     run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--unit', 'yy', '--session', f'{t}/s.jsonl', '--out', out)
     L = open(out).read().split('\n')[:-1]
-    assert L[0] == '\t'.join('date topic stage unit sessions weighted_units hours questions proposal_ids waits_5min in_scope placed blank one_person lessons'.split()), L[0]
+    assert L[0] == '\t'.join(('date topic stage unit sessions weighted_units hours questions proposal_ids waits_5min in_scope placed blank one_person lessons '
+                                'auto_writes checks_held checks_failed list_items blocking_items reader_settled bill_splits').split()), L[0]
     assert len(L) == 3 and L[1].split('\t')[3] == 'xx' and L[2].split('\t')[3] == 'yy', L
     r = {h: v for h, v in zip(L[0].split('\t'), L[1].split('\t'))}
     assert r['hours'] == '1.0' and r['questions'] == '2' and r['proposal_ids'] == 'a,b' and r['in_scope'] == '40' and r['sessions'] == '1', r
@@ -6543,6 +6681,98 @@ def scorecard_and_close_state_refuse_the_default_scorecard_in_a_check_run(t):
     P = profile(t)
     p = run('close_state.py', '--profile', P, '--state', 'zz', '--session', f'{t}/s.jsonl', ok=False, env=home)
     assert p.returncode == 2 and 'STAGE5_TEST' in p.stderr and not os.path.exists(default), (p.returncode, p.stderr)
+
+
+NEW_COLS = 'auto_writes checks_held checks_failed list_items blocking_items reader_settled bill_splits'.split()
+
+
+@check
+def scorecard_writes_the_new_columns_and_empty_cells(t):
+    """The seven new columns follow `lessons`, in order; a given count lands in its column, a count nobody gave is empty
+    (a given 0 stays 0); a non-number is refused (exit 2) and writes nothing."""
+    os.makedirs(t); fake_session(f'{t}/s.jsonl'); out = f'{t}/sc.tsv'
+    run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--session', f'{t}/s.jsonl', '--out', out, '--auto-writes', '3', '--checks-held', '5',
+        '--checks-failed', '0', '--list-items', '7', '--blocking-items', '2', '--bill-splits', '1')
+    L = open(out).read().split('\n')
+    h = L[0].split('\t'); assert h[h.index('lessons') + 1:] == NEW_COLS, h
+    r = dict(zip(h, L[1].split('\t'))); assert len(L[1].split('\t')) == len(h), L[1]
+    assert (r['auto_writes'], r['checks_held'], r['checks_failed'], r['list_items'], r['blocking_items'], r['bill_splits']) == ('3', '5', '0', '7', '2', '1'), r
+    assert r['reader_settled'] == '', ('not given: an empty cell, never 0', r)
+    p = run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--session', f'{t}/s.jsonl', '--out', out, '--list-items', 'many', ok=False)
+    assert p.returncode != 0 and len(open(out).read().split('\n')) == 3, 'a refused add writes nothing'
+
+
+@check
+def scorecard_migrate_pads_old_rows(t):
+    """`migrate --out` rewrites an old-header file with the new header and pads each old row with empty cells; it keeps the
+    old cells; a second run changes nothing; any other header is refused (exit 2) and the file is not touched."""
+    os.makedirs(t); out = f'{t}/sc.tsv'
+    old = 'date topic stage unit sessions weighted_units hours questions proposal_ids waits_5min in_scope placed blank one_person lessons'.split()
+    row = lambda v: '\t'.join(v) + '\n'
+    open(out, 'w').write(row(old) + row([f'v{i}' for i in range(len(old))]) + row(['x'] * 4 + [''] * (len(old) - 4)))
+    run('scorecard.py', 'migrate', '--out', out)
+    L = [l.split('\t') for l in open(out).read().split('\n')[:-1]]
+    assert L[0] == old + NEW_COLS and all(len(l) == len(old) + 7 for l in L), L
+    assert L[1][:len(old)] == [f'v{i}' for i in range(len(old))] and L[1][len(old):] == [''] * 7, L[1]
+    assert L[2][:4] == ['x'] * 4 and len(L) == 3, L
+    before = open(out).read(); run('scorecard.py', 'migrate', '--out', out); assert open(out).read() == before, 'a migrated file is left as it is'
+    for bad in ('date\ttopic\n1\t2\n', '\t'.join(reversed(old)) + '\n'):
+        open(out, 'w').write(bad)
+        p = run('scorecard.py', 'migrate', '--out', out, ok=False)
+        assert p.returncode == 2 and 'header' in (p.stderr + p.stdout), (p.returncode, p.stderr)
+        assert open(out).read() == bad, 'a refused migrate must not touch the file'
+    p = run('scorecard.py', 'migrate', '--out', f'{t}/none.tsv', ok=False)
+    assert p.returncode == 2 and not os.path.exists(f'{t}/none.tsv'), 'no file: refused, nothing created'
+
+
+@check
+def close_state_counts_auto_writes_and_list_items(t):
+    """Leg B fills the new cells: auto_writes = ok write-set logs of the batch that a `WRITTEN (auto:` PREVIEW line follows;
+    checks_held/failed = ok true/false logs; list_items = waiting.jsonl items first raised inside the sessions' window
+    (a closing line is no new item; a re-raised item is); blocking = those whose blocks is not none; bill_splits and
+    `questions` count kinds bill-split / question; reader_settled = bill-table rows settled by readers with settled_at in the window (B2 outside, B5 undated: not counted)."""
+    P = profile(t); S = f'{t}/research/stage5'; R = f'{t}/research'; Bd = f'{S}/write/zz-01'
+    os.makedirs(f'{S}/batches'); os.makedirs(f'{S}/waves/zz-search/out'); os.makedirs(Bd)
+    open(f'{S}/batches/zz-ids.txt', 'w').write('a\nb\n')
+    T = lambda h, m: f'2026-01-01T{h:02d}:{m:02d}:00.000Z'
+    A = f'{t}/proj/main/aaaa.jsonl'
+    transcript(A, [('say', T(1, 0), 'go'), ('step', T(1, 1), 0), ('step', T(1, 33), 0)])
+    transcript(f'{t}/proj/agents/cccc.jsonl', [('say', T(1, 5), 'search'), ('step', T(1, 6), 0)])
+    json.dump({'session_id': 'cccc'}, open(f'{S}/waves/zz-search/out/f.result.json', 'w'))
+    log = lambda which, ok: json.dump({'set': which, 'ok': ok}, open(f'{Bd}/auto-yes-{which}.json', 'w'))
+    log('batch-write', True); log('batch-approve', True); log('summary-write', False)
+    open(f'{Bd}/PREVIEW.md', 'w').write('## WRITTEN (desk.py write)\n- WRITTEN (auto: batch-write abc)\n')
+    line = lambda i, kind, blocks, at, closed=None: json.dumps({'id': i, 'kind': kind, 'topic': 'made-up-topic', 'unit': 'zz', 'blocks': blocks, 'what': 'w', 'answer_with': 'a',
+                                                                'people': [], 'bills': [], 'at': at, 'closed': closed})
+    open(f'{R}/waiting.jsonl', 'w').write('\n'.join([
+        line('batch-held.a', 'batch-held', 'batch', '2026-01-01T01:10:00Z'), line('bill-split.b', 'bill-split', 'step', '2026-01-01T01:20:00Z'),
+        line('question.c', 'question', 'none', '2026-01-01T01:25:00Z'), line('fault.old', 'fault', 'leg', '2026-01-01T00:30:00Z'),
+        line('fault.late', 'fault', 'leg', '2026-01-01T03:00:00Z'),
+        # another state's item inside the window: its own row counts it, this one does not (final review 2026-12-15)
+        line('batch-held.a', 'batch-held', 'batch', '2026-01-01T01:11:00Z').replace('"unit": "zz"', '"unit": "yy"').replace('batch-held.a', 'batch-held.yy'),
+        line('bill-split.b', 'bill-split', 'step', '2026-01-01T01:20:00Z', {'at': '2026-01-01T01:30:00Z', 'by': 'x', 'how': 'y'})]) + '\n')
+    json.dump({'topic_key': 'made-up-topic', 'bills': {'B1': {'settled_by': 'readers', 'settled_at': '2026-01-01T01:15:00Z'}, 'B2': {'settled_by': 'readers', 'settled_at': '2025-12-01T01:15:00Z'}, 'B5': {'settled_by': 'readers'}, 'B3': {'settled_by': 'Chris Andrews'}, 'B4': {}}},
+              open(f'{S}/bill-table-zz.json', 'w'))
+    os.makedirs(f'{S}/zz/desk'); w = datetime.datetime(2026, 1, 1, 1, 12, tzinfo=datetime.timezone.utc).timestamp()   # the STOP file of question.c: one question, not two
+    open(f'{S}/zz/desk/QUESTION-1.md', 'w').write('x\n'); os.utime(f'{S}/zz/desk/QUESTION-1.md', (w, w))
+    sc = f'{t}/scorecard.tsv'
+    run('close_state.py', '--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', sc, '--local-root', f'{t}/local', '--batch', 'zz-01', '--session', A)
+    L = open(sc).read().split('\n'); r = dict(zip(L[0].split('\t'), L[1].split('\t')))
+    got = {c: r[c] for c in NEW_COLS}
+    assert got == {'auto_writes': '1', 'checks_held': '2', 'checks_failed': '1', 'list_items': '3', 'blocking_items': '2', 'reader_settled': '1', 'bill_splits': '1'}, got
+    assert r['questions'] == '2', ('max(1 file, 1 question item) + 1 bill-split item', r['questions'])
+    # an ok write check that no automatic write followed (PREVIEW has no `WRITTEN (auto:` line) is a held check, not an auto write
+    B2 = f'{S}/write/zz-02'; os.makedirs(B2); json.dump({'set': 'batch-write', 'ok': True}, open(f'{B2}/auto-yes-batch-write.json', 'w'))
+    open(f'{B2}/PREVIEW.md', 'w').write('## On yes\n- WRITTEN (desk.py write, on the runner)\n')
+    sc3 = f'{t}/scorecard3.tsv'
+    run('close_state.py', '--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', sc3, '--local-root', f'{t}/local', '--batch', 'zz-02', '--session', A)
+    L = open(sc3).read().split('\n'); r = dict(zip(L[0].split('\t'), L[1].split('\t')))
+    assert (r['auto_writes'], r['checks_held'], r['checks_failed']) == ('0', '1', '0'), r
+    # no --batch: the log-based cells are empty (not measured), the list-based ones still count
+    sc2 = f'{t}/scorecard2.tsv'
+    run('close_state.py', '--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', sc2, '--local-root', f'{t}/local', '--session', A)
+    L = open(sc2).read().split('\n'); r = dict(zip(L[0].split('\t'), L[1].split('\t')))
+    assert (r['auto_writes'], r['checks_held'], r['checks_failed'], r['list_items']) == ('', '', '', '3'), r
 
 
 @check
@@ -6853,6 +7083,137 @@ def bill_table_questions_lists_two_sided_people_as_cases_not_questions(t):
     assert len(op_rows(f'{t}/s5')) == 1 and run('one_person.py', 'held', '--stage5', f'{t}/s5').stdout.strip() == '', op_rows(f'{t}/s5')
 
 
+def impact_fixture(t, people, rungs, codes):
+    """A stage5 folder for rule_impact.py: bill-table-xx.json from {bill: rung}, codes/<pid>.json from {pid: rung|outcome}."""
+    S = store(t, people, {b: 'text' for b in rungs})
+    os.makedirs(f'{t}/s5/codes')
+    json.dump({'topic_key': 'tp', 'bills': {b: {'rung': r, 'why': 'w', 'flag': ''} for b, r in rungs.items()}}, open(f'{t}/s5/bill-table-xx.json', 'w'))
+    json.dump({'topic_key': 'tp', 'bills': {'XX-HB-99-2025': {'rung': 1}}}, open(f'{t}/s5/bill-table-xx.json.bak-old', 'w'))   # never read
+    for pid, c in codes.items():
+        json.dump({'politician_id': pid, 'outcome': 'seated', 'value': c} if isinstance(c, int) else {'politician_id': pid, 'outcome': c},
+                  open(f'{t}/s5/codes/{pid}.json', 'w'))
+    return S
+
+
+def impact(t, S, changes, *extra, ok=False):
+    open(f'{t}/ch.tsv', 'w').write('# a note line\n' + ''.join(f'{b}\t{r}\n' for b, r in changes.items()))
+    return run('rule_impact.py', 'check', '--stage5', f'{t}/s5', '--store', S, '--sides', '1,2,3/4,5', '--changes', f'{t}/ch.tsv', *extra, ok=ok)
+
+
+@check
+def rule_impact_warns_when_a_record_turns_two_sided_and_is_quiet_when_nothing_moves(t):
+    """Positive control first: a rung 2 seat whose other Yes bill moves to rung 4 turns two-sided (exit 1, named). The same
+    bill moved to rung 3 moves nobody (exit 0, no sign). A .bak table is never read (its bill would be unknown)."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'sponsor', 'none')]},
+                       {'XX-HB-1-2025': 2, 'XX-HB-2-2025': None}, {'a': 2})
+    p = impact(t, S, {'XX-HB-2-2025': 4})
+    assert p.returncode == 1 and '[two-sided] 1 record(s) turn two-sided' in p.stdout and 'a code 2 plain 2 -> two-sided' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-2-2025': 3})
+    assert q.returncode == 0 and 'WARNING SIGNS: 0' in q.stdout and 'matches the code on file for 1/1' in q.stdout, q.stdout
+    r = impact(t, S, {'XX-HB-99-2025': 3})
+    assert r.returncode == 2 and 'in no bill table' in r.stderr, r.stderr
+
+
+@check
+def rule_impact_warns_on_moved_seats_other_side_backers_and_gated_bills(t):
+    """Twelve rung 5 seats rest on one bill: moving it to rung 4 is `seats-move`. Backers seated at rung 2 of a bill moved
+    to rung 4 are `other-side`. A bill whose Yes acts are mostly gated (near-unanimous) is `gated`."""
+    people = {f'p{i}': [('XX-HB-5-2025', 'yea', 'none')] for i in range(12)}
+    people.update({f'q{i}': [('XX-HB-6-2025', 'yea', 'none'), ('XX-HB-7-2025', 'yea', 'gate-near-unanimous')] for i in range(3)})
+    people['r'] = [('XX-HB-7-2025', 'yea', 'none')]
+    S = impact_fixture(t, people, {'XX-HB-5-2025': 5, 'XX-HB-6-2025': 2, 'XX-HB-7-2025': None},
+                       {**{f'p{i}': 5 for i in range(12)}, **{f'q{i}': 2 for i in range(3)}, 'r': 'no-stance'})
+    p = impact(t, S, {'XX-HB-5-2025': 4})
+    assert p.returncode == 1 and '[seats-move] XX-HB-5-2025: 12 seat(s)' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-6-2025': 4})
+    assert q.returncode == 1 and '[other-side] XX-HB-6-2025: 3 of 3 seated backers' in q.stdout, q.stdout
+    r = impact(t, S, {'XX-HB-7-2025': 3})
+    assert '[gated] XX-HB-7-2025: 3 of 4 Yes acts are near-unanimous' in r.stdout, r.stdout
+
+
+@check
+def rule_impact_verify_scores_predictions_against_the_codes_after_the_recode(t):
+    """The learning measurement: `verify` reads the saved run and the codes on file now. A code that differs from the
+    prediction is a MISS (exit 1); once the code matches, exit 0. --log appends one row per run."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')]},
+                       {'XX-HB-1-2025': 4, 'XX-HB-2-2025': None}, {'a': 4})
+    impact(t, S, {'XX-HB-2-2025': 5}, '--out', f'{t}/run.json', '--log', f'{t}/log.tsv')
+    json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': 4}, open(f'{t}/s5/codes/a.json', 'w'))
+    p = run('rule_impact.py', 'verify', '--run', f'{t}/run.json', ok=False)
+    assert p.returncode == 1 and 'MISS a: predicted 5, code on file now 4' in p.stdout, p.stdout
+    json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': 5}, open(f'{t}/s5/codes/a.json', 'w'))
+    q = run('rule_impact.py', 'verify', '--run', f'{t}/run.json', ok=False)
+    assert q.returncode == 0 and '1/1 predictions hold' in q.stdout, q.stdout
+    rows = list(csv.reader(open(f'{t}/log.tsv'), delimiter='\t'))
+    assert rows[0][:3] == ['date', 'topic', 'changes'] and rows[1][1:4] == ['tp', '1', '1'], rows
+
+
+@check
+def rule_impact_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
+    """Review of #2246: the check read the literal act, so a Yea on a motion to kill the bill (`against_bill`) counted as
+    backing it, and a Nay on that motion (a vote for the bill) was dropped. It reads `act_for_bill`, as bill_table does."""
+    S = impact_fixture(t, {'k': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')],
+                           'f': [('XX-HB-1-2025', 'nay', 'none'), ('XX-HB-2-2025', 'yea', 'none')]},
+                       {'XX-HB-1-2025': 2, 'XX-HB-2-2025': None}, {'k': 'no-stance', 'f': 2})
+    for pid in ('k', 'f'):
+        p = f'{S}/findings/{pid}.json'; d = json.load(open(p)); d['findings'][0]['against_bill'] = True; json.dump(d, open(p, 'w'))
+    p = impact(t, S, {'XX-HB-2-2025': 4})
+    assert p.returncode == 1 and '[two-sided] 1 record(s) turn two-sided' in p.stdout and 'f code 2 plain 2 -> two-sided' in p.stdout \
+        and 'k code' not in p.stdout, p.stdout   # k's Yea to kill HB 1 is a No: k is a new seat (below its sign), never two-sided
+
+
+@check
+def rule_impact_refuses_sides_that_leave_a_middle_rung(t):
+    """Review of #2246: the plain rule has no middle rung, so sides like 1,2/4,5 dropped rung 3 acts (a rung 3 seat read
+    as blank) and refused a change to rung 3 as "not a rung". Sides must split 1..n with no gap and no overlap (exit 2)."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')]}, {'XX-HB-1-2025': 3}, {'a': 3})
+    open(f'{t}/ch.tsv', 'w').write('XX-HB-1-2025\t4\n')
+    for bad in ('1,2/4,5', '1,2,3/3,4,5', '2,3/4,5'):
+        p = run('rule_impact.py', 'check', '--stage5', f'{t}/s5', '--store', S, '--sides', bad, '--changes', f'{t}/ch.tsv', ok=False)
+        assert p.returncode == 2 and 'no middle rung' in p.stderr, (bad, p.returncode, p.stdout, p.stderr)
+    assert impact(t, S, {'XX-HB-1-2025': 4}).returncode in (0, 1)
+
+
+@check
+def rule_impact_control_leaves_out_per_vote_and_uncoded_people(t):
+    """Review of #2246: a backer of a per_vote bill, or one with no code on file, counted as a control mismatch while
+    staying in the denominator, so enough of them raised `control` whatever the rule. They are read by hand and left out."""
+    people = {f'a{i}': [('XX-HB-1-2025', 'yea', 'none')] for i in range(4)}
+    people.update({f'v{i}': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-3-2025', 'yea', 'none')] for i in range(3)})
+    people['u'] = [('XX-HB-1-2025', 'yea', 'none')]
+    S = impact_fixture(t, people, {'XX-HB-1-2025': 4, 'XX-HB-2-2025': None, 'XX-HB-3-2025': 4},
+                       {**{f'a{i}': 4 for i in range(4)}, **{f'v{i}': 4 for i in range(3)}})
+    T = f'{t}/s5/bill-table-xx.json'; d = json.load(open(T)); d['bills']['XX-HB-3-2025']['per_vote'] = {'rungs': [4, None]}; json.dump(d, open(T, 'w'))
+    p = impact(t, S, {'XX-HB-1-2025': 5})
+    assert 'matches the code on file for 4/4' in p.stdout and '4 read by hand' in p.stdout and '[control]' not in p.stdout, p.stdout
+
+
+@check
+def rule_impact_refuses_a_run_that_read_nothing(t):
+    """Review of #2246: an empty or wrong --store gave "0 people", no sign, exit 0, so a large move looked harmless. A
+    store with no findings file, or none on the topic, is exit 2; a store that holds the topic but no backer is exit 0."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')]}, {'XX-HB-1-2025': 5, 'XX-HB-2-2025': None}, {'a': 5})
+    os.makedirs(f'{t}/empty/findings')
+    p = impact(t, f'{t}/empty', {'XX-HB-1-2025': 4})
+    assert p.returncode == 2 and 'no findings file' in p.stderr, (p.returncode, p.stdout, p.stderr)
+    q = impact(t, S, {'XX-HB-1-2025': 4}, '--topic', 'other')
+    assert q.returncode == 2 and 'no finding on topic other' in q.stderr, (q.returncode, q.stdout, q.stderr)
+    r = impact(t, S, {'XX-HB-2-2025': 4})
+    assert r.returncode == 0 and '0 people hold' in r.stdout and '1 findings file(s)' in r.stdout, (r.returncode, r.stdout, r.stderr)
+
+
+@check
+def rule_impact_out_makes_its_folder_and_a_crash_is_exit_2(t):
+    """Review of #2246: the runbook sends --out to a new dated folder; writing there crashed with exit 1, which reads as
+    "warning signs found", and no log row was written. --out makes its folder; any other crash is exit 2."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')]}, {'XX-HB-1-2025': 5}, {'a': 5})
+    p = impact(t, S, {'XX-HB-1-2025': 4}, '--out', f'{t}/rule-impact-2026-12-15/run.json', '--log', f'{t}/log.tsv')
+    assert p.returncode in (0, 1) and os.path.exists(f'{t}/rule-impact-2026-12-15/run.json') and os.path.exists(f'{t}/log.tsv'), (p.returncode, p.stderr)
+    open(f'{t}/s5/codes/a.json', 'w').write('{not json')
+    q = impact(t, S, {'XX-HB-1-2025': 4})
+    assert q.returncode == 2, (q.returncode, q.stderr[-300:])
+
+
 @check
 def next_step_self_test_passes(t):
     """next_step.py's positive control (a fake topic folder walks every stage; each stage file removed alone must be
@@ -6901,6 +7262,53 @@ def _blocking_fixture(t, kind='waiting'):
     open(f'{repo}/tp.census-q.md', 'w').write('---\nid: tp.census-q\nkind: census\nstatus: proposed\nscope:\n  topics: all\n---\n- body\n')
     open(f'{repo}/tp.answered.md', 'w').write('---\nid: tp.answered\nkind: ladder\nstatus: active\nscope:\n  topics: all\n---\n- body\n')
     return R, env, 'tp.ladder-q'
+
+
+@check
+def a_held_batch_is_skipped_and_an_unheld_written_state_is_approved(t):
+    """Spec 2026-12-12 §5.1: on a held batch the desk files a batch-held item and moves on. desk.pick_state and
+    next_step.decide skip a state with an OPEN batch-held item, or a fault that blocks a batch (`skip <xx>: waits on
+    <id>`), and take the next; a written state with no open item is offered for `desk.py write --auto` (approve only),
+    never "tell the runner". A fault that blocks nothing, and a closed item, hold nothing."""
+    sys.path.insert(0, TOOLS)
+    import importlib, desk as dk, next_step, blocked
+    for m in (blocked, dk, next_step): importlib.reload(m)
+    sys.path.remove(TOOLS)
+    R = f'{t}/s3-prep-tp'; os.makedirs(f'{R}/stage5'); os.makedirs(f'{t}/rr'); os.makedirs(f'{t}/rl/proposals')
+    add = lambda kind, xx, short, blocks: run('waiting.py', 'add', '--research', R, '--kind', kind, '--topic', 'tp', '--unit', xx,
+                                              '--short', short, '--blocks', blocks, '--what', 'w', '--answer-with', 'a').stdout.strip()
+    rows = [('1', 'Kansas', 'ks', False), ('2', 'North Dakota', 'nd', False), ('3', 'Colorado', 'co', False)]
+    st = {'KS': 'to approve', 'ND': 'not started', 'CO': 'not started'}
+    def ns():
+        old = {k: os.environ.get(k) for k in ('STAGE5_RULINGS_REPO', 'STAGE5_RULINGS_LOCAL')}
+        os.environ.update({'STAGE5_RULINGS_REPO': f'{t}/rr', 'STAGE5_RULINGS_LOCAL': f'{t}/rl'})
+        try:
+            f = next_step.gather('tp', {'id3': 'b', 'id2': 'a', 'date3': '2026-11-01'}, {}, root=t, live=False)
+            f.update({'diagnosis': True, 'path': 'source', 'setup': {}, 'status': st, 'federal_open': 0, 'rows_q': rows, 'queue': f'{R}/stage5/STATE-QUEUE.md'})
+            return next_step.decide(f)
+        finally:
+            for k, v in old.items():
+                if v is None: os.environ.pop(k, None)
+                else: os.environ[k] = v
+    assert dk.held_units(R) == {}, 'no list, no holds'
+    row, why = dk.pick_state(rows, st, dk.held_units(R))
+    assert row[2] == 'ks' and 'desk.py write' in why and '--auto' in why and 'tell the runner' not in why, (row, why)
+    s = ns(); assert s['step'].startswith('Stage 5 approve') and '--state ks --auto' in s['command'] and 'your' not in s['stops'], s
+    hk = add('batch-held', 'ks', 'ks-01', 'batch')
+    assert dk.held_units(R) == {'ks': hk}, dk.held_units(R)
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'nd' and f'skip ks: waits on {hk}' in why, (row, why)
+    s = ns(); assert s['step'] == 'Stage 5 North Dakota (nd)' and f'skip ks: waits on {hk}' in s['why'], s
+    fn = add('fault', 'nd', 'nd-01-write', 'batch'); add('fault', 'co', 'co-x', 'none')
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'co' and f'skip nd: waits on {fn}' in why, (row, why)
+    run('waiting.py', 'close', '--research', R, '--id', hk, '--by', 'Chris Andrews', '--how', 'fixed')
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'ks' and '--auto' in why, 'a closed item holds nothing'
+    assert dk.pick_state(rows, {'KS': 'done', 'ND': 'not started'}, {'nd': fn})[0] is None, 'every open state held: nothing to start'
+    src = open(os.path.join(TOOLS, 'desk.py')).read(); body = src[src.index('def start():'):src.index('def own_transcript')]
+    branch = body[body.index("if status.get(XX) == 'to approve':"):body.index('pf = os.path.join')]
+    assert 'APPROVE ONLY' in branch and 'sys.exit(7)' in branch and 'Exit 7: approve only' in dk.__doc__, 'approve only is exit 7, in the header'
+    for used in (2, 3, 4, 5, 6): assert f'sys.exit({used})' not in branch, f'exit {used} already means something else'
+    T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
+    assert 'exits 7 (approve only)' in open(f'{T}/stage5-card-desk.md').read(), 'the desk card says what to do on exit 7'
 
 
 @check

@@ -338,6 +338,15 @@ router.get('/accounts/:userId/jurisdictions', async (req, res) => {
 router.post('/accounts/:userId/suspend', async (req, res) => {
   try {
     const { userId } = req.params;
+    // An admin must not suspend themselves. requireAuth (middleware/auth.ts) refuses any standing
+    // that is not 'active' and returns BEFORE next(), and this router mounts it on every route —
+    // /unsuspend included. So a self-suspension is a one-click lockout with no way back through
+    // the API. Refuse before anything is written. (Same rule and status as self-delete, which
+    // throws SELF_DELETE in adminService.deleteAccount.)
+    if (userId === actorId(req)) {
+      res.status(400).json({ error: 'Cannot suspend your own account' });
+      return;
+    }
     await setAccountStanding(userId, 'suspended');
     await logAdminAction(actorId(req), 'suspend_account', userId);
     // Phase 59: Lock inviter's slot + adjust TR + notify (non-blocking)

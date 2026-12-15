@@ -6,7 +6,8 @@
  *
  * Sources, under the research root (default ~/Documents/GitHub/.planning/research):
  *   - every s3-prep-*\/waiting.jsonl (scripts/stage5/waiting.py: batch-held, row-held, bill-split, fault, question,
- *     decision), the last line per id, open while `closed` is null;
+ *     decision), the last line per id, open while `closed` is null; and the research root's own waiting.jsonl, which
+ *     holds the season's grouped keep decision (topic "all");
  *   - the open rulings proposals (proposals.ts openProposalRulings; local root <research root>/rulings-local unless
  *     --local-root): a ladder proposal blocks its topic, any other kind blocks only what it names;
  *   - the one-person groups in every s3-prep-*\/stage5/one-person-cases.md (one_person.py group): they block nothing.
@@ -127,6 +128,8 @@ export function collect(o: { researchRoot: string; repoRoot?: string; localRoot?
   const researchRoot = resolve(o.researchRoot);
   const problems: string[] = [];
   const items: Item[] = [];
+  // the research root's own list: the season's grouped keep `decision` item (topic "all"; stage0a-audit.md)
+  if (existsSync(join(researchRoot, 'waiting.jsonl'))) items.push(...listItems(join(researchRoot, 'waiting.jsonl'), now, problems));
   for (const dir of prepDirs(researchRoot)) {
     const list = join(dir, 'waiting.jsonl');
     if (existsSync(list)) items.push(...listItems(list, now, problems));
@@ -136,6 +139,11 @@ export function collect(o: { researchRoot: string; repoRoot?: string; localRoot?
   const kept = o.topic ? items.filter((i) => i.topic === o.topic || i.topic === 'all') : items;
   kept.sort((a, b) => (RANK[a.blocks] ?? 2) - (RANK[b.blocks] ?? 2) || (b.age_days ?? -1) - (a.age_days ?? -1) || a.id.localeCompare(b.id));
   return { researchRoot, items: kept, problems };
+}
+
+/** The open items under a research root, every source (season:ready reads the list through this). */
+export function readWaiting(root: string, o: { repoRoot?: string; localRoot?: string } = {}): Item[] {
+  return collect({ researchRoot: root, ...o }).items;
 }
 
 export function grouped(c: Collected) {
