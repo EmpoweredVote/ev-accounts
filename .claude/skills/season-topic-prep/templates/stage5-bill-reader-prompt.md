@@ -1,0 +1,72 @@
+<!--
+Model: Opus. Never Sonnet or Haiku (spec 2026-12-12 §7).
+Filled by `python3 -I scripts/stage5/bill_readers.py prompts` (one bill, two copies that differ only in the file each
+writes). The card runs the two readers through `wave.py` as two separate agents, with the Write tool only, so a reader
+can open nothing but what is below: never the bill table, the store, the roster or the other reader's file.
+Blindness: this prompt never holds a person (id or name), the other reader's answer, or the table author's guess
+(`why`, the proposed rung, `deciding_words`, and the flag's own words: {{QUESTION}} is one fixed line chosen by the
+flag's category). `bill_readers.py` refuses to write a prompt that holds a person or the `why`.
+Slots: {{TOPIC_KEY}} {{LADDER_TEXT}} {{RUNGS}} {{RULINGS}} {{BILL_ID}} {{QUESTION}} {{TEXT_KIND}} {{TITLE}} {{TEXT}} {{FULL_KIND}}
+{{FULL}} {{OUT}}. {{FULL}} is the saved copy of the whole bill, change marks kept where the copy has them (second
+calibration, 2026-12-12: the stored excerpt often lacked what decided the answer).
+-->
+# Read one bill: which rung does a Yes support?
+
+You are one of two readers of this bill. The other reader works apart from you and you will never see its answer;
+the two answers are compared afterwards. Read only what is on this page. Do not guess what anyone else thinks.
+
+## The question and its ladder (topic `{{TOPIC_KEY}}`)
+
+{{LADDER_TEXT}}
+
+## The rulings that apply
+
+The codebook and the ladder win over every ruling. Apply a ruling only when it covers this bill; name each one you
+apply by the id in square brackets at the start of its line.
+
+{{RULINGS}}
+
+## The bill
+
+- Bill: {{BILL_ID}}
+- Title: {{TITLE}}
+- Why it was sent to you: {{QUESTION}} (The bill table's own words are not shown, so that you read the bill fresh.)
+
+{{TEXT_KIND}}
+
+```text
+{{TEXT}}
+```
+
+### The whole bill
+
+{{FULL_KIND}}
+
+```text
+{{FULL}}
+```
+
+## What to answer
+
+Decide what a **Yes** on this bill supports, from the text above alone: the operative text and the whole bill. Where the
+whole bill shows a change the operative text does not (a struck or added word), the whole bill decides. Exactly one of:
+
+- `rung 1` … `rung {{RUNGS}}`: a Yes supports that rung of the ladder.
+- `no-rung`: a Yes supports no rung (the bill shows a direction only, is off the question, or is too mixed to place).
+- `cannot-read`: the text above is not readable enough to decide (no operative words, only a title, words that do not
+  show what changes, or a repeal of a section whose words are not shown). A `cannot-read` keeps the bill for Chris.
+
+Then copy the **one sentence** your answer rests on, word for word, from the operative text when it holds that sentence,
+otherwise from the whole bill (without the [- -] and {+ +} marks) (for `cannot-read`, the words that
+show the text cannot be read, or "" when there are none).
+
+## Your output
+
+Write one file, `{{OUT}}`, and nothing else:
+
+```json
+{"bill": "{{BILL_ID}}", "answer": "<one of the values above>", "quote": "<one sentence copied from the text>", "rulings": ["<ruling id>"]}
+```
+
+`answer` is exactly one of the values above. `rulings` lists the ids of the rulings you applied (`[]` for none). Then
+reply with one line: the answer.

@@ -4,6 +4,7 @@ usage: python3 -I bill_table.py check <table.json> [--store <source-store dir>] 
        python3 -I bill_table.py questions <table.json> --ids <ids file> [--store <dir>] [--rungs 5] [--out <questions.md>] [--state xx] [--stage5 <dir>]
        python3 -I bill_table.py join <table.json> <part file>... [--force]
        python3 -I bill_table.py settle <table.json> (<bill id>... | --all) --answer "<the ruling, or the runner's words>"
+                                [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <dir>] [--rung <n|none> --deciding-words "…"]
 
 <table.json> is what the bill-table prompt (templates/stage5-bill-table-prompt.md) writes:
   {"topic_key": "gun-policy", "bills": {"MO-HB-1-2025": {"rung": 4, "deciding_words": "...", "why": "...", "flag": ""}}}
@@ -47,8 +48,22 @@ questions  writes the runner's questions: every flagged bill. Every person with 
            It also runs `votes` (below) and adds its lines to the file.
 settle     closes a flag: moves `flag` to `question`, writes --answer to `answered`, and empties `flag`. Name the bills,
            or pass --all for every flagged bill (one answer that covers them all). A named bill with no flag, an
-           unknown bill or an empty answer is refused (exit 2) and nothing is written. The rung is not changed: when
-           the answer changes it, edit `rung`, `deciding_words` and `why` and run `check` again.
+           unknown bill or an empty answer is refused (exit 2) and nothing is written.
+           `settle <table> <ids…> --answer "…" [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <path>]
+           [--rung <n|none> --deciding-words "…" [--why "…"]] [--store <dir>]` (spec 2026-12-12 §7):
+           --by       who settled it, written to `settled_by` (default `runner`, as before). `readers` needs --quotes:
+                      the folder of both bill readers' answer files (bill_readers.py), written to `quotes` as an
+                      absolute path. Chris Andrews or Chris Cantrell may also settle a bill that is not flagged:
+                      he overturns a reader-settled bill at the season approval, or a row answered at stop 1 on the
+                      question sheets (no flag, empty `answered`; lesson 2026-12-13). Nobody else may.
+           --rung     rewrites the row's `rung` (1..--rungs, or `none` for no rung), `deciding_words` (--deciding-words,
+                      needed with it) and `why` (--why, else the answer). One bill only. Then `check` runs on the
+                      rewritten row: deciding words not in the operative text, a rung out of range or a null rung with
+                      no why is exit 2, and nothing is written.
+           The values a settle replaces (the old `rung`, `deciding_words` and `why` when --rung is given; the old
+           `question`, `answered`, `settled_by` and `quotes` when a settled bill is settled again) are appended to the
+           row's `history` list, with the date. A plain settle of a flag with no --rung adds no history.
+           Without --rung the rung is not changed: when a runner's answer changes it, pass --rung.
 affected   after bills joined the table late (a searcher named them): `affected <table.json> <bill id>... --ids <ids
            file> [--out <ids file>]` lists who must be coded again: a person with a counted Yes act on one of
            those bills that HAS a rung, and a person whose ONLY findings on the topic are on them (their "no stance"
@@ -206,16 +221,57 @@ def join(out, parts):
     print(f'joined {len(parts)} part(s): {len(bills)} bill(s) -> {out}')
 
 
-def settle(table, bills, every, answer):
+BY = ('runner', 'readers', 'Chris Andrews', 'Chris Cantrell')
+CHRIS = ('Chris Andrews', 'Chris Cantrell')
+
+
+def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5):
+    """Close the flags of `bills` (see the header). `rung` is the --rung text (None: not given). Exits 2, writing nothing,
+    on any problem; returns the bills settled, the table changed in place."""
+    import copy, datetime
     rows = table['bills']
     if not answer.strip(): raise SystemExit('settle needs --answer: the ruling, or the runner\'s words')
     if every == bool(bills): raise SystemExit('settle takes bill ids or --all, one of the two')
     if every: bills = [b for b, r in rows.items() if (r.get('flag') or '').strip()]
-    bad = [f'{b}: not in the table' for b in bills if b not in rows] + [f'{b}: has no flag to settle' for b in bills if b in rows and not (rows[b].get('flag') or '').strip()]
+    flagged = lambda b: bool((rows[b].get('flag') or '').strip())
+    bad = [f'{b}: not in the table' for b in bills if b not in rows]
+    # An unflagged row is settled again only by Chris. That includes a row with an empty `answered`: one answered at
+    # stop 1 on the question sheets (step lesson 2026-12-13, gun-policy 5-1: six ruled changes were refused here).
+    bad += [f'{b}: has no flag to settle' for b in bills if b in rows and not flagged(b) and by not in CHRIS]
+    if by not in BY: bad.append(f'--by {by!r}: one of {", ".join(BY)}')
+    if by == 'readers' and not quotes: bad.append('--by readers needs --quotes: the folder of both readers\' answer files')
+    if quotes and not os.path.exists(quotes): bad.append(f'--quotes {quotes}: no such file or folder')
+    new_rung = None
+    if rung is None and words is not None: bad.append('--deciding-words is given without --rung')
+    if rung is not None:
+        if rung.strip().lower() == 'none': new_rung = None
+        elif rung.strip().isdigit() and 1 <= int(rung) <= rungs: new_rung = int(rung)
+        else: bad.append(f'--rung {rung!r}: 1..{rungs} or none')
+        if words is None: bad.append('--rung needs --deciding-words (the words of the operative text that decide it; "" for no rung)')
+        if every or len(bills) != 1: bad.append('--rung rewrites one bill: name exactly one')
     if bad or not bills:
         for x in bad or ['no bill is flagged']: print(' ', x)
         sys.exit(2)
-    for b in bills: rows[b]['question'] = rows[b]['flag'].strip(); rows[b]['answered'] = answer.strip(); rows[b]['flag'] = ''
+    new = copy.deepcopy(rows); day = datetime.date.today().isoformat()
+    for b in bills:
+        r = new[b]; old = {}
+        if flagged(b): r['question'] = r['flag'].strip(); r['flag'] = ''
+        else: old.update({k: r.get(k) for k in ('question', 'answered', 'settled_by', 'quotes')})
+        if rung is not None:
+            old.update({k: r.get(k) for k in ('rung', 'deciding_words', 'why')})
+            r['rung'], r['deciding_words'], r['why'] = new_rung, words.strip(), (why or answer).strip()
+        if old: r.setdefault('history', []).append({**old, 'replaced': day})
+        r['answered'] = answer.strip(); r['settled_by'] = by
+        if quotes: r['quotes'] = os.path.abspath(quotes)
+        else: r.pop('quotes', None)
+    if rung is not None:
+        b = bills[0]
+        p = check({'topic_key': table['topic_key'], 'bills': {b: new[b]}}, store, [], rungs)
+        if p:
+            for x in p: print(' ', x)
+            print('settle: the rewritten row fails `check`; nothing written')
+            sys.exit(2)
+    table['bills'] = new
     return bills
 
 
@@ -372,7 +428,8 @@ def main():
         if vcode: print('\n'.join(vl))
         return
     if cmd == 'settle':
-        done = settle(table, positional(2, USAGE)[2:], every, opt('--answer', ''))
+        done = settle(table, positional(2, USAGE)[2:], every, opt('--answer', ''), by=opt('--by', 'runner'), quotes=opt('--quotes'),
+                      rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs)
         json.dump(table, open(path, 'w'), indent=1, ensure_ascii=False); open(path, 'a').write('\n')
         left = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
         print(f'settled {len(done)} bill(s); {left} still flagged')
