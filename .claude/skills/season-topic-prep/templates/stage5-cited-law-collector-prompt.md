@@ -6,6 +6,9 @@ WebSearch, WebFetch and Write only. The agent finds WHERE the wording is; it nev
 cited number in the heading before start_words, each anchor exactly once, and the proof. A field the page does not
 bear out is a dead end, never a guess shown to a reader.
 Slots: {{KEY}} {{CITATION}} {{STATE}} {{BILL_DATE}} {{HOSTS}} {{OUT}}.
+Runbook: run the wave (the NEXT command locate prints, --out <run>/collect/wave) and `cited_law.py prove` between two
+runs of `locate`. locate counts a collector run from the wave's result file; two counted runs that leave a key with no
+located record, proof or dead end stop it with GUARD (exit 3).
 -->
 # Find where the official wording of one statute section can be read
 
@@ -41,8 +44,10 @@ Kentucky "History:", Utah's effective date). The script reads the history block 
 section's text (your `end_words`) to the end of the page, or to a known end marker such as Maine's "The Revisor's
 Office cannot provide legal advice". **Every year in that whole block must be before the bill's year** and every
 full date before {{BILL_DATE}}; a year equal to the bill's year is not proof. Copy one line of that history as
-`quote`. For a page that is an older edition rather than today's page, also give that edition's `cutoff`, which must
-be on or after {{BILL_DATE}}.
+`quote`. Use today's page and give no `cutoff`. An older edition's page counts only for Florida (flsenate.gov), Minnesota
+(revisor.mn.gov) and the US Code (govinfo.gov), whose edition cut-offs the script holds: then give that edition's
+`cutoff`, which must be exactly the script's date for that edition (a different date is refused) and on or after
+{{BILL_DATE}}. In any other state a history record with a `cutoff` is refused.
 
 **act.** The citation is a whole act ("Act 111 of 2024"): the official page of that act, dated before
 {{BILL_DATE}}. Give the act's date (ratified or approved) as `act_date`, YYYY-MM-DD, in the act's own year.

@@ -319,19 +319,21 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
   action ... pre-filing counts too"), kept as built. Ideas not tried (each needs Chris's ruling): ignore
   chapter-number, approval and veto actions of a session whose laws edition N already includes; or move the
   edition's cut-off to the date of its last chapter law.
-- **An edition's cut-off is the date of its last law, not June 30** (Task 5, `locate`, 2026-12-15). flsenate.gov says
-  the statutes are "updated annually after the conclusion of a regular legislative session, typically published in
-  July/August", and its Preface says the standing provisions "are combined with the laws of a general and permanent
-  nature enacted during the current legislative session". Governors approve laws into July and later: HB 385 (2019)
-  "Approved by Governor 7/8/2019", HB 7015 (2020) "Approved by Governor 9/21/2020", HB 1195 (2025) "Approved by
-  Governor 7/23/2025" (`/Session/Bill/<year>/<number>`), and ch. 2020-183 (HB 7015) is in the history of s. 119.071
-  in the **2020** edition. So `EDITION_SITES['fl']` holds one date per year, 2018–2026 (the year's latest "Chapter
-  No." action, each checked against the bill pages), and none before 2018 (not verified: no `locate` pattern, and
-  `prove` refuses an edition record for those years). Re-measured on the gun-policy datasets: the window
-  2019-07-08..2019-08-16 now holds no action (it held 29 from 2019-07-01 to 2019-07-08 with a June 30 cut-off), so
-  FL-H-6009-2020 passes the no-session rule; the 2024-07-02..2025-01-14 window is still refused (session 2059's copy
-  is dated 2024-12-22). A year after 2026 needs its date added from the live site before Florida editions of it are
-  used.
+- **An edition's cut-off is the date of its last law, not June 30** (Task 5, `locate`, 2026-12-15; corrected in its
+  fix round 1). flsenate.gov says the statutes are "updated annually after the conclusion of a regular legislative
+  session, typically published in July/August", and its Preface says the standing provisions "are combined with the
+  laws of a general and permanent nature enacted during the current legislative session". The event that counts is
+  the governor's approval (the law's enactment), not the chapter number assigned days later. On a bill page the date
+  is the cell before the action: HB 385 (2019) "7/3/2019 • Approved by Governor", then "7/8/2019 • Chapter No.
+  2019-169"; HB 7015 (2020) "9/18/2020 • Approved by Governor", then ch. 2020-183 on 9/21. Ch. 2020-183 is in the
+  history of s. 119.071 in the **2020** edition. So `EDITION_SITES['fl']` holds the year's latest approval, 2018–2026
+  (2018-04-06, 2019-07-03, 2020-09-18, 2021-06-29, 2022-06-10, 2023-06-30, 2024-06-28, 2025-07-02, 2026-06-30), read
+  from the LegiScan datasets, whose approval dates matched the bill pages on every bill compared. Other years are not
+  verified (no `locate` pattern, and `prove` refuses an edition record for them).
+- Re-measured: the no-session window 2019-07-03..2019-08-16 still holds 21 actions, all `Chapter No.` actions of
+  2019-07-08 for laws approved by 2019-07-03. So FL-H-6009-2020 still fails the no-session rule on post-approval
+  paperwork; the idea "ignore chapter-number actions of laws edition N already holds" (above) would close it.
+- A year after 2026 needs its date added from the live site before Florida editions of it are used.
 - **A dataset copy must be shown to be dated on or after `bill_date`** (fix round 1, I3). What records it on disk
   (gun-policy `ds`, 2026-12-15): every LegiScan folder's `<session>/hash.md5` equals the `_lists` entry's
   `dataset_hash` (259 of the 260 folders with a `.legiscan.json`; the other is marked `partial`; that entry's `dataset_date` is the build date of the
@@ -370,6 +372,17 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
 - An edition is current through January of the next year, so its cut-off year is not its edition year. The Task 4
   year check (ruling I2) refused every US edition record until it read the site's own cut-off year (found by the
   live `locate` run; pinned in `cited_proof_edition_cutoff_from_the_site`).
+
+### The collector covers one bill date per citation
+- `locate` writes one collector job per citation_key, for the key's earliest `bill_date`, and the collector writes
+  one undated record (`<key>.json`). `prove` uses it for every bill of that key. A later bill whose date that record's
+  bracket or history does not cover becomes a dead end, and is not looked up again until the dead end is a season
+  old. Not tried: one collector job per (key, bill date) when the dates fall in different editions.
+
+### The runaway guard counts runs, not jobs written
+- Fix round 1 (I3): a collector run is counted when wave.py's result file for the job is on file
+  (`<run>/collect/wave/collect-<key>.result.json`). Re-running `locate` before the wave writes the same job again
+  without a count. The runbook is: `locate`, the wave, `prove`, then `locate` again.
 
 ### Utah: older versions are not plain pages
 - `le.utah.gov/xcode/...` loads its sections and their dated versions through scripts; plain fetches return the

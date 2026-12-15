@@ -2153,7 +2153,7 @@ def cited_proof_module():
 
 # The Florida cut-offs of _cited_proof.EDITION_SITES (the date of the last law each edition holds, Task 5): prove refuses an
 # edition record whose cut-off is not the site's.
-FL19, FL20, FL21 = '2019-07-08', '2020-09-21', '2021-07-08'
+FL19, FL20, FL21 = '2019-07-03', '2020-09-18', '2021-06-29'
 CPF_EDITION = {'citation_key': 'fl:790.33', 'kind': 'edition', 'start_words': CP_START, 'end_words': CP_END,
                'cutoff': FL19, 'cutoff2': FL20}
 CPF_HIST = 'PL 2015, c. 327, §4 (NEW).'
@@ -2251,7 +2251,7 @@ def dead_ends(store):
 
 @check
 def cited_proof_edition_bracket(t):
-    """Spec step 3 item 4, `edition`: edition N (cut-off 2019-07-08) and N+1 (cut-off 2020-09-21) hold the same wording and
+    """Spec step 3 item 4, `edition`: edition N (cut-off FL19, 2019-07-03) and N+1 (cut-off FL20, 2020-09-18) hold the same wording and
     the bill (2019-08-16) falls between the cut-offs: PROVEN, the wording is N's, proof.from is N's cut-off and the
     bracket closes at N+1's. The raw page's name carries its sha. Tamper A: N+1's wording differs. Tamper B: the bill
     is dated after N+1's cut-off. Control (b): a tools copy without the N vs N+1 compare must fail tamper A."""
@@ -2296,8 +2296,12 @@ def cited_proof_located_fields(t):
     cpf_refused(pf.prove_edition, same_year, '2019-08-16', raw, None, word='not after')
     os.makedirs(f'{t}/noyear'); shutil.copy(n, f'{t}/noyear/790.33.html')
     cpf_refused(pf.prove_edition, {**loc, 'url': f'file://{t}/noyear/790.33.html'}, '2019-08-16', raw, None, word='none')
-    open(f'{t}/act.html', 'w').write('<html><body>' + '<p>nav</p>' * 300 + '<h2>Act No. 111 of 2024</h2><p>AN ACT TO AMEND THE CODE. Ratified.</p></body></html>')
-    act = {'citation_key': 'sc:act-111-2024', 'kind': 'act', 'url': f'file://{t}/act.html', 'start_words': 'AN ACT TO AMEND', 'end_words': 'Ratified.', 'act_date': '2024-03-07'}
+    # fix round 1 (Task 5): an N+1 URL naming no edition year (and no cutoff2) is refused by name, not read as year 0
+    noyear2 = {**loc, 'url2': f'file://{t}/noyear/790.33.html'}; noyear2.pop('cutoff2')
+    assert pf.edition_year('fl', noyear2['url2']) is None, 'tamper applied: url2 names no year'
+    cpf_refused(pf.prove_edition, noyear2, '2019-08-16', raw, None, word='cannot be read from its URL')
+    open(f'{t}/act.html', 'w').write('<html><body>' + '<p>nav</p>' * 300 + '<h2>Act No. 111 of 2024</h2><p>AN ACT TO AMEND THE CODE. Ratified March 7, 2024.</p></body></html>')
+    act = {'citation_key': 'sc:act-111-2024', 'kind': 'act', 'url': f'file://{t}/act.html', 'start_words': 'AN ACT TO AMEND', 'end_words': 'Ratified March 7, 2024.', 'act_date': '2024-03-07'}
     pf.prove_act(act, '2024-12-11', f'{t}/raw/state-sc', None)
     cpf_refused(pf.prove_act, {**act, 'act_date': '2023-03-07'}, '2024-12-11', f'{t}/raw/state-sc', None, word='not in the year of the act')
     assert not re.search(r'-\d{4}$', 'sc:act-111'), 'tamper applied: a key with no year'
@@ -2345,9 +2349,9 @@ def cited_proof_history(t):
                     '2023-03-01', raw, None, word='2025')
     # fix round 2: no heading cut. A US Code history with "82 Stat." before a later amendment, and a Maine cross-reference
     # "§2001 Subsection 3" before a later entry, both keep the later entry in the block and refuse.
-    us = {'citation_key': 'us:18-922', 'kind': 'history', 'start_words': CPF_ME_START, 'end_words': CPF_ME_END, 'cutoff': '2006-01-03',
+    us = {'citation_key': 'us:18-922', 'kind': 'history', 'start_words': CPF_ME_START, 'end_words': CPF_ME_END, 'cutoff': '2019-01-14',
           'quote': 'Pub. L. 90-351, title IV, §902, June 19, 1968'}
-    usp = hist_page(f'{t}/us.html', '§922', '(Pub. L. 90-351, title IV, §902, June 19, 1968, 82 Stat. 228; Pub. L. 108-174, §1, Dec. 9, 2003, 117 Stat. 2481.)')
+    os.makedirs(f'{t}/us/2018'); usp = hist_page(f'{t}/us/2018/922.html', '§922', '(Pub. L. 90-351, title IV, §902, June 19, 1968, 82 Stat. 228; Pub. L. 108-174, §1, Dec. 9, 2003, 117 Stat. 2481.)')
     assert '82 Stat.' in open(usp).read() and 'Dec. 9, 2003' in open(usp).read(), 'tamper applied: a later amendment after "82 Stat."'
     cpf_refused(pf.prove_history, {**us, 'url': f'file://{usp}'}, '2002-03-01', f'{t}/raw/federal', None, word='2003')
     mep = hist_page(f'{t}/menum.html', '§2001', 'PL 2015, c. 327, §4 (NEW). Revisor note: see 25 MRSA §2001 Subsection 3. PL 2023, c. 10, §1 (AMD).', CPF_ME_FOOT)
@@ -2386,6 +2390,10 @@ def cited_proof_act(t):
     assert len(v['text']) > 12_100 and v['text'].endswith('2024.'), ('an act keeps up to 60,000 characters', len(v['text']))
     assert '2024-03-01' < loc['act_date'], 'tamper applied'
     cpf_refused(pf.prove_act, loc, '2024-03-01', f'{t}/raw/state-sc', None, word='2024-03-07')
+    # fix round 1 (Task 5): the record's act_date must be written on the page; a guessed date in the right year refuses
+    guess = {**loc, 'act_date': '2024-02-01'}
+    assert pf.full_dates(open(f'{t}/act.html').read()) == ['2024-03-07'] and guess['act_date'] not in pf.full_dates(open(f'{t}/act.html').read()), 'tamper applied'
+    cpf_refused(pf.prove_act, guess, '2024-12-11', f'{t}/raw/state-sc', None, word='not written on')
 
 
 @check
@@ -2730,7 +2738,7 @@ def cited_locate_writes_a_collector_job(t):
               'Casetext', 'LexisNexis', '"none"', 'SECTION HISTORY PL 2015', 'Effective: April 9, 2025'):
         assert w in text, (w, text[:400])
     assert '<!--' not in text, 'the template comment is not part of the prompt'
-    assert json.load(open(f'{R}/tries.json')) == {'oh:9.68': 1}
+    assert json.load(open(f'{R}/tries.json')) == {'oh:9.68': 0}, 'a job written is not a run: nothing counted yet'
     w = run('wave.py', r'%s/collect/jobs.tsv' % R, '--out', f'{t}/wave', '--print', ok=False)
     assert w.returncode == 0 and 'collect-oh-9.68' in w.stdout and 'claude-sonnet' in w.stdout, (w.returncode, w.stdout, w.stderr)
 
@@ -2761,18 +2769,30 @@ def cited_locate_skips_covered_and_dead(t):
 
 @check
 def cited_locate_guard_stops_at_two(t):
-    """The runaway guard (spec "Where it runs", Spend): tries.json counts the collector jobs written for each citation key
-    across re-runs of locate. Two runs on a key nothing has answered write two jobs; the third prints `GUARD <key>` on
-    stderr, exits 3 and writes nothing (the jobs, the prompt and tries.json are left as they were). Control: a tools
-    copy with the guard at 3 must fail this check."""
-    need = [('OH-SB-1-2023', 'oh:9.68', '2023-03-01', 'repeal')]
-    p1, R = cited_locate(t, need)
-    p2, _ = cited_locate(t, need)
-    assert json.load(open(f'{R}/tries.json')) == {'oh:9.68': 2} and len(jobs_rows(R)) == 1, (open(f'{R}/tries.json').read(), jobs_rows(R))
-    before = {f: file_state(f) for f in (f'{R}/tries.json', f'{R}/collect/jobs.tsv', f'{R}/collect/oh-9.68.md')}
+    """The runaway guard (spec "Where it runs", Spend; fix round 1, I3) counts collector RUNS: a run is counted when
+    wave.py's result for the key's job (<run>/collect/wave/collect-<key>.result.json) is on file. Re-running locate
+    with the job still pending writes the same job again with no new count. After two counted runs that left no
+    located record, the key gets no job: `GUARD <key>` on stderr and exit 3, while the other key's job is still
+    written. Control: a tools copy with the guard at 3 must fail this check."""
+    need = [('OH-SB-1-2023', 'oh:9.68', '2023-03-01', 'repeal'), ('OH-SB-2-2023', 'oh:9.69', '2023-03-01', 'repeal')]
+    def ran(R, key):   # what wave.py leaves for a job it ran
+        os.makedirs(f'{R}/collect/wave', exist_ok=True)
+        json.dump({'is_error': False, 'result': 'none'}, open(f'{R}/collect/wave/collect-{key}.result.json', 'w'))
+        open(f'{R}/collect/wave/collect-{key}.err', 'w').write('')
+    def tries(R): return json.load(open(f'{R}/tries.json'))
+    p, R = cited_locate(t, need)
+    p, _ = cited_locate(t, need)   # the wave has not run: the same jobs again, nothing counted
+    assert tries(R) == {'oh:9.68': 0, 'oh:9.69': 0} and len(jobs_rows(R)) == 2, (tries(R), jobs_rows(R))
+    ran(R, 'oh-9.68')
+    p, _ = cited_locate(t, need)
+    assert tries(R) == {'oh:9.68': 1, 'oh:9.69': 0} and 'RAN oh:9.68' in p.stdout, (tries(R), p.stdout)
+    assert not os.path.exists(f'{R}/collect/wave/collect-oh-9.68.result.json') and os.path.exists(f'{R}/collect/wave/collect-oh-9.68.result.run1.json'), \
+        'the counted result is moved aside, so the next wave runs the job again'
+    ran(R, 'oh-9.68')
+    assert os.path.exists(f'{R}/collect/wave/collect-oh-9.68.result.json'), 'tamper applied: a second run on file'
     p3, _ = cited_locate(t, need, ok=False)
-    assert p3.returncode == 3 and 'GUARD oh:9.68' in p3.stderr, (p3.returncode, p3.stdout, p3.stderr)
-    assert {f: file_state(f) for f in before} == before, 'the guarded run wrote nothing'
+    assert p3.returncode == 3 and 'GUARD oh:9.68' in p3.stderr and 'GUARD oh:9.69' not in p3.stderr, (p3.returncode, p3.stdout, p3.stderr)
+    assert tries(R)['oh:9.68'] == 2 and [r['name'] for r in jobs_rows(R)] == ['collect-oh-9.69'], (tries(R), jobs_rows(R))
 
 
 @check
@@ -2809,6 +2829,50 @@ def cited_proof_edition_cutoff_from_the_site(t):
         v = pf.prove_edition(usl, '2019-03-01', f'{t}/raw/federal', None)
         assert v['proof']['from'] == '2019-01-14' and v['covers_until'] == '2020-01-24', v
         cpf_refused(pf.prove_edition, {**usl, 'cutoff': '2018-01-12'}, '2019-03-01', f'{t}/raw/federal', None, word='not the cut-off year')
+
+
+@check
+def cited_proof_history_cutoff_from_the_site(t):
+    """Fix round 1 (Task 5), I1: a history record's `cutoff` (an older edition) is not trusted. It is accepted only for an
+    EDITION_SITES state, and must be the site's own cut-off for the edition year in the URL. Tampers: a Minnesota 2020
+    edition with a guessed cut-off 2020-12-31 for a bill of 2020-12-20 (the real 2020-10-21 misses the December 2020
+    special session) refuses; the real cut-off then refuses as before the bill; a Maine record with a cutoff refuses
+    (Maine proves history only on its current-law page)."""
+    pf = cited_proof_module(); os.makedirs(f'{t}/mn/2020')
+    page = hist_page(f'{t}/mn/2020/624.714.html', '624.714', '1975 c 378 s 4; 2017 c 95 art 3 s 25')
+    loc = {'citation_key': 'mn:624.714', 'kind': 'history', 'url': f'file://{page}', 'start_words': CPF_ME_START, 'end_words': CPF_ME_END,
+           'quote': '2017 c 95 art 3 s 25', 'cutoff': '2020-10-21'}
+    raw = f'{t}/raw/state-mn'
+    with test_env(STAGE5_TEST_EFFECTIVE='https://www.revisor.mn.gov/statutes/2020/cite/624.714'):
+        v = pf.prove_history(loc, '2020-09-01', raw, None)   # the site's own cut-off, a bill before it: proven
+        assert v['covers_until'] == '2020-10-21', v
+        guess = {**loc, 'cutoff': '2020-12-31'}; assert guess['cutoff'] > pf.EDITION_SITES['mn']['cutoff'](2020), 'tamper applied: a cut-off later than the site\'s'
+        cpf_refused(pf.prove_history, guess, '2020-12-20', raw, None, word='EDITION_SITES')
+        cpf_refused(pf.prove_history, loc, '2020-12-20', raw, None, word='before the bill')
+    me = me_page(f'{t}/me.html')
+    mel = {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{me}', 'start_words': CPF_ME_START, 'end_words': CPF_ME_END,
+           'quote': CPF_HIST, 'cutoff': '2026-01-01'}
+    assert 'me' not in pf.EDITION_SITES, 'fixture: Maine has no verified edition cut-offs'
+    with test_env(STAGE5_TEST_EFFECTIVE=CPF_ME_URL):
+        cpf_refused(pf.prove_history, mel, '2017-03-01', f'{t}/raw/state-me', None, word='only for a state with verified edition')
+
+
+@check
+def cited_proof_edition_compares_the_whole_section(t):
+    """Fix round 1 (Task 5), I2: the bracket compares editions N and N+1 over the WHOLE section, not the 12,000 characters
+    shown. Tamper: two editions identical in their first 12,000 characters and different after refuse ("differ"); the
+    wording shown stays cut at 12,000."""
+    pf = cited_proof_module(); os.makedirs(t)
+    n, n1 = ed_page(t, 2019, pad=14000), ed_page(t, 2020, pad=14100)
+    cp = cited_page_module()
+    a, b = (cp.page_text(x)[0] for x in (n, n1))
+    ca, cb = (cp.extract(x, '790.33', CP_START, CP_END, 12000) for x in (a, b))
+    fa, fb = (cp.extract(x, '790.33', CP_START, CP_END, 10 ** 9) for x in (a, b))
+    assert ca == cb and fa != fb and len(fa) > 12000, 'tamper applied: same first 12,000 characters, different after'
+    loc = {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{n1}'}
+    cpf_refused(pf.prove_edition, loc, '2019-08-16', f'{t}/raw/state-fl', None, word='differ')
+    v = pf.prove_edition({**loc, 'url2': f'file://{ed_page(f"{t}/same", 2020, pad=14000)}'}, '2019-08-16', f'{t}/raw2/state-fl', None)
+    assert v['text'].endswith('[cut at 12000 characters]') and v['covers_until'] == FL20, v['text'][-60:]
 
 
 @check

@@ -6,11 +6,11 @@ A located record (one per citation, written by `locate` or a collector; controll
    edition: url2 (edition N+1, may be absent), cutoff, cutoff2   history: quote, cutoff (only for an older edition)
    act: act_date}                                                 or {citation_key, none: "<what was tried>"}
 
-  prove_edition(loc, bill_date, pages, ds_root)  `cutoff < bill_date < cutoff2` and N's wording == N+1's under norm;
+  prove_edition(loc, bill_date, pages, ds_root)  `cutoff < bill_date < cutoff2` and N's whole wording == N+1's under norm;
                                                  else the no-session rule: sessions_active(...) == []
   prove_history(loc, bill_date, pages, ds_root)  the page shows the section as of a date at or after bill_date, quote is
                                                  on it, every year in quote < the bill's year, every full date < bill_date
-  prove_act(loc, bill_date, pages, ds_root)      act_date < bill_date (the act's own text, cut at 60,000)
+  prove_act(loc, bill_date, pages, ds_root)      act_date < bill_date and on the page (the act's own text, cut at 60,000)
   covers(version, bill_date)                     the reuse rule (Review Focus 5, controller ruling R9)
   sessions_active(state, start, end, ds_root)    sessions with a bill action strictly inside (start, end), or None when
                                                  the LegiScan datasets on disk do not cover the window (ruling R8)
@@ -26,6 +26,7 @@ sys.path.insert(0, HERE)
 from _cited_page import ProofError, extract, fetch, norm, page_text   # noqa: E402
 
 SECTION_CAP, ACT_CAP = 12_000, 60_000
+UNCAPPED = 10 ** 9   # extract() with no display cut: the bracket compares whole sections
 FETCHED_BY = 'cited_law.py prove'
 DEAD_END_DAYS = 183           # a dead end older than one season counts as absent
 OPEN_STATES = re.compile(r'^9000\d\d$')   # <XX>-9000xx folders are our Open States conversions, not LegiScan (ruling R8)
@@ -110,16 +111,19 @@ def url_years(url):
 #     regular legislative session, typically published in July/August", and the Preface
 #     (/PublishedContent/Laws/Statutes/Links/Preface_to_the_Florida_Statutes__2025_.pdf) says the standing provisions
 #     "are combined with the laws of a general and permanent nature enacted during the current legislative session.
-#     The final product is the Florida Statutes." So an edition counts from its year's LAST law, which is not June 30:
-#     ch. 2020-183 (HB 7015, "Approved by Governor 9/21/2020" on /Session/Bill/2020/7015) is in the history of s. 119.071
-#     in the 2020 edition (/Laws/Statutes/2020/119.071). The dates below are the latest "Chapter No." action of the
-#     year's sessions held before July 31 (LegiScan datasets on disk), each at or after the governor's approval:
-#     /Session/Bill/2019/385 "Approved by Governor 7/8/2019"; 2020/7015 9/21/2020; 2021/1944 "Last Action: 7/6/2021 -
-#     Chapter No. 2021-191"; 2023/16 7/10/2023; 2024/1577 7/2/2024; 2025/1195 "Approved by Governor 7/23/2025"; 2026/14
-#     7/1/2026. Where the year's last law came before June 30 (2018: 2018-04-09; 2022: 2022-06-29) June 30 is kept: no
-#     session met in between. Years before 2018 are not verified.
-FL_CUTOFF = {2018: '2018-06-30', 2019: '2019-07-08', 2020: '2020-09-21', 2021: '2021-07-08', 2022: '2022-06-30',
-             2023: '2023-07-10', 2024: '2024-07-02', 2025: '2025-07-23', 2026: '2026-07-01'}
+#     The final product is the Florida Statutes." So an edition counts from its year's LAST law, which is not June 30.
+#     The event that counts is the governor's approval ("Approved by Governor", or "Became Law without Signature"): the
+#     day the law is enacted. The chapter number is assigned days later and is not the event. On a bill page
+#     (/Session/Bill/<year>/<number>) the history is a table, and the date is the cell BEFORE the action: HB 385 (2019)
+#     reads "7/3/2019 • Approved by Governor" then "7/8/2019 • Chapter No. 2019-169"; HB 7015 (2020) "9/18/2020 •
+#     Approved by Governor" then "9/21/2020 • Chapter No. 2020-183"; SB 892 (2025) "7/2/2025 • Approved by Governor".
+#     Ch. 2020-183 is in the history of s. 119.071 in the 2020 edition (/Laws/Statutes/2020/119.071), so the edition
+#     holds laws approved in September. Each date below is the latest approval among the laws of the sessions held in
+#     that year before July 31 (2020: its regular session, presented late), read from the LegiScan datasets on disk,
+#     whose approval dates match the bill pages on every bill compared (2019 HB 385, 2020 HB 7015, 2025 SB 892; fix
+#     round 1). Years before 2018 and after 2026 are not verified: no pattern, and prove refuses those editions.
+FL_CUTOFF = {2018: '2018-04-06', 2019: '2019-07-03', 2020: '2020-09-18', 2021: '2021-06-29', 2022: '2022-06-10',
+             2023: '2023-06-30', 2024: '2024-06-28', 2025: '2025-07-02', 2026: '2026-06-30'}
 # mn  Each edition's Preface (https://www.revisor.mn.gov/statutes/<year>/document/misc/Preface/, a PDF) names the
 #     sessions it holds. 2017 and 2019: "enacted at the <year> Regular Session and the <year> First Special Session"; 2021: "the 2020
 #     Seventh Special Session ... the 2021 Regular Session and the 2021 First Special Session"; 2023: "the 2023 Regular
@@ -360,12 +364,16 @@ def prove_edition(loc, bill_date, pages, ds_root):
         if loc['url2'].strip() == loc['url'].strip(): raise ProofError('url2 is the same URL as url: one page cannot bracket a date')
         if loc.get('cutoff2'): _edition_year(loc['url2'], _day(loc['cutoff2'], 'cutoff2'), 'edition N+1', state)
         y1, y2 = edition_year(state, loc['url']), edition_year(state, loc['url2'])
-        if not int(y2 or 0) > int(y1 or 0):
-            raise ProofError(f'edition N+1\'s year {y2 or "none"} is not after edition N\'s {y1 or "none"}')
+        if y1 is None or y2 is None:
+            raise ProofError(f'the edition year of {"edition N" if y1 is None else "edition N+1"} cannot be read from its URL: '
+                             f'{loc["url"] if y1 is None else loc["url2"]}')
+        if not int(y2) > int(y1):
+            raise ProofError(f'edition N+1\'s year {y2} is not after edition N\'s {y1}')
     _site_cutoff(state, loc['url'], cutoff, 'edition N')
     if loc.get('url2') and loc.get('cutoff2'): _site_cutoff(state, loc['url2'], loc['cutoff2'], 'edition N+1')
     text, saved = _save(loc, pages, loc['url'], cutoff)
     words = extract(text, num, loc['start_words'], loc['end_words'], SECTION_CAP)
+    whole = extract(text, num, loc['start_words'], loc['end_words'], UNCAPPED)   # fix round 1 (Task 5), I2: compare it all
     proof = {'kind': 'edition', 'from': cutoff, 'url': loc['url']}
     why = []
     if not loc.get('url2') or not loc.get('cutoff2'): why.append('no edition N+1 located')
@@ -377,10 +385,10 @@ def prove_edition(loc, bill_date, pages, ds_root):
             except ProofError as e: text2, saved2 = None, None; why.append(f'edition N+1 did not load ({e})')
             if saved2 and saved2['sha256'] == saved['sha256']:
                 raise ProofError('editions N and N+1 are the same saved page (same sha256): one page cannot bracket a date')
-            try: words2 = extract(text2, num, loc['start_words'], loc['end_words'], SECTION_CAP) if text2 is not None else None
+            try: words2 = extract(text2, num, loc['start_words'], loc['end_words'], UNCAPPED) if text2 is not None else None
             except ProofError as e: words2 = None; why.append(f'edition N+1 does not hold the section ({e})')   # a gone section: the index, HTTP 200
             if words2 is not None:
-                if norm(words2) == norm(words):
+                if norm(words2) == norm(whole):   # the whole section: a change past the 12,000-character display cut counts
                     return _version(loc, bill_date, {**proof, 'detail': f'editions with cut-offs {cutoff} and {cutoff2}, same wording', 'url2': loc['url2']},
                                     words, saved, covers_until=cutoff2)
                 why.append(f'the wording of edition N ({cutoff}) and N+1 ({cutoff2}) differ')
@@ -405,13 +413,23 @@ def _quote_ok(quote, bill_date):
 
 def prove_history(loc, bill_date, pages, ds_root=None):
     """The section's own history, on a page showing it as of a date at or after bill_date: the state's current-law page
-    (CURRENT_PAGE, as of today), or an older edition (`cutoff`) whose cut-off is at or after bill_date. The history
+    (CURRENT_PAGE, as of today), or an older edition (`cutoff`) of an EDITION_SITES state, whose cut-off must be the
+    site's own for that edition and at or after bill_date (another state's `cutoff` is refused). The history
     block is taken from the page by the script (history_block); `quote` must lie inside it, and the year and date rule
     runs over the WHOLE block, which is stored as proof.quote so reuse runs on it too (fix round 1, C1).
     covers_until is the as-of date: an older page's history is silent about later changes."""
     _need(loc, 'citation_key', 'url', 'start_words', 'end_words', 'quote')
     bill_date, state = _day(bill_date, 'bill_date'), loc['citation_key'].split(':')[0]
-    if loc.get('cutoff'): as_of = _day(loc['cutoff'], 'cutoff')
+    if loc.get('cutoff'):
+        # fix round 1 (Task 5), I1: an older edition's cut-off is never taken from the record. Only an EDITION_SITES
+        # state has verified cut-offs, and the record's must be the site's own for the edition year in the URL; any
+        # other state proves history only on its current-law page (CURRENT_PAGE).
+        if state not in EDITION_SITES:
+            raise ProofError(f'a history record with a cut-off (an older edition) is accepted only for a state with verified edition '
+                             f'cut-offs (EDITION_SITES: {", ".join(sorted(EDITION_SITES))}); {state} needs its current-law page')
+        as_of = _day(loc['cutoff'], 'cutoff')
+        _edition_year(loc['url'], as_of, 'the history page', state)
+        _site_cutoff(state, loc['url'], as_of, 'the history page')
     else:
         eff = effective_url(loc['url'])
         if state not in CURRENT_PAGE or not CURRENT_PAGE[state].match(eff):
@@ -430,7 +448,7 @@ def prove_history(loc, bill_date, pages, ds_root=None):
 
 
 def prove_act(loc, bill_date, pages, ds_root=None):
-    """The cited act itself, dated (ratified) before bill_date. Cut at 60,000 characters."""
+    """The cited act itself, dated (ratified) before bill_date, its act_date written on its page. Cut at 60,000 characters."""
     _need(loc, 'citation_key', 'url', 'start_words', 'end_words', 'act_date')
     bill_date, act_date = _day(bill_date, 'bill_date'), _day(loc['act_date'], 'act_date')
     m = re.search(r':act-\d+-(\d{4})$', loc['citation_key'])
@@ -439,6 +457,8 @@ def prove_act(loc, bill_date, pages, ds_root=None):
     if not act_date < bill_date: raise ProofError(f'the act is dated {act_date}, not before the bill ({bill_date})')
     text, saved = _save(loc, pages, loc['url'], act_date)
     words = extract(text, section_number(loc['citation_key']), loc['start_words'], loc['end_words'], ACT_CAP)
+    if act_date not in full_dates(text):   # fix round 1 (Task 5): the date is the page's, never only the record's
+        raise ProofError(f'act_date {act_date} is not written on the act\'s page (as YYYY-MM-DD, M/D/YYYY, "Month D, YYYY" or "Dth day of Month, YYYY")')
     return _version(loc, bill_date, {'kind': 'act', 'from': act_date, 'detail': f'the act itself, dated {act_date}', 'url': loc['url']}, words, saved)
 
 

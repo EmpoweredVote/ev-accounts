@@ -78,10 +78,13 @@ locate     For each need of --needs (one per bill and citation_key) with a bill_
                 no official hosts listed gets no job (`NO HOSTS`): prove writes its dead end.
            (a) and (b) write <run>/located/<key>@<bill_date>.json (the flat record prove reads) and print `LOCATED`; a
            failed (a) or (b) prints `NO STORE ACT|PATTERN FAILED <key>@<date>: <why>` and falls to (c).
-           The runaway guard: --tries-file (default <run>/tries.json) counts the collector jobs written for each key
-           across re-runs. A key that already has GUARD_TRIES (2) and still needs a job is a fault: `GUARD <key>` on
-           stderr, exit 3, and nothing is written (no record, prompt, job or count). Prints the wave.py command to run
-           next. Exit 0; 2 on a broken needs file; 3 on the guard.
+           The runaway guard counts collector RUNS per key in --tries-file (default <run>/tries.json): a run is
+           counted when wave.py's result for the key's job, <run>/collect/wave/collect-<key>.result.json, is on file
+           (printed `RAN`); the result is then moved aside (.result.run<n>.json) so the next wave runs the job again. A
+           job still pending is written again with no new count. A key with GUARD_TRIES (2) runs counted that still
+           needs a job is a fault: no job for it, `GUARD <key>` on stderr, exit 3 at the end; every other key's records
+           and jobs are still written. Runbook: run the wave (the printed NEXT command) and `prove` between two runs
+           of locate. Exit 0; 2 on a broken needs file; 3 on the guard.
 
 prove      For each need of --needs (one per bill and citation_key; a repeated pair is proven once), in order:
              1. the store (--store, default this checkout's source store): a version of law/<scope-dir>/<key>.json that
@@ -631,12 +634,22 @@ def locate_cmd():
         if why: print(f'{how} {key}@{d}: {one_line(why)}')
         if not ALLOWED_HOSTS.get(state): print(f'NO HOSTS {key}: no official hosts are listed for {state} (_cited_page.ALLOWED_HOSTS): prove writes its dead end'); continue
         j = jobs.setdefault(key, {'scope': scope, 'citation': r['citation'].strip(), 'dates': set()}); j['dates'].add(d)
+    # The guard counts collector RUNS (spec "Where it runs", Spend; fix round 1, I3): a run is counted when wave.py's
+    # result for the key's job (<run>/collect/wave/collect-<key>.result.json) is on file, and the result is then moved
+    # aside (.result.run<n>.json, with its .err) so the next wave runs the job again. A job still pending (no result)
+    # is written again without a new count.
+    wave_dir = os.path.join(collect, 'wave')
+    counted = False
+    for key in sorted(jobs):
+        res = os.path.join(wave_dir, f"collect-{key.replace(':', '-')}.result.json")
+        if os.path.exists(res):
+            tries[key] = tries.get(key, 0) + 1; counted = True
+            stem, n = res[:-len('.result.json')], tries[key]
+            os.replace(res, f'{stem}.result.run{n}.json')
+            if os.path.exists(f'{stem}.err'): os.replace(f'{stem}.err', f'{stem}.err.run{n}')
+            print(f'RAN {key}: collector run {tries[key]} of {GUARD_TRIES} counted, and it left no located record')
     over = sorted(k for k in jobs if tries.get(k, 0) >= GUARD_TRIES)
-    if over:
-        for k in over:
-            print(f'GUARD {k}: {tries[k]} collector jobs were already written for it ({tries_f}) and it still has no located record, '
-                  f'proof or dead end. A fault, not a search to repeat: nothing written, nothing spent.', file=sys.stderr)
-        sys.exit(3)
+    for k in over: del jobs[k]
     os.makedirs(located, exist_ok=True); os.makedirs(collect, exist_ok=True)
     for name, rec in records.items(): _cited_proof._write(os.path.join(located, name), rec)
     T = sp.template(sp.worktree(), COLLECT_TEMPLATE) if jobs else ''
@@ -648,16 +661,19 @@ def locate_cmd():
                                             'BILL_DATE': min(j['dates']), 'HOSTS': ', '.join(ALLOWED_HOSTS[state]),
                                             'OUT': os.path.join(located, f'{base}.json')}, COLLECT_TEMPLATE))
         lines.append('\t'.join([f'collect-{base}', prompt, COLLECT_MODEL, COLLECT_TOOLS]))
-        tries[key] = tries.get(key, 0) + 1
-        print(f'COLLECT {key}: {prompt} (try {tries[key]} of {GUARD_TRIES})')
+        tries.setdefault(key, 0)
+        print(f'COLLECT {key}: {prompt} (run {tries[key] + 1} of {GUARD_TRIES} when the wave runs it)')
     jobs_f = os.path.join(collect, 'jobs.tsv')
     open(jobs_f, 'w').write('\n'.join(lines) + '\n')
+    if jobs or counted: _cited_proof._write(tries_f, tries)
     if jobs:
-        _cited_proof._write(tries_f, tries)
-        n = max(tries[k] for k in jobs)
-        print(f'NEXT python3 -I scripts/stage5/wave.py {jobs_f} --out {collect}/wave-{n} --add-dir {located}   '
-              f'(a new --out each try: wave.py skips a job whose result is on file)')
-    print(f'cited_law locate: {len(seen)} needs, {len(records)} located records, {len(jobs)} collector jobs -> {R}', file=sys.stderr)
+        print(f'NEXT python3 -I scripts/stage5/wave.py {jobs_f} --out {wave_dir} --add-dir {located}, then cited_law.py prove, '
+              f'before locate runs again')
+    print(f'cited_law locate: {len(seen)} needs, {len(records)} located records, {len(jobs)} collector jobs, {len(over)} guarded -> {R}', file=sys.stderr)
+    for k in over:
+        print(f'GUARD {k}: {tries[k]} collector runs were counted for it ({tries_f}) and it still has no located record, proof or dead '
+              f'end. A fault, not a search to repeat: no job written for it, nothing spent on it.', file=sys.stderr)
+    if over: sys.exit(3)
 
 
 if __name__ == '__main__':
