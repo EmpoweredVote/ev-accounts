@@ -26,12 +26,14 @@ before any task.
   does; arguments through `_args.opt`.
 - Only wording found word for word on a saved page from an allowed official host is ever shown. No Internet Archive
   copies, and no LexisNexis, Justia or Casetext pages.
-- Proof kinds are exactly: `edition`, `history`, `act`, `acts`. `edition` and `acts` need a **bracket**: two
-  documents either side of `bill_date` with identical normalised wording. An older edition alone is not proof. A
+- Proof kinds are exactly: `edition`, `history`, `act` (`acts` was dropped, see the spec's "Limits and what we
+  tried"). `edition` needs a **bracket**: two editions either side of `bill_date` with identical normalised wording,
+  or edition N alone under the **no-session rule** (no bill of any session of that state has an action dated between
+  N's cut-off and `bill_date`, per the LegiScan datasets on disk; no dataset for the window = not proof). A
   history year equal to the bill's year is not proof.
 - `bill_date` comes from a structured field only, never from provenance prose. With no date, the citation cannot be
   proven.
-- Caps: wording 12,000 characters per section; the `{{CITED}}` block 30,000 characters in all. Both say so when
+- Caps: wording 12,000 characters per section, 60,000 for a whole act (`act` kind); the `{{CITED}}` block 30,000 characters in all. Both say so when
   they cut.
 - Runaway guard: at most 2 collector runs per citation per `locate` run, counted from the `needs` list. No money
   cap, and no yes is needed (Chris, 2026-12-15).
@@ -45,8 +47,8 @@ before any task.
 
 1. **A page that loads but is not the section** (a WAF page, a search page, a "section not found" page answers 200).
    Expected: refused, because the cited number is not in the heading before `start_words`. Pinned in Task 3.
-2. **Wording whose marks were dropped.** An act B read without its strike and underline marks looks equal to act A
-   and "proves" a bracket that never held. Expected: `acts` refuses when act B's page has no change marks. Pinned in
+2. **A passed repeal bill.** Edition N+1 lacks the section (the bill removed it; flsenate.gov then serves the
+   edition's index with HTTP 200). Expected: the bracket fails cleanly, and the no-session rule decides. Pinned in
    Task 4.
 3. **The same section cited in two forms** ("s. 790.33, F.S." and "Section 790.33, Florida Statutes"). Expected:
    one `citation_key`, one lookup. Pinned in Task 2.
@@ -72,7 +74,7 @@ before any task.
 LawVersionSchema = z.object({
   as_of: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),          // the bill_date this version was proven for (earliest)
   covers_until: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(), // bracket's closing date; absent = history/act
-  proof: z.object({ kind: z.enum(['edition', 'history', 'act', 'acts']), detail: z.string().min(1),
+  proof: z.object({ kind: z.enum(['edition', 'history', 'act']), detail: z.string().min(1),
                     url: z.string().url(), quote: z.string().optional(), url2: z.string().url().optional() }),
   text: z.string().min(1).max(12_100),
   url: z.string().url(),
@@ -154,7 +156,7 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   - `fetch(url: str, dest_dir: str, name: str) -> tuple[str, str]` returns `(path, sha256)`. It uses `curl` with the full browser header set from `CC_0424`, saves the bytes, and refuses a body under 2,000 bytes or one that matches the WAF/blocked phrases list (`Access Denied`, `Request Rejected`, `captcha`, `Just a moment`). It never judges by status alone.
   - `page_text(path: str) -> tuple[str, bool]` returns `(normalised text, has_marks)`. HTML goes through `bill_readers.html_marked` and PDF through `pdftotext -enc UTF-8 -layout`. `has_marks` is True when `[-` or `{+` appear.
   - `norm(s: str) -> str` is the one normaliser used for both anchors and page: Unicode NFKC, curly quotes and dashes to ASCII, whitespace runs to one space.
-  - `extract(text: str, number: str, start_words: str, end_words: str) -> str`. It raises `ProofError(reason)` unless `norm(start_words)` and `norm(end_words)` each occur exactly once in `norm(text)`, start before end, and the cited `number` (for example `790.33`, `2003-A`) occurs in the 300 characters before the start. It returns the page's own text from start through end, cut at 12,000 characters with a cut note.
+  - `extract(text: str, number: str, start_words: str, end_words: str, cap: int = 12_000) -> str`. It raises `ProofError(reason)` unless `norm(start_words)` and `norm(end_words)` each occur exactly once in `norm(text)`, start before end, and the cited `number` (for example `790.33`, `2003-A`) occurs in the 300 characters before the start. It returns the page's own text from start through end, cut at `cap` characters with a cut note (`prove` passes 60,000 for the `act` kind).
   - `class ProofError(Exception)`
 
 - [ ] **Step 1: Write the failing checks** (local HTML fixtures, no network; `fetch` is checked with a `file://` URL, which `fetch` allows only when `STAGE5_TEST=1`):
@@ -182,32 +184,30 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   - Located record, one JSON per citation in `<run>/located/<citation_key>.json`, written by `locate` (Task 5) or by a collector:
 
     ```
-    {citation_key, kind: "edition"|"history"|"act"|"acts",
+    {citation_key, kind: "edition"|"history"|"act",
      url, start_words, end_words,
-     # edition: url2 (edition N+1), cutoff, cutoff2   (cutoff dates from the site constant)
+     # edition: url2 (edition N+1, may be absent), cutoff, cutoff2   (cutoff dates from the site constant)
      # history: quote (the history line as on the page)
-     # act:     act_date
-     # acts:    url2 (act B), act_date, act2_date, start_words2, end_words2}
+     # act:     act_date}
     ```
 
-  - `prove_edition(loc, bill_date, pages) -> dict`, `prove_history(...)`, `prove_act(...)` and `prove_acts(...)` each return a `LawVersion` dict or raise `ProofError`. The rules are exactly the spec's step 3, item 4:
-    - `edition`: `cutoff < bill_date < cutoff2`, and the wording of N equals the wording of N+1 under `norm`.
-    - `history`: `quote` is on the page; every 4-digit year in it is less than the bill's year, and every full date in it is before `bill_date`.
+  - `prove_edition(loc, bill_date, pages, ds_root) -> dict`, `prove_history(...)` and `prove_act(...)` each return a `LawVersion` dict or raise `ProofError`. The rules are exactly the spec's step 3, item 4:
+    - `edition`: `cutoff < bill_date < cutoff2`, and the wording of N equals the wording of N+1 under `norm`. Otherwise, the no-session rule: `sessions_active(state, cutoff, bill_date, ds_root) -> list[str]` is empty. That function returns the session ids with any bill action dated strictly inside the window, and None when no dataset covers the window (None means not proof). The version's `proof.detail` says which rule held.
+    - `history`: the page shows the section as of a date at or after `bill_date` (the current page, or an edition whose cut-off is after it; an older edition's history says nothing about changes after its cut-off), `quote` is on the page, and every 4-digit year in it is less than the bill's year, and every full date in it is before `bill_date`.
     - `act`: `act_date < bill_date`.
-    - `acts`: `act_date < bill_date < act2_date`. Act B's page has marks (`has_marks` True, else `ProofError('act B shows no change marks')`, Review Focus 2). Act B's before-wording (struck kept, added dropped, marks removed) equals act A's wording under `norm`. If the official history line is given (`quote`), it names no act between the two dates.
-  - `covers(version: dict, bill_date: str) -> bool` is the reuse rule (Review Focus 5). For `edition` and `acts`, `cutoff < bill_date < covers_until`. For `history`, the stored `proof.quote` has no year ≥ the bill's year. For `act`, `as_of`'s act date is before `bill_date`.
+  - `covers(version: dict, bill_date: str) -> bool` is the reuse rule (Review Focus 5). For `edition`, `cutoff < bill_date < covers_until` (a no-session version has `covers_until` = the `bill_date` it was proven for, and is re-proven for any other bill). For `history`, the stored `proof.quote` has no year ≥ the bill's year. For `act`, `as_of`'s act date is before `bill_date`.
   - CLI: `prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>]`. For each need it first checks the store: a version that `covers` the bill is reused and the bill is added to `cited_by`. Otherwise it proves from the located record. Pages are saved to `<root>/cited-law/raw/<scope-dir>/`. On success it writes or merges `law/<scope-dir>/<key>.json`. On `ProofError`, or with no located record after the collector's tries, it appends one dead end: `{at, scope, topic_key, query_or_url: "cited-law <key> for <bill> (<bill_date>): <reason>", result: "nothing", by: "cited_law.py prove"}`. It prints one line per need (`PROVEN`, `REUSED`, `DEAD END <reason>`). Exit 0, or 2 on a broken input.
 - [ ] **Step 1: Write the failing checks.** Each pairs a passing fixture with one tamper, and asserts the tamper is present before asserting the refusal:
   - `cited_proof_edition_bracket`: N (cutoff 2019-06-30) and N+1 (cutoff 2020-06-30) have the same text, and the bill is dated 2019-08-16, so it is PROVEN. Tamper A: N+1's text differs → refused. Tamper B: the bill is dated 2020-08-01, after cutoff2 → refused.
-  - `cited_proof_history`: `PL 2015, c. 327, §4 (NEW).` with a bill in 2017 is PROVEN. Tamper: the bill is in 2015 → refused (same year). Tamper: the quote is not on the page → refused.
+  - `cited_proof_history`: `PL 2015, c. 327, §4 (NEW).` on the current page with a bill in 2017 is PROVEN. Tamper: the same line on an edition whose cut-off is before the bill → refused. Tamper: the bill is in 2015 → refused (same year). Tamper: the quote is not on the page → refused.
   - `cited_proof_act`: act date 2024-03-07 with a bill on 2024-12-11 is PROVEN. Tamper: the bill is dated 2024-03-01 → refused.
-  - `cited_proof_acts_bracket`: act A's wording, and act B's page with `<s>` and `<u>` marks whose before-wording equals A's, are PROVEN. Tamper A: B's struck words differ from A's → refused. Tamper B: B saved as plain text without marks → refused with `no change marks`.
+  - `cited_proof_no_session_rule`: edition N+1 lacks the section (a fixture of the flsenate index page, HTTP 200), and a fixture dataset whose bill actions all fall outside the window gives PROVEN with detail `no session`. Tamper A: one bill action dated inside the window → refused, naming the session. Tamper B: no dataset for the state → refused.
   - `cited_proof_reuse_covers`: a stored edition version with `covers_until` 2020-06-30 is REUSED for a bill dated 2020-01-10, and is a new proof for a bill dated 2021-01-10.
   - `cited_proof_dead_end_written_once`: a failing proof appends one dead end, and a second run inside 183 days appends none (`source-store validate` stays clean, with no duplicates).
   - `cited_proof_store_validates`: after a PROVEN run, `npx tsx scripts/source-store.ts validate --root <tmp store>` exits 0. This check is skipped with a printed SKIP when `node_modules` is absent.
 - [ ] **Step 2:** `CHECK_TOOLS_ONLY=cited_proof python3 -I scripts/stage5/check_tools.py`. Expected: fail.
 - [ ] **Step 3:** Implement `_cited_proof.py` and `prove`.
-- [ ] **Step 4:** Run again. Expected: pass. **Positive control:** in a tools copy, drop the `has_marks` test, and watch `cited_proof_acts_bracket` tamper B pass wrongly (the check fails).
+- [ ] **Step 4:** Run again. Expected: pass. **Positive control:** in a tools copy, make `sessions_active` return `[]` always, and watch `cited_proof_no_session_rule` tamper A fail.
 - [ ] **Step 5:** Commit.
 
 ### Task 5: `cited_law.py locate`, the store, fixed patterns, collectors and the guard
@@ -229,7 +229,7 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
     Each cutoff is a constant checked against the site's own statement of what an edition includes. Each check's evidence (URL and quoted words) goes in the code comment.
   - `locate --needs <needs.tsv> --out <run dir> [--store <dir>] [--tries-file <run>/tries.json]` resolves each citation key that has no covering store version and no dead end younger than 183 days:
     - (a) `act-repeal`: an instrument in the store whose enrolled saved copy is that act gives a located record of kind `act`, with no agent.
-    - (b) an `EDITION_SITES` state gives two edition URLs (N = latest cutoff before `bill_date`, N+1), a located record of kind `edition`, and its anchors from the edition-N page heading. The anchors are found by the script, by the section-number heading pattern of that site.
+    - (b) an `EDITION_SITES` state gives two edition URLs (N = latest cutoff before `bill_date`, N+1; N+1 is left out when that edition is not published yet or no longer holds the section, and `prove` then tries the no-session rule), a located record of kind `edition`, and its anchors from the edition-N page heading. The anchors are found by the script, by the section-number heading pattern of that site.
     - (c) anything else gives one collector prompt `<run>/collect/<key>.md` and one row in `<run>/collect/jobs.tsv` (`collect-<key>\t<file>\tsonnet\tWebSearch,WebFetch,Write`).
   - The guard: `tries.json` counts the jobs written for each key across re-runs of `locate`. A key at 2 is not written again: it becomes `GUARD <key>` on stderr and exit 3, with nothing spent.
   - Collector prompt slots: `{{CITATION}} {{STATE}} {{BILL_DATE}} {{HOSTS}} {{OUT}}`. It tells the agent to find official pages only, on the listed hosts, and to write only the located-record JSON. It describes each proof kind in one plain paragraph and gives the Ohio and Maine examples from the spec. It says the agent's own words are never shown, so it must copy `start_words`, `end_words` and `quote` exactly from the page. When nothing is found it writes `{"citation_key": ..., "none": "<what was tried>"}`.

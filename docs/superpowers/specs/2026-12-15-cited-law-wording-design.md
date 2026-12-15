@@ -143,8 +143,16 @@ The script, not the agent, does all of this, and refuses on any failure:
      both after normalisation: nothing changed across the bill's date. The wording shown is edition N's. When N+1 is
      not out yet, or the two differ, `edition` is not proof; the `history` kind may still prove it, otherwise a
      dead end. An older edition alone proves only that the words were law once, which option B does not accept.
+     **No-session rule** (Chris, 2026-12-15, for repeal bills that passed and so remove their own section from
+     edition N+1): edition N alone is proof when no session of the legislature, regular or special, did any
+     business between N's cut-off and `bill_date`. Measured from the LegiScan datasets on disk, conservatively: a
+     session counts as having met in the window when any bill of that session has any action dated inside it
+     (pre-filing counts too, so the rule refuses more often than strictly needed, never less). A state with no
+     dataset on disk for the window: not proof.
    - `history`: the section's own history line on the saved page (Maine "SECTION HISTORY", Ohio "Effective: …",
-     Utah's effective date, Kentucky's "History:"). `proof.quote` must be on the page; every date or year in it must
+     Utah's effective date, Kentucky's "History:"), on a page showing the section as of a date at or after
+     `bill_date` (the current page; an older edition's history is silent about later changes). `proof.quote` must be
+     on the page; every date or year in it must
      be before `bill_date`. A year equal to the bill's year is not proof (the change could fall after the bill).
      Maine §2003-A, history "PL 2015, c. 327 (NEW)" and nothing later, proves today's page for LD 598 (2017) and
      LD 1049 (2025). Ohio §9.68, "Effective: April 9, 2025", proves nothing for a 2019–2023 bill.
@@ -258,7 +266,7 @@ spent. A normal run can never reach it, since every citation gets its two tries.
 ## Calls made in the design (Chris to check)
 
 - `edition` needs a bracket: two editions either side of the bill with identical wording. An older edition alone
-  is not proof, except under the no-session rule (pending Chris).
+  is not proof, except under the no-session rule (Chris, 2026-12-15).
 - Every cited section of a held bill is looked up, also a repeal next to new words.
 - Only official hosts (closed list per state); Internet Archive copies are not used.
 - Deleting stated words is out of scope (the bill shows them).
@@ -299,7 +307,8 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
   edition bracket cannot close for any passed repeal.
 - The `flsenate.gov` page of a section that is gone loads with HTTP 200 and the edition's index, not an error:
   judge it by content (Review Focus 1 of the plan).
-- Proposed fix: the no-session rule (above), pending Chris.
+- Fix: the no-session rule (step 3), Chris 2026-12-15. The two 2025 bills may still fail it if the January
+  2025 special session falls in their window; that is the correct answer under option B.
 
 ### Utah: older versions are not plain pages
 - `le.utah.gov/xcode/...` loads its sections and their dated versions through scripts; plain fetches return the
