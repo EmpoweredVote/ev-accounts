@@ -149,19 +149,7 @@ The script, not the agent, does all of this, and refuses on any failure:
      Maine §2003-A, history "PL 2015, c. 327 (NEW)" and nothing later, proves today's page for LD 598 (2017) and
      LD 1049 (2025). Ohio §9.68, "Effective: April 9, 2025", proves nothing for a 2019–2023 bill.
    - `act`: the cited act itself (Act N of YYYY), ratified before `bill_date`.
-   - `acts` (Chris, 2026-12-15: in this build): the same bracket as `edition`, made of two session laws instead of
-     two editions. Act A is the last act that set the section's wording before `bill_date`, and prints the section
-     whole as enacted or amended. Act B is the first act that changed the section after `bill_date`, and prints the
-     section with its change marks; its "before" wording is the struck and unmarked words, with the added words left
-     out (the same `[-…-]` / `{+…+}` reading `html_marked` already does). When A's resulting wording and B's "before"
-     wording are identical, nothing changed between them, so it is the wording before the bill. A's wording is shown.
-     The section's history line, where the official site prints one, must not list another act between A and B. This
-     is how Ohio gets covered (R.C. 9.68: the act in force before 2019, and SB 58 of the 135th General Assembly,
-     effective 2025-04-09, printing the old wording struck). Tennessee publishes acts, not the code: a TCA section is
-     covered only when such a later act exists; a section never changed since the bill has no closing act, so it
-     stays a dead end (LexisNexis stays banned). Both acts are fetched, saved and hashed like any page; each gets
-     its own positive controls (an act B whose before-wording differs from A's; an act dated on the wrong side of the
-     bill; marks not read, so A and B look equal only because the marks were dropped).
+   - (`acts` was approved, then dropped after the coverage check, Chris 2026-12-15: see "Limits and what we tried".)
 5. **Store.** A proven version is written to the store (below) with the same helpers' merge rules; the page's text is
    committed, the raw page is not.
 
@@ -262,14 +250,66 @@ spent. A normal run can never reach it, since every citation gets its two tries.
 
 - Option B: show only wording proven to be from before the bill.
 - Approach 2: an agent locates, a script proves.
-- Ohio and Tennessee: add the `acts` proof kind in this build (step 3).
+- Ohio and Tennessee: first in this build through an `acts` proof kind; dropped after the coverage check showed it
+  cannot work for either (Chris, 2026-12-15). Their bills get "not found"; see "Limits and what we tried".
+- Whole acts (Act N of YYYY) are cut at 60,000 characters, not 12,000: Act 111 of 2024 is about 40,000.
 - Spend: built into the skill, no yes per run, no money cap; only the runaway guard above.
 
 ## Calls made in the design (Chris to check)
 
-- `edition` and `acts` both need a bracket: two documents either side of the bill with identical wording. An older
-  edition alone is not proof.
+- `edition` needs a bracket: two editions either side of the bill with identical wording. An older edition alone
+  is not proof, except under the no-session rule (pending Chris).
 - Every cited section of a held bill is looked up, also a repeal next to new words.
 - Only official hosts (closed list per state); Internet Archive copies are not used.
 - Deleting stated words is out of scope (the bill shows them).
 - A dead end is retried after one season.
+
+## Limits and what we tried
+
+Kept so this work can be picked up again, or the gaps closed another way. Each entry: what does not work, what was
+tried, the evidence, and ideas not yet tried. Add to it whenever a run meets a new limit; per-citation failures are
+also in `dead-ends.jsonl` with their reason.
+
+**Coverage check, 2026-12-15** (by hand, on the citations behind the 14 gun-policy truth bills, before building):
+8 provable (FL-H-6095-2022, FL-S-1528-2022, FL-H-1615-2024; ME-LD-598-2017, ME-LD-1049-2025; SC-H-5561-2023,
+SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 not (FL ×2 2025, TN ×4).
+
+### Tennessee: no proven wording is possible today
+- The code (TCA) is published online only through LexisNexis, which is banned as a source (not state-hosted).
+- Tennessee acts amend by instruction ("is amended by deleting … and substituting …"); they never reprint the old
+  wording, so no pair of official acts can show the wording before a bill. This is why the `acts` proof was dropped.
+- Not tried: the official printed Tennessee Code volumes or supplements (if a state library scans them); the
+  Tennessee Code Commission's own publications; asking the Office of Legal Services; accepting LexisNexis's
+  wording for Tennessee only, by Chris's ruling.
+
+### Ohio: the old wording of an amended section is not readable from the official acts
+- codes.ohio.gov shows only the current version (R.C. 9.68: "Effective: April 9, 2025"), so it proves nothing
+  for an earlier bill.
+- Ohio acts reprint whole sections with marks, but: the enrolled HTML of SB 58 (135th GA,
+  `search-prod.lis.state.oh.us/api/v2/general_assembly_135/legislation/sb58/05_EN/html/`) marks 51 added
+  passages (underline) and **no** struck words; the PDF draws strike-through as graphics that `pdftotext` drops.
+  So the wording before SB 58 cannot be rebuilt from text alone.
+- Not tried: rendering the PDF pages to images and finding the strike lines (a page-image reader, which the
+  verification rules already name as an independent control); older Ohio Revised Code editions in state library
+  archives.
+
+### Florida: a repeal bill that passed removes its own section from the next edition
+- s. 870.044 is identical in the 2020–2024 editions (history ends "ch. 2006-100") and absent from the 2025 and
+  2026 editions: FL-H-6025-2025 passed (House 86–28, 2025-04-16; Senate 32–5, 2025-04-23) and repealed it. The
+  edition bracket cannot close for any passed repeal.
+- The `flsenate.gov` page of a section that is gone loads with HTTP 200 and the edition's index, not an error:
+  judge it by content (Review Focus 1 of the plan).
+- Proposed fix: the no-session rule (above), pending Chris.
+
+### Utah: older versions are not plain pages
+- `le.utah.gov/xcode/...` loads its sections and their dated versions through scripts; plain fetches return the
+  page shell. Not tried: the site's own version-history data source behind `code.js`, or a browser fetch.
+
+### Kentucky
+- KRS section pages carry a "History" line, which should make the `history` proof work; the page for KRS 237.115
+  was not found by hand in the check (the site's ids are not the section numbers). Left to the collector.
+
+### Things that are out of scope, not limits
+- Deleting stated words (the bill shows them); amendments that reprint the section (the whole-bill copy shows them).
+- Internet Archive copies of official pages were considered and not used (Chris, option B; and the Ohio §9.68 page
+  had no archived copy under its current address).
