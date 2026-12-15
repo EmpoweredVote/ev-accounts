@@ -22,6 +22,25 @@ export const AUTO_CONDITIONS: Record<AutoSet, readonly string[]> = {
   'source-batch': ['switch', 'verifier-dry-run', 'stance-gate', 'audit-chair-evidence', 'draft-season'],
 };
 const VERSION = 1;
+
+/**
+ * What every real log of a set rests on, relative to the batch: auto_yes.py REQUIRED, the same lists. `files` must be
+ * hashed (a sha256, not "absent"), `maybe` must be listed (a sha256 or "absent"), and each `globs` pattern must be in
+ * the log's globs map. A hand-written log that hashed one unrelated file passed before (final review 2026-12-15).
+ */
+export const AUTO_REQUIRED: Record<AutoSet, { files: readonly string[]; maybe: readonly string[]; globs: readonly string[] }> = {
+  'batch-write': { files: ['recipe-log.json', 'recipe.json', 'desk-check.json', 'season.json', 'pids-write.txt', 'gate-output-final.txt', 'research.csv', 'PREVIEW.md'], maybe: ['held.txt', 'moved.txt'], globs: [] },
+  'batch-approve': { files: ['season.json', 'research.csv', 'verify-apply.txt', 'stage5-write-apply.txt', 'pids-write.txt'], maybe: ['approve-skip.txt'], globs: ['readback-*.txt'] },
+  'summary-write': { files: ['PREVIEW.md', 'summaries.jsonl'], maybe: ['held.md'], globs: ['check-db-*.txt', 'claude-checks/*.json'] },
+  'source-batch': { files: ['season.json', 'stances.csv', 'gate-output-final.txt', 'verify-dry-run.txt', 'audit-output.txt'], maybe: [], globs: [] },
+};
+
+/**
+ * The automatic writer's editor row (CA_0739: the banned, unconfirmed service account stance-pipeline). Outside test
+ * mode --auto writes only under this id, whatever EV_AUTO_EDITOR_ID says, so a person's id copied into that variable
+ * is refused rather than recorded on rows no person approved.
+ */
+export const STANCE_PIPELINE_EDITOR_ID = '7af8915d-596f-4ab4-8e2a-e4b6d37ff857';
 const RULING = 'process.draft-writes-free';
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const RULINGS_DIR = join(REPO, '.claude', 'skills', 'season-topic-prep', 'rulings');
@@ -101,6 +120,14 @@ export function verifyAutoLog(logPath: string, wantSet: AutoSet, baseDir: string
       else if (sha256File(p) !== want) bad.push(`${rel} changed since the check`);
     }
   }
+  const req = AUTO_REQUIRED[wantSet];
+  if (req && files && typeof files === 'object' && !Array.isArray(files)) {
+    for (const rel of req.files) if (!/^[0-9a-f]{64}$/.test(String(files[rel] ?? ''))) bad.push(`the log does not hash ${rel}, which every ${wantSet} check reads`);
+    for (const rel of req.maybe) if (!(rel in files)) bad.push(`the log does not record ${rel} (present or absent), which every ${wantSet} check reads`);
+  }
+  for (const pat of req?.globs ?? []) {
+    if (!log.globs || typeof log.globs !== 'object' || Array.isArray(log.globs) || !(pat in log.globs)) bad.push(`the log does not list the files matching ${pat}`);
+  }
   const rul = log.rulings;
   if (!rul || typeof rul !== 'object' || !rul.switch) bad.push('the log does not record its ruling files');
   else if (!testMode()) {
@@ -130,7 +157,7 @@ export type AutoAllowed = { ok: true; set: AutoSet; sha256: string; recorded: st
 
 /**
  * The whole `--auto` refusal a tool can make before any database connection: the editor id must be the automatic
- * writer's own (env EV_AUTO_EDITOR_ID, the service editor row), never a person's; and the log must pass verifyAutoLog
+ * writer's own (env EV_AUTO_EDITOR_ID, which outside test mode must be STANCE_PIPELINE_EDITOR_ID), never a person's; and the log must pass verifyAutoLog
  * for one of `sets` (the log's own set when it is one of them). The draft-season check needs the database: the tool
  * makes it (assertDraftSeason) before any write.
  */
@@ -140,6 +167,7 @@ export function checkAuto(o: { logPath: string; sets: readonly AutoSet[]; baseDi
   if (!want) problems.push('EV_AUTO_EDITOR_ID is not set: --auto writes only under the automatic writer\'s own editor row');
   else if (!o.editorId) problems.push('--auto needs --editor-id <the automatic writer\'s id (EV_AUTO_EDITOR_ID)>');
   else if (o.editorId.trim().toLowerCase() !== want.toLowerCase()) problems.push(`--editor-id ${o.editorId} is not the automatic writer's id (EV_AUTO_EDITOR_ID): a person's id is never used under --auto`);
+  else if (!testMode() && want.toLowerCase() !== STANCE_PIPELINE_EDITOR_ID) problems.push(`EV_AUTO_EDITOR_ID is ${want}, not the automatic writer's editor row ${STANCE_PIPELINE_EDITOR_ID} (CA_0739): a person's id is never used under --auto`);
   let logSet: unknown;
   try { logSet = JSON.parse(readFileSync(o.logPath, 'utf8'))?.set; } catch { logSet = undefined; }
   const set = (o.sets as readonly unknown[]).includes(logSet) ? (logSet as AutoSet) : o.sets[0];

@@ -3,6 +3,7 @@
 // the database would fail on the connection, not with the refusal. The batch folder is empty, so a run the gate lets
 // through stops at the first file check ("gate-findings.json ... not found"), also before the database.
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { requiredLogEntries } from './lib/autoYesTestkit.js';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -23,7 +24,7 @@ beforeAll(() => {
   writeFileSync(L, JSON.stringify({
     set: 'source-batch', version: 1, ruling: 'process.draft-writes-free',
     conditions: ['switch', 'verifier-dry-run', 'stance-gate', 'audit-chair-evidence', 'draft-season'].map((name) => ({ name, held: true, examined: 1, detail: 'ok' })),
-    files: { 'stances.csv': createHash('sha256').update(readFileSync(join(B, 'stances.csv'))).digest('hex') }, globs: {},
+    files: { ...requiredLogEntries('source-batch', B).files, 'stances.csv': createHash('sha256').update(readFileSync(join(B, 'stances.csv'))).digest('hex') }, globs: {},
     rulings: { switch: sw, own_words: null }, ok: true,
   }));
 });
