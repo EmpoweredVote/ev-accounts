@@ -671,6 +671,8 @@ def desk_write_fixture(t, prof=None):
     S = f'{t}/stage5'; ED, AE = '11111111-2222-3333-4444-555555555555', '99999999-8888-7777-6666-555555555555'
     json.dump(prof if prof is not None else {'topic_key': 'tp', 'stage5': S, 'label': 'l', 'research': t, 'editor_id': ED, 'auto_editor_id': AE}, open(f'{t}/p.json', 'w'))
     env = ay_rulings(f'{t}/rulings'); off = ay_switch_off(f'{t}/rulings', None)['STAGE5_SWITCH_FILE']
+    # empty rulings roots: desk.py write --auto asks blocked.py, which must not read the machine's real store
+    env.update({'STAGE5_RULINGS_REPO': f'{t}/rroot', 'STAGE5_RULINGS_LOCAL': f'{t}/lroot'}); os.makedirs(f'{t}/rroot'); os.makedirs(f'{t}/lroot/proposals')
     ran, rc_of, after, said, mismatch = [], {}, {}, [''], []
     def fresh(batch='xx-01'):
         B = f'{S}/write/{batch}'; shutil.rmtree(B, ignore_errors=True); os.makedirs(B); ran.clear(); rc_of.clear(); after.clear(); mismatch.clear()
@@ -709,7 +711,7 @@ def desk_write_fixture(t, prof=None):
     dk.sh = fake_sh; dk.readback_problems = lambda B: list(mismatch)
     import io, contextlib
     def go(*args, env_=None):
-        keep = {k: os.environ.get(k) for k in ('STAGE5_NO_DB_WRITE', 'STAGE5_SWITCH_FILE', 'STAGE5_OWN_WORDS_FILE')}
+        keep = {k: os.environ.get(k) for k in ('STAGE5_NO_DB_WRITE', 'STAGE5_SWITCH_FILE', 'STAGE5_OWN_WORDS_FILE', 'STAGE5_RULINGS_REPO', 'STAGE5_RULINGS_LOCAL')}
         old = sys.argv; sys.argv = ['desk.py', 'write', '--profile', f'{t}/p.json', '--state', 'xx', *args]
         os.environ.pop('STAGE5_NO_DB_WRITE', None); os.environ.update(env); os.environ.update(env_ or {}); buf = io.StringIO()
         try:
@@ -783,6 +785,39 @@ def desk_write_auto_runs_checks_write_approve_in_order(t):
     assert go('--auto') == 0 and not F['wrote']() and F['approved']() and any('auto_yes.py check batch-approve' in c for c in ran) and not any('check batch-write' in c for c in ran), ran
     B = fresh(); assert go('--auto', '--print') == 0 and not any('write-batch' in c for c in ran)
     p = F['said'][0]; assert p.index('auto_yes.py check batch-write') < p.index('write-batch.sh') < p.index('auto_yes.py check batch-approve') < p.index('approve-batch.ts'), p
+
+
+@check
+def desk_write_auto_waits_while_the_topic_waits_on_a_ladder_question(t):
+    """Final review 2026-12-15, spec §8: an open ladder proposal blocks the topic's writes, not only its coding. Under
+    --auto the desk neither writes nor approves, files nothing (the question is already on the list) and exits 4. A
+    proposal for another topic does not stop it (control)."""
+    F = desk_write_fixture(t); go, fresh, ran = F['go'], F['fresh'], F['ran']; L = f'{t}/lroot/proposals'
+    open(f'{L}/zz.q.md', 'w').write('---\nid: zz.q\nkind: ladder\nstatus: proposed\nscope:\n  topics:\n    - zz\n---\n- body\n')
+    fresh(); assert go('--auto') == 0 and F['wrote']() and F['approved'](), ('another topic\'s question blocks nothing', ran)
+    open(f'{L}/tp.q.md', 'w').write('---\nid: tp.q\nkind: ladder\nstatus: proposed  # filed by hand\nscope:\n  topics:\n    - tp\n---\n- body\n')
+    assert os.path.exists(f'{L}/tp.q.md'), 'the tamper is in place'
+    B = fresh(); assert go('--auto') == 4 and not F['wrote']() and not F['approved'](), ran
+    assert 'topic waits on tp.q' in F['said'][0] and not os.path.exists(f'{t}/waiting.jsonl'), F['said'][0]
+
+
+@check
+def blocked_reads_a_commented_front_matter_and_the_research_roots_list(t):
+    """Final review 2026-12-15: `status: proposed  # waiting` read as `proposed  # waiting`, so a hand-edited ladder
+    proposal unblocked its topic in next_step and run_state while `npm run waiting` (js-yaml) listed it as blocking; and
+    a `blocks: topic` item in the research root's list (which waiting.ts reads) blocked nothing here."""
+    sys.path.insert(0, TOOLS); import importlib; bl = importlib.import_module('blocked'); importlib.reload(bl); sys.path.remove(TOOLS)
+    R = f'{t}/s3-prep-tp'; os.makedirs(R); repo, local = f'{t}/rr', f'{t}/rl'; os.makedirs(repo); os.makedirs(f'{local}/proposals')
+    assert bl.blocked_reason('tp', R, repo, local) == (None, ''), 'control: nothing blocks'
+    open(f'{local}/proposals/q.md', 'w').write('---\nid: tp.q # hand\nkind: ladder # yes\nstatus: proposed  # waiting\nscope:\n  topics:\n    - tp # added\n---\n')
+    assert bl.blocked_reason('tp', R, repo, local)[0] == 'tp.q', bl.blocked_reason('tp', R, repo, local)
+    os.remove(f'{local}/proposals/q.md')
+    run('waiting.py', 'add', '--research', t, '--kind', 'decision', '--topic', 'other', '--blocks', 'topic', '--short', 'd0', '--what', 'w', '--answer-with', 'x')
+    assert bl.blocked_reason('tp', R, repo, local) == (None, ''), 'a root item for another topic blocks nothing'
+    run('waiting.py', 'add', '--research', t, '--kind', 'decision', '--topic', 'tp', '--blocks', 'none', '--short', 'd1', '--what', 'w', '--answer-with', 'x')
+    assert bl.blocked_reason('tp', R, repo, local) == (None, ''), 'a root item that blocks nothing blocks nothing'
+    run('waiting.py', 'add', '--research', t, '--kind', 'decision', '--topic', 'tp', '--blocks', 'topic', '--short', 'd2', '--what', 'w', '--answer-with', 'x')
+    assert bl.blocked_reason('tp', R, repo, local)[0] == 'decision.tp.all.d2', bl.blocked_reason('tp', R, repo, local)
 
 
 @check
@@ -972,8 +1007,9 @@ def desk_write_auto_files_held_fault_and_row_held_items(t):
     text = open(f'{t}/waiting.jsonl').read()
     assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
     # the batch is written and approved: a list that does not read, or a read-back that does not parse, never changes that
+    # (the list goes bad after the write: one that is bad before it blocks the topic, blocked.py, and holds the batch)
     B = fresh(); after['readback-2.txt'] = lambda: open(f'{B}/readback-2.txt', 'w').write('review [1, "x"]\n')
-    open(f'{t}/waiting.jsonl', 'a').write('not json\n')
+    after['write-batch.sh'] = lambda: open(f'{t}/waiting.jsonl', 'a').write('not json\n')
     assert go('--auto') == 0 and 'NOT closed' in F['said'][0] and 'WRITTEN and APPROVED' in F['said'][0], F['said'][0]
 
 

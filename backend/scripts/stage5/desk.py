@@ -429,6 +429,12 @@ def write():
 
     topic, research = c.get('topic') or prof.get('topic_key', ''), research_of(prof, S)
     rerun = f'python3 -I scripts/stage5/desk.py write --profile {pfile} --state {xx} --batch {batch} --auto'
+    if auto:
+        # spec §8: an open ladder question (or a list item that blocks the topic) blocks the topic's writes as well as
+        # its coding. The item is already on the list, so nothing is filed: the batch waits for it (final review 2026-12-15)
+        from blocked import blocked_reason
+        bid, why = blocked_reason(topic, research)
+        if bid: stop(4, f'topic {why}: no automatic write or approval while it waits. {"The batch is WRITTEN, not approved." if written else "Nothing was written."} Re-run when it is answered: {rerun}')
 
     def hold(why, names, see):
         """--auto cannot go on: say so on a batch-held line, file a batch-held item (blocks the batch), exit 4. The item
