@@ -4,7 +4,9 @@
  * `season:ready` (backend/scripts/season-ready/) stores a snapshot of the draft season in `inform.season_readiness`
  * when every topic is ready. `POST /admin/seasons/draft/:id/open` calls `checkReadiness` at the press: it re-reads
  * the same snapshot and refuses on any difference from the newest record, naming each topic and field. No timestamp
- * columns or triggers: anything written after the report changes a pin or a count (§9.3).
+ * columns or triggers: a new row or a changed status moves a count, and a new revision moves a pin (§9.3). A re-write
+ * of an existing row's value moves neither and is NOT caught here; Chris decided 2026-12-15 against a value
+ * fingerprint, so season:ready is re-run after any change to a draft row.
  *
  * Three filtered reads, each `WHERE season_id = $1`, the counts also `AND topic_id = ANY($2)` (CLAUDE.md "Never
  * aggregate the big tables": none of these tables is on that list, and every read is still filtered by season and

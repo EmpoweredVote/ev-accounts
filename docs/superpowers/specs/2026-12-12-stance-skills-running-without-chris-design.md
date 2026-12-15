@@ -332,9 +332,11 @@ and answer tables are filtered by season and topic. It runs EXPLAIN on its own q
   season **and still matches the database**. The record stores, per topic, the pinned revision id and the counts of
   draft-season outcomes and review rows by status (filtered reads by season and topic). At the press, the route
   re-reads the same filtered counts and pins and refuses on any difference, naming it. No timestamp columns or
-  triggers are needed: anything written after the report changes a count or a pin, or is a re-write of the same row,
-  which the report's file hashes cover. This needs one migration (the table, its grants and policies) and a route
-  change.
+  triggers. A new row or a changed status moves a count, and a new revision moves a pin. **A re-write of an existing
+  row's value is not caught**: it changes no count and no pin, and the report's file hashes are not checked at the
+  press. Chris decided on 2026-12-15 not to add a value fingerprint, so after any change to a draft row (an
+  overturned reader-settled bill, a re-code) `season:ready` is run again before Open season is pressed. This needs
+  one migration (the table, its grants and policies) and a route change.
 - **Fallback (B), only on Chris's word:** he removes a not-ready topic from the draft season with the existing
   season-composition route, re-runs `season:ready`, and opens. The page says which topics were removed and by whom.
 
@@ -386,7 +388,7 @@ and answer tables are filtered by season and topic. It runs EXPLAIN on its own q
 - The bill readers must reach 95% against Chris's past answers before they replace stop 1.
 - The season page's sample is 20 seats and 20 summaries per topic, seeded.
 - The open-season route refuses without a readiness record that still matches the database's counts and pins (one
-  new table, one migration); no timestamp columns.
+  new table, one migration); no timestamp columns. A re-write of a row's value is not caught: re-run `season:ready`.
 - Automatic writes carry a service editor identity, not Chris's id (one seed migration).
 - Review rows the automatic approval cannot approve stay pending as `row-held` items; hand-checks stay Chris's.
 - Bill-reader calibration: one-bill readings only, at least 30 bills, 95%; below that, stop 1 stays for that topic.
