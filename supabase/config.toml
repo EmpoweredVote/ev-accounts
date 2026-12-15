@@ -27,7 +27,12 @@ enabled = true
 
 [auth]
 enabled = true
-# JWT expiry in seconds (default: 3600 = 1 hour)
+# LOCAL ONLY. This whole file is the Supabase CLI scaffold for `supabase start` — every port
+# above is a localhost port — and nothing here is read by, or pushed to, the hosted project.
+# PRODUCTION IS 86400 (24 hours), measured off a real token on 2026-12-13; it is set in the
+# Supabase dashboard, not here. So do not read this number as a statement about production,
+# and do not "fix" production by editing it.
+# JWT expiry in seconds (Supabase CLI default: 3600 = 1 hour)
 jwt_expiry = 3600
 # Disable email confirmations for local dev (enable in prod)
 enable_signup = true

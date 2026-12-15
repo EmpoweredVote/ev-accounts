@@ -718,7 +718,8 @@ router.post(
     }
 
     // Record logout time so requireAuth can reject this token immediately,
-    // even before its cryptographic expiry (~1h window closed).
+    // even before its cryptographic expiry (that window is 300 s on WorkOS, 86,400 s on
+    // Supabase — measured 2026-12-13, docs/security/access-token-lifetimes.md).
     await recordLogout(userId, tokenExp);
 
     res.status(200).json({ message: 'Logged out successfully' });
@@ -899,6 +900,15 @@ const resetPasswordSchema = z.object({
   password: z.string().min(8),
 });
 
+/**
+ * Ceiling used ONLY when a password reset cannot measure the real token lifetime (verifyOtp
+ * returned no session). It is deliberately generous: recordLogout stores a timestamp and the TTL
+ * merely keeps that entry alive, so erring long is harmless while erring short silently lets a
+ * revoked token work again. 🔴 Not a claim about any issuer's configured lifetime — the measured
+ * numbers are in docs/security/access-token-lifetimes.md.
+ */
+const REVOKE_CEILING_SECONDS = 172_800; // 48 h: twice the longest lifetime measured (86,400 s)
+
 router.post('/reset-password', authLimiter, async (req: Request, res: Response): Promise<void> => {
   const parsed = resetPasswordSchema.safeParse(req.body);
   if (!parsed.success) {
@@ -951,6 +961,32 @@ router.post('/reset-password', authLimiter, async (req: Request, res: Response):
     console.error('[auth/reset-password] updateUserById error:', updateError.message);
     res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
     return;
+  }
+
+  // Revoke every access token issued before this reset. Until this call existed, a Supabase-path
+  // reset changed the password and revoked NOTHING, so a token minted beforehand stayed valid for
+  // its full life — 86,400 s, measured (docs/security/access-token-lifetimes.md). That is exactly
+  // the scenario a password reset exists to end. The WorkOS branch above needs no equivalent:
+  // WorkOS kills every session server-side, and its tokens live 300 s regardless.
+  //
+  // 🔴 It runs only AFTER the update succeeded. Revoking on a failed reset would sign a user out
+  // over an error they did not cause, and leave them holding a password that still works.
+  //
+  // 🟢 The bound comes from the session verifyOtp just minted, never from a number typed here.
+  // That session carries the same configured lifetime as every other Supabase token, and it was
+  // issued now, so its exp is an upper bound on the exp of every token still outstanding. A
+  // constant would silently stop covering the window the day the dashboard value moved.
+  const session = verifyData.session as { expires_at?: number } | null;
+  if (typeof session?.expires_at === 'number') {
+    await recordLogout(verifyData.user.id, session.expires_at);
+  } else {
+    // verifyOtp returned no session to measure. Still revoke — failing to is the worse outcome —
+    // and over-covering is free: recordLogout only stores a timestamp, and a cache entry that
+    // outlives the tokens it guards costs nothing and rejects nothing extra. 🔴 This number is a
+    // LAST-RESORT CEILING, not a statement about either issuer's setting; the measured values
+    // live in docs/security/access-token-lifetimes.md. Loud, because it should never happen.
+    console.error('[auth/reset-password] verifyOtp returned no session; revoking with the ceiling');
+    await recordLogout(verifyData.user.id, Math.floor(Date.now() / 1000) + REVOKE_CEILING_SECONDS);
   }
 
   res.status(200).json({ message: 'Password updated successfully' });

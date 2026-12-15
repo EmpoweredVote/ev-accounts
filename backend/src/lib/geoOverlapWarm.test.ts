@@ -17,7 +17,7 @@ vi.mock('./cache.js', () => ({
 }));
 
 import { pool } from './db.js';
-import { warmGeoOverlapPairs } from './geoOverlapWarm.js';
+import { runGeoOverlapWarmJob, warmGeoOverlapPairs } from './geoOverlapWarm.js';
 
 const q = () => vi.mocked(pool.query);
 const sqlOf = (n: number) => String(q().mock.calls[n]![0]);
@@ -61,6 +61,7 @@ describe('warmGeoOverlapPairs', () => {
     expect(got).toEqual({
       version: '7',
       fingerprint: expect.stringMatching(/^[0-9a-f]{16}$/),
+      seeds: 3,
       computed: 0,
       alreadyCurrent: 3,
       swept: 4,
@@ -323,5 +324,41 @@ describe('warmGeoOverlapPairs — fixes from the whole-branch review', () => {
     const got = await warmGeoOverlapPairs();
 
     expect(got.swept).toBe(11);
+  });
+});
+
+describe('runGeoOverlapWarmJob (the Render cron entry point)', () => {
+  // job-health reads these rows (jobHealth.ts): stale after 3 hours, seeds must be 53 and failed 0.
+  const warmed = { version: '37', fingerprint: 'e5d2a606e3fd2e0c', seeds: 53, computed: 0, alreadyCurrent: 53, swept: 0, failed: 0 };
+
+  it('logs one ops.job_run_log row carrying every number', async () => {
+    const recordRun = vi.fn(async () => {});
+    const got = await runGeoOverlapWarmJob({ warm: async () => warmed, recordRun });
+    expect(got).toEqual(warmed);
+    expect(recordRun).toHaveBeenCalledTimes(1);
+    expect(recordRun).toHaveBeenCalledWith(true, warmed);
+  });
+
+  it('logs ok=false when a seed failed or no version was readable', async () => {
+    const recordRun = vi.fn(async () => {});
+    await runGeoOverlapWarmJob({ warm: async () => ({ ...warmed, computed: 1, alreadyCurrent: 52, failed: 1 }), recordRun });
+    await runGeoOverlapWarmJob({ warm: async () => ({ ...warmed, version: null, seeds: 0, alreadyCurrent: 0 }), recordRun });
+    expect(recordRun.mock.calls.map((c) => (c as unknown[])[0])).toEqual([false, false]);
+  });
+
+  it('writes the row to ops.job_run_log as job geo-overlap-warm by default', async () => {
+    q().mockReset();
+    q().mockResolvedValue({ rows: [] } as never);
+    await runGeoOverlapWarmJob({ warm: async () => warmed });
+    expect(q()).toHaveBeenCalledTimes(1);
+    expect(sqlOf(0)).toMatch(/INSERT INTO ops\.job_run_log \(job, ok, metrics\) VALUES \('geo-overlap-warm', \$1, \$2::jsonb\)/);
+    expect(paramsOf(0)[0]).toBe(true);
+    expect(JSON.parse(String(paramsOf(0)[1]))).toEqual(warmed);
+  });
+
+  it('writes no row when the warm throws, so the run reads as missed', async () => {
+    const recordRun = vi.fn(async () => {});
+    await expect(runGeoOverlapWarmJob({ warm: async () => { throw new Error('boom'); }, recordRun })).rejects.toThrow('boom');
+    expect(recordRun).not.toHaveBeenCalled();
   });
 });

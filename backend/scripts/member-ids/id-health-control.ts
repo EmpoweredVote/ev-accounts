@@ -53,13 +53,23 @@ const TAMPERS: Tamper[] = [
     delta: { ids_on_two_people: 1 },
   },
   {
-    name: 'a second LegiScan id for a person who holds one',
+    name: 'a second LegiScan id, made by a sync, for a person who holds one',
+    sql: `INSERT INTO idh_map (politician_id, id_type, id_value, match_method)
+          SELECT (SELECT politician_id FROM idh_map WHERE id_type = 'legiscan' AND match_method = 'id_crosswalk'
+                    AND politician_id NOT IN (SELECT politician_id FROM idh_map WHERE id_type = 'legiscan' GROUP BY 1 HAVING count(*) > 1)
+                  ORDER BY politician_id LIMIT 1),
+                 'legiscan', '8999999', 'seat'`,
+    delta: { people_two_ids_one_type: 1 },
+  },
+  {
+    // The same person and the same new id as the tamper above; only match_method differs.
+    name: "the same second LegiScan id, added by hand ('manual'): a checked decision, moves nothing",
     sql: `INSERT INTO idh_map (politician_id, id_type, id_value, match_method)
           SELECT (SELECT politician_id FROM idh_map WHERE id_type = 'legiscan' AND match_method = 'id_crosswalk'
                     AND politician_id NOT IN (SELECT politician_id FROM idh_map WHERE id_type = 'legiscan' GROUP BY 1 HAVING count(*) > 1)
                   ORDER BY politician_id LIMIT 1),
                  'legiscan', '8999999', 'manual'`,
-    delta: { people_two_ids_one_type: 1 },
+    delta: {},
   },
   {
     name: 'two ids of an exempt type (va-member, new id on a chamber move) for one person: moves nothing',

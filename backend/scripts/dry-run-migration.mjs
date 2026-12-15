@@ -32,6 +32,15 @@
  *   --allow-big-table-read "<reason>"   run a refused statement anyway (printed and recorded in the output)
  *   --statement-timeout 10min           change the timeout (30s default; 0 = none)
  * What the plan check cannot see (DO blocks, reads inside functions): scripts/lib/big-table-plan-guard.mjs.
+ *
+ * --touched (2026-12-12, for the db-migration workflow's member-data route): after the migration and the read-back,
+ * still inside the transaction, print one line naming every table the run read or wrote, from the transaction's own
+ * statistics (pg_stat_xact_user_tables), with counts:
+ *   touched: essentials.offices(seq=1 idx=0 ins=0 upd=3 del=0), inform.compass_topics(...)
+ * It names tables and counts only, never a row value. It sees what text search cannot: a write or read built by
+ * dynamic SQL, a trigger's side effect, a function's body. It does not see DDL or GRANTs (no rows move), so the
+ * workflow reads the SQL text for those. A failed query prints `touched: unknown (...)`, which the workflow treats
+ * as member data.
  */
 import 'dotenv/config';
 import { readFileSync } from 'node:fs';
@@ -49,7 +58,8 @@ try {
   console.error(err.message);
   process.exit(2);
 }
-const argv = guard.rest;
+const touchedFlag = guard.rest.includes('--touched');
+const argv = guard.rest.filter((a) => a !== '--touched');
 const vi = argv.indexOf('--verify');
 const verifyArg = vi === -1 ? null : argv[vi + 1];
 // Guard the vi === -1 case: without it, `vi + 1` is 0 and the migration path itself is filtered out.
@@ -75,6 +85,26 @@ try {
   process.exit(2);
 }
 const sql = stripOwnTransaction(raw);
+
+/** Every table this transaction read or wrote, with counts. See --touched above. */
+async function touchedLine(c) {
+  try {
+    await c.query('SAVEPOINT touched');
+    const { rows } = await c.query(`
+      SELECT schemaname, relname, seq_scan, coalesce(idx_scan, 0) AS idx_scan, n_tup_ins, n_tup_upd, n_tup_del
+        FROM pg_stat_xact_user_tables
+       WHERE schemaname NOT LIKE 'pg\\_temp%' ESCAPE '\\'
+         AND (seq_scan > 0 OR coalesce(idx_scan, 0) > 0 OR n_tup_ins > 0 OR n_tup_upd > 0 OR n_tup_del > 0)
+       ORDER BY 1, 2`);
+    await c.query('RELEASE SAVEPOINT touched');
+    if (!rows.length) return '  touched: none';
+    return `  touched: ${rows.map((r) => `${r.schemaname}.${r.relname}(seq=${r.seq_scan} idx=${r.idx_scan} ` +
+      `ins=${r.n_tup_ins} upd=${r.n_tup_upd} del=${r.n_tup_del})`).join(', ')}`;
+  } catch (e) {
+    await c.query('ROLLBACK TO SAVEPOINT touched').catch(() => {});
+    return `  touched: unknown (${e.code ?? 'error'})`;
+  }
+}
 
 const pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejectUnauthorized: false } });
 const client = await pool.connect();
@@ -102,6 +132,7 @@ try {
     }
     console.log(guardSummary(v, guard.statementTimeout, guard.allowReason).replace('read guard:', 'read guard (verify):'));
   }
+  if (touchedFlag) console.log(await touchedLine(client));
   console.log(guardSummary(run, guard.statementTimeout, guard.allowReason));
 } catch (e) {
   failed = true;

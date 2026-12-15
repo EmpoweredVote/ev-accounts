@@ -169,6 +169,17 @@ export function modelDir(): string {
   return join(dirname(require.resolve('@tesseract.js-data/eng/package.json')), OCR_MODEL);
 }
 
+/**
+ * pdfjs's own WebAssembly decoders (JBIG2, which also decodes CCITT fax images, and OpenJPEG), as a directory path with
+ * a trailing slash. Without it pdfjs 6 cannot decode a 1-bit fax-compressed scan and draws the page WHITE, with no
+ * error at the default verbosity: OCR then reads zero words and the file looks empty. Measured 2026-12-13 on five
+ * Ellettsville IN minutes (Epson "CCITTFaxDecode" scans, 2024): blank before, read after. A file:// URL does not load in
+ * Node ("Unable to load wasm data"); a plain path does.
+ */
+export function pdfjsWasmDir(): string {
+  return `${join(dirname(require.resolve('pdfjs-dist/package.json')), 'wasm')}/`;
+}
+
 /** A word that is only scanner-edge noise: Tesseract reads the dark edge of a copier page as "|". */
 const EDGE_NOISE = /^[|¦]+$/;
 /** How far left of the page's margin a word may start and still count as at the margin (points). */
@@ -307,7 +318,7 @@ export async function ocrPdf(
   const build = opts.build ?? OCR_CORE_BUILD;
   const worker = await createWorker('eng', 1, { langPath, cacheMethod: 'none', gzip: true, workerPath: ocrWorkerUrl(build) as never });
   await worker.setParameters({ tessedit_pageseg_mode: PSM_SINGLE_BLOCK as never });
-  const task = getDocument({ data: new Uint8Array(bytes), verbosity: 0 });
+  const task = getDocument({ data: new Uint8Array(bytes), verbosity: 0, wasmUrl: pdfjsWasmDir() });
   const items: PdfTextItem[] = [];
   const pages: OcrPage[] = [];
   let pageCount: number;

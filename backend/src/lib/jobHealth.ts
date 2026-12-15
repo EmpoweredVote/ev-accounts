@@ -47,6 +47,7 @@ import {
   LEGISCAN_EMPTY_RUNS,
   formatProblemLine,
   archiveBacklog,
+  clearedLines,
   type ArchiveGap,
   type HeldDataset,
   type FecCoverageRow,
@@ -73,7 +74,7 @@ const DAYS = 24 * HOURS;
  * Deliberately NOT here — Render's own failure email is its only watcher:
  *  - ev-jobs-trivia-election-detection: writes nothing on a day with zero races.
  */
-const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; suspendedSince?: Date }> = [
+export const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; suspendedSince?: Date; proofLiveSince?: Date }> = [
   {
     job: 'ev-jobs-fec-burst',
     maxAgeMinutes: 48 * HOURS,
@@ -91,9 +92,13 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; su
   },
   {
     // Same as the nightly: it used to read fec_candidate_ids.totals_fetched_at, written before the crash.
+    // proofLiveSince: the hand deploy of #2201 (auto-deploy is off), Thu 2026-12-11 20:14 UTC, after that week's
+    // Wednesday run. The first run that can write this proof is Wed 2026-12-16 15:00 UTC; until 9 days after the
+    // deploy, a missing row is not news. Remove the mark once a row exists.
     job: 'ev-jobs-pac-career-weekly',
     maxAgeMinutes: 9 * DAYS,
     sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'pac-career-weekly' AND ok`,
+    proofLiveSince: new Date('2026-12-11T20:14:00Z'),
   },
   {
     // 🔴 SUSPENDED in Render 2026-12-09 16:26 UTC on purpose (ev-infra #36: almost nobody plays Civic Trivia), and
@@ -139,6 +144,23 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; su
     sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'member-ids'`,
   },
   {
+    // Hourly at :40 (created 2026-11-25). The store it writes changes only when a boundary or the resolver moves, so
+    // each cron run logs a row instead (geoOverlapWarm.ts runGeoOverlapWarmJob). 3 hours is two missed runs.
+    job: 'ev-jobs-geo-overlap-warm',
+    maxAgeMinutes: 3 * HOURS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'geo-overlap-warm'`,
+  },
+  {
+    // Monthly, 1st at 14:00 UTC (decision 0043); logs a row after the email is sent (reachReportJob.ts). 40 days is
+    // one missed run plus slack. proofLiveSince: the first run is 2027-01-01, so until 40 days after this mark a
+    // missing row is not news. 🔴 Auto-deploy is OFF on this cron: it writes no row until someone deploys it by hand.
+    // Remove the mark once a row exists.
+    job: 'ev-jobs-reach-report',
+    maxAgeMinutes: 40 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'reach-report'`,
+    proofLiveSince: new Date('2026-12-14T00:00:00Z'),
+  },
+  {
     job: 'ev-jobs-la-county-netfile',
     maxAgeMinutes: 40 * DAYS,
     sql: `SELECT max(completed_at) AS newest FROM transparent_motivations.ingestion_runs
@@ -156,7 +178,7 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string; su
  * What the newest logged run of a job read, against the range a healthy run reads (rule (f)). Reads one row per job
  * through the (job, finished_at) index of ops.job_run_log.
  */
-const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: number; sql: string }> = [
+export const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: number; sql: string }> = [
   {
     // 27 current federal leadership rows on 2026-11-29 (CA_0444). Far fewer means a broken read of our table; far more
     // means rows were added without old ones being ended.
@@ -178,6 +200,26 @@ const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: n
     max: 5,
     sql: `SELECT finished_at, (metrics->>'local_rows')::int AS value FROM ops.job_run_log
           WHERE job = 'leadership-drift' AND metrics ? 'local_rows' ORDER BY finished_at DESC LIMIT 1`,
+  },
+  {
+    // The 53 G4000 rows (the states and territories, plus `US`) the warm lists. Exactly 53 since 2026-11-24; fewer means a broken
+    // listing or a run that found no version (it logs 0). If a G4000 row is ever added or removed on purpose, change
+    // this range with it.
+    job: 'ev-jobs-geo-overlap-warm',
+    metric: 'state seeds',
+    min: 53,
+    max: 53,
+    sql: `SELECT finished_at, (metrics->>'seeds')::int AS value FROM ops.job_run_log
+          WHERE job = 'geo-overlap-warm' ORDER BY finished_at DESC LIMIT 1`,
+  },
+  {
+    // A seed whose compute threw is skipped and stays cold until a run computes it (geoOverlapWarm.ts).
+    job: 'ev-jobs-geo-overlap-warm',
+    metric: 'failed seeds',
+    min: 0,
+    max: 0,
+    sql: `SELECT finished_at, (metrics->>'failed')::int AS value FROM ops.job_run_log
+          WHERE job = 'geo-overlap-warm' ORDER BY finished_at DESC LIMIT 1`,
   },
 ];
 
@@ -204,6 +246,44 @@ export const FEC_COVERAGE_SQL = `
     FROM w
 `;
 
+/**
+ * The treasury assert jobs and the table each one asserts on (every one reads only that table's newest row). The assert reads only the newest row; when a person fixes the
+ * cause and re-runs the check by hand, a passing row lands there, but cron.job_run_details still holds the failed
+ * assert until next week. A passing newest row newer than the failure clears it (2026-12-14: both asserts failed early
+ * morning, both were fixed that afternoon, and the alert ran on). Small tables (one row a week plus hand runs).
+ * Read the newest row in the same order the assert functions do (ran_at, then id): two runs in one transaction share
+ * now(), and ran_at alone can pick the older, passing row.
+ */
+const ASSERT_RESULT_TABLES: Record<string, string> = {
+  'anon-execute-sweep-assert': 'treasury.anon_execute_runs',
+  'frozen-invariant-assert': 'treasury.frozen_invariant_runs',
+  'out-of-period-assert': 'treasury.out_of_period_runs',
+  'transaction-tree-assert': 'treasury.transaction_tree_runs',
+  'zero-baseline-tie-assert': 'treasury.zero_baseline_tie_runs',
+};
+
+/** The pg_cron rows rule (a)/(b) reads, with the latest-run and fixed-by-hand facts filled in. Reads only. */
+export async function readPgCron(): Promise<PgCronRow[]> {
+  const pgCron = (await pool.query<PgCronRow>(`SELECT * FROM ops.pg_cron_health()`)).rows;
+  // Read again over 35 days (covers a monthly job) for one fact the 24h read cannot give: did the LATEST run fail.
+  // newest_fail_at equals last_start exactly when the newest run is a failure (both are its start_time).
+  const latest = (await pool.query<{ jobname: string; last_start: Date | null; newest_fail_at: Date | null; newest_fail_message: string | null }>(
+    `SELECT jobname, last_start, newest_fail_at, newest_fail_message FROM ops.pg_cron_health(interval '35 days')`)).rows;
+  const latestByName = new Map(latest.map((r) => [r.jobname, r]));
+  for (const j of pgCron) {
+    const l = latestByName.get(j.jobname);
+    j.latest_run_failed = !!(l?.newest_fail_at && l.last_start && l.newest_fail_at.getTime() >= l.last_start.getTime());
+    j.latest_fail_message = j.latest_run_failed ? l!.newest_fail_message : null;
+  }
+  for (const j of pgCron) {
+    const table = ASSERT_RESULT_TABLES[j.jobname];
+    if (!table) continue;
+    const row = (await pool.query<{ ran_at: Date; ok: boolean }>(`SELECT ran_at, ok FROM ${table} ORDER BY ran_at DESC, id DESC LIMIT 1`)).rows[0];
+    j.newest_ok_result_at = row?.ok ? row.ran_at : null;
+  }
+  return pgCron;
+}
+
 export interface JobHealthResult {
   problems: Problem[];
   lines: string[];
@@ -224,17 +304,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     throw new Error(`JOB_HEALTH_STALE_OVERRIDE_MINUTES must be a positive number, got "${overrideRaw}"`);
   }
 
-  const pgCron = (await pool.query<PgCronRow>(`SELECT * FROM ops.pg_cron_health()`)).rows;
-  // Read again over 35 days (covers a monthly job) for one fact the 24h read cannot give: did the LATEST run fail.
-  // newest_fail_at equals last_start exactly when the newest run is a failure (both are its start_time).
-  const latest = (await pool.query<{ jobname: string; last_start: Date | null; newest_fail_at: Date | null; newest_fail_message: string | null }>(
-    `SELECT jobname, last_start, newest_fail_at, newest_fail_message FROM ops.pg_cron_health(interval '35 days')`)).rows;
-  const latestByName = new Map(latest.map((r) => [r.jobname, r]));
-  for (const j of pgCron) {
-    const l = latestByName.get(j.jobname);
-    j.latest_run_failed = !!(l?.newest_fail_at && l.last_start && l.newest_fail_at.getTime() >= l.last_start.getTime());
-    j.latest_fail_message = j.latest_run_failed ? l!.newest_fail_message : null;
-  }
+  const pgCron = await readPgCron();
   const http = (await pool.query<HttpRow>(`SELECT * FROM ops.http_trigger_health()`)).rows;
   const stranded = (
     await pool.query<StrandedRow>(
@@ -247,7 +317,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
   const proofs: ProofRow[] = [];
   for (const p of RENDER_PROOFS) {
     const { rows } = await pool.query<{ newest: Date | null }>(p.sql);
-    proofs.push({ job: p.job, newest: rows[0]?.newest ?? null, maxAgeMinutes: p.maxAgeMinutes, suspendedSince: p.suspendedSince });
+    proofs.push({ job: p.job, newest: rows[0]?.newest ?? null, maxAgeMinutes: p.maxAgeMinutes, suspendedSince: p.suspendedSince, proofLiveSince: p.proofLiveSince });
   }
 
   const fecCoverage = (await pool.query<FecCoverageRow>(FEC_COVERAGE_SQL)).rows[0] ?? null;
@@ -363,6 +433,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
       ` — ${problems.length} problem(s)`,
   );
   for (const line of lines) console.warn(`[job-health] ${line}`);
+  for (const line of clearedLines(pgCron)) console.info(`[job-health] ${line}`);
   if (readVolume) for (const line of readVolumeLogLines(readVolume.classified, readVolume.texts)) console.info(`[job-health] ${line}`);
 
   if (problems.length === 0) {
