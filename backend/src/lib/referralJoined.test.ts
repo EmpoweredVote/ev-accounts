@@ -30,6 +30,18 @@ const code = sql
   .filter((line) => !/^\s*--/.test(line))
   .join('\n');
 
+/**
+ * Just the replaced function, from its CREATE down to the end of its body. The post-verify
+ * gate at the end of the file legitimately names the same strings the body does, so a
+ * positional assertion over the whole file would measure the wrong region.
+ */
+const fn = (() => {
+  const start = code.search(/^CREATE OR REPLACE FUNCTION/m);
+  const end = code.indexOf('$function$;', start);
+  if (start < 0 || end < 0) throw new Error('CC_0615: could not find the function definition');
+  return code.slice(start, end);
+})();
+
 describe('CC_0615 — referral_joined on claim', () => {
   it('emits the type the other team asked for', () => {
     expect(code).toContain("'referral_joined'");
@@ -41,22 +53,82 @@ describe('CC_0615 — referral_joined on claim', () => {
     expect(code).toMatch(/\(\s*p_claimant_user_id,\s*'referral_joined'/);
   });
 
-  it('emits only for user-created codes', () => {
+  it('emits only for user-created codes — EVERY emit, not just the first', () => {
     // Review Focus 4. An admin code has created_by IS NULL; a notification addressed to it
-    // would violate notifications.user_id NOT NULL, and there is no inviter to tell anyway.
-    const branch = code.indexOf('IF v_row.created_by IS NOT NULL THEN');
-    const emit = code.indexOf('referral_joined');
-    const endIf = code.indexOf('END IF;', branch);
+    // would violate notifications.user_id NOT NULL, raise 23502 inside a SECURITY DEFINER
+    // function, and take the whole claim down.
+    //
+    // 🔴 CHECKING ONLY THE FIRST OCCURRENCE WOULD BE A HOLE. A later change that added a
+    // SECOND emit outside the branch — the exact 23502 the header warns about — would leave
+    // an indexOf-based guard green. Every occurrence is checked.
+    const branch = fn.indexOf('IF v_row.created_by IS NOT NULL THEN');
+    const endIf = fn.indexOf('END IF;', branch);
     expect(branch, 'the created_by branch is gone').toBeGreaterThan(-1);
     expect(endIf, 'the branch has no END IF').toBeGreaterThan(-1);
-    expect(emit).toBeGreaterThan(branch);
-    expect(emit).toBeLessThan(endIf);
+
+    const positions: number[] = [];
+    for (let i = fn.indexOf('referral_joined'); i !== -1; i = fn.indexOf('referral_joined', i + 1)) {
+      positions.push(i);
+    }
+    expect(positions.length, 'no referral_joined emit at all').toBeGreaterThan(0);
+    for (const at of positions) {
+      expect(at, `an emit at ${at} sits outside the created_by branch`).toBeGreaterThan(branch);
+      expect(at, `an emit at ${at} sits outside the created_by branch`).toBeLessThan(endIf);
+    }
   });
 
-  it('tolerates a missing or NULL display name', () => {
-    // Review Focus 5. A party with no connected_profiles row, or a NULL display_name, must
-    // still produce a notification rather than a NULL-propagated payload or no row at all.
-    expect(code).toMatch(/COALESCE\([^)]*display_name/);
+  it('tolerates a missing or NULL display name — BOTH ways it can be missing', () => {
+    // Review Focus 5, and the hole a code review measured in the first version of this guard:
+    // `COALESCE(cp.display_name, 'A member')` inside the query satisfies a loose regex on its
+    // own, so deleting BOTH post-SELECT fallbacks left this test green. Those two lines are
+    // the ones that handle "no connected_profiles row at all" — 22 of production's 36 users —
+    // where SELECT INTO leaves the variable NULL and no in-query COALESCE can see it.
+    expect(fn).toContain("COALESCE(cp.display_name, 'A member')");
+    expect(fn).toContain("v_inviter_name := COALESCE(v_inviter_name, 'A member');");
+    expect(fn).toContain("v_claimant_name := COALESCE(v_claimant_name, 'A member');");
+  });
+
+  describe('the statements the rewrite carries over unchanged', () => {
+    it('still locks the code row before reading it', () => {
+      // Without FOR UPDATE two simultaneous claims of one code can both pass the is_claimed
+      // check. Nothing about the notification change should touch this, and nothing did.
+      expect(fn).toMatch(/FROM connect\.invite_codes\s*\n\s*WHERE code = p_code\s*\n\s*FOR UPDATE;/);
+    });
+
+    it('still marks the code claimed', () => {
+      expect(fn).toMatch(/UPDATE connect\.invite_codes\s*\n\s*SET is_claimed = true/);
+      expect(fn).toContain('claimed_by = p_claimant_user_id');
+    });
+
+    it('still records the invite chain', () => {
+      expect(fn).toContain(
+        'INSERT INTO connect.invite_chains (inviter_id, invitee_id, invite_code_id)',
+      );
+    });
+
+    it('is still SECURITY DEFINER', () => {
+      expect(fn).toContain('SECURITY DEFINER');
+    });
+  });
+
+  it('ends with a post-verify gate that can fail the apply', () => {
+    // Repo rule (backend/migrations/CLAUDE.md): applied once, by hand, with no runner to
+    // check afterwards. Without a gate, a partial apply exits clean.
+    expect(code).toMatch(/DO \$[a-z_]*\$/);
+    expect(code).toMatch(/RAISE EXCEPTION 'CC_0615/);
+  });
+
+  it("explains where the deployed SET search_path came from", () => {
+    // 🔴 NO MIGRATION IN THIS REPO EVER SET IT. Migration 025 created this function with no
+    // search_path at all, and the two hardening passes (1066, CA_0350) do not name it — so
+    // production and the repo's SQL history already disagree about this function once. A
+    // reader comparing this file to 025 must not conclude that this file added it.
+    const header = sql
+      .split('\n')
+      .filter((line) => /^\s*--/.test(line))
+      .join('\n');
+    expect(header).toMatch(/search_path/);
+    expect(header).toMatch(/025/);
   });
 
   it('does not change the function signature or return shape', () => {

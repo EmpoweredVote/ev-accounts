@@ -76,12 +76,27 @@
 -- deleted in the same commit as this file. Leaving a second, differently-scaled penalty function
 -- in the schema beside the real one is how someone wires up the wrong one later.
 --
+-- VERIFIED AGAINST THE DEPLOYED BODY, 2026-12-15
+-- --------------------------------------------
+-- This file's function body, with the edits listed above backed OUT of it, was compared
+-- line by line against pg_get_functiondef from production: identical. So "this is the
+-- deployed body plus one intended change" is a measurement here, not a claim. Re-run that
+-- comparison immediately before applying if any time has passed — an apply nobody recorded
+-- is exactly how CC_0615's sibling drifted.
+--
 -- APPLY
 -- -----
 -- 🔴 HAND-APPLIED BY THE OPERATOR AFTER MERGE. The `db migration` workflow is inert.
 -- 🔴 WHAT CHANGES THE MOMENT THIS APPLIES: a sanction costs 1.00 instead of 0.25, so ten
 --    sanctioned invitees auto-suspend an inviter instead of forty. No account moves on apply
 --    day — all 14 sit at 10.00 — but the next sanction is four times what it was.
+
+-- 🔴 BOTH ALTER TABLEs BELOW TAKE ACCESS EXCLUSIVE ON connect.connected_profiles, WHICH
+--    BLOCKS READERS, NOT JUST WRITERS. The apply runner sets statement_timeout but no
+--    lock_timeout, so without this line the ALTER queues behind any conflicting lock and every
+--    reader of the table queues behind the ALTER. Fail fast instead; re-run when it is quiet.
+--    The table holds 14 rows, so validation itself is instant.
+SET LOCAL lock_timeout = '5s';
 
 CREATE OR REPLACE FUNCTION connect.sanction_invitee(p_invitee_id uuid, p_tr_delta numeric DEFAULT '-1.00'::numeric)
  RETURNS void
@@ -109,8 +124,12 @@ BEGIN
   WHERE  invitee_id = p_invitee_id
     AND  inviter_id = v_inviter_id;
 
+  -- 🔴 COALESCE ON THE DELTA IS NOT BELT-AND-BRACES. GREATEST and LEAST IGNORE NULL
+  --    arguments, so GREATEST(0.00, 10.00 + NULL) is 0.00 and LEAST(10.00, 0.00) is 0.00 —
+  --    a NULL delta would zero the rating and the arm below would suspend the inviter
+  --    outright. That is worse than the 23514 the clamp was added to prevent.
   UPDATE connect.connected_profiles
-  SET    tolerance_rating = LEAST(10.00, GREATEST(0.00, COALESCE(tolerance_rating, 10.00) + p_tr_delta)),
+  SET    tolerance_rating = LEAST(10.00, GREATEST(0.00, COALESCE(tolerance_rating, 10.00) + COALESCE(p_tr_delta, -1.00))),
          updated_at       = now()
   WHERE  user_id = v_inviter_id
   RETURNING tolerance_rating INTO v_new_tr;
@@ -135,12 +154,118 @@ BEGIN
 END;
 $function$;
 
-ALTER TABLE connect.connected_profiles
-  ADD CONSTRAINT connected_profiles_tolerance_rating_range
-  CHECK (tolerance_rating >= 0 AND tolerance_rating <= 10);
+-- Idempotent: there is no runner and no schema_migrations table here, so every migration must
+-- survive a second apply. Bare ADD CONSTRAINT raises 42710 the second time, which reads as a
+-- failure rather than as "already done".
+DO $constraints$
+BEGIN
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_constraint
+     WHERE conrelid = 'connect.connected_profiles'::regclass
+       AND conname  = 'connected_profiles_tolerance_rating_range'
+  ) THEN
+    ALTER TABLE connect.connected_profiles
+      ADD CONSTRAINT connected_profiles_tolerance_rating_range
+      CHECK (tolerance_rating >= 0 AND tolerance_rating <= 10);
+  END IF;
 
-ALTER TABLE connect.connected_profiles
-  ADD CONSTRAINT connected_profiles_veracity_rating_range
-  CHECK (veracity_rating >= 0 AND veracity_rating <= 10);
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_constraint
+     WHERE conrelid = 'connect.connected_profiles'::regclass
+       AND conname  = 'connected_profiles_veracity_rating_range'
+  ) THEN
+    ALTER TABLE connect.connected_profiles
+      ADD CONSTRAINT connected_profiles_veracity_rating_range
+      CHECK (veracity_rating >= 0 AND veracity_rating <= 10);
+  END IF;
+END
+$constraints$;
 
 DROP FUNCTION IF EXISTS connect.adjust_inviter_tolerance_rating(uuid);
+
+-- ---------------------------------------------------------------------------------------
+-- POST-VERIFY
+--
+-- 🔴 WITHOUT THIS, AN APPLY THAT DID ONLY PART OF THE WORK EXITS CLEAN. These migrations are
+--    applied once, by hand, with no runner to check them afterwards. Every gate below raises,
+--    which rolls the whole file back.
+-- ---------------------------------------------------------------------------------------
+DO $gate$
+DECLARE
+  v_def       text;
+  v_profiles  integer;
+  v_victim    uuid;
+  v_sqlstate  text;
+BEGIN
+  -- Gate A: the replacement took. A CREATE OR REPLACE that silently resolved to a different
+  -- overload would leave the old body live and nothing else here would notice.
+  SELECT pg_get_functiondef(p.oid) INTO v_def
+    FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace
+   WHERE n.nspname = 'connect' AND p.proname = 'sanction_invitee';
+  IF v_def IS NULL THEN
+    RAISE EXCEPTION 'CC_0614 gate A: connect.sanction_invitee does not exist after the replace';
+  END IF;
+  IF v_def NOT LIKE '%-1.00%' OR v_def NOT LIKE '%LEAST(10.00%'
+     OR v_def NOT LIKE '%COALESCE(tolerance_rating, 10.00)%' THEN
+    RAISE EXCEPTION 'CC_0614 gate A: the live body is not the new one — the old scale is still deployed';
+  END IF;
+  IF v_def LIKE '%COALESCE(tolerance_rating, 1.00)%' THEN
+    RAISE EXCEPTION 'CC_0614 gate A: the live body still carries the 0-1 scale fallback';
+  END IF;
+
+  -- Gate B: both constraints exist AND are validated. A NOT VALID constraint is a constraint
+  -- that does not check the rows already in the table, and it looks identical in a name list.
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_constraint
+     WHERE conrelid = 'connect.connected_profiles'::regclass
+       AND conname = 'connected_profiles_tolerance_rating_range' AND convalidated
+  ) THEN
+    RAISE EXCEPTION 'CC_0614 gate B: the tolerance_rating range constraint is missing or NOT VALID';
+  END IF;
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_constraint
+     WHERE conrelid = 'connect.connected_profiles'::regclass
+       AND conname = 'connected_profiles_veracity_rating_range' AND convalidated
+  ) THEN
+    RAISE EXCEPTION 'CC_0614 gate B: the veracity_rating range constraint is missing or NOT VALID';
+  END IF;
+
+  -- Gate C: the dead function is gone. Two differently-scaled penalty functions side by side
+  -- is how someone wires up the wrong one later.
+  IF EXISTS (
+    SELECT 1 FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace
+     WHERE n.nspname = 'connect' AND p.proname = 'adjust_inviter_tolerance_rating'
+  ) THEN
+    RAISE EXCEPTION 'CC_0614 gate C: connect.adjust_inviter_tolerance_rating still exists';
+  END IF;
+
+  -- Gate D — POSITIVE CONTROL. A constraint nothing has been watched failing against is a
+  -- constraint nobody has proved bites. Attempt an out-of-range write on a real row inside a
+  -- subtransaction, require 23514, and let the subtransaction roll it back.
+  SELECT user_id INTO v_victim
+    FROM connect.connected_profiles WHERE deleted_at IS NULL ORDER BY user_id LIMIT 1;
+  IF v_victim IS NULL THEN
+    RAISE EXCEPTION 'CC_0614 gate D: no profile row to run the control against';
+  END IF;
+  BEGIN
+    UPDATE connect.connected_profiles SET tolerance_rating = 11 WHERE user_id = v_victim;
+    RAISE EXCEPTION 'CC_0614 gate D FAILED: a tolerance_rating of 11 was accepted';
+  EXCEPTION WHEN check_violation THEN
+    v_sqlstate := SQLSTATE;   -- 23514, which is the pass
+  END;
+  IF v_sqlstate IS DISTINCT FROM '23514' THEN
+    RAISE EXCEPTION 'CC_0614 gate D: expected 23514 from the control, got %', v_sqlstate;
+  END IF;
+
+  -- Gate E: the control left nothing behind.
+  IF EXISTS (
+    SELECT 1 FROM connect.connected_profiles
+     WHERE tolerance_rating IS NOT NULL AND (tolerance_rating < 0 OR tolerance_rating > 10)
+  ) THEN
+    RAISE EXCEPTION 'CC_0614 gate E: a rating outside 0-10 survived the control';
+  END IF;
+
+  SELECT count(*) INTO v_profiles FROM connect.connected_profiles WHERE deleted_at IS NULL;
+  RAISE NOTICE 'CC_0614 OK: sanction_invitee now costs 1.00 per sanction on a 0-10 scale, clamped both ends; both range constraints present and validated; adjust_inviter_tolerance_rating dropped; % live profile(s) in range.', v_profiles;
+END
+$gate$;

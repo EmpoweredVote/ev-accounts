@@ -163,6 +163,28 @@ maybe('CC_0614 against a real database', () => {
     });
   });
 
+  it('a NULL delta does not zero the rating and suspend the inviter', async () => {
+    // 🔴 GREATEST AND LEAST IGNORE NULL ARGUMENTS. Without COALESCE(p_tr_delta, -1.00),
+    // GREATEST(0.00, 10.00 + NULL) is 0.00, LEAST(10.00, 0.00) is 0.00, and the suspend arm
+    // fires — a NULL argument would suspend the inviter outright. Found by code review.
+    await inSavepoint('null_delta', async () => {
+      await db.query(MIGRATION);
+      await setInviterTolerance('10.00');
+      await db.query('UPDATE connect.connected_profiles SET account_standing = $1 WHERE user_id = $2', [
+        'active',
+        inviter,
+      ]);
+      await db.query('SELECT connect.sanction_invitee($1, $2)', [invitee, null]);
+
+      expect(await toleranceOfInviter()).toBe('9.00');
+      const { rows } = await db.query(
+        'SELECT account_standing FROM connect.connected_profiles WHERE user_id = $1',
+        [inviter],
+      );
+      expect(rows[0].account_standing).toBe('active');
+    });
+  });
+
   it('an invitee with no chain row is a no-op', async () => {
     // Review Focus 3. The chain row is deleted inside the savepoint rather than hunting for a
     // member who happens to lack one, so the case does not depend on the shape of production.
