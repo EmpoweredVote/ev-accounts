@@ -1446,6 +1446,7 @@ def bill_readers_prompts_hold_no_people_and_no_guess(t):
             for want in ('How free is carry?', '5. Free.', '[g.fees] A fee waiver alone is direction only.', RD_TEXT[b], b, 'rung 1', 'no-rung', 'cannot-read',
                          f'{D}/{b}/reader-'):
                 assert want in text, (b, want)
+            assert cited_section(text).strip().endswith('(none)'), (b, 'no repeal: the law block is (none)')
     assert not os.path.exists(f'{D}/XX-HB-3-2025/reader-1.md'), 'an unflagged bill gets no reader'
     assert json.load(open(f'{D}/XX-HB-1-2025/reader-1.json'))['quote'] == 'OTHER-READER-SENTINEL', 'prompts never touches an answer'
     jobs = list(csv.DictReader(p.stdout.splitlines(), delimiter='\t'))
@@ -1727,6 +1728,157 @@ def bill_readers_redact_leaves_other_bills_full_ids_whole(t):
     for l in lines[:4] + lines[-1:]: assert l in one, ('another bill\'s id stays whole', l)
     for l in ('- [a bill] in lower case: OWN-LOWER.', '- [a bill] again: OWN-SPACE.'): assert l in one, ('the bill\'s own id is redacted', l)
     assert '-[a bill]-' not in one, 'no full id is left half redacted'
+
+
+# ---- the law a held bill repeals or deletes, in the reader prompt (cited-law spec step 5, Task 6) ----
+CR_HEAD = '### The law this bill repeals or deletes (NOT part of the bill)'
+CR_FL_TEXT = ('790.33 Field of regulation of firearms and ammunition preempted.— (1) PREEMPTION.— Except as expressly provided '
+              'by the State Constitution, LAW-WORDING-SENTINEL the Legislature hereby declares that it is occupying the whole field.')
+CR_FL_URL = 'https://www.flsenate.gov/Laws/Statutes/2019/790.33'
+CR_FL_DETAIL = 'the 2019 and 2020 editions, same wording'
+CR_FL_BILL, CR_FL_DATE = 'FL-H-1-2020', '2020-01-10'
+
+
+def cited_section(text):
+    """The {{CITED}} section of a reader prompt: from its heading to "## What to answer"."""
+    assert CR_HEAD in text, ('the law heading is in the prompt', text[-800:])
+    return text.split(CR_HEAD, 1)[1].split('## What to answer', 1)[0]
+
+
+def cited_readers_fixture(t, xx, bill, text, date=CR_FL_DATE):
+    """readers_fixture, plus one flagged bill of state xx (its instrument, bill-table-<xx>.json) and a --dates TSV
+    giving it `date` (None: no row)."""
+    os.makedirs(t); P, S, S5, _, R = readers_fixture(t, flagged=())
+    os.makedirs(f'{S}/instruments/state-{xx}', exist_ok=True)
+    json.dump({'title': 'An act relating to firearms', 'operative_text': text}, open(f'{S}/instruments/state-{xx}/{bill}.json', 'w'))
+    T = f'{S5}/bill-table-{xx}.json'
+    json.dump({'topic_key': 'tp', 'bills': {bill: {'rung': 3, 'deciding_words': text[:12], 'why': RD_WHY, 'flag': 'Is it rung 3 or 4?'}}}, open(T, 'w'))
+    open(f'{t}/dates.tsv', 'w').write('bill\tdate\tsource\n' + (f'{bill}\t{date}\thand\n' if date else ''))
+    return P, S, S5, T
+
+
+def cited_law_file(S, scope, key, citation, versions, cited_by):
+    d = f'{S}/law/{scope.replace(":", "-")}'; os.makedirs(d, exist_ok=True)
+    json.dump({'citation_key': key, 'scope': scope, 'citation': citation, 'versions': versions, 'cited_by': cited_by},
+              open(f'{d}/{key.replace(":", "-")}.json', 'w'))
+
+
+def cited_version(text=CR_FL_TEXT, kind='edition', frm='2019-07-03', until='2020-09-18', as_of=CR_FL_DATE, url=CR_FL_URL,
+                  detail=CR_FL_DETAIL, quote=None):
+    proof = {'kind': kind, 'detail': detail, 'url': url}
+    if frm: proof['from'] = frm
+    if quote: proof['quote'] = quote
+    return {'as_of': as_of, 'covers_until': until, 'proof': proof, 'text': text, 'url': url,
+            'provenance': {'fetched_by': 'cited_law.py prove', 'fetched_at': '2026-12-15T00:00:00Z', 'method': 'curl',
+                           'saved_copy': {'path': 'cited-law/raw/x.html', 'sha256': '0' * 64}}}
+
+
+def cited_dead_end(S, key, bill, date, age=10):
+    pf = cited_proof_module()
+    with open(f'{S}/dead-ends.jsonl', 'a') as fh:
+        fh.write(json.dumps({'at': (datetime.date.today() - datetime.timedelta(days=age)).isoformat(), 'scope': f'state:{key[:2]}',
+                             'query_or_url': pf.dead_end_prefix(key, bill, date) + 'nothing found', 'result': 'nothing', 'by': 'cited_law.py prove'}) + '\n')
+
+
+def cited_prompts(t, P, T, S, ok=True):
+    D = f'{t}/readers'
+    return run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--dates', f'{t}/dates.tsv', ok=ok), D
+
+
+@check
+def bill_readers_prompts_carry_the_cited_law(t):
+    """Cited-law spec step 5: a held bill that only repeals 790.33 shows the readers the section's proven wording from
+    before the bill, under its own heading (NOT part of the bill), with the proof, the date and the source URL. Both
+    prompts carry it; the bill-naming check still passes."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    cited_law_file(S, 'state:fl', 'fl:790.33', 's. 790.33, F.S.', [cited_version()], ['FL-H-9-2019'])
+    p, D = cited_prompts(t, P, T, S)
+    for n in (1, 2):
+        sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-{n}.md').read())
+        for want in ('It is not the\nbill\'s text: never quote it as your sentence.',
+                     f'- Section 790.33, Florida Statutes — {CR_FL_DETAIL}, before this bill ({CR_FL_DATE}).',
+                     f'  Source: {CR_FL_URL}', 'LAW-WORDING-SENTINEL', '```text'):
+            assert want in sec, (n, want, sec)
+        assert '(none)' not in sec, sec
+    one = open(f'{D}/{CR_FL_BILL}/reader-1.md').read()
+    assert ('The law section shows what the bill removes; decide what a Yes on the bill supports, and copy your sentence from the bill, '
+            'never from the law section.') in one, one[-1500:]
+
+
+@check
+def bill_readers_prompts_say_not_found(t):
+    """Cited-law spec step 5: a need with a dead end younger than 183 days for this key, bill and date, and no version
+    that covers the bill, reads "not found" and tells the reader to answer cannot-read if the bill needs it. A bill
+    with no date is resolved only by its own "no date" dead end."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    cited_dead_end(S, 'fl:790.33', CR_FL_BILL, CR_FL_DATE)
+    p, D = cited_prompts(t, P, T, S)
+    sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
+    want = ('- Section 790.33, Florida Statutes — not found: no wording proven to be from before this bill is on file. If the bill '
+            'cannot be read without it, answer cannot-read.')
+    assert want in sec and 'LAW-WORDING-SENTINEL' not in sec and '(none)' not in sec, sec
+    t2 = f'{t}/nodate'; P, S, S5, T = cited_readers_fixture(t2, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.', date=None)
+    cited_dead_end(S, 'fl:790.33', CR_FL_BILL, None)
+    p, D = cited_prompts(t2, P, T, S)
+    assert want in cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read()), 'no date: the "no date" dead end resolves it'
+
+
+@check
+def bill_readers_prompts_refuse_unlooked(t):
+    """Cited-law spec step 5: a held bill with a need that has neither a version covering its date nor a recent dead end
+    for this key, bill and date means the lookup step was skipped: exit 2, the message, nothing written. A version that
+    does not cover the date, a dead end 200 days old, or one for another bill does not count."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    msg = f'cited law not looked up for {CR_FL_BILL}: fl:790.33. Run cited_law.py needs / locate / prove first.'
+    for setup in ('nothing', 'version-not-covering', 'old-dead-end', 'other-bill-dead-end'):
+        if setup == 'version-not-covering':
+            v = cited_version(until='2019-12-31'); assert not cited_proof_module().covers(v, CR_FL_DATE), 'tamper: the version does not cover'
+            cited_law_file(S, 'state:fl', 'fl:790.33', 's. 790.33, F.S.', [v], ['FL-H-9-2019'])
+        if setup == 'old-dead-end': cited_dead_end(S, 'fl:790.33', CR_FL_BILL, CR_FL_DATE, age=200)
+        if setup == 'other-bill-dead-end': cited_dead_end(S, 'fl:790.33', 'FL-H-2-2020', CR_FL_DATE)
+        p, D = cited_prompts(t, P, T, S, ok=False)
+        assert p.returncode == 2 and msg in p.stderr, (setup, p.returncode, p.stdout, p.stderr)
+        assert not os.path.exists(D), (setup, 'nothing written')
+
+
+@check
+def bill_readers_prompts_label_the_subsection(t):
+    """Review Focus 4: a bill deletes subsection (h); the section is what is looked up, so the wording shown is the whole
+    section and the label names the subsection the bill deletes."""
+    bill, date = 'TN-SB-1-2023', '2023-01-20'
+    P, S, S5, T = cited_readers_fixture(t, 'tn', bill, CL_FORMS['tn'][bill], date=date)
+    url = 'https://www.capitol.tn.gov/x/39-17-1366'
+    whole = '39-17-1366 Title. (a) SUB-A-SENTINEL applies. (h) SUB-H-SENTINEL is the rule. (i) SUB-I-SENTINEL follows.'
+    v = cited_version(text=whole, kind='history', frm=None, until='2026-12-01', as_of=date, url=url, detail='the section history ends with Acts 1989',
+                      quote='Acts 1989, ch. 591, § 1.')
+    assert cited_proof_module().covers(v, date), 'fixture: the version covers the bill'
+    cited_law_file(S, 'state:tn', 'tn:39-17-1366', 'TCA 39-17-1366', [v], [])
+    p, D = cited_prompts(t, P, T, S)
+    sec = cited_section(open(f'{D}/{bill}/reader-1.md').read())
+    assert f'Section 39-17-1366(h), subsection (h) — the section history ends with Acts 1989, before this bill ({date}).' in sec, sec
+    for want in ('SUB-A-SENTINEL', 'SUB-H-SENTINEL', 'SUB-I-SENTINEL'): assert want in sec, (want, 'the whole section', sec)
+
+
+@check
+def bill_readers_prompts_scrub_the_law(t):
+    """Cited-law spec step 5: the law's wording goes through the same person scrub as the rest of the prompt, and the
+    blindness check runs over it."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    cited_law_file(S, 'state:fl', 'fl:790.33', 's. 790.33, F.S.', [cited_version(text=CR_FL_TEXT + ' Named for Ann Quillfeather (p-7f3a9c01).')], [])
+    assert 'Ann Quillfeather' in open(f'{S}/law/state-fl/fl-790.33.json').read(), 'tamper: a roster name is in the law'
+    p, D = cited_prompts(t, P, T, S)
+    sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
+    assert 'Named for [a person] ([a person]).' in sec and 'Quillfeather' not in sec and 'p-7f3a9c01' not in sec, sec
+
+
+@check
+def bill_readers_prompts_cut_the_law_at_30000(t):
+    """Cited-law spec step 5 (size): the law block is cut at 30,000 characters in all, and says so."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    cited_law_file(S, 'state:fl', 'fl:790.33', 's. 790.33, F.S.', [cited_version(text=CR_FL_TEXT + ' word' * 9000)], [])
+    p, D = cited_prompts(t, P, T, S)
+    sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
+    assert 'cut at 30,000 characters' in sec and len(sec) < 30_600 and sec.count('```') % 2 == 0, (len(sec), sec[-400:])
 
 CL_KY = ('The following KRS section is repealed: 237.115 Construction of KRS 237.110 -- Prohibition by local government units of '
          'carrying concealed deadly weapons in governmental buildings -- Restriction on criminal penalties.')

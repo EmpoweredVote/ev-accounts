@@ -7,8 +7,11 @@ Blindness: this prompt never holds a person (id or name), the other reader's ans
 (`why`, the proposed rung, `deciding_words`, and the flag's own words: {{QUESTION}} is one fixed line chosen by the
 flag's category). `bill_readers.py` refuses to write a prompt that holds a person or the `why`.
 Slots: {{TOPIC_KEY}} {{LADDER_TEXT}} {{RUNGS}} {{RULINGS}} {{BILL_ID}} {{QUESTION}} {{TEXT_KIND}} {{TITLE}} {{TEXT}} {{FULL_KIND}}
-{{FULL}} {{OUT}}. {{FULL}} is the saved copy of the whole bill, change marks kept where the copy has them (second
-calibration, 2026-12-12: the stored excerpt often lacked what decided the answer).
+{{FULL}} {{CITED}} {{OUT}}. {{FULL}} is the saved copy of the whole bill, change marks kept where the copy has them (second
+calibration, 2026-12-12: the stored excerpt often lacked what decided the answer). {{CITED}} is the wording, from before
+the bill, of each section the bill repeals or deletes, proven by `cited_law.py prove`, or "not found", or "(none)" when
+the bill repeals nothing (cited-law spec 2026-12-15, step 5). `bill_readers.py` refuses to write a prompt for a bill
+whose cited sections were not looked up.
 -->
 # Read one bill: which rung does a Yes support?
 
@@ -46,10 +49,19 @@ apply by the id in square brackets at the start of its line.
 {{FULL}}
 ```
 
+### The law this bill repeals or deletes (NOT part of the bill)
+
+This is the wording of each cited section as it stood before this bill, from the official source. It is not the
+bill's text: never quote it as your sentence.
+
+{{CITED}}
+
 ## What to answer
 
 Decide what a **Yes** on this bill supports, from the text above alone: the operative text and the whole bill. Where the
-whole bill shows a change the operative text does not (a struck or added word), the whole bill decides. Exactly one of:
+whole bill shows a change the operative text does not (a struck or added word), the whole bill decides.
+The law section shows what the bill removes; decide what a Yes on the bill supports, and copy your sentence from the bill, never from the law section.
+Exactly one of:
 
 - `rung 1` … `rung {{RUNGS}}`: a Yes supports that rung of the ladder.
 - `no-rung`: a Yes supports no rung (the bill shows a direction only, is off the question, or is too mixed to place).

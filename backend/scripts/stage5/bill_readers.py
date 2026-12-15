@@ -4,6 +4,7 @@ by two separate Opus agents instead of stopping the run for Chris (stop 1). They
 
 usage: python3 -I scripts/stage5/bill_readers.py prompts   --profile <json> --table <bill-table-xx.json> --out <dir>
                                                            [--store <dir>] [--state xx] [--worktree <dir>]
+                                                           [--ds <dir>] [--dates <tsv>]
        python3 -I scripts/stage5/bill_readers.py settle    --profile <json> --table <bill-table-xx.json> --dir <dir>
                                                            --research <dir> [--store <dir>] [--state xx]
        python3 -I scripts/stage5/bill_readers.py calibrate --truth <tsv> --dir <dir> (--profile <json> | --rungs <n>)
@@ -35,6 +36,16 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            written. No roster: exit 2 (the scrub would be blind). A bill with no instrument file: exit 2. A prompt
            over 400,000 bytes (the wave passes it on the command line) is skipped with a warning: that bill stays
            flagged, and `settle` reports it.
+           The law the bill repeals or deletes (cited-law spec 2026-12-15, step 5): cited_block() finds the bill's needs
+           (cited_law.find_needs) and its date (cited_law.bill_date, from --ds then --dates, as `cited_law.py needs`).
+           Each need shows the store's version (<store>/law/<scope>/<key>.json) that _cited_proof.covers() that date:
+           "<citation>[, <unit>] — <proof detail>, before this bill (<date>).", its Source URL and its whole wording
+           (for a deleted subsection, the whole section, labelled with the subsection); or, with a dead end younger
+           than 183 days for that key, bill and date in <store>/dead-ends.jsonl, "not found ... answer cannot-read".
+           A bill with no needs gets "(none)". The block is cut at CITED_MAX (30,000) characters, said so, goes
+           through the person scrub, and counts as the bill's own section for the bill-naming check. A need with
+           neither a covering version nor a dead end means the lookup was skipped: exit 2, nothing written,
+           "cited law not looked up for <bill>: <keys>. Run cited_law.py needs / locate / prove first."
 settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill still flagged:
              {"bill": str, "answer": "rung 1".."rung <rungs>"|"no-rung"|"cannot-read", "quote": str, "rulings": [id]}
            agree       `bill_table.py settle <bill> --answer "readers agree: <answer>" --by readers --quotes <dir>/<bill>`,
@@ -78,6 +89,7 @@ USAGE = 'bill_readers.py prompts|settle|calibrate (see the file header)'
 TEMPLATE = 'stage5-bill-reader-prompt.md'
 MAX_PROMPT = 400_000
 FULL_MAX = 60_000   # characters of the saved whole-bill copy put in a prompt (second calibration, 2026-12-12)
+CITED_MAX = 30_000  # characters of the {{CITED}} block in all (cited-law spec step 5)
 SAVED_ROOT = os.path.expanduser('~/Documents/GitHub')   # a saved_copy path is relative to it (".planning/research/...")
 PERSON = '[a person]'
 SUFFIX = {'jr', 'jr.', 'sr', 'sr.', 'ii', 'iii', 'iv', 'v'}
@@ -273,6 +285,45 @@ def for_the_runner(row):
     return row.get('per_vote') is not None or bool(EARLIER.search(row.get('flag') or ''))
 
 
+# ---- the law a held bill repeals or deletes (cited-law spec 2026-12-15, step 5) ----
+
+CITED_FOUND = '- {label} — {detail}, before this bill ({date}).'
+CITED_NOT_FOUND = ('- {label} — not found: no wording proven to be from before this bill is on file. If the bill cannot be read '
+                   'without it, answer cannot-read.')
+
+
+def cited_block(bill, inst, store, ds, dates, state=None):
+    """(block text or "(none)", unresolved citation keys) for one bill. Each need of cited_law.find_needs is shown with a
+    stored version that _cited_proof.covers() the bill's date (its proof detail, source URL and whole wording: for a
+    deleted subsection, the whole section, labelled with the subsection), or as "not found" when a dead end younger than
+    183 days is on file for that key, bill and date (a bill with no date: its "no date" dead end). A need with neither is
+    unresolved: the lookup was skipped. Cut at CITED_MAX characters in all, said so."""
+    import cited_law, _cited_proof as pf
+    needs, _ = cited_law.find_needs(bill, inst.get('operative_text') or '', state)
+    if not needs: return '(none)', []
+    d = cited_law.bill_date(bill, ds, dates)
+    items, unresolved = [], []
+    for n in needs:
+        key, unit = n['citation_key'], n['unit']
+        label = n['citation'] + ('' if unit in ('section', 'act') else f', {unit}')
+        law = pf.load_law(store, n['scope'], key)
+        vs = [v for v in (law or {}).get('versions') or [] if d and pf.covers(v, d)]
+        if vs:
+            v = max(vs, key=lambda v: (v.get('provenance') or {}).get('fetched_at') or '')
+            body = '\n'.join('  ' + l if l else l for l in (v.get('text') or '').split('\n'))
+            items.append(CITED_FOUND.format(label=label, detail=v['proof']['detail'], date=d)
+                         + f'\n  Source: {v["url"]}\n  ```text\n{body}\n  ```')
+        elif pf.recent_dead_end(store, key, bill, d):
+            items.append(CITED_NOT_FOUND.format(label=label))
+        elif key not in unresolved: unresolved.append(key)
+    block = '\n'.join(items)
+    if len(block) > CITED_MAX:
+        block = block[:CITED_MAX]
+        if block.count('```') % 2: block += '\n  ```'
+        block += f'\n\n(The law above is cut at {CITED_MAX:,} characters; the rest is not shown.)'
+    return block, unresolved
+
+
 def fill(T, vals):
     slots = set(re.findall(r'\{\{([A-Z_]+)\}\}', T))
     if slots - set(vals): die(f'{TEMPLATE}: slot(s) with no value: {", ".join(sorted(slots - set(vals)))}. Nothing written.')
@@ -297,7 +348,8 @@ def prompts():
     gone = [b for b in flagged if b not in paths]
     if gone: die(f'{len(gone)} flagged bill(s) have no instrument file in {store}, e.g. {gone[0]}. Nothing written.')
     T = sp.template(sp.worktree(), TEMPLATE)
-    made, skipped, faults, faults_warn = {}, [], [], []
+    made, skipped, faults, faults_warn, unlooked = {}, [], [], [], []
+    ds, dates = opt('--ds'), opt('--dates')
     for b in flagged:
         row, inst = table['bills'][b], json.load(open(paths[b]))
         rosters, ids, names = people(S, inst)
@@ -316,13 +368,16 @@ def prompts():
         if label: faults_warn.append(f'STORE NOTE {b}: {label.split(":")[0]}')
         vals['FULL_KIND'] = (f'The whole bill, from the saved copy. {note}' if whole is not None else f'No whole-bill copy: {note}.')
         vals['FULL'] = scrub(whole) if whole is not None else '(none)'
+        cited, open_keys = cited_block(b, inst, store, ds, dates, xx)
+        if open_keys: unlooked.append(f'cited law not looked up for {b}: {", ".join(open_keys)}. Run cited_law.py needs / locate / prove first.')
+        vals['CITED'] = scrub(cited)
         texts = {}
         for n in (1, 2):
             vals['OUT'] = os.path.join(out, b, f'reader-{n}.json')
             texts[n] = fill(T, vals)
         why = (row.get('why') or '').strip()
         # the bill may be named only in its own section (id, title, text, the file to write): render without those
-        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'OUT': ''})
+        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
         if pat.search(rest): faults.append(f'{b}: the bill is still named outside its own section ("{pat.search(rest).group(0)}")')
         for n, text in texts.items():
             left = [p.pattern for p in full if p.search(text)]
@@ -330,6 +385,7 @@ def prompts():
             if len(why) >= 8 and why.lower() in text.lower(): faults.append(f'{b} reader-{n}: the table author\'s why is in the prompt')
         if len(texts[1].encode()) > MAX_PROMPT: skipped.append(b); continue
         made[b] = texts
+    if unlooked: die('\n'.join(unlooked) + '\nNothing written.')
     if faults: die('blindness check failed:\n  ' + '\n  '.join(faults) + '\nNothing written.')
     jobs = ['name\tprompt_file\tmodel\ttools']
     for b, texts in made.items():
