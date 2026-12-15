@@ -1946,6 +1946,132 @@ def cited_law_needs_dates_from_history_for_one_text(t):
     assert 'DATE FL-H-100-2020 2020-01-10 history-first-action' in err and 'NO DATE FL-H-200-2020' in err, err
 
 
+def cited_page_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_cited_page'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+CP_START = 'Field of regulation; firearms and ammunition regulation exclusive to state'
+CP_END = 'is a violation of this section.'
+CP_MID = ('Except as expressly provided by the State Constitution or general law, the Legislature occupies the whole field of regulation of firearms and ammunition, '
+          'including the purchase, sale, transfer, taxation, manufacture, ownership, possession, storage, and transportation thereof.')
+
+
+def cp_page(path, heading='790.33', mid=CP_MID, pad=0):
+    """A statute page fixture: site chrome, the heading, two paragraphs, a footer. `pad` adds that many characters to the body."""
+    body = (f'<html><head><title>Statutes</title><script>var captcha_free = 1;</script></head><body><div class="nav">Online Sunshine Home Search Statutes {"x " * 700}</div>'
+            f'<h2><b>{heading}</b> {CP_START}.</h2><p>(1) {mid}{" word" * (pad // 5)}</p><p>(2) Any such regulation {CP_END}</p>'
+            f'<div class="foot">History.; s. 1, ch. 87-23; {"y " * 300}</div></body></html>')
+    open(path, 'w').write(body); return path
+
+
+@check
+def cited_page_extracts_the_wording_between_anchors(t):
+    """Spec step 3 item 3: the wording is the page's own text from start_words through end_words, inclusive."""
+    cp = cited_page_module(); os.makedirs(t)
+    text, marks = cp.page_text(cp_page(f'{t}/p.html'))
+    assert marks is False, marks
+    got = cp.extract(text, '790.33', CP_START, CP_END)
+    assert got.startswith(CP_START) and got.endswith(CP_END), got
+    assert 'Legislature occupies the whole field' in got and 'Online Sunshine' not in got and 'ch. 87-23' not in got, got
+    # curly quotes, dashes and runs of spaces normalise the same way on anchors and page
+    open(f'{t}/q.html', 'w').write('<p>790.33 Field – of   “regulation”' + ' ' * 5 + 'one two three</p>' + '<p>filler</p>' * 400)
+    t2, _ = cp.page_text(f'{t}/q.html')
+    assert cp.extract(t2, '790.33', 'Field - of "regulation" one', 'two three') == 'Field - of "regulation" one two three'
+    # the change marks of a saved bill are reported
+    open(f'{t}/m.html', 'w').write('<p>790.33 Field of <s>old</s> <u>new</u> words</p>' + '<p>filler</p>' * 400)
+    assert cp.page_text(f'{t}/m.html')[1] is True
+
+
+@check
+def cited_page_refuses_an_anchor_not_on_the_page(t):
+    """The anchors must each occur exactly once, start before end: a missing, repeated or reversed anchor is refused."""
+    cp = cited_page_module(); os.makedirs(t)
+    text, _ = cp.page_text(cp_page(f'{t}/p.html'))
+    def refused(start, end, word):
+        try: cp.extract(text, '790.33', start, end)
+        except cp.ProofError as e: assert word in str(e), (word, str(e)); return
+        raise AssertionError(f'extract accepted start={start!r} end={end!r}')
+    refused('Preemption of everything', CP_END, 'start_words')
+    refused(CP_START, 'is a crime of this section.', 'end_words')
+    assert text.count('regulation') > 1; refused('regulation', CP_END, 'start_words')   # occurs more than once
+    refused('Any such regulation', CP_START, 'order')           # end before start
+
+
+@check
+def cited_page_refuses_a_page_that_is_not_the_section(t):
+    """Review Focus 1: a search-results page (or an edition index served with HTTP 200) can hold the anchor words but not
+    as the section: the cited number is not in the 300 characters before start_words. The control tampers a
+    copy of the tool to look at the whole page and must watch this check fail."""
+    cp = cited_page_module(); os.makedirs(t)
+    text, _ = cp.page_text(cp_page(f'{t}/p.html', heading='Search results for section 790'))
+    # the number does appear on the page, far from the anchors: the window, not the page, is what refuses
+    text = '790.33 ' + text; assert text.index('790.33') < text.index(CP_START) - 300, 'fixture: number must be out of the window'
+    try: cp.extract(text, '790.33', CP_START, CP_END)
+    except cp.ProofError as e: assert '790.33' in str(e) and 'heading' in str(e), str(e)
+    else: raise AssertionError('extract accepted a page whose heading does not carry the cited number')
+    # a number that merely starts a longer number is not the cited section
+    text2, _ = cp.page_text(cp_page(f'{t}/r.html', heading='790.331'))
+    try: cp.extract(text2, '790.33', CP_START, CP_END)
+    except cp.ProofError: pass
+    else: raise AssertionError('790.331 was taken for 790.33')
+
+
+@check
+def cited_page_refuses_a_waf_page(t):
+    """Never judge a fetch by status: a 200-byte 'Request Rejected' page, a long page that says Access Denied, and a
+    captcha page all refuse; a real page saves with its sha256. file:// works only in test mode."""
+    cp = cited_page_module(); os.makedirs(t)
+    open(f'{t}/tiny.html', 'w').write('<html><body>Request Rejected</body></html>')
+    waf = '<html><head><title>Blocked</title></head><body><h1>Access Denied</h1><p>' + 'Your request was blocked. ' * 150 + '</p></body></html>'
+    open(f'{t}/waf.html', 'w').write(waf)
+    open(f'{t}/cap.html', 'w').write('<html><body><p>Please complete the CAPTCHA to continue.</p>' + '<p>filler text here</p>' * 200 + '</body></html>')
+    for name in ('tiny', 'waf', 'cap'):
+        try: cp.fetch(f'file://{t}/{name}.html', f'{t}/out', f'{name}.html')
+        except cp.ProofError: assert not os.path.exists(f'{t}/out/{name}.html'), f'{name}: a refused page was saved'
+        else: raise AssertionError(f'fetch accepted the {name} page')
+    page = cp_page(f'{t}/ok.html')
+    path, sha = cp.fetch(f'file://{page}', f'{t}/out', 'ok.html')
+    assert path == f'{t}/out/ok.html' and sha == hashlib.sha256(open(page, 'rb').read()).hexdigest() == hashlib.sha256(open(path, 'rb').read()).hexdigest(), (path, sha)
+    # a bare 'captcha' inside a script of a real page does not refuse it (the page above carries one)
+    old = os.environ.pop('STAGE5_TEST')
+    try:
+        try: cp.fetch(f'file://{page}', f'{t}/out2', 'ok.html')
+        except cp.ProofError as e: assert 'file' in str(e), str(e)
+        else: raise AssertionError('file:// was allowed outside test mode')
+    finally: os.environ['STAGE5_TEST'] = old
+
+
+@check
+def cited_page_refuses_an_unlisted_host(t):
+    """The closed host list: the legislature's own hosts, a subdomain of one, never an archive, Justia, Casetext, Lexis, or
+    a look-alike (evilflsenate.gov, flsenate.gov.evil.com, user@ tricks), and not plain http to a file or another scheme."""
+    cp = cited_page_module()
+    yes = [('fl', 'https://www.flsenate.gov/Laws/Statutes/2019/790.33'), ('fl', 'http://flsenate.gov/x'), ('us', 'https://uscode.house.gov/view.xhtml?req=18'),
+           ('us', 'https://www.govinfo.gov/content/pkg/x.pdf'), ('wa', 'https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.290'),
+           ('tn', 'https://sos.tn.gov/x'), ('oh', 'https://codes.ohio.gov/ohio-revised-code/section-9.68'), ('oh', 'https://legislature.ohio.gov/x')]
+    no = [('fl', 'https://law.justia.com/codes/florida/title-xlvi/chapter-790/section-790-33/'), ('fl', 'https://web.archive.org/web/2019/https://www.flsenate.gov/x'),
+          ('fl', 'https://evilflsenate.gov/x'), ('fl', 'https://flsenate.gov.evil.com/x'), ('fl', 'https://www.flsenate.gov@evil.com/x'),
+          ('fl', 'https://evil.com/?u=www.flsenate.gov'), ('fl', 'ftp://www.flsenate.gov/x'), ('fl', 'file:///etc/passwd'), ('fl', 'https://www.revisor.mn.gov/x'),
+          ('mn', 'https://casetext.com/x'), ('us', 'https://law.cornell.edu/x'), ('zz', 'https://www.flsenate.gov/x'), ('fl', ''), ('fl', 'not a url')]
+    bad = [(s, u, cp.host_ok(s, u)) for s, u in yes if not cp.host_ok(s, u)] + [(s, u, cp.host_ok(s, u)) for s, u in no if cp.host_ok(s, u)]
+    assert not bad, bad
+    assert set(cp.ALLOWED_HOSTS) == {'fl', 'mn', 'or', 'ut', 'me', 'oh', 'ky', 'tn', 'sc', 'wa', 'ca', 'us'}, sorted(cp.ALLOWED_HOSTS)
+
+
+@check
+def cited_page_cuts_at_12000(t):
+    """A section longer than the cap is cut at 12,000 characters and says so; a shorter one is not; the cap is a parameter
+    (`prove` passes 60,000 for an act)."""
+    cp = cited_page_module(); os.makedirs(t)
+    text, _ = cp.page_text(cp_page(f'{t}/p.html', pad=20000))
+    got = cp.extract(text, '790.33', CP_START, CP_END)
+    assert got.startswith(CP_START) and got[:12000] == cp.norm(got[:12000]) and len(got) > 12000 and got[12000:] == cp.CUT_NOTE % 12000, (len(got), got[12000:])
+    assert len(cp.extract(text, '790.33', CP_START, CP_END, cap=60000)) < 60000 and cp.CUT_NOTE % 60000 not in cp.extract(text, '790.33', CP_START, CP_END, cap=60000)
+    short, _ = cp.page_text(cp_page(f'{t}/s.html'))
+    assert cp.CUT_NOTE % 12000 not in cp.extract(short, '790.33', CP_START, CP_END)
+
+
 @check
 def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
     """Maine 2026-11-20 (runner: "Both, with the flag"): a Yea to accept a Majority Ought Not to Pass report is a vote
