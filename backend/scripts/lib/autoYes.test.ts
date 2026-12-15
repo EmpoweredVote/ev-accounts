@@ -1,9 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { requiredLogEntries } from './autoYesTestkit.js';
 import { createHash } from 'node:crypto';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { AUTO_CONDITIONS, applyAllowance, autoRecorded, checkAuto, verifyAutoLog, type AutoSet } from './autoYes.js';
+import { AUTO_CONDITIONS, AUTO_REQUIRED, STANCE_PIPELINE_EDITOR_ID, applyAllowance, autoRecorded, checkAuto, verifyAutoLog, type AutoSet } from './autoYes.js';
 
 const AE = '99999999-8888-7777-6666-555555555555';
 const ED = '11111111-2222-3333-4444-555555555555';
@@ -17,11 +18,12 @@ function switchFile(status: string) {
 }
 /** A log as auto_yes.py writes it: every condition of the set held, a.txt hashed, held.txt absent, a glob. */
 function writeLog(set: AutoSet, edit: (log: any) => void = () => {}, dir = B): string {
+  const req = requiredLogEntries(set, dir);
   const log: any = {
     set, version: 1, ruling: 'process.draft-writes-free', at: '2026-12-12T00:00:00+00:00',
     conditions: AUTO_CONDITIONS[set].map((name) => ({ name, held: true, examined: 2, detail: 'ok' })),
-    files: { 'a.txt': sha(join(dir, 'a.txt')), 'held.txt': 'absent', '../shared.txt': sha(join(dir, '..', 'shared.txt')) },
-    globs: { 'claude-checks/*.json': ['claude-checks/x.json'] },
+    files: { ...req.files, 'a.txt': sha(join(dir, 'a.txt')), 'held.txt': 'absent', '../shared.txt': sha(join(dir, '..', 'shared.txt')) },
+    globs: { ...req.globs, 'claude-checks/*.json': ['claude-checks/x.json'] },
     rulings: { switch: on, own_words: set === 'batch-approve' ? join(root, 'own.md') : null }, ok: true,
   };
   edit(log);
@@ -136,6 +138,23 @@ describe('verifyAutoLog (mirrors auto_yes.py verify_log)', () => {
   });
 });
 
+describe('verifyAutoLog: a log must hash the files its set rests on (final review 2026-12-15)', () => {
+  it('refuses a hand-written log that hashed one unrelated file, and a log missing one required file', () => {
+    for (const set of ['batch-write', 'batch-approve', 'summary-write', 'source-batch'] as const) {
+      expect(verifyAutoLog(writeLog(set), set, B)).toMatchObject({ ok: true });
+      const forged = writeLog(set, (l) => { l.files = { 'a.txt': sha(join(B, 'a.txt')) }; l.globs = {}; });
+      expect(Object.keys(JSON.parse(readFileSync(forged, 'utf8')).files)).toEqual(['a.txt']);
+      const r = verifyAutoLog(forged, set, B) as { ok: boolean; problems: string[] };
+      expect(r.ok).toBe(false);
+      for (const f of AUTO_REQUIRED[set].files) expect(r.problems).toContain(`the log does not hash ${f}, which every ${set} check reads`);
+      for (const g of AUTO_REQUIRED[set].globs) expect(r.problems).toContain(`the log does not list the files matching ${g}`);
+      const one = writeLog(set, (l) => { delete l.files['season.json']; delete l.files['PREVIEW.md']; });
+      const want = AUTO_REQUIRED[set].files.filter((f) => f === 'season.json' || f === 'PREVIEW.md').map((f) => `the log does not hash ${f}, which every ${set} check reads`);
+      expect((verifyAutoLog(one, set, B) as { problems: string[] }).problems).toEqual(want);
+    }
+  });
+});
+
 describe('checkAuto: the editor id and the log, before any database connection', () => {
   it('passes with the automatic editor id and a good log', () => {
     const L = writeLog('summary-write');
@@ -148,6 +167,24 @@ describe('checkAuto: the editor id and the log, before any database connection',
     expect(checkAuto({ logPath: L, sets: ['summary-write'], baseDir: B, editorId: null })).toMatchObject({ ok: false });
     delete process.env.EV_AUTO_EDITOR_ID;
     expect(checkAuto({ logPath: L, sets: ['summary-write'], baseDir: B, editorId: AE })).toMatchObject({ ok: false, problems: [expect.stringMatching(/EV_AUTO_EDITOR_ID is not set/)] });
+  });
+  it('outside test mode refuses any EV_AUTO_EDITOR_ID but the service editor row (final review 2026-12-15)', () => {
+    const L = writeLog('summary-write');
+    const saved = { VITEST: process.env.VITEST, STAGE5_TEST: process.env.STAGE5_TEST };
+    delete process.env.VITEST; delete process.env.STAGE5_TEST;
+    try {
+      // a person's id copied into EV_AUTO_EDITOR_ID and passed as --editor-id: the env check alone let it through
+      process.env.EV_AUTO_EDITOR_ID = ED;
+      const r = checkAuto({ logPath: L, sets: ['summary-write'], baseDir: B, editorId: ED });
+      expect(r.ok).toBe(false);
+      expect((r as { problems: string[] }).problems).toContainEqual(expect.stringMatching(new RegExp(`not the automatic writer's editor row ${STANCE_PIPELINE_EDITOR_ID}`)));
+      process.env.EV_AUTO_EDITOR_ID = STANCE_PIPELINE_EDITOR_ID;
+      const ok = checkAuto({ logPath: L, sets: ['summary-write'], baseDir: B, editorId: STANCE_PIPELINE_EDITOR_ID });
+      expect((ok as { problems?: string[] }).problems ?? []).not.toContainEqual(expect.stringMatching(/editor row/));
+    } finally {
+      for (const [k, v] of Object.entries(saved)) if (v === undefined) delete process.env[k]; else process.env[k] = v;
+      process.env.EV_AUTO_EDITOR_ID = AE;
+    }
   });
   it('accepts any of the allowed sets, and refuses a set outside them', () => {
     const L = writeLog('batch-write');

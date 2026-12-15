@@ -3,7 +3,8 @@
 blocked_by(topic, research, repo_root=None, local_root=None) -> the id that blocks the topic, or None.
 
 A topic is blocked when it has (1) an open waiting item with `blocks: "topic"` in <research>/waiting.jsonl (<research> is
-the topic's s3-prep-<key> folder; waiting.py reads it), or (2) an open ladder proposal in the rulings store whose scope
+the topic's s3-prep-<key> folder; waiting.py reads it), or in the research root's waiting.jsonl naming the topic or
+`all`, or (2) an open ladder proposal in the rulings store whose scope
 names the topic or `all`. A blocked topic keeps searching but does not code or write (run_state.py), and next_step.py
 skips it. The id returned is the waiting item's id or the proposal's id; waiting items are looked at first, then
 proposals in id order.
@@ -15,6 +16,13 @@ STAGE5_RULINGS_REPO and STAGE5_RULINGS_LOCAL replace the two roots ONLY in test 
 check_tools.py); outside it a set override is ignored. Stdlib only.
 """
 import glob, os, re, sys
+
+
+def _val(v):
+    """A front-matter value without a YAML comment (`status: proposed  # waiting` is `proposed`, as js-yaml reads it in
+    store.ts) and without quotes. A bare `# ...` value is empty."""
+    v = re.sub(r'(^|\s+)#.*$', '', v).strip()
+    return v.strip('\'"')
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, _HERE)  # -I drops the script dir
@@ -55,19 +63,19 @@ def front(path):
         if re.match(r'\S', ln):
             in_scope, in_topics = ln.startswith('scope:'), False
             m = re.match(r'(id|status|kind):\s*(.*?)\s*$', ln)
-            if m: fm[m.group(1)] = m.group(2).strip('\'"')
+            if m: fm[m.group(1)] = _val(m.group(2))
             continue
         if not in_scope: continue
         m = re.match(r'\s+topics:\s*(.*?)\s*$', ln)
         if m:
-            v = m.group(1)
+            v = _val(m.group(1)) if not m.group(1).lstrip().startswith('[') else re.sub(r'\s+#.*$', '', m.group(1))
             in_topics = not v
             if v.startswith('['): topics = [x.strip().strip('\'"') for x in v.strip('[]').split(',') if x.strip()]
             elif v: topics = v.strip('\'"')
             else: topics = []
             continue
         m = re.match(r'\s+-\s*(.*?)\s*$', ln)
-        if m and in_topics and isinstance(topics, list): topics.append(m.group(1).strip('\'"'))
+        if m and in_topics and isinstance(topics, list): topics.append(_val(m.group(1)))
         elif re.match(r'\s+\S', ln): in_topics = False
     if not fm.get('id'): raise Unreadable('no id line')
     if fm.get('status') == 'proposed' and fm.get('kind') == 'ladder' and not (topics == 'all' or (isinstance(topics, list) and topics)):
@@ -99,6 +107,13 @@ def blocked_reason(topic, research, repo_root=None, local_root=None):
     except waiting.BadList as e: return 'unreadable:waiting.jsonl', f'waiting.jsonl unreadable: {e}'
     for it in items:
         if it.get('blocks') == 'topic': return it['id'], f'waits on {it["id"]}'
+    # the research root's own list (the folder holding s3-prep-<key>), which `npm run waiting` also reads: an item there
+    # for this topic or for `all` that blocks the topic blocks it here too (final review 2026-12-15)
+    root = os.path.dirname(os.path.abspath(research))
+    try: items = waiting.open_items(root)
+    except waiting.BadList as e: return 'unreadable:waiting.jsonl', f'{waiting.path_of(root)} unreadable: {e}'
+    for it in items:
+        if it.get('blocks') == 'topic' and it.get('topic') in (topic, 'all'): return it['id'], f'waits on {it["id"]}'
     ids, why = open_ladder_proposals(topic, repo_root, local_root)
     if not ids: return None, ''
     i = ids[0]
