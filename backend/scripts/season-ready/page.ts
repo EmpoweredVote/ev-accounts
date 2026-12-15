@@ -53,7 +53,7 @@ export function renderSeasonPage(s: SeasonState): string {
     ...DRAFT_READ_CHECKS.map((c) => `- \`${c}\``), '');
   const sc = s.scorecard;
   L.push('## Scorecard', '', sc
-    ? `Runs ${sc.rows} · questions to Chris ${sc.questions} · proposals ${sc.proposals} · waits of 5 min or more ${sc.waits} · cost ${sc.weightedUnits.toFixed(1)} weighted units · ${sc.hours.toFixed(1)} hours`
+    ? `**Chris's items this season: ${sc.chrisItems}** (questions ${sc.questions} + proposals ${sc.proposals}, each proposal once) · runs ${sc.rows} · waits of 5 min or more ${sc.waits} · cost ${sc.weightedUnits.toFixed(1)} weighted units · ${sc.hours.toFixed(1)} hours`
     : 'No scorecard file.', '');
   if (sc) L.push(...Object.entries(sc.byTopic).sort().map(([k, n]) => `- ${k}: ${n} run(s)`), '');
   const bills = s.topics.flatMap((t) => t.facts.readerBills.map((b) => ({ t: t.key, b })));

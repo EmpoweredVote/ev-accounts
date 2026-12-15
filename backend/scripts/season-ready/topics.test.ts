@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { join } from 'node:path';
 import { utimesSync } from 'node:fs';
-import { auditOk, evaluateSeason, recommendationOf, topicReadiness } from './topics.js';
+import { auditOk, evaluateSeason, readScorecard, recommendationOf, topicReadiness } from './topics.js';
 import { applied, batch, code, decision, earlyCheck, item, put, queue, report, REV, SEASON, snapTopic, tempRoot } from './testkit.js';
 
 const OWN_WORDS = (topics: string[]) =>
@@ -341,5 +341,17 @@ describe('topic readiness (§9.2)', () => {
     code(r.research, 'aa', 'p2', { outcome: 'doesnt-fit', value: '0' });
     code(r.research, 'aa', 'p3', { season: '99999999-9999-4999-8999-999999999999' });
     expect(topicReadiness(snapTopic('aa', 1), ctx(r.research)).facts.seats.map((s) => s.id)).toEqual(['p1']);
+  });
+});
+
+describe('readScorecard: Chris\'s items (final review 2026-12-15)', () => {
+  it('counts each proposal once across runs and adds the proposals to the questions', () => {
+    const r = tempRoot(); const f = join(r.research, 'sc.tsv');
+    put(f, ['date\ttopic\tquestions\tproposal_ids\twaits_5min\tweighted_units\thours',
+      '2026-12-01\taa\t2\tp.one,p.two\t0\t1\t1', '2026-12-02\taa\t1\tp.two\t0\t1\t1', '2026-12-03\tbb\t0\t\t0\t1\t1'].join('\n') + '\n');
+    const s = readScorecard(f)!;
+    expect(s.questions).toBe(3);
+    expect(s.proposals).toBe(2);   // p.two is in two rows (raised in one run, answered in the next)
+    expect(s.chrisItems).toBe(5);
   });
 });

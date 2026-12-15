@@ -77,7 +77,12 @@ export type TopicState = {
   reasons: string[];
   facts: Facts;
 };
-export type ScorecardTotals = { rows: number; byTopic: Record<string, number>; questions: number; proposals: number; waits: number; weightedUnits: number; hours: number };
+/**
+ * `proposals` counts distinct proposal ids over every row: a run row lists the proposal files changed in its window, so
+ * one proposal raised in one run and answered in another is in two rows. `chrisItems` is the spec §10 headline:
+ * questions plus those proposals (Chris 2026-12-15, after the final review).
+ */
+export type ScorecardTotals = { rows: number; byTopic: Record<string, number>; questions: number; proposals: number; chrisItems: number; waits: number; weightedUnits: number; hours: number };
 export type SeasonInput = Ctx & { snapshot: Snapshot; scorecard: string | null; problems?: string[] };
 export type SeasonState = {
   input: SeasonInput;
@@ -488,18 +493,21 @@ export function readScorecard(path: string | null): ScorecardTotals | null {
   const cols = h.split('\t');
   const at = (r: string[], c: string) => r[cols.indexOf(c)] ?? '';
   const num = (v: string) => (v && !Number.isNaN(Number(v)) ? Number(v) : 0);
-  const s: ScorecardTotals = { rows: 0, byTopic: {}, questions: 0, proposals: 0, waits: 0, weightedUnits: 0, hours: 0 };
+  const s: ScorecardTotals = { rows: 0, byTopic: {}, questions: 0, proposals: 0, chrisItems: 0, waits: 0, weightedUnits: 0, hours: 0 };
+  const proposalIds = new Set<string>();
   for (const l of rows) {
     const r = l.split('\t');
     s.rows++;
     const topic = at(r, 'topic');
     s.byTopic[topic] = (s.byTopic[topic] ?? 0) + 1;
     s.questions += num(at(r, 'questions'));
-    s.proposals += at(r, 'proposal_ids').split(',').filter((x) => x.trim()).length;
+    for (const id of at(r, 'proposal_ids').split(',')) if (id.trim()) proposalIds.add(id.trim());
     s.waits += num(at(r, 'waits_5min'));
     s.weightedUnits += num(at(r, 'weighted_units'));
     s.hours += num(at(r, 'hours'));
   }
+  s.proposals = proposalIds.size;
+  s.chrisItems = s.questions + s.proposals;
   return s;
 }
 
