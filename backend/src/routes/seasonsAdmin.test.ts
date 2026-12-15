@@ -42,6 +42,9 @@ const { svc } = vi.hoisted(() => ({
 }));
 vi.mock('../lib/seasonCompositionService.js', () => svc);
 
+const { mockCheckReadiness } = vi.hoisted(() => ({ mockCheckReadiness: vi.fn() }));
+vi.mock('../lib/seasonReadiness.js', () => ({ checkReadiness: mockCheckReadiness }));
+
 import seasonsAdminRouter from './seasonsAdmin.js';
 
 const app = express();
@@ -54,6 +57,8 @@ const TOPIC_ID = '22222222-2222-4222-8222-222222222222';
 beforeEach(() => {
   mockLogAdminAction.mockReset();
   for (const fn of Object.values(svc)) fn.mockReset();
+  mockCheckReadiness.mockReset();
+  mockCheckReadiness.mockResolvedValue({ ok: true });
 });
 
 describe('GET /api/admin/seasons', () => {
@@ -115,11 +120,39 @@ describe('POST /api/admin/seasons/draft/:id/open', () => {
     expect(res.body.message).toMatch(/rollout step 3/);
   });
 
+  it('refuses with 409 SEASON_NOT_READY, audits the refusal and never calls admin_open_season', async () => {
+    mockCheckReadiness.mockResolvedValueOnce({
+      ok: false, reasons: ['topic voting-rights: review.pending was 0 in the readiness record, now 4'],
+    });
+    const res = await request(app).post(`/api/admin/seasons/draft/${SEASON_ID}/open`);
+    expect(res.status).toBe(409);
+    expect(res.body).toEqual({
+      error: 'SEASON_NOT_READY',
+      reasons: ['topic voting-rights: review.pending was 0 in the readiness record, now 4'],
+    });
+    expect(mockCheckReadiness).toHaveBeenCalledWith(expect.anything(), SEASON_ID);
+    expect(svc.openSeason).not.toHaveBeenCalled();
+    expect(mockLogAdminAction).toHaveBeenCalledTimes(1);
+    expect(mockLogAdminAction).toHaveBeenCalledWith(
+      'admin-1', 'compass:season:open-refused', null,
+      expect.objectContaining({ season_id: SEASON_ID, reasons: expect.any(Array), capacity: 'admin' }),
+    );
+  });
+
+  it('refuses (500, not opened) when the readiness check itself fails', async () => {
+    mockCheckReadiness.mockRejectedValueOnce(new Error('relation "inform.season_readiness" does not exist'));
+    const res = await request(app).post(`/api/admin/seasons/draft/${SEASON_ID}/open`);
+    expect(res.status).toBe(500);
+    expect(svc.openSeason).not.toHaveBeenCalled();
+  });
+
   it('opens and logs', async () => {
     svc.openSeason.mockResolvedValueOnce(
       { opened_season_id: SEASON_ID, closed_season_id: 'x', question_count: 44 });
     const res = await request(app).post(`/api/admin/seasons/draft/${SEASON_ID}/open`);
     expect(res.status).toBe(200);
+    expect(mockCheckReadiness).toHaveBeenCalledWith(expect.anything(), SEASON_ID);
+    expect(svc.openSeason).toHaveBeenCalledWith(SEASON_ID, 'admin-1');
     expect(mockLogAdminAction).toHaveBeenCalledWith(
       'admin-1', 'compass:season:open', null,
       expect.objectContaining({ opened_season_id: SEASON_ID }),

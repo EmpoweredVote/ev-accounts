@@ -56,6 +56,13 @@
  *   `draft` pre-stages a season that has not opened. The bundle must have been built with the same --season
  *   (build-stance-topic-bundle.ts writes <dir>/season.json for a non-open season; a mismatch exits 2). Writes land in
  *   that season only — hidden from voters (SEASON_IS_PUBLISHED) until it opens; the people are not stamped researched.
+ * --apply on a DRAFT season (stance-skills project 2, spec 2026-12-12 §5.2) needs what allows it: the runner's
+ *   --yes "<words>", or --auto <batch>/auto-yes-<set>.json (auto_yes.py's source-batch log, or the desk's batch-write
+ *   log for a Stage 5 batch). --auto is refused, before any database connection, unless the log passes verifyAutoLog
+ *   (scripts/lib/autoYes.ts) and --editor-id is the automatic writer's own (env EV_AUTO_EDITOR_ID); and with --yes,
+ *   with --auto-push, or on --season open. After the season is read, --auto needs it to be the draft one
+ *   (assertDraftSeason), and a draft season named by uuid needs --yes or --auto too. The output prints
+ *   `ALLOWED BY: yes "<words>"` or `ALLOWED BY: auto: <set> <sha256 of the log>`. The open season is unchanged.
  * Exit: 0 ok, 1 --apply finished with row errors, 2 usage / unreadable / refused batch.
  *
  * Idempotent: re-running the same batch is safe. Stance writes are season-aware
@@ -120,6 +127,8 @@ import { planRefresh, applyRefresh, type RefreshPlan, type StoredEvidence } from
 import { GATE_CHECK_IDS, checkBlankExaminedFallback, type GateFinding } from './lib/stanceGate.js';
 import { buildLedgerFile, politicianIdsInBatch, type LedgerRow } from './lib/writtenLedger.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
+import { applyAllowance } from './lib/autoYes.js';
+import { assertDraftSeason } from './lib/stage5Write.js';
 
 // ---------------------------------------------------------------- args
 function flag(name: string): boolean {
@@ -180,6 +189,17 @@ if (APPLY && !EDITOR_ID) {
   console.error('ERROR: --apply needs --editor-id <admin user uuid> (or EV_EDITOR_ID) — a stance nobody authored is a row nobody can be asked about');
   process.exit(2);
 }
+// What allows --apply on a draft season: --yes "<words>" or --auto <log> (spec 2026-12-12 §5.2). Decided here, from
+// the arguments and the log alone, before any database connection; the season itself is checked once it is read.
+const ALLOWANCE = applyAllowance({
+  apply: APPLY, seasonSpec: SEASON_SPEC, autoPush: AUTO_PUSH, dir: DIR, editorId: EDITOR_ID,
+  auto: flag('--auto') ? (opt('--auto') ?? '') : undefined, yes: flag('--yes') ? (opt('--yes') ?? '') : undefined,
+});
+if (!ALLOWANCE.ok) {
+  console.error(`ERROR: refused; nothing written:\n- ${ALLOWANCE.problems.join('\n- ')}`);
+  process.exit(2);
+}
+if (ALLOWANCE.recorded) console.log(`ALLOWED BY: ${ALLOWANCE.recorded}`);
 const gatePath = join(DIR, 'gate-findings.json');
 if (!existsSync(gatePath)) {
   console.error(`ERROR: ${gatePath} not found — run scripts/stance-gate.ts --dir ${DIR} first`);
@@ -427,6 +447,12 @@ let season: SeasonTarget;
 try {
   season = await resolveSeasonTarget(SEASON_SPEC, (q, p) => pool.query(q, p));
   assertBundleSeason(DIR, season); // a draft bundle is never checked against the open season, or the reverse
+  if (ALLOWANCE.auto) { // --auto writes the draft season only
+    try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--auto: ${(e as Error).message}`); }
+  }
+  if (APPLY && season.status === 'draft' && !ALLOWANCE.recorded) {
+    throw new SeasonTargetError(`season ${season.number} is a draft: --apply needs the runner's --yes "<words>" or --auto <auto_yes.py log>; nothing written`);
+  }
 } catch (e) {
   if (!(e instanceof SeasonTargetError)) throw e;
   console.error(`ERROR: ${e.message}`);

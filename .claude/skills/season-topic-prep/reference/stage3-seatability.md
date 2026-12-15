@@ -18,11 +18,11 @@
    codebook version. Apply the gates.
 4. Score: **T1** ≥ 60% of affirmative records, on ungated rows, at lever levels that acted (own words reported
    apart, no regression against the control); **T3** 10 of 10 pre-registered pairs; **T5** cost reported (seats and
-   voter answers that move); **T6** 0 lint hits (or a written reason per hit). Write `stage3/rows.tsv` for the
+   voter answers that move); **T6** 0 lint hits (or a reason per hit). Write `stage3/rows.tsv` for the
    leading draft and check it with `topic:seat-rate --research-only <absolute path to stage3>`.
-   **If no draft passes every bar**, report which bar fails and why, and 🛑 ask the runner: accept the leading draft
+   **If no draft passes every bar**, say which bar fails and why; 🛑 a ladder proposal: accept the leading draft
    with a written reason, or write a further draft from the Stage 3 lesson on the same frozen set (RULINGS.md "A
-   third draft after Stage 3"; no new test set is needed).
+   third draft after Stage 3"; same test set).
 5. Blind validation: separate validator subagents code the sample from the codebook, ladder, annex, the
    **pre-registered default readings** and the frozen texts only (ruling, RULINGS.md "Validators get the default
    readings"). Bar ≥ 95%. **Below 95%, stop:** find the checklist gap that explains the misses, fix it, re-code and
@@ -35,4 +35,4 @@
    After every ruling that rewords a rung, check the axis name and poles against rungs 1 and 5 again.
 7. Write `stage3/results.md`: a one-page summary first (table of T1, T3, T5, T6, validation; winner; rulings owed;
    disputes; the closed attacks with their one-line reasons), then method and detail.
-8. 🛑 Each ruling and each dispute. **Stage 3 passes only when every dispute is ruled.** 📋 Monday step.
+8. 🛑 A ruling or dispute not in the store: a proposal. **Stage 3 passes only when every dispute is ruled.** 📋 Monday step.

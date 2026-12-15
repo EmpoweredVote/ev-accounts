@@ -72,9 +72,9 @@
    a valid result: the topic is parked or reshaped, not forced. Write the result in `stage0/census.md`, with this
    required lines: **"Season rows reached: N of M; affirmative: K"** and **"Routes: X roll calls by ID, Y by
    name; cross-check: C links checked, D dropped"** (the topic's own rows the records reach). For a
-   state or federal topic the gate is easy to pass (one congressional vote covers hundreds of people); this line is
+   state or federal topic the gate is easy (one congressional vote covers hundreds of people); this line is
    what Stage 1 needs.
-9. 🛑 Each ruling the census raises (one question each). 📋 Monday step.
+9. 🛑 A census ruling not in the store: a proposal (SKILL.md). 📋 Monday step.
 
 ## Data sources for votes and names
 

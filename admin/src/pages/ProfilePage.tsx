@@ -2,6 +2,7 @@ import { useEffect, useState, useCallback } from 'react';
 import { useNavigate } from 'react-router';
 import { useAuthStore } from '../store/authStore';
 import { apiFetch } from '../lib/api';
+import { inviteFeedbackMessage } from './profile/inviteFeedback';
 import { workosSignOut, workosEnabled, hasWorkosSession } from '../lib/workosAuth';
 import { useTheme } from '../hooks/useTheme';
 import ConnectedExplainerModal from '../components/ConnectedExplainerModal';
@@ -556,6 +557,7 @@ export default function ProfilePage() {
   const [profileError, setProfileError] = useState(false);
   const [inviteesData, setInviteesData] = useState<InviteesData | null>(null);
   const [generatingCode, setGeneratingCode] = useState(false);
+  const [generateError, setGenerateError] = useState<string | null>(null);
   const [labelInput, setLabelInput] = useState('');
   const [copiedCode, setCopiedCode] = useState<string | null>(null);
   const [compassStats, setCompassStats] = useState<CompassStats | null>(null);
@@ -663,6 +665,7 @@ export default function ProfilePage() {
 
   const handleGenerate = useCallback(async () => {
     setGeneratingCode(true);
+    setGenerateError(null);
     try {
       await apiFetch<{ code: string; active_count: number; cap: number }>(
         '/invites/generate',
@@ -671,7 +674,13 @@ export default function ProfilePage() {
       setLabelInput('');
       const updated = await apiFetch<InviteesData>('/invites/my-invitees');
       setInviteesData(updated);
-    } catch { /* CAP_REACHED or rate limit */ }
+    } catch (err) {
+      // 🔴 THIS CATCH WAS EMPTY, AND THAT WAS THE WHOLE DEFECT THE MEMBER SAW. The route
+      // behind it returned 500 on every call for months (connect.generate_invite_code_if_allowed
+      // raised 42883), and this block turned that into a button that did nothing. Never
+      // swallow here: inviteFeedbackMessage always returns a sentence.
+      setGenerateError(inviteFeedbackMessage(err));
+    }
     finally { setGeneratingCode(false); }
   }, [labelInput]);
 
@@ -737,7 +746,7 @@ export default function ProfilePage() {
                 return (
                   <button
                     key={tab}
-                    onClick={() => setActiveTab(tab)}
+                    onClick={() => { setActiveTab(tab); setGenerateError(null); }}
                     className={`px-4 py-2.5 text-sm font-medium border-b-2 -mb-px transition-colors ${
                       isActive
                         ? profile.tier === 'inform'
@@ -1053,8 +1062,11 @@ export default function ProfilePage() {
                       </div>
                     ) : inviteesData.can_generate ? (
                       <div className="space-y-2">
-                        <input type="text" value={labelInput} onChange={(e) => setLabelInput(e.target.value)} onKeyDown={(e) => { if (e.key === 'Enter' && !generatingCode) handleGenerate(); }} placeholder="Who is this for? (optional)" maxLength={50} className="w-full px-3 py-2.5 text-sm border border-gray-700 rounded-xl bg-gray-800 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-ev-teal/30 focus:border-ev-teal transition-colors"/>
+                        <input type="text" value={labelInput} onChange={(e) => { setLabelInput(e.target.value); if (generateError) setGenerateError(null); }} onKeyDown={(e) => { if (e.key === 'Enter' && !generatingCode) handleGenerate(); }} placeholder="Who is this for? (optional)" maxLength={50} className="w-full px-3 py-2.5 text-sm border border-gray-700 rounded-xl bg-gray-800 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-ev-teal/30 focus:border-ev-teal transition-colors"/>
                         <button onClick={handleGenerate} disabled={generatingCode} className="w-full py-2.5 px-4 bg-ev-teal text-white rounded-xl text-sm font-semibold hover:bg-ev-teal/90 transition-colors disabled:opacity-50">{generatingCode ? 'Generating…' : 'Generate Invite Code'}</button>
+                        {generateError && (
+                          <p role="alert" className="text-sm text-ev-red bg-ev-red/10 border border-ev-red/30 rounded-xl px-3 py-2">{generateError}</p>
+                        )}
                       </div>
                     ) : (
                       <p className="text-xs text-gray-400 leading-relaxed">All invite slots filled. Level up to earn more, or wait for an invitee to reach level 2.</p>

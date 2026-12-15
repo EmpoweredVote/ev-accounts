@@ -434,7 +434,7 @@ def desk_commands(c, b):
     env = ''.join(f'{k}={os.environ[k]} ' for k in ('LEGISCAN_DATASETS', 'LEGISCAN_DATASET_STATES') if os.environ.get(k))
     batch = os.path.basename(b)
     return [f"{env}zsh scripts/stage5/write-batch.sh {c['stage5']} {b} {c['topic']} {c['unit']} apply",
-            f"{env}{TSX} scripts/verify-stance-research.ts --dir {b} --season draft --threshold 1 --apply --editor-id <editor id>",
+            f"{env}{TSX} scripts/verify-stance-research.ts --dir {b} --season draft --threshold 1 --apply --editor-id <editor id> --yes \"<the runner's words>\"",
             f"{TSX} scripts/stage5/readback.ts --topic {c['topic']} {b}/pids-write.txt --batch-id {batch}",
             f"{TSX} scripts/stage5/approve-batch.ts <editor id> {batch}   # only after the runner's SECOND yes; then the read-back again"]
 

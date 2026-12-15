@@ -107,6 +107,7 @@ import { pool as triviaPool } from './trivia/config/database.js';
 import robotsRouter from './routes/robots.js';
 import { trustProxy } from './lib/trustProxy.js';
 import { signupAlerts, signupErrorWatch } from './lib/signupAlerts.js';
+import { refusalLog } from './lib/refusalLog.js';
 
 const app = express();
 
@@ -115,6 +116,9 @@ const app = express();
 app.set('trust proxy', trustProxy);
 
 app.use(helmet());
+
+// One log line per 401/403, ahead of every router so none is missed (audit R9-06). See lib/refusalLog.ts.
+app.use(refusalLog());
 
 // Plain-text robots.txt for both API hostnames. See routes/robots.ts.
 app.use(robotsRouter);

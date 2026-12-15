@@ -81,6 +81,11 @@ data changes on Chris's Mac** (the automatic `db migration` GitHub workflow is s
      NULL or `''` is dropped and its member gets no votes, with no error. MCCSC: "Local School Board" on four seats,
      empty on three. Set the missing ones in the term-date migration (step 2), recording the old value, and have
      its post-verify run the loader's own query (MCCSC's V5).
+   - 🔴 **Print the chamber of every seat too: a seat with NO chamber is dropped the same way.** Ellettsville
+     (2026-12-13): Wards 1-3 each in a chamber of its own (three chambers, one slug), Wards 4-5 (added later by
+     CA_0517) with no chamber and no position name, so the loader read none of the five. The term-date migration
+     moved all five into one chamber and set the position name, leaving the emptied chambers for a later file
+     (what else points at a chamber is not covered by a foreign key).
    - **A body that is not a council:** also record how its seats are elected (by district, at large, or residency
      districts elected at large; `backend/src/CLAUDE.md` on districts in a seat's title).
 2. **Term dates (cloud).** The job's term loader skips a term with a NULL `term_start`, so

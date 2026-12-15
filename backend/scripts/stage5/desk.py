@@ -1,8 +1,8 @@
 """The desk's start-up and close-out, each as ONE command. Read-only apart from what the desk already did by hand.
 
   python3 -I scripts/stage5/desk.py start --profile <topic-profile.json> [--queue <STATE-QUEUE-<topic>.md>] [--state xx]
-  python3 -I scripts/stage5/desk.py write --profile <topic-profile.json> --state xx [--batch xx-01] (--standing | --yes "<runner's words>")
-                                          [--approve | --approve-yes "<runner's words>"] [--editor-id <uuid>] [--print]
+  python3 -I scripts/stage5/desk.py write --profile <topic-profile.json> --state xx [--batch xx-01] (--yes "<runner's words>" | --auto)
+                                          [--approve-yes "<runner's words>"] [--editor-id <uuid>] [--print]
   python3 -I scripts/stage5/desk.py close --profile <topic-profile.json> --state xx [--batch xx-01] [--session <desk .jsonl>] [--release]
   python3 -I scripts/stage5/desk.py slim  --profile <topic-profile.json> --queue <STATE-QUEUE-<topic>.md> --next <NEXT.md> [--name <worktree name>]
 
@@ -16,28 +16,58 @@ start   does, in order, and prints one short report:
   2. links backend/.env to the main checkout's when it is missing (never reads it) and runs `npm ci` when
      backend/node_modules is missing;
   3. runs the tracker (progress.ts) and picks the state: --state, or the first row of --queue not marked 🛑 that the
-     tracker shows as `not started` or `part`. A state shown `to approve` comes first: stop and tell the runner;
+     tracker shows as `not started` or `part`. A state shown `to approve` comes first (below);
   4. decides the step from what is on disk and on origin/master: a lease someone holds (stop), no reader yet
      (reader session), or the desk;
   5. for the desk only: checks that the topic's own lists are on origin/master (LISTS below; voting-rights Minnesota,
      2026-12-03: the bill-scan list sat on an unmerged branch and leg A stopped to patch scan_bills.py), then takes the
      steward lease (`--if-held fail`, never a takeover) and makes the desk card.
+  A state with an open batch-held item, or a fault that blocks a batch, is skipped (`skip <xx>: waits on <id>`); a
+  state written and not approved with no such item comes first (no lease, no card).
   Exit 0: desk, card made, the last line names it. Exit 3: this is a reader session, the last line says so.
+  Exit 7: approve only; the last line is the `desk.py write --auto` command that approves the written batch (7, not
+  5: 5 is the write tools' STAGE5_NO_DB_WRITE refusal, 6 write-batch.sh's unreadable hold file).
   Exit 2: stop and tell the runner what the report says. It never asks which state, and never takes a held lease.
 
 write   the write stop, as one command (2026-11-21: 18 to 24 desk steps and 0.37M to 0.52M units in four states, most of
-  them the desk finding the commands, the editor id and the file names again). 🔴 It writes the database, so it needs
-  the runner's yes and says which one it is acting on:
+  them the desk finding the commands, the editor id and the file names again). 🔴 It writes the database, so it acts
+  on one of two things, and says which:
     --yes "<words>"   the runner's own answer to this batch's preview, word for word; or
-    --standing        the runner's own message gave a standing yes for this state. Then `standing_yes.py write` must
-                      hold (it wants the desk's own `desk-check.json`); if it does not, nothing is written (exit 4).
-  It runs write-batch.sh apply, the verifier with --apply, and the read-back, and then checks the read-back against
-  what the write wrote (`standing_yes.py approve`'s conditions, whichever yes it has). It adds the WRITTEN lines to
-  PREVIEW.md. With --approve (under --standing) or --approve-yes "<words>" (the runner's separate yes to approve) it
-  goes on, only when that check holds: approve-batch.ts, the read-back again, and the APPROVED line.
-  The editor id is --editor-id, or the profile's "editor_id". --print shows the commands and runs nothing.
-  Exit 0: done as far as asked. Exit 4: a condition does not hold; each is printed; ask the runner. Exit 2: a
-  command failed, or no yes was given. It refuses in a slim session (STAGE5_NO_DB_WRITE), as every write tool does.
+    --auto            no person's yes: a DRAFT-season batch, on auto_yes.py's check sets (stance-skills project 2,
+                      replacing the retired per-state flag; it and --approve are refused, exit 2).
+  It runs write-batch.sh apply, the verifier with --apply (and --yes "<words>", or under --auto the batch-write log
+  as --auto <log>: the verifier refuses a draft-season --apply without one), and the read-back, and then checks the read-back against
+  what the write wrote (auto_yes.approve_ok). It adds the WRITTEN lines to PREVIEW.md. With --approve-yes "<words>"
+  (the runner's separate yes to approve), or under --auto, it goes on only when that check holds: approve-batch.ts,
+  the read-back again, and the APPROVED line. Passed alone on a written batch, --approve-yes or --auto approves only.
+  Under --auto the order is: `auto_yes.py check batch-write`, then verify_log on its log immediately before the
+  write (a file changed since the check, or the switch process.draft-writes-free turned off, refuses), the write
+  steps, `auto_yes.py check batch-approve`, verify_log again immediately before approve-batch.ts, which gets
+  `--auto <its log>` (it verifies the log again, and the editor id against EV_AUTO_EDITOR_ID) and
+  `--skip "<name>"` for each name in <batch>/approve-skip.txt (the own-words seats that check found listed), then the
+  read-back. PREVIEW.md says `- WRITTEN (auto: batch-write <sha256 of the log>)` and `- APPROVED (auto: batch-approve
+  <sha256>)`. When a check fails (its exit 1) or gives no verdict (2), verify_log refuses, or the read-back does not
+  match, it writes nothing further, prints a `batch-held:` line with the failed conditions, files a `batch-held`
+  item on the topic's list (waiting.py, `blocks: batch`, id batch-held.<topic>.<xx>.<batch>), and exits 4; a later
+  --auto run that approves the batch closes that item and the batch's open fault items. A write, verify, read-back or approve COMMAND that fails under
+  --auto files a `fault` item (`blocks: batch`, id fault.<topic>.<xx>.<batch>-<step>) saying the batch may be written
+  but not verified or approved, then exits 2 as before. After the approval and its read-back, each review row the
+  automatic approval left pending becomes a `row-held` item (`blocks: none`, the person's id, the reason; spec §5.2):
+  an own-words seat it skipped (approve.txt SKIP), a row the verifier sent back for more research
+  (publish-report.json), a row approve-batch.ts refused (approve.txt FAIL: Chris answers with --hand-checked or
+  --unverifiable-blank), or a queued row neither file explains; pending rows the read-back counts beyond those are
+  one item with no person. People are listed by politician id, never by name. A batch-held item carries only the
+  failed conditions' names and the local file with the detail; a fault item the step, its exit and its output file.
+  Every name of the batch's politicians.json and politicians-before-held.json in an item's text becomes the id and
+  joins `people`; a text that still holds a batch name (those two, research.csv) or a "Surname, I." form is not
+  filed (`NOT filed: text may name a person`).
+  Filing or closing an item never changes the exit: a failure there prints `NOT filed` / `NOT closed`.
+  The editor id is --editor-id, else the profile's "editor_id" for a person's yes and its "auto_editor_id" (the
+  automatic writer's own editor row) under --auto; under --auto a missing one is exit 2 before anything runs, and
+  "editor_id" is never used. --print shows the commands and runs nothing.
+  Exit 0: done as far as asked. Exit 4: a condition does not hold; each is printed; ask the runner (under --auto: the
+  batch is held). Exit 2: a command failed, or no yes was given. It refuses in a slim session (STAGE5_NO_DB_WRITE),
+  as every write tool does.
 
 slim    prints the two commands that start the desk in a TERMINAL instead of the desktop app: a fresh worktree, then a
   slim interactive session (no connectors, no skills, the five tools the desk uses). A desktop session starts at about
@@ -58,9 +88,10 @@ close   after leg B ended `DONE B`: runs close_state.py with every leg's transcr
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
+import auto_yes, waiting
 import glob, json, re, shlex, subprocess
 
-USAGE = ('desk.py start --profile <json> [--queue <md>] [--state xx] | write --profile <json> --state xx (--standing | --yes "<words>") [--approve | --approve-yes "<words>"] '
+USAGE = ('desk.py start --profile <json> [--queue <md>] [--state xx] | write --profile <json> --state xx (--yes "<words>" [--approve-yes "<words>"] | --approve-yes "<words>" | --auto) '
          '| close --profile <json> --state xx [--batch xx-01] [--session <jsonl>] [--release] | slim --profile <json> --queue <md> --next <NEXT.md>')
 HERE = os.path.dirname(os.path.abspath(__file__))
 BACKEND = os.path.dirname(os.path.dirname(HERE))
@@ -94,14 +125,34 @@ def queue_rows(text):
     return rows
 
 
-def pick_state(rows, status):
-    """(state row or None, why). The runner orders the queue; a session never does."""
-    waiting = [xx for xx, s in status.items() if s == 'to approve']
-    if waiting: return None, f"{', '.join(sorted(waiting))} is written and waits for approval: tell the runner, and start nothing"
+def held_units(research):
+    """{xx: item id} of the topic's OPEN list items that hold a batch: kind batch-held, or a fault that blocks a batch
+    (spec 2026-12-12 §5.1). No list is no holds; a list that does not read raises waiting.BadList."""
+    out = {}
+    for i in waiting.open_items(research):
+        if i.get('unit') and (i.get('kind') == 'batch-held' or (i.get('kind') == 'fault' and i.get('blocks') == 'batch')):
+            out.setdefault(str(i['unit']).lower(), i['id'])
+    return out
+
+
+def pick_state(rows, status, held=None):
+    """(state row or None, why). The runner orders the queue; a session never does. A state with an open item that holds
+    its batch (held_units) is skipped, `skip <xx>: waits on <id>`, and the next one taken (spec 2026-12-12 §5.1). A
+    written state with no such item comes first: it is offered for `desk.py write --auto`, which approves only."""
+    held, skips = held or {}, []
+    skip = lambda xx: skips.append(f'skip {xx}: waits on {held[xx]}')
+    said = lambda why: '; '.join(skips + [why])
+    for XX in sorted(x for x, s in status.items() if s == 'to approve'):
+        xx = XX.lower()
+        if xx in held: skip(xx); continue
+        row = next((r for r in rows if r[2] == xx), ('', '', xx, False))
+        return row, said(f'tracker: {XX} to approve, no open item holds it: approve only (desk.py write --state {xx} --auto)')
     for r in rows:
-        if not r[3] and status.get(r[2].upper()) in OPEN: return r, f'tracker: {r[2].upper()} {status[r[2].upper()]}; first open row of the queue'
+        if not r[3] and status.get(r[2].upper()) in OPEN:
+            if r[2] in held: skip(r[2]); continue
+            return r, said(f'tracker: {r[2].upper()} {status[r[2].upper()]}; first open row of the queue')
     left = [f'{r[1]} ({r[0]})' for r in rows if r[3] and status.get(r[2].upper()) in OPEN]
-    return None, 'no open state in the queue is free to start' + (f": {', '.join(left)} each wait on the runner (see the queue file)" if left else '')
+    return None, said('no open state in the queue is free to start' + (f": {', '.join(left)} each wait on the runner (see the queue file)" if left else ''))
 
 
 def reader_proof(S, xx):
@@ -158,7 +209,7 @@ def start():
         rc, out = sh('npm ci --silent')
         if rc: stop(f'npm ci failed: {out[-300:]}')
         L.append('node_modules: installed (npm ci)')
-    need = [f for f in ('scripts/stage5/standing_yes.py', 'scripts/stage5/progress.ts', 'scripts/stage5/leg.py') if not os.path.exists(os.path.join(BACKEND, f))]
+    need = [f for f in ('scripts/stage5/auto_yes.py', 'scripts/stage5/progress.ts', 'scripts/stage5/leg.py') if not os.path.exists(os.path.join(BACKEND, f))]
     if need: stop(f"this checkout lacks {', '.join(need)}")
     rc, out = sh(f'npx tsx --env-file=.env scripts/stage5/progress.ts --topic {topic} --roster {S}/roster.tsv --batches {S}/batches --ds {S}/legiscan/ds --out {S}/PROGRESS.md', env={'ADMIN_INGEST_TOKEN': 'placeholder'})
     status = tracker_status(out)
@@ -169,9 +220,15 @@ def start():
     if xx: row, why = next((r for r in rows if r[2] == xx), ('', '', xx, False)), f'named by --state; tracker: {status.get(xx.upper(), "not on the roster")}'
     else:
         if not rows: stop(f'no queue to read ({qfile or "--queue not given"}): the topic is not set up for this flow, or name the state with --state')
-        row, why = pick_state(rows, status)
+        try: held = held_units(research_of(prof, S))
+        except waiting.BadList as e: stop(f"the topic's list does not read: {e}")
+        row, why = pick_state(rows, status, held)
         if not row: stop(why)
     xx = row[2]; XX = xx.upper()
+    if status.get(XX) == 'to approve':
+        print('\n'.join(L + [f'Next for {topic}: {XX}. Step: approve only. Because: {why}.',
+                              f'APPROVE ONLY: python3 -I scripts/stage5/desk.py write --profile {opt("--profile")} --state {xx} --auto']))
+        sys.exit(7)
     pf = os.path.join(BACKEND, 'data', 'legislatures', f'{xx}.json')
     name = row[1] or (json.load(open(pf)).get('name') if os.path.exists(pf) else '') or XX
     ds = glob.glob(f'{S}/legiscan/ds/{XX}-*')
@@ -234,68 +291,270 @@ def digest(S, xx, batch):
     return L
 
 
+def readback_problems(B):
+    """What is wrong with the read-back against what the write wrote (auto_yes.approve_ok, the old standing check's
+    second half); a missing verdict is a problem too. [] = it matches."""
+    try: return auto_yes.approve_ok(B)
+    except auto_yes.NoVerdict as e: return [f'no verdict: {e}']
+
+
+OUTFILE = {'write': 'stage5-write-apply.txt', 'verify': 'verify-apply.txt', 'read-back': 'readback-1.txt', 'approve': 'approve.txt', 'read-back-2': 'readback-2.txt'}
+
+
+def research_of(prof, S):
+    """The topic's research folder (s3-prep-<topic>), which holds its waiting.jsonl."""
+    return prof.get('research') or os.path.dirname(S)
+
+
+def name_ids(B):
+    """{full name: politician id} from the batch's politicians.json and politicians-before-held.json (the held people
+    are only in the second); a file that is missing or does not read adds nothing."""
+    out = {}
+    for f in ('politicians-before-held.json', 'politicians.json'):
+        try: out.update({p['full_name']: p['politician_id'] for p in json.loads(read(f'{B}/{f}') or '[]') if p.get('full_name') and p.get('politician_id')})
+        except (ValueError, KeyError, TypeError, AttributeError): pass
+    return out
+
+
+SURNAME_INITIAL = re.compile(r"\b[A-Z][A-Za-z'\-]+, [A-Z]\.")   # "Doe, J.": the form unmapped.json and no-line.json use
+
+
+def names_in(text, B):
+    """The names of the batch (politicians.json, politicians-before-held.json, research.csv full_name) and the
+    "Surname, I." forms still in `text`, any case. The backstop behind scrub(): a hit means the item is not filed."""
+    import csv, io
+    known = set(name_ids(B))
+    try: known |= {r.get('full_name', '').strip() for r in csv.DictReader(io.StringIO(read(f'{B}/research.csv')))}
+    except csv.Error: pass
+    hits = [n for n in known if n and re.search(rf'(?<!\w){re.escape(n)}(?!\w)', text, re.I)]
+    return hits + SURNAME_INITIAL.findall(text)
+
+
+def scrub(text, ids):
+    """(text with every known full name replaced by its politician id, the ids found). Longest name first, whole words."""
+    found = []
+    for n in sorted(ids, key=len, reverse=True):
+        pat = re.compile(rf'(?<!\w){re.escape(n)}(?!\w)')
+        if pat.search(text): text = pat.sub(ids[n], text); found.append(ids[n])
+    return text, found
+
+
+def file_item(research, B=None, **kw):
+    """Add one item to the topic's list and say so; a refusal is printed, never raised (the desk's own exit stands).
+    With B, every name of the batch's politicians.json in `what` and `answer_with` becomes the person's id, and those
+    ids join `people`: the list names people by id only (spec §6)."""
+    try:
+        if B:
+            ids = name_ids(B); kw['what'], a = scrub(kw['what'], ids); kw['answer_with'], b = scrub(kw['answer_with'], ids)
+            kw['people'] = list(dict.fromkeys(list(kw.get('people') or []) + a + b))
+            if names_in(kw['what'] + '\n' + kw['answer_with'], B):
+                print(f"waiting item: NOT filed: text may name a person ({kw['kind']} {kw.get('short') or ''}; the desk's own output above has it)"); return None
+        iid, new = waiting.add(research, **kw)
+        print(f'waiting item: filed {iid}' if new else f'waiting item: {iid} is already open')
+        return iid
+    except Exception as e:
+        print(f'waiting item: NOT filed ({type(e).__name__}: {e})')
+
+
+def pending_rows(B, batch):
+    """[(politician id or None, why, what, answer)] for each review row of the batch the automatic approval left pending,
+    from approve.txt (SKIP / DONE / FAIL lines), publish-report.json (re-research and review rows), politicians.json
+    (name -> id: no name leaves this function) and readback-2.txt (how many rows are pending)."""
+    ids = name_ids(B)
+    names = sorted(ids, key=len, reverse=True)
+    a = read(f'{B}/approve.txt').splitlines()
+    def who(line, lead):   # the known name that follows `lead` on the line, and the rest of the line
+        for n in names:
+            if line.startswith(lead + n + ' ') or line == lead + n: return n, line[len(lead) + len(n):].strip()
+        return None, ''
+    skipped = {who(l, 'SKIP ')[0] for l in a if l.startswith('SKIP ')} - {None}
+    done = {n for l in a if l.startswith('DONE') for n in names if l.endswith(f' {batch} {n}')}
+    failed = {}
+    for l in a:
+        if l.startswith('FAIL '):
+            n, rest = who(l, f'FAIL {batch} ')
+            if n: failed[n] = rest
+    try: report = json.loads(read(f'{B}/publish-report.json') or '[]')
+    except ValueError: report = []
+    rr = {r.get('full_name') for r in report if isinstance(r, dict) and r.get('action') == 're-research'}
+    queued = {r.get('full_name') for r in report if isinstance(r, dict) and r.get('action') in ('review', 're-research')}
+    m = re.search(r'^review (\[.*\])\s*$', read(f'{B}/readback-2.txt'), re.M)
+    try: pending = sum(int(r.get('count', 0)) for r in json.loads(m.group(1)) if r.get('status') == 'pending') if m else 0
+    except (ValueError, AttributeError): pending = 0
+    if not pending: return []
+    tsx = 'npx tsx --env-file=.env scripts/stage5/approve-batch.ts <editor uuid>'
+    out = []
+    for n in sorted((skipped | failed.keys() | queued) - done - {None}):
+        pid = ids.get(n)
+        if not pid: continue
+        if n in skipped:
+            out.append((pid, 'own-words', f'{batch}: own-words seat left pending: the topic\'s own-words blind check has not passed',
+                        f'when the topic\'s own-words blind check passes (stage5.own-words-hold retired for it): {tsx} {batch}'))
+        elif n in rr:
+            out.append((pid, 're-research', f'{batch}: the verifier sent the row back for more research; the next round clears it',
+                        f'the next research round for {pid} (verify-apply.txt lists the pages that failed)'))
+        elif n in failed:
+            msg = scrub(failed[n], ids)[0]
+            out.append((pid, 'refused', f'{batch}: approve-batch.ts refused the row (resolveResearchReview): {msg[:300]}',
+                        f'{tsx} {batch} --hand-checked "<full name of {pid} in {B}/politicians.json>" (Chris opened the page) '
+                        f'or --unverifiable-blank "<same>" (Chris says no source can be verified), with Chris\'s words'))
+        else:
+            out.append((pid, 'unexplained', f'{batch}: left pending after the automatic approval; no reason in approve.txt or publish-report.json',
+                        f'look at {B}/approve.txt and the admin review queue for batch {batch}'))
+    if pending > len(out):
+        out.append((None, 'pending', f'{batch}: the read-back counts {pending - len(out)} more pending review row(s) than approve.txt and publish-report.json explain (no reason on file)',
+                    f'look at {B}/readback-2.txt and the admin review queue for batch {batch}'))
+    return out
+
+
+def failed_conditions(out, rc):
+    """The failed conditions an `auto_yes.py check` printed: its `- <name>: <detail>` lines, or its NO VERDICT line."""
+    lines = out.splitlines()
+    return [l[2:].strip() for l in lines if l.startswith('- ')] or [next((l.strip() for l in lines if 'NO VERDICT' in l), f'auto_yes.py exit {rc}: {out[-300:]}')]
+
+
 def write():
-    """The write stop in one step. See the header: it never writes without one of the runner's two kinds of yes."""
+    """The write stop in one step. See the header: it never writes without a person's yes or, under --auto, the checks."""
     pfile = opt('--profile', required=True, usage=USAGE); prof = json.load(open(pfile)); S = prof['stage5'].rstrip('/')
     xx = opt('--state', required=True, usage=USAGE).lower(); batch = opt('--batch', f'{xx}-01'); B = f'{S}/write/{batch}'
-    yes, standing, dry = opt('--yes'), '--standing' in sys.argv, '--print' in sys.argv
-    ayes, approve = opt('--approve-yes'), '--approve' in sys.argv or opt('--approve-yes') is not None
+    yes, auto, dry = opt('--yes'), '--auto' in sys.argv, '--print' in sys.argv
+    ayes, approve = opt('--approve-yes'), auto or opt('--approve-yes') is not None
     stop = lambda code, why: (print(f'STOP: {why}'), sys.exit(code))
     if os.environ.get('STAGE5_NO_DB_WRITE') == '1': stop(5, 'REFUSED: desk.py write. STAGE5_NO_DB_WRITE=1: this is a slim leg, which never writes the database.')
+    if '--standing' in sys.argv or '--approve' in sys.argv:
+        stop(2, f'{"--standing" if "--standing" in sys.argv else "--approve"} is retired (stance-skills project 2). A write on a person\'s yes is --yes "<their words>" '
+                '(and --approve-yes "<their words>" to approve); without one it is --auto, on auto_yes.py\'s checks.')
+    if auto and (yes is not None or ayes is not None): stop(2, '--auto acts on auto_yes.py\'s checks, not on a person\'s words: pass --auto alone, or --yes / --approve-yes alone.')
     done = read(f'{B}/PREVIEW.md').split('## On yes')[-1]
-    written = '## WRITTEN' in done; later = written and ayes is not None and not yes and not standing   # the approval alone, after an earlier write
+    written = '## WRITTEN' in done; later = written and not yes and (ayes is not None or auto)   # the approval alone, after an earlier write
     if written and 'APPROVED' in done: stop(2, f'{B}/PREVIEW.md says this batch is written and approved. Nothing run.')
-    if not later and bool(yes and yes.strip()) == standing: stop(2, 'the write needs the runner\'s yes for this batch, one kind of it: --yes "<their words>", or --standing when their own message gave a standing yes.')
-    if '--approve' in sys.argv and not standing: stop(2, '--approve goes with --standing. Without a standing yes the approval needs its own: --approve-yes "<the runner\'s words>".')
+    if not later and not auto and not (yes and yes.strip()): stop(2, 'the write needs the runner\'s yes for this batch: --yes "<their words>", or --auto for a draft-season batch on auto_yes.py\'s checks.')
     if ayes is not None and not ayes.strip(): stop(2, '--approve-yes is empty: pass the runner\'s words')
     if not os.path.exists(f'{B}/PREVIEW.md') or not os.path.exists(f'{B}/recipe.json'): stop(2, f'{B} has no PREVIEW.md or recipe.json: leg B has not reached the write stop.')
-    if written and not later and not dry: stop(2, f'{B}/PREVIEW.md already has a WRITTEN part: this batch was written. To approve it, pass only --approve-yes "<the runner\'s words>".')
-    editor = opt('--editor-id') or prof.get('editor_id')
-    if not editor or not re.fullmatch(r'[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}', editor): stop(2, 'no editor id: pass --editor-id <uuid>, or set "editor_id" in the topic profile.')
+    if written and not later and not dry: stop(2, f'{B}/PREVIEW.md already has a WRITTEN part: this batch was written. To approve it, pass only --approve-yes "<the runner\'s words>", or --auto.')
+    editor = opt('--editor-id') or (prof.get('auto_editor_id') if auto else prof.get('editor_id'))
+    if not editor or not re.fullmatch(r'[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}', editor):
+        stop(2, 'no editor id for --auto: set "auto_editor_id" in the topic profile (the automatic writer\'s own editor row), or pass --editor-id <uuid>. '
+                'A person\'s "editor_id" is never used under --auto.' if auto else 'no editor id: pass --editor-id <uuid>, or set "editor_id" in the topic profile.')
     c = json.load(open(f'{B}/recipe.json'))
     from _onfile import onfile_env
     env = {'ADMIN_INGEST_TOKEN': 'placeholder', **(onfile_env(c['stage5'], c.get('state', '')) if not c.get('legiscan_live') else {})}
     tsx = 'npx tsx --env-file=.env'
     back = lambda n: f"{tsx} scripts/stage5/readback.ts --topic {c['topic']} {B}/pids-write.txt --batch-id {batch} > {B}/readback-{n}.txt 2>&1"
+    # the verifier's --apply on the draft season names what allows it: the runner's words, or the batch-write log
+    allow = f'--auto {shlex.quote(B + "/auto-yes-batch-write.json")}' if auto else f'--yes {shlex.quote((yes or "").strip())}'
     steps = [('write', f"zsh scripts/stage5/write-batch.sh {c['stage5']} {B} {c['topic']} {c['unit']} apply"),
-             ('verify', f"{tsx} scripts/verify-stance-research.ts --dir {B} --season draft --threshold 1 --batch-id {batch} --apply --editor-id {editor} > {B}/verify-apply.txt 2>&1"),
+             ('verify', f"{tsx} scripts/verify-stance-research.ts --dir {B} --season draft --threshold 1 --batch-id {batch} --apply --editor-id {editor} {allow} > {B}/verify-apply.txt 2>&1"),
              ('read-back', back(1))]
-    more = [('approve', f"{tsx} scripts/stage5/approve-batch.ts {editor} {batch} > {B}/approve.txt 2>&1"), ('read-back again', back(2))]
-    check = lambda which: sh(f'python3 -I scripts/stage5/standing_yes.py {which} {B}')
+    # under --auto the own-words seats auto_yes.py's batch-approve check found listed in approve-skip.txt stay pending
+    # for a person: read the list after that check's log is verified, so the list passed is the list checked
+    skips = lambda: ''.join(f' --skip {shlex.quote(n.strip())}' for n in read(f'{B}/approve-skip.txt').splitlines() if n.strip()) if auto else ''
+    more = lambda: [('approve', f"{tsx} scripts/stage5/approve-batch.ts {editor} {batch}{' --auto ' + shlex.quote(B + '/auto-yes-batch-approve.json') if auto else ''}{skips()} > {B}/approve.txt 2>&1"), ('read-back again', back(2))]
+    check = lambda which: f'python3 -I scripts/stage5/auto_yes.py check {which} {B}'
     if later: steps = []
     if dry:
-        print('\n'.join([f'on: {"the standing yes" if standing else "the runner said " + repr((yes or ayes).strip())}'] + ([f'standing_yes.py write {B}'] if standing else [])
-                        + [cmd for _, cmd in steps] + [f'standing_yes.py approve {B}'] + ([cmd for _, cmd in more] if approve else []))); return
-    if standing:
-        rc, out = check('write')
-        if rc: print(out); stop(4, 'the standing yes does not cover this write. Nothing was written. Show the runner the lines above and ask.')
+        print('\n'.join([f'on: {"the automatic checks (auto_yes.py), editor " + editor if auto else "the runner said " + repr((yes or ayes).strip())}']
+                        + ([check('batch-write')] if auto and not later else []) + [cmd for _, cmd in steps] + ['read-back against the write (auto_yes.approve_ok)']
+                        + ([check('batch-approve')] if auto else []) + ([cmd for _, cmd in more()] if approve else []))); return
+
+    topic, research = c.get('topic') or prof.get('topic_key', ''), research_of(prof, S)
+    rerun = f'python3 -I scripts/stage5/desk.py write --profile {pfile} --state {xx} --batch {batch} --auto'
+    if auto:
+        # spec §8: an open ladder question (or a list item that blocks the topic) blocks the topic's writes as well as
+        # its coding. The item is already on the list, so nothing is filed: the batch waits for it (final review 2026-12-15)
+        from blocked import blocked_reason
+        bid, why = blocked_reason(topic, research)
+        if bid: stop(4, f'topic {why}: no automatic write or approval while it waits. {"The batch is WRITTEN, not approved." if written else "Nothing was written."} Re-run when it is answered: {rerun}')
+
+    def hold(why, names, see):
+        """--auto cannot go on: say so on a batch-held line, file a batch-held item (blocks the batch), exit 4. The item
+        carries only the failed conditions' NAMES and a pointer to the local file with the detail: a check's detail
+        can name a person in any form (unmapped.json's "Surname, I."), and the list names people by id only."""
+        print(f"batch-held: {topic} {xx} {batch}: {'; '.join(why)[:900]}")
+        names = [n if re.fullmatch(r'[a-z0-9][a-z0-9 ()_-]*', n) else 'a condition' for n in names]
+        file_item(research, B, kind='batch-held', topic=topic, unit=xx, short=batch, blocks='batch',
+                  what=f"{batch}: held on {len(names)} condition(s): {', '.join(names)}; the detail is in {see}", answer_with=rerun)
+        stop(4, f'the automatic checks do not cover this step. {"The batch is WRITTEN, not approved; nothing more was written" if written else "Nothing more was written" if not steps else "Nothing was written"}. Re-run when fixed: {rerun}')
+
+    def gate(which):
+        """auto_yes.py check <which>; a failed check or no verdict holds the batch."""
+        rc, out = sh(check(which), env=env); print(out)   # the steps' env: gap_stop reads the datasets-on-disk settings
+        if rc:
+            why = failed_conditions(out, rc)
+            names = ['no verdict'] if 'NO VERDICT' in out else [w.split(':', 1)[0].strip() for w in why]
+            hold(why, [f'{which} {n}' for n in names], f'{B}/auto-yes-{which}.json (and the check\'s output above)')
+
+    def fault(step, rc, state, cmd):
+        """--auto: a command failed (not a check). File a fault item that blocks the batch; the caller exits 2. After
+        the write, re-running desk.py would write again before the WRITTEN part exists: the answer is the step alone."""
+        if not auto: return
+        again = rerun if step in ('write', 'approve', 'read-back-2') else f'do NOT re-run desk.py write (the batch is in the database); re-run this step alone: {cmd}'
+        file_item(research, B, kind='fault', topic=topic, unit=xx, short=f'{batch}-{step}', blocks='batch',
+                  what=f'{batch}: {step} failed (exit {rc}) under desk.py write --auto. {state} The output is in {B}/{OUTFILE.get(step, "")}',
+                  answer_with=f'read {B}/{OUTFILE.get(step, "")} (the step\'s output) and fix the cause; then {again}')
+
+    def verified(which):
+        """verify_log on the check's log, run immediately before the step it allows. Returns the log's sha256."""
+        L = f'{B}/auto-yes-{which}.json'
+        bad = auto_yes.verify_log(L, which)
+        if bad: hold(bad, [f'{which} log refused by verify_log ({len(bad)} problem(s))'], L)
+        return auto_yes.sha256(L)
+
+    if auto and steps: gate('batch-write')
     pick = lambda pat, text: (re.search(pat, text, re.M).group(0).strip() if re.search(pat, text, re.M) else '?')
+    wsha = verified('batch-write') if auto and steps else None   # immediately before the write: a file changed since the check, or the switch off, refuses
     for name, cmd in steps:
         rc, out = sh(cmd, env=env)
         # the writer exits 3 when it lists refused passages or held people beside what it wrote: that is a finished write
         if rc and not (name == 'write' and rc == 3 and 'WROTE' in read(f'{B}/stage5-write-apply.txt')):
+            fault(name.replace(' ', '-'), rc, 'Nothing is written.' if name == 'write' else
+                  'The batch is written but may not be verified; it is not approved. Do not run the write again.', cmd)
             stop(2, f'{name} failed (exit {rc}). {"Nothing" if name == "write" else "The write is"} in the database{"" if name == "write" else ": do not run it again"}. Tail:\n'
                     + (out or read(f"{B}/{'stage5-write-apply.txt' if name == 'write' else 'verify-apply.txt' if name == 'verify' else 'readback-1.txt'}"))[-900:])
+    written = written or bool(steps)
     w, v, r1 = read(f'{B}/stage5-write-apply.txt'), read(f'{B}/verify-apply.txt'), read(f'{B}/readback-1.txt')
-    rc, cond = check('approve')
-    on = 'the runner\'s standing yes' if standing else f'the runner\'s answer at the write stop: "{(yes or "").strip()}"'
-    lines = [f'\n## WRITTEN (desk.py write, {sh("date -u +%Y-%m-%d")[1]}, on {on})',
+    cond = readback_problems(B)
+    on = 'the automatic checks (auto_yes.py batch-write)' if auto else f'the runner\'s answer at the write stop: "{(yes or "").strip()}"'
+    lines = [f'\n## WRITTEN (desk.py write, {sh("date -u +%Y-%m-%d")[1]}, on {on})'] + ([f'- WRITTEN (auto: batch-write {wsha})'] if wsha else []) + [
              f"- write-batch.sh apply: {pick(r'^outcomes:.*', w)}; {pick(r'^passages:.*', w)}",
              f"- verify-stance-research --apply: {pick(r'^SUMMARY:.*', v)}",
              '- read-back: ' + ' '.join(l.strip() for l in r1.splitlines() if re.match(r'(outcomes|passages|review) ', l)),
-             f"- read-back against the write: {'matches' if not rc else 'DOES NOT MATCH, see below'}"]
+             f"- read-back against the write: {'matches' if not cond else 'DOES NOT MATCH, see below'}"]
     if not later: open(f'{B}/PREVIEW.md', 'a').write('\n'.join(lines) + '\n'); print('\n'.join(lines))
-    if rc: print(cond); stop(4, 'the batch is WRITTEN, and the read-back does not match what the write wrote. Not approved. Show the runner the lines above.')
+    if cond:
+        print('\n'.join(f'- {x}' for x in cond))
+        if auto: hold(['the read-back does not match the write'] + cond, [f'read-back does not match the write ({len(cond)} difference(s))'], f'{B}/readback-1.txt')
+        stop(4, 'the batch is WRITTEN, and the read-back does not match what the write wrote. Not approved. Show the runner the lines above.')
     if not approve:
         print('WRITTEN, not approved. Ask the runner for the separate yes to approve; then run this command again with only --approve-yes "<their words>".'); return
-    for name, cmd in more:
+    if auto: gate('batch-approve')
+    asha = verified('batch-approve') if auto else None   # immediately before the approval
+    for name, cmd in more():
         rc, out = sh(cmd, env=env)
-        if rc: stop(2, f'{name} failed (exit {rc}). The batch is written; the approval may be part done. Tail:\n' + (out or read(f'{B}/approve.txt'))[-900:])
+        if rc:
+            fault('approve' if name == 'approve' else 'read-back-2', rc, 'The batch is written and verified; the approval may be part done or not checked.', cmd)
+            stop(2, f'{name} failed (exit {rc}). The batch is written; the approval may be part done. Tail:\n' + (out or read(f'{B}/approve.txt'))[-900:])
     a, r2 = read(f'{B}/approve.txt'), read(f'{B}/readback-2.txt')
-    lines = [f"- APPROVED (on {'the standing yes' if standing else 'the runner: ' + repr(ayes.strip())}): {pick(r'.*approved \d+.*', a)}",
+    lines = [f"- APPROVED ({f'auto: batch-approve {asha}' if auto else 'on the runner: ' + repr(ayes.strip())}): {pick(r'.*approved \d+.*', a)}",
              '- read-back again: ' + ' '.join(l.strip() for l in r2.splitlines() if re.match(r'(outcomes|passages|review) ', l))]
     open(f'{B}/PREVIEW.md', 'a').write('\n'.join(lines) + '\n'); print('\n'.join(lines))
-    print('WRITTEN and APPROVED. Resume leg B: leg.py B … --say "written and approved"')
+    if auto:
+        # the batch is written and approved: nothing on the list may turn that into a traceback or another exit code
+        try:
+            held = waiting.item_id('batch-held', topic, xx, batch); faults = waiting.item_id('fault', topic, xx, batch) + '-'
+            for i in waiting.open_items(research):
+                if i['id'] == held or i['id'].startswith(faults):
+                    waiting.close(research, i['id'], 'desk.py write --auto', 'a re-run held every check, succeeded and approved the batch')
+                    print(f'waiting item: closed {i["id"]}')
+        except Exception as e: print(f'waiting items of {batch}: NOT closed ({type(e).__name__}: {e})')
+        try:
+            rows = pending_rows(B, batch)
+            for pid, why, what, answer in rows:
+                file_item(research, B, kind='row-held', topic=topic, unit=xx, short=f'{batch}-{pid or "pending"}', blocks='none', what=what,
+                          answer_with=answer, people=[pid] if pid else [])
+            if rows: print(f'row-held: {len(rows)} item(s) for rows the automatic approval left pending (they block nothing; they wait on Chris)')
+        except Exception as e: print(f'row-held items: NOT filed ({type(e).__name__}: {e})')
+    print(f'WRITTEN and APPROVED{" on the automatic checks" if auto else ""}. Resume leg B: leg.py B … --say "written and approved"')
 
 
 def slim():
@@ -318,7 +577,7 @@ def slim():
         f'git -C {repo} fetch -q origin && git -C {repo} worktree add -b {name} {wt} origin/master',
         f"cd {wt} && claude --model opus --tools {tools} --allowedTools {tools} --permission-mode acceptEdits --strict-mcp-config "
         f"--setting-sources '' --settings {shlex.quote(guard)} --disable-slash-commands --add-dir {os.path.dirname(prof['research'].rstrip('/'))} {json.dumps(first)}",
-        f'# Add your standing yes, or leave to open a pull request, to that first message in your own words if you mean to give them.',
+        f'# Draft writes need no yes from you: the desk runs desk.py write --auto. Add leave to open a pull request to that first message, in your own words, if you mean to give it.',
         f'# When the pull request has merged: git -C {repo} worktree remove {wt}']))
 
 

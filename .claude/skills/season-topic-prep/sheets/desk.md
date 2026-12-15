@@ -60,6 +60,14 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - Most L6 fixes can be clarifying this way. L2, L3 and L4 (degree word to anchor), L8 (true defects) and L9 changes usually move a seat, so they are substantive.
 - **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Rulebook rulings" (2026-10-08), "Widening rule"; it refines the 2026-08-28 rewording rule.
 - **Scope:** every revision that rewords a rung.
+### Draft-season rows are written and approved without a per-batch yes (process.draft-writes-free)
+- **Ruling:** Skills may write and approve draft-season rows without a per-batch yes when the matching check set
+  holds. The open season, migrations and merges are unchanged: each still needs its own yes.
+- **Off switch:** Any status other than `active` (for example `replaced` or `refused`) turns every automatic write
+  off at once. The write tools read this file's status before each automatic write.
+- **Date and source:** 2026-12-11, Chris Andrews (`docs/superpowers/specs/2026-12-12-stance-skills-running-without-chris-design.md`
+  §2, §5.3; the project 1 design §1).
+- **Scope:** every topic.
 ### Shown quotes need no human hold (stage5.shown-quotes-no-hold)
 - **Ruling:** a person's own words shown to voters as "own words, not on the scale" go live without human review,
   once the AI quote check confirms the passage is on its source page word for word, is the person's own words
