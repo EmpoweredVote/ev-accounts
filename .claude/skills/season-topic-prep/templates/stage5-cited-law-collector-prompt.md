@@ -8,7 +8,8 @@ bear out is a dead end, never a guess shown to a reader.
 Slots: {{KEY}} {{CITATION}} {{STATE}} {{BILL_DATE}} {{HOSTS}} {{OUT}}.
 Runbook: run the wave (the NEXT command locate prints, --out <run>/collect/wave) and `cited_law.py prove` between two
 runs of `locate`. locate counts a collector run from the wave's result file; two counted runs that leave a key with no
-located record, proof or dead end stop it with GUARD (exit 3).
+located record, proof or dead end stop it with GUARD (exit 3). Never run the wave for these jobs twice without
+`locate` in between: a second wave overwrites the result file and the guard undercounts.
 -->
 # Find where the official wording of one statute section can be read
 

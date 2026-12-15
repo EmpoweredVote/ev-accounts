@@ -327,9 +327,14 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
   is the cell before the action: HB 385 (2019) "7/3/2019 • Approved by Governor", then "7/8/2019 • Chapter No.
   2019-169"; HB 7015 (2020) "9/18/2020 • Approved by Governor", then ch. 2020-183 on 9/21. Ch. 2020-183 is in the
   history of s. 119.071 in the **2020** edition. So `EDITION_SITES['fl']` holds the year's latest approval, 2018–2026
-  (2018-04-06, 2019-07-03, 2020-09-18, 2021-06-29, 2022-06-10, 2023-06-30, 2024-06-28, 2025-07-02, 2026-06-30), read
-  from the LegiScan datasets, whose approval dates matched the bill pages on every bill compared. Other years are not
-  verified (no `locate` pattern, and `prove` refuses an edition record for them).
+  (2018-04-06, 2019-07-03, 2020-09-18, 2021-06-29, 2022-06-10, 2023-06-30, 2024-06-28, 2025-07-02, 2026-06-30).
+  Every date is the "Approved by Governor" cell of that bill's own page on flsenate.gov (fix round 2, 2026-12-15:
+  19 pages, one request at a time, each 429 waited out); the year's highest-numbered chapter law of the
+  pre-publication sessions was fetched too and was approved no later. No year was removed. What remains on LegiScan
+  is which bill is the year's last approval: chapter numbers do not follow approval order (ch. 2018-193 was approved
+  3/23/2018, ch. 2018-160 on 4/6/2018), so flsenate.gov's pages confirm the dates but not that no later approval
+  exists. Not tried: a per-session list of governor actions on flsenate.gov. Other years are not verified (no
+  `locate` pattern, and `prove` refuses an edition record for them).
 - Re-measured: the no-session window 2019-07-03..2019-08-16 still holds 21 actions, all `Chapter No.` actions of
   2019-07-08 for laws approved by 2019-07-03. So FL-H-6009-2020 still fails the no-session rule on post-approval
   paperwork; the idea "ignore chapter-number actions of laws edition N already holds" (above) would close it.
@@ -382,7 +387,9 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
 ### The runaway guard counts runs, not jobs written
 - Fix round 1 (I3): a collector run is counted when wave.py's result file for the job is on file
   (`<run>/collect/wave/collect-<key>.result.json`). Re-running `locate` before the wave writes the same job again
-  without a count. The runbook is: `locate`, the wave, `prove`, then `locate` again.
+  without a count. The runbook is: `locate`, the wave, `prove`, then `locate` again. Never run the wave twice
+  without `locate` in between: the second run overwrites the result file, and the guard counts one run where two
+  happened.
 
 ### Utah: older versions are not plain pages
 - `le.utah.gov/xcode/...` loads its sections and their dated versions through scripts; plain fetches return the

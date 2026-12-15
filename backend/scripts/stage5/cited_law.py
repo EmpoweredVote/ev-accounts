@@ -84,7 +84,9 @@ locate     For each need of --needs (one per bill and citation_key) with a bill_
            job still pending is written again with no new count. A key with GUARD_TRIES (2) runs counted that still
            needs a job is a fault: no job for it, `GUARD <key>` on stderr, exit 3 at the end; every other key's records
            and jobs are still written. Runbook: run the wave (the printed NEXT command) and `prove` between two runs
-           of locate. Exit 0; 2 on a broken needs file; 3 on the guard.
+           of locate, and never run the wave for these jobs twice without locate in between (a second wave overwrites
+           the result file, and the guard counts one run where two happened). Exit 0; 2 on a broken needs file; 3 on
+           the guard.
 
 prove      For each need of --needs (one per bill and citation_key; a repeated pair is proven once), in order:
              1. the store (--store, default this checkout's source store): a version of law/<scope-dir>/<key>.json that
@@ -668,7 +670,7 @@ def locate_cmd():
     if jobs or counted: _cited_proof._write(tries_f, tries)
     if jobs:
         print(f'NEXT python3 -I scripts/stage5/wave.py {jobs_f} --out {wave_dir} --add-dir {located}, then cited_law.py prove, '
-              f'before locate runs again')
+              f'before locate runs again. Never run this wave twice without locate in between: the guard would undercount.')
     print(f'cited_law locate: {len(seen)} needs, {len(records)} located records, {len(jobs)} collector jobs, {len(over)} guarded -> {R}', file=sys.stderr)
     for k in over:
         print(f'GUARD {k}: {tries[k]} collector runs were counted for it ({tries_f}) and it still has no located record, proof or dead '

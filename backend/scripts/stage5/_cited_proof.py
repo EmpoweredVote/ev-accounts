@@ -119,9 +119,29 @@ def url_years(url):
 #     Approved by Governor" then "9/21/2020 • Chapter No. 2020-183"; SB 892 (2025) "7/2/2025 • Approved by Governor".
 #     Ch. 2020-183 is in the history of s. 119.071 in the 2020 edition (/Laws/Statutes/2020/119.071), so the edition
 #     holds laws approved in September. Each date below is the latest approval among the laws of the sessions held in
-#     that year before July 31 (2020: its regular session, presented late), read from the LegiScan datasets on disk,
-#     whose approval dates match the bill pages on every bill compared (2019 HB 385, 2020 HB 7015, 2025 SB 892; fix
-#     round 1). Years before 2018 and after 2026 are not verified: no pattern, and prove refuses those editions.
+#     that year before July 31 (the edition is "typically published in July/August", so a November or December
+#     special session's laws are in the next edition; 2020: its regular session, presented late). Every date is the
+#     approval cell of that bill's own page on flsenate.gov (fetched 2026-12-15, one request at a time, waiting out
+#     every 429), and the year's highest-numbered chapter law of those sessions is quoted beside it, approved no later:
+#       2018 /Session/Bill/2018/1383 "4/6/2018 • Approved by Governor" (ch. 2018-160); top chapter /2018/6545 ch. 2018-193
+#            "3/23/2018 • Approved by Governor"
+#       2019 /Session/Bill/2019/385 "7/3/2019 • Approved by Governor" (ch. 2019-169)
+#       2020 /Session/Bill/2020/7015 "9/18/2020 • Approved by Governor" (ch. 2020-183)
+#       2021 /Session/Bill/2021/6511 "6/29/2021 • Approved by Governor" (ch. 2021-267); top chapter /2021A/8 ch. 2021-271
+#            "5/25/2021 • Approved by Governor"
+#       2022 /Session/Bill/2022/226 "6/10/2022 • Approved by Governor" (ch. 2022-188); top chapter /2022D/4 ch. 2022-269
+#            "5/26/2022 ... Approved by Governor"
+#       2023 /Session/Bill/2023/1121 "6/30/2023 • Approved by Governor" (ch. 2023-316); top chapter /2023/1645 ch.
+#            2023-348 "6/28/2023 • Approved by Governor"
+#       2024 /Session/Bill/2024/1347 "6/28/2024 • Approved by Governor" (ch. 2024-276); top chapter /2024/6007 ch.
+#            2024-299 "6/21/2024 • Approved by Governor"
+#       2025 /Session/Bill/2025/892 "7/2/2025 • Approved by Governor"
+#       2026 /Session/Bill/2026/4105 "6/30/2026 • Approved by Governor" (ch. 2026-226); top chapter /2026F/4 ch.
+#            2026-240 "6/24/2026 • Approved by Governor"; /2026E/7031 ch. 2026-239 "6/29/2026 • Approved by Governor"
+#     Which bill is the year's last approval was found in the LegiScan datasets on disk (every approval action of
+#     those sessions); flsenate.gov confirms its date, and chapter numbers do not follow approval order (2018-193 was
+#     approved before 2018-160), so the top chapter alone would not show it. Years before 2018 and after 2026 are not
+#     verified: no pattern, and prove refuses those editions.
 FL_CUTOFF = {2018: '2018-04-06', 2019: '2019-07-03', 2020: '2020-09-18', 2021: '2021-06-29', 2022: '2022-06-10',
              2023: '2023-06-30', 2024: '2024-06-28', 2025: '2025-07-02', 2026: '2026-06-30'}
 # mn  Each edition's Preface (https://www.revisor.mn.gov/statutes/<year>/document/misc/Preface/, a PDF) names the
