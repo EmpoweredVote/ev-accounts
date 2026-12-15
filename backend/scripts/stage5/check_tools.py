@@ -5455,6 +5455,137 @@ def bill_table_questions_lists_two_sided_people_as_cases_not_questions(t):
     assert len(op_rows(f'{t}/s5')) == 1 and run('one_person.py', 'held', '--stage5', f'{t}/s5').stdout.strip() == '', op_rows(f'{t}/s5')
 
 
+def impact_fixture(t, people, rungs, codes):
+    """A stage5 folder for rule_impact.py: bill-table-xx.json from {bill: rung}, codes/<pid>.json from {pid: rung|outcome}."""
+    S = store(t, people, {b: 'text' for b in rungs})
+    os.makedirs(f'{t}/s5/codes')
+    json.dump({'topic_key': 'tp', 'bills': {b: {'rung': r, 'why': 'w', 'flag': ''} for b, r in rungs.items()}}, open(f'{t}/s5/bill-table-xx.json', 'w'))
+    json.dump({'topic_key': 'tp', 'bills': {'XX-HB-99-2025': {'rung': 1}}}, open(f'{t}/s5/bill-table-xx.json.bak-old', 'w'))   # never read
+    for pid, c in codes.items():
+        json.dump({'politician_id': pid, 'outcome': 'seated', 'value': c} if isinstance(c, int) else {'politician_id': pid, 'outcome': c},
+                  open(f'{t}/s5/codes/{pid}.json', 'w'))
+    return S
+
+
+def impact(t, S, changes, *extra, ok=False):
+    open(f'{t}/ch.tsv', 'w').write('# a note line\n' + ''.join(f'{b}\t{r}\n' for b, r in changes.items()))
+    return run('rule_impact.py', 'check', '--stage5', f'{t}/s5', '--store', S, '--sides', '1,2,3/4,5', '--changes', f'{t}/ch.tsv', *extra, ok=ok)
+
+
+@check
+def rule_impact_warns_when_a_record_turns_two_sided_and_is_quiet_when_nothing_moves(t):
+    """Positive control first: a rung 2 seat whose other Yes bill moves to rung 4 turns two-sided (exit 1, named). The same
+    bill moved to rung 3 moves nobody (exit 0, no sign). A .bak table is never read (its bill would be unknown)."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'sponsor', 'none')]},
+                       {'XX-HB-1-2025': 2, 'XX-HB-2-2025': None}, {'a': 2})
+    p = impact(t, S, {'XX-HB-2-2025': 4})
+    assert p.returncode == 1 and '[two-sided] 1 record(s) turn two-sided' in p.stdout and 'a code 2 plain 2 -> two-sided' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-2-2025': 3})
+    assert q.returncode == 0 and 'WARNING SIGNS: 0' in q.stdout and 'matches the code on file for 1/1' in q.stdout, q.stdout
+    r = impact(t, S, {'XX-HB-99-2025': 3})
+    assert r.returncode == 2 and 'in no bill table' in r.stderr, r.stderr
+
+
+@check
+def rule_impact_warns_on_moved_seats_other_side_backers_and_gated_bills(t):
+    """Twelve rung 5 seats rest on one bill: moving it to rung 4 is `seats-move`. Backers seated at rung 2 of a bill moved
+    to rung 4 are `other-side`. A bill whose Yes acts are mostly gated (near-unanimous) is `gated`."""
+    people = {f'p{i}': [('XX-HB-5-2025', 'yea', 'none')] for i in range(12)}
+    people.update({f'q{i}': [('XX-HB-6-2025', 'yea', 'none'), ('XX-HB-7-2025', 'yea', 'gate-near-unanimous')] for i in range(3)})
+    people['r'] = [('XX-HB-7-2025', 'yea', 'none')]
+    S = impact_fixture(t, people, {'XX-HB-5-2025': 5, 'XX-HB-6-2025': 2, 'XX-HB-7-2025': None},
+                       {**{f'p{i}': 5 for i in range(12)}, **{f'q{i}': 2 for i in range(3)}, 'r': 'no-stance'})
+    p = impact(t, S, {'XX-HB-5-2025': 4})
+    assert p.returncode == 1 and '[seats-move] XX-HB-5-2025: 12 seat(s)' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-6-2025': 4})
+    assert q.returncode == 1 and '[other-side] XX-HB-6-2025: 3 of 3 seated backers' in q.stdout, q.stdout
+    r = impact(t, S, {'XX-HB-7-2025': 3})
+    assert '[gated] XX-HB-7-2025: 3 of 4 Yes acts are near-unanimous' in r.stdout, r.stdout
+
+
+@check
+def rule_impact_verify_scores_predictions_against_the_codes_after_the_recode(t):
+    """The learning measurement: `verify` reads the saved run and the codes on file now. A code that differs from the
+    prediction is a MISS (exit 1); once the code matches, exit 0. --log appends one row per run."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')]},
+                       {'XX-HB-1-2025': 4, 'XX-HB-2-2025': None}, {'a': 4})
+    impact(t, S, {'XX-HB-2-2025': 5}, '--out', f'{t}/run.json', '--log', f'{t}/log.tsv')
+    json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': 4}, open(f'{t}/s5/codes/a.json', 'w'))
+    p = run('rule_impact.py', 'verify', '--run', f'{t}/run.json', ok=False)
+    assert p.returncode == 1 and 'MISS a: predicted 5, code on file now 4' in p.stdout, p.stdout
+    json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': 5}, open(f'{t}/s5/codes/a.json', 'w'))
+    q = run('rule_impact.py', 'verify', '--run', f'{t}/run.json', ok=False)
+    assert q.returncode == 0 and '1/1 predictions hold' in q.stdout, q.stdout
+    rows = list(csv.reader(open(f'{t}/log.tsv'), delimiter='\t'))
+    assert rows[0][:3] == ['date', 'topic', 'changes'] and rows[1][1:4] == ['tp', '1', '1'], rows
+
+
+@check
+def rule_impact_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
+    """Review of #2246: the check read the literal act, so a Yea on a motion to kill the bill (`against_bill`) counted as
+    backing it, and a Nay on that motion (a vote for the bill) was dropped. It reads `act_for_bill`, as bill_table does."""
+    S = impact_fixture(t, {'k': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')],
+                           'f': [('XX-HB-1-2025', 'nay', 'none'), ('XX-HB-2-2025', 'yea', 'none')]},
+                       {'XX-HB-1-2025': 2, 'XX-HB-2-2025': None}, {'k': 'no-stance', 'f': 2})
+    for pid in ('k', 'f'):
+        p = f'{S}/findings/{pid}.json'; d = json.load(open(p)); d['findings'][0]['against_bill'] = True; json.dump(d, open(p, 'w'))
+    p = impact(t, S, {'XX-HB-2-2025': 4})
+    assert p.returncode == 1 and '[two-sided] 1 record(s) turn two-sided' in p.stdout and 'f code 2 plain 2 -> two-sided' in p.stdout \
+        and 'k code' not in p.stdout, p.stdout   # k's Yea to kill HB 1 is a No: k is a new seat (below its sign), never two-sided
+
+
+@check
+def rule_impact_refuses_sides_that_leave_a_middle_rung(t):
+    """Review of #2246: the plain rule has no middle rung, so sides like 1,2/4,5 dropped rung 3 acts (a rung 3 seat read
+    as blank) and refused a change to rung 3 as "not a rung". Sides must split 1..n with no gap and no overlap (exit 2)."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')]}, {'XX-HB-1-2025': 3}, {'a': 3})
+    open(f'{t}/ch.tsv', 'w').write('XX-HB-1-2025\t4\n')
+    for bad in ('1,2/4,5', '1,2,3/3,4,5', '2,3/4,5'):
+        p = run('rule_impact.py', 'check', '--stage5', f'{t}/s5', '--store', S, '--sides', bad, '--changes', f'{t}/ch.tsv', ok=False)
+        assert p.returncode == 2 and 'no middle rung' in p.stderr, (bad, p.returncode, p.stdout, p.stderr)
+    assert impact(t, S, {'XX-HB-1-2025': 4}).returncode in (0, 1)
+
+
+@check
+def rule_impact_control_leaves_out_per_vote_and_uncoded_people(t):
+    """Review of #2246: a backer of a per_vote bill, or one with no code on file, counted as a control mismatch while
+    staying in the denominator, so enough of them raised `control` whatever the rule. They are read by hand and left out."""
+    people = {f'a{i}': [('XX-HB-1-2025', 'yea', 'none')] for i in range(4)}
+    people.update({f'v{i}': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-3-2025', 'yea', 'none')] for i in range(3)})
+    people['u'] = [('XX-HB-1-2025', 'yea', 'none')]
+    S = impact_fixture(t, people, {'XX-HB-1-2025': 4, 'XX-HB-2-2025': None, 'XX-HB-3-2025': 4},
+                       {**{f'a{i}': 4 for i in range(4)}, **{f'v{i}': 4 for i in range(3)}})
+    T = f'{t}/s5/bill-table-xx.json'; d = json.load(open(T)); d['bills']['XX-HB-3-2025']['per_vote'] = {'rungs': [4, None]}; json.dump(d, open(T, 'w'))
+    p = impact(t, S, {'XX-HB-1-2025': 5})
+    assert 'matches the code on file for 4/4' in p.stdout and '4 read by hand' in p.stdout and '[control]' not in p.stdout, p.stdout
+
+
+@check
+def rule_impact_refuses_a_run_that_read_nothing(t):
+    """Review of #2246: an empty or wrong --store gave "0 people", no sign, exit 0, so a large move looked harmless. A
+    store with no findings file, or none on the topic, is exit 2; a store that holds the topic but no backer is exit 0."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')]}, {'XX-HB-1-2025': 5, 'XX-HB-2-2025': None}, {'a': 5})
+    os.makedirs(f'{t}/empty/findings')
+    p = impact(t, f'{t}/empty', {'XX-HB-1-2025': 4})
+    assert p.returncode == 2 and 'no findings file' in p.stderr, (p.returncode, p.stdout, p.stderr)
+    q = impact(t, S, {'XX-HB-1-2025': 4}, '--topic', 'other')
+    assert q.returncode == 2 and 'no finding on topic other' in q.stderr, (q.returncode, q.stdout, q.stderr)
+    r = impact(t, S, {'XX-HB-2-2025': 4})
+    assert r.returncode == 0 and '0 people hold' in r.stdout and '1 findings file(s)' in r.stdout, (r.returncode, r.stdout, r.stderr)
+
+
+@check
+def rule_impact_out_makes_its_folder_and_a_crash_is_exit_2(t):
+    """Review of #2246: the runbook sends --out to a new dated folder; writing there crashed with exit 1, which reads as
+    "warning signs found", and no log row was written. --out makes its folder; any other crash is exit 2."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')]}, {'XX-HB-1-2025': 5}, {'a': 5})
+    p = impact(t, S, {'XX-HB-1-2025': 4}, '--out', f'{t}/rule-impact-2026-12-15/run.json', '--log', f'{t}/log.tsv')
+    assert p.returncode in (0, 1) and os.path.exists(f'{t}/rule-impact-2026-12-15/run.json') and os.path.exists(f'{t}/log.tsv'), (p.returncode, p.stderr)
+    open(f'{t}/s5/codes/a.json', 'w').write('{not json')
+    q = impact(t, S, {'XX-HB-1-2025': 4})
+    assert q.returncode == 2, (q.returncode, q.stderr[-300:])
+
+
 @check
 def next_step_self_test_passes(t):
     """next_step.py's positive control (a fake topic folder walks every stage; each stage file removed alone must be
