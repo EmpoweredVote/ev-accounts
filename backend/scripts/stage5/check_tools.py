@@ -5100,6 +5100,8 @@ def close_state_counts_auto_writes_and_list_items(t):
         line('batch-held.a', 'batch-held', 'batch', '2026-01-01T01:10:00Z'), line('bill-split.b', 'bill-split', 'step', '2026-01-01T01:20:00Z'),
         line('question.c', 'question', 'none', '2026-01-01T01:25:00Z'), line('fault.old', 'fault', 'leg', '2026-01-01T00:30:00Z'),
         line('fault.late', 'fault', 'leg', '2026-01-01T03:00:00Z'),
+        # another state's item inside the window: its own row counts it, this one does not (final review 2026-12-15)
+        line('batch-held.a', 'batch-held', 'batch', '2026-01-01T01:11:00Z').replace('"unit": "zz"', '"unit": "yy"').replace('batch-held.a', 'batch-held.yy'),
         line('bill-split.b', 'bill-split', 'step', '2026-01-01T01:20:00Z', {'at': '2026-01-01T01:30:00Z', 'by': 'x', 'how': 'y'})]) + '\n')
     json.dump({'topic_key': 'made-up-topic', 'bills': {'B1': {'settled_by': 'readers', 'settled_at': '2026-01-01T01:15:00Z'}, 'B2': {'settled_by': 'readers', 'settled_at': '2025-12-01T01:15:00Z'}, 'B5': {'settled_by': 'readers'}, 'B3': {'settled_by': 'Chris Andrews'}, 'B4': {}}},
               open(f'{S}/bill-table-zz.json', 'w'))

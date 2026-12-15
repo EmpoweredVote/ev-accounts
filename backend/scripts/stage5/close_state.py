@@ -33,12 +33,13 @@ the sessions' window above: the first session's first turn to the last session's
   auto_writes     the ok:true logs <batch>/auto-yes-{batch-write,summary-write,source-batch}.json, counted only when
                   <batch>/PREVIEW.md has a `WRITTEN (auto:` line, i.e. the automatic write really ran after the check.
   checks_held / checks_failed   every <batch>/auto-yes-*.json with "ok": true / not true (an unreadable log counts as failed).
-  list_items      waiting.jsonl items (<research>/waiting.jsonl) raised in the window: lines with `closed` null whose `at` is
-                  in it, one per (id, at). A closing line is not a new item; an id closed and raised again is.
+  list_items      waiting.jsonl items (<research>/waiting.jsonl) of this unit or of none, raised in the window: lines with
+                  `closed` null whose `at` is in it, one per (id, at). A closing line is not a new item; an id closed and raised again is.
   blocking_items  of those, the ones whose `blocks` is not `none`.        bill_splits  of those, kind `bill-split`.
   questions       AskUserQuestion calls + max(STOP question files written in the window, `question` items raised in it)
                   (the same question is a file AND an item under the new flow, so it is counted once) + `bill-split` items
-                  raised in it + proposals, as before.
+                  raised in it. Proposals are not in it: they go in `proposal_ids`, as before (spec §10 counts them
+                  among questions; the column keeps them apart).
   reader_settled  rows of <stage5>/bill-table-<xx>.json with settled_by `readers` AND `settled_at` (written by
                   bill_table.py settle) inside the window. A row with no settled_at (an older table) is NOT counted.
 No --batch (or a batch folder that is absent) leaves the three log cells empty; no bill table leaves reader_settled empty.
@@ -176,8 +177,10 @@ def check_logs(B):
     return auto, held, failed, notes
 
 
-def list_counts(research, w0, w1):
-    """(items, blocking, bill_splits, question items) of the waiting.jsonl items raised in the window; see the docstring."""
+def list_counts(research, w0, w1, unit=None):
+    """(items, blocking, bill_splits, question items) of the waiting.jsonl items raised in the window; see the docstring.
+    With `unit`, only items of that unit or of none (topic-wide): two states' windows can overlap, and each state's row
+    counted the other's items too (final review 2026-12-15)."""
     p = W.path_of(research); seen = {}
     if os.path.exists(p):
         for n, l in enumerate(open(p, encoding='utf-8').read().splitlines(), start=1):
@@ -187,6 +190,7 @@ def list_counts(research, w0, w1):
             if not isinstance(it, dict) or not it.get('id') or it.get('closed') is not None: continue
             try: at = ts(it['at'])
             except (KeyError, ValueError, TypeError): raise SystemExit(f'{p} line {n}: no readable `at`; the scorecard row was not added')
+            if unit and (it.get('unit') or 'all') not in (unit, 'all'): continue
             if w0 <= at <= w1: seen[(it['id'], it['at'])] = it
     its = list(seen.values())
     return (len(its), sum(1 for i in its if i.get('blocks') != 'none'), sum(1 for i in its if i.get('kind') == 'bill-split'),
@@ -373,7 +377,7 @@ def main():
         one_person, proposals = one_person_rows(S, xx, w0, w1), proposal_ids(os.path.expanduser(opt('--local-root') or LOCAL_ROOT), w0, w1)
         qnew = [q for q in qfiles if w0 <= mtime(q) <= w1]
         auto_w, held_c, failed_c, notes = check_logs(B)
-        items, blocking, splits, qitems = list_counts(prof['research'], w0, w1)
+        items, blocking, splits, qitems = list_counts(prof['research'], w0, w1, xx)
         settled = reader_settled(S, xx, w0, w1)
         if auto_w is None: print('WARNING: no --batch (or its folder is absent): auto_writes, checks_held and checks_failed are left empty.', file=sys.stderr)
         for n in notes: print(f'WARNING: {n}', file=sys.stderr)
