@@ -236,14 +236,16 @@ def bill_pattern(bill):
     and number, as "SB 915", "SB-915", "SB915", "S.B. 915" or "H.R. 1" (leading zeros allowed). As in cite_named.py
     (and strangeBills in stage5Ingest.ts), a House or Senate "B" may be left out: "S 915" is SB 915. The year is not
     in the human form, so a same-numbered bill of another session is matched too: it is redacted as well, which
-    hides one id too many, never one too few."""
+    hides one id too many, never one too few. The human form never matches inside another bill's full id: reading
+    ND-HB-1365-2025 once turned IN-HB-1365-2023 into "IN-[a bill]-2023" (step lesson 2026-12-13, gun-policy 5-2), so a
+    type right after a two-letter state code and a hyphen is not matched. Another session's full id stays whole too."""
     forms = [r'(?i:' + re.escape(bill) + r')']
     m = re.match(r'([A-Z]{2})-([A-Z]+)-(\d+)-', bill)
     if m:
         typ, num = m.group(2), str(int(m.group(3)))
         letters = lambda t: r'\.?\s?'.join(re.escape(c) for c in t) + r'\.?'
         types = [letters(typ)] + ([letters(typ[0])] if re.fullmatch(r'[HS]B', typ) else [])
-        forms.append(r'(?<![A-Za-z0-9])(?:' + '|'.join(types) + r')[\s.-]*0*' + num + r'(?![\d])')
+        forms.append(r'(?<![A-Za-z0-9])(?<!\b[A-Za-z]{2}-)(?:' + '|'.join(types) + r')[\s.-]*0*' + num + r'(?![\d])')
     return re.compile('|'.join(forms))
 
 
