@@ -23,14 +23,17 @@ import { COUNTY_READER, runCounty, type CountyDeps, type CountyMeetingReport } f
 import { sqlCountyStore } from './monroeCounty/sqlStore.js';
 import { fetchBoardDocsAgenda, fetchBoardDocsMeetings, fetchBoardDocsMinutes } from './boardDocs/fetch.js';
 import { BOARDDOCS_READER, runBoardDocs, type BoardDocsDeps } from './boardDocs/run.js';
+import { fetchEllettsvilleFile, fetchListing as fetchEllettsvilleListing } from './ellettsville/fetch.js';
+import { ELLETTSVILLE_READER, runEllettsville, type EllettsvilleDeps } from './ellettsville/run.js';
 import type { CheckResult, CityScope, ExceptionCause, FeedItem, MinutesParse, ResolvedVote } from './types.js';
 
 export interface CityConfig {
   scope: CityScope;
   slug: string;
   /**
-   * Which reader runs this city: 'onboard' (Bloomington's OnBoard feeds), 'monroe-county-minutes' or
-   * 'boarddocs-minutes' (any board on BoardDocs; first MCCSC). See READERS.
+   * Which reader runs this city: 'onboard' (Bloomington's OnBoard feeds), 'monroe-county-minutes',
+   * 'boarddocs-minutes' (any board on BoardDocs; first MCCSC) or 'ellettsville-minutes' (Ellettsville IN town council,
+   * scanned minutes on the town's eGov document center). See READERS.
    */
   reader: string;
   base: string;
@@ -40,14 +43,19 @@ export interface CityConfig {
   seatPositionName: string;
   /** OnBoard committee id. Required by the onboard reader only. */
   committeeId?: number;
-  /** The minutes list page. Required by the monroe-county-minutes reader only. */
+  /** The minutes list page. Required by the monroe-county-minutes and ellettsville-minutes readers. */
   listUrl?: string;
   /**
    * boarddocs-minutes reader only (boardDocs/run.ts): the BoardDocs site path and committee id, the first meeting
    * date read, the prefix of every id the body writes, and the name its yearly session takes ('<year> <sessionName>').
    */
   boardDocs?: { site: string; committeeId: string; fromDate: string; idPrefix: string; sessionName: string };
-  /** County and BoardDocs readers: meetings on or after this date are held, not read (see monroeCounty/run.ts). */
+  /**
+   * ellettsville-minutes reader only (ellettsville/run.ts): the first meeting date read, the prefix of every id the body
+   * writes, and the name its yearly session takes ('<year> <sessionName>').
+   */
+  ellettsville?: { fromDate: string; idPrefix: string; sessionName: string };
+  /** County, BoardDocs and Ellettsville readers: meetings on or after this date are held, not read (see monroeCounty/run.ts). */
   holdFrom?: string;
   holdReason?: string;
   trust?: { file: string; sha256: string; date: string } | null;
@@ -143,6 +151,11 @@ export interface RefreshDeps {
   };
   /** What the boarddocs-minutes reader downloads. `only` limits the meetings read (stand-in and dry runs). */
   boardDocs?: Pick<BoardDocsDeps, 'fetchMeetings' | 'fetchMinutes' | 'fetchAgenda'> & { only?: string[] };
+  /**
+   * What the ellettsville-minutes reader downloads and reads (the PDF text, scan detection and OCR are the county
+   * reader's). `only` limits the meetings read; `rereadScans` as for the county reader.
+   */
+  ellettsville?: Pick<EllettsvilleDeps, 'fetchListing' | 'fetchFile' | 'pdfText' | 'detectScan' | 'ocrText'> & { only?: string[]; rereadScans?: boolean };
 }
 
 const BUCKET = 'local-record-sources';
@@ -297,6 +310,10 @@ export async function productionDeps(): Promise<RefreshDeps> {
       detectScan, ocrText: (bytes) => ocrPdf(bytes),
     },
     boardDocs: { fetchMeetings: fetchBoardDocsMeetings, fetchMinutes: fetchBoardDocsMinutes, fetchAgenda: fetchBoardDocsAgenda },
+    ellettsville: {
+      fetchListing: (url, stopBefore) => fetchEllettsvilleListing(url, stopBefore), fetchFile: (url) => fetchEllettsvilleFile(url),
+      pdfText: countyPdfText, detectScan, ocrText: (bytes) => ocrPdf(bytes),
+    },
   };
 }
 
@@ -1153,11 +1170,37 @@ async function runBoardDocsCity(db: Queryable, city: CityConfig, runId: string, 
   };
 }
 
+/** The Ellettsville IN town council (ellettsville/run.ts), through the county reader's store and per-meeting report. */
+async function runEllettsvilleCity(db: Queryable, city: CityConfig, runId: string, now: Date, deps: RefreshDeps): Promise<CityRun> {
+  if (!deps.ellettsville) throw new Error(`${city.scope}: the ${ELLETTSVILLE_READER} reader has no download functions`);
+  const e = city.ellettsville;
+  if (!e || !city.listUrl) throw new Error(`cities.json: ${city.slug} needs listUrl and an ellettsville block (the ${ELLETTSVILLE_READER} reader)`);
+  const names = deps.loadNames(city);
+  const terms = await deps.loadTerms(db, city);
+  const r = await runEllettsville(
+    sqlCountyStore(db, deps.storage, city.scope, runId, { sessionPrefix: e.idPrefix, sessionName: e.sessionName, source: ELLETTSVILLE_READER }),
+    { scope: city.scope, slug: city.slug, listUrl: city.listUrl, fromDate: e.fromDate, idPrefix: e.idPrefix, holdFrom: city.holdFrom, holdReason: city.holdReason },
+    runId,
+    now,
+    { ...deps.ellettsville, names, terms },
+    { only: deps.ellettsville.only, rereadScans: deps.ellettsville.rereadScans },
+  );
+  const exceptions = zeroCounts();
+  for (const [cause, n] of Object.entries(r.exceptions)) exceptions[cause as ExceptionCause] += n ?? 0;
+  return {
+    pendingAdded: 0, rollCallsConfirmed: r.rollCallsConfirmed, votesWritten: r.votesWritten, sponsorshipsWritten: 0,
+    sponsorshipsKept: 0, packetsRead: 0, packetsSkipped: 0, packetSkips: [],
+    packetIgnored: { nested: 0, no_title: 0, withdrawn: 0, not_applicable: 0 }, exceptions, controlFailed: r.controlFailed,
+    meetings: r.meetings,
+  };
+}
+
 /** One function per `reader` value in cities.json. A new reader is a new entry here, not a copy of runCity. */
 const READERS: Record<string, (db: Queryable, city: CityConfig, runId: string, now: Date, deps: RefreshDeps) => Promise<CityRun>> = {
   onboard: runCity,
   [COUNTY_READER]: runCountyCity,
   [BOARDDOCS_READER]: runBoardDocsCity,
+  [ELLETTSVILLE_READER]: runEllettsvilleCity,
 };
 
 export async function runLocalRecordRefresh(
@@ -1168,6 +1211,7 @@ export async function runLocalRecordRefresh(
   // A dry run writes nothing anywhere, the private bucket included; downloads still work.
   let d: RefreshDeps = opts.dryRun ? { ...real, storage: { ...real.storage, upload: async () => undefined, download: (p) => real.storage.download(p) } } : real;
   if (opts.rereadScans && d.county) d = { ...d, county: { ...d.county, rereadScans: true } };
+  if (opts.rereadScans && d.ellettsville) d = { ...d, ellettsville: { ...d.ellettsville, rereadScans: true } };
   const now = opts.now ?? new Date();
   const runId = `local-record-${now.toISOString()}`;
   const summary: RunSummary = { runId, cities: [] };

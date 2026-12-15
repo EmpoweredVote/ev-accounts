@@ -3,7 +3,8 @@
  * Consensus batch job orchestration with built-in overlap guard.
  *
  * Exported:
- *   runConsensusPass — fetches eligible quests, runs the algorithm,
+ *   runConsensusPass — fetches the quests a pass can change (one RPC,
+ *                      validation_quests.consensus_candidate_quests), runs the algorithm,
  *                      writes results, and triggers veracity updates.
  *   _resetIsRunning  — test-only: resets the overlap guard flag.
  *
@@ -17,7 +18,7 @@
  */
 
 import { supabaseService } from '../lib/supabase.js';
-import { computeConsensus } from '../services/consensus.js';
+import { computeConsensus, CONSENSUS_THRESHOLDS } from '../services/consensus.js';
 import { writeToEssentials } from '../services/essentialsPipeline.js';
 import type { ConsensusSubmission, ConsensusInput, ConsensusResultType } from '../services/consensus.js';
 import {
@@ -121,13 +122,21 @@ export async function runConsensusPass(): Promise<void> {
 
   try {
     // ----------------------------------------------------------
-    // Step 1: Fetch eligible quests (active or under_review)
+    // Step 1: Fetch the quests this pass can change (#1614).
+    // The database returns only active / under_review quests with at least
+    // LOW.min_submissions answered submissions, or with a consensus record not
+    // yet finalized. Every other quest could only come back 'pending' or
+    // 'skipped' with no write, and asking about each one cost 2-3 sequential
+    // round trips (~467 a pass for 222 quests, ~22 s). The filter is a superset
+    // of computeConsensus's eligible count (it ignores credibility), so it never
+    // drops a quest the algorithm would act on.
     // ----------------------------------------------------------
     const { data: quests, error: questsError } = await supabaseService
       .schema('validation_quests')
-      .from('verification_quests')
-      .select('id, type, bridging_waived, gem_quest_type, politician_id, topic_id, confirmed_value')
-      .in('status', ['active', 'under_review']);
+      .rpc('consensus_candidate_quests', {
+        p_min_submissions: CONSENSUS_THRESHOLDS.LOW.min_submissions,
+      })
+      .select('id, type, bridging_waived, gem_quest_type, politician_id, topic_id, confirmed_value');
 
     if (questsError) {
       logger.error('Consensus batch: failed to fetch eligible quests', {
@@ -136,15 +145,19 @@ export async function runConsensusPass(): Promise<void> {
       return;
     }
 
-    if (!quests || quests.length === 0) {
-      logger.info('Consensus batch: no eligible quests to process');
+    // A SETOF function's rows; supabase-js types an rpc result as one row or an array.
+    const candidates = (quests ?? []) as unknown as QuestRow[];
+    if (candidates.length === 0) {
+      logger.info('Consensus batch: no quest can change this pass', {
+        minSubmissions: CONSENSUS_THRESHOLDS.LOW.min_submissions,
+      });
       return;
     }
 
     // ----------------------------------------------------------
     // Step 2: Process quests sequentially (no Promise.all)
     // ----------------------------------------------------------
-    for (const quest of quests as QuestRow[]) {
+    for (const quest of candidates) {
       try {
         const result = await processQuest(quest);
         processedCount++;

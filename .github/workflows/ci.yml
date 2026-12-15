@@ -1776,6 +1776,48 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
 
+  season-row-exposure:
+    name: season row exposure
+    runs-on: ubuntu-latest
+    # 🔴 ITS OWN JOB PER THE RULE AT THE TOP OF THIS FILE: a check that talks to the database does not
+    # share a job (a masked tripwire is the 2026-08-14 defect). It fails when a browser role (`anon` or
+    # `authenticated`) holds a read policy of USING (true) on a table with a `season_id` column in a
+    # schema the data API serves, because that hands out draft seasons to anyone with the published key.
+    # That is finding D4-01 of the 2026-12 security audit (ev-cto reports/security-audit-2026-12/
+    # 04-database.md), fixed for two tables by CA_0439; this stops the next one. Its first run found a
+    # third, inform.season_questions, fixed by CA_0743. The rule, what it leaves out and its positive
+    # control live in scripts/check-season-row-exposure.mjs.
+    #
+    # 💰 SCHEDULE ONLY — NOT ON PUSH/PR, and the header above requires stating the price of a new job.
+    # ~30 billed minutes a month (one nightly run at the one-minute minimum). A policy changes when a
+    # migration is APPLIED to prod by hand, on the CALENDAR, not on our commits — a push applies nothing.
+    # Same reasoning as `rls coverage`.
+    #
+    # Skips itself GREEN when DATABASE_URL is absent. An empty scan is NOT a clean database: the script
+    # errors if it finds no served schema, no season-scoped table, or if its planted control
+    # (inform.politician_answers read as USING (true)) is not flagged for both roles.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          # Read the pin rather than repeating it (see the note on the other jobs).
+          node-version-file: backend/.node-version
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check no browser role can read every season of a season-scoped table
+        run: npm run check:season-row-exposure
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL_CI_READ }}
+
   entity-types:
     name: entity_type whitelist drift
     runs-on: ubuntu-latest
