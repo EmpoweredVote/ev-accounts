@@ -664,6 +664,10 @@ anyway; the alternative is a silent wrong answer the first time someone uses it.
 
 ### 14.3 🔴 The cap binds live codes, not only keys — and where to enforce it
 
+🔴 **Read §15.2 with this section.** The rule below stands unchanged, but it has a consequence
+recorded later: releasing the slot at claim makes `invite_chains.slot_locked_until` inert as a cap
+mechanism, deliberately. §15.1 also removes an assumption — expiry needs **no sweeper**.
+
 **The rule: a member may hold at most `key_cap` (launch: 5) live unclaimed codes at any moment, and
 may hold at most `key_cap` keys.** Both ceilings, same number.
 
@@ -914,10 +918,13 @@ is a choice, and it should be a deliberate one in Phase 2's tab work.
 
 ### 14.15 Where a fresh session should start
 
-1. Read §14 in full, then §8 for the mechanics it refers to, then §13 for the Phase 0 measurements.
+1. Read §14 **and §15** in full — 🔴 §15 is later and supersedes §14 where they differ — then §8 for
+   the mechanics they refer to, then §13 for the Phase 0 measurements.
 2. Phase 1 deliverables: the ledger table, the settings table and accessor, the grant/refund service,
    the job registry entry, the daily schedule (an ev-infra PR), the migration with the 2-key
-   make-good, the grant email, **plus §14.11's non-punitive admin suspend and test-account flag.**
+   make-good, the grant email, **plus §14.11's non-punitive admin suspend and test-account flag,
+   plus §15.3's tolerance-rating migration and §15.4's `referral_joined` emit.** §15.7 is the
+   consolidated list.
 3. 🔴 Migration numbers come from the allocator only:
    `npm run steward --prefix backend -- slot CC --purpose "..."`. Author Chris Cantrell → `CC_`.
    One migration per file. Never create a table or view in `public`.
@@ -925,3 +932,163 @@ is a choice, and it should be a deliberate one in Phase 2's tab work.
    failing **file list** against the base commit, never the count.
 5. The Phase 0 branch is merged (PR #2269, squashed to `master` as `6d919579d`). Phase 1 starts from
    `master`.
+
+---
+
+## 15. Decisions from the Civic Spaces exchange, 2026-12-14 (third session)
+
+**Authority.** This section is later than §14 and supersedes it where they differ. It records what
+came out of Civic Spaces' notes 12 and 14, which crossed our note 13, and three operator rulings
+made after §14 was written. Our answer to them is
+`ACCOUNTS-REPLY-14-the-scale-is-real-but-it-does-not-hit-who-you-think-and-our-slot-ruling-went-the-other-way-2026-12-14.md`
+at the repo root, delivered to `C:\Civic Spaces\docs\`.
+
+🔴 **Two items here are NEW Phase 1 scope that §14.11 does not list: §15.3 and §15.4.**
+
+### 15.1 §14.3's cap finding was reached independently by the other team
+
+Civic Spaces' note 12 §1 found the same defect §14.3 rules on, on the same day, from source rather
+than from production: `active_count` counts only `is_claimed = true`, so a generated-but-unclaimed
+code costs nothing against the cap. Two independent reads landing on one predicate. §14.3 stands
+unchanged.
+
+🟢 **One property of theirs to take, which §14.3 did not have.** Because the count is evaluated at
+generation time, a lapsed code stops being counted the instant it lapses. **There is no sweeper and
+no cron for expiry.** An earlier assumption that the daily job would need to reclaim expired codes
+is wrong — it does not. The daily job's reason for existing is refunds (§14.9), not expiry.
+
+### 15.2 🔴 The slot is released at CLAIM — and this reverses what the other team was told
+
+Civic Spaces' note 12 §2 models the slot as held from claim until the invitee reaches level 2, and
+quotes the operator's reasoning for it. **The operator ruled the other way on 2026-12-14, after that
+conversation.** The ruling is §14.3's: the cap binds keys held plus live **unclaimed** codes, and a
+claimed code stops counting immediately.
+
+This is recorded as a reversal rather than edited around, so no builder reads the other model as
+still live.
+
+🔴 **Consequence: `connect.invite_chains.slot_locked_until` goes INERT as a cap mechanism.** It works
+today by keeping a *claimed* chain row counted against the cap for 60 days after its invitee is
+sanctioned (the `NOT (slot_locked_until … AND standing = 'active')` arm of the existing predicate).
+If claimed chains do not count at all, locking one changes nothing.
+
+**Do not treat that as a bug to fix.** It is accepted because §15.3 moves the sanction penalty from
+2.5% of an inviter's standing to 10%. The consequence of vouching badly moves from a cap lock no
+member has ever been shown, onto the tolerance rating, where ten strikes ends in suspension. One
+legible mechanism replaces two weak ones. The column and its writes stay; only its effect on the cap
+goes away.
+
+### 15.3 🔴 NEW Phase 1 scope — the tolerance-rating scale is wrong, and it is one migration
+
+**The defect.** `connect.connected_profiles.tolerance_rating` is `numeric(4,2)`, defaulted to
+`10.00` by `20260225000014`, with **no CHECK constraint**. Two functions write it and they disagree
+about the scale by a factor of ten:
+
+| | `adjust_inviter_tolerance_rating` (mig 014) | `sanction_invitee` (mig 059) |
+|---|---|---|
+| penalty | `-0.10` | `-0.25` (default) |
+| NULL fallback | `COALESCE(…, 10.00)` | `COALESCE(…, 1.00)` |
+| callers | **none — dead** | `backend/src/routes/admin.ts:354` — **live** |
+
+The live one is the inconsistent one. At a 10.00 start and −0.25 a sanction, auto-suspension at 0.00
+needs **40 sanctioned invitees**, each costing 2.5% of standing.
+
+🟢 **The differential-harshness arm is NOT live, measured 2026-12-14.** Civic Spaces warned that
+`SET DEFAULT` did not backfill, so pre-2026-02-25 rows would read NULL, take 0.75 on a first
+sanction and auto-suspend on the fourth. Production says otherwise: **0 of 14 rows are NULL, all are
+exactly 10.00, and the earliest profile is 2026-03-01** — four days *after* the migration ran. There
+was no population to backfill. The `COALESCE(…, 1.00)` branch has never fired and cannot fire on any
+row that exists. The hazard is latent, and the CHECK below is what keeps it latent.
+
+**Operator ruling, 2026-12-14. The scale is 0.00–10.00.** One migration does all of this:
+
+1. `sanction_invitee`: `COALESCE(…, 1.00)` → `COALESCE(…, 10.00)`.
+2. `sanction_invitee`: default `p_tr_delta` from `-0.25` → **`-1.00`**. Ten sanctioned invitees
+   auto-suspends an inviter, not forty.
+3. `ALTER TABLE connect.connected_profiles ADD CONSTRAINT … CHECK (tolerance_rating >= 0 AND
+   tolerance_rating <= 10)`.
+4. The same CHECK on `veracity_rating` — ⚠ **see the flag below.**
+5. Retire `connect.adjust_inviter_tolerance_rating` and its unreachable wrapper
+   `adjustInviterToleranceRating` at `backend/src/lib/enrollService.ts:98`.
+
+⚠ **Flagged assumption, not an operator ruling: the range chosen for `veracity_rating`.** The
+operator ruled on `tolerance_rating`'s scale. Nobody has ruled on `veracity_rating`'s, because it has
+never had a writer and all 14 rows are NULL. `0–10` is chosen **by analogy** — same type, same
+table, same missing constraint. `numeric(4,2)` permits up to 99.99, so this is a real narrowing.
+🔴 Confirm the range with the operator before the migration, or widen the CHECK to the type's own
+bound. Reply 14 §2.3 has already told Civic Spaces `0–10`; a change needs a one-line correction
+to them.
+
+⚠ **One live consequence to state in the migration header.** All 14 accounts sit at 10.00, so nobody
+is closer to suspension after this than before. The change is entirely forward-looking. But anyone
+sanctioned between now and the migration was charged on the old scale.
+
+### 15.4 🔵 NEW Phase 1 scope — emit `referral_joined`, in both directions
+
+Civic Spaces' note 12 §6 asks for an event when a code is claimed. **Operator ruling, 2026-12-14:
+yes, and the invitee IS told who invited them**, using the public display name.
+
+The reasoning, which belongs in the code comment: the inviter's standing moves when the invitee is
+sanctioned, and §15.3 just made that move ten times larger. An arrangement where one party's
+reputation is staked on another party's conduct, and the second party is never told it exists, is
+not shippable.
+
+**It needs no new table and no migration.** `public.notifications.type` is free text and already
+carries `invitee_sanctioned`, written by the deployed body of `connect.sanction_invitee` (read from
+`pg_proc`, §14.7). The emit is an INSERT in the claim path beside the existing one.
+
+| event | to | says |
+|---|---|---|
+| `referral_joined` | inviter | your code was claimed by *<display name>*; you are linked, and if they are sanctioned your standing moves |
+| `referral_joined` | invitee | you joined on *<display name>*'s code; the same link from their side |
+
+⚠ **`public.notifications` has no reader** anywhere in `backend/src` or `admin/src` — verified
+2026-12-14; the single grep hit is a comment in the dead `enrollService` wrapper. We emit anyway, so
+that the Phase 2 inbox (§14.12) starts with history rather than empty.
+
+🔴 **Civic Spaces' third proposed event, `referral_graduated` ("your slot is free"), is FALSE under
+§15.2** and we told them so. Under our model graduation does not change the inviter's capacity —
+the claim already did. They decide whether to drop it or reword it; nothing of ours depends on
+the answer.
+
+### 15.5 ✅ `veracity_rating` is confirmed dead, not unfinished
+
+Civic Spaces nearly reported it as drift. It is deliberate infrastructure for members who post
+"facts" that turn out not to be true, built early, never needed. Confirmed from data rather than
+from a grep: **14 of 14 rows NULL**, so no writer has ever run. The only occurrences in our source
+are six lines of machine-generated `backend/src/types/database.types.ts`.
+
+### 15.6 Measurements taken 2026-12-14, third session (all read-only)
+
+| Measurement | Result |
+|---|---|
+| `connected_profiles` rows | 14 |
+| `tolerance_rating` NULL / min / max | **0 / 10.00 / 10.00** |
+| `veracity_rating` NULL / min / max | **14 / NULL / NULL** |
+| Earliest profile `created_at` | **2026-03-01 07:46:55+00** |
+| CHECK on `verification_rating` | `>= 0 AND <= 150` |
+| CHECK on `tolerance_rating`, `veracity_rating` | **none, either** |
+| Live unclaimed codes — Kades | **5** |
+| Live unclaimed codes — chrisandrewsedu | **0** (one expired since 2026-12-13) |
+| Live unclaimed codes — other 12 accounts | **0** |
+| `active_count` under today's predicate — Kades | **9**, against a nominal cap of 5 |
+| Callers of `adjustInviterToleranceRating` | **none** |
+| Readers of `public.notifications` / `notification_events` | **none** (one comment only) |
+
+🟢 **No grandfathering is needed when §14.3's predicate tightens.** The only account holding
+outstanding codes is the operator's own, and admins are uncapped. No real member flips to
+`can_generate: false`.
+
+⚠ **Kades at `active_count` 9 against a cap of 5 is the §14.3 defect already realised in the data** —
+the cap was tested only at generation, three codes were claimed, nothing rejected it. Harmless
+because the account is uncapped, but it is the bug sitting in rows rather than in source.
+
+### 15.7 Phase 1 scope, consolidated
+
+§14.15's list, plus:
+
+- **§15.3's migration** — the TR scale fix, two CHECK constraints, and retiring the dead function.
+  🔴 Confirm `veracity_rating`'s range first.
+- **§15.4's `referral_joined` emit**, both directions, in the claim path.
+- **No expiry sweeper** (§15.1). The daily job exists for refunds only.
+- **Do not repair `slot_locked_until`** (§15.2). Its inertness is intended.
