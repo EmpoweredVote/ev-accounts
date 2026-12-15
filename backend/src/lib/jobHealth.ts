@@ -47,6 +47,7 @@ import {
   LEGISCAN_EMPTY_RUNS,
   formatProblemLine,
   archiveBacklog,
+  clearedLines,
   type ArchiveGap,
   type HeldDataset,
   type FecCoverageRow,
@@ -245,6 +246,44 @@ export const FEC_COVERAGE_SQL = `
     FROM w
 `;
 
+/**
+ * The treasury assert jobs and the table each one asserts on (every one reads only that table's newest row). The assert reads only the newest row; when a person fixes the
+ * cause and re-runs the check by hand, a passing row lands there, but cron.job_run_details still holds the failed
+ * assert until next week. A passing newest row newer than the failure clears it (2026-12-14: both asserts failed early
+ * morning, both were fixed that afternoon, and the alert ran on). Small tables (one row a week plus hand runs).
+ * Read the newest row in the same order the assert functions do (ran_at, then id): two runs in one transaction share
+ * now(), and ran_at alone can pick the older, passing row.
+ */
+const ASSERT_RESULT_TABLES: Record<string, string> = {
+  'anon-execute-sweep-assert': 'treasury.anon_execute_runs',
+  'frozen-invariant-assert': 'treasury.frozen_invariant_runs',
+  'out-of-period-assert': 'treasury.out_of_period_runs',
+  'transaction-tree-assert': 'treasury.transaction_tree_runs',
+  'zero-baseline-tie-assert': 'treasury.zero_baseline_tie_runs',
+};
+
+/** The pg_cron rows rule (a)/(b) reads, with the latest-run and fixed-by-hand facts filled in. Reads only. */
+export async function readPgCron(): Promise<PgCronRow[]> {
+  const pgCron = (await pool.query<PgCronRow>(`SELECT * FROM ops.pg_cron_health()`)).rows;
+  // Read again over 35 days (covers a monthly job) for one fact the 24h read cannot give: did the LATEST run fail.
+  // newest_fail_at equals last_start exactly when the newest run is a failure (both are its start_time).
+  const latest = (await pool.query<{ jobname: string; last_start: Date | null; newest_fail_at: Date | null; newest_fail_message: string | null }>(
+    `SELECT jobname, last_start, newest_fail_at, newest_fail_message FROM ops.pg_cron_health(interval '35 days')`)).rows;
+  const latestByName = new Map(latest.map((r) => [r.jobname, r]));
+  for (const j of pgCron) {
+    const l = latestByName.get(j.jobname);
+    j.latest_run_failed = !!(l?.newest_fail_at && l.last_start && l.newest_fail_at.getTime() >= l.last_start.getTime());
+    j.latest_fail_message = j.latest_run_failed ? l!.newest_fail_message : null;
+  }
+  for (const j of pgCron) {
+    const table = ASSERT_RESULT_TABLES[j.jobname];
+    if (!table) continue;
+    const row = (await pool.query<{ ran_at: Date; ok: boolean }>(`SELECT ran_at, ok FROM ${table} ORDER BY ran_at DESC, id DESC LIMIT 1`)).rows[0];
+    j.newest_ok_result_at = row?.ok ? row.ran_at : null;
+  }
+  return pgCron;
+}
+
 export interface JobHealthResult {
   problems: Problem[];
   lines: string[];
@@ -265,17 +304,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     throw new Error(`JOB_HEALTH_STALE_OVERRIDE_MINUTES must be a positive number, got "${overrideRaw}"`);
   }
 
-  const pgCron = (await pool.query<PgCronRow>(`SELECT * FROM ops.pg_cron_health()`)).rows;
-  // Read again over 35 days (covers a monthly job) for one fact the 24h read cannot give: did the LATEST run fail.
-  // newest_fail_at equals last_start exactly when the newest run is a failure (both are its start_time).
-  const latest = (await pool.query<{ jobname: string; last_start: Date | null; newest_fail_at: Date | null; newest_fail_message: string | null }>(
-    `SELECT jobname, last_start, newest_fail_at, newest_fail_message FROM ops.pg_cron_health(interval '35 days')`)).rows;
-  const latestByName = new Map(latest.map((r) => [r.jobname, r]));
-  for (const j of pgCron) {
-    const l = latestByName.get(j.jobname);
-    j.latest_run_failed = !!(l?.newest_fail_at && l.last_start && l.newest_fail_at.getTime() >= l.last_start.getTime());
-    j.latest_fail_message = j.latest_run_failed ? l!.newest_fail_message : null;
-  }
+  const pgCron = await readPgCron();
   const http = (await pool.query<HttpRow>(`SELECT * FROM ops.http_trigger_health()`)).rows;
   const stranded = (
     await pool.query<StrandedRow>(
@@ -404,6 +433,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
       ` — ${problems.length} problem(s)`,
   );
   for (const line of lines) console.warn(`[job-health] ${line}`);
+  for (const line of clearedLines(pgCron)) console.info(`[job-health] ${line}`);
   if (readVolume) for (const line of readVolumeLogLines(readVolume.classified, readVolume.texts)) console.info(`[job-health] ${line}`);
 
   if (problems.length === 0) {
