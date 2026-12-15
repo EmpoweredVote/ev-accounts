@@ -32,7 +32,9 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
            nd). A removal section no grammar parses (no grammar for the state, a chapter, a session law), under
            MAX_UNPARSED (400) characters, is printed `UNPARSED <bill> <section text>` on stderr, never dropped; a longer
            one `UNPARSED-LONG <bill> <first 200 characters>`. A removal section whose citations are all governed by
-           an amending verb is UNPARSED too. A session law named next to a parsed citation ("ORS 166.435 and section
+           an amending verb is UNPARSED too. A repeal date the bill states, the verb followed straight by a date ("is
+           repealed July 1, 2027", Utah's 63I-1-2xx repeal-date lists), removes nothing now: that section is printed
+           `SUNSET <bill> <section text>` instead ("is repealed on <date>" stays a need, OH-HB-319-2019). A session law named next to a parsed citation ("ORS 166.435 and section
            1, chapter 50, Oregon Laws 2015", "chapter 2011-109, Laws of Florida") prints the section as UNPARSED too,
            besides the need.
            Writes --out, a TSV with the header `bill scope citation_key citation unit kind bill_date`:
@@ -43,7 +45,7 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
                            removes, for the label.
              kind          repeal | delete-entire | act-repeal.
              bill_date     the earliest texts[].date of the bill's dataset file, LegiScan or our Open States conversion
-                           (<ds>/<XX>-<sid>/<XX>/*/bill/<number>.json; a dataset bill is our id as bill_skeletons.py
+                           (LegiScan's "0000-00-00" is no date) (<ds>/<XX>-<sid>/<XX>/*/bill/<number>.json; a dataset bill is our id as bill_skeletons.py
                            builds it: <XX>-<type>-<n>-<session year_start>, plus -S<special>); when that file has exactly
                            one text and no text date, its earliest history[].date (the introduced date of an as-filed
                            text; controller ruling R6, 2026-12-15); else the --dates TSV (`bill  date  source`); else
@@ -104,7 +106,7 @@ prove      For each need of --needs (one per bill and citation_key; a repeated p
            <key>: <reason>` (plus ` (already on file)`). Exit 0; 2 on a broken input (a needs file without the header or
            with a row that does not parse, or a --located that is not a readable folder).
 """
-import csv, glob, hashlib, json, os, re, sys
+import csv, datetime, glob, hashlib, json, os, re, sys
 from urllib.parse import urlsplit
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts
@@ -137,6 +139,10 @@ WHICH = re.compile(rf',\s*which\b[^\n]{{0,{WHICH_MAX}}}?,\s*(?=(?:is|are)\s+(?:h
 # a verb that changes a unit rather than removing it: a citation it governs is not a need (fix round 1, I2)
 AMEND = re.compile(r'\b(?:is|are)\s+(?:hereby\s+)?(?:further\s+)?amended\b(?!\s+by\s+deleting\b[^.]*?entirety)|\bto read:|'
                    r'\b(?:is|are)\s+(?:hereby\s+)?(?:created|reenacted|added|enacted)\b', re.I)
+# a repeal date the bill states, the verb followed straight by a date: Utah's repeal-date lists (63I-1-2xx) reprint
+# "Subsection 76-7-313(6), ..., is repealed July 1, 2027." (UT-SB-14-2025). Not a removal by the bill (Task 7 live run).
+MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December'
+SUNSET = re.compile(rf'(?:is|are)\s+(?:hereby\s+)?repealed,?\s+(?=(?:{MONTHS})\s+\d{{1,2}},?\s+\d{{4}})', re.I)
 AS_AMENDED = re.compile(r'as (?:amended|enacted|added|renumbered|repealed and replaced)(?: and \w+)? by [^,]*(?:,\s*(?:c\.|ch\.|§|s\.|sec\.|chapter|section)[^,]*)*,?', re.I)
 
 PAR = r'(?:\(\w{1,5}\))*'                      # (h)(1)(C)
@@ -279,7 +285,8 @@ def unit_of(body, extra, suf, act):
 
 def verbs(text):
     """[(start, end, removes, deletes)] of every removal or amending verb in text, in order."""
-    v = [(m.start(), m.end(), True, bool(DELETE.match(text, m.start()) or DELETE.fullmatch(m.group(0)))) for m in REMOVE.finditer(text)]
+    v = [(m.start(), m.end(), not SUNSET.match(text, m.start()), bool(DELETE.match(text, m.start()) or DELETE.fullmatch(m.group(0))))
+         for m in REMOVE.finditer(text)]
     v += [(m.start(), m.end(), False, False) for m in AMEND.finditer(text)]
     return sorted(v)
 
@@ -293,7 +300,7 @@ def governing(vs, start, end):
 
 
 def scan(bill, state, operative_text):
-    """[(needs, (tag, text) or None, hit, section text)] for each section of the bill; tag UNPARSED or UNPARSED-LONG."""
+    """[(needs, (tag, text) or None, hit, section text)] for each section of the bill; tag UNPARSED, UNPARSED-LONG or SUNSET."""
     txt = (operative_text or '').strip()
     parts = [x.strip() for x in SPLIT.split(txt) if x.strip()] or [txt]
     out = []
@@ -321,7 +328,7 @@ def scan(bill, state, operative_text):
             act = extra == 'act'
             needs.append(dict(bill=bill, citation_key=key, citation=raw, unit=unit_of(body_t, '' if act else extra, suf, act),
                               kind='act-repeal' if act else ('delete-entire' if g[3] else 'repeal')))
-        if not needs: out.append(([], ('UNPARSED', part), False, part)); continue
+        if not needs: out.append(([], ('SUNSET' if SUNSET.search(base) else 'UNPARSED', part), False, part)); continue
         other = SESSION_LAW.search(AS_AMENDED.sub('', body_t))
         out.append((needs, ('UNPARSED', part) if other else None, True, part))
     return out
@@ -346,6 +353,15 @@ ID = re.compile(r'([A-Z]{2})-([A-Z]+)-(\d+)-(\d{4})(?:-S(\d+))?$')
 DATE = re.compile(r'\d{4}-\d{2}-\d{2}$')
 
 
+def real_date(s):
+    """True for a calendar date YYYY-MM-DD. LegiScan writes "0000-00-00" for a text with no date (every Kentucky text):
+    that is no date, never a bill's date (Task 7 live run, 2026-12-15)."""
+    s = str(s or '').strip()
+    if not DATE.match(s): return False
+    try: datetime.date.fromisoformat(s); return True
+    except ValueError: return False
+
+
 def dataset_iid(b, XX):
     """Our id for a LegiScan dataset bill, as bill_skeletons.py builds it."""
     m = re.match(r'([A-Z]+)(\d+)$', b.get('bill_number') or ''); s = b.get('session') or {}
@@ -366,15 +382,15 @@ def bill_date_source(bill_id, ds_root, dates_tsv):
             except (OSError, ValueError, KeyError): continue
             if dataset_iid(b, XX) != bill_id: continue
             texts = b.get('texts') or []
-            dated = [t['date'] for t in texts if DATE.match(str(t.get('date') or ''))]
+            dated = [t['date'] for t in texts if real_date(t.get('date'))]
             got += dated
             if not dated and len(texts) == 1:
-                hist += [str(h.get('date')) for h in b.get('history') or [] if DATE.match(str(h.get('date') or ''))]
+                hist += [str(h.get('date')) for h in b.get('history') or [] if real_date(h.get('date'))]
         if got: return min(got), 'texts'
         if hist: return min(hist), 'history-first-action'
     if dates_tsv and os.path.exists(dates_tsv):
         for r in csv.DictReader(open(dates_tsv), delimiter='\t'):
-            if (r.get('bill') or '').strip() == bill_id and DATE.match((r.get('date') or '').strip()): return r['date'].strip(), '--dates'
+            if (r.get('bill') or '').strip() == bill_id and real_date(r.get('date')): return r['date'].strip(), '--dates'
     return None, None
 
 

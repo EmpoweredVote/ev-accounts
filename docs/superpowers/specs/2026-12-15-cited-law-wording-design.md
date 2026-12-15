@@ -434,6 +434,52 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
   are measured (ME-LD-1049-2025, UT ×2, TN-SB-2628-2022). Not tried: building the `--dates` TSV from Open States
   version dates (the spec's second structured source); an id alias table for the 3 Stage 0 ids.
 
+### First live run (gun-policy truth bills, 2026-12-15): limits met
+Run folder `.planning/research/cited-law/run-2026-12-15/`, results in `.planning/research/cited-law/RESULTS.md`.
+
+- **LegiScan writes `0000-00-00` for a text with no date** (every Kentucky text: KY-HB-529-2020's one text is
+  `{"date": "0000-00-00", "type": "Introduced"}`). `needs` took it as the bill's date, since it matched the date
+  pattern and sorts first: all 14 Kentucky bills with a need in `bill-table-ky.json` were dated 0000-00-00, and the
+  first audit (Task 2) counted them as dated. Fixed in this run: a date must be a real calendar date
+  (`cited_law.real_date`); the one-text rule (R6) then dates them by the first action (KY-HB-529-2020: 2020-02-28,
+  "introduced in House"). Check `cited_law_needs_zero_date_is_no_date`, watched failing first.
+- **Utah's repeal-date lists are not repeals.** Every Utah need in the 21 tables (6 bills: UT-HB-133-2025,
+  UT-HB-326-2024, UT-SB-14-2025, UT-SB-15-2024, UT-SB-165-2023, UT-SB-86-2026) was a line of a 63I-1-2xx "Repeal
+  dates" section the bill reprints, such as "Subsection 76-7-313(6), regarding a report provided by the Department of
+  Health and Human Services, is repealed July 1, 2027." UT-SB-14-2025 (a truth bill) only drops another line of that
+  list (the sunset of 76-10-526.1; introduced PDF, `le.utah.gov/Session/2025/bills/introduced/SB0014.pdf`, lines
+  24-29) and keeps this one. The first prove of the run proved 76-7-313's wording and would have shown it to the
+  readers as the law the bill repeals. Fixed in this run: a removal verb followed straight by a date is a repeal date
+  the bill states, printed `SUNSET <bill> <section>` on stderr, not a need ("is hereby repealed on December 28, 2019",
+  OH-HB-319-2019, stays a need). Check `cited_law_needs_a_dated_repeal_is_a_sunset`, watched failing first. So the
+  measured "UT 3" citation-only bills above and the truth list's "UT" are not this kind: no Utah bill is.
+- **A collector cannot read Kentucky's statute pages.** `apps.legislature.ky.gov/law/statutes/statute.aspx?id=<n>`
+  serves each section as a compressed PDF, and the collector's tools (WebSearch, WebFetch, Write) return no text from
+  it, so both Kentucky collectors (KRS 237.115, KRS 65.870) wrote `none` without anchors. Not tried: giving the
+  collector a PDF text tool, or a Kentucky `locate` pattern (chapter list to section id, anchors from `pdftotext`).
+  KRS 237.115 would still meet the 2026 budget-reference limit above.
+- **A citation gets one collector try, not two.** `prove` turns a `none` record, or a record it refuses (Maine 25
+  MRSA §2004: the collector's `end_words` occur twice on the page), into a dead end, and `locate` then skips the key
+  for 183 days; the located record also stays on file in the run folder. So the second try the guard allows is never
+  made, and the guard is never reached. §2004's own history ends "PL 2015, c. 327, §5 (AMD)", so a record with
+  unique anchors would very likely prove it for both Maine bills. Not tried: letting `locate` re-run a key whose
+  dead end this same run wrote from a collector record, while it has a try left.
+- **The guard's count skips keys that no longer need a job.** `locate` counts a collector run only for a key it
+  is about to write a job for; a key whose collector left a record is skipped first (`ON FILE`). After this run's
+  wave, `tries.json` still reads 0 for all 12 keys that ran once, and the 12 result files were not moved aside. No
+  extra run follows from it here (the jobs file is rewritten empty), but the count is not a record of runs.
+- **`bill_date` is the bill's earliest text, not the stored version's.** FL-H-6025-2025's stored text is `enrolled`
+  (dated 2025-02-20, its filed date); UT-SB-14-2025's was `enrolled` too. For a citation-only repeal the wording is
+  the same in every version, so the earlier date is the stricter test; it would matter for a bill whose versions cite
+  different sections.
+- **Confirmed as foreseen:** Tennessee (all 5 keys, `none`: no allowed host holds the code); South Carolina Act 111
+  of 2024 ("Act No. 111" is 375 characters before "AN ACT" and 6,796 before the collector's `start_words`, "Be it
+  enacted"); Florida's two 2025 bills (the 2025 edition lacks s. 870.044, and the dataset copy of session 2059 is
+  dated 2024-12-22, before 2025-02-20).
+- **ME-LD-1049-2025's date** came from `--dates`: the Open States 2026-11 dump's first action of the bill (2025-03-12,
+  classification `receipt`, "Received by the Clerk of the House on March 12, 2025"). The legislature's own as-filed
+  PDF (`getPDF.asp?paper=HP0678&item=1&snum=132`) says the same.
+
 ### Things that are out of scope, not limits
 - Deleting stated words (the bill shows them); amendments that reprint the section (the whole-bill copy shows them).
 - Internet Archive copies of official pages were considered and not used (Chris, option B; and the Ohio §9.68 page

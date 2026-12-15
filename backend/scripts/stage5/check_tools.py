@@ -2098,6 +2098,40 @@ def cited_law_needs_dates_from_history_for_one_text(t):
     assert 'DATE FL-H-100-2020 2020-01-10 history-first-action' in err and 'NO DATE FL-H-200-2020' in err, err
 
 
+@check
+def cited_law_needs_zero_date_is_no_date(t):
+    """Task 7 live run: LegiScan writes "0000-00-00" for a text with no date (every Kentucky text, KY-HB-529-2020). It
+    is no date: never the bill's date (it sorts before every edition and history line). A bill whose one text has it
+    takes the history's first action (R6); a later real text date wins over it."""
+    ds = f'{t}/ds'; os.makedirs(f'{ds}/KY-1664/KY/2020-Regular/bill')
+    for num, texts in (('HB529', [{'date': '0000-00-00', 'type': 'Introduced'}]),
+                       ('HB530', [{'date': '0000-00-00', 'type': 'Introduced'}, {'date': '2020-03-05', 'type': 'Amended'}])):
+        json.dump({'bill': {'bill_number': num, 'session': {'year_start': 2020, 'year_end': 2020, 'special': 0}, 'texts': texts,
+                            'history': [{'date': '2020-03-02', 'action': 'to State Government (H)'}, {'date': '2020-02-28', 'action': 'introduced in House'}]}},
+                  open(f'{ds}/KY-1664/KY/2020-Regular/bill/{num}.json', 'w'))
+    assert json.load(open(f'{ds}/KY-1664/KY/2020-Regular/bill/HB529.json'))['bill']['texts'][0]['date'] == '0000-00-00', 'the tamper applied'
+    rows, p = cited_needs(t, 'ky', {'KY-HB-529-2020': 'Section 1. KRS 237.115 is repealed.', 'KY-HB-530-2020': 'Section 1. KRS 237.115 is repealed.'}, '--ds', ds)
+    assert sorted((r['bill'], r['bill_date']) for r in rows) == [('KY-HB-529-2020', '2020-02-28'), ('KY-HB-530-2020', '2020-03-05')], rows
+    err = p.stderr.splitlines()
+    assert 'DATE KY-HB-529-2020 2020-02-28 history-first-action' in err and 'DATE KY-HB-530-2020 2020-03-05 texts' in err, err
+
+
+@check
+def cited_law_needs_a_dated_repeal_is_a_sunset(t):
+    """Task 7 live run: Utah's repeal-date lists (63I-1-2xx) reprint lines like "Subsection 76-7-313(6), regarding a report
+    ..., is repealed July 1, 2027." (UT-SB-14-2025, which only drops another line of the list). A date right after the
+    verb is a scheduled repeal the bill states, not a section it removes: no need, printed `SUNSET <bill> <text>`,
+    never dropped. "is hereby repealed on December 28, 2019" (OH-HB-319-2019) and a bare "is repealed." stay needs."""
+    sun = 'Section 1 (Utah Code 63I-1-276): Subsection 76-7-313(6), regarding a report provided by the Department of Health and Human Services, is repealed July 1, 2027.'
+    assert 'is repealed July 1, 2027' in sun, 'the tamper applied'
+    rows, p = cited_needs(t, 'ut', {'UT-SB-14-2025': sun, 'UT-SB-15-2025': 'Section 1: Section 76-7-313 is repealed.'})
+    assert [(r['bill'], r['citation_key']) for r in rows] == [('UT-SB-15-2025', 'ut:76-7-313')], rows
+    assert f'SUNSET UT-SB-14-2025 {sun}' in p.stderr.splitlines(), p.stderr
+    rows, p = cited_needs(f'{t}/oh', 'oh', {'OH-HB-319-2019': 'Section 2 (R.C. 9.68): That the version of section 9.68 of the Revised Code scheduled to '
+                                                              'take effect on December 28, 2019, is hereby repealed on December 28, 2019.'})
+    assert [r['citation_key'] for r in rows] == ['oh:9.68'], rows
+
+
 def cited_page_module():
     sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_cited_page'); importlib.reload(m); sys.path.remove(TOOLS)
     return m

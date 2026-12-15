@@ -85,17 +85,17 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   cited_by: z.array(InstrumentIdSchema) });
 ```
 
-- [ ] **Step 1: Write the failing tests** in `sourceStore.test.ts`:
+- [x] **Step 1: Write the failing tests** in `sourceStore.test.ts`:
   - `law: a valid file validates` (one version with an `edition` proof, a saved_copy, `cited_by: ['FL-H-6009-2020']`).
   - `law: a version without saved_copy is refused` (expect a problem naming the file).
   - `law: an unknown proof kind is refused` (`kind: 'summary'`).
   - `law: merge unions versions by (url, saved_copy.sha256) and cited_by as a set` (two staging files; expect 2
     versions and `cited_by` of length 3 for inputs `[a,b]` and `[b,c]`).
-- [ ] **Step 2:** `cd backend && npx vitest run scripts/lib/sourceStore.test.ts`. Expected: the 4 new tests fail.
-- [ ] **Step 3:** Implement the schema, add `law` to `storePaths`, add `walkJson(join(root,'law'))` to
+- [x] **Step 2:** `cd backend && npx vitest run scripts/lib/sourceStore.test.ts`. Expected: the 4 new tests fail.
+- [x] **Step 3:** Implement the schema, add `law` to `storePaths`, add `walkJson(join(root,'law'))` to
   `validateStore`, and add the merge rule to `mergeStore`.
-- [ ] **Step 4:** Run the same command. Expected: all pass. Then `npm run source-store -- validate`. Expected: exit 0.
-- [ ] **Step 5:** Commit `sourceStore.ts`, `sourceStore.test.ts`, `README.md`.
+- [x] **Step 4:** Run the same command. Expected: all pass. Then `npm run source-store -- validate`. Expected: exit 0.
+- [x] **Step 5:** Commit `sourceStore.ts`, `sourceStore.test.ts`, `README.md`.
 
 ### Task 2: `cited_law.py needs`, finding the cited sections
 
@@ -112,7 +112,7 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   - CLI: `needs --table <bill-table-xx.json> (--flagged | --all | --bills <ids> | --truth <tsv>) [--store <dir>] [--ds <dir>] [--dates <tsv>] --out <needs.tsv> [--audit]`. It writes the TSV columns `bill scope citation_key citation unit kind bill_date`. stderr gets `UNPARSED <bill> <text>` and `NO DATE <bill>`. `--audit` prints every section scanned as `HIT|MISS <bill> <first 120 chars>`. Exit 0.
 - Sections are split as the measurement script did: at `SECTION n`, `Section n`, `Sec. n` and `SEC. n`. A section is a need only when it removes a unit **and carries no replacement words**: it matches the removal grammar and its text after the citation is under 200 characters (the act case is the same).
 
-- [ ] **Step 1: Write the failing checks** (fixture bill tables and instruments in a temp store, as the existing
+- [x] **Step 1: Write the failing checks** (fixture bill tables and instruments in a temp store, as the existing
   `bill_readers_*` checks build them):
   - `cited_law_needs_reads_each_states_form`: one fixture bill for each form below. Assert the exact `citation_key` and `kind`:
     - `Section 790.33, Florida Statutes, is repealed.` → `fl:790.33` repeal
@@ -129,10 +129,10 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   - `cited_law_needs_one_key_for_two_forms`: `s. 790.33, F.S.` and `Section 790.33, Florida Statutes` give the same key (Review Focus 3).
   - `cited_law_needs_no_date_is_said`: a bill with no dataset file and no `--dates` row gives `NO DATE <bill>` and an empty `bill_date` column.
   - `cited_law_needs_dates_from_dataset`: a fixture dataset JSON with texts dated 2019-08-16 and 2019-12-02 gives `2019-08-16`.
-- [ ] **Step 2:** `CHECK_TOOLS_ONLY=cited_law_needs python3 -I scripts/stage5/check_tools.py`. Expected: each new check fails (the tool is missing).
-- [ ] **Step 3:** Implement `find_needs`, `citation_key`, `bill_date` and the `needs` CLI.
-- [ ] **Step 4:** Run the same command. Expected: all pass. **Positive control:** copy the tools to a temp dir, break the Florida grammar, run `check_tools.py --tools <copy>`, and confirm the two Florida-form assertions fail. Write that output in the commit message.
-- [ ] **Step 5: Measure on the real tables.**
+- [x] **Step 2:** `CHECK_TOOLS_ONLY=cited_law_needs python3 -I scripts/stage5/check_tools.py`. Expected: each new check fails (the tool is missing).
+- [x] **Step 3:** Implement `find_needs`, `citation_key`, `bill_date` and the `needs` CLI.
+- [x] **Step 4:** Run the same command. Expected: all pass. **Positive control:** copy the tools to a temp dir, break the Florida grammar, run `check_tools.py --tools <copy>`, and confirm the two Florida-form assertions fail. Write that output in the commit message.
+- [x] **Step 5: Measure on the real tables.**
 
   ```bash
   for t in ~/Documents/GitHub/.planning/research/s3-prep-gun-policy/stage5/bill-table-??.json; do
@@ -141,7 +141,7 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   ```
 
   Expected: the bills found include the 31 measured in the spec and the parking-lot and SC families. Write the counts, every UNPARSED line and every NO DATE line to `.planning/research/cited-law/needs-audit.md`. A measured bill that is missing is a detector bug to fix before going on.
-- [ ] **Step 6:** Commit `cited_law.py` and `check_tools.py`.
+- [x] **Step 6:** Commit `cited_law.py` and `check_tools.py`.
 
 ### Task 3: Fetch, save, and extract the wording
 
@@ -159,17 +159,17 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   - `extract(text: str, number: str, start_words: str, end_words: str, cap: int = 12_000) -> str`. It raises `ProofError(reason)` unless `norm(start_words)` and `norm(end_words)` each occur exactly once in `norm(text)`, start before end, and the cited `number` (for example `790.33`, `2003-A`) occurs in the 300 characters before the start. It returns the page's own text from start through end, cut at `cap` characters with a cut note (`prove` passes 60,000 for the `act` kind).
   - `class ProofError(Exception)`
 
-- [ ] **Step 1: Write the failing checks** (local HTML fixtures, no network; `fetch` is checked with a `file://` URL, which `fetch` allows only when `STAGE5_TEST=1`):
+- [x] **Step 1: Write the failing checks** (local HTML fixtures, no network; `fetch` is checked with a `file://` URL, which `fetch` allows only when `STAGE5_TEST=1`):
   - `cited_page_extracts_the_wording_between_anchors`: a fixture with the heading `790.33 Field of regulation…` and two paragraphs. The returned text starts with the start words and ends with the end words.
   - `cited_page_refuses_an_anchor_not_on_the_page`: `ProofError` whose reason contains `start_words`.
   - `cited_page_refuses_a_page_that_is_not_the_section`: anchors present, but the number is absent from the 300 characters before them (a search-results fixture). `ProofError` (Review Focus 1).
   - `cited_page_refuses_a_waf_page`: a 200-byte "Request Rejected" fixture. `fetch` raises.
   - `cited_page_refuses_an_unlisted_host`: `host_ok('fl', 'https://law.justia.com/...')` is False; `host_ok('fl', 'https://www.flsenate.gov/...')` is True.
   - `cited_page_cuts_at_12000`: a 20,000-character section gives text of 12,000 characters plus the note.
-- [ ] **Step 2:** `CHECK_TOOLS_ONLY=cited_page python3 -I scripts/stage5/check_tools.py`. Expected: fail.
-- [ ] **Step 3:** Implement `_cited_page.py`.
-- [ ] **Step 4:** Run again. Expected: pass. **Positive control:** in a tools copy, widen the heading window to the whole page, and watch `cited_page_refuses_a_page_that_is_not_the_section` fail.
-- [ ] **Step 5:** Commit.
+- [x] **Step 2:** `CHECK_TOOLS_ONLY=cited_page python3 -I scripts/stage5/check_tools.py`. Expected: fail.
+- [x] **Step 3:** Implement `_cited_page.py`.
+- [x] **Step 4:** Run again. Expected: pass. **Positive control:** in a tools copy, widen the heading window to the whole page, and watch `cited_page_refuses_a_page_that_is_not_the_section` fail.
+- [x] **Step 5:** Commit.
 
 ### Task 4: `cited_law.py prove`, the four proofs, the store and dead ends
 
@@ -197,7 +197,7 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
     - `act`: `act_date < bill_date`.
   - `covers(version: dict, bill_date: str) -> bool` is the reuse rule (Review Focus 5). For `edition`, `cutoff < bill_date < covers_until` (a no-session version has `covers_until` = the `bill_date` it was proven for, and is re-proven for any other bill). For `history`, the stored `proof.quote` has no year ≥ the bill's year. For `act`, `as_of`'s act date is before `bill_date`.
   - CLI: `prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>]`. For each need it first checks the store: a version that `covers` the bill is reused and the bill is added to `cited_by`. Otherwise it proves from the located record. Pages are saved to `<root>/cited-law/raw/<scope-dir>/`. On success it writes or merges `law/<scope-dir>/<key>.json`. On `ProofError`, or with no located record after the collector's tries, it appends one dead end: `{at, scope, topic_key, query_or_url: "cited-law <key> for <bill> (<bill_date>): <reason>", result: "nothing", by: "cited_law.py prove"}`. It prints one line per need (`PROVEN`, `REUSED`, `DEAD END <reason>`). Exit 0, or 2 on a broken input.
-- [ ] **Step 1: Write the failing checks.** Each pairs a passing fixture with one tamper, and asserts the tamper is present before asserting the refusal:
+- [x] **Step 1: Write the failing checks.** Each pairs a passing fixture with one tamper, and asserts the tamper is present before asserting the refusal:
   - `cited_proof_edition_bracket`: N (cutoff 2019-06-30) and N+1 (cutoff 2020-06-30) have the same text, and the bill is dated 2019-08-16, so it is PROVEN. Tamper A: N+1's text differs → refused. Tamper B: the bill is dated 2020-08-01, after cutoff2 → refused.
   - `cited_proof_history`: `PL 2015, c. 327, §4 (NEW).` on the current page with a bill in 2017 is PROVEN. Tamper: the same line on an edition whose cut-off is before the bill → refused. Tamper: the bill is in 2015 → refused (same year). Tamper: the quote is not on the page → refused.
   - `cited_proof_act`: act date 2024-03-07 with a bill on 2024-12-11 is PROVEN. Tamper: the bill is dated 2024-03-01 → refused.
@@ -205,10 +205,10 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   - `cited_proof_reuse_covers`: a stored edition version with `covers_until` 2020-06-30 is REUSED for a bill dated 2020-01-10, and is a new proof for a bill dated 2021-01-10.
   - `cited_proof_dead_end_written_once`: a failing proof appends one dead end, and a second run inside 183 days appends none (`source-store validate` stays clean, with no duplicates).
   - `cited_proof_store_validates`: after a PROVEN run, `npx tsx scripts/source-store.ts validate --root <tmp store>` exits 0. This check is skipped with a printed SKIP when `node_modules` is absent.
-- [ ] **Step 2:** `CHECK_TOOLS_ONLY=cited_proof python3 -I scripts/stage5/check_tools.py`. Expected: fail.
-- [ ] **Step 3:** Implement `_cited_proof.py` and `prove`.
-- [ ] **Step 4:** Run again. Expected: pass. **Positive control:** in a tools copy, make `sessions_active` return `[]` always, and watch `cited_proof_no_session_rule` tamper A fail.
-- [ ] **Step 5:** Commit.
+- [x] **Step 2:** `CHECK_TOOLS_ONLY=cited_proof python3 -I scripts/stage5/check_tools.py`. Expected: fail.
+- [x] **Step 3:** Implement `_cited_proof.py` and `prove`.
+- [x] **Step 4:** Run again. Expected: pass. **Positive control:** in a tools copy, make `sessions_active` return `[]` always, and watch `cited_proof_no_session_rule` tamper A fail.
+- [x] **Step 5:** Commit.
 
 ### Task 5: `cited_law.py locate`, the store, fixed patterns, collectors and the guard
 
@@ -233,16 +233,16 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
     - (c) anything else gives one collector prompt `<run>/collect/<key>.md` and one row in `<run>/collect/jobs.tsv` (`collect-<key>\t<file>\tsonnet\tWebSearch,WebFetch,Write`).
   - The guard: `tries.json` counts the jobs written for each key across re-runs of `locate`. A key at 2 is not written again: it becomes `GUARD <key>` on stderr and exit 3, with nothing spent.
   - Collector prompt slots: `{{CITATION}} {{STATE}} {{BILL_DATE}} {{HOSTS}} {{OUT}}`. It tells the agent to find official pages only, on the listed hosts, and to write only the located-record JSON. It describes each proof kind in one plain paragraph and gives the Ohio and Maine examples from the spec. It says the agent's own words are never shown, so it must copy `start_words`, `end_words` and `quote` exactly from the page. When nothing is found it writes `{"citation_key": ..., "none": "<what was tried>"}`.
-- [ ] **Step 1: Write the failing checks.**
+- [x] **Step 1: Write the failing checks.**
   - `cited_locate_uses_the_store_act`: a fixture store holding `SC-H-3594-2024` with an enrolled saved copy writes a located `act` record and no job.
   - `cited_locate_fl_edition_urls`: a need with bill_date 2019-08-16 gets the 2019 and 2020 URLs.
   - `cited_locate_writes_a_collector_job`: a need for `oh:9.68` gives one jobs.tsv row with model `sonnet`, a prompt with no `{{` left, and the hosts list `codes.ohio.gov`.
   - `cited_locate_skips_covered_and_dead`: a covered key and a 10-day-old dead end give no job. A 200-day-old dead end gives a job.
   - `cited_locate_guard_stops_at_two`: three `locate` runs on the same key give two jobs, then exit 3 with `GUARD`.
-- [ ] **Step 2:** `CHECK_TOOLS_ONLY=cited_locate python3 -I scripts/stage5/check_tools.py`. Expected: fail.
-- [ ] **Step 3:** Implement `locate`, `EDITION_SITES` and the template. Confirm the OR and US URL forms and every cutoff on the live sites with `curl`, judging by content.
-- [ ] **Step 4:** Run again. Expected: pass. **Positive control:** in a tools copy, set the guard to 3, and watch `cited_locate_guard_stops_at_two` fail.
-- [ ] **Step 5:** Commit.
+- [x] **Step 2:** `CHECK_TOOLS_ONLY=cited_locate python3 -I scripts/stage5/check_tools.py`. Expected: fail.
+- [x] **Step 3:** Implement `locate`, `EDITION_SITES` and the template. Confirm the OR and US URL forms and every cutoff on the live sites with `curl`, judging by content.
+- [x] **Step 4:** Run again. Expected: pass. **Positive control:** in a tools copy, set the guard to 3, and watch `cited_locate_guard_stops_at_two` fail.
+- [x] **Step 5:** Commit.
 
 ### Task 6: The reader prompt carries the law
 
@@ -258,17 +258,17 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   - "What to answer" gains one sentence: `The law section shows what the bill removes; decide what a Yes on the bill supports, and copy your sentence from the bill, never from the law section.`
   - `prompts` takes new options `--ds <dir>` and `--dates <tsv>`. The scrub applies to the block. The bill-naming check is unchanged (the block counts as the bill's own section). A total over 30,000 characters is cut with a note.
   - `prompts` exits 2 and writes nothing when any flagged bill has an unresolved key (no covering version and no dead end): `cited law not looked up for <bill>: <keys>. Run cited_law.py needs / locate / prove first.`
-- [ ] **Step 1: Write the failing checks.**
+- [x] **Step 1: Write the failing checks.**
   - `bill_readers_prompts_carry_the_cited_law`: a flagged fixture bill `Section 790.33, Florida Statutes, is repealed.` with a proven store file. The prompt holds the heading, the wording, the source URL and the date line, and `(none)` is absent.
   - `bill_readers_prompts_say_not_found`: the same bill with a dead end instead. The prompt holds `not found` and `answer cannot-read`.
   - `bill_readers_prompts_refuse_unlooked`: neither a law file nor a dead end gives exit 2, the message, and no files written.
   - `bill_readers_prompts_label_the_subsection`: a TN `subsection (h)` need. The line names `subsection (h)` and the text is the whole section (Review Focus 4).
   - `bill_readers_prompts_scrub_the_law`: a roster name inside the law wording shows as `[a person]`.
   - Update the existing `bill_readers_*` checks so their fixtures carry no repeal (the block is `(none)`). They must pass unchanged otherwise.
-- [ ] **Step 2:** `CHECK_TOOLS_ONLY=bill_readers python3 -I scripts/stage5/check_tools.py`. Expected: the new checks fail and the old ones pass.
-- [ ] **Step 3:** Implement `cited_block`, the slot, the refusal and the template text.
-- [ ] **Step 4:** Run the whole suite: `python3 -I scripts/stage5/check_tools.py`. Expected: exit 0. **Positive control:** in a tools copy, remove the refusal, and watch `bill_readers_prompts_refuse_unlooked` fail.
-- [ ] **Step 5:** Commit.
+- [x] **Step 2:** `CHECK_TOOLS_ONLY=bill_readers python3 -I scripts/stage5/check_tools.py`. Expected: the new checks fail and the old ones pass.
+- [x] **Step 3:** Implement `cited_block`, the slot, the refusal and the template text.
+- [x] **Step 4:** Run the whole suite: `python3 -I scripts/stage5/check_tools.py`. Expected: exit 0. **Positive control:** in a tools copy, remove the refusal, and watch `bill_readers_prompts_refuse_unlooked` fail.
+- [x] **Step 5:** Commit.
 
 ### Task 7: Live run on the truth bills, docs, and report
 
@@ -279,9 +279,9 @@ LawSchema = z.object({ citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us
   addition (the four-line block from the spec's "Where it runs") into `RESULTS.md` as the follow-up to apply after
   #2240 merges.
 
-- [ ] **Step 1:** Run `needs --truth ~/Documents/GitHub/.planning/research/bill-reader-calibration/truth-gun-policy.tsv` across the gun-policy tables. Expected: needs for the 14 truth bills named in the spec. Name any that are missing.
-- [ ] **Step 2:** Run `locate`, then `wave.py <run>/collect/jobs.tsv --out <run>/wave --add-dir <run>` for the collectors (no yes needed, per the spec; the guard applies), then `prove`.
-- [ ] **Step 3: Check by hand, as an independent control.** For each PROVEN citation, open the saved page, compare the stored wording to the page, and confirm the two dates of the proof. Record which proof kind each used. For FL 790.33, compare against the 2019 PDF of the Florida Statutes, if the site offers one.
-- [ ] **Step 4:** Build reader prompts for the 14 truth bills into a scratch folder (`prompts` with a temp table copy whose 14 rows carry a flag), and read two of them in full: one PROVEN and one not-found. **No reader run.** The third calibration waits for Chris.
-- [ ] **Step 5:** Write `RESULTS.md` with these sections: counts (needs, proven by kind, reused, dead ends with reasons), the Ohio and Tennessee outcome, lookup cost (from `stage5_usage.py`), the card A follow-up text, and any UNPARSED or NO DATE lines. Run `npm run source-store -- validate` (exit 0). Commit the store files, the README and the plan's last check marks.
+- [x] **Step 1:** Run `needs --truth ~/Documents/GitHub/.planning/research/bill-reader-calibration/truth-gun-policy.tsv` across the gun-policy tables. Expected: needs for the 14 truth bills named in the spec. Name any that are missing.
+- [x] **Step 2:** Run `locate`, then `wave.py <run>/collect/jobs.tsv --out <run>/wave --add-dir <run>` for the collectors (no yes needed, per the spec; the guard applies), then `prove`.
+- [x] **Step 3: Check by hand, as an independent control.** For each PROVEN citation, open the saved page, compare the stored wording to the page, and confirm the two dates of the proof. Record which proof kind each used. For FL 790.33, compare against the 2019 PDF of the Florida Statutes, if the site offers one.
+- [x] **Step 4:** Build reader prompts for the 14 truth bills into a scratch folder (`prompts` with a temp table copy whose 14 rows carry a flag), and read two of them in full: one PROVEN and one not-found. **No reader run.** The third calibration waits for Chris.
+- [x] **Step 5:** Write `RESULTS.md` with these sections: counts (needs, proven by kind, reused, dead ends with reasons), the Ohio and Tennessee outcome, lookup cost (from `stage5_usage.py`), the card A follow-up text, and any UNPARSED or NO DATE lines. Run `npm run source-store -- validate` (exit 0). Commit the store files, the README and the plan's last check marks.
 - [ ] **Step 6:** Push the branch and open a **draft** PR based on `feat/stance-bill-readers`. The body has the spec link, `RESULTS.md`'s counts, and "stacked on #2238; never merged without Chris". Report to Chris in plain English.
