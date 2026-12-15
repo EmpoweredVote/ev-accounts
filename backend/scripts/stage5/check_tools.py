@@ -1728,6 +1728,152 @@ def bill_readers_redact_leaves_other_bills_full_ids_whole(t):
     for l in ('- [a bill] in lower case: OWN-LOWER.', '- [a bill] again: OWN-SPACE.'): assert l in one, ('the bill\'s own id is redacted', l)
     assert '-[a bill]-' not in one, 'no full id is left half redacted'
 
+CL_KY = ('The following KRS section is repealed: 237.115 Construction of KRS 237.110 -- Prohibition by local government units of '
+         'carrying concealed deadly weapons in governmental buildings -- Restriction on criminal penalties.')
+CL_FORMS = {   # state: {bill: operative text}; every form the measured gun-policy bills use (spec "Measured on the store")
+    'fl': {'FL-H-1-2020': 'Section 790.33, Florida Statutes, is repealed.',
+           'FL-H-2-2022': 'Section 1 (s. 870.044, F.S.): Section 870.044, Florida Statutes, is repealed.'},
+    'tn': {'TN-SB-1-2023': 'SECTION 4 (TCA 39-17-1366(h)): Tennessee Code Annotated, Section 39-17-1366(h), is amended by deleting the subsection in its entirety.'},
+    'me': {'ME-LD-1-2017': 'Sec. 1 (25 MRSA §2003-A): repealed.'},
+    'oh': {'OH-SB-1-2023': 'Section 1 (R.C. 9.68): That section 9.68 of the Revised Code is hereby repealed.'},
+    'mn': {'MN-HF-1-2021': 'Section 2 (Minn. Stat. 624.712): Minnesota Statutes 2020, section 624.712, is repealed.'},
+    'or': {'OR-HB-1-2025': 'SECTION 1 (repeal): ORS 166.377, 166.390 and 166.392 are repealed.'},
+    'ky': {'KY-HB-1-2020': 'Section 1 (repeal of KRS 237.115): ' + CL_KY},
+    'sc': {'SC-S-1-2025': 'Section 1: Act 111 of 2024 is repealed.'},
+    # a clause that only describes the section before it is repealed is not new words (MS-HB-912-2023, measured 2026-12-15)
+    'ms': {'MS-HB-1-2023': 'Section 7 (repeal, Miss. Code § 97-37-31): Section 97-37-31, Mississippi Code of 1972, which creates the misdemeanor '
+                           'offense of making, manufacturing, selling or possessing a device that will muffle the report of a firearm by a person not '
+                           'authorized to do such under federal law, is repealed.'},
+}
+CL_WANT = {'FL-H-1-2020': [('fl:790.33', 'section', 'repeal')], 'FL-H-2-2022': [('fl:870.044', 'section', 'repeal')],
+           'TN-SB-1-2023': [('tn:39-17-1366', 'subsection (h)', 'delete-entire')], 'ME-LD-1-2017': [('me:25-2003-A', 'section', 'repeal')],
+           'OH-SB-1-2023': [('oh:9.68', 'section', 'repeal')], 'MN-HF-1-2021': [('mn:624.712', 'section', 'repeal')],
+           'OR-HB-1-2025': [('or:166.377', 'section', 'repeal'), ('or:166.390', 'section', 'repeal'), ('or:166.392', 'section', 'repeal')],
+           'KY-HB-1-2020': [('ky:237.115', 'section', 'repeal')], 'SC-S-1-2025': [('sc:act-111-2024', 'act', 'act-repeal')],
+           'MS-HB-1-2023': [('ms:97-37-31', 'section', 'repeal')]}
+CL_COLS = ['bill', 'scope', 'citation_key', 'citation', 'unit', 'kind', 'bill_date']
+
+
+def cited_fixture(t, xx, bills):
+    """A store with instruments/state-<xx>/<bill>.json and bill-table-<xx>.json listing the bills (none flagged)."""
+    os.makedirs(f'{t}/store/instruments/state-{xx}', exist_ok=True)
+    for b, text in bills.items(): json.dump({'title': b, 'operative_text': text}, open(f'{t}/store/instruments/state-{xx}/{b}.json', 'w'))
+    T = f'{t}/bill-table-{xx}.json'
+    json.dump({'topic_key': 'tp', 'bills': {b: {'rung': None, 'flag': ''} for b in bills}}, open(T, 'w'))
+    return f'{t}/store', T
+
+
+def cited_needs(t, xx, bills, *extra, out='needs.tsv'):
+    """Run `cited_law.py needs --all` on the fixture; returns (rows, the run)."""
+    S, T = cited_fixture(t, xx, bills)
+    p = run('cited_law.py', 'needs', '--table', T, '--all', '--store', S, '--out', f'{t}/{out}', *extra)
+    lines = open(f'{t}/{out}').read().splitlines()
+    assert lines and lines[0].split('\t') == CL_COLS, ('the TSV header', lines[:1])
+    return [dict(zip(CL_COLS, l.split('\t'))) for l in lines[1:]], p
+
+
+def cited_law_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('cited_law'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+@check
+def cited_law_needs_reads_each_states_form(t):
+    """Spec 2026-12-15 step 1: a section that repeals, or deletes in its entirety, a cited unit and carries no new words
+    is one need per cited section, keyed `<state>:<section>` (a deleted subsection keys to its section; the unit keeps
+    the subsection for the label). One fixture bill for each form the measured gun-policy bills use."""
+    got, unparsed = {}, []
+    for xx, bills in CL_FORMS.items():
+        rows, p = cited_needs(f'{t}/{xx}', xx, bills)
+        assert p.returncode == 0, (xx, p.returncode, p.stderr)
+        unparsed += [l for l in p.stderr.splitlines() if l.startswith('UNPARSED ')]
+        for r in rows:
+            assert r['scope'] == f'state:{xx}' and r['citation'].strip(), r
+            got.setdefault(r['bill'], []).append((r['citation_key'], r['unit'], r['kind']))
+    wrong = [(b, sorted(got.get(b, [])), want) for b, want in CL_WANT.items() if sorted(got.get(b, [])) != want]
+    assert not wrong, '\n'.join(f'{b}: got {g}, want {w}' for b, g, w in wrong)   # every form that fails, not the first
+    assert set(got) == set(CL_WANT), sorted(set(got) ^ set(CL_WANT))
+    assert not unparsed, unparsed
+    cl = cited_law_module()
+    for xx, raw, key in [('fl', 's. 790.33, F.S.', 'fl:790.33'), ('tn', 'Tennessee Code Annotated, Section 39-17-1313', 'tn:39-17-1313'),
+                         ('me', '25 MRSA §2003-A', 'me:25-2003-A'), ('oh', 'section 9.68 of the Revised Code', 'oh:9.68'),
+                         ('mn', 'Minnesota Statutes 2020, section 624.712', 'mn:624.712'), ('or', 'ORS 166.377', 'or:166.377'),
+                         ('ky', 'KRS 237.115', 'ky:237.115'), ('ut', 'Section 53-5-703', 'ut:53-5-703'),
+                         ('sc', 'Section 16-23-420 of the 1976 Code', 'sc:16-23-420'), ('sc', 'Act 111 of 2024', 'sc:act-111-2024'),
+                         ('wa', 'RCW 9.41.290', 'wa:9.41.290'), ('ca', 'Section 12021.5 of the Penal Code', 'ca:penal-12021.5'),
+                         ('us', '18 U.S.C. 922', 'us:18-922')]:
+        assert cl.citation_key(xx, raw) == key, (xx, raw, cl.citation_key(xx, raw), key)
+
+
+@check
+def cited_law_needs_skips_a_section_with_new_words(t):
+    """A repeal followed by new words is not a need: the bill shows its own direction. The rule is the spec's: 200
+    characters or more after the citation. `--audit` prints every section scanned, this one as a MISS."""
+    new = ('A county or municipality may adopt an ordinance that regulates the sale of firearms within its limits, '
+           'provided that the ordinance is consistent with the constitution of this state and is posted at every '
+           'entrance of a building it covers. Any such ordinance must be filed with the Department of State within '
+           'thirty days of adoption and is void if it is not so filed. The department shall keep a list of them.')
+    assert len(new) >= 400, len(new)
+    rows, p = cited_needs(t, 'fl', {'FL-H-5-2020': 'Section 790.33, Florida Statutes, is repealed. ' + new,
+                                    'FL-H-6-2020': 'Section 790.33, Florida Statutes, is repealed.'}, '--audit')
+    assert [r['bill'] for r in rows] == ['FL-H-6-2020'], rows
+    audit = [l for l in (p.stdout + p.stderr).splitlines() if l.startswith(('HIT ', 'MISS '))]
+    assert 'MISS FL-H-5-2020 ' + ('Section 790.33, Florida Statutes, is repealed. ' + new)[:120] in audit, audit
+    assert 'HIT FL-H-6-2020 Section 790.33, Florida Statutes, is repealed.' in audit, audit
+    assert len(audit) == 2, ('one line per section scanned', audit)
+
+
+@check
+def cited_law_needs_prints_unparsed(t):
+    """A section that removes something but whose citation no grammar parses is printed `UNPARSED <bill> <text>`, never
+    dropped, and gives no need."""
+    rows, p = cited_needs(t, 'zz', {'ZZ-HB-1-2025': 'Chapter 70-3 of the Code is repealed.', 'ZZ-HB-2-2025': 'A permit is not required.'})
+    assert rows == [] and p.returncode == 0, rows
+    un = [l for l in p.stderr.splitlines() if l.startswith('UNPARSED ')]
+    assert un == ['UNPARSED ZZ-HB-1-2025 Chapter 70-3 of the Code is repealed.'], p.stderr
+
+
+@check
+def cited_law_needs_one_key_for_two_forms(t):
+    """Review Focus 3: "s. 790.33, F.S." and "Section 790.33, Florida Statutes" are one section, so one citation_key and one
+    lookup, not two."""
+    rows, p = cited_needs(t, 'fl', {'FL-H-7-2021': 'Section 1. s. 790.33, F.S., is repealed.',
+                                    'FL-H-8-2021': 'Section 1. Section 790.33, Florida Statutes, is repealed.'})
+    assert sorted((r['bill'], r['citation_key']) for r in rows) == [('FL-H-7-2021', 'fl:790.33'), ('FL-H-8-2021', 'fl:790.33')], rows
+    assert rows[0]['citation'] != rows[1]['citation'], ('the two forms really differ', rows)
+    cl = cited_law_module()
+    assert cl.citation_key('fl', 's. 790.33, F.S.') == cl.citation_key('fl', 'Section 790.33, Florida Statutes') == 'fl:790.33'
+
+
+@check
+def cited_law_needs_no_date_is_said(t):
+    """bill_date comes from a structured field only. A bill with no dataset file and no --dates row has an empty
+    bill_date and is printed `NO DATE <bill>` (step 3 refuses it), never guessed."""
+    rows, p = cited_needs(t, 'fl', {'FL-H-9-2020': 'Section 790.33, Florida Statutes, is repealed.'}, '--ds', f'{t}/no-ds')
+    assert [(r['bill'], r['bill_date']) for r in rows] == [('FL-H-9-2020', '')], rows
+    assert 'NO DATE FL-H-9-2020' in p.stderr.splitlines(), p.stderr
+
+
+@check
+def cited_law_needs_dates_from_dataset(t):
+    """bill_date is the earliest texts[].date of the bill's LegiScan dataset file, the dataset bill mapped to our id as
+    bill_skeletons.py builds it (type, number, session year_start, -S<special>): the same bill number in another
+    session is not this bill. With no dataset file, the --dates TSV (bill, date, source) gives it."""
+    ds = f'{t}/ds'
+    for sid, folder, year, dates in ((1700, '2020-Regular', 2020, ['2019-12-02', '2019-08-16']), (1650, '2019-Regular', 2019, ['2018-11-01'])):
+        os.makedirs(f'{ds}/FL-{sid}/FL/{folder}/bill')
+        json.dump({'bill': {'bill_number': 'H6009', 'session': {'year_start': year, 'year_end': year, 'special': 0},
+                            'texts': [{'date': d, 'type': 'Introduced'} for d in dates]}}, open(f'{ds}/FL-{sid}/FL/{folder}/bill/H6009.json', 'w'))
+    open(f'{t}/dates.tsv', 'w').write('bill\tdate\tsource\nFL-H-77-2020\t2020-01-14\tOpen States version date\n')
+    rows, p = cited_needs(t, 'fl', {'FL-H-6009-2020': 'Section 1 (s. 790.33, F.S.): Section 790.33, Florida Statutes, is repealed.',
+                                    'FL-H-77-2020': 'Section 790.33, Florida Statutes, is repealed.'}, '--ds', ds, '--dates', f'{t}/dates.tsv')
+    assert sorted((r['bill'], r['bill_date']) for r in rows) == [('FL-H-6009-2020', '2019-08-16'), ('FL-H-77-2020', '2020-01-14')], rows
+    assert not [l for l in p.stderr.splitlines() if l.startswith('NO DATE ')], p.stderr
+    cl = cited_law_module()
+    assert cl.bill_date('FL-H-6009-2020', ds, None) == '2019-08-16' and cl.bill_date('FL-H-6009-2019', ds, None) == '2018-11-01'
+    assert cl.bill_date('FL-H-6009-2021', ds, None) is None
+
+
 @check
 def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
     """Maine 2026-11-20 (runner: "Both, with the flag"): a Yea to accept a Majority Ought Not to Pass report is a vote

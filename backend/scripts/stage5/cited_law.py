@@ -1,0 +1,327 @@
+"""Cited law for the bill readers (spec docs/superpowers/specs/2026-12-15-cited-law-wording-design.md): a bill that only
+repeals a section, or deletes it in its entirety, shows the readers a citation and nothing else. This tool finds those
+sections; later steps look up and prove their wording from before the bill.
+
+usage: python3 -I scripts/stage5/cited_law.py needs --table <bill-table-xx.json> (--flagged | --all | --bills <ids> | --truth <tsv>)
+                                                    [--store <dir>] [--ds <dir>] [--dates <tsv>] [--state xx] --out <needs.tsv> [--audit]
+
+needs      For each chosen bill of the table (--flagged: rows with a flag; --all; --bills: ids, comma-separated, the
+           flag may repeat; --truth: the `bill` column of a tab-separated file, bills of other tables left out), reads
+           the stored operative text (<store>/instruments/*/<bill>.json, default this checkout's source store) and
+           splits it into sections at `SECTION n`, `Section n`, `Sec. n` and `SEC. n`, as the design session's
+           measurement did. A section is a need when it removes a cited unit AND carries no replacement words:
+             removal   "is repealed", "are hereby repealed", ": repealed", "amended by deleting the section|subsection|
+                       subdivision|... in its entirety", "deleted in its entirety", "Act N of YYYY is repealed". A
+                       sunset of the bill's own words ("This section ... is repealed on January 1, 2030") is the
+                       bill's text, not a cited unit: it is stripped before the test.
+             no words  every stretch of the section's text outside its citations (before the first, between two,
+                       after the last) is under MAX_GAP (200) characters; a ", which ...," clause right before the
+                       removal verb only describes the section, and counts with the citation. A label the stored text gives the section
+                       ("Section 1 (s. 870.044, F.S.): ...") is not counted; its citations are used only when the
+                       section's own text cites nothing ("Sec. 1 (25 MRSA §2003-A): repealed.").
+           Citations are read by a small grammar per state (GRAMMAR: fl tn me oh mn or ky ut sc wa ca us, and nv ms
+           nd). A removal section no grammar parses (no grammar for the state, a chapter, a session law), under
+           MAX_UNPARSED (400) characters, is printed `UNPARSED <bill> <section text>` on stderr, never dropped; a session
+           law named next to a parsed citation ("ORS 166.435 and section 1, chapter 50, Oregon Laws 2015") prints the
+           section as UNPARSED too, besides the need.
+           Writes --out, a TSV with the header `bill scope citation_key citation unit kind bill_date`:
+             citation_key  `<state>:<section>` (fl:790.33, tn:39-17-1313, me:25-2003-A, ca:penal-12021.5, us:18-922) or
+                           `<state>:act-<n>-<year>`: the same section in any form is one key, so it is looked up once.
+                           A deleted subsection keys to its section.
+             unit          section, subsection (h), subdivision (a)(4), subdivisions 1a, 1b, and 16, act: what the bill
+                           removes, for the label.
+             kind          repeal | delete-entire | act-repeal.
+             bill_date     the earliest texts[].date of the bill's LegiScan dataset file (<ds>/<XX>-<sid>/<XX>/*/bill/
+                           <number>.json; a dataset bill is our id as bill_skeletons.py builds it: <XX>-<type>-<n>-
+                           <session year_start>, plus -S<special>), else the --dates TSV (`bill  date  source`), else
+                           empty with `NO DATE <bill>` on stderr. Never from provenance prose. Step 3 refuses an empty one.
+           scope is state:<xx> (federal for us), xx from --state or the table's name. --audit prints every section
+           scanned on stdout as `HIT|MISS <bill> <first 120 characters>`. A chosen bill with no instrument file is
+           printed `NO INSTRUMENT <bill>`. Exit 0; 2 on a usage error.
+"""
+import csv, glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
+from _args import opt, opts
+import bill_table
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+USAGE = ('cited_law.py needs --table <bill-table-xx.json> (--flagged | --all | --bills <ids> | --truth <tsv>) [--store <dir>] '
+         '[--ds <dir>] [--dates <tsv>] [--state xx] --out <needs.tsv> [--audit]')
+COLS = ['bill', 'scope', 'citation_key', 'citation', 'unit', 'kind', 'bill_date']
+MAX_GAP = 200        # characters of text outside the citations: at or above this a section carries new words (spec step 1)
+MAX_UNPARSED = 400   # a removal section longer than this with no citation parsed is new words, not an UNPARSED citation
+AUDIT_CHARS = 120
+
+SPLIT = re.compile(r'(?:^|\n|(?<=\.)\s+)(?=(?:SECTION|Section|Sec\.|SEC\.)\s*\d)')
+HEAD = re.compile(r'(?:SECTION|Section|Sec\.|SEC\.)\s*\d+[A-Za-z]?\.?')
+UNITS = r'(?:section|subsection|subdivision|subparagraph|paragraph|item|chapter|part|article)'
+DELETE = re.compile(rf'amended by deleting (?:the |said )?\s*{UNITS}s?\b[^.]*entirety|deleted in (?:its|their) entirety', re.I)
+REMOVE = re.compile(rf'(?:is|are)\s+(?:hereby\s+)?repealed|:\s*repealed\b|{DELETE.pattern}', re.I)
+DELETING = re.compile(rf'deleting (?:the |said )?({UNITS})s?\b\s*((?:\(\w{{1,5}}\))+)?', re.I)
+# a sunset of the bill's own words: "This chapter shall remain in effect only until January 1, 2030, and as of that date is repealed."
+SELF = re.compile(rf'\b[Tt]his {UNITS}\b(?:\s*\([\w()]+\))?(?:[^.]|\.(?=\d))*?\b(?:is|are)\s+(?:hereby\s+)?repealed(?:[^.]|\.(?=\d))*\.?')
+SESSION_LAW = re.compile(r'Oregon Laws \d{4}|Session Laws|Public Acts of \d{4}|Laws of \d{4}|Statutes of \d{4}|\b\d{4} c \d+ s \d+|\bP\.?L\.? \d{4}', re.I)
+# a clause that only describes the cited section before its removal verb ("Section 97-37-31, ..., which creates the
+# misdemeanor offense of ..., is repealed."): counted with the citation, not as new words (MS-HB-912-2023, 2026-12-15)
+WHICH = re.compile(r',\s*which\b[^\n]*?,\s*(?=(?:is|are)\s+(?:hereby\s+)?repealed)')
+AS_AMENDED = re.compile(r'as (?:amended|enacted|added|renumbered|repealed and replaced)(?: and \w+)? by [^,]*(?:,\s*(?:c\.|ch\.|§|s\.|sec\.|chapter|section)[^,]*)*,?', re.I)
+
+PAR = r'(?:\(\w{1,5}\))*'                      # (h)(1)(C)
+SEP = r'(?:\s*,\s*(?:and\s+)?|\s+and\s+)'
+
+
+def L(n): return rf'(?P<list>{n}(?:{SEP}{n})*)'
+
+
+DOT = r'\d{1,4}[A-Z]?\.\d{1,5}'                 # 790.33, 166.377, 9.68
+DASH = r'\d{1,3}[A-Z]?-\d{1,3}[a-z]?-\d{1,5}(?:\.\d+)?'   # 39-17-1313, 53-5a-502, 63I-1-253
+ND = r'\d{1,3}(?:\.\d+)?-\d{1,3}(?:\.\d+)?-\d{1,3}(?:\.\d+)?'
+# GRAMMAR[state]: forms tried in order; the first that finds a citation in a text is the one used for it.
+# A form is (regex with a `list` group of numbers, format of one citation, number pattern). Special forms are functions.
+GRAMMAR = {
+    'fl': [(rf'\b(?:[Ss]ections?|ss?\.)\s+{L(DOT + PAR)},?\s+(?:Florida Statutes|F\.\s?S\.)', 's. {n}, F.S.', DOT + PAR)],
+    'tn': [(rf'Tennessee Code Annotated,?\s+(?:[Ss]ections?|§§?)\s*{L(DASH + PAR)}', 'Tennessee Code Annotated, Section {n}', DASH + PAR),
+           (rf'\bT\.?C\.?A\.?\s*(?:§\s*)?{L(DASH + PAR)}', 'TCA {n}', DASH + PAR)],
+    'me': ['me'],
+    'oh': [(rf'\b[Ss]ections?\s+{L(DOT)}\s+of the (?:Ohio )?Revised Code', 'section {n} of the Revised Code', DOT),
+           (rf'\bR\.\s?C\.\s*(?:§\s*)?{L(DOT)}', 'R.C. {n}', DOT)],
+    'mn': ['mn', (rf'Minnesota Statutes(?:\s+\d{{4}})?,\s+sections?\s+{L(DOT)}', 'Minnesota Statutes, section {n}', DOT),
+           (rf'\bMinn\.\s*Stat\.\s*(?:§\s*)?{L(DOT)}', 'Minn. Stat. {n}', DOT)],
+    'or': [(rf'\bORS\s+{L(DOT + PAR)}', 'ORS {n}', DOT + PAR)],
+    'nv': [(rf'\bNRS\s+{L(DOT + PAR)}', 'NRS {n}', DOT + PAR)],
+    'ky': ['ky', (rf'\bKRS\s+(?:§\s*)?{L(DOT + PAR)}', 'KRS {n}', DOT + PAR)],
+    'ut': [(rf'\b(?:[Ss]ections?|[Ss]ubsections?)\s+{L(DASH + PAR)}', 'Section {n}', DASH + PAR),
+           (rf'\bUtah Code(?: Ann\.)?,?\s+(?:[Ss]ection\s+)?{L(DASH + PAR)}', 'Utah Code {n}', DASH + PAR)],
+    'sc': ['act', (rf'\b[Ss]ections?\s+{L(DASH + PAR)}\s+of the (?:1976 Code|S\.\s?C\.\s+Code|South Carolina Code|Code of Laws of South Carolina)',
+                   'Section {n} of the 1976 Code', DASH + PAR)],
+    'ms': [(rf'\b[Ss]ections?\s+{L(DASH + PAR)},?\s+Mississippi Code of 1972', 'Section {n}, Mississippi Code of 1972', DASH + PAR)],
+    'nd': [(rf'\b[Ss]ections?\s+{L(ND)}\s+of the North Dakota Century Code', 'Section {n} of the North Dakota Century Code', ND)],
+    'wa': [(r'\bRCW\s+' + L(r'\d{1,3}[A-Z]?\.\d{1,3}[A-Z]?\.\d{1,4}' + PAR), 'RCW {n}', r'\d{1,3}[A-Z]?\.\d{1,3}[A-Z]?\.\d{1,4}' + PAR)],
+    'ca': ['ca'],
+    'us': ['us'],
+}
+
+
+def _paren(s): return re.sub(r'\((\w)X(\w+)\)', r'(\1)(\2)', s or '')   # "(aX5)", a scan of "(a)(5)"
+
+
+def _split_num(item):
+    """'39-17-1366(h)' -> ('39-17-1366', '(h)')."""
+    m = re.match(r'(.*?)((?:\(\w{1,5}\))*)$', item.strip()); return m.group(1), _paren(m.group(2))
+
+
+def _form(state, form, text):
+    """Citations of one form in text: [(start, end, key, raw, extra unit or '', suffix)]."""
+    out = []
+    if form == 'act':      # Act 111 of 2024
+        for m in re.finditer(r'\bAct (?:No\.\s*)?(\d+) of (\d{4})', text):
+            out.append((m.start(), m.end(), f'{state}:act-{m.group(1)}-{m.group(2)}', m.group(0), 'act', ''))
+        return out
+    if form == 'me':       # 25 MRSA §2003-A ; 25 MRSA §2004, sub-§5
+        for m in re.finditer(r'\b(\d+)\s*M\.?R\.?S\.?A\.?\s*§+\s*(\d+(?:-[A-Z]+)?)(?:,\s*sub-§\s*(\w+))?', text):
+            out.append((m.start(), m.end(), f'me:{m.group(1)}-{m.group(2)}', m.group(0), f'subsection {m.group(3)}' if m.group(3) else '', ''))
+        return out
+    if form == 'mn':       # Minnesota Statutes 2018, sections 624.714, subdivisions 1a, 1b, and 16; and 624.7181, are repealed.
+        for m in re.finditer(r'Minnesota Statutes(?:\s+\d{4})?,\s+sections?\s+(?P<list>.+?),?\s+(?:is|are)\s+(?:hereby\s+)?repealed', text):
+            for item in re.split(r'\s*;\s*(?:and\s+)?', m.group('list')):
+                im = re.match(rf'({DOT})(?:,\s*(subdivisions?\s+.+?))?\s*,?\s*$', item.strip())
+                if im: out.append((m.start('list'), m.end('list'), f'mn:{im.group(1)}', f'Minnesota Statutes, section {im.group(1)}', (im.group(2) or '').strip(), ''))
+        return out
+    if form == 'ky':       # The following KRS section is repealed: 237.115 Construction of KRS 237.110 -- ... penalties.
+        m = re.search(r'following KRS sections?\s+(?:is|are)\s+(?:hereby\s+)?repealed:\s*', text)
+        if m:
+            for im in re.finditer(rf'(?:^|(?<=\.)\s+|;\s*)({DOT})\b(?:\s+[^\n]*?\.(?=\s|$))?', text[m.end():]):
+                out.append((m.end() + im.start(1), m.end() + im.end(), f'ky:{im.group(1)}', f'KRS {im.group(1)}', '', ''))
+        return out
+    if form == 'ca':       # Section 12021.5 of the Penal Code ; Sections 12022 and 12022.4 of the Penal Code
+        for m in re.finditer(rf'\b[Ss]ections?\s+{L(r"\d+(?:\.\d+)?")}\s+of\s+the\s+(?P<code>[A-Z][A-Za-z]+(?:\s+(?:and\s+)?[A-Z][A-Za-z]+)*?)\s+Code\b', text):
+            code = m.group('code').lower().replace(' ', '-')
+            for n in re.findall(r'\d+(?:\.\d+)?', m.group('list')):
+                out.append((m.start(), m.end(), f'ca:{code}-{n}', f'Section {n} of the {m.group("code")} Code', '', ''))
+        return out
+    if form == 'us':       # 18 U.S.C. 922 ; section 922 of title 18, United States Code
+        for m in re.finditer(r'\b(\d+)\s+U\.\s?S\.\s?C\.?\s*(?:§+\s*)?(\d+[a-z]?(?:-\d+)?)', text):
+            out.append((m.start(), m.end(), f'us:{m.group(1)}-{m.group(2)}', m.group(0), '', ''))
+        for m in re.finditer(r'\b[Ss]ection\s+(\d+[a-z]?)\s+of\s+title\s+(\d+),?\s+United States Code', text):
+            out.append((m.start(), m.end(), f'us:{m.group(2)}-{m.group(1)}', m.group(0), '', ''))
+        return sorted(out)
+    rx, fmt, num = form
+    for m in re.finditer(rx, text):
+        items = [i.group(0) for i in re.finditer(num, m.group('list'))]
+        for item in items:
+            n, suf = _split_num(item)
+            raw = m.group(0).strip().rstrip(',') if len(items) == 1 else fmt.format(n=n + suf)
+            extra = ''
+            if suf and re.match(r'\s*[Ss]ubsections?\b', m.group(0)):   # Utah: Subsections 53-5a-502(7) and (10)(d)
+                more = re.match(r'(?:,?\s*and\s+(?:\(\w{1,5}\))+)*', text[m.end():]).group(0)
+                extra = ('subsections ' if more else 'subsection ') + suf + more
+            out.append((m.start(), m.end(), f'{state}:{n}', raw, extra, suf))
+    return out
+
+
+def citations(state, text):
+    """The citations the first form of the state's grammar that finds any reads in text, in order."""
+    for form in GRAMMAR.get(state, []):
+        got = _form(state, form, text)
+        if got: return sorted(got, key=lambda c: c[0])
+    return []
+
+
+def citation_key(state, raw):
+    """The normalised key of the first citation in raw: citation_key('fl', 's. 790.33, F.S.') == 'fl:790.33'. None when
+    the state's grammar reads none."""
+    c = citations(state.lower(), raw)
+    return c[0][2] if c else None
+
+
+def head_body(part):
+    """('Section 1 (s. 870.044, F.S.)', 'Section 870.044, ...') for a part the stored text labels; ('', part) otherwise."""
+    m = HEAD.match(part)
+    if not m: return '', part
+    j = m.end()
+    while j < len(part) and part[j] == ' ': j += 1
+    if j < len(part) and part[j] == '(':
+        d = 0
+        for k in range(j, len(part)):
+            d += {'(': 1, ')': -1}.get(part[k], 0)
+            if d == 0: j = k + 1; break
+        else: return '', part
+    c = part.find(':', j)
+    if c == -1 or c - j > 100 or '\n' in part[j:c]: return '', part
+    return part[:c].strip(), part[c + 1:].strip()
+
+
+def unit_of(body, extra, suf, act):
+    if act: return 'act'
+    d = DELETING.search(body)
+    if d and DELETE.search(body):
+        word, par = d.group(1).lower(), _paren(d.group(2))
+        if par: return f'{word} {par}'
+        if word != 'section': return f'{word} {suf}' if suf else word
+        return 'section'
+    if extra: return extra
+    if suf: return ('subsection ' if suf.count('(') == 1 else 'subdivision ') + suf
+    return 'section'
+
+
+def scan(bill, state, operative_text):
+    """[(needs, unparsed text or None, hit, section text)] for each section of the bill."""
+    txt = (operative_text or '').strip()
+    parts = [x.strip() for x in SPLIT.split(txt) if x.strip()] or [txt]
+    out = []
+    for part in parts:
+        label, body = head_body(part)
+        rest = SELF.sub('', part)
+        if not REMOVE.search(rest): out.append(([], None, False, part)); continue
+        body_t = SELF.sub('', body)
+        cites, base = citations(state, body_t), body_t
+        if not cites:
+            cites = citations(state, label)
+            if not cites:
+                out.append(([], part if len(part) < MAX_UNPARSED else None, False, part)); continue
+            gaps = [body_t]
+        else:
+            spans = sorted([(c[0], c[1]) for c in cites] + [(m.start(), m.end()) for m in WHICH.finditer(base)])
+            ends = [0] + [e for _, e in spans]; starts = [s for s, _ in spans] + [len(base)]
+            gaps = [base[a:b] for a, b in zip(ends, starts) if b > a]
+        if any(len(g.strip()) >= MAX_GAP for g in gaps): out.append(([], None, False, part)); continue
+        kind = 'delete-entire' if DELETE.search(rest) else 'repeal'
+        needs = []
+        for _, _, key, raw, extra, suf in cites:
+            act = extra == 'act'
+            needs.append(dict(bill=bill, citation_key=key, citation=raw, unit=unit_of(body_t, '' if act else extra, suf, act),
+                              kind='act-repeal' if act else kind))
+        other = SESSION_LAW.search(AS_AMENDED.sub('', body_t))
+        out.append((needs, part if other else None, True, part))
+    return out
+
+
+def find_needs(bill_id, operative_text, state=None):
+    """(needs, unparsed section texts) of one bill; a Need is dict(bill, scope, citation_key, citation, unit, kind,
+    bill_date), bill_date left None (filled by bill_date())."""
+    state = (state or bill_id.split('-')[0]).lower()
+    scope = 'federal' if state == 'us' else f'state:{state}'
+    needs, seen, unparsed = [], set(), []
+    for ns, un, _, _ in scan(bill_id, state, operative_text):
+        for n in ns:
+            k = (n['citation_key'], n['unit'], n['kind'])
+            if k in seen: continue
+            seen.add(k); needs.append({**n, 'scope': scope, 'bill_date': None})
+        if un: unparsed.append(un)
+    return needs, unparsed
+
+
+ID = re.compile(r'([A-Z]{2})-([A-Z]+)-(\d+)-(\d{4})(?:-S(\d+))?$')
+DATE = re.compile(r'\d{4}-\d{2}-\d{2}$')
+
+
+def dataset_iid(b, XX):
+    """Our id for a LegiScan dataset bill, as bill_skeletons.py builds it."""
+    m = re.match(r'([A-Z]+)(\d+)$', b.get('bill_number') or ''); s = b.get('session') or {}
+    if not m: return None
+    return f"{XX}-{m.group(1)}-{int(m.group(2))}-{s.get('year_start')}" + (f"-S{s['special']}" if s.get('special') else '')
+
+
+def bill_date(bill_id, ds_root, dates_tsv):
+    """Earliest texts[].date of the bill's dataset file under ds_root, else its --dates row, else None."""
+    m = ID.match(bill_id)
+    if m and ds_root and os.path.isdir(ds_root):
+        XX, typ, n = m.group(1), m.group(2), m.group(3)
+        got = []
+        for f in glob.glob(os.path.join(ds_root, f'{XX}-*', XX, '*', 'bill', f'{typ}*{n}.json')):
+            try: b = json.load(open(f))['bill']
+            except (OSError, ValueError, KeyError): continue
+            if dataset_iid(b, XX) != bill_id: continue
+            got += [t['date'] for t in b.get('texts') or [] if DATE.match(str(t.get('date') or ''))]
+        if got: return min(got)
+    if dates_tsv and os.path.exists(dates_tsv):
+        for r in csv.DictReader(open(dates_tsv), delimiter='\t'):
+            if (r.get('bill') or '').strip() == bill_id and DATE.match((r.get('date') or '').strip()): return r['date'].strip()
+    return None
+
+
+def one_line(s): return re.sub(r'\s+', ' ', s or '').strip()
+
+
+def needs_cmd():
+    tp = opt('--table', required=True, usage=USAGE); out = opt('--out', required=True, usage=USAGE)
+    st = opt('--state') or (re.match(r'bill-table-([a-z]{2})\.json$', os.path.basename(tp)) or [None, None])[1]
+    if not st: print('cited_law: the state comes from --state xx or a table named bill-table-<xx>.json', file=sys.stderr); sys.exit(2)
+    st = st.lower()
+    table = json.load(open(tp))['bills']
+    picks = [f for f in ('--flagged', '--all', '--bills', '--truth') if f in sys.argv]
+    if len(picks) != 1: print(f'cited_law: choose one of --flagged, --all, --bills, --truth. usage: {USAGE}', file=sys.stderr); sys.exit(2)
+    if picks[0] == '--all': chosen = sorted(table)
+    elif picks[0] == '--flagged': chosen = sorted(b for b, r in table.items() if (r.get('flag') or '').strip())
+    elif picks[0] == '--bills':
+        want = [x for v in opts('--bills') for x in re.split(r'[,\s]+', v) if x]
+        for b in want:
+            if b not in table: print(f'NOT IN TABLE {b}', file=sys.stderr)
+        chosen = [b for b in want if b in table]
+    else:
+        chosen = sorted({(r.get('bill') or '').strip() for r in csv.DictReader(open(opt('--truth', required=True, usage=USAGE)), delimiter='\t')} & set(table))
+    paths = bill_table.instrument_paths(opt('--store', bill_table.STORE))
+    ds, dates, audit = opt('--ds'), opt('--dates'), '--audit' in sys.argv
+    rows, n_un, n_nodate = [], 0, 0
+    for b in chosen:
+        if b not in paths: print(f'NO INSTRUMENT {b}', file=sys.stderr); continue
+        text = json.load(open(paths[b])).get('operative_text') or ''
+        if audit:
+            for ns, un, hit, part in scan(b, st, text): print(f"{'HIT' if hit else 'MISS'} {b} {one_line(part)[:AUDIT_CHARS]}")
+        needs, unparsed = find_needs(b, text, st)
+        for u in unparsed: print(f'UNPARSED {b} {one_line(u)}', file=sys.stderr); n_un += 1
+        if not needs: continue
+        d = bill_date(b, ds, dates)
+        if not d: print(f'NO DATE {b}', file=sys.stderr); n_nodate += 1
+        for n in needs: rows.append({**n, 'bill_date': d or ''})
+    with open(out, 'w') as fh:
+        fh.write('\t'.join(COLS) + '\n')
+        for r in rows: fh.write('\t'.join(one_line(str(r[c])) for c in COLS) + '\n')
+    print(f'cited_law needs: {len(chosen)} bills scanned, {len({r["bill"] for r in rows})} with needs, {len(rows)} needs, '
+          f'{len({r["citation_key"] for r in rows})} citation keys, {n_un} unparsed, {n_nodate} without a date -> {out}', file=sys.stderr)
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'needs': needs_cmd()
+    else: print(f'usage: {USAGE}', file=sys.stderr); sys.exit(2)

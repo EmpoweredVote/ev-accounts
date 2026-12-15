@@ -318,6 +318,19 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
 - KRS section pages carry a "History" line, which should make the `history` proof work; the page for KRS 237.115
   was not found by hand in the check (the site's ids are not the section numbers). Left to the collector.
 
+### `bill_date`: the Open States conversions on disk carry no text dates
+- `cited_law.py needs` over the 21 gun-policy tables (2026-12-15) printed `NO DATE` for 33 of the 120 bills with
+  a need, 13 of them on the measured list (OH ×7, ME ×2, UT ×2, OR-HB-3693-2025, TN-SB-2628-2022).
+- 30 of the 33 have a dataset file, but it is one of our Open States conversions (folders `<XX>-9000xx`: OH, ME,
+  MN, MS, ND, NV, OR, UT 2017–2024), and their `texts[].date` is empty: 3,471 of the 97,556 conversion files carry
+  any text date. Their `history[]` does hold a dated "Introduced" action (OH SB 78, 135th GA: 2023-03-01).
+- 3 have ids made by the Stage 0 collectors, not by `bill_skeletons.py`, so no dataset file maps to them:
+  FL-HB-543-2023 (the dataset's is FL-H-543-2023), SC-H-3594-2024 (SC-H-3594-2023) and TN-SB-2628-2022
+  (TN-SB-2628-2021, `year_start` of the 112th GA).
+- Today these citations cannot be proven (no date, no proof). Not tried: building the `--dates` TSV from Open
+  States version dates (the spec's second structured source), or reading `history[]`'s introduced date, which is
+  structured but is not the date of a text (Chris to rule); an id alias table for the 3 Stage 0 ids.
+
 ### Things that are out of scope, not limits
 - Deleting stated words (the bill shows them); amendments that reprint the section (the whole-bill copy shows them).
 - Internet Archive copies of official pages were considered and not used (Chris, option B; and the Ohio §9.68 page
