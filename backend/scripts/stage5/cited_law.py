@@ -57,15 +57,16 @@ prove      For each need of --needs (one per bill and citation_key; a repeated p
                 covers() the bill's date is REUSED and the bill joins cited_by.
              2. else the located record, <located>/<key, ':' to '-'>@<bill_date>.json, else <located>/<key>.json (the
                 flat shape of _cited_proof.py; `{citation_key, none}` when a collector found nothing). The script
-                fetches the page(s) itself into <research>/cited-law/raw/<scope-dir>/ and proves the wording is from
-                before bill_date (edition: bracket or the no-session rule over the LegiScan datasets at --ds; history;
+                fetches the page(s) itself into <research>/cited-law/raw/<scope-dir>/<key>@<date>.<sha8>.<ext> and
+                proves the wording is from before bill_date (edition: bracket or the no-session rule over the LegiScan datasets at --ds; history;
                 act). A proof writes or merges law/<scope-dir>/<key>.json.
              3. a ProofError, no located record, a `none` record or an empty bill_date appends one dead end to
                 <store>/dead-ends.jsonl ({at, scope, topic_key (--topic), query_or_url "cited-law <key> for <bill>
                 (<bill_date>): <reason>", result nothing, by "cited_law.py prove"}), unless one younger than 183 days
                 for that key, bill and date is on file.
            Prints one line per need: `PROVEN <bill> <key> <kind>: <detail>`, `REUSED <bill> <key>`, or `DEAD END <bill>
-           <key>: <reason>` (plus ` (already on file)`). Exit 0; 2 on a broken input (a needs file without the header).
+           <key>: <reason>` (plus ` (already on file)`). Exit 0; 2 on a broken input (a needs file without the header or
+           with a row that does not parse, or a --located that is not a readable folder).
 """
 import csv, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
@@ -413,6 +414,11 @@ def prove_cmd():
         head = open(needs_f).readline().rstrip('\n').split('\t')
     except OSError as e: print(f'cited_law prove: cannot read {needs_f}: {e}', file=sys.stderr); sys.exit(2)
     if head != COLS: print(f'cited_law prove: {needs_f} is not a needs file (header {head}, want {COLS})', file=sys.stderr); sys.exit(2)
+    bad = [i + 2 for i, r in enumerate(rows) if None in r or any(r.get(c) is None for c in COLS) or not (r['bill'] or '').strip()
+           or not (r['citation_key'] or '').strip() or not (r['scope'] or '').strip()]
+    if bad: print(f'cited_law prove: {needs_f} does not parse at line(s) {bad[:10]} (want {len(COLS)} tab-separated fields)', file=sys.stderr); sys.exit(2)
+    if not os.path.isdir(located) or not os.access(located, os.R_OK | os.X_OK):
+        print(f'cited_law prove: --located {located} is not a readable folder', file=sys.stderr); sys.exit(2)
     seen, n = set(), {'PROVEN': 0, 'REUSED': 0, 'DEAD END': 0}
     for r in rows:
         bill, scope, key, d = r['bill'].strip(), r['scope'].strip(), r['citation_key'].strip(), (r['bill_date'] or '').strip()

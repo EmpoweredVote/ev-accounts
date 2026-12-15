@@ -72,11 +72,38 @@ def full_dates(s):
 
 
 def _save(loc, pages, url, when):
-    """Fetch url into pages as <key>@<when>.<ext>; (page text, saved_copy dict)."""
-    name = f"{loc['citation_key'].replace(':', '-')}@{when}.{'pdf' if url.lower().split('?')[0].endswith('.pdf') else 'html'}"
-    path, sha = fetch(url, pages, name, loc['citation_key'].split(':')[0])
+    """Fetch url into pages as <key>@<when>.<sha8>.<ext> (the sha in the name: a refetch never overwrites the file an
+    older version's saved_copy points to); (page text, saved_copy dict)."""
+    ext = 'pdf' if url.lower().split('?')[0].endswith('.pdf') else 'html'
+    base = f"{loc['citation_key'].replace(':', '-')}@{when}"
+    path, sha = fetch(url, pages, f'{base}.fetching.{ext}', loc['citation_key'].split(':')[0])
+    name = f'{base}.{sha[:8]}.{ext}'
+    os.replace(path, os.path.join(pages, name))
     rel = '/'.join(['cited-law', 'raw', os.path.basename(os.path.normpath(pages)), name])
-    return page_text(path)[0], {'path': rel, 'sha256': sha}
+    return page_text(os.path.join(pages, name))[0], {'path': rel, 'sha256': sha}
+
+
+def effective_url(url):
+    """The URL a page is judged by: the URL itself, or in test mode (STAGE5_TEST=1) for a file:// URL the
+    STAGE5_TEST_EFFECTIVE stand-in that fetch() also uses."""
+    if url.startswith('file://') and os.environ.get('STAGE5_TEST') == '1': return os.environ.get('STAGE5_TEST_EFFECTIVE') or url
+    return url
+
+
+YEAR_SEGMENT = re.compile(r'/(\d{4})(?=/|$)')
+
+
+def url_years(url):
+    """The 4-digit path segments of url (/Laws/Statutes/2019/790.33 -> ['2019'])."""
+    from urllib.parse import urlsplit
+    return YEAR_SEGMENT.findall(urlsplit(url).path)
+
+
+def _edition_year(url, cutoff, which):
+    """Ruling I2: an edition record's cut-off year must be the edition year in its URL path."""
+    ys = url_years(url)
+    if not ys or any(y != cutoff[:4] for y in ys):
+        raise ProofError(f'{which} URL names edition year(s) {ys or "none"}, not the cut-off year {cutoff[:4]}: {url}')
 
 
 def _need(loc, *fields):
@@ -93,13 +120,83 @@ def _version(loc, bill_date, proof, text, saved, covers_until=None):
     return v
 
 
+# A history proof with no `cutoff` must be on the state's CURRENT-law page; these are its URL forms, read off the live
+# sites with curl on 2026-12-15 (HTTP status never judged; content checked):
+#   me  https://legislature.maine.gov/statutes/25/title25sec2003-A.html -> the section, "SECTION HISTORY PL 2015, c. 327,
+#       §4 (NEW)." (per-year archives live elsewhere, so this form is today's law)
+#   ky  https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49020 -> the current KRS section as a PDF
+#   oh  https://codes.ohio.gov/ohio-revised-code/section-9.68 -> "Section 9.68 ... Effective: April 9, 2025 Latest
+#       Legislation: Senate Bill 58"
+#   ut  https://le.utah.gov/xcode/Title76/Chapter10/76-10-S500.html -> "Utah Code Section 76-10-500" (a dated version
+#       carries a ?v= query, which this form refuses)
+# Florida, Minnesota, Oregon and the US Code publish by edition year: a history proof there needs `cutoff`.
+CURRENT_PAGE = {
+    'me': re.compile(r'^https?://(?:www\.)?legislature\.maine\.gov/statutes/(\d+[A-Z-]*)/title\1sec[\w.-]+\.html$'),
+    'ky': re.compile(r'^https?://apps\.legislature\.ky\.gov/law/statutes/statute\.aspx\?id=\d+$'),
+    'oh': re.compile(r'^https?://codes\.ohio\.gov/ohio-revised-code/section-[\d.]+$'),
+    'ut': re.compile(r'^https?://le\.utah\.gov/xcode/Title\w+/Chapter\w+/[\w-]+\.html$'),
+}
+HISTORY_CHARS = 2000
+# Where the page itself ends a section's history, besides the next section heading (fix round 1, C1). Maine's page goes
+# on to "The Revisor's Office cannot provide legal advice ... Data for this page extracted on 10/05/2026" (live,
+# 2026-12-15): without this marker that 2026 date would refuse every Maine bill before 2026.
+HISTORY_END = {'me': ["The Revisor's Office cannot provide legal advice"]}
+
+
+def history_block(text, key, end_words):
+    """The page's history block (fix round 1, C1): the normalised page text after end_words up to the next heading
+    carrying a section number of the cited number's form (a number followed by a capitalised title), a per-state
+    end marker (HISTORY_END), or HISTORY_CHARS characters, whichever comes first. Over-inclusion only refuses more."""
+    page, e = norm(text), norm(end_words)
+    i = page.index(e) + len(e)
+    blk = page[i:i + HISTORY_CHARS]
+    for m in HISTORY_END.get(key.split(':')[0], []):
+        j = blk.find(norm(m))
+        if j >= 0: blk = blk[:j]
+    shape = re.sub(r'[A-Z]+', '[A-Z]+', re.sub(r'\d+', r'\\d+', re.escape(section_number(key))))
+    h = re.search(r'(?:^|(?<=\s)|(?<=§))' + shape + r'(?=\.?\s+[A-Z])', blk)
+    if h: blk = blk[:h.start()]
+    return blk.strip()
+
+
 # ---------- the no-session rule ----------
 
+def dataset_date(ds_root, XX, sid, entry):
+    """The date the on-disk copy of a LegiScan dataset can be shown to hold (fix round 1, I3), or None:
+    (a) its <session>/hash.md5 equals the _lists entry's dataset_hash -> that entry's dataset_date (the date LegiScan
+        built the copy); (b) <XX>-<sid>/.legiscan.json has downloaded_at and the same dataset_hash as hash.md5;
+    (c) a _downloads.log line `<time> <XX>-<sid> <hash>` with that hash. The latest shown wins. A copy marked partial,
+    or with no hash.md5, has no date."""
+    folder = os.path.join(ds_root, f'{XX}-{sid}')
+    hs = glob.glob(os.path.join(folder, XX, '*', 'hash.md5'))
+    if len(hs) != 1: return None
+    try: h = open(hs[0]).read().strip()
+    except OSError: return None
+    meta = {}
+    if os.path.exists(os.path.join(folder, '.legiscan.json')):
+        try: meta = json.load(open(os.path.join(folder, '.legiscan.json')))
+        except (OSError, ValueError): return None
+    if meta.get('partial'): return None
+    got = []
+    if entry and entry.get('dataset_hash') == h and DAY.match(str(entry.get('dataset_date') or '')): got.append(entry['dataset_date'])
+    if meta.get('downloaded_at') and meta.get('dataset_hash') == h: got.append(str(meta['downloaded_at'])[:10])
+    log = os.path.join(ds_root, '_downloads.log')
+    if os.path.exists(log):
+        for line in open(log).read().splitlines():
+            parts = line.split()
+            if len(parts) >= 3 and parts[1] == f'{XX}-{sid}' and parts[2] == h: got.append(parts[0][:10])
+    got = [d for d in got if DAY.match(d)]
+    return max(got) if got else None
+
+
 def session_coverage(state, start, end, ds_root):
-    """(sessions active strictly inside (start, end), why). The first is None when the LegiScan datasets on disk do not
-    cover the window: no ds_root, no <ds_root>/_lists/<XX>.json, or a listed session overlapping the window's years with
-    no <XX>-<session_id> folder (ruling R8). <XX>-9000xx folders (our Open States conversions) never count toward
-    coverage, but an action inside the window in one still marks its session active. A session is named
+    """(sessions with a bill action dated inside the window start < date <= end, why). The window includes `end` (the
+    bill's date) itself: an action on that day counts (fix round 1). The first is None (not proof) when the LegiScan
+    datasets on disk do not cover the window (ruling R8 and fix round 1, I3): no ds_root, no _lists/<XX>.json, a listed
+    session overlapping the window's years with no <XX>-<session_id> folder, or such a folder that holds no bill file,
+    has a bill file that does not read, or cannot be shown (dataset_date) to hold a copy dated on or after `end`.
+    <XX>-9000xx folders (our Open States conversions) never count toward coverage, but an action inside the window in
+    one still marks its session active, and a bill file there that does not read is None too. A session is named
     `<folder id> <session name>`."""
     XX = state.upper()
     if not ds_root or not os.path.isdir(ds_root): return None, f'no dataset folder ({ds_root or "no --ds given"})'
@@ -108,39 +205,43 @@ def session_coverage(state, start, end, ds_root):
     try: listed = json.load(open(lf))
     except (OSError, ValueError) as e: return None, f'the session list {lf} is unreadable: {e}'
     y0, y1 = int(start[:4]), int(end[:4])
-    names = {}
-    missing = []
+    names, covering, problems = {}, set(), []
     for s in listed:
         sid = str(s.get('session_id')); names[sid] = s.get('session_name') or s.get('session_title') or ''
         a, b = int(s.get('year_start') or 0), int(s.get('year_end') or s.get('year_start') or 0)
-        if a <= y1 and b >= y0 and not os.path.isdir(os.path.join(ds_root, f'{XX}-{sid}')):
-            missing.append(f'{sid} {names[sid]}'.strip())
-    if missing: return None, 'no dataset on disk for the listed session(s) ' + '; '.join(missing) + ': the datasets do not cover the window'
+        if not (a <= y1 and b >= y0): continue
+        covering.add(sid); label = f'{sid} {names[sid]}'.strip()
+        if not os.path.isdir(os.path.join(ds_root, f'{XX}-{sid}')): problems.append(f'no dataset on disk for the listed session {label}'); continue
+        if not glob.glob(os.path.join(ds_root, f'{XX}-{sid}', XX, '*', 'bill', '*.json')): problems.append(f'the dataset of {label} holds no bill files'); continue
+        d = dataset_date(ds_root, XX, sid, s)
+        if not d: problems.append(f'the dataset copy of {label} has no date on record (hash.md5 vs the list, .legiscan.json, _downloads.log)')
+        elif d < end: problems.append(f'the dataset copy of {label} is dated {d}, before {end}')
+    if problems: return None, '; '.join(problems) + ': the datasets do not cover the window'
     active = []
     for folder in sorted(glob.glob(os.path.join(ds_root, f'{XX}-*'))):
         sid = os.path.basename(folder)[len(XX) + 1:]
         hit = None
         for sess in sorted(glob.glob(os.path.join(folder, XX, '*'))):
             for f in sorted(glob.glob(os.path.join(sess, 'bill', '*.json'))):
-                try: b = json.load(open(f)).get('bill') or {}
-                except (OSError, ValueError): continue
+                try: b = json.load(open(f))['bill']
+                except (OSError, ValueError, KeyError, TypeError) as e:
+                    if sid in covering or OPEN_STATES.match(sid):
+                        return None, f'a bill file of the dataset {XX}-{sid} does not read ({os.path.basename(f)}: {e}): the datasets do not cover the window'
+                    continue
                 sinfo = b.get('session') or {}
                 ya, yb = int(sinfo.get('year_start') or y0), int(sinfo.get('year_end') or sinfo.get('year_start') or y1)
-                if ya > y1 or yb < y0 - 1: break          # a session wholly outside the window's years (one year of slack)
+                if sid not in covering and (ya > y1 or yb < y0 - 1): break   # a session wholly outside the window's years
                 for h in b.get('history') or []:
                     d = str(h.get('date') or '')
-                    if DAY.match(d) and start < d < end:
+                    if DAY.match(d) and start < d <= end and not hit:
                         hit = f"{sid} {names.get(sid) or sinfo.get('session_name') or os.path.basename(sess)}".strip()
-                        break
-                if hit: break
-            if hit: break
         if hit: active.append(hit + (' (Open States conversion)' if OPEN_STATES.match(sid) else ''))
     return active, 'datasets cover the window'
 
 
 def sessions_active(state, start, end, ds_root):
-    """Session names with any bill action dated strictly inside (start, end); None when no dataset covers the window
-    (None is not proof)."""
+    """Session names with any bill action dated start < date <= end; None when no dataset covers the window (None is
+    not proof)."""
     return session_coverage(state, start, end, ds_root)[0]
 
 
@@ -153,6 +254,10 @@ def prove_edition(loc, bill_date, pages, ds_root):
     bill_date, cutoff = _day(bill_date, 'bill_date'), _day(loc['cutoff'], 'cutoff')
     if not cutoff < bill_date: raise ProofError(f'edition N\'s cut-off {cutoff} is not before the bill ({bill_date})')
     num = section_number(loc['citation_key'])
+    _edition_year(loc['url'], cutoff, 'edition N')
+    if loc.get('url2'):
+        if loc['url2'].strip() == loc['url'].strip(): raise ProofError('url2 is the same URL as url: one page cannot bracket a date')
+        if loc.get('cutoff2'): _edition_year(loc['url2'], _day(loc['cutoff2'], 'cutoff2'), 'edition N+1')
     text, saved = _save(loc, pages, loc['url'], cutoff)
     words = extract(text, num, loc['start_words'], loc['end_words'], SECTION_CAP)
     proof = {'kind': 'edition', 'from': cutoff, 'url': loc['url']}
@@ -162,9 +267,13 @@ def prove_edition(loc, bill_date, pages, ds_root):
         cutoff2 = _day(loc['cutoff2'], 'cutoff2')
         if not bill_date < cutoff2: why.append(f'the bill ({bill_date}) is not before edition N+1\'s cut-off {cutoff2}')
         else:
-            try: words2 = extract(_save(loc, pages, loc['url2'], cutoff2)[0], num, loc['start_words'], loc['end_words'], SECTION_CAP)
-            except ProofError as e: why.append(f'edition N+1 does not hold the section ({e})')   # a gone section: the index, HTTP 200
-            else:
+            try: text2, saved2 = _save(loc, pages, loc['url2'], cutoff2)
+            except ProofError as e: text2, saved2 = None, None; why.append(f'edition N+1 did not load ({e})')
+            if saved2 and saved2['sha256'] == saved['sha256']:
+                raise ProofError('editions N and N+1 are the same saved page (same sha256): one page cannot bracket a date')
+            try: words2 = extract(text2, num, loc['start_words'], loc['end_words'], SECTION_CAP) if text2 is not None else None
+            except ProofError as e: words2 = None; why.append(f'edition N+1 does not hold the section ({e})')   # a gone section: the index, HTTP 200
+            if words2 is not None:
                 if norm(words2) == norm(words):
                     return _version(loc, bill_date, {**proof, 'detail': f'editions with cut-offs {cutoff} and {cutoff2}, same wording', 'url2': loc['url2']},
                                     words, saved, covers_until=cutoff2)
@@ -190,27 +299,37 @@ def _quote_ok(quote, bill_date):
 
 
 def prove_history(loc, bill_date, pages, ds_root=None):
-    """The section's own history line, on a page showing it as of a date at or after bill_date: the current page (as of
-    today), or an older edition (`cutoff`) whose cut-off is at or after bill_date. covers_until is that as-of date: an
-    older page's history is silent about later changes."""
+    """The section's own history, on a page showing it as of a date at or after bill_date: the state's current-law page
+    (CURRENT_PAGE, as of today), or an older edition (`cutoff`) whose cut-off is at or after bill_date. The history
+    block is taken from the page by the script (history_block); `quote` must lie inside it, and the year and date rule
+    runs over the WHOLE block, which is stored as proof.quote so reuse runs on it too (fix round 1, C1).
+    covers_until is the as-of date: an older page's history is silent about later changes."""
     _need(loc, 'citation_key', 'url', 'start_words', 'end_words', 'quote')
-    bill_date = _day(bill_date, 'bill_date')
-    as_of = _day(loc['cutoff'], 'cutoff') if loc.get('cutoff') else today()
+    bill_date, state = _day(bill_date, 'bill_date'), loc['citation_key'].split(':')[0]
+    if loc.get('cutoff'): as_of = _day(loc['cutoff'], 'cutoff')
+    else:
+        eff = effective_url(loc['url'])
+        if state not in CURRENT_PAGE or not CURRENT_PAGE[state].match(eff):
+            raise ProofError(f'no cutoff, and the URL is not the {state} current-law page form: {eff}')
+        as_of = today()
     if as_of < bill_date: raise ProofError(f'the page is an edition with cut-off {as_of}, before the bill ({bill_date}): its history says nothing about later changes')
-    bad = _quote_ok(loc['quote'], bill_date)
-    if bad: raise ProofError(bad)
     text, saved = _save(loc, pages, loc['url'], as_of)
-    if norm(loc['quote']) not in norm(text): raise ProofError(f'the history quote is not on the page: {loc["quote"]!r}')
     words = extract(text, section_number(loc['citation_key']), loc['start_words'], loc['end_words'], SECTION_CAP)
+    block = history_block(text, loc['citation_key'], loc['end_words'])
+    if norm(loc['quote']) not in block: raise ProofError(f'the history quote is not in the history block on the page after the section: {loc["quote"]!r}')
+    bad = _quote_ok(block, bill_date)
+    if bad: raise ProofError(bad.replace('history quote', 'history block'))
     page = 'the current page' if not loc.get('cutoff') else f'the edition with cut-off {as_of}'
-    return _version(loc, bill_date, {'kind': 'history', 'detail': f'history line on {page} ({as_of}), nothing at or after {bill_date[:4]}',
-                                     'url': loc['url'], 'quote': loc['quote']}, words, saved, covers_until=as_of)
+    return _version(loc, bill_date, {'kind': 'history', 'detail': f'history on {page} ({as_of}), nothing at or after {bill_date[:4]}',
+                                     'url': loc['url'], 'quote': block}, words, saved, covers_until=as_of)
 
 
 def prove_act(loc, bill_date, pages, ds_root=None):
     """The cited act itself, dated (ratified) before bill_date. Cut at 60,000 characters."""
     _need(loc, 'citation_key', 'url', 'start_words', 'end_words', 'act_date')
     bill_date, act_date = _day(bill_date, 'bill_date'), _day(loc['act_date'], 'act_date')
+    m = re.search(r':act-\d+-(\d{4})$', loc['citation_key'])
+    if m and m.group(1) != act_date[:4]: raise ProofError(f'act_date {act_date} is not in the year of the act {loc["citation_key"]}')
     if not act_date < bill_date: raise ProofError(f'the act is dated {act_date}, not before the bill ({bill_date})')
     text, saved = _save(loc, pages, loc['url'], act_date)
     words = extract(text, section_number(loc['citation_key']), loc['start_words'], loc['end_words'], ACT_CAP)

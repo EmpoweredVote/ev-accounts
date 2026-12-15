@@ -319,6 +319,14 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
   action ... pre-filing counts too"), kept as built. Ideas not tried (each needs Chris's ruling): ignore
   chapter-number, approval and veto actions of a session whose laws edition N already includes; or move the
   edition's cut-off to the date of its last chapter law.
+- **A dataset copy must be shown to be dated on or after `bill_date`** (fix round 1, I3). What records it on disk
+  (gun-policy `ds`, 2026-12-15): every LegiScan folder's `<session>/hash.md5` equals the `_lists` entry's
+  `dataset_hash` (259 of the 260 folders with a `.legiscan.json`; the other is marked `partial`; that entry's `dataset_date` is the build date of the
+  copy); `.legiscan.json` `downloaded_at` is null in 257 of 260 ("seeded 2026-11-13 from the saved dataset list");
+  `_downloads.log` has 3 lines (UT ×2, OR). So the date used is `dataset_date`. A closed session's last build can be
+  older than a later bill: FL session 2059 (2024 Regular) is dated 2024-12-22, so the window 2024-06-30..2025-01-14
+  is refused for that reason too. Not tried: treating a `sine_die` session whose last action is before its
+  `dataset_date` as complete for any later window (needs a ruling).
 
 ### Utah: older versions are not plain pages
 - `le.utah.gov/xcode/...` loads its sections and their dated versions through scripts; plain fetches return the

@@ -1957,9 +1957,9 @@ CP_MID = ('Except as expressly provided by the State Constitution or general law
           'including the purchase, sale, transfer, taxation, manufacture, ownership, possession, storage, and transportation thereof.')
 
 
-def cp_page(path, heading='790.33', mid=CP_MID, pad=0):
+def cp_page(path, heading='790.33', mid=CP_MID, pad=0, edition=''):
     """A statute page fixture: site chrome, the heading, two paragraphs, a footer. `pad` adds that many characters to the body."""
-    body = (f'<html><head><title>Statutes</title><script>var captcha_free = 1;</script></head><body><div class="nav">Online Sunshine Home Search Statutes {"x " * 700}</div>'
+    body = (f'<html><head><title>Statutes {edition}</title><script>var captcha_free = 1;</script></head><body><div class="nav">Online Sunshine Home Search Statutes {"x " * 700}</div>'
             f'<h2><b>{heading}</b> {CP_START}.</h2><p>(1) {mid}{" word" * (pad // 5)}</p><p>(2) Any such regulation {CP_END}</p>'
             f'<div class="foot">History.; s. 1, ch. 87-23; {"y " * 300}</div></body></html>')
     open(path, 'w').write(body); return path
@@ -2155,12 +2155,23 @@ CPF_EDITION = {'citation_key': 'fl:790.33', 'kind': 'edition', 'start_words': CP
                'cutoff': '2019-06-30', 'cutoff2': '2020-06-30'}
 CPF_HIST = 'PL 2015, c. 327, §4 (NEW).'
 CPF_ME_START, CPF_ME_END = 'Field of regulation preempted', 'does not apply to a municipal building.'
+CPF_ME_URL = 'https://legislature.maine.gov/statutes/25/title25sec2003-A.html'
+CPF_ME_FOOT = "The Revisor's Office cannot provide legal advice or interpretation of Maine law to the public. Data for this page extracted on 10/05/2026 17:28:28."
 FL_EFFECTIVE = {'STAGE5_TEST_EFFECTIVE': 'https://www.flsenate.gov/Laws/Statutes/2019/790.33'}
+
+
+class test_env:
+    """Set environment variables for a block (module-level proofs read STAGE5_TEST_EFFECTIVE as fetch does)."""
+    def __init__(self, **kv): self.kv = kv
+    def __enter__(self): self.old = {k: os.environ.get(k) for k in self.kv}; os.environ.update(self.kv)
+    def __exit__(self, *a):
+        for k, v in self.old.items():
+            if v is None: os.environ.pop(k, None)
+            else: os.environ[k] = v
 
 
 def cpf_refused(f, *args, word=''):
     """f(*args) raises ProofError whose message holds word; returns the message."""
-    cp = cited_page_module()
     try: f(*args)
     except Exception as e:
         assert type(e).__name__ == 'ProofError', (type(e).__name__, str(e))
@@ -2168,30 +2179,39 @@ def cpf_refused(f, *args, word=''):
     raise AssertionError(f'proven, expected a refusal ({word!r})')
 
 
-def me_page(path, history=CPF_HIST):
-    """A Maine section page fixture: the heading, two subsections, SECTION HISTORY and its line."""
+def ed_page(t, year, **kw):
+    """An edition page fixture at <t>/<year>/790.33.html (the edition year is a path segment, as on flsenate.gov)."""
+    os.makedirs(f'{t}/{year}', exist_ok=True); return cp_page(f'{t}/{year}/790.33.html', edition=str(year), **kw)
+
+
+def me_page(path, history=CPF_HIST, foot=CPF_ME_FOOT):
+    """A Maine section page fixture as the live page reads: the heading, two subsections, SECTION HISTORY and its line,
+    then the Revisor's footer, whose "extracted on" date is not history."""
     open(path, 'w').write(f'<html><body><div class="nav">Maine Revised Statutes Title 25 {"x " * 700}</div>'
                           f'<h2>§2003-A. {CPF_ME_START}</h2><p>1. Preemption. The State intends to occupy and preempt the entire field of '
                           f'legislation concerning the regulation of firearms.</p><p>2. Exception. This section {CPF_ME_END}</p>'
-                          f'<div>SECTION HISTORY</div><p>{history}</p><div class="foot">{"y " * 300}</div></body></html>')
+                          f'<div>SECTION HISTORY</div><p>{history}</p><div class="foot">{foot} {"y " * 300}</div></body></html>')
     return path
 
 
 def fl_index(path):
     """What flsenate.gov serves, with HTTP 200, for a section an edition no longer holds: the edition's index of titles."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     titles = ''.join(f'<li><a href="/Laws/Statutes/2020/Title{n}">Title {n} {name}</a></li>' for n, name in
                      (('XLV', 'Torts'), ('XLVI', 'Crimes'), ('XLVII', 'Criminal Procedure and Corrections'), ('XLVIII', 'K-20 Education Code')) * 12)
     open(path, 'w').write(f'<html><body><h1>The 2020 Florida Statutes</h1><p>Select a title.</p><ul>{titles}</ul></body></html>'); return path
 
 
-def fl_ds(ds, lists, bills):
-    """A LegiScan dataset root: _lists/FL.json from lists [(sid, y0, y1, name)], and bills {sid: [[action dates], ...]}."""
+def fl_ds(ds, lists, bills, built='2026-01-01'):
+    """A LegiScan dataset root: _lists/FL.json from lists [(sid, y0, y1, name)] (each with dataset_hash and dataset_date
+    `built`), and bills {sid: [[action dates], ...]} under <session>/bill with the session's hash.md5."""
     os.makedirs(f'{ds}/_lists', exist_ok=True)
-    json.dump([{'session_id': s, 'year_start': a, 'year_end': b, 'special': int('Special' in n), 'session_name': n} for s, a, b, n in lists],
-              open(f'{ds}/_lists/FL.json', 'w'))
+    json.dump([{'session_id': s, 'year_start': a, 'year_end': b, 'special': int('Special' in n), 'session_name': n,
+                'dataset_hash': f'{s:032x}', 'dataset_date': built} for s, a, b, n in lists], open(f'{ds}/_lists/FL.json', 'w'))
     for sid, bs in bills.items():
         y = next((a for s, a, _, _ in lists if s == sid), 2019)
         d = f'{ds}/FL-{sid}/FL/{y}-Session/bill'; os.makedirs(d, exist_ok=True)
+        open(f'{ds}/FL-{sid}/FL/{y}-Session/hash.md5', 'w').write(f'{sid:032x}\n')
         for i, dates in enumerate(bs):
             json.dump({'bill': {'bill_number': f'H{i + 1}', 'session': {'session_id': sid, 'year_start': y, 'year_end': y},
                                 'history': [{'date': x, 'action': 'Referred'} for x in dates]}}, open(f'{d}/H{i + 1}.json', 'w'))
@@ -2223,17 +2243,19 @@ def dead_ends(store):
 def cited_proof_edition_bracket(t):
     """Spec step 3 item 4, `edition`: edition N (cut-off 2019-06-30) and N+1 (cut-off 2020-06-30) hold the same wording and
     the bill (2019-08-16) falls between the cut-offs: PROVEN, the wording is N's, proof.from is N's cut-off and the
-    bracket closes at N+1's. Tamper A: N+1's wording differs. Tamper B: the bill is dated after N+1's cut-off."""
+    bracket closes at N+1's. The raw page's name carries its sha. Tamper A: N+1's wording differs. Tamper B: the bill
+    is dated after N+1's cut-off. Control (b): a tools copy without the N vs N+1 compare must fail tamper A."""
     pf = cited_proof_module(); os.makedirs(t)
-    n, n1 = cp_page(f'{t}/n.html'), cp_page(f'{t}/n1.html')
+    n, n1 = ed_page(t, 2019), ed_page(t, 2020)
     loc = {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{n1}'}
     v = pf.prove_edition(loc, '2019-08-16', f'{t}/raw/state-fl', None)
     assert v['proof']['kind'] == 'edition' and v['proof']['from'] == '2019-06-30' and v['covers_until'] == '2020-06-30' and v['as_of'] == '2019-08-16', v
     assert v['text'].startswith(CP_START) and v['text'].endswith(CP_END) and v['proof']['url2'] == loc['url2'], v
-    sc = v['provenance']['saved_copy']; assert sc['path'] == 'cited-law/raw/state-fl/fl-790.33@2019-06-30.html', sc
-    assert sc['sha256'] == hashlib.sha256(open(n, 'rb').read()).hexdigest(), sc
+    sc = v['provenance']['saved_copy']; sha = hashlib.sha256(open(n, 'rb').read()).hexdigest()
+    assert sc['sha256'] == sha and sc['path'] == f'cited-law/raw/state-fl/fl-790.33@2019-06-30.{sha[:8]}.html', sc
+    assert os.path.exists(f'{t}/raw/state-fl/fl-790.33@2019-06-30.{sha[:8]}.html'), os.listdir(f'{t}/raw/state-fl')
     # tamper A: N+1's wording differs
-    n1b = cp_page(f'{t}/n1b.html', mid=CP_MID.replace('whole field', 'field'))
+    os.makedirs(f'{t}/b/2020'); n1b = cp_page(f'{t}/b/2020/790.33.html', edition='2020', mid=CP_MID.replace('whole field', 'field'))
     assert 'whole field' not in open(n1b).read() and 'whole field' in open(n).read(), 'tamper A applied'
     cpf_refused(pf.prove_edition, {**loc, 'url2': f'file://{n1b}'}, '2019-08-16', f'{t}/raw/state-fl', None, word='differ')
     # tamper B: the bill is after N+1's cut-off
@@ -2242,36 +2264,86 @@ def cited_proof_edition_bracket(t):
 
 
 @check
+def cited_proof_located_fields(t):
+    """Fix round 1, I2: the located record's fields are not trusted. Refused: url2 equal to url; two URLs whose saved
+    pages are the same bytes; an edition cut-off whose year is not the edition year in the URL path (N and N+1); an
+    act_date whose year is not the act's year in the key."""
+    pf = cited_proof_module(); os.makedirs(t)
+    n, n1 = ed_page(t, 2019), ed_page(t, 2020)
+    loc = {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{n1}'}
+    raw = f'{t}/raw/state-fl'
+    pf.prove_edition(loc, '2019-08-16', raw, None)   # the untampered record proves
+    assert loc['url'] != loc['url2']
+    cpf_refused(pf.prove_edition, {**loc, 'url2': loc['url']}, '2019-08-16', raw, None, word='same URL')
+    os.makedirs(f'{t}/same/2020'); shutil.copy(n, f'{t}/same/2020/790.33.html')
+    assert open(n, 'rb').read() == open(f'{t}/same/2020/790.33.html', 'rb').read(), 'tamper applied: N+1 is the same bytes as N'
+    cpf_refused(pf.prove_edition, {**loc, 'url2': f'file://{t}/same/2020/790.33.html'}, '2019-08-16', raw, None, word='same saved page')
+    assert '/2019/' in loc['url'] and loc['cutoff'][:4] == '2019'
+    cpf_refused(pf.prove_edition, {**loc, 'cutoff': '2018-06-30'}, '2019-08-16', raw, None, word='not the cut-off year 2018')
+    cpf_refused(pf.prove_edition, {**loc, 'cutoff2': '2021-06-30'}, '2019-08-16', raw, None, word='not the cut-off year 2021')
+    os.makedirs(f'{t}/noyear'); shutil.copy(n, f'{t}/noyear/790.33.html')
+    cpf_refused(pf.prove_edition, {**loc, 'url': f'file://{t}/noyear/790.33.html'}, '2019-08-16', raw, None, word='none')
+    open(f'{t}/act.html', 'w').write('<html><body>' + '<p>nav</p>' * 300 + '<h2>Act No. 111 of 2024</h2><p>AN ACT TO AMEND THE CODE. Ratified.</p></body></html>')
+    act = {'citation_key': 'sc:act-111-2024', 'kind': 'act', 'url': f'file://{t}/act.html', 'start_words': 'AN ACT TO AMEND', 'end_words': 'Ratified.', 'act_date': '2024-03-07'}
+    pf.prove_act(act, '2024-12-11', f'{t}/raw/state-sc', None)
+    cpf_refused(pf.prove_act, {**act, 'act_date': '2023-03-07'}, '2024-12-11', f'{t}/raw/state-sc', None, word='not in the year of the act')
+
+
+@check
 def cited_proof_history(t):
-    """`history`: the history line on a page showing the section as of a date at or after the bill (the current page) is
-    proof when every year in it is before the bill's year. Tampers: the same line on an edition whose cut-off is before
-    the bill; a bill in the same year (2015); a quote not on the page."""
+    """`history`: the script takes the history block from the page (after end_words, up to the next section heading, a
+    per-state end marker or 2,000 characters); the quote must lie in it, and every year in the WHOLE block must be
+    before the bill's year (every full date before the bill). The block is stored as proof.quote. With no cutoff the
+    URL must be the state's current-law page. Tampers: an edition cut off before the bill; a bill in the same year; a
+    quote not on the page; a later second history entry (C1); an archived-looking URL with no cutoff (I1); the Maine
+    footer marker removed (its "extracted on" date is then in the block). Control (a): a tools copy without the year
+    rule must fail the same-year tamper."""
     pf = cited_proof_module(); os.makedirs(t)
     page = me_page(f'{t}/me.html')
     loc = {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{page}', 'start_words': CPF_ME_START,
            'end_words': CPF_ME_END, 'quote': CPF_HIST}
-    v = pf.prove_history(loc, '2017-03-01', f'{t}/raw/state-me', None)
-    assert v['proof']['kind'] == 'history' and v['proof']['quote'] == CPF_HIST and 'from' not in v['proof'], v
-    assert v['text'].startswith(CPF_ME_START) and v['text'].endswith(CPF_ME_END), v['text']
-    assert v['covers_until'] >= '2017-03-01', ('the page is as of today', v)
-    old = {**loc, 'cutoff': '2016-06-30'}; assert old['cutoff'] < '2017-03-01', 'tamper applied: an edition before the bill'
-    cpf_refused(pf.prove_history, old, '2017-03-01', f'{t}/raw/state-me', None, word='cut-off')
-    assert '2015' in CPF_HIST, 'tamper applied: the bill is in the history year'
-    cpf_refused(pf.prove_history, loc, '2015-05-01', f'{t}/raw/state-me', None, word='2015')
-    gone = {**loc, 'quote': 'PL 2015, c. 327, §5 (NEW).'}; assert gone['quote'] not in open(page).read(), 'tamper applied: the quote is not on the page'
-    cpf_refused(pf.prove_history, gone, '2017-03-01', f'{t}/raw/state-me', None, word='not on the page')
-    # a full date at or after the bill refuses, a full date before it passes
-    page2 = me_page(f'{t}/oh.html', history='Effective: April 9, 2016')
-    v2 = pf.prove_history({**loc, 'url': f'file://{page2}', 'quote': 'Effective: April 9, 2016'}, '2017-03-01', f'{t}/raw/state-me', None)
-    assert v2['proof']['quote'] == 'Effective: April 9, 2016'
-    page3 = me_page(f'{t}/oh3.html', history='Effective: April 9, 2025')
-    cpf_refused(pf.prove_history, {**loc, 'url': f'file://{page3}', 'quote': 'Effective: April 9, 2025'}, '2023-03-01', f'{t}/raw/state-me', None, word='2025')
+    raw = f'{t}/raw/state-me'
+    with test_env(STAGE5_TEST_EFFECTIVE=CPF_ME_URL):
+        v = pf.prove_history(loc, '2017-03-01', raw, None)
+        assert v['proof']['kind'] == 'history' and 'from' not in v['proof'], v
+        assert v['proof']['quote'].startswith('SECTION HISTORY') and CPF_HIST in v['proof']['quote'] and 'Revisor' not in v['proof']['quote'], v['proof']['quote']
+        assert v['text'].startswith(CPF_ME_START) and v['text'].endswith(CPF_ME_END), v['text']
+        assert v['covers_until'] >= '2017-03-01', ('the page is as of today', v)
+        old = {**loc, 'cutoff': '2016-06-30'}; assert old['cutoff'] < '2017-03-01', 'tamper applied: an edition before the bill'
+        cpf_refused(pf.prove_history, old, '2017-03-01', raw, None, word='cut-off')
+        assert '2015' in CPF_HIST, 'tamper applied: the bill is in the history year'
+        cpf_refused(pf.prove_history, loc, '2015-05-01', raw, None, word='2015')
+        gone = {**loc, 'quote': 'PL 2015, c. 327, §5 (NEW).'}; assert gone['quote'] not in open(page).read(), 'tamper applied: the quote is not on the page'
+        cpf_refused(pf.prove_history, gone, '2017-03-01', raw, None, word='not in the history block')
+        # C1: a later second entry refuses although the quote holds only the first
+        two = me_page(f'{t}/two.html', history=CPF_HIST + ' PL 2023, c. 10, §1 (AMD).')
+        assert 'PL 2023' in open(two).read() and 'PL 2023' not in CPF_HIST, 'tamper applied: a second, later entry'
+        cpf_refused(pf.prove_history, {**loc, 'url': f'file://{two}'}, '2017-03-01', raw, None, word='2023')
+        # the footer marker is load-bearing: without it the "extracted on 10/05/2026" date is in the block
+        nofoot = me_page(f'{t}/nofoot.html', foot='Data for this page extracted on 10/05/2026 17:28:28.')
+        assert "Revisor's Office" not in open(nofoot).read(), 'tamper applied: no end marker'
+        cpf_refused(pf.prove_history, {**loc, 'url': f'file://{nofoot}'}, '2017-03-01', raw, None, word='2026')
+        # a full date before the bill passes, one after it refuses
+        v2 = pf.prove_history({**loc, 'url': f'file://{me_page(f"{t}/d1.html", history="Effective: April 9, 2016")}', 'quote': 'Effective: April 9, 2016'}, '2017-03-01', raw, None)
+        assert 'Effective: April 9, 2016' in v2['proof']['quote']
+        cpf_refused(pf.prove_history, {**loc, 'url': f'file://{me_page(f"{t}/d2.html", history="Effective: April 9, 2025")}', 'quote': 'Effective: April 9, 2025'},
+                    '2023-03-01', raw, None, word='2025')
+    # I1: no cutoff and a URL that is not the current-law page form
+    for eff in ('https://legislature.maine.gov/statutes/25/2019/title25sec2003-A.html', 'https://le.utah.gov/xcode/Title76/Chapter10/76-10-S500.html?v=C76-10-S500_2019',
+                'https://www.flsenate.gov/Laws/Statutes/2019/790.33'):
+        with test_env(STAGE5_TEST_EFFECTIVE=eff):
+            assert not any(rx.match(eff) for rx in pf.CURRENT_PAGE.values()), ('tamper applied: not a current-page URL', eff)
+            cpf_refused(pf.prove_history, loc, '2017-03-01', raw, None, word='current-law page')
+    for st, u in (('me', CPF_ME_URL), ('ky', 'https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49020'),
+                  ('oh', 'https://codes.ohio.gov/ohio-revised-code/section-9.68'), ('ut', 'https://le.utah.gov/xcode/Title76/Chapter10/76-10-S500.html')):
+        assert pf.CURRENT_PAGE[st].match(u), (st, u)
 
 
 @check
 def cited_proof_act(t):
     """`act`: the cited act itself, ratified before the bill. Act date 2024-03-07, bill 2024-12-11: PROVEN, proof.from is
-    the act date, the cap is 60,000. Tamper: the bill is dated 2024-03-01, before the act."""
+    the act date, the cap is 60,000. Tamper: the bill is dated 2024-03-01, before the act. Control (c): a tools copy
+    without the act date compare must fail the tamper."""
     pf = cited_proof_module(); os.makedirs(t)
     open(f'{t}/act.html', 'w').write('<html><body>' + '<p>nav</p>' * 300 + '<h2>Act No. 111 of 2024</h2><p>AN ACT TO AMEND THE CODE OF LAWS '
                                      'RELATING TO WEAPONS.' + ' The section reads in full.' * 2000 + ' Ratified the 7th day of March, 2024.</p></body></html>')
@@ -2292,11 +2364,11 @@ def cited_proof_no_session_rule(t):
     inside the window: DEAD END naming the session. Tamper B: no dataset for the state: DEAD END. The control (a
     tools copy whose sessions_active always returns []) must watch tamper A fail."""
     os.makedirs(t)
-    n, idx = cp_page(f'{t}/n.html'), fl_index(f'{t}/n1.html')
+    n, idx = ed_page(t, 2019), fl_index(f'{t}/2020/index.html')
     assert '790.33' not in open(idx).read() and CP_START not in open(idx).read(), 'fixture: the index lacks the section'
     loc = {'fl-790.33': {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{idx}'}}
     need = [('FL-H-6009-2020', 'fl:790.33', '2019-08-16')]
-    outside = [['2019-03-05', '2019-05-03'], ['2019-06-30', '2019-08-16'], ['2020-01-14']]   # the window's ends are not inside it
+    outside = [['2019-03-05', '2019-05-03'], ['2019-06-30', '2019-08-17'], ['2020-01-14']]   # the cut-off day itself is not inside
     ds = fl_ds(f'{t}/ds', FL_LISTS, {1650: outside, 1600: [['2018-03-01']]})
     p, S = cited_prove(f'{t}/ok', need, loc, ds=ds)
     assert 'PROVEN FL-H-6009-2020 fl:790.33' in p.stdout, p.stdout + p.stderr
@@ -2321,11 +2393,14 @@ def cited_proof_no_session_rule(t):
 def cited_proof_session_coverage(t):
     """Controller ruling R8: sessions_active is None (not proof) unless _lists/<XX>.json exists and every listed session
     overlapping the window's years has its folder on disk. An Open States folder (<XX>-9000xx) never stands in for a
-    missing LegiScan session, but an action inside the window in one still marks its session active."""
+    missing LegiScan session, but an action inside the window in one still marks its session active. The window
+    includes the bill's date: an action on that day counts."""
     pf = cited_proof_module(); os.makedirs(t)
     outside = [['2019-03-05']]
     ds = fl_ds(f'{t}/ds', FL_LISTS, {1650: outside})
     assert pf.sessions_active('fl', '2019-06-30', '2019-08-16', ds) == [], 'covered, nothing inside'
+    dsE = fl_ds(f'{t}/dsE', FL_LISTS, {1650: outside + [['2019-08-16']]})
+    assert any('1650' in s for s in pf.sessions_active('fl', '2019-06-30', '2019-08-16', dsE) or []), 'an action on the bill date counts'
     lists = FL_LISTS + [(1660, 2019, 2019, '2019 Special Session A')]
     ds2 = fl_ds(f'{t}/ds2', lists, {1650: outside})
     os.makedirs(f'{ds2}/FL-900001/FL/2019-Session/bill')
@@ -2345,6 +2420,33 @@ def cited_proof_session_coverage(t):
 
 
 @check
+def cited_proof_dataset_gaps(t):
+    """Fix round 1, I3: missing data is never proof. sessions_active is None when a covering folder has a bill file that
+    does not read, holds no bill files, or cannot be shown to hold a copy dated on or after the bill date (its
+    hash.md5 against the list's dataset_hash and dataset_date, .legiscan.json downloaded_at, or _downloads.log)."""
+    pf = cited_proof_module(); os.makedirs(t)
+    W = ('fl', '2019-06-30', '2019-08-16')
+    def fresh(name, **kw): return fl_ds(f'{t}/{name}', FL_LISTS, {1650: [['2019-03-05'], ['2019-04-01']]}, **kw)
+    assert pf.sessions_active(*W, fresh('ok')) == []
+    ds = fresh('bad'); open(f'{ds}/FL-1650/FL/2019-Session/bill/H2.json', 'w').write('{"bill": {"history": [')
+    assert open(f'{ds}/FL-1650/FL/2019-Session/bill/H2.json').read().endswith('['), 'tamper applied: a truncated bill file'
+    assert pf.sessions_active(*W, ds) is None and 'does not read' in pf.session_coverage(*W, ds)[1]
+    ds = fresh('empty')
+    for f in glob.glob(f'{ds}/FL-1650/FL/*/bill/*.json'): os.remove(f)
+    assert not glob.glob(f'{ds}/FL-1650/FL/*/bill/*.json'), 'tamper applied: no bill files'
+    assert pf.sessions_active(*W, ds) is None and 'no bill files' in pf.session_coverage(*W, ds)[1]
+    ds = fresh('old', built='2019-08-01'); assert json.load(open(f'{ds}/_lists/FL.json'))[1]['dataset_date'] < '2019-08-16', 'tamper applied: an old copy'
+    assert pf.sessions_active(*W, ds) is None and 'dated 2019-08-01' in pf.session_coverage(*W, ds)[1]
+    ds = fresh('nohash'); open(f'{ds}/FL-1650/FL/2019-Session/hash.md5', 'w').write('f' * 32 + '\n')
+    assert open(f'{ds}/FL-1650/FL/2019-Session/hash.md5').read().strip() != json.load(open(f'{ds}/_lists/FL.json'))[1]['dataset_hash'], 'tamper applied: hash differs'
+    assert pf.sessions_active(*W, ds) is None and 'no date on record' in pf.session_coverage(*W, ds)[1]
+    open(f'{ds}/_downloads.log', 'w').write(f'2026-12-07T09:01:18+00:00 FL-1650 {"f" * 32}\n')   # the log shows when that copy came
+    assert pf.sessions_active(*W, ds) == []
+    json.dump({'session_id': 1650, 'partial': True}, open(f'{ds}/FL-1650/.legiscan.json', 'w'))
+    assert pf.sessions_active(*W, ds) is None, 'a partial copy has no date'
+
+
+@check
 def cited_proof_reuse_covers(t):
     """Review Focus 5: a stored edition version whose bracket closes 2020-06-30 is REUSED for a bill dated 2020-01-10 (the
     bill joins cited_by) and is a new proof for a bill dated 2021-01-10. covers() is the rule for each kind."""
@@ -2355,17 +2457,17 @@ def cited_proof_reuse_covers(t):
                         'url2': 'https://www.flsenate.gov/Laws/Statutes/2020/790.33'},
               'text': 'Field of regulation ... is a violation of this section.', 'url': 'https://www.flsenate.gov/Laws/Statutes/2019/790.33',
               'provenance': {'fetched_by': 'cited_law.py prove', 'fetched_at': '2026-12-01T00:00:00Z', 'method': 'curl',
-                             'saved_copy': {'path': 'cited-law/raw/state-fl/fl-790.33@2019-06-30.html', 'sha256': '0' * 64}}}
+                             'saved_copy': {'path': 'cited-law/raw/state-fl/fl-790.33@2019-06-30.00000000.html', 'sha256': '0' * 64}}}
     json.dump({'citation_key': 'fl:790.33', 'scope': 'state:fl', 'citation': 's. 790.33, F.S.', 'versions': [stored], 'cited_by': ['FL-H-1-2020']},
               open(f'{S}/law/state-fl/fl-790.33.json', 'w'))
     assert pf.covers(stored, '2020-01-10') and not pf.covers(stored, '2021-01-10') and not pf.covers(stored, '2019-06-30') and not pf.covers(stored, '2020-06-30')
     nosess = {**stored, 'covers_until': '2019-08-16'}
     assert pf.covers(nosess, '2019-08-16') and not pf.covers(nosess, '2019-08-17') and not pf.covers(nosess, '2019-08-01'), 'a no-session version covers only its own bill'
-    hist = {**stored, 'covers_until': '2026-12-01', 'proof': {'kind': 'history', 'detail': 'x', 'url': stored['url'], 'quote': 'PL 2015, c. 327 (NEW).'}}
+    hist = {**stored, 'covers_until': '2026-12-01', 'proof': {'kind': 'history', 'detail': 'x', 'url': stored['url'], 'quote': 'SECTION HISTORY PL 2015, c. 327 (NEW).'}}
     assert pf.covers(hist, '2017-03-01') and not pf.covers(hist, '2015-05-01') and not pf.covers(hist, '2027-01-05'), 'history'
     act = {**stored, 'proof': {'kind': 'act', 'from': '2024-03-07', 'detail': 'x', 'url': stored['url']}}
     assert pf.covers(act, '2024-12-11') and not pf.covers(act, '2024-03-07'), 'act'
-    n, n1 = cp_page(f'{t}/n.html'), cp_page(f'{t}/n1.html')
+    n, n1 = ed_page(t, 2020), ed_page(t, 2021)
     loc = {'fl-790.33': {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{n1}', 'cutoff': '2020-06-30', 'cutoff2': '2021-06-30'}}
     p, _ = cited_prove(t, [('FL-H-2-2020', 'fl:790.33', '2020-01-10'), ('FL-H-3-2021', 'fl:790.33', '2021-01-10')], loc, store=S)
     assert 'REUSED FL-H-2-2020 fl:790.33' in p.stdout and 'PROVEN FL-H-3-2021 fl:790.33' in p.stdout, p.stdout + p.stderr
@@ -2378,9 +2480,10 @@ def cited_proof_reuse_covers(t):
 def cited_proof_dead_end_written_once(t):
     """A failing proof appends one dead end ({at, scope, query_or_url "cited-law <key> for <bill> (<date>): <reason>",
     result nothing, by}); a second run inside 183 days appends none. A need with no located record, a collector's
-    `none` record and a need with no bill_date are dead ends too. A broken needs file exits 2."""
+    `none` record and a need with no bill_date are dead ends too. A broken needs file, a needs row that does not parse
+    and a missing --located folder exit 2."""
     os.makedirs(t)
-    n = cp_page(f'{t}/n.html')
+    n = ed_page(t, 2019)
     loc = {'fl-790.33': {**CPF_EDITION, 'url': f'file://{n}', 'start_words': 'words that are not on the page'},
            'fl-790.34': {'citation_key': 'fl:790.34', 'none': 'searched flsenate.gov 2019 and 2020'}}
     needs = [('FL-H-1-2020', 'fl:790.33', '2019-08-16'), ('FL-H-1-2020', 'fl:790.34', '2019-08-16'), ('FL-H-1-2020', 'fl:790.35', '2019-08-16'),
@@ -2399,13 +2502,19 @@ def cited_proof_dead_end_written_once(t):
     cited_prove(t, needs[:1], loc)
     again = dead_ends(S); assert len(again) == 5 and again[4]['query_or_url'] != again[0]['query_or_url'], again
     backend = os.path.normpath(os.path.join(HERE, '..', '..'))
-    if not os.path.isdir(f'{backend}/node_modules'): print('SKIP source-store validate: no node_modules'); 
+    if not os.path.isdir(f'{backend}/node_modules'): print('SKIP source-store validate: no node_modules')
     else:
         v = subprocess.run(['npx', 'tsx', 'scripts/source-store.ts', 'validate', '--root', S], cwd=backend, capture_output=True, text=True)
         assert v.returncode == 0, v.stdout + v.stderr
     open(f'{t}/bad.tsv', 'w').write('not\ta\tneeds\tfile\n')
     b = run('cited_law.py', 'prove', '--needs', f'{t}/bad.tsv', '--located', f'{t}/located', '--research', f'{t}/research', '--store', S, ok=False)
     assert b.returncode == 2, (b.returncode, b.stderr)
+    open(f'{t}/short.tsv', 'w').write('\t'.join(CL_COLS) + '\nFL-H-1-2020\tstate:fl\tfl:790.33\n')
+    b = run('cited_law.py', 'prove', '--needs', f'{t}/short.tsv', '--located', f'{t}/located', '--research', f'{t}/research', '--store', S, ok=False)
+    assert b.returncode == 2 and 'does not parse' in b.stderr, (b.returncode, b.stderr)
+    assert not os.path.exists(f'{t}/no-such-dir'), 'tamper applied: the located folder is missing'
+    b = run('cited_law.py', 'prove', '--needs', f'{t}/needs.tsv', '--located', f'{t}/no-such-dir', '--research', f'{t}/research', '--store', S, ok=False)
+    assert b.returncode == 2 and 'located' in b.stderr, (b.returncode, b.stderr)
 
 
 @check
@@ -2414,7 +2523,7 @@ def cited_proof_store_validates(t):
     Prints SKIP when node_modules is absent."""
     backend = os.path.normpath(os.path.join(HERE, '..', '..'))
     os.makedirs(t)
-    n, n1 = cp_page(f'{t}/n.html'), cp_page(f'{t}/n1.html')
+    n, n1 = ed_page(t, 2019), ed_page(t, 2020)
     me = me_page(f'{t}/me.html')
     p, S = cited_prove(t, [('FL-H-6009-2020', 'fl:790.33', '2019-08-16')], {'fl-790.33': {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{n1}'}})
     assert p.stdout.count('PROVEN ') == 1, p.stdout + p.stderr
@@ -2422,11 +2531,10 @@ def cited_proof_store_validates(t):
     me_loc = {'me-25-2003-A': {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{me}', 'start_words': CPF_ME_START,
                                'end_words': CPF_ME_END, 'quote': CPF_HIST}}
     p, _ = cited_prove(f'{t}/me1', [('ME-LD-598-2017', 'me:25-2003-A', '2017-03-01')], me_loc)
-    assert 'DEAD END ME-LD-598-2017' in p.stdout and 'official hosts' in p.stdout, p.stdout
-    p, _ = cited_prove(f'{t}/me2', [('ME-LD-598-2017', 'me:25-2003-A', '2017-03-01')], me_loc, store=S,
-                       env={'STAGE5_TEST_EFFECTIVE': 'https://legislature.maine.gov/statutes/25/title25sec2003-A.html'})
+    assert 'DEAD END ME-LD-598-2017' in p.stdout and ('official hosts' in p.stdout or 'current-law page' in p.stdout), p.stdout
+    p, _ = cited_prove(f'{t}/me2', [('ME-LD-598-2017', 'me:25-2003-A', '2017-03-01')], me_loc, store=S, env={'STAGE5_TEST_EFFECTIVE': CPF_ME_URL})
     assert p.stdout.count('PROVEN ') == 1, p.stdout + p.stderr
-    assert os.path.exists(f'{t}/research/cited-law/raw/state-fl/fl-790.33@2019-06-30.html'), 'the raw page is saved under the research root'
+    assert glob.glob(f'{t}/research/cited-law/raw/state-fl/fl-790.33@2019-06-30.*.html'), 'the raw page is saved under the research root'
     if not os.path.isdir(f'{backend}/node_modules'): print('SKIP source-store validate: no node_modules'); return
     v = subprocess.run(['npx', 'tsx', 'scripts/source-store.ts', 'validate', '--root', S], cwd=backend, capture_output=True, text=True)
     assert v.returncode == 0, v.stdout + v.stderr
