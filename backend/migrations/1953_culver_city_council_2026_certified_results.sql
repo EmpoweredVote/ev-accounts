@@ -35,8 +35,19 @@
 --   Jeannine Wisnosky Stehlin's seating are a separate, date-gated change (see
 --   essentials.office_terms / essentials.vacate_office), deliberately not bundled here.
 --
--- No migration runner exists; this file records SQL applied by hand via
--- mcp__supabase-local__execute_sql as `postgres`.
+-- 🔴 ALREADY APPLIED, BY HAND. The `db migration` workflow (.github/workflows/db-migration.yml,
+--    in place since 2026-12-10) is what normally slots, rehearses and applies a migration. It was
+--    NOT used here: this file was run against production on 2026-12-14 as `postgres` over
+--    mcp__supabase-local__execute_sql, and the write is live and verified (2 won / 3 lost).
+--
+-- ⚠ IT IS NOT IDEMPOTENT AND MUST NOT BE RE-APPLIED. P3 asserts all five results are still unset,
+--   so a second apply aborts with "expected 5 unrecorded results, found 0". That abort is the
+--   guard working as designed, not a defect in this file.
+--
+-- Rollback:
+--   UPDATE essentials.race_candidates
+--      SET result = NULL, result_certainty = NULL, result_source = NULL, result_recorded_at = NULL
+--    WHERE race_id = '8bc628a9-6ab3-4191-8bea-7cf7d3aaec96';
 
 BEGIN;
 
