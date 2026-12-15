@@ -136,7 +136,7 @@ CURRENT_PAGE = {
     'oh': re.compile(r'^https?://codes\.ohio\.gov/ohio-revised-code/section-[\d.]+$'),
     'ut': re.compile(r'^https?://le\.utah\.gov/xcode/Title\w+/Chapter\w+/[\w-]+\.html$'),
 }
-HISTORY_CHARS = 2000
+HISTORY_CHARS = 2000   # a history block longer than this, with no end marker, is refused (fix round 2)
 # Where the page itself ends a section's history, besides the next section heading (fix round 1, C1). Maine's page goes
 # on to "The Revisor's Office cannot provide legal advice ... Data for this page extracted on 10/05/2026" (live,
 # 2026-12-15): without this marker that 2026 date would refuse every Maine bill before 2026.
@@ -144,18 +144,19 @@ HISTORY_END = {'me': ["The Revisor's Office cannot provide legal advice"]}
 
 
 def history_block(text, key, end_words):
-    """The page's history block (fix round 1, C1): the normalised page text after end_words up to the next heading
-    carrying a section number of the cited number's form (a number followed by a capitalised title), a per-state
-    end marker (HISTORY_END), or HISTORY_CHARS characters, whichever comes first. Over-inclusion only refuses more."""
+    """The page's history block (fix rounds 1 and 2): the normalised page text after end_words up to a per-state end
+    marker (HISTORY_END) or the end of the page. There is no heading cut: every listed site serves one section per
+    page, and a number in a history line ("82 Stat. 228", "§2001 Subsection 3") is not a heading. Over-inclusion only
+    refuses more. A block that neither marker nor page end closes within HISTORY_CHARS is refused, never cut: a
+    history lists oldest first, so a cut would drop the newest entries."""
     page, e = norm(text), norm(end_words)
     i = page.index(e) + len(e)
-    blk = page[i:i + HISTORY_CHARS]
-    for m in HISTORY_END.get(key.split(':')[0], []):
-        j = blk.find(norm(m))
-        if j >= 0: blk = blk[:j]
-    shape = re.sub(r'[A-Z]+', '[A-Z]+', re.sub(r'\d+', r'\\d+', re.escape(section_number(key))))
-    h = re.search(r'(?:^|(?<=\s)|(?<=§))' + shape + r'(?=\.?\s+[A-Z])', blk)
-    if h: blk = blk[:h.start()]
+    rest = page[i:]
+    ends = [j for j in (rest.find(norm(m)) for m in HISTORY_END.get(key.split(':')[0], [])) if j >= 0]
+    blk = rest[:min(ends)] if ends else rest
+    if len(blk) > HISTORY_CHARS:
+        raise ProofError(f'the history block does not end within {HISTORY_CHARS:,} characters (no end marker; the page goes on): '
+                         'a cut would drop the newest entries')
     return blk.strip()
 
 
@@ -258,6 +259,8 @@ def prove_edition(loc, bill_date, pages, ds_root):
     if loc.get('url2'):
         if loc['url2'].strip() == loc['url'].strip(): raise ProofError('url2 is the same URL as url: one page cannot bracket a date')
         if loc.get('cutoff2'): _edition_year(loc['url2'], _day(loc['cutoff2'], 'cutoff2'), 'edition N+1')
+        if not int(url_years(loc['url2'])[0] if url_years(loc['url2']) else 0) > int(url_years(loc['url'])[0]):
+            raise ProofError(f'edition N+1\'s year {url_years(loc["url2"]) or "none"} is not after edition N\'s {url_years(loc["url"])}')
     text, saved = _save(loc, pages, loc['url'], cutoff)
     words = extract(text, num, loc['start_words'], loc['end_words'], SECTION_CAP)
     proof = {'kind': 'edition', 'from': cutoff, 'url': loc['url']}
@@ -329,7 +332,8 @@ def prove_act(loc, bill_date, pages, ds_root=None):
     _need(loc, 'citation_key', 'url', 'start_words', 'end_words', 'act_date')
     bill_date, act_date = _day(bill_date, 'bill_date'), _day(loc['act_date'], 'act_date')
     m = re.search(r':act-\d+-(\d{4})$', loc['citation_key'])
-    if m and m.group(1) != act_date[:4]: raise ProofError(f'act_date {act_date} is not in the year of the act {loc["citation_key"]}')
+    if not m: raise ProofError(f'the act key {loc["citation_key"]} names no year (want <state>:act-<n>-<YYYY>)')
+    if m.group(1) != act_date[:4]: raise ProofError(f'act_date {act_date} is not in the year of the act {loc["citation_key"]}')
     if not act_date < bill_date: raise ProofError(f'the act is dated {act_date}, not before the bill ({bill_date})')
     text, saved = _save(loc, pages, loc['url'], act_date)
     words = extract(text, section_number(loc['citation_key']), loc['start_words'], loc['end_words'], ACT_CAP)

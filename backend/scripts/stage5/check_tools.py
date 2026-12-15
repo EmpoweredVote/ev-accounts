@@ -2194,6 +2194,13 @@ def me_page(path, history=CPF_HIST, foot=CPF_ME_FOOT):
     return path
 
 
+def hist_page(path, head, history, foot=''):
+    """A one-section page fixture for any state: the heading, two subsections, a history line, an optional footer."""
+    open(path, 'w').write(f'<html><body><div class="nav">{"x " * 700}</div><h2>{head}. {CPF_ME_START}</h2><p>1. Preemption. The State occupies '
+                          f'the whole field.</p><p>2. Exception. This section {CPF_ME_END}</p><div>HISTORY</div><p>{history}</p><div>{foot} {"y " * 300}</div></body></html>')
+    return path
+
+
 def fl_index(path):
     """What flsenate.gov serves, with HTTP 200, for a section an edition no longer holds: the edition's index of titles."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -2281,12 +2288,17 @@ def cited_proof_located_fields(t):
     assert '/2019/' in loc['url'] and loc['cutoff'][:4] == '2019'
     cpf_refused(pf.prove_edition, {**loc, 'cutoff': '2018-06-30'}, '2019-08-16', raw, None, word='not the cut-off year 2018')
     cpf_refused(pf.prove_edition, {**loc, 'cutoff2': '2021-06-30'}, '2019-08-16', raw, None, word='not the cut-off year 2021')
+    same_year = {**loc, 'url2': loc['url'] + '?view=current', 'cutoff2': '2019-12-31'}
+    assert pf.url_years(same_year['url2']) == pf.url_years(loc['url']) == ['2019'], 'tamper applied: N+1 names the same edition year'
+    cpf_refused(pf.prove_edition, same_year, '2019-08-16', raw, None, word='not after')
     os.makedirs(f'{t}/noyear'); shutil.copy(n, f'{t}/noyear/790.33.html')
     cpf_refused(pf.prove_edition, {**loc, 'url': f'file://{t}/noyear/790.33.html'}, '2019-08-16', raw, None, word='none')
     open(f'{t}/act.html', 'w').write('<html><body>' + '<p>nav</p>' * 300 + '<h2>Act No. 111 of 2024</h2><p>AN ACT TO AMEND THE CODE. Ratified.</p></body></html>')
     act = {'citation_key': 'sc:act-111-2024', 'kind': 'act', 'url': f'file://{t}/act.html', 'start_words': 'AN ACT TO AMEND', 'end_words': 'Ratified.', 'act_date': '2024-03-07'}
     pf.prove_act(act, '2024-12-11', f'{t}/raw/state-sc', None)
     cpf_refused(pf.prove_act, {**act, 'act_date': '2023-03-07'}, '2024-12-11', f'{t}/raw/state-sc', None, word='not in the year of the act')
+    assert not re.search(r'-\d{4}$', 'sc:act-111'), 'tamper applied: a key with no year'
+    cpf_refused(pf.prove_act, {**act, 'citation_key': 'sc:act-111'}, '2024-12-11', f'{t}/raw/state-sc', None, word='year')
 
 
 @check
@@ -2328,6 +2340,23 @@ def cited_proof_history(t):
         assert 'Effective: April 9, 2016' in v2['proof']['quote']
         cpf_refused(pf.prove_history, {**loc, 'url': f'file://{me_page(f"{t}/d2.html", history="Effective: April 9, 2025")}', 'quote': 'Effective: April 9, 2025'},
                     '2023-03-01', raw, None, word='2025')
+    # fix round 2: no heading cut. A US Code history with "82 Stat." before a later amendment, and a Maine cross-reference
+    # "§2001 Subsection 3" before a later entry, both keep the later entry in the block and refuse.
+    us = {'citation_key': 'us:18-922', 'kind': 'history', 'start_words': CPF_ME_START, 'end_words': CPF_ME_END, 'cutoff': '2006-01-03',
+          'quote': 'Pub. L. 90-351, title IV, §902, June 19, 1968'}
+    usp = hist_page(f'{t}/us.html', '§922', '(Pub. L. 90-351, title IV, §902, June 19, 1968, 82 Stat. 228; Pub. L. 108-174, §1, Dec. 9, 2003, 117 Stat. 2481.)')
+    assert '82 Stat.' in open(usp).read() and 'Dec. 9, 2003' in open(usp).read(), 'tamper applied: a later amendment after "82 Stat."'
+    cpf_refused(pf.prove_history, {**us, 'url': f'file://{usp}'}, '2002-03-01', f'{t}/raw/federal', None, word='2003')
+    mep = hist_page(f'{t}/menum.html', '§2001', 'PL 2015, c. 327, §4 (NEW). Revisor note: see 25 MRSA §2001 Subsection 3. PL 2023, c. 10, §1 (AMD).', CPF_ME_FOOT)
+    assert '§2001 Subsection 3' in open(mep).read(), 'tamper applied: a same-form number before a capitalised word'
+    with test_env(STAGE5_TEST_EFFECTIVE='https://legislature.maine.gov/statutes/25/title25sec2001.html'):
+        cpf_refused(pf.prove_history, {**loc, 'citation_key': 'me:25-2001', 'url': f'file://{mep}'}, '2017-03-01', raw, None, word='2023')
+        # a history longer than 2,000 characters whose newest entry is past the window: refused, never cut
+        long = ' '.join(f'PL 19{60 + i % 40:02d}, c. {i + 1}, §{i + 1} (AMD).' for i in range(90)) + ' PL 2023, c. 10, §1 (AMD).'
+        lp = me_page(f'{t}/long.html', history=long)
+        assert len(long) > 2000 and long.endswith('PL 2023, c. 10, §1 (AMD).'), 'tamper applied: the newest entry is past 2,000 characters'
+        cpf_refused(pf.prove_history, {**loc, 'url': f'file://{lp}', 'quote': 'PL 1960, c. 1, §1 (AMD).'}, '2020-03-01', raw, None,
+                    word='does not end within 2,000 characters')
     # I1: no cutoff and a URL that is not the current-law page form
     for eff in ('https://legislature.maine.gov/statutes/25/2019/title25sec2003-A.html', 'https://le.utah.gov/xcode/Title76/Chapter10/76-10-S500.html?v=C76-10-S500_2019',
                 'https://www.flsenate.gov/Laws/Statutes/2019/790.33'):
