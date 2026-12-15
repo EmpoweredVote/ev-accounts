@@ -1206,6 +1206,70 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Rung 5 is unchanged:** a repeal of a permit or registration a gun owner must hold (the permit to buy included, where it is repealed outright) is still rung 5. Easing or exempting from a permit to buy while keeping it is rung 4.
 ### gun-policy — federal suppressor bills show a side only
 - **A federal bill that takes suppressors out of the federal registration law shows a side only (runner, 2026-11-22, word for word: "Side only (Recommended)").** H.R. 850 (119th, SHUSH Act) and bills like it (the Hearing Protection Act) strike silencers from the National Firearms Act and void state registration rules for them. A suppressor is an accessory, not a gun: direction only, loosening side, like the state suppressor bills (2026-11-21). It is not a rung 5 act and does not make a record two-sided. A person whose only rung 5 act was such a bill sits at rung 4 if the record holds a rung 4 act, and otherwise shows the loosening side only.
+### gun-policy — cross-state review C1
+- **Question:** On gun-policy, when is a bill about people barred from guns a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-new-bar-vs-enforcement.
+### gun-policy — cross-state review C2
+- **Question:** On gun-policy, is a carry or purchase permit made more costly to get a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-fee-rise-rung3.
+### gun-policy — cross-state review C3
+- **Question:** On gun-policy, when is dropping the carry permit rung 5 rather than rung 4?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-permit-drop-rung5-vs-rung4.
+### gun-policy — cross-state review C4
+- **Question:** On gun-policy, is a local option to switch on any limit the state defines a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-local-option-state-defined-limit.
+### gun-policy — cross-state review C5 checks
+- **Question:** On gun-policy, when is a change to background checks a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-new-check-vs-notice.
+### gun-policy — cross-state review C5 manner of carry
+- **Question:** On gun-policy, is a ban on one way of carrying in a named place a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-manner-of-carry-place-ban.
+### gun-policy — cross-state review C5 private owners
+- **Question:** On gun-policy, is a bill that limits private owners' gun bans a rung 4 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-private-owner-bans.
+### gun-policy — cross-state review R1
+- **Question:** On gun-policy, is a carry permit made harder to get a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-harder-permit-rung3.
+### gun-policy — cross-state review R2
+- **Question:** On gun-policy, is bringing back the carry permit a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-permit-brought-back-rung3.
+### gun-policy — cross-state review R3
+- **Question:** On gun-policy, is a longer permit term or a cheaper renewal a rung 4 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-longer-term-cheaper-renewal-rung4.
+### gun-policy — cross-state review R4
+- **Question:** On gun-policy, is barring public bodies from banning licence holders' carry on their property a rung 4 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-public-property-licence-holders-rung4.
+### gun-policy — cross-state review R5
+- **Question:** On gun-policy, is a dealer hold past the federal 3-day default a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-dealer-hold-waiting-period-rung3.
+### gun-policy — cross-state review R6
+- **Question:** On gun-policy, is repealing a law that lets people keep a gun in their car in a parking lot a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-parking-lot-repeal-rung3.
+### gun-policy — cross-state review R7
+- **Question:** On gun-policy, is an under-21 age limit on one class of gun a rung 3 act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-under21-one-class-rung3.
+### gun-policy — cross-state review R8
+- **Question:** On gun-policy, is a ban on gun sales at a venue a rung act?
+- **Ruling:** Lets go with your recs
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-venue-sale-ban.
+### gun-policy — a bar wider than federal law only through a state definition
+- **Question:** On gun-policy, is a state bar that copies a federal one but reaches a few more people through a state definition (OH-HB-354-2025: a first-degree domestic-violence misdemeanour under Ohio law, whose household-member definition may be wider than the federal one) a rung 3 act?
+- **Ruling:** A
+- **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-state-definition-wider-than-federal.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
