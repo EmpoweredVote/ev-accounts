@@ -364,6 +364,52 @@ router.post('/accounts/:userId/suspend', async (req, res) => {
 });
 
 /**
+ * POST /api/admin/accounts/:userId/suspend-housekeeping
+ * Set account_standing = 'suspended' WITHOUT charging the inviter. Spec §14.11(a).
+ *
+ * 🔴 WHY THIS IS A SECOND ROUTE AND NOT A FLAG ON THE FIRST. Suspending an account is not
+ * always a judgement about the person. A duplicate account, a test account, somebody who
+ * asked to be taken down — all need the same standing change, and none of them should cost
+ * the person who vouched for them anything. Until this route existed, the only suspend an
+ * admin could reach ran connect.sanction_invitee on the way past, which has FOUR effects
+ * (spec §14.4): it docks the inviter's tolerance rating, locks their invite slot for 60
+ * days, suspends the inviter outright if the rating reaches zero, and writes them a
+ * notification saying their invitee was sanctioned. An operator cleaning up their own test
+ * account charged all four to a real member.
+ *
+ * This route calls NONE of it. It is deliberately the punitive route minus one call, so the
+ * two read together above and below this comment, and the existing route's behaviour and its
+ * two test files are untouched. The audit action is a different string —
+ * 'suspend_account_housekeeping' — so the log can tell the two apart after the fact; a shared
+ * action name with a flag in `details` would not survive someone reading the log by action.
+ */
+router.post('/accounts/:userId/suspend-housekeeping', async (req, res) => {
+  try {
+    const { userId } = req.params;
+    // Same one-click lockout guard as the punitive route. requireAuth refuses any standing
+    // that is not 'active' and returns BEFORE next(), on every admin route including
+    // /unsuspend, so a self-suspension has no way back through the API.
+    if (userId === actorId(req)) {
+      res.status(400).json({ error: 'Cannot suspend your own account' });
+      return;
+    }
+    await setAccountStanding(userId, 'suspended');
+    await logAdminAction(actorId(req), 'suspend_account_housekeeping', userId, {
+      punitive: false,
+    });
+    res.json({ ok: true });
+  } catch (err) {
+    console.error(
+      '[admin/suspend-housekeeping] error for userId',
+      req.params.userId,
+      ':',
+      err,
+    );
+    res.status(500).json({ error: 'Internal server error' });
+  }
+});
+
+/**
  * POST /api/admin/accounts/:userId/unsuspend
  * Set account_standing = 'active' on connected_profiles. ADMN-03.
  */

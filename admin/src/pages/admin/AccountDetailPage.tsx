@@ -230,7 +230,9 @@ export function AccountDetailPage() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userId, promotionPage]);
 
-  async function handleAction(action: 'suspend' | 'unsuspend' | 'demote') {
+  async function handleAction(
+    action: 'suspend' | 'suspend-housekeeping' | 'unsuspend' | 'demote',
+  ) {
     setActionError(null);
     setActionLoading(true);
     try {
@@ -965,13 +967,31 @@ export function AccountDetailPage() {
 
         <div className="flex gap-3 flex-wrap">
           {account.account_standing === 'active' ? (
-            <button
-              onClick={() => handleAction('suspend')}
-              disabled={actionLoading}
-              className="px-4 py-2 bg-red-600 hover:bg-red-700 disabled:bg-red-400 text-white text-sm font-medium rounded-md transition-colors"
-            >
-              Suspend Account
-            </button>
+            <>
+              <button
+                onClick={() => handleAction('suspend')}
+                disabled={actionLoading}
+                className="px-4 py-2 bg-red-600 hover:bg-red-700 disabled:bg-red-400 text-white text-sm font-medium rounded-md transition-colors"
+              >
+                Suspend Account
+              </button>
+              {/*
+                The non-punitive takedown. "Suspend Account" also charges the person who
+                invited this member: it docks their tolerance rating, locks their invite slot
+                for 60 days, and can suspend them outright. That is right for misconduct and
+                wrong for a duplicate, a test account, or somebody who asked to be removed.
+                Styled as a secondary action, not a destructive one, because it is not a
+                judgement about anybody.
+              */}
+              <button
+                onClick={() => handleAction('suspend-housekeeping')}
+                disabled={actionLoading}
+                title="Suspends the account without charging the person who invited them. Use for duplicates, test accounts, and removals on request."
+                className="px-4 py-2 bg-white hover:bg-gray-50 disabled:opacity-50 text-gray-800 text-sm font-medium rounded-md border border-gray-300 transition-colors dark:bg-gray-800 dark:hover:bg-gray-700 dark:text-gray-100 dark:border-gray-600"
+              >
+                Suspend (housekeeping)
+              </button>
+            </>
           ) : (
             <button
               onClick={() => handleAction('unsuspend')}
