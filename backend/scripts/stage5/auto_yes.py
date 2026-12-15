@@ -51,7 +51,7 @@ batch-approve
                       an own-words seat (research.csv evidence_type `statement` with a value other than 0) may be
                       approved only when the topic's own-words hold is retired: a line "**Retired for `<topic>`**" in
                       the active ruling .claude/skills/season-topic-prep/rulings/stage5.own-words-hold.md
-                      (STAGE5_OWN_WORDS_FILE overrides the path, for tests). Otherwise every such person must be named
+                      (STAGE5_OWN_WORDS_FILE overrides the path, only with STAGE5_TEST=1). Otherwise every such person must be named
                       in <batch>/approve-skip.txt (one full name per line), which the desk passes as `--skip "<name>"`.
 summary-write  (<stage5> is --stage5, else two folders up from the batch: <stage5>/summaries/<name>)
   check-db-after-assemble   the newest `check-db-<N>.txt` (summary-write.ts --check-db's printed output, saved by the
@@ -85,6 +85,18 @@ import _switch
 VERSION = 1
 RULING = 'process.draft-writes-free'
 SETS = ('batch-write', 'batch-approve', 'summary-write', 'source-batch')
+# What every real log of a set rests on, relative to the batch (the log's folder): verify_log refuses a log that does
+# not hash each `files` entry (a file that must exist, so a sha256, not "absent"), does not list each `maybe` entry
+# (a sha256 or "absent"), or has no `globs` entry for each pattern. Without this a hand-written log that hashed one
+# unrelated file passed (final review 2026-12-15). scripts/lib/autoYes.ts holds the same lists.
+REQUIRED = {
+    'batch-write': {'files': ('recipe-log.json', 'recipe.json', 'desk-check.json', 'season.json', 'pids-write.txt',
+                              'gate-output-final.txt', 'research.csv', 'PREVIEW.md'), 'maybe': ('held.txt', 'moved.txt'), 'globs': ()},
+    'batch-approve': {'files': ('season.json', 'research.csv', 'verify-apply.txt', 'stage5-write-apply.txt', 'pids-write.txt'),
+                      'maybe': ('approve-skip.txt',), 'globs': ('readback-*.txt',)},
+    'summary-write': {'files': ('PREVIEW.md', 'summaries.jsonl'), 'maybe': ('held.md',), 'globs': ('check-db-*.txt', 'claude-checks/*.json')},
+    'source-batch': {'files': ('season.json', 'stances.csv', 'gate-output-final.txt', 'verify-dry-run.txt', 'audit-output.txt'), 'maybe': (), 'globs': ()},
+}
 USAGE = 'auto_yes.py check batch-write|batch-approve|summary-write|source-batch <batch dir> [--stage5 <dir>] [--research <dir>] [--no-log]'
 HERE = os.path.dirname(os.path.abspath(__file__))
 OWN_WORDS_RULING = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))),
@@ -174,7 +186,8 @@ def held_names(b):
 def votes_left(b, c):
     """Entries of unmapped.json and no-line.json that are NOT a held person's, as (file, person, bill or reason). None when an entry names no one."""
     ids, names = held_names(b); left = []
-    for f in (f'{vote_dir(c)}/unmapped.json', 'legiscan/no-line.json'):
+    # the same lists run_recipe.check(7) counts: a federal batch also has LegiScan's unmapped list
+    for f in (f'{vote_dir(c)}/unmapped.json', *(['legiscan/unmapped.json'] if vote_dir(c) == 'federal' else []), 'legiscan/no-line.json'):
         p = watch(os.path.join(b, f))
         if not os.path.exists(p): continue
         for e in json.load(open(p)):
@@ -194,7 +207,8 @@ def recipe_ok(b):
     if log.get('8_stale'): bad.append('the bill-text step is stale (step 7 ran after it)')
     if not missing and any(log[str(n)] > log['9'] for n in range(9)): bad.append('a step before 9 ran after the final gate: the gate output is older than the files')
     c = json.loads(read(b, 'recipe.json'))
-    for f in (f'{vote_dir(c)}/unmapped.json', 'legiscan/no-line.json', f'{vote_dir(c)}/crosscheck.json', 'party-sweep.jsonl',
+    for f in (f'{vote_dir(c)}/unmapped.json', 'legiscan/no-line.json', f'{vote_dir(c)}/crosscheck.json', 'legiscan/unmapped.json',
+              'legiscan/crosscheck.json', 'evidence.csv', 'party-sweep.jsonl',
               'party-sweep-research.jsonl', 'gate-output-final.txt', 'verify-dry-run.txt', 'research.csv',
               'held.txt', 'moved.txt', 'politicians.json', 'politicians-before-held.json'):   # held_names, when step 7 stops
         watch(os.path.join(b, f))   # what checks 6, 7, 9, 10, 12 read, present or absent (run_recipe.read gives '' for absent)
@@ -210,8 +224,17 @@ def recipe_ok(b):
             # check were other people's, in no-line.json).
             bad.append(f'recipe step 7: {len(left)} vote(s) or sponsorship(s) of people who are NOT held have no readable line: '
                        + '; '.join(f'{who} ({what or "?"}, {f})' for f, who, what in left[:6]) + (' …' if len(left) > 6 else ''))
-        elif left is None or rr.disagree(b, f'{vote_dir(c)}/crosscheck.json'): bad.append(f'recipe step 7: {str(s)[:200]}')
-        else: print(f'  (step 7: every unmapped or no-line vote belongs to a held person; {len(held_names(b)[0])} held or moved)')
+        else:
+            # Only the unmapped and no-line lists are forgiven for held people. Every other reason step 7 stops still
+            # fails: a cross-check disagreement (a federal batch counts LegiScan's too, as check(7) does) and the
+            # datasets-on-disk gap (gap_stop: a cited page the datasets do not hold).
+            vd = vote_dir(c)
+            d = rr.disagree(b, f'{vd}/crosscheck.json') + (rr.disagree(b, 'legiscan/crosscheck.json') if vd == 'federal' else 0)
+            if left is None or d: bad.append(f'recipe step 7: {str(s)[:200]}')
+            else:
+                try: rr.gap_stop(c, b, 8)
+                except rr.Stop as g: bad.append(f'recipe step 7: {str(g.msg if hasattr(g, "msg") else g)[:200]}')
+                else: print(f'  (step 7: every unmapped or no-line vote belongs to a held person; {len(held_names(b)[0])} held or moved)')
     for n in (6, 9, 10, 12):
         try: rr.check(n, c, b)
         except rr.Stop as s: bad.append(f'recipe step {n}: {str(s.msg if hasattr(s, "msg") else s)[:200]}')
@@ -315,7 +338,7 @@ def unit_code(unit):
 
 def report_verdict(p):
     t = open(p, encoding='utf-8').read()
-    return 'pass' if '**Continue.**' in t else 'stop' if '**STOP' in t else 'none'
+    return 'stop' if '**STOP' in t else 'pass' if '**Continue.**' in t else 'none'   # STOP first: a report holding both fails
 
 
 def c_early(x):
@@ -671,7 +694,7 @@ def verify_log(path, want_set):
         for c in conds:
             if not isinstance(c, dict):
                 bad.append(f'a condition entry is not an object: {str(c)[:60]}'); continue
-            if not c.get('held'): bad.append(f'condition {c.get("name")} did not hold')
+            if c.get('held') is not True: bad.append(f'condition {c.get("name")} did not hold')
             if not (isinstance(c.get('examined'), int) and c['examined'] > 0): bad.append(f'condition {c.get("name")} examined nothing')
     if log.get('ok') is not True: bad.append('the log is not ok')
     files = log.get('files')
@@ -684,6 +707,14 @@ def verify_log(path, want_set):
                 if os.path.exists(p): bad.append(f'{rel} appeared since the check')
             elif not os.path.isfile(p): bad.append(f'{rel} is gone since the check')
             elif sha256(p) != want: bad.append(f'{rel} changed since the check')
+    req = REQUIRED.get(want_set, {})
+    if isinstance(files, dict):
+        for rel in req.get('files', ()):
+            if not re.fullmatch(r'[0-9a-f]{64}', str(files.get(rel, ''))): bad.append(f'the log does not hash {rel}, which every {want_set} check reads')
+        for rel in req.get('maybe', ()):
+            if rel not in files: bad.append(f'the log does not record {rel} (present or absent), which every {want_set} check reads')
+    for pat in req.get('globs', ()):
+        if not isinstance(log.get('globs'), dict) or pat not in log['globs']: bad.append(f'the log does not list the files matching {pat}')
     rul = log.get('rulings')
     if not isinstance(rul, dict) or not rul.get('switch'): bad.append('the log does not record its ruling files')
     elif not _switch.test_mode():
