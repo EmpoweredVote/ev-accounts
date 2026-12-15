@@ -39,7 +39,7 @@ stage starts, never before, and do not work a stage from this card alone.
 
 - 🔴 **Draft-season rows are written and approved without a per-batch yes only when the matching check set holds**
   (`auto_yes.py`; ruling `process.draft-writes-free`, which is also the off switch). The open season, revision rows,
-  migrations and merges each still need the runner's explicit yes. Read-only `SELECT`s are fine. Never print `DATABASE_URL`.
+  migrations and merges each still need the runner's explicit yes, as does any other database write. Read-only `SELECT`s are fine. Never print `DATABASE_URL`.
 - Never seat by presuming what a source does not say. An absence read into silence is not evidence. A blank spoke
   is correct.
 - An item used to write a ladder never counts toward that ladder's test (exposure). List it in `EXCLUDE.txt`.
@@ -119,9 +119,9 @@ then `desk.py write --auto` writes each batch when its check sets hold.
 
 What waits on Chris is one list, `npm run waiting --prefix backend`; nothing waits in a chat. File an item with
 `scripts/stage5/waiting.py add` (write and reader tools file their own) and carry on with work that does not
-depend on it. Answers: a proposal, `rulings answer`; a `bill-split`, `bill_table.py settle --by "<Chris …>"`; a
-one-person group, `one_person.py recode` once its ruling is active; `batch-held` or `fault`, fix the cause, re-run the
-step; a hand-check `row-held`, Chris's `--hand-checked` or `--unverifiable-blank`; a `question` or `decision`,
+depend on it. Answers: a proposal, `rulings answer`; a `bill-split`, `bill_table.py settle --answer "<his words>" --by
+"<Chris …>"`; a one-person group, `one_person.py recode` once its ruling is active; `batch-held` or `fault`, fix the
+cause, re-run the step, then `waiting.py close` (the desk closes only a batch's own items, on approval); a hand-check `row-held`, Chris's `--hand-checked` or `--unverifiable-blank`; a `question` or `decision`,
 his words, then `waiting.py close`. A topic with a blocking item searches but does not code or write.
 
 ## How to ask for a ruling
