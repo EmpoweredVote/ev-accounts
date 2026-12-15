@@ -15,7 +15,9 @@ Read this when `next_step.py` prints "Stage 5 set-up". It replaces working the s
      tagged in plain words (the voting-rights profile is the worked example of the shape, not of the content);
    - `search.words`: four to eight words to type into a site search; `search.subject_examples`: three tags;
    - `triage.rung_acts` and `triage.no_rung_kinds`: copy them word for word from the Stage 4 package, which yes #1
-     approved (STAGE4-RECIPE step 2).
+     approved (STAGE4-RECIPE step 2);
+   - `auto_editor_id`: the automatic writer's editor row (CA_0739), the value of `EV_AUTO_EDITOR_ID` in `backend/.env`.
+     Without it `desk.py write --auto` refuses.
 3. `python3 -I scripts/stage5/stage5_init.py lint --profile <stage5>/topic-profile.json`. It writes `"set_up_ok":
    "auto: lint, triage approved with Stage 4 yes #1 <date>"` only when every rung number is in `rung_acts`,
    `search.words` has 4 to 8 entries, nothing is DRAFT, summaries are on and federal is not a queue row (it runs

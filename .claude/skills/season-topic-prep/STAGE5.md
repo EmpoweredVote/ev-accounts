@@ -936,7 +936,8 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
 3. **Compare.** A case agrees when both give the same rung, or both leave it blank. Agreement is agreeing cases
    divided by sampled cases. Write `stage5/blind-check/result.md` with the count and every miss, each with both
    readings and the findings cited.
-4. **Decide.** At **95% or more**, open one PR that releases the hold for this topic and updates CLAUDE.md's
+4. **Decide.** At **95% or more**, open one PR that releases the hold for this topic (a line ``**Retired for
+   `<key>`**`` in `rulings/stage5.own-words-hold.md`, which `auto_yes.py` reads) and updates CLAUDE.md's
    "separate reliability stratum" rule (ruling 2b); merging it is the runner's yes. Below 95%, the hold stays (its
    seats stay `row-held` items) and a `fault` item names the misses and the fix you recommend: the coder prompt, the
    annex, or the rungs.

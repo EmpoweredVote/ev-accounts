@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { requiredLogEntries } from '../lib/autoYesTestkit.js';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -24,7 +25,7 @@ beforeEach(() => {
   writeFileSync(L, JSON.stringify({
     set: 'batch-approve', version: 1, ruling: 'process.draft-writes-free',
     conditions: ['switch', 'write-and-readback', 'draft-season', 'own-words-skipped-unless-blind-check-passed'].map((name) => ({ name, held: true, examined: 2, detail: 'ok' })),
-    files: { 'readback-1.txt': sha(join(B, 'readback-1.txt')), 'approve-skip.txt': 'absent' }, globs: { 'readback-*.txt': ['readback-1.txt'] },
+    files: { ...requiredLogEntries('batch-approve', B).files, 'readback-1.txt': sha(join(B, 'readback-1.txt')), 'approve-skip.txt': 'absent' }, globs: { 'readback-*.txt': ['readback-1.txt'] },
     rulings: { switch: sw, own_words: own }, ok: true,
   }));
 });
