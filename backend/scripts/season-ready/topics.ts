@@ -27,7 +27,7 @@
  *     the topic's draft seats, saved with 2>&1) when it is newer than every written batch's stage5-write-apply.txt
  *     and has an "OK: all N" line (N > 0) and no FAIL/ERROR (a fresh one with FAIL/ERROR fails the topic); otherwise
  *     every written batch's audit-output.txt must have that line and no FAIL/ERROR; no publish-report.json row of a written batch is a seat (value not 0)
- *     without a verified source.
+ *     without a verified source, and a written batch's publish-report.json is not empty.
  * Shown, not gated: the blind check for own-words seats (the "Retired for `<key>`" line of the active ruling
  * stage5.own-words-hold, the source auto_yes.py reads; blind-check/result.md can be stale), seat rates, the
  * reader-settled bills, the sample's pools.
@@ -471,6 +471,8 @@ export function topicReadiness(snap: SnapshotTopic | { key: string; topic_id?: s
     if (perBatch && !auditOk(a)) reasons.push(`5. ${b.name}: audit-output.txt ${a === null ? 'is missing' : 'has no "OK: all N" line (N > 0), or a FAIL or ERROR line'} (audit-chair-evidence.mjs)`);
     const pr = readJson(join(b.dir, 'publish-report.json'));
     if (!Array.isArray(pr)) { reasons.push(`5. ${b.name}: publish-report.json is missing or not a list`); continue; }
+    // a written batch wrote people, so its report has rows: an empty list read nothing (final review 2026-12-15)
+    if (!pr.length) { reasons.push(`5. ${b.name}: publish-report.json is an empty list: the batch is written, so the verifier's report examined no row`); continue; }
     const bare = pr.filter((r: any) => r && r.value != null && Number(r.value) !== 0 && !(Array.isArray(r.verified_sources) && r.verified_sources.length));
     if (bare.length) reasons.push(`5. ${b.name}: ${bare.length} seat(s) in publish-report.json without a verified source`);
   }

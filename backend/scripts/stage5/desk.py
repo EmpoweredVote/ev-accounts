@@ -459,6 +459,12 @@ def write():
 
     topic, research = c.get('topic') or prof.get('topic_key', ''), research_of(prof, S)
     rerun = f'python3 -I scripts/stage5/desk.py write --profile {pfile} --state {xx} --batch {batch} --auto'
+    if auto:
+        # spec §8: an open ladder question (or a list item that blocks the topic) blocks the topic's writes as well as
+        # its coding. The item is already on the list, so nothing is filed: the batch waits for it (final review 2026-12-15)
+        from blocked import blocked_reason
+        bid, why = blocked_reason(topic, research)
+        if bid: stop(4, f'topic {why}: no automatic write or approval while it waits. {"The batch is WRITTEN, not approved." if written else "Nothing was written."} Re-run when it is answered: {rerun}')
 
     def hold(why, names, see):
         """--auto cannot go on: say so on a batch-held line, file a batch-held item (blocks the batch), exit 4. The item
@@ -468,11 +474,11 @@ def write():
         names = [n if re.fullmatch(r'[a-z0-9][a-z0-9 ()_-]*', n) else 'a condition' for n in names]
         file_item(research, B, kind='batch-held', topic=topic, unit=xx, short=batch, blocks='batch',
                   what=f"{batch}: held on {len(names)} condition(s): {', '.join(names)}; the detail is in {see}", answer_with=rerun)
-        stop(4, f'the automatic checks do not cover this step. {"Nothing more was written" if written or not steps else "Nothing was written"}. Re-run when fixed: {rerun}')
+        stop(4, f'the automatic checks do not cover this step. {"The batch is WRITTEN, not approved; nothing more was written" if written else "Nothing more was written" if not steps else "Nothing was written"}. Re-run when fixed: {rerun}')
 
     def gate(which):
         """auto_yes.py check <which>; a failed check or no verdict holds the batch."""
-        rc, out = sh(check(which)); print(out)
+        rc, out = sh(check(which), env=env); print(out)   # the steps' env: gap_stop reads the datasets-on-disk settings
         if rc:
             why = failed_conditions(out, rc)
             names = ['no verdict'] if 'NO VERDICT' in out else [w.split(':', 1)[0].strip() for w in why]

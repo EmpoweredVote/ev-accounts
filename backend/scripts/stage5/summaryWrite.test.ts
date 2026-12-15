@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { requiredLogEntries } from '../lib/autoYesTestkit.js';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -574,8 +575,8 @@ describe('summary-write --apply --auto (stance-skills project 2)', () => {
       set: 'summary-write', version: 1, ruling: 'process.draft-writes-free',
       conditions: ['switch', 'check-db-after-assemble', 'check-db-counts-match-preview', 'two-claude-checks', 'code-unchanged-since-check']
         .map((name) => ({ name, held: true, examined: 3, detail: 'ok' })),
-      files: { 'summaries.jsonl': sha(join(dir, 'summaries.jsonl')), 'checks.jsonl': sha(join(dir, 'checks.jsonl')), 'rulings.jsonl': 'absent' },
-      globs: { 'claude-checks/*.json': ['p1.1.json', 'p1.2.json', 'p2.1.json', 'p2.2.json', 'p3.1.json', 'p3.2.json'].map((f) => `claude-checks/${f}`) },
+      files: { ...requiredLogEntries('summary-write', dir).files, 'summaries.jsonl': sha(join(dir, 'summaries.jsonl')), 'checks.jsonl': sha(join(dir, 'checks.jsonl')), 'rulings.jsonl': 'absent' },
+      globs: { ...requiredLogEntries('summary-write', dir).globs, 'claude-checks/*.json': ['p1.1.json', 'p1.2.json', 'p2.1.json', 'p2.2.json', 'p3.1.json', 'p3.2.json'].map((f) => `claude-checks/${f}`) },
       rulings: { switch: sw, own_words: null }, ok: true,
     }));
     return L;
@@ -602,7 +603,7 @@ describe('summary-write --apply --auto (stance-skills project 2)', () => {
       await expect(run({ profile, batch: 'b1', q: db.q, apply: true, auto: L, editorId: '11111111-2222-3333-4444-555555555555' }))
         .rejects.toThrow(/EV_AUTO_EDITOR_ID/);
       expect(db.log).toHaveLength(0);
-      expect(existsSync(join(dir, 'PREVIEW.md'))).toBe(false);
+      expect(readFileSync(join(dir, 'PREVIEW.md'), 'utf8')).toBe('x\n');   // the log's placeholder, not rewritten
     } finally { clean(); }
   });
 

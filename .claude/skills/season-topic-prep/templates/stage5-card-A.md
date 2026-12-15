@@ -114,7 +114,7 @@ python3 -I scripts/stage5/bill_readers.py settle --profile {{PROFILE}} --table {
    (a `question` item you file) stay flagged. Not calibrated: write the rest, with the people each
    affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
 3. A bill older than the data on disk holds its people (Oregon: 9 at step 7): a `fault` item (`--blocks none
-   --bills <id>`), answered by `bill_table.py settle <id> --by "<Chris …>"`.
+   --bills <id>`), answered by `bill_table.py settle <id> --answer "<his words>" --by "<Chris …>"`.
 
 **A5b. Probe the write.** Stubs and roll-call hosts are not asked: stubs stay unfilled (yes #1 approved the triage),
 and roll calls come from the legislature profile's hosts.
