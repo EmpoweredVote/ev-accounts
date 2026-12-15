@@ -32,6 +32,12 @@ export interface PgCronRow {
    */
   latest_run_failed?: boolean;
   latest_fail_message?: string | null;
+  /**
+   * Only for an assert job paired with a results table (ASSERT_RESULT_TABLES in jobHealth.ts): ran_at of the newest
+   * row there when that row passed (ok = true); null when it failed. A passing row newer than the assert's failure
+   * means the cause was fixed and the check re-run by hand, so the failure is cleared. Unset = not a paired job.
+   */
+  newest_ok_result_at?: Date | null;
 }
 
 export interface ProofRow {
@@ -47,6 +53,11 @@ export interface ProofRow {
    * mark is stale.
    */
   suspendedSince?: Date;
+  /**
+   * When this proof first went live (the deploy that started writing it). With no proof yet, "no proof it has ever
+   * run" waits until maxAgeMinutes after this date: the job may simply not have reached its schedule since then.
+   */
+  proofLiveSince?: Date;
 }
 
 export interface HttpRow {
@@ -230,6 +241,12 @@ export const STALE_INTERVALS = 3;
  */
 export const HTTP_CONFLICT_MIN_RESPONSES = 3;
 
+/**
+ * A paired assert job (see PgCronRow.newest_ok_result_at) is stale after one missed run: its interval plus this slack.
+ * A hand fix clears its failure line, so a job that then stops running must not wait three intervals to be noticed.
+ */
+export const MISSED_RUN_SLACK_MINUTES = 2 * 24 * 60;
+
 const MINUTE = 1;
 const HOUR = 60;
 const DAY = 24 * HOUR;
@@ -268,6 +285,26 @@ export function scheduleIntervalMinutes(schedule: string): number | null {
 }
 
 /**
+ * The failure a person fixed by hand, or null. Set when the job's newest results row passed and is newer than the
+ * failure rule (a) or (b) would report (PgCronRow.newest_ok_result_at, 2026-12-14). The assert itself still shows the
+ * failure in cron.job_run_details until its next run.
+ */
+export function clearedFailureAt(j: PgCronRow): Date | null {
+  const failedAt = j.fails > 0 ? j.newest_fail_at : j.active && j.latest_run_failed ? j.last_start : null;
+  return failedAt && j.newest_ok_result_at && j.newest_ok_result_at > failedAt ? failedAt : null;
+}
+
+/** One log line per failure cleared by a hand fix, so a cleared alert leaves a record. Never emailed. */
+export function clearedLines(pgCron: PgCronRow[]): string[] {
+  return pgCron.flatMap((j) => {
+    const failedAt = clearedFailureAt(j);
+    if (!failedAt || !j.newest_ok_result_at) return [];
+    return [`${j.jobname} — not alerted: its run at ${failedAt.toISOString()} failed, but a passing check was recorded at ` +
+      `${j.newest_ok_result_at.toISOString()} (fixed by hand); its next scheduled run confirms it`];
+  });
+}
+
+/**
  * Build the problem list. `staleOverrideMinutes` replaces EVERY staleness threshold — it
  * exists only to prove the alarm fires (set it to 1 and every job trips).
  */
@@ -299,7 +336,8 @@ export function evaluate(input: {
 
   // (a) pg_cron failures, and (b) pg_cron staleness.
   for (const j of input.pgCron) {
-    if (j.fails > 0) {
+    const cleared = clearedFailureAt(j) !== null;
+    if (j.fails > 0 && !cleared) {
       const msg = (j.newest_fail_message ?? '').replace(/\s+/g, ' ').trim().slice(0, 200);
       problems.push({
         job: j.jobname,
@@ -308,7 +346,7 @@ export function evaluate(input: {
       });
     }
     if (!j.active) continue; // a paused job is a decision, not a fault
-    if (j.fails === 0 && j.latest_run_failed && j.last_start) {
+    if (j.fails === 0 && j.latest_run_failed && j.last_start && !cleared) {
       const msg = (j.latest_fail_message ?? '').replace(/\s+/g, ' ').trim().slice(0, 200);
       problems.push({
         job: j.jobname,
@@ -318,7 +356,8 @@ export function evaluate(input: {
     }
     const interval = scheduleIntervalMinutes(j.schedule);
     if (interval === null && staleOverrideMinutes === undefined) continue;
-    const limit = staleOverrideMinutes ?? STALE_INTERVALS * (interval as number);
+    const limit = staleOverrideMinutes ??
+      (j.newest_ok_result_at !== undefined ? (interval as number) + MISSED_RUN_SLACK_MINUTES : STALE_INTERVALS * (interval as number));
     // A job with no run yet is usually just new (cron.job keeps no creation time, so age
     // is unknowable). Skipped: if the scheduler itself died, every OTHER job goes stale.
     if (!j.last_start) {
@@ -349,7 +388,14 @@ export function evaluate(input: {
       continue;
     }
     if (!p.newest) {
-      problems.push({ job: p.job, what: 'no proof it has ever run', since: null });
+      if (p.proofLiveSince && ageMin(p.proofLiveSince) <= limit) continue;
+      problems.push({
+        job: p.job,
+        what: p.proofLiveSince
+          ? `no proof it has ever run since its proof went live at ${p.proofLiveSince.toISOString()} (expected within ${formatDuration(p.maxAgeMinutes)})`
+          : 'no proof it has ever run',
+        since: p.proofLiveSince ?? null,
+      });
     } else if (ageMin(p.newest) > limit) {
       problems.push({
         job: p.job,

@@ -294,7 +294,7 @@ export type CountyDocText =
  * The weekly run and the control both read a file through this, so a confirmed scan is re-read by OCR too.
  * A copier scan goes to OCR even when it carries a text layer: that layer is the copier's own OCR (scanDetect.ts).
  */
-export async function countyDocumentText(bytes: Uint8Array, deps: CountyDeps): Promise<CountyDocText> {
+export async function countyDocumentText(bytes: Uint8Array, deps: Pick<CountyDeps, 'pdfText' | 'detectScan' | 'ocrText'>): Promise<CountyDocText> {
   const scan = deps.detectScan && deps.ocrText ? await deps.detectScan(bytes) : null;
   if (scan?.scan) {
     const ocr = await deps.ocrText!(bytes);
