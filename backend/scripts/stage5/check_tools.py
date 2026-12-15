@@ -1443,10 +1443,11 @@ def bill_table_settle_by_readers_records_quotes_and_history(t):
     assert (row['flag'], row['rung'], row['deciding_words'], row['settled_by'], row['quotes'], row['answered']) == (
         '', 5, 'A permit is no longer required', 'readers', os.path.abspath(f'{D}/XX-HB-1-2025'), 'readers agree: rung 5'), row
     assert row['question'].startswith('Ann Quillfeather says') and row['why'] != RD_WHY, row
+    assert re.fullmatch(r'\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ', row.get('settled_at', '')), ('settle records settled_at (iso UTC), close_state.py counts by it', row)
     h = row['history']; assert isinstance(h, list) and len(h) == 1 and (h[0]['rung'], h[0]['deciding_words'], h[0]['why']) == (3, RD_TEXT['XX-HB-1-2025'][:12], RD_WHY), h
     st('XX-HB-2-2025', '--answer', 'Runner, stop 1: rung 3 stands.', ok=True)
     row2 = json.load(open(T))['bills']['XX-HB-2-2025']
-    assert row2['settled_by'] == 'runner' and 'history' not in row2 and 'quotes' not in row2 and row2['rung'] == 3, row2
+    assert row2['settled_by'] == 'runner' and 'history' not in row2 and row2.get('settled_at') and 'quotes' not in row2 and row2['rung'] == 3, row2
     assert st('XX-HB-1-2025', '--answer', 'again', ok=False).returncode == 2, 'a settled bill is not settled again by the runner'
     r = st('XX-HB-1-2025', '--answer', 'Chris: rung 4, the fee waiver decides.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', 'Fees are waived', ok=True)
     row = json.load(open(T))['bills']['XX-HB-1-2025']
@@ -5029,7 +5030,8 @@ def scorecard_writes_header_once_and_appends(t):
     run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--unit', 'xx', '--session', f'{t}/s.jsonl', '--in-scope', '40', '--proposals', 'a,b', '--out', out)
     run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--unit', 'yy', '--session', f'{t}/s.jsonl', '--out', out)
     L = open(out).read().split('\n')[:-1]
-    assert L[0] == '\t'.join('date topic stage unit sessions weighted_units hours questions proposal_ids waits_5min in_scope placed blank one_person lessons'.split()), L[0]
+    assert L[0] == '\t'.join(('date topic stage unit sessions weighted_units hours questions proposal_ids waits_5min in_scope placed blank one_person lessons '
+                                'auto_writes checks_held checks_failed list_items blocking_items reader_settled bill_splits').split()), L[0]
     assert len(L) == 3 and L[1].split('\t')[3] == 'xx' and L[2].split('\t')[3] == 'yy', L
     r = {h: v for h, v in zip(L[0].split('\t'), L[1].split('\t'))}
     assert r['hours'] == '1.0' and r['questions'] == '2' and r['proposal_ids'] == 'a,b' and r['in_scope'] == '40' and r['sessions'] == '1', r
@@ -5051,6 +5053,98 @@ def scorecard_and_close_state_refuse_the_default_scorecard_in_a_check_run(t):
     P = profile(t)
     p = run('close_state.py', '--profile', P, '--state', 'zz', '--session', f'{t}/s.jsonl', ok=False, env=home)
     assert p.returncode == 2 and 'STAGE5_TEST' in p.stderr and not os.path.exists(default), (p.returncode, p.stderr)
+
+
+NEW_COLS = 'auto_writes checks_held checks_failed list_items blocking_items reader_settled bill_splits'.split()
+
+
+@check
+def scorecard_writes_the_new_columns_and_empty_cells(t):
+    """The seven new columns follow `lessons`, in order; a given count lands in its column, a count nobody gave is empty
+    (a given 0 stays 0); a non-number is refused (exit 2) and writes nothing."""
+    os.makedirs(t); fake_session(f'{t}/s.jsonl'); out = f'{t}/sc.tsv'
+    run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--session', f'{t}/s.jsonl', '--out', out, '--auto-writes', '3', '--checks-held', '5',
+        '--checks-failed', '0', '--list-items', '7', '--blocking-items', '2', '--bill-splits', '1')
+    L = open(out).read().split('\n')
+    h = L[0].split('\t'); assert h[h.index('lessons') + 1:] == NEW_COLS, h
+    r = dict(zip(h, L[1].split('\t'))); assert len(L[1].split('\t')) == len(h), L[1]
+    assert (r['auto_writes'], r['checks_held'], r['checks_failed'], r['list_items'], r['blocking_items'], r['bill_splits']) == ('3', '5', '0', '7', '2', '1'), r
+    assert r['reader_settled'] == '', ('not given: an empty cell, never 0', r)
+    p = run('scorecard.py', 'add', '--topic', 'k', '--stage', '5', '--session', f'{t}/s.jsonl', '--out', out, '--list-items', 'many', ok=False)
+    assert p.returncode != 0 and len(open(out).read().split('\n')) == 3, 'a refused add writes nothing'
+
+
+@check
+def scorecard_migrate_pads_old_rows(t):
+    """`migrate --out` rewrites an old-header file with the new header and pads each old row with empty cells; it keeps the
+    old cells; a second run changes nothing; any other header is refused (exit 2) and the file is not touched."""
+    os.makedirs(t); out = f'{t}/sc.tsv'
+    old = 'date topic stage unit sessions weighted_units hours questions proposal_ids waits_5min in_scope placed blank one_person lessons'.split()
+    row = lambda v: '\t'.join(v) + '\n'
+    open(out, 'w').write(row(old) + row([f'v{i}' for i in range(len(old))]) + row(['x'] * 4 + [''] * (len(old) - 4)))
+    run('scorecard.py', 'migrate', '--out', out)
+    L = [l.split('\t') for l in open(out).read().split('\n')[:-1]]
+    assert L[0] == old + NEW_COLS and all(len(l) == len(old) + 7 for l in L), L
+    assert L[1][:len(old)] == [f'v{i}' for i in range(len(old))] and L[1][len(old):] == [''] * 7, L[1]
+    assert L[2][:4] == ['x'] * 4 and len(L) == 3, L
+    before = open(out).read(); run('scorecard.py', 'migrate', '--out', out); assert open(out).read() == before, 'a migrated file is left as it is'
+    for bad in ('date\ttopic\n1\t2\n', '\t'.join(reversed(old)) + '\n'):
+        open(out, 'w').write(bad)
+        p = run('scorecard.py', 'migrate', '--out', out, ok=False)
+        assert p.returncode == 2 and 'header' in (p.stderr + p.stdout), (p.returncode, p.stderr)
+        assert open(out).read() == bad, 'a refused migrate must not touch the file'
+    p = run('scorecard.py', 'migrate', '--out', f'{t}/none.tsv', ok=False)
+    assert p.returncode == 2 and not os.path.exists(f'{t}/none.tsv'), 'no file: refused, nothing created'
+
+
+@check
+def close_state_counts_auto_writes_and_list_items(t):
+    """Leg B fills the new cells: auto_writes = ok write-set logs of the batch that a `WRITTEN (auto:` PREVIEW line follows;
+    checks_held/failed = ok true/false logs; list_items = waiting.jsonl items first raised inside the sessions' window
+    (a closing line is no new item; a re-raised item is); blocking = those whose blocks is not none; bill_splits and
+    `questions` count kinds bill-split / question; reader_settled = bill-table rows settled by readers with settled_at in the window (B2 outside, B5 undated: not counted)."""
+    P = profile(t); S = f'{t}/research/stage5'; R = f'{t}/research'; Bd = f'{S}/write/zz-01'
+    os.makedirs(f'{S}/batches'); os.makedirs(f'{S}/waves/zz-search/out'); os.makedirs(Bd)
+    open(f'{S}/batches/zz-ids.txt', 'w').write('a\nb\n')
+    T = lambda h, m: f'2026-01-01T{h:02d}:{m:02d}:00.000Z'
+    A = f'{t}/proj/main/aaaa.jsonl'
+    transcript(A, [('say', T(1, 0), 'go'), ('step', T(1, 1), 0), ('step', T(1, 33), 0)])
+    transcript(f'{t}/proj/agents/cccc.jsonl', [('say', T(1, 5), 'search'), ('step', T(1, 6), 0)])
+    json.dump({'session_id': 'cccc'}, open(f'{S}/waves/zz-search/out/f.result.json', 'w'))
+    log = lambda which, ok: json.dump({'set': which, 'ok': ok}, open(f'{Bd}/auto-yes-{which}.json', 'w'))
+    log('batch-write', True); log('batch-approve', True); log('summary-write', False)
+    open(f'{Bd}/PREVIEW.md', 'w').write('## WRITTEN (desk.py write)\n- WRITTEN (auto: batch-write abc)\n')
+    line = lambda i, kind, blocks, at, closed=None: json.dumps({'id': i, 'kind': kind, 'topic': 'made-up-topic', 'unit': 'zz', 'blocks': blocks, 'what': 'w', 'answer_with': 'a',
+                                                                'people': [], 'bills': [], 'at': at, 'closed': closed})
+    open(f'{R}/waiting.jsonl', 'w').write('\n'.join([
+        line('batch-held.a', 'batch-held', 'batch', '2026-01-01T01:10:00Z'), line('bill-split.b', 'bill-split', 'step', '2026-01-01T01:20:00Z'),
+        line('question.c', 'question', 'none', '2026-01-01T01:25:00Z'), line('fault.old', 'fault', 'leg', '2026-01-01T00:30:00Z'),
+        line('fault.late', 'fault', 'leg', '2026-01-01T03:00:00Z'),
+        # another state's item inside the window: its own row counts it, this one does not (final review 2026-12-15)
+        line('batch-held.a', 'batch-held', 'batch', '2026-01-01T01:11:00Z').replace('"unit": "zz"', '"unit": "yy"').replace('batch-held.a', 'batch-held.yy'),
+        line('bill-split.b', 'bill-split', 'step', '2026-01-01T01:20:00Z', {'at': '2026-01-01T01:30:00Z', 'by': 'x', 'how': 'y'})]) + '\n')
+    json.dump({'topic_key': 'made-up-topic', 'bills': {'B1': {'settled_by': 'readers', 'settled_at': '2026-01-01T01:15:00Z'}, 'B2': {'settled_by': 'readers', 'settled_at': '2025-12-01T01:15:00Z'}, 'B5': {'settled_by': 'readers'}, 'B3': {'settled_by': 'Chris Andrews'}, 'B4': {}}},
+              open(f'{S}/bill-table-zz.json', 'w'))
+    os.makedirs(f'{S}/zz/desk'); w = datetime.datetime(2026, 1, 1, 1, 12, tzinfo=datetime.timezone.utc).timestamp()   # the STOP file of question.c: one question, not two
+    open(f'{S}/zz/desk/QUESTION-1.md', 'w').write('x\n'); os.utime(f'{S}/zz/desk/QUESTION-1.md', (w, w))
+    sc = f'{t}/scorecard.tsv'
+    run('close_state.py', '--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', sc, '--local-root', f'{t}/local', '--batch', 'zz-01', '--session', A)
+    L = open(sc).read().split('\n'); r = dict(zip(L[0].split('\t'), L[1].split('\t')))
+    got = {c: r[c] for c in NEW_COLS}
+    assert got == {'auto_writes': '1', 'checks_held': '2', 'checks_failed': '1', 'list_items': '3', 'blocking_items': '2', 'reader_settled': '1', 'bill_splits': '1'}, got
+    assert r['questions'] == '2', ('max(1 file, 1 question item) + 1 bill-split item', r['questions'])
+    # an ok write check that no automatic write followed (PREVIEW has no `WRITTEN (auto:` line) is a held check, not an auto write
+    B2 = f'{S}/write/zz-02'; os.makedirs(B2); json.dump({'set': 'batch-write', 'ok': True}, open(f'{B2}/auto-yes-batch-write.json', 'w'))
+    open(f'{B2}/PREVIEW.md', 'w').write('## On yes\n- WRITTEN (desk.py write, on the runner)\n')
+    sc3 = f'{t}/scorecard3.tsv'
+    run('close_state.py', '--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', sc3, '--local-root', f'{t}/local', '--batch', 'zz-02', '--session', A)
+    L = open(sc3).read().split('\n'); r = dict(zip(L[0].split('\t'), L[1].split('\t')))
+    assert (r['auto_writes'], r['checks_held'], r['checks_failed']) == ('0', '1', '0'), r
+    # no --batch: the log-based cells are empty (not measured), the list-based ones still count
+    sc2 = f'{t}/scorecard2.tsv'
+    run('close_state.py', '--profile', P, '--state', 'zz', '--projects', f'{t}/proj', '--scorecard-out', sc2, '--local-root', f'{t}/local', '--session', A)
+    L = open(sc2).read().split('\n'); r = dict(zip(L[0].split('\t'), L[1].split('\t')))
+    assert (r['auto_writes'], r['checks_held'], r['checks_failed'], r['list_items']) == ('', '', '', '3'), r
 
 
 @check

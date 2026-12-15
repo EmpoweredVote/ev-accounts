@@ -49,7 +49,7 @@ What `questions` counts, exactly: the `AskUserQuestion` tool calls in the `--ses
 For Stage 5, `close_state.py` (leg B) fills three counts itself, over the window from the sessions' first turn to
 their last:
 
-- `questions`: the `AskUserQuestion` calls, plus the `<xx>/desk/QUESTION-*.md` files last changed in the window.
+- `questions`: the `AskUserQuestion` calls, plus the larger of the `<xx>/desk/QUESTION-*.md` files changed in the window and the `question` list items raised in it, plus the `bill-split` items raised in it.
 - `one_person`: the rows of `<stage5>/one-person-cases.tsv` for this unit dated, by local day (the day `one_person.py` writes), inside the window (rows,
   not people).
 - `proposal_ids`: the proposals under `<local root>/proposals/` raised or answered in the window (an accepted one has
