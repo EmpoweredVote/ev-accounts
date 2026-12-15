@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { requiredLogEntries } from '../lib/autoYesTestkit.js';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -558,5 +559,77 @@ describe('summary-write', () => {
     expect(r.written).toEqual(['p2', 'p3']);
     expect(db.updates().map((u) => u.params![0])).not.toContain('p1');
     expect(readFileSync(join(dir, 'held.md'), 'utf8')).toMatch(/duplicate/i);
+  });
+});
+
+describe('summary-write --apply --auto (stance-skills project 2)', () => {
+  const AE = '99999999-8888-7777-6666-555555555555';
+  const sha = (p: string) => createHash('sha256').update(readFileSync(p)).digest('hex');
+  /** An auto_yes.py summary-write log for the batch: every condition held, the batch's inputs hashed, an active switch. */
+  function autoLog(dir: string): string {
+    const sw = join(dir, '..', 'switch.md');
+    writeFileSync(sw, '---\nid: process.draft-writes-free\nstatus: active\n---\n');
+    process.env.STAGE5_SWITCH_FILE = sw;
+    const L = join(dir, 'auto-yes-summary-write.json');
+    writeFileSync(L, JSON.stringify({
+      set: 'summary-write', version: 1, ruling: 'process.draft-writes-free',
+      conditions: ['switch', 'check-db-after-assemble', 'check-db-counts-match-preview', 'two-claude-checks', 'code-unchanged-since-check']
+        .map((name) => ({ name, held: true, examined: 3, detail: 'ok' })),
+      files: { ...requiredLogEntries('summary-write', dir).files, 'summaries.jsonl': sha(join(dir, 'summaries.jsonl')), 'checks.jsonl': sha(join(dir, 'checks.jsonl')), 'rulings.jsonl': 'absent' },
+      globs: { ...requiredLogEntries('summary-write', dir).globs, 'claude-checks/*.json': ['p1.1.json', 'p1.2.json', 'p2.1.json', 'p2.2.json', 'p3.1.json', 'p3.2.json'].map((f) => `claude-checks/${f}`) },
+      rulings: { switch: sw, own_words: null }, ok: true,
+    }));
+    return L;
+  }
+  const clean = () => { delete process.env.STAGE5_SWITCH_FILE; delete process.env.EV_AUTO_EDITOR_ID; };
+
+  it('--apply --auto with a good log takes the auto path and records auto: summary-write <sha>', async () => {
+    try {
+      const { profile, dir } = setup();
+      const L = autoLog(dir); process.env.EV_AUTO_EDITOR_ID = AE;
+      const db = fakeDb();
+      const r = await run({ profile, batch: 'b1', q: db.q, apply: true, auto: L, editorId: AE });
+      expect(r.written).toEqual(['p1', 'p2', 'p3']);
+      const log = readFileSync(join(dir, 'write-log.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+      expect(log[0].yes).toBe(`auto: summary-write ${sha(L)}`);
+    } finally { clean(); }
+  });
+
+  it('--auto with the wrong editor id refuses before any query', async () => {
+    try {
+      const { profile, dir } = setup();
+      const L = autoLog(dir); process.env.EV_AUTO_EDITOR_ID = AE;
+      const db = fakeDb();
+      await expect(run({ profile, batch: 'b1', q: db.q, apply: true, auto: L, editorId: '11111111-2222-3333-4444-555555555555' }))
+        .rejects.toThrow(/EV_AUTO_EDITOR_ID/);
+      expect(db.log).toHaveLength(0);
+      expect(readFileSync(join(dir, 'PREVIEW.md'), 'utf8')).toBe('x\n');   // the log's placeholder, not rewritten
+    } finally { clean(); }
+  });
+
+  it('--auto refuses a stale log, the switch off, --yes beside it, and no --apply, before any query', async () => {
+    try {
+      const { profile, dir } = setup();
+      const L = autoLog(dir); process.env.EV_AUTO_EDITOR_ID = AE;
+      const db = fakeDb();
+      await expect(run({ profile, batch: 'b1', q: db.q, apply: true, auto: L, editorId: AE, yes: 'go' })).rejects.toThrow(/not both/);
+      await expect(run({ profile, batch: 'b1', q: db.q, checkDb: true, auto: L, editorId: AE })).rejects.toThrow(/--apply/);
+      writeFileSync(join(dir, 'checks.jsonl'), readFileSync(join(dir, 'checks.jsonl'), 'utf8') + '\n');
+      await expect(run({ profile, batch: 'b1', q: db.q, apply: true, auto: L, editorId: AE })).rejects.toThrow(/checks\.jsonl changed since the check/);
+      const L2 = autoLog(dir);
+      writeFileSync(process.env.STAGE5_SWITCH_FILE!, '---\nstatus: replaced\n---\n');
+      await expect(run({ profile, batch: 'b1', q: db.q, apply: true, auto: L2, editorId: AE })).rejects.toThrow(/switch is off/);
+      expect(db.log).toHaveLength(0);
+    } finally { clean(); }
+  });
+
+  it('--auto refuses a non-draft season and writes nothing', async () => {
+    try {
+      const { profile, dir } = setup();
+      const L = autoLog(dir); process.env.EV_AUTO_EDITOR_ID = AE;
+      const db = fakeDb({ status: 'open' });
+      await expect(run({ profile, batch: 'b1', q: db.q, apply: true, auto: L, editorId: AE })).rejects.toThrow(/draft/);
+      expect(db.updates()).toHaveLength(0);
+    } finally { clean(); }
   });
 });
