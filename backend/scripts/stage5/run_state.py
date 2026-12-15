@@ -87,8 +87,10 @@ def sent_back(path):
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAMES = {1: 'record', 2: 'plan', 3: 'search', 4: 'recode', 5: 'code', 6: 'adopt', 7: 'check'}
 SEARCH_ALL = {1: 'search', 2: 'code', 3: 'check'}
-# A topic that waits on a ladder question (spec 2026-12-12 §8) still searches; these steps code or write, so they stop.
-CODING = ('recode', 'code', 'adopt', 'check')
+# A topic that waits on a ladder question (spec 2026-12-12 §8) does not code; these steps code or write, so they stop.
+# `record` is one of them: it runs an Opus coding wave and adopts the record codes, which a rung change can make wrong
+# (Chris 2026-12-15, after the final review). Plan and search still run on record codes that already exist.
+CODING = ('record', 'recode', 'code', 'adopt', 'check')
 
 
 class Stop(Exception):
