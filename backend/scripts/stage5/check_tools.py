@@ -1415,6 +1415,32 @@ def bill_table_settle_by_readers_records_quotes_and_history(t):
 
 
 @check
+def bill_table_settle_chris_overturns_a_row_answered_at_stop_1(t):
+    """Step lesson 2026-12-13 (gun-policy 5-1): a row answered at stop 1 on the question sheets has no flag and an empty
+    `answered`, so settle refused Chris's ruled rung change ("nothing to overturn") and six rows were changed by hand on
+    2026-12-12. Chris may now overturn such a row; the old rung, words, why and the empty question/answer go to history.
+    Nobody else may: the runner and the readers are still refused, and a refused settle writes nothing."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=())
+    D = f'{t}/readers'; reader_answer(D, 'XX-HB-3-2025', 1, 'rung 4', 'Fees are set by rule'); reader_answer(D, 'XX-HB-3-2025', 2, 'rung 4', 'set by rule')
+    st = lambda *a, ok=False: run('bill_table.py', 'settle', T, *a, '--store', S, ok=ok)
+    row0 = json.load(open(T))['bills']['XX-HB-3-2025']
+    assert not row0['flag'] and not row0.get('answered') and row0['rung'] == 3, ('fixture: a stop-1 row has no flag and no answer', row0)
+    before = open(T).read()
+    for who in (['--by', 'runner'], ['--by', 'readers', '--quotes', f'{D}/XX-HB-3-2025'], []):
+        r = st('XX-HB-3-2025', '--answer', 'rung 4', '--rung', '4', '--deciding-words', 'Fees are set by rule', *who)
+        assert r.returncode == 2 and 'has no flag to settle' in r.stdout and open(T).read() == before, (who, r.returncode, r.stdout)
+    r = st('XX-HB-3-2025', '--answer', 'Chris Andrews, 2026-12-12: "Lets go with your recs"', '--by', 'Chris Andrews',
+           '--rung', '4', '--deciding-words', 'Fees are set by rule', '--why', 'A fee by rule is rung 4.', ok=True)
+    row = json.load(open(T))['bills']['XX-HB-3-2025']
+    assert (row['flag'], row['rung'], row['deciding_words'], row['why'], row['settled_by'], row['answered']) == (
+        '', 4, 'Fees are set by rule', 'A fee by rule is rung 4.', 'Chris Andrews', 'Chris Andrews, 2026-12-12: "Lets go with your recs"'), row
+    h = row.get('history') or []
+    assert len(h) == 1 and (h[0]['rung'], h[0]['deciding_words'], h[0]['why']) == (3, row0['deciding_words'], RD_WHY) \
+        and not h[0]['answered'] and not h[0]['question'] and h[0]['replaced'], h
+    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
+
+
+@check
 def bill_table_settle_rung_refuses_words_not_in_the_text(t):
     """`settle --rung` runs `check` on the rewritten row: deciding words not in the operative text, a rung out of range,
     --rung over more than one bill or --deciding-words without --rung write nothing (exit 2)."""
@@ -1688,6 +1714,24 @@ def bill_readers_prompts_redact_the_bill_in_rulings_lines(t):
     assert '- [a bill] reads as rung 3: TWO-KEEP.' in two and 'XX-HB-2-2025 reads' not in two
     assert '[g.fees]' in one
     head = one.index('## The bill'); assert 'XX-HB-1-2025' not in one[:head] and not re.search(r'H\.?B?\.?[ -]?1(?!\d)', one[:head]), 'the id stays only in the bill section'
+
+
+@check
+def bill_readers_redact_leaves_other_bills_full_ids_whole(t):
+    """Step lesson 2026-12-13 (gun-policy 5-2): the short form of the bill being read also matched inside another bill's
+    full id (reading ND-HB-1365-2025 turned IN-HB-1365-2023 into "IN-[a bill]-2023"). A full id of another bill, in
+    another state or another session, in either case, now stays whole; every form of the bill's own id is still
+    redacted, the row key in any case included."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    lines = ['- YY-HB-1-2023 reads as rung 2: OTHER-STATE-KEEP.', '- See yy-hb-1-2023 too: LOWER-KEEP.',
+             '- XX-HB-1-2023 was last session: SESSION-KEEP.', '- Compare ZZ-HB-1-2024, ZZ-SB-1-2024: LIST-KEEP.',
+             '- xx-hb-1-2025 in lower case: OWN-LOWER.', '- HB 1 again: OWN-SPACE.', '- S.B. 1 is a Senate bill: SENATE-KEEP.']
+    open(f'{S5}/coder-rulings.md', 'a').write('\n## Xland notes again {state:xx}\n\n' + '\n'.join(lines) + '\n')
+    D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    one = open(f'{D}/XX-HB-1-2025/reader-1.md').read()
+    for l in lines[:4] + lines[-1:]: assert l in one, ('another bill\'s id stays whole', l)
+    for l in ('- [a bill] in lower case: OWN-LOWER.', '- [a bill] again: OWN-SPACE.'): assert l in one, ('the bill\'s own id is redacted', l)
+    assert '-[a bill]-' not in one, 'no full id is left half redacted'
 
 @check
 def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):

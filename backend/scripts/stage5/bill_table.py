@@ -54,8 +54,9 @@ settle     closes a flag: moves `flag` to `question`, writes --answer to `answer
            (every settle also writes `settled_at`, iso UTC, on the row.)
            --by       who settled it, written to `settled_by` (default `runner`, as before). `readers` needs --quotes:
                       the folder of both bill readers' answer files (bill_readers.py), written to `quotes` as an
-                      absolute path. Chris Andrews or Chris Cantrell may also settle a bill that is no longer flagged
-                      (he overturns a reader-settled bill at the season approval); nobody else may.
+                      absolute path. Chris Andrews or Chris Cantrell may also settle a bill that is not flagged:
+                      he overturns a reader-settled bill at the season approval, or a row answered at stop 1 on the
+                      question sheets (no flag, empty `answered`; lesson 2026-12-13). Nobody else may.
            --rung     rewrites the row's `rung` (1..--rungs, or `none` for no rung), `deciding_words` (--deciding-words,
                       needed with it) and `why` (--why, else the answer). One bill only. Then `check` runs on the
                       rewritten row: deciding words not in the operative text, a rung out of range or a null rung with
@@ -235,9 +236,9 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     if every: bills = [b for b, r in rows.items() if (r.get('flag') or '').strip()]
     flagged = lambda b: bool((rows[b].get('flag') or '').strip())
     bad = [f'{b}: not in the table' for b in bills if b not in rows]
-    for b in (b for b in bills if b in rows and not flagged(b)):
-        if by not in CHRIS: bad.append(f'{b}: has no flag to settle')
-        elif not (rows[b].get('answered') or '').strip(): bad.append(f'{b}: has no flag and was never settled: nothing to overturn')
+    # An unflagged row is settled again only by Chris. That includes a row with an empty `answered`: one answered at
+    # stop 1 on the question sheets (step lesson 2026-12-13, gun-policy 5-1: six ruled changes were refused here).
+    bad += [f'{b}: has no flag to settle' for b in bills if b in rows and not flagged(b) and by not in CHRIS]
     if by not in BY: bad.append(f'--by {by!r}: one of {", ".join(BY)}')
     if by == 'readers' and not quotes: bad.append('--by readers needs --quotes: the folder of both readers\' answer files')
     if quotes and not os.path.exists(quotes): bad.append(f'--quotes {quotes}: no such file or folder')
