@@ -147,8 +147,9 @@ const IsoDay = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 
 /**
  * One proven wording of a cited law. `as_of` is the earliest bill_date it was proven for; `covers_until`
- * closes an edition bracket (absent for history/act). `proof.from` is edition N's cut-off (edition) or the
- * act's date (act); absent for history. Text is capped per kind: 12,000 characters for a section
+ * closes an edition bracket (equal to `as_of` for a no-session proof), or is the date a history page shows the
+ * section as of (absent for act; `covers()` in scripts/stage5/_cited_proof.py reads it). `proof.from` is
+ * edition N's cut-off (edition) or the act's date (act); absent for history. Text is capped per kind: 12,000 characters for a section
  * (edition/history), 60,000 for a whole act; the +100 leaves room for a truncation note.
  */
 export const LawVersionSchema = z

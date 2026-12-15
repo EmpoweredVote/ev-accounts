@@ -309,6 +309,16 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
   judge it by content (Review Focus 1 of the plan).
 - Fix: the no-session rule (step 3), Chris 2026-12-15. The two 2025 bills may still fail it if the January
   2025 special session falls in their window; that is the correct answer under option B.
+- **The no-session rule as built refuses Florida in the weeks after every cut-off** (`_cited_proof.sessions_active`
+  over the gun-policy LegiScan datasets, 2026-12-15). Florida's post-session paperwork is dated after the June 30
+  cut-off: window 2019-06-30..2019-08-16, session 1602 (2019 Regular) has 29 actions inside, 2019-07-01 to
+  2019-07-08 (28 `Chapter No. 2019-…`, 1 `Approved by Governor`); window 2024-06-30..2025-01-14, session 2059 (2024
+  Regular) has 47 (28 `Chapter No.`, 18 veto messages, 1 line-item veto message, 2024-07-01 to 2024-07-10) and
+  session 2135 (2025 Regular) 287 pre-filing actions (167 `Filed`). So the rule, which counts any action, cannot
+  prove FL-H-6025-2025 or any Florida bill dated after early July. This is the spec's conservative reading ("any
+  action ... pre-filing counts too"), kept as built. Ideas not tried (each needs Chris's ruling): ignore
+  chapter-number, approval and veto actions of a session whose laws edition N already includes; or move the
+  edition's cut-off to the date of its last chapter law.
 
 ### Utah: older versions are not plain pages
 - `le.utah.gov/xcode/...` loads its sections and their dated versions through scripts; plain fetches return the

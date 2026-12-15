@@ -4,6 +4,8 @@ sections; later steps look up and prove their wording from before the bill.
 
 usage: python3 -I scripts/stage5/cited_law.py needs --table <bill-table-xx.json> (--flagged | --all | --bills <ids> | --truth <tsv>)
                                                     [--store <dir>] [--ds <dir>] [--dates <tsv>] [--state xx] --out <needs.tsv> [--audit]
+       python3 -I scripts/stage5/cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>]
+                                                    [--topic <key>]
 
 needs      For each chosen bill of the table (--flagged: rows with a flag; --all; --bills: ids, comma-separated, the
            flag may repeat; --truth: the `bill` column of a tab-separated file, bills of other tables left out), reads
@@ -49,11 +51,27 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
            scope is state:<xx> (federal for us), xx from --state or the table's name. --audit prints every section
            scanned on stdout as `HIT|MISS <bill> <first 120 characters>`. A chosen bill with no instrument file is
            printed `NO INSTRUMENT <bill>`. Exit 0; 2 on a usage error.
+
+prove      For each need of --needs (one per bill and citation_key; a repeated pair is proven once), in order:
+             1. the store (--store, default this checkout's source store): a version of law/<scope-dir>/<key>.json that
+                covers() the bill's date is REUSED and the bill joins cited_by.
+             2. else the located record, <located>/<key, ':' to '-'>@<bill_date>.json, else <located>/<key>.json (the
+                flat shape of _cited_proof.py; `{citation_key, none}` when a collector found nothing). The script
+                fetches the page(s) itself into <research>/cited-law/raw/<scope-dir>/ and proves the wording is from
+                before bill_date (edition: bracket or the no-session rule over the LegiScan datasets at --ds; history;
+                act). A proof writes or merges law/<scope-dir>/<key>.json.
+             3. a ProofError, no located record, a `none` record or an empty bill_date appends one dead end to
+                <store>/dead-ends.jsonl ({at, scope, topic_key (--topic), query_or_url "cited-law <key> for <bill>
+                (<bill_date>): <reason>", result nothing, by "cited_law.py prove"}), unless one younger than 183 days
+                for that key, bill and date is on file.
+           Prints one line per need: `PROVEN <bill> <key> <kind>: <detail>`, `REUSED <bill> <key>`, or `DEAD END <bill>
+           <key>: <reason>` (plus ` (already on file)`). Exit 0; 2 on a broken input (a needs file without the header).
 """
 import csv, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts
 import bill_table
+import _cited_proof
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = ('cited_law.py needs --table <bill-table-xx.json> (--flagged | --all | --bills <ids> | --truth <tsv>) [--store <dir>] '
@@ -368,7 +386,58 @@ def needs_cmd():
           f'{len({r["citation_key"] for r in rows})} citation keys, {n_un} unparsed, {n_nodate} without a date -> {out}', file=sys.stderr)
 
 
+PROVE_USAGE = 'cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>] [--topic <key>]'
+
+
+def located_record(located, key, bill_date):
+    """The located record for key: <key>@<bill_date>.json first (a record for that bill's date), then <key>.json; None
+    when neither exists. A file that is not a JSON object for this key raises ProofError."""
+    base = key.replace(':', '-')
+    for name in ([f'{base}@{bill_date}.json'] if bill_date else []) + [f'{base}.json']:
+        p = os.path.join(located, name)
+        if not os.path.exists(p): continue
+        try: rec = json.load(open(p))
+        except (OSError, ValueError) as e: raise _cited_proof.ProofError(f'the located record {name} is unreadable: {e}')
+        if not isinstance(rec, dict) or rec.get('citation_key') != key:
+            raise _cited_proof.ProofError(f'the located record {name} is not for {key}')
+        return rec
+    return None
+
+
+def prove_cmd():
+    needs_f = opt('--needs', required=True, usage=PROVE_USAGE); located = opt('--located', required=True, usage=PROVE_USAGE)
+    research = opt('--research', required=True, usage=PROVE_USAGE)
+    store, ds, topic = opt('--store', bill_table.STORE), opt('--ds'), opt('--topic')
+    try:
+        rows = list(csv.DictReader(open(needs_f), delimiter='\t'))
+        head = open(needs_f).readline().rstrip('\n').split('\t')
+    except OSError as e: print(f'cited_law prove: cannot read {needs_f}: {e}', file=sys.stderr); sys.exit(2)
+    if head != COLS: print(f'cited_law prove: {needs_f} is not a needs file (header {head}, want {COLS})', file=sys.stderr); sys.exit(2)
+    seen, n = set(), {'PROVEN': 0, 'REUSED': 0, 'DEAD END': 0}
+    for r in rows:
+        bill, scope, key, d = r['bill'].strip(), r['scope'].strip(), r['citation_key'].strip(), (r['bill_date'] or '').strip()
+        if (bill, key) in seen: continue
+        seen.add((bill, key))
+        law = _cited_proof.load_law(store, scope, key)
+        if d and law and any(_cited_proof.covers(v, d) for v in law['versions']):
+            _cited_proof.add_cited_by(store, scope, key, bill); print(f'REUSED {bill} {key}'); n['REUSED'] += 1; continue
+        try:
+            if not d: raise _cited_proof.ProofError('no bill_date (from a structured field only): cannot be proven')
+            loc = located_record(located, key, d)
+            if loc is None: raise _cited_proof.ProofError('no located record after the collector\'s tries')
+            if 'none' in loc: raise _cited_proof.ProofError(f'the collector found nothing: {one_line(str(loc["none"]))}')
+            v = _cited_proof.prove(loc, d, os.path.join(research, 'cited-law', 'raw', scope.replace(':', '-')), ds)
+        except _cited_proof.ProofError as e:
+            reason = one_line(str(e))
+            got = _cited_proof.append_dead_end(store, scope, key, bill, d, reason, topic)
+            print(f'DEAD END {bill} {key}: {reason}' + (' (already on file)' if got == 'already on file' else '')); n['DEAD END'] += 1; continue
+        _cited_proof.upsert_law(store, scope, key, r['citation'].strip(), v, bill)
+        print(f"PROVEN {bill} {key} {v['proof']['kind']}: {v['proof']['detail']}"); n['PROVEN'] += 1
+    print(f"cited_law prove: {len(seen)} needs, {n['PROVEN']} proven, {n['REUSED']} reused, {n['DEAD END']} dead ends -> {store}", file=sys.stderr)
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     if cmd == 'needs': needs_cmd()
-    else: print(f'usage: {USAGE}', file=sys.stderr); sys.exit(2)
+    elif cmd == 'prove': prove_cmd()
+    else: print(f'usage: {USAGE}\n       {PROVE_USAGE}', file=sys.stderr); sys.exit(2)
