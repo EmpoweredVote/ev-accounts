@@ -46,15 +46,37 @@
 --
 -- 🔑 WHY A SEASON 2 INSERT AND NOT A DELETE. Season 1 is CLOSED; a Season 1-serving row is
 --    repaired only by inserting a Season 2 row, which wins the serving query's
---    `ORDER BY (season_id = <S2>) DESC`. This is the established shape for this exact topic —
+--    serving read. ⚠ NOT `ORDER BY (season_id = <S2>) DESC`, as an earlier draft of this header
+--    said: compassService.ts joins inform.seasons under SEASON_IS_PUBLISHED and takes
+--    `ORDER BY s.number DESC LIMIT 1` — the newest NON-DRAFT season, not an equality test
+--    against a hard-coded Season 2. Same outcome today only because Season 3 is `draft`; note
+--    Season 3 pins this topic to a DIFFERENT revision (cfc3824f-522e-4671-bd2d-dd628e6578e1),
+--    so the no-chair-can-shift argument below is scoped to Seasons 1-2.
+--    This is the established shape for this exact topic —
 --    71 of the 119 Season 2 `public-safety-approach` rows are already blanks. The ladder did NOT
 --    move between seasons here: both seasons carry topic_revision_id
 --    b9c1c07f-f80e-493a-9bb0-015e46c9bc71, so no chair can shift as a side effect.
 --
 -- The two cited sources are carried onto the blank so the record shows what was withdrawn.
 --
--- No migration runner exists; this file records SQL applied by hand via
--- mcp__supabase-local__execute_sql as `postgres`.
+-- 🔴 ALREADY APPLIED, BY HAND. The `db migration` workflow (.github/workflows/db-migration.yml,
+--    in place since 2026-12-10) is what normally slots, rehearses and applies a migration. It was
+--    NOT used here: this file was run against production on 2026-12-14 as `postgres` over
+--    mcp__supabase-local__execute_sql, and the write is live and verified.
+--
+-- ⚠ IT IS NOT IDEMPOTENT AND MUST NOT BE RE-APPLIED. P4 asserts no Season 2 answer exists, so a
+--   second apply aborts with "a Season 2 answer already exists". That abort is the guard working
+--   as designed, not a defect in this file.
+--
+-- Rollback (Season 1 is NOT touched):
+--   DELETE FROM inform.politician_context
+--    WHERE politician_id = '1408cd55-dccb-40fa-9296-049af125ec6f'
+--      AND topic_id      = 'e9ebefcd-c496-45e8-b816-a79f8442ba85'
+--      AND season_id     = '86d893a1-c1a2-4bbf-b4e5-69ec43221194';
+--   DELETE FROM inform.politician_answers
+--    WHERE politician_id = '1408cd55-dccb-40fa-9296-049af125ec6f'
+--      AND topic_id      = 'e9ebefcd-c496-45e8-b816-a79f8442ba85'
+--      AND season_id     = '86d893a1-c1a2-4bbf-b4e5-69ec43221194';
 
 BEGIN;
 
