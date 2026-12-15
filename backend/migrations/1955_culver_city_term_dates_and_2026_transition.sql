@@ -12,8 +12,16 @@
 --
 -- 🔑 THE HANDOVER NEEDS NO DAY-OF ACTION. Both serving views split on CURRENT_DATE, read from
 --    production 2026-12-14:
---      current_office_holders : term_start <= CURRENT_DATE AND term_end >= CURRENT_DATE
+--      current_office_holders : (term_start IS NULL OR term_start <= CURRENT_DATE)
+--                           AND (term_end   IS NULL OR term_end   >= CURRENT_DATE)
 --      office_next_term       : term_start >  CURRENT_DATE AND politician_id IS NOT NULL
+--
+--    ⚠ THE VIEW IS NULL-TOLERANT ON BOTH ENDS, and an earlier draft of this header wrote it
+--      as a bare `term_start <= CURRENT_DATE AND term_end >= CURRENT_DATE`. That paraphrase
+--      is wrong in the one way that matters here: this file writes the two new terms with
+--      `term_end NULL` ON PURPOSE, and under the bare form a NULL end would COMPARE NULL and
+--      drop the row, so Puza and Stehlin would not serve at all. Definitions re-read from
+--      pg_get_viewdef on production 2026-12-15 (UTC), immediately before the apply.
 --    So a term written with a future `term_start` shows as the INCOMING member until its date,
 --    then becomes the holder at midnight. Nothing fires; the calendar advances. This is the same
 --    shape as LA CC_0605/CC_0456. It means a transition can and should be written as soon as the
@@ -52,8 +60,70 @@
 --   tells a re-election apart from an arrival BY THE PERSON, so this will not render a
 --   "takes office" note for him.
 --
--- No migration runner exists; this file records SQL applied by hand via
--- mcp__supabase-local__execute_sql as `postgres`.
+-- 🔴 ALREADY APPLIED, BY HAND. The `db migration` workflow (.github/workflows/db-migration.yml)
+--    is what normally slots, rehearses and applies a migration. It was NOT used here, and could
+--    not have been: it is disabled, and GitHub blocks its `pull_request_target` trigger on public
+--    repositories by default. This file was run against production on 2026-12-15T03:0x UTC
+--    (2026-12-14, ~19:05 PST — after the 7pm reorganization) as `postgres` over
+--    mcp__supabase-local__execute_sql. The write is live and verified: 7 term rows across the
+--    5 seats, 5 serving, O'Brien out, Stehlin in, confirmed through current_office_holders AND
+--    through the served payload of POST /essentials/browse/by-government-list for geo_id 0617568.
+--
+-- ⚠ IT IS NOT IDEMPOTENT AND MUST NOT BE RE-APPLIED. P1 asserts all five term rows are still
+--   unbounded, so a second apply aborts with "expected 5 unbounded term rows to date, found 0".
+--   That abort is the guard working as designed, not a defect in this file.
+--
+-- ⚠ NOTE ON THE DATE. The file was written to be future-dated and land on its own date, but it
+--   was held and applied AFTER 2026-12-14 had already begun on the server (the database runs
+--   UTC; 7pm PST is 03:00 the next day). So the handover did not wait for a calendar tick — it
+--   went live the moment this committed. The seat math is identical either way; only the timing
+--   differs from the design described above.
+--
+-- Rollback (restores the pre-image exactly):
+--   BEGIN;
+--   DELETE FROM essentials.office_terms
+--    WHERE term_start = DATE '2026-12-14'
+--      AND office_id IN ('9a803b4b-e5ef-4491-9472-46276e137a2b',
+--                        '16de8901-993a-4b2b-bbfa-8eaaf7b6ab0e');
+--   UPDATE essentials.office_terms
+--      SET term_start = NULL, term_end = NULL, how_started = NULL, how_ended = NULL,
+--          start_precision = NULL, source = NULL
+--    WHERE office_id IN ('9a803b4b-e5ef-4491-9472-46276e137a2b',
+--                        'b70b6ff5-097e-45fa-88c0-ed92c06e95e1',
+--                        '729f178e-92c8-4fea-a069-4223df8f677e',
+--                        '16de8901-993a-4b2b-bbfa-8eaaf7b6ab0e',
+--                        'c4c7cc9e-5a01-48a6-a713-b3dd800a35cf');
+--   COMMIT;
+--
+-- ── INCUMBENCY ──────────────────────────────────────────────────────────────────
+--
+-- @incumbency-decision: no-effect — the six politicians this file touches hold TWO race rows in
+--   essentials.race_candidates in total, both for the 2026-11-03 Culver City City Council race,
+--   and neither one moves.
+--
+-- ⚠ THIS IS THE WEAKER OF THE TWO DISPOSITIONS AND THE CLAIM IS NOT FREE — so here is what was
+--   measured, read-only against production on 2026-12-15 (UTC), so a reviewer can re-run it.
+--   `_templates/office_terms_incumbency_guard.sql` sanctions `no-effect` in two shapes, and this
+--   write is STRICTLY NEITHER: the five rows went from UNBOUNDED to bounded, so they cover
+--   FEWER election days than before — the single most common way CC_0394 went red. The claim
+--   rests instead on the scope being empty of anything that could move:
+--
+--     race rows for all 6 people, ALL TIME (no 1-year window) ....... 2
+--       Freddy Puza      2026-11-03  stored=true   expected=true   → agrees
+--       J. W. Stehlin    2026-11-03  stored=false  expected=false  → agrees
+--     rows that agreed before this write and contradict it after ... 0
+--
+--   🔑 AND THE NON-OBVIOUS HALF. McMorrin and Vera were RE-ELECTED in 2024, and this file
+--     writes their term as starting 2024-12-09 — textbook "latest term's start written as the
+--     start of the whole tenure", which is precisely what the template warns produces a false
+--     non-incumbent. It cannot bite HERE only because essentials holds NO 2024 and NO 2022
+--     Culver City race row at all; the 2026 general is the only one in the database. ▶ IF A
+--     2024 OR 2022 CULVER CITY RACE IS EVER BACKFILLED, McMorrin's and Vera's is_incumbent
+--     ANSWERS MUST BE SET FROM THEIR REAL FIRST TERMS (both 2020-12-14), NOT FROM THESE ROWS.
+--     Their first terms are deliberately not inserted here — see the ⚖ note above.
+--
+--   Verify with the predicate from computeIncumbencyDrift in
+--   backend/scripts/reconcile-incumbency.mjs, scoped to the six politician ids declared below.
 
 BEGIN;
 
