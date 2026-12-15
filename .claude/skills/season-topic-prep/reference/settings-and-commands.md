@@ -1,7 +1,7 @@
 # season-topic-prep — Settings, research folder, commands
 
 > Reference file for `/season-topic-prep` (the card is `../SKILL.md`). Read it at the first stage of each session.
-> Moved here word for word from the old single-file SKILL.md (2026-12-03); rules unchanged. Links are relative to the skill folder, so they start with `../`.
+> Links are relative to the skill folder, so they start with `../`.
 
 ## Settings
 
@@ -16,9 +16,10 @@
   🔴 **Before creating any folder, look for an existing trail.** Search the research root for `s3-pilot-*`,
   `s3-census-*` and `s3-prep-*` folders whose name contains the topic key or its short name (for example
   `s3-pilot-homelessness-stage0a` … `-stage3`, `s3-pilot-school-police-stage4`, `s3-pilot-equity-programs/stage1/`,
-  `s3-census-education-school-police-supplement2`). If any exist, show them to the runner with the stage outputs
-  you found in each (mapped to this skill's file names), and 🛑 ask which trail to continue. Continue there, in its
-  own folder names. **Never start a second trail for a topic.** Create `s3-prep-<topic_key>/` only when none exists.
+  `s3-census-education-school-police-supplement2`). Exactly one matches the topic key: continue it, in its own
+  folder names, and name it in `s3-prep-<topic_key>/TRAIL.md`. Several match: file a `fault` item that blocks the
+  topic (`waiting.py add --kind fault --blocks topic`), listing each with its stage outputs. **Never start a second
+  trail for a topic.** Create `s3-prep-<topic_key>/` only when none exists.
 - **Source store:** `backend/data/source-store/` in the repo, committed with each stage's PR. See
   [SOURCE-STORE.md](../SOURCE-STORE.md).
 - **Repo changes** (store files, migrations, annexes, codebook lines, RULINGS.md lines) go through your own

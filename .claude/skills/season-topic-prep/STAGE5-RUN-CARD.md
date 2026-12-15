@@ -17,9 +17,8 @@ guard). Legs: `leg.py A|B --profile $P --state xx --state-name <Name>`. 🔴 A d
 python3 -I scripts/stage5/run_state.py --profile $P --state xx --status
 ```
 
-Prints people in scope, record codes, second-pass codes, search-plan counts, open flags, early-check file.
-Instead of inline Python: `--person <id or name>` (one person's codes, search file, batch rows, verdict),
-`--wave <dir>` (one line per agent, failures first), `--line` (the state's tracker row). Each at most 40 lines.
+Instead of inline Python: `--person <id or name>`, `--wave <dir>`, `--line` (the tracker row); each prints at most
+40 lines.
 
 ## Which bills matter (never page bill texts)
 
@@ -27,10 +26,9 @@ Instead of inline Python: `--person <id or name>` (one person's codes, search fi
 python3 -I scripts/stage5/bill_table.py brief <stage5>/bill-table-xx.json --out <stage5>/xx/bill-brief.md
 ```
 
-One line per bill: rung, flag, title, length of the operative text, saved text versions (`pdf only` = no text to read),
-amendment headers the texts print, and whether the bill's roll calls name members (`NO ROSTER` = a vote that cannot be
-cited at the write). Steps A8 and B1 write it for you. Open one bill's text only for a bill whose line shows a flag, a
-`NO ROSTER` vote, a rung that disagrees with its title, or an amendment header with no text version saved.
+One line per bill (its fields: the tool's docstring); steps A8 and B1 write it for you. Open one bill's text only for
+a bill whose line shows a flag, a `NO ROSTER` vote, a rung that disagrees with its title, or an amendment header with
+no text version saved.
 
 ## Session A — set-up: `run_setup.py --profile $P --state xx [--from N] [--until N]`
 
@@ -40,13 +38,13 @@ cited at the write). Steps A8 and B1 write it for you. Open one bill's text only
 | 10 | 3 link | a member has no vote line | Add the line by id; never by name only. Resume `--from 3`. |
 | 10 | 5 texts | no `fetch_texts_xx.py` | Write the state's text fetch (which version to read is a fact of the legislature). |
 | 10 | 6 fill | no fill brief, or a quote the text lacks | Write `FILL-BRIEF-xx.md`; fix the quote. A passing control is a blind check: tell the runner. |
-| 4 | 8 table | flags to settle | Read the bill brief. `bill_table.py settle <id>… --answer "<ruling>"` for what the rulings settle; the rest go to the runner on the stop 1 sheet. Both-sides people are one-person cases, not questions. |
+| 4 | 8 table | flags to settle | `bill_table.py settle <id>… --answer "<ruling>"` for what the rulings settle; then the two readers (`bill_readers.py`, card A's A5) when the profile says `bill_readers_calibrated`, else the stop 1 sheet. Both-sides people are one-person cases. |
 
 Mechanical, never a step of yours: roster, scan, store copy, merge, table join, check and its control, questions.
 
 **Federal:** `run_setup.py --profile $P --unit federal` — 1 roster (the federal roster minus everyone with a Season 3
-outcome; exit 4: the runner rules on executive officials and "Candidate for U.S. Senate" seats, take anyone out of
-`batches/us-roster.tsv` and `us-ids.txt`, then `--from 2`), 2 split, 3 bills, 4 table (exit 4: settle flags, as step 8).
+outcome; exit 4: executive officials and "Candidate for U.S. Senate" seats are kinds of record: look them up, else
+propose and hold those people, out of `batches/us-roster.tsv` and `us-ids.txt`, then `--from 2`), 2 split, 3 bills, 4 table (exit 4: settle flags, as step 8).
 Then Session B with `--unit federal` in place of `--state xx`.
 
 ## Session B — run: `run_state.py --profile $P --state xx [--from N] [--until <step>]`
@@ -56,11 +54,12 @@ A topic with no control groups (no skip rule) runs 1 search, 2 code, 3 check ins
 
 | Exit | Where | Stop | What you do |
 |---|---|---|---|
-| 4 | 1 record | the standing check failed (a blind Opus code differs from the script's) | Show the runner both codes. Until they rule, code every script person with Opus. |
+| 4 | 1 record | the standing check failed (a blind Opus code differs from the script's) | Code every script person with Opus; a `fault` item shows both codes. No stop. |
 | 10 | any split | codes sent back | `run_state.py … --round sb1` (a new name each round); never code by hand. Then `--from <next>`. |
 | 10 | 3 / 4 search | the import refused search files | Fix the file or brief the person again; import; `--from 4`. |
-| 4 | 6 adopt | a control person changed | Search and code the people in `reopened.tsv`; run adopt again; report. |
-| 4 | 7 check | the early check is over its bar | Show the runner the split and themes; ask one question; recommend one answer. |
+| 4 | 6 adopt | a control person changed | Search and code the people in `reopened.tsv`; run adopt again; a report line. No stop. |
+| 4 | 7 check | the early check is over its bar | A ladder proposal with the split, the themes and one recommendation. The topic's coding and writes wait; searching goes on. |
+| 4 | any coding step | topic waits on <id> | Searching is done; write the hand-over and end the leg (`DONE B`). |
 | 0 | end | nothing waiting | Bills the searchers named with no stored bill, then the write (`run_recipe.py <batch>`). |
 
 Coding a chair, ruling on a flag and writing a summary are the only judgment steps. Chair coding runs on Opus
@@ -98,8 +97,8 @@ python3 -I scripts/stage5/one_person.py recode --stage5 <stage5> --cause <key> -
 python3 -I scripts/stage5/run_recipe.py <batch> [--from N] [--to 12]
 ```
 
-Stops at an agent or hand step (exit 10, with the `--from` to resume). Ends by printing the write, verifier,
-read-back and approval commands whole.
+Stops at an agent or hand step (exit 10, with the `--from` to resume). Then the desk runs `desk.py write --profile $P
+--state xx --auto` (check, write, verify, read back, approve); exit 4 is a held batch on the list.
 
 ## Checks and commit
 

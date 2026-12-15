@@ -6,7 +6,7 @@ file. Only a trusted city feeds Stages 0–5 for a local topic. The design and i
 `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`. The rulings it rests on: [RULINGS.md](RULINGS.md)
 "Local rulings" (LR1–LR9). The tagging rules: `docs/codebook/local-inventory-tagging.md` (the tagging codebook).
 
-City folder: `<research root>/local-inventory/<city-slug>/`. It is local and never pushed. Every command takes
+City folder: `<research root>/local-inventory/<city-slug>/`, local, never pushed. Every command takes
 absolute paths ([reference/settings-and-commands.md](reference/settings-and-commands.md) "Running the CLIs"); a relative path exits 2 with "give an absolute path".
 
 **Store root.** Every saved text for a city lives under one folder, `<abs city>/store-staging` (the staging
@@ -345,7 +345,7 @@ agents resumed for fixes. From Charlotte on:
 - **When the hand-read checker is an agent,** give it the meeting's own-vote entries and the consent-agenda motion,
   and tell it that one minuted motion can cover several entries (a motion that closes a hearing and adopts the item;
   one motion deferring several items): one row per entry covered, each with the same quote.
-- **Report a gate only from `local:trust write`'s own output.** If a counted run fails, stop and ask before another.
+- **Report a gate only from `local:trust write`'s own output.** If a counted run fails, file a `fault` item before another.
 
 ### 5. Tag as leads
 

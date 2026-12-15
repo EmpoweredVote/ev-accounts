@@ -560,7 +560,7 @@ def desk_start_picks_the_state_and_the_step_and_close_gathers_the_report(t):
     q = '| Order | State | xx | Site | Gaps |\n|---|---|---|---|---|\n| 1 | Kansas | ks | a | b |\n| 🛑 | Maine | me | blocked | |\n| 2 | North Dakota | nd | a | b |\n| 3 | Colorado | co | a | b |\n'
     rows = dk.queue_rows(q); assert [r[2] for r in rows] == ['ks', 'me', 'nd', 'co'] and rows[1][3] and not rows[2][3], rows
     assert dk.pick_state(rows, st)[0][2] == 'nd', 'the first open row in the queue\'s order: not the done one, not the 🛑 one'
-    row, why = dk.pick_state(rows, {**st, 'KS': 'to approve'}); assert row is None and 'waits for approval' in why
+    row, why = dk.pick_state(rows, {**st, 'KS': 'to approve'}); assert row[2] == 'ks' and 'approve only' in why, (row, why)
     row, why = dk.pick_state(rows, {'KS': 'done', 'ME': 'not started'}); assert row is None and 'Maine' in why, why
     f = {'lease': '', 'legiscan': False, 'openstates': True, 'profile': True, 'proved': True, 'reader': True}
     assert dk.decide_step(f)[0] == 'desk'
@@ -640,6 +640,85 @@ def stage5_init_links_the_queue_where_next_md_reads_it(t):
     assert si.link_queue(S, 'tp', H, dry=False) == '', 'a second run says nothing'
     os.remove(link); open(link, 'w').write('hand-made\n')
     assert si.link_queue(S, 'tp', H, dry=False) == '' and open(link).read() == 'hand-made\n', 'never over a file already there'
+
+
+LINT_ACTS = 'rung 1 and rung 2 ban a thing; rung 3 limits it; rung 4 and rung 5 loosen or repeal a limit'
+LINT_KINDS = 'a study, a report or a grant'
+
+
+def lint_fixture(root, **over):
+    """A topic whose set-up is clean for `stage5_init.py lint`; `over` changes one input. Returns (profile path, env)."""
+    R = f'{root}/s3-prep-tp'; S = f'{R}/stage5'; os.makedirs(S); os.makedirs(f'{R}/stage4')
+    ladder = '   Question: "Q?"\n' + '\n'.join(f'   {n}. rung text {n}' for n in range(1, 6))
+    json.dump({'topic_key': 'tp', 'ladder_text': ladder, 'coder_summaries': over.get('summaries', True)}, open(f'{S}/coder-config.json', 'w'))
+    prof = {'topic_key': 'tp', 'research': R, 'stage5': S, 'sides': None,
+            'search': {'subjects': ['a subject'], 'words': over.get('words', ['w1', 'w2', 'w3', 'w4', 'w5']), 'subject_examples': ['a tag']},
+            'triage': {'rung_acts': over.get('acts', LINT_ACTS), 'no_rung_kinds': LINT_KINDS}}
+    if 'set_up_ok' in over: prof['set_up_ok'] = over['set_up_ok']
+    json.dump(prof, open(f'{S}/topic-profile.json', 'w'))
+    rows = over.get('queue', [('1', 'Alpha', 'aa'), ('2', 'Beta', 'bb')])
+    if rows is not None:
+        open(f'{S}/STATE-QUEUE.md', 'w').write('| Order | State | xx | Reader | People |\n|---|---|---|---|---|\n' + ''.join(f'| {o} | {n} | {x} | r | 30 sitting |\n' for o, n, x in rows))
+    yes = over.get('yes1', '- 2026-10-30 — **YES #1 COMPLETE (Chris Andrews):** the package, with the Stage 5 triage sentences.')
+    open(f'{R}/stage4/README.md', 'w').write(f'# Stage 4\n\n## Stage 5 triage\n\n- rung_acts: {over.get("pkg_acts", LINT_ACTS)}\n- no_rung_kinds: {LINT_KINDS}\n\n## Log\n\n{yes}\n')
+    return f'{S}/topic-profile.json', {'EV_RESEARCH_ROOT': root}
+
+
+@check
+def stage5_init_lint_writes_set_up_ok_only_when_clean(t):
+    """Spec 2026-12-12 §4 row 13: the set-up stop is a lint. `stage5_init.py lint --profile P` writes "set_up_ok" (citing
+    the Stage 4 yes #1 that approved the triage sentences) only when every rung number is in rung_acts, search.words has
+    4 to 8 entries, nothing is DRAFT, summaries are on, the queue holds states only (federal runs first, before it), and
+    both triage sentences are in the Stage 4 package with a dated yes #1. Each tamper changes one input and must fail on
+    that condition alone, writing nothing."""
+    os.makedirs(t)
+    P, env = lint_fixture(f'{t}/clean')
+    p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 0, (p.returncode, p.stdout, p.stderr[-400:])
+    want = 'auto: lint, triage approved with Stage 4 yes #1 2026-10-30'
+    assert json.load(open(P))['set_up_ok'] == want and want in p.stdout, (json.load(open(P)), p.stdout)
+    before = open(P).read(); p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 0 and open(P).read() == before, 'a second run changes nothing'
+    tampers = [
+        ('acts', {'acts': LINT_ACTS.replace('rung 3', 'the middle'), 'pkg_acts': LINT_ACTS.replace('rung 3', 'the middle')}, lambda: 'rung 3' not in json.load(open(P))['triage']['rung_acts'], 'rung 3'),
+        ('draft', {'acts': 'DRAFT: ' + LINT_ACTS, 'pkg_acts': 'DRAFT: ' + LINT_ACTS}, lambda: 'DRAFT' in json.load(open(P))['triage']['rung_acts'], 'DRAFT'),
+        ('three-words', {'words': ['w1', 'w2', 'w3']}, lambda: len(json.load(open(P))['search']['words']) == 3, 'search.words'),
+        ('nine-words', {'words': [f'w{i}' for i in range(9)]}, lambda: len(json.load(open(P))['search']['words']) == 9, 'search.words'),
+        ('summaries-off', {'summaries': False}, lambda: json.load(open(f'{os.path.dirname(P)}/coder-config.json'))['coder_summaries'] is False, 'summaries'),
+        ('federal-in-queue', {'queue': [('1', 'Alpha', 'aa'), ('2', 'Congress', 'us')]}, lambda: '| us |' in open(f'{os.path.dirname(P)}/STATE-QUEUE.md').read(), 'federal'),
+        ('no-queue', {'queue': None}, lambda: not os.path.exists(f'{os.path.dirname(P)}/STATE-QUEUE.md'), 'queue'),
+        ('no-yes1', {'yes1': '- 2026-10-30 — Step 2: package written offline.'}, lambda: 'YES #1' not in open(f'{os.path.dirname(os.path.dirname(P))}/stage4/README.md').read().upper(), 'yes #1'),
+        ('acts-not-in-package', {'pkg_acts': 'something else'}, lambda: LINT_ACTS not in open(f'{os.path.dirname(os.path.dirname(P))}/stage4/README.md').read(), 'package'),
+    ]
+    for name, over, present, word in tampers:
+        P, env = lint_fixture(f'{t}/{name}', **over)
+        assert present(), f'{name}: the tamper is not in place'
+        p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+        probs = [l for l in p.stdout.splitlines() if l.startswith('- ')]
+        assert p.returncode == 1 and 'set_up_ok' not in json.load(open(P)), (name, p.returncode, p.stdout, p.stderr[-300:])
+        assert len(probs) == 1 and word.lower() in probs[0].lower(), (name, 'fails on that condition alone', probs)
+    P, env = lint_fixture(f'{t}/by-hand', set_up_ok='Chris Andrews, 2026-12-03: "Yes, both"', words=['w1'])
+    before = open(P).read(); p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert open(P).read() == before and p.returncode == 0 and 'already' in p.stdout, 'a set_up_ok a person wrote is never replaced'
+    # A Source-path topic: --triage-ruling <id> cites an ACTIVE store ruling scoped to the topic that holds both sentences.
+    rr, rl = f'{t}/rrepo', f'{t}/rlocal'; os.makedirs(rr); os.makedirs(f'{rl}/proposals')
+    renv = {'STAGE5_RULINGS_REPO': rr, 'STAGE5_RULINGS_LOCAL': rl}
+    rule = lambda status, topics='\n    - tp': (f'---\nid: tp.s5-triage\nkind: process\nstatus: {status}\nscope:\n  topics:{topics}\n---\n'
+                                              f'- rung_acts: {LINT_ACTS}\n- no_rung_kinds: {LINT_KINDS}\n')
+    for name, text, where, ok in (('ruling-active', rule('active'), rl, True), ('ruling-proposed', rule('proposed'), f'{rl}/proposals', False),
+                                  ('ruling-other-topic', rule('active', '\n    - zz'), rl, False)):
+        P, env = lint_fixture(f'{t}/{name}', yes1='- 2026-10-30 — Step 2: package written offline.')
+        open(f'{where}/tp.s5-triage.md', 'w').write(text); assert ('status: active' in text) == (name != 'ruling-proposed'), 'tamper in place'
+        p = run('stage5_init.py', 'lint', '--profile', P, '--triage-ruling', 'tp.s5-triage', env={**env, **renv}, ok=False)
+        for d in (rl, f'{rl}/proposals'):
+            if os.path.exists(f'{d}/tp.s5-triage.md'): os.remove(f'{d}/tp.s5-triage.md')
+        if ok: assert p.returncode == 0 and json.load(open(P))['set_up_ok'] == 'auto: lint, triage approved by ruling tp.s5-triage', (name, p.stdout)
+        else:
+            probs = [l for l in p.stdout.splitlines() if l.startswith('- ')]
+            assert p.returncode == 1 and 'set_up_ok' not in json.load(open(P)) and len(probs) == 1 and 'tp.s5-triage' in probs[0], (name, p.stdout)
+    P, _ = lint_fixture(f'{t}/no-config'); os.remove(f'{os.path.dirname(P)}/coder-config.json')
+    p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
+    assert p.returncode == 2 and 'set_up_ok' not in json.load(open(P)), 'no coder-config.json is no verdict'
 
 
 @check
@@ -2645,7 +2724,9 @@ def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_s
     T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
     rules = open(f'{T}/stage5-slim-rules.md').read(); deskT = open(f'{T}/stage5-card-desk.md').read()
     for word in ('gun', 'firearm', 'voter', 'rung 5', '1,2,3'): assert word not in rules and word not in deskT, f'a slim-session template names {word!r}'
-    assert 'never write the database' in rules and 'only on the runner\'s yes' in deskT
+    assert 'never write the database' in rules and 'desk.py write --profile {{PROFILE}} --state {{xx}} --auto' in deskT and 'npm run waiting' in deskT
+    assert 'listed: <id>' in rules and 'listed: <the id it printed>' in deskT, 'a STOP question goes on the list and the leg resumes'
+    for gone in ('standing', '--approve-yes', "runner's yes for this batch"): assert gone not in deskT, f'the desk card still offers {gone!r}'
     def leg(reply, *a, which='A'):
         open(f'{C}/reply.txt', 'w').write(reply)
         for f in ('call.json', 'calls.jsonl', 'n.txt'):
@@ -2675,7 +2756,7 @@ def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_s
         p, c = leg(reply, which='B'); assert p.returncode == code, (reply, p.returncode, p.stdout)
     open(f'{t}/empty.md', 'w').write('  \n'); p, c = leg('DONE B', '--answer', f'{t}/empty.md', which='B'); assert p.returncode != 0 and c is None, 'an empty answer is not sent'
     run('session_card.py', 'desk', '--profile', P, '--state', 'zz', '--state-name', 'Zedland', '--out', f'{t}/desk.md')
-    d = open(f'{t}/desk.md').read(); assert '{{' not in d and f'{D}' in d and 'write-batch.sh' in d and 'leg.py A --profile' in d and 'standing_yes.py write' in d and "own chat message" in d and len(d) < 6500
+    d = open(f'{t}/desk.md').read(); assert '{{' not in d and f'{D}' in d and 'write-batch.sh' in d and 'leg.py A --profile' in d and 'desk.py write --profile' in d and '--auto' in d and 'waiting.py add' in d and '--kind question' in d and 'standing' not in d and len(d) < 6500
     # the write script itself refuses in a slim session, before it runs the writer
     open(f'{bin_}/npx', 'w').write('#!/bin/sh\necho ran >> "$STUB_DIR/npx.txt"\n'); os.chmod(f'{bin_}/npx', 0o755); os.makedirs(f'{t}/b')
     go = lambda mode, e: subprocess.run(['zsh', os.path.join(TOOLS, 'write-batch.sh'), S, f'{t}/b', 'made-up-topic', 'state:zz', mode], capture_output=True, text=True, env=e, cwd=t)
@@ -5328,6 +5409,53 @@ def _blocking_fixture(t, kind='waiting'):
     open(f'{repo}/tp.census-q.md', 'w').write('---\nid: tp.census-q\nkind: census\nstatus: proposed\nscope:\n  topics: all\n---\n- body\n')
     open(f'{repo}/tp.answered.md', 'w').write('---\nid: tp.answered\nkind: ladder\nstatus: active\nscope:\n  topics: all\n---\n- body\n')
     return R, env, 'tp.ladder-q'
+
+
+@check
+def a_held_batch_is_skipped_and_an_unheld_written_state_is_approved(t):
+    """Spec 2026-12-12 §5.1: on a held batch the desk files a batch-held item and moves on. desk.pick_state and
+    next_step.decide skip a state with an OPEN batch-held item, or a fault that blocks a batch (`skip <xx>: waits on
+    <id>`), and take the next; a written state with no open item is offered for `desk.py write --auto` (approve only),
+    never "tell the runner". A fault that blocks nothing, and a closed item, hold nothing."""
+    sys.path.insert(0, TOOLS)
+    import importlib, desk as dk, next_step, blocked
+    for m in (blocked, dk, next_step): importlib.reload(m)
+    sys.path.remove(TOOLS)
+    R = f'{t}/s3-prep-tp'; os.makedirs(f'{R}/stage5'); os.makedirs(f'{t}/rr'); os.makedirs(f'{t}/rl/proposals')
+    add = lambda kind, xx, short, blocks: run('waiting.py', 'add', '--research', R, '--kind', kind, '--topic', 'tp', '--unit', xx,
+                                              '--short', short, '--blocks', blocks, '--what', 'w', '--answer-with', 'a').stdout.strip()
+    rows = [('1', 'Kansas', 'ks', False), ('2', 'North Dakota', 'nd', False), ('3', 'Colorado', 'co', False)]
+    st = {'KS': 'to approve', 'ND': 'not started', 'CO': 'not started'}
+    def ns():
+        old = {k: os.environ.get(k) for k in ('STAGE5_RULINGS_REPO', 'STAGE5_RULINGS_LOCAL')}
+        os.environ.update({'STAGE5_RULINGS_REPO': f'{t}/rr', 'STAGE5_RULINGS_LOCAL': f'{t}/rl'})
+        try:
+            f = next_step.gather('tp', {'id3': 'b', 'id2': 'a', 'date3': '2026-11-01'}, {}, root=t, live=False)
+            f.update({'diagnosis': True, 'path': 'source', 'setup': {}, 'status': st, 'federal_open': 0, 'rows_q': rows, 'queue': f'{R}/stage5/STATE-QUEUE.md'})
+            return next_step.decide(f)
+        finally:
+            for k, v in old.items():
+                if v is None: os.environ.pop(k, None)
+                else: os.environ[k] = v
+    assert dk.held_units(R) == {}, 'no list, no holds'
+    row, why = dk.pick_state(rows, st, dk.held_units(R))
+    assert row[2] == 'ks' and 'desk.py write' in why and '--auto' in why and 'tell the runner' not in why, (row, why)
+    s = ns(); assert s['step'].startswith('Stage 5 approve') and '--state ks --auto' in s['command'] and 'your' not in s['stops'], s
+    hk = add('batch-held', 'ks', 'ks-01', 'batch')
+    assert dk.held_units(R) == {'ks': hk}, dk.held_units(R)
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'nd' and f'skip ks: waits on {hk}' in why, (row, why)
+    s = ns(); assert s['step'] == 'Stage 5 North Dakota (nd)' and f'skip ks: waits on {hk}' in s['why'], s
+    fn = add('fault', 'nd', 'nd-01-write', 'batch'); add('fault', 'co', 'co-x', 'none')
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'co' and f'skip nd: waits on {fn}' in why, (row, why)
+    run('waiting.py', 'close', '--research', R, '--id', hk, '--by', 'Chris Andrews', '--how', 'fixed')
+    row, why = dk.pick_state(rows, st, dk.held_units(R)); assert row[2] == 'ks' and '--auto' in why, 'a closed item holds nothing'
+    assert dk.pick_state(rows, {'KS': 'done', 'ND': 'not started'}, {'nd': fn})[0] is None, 'every open state held: nothing to start'
+    src = open(os.path.join(TOOLS, 'desk.py')).read(); body = src[src.index('def start():'):src.index('def own_transcript')]
+    branch = body[body.index("if status.get(XX) == 'to approve':"):body.index('pf = os.path.join')]
+    assert 'APPROVE ONLY' in branch and 'sys.exit(7)' in branch and 'Exit 7: approve only' in dk.__doc__, 'approve only is exit 7, in the header'
+    for used in (2, 3, 4, 5, 6): assert f'sys.exit({used})' not in branch, f'exit {used} already means something else'
+    T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
+    assert 'exits 7 (approve only)' in open(f'{T}/stage5-card-desk.md').read(), 'the desk card says what to do on exit 7'
 
 
 @check

@@ -16,13 +16,17 @@ start   does, in order, and prints one short report:
   2. links backend/.env to the main checkout's when it is missing (never reads it) and runs `npm ci` when
      backend/node_modules is missing;
   3. runs the tracker (progress.ts) and picks the state: --state, or the first row of --queue not marked 🛑 that the
-     tracker shows as `not started` or `part`. A state shown `to approve` comes first: stop and tell the runner;
+     tracker shows as `not started` or `part`. A state shown `to approve` comes first (below);
   4. decides the step from what is on disk and on origin/master: a lease someone holds (stop), no reader yet
      (reader session), or the desk;
   5. for the desk only: checks that the topic's own lists are on origin/master (LISTS below; voting-rights Minnesota,
      2026-12-03: the bill-scan list sat on an unmerged branch and leg A stopped to patch scan_bills.py), then takes the
      steward lease (`--if-held fail`, never a takeover) and makes the desk card.
+  A state with an open batch-held item, or a fault that blocks a batch, is skipped (`skip <xx>: waits on <id>`); a
+  state written and not approved with no such item comes first (no lease, no card).
   Exit 0: desk, card made, the last line names it. Exit 3: this is a reader session, the last line says so.
+  Exit 7: approve only; the last line is the `desk.py write --auto` command that approves the written batch (7, not
+  5: 5 is the write tools' STAGE5_NO_DB_WRITE refusal, 6 write-batch.sh's unreadable hold file).
   Exit 2: stop and tell the runner what the report says. It never asks which state, and never takes a held lease.
 
 write   the write stop, as one command (2026-11-21: 18 to 24 desk steps and 0.37M to 0.52M units in four states, most of
@@ -30,7 +34,7 @@ write   the write stop, as one command (2026-11-21: 18 to 24 desk steps and 0.37
   on one of two things, and says which:
     --yes "<words>"   the runner's own answer to this batch's preview, word for word; or
     --auto            no person's yes: a DRAFT-season batch, on auto_yes.py's check sets (stance-skills project 2,
-                      replacing the retired standing yes, whose flag and --approve are refused, exit 2).
+                      replacing the retired per-state flag; it and --approve are refused, exit 2).
   It runs write-batch.sh apply, the verifier with --apply (and --yes "<words>", or under --auto the batch-write log
   as --auto <log>: the verifier refuses a draft-season --apply without one), and the read-back, and then checks the read-back against
   what the write wrote (auto_yes.approve_ok). It adds the WRITTEN lines to PREVIEW.md. With --approve-yes "<words>"
@@ -121,14 +125,34 @@ def queue_rows(text):
     return rows
 
 
-def pick_state(rows, status):
-    """(state row or None, why). The runner orders the queue; a session never does."""
-    waiting = [xx for xx, s in status.items() if s == 'to approve']
-    if waiting: return None, f"{', '.join(sorted(waiting))} is written and waits for approval: tell the runner, and start nothing"
+def held_units(research):
+    """{xx: item id} of the topic's OPEN list items that hold a batch: kind batch-held, or a fault that blocks a batch
+    (spec 2026-12-12 §5.1). No list is no holds; a list that does not read raises waiting.BadList."""
+    out = {}
+    for i in waiting.open_items(research):
+        if i.get('unit') and (i.get('kind') == 'batch-held' or (i.get('kind') == 'fault' and i.get('blocks') == 'batch')):
+            out.setdefault(str(i['unit']).lower(), i['id'])
+    return out
+
+
+def pick_state(rows, status, held=None):
+    """(state row or None, why). The runner orders the queue; a session never does. A state with an open item that holds
+    its batch (held_units) is skipped, `skip <xx>: waits on <id>`, and the next one taken (spec 2026-12-12 §5.1). A
+    written state with no such item comes first: it is offered for `desk.py write --auto`, which approves only."""
+    held, skips = held or {}, []
+    skip = lambda xx: skips.append(f'skip {xx}: waits on {held[xx]}')
+    said = lambda why: '; '.join(skips + [why])
+    for XX in sorted(x for x, s in status.items() if s == 'to approve'):
+        xx = XX.lower()
+        if xx in held: skip(xx); continue
+        row = next((r for r in rows if r[2] == xx), ('', '', xx, False))
+        return row, said(f'tracker: {XX} to approve, no open item holds it: approve only (desk.py write --state {xx} --auto)')
     for r in rows:
-        if not r[3] and status.get(r[2].upper()) in OPEN: return r, f'tracker: {r[2].upper()} {status[r[2].upper()]}; first open row of the queue'
+        if not r[3] and status.get(r[2].upper()) in OPEN:
+            if r[2] in held: skip(r[2]); continue
+            return r, said(f'tracker: {r[2].upper()} {status[r[2].upper()]}; first open row of the queue')
     left = [f'{r[1]} ({r[0]})' for r in rows if r[3] and status.get(r[2].upper()) in OPEN]
-    return None, 'no open state in the queue is free to start' + (f": {', '.join(left)} each wait on the runner (see the queue file)" if left else '')
+    return None, said('no open state in the queue is free to start' + (f": {', '.join(left)} each wait on the runner (see the queue file)" if left else ''))
 
 
 def reader_proof(S, xx):
@@ -196,9 +220,15 @@ def start():
     if xx: row, why = next((r for r in rows if r[2] == xx), ('', '', xx, False)), f'named by --state; tracker: {status.get(xx.upper(), "not on the roster")}'
     else:
         if not rows: stop(f'no queue to read ({qfile or "--queue not given"}): the topic is not set up for this flow, or name the state with --state')
-        row, why = pick_state(rows, status)
+        try: held = held_units(research_of(prof, S))
+        except waiting.BadList as e: stop(f"the topic's list does not read: {e}")
+        row, why = pick_state(rows, status, held)
         if not row: stop(why)
     xx = row[2]; XX = xx.upper()
+    if status.get(XX) == 'to approve':
+        print('\n'.join(L + [f'Next for {topic}: {XX}. Step: approve only. Because: {why}.',
+                              f'APPROVE ONLY: python3 -I scripts/stage5/desk.py write --profile {opt("--profile")} --state {xx} --auto']))
+        sys.exit(7)
     pf = os.path.join(BACKEND, 'data', 'legislatures', f'{xx}.json')
     name = row[1] or (json.load(open(pf)).get('name') if os.path.exists(pf) else '') or XX
     ds = glob.glob(f'{S}/legiscan/ds/{XX}-*')
@@ -547,7 +577,7 @@ def slim():
         f'git -C {repo} fetch -q origin && git -C {repo} worktree add -b {name} {wt} origin/master',
         f"cd {wt} && claude --model opus --tools {tools} --allowedTools {tools} --permission-mode acceptEdits --strict-mcp-config "
         f"--setting-sources '' --settings {shlex.quote(guard)} --disable-slash-commands --add-dir {os.path.dirname(prof['research'].rstrip('/'))} {json.dumps(first)}",
-        f'# Add your standing yes, or leave to open a pull request, to that first message in your own words if you mean to give them.',
+        f'# Draft writes need no yes from you: the desk runs desk.py write --auto. Add leave to open a pull request to that first message, in your own words, if you mean to give it.',
         f'# When the pull request has merged: git -C {repo} worktree remove {wt}']))
 
 

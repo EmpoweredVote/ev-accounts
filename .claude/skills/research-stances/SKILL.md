@@ -134,6 +134,10 @@ npx tsx scripts/export-written-ledger.ts --batch $(basename $B) --dir $B
 node scripts/audit-chair-evidence.mjs --check $B/written-$(basename $B).json
 npm run check:stance-sources
 ```
+**Draft season.** The open season keeps its approval exactly as above. Only a `--season draft` batch handed over by
+`/season-topic-prep`'s Source path skips it, with that path's command (`../season-topic-prep/reference/source-path.md`
+step 3: `auto_yes.py check source-batch`, then `--apply --auto`).
+
 Rows marked `admin_queue_visible: false` are not in the admin queue: rebuild the bundle with that
 person and re-run. Commit the batch directory with an explicit pathspec once
 `check:stance-sources` is clean.

@@ -2,24 +2,28 @@
 
 Read this when `next_step.py` prints "Stage 5 set-up". It replaces working the set-up out from another topic's folder
 (voting-rights had to, 2026-11). 🔴 Nothing carries over from another topic: no settled line, skip rule
-(`control_groups`), record script, side or coder ruling. Each needs this topic's own measurement and the runner's ruling.
+(`control_groups`), record script, side or coder ruling. Each needs this topic's own measurement and Chris's ruling.
 
 ## Steps
 
-1. From your own worktree's `backend/`: `python3 -I scripts/stage5/stage5_init.py --topic <key>`. It writes, each
-   only if missing, into `<research>/s3-prep-<key>/stage5/`: `roster.tsv`, `coder-config.json` (the draft season's
-   pinned question and rungs), `coder-notes.md` (yours to edit) and `coder-rulings.md` (generated from the rulings store, then your notes; edit the notes, never this file), `topic-profile.json` (no skip rule, no
-   record script, `sides` null, search and triage lines marked DRAFT) and `STATE-QUEUE.md`, linked from `process-efficiency-2026-11/STATE-QUEUE-<key>.md` (where `NEXT.md` reads it). It never overwrites.
+1. From your own worktree's `backend/`: `python3 -I scripts/stage5/stage5_init.py --topic <key>`. It writes the
+   missing set-up files into `<research>/s3-prep-<key>/stage5/` (its docstring lists them) and never overwrites.
+   Edit `coder-notes.md`, never the generated `coder-rulings.md`.
 2. Replace every `DRAFT` line in the profile, reading only the ladder (`coder-config.json`), the topic's Season annex
    and its entries under RULINGS.md "Topic-scoped readings":
    - `search.subjects`: one plain line per thing a searcher should look for, plus one line for related things to save
      tagged in plain words (the voting-rights profile is the worked example of the shape, not of the content);
    - `search.words`: four to eight words to type into a site search; `search.subject_examples`: three tags;
-   - `triage.rung_acts`: what a bill must do to carry a position; `triage.no_rung_kinds`: the kinds that carry none.
-3. 🛑 **Stop for the runner** (the stop sheet `stage5_init.py` prints): the search lines, the triage sentences,
-   `sides` (null while there is no record script), coder-written summaries (on), and the state order. One question
-   each, with a recommendation. On the runner's yes add `"set_up_ok": "<who>, <date>: <their words>"` to the profile.
-   Never add it without that yes: `next_step.py` treats the set-up as open until it is there.
+   - `triage.rung_acts` and `triage.no_rung_kinds`: copy them word for word from the Stage 4 package, which yes #1
+     approved (STAGE4-RECIPE step 2);
+   - `auto_editor_id`: the automatic writer's editor row (CA_0739), the value of `EV_AUTO_EDITOR_ID` in `backend/.env`.
+     Without it `desk.py write --auto` refuses.
+3. `python3 -I scripts/stage5/stage5_init.py lint --profile <stage5>/topic-profile.json`. It writes `"set_up_ok":
+   "auto: lint, triage approved with Stage 4 yes #1 <date>"` only when every rung number is in `rung_acts`,
+   `search.words` has 4 to 8 entries, nothing is DRAFT, summaries are on and federal is not a queue row (it runs
+   first); `sides` stays null. Exit 1 lists each failed condition: fix it and run it again. `next_step.py` treats the
+   set-up as open until `set_up_ok` is there. A Source-path topic has no yes #1: add `--triage-ruling <id>`, an
+   active ruling scoped to the topic that holds both sentences (propose one if none).
 4. Add the topic's bill-scan keyword list, `TOPICS["<key>"]` in `backend/scripts/stage5/scan_bills.py`, written from
    the approved search words, in a PR of its own. `desk.py start` refuses a topic whose lists are not on
    `origin/master` (desk.py `LISTS`), and `next_step.py` reports the gap as part of the set-up.

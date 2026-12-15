@@ -125,6 +125,14 @@ describe('npm run waiting', () => {
     expect(f.topics.map((t: { topic: string }) => t.topic)).toEqual(['all', 'bb']);
   });
 
+  it('reads the research root own waiting.jsonl too (the grouped keep decision of a season, topic "all")', () => {
+    const r = root();
+    list(r.research, [item('decision.all.all.season-4-keep', { topic: 'all', unit: null, blocks: 'none' })]);
+    const j = JSON.parse(run(args(r, '--json')).out);
+    expect(j.topics.map((t: { topic: string }) => t.topic)).toEqual(['all']);
+    expect(j.topics[0].items[0]).toMatchObject({ id: 'decision.all.all.season-4-keep', kind: 'decision', source: join(r.research, 'waiting.jsonl') });
+  });
+
   it('counts an item under two topics once in the totals', () => {
     const r = root();
     const local = join(r.research, 'rulings-local', 'proposals');
