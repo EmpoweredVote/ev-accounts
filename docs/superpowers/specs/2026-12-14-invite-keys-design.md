@@ -175,8 +175,16 @@ A member is **active in a month** if **any** of these is true. Each threshold is
 | 4 | Their compass is **fully calibrated** (a standing condition, see below) | §8.3 |
 
 A member is **in good standing** if `account_standing = 'active'` and `tolerance_rating > 0`. A member
-not in good standing earns nothing and pays their inviter nothing. Their banked keys are not deleted —
-they are frozen and become spendable again on reinstatement.
+not in good standing earns nothing and pays their inviter nothing.
+
+🔴 **What happens to their banked keys depends on WHICH standing, and an earlier draft of this
+document got it wrong.** It said the keys "are frozen and become spendable again on reinstatement."
+That was superseded by the operator on 2026-12-14. The rule is now a ladder — see §14.2:
+
+| Standing | Banked keys |
+|---|---|
+| `suspended` | **Lost.** A reinstated member starts from zero. |
+| `quarantined` | **Frozen.** Accrual pauses; the balance survives. |
 
 > **Why rule 4 exists.** Without it, finishing the compass *disqualifies* a member from the compass
 > signal: at 60 of 60 there is nothing left to answer, so rule 3 can never fire again. Rule 4 makes a
@@ -279,8 +287,14 @@ stop being paid for vouching while a vouch is under a cloud.
     Keying the refund on the ledger debit (above) excludes them by construction, which is the reason to
     prefer that key over a timestamp scan — but the builder should assert it in a test, because the
     failure is silent and arrives a month after launch.
-- The cap is on **keys held**, not on codes outstanding or on invitees. The old "an invitee below level
-  2 consumes a slot" rule is **retired**.
+- The old "an invitee below level 2 consumes a slot" rule is **retired**.
+- 🔴 **The cap binds BOTH keys held AND live unclaimed codes — operator ruling, 2026-12-14.** An
+  earlier draft said the cap was on keys held *"not on codes outstanding"*. That is superseded, and
+  the reason is mechanical: spending a key turns it into a code and frees the slot, so a cap on keys
+  alone lets a member mint 5, drop to zero, earn more next month and mint those too — holding more
+  than 5 claimable codes at once while never breaking a cap of 5. The operator's words were *"5 is
+  the cap"*, meaning **five live invitations**. See §14.3 for where it is enforced. This closes
+  §13.5.
 
 ### 8.6 Tunable settings
 
@@ -446,7 +460,15 @@ doing it earlier leaves members with no way to mint at all.
 
 ## 12. Open questions for the operator
 
-1. **A staleness clock for Connect compasses.** I previously said this would be a new product behaviour
+> ✅ **ALL CLOSED as of 2026-12-14.** Question 1 below was answered **No** — see §14.8. Nothing in
+> this section is awaiting the operator. Do not reopen any of it.
+
+1. ~~**A staleness clock for Connect compasses.**~~ **ANSWERED: No** (operator, 2026-12-14).
+   `runCalibrationLapseJob` stays pointed at `empower.empowered_profiles`. Connect members are **not**
+   warned and **not** demoted for a stale compass. A stale compass simply stops satisfying activity
+   rule 4, which is the whole of its effect. The original text is kept below for its reasoning.
+
+   **A staleness clock for Connect compasses.** I previously said this would be a new product behaviour
    and a bigger build. That was wrong, and the correction matters: `runCalibrationLapseJob` already
    warns at 25 and 30 days and demotes at 31, using exactly the predicate in §8.3. It is wired, tested,
    and currently processes nobody, because it reads `empower.empowered_profiles` and there are zero
@@ -591,3 +613,315 @@ outstanding — and enforce it where the code is minted and again where it is cl
 - **The active-invitee rule has two live copies** — `connect.get_my_invitees` in SQL decides
   whether the button renders; `inviteQuotaService.ts` decides whether minting is allowed. They
   agree today by transcription only. Collapse them in Phase 1.
+
+---
+
+## 14. Decisions of 2026-12-14, second session — the Phase 1 brief
+
+> 🔴🔴 **READ THIS SECTION FIRST, BEFORE §8.** Where it conflicts with anything above, **this
+> section wins.** It was written after Phase 0 shipped, from a decision session with the operator
+> (Chris Cantrell). Sections 8 and 12 were edited in place where they flatly contradicted a ruling
+> here, but §14 is the authority.
+>
+> **It is written to be self-contained.** The session that produced it ended at a context clear.
+> A builder picking this up has no conversation to refer back to; everything decided is here,
+> including the measurements, the file and line references, and the reasoning behind each call.
+
+### 14.1 What was settled, in one table
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Does a member who has gone quiet keep earning from their invitees? | **Yes.** No activity requirement on invitee grants. The cap of 5 bounds it. |
+| 2 | How is someone judged in the month they joined? | **No proration.** Same thresholds for everyone. |
+| 3 | After a suspension is lifted, do missed months get paid? | **No** — and the banked balance is **lost**, not frozen. |
+| 4 | Do admin-made codes spend keys? | **No.** They still record the issuer. |
+| 5 | Is there a ceiling on unclaimed codes in hand? | **Yes — 5 live codes.** The cap binds codes, not only keys. |
+| 6 | Does a member find out they earned a key? | **Yes — email**, celebrating, with an off switch. In-app in Phase 2. |
+| 7 | What happens on launch day? | Ship as soon as built. **2 keys to every account in good standing.** |
+| 8 | Warn and demote Connect members with a stale compass? | **No.** |
+
+Each is expanded below with the reasoning, because a rule whose reason is lost gets "fixed" by the
+next person who reads it.
+
+### 14.2 Standing is a three-state ladder, not a switch
+
+The database allows three values (`connected_profiles_account_standing_check`, measured
+2026-12-14): `active`, `suspended`, `quarantined`. Earlier drafts of this design only ever said
+"suspended", which would have left a builder guessing.
+
+| Standing | Meaning | Banked keys | Accrual | Their live codes | Their invitees |
+|---|---|---|---|---|---|
+| `active` | normal | spendable | yes | live | — |
+| `quarantined` | *"we are not sure about you"* | **frozen, survive** | **paused** | untouched | **not flagged** |
+| `suspended` | *"you did something"* | **lost** | none | **stay live 30 days** (§14.4) | **flagged in review** (§14.5) |
+
+**Quarantine pauses. Suspension takes.** That is the whole distinction, and it is deliberate: two
+words for the same punishment would be a waste of a state.
+
+⚠ Nothing writes `quarantined` on a Connect profile today — the admin routes only set `active` and
+`suspended` (`backend/src/routes/admin.ts`). It is a state that exists and sleeps. Build the rule
+anyway; the alternative is a silent wrong answer the first time someone uses it.
+
+### 14.3 🔴 The cap binds live codes, not only keys — and where to enforce it
+
+**The rule: a member may hold at most `key_cap` (launch: 5) live unclaimed codes at any moment, and
+may hold at most `key_cap` keys.** Both ceilings, same number.
+
+**Why both are needed.** Spending a key converts it to a code and frees the key slot. A cap on keys
+alone therefore bounds nothing over time: mint 5, drop to 0, earn more next month, mint those too.
+Because a code stays claimable for 30 days, the member accumulates more than 5 live invitations
+without ever exceeding a cap of 5. The operator's phrase was *"5 is the cap"*, meaning five live
+invitations.
+
+**Enforce in three places. All three are required; any one alone has a hole:**
+
+1. **At mint**, inside the same transaction that inserts the `invite_codes` row and the ledger
+   debit, under the existing `pg_advisory_xact_lock`. Count live unclaimed codes and refuse at the
+   ceiling.
+2. **At claim**, in `/claim`. Today `/claim` never re-checks the inviter at all. A code minted when
+   the member was under the cap can be claimed after their situation changed.
+3. **In `connect.get_my_invitees`**, which decides whether the button renders. It already computes
+   `active_count` and `effective_cap` and returns them.
+
+🔴 **This closes §13.5**, which recorded the defect. §13.5's analysis is still correct and worth
+reading — it explains why the advisory lock did **not** save the old design: both callers serialised
+correctly and then read the same unchanged count, because minting does not write `invite_chains`.
+
+🔴 **Collapse the duplicate rule while you are here.** §13.6 records that the active-invitee
+predicate lives in two places that agree by transcription only — `connect.get_my_invitees` in SQL,
+and `ACTIVE_INVITEE_COUNT_SQL` in `backend/src/lib/inviteQuotaService.ts`. One of them must become
+the single source. The service is the better home now that minting happens in Node.
+
+### 14.4 Suspension: the complete consequence set
+
+| What | Happens |
+|---|---|
+| Banked keys | **Lost.** A reinstated member starts from zero. |
+| Missed monthly grants | **Never back-paid.** |
+| Codes they already minted | **Stay live for their normal 30 days.** |
+| Anyone who claims one of those codes | Joins normally, and is **in review** (§14.5). |
+| Their existing first-ring invitees | **In review.** |
+| Their inviter | **Unchanged by these rules.** See the warning below. |
+
+**On the codes staying live — this reverses an earlier call in the same session, deliberately.**
+The operator first said kill them. He then changed it once the "in review" machinery existed,
+because that created a third option that had not been available: *the codes live and the people who
+claim them are watched.* Both decisions were his and the later one stands.
+
+**The bounded size of that risk:** a member can hold at most 5 live codes (§14.3), so at most 5
+people can enter through a suspended account's codes, and every one of them arrives flagged.
+
+🔴🔴 **WARNING FOR THE BUILDER — the suspend button is already punitive, and it is not this
+design's doing.** `POST /api/admin/accounts/:userId/suspend` (`backend/src/routes/admin.ts`) calls
+`connect.sanction_invitee` after setting the standing. The deployed function, read 2026-12-14:
+
+- docks **the inviter** `-0.25` tolerance (the default argument),
+- sets `invite_chains.slot_locked_until = now() + 60 days`,
+- **suspends the inviter outright** if their tolerance reaches `0.00`,
+- inserts a `public.notifications` row of type `invitee_sanctioned`.
+
+Phase 1 reuses `slot_locked_until` as the 60-day pause on invitee-derived grants (§8.4), so that
+one button now has four effects. **Do not add a fifth without saying so out loud.**
+
+### 14.5 "In review" — a private flag with an explicit end
+
+When an account is suspended, its **first-ring invitees** are flagged *in review*.
+
+| Property | Rule | Why |
+|---|---|---|
+| **Scope** | **First ring only.** Never follows the chain. | One suspension must not quietly mark a whole branch of people with no connection to the conduct. |
+| **Reach** | **All of the first ring**, however long ago they joined. | Simple, and the dates make judgement possible without baking it into a rule. |
+| **Stored with it** | The invitee's join date **and** the suspension date. | So a human can see at a glance that one arrived yesterday and another has been here a year. The judgement stays with the person, not the predicate. |
+| **Visibility** | **Admin only.** The member is never told and sees no change. | The operator's words: *"publicly be fine but privately 'in review'."* |
+| **Effect** | **Restricts nothing.** They keep earning keys and can still invite. | The moment it restricts something it stops being "publicly fine" and becomes a punishment nobody was told about. |
+| **Clears** | After **90 days in good standing**, **or** the moment the inviter's suspension is lifted — whichever comes first. An admin may clear it sooner. | A flag with no exit is permanent by accident: a mark that outlives everyone's memory of why it was applied, sitting on the record of someone who did nothing. |
+
+A new member cannot invite anyone for at least a month regardless — they have no keys and must earn
+one. The key system already slows the chain down on its own.
+
+### 14.6 Three clarifications to the grant formula
+
+The formula in §8.4 is unchanged: `(active ? base_grant : 0) + (active invitees × invitee_grant)`,
+clamped to the cap, surplus forfeited.
+
+**(a) Invitee grants require nothing of the member.** A member who has gone quiet keeps collecting
+for their invitees' activity, indefinitely. This was put to the operator with the argument against
+it — that a vouch from someone who left the community is the weakest kind, and the system exists so
+that a present, accountable person vouches — and he chose to keep paying them. His reasoning: the
+cap bounds it, so at most 5 invitations are waiting when they return. **Do not "fix" this.**
+
+**(b) No proration for a member's first window.** Someone who joined on the 28th and posted twice in
+three days earns the key, exactly like someone who was there all month. The thresholds are the
+thresholds.
+
+**(c) Admin-created codes cost no keys**, but still record the issuer so the chain reads *invited by
+Chris Cantrell*. In practice admins usually hold `invite_cap_override = -1` already. This is a carve-out
+in Phase 3's "gate `/send` on a key" work, not an exception to the ledger — the code is still a row,
+still attributed, just not charged.
+
+### 14.7 Notification: email now, in-app in Phase 2
+
+**Phase 1 sends an email** when keys land, in a celebrating tone — *you helped two people find their
+footing here, and you have a key to pass on.* At most one a month per member. **It has an off
+switch**, and turning it off must not affect account mail a member needs.
+
+Use the existing machinery: `backend/src/lib/emailService.ts`, `emailLayout.ts`, and `welcomeEmail.ts`
+as the nearest worked example.
+
+**Why not in-app in Phase 1.** `public.notifications` exists (`user_id, type, payload, read_at,
+created_at`) and `connect.sanction_invitee` writes it — but **no screen reads it**, and there is no
+inbox UI anywhere in `app/`. The table is empty only because nobody has ever been sanctioned. An
+in-app notice today would be written where nobody can see it.
+
+⚠ An earlier note in this session claimed "nothing writes the notifications table." That was wrong —
+it was a grep of TypeScript, and the writer is SQL. Corrected here so the next person does not
+rediscover it as a surprise.
+
+### 14.8 Closed: the calibration lapse question
+
+**No.** `runCalibrationLapseJob` stays pointed at `empower.empowered_profiles`. Connect members are
+not warned at 25 and 30 days and not demoted at 31. A stale compass simply stops satisfying activity
+rule 4. §12 question 1 is closed.
+
+### 14.9 The job runs daily, and grants monthly
+
+**Schedule it daily, not monthly.** Grants still happen once per calendar month, on the 1st (UTC),
+measuring the previous calendar month, guarded by the per-period lock that makes re-running safe.
+
+**The reason is the refund, not the grant.** §8.5 returns a key when an unclaimed code expires, and
+codes expire every day of the month. On a monthly schedule a member whose code expires on the 3rd
+waits 28 days to get their key back and cannot invite anyone meanwhile. A daily run makes the wait
+one day. Re-running is already required to be idempotent, so daily costs nothing.
+
+The schedule itself is a PR to `EmpoweredVote/ev-infra`, not a change in this repo.
+
+### 14.10 The opening make-good
+
+**2 keys to every Connect account in good standing**, written at migration time, recorded in the
+ledger with its own reason so the tab can explain it.
+
+No special rule is needed to keep keys away from test accounts: they are suspended (§14.13), and
+suspended accounts are not in good standing. An earlier proposal to limit the make-good to accounts
+that had signed in at least once was **dropped** for that reason — it would also have skipped a real
+developer whose account was created but not yet used.
+
+### 14.11 🔴 New in Phase 1 scope, from this session
+
+**(a) A non-punitive admin suspend.** Today the only suspend path always assumes *"you invited
+someone toxic"* and charges the inviter 0.25 tolerance plus a 60-day slot lock (§14.4). An admin
+needs to take an account out of circulation for housekeeping without that. The operator's words:
+*"As an admin, we need the ability to do that and make sure it's not punitive."*
+
+Record it in the admin action log as what it was, so the two kinds are distinguishable afterwards.
+
+**(b) A test-account flag** on the profile. Hidden from member directories and friend search,
+skipped by the key job, and **excluded from the "members examined" count** so it never distorts the
+health check in §8.7. Admin-settable and obvious on screen.
+
+The operator's reason, which is the product reason and not a convenience: *"It is difficult for us
+to test with such restrictions around 'real people only' on our accounts."* Developers need test
+accounts that can never be mistaken for a person. Until this exists, every test account is a
+judgement call made by hand.
+
+### 14.12 Phase 2 additions, recorded so they are not lost
+
+**(a) In-app messaging — a feature in its own right, not a toast on the key grant.** Three uses the
+operator named:
+
+1. *you earned a key*
+2. *you are invited to an Empowered Listening debate*
+3. *you are invited into a private group* (for example the volunteer group)
+
+🔴 Uses 2 and 3 are a different shape from use 1: they are **invitations a person accepts or
+declines**, not announcements. That argues for building a small inbox with state, not a
+disappearing notice. `public.notifications` already has `user_id, type, payload, read_at` and one
+producer, so the table is a reasonable starting point.
+
+**(b) A cap that grows.** Members who bring in a real number of engaged people earn headroom above
+5. **Phase 1 needs no rework to allow this** — the cap is already read per member
+(`invite_cap_override`, falling back to the `key_cap` setting), so raising a ceiling is already just
+a number in a column. Phase 2 decides *when* the number changes.
+
+### 14.13 Production actions taken 2026-12-14, and refreshed measurements
+
+Two accounts were found to be developer test accounts and were taken out of circulation.
+
+| Account | Created by | Evidence it was a test |
+|---|---|---|
+| `TESTING-Info-ev` | `chrisandrewsedu` | Code `MWMG-HVS5` minted 2026-08-28 19:13:05, claimed 19:29:05 — 16 minutes later. Name says so. |
+| `InventiveDewPanther` | `chrisandrewsedu` | Code `TQCQ-FRHW` minted 2026-12-08 00:48:31, labelled **"admin connect invite"**, claimed 00:50:03 — **92 seconds later**. Email on a disposable alias domain. |
+
+**What was written** (through the admin database connection, not the API role — see the note below):
+
+- `civic_spaces.slice_members` — 5 rows deleted (`TESTING-Info-ev` only)
+- `civic_spaces.connected_profiles` — 1 row deleted (its directory entry)
+- `connect.connected_profiles` — 2 rows set to `account_standing = 'suspended'`
+
+🔴 **`connect.sanction_invitee` was deliberately NOT run.** Verified afterwards: `chrisandrewsedu`
+still at tolerance `10.00`, no `slot_locked_until` on any of his chains, zero `invitee_sanctioned`
+notifications. He was not charged for his own test accounts.
+
+⚠ **Why not through `ev_api`.** The repo convention is `ev_api` for pure DML. It could not apply
+here: `ev_api` holds **no USAGE on `civic_spaces` at all** — PRIVACY-ARCHITECTURE property A, and
+the reason `accountStandingMirror.ts` runs on a separate pool. Half of this change is impossible as
+`ev_api` by design.
+
+**Measurements as they now stand** (supersede §13.2 and the counts in §8.4):
+
+| Measurement | Value |
+|---|---|
+| Connect profiles | 14 total, **12 in good standing**, 2 suspended |
+| Tolerance | every member at `10.00` |
+| Fully calibrated | 1 (`Kades`, 60/60, 0 stale) |
+| `invite_cap_override = -1` | 1 (`Kades`) |
+| Accounts that have ever minted a code | **2** — `Kades` (26), `chrisandrewsedu` (4) |
+| Accounts that have ever posted | **2** — 4 posts between them |
+| Live unclaimed codes | **6** — 5 by `Kades`, 1 by `chrisandrewsedu` |
+| Expired unclaimed codes | **13** — these predate keys and have no ledger debit |
+| Civic Spaces directory | 6 rows |
+
+🔴 **`Kades` is already at 5 live unclaimed codes** — exactly the cap of §14.3. On the day Phase 1
+ships he is at his ceiling until some expire or are claimed. Expect this in the first-run numbers
+and do not read it as a bug.
+
+🔴 **The 13 expired unclaimed codes must never be refunded.** They were minted before keys existed
+and have no matching ledger debit. Keying the refund on the debit excludes them by construction —
+that is the reason to prefer that key over a timestamp scan. **Assert it in a test**: the failure is
+silent and would arrive a month after launch as 13 keys minted from nothing.
+
+### 14.14 A finding handed to the Civic Spaces team
+
+**Their friend search and member directory do not filter suspended accounts.**
+
+`src/hooks/useMemberSearch.ts` and `src/hooks/useMemberDirectory.ts` in the Civic Spaces repo read
+`civic_spaces.connected_profiles` filtered only by the typed name and `slice_id`. Neither reads
+`is_suspended` or `account_standing`.
+
+So suspension stops a member **writing** — their Reply 4 of 2026-12-10 established `is_suspended` as
+the posting gate, and migration `CC_0613` put real enforcement underneath it — but it does **not**
+take them off the list. A suspended account stays addable as a friend.
+
+This is why §14.13 deleted the directory row by hand rather than relying on suspension.
+
+**Written to them** as `C:\Civic Spaces\docs\ACCOUNTS-NOTE-13-your-friend-search-does-not-filter-suspended-and-we-removed-a-test-account-2026-12-14.md`,
+following their numbering, with the slice counts before and after so their own measurements have an
+explanation attached. 🔴 Committing a cross-team note in **this** repo does not deliver it.
+
+⚠ **Also true of our own screen:** `connect.get_my_invitees` has no filter on standing either. It
+returns `account_standing` as a column for the UI to label. Suspended invitees stay listed. That is
+arguably correct for a Referrals tab — the inviter should see what became of their invitees — but it
+is a choice, and it should be a deliberate one in Phase 2's tab work.
+
+### 14.15 Where a fresh session should start
+
+1. Read §14 in full, then §8 for the mechanics it refers to, then §13 for the Phase 0 measurements.
+2. Phase 1 deliverables: the ledger table, the settings table and accessor, the grant/refund service,
+   the job registry entry, the daily schedule (an ev-infra PR), the migration with the 2-key
+   make-good, the grant email, **plus §14.11's non-punitive admin suspend and test-account flag.**
+3. 🔴 Migration numbers come from the allocator only:
+   `npm run steward --prefix backend -- slot CC --purpose "..."`. Author Chris Cantrell → `CC_`.
+   One migration per file. Never create a table or view in `public`.
+4. 🔴 The suite looks cleaner in a worktree than it is, because a worktree has no `.env`. Diff the
+   failing **file list** against the base commit, never the count.
+5. The Phase 0 branch is merged (PR #2269, squashed to `master` as `6d919579d`). Phase 1 starts from
+   `master`.
