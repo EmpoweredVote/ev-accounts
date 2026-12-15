@@ -1619,6 +1619,61 @@ def bill_readers_prompts_show_the_whole_bill_with_change_marks(t):
 
 
 @check
+def bill_readers_html_marked_keeps_nesting_class_marks_and_the_whole_text(t):
+    """Final review 2026-12-15: html_marked was a set of regexes. A span inside a struck span ended the mark (Minnesota's
+    line-number spans: MN-HF-1270-2023 showed "has expired" as live text); a class the stylesheet strikes through was
+    not read (Arizona `O`, Michigan `mibillstrike`, South Carolina `sc_strike`/`sc_insert`). Its parser replacement must
+    also keep what the regexes kept: the text after an unclosed <HEAD> (MI-SB-219-2017), a <title> that is a division of
+    Congress's bill XML, and a line break at every closing block even when the nesting is broken (CA-AB-1420-2023)."""
+    sys.path.insert(0, TOOLS); import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    m = br.html_marked
+    mn = m('<p>(7) <span class="sr-only">deleted text begin </span><span style="text-decoration: line-through" class="del">my sentence'
+           '<br/><span id="pl.1" class="pl"> </span>has expired</span><span class="sr-only">deleted text end </span><ins style="text-decoration: underline">'
+           ' am not<br/><span class="pl"> </span>incarcerated</ins>; and</p>')
+    assert '[-my sentence\nhas expired-]' in mn and '{+ am not\nincarcerated+}' in mn and 'text begin' not in mn and 'text end' not in mn, repr(mn)
+    css = ('<style>span.O {text-decoration:line-through} span.SECHEAD {text-decoration:underline} .sc_strike {text-decoration: line-through;}'
+           ' .sc_insert {text-decoration: underline;} p.mibillheader {text-decoration:underline}</style>')
+    az = m(f'<html><head>{css}</head><body><p><span class=SECHEAD>Sec. 1.</span> A person <span class=O>may</span> carry.</p>'
+           '<p class=mibillheader>Act No. 1</p><p>not more than <span class="sc_strike">five</span> <span class="sc_insert">ten </span>years</p></body></html>')
+    assert 'A person [-may-] carry.' in az and '[-five-] {+ten+}years' in az.replace('{+ten +}', '{+ten+}'), repr(az)
+    assert '{+Sec. 1.+}' not in az and '{+Act No. 1+}' not in az and 'Sec. 1.' in az, ('a heading class is not added words', repr(az))
+    assert m('<html><head><style>.x{}</style><title>Page</title></head><body><p>Body</p></body></html>') == 'Body', 'a closed head is still dropped'
+    mi = m('<HTML>\n<HEAD>\n<META name="g" content="Acrobat" >\n<DIV class="Sect"><P align="center">Act No. 95</P><P>Public Acts of 2017</P></DIV>')
+    assert 'Act No. 95' in mi and 'Public Acts of 2017' in mi, repr(mi)
+    us = m('<bill><title><enum>I</enum><header>Law-Enforcement</header></title><section><enum>101.</enum><header>Short title</header></section></bill>')
+    assert 'Law-Enforcement' in us and 'Short title' in us and '<' not in us, repr(us)
+    ca = m('<div>(28)\xa0Purchaser.</div><font><strike><strike><p>(29)</strike></p><div></div></strike></font><div>(30) Yes</div>')
+    assert 'Purchaser.\n' in ca and '[-(29)-]' in ca, repr(ca)
+
+
+@check
+def bill_table_check_reads_deciding_words_from_the_bills_own_copy_as_passed(t):
+    """Final review 2026-12-15: readers may quote the whole-bill copy, but `check` read the operative text only, so a rung
+    decided by the copy (HI-HB-1747-2024, may -> shall) never settled. Words are accepted from the bill's own saved copy as
+    it reads once passed (struck words dropped, added kept), and settle records which text held them. A struck word, and
+    a copy filed under a companion bill's number, are refused."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); os.makedirs(f'{t}/copies')
+    open(f'{t}/copies/XX-HB-5-2025.htm', 'w').write('<p>The chief <s>may</s> <u>shall</u> issue a permit to any applicant.</p>')
+    open(f'{t}/copies/XX-SB-9-2025.htm', 'w').write('<p>The chief shall issue a permit to any applicant.</p>')
+    for b, rel in (('XX-HB-5-2025', 'copies/XX-HB-5-2025.htm'), ('XX-HB-6-2025', 'copies/XX-SB-9-2025.htm')):
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': rel}}; json.dump(d, open(f, 'w'))
+    assert 'shall issue' not in RD_TEXT['XX-HB-5-2025'], 'the words are in the copy only'
+    st = lambda b, words, *more: run('bill_table.py', 'settle', T, b, '--answer', 'x', '--by', 'Chris Andrews', '--rung', '4',
+                                     '--deciding-words', words, '--store', S, '--saved-root', t, *more, ok=False)
+    for b, words in (('XX-HB-5-2025', 'The chief may issue a permit'),        # struck: not law once the bill passes
+                     ('XX-HB-6-2025', 'The chief shall issue a permit')):      # a companion's copy is not this bill's text
+        before = open(T).read(); p = st(b, words)
+        assert p.returncode == 2 and 'nor in the bill\'s saved copy as passed' in p.stdout and open(T).read() == before, (b, p.stdout)
+    for words in ('The chief shall issue a permit', 'The chief [-may-] {+shall+} issue a permit'):
+        p = st('XX-HB-5-2025', words); assert p.returncode == 0, (words, p.stdout, p.stderr)
+        row = json.load(open(T))['bills']['XX-HB-5-2025']; assert (row['rung'], row['deciding_source']) == (4, 'saved copy'), row
+    p = st('XX-HB-2-2025', 'The waiting period is three days'); assert p.returncode == 0, p.stdout
+    assert json.load(open(T))['bills']['XX-HB-2-2025']['deciding_source'] == 'operative text'
+    assert run('bill_table.py', 'check', T, '--store', S, '--saved-root', t).returncode == 0
+    assert 'XX-HB-5-2025' in run('bill_table.py', 'check', T, '--store', S, '--saved-root', f'{t}/nowhere', ok=False).stdout, 'no copy: the words are not found'
+
+
+@check
 def bill_readers_calibrate_holds_bills_both_readers_cannot_read(t):
     """Both readers cannot-read: `settle` keeps the bill flagged for Chris, so `calibrate` counts it as held, not as a
     bill the readers settled against him. It still counts as the readers agreeing with each other."""
