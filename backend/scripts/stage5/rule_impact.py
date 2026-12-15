@@ -8,9 +8,11 @@ usage: python3 -I scripts/stage5/rule_impact.py check  --stage5 <dir> --changes 
 
 --changes  one line per bill: `<bill id><TAB><new rung | none>`; `#` lines are notes. Every bill must be in a
            <stage5>/bill-table-xx.json (backups and parts are not read).
---sides    the ladder's two sides, as the topic profile's `sides` ("1,2,3/4,5"); a rung on neither side is middle.
+--sides    the ladder's two sides, as the topic profile's `sides` ("1,2,3/4,5"). They must split 1..n with no gap and no
+           overlap: the plain rule has no middle rung, so sides that leave one (1,2/4,5) are refused (exit 2).
 
-check   For every person with a counted Yes act (yea, sponsor, author, signed; not gated) on a changed bill, the seat
+check   For every person with a counted Yes act (yea, sponsor, author, signed; not gated; a Yea on a motion to kill the
+        bill is a No and a Nay on it a Yes, as `act_for_bill` reads them) on a changed bill, the seat
         before and after under the plain rule: the furthest counted act when every act sits on one side, "two-sided"
         when acts sit on both, "blank" when none has a rung. It prints, per changed bill, its backers and their codes
         on file (<stage5>/codes/<id>.json), and these WARNING SIGNS, each with the people behind it:
@@ -25,9 +27,12 @@ check   For every person with a counted Yes act (yea, sponsor, author, signed; n
                        predictions cannot be trusted                             (< CONTROL_MIN)
         A mismatch on one person is not an error in the code: own words, the licence rule, ruling D and per_vote
         readings decide some seats. Those people are listed to be read by hand. The plain rule never applies those
-        exceptions, so `two-sided` may name a record the licence rule keeps seated: read each one.
-        Exit 0 no warning sign, 1 at least one (show Chris before applying), 2 bad input. --out saves the run for
-        `verify`; --log appends one row per run (date, topic, changes, people, control, signs, run file).
+        exceptions, so `two-sided` may name a record the licence rule keeps seated: read each one. A backer of a
+        per_vote bill and a person with no code on file are read by hand and left out of the control's count.
+        Exit 0 no warning sign, 1 at least one (show Chris before applying), 2 bad input or a crash, and also when the
+        store has no findings file or none on the topic (a run that read nothing would report "no sign"). --out saves
+        the run for `verify`, making its folder; --log appends one row per run (date, topic, changes, people, control,
+        signs, run file).
 verify  The learning measurement, run after the re-code round: for each person the run named, is the code on file
         now the seat the run predicted? Exit 0 when every prediction outside the control mismatches held, 1 when one
         did not (each printed). Each miss is a step lesson for the check (reference/rule-impact.md).
@@ -39,6 +44,7 @@ import csv, datetime, glob, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
 import bill_table
+from _against import act_for_bill
 
 USAGE = 'rule_impact.py check|verify (see the file header)'
 YES = bill_table.YES
@@ -56,8 +62,11 @@ def die(msg): print(msg, file=sys.stderr); sys.exit(2)
 def parse_sides(s):
     try:
         a, b = s.split('/')
-        return {int(x) for x in a.split(',')}, {int(x) for x in b.split(',')}
+        lo, hi = {int(x) for x in a.split(',')}, {int(x) for x in b.split(',')}
     except Exception: die(f'--sides {s!r}: write it as the profile does, e.g. 1,2,3/4,5')
+    if lo & hi or lo | hi != set(range(1, max(lo | hi) + 1)) or max(lo) > min(hi):
+        die(f'--sides {s!r}: the two sides must split 1..n with no gap and no overlap; the plain rule has no middle rung')
+    return lo, hi
 
 
 def plain_seat(rungs, sides):
@@ -105,15 +114,21 @@ def check():
         changes[b] = None if new == 'none' else int(new)
     if not changes: die(f'{CH}: no change')
     topic = opt('--topic') or rows[next(iter(changes))][1]
+    if not topic: die('no topic: the bill table has no topic_key; pass --topic')
     rung = lambda b: changes[b] if b in changes else rows[b][0].get('rung')
 
     people, backers, gated = [], {b: [] for b in changes}, {b: [0, 0] for b in changes}
-    for fp in sorted(glob.glob(os.path.join(store, 'findings', '*.json'))):
+    files = sorted(glob.glob(os.path.join(store, 'findings', '*.json')))
+    if not files: die(f'no findings file in {os.path.join(store, "findings")}: wrong --store? (a run that reads nothing reports no sign)')
+    on_topic = 0
+    for fp in files:
         pid = os.path.basename(fp)[:-5]
         counted = set()
         for f in json.load(open(fp)).get('findings', []):
             b = f.get('instrument_id')
-            if topic not in (f.get('topic_keys') or []) or b not in rows or (f.get('act') or '').lower() not in YES: continue
+            if topic not in (f.get('topic_keys') or []): continue
+            on_topic += 1
+            if b not in rows or (act_for_bill({**f, 'act': (f.get('act') or '').lower()}) or '') not in YES: continue
             if b in changes: gated[b][1] += 1
             if bill_table.gated(f, topic):
                 if b in changes: gated[b][0] += 1
@@ -126,7 +141,8 @@ def check():
         code = code_on_file(S, pid)
         per_vote = any(rows[b][0].get('per_vote') for b in counted)
         p = {'pid': pid, 'changed': hit, 'acts': {b: rows[b][0].get('rung') for b in sorted(counted)}, 'code': code,
-             'before': before, 'after': after, 'control_ok': agrees(before, code) and not per_vote, 'per_vote': per_vote}
+             'before': before, 'after': after, 'control_ok': agrees(before, code) and not per_vote, 'per_vote': per_vote,
+             'by_hand': per_vote or code is None}
         people.append(p)
         for b in hit: backers[b].append(p)
 
@@ -138,10 +154,13 @@ def check():
 
     side_of = lambda r: 0 if r in sides[0] else 1 if r in sides[1] else None
     signs = []
-    ok = sum(p['control_ok'] for p in people)
+    if not on_topic: die(f'no finding on topic {topic} in {len(files)} findings file(s) in {store}: wrong --store or --topic?')
+    scored = [p for p in people if not p['by_hand']]; ok = sum(p['control_ok'] for p in scored); by_hand = len(people) - len(scored)
+    print(f'read {len(files)} findings file(s), {on_topic} finding(s) on {topic}')
     print(f'{len(changes)} change(s), topic {topic}: {len(people)} people hold a counted Yes act on a changed bill')
-    print(f'control: the plain rule matches the code on file for {ok}/{len(people)}' + (f' ({ok / len(people):.0%})' if people else ''))
-    if people and ok / len(people) < CONTROL_MIN: signs.append(('control', f'{ok}/{len(people)} below {CONTROL_MIN:.0%}', []))
+    print(f'control: the plain rule matches the code on file for {ok}/{len(scored)}' + (f' ({ok / len(scored):.0%})' if scored else '')
+          + (f'; {by_hand} read by hand (a per_vote bill, or no code on file), not counted' if by_hand else ''))
+    if scored and ok / len(scored) < CONTROL_MIN: signs.append(('control', f'{ok}/{len(scored)} below {CONTROL_MIN:.0%}', []))
     for b, new in changes.items():
         bs = backers[b]; seated = [p for p in bs if isinstance(p['code'], int)]
         codes = {}
@@ -179,14 +198,16 @@ def check():
            'thresholds': {'MOVES_MAX': MOVES_MAX, 'MOVES_SHARE': MOVES_SHARE, 'OTHER_SIDE_SHARE': OTHER_SIDE_SHARE,
                           'NEW_SEATS_MAX': NEW_SEATS_MAX, 'GATED_SHARE': GATED_SHARE, 'CONTROL_MIN': CONTROL_MIN}}
     out = opt('--out')
-    if out: json.dump(run, open(out, 'w'), indent=1)
+    if out:
+        if os.path.dirname(out): os.makedirs(os.path.dirname(out), exist_ok=True)
+        json.dump(run, open(out, 'w'), indent=1)
     log = opt('--log')
     if log:
         new_file = not os.path.exists(log)
         with open(log, 'a', newline='') as fh:
             w = csv.writer(fh, delimiter='\t')
             if new_file: w.writerow(['date', 'topic', 'changes', 'people', 'control', 'signs', 'run'])
-            w.writerow([run['date'], topic, len(changes), len(people), f'{ok}/{len(people)}', ' '.join(n for n, _, _ in signs) or '-', os.path.abspath(out) if out else ''])
+            w.writerow([run['date'], topic, len(changes), len(people), f'{ok}/{len(scored)}', ' '.join(n for n, _, _ in signs) or '-', os.path.abspath(out) if out else ''])
     sys.exit(1 if signs else 0)
 
 
@@ -206,6 +227,9 @@ def verify():
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
-    if cmd == 'check': check()
-    elif cmd == 'verify': verify()
-    else: die(f'usage: {USAGE}')
+    try:
+        if cmd == 'check': check()
+        elif cmd == 'verify': verify()
+        else: die(f'usage: {USAGE}')
+    except Exception:   # a crash must not exit 1, which means "warning signs found"
+        import traceback; traceback.print_exc(); sys.exit(2)
