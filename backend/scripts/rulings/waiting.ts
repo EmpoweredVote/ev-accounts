@@ -141,6 +141,11 @@ export function collect(o: { researchRoot: string; repoRoot?: string; localRoot?
   return { researchRoot, items: kept, problems };
 }
 
+/** The open items under a research root, every source (season:ready reads the list through this). */
+export function readWaiting(root: string, o: { repoRoot?: string; localRoot?: string } = {}): Item[] {
+  return collect({ researchRoot: root, ...o }).items;
+}
+
 export function grouped(c: Collected) {
   const topics = [...new Set(c.items.map((i) => i.topic))].sort((a, b) => (a === 'all' ? -1 : b === 'all' ? 1 : a.localeCompare(b)));
   // one item can sit under several topics (a proposal scoped to two): the totals count distinct ids, not lines

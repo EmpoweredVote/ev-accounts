@@ -41,6 +41,7 @@
     "check:reservations": "node scripts/check-migration-reservations.mjs",
     "rulings": "tsx scripts/rulings/cli.ts",
     "waiting": "tsx scripts/rulings/waiting.ts",
+    "season:ready": "tsx scripts/season-ready/cli.ts",
     "lessons": "tsx scripts/rulings/lessons.ts",
     "check:rulings": "tsx scripts/rulings/cli.ts check",
     "check:deletable": "node scripts/check-worktree-deletable.mjs",
