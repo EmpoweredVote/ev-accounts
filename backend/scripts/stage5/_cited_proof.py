@@ -99,11 +99,105 @@ def url_years(url):
     return YEAR_SEGMENT.findall(urlsplit(url).path)
 
 
-def _edition_year(url, cutoff, which):
-    """Ruling I2: an edition record's cut-off year must be the edition year in its URL path."""
-    ys = url_years(url)
-    if not ys or any(y != cutoff[:4] for y in ys):
+# ---------- dated editions (Task 5; controller ruling R13a) ----------
+# A site that publishes the code by edition year. For each: url(year, key rest) builds the edition's page for a
+# section; cutoff(year) is the date of the last law that edition holds, or None where it is not verified (then neither
+# `locate` nor `prove` uses that edition); year_of reads the edition year from the site's own URL form; start(num) and
+# end are the raw-HTML patterns of the section on that page, from which `locate` takes the anchors (None: not used).
+# Every cut-off was checked on the live site with curl on 2026-12-15, judged by content (never WebFetch):
+#
+# fl  https://www.flsenate.gov/Laws/Statutes says "The Florida Statutes are updated annually after the conclusion of a
+#     regular legislative session, typically published in July/August", and the Preface
+#     (/PublishedContent/Laws/Statutes/Links/Preface_to_the_Florida_Statutes__2025_.pdf) says the standing provisions
+#     "are combined with the laws of a general and permanent nature enacted during the current legislative session.
+#     The final product is the Florida Statutes." So an edition counts from its year's LAST law, which is not June 30:
+#     ch. 2020-183 (HB 7015, "Approved by Governor 9/21/2020" on /Session/Bill/2020/7015) is in the history of s. 119.071
+#     in the 2020 edition (/Laws/Statutes/2020/119.071). The dates below are the latest "Chapter No." action of the
+#     year's sessions held before July 31 (LegiScan datasets on disk), each at or after the governor's approval:
+#     /Session/Bill/2019/385 "Approved by Governor 7/8/2019"; 2020/7015 9/21/2020; 2021/1944 "Last Action: 7/6/2021 -
+#     Chapter No. 2021-191"; 2023/16 7/10/2023; 2024/1577 7/2/2024; 2025/1195 "Approved by Governor 7/23/2025"; 2026/14
+#     7/1/2026. Where the year's last law came before June 30 (2018: 2018-04-09; 2022: 2022-06-29) June 30 is kept: no
+#     session met in between. Years before 2018 are not verified.
+FL_CUTOFF = {2018: '2018-06-30', 2019: '2019-07-08', 2020: '2020-09-21', 2021: '2021-07-08', 2022: '2022-06-30',
+             2023: '2023-07-10', 2024: '2024-07-02', 2025: '2025-07-23', 2026: '2026-07-01'}
+# mn  Each edition's Preface (https://www.revisor.mn.gov/statutes/<year>/document/misc/Preface/, a PDF) names the
+#     sessions it holds. 2017 and 2019: "enacted at the <year> Regular Session and the <year> First Special Session"; 2021: "the 2020
+#     Seventh Special Session ... the 2021 Regular Session and the 2021 First Special Session"; 2023: "the 2023 Regular
+#     Session"; 2025: "the 2025 Regular Session and the 2025 First Special Session"; 2018, 2022, 2024, 2026: "in force or to be
+#     in force after the <year> regular session". All end by July 31 except 2020: "after the 2020 regular session and
+#     the 2020 first, second, third, fourth, and fifth special sessions". Laws 2020, 5th Sp. Sess. chapters 2 to 4 were
+#     "Signed by the governor October 21, 2020" (/laws/2020/5/Session+Law/Chapter/2/ to /4/): 2020's cut-off is then.
+MN_CUTOFF = {y: f'{y}-07-31' for y in range(2017, 2027)}
+MN_CUTOFF[2020] = '2020-10-21'
+# us  uscode.house.gov serves no edition pages today ("currently operating in a temporary format"; view.xhtml answers
+#     404), so the annual editions come from govinfo.gov (GPO, also on the federal host list): the link service
+#     /link/uscode/<title>/<section>?year=<y>&link-type=html redirects to /content/pkg/USCODE-<y>-title<t>/html/....
+#     Each page carries the edition's own "currentthrough:" date (18 U.S.C. 922 and 42 U.S.C. 1983 agree for every
+#     year below). 2025: the link service answers 400 (not published).
+US_CUTOFF = {2016: '2017-01-06', 2017: '2018-01-12', 2018: '2019-01-14', 2019: '2020-01-24', 2020: '2021-01-13',
+             2021: '2022-01-02', 2022: '2023-01-05', 2023: '2024-01-03', 2024: '2025-01-06'}
+# or  https://www.oregonlegislature.gov/bills_laws/Pages/ORSarchive.aspx: "The Office of Legislative Counsel compiles
+#     and updates ORS after each odd-numbered year regular session. Each edition of ORS incorporates new statutory
+#     provisions and amendments to statutory provisions passed by the Legislative Assembly in the preceding two
+#     years." The archive editions are one PDF per chapter, /bills_laws/Archive/<year>ors<chapter>.pdf (2017, 2019,
+#     2021, 2023 load; 2025 is the current HTML edition, /bills_laws/ors/ors<chapter>.html). Not used: the PDFs are set
+#     in two columns and pdftotext -layout (page_text) interleaves them, so a section's text is not one run of words;
+#     and whether an edition holds the December special sessions of its year is not settled (the 2021 chapter 90 holds
+#     "2020 s.s.3" laws, none of 2021's). cutoff is None, so prove refuses an Oregon edition record.
+OR_WHY = ('Oregon archive editions are two-column PDFs that page_text interleaves, and their cut-offs are not verified '
+          '(spec "Limits and what we tried", Oregon)')
+EDITION_SITES = {
+    'fl': {'url': lambda y, s: f'https://www.flsenate.gov/Laws/Statutes/{y}/{s}', 'cutoff': FL_CUTOFF.get,
+           'year_of': re.compile(r'/Laws/Statutes/(\d{4})/'),
+           'start': lambda n: rf'<span class="SectionNumber">\s*{re.escape(n)}(?:&#x2003;|&#8195;|&nbsp;|\u2003|\s)*</span>',
+           'end': r'<div class="History">.*?</div>'},
+    'mn': {'url': lambda y, s: f'https://www.revisor.mn.gov/statutes/{y}/cite/{s}', 'cutoff': MN_CUTOFF.get,
+           'year_of': re.compile(r'/statutes/(\d{4})/cite/'),
+           'start': lambda n: rf'<h1 class="shn">\s*{re.escape(n)}\s+', 'end': r'<div class="history"[^>]*>.*?</div>'},
+    'us': {'url': lambda y, s: 'https://www.govinfo.gov/link/uscode/{}/{}?year={}&link-type=html'.format(*s.split('-', 1), y),
+           'cutoff': US_CUTOFF.get, 'year_of': re.compile(r'[?&]year=(\d{4})(?:&|$)|/USCODE-(\d{4})-'),
+           'start': lambda n: rf'<h3 class="section-head">\s*(?:&sect;|§)\s*{re.escape(n)}\.\s*', 'end': r'<!-- field-end:sourcecredit -->'},
+    'or': {'url': lambda y, s: f'https://www.oregonlegislature.gov/bills_laws/Archive/{y}ors{int(s.split(".")[0]):03d}.pdf',
+           'cutoff': lambda y: None, 'year_of': re.compile(r'/Archive/(\d{4})ors'), 'start': None, 'end': None, 'why_none': OR_WHY},
+}
+
+
+def edition_year(state, url):
+    """The edition year a URL names: by the site's own form for an EDITION_SITES state (govinfo's ?year=, so a 4-digit
+    section such as 42 U.S.C. 1983 is not read as a year), else its single 4-digit path segment; None when unclear."""
+    site = EDITION_SITES.get(state)
+    m = site and site['year_of'].search(url)
+    if m: return next(g for g in m.groups() if g)
+    ys = sorted(set(url_years(url)))
+    return ys[0] if len(ys) == 1 else None
+
+
+def _edition_year(url, cutoff, which, state=''):
+    """Ruling I2: an edition record's cut-off year must be the year the edition its URL names is cut off in: the edition
+    year itself, or for an EDITION_SITES state the year of the site's own cut-off (a US Code edition is current through
+    January of the next year: the 2018 edition's is 2019-01-14; found by the live run of locate, 2026-12-15)."""
+    site = EDITION_SITES.get(state)
+    m = site and site['year_of'].search(url)
+    ys = [next(g for g in m.groups() if g)] if m else url_years(url)
+    def cut_year(y):
+        c = site['cutoff'](int(y)) if site else None
+        return c[:4] if c else y
+    if not ys or any(cut_year(y) != cutoff[:4] for y in ys):
         raise ProofError(f'{which} URL names edition year(s) {ys or "none"}, not the cut-off year {cutoff[:4]}: {url}')
+
+
+def _site_cutoff(state, url, cutoff, which):
+    """Ruling R13a: for an EDITION_SITES state the record's cut-off must be the site's own for the edition year in the
+    URL; the day is never taken from the record."""
+    site = EDITION_SITES.get(state)
+    if not site: return
+    y = edition_year(state, url)
+    want = site['cutoff'](int(y)) if y else None
+    if want is None:
+        raise ProofError(f'no verified cut-off for the {state} {y or "?"} edition in EDITION_SITES: {which} is not proof'
+                         + (f' ({site["why_none"]})' if site.get('why_none') else ''))
+    if cutoff != want:
+        raise ProofError(f'{which}\'s cut-off {cutoff} is not the {state} {y} edition\'s cut-off {want} (EDITION_SITES, from the site\'s own statement)')
 
 
 def _need(loc, *fields):
@@ -137,9 +231,15 @@ CURRENT_PAGE = {
     'ut': re.compile(r'^https?://le\.utah\.gov/xcode/Title\w+/Chapter\w+/[\w-]+\.html$'),
 }
 HISTORY_CHARS = 2000   # a history block longer than this, with no end marker, is refused (fix round 2)
-# Where the page itself ends a section's history, besides the next section heading (fix round 1, C1). Maine's page goes
+# Where a site's page goes on, after a section's history, to page furniture that is not history: the history block ends
+# at the marker, else at the end of the page (fix rounds 1 and 2; there is no cut at a next heading). Maine's page goes
 # on to "The Revisor's Office cannot provide legal advice ... Data for this page extracted on 10/05/2026" (live,
 # 2026-12-15): without this marker that 2026 date would refuse every Maine bill before 2026.
+# Kentucky needs none (controller ruling R13c, checked live 2026-12-15): a KRS section is a one-page PDF
+# (statute.aspx?id=48603 is KRS 237.115, id=49020 KRS 275.345) that ends with "Effective: ...", "History: ..." and the
+# section's own notes ("Legislative Research Commission Note (7/15/2010) ...", "2026-2028 Budget Reference. See ...
+# 2026 Ky. Acts ch. 168 ..."), with no furniture after them, so the page end closes the block. The notes are about the
+# section (a budget act can suspend it), so they stay in the block and their years count.
 HISTORY_END = {'me': ["The Revisor's Office cannot provide legal advice"]}
 
 
@@ -254,13 +354,16 @@ def prove_edition(loc, bill_date, pages, ds_root):
     _need(loc, 'citation_key', 'url', 'start_words', 'end_words', 'cutoff')
     bill_date, cutoff = _day(bill_date, 'bill_date'), _day(loc['cutoff'], 'cutoff')
     if not cutoff < bill_date: raise ProofError(f'edition N\'s cut-off {cutoff} is not before the bill ({bill_date})')
-    num = section_number(loc['citation_key'])
-    _edition_year(loc['url'], cutoff, 'edition N')
+    num, state = section_number(loc['citation_key']), loc['citation_key'].split(':')[0]
+    _edition_year(loc['url'], cutoff, 'edition N', state)
     if loc.get('url2'):
         if loc['url2'].strip() == loc['url'].strip(): raise ProofError('url2 is the same URL as url: one page cannot bracket a date')
-        if loc.get('cutoff2'): _edition_year(loc['url2'], _day(loc['cutoff2'], 'cutoff2'), 'edition N+1')
-        if not int(url_years(loc['url2'])[0] if url_years(loc['url2']) else 0) > int(url_years(loc['url'])[0]):
-            raise ProofError(f'edition N+1\'s year {url_years(loc["url2"]) or "none"} is not after edition N\'s {url_years(loc["url"])}')
+        if loc.get('cutoff2'): _edition_year(loc['url2'], _day(loc['cutoff2'], 'cutoff2'), 'edition N+1', state)
+        y1, y2 = edition_year(state, loc['url']), edition_year(state, loc['url2'])
+        if not int(y2 or 0) > int(y1 or 0):
+            raise ProofError(f'edition N+1\'s year {y2 or "none"} is not after edition N\'s {y1 or "none"}')
+    _site_cutoff(state, loc['url'], cutoff, 'edition N')
+    if loc.get('url2') and loc.get('cutoff2'): _site_cutoff(state, loc['url2'], loc['cutoff2'], 'edition N+1')
     text, saved = _save(loc, pages, loc['url'], cutoff)
     words = extract(text, num, loc['start_words'], loc['end_words'], SECTION_CAP)
     proof = {'kind': 'edition', 'from': cutoff, 'url': loc['url']}
@@ -281,7 +384,6 @@ def prove_edition(loc, bill_date, pages, ds_root):
                     return _version(loc, bill_date, {**proof, 'detail': f'editions with cut-offs {cutoff} and {cutoff2}, same wording', 'url2': loc['url2']},
                                     words, saved, covers_until=cutoff2)
                 why.append(f'the wording of edition N ({cutoff}) and N+1 ({cutoff2}) differ')
-    state = loc['citation_key'].split(':')[0]
     active = sessions_active(state, cutoff, bill_date, ds_root)
     if active is None: raise ProofError(f'bracket: {"; ".join(why)}; no-session rule: {session_coverage(state, cutoff, bill_date, ds_root)[1]}')
     if active: raise ProofError(f'bracket: {"; ".join(why)}; no-session rule: sessions with a bill action between {cutoff} and {bill_date}: {", ".join(active)}')
@@ -413,6 +515,23 @@ def add_cited_by(store, scope, key, bill):
 
 
 def dead_end_prefix(key, bill, bill_date): return f'cited-law {key} for {bill} ({bill_date or "no date"}): '
+
+
+def recent_dead_end(store, key, bill, bill_date, now=None):
+    """The date of a dead end on file for (key, bill, bill_date) younger than DEAD_END_DAYS, or None: `locate` does not
+    look such a need up again, and an older one counts as absent (retried after one season)."""
+    f = os.path.join(store, 'dead-ends.jsonl'); now = now or today()
+    if not os.path.exists(f): return None
+    pre, got = dead_end_prefix(key, bill, bill_date), []
+    for line in open(f).read().splitlines():
+        try: d = json.loads(line)
+        except ValueError: continue
+        if not str(d.get('query_or_url') or '').startswith(pre): continue
+        at = str(d.get('at') or '')[:10]
+        try: age = (datetime.date.fromisoformat(now) - datetime.date.fromisoformat(at)).days
+        except ValueError: age = 0
+        if age < DEAD_END_DAYS: got.append(at)
+    return max(got) if got else None
 
 
 def append_dead_end(store, scope, key, bill, bill_date, reason, topic=None, now=None):

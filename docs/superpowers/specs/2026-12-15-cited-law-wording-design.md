@@ -319,6 +319,19 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
   action ... pre-filing counts too"), kept as built. Ideas not tried (each needs Chris's ruling): ignore
   chapter-number, approval and veto actions of a session whose laws edition N already includes; or move the
   edition's cut-off to the date of its last chapter law.
+- **An edition's cut-off is the date of its last law, not June 30** (Task 5, `locate`, 2026-12-15). flsenate.gov says
+  the statutes are "updated annually after the conclusion of a regular legislative session, typically published in
+  July/August", and its Preface says the standing provisions "are combined with the laws of a general and permanent
+  nature enacted during the current legislative session". Governors approve laws into July and later: HB 385 (2019)
+  "Approved by Governor 7/8/2019", HB 7015 (2020) "Approved by Governor 9/21/2020", HB 1195 (2025) "Approved by
+  Governor 7/23/2025" (`/Session/Bill/<year>/<number>`), and ch. 2020-183 (HB 7015) is in the history of s. 119.071
+  in the **2020** edition. So `EDITION_SITES['fl']` holds one date per year, 2018–2026 (the year's latest "Chapter
+  No." action, each checked against the bill pages), and none before 2018 (not verified: no `locate` pattern, and
+  `prove` refuses an edition record for those years). Re-measured on the gun-policy datasets: the window
+  2019-07-08..2019-08-16 now holds no action (it held 29 from 2019-07-01 to 2019-07-08 with a June 30 cut-off), so
+  FL-H-6009-2020 passes the no-session rule; the 2024-07-02..2025-01-14 window is still refused (session 2059's copy
+  is dated 2024-12-22). A year after 2026 needs its date added from the live site before Florida editions of it are
+  used.
 - **A dataset copy must be shown to be dated on or after `bill_date`** (fix round 1, I3). What records it on disk
   (gun-policy `ds`, 2026-12-15): every LegiScan folder's `<session>/hash.md5` equals the `_lists` entry's
   `dataset_hash` (259 of the 260 folders with a `.legiscan.json`; the other is marked `partial`; that entry's `dataset_date` is the build date of the
@@ -328,13 +341,60 @@ SC-S-1338-2023, SC-S-145-2025), KY-HB-529-2020 likely, UT-SB-14-2025 unclear, 6 
   is refused for that reason too. Not tried: treating a `sine_die` session whose last action is before its
   `dataset_date` as complete for any later window (needs a ruling).
 
+### Minnesota: the 2020 edition runs to October
+- Each edition's Preface (`revisor.mn.gov/statutes/<year>/document/misc/Preface/`) names the sessions it holds. All
+  end by July 31 except 2020: "after the 2020 regular session and the 2020 first, second, third, fourth, and fifth
+  special sessions"; the fifth's last chapters were "Signed by the governor October 21, 2020". So the 2020 cut-off is
+  2020-10-21, the others July 31 (2017–2026 checked). The 2021 edition also holds the 2020 Seventh Special Session
+  (December 2020).
+
+### Oregon: archive editions are listed, not used
+- The ORS archive editions are one PDF per chapter, `oregonlegislature.gov/bills_laws/Archive/<year>ors<chapter>.pdf`
+  (2017, 2019, 2021, 2023 load; 2025 is the current HTML edition), compiled "after each odd-numbered year regular
+  session" and incorporating what passed "in the preceding two years" (ORSarchive.aspx, 2026-12-15).
+- They are set in two columns. `page_text` runs `pdftotext -layout`, which interleaves the columns line by line, so a
+  section's words are not one run between two anchors (`2023ors166.pdf`, ORS 166.377: each line mixes 166.377 with
+  166.382). The wording shown would mix two sections. And whether an odd-year edition holds that year's December
+  special session is not settled (the 2021 chapter 90 holds "2020 s.s.3" laws and none of 2021's two special
+  sessions). So Oregon's cut-off is left unverified: `locate` sends Oregon to the collector, and `prove` refuses an
+  Oregon edition record.
+- Not tried: `pdftotext` without `-layout` (reading order) or with `-x/-W` column crops; the current HTML edition's
+  bracketed history (`[2021 c.520 §2]`) as a `history` proof, which needs an Oregon `CURRENT_PAGE` form.
+
+### US Code: editions come from govinfo.gov, not uscode.house.gov
+- uscode.house.gov "is currently operating in a temporary format" (2026-12-15): `view.xhtml` edition URLs answer 404
+  with that notice. The annual editions are on govinfo.gov (also on the federal host list): the link service
+  `/link/uscode/<title>/<section>?year=<y>&link-type=html` redirects to the edition's page. Each page carries the
+  edition's own `currentthrough:` date (2016 edition: 2017-01-06 ... 2024 edition: 2025-01-06; 18 U.S.C. 922 and
+  42 U.S.C. 1983 agree). The 2025 edition is not published (the link service answers 400).
+- An edition is current through January of the next year, so its cut-off year is not its edition year. The Task 4
+  year check (ruling I2) refused every US edition record until it read the site's own cut-off year (found by the
+  live `locate` run; pinned in `cited_proof_edition_cutoff_from_the_site`).
+
 ### Utah: older versions are not plain pages
 - `le.utah.gov/xcode/...` loads its sections and their dated versions through scripts; plain fetches return the
   page shell. Not tried: the site's own version-history data source behind `code.js`, or a browser fetch.
 
 ### Kentucky
-- KRS section pages carry a "History" line, which should make the `history` proof work; the page for KRS 237.115
-  was not found by hand in the check (the site's ids are not the section numbers). Left to the collector.
+- KRS section pages carry a "History" line, which should make the `history` proof work. The ids are not the section
+  numbers: KRS 237.115 is `apps.legislature.ky.gov/law/statutes/statute.aspx?id=48603` (found 2026-12-15 through the
+  chapter 237 list, `chapter.aspx?id=38384`). Left to the collector.
+- Each section is a one-page PDF that ends with "Effective:", "History:" and the section's own notes, with no page
+  furniture after them, so no `HISTORY_END` marker is needed: the page end closes the history block. But KRS
+  237.115's page ends "2026-2028 Budget Reference. See State/Executive Branch Budget, 2026 Ky. Acts ch. 168, Pt. III,
+  36 at 2164." That 2026 is in the block, so its `history` proof refuses every bill before 2027, KY-HB-529-2020
+  included. The note is kept in the block on purpose: a budget act can suspend a section. Not tried: a ruling on
+  whether a budget reference counts as a change to the section's wording.
+
+### South Carolina: step 2a finds no act today
+- `locate` reads an act from the store only when its enrolled instrument has a saved copy that matches its sha256.
+  SC-H-3594-2024 (Act 111 of 2024) is `enrolled` but has no `saved_copy` (method `webfetch`), so the three "Act 111
+  of 2024 is repealed" bills go to the collector.
+- The live enrolled page (`scstatehouse.gov/sess125_2023-2024/bills/3594.htm`) heads the act "(A111, R121, H3594) AN
+  ACT ...", and "Act No. 111" sits 355 characters before "AN ACT", past the 300-character heading window, so the
+  cited number is not found in the heading and `prove` would refuse that page as it stands. `locate` checks this on
+  the saved copy and falls to the collector rather than write a record `prove` refuses. Not tried: accepting the
+  `A<n>` act designation in the heading test for South Carolina acts.
 
 ### `bill_date`: the Open States conversions on disk carry no text dates
 - `cited_law.py needs` over the 21 gun-policy tables (2026-12-15, first run) printed `NO DATE` for 33 of the 120

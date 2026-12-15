@@ -4,6 +4,8 @@ sections; later steps look up and prove their wording from before the bill.
 
 usage: python3 -I scripts/stage5/cited_law.py needs --table <bill-table-xx.json> (--flagged | --all | --bills <ids> | --truth <tsv>)
                                                     [--store <dir>] [--ds <dir>] [--dates <tsv>] [--state xx] --out <needs.tsv> [--audit]
+       python3 -I scripts/stage5/cited_law.py locate --needs <needs.tsv> --out <run dir> [--store <dir>] [--tries-file <file>]
+                                                    [--saved-root <dir>] [--worktree <dir>]
        python3 -I scripts/stage5/cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>]
                                                     [--topic <key>]
 
@@ -52,6 +54,35 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
            scanned on stdout as `HIT|MISS <bill> <first 120 characters>`. A chosen bill with no instrument file is
            printed `NO INSTRUMENT <bill>`. Exit 0; 2 on a usage error.
 
+locate     For each need of --needs (one per bill and citation_key) with a bill_date, no version on file in --store that
+           covers() that date (printed `COVERED <bill> <key>`), no dead end for that key, bill and date younger than 183
+           days (`DEAD END ON FILE <bill> <key> (<at>)`) and no located record already in <run>/located (`ON FILE`),
+           decides where its wording from before the bill can be read, in this order (spec step 2):
+             a. act-repeal: the store's one enrolled instrument whose title names the act (Act N, its id or title of the
+                act's year) and whose saved copy (provenance.saved_copy, relative to --saved-root, default
+                ~/Documents/GitHub) matches its sha256 on record. The anchors run from the copy's "AN ACT" to its last
+                "Ratified|Approved the Nth day of Month, YYYY." line; act_date is the latest such date (the act's year
+                only); the URL is the instrument's first URL on the state's official host list. Checked with extract()
+                on the copy, so a copy whose heading does not carry the act number is not used.
+             b. a state in _cited_proof.EDITION_SITES with a section pattern (fl, mn, us): edition N, the latest edition
+                whose verified cut-off is before bill_date, and N+1. The script fetches edition N's page into
+                <run>/pages and takes the anchors from the site's section heading pattern (the first and last words of
+                the section's text, made longer until each occurs once on the page and extract() accepts them). N+1 is
+                left out when it has no verified cut-off (not published) or its page does not hold the section's
+                heading (prove then tries the no-session rule). In test mode (STAGE5_TEST=1) STAGE5_TEST_PAGES=<dir>
+                serves <dir>/<host>/<path>[__<query>] in place of the live page.
+             c. anything else: one collector prompt per citation_key, <run>/collect/<key>.md, filled from
+                templates/stage5-cited-law-collector-prompt.md (the key's earliest bill_date, the state's official
+                hosts, the file it writes: <run>/located/<key>.json), and one row of <run>/collect/jobs.tsv
+                (`collect-<key>  <prompt>  sonnet  WebSearch,WebFetch,Write`, the header wave.py reads). A state with
+                no official hosts listed gets no job (`NO HOSTS`): prove writes its dead end.
+           (a) and (b) write <run>/located/<key>@<bill_date>.json (the flat record prove reads) and print `LOCATED`; a
+           failed (a) or (b) prints `NO STORE ACT|PATTERN FAILED <key>@<date>: <why>` and falls to (c).
+           The runaway guard: --tries-file (default <run>/tries.json) counts the collector jobs written for each key
+           across re-runs. A key that already has GUARD_TRIES (2) and still needs a job is a fault: `GUARD <key>` on
+           stderr, exit 3, and nothing is written (no record, prompt, job or count). Prints the wave.py command to run
+           next. Exit 0; 2 on a broken needs file; 3 on the guard.
+
 prove      For each need of --needs (one per bill and citation_key; a repeated pair is proven once), in order:
              1. the store (--store, default this checkout's source store): a version of law/<scope-dir>/<key>.json that
                 covers() the bill's date is REUSED and the bill joins cited_by.
@@ -68,11 +99,13 @@ prove      For each need of --needs (one per bill and citation_key; a repeated p
            <key>: <reason>` (plus ` (already on file)`). Exit 0; 2 on a broken input (a needs file without the header or
            with a row that does not parse, or a --located that is not a readable folder).
 """
-import csv, glob, json, os, re, sys
+import csv, glob, hashlib, json, os, re, sys
+from urllib.parse import urlsplit
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts
 import bill_table
 import _cited_proof
+from _cited_page import ALLOWED_HOSTS, ProofError, extract, fetch, host_ok, page_text
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = ('cited_law.py needs --table <bill-table-xx.json> (--flagged | --all | --bills <ids> | --truth <tsv>) [--store <dir>] '
@@ -390,6 +423,19 @@ def needs_cmd():
 PROVE_USAGE = 'cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>] [--topic <key>]'
 
 
+def load_needs(needs_f, cmd):
+    """The rows of a needs file, or exit 2: an unreadable file, a header that is not COLS, a row that does not parse."""
+    try:
+        rows = list(csv.DictReader(open(needs_f), delimiter='\t'))
+        head = open(needs_f).readline().rstrip('\n').split('\t')
+    except OSError as e: print(f'cited_law {cmd}: cannot read {needs_f}: {e}', file=sys.stderr); sys.exit(2)
+    if head != COLS: print(f'cited_law {cmd}: {needs_f} is not a needs file (header {head}, want {COLS})', file=sys.stderr); sys.exit(2)
+    bad = [i + 2 for i, r in enumerate(rows) if None in r or any(r.get(c) is None for c in COLS) or not (r['bill'] or '').strip()
+           or not (r['citation_key'] or '').strip() or not (r['scope'] or '').strip()]
+    if bad: print(f'cited_law {cmd}: {needs_f} does not parse at line(s) {bad[:10]} (want {len(COLS)} tab-separated fields)', file=sys.stderr); sys.exit(2)
+    return rows
+
+
 def located_record(located, key, bill_date):
     """The located record for key: <key>@<bill_date>.json first (a record for that bill's date), then <key>.json; None
     when neither exists. A file that is not a JSON object for this key raises ProofError."""
@@ -409,14 +455,7 @@ def prove_cmd():
     needs_f = opt('--needs', required=True, usage=PROVE_USAGE); located = opt('--located', required=True, usage=PROVE_USAGE)
     research = opt('--research', required=True, usage=PROVE_USAGE)
     store, ds, topic = opt('--store', bill_table.STORE), opt('--ds'), opt('--topic')
-    try:
-        rows = list(csv.DictReader(open(needs_f), delimiter='\t'))
-        head = open(needs_f).readline().rstrip('\n').split('\t')
-    except OSError as e: print(f'cited_law prove: cannot read {needs_f}: {e}', file=sys.stderr); sys.exit(2)
-    if head != COLS: print(f'cited_law prove: {needs_f} is not a needs file (header {head}, want {COLS})', file=sys.stderr); sys.exit(2)
-    bad = [i + 2 for i, r in enumerate(rows) if None in r or any(r.get(c) is None for c in COLS) or not (r['bill'] or '').strip()
-           or not (r['citation_key'] or '').strip() or not (r['scope'] or '').strip()]
-    if bad: print(f'cited_law prove: {needs_f} does not parse at line(s) {bad[:10]} (want {len(COLS)} tab-separated fields)', file=sys.stderr); sys.exit(2)
+    rows = load_needs(needs_f, 'prove')
     if not os.path.isdir(located) or not os.access(located, os.R_OK | os.X_OK):
         print(f'cited_law prove: --located {located} is not a readable folder', file=sys.stderr); sys.exit(2)
     seen, n = set(), {'PROVEN': 0, 'REUSED': 0, 'DEAD END': 0}
@@ -442,8 +481,188 @@ def prove_cmd():
     print(f"cited_law prove: {len(seen)} needs, {n['PROVEN']} proven, {n['REUSED']} reused, {n['DEAD END']} dead ends -> {store}", file=sys.stderr)
 
 
+LOCATE_USAGE = ('cited_law.py locate --needs <needs.tsv> --out <run dir> [--store <dir>] [--tries-file <file>] [--saved-root <dir>] '
+                '[--worktree <dir>]')
+GUARD_TRIES = 2          # collector jobs per citation key across re-runs; one more is a fault (spec "Where it runs", Spend)
+COLLECT_MODEL, COLLECT_TOOLS = 'sonnet', 'WebSearch,WebFetch,Write'
+COLLECT_TEMPLATE = 'stage5-cited-law-collector-prompt.md'
+JOB_COLS = ['name', 'prompt_file', 'model', 'tools']   # wave.py's jobs.tsv header
+SAVED_ROOT = os.path.expanduser('~/Documents/GitHub')   # a saved_copy path is relative to it (as bill_readers.SAVED_ROOT)
+EDITION_SITES = _cited_proof.EDITION_SITES   # the dated-edition sites (fl, mn, us; or listed, not used): in _cited_proof, which prove checks against
+ACT_KEY = re.compile(r'^([a-z]{2}):act-(\d+)-(\d{4})$')
+ACT_LINE = re.compile(r'\b(?:Ratified|Approved)\s+the\s+\d{1,2}(?:st|nd|rd|th)?\s+day\s+of\s+[A-Z][a-z]+,?\s+\d{4}\.')
+ANCHOR_WORDS = (8, 12, 16, 24, 32)   # anchor lengths tried, shortest first, until each occurs once on the page
+
+
+def _anchors(text, num, words, cap):
+    """(start_words, end_words): the first and last words of a section's text, made longer until extract() accepts them
+    on the page text (each once, in order, the cited number in the heading). ProofError when no length works."""
+    why = 'the section has no words'
+    for w in ANCHOR_WORDS:
+        w = min(w, max(1, len(words) // 2))
+        sw, ew = ' '.join(words[:w]), ' '.join(words[-w:])
+        try: extract(text, num, sw, ew, cap); return sw, ew
+        except ProofError as e: why = str(e)
+    raise ProofError(f'no anchors found: {why}')
+
+
+def act_from_store(store, scope, key, saved_root):
+    """(located act record, None) for an Act N of YYYY the store holds as an enrolled instrument with a saved copy (spec
+    step 2a), or (None, why not)."""
+    m = ACT_KEY.match(key)
+    if not m: return None, f'{key} is not an act key'
+    state, n, year = m.groups()
+    names = re.compile(rf'\bAct\s+(?:No\.?\s*)?{n}\b', re.I)
+    cands = []
+    for f in sorted(glob.glob(os.path.join(store, 'instruments', scope.replace(':', '-'), '*.json'))):
+        try: inst = json.load(open(f))
+        except (OSError, ValueError): continue
+        title = inst.get('title') or ''
+        if inst.get('version') != 'enrolled' or not names.search(title): continue
+        if not (str(inst.get('id') or '').endswith('-' + year) or re.search(rf'\bof {year}\b', title)): continue
+        cands.append(inst)
+    if not cands: return None, f'no enrolled instrument in the store names Act {n} of {year}'
+    if len(cands) > 1: return None, f'{len(cands)} enrolled instruments name Act {n} of {year} ({", ".join(i["id"] for i in cands)}): which is the act is not known'
+    inst = cands[0]; sc = (inst.get('provenance') or {}).get('saved_copy') or {}
+    rel = sc.get('path')
+    if not rel: return None, f'{inst["id"]} has no saved copy'
+    path = rel if os.path.isabs(rel) else os.path.join(saved_root, rel)
+    if not os.path.exists(path): return None, f'the saved copy of {inst["id"]} is not on this machine ({rel})'
+    if hashlib.sha256(open(path, 'rb').read()).hexdigest() != sc.get('sha256'): return None, f'the saved copy of {inst["id"]} does not match its sha256 on record'
+    urls = [u for u in inst.get('urls') or [] if host_ok(state, u)]
+    if not urls: return None, f'{inst["id"]} has no URL on the {state} list of official hosts'
+    try: text = page_text(path)[0]
+    except ProofError as e: return None, str(e)
+    a, ends = re.search(r'\bAN ACT\b', text), list(ACT_LINE.finditer(text))
+    if not a or not ends or ends[-1].start() < a.start(): return None, f'the saved copy of {inst["id"]} has no "AN ACT" title before a "Ratified|Approved the ... day of ..." line'
+    dates = sorted(d for x in ends for d in _cited_proof.full_dates(x.group(0)))
+    if not dates or dates[-1][:4] != year: return None, f'the act\'s dates {dates} are not in {year}'
+    ew = ends[-1].group(0)
+    for w in ANCHOR_WORDS:
+        sw = ' '.join(text[a.start():].split(' ')[:w])
+        try: extract(text, n, sw, ew, _cited_proof.ACT_CAP); break
+        except ProofError as e: why = str(e)
+    else: return None, f'the saved copy of {inst["id"]}: {why}'
+    return {'citation_key': key, 'kind': 'act', 'url': urls[0], 'start_words': sw, 'end_words': ew, 'act_date': dates[-1]}, None
+
+
+def _edition_page(url, pages, name, state):
+    """(raw HTML, page text) of an edition page fetched into pages. In test mode (STAGE5_TEST=1) STAGE5_TEST_PAGES=<dir>
+    serves <dir>/<host>/<path>[__<query>] in place of the live page, with the real URL as the effective URL (so the host
+    check still runs)."""
+    root = os.environ.get('STAGE5_TEST_PAGES') if os.environ.get('STAGE5_TEST') == '1' else None
+    if not root: path, _ = fetch(url, pages, name, state)
+    else:
+        u = urlsplit(url)
+        local = os.path.join(root, u.hostname or '', u.path.lstrip('/')) + ('__' + re.sub(r'[^\w.=-]', '_', u.query) if u.query else '')
+        old = os.environ.get('STAGE5_TEST_EFFECTIVE'); os.environ['STAGE5_TEST_EFFECTIVE'] = url
+        try: path, _ = fetch('file://' + local, pages, name, state)
+        finally:
+            if old is None: os.environ.pop('STAGE5_TEST_EFFECTIVE', None)
+            else: os.environ['STAGE5_TEST_EFFECTIVE'] = old
+    return open(path, 'rb').read().decode('utf-8', 'replace'), page_text(path)[0]
+
+
+def _section_words(raw, num, site):
+    """The words of the section's text on an edition page, by the site's heading pattern: from after the heading's number
+    to the end pattern (Florida's History line, Minnesota's history block, the US Code's source credit)."""
+    from bill_readers import html_marked
+    m = re.search(site['start'](num), raw)
+    if not m: raise ProofError(f'the page has no section heading for {num} (the site\'s pattern)')
+    e = re.compile(site['end'], re.S).search(raw, m.end())
+    if not e: raise ProofError(f'the section {num} has no end on the page (the site\'s pattern)')
+    words = re.sub(r'\s+', ' ', html_marked(raw[m.end():e.end()])).strip().split(' ')
+    return [w for w in words if w]
+
+
+def edition_from_pattern(key, bill_date, pages):
+    """(located edition record, note) from the fixed URL pattern of an EDITION_SITES state (spec step 2b), or (None, why)."""
+    state, rest = key.split(':', 1); site = _cited_proof.EDITION_SITES[state]
+    if not site.get('start'): return None, site.get('why_none') or f'no section pattern for {state}'
+    num, base = _cited_proof.section_number(key), key.replace(':', '-')
+    N = next((y for y in range(int(bill_date[:4]), int(bill_date[:4]) - 4, -1) if (site['cutoff'](y) or '9') < bill_date), None)
+    if N is None: return None, f'no {state} edition with a verified cut-off before {bill_date} (EDITION_SITES)'
+    url = site['url'](N, rest)
+    try:
+        raw, text = _edition_page(url, pages, f'{base}@{N}.html', state)
+        sw, ew = _anchors(text, num, _section_words(raw, num, site), _cited_proof.SECTION_CAP)
+    except ProofError as e: return None, f'edition {N} ({url}): {e}'
+    rec = {'citation_key': key, 'kind': 'edition', 'url': url, 'start_words': sw, 'end_words': ew, 'cutoff': site['cutoff'](N)}
+    c2, url2 = site['cutoff'](N + 1), site['url'](N + 1, rest)
+    if not c2: return rec, f'edition {N + 1} left out: no verified cut-off (not published)'
+    try:
+        raw2, _ = _edition_page(url2, pages, f'{base}@{N + 1}.html', state)
+        if not re.search(site['start'](num), raw2): raise ProofError(f'the page has no section heading for {num}')
+    except ProofError as e: return rec, f'edition {N + 1} left out ({url2}): {e}'
+    rec.update(url2=url2, cutoff2=c2)
+    return rec, None
+
+
+def locate_cmd():
+    import stage5_prompts as sp
+    needs_f = opt('--needs', required=True, usage=LOCATE_USAGE)
+    R = os.path.abspath(opt('--out', required=True, usage=LOCATE_USAGE))
+    store, saved_root = opt('--store', bill_table.STORE), opt('--saved-root', SAVED_ROOT)
+    located, collect, pages = (os.path.join(R, d) for d in ('located', 'collect', 'pages'))
+    tries_f = opt('--tries-file') or os.path.join(R, 'tries.json')
+    rows = load_needs(needs_f, 'locate')
+    try: tries = json.load(open(tries_f)) if os.path.exists(tries_f) else {}
+    except (OSError, ValueError) as e: print(f'cited_law locate: {tries_f} is unreadable: {e}', file=sys.stderr); sys.exit(2)
+    records, jobs, seen, done = {}, {}, set(), set()
+    for r in rows:
+        bill, scope, key, d, kind = (r[c].strip() for c in ('bill', 'scope', 'citation_key', 'bill_date', 'kind'))
+        if (bill, key) in seen: continue
+        seen.add((bill, key)); state, base = key.split(':')[0], key.replace(':', '-')
+        if not d: print(f'NO DATE {bill} {key}: prove writes its dead end'); continue
+        law = _cited_proof.load_law(store, scope, key)
+        if law and any(_cited_proof.covers(v, d) for v in law['versions']): print(f'COVERED {bill} {key}'); continue
+        at = _cited_proof.recent_dead_end(store, key, bill, d)
+        if at: print(f'DEAD END ON FILE {bill} {key} ({at})'); continue
+        if any(os.path.exists(os.path.join(located, n)) for n in (f'{base}@{d}.json', f'{base}.json')): print(f'ON FILE {key}@{d}'); continue
+        if (key, d) in done: continue
+        done.add((key, d))
+        rec, why, how = None, None, ''
+        if kind == 'act-repeal': rec, why = act_from_store(store, scope, key, saved_root); how = 'NO STORE ACT'
+        elif state in _cited_proof.EDITION_SITES: rec, why = edition_from_pattern(key, d, pages); how = 'PATTERN FAILED'
+        if rec:
+            records[f'{base}@{d}.json'] = rec
+            print(f"LOCATED {key}@{d} {rec['kind']}: {rec['url']}" + (f" and {rec['url2']}" if rec.get('url2') else '') + (f' ({why})' if why else ''))
+            continue
+        if why: print(f'{how} {key}@{d}: {one_line(why)}')
+        if not ALLOWED_HOSTS.get(state): print(f'NO HOSTS {key}: no official hosts are listed for {state} (_cited_page.ALLOWED_HOSTS): prove writes its dead end'); continue
+        j = jobs.setdefault(key, {'scope': scope, 'citation': r['citation'].strip(), 'dates': set()}); j['dates'].add(d)
+    over = sorted(k for k in jobs if tries.get(k, 0) >= GUARD_TRIES)
+    if over:
+        for k in over:
+            print(f'GUARD {k}: {tries[k]} collector jobs were already written for it ({tries_f}) and it still has no located record, '
+                  f'proof or dead end. A fault, not a search to repeat: nothing written, nothing spent.', file=sys.stderr)
+        sys.exit(3)
+    os.makedirs(located, exist_ok=True); os.makedirs(collect, exist_ok=True)
+    for name, rec in records.items(): _cited_proof._write(os.path.join(located, name), rec)
+    T = sp.template(sp.worktree(), COLLECT_TEMPLATE) if jobs else ''
+    lines = ['\t'.join(JOB_COLS)]
+    for key, j in sorted(jobs.items()):
+        state, base = key.split(':')[0], key.replace(':', '-')
+        prompt = os.path.join(collect, f'{base}.md')
+        open(prompt, 'w').write(sp.fill(T, {'KEY': key, 'CITATION': j['citation'], 'STATE': f'{state.upper()} ({j["scope"]})',
+                                            'BILL_DATE': min(j['dates']), 'HOSTS': ', '.join(ALLOWED_HOSTS[state]),
+                                            'OUT': os.path.join(located, f'{base}.json')}, COLLECT_TEMPLATE))
+        lines.append('\t'.join([f'collect-{base}', prompt, COLLECT_MODEL, COLLECT_TOOLS]))
+        tries[key] = tries.get(key, 0) + 1
+        print(f'COLLECT {key}: {prompt} (try {tries[key]} of {GUARD_TRIES})')
+    jobs_f = os.path.join(collect, 'jobs.tsv')
+    open(jobs_f, 'w').write('\n'.join(lines) + '\n')
+    if jobs:
+        _cited_proof._write(tries_f, tries)
+        n = max(tries[k] for k in jobs)
+        print(f'NEXT python3 -I scripts/stage5/wave.py {jobs_f} --out {collect}/wave-{n} --add-dir {located}   '
+              f'(a new --out each try: wave.py skips a job whose result is on file)')
+    print(f'cited_law locate: {len(seen)} needs, {len(records)} located records, {len(jobs)} collector jobs -> {R}', file=sys.stderr)
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     if cmd == 'needs': needs_cmd()
     elif cmd == 'prove': prove_cmd()
-    else: print(f'usage: {USAGE}\n       {PROVE_USAGE}', file=sys.stderr); sys.exit(2)
+    elif cmd == 'locate': locate_cmd()
+    else: print(f'usage: {USAGE}\n       {LOCATE_USAGE}\n       {PROVE_USAGE}', file=sys.stderr); sys.exit(2)
