@@ -1543,12 +1543,12 @@ def bill_readers_calibrate_holds_bills_both_readers_cannot_read(t):
     """Both readers cannot-read: `settle` keeps the bill flagged for Chris, so `calibrate` counts it as held, not as a
     bill the readers settled against him. It still counts as the readers agreeing with each other."""
     os.makedirs(t); D = f'{t}/r'; rows = ['bill\tchris_answer_value\tchris_words']
-    for i in range(30):
+    for i in range(32):
         b = f'XX-HB-{i + 1}-2025'; rows.append(f'{b}\trung 3\tChris said {i}')
         for n in (1, 2): reader_answer(D, b, n, 'cannot-read' if i < 2 else 'rung 3', 'q')
     open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
     p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
-    assert p.returncode == 0 and re.search(r'reader.reader[^\n]*30/30', p.stdout) and re.search(r'reader.Chris[^\n]*28/28', p.stdout), p.stdout
+    assert p.returncode == 0 and re.search(r'reader.reader[^\n]*32/32', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
     assert re.search(r'held: 2\b', p.stdout) and 'held XX-HB-1-2025: both readers cannot-read; Chris rung 3' in p.stdout and 'miss ' not in p.stdout, p.stdout
 
 
@@ -1581,6 +1581,26 @@ def bill_readers_calibrate_needs_30_and_95(t):
     assert re.search(r'miss[^\n]*XX-HB-6-2025[^\n]*no verdict', p.stdout, re.I), p.stdout
     p = case('missing2', 30, missing=(5, 6)); assert p.returncode == 1, p.stdout
     p = case('bad', 30, bad_truth=True); assert p.returncode == 2, p.stdout + p.stderr
+
+
+@check
+def bill_readers_calibrate_counts_settled_bills_and_caps_ducked_ones(t):
+    """Chris 2026-12-15 (final review): readers who answer cannot-read on the hard bills passed on the easy ones (29
+    held, 1 settled right: 1/1 = 100%, PASS). The 30 now counts settled bills, and at most 1 examined bill in 10 may be
+    held where Chris gave a reading; a bill Chris also could not read is not counted against them."""
+    os.makedirs(t)
+    def case(name, n, ducked=0, both_unread=0):
+        D = f'{t}/{name}'; os.makedirs(D); rows = ['bill\tchris_answer_value\tchris_words']
+        for i in range(n):
+            b = f'XX-HB-{i + 1}-2025'; v = 'cannot-read' if i < both_unread else 'rung 3'
+            rows.append(f'{b}\t{v}\tChris said {i}')
+            for k in (1, 2): reader_answer(D, b, k, 'cannot-read' if i < ducked + both_unread else 'rung 3', 'q')
+        open(f'{D}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
+        return run('bill_readers.py', 'calibrate', '--truth', f'{D}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
+    p = case('review-case', 30, ducked=29); assert p.returncode == 1 and 'settled >= 30 (now 1)' in p.stdout, p.stdout
+    p = case('at-cap', 40, ducked=4); assert p.returncode == 0 and re.search(r'4/40 = 10\.0% of the examined bills held', p.stdout), p.stdout
+    p = case('over-cap', 40, ducked=5); assert p.returncode == 1 and re.search(r'5/40 = 12\.5%', p.stdout) and 'NOT YET' in p.stdout, p.stdout
+    p = case('chris-too', 40, both_unread=8); assert p.returncode == 0 and re.search(r'0/40 = 0\.0% of the examined', p.stdout), p.stdout
 
 
 @check
