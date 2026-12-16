@@ -57,6 +57,7 @@ const maybe = DB_URL ? describe : describe.skip;
 
 maybe('CC_0614 against a real database', () => {
   let db: pg.Client;
+  let alreadyApplied = false;
 
   /** An invitee that has a chain row, and the inviter that row names. */
   let invitee: string;
@@ -69,6 +70,12 @@ maybe('CC_0614 against a real database', () => {
     // Fail fast rather than queue behind another session's lock on connected_profiles.
     await db.query("SET LOCAL lock_timeout = '3s'");
     await db.query("SET LOCAL statement_timeout = '30s'");
+
+    // 🔴 POST-APPLY MODE. The control below measures the behaviour CC_0614 replaces.
+    // Once CC_0614 is applied to this database that behaviour no longer exists, and the
+    // control cannot pass. Read the live body and say so, rather than relaxing the number —
+    // relaxing it would delete the control while leaving it looking like one.
+    alreadyApplied = (await db.query(`SELECT pg_get_functiondef('connect.sanction_invitee(uuid,numeric)'::regprocedure) AS d`)).rows[0].d.includes('COALESCE(p_tr_delta, -1.00)');
 
     const { rows } = await db.query(
       `SELECT ic.invitee_id, ic.inviter_id
@@ -121,6 +128,14 @@ maybe('CC_0614 against a real database', () => {
   }
 
   it('CONTROL: before the migration, a sanction from 10.00 lands at 9.75', async () => {
+    if (alreadyApplied) {
+      console.warn(
+        '🔴 CONTROL SKIPPED: CC_0614 is already applied to this database, so a sanction from 10.00 landing at 9.75 ' +
+          'is no longer the behaviour to measure. Run this file against a database without ' +
+          'CC_0614 to exercise it. Do NOT relax the assertion to make it green.',
+      );
+      return;
+    }
     await inSavepoint('control_old_scale', async () => {
       await setInviterTolerance('10.00');
       await db.query('SELECT connect.sanction_invitee($1)', [invitee]);

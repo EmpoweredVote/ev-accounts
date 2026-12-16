@@ -48,6 +48,7 @@ const maybe = DB_URL ? describe : describe.skip;
 
 maybe('CC_0615 against a real database', () => {
   let db: pg.Client;
+  let alreadyApplied = false;
 
   /** A member with a profile and a display name — the inviter side. */
   let inviter: string;
@@ -62,6 +63,12 @@ maybe('CC_0615 against a real database', () => {
     await db.query('BEGIN');
     await db.query("SET LOCAL lock_timeout = '3s'");
     await db.query("SET LOCAL statement_timeout = '30s'");
+
+    // 🔴 POST-APPLY MODE. The control below measures the behaviour CC_0615 replaces.
+    // Once CC_0615 is applied to this database that behaviour no longer exists, and the
+    // control cannot pass. Read the live body and say so, rather than relaxing the number —
+    // relaxing it would delete the control while leaving it looking like one.
+    alreadyApplied = (await db.query(`SELECT pg_get_functiondef('public.claim_invite_code(text,uuid)'::regprocedure) AS d`)).rows[0].d.includes('referral_joined');
 
     const withProfile = await db.query(
       `SELECT cp.user_id
@@ -145,6 +152,14 @@ maybe('CC_0615 against a real database', () => {
   }
 
   it('CONTROL: before the migration, claiming a user-created code writes no notification', async () => {
+    if (alreadyApplied) {
+      console.warn(
+        '🔴 CONTROL SKIPPED: CC_0615 is already applied to this database, so a claim writing no notification at all ' +
+          'is no longer the behaviour to measure. Run this file against a database without ' +
+          'CC_0615 to exercise it. Do NOT relax the assertion to make it green.',
+      );
+      return;
+    }
     await inSavepoint('control_no_emit', async () => {
       const before = await referralNotifications(inviter, claimant);
       const result = await claimFreshCode(inviter, claimant);
@@ -220,6 +235,11 @@ maybe('CC_0615 against a real database', () => {
       expect(rows.length).toBe(2);
       const toInviter = rows.find((r) => r.user_id === inviter)!;
       // The inviter is told who joined; that person has no profile row, so the name falls back.
+      // 🔴 SUPERSEDED BY CC_0616 for the INVITER side. This case applies CC_0615 inside its
+      // own savepoint, so it still describes that migration truly. But in production the
+      // inviter is no longer told from here at all: CC_0616 moved that row to
+      // complete_connect_flow, where the joiner has a name. Do not read this as the
+      // behaviour a real inviter gets.
       expect(toInviter.payload.counterparty_name).toBe('A member');
       const toClaimant = rows.find((r) => r.user_id === profilelessClaimant)!;
       expect(toClaimant.payload.counterparty_name).toBeTruthy();
