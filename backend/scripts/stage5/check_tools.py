@@ -1655,8 +1655,8 @@ class OrStub:
                 status = 200
                 if isinstance(r, int): status, body = r, b'{"error": "busy"}'
                 else:
-                    content = r if isinstance(r, str) else json.dumps(r)
-                    body = json.dumps({'model': 'stub/model', 'choices': [{'message': {'content': content}}],
+                    content = None if r is None else r if isinstance(r, str) else json.dumps(r)   # None: a reply with no text
+                    body = json.dumps({'model': 'stub/model', 'choices': [{'message': {'content': content}, 'finish_reason': 'length' if r is None else 'stop'}],
                                        'usage': {'prompt_tokens': 1000, 'completion_tokens': 50}}).encode()
                 self.send_response(status); self.send_header('Content-Type', 'application/json'); self.end_headers(); self.wfile.write(body)
         self.srv = http.server.HTTPServer(('127.0.0.1', 0), H)
@@ -1681,6 +1681,18 @@ def third_model_good_reply(t):
     assert b['model'] == 'stub/model' and b['temperature'] == 0 and b['seed'] == 7 and b['messages'][0]['content'] == 'PROMPT', b
     assert b['max_tokens'] == 16000, 'an uncapped reply makes OpenRouter reserve its whole cost: HTTP 402 on a $5 key (2026-12-16)'
     assert b['response_format']['type'] == 'json_schema' and st.auth == 'Bearer sk-SECRET', b
+
+
+@check
+def third_model_reply_without_text_is_an_error(t):
+    """Bake-off 2026-12-16: deepseek-v4.1-flash sent a message whose content was null (its whole budget spent on
+    reasoning) and the run crashed in json.loads. A reply with no text is an error that names the finish reason, so the
+    checker holds and the bake-off asks again; tokens are still counted."""
+    m = or_module(); st = OrStub([None])
+    try: r = m.ask('P', 'stub/model', 1, 'k', base=st.url, bill='XX-HB-1-2025', rungs=5, wait=0)
+    finally: st.close()
+    assert r['answer'] is None and r['error'] and 'no text' in r['error'] and 'length' in r['error'], r
+    assert r['usage'] == {'prompt_tokens': 1000, 'completion_tokens': 50}, r
 
 
 @check

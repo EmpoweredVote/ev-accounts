@@ -80,6 +80,9 @@ def ask(prompt, model, seed, api_key, base=None, bill=None, rungs=5, wait=5, tim
     out['cost'] = u.get('cost')   # US dollars, as OpenRouter reports it; kept apart so token sums stay tokens
     try: content = resp['choices'][0]['message']['content']
     except (KeyError, IndexError, TypeError): out['error'] = 'the reply has no message'; return out
+    if not isinstance(content, str) or not content.strip():
+        fin = ((resp.get('choices') or [{}])[0] or {}).get('finish_reason')
+        out['error'] = f'the reply has no text (finish reason {fin!r})'; return out
     d = _json_in(content)
     if not isinstance(d, dict): out['error'] = 'the reply holds no JSON object'; return out
     a = d.get('answer')
