@@ -497,7 +497,7 @@ async function checkEntry(pool, entry) {
   // ocd_id is non-NULL, so coalescing changes nothing for them.
   const { rows } = await pool.query(
     `SELECT (regexp_match(coalesce(ocd_id, geo_id, ''), '(\\d+)$'))[1] AS district,
-            public.ST_AsGeoJSON(geometry) AS gj,
+            ST_AsGeoJSON(geometry) AS gj,
             source
        FROM essentials.geofence_boundaries
       WHERE coalesce(ocd_id, geo_id, '') LIKE $1 || '%'`,
