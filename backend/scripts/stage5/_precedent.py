@@ -38,7 +38,7 @@ def instance_text(path):
 
 def table_rows(stage5):
     rows = {}
-    for f in sorted(set(glob.glob(os.path.join(stage5, 'bill-table-*.json')) + glob.glob(os.path.join(stage5, '*', 'bill-table-*.json')))):
+    for f in sorted(glob.glob(os.path.join(stage5, 'bill-table-*.json'))):   # top level only, as rule_impact.load_rows: a copy in a subfolder is stale (final review I4)
         if not re.fullmatch(r'bill-table-[a-z]{2}\.json', os.path.basename(f)): continue
         for b, r in json.load(open(f))['bills'].items(): rows[b.upper()] = (b, r)
     return rows
@@ -47,7 +47,7 @@ def table_rows(stage5):
 class Index:
     def __init__(self, rulings_dir, stage5, topic, exclude=frozenset()):
         rows = table_rows(stage5)
-        excl = {b.upper() for b in exclude}
+        excl = {re.sub(r'-\d{4}$', '', b.upper()) for b in exclude}   # a left-out bill's twins too (final review C1)
         self._inst, self.missing = {}, {}
         for f in sorted(glob.glob(os.path.join(rulings_dir, '*.md'))):
             try: fm = blocked.front(f)
@@ -57,7 +57,7 @@ class Index:
             if not (tp == 'all' or (isinstance(tp, list) and topic in tp)): continue
             inst, miss = {}, []
             for k in dict.fromkeys(m.group(0).upper() for m in KEY.finditer(instance_text(f))):
-                if k in excl: continue
+                if re.sub(r'-\d{4}$', '', k) in excl: continue
                 if k not in rows: miss.append(k); continue
                 b, r = rows[k]
                 if r.get('settled_by') in NOT_PRECEDENT or (r.get('flag') or '').strip(): continue   # a flagged row holds only a guess

@@ -98,6 +98,8 @@ def decide():
     old = read_decisions(D)
     base_rows, findings, index, key = ri.load_rows(S5), None, None, None
     out, asked, third_tokens = {}, 0, 0
+    if third: print(f'token estimate: third model at most {len(flagged)} call(s) x ~{THIRD_TOKENS:,} = {len(flagged) * THIRD_TOKENS:,} '
+                    f'(only bills that pass G0 to G2 are sent; earlier answers are reused)')
     for b in flagged:
         folder = os.path.join(D, b)
         ans, bad = br.pair(folder, b, rungs)
@@ -115,16 +117,15 @@ def decide():
         d['g1'] = index.g1(answer, d['g0']['rulings'], b)
         if d['g1']['result'] == 'conflict':
             d['held_by'], d['why'] = 'G1', f'precedent: {answer} is not among the examples of {", ".join(d["g1"]["conflicts"])}'; continue
-        rows = dict(base_rows)
-        if leave:
-            rows[b] = (json.load(open(os.path.join(row_dir, f'{b}.json'))), topic)
-        elif b not in rows: rows[b] = (table['bills'][b], topic)
         try:
+            if leave: rows, unc = replay_rows(base_rows, b, row_dir, topic)
+            else:
+                rows, unc = dict(base_rows), set()
+                if b not in rows: rows[b] = (table['bills'][b], topic)
             if findings is None: findings = ri.load_findings(store, topic)
-            imp = ri.impact(rows, {b: rung_of(answer)}, sides, findings, S5, topic, {b} if leave else set())
-            d['g2'] = {'signs': [{k: v for k, v in s.items() if k != 'who'} for s in imp['signs']], 'people': imp['people'], 'control': imp['control']}
-        except ri.NoVerdict as e:
-            d['g2'] = {'signs': [], 'error': str(e)}
+            d['g2'] = g2_of(rows, b, answer, sides, findings, S5, topic, unc)
+        except (ri.NoVerdict, FileNotFoundError) as e:
+            d['g2'] = {'signs': [], 'error': f'{type(e).__name__}: {e}' if isinstance(e, FileNotFoundError) else str(e)}
         if d['g2'].get('error') or g2_holds(d['g2']['signs']):
             d['held_by'], d['why'] = 'G2', 'impact: ' + (d['g2'].get('error') or ', '.join(s['text'] for s in d['g2']['signs'] if s['kind'] != 'gated')); continue
         if not third:
@@ -157,6 +158,37 @@ def decide():
     rt = sum(d['tokens']['readers'] for d in out.values())
     print(f'{len(out)} decided: {n_apply} pass, held {held}; {len(runner)} left for the runner')
     print(f'tokens: readers {rt:,} (from the wave results), third model {third_tokens:,} in {asked} call(s) to {model}')
+
+
+def replay_rows(base, bill, row_dir, topic):
+    """(rows, uncoded) for G2 in the replay: the bill and every twin (same state, type, number; another year) leave
+    their live rows, which hold Chris's answer: each takes its pre-stop-1 row from row_dir when the replay has one, else
+    leaves the seat; all their backers count as uncoded (final review C1). FileNotFoundError when the bill itself has
+    no pre-stop-1 row."""
+    tk = br.twin_key(bill)
+    twins = {k for k in base if br.twin_key(k) == tk} | {bill}
+    rows = {k: v for k, v in base.items() if k not in twins}
+    for k in twins:
+        f = os.path.join(row_dir, f'{k}.json')
+        if os.path.exists(f): rows[k] = (json.load(open(f)), topic)
+        elif k == bill: raise FileNotFoundError(f'{f}: no pre-stop-1 row for the bill')
+    return rows, twins
+
+
+def g2_of(rows, b, answer, sides, findings, S5, topic, uncoded):
+    imp = ri.impact(rows, {b: rung_of(answer)}, sides, findings, S5, topic, uncoded)
+    return {'signs': [{k: v for k, v in s.items() if k != 'who'} for s in imp['signs']], 'people': imp['people'], 'control': imp['control']}
+
+
+def recheck(d, b, index, rows, sides, findings, S5, topic):
+    """(gate, why) when G1 or G2, re-run now, would hold an `apply` line that decide wrote earlier, else None
+    (final review I3: a precedent or a vote may have changed since)."""
+    g1 = index.g1(d['answer'], d['g0']['rulings'], b)
+    if g1['result'] == 'conflict': return 'G1', f'at apply, precedent: {d["answer"]} is not among the examples of {", ".join(g1["conflicts"])}'
+    try: g2 = g2_of(rows, b, d['answer'], sides, findings, S5, topic, set())
+    except ri.NoVerdict as e: return 'G2', f'at apply, impact: {e}'
+    if g2_holds(g2['signs']): return 'G2', 'at apply, impact: ' + ', '.join(s['text'] for s in g2['signs'] if s['kind'] != 'gated')
+    return None
 
 
 def item_for(d, b, tpath, folder):
@@ -226,12 +258,20 @@ def apply():
     store = opt('--store', bill_table.STORE); dec = read_decisions(D)
     if not dec: die(f'{D}/decisions.jsonl: none. Run checker.py decide first.')
     import waiting
-    table = json.load(open(tpath)); R = prof['research']; xx = br.unit_of(tpath)
+    table = json.load(open(tpath)); R = prof['research']; xx = br.unit_of(tpath); topic = table['topic_key']
+    S5 = prof['stage5'].rstrip('/'); index = _precedent.Index(opt('--rulings', RULINGS), S5, topic)
+    sides, base_rows, findings = ri.parse_sides(prof['sides']) if prof.get('sides') else None, ri.load_rows(S5), None
     settled, held, failed = [], [], []
     for b, d in sorted(dec.items()):
         row = table['bills'].get(b)
         if not row or not (row.get('flag') or '').strip(): continue
         folder = os.path.join(D, b)
+        if d['result'] == 'apply' and not braked:
+            if sides is None: die(f'{opt("--profile")}: no "sides": apply re-runs the impact check and needs them')
+            if findings is None: findings = ri.load_findings(store, topic)
+            rows = dict(base_rows); rows[b] = (row, topic)
+            again = recheck(d, b, index, rows, sides, findings, S5, topic)
+            if again: d = {**d, 'result': 'hold', 'held_by': again[0], 'why': again[1]}
         if d['result'] == 'apply' and not braked:
             os.makedirs(folder, exist_ok=True)
             if d.get('sampled'):   # the blind spot-check: sealed before the settle and before any sheet goes out (spec 5.2)
@@ -402,6 +442,7 @@ def truth_rows(path):
 def replay_prepare(prof, rungs, X, truth, pre):
     import random, shutil
     S5 = prof['stage5'].rstrip('/'); topic = prof['topic_key']; store = opt('--store', bill_table.STORE)
+    if os.path.exists(os.path.join(X, 'exam.json')): die(f'{X}/exam.json exists: the replay is fixed once its bar is written; prepare would rewrite its prompts, rows and strata')
     for d in ('rows', 'tables', 'run'): os.makedirs(os.path.join(X, d), exist_ok=True)
     by_unit = {}
     for b, r in truth.items(): by_unit.setdefault(r['unit'].strip(), []).append(b)
@@ -438,8 +479,8 @@ def replay_prepare(prof, rungs, X, truth, pre):
     with open(os.path.join(X, 'g2-premeasure.tsv'), 'w') as fh:
         fh.write('bill\t' + '\t'.join(ANSWERS(rungs)) + '\n')
         for b in sorted(truth):
-            rows = dict(base); rows[b] = (json.load(open(os.path.join(X, 'rows', f'{b}.json'))), topic)
-            held = [g2_holds(ri.impact(rows, {b: rung_of(a)}, sides, findings, S5, topic, {b})['signs']) for a in ANSWERS(rungs)]
+            rows, unc = replay_rows(base, b, os.path.join(X, 'rows'), topic)
+            held = [g2_holds(ri.impact(rows, {b: rung_of(a)}, sides, findings, S5, topic, unc)['signs']) for a in ANSWERS(rungs)]
             always += all(held)
             fh.write(b + '\t' + '\t'.join('hold' if h else 'pass' for h in held) + '\n')
     seed = int(opt('--seed', str(SEED))); order = sorted(truth); random.Random(seed).shuffle(order)
@@ -463,6 +504,16 @@ def replay_prepare(prof, rungs, X, truth, pre):
     return always
 
 
+def replay_inputs(prof, X):
+    """The sha256 of everything the replay's verdict depends on but its decisions do not record: the truth file, the
+    strata, the coder sheet and the rulings store (final review I2). A score after any of them changed is no verdict."""
+    h = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest() if os.path.exists(p) else ''
+    RD = opt('--rulings', RULINGS); store = hashlib.sha256()
+    for f in sorted(glob.glob(os.path.join(RD, '*.md'))): store.update(os.path.basename(f).encode() + b'\0' + open(f, 'rb').read() + b'\0')
+    return {'truth': h(opt('--truth')), 'strata': h(os.path.join(X, 'strata.tsv')),
+            'coder_sheet': h(os.path.join(prof['stage5'], 'coder-rulings.md')), 'rulings': store.hexdigest()}
+
+
 def replay_exam(prof, X, truth):
     import datetime
     p = os.path.join(X, 'exam.json')
@@ -473,7 +524,7 @@ def replay_exam(prof, X, truth):
     ex = {'topic': prof['topic_key'], 'created': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
           'seed': int(opt('--seed', str(SEED))), 'bar': BAR, 'model': opt('--model', _openrouter.MODEL),
           'g2_premeasure_share': round(always / len(pre), 4) if pre else 0, 'examined': len(truth),
-          'pilot': open(os.path.join(X, 'pilot.txt')).read().split(), 'truth_sha256': hashlib.sha256(open(opt('--truth'), 'rb').read()).hexdigest()}
+          'pilot': open(os.path.join(X, 'pilot.txt')).read().split(), 'inputs': replay_inputs(prof, X)}
     json.dump(ex, open(p, 'w'), indent=1); os.chmod(p, 0o444)
     print(f'wrote {p}: bar {BAR}, {len(truth)} examined, model {ex["model"]}')
 
@@ -493,15 +544,19 @@ def replay_decide(prof, X):
     sys.exit(code)
 
 
-def replay_score(X, truth):
+def replay_score(prof, X, truth):
     ex = json.load(open(os.path.join(X, 'exam.json'))); bar = ex['bar']
+    now = replay_inputs(prof, X)
+    changed = [k for k, v in (ex.get('inputs') or {}).items() if now.get(k) != v] + (['bar'] if bar != BAR else []) + ([] if ex.get('inputs') else ['inputs (not recorded)'])
     dec = read_decisions(os.path.join(X, 'run'))
     strata = {ln.split('\t')[0]: ln.split('\t')[1] for ln in open(os.path.join(X, 'strata.tsv')).read().splitlines()[1:]}
     def tally(bills):
         t = {'examined': len(bills), 'applied': 0, 'right': 0, 'held': 0, 'held_by': {}, 'missing': 0}
         for b in bills:
             d = dec.get(b)
-            if not d: t['held'] += 1; t['missing'] += 1; t['held_by']['no decision'] = t['held_by'].get('no decision', 0) + 1; continue
+            unread = d and (d.get('g0') or {}).get('kind') == 'no-verdict' and any('missing' in f for f in (d['g0'].get('faults') or []))
+            if not d or unread:   # no decision, or the wave has not read it yet: held, and the score is not final
+                t['held'] += 1; t['missing'] += 1; t['held_by']['no decision'] = t['held_by'].get('no decision', 0) + 1; continue
             if d['result'] == 'apply':
                 t['applied'] += 1; t['right'] += d['answer'] == truth[b]['chris_answer_value'].strip()
             else: t['held'] += 1; t['held_by'][d['held_by']] = t['held_by'].get(d['held_by'], 0) + 1
@@ -516,8 +571,9 @@ def replay_score(X, truth):
     c = out['clean']
     clean = ('NO VERDICT' if c['applied'] < bar['clean_min_applied'] else
              'PASS' if c['right'] * 100 >= bar['precision'] * c['applied'] and c['held'] * 100 <= bar['held_max'] * c['examined'] else 'NOT PASSED')
-    out['verdict'] = ('PASS' if ok else 'NOT PASSED') if complete else 'RUNNING'
-    out['clean_verdict'] = clean if complete else 'RUNNING'
+    out['verdict'] = 'INPUTS CHANGED' if changed else ('PASS' if ok else 'NOT PASSED') if complete else 'RUNNING'
+    out['clean_verdict'] = 'INPUTS CHANGED' if changed else clean if complete else 'RUNNING'
+    out['inputs_changed'] = changed
     wrong, caught, costly, noprec = [], {}, {}, [0, 0]
     for b in bills:
         d = dec.get(b); v = truth[b]['chris_answer_value'].strip()
@@ -542,6 +598,8 @@ def replay_score(X, truth):
     print(f'tokens: readers {out["tokens"]["readers"]:,}, third model {out["tokens"]["third"]:,} ({(out["tokens"]["readers"] + out["tokens"]["third"]) // n:,} a bill)')
     for w in wrong: print(w)
     if not complete: print(f'RUNNING SCORE, NOT A VERDICT: {a["missing"]} of {a["examined"]} bill(s) have no decision yet (counted as held).')
+    if changed: print(f'INPUTS CHANGED since exam.json: {", ".join(changed)}. NOT A VERDICT: a score after the answer key, the strata, '
+                      'the sheet or the rulings changed is a re-score, never a clean pass.')
     print(f'VERDICT: {out["verdict"]} (bar: applied precision >= {bar["precision"]}%, held <= {bar["held_max"]}%, applied >= {bar["min_applied"]}); '
           f'clean stratum: {out["clean_verdict"]}. The readers stay off; the switch is Chris\'s.')
     sys.exit(0 if out['verdict'] == 'PASS' else 1)
@@ -555,7 +613,7 @@ def replay():
     if sub == 'prepare': replay_prepare(prof, rungs, X, truth, opt('--pre', required=True, usage=USAGE))
     elif sub == 'exam': replay_exam(prof, X, truth)
     elif sub == 'decide': replay_decide(prof, X)
-    elif sub == 'score': replay_score(X, truth)
+    elif sub == 'score': replay_score(prof, X, truth)
     else: die('usage: checker.py replay prepare|exam|decide|score --profile <json> --truth <tsv> --root <dir> [--pre <dir>] ...')
 
 

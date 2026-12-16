@@ -193,11 +193,25 @@ def reverse_rulings(text):
 OTHER_BILL = re.compile(r'\b[A-Z]{2}-[A-Z]+-\d+-\d{4}\b|(?<![A-Za-z0-9])(?:H\.?\s?[BFJRC]?\.?|S\.?\s?[BFJRC]?\.?|AB|LD|SJR|HJR|SCR|HCR)\s?-?\d{1,5}(?!\d)')
 
 
+def twin_pattern(bill):
+    """bill_pattern plus the bill's twins: the same state, type and number in another year (a bill carried over
+    between the years of one session has two keys, as HI-SB-122-2023/2024). A twin's answer is Chris's answer on the
+    same bill, so the replay hides it as the bill itself (final review 2026-12-16, C1)."""
+    m = re.match(r'([A-Za-z]{2})-([A-Za-z]+)-(\d+)-\d{4}$', bill)
+    if not m: return bill_pattern(bill)
+    twin = r'(?i:\b' + re.escape(f'{m[1]}-{m[2]}-{m[3]}-') + r'\d{4}\b)'
+    return re.compile(twin + '|' + bill_pattern(bill).pattern)
+
+
+def twin_key(bill):
+    return re.sub(r'-\d{4}$', '', bill.upper())
+
+
 def leave_out(secs, bill, state_tag):
     """(sections, record) with what holds Chris's answer on `bill` left out: the bill's own state section (its stop-1
     notes) entirely; in the rest, a bullet or lead-in that names the bill and no other bill is dropped (the rule exists
     only because of the bill); one that names it among others keeps its wording with the bill blanked (fix round 3)."""
-    pat = bill_pattern(bill); kept, dropped, redacted, gone_state = [], [], [], False
+    pat = twin_pattern(bill); kept, dropped, redacted, gone_state = [], [], [], False
     def one(txt):
         if not pat.search(txt): return txt
         if OTHER_BILL.search(pat.sub(' ', txt)): redacted.append(txt); return redact_bill(txt, pat)

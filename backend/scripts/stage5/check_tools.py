@@ -2103,6 +2103,95 @@ def spot_score_counts_only_answers_after_the_seal(t):
 
 
 @check
+def leave_out_hides_twins(t):
+    """Final review C1: a bill carried over between session years has two keys (HI-SB-122-2023/2024). The twin's full id
+    holds Chris's answer on the same bill: the replay treats it as the bill itself."""
+    br = br_module()
+    secs, rec = br.leave_out(['## G {all}\n\n- KY-SB-75-2025 lowers the age: TWIN-SENTINEL is rung 4.\n- Other: XX-HB-3-2024 and KY-SB-75-2025: SHARED.\n'],
+                             'KY-SB-75-2026', 'state:ky')
+    out = '\n'.join(secs)
+    assert 'KY-SB-75-2025' not in out and 'TWIN-SENTINEL' not in out and rec['stratum'] == 'shared' and 'XX-HB-3-2024 and [a bill]' in out, (out, rec)
+
+
+@check
+def precedent_exclude_hides_twins(t):
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (3, None)},
+                                   {'tp.a': ('active', ['tp'], 'XX-HB-1-2025 and XX-HB-2-2025.')})
+    assert pr.Index(RD, S5, 'tp', exclude={'XX-HB-1-2026'}).instances('tp.a') == {'XX-HB-2-2025': 'rung 3'}
+
+
+@check
+def precedent_reads_top_level_tables_only(t):
+    """Final review I4: a stale copy in a subfolder (federal-finish/bill-table-us.json) must not overwrite the live row."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None)}, {'tp.a': ('active', ['tp'], 'XX-HB-1-2025.')})
+    os.makedirs(f'{S5}/zz-old'); json.dump({'topic_key': 'tp', 'bills': {'XX-HB-1-2025': {'rung': None, 'flag': ''}}}, open(f'{S5}/zz-old/bill-table-xx.json', 'w'))
+    assert pr.Index(RD, S5, 'tp').instances('tp.a') == {'XX-HB-1-2025': 'rung 3'}
+
+
+@check
+def replay_g2_hides_twin(t):
+    """C1 in G2: the twin's live row (Chris's answer) leaves the seat: its pre-stop-1 row when the replay has one, else
+    dropped; its backers count as uncoded."""
+    ck = ck_module(); os.makedirs(f'{t}/rows')
+    json.dump({'rung': 2, 'flag': 'q'}, open(f'{t}/rows/XX-HB-1-2026.json', 'w')); json.dump({'rung': 5, 'flag': 'q'}, open(f'{t}/rows/XX-HB-1-2025.json', 'w'))
+    base = {'XX-HB-1-2025': ({'rung': 4}, 'tp'), 'XX-HB-1-2024': ({'rung': 4}, 'tp'), 'XX-HB-1-2026': ({'rung': 4}, 'tp'), 'XX-HB-9-2025': ({'rung': 3}, 'tp')}
+    rows, unc = ck.replay_rows(base, 'XX-HB-1-2026', f'{t}/rows', 'tp')
+    assert rows['XX-HB-1-2026'][0]['rung'] == 2 and rows['XX-HB-1-2025'][0]['rung'] == 5 and 'XX-HB-1-2024' not in rows and rows['XX-HB-9-2025'][0]['rung'] == 3, rows
+    assert unc == {'XX-HB-1-2026', 'XX-HB-1-2025', 'XX-HB-1-2024'}, unc
+
+
+@check
+def replay_score_refuses_changed_inputs(t):
+    """Final review I2: a score after the truth file (or the bar, strata, sheet or rulings) changed is never a verdict;
+    prepare refuses once exam.json exists."""
+    P, S, pre, truth = score_setup(t, [{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None},
+                                       {'bill': 'XX-HB-6-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None}])
+    open(truth, 'a').write('')
+    txt = open(truth).read().replace('TRUTH-WORDS-SENTINEL b', 'TRUTH-WORDS-SENTINEL b, re-keyed'); open(truth, 'w').write(txt)
+    p = replay(t, P, S, pre, truth, 'score')
+    assert 'INPUTS CHANGED' in p.stdout and 'truth' in p.stdout and p.returncode == 1, p.stdout
+    q = replay(t, P, S, pre, truth, 'prepare')
+    assert q.returncode == 2 and 'exam.json' in q.stderr, q.stderr
+
+
+@check
+def replay_unfinished_wave_is_running(t):
+    """Minor 5: a bill whose reader files are missing (the wave has not run it) leaves the score RUNNING, not a verdict."""
+    P, S, pre, truth = score_setup(t, [{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None},
+                                       {'bill': 'XX-HB-6-2025', 'answer': None, 'result': 'hold', 'held_by': 'G0',
+                                        'g0': {'kind': 'no-verdict', 'faults': ['reader-1.json missing', 'reader-2.json missing']}}])
+    p = replay(t, P, S, pre, truth, 'score')
+    assert 'not a verdict' in p.stdout.lower() and 'VERDICT: RUNNING' in p.stdout, p.stdout
+
+
+@check
+def apply_rechecks_gates(t):
+    """Final review I3: apply re-runs G1 and G2 on a stale `apply` line; a precedent that changed since decide holds it."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    assert decisions(D)['XX-HB-2-2025']['result'] == 'apply'
+    run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S)
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 4 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    p = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--spot-root', f'{t}/spot', ok=False)
+    r = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert r['flag'].strip() and r['checker']['held'] == 'G1' and r.get('settled_by') != 'checker', (r, p.stdout, p.stderr)
+
+
+@check
+def decide_missing_row_file_holds(t):
+    """Minor 12: --leave-out with no pre-stop-1 row file holds the bill at G2 instead of crashing."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); os.makedirs(f'{t}/rows')
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st, apply=False, extra=('--leave-out', '--row-dir', f'{t}/rows'))
+    finally: st.close()
+    assert p.returncode == 0 and decisions(D)['XX-HB-2-2025']['held_by'] == 'G2', (p.stdout, p.stderr)
+
+
+@check
 def bill_table_settle_by_readers_records_quotes_and_history(t):
     """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
     rewrites keeps the old rung, words and why in the row's history. A plain settle still records `runner`. Chris
