@@ -1640,6 +1640,90 @@ def precedent_intersection_else_union(t):
     assert I.g1('rung 4', [['tp.a'], ['tp.b']], 'XX-HB-9-2025')['result'] == 'conflict', 'union: tp.a conflicts'
 
 
+class OrStub:
+    """A local OpenRouter stand-in: answers each POST with the next reply in `replies` (a dict is sent as the model's
+    message content in JSON; a str is sent as is), records each request body, and counts calls."""
+    def __init__(self, replies):
+        import http.server, threading
+        stub = self; self.replies, self.bodies = list(replies), []
+        class H(http.server.BaseHTTPRequestHandler):
+            def log_message(self, *a): pass
+            def do_POST(self):
+                stub.bodies.append(json.loads(self.rfile.read(int(self.headers['Content-Length']))))
+                stub.auth = self.headers.get('Authorization')
+                r = stub.replies.pop(0) if stub.replies else {'answer': 'no-rung'}
+                status = 200
+                if isinstance(r, int): status, body = r, b'{"error": "busy"}'
+                else:
+                    content = r if isinstance(r, str) else json.dumps(r)
+                    body = json.dumps({'model': 'stub/model', 'choices': [{'message': {'content': content}}],
+                                       'usage': {'prompt_tokens': 1000, 'completion_tokens': 50}}).encode()
+                self.send_response(status); self.send_header('Content-Type', 'application/json'); self.end_headers(); self.wfile.write(body)
+        self.srv = http.server.HTTPServer(('127.0.0.1', 0), H)
+        threading.Thread(target=self.srv.serve_forever, daemon=True).start()
+        self.url = f'http://127.0.0.1:{self.srv.server_port}/api/v1'
+    def close(self): self.srv.shutdown()
+
+
+def or_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_openrouter'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+@check
+def third_model_good_reply(t):
+    """Decision checker spec 4.4: one call, temperature 0, the seed, a JSON schema; the answer and token use come back."""
+    m = or_module(); st = OrStub([{'bill': 'XX-HB-1-2025', 'answer': 'rung 3', 'quote': 'q', 'rulings': ['a'], 'reasoning': 'r'}])
+    try: r = m.ask('PROMPT', 'stub/model', 7, 'sk-SECRET', base=st.url, bill='XX-HB-1-2025', rungs=5)
+    finally: st.close()
+    assert (r['answer'], r['rulings'], r['error'], r['usage']) == ('rung 3', ['a'], None, {'prompt_tokens': 1000, 'completion_tokens': 50}), r
+    b = st.bodies[0]
+    assert b['model'] == 'stub/model' and b['temperature'] == 0 and b['seed'] == 7 and b['messages'][0]['content'] == 'PROMPT', b
+    assert b['response_format']['type'] == 'json_schema' and st.auth == 'Bearer sk-SECRET', b
+
+
+@check
+def third_model_bad_reply_is_a_hold(t):
+    """Review focus 2: prose around the JSON is read; an answer outside the list, or no JSON, is an error (the checker
+    holds); a 503 is retried once, then an error."""
+    m = or_module()
+    st = OrStub(['Here you go:\n```json\n{"bill": "XX-HB-1-2025", "answer": "no-rung", "quote": "", "rulings": [], "reasoning": "r"}\n```',
+                 {'bill': 'XX-HB-1-2025', 'answer': 'rung 9', 'quote': '', 'rulings': [], 'reasoning': ''}, 'no json at all', 503, 503])
+    try:
+        ask = lambda: m.ask('P', 'stub/model', 1, 'k', base=st.url, bill='XX-HB-1-2025', rungs=5, wait=0)
+        a, b, c, d = ask(), ask(), ask(), ask()
+    finally: st.close()
+    assert a['answer'] == 'no-rung' and a['error'] is None, a
+    assert b['answer'] is None and 'rung 9' in b['error'], b
+    assert c['answer'] is None and c['error'], c
+    assert d['answer'] is None and '503' in d['error'] and len(st.bodies) == 5, (d, len(st.bodies))
+
+
+@check
+def third_model_key_never_printed(t):
+    """The key comes from OPENROUTER_API_KEY or backend/.env and is never in what the tool prints or returns."""
+    m = or_module(); env = f'{t}/.env'; os.makedirs(t); open(env, 'w').write('OTHER=1\nOPENROUTER_API_KEY=sk-or-SENTINEL\n')
+    assert m.key(env_file=env, environ={}) == 'sk-or-SENTINEL'
+    assert m.key(env_file=env, environ={'OPENROUTER_API_KEY': 'sk-env'}) == 'sk-env'
+    st = OrStub([500, 500])
+    try: r = m.ask('P', 'stub/model', 1, 'sk-or-SENTINEL', base=st.url, bill='XX-HB-1-2025', rungs=5, wait=0)
+    finally: st.close()
+    assert 'SENTINEL' not in json.dumps(r), r
+    try: m.key(env_file=f'{t}/none', environ={}); assert False, 'no key: refused'
+    except m.NoKey as e: assert 'SENTINEL' not in str(e)
+
+
+@check
+def for_third_keeps_blindness(t):
+    """for_third replaces the output section (no file path to write) and keeps everything above it."""
+    m = or_module()
+    md = '# Read\n\n## The bill\n\nBODY\n\n## Your output\n\nWrite one file, `/tmp/x/reader-1.json`, and nothing else:\n\n```json\n{"bill": "B"}\n```\n'
+    out = m.for_third(md)
+    assert 'BODY' in out and 'reader-1.json' not in out and 'Write one file' not in out and 'only the JSON object' in out, out
+    try: m.for_third('# no output section'); assert False
+    except ValueError: pass
+
+
 @check
 def bill_table_settle_by_readers_records_quotes_and_history(t):
     """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
