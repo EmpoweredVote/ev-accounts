@@ -47,7 +47,8 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            neither a covering version nor a dead end means the lookup was skipped: exit 2, nothing written,
            "cited law not looked up for <bill>: <keys>. Run cited_law.py needs / locate / prove first."
 settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill still flagged:
-             {"bill": str, "answer": "rung 1".."rung <rungs>"|"no-rung"|"cannot-read", "quote": str, "rulings": [id]}
+             {"bill": str, "answer": "rung 1".."rung <rungs>"|"no-rung"|"cannot-read"|"ask-chris", "quote": str, "rulings": [id],
+              "reasoning": str}   (reasoning optional: files before 2026-12-15 have none; `calibrate` prints it on a miss)
            agree       `bill_table.py settle <bill> --answer "readers agree: <answer>" --by readers --quotes <dir>/<bill>`,
                        with `--rung <n|none> --deciding-words "<a reader's quote>"` when the agreed rung differs from
                        the row's (reader 1's quote, then reader 2's, when check refuses the first).
@@ -55,6 +56,9 @@ settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill sti
                        record script and the write), the row gets `readers: {"answer": "cannot-read", "quotes": <dir>}`,
                        and a `fault` item (blocks none) names the `bill_table.py settle … --by "<Chris …>"` command:
                        hold, drop the rung or build a path is Chris's call (card A5).
+           both abstain (ask-chris, or ask-chris and cannot-read; practice run 1, 2026-12-16)  NOT settled, held as
+                       for cannot-read: the flag stays, the row gets `readers: {"answer": "ask-chris", ...}`, and a
+                       `question` item (blocks none) carries both readers' reasoning and the settle command.
            disagree    `waiting.py add --kind bill-split --blocks none --bills <bill>`; the flag stays.
            no verdict  a reader file missing or malformed (not JSON, another bill, an answer not in the list), or the
                        agreed words not in the operative text: nothing settled, no list item; reported. One reader is
@@ -68,11 +72,13 @@ calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --
            files in --dir and prints:
              examined                every truth bill (a bill with a missing or malformed reader file is examined
                                      and counts as not agreed);
-             reader-reader agreement bills where both readers gave the same valid answer / examined;
+             reader-reader agreement bills where both readers gave the same valid answer / examined bills not held
+                                     (bar of 2026-12-16);
              reader-Chris agreement  bills the readers settled (both valid and equal, and not cannot-read) whose
                                      answer is Chris's / bills the readers settled (blanks, splits and held bills are
                                      NOT in this denominator: they are in the first rate's);
-             held                    bills both readers called cannot-read: `settle` keeps them flagged for Chris,
+             held                    bills where either reader abstained (cannot-read or ask-chris; before
+                                     2026-12-16: both readers cannot-read): `settle` keeps them flagged for Chris,
                                      so they are listed, never counted as settled against him;
            and every miss (a split, a no verdict, or a settled bill against Chris), with both readers' answers, Chris's
            value and his words. Exit 0 only when the readers settled >= 30 bills, both rates are >= 95%, and at most
@@ -94,17 +100,21 @@ SAVED_ROOT = os.path.expanduser('~/Documents/GitHub')   # a saved_copy path is r
 PERSON = '[a person]'
 SUFFIX = {'jr', 'jr.', 'sr', 'sr.', 'ii', 'iii', 'iv', 'v'}
 MIN_EXAMINED, BAR = 30, 95
-# Chris 2026-12-15 (final review): the 30 counts bills the readers SETTLED, and at most 1 examined bill in 10 may be one
-# both readers could not read while Chris gave a reading (readers who duck the hard bills must not pass on the easy ones).
-MAX_DUCKED = 10   # percent
+# Chris 2026-12-15 (final review): the 30 counts bills the readers SETTLED, and at most a share of examined bills may be
+# held while Chris gave a reading (1 in 10 then; 1 in 4 from 2026-12-16, below) (readers who duck the hard bills must not pass on the easy ones).
+MAX_DUCKED = 25   # percent; Chris 2026-12-16 (practice sheet Q7 A): 1 in 4, now that a reader can answer ask-chris
 
 
 def die(msg, code=2):
     print(msg, file=sys.stderr); sys.exit(code)
 
 
-def answer_ok(a, rungs):
-    if a in ('no-rung', 'cannot-read'): return True
+ABSTAIN = ('cannot-read', 'ask-chris')   # answers that settle nothing: the bill is held for Chris
+
+
+def answer_ok(a, rungs, truth=False):
+    """A reader's answer, or (truth=True) Chris's: he answers, so ask-chris is never a truth value."""
+    if a in ('no-rung', 'cannot-read') or (a == 'ask-chris' and not truth): return True
     m = re.fullmatch(r'rung ([1-9]\d*)', a or '')
     return bool(m) and 1 <= int(m.group(1)) <= rungs
 
@@ -117,9 +127,11 @@ def read_answer(path, bill, rungs):
     if not isinstance(d, dict): return None, f'{os.path.basename(path)} is not an object'
     if d.get('bill') != bill: return None, f'{os.path.basename(path)} is for {d.get("bill")!r}'
     if not isinstance(d.get('answer'), str) or not answer_ok(d['answer'], rungs):
-        return None, f'{os.path.basename(path)} answer {d.get("answer")!r} is not rung 1..rung {rungs}, no-rung or cannot-read'
+        return None, f'{os.path.basename(path)} answer {d.get("answer")!r} is not rung 1..rung {rungs}, no-rung, cannot-read or ask-chris'
     if not isinstance(d.get('quote', ''), str) or not isinstance(d.get('rulings', []), list):
         return None, f'{os.path.basename(path)}: quote must be text and rulings a list'
+    if not isinstance(d.get('reasoning', ''), str):   # optional: files before 2026-12-15 have none
+        return None, f'{os.path.basename(path)}: reasoning must be text'
     return d, None
 
 
@@ -492,7 +504,7 @@ def settle():
     store = opt('--store', bill_table.STORE)
     import stage5_prompts as sp, waiting
     rungs = sp.config(prof)['rungs']
-    rung_of = lambda a: None if a in ('no-rung', 'cannot-read') else int(a.split()[1])
+    rung_of = lambda a: None if a == 'no-rung' or a in ABSTAIN else int(a.split()[1])
     settled, splits, none, held, runner = [], [], [], [], []
     for b in sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip()):
         folder = os.path.join(D, b)
@@ -501,6 +513,19 @@ def settle():
         ans, bad = pair(folder, b, rungs)
         if ans is None: none.append((b, '; '.join(bad))); continue
         a1, a2 = ans[0]['answer'], ans[1]['answer']
+        if (a1 in ABSTAIN or a2 in ABSTAIN) and not a1 == a2 == 'cannot-read':
+            # practice run 1 and sheet Q7 A (2026-12-16): either reader abstains (and not both cannot-read, a fault
+            # below): held as for cannot-read (the flag stays; nothing nulled); a question for Chris, with reasons.
+            why = ' '.join(f'Reader {k + 1}: {x["reasoning"].strip()}' for k, x in enumerate(ans) if (x.get('reasoning') or '').strip())
+            what = (f'the readers ask you: {b}: reader 1 {a1}, reader 2 {a2}. {why} The bill\'s people held; the flag stays. '
+                    f'Readers\' files: {folder}.').replace('  ', ' ')
+            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your reading>" '
+                   '--by "<Chris Andrews|Chris Cantrell>" [--rung <n|none> --deciding-words "<words of the bill>"]')
+            short = 'ask-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
+            try: iid, _ = waiting.add(R, 'question', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
+            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
+            table['bills'][b]['readers'] = {'answer': 'ask-chris', 'quotes': folder}
+            held.append((b, iid, f'reader 1 {a1}, reader 2 {a2} (ask-chris)')); continue
         if a1 != a2:
             what = (f'The two bill readers disagree on {b}: reader 1 says {a1}, reader 2 says {a2}. Their quotes: {folder}. '
                     'The bill stays flagged, so its people stay out of the record script and the write.')
@@ -521,7 +546,7 @@ def settle():
             try: iid, _ = waiting.add(R, 'fault', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
             except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
             table['bills'][b]['readers'] = {'answer': 'cannot-read', 'quotes': folder}
-            held.append((b, iid)); continue
+            held.append((b, iid, 'both readers cannot-read')); continue
         want, have = rung_of(a1), table['bills'][b].get('rung')
         base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'readers agree: {a1}',
                 '--by', 'readers', '--quotes', folder, '--store', store, '--rungs', str(rungs)] + (['--saved-root', opt('--saved-root')] if opt('--saved-root') else [])
@@ -538,15 +563,15 @@ def settle():
         else: none.append((b, f'both say {a1}, but bill_table.py settle refused: ' + (' || '.join(msgs) or 'no quote to use')))
     if held:   # the readers' answer on the held rows; re-read the table, since bill_table.py settle wrote it meanwhile
         fresh = json.load(open(tpath))
-        for b, _ in held: fresh['bills'][b]['readers'] = table['bills'][b]['readers']
+        for b, _, _ in held: fresh['bills'][b]['readers'] = table['bills'][b]['readers']
         json.dump(fresh, open(tpath, 'w'), indent=1, ensure_ascii=False); open(tpath, 'a').write('\n')
     for b, a, have, want in settled:
         print(f'settled {b} by readers: {a}' + ('' if have == want else f' (rung {have} -> {"none" if want is None else want})'))
     for b, a1, a2, iid in splits: print(f'split {b}: reader 1 {a1}, reader 2 {a2} -> list item {iid} (still flagged)')
-    for b, iid in held: print(f'held {b}: both readers cannot-read; the flag stays (its people held) -> list item {iid}')
+    for b, iid, how in held: print(f'held {b}: {how}; the flag stays (its people held) -> list item {iid}')
     for b in runner: print(f'left for the runner: {b} (a reading of a vote on an earlier version)')
     for b, why in none: print(f'NO VERDICT {b}: {why} (still flagged; nothing settled)')
-    print(f'{len(settled)} settled by readers, {len(splits)} split, {len(held)} held (no readable text), {len(runner)} left for the runner, {len(none)} no verdict')
+    print(f'{len(settled)} settled by readers, {len(splits)} split, {len(held)} held (no readable text, or asked), {len(runner)} left for the runner, {len(none)} no verdict')
     sys.exit(1 if none else 0)
 
 
@@ -570,7 +595,7 @@ def calibrate():
         b, v, w = (r.get('bill') or '').strip(), (r.get('chris_answer_value') or '').strip(), (r.get('chris_words') or '').strip()
         if not b: bad.append(f'line {i}: no bill')
         elif b in seen: bad.append(f'line {i}: {b} twice')
-        if not answer_ok(v, rungs): bad.append(f'line {i}: {v!r} is not rung 1..rung {rungs}, no-rung or cannot-read')
+        if not answer_ok(v, rungs, truth=True): bad.append(f'line {i}: {v!r} is not rung 1..rung {rungs}, no-rung or cannot-read (ask-chris is a reader answer only)')
         if not w: bad.append(f'line {i}: no chris_words (his words go beside the mapping)')
         seen.add(b)
     if bad: die(f'{truth} does not read:\n  ' + '\n  '.join(bad))
@@ -583,21 +608,23 @@ def calibrate():
             shown = [g['answer'] if g else '-' for g in got]
             misses.append(f'miss {b}: NO VERDICT ({"; ".join(why)}); reader 1 {shown[0]}; reader 2 {shown[1]}; Chris {v} ("{w}")'); continue
         a1, a2 = ans[0]['answer'], ans[1]['answer']
-        if a1 != a2: misses.append(f'miss {b}: readers split; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")'); continue
-        agree += 1
-        if a1 == 'cannot-read':   # both cannot-read: settle keeps the bill flagged for Chris (held), so it is not settled
-            held.append(f'held {b}: both readers cannot-read; Chris {v} ("{w}")')
+        if a1 in ABSTAIN or a2 in ABSTAIN:   # either abstains: settle holds the bill for Chris (bar of 2026-12-16)
+            held.append(f'held {b}: ' + (f'both readers {a1}' if a1 == a2 else f'reader 1 {a1}, reader 2 {a2}') + f'; Chris {v} ("{w}")')
             if v != 'cannot-read': ducked += 1
             continue
+        r1, r2 = (f'{x["answer"]}' + (f' ("{x["reasoning"].strip()}")' if (x.get('reasoning') or '').strip() else '') for x in ans)
+        if a1 != a2: misses.append(f'miss {b}: readers split; reader 1 {r1}; reader 2 {r2}; Chris {v} ("{w}")'); continue
+        agree += 1
         settled += 1
         if a1 == v: right += 1
-        else: misses.append(f'miss {b}: settled against Chris; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")')
+        else: misses.append(f'miss {b}: settled against Chris; reader 1 {r1}; reader 2 {r2}; Chris {v} ("{w}")')
     rate = lambda k, d: f'{k}/{d} = {100 * k / d:.1f}%' if d else f'{k}/0 = n/a'
-    ok = (settled >= MIN_EXAMINED and agree * 100 >= BAR * n and right * 100 >= BAR * settled and ducked * 100 <= MAX_DUCKED * n)
+    kept = n - len(held)   # reader-reader agreement is over the bills not held (bar of 2026-12-16)
+    ok = (settled >= MIN_EXAMINED and agree * 100 >= BAR * kept and right * 100 >= BAR * settled and ducked * 100 <= MAX_DUCKED * n)
     print(f'examined {n} (every bill in the truth file; a bill with a missing or malformed reader file is examined and not agreed)')
-    print(f'reader-reader agreement: {rate(agree, n)} (denominator: every examined bill)')
+    print(f'reader-reader agreement: {rate(agree, kept)} (denominator: the {kept} examined bill(s) not held; a missing or malformed reader file counts against it)')
     print(f'reader-Chris agreement: {rate(right, settled)} (denominator: the {settled} bill(s) the readers settled, both valid and equal and not cannot-read; splits, no verdicts and held bills are not in it)')
-    print(f'held: {len(held)} (both readers cannot-read: the bill stays flagged for Chris, as settle does); '
+    print(f'held: {len(held)} (a reader abstained, cannot-read or ask-chris: the bill stays flagged for Chris, as settle does); '
           f'{rate(ducked, n)} of the examined bills held where Chris gave a reading (at most {MAX_DUCKED}%)')
     for h in held: print(h)
     for m in misses: print(m)

@@ -3,6 +3,7 @@ a tool is run as a subprocess, the way a batch runs it.
 python3 -I scripts/stage5/check_tools.py [--tools <dir>]   (default: this folder; point it at a tampered copy to watch
 a check fail). Exit 1 when any check fails. Needs no database, network or node_modules."""
 import csv, datetime, glob, hashlib, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
+os.environ.setdefault('STAGE5_LESSONS_DIR', tempfile.mkdtemp(prefix='check-tools-lessons-'))   # no check files a real lesson
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = sys.argv[sys.argv.index('--tools') + 1] if '--tools' in sys.argv else HERE
@@ -1419,9 +1420,83 @@ def readers_fixture(t, flagged=('XX-HB-1-2025', 'XX-HB-2-2025'), flags=None):
     return P, S, S5, T, R
 
 
-def reader_answer(D, bill, n, answer, quote='', rulings=()):
+def reader_answer(D, bill, n, answer, quote='', rulings=(), **extra):
     os.makedirs(f'{D}/{bill}', exist_ok=True)
-    json.dump({'bill': bill, 'answer': answer, 'quote': quote, 'rulings': list(rulings)}, open(f'{D}/{bill}/reader-{n}.json', 'w'))
+    json.dump({'bill': bill, 'answer': answer, 'quote': quote, 'rulings': list(rulings), **extra}, open(f'{D}/{bill}/reader-{n}.json', 'w'))
+
+
+@check
+def answer_key_audit_finds_stale_rows_reader_citations_and_screen_hits(t):
+    """reference/bill-reader-learning.md step 2: after new rulings, which truth answers they may decide differently.
+    stale = truth differs from the current table; readers = a reader cites an audited ruling and differs; screen =
+    pattern hits, printed for every row, with known cases that must hit or no verdict (exit 2)."""
+    os.makedirs(t); S5 = f'{t}/stage5'; os.makedirs(S5)
+    json.dump({'topic_key': 'tp', 'bills': {
+        'XX-HB-1-2025': {'rung': 3, 'why': 'Raises the permit fee from $50 to $80.'},
+        'XX-HB-2-2025': {'rung': 3, 'why': 'A new waiting period.'},
+        'XX-HB-3-2025': {'rung': None, 'why': 'A study of gun deaths.'}}}, open(f'{S5}/bill-table-xx.json', 'w'))
+    T = f'{t}/truth.tsv'
+    def truth(v2):
+        open(T, 'w').write('bill\tchris_answer_value\tchris_words\tunit\n'
+                           'XX-HB-1-2025\tno-rung\tdirection only\txx\n'
+                           f'XX-HB-2-2025\t{v2}\tyes\txx\nXX-HB-3-2025\tno-rung\tyes\txx\n')
+    go = lambda *a: run('answer_key_audit.py', '--truth', T, '--stage5', S5, *a, ok=False)
+    truth('rung 3')
+    p = go(); assert p.returncode == 1 and 'STALE XX-HB-1-2025: truth no-rung, table rung 3' in p.stdout, p.stdout
+    assert re.search(r'stale: 3 truth row\(s\) compared[^\n]*1 differ', p.stdout) and 'STALE XX-HB-2' not in p.stdout, p.stdout
+    json.dump({**json.load(open(f'{S5}/bill-table-xx.json')), 'bills': {**json.load(open(f'{S5}/bill-table-xx.json'))['bills'],
+               'XX-HB-1-2025': {'rung': None, 'why': 'Raises the permit fee from $50 to $80.'}}}, open(f'{S5}/bill-table-xx.json', 'w'))
+    p = go(); assert p.returncode == 0 and 'nothing to read' in p.stdout, p.stdout
+    D = f'{t}/run'
+    reader_answer(D, 'XX-HB-1-2025', 1, 'rung 3', 'q', rulings=('tp.fee-rise',), reasoning='A fee rise.')
+    reader_answer(D, 'XX-HB-3-2025', 1, 'rung 2', 'q', rulings=('tp.other',))
+    reader_answer(D, 'XX-HB-2-2025', 1, 'rung 3', 'q', rulings=('tp.fee-rise',))
+    p = go('--rulings', 'tp.fee-rise', '--readers', D)
+    assert p.returncode == 1 and 'READER XX-HB-1-2025: rung 3 (truth no-rung) citing tp.fee-rise' in p.stdout, p.stdout
+    assert 'READER XX-HB-3' not in p.stdout and 'READER XX-HB-2' not in p.stdout and re.search(r'readers: 3 reader file', p.stdout), p.stdout
+    assert go('--readers', D).returncode == 2, '--readers needs --rulings'
+    assert go('--rulings', 'tp.fee-rise', '--readers', f'{t}/empty').returncode == 2, 'a reader folder with no files is no verdict'
+    json.dump({'fee': {'ruling': 'tp.fee-rise', 'pattern': r'fee from \$\d+ to \$\d+', 'allowed': ['rung 3']},
+               'wait': {'ruling': 'tp.wait', 'pattern': 'waiting period', 'allowed': ['rung 3']}}, open(f'{t}/pat.json', 'w'))
+    open(f'{t}/ctl.tsv', 'w').write('XX-HB-1-2025\tfee\nXX-HB-2-2025\twait\n')
+    p = go('--patterns', f'{t}/pat.json', '--controls', f'{t}/ctl.tsv')
+    assert p.returncode == 1 and 'XX-HB-1-2025 no-rung HITS=fee STRONG=fee' in p.stdout, p.stdout
+    assert 'XX-HB-3-2025 no-rung HITS=' in p.stdout and '2 control(s) all hit' in p.stdout, 'every row is printed, hit or not'
+    open(f'{t}/ctl2.tsv', 'w').write('XX-HB-3-2025\tfee\n')
+    p = go('--patterns', f'{t}/pat.json', '--controls', f'{t}/ctl2.tsv'); assert p.returncode == 2 and 'missed' in p.stderr, p.stderr
+    assert go('--patterns', f'{t}/pat.json').returncode == 2, '--patterns needs --controls'
+    open(T, 'w').write('bill\tchris_answer_value\tchris_words\tunit\n')
+    assert go().returncode == 2, 'no truth rows is no verdict'
+    truth('rung 3'); assert run('answer_key_audit.py', '--truth', T, '--stage5', f'{t}/nowhere', ok=False).returncode == 2
+
+
+@check
+def bill_table_owner_overturning_the_readers_files_a_lesson(t):
+    """Chris 2026-12-16: the skill should learn from each correction. When Chris changes the rung of a bill the readers
+    settled, settle logs it in <table dir>/reader-overturns.tsv and files a step lesson itself (npm run lessons -- add;
+    STAGE5_LESSONS_DIR overrides the folder), with both readers' reasoning, naming no person. A settle that keeps the
+    readers' rung, or one by anyone else, files nothing."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); L = f'{t}/lessons'; os.makedirs(L)
+    D = f'{t}/readers'
+    for b in ('XX-HB-1-2025', 'XX-HB-2-2025'):
+        reader_answer(D, b, 1, 'rung 5', 'A permit is no longer required', reasoning='The permit is repealed for all carry.')
+        reader_answer(D, b, 2, 'rung 5', 'no longer required', reasoning='No permit is needed to carry.')
+    st = lambda *a: run('bill_table.py', 'settle', T, *a, '--store', S, ok=False, env={'STAGE5_LESSONS_DIR': L})
+    for b in ('XX-HB-1-2025', 'XX-HB-2-2025'):
+        r = st(b, '--answer', 'readers agree: rung 5', '--by', 'readers', '--quotes', f'{D}/{b}', '--rung', '5', '--deciding-words', RD_TEXT[b][:12])
+        assert r.returncode == 0, (r.stdout, r.stderr)
+    assert not os.path.exists(f'{S5}/reader-overturns.tsv') and not os.listdir(L), 'a readers settle files nothing'
+    r = st('XX-HB-2-2025', '--answer', 'Chris: rung 5 stands.', '--by', 'Chris Andrews'); assert r.returncode == 0, r.stderr
+    assert not os.path.exists(f'{S5}/reader-overturns.tsv') and not os.listdir(L), 'confirming the readers files nothing'
+    r = st('XX-HB-1-2025', '--answer', 'Chris: rung 4, the fee waiver decides.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-1-2025'][:12])
+    assert r.returncode == 0 and 'lesson filed' in r.stdout, (r.stdout, r.stderr)
+    rows = list(csv.DictReader(open(f'{S5}/reader-overturns.tsv'), delimiter='\t'))
+    assert len(rows) == 1 and (rows[0]['bill'], rows[0]['readers'], rows[0]['owner']) == ('XX-HB-1-2025', 'rung 5', 'rung 4'), rows
+    assert rows[0]['reasoning_1'] == 'The permit is repealed for all carry.' and rows[0]['lesson'].endswith('.md'), rows
+    fs = os.listdir(L); assert len(fs) == 1, fs
+    txt = open(f'{L}/{fs[0]}').read()
+    assert 'XX-HB-1-2025' in txt and 'The permit is repealed for all carry.' in txt and 'bill-reader-learning.md' in txt, txt
+    assert 'Chris' not in txt and 'Andrews' not in txt, 'a lesson never names a person'
 
 
 @check
@@ -1684,7 +1759,7 @@ def bill_readers_calibrate_holds_bills_both_readers_cannot_read(t):
         for n in (1, 2): reader_answer(D, b, n, 'cannot-read' if i < 2 else 'rung 3', 'q')
     open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
     p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
-    assert p.returncode == 0 and re.search(r'reader.reader[^\n]*32/32', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
+    assert p.returncode == 0 and re.search(r'reader.reader[^\n]*30/30', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
     assert re.search(r'held: 2\b', p.stdout) and 'held XX-HB-1-2025: both readers cannot-read; Chris rung 3' in p.stdout and 'miss ' not in p.stdout, p.stdout
 
 
@@ -1701,7 +1776,7 @@ def bill_readers_calibrate_needs_30_and_95(t):
             rows.append(f'{b}\t{"rung 9" if bad_truth and i == 0 else v}\tChris said {i}')
             if i in missing: reader_answer(D, b, 1, v, 'q'); continue
             a1 = ('rung 1' if v != 'rung 1' else 'rung 2') if i in against else v
-            reader_answer(D, b, 1, a1, 'q'); reader_answer(D, b, 2, 'cannot-read' if i in split else a1, 'q')
+            reader_answer(D, b, 1, a1, 'q'); reader_answer(D, b, 2, 'rung 5' if i in split else a1, 'q')
         open(f'{D}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
         return run('bill_readers.py', 'calibrate', '--truth', f'{D}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
     p = case('ok30', 30); assert p.returncode == 0 and re.search(r'examined 30\b', p.stdout), p.stdout
@@ -1709,7 +1784,7 @@ def bill_readers_calibrate_needs_30_and_95(t):
     p = case('few', 29); assert p.returncode == 1 and re.search(r'examined 29\b', p.stdout), p.stdout
     p = case('split', 30, split=(3, 4)); assert p.returncode == 1 and re.search(r'reader.reader[^\n]*28/30', p.stdout), p.stdout
     assert re.search(r'reader.Chris[^\n]*28/28', p.stdout), 'the Chris rate is over the bills the readers settled, never over the splits'
-    for b in ('XX-HB-4-2025', 'XX-HB-5-2025'): assert re.search(rf'miss[^\n]*{b}[^\n]*cannot-read', p.stdout), (b, p.stdout)
+    for b in ('XX-HB-4-2025', 'XX-HB-5-2025'): assert re.search(rf'miss[^\n]*{b}[^\n]*rung 5', p.stdout), (b, p.stdout)
     p = case('against', 30, against=(6, 7)); assert p.returncode == 1 and re.search(r'reader.Chris[^\n]*28/30', p.stdout), p.stdout
     assert re.search(r'miss[^\n]*XX-HB-7-2025[^\n]*rung 1[^\n]*rung 1[^\n]*no-rung', p.stdout), p.stdout
     p = case('edge', 40, against=(6, 7)); assert p.returncode == 0 and re.search(r'reader.Chris[^\n]*38/40 = 95', p.stdout), p.stdout
@@ -1717,6 +1792,30 @@ def bill_readers_calibrate_needs_30_and_95(t):
     assert re.search(r'miss[^\n]*XX-HB-6-2025[^\n]*no verdict', p.stdout, re.I), p.stdout
     p = case('missing2', 30, missing=(5, 6)); assert p.returncode == 1, p.stdout
     p = case('bad', 30, bad_truth=True); assert p.returncode == 2, p.stdout + p.stderr
+
+
+@check
+def bill_readers_calibrate_prints_each_readers_reasoning_on_a_miss(t):
+    """Calibration 3 (2026-12-15): the reader files held only answer, quote and rulings, so its 16 misses were classed
+    by inference. A reader now adds a short `reasoning`; `calibrate` prints it beside each reader's answer on a miss.
+    It is optional (files from earlier runs have none), but when given it must be text, or the file is no verdict."""
+    os.makedirs(t); D = f'{t}/r'; rows = ['bill\tchris_answer_value\tchris_words']
+    for i in range(32):
+        b = f'XX-HB-{i + 1}-2025'; rows.append(f'{b}\trung 3\tChris said {i}')
+        if i == 0:
+            reader_answer(D, b, 1, 'no-rung', 'q', reasoning='The fee rise cancels the longer term.')
+            reader_answer(D, b, 2, 'rung 4', 'q', reasoning='A lifetime permit is cheaper to keep.')
+        elif i == 1:
+            reader_answer(D, b, 1, 'rung 3', 'q', reasoning=['not', 'text']); reader_answer(D, b, 2, 'rung 3', 'q')
+        else:
+            for n in (1, 2): reader_answer(D, b, n, 'rung 3', 'q')
+    open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
+    line = next((l for l in p.stdout.splitlines() if l.startswith('miss XX-HB-1-2025')), '')
+    assert 'reader 1 no-rung ("The fee rise cancels the longer term.")' in line, p.stdout
+    assert 'reader 2 rung 4 ("A lifetime permit is cheaper to keep.")' in line, p.stdout
+    assert re.search(r'miss XX-HB-2-2025: NO VERDICT[^\n]*reasoning must be text', p.stdout), p.stdout
+    assert re.search(r'reader.Chris[^\n]*30/30', p.stdout), 'a file with no reasoning still reads (earlier runs)'
 
 
 @check
@@ -1734,8 +1833,8 @@ def bill_readers_calibrate_counts_settled_bills_and_caps_ducked_ones(t):
         open(f'{D}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
         return run('bill_readers.py', 'calibrate', '--truth', f'{D}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
     p = case('review-case', 30, ducked=29); assert p.returncode == 1 and 'settled >= 30 (now 1)' in p.stdout, p.stdout
-    p = case('at-cap', 40, ducked=4); assert p.returncode == 0 and re.search(r'4/40 = 10\.0% of the examined bills held', p.stdout), p.stdout
-    p = case('over-cap', 40, ducked=5); assert p.returncode == 1 and re.search(r'5/40 = 12\.5%', p.stdout) and 'NOT YET' in p.stdout, p.stdout
+    p = case('at-cap', 40, ducked=10); assert p.returncode == 0 and re.search(r'10/40 = 25\.0% of the examined bills held', p.stdout), p.stdout
+    p = case('over-cap', 40, ducked=11); assert p.returncode == 1 and re.search(r'11/40 = 27\.5%', p.stdout) and 'NOT YET' in p.stdout, p.stdout
     p = case('chris-too', 40, both_unread=8); assert p.returncode == 0 and re.search(r'0/40 = 0\.0% of the examined', p.stdout), p.stdout
 
 
@@ -1799,6 +1898,68 @@ def bill_readers_both_cannot_read_holds_the_bill_and_files_a_fault(t):
     assert 'bill_table.py settle' in it['answer_with'] and 'XX-HB-5-2025' in it['answer_with'] and 'Chris Andrews|Chris Cantrell' in it['answer_with'], it
     p = go(); assert p.returncode == 0 and len(wl_lines(R)) == 1, 'run again: no second item'
     assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
+
+
+@check
+def bill_readers_both_ask_chris_holds_the_bill_and_asks_him(t):
+    """Practice run 1 (2026-12-16): 5 of 8 wrong settles began "no ruling names this act" or "the text does not show".
+    A reader may now answer ask-chris: the rulings and the ladder do not clearly decide the bill. When both readers
+    abstain (ask-chris, or one ask-chris and one cannot-read) the bill is held as for cannot-read: the flag stays, the
+    row records the answer, and a question item (blocks none) names the settle command. Nothing is nulled."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
+    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
+    D = f'{t}/readers'
+    reader_answer(D, 'XX-HB-5-2025', 1, 'ask-chris', '', reasoning='No ruling names an ammunition check.')
+    reader_answer(D, 'XX-HB-5-2025', 2, 'cannot-read', '')
+    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
+    p = go(); assert p.returncode == 0, (p.returncode, p.stdout, p.stderr)
+    assert 'held XX-HB-5-2025' in p.stdout and 'ask-chris' in p.stdout, p.stdout
+    r = json.load(open(T))['bills']['XX-HB-5-2025']
+    assert r['flag'].strip() and r['rung'] == 3 and r['why'] == RD_WHY and 'answered' not in r and 'settled_by' not in r, r
+    assert r['readers'] == {'answer': 'ask-chris', 'quotes': os.path.abspath(f'{D}/XX-HB-5-2025')}, r.get('readers')
+    L = wl_lines(R); assert len(L) == 1, L
+    it = L[0]
+    assert (it['kind'], it['blocks'], it['bills']) == ('question', 'none', ['XX-HB-5-2025']), it
+    assert 'No ruling names an ammunition check.' in it['what'] and 'bill_table.py settle' in it['answer_with'], it
+    p = go(); assert p.returncode == 0 and len(wl_lines(R)) == 1, 'run again: no second item'
+
+
+@check
+def bill_readers_one_abstain_holds_the_bill_as_a_question(t):
+    """Bar of 2026-12-16 (practice sheet Q7 A): one reader abstains (ask-chris or cannot-read) and the other answers:
+    the bill comes to Chris as a question (held, flag stays), not as a bill-split."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
+    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
+    D = f'{t}/readers'
+    reader_answer(D, 'XX-HB-5-2025', 1, 'ask-chris', '', reasoning='The old fee is not shown.')
+    reader_answer(D, 'XX-HB-5-2025', 2, 'rung 4', 'q', reasoning='A cheaper renewal.')
+    p = run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
+    assert p.returncode == 0 and 'held XX-HB-5-2025' in p.stdout and 'split' not in p.stdout.split('\n')[0], p.stdout
+    r = json.load(open(T))['bills']['XX-HB-5-2025']
+    assert r['flag'].strip() and r['readers']['answer'] == 'ask-chris', r
+    L = wl_lines(R); assert len(L) == 1 and L[0]['kind'] == 'question', L
+    assert 'The old fee is not shown.' in L[0]['what'] and 'A cheaper renewal.' in L[0]['what'], L[0]['what']
+
+
+@check
+def bill_readers_calibrate_holds_bills_both_readers_ask_chris_about(t):
+    """calibrate reads ask-chris as it reads cannot-read. Bar of 2026-12-16 (Chris, practice sheet Q7 A): a bill where
+    either reader abstains comes to Chris, so it is held, not settled and not a split; reader-reader agreement is over
+    the bills not held. A truth value of ask-chris is refused (Chris answers)."""
+    os.makedirs(t); D = f'{t}/r'; rows = ['bill\tchris_answer_value\tchris_words']
+    for i in range(33):
+        b = f'XX-HB-{i + 1}-2025'; rows.append(f'{b}\trung 3\tChris said {i}')
+        a = {0: ('ask-chris', 'ask-chris'), 1: ('ask-chris', 'cannot-read'), 2: ('ask-chris', 'rung 3')}.get(i, ('rung 3', 'rung 3'))
+        for n in (1, 2): reader_answer(D, b, n, a[n - 1], 'q')
+    open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
+    assert re.search(r'reader.reader[^\n]*30/30', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
+    assert re.search(r'held: 3\b', p.stdout) and 'held XX-HB-1-2025: both readers ask-chris' in p.stdout, p.stdout
+    assert 'held XX-HB-2-2025: reader 1 ask-chris, reader 2 cannot-read' in p.stdout, p.stdout
+    assert 'held XX-HB-3-2025: reader 1 ask-chris, reader 2 rung 3' in p.stdout and 'miss ' not in p.stdout, p.stdout
+    open(f'{t}/bad.tsv', 'w').write('bill\tchris_answer_value\tchris_words\nXX-HB-1-2025\task-chris\tx\n')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/bad.tsv', '--dir', D, '--rungs', '5', ok=False)
+    assert p.returncode == 2 and 'ask-chris' in p.stderr, p.stderr
 
 
 @check

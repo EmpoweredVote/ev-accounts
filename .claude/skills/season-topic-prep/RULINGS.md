@@ -1270,6 +1270,74 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a state bar that copies a federal one but reaches a few more people through a state definition (OH-HB-354-2025: a first-degree domestic-violence misdemeanour under Ohio law, whose household-member definition may be wider than the federal one) a rung 3 act?
 - **Ruling:** A
 - **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-state-definition-wider-than-federal.
+### gun-policy — calibration 3 Q7
+- **Question:** On gun-policy, is a required owner-identifying chip in every gun a rung act?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-owner-chip-rung3.
+### gun-policy — calibration 3 Q8
+- **Question:** On gun-policy, how is a state resolution that urges Congress to pass a named bill read?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-resolution-urging-congress.
+### gun-policy — calibration 3 Q9
+- **Question:** On gun-policy, when does a gun part beside another part make a bill multi-subject?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-gun-part-beside-other-topic.
+### gun-policy — calibration 3 Q10
+- **Question:** On gun-policy, is a duty to give up guns for people not barred before (a bail condition) a new bar?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-surrender-duty-not-barred.
+### gun-policy — calibration 3 Q11
+- **Question:** On gun-policy, is counting braced pistols as handguns a rung act?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-braced-pistols.
+### gun-policy — calibration 3 Q12
+- **Question:** On gun-policy, is a licence holder in a no-gun place who is only asked to leave a rung act?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-asked-to-leave-rung4.
+### gun-policy — calibration 3 Q6
+- **Question:** On gun-policy, how is a bill read when its parts move both ways?
+- **Ruling:** Go with your recs, apply two-way
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-bills.
+### gun-policy — practice run 1 Q2
+- **Question:** On gun-policy, is a gun registration that ends unless renewed a rung act?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-registration-expiry-rung3.
+### gun-policy — practice run 1 Q3
+- **Question:** On gun-policy, is repealing a rule on how a carrier behaves (telling an officer) a rung 4 act?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-conduct-rule-repeal.
+### gun-policy — practice run 1 Q4
+- **Question:** On gun-policy, is a harder or cheaper optional permit a rung act where ordinary carry needs no permit?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-optional-permit.
+### gun-policy — practice run 1 Q5
+- **Question:** On gun-policy, are parts that change different measures of one permit (money, length, training) netted?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-measures.
+### gun-policy — practice run 1 Q6
+- **Question:** On gun-policy, is a limit, check or permit on buying ammunition a rung act?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-ammunition-limits-rung3.
+### gun-policy — pilot 2 Q2
+- **Question:** On gun-policy, is a carry notice or filing that lasts longer rung 4 (the holder must do less) or a paperwork change?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-notice-lasts-longer.
+### gun-policy — pilot 2 Q3
+- **Question:** On gun-policy, is a limit that reaches only students at school a rung 3 place ban?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-students-at-school.
+### gun-policy — pilot 2 Q4
+- **Question:** On gun-policy, is a rule that a child may use a gun only under adult supervision a rung act?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-child-supervision.
+### gun-policy — pilot 2 Q5
+- **Question:** On gun-policy, does a limit reaching one age group in one kind of place make a bill two-way?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-narrow-age-place-limit.
+### gun-policy — pilot 2 Q6
+- **Question:** On gun-policy, is a ban on carrying one type of magazine or gun outside home, when owning it stays legal, rung 2 or rung 3?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-type-carry-ban-rung3.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
