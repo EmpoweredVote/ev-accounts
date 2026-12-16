@@ -94,6 +94,7 @@ def decide():
     flagged = sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip())
     runner = [b for b in flagged if br.for_the_runner(table['bills'][b])]
     flagged = [b for b in flagged if b not in runner]
+    if opt('--bills'): only = set(open(opt('--bills')).read().split()); flagged = [b for b in flagged if b in only]
     old = read_decisions(D)
     base_rows, findings, index, key = ri.load_rows(S5), None, None, None
     out, asked, third_tokens = {}, 0, 0
@@ -146,7 +147,7 @@ def decide():
             d['held_by'], d['why'] = 'G3', f'third model: {g3.get("error") or g3.get("answer")}'; continue
         d['result'], d['why'] = 'apply', 'all four gates passed'
     os.makedirs(D, exist_ok=True)
-    keep = {b: x for b, x in old.items() if b not in out and b not in flagged}   # bills settled since stay on file
+    keep = {b: x for b, x in old.items() if b not in out}   # lines this call did not decide stay (per-state and --bills calls share the file)
     with open(os.path.join(D, 'decisions.jsonl'), 'w') as fh:
         for b in sorted({**keep, **out}): fh.write(json.dumps({**keep, **out}[b], ensure_ascii=False) + '\n')
     for b in runner: print(f'left for the runner: {b} (a reading of a vote on an earlier version)')
@@ -246,9 +247,188 @@ def reverse():
     reverse_rows(prof, opt('--rulings', RULINGS))
 
 
+# ---- the replay on Chris's past answers (spec 5.1) ----
+
+BAR = {'precision': 95, 'held_max': 25, 'min_applied': 30, 'clean_min_applied': 30}
+READER_TOKENS, THIRD_TOKENS = 128_000, 30_000   # per bill: the exam of 53's measured reader rate; the third model's ceiling
+ANSWERS = lambda rungs: [f'rung {n}' for n in range(1, rungs + 1)] + ['no-rung']
+
+
+def wilson(k, n, z=1.96):
+    if not n: return 0.0, 0.0
+    p = k / n; d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d; h = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / d
+    return c - h, c + h
+
+
+def truth_rows(path):
+    import csv
+    return {r['bill'].strip(): r for r in csv.DictReader(open(path), delimiter='\t')}
+
+
+def replay_prepare(prof, rungs, X, truth, pre):
+    import random, shutil
+    S5 = prof['stage5'].rstrip('/'); topic = prof['topic_key']; store = opt('--store', bill_table.STORE)
+    for d in ('rows', 'tables', 'run'): os.makedirs(os.path.join(X, d), exist_ok=True)
+    by_unit = {}
+    for b, r in truth.items(): by_unit.setdefault(r['unit'].strip(), []).append(b)
+    missing = []
+    for xx, bills in sorted(by_unit.items()):
+        src = os.path.join(pre, f'bill-table-{xx}.json')
+        if not os.path.exists(src): die(f'{src}: no pre-stop-1 table for {len(bills)} truth bill(s) of {xx}')
+        pt = json.load(open(src)); rows = {}
+        for b in bills:
+            if b not in pt['bills']: missing.append(b); continue
+            rows[b] = pt['bills'][b]
+            if not (rows[b].get('flag') or '').strip(): die(f'{b}: its pre-stop-1 row has no flag')
+            json.dump(rows[b], open(os.path.join(X, 'rows', f'{b}.json'), 'w'), indent=1, ensure_ascii=False)
+        json.dump({'topic_key': topic, 'bills': rows}, open(os.path.join(X, 'tables', f'bill-table-{xx}.json'), 'w'), indent=1, ensure_ascii=False)
+    if missing: die(f'{len(missing)} truth bill(s) have no pre-stop-1 row, e.g. {missing[0]}')
+    extra = [x for k in ('--ds', '--dates', '--saved-root') if opt(k) for x in (k, opt(k))]
+    faults = []
+    for b in sorted(truth):
+        xx = truth[b]['unit'].strip()
+        p = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'bill_readers.py'), 'prompts', '--profile', opt('--profile'),
+                            '--table', os.path.join(X, 'tables', f'bill-table-{xx}.json'), '--out', os.path.join(X, 'run'),
+                            '--store', store, '--leave-out', b, *extra], capture_output=True, text=True)
+        if p.returncode != 0 or not os.path.exists(os.path.join(X, 'run', b, 'reader-2.md')):
+            faults.append(f'{b}: {(p.stderr or p.stdout).strip().splitlines()[-1:] or ["no prompt"]}')
+    if faults: die('prompts refused for ' + str(len(faults)) + ' bill(s):\n  ' + '\n  '.join(faults))
+    with open(os.path.join(X, 'strata.tsv'), 'w') as fh:
+        fh.write('bill\tstratum\tdropped\tredacted\n')
+        for b in sorted(truth):
+            rec = json.load(open(os.path.join(X, 'run', b, 'leave-out.json')))
+            fh.write(f'{b}\t{rec["stratum"]}\t{len(rec["dropped_lines"])}\t{len(rec["redacted_lines"])}\n')
+    # the answer-blind G2 pre-measure: G2 on every possible answer, reading no truth answer
+    sides = ri.parse_sides(prof['sides']); base = ri.load_rows(S5); findings = ri.load_findings(store, topic)
+    always = 0
+    with open(os.path.join(X, 'g2-premeasure.tsv'), 'w') as fh:
+        fh.write('bill\t' + '\t'.join(ANSWERS(rungs)) + '\n')
+        for b in sorted(truth):
+            rows = dict(base); rows[b] = (json.load(open(os.path.join(X, 'rows', f'{b}.json'))), topic)
+            held = [g2_holds(ri.impact(rows, {b: rung_of(a)}, sides, findings, S5, topic, {b})['signs']) for a in ANSWERS(rungs)]
+            always += all(held)
+            fh.write(b + '\t' + '\t'.join('hold' if h else 'pass' for h in held) + '\n')
+    seed = int(opt('--seed', str(SEED))); order = sorted(truth); random.Random(seed).shuffle(order)
+    pilot = int(opt('--pilot', '30'))
+    open(os.path.join(X, 'order.txt'), 'w').write('\n'.join(order) + '\n')
+    open(os.path.join(X, 'pilot.txt'), 'w').write('\n'.join(order[:pilot]) + '\n')
+    open(os.path.join(X, 'rest.txt'), 'w').write('\n'.join(order[pilot:]) + '\n')
+    head = 'name\tprompt_file\tmodel\ttools'
+    for part, bills in (('pilot', order[:pilot]), ('rest', order[pilot:])):
+        open(os.path.join(X, 'run', f'jobs-{part}.tsv'), 'w').write('\n'.join([head] + [f'read-{b}-{n}\t{os.path.join(X, "run", b, f"reader-{n}.md")}\topus\tWrite'
+                                                                                    for b in bills for n in (1, 2)]) + '\n')
+    strata = {}
+    for ln in open(os.path.join(X, 'strata.tsv')).read().splitlines()[1:]: strata[ln.split('\t')[1]] = strata.get(ln.split('\t')[1], 0) + 1
+    n = len(truth)
+    print(f'prepared {n} bill(s): strata {dict(sorted(strata.items()))}; G2 would hold {always} of {n} whatever the answer ({100 * always / n:.0f}%)')
+    print(f'token estimate: readers {n * READER_TOKENS:,} ({READER_TOKENS:,} a bill), third model at most {n * THIRD_TOKENS:,}; '
+          f'pilot {pilot * (READER_TOKENS + THIRD_TOKENS):,}')
+    for part in ('pilot', 'rest'):
+        print(f'  wave ({part}): python3 -I scripts/stage5/wave.py {X}/run/jobs-{part}.tsv --out {X}/run/wave --add-dir {X}/run')
+    print(f'Next: read the strata and the pre-measure, then `checker.py replay exam` writes the bar (once).')
+    return always
+
+
+def replay_exam(prof, X, truth):
+    import datetime
+    p = os.path.join(X, 'exam.json')
+    if os.path.exists(p): die(f'{p} exists: the bar is written once and never changed')
+    if not os.path.exists(os.path.join(X, 'g2-premeasure.tsv')): die('run `replay prepare` first')
+    pre = open(os.path.join(X, 'g2-premeasure.tsv')).read().splitlines()[1:]
+    always = sum(all(c == 'hold' for c in ln.split('\t')[1:]) for ln in pre)
+    ex = {'topic': prof['topic_key'], 'created': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+          'seed': int(opt('--seed', str(SEED))), 'bar': BAR, 'model': opt('--model', _openrouter.MODEL),
+          'g2_premeasure_share': round(always / len(pre), 4) if pre else 0, 'examined': len(truth),
+          'pilot': open(os.path.join(X, 'pilot.txt')).read().split(), 'truth_sha256': hashlib.sha256(open(opt('--truth'), 'rb').read()).hexdigest()}
+    json.dump(ex, open(p, 'w'), indent=1); os.chmod(p, 0o444)
+    print(f'wrote {p}: bar {BAR}, {len(truth)} examined, model {ex["model"]}')
+
+
+def replay_decide(prof, X):
+    ex = json.load(open(os.path.join(X, 'exam.json')))
+    only = opt('--only')
+    bills = os.path.join(X, f'{only}.txt') if only in ('pilot', 'rest') else os.path.join(X, 'order.txt')
+    code = 0
+    for t in sorted(glob.glob(os.path.join(X, 'tables', 'bill-table-*.json'))):
+        cmd = [sys.executable, '-I', os.path.join(HERE, 'checker.py'), 'decide', '--profile', opt('--profile'), '--table', t,
+               '--dir', os.path.join(X, 'run'), '--leave-out', '--row-dir', os.path.join(X, 'rows'), '--bills', bills,
+               '--model', ex['model'], '--seed', str(ex['seed'])] + [x for k in ('--store', '--rulings') if opt(k) for x in (k, opt(k))]
+        p = subprocess.run(cmd, capture_output=True, text=True)
+        print(p.stdout.strip().splitlines()[-2:] and '\n'.join(p.stdout.strip().splitlines()[-2:]))
+        if p.returncode: print(p.stderr, file=sys.stderr); code = p.returncode
+    sys.exit(code)
+
+
+def replay_score(X, truth):
+    ex = json.load(open(os.path.join(X, 'exam.json'))); bar = ex['bar']
+    dec = read_decisions(os.path.join(X, 'run'))
+    strata = {ln.split('\t')[0]: ln.split('\t')[1] for ln in open(os.path.join(X, 'strata.tsv')).read().splitlines()[1:]}
+    def tally(bills):
+        t = {'examined': len(bills), 'applied': 0, 'right': 0, 'held': 0, 'held_by': {}, 'missing': 0}
+        for b in bills:
+            d = dec.get(b)
+            if not d: t['held'] += 1; t['missing'] += 1; t['held_by']['no decision'] = t['held_by'].get('no decision', 0) + 1; continue
+            if d['result'] == 'apply':
+                t['applied'] += 1; t['right'] += d['answer'] == truth[b]['chris_answer_value'].strip()
+            else: t['held'] += 1; t['held_by'][d['held_by']] = t['held_by'].get(d['held_by'], 0) + 1
+        lo, hi = wilson(t['right'], t['applied']); t['wilson'] = [round(lo, 4), round(hi, 4)]
+        return t
+    bills = sorted(truth)
+    out = {'all': tally(bills)}
+    for st in ('clean', 'sole', 'shared'): out[st] = tally([b for b in bills if strata.get(b) == st])
+    a = out['all']
+    complete = a['missing'] == 0
+    ok = a['applied'] >= bar['min_applied'] and a['right'] * 100 >= bar['precision'] * a['applied'] and a['held'] * 100 <= bar['held_max'] * a['examined']
+    c = out['clean']
+    clean = ('NO VERDICT' if c['applied'] < bar['clean_min_applied'] else
+             'PASS' if c['right'] * 100 >= bar['precision'] * c['applied'] and c['held'] * 100 <= bar['held_max'] * c['examined'] else 'NOT PASSED')
+    out['verdict'] = ('PASS' if ok else 'NOT PASSED') if complete else 'RUNNING'
+    out['clean_verdict'] = clean if complete else 'RUNNING'
+    wrong, caught, costly, noprec = [], {}, {}, [0, 0]
+    for b in bills:
+        d = dec.get(b); v = truth[b]['chris_answer_value'].strip()
+        if not d or (d.get('g0') or {}).get('kind') != 'agree': continue
+        if d['answer'] != v:
+            g = d['held_by'] or 'applied'; caught[g] = caught.get(g, 0) + 1
+            if d['result'] == 'apply': wrong.append(f'wrong {b}: checker {d["answer"]}, Chris {v} ("{truth[b]["chris_words"].strip()[:160]}")')
+        elif d['held_by']: costly[d['held_by']] = costly.get(d['held_by'], 0) + 1
+        if d['result'] == 'apply' and (d.get('g1') or {}).get('result') == 'no-precedent': noprec[0] += 1; noprec[1] += d['answer'] == v
+    out.update({'wrong_agreed_by_gate': caught, 'right_held_by_gate': costly, 'no_precedent_applied': noprec,
+                'tokens': {k: sum(int((d.get('tokens') or {}).get(k) or 0) for d in dec.values() if d['bill'] in truth) for k in ('readers', 'third')}})
+    json.dump(out, open(os.path.join(X, 'score.json'), 'w'), indent=1)
+    pct = lambda k, n: f'{100 * k / n:.1f}%' if n else 'n/a'
+    for st in ('all', 'clean', 'sole', 'shared'):
+        t = out[st]
+        print(f'{st:6} examined {t["examined"]}: applied {t["applied"]}, right {t["right"]} ({pct(t["right"], t["applied"])}, Wilson 95% '
+              f'{t["wilson"][0]:.3f}-{t["wilson"][1]:.3f}); held {t["held"]} ({pct(t["held"], t["examined"])}) {t["held_by"]}')
+    print(f'reader-agreed decisions that were wrong, by the gate that caught them: {caught} ("applied" = not caught)')
+    print(f'right decisions held, by gate (each gate\'s cost): {costly}')
+    print(f'applied with no precedent: {noprec[1]}/{noprec[0]} right')
+    n = max(1, len([b for b in dec if b in truth]))
+    print(f'tokens: readers {out["tokens"]["readers"]:,}, third model {out["tokens"]["third"]:,} ({(out["tokens"]["readers"] + out["tokens"]["third"]) // n:,} a bill)')
+    for w in wrong: print(w)
+    if not complete: print(f'RUNNING SCORE, NOT A VERDICT: {a["missing"]} of {a["examined"]} bill(s) have no decision yet (counted as held).')
+    print(f'VERDICT: {out["verdict"]} (bar: applied precision >= {bar["precision"]}%, held <= {bar["held_max"]}%, applied >= {bar["min_applied"]}); '
+          f'clean stratum: {out["clean_verdict"]}. The readers stay off; the switch is Chris\'s.')
+    sys.exit(0 if out['verdict'] == 'PASS' else 1)
+
+
+def replay():
+    sub = sys.argv[2] if len(sys.argv) > 2 else ''
+    prof, rungs = profile()
+    X = os.path.abspath(opt('--root', required=True, usage=USAGE))
+    truth = truth_rows(opt('--truth', required=True, usage=USAGE))
+    if sub == 'prepare': replay_prepare(prof, rungs, X, truth, opt('--pre', required=True, usage=USAGE))
+    elif sub == 'exam': replay_exam(prof, X, truth)
+    elif sub == 'decide': replay_decide(prof, X)
+    elif sub == 'score': replay_score(X, truth)
+    else: die('usage: checker.py replay prepare|exam|decide|score --profile <json> --truth <tsv> --root <dir> [--pre <dir>] ...')
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
-    {'decide': decide, 'apply': apply, 'reverse': reverse}.get(cmd, lambda: die('usage: ' + USAGE))()
+    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay}.get(cmd, lambda: die('usage: ' + USAGE))()
 
 
 if __name__ == '__main__':

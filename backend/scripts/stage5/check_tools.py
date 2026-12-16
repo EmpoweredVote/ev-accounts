@@ -1913,6 +1913,98 @@ def bill_readers_settle_is_retired(t):
     assert p.returncode == 2 and 'checker.py apply' in p.stderr and open(T).read() == before, (p.returncode, p.stderr)
 
 
+def replay_fixture(t):
+    """A finished state (live table: Chris's answers, `answered` holds his words) and its pre-stop-1 rows in tables/,
+    with a truth file for two bills."""
+    P, S, S5, T, R, RD = checker_fixture(t, ())
+    tb = json.load(open(T))
+    for b in ('XX-HB-2-2025', 'XX-HB-6-2025'):
+        tb['bills'][b].update({'rung': 3, 'answered': f'CHRIS-ANSWER-SENTINEL {b}', 'question': 'q', 'why': 'LIVE-WHY-SENTINEL'})
+    json.dump(tb, open(T, 'w'))
+    pre = f'{t}/pre'; os.makedirs(pre)
+    json.dump({'topic_key': 'tp', 'bills': {b: {'rung': 4, 'deciding_words': RD_TEXT[b][:12], 'why': RD_WHY, 'flag': 'Is it rung 4?'}
+                                            for b in ('XX-HB-2-2025', 'XX-HB-6-2025')}}, open(f'{pre}/bill-table-xx.json', 'w'))
+    truth = f'{t}/truth.tsv'
+    open(truth, 'w').write('bill\tchris_answer_value\tchris_words\ttopic\tunit\n'
+                           'XX-HB-2-2025\trung 3\tTRUTH-WORDS-SENTINEL a\ttp\txx\nXX-HB-6-2025\trung 3\tTRUTH-WORDS-SENTINEL b\ttp\txx\n')
+    return P, S, S5, T, R, RD, pre, truth
+
+
+def replay(t, P, S, pre, truth, *args, ok=False, env=None):
+    return run('checker.py', 'replay', args[0], '--profile', P, '--truth', truth, '--pre', pre, '--root', f'{t}/replay', '--store', S,
+               '--rulings', f'{t}/rulings', *args[1:], ok=ok, env=env)
+
+
+@check
+def replay_prepare_writes_exam_once(t):
+    """Spec 5.1: prepare writes the leave-one-out prompts, strata and the answer-blind G2 pre-measure; exam writes the
+    pre-registered bar once and never again."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    p = replay(t, P, S, pre, truth, 'prepare', '--pilot', '1'); assert p.returncode == 0, (p.stdout, p.stderr)
+    X = f'{t}/replay'
+    assert os.path.exists(f'{X}/run/XX-HB-2-2025/reader-2.md') and json.load(open(f'{X}/rows/XX-HB-2-2025.json'))['rung'] == 4
+    assert len(open(f'{X}/strata.tsv').read().splitlines()) == 3 and len(open(f'{X}/g2-premeasure.tsv').read().splitlines()) == 3
+    assert not os.path.exists(f'{X}/exam.json') and 'token estimate' in p.stdout, p.stdout
+    e = replay(t, P, S, pre, truth, 'exam'); assert e.returncode == 0, e.stderr
+    ex = json.load(open(f'{X}/exam.json'))
+    assert ex['bar'] == {'precision': 95, 'held_max': 25, 'min_applied': 30, 'clean_min_applied': 30} and ex['examined'] == 2 and len(ex['pilot']) == 1, ex
+    before = open(f'{X}/exam.json').read()
+    assert replay(t, P, S, pre, truth, 'exam').returncode == 2 and open(f'{X}/exam.json').read() == before, 'exam.json is written once'
+
+
+@check
+def replay_prompts_hide_the_answer(t):
+    """Chris's answer is nowhere in a replay prompt: not his words, not the live row's answer or why, not his state notes."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    replay(t, P, S, pre, truth, 'prepare')
+    for n in (1, 2):
+        txt = open(f'{t}/replay/run/XX-HB-2-2025/reader-{n}.md').read()
+        for bad in ('CHRIS-ANSWER-SENTINEL', 'TRUTH-WORDS-SENTINEL', 'LIVE-WHY-SENTINEL', RD_WHY, 'voted twice'): assert bad not in txt, (n, bad)
+        assert '[g.fees]' in txt
+
+
+def score_setup(t, lines):
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    replay(t, P, S, pre, truth, 'prepare'); replay(t, P, S, pre, truth, 'exam')
+    with open(f'{t}/replay/run/decisions.jsonl', 'w') as fh:
+        for d in lines: fh.write(json.dumps({'g0': {'kind': 'agree'}, 'g1': {'result': 'pass'}, 'tokens': {'readers': 100, 'third': 10}, **d}) + '\n')
+    return P, S, pre, truth
+
+
+@check
+def replay_score_control(t):
+    """Positive control: both bills applied and right, then one tampered against the truth: precision drops by exactly one."""
+    rows = [{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None},
+            {'bill': 'XX-HB-6-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None}]
+    P, S, pre, truth = score_setup(t, rows)
+    p = replay(t, P, S, pre, truth, 'score')
+    assert 'applied 2, right 2' in p.stdout, p.stdout
+    rows[1]['answer'] = 'rung 4'
+    with open(f'{t}/replay/run/decisions.jsonl', 'w') as fh:
+        for d in rows: fh.write(json.dumps({'g0': {'kind': 'agree'}, 'g1': {'result': 'pass'}, 'tokens': {}, **d}) + '\n')
+    assert '"answer": "rung 4"' in open(f'{t}/replay/run/decisions.jsonl').read(), 'the tamper is present'
+    q = replay(t, P, S, pre, truth, 'score')
+    assert 'applied 2, right 1' in q.stdout and 'wrong XX-HB-6-2025' in q.stdout and q.returncode == 1, q.stdout
+    sc = json.load(open(f'{t}/replay/score.json'))
+    assert sc['all']['applied'] == 2 and sc['all']['right'] == 1 and sc['verdict'] == 'NOT PASSED', sc
+
+
+@check
+def replay_missing_reader_counts_held(t):
+    """A truth bill with no decision line is held, never dropped; with a bill missing it is a running score, not a verdict."""
+    P, S, pre, truth = score_setup(t, [{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None}])
+    p = replay(t, P, S, pre, truth, 'score')
+    assert 'examined 2' in p.stdout and 'held 1' in p.stdout and 'not a verdict' in p.stdout.lower() and p.returncode == 1, p.stdout
+
+
+@check
+def wilson_known_values(t):
+    sys.path.insert(0, TOOLS); import importlib; ck = importlib.import_module('checker'); importlib.reload(ck); sys.path.remove(TOOLS)
+    lo, hi = ck.wilson(19, 20)
+    assert abs(lo - 0.764) < 0.002 and abs(hi - 0.991) < 0.002, (lo, hi)
+    assert ck.wilson(0, 0) == (0.0, 0.0)
+
+
 @check
 def bill_table_settle_by_readers_records_quotes_and_history(t):
     """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
