@@ -38,7 +38,7 @@ no text version saved.
 | 10 | 3 link | a member has no vote line | Add the line by id; never by name only. Resume `--from 3`. |
 | 10 | 5 texts | no `fetch_texts_xx.py` | Write the state's text fetch (which version to read is a fact of the legislature). |
 | 10 | 6 fill | no fill brief, or a quote the text lacks | Write `FILL-BRIEF-xx.md`; fix the quote. A passing control is a blind check: tell the runner. |
-| 4 | 8 table | flags to settle | `bill_table.py settle <id>… --answer "<ruling>"` for what the rulings settle; then the two readers (`bill_readers.py`, card A's A5) when the profile says `bill_readers_calibrated`, else the stop 1 sheet. Both-sides people are one-person cases. |
+| 4 | 8 table | flags to settle | `bill_table.py settle <id>… --answer "<ruling>"` for what the rulings settle; then the cited law (`cited_law.py` needs, locate, wave, prove) and the two readers (`bill_readers.py`, card A's A5) when the profile says `bill_readers_calibrated`, else the stop 1 sheet. Both-sides people are one-person cases. |
 
 Mechanical, never a step of yours: roster, scan, store copy, merge, table join, check and its control, questions.
 

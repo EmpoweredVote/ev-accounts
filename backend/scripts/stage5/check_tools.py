@@ -3928,7 +3928,9 @@ def session_card_takes_every_topic_value_from_the_profile(t):
     assert 'Trim rule: keep' in a and 'Trim rule: keep' in b, 'settled rulings are on both cards'
     assert f'"saved_root": "{t}"' in b and '"topic": "made-up-topic"' in b, 'the recipe on the card is filled from the profile'
     assert 'search_list.py plan --' not in b and 'record-script.ts' not in b and 'Search everyone' in b, 'no skip rule: no plan command'
-    assert len(a) < 14000 and len(b) < 16000, f'a card is a short page: A {len(a)}, B {len(b)}'
+    # A's cap rose from 14,000 to B's 16,000 with the cited-law steps of A5 (2026-12-15, Chris asked for them on the card):
+    # five commands with whole paths, about 2,400 characters
+    assert len(a) < 16000 and len(b) < 16000, f'a card is a short page: A {len(a)}, B {len(b)}'
     P = profile(t, sides='1,2/3', record_script=True, control_groups=['1:7', '3,2:4'])
     card('B', '--profile', P); b = open(f'{t}/card-B.md').read()
     assert '--control-group 1:7 --control-group 3,2:4' in b and '--sides 1,2/3 --skip-rungs 1,3,2' in b and '{{' not in b, b[:300]
