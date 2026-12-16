@@ -1679,6 +1679,7 @@ def third_model_good_reply(t):
     assert (r['answer'], r['rulings'], r['error'], r['usage']) == ('rung 3', ['a'], None, {'prompt_tokens': 1000, 'completion_tokens': 50}), r
     b = st.bodies[0]
     assert b['model'] == 'stub/model' and b['temperature'] == 0 and b['seed'] == 7 and b['messages'][0]['content'] == 'PROMPT', b
+    assert b['max_tokens'] == 16000, 'an uncapped reply makes OpenRouter reserve its whole cost: HTTP 402 on a $5 key (2026-12-16)'
     assert b['response_format']['type'] == 'json_schema' and st.auth == 'Bearer sk-SECRET', b
 
 

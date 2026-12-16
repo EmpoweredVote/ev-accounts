@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the s
 
 BASE = 'https://openrouter.ai/api/v1'
 MODEL, FALLBACK = 'google/gemini-4-argon', 'openai/gpt-6.3-astra'
+MAX_TOKENS = 16000   # an uncapped reply makes OpenRouter reserve its whole cost: HTTP 402 on a $5 key (2026-12-16)
 ENV_FILE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '.env'))
 OUTPUT = ('## Your output\n\nReply with only the JSON object below, filled in, and nothing else: no file to write, no text '
           'before or after it.\n\n```json\n{"bill": "<the bill id>", "answer": "<one of the values above>", "quote": "<one '
@@ -58,7 +59,7 @@ def _json_in(text):
 def ask(prompt, model, seed, api_key, base=None, bill=None, rungs=5, wait=5, timeout=600):
     import bill_readers as br
     base = (base or os.environ.get('OPENROUTER_BASE_URL') or BASE).rstrip('/')
-    body = json.dumps({'model': model, 'temperature': 0, 'seed': seed, 'messages': [{'role': 'user', 'content': prompt}],
+    body = json.dumps({'model': model, 'temperature': 0, 'seed': seed, 'max_tokens': MAX_TOKENS, 'messages': [{'role': 'user', 'content': prompt}],
                        'response_format': {'type': 'json_schema', 'json_schema': SCHEMA}}).encode()
     out = {'answer': None, 'quote': '', 'rulings': [], 'reasoning': '', 'model': model, 'usage': {}, 'error': None}
     for attempt in (1, 2):
