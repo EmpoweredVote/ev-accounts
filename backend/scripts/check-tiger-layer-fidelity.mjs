@@ -171,10 +171,10 @@ async function ourRows(mtfcc, withGeometry) {
   for (;;) {
     const { rows } = await pool.query(
       `SELECT geo_id${withGeometry ? `,
-              public.ST_Area(geometry::public.geography) AS area,
-              public.ST_X(public.ST_Centroid(geometry)) AS lon,
-              public.ST_Y(public.ST_Centroid(geometry)) AS lat,
-              public.ST_XMax(geometry) - public.ST_XMin(geometry) AS lon_span` : ''}
+              ST_Area(geometry::geography) AS area,
+              ST_X(ST_Centroid(geometry)) AS lon,
+              ST_Y(ST_Centroid(geometry)) AS lat,
+              ST_XMax(geometry) - ST_XMin(geometry) AS lon_span` : ''}
          FROM essentials.geofence_boundaries
         WHERE mtfcc = $1 AND geo_id > $2 ORDER BY geo_id LIMIT 2000`,
       [mtfcc, after]
