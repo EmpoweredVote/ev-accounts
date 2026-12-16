@@ -4846,7 +4846,10 @@ def link_check_leads_a_converter_made_record_to_a_name_override(t):
     tie the two, so it made a name-only record for her in each session. ID-5: such a record is never a line; it is a lead
     whose fix is a name override for convert.py (the record's own key -> the member's Open States id), so the votes come
     back under her Open States person, which the map links by seat. One that fits no one, or a dump label such as
-    "Rep Levy", is not a lead."""
+    "Rep Levy", is not a lead.
+    Another given name that starts with the same two letters ("Alexander Macedo" for Alexandra) is never a line, but it
+    IS a lead since #1898 (2026-12-06): the two-letter rule that finds "Michael Weissman" for Mike cannot tell a namesake
+    from a nickname, so it hands the record to a person, and its kind says to check for a former namesake."""
     def person(name, osid=None, key=None):
         return {'first_name': '' if not osid else name.split()[0], 'last_name': name.split()[-1] if osid else name.split()[0], 'name': name,
                 '_openstates': {'person_id': osid, **({} if osid else {'name_only': True}), **({'override_key': key} if key else {})}}
@@ -4862,7 +4865,9 @@ def link_check_leads_a_converter_made_record_to_a_name_override(t):
     p = _lc(t, '--write')
     assert _lines(t) == [('9000001', 'pe'), ('9000002', 'pb'), ('9000007', 'pm')], (_lines(t), p.stdout)
     L = {r['people_id']: r for r in _leads(t)}
-    assert sorted(L) == ['9000003', '9000004', '9000008'] and p.returncode == 1, (L, p.stdout)
+    assert sorted(L) == ['9000003', '9000004', '9000008', '9000009'] and p.returncode == 1, (L, p.stdout)
+    assert L['9000009']['politician_id'] == 'pm' and 'first two letters' in L['9000009']['kind'] and 'a former namesake?' in L['9000009']['kind'], L['9000009']
+    assert 'namesake' not in L['9000008']['kind'], ('the whole name with a middle initial left out is not a two-letter guess', L['9000008'])
     assert 'name override: "XX:2025:H:Emerson Levy": "ocd-person/aaa"' in L['9000003']['fix'], L['9000003']
     assert 're-run convert.py to print the key' in L['9000004']['fix'] and '"ocd-person/aaa"' in L['9000004']['fix'], L['9000004']
 
@@ -4872,7 +4877,10 @@ def link_check_leads_a_record_label_of_family_name_and_initials(t):
     """Maine 2026-11-20: the House record prints "Bridgeo, W.R." and "Ray, D.M."; the dump says "Bill Bridgeo", so the
     converter kept the record's label as a name-only record. A label of that shape is a lead for the one roster member of
     its chamber whose family name it is and whose first given name starts with its first initial. Two members who fit,
-    an initial that does not, a member of the other chamber, and a record that is not name-only are not leads."""
+    an initial that does not, and a record that is not name-only are not leads.
+    Since #1912 (ID-8 step 3, 2026-12-07), a record whose own chamber has no fit looks in the other chamber (a member who
+    moved, or a namesake), and its kind says so: the Senate "Ray, D.M." is a lead for Representative D. Michael Ray. The
+    House "Ray, D.M." keeps the plain kind."""
     def person(name, role='Rep', name_only=True):
         return {'first_name': '', 'last_name': name.split(',')[0], 'name': name, 'role': role, '_openstates': {'person_id': None, **({'name_only': True} if name_only else {})}}
     _ds(t, [(9000001, person('Bridgeo, W.R.')), (9000002, person('Ray, D.M.')), (9000003, person('Smith, J.')),
@@ -4885,7 +4893,10 @@ def link_check_leads_a_record_label_of_family_name_and_initials(t):
     _ids(t, [('pb', 'openstates', 'ocd-person/not-in-these-datasets', 'seat')])
     p = _lc(t, '--write')
     got = sorted((r['people_id'], r['politician_id']) for r in _leads(t) if r['kind'].startswith('record label'))
-    assert got == [('9000001', 'pb'), ('9000002', 'pr'), ('9000005', 'pt')], (got, p.stdout)
+    assert got == [('9000001', 'pb'), ('9000002', 'pr'), ('9000005', 'pt'), ('9000006', 'pr')], (got, p.stdout)
+    K = {r['people_id']: r['kind'] for r in _leads(t)}
+    assert K['9000006'] == 'record label "Family, I." of one member of the other chamber (a member who moved, or a namesake?)', K
+    assert K['9000002'] == 'record label "Family, I." of one member', K
     assert _lines(t) == [], 'a label is never a line'
 
 
