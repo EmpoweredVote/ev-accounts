@@ -33,10 +33,33 @@
 -- of EPSG definitions. It holds NO member data, no addresses, no accounts. Nobody learns anything
 -- by reading it, and it is a published international standard.
 --
--- 🔴🔴 But `anon` held DELETE **and TRUNCATE**. Every ST_Transform and every geometry
---      reprojection reads this table. One unauthenticated HTTP call could empty it, and that
---      breaks address search and district routing for everyone. The exposure is a denial of
---      service on the core civic feature, reachable by anyone with the project URL.
+-- 🔴🔴 But `anon` held DELETE **and TRUNCATE**, and one unauthenticated HTTP call could empty it.
+--
+-- ⚠ HOW MUCH THAT IS WORTH, HONESTLY — READ ev-cto DECISION 0006 BEFORE QUOTING THIS FILE.
+-- ------------------------------------------------------------------------------------------
+-- An earlier draft of this header said emptying the table "breaks address search and district
+-- routing for everyone". THAT IS NOT TRUE TODAY, and the correction matters more than the claim.
+--
+-- The founder already measured this exposure and ACCEPTED it (ev-cto decision 0006, Option A) on
+-- the ground that NOTHING LOAD-BEARING READS THIS TABLE. That is true by deliberate construction:
+-- the live district lookups pin SRID 4326 with ST_SetSRID + ST_Covers/ST_Contains/ST_Intersects,
+-- and those functions never touch spatial_ref_sys. Two patterns would break that — ST_Transform,
+-- and a ::geography cast — and `backend/scripts/check-postgis-spatial-ref-guard.mjs` forbids both
+-- across backend/src, supabase/migrations and backend/migrations, precisely so the risk stays
+-- dormant. Confirmed on this branch: the guard exits 0.
+--
+-- So the accurate statement of what CC_0617 buys:
+--   NOT "it stops the site breaking". Today an attacker emptying this table would break little.
+--   IT CLOSES A LATENT HOLE, so the dormant risk cannot be woken by an unrelated future change.
+--   Decision 0006's tripwire stops US introducing a read. It does nothing about the write grant
+--   itself, and it is a lint over source text — it cannot see a read added by a dependency, a
+--   PostgREST RPC, or a hand-run query. This trigger closes the write side directly.
+--
+-- 🟢 A CONSEQUENCE WORTH RAISING WITH THE FOUNDER, NOT ACTING ON HERE: decision 0006 forbids
+--    ST_Transform and ::geography because anon could corrupt the table those read. With writes
+--    refused, that premise no longer holds, so 0006 may be worth re-opening. ⛔ DO NOT weaken or
+--    delete the guard on the strength of this file. Re-opening 0006 is the founder's call, it is
+--    an ev-cto decision and not ours, and the guard stays until they make it.
 --
 -- Root cause: `postgis` is installed in `public` (the advisor also reports `extension_in_public`
 -- for `postgis` and `btree_gist`), `supabase_admin` owns the table, and the extension's install
