@@ -2090,6 +2090,7 @@ def spot_score_counts_only_answers_after_the_seal(t):
     """spot score: a sampled bill Chris answers after its seal is scored against the sealed decision; a miss goes to
     misses.tsv; the verdict waits for 20."""
     P, S, S5, T, R, D, p = spot_applied(t)
+    import time; time.sleep(1.1)   # times are to the second, and an answer counts only strictly after its seal
     run('bill_table.py', 'settle', T, 'XX-HB-2-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4',
         '--deciding-words', RD_TEXT['XX-HB-2-2025'][:12], '--store', S, env={'STAGE5_LESSONS_DIR': f'{t}/l'})
     q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', f'{t}/spot', '--tables', T, ok=False)
