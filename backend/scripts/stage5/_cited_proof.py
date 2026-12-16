@@ -394,11 +394,19 @@ def _ky_section_text(path, num):
     k = next((i for i, l in enumerate(lines) if l.strip()), None)
     if k is None or not re.match(rf'{re.escape(num)}\s+\S', lines[k]):
         raise ProofError(f'the page does not start with the ky section heading for {num} (SECTION_HEADING): start_words is not the start of the section')
+    first, indent = k, None
     while not lines[k].rstrip().endswith('.'):
         k += 1
         if k >= len(lines) or not re.match(r'[ \t]+\S', lines[k]):
             raise ProofError(f'the ky section heading for {num} does not end with "." in its indented lines (SECTION_HEADING): start_words is '
                              'not the start of the section')
+        # review follow-up: the live headings run on in at most 3 lines, every run-on line at one indent (5 spaces at
+        # id=49020 and 48603, 4 at id=48600); a subsection's own run-on lines sit at 6. Capped at 4 lines, one indent.
+        here = len(lines[k]) - len(lines[k].lstrip())
+        if indent is None: indent = here
+        if here != indent or k - first + 1 > 4:
+            raise ProofError(f'the ky section heading for {num} runs on in lines of different indents or past 4 lines (SECTION_HEADING): '
+                             'start_words is not the start of the section')
     nxt = next((l for l in lines[k + 1:] if l.strip()), '')
     if not nxt or nxt[0].isspace():
         raise ProofError(f'the text after the ky section heading for {num} does not start at the left margin (SECTION_HEADING): start_words '

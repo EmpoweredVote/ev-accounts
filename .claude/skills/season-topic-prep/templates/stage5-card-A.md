@@ -6,6 +6,7 @@ file, STAGE5.md, the runbook or the tools README from end to end: open only the 
 - `R` = `{{R}}`
 - `S` = `{{S}}`
 - `L` = `{{S}}/legiscan`
+- `C` = `{{S}}/{{xx}}/cited-law`, A5's cited-law run (its commands read `$C`: run `C=` as A5 does in each new shell)
 - Tools run from `{{BACKEND}}` (its `.env` linked to the main checkout's; never print it).
 - Full text when a step says so: `{{SKILL}}/STAGE5.md` (cited as "STAGE5 §n") and
   `{{BACKEND}}/scripts/stage5/README.md` ("README").
@@ -106,20 +107,22 @@ python3 -I scripts/stage5/bill_table.py check {{S}}/bill-table-{{xx}}.json --ids
    law"; spend without asking, no money cap, Chris 2026-12-15), then two blind Opus readers decide the rest:
 
 ```bash
-python3 -I scripts/stage5/cited_law.py needs --table {{S}}/bill-table-{{xx}}.json --flagged --ds {{S}}/legiscan/ds --out {{S}}/{{xx}}/cited-law/needs.tsv
-# then these three until locate writes no jobs (two rounds at most; never the wave twice without locate between):
-python3 -I scripts/stage5/cited_law.py locate --needs {{S}}/{{xx}}/cited-law/needs.tsv --out {{S}}/{{xx}}/cited-law
-python3 -I scripts/stage5/wave.py {{S}}/{{xx}}/cited-law/collect/jobs.tsv --out {{S}}/{{xx}}/cited-law/collect/wave --add-dir {{S}}/{{xx}}/cited-law/located   # only if locate wrote jobs
-python3 -I scripts/stage5/cited_law.py prove --needs {{S}}/{{xx}}/cited-law/needs.tsv --located {{S}}/{{xx}}/cited-law/located --wave {{S}}/{{xx}}/cited-law/collect/wave --research {{R}} --ds {{S}}/legiscan/ds --topic {{TOPIC}}
+C={{S}}/{{xx}}/cited-law
+python3 -I scripts/stage5/cited_law.py needs --table {{S}}/bill-table-{{xx}}.json --flagged --ds {{S}}/legiscan/ds --out $C/needs.tsv
+# Each round, in this order: locate; the wave ONLY if locate wrote jobs; then prove, ALWAYS (also when locate wrote
+# none). Repeat the round until locate writes no jobs, two rounds at most; never the wave twice without locate between.
+python3 -I scripts/stage5/cited_law.py locate --needs $C/needs.tsv --out $C
+python3 -I scripts/stage5/wave.py $C/collect/jobs.tsv --out $C/collect/wave --add-dir $C/located
+python3 -I scripts/stage5/cited_law.py prove --needs $C/needs.tsv --located $C/located --wave $C/collect/wave --research {{R}} --ds {{S}}/legiscan/ds --topic {{TOPIC}}
 ```
 
-   `NO DATE <bill>`: date it from a record in a `dates.tsv` (`bill  date  source`) beside `needs.tsv` and pass
+   `NO DATE <bill>`: date it from a record in `$C/dates.tsv` (`bill  date  source`) and pass
    `--dates` to `needs` and `prompts`, or leave it. `locate` exit 3 (`GUARD`): stop; a finding. `prove` exit 4
-   (`RETRY`, `NOT LOOKED UP`): run the three again. On exit 0, after `npm run source-store -- validate`, commit
+   (`RETRY`, `NOT LOOKED UP`): run another round. On exit 0, after `npm run source-store -- validate`, commit
    `backend/data/source-store/law/…` and `dead-ends.jsonl`. Then (`prompts` refuses a need never looked up):
 
 ```bash
-python3 -I scripts/stage5/bill_readers.py prompts --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --out {{S}}/{{xx}}/readers --state {{xx}} --ds {{S}}/legiscan/ds [--dates <as for needs>]
+python3 -I scripts/stage5/bill_readers.py prompts --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --out {{S}}/{{xx}}/readers --state {{xx}} --ds {{S}}/legiscan/ds [--dates "$C/dates.tsv"]
 python3 -I scripts/stage5/wave.py {{S}}/{{xx}}/readers/jobs.tsv --out {{S}}/waves/{{xx}}-readers --add-dir {{S}}/{{xx}}/readers
 python3 -I scripts/stage5/bill_readers.py settle --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers --research {{R}} --state {{xx}}
 ```

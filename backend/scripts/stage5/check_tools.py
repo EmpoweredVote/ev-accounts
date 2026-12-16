@@ -3445,6 +3445,15 @@ def cited_proof_history_starts_at_the_section(t):
     ky2 = ky_pdf(f'{t}/ky2.pdf', [(0, '237.115 Construction of KRS 237.110'), (0, '(1) Except as provided in KRS 527.020. Nothing more.'),
                                   (0, '(2) A unit of government may prohibit.'), (90, 'Effective: June 27, 2019')])
     cpf_refused(pf.section_start, 'ky', ky2, '237.115', '(2) A unit of government', word='does not end with "."')
+    # a catchline with no final period, run on into an indented text line that ends in "." (a subsection's run-on indent)
+    ky3 = ky_pdf(f'{t}/ky3.pdf', [(0, '237.115 Construction of KRS 237.110 -- Prohibition by local government units'),
+                                  (30, 'of carrying concealed deadly weapons in governmental buildings'),
+                                  (36, 'nothing contained in KRS 237.109 shall be construed to limit.'),
+                                  (0, '(2) A unit of government may prohibit the carrying of deadly weapons.'), (90, 'Effective: June 27, 2019')])
+    lay = subprocess.run(['pdftotext', '-layout', ky3, '-'], capture_output=True, text=True).stdout.splitlines()
+    ind = [len(l) - len(l.lstrip()) for l in lay[1:3]]
+    assert ind[0] != ind[1] and not lay[1].rstrip().endswith('.') and lay[2].rstrip().endswith('.'), ('tamper applied: two run-on indents', lay[:4])
+    cpf_refused(pf.section_start, 'ky', ky3, '237.115', '(2) A unit of government', word='different indents or past 4 lines')
 
 
 @check
