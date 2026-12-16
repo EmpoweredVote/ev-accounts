@@ -1,0 +1,50 @@
+# The decision checker: stop 1 without Chris
+
+Spec: `docs/superpowers/specs/2026-12-16-bill-readers-decision-checker-design.md`. Tool: `backend/scripts/stage5/checker.py`.
+
+Chris, 2026-12-16: "I want to remove me from the stop-1 questions ... make sure our decisions are reliable and valid
+across the topic." The checker decides each flagged bill the rulings do not settle, tests the decision, applies what
+passes, holds the rest, and reverses a decision later evidence contradicts.
+
+## The gates, in order (free before paid)
+
+| Gate | Passes when | A held bill gets |
+|---|---|---|
+| G0 readers | both readers give the same answer, neither `ask-chris` nor `cannot-read`; reader 2 read the prompt re-ordered (the bill first, the rulings reversed), so agreement is also stability on a re-read | `bill-split`, `fault` (both cannot-read) or `question` item |
+| G1 precedent | the answer is among the answers of the example bills of every ruling both readers cite (`_precedent.py`) | `question` item |
+| G2 impact | `rule_impact` raises no warning sign but `gated` (it reads the votes, not the decision) | `question` item |
+| G3 third model | another vendor's model (OpenRouter, `google/gemini-4-argon`) gives the same answer | `question` item |
+
+A held bill keeps its flag: its people stay out of the record and the spoke stays blank, which is correct. Its row
+gets `checker: {held, why, run}`; the list item blocks nothing and is seen at the season approval.
+
+## The switch
+
+`apply` settles only when the topic profile says `"bill_readers_calibrated": true`. That is Chris's switch; no tool
+sets it. Until then the checker is record-only: run `decide`, then `spot seal` before the stop-1 sheet goes out, and
+Chris's answers score the checker for free (stratum `before-switch`). `bill_readers.py settle` is retired, so the
+switch cannot open a path that skips G1 to G3.
+
+## Reversing a decision
+
+`checker.py reverse` (also at the end of every `apply`) re-runs G1 on every checker-settled row; a conflict reopens
+it (`bill_table.py reopen`: flag back, people held, history kept) and the next run decides it with the new evidence.
+When Chris changes the rung of a checker-settled bill, `bill_table.py settle` logs it in `reader-overturns.tsv` and
+files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learning.md) step 1).
+
+## The proof
+
+- **Replay** (`checker.py replay prepare | exam | decide | score`): Chris's past answers, each bill's own answer
+  hidden (its pre-stop-1 row, its state section left out, a ruling line naming only it dropped, its backers uncoded
+  for G2, itself out of the precedent index). `exam` writes the bar once, before any model step: applied precision
+  ≥ 95%, held ≤ 25%, ≥ 30 applied; the clean stratum is printed apart. Run folder:
+  `.planning/research/bill-reader-calibration/checker-replay/`.
+- **Spot-check** (`checker.py spot sheet | score | fixed | seal`): 1 in 10 applied decisions, chosen by
+  `sha256(seed + bill)` before apply, sealed in `shadow/<topic>-checker/`. Chris answers a blind sheet (no answer, no
+  guess, no recommendation). Verdict at 20 answered: pass at 19 or more. **Brake:** 2 misses in the last 20 holds every
+  `apply` until each miss has a lesson and a fix commit (`spot fixed --bill <id> --lesson <file> --commit <sha>`).
+
+## Costs
+
+Say the tokens before every model step (memory `cost-in-tokens`). Readers ≈ 128,000 tokens a bill (two Opus agents,
+exam of 53); the third model ≈ 30,000 at most, paid only for bills that passed G0 to G2. `decide` prints both.

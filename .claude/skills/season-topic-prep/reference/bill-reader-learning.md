@@ -9,6 +9,11 @@ input, rulings that lived in one state's notes, rulings stretched past their wor
 that now decide them. Each was found only by reading every miss, and the first runs had to guess the readers'
 reasons. Lessons 2026-12-13-gun-policy-5-3, 2026-12-16-gun-policy-5-1 and 5-2.
 
+Since 2026-12-16 the readers' decisions go through the decision checker ([decision-checker.md](decision-checker.md)).
+Its misses enter this loop too: a checker-settled bill Chris overturns (logged like a reader overturn), a spot-check
+miss (`shadow/<topic>-checker/misses.tsv`: record the lesson and the fix with `checker.py spot fixed`, or the brake
+stays on), and in the replay every wrong decision and every right one held (`score.json`: which gate caught or cost it).
+
 ## 1. Class every miss by the readers' own reasoning
 
 Read both readers' `reasoning` (the reader file; `calibrate` prints it on each miss). When Chris changes the rung of a

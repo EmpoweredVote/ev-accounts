@@ -103,8 +103,8 @@ python3 -I scripts/stage5/bill_table.py settle {{S}}/bill-table-{{xx}}.json <bil
 python3 -I scripts/stage5/bill_table.py check {{S}}/bill-table-{{xx}}.json --ids {{S}}/batches/{{xx}}-ids.txt
 ```
 
-2. **Then, if the profile says `"bill_readers_calibrated": true`**, the law each flagged bill repeals (README "Cited
-   law"; spend without asking, no money cap, Chris 2026-12-15), then two blind Opus readers decide the rest:
+2. **Then** the law each flagged bill repeals (README "Cited law"; spend without asking, no money cap, Chris
+   2026-12-15), then two blind Opus readers and the decision checker decide the rest (say the token cost first):
 
 ```bash
 C={{S}}/{{xx}}/cited-law
@@ -124,14 +124,16 @@ python3 -I scripts/stage5/cited_law.py prove --needs $C/needs.tsv --located $C/l
 ```bash
 python3 -I scripts/stage5/bill_readers.py prompts --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --out {{S}}/{{xx}}/readers --state {{xx}} --ds {{S}}/legiscan/ds [--dates "$C/dates.tsv"]
 python3 -I scripts/stage5/wave.py {{S}}/{{xx}}/readers/jobs.tsv --out {{S}}/waves/{{xx}}-readers --add-dir {{S}}/{{xx}}/readers
-python3 -I scripts/stage5/bill_readers.py settle --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers --research {{R}} --state {{xx}}
+python3 -I scripts/stage5/checker.py decide --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers
+python3 -I scripts/stage5/checker.py apply --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers
 ```
 
-   Agreement settles the bill. A split (`bill-split`), two "cannot read" (`fault`) and a bill left for the runner
-   (a `question` item you file) stay flagged. Not calibrated: first **shadow-read** the rest (backend README
-   "Shadow reading": `shadow.py prompts`, the wave, `shadow.py seal`; say the token cost first, ~114,000 a bill).
-   🔴 Seal before the sheet goes to Chris, and never open or show the readers' answers. Then write the bills, with
-   the people each affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
+   The checker (reference/decision-checker.md) settles a bill only when the readers agree, precedent and the impact
+   check allow it and a third model agrees; every other bill stays flagged with a list item (`bill-split`, `fault`,
+   `question`), never a stop. `apply` refuses while the profile lacks `"bill_readers_calibrated": true` (Chris's
+   switch): then run `checker.py spot seal --profile {{PROFILE}} --dir {{S}}/{{xx}}/readers` 🔴 before the sheet goes to
+   Chris, never show him the decisions, and write the bills, with the people each affects, in
+   `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
 3. A bill older than the data on disk holds its people (Oregon: 9 at step 7): a `fault` item (`--blocks none
    --bills <id>`), answered by `bill_table.py settle <id> --answer "<his words>" --by "<Chris …>"`.
 
