@@ -1231,3 +1231,58 @@ describe('withPages', () => {
     expect(await withPages({ pdfLayout: async () => { throw new Error('bad pdf'); } }, new Uint8Array(), 'x', [f])).toEqual([f]);
   });
 });
+
+describe('control and duplicate roll calls (Bloomington 2026-10-14 and 2026-10-26)', () => {
+  const controlOn = (rows: Record<string, unknown>[]) => stubDb([
+    [/SELECT DISTINCT to_char\(r\.meeting_date.*local_record_source_documents d/s, () => [{ meeting_date: DATE, doc_id: 'doc-memo', storage_path: 'p.pdf' }]],
+    [/FROM essentials\.legislative_roll_calls r\s+LEFT JOIN/, () => rows],
+  ]);
+  // A roll call the reader cannot read from the saved copy: a tally-only amendment the owner checked by eye.
+  const ownerOnly = (over: Record<string, unknown>) => ({
+    ...storedRow('Ord 2026-28'), external_vote_id: externalVoteId('place:1805860', DATE, 'Res 2026-99', 'Amendment 01'), ...over,
+  });
+
+  it('an owner-checked roll call the reader cannot read does not fail the control', async () => {
+    const db = controlOn([storedRow('Ord 2026-28'), ownerOnly({ owner_checked: true })]);
+    const summary = await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db));
+    expect(summary.cities[0].exceptions.control_failed).toBe(0);
+    expect(verbs(db)).toEqual(['BEGIN', 'COMMIT']);
+  });
+
+  it('control: the same roll call written by the reader still fails when the saved copy lacks it', async () => {
+    const db = controlOn([storedRow('Ord 2026-28'), ownerOnly({ owner_checked: false })]);
+    const summary = await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db));
+    expect(summary.cities[0].exceptions.control_failed).toBe(1);
+    expect(String(sql(db, /INTO essentials\.local_record_exceptions/)[0].params[4])).toContain('res-2026-99-amendment-01: not found in the saved copy');
+  });
+
+  it('the control reads which roll calls are owner-checked from the vote rows', async () => {
+    const db = controlOn([storedRow('Ord 2026-28')]);
+    await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db));
+    const q = sql(db, /FROM essentials\.legislative_roll_calls r\s+LEFT JOIN/)[0];
+    expect(q.text).toMatch(/bool_or\(v\.source = 'owner-check'\)/);
+  });
+
+  // The 2026-10-14 Bloomington minutes print "Ordinance 2026-22 be adopted" twice: once for the ordinance (7-0) and
+  // once, a typo, under Resolution 2026-22 (6-1). One document giving one roll call twice must write neither.
+  const ORD28 = 'Daily moved and Zulich seconded to adopt Ordinance 2026-28. The motion to adopt\nOrdinance 2026-28 as amended received a roll call vote of Ayes: 7, Nays: 0, Abstain: 0.\n';
+  const TYPO = 'Daily moved and Zulich seconded to adopt Ordinance 2026-28. The motion to adopt\nOrdinance 2026-28 as amended received a roll call vote of Ayes: 6, Nays: 1 (Asare), Abstain: 0.\n';
+  const twice = memoText.replace(ORD28, ORD28 + '\n' + TYPO);
+
+  it('a roll call read twice from one document writes neither copy and raises unparsed_roll_call', async () => {
+    expect(twice).not.toBe(memoText);
+    const xid = resolved('Ord 2026-28').xid;
+    expect(parseMinutes(twice, DATE).rollCalls.filter((r) => externalVoteId('place:1805860', DATE, r.itemNumber, r.question) === xid)).toHaveLength(2);
+    const db = stubDb();
+    const summary = await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db, { pdfText: async () => twice }));
+    // The feed's pending row for the item is still made; no copy is confirmed.
+    const confirmedWrites = sql(db, /INTO essentials\.legislative_roll_calls[\s\S]*'confirmed', \$12/);
+    expect(confirmedWrites.length).toBeGreaterThan(0);
+    expect(confirmedWrites.filter((c) => c.params.includes(xid))).toHaveLength(0);
+    const exc = sql(db, /INTO essentials\.local_record_exceptions/).filter((c) => c.params[2] === 'unparsed_roll_call');
+    expect(exc.map((c) => c.params[3])).toContain(`${DATE} Ord 2026-28 Final passage`);
+    expect(String(exc.find((c) => c.params[3] === `${DATE} Ord 2026-28 Final passage`)!.params[4])).toContain('duplicate roll call');
+    // Other roll calls in the document are still written.
+    expect(summary.cities[0].rollCallsConfirmed).toBeGreaterThan(0);
+  });
+});
