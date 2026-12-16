@@ -330,9 +330,10 @@ finds the same bill dates).
   is not a dead end: `prove` prints `RETRY <bill> <key>` (exit 4) and moves the record aside, and the next `locate`
   writes the job again (`run 2 of 2`). A need with no record and no run is `NOT LOOKED UP` (exit 4), never a dead
   end. After the second run `prove` writes the dead end. A record `locate` wrote itself (`<key>@<date>.json`) that
-  fails, is unreadable or is for another key is a dead end at once. Runs are counted from the wave's result files
+  fails, is unreadable or is for another key is a dead end at once, and `prove` moves that file aside to
+  `<key>@<date>.json.bad` so a `locate` after the dead end expires writes it again. Runs are counted from the wave's result files
   (`<run>/collect/wave/collect-<key>.result*.json`; `<run>/tries.json` only reports them, rewritten on each `locate`
-  for every key of the needs file). A key that still needs a
+  for every key of the needs file; an unwritable `--tries-file` only prints a warning, after the `GUARD` lines). A key that still needs a
   job after two runs stops `locate` with `GUARD <key>` and exit 3, and nothing more is spent. A dead end is not looked
   up again for 183 days.
 - `prompts` refuses (exit 2) a flagged bill with a need that has neither a proven version nor a dead end: the lookup

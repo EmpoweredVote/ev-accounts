@@ -148,7 +148,7 @@ SELF = re.compile(rf'\b[Tt]his {UNITS}\b(?:\s*\([\w()]+\))?(?:[^.]|\.(?=\d))*?\b
 # Ohio's boilerplate after an amendment, "That existing sections 9.68 and 2923.12 of the Revised Code are hereby
 # repealed.", repeals the old text the bill's own "amended to read" section replaces: no section is removed, so it is
 # not a need (final review M4). "That section 9.68 of the Revised Code is hereby repealed" (no "existing") still is.
-OH_EXISTING = re.compile(r'\bThat existing sections?\b(?:[^.]|\.(?=\d))*?\bof the (?:Ohio )?Revised Code,?\s+(?:is|are)\s+hereby\s+repealed\.?', re.I)
+OH_EXISTING = re.compile(r'\bThat existing sections?\b(?:(?!\bof the (?:Ohio )?Revised Code)[^.;]|\.(?=\d))*?\bof the (?:Ohio )?Revised Code,?\s+(?:is|are)\s+hereby\s+repealed\.?', re.I)
 # the unit a citation's lead names: "Subsection (3) of section 790.33", "Paragraph (b) of subsection (3) of section ..."
 # (final review M1)
 LEAD = re.compile(r'((?:\b(?:sub)?(?:section|paragraph|subparagraph|division|subdivision)\s+(?:\(\w{1,5}\))+\s+of\s+)+)$', re.I)
@@ -563,7 +563,14 @@ def prove_cmd():
                 print(f'RETRY {bill} {key}: {reason} (collector run {runs} of {GUARD_TRIES})')
                 retry[key] = runs; n['RETRY'] += 1; continue
             got = _cited_proof.append_dead_end(store, scope, key, bill, d, reason, topic)
-            print(f'DEAD END {bill} {key}: {reason}' + (' (already on file)' if got == 'already on file' else '')); n['DEAD END'] += 1; continue
+            print(f'DEAD END {bill} {key}: {reason}' + (' (already on file)' if got == 'already on file' else '')); n['DEAD END'] += 1
+            bp = os.path.join(located, name) if name and '@' in name and (key, d) in recs and recs[(key, d)][2] else None
+            if bp and os.path.exists(bp):
+                # N2 follow-up: a bad dated record left in place would read ON FILE to locate after the dead end expires
+                to = bp + '.bad'
+                while os.path.exists(to): to += '.again'
+                os.replace(bp, to); print(f'MOVED ASIDE {key}: {os.path.basename(to)} (locate writes a fresh record once the dead end expires)')
+            continue
         _cited_proof.upsert_law(store, scope, key, r['citation'].strip(), v, bill)
         print(f"PROVEN {bill} {key} {v['proof']['kind']}: {v['proof']['detail']}"); n['PROVEN'] += 1
     for key, k in sorted(retry.items()):   # so locate writes the key's job again, for its second run
@@ -751,7 +758,6 @@ def locate_cmd():
     open(jobs_f, 'w').write('\n'.join(lines) + '\n')
     # report only: the guard reads the result files, never this. Final review N5: rewritten on each locate for every
     # key of the needs file, from the result files on disk, so a key that got no job this round is not left stale.
-    _cited_proof._write(tries_f, {k: collector_runs(wave_dir, k) for k in sorted({r['citation_key'].strip() for r in rows})})
     if jobs:
         print(f'NEXT python3 -I scripts/stage5/wave.py {jobs_f} --out {wave_dir} --add-dir {located}, then cited_law.py prove, then '
               f'locate again: repeat until locate writes no jobs (two rounds at most).')
@@ -759,6 +765,9 @@ def locate_cmd():
     for k in over:
         print(f'GUARD {k}: {runs[k]} collector runs are on file for it ({wave_dir}) and it still has no located record, proof or dead '
               f'end. A fault, not a search to repeat: no job written for it, nothing spent on it.', file=sys.stderr)
+    # the report-only write comes after the GUARD lines, so an unwritable --tries-file never hides the fault message
+    try: _cited_proof._write(tries_f, {k: collector_runs(wave_dir, k) for k in sorted({r['citation_key'].strip() for r in rows})})
+    except OSError as e: print(f'cited_law locate: WARNING: {tries_f} was not written (report only): {e}', file=sys.stderr)
     if over: sys.exit(3)
 
 

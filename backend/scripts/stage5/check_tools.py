@@ -3542,7 +3542,7 @@ def cited_prove_a_bad_dated_record_is_a_dead_end(t):
     open(f'{t}/located/fl-790.36.json', 'w').write('{not json')
     p, S = cited_prove(t, needs, {'fl-790.33@2019-08-16': {**CPF_EDITION, 'citation_key': 'fl:790.34'}},
                        runs={'fl:790.33': 1, 'fl:790.35': 1, 'fl:790.36': 1}, ok=False)
-    assert json.load(open(f'{t}/located/fl-790.33@2019-08-16.json'))['citation_key'] == 'fl:790.34', 'tamper applied: the dated record is for another key'
+    assert json.load(open(f'{t}/located/fl-790.33@2019-08-16.json.bad'))['citation_key'] == 'fl:790.34', 'tamper applied: the dated record is for another key (now moved aside)'
     assert len(glob.glob(f'{t}/collect/wave/collect-fl-790.3[356].result.json')) == 3, 'tamper applied: one run on file for each key'
     assert 'DEAD END FL-H-1-2020 fl:790.33: the located record fl-790.33@2019-08-16.json is not for fl:790.33' in p.stdout, p.stdout
     assert 'DEAD END FL-H-1-2020 fl:790.35: the located record fl-790.35@2019-08-16.json is unreadable' in p.stdout, p.stdout
@@ -3588,6 +3588,60 @@ def cited_law_needs_prints_ohio_existing_sections(t):
     line = 'OHIO-EXISTING OH-SB-4-2023 That existing section 9.68 of the Revised Code is hereby repealed.'
     assert line in p.stderr.splitlines(), p.stderr
     assert line in p.stdout.splitlines(), p.stdout
+
+
+@check
+def cited_locate_prints_guard_before_an_unwritable_tries_file(t):
+    """An unwritable --tries-file (report only) must not hide the fault message: GUARD <key> is still printed, a warning
+    names the file, and the exit is 3. Tamper: two runs on file for oh:9.68, no record, no dead end, and --tries-file
+    inside a path whose parent is a regular file."""
+    need = [('OH-SB-1-2023', 'oh:9.68', '2023-03-01', 'repeal')]
+    R = f'{t}/run'; os.makedirs(f'{t}/store'); os.makedirs(R)
+    wave_results(f'{R}/collect/wave', 'oh:9.68', 2)
+    open(f'{t}/afile', 'w').write('x')
+    assert len(glob.glob(f'{R}/collect/wave/collect-oh-9.68.result*.json')) == 2 and not os.path.isdir(f'{t}/afile'), 'tamper applied'
+    p, _ = cited_locate(t, need, '--tries-file', f'{t}/afile/tries.json', ok=False)
+    assert p.returncode == 3 and 'GUARD oh:9.68' in p.stderr and 'was not written' in p.stderr and 'Traceback' not in p.stderr, (p.returncode, p.stderr)
+
+
+@check
+def cited_prove_moves_a_bad_dated_record_aside_so_locate_writes_it_again(t):
+    """N2 follow-up: prove's dead end for a bad dated record (<key>@<date>.json) moves the file to <name>.bad, so once
+    the dead end is older than 183 days locate does not say ON FILE and writes the job again. Tamper: an unreadable
+    dated record, then the dead end aged 200 days in the store."""
+    need = [('OH-SB-1-2023', 'oh:9.68', '2023-03-01', 'repeal')]
+    R = f'{t}/run'; os.makedirs(f'{R}/located')
+    bad = f'{R}/located/oh-9.68@2023-03-01.json'
+    open(bad, 'w').write('{not json')
+    cl_needs_file(f'{t}/needs.tsv', need)
+    assert os.path.exists(bad), 'tamper applied: the bad dated record is present'
+    p = run('cited_law.py', 'prove', '--needs', f'{t}/needs.tsv', '--located', f'{R}/located', '--research', f'{t}/research', '--store', f'{t}/store')
+    assert 'DEAD END OH-SB-1-2023 oh:9.68' in p.stdout and len(dead_ends(f'{t}/store')) == 1, p.stdout
+    assert not os.path.exists(bad) and open(bad + '.bad').read() == '{not json', 'moved aside to .bad'
+    p, _ = cited_locate(t, need)
+    assert 'DEAD END ON FILE' in p.stdout and jobs_rows(R) == [], p.stdout
+    f = f'{t}/store/dead-ends.jsonl'; rows = [json.loads(l) for l in open(f)]
+    for r in rows: r['at'] = (datetime.date.today() - datetime.timedelta(days=200)).isoformat()
+    open(f, 'w').write(''.join(json.dumps(r) + '\n' for r in rows))
+    p, _ = cited_locate(t, need)
+    assert 'ON FILE oh:9.68' not in p.stdout and [r['name'] for r in jobs_rows(R)] == ['collect-oh-9.68'], (p.stdout, jobs_rows(R))
+
+
+@check
+def cited_law_needs_ohio_existing_does_not_swallow_a_later_clause(t):
+    """OH_EXISTING must not cross the first "of the Revised Code": "That existing section A of the Revised Code is
+    amended ...; section B of the Revised Code is hereby repealed" falls through to normal parsing, so B is a need or
+    UNPARSED, never silent. Control: the real Ohio form is still tagged OHIO-EXISTING and is not a need."""
+    two = ('Section 1. That existing section 9.68 of the Revised Code is amended to read as follows: the sale of firearms is lawful; '
+           'section 2923.11 of the Revised Code is hereby repealed.')
+    rows, p = cited_needs(f'{t}/a', 'oh', {'OH-SB-5-2023': two}, '--audit')
+    assert json.load(open(f'{t}/a/store/instruments/state-oh/OH-SB-5-2023.json'))['operative_text'] == two, 'tamper applied'
+    out = p.stdout + p.stderr
+    assert 'OHIO-EXISTING OH-SB-5-2023' not in out, out
+    assert [r['citation_key'] for r in rows] == ['oh:2923.11'] or 'UNPARSED OH-SB-5-2023' in out, (rows, out)
+    real = 'Section 2. That existing sections 9.68 and 2923.11 of the Revised Code are hereby repealed.'
+    rows, p = cited_needs(f'{t}/b', 'oh', {'OH-SB-6-2023': real}, '--audit')
+    assert rows == [] and 'OHIO-EXISTING OH-SB-6-2023 That existing sections 9.68 and 2923.11 of the Revised Code are hereby repealed.' in p.stderr.splitlines(), (rows, p.stderr)
 
 
 @check
