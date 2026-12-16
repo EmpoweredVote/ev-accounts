@@ -459,14 +459,16 @@ def replay_prepare(prof, rungs, X, truth, pre):
         json.dump({'topic_key': topic, 'bills': rows}, open(os.path.join(X, 'tables', f'bill-table-{xx}.json'), 'w'), indent=1, ensure_ascii=False)
     if missing: die(f'{len(missing)} truth bill(s) have no pre-stop-1 row, e.g. {missing[0]}')
     extra = [x for k in ('--ds', '--dates', '--saved-root') if opt(k) for x in (k, opt(k))]
-    faults = []
-    for b in sorted(truth):
+    def one(b):   # each bill writes only its own folder; several run at once (one at a time took ~87 s a bill)
         xx = truth[b]['unit'].strip()
         p = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'bill_readers.py'), 'prompts', '--profile', opt('--profile'),
                             '--table', os.path.join(X, 'tables', f'bill-table-{xx}.json'), '--out', os.path.join(X, 'run'),
                             '--store', store, '--leave-out', b, *extra], capture_output=True, text=True)
         if p.returncode != 0 or not os.path.exists(os.path.join(X, 'run', b, 'reader-2.md')):
-            faults.append(f'{b}: {(p.stderr or p.stdout).strip().splitlines()[-1:] or ["no prompt"]}')
+            return f'{b}: {(p.stderr or p.stdout).strip().splitlines()[-1:] or ["no prompt"]}'
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=int(opt('--workers', str(min(8, os.cpu_count() or 1))))) as ex:
+        faults = [f for f in ex.map(one, sorted(truth)) if f]
     if faults: die('prompts refused for ' + str(len(faults)) + ' bill(s):\n  ' + '\n  '.join(faults))
     with open(os.path.join(X, 'strata.tsv'), 'w') as fh:
         fh.write('bill\tstratum\tdropped\tredacted\n')
