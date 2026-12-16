@@ -6,6 +6,7 @@ file, STAGE5.md, the runbook or the tools README from end to end: open only the 
 - `R` = `{{R}}`
 - `S` = `{{S}}`
 - `L` = `{{S}}/legiscan`
+- `C` = `{{S}}/{{xx}}/cited-law`, A5's cited-law run (its commands read `$C`: run `C=` as A5 does in each new shell)
 - Tools run from `{{BACKEND}}` (its `.env` linked to the main checkout's; never print it).
 - Full text when a step says so: `{{SKILL}}/STAGE5.md` (cited as "STAGE5 §n") and
   `{{BACKEND}}/scripts/stage5/README.md` ("README").
@@ -102,10 +103,26 @@ python3 -I scripts/stage5/bill_table.py settle {{S}}/bill-table-{{xx}}.json <bil
 python3 -I scripts/stage5/bill_table.py check {{S}}/bill-table-{{xx}}.json --ids {{S}}/batches/{{xx}}-ids.txt
 ```
 
-2. **Then, if the profile says `"bill_readers_calibrated": true`**, two blind Opus readers decide the rest:
+2. **Then, if the profile says `"bill_readers_calibrated": true`**, the law each flagged bill repeals (README "Cited
+   law"; spend without asking, no money cap, Chris 2026-12-15), then two blind Opus readers decide the rest:
 
 ```bash
-python3 -I scripts/stage5/bill_readers.py prompts --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --out {{S}}/{{xx}}/readers --state {{xx}}
+C={{S}}/{{xx}}/cited-law
+python3 -I scripts/stage5/cited_law.py needs --table {{S}}/bill-table-{{xx}}.json --flagged --ds {{S}}/legiscan/ds --out $C/needs.tsv
+# Each round, in this order: locate; the wave ONLY if locate wrote jobs; then prove, ALWAYS (also when locate wrote
+# none). Repeat the round until locate writes no jobs, two rounds at most; never the wave twice without locate between.
+python3 -I scripts/stage5/cited_law.py locate --needs $C/needs.tsv --out $C
+python3 -I scripts/stage5/wave.py $C/collect/jobs.tsv --out $C/collect/wave --add-dir $C/located
+python3 -I scripts/stage5/cited_law.py prove --needs $C/needs.tsv --located $C/located --wave $C/collect/wave --research {{R}} --ds {{S}}/legiscan/ds --topic {{TOPIC}}
+```
+
+   `NO DATE <bill>`: date it from a record in `$C/dates.tsv` (`bill  date  source`) and pass
+   `--dates` to `needs` and `prompts`, or leave it. `locate` exit 3 (`GUARD`): stop; a finding. `prove` exit 4
+   (`RETRY`, `NOT LOOKED UP`): run another round. On exit 0, after `npm run source-store -- validate`, commit
+   `backend/data/source-store/law/…` and `dead-ends.jsonl`. Then (`prompts` refuses a need never looked up):
+
+```bash
+python3 -I scripts/stage5/bill_readers.py prompts --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --out {{S}}/{{xx}}/readers --state {{xx}} --ds {{S}}/legiscan/ds [--dates "$C/dates.tsv"]
 python3 -I scripts/stage5/wave.py {{S}}/{{xx}}/readers/jobs.tsv --out {{S}}/waves/{{xx}}-readers --add-dir {{S}}/{{xx}}/readers
 python3 -I scripts/stage5/bill_readers.py settle --profile {{PROFILE}} --table {{S}}/bill-table-{{xx}}.json --dir {{S}}/{{xx}}/readers --research {{R}} --state {{xx}}
 ```
@@ -149,7 +166,8 @@ python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --
 4. Bills, with counts: scanned, core, sponsor candidates, triage fill / stub / skip, re-file trim, final core,
    texts filled and missing.
 5. Name fixes: each lead fixed (map row or name override) and each refused, from `idmap-leads-{{xx}}.tsv`.
-6. Bill table: path, `check` result, flagged, settled by earlier rulings, settled by the readers, list items filed,
+6. Bill table: path, `check` result, flagged, settled by earlier rulings, cited law (needs, proven, reused, not
+   found, and any `GUARD`), settled by the readers, list items filed,
    the runner's answers word for word with the date, every `per_vote` entry.
 7. Legislature quirks: "see `{{LEG_PATH}}`", plus only what is new or changed since it was verified, and the result
    of the two probes in A5b.

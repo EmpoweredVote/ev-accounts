@@ -141,6 +141,51 @@ export const JurisdictionSchema = z.object({
 });
 export type Jurisdiction = z.infer<typeof JurisdictionSchema>;
 
+// ---------- law (cited statute wording) ----------
+
+const IsoDay = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+
+/**
+ * One proven wording of a cited law. `as_of` is the earliest bill_date it was proven for; `covers_until`
+ * closes an edition bracket (equal to `as_of` for a no-session proof), or is the date a history page shows the
+ * section as of (absent for act; `covers()` in scripts/stage5/_cited_proof.py reads it). `proof.from` is
+ * edition N's cut-off (edition) or the act's date (act); absent for history. Text is capped per kind: 12,000 characters for a section
+ * (edition/history), 60,000 for a whole act; the +100 leaves room for a truncation note.
+ */
+export const LawVersionSchema = z
+  .object({
+    as_of: IsoDay,
+    covers_until: IsoDay.optional(),
+    proof: z.object({
+      kind: z.enum(['edition', 'history', 'act']),
+      from: IsoDay.optional(),
+      detail: z.string().min(1),
+      url: z.string().url(),
+      quote: z.string().optional(),
+      url2: z.string().url().optional(),
+    }),
+    text: z.string().min(1),
+    url: z.string().url(),
+    provenance: ProvenanceSchema,
+  })
+  .superRefine((v, ctx) => {
+    if (!v.provenance.saved_copy) ctx.addIssue({ code: 'custom', path: ['provenance', 'saved_copy'], message: 'saved_copy is required for a law version' });
+    const max = v.proof.kind === 'act' ? 60_100 : 12_100;
+    if (v.text.length > max) ctx.addIssue({ code: 'custom', path: ['text'], message: `text is ${v.text.length} characters; max ${max} for ${v.proof.kind}` });
+    if (v.proof.kind === 'history' && v.proof.from !== undefined) ctx.addIssue({ code: 'custom', path: ['proof', 'from'], message: 'proof.from must be absent for history' });
+    if (v.proof.kind !== 'history' && v.proof.from === undefined) ctx.addIssue({ code: 'custom', path: ['proof', 'from'], message: `proof.from is required for ${v.proof.kind}` });
+  });
+export type LawVersion = z.infer<typeof LawVersionSchema>;
+
+export const LawSchema = z.object({
+  citation_key: z.string().regex(/^[a-z]{2}:[\w.\-()]+$|^us:[\w.\-()]+$/),
+  scope: ScopeSchema,
+  citation: z.string().min(1),
+  versions: z.array(LawVersionSchema).min(1),
+  cited_by: z.array(InstrumentIdSchema),
+});
+export type Law = z.infer<typeof LawSchema>;
+
 // ---------- dead ends ----------
 
 export const DeadEndSchema = z.object({
@@ -259,6 +304,7 @@ export function storePaths(root: string) {
     person: (politicianId: string) => join(root, 'people', `${politicianId}.json`),
     jurisdiction: (scope: string) => join(root, 'jurisdictions', `${scopeDir(scope)}.json`),
     findings: (politicianId: string) => join(root, 'findings', `${politicianId}.json`),
+    law: (scope: string, citationKey: string) => join(root, 'law', scopeDir(scope), `${citationKey.replace(/:/g, '-')}.json`),
     deadEnds: join(root, 'dead-ends.jsonl'),
   };
 }
@@ -358,6 +404,21 @@ export function mergeJurisdiction(old: Jurisdiction, next: Jurisdiction): Jurisd
   });
 }
 
+/** Versions union by (url, saved_copy sha256), newer fetched_at wins a clash; cited_by is a set. */
+export function mergeLaw(old: Law, next: Law): Law {
+  return LawSchema.parse({
+    citation_key: old.citation_key,
+    scope: old.scope,
+    citation: time(next.versions[0].provenance.fetched_at) >= time(old.versions[0].provenance.fetched_at) ? next.citation : old.citation,
+    versions: unionBy(
+      old.versions, next.versions,
+      (v) => `${v.url}|${v.provenance.saved_copy?.sha256 ?? ''}`,
+      (o, n) => (time(n.provenance.fetched_at) >= time(o.provenance.fetched_at) ? n : o),
+    ),
+    cited_by: [...new Set([...old.cited_by, ...next.cited_by])],
+  });
+}
+
 // ---------- upserts ----------
 
 function upsert<T>(file: string, schema: z.ZodType<T>, value: T, merge: (o: T, n: T) => T): 'created' | 'merged' {
@@ -385,6 +446,10 @@ export function upsertJurisdiction(root: string, j: Jurisdiction): 'created' | '
 
 export function upsertFindings(root: string, pf: PersonFindings): 'created' | 'merged' {
   return upsert(storePaths(root).findings(pf.politician_id), PersonFindingsSchema, pf, mergeFindings);
+}
+
+export function upsertLaw(root: string, l: Law): 'created' | 'merged' {
+  return upsert(storePaths(root).law(l.scope, l.citation_key), LawSchema, l, mergeLaw);
 }
 
 export function appendDeadEnd(root: string, d: DeadEnd): void {
@@ -415,13 +480,14 @@ export function topicListHash(topicKeys: string[]): string {
  * are not appended again. Validate both first: a broken staging file throws before anything is written
  * for it.
  */
-export function mergeStore(fromRoot: string, toRoot: string): { instruments: number; people: number; jurisdictions: number; findings: number; deadEnds: number } {
-  const n = { instruments: 0, people: 0, jurisdictions: 0, findings: 0, deadEnds: 0 };
+export function mergeStore(fromRoot: string, toRoot: string): { instruments: number; people: number; jurisdictions: number; findings: number; laws: number; deadEnds: number } {
+  const n = { instruments: 0, people: 0, jurisdictions: 0, findings: 0, laws: 0, deadEnds: 0 };
   const load = (f: string) => JSON.parse(readFileSync(f, 'utf8'));
   for (const f of walkJson(join(fromRoot, 'instruments'))) { upsertInstrument(toRoot, InstrumentSchema.parse(load(f))); n.instruments++; }
   for (const f of walkJson(join(fromRoot, 'people'))) { upsertPerson(toRoot, PersonSourcesSchema.parse(load(f))); n.people++; }
   for (const f of walkJson(join(fromRoot, 'jurisdictions'))) { upsertJurisdiction(toRoot, JurisdictionSchema.parse(load(f))); n.jurisdictions++; }
   for (const f of walkJson(join(fromRoot, 'findings'))) { upsertFindings(toRoot, PersonFindingsSchema.parse(load(f))); n.findings++; }
+  for (const f of walkJson(join(fromRoot, 'law'))) { upsertLaw(toRoot, LawSchema.parse(load(f))); n.laws++; }
   const from = storePaths(fromRoot).deadEnds;
   if (existsSync(from)) {
     const keyOf = (d: Record<string, unknown>) => {
@@ -475,6 +541,7 @@ export function validateStore(root: string): { file: string; error: string }[] {
   for (const f of walkJson(join(root, 'people'))) checkFile(f, PersonSourcesSchema, problems, root);
   for (const f of walkJson(join(root, 'jurisdictions'))) checkFile(f, JurisdictionSchema, problems, root);
   for (const f of walkJson(join(root, 'findings'))) checkFile(f, PersonFindingsSchema, problems, root);
+  for (const f of walkJson(join(root, 'law'))) checkFile(f, LawSchema, problems, root);
   const dead = storePaths(root).deadEnds;
   if (existsSync(dead)) {
     // A dead end stored twice (same fields, any `at`) is a re-run that appended again, not a new

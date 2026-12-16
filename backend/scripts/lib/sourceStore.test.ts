@@ -6,7 +6,8 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
   DeadEndSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema, appendDeadEnd, storePaths, upsertInstrument, upsertPerson, validateStore,
   mergeStore, topicListHash,
-  FindingSchema, PersonFindingsSchema, findingId, upsertFindings, searchedFor,
+  FindingSchema, PersonFindingsSchema, findingId, upsertFindings, searchedFor, LawSchema,
+  type Law,
   type Instrument, type Vote, type Finding, type PersonFindings,
 } from './sourceStore.js';
 
@@ -212,7 +213,7 @@ describe('mergeStore', () => {
       appendDeadEnd(staging, { ...d, at: '2026-10-21T00:00:00Z' });
       appendDeadEnd(staging, { ...d, query_or_url: 'https://y.example/other' });
       const n = mergeStore(staging, root);
-      expect(n).toEqual({ instruments: 1, people: 0, jurisdictions: 0, findings: 0, deadEnds: 1 });
+      expect(n).toEqual({ instruments: 1, people: 0, jurisdictions: 0, findings: 0, laws: 0, deadEnds: 1 });
       const saved = JSON.parse(readFileSync(storePaths(root).instrument('state:wa', 'WA-ESSB-5044-2021'), 'utf8'));
       expect(saved.votes.map((v: Vote) => v.motion).sort()).toEqual(['concur', 'final passage']);
       expect(validateStore(root)).toEqual([]);
@@ -320,6 +321,82 @@ describe('findings', () => {
       expect(validateStore(root)).toEqual([]);
     } finally {
       rmSync(staging, { recursive: true, force: true });
+    }
+  });
+});
+
+// ---------- law (cited statute wording) ----------
+
+const SHA_A = 'a'.repeat(64);
+const SHA_B = 'b'.repeat(64);
+const lawVersion = (over: Record<string, unknown> = {}, proof: Record<string, unknown> = {}, saved: object | null = { path: 'saved/law/a.html', sha256: SHA_A }) => ({
+  as_of: '2020-06-01', covers_until: '2020-12-31', text: 'Section text.',
+  proof: { kind: 'edition', from: '2019-12-31', detail: 'Editions 2019 and 2021 match.', url: 'https://www.flsenate.gov/Laws/Statutes/2019/790.33', ...proof },
+  url: 'https://www.flsenate.gov/Laws/Statutes/2019/790.33',
+  provenance: { ...prov('2026-12-15T00:00:00Z'), ...(saved ? { saved_copy: saved } : {}) },
+  ...over,
+});
+const law = (over: Partial<Law> | Record<string, unknown> = {}) => ({
+  citation_key: 'fl:790.33', scope: 'state:fl', citation: 's. 790.33, F.S.',
+  versions: [lawVersion()], cited_by: ['FL-H-6009-2020'], ...over,
+});
+const writeLaw = (r: string, l: any) => {
+  const f = storePaths(r).law(l.scope, l.citation_key);
+  mkdirSync(join(f, '..'), { recursive: true });
+  writeFileSync(f, JSON.stringify(l));
+};
+
+describe('law', () => {
+  it('law: a valid file validates', () => {
+    expect(LawSchema.safeParse(law()).success).toBe(true);
+    writeLaw(root, law());
+    expect(storePaths(root).law('state:fl', 'fl:790.33')).toMatch(/law\/state-fl\/fl-790\.33\.json$/);
+    expect(validateStore(root)).toEqual([]);
+  });
+  it('law: a version without saved_copy is refused', () => {
+    const bad = law({ versions: [lawVersion({}, {}, null)] });
+    expect(LawSchema.safeParse(bad).success).toBe(false);
+    writeLaw(root, bad);
+    const problems = validateStore(root);
+    expect(problems).toHaveLength(1);
+    expect(problems[0].file).toMatch(/fl-790\.33\.json$/);
+    expect(problems[0].error).toMatch(/saved_copy/);
+  });
+  it('law: an unknown proof kind is refused', () => {
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({}, { kind: 'summary' })] })).success).toBe(false);
+  });
+  it('law: text cap is 12,100 for edition and history, 60,100 for an act', () => {
+    const big = 'x'.repeat(40_000);
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({ text: big })] })).success).toBe(false);
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({ text: 'x'.repeat(12_100) })] })).success).toBe(true);
+    const { from: _f, ...hist } = lawVersion().proof as any;
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({ text: big, covers_until: undefined }, { kind: 'history', from: undefined })] })).success).toBe(false);
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({ text: big, covers_until: undefined }, { kind: 'act', from: '2020-03-01' })] })).success).toBe(true);
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({ text: 'x'.repeat(60_101) }, { kind: 'act', from: '2020-03-01' })] })).success).toBe(false);
+  });
+  it('law: proof.from is required for edition and act, absent for history', () => {
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({}, { from: undefined })] })).success).toBe(false);
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({}, { kind: 'act', from: undefined })] })).success).toBe(false);
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({}, { kind: 'history', from: '2019-12-31' })] })).success).toBe(false);
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({}, { kind: 'history', from: undefined })] })).success).toBe(true);
+    expect(LawSchema.safeParse(law({ versions: [lawVersion({}, { from: '2019' })] })).success).toBe(false);
+  });
+  it('law: merge unions versions by (url, saved_copy.sha256) and cited_by as a set', () => {
+    const staging = mkdtempSync(join(tmpdir(), 'source-store-staging-'));
+    const staging2 = mkdtempSync(join(tmpdir(), 'source-store-staging-'));
+    try {
+      const v2 = lawVersion({ as_of: '2022-01-01', url: 'https://www.flsenate.gov/Laws/Statutes/2021/790.33' }, {}, { path: 'saved/law/b.html', sha256: SHA_B });
+      writeLaw(staging, law({ cited_by: ['FL-H-6009-2020', 'FL-S-1-2020'] }));
+      writeLaw(staging2, law({ versions: [lawVersion(), v2], cited_by: ['FL-S-1-2020', 'FL-H-7-2021'] }));
+      expect(mergeStore(staging, root).laws).toBe(1);
+      expect(mergeStore(staging2, root).laws).toBe(1);
+      const saved = JSON.parse(readFileSync(storePaths(root).law('state:fl', 'fl:790.33'), 'utf8'));
+      expect(saved.versions).toHaveLength(2);
+      expect(saved.cited_by).toHaveLength(3);
+      expect(validateStore(root)).toEqual([]);
+    } finally {
+      rmSync(staging, { recursive: true, force: true });
+      rmSync(staging2, { recursive: true, force: true });
     }
   });
 });

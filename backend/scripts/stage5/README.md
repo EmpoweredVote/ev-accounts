@@ -24,6 +24,7 @@ Python as `python3 -I scripts/stage5/<tool>.py`. `<batch>` is the batch folder, 
 | any time | `progress.ts --topic <key> --roster <stage5>/roster.tsv [--batches <stage5>/batches] [--ds <stage5>/legiscan/ds] [--out <stage5>/PROGRESS.md]` | **Which states are done and which are left.** Read-only. Counts the draft season's outcomes for the topic against the roster, state by state, and against each run's own id list when `--batches` is given: done, to approve (review rows pending), part, not started, or no roster (fewer than 20 sitting people: the legislature is not on the roster). Also says whether a legislature profile and bill data are on file. Exit 2 = no verdict (no roster row at the level, or no outcome at all for the topic) |
 | 3b | `bill_table.py check\|questions\|settle <table.json> [--ids <file>] [--store <dir>] [--rungs 5] [--out <md>]` | `settle <bill id>…\|--all --answer <text>` closes a flag (moves it to `question`, records `answered`); a flag is an open question, and `check` fails on one that reads as answered and prints how many are still open, because the record script codes nobody with an act on a flagged bill. `check`: every bill has an instrument file, a rung in range, deciding words found in its operative text, and a well-formed `per_vote` (optional: `{"rungs": [3, null], "note": …}` when a ruling reads one vote on the bill differently from the row); with `--ids`, bills people have findings on that the table leaves out (exit 2). `questions`: flagged bills; a person with a Yes on both sides of the middle rung (gated votes left out) is added to `one-person-cases.tsv`, not asked |
 | 3b readers | `bill_readers.py prompts\|settle\|calibrate` | Spec 2026-12-12 §7: two separate Opus readers decide a flagged bill the rulings do not settle. `prompts` writes two blind prompts per still-flagged bill (no person, no other reader, no author's guess and no flag words: one fixed line by category; the bill's own id in a rulings line becomes `[a bill]`; checked before writing) and a `wave.py` jobs.tsv; a flag about a vote on an earlier version (per_vote) is left for the runner. `settle` (only when the profile says `bill_readers_calibrated`): agree → `bill_table.py settle --by readers --quotes <dir>/<bill>` (`--rung` when the rung changes, which keeps the old values in the row's `history` and re-runs `check`); both `cannot-read` → the flag stays (people held), the row records `readers`, and a `fault` item names Chris's settle command; split → a `bill-split` list item, the flag stays; a missing or malformed answer → no verdict. `calibrate --profile|--rungs`: on Chris's past answers, exit 0 only at 30 examined and 95% on both rates |
+| 3b cited law | `cited_law.py needs\|locate\|prove` | Spec 2026-12-15 (cited-law wording): the wording of a section a held bill repeals or deletes, proven to be from before the bill, for the readers' `{{CITED}}` block. See "Cited law" below for the four commands in order, where pages and store files go, and the guard |
 | end of state | `one_person.py add\|group\|recode --stage5 <dir> …` | One-person cases (spec 2026-12-11 §6.4): a disagreement about one person never stops a run; the spoke stays blank and the case is a row of `<stage5>/one-person-cases.tsv` (person ids only). `group` writes `one-person-cases.md`, largest first, and prints the `npm run rulings -- propose` command for each group of 3+ with no proposal (id `one-person.<topic>.<cause>`); it never proposes or answers. A seat cause (`yes-both-sides-of-middle`, `coders-disagree`, `fresh-vs-saved-code`; any unknown cause too, with a warning) holds the person: `record-script.ts plan` and `coder-inputs.ts` code no one held (`<name>-held.tsv`), and `run_recipe.py` (pids.txt) and `write-batch.sh` (skip-ids.txt) write no one held (`one_person.py held`). `summary-checkers-disagree` never holds. `recode` (only when the group's ruling is active) lists the group and releases it in `one-person-released.tsv` |
 | pilot | `search_list.py plan\|control\|adopt\|recode --record-codes <dir> [--roster <tsv> --control-group 5,2:10 --control-group 3:10 [--control-group 4:10:side --sides 1,2,3/4,5]] [--codes <dir>] [--record-briefs <dir> --wave-dir <dir> --apply] --out <dir>` | **Pilot states only** (STAGE5.md "Pilot rule"). `plan`: skip record seats at each `--control-group <rungs>:<n>`, except a seeded control of n per group (ruling 2026-11-13, gun-policy: rungs 5 and 2, and rung 3, 10 each; `--skip-rungs 5,2 --control 20` is the first pilot rule and still works); `recode` (after the search import): second pass only for people with a new on-topic finding their record-only coder was not shown, or no record-only code; search again once when the search found nothing and read none of the person's own pages, or its agent did not finish; everyone else keeps the record-only code (`--apply` copies it). Missouri replay: 45 second pass, 8 search again, 35 kept (0 of 35 differ from the final code); `control`: with groups, exit 4 when ANY control person in a group changed (without groups: more than 1 in 20); `adopt`: runs `control`, copies the record-only codes of skipped people in the groups that held, and lists a failed group's skipped people in `reopened.tsv` to search |
 | code | `record-script.ts plan --config <json> --rulings <md> --roster <tsv> --ids <file> --unit state:xx --bill-table <json> --sides 1,2,3/4,5 --name <prefix> --out <dir> [--check 10] [--skip-rungs 5,2]` · `record-script.ts adopt --out <dir> --name <prefix> --codes <record-codes>` | **Record-only pass by rule, with an Opus lane and a standing check** (round three; see "Record pass by script" below). `plan` writes a script-made code for each plain case into a holding folder, and lists everyone else for Opus with the reason; `adopt` compares a seeded sample of the script's people with their blind Opus codes and releases the script codes only when all agree (exit 4 on any difference: nothing released) |
@@ -285,3 +286,57 @@ states) and session B's (0.67M when nothing goes wrong). What changed, each with
     holds a row whose code file changed since step 3. With `--apply --yes` it writes the draft season only and records the old text in
     `old-context.jsonl` and the run in `write-log.jsonl`. It refuses off-topic and duplicated rows, and it needs the
     `summary_sha256` column (its migration is applied separately).
+
+## Cited law (spec `docs/superpowers/specs/2026-12-15-cited-law-wording-design.md`)
+
+A bill whose whole text is "Section 870.044, Florida Statutes, is repealed" shows the readers a citation and nothing
+else. These steps give the reader prompt the cited section's wording as it stood before the bill, word for word from
+an official page, or say that none is proven. Run them between card A5 (`bill_table.py settle`) and the reader
+prompts, in this order, from `backend/`. `<run>` is a new folder per run (for example
+`.planning/research/cited-law/run-<date>/`).
+
+```
+python3 -I scripts/stage5/cited_law.py needs --table <bill-table-xx.json> --flagged --ds <legiscan ds> [--dates <tsv>] --out <run>/needs.tsv
+# then locate -> wave -> prove, repeated until locate writes no jobs (two rounds at most):
+python3 -I scripts/stage5/cited_law.py locate --needs <run>/needs.tsv --out <run>
+python3 -I scripts/stage5/wave.py <run>/collect/jobs.tsv --out <run>/collect/wave --add-dir <run>/located     # only when locate wrote jobs
+python3 -I scripts/stage5/cited_law.py prove --needs <run>/needs.tsv --located <run>/located --research <research root> --ds <legiscan ds> --topic <key>
+```
+
+then, once `prove` exits 0, `bill_readers.py prompts ... --ds <legiscan ds> [--dates <tsv>]` as usual (the same `--ds` and `--dates`, so it
+finds the same bill dates).
+
+- **needs** prints on stderr one line per bill date (`DATE <bill> <date> <source>`, or `NO DATE <bill>`), and every
+  removal it could not turn into a need: `UNPARSED` (a session law, a chapter, a staff summary), `UNPARSED-LONG`, and
+  `SUNSET` (a repeal date the bill states, "is repealed July 1, 2027", as in Utah's 63I-1-2xx lists; also printed for
+  a section that has a need beside it). Ohio's "That existing sections ... are hereby repealed" (the old text of a
+  section the bill amends) is not a need; it prints `OHIO-EXISTING <bill> <first 120 characters>` (with `--audit`
+  on stdout too), so none is dropped without a word. `NO DATE <bill>`: no structured
+  date; give one in `--dates` (`bill  date  source`, the source naming the record, never prose) or leave it. Several
+  tables: run it once per table and join the files under one header. `--truth <tsv>` picks the calibration bills.
+- **locate** writes `<run>/located/<key>@<bill_date>.json` itself for an act in the store and for the dated-edition
+  states (Florida, Minnesota, US Code), fetching their pages into `<run>/pages`; every other citation gets one Sonnet
+  collector job in `<run>/collect/jobs.tsv` (`<run>/collect/<key>.md`), which writes `<run>/located/<key>.json`. A
+  collector never supplies the wording, only where to read it.
+- **prove** judges each page by the URL that served it (for Florida, Minnesota and the US Code that URL must name an
+  edition year: a redirect to the undated current page is refused), and refuses an edition proof outside Florida, Minnesota and
+  the US Code (a collector's cut-off is never proof) and anchors that do not span the whole section (the site's
+  section pattern, or on Maine's, Kentucky's and Ohio's current page the history marker right after `end_words` and
+  `start_words` right after the section heading, one first-subsection label at most; Utah has neither). It
+  fetches each page itself, saves it under `<research root>/cited-law/raw/<scope-dir>/<key>@<date>.<sha8>.<ext>`
+  (not committed), and writes either a proven version to `backend/data/source-store/law/<scope-dir>/<key>.json` or a
+  dead end to `backend/data/source-store/dead-ends.jsonl`. Commit both. `npm run source-store -- validate` checks them.
+- **Two runs per citation, then the guard.** A collector's `none` record, or one `prove` refuses, after its first run
+  is not a dead end: `prove` prints `RETRY <bill> <key>` (exit 4) and moves the record aside, and the next `locate`
+  writes the job again (`run 2 of 2`). A need with no record and no run is `NOT LOOKED UP` (exit 4), never a dead
+  end. After the second run `prove` writes the dead end. A record `locate` wrote itself (`<key>@<date>.json`) that
+  fails, is unreadable or is for another key is a dead end at once, and `prove` moves that file aside to
+  `<key>@<date>.json.bad` so a `locate` after the dead end expires writes it again. Runs are counted from the wave's result files
+  (`<run>/collect/wave/collect-<key>.result*.json`; `<run>/tries.json` only reports them, rewritten on each `locate`
+  for every key of the needs file; an unwritable `--tries-file` only prints a warning, after the `GUARD` lines). A key that still needs a
+  job after two runs stops `locate` with `GUARD <key>` and exit 3, and nothing more is spent. A dead end is not looked
+  up again for 183 days.
+- `prompts` refuses (exit 2) a flagged bill with a need that has neither a proven version nor a dead end: the lookup
+  was skipped.
+- First live run (gun-policy truth bills, 2026-12-15): `.planning/research/cited-law/RESULTS.md`; limits met are in
+  the spec's "Limits and what we tried".

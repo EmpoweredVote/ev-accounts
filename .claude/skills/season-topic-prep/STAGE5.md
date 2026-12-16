@@ -193,7 +193,7 @@ python3 -I scripts/stage5/bill_table.py questions <stage5>/bill-table-xx.json --
 ```
 
 `questions` lists the flagged bills. They are settled before coding starts: by the rulings, then by the two bill
-readers (card A's A5; spec 2026-12-12 §7), or at stop 1 for a topic whose readers are not calibrated. A runner's
+readers (card A's A5, after `cited_law.py` looks up the law each flagged bill repeals; spec 2026-12-12 §7), or at stop 1 for a topic whose readers are not calibrated. A runner's
 answers go into `coder-notes.md`. A person with a Yes on both sides of the middle rung is not a question: the
 tool adds each to `<stage5>/one-person-cases.tsv` (cause `yes-both-sides-of-middle`) and the spoke stays blank (see
 "One-person cases" below).
