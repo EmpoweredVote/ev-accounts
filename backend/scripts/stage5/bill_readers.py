@@ -644,8 +644,11 @@ def prompts():
         # the bill may be named only in its own section (id, title, text, the file to write): render without those
         rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
         if pat.search(rest): faults.append(f'{b}: the bill is still named outside its own section ("{pat.search(rest).group(0)}")')
+        # the template is ours and names no one: only what was filled in can hold a person (replay 2026-12-16: a
+        # surname-only member "Read" matched the heading "# Read one bill" and refused MS-HB-786-2016)
+        filled = {1: list(vals.values()), 2: [*vals.values(), r2]}
         for n, text in texts.items():
-            left = [p.pattern for p in full if p.search(text)]
+            left = [p.pattern for p in full if any(p.search(v) for v in filled[n])]
             if left: faults.append(f'{b} reader-{n}: a person is still in the prompt ({len(left)} pattern(s))')
             if len(why) >= 8 and why.lower() in text.lower(): faults.append(f'{b} reader-{n}: the table author\'s why is in the prompt')
         if len(texts[1].encode()) > MAX_PROMPT: skipped.append(b); continue

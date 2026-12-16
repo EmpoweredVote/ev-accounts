@@ -1955,6 +1955,21 @@ def replay_prepare_writes_exam_once(t):
 
 
 @check
+def replay_prepare_reuses_finished_prompts_when_asked(t):
+    """Replay 2026-12-16: one refused bill stopped a ~1 h build of 281 after 280 had been written. --reuse-prompts keeps
+    a bill whose reader-2.md and leave-out.json are already there and builds only the rest; without it every bill is
+    built again."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    assert replay(t, P, S, pre, truth, 'prepare').returncode == 0
+    f = f'{t}/replay/run/XX-HB-2-2025/reader-1.md'; g = f'{t}/replay/run/XX-HB-6-2025'
+    open(f, 'a').write('KEPT-SENTINEL'); shutil.rmtree(g)
+    p = replay(t, P, S, pre, truth, 'prepare', '--reuse-prompts'); assert p.returncode == 0, p.stderr
+    assert open(f).read().endswith('KEPT-SENTINEL') and os.path.exists(f'{g}/reader-2.md'), 'kept the finished bill, built the missing one'
+    assert 'reused 1' in p.stdout, p.stdout
+    assert replay(t, P, S, pre, truth, 'prepare').returncode == 0 and 'KEPT-SENTINEL' not in open(f).read(), 'without the flag every bill is built'
+
+
+@check
 def replay_prompts_hide_the_answer(t):
     """Chris's answer is nowhere in a replay prompt: not his words, not the live row's answer or why, not his state notes."""
     P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
@@ -2333,6 +2348,33 @@ def bill_readers_prompts_hold_no_people_and_no_guess(t):
     os.remove(f'{S5}/roster.tsv'); shutil.rmtree(D)
     r = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, ok=False)
     assert r.returncode == 2 and not os.path.exists(D), 'no roster: the scrub is blind, so nothing is written'
+
+
+@check
+def bill_readers_blindness_check_reads_only_what_was_filled_in(t):
+    """Replay 2026-12-16: a Mississippi roll call lists a member by surname only, "Read", and the blindness check
+    refused MS-HB-786-2016 because the template's own heading says "# Read one bill". The template is ours and names
+    no one: the check reads the parts filled in from the bill, the rulings and the record. Control: the same name
+    left in the bill's text is still caught (exit 2, nothing written)."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    inst = f'{S}/instruments/state-xx/XX-HB-1-2025.json'; d = json.load(open(inst))
+    d['votes'][0]['members'].append({'name': 'Read', 'politician_id': 'p-5e5e5e5e', 'vote': 'yea'})
+    d['operative_text'] = d['operative_text'] + ' Rep. Read moved the amendment.'; json.dump(d, open(inst, 'w'))
+    sys.path.insert(0, TOOLS); import importlib; sp = importlib.import_module('stage5_prompts'); sys.path.remove(TOOLS)
+    assert '# Read one bill' in sp.template(sp.worktree(), 'stage5-bill-reader-prompt.md'), 'the tamper: the heading holds the name'
+    D = f'{t}/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    text = open(f'{D}/XX-HB-1-2025/reader-1.md').read()
+    assert '# Read one bill' in text and 'Rep. Read' not in text and 'Rep. [a person] moved' in text, text[:400]
+    # control: a scrub that misses the name is still caught
+    sys.path.insert(0, TOOLS); br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    shutil.rmtree(D)
+    src = open(br.__file__).read(); assert "'TEXT': scrub(inst.get('operative_text') or '')" in src
+    tampered = f'{t}/br'; shutil.copytree(TOOLS, tampered)
+    open(f'{tampered}/bill_readers.py', 'w').write(src.replace("'TEXT': scrub(inst.get('operative_text') or '')", "'TEXT': (inst.get('operative_text') or '')"))
+    r = subprocess.run([sys.executable, '-I', f'{tampered}/bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S,
+                        '--worktree', os.path.join(TOOLS, '..', '..', '..')], capture_output=True, text=True)
+    assert r.returncode == 2 and 'a person is still in the prompt' in r.stderr and not os.path.exists(D), r.stderr[-400:]
 
 
 @check
