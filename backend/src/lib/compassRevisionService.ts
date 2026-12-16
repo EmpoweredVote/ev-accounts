@@ -371,7 +371,20 @@ export interface CurrentTopicContent {
   questionText: string;
   revision: number;
   version: number;
-  ladder: { value: number; text: string }[];
+  ladder: LadderRung[];
+}
+
+/**
+ * One rung as the editor's left column receives it. `description` is null and the two
+ * arrays are empty on a rung that has never been given the detail — which, on this corpus,
+ * is most of them.
+ */
+export interface LadderRung {
+  value: number;
+  text: string;
+  description: string | null;
+  supporting_points: string[];
+  example_perspectives: string[];
 }
 
 /**
@@ -382,7 +395,16 @@ export async function getCurrentTopicContent(topicKey: string): Promise<CurrentT
   const { rows } = await pool.query(
     `SELECT c.topic_key, c.title, c.short_title, c.question_text, c.revision, c.version,
             COALESCE(
-              (SELECT jsonb_agg(jsonb_build_object('value', s.value, 'text', s.text) ORDER BY s.value)
+              -- The detail travels with the rung. Without it the editor's left column could
+              -- not show what the live revision says, so an author had nothing to carry
+              -- forward and no way to notice it was about to be dropped.
+              (SELECT jsonb_agg(jsonb_build_object(
+                        'value', s.value,
+                        'text', s.text,
+                        'description', s.description,
+                        'supporting_points', s.supporting_points,
+                        'example_perspectives', s.example_perspectives
+                      ) ORDER BY s.value)
                  FROM inform.compass_stances_current s
                 WHERE s.topic_id = c.id),
               '[]'::jsonb
@@ -403,7 +425,7 @@ export async function getCurrentTopicContent(topicKey: string): Promise<CurrentT
     questionText: r.question_text,
     revision: Number(r.revision),
     version: Number(r.version),
-    ladder: (r.ladder as { value: number; text: string }[]) ?? [],
+    ladder: (r.ladder as LadderRung[]) ?? [],
   };
 }
 
@@ -413,7 +435,18 @@ export interface ProposeRevisionInput {
   title: string;
   shortTitle: string | null;
   questionText: string;
-  stances: { value: number; text: string }[];
+  // The three detail fields are optional and pass straight through to the RPC, which reads
+  // them by these exact snake_case keys (`v_stance->>'description'`,
+  // `v_stance->'supporting_points'`, `v_stance->'example_perspectives'`). An absent key
+  // becomes NULL for the description and `'{}'` for either array, which is what the columns
+  // already default to — so omitting them keeps the previous behaviour exactly.
+  stances: {
+    value: number;
+    text: string;
+    description?: string | null;
+    supporting_points?: string[];
+    example_perspectives?: string[];
+  }[];
   rationale: string;
   publicNote: string;
   reviewRef: string | null;
