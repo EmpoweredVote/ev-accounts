@@ -7789,6 +7789,42 @@ def rule_impact_warns_on_moved_seats_other_side_backers_and_gated_bills(t):
 
 
 @check
+def rule_impact_row_override_changes_before(t):
+    """Decision checker spec 5.1: the replay gives the bill its pre-stop-1 row (--row) in place of the live one, so
+    "before" is the table author's guess, not Chris's answer."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')]}, {'XX-HB-1-2025': 4}, {'a': 4})
+    open(f'{t}/row.json', 'w').write(json.dumps({'rung': 2, 'why': 'w', 'flag': 'q?'}))
+    p = impact(t, S, {'XX-HB-1-2025': 4})
+    assert 'XX-HB-1-2025: 4 -> 4' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-1-2025': 4}, '--row', f'XX-HB-1-2025={t}/row.json')
+    assert 'XX-HB-1-2025: 2 -> 4' in q.stdout, q.stdout
+
+
+@check
+def rule_impact_uncoded_backers_leave_control(t):
+    """--uncoded <bill>: that bill's backers count as having no code on file (live, a flagged bill's people are held and
+    uncoded), so they leave the control and `other-side` cannot fire for them."""
+    people = {f'q{i}': [('XX-HB-6-2025', 'yea', 'none')] for i in range(3)}
+    S = impact_fixture(t, people, {'XX-HB-6-2025': 2}, {f'q{i}': 2 for i in range(3)})
+    p = impact(t, S, {'XX-HB-6-2025': 4})
+    assert '[other-side]' in p.stdout and 'for 3/3' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-6-2025': 4}, '--uncoded', 'XX-HB-6-2025')
+    assert '[other-side]' not in q.stdout and 'for 0/0' in q.stdout and '3 read by hand' in q.stdout, q.stdout
+
+
+@check
+def rule_impact_function_matches_cli(t):
+    """impact() returns the signs the CLI prints."""
+    people = {f'p{i}': [('XX-HB-5-2025', 'yea', 'none')] for i in range(12)}
+    S = impact_fixture(t, people, {'XX-HB-5-2025': 5}, {f'p{i}': 5 for i in range(12)})
+    sys.path.insert(0, TOOLS); import importlib; ri = importlib.import_module('rule_impact'); importlib.reload(ri); sys.path.remove(TOOLS)
+    rows = ri.load_rows(f'{t}/s5'); F = ri.load_findings(S, 'tp')
+    r = ri.impact(rows, {'XX-HB-5-2025': 4}, ri.parse_sides('1,2,3/4,5'), F, f'{t}/s5', 'tp')
+    assert [x['kind'] for x in r['signs']] == ['seats-move'] and r['people'] == 12 and r['control'] == [12, 12], r
+    assert '[seats-move]' in impact(t, S, {'XX-HB-5-2025': 4}).stdout
+
+
+@check
 def rule_impact_verify_scores_predictions_against_the_codes_after_the_recode(t):
     """The learning measurement: `verify` reads the saved run and the codes on file now. A code that differs from the
     prediction is a MISS (exit 1); once the code matches, exit 0. --log appends one row per run."""
