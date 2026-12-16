@@ -1866,7 +1866,22 @@ export async function createBudget(data: {
   const { rows } = await pool.query<BudgetRow>(
     `INSERT INTO treasury.budgets (municipality_id, fiscal_year, dataset_type, total_budget, data_source, hierarchy)
      VALUES ($1, $2, $3, $4, $5, $6)
-     RETURNING id, municipality_id, fiscal_year, dataset_type, total_budget, data_source, hierarchy, generated_at, created_at, updated_at`,
+     -- ⚠⚠ RETURN EVERY COLUMN mapBudget() READS. This list named no provenance
+     -- axis at all, so a created budget answered with fund_scope, basis,
+     -- reporting_entity, derivation, audit_grade, accounting_basis and
+     -- transcription all undefined, while the row just written carried every
+     -- one of those NOT NULL defaults. undefined is not "unknown": "unknown"
+     -- is a claim the row makes (nobody looked); a missing key says nothing.
+     --
+     -- ⚠ data_source_info stays null here, and that is correct: it is built
+     -- from LEFT JOINs onto source_registry and data_sources, which an
+     -- INSERT cannot see from its own RETURNING clause. The citation appears
+     -- when the budget is read back, rather than being guessed from columns
+     -- nobody joined.
+     RETURNING id, municipality_id, fiscal_year, dataset_type, period_label, total_budget,
+               fund_scope, basis, reporting_entity, derivation, audit_grade, accounting_basis,
+               transcription, data_source, source_url, source_date,
+               hierarchy, generated_at, created_at, updated_at`,
     [data.cityId, data.fiscalYear, data.datasetType, data.totalBudget, data.dataSource ?? null, data.hierarchy ?? null]
   );
   return mapBudget(rows[0]);
