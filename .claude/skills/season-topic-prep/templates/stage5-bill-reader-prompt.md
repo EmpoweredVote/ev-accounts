@@ -25,7 +25,9 @@ the two answers are compared afterwards. Read only what is on this page. Do not 
 ## The rulings that apply
 
 The codebook and the ladder win over every ruling. Apply a ruling only when it covers this bill; name each one you
-apply by the id in square brackets at the start of its line.
+apply by the id in square brackets at the start of its line. **A ruling covers only the kinds of act it names.** Do not
+stretch it to a neighbouring kind of act: when no ruling names the act this bill makes, read the bill on the ladder
+alone. When the bill's parts move both ways, apply any ruling above on bills that move both ways.
 
 {{RULINGS}}
 
@@ -78,8 +80,10 @@ show the text cannot be read, or "" when there are none).
 Write one file, `{{OUT}}`, and nothing else:
 
 ```json
-{"bill": "{{BILL_ID}}", "answer": "<one of the values above>", "quote": "<one sentence copied from the text>", "rulings": ["<ruling id>"]}
+{"bill": "{{BILL_ID}}", "answer": "<one of the values above>", "quote": "<one sentence copied from the text>", "rulings": ["<ruling id>"], "reasoning": "<one or two sentences: the act that decided your answer, and why that rung or none>"}
 ```
 
-`answer` is exactly one of the values above. `rulings` lists the ids of the rulings you applied (`[]` for none). Then
-reply with one line: the answer.
+`answer` is exactly one of the values above. `rulings` lists the ids of the rulings you applied (`[]` for none).
+`reasoning` says, in your own words and briefly, which act decided the answer and why (for example "section 2 adds <the
+act>; ruling <id> names that act: rung <n>", or "no ruling names <the act>, and the ladder places it on no rung"). Then reply with one
+line: the answer.

@@ -1419,9 +1419,9 @@ def readers_fixture(t, flagged=('XX-HB-1-2025', 'XX-HB-2-2025'), flags=None):
     return P, S, S5, T, R
 
 
-def reader_answer(D, bill, n, answer, quote='', rulings=()):
+def reader_answer(D, bill, n, answer, quote='', rulings=(), **extra):
     os.makedirs(f'{D}/{bill}', exist_ok=True)
-    json.dump({'bill': bill, 'answer': answer, 'quote': quote, 'rulings': list(rulings)}, open(f'{D}/{bill}/reader-{n}.json', 'w'))
+    json.dump({'bill': bill, 'answer': answer, 'quote': quote, 'rulings': list(rulings), **extra}, open(f'{D}/{bill}/reader-{n}.json', 'w'))
 
 
 @check
@@ -1717,6 +1717,30 @@ def bill_readers_calibrate_needs_30_and_95(t):
     assert re.search(r'miss[^\n]*XX-HB-6-2025[^\n]*no verdict', p.stdout, re.I), p.stdout
     p = case('missing2', 30, missing=(5, 6)); assert p.returncode == 1, p.stdout
     p = case('bad', 30, bad_truth=True); assert p.returncode == 2, p.stdout + p.stderr
+
+
+@check
+def bill_readers_calibrate_prints_each_readers_reasoning_on_a_miss(t):
+    """Calibration 3 (2026-12-15): the reader files held only answer, quote and rulings, so its 16 misses were classed
+    by inference. A reader now adds a short `reasoning`; `calibrate` prints it beside each reader's answer on a miss.
+    It is optional (files from earlier runs have none), but when given it must be text, or the file is no verdict."""
+    os.makedirs(t); D = f'{t}/r'; rows = ['bill\tchris_answer_value\tchris_words']
+    for i in range(32):
+        b = f'XX-HB-{i + 1}-2025'; rows.append(f'{b}\trung 3\tChris said {i}')
+        if i == 0:
+            reader_answer(D, b, 1, 'no-rung', 'q', reasoning='The fee rise cancels the longer term.')
+            reader_answer(D, b, 2, 'rung 4', 'q', reasoning='A lifetime permit is cheaper to keep.')
+        elif i == 1:
+            reader_answer(D, b, 1, 'rung 3', 'q', reasoning=['not', 'text']); reader_answer(D, b, 2, 'rung 3', 'q')
+        else:
+            for n in (1, 2): reader_answer(D, b, n, 'rung 3', 'q')
+    open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
+    line = next((l for l in p.stdout.splitlines() if l.startswith('miss XX-HB-1-2025')), '')
+    assert 'reader 1 no-rung ("The fee rise cancels the longer term.")' in line, p.stdout
+    assert 'reader 2 rung 4 ("A lifetime permit is cheaper to keep.")' in line, p.stdout
+    assert re.search(r'miss XX-HB-2-2025: NO VERDICT[^\n]*reasoning must be text', p.stdout), p.stdout
+    assert re.search(r'reader.Chris[^\n]*30/30', p.stdout), 'a file with no reasoning still reads (earlier runs)'
 
 
 @check

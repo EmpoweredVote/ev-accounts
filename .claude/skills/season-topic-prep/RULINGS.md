@@ -1270,6 +1270,30 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a state bar that copies a federal one but reaches a few more people through a state definition (OH-HB-354-2025: a first-degree domestic-violence misdemeanour under Ohio law, whose household-member definition may be wider than the federal one) a rung 3 act?
 - **Ruling:** A
 - **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-state-definition-wider-than-federal.
+### gun-policy — calibration 3 Q7
+- **Question:** On gun-policy, is a required owner-identifying chip in every gun a rung act?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-owner-chip-rung3.
+### gun-policy — calibration 3 Q8
+- **Question:** On gun-policy, how is a state resolution that urges Congress to pass a named bill read?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-resolution-urging-congress.
+### gun-policy — calibration 3 Q9
+- **Question:** On gun-policy, when does a gun part beside another part make a bill multi-subject?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-gun-part-beside-other-topic.
+### gun-policy — calibration 3 Q10
+- **Question:** On gun-policy, is a duty to give up guns for people not barred before (a bail condition) a new bar?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-surrender-duty-not-barred.
+### gun-policy — calibration 3 Q11
+- **Question:** On gun-policy, is counting braced pistols as handguns a rung act?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-braced-pistols.
+### gun-policy — calibration 3 Q12
+- **Question:** On gun-policy, is a licence holder in a no-gun place who is only asked to leave a rung act?
+- **Ruling:** Go with your recs
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-asked-to-leave-rung4.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from

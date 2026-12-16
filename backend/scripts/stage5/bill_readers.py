@@ -47,7 +47,8 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            neither a covering version nor a dead end means the lookup was skipped: exit 2, nothing written,
            "cited law not looked up for <bill>: <keys>. Run cited_law.py needs / locate / prove first."
 settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill still flagged:
-             {"bill": str, "answer": "rung 1".."rung <rungs>"|"no-rung"|"cannot-read", "quote": str, "rulings": [id]}
+             {"bill": str, "answer": "rung 1".."rung <rungs>"|"no-rung"|"cannot-read", "quote": str, "rulings": [id],
+              "reasoning": str}   (reasoning optional: files before 2026-12-15 have none; `calibrate` prints it on a miss)
            agree       `bill_table.py settle <bill> --answer "readers agree: <answer>" --by readers --quotes <dir>/<bill>`,
                        with `--rung <n|none> --deciding-words "<a reader's quote>"` when the agreed rung differs from
                        the row's (reader 1's quote, then reader 2's, when check refuses the first).
@@ -120,6 +121,8 @@ def read_answer(path, bill, rungs):
         return None, f'{os.path.basename(path)} answer {d.get("answer")!r} is not rung 1..rung {rungs}, no-rung or cannot-read'
     if not isinstance(d.get('quote', ''), str) or not isinstance(d.get('rulings', []), list):
         return None, f'{os.path.basename(path)}: quote must be text and rulings a list'
+    if not isinstance(d.get('reasoning', ''), str):   # optional: files before 2026-12-15 have none
+        return None, f'{os.path.basename(path)}: reasoning must be text'
     return d, None
 
 
@@ -583,7 +586,8 @@ def calibrate():
             shown = [g['answer'] if g else '-' for g in got]
             misses.append(f'miss {b}: NO VERDICT ({"; ".join(why)}); reader 1 {shown[0]}; reader 2 {shown[1]}; Chris {v} ("{w}")'); continue
         a1, a2 = ans[0]['answer'], ans[1]['answer']
-        if a1 != a2: misses.append(f'miss {b}: readers split; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")'); continue
+        r1, r2 = (f'{x["answer"]}' + (f' ("{x["reasoning"].strip()}")' if (x.get('reasoning') or '').strip() else '') for x in ans)
+        if a1 != a2: misses.append(f'miss {b}: readers split; reader 1 {r1}; reader 2 {r2}; Chris {v} ("{w}")'); continue
         agree += 1
         if a1 == 'cannot-read':   # both cannot-read: settle keeps the bill flagged for Chris (held), so it is not settled
             held.append(f'held {b}: both readers cannot-read; Chris {v} ("{w}")')
@@ -591,7 +595,7 @@ def calibrate():
             continue
         settled += 1
         if a1 == v: right += 1
-        else: misses.append(f'miss {b}: settled against Chris; reader 1 {a1}; reader 2 {a2}; Chris {v} ("{w}")')
+        else: misses.append(f'miss {b}: settled against Chris; reader 1 {r1}; reader 2 {r2}; Chris {v} ("{w}")')
     rate = lambda k, d: f'{k}/{d} = {100 * k / d:.1f}%' if d else f'{k}/0 = n/a'
     ok = (settled >= MIN_EXAMINED and agree * 100 >= BAR * n and right * 100 >= BAR * settled and ducked * 100 <= MAX_DUCKED * n)
     print(f'examined {n} (every bill in the truth file; a bill with a missing or malformed reader file is examined and not agreed)')
