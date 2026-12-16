@@ -326,11 +326,13 @@ interface StoredRollCall {
   no: number | null;
   abstain: number | null;
   confirmedFrom: string | null;
+  /** Written from the owner's check by eye (first-load.ts, source owner-check): the reader could not confirm it. */
+  ownerChecked: boolean;
   votes: { politicianId: string; position: string }[];
 }
 
 const STORED_SQL = `SELECT r.external_vote_id, r.bill_id, r.state, r.outcome, r.yes_count, r.no_count, r.abstain_count,
-       r.confirmed_from,
+       r.confirmed_from, COALESCE(bool_or(v.source = 'owner-check'), false) AS owner_checked,
        COALESCE(json_agg(json_build_object('politicianId', v.politician_id, 'position', v.position))
                 FILTER (WHERE v.id IS NOT NULL), '[]'::json) AS votes
      FROM essentials.legislative_roll_calls r
@@ -344,7 +346,7 @@ async function storedRollCalls(db: Queryable, where: string, params: unknown[]):
       x.external_vote_id as string,
       {
         xid: x.external_vote_id, billId: x.bill_id, state: x.state, outcome: x.outcome, yes: x.yes_count,
-        no: x.no_count, abstain: x.abstain_count, confirmedFrom: x.confirmed_from,
+        no: x.no_count, abstain: x.abstain_count, confirmedFrom: x.confirmed_from, ownerChecked: x.owner_checked === true,
         votes: Array.isArray(x.votes) ? x.votes : JSON.parse(x.votes ?? '[]'),
       },
     ]),
@@ -688,10 +690,10 @@ export async function readFeeds(
   return { items: [...items.values()], docs: [...docs.values()], packets: [...packets.values()], feeds, itemYear };
 }
 
-/** Re-parse one confirmed meeting from its saved copy and compare with the stored votes. */
-async function control(
-  db: Queryable, city: CityConfig, runId: string, deps: RefreshDeps, names: NameFile, terms: TermSpan[], items: FeedItem[],
-): Promise<{ subject: string; detail: unknown } | null> {
+export interface ControlMeeting { meeting_date: string; doc_id: string; storage_path: string }
+
+/** The confirmed meetings the control may pick from, in a fixed order. */
+export async function controlCandidates(db: Queryable, city: CityConfig): Promise<ControlMeeting[]> {
   const cand = await db.query(
     `SELECT DISTINCT to_char(r.meeting_date, 'YYYY-MM-DD') AS meeting_date, d.id AS doc_id, d.storage_path
      FROM essentials.legislative_roll_calls r
@@ -700,8 +702,24 @@ async function control(
      ORDER BY 1, 2`,
     [city.scope],
   );
-  if (!cand.rows.length) return null;
-  const pick = cand.rows[parseInt(sha256Hex(new TextEncoder().encode(runId)).slice(0, 8), 16) % cand.rows.length];
+  return cand.rows as ControlMeeting[];
+}
+
+/** Re-parse one confirmed meeting from its saved copy and compare with the stored votes. */
+async function control(
+  db: Queryable, city: CityConfig, runId: string, deps: RefreshDeps, names: NameFile, terms: TermSpan[], items: FeedItem[],
+): Promise<{ subject: string; detail: unknown } | null> {
+  const cand = await controlCandidates(db, city);
+  if (!cand.length) return null;
+  const pick = cand[parseInt(sha256Hex(new TextEncoder().encode(runId)).slice(0, 8), 16) % cand.length];
+  return controlMeeting(db, city, pick, deps, names, terms, items);
+}
+
+/** The control for one meeting: null when its saved copy still gives every stored roll call, as stored. */
+export async function controlMeeting(
+  db: Queryable, city: CityConfig, pick: ControlMeeting, deps: Pick<RefreshDeps, 'storage' | 'pdfText'>,
+  names: NameFile, terms: TermSpan[], items: FeedItem[],
+): Promise<{ subject: string; detail: unknown } | null> {
   const date: string = pick.meeting_date;
   const subject = `control ${date} ${pick.doc_id}`;
   const stored = await storedRollCalls(db, `r.confirmed_from = $2::uuid AND r.state = 'confirmed'`, [city.scope, pick.doc_id]);
@@ -721,6 +739,9 @@ async function control(
   const ctx = { ...buildContext(names, terms, items, date), knownItems: new Set<string>(bills.rows.map((b: any) => normaliseItemNumber(String(b.number)))) };
   const problems: string[] = [];
   for (const s of stored.values()) {
+    // An owner-checked roll call is stored because the reader could not read it (a tally-only amendment, a vote the
+    // minutes misnumber): re-reading the copy cannot reproduce it, so it is no measure of the reader.
+    if (s.ownerChecked) continue;
     const rc = parse.rollCalls.find((r) => externalVoteId(city.scope, date, r.itemNumber, r.question) === s.xid);
     if (!rc) { problems.push(`${s.xid}: not found in the saved copy`); continue; }
     const res = checkRollCall(rc, parse, ctx);
@@ -904,9 +925,27 @@ async function runCity(
 
     const ctx = buildContext(names, terms, items, d, billItems);
     const stored = await storedRollCalls(db, `r.meeting_date = $2::date`, [city.scope, d]);
+    // One document giving one roll call twice (the 2026-10-14 minutes print "Ordinance 2026-22 be adopted" under
+    // Resolution 2026-22 too) cannot say which copy is right: write neither, as the first load does (flagDuplicates).
+    const xidCount = new Map<string, number>();
+    for (const rc of parse.rollCalls) {
+      const k = externalVoteId(city.scope, d, rc.itemNumber, rc.question);
+      xidCount.set(k, (xidCount.get(k) ?? 0) + 1);
+    }
+    const raisedDup = new Set<string>();
     for (const rc of parse.rollCalls) {
       const xid = externalVoteId(city.scope, d, rc.itemNumber, rc.question);
       const subject = `${d} ${rc.itemNumber} ${rc.question}`;
+      if ((xidCount.get(xid) ?? 0) > 1) {
+        if (!raisedDup.has(xid)) {
+          raisedDup.add(xid);
+          await raise('unparsed_roll_call', subject, {
+            kind: 'duplicate roll call', count: xidCount.get(xid), url: doc.url,
+            sentences: parse.rollCalls.filter((r) => externalVoteId(city.scope, d, r.itemNumber, r.question) === xid).map((r) => r.sentence),
+          });
+        }
+        continue;
+      }
       const prior = stored.get(xid);
       if (prior?.state === 'confirmed' && prior.confirmedFrom === saved.id) continue;
 
