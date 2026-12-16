@@ -69,11 +69,15 @@ Exactly one of:
 - `no-rung`: a Yes supports no rung (the bill shows a direction only, is off the question, or is too mixed to place).
 - `cannot-read`: the text above is not readable enough to decide (no operative words, only a title, words that do not
   show what changes, or a repeal of a section whose words are not shown). A `cannot-read` keeps the bill for Chris.
+- `ask-chris`: the text is readable, but neither the rulings above nor the ladder's own words decide it: no ruling names
+  this kind of act and no rung's words name it either, or the text does not show what a part changes (for example a
+  new fee with no old fee to compare), or the parts' net effect is not plain. Do not guess a rung from what the ladder
+  seems to intend. An `ask-chris` keeps the bill for Chris; say in `reasoning` what he would need to rule.
 
 Then copy the **one sentence** your answer rests on, word for word, from the operative text when it holds that sentence,
 otherwise from the whole bill as it reads once passed: leave out struck [-words-], keep added {+words+} without
-the marks (for `cannot-read`, the words that
-show the text cannot be read, or "" when there are none).
+the marks (for `cannot-read` or `ask-chris`, the words that
+show the text cannot be read or the act no ruling decides, or "" when there are none).
 
 ## Your output
 

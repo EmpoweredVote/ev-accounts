@@ -1826,6 +1826,50 @@ def bill_readers_both_cannot_read_holds_the_bill_and_files_a_fault(t):
 
 
 @check
+def bill_readers_both_ask_chris_holds_the_bill_and_asks_him(t):
+    """Practice run 1 (2026-12-16): 5 of 8 wrong settles began "no ruling names this act" or "the text does not show".
+    A reader may now answer ask-chris: the rulings and the ladder do not clearly decide the bill. When both readers
+    abstain (ask-chris, or one ask-chris and one cannot-read) the bill is held as for cannot-read: the flag stays, the
+    row records the answer, and a question item (blocks none) names the settle command. Nothing is nulled."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
+    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
+    D = f'{t}/readers'
+    reader_answer(D, 'XX-HB-5-2025', 1, 'ask-chris', '', reasoning='No ruling names an ammunition check.')
+    reader_answer(D, 'XX-HB-5-2025', 2, 'cannot-read', '')
+    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
+    p = go(); assert p.returncode == 0, (p.returncode, p.stdout, p.stderr)
+    assert 'held XX-HB-5-2025' in p.stdout and 'ask-chris' in p.stdout, p.stdout
+    r = json.load(open(T))['bills']['XX-HB-5-2025']
+    assert r['flag'].strip() and r['rung'] == 3 and r['why'] == RD_WHY and 'answered' not in r and 'settled_by' not in r, r
+    assert r['readers'] == {'answer': 'ask-chris', 'quotes': os.path.abspath(f'{D}/XX-HB-5-2025')}, r.get('readers')
+    L = wl_lines(R); assert len(L) == 1, L
+    it = L[0]
+    assert (it['kind'], it['blocks'], it['bills']) == ('question', 'none', ['XX-HB-5-2025']), it
+    assert 'No ruling names an ammunition check.' in it['what'] and 'bill_table.py settle' in it['answer_with'], it
+    p = go(); assert p.returncode == 0 and len(wl_lines(R)) == 1, 'run again: no second item'
+
+
+@check
+def bill_readers_calibrate_holds_bills_both_readers_ask_chris_about(t):
+    """calibrate reads ask-chris as it reads cannot-read: both readers abstaining is agreement and the bill is held, not
+    settled; one abstaining and one answering is a split. A truth value of ask-chris is refused (Chris answers)."""
+    os.makedirs(t); D = f'{t}/r'; rows = ['bill\tchris_answer_value\tchris_words']
+    for i in range(33):
+        b = f'XX-HB-{i + 1}-2025'; rows.append(f'{b}\trung 3\tChris said {i}')
+        a = {0: ('ask-chris', 'ask-chris'), 1: ('ask-chris', 'cannot-read'), 2: ('ask-chris', 'rung 3')}.get(i, ('rung 3', 'rung 3'))
+        for n in (1, 2): reader_answer(D, b, n, a[n - 1], 'q')
+    open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
+    assert re.search(r'reader.reader[^\n]*32/33', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
+    assert re.search(r'held: 2\b', p.stdout) and 'held XX-HB-1-2025: both readers ask-chris' in p.stdout, p.stdout
+    assert 'held XX-HB-2-2025: reader 1 ask-chris, reader 2 cannot-read' in p.stdout, p.stdout
+    assert re.search(r'miss XX-HB-3-2025: readers split; reader 1 ask-chris', p.stdout), p.stdout
+    open(f'{t}/bad.tsv', 'w').write('bill\tchris_answer_value\tchris_words\nXX-HB-1-2025\task-chris\tx\n')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/bad.tsv', '--dir', D, '--rungs', '5', ok=False)
+    assert p.returncode == 2 and 'ask-chris' in p.stderr, p.stderr
+
+
+@check
 def bill_readers_calibrate_takes_the_rung_count_from_the_profile(t):
     """The answers allowed are rung 1..rung <the topic's ladder length>, read from --profile (coder-config.json) or
     --rungs; never a built-in 5. Neither given: exit 2."""
