@@ -10,6 +10,7 @@ TOOLS = sys.argv[sys.argv.index('--tools') + 1] if '--tools' in sys.argv else HE
 # Every tool run by a check inherits this: close_state.py and scorecard.py refuse their default scorecard path under it,
 # so a check can never add a row to the real ~/Documents/GitHub/.planning/research/scorecard.tsv (final review I6).
 os.environ['STAGE5_TEST'] = '1'
+os.environ['STAGE5_NO_NODE'] = '1'   # bill_readers.pdf_marks never runs node here: a check writes its own sidecar
 # CHECK_TOOLS_ONLY=<substring>: run only the checks whose name holds it (the scorecard guard always runs).
 ONLY = os.environ.get('CHECK_TOOLS_ONLY', '')
 SCORECARD_DEFAULT = os.path.expanduser('~/Documents/GitHub/.planning/research/scorecard.tsv')   # scorecard.py DEFAULT_OUT
@@ -1695,6 +1696,119 @@ def bill_readers_prompts_show_the_whole_bill_with_change_marks(t):
 
 
 @check
+def bill_readers_prompts_show_repeated_sections_as_their_differences(t):
+    """Exam of 53 (2026-12-16): CA-AB-2629-2024's copy prints one code section eight times (210,000 characters), and the
+    60,000 cut dropped SEC. 2, whose one change (adding s. 1370.02) was the bill's act. A copy over the cut now shows each
+    section that repeats an earlier one as its differences from it, so the change is inside the prompt; a copy under the
+    cut is shown as it is."""
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025')
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    os.makedirs(f'{t}/copies')
+    body = ' '.join(f'({i}) The court shall notify the department of order number {i} within {i % 7 + 2} days.' for i in range(420))
+    sec = lambda head, extra: f'<p>{head} Section 8103 of the Code is amended to read: 8103. {body} Pursuant to Section 1370{extra} or 1370.1.</p>'
+    big = '<html><body><p>DIGEST: this bill adds a new group.</p>' + sec('SECTION 1.', '') + sec('SEC. 1.1.', '') + sec('SEC. 2.', ', 1370.02,') + '</body></html>'
+    assert len(big) > 3 * 25_000, len(big)
+    open(f'{t}/copies/XX-HB-1-2025.amended.htm', 'w').write(big)
+    open(f'{t}/copies/XX-HB-2-2025.amended.htm', 'w').write('<p>SECTION 1. Short. One two three.</p><p>SEC. 2. Short. One two three.</p>')
+    for b in fl:
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': f'copies/{b}.amended.htm'}}; json.dump(d, open(f, 'w'))
+    D = f'{t}/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', t)
+    a = open(f'{D}/XX-HB-1-2025/reader-1.md').read()
+    whole = a.split('### The whole bill', 1)[1].split('### The law this bill', 1)[0]
+    assert '1370.02' in whole, ('the repeated section\'s change is not in the prompt', whole[-1500:])
+    assert 'SEC. 2. [This section repeats SECTION 1. above word for word (as passed), except:]' in whole, whole[-1500:]
+    assert '2 section(s) that repeat an earlier one are shown only as their differences from it.' in whole and 'It is cut at' not in whole, whole[:600]
+    assert whole.count('within 2 days') > 10, 'SECTION 1 is not shown in full'
+    s = open(f'{D}/XX-HB-2-2025/reader-1.md').read()
+    assert 'SEC. 2. Short. One two three.' in s and 'repeat an earlier one' not in s, s[-900:]
+
+
+@check
+def bill_readers_prompts_show_a_pdfs_drawn_change_marks(t):
+    """Exam of 53 (2026-12-16): ND-SB-2034-2019's copy is a PDF whose struck and added words are drawn lines, which
+    pdftotext drops, so the added "or other place of worship" read as old law. A PDF copy is now shown from its
+    `<pdf>.marks.json` (pdf-change-marks.ts) with [-...-] and {+...+}, but only while the sidecar's pdf_sha256 is the
+    PDF's own and it found a mark; a stale sidecar is never shown."""
+    import hashlib
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025')
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    os.makedirs(f'{t}/copies')
+    for b in fl:
+        pdf = f'{t}/copies/{b}.enrolled.pdf'; open(pdf, 'wb').write(f'%PDF-1.4 fake bytes of {b}'.encode())
+        sha = hashlib.sha256(open(pdf, 'rb').read()).hexdigest() if b == 'XX-HB-1-2025' else '0' * 64   # HB 2's sidecar is stale
+        json.dump({'tool': 'pdf-change-marks/1', 'pdf_sha256': sha, 'struck': 4, 'added': 9, 'uncertain': 2, 'widthFallbacks': 0, 'pages': 1,
+                   'text': 'a school, a church {+or other place of worship+}, and a [-public-] building'}, open(pdf + '.marks.json', 'w'))
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': f'copies/{b}.enrolled.pdf'}}; json.dump(d, open(f, 'w'))
+    D = f'{t}/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', t)
+    a = open(f'{D}/XX-HB-1-2025/reader-1.md').read()
+    for want in ('a church {+or other place of worship+}, and a [-public-] building', 'The lines drawn through deleted words and under added words were read',
+                 '2 character(s) were only partly covered'):
+        assert want in a, (want, a[-1200:])
+    assert 'NOT marked' not in a.split('### The whole bill', 1)[1].split('### The law', 1)[0], a[-1200:]
+    z = open(f'{D}/XX-HB-2-2025/reader-1.md').read()
+    assert 'or other place of worship' not in z and 'No whole-bill copy: the saved PDF could not be read' in z, z[-900:]
+
+
+@check
+def shadow_reading_seals_before_chris_and_scores_only_later_answers(t):
+    """Shadow reading (2026-12-16): the readers answer a fresh stop-1 bill first; their files are sealed in a chained
+    ledger before Chris answers; only an answer settled after the seal is scored. Tampers: an exposed bill is not read;
+    a bill Chris answered before the seal is not sealed; an answer dated at or before its seal is NOT COUNTED; a
+    sealed file changed, or a ledger line changed, stops the score (exit 2); the verdict is read once, at the
+    checkpoint, and then stands."""
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-4-2025')
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    tab = json.load(open(T)); tab['bills']['XX-HB-4-2025'].update(settled_by='Chris Andrews', settled_at='2026-01-01T00:00:00Z', answered='rung 3'); json.dump(tab, open(T, 'w'))
+    sheet = f'{t}/old-sheet.md'; open(sheet, 'w').write('Q4. HB 3 (2025): rung 3 (Recommended). Answer: yes.\n')
+    X = f'{t}/shadow'
+    p = run('shadow.py', 'prompts', '--profile', P, '--table', T, '--root', X, '--run', 'r1', '--store', S, '--exposed', sheet)
+    assert f'EXPOSED XX-HB-3-2025: {sheet}' in p.stdout and 'ANSWERED XX-HB-4-2025' in p.stdout, p.stdout
+    assert sorted(os.listdir(f'{X}/runs/r1')) == ['XX-HB-1-2025', 'XX-HB-2-2025', 'jobs.tsv', 'table.json'], os.listdir(f'{X}/runs/r1')
+    ex = json.load(open(f'{X}/exam.json')); assert ex['checkpoint_examined'] == 50 and ex['topic_key'] == 'tp', ex
+    D = f'{X}/runs/r1'
+    for b, a in (('XX-HB-1-2025', 'rung 4'), ('XX-HB-2-2025', 'no-rung')):
+        reader_answer(D, b, 1, a, quote='q'); reader_answer(D, b, 2, a, quote='q')
+    # Chris answers HB 2 before the seal (tamper): it must not be sealed
+    tab = json.load(open(T)); tab['bills']['XX-HB-2-2025'].update(settled_by='Chris Andrews', settled_at='2026-01-02T00:00:00Z', answered='no rung', rung=None, flag=''); json.dump(tab, open(T, 'w'))
+    p = run('shadow.py', 'seal', '--root', X, '--run', 'r1', '--table', T, '--rungs', '5', ok=False)
+    assert p.returncode == 1 and 'SEALED XX-HB-1-2025' in p.stdout and 'NOT SEALED XX-HB-2-2025: Chris has already answered it' in p.stdout, p.stdout
+    assert 'rung 4' not in p.stdout and 'no-rung' not in p.stdout, ('seal must never show an answer', p.stdout)
+    assert not os.access(f'{X}/sealed/XX-HB-1-2025/reader-1.json', os.W_OK), 'a sealed file is read-only'
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    # not answered yet: pending, no verdict
+    p = run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert p.returncode == 1 and 'pending XX-HB-1-2025: not answered yet' in p.stdout and 'no verdict yet: 0 of 50' in p.stdout, p.stdout
+    # answered, but dated at the seal: NOT COUNTED
+    seal_at = [json.loads(l) for l in open(f'{X}/ledger.jsonl')][-1]['at']
+    tab = json.load(open(T)); tab['bills']['XX-HB-1-2025'].update(settled_by='Chris Andrews', settled_at=seal_at, answered='Rung 4 (Recommended)', rung=4, flag=''); json.dump(tab, open(T, 'w'))
+    p = run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert f'NOT COUNTED XX-HB-1-2025: answered {seal_at}, not after its seal' in p.stdout, p.stdout
+    # answered after the seal: a truth row, scored by calibrate; a checkpoint of 1 records the verdict once
+    tab['bills']['XX-HB-1-2025']['settled_at'] = '2099-01-01T00:00:00Z'; json.dump(tab, open(T, 'w'))
+    ex['checkpoint_examined'] = 1; json.dump(ex, open(f'{X}/exam.json', 'w'))
+    p = run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert open(f'{X}/truth.tsv').read() == 'bill\tchris_answer_value\tchris_words\nXX-HB-1-2025\trung 4\tRung 4 (Recommended)\n'
+    assert 'reader-Chris agreement: 1/1 = 100.0%' in p.stdout and '=== VERDICT (recorded' in p.stdout and 'NOT PASSED' in p.stdout, p.stdout
+    assert p.returncode == 1, 'one bill is under the 30-settled bar'
+    n = len(open(f'{X}/ledger.jsonl').read().splitlines())
+    run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert len(open(f'{X}/ledger.jsonl').read().splitlines()) == n, 'the verdict is recorded once'
+    # tamper: a sealed file changed
+    f = f'{X}/sealed/XX-HB-1-2025/reader-2.json'; os.chmod(f, 0o644); reader_answer(f'{X}/sealed', 'XX-HB-1-2025', 2, 'rung 3')
+    p = run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert p.returncode == 2 and 'reader-2.json changed since its seal' in p.stderr, p.stderr
+    reader_answer(f'{X}/sealed', 'XX-HB-1-2025', 2, 'rung 4', quote='q')
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0, 'restored byte for byte'
+    # tamper: a ledger line changed
+    lines = open(f'{X}/ledger.jsonl').read().splitlines(); lines[0] = lines[0].replace('"r1"', '"r9"'); open(f'{X}/ledger.jsonl', 'w').write('\n'.join(lines) + '\n')
+    assert '"r9"' in open(f'{X}/ledger.jsonl').read(), 'tamper applied'
+    p = run('shadow.py', 'verify', '--root', X, ok=False)
+    assert p.returncode == 2 and 'prev does not match' in p.stderr, p.stderr
+
+
+@check
 def bill_readers_html_marked_keeps_nesting_class_marks_and_the_whole_text(t):
     """Final review 2026-12-15: html_marked was a set of regexes. A span inside a struck span ended the mark (Minnesota's
     line-number spans: MN-HF-1270-2023 showed "has expired" as live text); a class the stylesheet strikes through was
@@ -2733,7 +2847,8 @@ def fl_ds(ds, lists, bills, built='2026-01-01'):
         open(f'{ds}/FL-{sid}/FL/{y}-Session/hash.md5', 'w').write(f'{sid:032x}\n')
         for i, dates in enumerate(bs):
             json.dump({'bill': {'bill_number': f'H{i + 1}', 'session': {'session_id': sid, 'year_start': y, 'year_end': y},
-                                'history': [{'date': x, 'action': 'Referred'} for x in dates]}}, open(f'{d}/H{i + 1}.json', 'w'))
+                                'history': [{'date': x.split('|')[0], 'action': (x.split('|') + ['Referred'])[1]} for x in dates]}},
+                      open(f'{d}/H{i + 1}.json', 'w'))   # a date may carry its action: '2019-07-15|Approved by Governor'
     return ds
 
 
@@ -2919,7 +3034,7 @@ def cited_proof_no_session_rule(t):
     """Review Focus 2, a passed repeal: edition N+1 lacks the section (flsenate.gov serves the edition's index with HTTP
     200), so the bracket fails cleanly and the no-session rule decides. Datasets whose bill actions all fall outside
     N's cut-off .. bill_date: PROVEN, detail `no session`, covers only its own bill date. Tamper A: one bill action
-    inside the window: DEAD END naming the session. Tamper B: no dataset for the state: DEAD END. The control (a
+    inside the window: the no-law rule decides (cited_proof_no_law_rule); an approval with no text on file: DEAD END. Tamper B: no dataset for the state: DEAD END. The control (a
     tools copy whose sessions_active always returns []) must watch tamper A fail."""
     os.makedirs(t)
     n, idx = ed_page(t, 2019), fl_index(f'{t}/2020/index.html')
@@ -2934,17 +3049,76 @@ def cited_proof_no_session_rule(t):
     assert 'no session' in v['proof']['detail'] and v['covers_until'] == v['as_of'] == '2019-08-16' and v['proof']['from'] == FL19, v
     assert 'url2' not in v['proof'], ('N+1 did not hold the section, so it is not part of the proof', v['proof'])
     assert dead_ends(S) == [], dead_ends(S)
-    # tamper A: one bill action inside the window
+    # tamper A: one bill action inside the window. Since the no-law rule (2026-12-16) an action that makes no law (a
+    # referral) no longer refuses: the proof is `no law ... none`. One that does (an approval) with no text on file does.
     dsA = fl_ds(f'{t}/dsA', FL_LISTS, {1650: outside + [['2019-07-15']], 1600: [['2018-03-01']]})
     assert '2019-07-15' in open(glob.glob(f'{dsA}/FL-1650/FL/*/bill/H4.json')[0]).read(), 'tamper A applied'
     p, S = cited_prove(f'{t}/a', need, loc, ds=dsA)
-    assert 'DEAD END FL-H-6009-2020 fl:790.33' in p.stdout and '1650' in p.stdout and 'PROVEN' not in p.stdout, p.stdout
+    assert 'PROVEN FL-H-6009-2020 fl:790.33' in p.stdout and 'name neither s. 790.33 nor its chapter: none' in p.stdout, p.stdout
+    dsA2 = fl_ds(f'{t}/dsA2', FL_LISTS, {1650: outside + [['2019-07-15|Approved by Governor']], 1600: [['2018-03-01']]})
+    p, S = cited_prove(f'{t}/a2', need, loc, ds=dsA2)
+    assert 'DEAD END FL-H-6009-2020 fl:790.33' in p.stdout and '1650 H4' in p.stdout and 'PROVEN' not in p.stdout, p.stdout
     assert not os.path.exists(f'{S}/law/state-fl/fl-790.33.json')
     de = dead_ends(S); assert len(de) == 1 and '1650' in de[0]['query_or_url'] and de[0]['result'] == 'nothing', de
     # tamper B: no dataset for the state
     os.makedirs(f'{t}/dsB/_lists'); assert not os.path.exists(f'{t}/dsB/_lists/FL.json'), 'tamper B applied'
     p, S = cited_prove(f'{t}/b', need, loc, ds=f'{t}/dsB')
     assert 'DEAD END FL-H-6009-2020 fl:790.33' in p.stdout and 'dataset' in p.stdout and 'PROVEN' not in p.stdout, p.stdout
+
+
+@check
+def cited_proof_no_law_rule(t):
+    """2026-12-16 (FL-H-6025-2025, exam of 53): a passed repeal dated after a session met cannot use the no-session rule
+    (Florida files bills all year). Edition N alone is proof when every law ENACTED between its cut-off and the bill's
+    date names neither the section nor its chapter: a filing, a vote, a veto or the chapter number of a law approved
+    before the cut-off makes no law. Tamper A: the law's text names the section: DEAD END. Tamper B: no text for it in
+    the located record: DEAD END naming it. Tamper C: a session copy dated before the bill: DEAD END, unless a master
+    list taken after the bill shows none of its bills moved after the copy; one that did: DEAD END."""
+    os.makedirs(t)
+    n, idx = ed_page(t, 2019), fl_index(f'{t}/2020/index.html')
+    law = f'{t}/law.html'; open(law, 'w').write('<html><body><p>An act relating to boats; amending s. 327.02, F.S.</p>' + '<p>Words of the act.</p>' * 200 + '</body></html>')
+    loc = {'fl-790.33@2019-08-16': {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{idx}', 'laws': [{'session_id': '1650', 'bill_number': 'H2', 'url': f'file://{law}'}]}}
+    need = [('FL-H-6009-2020', 'fl:790.33', '2019-08-16')]
+    bills = {1650: [['2019-03-05'], ['2019-07-10|Passed', '2019-07-15|Approved by Governor', '2019-07-16|Chapter No. 2019-200'],
+                    ['2019-07-20|Filed'], ['2019-06-20|Approved by Governor', '2019-07-08|Chapter No. 2019-169']], 1600: [['2018-03-01']]}
+    ds = fl_ds(f'{t}/ds', FL_LISTS, bills)
+    pf = cited_proof_module()
+    assert pf.sessions_active('fl', FL19, '2019-08-16', ds), 'fixture: a session met in the window, so the no-session rule fails'
+    laws, _ = pf.laws_enacted('fl', FL19, '2019-08-16', ds)
+    assert laws == [('1650', 'H2', '2019-07-15')], ('only H2 became law in the window: a filing and a later chapter number are not laws', laws)
+    p, S = cited_prove(f'{t}/ok', need, loc, ds=ds)
+    assert 'PROVEN FL-H-6009-2020 fl:790.33' in p.stdout, p.stdout + p.stderr
+    v = json.load(open(f'{S}/law/state-fl/fl-790.33.json'))['versions'][0]
+    assert v['proof']['detail'].startswith('no law: edition with cut-off 2019-07-03 alone') and '1650 H2 (2019-07-15' in v['proof']['detail'], v['proof']
+    assert v['covers_until'] == v['as_of'] == '2019-08-16', v
+    # tamper A: the law names the section
+    cite = f'{t}/cite.html'; open(cite, 'w').write(open(law).read().replace('amending s. 327.02', 'amending s. 790.33'))
+    assert 's. 790.33' in open(cite).read(), 'tamper A applied'
+    locA = {k: {**r, 'laws': [{'session_id': '1650', 'bill_number': 'H2', 'url': f'file://{cite}'}]} for k, r in loc.items()}
+    p, S = cited_prove(f'{t}/a', need, locA, ds=ds)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and "names '790.33'" in p.stdout and 'PROVEN' not in p.stdout, p.stdout
+    chap = f'{t}/chap.html'; open(chap, 'w').write(open(law).read().replace('amending s. 327.02', 'repealing chapter 790'))
+    p, S = cited_prove(f'{t}/a2', need, {k: {**r, 'laws': [{'session_id': '1650', 'bill_number': 'H2', 'url': f'file://{chap}'}]} for k, r in loc.items()}, ds=ds)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and 'chapter 790' in p.stdout, p.stdout
+    # tamper B: no text for the law
+    locB = {k: {kk: vv for kk, vv in r.items() if kk != 'laws'} for k, r in loc.items()}
+    assert 'laws' not in locB['fl-790.33@2019-08-16'], 'tamper B applied'
+    p, S = cited_prove(f'{t}/b', need, locB, ds=ds)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and 'no text in the located record: 1650 H2 (2019-07-15)' in p.stdout, p.stdout
+    # tamper C: copies dated before the bill
+    dsC = fl_ds(f'{t}/dsC', FL_LISTS, bills, built='2019-08-01')
+    p, S = cited_prove(f'{t}/c', need, loc, ds=dsC)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and 'dated 2019-08-01' in p.stdout, p.stdout
+    os.makedirs(f'{dsC}/_masterlists')
+    for sid in (1650, 1700):
+        ml = {'session': {'session_id': sid}, '0': {'number': 'H1', 'last_action_date': '2019-07-20'}}
+        json.dump({'fetched_at': '2026-12-16T12:00:00+00:00', 'data': {'masterlist': ml}}, open(f'{dsC}/_masterlists/FL-{sid}.json', 'w'))
+    p, S = cited_prove(f'{t}/c2', need, loc, ds=dsC)
+    assert 'PROVEN FL-H-6009-2020' in p.stdout, ('a master list taken after the bill, with no later action, covers the copy', p.stdout)
+    json.dump({'fetched_at': '2026-12-16T12:00:00+00:00', 'data': {'masterlist': {'session': {'session_id': 1650}, '0': {'number': 'H9', 'last_action_date': '2019-08-10'}}}},
+              open(f'{dsC}/_masterlists/FL-1650.json', 'w'))
+    p, S = cited_prove(f'{t}/c3', need, loc, ds=dsC)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and 'with an action after 2019-08-01, e.g. H9' in p.stdout, p.stdout
 
 
 @check

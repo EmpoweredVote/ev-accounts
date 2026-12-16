@@ -29,7 +29,9 @@ export interface PdfTextItem { str: string; x: number; y: number; width: number;
 export interface PdfRect { x0: number; x1: number; y0: number; y1: number }   // page coordinates, y up
 /** Glyph advance widths (1/1000 em) per font loadedName (= PdfTextItem.fontName), keyed by unicode. */
 export type FontWidths = Record<string, Record<string, number>>;
-export interface PageGeometry { items: PdfTextItem[]; rects: PdfRect[]; fontWidths?: FontWidths }
+/** `lines`: thin horizontal STROKED paths (height = the line width), which the Indiana fence reader ignores and the
+ * change-mark reader (changeMarkedTextFromGeometry) reads: North Dakota draws its strikes and underlines this way. */
+export interface PageGeometry { items: PdfTextItem[]; rects: PdfRect[]; fontWidths?: FontWidths; lines?: PdfRect[] }
 export interface MarkedTextStats { text: string; fences: number; ambiguous: number; widthFallbacks: number }
 
 /** Strike rectangles are thinner than this (pt). */
@@ -287,6 +289,7 @@ export async function pdfGeometry(data: Uint8Array): Promise<PageGeometry[]> {
   const FILL_OPS = new Set<number>([
     OPS.fill, OPS.eoFill, OPS.fillStroke, OPS.eoFillStroke, OPS.closeFillStroke, OPS.closeEOFillStroke,
   ]);
+  const STROKE_OPS = new Set<number>([OPS.stroke, OPS.closeStroke]);
   // pdfjs may transfer (detach) the buffer it is given; hand it a copy.
   // Keep the loading task: pdf.js 6 removed PDFDocumentProxy.destroy(), and the task's destroy()
   // (present in pdf.js 5 and 6) is what tears the document and its worker down.
@@ -313,9 +316,12 @@ export async function pdfGeometry(data: Uint8Array): Promise<PageGeometry[]> {
       const ol = await page.getOperatorList();
       const rects: PdfRect[] = [];
       const fontWidths: FontWidths = {};
+      const lines: PdfRect[] = [];
       let font = '';
       let ctm: Matrix = [...IDENTITY];
       const stack: Matrix[] = [];
+      let lineWidth = 1;
+      const widthStack: number[] = [];
       for (let i = 0; i < ol.fnArray.length; i++) {
         const fn = ol.fnArray[i];
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -334,8 +340,12 @@ export async function pdfGeometry(data: Uint8Array): Promise<PageGeometry[]> {
           }
         } else if (fn === OPS.save) {
           stack.push(ctm);
+          widthStack.push(lineWidth);
         } else if (fn === OPS.restore) {
           ctm = stack.pop() ?? [...IDENTITY];
+          lineWidth = widthStack.pop() ?? 1;
+        } else if (fn === OPS.setLineWidth) {
+          lineWidth = Number(args?.[0] ?? 1);
         } else if (fn === OPS.transform) {
           ctm = multiply(ctm, args as Matrix);
         } else if (fn === OPS.paintFormXObjectBegin) {
@@ -359,12 +369,22 @@ export async function pdfGeometry(data: Uint8Array): Promise<PageGeometry[]> {
             if (mm && mm.length === 4 && Array.from(mm as ArrayLike<number>).every(Number.isFinite)) box = Array.from(mm);
             else if (args[1]) box = boxFromCoords(args[1]);
           }
+          if (box && STROKE_OPS.has(paintOp)) {
+            // a stroked straight line: its box has no height, so it is as thick as the line width (in page units)
+            const r = applyToBox(ctm, box);
+            const w = Math.abs(lineWidth) * Math.hypot(ctm[2], ctm[3]);
+            if (r.y1 - r.y0 < 0.01 && r.x1 - r.x0 > 0 && w > 0 && w < MAX_STRIKE_HEIGHT) {
+              const y = (r.y0 + r.y1) / 2;
+              lines.push({ x0: r.x0, x1: r.x1, y0: y - w / 2, y1: y + w / 2 });
+            }
+            continue;
+          }
           if (!box || !FILL_OPS.has(paintOp)) continue;
           const r = applyToBox(ctm, box);
           if (r.y1 - r.y0 < MAX_STRIKE_HEIGHT) rects.push(r);
         }
       }
-      pages.push({ items, rects, fontWidths });
+      pages.push({ items, rects, fontWidths, lines });
       page.cleanup();
     }
   } finally {
@@ -387,4 +407,112 @@ export async function pdfMarkedTextWithStats(data: Uint8Array): Promise<MarkedTe
 /** Whole document: pages' marked text joined with '\n', whitespace collapsed per line. */
 export async function pdfMarkedText(data: Uint8Array): Promise<string> {
   return (await pdfMarkedTextWithStats(data)).text;
+}
+
+// ── change marks for the bill readers: [-struck-] and {+added+}, by character ─────────────────────────────
+
+/** An underline's centre lies at or below the baseline and above baseline − this × font height
+ * (North Dakota: 1.0 pt below an 11 pt line's baseline; its strikes sit 3.1 pt above it, inside STRIKE_BAND). */
+export const UNDERLINE_BAND = 0.35;
+/** Share of a character's width a mark must cover for the character to carry it. */
+export const MIN_CHAR_COVERAGE = 0.5;
+/** Coverage from here up to MIN_CHAR_COVERAGE is doubt: counted as `uncertain` (the character is left unmarked). */
+export const UNCERTAIN_CHAR_COVERAGE = 0.2;
+
+export interface ChangeMarkedStats { text: string; struck: number; added: number; uncertain: number; widthFallbacks: number }
+
+function inUnderlineBand(r: PdfRect, item: PdfTextItem): boolean {
+  if (r.y1 - r.y0 >= MAX_STRIKE_HEIGHT) return false;
+  const c = (r.y0 + r.y1) / 2;
+  return c <= item.y && c >= item.y - UNDERLINE_BAND * item.height;
+}
+
+/** Pure: geometry → the page's text, line by line, struck characters inside [-…-] and underlined ones inside {+…+}.
+ * Marks are thin filled rectangles (`rects`) or thin stroked lines (`lines`); a character carries a mark when it covers
+ * at least MIN_CHAR_COVERAGE of the character's width (a strike wins over an underline). Positions come from the glyph
+ * widths, as in itemWords, so a struck word run together with an added one ("custodyauthorized") splits where it should. */
+export function changeMarkedTextFromGeometry(g: PageGeometry): ChangeMarkedStats {
+  const marks = [...g.rects, ...(g.lines ?? [])];
+  const items = g.items.filter((i) => i.str.trim() !== '');
+  const sorted = [...items].sort((a, b) => b.y - a.y || a.x - b.x);
+  const rows: PdfTextItem[][] = [];
+  let rowY = Number.NaN;
+  for (const it of sorted) {
+    if (rows.length > 0 && Math.abs(it.y - rowY) <= LINE_TOLERANCE) rows[rows.length - 1].push(it);
+    else { rows.push([it]); rowY = it.y; }
+  }
+  let struck = 0, added = 0, uncertain = 0, widthFallbacks = 0;
+  const out: string[] = [];
+  for (const row of rows) {
+    row.sort((a, b) => a.x - b.x);
+    const cells: Array<{ ch: string; m: '' | 's' | 'a' }> = [];
+    let lastHi = Number.NaN;
+    for (const it of row) {
+      const chars = [...it.str];
+      const map = g.fontWidths?.[it.fontName];
+      let adv: number[] | null = map ? chars.map((ch) => map[ch]) : null;
+      if (adv && adv.some((w) => typeof w !== 'number' || !Number.isFinite(w) || w < 0)) adv = null;
+      if (adv === null) widthFallbacks++;
+      const widths = adv ?? chars.map(() => 1);
+      const total = widths.reduce((a, b) => a + b, 0);
+      const cum = [0];
+      for (const w of widths) cum.push(cum[cum.length - 1] + w);
+      // A justified line is widened at its spaces only (word spacing), so the width the glyphs do not explain goes to
+      // the spaces; spreading it over every character drifts along the line (ND-SB-2034-2019: "shall havehas" was cut
+      // two letters off). With no glyph widths, or no spaces, or a narrower item than the glyphs, share by width.
+      const natural = adv ? (total * it.height) / 1000 : 0;
+      const spaces = chars.filter((ch) => ch === ' ').length;
+      const extra = it.width - natural;
+      const spread = adv !== null && spaces > 0 && natural > 0 && extra > 0 && extra < it.width * 0.5;
+      const pos = [it.x];
+      for (let k = 0; k < chars.length; k++) {
+        pos.push(pos[k] + (spread ? (widths[k] * it.height) / 1000 + (chars[k] === ' ' ? extra / spaces : 0)
+          : (total > 0 ? widths[k] / total : 1 / chars.length) * it.width));
+      }
+      const at = (k: number) => pos[k];
+      const strikes = marks.filter((r) => inStrikeBand(r, it)).map(span);
+      const unders = marks.filter((r) => inUnderlineBand(r, it)).map(span);
+      if (cells.length > 0 && it.x - lastHi > 1) cells.push({ ch: ' ', m: '' });
+      for (let k = 0; k < chars.length; k++) {
+        const lo = at(k), hi = at(k + 1), w = hi - lo;
+        const cs = w > 0 ? coveredLength(lo, hi, strikes) / w : 0;
+        const cu = w > 0 ? coveredLength(lo, hi, unders) / w : 0;
+        const m = cs >= MIN_CHAR_COVERAGE ? 's' : cu >= MIN_CHAR_COVERAGE ? 'a' : '';
+        if (!m && !/\s/.test(chars[k]) && (cs >= UNCERTAIN_CHAR_COVERAGE || cu >= UNCERTAIN_CHAR_COVERAGE)) uncertain++;
+        if (m === 's' && !/\s/.test(chars[k])) struck++;
+        if (m === 'a' && !/\s/.test(chars[k])) added++;
+        cells.push({ ch: chars[k], m });
+      }
+      lastHi = it.x + it.width;
+    }
+    // a space takes the mark of the characters on both sides of it, and only then
+    for (let k = 0; k < cells.length; k++) {
+      if (!/\s/.test(cells[k].ch)) continue;
+      let a = k - 1; while (a >= 0 && /\s/.test(cells[a].ch)) a--;
+      let b = k + 1; while (b < cells.length && /\s/.test(cells[b].ch)) b++;
+      cells[k].m = a >= 0 && b < cells.length && cells[a].m === cells[b].m ? cells[a].m : '';
+    }
+    let line = '', cur: '' | 's' | 'a' = '';
+    const open = { s: '[-', a: '{+' } as const, close = { s: '-]', a: '+}' } as const;
+    for (const c of cells) {
+      if (c.m !== cur) { if (cur) line += close[cur]; if (c.m) line += open[c.m]; cur = c.m; }
+      line += c.ch;
+    }
+    if (cur) line += close[cur];
+    out.push(line.replace(/\s+/g, ' ').trim());
+  }
+  return { text: out.join('\n'), struck, added, uncertain, widthFallbacks };
+}
+
+/** Whole document: pages joined by a blank line, with counts. */
+export async function pdfChangeMarkedText(data: Uint8Array): Promise<ChangeMarkedStats & { pages: number }> {
+  const pages = (await pdfGeometry(data)).map(changeMarkedTextFromGeometry);
+  return {
+    text: pages.map((p) => p.text).join('\n\n'),
+    struck: pages.reduce((n, p) => n + p.struck, 0),
+    added: pages.reduce((n, p) => n + p.added, 0),
+    uncertain: pages.reduce((n, p) => n + p.uncertain, 0),
+    widthFallbacks: pages.reduce((n, p) => n + p.widthFallbacks, 0),
+    pages: pages.length,
+  };
 }

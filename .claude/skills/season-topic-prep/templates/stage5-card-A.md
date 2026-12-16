@@ -128,8 +128,10 @@ python3 -I scripts/stage5/bill_readers.py settle --profile {{PROFILE}} --table {
 ```
 
    Agreement settles the bill. A split (`bill-split`), two "cannot read" (`fault`) and a bill left for the runner
-   (a `question` item you file) stay flagged. Not calibrated: write the rest, with the people each
-   affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
+   (a `question` item you file) stay flagged. Not calibrated: first **shadow-read** the rest (backend README
+   "Shadow reading": `shadow.py prompts`, the wave, `shadow.py seal`; say the token cost first, ~114,000 a bill).
+   🔴 Seal before the sheet goes to Chris, and never open or show the readers' answers. Then write the bills, with
+   the people each affects, in `{{S}}/{{xx}}/STOP1-QUESTIONS.md` for stop 1.
 3. A bill older than the data on disk holds its people (Oregon: 9 at step 7): a `fault` item (`--blocks none
    --bills <id>`), answered by `bill_table.py settle <id> --answer "<his words>" --by "<Chris …>"`.
 

@@ -17,8 +17,10 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            Each prompt holds the ladder (<stage5>/coder-config.json), the coder sheet's {all} sections and the unit's
            own ({state:xx}, or {federal} for us), the bill's id and title, its operative text (or the saved summary,
            said as such), the saved copy of the whole bill (provenance.saved_copy, relative to --saved-root, default
-           ~/Documents/GitHub; HTML keeps struck words as [-...-] and added words as {+...+}; a PDF or .txt copy is said
-           to carry no marks; cut at FULL_MAX characters; a file named for another state's bill is refused with a STORE
+           ~/Documents/GitHub; HTML keeps struck words as [-...-] and added words as {+...+}; a PDF shows its drawn
+           marks the same way from <pdf>.marks.json (pdf_marks, pdf-change-marks.ts, 2026-12-16), else it and a .txt
+           copy are said to carry no marks; a copy over FULL_MAX shows each section that repeats an earlier one as its
+           differences (collapse_repeats, 2026-12-16), then is cut at FULL_MAX characters; a file named for another state's bill is refused with a STORE
            FAULT, one named for another bill of the same state is shown with a label and a STORE NOTE), and one fixed
            line for why it was sent: "The bill table found no readable operative text."
            (a summary-only or empty text) or "The bill table could not place this bill on the ladder." Never the flag's
@@ -316,15 +318,99 @@ def full_copy(inst, bill, root=None):
         note = ('Struck words show as [-like this-] and added words as {+like this+}.' if ('[-' in text or '{+' in text)
                 else 'This copy shows no change marks, so a change may not show.')
     elif ext == 'pdf':
-        r = subprocess.run(['pdftotext', '-enc', 'UTF-8', path, '-'], capture_output=True, text=True)
-        if r.returncode: return None, f'the saved PDF could not be read ({name})', ''
-        text, note = r.stdout.strip(), 'It comes from a PDF: struck and added words are NOT marked, so a change may not show.'
+        marked = pdf_marks(path)
+        if marked:
+            text, unsure = marked
+            note = ('It comes from a PDF. The lines drawn through deleted words and under added words were read from its '
+                    'pages: struck words show as [-like this-] and added words as {+like this+}.')
+            if unsure: note += f' {unsure} character(s) were only partly covered by a line and are shown unmarked.'
+        else:
+            r = subprocess.run(['pdftotext', '-enc', 'UTF-8', path, '-'], capture_output=True, text=True)
+            if r.returncode: return None, f'the saved PDF could not be read ({name})', ''
+            text, note = r.stdout.strip(), 'It comes from a PDF: struck and added words are NOT marked, so a change may not show.'
     elif ext == 'txt':
         text, note = open(path, errors='replace').read().strip(), 'It is plain text: struck and added words are NOT marked, so a change may not show.'
     else: return None, f'the saved copy is a .{ext} file, which is not read', ''
     if not text: return None, f'the saved copy is empty ({name})', ''
+    if len(text) > FULL_MAX:
+        short, n = collapse_repeats(text)
+        if n: text, note = short, note + f' {n} section(s) that repeat an earlier one are shown only as their differences from it.'
     if len(text) > FULL_MAX: text, note = text[:FULL_MAX], note + f' It is cut at {FULL_MAX:,} characters.'
     return text, label + note, label
+
+
+SECTION_HEAD = re.compile(r'(?m)^(?:SECTION|SEC\.|Section|Sec\.)\s+\d+(?:\.\d+)*\.')
+REPEAT_MIN = 0.8      # a section this alike (difflib ratio, words as passed) to an earlier one is shown as its differences
+REPEAT_CONTEXT = 8    # words of unchanged text shown either side of each difference
+
+
+def _as_passed(s):
+    """The words of a marked text as it reads once passed: struck runs dropped, added marks taken off."""
+    return re.sub(r'\[-.*?-\]', ' ', s, flags=re.S).replace('{+', '').replace('+}', '').split()
+
+
+def collapse_repeats(text):
+    """(text, n): a whole-bill copy with each section that repeats an earlier section (ratio >= REPEAT_MIN on the words
+    as passed) replaced by its head line and its differences from that section; n is how many were replaced. California
+    prints one code section up to eight times (SECTION 1, SEC. 1.1, 1.3, 1.5 for the bills it may be chaptered with,
+    then SEC. 2 ... 2.5 for the version operative later): CA-AB-2629-2024's copy is 210,000 characters, and the 60,000
+    cut dropped SEC. 2, whose one change (adding s. 1370.02, the new group) the readers then saw only in the digest
+    (exam of 53, 2026-12-16). Used only when the copy is over FULL_MAX; an unchanged copy is returned with n = 0."""
+    import difflib
+    starts = [m.start() for m in SECTION_HEAD.finditer(text)]
+    if len(starts) < 2: return text, 0
+    parts = [text[:starts[0]]] + [text[a:b] for a, b in zip(starts, starts[1:] + [len(text)])]
+    heads = [None] + [SECTION_HEAD.match(p).group(0) for p in parts[1:]]
+    words = [None] + [_as_passed(p[len(h):]) for p, h in zip(parts[1:], heads[1:])]   # the head line is shown, not compared
+    out, n = [parts[0]], 0
+    for i in range(1, len(parts)):
+        best, ratio = None, 0.0
+        for j in range(1, i):
+            if heads[j] is None or len(words[j]) == 0: continue
+            if min(len(words[i]), len(words[j])) / max(len(words[i]), len(words[j])) < REPEAT_MIN: continue
+            sm = difflib.SequenceMatcher(None, words[j], words[i], autojunk=False)
+            if sm.quick_ratio() < REPEAT_MIN: continue
+            r = sm.ratio()
+            if r > ratio: best, ratio = j, r
+        if best is None or ratio < REPEAT_MIN:
+            out.append(parts[i]); continue
+        a, b = words[best], words[i]
+        lines = [f'{heads[i]} [This section repeats {heads[best]} above word for word (as passed), except:]']
+        for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+            if op == 'equal': continue
+            before = ' '.join(a[max(0, i1 - REPEAT_CONTEXT):i1]); after = ' '.join(a[i2:i2 + REPEAT_CONTEXT])
+            lines.append(f'- where {heads[best]} reads "...{before} >>{" ".join(a[i1:i2])}<< {after}...", '
+                         f'{heads[i]} reads ">>{" ".join(b[j1:j2])}<<".')
+        out.append('\n'.join(lines) + '\n\n'); n += 1
+    return ''.join(out), n
+
+
+BACKEND = os.path.normpath(os.path.join(HERE, '..', '..'))
+PDF_MARKS_TOOL = 'pdf-change-marks/1'
+
+
+def pdf_marks(path):
+    """(text, uncertain) from the PDF's `<pdf>.marks.json` (scripts/stage5/pdf-change-marks.ts), or None: no sidecar, one
+    for other bytes (its pdf_sha256 is not the PDF's), another tool version, or no mark found (a PDF that draws no lines
+    is read with pdftotext and said to carry no marks, as before). A missing or stale sidecar is made first with npx tsx
+    from the backend folder, unless STAGE5_NO_NODE is set (the checks run without node_modules); a failure there is
+    printed and the PDF is read as before. Exam of 53, 2026-12-16: ND-SB-2034-2019's added words were invisible."""
+    import hashlib
+    side = path + '.marks.json'
+    sha = hashlib.sha256(open(path, 'rb').read()).hexdigest()
+
+    def read():
+        try: d = json.load(open(side))
+        except (OSError, ValueError): return None
+        return d if d.get('tool') == PDF_MARKS_TOOL and d.get('pdf_sha256') == sha else None
+    d = read()
+    if d is None and not os.environ.get('STAGE5_NO_NODE'):
+        r = subprocess.run(['npx', 'tsx', 'scripts/stage5/pdf-change-marks.ts', os.path.abspath(path)], cwd=BACKEND,
+                           capture_output=True, text=True)
+        if r.returncode: print(f'PDF MARKS not read for {os.path.basename(path)}: {(r.stdout + r.stderr).strip()[-300:]}', file=sys.stderr)
+        d = read()
+    if not d or not (int(d.get('struck') or 0) + int(d.get('added') or 0)) or not (d.get('text') or '').strip(): return None
+    return d['text'].strip(), int(d.get('uncertain') or 0)
 
 
 def neutral_line(inst):

@@ -149,6 +149,16 @@ The script, not the agent, does all of this, and refuses on any failure:
      session counts as having met in the window when any bill of that session has any action dated inside it
      (pre-filing counts too, so the rule refuses more often than strictly needed, never less). A state with no
      dataset on disk for the window: not proof.
+     **No-law rule** (2026-12-16, under Chris's standing instruction of that day: "Go with your recommendations
+     without waiting for my yes; test them and keep them consistent"): when the no-session rule fails, edition N
+     alone is proof when every law ENACTED between N's cut-off and `bill_date` (a bill whose first approval,
+     became-law, chapter-number or override action falls in the window; a filing, a vote, a veto or the paperwork
+     of a law approved before the cut-off makes no law) has its official text on file and names neither the section
+     nor its chapter. A wording change needs an enacted law that cites the section, so this rules out every change
+     the no-session rule guarded against, and no more. A dataset copy dated before `bill_date` still covers the
+     window when a LegiScan master list taken after `bill_date` shows no bill of that session with a later action.
+     FL-H-6025-2025 and FL-S-952-2025 (s. 870.044): the laws enacted 2024-06-28..2025-02-20 are 2025C SB 2 and SB 4,
+     neither names it; session 2059's master list (1,902 bills, taken 2026-12-16) shows no action after its copy.
    - `history`: the section's own history line on the saved page (Maine "SECTION HISTORY", Ohio "Effective: …",
      Utah's effective date, Kentucky's "History:"), on a page showing the section as of a date at or after
      `bill_date` (the current page; an older edition's history is silent about later changes). `proof.quote` must be

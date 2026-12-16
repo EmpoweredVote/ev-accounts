@@ -24,6 +24,7 @@ Python as `python3 -I scripts/stage5/<tool>.py`. `<batch>` is the batch folder, 
 | any time | `progress.ts --topic <key> --roster <stage5>/roster.tsv [--batches <stage5>/batches] [--ds <stage5>/legiscan/ds] [--out <stage5>/PROGRESS.md]` | **Which states are done and which are left.** Read-only. Counts the draft season's outcomes for the topic against the roster, state by state, and against each run's own id list when `--batches` is given: done, to approve (review rows pending), part, not started, or no roster (fewer than 20 sitting people: the legislature is not on the roster). Also says whether a legislature profile and bill data are on file. Exit 2 = no verdict (no roster row at the level, or no outcome at all for the topic) |
 | 3b | `bill_table.py check\|questions\|settle <table.json> [--ids <file>] [--store <dir>] [--rungs 5] [--out <md>]` | `settle <bill id>…\|--all --answer <text>` closes a flag (moves it to `question`, records `answered`); a flag is an open question, and `check` fails on one that reads as answered and prints how many are still open, because the record script codes nobody with an act on a flagged bill. `check`: every bill has an instrument file, a rung in range, deciding words found in its operative text, and a well-formed `per_vote` (optional: `{"rungs": [3, null], "note": …}` when a ruling reads one vote on the bill differently from the row); with `--ids`, bills people have findings on that the table leaves out (exit 2). `questions`: flagged bills; a person with a Yes on both sides of the middle rung (gated votes left out) is added to `one-person-cases.tsv`, not asked |
 | 3b readers | `bill_readers.py prompts\|settle\|calibrate` | Spec 2026-12-12 §7: two separate Opus readers decide a flagged bill the rulings do not settle. `prompts` writes two blind prompts per still-flagged bill (no person, no other reader, no author's guess and no flag words: one fixed line by category; the bill's own id in a rulings line becomes `[a bill]`; checked before writing) and a `wave.py` jobs.tsv; a flag about a vote on an earlier version (per_vote) is left for the runner. `settle` (only when the profile says `bill_readers_calibrated`): agree → `bill_table.py settle --by readers --quotes <dir>/<bill>` (`--rung` when the rung changes, which keeps the old values in the row's `history` and re-runs `check`); both `cannot-read` → the flag stays (people held), the row records `readers`, and a `fault` item names Chris's settle command; either reader abstains (`ask-chris`: the rulings and ladder do not decide it, or one `cannot-read`) → held the same way, with a `question` item carrying both readers' reasoning (bar of 2026-12-16); split → a `bill-split` list item, the flag stays; a missing or malformed answer → no verdict. `calibrate --profile|--rungs`: on Chris's past answers, exit 0 only at 30 examined and 95% on both rates |
+| 3b shadow | `shadow.py prompts\|seal\|exclude\|score\|verify` | The clean calibration test (2026-12-16): the readers read each fresh stop-1 bill before Chris answers; their files are sealed in a chained ledger and scored only against answers settled after the seal. "Shadow reading" below |
 | 3c answer-key audit | `answer_key_audit.py` | After new rulings, before a scored reader run: truth answers the current table contradicts, reader answers citing a new ruling that differ from the truth, and an optional pattern screen that gives no verdict unless its known cases hit (reference/bill-reader-learning.md step 2). Exit 0 nothing, 1 candidates, 2 no verdict. |
 | 3b cited law | `cited_law.py needs\|locate\|prove` | Spec 2026-12-15 (cited-law wording): the wording of a section a held bill repeals or deletes, proven to be from before the bill, for the readers' `{{CITED}}` block. See "Cited law" below for the four commands in order, where pages and store files go, and the guard |
 | end of state | `one_person.py add\|group\|recode --stage5 <dir> …` | One-person cases (spec 2026-12-11 §6.4): a disagreement about one person never stops a run; the spoke stays blank and the case is a row of `<stage5>/one-person-cases.tsv` (person ids only). `group` writes `one-person-cases.md`, largest first, and prints the `npm run rulings -- propose` command for each group of 3+ with no proposal (id `one-person.<topic>.<cause>`); it never proposes or answers. A seat cause (`yes-both-sides-of-middle`, `coders-disagree`, `fresh-vs-saved-code`; any unknown cause too, with a warning) holds the person: `record-script.ts plan` and `coder-inputs.ts` code no one held (`<name>-held.tsv`), and `run_recipe.py` (pids.txt) and `write-batch.sh` (skip-ids.txt) write no one held (`one_person.py held`). `summary-checkers-disagree` never holds. `recode` (only when the group's ruling is active) lists the group and releases it in `one-person-released.tsv` |
@@ -337,7 +338,56 @@ finds the same bill dates).
   for every key of the needs file; an unwritable `--tries-file` only prints a warning, after the `GUARD` lines). A key that still needs a
   job after two runs stops `locate` with `GUARD <key>` and exit 3, and nothing more is spent. A dead end is not looked
   up again for 183 days.
+- **The no-law rule (2026-12-16).** A repeal that passed removes its own section from edition N+1, so the bracket
+  cannot close, and the no-session rule fails in any state that files bills all year (Florida). Then edition N alone
+  is proof when every law ENACTED between N's cut-off and the bill's date (`_cited_proof.laws_enacted`: the bill's
+  first approval, became-law, chapter-number or override action; a filing, a vote, a veto or the chapter number of a
+  law approved before the cut-off makes no law) is on file and names neither the section nor its chapter. Give each
+  such law's official text in the located record: `"laws": [{"session_id": "2212", "bill_number": "S0002", "url":
+  "<official enrolled text>"}]`; `prove` fetches and searches it, and names any law it lacks. A session copy dated
+  before the bill still covers the window when `<ds>/_masterlists/<XX>-<sid>.json` (a `getMasterListRaw` through the
+  counted gate, `{"fetched_at", "data"}`, taken after the bill) shows no bill of the session with a later action.
+  First use: FL-H-6025-2025 and FL-S-952-2025 (s. 870.044; laws 2025C SB 2 and SB 4).
 - `prompts` refuses (exit 2) a flagged bill with a need that has neither a proven version nor a dead end: the lookup
   was skipped.
+
+## PDF change marks and repeated sections in the readers' whole-bill copy (2026-12-16)
+
+- **A PDF copy shows its drawn marks.** `bill_readers.py prompts` reads a saved PDF from `<pdf>.marks.json`, written by
+  `npx tsx scripts/stage5/pdf-change-marks.ts <pdf>...` (made on the fly when missing; `STAGE5_NO_NODE=1` turns that
+  off). It reads the lines a legislature draws through deleted words and under added ones, filled rectangles or
+  stroked lines, character by character (`scripts/lib/pdfMarkedText.ts`, `changeMarkedTextFromGeometry`), and is
+  used only while its `pdf_sha256` is the PDF's own and it found a mark; otherwise the PDF is read with pdftotext and
+  said to carry no marks, as before. ND-SB-2034-2019: the added "or other place of worship" was invisible.
+- **A copy over 60,000 characters shows each repeated section as its differences** (`collapse_repeats`): California
+  prints one section up to eight times; CA-AB-2629-2024's change (adding s. 1370.02) was in the copy's seventh copy,
+  past the cut.
+- Controls (real prompts, master's tools and store against this branch's):
+  `.planning/research/bill-reader-calibration/input-fixes/` (`control.sh`, `CONTROL.md`).
+
+## Shadow reading: the clean calibration test (2026-12-16)
+
+The answer pool for scoring the readers was spent by the exam of 53. Fresh answers come from new stop-1 sheets, read
+by the readers first, in shadow (`shadow.py`; its header has every rule):
+
+```
+X=.planning/research/bill-reader-calibration/shadow/<topic>
+python3 -I scripts/stage5/shadow.py prompts --profile <json> --table <bill-table-xx.json> --root $X --run <xx-date> --state xx --ds <legiscan ds> --exposed <truth tsv>...
+python3 -I scripts/stage5/wave.py $X/runs/<run>/jobs.tsv --out $X/runs/<run>/wave --add-dir $X/runs/<run>      # ~114,000 tokens a bill: say so first
+python3 -I scripts/stage5/shadow.py seal --root $X --run <run> --table <bill-table-xx.json> --profile <json>      # before the sheet goes to Chris
+# ... stop 1 as always: Chris answers; bill_table.py settle <bill> --answer "<his words>" --by "Chris Andrews" [--rung n|none ...]
+python3 -I scripts/stage5/shadow.py score --root $X --tables <bill-table-xx.json>[,...] --profile <json>
+python3 -I scripts/stage5/shadow.py verify --root $X
+```
+
+- Settles nothing and never touches the profile; `bill_readers_calibrated` stays Chris's switch.
+- Fresh only: a bill named in a truth file, an old answer sheet (`--exposed`) or the topic's `coder-rulings.md`, a
+  row Chris has settled, and a per_vote or earlier-version row are left out, each printed.
+- The ledger (`ledger.jsonl`) chains each line to the one before by sha256; `seal` records each sealed file's sha256
+  and makes it read-only. `score` counts an answer only when its `settled_at` is after the bill's seal, and stops
+  (exit 2) on any changed file or line. `seal` prints bill ids only: whoever records Chris's answers stays blind to
+  the readers'.
+- The verdict is read once, over the first `checkpoint_examined` (50) answered bills by seal order, written in
+  `exam.json` before any reader ran; the running score before it says "NOT A VERDICT".
 - First live run (gun-policy truth bills, 2026-12-15): `.planning/research/cited-law/RESULTS.md`; limits met are in
   the spec's "Limits and what we tried".
