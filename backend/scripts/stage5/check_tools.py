@@ -1566,6 +1566,80 @@ def chris_overturning_a_checker_row_files_a_lesson(t):
     assert len(rows) == 1 and rows[0]['reasoning_1'] == 'REASON-1', rows
 
 
+def precedent_fixture(t, rows, rulings):
+    """A rulings folder from {id: (status, topics, coder_line)} and a stage5 folder with bill-table-xx.json from
+    {bill: (rung, settled_by)}."""
+    RD, S5 = f'{t}/rulings', f'{t}/s5'; os.makedirs(RD); os.makedirs(S5)
+    for rid, (status, topics, line) in rulings.items():
+        open(f'{RD}/{rid}.md', 'w').write(f"---\nid: {rid}\nkind: ladder\nscope:\n  topics:\n" + ''.join(f'    - {x}\n' for x in topics)
+                                          + f"coder_line: '{line}'\nstatus: {status}\nproposal:\n  readings:\n    - 'A: {line}'\n  cost: 'COST names XX-HB-99-2025'\n---\n- body\n")
+    json.dump({'topic_key': 'tp', 'bills': {b: {'rung': r, 'why': 'w', 'flag': '', **({'settled_by': by} if by else {})} for b, (r, by) in rows.items()}},
+              open(f'{S5}/bill-table-xx.json', 'w'))
+    json.dump({'topic_key': 'tp', 'bills': {'XX-HB-50-2025': {'rung': 1}}}, open(f'{S5}/bill-table-xx.json.bak-old', 'w'))
+    sys.path.insert(0, TOOLS); import importlib; pr = importlib.import_module('_precedent'); importlib.reload(pr); sys.path.remove(TOOLS)
+    return pr, RD, S5
+
+
+@check
+def precedent_conflict_fires(t):
+    """Positive control (decision checker spec 4.2): a ruling names XX-HB-1-2025 (rung 3); a decision citing it at rung 4
+    is a conflict; at rung 3 it passes. The count consulted is printed so a blind index cannot pass."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (None, None)},
+                                   {'tp.fees': ('active', ['tp'], 'A fee rise is rung 3 (XX-HB-1-2025).')})
+    I = pr.Index(RD, S5, 'tp')
+    assert I.instances('tp.fees') == {'XX-HB-1-2025': 'rung 3'}, I.instances('tp.fees')
+    bad = I.g1('rung 4', [['tp.fees'], ['tp.fees']], 'XX-HB-7-2025')
+    assert bad['result'] == 'conflict' and bad['conflicts'] == ['tp.fees'] and bad['consulted'] == {'tp.fees': {'XX-HB-1-2025': 'rung 3'}}, bad
+    assert I.g1('rung 3', [['tp.fees'], ['tp.fees']], 'XX-HB-7-2025')['result'] == 'pass'
+    assert 'XX-HB-99-2025' not in json.dumps(I.instances('tp.fees')), 'cost text is not an instance'
+
+
+@check
+def precedent_set_membership_allows_two_rungs(t):
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (4, None)},
+                                   {'tp.fee': ('active', ['tp'], 'Harder is rung 3 (XX-HB-1-2025); cheaper is rung 4 (XX-HB-2-2025).')})
+    I = pr.Index(RD, S5, 'tp')
+    for a, want in (('rung 3', 'pass'), ('rung 4', 'pass'), ('no-rung', 'conflict')):
+        assert I.g1(a, [['tp.fee'], []], 'XX-HB-9-2025')['result'] == want, a
+
+
+@check
+def precedent_skips_reader_and_checker_rows(t):
+    """Spec 4.2: rows settled by readers or the checker never count as precedent; inactive or other-topic rulings neither."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, 'readers'), 'XX-HB-2-2025': (3, 'checker'), 'XX-HB-3-2025': (3, 'Chris Andrews')},
+                                   {'tp.a': ('active', ['tp'], 'XX-HB-1-2025 and XX-HB-2-2025 and XX-HB-3-2025.'),
+                                    'tp.old': ('superseded', ['tp'], 'XX-HB-3-2025.'), 'other.b': ('active', ['other'], 'XX-HB-3-2025.')})
+    I = pr.Index(RD, S5, 'tp')
+    assert I.instances('tp.a') == {'XX-HB-3-2025': 'rung 3'} and I.instances('tp.old') == {} and I.instances('other.b') == {}, I.instances('tp.a')
+
+
+@check
+def precedent_excluded_bill_is_no_precedent(t):
+    """The replay removes the bill from the index: its own answer is never its precedent."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None)}, {'tp.fees': ('active', ['tp'], 'XX-HB-1-2025.')})
+    I = pr.Index(RD, S5, 'tp', exclude={'XX-HB-1-2025'})
+    r = I.g1('rung 4', [['tp.fees'], ['tp.fees']], 'XX-HB-1-2025')
+    assert r['result'] == 'no-precedent' and r['consulted'] == {'tp.fees': {}}, r
+    assert I.g1('rung 4', [[], []], 'XX-HB-1-2025')['result'] == 'no-precedent', 'no ruling cited'
+
+
+@check
+def precedent_counts_examples_with_no_row(t):
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None)}, {'tp.fees': ('active', ['tp'], 'XX-HB-1-2025 and YY-SB-4-2024.')})
+    I = pr.Index(RD, S5, 'tp')
+    assert I.missing == {'tp.fees': ['YY-SB-4-2024']}, I.missing
+
+
+@check
+def precedent_intersection_else_union(t):
+    """The rulings both readers cite; when they share none, the union."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (4, None)},
+                                   {'tp.a': ('active', ['tp'], 'XX-HB-1-2025.'), 'tp.b': ('active', ['tp'], 'XX-HB-2-2025.')})
+    I = pr.Index(RD, S5, 'tp')
+    assert I.g1('rung 4', [['tp.a', 'tp.b'], ['tp.b']], 'XX-HB-9-2025')['rulings'] == ['tp.b']
+    assert I.g1('rung 4', [['tp.a'], ['tp.b']], 'XX-HB-9-2025')['result'] == 'conflict', 'union: tp.a conflicts'
+
+
 @check
 def bill_table_settle_by_readers_records_quotes_and_history(t):
     """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
