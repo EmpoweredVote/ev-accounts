@@ -12,7 +12,8 @@ A located record (one per citation, written by `locate` or a collector; controll
                                                  must span the whole section the site's pattern marks (whole_section)
   prove_history(loc, bill_date, pages, ds_root)  the page shows the section as of a date at or after bill_date, quote is
                                                  on it, every year in quote < the bill's year, every full date < bill_date;
-                                                 a current page needs its state's HISTORY_MARKER right after end_words
+                                                 a current page needs its state's HISTORY_MARKER right after end_words,
+                                                 and start_words right after its SECTION_HEADING (one first label at most)
   Every page is judged by the URL that served it (fetch's final URL; _save refuses another edition year).
   prove_act(loc, bill_date, pages, ds_root)      act_date < bill_date and on the page (the act's own text, cut at 60,000)
   covers(version, bill_date)                     the reuse rule (Review Focus 5, controller ruling R9)
@@ -348,6 +349,91 @@ def history_marker(text, state, end_words):
                          f'"{rest[:80]}"): part of a section is never shown as the whole')
 
 
+# Final review N1: on a current-law page the collector's start_words must be the START of the section, not of a later
+# subsection (the 300-character heading window alone let "2. Exception ..." pass as the whole section). Each state's
+# section heading, and where the section's text begins after it, was read off the live official page with curl on
+# 2026-12-15 (content judged; the fetches met no 429 and no block page):
+#   me  title25sec2004.html: `<h3 class="heading_section">\n §2004. Penalty</h3>` then `<span class="headnote">1.\xa0
+#       False statements.\xa0</span>A person who intentionally ...`; title25sec2003-A.html: `<h3 class="heading_section">
+#       §2003-A. Duty to inform law enforcement</h3>` then `When an individual who is carrying ...` (no subsections);
+#       title25sec2001-A.html: `§2001-A. Threatening display of or carrying concealed weapon</h3>` then `1.\xa0 Display or
+#       carrying prohibited.` The text begins straight after </h3>.
+#   ky  statute.aspx?id=49020, a PDF, pdftotext -layout: "275.345 Right of company to merge with other business entities
+#       -- Exception -- No" / "     right of dissent." / "(1)   Unless otherwise provided ..."; id=48603 "237.115
+#       Construction of KRS 237.110 -- ..." over three lines, the last "     criminal penalties."; id=48601 "237.109
+#       Authorization to carry concealed deadly weapons without a license." on one line, then "(1)   Persons age ...";
+#       id=48610 "2.350 Official saddle of Kentucky." then "The Kentucky Springseat Saddle ..." (no subsections). The
+#       heading starts the page with the number, runs on in indented lines, and ends with the first line that ends in
+#       "."; the text begins on the next line, at the left margin.
+#   oh  section-9.68: `<h1>Section 9.68 <span class='codes-separator'>|</span> Regulation of arms prohibited -
+#       challenging political subdivisions.</h1>`, then breadcrumbs, "Effective: April 9, 2025", "Latest Legislation:
+#       ...", "PDF: Download Authenticated PDF", then `<section class="laws-body"><span><p>(A) The individual right to
+#       keep and bear arms ...`; section-2923.12 the same, `<h1>Section 2923.12 <span class='codes-separator'>|</span>
+#       Carrying concealed weapons.</h1>` ... `<section class="laws-body"><span><p>(A) No person shall knowingly carry`.
+#       The text begins at the laws-body element, after the heading (the page furniture between them is not text).
+#   ut  none: the current-law page is a script shell with no section text (see CURRENT_PAGE).
+# A state with no entry here refuses every current-page history proof.
+SECTION_HEADING = {
+    'me': {'html': lambda n: rf'<h3 class="heading_section">\s*§\s*{re.escape(n)}\.\s[^<]*</h3>', 'body': None},
+    'oh': {'html': lambda n: rf'<h1>\s*Section\s+{re.escape(n)}\s*<span class=[\'"]codes-separator[\'"]>\s*\|\s*</span>[^<]*</h1>',
+           'body': r'<section class="laws-body">'},
+    'ky': {'layout': True},
+}
+FIRST_LABEL = r'(?:1\.\s+|\(1\)\s*|\(a\)\s*|\(A\)\s*)'   # at most one FIRST-subsection label may precede start_words
+
+
+def _ky_section_text(path, num):
+    """The text of a Kentucky section PDF after its heading (SECTION_HEADING, ky), from pdftotext -layout: the first
+    non-blank line starts with the number, the heading runs on in indented lines to the first line that ends in ".",
+    and the next non-blank line starts at the left margin. ProofError when the page is not in that form."""
+    import subprocess
+    try: p = subprocess.run(['pdftotext', '-enc', 'UTF-8', '-layout', path, '-'], capture_output=True)
+    except OSError as e: raise ProofError(f'pdftotext could not run on {path}: {e}')
+    if p.returncode != 0: raise ProofError(f'pdftotext failed on {path}')
+    lines = [l.replace('\f', '') for l in p.stdout.decode('utf-8', 'replace').splitlines()]
+    k = next((i for i, l in enumerate(lines) if l.strip()), None)
+    if k is None or not re.match(rf'{re.escape(num)}\s+\S', lines[k]):
+        raise ProofError(f'the page does not start with the ky section heading for {num} (SECTION_HEADING): start_words is not the start of the section')
+    while not lines[k].rstrip().endswith('.'):
+        k += 1
+        if k >= len(lines) or not re.match(r'[ \t]+\S', lines[k]):
+            raise ProofError(f'the ky section heading for {num} does not end with "." in its indented lines (SECTION_HEADING): start_words is '
+                             'not the start of the section')
+    nxt = next((l for l in lines[k + 1:] if l.strip()), '')
+    if not nxt or nxt[0].isspace():
+        raise ProofError(f'the text after the ky section heading for {num} does not start at the left margin (SECTION_HEADING): start_words '
+                         'is not the start of the section')
+    return ' '.join(lines[k + 1:])
+
+
+def section_start(state, path, num, start_words):
+    """Final review N1: ProofError unless start_words begins the section's text on a current-law page: between the end of
+    the state's section heading (SECTION_HEADING) and start_words only whitespace and at most one first-subsection label
+    (1. (1) (a) (A)) may stand. A state with no verified heading pattern refuses."""
+    site = SECTION_HEADING.get(state)
+    if not site:
+        raise ProofError(f'no verified section heading for {state} (SECTION_HEADING): the start of the section cannot be checked, so a '
+                         'current-page history proof is refused')
+    if site.get('layout'): rest = _ky_section_text(path, num)
+    else:
+        from bill_readers import html_marked
+        raw = open(path, 'rb').read().decode('utf-8', 'replace')
+        heads = list(re.finditer(site['html'](num), raw))
+        if len(heads) != 1:
+            raise ProofError(f'the page has {len(heads)} {state} section headings for {num}, not one (SECTION_HEADING): start_words is not '
+                             'the start of the section')
+        cut = heads[0].end()
+        if site.get('body'):
+            b = re.compile(site['body']).search(raw, cut)
+            if not b: raise ProofError(f'the {state} page has no section text element after the heading (SECTION_HEADING)')
+            cut = b.end()
+        rest = html_marked(raw[cut:])
+    rest = norm(rest)
+    if not re.match(FIRST_LABEL + '?' + re.escape(norm(start_words)), rest):
+        raise ProofError(f'start_words is not the start of the section: after the {state} section heading the page reads "{rest[:80]}" '
+                         '(only one first-subsection label may come before start_words): part of a section is never shown as the whole')
+
+
 def history_block(text, key, end_words):
     """The page's history block (fix rounds 1 and 2): the normalised page text after end_words up to a per-state end
     marker (HISTORY_END) or the end of the page. There is no heading cut: every listed site serves one section per
@@ -551,6 +637,7 @@ def prove_history(loc, bill_date, pages, ds_root=None):
         if not CURRENT_PAGE[state].match(final):   # final review I4: the URL that served the page, not the one asked for
             raise ProofError(f'the page was served from {final}, which is not the {state} current-law page form')
         history_marker(text, state, loc['end_words'])
+        section_start(state, path, num, loc['start_words'])   # final review N1: and from its start
     block = history_block(text, loc['citation_key'], loc['end_words'])
     if norm(loc['quote']) not in block: raise ProofError(f'the history quote is not in the history block on the page after the section: {loc["quote"]!r}')
     bad = _quote_ok(block, bill_date)

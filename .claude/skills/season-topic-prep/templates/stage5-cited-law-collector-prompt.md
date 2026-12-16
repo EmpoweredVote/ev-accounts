@@ -69,7 +69,10 @@ Two examples from the design:
 ## The anchors
 
 - `start_words`: the first 8 to 15 words of the section's text, right after its heading (the heading holds the
-  section number; the script checks that the cited number is in the 300 characters before `start_words`).
+  section number; the script checks that the cited number is in the 300 characters before `start_words`). Never a later
+  subsection. On a `history` record's current-law page (Maine, Kentucky, Ohio), start after the heading's title too:
+  the script refuses the record unless only the first subsection's label (`1.`, `(1)`, `(a)` or `(A)`), or nothing,
+  stands between the heading and `start_words`.
 - `end_words`: the last 8 to 15 words of the WHOLE section's text, never the end of one subsection (for `history`, the
   words just before the history block: the script refuses the record unless the page's history marker follows them,
   such as Maine's "SECTION HISTORY", Kentucky's "Effective:" or Ohio's "Last updated"; for `edition`, the last words of

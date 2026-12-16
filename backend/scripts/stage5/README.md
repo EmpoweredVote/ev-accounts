@@ -319,7 +319,8 @@ finds the same bill dates).
   collector never supplies the wording, only where to read it.
 - **prove** judges each page by the URL that served it, and refuses an edition proof outside Florida, Minnesota and
   the US Code (a collector's cut-off is never proof) and anchors that do not span the whole section (the site's
-  section pattern, or Maine's, Kentucky's and Ohio's history marker right after `end_words`; Utah has none). It
+  section pattern, or on Maine's, Kentucky's and Ohio's current page the history marker right after `end_words` and
+  `start_words` right after the section heading, one first-subsection label at most; Utah has neither). It
   fetches each page itself, saves it under `<research root>/cited-law/raw/<scope-dir>/<key>@<date>.<sha8>.<ext>`
   (not committed), and writes either a proven version to `backend/data/source-store/law/<scope-dir>/<key>.json` or a
   dead end to `backend/data/source-store/dead-ends.jsonl`. Commit both. `npm run source-store -- validate` checks them.

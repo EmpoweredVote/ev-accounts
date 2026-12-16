@@ -2491,6 +2491,10 @@ CPF_EDITION = {'citation_key': 'fl:790.33', 'kind': 'edition', 'start_words': CP
                'cutoff': FL19, 'cutoff2': FL20}
 CPF_HIST = 'PL 2015, c. 327, §4 (NEW).'
 CPF_ME_START, CPF_ME_END = 'Field of regulation preempted', 'does not apply to a municipal building.'
+# final review N1: on a current-law page start_words begins the section's text, after the heading (CPF_ME_START is the
+# heading's title there; on the mn and us edition fixtures the title is part of the section's words)
+CPF_ME_FIRST = '1. Preemption. The State'
+ME_H3 = '<h3 class="heading_section">\n  '   # Maine's live heading element (title25sec2004.html, 2026-12-15)
 CPF_ME_URL = 'https://legislature.maine.gov/statutes/25/title25sec2003-A.html'
 CPF_ME_FOOT = "The Revisor's Office cannot provide legal advice or interpretation of Maine law to the public. Data for this page extracted on 10/05/2026 17:28:28."
 FL_EFFECTIVE = {'STAGE5_TEST_EFFECTIVE': 'https://www.flsenate.gov/Laws/Statutes/2019/790.33'}
@@ -2521,10 +2525,10 @@ def ed_page(t, year, **kw):
 
 
 def me_page(path, history=CPF_HIST, foot=CPF_ME_FOOT):
-    """A Maine section page fixture as the live page reads: the heading, two subsections, SECTION HISTORY and its line,
-    then the Revisor's footer, whose "extracted on" date is not history."""
+    """A Maine section page fixture as the live page reads: the heading (in Maine's heading element), two subsections,
+    SECTION HISTORY and its line, then the Revisor's footer, whose "extracted on" date is not history."""
     open(path, 'w').write(f'<html><body><div class="nav">Maine Revised Statutes Title 25 {"x " * 700}</div>'
-                          f'<h2>§2003-A. {CPF_ME_START}</h2><p>1. Preemption. The State intends to occupy and preempt the entire field of '
+                          f'{ME_H3}§2003-A. {CPF_ME_START}</h3><p>1. Preemption. The State intends to occupy and preempt the entire field of '
                           f'legislation concerning the regulation of firearms.</p><p>2. Exception. This section {CPF_ME_END}</p>'
                           f'<div>SECTION HISTORY</div><p>{history}</p><div class="foot">{foot} {"y " * 300}</div></body></html>')
     return path
@@ -2543,7 +2547,7 @@ def hist_page(path, head, history, foot='', site=None):
                               f'The State occupies the whole field.</p><p>2. Exception. This section {CPF_ME_END}</p><!-- field-start:sourcecredit -->'
                               f'<p>{history}</p><!-- field-end:sourcecredit --><div>{foot} {"y " * 300}</div></body></html>')
         return path
-    open(path, 'w').write(f'<html><body><div class="nav">{"x " * 700}</div><h2>{head}. {CPF_ME_START}</h2><p>1. Preemption. The State occupies '
+    open(path, 'w').write(f'<html><body><div class="nav">{"x " * 700}</div>{ME_H3}{head}. {CPF_ME_START}</h3><p>1. Preemption. The State occupies '
                           f'the whole field.</p><p>2. Exception. This section {CPF_ME_END}</p><div>SECTION HISTORY</div><p>{history}</p><div>{foot} {"y " * 300}</div></body></html>')
     return path
 
@@ -2672,14 +2676,14 @@ def cited_proof_history(t):
     rule must fail the same-year tamper."""
     pf = cited_proof_module(); os.makedirs(t)
     page = me_page(f'{t}/me.html')
-    loc = {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{page}', 'start_words': CPF_ME_START,
+    loc = {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{page}', 'start_words': CPF_ME_FIRST,
            'end_words': CPF_ME_END, 'quote': CPF_HIST}
     raw = f'{t}/raw/state-me'
     with test_env(STAGE5_TEST_EFFECTIVE=CPF_ME_URL):
         v = pf.prove_history(loc, '2017-03-01', raw, None)
         assert v['proof']['kind'] == 'history' and 'from' not in v['proof'], v
         assert v['proof']['quote'].startswith('SECTION HISTORY') and CPF_HIST in v['proof']['quote'] and 'Revisor' not in v['proof']['quote'], v['proof']['quote']
-        assert v['text'].startswith(CPF_ME_START) and v['text'].endswith(CPF_ME_END), v['text']
+        assert v['text'].startswith(CPF_ME_FIRST) and v['text'].endswith(CPF_ME_END), v['text']
         assert v['covers_until'] >= '2017-03-01', ('the page is as of today', v)
         old = {**loc, 'cutoff': '2016-06-30'}; assert old['cutoff'] < '2017-03-01', 'tamper applied: an edition before the bill'
         cpf_refused(pf.prove_history, old, '2017-03-01', raw, None, word='cut-off')
@@ -2922,7 +2926,7 @@ def cited_proof_store_validates(t):
     p, S = cited_prove(t, [('FL-H-6009-2020', 'fl:790.33', '2019-08-16')], {'fl-790.33': {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{n1}'}})
     assert p.stdout.count('PROVEN ') == 1, p.stdout + p.stderr
     # the host check is live in these runs: the Maine page with a Florida effective URL is refused, with a Maine one proven
-    me_loc = {'me-25-2003-A': {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{me}', 'start_words': CPF_ME_START,
+    me_loc = {'me-25-2003-A': {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{me}', 'start_words': CPF_ME_FIRST,
                                'end_words': CPF_ME_END, 'quote': CPF_HIST}}
     p, _ = cited_prove(f'{t}/me1', [('ME-LD-598-2017', 'me:25-2003-A', '2017-03-01')], me_loc, env=FL_EFFECTIVE, runs={'me:25-2003-A': 2})
     assert 'DEAD END ME-LD-598-2017' in p.stdout and ('official hosts' in p.stdout or 'current-law page' in p.stdout), p.stdout
@@ -3215,7 +3219,7 @@ def cited_proof_history_cutoff_from_the_site(t):
         cpf_refused(pf.prove_history, guess, '2020-12-20', raw, None, word='EDITION_SITES')
         cpf_refused(pf.prove_history, loc, '2020-12-20', raw, None, word='before the bill')
     me = me_page(f'{t}/me.html')
-    mel = {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{me}', 'start_words': CPF_ME_START, 'end_words': CPF_ME_END,
+    mel = {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{me}', 'start_words': CPF_ME_FIRST, 'end_words': CPF_ME_END,
            'quote': CPF_HIST, 'cutoff': '2026-01-01'}
     assert 'me' not in pf.EDITION_SITES, 'fixture: Maine has no verified edition cut-offs'
     with test_env(STAGE5_TEST_EFFECTIVE=CPF_ME_URL):
@@ -3287,7 +3291,7 @@ def cited_prove_retries_each_bill_of_a_key(t):
     """Final review I1+I2: two bills cite one key whose collector record (one run on file) proves neither: both print
     RETRY, neither gets a dead end, and the one record is moved aside once."""
     os.makedirs(t); bad = me_page(f'{t}/me.html')
-    rec = {'me-25-2003-A': {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{bad}', 'start_words': CPF_ME_START,
+    rec = {'me-25-2003-A': {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{bad}', 'start_words': CPF_ME_FIRST,
                             'end_words': 'words that are not on the page', 'quote': CPF_HIST}}
     assert 'words that are not on the page' not in open(bad).read(), 'tamper applied: the record cannot prove'
     p, S = cited_prove(t, [('ME-LD-1-2017', 'me:25-2003-A', '2017-03-01'), ('ME-LD-2-2019', 'me:25-2003-A', '2019-03-01')], rec,
@@ -3360,6 +3364,87 @@ def cited_proof_refuses_a_cut_section(t):
         cpf_refused(pf.prove_history, utl, '2024-03-01', f'{t}/raw/state-ut', None, word='no verified history marker for ut')
     dated = 'https://le.utah.gov/xcode/Title76/Chapter7/C76-7-S313_2023050320230503.html'
     assert not pf.CURRENT_PAGE['ut'].match(dated), 'a dated Utah version file is not the current-law page'
+
+
+def ky_pdf(path, lines):
+    """A one-page PDF with each line at its own left offset [(points in, text)], so pdftotext -layout indents it as a
+    KRS section PDF is: the heading's run-on lines indented, the text at the left margin."""
+    esc = lambda l: l.replace('\\', '\\\\').replace('(', '\\(').replace(')', '\\)')
+    stream = 'BT /F1 11 Tf ' + ' '.join(f'1 0 0 1 {40 + x} {740 - 14 * i} Tm ({esc(l)}) Tj' for i, (x, l) in enumerate(lines)) + ' ET'
+    objs = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
+            '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>',
+            f'<< /Length {len(stream)} >>\nstream\n{stream}\nendstream', '<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>']
+    out, offs = '%PDF-1.4\n', []
+    for i, o in enumerate(objs, 1): offs.append(len(out)); out += f'{i} 0 obj\n{o}\nendobj\n'
+    x = len(out); out += f'xref\n0 {len(objs) + 1}\n0000000000 65535 f \n' + ''.join(f'{o:010d} 00000 n \n' for o in offs)
+    out += f'trailer\n<< /Size {len(objs) + 1} /Root 1 0 R >>\nstartxref\n{x}\n%%EOF\n'
+    open(path, 'wb').write(out.encode('latin-1')); return path
+
+
+@check
+def cited_proof_history_starts_at_the_section(t):
+    """Final review N1: on a current-law page start_words must begin the section's text: between the state's section
+    heading (SECTION_HEADING, read off the live pages) and start_words only whitespace and one first-subsection label
+    (1. (1) (a) (A)) may stand. Reviewer's repro: a Maine page with subsections 1 and 2, start_words at "2. Exception"
+    and the right end_words, was PROVEN with subsection 2 only. Passes: a section whose text starts right after the
+    "1." label (as the stored me:25-2004 does: "§2004. Penalty" then "1. False statements."); Ohio from its laws-body
+    "(A)"; Kentucky after a heading that runs on to an indented line. Refused: the repro; Ohio from "(B)"; Kentucky
+    from "(2)"; a state with no heading pattern (Maine's entry removed, nothing else changed)."""
+    pf = cited_proof_module(); os.makedirs(t)
+    foot = f'<div>SECTION HISTORY</div><p>{CPF_HIST}</p><div class="foot">{CPF_ME_FOOT} {"y " * 300}</div></body></html>'
+    nav = f'<html><body><div class="nav">Maine Revised Statutes Title 25 {"x " * 700}</div>'
+    open(f'{t}/me.html', 'w').write(f'{nav}{ME_H3}§2003-A. Field of regulation preempted</h3><p>1. Preemption. The State intends to occupy and '
+                                    'preempt the entire field of legislation concerning the regulation of firearms.</p><p>2. Exception. A '
+                                    f'municipality may not ban carrying in any public park, and this section {CPF_ME_END}</p>{foot}')
+    cut = {'citation_key': 'me:25-2003-A', 'kind': 'history', 'url': f'file://{t}/me.html', 'start_words': '2. Exception. A municipality may not',
+           'end_words': CPF_ME_END, 'quote': CPF_HIST}
+    txt = open(f'{t}/me.html').read()
+    assert txt.index('</h3>') < txt.index('1. Preemption') < txt.index(cut['start_words']), 'tamper applied: start_words skip subsection 1'
+    with test_env(STAGE5_TEST_EFFECTIVE=CPF_ME_URL):
+        cpf_refused(pf.prove_history, cut, '2017-03-01', f'{t}/raw/state-me', None, word='start_words is not the start of the section')
+        v = pf.prove_history({**cut, 'start_words': '1. Preemption. The State intends'}, '2017-03-01', f'{t}/raw/state-me', None)
+        assert v['text'].startswith('1. Preemption.') and '2. Exception' in v['text'], v['text']
+    # right after the "1." label: the live Maine form of a subsection headnote
+    open(f'{t}/me4.html', 'w').write(f'{nav}{ME_H3}§2004. Penalty</h3><div class="MRSSubSection"><div class="mrs-text indpara"><span class="headnote">'
+                                     '1.\xa0\n False statements.\xa0\n</span>A person who knowingly makes a false statement commits a Class D crime.'
+                                     f'</div></div><div class="MRSSubSection"><p>2. Fine. A fine {CPF_ME_END}</p></div>{foot}')
+    me4 = {'citation_key': 'me:25-2004', 'kind': 'history', 'url': f'file://{t}/me4.html', 'start_words': 'False statements. A person who knowingly',
+           'end_words': CPF_ME_END, 'quote': CPF_HIST}
+    with test_env(STAGE5_TEST_EFFECTIVE='https://legislature.maine.gov/statutes/25/title25sec2004.html'):
+        v = pf.prove_history(me4, '2017-03-01', f'{t}/raw/state-me', None)
+        assert v['text'].startswith('False statements.') and v['text'].endswith(CPF_ME_END), v['text']
+        cpf_refused(pf.prove_history, {**me4, 'start_words': 'A person who knowingly makes'}, '2017-03-01', f'{t}/raw/state-me', None,
+                    word='start_words is not the start of the section')   # the headnote is text, not a label
+        # a state with no verified heading pattern refuses (one thing changed: Maine's entry removed)
+        pf.SECTION_HEADING.pop('me'); assert 'me' not in pf.SECTION_HEADING and 'me' in pf.HISTORY_MARKER, 'tamper applied: no heading pattern'
+        cpf_refused(pf.prove_history, me4, '2017-03-01', f'{t}/raw/state-me', None, word='no verified section heading for me')
+    # Ohio: the text starts at the laws-body element, after the heading and the page furniture
+    oh = (f'<html><body><nav>{"x " * 700}</nav><section class="laws-header"><h1>Section 9.68 <span class=\'codes-separator\'>|</span> Regulation of '
+          'arms prohibited.</h1><div class="breadcrumbs">Ohio Revised Code / General Provisions</div></section><div class="laws-section-info">'
+          'Effective: April 9, 2025 Latest Legislation: Senate Bill 58</div><section class="laws-body"><span><p>(A) The individual right to keep '
+          'and bear arms is protected.</p><p>(B) A political subdivision may not regulate firearms.</p></span></section><div>Last updated January 21, '
+          f'2025 at 4:49 PM</div><div>Available Versions of this Section {"y " * 300}</div></body></html>')
+    open(f'{t}/oh.html', 'w').write(oh)
+    ohl = {'citation_key': 'oh:9.68', 'kind': 'history', 'url': f'file://{t}/oh.html', 'start_words': '(A) The individual right to keep',
+           'end_words': 'may not regulate firearms.', 'quote': 'Effective: April 9, 2025'}
+    with test_env(STAGE5_TEST_EFFECTIVE='https://codes.ohio.gov/ohio-revised-code/section-9.68'):
+        assert pf.section_start('oh', f'{t}/oh.html', '9.68', ohl['start_words']) is None
+        assert pf.section_start('oh', f'{t}/oh.html', '9.68', 'The individual right to keep') is None
+        assert '(B) A political' in oh, 'tamper applied: a later subsection'
+        cpf_refused(pf.section_start, 'oh', f'{t}/oh.html', '9.68', '(B) A political subdivision', word='start_words is not the start of the section')
+        cpf_refused(pf.section_start, 'oh', f'{t}/oh.html', '9.681', '(A) The individual right to keep', word='section headings for 9.681')
+    if not shutil.which('pdftotext'): print('SKIP kentucky pdf: pdftotext not installed'); return
+    ky = ky_pdf(f'{t}/ky.pdf', [(0, '237.115 Construction of KRS 237.110 -- Prohibition by local government units of'),
+                                (30, 'carrying concealed deadly weapons in governmental buildings.'),
+                                (0, '(1) Except as provided in KRS 527.020, nothing contained in KRS 237.109 shall'), (0, 'be construed to limit.'),
+                                (0, '(2) A unit of government may prohibit the carrying of deadly weapons.'),
+                                (90, 'Effective: June 27, 2019'), (90, 'History: Amended 2019 Ky. Acts ch. 100, sec. 1.')])
+    assert pf.section_start('ky', ky, '237.115', '(1) Except as provided in KRS 527.020') is None
+    cpf_refused(pf.section_start, 'ky', ky, '237.115', '(2) A unit of government may', word='start_words is not the start of the section')
+    # a heading that never ends with "." before the text at the margin is refused, not read as running into the text
+    ky2 = ky_pdf(f'{t}/ky2.pdf', [(0, '237.115 Construction of KRS 237.110'), (0, '(1) Except as provided in KRS 527.020. Nothing more.'),
+                                  (0, '(2) A unit of government may prohibit.'), (90, 'Effective: June 27, 2019')])
+    cpf_refused(pf.section_start, 'ky', ky2, '237.115', '(2) A unit of government', word='does not end with "."')
 
 
 @check
