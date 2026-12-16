@@ -1298,6 +1298,26 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, how is a bill read when its parts move both ways?
 - **Ruling:** Go with your recs, apply two-way
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-bills.
+### gun-policy — practice run 1 Q2
+- **Question:** On gun-policy, is a gun registration that ends unless renewed a rung act?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-registration-expiry-rung3.
+### gun-policy — practice run 1 Q3
+- **Question:** On gun-policy, is repealing a rule on how a carrier behaves (telling an officer) a rung 4 act?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-conduct-rule-repeal.
+### gun-policy — practice run 1 Q4
+- **Question:** On gun-policy, is a harder or cheaper optional permit a rung act where ordinary carry needs no permit?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-optional-permit.
+### gun-policy — practice run 1 Q5
+- **Question:** On gun-policy, are parts that change different measures of one permit (money, length, training) netted?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-measures.
+### gun-policy — practice run 1 Q6
+- **Question:** On gun-policy, is a limit, check or permit on buying ammunition a rung act?
+- **Ruling:** lets go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-ammunition-limits-rung3.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from

@@ -72,11 +72,13 @@ calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --
            files in --dir and prints:
              examined                every truth bill (a bill with a missing or malformed reader file is examined
                                      and counts as not agreed);
-             reader-reader agreement bills where both readers gave the same valid answer / examined;
+             reader-reader agreement bills where both readers gave the same valid answer / examined bills not held
+                                     (bar of 2026-12-16);
              reader-Chris agreement  bills the readers settled (both valid and equal, and not cannot-read) whose
                                      answer is Chris's / bills the readers settled (blanks, splits and held bills are
                                      NOT in this denominator: they are in the first rate's);
-             held                    bills both readers called cannot-read: `settle` keeps them flagged for Chris,
+             held                    bills where either reader abstained (cannot-read or ask-chris; before
+                                     2026-12-16: both readers cannot-read): `settle` keeps them flagged for Chris,
                                      so they are listed, never counted as settled against him;
            and every miss (a split, a no verdict, or a settled bill against Chris), with both readers' answers, Chris's
            value and his words. Exit 0 only when the readers settled >= 30 bills, both rates are >= 95%, and at most
@@ -98,9 +100,9 @@ SAVED_ROOT = os.path.expanduser('~/Documents/GitHub')   # a saved_copy path is r
 PERSON = '[a person]'
 SUFFIX = {'jr', 'jr.', 'sr', 'sr.', 'ii', 'iii', 'iv', 'v'}
 MIN_EXAMINED, BAR = 30, 95
-# Chris 2026-12-15 (final review): the 30 counts bills the readers SETTLED, and at most 1 examined bill in 10 may be one
-# both readers could not read while Chris gave a reading (readers who duck the hard bills must not pass on the easy ones).
-MAX_DUCKED = 10   # percent
+# Chris 2026-12-15 (final review): the 30 counts bills the readers SETTLED, and at most a share of examined bills may be
+# held while Chris gave a reading (1 in 10 then; 1 in 4 from 2026-12-16, below) (readers who duck the hard bills must not pass on the easy ones).
+MAX_DUCKED = 25   # percent; Chris 2026-12-16 (practice sheet Q7 A): 1 in 4, now that a reader can answer ask-chris
 
 
 def die(msg, code=2):
@@ -511,9 +513,9 @@ def settle():
         ans, bad = pair(folder, b, rungs)
         if ans is None: none.append((b, '; '.join(bad))); continue
         a1, a2 = ans[0]['answer'], ans[1]['answer']
-        if a1 in ABSTAIN and a2 in ABSTAIN and 'ask-chris' in (a1, a2):
-            # practice run 1 (2026-12-16): both readers abstain and at least one says the rulings and the ladder do not
-            # decide it. Held as for cannot-read (the flag stays; nothing nulled); a question for Chris, with reasons.
+        if (a1 in ABSTAIN or a2 in ABSTAIN) and not a1 == a2 == 'cannot-read':
+            # practice run 1 and sheet Q7 A (2026-12-16): either reader abstains (and not both cannot-read, a fault
+            # below): held as for cannot-read (the flag stays; nothing nulled); a question for Chris, with reasons.
             why = ' '.join(f'Reader {k + 1}: {x["reasoning"].strip()}' for k, x in enumerate(ans) if (x.get('reasoning') or '').strip())
             what = (f'the readers ask you: {b}: reader 1 {a1}, reader 2 {a2}. {why} The bill\'s people held; the flag stays. '
                     f'Readers\' files: {folder}.').replace('  ', ' ')
@@ -606,8 +608,7 @@ def calibrate():
             shown = [g['answer'] if g else '-' for g in got]
             misses.append(f'miss {b}: NO VERDICT ({"; ".join(why)}); reader 1 {shown[0]}; reader 2 {shown[1]}; Chris {v} ("{w}")'); continue
         a1, a2 = ans[0]['answer'], ans[1]['answer']
-        if a1 in ABSTAIN and a2 in ABSTAIN:   # both abstain: settle holds the bill for Chris, so it is not settled
-            agree += 1
+        if a1 in ABSTAIN or a2 in ABSTAIN:   # either abstains: settle holds the bill for Chris (bar of 2026-12-16)
             held.append(f'held {b}: ' + (f'both readers {a1}' if a1 == a2 else f'reader 1 {a1}, reader 2 {a2}') + f'; Chris {v} ("{w}")')
             if v != 'cannot-read': ducked += 1
             continue
@@ -618,11 +619,12 @@ def calibrate():
         if a1 == v: right += 1
         else: misses.append(f'miss {b}: settled against Chris; reader 1 {r1}; reader 2 {r2}; Chris {v} ("{w}")')
     rate = lambda k, d: f'{k}/{d} = {100 * k / d:.1f}%' if d else f'{k}/0 = n/a'
-    ok = (settled >= MIN_EXAMINED and agree * 100 >= BAR * n and right * 100 >= BAR * settled and ducked * 100 <= MAX_DUCKED * n)
+    kept = n - len(held)   # reader-reader agreement is over the bills not held (bar of 2026-12-16)
+    ok = (settled >= MIN_EXAMINED and agree * 100 >= BAR * kept and right * 100 >= BAR * settled and ducked * 100 <= MAX_DUCKED * n)
     print(f'examined {n} (every bill in the truth file; a bill with a missing or malformed reader file is examined and not agreed)')
-    print(f'reader-reader agreement: {rate(agree, n)} (denominator: every examined bill)')
+    print(f'reader-reader agreement: {rate(agree, kept)} (denominator: the {kept} examined bill(s) not held; a missing or malformed reader file counts against it)')
     print(f'reader-Chris agreement: {rate(right, settled)} (denominator: the {settled} bill(s) the readers settled, both valid and equal and not cannot-read; splits, no verdicts and held bills are not in it)')
-    print(f'held: {len(held)} (both readers cannot-read: the bill stays flagged for Chris, as settle does); '
+    print(f'held: {len(held)} (a reader abstained, cannot-read or ask-chris: the bill stays flagged for Chris, as settle does); '
           f'{rate(ducked, n)} of the examined bills held where Chris gave a reading (at most {MAX_DUCKED}%)')
     for h in held: print(h)
     for m in misses: print(m)

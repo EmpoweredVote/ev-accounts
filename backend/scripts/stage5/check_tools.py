@@ -1684,7 +1684,7 @@ def bill_readers_calibrate_holds_bills_both_readers_cannot_read(t):
         for n in (1, 2): reader_answer(D, b, n, 'cannot-read' if i < 2 else 'rung 3', 'q')
     open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
     p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
-    assert p.returncode == 0 and re.search(r'reader.reader[^\n]*32/32', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
+    assert p.returncode == 0 and re.search(r'reader.reader[^\n]*30/30', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
     assert re.search(r'held: 2\b', p.stdout) and 'held XX-HB-1-2025: both readers cannot-read; Chris rung 3' in p.stdout and 'miss ' not in p.stdout, p.stdout
 
 
@@ -1701,7 +1701,7 @@ def bill_readers_calibrate_needs_30_and_95(t):
             rows.append(f'{b}\t{"rung 9" if bad_truth and i == 0 else v}\tChris said {i}')
             if i in missing: reader_answer(D, b, 1, v, 'q'); continue
             a1 = ('rung 1' if v != 'rung 1' else 'rung 2') if i in against else v
-            reader_answer(D, b, 1, a1, 'q'); reader_answer(D, b, 2, 'cannot-read' if i in split else a1, 'q')
+            reader_answer(D, b, 1, a1, 'q'); reader_answer(D, b, 2, 'rung 5' if i in split else a1, 'q')
         open(f'{D}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
         return run('bill_readers.py', 'calibrate', '--truth', f'{D}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
     p = case('ok30', 30); assert p.returncode == 0 and re.search(r'examined 30\b', p.stdout), p.stdout
@@ -1709,7 +1709,7 @@ def bill_readers_calibrate_needs_30_and_95(t):
     p = case('few', 29); assert p.returncode == 1 and re.search(r'examined 29\b', p.stdout), p.stdout
     p = case('split', 30, split=(3, 4)); assert p.returncode == 1 and re.search(r'reader.reader[^\n]*28/30', p.stdout), p.stdout
     assert re.search(r'reader.Chris[^\n]*28/28', p.stdout), 'the Chris rate is over the bills the readers settled, never over the splits'
-    for b in ('XX-HB-4-2025', 'XX-HB-5-2025'): assert re.search(rf'miss[^\n]*{b}[^\n]*cannot-read', p.stdout), (b, p.stdout)
+    for b in ('XX-HB-4-2025', 'XX-HB-5-2025'): assert re.search(rf'miss[^\n]*{b}[^\n]*rung 5', p.stdout), (b, p.stdout)
     p = case('against', 30, against=(6, 7)); assert p.returncode == 1 and re.search(r'reader.Chris[^\n]*28/30', p.stdout), p.stdout
     assert re.search(r'miss[^\n]*XX-HB-7-2025[^\n]*rung 1[^\n]*rung 1[^\n]*no-rung', p.stdout), p.stdout
     p = case('edge', 40, against=(6, 7)); assert p.returncode == 0 and re.search(r'reader.Chris[^\n]*38/40 = 95', p.stdout), p.stdout
@@ -1758,8 +1758,8 @@ def bill_readers_calibrate_counts_settled_bills_and_caps_ducked_ones(t):
         open(f'{D}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
         return run('bill_readers.py', 'calibrate', '--truth', f'{D}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
     p = case('review-case', 30, ducked=29); assert p.returncode == 1 and 'settled >= 30 (now 1)' in p.stdout, p.stdout
-    p = case('at-cap', 40, ducked=4); assert p.returncode == 0 and re.search(r'4/40 = 10\.0% of the examined bills held', p.stdout), p.stdout
-    p = case('over-cap', 40, ducked=5); assert p.returncode == 1 and re.search(r'5/40 = 12\.5%', p.stdout) and 'NOT YET' in p.stdout, p.stdout
+    p = case('at-cap', 40, ducked=10); assert p.returncode == 0 and re.search(r'10/40 = 25\.0% of the examined bills held', p.stdout), p.stdout
+    p = case('over-cap', 40, ducked=11); assert p.returncode == 1 and re.search(r'11/40 = 27\.5%', p.stdout) and 'NOT YET' in p.stdout, p.stdout
     p = case('chris-too', 40, both_unread=8); assert p.returncode == 0 and re.search(r'0/40 = 0\.0% of the examined', p.stdout), p.stdout
 
 
@@ -1850,9 +1850,27 @@ def bill_readers_both_ask_chris_holds_the_bill_and_asks_him(t):
 
 
 @check
+def bill_readers_one_abstain_holds_the_bill_as_a_question(t):
+    """Bar of 2026-12-16 (practice sheet Q7 A): one reader abstains (ask-chris or cannot-read) and the other answers:
+    the bill comes to Chris as a question (held, flag stays), not as a bill-split."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
+    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
+    D = f'{t}/readers'
+    reader_answer(D, 'XX-HB-5-2025', 1, 'ask-chris', '', reasoning='The old fee is not shown.')
+    reader_answer(D, 'XX-HB-5-2025', 2, 'rung 4', 'q', reasoning='A cheaper renewal.')
+    p = run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
+    assert p.returncode == 0 and 'held XX-HB-5-2025' in p.stdout and 'split' not in p.stdout.split('\n')[0], p.stdout
+    r = json.load(open(T))['bills']['XX-HB-5-2025']
+    assert r['flag'].strip() and r['readers']['answer'] == 'ask-chris', r
+    L = wl_lines(R); assert len(L) == 1 and L[0]['kind'] == 'question', L
+    assert 'The old fee is not shown.' in L[0]['what'] and 'A cheaper renewal.' in L[0]['what'], L[0]['what']
+
+
+@check
 def bill_readers_calibrate_holds_bills_both_readers_ask_chris_about(t):
-    """calibrate reads ask-chris as it reads cannot-read: both readers abstaining is agreement and the bill is held, not
-    settled; one abstaining and one answering is a split. A truth value of ask-chris is refused (Chris answers)."""
+    """calibrate reads ask-chris as it reads cannot-read. Bar of 2026-12-16 (Chris, practice sheet Q7 A): a bill where
+    either reader abstains comes to Chris, so it is held, not settled and not a split; reader-reader agreement is over
+    the bills not held. A truth value of ask-chris is refused (Chris answers)."""
     os.makedirs(t); D = f'{t}/r'; rows = ['bill\tchris_answer_value\tchris_words']
     for i in range(33):
         b = f'XX-HB-{i + 1}-2025'; rows.append(f'{b}\trung 3\tChris said {i}')
@@ -1860,10 +1878,10 @@ def bill_readers_calibrate_holds_bills_both_readers_ask_chris_about(t):
         for n in (1, 2): reader_answer(D, b, n, a[n - 1], 'q')
     open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
     p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
-    assert re.search(r'reader.reader[^\n]*32/33', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
-    assert re.search(r'held: 2\b', p.stdout) and 'held XX-HB-1-2025: both readers ask-chris' in p.stdout, p.stdout
+    assert re.search(r'reader.reader[^\n]*30/30', p.stdout) and re.search(r'reader.Chris[^\n]*30/30', p.stdout), p.stdout
+    assert re.search(r'held: 3\b', p.stdout) and 'held XX-HB-1-2025: both readers ask-chris' in p.stdout, p.stdout
     assert 'held XX-HB-2-2025: reader 1 ask-chris, reader 2 cannot-read' in p.stdout, p.stdout
-    assert re.search(r'miss XX-HB-3-2025: readers split; reader 1 ask-chris', p.stdout), p.stdout
+    assert 'held XX-HB-3-2025: reader 1 ask-chris, reader 2 rung 3' in p.stdout and 'miss ' not in p.stdout, p.stdout
     open(f'{t}/bad.tsv', 'w').write('bill\tchris_answer_value\tchris_words\nXX-HB-1-2025\task-chris\tx\n')
     p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/bad.tsv', '--dir', D, '--rungs', '5', ok=False)
     assert p.returncode == 2 and 'ask-chris' in p.stderr, p.stderr
