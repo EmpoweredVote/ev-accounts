@@ -72,6 +72,22 @@ const proposeSchema = z.object({
   stances: z.array(z.object({
     value: z.number().int().min(1).max(5),
     text: z.string().trim().min(1).max(1000),
+    // 🔴 THE READER-FACING DETAIL, AND LEAVING IT OUT OF THIS SCHEMA SILENTLY DELETED IT.
+    // `admin_propose_topic_revision` has accepted all three since CA_0015 — its `p_stances`
+    // is documented `[{value, text, description?, supporting_points?, example_perspectives?}]`
+    // and its INSERT writes all six columns. This schema listed two of them, and a zod object
+    // STRIPS what it does not list, so a proposal that carried the detail lost it here, before
+    // the service ever saw it. Nothing errored: a detail-less stance is rendered as a flat,
+    // non-interactive card by design, so the loss looked like an editorial choice.
+    // Measured on production 2026-12-15: revision 1 carries the detail on 36 of 64 topics;
+    // revisions 2, 4, 5 and 6 carry it on NONE. Only revision 3 has any (6), restored by
+    // hand-written migrations (CA_0053, CA_0055, CA_0059), not through this route.
+    // The caps are this API's own — the columns are uncapped TEXT and TEXT[]. They are set
+    // from what the corpus actually holds (longest description 770 chars; at most 3 points
+    // and 3 examples per rung; longest item 281 chars), with room to grow.
+    description: z.string().trim().min(1).max(2000).nullish(),
+    supporting_points: z.array(z.string().trim().min(1).max(500)).max(10).optional(),
+    example_perspectives: z.array(z.string().trim().min(1).max(500)).max(10).optional(),
   })).length(5),
   rationale: z.string().trim().min(1).max(4000),
   public_note: z.string().trim().min(1).max(4000),
