@@ -1338,6 +1338,46 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a ban on carrying one type of magazine or gun outside home, when owning it stays legal, rung 2 or rung 3?
 - **Ruling:** I say go with the recommendations
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-type-carry-ban-rung3.
+### gun-policy — exam 53, held CA-AB-1057-2021
+- **Question:** On gun-policy, is adding items that people already barred may not have a rung act?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-barred-more-items.
+### gun-policy — exam 53, held CA-AB-876-2021, MD-SB-830-2026
+- **Question:** On gun-policy, where do handgun-roster rules sit: identification marks and safety tests?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-roster-marks-vs-tests.
+### gun-policy — exam 53, held OR-HB-4145-2026, UT-SB-14-2025
+- **Question:** On gun-policy, is changing when an enacted law starts or ends a rung act?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-timing-changes.
+### gun-policy — exam 53, held OR-SB-527-2023
+- **Question:** On gun-policy, is letting private sellers choose to refuse some buyers a rung act?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-seller-option.
+### gun-policy — exam 53, held HI-HB-279-2025
+- **Question:** On gun-policy, is a rule that gun parts stay at home except in transit a rung act?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-parts-place-to-keep.
+### gun-policy — exam 53, held MS-HB-1086-2018, MS-HB-524-2019
+- **Question:** On gun-policy, is barring public employers from banning carry by their licensed employees rung 4?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-public-employees-carry.
+### gun-policy — exam 53, held SD-HB-1114-2026
+- **Question:** On gun-policy, is reporting to the background-check system people no law bars a rung act?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-nics-report-not-barred.
+### gun-policy — exam 53, held UT-HB-183-2025
+- **Question:** On gun-policy, is naming a group as barred rung 3 when the bill calls it a clarification?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-named-group-clarified.
+### gun-policy — exam 53, split SD-HB-1054-2019
+- **Question:** On gun-policy, is exempting one class of vehicle from the unloaded-and-cased rule rung 4?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-vehicle-class-exemption.
+### gun-policy — exam 53, miss FL-S-406-2026
+- **Question:** On gun-policy, is a place ban extended from licence holders to every person carrying rung 3?
+- **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-place-ban-new-carriers.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
