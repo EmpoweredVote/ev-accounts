@@ -13,7 +13,7 @@
  */
 import type { PoolClient } from 'pg';
 import { parseCsv } from './mnMemberIds.js';
-import { matchState, parseOpenStatesCsv, type Holder, type IdRow } from './legislatorSeatMatch.js';
+import { matchState, parseOpenStatesCsv, type Holder, type IdRow, type OsPerson } from './legislatorSeatMatch.js';
 
 export const osUrl = (st: string) => `https://data.openstates.org/people/current/${st}.csv`;
 
@@ -21,6 +21,11 @@ async function fetchText(url: string): Promise<string> {
   const res = await fetch(url, { headers: { 'user-agent': 'EmpoweredVoteBot (+https://empowered.vote)' }, signal: AbortSignal.timeout(60_000) });
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   return res.text();
+}
+
+/** One state's Open States current file, parsed. Throws when it cannot be read. */
+export async function readOpenStatesRoster(st: string): Promise<OsPerson[]> {
+  return parseOpenStatesCsv(parseCsv(await fetchText(osUrl(st))));
 }
 
 export interface MemberIdSyncOptions { apply: boolean; states?: string[]; log?: (line: string) => void }
@@ -31,6 +36,8 @@ export interface MemberIdSyncResult {
   /** States whose Open States file could not be read: no verdict for them. */
   blind: string[];
   written: boolean;
+  /** Each state's Open States file as read (non-empty only), for the health check's gap split (memberIdHealth.ts). */
+  rosters: Map<string, OsPerson[]>;
 }
 
 export async function syncMemberIds(
@@ -70,13 +77,15 @@ export async function syncMemberIds(
     const upgrades: (IdRow & { state: string })[] = []; // same row, made by name before; the seat match confirms it
     const conflicts: string[] = [];
     const blind: string[] = [];
+    const rosters = new Map<string, OsPerson[]>();
     log('state  holders  matched  new  problems');
     for (const st of [...holders.keys()].sort()) {
       let people;
-      try { people = parseOpenStatesCsv(parseCsv(await fetchText(osUrl(st)))); } catch (e) {
+      try { people = await readOpenStatesRoster(st); } catch (e) {
         log(`${st.padEnd(5)}  NO VERDICT: ${(e as Error).message}`); blind.push(st); continue;
       }
       if (!people.length) { log(`${st.padEnd(5)}  NO VERDICT: Open States file is empty`); blind.push(st); continue; }
+      rosters.set(st, people);
       const res = matchState(st, holders.get(st)!, people);
       const add = res.rows.filter((r) => !have.has(`${r.politicianId}|${r.idType}|${r.idValue}`));
       for (const r of res.rows) if (have.get(`${r.politicianId}|${r.idType}|${r.idValue}`) === 'name') upgrades.push({ ...r, state: st });
@@ -93,7 +102,7 @@ export async function syncMemberIds(
     for (const c of conflicts) log(`CONFLICT (skipped): ${c}`);
     if (upgrades.length) log(`confirmed by seat: ${upgrades.length} existing name-matched row(s) → match_method '${upgrades[0].matchMethod}'`);
     log(`new rows: ${fresh.length}${apply ? '' : ' (dry run: nothing written)'}`);
-    const result = { fresh, confirmed: upgrades.length, conflicts, blind, written: false };
+    const result = { fresh, confirmed: upgrades.length, conflicts, blind, written: false, rosters };
     if (!apply || (!fresh.length && !upgrades.length)) return result;
 
     await client.query('BEGIN');
