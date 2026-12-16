@@ -496,6 +496,32 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
     expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, ids_on_two_people: 4 }), run(dec6, null)] })).toEqual([]);
   });
 
+  // The Open States gap split (job-health 2026-12-16): 259 → 286 was Open States not yet publishing the November
+  // winners, which nobody can act on. Only "Open States lists them, we did not link them" alerts.
+  describe('the Open States gap split', () => {
+    const split = { ...standing, state_legislators_no_openstates: 286, state_legislators_openstates_unlinked: 142, state_legislators_waiting_on_openstates: 144 };
+    const was = run(dec6, split);
+
+    it('is silent when only the waiting-on-Open-States count rises (and the total with it)', () => {
+      const lag = { ...split, state_legislators_no_openstates: 290, state_legislators_waiting_on_openstates: 148 };
+      expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, lag), was] })).toEqual([]);
+    });
+
+    it('flags a rise in the gaps Open States lists, with the action, and not the total as well', () => {
+      const ours = { ...split, state_legislators_no_openstates: 287, state_legislators_openstates_unlinked: 143 };
+      const ex = { state_legislators_openstates_unlinked: ['Jane Smith (ME HD 12)'] };
+      const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, ours, ex), was] });
+      expect(problems).toHaveLength(1);
+      expect(problems[0].what).toMatch(/^sitting state legislators Open States lists but we have not linked .*sync-member-ids\.ts.* rose from 142 to 143 .*\(new: Jane Smith \(ME HD 12\)\)$/);
+    });
+
+    it('the week the split first appears, the total still alerts (no silent week waiting for a baseline)', () => {
+      const first = { ...split, state_legislators_no_openstates: 290 };
+      const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, first), run(dec6, { ...standing, state_legislators_no_openstates: 286 })] });
+      expect(problems.map((p) => p.what.split(' rose ')[0])).toEqual(['sitting state legislators with no trusted Open States id']);
+    });
+  });
+
   it('reports each risen count on its own line', () => {
     const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, ids_on_two_people: 1, congress_no_bioguide: 2 }), last] });
     expect(problems.map((p) => p.what.split(' rose ')[0])).toEqual([

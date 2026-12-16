@@ -139,11 +139,24 @@ export interface MemberIdHealthRun {
   examples: Record<string, string[]>;
 }
 
+/**
+ * Member-id counts that never alert: nobody can act on them (memory alerts-only-when-actionable). Open States
+ * publishes new legislators days or weeks after they are seated, and the sync links them on its own when it does.
+ * The total (no_openstates) is quiet only when BOTH runs carry the split, so the week the split first appears the
+ * total still alerts instead of nothing alerting while the new count waits for its baseline.
+ */
+export const MEMBER_ID_LOG_ONLY = ['state_legislators_waiting_on_openstates'];
+const MEMBER_ID_SPLIT_TOTAL = { total: 'state_legislators_no_openstates', part: 'state_legislators_openstates_unlinked' };
+
 /** What each member-id health count is, as a person would say it. `name_rows:<type>` is built from the type. */
 export const MEMBER_ID_HEALTH_LABELS: Record<string, string> = {
   ids_on_two_people: 'outside ids held by two people (the unique index uq_leg_id_map_type_value should refuse this)',
   people_two_ids_one_type: 'people holding two ids of one type',
   state_legislators_no_openstates: 'sitting state legislators with no trusted Open States id',
+  state_legislators_openstates_unlinked: 'sitting state legislators Open States lists but we have not linked ' +
+    '(action: in backend/, run `npx tsx scripts/member-ids/sync-member-ids.ts --states <st>` and read its problems ' +
+    'for them; a conflict or a shared family name needs a manual row)',
+  state_legislators_waiting_on_openstates: 'sitting state legislators Open States does not list yet (logged only)',
   congress_no_bioguide: 'sitting members of Congress with no bioguide id',
   skipped_votes_not_loaded: 'people newly linked whose skipped past votes have not loaded (action: in backend/, run ' +
     '`npx tsx scripts/bill-history/fill-on-add.ts`, read the dry run, then add --apply)',
@@ -486,6 +499,7 @@ export function evaluate(input: {
   // (j) A member-id health count rose since the week before (ADR 0009 § 7). Standing counts are known backlogs and
   // never alert. A count the earlier run did not have is compared with 0 only when that run had the same family of
   // counts (a new `name_rows:<type>` is a rise from 0); a count added to the check later waits a week for its baseline.
+  // The Open States gap is split (MEMBER_ID_LOG_ONLY): only the part Open States already lists alerts.
   const [newestIds, previousIds] = input.memberIdHealthRuns ?? [];
   if (newestIds?.counts && previousIds?.counts) {
     const before = previousIds.counts;
@@ -495,6 +509,9 @@ export function evaluate(input: {
       const family = key.includes(':') ? key.split(':')[0] : null;
       const was = key in before ? before[key] : family !== null && families.has(family) ? 0 : null;
       if (was === null || !(cur > was)) continue;
+      if (MEMBER_ID_LOG_ONLY.includes(key)) continue;
+      const split = MEMBER_ID_SPLIT_TOTAL.part in newestIds.counts && MEMBER_ID_SPLIT_TOTAL.part in before;
+      if (key === MEMBER_ID_SPLIT_TOTAL.total && split) continue;
       const seen = new Set(previousIds.examples[key] ?? []);
       const fresh = (newestIds.examples[key] ?? []).filter((e) => !seen.has(e)).slice(0, 5);
       problems.push({

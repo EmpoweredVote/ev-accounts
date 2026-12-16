@@ -21,7 +21,20 @@
  *   state_legislators_no_openstates sitting state legislators with no trusted (seat, id_crosswalk, manual) openstates
  *                                  id. The same rows as the view essentials.legislator_member_id_gaps (CA_0402); the
  *                                  SQL is written out here so the control can point it at a tampered copy of the map
- *                                  (scripts/member-ids/id-health-control.ts checks the two agree).
+ *                                  (scripts/member-ids/id-health-control.ts checks the two agree). Logged; job-health
+ *                                  compares it only until both runs carry the split below.
+ *   state_legislators_openstates_unlinked  the part of that gap that IS OURS: the family name is in the state's Open
+ *                                  States current file (familyAgrees, any seat, either chamber), or the file was not
+ *                                  read. The seat match should have linked them; a rise alerts. The name is also
+ *                                  read from the record's email, for a surname change (openStatesListsName).
+ *   state_legislators_waiting_on_openstates  the rest: Open States does not list them yet (it still shows the
+ *                                  predecessor, or nobody). Nobody can act on it; it clears when Open States publishes
+ *                                  and the next sync links them. Logged, never alerts. After the November 2026
+ *                                  re-seating this was 144 of 286 (job-health 2026-12-16).
+ *                                  The split needs the files the sync read, so only runMemberIdsJob (and the control,
+ *                                  with its own files) produce these two counts. Matching the name anywhere in the
+ *                                  state, not only at the seat, is deliberate: a seat-spelling defect, a chamber move
+ *                                  or a namesake lands on the alerting side, never on the quiet one.
  *   congress_no_bioguide           sitting members of Congress (not the 'Candidate for …' placeholder seats, not DC's
  *                                  shadow senators) with no bioguide id of any match method.
  *   name_rows:<id_type>            rows made by name, per id type. Nothing treats them as links (memberIds.ts).
@@ -36,6 +49,7 @@
  */
 import type { Pool, PoolClient } from 'pg';
 import { syncMemberIds } from './memberIdSync.js';
+import { openStatesListsName, type OsPerson } from './legislatorSeatMatch.js';
 import { measureSkippedVotes } from './billHistory/skippedVotesCheck.js';
 
 type Db = Pick<PoolClient, 'query'> | Pick<Pool, 'query'>;
@@ -63,19 +77,28 @@ export interface MemberIdHealthTables {
   politicians?: string;
 }
 
+/** Each state's Open States current file, as the sync read it (lower-case postal code). A state not in it: not read. */
+export type OpenStatesRosters = Map<string, OsPerson[]>;
+
 const ident = /^[a-z_][a-z0-9_]*(\.[a-z_][a-z0-9_]*)?$/;
 
-export async function measureMemberIdHealth(db: Db, tables: MemberIdHealthTables = {}): Promise<MemberIdHealth> {
+export async function measureMemberIdHealth(
+  db: Db, tables: MemberIdHealthTables = {}, rosters?: OpenStatesRosters,
+): Promise<MemberIdHealth> {
   const map = tables.map ?? 'essentials.legislative_politician_id_map';
   const pol = tables.politicians ?? 'essentials.politicians';
   for (const t of [map, pol]) if (!ident.test(t)) throw new Error(`memberIdHealth: not a table name: ${t}`);
 
   const counts: Record<string, number> = {};
   const examples: Record<string, string[]> = {};
-  const listed = async (key: string, sql: string, params: unknown[] = []) => {
-    const { rows } = await db.query<{ label: string }>(sql, params);
-    counts[key] = rows.length;
-    examples[key] = rows.slice(0, EXAMPLES_PER_COUNT).map((r) => r.label);
+  const put = (key: string, labels: string[]) => {
+    counts[key] = labels.length;
+    examples[key] = labels.slice(0, EXAMPLES_PER_COUNT);
+  };
+  const listed = async <R extends { label: string }>(key: string, sql: string, params: unknown[] = []): Promise<R[]> => {
+    const { rows } = await db.query<R>(sql, params);
+    put(key, rows.map((r) => r.label));
+    return rows;
   };
 
   await listed('ids_on_two_people', `
@@ -90,9 +113,11 @@ export async function measureMemberIdHealth(db: Db, tables: MemberIdHealthTables
      GROUP BY m.politician_id, p.full_name, m.id_type
     HAVING count(*) FILTER (WHERE m.match_method IS DISTINCT FROM 'manual') > 1 ORDER BY 1`, [UNSTABLE_ID_TYPE]);
 
-  // The definition of essentials.legislator_member_id_gaps (CA_0402), against ${map}.
-  await listed('state_legislators_no_openstates', `
-    SELECT DISTINCT p.full_name || ' (' || upper(d.state) || ' ' || coalesce(d.label, d.district_type) || ')' AS label
+  // The definition of essentials.legislator_member_id_gaps (CA_0402), against ${map}. DISTINCT over the view's own
+  // columns (person, state, chamber, district), so the count is the view's row count.
+  const gaps = await listed<{ label: string; state: string; full_name: string }>('state_legislators_no_openstates', `
+    SELECT DISTINCT p.full_name || ' (' || upper(d.state) || ' ' || coalesce(d.label, d.district_type) || ')' AS label,
+           p.id, lower(d.state) AS state, p.full_name, d.district_type, d.label AS district
       FROM essentials.office_current_holder och
       JOIN essentials.offices o ON o.id = och.office_id
       JOIN essentials.districts d ON d.id = o.district_id
@@ -101,7 +126,12 @@ export async function measureMemberIdHealth(db: Db, tables: MemberIdHealthTables
        AND NOT EXISTS (
          SELECT 1 FROM ${map} m
           WHERE m.politician_id = p.id AND m.id_type = 'openstates' AND m.match_method IN ('seat', 'id_crosswalk', 'manual'))
-     ORDER BY 1`);
+     ORDER BY 1, 2`);
+  if (rosters) {
+    const split = splitOpenStatesGaps(gaps, rosters);
+    put('state_legislators_openstates_unlinked', split.unlinked);
+    put('state_legislators_waiting_on_openstates', split.waiting);
+  }
 
   // current_office_holders (the base view), not office_current_holder: see incumbency.ts on speed.
   await listed('congress_no_bioguide', `
@@ -123,6 +153,23 @@ export async function measureMemberIdHealth(db: Db, tables: MemberIdHealthTables
   return { counts, examples };
 }
 
+/**
+ * Each gap, by whether Open States lists the person yet. Listed (or the state's file not read, or empty: no verdict)
+ * is ours to fix; not listed is waiting on Open States. Labels keep their input order.
+ */
+export function splitOpenStatesGaps(
+  gaps: { label: string; state: string; full_name: string }[], rosters: OpenStatesRosters,
+): { unlinked: string[]; waiting: string[] } {
+  const unlinked: string[] = [];
+  const waiting: string[] = [];
+  for (const g of gaps) {
+    const people = rosters.get(g.state.toLowerCase());
+    const listedByOs = !people?.length || openStatesListsName(g.full_name, people);
+    (listedByOs ? unlinked : waiting).push(g.label);
+  }
+  return { unlinked, waiting };
+}
+
 /** The report as lines, for the job log and the control script. */
 export function formatMemberIdHealth(h: MemberIdHealth): string[] {
   return Object.keys(h.counts).sort().map((k) => {
@@ -141,7 +188,7 @@ export async function runMemberIdsJob(pool: Pool): Promise<void> {
   let health: MemberIdHealth | null = null;
   let healthError: string | null = null;
   try {
-    health = await measureMemberIdHealth(pool);
+    health = await measureMemberIdHealth(pool, {}, r.rosters);
     // Auto-fill on add (bill-history run 2, decision 1). A check that cannot run fails the health check: never a silent pass.
     const sv = await measureSkippedVotes(pool).catch((err: Error) => { throw new Error(`skipped-votes check: ${err.message}`); });
     health.counts.skipped_votes_not_loaded = sv.count;
