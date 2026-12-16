@@ -1318,6 +1318,26 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a limit, check or permit on buying ammunition a rung act?
 - **Ruling:** lets go with the recommendations
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-ammunition-limits-rung3.
+### gun-policy — pilot 2 Q2
+- **Question:** On gun-policy, is a carry notice or filing that lasts longer rung 4 (the holder must do less) or a paperwork change?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-notice-lasts-longer.
+### gun-policy — pilot 2 Q3
+- **Question:** On gun-policy, is a limit that reaches only students at school a rung 3 place ban?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-students-at-school.
+### gun-policy — pilot 2 Q4
+- **Question:** On gun-policy, is a rule that a child may use a gun only under adult supervision a rung act?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-child-supervision.
+### gun-policy — pilot 2 Q5
+- **Question:** On gun-policy, does a limit reaching one age group in one kind of place make a bill two-way?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-narrow-age-place-limit.
+### gun-policy — pilot 2 Q6
+- **Question:** On gun-policy, is a ban on carrying one type of magazine or gun outside home, when owning it stays legal, rung 2 or rung 3?
+- **Ruling:** I say go with the recommendations
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-type-carry-ban-rung3.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
