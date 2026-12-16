@@ -36,6 +36,9 @@ Moved here from the root `CLAUDE.md` (2026-11-12). The officeholder occupancy ru
 - 🔴🔴 **PROD AUTHENTICATES AS `ev_api`, AND A SUPABASE PASSWORD RESET ROTATES `postgres` ONLY.** So
   the break you will see is a **mismatched username**, not an expired secret. **Test a credential
   against a DATA endpoint** — `/api/health` touches no data and passes with a dead database.
+  - 🔴 **A `postgres` reset also breaks every COPY of `backend/.env`.** The weekly record-topics run on the Mac
+    reads its own, `~/ev-record-topics/checkout/backend/.env`: copy the new file in and run its queue count
+    (`backend/scripts/record-topics/weekly-mac/README.md`). Missed on 2026-12-13; found 9 days later.
 - 🔴 **`districts.geo_id` IS A LOOKUP KEY, SO AN EMPTY ONE IS A KEY NOTHING CAN EVER MATCH.** A
   district with `geo_id = ''` is invisible to every `geo_id`-keyed read — today that is the
   `government_bodies` join in `DISTRICT_SELECT_FIELDS`, which simply never fires for it. The seats
