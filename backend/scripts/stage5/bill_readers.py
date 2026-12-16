@@ -144,6 +144,90 @@ def pair(folder, bill, rungs):
     return (None if bad else [d for d, _ in got]), bad
 
 
+def sort_pair(ans, bad):
+    """G0 of the decision checker (spec 2026-12-16 §4.1), shared with calibrate: (kind, answer) for two reader answers
+    as `pair` returns them. kind: agree (both the same valid answer, neither abstains), split, abstain (either says
+    ask-chris, or one cannot-read), cannot-read (both), no-verdict (a file missing or malformed)."""
+    if ans is None: return 'no-verdict', None
+    a1, a2 = ans[0]['answer'], ans[1]['answer']
+    if a1 == a2 == 'cannot-read': return 'cannot-read', 'cannot-read'
+    if a1 in ABSTAIN or a2 in ABSTAIN: return 'abstain', None
+    if a1 != a2: return 'split', None
+    return 'agree', a1
+
+
+# ---- the re-ordered prompt for reader 2 (decision checker spec §4.1: stability under a re-read) ----
+
+def reorder_template(T):
+    """The reader template with "## The bill" (through the cited-law block) moved before "## The rulings that apply"."""
+    a, b, c = T.index('## The rulings that apply'), T.index('## The bill'), T.index('## What to answer')
+    if not a < b < c: die(f'{TEMPLATE}: the rulings, the bill and what to answer are not in that order')
+    return T[:a] + T[b:c] + T[a:b] + T[c:]
+
+
+def _groups(section):
+    """(heading, groups) of one rulings section. heading: the "## " line. A group is a lead-in (column-0 lines that are
+    not bullets, such as "Indiana rulings (runner, 2026-10-31), applied:", with any column-0 line that continues it)
+    and the bullets after it; a bullet is a "- " line with its indented continuation lines. A section that starts with
+    bullets has a group with an empty lead-in."""
+    heading, groups = '', []
+    for l in section.split('\n'):
+        if l.startswith('## ') and not heading and not groups: heading = l; continue
+        if not l.strip(): continue
+        if l.startswith('- '):
+            if not groups: groups.append([[], []])
+            groups[-1][1].append([l])
+        elif l[:1] in (' ', '\t') and groups and groups[-1][1]: groups[-1][1][-1].append(l)
+        elif groups and not groups[-1][1]: groups[-1][0].append(l)
+        else: groups.append([[l], []])
+    return heading, groups
+
+
+def _render(heading, groups):
+    out = [heading, ''] if heading else []
+    for lead, bullets in groups:
+        out += lead + ['\n'.join(b) for b in bullets] + ['']
+    return '\n'.join(out)
+
+
+def reverse_rulings(text):
+    """The rulings text with its sections in reverse order, the groups of each section reversed, and the bullets of
+    each group reversed (a lead-in stays first in its group)."""
+    secs = [x for x in re.split(r'(?m)^(?=## )', text) if x.strip()]
+    out = []
+    for sec in reversed(secs):
+        heading, groups = _groups(sec)
+        out.append(_render(heading, [[lead, list(reversed(bullets))] for lead, bullets in reversed(groups)]))
+    return '\n'.join(out).strip()
+
+
+# ---- leave one out (decision checker spec §5.1: the replay on Chris's past answers) ----
+
+OTHER_BILL = re.compile(r'\b[A-Z]{2}-[A-Z]+-\d+-\d{4}\b|(?<![A-Za-z0-9])(?:H\.?\s?[BFJRC]?\.?|S\.?\s?[BFJRC]?\.?|AB|LD|SJR|HJR|SCR|HCR)\s?-?\d{1,5}(?!\d)')
+
+
+def leave_out(secs, bill, state_tag):
+    """(sections, record) with what holds Chris's answer on `bill` left out: the bill's own state section (its stop-1
+    notes) entirely; in the rest, a bullet or lead-in that names the bill and no other bill is dropped (the rule exists
+    only because of the bill); one that names it among others keeps its wording with the bill blanked (fix round 3)."""
+    pat = bill_pattern(bill); kept, dropped, redacted, gone_state = [], [], [], False
+    def one(txt):
+        if not pat.search(txt): return txt
+        if OTHER_BILL.search(pat.sub(' ', txt)): redacted.append(txt); return redact_bill(txt, pat)
+        dropped.append(txt); return None
+    for sec in secs:
+        first = sec.splitlines()[0] if sec else ''
+        if state_tag in first: gone_state = True; continue
+        heading, groups = _groups(sec); new = []
+        for lead, bullets in groups:
+            l = one('\n'.join(lead)) if lead else ''
+            bs = [x for x in (one('\n'.join(b)) for b in bullets) if x is not None]
+            new.append([[l] if l else [], [[x] for x in bs]])
+        kept.append(_render(heading, new))
+    stratum = 'shared' if redacted else 'sole' if dropped else 'clean'
+    return kept, {'bill': bill, 'state_section_dropped': gone_state, 'dropped_lines': dropped, 'redacted_lines': redacted, 'stratum': stratum}
+
+
 def unit_of(table_path):
     st = opt('--state') or (re.match(r'bill-table-([a-z]{2})\.json$', os.path.basename(table_path)) or [None, None])[1]
     if not st: die('the unit comes from --state xx or a table named bill-table-<xx>.json')
@@ -518,6 +602,10 @@ def prompts():
     mine = '{federal}' if xx == 'us' else f'state:{xx}'
     secs = [s for s in re.split(r'(?m)^(?=## )', open(sheet).read()) if s.startswith('## ') and ('{all}' in s.splitlines()[0] or mine in s.splitlines()[0])]
     flagged = sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip())
+    lo = opt('--leave-out')   # decision checker spec §5.1: one bill, its own state section and sole lines left out
+    if lo:
+        if lo not in flagged: die(f'--leave-out {lo}: not a flagged bill of {opt("--table")}. Nothing written.')
+        flagged = [lo]; secs, lo_rec = leave_out(secs, lo, mine)
     runner = [b for b in flagged if for_the_runner(table['bills'][b])]
     flagged = [b for b in flagged if b not in runner]
     gone = [b for b in flagged if b not in paths]
@@ -547,9 +635,10 @@ def prompts():
         if open_keys: unlooked.append(f'cited law not looked up for {b}: {", ".join(open_keys)}. Run cited_law.py needs / locate / prove first.')
         vals['CITED'] = scrub(cited)
         texts = {}
-        for n in (1, 2):
-            vals['OUT'] = os.path.join(out, b, f'reader-{n}.json')
-            texts[n] = fill(T, vals)
+        vals['OUT'] = os.path.join(out, b, 'reader-1.json'); texts[1] = fill(T, vals)
+        # reader 2 reads the same prompt re-ordered: the bill first, the rulings reversed (decision checker spec §4.1)
+        r2 = scrub(redact_bill(reverse_rulings('\n'.join(secs)), pat).strip(), True) or '(none)'
+        texts[2] = fill(reorder_template(T), {**vals, 'RULINGS': r2, 'OUT': os.path.join(out, b, 'reader-2.json')})
         why = (row.get('why') or '').strip()
         # the bill may be named only in its own section (id, title, text, the file to write): render without those
         rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
@@ -568,6 +657,7 @@ def prompts():
         for n, text in texts.items():
             f = os.path.join(out, b, f'reader-{n}.md'); open(f, 'w').write(text)
             jobs.append(f'read-{b}-{n}\t{f}\topus\tWrite')
+        if lo: json.dump(lo_rec, open(os.path.join(out, b, 'leave-out.json'), 'w'), indent=1, ensure_ascii=False)
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, 'jobs.tsv'), 'w').write('\n'.join(jobs) + '\n')
     print('\n'.join(jobs))

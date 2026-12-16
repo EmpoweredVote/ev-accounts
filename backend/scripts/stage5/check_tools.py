@@ -1594,7 +1594,8 @@ def bill_readers_prompts_hold_no_people_and_no_guess(t):
     p = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
     for b in ('XX-HB-1-2025', 'XX-HB-2-2025'):
         a, z = open(f'{D}/{b}/reader-1.md').read(), open(f'{D}/{b}/reader-2.md').read()
-        assert a.replace('reader-1.json', 'reader-2.json') == z, 'the two prompts differ only in the file each writes'
+        same = lambda x, f: sorted(l for l in x.replace(f, 'X').splitlines() if l.strip())
+        assert same(a, 'reader-1.json') == same(z, 'reader-2.json'), 'reader 2 holds the same lines, re-ordered (decision checker §4.1)'
         for text in (a, z):
             for bad in ('Quillfeather', 'p-7f3a9c01', 'Marrowgate', 'p-2b8e4d77', RD_WHY, 'AUTHOR-GUESS', 'OTHER-READER-SENTINEL', 'rung 4', 'Best answer',
                         'YLAND-ONLY-NOTE', '{{'):
@@ -2123,6 +2124,90 @@ def bill_readers_prompts_redact_the_bill_in_rulings_lines(t):
 
 
 @check
+def bill_readers_reader2_reads_a_reordered_prompt(t):
+    """Decision checker spec 4.1: reader 2 reads the same prompt re-ordered (the bill before the rulings, the rulings
+    reversed), so two readers who agree are stable under a re-read. Same content, same blindness."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    open(f'{S5}/coder-rulings.md', 'a').write('\n## More {all}\n\n- [g.first] FIRST-RULE.\n- [g.second] SECOND-RULE.\n')
+    D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    a, z = open(f'{D}/XX-HB-1-2025/reader-1.md').read(), open(f'{D}/XX-HB-1-2025/reader-2.md').read()
+    assert a != z.replace('reader-2.json', 'reader-1.json'), 'reader 2 is re-ordered, not a copy'
+    assert a.index('## The rulings that apply') < a.index('## The bill'), 'reader 1 as before'
+    assert z.index('## The bill') < z.index('## The rulings that apply'), 'reader 2: the bill first'
+    assert a.index('FIRST-RULE') < a.index('SECOND-RULE') and z.index('SECOND-RULE') < z.index('FIRST-RULE'), 'reader 2: rulings reversed'
+    same = lambda x, f: sorted(l for l in x.replace(f, 'X').splitlines() if l.strip())
+    assert same(a, 'reader-1.json') == same(z, 'reader-2.json'), 'the same lines, re-ordered'
+    for bad in ('Quillfeather', 'p-7f3a9c01', RD_WHY, 'YLAND-ONLY-NOTE'): assert bad not in z, bad
+
+
+def br_module():
+    sys.path.insert(0, TOOLS); import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    return br
+
+
+LO_SHEET = ['## General {all}\n\n- XX-SB-915-2025 alone is direction only: SOLE-SENTINEL.\n  continued: SOLE-CONT.\n'
+            '- Fee rules: XX-HB-3-2024 and S.B. 915 are rung 3: SHARED-SENTINEL.\n- An unrelated rule: KEEP-SENTINEL.\n',
+            '## Xland notes {state:xx}\n\n- Runner answers: STATE-SENTINEL.\n']
+
+
+@check
+def leave_out_drops_state_section_and_sole_lines(t):
+    """Spec 5.1: the replay leaves out the bill's own state section, drops a {all} line (with its continuation) that names
+    only the bill, and keeps a line naming it among others with the bill blanked."""
+    br = br_module()
+    secs, rec = br.leave_out(LO_SHEET, 'XX-SB-915-2025', 'state:xx')
+    out = '\n'.join(secs)
+    for gone in ('SOLE-SENTINEL', 'SOLE-CONT', 'STATE-SENTINEL', 'S.B. 915', 'XX-SB-915-2025'): assert gone not in out, gone
+    for kept in ('SHARED-SENTINEL', 'KEEP-SENTINEL', 'XX-HB-3-2024 and [a bill] are rung 3'): assert kept in out, kept
+    assert rec['state_section_dropped'] and rec['stratum'] == 'shared' and len(rec['dropped_lines']) == 1 and len(rec['redacted_lines']) == 1, rec
+
+
+@check
+def leave_out_reads_every_form_of_the_bill(t):
+    """Review focus 1: a line naming the bill only as "S.B. 915" among other bills counts as naming it."""
+    br = br_module()
+    secs, rec = br.leave_out(['## G {all}\n\n- S.B. 915 and HB 3 move together: FORMS.\n'], 'XX-SB-915-2025', 'state:xx')
+    assert rec['stratum'] == 'shared' and '[a bill] and HB 3' in '\n'.join(secs), (rec, secs)
+    secs, rec = br.leave_out(['## G {all}\n\n- SB915 alone: ONLY.\n'], 'XX-SB-915-2025', 'state:xx')
+    assert rec['stratum'] == 'sole' and 'ONLY' not in '\n'.join(secs), rec
+
+
+@check
+def leave_out_clean_when_named_nowhere(t):
+    br = br_module()
+    secs, rec = br.leave_out(LO_SHEET, 'XX-HB-77-2025', 'state:xx')
+    assert rec['stratum'] == 'clean' and not rec['dropped_lines'] and not rec['redacted_lines'] and 'SOLE-SENTINEL' in '\n'.join(secs), rec
+    assert 'STATE-SENTINEL' not in '\n'.join(secs), 'the state section goes even when the bill is named nowhere'
+
+
+@check
+def bill_readers_prompts_leave_out_option(t):
+    """`prompts --leave-out <bill>` writes only that bill's prompts, without its state section, and leave-out.json."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--leave-out', 'XX-HB-1-2025')
+    assert not os.path.exists(f'{D}/XX-HB-2-2025'), 'only the named bill'
+    for n in (1, 2):
+        txt = open(f'{D}/XX-HB-1-2025/reader-{n}.md').read()
+        assert 'voted twice' not in txt and '[g.fees]' in txt, n
+    rec = json.load(open(f'{D}/XX-HB-1-2025/leave-out.json'))
+    assert rec['bill'] == 'XX-HB-1-2025' and rec['state_section_dropped'] and rec['stratum'] == 'clean', rec
+
+
+@check
+def sort_pair_kinds(t):
+    """G0's sort of two reader answers, shared by calibrate and the checker."""
+    br = br_module()
+    A = lambda a: {'answer': a}
+    assert br.sort_pair([A('rung 3'), A('rung 3')], []) == ('agree', 'rung 3')
+    assert br.sort_pair([A('no-rung'), A('no-rung')], []) == ('agree', 'no-rung')
+    assert br.sort_pair([A('rung 3'), A('rung 4')], []) == ('split', None)
+    assert br.sort_pair([A('ask-chris'), A('rung 4')], []) == ('abstain', None)
+    assert br.sort_pair([A('cannot-read'), A('rung 4')], []) == ('abstain', None)
+    assert br.sort_pair([A('cannot-read'), A('cannot-read')], []) == ('cannot-read', 'cannot-read')
+    assert br.sort_pair(None, ['reader-2.json missing']) == ('no-verdict', None)
+
+
+@check
 def bill_readers_redact_leaves_other_bills_full_ids_whole(t):
     """Step lesson 2026-12-13 (gun-policy 5-2): the short form of the bill being read also matched inside another bill's
     full id (reading ND-HB-1365-2025 turned IN-HB-1365-2023 into "IN-[a bill]-2023"). A full id of another bill, in
@@ -2150,9 +2235,10 @@ CR_FL_BILL, CR_FL_DATE = 'FL-H-1-2020', '2020-01-10'
 
 
 def cited_section(text):
-    """The {{CITED}} section of a reader prompt: from its heading to "## What to answer"."""
+    """The {{CITED}} section of a reader prompt: from its heading to the next "## " heading (reader 2's prompt puts the
+    rulings after it, decision checker §4.1)."""
     assert CR_HEAD in text, ('the law heading is in the prompt', text[-800:])
-    return text.split(CR_HEAD, 1)[1].split('## What to answer', 1)[0]
+    return re.split(r'(?m)^## ', text.split(CR_HEAD, 1)[1], 1)[0]
 
 
 def cited_readers_fixture(t, xx, bill, text, date=CR_FL_DATE):
