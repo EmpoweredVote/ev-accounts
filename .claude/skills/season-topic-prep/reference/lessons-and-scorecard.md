@@ -14,6 +14,7 @@ Every stage of `season-topic-prep` and every `research-stances` run ends with th
    | a step of the skill, for every topic | a lesson file in `.claude/skills/season-topic-prep/lessons/` |
    | a check that should have caught it earlier | a step lesson for that check set (`--stage` names the set, e.g. `batch-write`) |
    | the impact check (a `verify` miss, an overruled sign, an unwarned seat move) | a lesson file, as [rule-impact.md](rule-impact.md) "Apply, then learn" says |
+| a bill-reader miss (a calibration, a practice run, or Chris overturning a reader-settled bill) | the cause it belongs to, as [bill-reader-learning.md](bill-reader-learning.md) says, and one lesson file per run |
 
 3. The first four are edited in the same run. A step lesson is only filed: it records the run, what happened, and
    the change it suggests. File it with `npm run lessons -- add --topic <key> --stage <n> [--unit <u>] --what "<text>" --change "<text>"`
