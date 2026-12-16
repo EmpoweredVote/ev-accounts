@@ -232,8 +232,10 @@ Card A of `season-topic-prep` Stage 5, between A5 (`bill_table.py settle`) and t
 
 ```
 cited_law.py needs --flagged      → the needs list, and the citations with nothing on file
-wave.py <collector jobs>          → only for citations no store record, pattern or dead end covers
-cited_law.py prove                → store records and dead ends
+cited_law.py locate               → located records, and collector jobs for citations no store record, pattern or dead end covers
+wave.py <collector jobs>          → only if locate wrote jobs
+cited_law.py prove                → always: store records and dead ends
+  (repeat locate, the wave and prove until locate writes no jobs, two rounds at most)
 bill_readers.py prompts           → prompts with {{CITED}}
 ```
 
@@ -241,9 +243,13 @@ The same steps run for the third calibration, on the truth bills (`needs --truth
 
 **Spend (Chris, 2026-12-15).** The lookup is part of the skill, not a one-off: it runs whenever held bills cite
 sections nobody has looked up, and it spends without asking. There is no money cap. The only limit catches a bug:
-a run may make at most two collector runs per citation it set out to find (one try and one retry), counted from the
-`needs` list at the start. Going past it stops the step with a fault that names the citation, and nothing more is
-spent. A normal run can never reach it, since every citation gets its two tries.
+a run may make at most two collector runs per citation it set out to find (one try and one retry), counted per
+citation of the needs list, from the collector's result files in the run folder. Going past it stops the step with a
+fault that names the citation, and nothing more is spent. A normal run can never reach it, since every citation gets
+its two tries.
+
+*Wording changed at Chris's request, 2026-12-15:* how the runs are counted, and the steps above (`locate` and the
+repeat). The rule itself is unchanged: no money cap, spend without asking, two runs per citation.
 
 ## Left to the builder
 
