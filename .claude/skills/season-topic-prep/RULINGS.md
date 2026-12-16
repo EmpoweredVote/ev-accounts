@@ -1294,6 +1294,10 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a licence holder in a no-gun place who is only asked to leave a rung act?
 - **Ruling:** Go with your recs
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-asked-to-leave-rung4.
+### gun-policy — calibration 3 Q6
+- **Question:** On gun-policy, how is a bill read when its parts move both ways?
+- **Ruling:** Go with your recs, apply two-way
+- **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-bills.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
