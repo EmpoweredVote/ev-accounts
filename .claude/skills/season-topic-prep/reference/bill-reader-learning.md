@@ -11,7 +11,9 @@ reasons. Lessons 2026-12-13-gun-policy-5-3, 2026-12-16-gun-policy-5-1 and 5-2.
 
 ## 1. Class every miss by the readers' own reasoning
 
-Read both readers' `reasoning` (the reader file; `calibrate` prints it on each miss). Put each miss in one cause:
+Read both readers' `reasoning` (the reader file; `calibrate` prints it on each miss). When Chris changes the rung of a
+reader-settled bill, `bill_table.py settle` files the step lesson itself and logs it in `<stage5>/reader-overturns.tsv`;
+class it the same way. Put each miss in one cause:
 
 | Cause | Sign in the reasoning | Where the fix goes |
 |---|---|---|
@@ -27,10 +29,17 @@ answer without his word.
 
 ## 2. Keep the answer key current
 
-After any batch of new rulings, before the next scored run, check the truth file against them: for each ruling, the
-kinds of act it names; then every truth bill whose table text names such an act, read by hand; then every reader
-answer that cites the ruling and differs from the truth. Watch the text screen fail on known cases first. The method
-and its scripts: `.planning/research/bill-reader-calibration/ANSWER-KEY-AUDIT.md`.
+After any batch of new rulings, before the next scored run, run the audit from `backend/`:
+
+```
+python3 -I scripts/stage5/answer_key_audit.py --truth <truth tsv> --stage5 <stage5> [--pre <pre-stop-1 tables>] \
+  --rulings <new ids> --readers <run folders…> [--patterns <json> --controls <tsv>] --out <json>
+```
+
+It lists truth answers the current table already contradicts (stale), reader answers that cite a new ruling and
+differ from the truth, and, with `--patterns`, every truth row whose table text names an act a new ruling covers.
+The pattern screen gives no verdict unless each known case in `--controls` hits. Read every candidate by hand; put
+the real ones on a question sheet. The first audit, by hand: `.planning/research/bill-reader-calibration/ANSWER-KEY-AUDIT.md`.
 
 ## 3. Test a fix only where it can fail
 

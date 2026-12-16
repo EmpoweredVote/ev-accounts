@@ -3,6 +3,7 @@ a tool is run as a subprocess, the way a batch runs it.
 python3 -I scripts/stage5/check_tools.py [--tools <dir>]   (default: this folder; point it at a tampered copy to watch
 a check fail). Exit 1 when any check fails. Needs no database, network or node_modules."""
 import csv, datetime, glob, hashlib, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
+os.environ.setdefault('STAGE5_LESSONS_DIR', tempfile.mkdtemp(prefix='check-tools-lessons-'))   # no check files a real lesson
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = sys.argv[sys.argv.index('--tools') + 1] if '--tools' in sys.argv else HERE
@@ -1422,6 +1423,80 @@ def readers_fixture(t, flagged=('XX-HB-1-2025', 'XX-HB-2-2025'), flags=None):
 def reader_answer(D, bill, n, answer, quote='', rulings=(), **extra):
     os.makedirs(f'{D}/{bill}', exist_ok=True)
     json.dump({'bill': bill, 'answer': answer, 'quote': quote, 'rulings': list(rulings), **extra}, open(f'{D}/{bill}/reader-{n}.json', 'w'))
+
+
+@check
+def answer_key_audit_finds_stale_rows_reader_citations_and_screen_hits(t):
+    """reference/bill-reader-learning.md step 2: after new rulings, which truth answers they may decide differently.
+    stale = truth differs from the current table; readers = a reader cites an audited ruling and differs; screen =
+    pattern hits, printed for every row, with known cases that must hit or no verdict (exit 2)."""
+    os.makedirs(t); S5 = f'{t}/stage5'; os.makedirs(S5)
+    json.dump({'topic_key': 'tp', 'bills': {
+        'XX-HB-1-2025': {'rung': 3, 'why': 'Raises the permit fee from $50 to $80.'},
+        'XX-HB-2-2025': {'rung': 3, 'why': 'A new waiting period.'},
+        'XX-HB-3-2025': {'rung': None, 'why': 'A study of gun deaths.'}}}, open(f'{S5}/bill-table-xx.json', 'w'))
+    T = f'{t}/truth.tsv'
+    def truth(v2):
+        open(T, 'w').write('bill\tchris_answer_value\tchris_words\tunit\n'
+                           'XX-HB-1-2025\tno-rung\tdirection only\txx\n'
+                           f'XX-HB-2-2025\t{v2}\tyes\txx\nXX-HB-3-2025\tno-rung\tyes\txx\n')
+    go = lambda *a: run('answer_key_audit.py', '--truth', T, '--stage5', S5, *a, ok=False)
+    truth('rung 3')
+    p = go(); assert p.returncode == 1 and 'STALE XX-HB-1-2025: truth no-rung, table rung 3' in p.stdout, p.stdout
+    assert re.search(r'stale: 3 truth row\(s\) compared[^\n]*1 differ', p.stdout) and 'STALE XX-HB-2' not in p.stdout, p.stdout
+    json.dump({**json.load(open(f'{S5}/bill-table-xx.json')), 'bills': {**json.load(open(f'{S5}/bill-table-xx.json'))['bills'],
+               'XX-HB-1-2025': {'rung': None, 'why': 'Raises the permit fee from $50 to $80.'}}}, open(f'{S5}/bill-table-xx.json', 'w'))
+    p = go(); assert p.returncode == 0 and 'nothing to read' in p.stdout, p.stdout
+    D = f'{t}/run'
+    reader_answer(D, 'XX-HB-1-2025', 1, 'rung 3', 'q', rulings=('tp.fee-rise',), reasoning='A fee rise.')
+    reader_answer(D, 'XX-HB-3-2025', 1, 'rung 2', 'q', rulings=('tp.other',))
+    reader_answer(D, 'XX-HB-2-2025', 1, 'rung 3', 'q', rulings=('tp.fee-rise',))
+    p = go('--rulings', 'tp.fee-rise', '--readers', D)
+    assert p.returncode == 1 and 'READER XX-HB-1-2025: rung 3 (truth no-rung) citing tp.fee-rise' in p.stdout, p.stdout
+    assert 'READER XX-HB-3' not in p.stdout and 'READER XX-HB-2' not in p.stdout and re.search(r'readers: 3 reader file', p.stdout), p.stdout
+    assert go('--readers', D).returncode == 2, '--readers needs --rulings'
+    assert go('--rulings', 'tp.fee-rise', '--readers', f'{t}/empty').returncode == 2, 'a reader folder with no files is no verdict'
+    json.dump({'fee': {'ruling': 'tp.fee-rise', 'pattern': r'fee from \$\d+ to \$\d+', 'allowed': ['rung 3']},
+               'wait': {'ruling': 'tp.wait', 'pattern': 'waiting period', 'allowed': ['rung 3']}}, open(f'{t}/pat.json', 'w'))
+    open(f'{t}/ctl.tsv', 'w').write('XX-HB-1-2025\tfee\nXX-HB-2-2025\twait\n')
+    p = go('--patterns', f'{t}/pat.json', '--controls', f'{t}/ctl.tsv')
+    assert p.returncode == 1 and 'XX-HB-1-2025 no-rung HITS=fee STRONG=fee' in p.stdout, p.stdout
+    assert 'XX-HB-3-2025 no-rung HITS=' in p.stdout and '2 control(s) all hit' in p.stdout, 'every row is printed, hit or not'
+    open(f'{t}/ctl2.tsv', 'w').write('XX-HB-3-2025\tfee\n')
+    p = go('--patterns', f'{t}/pat.json', '--controls', f'{t}/ctl2.tsv'); assert p.returncode == 2 and 'missed' in p.stderr, p.stderr
+    assert go('--patterns', f'{t}/pat.json').returncode == 2, '--patterns needs --controls'
+    open(T, 'w').write('bill\tchris_answer_value\tchris_words\tunit\n')
+    assert go().returncode == 2, 'no truth rows is no verdict'
+    truth('rung 3'); assert run('answer_key_audit.py', '--truth', T, '--stage5', f'{t}/nowhere', ok=False).returncode == 2
+
+
+@check
+def bill_table_owner_overturning_the_readers_files_a_lesson(t):
+    """Chris 2026-12-16: the skill should learn from each correction. When Chris changes the rung of a bill the readers
+    settled, settle logs it in <table dir>/reader-overturns.tsv and files a step lesson itself (npm run lessons -- add;
+    STAGE5_LESSONS_DIR overrides the folder), with both readers' reasoning, naming no person. A settle that keeps the
+    readers' rung, or one by anyone else, files nothing."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); L = f'{t}/lessons'; os.makedirs(L)
+    D = f'{t}/readers'
+    for b in ('XX-HB-1-2025', 'XX-HB-2-2025'):
+        reader_answer(D, b, 1, 'rung 5', 'A permit is no longer required', reasoning='The permit is repealed for all carry.')
+        reader_answer(D, b, 2, 'rung 5', 'no longer required', reasoning='No permit is needed to carry.')
+    st = lambda *a: run('bill_table.py', 'settle', T, *a, '--store', S, ok=False, env={'STAGE5_LESSONS_DIR': L})
+    for b in ('XX-HB-1-2025', 'XX-HB-2-2025'):
+        r = st(b, '--answer', 'readers agree: rung 5', '--by', 'readers', '--quotes', f'{D}/{b}', '--rung', '5', '--deciding-words', RD_TEXT[b][:12])
+        assert r.returncode == 0, (r.stdout, r.stderr)
+    assert not os.path.exists(f'{S5}/reader-overturns.tsv') and not os.listdir(L), 'a readers settle files nothing'
+    r = st('XX-HB-2-2025', '--answer', 'Chris: rung 5 stands.', '--by', 'Chris Andrews'); assert r.returncode == 0, r.stderr
+    assert not os.path.exists(f'{S5}/reader-overturns.tsv') and not os.listdir(L), 'confirming the readers files nothing'
+    r = st('XX-HB-1-2025', '--answer', 'Chris: rung 4, the fee waiver decides.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-1-2025'][:12])
+    assert r.returncode == 0 and 'lesson filed' in r.stdout, (r.stdout, r.stderr)
+    rows = list(csv.DictReader(open(f'{S5}/reader-overturns.tsv'), delimiter='\t'))
+    assert len(rows) == 1 and (rows[0]['bill'], rows[0]['readers'], rows[0]['owner']) == ('XX-HB-1-2025', 'rung 5', 'rung 4'), rows
+    assert rows[0]['reasoning_1'] == 'The permit is repealed for all carry.' and rows[0]['lesson'].endswith('.md'), rows
+    fs = os.listdir(L); assert len(fs) == 1, fs
+    txt = open(f'{L}/{fs[0]}').read()
+    assert 'XX-HB-1-2025' in txt and 'The permit is repealed for all carry.' in txt and 'bill-reader-learning.md' in txt, txt
+    assert 'Chris' not in txt and 'Andrews' not in txt, 'a lesson never names a person'
 
 
 @check

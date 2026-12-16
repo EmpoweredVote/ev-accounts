@@ -60,6 +60,9 @@ settle     closes a flag: moves `flag` to `question`, writes --answer to `answer
                       absolute path. Chris Andrews or Chris Cantrell may also settle a bill that is not flagged:
                       he overturns a reader-settled bill at the season approval, or a row answered at stop 1 on the
                       question sheets (no flag, empty `answered`; lesson 2026-12-13). Nobody else may.
+                      When Chris changes the rung of a reader-settled bill, settle logs it in <table dir>/
+                      reader-overturns.tsv and files a step lesson with both readers' reasoning (npm run lessons;
+                      STAGE5_LESSONS_DIR overrides the folder; reference/bill-reader-learning.md, 2026-12-16).
            --rung     rewrites the row's `rung` (1..--rungs, or `none` for no rung), `deciding_words` (--deciding-words,
                       needed with it) and `why` (--why, else the answer). One bill only. Then `check` runs on the
                       rewritten row: deciding words not in the operative text, a rung out of range or a null rung with
@@ -80,7 +83,7 @@ each batch; the both-sides people were found only at the early check (review 202
 Florida, 2026-11-14: with no `settle`, a session appended "[Settled ...]" to the `flag` of all 149 rows, the record
 script read every bill as unanswered and coded 0 of 154 people. `check` now refuses a flag that reads as answered.
 """
-import glob, json, os, re, sys
+import csv, glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
 from _against import act_for_bill
@@ -307,6 +310,51 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     return bills
 
 
+OVERTURN_COLS = ['date', 'bill', 'readers', 'owner', 'quotes', 'reasoning_1', 'reasoning_2', 'lesson']
+
+
+def learn_from_overturns(path, topic, before, after, bills, by):
+    """Chris 2026-12-16: the skill learns from each correction. When Chris changes the rung of a bill the readers
+    settled, log it in <table dir>/reader-overturns.tsv and file a step lesson (npm run lessons -- add; the folder is
+    STAGE5_LESSONS_DIR when set, else the skill's). The settle is already written: a lesson that cannot be filed is
+    reported with its command, never an error. Reference: reference/bill-reader-learning.md."""
+    import datetime, shlex
+    label = lambda r: 'no-rung' if r is None else f'rung {r}'
+    for b in bills:
+        old, new = before.get(b) or {}, after[b]
+        if by not in CHRIS or old.get('settled_by') != 'readers' or old.get('rung') == new.get('rung'): continue
+        q = old.get('quotes') or ''
+        why = []
+        for n in (1, 2):
+            try: why.append((json.load(open(os.path.join(q, f'reader-{n}.json'))).get('reasoning') or '').strip())
+            except (OSError, ValueError): why.append('')
+        unit = (re.match(r'bill-table-([a-z]{2})\.json$', os.path.basename(path)) or [None, None])[1]
+        what = (f'The topic owner overturned a reader-settled bill: {b}. The readers agreed on {label(old.get("rung"))}; '
+                f'the owner\'s answer is {label(new.get("rung"))}. Reader 1: {why[0] or "(no reasoning)"} '
+                f'Reader 2: {why[1] or "(no reasoning)"} Reader files: {q or "(none)"}.')
+        change = ('Class this miss by the readers\' reasoning (reference/bill-reader-learning.md) and fix it where its '
+                  'cause lives: a stale answer, a missing ruling, a stretched ruling, a text gap or a fact outside the bill.')
+        cmd = ['npm', 'run', '-s', 'lessons', '--', 'add', '--topic', topic, '--stage', '5', '--what', what, '--change', change]
+        if unit: cmd[cmd.index('--what'):cmd.index('--what')] = ['--unit', unit]
+        if os.environ.get('STAGE5_LESSONS_DIR'): cmd += ['--lessons-dir', os.environ['STAGE5_LESSONS_DIR']]
+        backend = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+        try:
+            p = subprocess.run(cmd, cwd=backend, capture_output=True, text=True, timeout=120)
+            m = re.search(r'wrote (\S+\.md)', p.stdout)
+            lesson = m.group(1) if p.returncode == 0 and m else ''
+        except (OSError, subprocess.TimeoutExpired): lesson, p = '', None
+        log = os.path.join(os.path.dirname(os.path.abspath(path)), 'reader-overturns.tsv')
+        new_file = not os.path.exists(log)
+        with open(log, 'a', newline='') as fh:
+            w = csv.writer(fh, delimiter='\t', lineterminator='\n')
+            if new_file: w.writerow(OVERTURN_COLS)
+            w.writerow([datetime.date.today().isoformat(), b, label(old.get('rung')), label(new.get('rung')), q, why[0], why[1], lesson])
+        if lesson: print(f'lesson filed: {lesson} (the readers said {label(old.get("rung"))}; logged in {log})')
+        else:
+            err = (p.stdout + p.stderr).strip()[-300:] if p else 'npm did not run'
+            print(f'lesson NOT filed for {b} ({err}); file it by hand from backend/: {shlex.join(cmd)}')
+
+
 def votes_on_disk(table, store, ids, ds, state):
     """Votes of in-scope people on a bill WITH a rung, whose bill has no roll call in the datasets on disk.
     Returns (misses {bill: (reason, {person ids}, {those with no other such vote at that rung on disk})}, votes examined, bill files indexed, (first year, last year) with a roll call)."""
@@ -460,11 +508,14 @@ def main():
         if vcode: print('\n'.join(vl))
         return
     if cmd == 'settle':
+        import copy
+        before = copy.deepcopy(table['bills'])
         done = settle(table, positional(2, USAGE)[2:], every, opt('--answer', ''), by=opt('--by', 'runner'), quotes=opt('--quotes'),
                       rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs, saved_root=opt('--saved-root'))
         json.dump(table, open(path, 'w'), indent=1, ensure_ascii=False); open(path, 'a').write('\n')
         left = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
         print(f'settled {len(done)} bill(s); {left} still flagged')
+        learn_from_overturns(path, table['topic_key'], before, table['bills'], done, opt('--by', 'runner'))
         return
     raise SystemExit(USAGE)
 
