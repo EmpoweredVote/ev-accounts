@@ -174,12 +174,54 @@ def item_for(d, b, tpath, folder):
                                        f'Files: {folder}.').replace('  ', ' '), how
 
 
+SPOT_CHECKPOINT, SPOT_PASS, BRAKE_WINDOW, BRAKE_MISSES = 20, 19, 20, 2
+
+
+def spot_root(prof):
+    """The spot-check's own shadow folder (spec 5.2): --spot-root, else bill-reader-calibration/shadow/<topic>-checker
+    beside the topic's research folder."""
+    return os.path.abspath(opt('--spot-root') or os.path.join(os.path.dirname(prof['research'].rstrip('/')), 'bill-reader-calibration',
+                                                                'shadow', f'{prof["topic_key"]}-checker'))
+
+
+def _tsv(path):
+    import csv
+    return list(csv.DictReader(open(path), delimiter='\t')) if os.path.exists(path) else []
+
+
+def brake(X):
+    """The reason apply must hold everything, or None: BRAKE_MISSES misses among the last BRAKE_WINDOW answered
+    spot-checks, while any of those misses lacks a lesson or a fix commit in misses.tsv (spec 5.2)."""
+    answered = sorted(_tsv(os.path.join(X, 'answered.tsv')), key=lambda r: r['answered_at'])[-BRAKE_WINDOW:]
+    missed = {r['bill'] for r in answered if r['right'] != 'yes'}
+    if len(missed) < BRAKE_MISSES: return None
+    open_ = [r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv')) if r['bill'] in missed and not (r.get('lesson') and r.get('fix'))]
+    open_ += sorted(missed - {r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv'))})
+    if not open_: return None
+    return (f'{len(missed)} spot-check misses in the last {len(answered)} answered; no lesson and fix yet for {", ".join(sorted(set(open_)))} '
+            f'(checker.py spot fixed --bill <id> --lesson <file> --commit <sha>)')
+
+
+def spot_verdict(results):
+    return 'PASSED' if sum(results[:SPOT_CHECKPOINT]) >= SPOT_PASS else 'NOT PASSED'
+
+
+def sheet_leaks(text, answer, row):
+    """What a blind spot-check sheet must not hold: the checker's answer, the row's why, its deciding words."""
+    out = []
+    if re.search(rf'(?<![\w<]){re.escape(answer)}(?![\w>])', text): out.append(f'the answer "{answer}"')
+    for k in ('why', 'deciding_words', 'answered'):
+        v = (row.get(k) or '').strip()
+        if len(v) >= 8 and v.lower() in text.lower(): out.append(f'the row\'s {k}')
+    return out
+
+
 def apply():
     prof, rungs = profile()
     if prof.get('bill_readers_calibrated') is not True:
         die(f'{opt("--profile")}: "bill_readers_calibrated" is not true. The checker applies nothing until Chris turns the readers '
             'on for this topic; its decisions stay on file (record-only). Nothing written.')
-    brake = globals().get('brake_reason', lambda prof: None)(prof)
+    X = spot_root(prof); braked = brake(X)
     tpath = os.path.abspath(opt('--table', required=True, usage=USAGE)); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
     store = opt('--store', bill_table.STORE); dec = read_decisions(D)
     if not dec: die(f'{D}/decisions.jsonl: none. Run checker.py decide first.')
@@ -190,8 +232,14 @@ def apply():
         row = table['bills'].get(b)
         if not row or not (row.get('flag') or '').strip(): continue
         folder = os.path.join(D, b)
-        if d['result'] == 'apply' and not brake:
+        if d['result'] == 'apply' and not braked:
             os.makedirs(folder, exist_ok=True)
+            if d.get('sampled'):   # the blind spot-check: sealed before the settle and before any sheet goes out (spec 5.2)
+                import shadow
+                shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
+                try: shadow.seal_decision(X, D, b, d, 'live')
+                except ValueError as e:
+                    if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); continue
             json.dump({k: d[k] for k in ('answer', 'g0', 'g1', 'g2', 'g3', 'sampled', 'tokens')} | {'run': D}, open(os.path.join(folder, 'checks.json'), 'w'), indent=1, ensure_ascii=False)
             want, have = rung_of(d['answer']), row.get('rung')
             base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'checker: {d["answer"]} (all four gates)',
@@ -210,16 +258,16 @@ def apply():
             else: failed.append((b, ' || '.join(msgs) or 'no quote to use'))
             table = json.load(open(tpath)); continue
         if (row.get('checker') or {}).get('run') == D and (row.get('checker') or {}).get('held') == (d['held_by'] or 'brake'): continue
-        kind, short, what, how = item_for(d if d['held_by'] else {**d, 'held_by': 'brake', 'why': brake}, b, tpath, folder)
+        kind, short, what, how = item_for(d if d['held_by'] else {**d, 'held_by': 'brake', 'why': braked}, b, tpath, folder)
         try: waiting.add(R, kind, table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
         except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
-        row['checker'] = {'held': d['held_by'] or 'brake', 'why': d['why'] if d['held_by'] else brake, 'run': D}
+        row['checker'] = {'held': d['held_by'] or 'brake', 'why': d['why'] if d['held_by'] else braked, 'run': D}
         json.dump(table, open(tpath, 'w'), indent=1, ensure_ascii=False); open(tpath, 'a').write('\n')
         held.append((b, row['checker']['held'], kind))
     for b, a in settled: print(f'settled {b} by checker: {a}')
     for b, g, k in held: print(f'held {b} at {g}: the flag stays (its people held) -> list item ({k})')
     for b, why in failed: print(f'NO VERDICT {b}: bill_table.py settle refused: {why} (still flagged)')
-    print(f'{len(settled)} settled by checker, {len(held)} held, {len(failed)} refused' + (f'; BRAKE: {brake}' if brake else ''))
+    print(f'{len(settled)} settled by checker, {len(held)} held, {len(failed)} refused' + (f'; BRAKE: {braked}' if braked else ''))
     reverse_rows(prof, opt('--rulings', RULINGS))
     sys.exit(1 if failed else 0)
 
@@ -245,6 +293,91 @@ def reverse_rows(prof, RD):
 def reverse():
     prof, _ = profile()
     reverse_rows(prof, opt('--rulings', RULINGS))
+
+
+# ---- the blind spot-check (spec 5.2) ----
+
+def spot():
+    import shadow
+    sub = sys.argv[2] if len(sys.argv) > 2 else ''
+    prof, rungs = profile(); X = spot_root(prof)
+    if sub == 'fixed':
+        b, lesson, commit = opt('--bill', required=True, usage=USAGE), opt('--lesson', required=True, usage=USAGE), opt('--commit', required=True, usage=USAGE)
+        rows = _tsv(os.path.join(X, 'misses.tsv'))
+        if not any(r['bill'] == b for r in rows): die(f'{b} is not a spot-check miss in {X}/misses.tsv')
+        for r in rows:
+            if r['bill'] == b: r['lesson'], r['fix'] = lesson, commit
+        _write_misses(X, rows); print(f'{b}: lesson {lesson}, fix {commit}'); return
+    if sub == 'seal':   # a record-only run: every decision that would apply, sealed as `before-switch` (scored apart)
+        D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
+        n = 0
+        for b, d in sorted(read_decisions(D).items()):
+            if d['result'] != 'apply': continue
+            try: shadow.seal_decision(X, D, b, d, 'before-switch'); n += 1
+            except ValueError as e: print(f'not sealed {b}: {e}')
+        print(f'sealed {n} decision(s) as before-switch in {X}'); return
+    entries = shadow.ledger(X); bad = shadow.check_files(X, entries)
+    if bad: die('the sealed files do not match their seals:\n  ' + '\n  '.join(bad))
+    tables = {}
+    for t in (opt('--tables', required=True, usage=USAGE) or '').split(','):
+        if t: tables.update(json.load(open(t))['bills'])
+    seals = sorted(shadow.sealed_bills(entries).items(), key=lambda kv: kv[1]['at'])
+    if sub == 'sheet':
+        import stage5_prompts as sp
+        ladder = sp.config(prof)['ladder_text'].strip(); paths = bill_table.instrument_paths(opt('--store', bill_table.STORE))
+        parts, leaks = [f'# Spot-check: {prof["topic_key"]}\n\nRead each bill and answer with the command under it. No answer is shown '
+                        f'on purpose: this sheet measures the checker blind.\n\n## The ladder\n\n{ladder}\n'], []
+        for b, e in seals:
+            row = tables.get(b) or {}
+            if e.get('stratum') != 'live' or shadow.is_chris(row): continue
+            inst = json.load(open(paths[b])) if b in paths else {}
+            prov = inst.get('provenance') or {}
+            part = (f'\n## {b}\n\n- Title: {str(inst.get("title") or "").strip()}\n- Operative text: {paths.get(b, "(no instrument file)")}\n'
+                    f'- Saved copy of the whole bill: {prov.get("saved_copy") or "(none)"}\n- Answer: `python3 -I scripts/stage5/bill_table.py settle '
+                    f'<table> {b} --answer "<your reading>" --by "<Chris Andrews|Chris Cantrell>" [--rung <n|none> --deciding-words "<words of the bill>"]`\n')
+            dec = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
+            leaks += [f'{b}: {x}' for x in sheet_leaks(part, dec['answer'], row)]
+            parts.append(part)
+        if leaks: die('the sheet is not blind:\n  ' + '\n  '.join(leaks) + '\nNothing written.')
+        open(opt('--out', required=True, usage=USAGE), 'w').write(''.join(parts))
+        print(f'wrote {opt("--out")}: {len(parts) - 1} bill(s)'); return
+    if sub != 'score': die('usage: checker.py spot sheet|score|fixed|seal --profile <json> [--spot-root <dir>] ...')
+    rows, notes = shadow.truth_rows(X, entries, [tables])
+    for n in notes: print(n)
+    stratum = {b: e.get('stratum') for b, e in seals}
+    at = {b: str(tables[b].get('settled_at') or '') for b, _, _ in rows}
+    res, misses = {'live': [], 'before-switch': []}, {r['bill']: r for r in _tsv(os.path.join(X, 'misses.tsv'))}
+    answered = []
+    for b, value, words in rows:
+        dec = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
+        ok = dec['answer'] == value; res.setdefault(stratum[b], []).append(ok)
+        if stratum[b] == 'live': answered.append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
+        if not ok and b not in misses: misses[b] = {'bill': b, 'checker': dec['answer'], 'chris': value, 'answered_at': at[b], 'lesson': '', 'fix': ''}
+    _write_misses(X, list(misses.values()))
+    with open(os.path.join(X, 'answered.tsv'), 'w') as fh:
+        fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in answered))
+    for st, r in res.items():
+        lo, hi = wilson(sum(r), len(r))
+        print(f'{st}: {sum(r)}/{len(r)} right' + (f' (Wilson 95% {lo:.3f}-{hi:.3f})' if r else ''))
+    live = res['live']
+    verdicts = [e for e in entries if e.get('kind') == 'checker-verdict']
+    if not verdicts and len(live) >= SPOT_CHECKPOINT:
+        verdicts = [shadow.append(X, {'kind': 'checker-verdict', 'verdict': spot_verdict(live), 'right': sum(live[:SPOT_CHECKPOINT]),
+                                      'bills': [r['bill'] for r in answered[:SPOT_CHECKPOINT]]})]
+    b_ = brake(X)
+    if b_: print(f'BRAKE: {b_}')
+    if verdicts:
+        v = verdicts[0]; print(f'=== VERDICT (recorded {v["at"]}, first {SPOT_CHECKPOINT} live spot-checks): {v["verdict"]} ({v["right"]}/{SPOT_CHECKPOINT}) ===')
+        sys.exit(0 if v['verdict'] == 'PASSED' else 1)
+    print(f'=== no verdict yet: {len(live)} of {SPOT_CHECKPOINT} live spot-checks answered ===')
+    sys.exit(1)
+
+
+def _write_misses(X, rows):
+    os.makedirs(X, exist_ok=True)
+    cols = ['bill', 'checker', 'chris', 'answered_at', 'lesson', 'fix']
+    with open(os.path.join(X, 'misses.tsv'), 'w') as fh:
+        fh.write('\t'.join(cols) + '\n' + ''.join('\t'.join(str(r.get(c) or '') for c in cols) + '\n' for r in rows))
 
 
 # ---- the replay on Chris's past answers (spec 5.1) ----
@@ -428,7 +561,7 @@ def replay():
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
-    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay}.get(cmd, lambda: die('usage: ' + USAGE))()
+    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay, 'spot': spot}.get(cmd, lambda: die('usage: ' + USAGE))()
 
 
 if __name__ == '__main__':

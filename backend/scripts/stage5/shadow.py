@@ -96,17 +96,36 @@ def is_chris(row): return str(row.get('settled_by') or '').startswith('Chris')
 def sealed_bills(entries): return {e['bill']: e for e in entries if e.get('kind') == 'seal'}
 
 
-def exam(root, topic):
+def exam(root, topic, checkpoint=CHECKPOINT, kind='readers'):
     f = os.path.join(root, 'exam.json')
     if os.path.exists(f):
         e = json.load(open(f))
         if e.get('topic_key') != topic: die(f'{root} is the shadow folder of {e.get("topic_key")!r}, not {topic!r}')
         return e
-    e = {'topic_key': topic, 'began': now(), 'checkpoint_examined': CHECKPOINT,
+    e = {'topic_key': topic, 'kind': kind, 'began': now(), 'checkpoint_examined': checkpoint,
          'bar': {'settled_min': br.MIN_EXAMINED, 'rates_min_pct': br.BAR, 'held_where_chris_read_max_pct': br.MAX_DUCKED},
          'note': 'Written once, before any reader ran; the verdict is read over the first checkpoint_examined bills by seal order.'}
     os.makedirs(root, exist_ok=True); json.dump(e, open(f, 'w'), indent=1)
     return e
+
+
+def seal_decision(root, run_dir, bill, decision, stratum):
+    """Decision checker spec 5.2: seal one checker decision before it is applied or any sheet goes out: both reader
+    files and prompts, and the decision record (decision.json), copied to sealed/<bill>/, made read-only, hashed into a
+    `seal` line with the stratum (`live`: sampled after the switch; `before-switch`: a record-only run). Raises
+    ValueError when the bill is already sealed or a file is missing."""
+    if bill in sealed_bills(ledger(root)): raise ValueError(f'{bill} is already sealed')
+    src = os.path.join(run_dir, bill)
+    missing = [f for f in FILES if not os.path.exists(os.path.join(src, f))]
+    if missing: raise ValueError(f'{bill}: {", ".join(missing)} missing')
+    dest = os.path.join(root, 'sealed', bill); os.makedirs(dest)
+    json.dump(decision, open(os.path.join(dest, 'decision.json'), 'w'), indent=1, ensure_ascii=False)
+    hashes = {}
+    for f in FILES + ('decision.json',):
+        if f != 'decision.json': shutil.copy2(os.path.join(src, f), os.path.join(dest, f))
+        os.chmod(os.path.join(dest, f), stat.S_IRUSR | stat.S_IRGRP | stat.S_IROTH)
+        hashes[f] = sha(os.path.join(dest, f))
+    return append(root, {'kind': 'seal', 'bill': bill, 'run': os.path.abspath(run_dir), 'files': hashes, 'stratum': stratum, 'source': 'checker'})
 
 
 # ---- prompts ----

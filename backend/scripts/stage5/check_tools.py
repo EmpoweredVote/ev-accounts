@@ -1738,7 +1738,8 @@ def checker_go(t, P, T, D, S, st, apply=True, extra=()):
     run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, ok=False)   # reader-1.md, as a real run has
     p = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', 'stub/model', *extra, ok=False, env=env)
     if not apply or p.returncode == 2: return p
-    q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, ok=False, env=env)
+    spot = [x for i, x in enumerate(extra) if x == '--spot-root' or (i and extra[i - 1] == '--spot-root')] or ['--spot-root', f'{t}/spot']
+    q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, *spot, ok=False, env=env)
     q.stdout = p.stdout + q.stdout; q.stderr = p.stderr + q.stderr
     return q
 
@@ -2003,6 +2004,100 @@ def wilson_known_values(t):
     lo, hi = ck.wilson(19, 20)
     assert abs(lo - 0.764) < 0.002 and abs(hi - 0.991) < 0.002, (lo, hi)
     assert ck.wilson(0, 0) == (0.0, 0.0)
+
+
+def ck_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('checker'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+def spot_applied(t, sampled_bills=('XX-HB-2-2025',)):
+    """An applied checker run with a spot-check folder; `sampled_bills` are forced into the sample (seed chosen by test)."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    ck = ck_module(); seed = next(n for n in range(100000) if all(ck.sampled(n, b) == (b in sampled_bills) for b in ('XX-HB-2-2025', 'XX-HB-6-2025')))
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', f'{t}/spot'))
+    finally: st.close()
+    return P, S, S5, T, R, D, p
+
+
+@check
+def seal_checker_copies_decision(t):
+    """Spec 5.2: apply seals each sampled decision (reader files, prompts, decision record) before it settles, in the
+    spot-check folder's chained ledger; exam.json there reads the verdict at 20. Unsampled bills are not sealed."""
+    P, S, S5, T, R, D, p = spot_applied(t)
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    X = f'{t}/spot'
+    assert sorted(os.listdir(f'{X}/sealed')) == ['XX-HB-2-2025'], os.listdir(f'{X}/sealed')
+    dec = json.load(open(f'{X}/sealed/XX-HB-2-2025/decision.json'))
+    assert dec['answer'] == 'rung 3' and dec['result'] == 'apply', dec
+    assert json.load(open(f'{X}/exam.json'))['checkpoint_examined'] == 20
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    e = [json.loads(l) for l in open(f'{X}/ledger.jsonl')]
+    assert [x['kind'] for x in e] == ['seal'] and e[0]['stratum'] == 'live' and 'decision.json' in e[0]['files'], e
+
+
+@check
+def spot_sheet_is_blind(t):
+    """The spot-check sheet shows the bill, its text and the ladder, never the checker's answer, the row's why or its
+    deciding words. Control: a tampered sheet holding the answer is caught by the same blindness check."""
+    P, S, S5, T, R, D, p = spot_applied(t)
+    out = f'{t}/sheet.md'
+    q = run('checker.py', 'spot', 'sheet', '--profile', P, '--spot-root', f'{t}/spot', '--tables', T, '--out', out, '--store', S, ok=False)
+    assert q.returncode == 0, (q.stdout, q.stderr)
+    txt = open(out).read()
+    assert 'XX-HB-2-2025' in txt and '5. Free.' in txt and 'bill_table.py settle' in txt and 'XX-HB-6-2025' not in txt, txt
+    ck = ck_module(); row = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert ck.sheet_leaks(txt, 'rung 3', row) == [], ck.sheet_leaks(txt, 'rung 3', row)
+    assert ck.sheet_leaks(txt + '\nThe checker said rung 3.', 'rung 3', row), 'the control: an answer in the sheet is caught'
+
+
+@check
+def brake_on_two_misses_in_twenty(t):
+    """Spec 5.2: two misses among the last 20 answered spot-checks brake until each has a lesson and a fix."""
+    ck = ck_module(); X = f'{t}/spot'; os.makedirs(X)
+    w = lambda rows: open(f'{X}/misses.tsv', 'w').write('bill\tchecker\tchris\tanswered_at\tlesson\tfix\n' + ''.join('\t'.join(r) + '\n' for r in rows))
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\n' + ''.join(f'B{i}\t2026-12-{10 + i:02d}\t{"no" if i in (3, 7) else "yes"}\n' for i in range(15)))
+    w([['B3', 'rung 3', 'rung 4', '2026-12-13', '', ''], ['B7', 'rung 3', 'no-rung', '2026-12-17', '', '']])
+    assert ck.brake(X) and 'B3' in ck.brake(X), ck.brake(X)
+    w([['B3', 'rung 3', 'rung 4', '2026-12-13', 'l1.md', 'abc123'], ['B7', 'rung 3', 'no-rung', '2026-12-17', 'l2.md', '']])
+    assert ck.brake(X) and 'B7' in ck.brake(X)
+    w([['B3', 'rung 3', 'rung 4', '2026-12-13', 'l1.md', 'abc123'], ['B7', 'rung 3', 'no-rung', '2026-12-17', 'l2.md', 'def456']])
+    assert ck.brake(X) is None
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\n' + ''.join(f'B{i}\t2026-12-{10 + i:02d}\t{"no" if i == 3 else "yes"}\n' for i in range(15)))
+    w([['B3', 'rung 3', 'rung 4', '2026-12-13', '', '']])
+    assert ck.brake(X) is None, 'one miss in twenty: no brake'
+
+
+@check
+def apply_holds_while_braked(t):
+    """While braked, apply settles nothing: every passing decision is held with the brake as its reason."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    X = f'{t}/spot'; os.makedirs(X)
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nB1\t2026-12-01\tno\nB2\t2026-12-02\tno\n')
+    open(f'{X}/misses.tsv', 'w').write('bill\tchecker\tchris\tanswered_at\tlesson\tfix\nB1\trung 3\trung 4\t2026-12-01\t\t\nB2\trung 3\trung 4\t2026-12-02\t\t\n')
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--spot-root', X))
+    finally: st.close()
+    r = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert r['flag'].strip() and r['checker']['held'] == 'brake' and 'BRAKE' in p.stdout, (r, p.stdout)
+
+
+@check
+def spot_score_counts_only_answers_after_the_seal(t):
+    """spot score: a sampled bill Chris answers after its seal is scored against the sealed decision; a miss goes to
+    misses.tsv; the verdict waits for 20."""
+    P, S, S5, T, R, D, p = spot_applied(t)
+    run('bill_table.py', 'settle', T, 'XX-HB-2-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4',
+        '--deciding-words', RD_TEXT['XX-HB-2-2025'][:12], '--store', S, env={'STAGE5_LESSONS_DIR': f'{t}/l'})
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', f'{t}/spot', '--tables', T, ok=False)
+    assert 'live: 0/1 right' in q.stdout and 'no verdict yet' in q.stdout and q.returncode == 1, q.stdout
+    m = list(csv.DictReader(open(f'{t}/spot/misses.tsv'), delimiter='\t'))
+    assert [(x['bill'], x['checker'], x['chris']) for x in m] == [('XX-HB-2-2025', 'rung 3', 'rung 4')], m
+    ck = ck_module()
+    assert ck.spot_verdict([True] * 19 + [False]) == 'PASSED' and ck.spot_verdict([True] * 18 + [False] * 2) == 'NOT PASSED'
 
 
 @check
