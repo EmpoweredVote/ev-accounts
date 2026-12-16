@@ -2192,6 +2192,33 @@ def decide_missing_row_file_holds(t):
 
 
 @check
+def replay_bakeoff_compares_models_on_tuning_bills(t):
+    """Model choice (Chris 2026-12-16: try cheaper models): each model reads the same answer-hidden prompts; scored
+    against Chris's answers; saved answers are reused; only the pilot bills may be used, and exam then records them
+    as the tuning set, which the verdict leaves out."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    replay(t, P, S, pre, truth, 'prepare')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 3'},
+                 {'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 5'}])
+    env = {'OPENROUTER_API_KEY': 'sk-test', 'OPENROUTER_BASE_URL': st.url}
+    try:
+        p = replay(t, P, S, pre, truth, 'bakeoff', '--models', 'a/good,b/worse', env=env)
+        q = replay(t, P, S, pre, truth, 'bakeoff', '--models', 'a/good,b/worse', env=env)
+    finally: st.close()
+    assert p.returncode == 0 and 'a/good: 2/2 right' in p.stdout and 'b/worse: 1/2 right' in p.stdout, (p.stdout, p.stderr)
+    assert len(st.bodies) == 4 and 'a/good: 2/2 right' in q.stdout, (len(st.bodies), q.stdout)
+    assert json.load(open(f'{t}/replay/bakeoff/b__worse/XX-HB-6-2025.json'))['answer'] == 'rung 5'
+    open(f'{t}/replay/pilot.txt', 'w').write('XX-HB-2-2025\n')
+    r = replay(t, P, S, pre, truth, 'bakeoff', '--models', 'c/new', env=env)
+    assert r.returncode == 2 and 'XX-HB-6-2025' in r.stderr, r.stderr
+    replay(t, P, S, pre, truth, 'exam', '--model', 'a/good')
+    ex = json.load(open(f'{t}/replay/exam.json'))
+    assert ex['tuning'] == ['XX-HB-2-2025', 'XX-HB-6-2025'] and ex['model'] == 'a/good', ex
+    sc = replay(t, P, S, pre, truth, 'score')
+    assert 'examined 0' in sc.stdout and 'tuning set' in sc.stdout, sc.stdout
+
+
+@check
 def bill_table_settle_by_readers_records_quotes_and_history(t):
     """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
     rewrites keeps the old rung, words and why in the row's history. A plain settle still records `runner`. Chris

@@ -61,7 +61,7 @@ def ask(prompt, model, seed, api_key, base=None, bill=None, rungs=5, wait=5, tim
     base = (base or os.environ.get('OPENROUTER_BASE_URL') or BASE).rstrip('/')
     body = json.dumps({'model': model, 'temperature': 0, 'seed': seed, 'max_tokens': MAX_TOKENS, 'messages': [{'role': 'user', 'content': prompt}],
                        'response_format': {'type': 'json_schema', 'json_schema': SCHEMA}}).encode()
-    out = {'answer': None, 'quote': '', 'rulings': [], 'reasoning': '', 'model': model, 'usage': {}, 'error': None}
+    out = {'answer': None, 'quote': '', 'rulings': [], 'reasoning': '', 'model': model, 'usage': {}, 'cost': None, 'error': None}
     for attempt in (1, 2):
         req = urllib.request.Request(f'{base}/chat/completions', data=body, method='POST',
                                      headers={'Authorization': f'Bearer {api_key}', 'Content-Type': 'application/json'})
@@ -77,6 +77,7 @@ def ask(prompt, model, seed, api_key, base=None, bill=None, rungs=5, wait=5, tim
     out['model'] = resp.get('model') or model
     u = resp.get('usage') or {}
     out['usage'] = {k: u.get(k) for k in ('prompt_tokens', 'completion_tokens') if k in u}
+    out['cost'] = u.get('cost')   # US dollars, as OpenRouter reports it; kept apart so token sums stay tokens
     try: content = resp['choices'][0]['message']['content']
     except (KeyError, IndexError, TypeError): out['error'] = 'the reply has no message'; return out
     d = _json_in(content)

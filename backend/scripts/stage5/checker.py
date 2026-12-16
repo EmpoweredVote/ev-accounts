@@ -35,7 +35,7 @@ reverse  G1 again on every row settled by the checker in the topic's stage5 tabl
          conflict reopens the row (`bill_table.py reopen`): flagged again, people held, history kept. Run it after any
          new ruling or any settle by Chris.
 """
-import glob, hashlib, json, os, re, subprocess, sys
+import glob, hashlib, json, os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
 import bill_readers as br, bill_table, rule_impact as ri, _precedent, _openrouter
@@ -504,6 +504,43 @@ def replay_prepare(prof, rungs, X, truth, pre):
     return always
 
 
+def replay_bakeoff(prof, rungs, X, truth):
+    """Which third model (Chris 2026-12-16): every model in --models reads the same answer-hidden reader-1 prompts of the
+    tuning bills, scored against Chris's answers. The tuning bills are fixed at the first run (bakeoff/bills.txt, from
+    pilot.txt) and must all be pilot bills; exam records them as the tuning set and the verdict leaves them out, so the
+    model is chosen on bills the verdict never reads. Saved answers are reused; an error is asked again."""
+    if os.path.exists(os.path.join(X, 'exam.json')): die(f'{X}/exam.json exists: the model is chosen before the bar is written')
+    B = os.path.join(X, 'bakeoff'); os.makedirs(B, exist_ok=True)
+    bf = os.path.join(B, 'bills.txt')
+    if not os.path.exists(bf): shutil.copy(os.path.join(X, 'pilot.txt'), bf)
+    bills, pilot = sorted(open(bf).read().split()), set(open(os.path.join(X, 'pilot.txt')).read().split())
+    outside = [b for b in bills if b not in pilot or b not in truth]
+    if outside: die(f'bake-off bills outside the pilot: {", ".join(outside)}: a model is chosen on the tuning set only')
+    models = [m for m in (opt('--models', required=True, usage=USAGE) or '').split(',') if m]
+    seed, key, report = int(opt('--seed', str(SEED))), _openrouter.key(), {}
+    print(f'token estimate: {len(models)} model(s) x {len(bills)} bill(s) x ~20,000 = {len(models) * len(bills) * 20_000:,} at most (saved answers reused)')
+    for m in models:
+        md = os.path.join(B, m.replace('/', '__')); os.makedirs(md, exist_ok=True)
+        r = {'right': 0, 'wrong': 0, 'abstain': 0, 'error': 0, 'tokens': 0, 'cost': 0.0, 'asked': 0}
+        for b in bills:
+            f = os.path.join(md, f'{b}.json')
+            a = json.load(open(f)) if os.path.exists(f) else None
+            if a is None or a.get('error'):
+                a = _openrouter.ask(_openrouter.for_third(open(os.path.join(X, 'run', b, 'reader-1.md')).read()), m, seed, key, bill=b, rungs=rungs)
+                json.dump(a, open(f, 'w'), indent=1, ensure_ascii=False); r['asked'] += 1
+            r['tokens'] += sum(int(v or 0) for v in (a.get('usage') or {}).values()); r['cost'] += float(a.get('cost') or 0)
+            if a.get('error'): r['error'] += 1; r.setdefault('first_error', f'{b}: {a["error"]}')
+            elif a['answer'] in ('ask-chris', 'cannot-read'): r['abstain'] += 1
+            elif a['answer'] == truth[b]['chris_answer_value'].strip(): r['right'] += 1
+            else: r['wrong'] += 1
+        n = r['right'] + r['wrong']; lo, hi = wilson(r['right'], n)
+        print(f'{m}: {r["right"]}/{n} right (Wilson 95% {lo:.2f}-{hi:.2f}); {r["abstain"]} abstained, {r["error"]} error(s); '
+              f'{r["tokens"]:,} tokens, ${r["cost"]:.2f} ({r["asked"]} new call(s))' + (f'; first error {r["first_error"]}' if r.get('first_error') else ''))
+        report[m] = r
+    old = json.load(open(os.path.join(B, 'bakeoff.json'))) if os.path.exists(os.path.join(B, 'bakeoff.json')) else {}
+    json.dump({**old, **report}, open(os.path.join(B, 'bakeoff.json'), 'w'), indent=1)
+
+
 def replay_inputs(prof, X):
     """The sha256 of everything the replay's verdict depends on but its decisions do not record: the truth file, the
     strata, the coder sheet and the rulings store (final review I2). A score after any of them changed is no verdict."""
@@ -524,7 +561,8 @@ def replay_exam(prof, X, truth):
     ex = {'topic': prof['topic_key'], 'created': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
           'seed': int(opt('--seed', str(SEED))), 'bar': BAR, 'model': opt('--model', _openrouter.MODEL),
           'g2_premeasure_share': round(always / len(pre), 4) if pre else 0, 'examined': len(truth),
-          'pilot': open(os.path.join(X, 'pilot.txt')).read().split(), 'inputs': replay_inputs(prof, X)}
+          'pilot': open(os.path.join(X, 'pilot.txt')).read().split(), 'inputs': replay_inputs(prof, X),
+          'tuning': sorted(open(os.path.join(X, 'bakeoff', 'bills.txt')).read().split()) if os.path.exists(os.path.join(X, 'bakeoff', 'bills.txt')) else []}
     json.dump(ex, open(p, 'w'), indent=1); os.chmod(p, 0o444)
     print(f'wrote {p}: bar {BAR}, {len(truth)} examined, model {ex["model"]}')
 
@@ -562,8 +600,10 @@ def replay_score(prof, X, truth):
             else: t['held'] += 1; t['held_by'][d['held_by']] = t['held_by'].get(d['held_by'], 0) + 1
         lo, hi = wilson(t['right'], t['applied']); t['wilson'] = [round(lo, 4), round(hi, 4)]
         return t
-    bills = sorted(truth)
-    out = {'all': tally(bills)}
+    tuning = set(ex.get('tuning') or [])
+    if tuning: print(f'tuning set: {len(tuning)} bill(s) used to choose the model are left out of the verdict; it reads the other {len(truth) - len(tuning)}')
+    bills = sorted(b for b in truth if b not in tuning)
+    out = {'all': tally(bills), 'tuning_left_out': sorted(tuning)}
     for st in ('clean', 'sole', 'shared'): out[st] = tally([b for b in bills if strata.get(b) == st])
     a = out['all']
     complete = a['missing'] == 0
@@ -612,6 +652,7 @@ def replay():
     truth = truth_rows(opt('--truth', required=True, usage=USAGE))
     if sub == 'prepare': replay_prepare(prof, rungs, X, truth, opt('--pre', required=True, usage=USAGE))
     elif sub == 'exam': replay_exam(prof, X, truth)
+    elif sub == 'bakeoff': replay_bakeoff(prof, rungs, X, truth)
     elif sub == 'decide': replay_decide(prof, X)
     elif sub == 'score': replay_score(prof, X, truth)
     else: die('usage: checker.py replay prepare|exam|decide|score --profile <json> --truth <tsv> --root <dir> [--pre <dir>] ...')
