@@ -1501,6 +1501,72 @@ def bill_table_owner_overturning_the_readers_files_a_lesson(t):
 
 
 @check
+def settle_by_checker_writes_checks(t):
+    """Decision checker spec 4.5: `--by checker` settles with the gate record (`--checks <json>`) on the row."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/run'; os.makedirs(f'{D}/XX-HB-1-2025')
+    json.dump({'g0': 'agree', 'g1': 'pass', 'g2': 'pass', 'g3': 'agree'}, open(f'{D}/XX-HB-1-2025/checks.json', 'w'))
+    r = run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'checker: rung 5', '--by', 'checker', '--quotes', f'{D}/XX-HB-1-2025',
+            '--checks', f'{D}/XX-HB-1-2025/checks.json', '--rung', '5', '--deciding-words', RD_TEXT['XX-HB-1-2025'][:12], '--store', S, ok=False)
+    assert r.returncode == 0, (r.stdout, r.stderr)
+    row = json.load(open(T))['bills']['XX-HB-1-2025']
+    assert (row['settled_by'], row['rung'], row['flag'], row['checks']['g3']) == ('checker', 5, '', 'agree'), row
+
+
+@check
+def settle_by_checker_needs_checks(t):
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/run'; os.makedirs(f'{D}/XX-HB-1-2025')
+    before = open(T).read()
+    r = run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'checker: rung 3', '--by', 'checker', '--quotes', f'{D}/XX-HB-1-2025', '--store', S, ok=False)
+    assert r.returncode == 2 and '--checks' in r.stdout and open(T).read() == before, r.stdout
+
+
+def checker_row(t):
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/run'; os.makedirs(f'{D}/XX-HB-1-2025')
+    json.dump({'g1': 'pass'}, open(f'{D}/XX-HB-1-2025/checks.json', 'w'))
+    run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'checker: rung 5', '--by', 'checker', '--quotes', f'{D}/XX-HB-1-2025',
+        '--checks', f'{D}/XX-HB-1-2025/checks.json', '--rung', '5', '--deciding-words', RD_TEXT['XX-HB-1-2025'][:12], '--store', S)
+    return P, S, S5, T, R, D
+
+
+@check
+def reopen_restores_flag_and_history(t):
+    """Spec 4.6: `reopen` puts a checker-settled bill back on the flag (its people held again), old values in history."""
+    P, S, S5, T, R, D = checker_row(t)
+    r = run('bill_table.py', 'reopen', T, 'XX-HB-1-2025', '--why', 'conflicts with ruling g.fees', '--by', 'checker', ok=False)
+    assert r.returncode == 0, (r.stdout, r.stderr)
+    row = json.load(open(T))['bills']['XX-HB-1-2025']
+    assert row['flag'] == 'checker decision reopened: conflicts with ruling g.fees', row
+    h = row['history'][-1]
+    assert (h['rung'], h['settled_by'], h['checks']) == (5, 'checker', {'g1': 'pass'}) and 'replaced' in h, h
+    assert 'settled_by' not in row and 'checks' not in row, row
+    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
+
+
+@check
+def reopen_refuses_a_chris_row(t):
+    """Review focus 5: reverse never reopens a row Chris has settled, nor one nobody settled by checker."""
+    P, S, S5, T, R, D = checker_row(t)
+    run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'Chris: rung 5.', '--by', 'Chris Andrews', '--store', S)
+    before = open(T).read()
+    r = run('bill_table.py', 'reopen', T, 'XX-HB-1-2025', '--why', 'x', '--by', 'checker', ok=False)
+    assert r.returncode == 2 and open(T).read() == before, r.stdout
+    r = run('bill_table.py', 'reopen', T, 'XX-HB-3-2025', '--why', 'x', '--by', 'checker', ok=False)
+    assert r.returncode == 2 and open(T).read() == before, r.stdout
+
+
+@check
+def chris_overturning_a_checker_row_files_a_lesson(t):
+    """Spec 4.6: the overturn path fires for a checker-settled row as it does for readers."""
+    P, S, S5, T, R, D = checker_row(t); L = f'{t}/lessons'; os.makedirs(L)
+    for n in (1, 2): reader_answer(D, 'XX-HB-1-2025', n, 'rung 5', 'x', reasoning=f'REASON-{n}')
+    r = run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4',
+            '--deciding-words', RD_TEXT['XX-HB-1-2025'][:12], '--store', S, ok=False, env={'STAGE5_LESSONS_DIR': L})
+    assert r.returncode == 0 and 'lesson filed' in r.stdout, (r.stdout, r.stderr)
+    rows = list(csv.DictReader(open(f'{S5}/reader-overturns.tsv'), delimiter='\t'))
+    assert len(rows) == 1 and rows[0]['reasoning_1'] == 'REASON-1', rows
+
+
+@check
 def bill_table_settle_by_readers_records_quotes_and_history(t):
     """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
     rewrites keeps the old rung, words and why in the row's history. A plain settle still records `runner`. Chris
