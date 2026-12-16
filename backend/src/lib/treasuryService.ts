@@ -221,6 +221,31 @@ export interface TreasuryBudget {
   // The assurance lives in audit_grade; this says only what the figure
   // measures, and a cash-basis figure is not a lesser figure.
   accounting_basis?: string | null;
+  // TRANSCRIPTION: how the digits got off the page — 'born_digital' |
+  // 'scan_publisher_text' | 'scan_our_ocr' | 'scan_text_unknown' | 'unknown'.
+  // NOT NULL with an 'unknown' default and a CHECK constraint, so always one
+  // of the five.
+  //
+  // `born_digital`         the publisher's own file carried real text
+  // `scan_publisher_text`  an IMAGE page whose text layer arrived inside the file
+  // `scan_our_ocr`         an IMAGE page where WE made the characters
+  // `scan_text_unknown`    an image page whose transcriber is not established
+  // `unknown`              nobody looked
+  //
+  // ⚠⚠ ORTHOGONAL TO audit_grade AND accounting_basis. This says nothing about
+  // assurance or measurement basis — only who turned the picture into digits.
+  // An audited GAAP figure can be `scan_our_ocr`; that is a statement about the
+  // PDF, not about the audit.
+  //
+  // ⚠⚠ NOT A QUALITY LADDER, and a consumer must not render it as one.
+  // `scan_our_ocr` is not a worse figure — it is a figure whose transcription
+  // Treasury Tracker is accountable for rather than the publisher. The reason
+  // the two scan values are distinct is accountability, not accuracy.
+  //
+  // ⚠ `unknown` means NOBODY HAS LOOKED — most publishers' censuses never
+  // scored scan-ness at all. It is an honesty marker, never a synonym for
+  // `born_digital`, and the absence of this field is not evidence either.
+  transcription?: string | null;
   data_source: string | null;
   data_source_info: {
     displayName: string;
@@ -338,6 +363,7 @@ interface BudgetRow {
   derivation: string;   // SCOPE-04; NOT NULL with a 'published' default, so always present
   audit_grade: string;  // AUDIT-GRADE; NOT NULL with a 'unknown' default, so always present
   accounting_basis: string; // ACCOUNTING-BASIS; NOT NULL with a 'unknown' default + CHECK, so always present
+  transcription: string; // TRANSCRIPTION; NOT NULL with a 'unknown' default + CHECK, so always present
   data_source: string | null;
   source_url: string | null;   // municipal attribution (non-federal fallback)
   source_date: string | null;  // municipal attribution (non-federal fallback)
@@ -480,6 +506,7 @@ function mapBudget(row: BudgetRow): TreasuryBudget {
     derivation: row.derivation,
     audit_grade: row.audit_grade,
     accounting_basis: row.accounting_basis,
+    transcription: row.transcription,
     data_source: row.data_source,
     data_source_info: dataSourceInfoFor(row),
     hierarchy: row.hierarchy,
@@ -925,6 +952,7 @@ export async function getBudgetsByCityId(
     const { rows } = await pool.query<BudgetRow>(
       `SELECT b.id, b.municipality_id, b.fiscal_year, b.dataset_type, b.period_label, b.total_budget,
               b.fund_scope, b.basis, b.reporting_entity, b.derivation, b.audit_grade, b.accounting_basis,
+              b.transcription,
               b.data_source, b.source_url, b.source_date,
               sr.display_name AS ds_display_name, sr.url AS ds_url,
             dsrc.base_url AS ds_base_url, dsrc.last_synced_at AS ds_last_synced_at,
@@ -946,6 +974,7 @@ export async function getBudgetsByCityId(
   const { rows } = await pool.query<BudgetRow>(
     `SELECT b.id, b.municipality_id, b.fiscal_year, b.dataset_type, b.period_label, b.total_budget,
               b.fund_scope, b.basis, b.reporting_entity, b.derivation, b.audit_grade, b.accounting_basis,
+              b.transcription,
             b.data_source, b.source_url, b.source_date,
             sr.display_name AS ds_display_name, sr.url AS ds_url,
             dsrc.base_url AS ds_base_url, dsrc.last_synced_at AS ds_last_synced_at,
@@ -1245,6 +1274,7 @@ export async function getBudgetById(
   const { rows: budgetRows } = await pool.query<BudgetRow>(
     `SELECT b.id, b.municipality_id, b.fiscal_year, b.dataset_type, b.period_label, b.total_budget,
               b.fund_scope, b.basis, b.reporting_entity, b.derivation, b.audit_grade, b.accounting_basis,
+              b.transcription,
             b.data_source, b.source_url, b.source_date,
             sr.display_name AS ds_display_name, sr.url AS ds_url,
             dsrc.base_url AS ds_base_url, dsrc.last_synced_at AS ds_last_synced_at,
