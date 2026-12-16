@@ -3531,6 +3531,81 @@ def cited_law_needs_skips_ohio_existing_section_boilerplate(t):
 
 
 @check
+def cited_prove_a_bad_dated_record_is_a_dead_end(t):
+    """Final review N2: a record locate wrote itself (<key>@<date>.json) that is unreadable or for another key is a dead end
+    at once, like any failed dated record, never RETRY (a RETRY on it would loop: nothing moves it aside and locate never
+    writes a job for it). Tamper: one collector run on file for each key, so a RETRY is possible. Control: an unreadable
+    collector record (<key>.json) with one run on file still prints RETRY."""
+    needs = [('FL-H-1-2020', 'fl:790.33', '2019-08-16'), ('FL-H-1-2020', 'fl:790.35', '2019-08-16'), ('FL-H-1-2020', 'fl:790.36', '2019-08-16')]
+    os.makedirs(f'{t}/located')
+    open(f'{t}/located/fl-790.35@2019-08-16.json', 'w').write('{not json')
+    open(f'{t}/located/fl-790.36.json', 'w').write('{not json')
+    p, S = cited_prove(t, needs, {'fl-790.33@2019-08-16': {**CPF_EDITION, 'citation_key': 'fl:790.34'}},
+                       runs={'fl:790.33': 1, 'fl:790.35': 1, 'fl:790.36': 1}, ok=False)
+    assert json.load(open(f'{t}/located/fl-790.33@2019-08-16.json'))['citation_key'] == 'fl:790.34', 'tamper applied: the dated record is for another key'
+    assert len(glob.glob(f'{t}/collect/wave/collect-fl-790.3[356].result.json')) == 3, 'tamper applied: one run on file for each key'
+    assert 'DEAD END FL-H-1-2020 fl:790.33: the located record fl-790.33@2019-08-16.json is not for fl:790.33' in p.stdout, p.stdout
+    assert 'DEAD END FL-H-1-2020 fl:790.35: the located record fl-790.35@2019-08-16.json is unreadable' in p.stdout, p.stdout
+    assert 'RETRY FL-H-1-2020 fl:790.33' not in p.stdout and 'RETRY FL-H-1-2020 fl:790.35' not in p.stdout, p.stdout
+    assert 'RETRY FL-H-1-2020 fl:790.36: the located record fl-790.36.json is unreadable' in p.stdout and p.returncode == 4, (p.returncode, p.stdout)
+    assert sorted(d['query_or_url'].split(' for ')[0] for d in dead_ends(S)) == ['cited-law fl:790.33', 'cited-law fl:790.35'], dead_ends(S)
+
+
+@check
+def cited_proof_refuses_a_served_url_with_no_edition_year(t):
+    """Final review N3: for an EDITION_SITES state (fl, mn, us) the page must be served from a URL that names an edition
+    year. A redirect to the site's undated page (its current edition) is refused, not taken for the edition the record
+    names. Tamper: the record names the 2019 edition and the page is served from each site's undated URL. Control: a
+    South Carolina act page (not an EDITION_SITES state) served from a URL with no year is still saved."""
+    pf = cited_proof_module(); os.makedirs(t)
+    n, n1 = ed_page(t, 2019), ed_page(t, 2020)
+    undated = {'fl': 'https://www.flsenate.gov/Laws/Statutes/790.33', 'mn': 'https://www.revisor.mn.gov/statutes/cite/624.714',
+               'us': 'https://www.govinfo.gov/link/uscode/18/922?link-type=html'}
+    for st, u in undated.items():
+        assert st in pf.EDITION_SITES and pf.edition_year(st, u) is None and cited_page_module().host_ok(st, u), f'tamper applied: {u} is an allowed {st} URL with no year'
+    loc = {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{n1}'}
+    with test_env(STAGE5_TEST_EFFECTIVE=undated['fl']):
+        cpf_refused(pf.prove_edition, loc, '2019-08-16', f'{t}/raw/state-fl', None, word='names no edition year')
+    key = {'fl': 'fl:790.33', 'mn': 'mn:624.714', 'us': 'us:18-922'}
+    for st, u in undated.items():
+        with test_env(STAGE5_TEST_EFFECTIVE=u):
+            cpf_refused(pf._save, {'citation_key': key[st]}, f'{t}/save-{st}', f'file://{n}', '2019-07-03', word='names no edition year')
+        assert not [f for f in os.listdir(f'{t}/save-{st}') if not f.startswith('.')], ('a refused page is not kept', os.listdir(f'{t}/save-{st}'))
+    with test_env(STAGE5_TEST_EFFECTIVE='https://www.scstatehouse.gov/sess125_2023-2024/bills/3594'):
+        assert pf._save({'citation_key': 'sc:act-111-2024'}, f'{t}/save-sc', f'file://{n}', '2024-03-07')[0]
+    assert pf.prove_edition(loc, '2019-08-16', f'{t}/raw2/state-fl', None)['covers_until'] == FL20
+
+
+@check
+def cited_law_needs_prints_ohio_existing_sections(t):
+    """Final review N4: Ohio's "That existing section(s) ... is (are) hereby repealed" is not a need, but it is never
+    dropped silently: needs prints `OHIO-EXISTING <bill> <first 120 characters>` on stderr (beside UNPARSED and SUNSET),
+    and --audit prints it on stdout too. Tamper: a bill whose stored text holds only that line."""
+    only = 'Section 2. That existing section 9.68 of the Revised Code is hereby repealed.'
+    rows, p = cited_needs(t, 'oh', {'OH-SB-4-2023': only}, '--audit')
+    assert json.load(open(f'{t}/store/instruments/state-oh/OH-SB-4-2023.json'))['operative_text'] == only, 'tamper applied: only that line'
+    assert rows == [], rows
+    line = 'OHIO-EXISTING OH-SB-4-2023 That existing section 9.68 of the Revised Code is hereby repealed.'
+    assert line in p.stderr.splitlines(), p.stderr
+    assert line in p.stdout.splitlines(), p.stdout
+
+
+@check
+def cited_locate_rewrites_tries_for_every_key(t):
+    """Final review N5: tries.json reports the collector runs on file for every key of the needs file, rewritten on each
+    locate, not only for keys that get a job. Tamper: a stale tries.json (oh:9.68 at 1, a key not in the needs at 5),
+    two runs on file for oh:9.68 and its dead end on file (so it gets no job), oh:9.69 with no date."""
+    need = [('OH-SB-1-2023', 'oh:9.68', '2023-03-01', 'repeal'), ('OH-SB-2-2023', 'oh:9.69', '', 'repeal')]
+    R = f'{t}/run'; os.makedirs(f'{t}/store'); os.makedirs(R)
+    wave_results(f'{R}/collect/wave', 'oh:9.68', 2); cited_dead_end(f'{t}/store', 'oh:9.68', 'OH-SB-1-2023', '2023-03-01')
+    json.dump({'oh:9.68': 1, 'oh:9.99': 5}, open(f'{R}/tries.json', 'w'))
+    assert len(glob.glob(f'{R}/collect/wave/collect-oh-9.68.result*.json')) == 2, 'tamper applied: two runs on file'
+    p, _ = cited_locate(t, need)
+    assert 'DEAD END ON FILE OH-SB-1-2023 oh:9.68' in p.stdout and jobs_rows(R) == [], (p.stdout, jobs_rows(R))
+    assert json.load(open(f'{R}/tries.json')) == {'oh:9.68': 2, 'oh:9.69': 0}, json.load(open(f'{R}/tries.json'))
+
+
+@check
 def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
     """Maine 2026-11-20 (runner: "Both, with the flag"): a Yea to accept a Majority Ought Not to Pass report is a vote
     against the bill. The finding keeps its literal act and carries `against_bill`; the bill table counts it as a No,

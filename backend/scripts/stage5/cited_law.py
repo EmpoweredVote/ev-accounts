@@ -31,7 +31,9 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
                        amended to read: ..." 790.335 is changed, not removed (AMEND: amended, to read:, created,
                        reenacted, added, enacted). Its kind is the governing verb's: delete-entire or repeal.
              not one   Ohio's "That existing section(s) ... of the Revised Code is (are) hereby repealed", which repeals
-                       the old text of a section the bill's "amended to read" section replaces (OH_EXISTING).
+                       the old text of a section the bill's "amended to read" section replaces (OH_EXISTING). Never
+                       dropped silently: each prints `OHIO-EXISTING <bill> <first 120 characters>` on stderr (with
+                       --audit on stdout too), and is not a need.
            Citations are read by a small grammar per state (GRAMMAR: fl tn me oh mn or ky ut sc wa ca us, and nv ms
            nd). A removal section no grammar parses (no grammar for the state, a chapter, a session law), under
            MAX_UNPARSED (400) characters, is printed `UNPARSED <bill> <section text>` on stderr, never dropped; a longer
@@ -91,8 +93,8 @@ locate     For each need of --needs (one per bill and citation_key) with a bill_
            GUARD_TRIES (2) runs on file it is a fault: no job, `GUARD <key>` on stderr, exit 3 at the end (every other
            key's records and jobs are still written); else a result on file is moved aside (.result.run<n>.json, with
            its .err; printed `RAN`) so the next wave runs the job again, and the job prints `run <runs+1> of 2`.
-           --tries-file (default <run>/tries.json) only reports the counts. Exit 0; 2 on a broken needs file; 3 on the
-           guard.
+           --tries-file (default <run>/tries.json) only reports the counts: rewritten on each locate for every key of
+           the needs file. Exit 0; 2 on a broken needs file; 3 on the guard.
 
 prove      For each need of --needs (one per bill and citation_key; a repeated pair is proven once), in order:
              1. the store (--store, default this checkout's source store): a version of law/<scope-dir>/<key>.json that
@@ -105,7 +107,8 @@ prove      For each need of --needs (one per bill and citation_key; a repeated p
              3. a ProofError or a `none` record appends one dead end to <store>/dead-ends.jsonl ({at, scope, topic_key
                 (--topic), query_or_url "cited-law <key> for <bill> (<bill_date>): <reason>", result nothing, by
                 "cited_law.py prove"}), unless one younger than 183 days for that key, bill and date is on file, in
-                these cases: an empty bill_date; a record locate wrote itself (<key>@<date>.json); a collector's record
+                these cases: an empty bill_date; a record locate wrote itself (<key>@<date>.json, also one that is unreadable or
+                for another key); a collector's record
                 (<key>.json) with 2 collector runs on file (collector_runs, in --wave, default
                 <dirname(located)>/collect/wave); no record at all, for a state with no official hosts or with 2 runs
                 on file. Otherwise no dead end is written (final review I1+I2): a collector's `none` or refused record
@@ -326,7 +329,8 @@ def own_words(text):
 
 
 def scan(bill, state, operative_text):
-    """[(needs, [(tag, text)], hit, section text)] for each section of the bill; tag UNPARSED, UNPARSED-LONG or SUNSET.
+    """[(needs, [(tag, text)], hit, section text)] for each section of the bill; tag UNPARSED, UNPARSED-LONG, SUNSET or
+    OHIO-EXISTING.
     A section with needs can carry tags too: a session law beside a parsed citation (UNPARSED), or a citation in it
     whose verb is a repeal date the bill states (SUNSET; final review T7: never a silent skip)."""
     txt = (operative_text or '').strip()
@@ -360,12 +364,16 @@ def scan(bill, state, operative_text):
         if not needs: out.append(([], [('SUNSET' if SUNSET.search(base) else 'UNPARSED', part)], False, part)); continue
         other = SESSION_LAW.search(AS_AMENDED.sub('', body_t))
         out.append((needs, ([('UNPARSED', part)] if other else []) + ([('SUNSET', part)] if sunset else []), True, part))
-    return out
+    # final review N4: Ohio's "That existing section(s) ... is (are) hereby repealed" is not a need, but never dropped
+    # silently: each one is tagged OHIO-EXISTING (its first AUDIT_CHARS characters), on any section (one entry per part)
+    return [(ns, tags + [('OHIO-EXISTING', one_line(m.group(0))[:AUDIT_CHARS]) for m in OH_EXISTING.finditer(part)], hit, part)
+            for ns, tags, hit, part in out]
 
 
 def find_needs(bill_id, operative_text, state=None, tagged=False):
     """(needs, unparsed section texts) of one bill; a Need is dict(bill, scope, citation_key, citation, unit, kind,
-    bill_date), bill_date left None (filled by bill_date()). tagged: the unparsed come as (UNPARSED|UNPARSED-LONG, text)."""
+    bill_date), bill_date left None (filled by bill_date()). tagged: the unparsed come as (UNPARSED|UNPARSED-LONG|SUNSET|
+    OHIO-EXISTING, text)."""
     state = (state or bill_id.split('-')[0]).lower()
     scope = 'federal' if state == 'us' else f'state:{state}'
     needs, seen, unparsed = [], set(), []
@@ -450,14 +458,20 @@ def needs_cmd():
         chosen = sorted({(r.get('bill') or '').strip() for r in csv.DictReader(open(opt('--truth', required=True, usage=USAGE)), delimiter='\t')} & set(table))
     paths = bill_table.instrument_paths(opt('--store', bill_table.STORE))
     ds, dates, audit = opt('--ds'), opt('--dates'), '--audit' in sys.argv
-    rows, n_un, n_nodate = [], 0, 0
+    rows, n_un, n_nodate, n_oh = [], 0, 0, 0
     for b in chosen:
         if b not in paths: print(f'NO INSTRUMENT {b}', file=sys.stderr); continue
         text = json.load(open(paths[b])).get('operative_text') or ''
         if audit:
-            for ns, un, hit, part in scan(b, st, text): print(f"{'HIT' if hit else 'MISS'} {b} {one_line(part)[:AUDIT_CHARS]}")
+            for ns, un, hit, part in scan(b, st, text):
+                print(f"{'HIT' if hit else 'MISS'} {b} {one_line(part)[:AUDIT_CHARS]}")
+                for tag, u in un:
+                    if tag == 'OHIO-EXISTING': print(f'{tag} {b} {u}')
         needs, unparsed = find_needs(b, text, st, tagged=True)
-        for tag, u in unparsed: print(f'{tag} {b} {one_line(u)}', file=sys.stderr); n_un += 1
+        for tag, u in unparsed:
+            print(f'{tag} {b} {one_line(u)}', file=sys.stderr)
+            if tag == 'OHIO-EXISTING': n_oh += 1
+            else: n_un += 1
         if not needs: continue
         d, src = bill_date_source(b, ds, dates)
         if d: print(f'DATE {b} {d} {src}', file=sys.stderr)
@@ -467,7 +481,7 @@ def needs_cmd():
         fh.write('\t'.join(COLS) + '\n')
         for r in rows: fh.write('\t'.join(one_line(str(r[c])) for c in COLS) + '\n')
     print(f'cited_law needs: {len(chosen)} bills scanned, {len({r["bill"] for r in rows})} with needs, {len(rows)} needs, '
-          f'{len({r["citation_key"] for r in rows})} citation keys, {n_un} unparsed, {n_nodate} without a date -> {out}', file=sys.stderr)
+          f'{len({r["citation_key"] for r in rows})} citation keys, {n_un} unparsed, {n_oh} Ohio existing-section repeals, {n_nodate} without a date -> {out}', file=sys.stderr)
 
 
 PROVE_USAGE = ('cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>] [--topic <key>] '
@@ -525,7 +539,11 @@ def prove_cmd():
             if not d: raise _cited_proof.ProofError('no bill_date (from a structured field only): cannot be proven')
             if (key, d) not in recs:
                 try: recs[(key, d)] = located_record(located, key, d) + (None,)
-                except _cited_proof.ProofError as e: recs[(key, d)] = (None, f"{key.replace(':', '-')}.json", e)
+                except _cited_proof.ProofError as e:
+                    # final review N2: the file that raised is named, so a bad dated record (<key>@<date>.json, written by
+                    # locate itself) is a dead end like any failed dated record, never a RETRY that nothing moves aside
+                    dated = f"{key.replace(':', '-')}@{d}.json"
+                    recs[(key, d)] = (None, dated if os.path.exists(os.path.join(located, dated)) else f"{key.replace(':', '-')}.json", e)
             loc, name, bad = recs[(key, d)]
             if bad: raise bad
             if loc is None:
@@ -731,10 +749,9 @@ def locate_cmd():
         print(f'COLLECT {key}: {prompt} (run {runs[key] + 1} of {GUARD_TRIES})')
     jobs_f = os.path.join(collect, 'jobs.tsv')
     open(jobs_f, 'w').write('\n'.join(lines) + '\n')
-    if runs:   # report only: the guard reads the result files, never this
-        try: tries = json.load(open(tries_f)) if os.path.exists(tries_f) else {}
-        except (OSError, ValueError): tries = {}
-        tries.update(runs); _cited_proof._write(tries_f, tries)
+    # report only: the guard reads the result files, never this. Final review N5: rewritten on each locate for every
+    # key of the needs file, from the result files on disk, so a key that got no job this round is not left stale.
+    _cited_proof._write(tries_f, {k: collector_runs(wave_dir, k) for k in sorted({r['citation_key'].strip() for r in rows})})
     if jobs:
         print(f'NEXT python3 -I scripts/stage5/wave.py {jobs_f} --out {wave_dir} --add-dir {located}, then cited_law.py prove, then '
               f'locate again: repeat until locate writes no jobs (two rounds at most).')

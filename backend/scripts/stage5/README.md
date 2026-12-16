@@ -310,14 +310,16 @@ finds the same bill dates).
   removal it could not turn into a need: `UNPARSED` (a session law, a chapter, a staff summary), `UNPARSED-LONG`, and
   `SUNSET` (a repeal date the bill states, "is repealed July 1, 2027", as in Utah's 63I-1-2xx lists; also printed for
   a section that has a need beside it). Ohio's "That existing sections ... are hereby repealed" (the old text of a
-  section the bill amends) is not a need. `NO DATE <bill>`: no structured
+  section the bill amends) is not a need; it prints `OHIO-EXISTING <bill> <first 120 characters>` (with `--audit`
+  on stdout too), so none is dropped without a word. `NO DATE <bill>`: no structured
   date; give one in `--dates` (`bill  date  source`, the source naming the record, never prose) or leave it. Several
   tables: run it once per table and join the files under one header. `--truth <tsv>` picks the calibration bills.
 - **locate** writes `<run>/located/<key>@<bill_date>.json` itself for an act in the store and for the dated-edition
   states (Florida, Minnesota, US Code), fetching their pages into `<run>/pages`; every other citation gets one Sonnet
   collector job in `<run>/collect/jobs.tsv` (`<run>/collect/<key>.md`), which writes `<run>/located/<key>.json`. A
   collector never supplies the wording, only where to read it.
-- **prove** judges each page by the URL that served it, and refuses an edition proof outside Florida, Minnesota and
+- **prove** judges each page by the URL that served it (for Florida, Minnesota and the US Code that URL must name an
+  edition year: a redirect to the undated current page is refused), and refuses an edition proof outside Florida, Minnesota and
   the US Code (a collector's cut-off is never proof) and anchors that do not span the whole section (the site's
   section pattern, or on Maine's, Kentucky's and Ohio's current page the history marker right after `end_words` and
   `start_words` right after the section heading, one first-subsection label at most; Utah has neither). It
@@ -327,8 +329,10 @@ finds the same bill dates).
 - **Two runs per citation, then the guard.** A collector's `none` record, or one `prove` refuses, after its first run
   is not a dead end: `prove` prints `RETRY <bill> <key>` (exit 4) and moves the record aside, and the next `locate`
   writes the job again (`run 2 of 2`). A need with no record and no run is `NOT LOOKED UP` (exit 4), never a dead
-  end. After the second run `prove` writes the dead end. Runs are counted from the wave's result files
-  (`<run>/collect/wave/collect-<key>.result*.json`; `<run>/tries.json` only reports them). A key that still needs a
+  end. After the second run `prove` writes the dead end. A record `locate` wrote itself (`<key>@<date>.json`) that
+  fails, is unreadable or is for another key is a dead end at once. Runs are counted from the wave's result files
+  (`<run>/collect/wave/collect-<key>.result*.json`; `<run>/tries.json` only reports them, rewritten on each `locate`
+  for every key of the needs file). A key that still needs a
   job after two runs stops `locate` with `GUARD <key>` and exit 3, and nothing more is spent. A dead end is not looked
   up again for 183 days.
 - `prompts` refuses (exit 2) a flagged bill with a need that has neither a proven version nor a dead end: the lookup

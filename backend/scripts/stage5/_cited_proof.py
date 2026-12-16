@@ -81,12 +81,18 @@ def _save(loc, pages, url, when):
     """Fetch url into pages as <key>@<when>.<sha8>.<ext> (the sha in the name: a refetch never overwrites the file an
     older version's saved_copy points to); (page text, saved_copy dict, saved path, final URL). Final review I4: the
     page is judged by the URL that served it. When that final URL names an edition year (edition_year) and it is not
-    the year the record's URL names, the page is another edition than the record claims: refused."""
+    the year the record's URL names, the page is another edition than the record claims: refused. Final review N3: for
+    an EDITION_SITES state a final URL that names no edition year (a redirect to the site's undated page, its current
+    edition) is refused too; other states (act pages, current-law pages) skip this."""
     state = loc['citation_key'].split(':')[0]
     ext = 'pdf' if url.lower().split('?')[0].endswith('.pdf') else 'html'
     base = f"{loc['citation_key'].replace(':', '-')}@{when}"
     path, sha, final = fetch(url, pages, f'{base}.fetching.{ext}', state)
     fy, ry = edition_year(state, final), edition_year(state, url)
+    if fy is None and state in EDITION_SITES:
+        os.remove(path)
+        raise ProofError(f'the page was served from {final}, which names no edition year ({state} publishes by edition year; the '
+                         f'record\'s URL names {ry or "none"}): {url}')
     if fy is not None and fy != ry:
         os.remove(path)
         raise ProofError(f'the page was served from {final}, which names the edition year {fy}, not the year of the record\'s URL '
