@@ -4,7 +4,7 @@ already decided under the same ruling.
 The key is the ruling. Each active ruling of the topic names example bills in its `coder_line` and its proposal
 readings: its instances. An instance's answer is its current bill-table row ("rung n" or "no-rung"), from any
 bill-table-xx.json in the stage5 folder or one folder below (backups, parts and agent copies are not read). Rows settled
-by the readers or the checker are never precedent (no self-reinforcement); every other row passed stop 1 and the season
+by the readers or the checker, and rows still flagged (the author's guess), are never precedent; every other row passed stop 1 and the season
 review. An example with no row is no example (`missing`). Bills are matched by full row key only ("SD-HB-1182-2020",
 case folded): a human form ("HB 1182") names no state or year.
 
@@ -60,7 +60,7 @@ class Index:
                 if k in excl: continue
                 if k not in rows: miss.append(k); continue
                 b, r = rows[k]
-                if r.get('settled_by') in NOT_PRECEDENT: continue
+                if r.get('settled_by') in NOT_PRECEDENT or (r.get('flag') or '').strip(): continue   # a flagged row holds only a guess
                 inst[b] = label(r.get('rung'))
             self._inst[fm['id']] = inst
             if miss: self.missing[fm['id']] = miss

@@ -5,8 +5,6 @@ by two separate Opus agents instead of stopping the run for Chris (stop 1). They
 usage: python3 -I scripts/stage5/bill_readers.py prompts   --profile <json> --table <bill-table-xx.json> --out <dir>
                                                            [--store <dir>] [--state xx] [--worktree <dir>]
                                                            [--ds <dir>] [--dates <tsv>]
-       python3 -I scripts/stage5/bill_readers.py settle    --profile <json> --table <bill-table-xx.json> --dir <dir>
-                                                           --research <dir> [--store <dir>] [--state xx]
        python3 -I scripts/stage5/bill_readers.py calibrate --truth <tsv> --dir <dir> (--profile <json> | --rungs <n>)
 
 prompts    for every bill still flagged in the table, writes <out>/<bill>/reader-1.md and reader-2.md from
@@ -48,26 +46,15 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            note names each item cut short or left out), goes through the person scrub, and counts as the bill's own section for the bill-naming check. A need with
            neither a covering version nor a dead end means the lookup was skipped: exit 2, nothing written,
            "cited law not looked up for <bill>: <keys>. Run cited_law.py needs / locate / prove first."
-settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill still flagged:
+settle     RETIRED (decision checker spec 2026-12-16 §4.5): exit 2, nothing written. Two readers agreeing is gate G0 of
+           `checker.py decide`; `checker.py apply` settles (when "bill_readers_calibrated" is true, Chris's switch) and
+           files the hold items this command used to: a split is a bill-split item, both cannot-read a fault, an
+           abstain (ask-chris, or one cannot-read) a question with both readers' reasoning. Reader files:
              {"bill": str, "answer": "rung 1".."rung <rungs>"|"no-rung"|"cannot-read"|"ask-chris", "quote": str, "rulings": [id],
-              "reasoning": str}   (reasoning optional: files before 2026-12-15 have none; `calibrate` prints it on a miss)
-           agree       `bill_table.py settle <bill> --answer "readers agree: <answer>" --by readers --quotes <dir>/<bill>`,
-                       with `--rung <n|none> --deciding-words "<a reader's quote>"` when the agreed rung differs from
-                       the row's (reader 1's quote, then reader 2's, when check refuses the first).
-           both cannot-read  NOT settled: the bill's people are held as today. The flag stays (so they stay out of the
-                       record script and the write), the row gets `readers: {"answer": "cannot-read", "quotes": <dir>}`,
-                       and a `fault` item (blocks none) names the `bill_table.py settle … --by "<Chris …>"` command:
-                       hold, drop the rung or build a path is Chris's call (card A5).
-           both abstain (ask-chris, or ask-chris and cannot-read; practice run 1, 2026-12-16)  NOT settled, held as
-                       for cannot-read: the flag stays, the row gets `readers: {"answer": "ask-chris", ...}`, and a
-                       `question` item (blocks none) carries both readers' reasoning and the settle command.
-           disagree    `waiting.py add --kind bill-split --blocks none --bills <bill>`; the flag stays.
-           no verdict  a reader file missing or malformed (not JSON, another bill, an answer not in the list), or the
-                       agreed words not in the operative text: nothing settled, no list item; reported. One reader is
-                       never enough.
-           Refused (exit 2) unless the profile says "bill_readers_calibrated": true (set by the calibration run,
-           plan Task 12). A bill left for the runner (as in prompts) is listed, not read. Exit 0 when every flagged
-           bill was settled, split, held or left for the runner; 1 when any had no verdict.
+              "reasoning": str}
+           Reader 2's prompt is reader 1's re-ordered: the bill before the rulings, the rulings reversed (stability).
+           `prompts --leave-out <bill>` (the replay): only that bill, its own state section left out, a rulings line
+           naming only it dropped, one naming it among others blanked; <out>/<bill>/leave-out.json says which.
 calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --profile (coder-config.json) or
            --rungs; neither given is exit 2. --truth is a TSV with the header `bill  chris_answer_value  chris_words`: Chris's past stop-1 answer on
            each bill, as one of the reader values, with his words beside it. For each truth bill it reads both reader
@@ -671,84 +658,9 @@ def prompts():
 # ---- settle ----
 
 def settle():
-    prof, table = load(opt('--profile', required=True, usage=USAGE), opt('--table', required=True, usage=USAGE))
-    if prof.get('bill_readers_calibrated') is not True:
-        die(f'{opt("--profile")}: "bill_readers_calibrated" is not true. The readers settle nothing until the calibration '
-            '(bill_readers.py calibrate on Chris\'s past answers) passes for this topic. Nothing written.')
-    tpath = os.path.abspath(opt('--table')); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
-    R = opt('--research', required=True, usage=USAGE); xx = unit_of(tpath)
-    store = opt('--store', bill_table.STORE)
-    import stage5_prompts as sp, waiting
-    rungs = sp.config(prof)['rungs']
-    rung_of = lambda a: None if a == 'no-rung' or a in ABSTAIN else int(a.split()[1])
-    settled, splits, none, held, runner = [], [], [], [], []
-    for b in sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip()):
-        folder = os.path.join(D, b)
-        if for_the_runner(table['bills'][b]): runner.append(b); continue
-        if not os.path.isdir(folder): none.append((b, 'no readers ran (no folder)')); continue
-        ans, bad = pair(folder, b, rungs)
-        if ans is None: none.append((b, '; '.join(bad))); continue
-        a1, a2 = ans[0]['answer'], ans[1]['answer']
-        if (a1 in ABSTAIN or a2 in ABSTAIN) and not a1 == a2 == 'cannot-read':
-            # practice run 1 and sheet Q7 A (2026-12-16): either reader abstains (and not both cannot-read, a fault
-            # below): held as for cannot-read (the flag stays; nothing nulled); a question for Chris, with reasons.
-            why = ' '.join(f'Reader {k + 1}: {x["reasoning"].strip()}' for k, x in enumerate(ans) if (x.get('reasoning') or '').strip())
-            what = (f'the readers ask you: {b}: reader 1 {a1}, reader 2 {a2}. {why} The bill\'s people held; the flag stays. '
-                    f'Readers\' files: {folder}.').replace('  ', ' ')
-            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your reading>" '
-                   '--by "<Chris Andrews|Chris Cantrell>" [--rung <n|none> --deciding-words "<words of the bill>"]')
-            short = 'ask-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
-            try: iid, _ = waiting.add(R, 'question', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
-            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
-            table['bills'][b]['readers'] = {'answer': 'ask-chris', 'quotes': folder}
-            held.append((b, iid, f'reader 1 {a1}, reader 2 {a2} (ask-chris)')); continue
-        if a1 != a2:
-            what = (f'The two bill readers disagree on {b}: reader 1 says {a1}, reader 2 says {a2}. Their quotes: {folder}. '
-                    'The bill stays flagged, so its people stay out of the record script and the write.')
-            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your reading>" --by "<Chris Andrews|Chris Cantrell>" '
-                   '[--rung <n|none> --deciding-words "<words of the bill>"]')
-            short = 'bill-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
-            try: iid, _ = waiting.add(R, 'bill-split', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
-            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
-            splits.append((b, a1, a2, iid)); continue
-        if a1 == 'cannot-read':
-            # spec §7: both cannot-read is agreement, and the bill's people are held as today: the flag stays (a flag
-            # keeps them out of the record script and the write), nothing is nulled, and Chris decides (card A5: hold
-            # them, drop the rung, or build a path)
-            what = (f'no readable text (both readers): {b}: the bill\'s people held; the flag stays. Readers\' files: {folder}.')
-            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your words: hold, drop the rung, or build a path>" '
-                   '--by "<Chris Andrews|Chris Cantrell>" [--rung <n|none> --deciding-words "<words of the bill>"]')
-            short = 'no-text-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
-            try: iid, _ = waiting.add(R, 'fault', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
-            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
-            table['bills'][b]['readers'] = {'answer': 'cannot-read', 'quotes': folder}
-            held.append((b, iid, 'both readers cannot-read')); continue
-        want, have = rung_of(a1), table['bills'][b].get('rung')
-        base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'readers agree: {a1}',
-                '--by', 'readers', '--quotes', folder, '--store', store, '--rungs', str(rungs)] + (['--saved-root', opt('--saved-root')] if opt('--saved-root') else [])
-        if want == have: tries = [base]
-        else:
-            qs = [q.strip() for q in (ans[0].get('quote'), ans[1].get('quote')) if (q or '').strip()]
-            qs = list(dict.fromkeys(qs)) + ([''] if want is None else [])
-            tries = [base + ['--rung', 'none' if want is None else str(want), '--deciding-words', q] for q in qs]
-        msgs = []
-        for cmd in tries:
-            p = subprocess.run(cmd, capture_output=True, text=True)
-            if p.returncode == 0: settled.append((b, a1, have, want)); break
-            msgs.append((p.stdout + p.stderr).strip().replace('\n', ' | '))
-        else: none.append((b, f'both say {a1}, but bill_table.py settle refused: ' + (' || '.join(msgs) or 'no quote to use')))
-    if held:   # the readers' answer on the held rows; re-read the table, since bill_table.py settle wrote it meanwhile
-        fresh = json.load(open(tpath))
-        for b, _, _ in held: fresh['bills'][b]['readers'] = table['bills'][b]['readers']
-        json.dump(fresh, open(tpath, 'w'), indent=1, ensure_ascii=False); open(tpath, 'a').write('\n')
-    for b, a, have, want in settled:
-        print(f'settled {b} by readers: {a}' + ('' if have == want else f' (rung {have} -> {"none" if want is None else want})'))
-    for b, a1, a2, iid in splits: print(f'split {b}: reader 1 {a1}, reader 2 {a2} -> list item {iid} (still flagged)')
-    for b, iid, how in held: print(f'held {b}: {how}; the flag stays (its people held) -> list item {iid}')
-    for b in runner: print(f'left for the runner: {b} (a reading of a vote on an earlier version)')
-    for b, why in none: print(f'NO VERDICT {b}: {why} (still flagged; nothing settled)')
-    print(f'{len(settled)} settled by readers, {len(splits)} split, {len(held)} held (no readable text, or asked), {len(runner)} left for the runner, {len(none)} no verdict')
-    sys.exit(1 if none else 0)
+    die('bill_readers.py settle is retired (decision checker spec 2026-12-16 §4.5): two readers agreeing is gate G0 of '
+        'the checker, which also checks precedent, impact and a third model before it settles anything. Run '
+        '`checker.py decide`, then `checker.py apply` (which needs "bill_readers_calibrated": true, Chris\'s switch). Nothing written.')
 
 
 # ---- calibrate ----

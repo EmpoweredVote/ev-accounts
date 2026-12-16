@@ -1724,6 +1724,195 @@ def for_third_keeps_blindness(t):
     except ValueError: pass
 
 
+def checker_fixture(t, flagged, calibrated=True):
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=flagged)
+    json.dump({**json.load(open(P)), 'sides': '1,2,3/4,5', 'bill_readers_calibrated': calibrated}, open(P, 'w'))
+    RD = f'{t}/rulings'; os.makedirs(RD)
+    return P, S, S5, T, R, RD
+
+
+def checker_go(t, P, T, D, S, st, apply=True, extra=()):
+    """decide (then apply) with the OpenRouter stand-in and the fixture's rulings folder."""
+    env = {'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'}
+    RD = f'{t}/rulings'; os.makedirs(RD, exist_ok=True)
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, ok=False)   # reader-1.md, as a real run has
+    p = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', 'stub/model', *extra, ok=False, env=env)
+    if not apply or p.returncode == 2: return p
+    q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, ok=False, env=env)
+    q.stdout = p.stdout + q.stdout; q.stderr = p.stderr + q.stderr
+    return q
+
+
+def decisions(D): return {d['bill']: d for d in map(json.loads, open(f'{D}/decisions.jsonl'))}
+
+
+def both(D, b, a, quote='', **kw):
+    for n in (1, 2): reader_answer(D, b, n, a, quote, **kw)
+
+
+@check
+def checker_all_pass_applies(t):
+    """Decision checker spec 4.5: readers agree, no precedent against, no impact sign, the third model agrees: applied
+    with --by checker and the gate record on the row."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    B = json.load(open(T))['bills']
+    for b, r in (('XX-HB-2-2025', 3), ('XX-HB-6-2025', 2)):
+        assert (B[b]['settled_by'], B[b]['rung'], B[b]['flag']) == ('checker', r, ''), B[b]
+        assert B[b]['checks']['g3']['answer'] == f'rung {r}' and B[b]['checks']['g1']['result'] == 'no-precedent', B[b]['checks']
+    assert 'Quillfeather' not in st.bodies[0]['messages'][0]['content'] and 'reader-1.json' not in st.bodies[0]['messages'][0]['content']
+
+
+@check
+def checker_record_only_when_switch_off(t):
+    """Readers stay off: without bill_readers_calibrated, decide writes decisions and apply refuses; the table is unchanged."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    before = open(T).read(); st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert p.returncode == 2 and 'bill_readers_calibrated' in p.stderr and open(T).read() == before, (p.returncode, p.stderr)
+    assert decisions(D)['XX-HB-2-2025']['result'] == 'apply'
+
+
+@check
+def checker_g0_split_holds(t):
+    """G0 control and the list items of the old readers settle: a split is a bill-split item; both cannot-read a fault;
+    an abstain (ask-chris, or one cannot-read) a question with the readers' reasoning. Each held bill keeps its flag and
+    gets `checker` on its row; a second run files no second item. G3 is never paid for a held bill."""
+    fl = ('XX-HB-4-2025', 'XX-HB-5-2025', 'XX-HB-6-2025', 'XX-HB-7-2025')
+    P, S, S5, T, R, RD = checker_fixture(t, fl)
+    D = f'{t}/run'
+    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report'); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report')
+    both(D, 'XX-HB-5-2025', 'cannot-read')
+    reader_answer(D, 'XX-HB-6-2025', 1, 'ask-chris', '', reasoning='No ruling names a study.'); reader_answer(D, 'XX-HB-6-2025', 2, 'cannot-read', '')
+    reader_answer(D, 'XX-HB-7-2025', 1, 'ask-chris', '', reasoning='The old fee is not shown.'); reader_answer(D, 'XX-HB-7-2025', 2, 'rung 4', 'A study', reasoning='A cheaper renewal.')
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st); q = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert p.returncode == 0 and q.returncode == 0, (p.stdout, p.stderr)
+    assert st.bodies == [], 'G3 is not asked about a bill G0 held'
+    dd = decisions(D)
+    assert {b: dd[b]['held_by'] for b in fl} == {b: 'G0' for b in fl}, dd
+    B = json.load(open(T))['bills']
+    for b in fl: assert B[b]['flag'].strip() and B[b]['rung'] == 3 and 'settled_by' not in B[b] and B[b]['checker']['held'] == 'G0', B[b]
+    L = {x['bills'][0]: x for x in wl_lines(R)}
+    assert {b: L[b]['kind'] for b in fl} == {'XX-HB-4-2025': 'bill-split', 'XX-HB-5-2025': 'fault', 'XX-HB-6-2025': 'question', 'XX-HB-7-2025': 'question'}, L
+    assert all(x['blocks'] == 'none' for x in L.values()) and len(wl_lines(R)) == 4, 'one item each, blocks none, no second item'
+    assert 'No ruling names a study.' in L['XX-HB-6-2025']['what'] and 'A cheaper renewal.' in L['XX-HB-7-2025']['what'], L
+    assert 'bill_table.py settle' in L['XX-HB-5-2025']['answer_with'], L['XX-HB-5-2025']
+    for bad in ('Quillfeather', 'p-7f3a9c01'): assert bad not in json.dumps(wl_lines(R)), bad
+
+
+@check
+def checker_g1_conflict_holds(t):
+    """G1 control: a ruling names XX-HB-3-2025 at rung 3 (settled, not flagged); readers citing it at rung 4 are held."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 3 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 4', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    d = decisions(D)['XX-HB-2-2025']
+    assert d['held_by'] == 'G1' and d['g1']['conflicts'] == ['tp.wait'] and st.bodies == [], d
+    both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert decisions(D)['XX-HB-2-2025']['result'] == 'apply' and decisions(D)['XX-HB-2-2025']['g1']['result'] == 'pass', decisions(D)
+
+
+@check
+def checker_g2_sign_holds_but_gated_does_not(t):
+    """G2 control: moving XX-HB-1-2025 to rung 5 makes both people's records two-sided (every other bill is rung 3):
+    held. A gated sign alone holds nothing (spec 4.3)."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-1-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-1-2025', 'rung 5', 'A permit is no longer required')
+    st = OrStub([])
+    try: checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    d = decisions(D)['XX-HB-1-2025']
+    assert d['held_by'] == 'G2' and 'two-sided' in [x['kind'] for x in d['g2']['signs']] and st.bodies == [], d
+    sys.path.insert(0, TOOLS); import importlib; ck = importlib.import_module('checker'); importlib.reload(ck); sys.path.remove(TOOLS)
+    assert ck.g2_holds([{'kind': 'gated'}]) is False and ck.g2_holds([{'kind': 'gated'}, {'kind': 'seats-move'}]) is True
+
+
+@check
+def checker_g3_disagree_holds(t):
+    """G3 control: the third model says no-rung where the readers say rung 3: held. A reply with no answer: held."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 3', 'A study is ordered')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'no-rung'}, 'not json'])
+    try: checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    dd = decisions(D)
+    assert dd['XX-HB-2-2025']['held_by'] == 'G3' and dd['XX-HB-2-2025']['g3']['answer'] == 'no-rung', dd['XX-HB-2-2025']
+    assert dd['XX-HB-6-2025']['held_by'] == 'G3' and dd['XX-HB-6-2025']['g3']['error'], dd['XX-HB-6-2025']
+    assert json.load(open(T))['bills']['XX-HB-2-2025']['flag'].strip()
+
+
+@check
+def missing_readers_is_a_hold(t):
+    """Review focus 4: a flagged bill with no reader folder, or one malformed file, is held as no-verdict, never dropped."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; reader_answer(D, 'XX-HB-6-2025', 1, 'rung 3', 'A study')
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    dd = decisions(D)
+    assert set(dd) == {'XX-HB-2-2025', 'XX-HB-6-2025'} and all(d['held_by'] == 'G0' and d['g0']['kind'] == 'no-verdict' for d in dd.values()), dd
+
+
+@check
+def decide_rerun_reuses_answers(t):
+    """Review focus 3: a second decide keeps one line per bill and pays G3 once."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-2-2025', 'answer': 'no-rung'}])
+    try: checker_go(t, P, T, D, S, st, apply=False); checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    assert len(st.bodies) == 1 and len(open(f'{D}/decisions.jsonl').read().splitlines()) == 1, len(st.bodies)
+    assert decisions(D)['XX-HB-2-2025']['result'] == 'apply'
+
+
+@check
+def reverse_reopens_on_new_conflict(t):
+    """Spec 4.6: a checker decision that a later precedent contradicts is reopened (flag back, people held)."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert json.load(open(T))['bills']['XX-HB-2-2025']['settled_by'] == 'checker'
+    run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S)
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 4 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    p = run('checker.py', 'reverse', '--profile', P, '--rulings', RD, ok=False)
+    assert p.returncode == 0 and 'reopened XX-HB-2-2025' in p.stdout, (p.stdout, p.stderr)
+    r = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert r['flag'].startswith('checker decision reopened') and 'tp.wait' in r['flag'] and r['history'][-1]['settled_by'] == 'checker', r
+
+
+@check
+def precedent_skips_flagged_rows(t):
+    """A row still flagged holds only the table author's guess: never precedent."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None)}, {'tp.a': ('active', ['tp'], 'XX-HB-1-2025.')})
+    tb = json.load(open(f'{S5}/bill-table-xx.json')); tb['bills']['XX-HB-1-2025']['flag'] = 'open?'; json.dump(tb, open(f'{S5}/bill-table-xx.json', 'w'))
+    assert pr.Index(RD, S5, 'tp').instances('tp.a') == {}
+
+
+@check
+def bill_readers_settle_is_retired(t):
+    """Spec 4.5: once the checker exists, the readers alone settle nothing: settle refuses and points to checker.py apply."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); before = open(T).read()
+    p = run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
+    assert p.returncode == 2 and 'checker.py apply' in p.stderr and open(T).read() == before, (p.returncode, p.stderr)
+
+
 @check
 def bill_table_settle_by_readers_records_quotes_and_history(t):
     """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
@@ -1852,41 +2041,6 @@ def bill_readers_scrub_keeps_common_words_that_are_one_word_names(t):
     assert 'elector may vote' in out, out
     assert 'Rep. May' not in out and 'QUILLFEATHER' not in out and 'quillfeather' not in out and 'p-123' not in out, out
     assert not any(p.search(out) for p in full), ('the blindness check finds no person left', out)
-
-
-@check
-def bill_readers_settle_agree_split_and_cannot_read(t):
-    """Agree: settled by readers (with --rung when the agreed rung differs). Disagree: a bill-split item, the flag stays. A missing or malformed reader file,
-    or agreed words not in the text: no verdict, nothing settled, no item, exit 1. A topic whose profile does not say
-    the readers are calibrated settles nothing (exit 2)."""
-    fl = ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-4-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025')
-    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
-    D = f'{t}/readers'
-    for n in (1, 2):
-        reader_answer(D, 'XX-HB-1-2025', n, 'rung 5', 'A permit is no longer required', ['g.fees'])
-        reader_answer(D, 'XX-HB-2-2025', n, 'rung 3', 'The waiting period is three days')
-        reader_answer(D, 'XX-HB-8-2025', n, 'rung 5', 'WORDS NOT IN THE BILL')
-    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report on widgets is due'); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report on widgets is due')
-    reader_answer(D, 'XX-HB-6-2025', 1, 'no-rung', 'A study is ordered')
-    reader_answer(D, 'XX-HB-7-2025', 1, 'no-rung', 'A study'); reader_answer(D, 'XX-HB-7-2025', 2, 'maybe', 'A study')
-    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    before = open(T).read(); p = go()
-    assert p.returncode == 2 and open(T).read() == before and not wl_lines(R), 'not calibrated for the topic: the readers settle nothing'
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
-    p = go(); assert p.returncode == 1, (p.returncode, p.stdout, p.stderr)
-    B = json.load(open(T))['bills']
-    assert (B['XX-HB-1-2025']['flag'], B['XX-HB-1-2025']['rung'], B['XX-HB-1-2025']['settled_by']) == ('', 5, 'readers') and B['XX-HB-1-2025']['history'][0]['rung'] == 3
-    assert B['XX-HB-1-2025']['answered'] == 'readers agree: rung 5' and B['XX-HB-1-2025']['quotes'] == os.path.abspath(f'{D}/XX-HB-1-2025')
-    assert (B['XX-HB-2-2025']['flag'], B['XX-HB-2-2025']['rung'], B['XX-HB-2-2025']['settled_by']) == ('', 3, 'readers') and 'history' not in B['XX-HB-2-2025']
-    for b in ('XX-HB-4-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025'): assert B[b]['flag'].strip() and B[b]['rung'] == 3, (b, B[b])
-    L = wl_lines(R); assert len(L) == 1, L
-    it = L[0]
-    assert (it['kind'], it['topic'], it['unit'], it['blocks'], it['bills'], it['people']) == ('bill-split', 'tp', 'xx', 'none', ['XX-HB-4-2025'], []), it
-    for bad in ('Quillfeather', 'p-7f3a9c01', 'Marrowgate', 'p-2b8e4d77'): assert bad not in json.dumps(it), bad
-    out = p.stdout + p.stderr
-    for b in ('XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025'): assert re.search(rf'no verdict[^\n]*{b}|{b}[^\n]*no verdict', out, re.I), (b, out)
-    p = go(); assert p.returncode == 1 and len(wl_lines(R)) == 1, 'run again: no second split item, settled bills skipped'
-    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
 
 
 @check
@@ -2206,78 +2360,16 @@ def bill_readers_prompts_leave_earlier_version_flags_to_the_runner(t):
     flags = {'XX-HB-1-2025': 'The House vote was on an earlier version of the bill: which rung?', 'XX-HB-2-2025': 'Which rung?', 'XX-HB-4-2025': 'Which rung?'}
     P, S, S5, T, R = readers_fixture(t, flagged=tuple(flags), flags=flags)
     tb = json.load(open(T)); tb['bills']['XX-HB-4-2025']['per_vote'] = {'rungs': [3, None], 'note': 'n'}; json.dump(tb, open(T, 'w'))
+    json.dump({**json.load(open(P)), 'sides': '1,2,3/4,5'}, open(P, 'w'))
     D = f'{t}/readers'; p = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
     for b in ('XX-HB-1-2025', 'XX-HB-4-2025'):
         assert not os.path.exists(f'{D}/{b}') and f'left for the runner: {b}' in p.stdout + p.stderr, (b, p.stderr)
     assert os.path.exists(f'{D}/XX-HB-2-2025/reader-1.md') and len(list(csv.DictReader(p.stdout.splitlines(), delimiter='\t'))) == 2
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
     for n in (1, 2): reader_answer(D, 'XX-HB-2-2025', n, 'rung 3', 'The waiting period is three days')
-    p = run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    assert p.returncode == 0 and 'left for the runner: XX-HB-1-2025' in p.stdout and 'NO VERDICT' not in p.stdout, (p.returncode, p.stdout)
-
-
-@check
-def bill_readers_both_cannot_read_holds_the_bill_and_files_a_fault(t):
-    """Spec §7: both cannot-read is agreement, and "the bill's people are held as today". The flag stays (its people
-    stay out of the record script and the write), the row records the readers' answer, and a fault item (blocks none)
-    names the command Chris settles it with. Nothing is nulled."""
-    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
-    D = f'{t}/readers'
-    for n in (1, 2): reader_answer(D, 'XX-HB-5-2025', n, 'cannot-read', '')
-    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    p = go(); assert p.returncode == 0, (p.returncode, p.stdout, p.stderr)
-    r = json.load(open(T))['bills']['XX-HB-5-2025']
-    assert r['flag'].strip() and r['rung'] == 3 and r['why'] == RD_WHY and 'answered' not in r and 'settled_by' not in r, r
-    assert r['readers'] == {'answer': 'cannot-read', 'quotes': os.path.abspath(f'{D}/XX-HB-5-2025')}, r.get('readers')
-    L = wl_lines(R); assert len(L) == 1, L
-    it = L[0]
-    assert (it['kind'], it['blocks'], it['bills'], it['unit'], it['people']) == ('fault', 'none', ['XX-HB-5-2025'], 'xx', []), it
-    assert 'no readable text (both readers)' in it['what'] and "people held" in it['what'], it['what']
-    assert 'bill_table.py settle' in it['answer_with'] and 'XX-HB-5-2025' in it['answer_with'] and 'Chris Andrews|Chris Cantrell' in it['answer_with'], it
-    p = go(); assert p.returncode == 0 and len(wl_lines(R)) == 1, 'run again: no second item'
-    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
-
-
-@check
-def bill_readers_both_ask_chris_holds_the_bill_and_asks_him(t):
-    """Practice run 1 (2026-12-16): 5 of 8 wrong settles began "no ruling names this act" or "the text does not show".
-    A reader may now answer ask-chris: the rulings and the ladder do not clearly decide the bill. When both readers
-    abstain (ask-chris, or one ask-chris and one cannot-read) the bill is held as for cannot-read: the flag stays, the
-    row records the answer, and a question item (blocks none) names the settle command. Nothing is nulled."""
-    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
-    D = f'{t}/readers'
-    reader_answer(D, 'XX-HB-5-2025', 1, 'ask-chris', '', reasoning='No ruling names an ammunition check.')
-    reader_answer(D, 'XX-HB-5-2025', 2, 'cannot-read', '')
-    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    p = go(); assert p.returncode == 0, (p.returncode, p.stdout, p.stderr)
-    assert 'held XX-HB-5-2025' in p.stdout and 'ask-chris' in p.stdout, p.stdout
-    r = json.load(open(T))['bills']['XX-HB-5-2025']
-    assert r['flag'].strip() and r['rung'] == 3 and r['why'] == RD_WHY and 'answered' not in r and 'settled_by' not in r, r
-    assert r['readers'] == {'answer': 'ask-chris', 'quotes': os.path.abspath(f'{D}/XX-HB-5-2025')}, r.get('readers')
-    L = wl_lines(R); assert len(L) == 1, L
-    it = L[0]
-    assert (it['kind'], it['blocks'], it['bills']) == ('question', 'none', ['XX-HB-5-2025']), it
-    assert 'No ruling names an ammunition check.' in it['what'] and 'bill_table.py settle' in it['answer_with'], it
-    p = go(); assert p.returncode == 0 and len(wl_lines(R)) == 1, 'run again: no second item'
-
-
-@check
-def bill_readers_one_abstain_holds_the_bill_as_a_question(t):
-    """Bar of 2026-12-16 (practice sheet Q7 A): one reader abstains (ask-chris or cannot-read) and the other answers:
-    the bill comes to Chris as a question (held, flag stays), not as a bill-split."""
-    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
-    D = f'{t}/readers'
-    reader_answer(D, 'XX-HB-5-2025', 1, 'ask-chris', '', reasoning='The old fee is not shown.')
-    reader_answer(D, 'XX-HB-5-2025', 2, 'rung 4', 'q', reasoning='A cheaper renewal.')
-    p = run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    assert p.returncode == 0 and 'held XX-HB-5-2025' in p.stdout and 'split' not in p.stdout.split('\n')[0], p.stdout
-    r = json.load(open(T))['bills']['XX-HB-5-2025']
-    assert r['flag'].strip() and r['readers']['answer'] == 'ask-chris', r
-    L = wl_lines(R); assert len(L) == 1 and L[0]['kind'] == 'question', L
-    assert 'The old fee is not shown.' in L[0]['what'] and 'A cheaper renewal.' in L[0]['what'], L[0]['what']
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    assert p.returncode == 0 and 'left for the runner: XX-HB-1-2025' in p.stdout and 'no verdict' not in p.stdout.lower(), (p.returncode, p.stdout, p.stderr)
 
 
 @check
