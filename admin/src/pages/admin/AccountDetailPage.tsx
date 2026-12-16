@@ -145,6 +145,7 @@ export function AccountDetailPage() {
   const [actionError, setActionError] = useState<string | null>(null);
   const [actionLoading, setActionLoading] = useState(false);
   const [showDemoteConfirm, setShowDemoteConfirm] = useState(false);
+  const [showSuspendConfirm, setShowSuspendConfirm] = useState(false);
   const [showDeleteConfirm, setShowDeleteConfirm] = useState(false);
   const [deleteLoading, setDeleteLoading] = useState(false);
 
@@ -230,7 +231,9 @@ export function AccountDetailPage() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userId, promotionPage]);
 
-  async function handleAction(action: 'suspend' | 'unsuspend' | 'demote') {
+  async function handleAction(
+    action: 'suspend' | 'suspend-housekeeping' | 'unsuspend' | 'demote',
+  ) {
     setActionError(null);
     setActionLoading(true);
     try {
@@ -965,13 +968,66 @@ export function AccountDetailPage() {
 
         <div className="flex gap-3 flex-wrap">
           {account.account_standing === 'active' ? (
-            <button
-              onClick={() => handleAction('suspend')}
-              disabled={actionLoading}
-              className="px-4 py-2 bg-red-600 hover:bg-red-700 disabled:bg-red-400 text-white text-sm font-medium rounded-md transition-colors"
-            >
-              Suspend Account
-            </button>
+            <>
+              {!showSuspendConfirm ? (
+                <button
+                  onClick={() => setShowSuspendConfirm(true)}
+                  disabled={actionLoading}
+                  className="px-4 py-2 bg-red-600 hover:bg-red-700 disabled:bg-red-400 text-white text-sm font-medium rounded-md transition-colors"
+                >
+                  Suspend Account
+                </button>
+              ) : (
+                /*
+                  This action charges somebody who is not on screen. Since CC_0614 it docks
+                  the inviter 1.00 of 10.00 — four times the old 0.25 — locks their invite
+                  slot for 60 days, and suspends them outright at zero. POST /unsuspend
+                  reverses the standing and none of the rest. Naming them is the whole point
+                  of the step: the operator is about to spend someone else's standing.
+                */
+                <div
+                  data-testid="suspend-confirm"
+                  className="flex items-center gap-2 p-3 bg-red-50 border border-red-200 rounded dark:bg-red-950/20 dark:border-red-800/40"
+                >
+                  <span className="text-sm text-red-800 dark:text-red-300">
+                    Suspend this account and charge {account.invited_by ? account.invited_by.display_name : "the person who invited them"}? They lose 1.00 tolerance and their
+                    invite slot locks for 60 days. Unsuspending does not give either back.
+                  </span>
+                  <button
+                    onClick={() => {
+                      setShowSuspendConfirm(false);
+                      handleAction('suspend');
+                    }}
+                    disabled={actionLoading}
+                    className="px-3 py-1 bg-red-600 hover:bg-red-700 text-white text-sm rounded"
+                  >
+                    Confirm suspension
+                  </button>
+                  <button
+                    onClick={() => setShowSuspendConfirm(false)}
+                    className="px-3 py-1 border border-red-300 text-red-700 dark:text-red-400 text-sm rounded hover:bg-red-100"
+                  >
+                    Cancel
+                  </button>
+                </div>
+              )}
+              {/*
+                The non-punitive takedown. "Suspend Account" also charges the person who
+                invited this member: it docks their tolerance rating, locks their invite slot
+                for 60 days, and can suspend them outright. That is right for misconduct and
+                wrong for a duplicate, a test account, or somebody who asked to be removed.
+                Styled as a secondary action, not a destructive one, because it is not a
+                judgement about anybody.
+              */}
+              <button
+                onClick={() => handleAction('suspend-housekeeping')}
+                disabled={actionLoading}
+                title="Suspends the account without charging the person who invited them. Use for duplicates, test accounts, and removals on request."
+                className="px-4 py-2 bg-white hover:bg-gray-50 disabled:opacity-50 text-gray-800 text-sm font-medium rounded-md border border-gray-300 transition-colors dark:bg-gray-800 dark:hover:bg-gray-700 dark:text-gray-100 dark:border-gray-600"
+              >
+                Suspend (housekeeping)
+              </button>
+            </>
           ) : (
             <button
               onClick={() => handleAction('unsuspend')}
