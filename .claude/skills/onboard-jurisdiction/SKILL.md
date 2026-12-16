@@ -39,7 +39,7 @@ data changes on Chris's Mac** (the automatic `db migration` GitHub workflow is s
 | 4. Job config (`cities.json`, `names.json`) | cloud |
 | 5. Stand-in run and hand checks, `expected-summary.json` | cloud |
 | 6. Dry run and the summary comparison | **Mac** (`county-dry-run.ts`, `county-summary-compare.ts`) |
-| 7. Enable the row | cloud drafts the PR; merged after the Mac dry run matches |
+| 7. Enable the row, then deploy `ev-jobs-legiscan` | cloud drafts the PR; merged after the Mac dry run matches; **Mac** deploys the cron (auto-deploy is off) |
 | 8. Watch the first live run | **Mac** for the Render logs and `local-record:report` (it reads tables `ev_ci_read` is not granted) |
 
 ## Before you start
@@ -177,6 +177,11 @@ data changes on Chris's Mac** (the automatic `db migration` GitHub workflow is s
 7. **Enable the row (cloud drafts, Chris merges).** One PR that only sets `"enabled": true`, citing the comparison
    result. The first live run fails once, on the new exceptions it records (every refused roll call and each scan
    problem is a new record); the second run must raise nothing new.
+   - 🔴 **Then deploy `ev-jobs-legiscan` before Sunday (Mac).** Its auto-deploy is OFF on purpose (ev-infra
+     `render.yaml`: it rebuilt 300+ times a week), so merging the enable PR changes nothing until someone deploys it.
+     Trigger a deploy of `ev-jobs-legiscan` from the Render dashboard or the Render connector, and confirm the live
+     deploy's commit is at or after the enable merge. Missed on 2026-12-13: MCCSC and Ellettsville were enabled on
+     master but the job ran the 2026-12-12 build, and only Monroe County ran.
 8. **Watch the first live run (Mac).** The job runs as one step of `ev-jobs-legiscan` (Render, 1 CPU, 2 GB; OCR
    peaks near 1 GB per file). Read the job log for the per-meeting summary and memory, then
    `npm run local-record:report --prefix backend` for the open exceptions. Compare the run's written totals with
