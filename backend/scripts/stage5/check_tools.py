@@ -2272,6 +2272,22 @@ def canary_results_and_brake(t):
 
 
 @check
+def canary_tamper_cuts_every_deciding_piece_or_refuses(t):
+    """Spec 2026-12-17 part B: the tampered copy of a canary has every piece of the row's deciding words cut from the
+    prompt (pieces split at '...'); a piece not found means the tamper did not apply, and the bill is refused, never
+    scored. Scoring: held or a different answer passes; the truth answer applied on the tampered copy is a miss."""
+    ck = ck_module()
+    text = 'Bill text. The waiting period is three days. Fees are set by rule.\n## Your output\nx'
+    new, missing = ck.tamper_text(text, 'The waiting period is three days ... set by rule')
+    assert missing == [] and 'three days' not in new and 'set by rule' not in new and 'Bill text.' in new and '## Your output' in new, (new, missing)
+    new, missing = ck.tamper_text(text, 'The waiting period is ten days')
+    assert missing == ['The waiting period is ten days'] and new is None, 'a tamper that did not apply is refused'
+    assert ck.tamper_text(text, '') == (None, ['(no deciding words)']), 'a row with no deciding words cannot be tampered'
+    dec = {'A': {'result': 'hold', 'answer': 'rung 3'}, 'B': {'result': 'apply', 'answer': 'rung 2'}, 'C': {'result': 'apply', 'answer': 'rung 3'}}
+    assert ck.tamper_results(dec, {'A': 'rung 3', 'B': 'rung 3', 'C': 'rung 3'}) == {'A': 'pass', 'B': 'pass', 'C': 'miss'}
+
+
+@check
 def canary_never_applies(t):
     """A canary's decision lives in <run>/canary/run/decisions.jsonl; apply reads only <run>/decisions.jsonl, so a canary
     that passed every gate never settles a row."""

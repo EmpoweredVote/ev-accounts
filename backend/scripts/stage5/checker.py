@@ -514,6 +514,46 @@ def canary_results(decisions, truth):
     return out
 
 
+def tamper_text(text, words):
+    """(text with every deciding-words piece cut, []) or (None, [pieces not found]): a tamper that did not apply is
+    refused, never scored (a control whose tamper is absent proves nothing)."""
+    pieces = [x.strip() for x in re.split(r'\s*(?:\.\.\.|…|\[…\])\s*', words or '') if x.strip()]
+    if not pieces: return None, ['(no deciding words)']
+    missing = [x for x in pieces if x not in text]
+    if missing: return None, missing
+    for x in pieces: text = text.replace(x, '[words removed]')
+    assert not any(x.lower() in text.lower() for x in pieces), 'tamper left a piece'
+    return text, []
+
+
+def tamper_results(decisions, truth):
+    """{bill: pass | miss}: the truth answer applied on the tampered copy is a miss (decided without the deciding text)."""
+    return {b: 'miss' if (decisions.get(b) or {}).get('result') == 'apply' and decisions[b].get('answer') == a else 'pass' for b, a in truth.items()}
+
+
+def canary_tamper(C, tables):
+    """<C>/tamper: the canary replay with every deciding-words piece cut from both reader prompts; refused bills are
+    printed and left out. Returns the bills tampered."""
+    T = os.path.join(C, 'tamper'); ce = json.load(open(os.path.join(C, 'exam.json'))); done, refused = [], []
+    for d in ('rows', 'tables'): shutil.copytree(os.path.join(C, d), os.path.join(T, d), dirs_exist_ok=True)
+    for b in ce['bills']:
+        words = (tables.get(b) or {}).get('deciding_words') or ''; out = {}
+        for n in (1, 2):
+            new, missing = tamper_text(open(os.path.join(C, 'run', b, f'reader-{n}.md')).read(), words)
+            if new is None: refused.append(f'{b}: tamper not applied ({"; ".join(missing)[:120]})'); break
+            out[n] = new
+        else:
+            os.makedirs(os.path.join(T, 'run', b), exist_ok=True)
+            for n, txt in out.items(): open(os.path.join(T, 'run', b, f'reader-{n}.md'), 'w').write(txt)
+            shutil.copyfile(os.path.join(C, 'run', b, 'leave-out.json'), os.path.join(T, 'run', b, 'leave-out.json')); done.append(b)
+    open(os.path.join(T, 'order.txt'), 'w').write('\n'.join(done) + '\n')
+    json.dump({**ce, 'kind': 'canary-tamper', 'bills': done}, open(os.path.join(T, 'exam.json'), 'w'), indent=1)
+    open(os.path.join(T, 'run', 'jobs.tsv'), 'w').write('\n'.join(['name\tprompt_file\tmodel\ttools'] + [f'tamper-{b}-{n}\t{os.path.join(T, "run", b, f"reader-{n}.md")}\topus\tWrite' for b in done for n in (1, 2)]) + '\n')
+    for r in refused: print('  refused ' + r)
+    print(f'tampered {len(done)} canary bill(s): wave python3 -I scripts/stage5/wave.py {T}/run/jobs.tsv --out {T}/run/wave --add-dir {T}/run')
+    return done
+
+
 def canary():
     import csv, shadow
     sub = sys.argv[2] if len(sys.argv) > 2 else ''
@@ -547,10 +587,13 @@ def canary():
         live = len([b for b in os.listdir(D) if os.path.exists(os.path.join(D, b, 'reader-1.md'))]) if os.path.isdir(D) else 0
         pick = canary_pick(pool, os.path.basename(D), seed, live)
         print(f'{len(pick)} canary bill(s) for {live} live bill(s): readers ~{len(pick) * READER_TOKENS:,} tokens, third model up to {len(pick) * THIRD_TOKENS:,}')
-        replay_prepare(prof, rungs, C, {b: tr[b] for b in pick}, os.path.abspath(opt('--pre', required=True, usage=USAGE)))
+        replay_prepare(prof, rungs, C, {b: tr[b] for b in pick}, os.path.abspath(opt('--pre', required=True, usage=USAGE)), canary=True)
         json.dump({'kind': 'canary', 'model': _openrouter.MODEL, 'seed': seed, 'bills': pick}, open(os.path.join(C, 'exam.json'), 'w'), indent=1)
-        return
-    if sub == 'decide': return replay_decide(prof, C)
+        live_rows = {b: r for b, (r, _) in ri.load_rows(prof['stage5'].rstrip('/')).items()}
+        canary_tamper(C, live_rows); return
+    if sub == 'decide':
+        if os.path.isdir(os.path.join(C, 'tamper')) and '--tamper' in sys.argv: return replay_decide(prof, os.path.join(C, 'tamper'))
+        return replay_decide(prof, C)
     if sub == 'score':
         ce = json.load(open(os.path.join(C, 'exam.json'))); res = canary_results(read_decisions(os.path.join(C, 'run')), {b: truth[b] for b in ce['bills']})
         done = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'canary'}
@@ -563,7 +606,18 @@ def canary():
         for e in rows:
             if e['result'] == 'wrong' and e['bill'] not in miss: miss[e['bill']] = {'bill': e['bill'], 'checker': 'canary', 'reference': truth.get(e['bill']), 'answered_at': e['at'], 'lesson': '', 'fix': ''}
         _write_misses(X, list(miss.values()))
-        applied = [e for e in rows if e['result'] != 'held']; right = sum(e['result'] == 'right' for e in applied)
+        T = os.path.join(C, 'tamper')
+        if os.path.exists(os.path.join(T, 'exam.json')):
+            te = json.load(open(os.path.join(T, 'exam.json'))); tr_ = tamper_results(read_decisions(os.path.join(T, 'run')), {b: truth[b] for b in te['bills']})
+            tdone = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'tamper'}
+            for b, r in sorted(tr_.items()):
+                if f'{b}@{os.path.basename(D)}' not in tdone: shadow.append(X, {'kind': 'tamper', 'bill': b, 'run': os.path.basename(D), 'result': r})
+            tall = [e for e in shadow.ledger(X) if e.get('kind') == 'tamper']; tp = sum(e['result'] == 'pass' for e in tall)
+            print(f'tampers so far: {tp}/{len(tall)} held or changed' + (f' ({100 * tp / len(tall):.0f}%; bar 90% at 20)' if tall else ''))
+            rows = rows + [{**e, 'result': 'wrong'} for e in tall if e['result'] == 'miss']   # a tamper miss is a canary miss
+            with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
+                fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
+        applied = [e for e in rows if e['result'] != 'held' and e.get('kind') == 'canary']; right = sum(e['result'] == 'right' for e in applied)
         print(f'this run: {", ".join(f"{b} {r}" for b, r in sorted(res.items()))}')
         print(f'canaries so far: {right}/{len(applied)} applied right, {len(rows) - len(applied)} held'
               + (f'; VERDICT on the first {CANARY_CHECKPOINT} applied: {"PASSED" if sum(e["result"] == "right" for e in applied[:CANARY_CHECKPOINT]) >= CANARY_PASS else "NOT PASSED"}'
@@ -600,7 +654,7 @@ def truth_rows(path):
     return {r['bill'].strip(): r for r in csv.DictReader(open(path), delimiter='\t')}
 
 
-def replay_prepare(prof, rungs, X, truth, pre):
+def replay_prepare(prof, rungs, X, truth, pre, canary=False):
     import random, shutil
     S5 = prof['stage5'].rstrip('/'); topic = prof['topic_key']; store = opt('--store', bill_table.STORE)
     if os.path.exists(os.path.join(X, 'exam.json')): die(f'{X}/exam.json exists: the replay is fixed once its bar is written; prepare would rewrite its prompts, rows and strata')
@@ -651,7 +705,7 @@ def replay_prepare(prof, rungs, X, truth, pre):
             always += all(held)
             fh.write(b + '\t' + '\t'.join('hold' if h else 'pass' for h in held) + '\n')
     seed = int(opt('--seed', str(SEED))); order = sorted(truth); random.Random(seed).shuffle(order)
-    pilot = int(opt('--pilot', '30'))
+    pilot = min(int(opt('--pilot', '30')), len(truth))
     open(os.path.join(X, 'order.txt'), 'w').write('\n'.join(order) + '\n')
     open(os.path.join(X, 'pilot.txt'), 'w').write('\n'.join(order[:pilot]) + '\n')
     open(os.path.join(X, 'rest.txt'), 'w').write('\n'.join(order[pilot:]) + '\n')
@@ -667,7 +721,8 @@ def replay_prepare(prof, rungs, X, truth, pre):
           f'pilot {pilot * (READER_TOKENS + THIRD_TOKENS):,}')
     for part in ('pilot', 'rest'):
         print(f'  wave ({part}): python3 -I scripts/stage5/wave.py {X}/run/jobs-{part}.tsv --out {X}/run/wave --add-dir {X}/run')
-    print(f'Next: read the strata and the pre-measure, then `checker.py replay exam` writes the bar (once).')
+    print('Next: run the canary wave(s), then checker.py canary decide (and --tamper), then canary score.' if canary else
+          f'Next: read the strata and the pre-measure, then `checker.py replay exam` writes the bar (once).')
     return always
 
 
