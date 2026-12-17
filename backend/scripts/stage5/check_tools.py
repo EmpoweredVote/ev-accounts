@@ -1692,6 +1692,11 @@ class OrStub:
     def close(self): self.srv.shutdown()
 
 
+def shadow_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('shadow'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
 def panel_module():
     sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_panel'); importlib.reload(m); sys.path.remove(TOOLS)
     return m
@@ -2135,21 +2140,6 @@ def seal_checker_copies_decision(t):
 
 
 @check
-def spot_sheet_is_blind(t):
-    """The spot-check sheet shows the bill, its text and the ladder, never the checker's answer, the row's why or its
-    deciding words. Control: a tampered sheet holding the answer is caught by the same blindness check."""
-    P, S, S5, T, R, D, p = spot_applied(t)
-    out = f'{t}/sheet.md'
-    q = run('checker.py', 'spot', 'sheet', '--profile', P, '--spot-root', f'{t}/spot', '--tables', T, '--out', out, '--store', S, ok=False)
-    assert q.returncode == 0, (q.stdout, q.stderr)
-    txt = open(out).read()
-    assert 'XX-HB-2-2025' in txt and '5. Free.' in txt and 'bill_table.py settle' in txt and 'XX-HB-6-2025' not in txt, txt
-    ck = ck_module(); row = json.load(open(T))['bills']['XX-HB-2-2025']
-    assert ck.sheet_leaks(txt, 'rung 3', row) == [], ck.sheet_leaks(txt, 'rung 3', row)
-    assert ck.sheet_leaks(txt + '\nThe checker said rung 3.', 'rung 3', row), 'the control: an answer in the sheet is caught'
-
-
-@check
 def brake_on_two_misses_in_twenty(t):
     """Spec 5.2: two misses among the last 20 answered spot-checks brake until each has a lesson and a fix."""
     ck = ck_module(); X = f'{t}/spot'; os.makedirs(X)
@@ -2223,6 +2213,29 @@ def spot_audit_is_blind_sealed_and_needs_both_reads(t):
 
 
 @check
+def spot_score_uses_the_exam_truth_source(t):
+    """Spec 2026-12-17: with exam.json `truth: audit`, spot score compares each sealed decision with its sealed audit
+    answer, prints unsettled audits apart and never scores them, ignores a row Chris settled, records the verdict at 20
+    (19 to pass) once, and brakes on 2 disagreements in the last 20. `spot sheet` is retired."""
+    P, S, S5, T, R, D, p = spot_applied(t, ()); X = f'{t}/spot'; sh = shadow_module()
+    os.makedirs(X, exist_ok=True); ex = json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {'topic_key': 'tp', 'checkpoint_examined': 20}
+    json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
+    def seal(b, checker, audit, status='decided'):
+        os.makedirs(f'{X}/sealed/{b}'); json.dump({'answer': checker, 'result': 'apply'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+        sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'live', 'files': {}})
+        sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit if status == 'decided' else None, 'status': status, 'why': 'w'})
+    for i in range(21): seal(f'XX-HB-{100 + i}-2025', 'rung 3', 'rung 4' if i == 5 else 'rung 3', 'unsettled' if i == 9 else 'decided')
+    tb = json.load(open(T)); tb['bills']['XX-HB-100-2025'] = {'rung': 5, 'flag': '', 'why': 'w', 'settled_by': 'Chris Andrews', 'settled_at': '2099-01-01T00:00:00Z'}; json.dump(tb, open(T, 'w'))
+    sc = lambda: run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    q = sc(); assert q.returncode == 0 and 'live: 19/20 right' in q.stdout and 'unsettled audits (not scored): 1' in q.stdout and 'PASSED (19/20)' in q.stdout and 'BRAKE' not in q.stdout, q.stdout
+    m = list(csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')); assert [(x['bill'], x['checker'], x['reference']) for x in m] == [('XX-HB-105-2025', 'rung 3', 'rung 4')], m
+    seal('XX-HB-130-2025', 'rung 3', 'no-rung'); q = sc()
+    assert 'BRAKE' in q.stdout and 'PASSED (19/20)' in q.stdout, 'the verdict is recorded once; the brake reads the last 20'
+    r = run('checker.py', 'spot', 'sheet', '--profile', P, '--spot-root', X, '--tables', T, '--out', f'{t}/s.md', ok=False)
+    assert r.returncode == 2 and 'retired' in r.stdout + r.stderr and not os.path.exists(f'{t}/s.md'), (r.stdout, r.stderr)
+
+
+@check
 def spot_score_counts_only_answers_after_the_seal(t):
     """spot score: a sampled bill Chris answers after its seal is scored against the sealed decision; a miss goes to
     misses.tsv; the verdict waits for 20."""
@@ -2233,7 +2246,7 @@ def spot_score_counts_only_answers_after_the_seal(t):
     q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', f'{t}/spot', '--tables', T, ok=False)
     assert 'live: 0/1 right' in q.stdout and 'no verdict yet' in q.stdout and q.returncode == 1, q.stdout
     m = list(csv.DictReader(open(f'{t}/spot/misses.tsv'), delimiter='\t'))
-    assert [(x['bill'], x['checker'], x['chris']) for x in m] == [('XX-HB-2-2025', 'rung 3', 'rung 4')], m
+    assert [(x['bill'], x['checker'], x['reference']) for x in m] == [('XX-HB-2-2025', 'rung 3', 'rung 4')], m
     ck = ck_module()
     assert ck.spot_verdict([True] * 19 + [False]) == 'PASSED' and ck.spot_verdict([True] * 18 + [False] * 2) == 'NOT PASSED'
 

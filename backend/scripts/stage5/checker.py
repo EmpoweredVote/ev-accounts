@@ -322,16 +322,6 @@ def spot_verdict(results):
     return 'PASSED' if sum(results[:SPOT_CHECKPOINT]) >= SPOT_PASS else 'NOT PASSED'
 
 
-def sheet_leaks(text, answer, row):
-    """What a blind spot-check sheet must not hold: the checker's answer, the row's why, its deciding words."""
-    out = []
-    if re.search(rf'(?<![\w<]){re.escape(answer)}(?![\w>])', text): out.append(f'the answer "{answer}"')
-    for k in ('why', 'deciding_words', 'answered'):
-        v = (row.get(k) or '').strip()
-        if len(v) >= 8 and v.lower() in text.lower(): out.append(f'the row\'s {k}')
-    return out
-
-
 def apply():
     prof, rungs = profile()
     if prof.get('bill_readers_calibrated') is not True:
@@ -447,37 +437,27 @@ def spot():
         if t: tables.update(json.load(open(t))['bills'])
     seals = sorted(shadow.sealed_bills(entries).items(), key=lambda kv: kv[1]['at'])
     if sub == 'audit': return spot_audit(X, prof, entries, tables)
-    if sub == 'sheet':
-        import stage5_prompts as sp
-        ladder = sp.config(prof)['ladder_text'].strip(); paths = bill_table.instrument_paths(opt('--store', bill_table.STORE))
-        parts, leaks = [f'# Spot-check: {prof["topic_key"]}\n\nRead each bill and answer with the command under it. No answer is shown '
-                        f'on purpose: this sheet measures the checker blind.\n\n## The ladder\n\n{ladder}\n'], []
-        for b, e in seals:
-            row = tables.get(b) or {}
-            if e.get('stratum') != 'live' or shadow.is_chris(row): continue
-            inst = json.load(open(paths[b])) if b in paths else {}
-            prov = inst.get('provenance') or {}
-            part = (f'\n## {b}\n\n- Title: {str(inst.get("title") or "").strip()}\n- Operative text: {paths.get(b, "(no instrument file)")}\n'
-                    f'- Saved copy of the whole bill: {prov.get("saved_copy") or "(none)"}\n- Answer: `python3 -I scripts/stage5/bill_table.py settle '
-                    f'<table> {b} --answer "<your reading>" --by "<Chris Andrews|Chris Cantrell>" [--rung <n|none> --deciding-words "<words of the bill>"]`\n')
-            dec = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
-            leaks += [f'{b}: {x}' for x in sheet_leaks(part, dec['answer'], row)]
-            parts.append(part)
-        if leaks: die('the sheet is not blind:\n  ' + '\n  '.join(leaks) + '\nNothing written.')
-        open(opt('--out', required=True, usage=USAGE), 'w').write(''.join(parts))
-        print(f'wrote {opt("--out")}: {len(parts) - 1} bill(s)'); return
-    if sub != 'score': die('usage: checker.py spot audit|score|fixed|seal|sheet --profile <json> [--spot-root <dir>] ...')
-    rows, notes = shadow.truth_rows(X, entries, [tables])
-    for n in notes: print(n)
+    if sub == 'sheet': die('spot sheet is retired: the audit panel replaces the sheet Chris answered (spec 2026-12-17); run checker.py spot audit prepare')
+    if sub != 'score': die('usage: checker.py spot audit|score|fixed|seal --profile <json> [--spot-root <dir>] ...')
+    ex = json.load(open(os.path.join(X, 'exam.json'))) if os.path.exists(os.path.join(X, 'exam.json')) else {}
     stratum = {b: e.get('stratum') for b, e in seals}
-    at = {b: str(tables[b].get('settled_at') or '') for b, _, _ in rows}
+    if ex.get('truth') == 'audit':   # spec 2026-12-17: the sealed audit answer is the reference; Chris is not asked
+        audits = [e for e in entries if e.get('kind') == 'audit' and e['bill'] in stratum]
+        unsettled = [e['bill'] for e in audits if e.get('status') != 'decided']
+        rows = [(e['bill'], e['answer'], None) for e in audits if e.get('status') == 'decided']
+        at = {e['bill']: e['at'] for e in audits}
+        print(f'unsettled audits (not scored): {len(unsettled)}' + (f' ({", ".join(unsettled)}): send them to the answer review' if unsettled else ''))
+    else:
+        rows, notes = shadow.truth_rows(X, entries, [tables])
+        for n in notes: print(n)
+        at = {b: str(tables[b].get('settled_at') or '') for b, _, _ in rows}
     res, misses = {'live': [], 'before-switch': []}, {r['bill']: r for r in _tsv(os.path.join(X, 'misses.tsv'))}
     answered = []
     for b, value, words in rows:
         dec = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
         ok = dec['answer'] == value; res.setdefault(stratum[b], []).append(ok)
         if stratum[b] == 'live': answered.append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
-        if not ok and b not in misses: misses[b] = {'bill': b, 'checker': dec['answer'], 'chris': value, 'answered_at': at[b], 'lesson': '', 'fix': ''}
+        if not ok and b not in misses: misses[b] = {'bill': b, 'checker': dec['answer'], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': ''}
     _write_misses(X, list(misses.values()))
     with open(os.path.join(X, 'answered.tsv'), 'w') as fh:
         fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in answered))
@@ -500,9 +480,9 @@ def spot():
 
 def _write_misses(X, rows):
     os.makedirs(X, exist_ok=True)
-    cols = ['bill', 'checker', 'chris', 'answered_at', 'lesson', 'fix']
+    cols = ['bill', 'checker', 'reference', 'answered_at', 'lesson', 'fix']   # reference: the audit answer (or Chris's, in an old folder)
     with open(os.path.join(X, 'misses.tsv'), 'w') as fh:
-        fh.write('\t'.join(cols) + '\n' + ''.join('\t'.join(str(r.get(c) or '') for c in cols) + '\n' for r in rows))
+        fh.write('\t'.join(cols) + '\n' + ''.join('\t'.join(str(r.get(c) or r.get('chris') or '') if c == 'reference' else str(r.get(c) or '') for c in cols) + '\n' for r in rows))
 
 
 # ---- the replay on Chris's past answers (spec 5.1) ----
