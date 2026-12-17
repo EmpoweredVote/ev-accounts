@@ -5495,6 +5495,14 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
     clear(); put('rounds-probe.sendback.md', 'x'); os.makedirs(f'{S}/zz/rounds/r2/coded'); put('zz/rounds/r2/coded/zz-code-r2-01.sendback.md', f'### {P2}\n- cites a bill with no file\n'); p, calls = go('--round', 'sb3')
     assert p.returncode == 0 and open(f'{S}/zz/rounds/sb3/code-ids.txt').read().split() == [P2] and not os.path.exists(f'{S}/zz/rounds/sb3/rec-ids.txt'), 'a round\'s own send-back is picked up by the next round'
     p, calls = go('--round', 'Bad Name'); assert p.returncode == 2 and not calls
+    # lessons 2026-12-16 5-3 and 2026-12-17: coder-inputs refused record-only people with no office title AFTER the round
+    # had made its folder, so the fixed re-run needed a new name. The round now checks the roster first and makes nothing.
+    keep_roster = open(f'{S}/roster.tsv').read()
+    open(f'{S}/roster.tsv', 'w').write(f'politician_id\tfull_name\toffice_id\tlevel\tstate\tscope\toffice\n{P4}\tAnn Example\to-1\tstate\tZZ\tsitting\t\n')
+    open(f'{t}/rec.txt', 'w').write(f'{P4}\n'); p, calls = go('--round', 'of1', '--ids', f'{t}/rec.txt')
+    assert p.returncode == 2 and not calls and 'no office title' in p.stdout and 'Ann Example' in p.stdout and '--fill-office' in p.stdout, p.stdout
+    assert not os.path.isdir(f'{S}/zz/rounds/of1'), 'a refused round leaves its name free'
+    open(f'{S}/roster.tsv', 'w').write(keep_roster)
     p, calls = go('--round', 'sb9', '--print'); assert not calls and not os.path.isdir(f'{S}/zz/rounds/sb9'), '--print runs nothing'
     json.dump({**json.load(open(P)), 'control_groups': [], 'record_script': False}, open(f'{t}/noskip.json', 'w'))
     r = subprocess.run([sys.executable, '-I', f'{tools}/run_state.py', '--profile', f'{t}/noskip.json', '--state', 'zz', '--print'], capture_output=True, text=True, env=env)
@@ -8524,6 +8532,7 @@ def rule_impact_verify_scores_predictions_against_the_codes_after_the_recode(t):
     S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')]},
                        {'XX-HB-1-2025': 4, 'XX-HB-2-2025': None}, {'a': 4})
     impact(t, S, {'XX-HB-2-2025': 5}, '--out', f'{t}/run.json', '--log', f'{t}/log.tsv')
+    tb = json.load(open(f'{t}/s5/bill-table-xx.json')); tb['bills']['XX-HB-2-2025']['rung'] = 5; json.dump(tb, open(f'{t}/s5/bill-table-xx.json', 'w'))   # applied
     json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': 4}, open(f'{t}/s5/codes/a.json', 'w'))
     p = run('rule_impact.py', 'verify', '--run', f'{t}/run.json', ok=False)
     assert p.returncode == 1 and 'MISS a: predicted 5, code on file now 4' in p.stdout, p.stdout
@@ -8532,6 +8541,25 @@ def rule_impact_verify_scores_predictions_against_the_codes_after_the_recode(t):
     assert q.returncode == 0 and '1/1 predictions hold' in q.stdout, q.stdout
     rows = list(csv.reader(open(f'{t}/log.tsv'), delimiter='\t'))
     assert rows[0][:3] == ['date', 'topic', 'changes'] and rows[1][1:4] == ['tp', '1', '1'], rows
+
+
+@check
+def rule_impact_verify_scores_only_applied_changes_and_recoded_people(t):
+    """Lessons 2026-12-16 gun-policy 5-3 and 2026-12-17 5-1: verify counted 137 people never re-coded as held predictions,
+    and scored 10 misses on two changes held after the check and never applied. It now scores a person only when every
+    bill that moved them is applied in the table now AND their code was written after the run file; it names the rest."""
+    S = impact_fixture(t, {'a': [('XX-HB-2-2025', 'yea', 'none')], 'b': [('XX-HB-3-2025', 'yea', 'none')], 'c': [('XX-HB-2-2025', 'yea', 'none')]},
+                       {'XX-HB-2-2025': None, 'XX-HB-3-2025': None}, {'a': 'no-stance', 'b': 'no-stance', 'c': 'no-stance'})
+    impact(t, S, {'XX-HB-2-2025': 5, 'XX-HB-3-2025': 5}, '--out', f'{t}/run.json')
+    old = os.path.getmtime(f'{t}/run.json') - 60
+    for pid in 'abc': os.utime(f'{t}/s5/codes/{pid}.json', (old, old))
+    tb = json.load(open(f'{t}/s5/bill-table-xx.json')); tb['bills']['XX-HB-2-2025']['rung'] = 5; json.dump(tb, open(f'{t}/s5/bill-table-xx.json', 'w'))
+    json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': 5}, open(f'{t}/s5/codes/a.json', 'w'))
+    new = os.path.getmtime(f'{t}/run.json') + 60; os.utime(f'{t}/s5/codes/a.json', (new, new))
+    p = run('rule_impact.py', 'verify', '--run', f'{t}/run.json', ok=False)
+    assert p.returncode == 0 and '1/1 predictions hold' in p.stdout, p.stdout
+    assert 'not scored: 1 on a change not applied now (XX-HB-3-2025)' in p.stdout and 'not scored: 1 not re-coded since the check' in p.stdout, p.stdout
+    assert 'MISS' not in p.stdout, p.stdout
 
 
 @check

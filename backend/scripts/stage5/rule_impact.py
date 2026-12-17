@@ -245,13 +245,22 @@ def check():
 
 
 def verify():
-    run = json.load(open(opt('--run', required=True, usage=USAGE)))
-    S = run['stage5']; checked, misses = 0, []
+    path = opt('--run', required=True, usage=USAGE); run = json.load(open(path)); since = os.path.getmtime(path)
+    S = run['stage5']; checked, misses, rows = 0, [], load_rows(S)
+    # A change held after the check is not in the table, and a code not written since the run was never re-coded: a
+    # prediction about either is not tested, so it is named and not scored (lessons 2026-12-16 5-3, 2026-12-17 5-1).
+    held = sorted(b for b, r in run['changes'].items() if b not in rows or rows[b][0].get('rung') != r)
+    not_applied = not_recoded = 0
     for p in run['people']:
         if not p['control_ok']: continue          # the plain rule never predicted this person: read by hand, not scored
+        if set(p['changed']) & set(held): not_applied += 1; continue
+        f = os.path.join(S, 'codes', f'{p["pid"]}.json')
+        if not os.path.exists(f) or os.path.getmtime(f) <= since: not_recoded += 1; continue
         now = code_on_file(S, p['pid']); checked += 1
         if not agrees(p['after'], now): misses.append((p, now))
     print(f'verify {run["date"]} ({run["topic"]}): {checked - len(misses)}/{checked} predictions hold')
+    if not_applied: print(f'  not scored: {not_applied} on a change not applied now ({", ".join(held)})')
+    if not_recoded: print(f'  not scored: {not_recoded} not re-coded since the check (code older than the run file)')
     for p, now in misses:
         print(f'  MISS {p["pid"]}: predicted {p["after"]}, code on file now {now} (via {",".join(p["changed"])})')
     if misses: print('Each miss is a step lesson for the check: npm run lessons -- add --stage 5 --what "<the miss>" --change "<what the check should do>"')
