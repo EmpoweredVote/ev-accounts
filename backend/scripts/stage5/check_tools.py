@@ -1604,6 +1604,24 @@ def precedent_set_membership_allows_two_rungs(t):
 
 
 @check
+def precedent_ruling_with_examples_on_and_off_the_ladder_does_not_hold(t):
+    """Replay 2026-12-16: G1 held 34 right answers to catch 9 wrong; gun-policy.s5-two-way-bills alone held 9 right and
+    caught 1. Its examples sit on a rung and on no rung: such a ruling decides each bill by its facts, so its example
+    answers do not bound the answer. Its mismatch is recorded as `mixed`, not a conflict. A ruling whose examples are
+    all on rungs (harder rung 3, cheaper rung 4) still conflicts with no-rung; a uniform one still conflicts."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (4, None), 'XX-HB-2-2025': (None, None), 'XX-HB-3-2025': (3, None)},
+                                   {'tp.twoway': ('active', ['tp'], 'Parts in one direction: rung (XX-HB-1-2025); opposite parts: none (XX-HB-2-2025).'),
+                                    'tp.fee': ('active', ['tp'], 'A fee rise is rung 3 (XX-HB-3-2025).')})
+    I = pr.Index(RD, S5, 'tp')
+    assert set(I.instances('tp.twoway').values()) == {'rung 4', 'no-rung'}, 'the tamper: examples on and off the ladder'
+    r = I.g1('rung 3', [['tp.twoway'], ['tp.twoway']], 'XX-HB-9-2025')
+    assert r['result'] != 'conflict' and r['conflicts'] == [] and r['mixed'] == ['tp.twoway'], r
+    both = I.g1('rung 4', [['tp.twoway', 'tp.fee'], ['tp.twoway', 'tp.fee']], 'XX-HB-9-2025')
+    assert both['result'] == 'conflict' and both['conflicts'] == ['tp.fee'], ('a uniform ruling still holds', both)
+    assert I.g1('rung 3', [['tp.fee'], ['tp.fee']], 'XX-HB-9-2025')['result'] == 'pass'
+
+
+@check
 def precedent_skips_reader_and_checker_rows(t):
     """Spec 4.2: rows settled by readers or the checker never count as precedent; inactive or other-topic rulings neither."""
     pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, 'readers'), 'XX-HB-2-2025': (3, 'checker'), 'XX-HB-3-2025': (3, 'Chris Andrews')},

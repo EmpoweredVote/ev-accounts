@@ -10,7 +10,9 @@ case folded): a human form ("HB 1182") names no state or year.
 
 G1: take the rulings both readers cite (when they share none, the union). For each with an instance other than the bill
 itself, an answer outside that ruling's instance answers is a conflict. Set membership, not uniformity: one ruling can
-name bills at two rungs. No cited ruling with an instance: no precedent (not a block; recorded).
+name bills at two rungs. A ruling whose examples sit both on a rung and on no rung decides by each bill's facts: its
+mismatch is `mixed`, not a conflict. No cited ruling with an instance, or only mixed mismatches: no precedent (not a
+block; recorded).
 """
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
@@ -73,6 +75,11 @@ class Index:
         rulings = [r for r in a if r in b] or list(dict.fromkeys(a + b))
         consulted = {r: {k: v for k, v in self.instances(r).items() if k.upper() != bill.upper()} for r in rulings}
         live = {r: v for r, v in consulted.items() if v}
-        conflicts = [r for r, v in live.items() if answer not in set(v.values())]
-        result = 'conflict' if conflicts else 'pass' if live else 'no-precedent'
-        return {'result': result, 'rulings': rulings, 'consulted': consulted, 'conflicts': conflicts}
+        # a ruling whose examples sit on a rung and on no rung decides by each bill's facts: a mismatch is `mixed`, not a
+        # conflict (replay 2026-12-16: s5-two-way-bills held 9 right answers and caught 1)
+        onoff = lambda v: 'no-rung' in set(v.values()) and any(x != 'no-rung' for x in v.values())
+        miss = [r for r, v in live.items() if answer not in set(v.values())]
+        mixed = [r for r in miss if onoff(live[r])]
+        conflicts = [r for r in miss if r not in mixed]
+        result = 'conflict' if conflicts else 'pass' if len(live) > len(mixed) else 'no-precedent'
+        return {'result': result, 'rulings': rulings, 'consulted': consulted, 'conflicts': conflicts, 'mixed': mixed}
