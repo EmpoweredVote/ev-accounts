@@ -13,10 +13,11 @@ passes, holds the rest, and reverses a decision later evidence contradicts.
 | G0 readers | both readers give the same answer, neither `ask-chris` nor `cannot-read`; reader 2 read the prompt re-ordered (the bill first, the rulings reversed), so agreement is also stability on a re-read | `bill-split`, `fault` (both cannot-read) or `question` item |
 | G1 precedent | the answer is among the answers of the example bills of every ruling both readers cite (`_precedent.py`) | `question` item |
 | G2 impact | `rule_impact` raises no warning sign but `gated` (it reads the votes, not the decision) | `question` item |
-| G3 third model | another vendor's model (OpenRouter, `google/gemini-4-argon`) gives the same answer | `question` item |
+| G3 third model | another vendor's model (OpenRouter, `qwen/qwen4-max`, chosen by a bake-off on 30 tuning bills 2026-12-16) gives the same answer | `question` item |
 
 A held bill keeps its flag: its people stay out of the record and the spoke stays blank, which is correct. Its row
-gets `checker: {held, why, run}`; the list item blocks nothing and is seen at the season approval.
+gets `checker: {held, why, run}`; the list item blocks nothing and is seen at the season approval. A held bill is not
+a question for Chris: the panel decides it and writes why ([bill-reader-learning.md](bill-reader-learning.md) §1a).
 
 ## The switch
 
