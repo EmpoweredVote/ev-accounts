@@ -192,6 +192,31 @@ export function parseRosterTsv(text: string): RosterRow[] {
   });
 }
 
+/** Fill blank `office` titles from the offices table by office_id (title, else chamber name), for a roster built before
+ *  the column existed or one whose titles were added by hand. Nothing else changes: same rows, same order. Returns the
+ *  new text, how many it filled, and how many stay blank (no office_id, or an office with no title or chamber). */
+export async function fillOfficeTitles(q: Query, text: string): Promise<{ text: string; filled: number; blank: number }> {
+  const rows = parseRosterTsv(text);
+  const want = [...new Set(rows.filter((r) => !r.office?.trim() && r.office_id).map((r) => r.office_id!))];
+  if (!want.length && rows.every((r) => r.office?.trim())) return { text, filled: 0, blank: 0 };
+  const titles = new Map<string, string>();
+  if (want.length) {
+    const res = await q(`-- stage5:office-titles
+      SELECT o.id::text AS office_id, ARRAY[o.title, c.name] AS office_labels
+        FROM essentials.offices o LEFT JOIN essentials.chambers c ON c.id = o.chamber_id
+       WHERE o.id = ANY($1::uuid[])`, [want]);
+    for (const r of res.rows) titles.set(r.office_id, titleOf(r));
+  }
+  let filled = 0;
+  for (const r of rows) {
+    if (r.office?.trim()) continue;
+    const t = r.office_id ? titles.get(r.office_id) ?? '' : '';
+    r.office = t;
+    if (t) filled += 1;
+  }
+  return { text: formatRosterTsv(rows), filled, blank: rows.filter((r) => !r.office?.trim()).length };
+}
+
 export function rosterCounts(rows: RosterRow[]) {
   const byLevel = Object.fromEntries(LEVELS.map((l) => [l, 0])) as Record<Level, number>;
   const byState: Record<string, number> = {};

@@ -389,6 +389,13 @@ class Run:
                         why.setdefault(p, []).extend(reasons)
         if not groups[True] and not groups[False]:
             raise Stop(2, f'nobody to code again: {ids_file} is empty' if ids_file else f'nobody to code again: no unanswered .sendback.md for {xx} (pass --ids for a re-code after a ruling)')
+        if groups[True]:   # coder-inputs refuses a record-only person with no office title; ask before anything is made
+            ros = {r['politician_id']: r for r in csv.DictReader(open(f'{S}/roster.tsv'), delimiter='\t')} if os.path.exists(f'{S}/roster.tsv') else {}
+            blank = [ros[p] for p in groups[True] if p in ros and not (ros[p].get('office') or '').strip()]
+            if blank:
+                raise Stop(2, f'{len(blank)} of {len(groups[True])} record-only people have no office title on the roster, e.g. {blank[0].get("full_name")}; '
+                              f'the record-only pass needs it. Fill the blanks from the offices table (nothing else changes): '
+                              f'npm run topic:stage5-roster --prefix backend -- --fill-office {S}/roster.tsv. Nothing was made; the round name is still free.')
         note = open(why_file).read().strip() if why_file else ''
         t0, back, done = time.time(), [], []
         for rec in (True, False):
