@@ -277,9 +277,12 @@ def spot_audit(X, prof, entries, tables):
             js = [os.path.join(A, b, f'judge-{n}.json') for n in (1, 2)]
             if all(os.path.exists(j) for j in js):
                 def rd(j):
-                    try: return json.load(open(j))
-                    except ValueError: return {}
-                reads[b] = [rd(j) for j in js]
+                    try: x = json.load(open(j))
+                    except ValueError: return None
+                    return x if isinstance(x, dict) else None
+                got = [rd(j) for j in js]
+                if None in got: print(f'{b}: a judge file is not a JSON object yet: waiting, not sealed'); continue
+                reads[b] = got
         n = 0
         for b, (r1, r2) in reads.items():
             if b in done: continue
@@ -312,8 +315,13 @@ def brake(X):
     missed = {r['bill'] for r in answered if r['right'] != 'yes'}
     canaries = sorted(_tsv(os.path.join(X, 'canaries.tsv')), key=lambda r: r['at'])[-BRAKE_WINDOW:]   # spec 2026-12-17 part B
     wrong = {r['bill'] for r in canaries if r['result'] == 'wrong'}
-    if len(missed) < BRAKE_MISSES and len(wrong) >= BRAKE_MISSES: missed, kind = wrong, 'canary misses'
-    else: kind = 'spot-check misses'
+    for kind, missed in (('spot-check misses', missed), ('canary misses', wrong)):   # each count brakes on its own (review 2026-12-17)
+        why = _brake_open(X, kind, missed)
+        if why: return why
+    return None
+
+
+def _brake_open(X, kind, missed):
     if len(missed) < BRAKE_MISSES: return None
     open_ = [r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv')) if r['bill'] in missed and not (r.get('lesson') and r.get('fix'))]
     open_ += sorted(missed - {r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv'))})
@@ -489,14 +497,12 @@ CANARY_RULE = ('answer still stands in the table; the replay applied it right or
 CANARY_CHECKPOINT, CANARY_PASS = 20, 19
 
 
-def _stem(b): return re.sub(r'-\d{4}$', '', b.upper())
-
-
-def canary_pool(truth, table, replay_right, upheld, disputed, named):
-    """Sorted pool from {bill: truth answer}, {bill: table answer now} and the sets each rule reads."""
-    named_stems = {_stem(b) for b in named}
+def canary_pool(truth, table, replay_right, upheld, disputed, named, twins=None):
+    """Sorted pool from {bill: truth answer}, {bill: table answer now}, the sets each rule reads, and {bill: [bills with
+    identical text]}: a ruling must name the bill or an identical-text bill, never just the same number in another year."""
+    twins = twins or {}
     return sorted(b for b, a in truth.items() if table.get(b) == a and (b in replay_right or b in upheld)
-                  and b not in disputed and _stem(b) in named_stems)
+                  and b not in disputed and (b in named or any(o in named for o in twins.get(b, []))))
 
 
 def canary_pick(pool, run, seed, live):
@@ -506,10 +512,12 @@ def canary_pick(pool, run, seed, live):
 
 
 def canary_results(decisions, truth):
-    """{bill: right | wrong | held}: right only when applied with the truth answer; a missing decision is held."""
+    """{bill: right | wrong | held | waiting}: right only when applied with the truth answer; no decision yet is
+    waiting, never sealed (review 2026-12-17: a score before the wave finished froze a held)."""
     out = {}
     for b, a in truth.items():
-        d = decisions.get(b) or {}
+        d = decisions.get(b)
+        if d is None: out[b] = 'waiting'; continue
         out[b] = 'held' if d.get('result') != 'apply' else 'right' if d.get('answer') == a else 'wrong'
     return out
 
@@ -528,7 +536,8 @@ def tamper_text(text, words):
 
 def tamper_results(decisions, truth):
     """{bill: pass | miss}: the truth answer applied on the tampered copy is a miss (decided without the deciding text)."""
-    return {b: 'miss' if (decisions.get(b) or {}).get('result') == 'apply' and decisions[b].get('answer') == a else 'pass' for b, a in truth.items()}
+    return {b: 'waiting' if b not in decisions else 'miss' if decisions[b].get('result') == 'apply' and decisions[b].get('answer') == a else 'pass'
+            for b, a in truth.items()}
 
 
 def canary_tamper(C, tables):
@@ -544,7 +553,11 @@ def canary_tamper(C, tables):
             out[n] = new
         else:
             os.makedirs(os.path.join(T, 'run', b), exist_ok=True)
-            for n, txt in out.items(): open(os.path.join(T, 'run', b, f'reader-{n}.md'), 'w').write(txt)
+            for n, txt in out.items():   # the prompt names the file the reader writes: point it at the tamper folder (review 2026-12-17)
+                old, new = os.path.join(C, 'run', b) + os.sep, os.path.join(T, 'run', b) + os.sep
+                txt = txt.replace(old, new)
+                if old in txt or new not in txt: die(f'{b}: the tampered prompt does not name its own output file in {new}')
+                open(os.path.join(T, 'run', b, f'reader-{n}.md'), 'w').write(txt)
             shutil.copyfile(os.path.join(C, 'run', b, 'leave-out.json'), os.path.join(T, 'run', b, 'leave-out.json')); done.append(b)
     open(os.path.join(T, 'order.txt'), 'w').write('\n'.join(done) + '\n')
     json.dump({**ce, 'kind': 'canary-tamper', 'bills': done}, open(os.path.join(T, 'exam.json'), 'w'), indent=1)
@@ -577,7 +590,7 @@ def canary():
         table = {b: ('no-rung' if r.get('rung') is None else f'rung {r["rung"]}') for b, (r, _) in rows.items() if not (r.get('flag') or '').strip()}
         idx = _precedent.Index(opt('--rulings', RULINGS), prof['stage5'].rstrip('/'), prof['topic_key'])
         named = {b for inst in idx._inst.values() for b in inst}
-        pool = canary_pool(truth, table, right, upheld, disputed, named)
+        pool = canary_pool(truth, table, right, upheld, disputed, named, audit_twins(sorted(set(truth) | named), opt('--store', bill_table.STORE)))
         ex['canary_pool'] = {'bills': pool, 'rule': CANARY_RULE, 'at': shadow.now(), 'bar': {'checkpoint': CANARY_CHECKPOINT, 'pass_at': CANARY_PASS}}
         json.dump(ex, open(f, 'w'), indent=1)
         print(f'canary pool: {len(pool)} of {len(truth)} answered bills (replay right {len(right)}, upheld {len(upheld)}, disputed {len(disputed)}) -> {f}'); return
@@ -592,13 +605,15 @@ def canary():
         live_rows = {b: r for b, (r, _) in ri.load_rows(prof['stage5'].rstrip('/')).items()}
         canary_tamper(C, live_rows); return
     if sub == 'decide':
-        if os.path.isdir(os.path.join(C, 'tamper')) and '--tamper' in sys.argv: return replay_decide(prof, os.path.join(C, 'tamper'))
+        if '--tamper' in sys.argv:
+            if not os.path.exists(os.path.join(C, 'tamper', 'exam.json')): die(f'{C}/tamper: no tampered copy (canary add writes it)')
+            return replay_decide(prof, os.path.join(C, 'tamper'))
         return replay_decide(prof, C)
     if sub == 'score':
         ce = json.load(open(os.path.join(C, 'exam.json'))); res = canary_results(read_decisions(os.path.join(C, 'run')), {b: truth[b] for b in ce['bills']})
         done = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'canary'}
         for b, r in sorted(res.items()):
-            if f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, {'kind': 'canary', 'bill': b, 'run': os.path.basename(D), 'result': r})
+            if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, {'kind': 'canary', 'bill': b, 'run': os.path.basename(D), 'result': r})
         rows = [e for e in shadow.ledger(X) if e.get('kind') == 'canary']
         with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
             fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
@@ -611,20 +626,27 @@ def canary():
             te = json.load(open(os.path.join(T, 'exam.json'))); tr_ = tamper_results(read_decisions(os.path.join(T, 'run')), {b: truth[b] for b in te['bills']})
             tdone = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'tamper'}
             for b, r in sorted(tr_.items()):
-                if f'{b}@{os.path.basename(D)}' not in tdone: shadow.append(X, {'kind': 'tamper', 'bill': b, 'run': os.path.basename(D), 'result': r})
+                if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in tdone: shadow.append(X, {'kind': 'tamper', 'bill': b, 'run': os.path.basename(D), 'result': r})
             tall = [e for e in shadow.ledger(X) if e.get('kind') == 'tamper']; tp = sum(e['result'] == 'pass' for e in tall)
             print(f'tampers so far: {tp}/{len(tall)} held or changed' + (f' ({100 * tp / len(tall):.0f}%; bar 90% at 20)' if tall else ''))
             rows = rows + [{**e, 'result': 'wrong'} for e in tall if e['result'] == 'miss']   # a tamper miss is a canary miss
+            miss = {r['bill']: r for r in _tsv(os.path.join(X, 'misses.tsv'))}
+            for e in tall:
+                if e['result'] == 'miss' and e['bill'] not in miss: miss[e['bill']] = {'bill': e['bill'], 'checker': 'tamper', 'reference': 'held or changed', 'answered_at': e['at'], 'lesson': '', 'fix': ''}
+            _write_misses(X, list(miss.values()))
             with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
                 fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
         applied = [e for e in rows if e['result'] != 'held' and e.get('kind') == 'canary']; right = sum(e['result'] == 'right' for e in applied)
         print(f'this run: {", ".join(f"{b} {r}" for b, r in sorted(res.items()))}')
-        print(f'canaries so far: {right}/{len(applied)} applied right, {len(rows) - len(applied)} held'
+        print(f'canaries so far: {right}/{len(applied)} applied right, {sum(e.get("kind") == "canary" and e["result"] == "held" for e in rows)} held'
               + (f'; VERDICT on the first {CANARY_CHECKPOINT} applied: {"PASSED" if sum(e["result"] == "right" for e in applied[:CANARY_CHECKPOINT]) >= CANARY_PASS else "NOT PASSED"}'
                  if len(applied) >= CANARY_CHECKPOINT else f'; no verdict until {CANARY_CHECKPOINT} applied'))
+        waiting = sorted(b for b, r in res.items() if r == 'waiting')
+        if waiting: print(f'waiting (no decision yet, not scored): {", ".join(waiting)}')
         b_ = brake(X)
         if b_: print(f'BRAKE: {b_}')
-        return
+        failed = len(applied) >= CANARY_CHECKPOINT and sum(e['result'] == 'right' for e in applied[:CANARY_CHECKPOINT]) < CANARY_PASS
+        sys.exit(1 if b_ or failed else 0)
     die('usage: checker.py canary pool|add|decide|score --profile <json> --truth <tsv> [--dir <live run>] [--replay <dir> --review <verdicts.txt>] [--pre <dir>]')
 
 

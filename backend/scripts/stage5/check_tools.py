@@ -2244,9 +2244,11 @@ def canary_pool_follows_the_rules(t):
     ck = ck_module()
     truth = {b: 'rung 3' for b in ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-4-2025', 'XX-HB-5-2025', 'XX-HB-6-2026', 'XX-HB-7-2025')}
     table = {**truth, 'XX-HB-7-2025': 'rung 4'}                              # 7: changed since (the panel moved it)
-    pool = ck.canary_pool(truth, table, replay_right={'XX-HB-1-2025', 'XX-HB-3-2025', 'XX-HB-4-2025', 'XX-HB-6-2026', 'XX-HB-7-2025'},
-                          upheld={'XX-HB-2-2025'}, disputed={'XX-HB-3-2025'}, named={'XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-6-2025', 'XX-HB-7-2025'})
-    assert pool == ['XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-6-2026'], pool   # 3 disputed, 4 named by no ruling, 5 neither right nor upheld
+    truth['XX-HB-8-2026'] = 'rung 3'; table['XX-HB-8-2026'] = 'rung 3'
+    pool = ck.canary_pool(truth, table, replay_right={'XX-HB-1-2025', 'XX-HB-3-2025', 'XX-HB-4-2025', 'XX-HB-6-2026', 'XX-HB-7-2025', 'XX-HB-8-2026'},
+                          upheld={'XX-HB-2-2025'}, disputed={'XX-HB-3-2025'}, named={'XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025'},
+                          twins={'XX-HB-6-2026': ['XX-HB-6-2025']})
+    assert pool == ['XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-6-2026'], pool   # 3 disputed, 4 named by no ruling, 5 neither; 8: same number, other text
 
 
 @check
@@ -2263,7 +2265,7 @@ def canary_results_and_brake(t):
     last 20 brakes apply until each has a lesson and a fix (the spot-check's brake)."""
     ck = ck_module()
     dec = {'A': {'result': 'apply', 'answer': 'rung 3'}, 'B': {'result': 'hold', 'answer': 'rung 3'}, 'C': {'result': 'apply', 'answer': 'rung 4'}}
-    assert ck.canary_results(dec, {'A': 'rung 3', 'B': 'rung 3', 'C': 'rung 3', 'D': 'no-rung'}) == {'A': 'right', 'B': 'held', 'C': 'wrong', 'D': 'held'}
+    assert ck.canary_results(dec, {'A': 'rung 3', 'B': 'rung 3', 'C': 'rung 3'}) == {'A': 'right', 'B': 'held', 'C': 'wrong'}
     X = f'{t}/spot'; os.makedirs(X)
     open(f'{X}/canaries.tsv', 'w').write('bill\tat\tresult\n' + ''.join(f'B{i}\t2026-12-{10 + i:02d}\t{"wrong" if i in (2, 9) else "right"}\n' for i in range(12)))
     assert ck.brake(X) and 'B2' in ck.brake(X) and 'canary' in ck.brake(X), ck.brake(X)
@@ -2285,6 +2287,36 @@ def canary_tamper_cuts_every_deciding_piece_or_refuses(t):
     assert ck.tamper_text(text, '') == (None, ['(no deciding words)']), 'a row with no deciding words cannot be tampered'
     dec = {'A': {'result': 'hold', 'answer': 'rung 3'}, 'B': {'result': 'apply', 'answer': 'rung 2'}, 'C': {'result': 'apply', 'answer': 'rung 3'}}
     assert ck.tamper_results(dec, {'A': 'rung 3', 'B': 'rung 3', 'C': 'rung 3'}) == {'A': 'pass', 'B': 'pass', 'C': 'miss'}
+
+
+@check
+def canary_tamper_writes_its_own_folder(t):
+    """Review of 2026-12-17 (critical): the copied prompt still told readers to write into the real canary folder, so the
+    tamper wave either overwrote the canary's answers or wrote nothing, every tamper was held, and held scored as a pass.
+    The tampered prompt must name the tamper folder's files, never the canary's."""
+    ck = ck_module(); C = f'{t}/canary'; b = 'XX-HB-2-2025'
+    for d in ('rows', 'tables', f'run/{b}'): os.makedirs(f'{C}/{d}')
+    for n in (1, 2): open(f'{C}/run/{b}/reader-{n}.md', 'w').write(f'The waiting period is three days.\n## Your output\nWrite one file `{C}/run/{b}/reader-{n}.json`.\n')
+    open(f'{C}/run/{b}/leave-out.json', 'w').write('{}'); json.dump({'bills': [b], 'model': 'm', 'seed': 1}, open(f'{C}/exam.json', 'w'))
+    import io, contextlib
+    with contextlib.redirect_stdout(io.StringIO()): done = ck.canary_tamper(C, {b: {'deciding_words': 'The waiting period is three days'}})
+    txt = open(f'{C}/tamper/run/{b}/reader-1.md').read()
+    assert done == [b] and f'{C}/tamper/run/{b}/reader-1.json' in txt and f'{C}/run/{b}/' not in txt and 'three days' not in txt, txt
+
+
+@check
+def canary_score_waits_for_missing_decisions_and_tamper_misses_can_be_fixed(t):
+    """Review of 2026-12-17: a canary scored before its wave finished was sealed as held forever; a tamper miss never
+    reached misses.tsv, so `spot fixed` refused it and the brake held for 20 runs; a fixed spot-check pair masked open
+    canary misses."""
+    ck = ck_module()
+    assert ck.canary_results({'A': {'result': 'apply', 'answer': 'rung 3'}}, {'A': 'rung 3', 'B': 'rung 3'}) == {'A': 'right', 'B': 'waiting'}
+    assert ck.tamper_results({'A': {'result': 'hold'}}, {'A': 'rung 3', 'B': 'rung 3'}) == {'A': 'pass', 'B': 'waiting'}
+    X = f'{t}/spot'; os.makedirs(X)
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nS1\t2026-12-01\tno\nS2\t2026-12-02\tno\n')
+    open(f'{X}/misses.tsv', 'w').write('bill\tchecker\treference\tanswered_at\tlesson\tfix\nS1\tr\tr\tx\tl\tf\nS2\tr\tr\tx\tl\tf\n')
+    open(f'{X}/canaries.tsv', 'w').write('bill\tat\tresult\nC1\t2026-12-03\twrong\nC2\t2026-12-04\twrong\n')
+    assert ck.brake(X) and 'C1' in ck.brake(X), 'fixed spot misses must not mask open canary misses'
 
 
 @check
