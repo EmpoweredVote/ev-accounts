@@ -1692,6 +1692,47 @@ class OrStub:
     def close(self): self.srv.shutdown()
 
 
+def panel_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_panel'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+@check
+def panel_settles_only_when_both_reads_and_twins_agree(t):
+    """Audit and answer-review panel (spec 2026-12-17): a bill is decided only when the judge's two reads (opinions in
+    opposite orders) agree and every identical-text twin agrees; '3' and 'rung 3' are one answer; a malformed or
+    missing read is unsettled, never a crash (HI-SB-416-2023/2024 got rung 4 and no rung on the same words)."""
+    m = panel_module()
+    assert [m.norm(x) for x in ('3', 'rung 3', ' Rung 3 ', 'no rung', 'no-rung', 'banana', None, '9')] == ['rung 3', 'rung 3', 'rung 3', 'no-rung', 'no-rung', '', '', ''], 'rungs run 1 to 5'
+    d = m.settle({'answer': '3'}, {'answer': 'rung 3'}); assert d['status'] == 'decided' and d['answer'] == 'rung 3', d
+    d = m.settle({'answer': 'rung 3'}, {'answer': 'rung 4'}); assert d['status'] == 'unsettled' and d['answer'] is None and 'rung 3' in d['why'] and 'rung 4' in d['why'], d
+    d = m.settle({'answer': 'rung 4'}, {'answer': '4'}, twins={'XX-HB-1-2024': 'no-rung'}); assert d['status'] == 'unsettled' and 'XX-HB-1-2024' in d['why'], d
+    d = m.settle({'answer': 'rung 4'}, {'answer': '4'}, twins={'XX-HB-1-2024': '4'}); assert d['status'] == 'decided' and d['answer'] == 'rung 4', d
+    for a, b in (({'answer': 'maybe'}, {'answer': 'maybe'}), ({}, {'answer': 'rung 2'}), (None, None)):
+        d = m.settle(a, b); assert d['status'] == 'unsettled' and d['answer'] is None, (a, b, d)
+
+
+@check
+def panel_judge_prompt_lists_opinions_in_either_order_and_names_its_file(t):
+    m = panel_module()
+    base = '# Read one bill\n\nThe bill text.\n\n## Your output\n\nWrite reader.json'
+    ops = [('outside model a/x', 'rung 3', 'argument A'), ('outside model b/y', 'no-rung', 'argument B')]
+    p, q = m.judge_prompt(base, ops, '/o/judge-1.json'), m.judge_prompt(base, ops, '/o/judge-2.json', reverse=True)
+    assert 'Write reader.json' not in p and 'The bill text.' in p and '/o/judge-1.json' in p and '"answer"' in p, p
+    assert p.index('argument A') < p.index('argument B') and q.index('argument B') < q.index('argument A'), 'the second read sees the opinions reversed'
+
+
+@check
+def panel_ask_all_reads_each_model_through_the_stub(t):
+    """One call per model; a model whose reply has no text keeps an error and the others still answer."""
+    m = panel_module(); ok = {'bill': 'XX-HB-1-2025', 'answer': 'rung 3', 'reasoning': 'r'}
+    st = OrStub([ok, None, ok])
+    try: r = m.ask_all('P\n## Your output\nx', ['a/x', 'b/y', 'c/z'], 'sk-or-SENTINEL', seed=1, base=st.url, bill='XX-HB-1-2025', wait=0)
+    finally: st.close()
+    assert len(st.bodies) == 3 and [b['model'] for b in st.bodies] == ['a/x', 'b/y', 'c/z'], st.bodies
+    assert r['a/x']['answer'] == 'rung 3' and r['c/z']['answer'] == 'rung 3' and r['b/y'].get('error') and not r['b/y'].get('answer'), r
+
+
 def or_module():
     sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_openrouter'); importlib.reload(m); sys.path.remove(TOOLS)
     return m
