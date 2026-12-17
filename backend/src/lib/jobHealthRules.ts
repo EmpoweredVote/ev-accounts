@@ -119,6 +119,12 @@ export interface LegiscanRunRow {
   /** States that finished without an error (loaded, or every session unchanged). */
   loaded: number;
   failedStates: string[];
+  /**
+   * Dataset downloads refused in the run, `<ST> <session_id> <kind>` (CA_0753, rule (m)). kind: 'repeat' (our ledger
+   * refused a version LegiScan already sent), 'legiscan' (LegiScan refused: a suspension), 'gate' (the ledger could
+   * not be read). Missing on runs before CA_0753.
+   */
+  datasetRefusals?: string[];
 }
 
 /**
@@ -566,6 +572,27 @@ export function evaluate(input: {
         `ops.legiscan_archive_hold holds ${mib(heldBytes)} MiB of its ${mib(HOLD_CAP_BYTES)} MiB cap; ` +
         `once full, a refused copy is lost instead of held`,
       since: null,
+    });
+  }
+
+  // (m) A refused LegiScan dataset download in the newest run (CA_0753). Each needs a person: 'legiscan' means LegiScan
+  // has suspended dataset access (write to LegiScan); 'repeat' means the job wanted a version it has no copy of and may
+  // not download again (put a copy in the bucket); 'gate' means the ledger could not be read (fix the database).
+  const [newestRun] = input.legiscanRuns ?? [];
+  if (newestRun?.datasetRefusals?.length) {
+    const r = newestRun.datasetRefusals;
+    const suspended = r.some((x) => x.endsWith(' legiscan'));
+    problems.push({
+      job: 'ev-jobs-legiscan (dataset downloads)',
+      what:
+        `${r.length} dataset ${r.length === 1 ? 'download was' : 'downloads were'} refused in the run of ` +
+        `${newestRun.finishedAt.toISOString()}: ${r.slice(0, 10).join(', ')}${r.length > 10 ? ', …' : ''}. ` +
+        (suspended
+          ? 'LegiScan refused (dataset access suspended): no more downloads until LegiScan restores it; write to them. '
+          : '') +
+        `A 'repeat' needs a copy of that version in the legiscan-datasets bucket (it may not be downloaded again); ` +
+        `a 'gate' means ops.legiscan_dataset_served could not be read`,
+      since: newestRun.finishedAt,
     });
   }
 

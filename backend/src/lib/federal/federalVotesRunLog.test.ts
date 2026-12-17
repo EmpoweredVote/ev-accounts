@@ -8,9 +8,9 @@ const lightZip = vi.fn();
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
 vi.mock('../legiscan/client.js', () => ({
   legiscanQuery: (...a: unknown[]) => legiscanQuery(...a),
-  legiscanDatasetZip: async () => Buffer.from('PK zip bytes'),
   readQueriesThisMonth: async () => 1, MONTHLY_QUERY_CAP: 10000, useProductionShare: () => {},
 }));
+vi.mock('../legiscan/datasetSource.js', () => ({ getDatasetZip: async () => ({ zip: Buffer.from('PK zip bytes'), from: 'legiscan' }) }));
 vi.mock('../legiscan/importer.js', () => ({
   VoteBuffer: class {}, isUnchanged: (...a: unknown[]) => isUnchanged(...a), markImported: vi.fn(),
 }));

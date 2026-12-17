@@ -90,6 +90,11 @@ export async function legiscanQuery(
   // Bulk datasets on disk instead of the API: no query spent, the counter untouched (datasetQuery.ts).
   const datasets = process.env.LEGISCAN_DATASETS;
   if (datasets) return datasetQuery(datasets, op, params);
+  // A dataset download goes through legiscanDatasetZip only, which claims the version first (CA_0753).
+  if (op === 'getDataset') {
+    throw new Error('legiscanQuery refuses getDataset: use getDatasetZip (legiscan/datasetSource.ts), which reads our copy first ' +
+      'and asks LegiScan only for a version ops.legiscan_dataset_served has never seen (CA_0753)');
+  }
   await reserveQuery();
 
   const url = queryUrl(apiKey, op, params);
@@ -151,13 +156,73 @@ export async function zipFromDatasetStream(body: AsyncIterable<Uint8Array>): Pro
 }
 
 /**
- * getDataset as a streamed download: counts as one query like any other call, but never holds the JSON.
- * Returns the dataset ZIP.
+ * A dataset download that must not be made. `kind`:
+ *  - 'repeat': ops.legiscan_dataset_served already holds this session + hash (sent to us, or asked for, before).
+ *    Asking again is the repeat download LegiScan suspended us for (2026-11-13, 2026-12-09). Read our copy.
+ *  - 'legiscan': LegiScan itself refused (a suspension message). Only a person can fix that, with LegiScan.
+ *  - 'gate': the claim could not be checked (database error, function missing). Fails closed: no call made.
  */
-export async function legiscanDatasetZip(apiKey: string, sessionId: number, accessKey: string): Promise<Buffer> {
+export class DatasetRefused extends Error {
+  constructor(readonly kind: 'repeat' | 'legiscan' | 'gate', readonly sessionId: number, message: string) {
+    super(message);
+    this.name = 'DatasetRefused';
+  }
+}
+
+export interface DatasetRef {
+  session_id: number;
+  dataset_hash: string;
+  access_key: string;
+}
+
+/** The claim and receipt calls; pool by default, a fake in tests. */
+export interface ClaimDb {
+  query: (text: string, params?: unknown[]) => Promise<{ rows: any[] }>;
+}
+
+/**
+ * getDataset as a streamed download (the JSON is never held, only the zip). Returns the dataset ZIP.
+ *
+ * 🔴 Claims (session_id, dataset_hash) in ops.legiscan_dataset_served BEFORE the call (CA_0753) and refuses if the
+ * pair is already there. There is no override. Callers read our copy first (datasetSource.ts getDatasetZip); this is
+ * the last resort, for a version LegiScan has never sent us. The claim stands even if the download then fails:
+ * LegiScan may have counted it, so a retry would be a repeat.
+ */
+export async function legiscanDatasetZip(
+  apiKey: string,
+  ds: DatasetRef,
+  opts: { state?: string | null; caller: string; db?: ClaimDb },
+): Promise<Buffer> {
+  const db: ClaimDb = opts.db ?? pool;
+  let claimed: boolean;
+  try {
+    const { rows } = await db.query('SELECT ops.legiscan_claim_dataset($1, $2, $3, $4) AS ok',
+      [ds.session_id, ds.dataset_hash, opts.state ?? null, opts.caller]);
+    claimed = rows[0]?.ok === true;
+  } catch (err) {
+    throw new DatasetRefused('gate', ds.session_id,
+      `LegiScan dataset ${ds.session_id}: could not check ops.legiscan_dataset_served (${(err as Error).message.slice(0, 200)}); no call made`);
+  }
+  if (!claimed) {
+    throw new DatasetRefused('repeat', ds.session_id,
+      `LegiScan dataset ${ds.session_id} hash ${ds.dataset_hash.slice(0, 10)} was sent to us before (ops.legiscan_dataset_served): ` +
+      'downloading it again is a repeat LegiScan suspends us for. No call made. Read the legiscan-datasets bucket or a Mac copy; ' +
+      'if neither has it, ask LegiScan in writing first (CA_0753)');
+  }
   await reserveQuery();
-  const url = queryUrl(apiKey, 'getDataset', { id: String(sessionId), access_key: accessKey });
+  const url = queryUrl(apiKey, 'getDataset', { id: String(ds.session_id), access_key: ds.access_key });
   const res = await fetch(url, { signal: AbortSignal.timeout(10 * 60_000) });
   if (!res.ok || !res.body) throw new Error(`LegiScan getDataset HTTP ${res.status}`);
-  return zipFromDatasetStream(res.body as unknown as AsyncIterable<Uint8Array>);
+  let zip: Buffer;
+  try {
+    zip = await zipFromDatasetStream(res.body as unknown as AsyncIterable<Uint8Array>);
+  } catch (err) {
+    const msg = (err as Error).message;
+    if (/suspended|excessive downloads/i.test(msg)) throw new DatasetRefused('legiscan', ds.session_id, msg);
+    throw err;
+  }
+  await db.query('SELECT ops.legiscan_mark_received($1, $2)', [ds.session_id, ds.dataset_hash]).catch((err: Error) => {
+    console.error(`[legiscan] dataset ${ds.session_id}: received, but could not stamp received_at (${err.message.slice(0, 200)})`);
+  });
+  return zip;
 }

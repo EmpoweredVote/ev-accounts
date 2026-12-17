@@ -104,7 +104,7 @@ def refresh(out, congress):
     """Download LegiScan's latest US dataset for one Congress into <out>/fresh/US-<session_id>/."""
     # Counted, research share (CA_0459): every LegiScan call goes through scripts/lib/legiscan_counted.py.
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'lib'))
-    from legiscan_counted import query
+    from legiscan_counted import query, dataset
     def api(op, **q):
         return query(op, **q)
     sess = None
@@ -116,9 +116,12 @@ def refresh(out, congress):
         sys.exit(f'no LegiScan dataset for the {congress}th Congress')
     dest = os.path.join(out, 'fresh', f"US-{sess['session_id']}")
     os.makedirs(dest, exist_ok=True)
-    body = api('getDataset', id=sess['session_id'], access_key=sess['access_key'])
+    # Claimed in ops.legiscan_dataset_served first: a version LegiScan already sent us is refused (CA_0753). The
+    # weekly federal-votes job keeps every version it loads in the legiscan-datasets bucket (US copies are .tar.zst):
+    # read that with scripts/legiscan/fetch.py instead.
+    zip_bytes = dataset(sess['session_id'], sess['dataset_hash'], sess['access_key'], state='US', caller='federal_votes_legiscan.py')
     zpath = os.path.join(out, 'fresh', 'dataset.zip')
-    open(zpath, 'wb').write(base64.b64decode(body['dataset']['zip']))
+    open(zpath, 'wb').write(zip_bytes)
     with zipfile.ZipFile(zpath) as z:
         z.extractall(dest)
     print(f"downloaded LegiScan dataset {sess['session_name']} (dated {sess.get('dataset_date')})")

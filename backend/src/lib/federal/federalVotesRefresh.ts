@@ -22,9 +22,10 @@
  * Antipartisan rule: LegiScan's party fields are never read.
  */
 import { pool } from '../db.js';
-import { legiscanDatasetZip, legiscanQuery, readQueriesThisMonth, MONTHLY_QUERY_CAP, useProductionShare } from '../legiscan/client.js';
+import { legiscanQuery, readQueriesThisMonth, MONTHLY_QUERY_CAP, useProductionShare } from '../legiscan/client.js';
 import { normalizeVoteCast, parseIsoDate, type DatasetListEntry } from '../legiscan/helpers.js';
 import { VoteBuffer, isUnchanged, markImported } from '../legiscan/importer.js';
+import { getDatasetZip } from '../legiscan/datasetSource.js';
 import { currentCongress, ordinal } from './billStatus.js';
 import { ensureSession, loadBioguideMap } from './federalBillsRefresh.js';
 import { LightZip } from './lightZip.js';
@@ -115,10 +116,11 @@ export async function refreshFederalVotes(apiKey: string, opts: FederalVotesOpti
 
   // Streamed download (the JSON is never held, only the zip), read with LightZip: adm-zip's per-file
   // objects cost ~200 MiB for this archive's 21k files and crashed a 512 MiB job.
-  const zipBytes = await legiscanDatasetZip(apiKey, ds.session_id, ds.access_key);
+  // Our copy first; LegiScan only for a version it never sent us (legiscan/datasetSource.ts, CA_0753).
+  const { zip: zipBytes, from } = await getDatasetZip(apiKey, 'US', ds, { caller: 'federal-votes' });
   // Keep a copy so research reads ours instead of downloading it again (legiscan/archive.ts says why).
   // A refused save is held in our database for the next legiscan run to save (CA_0576), never re-downloaded.
-  res.archive = await saveOrHold('US', ds, zipBytes, { dryRun });
+  res.archive = from === 'legiscan' ? await saveOrHold('US', ds, zipBytes, { dryRun }) : from === 'bucket' ? 'already-saved' : 'held';
   if (opts.archiveTally) tallyArchive(opts.archiveTally, 'US', ds.session_id, res.archive);
   const zip = new LightZip(zipBytes);
   const billFiles = zip.names.filter((n) => /\/bill\/[^/]+\.json$/.test(n));

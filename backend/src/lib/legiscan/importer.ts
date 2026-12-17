@@ -28,6 +28,7 @@ import {
   type SessionLabel,
 } from './helpers.js';
 import { saveOrHold, tallyArchive, type ArchiveTally } from './archive.js';
+import { getDatasetZip } from './datasetSource.js';
 import { pairLegiscanPerson, parseOurSeat, type Chamber, type SeatCandidate } from '../legiscanSeatCheck.js';
 import { applySessionPersonRoutes, loadSessionPersonRoutes, routesForSession, type SessionPersonRoute } from './sessionPersonRoutes.js';
 import { familyAgrees } from '../legislatorSeatMatch.js';
@@ -335,40 +336,25 @@ export async function readDatasetZip(zipBuffer: Buffer): Promise<DatasetReader> 
 }
 
 /**
- * ⚠ The base64 ZIP is read inside this helper ON PURPOSE. For a large state the API response
- * and its `dataset.zip` string are each the size of the archive again, in old space. Scoping
- * them to a function that returns only the Buffer makes them unreachable the moment it does,
- * rather than leaving them live for as long as the caller holds anything.
+ * Open one dataset: our copy first (bucket, then the hold), LegiScan only for a version it never sent us
+ * (datasetSource.ts, CA_0753). A ZIP that came from LegiScan is saved to the bucket here.
  */
-function zipBufferFrom(data: Json, sessionId: number): Buffer {
-  const zipB64: string = data?.dataset?.zip ?? '';
-  if (!zipB64) throw new Error(`Empty ZIP in dataset response for session ${sessionId}`);
-  const buf = Buffer.from(zipB64, 'base64');
-  // ⚠ A BISECT LINE, NOT A PROGRESS LINE. Three stages can exhaust the heap before a single
-  // bill is read — the JSON response, this decode, and the index pass — and on 2026-10-11 the
-  // only evidence left behind was that none of them had finished. Whichever of
-  // "<size>", "zip decoded" and "indexed" is the LAST to appear names the stage that died.
-  log(`session ${sessionId}: zip decoded, ${(buf.length / 1_048_576).toFixed(1)} MiB`);
-  return buf;
-}
-
 export async function openDataset(
   apiKey: string,
   ds: DatasetListEntry,
-  archive?: { state: string; dryRun: boolean; tally?: ArchiveTally },
+  archive: { state: string; dryRun: boolean; tally?: ArchiveTally },
 ): Promise<DatasetReader> {
-  const zip = zipBufferFrom(
-    await legiscanQuery(apiKey, 'getDataset', {
-      id: String(ds.session_id),
-      access_key: ds.access_key,
-    }),
-    ds.session_id,
-  );
+  const { zip, from } = await getDatasetZip(apiKey, archive.state, ds, { caller: 'legiscan-job' });
+  // ⚠ A BISECT LINE, NOT A PROGRESS LINE: on 2026-10-11 the heap ran out before a single bill was read, and the
+  // last of "<size>", "zip read" and "indexed" to appear names the stage that died.
+  log(`session ${ds.session_id}: zip read from ${from}, ${(zip.length / 1_048_576).toFixed(1)} MiB`);
   // Keep a copy so research reads ours instead of downloading it again (archive.ts says why).
   // A refused save never fails the import: the ZIP is held in our database for the next run to save (archive.ts).
-  if (archive) {
+  if (from === 'legiscan') {
     const outcome = await saveOrHold(archive.state, ds, zip, { dryRun: archive.dryRun });
     if (archive.tally) tallyArchive(archive.tally, archive.state, ds.session_id, outcome);
+  } else if (archive.tally) {
+    tallyArchive(archive.tally, archive.state, ds.session_id, from === 'bucket' ? 'already-saved' : 'held');
   }
   const reader = await readDatasetZip(zip);
   const { entries, bytesScanned, fullParseFallbacks } = reader.indexStats;

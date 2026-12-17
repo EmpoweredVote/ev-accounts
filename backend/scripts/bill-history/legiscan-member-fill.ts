@@ -27,7 +27,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
-import { legiscanQuery, legiscanDatasetZip } from '../../src/lib/legiscan/client.js';
+import { legiscanQuery } from '../../src/lib/legiscan/client.js';
+import { getDatasetZip } from '../../src/lib/legiscan/datasetSource.js';
+import { saveOrHold } from '../../src/lib/legiscan/archive.js';
 import { heldVotesFilter, readDatasetZip } from '../../src/lib/legiscan/importer.js';
 import { CARRY_OVER_STATES } from '../../src/lib/openstates/billHistory.js';
 import { archiveDataset } from '../../src/lib/legiscan/archive.js';
@@ -72,8 +74,12 @@ async function datasetZip(ds: DatasetListEntry): Promise<Buffer> {
   const file = path.join(CACHE!, `${STATE}-${ds.session_id}-${ds.dataset_hash}.zip`);
   if (!fs.existsSync(file)) {
     if (!apiKey) throw new Error('LEGISCAN_API_KEY is not set');
-    fs.writeFileSync(file, await legiscanDatasetZip(apiKey, ds.session_id, ds.access_key));
-    console.log(`LegiScan: dataset ${ds.session_id} fetched (1 query), saved ${file}`);
+    // Our copy first; LegiScan only for a version it never sent us (datasetSource.ts, CA_0753).
+    const { zip, from } = await getDatasetZip(apiKey, STATE!, ds, { caller: 'legiscan-member-fill' });
+    // A ZIP from LegiScan goes to the bucket too, so no one downloads it again (archive.ts).
+    if (from === 'legiscan') console.log(`LegiScan: dataset ${ds.session_id} bucket copy: ${await saveOrHold(STATE!, ds, zip)}`);
+    fs.writeFileSync(file, zip);
+    console.log(`dataset ${ds.session_id} read from ${from}${from === 'legiscan' ? ' (1 query)' : ''}, saved ${file}`);
   }
   return fs.readFileSync(file);
 }
