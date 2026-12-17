@@ -310,11 +310,15 @@ def brake(X):
     spot-checks, while any of those misses lacks a lesson or a fix commit in misses.tsv (spec 5.2)."""
     answered = sorted(_tsv(os.path.join(X, 'answered.tsv')), key=lambda r: r['answered_at'])[-BRAKE_WINDOW:]
     missed = {r['bill'] for r in answered if r['right'] != 'yes'}
+    canaries = sorted(_tsv(os.path.join(X, 'canaries.tsv')), key=lambda r: r['at'])[-BRAKE_WINDOW:]   # spec 2026-12-17 part B
+    wrong = {r['bill'] for r in canaries if r['result'] == 'wrong'}
+    if len(missed) < BRAKE_MISSES and len(wrong) >= BRAKE_MISSES: missed, kind = wrong, 'canary misses'
+    else: kind = 'spot-check misses'
     if len(missed) < BRAKE_MISSES: return None
     open_ = [r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv')) if r['bill'] in missed and not (r.get('lesson') and r.get('fix'))]
     open_ += sorted(missed - {r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv'))})
     if not open_: return None
-    return (f'{len(missed)} spot-check misses in the last {len(answered)} answered; no lesson and fix yet for {", ".join(sorted(set(open_)))} '
+    return (f'{len(missed)} {kind} in the last {BRAKE_WINDOW}; no lesson and fix yet for {", ".join(sorted(set(open_)))} '
             f'(checker.py spot fixed --bill <id> --lesson <file> --commit <sha>)')
 
 
@@ -476,6 +480,98 @@ def spot():
         sys.exit(0 if v['verdict'] == 'PASSED' else 1)
     print(f'=== no verdict yet: {len(live)} of {SPOT_CHECKPOINT} live spot-checks answered ===')
     sys.exit(1)
+
+
+# ---- canaries: known-answer bills in each live run (spec 2026-12-17 part B) ----
+
+CANARY_RULE = ('answer still stands in the table; the replay applied it right or the answer review upheld it; the review '
+               'did not dispute it; a ruling names it or its identical-session twin (spec 2026-12-17, rule 3 revised)')
+CANARY_CHECKPOINT, CANARY_PASS = 20, 19
+
+
+def _stem(b): return re.sub(r'-\d{4}$', '', b.upper())
+
+
+def canary_pool(truth, table, replay_right, upheld, disputed, named):
+    """Sorted pool from {bill: truth answer}, {bill: table answer now} and the sets each rule reads."""
+    named_stems = {_stem(b) for b in named}
+    return sorted(b for b, a in truth.items() if table.get(b) == a and (b in replay_right or b in upheld)
+                  and b not in disputed and _stem(b) in named_stems)
+
+
+def canary_pick(pool, run, seed, live):
+    """One canary per 10 live bills (at least one), ordered by sha256(seed + run + bill): the same run picks the same."""
+    n = min(len(pool), max(1, -(-live // 10)))
+    return sorted(pool, key=lambda b: hashlib.sha256(f'{seed}{run}{b}'.encode()).hexdigest())[:n]
+
+
+def canary_results(decisions, truth):
+    """{bill: right | wrong | held}: right only when applied with the truth answer; a missing decision is held."""
+    out = {}
+    for b, a in truth.items():
+        d = decisions.get(b) or {}
+        out[b] = 'held' if d.get('result') != 'apply' else 'right' if d.get('answer') == a else 'wrong'
+    return out
+
+
+def canary():
+    import csv, shadow
+    sub = sys.argv[2] if len(sys.argv) > 2 else ''
+    prof, rungs = profile(); X = spot_root(prof); seed = int(opt('--seed', str(SEED)))
+    tr = {r['bill']: r for r in csv.DictReader(open(opt('--truth', required=True, usage=USAGE)), delimiter='\t')}
+    truth = {b: r['chris_answer_value'].strip() for b, r in tr.items()}
+    ex = audit_exam(X, prof['topic_key']); f = os.path.join(X, 'exam.json')
+    if sub == 'pool':
+        if ex.get('canary_pool'): die(f'{f} already holds the canary pool ({len(ex["canary_pool"]["bills"])} bills): it is written once')
+        R = os.path.abspath(opt('--replay', required=True, usage=USAGE))
+        rd = read_decisions(os.path.join(R, 'run'))
+        right = {b for b, d in rd.items() if d.get('result') == 'apply' and d.get('answer') == truth.get(b)}
+        groups, g = {}, None
+        for ln in open(opt('--review', required=True, usage=USAGE)).read().splitlines():
+            m = re.match(r'([A-D])\. ', ln)
+            if m: g = m.group(1); continue
+            k = re.match(r'\s+([A-Z]{2}-[A-Z]+-\d+-\d{4})\b', ln)
+            if k and g: groups.setdefault(g, set()).add(k.group(1))
+        upheld, disputed = groups.get('A', set()), set().union(*(groups.get(x, set()) for x in 'BCD'))
+        rows = ri.load_rows(prof['stage5'].rstrip('/'))
+        table = {b: ('no-rung' if r.get('rung') is None else f'rung {r["rung"]}') for b, (r, _) in rows.items() if not (r.get('flag') or '').strip()}
+        idx = _precedent.Index(opt('--rulings', RULINGS), prof['stage5'].rstrip('/'), prof['topic_key'])
+        named = {b for inst in idx._inst.values() for b in inst}
+        pool = canary_pool(truth, table, right, upheld, disputed, named)
+        ex['canary_pool'] = {'bills': pool, 'rule': CANARY_RULE, 'at': shadow.now(), 'bar': {'checkpoint': CANARY_CHECKPOINT, 'pass_at': CANARY_PASS}}
+        json.dump(ex, open(f, 'w'), indent=1)
+        print(f'canary pool: {len(pool)} of {len(truth)} answered bills (replay right {len(right)}, upheld {len(upheld)}, disputed {len(disputed)}) -> {f}'); return
+    pool = (ex.get('canary_pool') or {}).get('bills') or die(f'{f}: no canary pool yet (checker.py canary pool)')
+    D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); C = os.path.join(D, 'canary')
+    if sub == 'add':
+        live = len([b for b in os.listdir(D) if os.path.exists(os.path.join(D, b, 'reader-1.md'))]) if os.path.isdir(D) else 0
+        pick = canary_pick(pool, os.path.basename(D), seed, live)
+        print(f'{len(pick)} canary bill(s) for {live} live bill(s): readers ~{len(pick) * READER_TOKENS:,} tokens, third model up to {len(pick) * THIRD_TOKENS:,}')
+        replay_prepare(prof, rungs, C, {b: tr[b] for b in pick}, os.path.abspath(opt('--pre', required=True, usage=USAGE)))
+        json.dump({'kind': 'canary', 'model': _openrouter.MODEL, 'seed': seed, 'bills': pick}, open(os.path.join(C, 'exam.json'), 'w'), indent=1)
+        return
+    if sub == 'decide': return replay_decide(prof, C)
+    if sub == 'score':
+        ce = json.load(open(os.path.join(C, 'exam.json'))); res = canary_results(read_decisions(os.path.join(C, 'run')), {b: truth[b] for b in ce['bills']})
+        done = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'canary'}
+        for b, r in sorted(res.items()):
+            if f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, {'kind': 'canary', 'bill': b, 'run': os.path.basename(D), 'result': r})
+        rows = [e for e in shadow.ledger(X) if e.get('kind') == 'canary']
+        with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
+            fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
+        miss = {r['bill']: r for r in _tsv(os.path.join(X, 'misses.tsv'))}
+        for e in rows:
+            if e['result'] == 'wrong' and e['bill'] not in miss: miss[e['bill']] = {'bill': e['bill'], 'checker': 'canary', 'reference': truth.get(e['bill']), 'answered_at': e['at'], 'lesson': '', 'fix': ''}
+        _write_misses(X, list(miss.values()))
+        applied = [e for e in rows if e['result'] != 'held']; right = sum(e['result'] == 'right' for e in applied)
+        print(f'this run: {", ".join(f"{b} {r}" for b, r in sorted(res.items()))}')
+        print(f'canaries so far: {right}/{len(applied)} applied right, {len(rows) - len(applied)} held'
+              + (f'; VERDICT on the first {CANARY_CHECKPOINT} applied: {"PASSED" if sum(e["result"] == "right" for e in applied[:CANARY_CHECKPOINT]) >= CANARY_PASS else "NOT PASSED"}'
+                 if len(applied) >= CANARY_CHECKPOINT else f'; no verdict until {CANARY_CHECKPOINT} applied'))
+        b_ = brake(X)
+        if b_: print(f'BRAKE: {b_}')
+        return
+    die('usage: checker.py canary pool|add|decide|score --profile <json> --truth <tsv> [--dir <live run>] [--replay <dir> --review <verdicts.txt>] [--pre <dir>]')
 
 
 def _write_misses(X, rows):
@@ -731,7 +827,7 @@ def replay():
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
-    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay, 'spot': spot}.get(cmd, lambda: die('usage: ' + USAGE))()
+    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay, 'spot': spot, 'canary': canary}.get(cmd, lambda: die('usage: ' + USAGE))()
 
 
 if __name__ == '__main__':

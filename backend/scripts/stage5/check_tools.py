@@ -2236,6 +2236,58 @@ def spot_score_uses_the_exam_truth_source(t):
 
 
 @check
+def canary_pool_follows_the_rules(t):
+    """Spec 2026-12-17 part B (rule 3 revised: 271 of 281 answers record an accepted recommendation, so the pool
+    leaves out only answers the answer review disputed). A bill is in when its answer still stands in the table, the
+    replay applied it right OR the answer review upheld it, the review did not dispute it, and a ruling names it or its
+    identical-session twin."""
+    ck = ck_module()
+    truth = {b: 'rung 3' for b in ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-4-2025', 'XX-HB-5-2025', 'XX-HB-6-2026', 'XX-HB-7-2025')}
+    table = {**truth, 'XX-HB-7-2025': 'rung 4'}                              # 7: changed since (the panel moved it)
+    pool = ck.canary_pool(truth, table, replay_right={'XX-HB-1-2025', 'XX-HB-3-2025', 'XX-HB-4-2025', 'XX-HB-6-2026', 'XX-HB-7-2025'},
+                          upheld={'XX-HB-2-2025'}, disputed={'XX-HB-3-2025'}, named={'XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-6-2025', 'XX-HB-7-2025'})
+    assert pool == ['XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-6-2026'], pool   # 3 disputed, 4 named by no ruling, 5 neither right nor upheld
+
+
+@check
+def canary_pick_draws_one_per_ten_by_seed(t):
+    ck = ck_module(); pool = [f'XX-HB-{i}-2025' for i in range(40)]
+    a = ck.canary_pick(pool, 'run-a', 7, live=25)
+    assert len(a) == 3 and a == ck.canary_pick(pool, 'run-a', 7, live=25) and a != ck.canary_pick(pool, 'run-b', 7, live=25), a
+    assert len(ck.canary_pick(pool, 'run-a', 7, live=1)) == 1 and len(ck.canary_pick(pool[:2], 'run-a', 7, live=90)) == 2
+
+
+@check
+def canary_results_and_brake(t):
+    """A canary is right only when applied with the truth answer; held counts as held, never right; 2 wrong among the
+    last 20 brakes apply until each has a lesson and a fix (the spot-check's brake)."""
+    ck = ck_module()
+    dec = {'A': {'result': 'apply', 'answer': 'rung 3'}, 'B': {'result': 'hold', 'answer': 'rung 3'}, 'C': {'result': 'apply', 'answer': 'rung 4'}}
+    assert ck.canary_results(dec, {'A': 'rung 3', 'B': 'rung 3', 'C': 'rung 3', 'D': 'no-rung'}) == {'A': 'right', 'B': 'held', 'C': 'wrong', 'D': 'held'}
+    X = f'{t}/spot'; os.makedirs(X)
+    open(f'{X}/canaries.tsv', 'w').write('bill\tat\tresult\n' + ''.join(f'B{i}\t2026-12-{10 + i:02d}\t{"wrong" if i in (2, 9) else "right"}\n' for i in range(12)))
+    assert ck.brake(X) and 'B2' in ck.brake(X) and 'canary' in ck.brake(X), ck.brake(X)
+    open(f'{X}/misses.tsv', 'w').write('bill\tchecker\treference\tanswered_at\tlesson\tfix\nB2\trung 4\trung 3\tx\tl.md\tabc\nB9\trung 4\trung 3\tx\tl.md\tdef\n')
+    assert ck.brake(X) is None
+
+
+@check
+def canary_never_applies(t):
+    """A canary's decision lives in <run>/canary/run/decisions.jsonl; apply reads only <run>/decisions.jsonl, so a canary
+    that passed every gate never settles a row."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    os.makedirs(f'{D}/canary/run'); open(f'{D}/canary/run/decisions.jsonl', 'w').write(json.dumps({'bill': 'XX-HB-6-2025', 'answer': 'rung 2', 'result': 'apply', 'held_by': None,
+        'why': 'all four gates passed', 'sampled': False, 'g0': {'kind': 'agree', 'answers': ['rung 2', 'rung 2'], 'rulings': [[], []], 'reasoning': ['', ''], 'quotes': ['A study', 'A study'], 'faults': []},
+        'g1': {'result': 'pass'}, 'g2': {'signs': []}, 'g3': {'answer': 'rung 2'}, 'tokens': {}}) + '\n')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    r = json.load(open(T))['bills']['XX-HB-6-2025']; assert (r.get('flag') or '').strip() and r.get('settled_by') != 'checker', r
+    assert json.load(open(T))['bills']['XX-HB-2-2025']['rung'] == 3, 'the live bill still applies'
+
+
+@check
 def spot_score_counts_only_answers_after_the_seal(t):
     """spot score: a sampled bill Chris answers after its seal is scored against the sealed decision; a miss goes to
     misses.tsv; the verdict waits for 20."""

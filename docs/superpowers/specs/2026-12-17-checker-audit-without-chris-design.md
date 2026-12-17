@@ -63,11 +63,12 @@ Chris's role in all of these: none per bill. He sees the verdict, the brake and 
 - **Pool**, written once into `exam.json`. A bill qualifies when all of these hold:
   1. Its table answer is settled.
   2. Either the replay applied that answer and it matched, or the answer review upheld it.
-  3. Its answer was not a recommendation accepted in bulk, unless the answer review upheld it.
+  3. The answer review did not dispute it (changed, split or unsettled). Revised while building: 271 of 281
+     answers record an accepted recommendation, so excluding those would leave almost no pool.
   4. A ruling names it, or names a bill with identical text.
 - **Each live `decide` run** adds one canary per 10 live bills, drawn by `sha256(seed + run + bill)`. Each is built
-  with the replay's leave-one-out (`replay_prepare`). Canaries run through G0 to G3 like any bill but are never
-  applied, and are scored apart.
+  with the replay's leave-one-out (`replay_prepare`) in `<run>/canary/`. Canaries run through G0 to G3 like any bill;
+  `apply` never reads that folder, so they are never applied. They are scored apart. First pool (2026-12-17): 52 bills.
 - **Canary bar:** at least 95% right among applied canaries. A canary that is held counts toward held, never as
   right. Verdict at 20 applied canaries.
 - **Tamper:** for each canary, a second copy with every deciding-words piece cut from the text and the saved copy.
