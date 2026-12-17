@@ -535,6 +535,12 @@ def write():
             fault('approve' if name == 'approve' else 'read-back-2', rc, 'The batch is written and verified; the approval may be part done or not checked.', cmd)
             stop(2, f'{name} failed (exit {rc}). The batch is written; the approval may be part done. Tail:\n' + (out or read(f'{B}/approve.txt'))[-900:])
     a, r2 = read(f'{B}/approve.txt'), read(f'{B}/readback-2.txt')
+    m = re.search(r'approved (\d+), failed (\d+)', a); failed = int(m.group(2)) if m else 0
+    if failed and not auto:   # lesson 2026-12-16 gun-policy 5-5: "approved 0, failed 7" was printed as APPROVED
+        line = f"- APPROVAL LEFT {failed} PENDING (on the runner: {ayes.strip()!r}): {pick(r'.*approved \d+.*', a)}"
+        open(f'{B}/PREVIEW.md', 'a').write(line + '\n'); print(line)
+        stop(2, f'the batch is WRITTEN; approve-batch left {failed} row(s) still pending ({B}/approve.txt says why). A blank that replaces '
+                'a published seat needs approve-batch --unverifiable-blank on the owner\'s yes. Then run --approve-yes again.')
     lines = [f"- APPROVED ({f'auto: batch-approve {asha}' if auto else 'on the runner: ' + repr(ayes.strip())}): {pick(r'.*approved \d+.*', a)}",
              '- read-back again: ' + ' '.join(l.strip() for l in r2.splitlines() if re.match(r'(outcomes|passages|review) ', l))]
     open(f'{B}/PREVIEW.md', 'a').write('\n'.join(lines) + '\n'); print('\n'.join(lines))

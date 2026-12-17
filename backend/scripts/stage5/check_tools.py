@@ -1053,6 +1053,15 @@ def desk_write_auto_files_held_fault_and_row_held_items(t):
     assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
     assert 'row-held' in F['said'][0], F['said'][0]
     for step in ('verify', 'approve'): assert item(f'fault.tp.xx.xx-01-{step}')['closed'], 'a later --auto run that succeeds closes the batch\'s fault items'
+    # lesson 2026-12-16 gun-policy 5-5: on a person's yes, approve-batch said "approved 0, failed 7" and desk.py still
+    # printed APPROVED and "WRITTEN and APPROVED". A refused approval is said as such, exits 2, and can be run again.
+    B = fresh(); assert go('--yes', 'ok') == 0
+    after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('FAIL xx-01 Ann A blank replaces a published seat\napproved 0, failed 7\n')
+    assert go('--approve-yes', 'ok') == 2, F['said'][0]
+    pv = open(f'{B}/PREVIEW.md').read(); assert 'APPROVED' not in pv and 'APPROVAL LEFT 7 PENDING' in pv, pv
+    assert 'WRITTEN and APPROVED' not in F['said'][0] and '7 row(s) still pending' in F['said'][0] and '--unverifiable-blank' in F['said'][0], F['said'][0]
+    after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('approved 7, failed 0\n')
+    assert go('--approve-yes', 'ok') == 0 and 'WRITTEN and APPROVED' in F['said'][0], 'the approval can be run again once the rows are fixed'
     # a check's failed condition names a person (c_own_words joins full names): the item carries the id, never the name
     B = fresh(); json.dump([{'full_name': 'Bo B', 'politician_id': 'pid-b'}], open(f'{B}/politicians.json', 'w'))
     orig = F['dk'].sh
