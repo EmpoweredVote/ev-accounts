@@ -78,6 +78,25 @@ const defaultUploader: Uploader = async (path, bytes, contentType) => {
   return supabaseAdmin.storage.from(ARCHIVE_BUCKET).upload(path, bytes, { contentType, upsert: false });
 };
 
+/**
+ * Read one object of the bucket (datasetSource.ts reads a `.zip` copy before asking LegiScan). Null when the bucket has
+ * none. Any other error is logged and also returns null: the caller's next step, the CA_0753 claim, refuses a version
+ * LegiScan already sent, so a missed read can never become a repeat download.
+ */
+export async function readArchivedZip(path: string): Promise<Buffer | null> {
+  const { supabaseAdmin } = await import('../supabase.js');
+  const { data, error } = await supabaseAdmin.storage.from(ARCHIVE_BUCKET).download(path);
+  if (error || !data) {
+    const e = error as { message?: string; statusCode?: string; status?: number } | null;
+    const status = String(e?.statusCode ?? e?.status ?? '');
+    if (e && status !== '404' && status !== '400' && !/not found|does not exist/i.test(e.message ?? '')) {
+      console.error(`[legiscan-archive] could not read ${ARCHIVE_BUCKET}/${path}: ${(e.message ?? '').slice(0, 200)}`);
+    }
+    return null;
+  }
+  return Buffer.from(await data.arrayBuffer());
+}
+
 export type ArchiveOutcome = 'saved' | 'already-saved' | 'held' | 'failed' | 'skipped-dry-run';
 
 /**

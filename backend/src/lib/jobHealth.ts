@@ -348,6 +348,7 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     states: Number(r.metrics.states ?? 0),
     loaded: Number(r.metrics.loaded ?? 0),
     failedStates: Array.isArray(r.metrics.failed_states) ? (r.metrics.failed_states as string[]) : [],
+    datasetRefusals: Array.isArray(r.metrics.dataset_refusals) ? (r.metrics.dataset_refusals as string[]) : [],
   }));
 
   // Rule (j): the two newest member-ids runs, through the same index.
