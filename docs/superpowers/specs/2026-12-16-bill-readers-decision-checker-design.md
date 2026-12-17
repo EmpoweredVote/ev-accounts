@@ -194,6 +194,9 @@ third model ≤ 281 × ~30,000 ≈ 8.5M; total ≈ 45M tokens. Pilot slice ≈ 4
 
 ### 5.2 Blind spot-check of live decisions
 
+> **Replaced 2026-12-17:** Chris no longer answers the sheet. See `2026-12-17-checker-audit-without-chris-design.md`
+> (audit panel and canaries); the seal, verdict and brake below still hold.
+
 Once the switch is on, each applied decision is in the sample when `sha256(run seed + bill)` falls in the lowest
 tenth: **1 in 10** *(rec)*, decided before apply, so the sample cannot be chosen after the outcome. Sampled bills
 are sealed with `shadow.py` (reader files, third-model answer and the decision record, hashed into the chained

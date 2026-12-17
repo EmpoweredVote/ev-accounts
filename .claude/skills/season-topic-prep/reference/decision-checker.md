@@ -40,12 +40,18 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
   for G2, itself out of the precedent index). `exam` writes the bar once, before any model step: applied precision
   ≥ 95%, held ≤ 25%, ≥ 30 applied; the clean stratum is printed apart. Run folder:
   `.planning/research/bill-reader-calibration/checker-replay/`.
-- **Spot-check** (`checker.py spot sheet | score | fixed | seal`): 1 in 10 applied decisions, chosen by
-  `sha256(seed + bill)` before apply, sealed in `shadow/<topic>-checker/`. Chris answers a blind sheet (no answer, no
-  guess, no recommendation). Verdict at 20 answered: pass at 19 or more. **Brake:** 2 misses in the last 20 holds every
-  `apply` until each miss has a lesson and a fix commit (`spot fixed --bill <id> --lesson <file> --commit <sha>`).
+- **Audit** (`checker.py spot audit prepare | load`, then `spot score`; spec 2026-12-17): 1 in 10 applied decisions,
+  chosen by `sha256(seed + bill)` and sealed before apply in `shadow/<topic>-checker/`, are re-decided blind by three
+  outside vendors (never G3's) and an Opus judge read twice in opposite orders; decided only when both reads and
+  identical-text bills agree. No bill goes to Chris. Verdict at 20 decided: pass at 19. Unsettled audits go to the
+  answer review.
+- **Canaries** (`checker.py canary pool | add | decide [--tamper] | score`): one known-answer bill per 10 live bills,
+  hidden by the replay's leave-one-out in `<run>/canary/`, never applied; a tampered copy with the deciding words cut
+  must be held or answered differently. Bars: 95% right at 20, 90% of tampers at 20.
+- **Brake:** 2 audit disagreements or 2 canary misses in the last 20 hold every `apply` until each has a lesson and a
+  fix commit (`spot fixed --bill <id> --lesson <file> --commit <sha>`).
 
 ## Costs
 
 Say the tokens before every model step (memory `cost-in-tokens`). Readers ≈ 128,000 tokens a bill (two Opus agents,
-exam of 53); the third model ≈ 30,000 at most, paid only for bills that passed G0 to G2. `decide` prints both.
+exam of 53); the third model ≈ 30,000 at most, paid only for bills that passed G0 to G2. `decide` prints both. Audit: ~$0.15 of outside models and ~300,000 Opus judge tokens a bill; canaries add ~600,000 per 10 live bills.
