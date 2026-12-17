@@ -11,7 +11,7 @@ import json, os, re, sys, time, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 
 BASE = 'https://openrouter.ai/api/v1'
-MODEL, FALLBACK = 'google/gemini-4-argon', 'openai/gpt-6.3-astra'
+MODEL, FALLBACK = 'qwen/qwen4-max', 'deepseek/deepseek-v4-pro'   # bake-off 2026-12-16; never an audit vendor (spec 2026-12-17)
 MAX_TOKENS = 16000   # an uncapped reply makes OpenRouter reserve its whole cost: HTTP 402 on a $5 key (2026-12-16)
 ENV_FILE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '.env'))
 OUTPUT = ('## Your output\n\nReply with only the JSON object below, filled in, and nothing else: no file to write, no text '

@@ -2181,6 +2181,47 @@ def apply_holds_while_braked(t):
     assert r['flag'].strip() and r['checker']['held'] == 'brake' and 'BRAKE' in p.stdout, (r, p.stdout)
 
 
+def audit_judges(X, answers):
+    for b, (a1, a2) in answers.items():
+        for n, a in ((1, a1), (2, a2)): json.dump({'answer': a, 'explanation': f'read {n}'}, open(f'{X}/audit/{b}/judge-{n}.json', 'w'))
+
+
+@check
+def spot_audit_is_blind_sealed_and_needs_both_reads(t):
+    """Spec 2026-12-17 part A: `spot audit prepare` writes, for each sealed bill, a blind panel prompt and two judge
+    prompts (opinions in opposite orders) and a wave.py jobs file; the audit models go into exam.json before the first
+    audit and never include G3's vendor. `load` seals one audit answer per bill in the ledger: decided only when both
+    judge reads agree and an identical-text bill agrees. Control: a prompt holding the row's why is refused."""
+    P, S, S5, T, R, D, p = spot_applied(t, ('XX-HB-2-2025', 'XX-HB-6-2025')); X = f'{t}/spot'; B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    q = go('prepare', '--no-models'); assert q.returncode == 0, (q.stdout, q.stderr)
+    ex = json.load(open(f'{X}/exam.json')); assert ex['truth'] == 'audit' and 'openai/gpt-6.2-sol' in ex['audit_models'] and not any(m.startswith('qwen/') for m in ex['audit_models']), ex
+    for b in (B2, B6):
+        for f in ('prompt.md', 'judge-1.md', 'judge-2.md'): assert os.path.exists(f'{X}/audit/{b}/{f}'), (b, f)
+        assert f'{X}/audit/{b}/judge-2.json' in open(f'{X}/audit/{b}/judge-2.md').read()
+    jobs = open(f'{X}/audit/jobs.tsv').read().splitlines(); assert jobs[0] == 'name\tprompt_file\tmodel\ttools' and len(jobs) == 5 and all(l.endswith('\topus\tWrite') for l in jobs[1:]), jobs
+    # control: the row's why copied into the table from a line of the prompt -> not blind, nothing written
+    line = next(l for l in open(f'{X}/audit/{B2}/prompt.md').read().splitlines() if len(l.strip()) > 20)
+    tb = json.load(open(T)); keep = json.dumps(tb); tb['bills'][B2]['why'] = line.strip(); json.dump(tb, open(T, 'w'))
+    shutil.rmtree(f'{X}/audit'); q = go('prepare', '--no-models'); assert q.returncode == 2 and 'not blind' in q.stdout + q.stderr and not os.path.exists(f'{X}/audit/{B2}'), (q.stdout, q.stderr)
+    open(T, 'w').write(keep); assert go('prepare', '--no-models').returncode == 0
+    audit_judges(X, {B2: ('3', 'rung 3'), B6: ('rung 2', 'rung 4')})
+    q = go('load'); assert q.returncode == 0, (q.stdout, q.stderr)
+    au = {e['bill']: e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit'}
+    assert au[B2]['status'] == 'decided' and au[B2]['answer'] == 'rung 3' and au[B6]['status'] == 'unsettled' and au[B6]['answer'] is None, au
+    n = len(open(f'{X}/ledger.jsonl').read().splitlines()); go('load'); assert len(open(f'{X}/ledger.jsonl').read().splitlines()) == n, 'an audit is sealed once'
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    # identical text: both reads agree on each bill, but the two bills disagree -> both unsettled
+    P, S, S5, T, R, D, p = spot_applied(f'{t}/tw', (B2, B6)); X = f'{t}/tw/spot'
+    paths = {os.path.basename(f)[:-5]: f for f in glob.glob(f'{S}/**/*.json', recursive=True)}
+    i6 = json.load(open(paths[B6])); i6['operative_text'] = json.load(open(paths[B2]))['operative_text']; json.dump(i6, open(paths[B6], 'w'))
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    assert go('prepare', '--no-models').returncode == 0
+    audit_judges(X, {B2: ('rung 3', 'rung 3'), B6: ('rung 2', 'rung 2')}); go('load')
+    au = {e['bill']: e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit'}
+    assert au[B2]['status'] == au[B6]['status'] == 'unsettled' and B6 in au[B2]['why'], au
+
+
 @check
 def spot_score_counts_only_answers_after_the_seal(t):
     """spot score: a sampled bill Chris answers after its seal is scored against the sealed decision; a miss goes to

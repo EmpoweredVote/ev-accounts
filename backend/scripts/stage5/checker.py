@@ -17,7 +17,7 @@ decide   For every bill flagged in --table (a flag about an earlier version, per
                         one's example bills (_precedent.py). No example: "no precedent", not a block.
            G2 impact    rule_impact.impact() on the change: any warning sign but `gated` holds; a run that cannot read
                         (NoVerdict) holds.
-           G3 third     another vendor's model through OpenRouter (_openrouter.py; default google/gemini-4-argon) reads
+           G3 third     another vendor's model through OpenRouter (_openrouter.py; default qwen/qwen4-max, chosen by the 2026-12-16 bake-off) reads
                         reader 1's prompt and must give the same answer. --no-third skips it and holds every bill
                         that reached it (a decision is never applied with a gate unrun).
          Writes <dir>/decisions.jsonl, one line per bill (rewritten whole each run): bill, answer, result
@@ -207,6 +207,90 @@ def item_for(d, b, tpath, folder):
 
 
 SPOT_CHECKPOINT, SPOT_PASS, BRAKE_WINDOW, BRAKE_MISSES = 20, 19, 20, 2
+AUDIT_MODELS = ['openai/gpt-6.2-sol', 'x-ai/grok-4.7', 'z-ai/glm-5.3']   # spec 2026-12-17: three vendors, none G3's
+AUDIT_PANEL_TOKENS, AUDIT_JUDGE_TOKENS = 35_000, 150_000   # per bill: one outside model at most; one Opus judge read
+
+
+def audit_exam(X, topic):
+    """exam.json with the audit's truth source, models and bar, written once before the first audit (spec 2026-12-17)."""
+    import shadow
+    e = shadow.exam(X, topic, SPOT_CHECKPOINT, 'checker')
+    if 'truth' not in e:
+        e = {**e, 'truth': 'audit', 'audit_models': AUDIT_MODELS, 'audit_bar': {'checkpoint': SPOT_CHECKPOINT, 'pass_at': SPOT_PASS},
+             'audit_note': 'spec 2026-12-17: an outside panel and a twice-read judge replace the sheet Chris answered; written before the first audit'}
+        json.dump(e, open(os.path.join(X, 'exam.json'), 'w'), indent=1)
+    g3 = _openrouter.MODEL.split('/')[0]
+    if e['truth'] == 'audit' and any(m.split('/')[0] == g3 for m in e['audit_models']):
+        die(f'an audit model shares the third model\'s vendor ({g3}): the audit would grade G3 with G3')
+    return e
+
+
+def audit_twins(bills, store):
+    """{bill: [other bills with identical operative text]} among `bills` (the HI-SB-416 twins rule)."""
+    paths, by = bill_table.instrument_paths(store), {}
+    for b in bills:
+        if b in paths:
+            t = re.sub(r'\s+', ' ', str(json.load(open(paths[b])).get('operative_text') or '')).strip()
+            if t: by.setdefault(t, []).append(b)
+    return {b: [o for o in g if o != b] for g in by.values() for b in g}
+
+
+def spot_audit(X, prof, entries, tables):
+    import shadow, _panel
+    what = sys.argv[3] if len(sys.argv) > 3 else ''
+    seals = shadow.sealed_bills(entries); done = {e['bill'] for e in entries if e.get('kind') == 'audit'}
+    A = os.path.join(X, 'audit'); store = opt('--store', bill_table.STORE)
+    if what == 'prepare':
+        ex = audit_exam(X, prof['topic_key']); todo = sorted(b for b in seals if b not in done)
+        prompts, leaks = {}, []
+        for b in todo:
+            text = open(os.path.join(X, 'sealed', b, 'reader-1.md')).read(); row = tables.get(b) or {}
+            leaks += [f'{b}: the row\'s {k}' for k in ('why', 'answered')   # deciding words quote the bill, which the prompt shows on purpose
+                      if len((row.get(k) or '').strip()) >= 8 and (row.get(k) or '').strip().lower() in text.lower()]
+            prompts[b] = text
+        if leaks: die('the audit prompts are not blind:\n  ' + '\n  '.join(leaks) + '\nNothing written.')
+        models = ex['audit_models']; ask = '--no-models' not in sys.argv
+        print(f'audit of {len(todo)} sealed bill(s): outside models {len(todo)} x {len(models)} x ~{AUDIT_PANEL_TOKENS:,} tokens at most'
+              f'{"" if ask else " (not asked: --no-models)"}; then {2 * len(todo)} Opus judge reads x ~{AUDIT_JUDGE_TOKENS:,} (the wave)')
+        key = _openrouter.key() if ask and todo else None; spent, jobs = [0, 0.0], ['name\tprompt_file\tmodel\ttools']
+        for b in todo:
+            Bd = os.path.join(A, b); os.makedirs(os.path.join(Bd, 'panel'), exist_ok=True)
+            open(os.path.join(Bd, 'prompt.md'), 'w').write(prompts[b]); ops = []
+            for m in models:
+                f = os.path.join(Bd, 'panel', m.replace('/', '__') + '.json')
+                r = json.load(open(f)) if os.path.exists(f) else {}
+                if ask and (not r or r.get('error')):
+                    r = _panel.ask_all(prompts[b], [m], key, bill=b)[m]; json.dump(r, open(f, 'w'), indent=1)
+                    spent[0] += sum(v or 0 for v in (r.get('usage') or {}).values()); spent[1] += float(r.get('cost') or 0)
+                ops.append((f'outside model {m}', r.get('answer'), r.get('reasoning') or r.get('error')))
+            for n in (1, 2):
+                md = os.path.join(Bd, f'judge-{n}.md')
+                open(md, 'w').write(_panel.judge_prompt(prompts[b], ops, os.path.join(Bd, f'judge-{n}.json'), reverse=n == 2))
+                jobs.append(f'audit{n}-{b}\t{md}\topus\tWrite')
+        os.makedirs(A, exist_ok=True); open(os.path.join(A, 'jobs.tsv'), 'w').write('\n'.join(jobs) + '\n')
+        print(f'wrote {len(jobs) - 1} judge prompt(s) and {A}/jobs.tsv; outside models used {spent[0]:,} tokens, ${spent[1]:.2f}. '
+              f'Next: wave.py on jobs.tsv, then checker.py spot audit load'); return
+    if what == 'load':
+        ex = audit_exam(X, prof['topic_key']); twins = audit_twins(sorted(seals), store)
+        reads = {}
+        for b in sorted(seals):
+            js = [os.path.join(A, b, f'judge-{n}.json') for n in (1, 2)]
+            if all(os.path.exists(j) for j in js):
+                def rd(j):
+                    try: return json.load(open(j))
+                    except ValueError: return {}
+                reads[b] = [rd(j) for j in js]
+        n = 0
+        for b, (r1, r2) in reads.items():
+            if b in done: continue
+            tw = {o: (reads[o][0].get('answer') if _panel.norm(reads[o][0].get('answer')) == _panel.norm(reads[o][1].get('answer')) else 'split')
+                  for o in twins.get(b, []) if o in reads}
+            d = _panel.settle(r1, r2, tw)
+            shadow.append(X, {'kind': 'audit', 'bill': b, 'answer': d['answer'], 'status': d['status'], 'why': d['why'], 'models': ex['audit_models']}); n += 1
+            print(f'{b}: {d["status"]} {d["answer"] or ""} ({d["why"]})')
+        waiting = sorted(b for b in seals if b not in reads and b not in done)
+        print(f'sealed {n} audit answer(s)' + (f'; {len(waiting)} still without both judge reads' if waiting else '')); return
+    die('usage: checker.py spot audit prepare|load --profile <json> --tables <json,...> [--spot-root <dir>] [--store <dir>] [--no-models]')
 
 
 def spot_root(prof):
@@ -362,6 +446,7 @@ def spot():
     for t in (opt('--tables', required=True, usage=USAGE) or '').split(','):
         if t: tables.update(json.load(open(t))['bills'])
     seals = sorted(shadow.sealed_bills(entries).items(), key=lambda kv: kv[1]['at'])
+    if sub == 'audit': return spot_audit(X, prof, entries, tables)
     if sub == 'sheet':
         import stage5_prompts as sp
         ladder = sp.config(prof)['ladder_text'].strip(); paths = bill_table.instrument_paths(opt('--store', bill_table.STORE))
@@ -381,7 +466,7 @@ def spot():
         if leaks: die('the sheet is not blind:\n  ' + '\n  '.join(leaks) + '\nNothing written.')
         open(opt('--out', required=True, usage=USAGE), 'w').write(''.join(parts))
         print(f'wrote {opt("--out")}: {len(parts) - 1} bill(s)'); return
-    if sub != 'score': die('usage: checker.py spot sheet|score|fixed|seal --profile <json> [--spot-root <dir>] ...')
+    if sub != 'score': die('usage: checker.py spot audit|score|fixed|seal|sheet --profile <json> [--spot-root <dir>] ...')
     rows, notes = shadow.truth_rows(X, entries, [tables])
     for n in notes: print(n)
     stratum = {b: e.get('stratum') for b, e in seals}
