@@ -10,6 +10,8 @@ usage: python3 -I scripts/stage5/checker.py decide  --profile <json> --table <bi
          A sampled bill is sealed before its settle; a refused settle voids the seal; a reopened bill applied again
          with another answer is resealed beside its first seal (shadow.py reseal_decision, void_seal).
        python3 -I scripts/stage5/checker.py reverse --profile <json> [--rulings <dir>]
+       python3 -I scripts/stage5/checker.py panel   prepare|load --profile <json> --dir <reader run dir> [--store <dir>]
+                                                    [--decision-models a,b] [--model <G3 id>]   (spec 2026-12-18; see panel())
 
 decide   For every bill flagged in --table (a flag about an earlier version, per_vote, is left for the runner, as the
          readers leave it), the gates in order, free before paid; the first that fails holds the bill:
@@ -27,6 +29,11 @@ decide   For every bill flagged in --table (a flag about an earlier version, per
          spot-check, spec 5.2), tokens. It runs reverse first (not with --leave-out). A bill whose G3 answer is on file for the same answer and model is not asked
          again. --leave-out (the replay): the bill is left out of the precedent index, and G2 reads
          <row-dir>/<bill>.json as its row and its backers as uncoded. Prints the tokens used; exit 0, 2 on bad input.
+         The panel route (spec 2026-12-18): an abstain or split G0 hold gets g0.panel = due; once `checker.py panel`
+         wrote a decided <dir>/<bill>/panel.json, the panel's answer faces G1 (the judge's rulings), G2 and G3 (never a
+         deciding company), with decided_by = panel, and is sampled until the panel stratum's verdict passes. An
+         unsettled panel keeps the G0 hold. apply settles it with the judge's clause; reverse reads the judge's rulings;
+         it is sealed as `panel` (or `before-switch-panel`) and brakes on its own misses.
 apply    Refused (exit 2) unless the profile says "bill_readers_calibrated": true: Chris's switch, which this tool
          never sets. Settles each `apply` line still flagged with `bill_table.py settle --by checker --checks
          <dir>/<bill>/checks.json` (--rung with a reader's quote, then the third model's, when the rung changes). A
