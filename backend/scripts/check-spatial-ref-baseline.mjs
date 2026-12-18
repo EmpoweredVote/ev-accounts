@@ -1,12 +1,20 @@
 #!/usr/bin/env node
 /**
- * check-spatial-ref-baseline — a tamper tripwire on public.spatial_ref_sys.
+ * check-spatial-ref-baseline — a tamper tripwire on PostGIS's spatial_ref_sys.
  *
- * 🔴 WHY THIS EXISTS. PostGIS lives in the `public` schema on this project and
- * cannot be moved by us (the extension is owned by `supabase_admin`; see ev-cto
- * decision 0006). A side effect we ALSO cannot revoke — the grantor is
- * `supabase_admin`, not us — is that `anon` and `authenticated` hold
- * INSERT/UPDATE/DELETE/TRUNCATE on `public.spatial_ref_sys`, with RLS off.
+ * 🔴 WHY THIS EXISTS. PostGIS is installed in the `public` schema on this project
+ * and cannot be moved by us (the extension is owned by `supabase_admin` and is not
+ * relocatable; see ev-cto decision 0006). A side effect we ALSO cannot revoke — the
+ * grantor is `supabase_admin`, not us — is that `anon` and `authenticated` hold
+ * INSERT/UPDATE/DELETE/TRUNCATE on `spatial_ref_sys`, with RLS off.
+ *
+ * ⚠ SUPABASE SUPPORT IS MOVING THE EXTENSION TO `extensions` (asked 2026-12-16, in
+ * their hands, no date). This check has to be correct on BOTH sides of that, so it
+ * RESOLVES THE SCHEMA FROM `pg_extension` instead of naming one.
+ * 🔴 Do NOT simplify that lookup to a bare `spatial_ref_sys`. An unqualified name
+ * follows `search_path`, so any table of that name on an earlier schema would shadow
+ * the real catalogue and this tripwire would watch the decoy and pass. A tripwire
+ * that can be satisfied by a decoy is worse than no tripwire.
  *
  * That is an accepted risk (Option A) only because the table is a published EPSG
  * reference set nobody has written to, and no live query reads it (guarded
@@ -35,8 +43,10 @@ import 'dotenv/config';
 import { Pool } from 'pg';
 
 /**
- * Pinned row count of public.spatial_ref_sys. See the header: bump ONLY for a
+ * Pinned row count of PostGIS's spatial_ref_sys. See the header: bump ONLY for a
  * deliberate PostGIS upgrade, in the same PR, never to silence a surprise.
+ * ⚠ Moving the extension between schemas does NOT change this number — the rows
+ * move with it. A move is not a reason to touch this constant.
  */
 const BASELINE = 8500;
 
@@ -48,17 +58,32 @@ const pool = new Pool({ connectionString: process.env.DATABASE_URL, ssl: { rejec
     process.exit(0);
   }
 
-  const { rows } = await pool.query('SELECT count(*)::bigint AS n FROM public.spatial_ref_sys');
+  // Ask the catalogue where PostGIS actually is, rather than naming a schema. See the
+  // header: `public` is wrong the day Support moves the extension, and a bare name can
+  // be shadowed. `regnamespace` quotes the identifier for us, and the value comes from
+  // pg_extension, never from input.
+  const { rows: nsRows } = await pool.query(
+    "SELECT extnamespace::regnamespace::text AS nsp FROM pg_catalog.pg_extension WHERE extname = 'postgis'",
+  );
+  if (nsRows.length === 0) {
+    throw new Error(
+      'postgis is not installed on this database, so there is no SRID catalogue to watch. ' +
+      'That is itself the incident — do not treat it as a pass.',
+    );
+  }
+  const schema = nsRows[0].nsp;
+
+  const { rows } = await pool.query(`SELECT count(*)::bigint AS n FROM ${schema}.spatial_ref_sys`);
   const count = Number(rows[0].n);
 
   if (count === BASELINE) {
-    console.log(`spatial_ref_sys — ${count} rows, matches the pinned baseline (${BASELINE}). Decision 0006 holds.`);
+    console.log(`${schema}.spatial_ref_sys — ${count} rows, matches the pinned baseline (${BASELINE}). Decision 0006 holds.`);
     await pool.end();
     process.exit(0);
   }
 
   console.error(
-    `FAIL: public.spatial_ref_sys has ${count} rows; the pinned baseline is ${BASELINE}.\n\n` +
+    `FAIL: ${schema}.spatial_ref_sys has ${count} rows; the pinned baseline is ${BASELINE}.\n\n` +
     'anon/authenticated hold an un-revocable write grant on this table (ev-cto decision\n' +
     '0006). A change to the row count means either:\n' +
     '  · a deliberate PostGIS upgrade — update BASELINE in this script, in the same PR; or\n' +

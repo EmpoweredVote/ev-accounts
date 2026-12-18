@@ -23,6 +23,20 @@ after=$(git rev-parse HEAD:backend/package-lock.json)
 cd backend
 if [ "$before" != "$after" ]; then note "lockfile changed; npm ci"; npm ci --silent >>"$LOG" 2>&1 || { note "npm ci failed"; alert "weekly run: npm ci failed"; exit 1; }; fi
 
+# Check the database login before the run. This clone has its own backend/.env, and a Supabase password reset
+# rotates `postgres` without touching it: the 2026-12-13 run died in 10 s on 28P01 and nobody saw it for 9 days.
+pre=$(npx tsx scripts/record-topics/queue-count.mts 2>&1)
+if ! echo "$pre" | grep -q '"n":'; then
+  if echo "$pre" | grep -qE '28P01|password authentication failed'; then
+    msg="DB password changed - refresh .env: cp <ev-accounts>/backend/.env $CK/backend/.env"
+  else
+    msg="cannot read the queue; see $LOG"
+  fi
+  echo "$pre" | grep -E "Error|code:" | head -4 >>"$LOG"
+  note "precheck failed: $msg"; alert "weekly run: $msg"; exit 1
+fi
+note "precheck ok; queue $(echo "$pre" | tail -1)"
+
 caffeinate -i bash scripts/record-topics/run-until.sh "$MAX_BILLS" 30 >>"$LOG" 2>&1
 rc=$?
 q=$(npx tsx scripts/record-topics/queue-count.mts 2>>"$LOG" | tail -1)

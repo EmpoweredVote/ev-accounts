@@ -23,6 +23,11 @@ const queryMock = vi.hoisted(() => vi.fn());
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => queryMock(...a) } }));
 const legiscanQuery = vi.hoisted(() => vi.fn());
 vi.mock('./client.js', () => ({ legiscanQuery: (...a: unknown[]) => legiscanQuery(...a) }));
+// Downloads go through datasetSource.ts (CA_0753); here it hands the getDataset call to the same fake.
+vi.mock('./datasetSource.js', () => ({
+  getDatasetZip: async (k: string, _st: string, ds: { session_id: number }) =>
+    ({ zip: Buffer.from((await legiscanQuery(k, 'getDataset', { id: String(ds.session_id) })).dataset.zip, 'base64'), from: 'legiscan' }),
+}));
 vi.mock('./archive.js', async (orig) => ({ ...(await orig<typeof import('./archive.js')>()), saveOrHold: async () => 'skipped-dry-run' }));
 
 const { importState, importAddOnly, emptyAddOnlyTally, queueRollCall, VoteBuffer, STORED_ROLL_CALLS_SQL } = await import('./importer.js');

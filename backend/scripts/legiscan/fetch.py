@@ -15,9 +15,11 @@ Rules this tool enforces:
      skipped unless --refresh-changed is given.
   3. Production's saved copy (bucket legiscan-datasets) is used first, with no LegiScan call.
      If production holds the SAME version but saved no copy (anything it loaded before
-     2026-11-13), the download is refused unless
-     --allow-prod-repeat is given (consider reading production's essentials.legislative_*
-     tables instead).
+     2026-11-13), the download is refused. There is no override: --allow-prod-repeat was removed on 2026-12-17,
+     after a repeat was refused by LegiScan's suspension. Read production's essentials.legislative_* tables, a Mac
+     copy, or ask LegiScan in writing.
+  3b. Every download claims its session_id + dataset_hash in ops.legiscan_dataset_served first (CA_0753,
+     legiscan_counted.dataset): a version LegiScan has ever sent our key, to any caller, is refused.
   4. getDatasetList is reused for 24 h per state (cached in <cache>/_lists/).
   5. At most --max (default 3) dataset downloads per run, at most 10 per UTC day across
      all runs (logged in <cache>/_downloads.log), 20 s apart.
@@ -29,7 +31,7 @@ Rules this tool enforces:
      45 MiB is not sent (only the job repacks it); a failed save is printed and never stops the run.
 
 usage: fetch.py <ST> [--from YEAR] [--to YEAR] [--sessions ID,ID] [--go]
-                [--max N] [--refresh-changed] [--allow-prod-repeat] [--relist]
+                [--max N] [--refresh-changed] [--relist]
 Prints one line per session: "<ST>-<id> <status> <path>". Never prints the key.
 
 Where it lives (2026-12-07): here in the repo, so every machine (Mac and Windows) runs the same copy. It used to
@@ -113,6 +115,25 @@ def api(key, **q):
         sys.exit(f'{e} ({queries_this_month()}/{MONTHLY_CAP} overall this month)')
     except RuntimeError as e:
         sys.exit(str(e)[:300])
+
+
+def download(key, st, d):
+    """One dataset from LegiScan through legiscan_counted.dataset, which claims the version in
+    ops.legiscan_dataset_served first and refuses a repeat (CA_0753). Returns the ZIP, or None when refused."""
+    sys.path.insert(0, str(HERE.parent / 'lib'))
+    import legiscan_counted
+    os.environ['LEGISCAN_API_KEY'] = key
+    os.environ.setdefault('DATABASE_URL', env_value('DATABASE_URL') or '')
+    sid = d['session_id']
+    try:
+        return legiscan_counted.dataset(sid, d['dataset_hash'], d['access_key'], state=st, caller='fetch.py')
+    except legiscan_counted.DatasetRefused as e:
+        print(f'{st}-{sid} refused-{e.kind}({str(e)[:200]}) -')
+        if e.kind == 'legiscan':
+            sys.exit('LegiScan refused a dataset download: stop, and tell Chris. No further downloads this run.')
+        return None
+    except legiscan_counted.LegiscanRefused as e:
+        sys.exit(f'{e} ({queries_this_month()}/{MONTHLY_CAP} overall this month)')
 
 
 def from_production_archive(st, sid, h):
@@ -244,7 +265,6 @@ def main():
     p.add_argument('--go', action='store_true', help='actually download (default: plan only)')
     p.add_argument('--max', type=int, default=3)
     p.add_argument('--refresh-changed', action='store_true')
-    p.add_argument('--allow-prod-repeat', action='store_true')
     p.add_argument('--relist', action='store_true', help='refetch getDatasetList even if <24 h old')
     a = p.parse_args()
     st = a.state.upper()
@@ -287,15 +307,17 @@ def main():
             save(path, st, d, archived, 'production-archive')
             print(f'{st}-{sid} copied-from-production {path}')
             continue
-        if prod.get(sid) == h and not a.allow_prod_repeat:
-            print(f'{st}-{sid} refused-production-already-has-this-version(--allow-prod-repeat to override) -')
+        if prod.get(sid) == h:
+            print(f'{st}-{sid} refused-production-already-has-this-version(no copy in the bucket; no override, CA_0753) -')
             continue
         if done >= budget:
             print(f'{st}-{sid} deferred(run/day download cap reached) -')
             continue
         if done:
             time.sleep(GAP_S)
-        zip_bytes = base64.b64decode(api(key, op='getDataset', id=sid, access_key=d['access_key'])['dataset']['zip'])
+        zip_bytes = download(key, st, d)
+        if zip_bytes is None:
+            continue
         save(path, st, d, zip_bytes, 'legiscan-api')
         # Keep a copy in the bucket, so this version is never downloaded again by anyone (rule 8).
         print(f'{st}-{sid} bucket-copy:{to_production_archive(st, sid, h, zip_bytes)}', file=sys.stderr)

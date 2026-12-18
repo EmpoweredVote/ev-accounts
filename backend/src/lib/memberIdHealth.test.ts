@@ -24,7 +24,7 @@ function fakePool(answer: (sql: string) => { rows: unknown[] } | Error = () => (
   return { pool, inserts };
 }
 
-const syncResult = (over = {}) => ({ fresh: [{}, {}], confirmed: 1, conflicts: ['x'], blind: [], written: true, ...over });
+const syncResult = (over = {}) => ({ fresh: [{}, {}], confirmed: 1, conflicts: ['x'], blind: [], written: true, rosters: new Map(), ...over });
 
 describe('runMemberIdsJob', () => {
   beforeEach(() => {
@@ -43,7 +43,19 @@ describe('runMemberIdsJob', () => {
     expect(inserts[0].metrics).toMatchObject({ new_rows: 2, confirmed: 1, conflicts: 1, blind: [], health_error: null });
     expect((inserts[0].metrics.health as { counts: Record<string, number> }).counts).toEqual({
       ids_on_two_people: 0, people_two_ids_one_type: 0, state_legislators_no_openstates: 0, congress_no_bioguide: 0,
+      state_legislators_openstates_unlinked: 0, state_legislators_waiting_on_openstates: 0,
       'name_rows:legiscan': 247, skipped_votes_not_loaded: 0,
+    });
+  });
+
+  it("splits the Open States gap with the files the sync read", async () => {
+    sync.mockResolvedValue(syncResult({ rosters: new Map([['me', [{ ocdId: 'ocd-person/1', chamber: 'lower', district: '86', name: 'Old Predecessor', links: '' }]]]) }));
+    const { pool, inserts } = fakePool((sql) => (sql.includes("m.id_type = 'openstates' AND m.match_method IN")
+      ? { rows: [{ label: 'Abigail Geer (ME HD 86)', state: 'me', full_name: 'Abigail Geer' }] } : { rows: [] }));
+    await runMemberIdsJob(pool as never);
+    const h = inserts[0].metrics.health as { counts: Record<string, number> };
+    expect(h.counts).toMatchObject({
+      state_legislators_no_openstates: 1, state_legislators_waiting_on_openstates: 1, state_legislators_openstates_unlinked: 0,
     });
   });
 
@@ -106,6 +118,58 @@ describe('measureMemberIdHealth', () => {
     expect(h.counts.ids_on_two_people).toBe(12);
     expect(h.examples.ids_on_two_people).toHaveLength(10);
     expect(formatMemberIdHealth(h).find((l) => l.startsWith('ids_on_two_people'))).toMatch(/= 12: p0; .*p9; …$/);
+  });
+
+  // The gap split (job-health 2026-12-16: 259 → 286 after the November re-seating, all of it Open States not yet
+  // publishing the winners). A gap whose family name is in the state's Open States file is ours to fix; one whose
+  // name is not there waits on Open States; a state whose file was not read cannot be told apart, so it is ours.
+  describe('the Open States gap split', () => {
+    const gapRows = [
+      { label: 'Abigail Geer (ME HD 86)', state: 'me', full_name: 'Abigail Geer' },
+      { label: 'Jane Linked-Not (ME HD 12)', state: 'me', full_name: 'Jane Q. Smith' },
+      { label: 'Sam Unread (PR District 3)', state: 'pr', full_name: 'Sam Rivera' },
+    ];
+    const pool = () => fakePool((sql) => (sql.includes("m.id_type = 'openstates' AND m.match_method IN") ? { rows: gapRows } : { rows: [] })).pool;
+    const me = [
+      { ocdId: 'ocd-person/1', chamber: 'lower' as const, district: '86', name: 'Old Predecessor', links: '' },
+      { ocdId: 'ocd-person/2', chamber: 'lower' as const, district: '12', name: 'Jane Smith', links: '' },
+    ];
+
+    it('splits the gap: listed by Open States (alerting) vs not listed yet (waiting)', async () => {
+      const h = await measureMemberIdHealth(pool() as never, {}, new Map([['me', me]]));
+      expect(h.counts.state_legislators_no_openstates).toBe(3);
+      expect(h.examples.state_legislators_openstates_unlinked).toEqual(['Jane Linked-Not (ME HD 12)', 'Sam Unread (PR District 3)']);
+      expect(h.counts.state_legislators_openstates_unlinked).toBe(2);
+      expect(h.examples.state_legislators_waiting_on_openstates).toEqual(['Abigail Geer (ME HD 86)']);
+      expect(h.counts.state_legislators_waiting_on_openstates).toBe(1);
+    });
+
+    // Found 2026-12-16 by searching every waiting surname in the raw files: our Caroline Fairly (TX HD 87) is Open
+    // States' "Caroline Dunmoyer", email caroline.fairly@house.texas.gov. A surname change must not read as waiting.
+    it('a member Open States lists under another surname, with ours in the email, is ours to fix', async () => {
+      const tx = [{ ocdId: 'ocd-person/3', chamber: 'lower' as const, district: '87', name: 'Caroline Dunmoyer', links: '', email: 'caroline.fairly@house.texas.gov' }];
+      const rows = [{ label: 'Caroline Fairly (TX HD 87)', state: 'tx', full_name: 'Caroline Fairly' }];
+      const { pool: p } = fakePool((sql) => (sql.includes("m.id_type = 'openstates' AND m.match_method IN") ? { rows } : { rows: [] }));
+      const h = await measureMemberIdHealth(p as never, {}, new Map([['tx', tx]]));
+      expect(h.counts).toMatchObject({ state_legislators_openstates_unlinked: 1, state_legislators_waiting_on_openstates: 0 });
+      // ...and a predecessor's email does not make the new member look listed.
+      const old = [{ ...tx[0], name: 'Old Predecessor', email: 'old.predecessor@house.texas.gov' }];
+      const h2 = await measureMemberIdHealth(p as never, {}, new Map([['tx', old]]));
+      expect(h2.counts).toMatchObject({ state_legislators_openstates_unlinked: 0, state_legislators_waiting_on_openstates: 1 });
+    });
+
+    it('an empty file for a state is not a verdict: its gaps count as ours to fix', async () => {
+      const h = await measureMemberIdHealth(pool() as never, {}, new Map([['me', []]]));
+      expect(h.counts.state_legislators_openstates_unlinked).toBe(3);
+      expect(h.counts.state_legislators_waiting_on_openstates).toBe(0);
+    });
+
+    it('without the Open States files there is no split, only the total', async () => {
+      const h = await measureMemberIdHealth(pool() as never);
+      expect(h.counts.state_legislators_no_openstates).toBe(3);
+      expect(h.counts).not.toHaveProperty('state_legislators_openstates_unlinked');
+      expect(h.counts).not.toHaveProperty('state_legislators_waiting_on_openstates');
+    });
   });
 
   it('exempts exactly the states that reissue member ids', () => {

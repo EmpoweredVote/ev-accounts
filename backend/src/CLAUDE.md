@@ -33,9 +33,29 @@ Moved here from the root `CLAUDE.md` (2026-11-12). The officeholder occupancy ru
   - 🔴🔴 **STORAGE ANSWERS ON TWO HOSTNAMES** — `<ref>.storage.supabase.co` *and* `<ref>.supabase.co`.
     **Match on the PATH `%supabase.co/storage/v1/object/public/%`, never on the host:** a host-based
     `LIKE` once classified **1,279 of our own mirrored headshots as "hotlinked"**.
+- 🔴🔴 **POSTGIS LIVES IN `extensions`, NOT `public`** (Supabase moved it in place 2026-12-16;
+  `btree_gist` too) — **AND THE DATA API CANNOT RESOLVE IT.** `authenticator` carries an *explicit*
+  `pgrst.db_extra_search_path=public,connect,empower,inform,validation_quests,treasury` (83 chars,
+  re-measured 2026-12-16 after the move). An explicit value **REPLACES** Supabase's default, and
+  the default is the only thing that would have carried `extensions`. 🔴 **So a function in an
+  exposed schema that calls PostGIS by an UNQUALIFIED name fails over the Data API with `42883
+  function st_… does not exist`, while the identical call succeeds from `ev_api`** — whose role
+  `search_path` does carry `extensions` (CC_0618/CC_0619). The same code works in one lane and not
+  the other, which reads like a data problem and is not.
+  - ▶ **Pin `SET search_path` with `extensions` on ANY PostGIS-calling function.** All 8 of ours do
+    (CC_0618), using **bare** PostGIS names — never `extensions.ST_*`, so the body stays correct if
+    the extension is ever moved again.
+  - ⚠ **`db_extra_search_path` IS NOT THE EXPOSED-SCHEMA LIST** (`pgrst.db_schemas`). One resolves
+    names; the other decides what the API serves. ⛔ **`extensions` must stay OUT of the exposed
+    list** — Supabase's own guidance, because `anon` still holds INSERT/UPDATE/DELETE on
+    `extensions.spatial_ref_sys` (the grants travelled with the table; ev-cto decision 0006).
+    Widening the wrong one of these two settings is a security change wearing a convenience hat.
 - 🔴🔴 **PROD AUTHENTICATES AS `ev_api`, AND A SUPABASE PASSWORD RESET ROTATES `postgres` ONLY.** So
   the break you will see is a **mismatched username**, not an expired secret. **Test a credential
   against a DATA endpoint** — `/api/health` touches no data and passes with a dead database.
+  - 🔴 **A `postgres` reset also breaks every COPY of `backend/.env`.** The weekly record-topics run on the Mac
+    reads its own, `~/ev-record-topics/checkout/backend/.env`: copy the new file in and run its queue count
+    (`backend/scripts/record-topics/weekly-mac/README.md`). Missed on 2026-12-13; found 9 days later.
 - 🔴 **`districts.geo_id` IS A LOOKUP KEY, SO AN EMPTY ONE IS A KEY NOTHING CAN EVER MATCH.** A
   district with `geo_id = ''` is invisible to every `geo_id`-keyed read — today that is the
   `government_bodies` join in `DISTRICT_SELECT_FIELDS`, which simply never fires for it. The seats

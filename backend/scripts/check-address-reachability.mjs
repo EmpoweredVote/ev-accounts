@@ -244,8 +244,8 @@ const CLASSIFY = `
            bool_or(${GUARD}) AS reachable_spatially,
            bool_or(${GUARD}) OR bool_or(${STATEWIDE_RESOLVED}) AS reachable,
            bool_or(gp.geometry IS NOT NULL
-                   AND public.ST_IsValid(gp.geometry)
-                   AND NOT public.ST_IsEmpty(gp.geometry)) AS good_geom
+                   AND ST_IsValid(gp.geometry)
+                   AND NOT ST_IsEmpty(gp.geometry)) AS good_geom
       FROM essentials.districts d
       LEFT JOIN essentials.geofence_boundaries gp ON gp.geo_id = d.geo_id
      WHERE d.district_type = ANY($1::text[])
@@ -313,7 +313,7 @@ async function roundTrip() {
   const { rows } = await pool.query(
     `WITH sample AS (
        SELECT d.id AS did, lower(d.state) AS st, d.district_type AS dt, d.label,
-              public.ST_PointOnSurface(gp.geometry) AS pt
+              ST_PointOnSurface(gp.geometry) AS pt
          FROM essentials.districts d
          JOIN essentials.geofence_boundaries gp ON gp.geo_id = d.geo_id
         WHERE d.district_type = ANY($1::text[])
@@ -324,8 +324,8 @@ async function roundTrip() {
           -- dedicated check rather than a predicate in the expensive query.
           AND ${GUARD}
           AND gp.geometry IS NOT NULL
-          AND public.ST_IsValid(gp.geometry)
-          AND NOT public.ST_IsEmpty(gp.geometry)
+          AND ST_IsValid(gp.geometry)
+          AND NOT ST_IsEmpty(gp.geometry)
           AND EXISTS (SELECT 1 FROM essentials.offices o
                         JOIN essentials.office_current_holder och ON och.office_id = o.id
                         JOIN essentials.politicians p ON p.id = och.politician_id AND p.is_active
@@ -345,7 +345,7 @@ async function roundTrip() {
          WHERE d.id = s.did
            AND (p.is_active = true OR o.is_vacant = true)
            AND coalesce(o.title, '') NOT ILIKE 'Candidate for%'
-           AND public.ST_Covers(gp.geometry, s.pt)
+           AND ST_Covers(gp.geometry, s.pt)
       )
       ORDER BY s.st, s.dt, s.label`,
     [ADDRESSABLE, SAMPLE],
