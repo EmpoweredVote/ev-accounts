@@ -1,0 +1,44 @@
+# Written defects for marks_reach.py (W1 C1, 2026-12-18): bills whose whole-bill text shows no change marks, or loses a kind
+# the saved copies hold, with the reason. Columns: bill, verdict (none | loss-add | loss-strike), reason. A defect that no longer
+# occurs is printed as STALE: delete its line. Prior law for these is chunk C3 (cited_law.py needs / locate / prove).
+bill	verdict	reason
+CA-AB-1769-2022	none	the introduced CA copy adds a whole new section (27575.1) and prints no marks; no other saved version on disk
+ME-LD-598-2017	none	the bill only repeals two sections ("is repealed"): Maine prints no struck text for a repeal; prior law shows what goes
+SC-H-3596-2025	none	the saved SC "previous version" page prints no marks (new Article 6 added whole); no marked version on disk; check by hand
+US-HJRES-44-2023	none	a joint resolution of disapproval (Congressional Review Act): it amends no law text, so no marks exist
+TN-HB-1018-2022	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-1158-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-1392-2025	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-1575-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-1735-2022	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-2103-2019	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-2221-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-2329-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-2368-2019	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-237-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-2648-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-2680-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-2724-2021	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-2825-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-40-2017	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-508-2017	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-HB-814-2025	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-1498-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-1568-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-1722-2019	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-1812-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-1830-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-1989-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-2199-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-2206-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-2280-2019	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-2289-2019	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-2290-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-2335-2021	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-2475-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-43-2025	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-445-2017	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-7009-2023	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-890-2021	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SB-907-2019	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change
+TN-SJR-28-2026	none	Tennessee prints no change marks: it amends by "deleting ... and substituting"; prior law is the only way to see the change

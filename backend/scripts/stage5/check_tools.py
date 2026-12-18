@@ -3474,6 +3474,130 @@ def bill_readers_prompts_show_a_pdfs_drawn_change_marks(t):
     assert 'or other place of worship' not in z and 'No whole-bill copy: the saved PDF could not be read' in z, z[-900:]
 
 
+def marks_fixture(t, files, saved):
+    """readers_fixture with the given copies written under <t>/copies and each flagged bill's saved_copy pointed at
+    saved[bill]; returns (P, S, T). `files` maps a file name to str or bytes."""
+    fl = tuple(saved)
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    os.makedirs(f'{t}/copies')
+    for name, body in files.items():
+        open(f'{t}/copies/{name}', 'wb' if isinstance(body, bytes) else 'w').write(body)
+    for b, name in saved.items():
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': f'copies/{name}'}}; json.dump(d, open(f, 'w'))
+    return P, S, T
+
+
+def whole_bill(D, b):
+    return open(f'{D}/{b}/reader-1.md').read().split('### The whole bill', 1)[1].split('### The law this bill', 1)[0]
+
+
+MARKS_CA = ('<div id="bill_all"><span>Amended IN Senate August 26, 2021</span><p>SEC. 1. The sheriff <font color="RED"><strike>may</strike></font>'
+            '<font color="blue" class="blue_text"><i>shall</i></font> issue a permit.</p></div>')
+MARKS_MD = ('HOUSE BILL 9\nSECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND,\nThat the Laws of Maryland read as follows:\n'
+            'Article – Public Safety\n5–303.\n(a) A person [may] SHALL NOT CARRY A HANDGUN IN A CHURCH.\n'
+            'EXPLANATION: CAPITALS INDICATE MATTER ADDED TO EXISTING LAW.\n[Brackets] indicate matter deleted from existing law.\n'
+            'SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect October 1, 2020.\n')
+MARKS_MS = '# XX-HB-3-2025 | Introduced | official copy\nA license is valid for [-five (5)-] [+ten (10)+] years.\n'
+
+
+@check
+def bill_readers_prompts_mark_every_source_with_one_legend(t):
+    """W1 C1 (2026-12-18): one legend, [-struck-] and {+added+}, from every kind of saved copy. California prints added
+    words as blue italics (<font class="blue_text"><i>), which were dropped: 0 adds shown on 21 CA answer-key bills;
+    Maryland prints added words in CAPITALS and deleted ones in [brackets], said in its own legend, and the note said
+    "NOT marked"; Mississippi's text copies print [+added+]; a PDF's drawn lines come from its sidecar. Each fixture has
+    one tamper (the markup or the legend taken out; the sidecar made stale) under which the marks must be gone."""
+    import hashlib
+    pdf = b'%PDF-1.4 fake bytes of XX-HB-4-2025'
+    side = lambda sha: json.dumps({'tool': 'pdf-change-marks/1', 'pdf_sha256': sha, 'struck': 1, 'added': 1, 'uncertain': 0, 'pages': 1,
+                                   'text': 'a church {+or other place of worship+} and a [-public-] building'})
+    good = {'XX-HB-1-2025.amended.html': MARKS_CA, 'XX-HB-2-2025.first_reader.txt': MARKS_MD, 'XX-HB-3-2025.introduced.txt': MARKS_MS,
+            'XX-HB-4-2025.enrolled.pdf': pdf, 'XX-HB-4-2025.enrolled.pdf.marks.json': side(hashlib.sha256(pdf).hexdigest())}
+    tampered = {'XX-HB-1-2025.amended.html': MARKS_CA.replace(' class="blue_text"', ''),
+                'XX-HB-2-2025.first_reader.txt': '\n'.join(l for l in MARKS_MD.split('\n') if not l.startswith(('EXPLANATION', '[Brackets]'))),
+                'XX-HB-3-2025.introduced.txt': MARKS_MS.replace('[+', '').replace('+]', ''),
+                'XX-HB-4-2025.enrolled.pdf': pdf, 'XX-HB-4-2025.enrolled.pdf.marks.json': side('0' * 64)}
+    for k in good: assert k.endswith('.pdf') or good[k] != tampered[k], ('the tamper did not apply', k)
+    assert 'blue_text' not in tampered['XX-HB-1-2025.amended.html'] and 'CAPITALS INDICATE' not in tampered['XX-HB-2-2025.first_reader.txt'] \
+        and '[+' not in tampered['XX-HB-3-2025.introduced.txt'], 'the tamper did not apply'
+    saved = {'XX-HB-1-2025': 'XX-HB-1-2025.amended.html', 'XX-HB-2-2025': 'XX-HB-2-2025.first_reader.txt',
+             'XX-HB-3-2025': 'XX-HB-3-2025.introduced.txt', 'XX-HB-4-2025': 'XX-HB-4-2025.enrolled.pdf'}
+    want = {'XX-HB-1-2025': ['[-may-]{+shall+}', 'its marks compare it with the version before it'],
+            'XX-HB-2-2025': ['[-may-] {+SHALL NOT CARRY A HANDGUN IN A CHURCH.+}', "As the document's own legend says, its CAPITALS"],
+            'XX-HB-3-2025': ['[-five (5)-] {+ten (10)+}', 'plain text with the change marks kept'],
+            'XX-HB-4-2025': ['a church {+or other place of worship+} and a [-public-] building', 'The lines drawn through']}
+    gone = {'XX-HB-1-2025': '{+shall+}', 'XX-HB-2-2025': '{+SHALL', 'XX-HB-3-2025': '{+ten', 'XX-HB-4-2025': 'or other place of worship'}
+    for tag, files in (('good', good), ('tampered', tampered)):
+        P, S, T = marks_fixture(f'{t}/{tag}', files, saved)
+        D = f'{t}/{tag}/readers'
+        run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/{tag}')
+        for b in saved:
+            w = whole_bill(D, b)
+            if tag == 'good':
+                for x in want[b]: assert x in w, (b, x, w[:900])
+                assert 'NOT marked' not in w and 'shows no change marks' not in w, (b, w[:600])
+            else:
+                assert gone[b] not in w, ('a tampered copy still shows the mark', b, w[:900])
+    g = whole_bill(f'{t}/good/readers', 'XX-HB-2-2025')
+    assert '{+SECTION' not in g and '{+EXPLANATION' not in g and '{+HOUSE BILL' not in g and '[-Brackets-]' not in g, ('boilerplate is not a mark', g)
+    w = whole_bill(f'{t}/tampered/readers', 'XX-HB-2-2025')
+    assert '[may] SHALL NOT' in w and 'shows no change marks' in w, ('no legend: nothing converted, and the note says so', w[:900])
+    w = whole_bill(f'{t}/tampered/readers', 'XX-HB-3-2025')
+    assert '[-five (5)-] ten (10) years' in w, ('without [+ +] the words are shown unmarked', w[:600])
+
+
+@check
+def bill_readers_prompts_take_a_marked_saved_version_and_keep_marks_through_the_cut(t):
+    """W1 C1 (2026-12-18): (1) a copy with no marks gives way to a saved copy of the same bill that has them, and the
+    note names both (KS-SB-137-2025, ME-LD-1049-2025: the marks were only in the .txt beside the PDF); tamper: the
+    marked copy removed, no marks. (2) A copy over FULL_MAX keeps its marked lines when the plain cut would drop them,
+    and says what it left out (CA-AB-2629-2024, CA-SB-1002-2024); tamper: the mark taken out, a plain cut. (3) A repeated
+    section that holds a mark the earlier one does not is never collapsed to its differences."""
+    plain = '<p>SEC. 1. The sheriff shall issue a permit.</p>'
+    side = '# XX-HB-1-2025 | Enrolled | official copy\nSEC. 1. The sheriff [-may-] {+shall+} issue a permit.\n'
+    filler = '\n'.join(f'<p>({i}) The department shall keep record number {i} on file for {i % 9 + 2} years.</p>' for i in range(1400))
+    big = f'<html><body>{filler}<p>SEC. 9. The fee is <s>ten</s> <u>twenty</u> dollars.</p></body></html>'
+    assert len(big) > 1.5 * 60_000, len(big)
+    files = {'XX-HB-1-2025.enrolled.htm': plain, 'XX-HB-1-2025.enrolled.txt': side, 'XX-HB-2-2025.enrolled.htm': big}
+    saved = {'XX-HB-1-2025': 'XX-HB-1-2025.enrolled.htm', 'XX-HB-2-2025': 'XX-HB-2-2025.enrolled.htm'}
+    P, S, T = marks_fixture(f'{t}/good', files, saved); D = f'{t}/good/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/good')
+    w = whole_bill(D, 'XX-HB-1-2025')
+    assert 'The sheriff [-may-] {+shall+} issue' in w and 'The copy on file (XX-HB-1-2025.enrolled.htm) shows no change marks' in w \
+        and '(XX-HB-1-2025.enrolled.txt), the same version' in w, w[:900]
+    w = whole_bill(D, 'XX-HB-2-2025')
+    assert 'The fee is [-ten-] {+twenty+} dollars.' in w and 'with no change marks left out' in w and 'stretch(es) with no change marks' in w, w[-900:]
+    assert '(0) The department shall keep' in w, 'the start of the copy is kept'
+    nomark = dict(files); del nomark['XX-HB-1-2025.enrolled.txt']; nomark['XX-HB-2-2025.enrolled.htm'] = big.replace('<s>ten</s> <u>twenty</u>', 'twenty')
+    assert 'XX-HB-1-2025.enrolled.txt' not in nomark and '<s>ten' not in nomark['XX-HB-2-2025.enrolled.htm'], 'the tamper did not apply'
+    P, S, T = marks_fixture(f'{t}/tampered', nomark, saved); D = f'{t}/tampered/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/tampered')
+    w = whole_bill(D, 'XX-HB-1-2025'); assert '{+shall+}' not in w and 'shows no change marks' in w, w[:600]
+    w = whole_bill(D, 'XX-HB-2-2025'); assert 'It is cut at 60,000 characters.' in w and 'The fee is twenty' not in w, w[-600:]
+    sys.path.insert(0, TOOLS); import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    body = ' '.join(f'({i}) The court shall notify the department of order {i}.' for i in range(300))
+    text = f'SECTION 1. {body} Under Section 1370.\n\nSEC. 2. {body} Under Section 1370{{+, 1370.02,+}}.\n'
+    assert br.collapse_repeats(text)[1] == 0 and '{+, 1370.02,+}' in br.collapse_repeats(text)[0], 'a section with a mark of its own is kept whole'
+    assert br.collapse_repeats(text.replace('{+, 1370.02,+}', ', 1370.02,'))[1] == 1, 'tamper: without the mark it is collapsed'
+
+
+@check
+def bill_readers_ms_sb_2105_pocket_control(t):
+    """Regression control (W1a, 2026-12-18, control_ms_sb_2105.py): MS-SB-2105-2019 adds "pocket," by underlining it;
+    the reader prompt must hold {+pocket,+}, and with the <u> stripped it must not. The excerpt is the saved page's own
+    paragraph (24), in its MsoNormal markup."""
+    page = ("<html><head><style>p.MsoNormal{margin:0in}</style></head><body><p class=MsoNormal style='line-height:24.0pt'>"
+            "(24) A license under this\nsection is not required for a loaded or unloaded pistol or revolver to be\ncarried upon the "
+            "person in a <u>pocket,</u> sheath, belt holster or shoulder\nholster or in a purse.</p></body></html>")
+    tam = re.sub(r'(?i)</?u\b[^>]*>', '', page); assert tam != page and '<u>' not in tam, 'the tamper did not apply'
+    for tag, body in (('good', page), ('tampered', tam)):
+        P, S, T = marks_fixture(f'{t}/{tag}', {'XX-HB-1-2025.introduced.htm': body}, {'XX-HB-1-2025': 'XX-HB-1-2025.introduced.htm'})
+        D = f'{t}/{tag}/readers'
+        run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/{tag}')
+        w = whole_bill(D, 'XX-HB-1-2025')
+        assert ('{+pocket,+}' in w) == (tag == 'good'), (tag, w[:700])
+
+
 @check
 def shadow_reading_seals_before_chris_and_scores_only_later_answers(t):
     """Shadow reading (2026-12-16): the readers answer a fresh stop-1 bill first; their files are sealed in a chained
