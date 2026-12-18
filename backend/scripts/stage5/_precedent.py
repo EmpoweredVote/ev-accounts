@@ -30,10 +30,20 @@ def instance_text(path):
     cost, the search notes or the body, which can name counter-examples."""
     lines = open(path, encoding='utf-8').read().split('\n')
     end = next((i for i in range(1, len(lines)) if lines[i].strip() == '---'), len(lines))
-    out, mode = [], None
-    for ln in lines[1:end]:
+    head = lines[1:end]
+    # only the reading chosen names examples (m11, fixed 2026-12-18): an accepted answer takes the recommendation's
+    # letter; with no letter on file every reading counts, as before
+    rec = next((re.match(r"\s*recommend:\s*['\"]?([A-Z])\b", ln) for ln in head if re.match(r'\s*recommend:', ln)), None)
+    accepted = any(re.match(r'\s*decision:\s*accept\b', ln) for ln in head)
+    chosen = rec.group(1) if rec and accepted else None
+    out, mode, keep = [], None, True
+    for ln in head:
         if re.match(r'\S', ln): mode = 'line' if ln.startswith('coder_line:') else None
         elif re.match(r'  \S', ln): mode = 'readings' if ln.strip().startswith('readings:') else (None if mode != 'line' else mode)
+        if mode == 'readings':
+            m = re.match(r"    - ['\"]?([A-Z]):", ln)
+            if m: keep = chosen is None or m.group(1) == chosen
+            if not keep: continue
         if mode: out.append(ln)
     return '\n'.join(out)
 

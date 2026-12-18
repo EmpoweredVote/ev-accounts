@@ -1590,6 +1590,20 @@ def precedent_fixture(t, rows, rulings):
 
 
 @check
+def precedent_skips_the_reading_not_chosen(t):
+    """Deferred minor m11 (2026-12-16), fixed 2026-12-18: a ruling's proposal can offer readings A and B; only the reading
+    chosen (the recommendation, when the answer accepts it) names its examples. A bill named only in reading B was a
+    precedent instance, so a ruling looked as if it covered both answers."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (None, None)}, {})
+    open(f'{RD}/tp.two.md', 'w').write("---\nid: tp.two\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 3.'\nstatus: active\n"
+        "proposal:\n  readings:\n    - 'A: a wait is rung 3 (XX-HB-1-2025).'\n    - 'B: a wait is direction only (XX-HB-2-2025).'\n  recommend: A\n"
+        "answer:\n  decision: accept\n---\n- body\n")
+    ix = pr.Index(RD, S5, 'tp')
+    assert ix.instances('tp.two') == {'XX-HB-1-2025': 'rung 3'}, ix.instances('tp.two')
+    assert ix.g1('no-rung', [['tp.two'], ['tp.two']], 'XX-HB-9-2025')['result'] == 'conflict', 'reading B no longer backs no-rung'
+
+
+@check
 def precedent_conflict_fires(t):
     """Positive control (decision checker spec 4.2): a ruling names XX-HB-1-2025 (rung 3); a decision citing it at rung 4
     is a conflict; at rung 3 it passes. The count consulted is printed so a blind index cannot pass."""
