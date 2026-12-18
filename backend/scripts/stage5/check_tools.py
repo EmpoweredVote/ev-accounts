@@ -3602,6 +3602,108 @@ def bill_readers_ms_sb_2105_pocket_control(t):
         assert ('{+pocket,+}' in w) == (tag == 'good'), (tag, w[:700])
 
 
+def table_input_fixture(t, page, op):
+    """A bill-table run (stage5_prompts.py bill-table) over one state-xx bill whose saved copy is `page`: (part0.md,
+    {path: text} of every file the prompt names under its wave folder)."""
+    S, prof = stage5_dir(t, [], record_script=False)
+    json.dump({'topic_key': 'tp', 'codebook': 'v1', 'ladder_text': 'Question: "Q?"\n1. a\n2. b\n'}, open(f'{S}/coder-config.json', 'w'))
+    open(f'{S}/coder-rulings.md', 'w').write('## Every unit {all}\n- all rule\n')
+    wt = f'{t}/wt'; st = f'{wt}/backend/data/source-store/instruments/state-xx'; os.makedirs(st); tpl = f'{wt}/.claude/skills/season-topic-prep/templates'; os.makedirs(tpl)
+    shutil.copy(os.path.join(TOOLS, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates', 'stage5-bill-table-prompt.md'), tpl)
+    os.makedirs(f'{t}/copies'); open(f'{t}/copies/XX-HB-1-2025.introduced.htm', 'w').write(page)
+    json.dump({'id': 'XX-HB-1-2025', 'title': 'A bill', 'operative_text': op, 'provenance': {'saved_copy': {'path': 'copies/XX-HB-1-2025.introduced.htm'}}},
+              open(f'{st}/XX-HB-1-2025.json', 'w'))
+    json.dump(['XX-HB-1-2025'], open(f'{t}/bills.json', 'w'))
+    run('stage5_prompts.py', 'bill-table', '--profile', prof, '--state', 'xx', '--state-name', 'Xland', '--bills', f'{t}/bills.json', '--parts', '1',
+        '--worktree', wt, '--saved-root', t)
+    W = f'{S}/waves/xx-billtable'; part = open(f'{W}/part0.md').read()
+    named = {f: open(f).read() for f in re.findall(r'`([^`]+\.txt)`', part) if f.startswith(W) and os.path.exists(f)}
+    return part, named
+
+
+@check
+def bill_table_input_shows_the_change_marks_ms_sb_2105_pocket(t):
+    """W1 C2 (2026-12-18): the bill-table author read only title + operative_text, and the fill dropped the marks there,
+    so MS-SB-2105-2019's added "pocket," never reached the table (DESIGN.md control). The table prompt now names a
+    marked excerpt of the saved copy (stage5_prompts.marked_files: the marked paragraphs, one either side, with the
+    legend), and the excerpt holds {+pocket,+}. Tamper: the <u> stripped from the saved page: no {+pocket,+}, no file
+    named. A deciding word copied as passed from an operative text that kept the marks is found (bill_table check)."""
+    pre = '<p>(23) Nothing in this section shall be construed to apply to an officer.</p>\n'
+    para = ("<p>(24) A license under this section is not required for a loaded or unloaded pistol or revolver to be carried upon the "
+            "person in a <u>pocket,</u> sheath, belt holster or shoulder holster or in a purse.</p>\n")
+    far = ''.join(f'<p>({i}) The department shall keep record number {i} on file.</p>\n' for i in range(25, 40))
+    page = f'<html><body>{pre}{para}{far}</body></html>'
+    tam = re.sub(r'(?i)</?u\b[^>]*>', '', page); assert tam != page and '<u>' not in tam, 'the tamper did not apply'
+    op = 'Section 1: A license is not required for a pistol carried upon the person in a pocket, sheath, belt holster or shoulder holster.'
+    part, named = table_input_fixture(f'{t}/good', page, op)
+    text = part + ''.join(named.values())
+    assert '{+pocket,+}' in text, ('the table input lacks the added word', part[-600:], named)
+    ex = ''.join(named.values())
+    assert 'Struck words show as [-like this-] and added words as {+like this+}.' in ex, ('the legend line', ex[:400])
+    assert '(23) Nothing in this section' in ex and '(25) The department' in ex, ('one paragraph either side', ex)
+    assert '(30) The department' not in ex and 'with no change marks left out' in ex, ('far paragraphs are left out', ex)
+    assert 'XX-HB-1-2025' in part and 'also read' in part, part[-400:]
+    part, named = table_input_fixture(f'{t}/tampered', tam, op)
+    assert '{+pocket,+}' not in part + ''.join(named.values()) and not named and 'also read' not in part, ('a tampered copy still marks', named)
+    os.makedirs(f'{t}/ws'); st = f'{t}/ws/instruments/state-xx'; os.makedirs(st)
+    json.dump({'id': 'XX-HB-2-2025', 'operative_text': 'Section 1: The sheriff [-may-] {+shall+} issue a permit.'}, open(f'{st}/XX-HB-2-2025.json', 'w'))
+    json.dump({'topic_key': 'tp', 'bills': {'XX-HB-2-2025': {'rung': 2, 'deciding_words': 'The sheriff shall issue a permit', 'why': 'w', 'flag': ''}}}, open(f'{t}/ws/table.json', 'w'))
+    run('bill_table.py', 'check', f'{t}/ws/table.json', '--store', f'{t}/ws', '--rungs', '2')
+    tab = json.load(open(f'{t}/ws/table.json')); tab['bills']['XX-HB-2-2025']['deciding_words'] = 'The sheriff may issue a permit'; json.dump(tab, open(f'{t}/ws/table.json', 'w'))
+    assert run('bill_table.py', 'check', f'{t}/ws/table.json', '--store', f'{t}/ws', '--rungs', '2', ok=False).returncode == 2, 'a struck word is never a deciding word'
+
+
+@check
+def checker_twins_need_the_same_change_marks(t):
+    """W1 C2 (2026-12-18): audit_twins / in_force_twins called two bills twins on identical operative_text, which the
+    fill had stripped of its marks: two bills with the same new wording that strike different words were twins. Now
+    two bills whose saved copies both show marks are twins only when the marks match (legend lines and spacing left
+    out); a bill with no marked copy stays a twin (it cannot be told apart). Tamper: the marks made the same: twins.
+    Measured on the replay's 281 bills: 43 pairs -> 40 (KY-HB-122/139, MS-HB-569/627, WA-HB-1178/1313)."""
+    op = 'Section 1: A person may carry a pistol in a pocket.'
+    legend = 'CODING: Words [-stricken-] are deletions; words {+underlined+} are additions.\n'
+    copies = {'XX-HB-1-2025': f'# XX-HB-1-2025 | Introduced | official copy\n{legend}A person may carry a pistol in a {{+pocket+}}.\n',
+              'XX-HB-2-2026': '# XX-HB-2-2026 | Introduced | official copy\nA person may carry a pistol in a {+pocket+}. The fee is [-ten-] dollars.\n',
+              'XX-HB-3-2027': f'# XX-HB-3-2027 | Introduced | official copy\nA person may carry a pistol in a {{+ pocket +}}.\n',
+              'XX-HB-4-2028': None}
+    def twins(cs, tag):
+        st = f'{t}/{tag}/instruments/state-xx'; os.makedirs(st); os.makedirs(f'{t}/{tag}/copies')
+        for b, c in cs.items():
+            inst = {'id': b, 'operative_text': op}
+            if c is not None:
+                f = f'{t}/{tag}/copies/{b}.introduced.txt'; open(f, 'w').write(c); inst['provenance'] = {'saved_copy': {'path': f}}
+            json.dump(inst, open(f'{st}/{b}.json', 'w'))
+        sys.path.insert(0, TOOLS); import importlib; ck = importlib.import_module('checker'); importlib.reload(ck); sys.path.remove(TOOLS)
+        return {b: sorted(o) for b, o in ck.audit_twins(sorted(cs), f'{t}/{tag}').items()}
+    got = twins(copies, 'good')
+    assert 'XX-HB-2-2026' not in got['XX-HB-1-2025'] and 'XX-HB-1-2025' not in got['XX-HB-2-2026'], ('different marks are twins', got)
+    assert 'XX-HB-3-2027' in got['XX-HB-1-2025'], ('a legend line or spacing split two twins', got)
+    assert got['XX-HB-4-2028'] == ['XX-HB-1-2025', 'XX-HB-2-2026', 'XX-HB-3-2027'], ('a bill with no copy stays a twin', got)
+    same = dict(copies); same['XX-HB-2-2026'] = same['XX-HB-2-2026'].replace(' The fee is [-ten-] dollars.', '')
+    assert '[-ten-]' not in same['XX-HB-2-2026'], 'the tamper did not apply'
+    got = twins(same, 'tampered')
+    assert 'XX-HB-2-2026' in got['XX-HB-1-2025'], ('the same marks are not twins', got)
+
+
+@check
+def cited_law_reads_a_struck_or_added_reference_in_the_marked_copy(t):
+    """W1 C2 (2026-12-18): find_needs read only operative_text, which the fill stripped of its marks, so a struck or
+    added cross-reference was never a need. With the bill's marked copy it is (struck-reference, added-reference); a
+    whole new section that cites law is not a reference change. Such a need is optional: the readers' prompt is never
+    held for it (cited_block). Tamper: the marks taken out: no reference need."""
+    sys.path.insert(0, TOOLS); import importlib; cl = importlib.import_module('cited_law'); importlib.reload(cl); sys.path.remove(TOOLS)
+    marked = ('A license is issued under [-s. 790.06, Florida Statutes-] {+s. 790.0655, Florida Statutes+}. {+' + 'The new program runs. ' * 12
+              + 'It applies to s. 790.01, Florida Statutes, as well.+}')
+    op = 'Section 1. Section 790.33, Florida Statutes, is repealed.'
+    needs, _ = cl.find_needs('FL-H-1-2024', op, 'fl', marked=marked)
+    kinds = {n['citation_key']: n['kind'] for n in needs}
+    assert kinds == {'fl:790.33': 'repeal', 'fl:790.06': 'struck-reference', 'fl:790.0655': 'added-reference'}, kinds
+    plain = re.sub(r'\[-|-\]|\{\+|\+\}', '', marked); assert '{+' not in plain and '[-' not in plain, 'the tamper did not apply'
+    needs, _ = cl.find_needs('FL-H-1-2024', op, 'fl', marked=plain)
+    assert {n['citation_key'] for n in needs} == {'fl:790.33'}, needs
+    assert set(cl.REFERENCE_KINDS) == {'struck-reference', 'added-reference'}
+
+
 @check
 def marks_legend_lines_are_not_change_marks(t):
     """W1 C1 follow-up (2026-12-18): South Carolina copies print a legend ("Indicates Matter Stricken" struck through,

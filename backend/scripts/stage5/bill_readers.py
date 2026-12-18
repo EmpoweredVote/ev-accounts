@@ -652,6 +652,62 @@ def full_copy(inst, bill, root=None):
     return text, label + note, label
 
 
+LEGEND_LINE = re.compile(r'(?i)\bCODING:|words (?:\W*\w+\W*){0,2}are (?:deletions|additions)|\bindicates? (?:new|deleted|matter)|\b(?:underscores|overstrikes)\W*\s+indicate')
+
+
+def change_runs(text):
+    """[(start, end)] of the mark runs that hold a letter or digit and do not sit on a legend line ("CODING: Words
+    [-stricken-] are deletions; words {+underlined+} are additions." in every Florida House copy; South Dakota's and
+    South Carolina's legends): the bill's own changes (W1 C2)."""
+    out = []
+    for m in MARK_RUN.finditer(text or ''):
+        if not re.search(r'[A-Za-z0-9]', m.group(0)): continue
+        a = text.rfind('\n', 0, m.start()) + 1; b = text.find('\n', m.end()); line = text[a:b if b >= 0 else len(text)]
+        if LEGEND_LINE.search(line): continue
+        out.append((m.start(), m.end()))
+    return out
+
+
+def change_marks(text):
+    """The bill's own change marks (change_runs) as a sorted tuple of runs, each with its whitespace folded and trimmed
+    inside the marks ("[- prison or jail. -]" == "[-prison or jail.-]"), for comparing two bills."""
+    return tuple(sorted({text[a:a + 2] + re.sub(r'\s+', ' ', text[a + 2:b - 2]).strip() + text[b - 2:b] for a, b in change_runs(text)}))
+
+
+EXCERPT_CONTEXT = 1   # unchanged paragraphs kept either side of a marked one in marked_excerpt (W1 C2, DESIGN.md: ±1)
+
+
+def marked_excerpt(inst, bill, root=None):
+    """(text, note) for the bill-table author (W1 C2, 2026-12-18): the paragraphs of full_copy() that hold a change mark,
+    with EXCERPT_CONTEXT paragraph(s) either side, each stretch left out shown as one "[... N characters with no change
+    marks left out ...]" line. A paragraph is a block between blank lines (a copy with fewer than three: its lines);
+    a mark that runs across paragraphs keeps every paragraph it touches. (None, why) when there is no copy, the copy is
+    filed under another bill (it is not this bill's text: bill_table.words_source refuses it too), or it has no marks
+    but a legend's (change_runs).
+    The fill wave dropped the marks from operative_text on 12 states' briefs, so the table author never saw them
+    (MS-SB-2105-2019 adds "pocket,"; DESIGN.md 2026-12-18)."""
+    whole, note, label = full_copy(inst, bill, root)
+    if whole is None: return None, note
+    if label: return None, 'the saved copy is filed under another bill'
+    runs = change_runs(whole)
+    if not runs: return None, 'the saved copy shows no change marks'
+    sep = r'\n[ \t]*\n' if len(re.findall(r'\n[ \t]*\n', whole)) >= 2 else r'\n'
+    cuts = [(m.start(), m.end()) for m in re.finditer(sep, whole)]
+    spans, at = [], 0
+    for a, b in cuts: spans.append((at, a)); at = b
+    spans.append((at, len(whole)))
+    hit = [i for i, (a, b) in enumerate(spans) if any(s < b and e > a for s, e in runs)]
+    keep = {j for i in hit for j in range(i - EXCERPT_CONTEXT, i + EXCERPT_CONTEXT + 1) if 0 <= j < len(spans)}
+    out, gap, joiner = [], 0, '\n\n' if sep != r'\n' else '\n'
+    for i, (a, b) in enumerate(spans):
+        if i in keep:
+            if gap: out.append(f'[... {gap:,} characters with no change marks left out ...]'); gap = 0
+            out.append(whole[a:b])
+        else: gap += b - a + len(joiner)
+    if gap: out.append(f'[... {gap:,} characters with no change marks left out ...]')
+    return joiner.join(out), note
+
+
 SECTION_HEAD = re.compile(r'(?m)^(?:SECTION|SEC\.|Section|Sec\.)\s+\d+(?:\.\d+)*\.')
 REPEAT_MIN = 0.8      # a section this alike (difflib ratio, words as passed) to an earlier one is shown as its differences
 REPEAT_CONTEXT = 8    # words of unchanged text shown either side of each difference
@@ -777,14 +833,14 @@ CITED_NOT_FOUND = ('- {label} — not found: no wording proven to be from before
                    'without it, answer cannot-read.')
 
 
-def cited_block(bill, inst, store, ds, dates, state=None):
+def cited_block(bill, inst, store, ds, dates, state=None, saved_root=None):
     """(block text or "(none)", unresolved citation keys) for one bill. Each need of cited_law.find_needs is shown with a
     stored version that _cited_proof.covers() the bill's date (its proof detail, source URL and whole wording: for a
     deleted subsection, the whole section, labelled with the subsection), or as "not found" when a dead end younger than
     183 days is on file for that key, bill and date (a bill with no date: its "no date" dead end). A need with neither is
     unresolved: the lookup was skipped. Cut at CITED_MAX characters in all, said so, naming the items cut."""
     import cited_law, _cited_proof as pf
-    needs, _ = cited_law.find_needs(bill, inst.get('operative_text') or '', state)
+    needs, _ = cited_law.find_needs(bill, inst.get('operative_text') or '', state, marked=cited_law.marked_copy(inst, bill, saved_root))
     if not needs: return '(none)', []
     d = cited_law.bill_date(bill, ds, dates)
     items, labels, unresolved = [], [], []
@@ -800,6 +856,7 @@ def cited_block(bill, inst, store, ds, dates, state=None):
                          + f'\n  Source: {v["url"]}\n  ```text\n{body}\n  ```'); labels.append(label)
         elif pf.recent_dead_end(store, key, bill, d):
             items.append(CITED_NOT_FOUND.format(label=label)); labels.append(label)
+        elif n['kind'] in cited_law.REFERENCE_KINDS: continue   # optional (W1 C2): shown once proven, never blocks
         elif key not in unresolved: unresolved.append(key)
     block = '\n'.join(items)
     if len(block) > CITED_MAX:
@@ -863,7 +920,7 @@ def prompts():
         if label: faults_warn.append(f'STORE NOTE {b}: {label.split(":")[0]}')
         vals['FULL_KIND'] = (f'The whole bill, from the saved copy. {note}' if whole is not None else f'No whole-bill copy: {note}.')
         vals['FULL'] = scrub(whole) if whole is not None else '(none)'
-        cited, open_keys = cited_block(b, inst, store, ds, dates, xx)
+        cited, open_keys = cited_block(b, inst, store, ds, dates, xx, opt('--saved-root'))
         if open_keys: unlooked.append(f'cited law not looked up for {b}: {", ".join(open_keys)}. Run cited_law.py needs / locate / prove first.')
         vals['CITED'] = scrub(cited)
         texts = {}

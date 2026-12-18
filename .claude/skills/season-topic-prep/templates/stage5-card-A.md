@@ -84,8 +84,8 @@ a check that proved blind):
   `{{S}}/{{xx}}/triage-note.md` before the step.
 - **5 texts.** The state's own text fetch, `{{S}}/legiscan/scripts/fetch_texts_{{xx}}.py`: write it if there is none
   (which version to read, and how new and struck words are marked, are this legislature's). Note both for the hand-over.
-- **6 fill.** `{{S}}/legiscan/FILL-BRIEF-{{xx}}.md`, in this legislature's own words. On a miss, fix the fetch or the
-  fill, never the check.
+- **6 fill.** `{{S}}/legiscan/FILL-BRIEF-{{xx}}.md`, in this legislature's own words. 🔴 It keeps the change marks in
+  `operative_text` as `[-struck-]` `{+added+}` (W1 2026-12-18). On a miss, fix the fetch or the fill, never the check.
 - **7 store.** 🔴 **A core bill with no readable text is settled here, not in session B** (Colorado: 66 people coded
   again). Where `robots.txt` allows the bill's page, save the legislature's own summary and merge it as
   `bill_merge.py`'s header says; `check` then wants its row flagged for A5.

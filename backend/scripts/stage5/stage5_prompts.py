@@ -4,7 +4,7 @@ make_briefs_xx.py (7 copies), make_qc_xx.py, make_billtable_xx.py and a jobs.tsv
 usage: python3 -I scripts/stage5/stage5_prompts.py search-briefs --profile <json> --state xx --roster <tsv> --ids <file>
                                                     [--round 2] [--note-file <md>] [--worktree <dir>] [--date YYYY-MM-DD]
        python3 -I scripts/stage5/stage5_prompts.py bill-table --profile <json> --state xx --state-name <Name> --bills <file>
-                                                    [--parts 3] [--note-file <md>] [--worktree <dir>]
+                                                    [--parts 3] [--note-file <md>] [--worktree <dir>] [--saved-root <dir>]
        python3 -I scripts/stage5/stage5_prompts.py triage --profile <json> --state xx --state-name <Name> [--note-file <md>] [--worktree <dir>]
        python3 -I scripts/stage5/stage5_prompts.py quote-check --profile <json> --batch <dir> --dry-run <file> [--per 20]
        python3 -I scripts/stage5/stage5_prompts.py coder-jobs --briefs <dir> --name <prefix> --wave <dir>
@@ -24,6 +24,9 @@ bill-table     splits --bills (a JSON list, a JSON object with "kept", or one id
                <stage5>/waves/<xx>-billtable/. The rulings given are the `{all}` sections and this state's own.
                --state us is the federal unit: bills from instruments/federal, and the `{federal}` sections.
                --note-file, or else the legislature profile's `bill_table_note`, is added as the state's notes.
+               Each bill whose saved whole-bill copy shows change marks also gets <wave>/marked/<id>.txt (its marked
+               paragraphs, one either side, one legend: [-struck-] {+added+}; bill_readers.marked_excerpt), named on
+               its line of the prompt: the fill wave dropped the marks from operative_text in 12 states (W1 C2).
 triage         the sponsor-cover title triage (card A, step A2): one Opus prompt from
                templates/stage5-sponsor-triage-prompt.md, in <stage5>/waves/<xx>-triage/, reading
                <stage5>/sponsor-candidates-<xx>.json and writing <stage5>/sponsor-triage-<xx>.json. What a bill must do
@@ -173,14 +176,36 @@ def bill_table():
     note = open(opt('--note-file')).read().strip() if opt('--note-file') else (leg or {}).get('bill_table_note', '')
     note = ('\n\n## ' + name + ' notes\n\n' + note + '\n') if note else ''
     T = template(wt, 'stage5-bill-table-prompt.md'); jobs = []; os.makedirs(wave, exist_ok=True)
+    marked = marked_files(store, ids, f'{wave}/marked')
+    line = lambda i: f'- {i}' + (f' — also read `{marked[i]}` (its change marks)' if i in marked else '')
     for k in range(n):
         part = ids[k::n]
         if not part: continue
         text = fill(T, {'TOPIC_KEY': prof['topic_key'], 'STATE': name, 'LADDER_TEXT': cfg['ladder_text'], 'RULINGS': '\n'.join(keep), 'BILLS_DIR': store,
-                        'BILL_IDS': '\n'.join(f'- {i}' for i in part), 'RUNGS': str(cfg['rungs']), 'OUT': f'{S}/bill-table-{xx}.part{k}.json'}, f'bill-table part {k}') + note
+                        'BILL_IDS': '\n'.join(line(i) for i in part), 'RUNGS': str(cfg['rungs']), 'OUT': f'{S}/bill-table-{xx}.part{k}.json'}, f'bill-table part {k}') + note
         open(f'{wave}/part{k}.md', 'w').write(text); jobs.append((f'billtable-{xx}-{k}', f'{wave}/part{k}.md', 'opus', 'Read,Write,Bash'))
     write_jobs(f'{wave}/jobs.tsv', jobs)
-    print(f'{len(ids)} bill(s) in {len(jobs)} part(s); rulings sections {len(keep)}; jobs: {wave}/jobs.tsv')
+    print(f'{len(ids)} bill(s) in {len(jobs)} part(s), {len(marked)} with a marked excerpt in {wave}/marked; rulings sections {len(keep)}; jobs: {wave}/jobs.tsv')
+
+
+def marked_files(store, ids, folder):
+    """{bill: path} of the marked excerpt written for each bill whose saved copy shows change marks (W1 C2, 2026-12-18):
+    bill_readers.marked_excerpt, the marked paragraphs with one paragraph either side, under the one legend line. The
+    folder is emptied first, so an excerpt left from an earlier run is never read. --saved-root is where saved_copy
+    paths start (default ~/Documents/GitHub)."""
+    import shutil
+    import bill_readers as br   # here: bill_readers imports this module inside prompts()
+    paths = {os.path.basename(p)[:-5]: p for p in glob.glob(os.path.join(store, '*.json'))}
+    if os.path.isdir(folder): shutil.rmtree(folder)
+    out = {}
+    for i in ids:
+        text, note = br.marked_excerpt(json.load(open(paths[i])), i, opt('--saved-root'))
+        if text is None: continue
+        os.makedirs(folder, exist_ok=True); f = f'{folder}/{i}.txt'
+        open(f, 'w').write(f'# {i}: the paragraphs of the saved copy of the whole bill that carry change marks, with one paragraph '
+                           f'either side. {note.strip()}\n\n{text}\n')
+        out[i] = f
+    return out
 
 
 def triage():

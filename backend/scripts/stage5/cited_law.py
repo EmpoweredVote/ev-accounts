@@ -5,7 +5,7 @@ sections; later steps look up and prove their wording from before the bill.
 usage: python3 -I scripts/stage5/cited_law.py needs --table <bill-table-xx.json> (--flagged | --all | --bills <ids> | --truth <tsv>)
                                                     [--store <dir>] [--ds <dir>] [--dates <tsv>] [--state xx] --out <needs.tsv> [--audit]
        python3 -I scripts/stage5/cited_law.py locate --needs <needs.tsv> --out <run dir> [--store <dir>] [--tries-file <file>]
-                                                    [--saved-root <dir>] [--worktree <dir>]
+                                                    [--refs [--saved-root <dir>]] [--worktree <dir>]
        python3 -I scripts/stage5/cited_law.py prove --needs <needs.tsv> --located <dir> --research <root> [--store <dir>] [--ds <dir>]
                                                     [--topic <key>] [--wave <dir>]
 
@@ -51,7 +51,13 @@ needs      For each chosen bill of the table (--flagged: rows with a flag; --all
              unit          section, subsection (h), subdivision (a)(4), subdivisions 1a, 1b, and 16, act: what the bill
                            removes, for the label. A leading form is read: "Subsection (3) of section 790.33" ->
                            subsection (3).
-             kind          repeal | delete-entire | act-repeal.
+             kind          repeal | delete-entire | act-repeal | struck-reference | added-reference.
+           --refs (W1 C2, 2026-12-18): the bill's own saved whole copy, with its change marks (bill_readers.full_copy;
+           --saved-root, default ~/Documents/GitHub), is read too. A citation inside or touching a [-struck-] or
+           {+added+} run whose own words outside citations are under MAX_GAP is a need of kind struck-reference or
+           added-reference (marked_refs), unless its key is already a need. Optional: on the 281 answer-key bills it
+           adds 210 needs on 43 bills (UT recodifications 117), so the readers' prompt shows such a law once it is
+           proven and never waits for one (bill_readers.cited_block).
              bill_date     the earliest texts[].date of the bill's dataset file, LegiScan or our Open States conversion
                            (LegiScan's "0000-00-00" is no date) (<ds>/<XX>-<sid>/<XX>/*/bill/<number>.json; a dataset bill is our id as bill_skeletons.py
                            builds it: <XX>-<type>-<n>-<session year_start>, plus -S<special>); when that file has exactly
@@ -370,10 +376,41 @@ def scan(bill, state, operative_text):
             for ns, tags, hit, part in out]
 
 
-def find_needs(bill_id, operative_text, state=None, tagged=False):
+MARK_RUN = re.compile(r'\[-.*?-\]|\{\+.*?\+\}', re.S)   # bill_readers' one legend: [-struck-], {+added+}
+REFERENCE_KINDS = ('struck-reference', 'added-reference')
+REF_WINDOW = 120     # characters read either side of a marked run, so a citation split by the mark still parses
+
+
+def _unmark(s): return re.sub(r'\[-|-\]|\{\+|\+\}', ' ', s)   # a space, so "Statutes-]{+s. 790.0655" keeps two words
+
+
+def marked_refs(bill, state, marked):
+    """[need] for each citation a change mark in the bill's marked whole copy strikes or adds (W1 C2, 2026-12-18): a
+    run of [-struck-] or {+added+} words that holds or touches a citation, with under MAX_GAP characters of its own
+    words outside the citations (a changed cross-reference, not a whole new section that happens to cite law). The fill
+    dropped the marks from operative_text in 12 states, so "as provided in [-s. 790.33-]" read as a live reference.
+    kind struck-reference | added-reference; the readers need the cited wording from before the bill to read the change.
+    Read by the same per-state grammar as scan(): a bare "s. 790.06" with no code name is not read."""
+    out = []
+    for m in MARK_RUN.finditer(marked or ''):
+        inner = m.group(0)[2:-2]
+        pre = _unmark((marked or '')[max(0, m.start() - REF_WINDOW):m.start()]); post = _unmark((marked or '')[m.end():m.end() + REF_WINDOW])
+        text, s0, e0 = pre + ' ' + inner + ' ' + post, len(pre) + 1, len(pre) + 1 + len(inner)
+        cites = [c for c in citations(state, text) if c[0] < e0 and c[1] > s0]
+        if not cites: continue
+        own = ''.join(ch for i, ch in enumerate(text[s0:e0], s0) if not any(a <= i < b for a, b, *_ in cites))
+        if len(own.strip()) >= MAX_GAP: continue
+        kind = 'struck-reference' if m.group(0).startswith('[-') else 'added-reference'
+        for a, b, key, raw, extra, suf in cites:
+            out.append(dict(bill=bill, citation_key=key, citation=raw, unit=unit_of('', extra, suf, extra == 'act'), kind=kind))
+    return out
+
+
+def find_needs(bill_id, operative_text, state=None, tagged=False, marked=None):
     """(needs, unparsed section texts) of one bill; a Need is dict(bill, scope, citation_key, citation, unit, kind,
     bill_date), bill_date left None (filled by bill_date()). tagged: the unparsed come as (UNPARSED|UNPARSED-LONG|SUNSET|
-    OHIO-EXISTING, text)."""
+    OHIO-EXISTING, text). marked: the bill's own marked whole copy (marked_copy), read for struck or added
+    cross-references (marked_refs); a key already needed from the operative text is not added again."""
     state = (state or bill_id.split('-')[0]).lower()
     scope = 'federal' if state == 'us' else f'state:{state}'
     needs, seen, unparsed = [], set(), []
@@ -383,7 +420,19 @@ def find_needs(bill_id, operative_text, state=None, tagged=False):
             if k in seen: continue
             seen.add(k); needs.append({**n, 'scope': scope, 'bill_date': None})
         for u in un: unparsed.append(u if tagged else u[1])
+    keys = {n['citation_key'] for n in needs}
+    for n in marked_refs(bill_id, state, marked) if marked else []:
+        if n['citation_key'] in keys: continue
+        keys.add(n['citation_key']); needs.append({**n, 'scope': scope, 'bill_date': None})
     return needs, unparsed
+
+
+def marked_copy(inst, bill_id, saved_root=None):
+    """The bill's own saved whole copy with its change marks (bill_readers.full_copy), or None: no copy, a copy filed
+    under another bill, or one with no marks."""
+    import bill_readers
+    whole, _, label = bill_readers.full_copy(inst, bill_id, saved_root)
+    return whole if whole and not label and bill_readers.change_runs(whole) else None
 
 
 ID = re.compile(r'([A-Z]{2})-([A-Z]+)-(\d+)-(\d{4})(?:-S(\d+))?$')
@@ -461,13 +510,14 @@ def needs_cmd():
     rows, n_un, n_nodate, n_oh = [], 0, 0, 0
     for b in chosen:
         if b not in paths: print(f'NO INSTRUMENT {b}', file=sys.stderr); continue
-        text = json.load(open(paths[b])).get('operative_text') or ''
+        inst = json.load(open(paths[b])); text = inst.get('operative_text') or ''
+        marked = marked_copy(inst, b, opt('--saved-root')) if '--refs' in sys.argv else None
         if audit:
             for ns, un, hit, part in scan(b, st, text):
                 print(f"{'HIT' if hit else 'MISS'} {b} {one_line(part)[:AUDIT_CHARS]}")
                 for tag, u in un:
                     if tag == 'OHIO-EXISTING': print(f'{tag} {b} {u}')
-        needs, unparsed = find_needs(b, text, st, tagged=True)
+        needs, unparsed = find_needs(b, text, st, tagged=True, marked=marked)
         for tag, u in unparsed:
             print(f'{tag} {b} {one_line(u)}', file=sys.stderr)
             if tag == 'OHIO-EXISTING': n_oh += 1
