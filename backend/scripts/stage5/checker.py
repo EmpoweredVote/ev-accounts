@@ -453,6 +453,120 @@ def reverse():
     reverse_rows(prof, opt('--rulings', RULINGS))
 
 
+# ---- the panel decides G0 holds (spec 2026-12-18) ----
+
+PANEL_KINDS = ('abstain', 'split')   # a both-cannot-read fault or a missing reader file is never sent: the text is the problem
+PANEL_OUTSIDE_TOKENS, PANEL_JUDGE_TOKENS = 22_000, 150_000   # per bill: one deciding model; one Opus judge read
+
+
+def panel_due(d):
+    return (d.get('held_by') == 'G0') and (d.get('g0') or {}).get('kind') in PANEL_KINDS
+
+
+def in_force_twins(S5, bills, store):
+    """{bill: [(twin, answer)]}: each unflagged row in the topic's bill tables (its answer is in force, whoever set it)
+    whose instrument has the same operative text as the bill (spec 2026-12-18: a panel never contradicts one)."""
+    paths = bill_table.instrument_paths(store)
+    def text(b):
+        if b not in paths: return ''
+        return re.sub(r'\s+', ' ', str(json.load(open(paths[b])).get('operative_text') or '')).strip()
+    want = {}
+    for b in bills:
+        t = text(b)
+        if t: want.setdefault(t, []).append(b)
+    out = {b: [] for b in bills}
+    if not want: return out
+    for f in sorted(glob.glob(os.path.join(S5, 'bill-table-*.json'))):
+        if not re.fullmatch(r'bill-table-[a-z]{2}\.json', os.path.basename(f)): continue
+        for o, r in json.load(open(f))['bills'].items():
+            if (r.get('flag') or '').strip(): continue
+            for b in want.get(text(o), []):
+                if o != b: out[b].append((o, _precedent.label(r.get('rung'))))
+    return out
+
+
+def panel():
+    """checker.py panel prepare|load --profile <json> --dir <run dir> [--store <dir>] [--decision-models a,b] [--model <G3 id>]
+    prepare  each abstain/split G0 hold in <dir>/decisions.jsonl: every deciding model reads reader 1's prompt (saved
+             answers reused, an error asked again), then two Opus judge prompts (opinions in opposite orders: the two
+             readers with their reasoning, then each model) and <dir>/panel/jobs.tsv for wave.py. Refused when a deciding
+             company is G3's or an audit company.
+    load     each bill with both judge reads: _panel.settle on the two reads, the run's identical-text panel bills and
+             every identical-text row in force in the topic's tables; writes <dir>/<bill>/panel.json."""
+    import _panel
+    what = sys.argv[2] if len(sys.argv) > 2 else ''
+    prof, rungs = profile(); D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); store = opt('--store', bill_table.STORE)
+    dec = read_decisions(D); due = sorted(b for b, d in dec.items() if panel_due(d)); PD = os.path.join(D, 'panel')
+    if what == 'prepare':
+        models = [m for m in (opt('--decision-models') or ','.join(_panel.DECISION_MODELS)).split(',') if m]
+        bad = _panel.clash(models, AUDIT_MODELS + [opt('--model', _openrouter.MODEL)])
+        if bad: die(f'deciding model company {", ".join(bad)} is also G3\'s or an audit company: no company both decides a bill and checks it')
+        todo = [b for b in due if not os.path.exists(os.path.join(D, b, 'panel.json'))]
+        print(f'token estimate: {len(todo)} bill(s) x {len(models)} deciding model(s) x ~{PANEL_OUTSIDE_TOKENS:,} = '
+              f'{len(todo) * len(models) * PANEL_OUTSIDE_TOKENS:,} outside at most (saved answers reused); then {2 * len(todo)} Opus judge '
+              f'reads x ~{PANEL_JUDGE_TOKENS:,} = {2 * len(todo) * PANEL_JUDGE_TOKENS:,} (the wave)')
+        key, spent, jobs = None, [0, 0.0], ['name\tprompt_file\tmodel\ttools']
+        for b in todo:
+            try: prompt = open(os.path.join(D, b, 'reader-1.md')).read()
+            except OSError: print(f'{b}: no reader-1.md: not sent'); continue
+            O = os.path.join(PD, b, 'outside'); os.makedirs(O, exist_ok=True); outside = {}
+            for m in models:
+                f = os.path.join(O, m.replace('/', '__') + '.json')
+                r = json.load(open(f)) if os.path.exists(f) else {}
+                if not r or r.get('error'):
+                    if key is None:
+                        try: key = _openrouter.key()
+                        except _openrouter.NoKey as e: die(str(e))
+                    r = _panel.ask_all(prompt, [m], key, bill=b)[m]; json.dump(r, open(f, 'w'), indent=1)
+                    spent[0] += sum(v or 0 for v in (r.get('usage') or {}).values()); spent[1] += float(r.get('cost') or 0)
+                outside[m] = r
+            ops = _panel.g0_opinions(dec[b]['g0'], outside)
+            for n in (1, 2):
+                md = os.path.join(PD, b, f'judge-{n}.md')
+                open(md, 'w').write(_panel.judge_prompt(prompt, ops, os.path.join(PD, b, f'judge-{n}.json'), reverse=n == 2))
+                jobs.append(f'panel{n}-{b}\t{md}\topus\tWrite')
+            json.dump({'models': models}, open(os.path.join(PD, b, 'models.json'), 'w'))
+        os.makedirs(PD, exist_ok=True); open(os.path.join(PD, 'jobs.tsv'), 'w').write('\n'.join(jobs) + '\n')
+        print(f'wrote {len(jobs) - 1} judge prompt(s) and {PD}/jobs.tsv; deciding models used {spent[0]:,} tokens, ${spent[1]:.2f}. '
+              f'Next: wave.py {PD}/jobs.tsv --out {PD}/wave --add-dir {D}, then checker.py panel load'); return
+    if what == 'load':
+        reads = {}
+        for b in due:
+            js = [os.path.join(PD, b, f'judge-{n}.json') for n in (1, 2)]
+            if not all(os.path.exists(j) for j in js): continue
+            got = []
+            for j in js:
+                try: x = json.load(open(j))
+                except ValueError: x = None
+                got.append(x if isinstance(x, dict) else None)
+            if None in got: print(f'{b}: a judge file is not a JSON object yet: waiting'); continue
+            reads[b] = got
+        run_twins, held = audit_twins(sorted(reads), store), in_force_twins(prof['stage5'].rstrip('/'), sorted(reads), store)
+        n = 0
+        for b, (r1, r2) in sorted(reads.items()):
+            tw = {o: (reads[o][0].get('answer') if _panel.norm(reads[o][0].get('answer')) == _panel.norm(reads[o][1].get('answer')) else 'split')
+                  for o in run_twins.get(b, []) if o in reads}
+            tw.update(dict(held.get(b, [])))
+            d = _panel.settle(r1, r2, tw)
+            mf = os.path.join(PD, b, 'models.json'); models = json.load(open(mf))['models'] if os.path.exists(mf) else []
+            outside = {m: json.load(open(f)) for m in models if os.path.exists(f := os.path.join(PD, b, 'outside', m.replace('/', '__') + '.json'))}
+            g0 = dec[b]['g0']
+            pos = [{'who': who, 'answer': a} for who, a, _ in _panel.g0_opinions(g0, outside)]
+            pick = lambda k: r1.get(k) if d['status'] == 'decided' else None
+            out = {'answer': d['answer'], 'status': d['status'], 'why': d['why'], 'direction': pick('direction'),
+                   'decisive_clause': (pick('decisive_clause') or '').strip(), 'explanation': (pick('explanation') or '').strip(),
+                   'why_not_others': pick('why_not_others'), 'rulings': sorted(set((r1.get('rulings') or []) + (r2.get('rulings') or []))) if d['status'] == 'decided' else [],
+                   'proposed_rule': pick('proposed_rule'), 'confidence': pick('confidence'), 'earlier_answer': None,
+                   'positions': pos, 'models': models, 'reads': [r1, r2],
+                   'tokens': {'outside': sum(sum(int(v or 0) for v in (r.get('usage') or {}).values()) for r in outside.values())}}
+            os.makedirs(os.path.join(D, b), exist_ok=True)
+            json.dump(out, open(os.path.join(D, b, 'panel.json'), 'w'), indent=1, ensure_ascii=False); n += 1
+            print(f'{b}: {d["status"]} {d["answer"] or ""} ({d["why"]})')
+        waiting = [b for b in due if b not in reads]
+        print(f'wrote {n} panel result(s)' + (f'; {len(waiting)} still without both judge reads' if waiting else '')); return
+    die('usage: ' + panel.__doc__.splitlines()[0])
+
+
 # ---- the blind spot-check (spec 5.2) ----
 
 def spot():
@@ -990,7 +1104,7 @@ def replay():
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
-    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay, 'spot': spot, 'canary': canary}.get(cmd, lambda: die('usage: ' + USAGE))()
+    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay, 'spot': spot, 'canary': canary, 'panel': panel}.get(cmd, lambda: die('usage: ' + USAGE))()
 
 
 if __name__ == '__main__':

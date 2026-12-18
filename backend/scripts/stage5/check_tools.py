@@ -1762,6 +1762,110 @@ def panel_companies_and_g0_opinions(t):
                    ('outside model deepseek/a', 'rung 3', 'r'), ('outside model google/b', None, 'busy')], ops
 
 
+PANEL_FL = ('XX-HB-2-2025', 'XX-HB-4-2025', 'XX-HB-5-2025', 'XX-HB-6-2025', 'XX-HB-7-2025')
+
+
+def panel_run(t, decide_stub=({'bill': 'XX-HB-2-2025', 'answer': 'rung 3'},)):
+    """A decided run: XX-HB-2 agree (rung 3), XX-HB-4 split, XX-HB-5 both cannot-read, XX-HB-6 abstain (ask-chris +
+    cannot-read), XX-HB-7 abstain (ask-chris + rung 4). Due for the panel: 4, 6, 7."""
+    P, S, S5, T, R, RD = checker_fixture(t, PANEL_FL); D = f'{t}/run'
+    both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report', reasoning='A report is a study.'); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report')
+    both(D, 'XX-HB-5-2025', 'cannot-read')
+    reader_answer(D, 'XX-HB-6-2025', 1, 'ask-chris', '', reasoning='No ruling names a study.'); reader_answer(D, 'XX-HB-6-2025', 2, 'cannot-read', '')
+    reader_answer(D, 'XX-HB-7-2025', 1, 'ask-chris', '', reasoning='The old fee is not shown.'); reader_answer(D, 'XX-HB-7-2025', 2, 'rung 4', 'A study', reasoning='A cheaper renewal.')
+    st = OrStub(list(decide_stub))
+    try: p = checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    return P, S, S5, T, R, RD, D
+
+
+def panel_go(P, D, S, st, *a):
+    return run('checker.py', 'panel', *a, '--profile', P, '--dir', D, '--store', S, ok=False,
+               env={'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'})
+
+
+def panel_judges(D, answers, **extra):
+    for b, (a1, a2) in answers.items():
+        for n, a in ((1, a1), (2, a2)):
+            json.dump({'answer': a, 'direction': 'loosening', 'decisive_clause': f'clause {b}', 'explanation': f'read {n} of {b}',
+                       'why_not_others': 'w', 'rulings': ['tp.a'], 'proposed_rule': '', 'confidence': 'high', **extra},
+                      open(f'{D}/panel/{b}/judge-{n}.json', 'w'))
+
+
+@check
+def panel_prepare_asks_only_abstain_and_split(t):
+    """Spec 2026-12-18: `panel prepare` asks each deciding model about every abstain and split hold, never an agreed bill
+    nor a both-cannot-read fault, and writes two Opus judge prompts a bill (opinions in opposite orders, the readers'
+    reasoning included) and one wave jobs file. A second run asks nothing again."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([{'answer': 'rung 2', 'reasoning': f'model says {i}'} for i in range(6)])
+    try:
+        p = panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a,google/b'); n1 = len(st.bodies)
+        q = panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a,google/b')
+    finally: st.close()
+    assert p.returncode == 0 and q.returncode == 0, (p.stdout, p.stderr, q.stderr)
+    assert n1 == 6 and len(st.bodies) == 6, ('3 bills x 2 models, then none again', n1, len(st.bodies))
+    jobs = open(f'{D}/panel/jobs.tsv').read().splitlines()
+    assert jobs[0] == 'name\tprompt_file\tmodel\ttools' and len(jobs) == 7 and all(l.endswith('\topus\tWrite') for l in jobs[1:]), jobs
+    assert sorted(os.listdir(f'{D}/panel')) == ['XX-HB-4-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'jobs.tsv'], os.listdir(f'{D}/panel')
+    j1, j2 = (open(f'{D}/panel/XX-HB-7-2025/judge-{n}.md').read() for n in (1, 2))
+    assert 'The old fee is not shown.' in j1 and 'A cheaper renewal.' in j1 and f'{D}/panel/XX-HB-7-2025/judge-1.json' in j1, j1
+    assert j1.index('reader 1') < j1.index('outside model google/b') and j2.index('outside model google/b') < j2.index('reader 1')
+    assert 'token' in p.stdout.lower(), 'the cost is stated before the calls'
+
+
+@check
+def panel_prepare_refuses_a_decision_company_that_is_g3_or_audit(t):
+    """No company both decides a bill and checks (G3) or audits it: refused before any call, nothing written."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([])
+    try:
+        for bad in ('qwen/foo', 'deepseek/a,openai/b'):
+            p = panel_go(P, D, S, st, 'prepare', '--decision-models', bad)
+            assert p.returncode == 2 and 'company' in p.stdout + p.stderr, (bad, p.stdout, p.stderr)
+    finally: st.close()
+    assert st.bodies == [] and not os.path.exists(f'{D}/panel'), 'nothing asked, nothing written'
+
+
+@check
+def panel_load_decides_on_two_agreeing_reads(t):
+    """`panel load`: both judge reads agree -> D/<bill>/panel.json decided, with the judge's explanation, clause,
+    rulings and every reader's and model's answer as positions; reads that differ -> unsettled; a bill without both
+    reads gets no panel.json yet."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'} for _ in range(3)])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, {'XX-HB-4-2025': ('rung 2', '2'), 'XX-HB-6-2025': ('rung 2', 'no-rung')})
+    p = panel_go(P, D, S, st, 'load'); assert p.returncode == 0, (p.stdout, p.stderr)
+    d4 = json.load(open(f'{D}/XX-HB-4-2025/panel.json'))
+    assert d4['status'] == 'decided' and d4['answer'] == 'rung 2' and d4['explanation'] == 'read 1 of XX-HB-4-2025' and d4['decisive_clause'] == 'clause XX-HB-4-2025', d4
+    assert d4['rulings'] == ['tp.a'] and d4['models'] == ['deepseek/a'] and d4['confidence'] == 'high', d4
+    assert {(x['who'], x['answer']) for x in d4['positions']} == {('reader 1', 'rung 2'), ('reader 2', 'no-rung'), ('outside model deepseek/a', 'rung 2')}, d4['positions']
+    d6 = json.load(open(f'{D}/XX-HB-6-2025/panel.json')); assert d6['status'] == 'unsettled' and d6['answer'] is None, d6
+    assert not os.path.exists(f'{D}/XX-HB-7-2025/panel.json'), 'no reads yet: nothing written'
+
+
+@check
+def panel_load_unsettled_when_a_twin_in_force_disagrees(t):
+    """A panel answer never contradicts an identical-text bill whose answer is in force (an unflagged row in any of the
+    topic's tables), nor another panel bill of the run with the same text: such a bill loads unsettled, naming the twin."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    i7 = f'{S}/instruments/state-xx/XX-HB-7-2025.json'; d = json.load(open(i7)); d['operative_text'] = RD_TEXT['XX-HB-3-2025']; json.dump(d, open(i7, 'w'))
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'} for _ in range(3)])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, {'XX-HB-7-2025': ('rung 2', 'rung 2')})
+    assert panel_go(P, D, S, st, 'load').returncode == 0
+    d7 = json.load(open(f'{D}/XX-HB-7-2025/panel.json'))
+    assert d7['status'] == 'unsettled' and 'XX-HB-3-2025' in d7['why'], d7   # XX-HB-3-2025 is unflagged at rung 3
+    panel_judges(D, {'XX-HB-7-2025': ('rung 3', 'rung 3')}); os.remove(f'{D}/XX-HB-7-2025/panel.json')
+    assert panel_go(P, D, S, st, 'load').returncode == 0
+    assert json.load(open(f'{D}/XX-HB-7-2025/panel.json'))['status'] == 'decided', 'the same answer as the twin in force'
+
+
 @check
 def panel_judge_prompt_lists_opinions_in_either_order_and_names_its_file(t):
     m = panel_module()
