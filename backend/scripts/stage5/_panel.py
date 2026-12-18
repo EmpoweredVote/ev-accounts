@@ -13,7 +13,7 @@ import _openrouter as orr
 RUNGS = 5
 # Spec 2026-12-18: the companies that decide a G0 hold. Never G3's company (_openrouter.MODEL) nor an audit company
 # (checker.AUDIT_MODELS): no company both decides a bill and checks or audits it. The second is set by the bake-off.
-DECISION_MODELS = ['deepseek/deepseek-v4-pro']
+DECISION_MODELS = ['deepseek/deepseek-v4-pro', 'google/gemini-4-argon']   # bake-off 2026-12-18 on the 30 tuning bills: argon 27/27 (3 abstained), mistral-large-4-0 20/26 (4 errors), deepseek 22/29
 
 
 def company(model):
