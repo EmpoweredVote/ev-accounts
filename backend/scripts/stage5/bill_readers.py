@@ -157,16 +157,17 @@ def _groups(section):
     not bullets, such as "Indiana rulings (runner, 2026-10-31), applied:", with any column-0 line that continues it)
     and the bullets after it; a bullet is a "- " line with its indented continuation lines. A section that starts with
     bullets has a group with an empty lead-in."""
-    heading, groups = '', []
+    heading, groups, blank = '', [], False
     for l in section.split('\n'):
         if l.startswith('## ') and not heading and not groups: heading = l; continue
-        if not l.strip(): continue
+        if not l.strip(): blank = True; continue
         if l.startswith('- '):
             if not groups: groups.append([[], []])
             groups[-1][1].append([l])
         elif l[:1] in (' ', '\t') and groups and groups[-1][1]: groups[-1][1][-1].append(l)
-        elif groups and not groups[-1][1]: groups[-1][0].append(l)
-        else: groups.append([[l], []])
+        elif groups and not groups[-1][1] and not blank: groups[-1][0].append(l)
+        else: groups.append([[l], []])   # a blank line ends a lead-in paragraph (m9, fixed 2026-12-18)
+        blank = False
     return heading, groups
 
 

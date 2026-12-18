@@ -2518,6 +2518,19 @@ def spot_score_counts_only_answers_after_the_seal(t):
 
 
 @check
+def leave_out_keeps_the_next_paragraph(t):
+    """Deferred minor m9 (2026-12-16), fixed 2026-12-18: _groups skipped blank lines, so two column-0 paragraphs joined
+    into one lead-in. When the first named the left-out bill, leave_out dropped both, and a canary or replay prompt lost a
+    rule that has nothing to do with the bill. A blank line ends a lead-in; the render keeps the paragraphs apart."""
+    br = br_module()
+    sec = '## G {all}\n\nKY-SB-75-2025 sets the rule for fees.\n\nOTHER-RULE-SENTINEL applies to every permit.\n- XX-HB-3-2024 is rung 4.\n'
+    secs, rec = br.leave_out([sec], 'KY-SB-75-2025', 'state:ky')
+    out = '\n'.join(secs)
+    assert 'OTHER-RULE-SENTINEL' in out and 'KY-SB-75-2025' not in out and 'XX-HB-3-2024 is rung 4.' in out, (out, rec)
+    assert rec['dropped_lines'] == ['KY-SB-75-2025 sets the rule for fees.'], rec
+
+
+@check
 def leave_out_hides_twins(t):
     """Final review C1: a bill carried over between session years has two keys (HI-SB-122-2023/2024). The twin's full id
     holds Chris's answer on the same bill: the replay treats it as the bill itself."""
