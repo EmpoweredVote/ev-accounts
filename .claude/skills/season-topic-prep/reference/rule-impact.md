@@ -40,8 +40,11 @@ state notes) and voter placement on new rung wording (Stage 4 light check). Name
 the change comes from a new kind of act.
 
 A sign is a reason to look, not a verdict. Show Chris each sign with the people and bills behind it, and the
-recommendation: keep the change, re-read the bill, or withdraw. The plain rule ignores the licence rule, ruling D and
-own words, so read every `two-sided` person and every "read by hand" person before reporting.
+recommendation: keep the change, re-read the bill, or withdraw. The plain rule ignores the licence rule, ruling D,
+rulings that name a bill and own words, so read every `two-sided`, "read by hand" and `control`-miss person first.
+**A `control` sign blocks only after that read** (2026-12-16, 2026-12-18: every miss was a rule the plain rule does
+not model): apply when every miss is a licence-rule, named-ruling, own-words or stale-note case, not when 3 or more
+are coder errors or unclear.
 
 ## Apply, then learn
 

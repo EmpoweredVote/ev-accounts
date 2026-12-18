@@ -1298,6 +1298,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, how is a bill read when its parts move both ways?
 - **Ruling:** Go with your recs, apply two-way
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-bills.
+- **Corrected 2026-12-18 (lessons review):** in coder_line part (1), the example TN-SB-2289-2019 ("a lifetime permit with a $10 higher one-time fee is cheaper to keep") is dropped: Tennessee then set no renewal fee for the carry permit (state fiscal notes for SB 2280 (2019) and SB 890 (2021): "Current law does not necessitate a renewal fee"), so the lifetime term ended no fee. Part (1) now reads "a longer term beside a smaller fee rise is cheaper to keep where it ends or spaces out a renewal fee that prior law set, rung 4 (MS-SB-2781-2018)". The proposal's reading A keeps the words as ruled. The decision is unchanged; the reading of TN-SB-2289-2019 and TN-HB-2103-2019 goes to an answer-key re-read.
 ### gun-policy — practice run 1 Q2
 - **Question:** On gun-policy, is a gun registration that ends unless renewed a rung act?
 - **Ruling:** lets go with the recommendations
@@ -1314,6 +1315,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, are parts that change different measures of one permit (money, length, training) netted?
 - **Ruling:** lets go with the recommendations
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-measures.
+- **Corrected 2026-12-18 (lessons review):** in coder_line, "since the lifetime term ends the renewal fee (TN-SB-2289-2019)" is replaced by "where the lifetime term ends a renewal fee that prior law set": Tennessee then set no renewal fee for the carry permit (state fiscal notes for SB 2280 (2019) and SB 890 (2021)). The proposal's reading A keeps the words as ruled. The decision is unchanged.
 ### gun-policy — practice run 1 Q6
 - **Question:** On gun-policy, is a limit, check or permit on buying ammunition a rung act?
 - **Ruling:** lets go with the recommendations
@@ -1402,6 +1404,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** When the stored text cannot show what a bill changes (no added/struck marks, or the replaced section absent), what decides the answer?
 - **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
 - **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-unshown-change-prior-law.
+- **Corrected 2026-12-18 (lessons review):** in coder_line, MS-SB-2105-2019 is dropped from the examples: only the bill store's operative_text lost its marks; the saved official text (stage5/legiscan/texts/MS-SB-2105-2019.introduced.htm) keeps them and shows the change. The proposal's reading A keeps the words as ruled. The decision is unchanged.
 ### Does a reference answer older than a ruling that reaches its bill still count as
 - **Question:** Does a reference answer older than a ruling that reaches its bill still count as the truth in a measurement?
 - **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.

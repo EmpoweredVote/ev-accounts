@@ -51,8 +51,9 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
   identical-text bills agree. No bill goes to Chris. Verdict at 20 decided: pass at 19. Unsettled audits go to the
   answer review.
 - **Canaries** (`checker.py canary pool | add | decide [--tamper] | score`): one known-answer bill per 10 live bills,
-  hidden by the replay's leave-one-out in `<run>/canary/`, never applied; a tampered copy with the deciding words cut
-  must be held or answered differently. Bars: 95% right at 20, 90% of tampers at 20.
+  hidden by the replay's leave-one-out in `<run>/canary/`, never applied; a tampered copy with every copy of the
+  deciding fact cut must be held or answered differently (confirm the fact is gone before scoring a tamper; the tool
+  refuses a cut that leaves any 6-word run of it). Bars: 95% right at 20, 90% of tampers at 20.
 - **Brake:** 2 audit disagreements or 2 canary misses in the last 20 hold every `apply` until each has a lesson and a
   fix commit (`spot fixed --bill <id> --lesson <file> --commit <sha>`).
 
