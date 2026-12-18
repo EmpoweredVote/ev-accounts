@@ -22,6 +22,8 @@ import json, os, subprocess, time, urllib.parse, urllib.request
 ENV_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '.env')
 MIN_GAP_S = 0.6
 _last = [0.0]
+# LegiScan's suspension reply, once seen in this process: no further dataset is asked for (CA_0754).
+_suspended = []
 
 
 class LegiscanRefused(RuntimeError):
@@ -95,6 +97,9 @@ def claim_dataset(session_id, dataset_hash, state, caller):
 def dataset(session_id, dataset_hash, access_key, state, caller, timeout=600):
     """Download one dataset ZIP from LegiScan, once ever per session_id + dataset_hash (CA_0753). Returns the ZIP bytes.
     The claim stands even if the download then fails: LegiScan may have counted it, so a retry would be a repeat."""
+    if _suspended:
+        raise DatasetRefused('legiscan', f'LegiScan dataset {session_id}: not asked, because LegiScan refused a dataset '
+                             f'earlier in this run ({_suspended[0][:200]})')
     if not claim_dataset(session_id, dataset_hash, state, caller):
         raise DatasetRefused('repeat', f'LegiScan dataset {session_id} hash {str(dataset_hash)[:10]} was sent to us '
                              'before (ops.legiscan_dataset_served): downloading it again is a repeat LegiScan suspends '
@@ -104,6 +109,13 @@ def dataset(session_id, dataset_hash, access_key, state, caller, timeout=600):
     if data.get('status') != 'OK':
         msg = json.dumps(data.get('alert', data))[:300]
         if 'suspended' in msg or 'excessive downloads' in msg:
+            _suspended.append(msg)
+            # LegiScan sent nothing, so the pair may be claimed again once access returns (CA_0754).
+            try:
+                _psql_vars("select ops.legiscan_mark_refused(:'sid'::integer, :'h')", sid=int(session_id), h=str(dataset_hash))
+            except Exception as e:
+                print(f'legiscan_counted: dataset {session_id} refused by LegiScan; could not mark it refused ({str(e)[:200]}), '
+                      'so this version stays claimed')
             raise DatasetRefused('legiscan', f'LegiScan getDataset refused: {msg}')
         raise RuntimeError(f'LegiScan getDataset error: {msg}')
     import base64

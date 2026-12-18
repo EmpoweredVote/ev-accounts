@@ -31,6 +31,9 @@ def patched(fake):
 
 
 class DatasetGate(unittest.TestCase):
+    def setUp(self):
+        lc._suspended.clear()
+
     def go(self, fake, fn):
         ps = patched(fake)
         for p in ps:
@@ -70,6 +73,15 @@ class DatasetGate(unittest.TestCase):
         with self.assertRaises(lc.DatasetRefused) as cm:
             self.go(fake, lambda: lc.dataset(1848, 'abcdef0123', 'ak', state='ND', caller='t'))
         self.assertEqual(cm.exception.kind, 'legiscan')
+        # Marked refused (claimable again later, CA_0754), never received.
+        self.assertTrue(any('legiscan_mark_refused' in s for s in fake.sql))
+        self.assertFalse(any('legiscan_mark_received' in s for s in fake.sql))
+        # The same process asks for nothing more: no claim, no call.
+        fake2 = Fake('t', {'status': 'OK'})
+        with self.assertRaises(lc.DatasetRefused) as cm2:
+            self.go(fake2, lambda: lc.dataset(1849, 'abcdef0124', 'ak', state='ND', caller='t'))
+        self.assertIn('not asked', str(cm2.exception))
+        self.assertEqual((fake2.sql, fake2.urls), ([], []))
 
     def test_query_refuses_getDataset_before_any_query_or_call(self):
         fake = Fake('t', {'status': 'OK'})
