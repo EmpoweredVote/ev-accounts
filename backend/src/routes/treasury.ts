@@ -384,7 +384,7 @@ router.get(
   }
 );
 
-// GET /api/treasury/search?q=roads&city_id=uuid&year=2025&limit=20
+// GET /api/treasury/search?q=roads&city_id=uuid&year=2025&limit=20  (city_id required)
 // Natural language search across enriched category names, descriptions, and tags.
 router.get('/search', optionalAuth, async (req: Request, res: Response): Promise<void> => {
   const q = req.query.q as string | undefined;
@@ -393,8 +393,16 @@ router.get('/search', optionalAuth, async (req: Request, res: Response): Promise
     return;
   }
 
+  // ⚠ city_id is required. Unscoped, searchCategories runs substring LIKEs over
+  // every top-level category in every place (5.9M rows, 15,230 places on
+  // 2026-12-17): it hit the 30s statement timeout and answered 500 while holding
+  // a pool connection. treasury-tracker, the only caller, always scopes.
   const cityId = req.query.city_id as string | undefined;
-  if (cityId && !UUID_REGEX.test(cityId)) {
+  if (!cityId) {
+    res.status(422).json({ code: 'MISSING_PARAM', message: 'city_id is required: search one place at a time' });
+    return;
+  }
+  if (!UUID_REGEX.test(cityId)) {
     res.status(422).json({ code: 'INVALID_ID', message: 'city_id must be a valid UUID' });
     return;
   }
