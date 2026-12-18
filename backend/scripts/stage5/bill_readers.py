@@ -389,12 +389,30 @@ MARKS_NOTE = 'Struck words show as [-like this-] and added words as {+like this+
 LEGEND_CAPS = re.compile(r'CAPITALS INDICATE MATTER ADDED TO EXISTING LAW|Capital letters(?: or bold & italic numbers)? '
                          r'indicate new material added to existing law', re.I)
 LEGEND_BRACKETS = re.compile(r'\[Brackets\] indicate matter deleted from existing law', re.I)
-LEGEND_BOILER = re.compile(r'^\s*(?:SECTION \d|SEC\. \d|(?:HOUSE|SENATE) BILL\b|PAGE \d|EXPLANATION:|\[Brackets\]|Capital letters|'
+LEGEND_BOILER = re.compile(r'^\s*(?:\d+\s+)?(?:SECTION \d|SEC\. \d|(?:HOUSE|SENATE) BILL\b|PAGE \d|EXPLANATION:|\[Brackets\]|Capital letters|'
                            r'BE IT ENACTED|AND BE IT FURTHER|\*[hs]b\d+\*)', re.I)
 AMENDED_VERSION = re.compile(r'(?i)\bAmended\s+IN\s+(?:Assembly|Senate)\b')
 
 
-def has_marks(text): return any(re.search(r'[A-Za-z0-9]', r) for r in MARK_RUN.findall(text or ''))
+LEGEND_RUN = re.compile(r'(?i)^\s*(?:Indicates Matter Stricken|Indicates New Matter)\s*$')   # South Carolina's printed legend
+CODING_RUN = re.compile(r'(?i)^\s*(?:stricken|underlined)\s*$')   # Florida House: "CODING: Words stricken are deletions; ..."
+
+
+def change_runs(text):
+    """The mark runs of a text that mark a change: a run with a letter or digit, never a document's printed legend (South
+    Carolina's struck "Indicates Matter Stricken" and underlined "Indicates New Matter"; Florida's CODING line). On 11 SC
+    answer-key copies the legend was the only mark (W1 C1 follow-up, 2026-12-18)."""
+    out = []
+    for m in MARK_RUN.finditer(text or ''):
+        inner = m.group(0)[2:-2]
+        if not re.search(r'[A-Za-z0-9]', inner) or LEGEND_RUN.match(inner): continue
+        line = text[text.rfind('\n', 0, m.start()) + 1:text.find('\n', m.end()) if '\n' in text[m.end():] else len(text)]
+        if CODING_RUN.match(inner) and 'CODING' in line: continue
+        out.append(m.group(0))
+    return out
+
+
+def has_marks(text): return bool(change_runs(text))
 
 
 def _caps_kind(w):
@@ -418,8 +436,25 @@ def _caps_line(line):
         while j < len(toks) and (kinds[j] in ('s', 'n') or (kinds[j] is None and toks[j].strip() == '')):
             if kinds[j] == 's': last = j
             j += 1
+        strong = [toks[k] for k in range(i, last + 1) if kinds[k] == 's']
+        if len(strong) == 1 and not _lone_caps_word(strong[0]):   # an abbreviation (FBI, ATF, U.S.C.) is not an added word
+            out.append(''.join(toks[i:last + 1])); i = last + 1; continue
         out.append('{+' + ''.join(toks[i:last + 1]) + '+}'); n += 1; i = last + 1
     return ''.join(out), n
+
+
+SHORT_WORDS = {'MAY', 'NOT', 'ANY', 'ALL', 'AND', 'THE', 'NOR', 'BUT', 'FOR', 'ARE', 'HAS', 'WAS', 'ITS', 'ONE', 'TWO',
+               'SIX', 'TEN', 'OR', 'OF', 'TO', 'IN', 'ON', 'BY', 'IF', 'IS', 'AN', 'AT', 'AS', 'BE', 'NO', 'SO', 'WHO', 'USE'}
+
+
+def _lone_caps_word(w):
+    """Whether one CAPITALS word standing alone reads as an added word: "(A)", a common short word (MAY, NOT), or a word
+    of 4+ letters with no dot inside it; not an abbreviation such as FBI, ATF or U.S.C. (review of #2319)."""
+    if re.fullmatch(r'\([A-Z]{1,5}\)[.,;:]?', w): return True
+    core = w.strip('.,;:()"“”\'’')
+    if '.' in core: return False
+    letters = re.sub(r'[^A-Za-z]', '', core)
+    return letters in SHORT_WORDS or len(letters) >= 4
 
 
 def legend_marked(text):
@@ -507,7 +542,7 @@ def _read_copy(path, make_sidecar=True):
 
 def _mark_kinds(text):
     """0, 1 or 2: how many of the two kinds of mark (struck, added) the text shows."""
-    runs = [r for r in MARK_RUN.findall(text or '') if re.search(r'[A-Za-z0-9]', r)]
+    runs = change_runs(text)
     return any(r.startswith('[-') for r in runs) + any(r.startswith('{+') for r in runs)
 
 
@@ -519,8 +554,8 @@ def _version_of(name, bill):
 
 def marked_sibling(path, bill):
     """(path, text, note) of another saved copy of the same bill beside `path` (`<bill>.*`: another version, or the same
-    version as text) that shows change marks, or None. The most kinds of marks win (both struck and added over one),
-    then the same version as `path`, then the most marks. PDF sidecars are read, never made here. W1 2026-12-18: on 3
+    version as text) that shows change marks, or None. The same version as `path` wins, then the most kinds of marks
+    (both struck and added over one), then the most marks. PDF sidecars are read, never made here. W1 2026-12-18: on 3
     answer-key bills the marks sat only in another saved file (KS-SB-137-2025, ME-LD-1049-2025, ME-LD-598-2017)."""
     import glob
     best, key_best = None, None
@@ -529,38 +564,71 @@ def marked_sibling(path, bill):
             continue
         text, note = _read_copy(f, make_sidecar=False)
         if not has_marks(text): continue
-        runs = MARK_RUN.findall(text)
-        key = (_mark_kinds(text), _version_of(os.path.basename(f), bill) == _version_of(os.path.basename(path), bill), len(runs))
+        runs = change_runs(text)
+        key = (_version_of(os.path.basename(f), bill) == _version_of(os.path.basename(path), bill), _mark_kinds(text), len(runs))
         if key_best is None or key > key_best: best, key_best = (f, text, note), key
     return best
 
 
+PIECE_MAX = 1_000   # a line longer than this is cut into pieces of at most this many characters for _cut_keeping_marks
+
+
+def _pieces(text):
+    """(start, end) spans covering the text: its lines, a line over PIECE_MAX split at a space (or hard) into pieces."""
+    out, pos = [], 0
+    for line in text.split('\n'):
+        end = pos + len(line)
+        while end - pos > PIECE_MAX:
+            cut = text.rfind(' ', pos + PIECE_MAX // 2, pos + PIECE_MAX)
+            cut = cut + 1 if cut > 0 else pos + PIECE_MAX
+            out.append((pos, cut)); pos = cut
+        out.append((pos, end)); pos = end + 1
+    return out
+
+
 def _cut_keeping_marks(text, limit):
-    """(text, n): a copy over `limit` cut so its change marks stay: when a plain cut at `limit` would drop a marked line,
-    the lines with marks and one line either side are kept first, then lines from the start in order while room is
-    left; each stretch left out shows as one "[... N characters with no change marks left out ...]" line. n = how many
-    stretches were left out (0: a plain cut kept every mark, or the copy has none). CA-AB-2629-2024 and CA-SB-1002-2024
-    lost their marks to the 60,000 cut (W1 2026-12-18)."""
-    if not MARK_RUN.search(text[limit:]): return text[:limit], 0
-    lines = text.split('\n')
-    marked = [i for i, l in enumerate(lines) if '[-' in l or '{+' in l or '-]' in l or '+}' in l]
-    keep, size = set(), 0
-    for i in marked:
-        for j in (i - 1, i, i + 1):
-            if 0 <= j < len(lines) and j not in keep and size + len(lines[j]) + 1 <= limit * 0.9:
-                keep.add(j); size += len(lines[j]) + 1
-    for j in range(len(lines)):
-        if j in keep: continue
-        if size + len(lines[j]) + 1 > limit * 0.9: break
-        keep.add(j); size += len(lines[j]) + 1
-    out, gap, n = [], 0, 0
-    for j, l in enumerate(lines):
-        if j in keep:
-            if gap: out.append(f'[... {gap:,} characters with no change marks left out ...]'); n += 1; gap = 0
-            out.append(l)
-        else: gap += len(l) + 1
-    if gap: out.append(f'[... {gap:,} characters left out ...]'); n += 1
-    return '\n'.join(out)[:limit], n
+    """(text, n): a copy over `limit` cut so its change marks stay: when a plain cut at `limit` would drop a mark, every
+    piece a mark run covers (all its lines, for a run over several) and one piece either side are kept first, then pieces
+    from the start in order while room is left; each stretch left out shows as one "[... N characters with no change
+    marks left out ...]" line, never inside a mark. Lines over PIECE_MAX are split, so the result is never much shorter
+    than a plain cut (review of #2319: a 70,000-character copy with no line breaks came out as 36 characters). n = how
+    many stretches were left out (0: a plain cut kept every mark). CA-AB-2629-2024 and CA-SB-1002-2024 lost their marks
+    to the 60,000 cut (W1 2026-12-18)."""
+    if not change_runs(text[limit:]): return text[:limit], 0
+    pieces = _pieces(text)
+    runs = [m.span() for m in MARK_RUN.finditer(text) if m.group(0) in set(change_runs(m.group(0)))]
+    must, r = set(), 0
+    for i, (a, b) in enumerate(pieces):
+        while r < len(runs) and runs[r][1] <= a: r += 1
+        if r < len(runs) and runs[r][0] < max(b, a + 1): must.update((i - 1, i, i + 1))
+    for (ra, rb) in runs:   # every piece a run covers, its middle lines too
+        for i, (a, b) in enumerate(pieces):
+            if a < rb and b >= ra: must.add(i)
+    must = sorted(i for i in must if 0 <= i < len(pieces))
+
+    def build(budget):
+        keep, size = set(), 0
+        for i in must:
+            ln = pieces[i][1] - pieces[i][0] + 1
+            if size + ln > budget: break
+            keep.add(i); size += ln
+        for i, (a, b) in enumerate(pieces):
+            if i in keep or size + (b - a + 1) > budget: continue
+            keep.add(i); size += b - a + 1
+        out, gap, n, last = [], 0, 0, None
+        for i, (a, b) in enumerate(pieces):
+            if i in keep:
+                if gap: out.append(f'\n[... {gap:,} characters with no change marks left out ...]\n'); n += 1; gap = 0
+                elif last is not None: out.append(text[last:a])   # the line break or space between two kept pieces
+                out.append(text[a:b]); last = b
+            else: gap += b - a + 1; last = None
+        if gap: out.append(f'\n[... {gap:,} characters left out ...]'); n += 1
+        return ''.join(out), n
+    budget = limit
+    while True:
+        out, n = build(budget)
+        if len(out) <= limit or budget < limit // 2: return out[:limit], n
+        budget -= len(out) - limit
 
 
 def full_copy(inst, bill, root=None):
@@ -596,9 +664,15 @@ def full_copy(inst, bill, root=None):
             f, stext, sib_note = sib
             other = os.path.basename(f)
             same = _version_of(other, bill) == _version_of(name, bill)
-            if not kinds:
-                text, note = stext, (f'The copy on file ({name}) shows no change marks; this is another saved copy of the same bill ({other}), '
-                                     + ('the same version, ' if same else 'which may be another version of the bill, ') + 'and it does. ' + sib_note)
+            if not kinds and same:
+                text, note = stext, (f'The copy on file ({name}) shows no change marks; this is another saved copy of the same bill '
+                                     f'({other}), the same version, and it does. ' + sib_note)
+            elif not kinds:
+                # another version: the reader is told, and the label makes it count as not this copy's text, so
+                # bill_table.words_source never takes deciding words from it (review of #2319)
+                text, note = stext, sib_note
+                label = (f'This copy is another version of this bill, saved as {other}: the copy on file ({name}) shows no change '
+                         f'marks, and this one does. Its wording may differ from the version the votes were on. ')
             elif same and _mark_kinds(stext) > kinds:
                 text, note = stext, (f'The copy on file ({name}) shows only {"added" if "{+" in text else "struck"} words; this is the same '
                                      f'version saved as {other}, which shows both struck and added words. ' + sib_note)

@@ -9,9 +9,11 @@ For each bill (default: the bills of the gun-policy answer key, --truth's `bill`
   verdict | reason
 Marks on disk are counted by this file's own detectors, not by the converter under test, over EVERY saved version of
 the bill: `<bill>.*` beside the instrument's saved copy and in each --texts folder (default the gun-policy LegiScan
-texts folder). HTML: <s>/<strike>/<del>, line-through (inline or a stylesheet class); <u>/<ins>, underline (inline, or
+texts folder); each kind (added, struck) is taken from the version that shows it most. A printed legend (South
+Carolina's "Indicates Matter Stricken" / "Indicates New Matter", Florida's CODING line) is never a mark. HTML: <s>/<strike>/<del>, line-through (inline or a stylesheet class); <u>/<ins>, underline (inline, or
 a stylesheet class on a page that also strikes by class, never a head/title class), California's `blue_text`; an
-element counts only when it holds a letter or digit. PDF: its `.marks.json` sidecar's struck/added counts. Text (.txt,
+element is counted on its own (an HTML parser), when it holds a letter or digit. PDF: the runs in its `.marks.json`
+sidecar's text. Text (.txt,
 and a PDF read with pdftotext): `{+ +}` / `[+ +]` adds and `[- -]` strikes (the `# ` header line is skipped), plus,
 only when the document prints its own legend, lines of CAPITALS in the law text as adds (Maryland, Colorado) and
 [bracketed] runs as strikes (Maryland). Colorado's dashed-through deletions are not readable from the text: the
@@ -36,6 +38,25 @@ TEXTS = os.path.join(GH, '.planning/research/s3-prep-gun-policy/stage5/legiscan/
 DEFECTS = os.path.join(HERE, 'fixtures', 'marks-reach-defects.tsv')
 
 WORDY = re.compile(r'[A-Za-z0-9]')
+# a document's printed legend is not a change: South Carolina's "Indicates Matter Stricken" / "Indicates New Matter",
+# Florida House's CODING line ("Words stricken are deletions; words underlined are additions")
+LEGEND_WORDS = re.compile(r'(?i)^\s*(?:Indicates Matter Stricken|Indicates New Matter)\s*$')
+CODING_WORDS = re.compile(r'(?i)^\s*(?:stricken|underlined)\s*$')
+
+
+def is_change(inner, line=''):
+    plain = re.sub(r'<[^>]+>', '', inner)
+    if not WORDY.search(plain) or LEGEND_WORDS.match(plain): return False
+    return not (CODING_WORDS.match(plain) and 'CODING' in line)
+
+
+def runs(text, pattern):
+    """The marked runs of `pattern` in text that are changes (not a printed legend), each judged with its own line."""
+    out = []
+    for m in re.finditer(pattern, text, re.S):
+        a = text.rfind('\n', 0, m.start()) + 1; b = text.find('\n', m.end()); b = len(text) if b < 0 else b
+        if is_change(next(g for g in m.groups() if g is not None), text[a:b]): out.append(m)
+    return out
 MD_ADD = re.compile(r'CAPITALS INDICATE MATTER ADDED TO EXISTING LAW')
 MD_DEL = re.compile(r'\[Brackets\] indicate matter deleted from existing law', re.I)
 CO_ADD = re.compile(r'Capital letters(?: or bold & italic numbers)? indicate new material added to existing law', re.I)
@@ -44,30 +65,64 @@ BOILER = re.compile(r'^\s*(?:SECTION \d|SEC\. \d|(?:HOUSE|SENATE) BILL|PAGE \d|E
 CAPS_LINE = re.compile(r'(?:\b[A-Z][A-Z\'’–-]+\b[\s,;:.()0-9–-]*){3,}')
 
 
-def _inner_has_word(s): return bool(WORDY.search(re.sub(r'<[^>]+>', '', s)))
 
 
 def html_counts(page):
-    """(add, strike) elements with a letter or digit in them, read from the markup itself."""
+    """(add, strike): each mark element (<s>/<strike>/<del>, line-through; <u>/<ins>, underline, an added-words class,
+    California's blue_text) counted on its own, read with a parser so a mark inside a <p>/<div>/<font> is seen (review
+    of #2319: a regex over outer elements swallowed them). A mark counts when its words hold a letter or digit and are
+    not a printed legend; a mark nested in a mark of the same kind is part of it."""
+    from html.parser import HTMLParser
     css = ' '.join(re.findall(r'(?is)<style[^>]*>(.*?)</style\s*>', page))
     strike_cls, under_cls = set(), set()
     for sel, body in re.findall(r'([^{}]+)\{([^}]*)\}', css):
         names = {c.lower() for c in re.findall(r'\.([\w-]+)', sel)}
         if re.search(r'(?i)line-through', body): strike_cls |= names
         elif re.search(r'(?i)text-decoration[^;]*underline', body): under_cls |= names
-    add_cls = {c for c in under_cls if not re.search(r'head|title', c)} - strike_cls if strike_cls else set()
-    add_cls |= {'blue_text'}
-    body = re.sub(r'(?is)<(script|style)\b.*?</\1\s*>', ' ', page)
-    if re.search(r'(?i)</head\s*>', body): body = re.sub(r'(?is)<head\b.*?</head\s*>', ' ', body)
-    add = strike = 0
-    for m in re.finditer(r'(?is)<(s|strike|del|u|ins|span|font|div|p)\b([^>]*)>(.*?)</\1\s*>', body):
-        tag, attrs, inner = m.group(1).lower(), m.group(2).lower(), m.group(3)
-        if not _inner_has_word(inner): continue
-        cm = re.search(r'class\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))', attrs)
-        cls = set(''.join(g or '' for g in cm.groups()).split()) if cm else set()
-        if tag in ('s', 'strike', 'del') or 'line-through' in attrs or cls & strike_cls: strike += 1
-        elif tag in ('u', 'ins') or re.search(r'text-decoration\s*:[^;"]*underline', attrs) or cls & add_cls: add += 1
-    return add, strike
+    add_cls = ({c for c in under_cls if not re.search(r'head|title', c)} - strike_cls if strike_cls else set()) | {'blue_text'}
+    hidden = {'script', 'style'} | ({'head'} if re.search(r'(?i)</head\s*>', page) else set())
+    VOID = {'br', 'img', 'hr', 'meta', 'link', 'input', 'col', 'area', 'base', 'wbr', 'source', 'track', 'param', 'embed'}
+
+    class P(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=True)
+            self.text, self.stack, self.add, self.strike, self.skip = [], [], 0, 0, 0
+
+        def handle_starttag(self, tag, attrs):
+            tag = tag.lower()
+            if tag == 'br': self.text.append('\n')
+            if tag in VOID: return
+            a = {k.lower(): (v or '') for k, v in attrs}
+            style, cls = a.get('style', '').lower(), set(a.get('class', '').lower().split())
+            kind = ('s' if tag in ('s', 'strike', 'del') or 'line-through' in style or cls & strike_cls else
+                    'a' if tag in ('u', 'ins') or re.search(r'text-decoration\s*:[^;]*underline', style) or cls & add_cls else '')
+            inside = any(k == kind for _, k, _ in self.stack) if kind else False
+            self.stack.append((tag, '' if inside else kind, len(self.text)))
+            self.skip += tag in hidden
+
+        def handle_endtag(self, tag):
+            tag = tag.lower()
+            if tag in VOID or not any(t == tag for t, _, _ in self.stack): return
+            while self.stack:
+                t, kind, start = self.stack.pop()
+                self.skip -= t in hidden
+                if kind:
+                    words, head, i = ''.join(self.text[start:]), [], start - 1
+                    while i >= 0 and '\n' not in self.text[i]: head.append(self.text[i]); i -= 1
+                    if i >= 0: head.append(self.text[i].rsplit('\n', 1)[1])
+                    line = ''.join(reversed(head)) + words   # the line the mark starts on, to the mark's end
+                    if is_change(words, line):
+                        if kind == 's': self.strike += 1
+                        else: self.add += 1
+                if t == tag: break
+            if tag in ('p', 'div', 'tr', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'table'): self.text.append('\n')
+
+        def handle_data(self, data):
+            if not self.skip: self.text.append(data)
+
+    p = P(); p.feed(re.sub(r'(?i)<(/?)title\b', r'<\1x-title', page)); p.close()
+    while p.stack: p.handle_endtag(p.stack[-1][0])
+    return p.add, p.strike
 
 
 def legend_counts(text):
@@ -89,8 +144,8 @@ def legend_counts(text):
 
 def text_counts(text):
     if text.startswith('# '): text = text.split('\n', 1)[1] if '\n' in text else ''
-    add = len([m for m in re.findall(r'\{\+(.*?)\+\}|\[\+(.*?)\+\]', text, re.S) if WORDY.search(''.join(m))])
-    strike = len([m for m in re.findall(r'\[-(.*?)-\]', text, re.S) if WORDY.search(m)])
+    add = len(runs(text, r'\{\+(.*?)\+\}|\[\+(.*?)\+\]'))
+    strike = len(runs(text, r'\[-(.*?)-\]'))
     la, ls, why = legend_counts(text)
     return add + la, strike + ls, why
 
@@ -114,8 +169,8 @@ def file_counts(f):
         return (*html_counts(page), '')
     if ext == 'pdf':
         add = strike = 0
-        try:
-            d = json.load(open(f + '.marks.json')); add, strike = int(d.get('added') or 0), int(d.get('struck') or 0)
+        try:   # the sidecar's own counts are characters and include a printed legend: count its text's runs instead
+            d = json.load(open(f + '.marks.json')); add, strike, _ = text_counts(d.get('text') or '')
         except (OSError, ValueError): pass
         r = subprocess.run(['pdftotext', '-enc', 'UTF-8', f, '-'], capture_output=True, text=True)
         la, ls, why = legend_counts(r.stdout) if r.returncode == 0 else (0, 0, '')
@@ -126,8 +181,7 @@ def file_counts(f):
 
 def prompt_counts(text):
     if not text: return 0, 0
-    return (len([m for m in re.findall(r'\{\+(.*?)\+\}', text, re.S) if WORDY.search(m)]),
-            len([m for m in re.findall(r'\[-(.*?)-\]', text, re.S) if WORDY.search(m)]))
+    return len(runs(text, r'\{\+(.*?)\+\}')), len(runs(text, r'\[-(.*?)-\]'))
 
 
 def read_defects(path):
@@ -160,16 +214,19 @@ def main():
             inst = json.load(open(paths[b]))
             rel = ((inst.get('provenance') or {}).get('saved_copy') or {}).get('path')
             saved = (rel if os.path.isabs(rel) else os.path.join(root, rel)) if rel else None
-            best = (0, 0, '', '')
+            # each kind is read from the saved version that shows it most: one version can show the adds, another the strikes
+            fa, fs, why_all = (0, ''), (0, ''), ''
             for f in disk_files(b, saved, dirs):
                 a, s, why = file_counts(f)
-                if (a > 0) + (s > 0) > (best[0] > 0) + (best[1] > 0) or ((a > 0) + (s > 0) == (best[0] > 0) + (best[1] > 0) and a + s > best[0] + best[1]):
-                    best = (a, s, os.path.basename(f), why)
+                if a > fa[0]: fa = (a, os.path.basename(f))
+                if s > fs[0]: fs = (s, os.path.basename(f))
+                why_all = why_all or why
+            best = (fa[0], fs[0], ' + '.join(dict.fromkeys(n for n in (fa[1], fs[1]) if n)), why_all)
             whole, note, _ = br.full_copy(inst, b, root)
             pa, ps = prompt_counts(whole)
             v, reasons = [], []
-            if best[0] and not pa: v.append('loss-add'); reasons.append(f'added words marked in {best[3] or best[2]} are not in the prompt')
-            if best[1] and not ps: v.append('loss-strike'); reasons.append(f'struck words marked in {best[3] or best[2]} are not in the prompt')
+            if best[0] and not pa: v.append('loss-add'); reasons.append(f'added words marked in {fa[1]} are not in the prompt')
+            if best[1] and not ps: v.append('loss-strike'); reasons.append(f'struck words marked in {fs[1]} are not in the prompt')
             if not (best[0] or best[1] or pa or ps): v.append('none'); reasons.append('no change marks on disk' + ('' if whole is not None else f'; no whole copy: {note}'))
             if not v: v.append('ok')
             if best[3]: reasons.append(best[3])
