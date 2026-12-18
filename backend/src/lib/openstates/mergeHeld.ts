@@ -520,8 +520,11 @@ export function rebaseOnPriorDeletes(plan: MergePlan, priorDeleted: Set<string>)
  * decision on the rows already held (a collision is settled by member disagreements, which the added rows could tip).
  * An added row the merge would delete (Open States holds that member's vote on the paired roll call) is not written;
  * every other added row is: a roll call Open States lacks or held back, or a member Open States leaves out of a paired
- * one. Refused: a session whose merge is not complete (a row still to delete, a stored Open States row outside the
- * plan, or a plan Open States row not stored), and an added row of a person who already holds LegiScan rows in it.
+ * one. An added row on a roll call roll-call-copies.tsv lists as a LegiScan copy is not written either (`onCopy`): the
+ * merge deletes copy rows, and planMerge has asserted the copy is the same roll call as the one it copies, with the same
+ * voters, so the member's row on that roll call stands for it (ME 131/132, task 57, 2026-12-18). Refused: a session
+ * whose merge is not complete (a row still to delete, a stored Open States row outside the plan, or a plan Open States
+ * row not stored), and an added row of a person who already holds LegiScan rows in it.
  * Pure. Never deletes, never overwrites.
  */
 export interface AddOnlyInput extends MergeInput {
@@ -536,8 +539,10 @@ export interface AddOnlyPlan {
   adds: LsVoteRow[];
   /** Added rows not written: Open States holds the member's vote on the paired roll call. */
   replacedByOs: LsVoteRow[];
-  perPerson: Map<string, { adds: number; replacedByOs: number; onPaired: number }>;
-  counts: { addRows: number; adds: number; addsOnPaired: number; replacedByOs: number; pairedExact: number; heldBack: number; lsKeptNow: number };
+  /** Added rows not written: on a listed LegiScan copy; the member's row on the roll call it copies stands for it. */
+  onCopy: LsVoteRow[];
+  perPerson: Map<string, { adds: number; replacedByOs: number; onPaired: number; onCopy: number }>;
+  counts: { addRows: number; adds: number; addsOnPaired: number; replacedByOs: number; onCopy: number; pairedExact: number; heldBack: number; lsKeptNow: number };
 }
 export function planAddOnly(inp: AddOnlyInput): AddOnlyPlan {
   const { addRows, priorDeleted, osStoredKeys, ...merge } = inp;
@@ -578,24 +583,24 @@ export function planAddOnly(inp: AddOnlyInput): AddOnlyPlan {
   const pairsNow = new Map(withAdds.pairs);
   if (fullBase.pairs.some(([os, ls]) => pairsNow.get(os) !== ls)) changed.push('roll calls paired');
   if (changed.length) throw new Error(`add-only: the added rows change the merge's decisions on rows already held (${changed.join(', ')}); not an add-only case`);
-  if (withAdds.lsCopyDeletes.some((id) => addIds.has(id))) throw new Error('add-only: an added row is on a roll call roll-call-copies.tsv lists as a copy');
+  const copyWith = new Set(withAdds.lsCopyDeletes);
 
   const deletedWith = new Set(withAdds.lsDeletes);
   const pairedLs = new Set(withAdds.pairs.map(([, ls]) => ls));
-  const adds: LsVoteRow[] = [], replacedByOs: LsVoteRow[] = [];
-  const perPerson = new Map<string, { adds: number; replacedByOs: number; onPaired: number }>();
+  const adds: LsVoteRow[] = [], replacedByOs: LsVoteRow[] = [], onCopy: LsVoteRow[] = [];
+  const perPerson = new Map<string, { adds: number; replacedByOs: number; onPaired: number; onCopy: number }>();
   let addsOnPaired = 0;
   for (const r of addRows) {
-    const t = perPerson.get(r.politicianId) ?? { adds: 0, replacedByOs: 0, onPaired: 0 };
-    if (deletedWith.has(r.id)) { replacedByOs.push(r); t.replacedByOs++; } else {
+    const t = perPerson.get(r.politicianId) ?? { adds: 0, replacedByOs: 0, onPaired: 0, onCopy: 0 };
+    if (copyWith.has(r.id)) { onCopy.push(r); t.onCopy++; } else if (deletedWith.has(r.id)) { replacedByOs.push(r); t.replacedByOs++; } else {
       adds.push(r); t.adds++;
       if (pairedLs.has(r.externalVoteId)) { t.onPaired++; addsOnPaired++; }
     }
     perPerson.set(r.politicianId, t);
   }
   return {
-    adds, replacedByOs, perPerson,
-    counts: { addRows: addRows.length, adds: adds.length, addsOnPaired, replacedByOs: replacedByOs.length, pairedExact: fullBase.counts.pairedExact,
+    adds, replacedByOs, onCopy, perPerson,
+    counts: { addRows: addRows.length, adds: adds.length, addsOnPaired, replacedByOs: replacedByOs.length, onCopy: onCopy.length, pairedExact: fullBase.counts.pairedExact,
       heldBack: fullBase.heldBackOsRollCalls.length, lsKeptNow: base.counts.lsKept },
   };
 }

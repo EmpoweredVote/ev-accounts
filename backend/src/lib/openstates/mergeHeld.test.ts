@@ -329,7 +329,7 @@ describe('planAddOnly (people linked to LegiScan after the merge; ADR 0010 § 3a
     ] });
     expect(plan.adds.map((r) => r.externalVoteId)).toEqual(['legiscan-2']);
     expect(plan.replacedByOs.map((r) => r.externalVoteId)).toEqual(['legiscan-1']);
-    expect(plan.perPerson.get('N')).toEqual({ adds: 1, replacedByOs: 1, onPaired: 0 });
+    expect(plan.perPerson.get('N')).toEqual({ adds: 1, replacedByOs: 1, onPaired: 0, onCopy: 0 });
   });
 
   it('writes a member Open States leaves out of a paired roll call (the supplement)', () => {
@@ -346,6 +346,34 @@ describe('planAddOnly (people linked to LegiScan after the merge; ADR 0010 § 3a
     const plan = planAddOnly({ ...merge, lsVotes: merge.lsVotes.filter((r) => r.politicianId !== 'A'), priorDeleted: new Set(), osStoredKeys,
       addRows: aRows.map((r) => ({ ...r, id: `add:${r.id}` })) });
     expect(plan.adds.map((r) => r.externalVoteId)).toEqual(kept.map((r) => r.externalVoteId));
+  });
+
+  // ME 131/132 (task 57, 2026-12-18): roll-call-copies.tsv lists legiscan-3 as a copy of legiscan-2. The merge deleted A's
+  // row on the copy; a person linked after it brings a row on each from the dataset.
+  const copyWorld = () => {
+    const { merge, add } = world();
+    const committee = { voteQuestion: 'House Committee', voteDate: '2025-02-01', yeaCount: 9 };
+    const m = { ...merge, lsVotes: [...merge.lsVotes, lsVote('legiscan-3', 'b1', 'A', 'yea', committee)], lsCopies: new Map([['legiscan-3', 'legiscan-2']]) };
+    const first = planMerge(m);
+    expect(first.lsCopyDeletes).toHaveLength(1);
+    const priorDeleted = new Set([...first.lsDeletes, ...first.lsCopyDeletes]);
+    const osStoredKeys = new Set(first.osWrites.map((w) => `${w.vote.externalVoteId}|${w.vote.politicianId}`));
+    return { m, priorDeleted, osStoredKeys, add, committee };
+  };
+
+  it('does not write an added row on a listed copy: the same member\'s row on the roll call it copies stands for it', () => {
+    const { m, priorDeleted, osStoredKeys, add, committee } = copyWorld();
+    const plan = planAddOnly({ ...m, priorDeleted, osStoredKeys, addRows: [add('legiscan-2', 'N', committee), add('legiscan-3', 'N', committee)] });
+    expect(plan.adds.map((r) => r.externalVoteId)).toEqual(['legiscan-2']);
+    expect(plan.onCopy.map((r) => r.externalVoteId)).toEqual(['legiscan-3']);
+    expect(plan.perPerson.get('N')).toEqual({ adds: 1, replacedByOs: 0, onPaired: 0, onCopy: 1 });
+    expect(plan.counts.onCopy).toBe(1);
+  });
+
+  it('still refuses an added row on a listed copy when the member has no row on the roll call it copies', () => {
+    // planMerge's copy check (same roll call: same voters) refuses before planAddOnly sees it.
+    const { m, priorDeleted, osStoredKeys, add, committee } = copyWorld();
+    expect(() => planAddOnly({ ...m, priorDeleted, osStoredKeys, addRows: [add('legiscan-3', 'N', committee)] })).toThrow(/legiscan-3 is not the same roll call as legiscan-2/);
   });
 
   it('refuses a person who already holds LegiScan rows in the session', () => {
