@@ -2259,6 +2259,28 @@ def spot_audit_is_blind_sealed_and_needs_both_reads(t):
 
 
 @check
+def a_twin_audited_later_reopens_the_earlier_twin(t):
+    """Deferred minor m13 (2026-12-16), fixed 2026-12-18: identical-text twins were compared only when both had judge
+    reads at the same load. A twin loaded first was decided alone; when its twin came later and read otherwise, the later
+    one went unsettled but the earlier stayed decided and scored. Now the earlier twin is reopened (a new audit row,
+    unsettled), and spot score reads each bill's last audit row."""
+    B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    P, S, S5, T, R, D, p = spot_applied(t, (B2, B6)); X = f'{t}/spot'
+    paths = {os.path.basename(f)[:-5]: f for f in glob.glob(f'{S}/**/*.json', recursive=True)}
+    i6 = json.load(open(paths[B6])); i6['operative_text'] = json.load(open(paths[B2]))['operative_text']; json.dump(i6, open(paths[B6], 'w'))
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    assert go('prepare', '--no-models').returncode == 0
+    audit_judges(X, {B2: ('rung 3', 'rung 3')}); assert go('load').returncode == 0
+    led = lambda: [json.loads(l) for l in open(f'{X}/ledger.jsonl')]
+    assert [e['status'] for e in led() if e['kind'] == 'audit' and e['bill'] == B2] == ['decided'], 'B2 alone: decided'
+    audit_judges(X, {B6: ('rung 2', 'rung 2')}); assert go('load').returncode == 0
+    b2 = [e for e in led() if e['kind'] == 'audit' and e['bill'] == B2]; b6 = [e for e in led() if e['kind'] == 'audit' and e['bill'] == B6]
+    assert b6[-1]['status'] == 'unsettled' and b2[-1]['status'] == 'unsettled' and B6 in b2[-1]['why'], (b2, b6)
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert 'unsettled audits (not scored): 2' in q.stdout, q.stdout
+
+
+@check
 def spot_score_uses_the_exam_truth_source(t):
     """Spec 2026-12-17: with exam.json `truth: audit`, spot score compares each sealed decision with its sealed audit
     answer, prints unsettled audits apart and never scores them, ignores a row Chris settled, records the verdict at 20

@@ -293,7 +293,9 @@ def spot_audit(X, prof, entries, tables):
                 got = [rd(j) for j in js]
                 if None in got: print(f'{b}: a judge file is not a JSON object yet: waiting, not sealed'); continue
                 reads[b] = got
-        n = 0
+        n, latest = 0, {}
+        for e in entries:
+            if e.get('kind') == 'audit': latest[e['bill']] = e
         for b, (r1, r2) in reads.items():
             if b in done: continue
             tw = {o: (reads[o][0].get('answer') if _panel.norm(reads[o][0].get('answer')) == _panel.norm(reads[o][1].get('answer')) else 'split')
@@ -301,6 +303,14 @@ def spot_audit(X, prof, entries, tables):
             d = _panel.settle(r1, r2, tw)
             shadow.append(X, {'kind': 'audit', 'bill': b, 'answer': d['answer'], 'status': d['status'], 'why': d['why'], 'models': ex['audit_models']}); n += 1
             print(f'{b}: {d["status"]} {d["answer"] or ""} ({d["why"]})')
+            # a twin decided at an earlier load is reopened when this one reads otherwise (m13, fixed 2026-12-18)
+            mine = r1.get('answer') if _panel.norm(r1.get('answer')) == _panel.norm(r2.get('answer')) else 'split'
+            for o in twins.get(b, []):
+                last = latest.get(o)
+                if last and last.get('status') == 'decided' and (mine == 'split' or _panel.norm(mine) != _panel.norm(last.get('answer'))):
+                    e = {'kind': 'audit', 'bill': o, 'answer': None, 'status': 'unsettled', 'models': ex['audit_models'],
+                         'why': f'reopened: {b}, with the same text, was audited later and reads {mine}'}
+                    shadow.append(X, e); latest[o] = e; print(f'{o}: reopened, unsettled ({e["why"]})')
         waiting = sorted(b for b in seals if b not in reads and b not in done)
         print(f'sealed {n} audit answer(s)' + (f'; {len(waiting)} still without both judge reads' if waiting else '')); return
     die('usage: checker.py spot audit prepare|load --profile <json> --tables <json,...> [--spot-root <dir>] [--store <dir>] [--no-models]')
@@ -462,7 +472,10 @@ def spot():
     ex = json.load(open(os.path.join(X, 'exam.json'))) if os.path.exists(os.path.join(X, 'exam.json')) else {}
     stratum = {b: e.get('stratum') for b, e in seals}
     if ex.get('truth') == 'audit':   # spec 2026-12-17: the sealed audit answer is the reference; Chris is not asked
-        audits = [e for e in entries if e.get('kind') == 'audit' and e['bill'] in stratum]
+        last = {}
+        for e in entries:
+            if e.get('kind') == 'audit' and e['bill'] in stratum: last[e['bill']] = e   # a reopened twin's last row wins (m13)
+        audits = list(last.values())
         unsettled = [e['bill'] for e in audits if e.get('status') != 'decided']
         rows = [(e['bill'], e['answer'], None) for e in audits if e.get('status') == 'decided']
         at = {e['bill']: e['at'] for e in audits}
