@@ -2017,6 +2017,51 @@ def audit_folder(t):
 
 
 @check
+def held_audit_seals_held_answers_by_gate_in_a_folder_of_its_own(t):
+    """2026-12-18 (measure the holds): `spot seal-held` seals each held decision that has an answer, as stratum
+    held-<gate>, in a held-audit folder (exam.json held: true); a hold without an answer (cannot-read, an unsettled
+    split) and every applied bill are left out. The pass folder's `seal` and `score` refuse a held folder, and
+    `seal-held` refuses a pass folder, so the two measurements never mix."""
+    P, S, S5, T, R, D, p = spot_applied(t, ())
+    lines = {'XX-HB-2-2025': {'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'hold', 'held_by': 'G1', 'decided_by': 'panel', 'g0': {'kind': 'abstain'}},
+             'XX-HB-6-2025': {'bill': 'XX-HB-6-2025', 'answer': None, 'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'split'}}}
+    open(f'{D}/decisions.jsonl', 'w').write(''.join(json.dumps(v) + '\n' for v in lines.values()))
+    H = f'{t}/held'
+    q = run('checker.py', 'spot', 'seal-held', '--profile', P, '--dir', D, '--spot-root', H, ok=False); assert q.returncode == 0, (q.stdout, q.stderr)
+    assert ledger_stratum(H) == {'XX-HB-2-2025': 'held-G1'}, ledger_stratum(H)
+    assert json.load(open(f'{H}/exam.json')).get('held') is True and json.load(open(f'{H}/sealed/XX-HB-2-2025/decision.json'))['answer'] == 'rung 3'
+    for args in (('seal', '--dir', D), ('score', '--tables', T)):
+        q = run('checker.py', 'spot', *args, '--profile', P, '--spot-root', H, ok=False)
+        assert q.returncode == 2 and 'held-audit folder' in q.stderr, (args, q.stdout, q.stderr)
+    X = f'{t}/pass'; os.makedirs(X); shadow_module().append(X, {'kind': 'seal', 'bill': 'XX-HB-9-2025', 'stratum': 'before-switch', 'files': {}})
+    q = run('checker.py', 'spot', 'seal-held', '--profile', P, '--dir', D, '--spot-root', X, ok=False)
+    assert q.returncode == 2 and 'not a held-audit folder' in q.stderr, (q.stdout, q.stderr)
+
+
+@check
+def score_held_counts_each_gates_holds_against_the_audit(t):
+    """`spot score-held`: per gate and route, a hold whose answer the audit reads otherwise stopped a wrong answer, one
+    the audit reads the same held a right answer, an unsettled audit is counted apart; nothing is written to the
+    pass folder's answered/misses files. The count line names every bill (rows scanned, not only hits)."""
+    P, T, X, seal = audit_folder(t)
+    ex = json.load(open(f'{X}/exam.json')); json.dump({**ex, 'held': True}, open(f'{X}/exam.json', 'w'))
+    seal('XX-HB-201-2025', 'rung 3', 'rung 4', 'held-G1'); seal('XX-HB-202-2025', 'rung 3', 'rung 3', 'held-G1')
+    seal('XX-HB-203-2025', 'no-rung', 'no-rung', 'held-G3')
+    os.makedirs(f'{X}/sealed/XX-HB-204-2025'); json.dump({'answer': 'rung 2', 'result': 'hold', 'decided_by': 'panel'}, open(f'{X}/sealed/XX-HB-204-2025/decision.json', 'w'))
+    sh = shadow_module(); sh.append(X, {'kind': 'seal', 'bill': 'XX-HB-204-2025', 'stratum': 'held-G3', 'files': {}})
+    sh.append(X, {'kind': 'audit', 'bill': 'XX-HB-204-2025', 'answer': None, 'status': 'unsettled', 'why': 'w'})
+    q = run('checker.py', 'spot', 'score-held', '--profile', P, '--spot-root', X, ok=False); assert q.returncode == 0, (q.stdout, q.stderr)
+    assert 'G1 readers: 2 held: 1 stopped a wrong answer, 1 held a right answer, 0 unsettled' in q.stdout, q.stdout
+    assert 'G3 readers: 1 held: 0 stopped a wrong answer, 1 held a right answer, 0 unsettled' in q.stdout, q.stdout
+    assert 'G3 panel: 1 held: 0 stopped a wrong answer, 0 held a right answer, 1 unsettled' in q.stdout, q.stdout
+    assert 'XX-HB-201-2025 G1 readers rung 3 audit rung 4: stopped a wrong answer' in q.stdout, q.stdout
+    assert not os.path.exists(f'{X}/misses.tsv') and not os.path.exists(f'{X}/answered.tsv'), os.listdir(X)
+    os.remove(f'{X}/exam.json'); json.dump({**ex}, open(f'{X}/exam.json', 'w'))
+    q = run('checker.py', 'spot', 'score-held', '--profile', P, '--spot-root', X, ok=False)
+    assert q.returncode == 2 and 'not a held-audit folder' in q.stderr, (q.stdout, q.stderr)
+
+
+@check
 def score_reports_panel_apart_and_verdicts_from_panel_only(t):
     """The panel stratum is scored on its own line, its verdict recorded once at 20 `panel` audits (19 to pass) with
     stratum panel; `before-switch-panel` audits never count toward it, and the readers' verdict is untouched."""

@@ -667,6 +667,60 @@ def panel():
 
 # ---- the blind spot-check (spec 5.2) ----
 
+HELD_OUTCOMES = ('stopped a wrong answer', 'held a right answer', 'unsettled')
+
+
+def held_outcome(answer, audit):
+    """What one hold did, read against its audit line (None: not audited yet)."""
+    if audit is None: return None
+    if audit.get('status') != 'decided': return 'unsettled'
+    return 'held a right answer' if audit.get('answer') == answer else 'stopped a wrong answer'
+
+
+def spot_held(X, prof, sub, held_folder):
+    """Measure the HOLDS (2026-12-18): the pass audit measures only bills the checker lets through. `seal-held` seals
+    every held decision of --dir that has an answer (a cannot-read or an unsettled split has none) as stratum
+    held-<gate> in a folder of its own (exam.json held: true; default <spot root>-held); `spot audit prepare|load`
+    then audit those seals blind, as they audit passes; `score-held` reads, per gate and route (readers | panel),
+    how many holds stopped a wrong answer, held a right one, or wait unsettled. It scores nothing, writes no
+    misses or answered file and records no verdict: a hold is not an applied answer."""
+    import shadow
+    entries = shadow.ledger(X) if os.path.exists(os.path.join(X, 'ledger.jsonl')) else []
+    if not held_folder and (entries or sub == 'score-held'):
+        die(f'{X} is not a held-audit folder (no exam.json held: true): held decisions are measured in their own folder, '
+            f'never beside the pass audit')
+    if sub == 'seal-held':
+        D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
+        ex = shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
+        if ex.get('held') is not True:
+            json.dump({**ex, 'held': True, 'held_note': 'measures held decisions against the audit panel; never scored as applied answers'},
+                      open(os.path.join(X, 'exam.json'), 'w'), indent=1)
+        n, skipped = 0, []
+        for b, d in sorted(read_decisions(D).items()):
+            if d['result'] != 'hold': continue
+            if not d.get('answer') or d['answer'] in ('cannot-read', 'ask-chris'): skipped.append(f'{b} ({d["held_by"]}, no answer)'); continue
+            try: shadow.seal_decision(X, D, b, d, f'held-{d["held_by"]}'); n += 1
+            except ValueError as e: print(f'not sealed {b}: {e}')
+        print(f'sealed {n} held decision(s) in {X}' + (f'; left out {len(skipped)}: {", ".join(skipped)}' if skipped else '')); return
+    bad = shadow.check_files(X, entries)
+    if bad: die('the sealed files do not match their seals:\n  ' + '\n  '.join(bad))
+    last = {}
+    for e in entries:
+        if e.get('kind') == 'audit': last[e['bill']] = e
+    tally = {}
+    for b, s in sorted(shadow.sealed_bills(entries).items()):
+        d = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
+        gate, route = s['stratum'].replace('held-', ''), d.get('decided_by') or 'readers'
+        out = held_outcome(d['answer'], last.get(b))
+        a = last.get(b) or {}
+        print(f'{b} {gate} {route} {d["answer"]} audit {a.get("answer") or a.get("status") or "-"}: {out or "not audited yet"}')
+        tally.setdefault((gate, route), []).append(out)
+    for (gate, route), outs in sorted(tally.items()):
+        c = {k: outs.count(k) for k in HELD_OUTCOMES}
+        print(f'{gate} {route}: {len(outs)} held: ' + ', '.join(f'{c[k]} {k}' for k in HELD_OUTCOMES)
+              + (f' ({outs.count(None)} not audited yet)' if None in outs else ''))
+
+
 def spot():
     import shadow
     sub = sys.argv[2] if len(sys.argv) > 2 else ''
@@ -676,6 +730,10 @@ def spot():
         rows = _tsv(os.path.join(X, 'misses.tsv'))
         if not any(r['bill'] == b for r in rows): die(f'{b} is not a spot-check miss in {X}/misses.tsv')
         _write_misses(X, mark_fixed(rows, b, lesson, commit)); print(f'{b}: lesson {lesson}, fix {commit}'); return
+    held_folder = os.path.exists(os.path.join(X, 'exam.json')) and json.load(open(os.path.join(X, 'exam.json'))).get('held') is True
+    if sub in ('seal-held', 'score-held'): return spot_held(X, prof, sub, held_folder)
+    if held_folder and sub in ('seal', 'score'):
+        die(f'{X} is a held-audit folder (exam.json held: true): use spot seal-held | score-held there; the pass audit lives in its own folder')
     if sub == 'seal':   # a record-only run: every decision that would apply, sealed as `before-switch` (scored apart)
         D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
         n = 0
