@@ -198,6 +198,18 @@ def read_defects(path):
     return out
 
 
+def legend_verdict(v, reasons, why_all, whole, pa, ps):
+    """D27: a copy in its own printed style is passed through, its legend quoted. own-style is added BESIDE a real loss
+    (loss-add / loss-strike stay), and a prompt that shows our own marks but no legend (it was built from another,
+    marked copy) is not a legend loss (third review of #2319)."""
+    if not why_all.startswith('legend'): return v, reasons
+    shown = bool(whole) and bool(MD_ADD.search(whole) or CO_ADD.search(whole) or MD_DEL.search(whole))
+    if not shown and (pa or ps): return v, reasons
+    v = [k for k in v if k not in ('ok', 'none')] + (['own-style'] if shown else ['loss-legend'])
+    reasons = ['own-style marks; not converted' if shown else "the document's own legend is not in the prompt"] + reasons
+    return v, reasons
+
+
 def main():
     bills = [a for a in sys.argv[1:] if re.match(r'^[A-Z]{2}-', a)]
     if opt('--bills'): bills += [x for x in open(opt('--bills')).read().split() if x]
@@ -232,10 +244,7 @@ def main():
             if best[1] and not ps: v.append('loss-strike'); reasons.append(f'struck words marked in {fs[1]} are not in the prompt')
             if not (best[0] or best[1] or pa or ps): v.append('none'); reasons.append('no change marks on disk' + ('' if whole is not None else f'; no whole copy: {note}'))
             if not v: v.append('ok')
-            if why_all.startswith('legend'):   # D27: a copy in its own printed style is passed through, its legend quoted
-                shown = bool(whole) and bool(MD_ADD.search(whole) or CO_ADD.search(whole) or MD_DEL.search(whole))
-                v = ['own-style'] if shown else ['loss-legend']
-                reasons.insert(0, 'own-style marks; not converted' if shown else "the document's own legend is not in the prompt")
+            v, reasons = legend_verdict(v, reasons, why_all, whole, pa, ps)
             if best[3]: reasons.append(best[3])
             if whole is None and v != ['none']: reasons.append(f'no whole copy: {note}')
             print(f'{b}\t{best[0]}\t{best[1]}\t{best[2] or "-"}\t{pa}\t{ps}\t{len(whole or "")}\t{",".join(v)}\t{"; ".join(reasons)}')

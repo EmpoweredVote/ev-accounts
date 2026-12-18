@@ -3758,6 +3758,58 @@ def bill_readers_own_style_copies_pass_through_with_their_legend(t):
 
 
 @check
+def bill_readers_cut_fill_never_opens_a_multi_piece_mark(t):
+    """Third review of #2319 (1): after the whole units, the fill loop added any piece that fit, so a multi-line struck
+    run whose unit had no room could come out as its first piece, an open "[-(b) a person may", then a gap line. A mark
+    that spans several pieces is added whole in the fill, or not at all."""
+    br = _load_tool('bill_readers')
+    run_ = '[-(b) a person may\n' + ''.join(f'struck line {i} of the old law ' + 'w' * 30 + '\n' for i in range(5)) + 'end of the old subsection-]'
+    head = '\n'.join(f'({i}) the sheriff [-may-] {{+shall+}} keep record {i} ' + 'x' * 40 for i in range(1200))
+    bad = []
+    for pad in range(0, 80, 4):   # vary what is left of the budget when the fill reaches the run
+        text = 'p' * pad + '\n' + head + '\n' + run_ + '\nafter.\n'
+        out = br._cut_keeping_marks(text, 60_000)[0]
+        if out.count('[-') != out.count('-]') or ('[-(b) a person may' in out) != ('end of the old subsection-]' in out): bad.append(pad)
+    assert not bad, ('a multi-piece mark was opened by the fill', bad)
+
+
+@check
+def marks_reach_own_style_keeps_a_real_loss(t):
+    """Third review of #2319 (2): when a bill had a printed-legend file on disk, the gate replaced its verdict with
+    own-style / loss-legend, throwing away a loss-add or loss-strike already found; and a prompt carrying our own marks
+    from another copy was rated loss-legend. own-style is added beside a real loss, and a prompt that shows our marks
+    but no legend is not a legend loss."""
+    mr = _load_tool('marks_reach')
+    legend_prompt = 'Legend printed in this copy: "CAPITALS INDICATE MATTER ADDED TO EXISTING LAW."\n\nTHE CHIEF SHALL.'
+    v, r = mr.legend_verdict(['loss-add'], ['added words marked in x.pdf are not in the prompt'], 'legend: capitals', legend_prompt, 0, 2)
+    assert v == ['loss-add', 'own-style'], v
+    v, r = mr.legend_verdict(['ok'], [], 'legend: capitals', legend_prompt, 0, 0)
+    assert v == ['own-style'], v
+    v, r = mr.legend_verdict(['ok'], [], 'legend: capitals', 'The chief [-may-] {+shall+} issue.', 3, 3)
+    assert v == ['ok'], ('our own marks from another copy are not a legend loss', v)
+    v, r = mr.legend_verdict(['none'], [], 'legend: capitals', 'The chief shall issue.', 0, 0)
+    assert v == ['loss-legend'], v
+
+
+@check
+def bill_readers_own_style_copy_is_not_swapped_for_a_marked_sibling(t):
+    """Third review of #2319 (3): an own-style copy (D27) shows no {+ +}/[- -] marks, so full_copy swapped it for any
+    marked sibling, and the legend and capitals the note promised were gone. An own-style copy is kept as it is."""
+    br = _load_tool('bill_readers')
+    os.makedirs(t)
+    md = ('as follows:\nTHE CHIEF SHALL ISSUE A PERMIT.\nCAPITALS INDICATE MATTER ADDED TO EXISTING LAW.\n'
+          '[Brackets] indicate matter deleted from existing law.\n')
+    open(f'{t}/XX-HB-9-2025.first_reader.txt', 'w').write(md)
+    open(f'{t}/XX-HB-9-2025.third_reader.htm', 'w').write('<p>The chief <u>shall</u> issue a permit.</p>')
+    text, note, label = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/XX-HB-9-2025.first_reader.txt'}}}, 'XX-HB-9-2025')
+    assert text.startswith('Legend printed in this copy:') and 'THE CHIEF SHALL ISSUE' in text and not label, (label, note, text[:200])
+    os.remove(f'{t}/XX-HB-9-2025.first_reader.txt')   # control: a plain copy with no legend still gives way to the marked sibling
+    open(f'{t}/XX-HB-9-2025.first_reader.txt', 'w').write('as follows:\nThe chief may issue a permit.\n')
+    text, note, label = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/XX-HB-9-2025.first_reader.txt'}}}, 'XX-HB-9-2025')
+    assert '{+shall+}' in text, (note, text[:200])
+
+
+@check
 def bill_readers_read_south_carolinas_scinsert_and_scstrike_classes(t):
     """2026-12-18: South Carolina's saved pages mark changes with the classes `scinsert` (added) and `scstrike` (struck).
     They were read only through the page's stylesheet, and only when it also defined a striking class: a page whose

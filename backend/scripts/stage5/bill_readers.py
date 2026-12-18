@@ -535,8 +535,8 @@ def _pieces(text):
 def _cut_keeping_marks(text, limit):
     """(text, n, dropped): a copy over `limit` cut so its change marks stay. When a plain cut at `limit` would drop or
     split a mark (any change run ending past `limit`), the copy is cut into pieces (_pieces) and kept in units: all the
-    pieces one mark run covers, with one piece either side, are kept whole or not at all; then unmarked pieces from the
-    start, in order, while room is left. Each stretch left out shows as one line, "[... N characters with no change
+    pieces one mark run covers, with one piece either side, are kept whole or not at all; then the other pieces from the
+    start, in order, while room is left (a mark over several pieces only whole). Each stretch left out shows as one line, "[... N characters with no change
     marks left out ...]", or "[... N characters left out, including change marks ...]" when a mark had no room; the cut
     is made at piece edges, never inside a mark or a gap line. n = stretches left out, dropped = those holding marks
     (0, 0: a plain cut kept every mark). CA-AB-2629-2024 and CA-SB-1002-2024 lost their marks to the 60,000 cut (W1
@@ -546,7 +546,7 @@ def _cut_keeping_marks(text, limit):
     if not any(e > limit for _, e in spans): return text[:limit], 0, 0
     pieces = _pieces(text)
     marked = [False] * len(pieces)
-    units, j = [], 0
+    units, groups, j = [], [], 0
     for ra, rb in spans:
         while j < len(pieces) and pieces[j][1] < ra: j += 1
         k = j
@@ -554,6 +554,10 @@ def _cut_keeping_marks(text, limit):
         lo, hi = max(0, j - 1), min(len(pieces) - 1, max(k - 1, j) + 1)
         if units and lo <= units[-1][1] + 1: units[-1][1] = max(units[-1][1], hi)
         else: units.append([lo, hi])
+        if k - 1 > j:   # a run over several pieces: the fill adds them all or none (third review of #2319)
+            if groups and j <= groups[-1][1]: groups[-1][1] = max(groups[-1][1], k - 1)
+            else: groups.append([j, k - 1])
+    group_of = {i: g for g in groups for i in range(g[0], g[1] + 1)}
     size_of = lambda i: pieces[i][1] - pieces[i][0] + 1
 
     def build(budget):
@@ -561,8 +565,16 @@ def _cut_keeping_marks(text, limit):
         for lo, hi in units:
             ln = sum(size_of(i) for i in range(lo, hi + 1))
             if size + ln <= budget: keep.update(range(lo, hi + 1)); size += ln
-        for i in range(len(pieces)):
+        i = 0
+        while i < len(pieces):
+            g = group_of.get(i)
+            if g:
+                rest = [x for x in range(g[0], g[1] + 1) if x not in keep]
+                ln = sum(size_of(x) for x in rest)
+                if size + ln <= budget: keep.update(rest); size += ln
+                i = g[1] + 1; continue
             if i not in keep and size + size_of(i) <= budget: keep.add(i); size += size_of(i)
+            i += 1
         out, gap, has, n, dropped, last = [], 0, False, 0, 0, None
         for i, (a, b) in enumerate(pieces + [(len(text), len(text))]):
             if i == len(pieces) or i in keep:
@@ -609,7 +621,8 @@ def full_copy(inst, bill, root=None):
     text, note = _read_copy(path)
     if text is None: return None, note, ''
     kinds = _mark_kinds(text)
-    if kinds < 2:
+    own = text.startswith('Legend printed in this copy:')   # D27: an own-style copy is kept, never swapped (third review of #2319)
+    if kinds < 2 and not own:
         sib = marked_sibling(path, bill)
         if sib:
             f, stext, sib_note = sib
