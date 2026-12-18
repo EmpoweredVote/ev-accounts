@@ -4,13 +4,18 @@
 -- first; eight tampered copies watched failing at the intended guard (wrong surname; person not seated; id held by
 -- another; person holds another id; 7 rows staged; name rows not upgraded -> POST; rows written as 'name' -> POST;
 -- Stewart's row changed -> POST Stewart). Logs: 57-me-pt2/controls/.
--- 🔴 FILL NOT RUN. openstates-merge.ts --add-only refuses both sessions, for reasons that predate this migration:
---   131: "the merge of this session is not complete (533 row(s) still to delete)". Joseph C. Perry (07dea81a, LegiScan
---        8768) was given a manual Open States id on 2026-12-09, after the last 131 merge; a merge re-run would replace
---        his 533 LegiScan votes with the 533 Open States ones (0 disagreements). Waits for Chris's yes.
---   132: "an added row is on a roll call roll-call-copies.tsv lists as a copy" (also with --control on the two people
---        already linked): planAddOnly has no rule for a dataset row on a listed LegiScan copy. Needs a code change.
--- The eight members' Open States votes are held in both sessions either way (57-me-pt2/votes-before.txt).
+-- FILL (2026-12-18, Chris's yes), from the dataset folders on disk, no LegiScan query; files in 57-me-pt2/:
+--   131 merge re-run first: Joseph C. Perry (07dea81a, LegiScan 8768) got a manual Open States id 2026-12-09, after the
+--       last merge; the re-run replaced his 533 LegiScan votes with the 533 Open States ones (0 disagreements, 0
+--       LegiScan votes lost; session 78,956 votes before and after). Deleted rows: rollback-ME-131-perry-rerun.jsonl.
+--   add-only needed one planner change (mergeHeld.ts planAddOnly, same PR): a dataset row on a LegiScan roll call
+--       roll-call-copies.tsv lists as a copy is not written (the merge deletes copy rows; the member's row on the roll
+--       call it copies stands for it). Controls: Schmersal-Burgess 131 20/20 and Harriman 132 198/198 reproduced.
+--   131 add-only, Faulkingham, Gattine, Theriault, Landry: +78 LegiScan votes (19/20/20/19; each now 553 = Open States
+--       + LegiScan, as Schmersal-Burgess). Curry LEFT OUT: his rows change a pairing decision the merge made
+--       ("change the merge's decisions ... roll calls paired"); his 607 Open States votes are held.
+--   132 add-only, Faulkingham, Curry, Gattine, Ray: +1 LegiScan vote (Curry); the rest are held from Open States.
+--   Inserted ids: rollback-ME-131-addonly.jsonl, rollback-ME-132-addonly.jsonl. Counts: votes-before/after.txt.
 --
 -- =============================================================================
 -- CA_0756: LegiScan ids for 8 returning Maine legislators (131st/132nd), by seat
