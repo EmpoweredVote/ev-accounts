@@ -1989,6 +1989,84 @@ def reverse_reopens_a_panel_row_on_the_judge_rulings(t):
     assert 'reopened' not in p.stdout and json.load(open(T))['bills']['XX-HB-4-2025'].get('settled_by') == 'checker', p.stdout
 
 
+def ledger_stratum(X):
+    return {e['bill']: e.get('stratum') for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'seal'}
+
+
+@check
+def seal_panel_bills_under_their_own_stratum(t):
+    """Spec 2026-12-18: a panel-decided bill is sealed in its own stratum: `before-switch-panel` in a record-only run,
+    `panel` when applied after the switch, and always sealed (every panel bill is audited until its verdict passes)."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 2'}])
+    assert decisions(D)['XX-HB-4-2025']['result'] == 'apply', decisions(D)['XX-HB-4-2025']
+    q = run('checker.py', 'spot', 'seal', '--profile', P, '--dir', D, '--spot-root', f'{t}/spot', ok=False); assert q.returncode == 0, (q.stdout, q.stderr)
+    assert ledger_stratum(f'{t}/spot') == {'XX-HB-2-2025': 'before-switch', 'XX-HB-4-2025': 'before-switch-panel'}, ledger_stratum(f'{t}/spot')
+    P, S, S5, T, R, RD, D = panel_applied(f'{t}/a')
+    assert ledger_stratum(f'{t}/a/spot') == {'XX-HB-4-2025': 'panel'}, ledger_stratum(f'{t}/a/spot')
+
+
+def audit_folder(t):
+    P, S, S5, T, R, D, p = spot_applied(t, ()); X = f'{t}/spot'; sh = shadow_module()
+    os.makedirs(X, exist_ok=True); ex = json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {'topic_key': 'tp', 'checkpoint_examined': 20}
+    json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
+    def seal(b, checker, audit, stratum):
+        os.makedirs(f'{X}/sealed/{b}'); json.dump({'answer': checker, 'result': 'apply', 'decided_by': 'panel' if 'panel' in stratum else 'readers'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+        sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': stratum, 'files': {}})
+        sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit, 'status': 'decided', 'why': 'w'})
+    return P, T, X, seal
+
+
+@check
+def score_reports_panel_apart_and_verdicts_from_panel_only(t):
+    """The panel stratum is scored on its own line, its verdict recorded once at 20 `panel` audits (19 to pass) with
+    stratum panel; `before-switch-panel` audits never count toward it, and the readers' verdict is untouched."""
+    P, T, X, seal = audit_folder(t)
+    for i in range(3): seal(f'XX-HB-{300 + i}-2025', 'rung 3', 'rung 4', 'before-switch-panel')
+    for i in range(20): seal(f'XX-HB-{200 + i}-2025', 'rung 3', 'rung 3', 'panel')
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert 'panel: 20/20 right' in q.stdout and 'before-switch-panel: 0/3 right' in q.stdout, q.stdout
+    v = [e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'checker-verdict']
+    assert [(e.get('stratum'), e['verdict'], e['right']) for e in v] == [('panel', 'PASSED', 20)], v
+    assert 'PANEL VERDICT' in q.stdout and 'no verdict yet: 0 of 20 live' in q.stdout, q.stdout
+    assert len(open(f'{X}/answered-panel.tsv').read().splitlines()) == 21 and len(open(f'{X}/answered.tsv').read().splitlines()) == 1
+    m = {r['bill']: r for r in csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')}
+    assert {r['route'] for r in m.values()} == {'panel'} and len(m) == 3, m
+
+
+@check
+def panel_misses_brake_only_panel_bills(t):
+    """Two open panel misses in the last 20 brake the panel route only: apply holds the panel bill (brake) and settles
+    the reader-decided bill; two open reader misses brake readers only."""
+    ck = ck_module()
+    P, T, X, seal = audit_folder(t)
+    for i in range(2): seal(f'XX-HB-{200 + i}-2025', 'rung 3', 'rung 4', 'panel')
+    run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert ck.brake(X, 'panel') and not ck.brake(X), (ck.brake(X, 'panel'), ck.brake(X))
+    P, S, S5, T, R, RD, D, p, st = panel_decided(f'{t}/b', {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 2'}])
+    shutil.copytree(X, f'{t}/b/spot')
+    q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--spot-root', f'{t}/b/spot', ok=False)
+    B = json.load(open(T))['bills']
+    assert B['XX-HB-2-2025'].get('settled_by') == 'checker', (q.stdout, q.stderr, B['XX-HB-2-2025'])
+    assert 'settled_by' not in B['XX-HB-4-2025'] and B['XX-HB-4-2025']['checker']['held'] == 'brake', (q.stdout, B['XX-HB-4-2025'])
+
+
+@check
+def the_audit_refuses_a_company_that_decided_the_bill(t):
+    """No company both decides a bill and audits it: a sealed panel decision whose deciding models include an audit
+    company is refused before the audit asks anyone."""
+    ck = ck_module(); X = f'{t}/spot'; os.makedirs(f'{X}/sealed/XX-HB-4-2025')
+    ck.audit_exam(X, 'tp')
+    json.dump({'bill': 'XX-HB-4-2025', 'answer': 'rung 2', 'decided_by': 'panel', 'panel': {'models': ['x-ai/some-model']}, 'g3': {'model_asked': 'qwen/qwen4-max'}},
+              open(f'{X}/sealed/XX-HB-4-2025/decision.json', 'w'))
+    import io, contextlib
+    err = io.StringIO()
+    try:
+        with contextlib.redirect_stderr(err): ck.audit_exam(X, 'tp')
+        raise AssertionError('an audit company decided a sealed bill: refused')
+    except SystemExit: pass
+    assert 'x-ai' in err.getvalue() and 'decided' in err.getvalue(), err.getvalue()
+
+
 @check
 def panel_judge_prompt_lists_opinions_in_either_order_and_names_its_file(t):
     m = panel_module()

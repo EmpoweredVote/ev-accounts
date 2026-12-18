@@ -265,6 +265,13 @@ def audit_exam(X, topic):
     if e['truth'] == 'audit' and clash:
         die(f'audit model(s) {", ".join(clash)} share a vendor with the third model the decisions used ({", ".join(g3)}): '
             f'the audit would grade G3 with G3')
+    deciders = {}   # spec 2026-12-18: a company that decided a sealed bill on the panel never audits it
+    for f in glob.glob(os.path.join(X, 'sealed', '*', 'decision*.json')):
+        for m in ((json.load(open(f)).get('panel') or {}).get('models') or []): deciders.setdefault(m.split('/')[0], set()).add(os.path.basename(os.path.dirname(f)))
+    both = sorted({m.split('/')[0] for m in e['audit_models']} & set(deciders))
+    if e['truth'] == 'audit' and both:
+        die(f'audit company {", ".join(both)} also decided sealed bill(s) on the panel '
+            f'({", ".join(sorted(set().union(*(deciders[c] for c in both))))}): the audit would grade the panel with the panel')
     return e
 
 
@@ -361,25 +368,35 @@ def _tsv(path):
     return list(csv.DictReader(open(path), delimiter='\t')) if os.path.exists(path) else []
 
 
-def brake(X):
-    """The reason apply must hold everything, or None: BRAKE_MISSES misses among the last BRAKE_WINDOW answered
-    spot-checks, while any of those misses lacks a lesson or a fix commit in misses.tsv (spec 5.2)."""
-    answered = sorted(_tsv(os.path.join(X, 'answered.tsv')), key=lambda r: r['answered_at'])[-BRAKE_WINDOW:]
+ANSWERED = {'readers': 'answered.tsv', 'panel': 'answered-panel.tsv'}   # spec 2026-12-18: each route brakes on its own
+PANEL_STRATA = ('panel', 'before-switch-panel')
+
+
+def route_of(stratum): return 'panel' if stratum in PANEL_STRATA else 'readers'
+
+
+def brake(X, route='readers'):
+    """The reason apply must hold every bill of `route` (readers | panel), or None: BRAKE_MISSES misses among the
+    route's last BRAKE_WINDOW answered spot-checks (or canaries), while any of those misses lacks a lesson or a fix
+    commit in misses.tsv (spec 5.2; a panel miss brakes only panel decisions, spec 2026-12-18)."""
+    answered = sorted(_tsv(os.path.join(X, ANSWERED[route])), key=lambda r: r['answered_at'])[-BRAKE_WINDOW:]
     missed = {r['bill'] for r in answered if r['right'] != 'yes'}
-    canaries = sorted(_tsv(os.path.join(X, 'canaries.tsv')), key=lambda r: r['at'])[-BRAKE_WINDOW:]   # spec 2026-12-17 part B
+    canaries = sorted([r for r in _tsv(os.path.join(X, 'canaries.tsv')) if (r.get('route') or 'readers') == route],
+                      key=lambda r: r['at'])[-BRAKE_WINDOW:]   # spec 2026-12-17 part B
     wrong = {r['bill'] for r in canaries if r['result'] == 'wrong'}
     for kind, missed in (('spot-check misses', missed), ('canary misses', wrong)):   # each count brakes on its own (review 2026-12-17)
-        why = _brake_open(X, kind, missed)
+        why = _brake_open(X, kind, missed, route)
         if why: return why
     return None
 
 
-def _brake_open(X, kind, missed):
+def _brake_open(X, kind, missed, route='readers'):
     if len(missed) < BRAKE_MISSES: return None
-    open_ = [r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv')) if r['bill'] in missed and not (r.get('lesson') and r.get('fix'))]
-    open_ += sorted(missed - {r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv'))})
+    rows = [r for r in _tsv(os.path.join(X, 'misses.tsv')) if (r.get('route') or 'readers') == route]
+    open_ = [r['bill'] for r in rows if r['bill'] in missed and not (r.get('lesson') and r.get('fix'))]
+    open_ += sorted(missed - {r['bill'] for r in rows})
     if not open_: return None
-    return (f'{len(missed)} {kind} in the last {BRAKE_WINDOW}; no lesson and fix yet for {", ".join(sorted(set(open_)))} '
+    return (f'{"panel " if route == "panel" else ""}{len(missed)} {kind} in the last {BRAKE_WINDOW}; no lesson and fix yet for {", ".join(sorted(set(open_)))} '
             f'(checker.py spot fixed --bill <id> --lesson <file> --commit <sha>)')
 
 
@@ -392,7 +409,7 @@ def apply():
     if prof.get('bill_readers_calibrated') is not True:
         die(f'{opt("--profile")}: "bill_readers_calibrated" is not true. The checker applies nothing until Chris turns the readers '
             'on for this topic; its decisions stay on file (record-only). Nothing written.')
-    X = spot_root(prof); braked = brake(X)
+    X = spot_root(prof); brakes = {'readers': brake(X), 'panel': brake(X, 'panel')}
     tpath = os.path.abspath(opt('--table', required=True, usage=USAGE)); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
     store = opt('--store', bill_table.STORE); dec = read_decisions(D)
     if not dec: die(f'{D}/decisions.jsonl: none. Run checker.py decide first.')
@@ -404,7 +421,7 @@ def apply():
     for b, d in sorted(dec.items()):
         row = table['bills'].get(b)
         if not row or not (row.get('flag') or '').strip(): continue
-        folder = os.path.join(D, b)
+        folder = os.path.join(D, b); braked = brakes[d.get('decided_by') or 'readers']
         if d['result'] == 'apply' and not braked:
             if sides is None: die(f'{opt("--profile")}: no "sides": apply re-runs the impact check and needs them')
             if findings is None: findings = ri.load_findings(store, topic)
@@ -416,7 +433,7 @@ def apply():
             if d.get('sampled'):   # the blind spot-check: sealed before the settle and before any sheet goes out (spec 5.2)
                 import shadow
                 shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
-                try: sealed = shadow.seal_decision(X, D, b, d, 'live')
+                try: sealed = shadow.seal_decision(X, D, b, d, 'panel' if d.get('decided_by') == 'panel' else 'live')
                 except ValueError as e:
                     if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); continue
                     sealed = shadow.reseal_decision(X, D, b, d)   # reopened and applied again: a new answer sealed beside the first (m8)
@@ -451,7 +468,7 @@ def apply():
     for b, a in settled: print(f'settled {b} by checker: {a}')
     for b, g, k in held: print(f'held {b} at {g}: the flag stays (its people held) -> list item ({k})')
     for b, why in failed: print(f'NO VERDICT {b}: bill_table.py settle refused: {why} (still flagged)')
-    print(f'{len(settled)} settled by checker, {len(held)} held, {len(failed)} refused' + (f'; BRAKE: {braked}' if braked else ''))
+    print(f'{len(settled)} settled by checker, {len(held)} held, {len(failed)} refused' + ''.join(f'; BRAKE ({r}): {w}' for r, w in brakes.items() if w))
     reverse_rows(prof, opt('--rulings', RULINGS))
     sys.exit(1 if failed else 0)
 
@@ -622,7 +639,7 @@ def spot():
         n = 0
         for b, d in sorted(read_decisions(D).items()):
             if d['result'] != 'apply': continue
-            try: shadow.seal_decision(X, D, b, d, 'before-switch'); n += 1
+            try: shadow.seal_decision(X, D, b, d, 'before-switch-panel' if d.get('decided_by') == 'panel' else 'before-switch'); n += 1
             except ValueError as e: print(f'not sealed {b}: {e}')
         print(f'sealed {n} decision(s) as before-switch in {X}'); return
     entries = shadow.ledger(X); bad = shadow.check_files(X, entries)
@@ -652,21 +669,30 @@ def spot():
         at = {b: str(tables[b].get('settled_at') or '') for b, _, _ in rows}
     res, misses, new = {'live': [], 'before-switch': []}, _tsv(os.path.join(X, 'misses.tsv')), []
     resealed = shadow.reseals(entries)
-    answered = []
+    answered, answered_panel = [], []
     for b, value, words in rows:
         # every answer applied to the bill: the first seal and any reseal after a reopen; right only if all are (m8)
         given = [json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))['answer']] + [r['answer'] for r in resealed.get(b, [])]
         wrong = [a for a in given if a != value]; ok = not wrong; res.setdefault(stratum[b], []).append(ok)
-        if stratum[b] == 'live': answered.append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
-        if not ok: new.append({'bill': b, 'checker': wrong[-1], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': ''})
+        if stratum[b] in ('live', 'panel'): (answered if stratum[b] == 'live' else answered_panel).append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
+        if not ok: new.append({'bill': b, 'checker': wrong[-1], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': '', 'route': route_of(stratum[b])})
     _write_misses(X, misses_add(misses, new))
-    with open(os.path.join(X, 'answered.tsv'), 'w') as fh:
-        fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in answered))
+    for name, rs in (('answered.tsv', answered), ('answered-panel.tsv', answered_panel)):
+        with open(os.path.join(X, name), 'w') as fh:
+            fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in rs))
     for st, r in res.items():
         lo, hi = wilson(sum(r), len(r))
         print(f'{st}: {sum(r)}/{len(r)} right' + (f' (Wilson 95% {lo:.3f}-{hi:.3f})' if r else ''))
-    live = res['live']
-    verdicts = [e for e in entries if e.get('kind') == 'checker-verdict']
+    live, pan = res['live'], res.get('panel', [])
+    verdicts = [e for e in entries if e.get('kind') == 'checker-verdict' and (e.get('stratum') or 'live') == 'live']
+    pverdicts = [e for e in entries if e.get('kind') == 'checker-verdict' and e.get('stratum') == 'panel']
+    if not pverdicts and len(pan) >= SPOT_CHECKPOINT:   # spec 2026-12-18: the panel stratum's own verdict, after-switch audits only
+        pverdicts = [shadow.append(X, {'kind': 'checker-verdict', 'stratum': 'panel', 'verdict': spot_verdict(pan), 'right': sum(pan[:SPOT_CHECKPOINT]),
+                                       'bills': [r['bill'] for r in answered_panel[:SPOT_CHECKPOINT]]})]
+    pb = brake(X, 'panel')
+    if pb: print(f'BRAKE (panel): {pb}')
+    if pverdicts: print(f'=== PANEL VERDICT (recorded {pverdicts[0]["at"]}, first {SPOT_CHECKPOINT} panel audits): {pverdicts[0]["verdict"]} ({pverdicts[0]["right"]}/{SPOT_CHECKPOINT}) ===')
+    elif pan or any(s in PANEL_STRATA for s in stratum.values()): print(f'=== panel: no verdict yet: {len(pan)} of {SPOT_CHECKPOINT} panel audits ===')
     if not verdicts and len(live) >= SPOT_CHECKPOINT:
         verdicts = [shadow.append(X, {'kind': 'checker-verdict', 'verdict': spot_verdict(live), 'right': sum(live[:SPOT_CHECKPOINT]),
                                       'bills': [r['bill'] for r in answered[:SPOT_CHECKPOINT]]})]
@@ -891,7 +917,7 @@ def tamper_rows(entries):
 
 def _write_misses(X, rows):
     os.makedirs(X, exist_ok=True)
-    cols = ['bill', 'checker', 'reference', 'answered_at', 'lesson', 'fix']   # reference: the audit answer (or Chris's, in an old folder)
+    cols = ['bill', 'checker', 'reference', 'answered_at', 'lesson', 'fix', 'route']   # route: readers | panel (blank = readers)   # reference: the audit answer (or Chris's, in an old folder)
     with open(os.path.join(X, 'misses.tsv'), 'w') as fh:
         fh.write('\t'.join(cols) + '\n' + ''.join('\t'.join(str(r.get(c) or r.get('chris') or '') if c == 'reference' else str(r.get(c) or '') for c in cols) + '\n' for r in rows))
 
