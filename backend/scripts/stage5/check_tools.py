@@ -2455,6 +2455,19 @@ def the_audit_refuses_the_vendor_g3_actually_used(t):
 
 
 @check
+def the_audit_will_not_relabel_a_folder_scored_against_chris(t):
+    """Deferred minor m15 (2026-12-16), fixed 2026-12-18: audit_exam wrote `truth: audit` into any exam.json without a
+    truth source, so a folder whose spot-checks were already scored against Chris's answers would change its reference
+    midway. Refused when answered.tsv holds a scored row; a new folder still gets the audit."""
+    ck = ck_module(); X = f'{t}/old'; os.makedirs(X)
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nXX-HB-2-2025\t2026-12-01\tyes\n')
+    try: ck.audit_exam(X, 'tp'); raise AssertionError('a folder scored against Chris is not relabelled')
+    except SystemExit: pass
+    assert 'truth' not in (json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {}), 'nothing written'
+    Y = f'{t}/new'; os.makedirs(Y); assert ck.audit_exam(Y, 'tp')['truth'] == 'audit'
+
+
+@check
 def canary_never_applies(t):
     """A canary's decision lives in <run>/canary/run/decisions.jsonl; apply reads only <run>/decisions.jsonl, so a canary
     that passed every gate never settles a row."""

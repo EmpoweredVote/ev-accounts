@@ -220,6 +220,9 @@ def audit_exam(X, topic):
     import shadow
     e = shadow.exam(X, topic, SPOT_CHECKPOINT, 'checker')
     if 'truth' not in e:
+        if _tsv(os.path.join(X, 'answered.tsv')):   # m15, fixed 2026-12-18: never change the reference of a folder midway
+            die(f'{X}: answered.tsv holds spot-checks scored against Chris\'s answers; the audit is not its truth source. '
+                f'Use a new --spot-root for audited runs.')
         e = {**e, 'truth': 'audit', 'audit_models': AUDIT_MODELS, 'audit_bar': {'checkpoint': SPOT_CHECKPOINT, 'pass_at': SPOT_PASS},
              'audit_note': 'spec 2026-12-17: an outside panel and a twice-read judge replace the sheet Chris answered; written before the first audit'}
         json.dump(e, open(os.path.join(X, 'exam.json'), 'w'), indent=1)
