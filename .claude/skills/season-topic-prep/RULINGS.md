@@ -1378,6 +1378,34 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a place ban extended from licence holders to every person carrying rung 3?
 - **Ruling:** again, don't wait for my yes. test it, go with your recs, make sure its defensible and consistent. We want reliability and validity on our determinations. (standing instruction; recommendation A applied)
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-place-ban-new-carriers.
+### On gun-policy, when a state bar copies a federal one but reaches some people fed
+- **Question:** On gun-policy, when a state bar copies a federal one but reaches some people federal law does not, is it rung 3?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-copy-wider-reach-own-words.
+### On gun-policy, which date decides whether a carry permit is optional (gun-policy
+- **Question:** On gun-policy, which date decides whether a carry permit is optional (gun-policy.s5-optional-permit)?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-optional-permit-act-date.
+### On gun-policy, when does a limit on something other than the gun count as a limi
+- **Question:** On gun-policy, when does a limit on something other than the gun count as a limit on buying, having or carrying a gun (rung 3)?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-person-not-item.
+### On gun-policy, when is a change to what local bodies may do about guns a rung ac
+- **Question:** On gun-policy, when is a change to what local bodies may do about guns a rung act?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-local-power-who-writes.
+### On gun-policy, how narrow is 'one narrow situation' for carry, and is a permit a
+- **Question:** On gun-policy, how narrow is 'one narrow situation' for carry, and is a permit an official must now grant (shall-issue) easier to get?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-narrow-carry-and-shall-issue.
+### When the stored text cannot show what a bill changes (no added/struck marks, or 
+- **Question:** When the stored text cannot show what a bill changes (no added/struck marks, or the replaced section absent), what decides the answer?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-unshown-change-prior-law.
+### Does a reference answer older than a ruling that reaches its bill still count as
+- **Question:** Does a reference answer older than a ruling that reaches its bill still count as the truth in a measurement?
+- **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
+- **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-reference-older-than-ruling.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
