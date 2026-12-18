@@ -2285,6 +2285,13 @@ def canary_tamper_cuts_every_deciding_piece_or_refuses(t):
     new, missing = ck.tamper_text(text, 'The waiting period is ten days')
     assert missing == ['The waiting period is ten days'] and new is None, 'a tamper that did not apply is refused'
     assert ck.tamper_text(text, '') == (None, ['(no deciding words)']), 'a row with no deciding words cannot be tampered'
+    # live run 2026-12-17: the cut piece was one copy of a fact the bill states twice (TN-SB-1498-2023: "at least eighteen
+    # (18) years of age" in sections 1 and 2), so readers answered right from the second copy. A tamper that leaves the
+    # fact proves nothing: refuse it when any 6-word run of the deciding words survives the cut (case and punctuation
+    # folded). The first copy is the exact piece; the second differs in its first words, so plain replace misses it.
+    twice = 'Sec. 1. (1) The person is at least eighteen (18) years of age;\nSec. 2. If the applicant is at least eighteen (18) years of age, issue.\n## Your output\nx'
+    new, missing = ck.tamper_text(twice, '(1) The person is at least eighteen (18) years of age;')
+    assert new is None and missing and 'still in the text' in missing[0], ('a fact the bill repeats is refused', new, missing)
     dec = {'A': {'result': 'hold', 'answer': 'rung 3'}, 'B': {'result': 'apply', 'answer': 'rung 2'}, 'C': {'result': 'apply', 'answer': 'rung 3'}}
     assert ck.tamper_results(dec, {'A': 'rung 3', 'B': 'rung 3', 'C': 'rung 3'}) == {'A': 'pass', 'B': 'pass', 'C': 'miss'}
 

@@ -531,6 +531,14 @@ def tamper_text(text, words):
     if missing: return None, missing
     for x in pieces: text = text.replace(x, '[words removed]')
     assert not any(x.lower() in text.lower() for x in pieces), 'tamper left a piece'
+    # live run 2026-12-17 (TN-SB-1498-2023, SD-SB-98-2020): the bill stated the cut fact a second time, readers answered
+    # from that copy, and the tamper proved nothing. Refuse when any 6-word run of a piece survives (case and punctuation folded).
+    fold = lambda s: re.findall(r'[a-z0-9]+', s.lower())
+    rest = ' ' + ' '.join(fold(text)) + ' '
+    for x in pieces:
+        w = fold(x); runs = [w[i:i + 6] for i in range(len(w) - 5)] or [w]
+        left = next((' '.join(r) for r in runs if f' {" ".join(r)} ' in rest), None)
+        if left: return None, [f'deciding fact still in the text after the cut ("{left}")']
     return text, []
 
 
