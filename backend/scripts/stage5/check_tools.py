@@ -1618,6 +1618,21 @@ def precedent_conflict_fires(t):
 
 
 @check
+def precedent_ignores_scope_rulings(t):
+    """Held rate, 2026-12-18: a `record-kind` (or `source`) ruling says which records count, not which rung, so the rungs
+    of its example bills are incidental. On the replay, s5-main-subject held 5 right answers and caught none (measured for
+    harm on the replay and the 12-17 live run: 5 right released, 0 wrong). Its mismatch is `scope`, not a conflict.
+    Control: the same line as a `ladder` ruling still conflicts."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (None, None)},
+                                   {'tp.main': ('active', ['tp'], 'A crime part is the main subject (XX-HB-1-2025).')})
+    assert pr.Index(RD, S5, 'tp').g1('rung 4', [['tp.main'], ['tp.main']], 'XX-HB-7-2025')['result'] == 'conflict', 'control: a ladder ruling'
+    for kind in ('record-kind', 'source'):
+        f = f'{RD}/tp.main.md'; txt = re.sub(r'(?m)^kind: .*$', f'kind: {kind}', open(f).read()); assert f'kind: {kind}' in txt; open(f, 'w').write(txt)
+        g = pr.Index(RD, S5, 'tp').g1('rung 4', [['tp.main'], ['tp.main']], 'XX-HB-7-2025')
+        assert g['result'] == 'no-precedent' and g['conflicts'] == [] and g['scope'] == ['tp.main'], (kind, g)
+
+
+@check
 def precedent_set_membership_allows_two_rungs(t):
     pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (4, None)},
                                    {'tp.fee': ('active', ['tp'], 'Harder is rung 3 (XX-HB-1-2025); cheaper is rung 4 (XX-HB-2-2025).')})
