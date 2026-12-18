@@ -12,7 +12,7 @@ G1: take the rulings both readers cite (when they share none, the union). For ea
 itself, an answer outside that ruling's instance answers is a conflict. Set membership, not uniformity: one ruling can
 name bills at two rungs. A ruling whose examples sit both on a rung and on no rung decides by each bill's facts: its
 mismatch is `mixed`, not a conflict. No cited ruling with an instance, or only mixed mismatches: no precedent (not a
-block; recorded).
+block; recorded). A ruling of a scope kind (record-kind, source) is never a conflict: listed as `scope`.
 """
 import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
@@ -20,6 +20,10 @@ import blocked
 
 KEY = re.compile(r'\b[A-Za-z]{2}-[A-Za-z]+-\d+-\d{4}\b')
 NOT_PRECEDENT = ('readers', 'checker')
+# a ruling of these kinds says which records count or where to look, not which rung: the rungs of its example bills are
+# incidental, so a mismatch is `scope`, never a conflict (2026-12-18: s5-main-subject held 5 right answers on the replay
+# and caught none; measured for harm on the replay and the 12-17 live run, 5 right released, 0 wrong)
+SCOPE_KINDS = ('record-kind', 'source')
 
 
 def label(r): return 'no-rung' if r is None else f'rung {r}'
@@ -60,7 +64,7 @@ class Index:
     def __init__(self, rulings_dir, stage5, topic, exclude=frozenset()):
         rows = table_rows(stage5)
         excl = {re.sub(r'-\d{4}$', '', b.upper()) for b in exclude}   # a left-out bill's twins too (final review C1)
-        self._inst, self.missing = {}, {}
+        self._inst, self.missing, self.scope = {}, {}, set()
         for f in sorted(glob.glob(os.path.join(rulings_dir, '*.md'))):
             try: fm = blocked.front(f)
             except blocked.Unreadable: continue
@@ -75,6 +79,7 @@ class Index:
                 if r.get('settled_by') in NOT_PRECEDENT or (r.get('flag') or '').strip(): continue   # a flagged row holds only a guess
                 inst[b] = label(r.get('rung'))
             self._inst[fm['id']] = inst
+            if fm.get('kind') in SCOPE_KINDS: self.scope.add(fm['id'])
             if miss: self.missing[fm['id']] = miss
 
     def instances(self, ruling_id):
@@ -84,7 +89,8 @@ class Index:
         a, b = (list(dict.fromkeys(c or [])) for c in (cited + [[], []])[:2])
         rulings = [r for r in a if r in b] or list(dict.fromkeys(a + b))
         consulted = {r: {k: v for k, v in self.instances(r).items() if k.upper() != bill.upper()} for r in rulings}
-        live = {r: v for r, v in consulted.items() if v}
+        scope = [r for r in rulings if r in self.scope]
+        live = {r: v for r, v in consulted.items() if v and r not in self.scope}
         # a ruling whose examples sit on a rung and on no rung decides by each bill's facts: a mismatch is `mixed`, not a
         # conflict (replay 2026-12-16: s5-two-way-bills held 9 right answers and caught 1)
         onoff = lambda v: 'no-rung' in set(v.values()) and any(x != 'no-rung' for x in v.values())
@@ -92,4 +98,4 @@ class Index:
         mixed = [r for r in miss if onoff(live[r])]
         conflicts = [r for r in miss if r not in mixed]
         result = 'conflict' if conflicts else 'pass' if len(live) > len(mixed) else 'no-precedent'
-        return {'result': result, 'rulings': rulings, 'consulted': consulted, 'conflicts': conflicts, 'mixed': mixed}
+        return {'result': result, 'rulings': rulings, 'consulted': consulted, 'conflicts': conflicts, 'mixed': mixed, 'scope': scope}

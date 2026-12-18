@@ -7,7 +7,11 @@ usage: python3 -I scripts/stage5/checker.py decide  --profile <json> --table <bi
                                                     [--no-third] [--leave-out --row-dir <dir>]
        python3 -I scripts/stage5/checker.py apply   --profile <json> --table <bill-table-xx.json> --dir <reader run dir>
                                                     [--store <dir>] [--rulings <dir>] [--saved-root <dir>]
+         A sampled bill is sealed before its settle; a refused settle voids the seal; a reopened bill applied again
+         with another answer is resealed beside its first seal (shadow.py reseal_decision, void_seal).
        python3 -I scripts/stage5/checker.py reverse --profile <json> [--rulings <dir>]
+       python3 -I scripts/stage5/checker.py panel   prepare|load --profile <json> --dir <reader run dir> [--store <dir>]
+                                                    [--decision-models a,b] [--model <G3 id>]   (spec 2026-12-18; see panel())
 
 decide   For every bill flagged in --table (a flag about an earlier version, per_vote, is left for the runner, as the
          readers leave it), the gates in order, free before paid; the first that fails holds the bill:
@@ -22,9 +26,14 @@ decide   For every bill flagged in --table (a flag about an earlier version, per
                         that reached it (a decision is never applied with a gate unrun).
          Writes <dir>/decisions.jsonl, one line per bill (rewritten whole each run): bill, answer, result
          (apply|hold), held_by (G0..G3|null), why, g0..g3, sampled (sha256(seed+bill) in the lowest tenth: the blind
-         spot-check, spec 5.2), tokens. A bill whose G3 answer is on file for the same answer and model is not asked
+         spot-check, spec 5.2), tokens. It runs reverse first (not with --leave-out). A bill whose G3 answer is on file for the same answer and model is not asked
          again. --leave-out (the replay): the bill is left out of the precedent index, and G2 reads
          <row-dir>/<bill>.json as its row and its backers as uncoded. Prints the tokens used; exit 0, 2 on bad input.
+         The panel route (spec 2026-12-18): an abstain or split G0 hold gets g0.panel = due; once `checker.py panel`
+         wrote a decided <dir>/<bill>/panel.json, the panel's answer faces G1 (the judge's rulings), G2 and G3 (never a
+         deciding company), with decided_by = panel, and is sampled until the panel stratum's verdict passes. An
+         unsettled panel keeps the G0 hold. apply settles it with the judge's clause; reverse reads the judge's rulings;
+         it is sealed as `panel` (or `before-switch-panel`) and brakes on its own misses.
 apply    Refused (exit 2) unless the profile says "bill_readers_calibrated": true: Chris's switch, which this tool
          never sets. Settles each `apply` line still flagged with `bill_table.py settle --by checker --checks
          <dir>/<bill>/checks.json` (--rung with a reader's quote, then the third model's, when the rung changes). A
@@ -32,8 +41,9 @@ apply    Refused (exit 2) unless the profile says "bill_readers_calibrated": tru
          blocks none: a split is a bill-split, both cannot-read a fault, anything else a question with the reasons.
          Then runs reverse.
 reverse  G1 again on every row settled by the checker in the topic's stage5 tables, with today's precedent; a
-         conflict reopens the row (`bill_table.py reopen`): flagged again, people held, history kept. Run it after any
-         new ruling or any settle by Chris.
+         conflict reopens the row (`bill_table.py reopen`): flagged again, people held, history kept. It runs at the
+         start of every decide (not a --leave-out replay) and at the end of every apply, so a ruling changed by any
+         route, or a settle by Chris, is caught by the next run; run it by hand to catch it sooner.
 """
 import glob, hashlib, json, os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
@@ -91,13 +101,16 @@ def decide():
     if leave and not row_dir: die('--leave-out needs --row-dir (the pre-stop-1 rows)')
     if not prof.get('sides'): die(f'{opt("--profile")}: no "sides" (e.g. "1,2,3/4,5"): the impact check needs them')
     sides = ri.parse_sides(prof['sides'])
+    # m10 (fixed 2026-12-18): reverse first, so a ruling changed by hand or a Chris settle since the last run reopens
+    # any checker row it contradicts, and this run decides it afresh. A replay (--leave-out) never touches live tables.
+    if not leave: reverse_rows(prof, RD); table = json.load(open(tpath))   # read again: reverse may have reopened rows
     flagged = sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip())
     runner = [b for b in flagged if br.for_the_runner(table['bills'][b])]
     flagged = [b for b in flagged if b not in runner]
     if opt('--bills'): only = set(open(opt('--bills')).read().split()); flagged = [b for b in flagged if b in only]
     old = read_decisions(D)
     base_rows, findings, index, key = ri.load_rows(S5), None, None, None
-    out, asked, third_tokens = {}, 0, 0
+    out, asked, third_tokens, verdict_panel = {}, 0, 0, None
     if third: print(f'token estimate: third model at most {len(flagged)} call(s) x ~{THIRD_TOKENS:,} = {len(flagged) * THIRD_TOKENS:,} '
                     f'(only bills that pass G0 to G2 are sent; earlier answers are reused)')
     for b in flagged:
@@ -108,13 +121,27 @@ def decide():
              'g0': {'kind': kind, 'answers': [x['answer'] for x in ans] if ans else [], 'rulings': [x.get('rulings') or [] for x in ans] if ans else [],
                     'reasoning': [(x.get('reasoning') or '').strip() for x in ans] if ans else [], 'quotes': [(x.get('quote') or '').strip() for x in ans] if ans else [],
                     'faults': bad},
-             'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': reader_tokens(D, b), 'third': 0}}
+             'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': reader_tokens(D, b), 'third': 0}, 'decided_by': 'readers'}
+        d['g0']['panel'], pr = None, None
         out[b] = d
         if kind != 'agree':
-            d['held_by'], d['why'] = 'G0', f'readers: {kind}' + (f' ({"; ".join(bad)})' if bad else f' ({" / ".join(d["g0"]["answers"])})'); continue
+            # spec 2026-12-18: an abstain or split hold goes to the panel (checker.py panel); a decided panel answer then
+            # faces G1 to G3 like a reader answer. Anything else, or no decided panel yet, stays held at G0.
+            if kind in PANEL_KINDS:
+                pr = panel_result(D, b, d['g0']['answers'])   # None when absent or made from another prompt or other answers
+                d['g0']['panel'] = (pr or {}).get('status') or 'due'
+            if not pr or pr.get('status') != 'decided':
+                d['held_by'], d['why'] = 'G0', f'readers: {kind}' + (f' ({"; ".join(bad)})' if bad else f' ({" / ".join(d["g0"]["answers"])})') \
+                    + (f'; panel: {pr.get("why")}' if pr else ''); continue
+            answer = d['answer'] = pr['answer']; d['decided_by'] = 'panel'
+            d['panel'] = {k: pr.get(k) for k in ('answer', 'rulings', 'decisive_clause', 'explanation', 'models', 'confidence')}
+            if verdict_panel is None: verdict_panel = [panel_verdict(spot_root(prof))]
+            # every panel bill is audited until the panel stratum passes, then 1 in 10 like a reader bill (final review I1)
+            d['sampled'] = True if verdict_panel[0] != 'PASSED' else sampled(seed, b)
+        cited = [pr.get('rulings') or [], pr.get('rulings') or []] if pr and d['decided_by'] == 'panel' else d['g0']['rulings']
         if index is None or leave:
             index = _precedent.Index(RD, S5, topic, exclude={b} if leave else frozenset())
-        d['g1'] = index.g1(answer, d['g0']['rulings'], b)
+        d['g1'] = index.g1(answer, cited, b)
         if d['g1']['result'] == 'conflict':
             d['held_by'], d['why'] = 'G1', f'precedent: {answer} is not among the examples of {", ".join(d["g1"]["conflicts"])}'; continue
         try:
@@ -130,6 +157,9 @@ def decide():
             d['held_by'], d['why'] = 'G2', 'impact: ' + (d['g2'].get('error') or ', '.join(s['text'] for s in d['g2']['signs'] if s['kind'] != 'gated')); continue
         if not third:
             d['held_by'], d['why'] = 'G3', 'third model not run (--no-third)'; continue
+        if d['decided_by'] == 'panel' and _panel_clash([model], pr.get('models') or []):
+            d['held_by'], d['why'] = 'G3', (f'third model {model}: its company also decided this bill on the panel '
+                                            f'({", ".join(pr.get("models") or [])}); no company both decides a bill and checks it'); continue
         prev = (old.get(b) or {}).get('g3') or {}
         try: prompt = _openrouter.for_third(open(os.path.join(folder, 'reader-1.md')).read())
         except (OSError, ValueError) as e: prompt, perr = None, f'no reader-1.md prompt to send ({type(e).__name__})'
@@ -184,10 +214,18 @@ def g2_of(rows, b, answer, sides, findings, S5, topic, uncoded):
     return {'signs': [{k: v for k, v in s.items() if k != 'who'} for s in imp['signs']], 'people': imp['people'], 'control': imp['control']}
 
 
+def cited_rulings(d):
+    """The rulings G1 reads for a decision line or a row's checks: the judge's for a panel decision (spec 2026-12-18:
+    the readers of a split or abstain cite none or the other way), else the two readers'."""
+    if d.get('decided_by') == 'panel':
+        r = list((d.get('panel') or {}).get('rulings') or []); return [r, r]
+    return (d.get('g0') or {}).get('rulings') or [[], []]
+
+
 def recheck(d, b, index, rows, sides, findings, S5, topic):
     """(gate, why) when G1 or G2, re-run now, would hold an `apply` line that decide wrote earlier, else None
     (final review I3: a precedent or a vote may have changed since)."""
-    g1 = index.g1(d['answer'], d['g0']['rulings'], b)
+    g1 = index.g1(d['answer'], cited_rulings(d), b)
     if g1['result'] == 'conflict': return 'G1', f'at apply, precedent: {d["answer"]} is not among the examples of {", ".join(g1["conflicts"])}'
     try: g2 = g2_of(rows, b, d['answer'], sides, findings, S5, topic, set())
     except ri.NoVerdict as e: return 'G2', f'at apply, impact: {e}'
@@ -228,13 +266,20 @@ def audit_exam(X, topic):
         json.dump(e, open(os.path.join(X, 'exam.json'), 'w'), indent=1)
     # every third model a sealed decision used, not only the default (m16, fixed 2026-12-18)
     used = {_openrouter.MODEL}
-    for f in glob.glob(os.path.join(X, 'sealed', '*', 'decision.json')):
+    for f in glob.glob(os.path.join(X, 'sealed', '*', 'decision*.json')):   # a reseal's decision-<n>.json too (m8)
         g = (json.load(open(f)).get('g3') or {}); used |= {m for m in (g.get('model_asked'), g.get('model')) if m}
     g3 = sorted({m.split('/')[0] for m in used})
     clash = sorted({m for m in e['audit_models'] if m.split('/')[0] in g3})
     if e['truth'] == 'audit' and clash:
         die(f'audit model(s) {", ".join(clash)} share a vendor with the third model the decisions used ({", ".join(g3)}): '
             f'the audit would grade G3 with G3')
+    deciders = {}   # spec 2026-12-18: a company that decided a sealed bill on the panel never audits it
+    for f in glob.glob(os.path.join(X, 'sealed', '*', 'decision*.json')):
+        for m in ((json.load(open(f)).get('panel') or {}).get('models') or []): deciders.setdefault(m.split('/')[0], set()).add(os.path.basename(os.path.dirname(f)))
+    both = sorted({m.split('/')[0] for m in e['audit_models']} & set(deciders))
+    if e['truth'] == 'audit' and both:
+        die(f'audit company {", ".join(both)} also decided sealed bill(s) on the panel '
+            f'({", ".join(sorted(set().union(*(deciders[c] for c in both))))}): the audit would grade the panel with the panel')
     return e
 
 
@@ -331,25 +376,35 @@ def _tsv(path):
     return list(csv.DictReader(open(path), delimiter='\t')) if os.path.exists(path) else []
 
 
-def brake(X):
-    """The reason apply must hold everything, or None: BRAKE_MISSES misses among the last BRAKE_WINDOW answered
-    spot-checks, while any of those misses lacks a lesson or a fix commit in misses.tsv (spec 5.2)."""
-    answered = sorted(_tsv(os.path.join(X, 'answered.tsv')), key=lambda r: r['answered_at'])[-BRAKE_WINDOW:]
+ANSWERED = {'readers': 'answered.tsv', 'panel': 'answered-panel.tsv'}   # spec 2026-12-18: each route brakes on its own
+PANEL_STRATA = ('panel', 'before-switch-panel')
+
+
+def route_of(stratum): return 'panel' if stratum in PANEL_STRATA else 'readers'
+
+
+def brake(X, route='readers'):
+    """The reason apply must hold every bill of `route` (readers | panel), or None: BRAKE_MISSES misses among the
+    route's last BRAKE_WINDOW answered spot-checks (or canaries), while any of those misses lacks a lesson or a fix
+    commit in misses.tsv (spec 5.2; a panel miss brakes only panel decisions, spec 2026-12-18)."""
+    answered = sorted(_tsv(os.path.join(X, ANSWERED[route])), key=lambda r: r['answered_at'])[-BRAKE_WINDOW:]
     missed = {r['bill'] for r in answered if r['right'] != 'yes'}
-    canaries = sorted(_tsv(os.path.join(X, 'canaries.tsv')), key=lambda r: r['at'])[-BRAKE_WINDOW:]   # spec 2026-12-17 part B
+    canaries = sorted([r for r in _tsv(os.path.join(X, 'canaries.tsv')) if (r.get('route') or 'readers') == route],
+                      key=lambda r: r['at'])[-BRAKE_WINDOW:]   # spec 2026-12-17 part B
     wrong = {r['bill'] for r in canaries if r['result'] == 'wrong'}
     for kind, missed in (('spot-check misses', missed), ('canary misses', wrong)):   # each count brakes on its own (review 2026-12-17)
-        why = _brake_open(X, kind, missed)
+        why = _brake_open(X, kind, missed, route)
         if why: return why
     return None
 
 
-def _brake_open(X, kind, missed):
+def _brake_open(X, kind, missed, route='readers'):
     if len(missed) < BRAKE_MISSES: return None
-    open_ = [r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv')) if r['bill'] in missed and not (r.get('lesson') and r.get('fix'))]
-    open_ += sorted(missed - {r['bill'] for r in _tsv(os.path.join(X, 'misses.tsv'))})
+    rows = [r for r in _tsv(os.path.join(X, 'misses.tsv')) if (r.get('route') or 'readers') == route]
+    open_ = [r['bill'] for r in rows if r['bill'] in missed and not (r.get('lesson') and r.get('fix'))]
+    open_ += sorted(missed - {r['bill'] for r in rows})
     if not open_: return None
-    return (f'{len(missed)} {kind} in the last {BRAKE_WINDOW}; no lesson and fix yet for {", ".join(sorted(set(open_)))} '
+    return (f'{"panel " if route == "panel" else ""}{len(missed)} {kind} in the last {BRAKE_WINDOW}; no lesson and fix yet for {", ".join(sorted(set(open_)))} '
             f'(checker.py spot fixed --bill <id> --lesson <file> --commit <sha>)')
 
 
@@ -362,7 +417,7 @@ def apply():
     if prof.get('bill_readers_calibrated') is not True:
         die(f'{opt("--profile")}: "bill_readers_calibrated" is not true. The checker applies nothing until Chris turns the readers '
             'on for this topic; its decisions stay on file (record-only). Nothing written.')
-    X = spot_root(prof); braked = brake(X)
+    X = spot_root(prof); brakes = {'readers': brake(X), 'panel': brake(X, 'panel')}
     tpath = os.path.abspath(opt('--table', required=True, usage=USAGE)); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
     store = opt('--store', bill_table.STORE); dec = read_decisions(D)
     if not dec: die(f'{D}/decisions.jsonl: none. Run checker.py decide first.')
@@ -374,7 +429,7 @@ def apply():
     for b, d in sorted(dec.items()):
         row = table['bills'].get(b)
         if not row or not (row.get('flag') or '').strip(): continue
-        folder = os.path.join(D, b)
+        folder = os.path.join(D, b); braked = brakes[d.get('decided_by') or 'readers']
         if d['result'] == 'apply' and not braked:
             if sides is None: die(f'{opt("--profile")}: no "sides": apply re-runs the impact check and needs them')
             if findings is None: findings = ri.load_findings(store, topic)
@@ -382,21 +437,24 @@ def apply():
             again = recheck(d, b, index, rows, sides, findings, S5, topic)
             if again: d = {**d, 'result': 'hold', 'held_by': again[0], 'why': again[1]}
         if d['result'] == 'apply' and not braked:
-            os.makedirs(folder, exist_ok=True)
+            os.makedirs(folder, exist_ok=True); sealed = None
             if d.get('sampled'):   # the blind spot-check: sealed before the settle and before any sheet goes out (spec 5.2)
                 import shadow
                 shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
-                try: shadow.seal_decision(X, D, b, d, 'live')
+                try: sealed = shadow.seal_decision(X, D, b, d, 'panel' if d.get('decided_by') == 'panel' else 'live')
                 except ValueError as e:
                     if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); continue
-            json.dump({k: d[k] for k in ('answer', 'g0', 'g1', 'g2', 'g3', 'sampled', 'tokens')} | {'run': D}, open(os.path.join(folder, 'checks.json'), 'w'), indent=1, ensure_ascii=False)
+                    sealed = shadow.reseal_decision(X, D, b, d)   # reopened and applied again: a new answer sealed beside the first (m8)
+            json.dump({k: d[k] for k in ('answer', 'g0', 'g1', 'g2', 'g3', 'sampled', 'tokens')} | {'run': D, 'decided_by': d.get('decided_by') or 'readers'}
+                      | ({'panel': d['panel']} if d.get('decided_by') == 'panel' else {}), open(os.path.join(folder, 'checks.json'), 'w'), indent=1, ensure_ascii=False)
             want, have = rung_of(d['answer']), row.get('rung')
             base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'checker: {d["answer"]} (all four gates)',
                     '--by', 'checker', '--quotes', folder, '--checks', os.path.join(folder, 'checks.json'), '--store', store, '--rungs', str(rungs)] \
                 + (['--saved-root', opt('--saved-root')] if opt('--saved-root') else [])
             if want == have: tries = [base]
             else:
-                qs = list(dict.fromkeys(q for q in (d['g0']['quotes'] + [(d.get('g3') or {}).get('quote') or '']) if q.strip()))
+                if d.get('decided_by') == 'panel': qs = [q for q in [(d.get('panel') or {}).get('decisive_clause') or ''] if q.strip()]   # the judge's clause
+                else: qs = list(dict.fromkeys(q for q in (d['g0']['quotes'] + [(d.get('g3') or {}).get('quote') or '']) if q.strip()))
                 if want is None: qs.append('')
                 tries = [base + ['--rung', 'none' if want is None else str(want), '--deciding-words', q] for q in qs]
             msgs = []
@@ -404,7 +462,9 @@ def apply():
                 p = subprocess.run(cmd, capture_output=True, text=True)
                 if p.returncode == 0: settled.append((b, d['answer'])); break
                 msgs.append((p.stdout + p.stderr).strip().replace('\n', ' | '))
-            else: failed.append((b, ' || '.join(msgs) or 'no quote to use'))
+            else:
+                failed.append((b, ' || '.join(msgs) or 'no quote to use'))
+                if sealed: shadow.void_seal(X, b, sealed, 'bill_table.py settle refused: the sealed answer was never applied')   # m8
             table = json.load(open(tpath)); continue
         if (row.get('checker') or {}).get('run') == D and (row.get('checker') or {}).get('held') == (d['held_by'] or 'brake'): continue
         kind, short, what, how = item_for(d if d['held_by'] else {**d, 'held_by': 'brake', 'why': braked}, b, tpath, folder)
@@ -416,7 +476,7 @@ def apply():
     for b, a in settled: print(f'settled {b} by checker: {a}')
     for b, g, k in held: print(f'held {b} at {g}: the flag stays (its people held) -> list item ({k})')
     for b, why in failed: print(f'NO VERDICT {b}: bill_table.py settle refused: {why} (still flagged)')
-    print(f'{len(settled)} settled by checker, {len(held)} held, {len(failed)} refused' + (f'; BRAKE: {braked}' if braked else ''))
+    print(f'{len(settled)} settled by checker, {len(held)} held, {len(failed)} refused' + ''.join(f'; BRAKE ({r}): {w}' for r, w in brakes.items() if w))
     reverse_rows(prof, opt('--rulings', RULINGS))
     sys.exit(1 if failed else 0)
 
@@ -429,7 +489,7 @@ def reverse_rows(prof, RD):
         for b, r in json.load(open(f))['bills'].items():
             if r.get('settled_by') != 'checker': continue
             n += 1
-            cited = ((r.get('checks') or {}).get('g0') or {}).get('rulings') or [[], []]
+            cited = cited_rulings(r.get('checks') or {})
             g = index.g1(_precedent.label(r.get('rung')), cited, b)
             if g['result'] != 'conflict': continue
             why = f'{_precedent.label(r.get("rung"))} is no longer among the examples of {", ".join(g["conflicts"])}'
@@ -444,7 +504,222 @@ def reverse():
     reverse_rows(prof, opt('--rulings', RULINGS))
 
 
+# ---- the panel decides G0 holds (spec 2026-12-18) ----
+
+PANEL_KINDS = ('abstain', 'split')   # a both-cannot-read fault or a missing reader file is never sent: the text is the problem
+PANEL_OUTSIDE_TOKENS, PANEL_JUDGE_TOKENS = 22_000, 150_000   # per bill: one deciding model; one Opus judge read
+
+
+def _panel_clash(a, b):
+    import _panel
+    return _panel.clash(a, b)
+
+
+def panel_verdict(X):
+    """The recorded verdict of the panel stratum in spot folder X (PASSED | NOT PASSED), or None."""
+    import shadow
+    if not os.path.exists(os.path.join(X, 'ledger.jsonl')): return None
+    v = [e for e in shadow.ledger(X) if e.get('kind') == 'checker-verdict' and e.get('stratum') == 'panel']
+    return v[0]['verdict'] if v else None
+
+
+def reader_prompt_sha(D, b):
+    try: return hashlib.sha256(open(os.path.join(D, b, 'reader-1.md'), 'rb').read()).hexdigest()
+    except OSError: return None
+
+
+def panel_result(D, b, answers):
+    """<D>/<bill>/panel.json when it was made from today's reader-1.md and the readers' answers it records, else None:
+    a rebuilt prompt or a new reading is decided afresh (final review I4, as m7 for G3)."""
+    f = os.path.join(D, b, 'panel.json')
+    if not os.path.exists(f): return None
+    pr = json.load(open(f))
+    if pr.get('prompt_sha') != reader_prompt_sha(D, b) or pr.get('reader_answers') != list(answers or []): return None
+    return pr
+
+
+def panel_due(d):
+    return (d.get('held_by') == 'G0') and (d.get('g0') or {}).get('kind') in PANEL_KINDS
+
+
+def in_force_twins(S5, bills, store):
+    """{bill: [(twin, answer)]}: each unflagged row in the topic's bill tables (its answer is in force, whoever set it)
+    whose instrument has the same operative text as the bill (spec 2026-12-18: a panel never contradicts one)."""
+    paths = bill_table.instrument_paths(store)
+    def text(b):
+        if b not in paths: return ''
+        return re.sub(r'\s+', ' ', str(json.load(open(paths[b])).get('operative_text') or '')).strip()
+    want = {}
+    for b in bills:
+        t = text(b)
+        if t: want.setdefault(t, []).append(b)
+    out = {b: [] for b in bills}
+    if not want: return out
+    for f in sorted(glob.glob(os.path.join(S5, 'bill-table-*.json'))):
+        if not re.fullmatch(r'bill-table-[a-z]{2}\.json', os.path.basename(f)): continue
+        for o, r in json.load(open(f))['bills'].items():
+            if (r.get('flag') or '').strip(): continue
+            for b in want.get(text(o), []):
+                if o != b: out[b].append((o, _precedent.label(r.get('rung'))))
+    return out
+
+
+def panel():
+    """checker.py panel prepare|load --profile <json> --dir <run dir> [--store <dir>] [--decision-models a,b] [--model <G3 id>]
+    prepare  each abstain/split G0 hold in <dir>/decisions.jsonl: every deciding model reads reader 1's prompt (saved
+             answers reused, an error asked again), then two Opus judge prompts (opinions in opposite orders: the two
+             readers with their reasoning, then each model) and <dir>/panel/jobs.tsv for wave.py. Refused when a deciding
+             company is G3's or an audit company.
+    load     each bill with both judge reads: _panel.settle on the two reads, the run's identical-text panel bills and
+             every identical-text row in force in the topic's tables; writes <dir>/<bill>/panel.json."""
+    import _panel
+    what = sys.argv[2] if len(sys.argv) > 2 else ''
+    prof, rungs = profile(); D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); store = opt('--store', bill_table.STORE)
+    dec = read_decisions(D); due = sorted(b for b, d in dec.items() if panel_due(d)); PD = os.path.join(D, 'panel')
+    if what == 'prepare':
+        models = [m for m in (opt('--decision-models') or ','.join(_panel.DECISION_MODELS)).split(',') if m]
+        bad = _panel.clash(models, AUDIT_MODELS + [opt('--model', _openrouter.MODEL)])
+        if bad: die(f'deciding model company {", ".join(bad)} is also G3\'s or an audit company: no company both decides a bill and checks it')
+        todo, stamp = [], re.sub(r'[^0-9]', '', __import__('datetime').datetime.now().isoformat())[:14]
+        for b in due:
+            if panel_result(D, b, dec[b]['g0']['answers']): continue
+            if os.path.exists(os.path.join(D, b, 'panel.json')):   # stale: made from another prompt or other answers; kept, moved aside
+                os.rename(os.path.join(D, b, 'panel.json'), os.path.join(D, b, f'panel.stale-{stamp}.json'))
+                if os.path.exists(os.path.join(PD, b)): os.rename(os.path.join(PD, b), os.path.join(PD, f'{b}.stale-{stamp}'))
+                print(f'{b}: the panel result was made from another reader prompt or other reader answers: asked afresh')
+            todo.append(b)
+        print(f'token estimate: {len(todo)} bill(s) x {len(models)} deciding model(s) x ~{PANEL_OUTSIDE_TOKENS:,} = '
+              f'{len(todo) * len(models) * PANEL_OUTSIDE_TOKENS:,} outside at most (saved answers reused); then {2 * len(todo)} Opus judge '
+              f'reads x ~{PANEL_JUDGE_TOKENS:,} = {2 * len(todo) * PANEL_JUDGE_TOKENS:,} (the wave)')
+        key, spent, jobs = None, [0, 0.0], ['name\tprompt_file\tmodel\ttools']
+        for b in todo:
+            try: prompt = open(os.path.join(D, b, 'reader-1.md')).read()
+            except OSError: print(f'{b}: no reader-1.md: not sent'); continue
+            O = os.path.join(PD, b, 'outside'); os.makedirs(O, exist_ok=True); outside = {}
+            for m in models:
+                f = os.path.join(O, m.replace('/', '__') + '.json')
+                r = json.load(open(f)) if os.path.exists(f) else {}
+                if not r or r.get('error'):
+                    if key is None:
+                        try: key = _openrouter.key()
+                        except _openrouter.NoKey as e: die(str(e))
+                    r = _panel.ask_all(prompt, [m], key, bill=b)[m]; json.dump(r, open(f, 'w'), indent=1)
+                    spent[0] += sum(v or 0 for v in (r.get('usage') or {}).values()); spent[1] += float(r.get('cost') or 0)
+                outside[m] = r
+            failed = [f'{m} ({r.get("error")})' for m, r in outside.items() if r.get('error') or not r.get('answer')]
+            if failed:   # final review M6: the judge never decides without every deciding company's opinion
+                print(f'{b}: deciding model {", ".join(failed)} gave no answer: no judge prompt; run panel prepare again'); continue
+            ops = _panel.g0_opinions(dec[b]['g0'], outside)
+            for n in (1, 2):
+                md = os.path.join(PD, b, f'judge-{n}.md')
+                open(md, 'w').write(_panel.judge_prompt(prompt, ops, os.path.join(PD, b, f'judge-{n}.json'), reverse=n == 2))
+                jobs.append(f'panel{n}-{b}\t{md}\topus\tWrite')
+            json.dump({'models': models, 'prompt_sha': reader_prompt_sha(D, b), 'reader_answers': list(dec[b]['g0']['answers'] or [])},
+                      open(os.path.join(PD, b, 'models.json'), 'w'))
+        os.makedirs(PD, exist_ok=True); open(os.path.join(PD, 'jobs.tsv'), 'w').write('\n'.join(jobs) + '\n')
+        print(f'wrote {len(jobs) - 1} judge prompt(s) and {PD}/jobs.tsv; deciding models used {spent[0]:,} tokens, ${spent[1]:.2f}. '
+              f'Next: wave.py {PD}/jobs.tsv --out {PD}/wave --add-dir {D}, then checker.py panel load'); return
+    if what == 'load':
+        reads = {}
+        for b in due:
+            js = [os.path.join(PD, b, f'judge-{n}.json') for n in (1, 2)]
+            if not all(os.path.exists(j) for j in js): continue
+            got = []
+            for j in js:
+                try: x = json.load(open(j))
+                except ValueError: x = None
+                got.append(x if isinstance(x, dict) else None)
+            if None in got: print(f'{b}: a judge file is not a JSON object yet: waiting'); continue
+            reads[b] = got
+        # identical-text bills in this run: other panel bills, and bills the two readers agreed on (final review I2)
+        agreed = {o: d['answer'] for o, d in dec.items() if (d.get('g0') or {}).get('kind') == 'agree' and d.get('decided_by', 'readers') != 'panel'}
+        run_twins = audit_twins(sorted(set(reads) | set(agreed)), store)
+        # a replay or canary run (exam.json beside its run folder) never reads rows in force: they hold the known answer (I3)
+        leave = '--leave-out' in sys.argv or os.path.exists(os.path.join(os.path.dirname(D), 'exam.json'))
+        held = {} if leave else in_force_twins(prof['stage5'].rstrip('/'), sorted(reads), store)
+        if leave: print('a replay or canary run: identical-text rows in force are not read (they hold the known answer)')
+        n = 0
+        for b, (r1, r2) in sorted(reads.items()):
+            tw = {o: (reads[o][0].get('answer') if _panel.norm(reads[o][0].get('answer')) == _panel.norm(reads[o][1].get('answer')) else 'split')
+                  for o in run_twins.get(b, []) if o in reads}
+            tw.update({o: agreed[o] for o in run_twins.get(b, []) if o in agreed and o not in reads})
+            tw.update(dict(held.get(b, [])))
+            d = _panel.settle(r1, r2, tw)
+            mf = os.path.join(PD, b, 'models.json'); made = json.load(open(mf)) if os.path.exists(mf) else {}; models = made.get('models') or []
+            outside = {m: json.load(open(f)) for m in models if os.path.exists(f := os.path.join(PD, b, 'outside', m.replace('/', '__') + '.json'))}
+            g0 = dec[b]['g0']
+            pos = [{'who': who, 'answer': a} for who, a, _ in _panel.g0_opinions(g0, outside)]
+            pick = lambda k: r1.get(k) if d['status'] == 'decided' else None
+            out = {'answer': d['answer'], 'status': d['status'], 'why': d['why'], 'direction': pick('direction'),
+                   'decisive_clause': (pick('decisive_clause') or '').strip(), 'explanation': (pick('explanation') or '').strip(),
+                   'why_not_others': pick('why_not_others'), 'rulings': sorted(set((r1.get('rulings') or []) + (r2.get('rulings') or []))) if d['status'] == 'decided' else [],
+                   'proposed_rule': pick('proposed_rule'), 'confidence': pick('confidence'), 'earlier_answer': None,
+                   'positions': pos, 'models': models, 'reads': [r1, r2],
+                   'prompt_sha': made.get('prompt_sha'), 'reader_answers': made.get('reader_answers'),
+                   'tokens': {'outside': sum(sum(int(v or 0) for v in (r.get('usage') or {}).values()) for r in outside.values())}}
+            os.makedirs(os.path.join(D, b), exist_ok=True)
+            json.dump(out, open(os.path.join(D, b, 'panel.json'), 'w'), indent=1, ensure_ascii=False); n += 1
+            print(f'{b}: {d["status"]} {d["answer"] or ""} ({d["why"]})')
+        waiting = [b for b in due if b not in reads]
+        print(f'wrote {n} panel result(s)' + (f'; {len(waiting)} still without both judge reads' if waiting else '')); return
+    die('usage: ' + panel.__doc__.splitlines()[0])
+
+
 # ---- the blind spot-check (spec 5.2) ----
+
+HELD_OUTCOMES = ('stopped a wrong answer', 'held a right answer', 'unsettled')
+
+
+def held_outcome(answer, audit):
+    """What one hold did, read against its audit line (None: not audited yet)."""
+    if audit is None: return None
+    if audit.get('status') != 'decided': return 'unsettled'
+    return 'held a right answer' if audit.get('answer') == answer else 'stopped a wrong answer'
+
+
+def spot_held(X, prof, sub, held_folder):
+    """Measure the HOLDS (2026-12-18): the pass audit measures only bills the checker lets through. `seal-held` seals
+    every held decision of --dir that has an answer (a cannot-read or an unsettled split has none) as stratum
+    held-<gate> in a folder of its own (exam.json held: true; default <spot root>-held); `spot audit prepare|load`
+    then audit those seals blind, as they audit passes; `score-held` reads, per gate and route (readers | panel),
+    how many holds stopped a wrong answer, held a right one, or wait unsettled. It scores nothing, writes no
+    misses or answered file and records no verdict: a hold is not an applied answer."""
+    import shadow
+    entries = shadow.ledger(X) if os.path.exists(os.path.join(X, 'ledger.jsonl')) else []
+    if not held_folder and (entries or sub == 'score-held'):
+        die(f'{X} is not a held-audit folder (no exam.json held: true): held decisions are measured in their own folder, '
+            f'never beside the pass audit')
+    if sub == 'seal-held':
+        D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
+        ex = shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
+        if ex.get('held') is not True:
+            json.dump({**ex, 'held': True, 'held_note': 'measures held decisions against the audit panel; never scored as applied answers'},
+                      open(os.path.join(X, 'exam.json'), 'w'), indent=1)
+        n, skipped = 0, []
+        for b, d in sorted(read_decisions(D).items()):
+            if d['result'] != 'hold': continue
+            if not d.get('answer') or d['answer'] in ('cannot-read', 'ask-chris'): skipped.append(f'{b} ({d["held_by"]}, no answer)'); continue
+            try: shadow.seal_decision(X, D, b, d, f'held-{d["held_by"]}'); n += 1
+            except ValueError as e: print(f'not sealed {b}: {e}')
+        print(f'sealed {n} held decision(s) in {X}' + (f'; left out {len(skipped)}: {", ".join(skipped)}' if skipped else '')); return
+    bad = shadow.check_files(X, entries)
+    if bad: die('the sealed files do not match their seals:\n  ' + '\n  '.join(bad))
+    last = {}
+    for e in entries:
+        if e.get('kind') == 'audit': last[e['bill']] = e
+    tally = {}
+    for b, s in sorted(shadow.sealed_bills(entries).items()):
+        d = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
+        gate, route = s['stratum'].replace('held-', ''), d.get('decided_by') or 'readers'
+        out = held_outcome(d['answer'], last.get(b))
+        a = last.get(b) or {}
+        print(f'{b} {gate} {route} {d["answer"]} audit {a.get("answer") or a.get("status") or "-"}: {out or "not audited yet"}')
+        tally.setdefault((gate, route), []).append(out)
+    for (gate, route), outs in sorted(tally.items()):
+        c = {k: outs.count(k) for k in HELD_OUTCOMES}
+        print(f'{gate} {route}: {len(outs)} held: ' + ', '.join(f'{c[k]} {k}' for k in HELD_OUTCOMES)
+              + (f' ({outs.count(None)} not audited yet)' if None in outs else ''))
+
 
 def spot():
     import shadow
@@ -455,12 +730,16 @@ def spot():
         rows = _tsv(os.path.join(X, 'misses.tsv'))
         if not any(r['bill'] == b for r in rows): die(f'{b} is not a spot-check miss in {X}/misses.tsv')
         _write_misses(X, mark_fixed(rows, b, lesson, commit)); print(f'{b}: lesson {lesson}, fix {commit}'); return
+    held_folder = os.path.exists(os.path.join(X, 'exam.json')) and json.load(open(os.path.join(X, 'exam.json'))).get('held') is True
+    if sub in ('seal-held', 'score-held'): return spot_held(X, prof, sub, held_folder)
+    if held_folder and sub in ('seal', 'score'):
+        die(f'{X} is a held-audit folder (exam.json held: true): use spot seal-held | score-held there; the pass audit lives in its own folder')
     if sub == 'seal':   # a record-only run: every decision that would apply, sealed as `before-switch` (scored apart)
         D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
         n = 0
         for b, d in sorted(read_decisions(D).items()):
             if d['result'] != 'apply': continue
-            try: shadow.seal_decision(X, D, b, d, 'before-switch'); n += 1
+            try: shadow.seal_decision(X, D, b, d, 'before-switch-panel' if d.get('decided_by') == 'panel' else 'before-switch'); n += 1
             except ValueError as e: print(f'not sealed {b}: {e}')
         print(f'sealed {n} decision(s) as before-switch in {X}'); return
     entries = shadow.ledger(X); bad = shadow.check_files(X, entries)
@@ -489,20 +768,31 @@ def spot():
         for n in notes: print(n)
         at = {b: str(tables[b].get('settled_at') or '') for b, _, _ in rows}
     res, misses, new = {'live': [], 'before-switch': []}, _tsv(os.path.join(X, 'misses.tsv')), []
-    answered = []
+    resealed = shadow.reseals(entries)
+    answered, answered_panel = [], []
     for b, value, words in rows:
-        dec = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
-        ok = dec['answer'] == value; res.setdefault(stratum[b], []).append(ok)
-        if stratum[b] == 'live': answered.append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
-        if not ok: new.append({'bill': b, 'checker': dec['answer'], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': ''})
+        # every answer applied to the bill: the first seal and any reseal after a reopen; right only if all are (m8)
+        given = [json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))['answer']] + [r['answer'] for r in resealed.get(b, [])]
+        wrong = [a for a in given if a != value]; ok = not wrong; res.setdefault(stratum[b], []).append(ok)
+        if stratum[b] in ('live', 'panel'): (answered if stratum[b] == 'live' else answered_panel).append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
+        if not ok: new.append({'bill': b, 'checker': wrong[-1], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': '', 'route': route_of(stratum[b])})
     _write_misses(X, misses_add(misses, new))
-    with open(os.path.join(X, 'answered.tsv'), 'w') as fh:
-        fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in answered))
+    for name, rs in (('answered.tsv', answered), ('answered-panel.tsv', answered_panel)):
+        with open(os.path.join(X, name), 'w') as fh:
+            fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in rs))
     for st, r in res.items():
         lo, hi = wilson(sum(r), len(r))
         print(f'{st}: {sum(r)}/{len(r)} right' + (f' (Wilson 95% {lo:.3f}-{hi:.3f})' if r else ''))
-    live = res['live']
-    verdicts = [e for e in entries if e.get('kind') == 'checker-verdict']
+    live, pan = res['live'], res.get('panel', [])
+    verdicts = [e for e in entries if e.get('kind') == 'checker-verdict' and (e.get('stratum') or 'live') == 'live']
+    pverdicts = [e for e in entries if e.get('kind') == 'checker-verdict' and e.get('stratum') == 'panel']
+    if not pverdicts and len(pan) >= SPOT_CHECKPOINT:   # spec 2026-12-18: the panel stratum's own verdict, after-switch audits only
+        pverdicts = [shadow.append(X, {'kind': 'checker-verdict', 'stratum': 'panel', 'verdict': spot_verdict(pan), 'right': sum(pan[:SPOT_CHECKPOINT]),
+                                       'bills': [r['bill'] for r in answered_panel[:SPOT_CHECKPOINT]]})]
+    pb = brake(X, 'panel')
+    if pb: print(f'BRAKE (panel): {pb}')
+    if pverdicts: print(f'=== PANEL VERDICT (recorded {pverdicts[0]["at"]}, first {SPOT_CHECKPOINT} panel audits): {pverdicts[0]["verdict"]} ({pverdicts[0]["right"]}/{SPOT_CHECKPOINT}) ===')
+    elif pan or any(s in PANEL_STRATA for s in stratum.values()): print(f'=== panel: no verdict yet: {len(pan)} of {SPOT_CHECKPOINT} panel audits ===')
     if not verdicts and len(live) >= SPOT_CHECKPOINT:
         verdicts = [shadow.append(X, {'kind': 'checker-verdict', 'verdict': spot_verdict(live), 'right': sum(live[:SPOT_CHECKPOINT]),
                                       'bills': [r['bill'] for r in answered[:SPOT_CHECKPOINT]]})]
@@ -534,6 +824,17 @@ def canary_pick(pool, run, seed, live):
     """One canary per 10 live bills (at least one), ordered by sha256(seed + run + bill): the same run picks the same."""
     n = min(len(pool), max(1, -(-live // 10)))
     return sorted(pool, key=lambda b: hashlib.sha256(f'{seed}{run}{b}'.encode()).hexdigest())[:n]
+
+
+def canary_entry(bill, result, run_dir, decision):
+    """The ledger line of one scored canary; route = the route that decided it (readers | panel, spec 2026-12-18)."""
+    return {'kind': 'canary', 'bill': bill, 'run': os.path.basename(run_dir), 'dir': run_dir, 'result': result,
+            'route': (decision or {}).get('decided_by') or 'readers'}
+
+
+def write_canaries(X, rows):
+    with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
+        fh.write('bill\tat\tresult\troute\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\t{e.get("route") or "readers"}\n' for e in rows))
 
 
 def canary_results(decisions, truth):
@@ -645,15 +946,15 @@ def canary():
             return replay_decide(prof, os.path.join(C, 'tamper'))
         return replay_decide(prof, C)
     if sub == 'score':
-        ce = json.load(open(os.path.join(C, 'exam.json'))); res = canary_results(read_decisions(os.path.join(C, 'run')), {b: truth[b] for b in ce['bills']})
+        cdec = read_decisions(os.path.join(C, 'run'))
+        ce = json.load(open(os.path.join(C, 'exam.json'))); res = canary_results(cdec, {b: truth[b] for b in ce['bills']})
         done = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'canary'}
         for b, r in sorted(res.items()):
-            if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, {'kind': 'canary', 'bill': b, 'run': os.path.basename(D), 'dir': D, 'result': r})
+            if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, canary_entry(b, r, D, cdec.get(b)))
         rows = [e for e in shadow.ledger(X) if e.get('kind') == 'canary']
-        with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
-            fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
+        write_canaries(X, rows)
         _write_misses(X, misses_add(_tsv(os.path.join(X, 'misses.tsv')), [{'bill': e['bill'], 'checker': 'canary', 'reference': truth.get(e['bill']), 'answered_at': e['at'],
-                                                                         'lesson': '', 'fix': ''} for e in rows if e['result'] == 'wrong']))
+                                                                         'lesson': '', 'fix': '', 'route': e.get('route') or 'readers'} for e in rows if e['result'] == 'wrong']))
         T = os.path.join(C, 'tamper')
         if os.path.exists(os.path.join(T, 'exam.json')):
             te = json.load(open(os.path.join(T, 'exam.json'))); tr_ = tamper_results(read_decisions(os.path.join(T, 'run')), {b: truth[b] for b in te['bills']})
@@ -673,8 +974,7 @@ def canary():
             rows = rows + [{**e, 'result': 'wrong'} for e in tall if e['result'] == 'miss']   # a tamper miss is a canary miss
             _write_misses(X, misses_add(_tsv(os.path.join(X, 'misses.tsv')), [{'bill': e['bill'], 'checker': 'tamper', 'reference': 'held or changed', 'answered_at': e['at'],
                                                                              'lesson': '', 'fix': ''} for e in tall if e['result'] == 'miss']))
-            with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
-                fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
+            write_canaries(X, rows)
         applied = [e for e in rows if e['result'] != 'held' and e.get('kind') == 'canary']; right = sum(e['result'] == 'right' for e in applied)
         print(f'this run: {", ".join(f"{b} {r}" for b, r in sorted(res.items()))}')
         print(f'canaries so far: {right}/{len(applied)} applied right, {sum(e.get("kind") == "canary" and e["result"] == "held" for e in rows)} held'
@@ -682,8 +982,11 @@ def canary():
                  if len(applied) >= CANARY_CHECKPOINT else f'; no verdict until {CANARY_CHECKPOINT} applied'))
         waiting = sorted(b for b, r in res.items() if r == 'waiting')
         if waiting: print(f'waiting (no decision yet, not scored): {", ".join(waiting)}')
-        b_ = brake(X)
+        via = [e for e in applied if e.get('route') == 'panel']
+        if via: print(f'canaries decided by the panel (counted apart, spec 2026-12-18): {sum(e["result"] == "right" for e in via)}/{len(via)} applied right')
+        b_ = brake(X); pb = brake(X, 'panel')
         if b_: print(f'BRAKE: {b_}')
+        if pb: print(f'BRAKE (panel): {pb}')
         failed = len(applied) >= CANARY_CHECKPOINT and sum(e['result'] == 'right' for e in applied[:CANARY_CHECKPOINT]) < CANARY_PASS
         sys.exit(1 if b_ or failed else 0)
     die('usage: checker.py canary pool|add|decide|score --profile <json> --truth <tsv> [--dir <live run>] [--replay <dir> --review <verdicts.txt>] [--pre <dir>]')
@@ -727,7 +1030,7 @@ def tamper_rows(entries):
 
 def _write_misses(X, rows):
     os.makedirs(X, exist_ok=True)
-    cols = ['bill', 'checker', 'reference', 'answered_at', 'lesson', 'fix']   # reference: the audit answer (or Chris's, in an old folder)
+    cols = ['bill', 'checker', 'reference', 'answered_at', 'lesson', 'fix', 'route']   # route: readers | panel (blank = readers)   # reference: the audit answer (or Chris's, in an old folder)
     with open(os.path.join(X, 'misses.tsv'), 'w') as fh:
         fh.write('\t'.join(cols) + '\n' + ''.join('\t'.join(str(r.get(c) or r.get('chris') or '') if c == 'reference' else str(r.get(c) or '') for c in cols) + '\n' for r in rows))
 
@@ -979,7 +1282,7 @@ def replay():
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
-    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay, 'spot': spot, 'canary': canary}.get(cmd, lambda: die('usage: ' + USAGE))()
+    {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay, 'spot': spot, 'canary': canary, 'panel': panel}.get(cmd, lambda: die('usage: ' + USAGE))()
 
 
 if __name__ == '__main__':

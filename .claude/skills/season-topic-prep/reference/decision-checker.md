@@ -28,8 +28,13 @@ switch cannot open a path that skips G1 to G3.
 
 ## Reversing a decision
 
-`checker.py reverse` (also at the end of every `apply`) re-runs G1 on every checker-settled row; a conflict reopens
-it (`bill_table.py reopen`: flag back, people held, history kept) and the next run decides it with the new evidence.
+`checker.py reverse` re-runs G1 on every checker-settled row; a conflict reopens it (`bill_table.py reopen`: flag
+back, people held, history kept). It runs by itself at the start of every `decide` (not a `--leave-out` replay) and
+at the end of every `apply`, so a ruling changed by any route (the rulings tool or a hand edit) or a Chris settle is
+caught by the next run, which decides the reopened bill in the same pass; run it by hand to catch it sooner. A
+sampled bill keeps its first seal when reopened; if a later run applies another answer, that answer is sealed beside
+it (`reseal`) and the bill scores right only when every applied answer is right. A settle refused after its seal
+voids the seal (`seal-void`; the copy moves to `sealed-void/`).
 When Chris changes the rung of a checker-settled bill, `bill_table.py settle` logs it in `reader-overturns.tsv` and
 files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learning.md) step 1).
 
@@ -46,8 +51,9 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
   identical-text bills agree. No bill goes to Chris. Verdict at 20 decided: pass at 19. Unsettled audits go to the
   answer review.
 - **Canaries** (`checker.py canary pool | add | decide [--tamper] | score`): one known-answer bill per 10 live bills,
-  hidden by the replay's leave-one-out in `<run>/canary/`, never applied; a tampered copy with the deciding words cut
-  must be held or answered differently. Bars: 95% right at 20, 90% of tampers at 20.
+  hidden by the replay's leave-one-out in `<run>/canary/`, never applied; a tampered copy with every copy of the
+  deciding fact cut must be held or answered differently (confirm the fact is gone before scoring a tamper; the tool
+  refuses a cut that leaves any 6-word run of it). Bars: 95% right at 20, 90% of tampers at 20.
 - **Brake:** 2 audit disagreements or 2 canary misses in the last 20 hold every `apply` until each has a lesson and a
   fix commit (`spot fixed --bill <id> --lesson <file> --commit <sha>`).
 

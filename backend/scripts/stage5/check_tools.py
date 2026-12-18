@@ -1618,6 +1618,21 @@ def precedent_conflict_fires(t):
 
 
 @check
+def precedent_ignores_scope_rulings(t):
+    """Held rate, 2026-12-18: a `record-kind` (or `source`) ruling says which records count, not which rung, so the rungs
+    of its example bills are incidental. On the replay, s5-main-subject held 5 right answers and caught none (measured for
+    harm on the replay and the 12-17 live run: 5 right released, 0 wrong). Its mismatch is `scope`, not a conflict.
+    Control: the same line as a `ladder` ruling still conflicts."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (None, None)},
+                                   {'tp.main': ('active', ['tp'], 'A crime part is the main subject (XX-HB-1-2025).')})
+    assert pr.Index(RD, S5, 'tp').g1('rung 4', [['tp.main'], ['tp.main']], 'XX-HB-7-2025')['result'] == 'conflict', 'control: a ladder ruling'
+    for kind in ('record-kind', 'source'):
+        f = f'{RD}/tp.main.md'; txt = re.sub(r'(?m)^kind: .*$', f'kind: {kind}', open(f).read()); assert f'kind: {kind}' in txt; open(f, 'w').write(txt)
+        g = pr.Index(RD, S5, 'tp').g1('rung 4', [['tp.main'], ['tp.main']], 'XX-HB-7-2025')
+        assert g['result'] == 'no-precedent' and g['conflicts'] == [] and g['scope'] == ['tp.main'], (kind, g)
+
+
+@check
 def precedent_set_membership_allows_two_rungs(t):
     pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (4, None)},
                                    {'tp.fee': ('active', ['tp'], 'Harder is rung 3 (XX-HB-1-2025); cheaper is rung 4 (XX-HB-2-2025).')})
@@ -1730,6 +1745,469 @@ def panel_settles_only_when_both_reads_and_twins_agree(t):
     d = m.settle({'answer': 'rung 4'}, {'answer': '4'}, twins={'XX-HB-1-2024': '4'}); assert d['status'] == 'decided' and d['answer'] == 'rung 4', d
     for a, b in (({'answer': 'maybe'}, {'answer': 'maybe'}), ({}, {'answer': 'rung 2'}), (None, None)):
         d = m.settle(a, b); assert d['status'] == 'unsettled' and d['answer'] is None, (a, b, d)
+
+
+@check
+def panel_companies_and_g0_opinions(t):
+    """Spec 2026-12-18: a company (the model id before '/') never both decides a G0 hold and checks or audits it; the
+    judge's opinions on a G0 hold are reader 1, reader 2 (an abstain's reason included), then each deciding model."""
+    m = panel_module(); ck = ck_module()
+    assert m.company('deepseek/deepseek-v4-pro') == 'deepseek' and m.company('qwen') == 'qwen'
+    assert m.clash(['deepseek/a', 'google/b'], ['qwen/x', 'deepseek/y']) == ['deepseek'] and m.clash(['a/x'], ['b/y']) == []
+    taken = {m.company(x) for x in ck.AUDIT_MODELS + [ck._openrouter.MODEL]}
+    assert m.DECISION_MODELS and not m.clash(m.DECISION_MODELS, sorted(taken)), (m.DECISION_MODELS, taken)
+    ops = m.g0_opinions({'answers': ['ask-chris', 'rung 3'], 'reasoning': ['the text is unclear', 'sets a wait']},
+                        {'deepseek/a': {'answer': 'rung 3', 'reasoning': 'r'}, 'google/b': {'answer': None, 'error': 'busy'}})
+    assert ops == [('reader 1', 'ask-chris', 'the text is unclear'), ('reader 2', 'rung 3', 'sets a wait'),
+                   ('outside model deepseek/a', 'rung 3', 'r'), ('outside model google/b', None, 'busy')], ops
+
+
+PANEL_FL = ('XX-HB-2-2025', 'XX-HB-4-2025', 'XX-HB-5-2025', 'XX-HB-6-2025', 'XX-HB-7-2025')
+
+
+def panel_run(t, decide_stub=({'bill': 'XX-HB-2-2025', 'answer': 'rung 3'},)):
+    """A decided run: XX-HB-2 agree (rung 3), XX-HB-4 split, XX-HB-5 both cannot-read, XX-HB-6 abstain (ask-chris +
+    cannot-read), XX-HB-7 abstain (ask-chris + rung 4). Due for the panel: 4, 6, 7."""
+    P, S, S5, T, R, RD = checker_fixture(t, PANEL_FL); D = f'{t}/run'
+    both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report', reasoning='A report is a study.'); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report')
+    both(D, 'XX-HB-5-2025', 'cannot-read')
+    reader_answer(D, 'XX-HB-6-2025', 1, 'ask-chris', '', reasoning='No ruling names a study.'); reader_answer(D, 'XX-HB-6-2025', 2, 'cannot-read', '')
+    reader_answer(D, 'XX-HB-7-2025', 1, 'ask-chris', '', reasoning='The old fee is not shown.'); reader_answer(D, 'XX-HB-7-2025', 2, 'rung 4', 'A study', reasoning='A cheaper renewal.')
+    st = OrStub(list(decide_stub))
+    try: p = checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    return P, S, S5, T, R, RD, D
+
+
+def panel_go(P, D, S, st, *a):
+    return run('checker.py', 'panel', *a, '--profile', P, '--dir', D, '--store', S, ok=False,
+               env={'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'})
+
+
+def panel_judges(D, answers, **extra):
+    for b, (a1, a2) in answers.items():
+        for n, a in ((1, a1), (2, a2)):
+            json.dump({'answer': a, 'direction': 'loosening', 'decisive_clause': f'clause {b}', 'explanation': f'read {n} of {b}',
+                       'why_not_others': 'w', 'rulings': ['tp.a'], 'proposed_rule': '', 'confidence': 'high', **extra},
+                      open(f'{D}/panel/{b}/judge-{n}.json', 'w'))
+
+
+@check
+def panel_prepare_asks_only_abstain_and_split(t):
+    """Spec 2026-12-18: `panel prepare` asks each deciding model about every abstain and split hold, never an agreed bill
+    nor a both-cannot-read fault, and writes two Opus judge prompts a bill (opinions in opposite orders, the readers'
+    reasoning included) and one wave jobs file. A second run asks nothing again."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([{'answer': 'rung 2', 'reasoning': f'model says {i}'} for i in range(6)])
+    try:
+        p = panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a,google/b'); n1 = len(st.bodies)
+        q = panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a,google/b')
+    finally: st.close()
+    assert p.returncode == 0 and q.returncode == 0, (p.stdout, p.stderr, q.stderr)
+    assert n1 == 6 and len(st.bodies) == 6, ('3 bills x 2 models, then none again', n1, len(st.bodies))
+    jobs = open(f'{D}/panel/jobs.tsv').read().splitlines()
+    assert jobs[0] == 'name\tprompt_file\tmodel\ttools' and len(jobs) == 7 and all(l.endswith('\topus\tWrite') for l in jobs[1:]), jobs
+    assert sorted(os.listdir(f'{D}/panel')) == ['XX-HB-4-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'jobs.tsv'], os.listdir(f'{D}/panel')
+    j1, j2 = (open(f'{D}/panel/XX-HB-7-2025/judge-{n}.md').read() for n in (1, 2))
+    assert 'The old fee is not shown.' in j1 and 'A cheaper renewal.' in j1 and f'{D}/panel/XX-HB-7-2025/judge-1.json' in j1, j1
+    assert j1.index('reader 1') < j1.index('outside model google/b') and j2.index('outside model google/b') < j2.index('reader 1')
+    assert 'token' in p.stdout.lower(), 'the cost is stated before the calls'
+
+
+@check
+def panel_prepare_refuses_a_decision_company_that_is_g3_or_audit(t):
+    """No company both decides a bill and checks (G3) or audits it: refused before any call, nothing written."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([])
+    try:
+        for bad in ('qwen/foo', 'deepseek/a,openai/b'):
+            p = panel_go(P, D, S, st, 'prepare', '--decision-models', bad)
+            assert p.returncode == 2 and 'company' in p.stdout + p.stderr, (bad, p.stdout, p.stderr)
+    finally: st.close()
+    assert st.bodies == [] and not os.path.exists(f'{D}/panel'), 'nothing asked, nothing written'
+
+
+@check
+def panel_load_decides_on_two_agreeing_reads(t):
+    """`panel load`: both judge reads agree -> D/<bill>/panel.json decided, with the judge's explanation, clause,
+    rulings and every reader's and model's answer as positions; reads that differ -> unsettled; a bill without both
+    reads gets no panel.json yet."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'} for _ in range(3)])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, {'XX-HB-4-2025': ('rung 2', '2'), 'XX-HB-6-2025': ('rung 2', 'no-rung')})
+    p = panel_go(P, D, S, st, 'load'); assert p.returncode == 0, (p.stdout, p.stderr)
+    d4 = json.load(open(f'{D}/XX-HB-4-2025/panel.json'))
+    assert d4['status'] == 'decided' and d4['answer'] == 'rung 2' and d4['explanation'] == 'read 1 of XX-HB-4-2025' and d4['decisive_clause'] == 'clause XX-HB-4-2025', d4
+    assert d4['rulings'] == ['tp.a'] and d4['models'] == ['deepseek/a'] and d4['confidence'] == 'high', d4
+    assert {(x['who'], x['answer']) for x in d4['positions']} == {('reader 1', 'rung 2'), ('reader 2', 'no-rung'), ('outside model deepseek/a', 'rung 2')}, d4['positions']
+    d6 = json.load(open(f'{D}/XX-HB-6-2025/panel.json')); assert d6['status'] == 'unsettled' and d6['answer'] is None, d6
+    assert not os.path.exists(f'{D}/XX-HB-7-2025/panel.json'), 'no reads yet: nothing written'
+
+
+@check
+def panel_load_unsettled_when_a_twin_in_force_disagrees(t):
+    """A panel answer never contradicts an identical-text bill whose answer is in force (an unflagged row in any of the
+    topic's tables), nor another panel bill of the run with the same text: such a bill loads unsettled, naming the twin."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    i7 = f'{S}/instruments/state-xx/XX-HB-7-2025.json'; d = json.load(open(i7)); d['operative_text'] = RD_TEXT['XX-HB-3-2025']; json.dump(d, open(i7, 'w'))
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'} for _ in range(3)])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, {'XX-HB-7-2025': ('rung 2', 'rung 2')})
+    assert panel_go(P, D, S, st, 'load').returncode == 0
+    d7 = json.load(open(f'{D}/XX-HB-7-2025/panel.json'))
+    assert d7['status'] == 'unsettled' and 'XX-HB-3-2025' in d7['why'], d7   # XX-HB-3-2025 is unflagged at rung 3
+    panel_judges(D, {'XX-HB-7-2025': ('rung 3', 'rung 3')}); os.remove(f'{D}/XX-HB-7-2025/panel.json')
+    assert panel_go(P, D, S, st, 'load').returncode == 0
+    assert json.load(open(f'{D}/XX-HB-7-2025/panel.json'))['status'] == 'decided', 'the same answer as the twin in force'
+
+
+def panel_decided(t, judges, g3, model='stub/model', decide_args=(), **extra):
+    """panel_run, then the panel for XX-HB-4/6/7 with `judges` {bill: (read 1, read 2)}, then decide again with G3
+    answering `g3` (a list of replies, in decide's order). Returns (P, S, S5, T, R, RD, D, decide's process, stub)."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'} for _ in range(3)])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, judges, **extra); assert panel_go(P, D, S, st, 'load').returncode == 0
+    st = OrStub(list(g3))
+    try: p = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', model, *decide_args,
+                 ok=False, env={'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'})
+    finally: st.close()
+    return P, S, S5, T, R, RD, D, p, st
+
+
+@check
+def decide_panel_answer_faces_g1_to_g3(t):
+    """Spec 2026-12-18: a decided panel answer goes through G1 to G3 like a reader answer: applied when the third model
+    gives the same answer, held at G3 when not. The decision line says decided_by panel, keeps the readers' g0, carries
+    the panel's record, and is sampled (every panel bill is audited until the panel stratum's verdict passes)."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-4-2025': ('rung 2', 'rung 2'), 'XX-HB-7-2025': ('rung 2', 'rung 2')},
+                                                 [{'answer': 'rung 2'}, {'answer': 'rung 3'}])   # XX-HB-2 reuses its G3 answer
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    dd = decisions(D); d4, d7 = dd['XX-HB-4-2025'], dd['XX-HB-7-2025']
+    assert d4['result'] == 'apply' and d4['answer'] == 'rung 2' and d4['decided_by'] == 'panel' and d4['g0']['kind'] == 'split', d4
+    assert d4['g0']['panel'] == 'decided' and d4['panel']['decisive_clause'] == 'clause XX-HB-4-2025' and d4['panel']['models'] == ['deepseek/a'], d4
+    assert d4['sampled'] is True and d4['g3']['answer'] == 'rung 2', d4
+    assert d7['result'] == 'hold' and d7['held_by'] == 'G3' and d7['g3']['answer'] == 'rung 3' and d7['decided_by'] == 'panel', d7
+    assert dd['XX-HB-2-2025']['decided_by'] == 'readers' and dd['XX-HB-2-2025']['result'] == 'apply', dd['XX-HB-2-2025']
+
+
+@check
+def decide_panel_g1_reads_the_judge_rulings(t):
+    """G1 on a panel answer reads the rulings the judge cites (the readers of a split or abstain cite none or the other
+    way): a ruling naming XX-HB-3-2025 at rung 3, cited by the judge, holds a panel answer of rung 2 at G1."""
+    os.makedirs(t); RDx = f'{t}/rulings'; os.makedirs(RDx)
+    open(f'{RDx}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 3 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    P, S, S5, T, R, RD, D, p, st = panel_decided(f'{t}/x', {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 3'}], rulings=['tp.wait'])
+    shutil.copy(f'{RDx}/tp.wait.md', f'{RD}/tp.wait.md')
+    st = OrStub([{'answer': 'rung 3'}])
+    try: p = checker_go(f'{t}/x', P, T, D, S, st, apply=False)
+    finally: st.close()
+    d4 = decisions(D)['XX-HB-4-2025']
+    assert d4['held_by'] == 'G1' and d4['g1']['conflicts'] == ['tp.wait'] and d4['decided_by'] == 'panel', d4
+
+
+@check
+def decide_unsettled_panel_stays_g0(t):
+    """An unsettled panel (judge reads differ) never gives an answer: the bill stays held at G0 with the panel's reason,
+    and no gate after G0 runs (G3 not paid)."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-6-2025': ('rung 2', 'rung 4')}, [{'answer': 'rung 3'}])
+    d6 = decisions(D)['XX-HB-6-2025']
+    assert d6['held_by'] == 'G0' and d6['answer'] is None and d6['g0']['panel'] == 'unsettled' and 'panel' in d6['why'] and 'disagree' in d6['why'], d6
+    assert d6['g1'] is None and d6['g3'] is None and len(st.bodies) <= 1, (d6, len(st.bodies))
+
+
+@check
+def decide_panel_g3_company_clash_holds(t):
+    """A panel bill whose third model is from a deciding company is held at G3 and never asked (no company both decides
+    a bill and checks it); a reader-decided bill is asked as usual."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 3'}, {'answer': 'rung 2'}], model='deepseek/x')
+    d4 = decisions(D)['XX-HB-4-2025']
+    assert d4['held_by'] == 'G3' and 'company' in d4['why'] and d4['tokens']['third'] == 0, d4
+    assert [b['model'] for b in st.bodies] == ['deepseek/x'], 'only the reader-decided XX-HB-2-2025 was asked'
+
+
+@check
+def decide_marks_panel_due_never_for_cannot_read(t):
+    """g0.panel: 'due' on an abstain or split hold with no panel result yet; never on a both-cannot-read fault."""
+    P, S, S5, T, R, RD, D = panel_run(t); dd = decisions(D)
+    assert {b: dd[b]['g0'].get('panel') for b in PANEL_FL} == {'XX-HB-2-2025': None, 'XX-HB-4-2025': 'due', 'XX-HB-5-2025': None,
+                                                                'XX-HB-6-2025': 'due', 'XX-HB-7-2025': 'due'}, dd
+
+
+def panel_applied(t, judge_rulings=(), reader_rulings=()):
+    """XX-HB-4-2025 (a split) decided by the panel at rung 2 with the bill's own words as its clause, G3 agreeing, then
+    applied (the fixture's profile is calibrated)."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-4-2025',)); D = f'{t}/run'
+    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report', rulings=reader_rulings); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report', rulings=reader_rulings)
+    st = OrStub([])
+    try: assert checker_go(t, P, T, D, S, st, apply=False).returncode == 0
+    finally: st.close()
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'}])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, {'XX-HB-4-2025': ('rung 2', 'rung 2')}, decisive_clause='A report on widgets is due', rulings=list(judge_rulings))
+    assert panel_go(P, D, S, st, 'load').returncode == 0
+    st = OrStub([{'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--spot-root', f'{t}/spot'))
+    finally: st.close()
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    return P, S, S5, T, R, RD, D
+
+
+@check
+def apply_panel_bill_settles_with_the_judge_clause(t):
+    """Spec 2026-12-18: a panel-decided bill is settled with the judge's decisive clause as its deciding words (the
+    readers' quotes may back another answer), and its row's checks say decided_by panel with the judge's rulings."""
+    P, S, S5, T, R, RD, D = panel_applied(t, judge_rulings=('tp.a',))
+    row = json.load(open(T))['bills']['XX-HB-4-2025']
+    assert row.get('settled_by') == 'checker' and row['rung'] == 2 and not row['flag'].strip(), row
+    assert row['deciding_words'] == 'A report on widgets is due', row['deciding_words']
+    assert row['checks']['decided_by'] == 'panel' and row['checks']['panel']['rulings'] == ['tp.a'], row['checks']
+
+
+WAIT_RULING = "---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 3 (XX-HB-3-2025).'\nstatus: active\n---\n"
+
+
+@check
+def reverse_reopens_a_panel_row_on_the_judge_rulings(t):
+    """`reverse` re-checks a panel-settled row against the rulings the judge cited, not the readers' (a split's readers
+    cite none or the other way): a ruling the judge cited that now names another rung reopens it; the same ruling cited
+    only by the readers of a panel row does not."""
+    P, S, S5, T, R, RD, D = panel_applied(t, judge_rulings=('tp.wait',))
+    open(f'{RD}/tp.wait.md', 'w').write(WAIT_RULING)
+    p = run('checker.py', 'reverse', '--profile', P, '--rulings', RD, ok=False); assert p.returncode == 0, (p.stdout, p.stderr)
+    row = json.load(open(T))['bills']['XX-HB-4-2025']; assert 'reopened XX-HB-4-2025' in p.stdout and row['flag'].strip(), (p.stdout, row)
+    P, S, S5, T, R, RD, D = panel_applied(f'{t}/r', reader_rulings=('tp.wait',))
+    open(f'{RD}/tp.wait.md', 'w').write(WAIT_RULING)
+    p = run('checker.py', 'reverse', '--profile', P, '--rulings', RD, ok=False); assert p.returncode == 0, (p.stdout, p.stderr)
+    assert 'reopened' not in p.stdout and json.load(open(T))['bills']['XX-HB-4-2025'].get('settled_by') == 'checker', p.stdout
+
+
+def ledger_stratum(X):
+    return {e['bill']: e.get('stratum') for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'seal'}
+
+
+@check
+def seal_panel_bills_under_their_own_stratum(t):
+    """Spec 2026-12-18: a panel-decided bill is sealed in its own stratum: `before-switch-panel` in a record-only run,
+    `panel` when applied after the switch, and always sealed (every panel bill is audited until its verdict passes)."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 2'}])
+    assert decisions(D)['XX-HB-4-2025']['result'] == 'apply', decisions(D)['XX-HB-4-2025']
+    q = run('checker.py', 'spot', 'seal', '--profile', P, '--dir', D, '--spot-root', f'{t}/spot', ok=False); assert q.returncode == 0, (q.stdout, q.stderr)
+    assert ledger_stratum(f'{t}/spot') == {'XX-HB-2-2025': 'before-switch', 'XX-HB-4-2025': 'before-switch-panel'}, ledger_stratum(f'{t}/spot')
+    P, S, S5, T, R, RD, D = panel_applied(f'{t}/a')
+    assert ledger_stratum(f'{t}/a/spot') == {'XX-HB-4-2025': 'panel'}, ledger_stratum(f'{t}/a/spot')
+
+
+def audit_folder(t):
+    P, S, S5, T, R, D, p = spot_applied(t, ()); X = f'{t}/spot'; sh = shadow_module()
+    os.makedirs(X, exist_ok=True); ex = json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {'topic_key': 'tp', 'checkpoint_examined': 20}
+    json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
+    def seal(b, checker, audit, stratum):
+        os.makedirs(f'{X}/sealed/{b}'); json.dump({'answer': checker, 'result': 'apply', 'decided_by': 'panel' if 'panel' in stratum else 'readers'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+        sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': stratum, 'files': {}})
+        sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit, 'status': 'decided', 'why': 'w'})
+    return P, T, X, seal
+
+
+@check
+def held_audit_seals_held_answers_by_gate_in_a_folder_of_its_own(t):
+    """2026-12-18 (measure the holds): `spot seal-held` seals each held decision that has an answer, as stratum
+    held-<gate>, in a held-audit folder (exam.json held: true); a hold without an answer (cannot-read, an unsettled
+    split) and every applied bill are left out. The pass folder's `seal` and `score` refuse a held folder, and
+    `seal-held` refuses a pass folder, so the two measurements never mix."""
+    P, S, S5, T, R, D, p = spot_applied(t, ())
+    both(D, 'XX-HB-7-2025', 'rung 2', 'A study is ordered')
+    for f in ('reader-1.md', 'reader-2.md'): shutil.copy(f'{D}/XX-HB-2-2025/{f}', f'{D}/XX-HB-7-2025/{f}')   # sealable, so only the rule leaves it out
+    lines = {'XX-HB-7-2025': {'bill': 'XX-HB-7-2025', 'answer': 'rung 2', 'result': 'apply', 'held_by': None, 'g0': {'kind': 'agree'}},
+             'XX-HB-2-2025': {'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'hold', 'held_by': 'G1', 'decided_by': 'panel', 'g0': {'kind': 'abstain'}},
+             'XX-HB-6-2025': {'bill': 'XX-HB-6-2025', 'answer': None, 'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'split'}}}
+    open(f'{D}/decisions.jsonl', 'w').write(''.join(json.dumps(v) + '\n' for v in lines.values()))
+    H = f'{t}/held'
+    q = run('checker.py', 'spot', 'seal-held', '--profile', P, '--dir', D, '--spot-root', H, ok=False); assert q.returncode == 0, (q.stdout, q.stderr)
+    assert ledger_stratum(H) == {'XX-HB-2-2025': 'held-G1'}, ledger_stratum(H)
+    assert json.load(open(f'{H}/exam.json')).get('held') is True and json.load(open(f'{H}/sealed/XX-HB-2-2025/decision.json'))['answer'] == 'rung 3'
+    for args in (('seal', '--dir', D), ('score', '--tables', T)):
+        q = run('checker.py', 'spot', *args, '--profile', P, '--spot-root', H, ok=False)
+        assert q.returncode == 2 and 'held-audit folder' in q.stderr, (args, q.stdout, q.stderr)
+    X = f'{t}/pass'; os.makedirs(X); shadow_module().append(X, {'kind': 'seal', 'bill': 'XX-HB-9-2025', 'stratum': 'before-switch', 'files': {}})
+    q = run('checker.py', 'spot', 'seal-held', '--profile', P, '--dir', D, '--spot-root', X, ok=False)
+    assert q.returncode == 2 and 'not a held-audit folder' in q.stderr, (q.stdout, q.stderr)
+
+
+@check
+def score_held_counts_each_gates_holds_against_the_audit(t):
+    """`spot score-held`: per gate and route, a hold whose answer the audit reads otherwise stopped a wrong answer, one
+    the audit reads the same held a right answer, an unsettled audit is counted apart; nothing is written to the
+    pass folder's answered/misses files. The count line names every bill (rows scanned, not only hits)."""
+    P, T, X, seal = audit_folder(t)
+    ex = json.load(open(f'{X}/exam.json')); json.dump({**ex, 'held': True}, open(f'{X}/exam.json', 'w'))
+    seal('XX-HB-201-2025', 'rung 3', 'rung 4', 'held-G1'); seal('XX-HB-202-2025', 'rung 3', 'rung 3', 'held-G1')
+    seal('XX-HB-203-2025', 'no-rung', 'no-rung', 'held-G3')
+    os.makedirs(f'{X}/sealed/XX-HB-204-2025'); json.dump({'answer': 'rung 2', 'result': 'hold', 'decided_by': 'panel'}, open(f'{X}/sealed/XX-HB-204-2025/decision.json', 'w'))
+    sh = shadow_module(); sh.append(X, {'kind': 'seal', 'bill': 'XX-HB-204-2025', 'stratum': 'held-G3', 'files': {}})
+    sh.append(X, {'kind': 'audit', 'bill': 'XX-HB-204-2025', 'answer': None, 'status': 'unsettled', 'why': 'w'})
+    q = run('checker.py', 'spot', 'score-held', '--profile', P, '--spot-root', X, ok=False); assert q.returncode == 0, (q.stdout, q.stderr)
+    assert 'G1 readers: 2 held: 1 stopped a wrong answer, 1 held a right answer, 0 unsettled' in q.stdout, q.stdout
+    assert 'G3 readers: 1 held: 0 stopped a wrong answer, 1 held a right answer, 0 unsettled' in q.stdout, q.stdout
+    assert 'G3 panel: 1 held: 0 stopped a wrong answer, 0 held a right answer, 1 unsettled' in q.stdout, q.stdout
+    assert 'XX-HB-201-2025 G1 readers rung 3 audit rung 4: stopped a wrong answer' in q.stdout, q.stdout
+    assert not os.path.exists(f'{X}/misses.tsv') and not os.path.exists(f'{X}/answered.tsv'), os.listdir(X)
+    os.remove(f'{X}/exam.json'); json.dump({**ex}, open(f'{X}/exam.json', 'w'))
+    q = run('checker.py', 'spot', 'score-held', '--profile', P, '--spot-root', X, ok=False)
+    assert q.returncode == 2 and 'not a held-audit folder' in q.stderr, (q.stdout, q.stderr)
+
+
+@check
+def score_reports_panel_apart_and_verdicts_from_panel_only(t):
+    """The panel stratum is scored on its own line, its verdict recorded once at 20 `panel` audits (19 to pass) with
+    stratum panel; `before-switch-panel` audits never count toward it, and the readers' verdict is untouched."""
+    P, T, X, seal = audit_folder(t)
+    for i in range(3): seal(f'XX-HB-{300 + i}-2025', 'rung 3', 'rung 4', 'before-switch-panel')
+    for i in range(20): seal(f'XX-HB-{200 + i}-2025', 'rung 3', 'rung 3', 'panel')
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert 'panel: 20/20 right' in q.stdout and 'before-switch-panel: 0/3 right' in q.stdout, q.stdout
+    v = [e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'checker-verdict']
+    assert [(e.get('stratum'), e['verdict'], e['right']) for e in v] == [('panel', 'PASSED', 20)], v
+    assert 'PANEL VERDICT' in q.stdout and 'no verdict yet: 0 of 20 live' in q.stdout, q.stdout
+    assert len(open(f'{X}/answered-panel.tsv').read().splitlines()) == 21 and len(open(f'{X}/answered.tsv').read().splitlines()) == 1
+    m = {r['bill']: r for r in csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')}
+    assert {r['route'] for r in m.values()} == {'panel'} and len(m) == 3, m
+
+
+@check
+def panel_misses_brake_only_panel_bills(t):
+    """Two open panel misses in the last 20 brake the panel route only: apply holds the panel bill (brake) and settles
+    the reader-decided bill; two open reader misses brake readers only."""
+    ck = ck_module()
+    P, T, X, seal = audit_folder(t)
+    for i in range(2): seal(f'XX-HB-{200 + i}-2025', 'rung 3', 'rung 4', 'panel')
+    run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert ck.brake(X, 'panel') and not ck.brake(X), (ck.brake(X, 'panel'), ck.brake(X))
+    P, S, S5, T, R, RD, D, p, st = panel_decided(f'{t}/b', {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 2'}])
+    shutil.copytree(X, f'{t}/b/spot')
+    q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--spot-root', f'{t}/b/spot', ok=False)
+    B = json.load(open(T))['bills']
+    assert B['XX-HB-2-2025'].get('settled_by') == 'checker', (q.stdout, q.stderr, B['XX-HB-2-2025'])
+    assert 'settled_by' not in B['XX-HB-4-2025'] and B['XX-HB-4-2025']['checker']['held'] == 'brake', (q.stdout, B['XX-HB-4-2025'])
+
+
+@check
+def the_audit_refuses_a_company_that_decided_the_bill(t):
+    """No company both decides a bill and audits it: a sealed panel decision whose deciding models include an audit
+    company is refused before the audit asks anyone."""
+    ck = ck_module(); X = f'{t}/spot'; os.makedirs(f'{X}/sealed/XX-HB-4-2025')
+    ck.audit_exam(X, 'tp')
+    json.dump({'bill': 'XX-HB-4-2025', 'answer': 'rung 2', 'decided_by': 'panel', 'panel': {'models': ['x-ai/some-model']}, 'g3': {'model_asked': 'qwen/qwen4-max'}},
+              open(f'{X}/sealed/XX-HB-4-2025/decision.json', 'w'))
+    import io, contextlib
+    err = io.StringIO()
+    try:
+        with contextlib.redirect_stderr(err): ck.audit_exam(X, 'tp')
+        raise AssertionError('an audit company decided a sealed bill: refused')
+    except SystemExit: pass
+    assert 'x-ai' in err.getvalue() and 'decided' in err.getvalue(), err.getvalue()
+
+
+@check
+def canary_panel_route_is_counted_apart(t):
+    """Spec 2026-12-18: a canary the readers split or abstained on takes the panel route like any bill; its ledger line,
+    canaries.tsv row and miss carry route panel, and two panel canary misses brake the panel route only."""
+    ck = ck_module()
+    e = ck.canary_entry('A', 'wrong', '/r/live-1', {'decided_by': 'panel', 'result': 'apply'})
+    assert e == {'kind': 'canary', 'bill': 'A', 'run': 'live-1', 'dir': '/r/live-1', 'result': 'wrong', 'route': 'panel'}, e
+    assert ck.canary_entry('B', 'right', '/r/live-1', {'result': 'apply'})['route'] == 'readers'
+    assert ck.canary_entry('C', 'waiting', '/r/live-1', None)['route'] == 'readers'
+    X = f'{t}/spot'; os.makedirs(X)
+    ck.write_canaries(X, [{'bill': 'P1', 'at': '2026-12-01', 'result': 'wrong', 'route': 'panel'}, {'bill': 'P2', 'at': '2026-12-02', 'result': 'wrong', 'route': 'panel'},
+                          {'bill': 'R1', 'at': '2026-12-03', 'result': 'right'}])
+    assert open(f'{X}/canaries.tsv').read().splitlines()[0] == 'bill\tat\tresult\troute', open(f'{X}/canaries.tsv').read()
+    assert ck.brake(X, 'panel') and 'P1' in ck.brake(X, 'panel') and ck.brake(X) is None, (ck.brake(X, 'panel'), ck.brake(X))
+
+
+@check
+def decide_panel_sampling_drops_to_one_in_ten_after_a_passed_verdict(t):
+    """Final review I1: after the panel stratum's verdict PASSED, a panel bill is sampled like a reader bill (1 in 10 by
+    seed), not never: the spot-check keeps feeding the panel brake."""
+    ck = ck_module(); sh = shadow_module()
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 2'}])
+    X = f'{t}/bill-reader-calibration/shadow/tp-checker'; os.makedirs(X)   # the spot root of a profile whose research is <t>/research
+    sh.append(X, {'kind': 'checker-verdict', 'stratum': 'panel', 'verdict': 'PASSED', 'right': 20, 'bills': []})
+    go = lambda seed: run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', 'stub/model',
+                          '--seed', str(seed), '--no-third', ok=False)
+    q = go(next(n for n in range(100000) if ck.sampled(n, 'XX-HB-4-2025')))
+    assert decisions(D)['XX-HB-4-2025']['sampled'] is True, ('sampled by seed after PASSED, as a reader bill', q.stdout, q.stderr)
+    q = go(next(n for n in range(100000) if not ck.sampled(n, 'XX-HB-4-2025')))
+    assert decisions(D)['XX-HB-4-2025']['sampled'] is False, (q.stdout, decisions(D)['XX-HB-4-2025'])
+
+
+@check
+def panel_load_compares_reader_decided_twins_in_the_run(t):
+    """Final review I2 (the HI-SB-416 case): a bill with the same text that the readers decided in this run, still
+    flagged (record-only, or not yet applied), makes a panel answer that disagrees with it load unsettled."""
+    P, S, S5, T, R, RD, D = panel_run(t)   # XX-HB-2-2025: readers agree rung 3, still flagged
+    i7 = f'{S}/instruments/state-xx/XX-HB-7-2025.json'; d = json.load(open(i7)); d['operative_text'] = RD_TEXT['XX-HB-2-2025']; json.dump(d, open(i7, 'w'))
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'} for _ in range(3)])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, {'XX-HB-7-2025': ('rung 2', 'rung 2')}); assert panel_go(P, D, S, st, 'load').returncode == 0
+    d7 = json.load(open(f'{D}/XX-HB-7-2025/panel.json')); assert d7['status'] == 'unsettled' and 'XX-HB-2-2025' in d7['why'], d7
+
+
+@check
+def panel_load_in_a_replay_or_canary_run_never_reads_twins_in_force(t):
+    """Final review I3: a canary or replay run (exam.json beside its run folder) must not be checked against identical-text
+    rows in force: they carry the known answer, so a wrong panel answer would load unsettled (held) instead of being
+    scored wrong."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    json.dump({'kind': 'canary', 'bills': ['XX-HB-7-2025']}, open(f'{t}/exam.json', 'w'))   # D = <t>/run
+    i7 = f'{S}/instruments/state-xx/XX-HB-7-2025.json'; d = json.load(open(i7)); d['operative_text'] = RD_TEXT['XX-HB-3-2025']; json.dump(d, open(i7, 'w'))
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'} for _ in range(3)])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, {'XX-HB-7-2025': ('rung 2', 'rung 2')}); assert panel_go(P, D, S, st, 'load').returncode == 0
+    d7 = json.load(open(f'{D}/XX-HB-7-2025/panel.json')); assert d7['status'] == 'decided' and d7['answer'] == 'rung 2', d7
+
+
+@check
+def a_stale_panel_result_is_never_used(t):
+    """Final review I4 (as m7 for G3): panel.json records the reader prompt and the readers' answers it was made from;
+    after reader-1.md is rebuilt, or the readers answer again, decide treats the bill as due again, and prepare asks
+    the panel afresh."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 2'}])
+    assert decisions(D)['XX-HB-4-2025']['decided_by'] == 'panel'
+    open(f'{D}/XX-HB-4-2025/reader-1.md', 'a').write('\n<!-- text fixed -->\n')
+    go = lambda: run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', 'stub/model', '--no-third', ok=False)
+    go(); d4 = decisions(D)['XX-HB-4-2025']
+    assert d4['held_by'] == 'G0' and d4['g0']['panel'] == 'due' and d4['decided_by'] == 'readers', d4
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'again'}])
+    try: q = panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a')
+    finally: st.close()
+    assert q.returncode == 0 and len(st.bodies) == 1 and 'panel4-' not in open(f'{D}/panel/jobs.tsv').read(), (q.stdout, len(st.bodies))
+    assert 'panel1-XX-HB-4-2025' in open(f'{D}/panel/jobs.tsv').read() and not os.path.exists(f'{D}/panel/XX-HB-4-2025/judge-1.json'), 'old judge reads moved aside'
+
+
+@check
+def panel_prepare_waits_for_every_deciding_model(t):
+    """Final review M6 (re-graded): a deciding model that errored writes no judge prompt for the bill (the judge would
+    decide on the two Opus readers alone while the record names the model); the next prepare asks it again."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([400, {'answer': 'rung 2'}, {'answer': 'rung 2'}])   # XX-HB-4: an error; 6 and 7 answer
+    try: p = panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a')
+    finally: st.close()
+    jobs = open(f'{D}/panel/jobs.tsv').read()
+    assert 'XX-HB-4-2025' not in jobs and 'panel1-XX-HB-6-2025' in jobs and not os.path.exists(f'{D}/panel/XX-HB-4-2025/judge-1.md'), (p.stdout, jobs)
+    assert 'XX-HB-4-2025' in p.stdout and 'deepseek/a' in p.stdout, p.stdout
+    st = OrStub([{'answer': 'rung 2'}])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    assert len(st.bodies) == 1 and 'panel1-XX-HB-4-2025' in open(f'{D}/panel/jobs.tsv').read()
 
 
 @check
@@ -2215,6 +2693,97 @@ def apply_holds_while_braked(t):
     finally: st.close()
     r = json.load(open(T))['bills']['XX-HB-2-2025']
     assert r['flag'].strip() and r['checker']['held'] == 'brake' and 'BRAKE' in p.stdout, (r, p.stdout)
+
+
+def sampled_seed(ck, bills, sampled_bills):
+    return next(n for n in range(100000) if all(ck.sampled(n, b) == (b in sampled_bills) for b in bills))
+
+
+@check
+def a_refused_settle_voids_its_seal(t):
+    """Deferred minor m8 (2026-12-16), fixed 2026-12-18: apply sealed a sampled decision, then the settle was refused,
+    and the seal stayed, so the spot-check would score a decision that was never applied, and a later run that did
+    apply it could not seal it. A refused settle now voids its seal (a `seal-void` line; the sealed copy moves to
+    sealed-void/), and the next run that applies the bill seals it afresh."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-6-2025',))
+    ck = ck_module(); seed = sampled_seed(ck, ('XX-HB-6-2025',), ('XX-HB-6-2025',)); X = f'{t}/spot'
+    D = f'{t}/run'; both(D, 'XX-HB-6-2025', 'rung 2', 'Words that are nowhere in this bill')
+    st = OrStub([{'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert p.returncode == 1 and 'NO VERDICT XX-HB-6-2025' in p.stdout, (p.stdout, p.stderr)
+    assert json.load(open(T))['bills']['XX-HB-6-2025']['flag'].strip(), 'the refused settle leaves the flag'
+    sh = shadow_module(); e = sh.ledger(X)
+    assert [x['kind'] for x in e] == ['seal', 'seal-void'] and 'refused' in e[1]['why'], e
+    assert sh.sealed_bills(e) == {} and not os.path.exists(f'{X}/sealed/XX-HB-6-2025') and os.listdir(f'{X}/sealed-void'), os.listdir(X)
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    st = OrStub([{'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert p.returncode == 0 and json.load(open(T))['bills']['XX-HB-6-2025']['settled_by'] == 'checker', (p.stdout, p.stderr)
+    e = sh.ledger(X)
+    assert [x['kind'] for x in e] == ['seal', 'seal-void', 'seal'] and list(sh.sealed_bills(e)) == ['XX-HB-6-2025'], e
+    assert json.load(open(f'{X}/sealed/XX-HB-6-2025/decision.json'))['g0']['quotes'][0] == 'A study is ordered'
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+
+
+@check
+def a_reopened_bill_applied_again_is_scored_on_both_answers(t):
+    """Deferred minor m8 (2026-12-16), fixed 2026-12-18: a sampled bill that `reverse` reopened and a later run applied
+    with another answer kept only its first seal, so the second applied answer was never measured. The old seal stays
+    (an answer that was applied is never taken out of the score), the new answer is sealed beside it (`reseal`), and
+    the bill counts right only when every answer applied to it is right. The same answer again adds nothing."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    ck = ck_module(); seed = sampled_seed(ck, ('XX-HB-2-2025',), ('XX-HB-2-2025',)); X = f'{t}/spot'; sh = shadow_module()
+    go = lambda a: checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: assert go(3).returncode == 0
+    finally: st.close()
+    run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S)
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 4 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    assert 'reopened XX-HB-2-2025' in run('checker.py', 'reverse', '--profile', P, '--rulings', RD, ok=False).stdout
+    both(D, 'XX-HB-2-2025', 'rung 4', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 4'}])
+    try: p = go(4)
+    finally: st.close()
+    assert p.returncode == 0 and json.load(open(T))['bills']['XX-HB-2-2025']['rung'] == 4, (p.stdout, p.stderr)
+    e = sh.ledger(X)
+    assert [x['kind'] for x in e] == ['seal', 'reseal'] and e[1]['answer'] == 'rung 4', e
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    ex = json.load(open(f'{X}/exam.json')); json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
+    sh.append(X, {'kind': 'audit', 'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'status': 'decided', 'why': 'w'})
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert 'live: 0/1 right' in q.stdout, f'the first answer was right, the second wrong: the bill is a miss\n{q.stdout}'
+    m = list(csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')); assert [(x['bill'], x['checker']) for x in m] == [('XX-HB-2-2025', 'rung 4')], m
+
+
+@check
+def decide_reverses_first(t):
+    """Deferred minor m10 (2026-12-16), fixed 2026-12-18: reverse ran only at the end of apply, so a ruling changed by
+    hand (or a Chris settle) left a contradicted checker row in the record until someone ran reverse. decide now runs
+    reverse first, so the reopened bill is decided again in the same run. Control: a --leave-out replay never touches
+    the live tables."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: assert checker_go(t, P, T, D, S, st).returncode == 0
+    finally: st.close()
+    run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S)
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 4 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    env = {'OPENROUTER_BASE_URL': 'http://127.0.0.1:9', 'OPENROUTER_API_KEY': 'sk-test'}
+    rows = f'{t}/rows'; os.makedirs(rows)
+    before = open(T).read()
+    run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', f'{t}/replay', '--store', S, '--rulings', RD, '--model', 'stub/model',
+        '--leave-out', '--row-dir', rows, '--no-third', ok=False, env=env)
+    assert open(T).read() == before, 'a replay decide never reopens a live row'
+    p = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', 'stub/model', '--no-third', ok=False, env=env)
+    assert 'reopened XX-HB-2-2025' in p.stdout, (p.stdout, p.stderr)
+    r = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert r['flag'].startswith('checker decision reopened'), r
+    d = decisions(D)['XX-HB-2-2025']
+    assert d['held_by'] == 'G1' and d['g1']['conflicts'] == ['tp.wait'], f'decided again in the same run, with today\'s precedent: {d}'
 
 
 def audit_judges(X, answers):
@@ -2761,6 +3330,21 @@ def bill_readers_prompts_hold_no_people_and_no_guess(t):
     os.remove(f'{S5}/roster.tsv'); shutil.rmtree(D)
     r = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, ok=False)
     assert r.returncode == 2 and not os.path.exists(D), 'no roster: the scrub is blind, so nothing is written'
+
+
+@check
+def bill_readers_prompts_say_which_clause_wins(t):
+    """Audit 2026-12-17 (AZ-SB-1012-2026, a miss): both readers read "B. Notwithstanding subsection A, ... unless the
+    licensee posts a sign" backwards, as if A's new permission beat the sign, and answered rung 4 where the bill opens
+    no new place. Each reader prompt, in both orders, now says which clause wins: "Notwithstanding X" wins over X,
+    "subject to X" yields to X, and a permission another rule still overrides opens nothing that rule covers."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    for n in (1, 2):
+        text = open(f'{D}/XX-HB-1-2025/reader-{n}.md').read()
+        rule = text[text.index('## What to answer'):text.index('## Your output')]
+        for want in ('"Notwithstanding X"', 'wins over X', '"Subject to X"', 'opens nothing'):
+            assert want in rule, (n, want)
 
 
 @check
