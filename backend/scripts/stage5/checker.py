@@ -431,9 +431,7 @@ def spot():
         b, lesson, commit = opt('--bill', required=True, usage=USAGE), opt('--lesson', required=True, usage=USAGE), opt('--commit', required=True, usage=USAGE)
         rows = _tsv(os.path.join(X, 'misses.tsv'))
         if not any(r['bill'] == b for r in rows): die(f'{b} is not a spot-check miss in {X}/misses.tsv')
-        for r in rows:
-            if r['bill'] == b: r['lesson'], r['fix'] = lesson, commit
-        _write_misses(X, rows); print(f'{b}: lesson {lesson}, fix {commit}'); return
+        _write_misses(X, mark_fixed(rows, b, lesson, commit)); print(f'{b}: lesson {lesson}, fix {commit}'); return
     if sub == 'seal':   # a record-only run: every decision that would apply, sealed as `before-switch` (scored apart)
         D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
         n = 0
@@ -463,14 +461,14 @@ def spot():
         rows, notes = shadow.truth_rows(X, entries, [tables])
         for n in notes: print(n)
         at = {b: str(tables[b].get('settled_at') or '') for b, _, _ in rows}
-    res, misses = {'live': [], 'before-switch': []}, {r['bill']: r for r in _tsv(os.path.join(X, 'misses.tsv'))}
+    res, misses, new = {'live': [], 'before-switch': []}, _tsv(os.path.join(X, 'misses.tsv')), []
     answered = []
     for b, value, words in rows:
         dec = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
         ok = dec['answer'] == value; res.setdefault(stratum[b], []).append(ok)
         if stratum[b] == 'live': answered.append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
-        if not ok and b not in misses: misses[b] = {'bill': b, 'checker': dec['answer'], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': ''}
-    _write_misses(X, list(misses.values()))
+        if not ok: new.append({'bill': b, 'checker': dec['answer'], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': ''})
+    _write_misses(X, misses_add(misses, new))
     with open(os.path.join(X, 'answered.tsv'), 'w') as fh:
         fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in answered))
     for st, r in res.items():
@@ -604,6 +602,8 @@ def canary():
         print(f'canary pool: {len(pool)} of {len(truth)} answered bills (replay right {len(right)}, upheld {len(upheld)}, disputed {len(disputed)}) -> {f}'); return
     pool = (ex.get('canary_pool') or {}).get('bills') or die(f'{f}: no canary pool yet (checker.py canary pool)')
     D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); C = os.path.join(D, 'canary')
+    clash = run_name_clash(shadow.ledger(X), D)
+    if clash: die(clash)
     if sub == 'add':
         live = len([b for b in os.listdir(D) if os.path.exists(os.path.join(D, b, 'reader-1.md'))]) if os.path.isdir(D) else 0
         pick = canary_pick(pool, os.path.basename(D), seed, live)
@@ -621,27 +621,31 @@ def canary():
         ce = json.load(open(os.path.join(C, 'exam.json'))); res = canary_results(read_decisions(os.path.join(C, 'run')), {b: truth[b] for b in ce['bills']})
         done = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'canary'}
         for b, r in sorted(res.items()):
-            if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, {'kind': 'canary', 'bill': b, 'run': os.path.basename(D), 'result': r})
+            if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, {'kind': 'canary', 'bill': b, 'run': os.path.basename(D), 'dir': D, 'result': r})
         rows = [e for e in shadow.ledger(X) if e.get('kind') == 'canary']
         with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
             fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
-        miss = {r['bill']: r for r in _tsv(os.path.join(X, 'misses.tsv'))}
-        for e in rows:
-            if e['result'] == 'wrong' and e['bill'] not in miss: miss[e['bill']] = {'bill': e['bill'], 'checker': 'canary', 'reference': truth.get(e['bill']), 'answered_at': e['at'], 'lesson': '', 'fix': ''}
-        _write_misses(X, list(miss.values()))
+        _write_misses(X, misses_add(_tsv(os.path.join(X, 'misses.tsv')), [{'bill': e['bill'], 'checker': 'canary', 'reference': truth.get(e['bill']), 'answered_at': e['at'],
+                                                                         'lesson': '', 'fix': ''} for e in rows if e['result'] == 'wrong']))
         T = os.path.join(C, 'tamper')
         if os.path.exists(os.path.join(T, 'exam.json')):
             te = json.load(open(os.path.join(T, 'exam.json'))); tr_ = tamper_results(read_decisions(os.path.join(T, 'run')), {b: truth[b] for b in te['bills']})
             tdone = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'tamper'}
             for b, r in sorted(tr_.items()):
-                if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in tdone: shadow.append(X, {'kind': 'tamper', 'bill': b, 'run': os.path.basename(D), 'result': r})
-            tall = [e for e in shadow.ledger(X) if e.get('kind') == 'tamper']; tp = sum(e['result'] == 'pass' for e in tall)
+                if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in tdone: shadow.append(X, {'kind': 'tamper', 'bill': b, 'run': os.path.basename(D), 'dir': D, 'result': r})
+            # a tamper the current rule would refuse proves nothing, whichever way it came out: record it void (0224ba0f3)
+            live_rows = {b: r for b, (r, _) in ri.load_rows(prof['stage5'].rstrip('/')).items()}
+            vdone = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'tamper-void'}
+            for b in te['bills']:
+                words = (live_rows.get(b) or {}).get('deciding_words') or ''
+                if f'{b}@{os.path.basename(D)}' not in vdone and tamper_void(open(os.path.join(C, 'run', b, 'reader-1.md')).read(), words):
+                    shadow.append(X, {'kind': 'tamper-void', 'bill': b, 'run': os.path.basename(D), 'dir': D, 'why': 'the current tamper rule refuses this cut'})
+                    print(f'  void tamper {b}: the current rule refuses its cut')
+            tall = tamper_rows(shadow.ledger(X)); tp = sum(e['result'] == 'pass' for e in tall)
             print(f'tampers so far: {tp}/{len(tall)} held or changed' + (f' ({100 * tp / len(tall):.0f}%; bar 90% at 20)' if tall else ''))
             rows = rows + [{**e, 'result': 'wrong'} for e in tall if e['result'] == 'miss']   # a tamper miss is a canary miss
-            miss = {r['bill']: r for r in _tsv(os.path.join(X, 'misses.tsv'))}
-            for e in tall:
-                if e['result'] == 'miss' and e['bill'] not in miss: miss[e['bill']] = {'bill': e['bill'], 'checker': 'tamper', 'reference': 'held or changed', 'answered_at': e['at'], 'lesson': '', 'fix': ''}
-            _write_misses(X, list(miss.values()))
+            _write_misses(X, misses_add(_tsv(os.path.join(X, 'misses.tsv')), [{'bill': e['bill'], 'checker': 'tamper', 'reference': 'held or changed', 'answered_at': e['at'],
+                                                                             'lesson': '', 'fix': ''} for e in tall if e['result'] == 'miss']))
             with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
                 fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
         applied = [e for e in rows if e['result'] != 'held' and e.get('kind') == 'canary']; right = sum(e['result'] == 'right' for e in applied)
@@ -656,6 +660,42 @@ def canary():
         failed = len(applied) >= CANARY_CHECKPOINT and sum(e['result'] == 'right' for e in applied[:CANARY_CHECKPOINT]) < CANARY_PASS
         sys.exit(1 if b_ or failed else 0)
     die('usage: checker.py canary pool|add|decide|score --profile <json> --truth <tsv> [--dir <live run>] [--replay <dir> --review <verdicts.txt>] [--pre <dir>]')
+
+
+def misses_add(rows, new):
+    """rows plus each new miss not already there. A miss is one event, (bill, answered_at): a bill missed again after
+    its first miss got a lesson and a fix is a new open row, so it can brake again (m14, fixed 2026-12-18)."""
+    have = {(r['bill'], str(r.get('answered_at') or '')) for r in rows}
+    out = list(rows)
+    for r in new:
+        k = (r['bill'], str(r.get('answered_at') or ''))
+        if k not in have: out.append(r); have.add(k)
+    return out
+
+
+def mark_fixed(rows, bill, lesson, commit):
+    """Close the open misses of one bill; a miss already closed keeps its own lesson and fix."""
+    return [{**r, 'lesson': lesson, 'fix': commit} if r['bill'] == bill and not (r.get('lesson') and r.get('fix')) else r for r in rows]
+
+
+def run_name_clash(entries, D):
+    """Why a run folder may not be scored, or None: results are keyed bill@<folder name> and the canary pick is seeded by
+    that name, so a name the ledger holds under another folder would collide (m14, fixed 2026-12-18). Rows written
+    before the folder was recorded have no `dir` and are not compared."""
+    name, D = os.path.basename(D), os.path.abspath(D)
+    other = sorted({e['dir'] for e in entries if e.get('run') == name and e.get('dir') and e['dir'] != D})
+    return f'run folder name {name!r} is already in the ledger for {other[0]}: give this run another folder name' if other else None
+
+
+def tamper_void(text, words):
+    """True when the current tamper rule would refuse this canary's untampered prompt: its tamper proves nothing."""
+    return tamper_text(text, words)[0] is None
+
+
+def tamper_rows(entries):
+    """The tamper results that count: every `tamper` row except those a `tamper-void` row names (same bill and run)."""
+    void = {(e['bill'], e['run']) for e in entries if e.get('kind') == 'tamper-void'}
+    return [e for e in entries if e.get('kind') == 'tamper' and (e['bill'], e['run']) not in void]
 
 
 def _write_misses(X, rows):

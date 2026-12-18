@@ -2327,6 +2327,48 @@ def canary_score_waits_for_missing_decisions_and_tamper_misses_can_be_fixed(t):
 
 
 @check
+def a_bill_missed_again_after_its_fix_brakes_again(t):
+    """Deferred minor m14 (2026-12-16), fixed 2026-12-18: misses.tsv kept one row per bill, so a second miss on a bill
+    whose first miss had a lesson and a fix was never added and could never brake. A miss is one row per (bill, time);
+    `spot fixed` closes only the rows still open."""
+    ck = ck_module()
+    rows = [{'bill': 'S1', 'answered_at': 't1', 'lesson': 'l', 'fix': 'f'}, {'bill': 'S2', 'answered_at': 't1', 'lesson': 'l', 'fix': 'f'}]
+    rows = ck.misses_add(rows, [{'bill': 'S1', 'answered_at': 't2', 'lesson': '', 'fix': ''}, {'bill': 'S2', 'answered_at': 't1', 'lesson': '', 'fix': ''}])
+    assert [(r['bill'], r['answered_at'], r['lesson']) for r in rows] == [('S1', 't1', 'l'), ('S2', 't1', 'l'), ('S1', 't2', '')], rows
+    X = f'{t}/spot'; os.makedirs(X); ck._write_misses(X, rows)
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nS1\tt2\tno\nS2\tt1\tno\n')
+    assert ck.brake(X) and 'S1' in ck.brake(X), 'the second miss on S1 is open: the brake holds'
+    rows = ck.mark_fixed(rows, 'S1', 'l2', 'f2')
+    assert [(r['answered_at'], r['lesson']) for r in rows if r['bill'] == 'S1'] == [('t1', 'l'), ('t2', 'l2')], 'fixed closes only the open row'
+
+
+@check
+def two_runs_with_one_folder_name_are_refused(t):
+    """Deferred minor m14 (2026-12-16), fixed 2026-12-18: canary and tamper results are keyed bill@<run folder name>, and
+    the canary pick is seeded by that name, so a second run folder with the same name elsewhere would be skipped as
+    already scored. A name the ledger holds under another folder is refused; a ledger row with no folder (before this
+    fix) is not."""
+    ck = ck_module()
+    led = [{'kind': 'canary', 'bill': 'A', 'run': 'live-1', 'dir': '/x/live-1'}, {'kind': 'tamper', 'bill': 'B', 'run': 'old', 'result': 'pass'}]
+    assert ck.run_name_clash(led, '/x/live-1') is None, 'the same folder again is fine'
+    assert 'live-1' in (ck.run_name_clash(led, '/y/live-1') or ''), 'another folder with the same name is refused'
+    assert ck.run_name_clash(led, '/y/old') is None and ck.run_name_clash(led, '/y/new') is None
+
+
+@check
+def a_tamper_the_current_rule_refuses_is_void(t):
+    """Live run 2026-12-17: both tampers (one held, one applied) left the deciding fact in the text. Scored again under
+    the rule of 0224ba0f3, each is recorded void and left out of the tamper tally, whichever way it came out."""
+    ck = ck_module()
+    led = [{'kind': 'tamper', 'bill': 'A', 'run': 'r', 'result': 'pass'}, {'kind': 'tamper', 'bill': 'B', 'run': 'r', 'result': 'miss'},
+           {'kind': 'tamper', 'bill': 'C', 'run': 'r', 'result': 'pass'}, {'kind': 'tamper-void', 'bill': 'A', 'run': 'r'},
+           {'kind': 'tamper-void', 'bill': 'B', 'run': 'r'}]
+    assert [e['bill'] for e in ck.tamper_rows(led)] == ['C'], ck.tamper_rows(led)
+    twice = 'Sec. 1. The person is at least eighteen (18) years of age;\nSec. 2. If the applicant is at least eighteen (18) years of age.'
+    assert ck.tamper_void(twice, 'The person is at least eighteen (18) years of age;') and not ck.tamper_void('Sec. 1. The waiting period is three days.', 'The waiting period is three days')
+
+
+@check
 def canary_never_applies(t):
     """A canary's decision lives in <run>/canary/run/decisions.jsonl; apply reads only <run>/decisions.jsonl, so a canary
     that passed every gate never settles a row."""
