@@ -93,7 +93,25 @@ def append(root, entry):
 def is_chris(row): return str(row.get('settled_by') or '').startswith('Chris')
 
 
-def sealed_bills(entries): return {e['bill']: e for e in entries if e.get('kind') == 'seal'}
+def sealed_bills(entries):
+    """bill -> its standing `seal` line. A `seal-void` of the seal (its settle was refused, m8) takes the bill out."""
+    out = {}
+    for e in entries:
+        if e.get('kind') == 'seal': out[e['bill']] = e
+        elif e.get('kind') == 'seal-void' and e.get('target') == 'seal': out.pop(e['bill'], None)
+    return out
+
+
+def reseals(entries):
+    """bill -> its standing `reseal` lines: answers applied after a reopen, beside the first seal (m8). A `seal-void`
+    of one (its settle was refused) takes it out; voiding a seal takes its reseals out with it."""
+    out = {}
+    for e in entries:
+        if e.get('kind') == 'reseal': out.setdefault(e['bill'], []).append(e)
+        elif e.get('kind') == 'seal-void':
+            if e.get('target') == 'seal': out.pop(e['bill'], None)
+            else: out[e['bill']] = [r for r in out.get(e['bill'], []) if r['file'] != e.get('file')]
+    return {b: r for b, r in out.items() if r}
 
 
 def exam(root, topic, checkpoint=CHECKPOINT, kind='readers'):
@@ -126,6 +144,37 @@ def seal_decision(root, run_dir, bill, decision, stratum):
         os.chmod(os.path.join(dest, f), stat.S_IRUSR | stat.S_IRGRP | stat.S_IROTH)
         hashes[f] = sha(os.path.join(dest, f))
     return append(root, {'kind': 'seal', 'bill': bill, 'run': os.path.abspath(run_dir), 'files': hashes, 'stratum': stratum, 'source': 'checker'})
+
+
+def reseal_decision(root, run_dir, bill, decision):
+    """Deferred minor m8, fixed 2026-12-18: a sealed bill that `reverse` reopened and a later run applies again. The
+    first seal stays: an answer that was applied is never taken out of the score. A new answer is sealed beside it
+    (sealed/<bill>/decision-<n>.json, read-only, hashed into a `reseal` line); spot score counts the bill right only
+    when every answer applied to it is right. Returns None, writing nothing, when the answer is one already sealed."""
+    entries = ledger(root); seal = sealed_bills(entries).get(bill)
+    if seal is None: raise ValueError(f'{bill} is not sealed: seal it, do not reseal it')
+    dest = os.path.join(root, 'sealed', bill)
+    have = [json.load(open(os.path.join(dest, 'decision.json')))['answer']] + [r['answer'] for r in reseals(entries).get(bill, [])]
+    if decision['answer'] in have: return None
+    n = 2
+    while os.path.exists(os.path.join(dest, f'decision-{n}.json')): n += 1
+    f = os.path.join(dest, f'decision-{n}.json')
+    json.dump(decision, open(f, 'w'), indent=1, ensure_ascii=False); os.chmod(f, stat.S_IRUSR | stat.S_IRGRP | stat.S_IROTH)
+    return append(root, {'kind': 'reseal', 'bill': bill, 'run': os.path.abspath(run_dir), 'file': os.path.basename(f), 'sha': sha(f),
+                         'answer': decision['answer'], 'stratum': seal.get('stratum'), 'source': 'checker'})
+
+
+def void_seal(root, bill, line, why):
+    """Deferred minor m8, fixed 2026-12-18: the settle that follows a seal (or reseal) was refused, so the answer it
+    sealed was never applied. A `seal-void` line takes it out of the score; the sealed copy moves to sealed-void/
+    (kept, never deleted), so the next run that applies the bill seals it afresh."""
+    vd = os.path.join(root, 'sealed-void'); os.makedirs(vd, exist_ok=True)
+    stamp = line['at'].replace(':', '')
+    if line['kind'] == 'seal':
+        os.rename(os.path.join(root, 'sealed', bill), os.path.join(vd, f'{bill}@{stamp}'))
+        return append(root, {'kind': 'seal-void', 'bill': bill, 'target': 'seal', 'why': why})
+    os.rename(os.path.join(root, 'sealed', bill, line['file']), os.path.join(vd, f'{bill}@{stamp}-{line["file"]}'))
+    return append(root, {'kind': 'seal-void', 'bill': bill, 'target': 'reseal', 'file': line['file'], 'why': why})
 
 
 # ---- prompts ----
@@ -236,6 +285,11 @@ def check_files(root, entries):
             p = os.path.join(root, 'sealed', b, f)
             if not os.path.exists(p): bad.append(f'{b}/{f} is missing')
             elif sha(p) != h: bad.append(f'{b}/{f} changed since its seal ({e["at"]})')
+    for b, rs in reseals(entries).items():
+        for e in rs:
+            p = os.path.join(root, 'sealed', b, e['file'])
+            if not os.path.exists(p): bad.append(f'{b}/{e["file"]} is missing')
+            elif sha(p) != e['sha']: bad.append(f'{b}/{e["file"]} changed since its reseal ({e["at"]})')
     return bad
 
 

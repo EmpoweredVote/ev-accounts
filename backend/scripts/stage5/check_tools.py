@@ -2217,6 +2217,97 @@ def apply_holds_while_braked(t):
     assert r['flag'].strip() and r['checker']['held'] == 'brake' and 'BRAKE' in p.stdout, (r, p.stdout)
 
 
+def sampled_seed(ck, bills, sampled_bills):
+    return next(n for n in range(100000) if all(ck.sampled(n, b) == (b in sampled_bills) for b in bills))
+
+
+@check
+def a_refused_settle_voids_its_seal(t):
+    """Deferred minor m8 (2026-12-16), fixed 2026-12-18: apply sealed a sampled decision, then the settle was refused,
+    and the seal stayed, so the spot-check would score a decision that was never applied, and a later run that did
+    apply it could not seal it. A refused settle now voids its seal (a `seal-void` line; the sealed copy moves to
+    sealed-void/), and the next run that applies the bill seals it afresh."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-6-2025',))
+    ck = ck_module(); seed = sampled_seed(ck, ('XX-HB-6-2025',), ('XX-HB-6-2025',)); X = f'{t}/spot'
+    D = f'{t}/run'; both(D, 'XX-HB-6-2025', 'rung 2', 'Words that are nowhere in this bill')
+    st = OrStub([{'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert p.returncode == 1 and 'NO VERDICT XX-HB-6-2025' in p.stdout, (p.stdout, p.stderr)
+    assert json.load(open(T))['bills']['XX-HB-6-2025']['flag'].strip(), 'the refused settle leaves the flag'
+    sh = shadow_module(); e = sh.ledger(X)
+    assert [x['kind'] for x in e] == ['seal', 'seal-void'] and 'refused' in e[1]['why'], e
+    assert sh.sealed_bills(e) == {} and not os.path.exists(f'{X}/sealed/XX-HB-6-2025') and os.listdir(f'{X}/sealed-void'), os.listdir(X)
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    st = OrStub([{'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert p.returncode == 0 and json.load(open(T))['bills']['XX-HB-6-2025']['settled_by'] == 'checker', (p.stdout, p.stderr)
+    e = sh.ledger(X)
+    assert [x['kind'] for x in e] == ['seal', 'seal-void', 'seal'] and list(sh.sealed_bills(e)) == ['XX-HB-6-2025'], e
+    assert json.load(open(f'{X}/sealed/XX-HB-6-2025/decision.json'))['g0']['quotes'][0] == 'A study is ordered'
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+
+
+@check
+def a_reopened_bill_applied_again_is_scored_on_both_answers(t):
+    """Deferred minor m8 (2026-12-16), fixed 2026-12-18: a sampled bill that `reverse` reopened and a later run applied
+    with another answer kept only its first seal, so the second applied answer was never measured. The old seal stays
+    (an answer that was applied is never taken out of the score), the new answer is sealed beside it (`reseal`), and
+    the bill counts right only when every answer applied to it is right. The same answer again adds nothing."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    ck = ck_module(); seed = sampled_seed(ck, ('XX-HB-2-2025',), ('XX-HB-2-2025',)); X = f'{t}/spot'; sh = shadow_module()
+    go = lambda a: checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: assert go(3).returncode == 0
+    finally: st.close()
+    run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S)
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 4 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    assert 'reopened XX-HB-2-2025' in run('checker.py', 'reverse', '--profile', P, '--rulings', RD, ok=False).stdout
+    both(D, 'XX-HB-2-2025', 'rung 4', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 4'}])
+    try: p = go(4)
+    finally: st.close()
+    assert p.returncode == 0 and json.load(open(T))['bills']['XX-HB-2-2025']['rung'] == 4, (p.stdout, p.stderr)
+    e = sh.ledger(X)
+    assert [x['kind'] for x in e] == ['seal', 'reseal'] and e[1]['answer'] == 'rung 4', e
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    ex = json.load(open(f'{X}/exam.json')); json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
+    sh.append(X, {'kind': 'audit', 'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'status': 'decided', 'why': 'w'})
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert 'live: 0/1 right' in q.stdout, f'the first answer was right, the second wrong: the bill is a miss\n{q.stdout}'
+    m = list(csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')); assert [(x['bill'], x['checker']) for x in m] == [('XX-HB-2-2025', 'rung 4')], m
+
+
+@check
+def decide_reverses_first(t):
+    """Deferred minor m10 (2026-12-16), fixed 2026-12-18: reverse ran only at the end of apply, so a ruling changed by
+    hand (or a Chris settle) left a contradicted checker row in the record until someone ran reverse. decide now runs
+    reverse first, so the reopened bill is decided again in the same run. Control: a --leave-out replay never touches
+    the live tables."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: assert checker_go(t, P, T, D, S, st).returncode == 0
+    finally: st.close()
+    run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S)
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 4 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    env = {'OPENROUTER_BASE_URL': 'http://127.0.0.1:9', 'OPENROUTER_API_KEY': 'sk-test'}
+    rows = f'{t}/rows'; os.makedirs(rows)
+    before = open(T).read()
+    run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', f'{t}/replay', '--store', S, '--rulings', RD, '--model', 'stub/model',
+        '--leave-out', '--row-dir', rows, '--no-third', ok=False, env=env)
+    assert open(T).read() == before, 'a replay decide never reopens a live row'
+    p = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', 'stub/model', '--no-third', ok=False, env=env)
+    assert 'reopened XX-HB-2-2025' in p.stdout, (p.stdout, p.stderr)
+    r = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert r['flag'].startswith('checker decision reopened'), r
+    d = decisions(D)['XX-HB-2-2025']
+    assert d['held_by'] == 'G1' and d['g1']['conflicts'] == ['tp.wait'], f'decided again in the same run, with today\'s precedent: {d}'
+
+
 def audit_judges(X, answers):
     for b, (a1, a2) in answers.items():
         for n, a in ((1, a1), (2, a2)): json.dump({'answer': a, 'explanation': f'read {n}'}, open(f'{X}/audit/{b}/judge-{n}.json', 'w'))

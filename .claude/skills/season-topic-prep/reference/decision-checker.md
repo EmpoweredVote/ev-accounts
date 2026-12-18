@@ -28,8 +28,13 @@ switch cannot open a path that skips G1 to G3.
 
 ## Reversing a decision
 
-`checker.py reverse` (also at the end of every `apply`) re-runs G1 on every checker-settled row; a conflict reopens
-it (`bill_table.py reopen`: flag back, people held, history kept) and the next run decides it with the new evidence.
+`checker.py reverse` re-runs G1 on every checker-settled row; a conflict reopens it (`bill_table.py reopen`: flag
+back, people held, history kept). It runs by itself at the start of every `decide` (not a `--leave-out` replay) and
+at the end of every `apply`, so a ruling changed by any route (the rulings tool or a hand edit) or a Chris settle is
+caught by the next run, which decides the reopened bill in the same pass; run it by hand to catch it sooner. A
+sampled bill keeps its first seal when reopened; if a later run applies another answer, that answer is sealed beside
+it (`reseal`) and the bill scores right only when every applied answer is right. A settle refused after its seal
+voids the seal (`seal-void`; the copy moves to `sealed-void/`).
 When Chris changes the rung of a checker-settled bill, `bill_table.py settle` logs it in `reader-overturns.tsv` and
 files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learning.md) step 1).
 

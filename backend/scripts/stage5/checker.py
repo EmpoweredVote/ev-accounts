@@ -7,6 +7,8 @@ usage: python3 -I scripts/stage5/checker.py decide  --profile <json> --table <bi
                                                     [--no-third] [--leave-out --row-dir <dir>]
        python3 -I scripts/stage5/checker.py apply   --profile <json> --table <bill-table-xx.json> --dir <reader run dir>
                                                     [--store <dir>] [--rulings <dir>] [--saved-root <dir>]
+         A sampled bill is sealed before its settle; a refused settle voids the seal; a reopened bill applied again
+         with another answer is resealed beside its first seal (shadow.py reseal_decision, void_seal).
        python3 -I scripts/stage5/checker.py reverse --profile <json> [--rulings <dir>]
 
 decide   For every bill flagged in --table (a flag about an earlier version, per_vote, is left for the runner, as the
@@ -22,7 +24,7 @@ decide   For every bill flagged in --table (a flag about an earlier version, per
                         that reached it (a decision is never applied with a gate unrun).
          Writes <dir>/decisions.jsonl, one line per bill (rewritten whole each run): bill, answer, result
          (apply|hold), held_by (G0..G3|null), why, g0..g3, sampled (sha256(seed+bill) in the lowest tenth: the blind
-         spot-check, spec 5.2), tokens. A bill whose G3 answer is on file for the same answer and model is not asked
+         spot-check, spec 5.2), tokens. It runs reverse first (not with --leave-out). A bill whose G3 answer is on file for the same answer and model is not asked
          again. --leave-out (the replay): the bill is left out of the precedent index, and G2 reads
          <row-dir>/<bill>.json as its row and its backers as uncoded. Prints the tokens used; exit 0, 2 on bad input.
 apply    Refused (exit 2) unless the profile says "bill_readers_calibrated": true: Chris's switch, which this tool
@@ -32,8 +34,9 @@ apply    Refused (exit 2) unless the profile says "bill_readers_calibrated": tru
          blocks none: a split is a bill-split, both cannot-read a fault, anything else a question with the reasons.
          Then runs reverse.
 reverse  G1 again on every row settled by the checker in the topic's stage5 tables, with today's precedent; a
-         conflict reopens the row (`bill_table.py reopen`): flagged again, people held, history kept. Run it after any
-         new ruling or any settle by Chris.
+         conflict reopens the row (`bill_table.py reopen`): flagged again, people held, history kept. It runs at the
+         start of every decide (not a --leave-out replay) and at the end of every apply, so a ruling changed by any
+         route, or a settle by Chris, is caught by the next run; run it by hand to catch it sooner.
 """
 import glob, hashlib, json, os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
@@ -91,6 +94,9 @@ def decide():
     if leave and not row_dir: die('--leave-out needs --row-dir (the pre-stop-1 rows)')
     if not prof.get('sides'): die(f'{opt("--profile")}: no "sides" (e.g. "1,2,3/4,5"): the impact check needs them')
     sides = ri.parse_sides(prof['sides'])
+    # m10 (fixed 2026-12-18): reverse first, so a ruling changed by hand or a Chris settle since the last run reopens
+    # any checker row it contradicts, and this run decides it afresh. A replay (--leave-out) never touches live tables.
+    if not leave: reverse_rows(prof, RD); table = json.load(open(tpath))   # read again: reverse may have reopened rows
     flagged = sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip())
     runner = [b for b in flagged if br.for_the_runner(table['bills'][b])]
     flagged = [b for b in flagged if b not in runner]
@@ -228,7 +234,7 @@ def audit_exam(X, topic):
         json.dump(e, open(os.path.join(X, 'exam.json'), 'w'), indent=1)
     # every third model a sealed decision used, not only the default (m16, fixed 2026-12-18)
     used = {_openrouter.MODEL}
-    for f in glob.glob(os.path.join(X, 'sealed', '*', 'decision.json')):
+    for f in glob.glob(os.path.join(X, 'sealed', '*', 'decision*.json')):   # a reseal's decision-<n>.json too (m8)
         g = (json.load(open(f)).get('g3') or {}); used |= {m for m in (g.get('model_asked'), g.get('model')) if m}
     g3 = sorted({m.split('/')[0] for m in used})
     clash = sorted({m for m in e['audit_models'] if m.split('/')[0] in g3})
@@ -382,13 +388,14 @@ def apply():
             again = recheck(d, b, index, rows, sides, findings, S5, topic)
             if again: d = {**d, 'result': 'hold', 'held_by': again[0], 'why': again[1]}
         if d['result'] == 'apply' and not braked:
-            os.makedirs(folder, exist_ok=True)
+            os.makedirs(folder, exist_ok=True); sealed = None
             if d.get('sampled'):   # the blind spot-check: sealed before the settle and before any sheet goes out (spec 5.2)
                 import shadow
                 shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
-                try: shadow.seal_decision(X, D, b, d, 'live')
+                try: sealed = shadow.seal_decision(X, D, b, d, 'live')
                 except ValueError as e:
                     if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); continue
+                    sealed = shadow.reseal_decision(X, D, b, d)   # reopened and applied again: a new answer sealed beside the first (m8)
             json.dump({k: d[k] for k in ('answer', 'g0', 'g1', 'g2', 'g3', 'sampled', 'tokens')} | {'run': D}, open(os.path.join(folder, 'checks.json'), 'w'), indent=1, ensure_ascii=False)
             want, have = rung_of(d['answer']), row.get('rung')
             base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'checker: {d["answer"]} (all four gates)',
@@ -404,7 +411,9 @@ def apply():
                 p = subprocess.run(cmd, capture_output=True, text=True)
                 if p.returncode == 0: settled.append((b, d['answer'])); break
                 msgs.append((p.stdout + p.stderr).strip().replace('\n', ' | '))
-            else: failed.append((b, ' || '.join(msgs) or 'no quote to use'))
+            else:
+                failed.append((b, ' || '.join(msgs) or 'no quote to use'))
+                if sealed: shadow.void_seal(X, b, sealed, 'bill_table.py settle refused: the sealed answer was never applied')   # m8
             table = json.load(open(tpath)); continue
         if (row.get('checker') or {}).get('run') == D and (row.get('checker') or {}).get('held') == (d['held_by'] or 'brake'): continue
         kind, short, what, how = item_for(d if d['held_by'] else {**d, 'held_by': 'brake', 'why': braked}, b, tpath, folder)
@@ -489,12 +498,14 @@ def spot():
         for n in notes: print(n)
         at = {b: str(tables[b].get('settled_at') or '') for b, _, _ in rows}
     res, misses, new = {'live': [], 'before-switch': []}, _tsv(os.path.join(X, 'misses.tsv')), []
+    resealed = shadow.reseals(entries)
     answered = []
     for b, value, words in rows:
-        dec = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
-        ok = dec['answer'] == value; res.setdefault(stratum[b], []).append(ok)
+        # every answer applied to the bill: the first seal and any reseal after a reopen; right only if all are (m8)
+        given = [json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))['answer']] + [r['answer'] for r in resealed.get(b, [])]
+        wrong = [a for a in given if a != value]; ok = not wrong; res.setdefault(stratum[b], []).append(ok)
         if stratum[b] == 'live': answered.append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
-        if not ok: new.append({'bill': b, 'checker': dec['answer'], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': ''})
+        if not ok: new.append({'bill': b, 'checker': wrong[-1], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': ''})
     _write_misses(X, misses_add(misses, new))
     with open(os.path.join(X, 'answered.tsv'), 'w') as fh:
         fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in answered))
