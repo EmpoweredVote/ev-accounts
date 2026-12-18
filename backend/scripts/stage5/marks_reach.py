@@ -132,7 +132,7 @@ def legend_counts(text):
     if not (add_legend or del_legend): return 0, 0, ''
     add = strike = 0
     for region in re.split(r'as follows:', text)[1:]:
-        region = re.split(r'(?m)^SECTION \d+\.', region)[0]
+        region = re.split(r'(?m)^\s*(?:\d+\s+)?SECTION \d+\.', region)[0]
         for line in region.split('\n'):
             if BOILER.match(line): continue
             if add_legend and CAPS_LINE.search(line): add += 1

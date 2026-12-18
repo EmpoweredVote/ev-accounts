@@ -398,63 +398,95 @@ LEGEND_RUN = re.compile(r'(?i)^\s*(?:Indicates Matter Stricken|Indicates New Mat
 CODING_RUN = re.compile(r'(?i)^\s*(?:stricken|underlined)\s*$')   # Florida House: "CODING: Words stricken are deletions; ..."
 
 
-def change_runs(text):
-    """The mark runs of a text that mark a change: a run with a letter or digit, never a document's printed legend (South
-    Carolina's struck "Indicates Matter Stricken" and underlined "Indicates New Matter"; Florida's CODING line). On 11 SC
-    answer-key copies the legend was the only mark (W1 C1 follow-up, 2026-12-18)."""
+def change_spans(text):
+    """(start, end) of each mark run of a text that marks a change: a run with a letter or digit, never a document's
+    printed legend (South Carolina's struck "Indicates Matter Stricken" and underlined "Indicates New Matter"; Florida's
+    CODING line). On 11 SC answer-key copies the legend was the only mark (W1 C1 follow-up, 2026-12-18)."""
     out = []
     for m in MARK_RUN.finditer(text or ''):
         inner = m.group(0)[2:-2]
         if not re.search(r'[A-Za-z0-9]', inner) or LEGEND_RUN.match(inner): continue
-        line = text[text.rfind('\n', 0, m.start()) + 1:text.find('\n', m.end()) if '\n' in text[m.end():] else len(text)]
-        if CODING_RUN.match(inner) and 'CODING' in line: continue
-        out.append(m.group(0))
+        e = text.find('\n', m.end())
+        if CODING_RUN.match(inner) and 'CODING' in text[text.rfind('\n', 0, m.start()) + 1:len(text) if e < 0 else e]: continue
+        out.append(m.span())
     return out
+
+
+def change_runs(text): return [text[a:b] for a, b in change_spans(text)]
 
 
 def has_marks(text): return bool(change_runs(text))
 
 
 def _caps_kind(w):
-    """'s' a word in CAPITALS (two or more capital letters and no small one, or "(A)"), 'n' a word that can sit inside a
-    run (no letters, or one capital letter: "A", "I"), 'x' anything else (a small letter, or one of our own marks)."""
+    """'s' a word in CAPITALS (two or more capital letters, no small one); 'p' a parenthesised capitals number ("(I)",
+    "(A)"); 'n' a word that can sit inside a run (no letters, or one capital letter: "A", "I"); 'x' anything else (a small
+    letter, or one of our own marks)."""
     if '[-' in w or '-]' in w or '{+' in w or '+}' in w: return 'x'
     letters = re.sub(r'[^A-Za-z]', '', w)
     if not letters: return 'n'
     if letters != letters.upper(): return 'x'
-    return 's' if len(letters) >= 2 or w.startswith('(') else 'n'
+    if re.fullmatch(r'\([A-Z]{1,6}\)[.,;:]?', w): return 'p'
+    return 's' if len(letters) >= 2 else 'n'
 
 
-def _caps_line(line):
-    """(line, n): each run of words in CAPITALS (from its first to its last CAPITALS word) as {+...+}."""
+def _caps_runs(line):
+    """(tokens, runs) for one line: each run is a dict with the token span (first..last CAPITALS word, taking in the
+    parenthesised numbers straight before it), how many CAPITALS words it holds, whether only words without small letters
+    stand before it (starts the line) or after it (ends the line), and whether it follows a [-deletion-]."""
     toks = re.split(r'(\s+)', line)
     kinds = [_caps_kind(t) if i % 2 == 0 and t else None for i, t in enumerate(toks)]
-    out, i, n = [], 0, 0
+    runs, i = [], 0
     while i < len(toks):
-        if kinds[i] != 's': out.append(toks[i]); i += 1; continue
-        j = last = i
-        while j < len(toks) and (kinds[j] in ('s', 'n') or (kinds[j] is None and toks[j].strip() == '')):
-            if kinds[j] == 's': last = j
+        if kinds[i] != 's': i += 1; continue
+        j = last = i; strong = 0
+        while j < len(toks) and (kinds[j] in ('s', 'n', 'p') or (kinds[j] is None and toks[j].strip() == '')):
+            if kinds[j] == 's': last = j; strong += 1
             j += 1
-        strong = [toks[k] for k in range(i, last + 1) if kinds[k] == 's']
-        if len(strong) == 1 and not _lone_caps_word(strong[0]):   # an abbreviation (FBI, ATF, U.S.C.) is not an added word
-            out.append(''.join(toks[i:last + 1])); i = last + 1; continue
-        out.append('{+' + ''.join(toks[i:last + 1]) + '+}'); n += 1; i = last + 1
-    return ''.join(out), n
+        start = i
+        k = i - 1
+        while k >= 0 and (kinds[k] == 'p' or (kinds[k] is None and toks[k].strip() == '')):
+            if kinds[k] == 'p': start = k
+            k -= 1
+        before = [kinds[q] for q in range(0, start) if kinds[q]]
+        after = [kinds[q] for q in range(last + 1, len(toks)) if kinds[q]]
+        prev = next((toks[q] for q in range(start - 1, -1, -1) if toks[q].strip()), '')
+        runs.append({'a': start, 'b': last, 'strong': strong, 'starts': 'x' not in before, 'ends': 'x' not in after,
+                     'after_del': prev.endswith('-]'), 'on': False})
+        i = last + 1
+    return toks, runs
 
 
-SHORT_WORDS = {'MAY', 'NOT', 'ANY', 'ALL', 'AND', 'THE', 'NOR', 'BUT', 'FOR', 'ARE', 'HAS', 'WAS', 'ITS', 'ONE', 'TWO',
-               'SIX', 'TEN', 'OR', 'OF', 'TO', 'IN', 'ON', 'BY', 'IF', 'IS', 'AN', 'AT', 'AS', 'BE', 'NO', 'SO', 'WHO', 'USE'}
-
-
-def _lone_caps_word(w):
-    """Whether one CAPITALS word standing alone reads as an added word: "(A)", a common short word (MAY, NOT), or a word
-    of 4+ letters with no dot inside it; not an abbreviation such as FBI, ATF or U.S.C. (review of #2319)."""
-    if re.fullmatch(r'\([A-Z]{1,5}\)[.,;:]?', w): return True
-    core = w.strip('.,;:()"“”\'’')
-    if '.' in core: return False
-    letters = re.sub(r'[^A-Za-z]', '', core)
-    return letters in SHORT_WORDS or len(letters) >= 4
+def _caps_lines(lines):
+    """(lines, n): the CAPITALS words of a law text marked {+...+}, by runs. A run of two or more CAPITALS words is
+    added; so is a run straight after a [-deletion-] ("[may] SHALL"). A lone CAPITALS word or parenthesised number
+    (NICS, HIPAA, an existing "(I)") is added only next to an added run: the line before ends in one and it starts its
+    line, or the line after starts with one and it ends its line (pdftotext breaks a justified Maryland line one word
+    per line). Second review of #2319: "(I)", "(II)", NICS, NCIC, HIPAA were marked as added on their own."""
+    rows = [None if LEGEND_BOILER.match(l) else _caps_runs(l) for l in lines]
+    for r in rows:
+        for run in (r[1] if r else []): run['on'] = run['strong'] >= 2 or run['after_del']
+    idx = [i for i, l in enumerate(lines) if l.strip()]   # neighbours skip blank lines; a page head breaks a run
+    changed = True
+    while changed:
+        changed = False
+        for pos, i in enumerate(idx):
+            if not rows[i]: continue
+            p = rows[idx[pos - 1]] if pos > 0 else None
+            q = rows[idx[pos + 1]] if pos + 1 < len(idx) else None
+            for run in rows[i][1]:
+                if run['on']: continue
+                if (run['starts'] and p and p[1] and p[1][-1]['on'] and p[1][-1]['ends']) or \
+                        (run['ends'] and q and q[1] and q[1][0]['on'] and q[1][0]['starts']):
+                    run['on'] = changed = True
+    out, n = [], 0
+    for line, r in zip(lines, rows):
+        if not r: out.append(line); continue
+        toks, runs = r
+        for run in reversed([x for x in runs if x['on']]):
+            toks = toks[:run['a']] + ['{+' + ''.join(toks[run['a']:run['b'] + 1]) + '+}'] + toks[run['b'] + 1:]; n += 1
+        out.append(''.join(toks))
+    return out, n
 
 
 def legend_marked(text):
@@ -471,7 +503,7 @@ def legend_marked(text):
     out, n_add, n_del = [parts[0]], 0, 0
     for i in range(1, len(parts), 2):
         rest = parts[i + 1]
-        m = re.search(r'(?m)^SECTION \d+\.', rest)
+        m = re.search(r'(?m)^\s*(?:\d+\s+)?SECTION \d+\.', rest)   # MD PDF lines can lead with a line number
         region, tail = (rest[:m.start()], rest[m.start():]) if m else (rest, '')
         if brackets:
             def br(mm):
@@ -481,16 +513,15 @@ def legend_marked(text):
                 n_del += 1; return '[-' + inner + '-]'
             region = re.sub(r'\[(?![-+])([^\[\]]{1,3000}?)(?<![-+])\]', br, region)
         if caps:
-            lines = []
-            for line in region.split('\n'):
-                if not LEGEND_BOILER.match(line): line, k = _caps_line(line); n_add += k
-                lines.append(line)
+            lines, k = _caps_lines(region.split('\n')); n_add += k
             region = '\n'.join(lines)
         out += [parts[i], region, tail]
     if not (n_add or n_del): return text, ''
     what = ('As the document\'s own legend says, ' + ' and '.join(x for x in (
         'its CAPITALS were read as added words {+like this+}' if caps else '',
         'its [brackets] as struck words [-like this-]' if brackets else '') if x) + '.')
+    if caps: what += (' Capitals were read in runs: one capitalised word standing alone (a name, an abbreviation, or a single '
+                      'added word) is left unmarked, so a one-word change may not show.')
     if re.search(r'(?i)dashes\s+through words', text): what += ' Its deletions are dashes drawn through words, which this copy cannot show.'
     return ''.join(out), what
 
@@ -587,47 +618,51 @@ def _pieces(text):
 
 
 def _cut_keeping_marks(text, limit):
-    """(text, n): a copy over `limit` cut so its change marks stay: when a plain cut at `limit` would drop a mark, every
-    piece a mark run covers (all its lines, for a run over several) and one piece either side are kept first, then pieces
-    from the start in order while room is left; each stretch left out shows as one "[... N characters with no change
-    marks left out ...]" line, never inside a mark. Lines over PIECE_MAX are split, so the result is never much shorter
-    than a plain cut (review of #2319: a 70,000-character copy with no line breaks came out as 36 characters). n = how
-    many stretches were left out (0: a plain cut kept every mark). CA-AB-2629-2024 and CA-SB-1002-2024 lost their marks
-    to the 60,000 cut (W1 2026-12-18)."""
-    if not change_runs(text[limit:]): return text[:limit], 0
+    """(text, n, dropped): a copy over `limit` cut so its change marks stay. When a plain cut at `limit` would drop or
+    split a mark (any change run ending past `limit`), the copy is cut into pieces (_pieces) and kept in units: all the
+    pieces one mark run covers, with one piece either side, are kept whole or not at all; then unmarked pieces from the
+    start, in order, while room is left. Each stretch left out shows as one line, "[... N characters with no change
+    marks left out ...]", or "[... N characters left out, including change marks ...]" when a mark had no room; the cut
+    is made at piece edges, never inside a mark or a gap line. n = stretches left out, dropped = those holding marks
+    (0, 0: a plain cut kept every mark). CA-AB-2629-2024 and CA-SB-1002-2024 lost their marks to the 60,000 cut (W1
+    2026-12-18); reviews of #2319: a copy with no line breaks came out as 36 characters, a marked line that did not fit
+    stopped the fill, and a mark crossing the limit was cut open."""
+    spans = change_spans(text)
+    if not any(e > limit for _, e in spans): return text[:limit], 0, 0
     pieces = _pieces(text)
-    runs = [m.span() for m in MARK_RUN.finditer(text) if m.group(0) in set(change_runs(m.group(0)))]
-    must, r = set(), 0
-    for i, (a, b) in enumerate(pieces):
-        while r < len(runs) and runs[r][1] <= a: r += 1
-        if r < len(runs) and runs[r][0] < max(b, a + 1): must.update((i - 1, i, i + 1))
-    for (ra, rb) in runs:   # every piece a run covers, its middle lines too
-        for i, (a, b) in enumerate(pieces):
-            if a < rb and b >= ra: must.add(i)
-    must = sorted(i for i in must if 0 <= i < len(pieces))
+    marked = [False] * len(pieces)
+    units, j = [], 0
+    for ra, rb in spans:
+        while j < len(pieces) and pieces[j][1] < ra: j += 1
+        k = j
+        while k < len(pieces) and pieces[k][0] < rb: marked[k] = True; k += 1
+        lo, hi = max(0, j - 1), min(len(pieces) - 1, max(k - 1, j) + 1)
+        if units and lo <= units[-1][1] + 1: units[-1][1] = max(units[-1][1], hi)
+        else: units.append([lo, hi])
+    size_of = lambda i: pieces[i][1] - pieces[i][0] + 1
 
     def build(budget):
         keep, size = set(), 0
-        for i in must:
-            ln = pieces[i][1] - pieces[i][0] + 1
-            if size + ln > budget: break
-            keep.add(i); size += ln
-        for i, (a, b) in enumerate(pieces):
-            if i in keep or size + (b - a + 1) > budget: continue
-            keep.add(i); size += b - a + 1
-        out, gap, n, last = [], 0, 0, None
-        for i, (a, b) in enumerate(pieces):
-            if i in keep:
-                if gap: out.append(f'\n[... {gap:,} characters with no change marks left out ...]\n'); n += 1; gap = 0
-                elif last is not None: out.append(text[last:a])   # the line break or space between two kept pieces
-                out.append(text[a:b]); last = b
-            else: gap += b - a + 1; last = None
-        if gap: out.append(f'\n[... {gap:,} characters left out ...]'); n += 1
-        return ''.join(out), n
+        for lo, hi in units:
+            ln = sum(size_of(i) for i in range(lo, hi + 1))
+            if size + ln <= budget: keep.update(range(lo, hi + 1)); size += ln
+        for i in range(len(pieces)):
+            if i not in keep and size + size_of(i) <= budget: keep.add(i); size += size_of(i)
+        out, gap, has, n, dropped, last = [], 0, False, 0, 0, None
+        for i, (a, b) in enumerate(pieces + [(len(text), len(text))]):
+            if i == len(pieces) or i in keep:
+                if gap:
+                    out.append(f'\n[... {gap:,} characters left out, including change marks ...]\n' if has
+                               else f'\n[... {gap:,} characters with no change marks left out ...]\n')
+                    n += 1; dropped += has; gap, has = 0, False
+                elif last is not None and i < len(pieces): out.append(text[last:a])   # the break between two kept pieces
+                if i < len(pieces): out.append(text[a:b]); last = b
+            else: gap += size_of(i); has = has or marked[i]; last = None
+        return ''.join(out).rstrip('\n'), n, dropped
     budget = limit
     while True:
-        out, n = build(budget)
-        if len(out) <= limit or budget < limit // 2: return out[:limit], n
+        out, n, dropped = build(budget)
+        if len(out) <= limit or budget <= 0: return out, n, dropped
         budget -= len(out) - limit
 
 
@@ -650,7 +685,8 @@ def full_copy(inst, bill, root=None):
     m = re.match(r'([A-Z]{2})-([A-Z]+\d*)-0*(\d+)-', bill.upper())
     compact = re.sub(r'[^A-Z0-9]', '', name.upper())
     if name.upper().startswith(bill.upper() + '.') or (m and re.match(re.escape(m.group(1) + m.group(2)) + r'0*' + m.group(3) + r'(?!\d)', compact)) \
-            or (m and m.group(1) == 'US' and re.match(r'BILLS-\d+' + re.escape(m.group(2)) + r'0*' + m.group(3) + r'(?!\d)', name.upper())):
+            or (m and m.group(1) == 'US' and re.search(r'-(\d{4})$', bill) and re.match(
+                rf'BILLS-{(int(bill[-4:]) - 1789) // 2 + 1}' + re.escape(m.group(2)) + r'0*' + m.group(3) + r'(?!\d)', name.upper())):
         label = ''
     elif m and compact.startswith(m.group(1)):
         label = f'This copy is filed as {name}, not under this bill\'s own number: in some legislatures a bill and its companion share one printed document. If it does not match the bill above, answer from the operative text. '
@@ -680,9 +716,11 @@ def full_copy(inst, bill, root=None):
         short, n = collapse_repeats(text)
         if n: text, note = short, note + f' {n} section(s) that repeat an earlier one are shown only as their differences from it.'
     if len(text) > FULL_MAX:
-        text, n = _cut_keeping_marks(text, FULL_MAX)
-        note += (f' It is over {FULL_MAX:,} characters: {n} stretch(es) with no change marks are left out, each shown as "[...]".'
-                 if n else f' It is cut at {FULL_MAX:,} characters.')
+        text, n, dropped = _cut_keeping_marks(text, FULL_MAX)
+        note += (f' It is cut at {FULL_MAX:,} characters.' if not n else
+                 f' It is over {FULL_MAX:,} characters: {n} stretch(es) with no change marks are left out, each shown as "[...]".' if not dropped else
+                 f' It is over {FULL_MAX:,} characters: {n} stretch(es) are left out, each shown as "[...]"; {dropped} of them hold change '
+                 f'marks there was no room for, so not every change is shown.')
     return text, label + note, label
 
 

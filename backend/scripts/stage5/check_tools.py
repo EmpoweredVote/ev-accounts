@@ -3650,10 +3650,10 @@ def bill_readers_cut_never_keeps_less_than_a_plain_cut(t):
     br = _load_tool('bill_readers')
     text = 'word ' * 13_800 + 'the fee is [-ten-] {+twenty+} dollars ' + 'tail ' * 400
     assert '\n' not in text and len(text) > 70_000 and text.index('{+twenty+}') > 60_000, len(text)
-    out, n = br._cut_keeping_marks(text, 60_000)
+    out, n = br._cut_keeping_marks(text, 60_000)[:2]
     assert '[-ten-] {+twenty+}' in out and len(out) >= 0.9 * 60_000 and len(out) <= 60_000, (len(out), n, out[:80])
     lines = '\n'.join(f'line {i} ' + 'x' * 50 for i in range(1300)) + '\n' + 'y' * 58_000 + ' {+late+} ' + 'z' * 100
-    out, n = br._cut_keeping_marks(lines, 60_000)
+    out, n = br._cut_keeping_marks(lines, 60_000)[:2]
     assert '{+late+}' in out and len(out) >= 0.9 * 60_000, (len(out), n)
 
 
@@ -3666,7 +3666,7 @@ def bill_readers_cut_keeps_a_multi_line_mark_whole(t):
     run_ = '[-(b) a person may\n' + ''.join(f'struck line {i} of the old law\n' for i in range(5)) + 'end of the old subsection-]'
     text = '\n'.join(f'({i}) an unmarked line of the law, number {i}.' for i in range(1600)) + '\n' + run_ + '\nafter.\n'
     assert len(text) > 60_000 and run_.count('\n') == 6
-    out, n = br._cut_keeping_marks(text, 60_000)
+    out, n = br._cut_keeping_marks(text, 60_000)[:2]
     assert run_ in out, out[-700:]
     a, b = out.index('[-(b) a person may'), out.index('end of the old subsection-]')
     assert 'left out' not in out[a:b], out[a:b]
@@ -3679,7 +3679,7 @@ def bill_readers_legend_capitals_skip_abbreviations_and_numbered_page_heads(t):
     of capitals words is, and so is one capitals word of 4+ letters or a short common word (MAY, NOT)."""
     br = _load_tool('bill_readers')
     md = ('That the Laws of Maryland read as follows:\n(a) The FBI and the ATF shall be told under 18 U.S.C. 922.\n'
-          '2 HOUSE BILL 9\n(b) A person [may] SHALL NOT CARRY A HANDGUN.\n(c) The clerk MAY act.\n'
+          '2 HOUSE BILL 9\n(b) A person [may] SHALL NOT CARRY A HANDGUN.\n(c) The clerk [shall] MAY act.\n'
           'EXPLANATION: CAPITALS INDICATE MATTER ADDED TO EXISTING LAW.\n[Brackets] indicate matter deleted from existing law.\n')
     out, what = br.legend_marked(md)
     assert what and '{+SHALL NOT CARRY A HANDGUN.+}' in out and '[-may-]' in out and '{+MAY+}' in out, out
@@ -3709,6 +3709,58 @@ def bill_table_refuses_deciding_words_from_another_saved_version(t):
     before = open(T).read(); p = st('XX-HB-5-2025')
     assert p.returncode == 2 and open(T).read() == before, ('words from another version are not proof', p.returncode, p.stdout)
     p = st('XX-HB-6-2025'); assert p.returncode == 0, ('the bill\'s own text copy is proof', p.stdout, p.stderr)
+
+
+@check
+def bill_readers_legend_capitals_need_a_run_not_a_lone_word(t):
+    """Second review of #2319 (1, 2, 6): with a CAPITALS legend, an existing subsection number "(I)", "(II)", "(A)" was read
+    as added, and so was a lone capitals word (NICS, NCIC, HIPAA). A lone capitals word or parenthesised number is added
+    only inside, or next to, a run of added capitals words (the line before ending in one, the line after starting with
+    one, or straight after a [-deletion-]). The law text also ends at a "SECTION n." line with a leading line number."""
+    br = _load_tool('bill_readers')
+    co = ('as follows:\n(2) (a) A person shall not:\n(I) Carry a handgun; or\n(II) Check NICS and NCIC and HIPAA records.\n'
+          '(III) ANY PERSON WHO HAS A NEW PERMIT MAY\nCARRY,\nOR\nTRANSPORT A HANDGUN.\n(b) The clerk [shall] MAY act.\n'
+          '12 SECTION 2. AND BE IT FURTHER ENACTED, That\nTHIS ACT IS UNCODIFIED AND APPLIES TO ALL.\n'
+          'Capital letters or bold & italic numbers indicate new material added to existing law\n')
+    out, what = br.legend_marked(co)
+    for bad in ('{+(I)', '{+(II)', '{+NICS', '{+NCIC', '{+HIPAA', '{+THIS ACT', '{+MAY+} act'):   # no bracket legend: [shall] is not a deletion
+        assert bad not in out, (bad, out)
+    assert 'a one-word change may not show' in what, what
+    for want in ('{+(III) ANY PERSON WHO HAS A NEW PERMIT MAY+}', '{+CARRY,+}', '{+OR+}', '{+TRANSPORT A HANDGUN.+}'):
+        assert want in out, (want, out)
+
+
+@check
+def bill_readers_cut_says_when_marks_are_left_out_and_cuts_at_pieces(t):
+    """Second review of #2319 (3, 4): when the marked pieces alone do not fit, later marked lines were dropped while the
+    gap said "no change marks left out"; the final [:limit] could cut through a mark; and the fast path read only marks
+    after the limit, so a mark crossing it ended the copy as an open "[-the sheriff m". The gap and the note now say when
+    marks were left out, the cut never splits a mark or a gap line, and a mark crossing the limit is kept whole."""
+    br = _load_tool('bill_readers')
+    text = '\n'.join(f'({i}) the sheriff [-may-] {{+shall+}} keep record {i} ' + 'x' * 40 for i in range(1200))
+    assert len(text) > 60_000
+    out, n = br._cut_keeping_marks(text, 60_000)[:2]
+    assert len(out) <= 60_000 and 'including change marks' in out and 'with no change marks left out' not in out, out[-400:]
+    assert out.count('[-') == out.count('-]') and out.count('{+') == out.count('+}'), 'a mark was cut through'
+    assert not re.search(r'\[\.\.\.[^\]]*$', out), 'a gap line was cut through'
+    cross = 'a' * 59_990 + ' [-the sheriff may issue-] ' + 'b' * 100
+    out, n = br._cut_keeping_marks(cross, 60_000)[:2]
+    assert '[-the sheriff may issue-]' in out and len(out) <= 60_000, out[-120:]
+
+
+@check
+def bill_readers_congress_copy_must_be_of_the_bills_congress(t):
+    """Second review of #2319 (5): a Congress file BILLS-<n><type><number>... was taken as the bill's own copy whatever
+    its Congress, so a 117th-Congress H.J.Res. 44 passed for US-HJRES-44-2023 (118th). The Congress is derived from the
+    bill's year and required in the name; another Congress is refused as before."""
+    br = _load_tool('bill_readers')
+    os.makedirs(t)
+    for name in ('BILLS-118hjres44eh.txt', 'BILLS-117hjres44ih.txt'):
+        open(f'{t}/{name}', 'w').write('[H.J. Res. 44]\nResolved, that Congress disapproves the rule.\n')
+    ok = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/BILLS-118hjres44eh.txt'}}}, 'US-HJRES-44-2023')
+    bad = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/BILLS-117hjres44ih.txt'}}}, 'US-HJRES-44-2023')
+    assert ok[0] and 'disapproves' in ok[0], ok
+    assert bad[0] is None and "another state's bill" in bad[1], bad
 
 
 @check
