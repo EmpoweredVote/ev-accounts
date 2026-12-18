@@ -17,8 +17,9 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            said as such), the saved copy of the whole bill (provenance.saved_copy, relative to --saved-root, default
            ~/Documents/GitHub; one legend for every source, struck words as [-...-] and added words as {+...+} (W1
            2026-12-18): HTML marks and California's blue italics; a PDF's drawn marks from <pdf>.marks.json (pdf_marks,
-           pdf-change-marks.ts, 2026-12-16); a .txt copy's own marks (Mississippi's [+...+] read as {+...+}); CAPITALS
-           and [brackets] only where the document prints that legend (legend_marked: Maryland, Colorado); a copy with
+           pdf-change-marks.ts, 2026-12-16); a .txt copy's own marks (Mississippi's [+...+] read as {+...+}); a copy
+           that marks changes in its own printed style (Maryland/Colorado CAPITALS and [brackets]) passed through
+           unchanged, its legend quoted at the top and the note saying no marks were added (own_legend, D27); a copy with
            no marks gives way to a marked saved copy of the same bill (marked_sibling), and the note says which; a copy
            with none anywhere is said to show none; a copy over FULL_MAX shows each section that repeats an earlier one as its
            differences (collapse_repeats, 2026-12-16; never one with a mark of its own), then is cut keeping its marked
@@ -320,7 +321,9 @@ def html_marked(s):
 
     Struck: <s>, <strike>, <del>, an inline `text-decoration: line-through`, or a class the page's stylesheet strikes
     through. Added: <u>, <ins>, an inline `text-decoration: underline`, an added-words class (_change_classes), or
-    California's `blue_text` class (blue italics: 0 adds were shown on 21 CA answer-key bills, W1 2026-12-18). Read with a parser that keeps the nesting, so
+    California's `blue_text` class (blue italics: 0 adds were shown on 21 CA answer-key bills, W1 2026-12-18); South
+    Carolina's `scinsert` / `scstrike` classes are read by name too (a page whose stylesheet defines scinsert alone
+    showed none of its added words: SC-S-115-2025). Read with a parser that keeps the nesting, so
     a span inside a struck span does not end the mark (Minnesota puts a line-number span inside each struck run:
     MN-HF-1270-2023); screen-reader labels (`sr-only`, "deleted text begin") are dropped (final review 2026-12-15)."""
     from html.parser import HTMLParser
@@ -341,9 +344,9 @@ def html_marked(s):
             a = {k.lower(): (v or '') for k, v in attrs}
             style, cls = a.get('style', '').lower(), set(a.get('class', '').lower().split())
             skip = tag in hidden or 'sr-only' in cls
-            st = tag in ('s', 'strike', 'del') or 'line-through' in style or bool(cls & strike_cls)
+            st = tag in ('s', 'strike', 'del') or 'line-through' in style or bool(cls & strike_cls) or 'scstrike' in cls
             ad = not st and (tag in ('u', 'ins') or bool(re.search(r'text-decoration\s*:[^;]*underline', style)) or bool(cls & add_cls)
-                             or 'blue_text' in cls)   # California (leginfo) prints added words as <font class="blue_text"><i>
+                             or 'blue_text' in cls or 'scinsert' in cls)   # California's blue_text italics; South Carolina's scinsert
             self.stack.append((tag, skip, st, ad))
             self.skip += skip
             if st:
@@ -389,8 +392,6 @@ MARKS_NOTE = 'Struck words show as [-like this-] and added words as {+like this+
 LEGEND_CAPS = re.compile(r'CAPITALS INDICATE MATTER ADDED TO EXISTING LAW|Capital letters(?: or bold & italic numbers)? '
                          r'indicate new material added to existing law', re.I)
 LEGEND_BRACKETS = re.compile(r'\[Brackets\] indicate matter deleted from existing law', re.I)
-LEGEND_BOILER = re.compile(r'^\s*(?:\d+\s+)?(?:SECTION \d|SEC\. \d|(?:HOUSE|SENATE) BILL\b|PAGE \d|EXPLANATION:|\[Brackets\]|Capital letters|'
-                           r'BE IT ENACTED|AND BE IT FURTHER|\*[hs]b\d+\*)', re.I)
 AMENDED_VERSION = re.compile(r'(?i)\bAmended\s+IN\s+(?:Assembly|Senate)\b')
 
 
@@ -418,119 +419,32 @@ def change_runs(text): return [text[a:b] for a, b in change_spans(text)]
 def has_marks(text): return bool(change_runs(text))
 
 
-def _caps_kind(w):
-    """'s' a word in CAPITALS (two or more capital letters, no small one); 'p' a parenthesised capitals number ("(I)",
-    "(A)"); 'n' a word that can sit inside a run (no letters, or one capital letter: "A", "I"); 'x' anything else (a small
-    letter, or one of our own marks)."""
-    if '[-' in w or '-]' in w or '{+' in w or '+}' in w: return 'x'
-    letters = re.sub(r'[^A-Za-z]', '', w)
-    if not letters: return 'n'
-    if letters != letters.upper(): return 'x'
-    if re.fullmatch(r'\([A-Z]{1,6}\)[.,;:]?', w): return 'p'
-    return 's' if len(letters) >= 2 else 'n'
+OWN_STYLE_NOTE = 'This copy marks changes in its own style (quoted above); no {+ +}/[- -] marks were added by us.'
 
 
-def _caps_runs(line):
-    """(tokens, runs) for one line: each run is a dict with the token span (first..last CAPITALS word, taking in the
-    parenthesised numbers straight before it), how many CAPITALS words it holds, whether only words without small letters
-    stand before it (starts the line) or after it (ends the line), and whether it follows a [-deletion-]."""
-    toks = re.split(r'(\s+)', line)
-    kinds = [_caps_kind(t) if i % 2 == 0 and t else None for i, t in enumerate(toks)]
-    runs, i = [], 0
-    while i < len(toks):
-        if kinds[i] != 's': i += 1; continue
-        j = last = i; strong = 0
-        while j < len(toks) and (kinds[j] in ('s', 'n', 'p') or (kinds[j] is None and toks[j].strip() == '')):
-            if kinds[j] == 's': last = j; strong += 1
-            j += 1
-        start = i
-        k = i - 1
-        while k >= 0 and (kinds[k] == 'p' or (kinds[k] is None and toks[k].strip() == '')):
-            if kinds[k] == 'p': start = k
-            k -= 1
-        before = [kinds[q] for q in range(0, start) if kinds[q]]
-        after = [kinds[q] for q in range(last + 1, len(toks)) if kinds[q]]
-        prev = next((toks[q] for q in range(start - 1, -1, -1) if toks[q].strip()), '')
-        runs.append({'a': start, 'b': last, 'strong': strong, 'starts': 'x' not in before, 'ends': 'x' not in after,
-                     'after_del': prev.endswith('-]'), 'on': False})
-        i = last + 1
-    return toks, runs
-
-
-def _caps_lines(lines):
-    """(lines, n): the CAPITALS words of a law text marked {+...+}, by runs. A run of two or more CAPITALS words is
-    added; so is a run straight after a [-deletion-] ("[may] SHALL"). A lone CAPITALS word or parenthesised number
-    (NICS, HIPAA, an existing "(I)") is added only next to an added run: the line before ends in one and it starts its
-    line, or the line after starts with one and it ends its line (pdftotext breaks a justified Maryland line one word
-    per line). Second review of #2319: "(I)", "(II)", NICS, NCIC, HIPAA were marked as added on their own."""
-    rows = [None if LEGEND_BOILER.match(l) else _caps_runs(l) for l in lines]
-    for r in rows:
-        for run in (r[1] if r else []): run['on'] = run['strong'] >= 2 or run['after_del']
-    idx = [i for i, l in enumerate(lines) if l.strip()]   # neighbours skip blank lines; a page head breaks a run
-    changed = True
-    while changed:
-        changed = False
-        for pos, i in enumerate(idx):
-            if not rows[i]: continue
-            p = rows[idx[pos - 1]] if pos > 0 else None
-            q = rows[idx[pos + 1]] if pos + 1 < len(idx) else None
-            for run in rows[i][1]:
-                if run['on']: continue
-                if (run['starts'] and p and p[1] and p[1][-1]['on'] and p[1][-1]['ends']) or \
-                        (run['ends'] and q and q[1] and q[1][0]['on'] and q[1][0]['starts']):
-                    run['on'] = changed = True
-    out, n = [], 0
-    for line, r in zip(lines, rows):
-        if not r: out.append(line); continue
-        toks, runs = r
-        for run in reversed([x for x in runs if x['on']]):
-            toks = toks[:run['a']] + ['{+' + ''.join(toks[run['a']:run['b'] + 1]) + '+}'] + toks[run['b'] + 1:]; n += 1
-        out.append(''.join(toks))
-    return out, n
-
-
-def legend_marked(text):
-    """(text, what): a plain-text bill whose OWN printed legend says CAPITALS are added and [brackets] deleted (Maryland:
-    "CAPITALS INDICATE MATTER ADDED TO EXISTING LAW. [Brackets] indicate matter deleted from existing law."; Colorado:
-    "Capital letters or bold & italic numbers indicate new material added to existing law") with those marks turned
-    into {+...+} and [-...-], in the law text only: after each "as follows:" up to the next "SECTION n." line, skipping
-    page heads and the legend itself. No legend, nothing changed and what = ''. W1 2026-12-18: 11 MD/CO answer-key
-    bills showed their changes in no form the readers were told of. Colorado's deletions are dashes drawn through
-    words, which plain text cannot show: what says so."""
-    caps, brackets = LEGEND_CAPS.search(text), LEGEND_BRACKETS.search(text)
-    if not (caps or brackets): return text, ''
-    parts = re.split(r'(as follows:)', text)
-    out, n_add, n_del = [parts[0]], 0, 0
-    for i in range(1, len(parts), 2):
-        rest = parts[i + 1]
-        m = re.search(r'(?m)^\s*(?:\d+\s+)?SECTION \d+\.', rest)   # MD PDF lines can lead with a line number
-        region, tail = (rest[:m.start()], rest[m.start():]) if m else (rest, '')
-        if brackets:
-            def br(mm):
-                nonlocal n_del
-                inner = mm.group(1)
-                if inner.strip().lower() == 'brackets' or not re.search(r'[A-Za-z0-9]', inner): return mm.group(0)
-                n_del += 1; return '[-' + inner + '-]'
-            region = re.sub(r'\[(?![-+])([^\[\]]{1,3000}?)(?<![-+])\]', br, region)
-        if caps:
-            lines, k = _caps_lines(region.split('\n')); n_add += k
-            region = '\n'.join(lines)
-        out += [parts[i], region, tail]
-    if not (n_add or n_del): return text, ''
-    what = ('As the document\'s own legend says, ' + ' and '.join(x for x in (
-        'its CAPITALS were read as added words {+like this+}' if caps else '',
-        'its [brackets] as struck words [-like this-]' if brackets else '') if x) + '.')
-    if caps: what += (' Capitals were read in runs: one capitalised word standing alone (a name, an abbreviation, or a single '
-                      'added word) is left unmarked, so a one-word change may not show.')
-    if re.search(r'(?i)dashes\s+through words', text): what += ' Its deletions are dashes drawn through words, which this copy cannot show.'
-    return ''.join(out), what
+def own_legend(text):
+    """The sentences of a document's own printed change legend, quoted as printed (Maryland: "CAPITALS INDICATE MATTER
+    ADDED TO EXISTING LAW." and "[Brackets] indicate matter deleted from existing law."; Colorado: "Capital letters or
+    bold & italic numbers indicate new material added to existing law; dashes through words ... not part of the act."),
+    or []. Decision D27 (2026-12-18): such a copy is passed through unchanged, capitals and [brackets] as printed, with
+    its legend quoted at the top. Converting the capitals by rule left one-word additions unmarked ("RESPONDENT",
+    "CONCEALED"), which a reader takes for old law, and marked existing names (MK–IV) as new: a part-converted text is
+    worse than none, and a reader given the legend reads the capitals better than a regex."""
+    out = []
+    for rx in (LEGEND_CAPS, LEGEND_BRACKETS):
+        m = rx.search(text)
+        if not m: continue
+        end = text.find('.', m.end())
+        quote = re.sub(r'\s+', ' ', text[m.start():len(text) if end < 0 else end + 1]).strip()
+        if quote not in out: out.append(quote)
+    return out
 
 
 def _read_copy(path, make_sidecar=True):
     """(text, note) for one saved copy, or (None, why). HTML keeps <s>/<u> and the other marks (html_marked); a PDF shows
     its drawn marks from its sidecar (pdf_marks), else its pdftotext text; plain text keeps its marks, Mississippi's
-    [+added+] read as {+added+}. A PDF or text copy that prints its own legend has its CAPITALS and [brackets] read
-    (legend_marked)."""
+    [+added+] read as {+added+}. A PDF or text copy that prints its own legend (CAPITALS added, [brackets] deleted:
+    Maryland, Colorado) is passed through unchanged with that legend quoted at the top (own_legend, D27)."""
     name = os.path.basename(path)
     ext = name.rsplit('.', 1)[-1].lower()
     legend_ok = False
@@ -563,11 +477,12 @@ def _read_copy(path, make_sidecar=True):
     else: return None, f'the saved copy is a .{ext} file, which is not read'
     if not text: return None, f'the saved copy is empty ({name})'
     if legend_ok:
-        text2, what = legend_marked(text)
-        if what:
-            text = text2
-            note = (('It comes from a PDF. ' if ext == 'pdf' else 'It is plain text. ') + what + (' ' + MARKS_NOTE if 'drawn' in note else '')
-                    if 'NOT marked' in note or 'no change marks' in note else note + ' ' + what)
+        legend = own_legend(text)
+        if legend:
+            text = 'Legend printed in this copy: ' + ' '.join(f'"{q}"' for q in legend) + '\n\n' + text
+            note = ((note + ' This copy also marks changes in its own style (quoted above), which were not converted: the '
+                     '{+ +}/[- -] marks shown come only from lines drawn on its pages.') if 'drawn' in note else
+                    ('It comes from a PDF. ' if ext == 'pdf' else 'It is plain text. ') + OWN_STYLE_NOTE)
     return text, note
 
 
@@ -673,8 +588,8 @@ def full_copy(inst, bill, root=None):
     (shown, labelled: in Tennessee a bill and its companion share one printed document, so TN-SB-1568-2023's copy is
     TN-HB-1575-2023's; the label tells the reader, and the run prints a STORE NOTE), or another state's (refused).
     One legend everywhere (W1 2026-12-18): struck words [-...-], added words {+...+}, from HTML marks, California's
-    blue italics, a PDF's drawn lines, Mississippi's [+...+], and CAPITALS/[brackets] where the document prints that
-    legend (_read_copy). A copy with no marks gives way to a marked saved copy of the same bill (marked_sibling; the
+    blue italics, a PDF's drawn lines and Mississippi's [+...+]; a copy marked in its own printed style (CAPITALS,
+    [brackets]) is passed through with its legend quoted (_read_copy, own_legend, D27). A copy with no marks gives way to a marked saved copy of the same bill (marked_sibling; the
     note names both). Over FULL_MAX: repeated sections are collapsed (never one that holds a mark the earlier one does
     not), then the copy is cut keeping its marked lines (_cut_keeping_marks)."""
     rel = ((inst.get('provenance') or {}).get('saved_copy') or {}).get('path')

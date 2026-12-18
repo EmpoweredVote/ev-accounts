@@ -3505,7 +3505,8 @@ def bill_readers_prompts_mark_every_source_with_one_legend(t):
     """W1 C1 (2026-12-18): one legend, [-struck-] and {+added+}, from every kind of saved copy. California prints added
     words as blue italics (<font class="blue_text"><i>), which were dropped: 0 adds shown on 21 CA answer-key bills;
     Maryland prints added words in CAPITALS and deleted ones in [brackets], said in its own legend, and the note said
-    "NOT marked"; Mississippi's text copies print [+added+]; a PDF's drawn lines come from its sidecar. Each fixture has
+    "NOT marked": now (D27) the copy is passed through unchanged with that legend quoted at the top and a note that no
+    marks were added; Mississippi's text copies print [+added+]; a PDF's drawn lines come from its sidecar. Each fixture has
     one tamper (the markup or the legend taken out; the sidecar made stale) under which the marks must be gone."""
     import hashlib
     pdf = b'%PDF-1.4 fake bytes of XX-HB-4-2025'
@@ -3523,10 +3524,12 @@ def bill_readers_prompts_mark_every_source_with_one_legend(t):
     saved = {'XX-HB-1-2025': 'XX-HB-1-2025.amended.html', 'XX-HB-2-2025': 'XX-HB-2-2025.first_reader.txt',
              'XX-HB-3-2025': 'XX-HB-3-2025.introduced.txt', 'XX-HB-4-2025': 'XX-HB-4-2025.enrolled.pdf'}
     want = {'XX-HB-1-2025': ['[-may-]{+shall+}', 'its marks compare it with the version before it'],
-            'XX-HB-2-2025': ['[-may-] {+SHALL NOT CARRY A HANDGUN IN A CHURCH.+}', "As the document's own legend says, its CAPITALS"],
+            'XX-HB-2-2025': ['(a) A person [may] SHALL NOT CARRY A HANDGUN IN A CHURCH.', 'Legend printed in this copy: "CAPITALS INDICATE '
+                             'MATTER ADDED TO EXISTING LAW." "[Brackets] indicate matter deleted from existing law."',
+                             'This copy marks changes in its own style (quoted above); no {+ +}/[- -] marks were added by us.'],
             'XX-HB-3-2025': ['[-five (5)-] {+ten (10)+}', 'plain text with the change marks kept'],
             'XX-HB-4-2025': ['a church {+or other place of worship+} and a [-public-] building', 'The lines drawn through']}
-    gone = {'XX-HB-1-2025': '{+shall+}', 'XX-HB-2-2025': '{+SHALL', 'XX-HB-3-2025': '{+ten', 'XX-HB-4-2025': 'or other place of worship'}
+    gone = {'XX-HB-1-2025': '{+shall+}', 'XX-HB-2-2025': 'Legend printed in this copy', 'XX-HB-3-2025': '{+ten', 'XX-HB-4-2025': 'or other place of worship'}
     for tag, files in (('good', good), ('tampered', tampered)):
         P, S, T = marks_fixture(f'{t}/{tag}', files, saved)
         D = f'{t}/{tag}/readers'
@@ -3539,7 +3542,8 @@ def bill_readers_prompts_mark_every_source_with_one_legend(t):
             else:
                 assert gone[b] not in w, ('a tampered copy still shows the mark', b, w[:900])
     g = whole_bill(f'{t}/good/readers', 'XX-HB-2-2025')
-    assert '{+SECTION' not in g and '{+EXPLANATION' not in g and '{+HOUSE BILL' not in g and '[-Brackets-]' not in g, ('boilerplate is not a mark', g)
+    body = g.split('```text', 1)[1]
+    assert '{+' not in body and '[-' not in body and '[may] SHALL NOT' in body, ('D27: a copy in its own style gets no marks of ours', g)
     w = whole_bill(f'{t}/tampered/readers', 'XX-HB-2-2025')
     assert '[may] SHALL NOT' in w and 'shows no change marks' in w, ('no legend: nothing converted, and the note says so', w[:900])
     w = whole_bill(f'{t}/tampered/readers', 'XX-HB-3-2025')
@@ -3673,21 +3677,6 @@ def bill_readers_cut_keeps_a_multi_line_mark_whole(t):
 
 
 @check
-def bill_readers_legend_capitals_skip_abbreviations_and_numbered_page_heads(t):
-    """Review of #2319 (4): with a CAPITALS legend, any word of 2+ capitals was read as added (FBI, ATF, U.S.C.), and a page
-    head with a leading page number ("2 HOUSE BILL 9") was not skipped. An abbreviation alone is not an added word; a run
-    of capitals words is, and so is one capitals word of 4+ letters or a short common word (MAY, NOT)."""
-    br = _load_tool('bill_readers')
-    md = ('That the Laws of Maryland read as follows:\n(a) The FBI and the ATF shall be told under 18 U.S.C. 922.\n'
-          '2 HOUSE BILL 9\n(b) A person [may] SHALL NOT CARRY A HANDGUN.\n(c) The clerk [shall] MAY act.\n'
-          'EXPLANATION: CAPITALS INDICATE MATTER ADDED TO EXISTING LAW.\n[Brackets] indicate matter deleted from existing law.\n')
-    out, what = br.legend_marked(md)
-    assert what and '{+SHALL NOT CARRY A HANDGUN.+}' in out and '[-may-]' in out and '{+MAY+}' in out, out
-    for bad in ('{+FBI', '{+ATF', '{+U.S.C.', '{+2 HOUSE', '{+HOUSE BILL'):
-        assert bad not in out, (bad, out)
-
-
-@check
 def bill_table_refuses_deciding_words_from_another_saved_version(t):
     """Review of #2319 (5): marked_sibling may show another VERSION of the bill when the one on file has no marks; the
     reader is told, but bill_table.words_source then accepted a reader's deciding words from that version as "saved
@@ -3709,25 +3698,6 @@ def bill_table_refuses_deciding_words_from_another_saved_version(t):
     before = open(T).read(); p = st('XX-HB-5-2025')
     assert p.returncode == 2 and open(T).read() == before, ('words from another version are not proof', p.returncode, p.stdout)
     p = st('XX-HB-6-2025'); assert p.returncode == 0, ('the bill\'s own text copy is proof', p.stdout, p.stderr)
-
-
-@check
-def bill_readers_legend_capitals_need_a_run_not_a_lone_word(t):
-    """Second review of #2319 (1, 2, 6): with a CAPITALS legend, an existing subsection number "(I)", "(II)", "(A)" was read
-    as added, and so was a lone capitals word (NICS, NCIC, HIPAA). A lone capitals word or parenthesised number is added
-    only inside, or next to, a run of added capitals words (the line before ending in one, the line after starting with
-    one, or straight after a [-deletion-]). The law text also ends at a "SECTION n." line with a leading line number."""
-    br = _load_tool('bill_readers')
-    co = ('as follows:\n(2) (a) A person shall not:\n(I) Carry a handgun; or\n(II) Check NICS and NCIC and HIPAA records.\n'
-          '(III) ANY PERSON WHO HAS A NEW PERMIT MAY\nCARRY,\nOR\nTRANSPORT A HANDGUN.\n(b) The clerk [shall] MAY act.\n'
-          '12 SECTION 2. AND BE IT FURTHER ENACTED, That\nTHIS ACT IS UNCODIFIED AND APPLIES TO ALL.\n'
-          'Capital letters or bold & italic numbers indicate new material added to existing law\n')
-    out, what = br.legend_marked(co)
-    for bad in ('{+(I)', '{+(II)', '{+NICS', '{+NCIC', '{+HIPAA', '{+THIS ACT', '{+MAY+} act'):   # no bracket legend: [shall] is not a deletion
-        assert bad not in out, (bad, out)
-    assert 'a one-word change may not show' in what, what
-    for want in ('{+(III) ANY PERSON WHO HAS A NEW PERMIT MAY+}', '{+CARRY,+}', '{+OR+}', '{+TRANSPORT A HANDGUN.+}'):
-        assert want in out, (want, out)
 
 
 @check
@@ -3761,6 +3731,50 @@ def bill_readers_congress_copy_must_be_of_the_bills_congress(t):
     bad = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/BILLS-117hjres44ih.txt'}}}, 'US-HJRES-44-2023')
     assert ok[0] and 'disapproves' in ok[0], ok
     assert bad[0] is None and "another state's bill" in bad[1], bad
+
+
+@check
+def bill_readers_own_style_copies_pass_through_with_their_legend(t):
+    """D27 (2026-12-18): a copy that marks changes in its own printed style (Maryland CAPITALS and [brackets], Colorado
+    capitals and dashes) is no longer converted: rules left one-word additions ("RESPONDENT", "CONCEALED") unmarked and
+    marked existing names (MK–IV) as added. The law text is passed through as printed; the document's legend is quoted
+    at the top; the note says no marks were added by us. Tamper: the legend taken out, and nothing is quoted."""
+    br = _load_tool('bill_readers')
+    os.makedirs(t)
+    co = ('as follows:\n(I) Carry a handgun; or\n(II) Check NICS records.\n(III) ANY PERSON WHO HAS A NEW PERMIT MAY\nCARRY.\n'
+          'Encom MK–IV, MP–9, or MP–45 pistol; the RESPONDENT shall.\n________\nCapital letters or bold & italic numbers indicate new '
+          'material added to existing law; dashes\nthrough words or numbers indicate deletions from existing law and such material is not part of\nthe act.\n')
+    open(f'{t}/XX-HB-1-2025.signed.txt', 'w').write(co)
+    tam = '\n'.join(l for l in co.split('\n') if not l.startswith(('Capital letters', 'through words', 'the act.')))
+    assert 'Capital letters' in co and 'Capital letters' not in tam, 'the tamper did not apply'
+    open(f'{t}/XX-HB-2-2025.signed.txt', 'w').write(tam)
+    text, note, _ = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/XX-HB-1-2025.signed.txt'}}}, 'XX-HB-1-2025')
+    assert text.startswith('Legend printed in this copy: "Capital letters or bold & italic numbers indicate new material added to existing law; '
+                           'dashes through words or numbers indicate deletions from existing law and such material is not part of the act."'), text[:300]
+    assert co.strip() in text and '{+' not in text and '[-' not in text, ('passed through unchanged, no marks of ours', text)
+    assert note == 'It is plain text. This copy marks changes in its own style (quoted above); no {+ +}/[- -] marks were added by us.', note
+    text, note, _ = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/XX-HB-2-2025.signed.txt'}}}, 'XX-HB-2-2025')
+    assert 'Legend printed' not in text and 'own style' not in note and 'shows no change marks' in note, (note, text[:200])
+
+
+@check
+def bill_readers_read_south_carolinas_scinsert_and_scstrike_classes(t):
+    """2026-12-18: South Carolina's saved pages mark changes with the classes `scinsert` (added) and `scstrike` (struck).
+    They were read only through the page's stylesheet, and only when it also defined a striking class: a page whose
+    stylesheet defines `scinsert` alone (SC-S-115-2025, SC-H-4472-2023, SC-S-138-2025) showed none of its added words.
+    Like California's blue_text, the two classes are read by name, in full_copy (html_marked) and in the reach gate.
+    Tamper: the class taken off, no mark."""
+    br, mr = _load_tool('bill_readers'), _load_tool('marks_reach')
+    page = ('<html><head><style><!-- span.scinsert {text-decoration:underline;} --></style></head><body>'
+            '<p>A person <span class="scinsert">who is a school guardian</span> may carry.</p>'
+            '<p>Not more than <span class=scstrike>five</span> years.</p></body></html>')
+    tam = page.replace(' class="scinsert"', '').replace(' class=scstrike', '')
+    assert 'scinsert">' not in tam and 'scstrike' not in tam.split('</style>')[1], 'the tamper did not apply'
+    got = br.html_marked(page)
+    assert '{+who is a school guardian+}' in got and '[-five-]' in got, got
+    assert mr.html_counts(page) == (1, 1), mr.html_counts(page)
+    got = br.html_marked(tam)
+    assert '{+' not in got and '[-' not in got and mr.html_counts(tam) == (0, 0), got
 
 
 @check

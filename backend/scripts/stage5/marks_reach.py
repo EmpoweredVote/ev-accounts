@@ -11,7 +11,7 @@ Marks on disk are counted by this file's own detectors, not by the converter und
 the bill: `<bill>.*` beside the instrument's saved copy and in each --texts folder (default the gun-policy LegiScan
 texts folder); each kind (added, struck) is taken from the version that shows it most. A printed legend (South
 Carolina's "Indicates Matter Stricken" / "Indicates New Matter", Florida's CODING line) is never a mark. HTML: <s>/<strike>/<del>, line-through (inline or a stylesheet class); <u>/<ins>, underline (inline, or
-a stylesheet class on a page that also strikes by class, never a head/title class), California's `blue_text`; an
+a stylesheet class on a page that also strikes by class, never a head/title class), California's `blue_text`, South Carolina's `scinsert`/`scstrike`; an
 element is counted on its own (an HTML parser), when it holds a letter or digit. PDF: the runs in its `.marks.json`
 sidecar's text. Text (.txt,
 and a PDF read with pdftotext): `{+ +}` / `[+ +]` adds and `[- -]` strikes (the `# ` header line is skipped), plus,
@@ -20,7 +20,9 @@ only when the document prints its own legend, lines of CAPITALS in the law text 
 reason column says so.
 
 Verdicts: `ok` (each kind of mark found on disk is in the prompt); `loss-add` / `loss-strike` (a kind found on disk is
-missing from the prompt); `none` (no marks on disk nor in the prompt). A `loss-*` or `none` row passes only when
+missing from the prompt); `none` (no marks on disk nor in the prompt); `own-style` (the document marks changes in its
+own printed style, MD/CO capitals and brackets, and the prompt shows it unconverted with its legend: decision D27) or
+`loss-legend` (such a document's legend is not in the prompt). A `loss-*`, `none` or `own-style` row passes only when
 --defects (default fixtures/marks-reach-defects.tsv, columns bill, verdict, reason) lists that bill with that verdict
 and a reason; otherwise exit 1. A listed defect that no longer occurs is printed as STALE (exit 0: delete the line).
 The whole-bill text is built with STAGE5_NO_NODE=1, so a missing PDF sidecar is never made here."""
@@ -79,7 +81,8 @@ def html_counts(page):
         names = {c.lower() for c in re.findall(r'\.([\w-]+)', sel)}
         if re.search(r'(?i)line-through', body): strike_cls |= names
         elif re.search(r'(?i)text-decoration[^;]*underline', body): under_cls |= names
-    add_cls = ({c for c in under_cls if not re.search(r'head|title', c)} - strike_cls if strike_cls else set()) | {'blue_text'}
+    add_cls = ({c for c in under_cls if not re.search(r'head|title', c)} - strike_cls if strike_cls else set()) | {'blue_text', 'scinsert'}
+    strike_cls |= {'scstrike'}
     hidden = {'script', 'style'} | ({'head'} if re.search(r'(?i)</head\s*>', page) else set())
     VOID = {'br', 'img', 'hr', 'meta', 'link', 'input', 'col', 'area', 'base', 'wbr', 'source', 'track', 'param', 'embed'}
 
@@ -229,6 +232,10 @@ def main():
             if best[1] and not ps: v.append('loss-strike'); reasons.append(f'struck words marked in {fs[1]} are not in the prompt')
             if not (best[0] or best[1] or pa or ps): v.append('none'); reasons.append('no change marks on disk' + ('' if whole is not None else f'; no whole copy: {note}'))
             if not v: v.append('ok')
+            if why_all.startswith('legend'):   # D27: a copy in its own printed style is passed through, its legend quoted
+                shown = bool(whole) and bool(MD_ADD.search(whole) or CO_ADD.search(whole) or MD_DEL.search(whole))
+                v = ['own-style'] if shown else ['loss-legend']
+                reasons.insert(0, 'own-style marks; not converted' if shown else "the document's own legend is not in the prompt")
             if best[3]: reasons.append(best[3])
             if whole is None and v != ['none']: reasons.append(f'no whole copy: {note}')
             print(f'{b}\t{best[0]}\t{best[1]}\t{best[2] or "-"}\t{pa}\t{ps}\t{len(whole or "")}\t{",".join(v)}\t{"; ".join(reasons)}')
