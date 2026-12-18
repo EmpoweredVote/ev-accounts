@@ -140,11 +140,75 @@ def _call(op, timeout, **params):
         return json.load(r)
 
 
+def our_copy_root(cwd=None):
+    """The LegiScan datasets we hold: LEGISCAN_CACHE, else <workspace>/.planning/research/legiscan-cache/datasets above
+    the working folder (the folder scripts/legiscan/fetch.py fills). None on a machine without one."""
+    env = os.environ.get('LEGISCAN_CACHE')
+    if env:
+        return env if os.path.isdir(env) else None
+    d = os.path.abspath(cwd or os.getcwd())
+    for _ in range(12):
+        c = os.path.join(d, '.planning', 'research', 'legiscan-cache', 'datasets')
+        if os.path.isdir(c):
+            return c
+        up = os.path.dirname(d)
+        if up == d:
+            break
+        d = up
+    return None
+
+
+def _session_dirs(root, session_id):
+    """<root>/<ST>-<session_id>/<ST>/<session folder>/ for one session (usually one)."""
+    import glob
+    return [d for d in glob.glob(os.path.join(root, f'*-{int(session_id)}', '*', '*')) if os.path.isdir(os.path.join(d, 'bill'))]
+
+
+def our_copy(op, params, root=None):
+    """Answer from the datasets we hold, or None (then LegiScan is asked). Chris, 2026-12-17: "we should always check
+    our db first". Same rules as src/lib/legiscan/datasetQuery.ts ourCopyQuery:
+      getRollCall: <session>/vote/<id>.json in any dataset we hold;
+      getSessionPeople: <session>/people/*.json;
+      getBill: our database names the LegiScan session (legislative_bills.external_id 'legiscan-<id>'), then its file.
+    A dataset is a snapshot; LEGISCAN_LIVE=1 skips this."""
+    import glob
+    root = root if root is not None else our_copy_root()
+    if not root:
+        return None
+    if op == 'getRollCall':
+        hits = glob.glob(os.path.join(root, '*-*', '*', '*', 'vote', f"{int(params['id'])}.json"))
+        return dict(status='OK', **json.load(open(hits[0]))) if hits else None
+    if op == 'getSessionPeople':
+        dirs = _session_dirs(root, params['id'])
+        if not dirs:
+            return None
+        people = [json.load(open(f)).get('person') for f in sorted(glob.glob(os.path.join(dirs[0], 'people', '*.json')))]
+        return {'status': 'OK', 'sessionpeople': {'people': [p for p in people if p]}}
+    if op == 'getBill':
+        rows = _psql_vars("select s.external_id from essentials.legislative_bills b join essentials.legislative_sessions s "
+                          "on s.id = b.session_id where b.external_id = :'ext' and s.source = 'legiscan' limit 1",
+                          ext=f"legiscan-{int(params['id'])}")
+        if not rows:
+            return None
+        for d in _session_dirs(root, rows[0]):
+            for f in glob.glob(os.path.join(d, 'bill', '*.json')):
+                j = json.load(open(f))
+                if int(j.get('bill', {}).get('bill_id', -1)) == int(params['id']):
+                    return dict(status='OK', **j)
+        return None
+    return None
+
+
 def query(op, timeout=600, **params):
-    """One counted LegiScan call. Returns the parsed JSON; raises on HTTP or LegiScan errors. Never getDataset."""
+    """One counted LegiScan call. Returns the parsed JSON; raises on HTTP or LegiScan errors. Never getDataset.
+    Our copy first: a roll call, member list or bill we already hold is read from it and no query is spent."""
     if op == 'getDataset':
         raise RuntimeError('query() refuses getDataset: use dataset(), which claims the version in '
                            'ops.legiscan_dataset_served first and refuses a repeat (CA_0753)')
+    if os.environ.get('LEGISCAN_LIVE', '').lower() not in ('1', 'true', 'yes'):
+        ours = our_copy(op, params)
+        if ours is not None:
+            return ours
     data = _call(op, timeout, **params)
     if data.get('status') != 'OK':
         # Never echo the URL: it carries the key.

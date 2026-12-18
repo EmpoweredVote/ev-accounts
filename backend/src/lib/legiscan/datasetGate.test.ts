@@ -40,6 +40,9 @@ beforeEach(() => {
   poolQuery.mockReset().mockResolvedValue({ rows: [{ queries: 5, research_queries: 1 }] });
   fetchMock.mockReset();
   delete process.env.LEGISCAN_DATASETS;
+  // Never the real Mac cache: our-copy lookups (datasetQuery.ts ourCopyQuery) find nothing here.
+  process.env.LEGISCAN_CACHE = '/nonexistent-legiscan-cache';
+  delete process.env.LEGISCAN_LIVE;
 });
 
 describe('legiscanDatasetZip claims the version first (CA_0753)', () => {

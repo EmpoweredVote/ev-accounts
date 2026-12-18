@@ -17,6 +17,15 @@ nothing), `LEGISCAN_FORCE=1` (ignore the unchanged-hash skip; use after the legi
 roster grows), `LEGISCAN_SESSIONS=current`.
 
 ## Rules
+- 🔴 **Our own data first, always (Chris, 2026-12-17).** LegiScan suspended dataset access three times for repeat
+  downloads; one more after 2026-12-24 revokes it for good.
+  - A dataset comes only through `getDatasetZip` (TS, `src/lib/legiscan/datasetSource.ts`) or
+    `legiscan_counted.dataset()` (Python). Both read the `legiscan-datasets` bucket first and refuse any version in
+    `ops.legiscan_dataset_served` (CA_0753, CA_0754). There is no override.
+  - `getBill`, `getRollCall`, `getSessionPeople` and `getMasterListRaw` are answered from the datasets we hold (the
+    Mac cache, `LEGISCAN_CACHE` or `<workspace>/.planning/research/legiscan-cache/datasets`) before any query; a bill
+    is found through our database. `LEGISCAN_LIVE=1` asks LegiScan anyway, for a change newer than our copy.
+  - The weekly jobs read each session's people from the dataset they hold, not `getSessionPeople`.
 - One LegiScan key only: `LEGISCAN_API_KEY`. Never register a second key or account.
 - Free tier: 10,000 queries a month, about 2 requests a second. The job spaces calls
   0.6 s apart and counts every call in `essentials.legiscan_query_counter`. It stops 100

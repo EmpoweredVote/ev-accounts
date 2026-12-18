@@ -16,7 +16,7 @@
  * Only the API key and public bill queries leave our systems. No user data.
  */
 import { pool } from '../db.js';
-import { datasetQuery } from './datasetQuery.js';
+import { datasetQuery, ourCopyQuery } from './datasetQuery.js';
 
 const LEGISCAN_BASE = 'https://api.legiscan.com/';
 export const MONTHLY_QUERY_CAP = 10_000;
@@ -90,6 +90,12 @@ export async function legiscanQuery(
   // Bulk datasets on disk instead of the API: no query spent, the counter untouched (datasetQuery.ts).
   const datasets = process.env.LEGISCAN_DATASETS;
   if (datasets) return datasetQuery(datasets, op, params);
+  // Our copy first, always (Chris, 2026-12-17): a bill, roll call, member list or bill list we already hold is read
+  // from it, and no query is spent. LEGISCAN_LIVE=1 asks LegiScan anyway, for a change newer than our copy.
+  if (!/^(1|true|yes)$/i.test(process.env.LEGISCAN_LIVE ?? '')) {
+    const ours = await ourCopyQuery(op, params);
+    if (ours) return ours;
+  }
   // A dataset download goes through legiscanDatasetZip only, which claims the version first (CA_0753).
   if (op === 'getDataset') {
     throw new Error('legiscanQuery refuses getDataset: use getDatasetZip (legiscan/datasetSource.ts), which reads our copy first ' +

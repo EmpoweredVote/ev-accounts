@@ -6,7 +6,7 @@ from unittest import mock
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import legiscan_counted as lc  # noqa: E402
 
-ENV = {'DATABASE_URL': 'postgres://u:p@h:5432/db', 'LEGISCAN_API_KEY': 'k'}
+ENV = {'DATABASE_URL': 'postgres://u:p@h:5432/db', 'LEGISCAN_API_KEY': 'k', 'LEGISCAN_CACHE': '/nonexistent-legiscan-cache'}
 
 
 class Fake:
@@ -94,6 +94,53 @@ class DatasetGate(unittest.TestCase):
         fake = Fake('t', {'status': 'OK', 'sessions': []})
         self.assertEqual(self.go(fake, lambda: lc.query('getSessionList', state='ME'))['status'], 'OK')
         self.assertEqual(len(fake.urls), 1)
+
+
+class OurCopyFirst(unittest.TestCase):
+    """Chris 2026-12-17: always check our own copy first. Controls: what we do not hold, and LEGISCAN_LIVE=1, reach LegiScan."""
+    def setUp(self):
+        import tempfile
+        self.root = tempfile.mkdtemp()
+        def put(sub, name, body):
+            d = os.path.join(self.root, 'UT-2214', 'UT', '2026_General', sub)
+            os.makedirs(d, exist_ok=True)
+            json.dump(body, open(os.path.join(d, name), 'w'))
+        put('bill', 'HB1.json', {'bill': {'bill_id': 9001, 'title': 'ours'}})
+        put('vote', '7001.json', {'roll_call': {'roll_call_id': 7001, 'yea': 60}})
+        put('people', 'a.json', {'person': {'people_id': 1}})
+
+    def run_q(self, op, claim_rows='2214', live=False, **params):
+        fake = Fake('t', {'status': 'OK', 'live': True})
+        real_run = fake.run
+        def run(args, input=None, **kw):
+            if input and 'legislative_bills' in input:
+                fake.sql.append(input)
+                return mock.Mock(returncode=0, stdout=(claim_rows + '\n') if claim_rows else '', stderr='')
+            return real_run(args, input=input, **kw)
+        env = dict(ENV, LEGISCAN_CACHE=self.root, **({'LEGISCAN_LIVE': '1'} if live else {}))
+        with mock.patch.object(lc.subprocess, 'run', run), mock.patch.object(lc.urllib.request, 'urlopen', fake.urlopen), \
+                mock.patch.dict(os.environ, env), mock.patch.object(lc, 'MIN_GAP_S', 0):
+            return lc.query(op, **params), fake
+
+    def test_held_roll_call_people_and_bill_come_from_our_copy_with_no_query(self):
+        for op, params, check in [('getRollCall', {'id': 7001}, lambda r: r['roll_call']['yea'] == 60),
+                                  ('getSessionPeople', {'id': 2214}, lambda r: r['sessionpeople']['people'][0]['people_id'] == 1),
+                                  ('getBill', {'id': 9001}, lambda r: r['bill']['title'] == 'ours')]:
+            r, fake = self.run_q(op, **params)
+            self.assertTrue(check(r), op)
+            self.assertEqual(fake.urls, [], op)
+            self.assertFalse(any('take_query' in s for s in fake.sql), op)
+
+    def test_control_what_we_do_not_hold_is_asked_of_legiscan(self):
+        for op, params, rows in [('getRollCall', {'id': 7999}, '2214'), ('getSessionPeople', {'id': 9999}, '2214'),
+                                 ('getBill', {'id': 9001}, '')]:
+            r, fake = self.run_q(op, claim_rows=rows, **params)
+            self.assertTrue(r.get('live'), op)
+            self.assertEqual(len(fake.urls), 1, op)
+
+    def test_control_legiscan_live_skips_our_copy(self):
+        r, fake = self.run_q('getRollCall', live=True, id=7001)
+        self.assertTrue(r.get('live'))
 
 
 if __name__ == '__main__':

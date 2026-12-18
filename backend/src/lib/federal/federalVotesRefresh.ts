@@ -78,14 +78,21 @@ export interface FederalVotesResult {
 }
 
 /** LegiScan people_id -> politician id: bioguide id first, then a LegiScan id we already hold. */
-async function memberMap(sessionId: number, apiKey: string): Promise<Map<number, string>> {
+async function memberMap(sessionId: number, apiKey: string, zip?: LightZip): Promise<Map<number, string>> {
   const bioguides = await loadBioguideMap();
   const lg = await pool.query(
     `SELECT id_value, (array_agg(DISTINCT politician_id))[1] AS pid FROM essentials.legislative_politician_id_map
      WHERE id_type = 'legiscan' GROUP BY id_value HAVING count(DISTINCT politician_id) = 1`,
   );
   const byLegiscan = new Map<string, string>(lg.rows.map((r) => [r.id_value as string, r.pid as string]));
-  const people: any[] = (await legiscanQuery(apiKey, 'getSessionPeople', { id: String(sessionId) }))?.sessionpeople?.people ?? [];
+  // Our copy first: the dataset's people/*.json are the getSessionPeople records. LegiScan only if it has none.
+  const fromDataset: any[] = zip
+    ? zip.names.filter((n) => /\/people\/[^/]+\.json$/.test(n)).map((n) => { const j = zip.readJson(n); return j?.person ?? j; }).filter((p) => p?.people_id)
+    : [];
+  if (fromDataset.length) log(`${fromDataset.length} people read from the dataset (no LegiScan query)`);
+  const people: any[] = fromDataset.length
+    ? fromDataset
+    : (await legiscanQuery(apiKey, 'getSessionPeople', { id: String(sessionId) }))?.sessionpeople?.people ?? [];
   const out = new Map<number, string>();
   for (const p of people) {
     const pid = (p.bioguide_id && bioguides.get(p.bioguide_id)) || byLegiscan.get(String(p.people_id));
@@ -126,7 +133,7 @@ export async function refreshFederalVotes(apiKey: string, opts: FederalVotesOpti
   const billFiles = zip.names.filter((n) => /\/bill\/[^/]+\.json$/.test(n));
   const voteFiles = zip.names.filter((n) => /\/vote\/[^/]+\.json$/.test(n));
   log(`dataset read: ${zip.size} files, ${billFiles.length} bills, ${voteFiles.length} roll calls`);
-  const members = await memberMap(ds.session_id, apiKey);
+  const members = await memberMap(ds.session_id, apiKey, zip);
   res.members = new Set(members.values()).size;
 
   // LegiScan bill id -> our bill key. Each bill file is read and dropped.

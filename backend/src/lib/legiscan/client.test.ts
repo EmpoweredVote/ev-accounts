@@ -23,6 +23,9 @@ beforeEach(() => {
   fetchMock.mockReset();
   fetchMock.mockResolvedValue({ ok: true, json: async () => ({ status: 'OK' }) });
   delete process.env.LEGISCAN_DATASETS;
+  // Never the real Mac cache: our-copy lookups (datasetQuery.ts ourCopyQuery) find nothing here.
+  process.env.LEGISCAN_CACHE = '/nonexistent-legiscan-cache';
+  delete process.env.LEGISCAN_LIVE;
 });
 
 describe('legiscanQuery: the CA_0459 gate', () => {
