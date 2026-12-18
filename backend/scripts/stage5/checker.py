@@ -223,9 +223,15 @@ def audit_exam(X, topic):
         e = {**e, 'truth': 'audit', 'audit_models': AUDIT_MODELS, 'audit_bar': {'checkpoint': SPOT_CHECKPOINT, 'pass_at': SPOT_PASS},
              'audit_note': 'spec 2026-12-17: an outside panel and a twice-read judge replace the sheet Chris answered; written before the first audit'}
         json.dump(e, open(os.path.join(X, 'exam.json'), 'w'), indent=1)
-    g3 = _openrouter.MODEL.split('/')[0]
-    if e['truth'] == 'audit' and any(m.split('/')[0] == g3 for m in e['audit_models']):
-        die(f'an audit model shares the third model\'s vendor ({g3}): the audit would grade G3 with G3')
+    # every third model a sealed decision used, not only the default (m16, fixed 2026-12-18)
+    used = {_openrouter.MODEL}
+    for f in glob.glob(os.path.join(X, 'sealed', '*', 'decision.json')):
+        g = (json.load(open(f)).get('g3') or {}); used |= {m for m in (g.get('model_asked'), g.get('model')) if m}
+    g3 = sorted({m.split('/')[0] for m in used})
+    clash = sorted({m for m in e['audit_models'] if m.split('/')[0] in g3})
+    if e['truth'] == 'audit' and clash:
+        die(f'audit model(s) {", ".join(clash)} share a vendor with the third model the decisions used ({", ".join(g3)}): '
+            f'the audit would grade G3 with G3')
     return e
 
 

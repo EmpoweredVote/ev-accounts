@@ -2415,6 +2415,24 @@ def a_tamper_the_current_rule_refuses_is_void(t):
 
 
 @check
+def the_audit_refuses_the_vendor_g3_actually_used(t):
+    """Deferred minor m16 (2026-12-16), fixed 2026-12-18: the audit's vendor check compared its panel with the default
+    third model only, so a run decided with `--model openai/...` would be audited by an OpenAI model: G3 graded by G3.
+    The check reads the third model each sealed decision recorded."""
+    ck = ck_module(); X = f'{t}/spot'; os.makedirs(f'{X}/sealed/XX-HB-2-2025')
+    ck.audit_exam(X, 'tp')   # writes the audit exam; the default third model's vendor is not on the panel
+    json.dump({'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'g3': {'answer': 'rung 3', 'model_asked': 'openai/some-model', 'model': 'openai/some-model'}},
+              open(f'{X}/sealed/XX-HB-2-2025/decision.json', 'w'))
+    import io, contextlib
+    err = io.StringIO()
+    try:
+        with contextlib.redirect_stderr(err): ck.audit_exam(X, 'tp')
+        raise AssertionError('an audit model shares the vendor of the third model a sealed decision used: refused')
+    except SystemExit: pass
+    assert 'openai' in err.getvalue(), err.getvalue()
+
+
+@check
 def canary_never_applies(t):
     """A canary's decision lives in <run>/canary/run/decisions.jsonl; apply reads only <run>/decisions.jsonl, so a canary
     that passed every gate never settles a row."""
