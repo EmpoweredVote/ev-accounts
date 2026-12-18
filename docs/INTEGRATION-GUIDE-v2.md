@@ -584,7 +584,7 @@ Location-based browse without requiring geocoding.
 | `GET` | `/api/treasury/budgets/:id/categories` | None | Categories for a budget. |
 | `GET` | `/api/treasury/budgets/:id/line-items` | None | Line items for a budget. |
 | `GET` | `/api/treasury/budgets/:id/transactions` | None | `?link_key=fire&limit=20` — linked transactions by category prefix. |
-| `GET` | `/api/treasury/search` | None | `?q=roads&city_id=uuid&year=2025&limit=20` — natural language search. |
+| `GET` | `/api/treasury/search` | None | `?q=roads&city_id=uuid&year=2025&limit=20` — search one place's budget categories. `city_id` is required (422 `MISSING_PARAM` without it). |
 | `GET` | `/api/treasury/enrichment-queue/status` | Admin | Enrichment queue status + next scheduled run. |
 | `POST` | `/api/treasury/cities` | Admin | Create city. Body: `{ name, state, population? }` |
 | `POST` | `/api/treasury/budgets` | Admin | Create budget. |
