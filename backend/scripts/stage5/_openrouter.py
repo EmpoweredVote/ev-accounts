@@ -78,6 +78,9 @@ def ask(prompt, model, seed, api_key, base=None, bill=None, rungs=5, wait=5, tim
     u = resp.get('usage') or {}
     out['usage'] = {k: u.get(k) for k in ('prompt_tokens', 'completion_tokens') if k in u}
     out['cost'] = u.get('cost')   # US dollars, as OpenRouter reports it; kept apart so token sums stay tokens
+    # a router fallback to another model is not G3 (m7, fixed 2026-12-18); a dated or tagged id of the same model is
+    if out['model'] != model and not out['model'].startswith((model + '-', model + ':')):
+        out['error'] = f'answered by {out["model"]}, asked {model}'; return out
     try: content = resp['choices'][0]['message']['content']
     except (KeyError, IndexError, TypeError): out['error'] = 'the reply has no message'; return out
     if not isinstance(content, str) or not content.strip():

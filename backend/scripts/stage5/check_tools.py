@@ -1683,7 +1683,8 @@ class OrStub:
                 if isinstance(r, int): status, body = r, b'{"error": "busy"}'
                 else:
                     content = None if r is None else r if isinstance(r, str) else json.dumps(r)   # None: a reply with no text
-                    body = json.dumps({'model': 'stub/model', 'choices': [{'message': {'content': content}, 'finish_reason': 'length' if r is None else 'stop'}],
+                    mdl = (r.pop('_model', None) if isinstance(r, dict) else None) or stub.bodies[-1].get('model') or 'stub/model'   # echo the model asked
+                    body = json.dumps({'model': mdl, 'choices': [{'message': {'content': content}, 'finish_reason': 'length' if r is None else 'stop'}],
                                        'usage': {'prompt_tokens': 1000, 'completion_tokens': 50}}).encode()
                 self.send_response(status); self.send_header('Content-Type', 'application/json'); self.end_headers(); self.wfile.write(body)
         self.srv = http.server.HTTPServer(('127.0.0.1', 0), H)
@@ -1964,6 +1965,37 @@ def decide_rerun_reuses_answers(t):
     finally: st.close()
     assert len(st.bodies) == 1 and len(open(f'{D}/decisions.jsonl').read().splitlines()) == 1, len(st.bodies)
     assert decisions(D)['XX-HB-2-2025']['result'] == 'apply'
+
+
+@check
+def decide_asks_again_when_the_prompt_changed(t):
+    """Deferred minor m7 (2026-12-16), fixed 2026-12-18: G3's earlier answer was reused whenever answer and model matched,
+    even after reader-1.md was rebuilt, so the third model never read the new prompt. Reuse needs the same prompt too."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-2-2025', 'answer': 'no-rung'}])
+    try:
+        checker_go(t, P, T, D, S, st, apply=False)
+        f = f'{D}/XX-HB-2-2025/reader-1.md'; txt = open(f).read(); assert '## Your output' in txt
+        open(f, 'w').write(txt.replace('## Your output', 'A rebuilt prompt line.\n\n## Your output', 1))   # the part G3 is sent
+        run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', f'{t}/rulings', '--model', 'stub/model',
+            ok=False, env={'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'})   # not checker_go: it rebuilds reader-1.md
+    finally: st.close()
+    assert len(st.bodies) == 2, f'a changed prompt is sent again ({len(st.bodies)} call(s))'
+    assert decisions(D)['XX-HB-2-2025']['held_by'] == 'G3', decisions(D)['XX-HB-2-2025']
+
+
+@check
+def a_reply_from_another_model_holds(t):
+    """Deferred minor m7 (2026-12-16), fixed 2026-12-18: the reply's model was never compared with the model asked, so a
+    router fallback to another model would pass as G3. A reply from another model is an error, and G3 holds."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', '_model': 'other/fallback-model'}])
+    try: checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    d = decisions(D)['XX-HB-2-2025']
+    assert d['held_by'] == 'G3' and 'other/fallback-model' in d['why'], d
 
 
 @check

@@ -131,17 +131,21 @@ def decide():
         if not third:
             d['held_by'], d['why'] = 'G3', 'third model not run (--no-third)'; continue
         prev = (old.get(b) or {}).get('g3') or {}
-        if prev.get('answer') and not prev.get('error') and prev.get('model_asked') == model and (old.get(b) or {}).get('answer') == answer:
+        try: prompt = _openrouter.for_third(open(os.path.join(folder, 'reader-1.md')).read())
+        except (OSError, ValueError) as e: prompt, perr = None, f'no reader-1.md prompt to send ({type(e).__name__})'
+        psha = hashlib.sha256(prompt.encode()).hexdigest() if prompt is not None else None
+        # reuse needs the same answer, model AND prompt: a rebuilt reader-1.md is sent again (m7, fixed 2026-12-18)
+        if prompt is not None and prev.get('answer') and not prev.get('error') and prev.get('model_asked') == model and prev.get('prompt_sha') == psha \
+                and (old.get(b) or {}).get('answer') == answer:
             g3 = prev
         else:
-            if key is None:
-                try: key = _openrouter.key()
-                except _openrouter.NoKey as e: die(str(e))
-            try: prompt = _openrouter.for_third(open(os.path.join(folder, 'reader-1.md')).read())
-            except (OSError, ValueError) as e: prompt, g3 = None, {'answer': None, 'error': f'no reader-1.md prompt to send ({type(e).__name__})', 'model_asked': model}
-            if prompt is not None:
+            if prompt is None: g3 = {'answer': None, 'error': perr, 'model_asked': model}
+            else:
+                if key is None:
+                    try: key = _openrouter.key()
+                    except _openrouter.NoKey as e: die(str(e))
                 g3 = _openrouter.ask(prompt, model, seed, key, bill=b, rungs=rungs)
-                g3['model_asked'] = model; asked += 1
+                g3['model_asked'], g3['prompt_sha'] = model, psha; asked += 1
             d['tokens']['third'] = sum(int(v or 0) for v in (g3.get('usage') or {}).values()); third_tokens += d['tokens']['third']
         d['g3'] = g3
         if g3.get('error') or g3.get('answer') != answer:
