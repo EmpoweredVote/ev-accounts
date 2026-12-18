@@ -97,7 +97,8 @@ export function datasetQuery(root: string, op: string, params: Record<string, st
     }
     case 'getBill': {
       const id = Number(params.id);
-      for (const s of all) {
+      // ourCopyQuery passes the session our database files the bill under, so only that dataset is indexed.
+      for (const s of params.session_id ? all.filter((x) => String(x.meta.session_id) === String(params.session_id)) : all) {
         const p = billIndex(s).get(id);
         if (p) return { status: 'OK', ...readJson(p) };
       }
@@ -122,3 +123,59 @@ export function datasetQuery(root: string, op: string, params: Record<string, st
       throw new Error(`LegiScan ${op}: not answered from the datasets on disk (LEGISCAN_DATASETS is set)`);
   }
 }
+
+/**
+ * "Our copy first" for every caller (Chris, 2026-12-17: "we should always check our db first"). Called by client.ts
+ * legiscanQuery before any LegiScan query, when no LEGISCAN_DATASETS is set: answers from the LegiScan datasets we
+ * already hold (the Mac cache), or returns null and the caller asks LegiScan.
+ *   - getRollCall, getSessionPeople, getMasterListRaw: from the dataset on disk, when we hold that session.
+ *   - getBill: our database says which LegiScan session holds the bill (legislative_bills.external_id
+ *     'legiscan-<bill_id>'), and that dataset is read. A bill not in our database is asked of LegiScan.
+ * A dataset is a snapshot: a change after it was pulled is not there. LEGISCAN_LIVE=1 skips our copy (client.ts).
+ * The cache: LEGISCAN_CACHE, else <workspace>/.planning/research/legiscan-cache/datasets above the working folder
+ * (the same folder scripts/legiscan/fetch.py fills). On a server there is none, and this returns null at once.
+ */
+export const OUR_COPY_OPS = new Set(['getBill', 'getRollCall', 'getSessionPeople', 'getMasterListRaw']);
+
+export function ourCopyRoot(cwd = process.cwd()): string | null {
+  const env = process.env.LEGISCAN_CACHE;
+  if (env) return existsSync(env) ? env : null;
+  for (let dir = cwd, i = 0; i < 12; i++) {
+    const c = join(dir, '.planning', 'research', 'legiscan-cache', 'datasets');
+    if (existsSync(c)) return c;
+    const up = join(dir, '..');
+    if (up === dir) break;
+    dir = up;
+  }
+  return null;
+}
+
+type LookupDb = { query: (text: string, params?: unknown[]) => Promise<{ rows: any[] }> };
+
+export async function ourCopyQuery(
+  op: string,
+  params: Record<string, string>,
+  deps: { root?: string | null; db?: LookupDb } = {},
+): Promise<Json | null> {
+  if (!OUR_COPY_OPS.has(op)) return null;
+  const root = deps.root === undefined ? ourCopyRoot() : deps.root;
+  if (!root) return null;
+  const q = { ...params };
+  if (op === 'getBill') {
+    const db = deps.db ?? ((await import('../db.js')).pool as unknown as LookupDb);
+    const { rows } = await db.query(
+      `SELECT s.external_id FROM essentials.legislative_bills b JOIN essentials.legislative_sessions s ON s.id = b.session_id
+        WHERE b.external_id = $1 AND s.source = 'legiscan' LIMIT 1`,
+      [`legiscan-${Number(params.id)}`],
+    );
+    if (!rows.length) return null;
+    q.session_id = String(rows[0].external_id);
+  }
+  try {
+    return datasetQuery(root, op, q);
+  } catch (err) {
+    if (/not in the datasets on disk|no dataset on disk/.test((err as Error).message)) return null;
+    throw err;
+  }
+}
+

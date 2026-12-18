@@ -175,6 +175,8 @@ export interface DatasetReader {
   /** Parse ONLY these bills. The caller drops the Map when the slice is written. */
   readBills(ids: number[]): Map<number, Json>;
   readRollCall(rollCallId: number): Json | undefined;
+  /** The dataset's people/*.json records (the getSessionPeople people), or [] when it has none. */
+  readPeople?(): Json[];
 }
 
 /**
@@ -199,6 +201,7 @@ export async function readDatasetZip(zipBuffer: Buffer): Promise<DatasetReader> 
   const zip = new AdmZip(zipBuffer);
   const billEntries = new Map<number, string>();
   const rollCallEntries = new Map<number, string>();
+  const peopleEntries: string[] = [];
   const indexStats = { entries: 0, bytesScanned: 0, fullParseFallbacks: 0 };
 
   // ── THE INDEX PASS ───────────────────────────────────────────────────────────────────────
@@ -261,6 +264,8 @@ export async function readDatasetZip(zipBuffer: Buffer): Promise<DatasetReader> 
     const path = entry.entryName.toLowerCase();
     const isBill = path.includes('/bill/');
     const isRollCall = path.includes('/vote/') || path.includes('/rollcall/');
+    // People files are small (a few hundred per session); their names are kept, and read only by readPeople().
+    if (path.includes('/people/')) { peopleEntries.push(entry.entryName); continue; }
     if (!isBill && !isRollCall) continue;
 
     indexStats.entries++;
@@ -331,6 +336,9 @@ export async function readDatasetZip(zipBuffer: Buffer): Promise<DatasetReader> 
     },
     readRollCall(rollCallId: number): Json | undefined {
       return readOne(rollCallEntries.get(rollCallId), (j) => j.roll_call ?? j);
+    },
+    readPeople(): Json[] {
+      return peopleEntries.map((n) => readOne(n, (j) => j.person ?? j)).filter((p) => p?.people_id);
     },
   };
 }
@@ -445,10 +453,19 @@ export async function loadSeatCandidates(stateCode: string): Promise<SeatCandida
 }
 
 export async function buildLegislatorBridge(
-  apiKey: string, legiscanSessionId: number, stateCode: string, dryRun: boolean,
+  apiKey: string, legiscanSessionId: number, stateCode: string, dryRun: boolean, reader?: DatasetReader,
 ): Promise<{ bridge: Map<number, string>; people: Json[]; unmatched: string[] }> {
-  const data = await legiscanQuery(apiKey, 'getSessionPeople', { id: String(legiscanSessionId) });
-  const people: Json[] = data?.sessionpeople?.people ?? [];
+  // Our copy first: the dataset already holds the session's people (the same records getSessionPeople returns).
+  // LegiScan is asked only when the dataset has none.
+  const fromDataset = reader?.readPeople?.() ?? [];
+  let people: Json[];
+  if (fromDataset.length) {
+    log(`session ${legiscanSessionId}: ${fromDataset.length} people read from the dataset (no LegiScan query)`);
+    people = fromDataset;
+  } else {
+    const data = await legiscanQuery(apiKey, 'getSessionPeople', { id: String(legiscanSessionId) });
+    people = data?.sessionpeople?.people ?? [];
+  }
   return bridgeFromPeople(people, legiscanSessionId, stateCode, dryRun);
 }
 
@@ -945,7 +962,7 @@ export async function importState(
     const sessionId = await getOrCreateSession(
       jurisdiction, sessionName(stateName, ds), ds.session_id, label === 'current',
     );
-    const { bridge } = await buildLegislatorBridge(apiKey, ds.session_id, stateCode, dryRun);
+    const { bridge } = await buildLegislatorBridge(apiKey, ds.session_id, stateCode, dryRun, reader);
     result.bridgeRows += bridge.size;
     if (!bridge.size) {
       log(`${stateCode} ${label}: no legislators matched, skipping bills and votes`);
