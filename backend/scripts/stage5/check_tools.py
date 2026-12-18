@@ -2023,7 +2023,10 @@ def held_audit_seals_held_answers_by_gate_in_a_folder_of_its_own(t):
     split) and every applied bill are left out. The pass folder's `seal` and `score` refuse a held folder, and
     `seal-held` refuses a pass folder, so the two measurements never mix."""
     P, S, S5, T, R, D, p = spot_applied(t, ())
-    lines = {'XX-HB-2-2025': {'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'hold', 'held_by': 'G1', 'decided_by': 'panel', 'g0': {'kind': 'abstain'}},
+    both(D, 'XX-HB-7-2025', 'rung 2', 'A study is ordered')
+    for f in ('reader-1.md', 'reader-2.md'): shutil.copy(f'{D}/XX-HB-2-2025/{f}', f'{D}/XX-HB-7-2025/{f}')   # sealable, so only the rule leaves it out
+    lines = {'XX-HB-7-2025': {'bill': 'XX-HB-7-2025', 'answer': 'rung 2', 'result': 'apply', 'held_by': None, 'g0': {'kind': 'agree'}},
+             'XX-HB-2-2025': {'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'hold', 'held_by': 'G1', 'decided_by': 'panel', 'g0': {'kind': 'abstain'}},
              'XX-HB-6-2025': {'bill': 'XX-HB-6-2025', 'answer': None, 'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'split'}}}
     open(f'{D}/decisions.jsonl', 'w').write(''.join(json.dumps(v) + '\n' for v in lines.values()))
     H = f'{t}/held'
