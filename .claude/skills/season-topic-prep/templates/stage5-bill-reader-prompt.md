@@ -63,6 +63,10 @@ bill's text: never quote it as your sentence.
 Decide what a **Yes** on this bill supports, from the text above alone: the operative text and the whole bill. Where the
 whole bill shows a change the operative text does not (a struck or added word), the whole bill decides.
 The law section shows what the bill removes; decide what a Yes on the bill supports, and copy your sentence from the bill, never from the law section.
+Read the words that say which rule wins before you decide what changes. "Notwithstanding X" means this clause applies
+even where X says otherwise: it wins over X, never the reverse. "Subject to X" and "except as provided in X" mean X
+wins. A new permission that another clause, or the law left in force, still overrides (for example an owner's power
+to forbid it) opens nothing that clause covers: ask what a person may do after the bill that they could not do before.
 Exactly one of:
 
 - `rung 1` … `rung {{RUNGS}}`: a Yes supports that rung of the ladder.

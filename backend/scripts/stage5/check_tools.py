@@ -2855,6 +2855,21 @@ def bill_readers_prompts_hold_no_people_and_no_guess(t):
 
 
 @check
+def bill_readers_prompts_say_which_clause_wins(t):
+    """Audit 2026-12-17 (AZ-SB-1012-2026, a miss): both readers read "B. Notwithstanding subsection A, ... unless the
+    licensee posts a sign" backwards, as if A's new permission beat the sign, and answered rung 4 where the bill opens
+    no new place. Each reader prompt, in both orders, now says which clause wins: "Notwithstanding X" wins over X,
+    "subject to X" yields to X, and a permission another rule still overrides opens nothing that rule covers."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    for n in (1, 2):
+        text = open(f'{D}/XX-HB-1-2025/reader-{n}.md').read()
+        rule = text[text.index('## What to answer'):text.index('## Your output')]
+        for want in ('"Notwithstanding X"', 'wins over X', '"Subject to X"', 'opens nothing'):
+            assert want in rule, (n, want)
+
+
+@check
 def bill_readers_blindness_check_reads_only_what_was_filled_in(t):
     """Replay 2026-12-16: a Mississippi roll call lists a member by surname only, "Read", and the blindness check
     refused MS-HB-786-2016 because the template's own heading says "# Read one bill". The template is ours and names
