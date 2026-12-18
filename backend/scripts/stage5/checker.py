@@ -128,7 +128,7 @@ def decide():
             # spec 2026-12-18: an abstain or split hold goes to the panel (checker.py panel); a decided panel answer then
             # faces G1 to G3 like a reader answer. Anything else, or no decided panel yet, stays held at G0.
             if kind in PANEL_KINDS:
-                pj = os.path.join(folder, 'panel.json'); pr = json.load(open(pj)) if os.path.exists(pj) else None
+                pr = panel_result(D, b, d['g0']['answers'])   # None when absent or made from another prompt or other answers
                 d['g0']['panel'] = (pr or {}).get('status') or 'due'
             if not pr or pr.get('status') != 'decided':
                 d['held_by'], d['why'] = 'G0', f'readers: {kind}' + (f' ({"; ".join(bad)})' if bad else f' ({" / ".join(d["g0"]["answers"])})') \
@@ -136,7 +136,8 @@ def decide():
             answer = d['answer'] = pr['answer']; d['decided_by'] = 'panel'
             d['panel'] = {k: pr.get(k) for k in ('answer', 'rulings', 'decisive_clause', 'explanation', 'models', 'confidence')}
             if verdict_panel is None: verdict_panel = [panel_verdict(spot_root(prof))]
-            d['sampled'] = verdict_panel[0] != 'PASSED'   # every panel bill is audited until the panel stratum passes
+            # every panel bill is audited until the panel stratum passes, then 1 in 10 like a reader bill (final review I1)
+            d['sampled'] = True if verdict_panel[0] != 'PASSED' else sampled(seed, b)
         cited = [pr.get('rulings') or [], pr.get('rulings') or []] if pr and d['decided_by'] == 'panel' else d['g0']['rulings']
         if index is None or leave:
             index = _precedent.Index(RD, S5, topic, exclude={b} if leave else frozenset())
@@ -522,6 +523,21 @@ def panel_verdict(X):
     return v[0]['verdict'] if v else None
 
 
+def reader_prompt_sha(D, b):
+    try: return hashlib.sha256(open(os.path.join(D, b, 'reader-1.md'), 'rb').read()).hexdigest()
+    except OSError: return None
+
+
+def panel_result(D, b, answers):
+    """<D>/<bill>/panel.json when it was made from today's reader-1.md and the readers' answers it records, else None:
+    a rebuilt prompt or a new reading is decided afresh (final review I4, as m7 for G3)."""
+    f = os.path.join(D, b, 'panel.json')
+    if not os.path.exists(f): return None
+    pr = json.load(open(f))
+    if pr.get('prompt_sha') != reader_prompt_sha(D, b) or pr.get('reader_answers') != list(answers or []): return None
+    return pr
+
+
 def panel_due(d):
     return (d.get('held_by') == 'G0') and (d.get('g0') or {}).get('kind') in PANEL_KINDS
 
@@ -564,7 +580,14 @@ def panel():
         models = [m for m in (opt('--decision-models') or ','.join(_panel.DECISION_MODELS)).split(',') if m]
         bad = _panel.clash(models, AUDIT_MODELS + [opt('--model', _openrouter.MODEL)])
         if bad: die(f'deciding model company {", ".join(bad)} is also G3\'s or an audit company: no company both decides a bill and checks it')
-        todo = [b for b in due if not os.path.exists(os.path.join(D, b, 'panel.json'))]
+        todo, stamp = [], re.sub(r'[^0-9]', '', __import__('datetime').datetime.now().isoformat())[:14]
+        for b in due:
+            if panel_result(D, b, dec[b]['g0']['answers']): continue
+            if os.path.exists(os.path.join(D, b, 'panel.json')):   # stale: made from another prompt or other answers; kept, moved aside
+                os.rename(os.path.join(D, b, 'panel.json'), os.path.join(D, b, f'panel.stale-{stamp}.json'))
+                if os.path.exists(os.path.join(PD, b)): os.rename(os.path.join(PD, b), os.path.join(PD, f'{b}.stale-{stamp}'))
+                print(f'{b}: the panel result was made from another reader prompt or other reader answers: asked afresh')
+            todo.append(b)
         print(f'token estimate: {len(todo)} bill(s) x {len(models)} deciding model(s) x ~{PANEL_OUTSIDE_TOKENS:,} = '
               f'{len(todo) * len(models) * PANEL_OUTSIDE_TOKENS:,} outside at most (saved answers reused); then {2 * len(todo)} Opus judge '
               f'reads x ~{PANEL_JUDGE_TOKENS:,} = {2 * len(todo) * PANEL_JUDGE_TOKENS:,} (the wave)')
@@ -583,12 +606,16 @@ def panel():
                     r = _panel.ask_all(prompt, [m], key, bill=b)[m]; json.dump(r, open(f, 'w'), indent=1)
                     spent[0] += sum(v or 0 for v in (r.get('usage') or {}).values()); spent[1] += float(r.get('cost') or 0)
                 outside[m] = r
+            failed = [f'{m} ({r.get("error")})' for m, r in outside.items() if r.get('error') or not r.get('answer')]
+            if failed:   # final review M6: the judge never decides without every deciding company's opinion
+                print(f'{b}: deciding model {", ".join(failed)} gave no answer: no judge prompt; run panel prepare again'); continue
             ops = _panel.g0_opinions(dec[b]['g0'], outside)
             for n in (1, 2):
                 md = os.path.join(PD, b, f'judge-{n}.md')
                 open(md, 'w').write(_panel.judge_prompt(prompt, ops, os.path.join(PD, b, f'judge-{n}.json'), reverse=n == 2))
                 jobs.append(f'panel{n}-{b}\t{md}\topus\tWrite')
-            json.dump({'models': models}, open(os.path.join(PD, b, 'models.json'), 'w'))
+            json.dump({'models': models, 'prompt_sha': reader_prompt_sha(D, b), 'reader_answers': list(dec[b]['g0']['answers'] or [])},
+                      open(os.path.join(PD, b, 'models.json'), 'w'))
         os.makedirs(PD, exist_ok=True); open(os.path.join(PD, 'jobs.tsv'), 'w').write('\n'.join(jobs) + '\n')
         print(f'wrote {len(jobs) - 1} judge prompt(s) and {PD}/jobs.tsv; deciding models used {spent[0]:,} tokens, ${spent[1]:.2f}. '
               f'Next: wave.py {PD}/jobs.tsv --out {PD}/wave --add-dir {D}, then checker.py panel load'); return
@@ -604,14 +631,21 @@ def panel():
                 got.append(x if isinstance(x, dict) else None)
             if None in got: print(f'{b}: a judge file is not a JSON object yet: waiting'); continue
             reads[b] = got
-        run_twins, held = audit_twins(sorted(reads), store), in_force_twins(prof['stage5'].rstrip('/'), sorted(reads), store)
+        # identical-text bills in this run: other panel bills, and bills the two readers agreed on (final review I2)
+        agreed = {o: d['answer'] for o, d in dec.items() if (d.get('g0') or {}).get('kind') == 'agree' and d.get('decided_by', 'readers') != 'panel'}
+        run_twins = audit_twins(sorted(set(reads) | set(agreed)), store)
+        # a replay or canary run (exam.json beside its run folder) never reads rows in force: they hold the known answer (I3)
+        leave = '--leave-out' in sys.argv or os.path.exists(os.path.join(os.path.dirname(D), 'exam.json'))
+        held = {} if leave else in_force_twins(prof['stage5'].rstrip('/'), sorted(reads), store)
+        if leave: print('a replay or canary run: identical-text rows in force are not read (they hold the known answer)')
         n = 0
         for b, (r1, r2) in sorted(reads.items()):
             tw = {o: (reads[o][0].get('answer') if _panel.norm(reads[o][0].get('answer')) == _panel.norm(reads[o][1].get('answer')) else 'split')
                   for o in run_twins.get(b, []) if o in reads}
+            tw.update({o: agreed[o] for o in run_twins.get(b, []) if o in agreed and o not in reads})
             tw.update(dict(held.get(b, [])))
             d = _panel.settle(r1, r2, tw)
-            mf = os.path.join(PD, b, 'models.json'); models = json.load(open(mf))['models'] if os.path.exists(mf) else []
+            mf = os.path.join(PD, b, 'models.json'); made = json.load(open(mf)) if os.path.exists(mf) else {}; models = made.get('models') or []
             outside = {m: json.load(open(f)) for m in models if os.path.exists(f := os.path.join(PD, b, 'outside', m.replace('/', '__') + '.json'))}
             g0 = dec[b]['g0']
             pos = [{'who': who, 'answer': a} for who, a, _ in _panel.g0_opinions(g0, outside)]
@@ -621,6 +655,7 @@ def panel():
                    'why_not_others': pick('why_not_others'), 'rulings': sorted(set((r1.get('rulings') or []) + (r2.get('rulings') or []))) if d['status'] == 'decided' else [],
                    'proposed_rule': pick('proposed_rule'), 'confidence': pick('confidence'), 'earlier_answer': None,
                    'positions': pos, 'models': models, 'reads': [r1, r2],
+                   'prompt_sha': made.get('prompt_sha'), 'reader_answers': made.get('reader_answers'),
                    'tokens': {'outside': sum(sum(int(v or 0) for v in (r.get('usage') or {}).values()) for r in outside.values())}}
             os.makedirs(os.path.join(D, b), exist_ok=True)
             json.dump(out, open(os.path.join(D, b, 'panel.json'), 'w'), indent=1, ensure_ascii=False); n += 1
