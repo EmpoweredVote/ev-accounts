@@ -206,10 +206,18 @@ def g2_of(rows, b, answer, sides, findings, S5, topic, uncoded):
     return {'signs': [{k: v for k, v in s.items() if k != 'who'} for s in imp['signs']], 'people': imp['people'], 'control': imp['control']}
 
 
+def cited_rulings(d):
+    """The rulings G1 reads for a decision line or a row's checks: the judge's for a panel decision (spec 2026-12-18:
+    the readers of a split or abstain cite none or the other way), else the two readers'."""
+    if d.get('decided_by') == 'panel':
+        r = list((d.get('panel') or {}).get('rulings') or []); return [r, r]
+    return (d.get('g0') or {}).get('rulings') or [[], []]
+
+
 def recheck(d, b, index, rows, sides, findings, S5, topic):
     """(gate, why) when G1 or G2, re-run now, would hold an `apply` line that decide wrote earlier, else None
     (final review I3: a precedent or a vote may have changed since)."""
-    g1 = index.g1(d['answer'], d['g0']['rulings'], b)
+    g1 = index.g1(d['answer'], cited_rulings(d), b)
     if g1['result'] == 'conflict': return 'G1', f'at apply, precedent: {d["answer"]} is not among the examples of {", ".join(g1["conflicts"])}'
     try: g2 = g2_of(rows, b, d['answer'], sides, findings, S5, topic, set())
     except ri.NoVerdict as e: return 'G2', f'at apply, impact: {e}'
@@ -412,14 +420,16 @@ def apply():
                 except ValueError as e:
                     if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); continue
                     sealed = shadow.reseal_decision(X, D, b, d)   # reopened and applied again: a new answer sealed beside the first (m8)
-            json.dump({k: d[k] for k in ('answer', 'g0', 'g1', 'g2', 'g3', 'sampled', 'tokens')} | {'run': D}, open(os.path.join(folder, 'checks.json'), 'w'), indent=1, ensure_ascii=False)
+            json.dump({k: d[k] for k in ('answer', 'g0', 'g1', 'g2', 'g3', 'sampled', 'tokens')} | {'run': D, 'decided_by': d.get('decided_by') or 'readers'}
+                      | ({'panel': d['panel']} if d.get('decided_by') == 'panel' else {}), open(os.path.join(folder, 'checks.json'), 'w'), indent=1, ensure_ascii=False)
             want, have = rung_of(d['answer']), row.get('rung')
             base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'checker: {d["answer"]} (all four gates)',
                     '--by', 'checker', '--quotes', folder, '--checks', os.path.join(folder, 'checks.json'), '--store', store, '--rungs', str(rungs)] \
                 + (['--saved-root', opt('--saved-root')] if opt('--saved-root') else [])
             if want == have: tries = [base]
             else:
-                qs = list(dict.fromkeys(q for q in (d['g0']['quotes'] + [(d.get('g3') or {}).get('quote') or '']) if q.strip()))
+                if d.get('decided_by') == 'panel': qs = [q for q in [(d.get('panel') or {}).get('decisive_clause') or ''] if q.strip()]   # the judge's clause
+                else: qs = list(dict.fromkeys(q for q in (d['g0']['quotes'] + [(d.get('g3') or {}).get('quote') or '']) if q.strip()))
                 if want is None: qs.append('')
                 tries = [base + ['--rung', 'none' if want is None else str(want), '--deciding-words', q] for q in qs]
             msgs = []
@@ -454,7 +464,7 @@ def reverse_rows(prof, RD):
         for b, r in json.load(open(f))['bills'].items():
             if r.get('settled_by') != 'checker': continue
             n += 1
-            cited = ((r.get('checks') or {}).get('g0') or {}).get('rulings') or [[], []]
+            cited = cited_rulings(r.get('checks') or {})
             g = index.g1(_precedent.label(r.get('rung')), cited, b)
             if g['result'] != 'conflict': continue
             why = f'{_precedent.label(r.get("rung"))} is no longer among the examples of {", ".join(g["conflicts"])}'

@@ -1940,6 +1940,55 @@ def decide_marks_panel_due_never_for_cannot_read(t):
                                                                 'XX-HB-6-2025': 'due', 'XX-HB-7-2025': 'due'}, dd
 
 
+def panel_applied(t, judge_rulings=(), reader_rulings=()):
+    """XX-HB-4-2025 (a split) decided by the panel at rung 2 with the bill's own words as its clause, G3 agreeing, then
+    applied (the fixture's profile is calibrated)."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-4-2025',)); D = f'{t}/run'
+    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report', rulings=reader_rulings); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report', rulings=reader_rulings)
+    st = OrStub([])
+    try: assert checker_go(t, P, T, D, S, st, apply=False).returncode == 0
+    finally: st.close()
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'}])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, {'XX-HB-4-2025': ('rung 2', 'rung 2')}, decisive_clause='A report on widgets is due', rulings=list(judge_rulings))
+    assert panel_go(P, D, S, st, 'load').returncode == 0
+    st = OrStub([{'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--spot-root', f'{t}/spot'))
+    finally: st.close()
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    return P, S, S5, T, R, RD, D
+
+
+@check
+def apply_panel_bill_settles_with_the_judge_clause(t):
+    """Spec 2026-12-18: a panel-decided bill is settled with the judge's decisive clause as its deciding words (the
+    readers' quotes may back another answer), and its row's checks say decided_by panel with the judge's rulings."""
+    P, S, S5, T, R, RD, D = panel_applied(t, judge_rulings=('tp.a',))
+    row = json.load(open(T))['bills']['XX-HB-4-2025']
+    assert row.get('settled_by') == 'checker' and row['rung'] == 2 and not row['flag'].strip(), row
+    assert row['deciding_words'] == 'A report on widgets is due', row['deciding_words']
+    assert row['checks']['decided_by'] == 'panel' and row['checks']['panel']['rulings'] == ['tp.a'], row['checks']
+
+
+WAIT_RULING = "---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 3 (XX-HB-3-2025).'\nstatus: active\n---\n"
+
+
+@check
+def reverse_reopens_a_panel_row_on_the_judge_rulings(t):
+    """`reverse` re-checks a panel-settled row against the rulings the judge cited, not the readers' (a split's readers
+    cite none or the other way): a ruling the judge cited that now names another rung reopens it; the same ruling cited
+    only by the readers of a panel row does not."""
+    P, S, S5, T, R, RD, D = panel_applied(t, judge_rulings=('tp.wait',))
+    open(f'{RD}/tp.wait.md', 'w').write(WAIT_RULING)
+    p = run('checker.py', 'reverse', '--profile', P, '--rulings', RD, ok=False); assert p.returncode == 0, (p.stdout, p.stderr)
+    row = json.load(open(T))['bills']['XX-HB-4-2025']; assert 'reopened XX-HB-4-2025' in p.stdout and row['flag'].strip(), (p.stdout, row)
+    P, S, S5, T, R, RD, D = panel_applied(f'{t}/r', reader_rulings=('tp.wait',))
+    open(f'{RD}/tp.wait.md', 'w').write(WAIT_RULING)
+    p = run('checker.py', 'reverse', '--profile', P, '--rulings', RD, ok=False); assert p.returncode == 0, (p.stdout, p.stderr)
+    assert 'reopened' not in p.stdout and json.load(open(T))['bills']['XX-HB-4-2025'].get('settled_by') == 'checker', p.stdout
+
+
 @check
 def panel_judge_prompt_lists_opinions_in_either_order_and_names_its_file(t):
     m = panel_module()
