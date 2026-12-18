@@ -26,8 +26,7 @@ stage starts, never before, and do not work a stage from this card alone.
 
 1. Read your role's sheet in [sheets/](sheets/) (`census.md`, `drafter.md`, `validator.md`, `desk.md`, `researcher.md`): it is generated from the rulings store. For any other question run `npm run rulings --prefix backend -- find "<question>"`. [RULINGS.md](RULINGS.md) stays the full reference: read the parts your stage needs, not the whole file. A blind drafter never reads it: it reads `sheets/drafter-rulebook.md` (the same page without the rulings that name an instrument). A ruling there is applied, not
    re-argued. When a step cites a ruling by name (RULINGS.md "…"), read that entry. A Stage 5 coder reads only its sheet.
-2. Read the codebook `docs/codebook/stance-and-quote-codebook.md`. It wins over this skill. Record its version in
-   the stage's output file.
+2. Read the codebook `docs/codebook/stance-and-quote-codebook.md`. It wins over this skill. Record its version in the stage's output file.
 3. The rulebook as **ruled** is the tables in `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`
    ("Rulebook rulings" for L1–L10, "Evidence rules, seatability test" for E1, E2 and T1–T6). Read those first.
    `docs/superpowers/specs/2026-10-07-season3-design.md` §2–§4 is the **proposal** they ruled on: where the two
@@ -85,6 +84,7 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 | 1 frozen test set; 2 blind drafts | [reference/stage1-2-test-set-and-drafts.md](reference/stage1-2-test-set-and-drafts.md) | an unsettled judgment call; an open question |
 | 3 seatability test and adversarial check | [reference/stage3-seatability.md](reference/stage3-seatability.md) | no draft passes every bar; an unsettled ruling or dispute |
 | Before any bill-table rung change (a ruling, a rung review, a reader or desk finding): the impact check, then its learning step after the re-code | [reference/rule-impact.md](reference/rule-impact.md) | each warning sign, before the change is applied |
+| A head session planning work in chunks for subagents (a charter from the owner) | [reference/head-session.md](reference/head-session.md) | the charter's own list only |
 | End of every stage: Monday step, then tracker step. Last: the lessons step and the scorecard row | [reference/monday-and-tracker.md](reference/monday-and-tracker.md), [reference/lessons-and-scorecard.md](reference/lessons-and-scorecard.md) | — |
 
 ## Local topics (city councils and mayors)
