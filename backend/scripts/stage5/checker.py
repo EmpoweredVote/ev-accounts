@@ -103,7 +103,7 @@ def decide():
     if opt('--bills'): only = set(open(opt('--bills')).read().split()); flagged = [b for b in flagged if b in only]
     old = read_decisions(D)
     base_rows, findings, index, key = ri.load_rows(S5), None, None, None
-    out, asked, third_tokens = {}, 0, 0
+    out, asked, third_tokens, verdict_panel = {}, 0, 0, None
     if third: print(f'token estimate: third model at most {len(flagged)} call(s) x ~{THIRD_TOKENS:,} = {len(flagged) * THIRD_TOKENS:,} '
                     f'(only bills that pass G0 to G2 are sent; earlier answers are reused)')
     for b in flagged:
@@ -114,13 +114,26 @@ def decide():
              'g0': {'kind': kind, 'answers': [x['answer'] for x in ans] if ans else [], 'rulings': [x.get('rulings') or [] for x in ans] if ans else [],
                     'reasoning': [(x.get('reasoning') or '').strip() for x in ans] if ans else [], 'quotes': [(x.get('quote') or '').strip() for x in ans] if ans else [],
                     'faults': bad},
-             'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': reader_tokens(D, b), 'third': 0}}
+             'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': reader_tokens(D, b), 'third': 0}, 'decided_by': 'readers'}
+        d['g0']['panel'], pr = None, None
         out[b] = d
         if kind != 'agree':
-            d['held_by'], d['why'] = 'G0', f'readers: {kind}' + (f' ({"; ".join(bad)})' if bad else f' ({" / ".join(d["g0"]["answers"])})'); continue
+            # spec 2026-12-18: an abstain or split hold goes to the panel (checker.py panel); a decided panel answer then
+            # faces G1 to G3 like a reader answer. Anything else, or no decided panel yet, stays held at G0.
+            if kind in PANEL_KINDS:
+                pj = os.path.join(folder, 'panel.json'); pr = json.load(open(pj)) if os.path.exists(pj) else None
+                d['g0']['panel'] = (pr or {}).get('status') or 'due'
+            if not pr or pr.get('status') != 'decided':
+                d['held_by'], d['why'] = 'G0', f'readers: {kind}' + (f' ({"; ".join(bad)})' if bad else f' ({" / ".join(d["g0"]["answers"])})') \
+                    + (f'; panel: {pr.get("why")}' if pr else ''); continue
+            answer = d['answer'] = pr['answer']; d['decided_by'] = 'panel'
+            d['panel'] = {k: pr.get(k) for k in ('answer', 'rulings', 'decisive_clause', 'explanation', 'models', 'confidence')}
+            if verdict_panel is None: verdict_panel = [panel_verdict(spot_root(prof))]
+            d['sampled'] = verdict_panel[0] != 'PASSED'   # every panel bill is audited until the panel stratum passes
+        cited = [pr.get('rulings') or [], pr.get('rulings') or []] if pr and d['decided_by'] == 'panel' else d['g0']['rulings']
         if index is None or leave:
             index = _precedent.Index(RD, S5, topic, exclude={b} if leave else frozenset())
-        d['g1'] = index.g1(answer, d['g0']['rulings'], b)
+        d['g1'] = index.g1(answer, cited, b)
         if d['g1']['result'] == 'conflict':
             d['held_by'], d['why'] = 'G1', f'precedent: {answer} is not among the examples of {", ".join(d["g1"]["conflicts"])}'; continue
         try:
@@ -136,6 +149,9 @@ def decide():
             d['held_by'], d['why'] = 'G2', 'impact: ' + (d['g2'].get('error') or ', '.join(s['text'] for s in d['g2']['signs'] if s['kind'] != 'gated')); continue
         if not third:
             d['held_by'], d['why'] = 'G3', 'third model not run (--no-third)'; continue
+        if d['decided_by'] == 'panel' and _panel_clash([model], pr.get('models') or []):
+            d['held_by'], d['why'] = 'G3', (f'third model {model}: its company also decided this bill on the panel '
+                                            f'({", ".join(pr.get("models") or [])}); no company both decides a bill and checks it'); continue
         prev = (old.get(b) or {}).get('g3') or {}
         try: prompt = _openrouter.for_third(open(os.path.join(folder, 'reader-1.md')).read())
         except (OSError, ValueError) as e: prompt, perr = None, f'no reader-1.md prompt to send ({type(e).__name__})'
@@ -457,6 +473,19 @@ def reverse():
 
 PANEL_KINDS = ('abstain', 'split')   # a both-cannot-read fault or a missing reader file is never sent: the text is the problem
 PANEL_OUTSIDE_TOKENS, PANEL_JUDGE_TOKENS = 22_000, 150_000   # per bill: one deciding model; one Opus judge read
+
+
+def _panel_clash(a, b):
+    import _panel
+    return _panel.clash(a, b)
+
+
+def panel_verdict(X):
+    """The recorded verdict of the panel stratum in spot folder X (PASSED | NOT PASSED), or None."""
+    import shadow
+    if not os.path.exists(os.path.join(X, 'ledger.jsonl')): return None
+    v = [e for e in shadow.ledger(X) if e.get('kind') == 'checker-verdict' and e.get('stratum') == 'panel']
+    return v[0]['verdict'] if v else None
 
 
 def panel_due(d):

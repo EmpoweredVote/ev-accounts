@@ -1866,6 +1866,80 @@ def panel_load_unsettled_when_a_twin_in_force_disagrees(t):
     assert json.load(open(f'{D}/XX-HB-7-2025/panel.json'))['status'] == 'decided', 'the same answer as the twin in force'
 
 
+def panel_decided(t, judges, g3, model='stub/model', **extra):
+    """panel_run, then the panel for XX-HB-4/6/7 with `judges` {bill: (read 1, read 2)}, then decide again with G3
+    answering `g3` (a list of replies, in decide's order). Returns (P, S, S5, T, R, RD, D, decide's process, stub)."""
+    P, S, S5, T, R, RD, D = panel_run(t)
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'} for _ in range(3)])
+    try: assert panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a').returncode == 0
+    finally: st.close()
+    panel_judges(D, judges, **extra); assert panel_go(P, D, S, st, 'load').returncode == 0
+    st = OrStub(list(g3))
+    try: p = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', model,
+                 ok=False, env={'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'})
+    finally: st.close()
+    return P, S, S5, T, R, RD, D, p, st
+
+
+@check
+def decide_panel_answer_faces_g1_to_g3(t):
+    """Spec 2026-12-18: a decided panel answer goes through G1 to G3 like a reader answer: applied when the third model
+    gives the same answer, held at G3 when not. The decision line says decided_by panel, keeps the readers' g0, carries
+    the panel's record, and is sampled (every panel bill is audited until the panel stratum's verdict passes)."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-4-2025': ('rung 2', 'rung 2'), 'XX-HB-7-2025': ('rung 2', 'rung 2')},
+                                                 [{'answer': 'rung 2'}, {'answer': 'rung 3'}])   # XX-HB-2 reuses its G3 answer
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    dd = decisions(D); d4, d7 = dd['XX-HB-4-2025'], dd['XX-HB-7-2025']
+    assert d4['result'] == 'apply' and d4['answer'] == 'rung 2' and d4['decided_by'] == 'panel' and d4['g0']['kind'] == 'split', d4
+    assert d4['g0']['panel'] == 'decided' and d4['panel']['decisive_clause'] == 'clause XX-HB-4-2025' and d4['panel']['models'] == ['deepseek/a'], d4
+    assert d4['sampled'] is True and d4['g3']['answer'] == 'rung 2', d4
+    assert d7['result'] == 'hold' and d7['held_by'] == 'G3' and d7['g3']['answer'] == 'rung 3' and d7['decided_by'] == 'panel', d7
+    assert dd['XX-HB-2-2025']['decided_by'] == 'readers' and dd['XX-HB-2-2025']['result'] == 'apply', dd['XX-HB-2-2025']
+
+
+@check
+def decide_panel_g1_reads_the_judge_rulings(t):
+    """G1 on a panel answer reads the rulings the judge cites (the readers of a split or abstain cite none or the other
+    way): a ruling naming XX-HB-3-2025 at rung 3, cited by the judge, holds a panel answer of rung 2 at G1."""
+    os.makedirs(t); RDx = f'{t}/rulings'; os.makedirs(RDx)
+    open(f'{RDx}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 3 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    P, S, S5, T, R, RD, D, p, st = panel_decided(f'{t}/x', {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 3'}], rulings=['tp.wait'])
+    shutil.copy(f'{RDx}/tp.wait.md', f'{RD}/tp.wait.md')
+    st = OrStub([{'answer': 'rung 3'}])
+    try: p = checker_go(f'{t}/x', P, T, D, S, st, apply=False)
+    finally: st.close()
+    d4 = decisions(D)['XX-HB-4-2025']
+    assert d4['held_by'] == 'G1' and d4['g1']['conflicts'] == ['tp.wait'] and d4['decided_by'] == 'panel', d4
+
+
+@check
+def decide_unsettled_panel_stays_g0(t):
+    """An unsettled panel (judge reads differ) never gives an answer: the bill stays held at G0 with the panel's reason,
+    and no gate after G0 runs (G3 not paid)."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-6-2025': ('rung 2', 'rung 4')}, [{'answer': 'rung 3'}])
+    d6 = decisions(D)['XX-HB-6-2025']
+    assert d6['held_by'] == 'G0' and d6['answer'] is None and d6['g0']['panel'] == 'unsettled' and 'panel' in d6['why'] and 'disagree' in d6['why'], d6
+    assert d6['g1'] is None and d6['g3'] is None and len(st.bodies) <= 1, (d6, len(st.bodies))
+
+
+@check
+def decide_panel_g3_company_clash_holds(t):
+    """A panel bill whose third model is from a deciding company is held at G3 and never asked (no company both decides
+    a bill and checks it); a reader-decided bill is asked as usual."""
+    P, S, S5, T, R, RD, D, p, st = panel_decided(t, {'XX-HB-4-2025': ('rung 2', 'rung 2')}, [{'answer': 'rung 3'}, {'answer': 'rung 2'}], model='deepseek/x')
+    d4 = decisions(D)['XX-HB-4-2025']
+    assert d4['held_by'] == 'G3' and 'company' in d4['why'] and d4['tokens']['third'] == 0, d4
+    assert [b['model'] for b in st.bodies] == ['deepseek/x'], 'only the reader-decided XX-HB-2-2025 was asked'
+
+
+@check
+def decide_marks_panel_due_never_for_cannot_read(t):
+    """g0.panel: 'due' on an abstain or split hold with no panel result yet; never on a both-cannot-read fault."""
+    P, S, S5, T, R, RD, D = panel_run(t); dd = decisions(D)
+    assert {b: dd[b]['g0'].get('panel') for b in PANEL_FL} == {'XX-HB-2-2025': None, 'XX-HB-4-2025': 'due', 'XX-HB-5-2025': None,
+                                                                'XX-HB-6-2025': 'due', 'XX-HB-7-2025': 'due'}, dd
+
+
 @check
 def panel_judge_prompt_lists_opinions_in_either_order_and_names_its_file(t):
     m = panel_module()
