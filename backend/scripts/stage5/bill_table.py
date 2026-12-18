@@ -5,7 +5,8 @@ usage: python3 -I bill_table.py check <table.json> [--store <source-store dir>] 
        python3 -I bill_table.py join <table.json> <part file>... [--force]
        python3 -I bill_table.py settle <table.json> (<bill id>... | --all) --answer "<the ruling, or the runner's words>"
                                 [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <dir>] [--rung <n|none> --deciding-words "…"]
-                                [--saved-root <dir>]
+                                [--saved-root <dir>] [--checks <json>]   (--by checker needs --quotes and --checks)
+       python3 -I bill_table.py reopen <table.json> <bill id> --why "<the conflict>" --by checker
 Deciding words must be in the operative text or, failing that, in the bill's own saved copy as it reads once passed
 (struck words dropped, added words kept; words_source). --saved-root is where saved_copy paths start (default ~/Documents/GitHub).
 
@@ -71,6 +72,12 @@ settle     closes a flag: moves `flag` to `question`, writes --answer to `answer
            `question`, `answered`, `settled_by` and `quotes` when a settled bill is settled again) are appended to the
            row's `history` list, with the date. A plain settle of a flag with no --rung adds no history.
            Without --rung the rung is not changed: when a runner's answer changes it, pass --rung.
+           --by checker (decision checker spec 2026-12-16 §4.5): the checker settles an all-pass decision; --checks is
+                      its gate record (a JSON object), written to the row's `checks`. The overturn lesson below fires
+                      for a checker-settled row as for a reader-settled one.
+reopen     (decision checker §4.6) a checker-settled bill whose decision now conflicts with a precedent goes back on the
+           flag ("checker decision reopened: <why>"), so its people are held again; rung, deciding words, why, the
+           settle fields and `checks` go to `history`. Only a row settled by `checker`, only `--by checker`; else exit 2.
 affected   after bills joined the table late (a searcher named them): `affected <table.json> <bill id>... --ids <ids
            file> [--out <ids file>]` lists who must be coded again: a person with a counted Yes act on one of
            those bills that HAS a rung, and a person whose ONLY findings on the topic are on them (their "no stance"
@@ -252,11 +259,11 @@ def join(out, parts):
     print(f'joined {len(parts)} part(s): {len(bills)} bill(s) -> {out}')
 
 
-BY = ('runner', 'readers', 'Chris Andrews', 'Chris Cantrell')
+BY = ('runner', 'readers', 'checker', 'Chris Andrews', 'Chris Cantrell')
 CHRIS = ('Chris Andrews', 'Chris Cantrell')
 
 
-def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5, saved_root=None):
+def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5, saved_root=None, checks=None):
     """Close the flags of `bills` (see the header). `rung` is the --rung text (None: not given). Exits 2, writing nothing,
     on any problem; returns the bills settled, the table changed in place."""
     import copy, datetime
@@ -271,6 +278,9 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     bad += [f'{b}: has no flag to settle' for b in bills if b in rows and not flagged(b) and by not in CHRIS]
     if by not in BY: bad.append(f'--by {by!r}: one of {", ".join(BY)}')
     if by == 'readers' and not quotes: bad.append('--by readers needs --quotes: the folder of both readers\' answer files')
+    if by == 'checker' and not (quotes and checks):
+        bad.append('--by checker needs --quotes (the run folder of the bill) and --checks (the gate record, decision checker spec 4.5)')
+    if checks is not None and not isinstance(checks, dict): bad.append('--checks: the file must hold a JSON object')
     if quotes and not os.path.exists(quotes): bad.append(f'--quotes {quotes}: no such file or folder')
     new_rung = None
     if rung is None and words is not None: bad.append('--deciding-words is given without --rung')
@@ -288,7 +298,7 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     for b in bills:
         r = new[b]; old = {}
         if flagged(b): r['question'] = r['flag'].strip(); r['flag'] = ''
-        else: old.update({k: r.get(k) for k in ('question', 'answered', 'settled_by', 'quotes')})
+        else: old.update({k: r.get(k) for k in ('question', 'answered', 'settled_by', 'quotes', 'checks') if k in r or k != 'checks'})
         if rung is not None:
             old.update({k: r.get(k) for k in ('rung', 'deciding_words', 'why', 'deciding_source')})
             r['rung'], r['deciding_words'], r['why'] = new_rung, words.strip(), (why or answer).strip()
@@ -296,6 +306,8 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
         r['answered'] = answer.strip(); r['settled_by'] = by; r['settled_at'] = now
         if quotes: r['quotes'] = os.path.abspath(quotes)
         else: r.pop('quotes', None)
+        if checks is not None: r['checks'] = checks
+        else: r.pop('checks', None)
     if rung is not None:
         b = bills[0]
         p = check({'topic_key': table['topic_key'], 'bills': {b: new[b]}}, store, [], rungs, saved_root)
@@ -310,6 +322,27 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     return bills
 
 
+def reopen(table, bill, why, by):
+    """Decision checker spec 4.6: put a checker-settled bill back on the flag (its people are held again). Only a row
+    whose settled_by is `checker`, and only by the checker; the old values go to the row's history. Exits 2, writing
+    nothing, on any problem."""
+    import datetime
+    r = table['bills'].get(bill)
+    bad = []
+    if r is None: bad.append(f'{bill}: not in the table')
+    elif r.get('settled_by') != 'checker': bad.append(f'{bill}: settled by {r.get("settled_by")!r}, not by the checker: only a checker decision is reopened')
+    if by != 'checker': bad.append(f'--by {by!r}: only the checker reopens its own decisions')
+    if not (why or '').strip(): bad.append('reopen needs --why')
+    if bad:
+        for x in bad: print(' ', x)
+        sys.exit(2)
+    keys = ('rung', 'deciding_words', 'why', 'deciding_source', 'question', 'answered', 'settled_by', 'settled_at', 'quotes', 'checks')
+    old = {k: r[k] for k in keys if k in r}
+    r.setdefault('history', []).append({**old, 'replaced': datetime.date.today().isoformat(), 'reopened': why.strip()})
+    for k in ('question', 'answered', 'settled_by', 'settled_at', 'quotes', 'checks'): r.pop(k, None)
+    r['flag'] = f'checker decision reopened: {why.strip()}'
+
+
 OVERTURN_COLS = ['date', 'bill', 'readers', 'owner', 'quotes', 'reasoning_1', 'reasoning_2', 'lesson']
 
 
@@ -322,7 +355,7 @@ def learn_from_overturns(path, topic, before, after, bills, by):
     label = lambda r: 'no-rung' if r is None else f'rung {r}'
     for b in bills:
         old, new = before.get(b) or {}, after[b]
-        if by not in CHRIS or old.get('settled_by') != 'readers' or old.get('rung') == new.get('rung'): continue
+        if by not in CHRIS or old.get('settled_by') not in ('readers', 'checker') or old.get('rung') == new.get('rung'): continue
         q = old.get('quotes') or ''
         why = []
         for n in (1, 2):
@@ -511,11 +544,17 @@ def main():
         import copy
         before = copy.deepcopy(table['bills'])
         done = settle(table, positional(2, USAGE)[2:], every, opt('--answer', ''), by=opt('--by', 'runner'), quotes=opt('--quotes'),
-                      rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs, saved_root=opt('--saved-root'))
+                      rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs, saved_root=opt('--saved-root'),
+                      checks=json.load(open(opt('--checks'))) if opt('--checks') else None)
         json.dump(table, open(path, 'w'), indent=1, ensure_ascii=False); open(path, 'a').write('\n')
         left = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
         print(f'settled {len(done)} bill(s); {left} still flagged')
         learn_from_overturns(path, table['topic_key'], before, table['bills'], done, opt('--by', 'runner'))
+        return
+    if cmd == 'reopen':
+        reopen(table, positional(3, USAGE)[2], opt('--why', ''), opt('--by', ''))
+        json.dump(table, open(path, 'w'), indent=1, ensure_ascii=False); open(path, 'a').write('\n')
+        print(f'reopened {positional(3, USAGE)[2]}: flagged again; its people are held')
         return
     raise SystemExit(USAGE)
 

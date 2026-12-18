@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { loadRoster, formatRosterTsv, parseRosterTsv, rosterCounts, type RosterGap, type RosterRow } from './stage5Roster.js';
+import { loadRoster, fillOfficeTitles, formatRosterTsv, parseRosterTsv, rosterCounts, type RosterGap, type RosterRow } from './stage5Roster.js';
 
 // One fake database. Each query in loadRoster starts with a `-- stage5:<name>` tag, so the fake answers
 // by tag rather than by matching SQL text.
@@ -146,5 +146,28 @@ describe('roster tsv', () => {
     expect(c.byState).toEqual({ IN: 1, '(none)': 1 });
     expect(c.byScope).toEqual({ sitting: 0, candidate: 1, both: 1 });
     expect(c.leaving).toEqual({ yes: 0, no: 2, unknown: 0 });
+  });
+});
+
+describe('fillOfficeTitles', () => {
+  // Lessons 2026-12-16 gun-policy 5-3 and 2026-12-17: a roster built before 2026-11-12 had the office column added later,
+  // mostly blank (7,332 of 10,671 gun-policy rows), and the record-only pass refused those people mid-round.
+  const H = 'politician_id\tfull_name\toffice_id\tlevel\tstate\tscope\tleaving\trace_ids\toffice';
+  const text = [H, 'p1\tAnn\to-1\tstate\tWA\tsitting\tyes\t\t', 'p2\tBob\to-2\tstate\tME\tboth\tno\tr-9\tSenator', 'p3\tCy\to-3\tlocal\tIN\tsitting\tunknown\t\t', 'p4\tDee\t\tstate\tIN\tcandidate\tno\tr-1\t'].join('\n') + '\n';
+  it('fills only blank titles from the office title, else the chamber name, and keeps every other byte', async () => {
+    const { q, seen } = fakeQuery({ 'office-titles': [{ office_id: 'o-1', office_labels: ['State Representative (Position 2)', 'House'] }, { office_id: 'o-3', office_labels: [null, 'City Council'] }] });
+    const r = await fillOfficeTitles(q, text);
+    expect(seen.map((s) => s.tag)).toEqual(['office-titles']);
+    expect(seen[0].params).toEqual([['o-1', 'o-3']]);
+    expect(r.filled).toBe(2);
+    expect(r.blank).toBe(1);
+    expect(r.text).toBe(text.replace('yes\t\t\n', 'yes\t\tState Representative (Position 2)\n').replace('unknown\t\t\n', 'unknown\t\tCity Council\n'));
+  });
+  it('asks nothing when no title is blank', async () => {
+    const { q, seen } = fakeQuery({});
+    const full = [H, 'p2\tBob\to-2\tstate\tME\tboth\tno\tr-9\tSenator'].join('\n') + '\n';
+    const r = await fillOfficeTitles(q, full);
+    expect(seen).toEqual([]);
+    expect(r).toEqual({ text: full, filled: 0, blank: 0 });
   });
 });

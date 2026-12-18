@@ -4,10 +4,13 @@ The two bill readers (`bill_readers.py`, spec 2026-12-12 §7) get better only wh
 and the cause is fixed where it lives. This page is that loop. Run it after every scored reader run (a calibration
 or a practice run) and, once a topic's readers are on, each time Chris overturns a reader-settled bill.
 
-Why (2026-12-12 to 2026-12-16): three calibrations and a practice run failed for different reasons each time: thin
-input, rulings that lived in one state's notes, rulings stretched past their words, answers older than the rulings
-that now decide them. Each was found only by reading every miss, and the first runs had to guess the readers'
-reasons. Lessons 2026-12-13-gun-policy-5-3, 2026-12-16-gun-policy-5-1 and 5-2.
+Why: three calibrations and a practice run (2026-12-12 to 12-16) failed for a different cause each time, found only
+by reading every miss in the readers' own reasoning.
+
+Since 2026-12-16 the readers' decisions go through the decision checker ([decision-checker.md](decision-checker.md)).
+Its misses enter this loop too: a checker-settled bill Chris overturns (logged like a reader overturn), a spot-check
+miss (`shadow/<topic>-checker/misses.tsv`: record the lesson and the fix with `checker.py spot fixed`, or the brake
+stays on), and in the replay every wrong decision and every right one held (`score.json`: which gate caught or cost it).
 
 ## 1. Class every miss by the readers' own reasoning
 
@@ -17,15 +20,24 @@ class it the same way. Put each miss in one cause:
 
 | Cause | Sign in the reasoning | Where the fix goes |
 |---|---|---|
-| The answer is older than a ruling that now decides it | cites a ruling dated after the answer | a question sheet for Chris; then the truth file and the bill table, after the impact check ([rule-impact.md](rule-impact.md)) |
-| No ruling names the act | "no ruling names …", then a guess from the ladder | a proposal (`npm run rulings -- propose`) for a topic-wide ruling |
+| The answer is older than a ruling that now decides it | cites a ruling dated after the answer | the panel (§1a); then the truth file and the bill table, after the impact check ([rule-impact.md](rule-impact.md)) |
+| No ruling names the act | "no ruling names …", then a guess from the ladder | the panel decides the bill; its proposed rule becomes a proposal (`npm run rulings -- propose`) |
 | A ruling stretched past its words | cites a ruling whose words name a different act | narrower ruling words, or a line in the reader prompt |
-| The text does not show the change | "the text does not show …", "no struck words marked" | an input fix (the saved copy, the cited law); until then `ask-chris` holds it |
-| A fact outside the bill | the reading is right on the text but the state's law at the date changes it | a ruling that names the fact, or `ask-chris` |
+| The text does not show the change | "the text does not show …", "no struck words marked" | an input fix (the saved copy, the cited law); until then the bill is held |
+| A fact outside the bill | the reading is right on the text but the state's law at the date changes it | a ruling that names the fact; until then the panel |
 | The readers split | two reasonings that weigh the same parts differently | a ruling on the weighing, if the same split recurs |
 
-A miss can also show that Chris's answer was wrong on the text. Put it on the sheet as such; never change a truth
-answer without his word.
+### 1a. The panel decides; Chris reads why
+
+Chris is not the expert on these bills (2026-12-17). A bill the readers dispute with his answer, or one no ruling
+decides, goes to the panel, not to him: three outside models read the leave-one-out prompt (state the tokens
+first), then an Opus judge reads every opinion twice, in opposite orders. A bill is decided only when both reads
+agree and bills with identical text agree (2026-12-17 the judge gave HI-SB-416 rung 4 in 2023 and no rung in
+2024 on the same words); otherwise it is unsettled and the earlier answer stands. Each decision and its plain
+explanation go to `essentials.bill_rung_decisions` (CA_0751). A change reaches the bill table only after the
+impact check and Chris's yes on its signs. A finished run is never re-scored with a changed key. Review answers
+accepted in bulk from a recommendation first: they were all 15 likely corrections among 42 disputed. Tools (not
+yet in the repo): `.planning/research/bill-reader-calibration/answer-review/` (`panel.py`, `final.py`, `load.py`).
 
 ## 2. Keep the answer key current
 
@@ -45,7 +57,7 @@ the real ones on a question sheet. The first audit, by hand: `.planning/research
 
 - Re-test a fix on bills no ruling names (`named.py` over every ruling file). A ruling that describes a bill gives a
   reader its answer, even with the bill's number blanked.
-- Estimate a run's cost from the last run's cost per reader (2026-12-16: $0.23), and name it before asking Chris.
+- Estimate a run's tokens from the last run's tokens per reader (2026-12-16 replay: ~70k Opus tokens), and state them first.
 - A practice run is not the exam. The exam draws from bills never used.
 
 ## 4. File the lesson

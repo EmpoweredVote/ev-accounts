@@ -8,7 +8,9 @@ A located record (one per citation, written by `locate` or a collector; controll
 
   prove_edition(loc, bill_date, pages, ds_root)  only for EDITION_SITES cut-offs (never the collector's); `cutoff <
                                                  bill_date < cutoff2` and N's whole wording == N+1's under norm; else the
-                                                 no-session rule: sessions_active(...) == []. On each page the anchors
+                                                 no-session rule: sessions_active(...) == []; else the no-law rule
+                                                 (no_law_proof, 2026-12-16): every law enacted in the window is on
+                                                 file and names neither the section nor its chapter. On each page the anchors
                                                  must span the whole section the site's pattern marks (whole_section)
   prove_history(loc, bill_date, pages, ds_root)  the page shows the section as of a date at or after bill_date, quote is
                                                  on it, every year in quote < the bill's year, every full date < bill_date;
@@ -521,7 +523,9 @@ def session_coverage(state, start, end, ds_root):
         if not glob.glob(os.path.join(ds_root, f'{XX}-{sid}', XX, '*', 'bill', '*.json')): problems.append(f'the dataset of {label} holds no bill files'); continue
         d = dataset_date(ds_root, XX, sid, s)
         if not d: problems.append(f'the dataset copy of {label} has no date on record (hash.md5 vs the list, .legiscan.json, _downloads.log)')
-        elif d < end: problems.append(f'the dataset copy of {label} is dated {d}, before {end}')
+        elif d < end:
+            still = masterlist_quiet(ds_root, XX, sid, d, end)
+            if still is not True: problems.append(f'the dataset copy of {label} is dated {d}, before {end}' + (f' ({still})' if still else ''))
     if problems: return None, '; '.join(problems) + ': the datasets do not cover the window'
     active = []
     for folder in sorted(glob.glob(os.path.join(ds_root, f'{XX}-*'))):
@@ -543,6 +547,82 @@ def session_coverage(state, start, end, ds_root):
                         hit = f"{sid} {names.get(sid) or sinfo.get('session_name') or os.path.basename(sess)}".strip()
         if hit: active.append(hit + (' (Open States conversion)' if OPEN_STATES.match(sid) else ''))
     return active, 'datasets cover the window'
+
+
+def masterlist_quiet(ds_root, XX, sid, copy_date, end):
+    """True when <ds_root>/_masterlists/<XX>-<sid>.json, a LegiScan getMasterListRaw taken on or after `end` (its
+    `fetched_at`), lists no bill of the session with a last action after copy_date: the copy then holds every action
+    the session has, so it covers the window (2026-12-16, Florida session 2059: the copy is dated 2024-12-22 and the
+    1,902 bills of the master list taken 2026-12-16 have no action after it). Else a reason, or None when there is no
+    master list on file."""
+    f = os.path.join(ds_root, '_masterlists', f'{XX}-{sid}.json')
+    if not os.path.exists(f): return None
+    try: m = json.load(open(f))
+    except (OSError, ValueError) as e: return f'the master list {f} is unreadable: {e}'
+    at = str(m.get('fetched_at') or '')[:10]
+    if not DAY.match(at) or at < end: return f'the master list on file was taken {at or "on no recorded date"}, before {end}'
+    ml = (m.get('data') or {}).get('masterlist') or {}
+    rows = [v for k, v in ml.items() if k != 'session' and isinstance(v, dict)]
+    if str((ml.get('session') or {}).get('session_id')) != str(sid) or not rows: return f'the master list {f} is not session {sid}\'s, or lists no bill'
+    late = sorted(r.get('number') or '?' for r in rows if str(r.get('last_action_date') or '') > copy_date)
+    if late: return f'the master list taken {at} shows {len(late)} bill(s) with an action after {copy_date}, e.g. {late[0]}'
+    return True
+
+
+# An action that makes a bill law, or records that it did (Florida's wording; the no-law rule reads the first per bill).
+ENACTED = re.compile(r'(?i)approved by (the )?governor|signed by (the )?governor|became law|chapter no\.|chaptered|veto(es)? overrid|override of veto')
+
+
+def laws_enacted(state, start, end, ds_root):
+    """(laws, why): every bill of the datasets on disk whose FIRST enacting action (ENACTED) is dated start < date <=
+    end, as [(session folder id, bill_number, date)], or (None, why) when the datasets do not cover the window
+    (session_coverage). A law whose first enacting action is on or before `start` is in edition N; its later paperwork
+    (a chapter number) does not count, and a filing, a vote or a veto makes no law."""
+    active, why = session_coverage(state, start, end, ds_root)
+    if active is None: return None, why
+    XX, laws = state.upper(), []
+    for folder in sorted(glob.glob(os.path.join(ds_root, f'{XX}-*'))):
+        sid = os.path.basename(folder)[len(XX) + 1:]
+        for f in sorted(glob.glob(os.path.join(folder, XX, '*', 'bill', '*.json'))):
+            try: b = json.load(open(f))['bill']
+            except (OSError, ValueError, KeyError, TypeError) as e: return None, f'a bill file of {XX}-{sid} does not read ({os.path.basename(f)}: {e})'
+            days = sorted(str(h.get('date') or '') for h in b.get('history') or [] if ENACTED.search(str(h.get('action') or '')) and DAY.match(str(h.get('date') or '')))
+            if days and start < days[0] <= end: laws.append((sid, str(b.get('bill_number') or ''), days[0]))
+    return laws, 'datasets cover the window'
+
+
+def cites_section(text, num):
+    """The words of a law that name section `num` or its chapter ("870.044", "s. 870.044", "chapter 870"): any is a
+    change the no-law rule cannot rule out. Empty when it names neither."""
+    t = re.sub(r'\s+', ' ', text)
+    hits = [m.group(0) for m in re.finditer(rf'(?<![\d.]){re.escape(num)}(?![\d])', t)]
+    ch = num.split('.')[0] if re.fullmatch(r'\d+\.\d+', num) else None
+    if ch: hits += [m.group(0) for m in re.finditer(rf'(?i)\bchapters? {re.escape(ch)}(?![\d.])', t)]
+    return hits
+
+
+def no_law_proof(loc, state, num, cutoff, bill_date, pages, ds_root):
+    """The no-law rule (2026-12-16, Chris's standing instruction "go with your recommendations ... test them and keep
+    them consistent"; spec 2026-12-15 "ideas not tried"): edition N alone is proof when every law enacted between its
+    cut-off and bill_date (laws_enacted) is on file and names neither the section nor its chapter. Each such law's text
+    comes from the located record's `laws` ([{"session_id", "bill_number", "url"}], an official host) and is saved
+    beside the edition pages. Returns the proof detail, or raises ProofError."""
+    laws, why = laws_enacted(state, cutoff, bill_date, ds_root)
+    if laws is None: raise ProofError(f'no-law rule: {why}')
+    given = {(str(x.get('session_id')), str(x.get('bill_number'))): x.get('url') for x in loc.get('laws') or []}
+    missing = [f'{sid} {bn} ({d})' for sid, bn, d in laws if not given.get((sid, bn))]
+    if missing: raise ProofError(f'no-law rule: laws enacted between {cutoff} and {bill_date} with no text in the located record: {", ".join(missing)}')
+    seen = []
+    for sid, bn, d in laws:
+        url = given[(sid, bn)]
+        path, sha, final = fetch(url, pages, f'law-{state}-{sid}-{bn}@{d}.{"pdf" if url.lower().rstrip("/").endswith("pdf") else "html"}', state)
+        text, _ = page_text(path)
+        if len(text) < 500: raise ProofError(f'no-law rule: the text of {sid} {bn} reads as {len(text)} characters: not a law\'s text ({final})')
+        hit = cites_section(text, num)
+        if hit: raise ProofError(f'no-law rule: {sid} {bn}, enacted {d}, names {hit[0]!r}: it may change the section')
+        seen.append(f'{sid} {bn} ({d}, {final}, sha256 {sha[:12]})')
+    return (f'no law: edition with cut-off {cutoff} alone; the laws enacted between {cutoff} and {bill_date} (LegiScan datasets on '
+            f'disk) name neither s. {num} nor its chapter: {"; ".join(seen) or "none"}')
 
 
 def sessions_active(state, start, end, ds_root):
@@ -599,8 +679,12 @@ def prove_edition(loc, bill_date, pages, ds_root):
                                     words, saved, covers_until=cutoff2)
                 why.append(f'the wording of edition N ({cutoff}) and N+1 ({cutoff2}) differ')
     active = sessions_active(state, cutoff, bill_date, ds_root)
-    if active is None: raise ProofError(f'bracket: {"; ".join(why)}; no-session rule: {session_coverage(state, cutoff, bill_date, ds_root)[1]}')
-    if active: raise ProofError(f'bracket: {"; ".join(why)}; no-session rule: sessions with a bill action between {cutoff} and {bill_date}: {", ".join(active)}')
+    if active is None or active:
+        no_session = (session_coverage(state, cutoff, bill_date, ds_root)[1] if active is None
+                      else f'sessions with a bill action between {cutoff} and {bill_date}: {", ".join(active)}')
+        try: detail = no_law_proof(loc, state, num, cutoff, bill_date, pages, ds_root)
+        except ProofError as e: raise ProofError(f'bracket: {"; ".join(why)}; no-session rule: {no_session}; {e}')
+        return _version(loc, bill_date, {**proof, 'detail': detail + f'; {"; ".join(why)}'}, words, saved, covers_until=bill_date)
     return _version(loc, bill_date, {**proof, 'detail': f'no session: edition with cut-off {cutoff} alone; no session had a bill action between '
                                                         f'{cutoff} and {bill_date} (LegiScan datasets on disk); {"; ".join(why)}'},
                     words, saved, covers_until=bill_date)

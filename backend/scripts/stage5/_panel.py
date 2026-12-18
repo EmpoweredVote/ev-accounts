@@ -1,0 +1,59 @@
+"""The panel (spec 2026-12-17, "proving the decision checker without Chris"): outside models read a bill's reader
+prompt, then an Opus judge reads every opinion twice, in opposite orders. Used by the audit of applied decisions
+(`checker.py spot audit`) and by the answer review of disputed answers. Moved here from the answer review's research
+scripts of 2026-12-17 (panel.py, final.py, load.py).
+
+A bill is decided only when both judge reads agree and every bill with identical text agrees: on 2026-12-17 the judge
+gave HI-SB-416-2023 rung 4 and HI-SB-416-2024 no rung on the same words. Anything else is unsettled, never a guess.
+The OpenRouter key is read by _openrouter.key() and never printed."""
+import re
+
+import _openrouter as orr
+
+RUNGS = 5
+
+
+def norm(answer):
+    """'3', 'rung 3', ' Rung 3 ' -> 'rung 3'; 'no rung' / 'no-rung' -> 'no-rung'; anything else -> ''."""
+    a = re.sub(r'\s+', ' ', str(answer or '')).strip().lower()
+    m = re.fullmatch(r'(?:rung )?([1-9])', a)
+    if m: return f'rung {m.group(1)}' if 1 <= int(m.group(1)) <= RUNGS else ''
+    return 'no-rung' if a in ('no rung', 'no-rung') else ''
+
+
+def settle(read1, read2, twins=None):
+    """{'answer', 'status', 'why'} from the judge's two reads and {twin bill: its decided answer}."""
+    a1, a2 = norm((read1 or {}).get('answer')), norm((read2 or {}).get('answer'))
+    if not a1 or not a2:
+        return {'answer': None, 'status': 'unsettled', 'why': f'a judge read gave no usable answer ({a1 or "none"}, {a2 or "none"})'}
+    if a1 != a2:
+        return {'answer': None, 'status': 'unsettled', 'why': f'the two judge reads disagree ({a1} and {a2})'}
+    split = sorted(b for b, a in (twins or {}).items() if norm(a) != a1)
+    if split:
+        return {'answer': None, 'status': 'unsettled', 'why': f'a bill with the same text was decided differently ({", ".join(split)})'}
+    return {'answer': a1, 'status': 'decided', 'why': 'both judge reads agree' + (' and every identical-text bill agrees' if twins else '')}
+
+
+def ask_all(prompt, models, key, seed=20261217, base=None, bill=None, wait=5):
+    """One call per model on the reader prompt (its output section replaced): {model: _openrouter.ask's reply}."""
+    p = orr.for_third(prompt)
+    return {m: orr.ask(p, m, seed, key, base=base, bill=bill, rungs=RUNGS, wait=wait) for m in models}
+
+
+OUTPUT = ('## Your task: the final decision\n\nYou are the final judge. Decide which rung (or no rung) a Yes on this bill '
+          'supports, on the bill text and the rulings. Weigh the opinions by their arguments, not their number: models that '
+          'read the same way can share one mistake. Quote the exact words the decision rests on. If the decision needs a rule '
+          'no ruling states, write it as one sentence a coder could follow.\n\n## Your output\n\nWrite one file, `{out}`, and '
+          'nothing else:\n\n```json\n{{"answer": "<rung 1-5 or no-rung>", "direction": "<restricting | loosening | null>", '
+          '"decisive_clause": "<the exact words from the bill>", "explanation": "<3-5 plain-English sentences for a reader with '
+          'no legal training>", "why_not_others": "<1-3 sentences on each answer you did not choose>", "rulings": ["<ruling id>"], '
+          '"proposed_rule": "<one sentence, or empty>", "confidence": "<high | medium | low>"}}\n```\n\nThen reply with one line: the answer.\n')
+
+
+def judge_prompt(reader_prompt, opinions, out, reverse=False):
+    """The judge's prompt: the reader prompt up to its answer section, then [(who, answer, argument)] in order (or
+    reversed, for the second read), then the task and the file to write."""
+    cut = min([i for i in (reader_prompt.find('## What to answer'), reader_prompt.find('## Your output')) if i >= 0] or [len(reader_prompt)])
+    ops = list(reversed(opinions)) if reverse else list(opinions)
+    lines = [f'- {who}: `{ans or "no answer"}`. {arg or ""}'.rstrip() for who, ans, arg in ops]
+    return reader_prompt[:cut].rstrip() + '\n\n## Opinions given\n\n' + ('\n'.join(lines) or '(none)') + '\n\n' + OUTPUT.format(out=out)

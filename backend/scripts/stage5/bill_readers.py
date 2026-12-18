@@ -5,8 +5,6 @@ by two separate Opus agents instead of stopping the run for Chris (stop 1). They
 usage: python3 -I scripts/stage5/bill_readers.py prompts   --profile <json> --table <bill-table-xx.json> --out <dir>
                                                            [--store <dir>] [--state xx] [--worktree <dir>]
                                                            [--ds <dir>] [--dates <tsv>]
-       python3 -I scripts/stage5/bill_readers.py settle    --profile <json> --table <bill-table-xx.json> --dir <dir>
-                                                           --research <dir> [--store <dir>] [--state xx]
        python3 -I scripts/stage5/bill_readers.py calibrate --truth <tsv> --dir <dir> (--profile <json> | --rungs <n>)
 
 prompts    for every bill still flagged in the table, writes <out>/<bill>/reader-1.md and reader-2.md from
@@ -17,8 +15,10 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            Each prompt holds the ladder (<stage5>/coder-config.json), the coder sheet's {all} sections and the unit's
            own ({state:xx}, or {federal} for us), the bill's id and title, its operative text (or the saved summary,
            said as such), the saved copy of the whole bill (provenance.saved_copy, relative to --saved-root, default
-           ~/Documents/GitHub; HTML keeps struck words as [-...-] and added words as {+...+}; a PDF or .txt copy is said
-           to carry no marks; cut at FULL_MAX characters; a file named for another state's bill is refused with a STORE
+           ~/Documents/GitHub; HTML keeps struck words as [-...-] and added words as {+...+}; a PDF shows its drawn
+           marks the same way from <pdf>.marks.json (pdf_marks, pdf-change-marks.ts, 2026-12-16), else it and a .txt
+           copy are said to carry no marks; a copy over FULL_MAX shows each section that repeats an earlier one as its
+           differences (collapse_repeats, 2026-12-16), then is cut at FULL_MAX characters; a file named for another state's bill is refused with a STORE
            FAULT, one named for another bill of the same state is shown with a label and a STORE NOTE), and one fixed
            line for why it was sent: "The bill table found no readable operative text."
            (a summary-only or empty text) or "The bill table could not place this bill on the ladder." Never the flag's
@@ -46,26 +46,15 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            note names each item cut short or left out), goes through the person scrub, and counts as the bill's own section for the bill-naming check. A need with
            neither a covering version nor a dead end means the lookup was skipped: exit 2, nothing written,
            "cited law not looked up for <bill>: <keys>. Run cited_law.py needs / locate / prove first."
-settle     reads <dir>/<bill>/reader-1.json and reader-2.json for every bill still flagged:
+settle     RETIRED (decision checker spec 2026-12-16 §4.5): exit 2, nothing written. Two readers agreeing is gate G0 of
+           `checker.py decide`; `checker.py apply` settles (when "bill_readers_calibrated" is true, Chris's switch) and
+           files the hold items this command used to: a split is a bill-split item, both cannot-read a fault, an
+           abstain (ask-chris, or one cannot-read) a question with both readers' reasoning. Reader files:
              {"bill": str, "answer": "rung 1".."rung <rungs>"|"no-rung"|"cannot-read"|"ask-chris", "quote": str, "rulings": [id],
-              "reasoning": str}   (reasoning optional: files before 2026-12-15 have none; `calibrate` prints it on a miss)
-           agree       `bill_table.py settle <bill> --answer "readers agree: <answer>" --by readers --quotes <dir>/<bill>`,
-                       with `--rung <n|none> --deciding-words "<a reader's quote>"` when the agreed rung differs from
-                       the row's (reader 1's quote, then reader 2's, when check refuses the first).
-           both cannot-read  NOT settled: the bill's people are held as today. The flag stays (so they stay out of the
-                       record script and the write), the row gets `readers: {"answer": "cannot-read", "quotes": <dir>}`,
-                       and a `fault` item (blocks none) names the `bill_table.py settle … --by "<Chris …>"` command:
-                       hold, drop the rung or build a path is Chris's call (card A5).
-           both abstain (ask-chris, or ask-chris and cannot-read; practice run 1, 2026-12-16)  NOT settled, held as
-                       for cannot-read: the flag stays, the row gets `readers: {"answer": "ask-chris", ...}`, and a
-                       `question` item (blocks none) carries both readers' reasoning and the settle command.
-           disagree    `waiting.py add --kind bill-split --blocks none --bills <bill>`; the flag stays.
-           no verdict  a reader file missing or malformed (not JSON, another bill, an answer not in the list), or the
-                       agreed words not in the operative text: nothing settled, no list item; reported. One reader is
-                       never enough.
-           Refused (exit 2) unless the profile says "bill_readers_calibrated": true (set by the calibration run,
-           plan Task 12). A bill left for the runner (as in prompts) is listed, not read. Exit 0 when every flagged
-           bill was settled, split, held or left for the runner; 1 when any had no verdict.
+              "reasoning": str}
+           Reader 2's prompt is reader 1's re-ordered: the bill before the rulings, the rulings reversed (stability).
+           `prompts --leave-out <bill>` (the replay): only that bill, its own state section left out, a rulings line
+           naming only it dropped, one naming it among others blanked; <out>/<bill>/leave-out.json says which.
 calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --profile (coder-config.json) or
            --rungs; neither given is exit 2. --truth is a TSV with the header `bill  chris_answer_value  chris_words`: Chris's past stop-1 answer on
            each bill, as one of the reader values, with his words beside it. For each truth bill it reads both reader
@@ -140,6 +129,105 @@ def pair(folder, bill, rungs):
     got = [read_answer(os.path.join(folder, f'reader-{n}.json'), bill, rungs) for n in (1, 2)]
     bad = [why for _, why in got if why]
     return (None if bad else [d for d, _ in got]), bad
+
+
+def sort_pair(ans, bad):
+    """G0 of the decision checker (spec 2026-12-16 §4.1), shared with calibrate: (kind, answer) for two reader answers
+    as `pair` returns them. kind: agree (both the same valid answer, neither abstains), split, abstain (either says
+    ask-chris, or one cannot-read), cannot-read (both), no-verdict (a file missing or malformed)."""
+    if ans is None: return 'no-verdict', None
+    a1, a2 = ans[0]['answer'], ans[1]['answer']
+    if a1 == a2 == 'cannot-read': return 'cannot-read', 'cannot-read'
+    if a1 in ABSTAIN or a2 in ABSTAIN: return 'abstain', None
+    if a1 != a2: return 'split', None
+    return 'agree', a1
+
+
+# ---- the re-ordered prompt for reader 2 (decision checker spec §4.1: stability under a re-read) ----
+
+def reorder_template(T):
+    """The reader template with "## The bill" (through the cited-law block) moved before "## The rulings that apply"."""
+    a, b, c = T.index('## The rulings that apply'), T.index('## The bill'), T.index('## What to answer')
+    if not a < b < c: die(f'{TEMPLATE}: the rulings, the bill and what to answer are not in that order')
+    return T[:a] + T[b:c] + T[a:b] + T[c:]
+
+
+def _groups(section):
+    """(heading, groups) of one rulings section. heading: the "## " line. A group is a lead-in (column-0 lines that are
+    not bullets, such as "Indiana rulings (runner, 2026-10-31), applied:", with any column-0 line that continues it)
+    and the bullets after it; a bullet is a "- " line with its indented continuation lines. A section that starts with
+    bullets has a group with an empty lead-in."""
+    heading, groups, blank = '', [], False
+    for l in section.split('\n'):
+        if l.startswith('## ') and not heading and not groups: heading = l; continue
+        if not l.strip(): blank = True; continue
+        if l.startswith('- '):
+            if not groups: groups.append([[], []])
+            groups[-1][1].append([l])
+        elif l[:1] in (' ', '\t') and groups and groups[-1][1]: groups[-1][1][-1].append(l)
+        elif groups and not groups[-1][1] and not blank: groups[-1][0].append(l)
+        else: groups.append([[l], []])   # a blank line ends a lead-in paragraph (m9, fixed 2026-12-18)
+        blank = False
+    return heading, groups
+
+
+def _render(heading, groups):
+    out = [heading, ''] if heading else []
+    for lead, bullets in groups:
+        out += lead + ['\n'.join(b) for b in bullets] + ['']
+    return '\n'.join(out)
+
+
+def reverse_rulings(text):
+    """The rulings text with its sections in reverse order, the groups of each section reversed, and the bullets of
+    each group reversed (a lead-in stays first in its group)."""
+    secs = [x for x in re.split(r'(?m)^(?=## )', text) if x.strip()]
+    out = []
+    for sec in reversed(secs):
+        heading, groups = _groups(sec)
+        out.append(_render(heading, [[lead, list(reversed(bullets))] for lead, bullets in reversed(groups)]))
+    return '\n'.join(out).strip()
+
+
+# ---- leave one out (decision checker spec §5.1: the replay on Chris's past answers) ----
+
+OTHER_BILL = re.compile(r'\b[A-Z]{2}-[A-Z]+-\d+-\d{4}\b|(?<![A-Za-z0-9])(?:H\.?\s?[BFJRC]?\.?|S\.?\s?[BFJRC]?\.?|AB|LD|SJR|HJR|SCR|HCR)\s?-?\d{1,5}(?!\d)')
+
+
+def twin_pattern(bill):
+    """bill_pattern plus the bill's twins: the same state, type and number in another year (a bill carried over
+    between the years of one session has two keys, as HI-SB-122-2023/2024). A twin's answer is Chris's answer on the
+    same bill, so the replay hides it as the bill itself (final review 2026-12-16, C1)."""
+    m = re.match(r'([A-Za-z]{2})-([A-Za-z]+)-(\d+)-\d{4}$', bill)
+    if not m: return bill_pattern(bill)
+    twin = r'(?i:\b' + re.escape(f'{m[1]}-{m[2]}-{m[3]}-') + r'\d{4}\b)'
+    return re.compile(twin + '|' + bill_pattern(bill).pattern)
+
+
+def twin_key(bill):
+    return re.sub(r'-\d{4}$', '', bill.upper())
+
+
+def leave_out(secs, bill, state_tag):
+    """(sections, record) with what holds Chris's answer on `bill` left out: the bill's own state section (its stop-1
+    notes) entirely; in the rest, a bullet or lead-in that names the bill and no other bill is dropped (the rule exists
+    only because of the bill); one that names it among others keeps its wording with the bill blanked (fix round 3)."""
+    pat = twin_pattern(bill); kept, dropped, redacted, gone_state = [], [], [], False
+    def one(txt):
+        if not pat.search(txt): return txt
+        if OTHER_BILL.search(pat.sub(' ', txt)): redacted.append(txt); return redact_bill(txt, pat)
+        dropped.append(txt); return None
+    for sec in secs:
+        first = sec.splitlines()[0] if sec else ''
+        if state_tag in first: gone_state = True; continue
+        heading, groups = _groups(sec); new = []
+        for lead, bullets in groups:
+            l = one('\n'.join(lead)) if lead else ''
+            bs = [x for x in (one('\n'.join(b)) for b in bullets) if x is not None]
+            new.append([[l] if l else [], [[x] for x in bs]])
+        kept.append(_render(heading, new))
+    stratum = 'shared' if redacted else 'sole' if dropped else 'clean'
+    return kept, {'bill': bill, 'state_section_dropped': gone_state, 'dropped_lines': dropped, 'redacted_lines': redacted, 'stratum': stratum}
 
 
 def unit_of(table_path):
@@ -316,15 +404,99 @@ def full_copy(inst, bill, root=None):
         note = ('Struck words show as [-like this-] and added words as {+like this+}.' if ('[-' in text or '{+' in text)
                 else 'This copy shows no change marks, so a change may not show.')
     elif ext == 'pdf':
-        r = subprocess.run(['pdftotext', '-enc', 'UTF-8', path, '-'], capture_output=True, text=True)
-        if r.returncode: return None, f'the saved PDF could not be read ({name})', ''
-        text, note = r.stdout.strip(), 'It comes from a PDF: struck and added words are NOT marked, so a change may not show.'
+        marked = pdf_marks(path)
+        if marked:
+            text, unsure = marked
+            note = ('It comes from a PDF. The lines drawn through deleted words and under added words were read from its '
+                    'pages: struck words show as [-like this-] and added words as {+like this+}.')
+            if unsure: note += f' {unsure} character(s) were only partly covered by a line and are shown unmarked.'
+        else:
+            r = subprocess.run(['pdftotext', '-enc', 'UTF-8', path, '-'], capture_output=True, text=True)
+            if r.returncode: return None, f'the saved PDF could not be read ({name})', ''
+            text, note = r.stdout.strip(), 'It comes from a PDF: struck and added words are NOT marked, so a change may not show.'
     elif ext == 'txt':
         text, note = open(path, errors='replace').read().strip(), 'It is plain text: struck and added words are NOT marked, so a change may not show.'
     else: return None, f'the saved copy is a .{ext} file, which is not read', ''
     if not text: return None, f'the saved copy is empty ({name})', ''
+    if len(text) > FULL_MAX:
+        short, n = collapse_repeats(text)
+        if n: text, note = short, note + f' {n} section(s) that repeat an earlier one are shown only as their differences from it.'
     if len(text) > FULL_MAX: text, note = text[:FULL_MAX], note + f' It is cut at {FULL_MAX:,} characters.'
     return text, label + note, label
+
+
+SECTION_HEAD = re.compile(r'(?m)^(?:SECTION|SEC\.|Section|Sec\.)\s+\d+(?:\.\d+)*\.')
+REPEAT_MIN = 0.8      # a section this alike (difflib ratio, words as passed) to an earlier one is shown as its differences
+REPEAT_CONTEXT = 8    # words of unchanged text shown either side of each difference
+
+
+def _as_passed(s):
+    """The words of a marked text as it reads once passed: struck runs dropped, added marks taken off."""
+    return re.sub(r'\[-.*?-\]', ' ', s, flags=re.S).replace('{+', '').replace('+}', '').split()
+
+
+def collapse_repeats(text):
+    """(text, n): a whole-bill copy with each section that repeats an earlier section (ratio >= REPEAT_MIN on the words
+    as passed) replaced by its head line and its differences from that section; n is how many were replaced. California
+    prints one code section up to eight times (SECTION 1, SEC. 1.1, 1.3, 1.5 for the bills it may be chaptered with,
+    then SEC. 2 ... 2.5 for the version operative later): CA-AB-2629-2024's copy is 210,000 characters, and the 60,000
+    cut dropped SEC. 2, whose one change (adding s. 1370.02, the new group) the readers then saw only in the digest
+    (exam of 53, 2026-12-16). Used only when the copy is over FULL_MAX; an unchanged copy is returned with n = 0."""
+    import difflib
+    starts = [m.start() for m in SECTION_HEAD.finditer(text)]
+    if len(starts) < 2: return text, 0
+    parts = [text[:starts[0]]] + [text[a:b] for a, b in zip(starts, starts[1:] + [len(text)])]
+    heads = [None] + [SECTION_HEAD.match(p).group(0) for p in parts[1:]]
+    words = [None] + [_as_passed(p[len(h):]) for p, h in zip(parts[1:], heads[1:])]   # the head line is shown, not compared
+    out, n = [parts[0]], 0
+    for i in range(1, len(parts)):
+        best, ratio = None, 0.0
+        for j in range(1, i):
+            if heads[j] is None or len(words[j]) == 0: continue
+            if min(len(words[i]), len(words[j])) / max(len(words[i]), len(words[j])) < REPEAT_MIN: continue
+            sm = difflib.SequenceMatcher(None, words[j], words[i], autojunk=False)
+            if sm.quick_ratio() < REPEAT_MIN: continue
+            r = sm.ratio()
+            if r > ratio: best, ratio = j, r
+        if best is None or ratio < REPEAT_MIN:
+            out.append(parts[i]); continue
+        a, b = words[best], words[i]
+        lines = [f'{heads[i]} [This section repeats {heads[best]} above word for word (as passed), except:]']
+        for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+            if op == 'equal': continue
+            before = ' '.join(a[max(0, i1 - REPEAT_CONTEXT):i1]); after = ' '.join(a[i2:i2 + REPEAT_CONTEXT])
+            lines.append(f'- where {heads[best]} reads "...{before} >>{" ".join(a[i1:i2])}<< {after}...", '
+                         f'{heads[i]} reads ">>{" ".join(b[j1:j2])}<<".')
+        out.append('\n'.join(lines) + '\n\n'); n += 1
+    return ''.join(out), n
+
+
+BACKEND = os.path.normpath(os.path.join(HERE, '..', '..'))
+PDF_MARKS_TOOL = 'pdf-change-marks/1'
+
+
+def pdf_marks(path):
+    """(text, uncertain) from the PDF's `<pdf>.marks.json` (scripts/stage5/pdf-change-marks.ts), or None: no sidecar, one
+    for other bytes (its pdf_sha256 is not the PDF's), another tool version, or no mark found (a PDF that draws no lines
+    is read with pdftotext and said to carry no marks, as before). A missing or stale sidecar is made first with npx tsx
+    from the backend folder, unless STAGE5_NO_NODE is set (the checks run without node_modules); a failure there is
+    printed and the PDF is read as before. Exam of 53, 2026-12-16: ND-SB-2034-2019's added words were invisible."""
+    import hashlib
+    side = path + '.marks.json'
+    sha = hashlib.sha256(open(path, 'rb').read()).hexdigest()
+
+    def read():
+        try: d = json.load(open(side))
+        except (OSError, ValueError): return None
+        return d if d.get('tool') == PDF_MARKS_TOOL and d.get('pdf_sha256') == sha else None
+    d = read()
+    if d is None and not os.environ.get('STAGE5_NO_NODE'):
+        r = subprocess.run(['npx', 'tsx', 'scripts/stage5/pdf-change-marks.ts', os.path.abspath(path)], cwd=BACKEND,
+                           capture_output=True, text=True)
+        if r.returncode: print(f'PDF MARKS not read for {os.path.basename(path)}: {(r.stdout + r.stderr).strip()[-300:]}', file=sys.stderr)
+        d = read()
+    if not d or not (int(d.get('struck') or 0) + int(d.get('added') or 0)) or not (d.get('text') or '').strip(): return None
+    return d['text'].strip(), int(d.get('uncertain') or 0)
 
 
 def neutral_line(inst):
@@ -432,6 +604,10 @@ def prompts():
     mine = '{federal}' if xx == 'us' else f'state:{xx}'
     secs = [s for s in re.split(r'(?m)^(?=## )', open(sheet).read()) if s.startswith('## ') and ('{all}' in s.splitlines()[0] or mine in s.splitlines()[0])]
     flagged = sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip())
+    lo = opt('--leave-out')   # decision checker spec §5.1: one bill, its own state section and sole lines left out
+    if lo:
+        if lo not in flagged: die(f'--leave-out {lo}: not a flagged bill of {opt("--table")}. Nothing written.')
+        flagged = [lo]; secs, lo_rec = leave_out(secs, lo, mine)
     runner = [b for b in flagged if for_the_runner(table['bills'][b])]
     flagged = [b for b in flagged if b not in runner]
     gone = [b for b in flagged if b not in paths]
@@ -461,15 +637,19 @@ def prompts():
         if open_keys: unlooked.append(f'cited law not looked up for {b}: {", ".join(open_keys)}. Run cited_law.py needs / locate / prove first.')
         vals['CITED'] = scrub(cited)
         texts = {}
-        for n in (1, 2):
-            vals['OUT'] = os.path.join(out, b, f'reader-{n}.json')
-            texts[n] = fill(T, vals)
+        vals['OUT'] = os.path.join(out, b, 'reader-1.json'); texts[1] = fill(T, vals)
+        # reader 2 reads the same prompt re-ordered: the bill first, the rulings reversed (decision checker spec §4.1)
+        r2 = scrub(redact_bill(reverse_rulings('\n'.join(secs)), pat).strip(), True) or '(none)'
+        texts[2] = fill(reorder_template(T), {**vals, 'RULINGS': r2, 'OUT': os.path.join(out, b, 'reader-2.json')})
         why = (row.get('why') or '').strip()
         # the bill may be named only in its own section (id, title, text, the file to write): render without those
         rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
         if pat.search(rest): faults.append(f'{b}: the bill is still named outside its own section ("{pat.search(rest).group(0)}")')
+        # the template is ours and names no one: only what was filled in can hold a person (replay 2026-12-16: a
+        # surname-only member "Read" matched the heading "# Read one bill" and refused MS-HB-786-2016)
+        filled = {1: list(vals.values()), 2: [*vals.values(), r2]}
         for n, text in texts.items():
-            left = [p.pattern for p in full if p.search(text)]
+            left = [p.pattern for p in full if any(p.search(v) for v in filled[n])]
             if left: faults.append(f'{b} reader-{n}: a person is still in the prompt ({len(left)} pattern(s))')
             if len(why) >= 8 and why.lower() in text.lower(): faults.append(f'{b} reader-{n}: the table author\'s why is in the prompt')
         if len(texts[1].encode()) > MAX_PROMPT: skipped.append(b); continue
@@ -482,6 +662,7 @@ def prompts():
         for n, text in texts.items():
             f = os.path.join(out, b, f'reader-{n}.md'); open(f, 'w').write(text)
             jobs.append(f'read-{b}-{n}\t{f}\topus\tWrite')
+        if lo: json.dump(lo_rec, open(os.path.join(out, b, 'leave-out.json'), 'w'), indent=1, ensure_ascii=False)
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, 'jobs.tsv'), 'w').write('\n'.join(jobs) + '\n')
     print('\n'.join(jobs))
@@ -495,84 +676,9 @@ def prompts():
 # ---- settle ----
 
 def settle():
-    prof, table = load(opt('--profile', required=True, usage=USAGE), opt('--table', required=True, usage=USAGE))
-    if prof.get('bill_readers_calibrated') is not True:
-        die(f'{opt("--profile")}: "bill_readers_calibrated" is not true. The readers settle nothing until the calibration '
-            '(bill_readers.py calibrate on Chris\'s past answers) passes for this topic. Nothing written.')
-    tpath = os.path.abspath(opt('--table')); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
-    R = opt('--research', required=True, usage=USAGE); xx = unit_of(tpath)
-    store = opt('--store', bill_table.STORE)
-    import stage5_prompts as sp, waiting
-    rungs = sp.config(prof)['rungs']
-    rung_of = lambda a: None if a == 'no-rung' or a in ABSTAIN else int(a.split()[1])
-    settled, splits, none, held, runner = [], [], [], [], []
-    for b in sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip()):
-        folder = os.path.join(D, b)
-        if for_the_runner(table['bills'][b]): runner.append(b); continue
-        if not os.path.isdir(folder): none.append((b, 'no readers ran (no folder)')); continue
-        ans, bad = pair(folder, b, rungs)
-        if ans is None: none.append((b, '; '.join(bad))); continue
-        a1, a2 = ans[0]['answer'], ans[1]['answer']
-        if (a1 in ABSTAIN or a2 in ABSTAIN) and not a1 == a2 == 'cannot-read':
-            # practice run 1 and sheet Q7 A (2026-12-16): either reader abstains (and not both cannot-read, a fault
-            # below): held as for cannot-read (the flag stays; nothing nulled); a question for Chris, with reasons.
-            why = ' '.join(f'Reader {k + 1}: {x["reasoning"].strip()}' for k, x in enumerate(ans) if (x.get('reasoning') or '').strip())
-            what = (f'the readers ask you: {b}: reader 1 {a1}, reader 2 {a2}. {why} The bill\'s people held; the flag stays. '
-                    f'Readers\' files: {folder}.').replace('  ', ' ')
-            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your reading>" '
-                   '--by "<Chris Andrews|Chris Cantrell>" [--rung <n|none> --deciding-words "<words of the bill>"]')
-            short = 'ask-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
-            try: iid, _ = waiting.add(R, 'question', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
-            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
-            table['bills'][b]['readers'] = {'answer': 'ask-chris', 'quotes': folder}
-            held.append((b, iid, f'reader 1 {a1}, reader 2 {a2} (ask-chris)')); continue
-        if a1 != a2:
-            what = (f'The two bill readers disagree on {b}: reader 1 says {a1}, reader 2 says {a2}. Their quotes: {folder}. '
-                    'The bill stays flagged, so its people stay out of the record script and the write.')
-            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your reading>" --by "<Chris Andrews|Chris Cantrell>" '
-                   '[--rung <n|none> --deciding-words "<words of the bill>"]')
-            short = 'bill-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
-            try: iid, _ = waiting.add(R, 'bill-split', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
-            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
-            splits.append((b, a1, a2, iid)); continue
-        if a1 == 'cannot-read':
-            # spec §7: both cannot-read is agreement, and the bill's people are held as today: the flag stays (a flag
-            # keeps them out of the record script and the write), nothing is nulled, and Chris decides (card A5: hold
-            # them, drop the rung, or build a path)
-            what = (f'no readable text (both readers): {b}: the bill\'s people held; the flag stays. Readers\' files: {folder}.')
-            how = (f'python3 -I scripts/stage5/bill_table.py settle {tpath} {b} --answer "<your words: hold, drop the rung, or build a path>" '
-                   '--by "<Chris Andrews|Chris Cantrell>" [--rung <n|none> --deciding-words "<words of the bill>"]')
-            short = 'no-text-' + re.sub(r'[^a-z0-9-]+', '-', b.lower()).strip('-')
-            try: iid, _ = waiting.add(R, 'fault', table['topic_key'], 'none', what, how, unit=xx, short=short, bills=[b])
-            except (ValueError, waiting.BadList) as e: die(f'{b}: waiting.py add refused: {e}')
-            table['bills'][b]['readers'] = {'answer': 'cannot-read', 'quotes': folder}
-            held.append((b, iid, 'both readers cannot-read')); continue
-        want, have = rung_of(a1), table['bills'][b].get('rung')
-        base = [sys.executable, '-I', os.path.join(HERE, 'bill_table.py'), 'settle', tpath, b, '--answer', f'readers agree: {a1}',
-                '--by', 'readers', '--quotes', folder, '--store', store, '--rungs', str(rungs)] + (['--saved-root', opt('--saved-root')] if opt('--saved-root') else [])
-        if want == have: tries = [base]
-        else:
-            qs = [q.strip() for q in (ans[0].get('quote'), ans[1].get('quote')) if (q or '').strip()]
-            qs = list(dict.fromkeys(qs)) + ([''] if want is None else [])
-            tries = [base + ['--rung', 'none' if want is None else str(want), '--deciding-words', q] for q in qs]
-        msgs = []
-        for cmd in tries:
-            p = subprocess.run(cmd, capture_output=True, text=True)
-            if p.returncode == 0: settled.append((b, a1, have, want)); break
-            msgs.append((p.stdout + p.stderr).strip().replace('\n', ' | '))
-        else: none.append((b, f'both say {a1}, but bill_table.py settle refused: ' + (' || '.join(msgs) or 'no quote to use')))
-    if held:   # the readers' answer on the held rows; re-read the table, since bill_table.py settle wrote it meanwhile
-        fresh = json.load(open(tpath))
-        for b, _, _ in held: fresh['bills'][b]['readers'] = table['bills'][b]['readers']
-        json.dump(fresh, open(tpath, 'w'), indent=1, ensure_ascii=False); open(tpath, 'a').write('\n')
-    for b, a, have, want in settled:
-        print(f'settled {b} by readers: {a}' + ('' if have == want else f' (rung {have} -> {"none" if want is None else want})'))
-    for b, a1, a2, iid in splits: print(f'split {b}: reader 1 {a1}, reader 2 {a2} -> list item {iid} (still flagged)')
-    for b, iid, how in held: print(f'held {b}: {how}; the flag stays (its people held) -> list item {iid}')
-    for b in runner: print(f'left for the runner: {b} (a reading of a vote on an earlier version)')
-    for b, why in none: print(f'NO VERDICT {b}: {why} (still flagged; nothing settled)')
-    print(f'{len(settled)} settled by readers, {len(splits)} split, {len(held)} held (no readable text, or asked), {len(runner)} left for the runner, {len(none)} no verdict')
-    sys.exit(1 if none else 0)
+    die('bill_readers.py settle is retired (decision checker spec 2026-12-16 §4.5): two readers agreeing is gate G0 of '
+        'the checker, which also checks precedent, impact and a third model before it settles anything. Run '
+        '`checker.py decide`, then `checker.py apply` (which needs "bill_readers_calibrated": true, Chris\'s switch). Nothing written.')
 
 
 # ---- calibrate ----

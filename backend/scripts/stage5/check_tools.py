@@ -10,6 +10,7 @@ TOOLS = sys.argv[sys.argv.index('--tools') + 1] if '--tools' in sys.argv else HE
 # Every tool run by a check inherits this: close_state.py and scorecard.py refuse their default scorecard path under it,
 # so a check can never add a row to the real ~/Documents/GitHub/.planning/research/scorecard.tsv (final review I6).
 os.environ['STAGE5_TEST'] = '1'
+os.environ['STAGE5_NO_NODE'] = '1'   # bill_readers.pdf_marks never runs node here: a check writes its own sidecar
 # CHECK_TOOLS_ONLY=<substring>: run only the checks whose name holds it (the scorecard guard always runs).
 ONLY = os.environ.get('CHECK_TOOLS_ONLY', '')
 SCORECARD_DEFAULT = os.path.expanduser('~/Documents/GitHub/.planning/research/scorecard.tsv')   # scorecard.py DEFAULT_OUT
@@ -1052,6 +1053,15 @@ def desk_write_auto_files_held_fault_and_row_held_items(t):
     assert not any(n in text for n in ('Ann A', 'Bo B', 'Cy C', 'Di D', 'Ed E')), 'the list names people by id only'
     assert 'row-held' in F['said'][0], F['said'][0]
     for step in ('verify', 'approve'): assert item(f'fault.tp.xx.xx-01-{step}')['closed'], 'a later --auto run that succeeds closes the batch\'s fault items'
+    # lesson 2026-12-16 gun-policy 5-5: on a person's yes, approve-batch said "approved 0, failed 7" and desk.py still
+    # printed APPROVED and "WRITTEN and APPROVED". A refused approval is said as such, exits 2, and can be run again.
+    B = fresh(); assert go('--yes', 'ok') == 0
+    after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('FAIL xx-01 Ann A blank replaces a published seat\napproved 0, failed 7\n')
+    assert go('--approve-yes', 'ok') == 2, F['said'][0]
+    pv = open(f'{B}/PREVIEW.md').read(); assert 'APPROVED' not in pv and 'APPROVAL LEFT 7 PENDING' in pv, pv
+    assert 'WRITTEN and APPROVED' not in F['said'][0] and '7 row(s) still pending' in F['said'][0] and '--unverifiable-blank' in F['said'][0], F['said'][0]
+    after['approve-batch.ts'] = lambda: open(f'{B}/approve.txt', 'w').write('approved 7, failed 0\n')
+    assert go('--approve-yes', 'ok') == 0 and 'WRITTEN and APPROVED' in F['said'][0], 'the approval can be run again once the rows are fixed'
     # a check's failed condition names a person (c_own_words joins full names): the item carries the id, never the name
     B = fresh(); json.dump([{'full_name': 'Bo B', 'politician_id': 'pid-b'}], open(f'{B}/politicians.json', 'w'))
     orig = F['dk'].sh
@@ -1500,6 +1510,1143 @@ def bill_table_owner_overturning_the_readers_files_a_lesson(t):
 
 
 @check
+def settle_by_checker_writes_checks(t):
+    """Decision checker spec 4.5: `--by checker` settles with the gate record (`--checks <json>`) on the row."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/run'; os.makedirs(f'{D}/XX-HB-1-2025')
+    json.dump({'g0': 'agree', 'g1': 'pass', 'g2': 'pass', 'g3': 'agree'}, open(f'{D}/XX-HB-1-2025/checks.json', 'w'))
+    r = run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'checker: rung 5', '--by', 'checker', '--quotes', f'{D}/XX-HB-1-2025',
+            '--checks', f'{D}/XX-HB-1-2025/checks.json', '--rung', '5', '--deciding-words', RD_TEXT['XX-HB-1-2025'][:12], '--store', S, ok=False)
+    assert r.returncode == 0, (r.stdout, r.stderr)
+    row = json.load(open(T))['bills']['XX-HB-1-2025']
+    assert (row['settled_by'], row['rung'], row['flag'], row['checks']['g3']) == ('checker', 5, '', 'agree'), row
+
+
+@check
+def settle_by_checker_needs_checks(t):
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/run'; os.makedirs(f'{D}/XX-HB-1-2025')
+    before = open(T).read()
+    r = run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'checker: rung 3', '--by', 'checker', '--quotes', f'{D}/XX-HB-1-2025', '--store', S, ok=False)
+    assert r.returncode == 2 and '--checks' in r.stdout and open(T).read() == before, r.stdout
+
+
+def checker_row(t):
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/run'; os.makedirs(f'{D}/XX-HB-1-2025')
+    json.dump({'g1': 'pass'}, open(f'{D}/XX-HB-1-2025/checks.json', 'w'))
+    run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'checker: rung 5', '--by', 'checker', '--quotes', f'{D}/XX-HB-1-2025',
+        '--checks', f'{D}/XX-HB-1-2025/checks.json', '--rung', '5', '--deciding-words', RD_TEXT['XX-HB-1-2025'][:12], '--store', S)
+    return P, S, S5, T, R, D
+
+
+@check
+def reopen_restores_flag_and_history(t):
+    """Spec 4.6: `reopen` puts a checker-settled bill back on the flag (its people held again), old values in history."""
+    P, S, S5, T, R, D = checker_row(t)
+    r = run('bill_table.py', 'reopen', T, 'XX-HB-1-2025', '--why', 'conflicts with ruling g.fees', '--by', 'checker', ok=False)
+    assert r.returncode == 0, (r.stdout, r.stderr)
+    row = json.load(open(T))['bills']['XX-HB-1-2025']
+    assert row['flag'] == 'checker decision reopened: conflicts with ruling g.fees', row
+    h = row['history'][-1]
+    assert (h['rung'], h['settled_by'], h['checks']) == (5, 'checker', {'g1': 'pass'}) and 'replaced' in h, h
+    assert 'settled_by' not in row and 'checks' not in row, row
+    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
+
+
+@check
+def reopen_refuses_a_chris_row(t):
+    """Review focus 5: reverse never reopens a row Chris has settled, nor one nobody settled by checker."""
+    P, S, S5, T, R, D = checker_row(t)
+    run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'Chris: rung 5.', '--by', 'Chris Andrews', '--store', S)
+    before = open(T).read()
+    r = run('bill_table.py', 'reopen', T, 'XX-HB-1-2025', '--why', 'x', '--by', 'checker', ok=False)
+    assert r.returncode == 2 and open(T).read() == before, r.stdout
+    r = run('bill_table.py', 'reopen', T, 'XX-HB-3-2025', '--why', 'x', '--by', 'checker', ok=False)
+    assert r.returncode == 2 and open(T).read() == before, r.stdout
+
+
+@check
+def chris_overturning_a_checker_row_files_a_lesson(t):
+    """Spec 4.6: the overturn path fires for a checker-settled row as it does for readers."""
+    P, S, S5, T, R, D = checker_row(t); L = f'{t}/lessons'; os.makedirs(L)
+    for n in (1, 2): reader_answer(D, 'XX-HB-1-2025', n, 'rung 5', 'x', reasoning=f'REASON-{n}')
+    r = run('bill_table.py', 'settle', T, 'XX-HB-1-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4',
+            '--deciding-words', RD_TEXT['XX-HB-1-2025'][:12], '--store', S, ok=False, env={'STAGE5_LESSONS_DIR': L})
+    assert r.returncode == 0 and 'lesson filed' in r.stdout, (r.stdout, r.stderr)
+    rows = list(csv.DictReader(open(f'{S5}/reader-overturns.tsv'), delimiter='\t'))
+    assert len(rows) == 1 and rows[0]['reasoning_1'] == 'REASON-1', rows
+
+
+def precedent_fixture(t, rows, rulings):
+    """A rulings folder from {id: (status, topics, coder_line)} and a stage5 folder with bill-table-xx.json from
+    {bill: (rung, settled_by)}."""
+    RD, S5 = f'{t}/rulings', f'{t}/s5'; os.makedirs(RD); os.makedirs(S5)
+    for rid, (status, topics, line) in rulings.items():
+        open(f'{RD}/{rid}.md', 'w').write(f"---\nid: {rid}\nkind: ladder\nscope:\n  topics:\n" + ''.join(f'    - {x}\n' for x in topics)
+                                          + f"coder_line: '{line}'\nstatus: {status}\nproposal:\n  readings:\n    - 'A: {line}'\n  cost: 'COST names XX-HB-99-2025'\n---\n- body\n")
+    json.dump({'topic_key': 'tp', 'bills': {b: {'rung': r, 'why': 'w', 'flag': '', **({'settled_by': by} if by else {})} for b, (r, by) in rows.items()}},
+              open(f'{S5}/bill-table-xx.json', 'w'))
+    json.dump({'topic_key': 'tp', 'bills': {'XX-HB-50-2025': {'rung': 1}}}, open(f'{S5}/bill-table-xx.json.bak-old', 'w'))
+    sys.path.insert(0, TOOLS); import importlib; pr = importlib.import_module('_precedent'); importlib.reload(pr); sys.path.remove(TOOLS)
+    return pr, RD, S5
+
+
+@check
+def precedent_skips_the_reading_not_chosen(t):
+    """Deferred minor m11 (2026-12-16), fixed 2026-12-18: a ruling's proposal can offer readings A and B; only the reading
+    chosen (the recommendation, when the answer accepts it) names its examples. A bill named only in reading B was a
+    precedent instance, so a ruling looked as if it covered both answers."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (None, None)}, {})
+    open(f'{RD}/tp.two.md', 'w').write("---\nid: tp.two\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 3.'\nstatus: active\n"
+        "proposal:\n  readings:\n    - 'A: a wait is rung 3 (XX-HB-1-2025).'\n    - 'B: a wait is direction only (XX-HB-2-2025).'\n  recommend: A\n"
+        "answer:\n  decision: accept\n---\n- body\n")
+    ix = pr.Index(RD, S5, 'tp')
+    assert ix.instances('tp.two') == {'XX-HB-1-2025': 'rung 3'}, ix.instances('tp.two')
+    assert ix.g1('no-rung', [['tp.two'], ['tp.two']], 'XX-HB-9-2025')['result'] == 'conflict', 'reading B no longer backs no-rung'
+
+
+@check
+def precedent_conflict_fires(t):
+    """Positive control (decision checker spec 4.2): a ruling names XX-HB-1-2025 (rung 3); a decision citing it at rung 4
+    is a conflict; at rung 3 it passes. The count consulted is printed so a blind index cannot pass."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (None, None)},
+                                   {'tp.fees': ('active', ['tp'], 'A fee rise is rung 3 (XX-HB-1-2025).')})
+    I = pr.Index(RD, S5, 'tp')
+    assert I.instances('tp.fees') == {'XX-HB-1-2025': 'rung 3'}, I.instances('tp.fees')
+    bad = I.g1('rung 4', [['tp.fees'], ['tp.fees']], 'XX-HB-7-2025')
+    assert bad['result'] == 'conflict' and bad['conflicts'] == ['tp.fees'] and bad['consulted'] == {'tp.fees': {'XX-HB-1-2025': 'rung 3'}}, bad
+    assert I.g1('rung 3', [['tp.fees'], ['tp.fees']], 'XX-HB-7-2025')['result'] == 'pass'
+    assert 'XX-HB-99-2025' not in json.dumps(I.instances('tp.fees')), 'cost text is not an instance'
+
+
+@check
+def precedent_set_membership_allows_two_rungs(t):
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (4, None)},
+                                   {'tp.fee': ('active', ['tp'], 'Harder is rung 3 (XX-HB-1-2025); cheaper is rung 4 (XX-HB-2-2025).')})
+    I = pr.Index(RD, S5, 'tp')
+    for a, want in (('rung 3', 'pass'), ('rung 4', 'pass'), ('no-rung', 'conflict')):
+        assert I.g1(a, [['tp.fee'], []], 'XX-HB-9-2025')['result'] == want, a
+
+
+@check
+def precedent_ruling_with_examples_on_and_off_the_ladder_does_not_hold(t):
+    """Replay 2026-12-16: G1 held 34 right answers to catch 9 wrong; gun-policy.s5-two-way-bills alone held 9 right and
+    caught 1. Its examples sit on a rung and on no rung: such a ruling decides each bill by its facts, so its example
+    answers do not bound the answer. Its mismatch is recorded as `mixed`, not a conflict. A ruling whose examples are
+    all on rungs (harder rung 3, cheaper rung 4) still conflicts with no-rung; a uniform one still conflicts."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (4, None), 'XX-HB-2-2025': (None, None), 'XX-HB-3-2025': (3, None)},
+                                   {'tp.twoway': ('active', ['tp'], 'Parts in one direction: rung (XX-HB-1-2025); opposite parts: none (XX-HB-2-2025).'),
+                                    'tp.fee': ('active', ['tp'], 'A fee rise is rung 3 (XX-HB-3-2025).')})
+    I = pr.Index(RD, S5, 'tp')
+    assert set(I.instances('tp.twoway').values()) == {'rung 4', 'no-rung'}, 'the tamper: examples on and off the ladder'
+    r = I.g1('rung 3', [['tp.twoway'], ['tp.twoway']], 'XX-HB-9-2025')
+    assert r['result'] != 'conflict' and r['conflicts'] == [] and r['mixed'] == ['tp.twoway'], r
+    both = I.g1('rung 4', [['tp.twoway', 'tp.fee'], ['tp.twoway', 'tp.fee']], 'XX-HB-9-2025')
+    assert both['result'] == 'conflict' and both['conflicts'] == ['tp.fee'], ('a uniform ruling still holds', both)
+    assert I.g1('rung 3', [['tp.fee'], ['tp.fee']], 'XX-HB-9-2025')['result'] == 'pass'
+
+
+@check
+def precedent_skips_reader_and_checker_rows(t):
+    """Spec 4.2: rows settled by readers or the checker never count as precedent; inactive or other-topic rulings neither."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, 'readers'), 'XX-HB-2-2025': (3, 'checker'), 'XX-HB-3-2025': (3, 'Chris Andrews')},
+                                   {'tp.a': ('active', ['tp'], 'XX-HB-1-2025 and XX-HB-2-2025 and XX-HB-3-2025.'),
+                                    'tp.old': ('superseded', ['tp'], 'XX-HB-3-2025.'), 'other.b': ('active', ['other'], 'XX-HB-3-2025.')})
+    I = pr.Index(RD, S5, 'tp')
+    assert I.instances('tp.a') == {'XX-HB-3-2025': 'rung 3'} and I.instances('tp.old') == {} and I.instances('other.b') == {}, I.instances('tp.a')
+
+
+@check
+def precedent_excluded_bill_is_no_precedent(t):
+    """The replay removes the bill from the index: its own answer is never its precedent."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None)}, {'tp.fees': ('active', ['tp'], 'XX-HB-1-2025.')})
+    I = pr.Index(RD, S5, 'tp', exclude={'XX-HB-1-2025'})
+    r = I.g1('rung 4', [['tp.fees'], ['tp.fees']], 'XX-HB-1-2025')
+    assert r['result'] == 'no-precedent' and r['consulted'] == {'tp.fees': {}}, r
+    assert I.g1('rung 4', [[], []], 'XX-HB-1-2025')['result'] == 'no-precedent', 'no ruling cited'
+
+
+@check
+def precedent_counts_examples_with_no_row(t):
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None)}, {'tp.fees': ('active', ['tp'], 'XX-HB-1-2025 and YY-SB-4-2024.')})
+    I = pr.Index(RD, S5, 'tp')
+    assert I.missing == {'tp.fees': ['YY-SB-4-2024']}, I.missing
+
+
+@check
+def precedent_intersection_else_union(t):
+    """The rulings both readers cite; when they share none, the union."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (4, None)},
+                                   {'tp.a': ('active', ['tp'], 'XX-HB-1-2025.'), 'tp.b': ('active', ['tp'], 'XX-HB-2-2025.')})
+    I = pr.Index(RD, S5, 'tp')
+    assert I.g1('rung 4', [['tp.a', 'tp.b'], ['tp.b']], 'XX-HB-9-2025')['rulings'] == ['tp.b']
+    assert I.g1('rung 4', [['tp.a'], ['tp.b']], 'XX-HB-9-2025')['result'] == 'conflict', 'union: tp.a conflicts'
+
+
+class OrStub:
+    """A local OpenRouter stand-in: answers each POST with the next reply in `replies` (a dict is sent as the model's
+    message content in JSON; a str is sent as is), records each request body, and counts calls."""
+    def __init__(self, replies):
+        import http.server, threading
+        stub = self; self.replies, self.bodies = list(replies), []
+        class H(http.server.BaseHTTPRequestHandler):
+            def log_message(self, *a): pass
+            def do_POST(self):
+                stub.bodies.append(json.loads(self.rfile.read(int(self.headers['Content-Length']))))
+                stub.auth = self.headers.get('Authorization')
+                r = stub.replies.pop(0) if stub.replies else {'answer': 'no-rung'}
+                status = 200
+                if isinstance(r, int): status, body = r, b'{"error": "busy"}'
+                else:
+                    content = None if r is None else r if isinstance(r, str) else json.dumps(r)   # None: a reply with no text
+                    mdl = (r.pop('_model', None) if isinstance(r, dict) else None) or stub.bodies[-1].get('model') or 'stub/model'   # echo the model asked
+                    body = json.dumps({'model': mdl, 'choices': [{'message': {'content': content}, 'finish_reason': 'length' if r is None else 'stop'}],
+                                       'usage': {'prompt_tokens': 1000, 'completion_tokens': 50}}).encode()
+                self.send_response(status); self.send_header('Content-Type', 'application/json'); self.end_headers(); self.wfile.write(body)
+        self.srv = http.server.HTTPServer(('127.0.0.1', 0), H)
+        threading.Thread(target=self.srv.serve_forever, daemon=True).start()
+        self.url = f'http://127.0.0.1:{self.srv.server_port}/api/v1'
+    def close(self): self.srv.shutdown()
+
+
+def shadow_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('shadow'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+def panel_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_panel'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+@check
+def panel_settles_only_when_both_reads_and_twins_agree(t):
+    """Audit and answer-review panel (spec 2026-12-17): a bill is decided only when the judge's two reads (opinions in
+    opposite orders) agree and every identical-text twin agrees; '3' and 'rung 3' are one answer; a malformed or
+    missing read is unsettled, never a crash (HI-SB-416-2023/2024 got rung 4 and no rung on the same words)."""
+    m = panel_module()
+    assert [m.norm(x) for x in ('3', 'rung 3', ' Rung 3 ', 'no rung', 'no-rung', 'banana', None, '9')] == ['rung 3', 'rung 3', 'rung 3', 'no-rung', 'no-rung', '', '', ''], 'rungs run 1 to 5'
+    d = m.settle({'answer': '3'}, {'answer': 'rung 3'}); assert d['status'] == 'decided' and d['answer'] == 'rung 3', d
+    d = m.settle({'answer': 'rung 3'}, {'answer': 'rung 4'}); assert d['status'] == 'unsettled' and d['answer'] is None and 'rung 3' in d['why'] and 'rung 4' in d['why'], d
+    d = m.settle({'answer': 'rung 4'}, {'answer': '4'}, twins={'XX-HB-1-2024': 'no-rung'}); assert d['status'] == 'unsettled' and 'XX-HB-1-2024' in d['why'], d
+    d = m.settle({'answer': 'rung 4'}, {'answer': '4'}, twins={'XX-HB-1-2024': '4'}); assert d['status'] == 'decided' and d['answer'] == 'rung 4', d
+    for a, b in (({'answer': 'maybe'}, {'answer': 'maybe'}), ({}, {'answer': 'rung 2'}), (None, None)):
+        d = m.settle(a, b); assert d['status'] == 'unsettled' and d['answer'] is None, (a, b, d)
+
+
+@check
+def panel_judge_prompt_lists_opinions_in_either_order_and_names_its_file(t):
+    m = panel_module()
+    base = '# Read one bill\n\nThe bill text.\n\n## Your output\n\nWrite reader.json'
+    ops = [('outside model a/x', 'rung 3', 'argument A'), ('outside model b/y', 'no-rung', 'argument B')]
+    p, q = m.judge_prompt(base, ops, '/o/judge-1.json'), m.judge_prompt(base, ops, '/o/judge-2.json', reverse=True)
+    assert 'Write reader.json' not in p and 'The bill text.' in p and '/o/judge-1.json' in p and '"answer"' in p, p
+    assert p.index('argument A') < p.index('argument B') and q.index('argument B') < q.index('argument A'), 'the second read sees the opinions reversed'
+
+
+@check
+def panel_ask_all_reads_each_model_through_the_stub(t):
+    """One call per model; a model whose reply has no text keeps an error and the others still answer."""
+    m = panel_module(); ok = {'bill': 'XX-HB-1-2025', 'answer': 'rung 3', 'reasoning': 'r'}
+    st = OrStub([ok, None, ok])
+    try: r = m.ask_all('P\n## Your output\nx', ['a/x', 'b/y', 'c/z'], 'sk-or-SENTINEL', seed=1, base=st.url, bill='XX-HB-1-2025', wait=0)
+    finally: st.close()
+    assert len(st.bodies) == 3 and [b['model'] for b in st.bodies] == ['a/x', 'b/y', 'c/z'], st.bodies
+    assert r['a/x']['answer'] == 'rung 3' and r['c/z']['answer'] == 'rung 3' and r['b/y'].get('error') and not r['b/y'].get('answer'), r
+
+
+def or_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_openrouter'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+@check
+def third_model_good_reply(t):
+    """Decision checker spec 4.4: one call, temperature 0, the seed, a JSON schema; the answer and token use come back."""
+    m = or_module(); st = OrStub([{'bill': 'XX-HB-1-2025', 'answer': 'rung 3', 'quote': 'q', 'rulings': ['a'], 'reasoning': 'r'}])
+    try: r = m.ask('PROMPT', 'stub/model', 7, 'sk-SECRET', base=st.url, bill='XX-HB-1-2025', rungs=5)
+    finally: st.close()
+    assert (r['answer'], r['rulings'], r['error'], r['usage']) == ('rung 3', ['a'], None, {'prompt_tokens': 1000, 'completion_tokens': 50}), r
+    b = st.bodies[0]
+    assert b['model'] == 'stub/model' and b['temperature'] == 0 and b['seed'] == 7 and b['messages'][0]['content'] == 'PROMPT', b
+    assert b['max_tokens'] == 16000, 'an uncapped reply makes OpenRouter reserve its whole cost: HTTP 402 on a $5 key (2026-12-16)'
+    assert b['response_format']['type'] == 'json_schema' and st.auth == 'Bearer sk-SECRET', b
+
+
+@check
+def third_model_reply_without_text_is_an_error(t):
+    """Bake-off 2026-12-16: deepseek-v4.1-flash sent a message whose content was null (its whole budget spent on
+    reasoning) and the run crashed in json.loads. A reply with no text is an error that names the finish reason, so the
+    checker holds and the bake-off asks again; tokens are still counted."""
+    m = or_module(); st = OrStub([None])
+    try: r = m.ask('P', 'stub/model', 1, 'k', base=st.url, bill='XX-HB-1-2025', rungs=5, wait=0)
+    finally: st.close()
+    assert r['answer'] is None and r['error'] and 'no text' in r['error'] and 'length' in r['error'], r
+    assert r['usage'] == {'prompt_tokens': 1000, 'completion_tokens': 50}, r
+
+
+@check
+def third_model_bad_reply_is_a_hold(t):
+    """Review focus 2: prose around the JSON is read; an answer outside the list, or no JSON, is an error (the checker
+    holds); a 503 is retried once, then an error."""
+    m = or_module()
+    st = OrStub(['Here you go:\n```json\n{"bill": "XX-HB-1-2025", "answer": "no-rung", "quote": "", "rulings": [], "reasoning": "r"}\n```',
+                 {'bill': 'XX-HB-1-2025', 'answer': 'rung 9', 'quote': '', 'rulings': [], 'reasoning': ''}, 'no json at all', 503, 503])
+    try:
+        ask = lambda: m.ask('P', 'stub/model', 1, 'k', base=st.url, bill='XX-HB-1-2025', rungs=5, wait=0)
+        a, b, c, d = ask(), ask(), ask(), ask()
+    finally: st.close()
+    assert a['answer'] == 'no-rung' and a['error'] is None, a
+    assert b['answer'] is None and 'rung 9' in b['error'], b
+    assert c['answer'] is None and c['error'], c
+    assert d['answer'] is None and '503' in d['error'] and len(st.bodies) == 5, (d, len(st.bodies))
+
+
+@check
+def third_model_key_never_printed(t):
+    """The key comes from OPENROUTER_API_KEY or backend/.env and is never in what the tool prints or returns."""
+    m = or_module(); env = f'{t}/.env'; os.makedirs(t); open(env, 'w').write('OTHER=1\nOPENROUTER_API_KEY=sk-or-SENTINEL\n')
+    assert m.key(env_file=env, environ={}) == 'sk-or-SENTINEL'
+    assert m.key(env_file=env, environ={'OPENROUTER_API_KEY': 'sk-env'}) == 'sk-env'
+    st = OrStub([500, 500])
+    try: r = m.ask('P', 'stub/model', 1, 'sk-or-SENTINEL', base=st.url, bill='XX-HB-1-2025', rungs=5, wait=0)
+    finally: st.close()
+    assert 'SENTINEL' not in json.dumps(r), r
+    try: m.key(env_file=f'{t}/none', environ={}); assert False, 'no key: refused'
+    except m.NoKey as e: assert 'SENTINEL' not in str(e)
+
+
+@check
+def for_third_keeps_blindness(t):
+    """for_third replaces the output section (no file path to write) and keeps everything above it."""
+    m = or_module()
+    md = '# Read\n\n## The bill\n\nBODY\n\n## Your output\n\nWrite one file, `/tmp/x/reader-1.json`, and nothing else:\n\n```json\n{"bill": "B"}\n```\n'
+    out = m.for_third(md)
+    assert 'BODY' in out and 'reader-1.json' not in out and 'Write one file' not in out and 'only the JSON object' in out, out
+    try: m.for_third('# no output section'); assert False
+    except ValueError: pass
+
+
+def checker_fixture(t, flagged, calibrated=True):
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=flagged)
+    json.dump({**json.load(open(P)), 'sides': '1,2,3/4,5', 'bill_readers_calibrated': calibrated}, open(P, 'w'))
+    RD = f'{t}/rulings'; os.makedirs(RD)
+    return P, S, S5, T, R, RD
+
+
+def checker_go(t, P, T, D, S, st, apply=True, extra=()):
+    """decide (then apply) with the OpenRouter stand-in and the fixture's rulings folder."""
+    env = {'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'}
+    RD = f'{t}/rulings'; os.makedirs(RD, exist_ok=True)
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, ok=False)   # reader-1.md, as a real run has
+    p = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--model', 'stub/model', *extra, ok=False, env=env)
+    if not apply or p.returncode == 2: return p
+    spot = [x for i, x in enumerate(extra) if x == '--spot-root' or (i and extra[i - 1] == '--spot-root')] or ['--spot-root', f'{t}/spot']
+    q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, *spot, ok=False, env=env)
+    q.stdout = p.stdout + q.stdout; q.stderr = p.stderr + q.stderr
+    return q
+
+
+def decisions(D): return {d['bill']: d for d in map(json.loads, open(f'{D}/decisions.jsonl'))}
+
+
+def both(D, b, a, quote='', **kw):
+    for n in (1, 2): reader_answer(D, b, n, a, quote, **kw)
+
+
+@check
+def checker_all_pass_applies(t):
+    """Decision checker spec 4.5: readers agree, no precedent against, no impact sign, the third model agrees: applied
+    with --by checker and the gate record on the row."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    B = json.load(open(T))['bills']
+    for b, r in (('XX-HB-2-2025', 3), ('XX-HB-6-2025', 2)):
+        assert (B[b]['settled_by'], B[b]['rung'], B[b]['flag']) == ('checker', r, ''), B[b]
+        assert B[b]['checks']['g3']['answer'] == f'rung {r}' and B[b]['checks']['g1']['result'] == 'no-precedent', B[b]['checks']
+    assert 'Quillfeather' not in st.bodies[0]['messages'][0]['content'] and 'reader-1.json' not in st.bodies[0]['messages'][0]['content']
+
+
+@check
+def checker_record_only_when_switch_off(t):
+    """Readers stay off: without bill_readers_calibrated, decide writes decisions and apply refuses; the table is unchanged."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    before = open(T).read(); st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert p.returncode == 2 and 'bill_readers_calibrated' in p.stderr and open(T).read() == before, (p.returncode, p.stderr)
+    assert decisions(D)['XX-HB-2-2025']['result'] == 'apply'
+
+
+@check
+def checker_g0_split_holds(t):
+    """G0 control and the list items of the old readers settle: a split is a bill-split item; both cannot-read a fault;
+    an abstain (ask-chris, or one cannot-read) a question with the readers' reasoning. Each held bill keeps its flag and
+    gets `checker` on its row; a second run files no second item. G3 is never paid for a held bill."""
+    fl = ('XX-HB-4-2025', 'XX-HB-5-2025', 'XX-HB-6-2025', 'XX-HB-7-2025')
+    P, S, S5, T, R, RD = checker_fixture(t, fl)
+    D = f'{t}/run'
+    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report'); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report')
+    both(D, 'XX-HB-5-2025', 'cannot-read')
+    reader_answer(D, 'XX-HB-6-2025', 1, 'ask-chris', '', reasoning='No ruling names a study.'); reader_answer(D, 'XX-HB-6-2025', 2, 'cannot-read', '')
+    reader_answer(D, 'XX-HB-7-2025', 1, 'ask-chris', '', reasoning='The old fee is not shown.'); reader_answer(D, 'XX-HB-7-2025', 2, 'rung 4', 'A study', reasoning='A cheaper renewal.')
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st); q = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert p.returncode == 0 and q.returncode == 0, (p.stdout, p.stderr)
+    assert st.bodies == [], 'G3 is not asked about a bill G0 held'
+    dd = decisions(D)
+    assert {b: dd[b]['held_by'] for b in fl} == {b: 'G0' for b in fl}, dd
+    B = json.load(open(T))['bills']
+    for b in fl: assert B[b]['flag'].strip() and B[b]['rung'] == 3 and 'settled_by' not in B[b] and B[b]['checker']['held'] == 'G0', B[b]
+    L = {x['bills'][0]: x for x in wl_lines(R)}
+    assert {b: L[b]['kind'] for b in fl} == {'XX-HB-4-2025': 'bill-split', 'XX-HB-5-2025': 'fault', 'XX-HB-6-2025': 'question', 'XX-HB-7-2025': 'question'}, L
+    assert all(x['blocks'] == 'none' for x in L.values()) and len(wl_lines(R)) == 4, 'one item each, blocks none, no second item'
+    assert 'No ruling names a study.' in L['XX-HB-6-2025']['what'] and 'A cheaper renewal.' in L['XX-HB-7-2025']['what'], L
+    assert 'bill_table.py settle' in L['XX-HB-5-2025']['answer_with'], L['XX-HB-5-2025']
+    for bad in ('Quillfeather', 'p-7f3a9c01'): assert bad not in json.dumps(wl_lines(R)), bad
+
+
+@check
+def checker_g1_conflict_holds(t):
+    """G1 control: a ruling names XX-HB-3-2025 at rung 3 (settled, not flagged); readers citing it at rung 4 are held."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 3 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 4', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    d = decisions(D)['XX-HB-2-2025']
+    assert d['held_by'] == 'G1' and d['g1']['conflicts'] == ['tp.wait'] and st.bodies == [], d
+    both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert decisions(D)['XX-HB-2-2025']['result'] == 'apply' and decisions(D)['XX-HB-2-2025']['g1']['result'] == 'pass', decisions(D)
+
+
+@check
+def checker_g2_sign_holds_but_gated_does_not(t):
+    """G2 control: moving XX-HB-1-2025 to rung 5 makes both people's records two-sided (every other bill is rung 3):
+    held. A gated sign alone holds nothing (spec 4.3)."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-1-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-1-2025', 'rung 5', 'A permit is no longer required')
+    st = OrStub([])
+    try: checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    d = decisions(D)['XX-HB-1-2025']
+    assert d['held_by'] == 'G2' and 'two-sided' in [x['kind'] for x in d['g2']['signs']] and st.bodies == [], d
+    sys.path.insert(0, TOOLS); import importlib; ck = importlib.import_module('checker'); importlib.reload(ck); sys.path.remove(TOOLS)
+    assert ck.g2_holds([{'kind': 'gated'}]) is False and ck.g2_holds([{'kind': 'gated'}, {'kind': 'seats-move'}]) is True
+
+
+@check
+def checker_g3_disagree_holds(t):
+    """G3 control: the third model says no-rung where the readers say rung 3: held. A reply with no answer: held."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 3', 'A study is ordered')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'no-rung'}, 'not json'])
+    try: checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    dd = decisions(D)
+    assert dd['XX-HB-2-2025']['held_by'] == 'G3' and dd['XX-HB-2-2025']['g3']['answer'] == 'no-rung', dd['XX-HB-2-2025']
+    assert dd['XX-HB-6-2025']['held_by'] == 'G3' and dd['XX-HB-6-2025']['g3']['error'], dd['XX-HB-6-2025']
+    assert json.load(open(T))['bills']['XX-HB-2-2025']['flag'].strip()
+
+
+@check
+def missing_readers_is_a_hold(t):
+    """Review focus 4: a flagged bill with no reader folder, or one malformed file, is held as no-verdict, never dropped."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; reader_answer(D, 'XX-HB-6-2025', 1, 'rung 3', 'A study')
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    dd = decisions(D)
+    assert set(dd) == {'XX-HB-2-2025', 'XX-HB-6-2025'} and all(d['held_by'] == 'G0' and d['g0']['kind'] == 'no-verdict' for d in dd.values()), dd
+
+
+@check
+def decide_rerun_reuses_answers(t):
+    """Review focus 3: a second decide keeps one line per bill and pays G3 once."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-2-2025', 'answer': 'no-rung'}])
+    try: checker_go(t, P, T, D, S, st, apply=False); checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    assert len(st.bodies) == 1 and len(open(f'{D}/decisions.jsonl').read().splitlines()) == 1, len(st.bodies)
+    assert decisions(D)['XX-HB-2-2025']['result'] == 'apply'
+
+
+@check
+def decide_asks_again_when_the_prompt_changed(t):
+    """Deferred minor m7 (2026-12-16), fixed 2026-12-18: G3's earlier answer was reused whenever answer and model matched,
+    even after reader-1.md was rebuilt, so the third model never read the new prompt. Reuse needs the same prompt too."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-2-2025', 'answer': 'no-rung'}])
+    try:
+        checker_go(t, P, T, D, S, st, apply=False)
+        f = f'{D}/XX-HB-2-2025/reader-1.md'; txt = open(f).read(); assert '## Your output' in txt
+        open(f, 'w').write(txt.replace('## Your output', 'A rebuilt prompt line.\n\n## Your output', 1))   # the part G3 is sent
+        run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', f'{t}/rulings', '--model', 'stub/model',
+            ok=False, env={'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'})   # not checker_go: it rebuilds reader-1.md
+    finally: st.close()
+    assert len(st.bodies) == 2, f'a changed prompt is sent again ({len(st.bodies)} call(s))'
+    assert decisions(D)['XX-HB-2-2025']['held_by'] == 'G3', decisions(D)['XX-HB-2-2025']
+
+
+@check
+def a_reply_from_another_model_holds(t):
+    """Deferred minor m7 (2026-12-16), fixed 2026-12-18: the reply's model was never compared with the model asked, so a
+    router fallback to another model would pass as G3. A reply from another model is an error, and G3 holds."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', '_model': 'other/fallback-model'}])
+    try: checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    d = decisions(D)['XX-HB-2-2025']
+    assert d['held_by'] == 'G3' and 'other/fallback-model' in d['why'], d
+
+
+@check
+def reverse_reopens_on_new_conflict(t):
+    """Spec 4.6: a checker decision that a later precedent contradicts is reopened (flag back, people held)."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    assert json.load(open(T))['bills']['XX-HB-2-2025']['settled_by'] == 'checker'
+    run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S)
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 4 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    p = run('checker.py', 'reverse', '--profile', P, '--rulings', RD, ok=False)
+    assert p.returncode == 0 and 'reopened XX-HB-2-2025' in p.stdout, (p.stdout, p.stderr)
+    r = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert r['flag'].startswith('checker decision reopened') and 'tp.wait' in r['flag'] and r['history'][-1]['settled_by'] == 'checker', r
+
+
+@check
+def precedent_skips_flagged_rows(t):
+    """A row still flagged holds only the table author's guess: never precedent."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None)}, {'tp.a': ('active', ['tp'], 'XX-HB-1-2025.')})
+    tb = json.load(open(f'{S5}/bill-table-xx.json')); tb['bills']['XX-HB-1-2025']['flag'] = 'open?'; json.dump(tb, open(f'{S5}/bill-table-xx.json', 'w'))
+    assert pr.Index(RD, S5, 'tp').instances('tp.a') == {}
+
+
+@check
+def bill_readers_settle_is_retired(t):
+    """Spec 4.5: once the checker exists, the readers alone settle nothing: settle refuses and points to checker.py apply."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); before = open(T).read()
+    p = run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
+    assert p.returncode == 2 and 'checker.py apply' in p.stderr and open(T).read() == before, (p.returncode, p.stderr)
+
+
+def replay_fixture(t):
+    """A finished state (live table: Chris's answers, `answered` holds his words) and its pre-stop-1 rows in tables/,
+    with a truth file for two bills."""
+    P, S, S5, T, R, RD = checker_fixture(t, ())
+    tb = json.load(open(T))
+    for b in ('XX-HB-2-2025', 'XX-HB-6-2025'):
+        tb['bills'][b].update({'rung': 3, 'answered': f'CHRIS-ANSWER-SENTINEL {b}', 'question': 'q', 'why': 'LIVE-WHY-SENTINEL'})
+    json.dump(tb, open(T, 'w'))
+    pre = f'{t}/pre'; os.makedirs(pre)
+    json.dump({'topic_key': 'tp', 'bills': {b: {'rung': 4, 'deciding_words': RD_TEXT[b][:12], 'why': RD_WHY, 'flag': 'Is it rung 4?'}
+                                            for b in ('XX-HB-2-2025', 'XX-HB-6-2025')}}, open(f'{pre}/bill-table-xx.json', 'w'))
+    truth = f'{t}/truth.tsv'
+    open(truth, 'w').write('bill\tchris_answer_value\tchris_words\ttopic\tunit\n'
+                           'XX-HB-2-2025\trung 3\tTRUTH-WORDS-SENTINEL a\ttp\txx\nXX-HB-6-2025\trung 3\tTRUTH-WORDS-SENTINEL b\ttp\txx\n')
+    return P, S, S5, T, R, RD, pre, truth
+
+
+def replay(t, P, S, pre, truth, *args, ok=False, env=None):
+    return run('checker.py', 'replay', args[0], '--profile', P, '--truth', truth, '--pre', pre, '--root', f'{t}/replay', '--store', S,
+               '--rulings', f'{t}/rulings', *args[1:], ok=ok, env=env)
+
+
+@check
+def replay_prepare_writes_exam_once(t):
+    """Spec 5.1: prepare writes the leave-one-out prompts, strata and the answer-blind G2 pre-measure; exam writes the
+    pre-registered bar once and never again."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    p = replay(t, P, S, pre, truth, 'prepare', '--pilot', '1'); assert p.returncode == 0, (p.stdout, p.stderr)
+    X = f'{t}/replay'
+    assert os.path.exists(f'{X}/run/XX-HB-2-2025/reader-2.md') and json.load(open(f'{X}/rows/XX-HB-2-2025.json'))['rung'] == 4
+    assert len(open(f'{X}/strata.tsv').read().splitlines()) == 3 and len(open(f'{X}/g2-premeasure.tsv').read().splitlines()) == 3
+    assert not os.path.exists(f'{X}/exam.json') and 'token estimate' in p.stdout, p.stdout
+    e = replay(t, P, S, pre, truth, 'exam'); assert e.returncode == 0, e.stderr
+    ex = json.load(open(f'{X}/exam.json'))
+    assert ex['bar'] == {'precision': 95, 'held_max': 25, 'min_applied': 30, 'clean_min_applied': 30} and ex['examined'] == 2 and len(ex['pilot']) == 1, ex
+    before = open(f'{X}/exam.json').read()
+    assert replay(t, P, S, pre, truth, 'exam').returncode == 2 and open(f'{X}/exam.json').read() == before, 'exam.json is written once'
+
+
+@check
+def replay_prepare_reuses_finished_prompts_when_asked(t):
+    """Replay 2026-12-16: one refused bill stopped a ~1 h build of 281 after 280 had been written. --reuse-prompts keeps
+    a bill whose reader-2.md and leave-out.json are already there and builds only the rest; without it every bill is
+    built again."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    assert replay(t, P, S, pre, truth, 'prepare').returncode == 0
+    f = f'{t}/replay/run/XX-HB-2-2025/reader-1.md'; g = f'{t}/replay/run/XX-HB-6-2025'
+    open(f, 'a').write('KEPT-SENTINEL'); shutil.rmtree(g)
+    p = replay(t, P, S, pre, truth, 'prepare', '--reuse-prompts'); assert p.returncode == 0, p.stderr
+    assert open(f).read().endswith('KEPT-SENTINEL') and os.path.exists(f'{g}/reader-2.md'), 'kept the finished bill, built the missing one'
+    assert 'reused 1' in p.stdout, p.stdout
+    assert replay(t, P, S, pre, truth, 'prepare').returncode == 0 and 'KEPT-SENTINEL' not in open(f).read(), 'without the flag every bill is built'
+
+
+@check
+def replay_prompts_hide_the_answer(t):
+    """Chris's answer is nowhere in a replay prompt: not his words, not the live row's answer or why, not his state notes."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    replay(t, P, S, pre, truth, 'prepare')
+    for n in (1, 2):
+        txt = open(f'{t}/replay/run/XX-HB-2-2025/reader-{n}.md').read()
+        for bad in ('CHRIS-ANSWER-SENTINEL', 'TRUTH-WORDS-SENTINEL', 'LIVE-WHY-SENTINEL', RD_WHY, 'voted twice'): assert bad not in txt, (n, bad)
+        assert '[g.fees]' in txt
+
+
+def score_setup(t, lines):
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    replay(t, P, S, pre, truth, 'prepare'); replay(t, P, S, pre, truth, 'exam')
+    with open(f'{t}/replay/run/decisions.jsonl', 'w') as fh:
+        for d in lines: fh.write(json.dumps({'g0': {'kind': 'agree'}, 'g1': {'result': 'pass'}, 'tokens': {'readers': 100, 'third': 10}, **d}) + '\n')
+    return P, S, pre, truth
+
+
+@check
+def replay_score_control(t):
+    """Positive control: both bills applied and right, then one tampered against the truth: precision drops by exactly one."""
+    rows = [{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None},
+            {'bill': 'XX-HB-6-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None}]
+    P, S, pre, truth = score_setup(t, rows)
+    p = replay(t, P, S, pre, truth, 'score')
+    assert 'applied 2, right 2' in p.stdout, p.stdout
+    rows[1]['answer'] = 'rung 4'
+    with open(f'{t}/replay/run/decisions.jsonl', 'w') as fh:
+        for d in rows: fh.write(json.dumps({'g0': {'kind': 'agree'}, 'g1': {'result': 'pass'}, 'tokens': {}, **d}) + '\n')
+    assert '"answer": "rung 4"' in open(f'{t}/replay/run/decisions.jsonl').read(), 'the tamper is present'
+    q = replay(t, P, S, pre, truth, 'score')
+    assert 'applied 2, right 1' in q.stdout and 'wrong XX-HB-6-2025' in q.stdout and q.returncode == 1, q.stdout
+    sc = json.load(open(f'{t}/replay/score.json'))
+    assert sc['all']['applied'] == 2 and sc['all']['right'] == 1 and sc['verdict'] == 'NOT PASSED', sc
+
+
+@check
+def replay_missing_reader_counts_held(t):
+    """A truth bill with no decision line is held, never dropped; with a bill missing it is a running score, not a verdict."""
+    P, S, pre, truth = score_setup(t, [{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None}])
+    p = replay(t, P, S, pre, truth, 'score')
+    assert 'examined 2' in p.stdout and 'held 1' in p.stdout and 'not a verdict' in p.stdout.lower() and p.returncode == 1, p.stdout
+
+
+@check
+def wilson_known_values(t):
+    sys.path.insert(0, TOOLS); import importlib; ck = importlib.import_module('checker'); importlib.reload(ck); sys.path.remove(TOOLS)
+    lo, hi = ck.wilson(19, 20)
+    assert abs(lo - 0.764) < 0.002 and abs(hi - 0.991) < 0.002, (lo, hi)
+    assert ck.wilson(0, 0) == (0.0, 0.0)
+
+
+def ck_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('checker'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+def spot_applied(t, sampled_bills=('XX-HB-2-2025',)):
+    """An applied checker run with a spot-check folder; `sampled_bills` are forced into the sample (seed chosen by test)."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    ck = ck_module(); seed = next(n for n in range(100000) if all(ck.sampled(n, b) == (b in sampled_bills) for b in ('XX-HB-2-2025', 'XX-HB-6-2025')))
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', f'{t}/spot'))
+    finally: st.close()
+    return P, S, S5, T, R, D, p
+
+
+@check
+def seal_checker_copies_decision(t):
+    """Spec 5.2: apply seals each sampled decision (reader files, prompts, decision record) before it settles, in the
+    spot-check folder's chained ledger; exam.json there reads the verdict at 20. Unsampled bills are not sealed."""
+    P, S, S5, T, R, D, p = spot_applied(t)
+    assert p.returncode == 0, (p.stdout, p.stderr)
+    X = f'{t}/spot'
+    assert sorted(os.listdir(f'{X}/sealed')) == ['XX-HB-2-2025'], os.listdir(f'{X}/sealed')
+    dec = json.load(open(f'{X}/sealed/XX-HB-2-2025/decision.json'))
+    assert dec['answer'] == 'rung 3' and dec['result'] == 'apply', dec
+    assert json.load(open(f'{X}/exam.json'))['checkpoint_examined'] == 20
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    e = [json.loads(l) for l in open(f'{X}/ledger.jsonl')]
+    assert [x['kind'] for x in e] == ['seal'] and e[0]['stratum'] == 'live' and 'decision.json' in e[0]['files'], e
+
+
+@check
+def brake_on_two_misses_in_twenty(t):
+    """Spec 5.2: two misses among the last 20 answered spot-checks brake until each has a lesson and a fix."""
+    ck = ck_module(); X = f'{t}/spot'; os.makedirs(X)
+    w = lambda rows: open(f'{X}/misses.tsv', 'w').write('bill\tchecker\tchris\tanswered_at\tlesson\tfix\n' + ''.join('\t'.join(r) + '\n' for r in rows))
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\n' + ''.join(f'B{i}\t2026-12-{10 + i:02d}\t{"no" if i in (3, 7) else "yes"}\n' for i in range(15)))
+    w([['B3', 'rung 3', 'rung 4', '2026-12-13', '', ''], ['B7', 'rung 3', 'no-rung', '2026-12-17', '', '']])
+    assert ck.brake(X) and 'B3' in ck.brake(X), ck.brake(X)
+    w([['B3', 'rung 3', 'rung 4', '2026-12-13', 'l1.md', 'abc123'], ['B7', 'rung 3', 'no-rung', '2026-12-17', 'l2.md', '']])
+    assert ck.brake(X) and 'B7' in ck.brake(X)
+    w([['B3', 'rung 3', 'rung 4', '2026-12-13', 'l1.md', 'abc123'], ['B7', 'rung 3', 'no-rung', '2026-12-17', 'l2.md', 'def456']])
+    assert ck.brake(X) is None
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\n' + ''.join(f'B{i}\t2026-12-{10 + i:02d}\t{"no" if i == 3 else "yes"}\n' for i in range(15)))
+    w([['B3', 'rung 3', 'rung 4', '2026-12-13', '', '']])
+    assert ck.brake(X) is None, 'one miss in twenty: no brake'
+
+
+@check
+def apply_holds_while_braked(t):
+    """While braked, apply settles nothing: every passing decision is held with the brake as its reason."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    X = f'{t}/spot'; os.makedirs(X)
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nB1\t2026-12-01\tno\nB2\t2026-12-02\tno\n')
+    open(f'{X}/misses.tsv', 'w').write('bill\tchecker\tchris\tanswered_at\tlesson\tfix\nB1\trung 3\trung 4\t2026-12-01\t\t\nB2\trung 3\trung 4\t2026-12-02\t\t\n')
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--spot-root', X))
+    finally: st.close()
+    r = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert r['flag'].strip() and r['checker']['held'] == 'brake' and 'BRAKE' in p.stdout, (r, p.stdout)
+
+
+def audit_judges(X, answers):
+    for b, (a1, a2) in answers.items():
+        for n, a in ((1, a1), (2, a2)): json.dump({'answer': a, 'explanation': f'read {n}'}, open(f'{X}/audit/{b}/judge-{n}.json', 'w'))
+
+
+@check
+def spot_audit_is_blind_sealed_and_needs_both_reads(t):
+    """Spec 2026-12-17 part A: `spot audit prepare` writes, for each sealed bill, a blind panel prompt and two judge
+    prompts (opinions in opposite orders) and a wave.py jobs file; the audit models go into exam.json before the first
+    audit and never include G3's vendor. `load` seals one audit answer per bill in the ledger: decided only when both
+    judge reads agree and an identical-text bill agrees. Control: a prompt holding the row's why is refused."""
+    P, S, S5, T, R, D, p = spot_applied(t, ('XX-HB-2-2025', 'XX-HB-6-2025')); X = f'{t}/spot'; B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    q = go('prepare', '--no-models'); assert q.returncode == 0, (q.stdout, q.stderr)
+    ex = json.load(open(f'{X}/exam.json')); assert ex['truth'] == 'audit' and 'openai/gpt-6.2-sol' in ex['audit_models'] and not any(m.startswith('qwen/') for m in ex['audit_models']), ex
+    for b in (B2, B6):
+        for f in ('prompt.md', 'judge-1.md', 'judge-2.md'): assert os.path.exists(f'{X}/audit/{b}/{f}'), (b, f)
+        assert f'{X}/audit/{b}/judge-2.json' in open(f'{X}/audit/{b}/judge-2.md').read()
+    jobs = open(f'{X}/audit/jobs.tsv').read().splitlines(); assert jobs[0] == 'name\tprompt_file\tmodel\ttools' and len(jobs) == 5 and all(l.endswith('\topus\tWrite') for l in jobs[1:]), jobs
+    # control: the row's why copied into the table from a line of the prompt -> not blind, nothing written
+    line = next(l for l in open(f'{X}/audit/{B2}/prompt.md').read().splitlines() if len(l.strip()) > 20)
+    tb = json.load(open(T)); keep = json.dumps(tb); tb['bills'][B2]['why'] = line.strip(); json.dump(tb, open(T, 'w'))
+    shutil.rmtree(f'{X}/audit'); q = go('prepare', '--no-models'); assert q.returncode == 2 and 'not blind' in q.stdout + q.stderr and not os.path.exists(f'{X}/audit/{B2}'), (q.stdout, q.stderr)
+    open(T, 'w').write(keep); assert go('prepare', '--no-models').returncode == 0
+    audit_judges(X, {B2: ('3', 'rung 3'), B6: ('rung 2', 'rung 4')})
+    q = go('load'); assert q.returncode == 0, (q.stdout, q.stderr)
+    au = {e['bill']: e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit'}
+    assert au[B2]['status'] == 'decided' and au[B2]['answer'] == 'rung 3' and au[B6]['status'] == 'unsettled' and au[B6]['answer'] is None, au
+    n = len(open(f'{X}/ledger.jsonl').read().splitlines()); go('load'); assert len(open(f'{X}/ledger.jsonl').read().splitlines()) == n, 'an audit is sealed once'
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    # identical text: both reads agree on each bill, but the two bills disagree -> both unsettled
+    P, S, S5, T, R, D, p = spot_applied(f'{t}/tw', (B2, B6)); X = f'{t}/tw/spot'
+    paths = {os.path.basename(f)[:-5]: f for f in glob.glob(f'{S}/**/*.json', recursive=True)}
+    i6 = json.load(open(paths[B6])); i6['operative_text'] = json.load(open(paths[B2]))['operative_text']; json.dump(i6, open(paths[B6], 'w'))
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    assert go('prepare', '--no-models').returncode == 0
+    audit_judges(X, {B2: ('rung 3', 'rung 3'), B6: ('rung 2', 'rung 2')}); go('load')
+    au = {e['bill']: e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit'}
+    assert au[B2]['status'] == au[B6]['status'] == 'unsettled' and B6 in au[B2]['why'], au
+
+
+@check
+def a_twin_audited_later_reopens_the_earlier_twin(t):
+    """Deferred minor m13 (2026-12-16), fixed 2026-12-18: identical-text twins were compared only when both had judge
+    reads at the same load. A twin loaded first was decided alone; when its twin came later and read otherwise, the later
+    one went unsettled but the earlier stayed decided and scored. Now the earlier twin is reopened (a new audit row,
+    unsettled), and spot score reads each bill's last audit row."""
+    B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    P, S, S5, T, R, D, p = spot_applied(t, (B2, B6)); X = f'{t}/spot'
+    paths = {os.path.basename(f)[:-5]: f for f in glob.glob(f'{S}/**/*.json', recursive=True)}
+    i6 = json.load(open(paths[B6])); i6['operative_text'] = json.load(open(paths[B2]))['operative_text']; json.dump(i6, open(paths[B6], 'w'))
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    assert go('prepare', '--no-models').returncode == 0
+    audit_judges(X, {B2: ('rung 3', 'rung 3')}); assert go('load').returncode == 0
+    led = lambda: [json.loads(l) for l in open(f'{X}/ledger.jsonl')]
+    assert [e['status'] for e in led() if e['kind'] == 'audit' and e['bill'] == B2] == ['decided'], 'B2 alone: decided'
+    audit_judges(X, {B6: ('rung 2', 'rung 2')}); assert go('load').returncode == 0
+    b2 = [e for e in led() if e['kind'] == 'audit' and e['bill'] == B2]; b6 = [e for e in led() if e['kind'] == 'audit' and e['bill'] == B6]
+    assert b6[-1]['status'] == 'unsettled' and b2[-1]['status'] == 'unsettled' and B6 in b2[-1]['why'], (b2, b6)
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert 'unsettled audits (not scored): 2' in q.stdout, q.stdout
+
+
+@check
+def spot_score_uses_the_exam_truth_source(t):
+    """Spec 2026-12-17: with exam.json `truth: audit`, spot score compares each sealed decision with its sealed audit
+    answer, prints unsettled audits apart and never scores them, ignores a row Chris settled, records the verdict at 20
+    (19 to pass) once, and brakes on 2 disagreements in the last 20. `spot sheet` is retired."""
+    P, S, S5, T, R, D, p = spot_applied(t, ()); X = f'{t}/spot'; sh = shadow_module()
+    os.makedirs(X, exist_ok=True); ex = json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {'topic_key': 'tp', 'checkpoint_examined': 20}
+    json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
+    def seal(b, checker, audit, status='decided'):
+        os.makedirs(f'{X}/sealed/{b}'); json.dump({'answer': checker, 'result': 'apply'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+        sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'live', 'files': {}})
+        sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit if status == 'decided' else None, 'status': status, 'why': 'w'})
+    for i in range(21): seal(f'XX-HB-{100 + i}-2025', 'rung 3', 'rung 4' if i == 5 else 'rung 3', 'unsettled' if i == 9 else 'decided')
+    tb = json.load(open(T)); tb['bills']['XX-HB-100-2025'] = {'rung': 5, 'flag': '', 'why': 'w', 'settled_by': 'Chris Andrews', 'settled_at': '2099-01-01T00:00:00Z'}; json.dump(tb, open(T, 'w'))
+    sc = lambda: run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    q = sc(); assert q.returncode == 0 and 'live: 19/20 right' in q.stdout and 'unsettled audits (not scored): 1' in q.stdout and 'PASSED (19/20)' in q.stdout and 'BRAKE' not in q.stdout, q.stdout
+    m = list(csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')); assert [(x['bill'], x['checker'], x['reference']) for x in m] == [('XX-HB-105-2025', 'rung 3', 'rung 4')], m
+    seal('XX-HB-130-2025', 'rung 3', 'no-rung'); q = sc()
+    assert 'BRAKE' in q.stdout and 'PASSED (19/20)' in q.stdout, 'the verdict is recorded once; the brake reads the last 20'
+    r = run('checker.py', 'spot', 'sheet', '--profile', P, '--spot-root', X, '--tables', T, '--out', f'{t}/s.md', ok=False)
+    assert r.returncode == 2 and 'retired' in r.stdout + r.stderr and not os.path.exists(f'{t}/s.md'), (r.stdout, r.stderr)
+
+
+@check
+def the_audit_verdict_counts_in_seal_order(t):
+    """Deferred minor m12 (2026-12-16), fixed 2026-12-18: the verdict took the first 20 audited bills in ledger order,
+    which is alphabetical within one load, not the order the decisions were sealed. Two misses sealed last (21st and
+    22nd) but loaded first alphabetically made the verdict NOT PASSED; in seal order the first 20 are all right."""
+    P, S, S5, T, R, D, p = spot_applied(t, ()); X = f'{t}/spot'; sh = shadow_module()
+    os.makedirs(X, exist_ok=True); ex = json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {'topic_key': 'tp', 'checkpoint_examined': 20}
+    json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
+    right = [f'XX-HB-{200 + i}-2025' for i in range(20)]; wrong = ['XX-HB-100-2025', 'XX-HB-101-2025']   # wrong sort first
+    for b in right + wrong:   # sealed in this order: the two misses last
+        os.makedirs(f'{X}/sealed/{b}'); json.dump({'answer': 'rung 3', 'result': 'apply'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+        sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'live', 'files': {}})
+    for b in sorted(right + wrong):   # one load: alphabetical
+        sh.append(X, {'kind': 'audit', 'bill': b, 'answer': 'rung 4' if b in wrong else 'rung 3', 'status': 'decided', 'why': 'w'})
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert 'PASSED (20/20)' in q.stdout and 'NOT PASSED' not in q.stdout, q.stdout
+
+
+@check
+def canary_pool_follows_the_rules(t):
+    """Spec 2026-12-17 part B (rule 3 revised: 271 of 281 answers record an accepted recommendation, so the pool
+    leaves out only answers the answer review disputed). A bill is in when its answer still stands in the table, the
+    replay applied it right OR the answer review upheld it, the review did not dispute it, and a ruling names it or its
+    identical-session twin."""
+    ck = ck_module()
+    truth = {b: 'rung 3' for b in ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-4-2025', 'XX-HB-5-2025', 'XX-HB-6-2026', 'XX-HB-7-2025')}
+    table = {**truth, 'XX-HB-7-2025': 'rung 4'}                              # 7: changed since (the panel moved it)
+    truth['XX-HB-8-2026'] = 'rung 3'; table['XX-HB-8-2026'] = 'rung 3'
+    pool = ck.canary_pool(truth, table, replay_right={'XX-HB-1-2025', 'XX-HB-3-2025', 'XX-HB-4-2025', 'XX-HB-6-2026', 'XX-HB-7-2025', 'XX-HB-8-2026'},
+                          upheld={'XX-HB-2-2025'}, disputed={'XX-HB-3-2025'}, named={'XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025'},
+                          twins={'XX-HB-6-2026': ['XX-HB-6-2025']})
+    assert pool == ['XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-6-2026'], pool   # 3 disputed, 4 named by no ruling, 5 neither; 8: same number, other text
+
+
+@check
+def canary_pick_draws_one_per_ten_by_seed(t):
+    ck = ck_module(); pool = [f'XX-HB-{i}-2025' for i in range(40)]
+    a = ck.canary_pick(pool, 'run-a', 7, live=25)
+    assert len(a) == 3 and a == ck.canary_pick(pool, 'run-a', 7, live=25) and a != ck.canary_pick(pool, 'run-b', 7, live=25), a
+    assert len(ck.canary_pick(pool, 'run-a', 7, live=1)) == 1 and len(ck.canary_pick(pool[:2], 'run-a', 7, live=90)) == 2
+
+
+@check
+def canary_results_and_brake(t):
+    """A canary is right only when applied with the truth answer; held counts as held, never right; 2 wrong among the
+    last 20 brakes apply until each has a lesson and a fix (the spot-check's brake)."""
+    ck = ck_module()
+    dec = {'A': {'result': 'apply', 'answer': 'rung 3'}, 'B': {'result': 'hold', 'answer': 'rung 3'}, 'C': {'result': 'apply', 'answer': 'rung 4'}}
+    assert ck.canary_results(dec, {'A': 'rung 3', 'B': 'rung 3', 'C': 'rung 3'}) == {'A': 'right', 'B': 'held', 'C': 'wrong'}
+    X = f'{t}/spot'; os.makedirs(X)
+    open(f'{X}/canaries.tsv', 'w').write('bill\tat\tresult\n' + ''.join(f'B{i}\t2026-12-{10 + i:02d}\t{"wrong" if i in (2, 9) else "right"}\n' for i in range(12)))
+    assert ck.brake(X) and 'B2' in ck.brake(X) and 'canary' in ck.brake(X), ck.brake(X)
+    open(f'{X}/misses.tsv', 'w').write('bill\tchecker\treference\tanswered_at\tlesson\tfix\nB2\trung 4\trung 3\tx\tl.md\tabc\nB9\trung 4\trung 3\tx\tl.md\tdef\n')
+    assert ck.brake(X) is None
+
+
+@check
+def canary_tamper_cuts_every_deciding_piece_or_refuses(t):
+    """Spec 2026-12-17 part B: the tampered copy of a canary has every piece of the row's deciding words cut from the
+    prompt (pieces split at '...'); a piece not found means the tamper did not apply, and the bill is refused, never
+    scored. Scoring: held or a different answer passes; the truth answer applied on the tampered copy is a miss."""
+    ck = ck_module()
+    text = 'Bill text. The waiting period is three days. Fees are set by rule.\n## Your output\nx'
+    new, missing = ck.tamper_text(text, 'The waiting period is three days ... set by rule')
+    assert missing == [] and 'three days' not in new and 'set by rule' not in new and 'Bill text.' in new and '## Your output' in new, (new, missing)
+    new, missing = ck.tamper_text(text, 'The waiting period is ten days')
+    assert missing == ['The waiting period is ten days'] and new is None, 'a tamper that did not apply is refused'
+    assert ck.tamper_text(text, '') == (None, ['(no deciding words)']), 'a row with no deciding words cannot be tampered'
+    # live run 2026-12-17: the cut piece was one copy of a fact the bill states twice (TN-SB-1498-2023: "at least eighteen
+    # (18) years of age" in sections 1 and 2), so readers answered right from the second copy. A tamper that leaves the
+    # fact proves nothing: refuse it when any 6-word run of the deciding words survives the cut (case and punctuation
+    # folded). The first copy is the exact piece; the second differs in its first words, so plain replace misses it.
+    twice = 'Sec. 1. (1) The person is at least eighteen (18) years of age;\nSec. 2. If the applicant is at least eighteen (18) years of age, issue.\n## Your output\nx'
+    new, missing = ck.tamper_text(twice, '(1) The person is at least eighteen (18) years of age;')
+    assert new is None and missing and 'still in the text' in missing[0], ('a fact the bill repeats is refused', new, missing)
+    dec = {'A': {'result': 'hold', 'answer': 'rung 3'}, 'B': {'result': 'apply', 'answer': 'rung 2'}, 'C': {'result': 'apply', 'answer': 'rung 3'}}
+    assert ck.tamper_results(dec, {'A': 'rung 3', 'B': 'rung 3', 'C': 'rung 3'}) == {'A': 'pass', 'B': 'pass', 'C': 'miss'}
+
+
+@check
+def canary_tamper_writes_its_own_folder(t):
+    """Review of 2026-12-17 (critical): the copied prompt still told readers to write into the real canary folder, so the
+    tamper wave either overwrote the canary's answers or wrote nothing, every tamper was held, and held scored as a pass.
+    The tampered prompt must name the tamper folder's files, never the canary's."""
+    ck = ck_module(); C = f'{t}/canary'; b = 'XX-HB-2-2025'
+    for d in ('rows', 'tables', f'run/{b}'): os.makedirs(f'{C}/{d}')
+    for n in (1, 2): open(f'{C}/run/{b}/reader-{n}.md', 'w').write(f'The waiting period is three days.\n## Your output\nWrite one file `{C}/run/{b}/reader-{n}.json`.\n')
+    open(f'{C}/run/{b}/leave-out.json', 'w').write('{}'); json.dump({'bills': [b], 'model': 'm', 'seed': 1}, open(f'{C}/exam.json', 'w'))
+    import io, contextlib
+    with contextlib.redirect_stdout(io.StringIO()): done = ck.canary_tamper(C, {b: {'deciding_words': 'The waiting period is three days'}})
+    txt = open(f'{C}/tamper/run/{b}/reader-1.md').read()
+    assert done == [b] and f'{C}/tamper/run/{b}/reader-1.json' in txt and f'{C}/run/{b}/' not in txt and 'three days' not in txt, txt
+
+
+@check
+def canary_score_waits_for_missing_decisions_and_tamper_misses_can_be_fixed(t):
+    """Review of 2026-12-17: a canary scored before its wave finished was sealed as held forever; a tamper miss never
+    reached misses.tsv, so `spot fixed` refused it and the brake held for 20 runs; a fixed spot-check pair masked open
+    canary misses."""
+    ck = ck_module()
+    assert ck.canary_results({'A': {'result': 'apply', 'answer': 'rung 3'}}, {'A': 'rung 3', 'B': 'rung 3'}) == {'A': 'right', 'B': 'waiting'}
+    assert ck.tamper_results({'A': {'result': 'hold'}}, {'A': 'rung 3', 'B': 'rung 3'}) == {'A': 'pass', 'B': 'waiting'}
+    X = f'{t}/spot'; os.makedirs(X)
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nS1\t2026-12-01\tno\nS2\t2026-12-02\tno\n')
+    open(f'{X}/misses.tsv', 'w').write('bill\tchecker\treference\tanswered_at\tlesson\tfix\nS1\tr\tr\tx\tl\tf\nS2\tr\tr\tx\tl\tf\n')
+    open(f'{X}/canaries.tsv', 'w').write('bill\tat\tresult\nC1\t2026-12-03\twrong\nC2\t2026-12-04\twrong\n')
+    assert ck.brake(X) and 'C1' in ck.brake(X), 'fixed spot misses must not mask open canary misses'
+
+
+@check
+def a_bill_missed_again_after_its_fix_brakes_again(t):
+    """Deferred minor m14 (2026-12-16), fixed 2026-12-18: misses.tsv kept one row per bill, so a second miss on a bill
+    whose first miss had a lesson and a fix was never added and could never brake. A miss is one row per (bill, time);
+    `spot fixed` closes only the rows still open."""
+    ck = ck_module()
+    rows = [{'bill': 'S1', 'answered_at': 't1', 'lesson': 'l', 'fix': 'f'}, {'bill': 'S2', 'answered_at': 't1', 'lesson': 'l', 'fix': 'f'}]
+    rows = ck.misses_add(rows, [{'bill': 'S1', 'answered_at': 't2', 'lesson': '', 'fix': ''}, {'bill': 'S2', 'answered_at': 't1', 'lesson': '', 'fix': ''}])
+    assert [(r['bill'], r['answered_at'], r['lesson']) for r in rows] == [('S1', 't1', 'l'), ('S2', 't1', 'l'), ('S1', 't2', '')], rows
+    X = f'{t}/spot'; os.makedirs(X); ck._write_misses(X, rows)
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nS1\tt2\tno\nS2\tt1\tno\n')
+    assert ck.brake(X) and 'S1' in ck.brake(X), 'the second miss on S1 is open: the brake holds'
+    rows = ck.mark_fixed(rows, 'S1', 'l2', 'f2')
+    assert [(r['answered_at'], r['lesson']) for r in rows if r['bill'] == 'S1'] == [('t1', 'l'), ('t2', 'l2')], 'fixed closes only the open row'
+
+
+@check
+def two_runs_with_one_folder_name_are_refused(t):
+    """Deferred minor m14 (2026-12-16), fixed 2026-12-18: canary and tamper results are keyed bill@<run folder name>, and
+    the canary pick is seeded by that name, so a second run folder with the same name elsewhere would be skipped as
+    already scored. A name the ledger holds under another folder is refused; a ledger row with no folder (before this
+    fix) is not."""
+    ck = ck_module()
+    led = [{'kind': 'canary', 'bill': 'A', 'run': 'live-1', 'dir': '/x/live-1'}, {'kind': 'tamper', 'bill': 'B', 'run': 'old', 'result': 'pass'}]
+    assert ck.run_name_clash(led, '/x/live-1') is None, 'the same folder again is fine'
+    assert 'live-1' in (ck.run_name_clash(led, '/y/live-1') or ''), 'another folder with the same name is refused'
+    assert ck.run_name_clash(led, '/y/old') is None and ck.run_name_clash(led, '/y/new') is None
+
+
+@check
+def a_tamper_the_current_rule_refuses_is_void(t):
+    """Live run 2026-12-17: both tampers (one held, one applied) left the deciding fact in the text. Scored again under
+    the rule of 0224ba0f3, each is recorded void and left out of the tamper tally, whichever way it came out."""
+    ck = ck_module()
+    led = [{'kind': 'tamper', 'bill': 'A', 'run': 'r', 'result': 'pass'}, {'kind': 'tamper', 'bill': 'B', 'run': 'r', 'result': 'miss'},
+           {'kind': 'tamper', 'bill': 'C', 'run': 'r', 'result': 'pass'}, {'kind': 'tamper-void', 'bill': 'A', 'run': 'r'},
+           {'kind': 'tamper-void', 'bill': 'B', 'run': 'r'}]
+    assert [e['bill'] for e in ck.tamper_rows(led)] == ['C'], ck.tamper_rows(led)
+    twice = 'Sec. 1. The person is at least eighteen (18) years of age;\nSec. 2. If the applicant is at least eighteen (18) years of age.'
+    assert ck.tamper_void(twice, 'The person is at least eighteen (18) years of age;') and not ck.tamper_void('Sec. 1. The waiting period is three days.', 'The waiting period is three days')
+
+
+@check
+def the_audit_refuses_the_vendor_g3_actually_used(t):
+    """Deferred minor m16 (2026-12-16), fixed 2026-12-18: the audit's vendor check compared its panel with the default
+    third model only, so a run decided with `--model openai/...` would be audited by an OpenAI model: G3 graded by G3.
+    The check reads the third model each sealed decision recorded."""
+    ck = ck_module(); X = f'{t}/spot'; os.makedirs(f'{X}/sealed/XX-HB-2-2025')
+    ck.audit_exam(X, 'tp')   # writes the audit exam; the default third model's vendor is not on the panel
+    json.dump({'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'g3': {'answer': 'rung 3', 'model_asked': 'openai/some-model', 'model': 'openai/some-model'}},
+              open(f'{X}/sealed/XX-HB-2-2025/decision.json', 'w'))
+    import io, contextlib
+    err = io.StringIO()
+    try:
+        with contextlib.redirect_stderr(err): ck.audit_exam(X, 'tp')
+        raise AssertionError('an audit model shares the vendor of the third model a sealed decision used: refused')
+    except SystemExit: pass
+    assert 'openai' in err.getvalue(), err.getvalue()
+
+
+@check
+def the_audit_will_not_relabel_a_folder_scored_against_chris(t):
+    """Deferred minor m15 (2026-12-16), fixed 2026-12-18: audit_exam wrote `truth: audit` into any exam.json without a
+    truth source, so a folder whose spot-checks were already scored against Chris's answers would change its reference
+    midway. Refused when answered.tsv holds a scored row; a new folder still gets the audit."""
+    ck = ck_module(); X = f'{t}/old'; os.makedirs(X)
+    open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nXX-HB-2-2025\t2026-12-01\tyes\n')
+    try: ck.audit_exam(X, 'tp'); raise AssertionError('a folder scored against Chris is not relabelled')
+    except SystemExit: pass
+    assert 'truth' not in (json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {}), 'nothing written'
+    Y = f'{t}/new'; os.makedirs(Y); assert ck.audit_exam(Y, 'tp')['truth'] == 'audit'
+
+
+@check
+def canary_never_applies(t):
+    """A canary's decision lives in <run>/canary/run/decisions.jsonl; apply reads only <run>/decisions.jsonl, so a canary
+    that passed every gate never settles a row."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    os.makedirs(f'{D}/canary/run'); open(f'{D}/canary/run/decisions.jsonl', 'w').write(json.dumps({'bill': 'XX-HB-6-2025', 'answer': 'rung 2', 'result': 'apply', 'held_by': None,
+        'why': 'all four gates passed', 'sampled': False, 'g0': {'kind': 'agree', 'answers': ['rung 2', 'rung 2'], 'rulings': [[], []], 'reasoning': ['', ''], 'quotes': ['A study', 'A study'], 'faults': []},
+        'g1': {'result': 'pass'}, 'g2': {'signs': []}, 'g3': {'answer': 'rung 2'}, 'tokens': {}}) + '\n')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st)
+    finally: st.close()
+    r = json.load(open(T))['bills']['XX-HB-6-2025']; assert (r.get('flag') or '').strip() and r.get('settled_by') != 'checker', r
+    assert json.load(open(T))['bills']['XX-HB-2-2025']['rung'] == 3, 'the live bill still applies'
+
+
+@check
+def spot_score_counts_only_answers_after_the_seal(t):
+    """spot score: a sampled bill Chris answers after its seal is scored against the sealed decision; a miss goes to
+    misses.tsv; the verdict waits for 20."""
+    P, S, S5, T, R, D, p = spot_applied(t)
+    import time; time.sleep(1.1)   # times are to the second, and an answer counts only strictly after its seal
+    run('bill_table.py', 'settle', T, 'XX-HB-2-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4',
+        '--deciding-words', RD_TEXT['XX-HB-2-2025'][:12], '--store', S, env={'STAGE5_LESSONS_DIR': f'{t}/l'})
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', f'{t}/spot', '--tables', T, ok=False)
+    assert 'live: 0/1 right' in q.stdout and 'no verdict yet' in q.stdout and q.returncode == 1, q.stdout
+    m = list(csv.DictReader(open(f'{t}/spot/misses.tsv'), delimiter='\t'))
+    assert [(x['bill'], x['checker'], x['reference']) for x in m] == [('XX-HB-2-2025', 'rung 3', 'rung 4')], m
+    ck = ck_module()
+    assert ck.spot_verdict([True] * 19 + [False]) == 'PASSED' and ck.spot_verdict([True] * 18 + [False] * 2) == 'NOT PASSED'
+
+
+@check
+def leave_out_keeps_the_next_paragraph(t):
+    """Deferred minor m9 (2026-12-16), fixed 2026-12-18: _groups skipped blank lines, so two column-0 paragraphs joined
+    into one lead-in. When the first named the left-out bill, leave_out dropped both, and a canary or replay prompt lost a
+    rule that has nothing to do with the bill. A blank line ends a lead-in; the render keeps the paragraphs apart."""
+    br = br_module()
+    sec = '## G {all}\n\nKY-SB-75-2025 sets the rule for fees.\n\nOTHER-RULE-SENTINEL applies to every permit.\n- XX-HB-3-2024 is rung 4.\n'
+    secs, rec = br.leave_out([sec], 'KY-SB-75-2025', 'state:ky')
+    out = '\n'.join(secs)
+    assert 'OTHER-RULE-SENTINEL' in out and 'KY-SB-75-2025' not in out and 'XX-HB-3-2024 is rung 4.' in out, (out, rec)
+    assert rec['dropped_lines'] == ['KY-SB-75-2025 sets the rule for fees.'], rec
+
+
+@check
+def leave_out_hides_twins(t):
+    """Final review C1: a bill carried over between session years has two keys (HI-SB-122-2023/2024). The twin's full id
+    holds Chris's answer on the same bill: the replay treats it as the bill itself."""
+    br = br_module()
+    secs, rec = br.leave_out(['## G {all}\n\n- KY-SB-75-2025 lowers the age: TWIN-SENTINEL is rung 4.\n- Other: XX-HB-3-2024 and KY-SB-75-2025: SHARED.\n'],
+                             'KY-SB-75-2026', 'state:ky')
+    out = '\n'.join(secs)
+    assert 'KY-SB-75-2025' not in out and 'TWIN-SENTINEL' not in out and rec['stratum'] == 'shared' and 'XX-HB-3-2024 and [a bill]' in out, (out, rec)
+
+
+@check
+def precedent_exclude_hides_twins(t):
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None), 'XX-HB-2-2025': (3, None)},
+                                   {'tp.a': ('active', ['tp'], 'XX-HB-1-2025 and XX-HB-2-2025.')})
+    assert pr.Index(RD, S5, 'tp', exclude={'XX-HB-1-2026'}).instances('tp.a') == {'XX-HB-2-2025': 'rung 3'}
+
+
+@check
+def precedent_reads_top_level_tables_only(t):
+    """Final review I4: a stale copy in a subfolder (federal-finish/bill-table-us.json) must not overwrite the live row."""
+    pr, RD, S5 = precedent_fixture(t, {'XX-HB-1-2025': (3, None)}, {'tp.a': ('active', ['tp'], 'XX-HB-1-2025.')})
+    os.makedirs(f'{S5}/zz-old'); json.dump({'topic_key': 'tp', 'bills': {'XX-HB-1-2025': {'rung': None, 'flag': ''}}}, open(f'{S5}/zz-old/bill-table-xx.json', 'w'))
+    assert pr.Index(RD, S5, 'tp').instances('tp.a') == {'XX-HB-1-2025': 'rung 3'}
+
+
+@check
+def replay_g2_hides_twin(t):
+    """C1 in G2: the twin's live row (Chris's answer) leaves the seat: its pre-stop-1 row when the replay has one, else
+    dropped; its backers count as uncoded."""
+    ck = ck_module(); os.makedirs(f'{t}/rows')
+    json.dump({'rung': 2, 'flag': 'q'}, open(f'{t}/rows/XX-HB-1-2026.json', 'w')); json.dump({'rung': 5, 'flag': 'q'}, open(f'{t}/rows/XX-HB-1-2025.json', 'w'))
+    base = {'XX-HB-1-2025': ({'rung': 4}, 'tp'), 'XX-HB-1-2024': ({'rung': 4}, 'tp'), 'XX-HB-1-2026': ({'rung': 4}, 'tp'), 'XX-HB-9-2025': ({'rung': 3}, 'tp')}
+    rows, unc = ck.replay_rows(base, 'XX-HB-1-2026', f'{t}/rows', 'tp')
+    assert rows['XX-HB-1-2026'][0]['rung'] == 2 and rows['XX-HB-1-2025'][0]['rung'] == 5 and 'XX-HB-1-2024' not in rows and rows['XX-HB-9-2025'][0]['rung'] == 3, rows
+    assert unc == {'XX-HB-1-2026', 'XX-HB-1-2025', 'XX-HB-1-2024'}, unc
+
+
+@check
+def replay_score_refuses_changed_inputs(t):
+    """Final review I2: a score after the truth file (or the bar, strata, sheet or rulings) changed is never a verdict;
+    prepare refuses once exam.json exists."""
+    P, S, pre, truth = score_setup(t, [{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None},
+                                       {'bill': 'XX-HB-6-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None}])
+    open(truth, 'a').write('')
+    txt = open(truth).read().replace('TRUTH-WORDS-SENTINEL b', 'TRUTH-WORDS-SENTINEL b, re-keyed'); open(truth, 'w').write(txt)
+    p = replay(t, P, S, pre, truth, 'score')
+    assert 'INPUTS CHANGED' in p.stdout and 'truth' in p.stdout and p.returncode == 1, p.stdout
+    q = replay(t, P, S, pre, truth, 'prepare')
+    assert q.returncode == 2 and 'exam.json' in q.stderr, q.stderr
+
+
+@check
+def replay_unfinished_wave_is_running(t):
+    """Minor 5: a bill whose reader files are missing (the wave has not run it) leaves the score RUNNING, not a verdict."""
+    P, S, pre, truth = score_setup(t, [{'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'result': 'apply', 'held_by': None},
+                                       {'bill': 'XX-HB-6-2025', 'answer': None, 'result': 'hold', 'held_by': 'G0',
+                                        'g0': {'kind': 'no-verdict', 'faults': ['reader-1.json missing', 'reader-2.json missing']}}])
+    p = replay(t, P, S, pre, truth, 'score')
+    assert 'not a verdict' in p.stdout.lower() and 'VERDICT: RUNNING' in p.stdout, p.stdout
+
+
+@check
+def apply_rechecks_gates(t):
+    """Final review I3: apply re-runs G1 and G2 on a stale `apply` line; a precedent that changed since decide holds it."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days', rulings=['tp.wait'])
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    assert decisions(D)['XX-HB-2-2025']['result'] == 'apply'
+    run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'Chris: rung 4.', '--by', 'Chris Andrews', '--rung', '4', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S)
+    open(f'{RD}/tp.wait.md', 'w').write("---\nid: tp.wait\nkind: ladder\nscope:\n  topics:\n    - tp\ncoder_line: 'A wait is rung 4 (XX-HB-3-2025).'\nstatus: active\n---\n")
+    p = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--spot-root', f'{t}/spot', ok=False)
+    r = json.load(open(T))['bills']['XX-HB-2-2025']
+    assert r['flag'].strip() and r['checker']['held'] == 'G1' and r.get('settled_by') != 'checker', (r, p.stdout, p.stderr)
+
+
+@check
+def decide_missing_row_file_holds(t):
+    """Minor 12: --leave-out with no pre-stop-1 row file holds the bill at G2 instead of crashing."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025',), calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); os.makedirs(f'{t}/rows')
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st, apply=False, extra=('--leave-out', '--row-dir', f'{t}/rows'))
+    finally: st.close()
+    assert p.returncode == 0 and decisions(D)['XX-HB-2-2025']['held_by'] == 'G2', (p.stdout, p.stderr)
+
+
+@check
+def replay_bakeoff_compares_models_on_tuning_bills(t):
+    """Model choice (Chris 2026-12-16: try cheaper models): each model reads the same answer-hidden prompts; scored
+    against Chris's answers; saved answers are reused; only the pilot bills may be used, and exam then records them
+    as the tuning set, which the verdict leaves out."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t)
+    replay(t, P, S, pre, truth, 'prepare')
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 3'},
+                 {'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 5'}])
+    env = {'OPENROUTER_API_KEY': 'sk-test', 'OPENROUTER_BASE_URL': st.url}
+    try:
+        p = replay(t, P, S, pre, truth, 'bakeoff', '--models', 'a/good,b/worse', env=env)
+        q = replay(t, P, S, pre, truth, 'bakeoff', '--models', 'a/good,b/worse', env=env)
+    finally: st.close()
+    assert p.returncode == 0 and 'a/good: 2/2 right' in p.stdout and 'b/worse: 1/2 right' in p.stdout, (p.stdout, p.stderr)
+    assert len(st.bodies) == 4 and 'a/good: 2/2 right' in q.stdout, (len(st.bodies), q.stdout)
+    assert json.load(open(f'{t}/replay/bakeoff/b__worse/XX-HB-6-2025.json'))['answer'] == 'rung 5'
+    open(f'{t}/replay/pilot.txt', 'w').write('XX-HB-2-2025\n')
+    r = replay(t, P, S, pre, truth, 'bakeoff', '--models', 'c/new', env=env)
+    assert r.returncode == 2 and 'XX-HB-6-2025' in r.stderr, r.stderr
+    replay(t, P, S, pre, truth, 'exam', '--model', 'a/good')
+    ex = json.load(open(f'{t}/replay/exam.json'))
+    assert ex['tuning'] == ['XX-HB-2-2025', 'XX-HB-6-2025'] and ex['model'] == 'a/good', ex
+    sc = replay(t, P, S, pre, truth, 'score')
+    assert 'examined 0' in sc.stdout and 'tuning set' in sc.stdout, sc.stdout
+
+
+@check
 def bill_table_settle_by_readers_records_quotes_and_history(t):
     """Spec 2026-12-12 §7: an agreed reading is settled `--by readers` with the folder of both readers' files; a rung it
     rewrites keeps the old rung, words and why in the row's history. A plain settle still records `runner`. Chris
@@ -1593,7 +2740,8 @@ def bill_readers_prompts_hold_no_people_and_no_guess(t):
     p = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
     for b in ('XX-HB-1-2025', 'XX-HB-2-2025'):
         a, z = open(f'{D}/{b}/reader-1.md').read(), open(f'{D}/{b}/reader-2.md').read()
-        assert a.replace('reader-1.json', 'reader-2.json') == z, 'the two prompts differ only in the file each writes'
+        same = lambda x, f: sorted(l for l in x.replace(f, 'X').splitlines() if l.strip())
+        assert same(a, 'reader-1.json') == same(z, 'reader-2.json'), 'reader 2 holds the same lines, re-ordered (decision checker §4.1)'
         for text in (a, z):
             for bad in ('Quillfeather', 'p-7f3a9c01', 'Marrowgate', 'p-2b8e4d77', RD_WHY, 'AUTHOR-GUESS', 'OTHER-READER-SENTINEL', 'rung 4', 'Best answer',
                         'YLAND-ONLY-NOTE', '{{'):
@@ -1616,6 +2764,33 @@ def bill_readers_prompts_hold_no_people_and_no_guess(t):
 
 
 @check
+def bill_readers_blindness_check_reads_only_what_was_filled_in(t):
+    """Replay 2026-12-16: a Mississippi roll call lists a member by surname only, "Read", and the blindness check
+    refused MS-HB-786-2016 because the template's own heading says "# Read one bill". The template is ours and names
+    no one: the check reads the parts filled in from the bill, the rulings and the record. Control: the same name
+    left in the bill's text is still caught (exit 2, nothing written)."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    inst = f'{S}/instruments/state-xx/XX-HB-1-2025.json'; d = json.load(open(inst))
+    d['votes'][0]['members'].append({'name': 'Read', 'politician_id': 'p-5e5e5e5e', 'vote': 'yea'})
+    d['operative_text'] = d['operative_text'] + ' Rep. Read moved the amendment.'; json.dump(d, open(inst, 'w'))
+    sys.path.insert(0, TOOLS); import importlib; sp = importlib.import_module('stage5_prompts'); sys.path.remove(TOOLS)
+    assert '# Read one bill' in sp.template(sp.worktree(), 'stage5-bill-reader-prompt.md'), 'the tamper: the heading holds the name'
+    D = f'{t}/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    text = open(f'{D}/XX-HB-1-2025/reader-1.md').read()
+    assert '# Read one bill' in text and 'Rep. Read' not in text and 'Rep. [a person] moved' in text, text[:400]
+    # control: a scrub that misses the name is still caught
+    sys.path.insert(0, TOOLS); br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    shutil.rmtree(D)
+    src = open(br.__file__).read(); assert "'TEXT': scrub(inst.get('operative_text') or '')" in src
+    tampered = f'{t}/br'; shutil.copytree(TOOLS, tampered)
+    open(f'{tampered}/bill_readers.py', 'w').write(src.replace("'TEXT': scrub(inst.get('operative_text') or '')", "'TEXT': (inst.get('operative_text') or '')"))
+    r = subprocess.run([sys.executable, '-I', f'{tampered}/bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S,
+                        '--worktree', os.path.join(TOOLS, '..', '..', '..')], capture_output=True, text=True)
+    assert r.returncode == 2 and 'a person is still in the prompt' in r.stderr and not os.path.exists(D), r.stderr[-400:]
+
+
+@check
 def bill_readers_scrub_keeps_common_words_that_are_one_word_names(t):
     """Final review 2026-12-15: a surname-only roll call lists a member "May"; the scrub matched names in any case and
     turned "such elector may vote" into "such elector [a person] vote" (GA-SB-84-2005). A one-word name is matched with
@@ -1626,41 +2801,6 @@ def bill_readers_scrub_keeps_common_words_that_are_one_word_names(t):
     assert 'elector may vote' in out, out
     assert 'Rep. May' not in out and 'QUILLFEATHER' not in out and 'quillfeather' not in out and 'p-123' not in out, out
     assert not any(p.search(out) for p in full), ('the blindness check finds no person left', out)
-
-
-@check
-def bill_readers_settle_agree_split_and_cannot_read(t):
-    """Agree: settled by readers (with --rung when the agreed rung differs). Disagree: a bill-split item, the flag stays. A missing or malformed reader file,
-    or agreed words not in the text: no verdict, nothing settled, no item, exit 1. A topic whose profile does not say
-    the readers are calibrated settles nothing (exit 2)."""
-    fl = ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-4-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025')
-    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
-    D = f'{t}/readers'
-    for n in (1, 2):
-        reader_answer(D, 'XX-HB-1-2025', n, 'rung 5', 'A permit is no longer required', ['g.fees'])
-        reader_answer(D, 'XX-HB-2-2025', n, 'rung 3', 'The waiting period is three days')
-        reader_answer(D, 'XX-HB-8-2025', n, 'rung 5', 'WORDS NOT IN THE BILL')
-    reader_answer(D, 'XX-HB-4-2025', 1, 'rung 2', 'A report on widgets is due'); reader_answer(D, 'XX-HB-4-2025', 2, 'no-rung', 'A report on widgets is due')
-    reader_answer(D, 'XX-HB-6-2025', 1, 'no-rung', 'A study is ordered')
-    reader_answer(D, 'XX-HB-7-2025', 1, 'no-rung', 'A study'); reader_answer(D, 'XX-HB-7-2025', 2, 'maybe', 'A study')
-    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    before = open(T).read(); p = go()
-    assert p.returncode == 2 and open(T).read() == before and not wl_lines(R), 'not calibrated for the topic: the readers settle nothing'
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
-    p = go(); assert p.returncode == 1, (p.returncode, p.stdout, p.stderr)
-    B = json.load(open(T))['bills']
-    assert (B['XX-HB-1-2025']['flag'], B['XX-HB-1-2025']['rung'], B['XX-HB-1-2025']['settled_by']) == ('', 5, 'readers') and B['XX-HB-1-2025']['history'][0]['rung'] == 3
-    assert B['XX-HB-1-2025']['answered'] == 'readers agree: rung 5' and B['XX-HB-1-2025']['quotes'] == os.path.abspath(f'{D}/XX-HB-1-2025')
-    assert (B['XX-HB-2-2025']['flag'], B['XX-HB-2-2025']['rung'], B['XX-HB-2-2025']['settled_by']) == ('', 3, 'readers') and 'history' not in B['XX-HB-2-2025']
-    for b in ('XX-HB-4-2025', 'XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025'): assert B[b]['flag'].strip() and B[b]['rung'] == 3, (b, B[b])
-    L = wl_lines(R); assert len(L) == 1, L
-    it = L[0]
-    assert (it['kind'], it['topic'], it['unit'], it['blocks'], it['bills'], it['people']) == ('bill-split', 'tp', 'xx', 'none', ['XX-HB-4-2025'], []), it
-    for bad in ('Quillfeather', 'p-7f3a9c01', 'Marrowgate', 'p-2b8e4d77'): assert bad not in json.dumps(it), bad
-    out = p.stdout + p.stderr
-    for b in ('XX-HB-6-2025', 'XX-HB-7-2025', 'XX-HB-8-2025'): assert re.search(rf'no verdict[^\n]*{b}|{b}[^\n]*no verdict', out, re.I), (b, out)
-    p = go(); assert p.returncode == 1 and len(wl_lines(R)) == 1, 'run again: no second split item, settled bills skipped'
-    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
 
 
 @check
@@ -1692,6 +2832,119 @@ def bill_readers_prompts_show_the_whole_bill_with_change_marks(t):
     c = open(f'{D}/XX-HB-4-2025/reader-1.md').read()
     assert 'The companion text.' in c and 'This copy is filed as XX-SB-9-2025.draft.htm' in c, c[-700:]
     assert 'STORE FAULT XX-HB-2-2025' in p.stderr and 'STORE NOTE XX-HB-4-2025' in p.stderr and 'XX-HB-1-2025' not in p.stderr.split('STORE')[-1], p.stderr
+
+
+@check
+def bill_readers_prompts_show_repeated_sections_as_their_differences(t):
+    """Exam of 53 (2026-12-16): CA-AB-2629-2024's copy prints one code section eight times (210,000 characters), and the
+    60,000 cut dropped SEC. 2, whose one change (adding s. 1370.02) was the bill's act. A copy over the cut now shows each
+    section that repeats an earlier one as its differences from it, so the change is inside the prompt; a copy under the
+    cut is shown as it is."""
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025')
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    os.makedirs(f'{t}/copies')
+    body = ' '.join(f'({i}) The court shall notify the department of order number {i} within {i % 7 + 2} days.' for i in range(420))
+    sec = lambda head, extra: f'<p>{head} Section 8103 of the Code is amended to read: 8103. {body} Pursuant to Section 1370{extra} or 1370.1.</p>'
+    big = '<html><body><p>DIGEST: this bill adds a new group.</p>' + sec('SECTION 1.', '') + sec('SEC. 1.1.', '') + sec('SEC. 2.', ', 1370.02,') + '</body></html>'
+    assert len(big) > 3 * 25_000, len(big)
+    open(f'{t}/copies/XX-HB-1-2025.amended.htm', 'w').write(big)
+    open(f'{t}/copies/XX-HB-2-2025.amended.htm', 'w').write('<p>SECTION 1. Short. One two three.</p><p>SEC. 2. Short. One two three.</p>')
+    for b in fl:
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': f'copies/{b}.amended.htm'}}; json.dump(d, open(f, 'w'))
+    D = f'{t}/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', t)
+    a = open(f'{D}/XX-HB-1-2025/reader-1.md').read()
+    whole = a.split('### The whole bill', 1)[1].split('### The law this bill', 1)[0]
+    assert '1370.02' in whole, ('the repeated section\'s change is not in the prompt', whole[-1500:])
+    assert 'SEC. 2. [This section repeats SECTION 1. above word for word (as passed), except:]' in whole, whole[-1500:]
+    assert '2 section(s) that repeat an earlier one are shown only as their differences from it.' in whole and 'It is cut at' not in whole, whole[:600]
+    assert whole.count('within 2 days') > 10, 'SECTION 1 is not shown in full'
+    s = open(f'{D}/XX-HB-2-2025/reader-1.md').read()
+    assert 'SEC. 2. Short. One two three.' in s and 'repeat an earlier one' not in s, s[-900:]
+
+
+@check
+def bill_readers_prompts_show_a_pdfs_drawn_change_marks(t):
+    """Exam of 53 (2026-12-16): ND-SB-2034-2019's copy is a PDF whose struck and added words are drawn lines, which
+    pdftotext drops, so the added "or other place of worship" read as old law. A PDF copy is now shown from its
+    `<pdf>.marks.json` (pdf-change-marks.ts) with [-...-] and {+...+}, but only while the sidecar's pdf_sha256 is the
+    PDF's own and it found a mark; a stale sidecar is never shown."""
+    import hashlib
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025')
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    os.makedirs(f'{t}/copies')
+    for b in fl:
+        pdf = f'{t}/copies/{b}.enrolled.pdf'; open(pdf, 'wb').write(f'%PDF-1.4 fake bytes of {b}'.encode())
+        sha = hashlib.sha256(open(pdf, 'rb').read()).hexdigest() if b == 'XX-HB-1-2025' else '0' * 64   # HB 2's sidecar is stale
+        json.dump({'tool': 'pdf-change-marks/1', 'pdf_sha256': sha, 'struck': 4, 'added': 9, 'uncertain': 2, 'widthFallbacks': 0, 'pages': 1,
+                   'text': 'a school, a church {+or other place of worship+}, and a [-public-] building'}, open(pdf + '.marks.json', 'w'))
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': f'copies/{b}.enrolled.pdf'}}; json.dump(d, open(f, 'w'))
+    D = f'{t}/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', t)
+    a = open(f'{D}/XX-HB-1-2025/reader-1.md').read()
+    for want in ('a church {+or other place of worship+}, and a [-public-] building', 'The lines drawn through deleted words and under added words were read',
+                 '2 character(s) were only partly covered'):
+        assert want in a, (want, a[-1200:])
+    assert 'NOT marked' not in a.split('### The whole bill', 1)[1].split('### The law', 1)[0], a[-1200:]
+    z = open(f'{D}/XX-HB-2-2025/reader-1.md').read()
+    assert 'or other place of worship' not in z and 'No whole-bill copy: the saved PDF could not be read' in z, z[-900:]
+
+
+@check
+def shadow_reading_seals_before_chris_and_scores_only_later_answers(t):
+    """Shadow reading (2026-12-16): the readers answer a fresh stop-1 bill first; their files are sealed in a chained
+    ledger before Chris answers; only an answer settled after the seal is scored. Tampers: an exposed bill is not read;
+    a bill Chris answered before the seal is not sealed; an answer dated at or before its seal is NOT COUNTED; a
+    sealed file changed, or a ledger line changed, stops the score (exit 2); the verdict is read once, at the
+    checkpoint, and then stands."""
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-3-2025', 'XX-HB-4-2025')
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    tab = json.load(open(T)); tab['bills']['XX-HB-4-2025'].update(settled_by='Chris Andrews', settled_at='2026-01-01T00:00:00Z', answered='rung 3'); json.dump(tab, open(T, 'w'))
+    sheet = f'{t}/old-sheet.md'; open(sheet, 'w').write('Q4. HB 3 (2025): rung 3 (Recommended). Answer: yes.\n')
+    X = f'{t}/shadow'
+    p = run('shadow.py', 'prompts', '--profile', P, '--table', T, '--root', X, '--run', 'r1', '--store', S, '--exposed', sheet)
+    assert f'EXPOSED XX-HB-3-2025: {sheet}' in p.stdout and 'ANSWERED XX-HB-4-2025' in p.stdout, p.stdout
+    assert sorted(os.listdir(f'{X}/runs/r1')) == ['XX-HB-1-2025', 'XX-HB-2-2025', 'jobs.tsv', 'table.json'], os.listdir(f'{X}/runs/r1')
+    ex = json.load(open(f'{X}/exam.json')); assert ex['checkpoint_examined'] == 50 and ex['topic_key'] == 'tp', ex
+    D = f'{X}/runs/r1'
+    for b, a in (('XX-HB-1-2025', 'rung 4'), ('XX-HB-2-2025', 'no-rung')):
+        reader_answer(D, b, 1, a, quote='q'); reader_answer(D, b, 2, a, quote='q')
+    # Chris answers HB 2 before the seal (tamper): it must not be sealed
+    tab = json.load(open(T)); tab['bills']['XX-HB-2-2025'].update(settled_by='Chris Andrews', settled_at='2026-01-02T00:00:00Z', answered='no rung', rung=None, flag=''); json.dump(tab, open(T, 'w'))
+    p = run('shadow.py', 'seal', '--root', X, '--run', 'r1', '--table', T, '--rungs', '5', ok=False)
+    assert p.returncode == 1 and 'SEALED XX-HB-1-2025' in p.stdout and 'NOT SEALED XX-HB-2-2025: Chris has already answered it' in p.stdout, p.stdout
+    assert 'rung 4' not in p.stdout and 'no-rung' not in p.stdout, ('seal must never show an answer', p.stdout)
+    assert not os.access(f'{X}/sealed/XX-HB-1-2025/reader-1.json', os.W_OK), 'a sealed file is read-only'
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+    # not answered yet: pending, no verdict
+    p = run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert p.returncode == 1 and 'pending XX-HB-1-2025: not answered yet' in p.stdout and 'no verdict yet: 0 of 50' in p.stdout, p.stdout
+    # answered, but dated at the seal: NOT COUNTED
+    seal_at = [json.loads(l) for l in open(f'{X}/ledger.jsonl')][-1]['at']
+    tab = json.load(open(T)); tab['bills']['XX-HB-1-2025'].update(settled_by='Chris Andrews', settled_at=seal_at, answered='Rung 4 (Recommended)', rung=4, flag=''); json.dump(tab, open(T, 'w'))
+    p = run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert f'NOT COUNTED XX-HB-1-2025: answered {seal_at}, not after its seal' in p.stdout, p.stdout
+    # answered after the seal: a truth row, scored by calibrate; a checkpoint of 1 records the verdict once
+    tab['bills']['XX-HB-1-2025']['settled_at'] = '2099-01-01T00:00:00Z'; json.dump(tab, open(T, 'w'))
+    ex['checkpoint_examined'] = 1; json.dump(ex, open(f'{X}/exam.json', 'w'))
+    p = run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert open(f'{X}/truth.tsv').read() == 'bill\tchris_answer_value\tchris_words\nXX-HB-1-2025\trung 4\tRung 4 (Recommended)\n'
+    assert 'reader-Chris agreement: 1/1 = 100.0%' in p.stdout and '=== VERDICT (recorded' in p.stdout and 'NOT PASSED' in p.stdout, p.stdout
+    assert p.returncode == 1, 'one bill is under the 30-settled bar'
+    n = len(open(f'{X}/ledger.jsonl').read().splitlines())
+    run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert len(open(f'{X}/ledger.jsonl').read().splitlines()) == n, 'the verdict is recorded once'
+    # tamper: a sealed file changed
+    f = f'{X}/sealed/XX-HB-1-2025/reader-2.json'; os.chmod(f, 0o644); reader_answer(f'{X}/sealed', 'XX-HB-1-2025', 2, 'rung 3')
+    p = run('shadow.py', 'score', '--root', X, '--tables', T, '--rungs', '5', ok=False)
+    assert p.returncode == 2 and 'reader-2.json changed since its seal' in p.stderr, p.stderr
+    reader_answer(f'{X}/sealed', 'XX-HB-1-2025', 2, 'rung 4', quote='q')
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0, 'restored byte for byte'
+    # tamper: a ledger line changed
+    lines = open(f'{X}/ledger.jsonl').read().splitlines(); lines[0] = lines[0].replace('"r1"', '"r9"'); open(f'{X}/ledger.jsonl', 'w').write('\n'.join(lines) + '\n')
+    assert '"r9"' in open(f'{X}/ledger.jsonl').read(), 'tamper applied'
+    p = run('shadow.py', 'verify', '--root', X, ok=False)
+    assert p.returncode == 2 and 'prev does not match' in p.stderr, p.stderr
 
 
 @check
@@ -1867,78 +3120,16 @@ def bill_readers_prompts_leave_earlier_version_flags_to_the_runner(t):
     flags = {'XX-HB-1-2025': 'The House vote was on an earlier version of the bill: which rung?', 'XX-HB-2-2025': 'Which rung?', 'XX-HB-4-2025': 'Which rung?'}
     P, S, S5, T, R = readers_fixture(t, flagged=tuple(flags), flags=flags)
     tb = json.load(open(T)); tb['bills']['XX-HB-4-2025']['per_vote'] = {'rungs': [3, None], 'note': 'n'}; json.dump(tb, open(T, 'w'))
+    json.dump({**json.load(open(P)), 'sides': '1,2,3/4,5'}, open(P, 'w'))
     D = f'{t}/readers'; p = run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
     for b in ('XX-HB-1-2025', 'XX-HB-4-2025'):
         assert not os.path.exists(f'{D}/{b}') and f'left for the runner: {b}' in p.stdout + p.stderr, (b, p.stderr)
     assert os.path.exists(f'{D}/XX-HB-2-2025/reader-1.md') and len(list(csv.DictReader(p.stdout.splitlines(), delimiter='\t'))) == 2
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
     for n in (1, 2): reader_answer(D, 'XX-HB-2-2025', n, 'rung 3', 'The waiting period is three days')
-    p = run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    assert p.returncode == 0 and 'left for the runner: XX-HB-1-2025' in p.stdout and 'NO VERDICT' not in p.stdout, (p.returncode, p.stdout)
-
-
-@check
-def bill_readers_both_cannot_read_holds_the_bill_and_files_a_fault(t):
-    """Spec §7: both cannot-read is agreement, and "the bill's people are held as today". The flag stays (its people
-    stay out of the record script and the write), the row records the readers' answer, and a fault item (blocks none)
-    names the command Chris settles it with. Nothing is nulled."""
-    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
-    D = f'{t}/readers'
-    for n in (1, 2): reader_answer(D, 'XX-HB-5-2025', n, 'cannot-read', '')
-    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    p = go(); assert p.returncode == 0, (p.returncode, p.stdout, p.stderr)
-    r = json.load(open(T))['bills']['XX-HB-5-2025']
-    assert r['flag'].strip() and r['rung'] == 3 and r['why'] == RD_WHY and 'answered' not in r and 'settled_by' not in r, r
-    assert r['readers'] == {'answer': 'cannot-read', 'quotes': os.path.abspath(f'{D}/XX-HB-5-2025')}, r.get('readers')
-    L = wl_lines(R); assert len(L) == 1, L
-    it = L[0]
-    assert (it['kind'], it['blocks'], it['bills'], it['unit'], it['people']) == ('fault', 'none', ['XX-HB-5-2025'], 'xx', []), it
-    assert 'no readable text (both readers)' in it['what'] and "people held" in it['what'], it['what']
-    assert 'bill_table.py settle' in it['answer_with'] and 'XX-HB-5-2025' in it['answer_with'] and 'Chris Andrews|Chris Cantrell' in it['answer_with'], it
-    p = go(); assert p.returncode == 0 and len(wl_lines(R)) == 1, 'run again: no second item'
-    assert run('bill_table.py', 'check', T, '--store', S).returncode == 0
-
-
-@check
-def bill_readers_both_ask_chris_holds_the_bill_and_asks_him(t):
-    """Practice run 1 (2026-12-16): 5 of 8 wrong settles began "no ruling names this act" or "the text does not show".
-    A reader may now answer ask-chris: the rulings and the ladder do not clearly decide the bill. When both readers
-    abstain (ask-chris, or one ask-chris and one cannot-read) the bill is held as for cannot-read: the flag stays, the
-    row records the answer, and a question item (blocks none) names the settle command. Nothing is nulled."""
-    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
-    D = f'{t}/readers'
-    reader_answer(D, 'XX-HB-5-2025', 1, 'ask-chris', '', reasoning='No ruling names an ammunition check.')
-    reader_answer(D, 'XX-HB-5-2025', 2, 'cannot-read', '')
-    go = lambda: run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    p = go(); assert p.returncode == 0, (p.returncode, p.stdout, p.stderr)
-    assert 'held XX-HB-5-2025' in p.stdout and 'ask-chris' in p.stdout, p.stdout
-    r = json.load(open(T))['bills']['XX-HB-5-2025']
-    assert r['flag'].strip() and r['rung'] == 3 and r['why'] == RD_WHY and 'answered' not in r and 'settled_by' not in r, r
-    assert r['readers'] == {'answer': 'ask-chris', 'quotes': os.path.abspath(f'{D}/XX-HB-5-2025')}, r.get('readers')
-    L = wl_lines(R); assert len(L) == 1, L
-    it = L[0]
-    assert (it['kind'], it['blocks'], it['bills']) == ('question', 'none', ['XX-HB-5-2025']), it
-    assert 'No ruling names an ammunition check.' in it['what'] and 'bill_table.py settle' in it['answer_with'], it
-    p = go(); assert p.returncode == 0 and len(wl_lines(R)) == 1, 'run again: no second item'
-
-
-@check
-def bill_readers_one_abstain_holds_the_bill_as_a_question(t):
-    """Bar of 2026-12-16 (practice sheet Q7 A): one reader abstains (ask-chris or cannot-read) and the other answers:
-    the bill comes to Chris as a question (held, flag stays), not as a bill-split."""
-    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=('XX-HB-5-2025',))
-    json.dump({**json.load(open(P)), 'bill_readers_calibrated': True}, open(P, 'w'))
-    D = f'{t}/readers'
-    reader_answer(D, 'XX-HB-5-2025', 1, 'ask-chris', '', reasoning='The old fee is not shown.')
-    reader_answer(D, 'XX-HB-5-2025', 2, 'rung 4', 'q', reasoning='A cheaper renewal.')
-    p = run('bill_readers.py', 'settle', '--profile', P, '--table', T, '--dir', D, '--research', R, '--store', S, ok=False)
-    assert p.returncode == 0 and 'held XX-HB-5-2025' in p.stdout and 'split' not in p.stdout.split('\n')[0], p.stdout
-    r = json.load(open(T))['bills']['XX-HB-5-2025']
-    assert r['flag'].strip() and r['readers']['answer'] == 'ask-chris', r
-    L = wl_lines(R); assert len(L) == 1 and L[0]['kind'] == 'question', L
-    assert 'The old fee is not shown.' in L[0]['what'] and 'A cheaper renewal.' in L[0]['what'], L[0]['what']
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: p = checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    assert p.returncode == 0 and 'left for the runner: XX-HB-1-2025' in p.stdout and 'no verdict' not in p.stdout.lower(), (p.returncode, p.stdout, p.stderr)
 
 
 @check
@@ -2009,6 +3200,90 @@ def bill_readers_prompts_redact_the_bill_in_rulings_lines(t):
 
 
 @check
+def bill_readers_reader2_reads_a_reordered_prompt(t):
+    """Decision checker spec 4.1: reader 2 reads the same prompt re-ordered (the bill before the rulings, the rulings
+    reversed), so two readers who agree are stable under a re-read. Same content, same blindness."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    open(f'{S5}/coder-rulings.md', 'a').write('\n## More {all}\n\n- [g.first] FIRST-RULE.\n- [g.second] SECOND-RULE.\n')
+    D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S)
+    a, z = open(f'{D}/XX-HB-1-2025/reader-1.md').read(), open(f'{D}/XX-HB-1-2025/reader-2.md').read()
+    assert a != z.replace('reader-2.json', 'reader-1.json'), 'reader 2 is re-ordered, not a copy'
+    assert a.index('## The rulings that apply') < a.index('## The bill'), 'reader 1 as before'
+    assert z.index('## The bill') < z.index('## The rulings that apply'), 'reader 2: the bill first'
+    assert a.index('FIRST-RULE') < a.index('SECOND-RULE') and z.index('SECOND-RULE') < z.index('FIRST-RULE'), 'reader 2: rulings reversed'
+    same = lambda x, f: sorted(l for l in x.replace(f, 'X').splitlines() if l.strip())
+    assert same(a, 'reader-1.json') == same(z, 'reader-2.json'), 'the same lines, re-ordered'
+    for bad in ('Quillfeather', 'p-7f3a9c01', RD_WHY, 'YLAND-ONLY-NOTE'): assert bad not in z, bad
+
+
+def br_module():
+    sys.path.insert(0, TOOLS); import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    return br
+
+
+LO_SHEET = ['## General {all}\n\n- XX-SB-915-2025 alone is direction only: SOLE-SENTINEL.\n  continued: SOLE-CONT.\n'
+            '- Fee rules: XX-HB-3-2024 and S.B. 915 are rung 3: SHARED-SENTINEL.\n- An unrelated rule: KEEP-SENTINEL.\n',
+            '## Xland notes {state:xx}\n\n- Runner answers: STATE-SENTINEL.\n']
+
+
+@check
+def leave_out_drops_state_section_and_sole_lines(t):
+    """Spec 5.1: the replay leaves out the bill's own state section, drops a {all} line (with its continuation) that names
+    only the bill, and keeps a line naming it among others with the bill blanked."""
+    br = br_module()
+    secs, rec = br.leave_out(LO_SHEET, 'XX-SB-915-2025', 'state:xx')
+    out = '\n'.join(secs)
+    for gone in ('SOLE-SENTINEL', 'SOLE-CONT', 'STATE-SENTINEL', 'S.B. 915', 'XX-SB-915-2025'): assert gone not in out, gone
+    for kept in ('SHARED-SENTINEL', 'KEEP-SENTINEL', 'XX-HB-3-2024 and [a bill] are rung 3'): assert kept in out, kept
+    assert rec['state_section_dropped'] and rec['stratum'] == 'shared' and len(rec['dropped_lines']) == 1 and len(rec['redacted_lines']) == 1, rec
+
+
+@check
+def leave_out_reads_every_form_of_the_bill(t):
+    """Review focus 1: a line naming the bill only as "S.B. 915" among other bills counts as naming it."""
+    br = br_module()
+    secs, rec = br.leave_out(['## G {all}\n\n- S.B. 915 and HB 3 move together: FORMS.\n'], 'XX-SB-915-2025', 'state:xx')
+    assert rec['stratum'] == 'shared' and '[a bill] and HB 3' in '\n'.join(secs), (rec, secs)
+    secs, rec = br.leave_out(['## G {all}\n\n- SB915 alone: ONLY.\n'], 'XX-SB-915-2025', 'state:xx')
+    assert rec['stratum'] == 'sole' and 'ONLY' not in '\n'.join(secs), rec
+
+
+@check
+def leave_out_clean_when_named_nowhere(t):
+    br = br_module()
+    secs, rec = br.leave_out(LO_SHEET, 'XX-HB-77-2025', 'state:xx')
+    assert rec['stratum'] == 'clean' and not rec['dropped_lines'] and not rec['redacted_lines'] and 'SOLE-SENTINEL' in '\n'.join(secs), rec
+    assert 'STATE-SENTINEL' not in '\n'.join(secs), 'the state section goes even when the bill is named nowhere'
+
+
+@check
+def bill_readers_prompts_leave_out_option(t):
+    """`prompts --leave-out <bill>` writes only that bill's prompts, without its state section, and leave-out.json."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    D = f'{t}/readers'; run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--leave-out', 'XX-HB-1-2025')
+    assert not os.path.exists(f'{D}/XX-HB-2-2025'), 'only the named bill'
+    for n in (1, 2):
+        txt = open(f'{D}/XX-HB-1-2025/reader-{n}.md').read()
+        assert 'voted twice' not in txt and '[g.fees]' in txt, n
+    rec = json.load(open(f'{D}/XX-HB-1-2025/leave-out.json'))
+    assert rec['bill'] == 'XX-HB-1-2025' and rec['state_section_dropped'] and rec['stratum'] == 'clean', rec
+
+
+@check
+def sort_pair_kinds(t):
+    """G0's sort of two reader answers, shared by calibrate and the checker."""
+    br = br_module()
+    A = lambda a: {'answer': a}
+    assert br.sort_pair([A('rung 3'), A('rung 3')], []) == ('agree', 'rung 3')
+    assert br.sort_pair([A('no-rung'), A('no-rung')], []) == ('agree', 'no-rung')
+    assert br.sort_pair([A('rung 3'), A('rung 4')], []) == ('split', None)
+    assert br.sort_pair([A('ask-chris'), A('rung 4')], []) == ('abstain', None)
+    assert br.sort_pair([A('cannot-read'), A('rung 4')], []) == ('abstain', None)
+    assert br.sort_pair([A('cannot-read'), A('cannot-read')], []) == ('cannot-read', 'cannot-read')
+    assert br.sort_pair(None, ['reader-2.json missing']) == ('no-verdict', None)
+
+
+@check
 def bill_readers_redact_leaves_other_bills_full_ids_whole(t):
     """Step lesson 2026-12-13 (gun-policy 5-2): the short form of the bill being read also matched inside another bill's
     full id (reading ND-HB-1365-2025 turned IN-HB-1365-2023 into "IN-[a bill]-2023"). A full id of another bill, in
@@ -2036,9 +3311,10 @@ CR_FL_BILL, CR_FL_DATE = 'FL-H-1-2020', '2020-01-10'
 
 
 def cited_section(text):
-    """The {{CITED}} section of a reader prompt: from its heading to "## What to answer"."""
+    """The {{CITED}} section of a reader prompt: from its heading to the next "## " heading (reader 2's prompt puts the
+    rulings after it, decision checker §4.1)."""
     assert CR_HEAD in text, ('the law heading is in the prompt', text[-800:])
-    return text.split(CR_HEAD, 1)[1].split('## What to answer', 1)[0]
+    return re.split(r'(?m)^## ', text.split(CR_HEAD, 1)[1], 1)[0]
 
 
 def cited_readers_fixture(t, xx, bill, text, date=CR_FL_DATE):
@@ -2733,7 +4009,8 @@ def fl_ds(ds, lists, bills, built='2026-01-01'):
         open(f'{ds}/FL-{sid}/FL/{y}-Session/hash.md5', 'w').write(f'{sid:032x}\n')
         for i, dates in enumerate(bs):
             json.dump({'bill': {'bill_number': f'H{i + 1}', 'session': {'session_id': sid, 'year_start': y, 'year_end': y},
-                                'history': [{'date': x, 'action': 'Referred'} for x in dates]}}, open(f'{d}/H{i + 1}.json', 'w'))
+                                'history': [{'date': x.split('|')[0], 'action': (x.split('|') + ['Referred'])[1]} for x in dates]}},
+                      open(f'{d}/H{i + 1}.json', 'w'))   # a date may carry its action: '2019-07-15|Approved by Governor'
     return ds
 
 
@@ -2919,7 +4196,7 @@ def cited_proof_no_session_rule(t):
     """Review Focus 2, a passed repeal: edition N+1 lacks the section (flsenate.gov serves the edition's index with HTTP
     200), so the bracket fails cleanly and the no-session rule decides. Datasets whose bill actions all fall outside
     N's cut-off .. bill_date: PROVEN, detail `no session`, covers only its own bill date. Tamper A: one bill action
-    inside the window: DEAD END naming the session. Tamper B: no dataset for the state: DEAD END. The control (a
+    inside the window: the no-law rule decides (cited_proof_no_law_rule); an approval with no text on file: DEAD END. Tamper B: no dataset for the state: DEAD END. The control (a
     tools copy whose sessions_active always returns []) must watch tamper A fail."""
     os.makedirs(t)
     n, idx = ed_page(t, 2019), fl_index(f'{t}/2020/index.html')
@@ -2934,17 +4211,76 @@ def cited_proof_no_session_rule(t):
     assert 'no session' in v['proof']['detail'] and v['covers_until'] == v['as_of'] == '2019-08-16' and v['proof']['from'] == FL19, v
     assert 'url2' not in v['proof'], ('N+1 did not hold the section, so it is not part of the proof', v['proof'])
     assert dead_ends(S) == [], dead_ends(S)
-    # tamper A: one bill action inside the window
+    # tamper A: one bill action inside the window. Since the no-law rule (2026-12-16) an action that makes no law (a
+    # referral) no longer refuses: the proof is `no law ... none`. One that does (an approval) with no text on file does.
     dsA = fl_ds(f'{t}/dsA', FL_LISTS, {1650: outside + [['2019-07-15']], 1600: [['2018-03-01']]})
     assert '2019-07-15' in open(glob.glob(f'{dsA}/FL-1650/FL/*/bill/H4.json')[0]).read(), 'tamper A applied'
     p, S = cited_prove(f'{t}/a', need, loc, ds=dsA)
-    assert 'DEAD END FL-H-6009-2020 fl:790.33' in p.stdout and '1650' in p.stdout and 'PROVEN' not in p.stdout, p.stdout
+    assert 'PROVEN FL-H-6009-2020 fl:790.33' in p.stdout and 'name neither s. 790.33 nor its chapter: none' in p.stdout, p.stdout
+    dsA2 = fl_ds(f'{t}/dsA2', FL_LISTS, {1650: outside + [['2019-07-15|Approved by Governor']], 1600: [['2018-03-01']]})
+    p, S = cited_prove(f'{t}/a2', need, loc, ds=dsA2)
+    assert 'DEAD END FL-H-6009-2020 fl:790.33' in p.stdout and '1650 H4' in p.stdout and 'PROVEN' not in p.stdout, p.stdout
     assert not os.path.exists(f'{S}/law/state-fl/fl-790.33.json')
     de = dead_ends(S); assert len(de) == 1 and '1650' in de[0]['query_or_url'] and de[0]['result'] == 'nothing', de
     # tamper B: no dataset for the state
     os.makedirs(f'{t}/dsB/_lists'); assert not os.path.exists(f'{t}/dsB/_lists/FL.json'), 'tamper B applied'
     p, S = cited_prove(f'{t}/b', need, loc, ds=f'{t}/dsB')
     assert 'DEAD END FL-H-6009-2020 fl:790.33' in p.stdout and 'dataset' in p.stdout and 'PROVEN' not in p.stdout, p.stdout
+
+
+@check
+def cited_proof_no_law_rule(t):
+    """2026-12-16 (FL-H-6025-2025, exam of 53): a passed repeal dated after a session met cannot use the no-session rule
+    (Florida files bills all year). Edition N alone is proof when every law ENACTED between its cut-off and the bill's
+    date names neither the section nor its chapter: a filing, a vote, a veto or the chapter number of a law approved
+    before the cut-off makes no law. Tamper A: the law's text names the section: DEAD END. Tamper B: no text for it in
+    the located record: DEAD END naming it. Tamper C: a session copy dated before the bill: DEAD END, unless a master
+    list taken after the bill shows none of its bills moved after the copy; one that did: DEAD END."""
+    os.makedirs(t)
+    n, idx = ed_page(t, 2019), fl_index(f'{t}/2020/index.html')
+    law = f'{t}/law.html'; open(law, 'w').write('<html><body><p>An act relating to boats; amending s. 327.02, F.S.</p>' + '<p>Words of the act.</p>' * 200 + '</body></html>')
+    loc = {'fl-790.33@2019-08-16': {**CPF_EDITION, 'url': f'file://{n}', 'url2': f'file://{idx}', 'laws': [{'session_id': '1650', 'bill_number': 'H2', 'url': f'file://{law}'}]}}
+    need = [('FL-H-6009-2020', 'fl:790.33', '2019-08-16')]
+    bills = {1650: [['2019-03-05'], ['2019-07-10|Passed', '2019-07-15|Approved by Governor', '2019-07-16|Chapter No. 2019-200'],
+                    ['2019-07-20|Filed'], ['2019-06-20|Approved by Governor', '2019-07-08|Chapter No. 2019-169']], 1600: [['2018-03-01']]}
+    ds = fl_ds(f'{t}/ds', FL_LISTS, bills)
+    pf = cited_proof_module()
+    assert pf.sessions_active('fl', FL19, '2019-08-16', ds), 'fixture: a session met in the window, so the no-session rule fails'
+    laws, _ = pf.laws_enacted('fl', FL19, '2019-08-16', ds)
+    assert laws == [('1650', 'H2', '2019-07-15')], ('only H2 became law in the window: a filing and a later chapter number are not laws', laws)
+    p, S = cited_prove(f'{t}/ok', need, loc, ds=ds)
+    assert 'PROVEN FL-H-6009-2020 fl:790.33' in p.stdout, p.stdout + p.stderr
+    v = json.load(open(f'{S}/law/state-fl/fl-790.33.json'))['versions'][0]
+    assert v['proof']['detail'].startswith('no law: edition with cut-off 2019-07-03 alone') and '1650 H2 (2019-07-15' in v['proof']['detail'], v['proof']
+    assert v['covers_until'] == v['as_of'] == '2019-08-16', v
+    # tamper A: the law names the section
+    cite = f'{t}/cite.html'; open(cite, 'w').write(open(law).read().replace('amending s. 327.02', 'amending s. 790.33'))
+    assert 's. 790.33' in open(cite).read(), 'tamper A applied'
+    locA = {k: {**r, 'laws': [{'session_id': '1650', 'bill_number': 'H2', 'url': f'file://{cite}'}]} for k, r in loc.items()}
+    p, S = cited_prove(f'{t}/a', need, locA, ds=ds)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and "names '790.33'" in p.stdout and 'PROVEN' not in p.stdout, p.stdout
+    chap = f'{t}/chap.html'; open(chap, 'w').write(open(law).read().replace('amending s. 327.02', 'repealing chapter 790'))
+    p, S = cited_prove(f'{t}/a2', need, {k: {**r, 'laws': [{'session_id': '1650', 'bill_number': 'H2', 'url': f'file://{chap}'}]} for k, r in loc.items()}, ds=ds)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and 'chapter 790' in p.stdout, p.stdout
+    # tamper B: no text for the law
+    locB = {k: {kk: vv for kk, vv in r.items() if kk != 'laws'} for k, r in loc.items()}
+    assert 'laws' not in locB['fl-790.33@2019-08-16'], 'tamper B applied'
+    p, S = cited_prove(f'{t}/b', need, locB, ds=ds)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and 'no text in the located record: 1650 H2 (2019-07-15)' in p.stdout, p.stdout
+    # tamper C: copies dated before the bill
+    dsC = fl_ds(f'{t}/dsC', FL_LISTS, bills, built='2019-08-01')
+    p, S = cited_prove(f'{t}/c', need, loc, ds=dsC)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and 'dated 2019-08-01' in p.stdout, p.stdout
+    os.makedirs(f'{dsC}/_masterlists')
+    for sid in (1650, 1700):
+        ml = {'session': {'session_id': sid}, '0': {'number': 'H1', 'last_action_date': '2019-07-20'}}
+        json.dump({'fetched_at': '2026-12-16T12:00:00+00:00', 'data': {'masterlist': ml}}, open(f'{dsC}/_masterlists/FL-{sid}.json', 'w'))
+    p, S = cited_prove(f'{t}/c2', need, loc, ds=dsC)
+    assert 'PROVEN FL-H-6009-2020' in p.stdout, ('a master list taken after the bill, with no later action, covers the copy', p.stdout)
+    json.dump({'fetched_at': '2026-12-16T12:00:00+00:00', 'data': {'masterlist': {'session': {'session_id': 1650}, '0': {'number': 'H9', 'last_action_date': '2019-08-10'}}}},
+              open(f'{dsC}/_masterlists/FL-1650.json', 'w'))
+    p, S = cited_prove(f'{t}/c3', need, loc, ds=dsC)
+    assert 'DEAD END FL-H-6009-2020' in p.stdout and 'with an action after 2019-08-01, e.g. H9' in p.stdout, p.stdout
 
 
 @check
@@ -4542,6 +5878,14 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
     clear(); put('rounds-probe.sendback.md', 'x'); os.makedirs(f'{S}/zz/rounds/r2/coded'); put('zz/rounds/r2/coded/zz-code-r2-01.sendback.md', f'### {P2}\n- cites a bill with no file\n'); p, calls = go('--round', 'sb3')
     assert p.returncode == 0 and open(f'{S}/zz/rounds/sb3/code-ids.txt').read().split() == [P2] and not os.path.exists(f'{S}/zz/rounds/sb3/rec-ids.txt'), 'a round\'s own send-back is picked up by the next round'
     p, calls = go('--round', 'Bad Name'); assert p.returncode == 2 and not calls
+    # lessons 2026-12-16 5-3 and 2026-12-17: coder-inputs refused record-only people with no office title AFTER the round
+    # had made its folder, so the fixed re-run needed a new name. The round now checks the roster first and makes nothing.
+    keep_roster = open(f'{S}/roster.tsv').read()
+    open(f'{S}/roster.tsv', 'w').write(f'politician_id\tfull_name\toffice_id\tlevel\tstate\tscope\toffice\n{P4}\tAnn Example\to-1\tstate\tZZ\tsitting\t\n')
+    open(f'{t}/rec.txt', 'w').write(f'{P4}\n'); p, calls = go('--round', 'of1', '--ids', f'{t}/rec.txt')
+    assert p.returncode == 2 and not calls and 'no office title' in p.stdout and 'Ann Example' in p.stdout and '--fill-office' in p.stdout, p.stdout
+    assert not os.path.isdir(f'{S}/zz/rounds/of1'), 'a refused round leaves its name free'
+    open(f'{S}/roster.tsv', 'w').write(keep_roster)
     p, calls = go('--round', 'sb9', '--print'); assert not calls and not os.path.isdir(f'{S}/zz/rounds/sb9'), '--print runs nothing'
     json.dump({**json.load(open(P)), 'control_groups': [], 'record_script': False}, open(f'{t}/noskip.json', 'w'))
     r = subprocess.run([sys.executable, '-I', f'{tools}/run_state.py', '--profile', f'{t}/noskip.json', '--state', 'zz', '--print'], capture_output=True, text=True, env=env)
@@ -7529,12 +8873,49 @@ def rule_impact_warns_on_moved_seats_other_side_backers_and_gated_bills(t):
 
 
 @check
+def rule_impact_row_override_changes_before(t):
+    """Decision checker spec 5.1: the replay gives the bill its pre-stop-1 row (--row) in place of the live one, so
+    "before" is the table author's guess, not Chris's answer."""
+    S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none')]}, {'XX-HB-1-2025': 4}, {'a': 4})
+    open(f'{t}/row.json', 'w').write(json.dumps({'rung': 2, 'why': 'w', 'flag': 'q?'}))
+    p = impact(t, S, {'XX-HB-1-2025': 4})
+    assert 'XX-HB-1-2025: 4 -> 4' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-1-2025': 4}, '--row', f'XX-HB-1-2025={t}/row.json')
+    assert 'XX-HB-1-2025: 2 -> 4' in q.stdout, q.stdout
+
+
+@check
+def rule_impact_uncoded_backers_leave_control(t):
+    """--uncoded <bill>: that bill's backers count as having no code on file (live, a flagged bill's people are held and
+    uncoded), so they leave the control and `other-side` cannot fire for them."""
+    people = {f'q{i}': [('XX-HB-6-2025', 'yea', 'none')] for i in range(3)}
+    S = impact_fixture(t, people, {'XX-HB-6-2025': 2}, {f'q{i}': 2 for i in range(3)})
+    p = impact(t, S, {'XX-HB-6-2025': 4})
+    assert '[other-side]' in p.stdout and 'for 3/3' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-6-2025': 4}, '--uncoded', 'XX-HB-6-2025')
+    assert '[other-side]' not in q.stdout and 'for 0/0' in q.stdout and '3 read by hand' in q.stdout, q.stdout
+
+
+@check
+def rule_impact_function_matches_cli(t):
+    """impact() returns the signs the CLI prints."""
+    people = {f'p{i}': [('XX-HB-5-2025', 'yea', 'none')] for i in range(12)}
+    S = impact_fixture(t, people, {'XX-HB-5-2025': 5}, {f'p{i}': 5 for i in range(12)})
+    sys.path.insert(0, TOOLS); import importlib; ri = importlib.import_module('rule_impact'); importlib.reload(ri); sys.path.remove(TOOLS)
+    rows = ri.load_rows(f'{t}/s5'); F = ri.load_findings(S, 'tp')
+    r = ri.impact(rows, {'XX-HB-5-2025': 4}, ri.parse_sides('1,2,3/4,5'), F, f'{t}/s5', 'tp')
+    assert [x['kind'] for x in r['signs']] == ['seats-move'] and r['people'] == 12 and r['control'] == [12, 12], r
+    assert '[seats-move]' in impact(t, S, {'XX-HB-5-2025': 4}).stdout
+
+
+@check
 def rule_impact_verify_scores_predictions_against_the_codes_after_the_recode(t):
     """The learning measurement: `verify` reads the saved run and the codes on file now. A code that differs from the
     prediction is a MISS (exit 1); once the code matches, exit 0. --log appends one row per run."""
     S = impact_fixture(t, {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')]},
                        {'XX-HB-1-2025': 4, 'XX-HB-2-2025': None}, {'a': 4})
     impact(t, S, {'XX-HB-2-2025': 5}, '--out', f'{t}/run.json', '--log', f'{t}/log.tsv')
+    tb = json.load(open(f'{t}/s5/bill-table-xx.json')); tb['bills']['XX-HB-2-2025']['rung'] = 5; json.dump(tb, open(f'{t}/s5/bill-table-xx.json', 'w'))   # applied
     json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': 4}, open(f'{t}/s5/codes/a.json', 'w'))
     p = run('rule_impact.py', 'verify', '--run', f'{t}/run.json', ok=False)
     assert p.returncode == 1 and 'MISS a: predicted 5, code on file now 4' in p.stdout, p.stdout
@@ -7543,6 +8924,25 @@ def rule_impact_verify_scores_predictions_against_the_codes_after_the_recode(t):
     assert q.returncode == 0 and '1/1 predictions hold' in q.stdout, q.stdout
     rows = list(csv.reader(open(f'{t}/log.tsv'), delimiter='\t'))
     assert rows[0][:3] == ['date', 'topic', 'changes'] and rows[1][1:4] == ['tp', '1', '1'], rows
+
+
+@check
+def rule_impact_verify_scores_only_applied_changes_and_recoded_people(t):
+    """Lessons 2026-12-16 gun-policy 5-3 and 2026-12-17 5-1: verify counted 137 people never re-coded as held predictions,
+    and scored 10 misses on two changes held after the check and never applied. It now scores a person only when every
+    bill that moved them is applied in the table now AND their code was written after the run file; it names the rest."""
+    S = impact_fixture(t, {'a': [('XX-HB-2-2025', 'yea', 'none')], 'b': [('XX-HB-3-2025', 'yea', 'none')], 'c': [('XX-HB-2-2025', 'yea', 'none')]},
+                       {'XX-HB-2-2025': None, 'XX-HB-3-2025': None}, {'a': 'no-stance', 'b': 'no-stance', 'c': 'no-stance'})
+    impact(t, S, {'XX-HB-2-2025': 5, 'XX-HB-3-2025': 5}, '--out', f'{t}/run.json')
+    old = os.path.getmtime(f'{t}/run.json') - 60
+    for pid in 'abc': os.utime(f'{t}/s5/codes/{pid}.json', (old, old))
+    tb = json.load(open(f'{t}/s5/bill-table-xx.json')); tb['bills']['XX-HB-2-2025']['rung'] = 5; json.dump(tb, open(f'{t}/s5/bill-table-xx.json', 'w'))
+    json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': 5}, open(f'{t}/s5/codes/a.json', 'w'))
+    new = os.path.getmtime(f'{t}/run.json') + 60; os.utime(f'{t}/s5/codes/a.json', (new, new))
+    p = run('rule_impact.py', 'verify', '--run', f'{t}/run.json', ok=False)
+    assert p.returncode == 0 and '1/1 predictions hold' in p.stdout, p.stdout
+    assert 'not scored: 1 on a change not applied now (XX-HB-3-2025)' in p.stdout and 'not scored: 1 not re-coded since the check' in p.stdout, p.stdout
+    assert 'MISS' not in p.stdout, p.stdout
 
 
 @check

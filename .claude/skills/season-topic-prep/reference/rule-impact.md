@@ -46,14 +46,17 @@ own words, so read every `two-sided` person and every "read by hand" person befo
 ## Apply, then learn
 
 1. Apply only what Chris approved. Each changed row keeps its old values in `history`.
-2. Re-code the people the check named (`bill_table.py affected` gives the round).
+2. Re-code the people in `run.json`'s `people` whose changed bills were applied (`run_state.py --round <name> --ids`).
+   Not `bill_table.py affected`: it is for bills that joined late, reads only today's rungs, and misses everyone a
+   bill that lost its rung used to seat.
 3. **The learning step.** After the re-code, run:
 
    ```
    python3 -I scripts/stage5/rule_impact.py verify --run <run.json>
    ```
 
-   It scores each prediction against the code on file now. Then, in the lessons step
+   It scores each prediction against the code on file now. A person on a change held after the check, or whose code
+   is older than the run file (never re-coded), is named and not scored. Then, in the lessons step
    ([lessons-and-scorecard.md](lessons-and-scorecard.md)), file a step lesson for each of these:
    - a `verify` miss: the plain rule predicted a seat the coder did not give;
    - a sign Chris overruled (he kept the change anyway): the sign may be too sensitive, so name its threshold;
