@@ -480,7 +480,8 @@ def spot():
             if e.get('kind') == 'audit' and e['bill'] in stratum: last[e['bill']] = e   # a reopened twin's last row wins (m13)
         audits = list(last.values())
         unsettled = [e['bill'] for e in audits if e.get('status') != 'decided']
-        rows = [(e['bill'], e['answer'], None) for e in audits if e.get('status') == 'decided']
+        order = {b: i for i, (b, _) in enumerate(seals)}   # the verdict counts in seal order, not ledger order (m12, fixed 2026-12-18)
+        rows = sorted([(e['bill'], e['answer'], None) for e in audits if e.get('status') == 'decided'], key=lambda r: order[r[0]])
         at = {e['bill']: e['at'] for e in audits}
         print(f'unsettled audits (not scored): {len(unsettled)}' + (f' ({", ".join(unsettled)}): send them to the answer review' if unsettled else ''))
     else:

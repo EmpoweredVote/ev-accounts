@@ -2304,6 +2304,24 @@ def spot_score_uses_the_exam_truth_source(t):
 
 
 @check
+def the_audit_verdict_counts_in_seal_order(t):
+    """Deferred minor m12 (2026-12-16), fixed 2026-12-18: the verdict took the first 20 audited bills in ledger order,
+    which is alphabetical within one load, not the order the decisions were sealed. Two misses sealed last (21st and
+    22nd) but loaded first alphabetically made the verdict NOT PASSED; in seal order the first 20 are all right."""
+    P, S, S5, T, R, D, p = spot_applied(t, ()); X = f'{t}/spot'; sh = shadow_module()
+    os.makedirs(X, exist_ok=True); ex = json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {'topic_key': 'tp', 'checkpoint_examined': 20}
+    json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
+    right = [f'XX-HB-{200 + i}-2025' for i in range(20)]; wrong = ['XX-HB-100-2025', 'XX-HB-101-2025']   # wrong sort first
+    for b in right + wrong:   # sealed in this order: the two misses last
+        os.makedirs(f'{X}/sealed/{b}'); json.dump({'answer': 'rung 3', 'result': 'apply'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+        sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'live', 'files': {}})
+    for b in sorted(right + wrong):   # one load: alphabetical
+        sh.append(X, {'kind': 'audit', 'bill': b, 'answer': 'rung 4' if b in wrong else 'rung 3', 'status': 'decided', 'why': 'w'})
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert 'PASSED (20/20)' in q.stdout and 'NOT PASSED' not in q.stdout, q.stdout
+
+
+@check
 def canary_pool_follows_the_rules(t):
     """Spec 2026-12-17 part B (rule 3 revised: 271 of 281 answers record an accepted recommendation, so the pool
     leaves out only answers the answer review disputed). A bill is in when its answer still stands in the table, the
