@@ -39,6 +39,17 @@ impact check and Chris's yes on its signs. A finished run is never re-scored wit
 accepted in bulk from a recommendation first: they were all 15 likely corrections among 42 disputed. Tools (not
 yet in the repo): `.planning/research/bill-reader-calibration/answer-review/` (`panel.py`, `final.py`, `load.py`).
 
+### 1b. The panel decides the bills the readers could not (G0 holds)
+
+When the checker's two readers abstain or split, `checker.py panel prepare` asks the deciding models
+(`_panel.DECISION_MODELS`: never G3's company or an audit company) and writes two Opus judge reads a bill; run the
+wave, then `checker.py panel load`. A bill is decided only when both reads agree and no identical-text bill disagrees,
+in this run or in force in any table; otherwise it stays held. The next `decide` sends a decided answer through G1
+(on the judge's rulings), G2 and G3, like a reader answer. Panel bills are sealed, audited, scored and braked as
+their own stratum (`panel`, `before-switch-panel`), every one audited until that stratum's verdict passes at 20. Both
+readers `cannot-read` is a text fault and never goes to the panel. Spec:
+`docs/superpowers/specs/2026-12-18-checker-panel-decides-g0-holds-design.md`.
+
 ## 2. Keep the answer key current
 
 After any batch of new rulings, before the next scored run, run the audit from `backend/`:

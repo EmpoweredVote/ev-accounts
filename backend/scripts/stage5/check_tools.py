@@ -2068,6 +2068,22 @@ def the_audit_refuses_a_company_that_decided_the_bill(t):
 
 
 @check
+def canary_panel_route_is_counted_apart(t):
+    """Spec 2026-12-18: a canary the readers split or abstained on takes the panel route like any bill; its ledger line,
+    canaries.tsv row and miss carry route panel, and two panel canary misses brake the panel route only."""
+    ck = ck_module()
+    e = ck.canary_entry('A', 'wrong', '/r/live-1', {'decided_by': 'panel', 'result': 'apply'})
+    assert e == {'kind': 'canary', 'bill': 'A', 'run': 'live-1', 'dir': '/r/live-1', 'result': 'wrong', 'route': 'panel'}, e
+    assert ck.canary_entry('B', 'right', '/r/live-1', {'result': 'apply'})['route'] == 'readers'
+    assert ck.canary_entry('C', 'waiting', '/r/live-1', None)['route'] == 'readers'
+    X = f'{t}/spot'; os.makedirs(X)
+    ck.write_canaries(X, [{'bill': 'P1', 'at': '2026-12-01', 'result': 'wrong', 'route': 'panel'}, {'bill': 'P2', 'at': '2026-12-02', 'result': 'wrong', 'route': 'panel'},
+                          {'bill': 'R1', 'at': '2026-12-03', 'result': 'right'}])
+    assert open(f'{X}/canaries.tsv').read().splitlines()[0] == 'bill\tat\tresult\troute', open(f'{X}/canaries.tsv').read()
+    assert ck.brake(X, 'panel') and 'P1' in ck.brake(X, 'panel') and ck.brake(X) is None, (ck.brake(X, 'panel'), ck.brake(X))
+
+
+@check
 def panel_judge_prompt_lists_opinions_in_either_order_and_names_its_file(t):
     m = panel_module()
     base = '# Read one bill\n\nThe bill text.\n\n## Your output\n\nWrite reader.json'

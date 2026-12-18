@@ -726,6 +726,17 @@ def canary_pick(pool, run, seed, live):
     return sorted(pool, key=lambda b: hashlib.sha256(f'{seed}{run}{b}'.encode()).hexdigest())[:n]
 
 
+def canary_entry(bill, result, run_dir, decision):
+    """The ledger line of one scored canary; route = the route that decided it (readers | panel, spec 2026-12-18)."""
+    return {'kind': 'canary', 'bill': bill, 'run': os.path.basename(run_dir), 'dir': run_dir, 'result': result,
+            'route': (decision or {}).get('decided_by') or 'readers'}
+
+
+def write_canaries(X, rows):
+    with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
+        fh.write('bill\tat\tresult\troute\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\t{e.get("route") or "readers"}\n' for e in rows))
+
+
 def canary_results(decisions, truth):
     """{bill: right | wrong | held | waiting}: right only when applied with the truth answer; no decision yet is
     waiting, never sealed (review 2026-12-17: a score before the wave finished froze a held)."""
@@ -835,15 +846,15 @@ def canary():
             return replay_decide(prof, os.path.join(C, 'tamper'))
         return replay_decide(prof, C)
     if sub == 'score':
-        ce = json.load(open(os.path.join(C, 'exam.json'))); res = canary_results(read_decisions(os.path.join(C, 'run')), {b: truth[b] for b in ce['bills']})
+        cdec = read_decisions(os.path.join(C, 'run'))
+        ce = json.load(open(os.path.join(C, 'exam.json'))); res = canary_results(cdec, {b: truth[b] for b in ce['bills']})
         done = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'canary'}
         for b, r in sorted(res.items()):
-            if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, {'kind': 'canary', 'bill': b, 'run': os.path.basename(D), 'dir': D, 'result': r})
+            if r != 'waiting' and f'{b}@{os.path.basename(D)}' not in done: shadow.append(X, canary_entry(b, r, D, cdec.get(b)))
         rows = [e for e in shadow.ledger(X) if e.get('kind') == 'canary']
-        with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
-            fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
+        write_canaries(X, rows)
         _write_misses(X, misses_add(_tsv(os.path.join(X, 'misses.tsv')), [{'bill': e['bill'], 'checker': 'canary', 'reference': truth.get(e['bill']), 'answered_at': e['at'],
-                                                                         'lesson': '', 'fix': ''} for e in rows if e['result'] == 'wrong']))
+                                                                         'lesson': '', 'fix': '', 'route': e.get('route') or 'readers'} for e in rows if e['result'] == 'wrong']))
         T = os.path.join(C, 'tamper')
         if os.path.exists(os.path.join(T, 'exam.json')):
             te = json.load(open(os.path.join(T, 'exam.json'))); tr_ = tamper_results(read_decisions(os.path.join(T, 'run')), {b: truth[b] for b in te['bills']})
@@ -863,8 +874,7 @@ def canary():
             rows = rows + [{**e, 'result': 'wrong'} for e in tall if e['result'] == 'miss']   # a tamper miss is a canary miss
             _write_misses(X, misses_add(_tsv(os.path.join(X, 'misses.tsv')), [{'bill': e['bill'], 'checker': 'tamper', 'reference': 'held or changed', 'answered_at': e['at'],
                                                                              'lesson': '', 'fix': ''} for e in tall if e['result'] == 'miss']))
-            with open(os.path.join(X, 'canaries.tsv'), 'w') as fh:
-                fh.write('bill\tat\tresult\n' + ''.join(f'{e["bill"]}\t{e["at"]}\t{e["result"]}\n' for e in rows))
+            write_canaries(X, rows)
         applied = [e for e in rows if e['result'] != 'held' and e.get('kind') == 'canary']; right = sum(e['result'] == 'right' for e in applied)
         print(f'this run: {", ".join(f"{b} {r}" for b, r in sorted(res.items()))}')
         print(f'canaries so far: {right}/{len(applied)} applied right, {sum(e.get("kind") == "canary" and e["result"] == "held" for e in rows)} held'
@@ -872,8 +882,11 @@ def canary():
                  if len(applied) >= CANARY_CHECKPOINT else f'; no verdict until {CANARY_CHECKPOINT} applied'))
         waiting = sorted(b for b, r in res.items() if r == 'waiting')
         if waiting: print(f'waiting (no decision yet, not scored): {", ".join(waiting)}')
-        b_ = brake(X)
+        via = [e for e in applied if e.get('route') == 'panel']
+        if via: print(f'canaries decided by the panel (counted apart, spec 2026-12-18): {sum(e["result"] == "right" for e in via)}/{len(via)} applied right')
+        b_ = brake(X); pb = brake(X, 'panel')
         if b_: print(f'BRAKE: {b_}')
+        if pb: print(f'BRAKE (panel): {pb}')
         failed = len(applied) >= CANARY_CHECKPOINT and sum(e['result'] == 'right' for e in applied[:CANARY_CHECKPOINT]) < CANARY_PASS
         sys.exit(1 if b_ or failed else 0)
     die('usage: checker.py canary pool|add|decide|score --profile <json> --truth <tsv> [--dir <live run>] [--replay <dir> --review <verdicts.txt>] [--pre <dir>]')
