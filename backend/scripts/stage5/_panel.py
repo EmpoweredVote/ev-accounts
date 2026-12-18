@@ -11,6 +11,27 @@ import re
 import _openrouter as orr
 
 RUNGS = 5
+# Spec 2026-12-18: the companies that decide a G0 hold. Never G3's company (_openrouter.MODEL) nor an audit company
+# (checker.AUDIT_MODELS): no company both decides a bill and checks or audits it. The second is set by the bake-off.
+DECISION_MODELS = ['deepseek/deepseek-v4-pro']
+
+
+def company(model):
+    """'deepseek/deepseek-v4-pro' -> 'deepseek': the model id before its '/'."""
+    return str(model).split('/')[0]
+
+
+def clash(a, b):
+    """The companies in both lists of model ids (or company names), sorted."""
+    return sorted({company(x) for x in a} & {company(x) for x in b})
+
+
+def g0_opinions(g0, outside):
+    """The judge's opinions on a G0 hold: [(who, answer, argument)]: reader 1, reader 2 (an abstain's reason
+    included), then each deciding model in the order given (its reasoning, else its error)."""
+    ans, why = list(g0.get('answers') or []), list(g0.get('reasoning') or [])
+    ops = [(f'reader {n + 1}', ans[n] if n < len(ans) else None, why[n] if n < len(why) else None) for n in range(2)]
+    return ops + [(f'outside model {m}', r.get('answer'), r.get('reasoning') or r.get('error')) for m, r in outside.items()]
 
 
 def norm(answer):

@@ -1748,6 +1748,21 @@ def panel_settles_only_when_both_reads_and_twins_agree(t):
 
 
 @check
+def panel_companies_and_g0_opinions(t):
+    """Spec 2026-12-18: a company (the model id before '/') never both decides a G0 hold and checks or audits it; the
+    judge's opinions on a G0 hold are reader 1, reader 2 (an abstain's reason included), then each deciding model."""
+    m = panel_module(); ck = ck_module()
+    assert m.company('deepseek/deepseek-v4-pro') == 'deepseek' and m.company('qwen') == 'qwen'
+    assert m.clash(['deepseek/a', 'google/b'], ['qwen/x', 'deepseek/y']) == ['deepseek'] and m.clash(['a/x'], ['b/y']) == []
+    taken = {m.company(x) for x in ck.AUDIT_MODELS + [ck._openrouter.MODEL]}
+    assert m.DECISION_MODELS and not m.clash(m.DECISION_MODELS, sorted(taken)), (m.DECISION_MODELS, taken)
+    ops = m.g0_opinions({'answers': ['ask-chris', 'rung 3'], 'reasoning': ['the text is unclear', 'sets a wait']},
+                        {'deepseek/a': {'answer': 'rung 3', 'reasoning': 'r'}, 'google/b': {'answer': None, 'error': 'busy'}})
+    assert ops == [('reader 1', 'ask-chris', 'the text is unclear'), ('reader 2', 'rung 3', 'sets a wait'),
+                   ('outside model deepseek/a', 'rung 3', 'r'), ('outside model google/b', None, 'busy')], ops
+
+
+@check
 def panel_judge_prompt_lists_opinions_in_either_order_and_names_its_file(t):
     m = panel_module()
     base = '# Read one bill\n\nThe bill text.\n\n## Your output\n\nWrite reader.json'
