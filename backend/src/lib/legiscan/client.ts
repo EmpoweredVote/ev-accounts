@@ -169,6 +169,9 @@ export class DatasetRefused extends Error {
   }
 }
 
+/** LegiScan's suspension reply, once one has been seen in this process (legiscanDatasetZip). */
+let suspendedReply: string | null = null;
+
 export interface DatasetRef {
   session_id: number;
   dataset_hash: string;
@@ -194,6 +197,12 @@ export async function legiscanDatasetZip(
   opts: { state?: string | null; caller: string; db?: ClaimDb },
 ): Promise<Buffer> {
   const db: ClaimDb = opts.db ?? pool;
+  // After one suspension reply, this process asks LegiScan for no more datasets (a run would otherwise ask for every
+  // changed session and be refused each time). The next run tries again.
+  if (suspendedReply) {
+    throw new DatasetRefused('legiscan', ds.session_id,
+      `LegiScan dataset ${ds.session_id}: not asked, because LegiScan refused a dataset earlier in this run (${suspendedReply.slice(0, 200)})`);
+  }
   let claimed: boolean;
   try {
     const { rows } = await db.query('SELECT ops.legiscan_claim_dataset($1, $2, $3, $4) AS ok',
@@ -218,7 +227,15 @@ export async function legiscanDatasetZip(
     zip = await zipFromDatasetStream(res.body as unknown as AsyncIterable<Uint8Array>);
   } catch (err) {
     const msg = (err as Error).message;
-    if (/suspended|excessive downloads/i.test(msg)) throw new DatasetRefused('legiscan', ds.session_id, msg);
+    if (/suspended|excessive downloads/i.test(msg)) {
+      suspendedReply = msg;
+      // LegiScan sent nothing, so the pair may be claimed again once access returns (CA_0754).
+      await db.query('SELECT ops.legiscan_mark_refused($1, $2)', [ds.session_id, ds.dataset_hash]).catch((e: Error) => {
+        console.error(`[legiscan] dataset ${ds.session_id}: refused by LegiScan, and could not mark it refused (${e.message.slice(0, 200)}); ` +
+          'it stays claimed, so this version will not be asked for again');
+      });
+      throw new DatasetRefused('legiscan', ds.session_id, msg);
+    }
     throw err;
   }
   await db.query('SELECT ops.legiscan_mark_received($1, $2)', [ds.session_id, ds.dataset_hash]).catch((err: Error) => {

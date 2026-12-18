@@ -25,7 +25,7 @@ function claimDb(claimed: boolean | Error) {
   const calls: string[] = [];
   return {
     calls,
-    query: vi.fn(async (sql: string) => {
+    query: vi.fn(async (sql: string, _params?: unknown[]) => {
       calls.push(sql);
       if (sql.includes('legiscan_claim_dataset')) {
         if (claimed instanceof Error) throw claimed;
@@ -79,9 +79,33 @@ describe('legiscanDatasetZip claims the version first (CA_0753)', () => {
     fetchMock.mockResolvedValue(zipBody('{"status":"ERROR","alert":{"message":"Your access to datasets has been suspended because of ' +
       'excessive downloads of unchanged datasets, same session_id + dataset_hash."}}'));
     const { legiscanDatasetZip } = await client();
-    const err = await legiscanDatasetZip('k', ds, { caller: 'test', db: claimDb(true) }).catch((e) => e);
+    const db = claimDb(true);
+    const err = await legiscanDatasetZip('k', ds, { caller: 'test', db }).catch((e) => e);
     expect(err.name).toBe('DatasetRefused');
     expect(err.kind).toBe('legiscan');
+    // LegiScan sent nothing: the pair is marked refused, so it can be claimed again later (CA_0754); never received.
+    expect(db.query.mock.calls.find(([sql]) => sql.includes('legiscan_mark_refused'))?.[1]).toEqual([2252, ds.dataset_hash]);
+    expect(db.calls.some((sql) => sql.includes('legiscan_mark_received'))).toBe(false);
+
+    // After one suspension reply, the same process asks for nothing more: no claim, no query, no call.
+    const other = { ...ds, session_id: 2253 };
+    const db2 = claimDb(true);
+    const before = fetchMock.mock.calls.length;
+    const err2 = await legiscanDatasetZip('k', other, { caller: 'test', db: db2 }).catch((e) => e);
+    expect(err2.kind).toBe('legiscan');
+    expect(err2.message).toMatch(/not asked/);
+    expect(db2.query).not.toHaveBeenCalled();
+    expect(fetchMock.mock.calls.length).toBe(before);
+  });
+
+  it('a plain failure (not a suspension) neither marks the pair refused nor stops later downloads', async () => {
+    fetchMock.mockResolvedValueOnce(zipBody('{"status":"ERROR","alert":{"message":"Unknown session"}}'));
+    const { legiscanDatasetZip } = await client();
+    const db = claimDb(true);
+    await expect(legiscanDatasetZip('k', ds, { caller: 'test', db })).rejects.toThrow();
+    expect(db.calls.some((sql) => sql.includes('legiscan_mark_refused'))).toBe(false);
+    fetchMock.mockResolvedValueOnce(zipBody(`{"status":"OK","dataset":{"zip":"${Buffer.from('PKzip').toString('base64')}"}}`));
+    expect((await legiscanDatasetZip('k', { ...ds, session_id: 2253 }, { caller: 'test', db: claimDb(true) })).toString()).toBe('PKzip');
   });
 
   it('legiscanQuery refuses getDataset outright, before any query or call', async () => {
