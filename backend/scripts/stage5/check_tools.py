@@ -3602,7 +3602,7 @@ def bill_readers_ms_sb_2105_pocket_control(t):
         assert ('{+pocket,+}' in w) == (tag == 'good'), (tag, w[:700])
 
 
-def table_input_fixture(t, page, op):
+def table_input_fixture(t, page, op, extra=None):
     """A bill-table run (stage5_prompts.py bill-table) over one state-xx bill whose saved copy is `page`: (part0.md,
     {path: text} of every file the prompt names under its wave folder)."""
     S, prof = stage5_dir(t, [], record_script=False)
@@ -3613,12 +3613,27 @@ def table_input_fixture(t, page, op):
     os.makedirs(f'{t}/copies'); open(f'{t}/copies/XX-HB-1-2025.introduced.htm', 'w').write(page)
     json.dump({'id': 'XX-HB-1-2025', 'title': 'A bill', 'operative_text': op, 'provenance': {'saved_copy': {'path': 'copies/XX-HB-1-2025.introduced.htm'}}},
               open(f'{st}/XX-HB-1-2025.json', 'w'))
+    for name, text in (extra or {}).items(): open(f'{st}/{name}', 'w').write(text)
     json.dump(['XX-HB-1-2025'], open(f'{t}/bills.json', 'w'))
     run('stage5_prompts.py', 'bill-table', '--profile', prof, '--state', 'xx', '--state-name', 'Xland', '--bills', f'{t}/bills.json', '--parts', '1',
         '--worktree', wt, '--saved-root', t)
     W = f'{S}/waves/xx-billtable'; part = open(f'{W}/part0.md').read()
     named = {f: open(f).read() for f in re.findall(r'`([^`]+\.txt)`', part) if f.startswith(W) and os.path.exists(f)}
     return part, named
+
+
+@check
+def bill_table_input_names_the_prior_law_on_file(t):
+    """W1 C3b (2026-12-18): the bill-table author reads each bill's file from the store folder, and the bill's prior law
+    sits beside it; its line now names each `<bill>.prior-law.*.txt` as the law as it stood before the bill. A bill
+    with no such file (another bill's file in the folder) names none."""
+    page = '<html><body><p>SECTION 1. A license is issued for five years.</p></body></html>'
+    op = 'Section 1. A license is issued for five years.'
+    part, _ = table_input_fixture(f'{t}/with', page, op, {'XX-HB-1-2025.prior-law.790.06.txt': '# XX-HB-1-2025 | prior law | s. 790.06 | as of 2025-01-10\n\nOld words.\n'})
+    line = [l for l in part.splitlines() if l.startswith('- XX-HB-1-2025')]
+    assert len(line) == 1 and 'XX-HB-1-2025.prior-law.790.06.txt' in line[0] and 'the law as it stood before the bill' in line[0], ('the prior law is not named', line, part[-500:])
+    part, _ = table_input_fixture(f'{t}/other', page, op, {'XX-HB-10-2025.prior-law.790.06.txt': '# XX-HB-10-2025 | prior law | s. 790.06 | as of 2025-01-10\n\nOld.\n'})
+    assert 'prior-law' not in part and 'stood before the bill' not in part, ('another bill\'s prior law is named', part[-500:])
 
 
 @check
@@ -3690,13 +3705,20 @@ def cited_law_reads_a_struck_or_added_reference_in_the_marked_copy(t):
     """W1 C2 (2026-12-18): find_needs read only operative_text, which the fill stripped of its marks, so a struck or
     added cross-reference was never a need. With the bill's marked copy it is (struck-reference, added-reference); a
     whole new section that cites law is not a reference change. Such a need is optional: the readers' prompt is never
-    held for it (cited_block). Tamper: the marks taken out: no reference need."""
+    held for it (cited_block). Tamper: the marks taken out: no reference need.
+    D23 (2026-12-18): the control first failed on the old code by TypeError (find_needs had no `marked=`), not on the
+    property. A find_needs without `marked=` is now called without it, and each reference need is asserted by itself, so
+    a version that takes `marked=` and ignores it (or lacks it) fails on the missing struck/added reference need."""
+    import inspect
     sys.path.insert(0, TOOLS); import importlib; cl = importlib.import_module('cited_law'); importlib.reload(cl); sys.path.remove(TOOLS)
     marked = ('A license is issued under [-s. 790.06, Florida Statutes-] {+s. 790.0655, Florida Statutes+}. {+' + 'The new program runs. ' * 12
               + 'It applies to s. 790.01, Florida Statutes, as well.+}')
     op = 'Section 1. Section 790.33, Florida Statutes, is repealed.'
-    needs, _ = cl.find_needs('FL-H-1-2024', op, 'fl', marked=marked)
+    takes = 'marked' in inspect.signature(cl.find_needs).parameters
+    needs, _ = cl.find_needs('FL-H-1-2024', op, 'fl', marked=marked) if takes else cl.find_needs('FL-H-1-2024', op, 'fl')
     kinds = {n['citation_key']: n['kind'] for n in needs}
+    assert kinds.get('fl:790.06') == 'struck-reference', ('the struck reference s. 790.06 in the marked copy is not a need: the marks were not read', kinds)
+    assert kinds.get('fl:790.0655') == 'added-reference', ('the added reference s. 790.0655 in the marked copy is not a need: the marks were not read', kinds)
     assert kinds == {'fl:790.33': 'repeal', 'fl:790.06': 'struck-reference', 'fl:790.0655': 'added-reference'}, kinds
     plain = re.sub(r'\[-|-\]|\{\+|\+\}', '', marked); assert '{+' not in plain and '[-' not in plain, 'the tamper did not apply'
     needs, _ = cl.find_needs('FL-H-1-2024', op, 'fl', marked=plain)
@@ -3966,6 +3988,68 @@ def checker_twin_checks_read_the_saved_root(t):
            and not any(k.arg == 'saved_root' for k in n.keywords)
            and len(n.args) < {'audit_twins': 3, 'same_text_twins': 3, 'in_force_twins': 4}[n.func.id]]
     assert not bad, ('twin check called without the saved root', bad)
+
+
+@check
+def prior_covers_needs_the_whole_subsection_chain(t):
+    """Review of #2323 (1): prior_covers compared only the need's first subsection letter with a prefix test, so a file
+    quoting (g)(1) "covered" a need for (g)(2) or the whole (g), and a "(b) lead-in" covered (b)(5): the need read
+    "shown above as prior law" and never reached the not-looked-up stop. A header covers a need only when one of its
+    listed chains is the need's chain or a broader part of it; a lead-in covers no deeper part."""
+    br = _load_tool('bill_readers')
+    n = lambda key, unit: {'citation_key': key, 'unit': unit}
+    cases = [('39-17-1307(g)(1)', n('tn:39-17-1307', 'subdivision (g)(2)'), False),
+             ('39-17-1307(g)(1)', n('tn:39-17-1307', 'subsection (g)'), False),
+             ('39-17-1307(g)(1)', n('tn:39-17-1307', 'subdivision (g)(1)'), True),
+             ('39-17-1307(g)', n('tn:39-17-1307', 'subdivision (g)(1)'), True),
+             ('39-17-1366(b)(5), (d) and (j)', n('tn:39-17-1366', 'subdivision (b)(3)'), False),
+             ('39-17-1366(b)(5), (d) and (j)', n('tn:39-17-1366', 'subsection (j)'), True),
+             ('39-17-1366(b)(5), (d) and (j)', n('tn:39-17-1366', 'subdivision (d)(2)'), True),
+             ('39-17-1307(g)(1) and 39-17-1351(b) lead-in, (b)(1) and (b)(2)', n('tn:39-17-1351', 'subdivision (b)(5)'), False),
+             ('39-17-1307(g)(1) and 39-17-1351(b) lead-in, (b)(1) and (b)(2)', n('tn:39-17-1351', 'subdivision (b)(2)'), True),
+             ('39-17-1366', n('tn:39-17-1366', 'subdivision (b)(3)'), True)]
+    bad = [(h, u['unit'], want) for h, u, want in cases if br.prior_covers(h, u) != want]
+    assert not bad, ('prior_covers got these wrong (header, need, want)', bad)
+
+
+@check
+def drop_our_prose_keeps_the_law_around_a_summary_apart(t):
+    """Review of #2323 (2): dropping a summary paragraph in the middle of a file removed the blank line before AND after
+    it, gluing the law paragraphs around it ("law text.(b) Next"). The law stays as printed, paragraphs apart."""
+    br = _load_tool('bill_readers')
+    got = br.drop_our_prose('Sec. 1 law text.\n\nWhat the bill changes: it adds (b).\n\n(b) Next law paragraph.')
+    assert got == 'Sec. 1 law text.\n\n(b) Next law paragraph.', repr(got)
+    got = br.drop_our_prose('Sec. 1 law text.\n\nWhat the bill changes: it adds (b).')
+    assert got == 'Sec. 1 law text.', repr(got)
+
+
+@check
+def a_need_is_not_resolved_by_prior_law_the_budget_cut(t):
+    """Review of #2323 (3): when PRIOR_MAX cut a prior-law item, a need that item covered still read "shown above as
+    prior law" and counted as resolved, though its text was gone. Only an item shown whole covers a need; a cut one leaves
+    the need unresolved (the run stops on it). Control: with room for the item, the need is resolved by it."""
+    br = _load_tool('bill_readers'); import cited_law, _cited_proof as pf
+    os.makedirs(t)
+    f = f'{t}/XX-HB-1-2025.prior-law.1-2-3.txt'
+    open(f, 'w').write('# XX-HB-1-2025 | prior law | 1-2-3 | as of 2025-01-01\n\n1-2-3. ' + 'The old law. ' * 400 + '\n')
+    need = {'citation_key': 'xx:1-2-3', 'unit': 'section', 'citation': '1-2-3', 'scope': 'state-xx', 'kind': 'amend'}
+    saved = (br.prior_law_files, cited_law.find_needs, cited_law.marked_copy, cited_law.bill_date, pf.load_law, pf.recent_dead_end, br.PRIOR_MAX)
+    try:
+        br.prior_law_files = lambda inst_path, bill: [f]
+        cited_law.find_needs = lambda *a, **k: ([need], None)
+        cited_law.marked_copy = lambda *a, **k: None
+        cited_law.bill_date = lambda *a, **k: '2025-01-02'
+        pf.load_law = lambda *a, **k: None
+        pf.recent_dead_end = lambda *a, **k: False
+        out = {}
+        for tag, room in (('cut', 1_000), ('room', 80_000)):
+            br.PRIOR_MAX = room
+            block, unresolved = br.cited_block('XX-HB-1-2025', {}, t, None, None, 'xx', None, inst_path=f'{t}/XX-HB-1-2025.json')
+            out[tag] = (unresolved, 'shown above as prior law' in block)
+    finally:
+        br.prior_law_files, cited_law.find_needs, cited_law.marked_copy, cited_law.bill_date, pf.load_law, pf.recent_dead_end, br.PRIOR_MAX = saved
+    assert out['room'] == ([], True), ('control: the whole item covers the need', out)
+    assert out['cut'] == (['xx:1-2-3'], False), ('a need resolved by prior law the budget cut', out)
 
 
 @check
@@ -4568,6 +4652,132 @@ def bill_readers_prompts_cut_the_law_at_30000(t):
     p, D = cited_prompts(t, P, T, S)
     sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
     assert 'cut at 30,000 characters' in sec and len(sec) < 30_600 and sec.count('```') % 2 == 0, (len(sec), sec[-400:])
+
+PL_URL = 'https://www.flsenate.gov/Laws/Statutes/2019/790.06'
+PL_OP = 'Section 1. Section 790.06, Florida Statutes, is amended to read: 790.06 A license is issued for five years.'
+
+
+def prior_law_file(S, xx, bill, section, body, as_of='2020-01-10 (filed)', name=None):
+    """A `<bill>.prior-law.<name>.txt` beside the bill's instrument, in the form the C3 files use: `# ` header lines
+    (bill | prior law | section | as of; source lines with kind and URL), a blank line, then the quoted text."""
+    f = f'{S}/instruments/state-{xx}/{bill}.prior-law.{name or "790.06"}.txt'
+    open(f, 'w').write(f'# {bill} | prior law | {section} | as of {as_of}\n'
+                       f'# source 1: Florida Statutes 2019, chapter 790 (official, Online Sunshine) | official {PL_URL} | saved copy x.htm | sha256 ab12\n'
+                       f'# saved 2026-12-18 under ruling gun-policy.s5-unshown-change-prior-law.\n\n{body}\n')
+    return f
+
+
+@check
+def bill_readers_prompts_carry_the_prior_law_on_file(t):
+    """W1 C3b (2026-12-18): the prior law saved for a bill (`<bill>.prior-law.<section>.txt` beside its instrument, ruling
+    gun-policy.s5-unshown-change-prior-law) reached no reader: no tool read the files. Both prompts now show each file in
+    the law section, labelled as the law as it stood before the bill, with its section, as-of date, source kind and URL
+    from the header, and the quoted text whole; the `# ` header lines are not quoted."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP)
+    prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START (1) The license runs four years.\n(2) PRIOR-END')
+    p, D = cited_prompts(t, P, T, S)
+    for n in (1, 2):
+        sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-{n}.md').read())
+        for want in ('- s. 790.06, F.S. — PRIOR LAW: the law as it stood before this bill, as of 2020-01-10 (filed). Source kind: official code.',
+                     f'  Source, official code: {PL_URL}', '  PRIOR-START (1) The license runs four years.\n  (2) PRIOR-END', '```text'):
+            assert want in sec, (n, 'the prior law is not in the prompt with its label', want, sec[-900:])
+        assert '(none)' not in sec and 'sha256 ab12' not in sec and 'saved 2026-12-18' not in sec, ('header lines are quoted', sec[-900:])
+
+
+@check
+def bill_readers_prompts_cut_the_prior_law_and_name_it(t):
+    """W1 C3b, D34: prior law has its own budget, PRIOR_MAX (80,000 characters). A file the cut shortens is named in the
+    cut note as "prior law, <section>", its start shown and its end not; a file of 45,000 characters (over CITED_MAX)
+    is shown whole."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP)
+    prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START' + ' word' * 17000 + ' PRIOR-END')
+    p, D = cited_prompts(t, P, T, S)
+    sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
+    assert 'cut at 80,000 characters' in sec and 'Cut short or left out: prior law, s. 790.06, F.S..' in sec, ('the cut prior law is not named', sec[-500:])
+    assert 'PRIOR-START' in sec and 'PRIOR-END' not in sec and len(sec) < 80_800 and sec.count('```') % 2 == 0, (len(sec), sec[-400:])
+    t2 = f'{t}/mid'; P, S, S5, T = cited_readers_fixture(t2, 'fl', CR_FL_BILL, PL_OP)
+    prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START' + ' word' * 9000 + ' PRIOR-END')
+    p, D = cited_prompts(t2, P, T, S)
+    sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
+    assert 'PRIOR-END' in sec and 'cut at' not in sec, ('a prior law over 30,000 and under 80,000 characters is cut', sec[-400:])
+
+
+@check
+def bill_readers_prompts_prior_law_leaves_the_cited_law_its_budget(t):
+    """D34 (2026-12-18): prior law and cited law have budgets of their own. A bill with 45,000 characters of prior law
+    and one proven repealed section shows both whole: the prior law does not push the cited law past CITED_MAX."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    cited_law_file(S, 'state:fl', 'fl:790.33', 's. 790.33, F.S.', [cited_version()], [])
+    prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START' + ' word' * 9000 + ' PRIOR-END')
+    p, D = cited_prompts(t, P, T, S)
+    sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
+    assert 'LAW-WORDING-SENTINEL' in sec and f'- Section 790.33, Florida Statutes — {CR_FL_DETAIL}' in sec, ('the prior law ate the cited law\'s budget', sec[-600:])
+    assert 'PRIOR-END' in sec and 'cut at' not in sec, sec[-600:]
+
+
+@check
+def bill_readers_prompts_leave_out_our_what_the_bill_changes(t):
+    """D34: a paragraph that begins "What the bill changes" is our summary of the bill, not the law: it stays in the file
+    and is not in the prompt; the state's words before and after it still are (a state's "Note: ..." included).
+    Tamper: the paragraph renamed ("Summary of the change"), the rule misses it, and it is in the prompt."""
+    for tag, head, shown in (('ours', 'What the bill changes for someone with a gun in a vehicle:', False), ('renamed', 'Summary of the change:', True)):
+        P, S, S5, T = cited_readers_fixture(f'{t}/{tag}', 'fl', CR_FL_BILL, PL_OP)
+        f = prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'STATUTE-BEFORE (1) The license runs four years.\n\n'
+                           f'{head} OUR-SUMMARY-SENTINEL it adds a year.\n\nNote: STATUTE-AFTER the editor\'s note.')
+        assert 'OUR-SUMMARY-SENTINEL' in open(f).read(), 'the file keeps the paragraph'
+        p, D = cited_prompts(f'{t}/{tag}', P, T, S)
+        for n in (1, 2):
+            sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-{n}.md').read())
+            assert ('OUR-SUMMARY-SENTINEL' in sec) == shown, (tag, n, 'our summary paragraph', sec[-600:])
+            assert 'STATUTE-BEFORE (1) The license runs four years.' in sec and "Note: STATUTE-AFTER the editor's note." in sec, (tag, n, sec[-600:])
+
+
+@check
+def bill_readers_prompts_scrub_the_prior_law(t):
+    """W1 C3b: the prior law goes through the same person scrub as the cited law (bill_readers_prompts_scrub_the_law)."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP)
+    f = prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START The office is named for Ann Quillfeather (p-7f3a9c01). PRIOR-END')
+    assert 'Ann Quillfeather' in open(f).read(), 'tamper: a roster name is in the prior law'
+    p, D = cited_prompts(t, P, T, S)
+    for n in (1, 2):
+        sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-{n}.md').read())
+        assert 'The office is named for [a person] ([a person]). PRIOR-END' in sec, (n, 'the scrubbed prior law is not in the prompt', sec[-600:])
+        assert 'Quillfeather' not in sec and 'p-7f3a9c01' not in sec, (n, sec[-600:])
+
+
+@check
+def bill_readers_prompts_without_prior_law_are_unchanged(t):
+    """W1 C3b: a bill with no prior-law file of its own gets the prompt it got before: another bill's file in the same
+    folder (FL-H-10-2020, and the twin FL-H-1-2021) is not read, the law section stays "(none)", and both prompts are
+    the bytes they are with those files gone."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP)
+    p, D = cited_prompts(t, P, T, S)
+    before = {n: open(f'{D}/{CR_FL_BILL}/reader-{n}.md').read() for n in (1, 2)}
+    for other in ('FL-H-10-2020', 'FL-H-1-2021'): prior_law_file(S, 'fl', other, 's. 790.06, F.S.', f'OTHER-BILL-PRIOR {other}')
+    shutil.rmtree(D); p, D = cited_prompts(t, P, T, S)
+    for n in (1, 2):
+        now = open(f'{D}/{CR_FL_BILL}/reader-{n}.md').read()
+        assert 'OTHER-BILL-PRIOR' not in now and cited_section(now).strip().endswith('\n\n(none)'), (n, cited_section(now)[-400:])
+        assert now == before[n], (n, 'the prompt of a bill with no prior law changed')
+
+
+@check
+def bill_readers_prompts_show_a_section_once_prior_law_first(t):
+    """W1 C3b: a cited-law need whose section a prior-law file quotes is shown once, from the prior-law file, and says
+    so (TN-SB-1812-2023 deletes 39-17-1366(h); its file quotes it; the cited-law lookup had a dead end). A section the
+    header lists only as not on file ("partial: ... not on file", TN-HB-40-2017) keeps its "not found" line."""
+    bill, date = 'TN-SB-1-2023', '2023-01-20'
+    nf = '— not found: no wording proven to be from before this bill is on file.'
+    for tag, section, shown in (('covered', 'T.C.A. 39-17-1307(g) and 39-17-1366(h)', True),
+                                ('partial', 'T.C.A. 39-17-1307(g) (partial: 39-17-1366(h) not on file)', False)):
+        P, S, S5, T = cited_readers_fixture(f'{t}/{tag}', 'tn', bill, CL_FORMS['tn'][bill], date=date)
+        cited_dead_end(S, 'tn:39-17-1366', bill, date)
+        prior_law_file(S, 'tn', bill, section, 'PRIOR-1366H-SENTINEL', as_of=date, name='39-17-1366h')
+        p, D = cited_prompts(f'{t}/{tag}', P, T, S)
+        sec = cited_section(open(f'{D}/{bill}/reader-1.md').read())
+        assert 'PRIOR-1366H-SENTINEL' in sec and f'- {section} — PRIOR LAW' in sec, (tag, sec[-700:])
+        assert ('shown above as prior law' in sec) == shown and (nf in sec) == (not shown), (tag, 'shown once, prior law first', sec[-700:])
+        assert sec.index('PRIOR LAW') < sec.index('39-17-1366(h), subsection (h)'), (tag, 'the prior law comes first', sec[-700:])
 
 CL_KY = ('The following KRS section is repealed: 237.115 Construction of KRS 237.110 -- Prohibition by local government units of '
          'carrying concealed deadly weapons in governmental buildings -- Restriction on criminal penalties.')
