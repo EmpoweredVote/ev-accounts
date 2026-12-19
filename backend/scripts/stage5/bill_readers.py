@@ -1027,7 +1027,8 @@ TEXT_FAULT_FILE = 'text-fault.json'
 # Head decision D38 (2026-12-19): the action-line rule (change_actions) holds a bill with NO status row only in a state
 # whose grammar was checked against W1-C3's own calls. A review run over all 4,292 stored instruments found it wrong in
 # GA, PA, MA, ND, WA, HI and others (conflict-repeal clauses, "by inserting ... the following section", "are each
-# amended", printed line numbers). Elsewhere such a bill is read, with NO_OLD_LAW_NOTE in its prompt.
+# amended", printed line numbers). Elsewhere such a bill is read, with NO_OLD_LAW_NOTE in its prompt (as is any read
+# bill with no marks, no prior law and no not-needed row, D39).
 TEXT_FAULT_STATES = {
     'tn',   # 2026-12-19: on the 36 TN answer-key bills with no marks, the rule alone agreed with W1-C3 on all (32 needed
             # prior law, 4 not-needed); TN prints no marks at all, so every amending TN bill depends on it
@@ -1180,9 +1181,10 @@ def text_fault(inst, bill, whole, inst_path, statuses, cited=None):
 
 
 def old_law_note(inst, bill, whole, inst_path, statuses):
-    """NO_OLD_LAW_NOTE for a bill that is read although its prompt shows no change marks and no prior law, in a state
-    outside TEXT_FAULT_STATES, with no status row (D38); else ''. full_copy's note already says the copy shows no marks."""
-    if bill[:2].lower() in TEXT_FAULT_STATES or bill in statuses or prior_law_files(inst_path, bill): return ''
+    """NO_OLD_LAW_NOTE for a bill that is read although its prompt shows no change marks and no prior law, in every
+    state (D38, D39: a TN/SC extract with no action line is read too), unless its status row says not-needed; else ''.
+    full_copy's note already says the copy shows no marks."""
+    if (statuses.get(bill) or ('',))[0] == 'not-needed' or prior_law_files(inst_path, bill): return ''
     if has_marks(whole or '') or (whole or '').startswith('Legend printed in this copy:') or has_marks(inst.get('operative_text') or ''): return ''
     return NO_OLD_LAW_NOTE
 

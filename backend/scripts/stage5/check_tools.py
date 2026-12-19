@@ -4893,6 +4893,23 @@ def text_fault_needs_a_line_that_names_what_it_acts_on(t):
 
 
 @check
+def a_read_tennessee_extract_gets_the_old_law_note(t):
+    """Head decision D39 (2026-12-19): 95 TN/SC bills stored only as an extract ("(replaced)", "amends ...", no "is
+    amended" line) are read, because the action-line rule finds nothing to hold; the round-2 note went only to bills
+    outside TEXT_FAULT_STATES, so they were read with no word that the change and the old law are not shown
+    (TN-HB-2757-2017). Any bill that is read with no marks, no prior law and no not-needed status gets the note, in
+    every state; a not-needed bill does not."""
+    br = _load_tool('bill_readers')
+    ext = 'Summary: the bill (replaced) the handgun carry permit fee provisions of present law with a new schedule.'
+    assert not br.change_actions(ext), ('the tamper premise: no action line in the extract', br.change_actions(ext))
+    p, D, S = tf_go(t, ext, TF_BILL)
+    assert tf_state(D, TF_BILL) == ('read', ''), (tf_state(D, TF_BILL), p.stderr[-400:])
+    assert open(f'{D}/{TF_BILL}/reader-1.md').read().count(br.NO_OLD_LAW_NOTE) == 1, 'a read TN extract gets the note once'
+    p, D, S = tf_go(f'{t}/nn', ext, TF_BILL, status=('not-needed', 'the bill only adds new text'))
+    assert br.NO_OLD_LAW_NOTE not in open(f'{D}/{TF_BILL}/reader-1.md').read(), 'a not-needed bill gets no note'
+
+
+@check
 def text_fault_reads_an_unverified_state_with_the_old_law_note(t):
     """Head decision D38: outside TEXT_FAULT_STATES the action-line grammar is not verified, so a bill with no status row,
     no marks and no prior law is read, and its whole-bill heading says the old law is not on file and a change the text
