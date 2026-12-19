@@ -10,7 +10,7 @@ passes, holds the rest, and reverses a decision later evidence contradicts.
 
 | Gate | Passes when | A held bill gets |
 |---|---|---|
-| G0 readers | both readers give the same answer, neither `ask-chris` nor `cannot-read`; reader 2 read the prompt re-ordered (the bill first, the rulings reversed), so agreement is also stability on a re-read | `bill-split`, `fault` (both cannot-read) or `question` item |
+| G0 readers | both readers give the same answer, neither `ask-chris` nor `cannot-read`; reader 2 read the prompt re-ordered (the bill first, the rulings reversed), so agreement is also stability on a re-read. A text fault (no change marks, no prior law: `bill_readers.text_fault`, `prior-law-status.tsv`) gets no reader prompt and is held here as `text-fault` | `bill-split`, `fault` (both cannot-read, or a text fault) or `question` item |
 | G1 precedent | the answer is among the answers of the example bills of every ruling both readers cite (`_precedent.py`) | `question` item |
 | G2 impact | `rule_impact` raises no warning sign but `gated` (it reads the votes, not the decision) | `question` item |
 | G3 third model | another vendor's model (OpenRouter, `qwen/qwen4-max`, chosen by a bake-off on 30 tuning bills 2026-12-16) gives the same answer | `question` item |

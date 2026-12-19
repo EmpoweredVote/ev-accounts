@@ -3423,13 +3423,14 @@ def bill_readers_prompts_show_repeated_sections_as_their_differences(t):
     """Exam of 53 (2026-12-16): CA-AB-2629-2024's copy prints one code section eight times (210,000 characters), and the
     60,000 cut dropped SEC. 2, whose one change (adding s. 1370.02) was the bill's act. A copy over the cut now shows each
     section that repeats an earlier one as its differences from it, so the change is inside the prompt; a copy under the
-    cut is shown as it is."""
+    cut is shown as it is. (Text-fault hold, 2026-12-19: the digest carries one added word, so the copy shows a change
+    mark as a real California copy does; with none, an "is amended to read" bill with no prior law gets no prompt.)"""
     fl = ('XX-HB-1-2025', 'XX-HB-2-2025')
     os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
     os.makedirs(f'{t}/copies')
     body = ' '.join(f'({i}) The court shall notify the department of order number {i} within {i % 7 + 2} days.' for i in range(420))
     sec = lambda head, extra: f'<p>{head} Section 8103 of the Code is amended to read: 8103. {body} Pursuant to Section 1370{extra} or 1370.1.</p>'
-    big = '<html><body><p>DIGEST: this bill adds a new group.</p>' + sec('SECTION 1.', '') + sec('SEC. 1.1.', '') + sec('SEC. 2.', ', 1370.02,') + '</body></html>'
+    big = '<html><body><p>DIGEST: this bill adds a <u>new</u> group.</p>' + sec('SECTION 1.', '') + sec('SEC. 1.1.', '') + sec('SEC. 2.', ', 1370.02,') + '</body></html>'
     assert len(big) > 3 * 25_000, len(big)
     open(f'{t}/copies/XX-HB-1-2025.amended.htm', 'w').write(big)
     open(f'{t}/copies/XX-HB-2-2025.amended.htm', 'w').write('<p>SECTION 1. Short. One two three.</p><p>SEC. 2. Short. One two three.</p>')
@@ -4582,15 +4583,17 @@ def bill_readers_prompts_carry_the_cited_law(t):
 def bill_readers_prompts_say_not_found(t):
     """Cited-law spec step 5: a need with a dead end younger than 183 days for this key, bill and date, and no version
     that covers the bill, reads "not found" and tells the reader to answer cannot-read if the bill needs it. A bill
-    with no date is resolved only by its own "no date" dead end."""
-    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    with no date is resolved only by its own "no date" dead end. (Text-fault hold, 2026-12-19: the bill also shows a
+    marked change, CR_MARKED; a bill whose only change is a repeal not found is a text fault and gets no prompt:
+    text_fault_holds_an_unshown_repeal.)"""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.' + CR_MARKED)
     cited_dead_end(S, 'fl:790.33', CR_FL_BILL, CR_FL_DATE)
     p, D = cited_prompts(t, P, T, S)
     sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
     want = ('- Section 790.33, Florida Statutes — not found: no wording proven to be from before this bill is on file. If the bill '
             'cannot be read without it, answer cannot-read.')
     assert want in sec and 'LAW-WORDING-SENTINEL' not in sec and '(none)' not in sec, sec
-    t2 = f'{t}/nodate'; P, S, S5, T = cited_readers_fixture(t2, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.', date=None)
+    t2 = f'{t}/nodate'; P, S, S5, T = cited_readers_fixture(t2, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.' + CR_MARKED, date=None)
     cited_dead_end(S, 'fl:790.33', CR_FL_BILL, None)
     p, D = cited_prompts(t2, P, T, S)
     assert want in cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read()), 'no date: the "no date" dead end resolves it'
@@ -4655,6 +4658,8 @@ def bill_readers_prompts_cut_the_law_at_30000(t):
 
 PL_URL = 'https://www.flsenate.gov/Laws/Statutes/2019/790.06'
 PL_OP = 'Section 1. Section 790.06, Florida Statutes, is amended to read: 790.06 A license is issued for five years.'
+PL_OP_MARKED = 'Section 1. Section 790.06, Florida Statutes, is amended to read: 790.06 A license is issued for [-four-] {+five+} years.'
+CR_MARKED = ' Section 2. Section 790.06, Florida Statutes, is amended to read: 790.06 A license runs [-four-] {+five+} years.'
 
 
 def prior_law_file(S, xx, bill, section, body, as_of='2020-01-10 (filed)', name=None):
@@ -4749,8 +4754,13 @@ def bill_readers_prompts_scrub_the_prior_law(t):
 def bill_readers_prompts_without_prior_law_are_unchanged(t):
     """W1 C3b: a bill with no prior-law file of its own gets the prompt it got before: another bill's file in the same
     folder (FL-H-10-2020, and the twin FL-H-1-2021) is not read, the law section stays "(none)", and both prompts are
-    the bytes they are with those files gone."""
-    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP)
+    the bytes they are with those files gone. (Text-fault hold, 2026-12-19: the bill shows a marked change, PL_OP_MARKED;
+    PL_OP with no marks and only another bill's file is a text fault, before and after: the other file lifts no hold.)"""
+    t0 = f'{t}/unmarked'; P, S, S5, T = cited_readers_fixture(t0, 'fl', CR_FL_BILL, PL_OP)
+    for other in ('FL-H-10-2020', 'FL-H-1-2021'): prior_law_file(S, 'fl', other, 's. 790.06, F.S.', f'OTHER-BILL-PRIOR {other}')
+    p, D = cited_prompts(t0, P, T, S)
+    assert not os.path.exists(f'{D}/{CR_FL_BILL}/reader-1.md') and os.path.exists(f'{D}/{CR_FL_BILL}/text-fault.json'), ('another bill\'s prior law lifted the hold', p.stderr)
+    t = f'{t}/marked'; P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP_MARKED)
     p, D = cited_prompts(t, P, T, S)
     before = {n: open(f'{D}/{CR_FL_BILL}/reader-{n}.md').read() for n in (1, 2)}
     for other in ('FL-H-10-2020', 'FL-H-1-2021'): prior_law_file(S, 'fl', other, 's. 790.06, F.S.', f'OTHER-BILL-PRIOR {other}')
@@ -4778,6 +4788,181 @@ def bill_readers_prompts_show_a_section_once_prior_law_first(t):
         assert 'PRIOR-1366H-SENTINEL' in sec and f'- {section} — PRIOR LAW' in sec, (tag, sec[-700:])
         assert ('shown above as prior law' in sec) == shown and (nf in sec) == (not shown), (tag, 'shown once, prior law first', sec[-700:])
         assert sec.index('PRIOR LAW') < sec.index('39-17-1366(h), subsection (h)'), (tag, 'the prior law comes first', sec[-700:])
+
+# ---- text faults: "cannot read the change" (ruling gun-policy.s5-unshown-change-prior-law, 2026-12-19) ----
+TF_ADDS = 'Section 1. Section 790.0655, Florida Statutes, is created to read: 790.0655 A waiting period of three days applies.'
+TF_SC_ADDS = ('SECTION 1. Chapter 31, Title 23 of the 1976 Code is amended by adding: "Article 2 Background Checks Section 23-31-70. '
+              'A check is required for every sale."')
+TF_SUBSECTION = ('SECTION 1. Tennessee Code Annotated, Section 39-17-1366(j), is amended by adding the following as a new subdivision: '
+                 '(3) The department shall charge a renewal fee of fifty dollars ($50.00).')
+
+
+def tf_state(D, b):
+    """('held', reason) when prompts wrote <D>/<b>/text-fault.json and no reader prompt, ('read', '') when it wrote both
+    reader prompts and no text-fault.json, else ('mixed', what is there)."""
+    has = {f: os.path.exists(f'{D}/{b}/{f}') for f in ('reader-1.md', 'reader-2.md', 'text-fault.json')}
+    if has['text-fault.json'] and not has['reader-1.md'] and not has['reader-2.md']:
+        return 'held', json.load(open(f'{D}/{b}/text-fault.json'))['reason']
+    if has['reader-1.md'] and has['reader-2.md'] and not has['text-fault.json']: return 'read', ''
+    return 'mixed', str(has)
+
+
+@check
+def text_fault_holds_an_unshown_amendment_until_its_prior_law_is_on_file(t):
+    """Ruling gun-policy.s5-unshown-change-prior-law: "until [the prior law] is on file the bill is a text fault, held as
+    'cannot read the change', never decided by readers". A bill "amended to read" whose prompt shows no change marks and
+    no prior law gets no reader prompt: text-fault.json with the reason, a TEXT FAULT line, no job. Its prior-law file
+    beside the instrument lifts the hold (the prompts are written and text-fault.json is removed); taking the file away
+    holds it again and removes the prompts left from the read run. The same bill with a marked change is read."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP)
+    p, D = cited_prompts(t, P, T, S)
+    st, why = tf_state(D, CR_FL_BILL)
+    assert st == 'held' and why.startswith('cannot read the change:') and 'changes existing law' in why and 'is amended to read' in why, (st, why, p.stderr)
+    assert f'TEXT FAULT {CR_FL_BILL}: cannot read the change' in p.stderr and f'read-{CR_FL_BILL}-' not in open(f'{D}/jobs.tsv').read(), p.stderr
+    f = prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START (1) The license runs four years. PRIOR-END')
+    p, D = cited_prompts(t, P, T, S)
+    assert tf_state(D, CR_FL_BILL) == ('read', '') and 'TEXT FAULT' not in p.stderr, (tf_state(D, CR_FL_BILL), p.stderr)
+    os.remove(f); p, D = cited_prompts(t, P, T, S)
+    assert tf_state(D, CR_FL_BILL)[0] == 'held', ('the prompts of the read run are left beside the hold', tf_state(D, CR_FL_BILL))
+    t2 = f'{t}/marked'; P, S, S5, T = cited_readers_fixture(t2, 'fl', CR_FL_BILL, PL_OP_MARKED)
+    p, D = cited_prompts(t2, P, T, S)
+    assert tf_state(D, CR_FL_BILL) == ('read', ''), ('a marked change is shown: read', tf_state(D, CR_FL_BILL))
+
+
+@check
+def text_fault_reads_a_bill_that_only_adds_new_sections(t):
+    """text_fault's rule for a bill with no status row: a bill whose action lines only add NEW sections or larger units
+    prints them whole and is read ("is created to read"; South Carolina's "is amended by adding:" an Article heading;
+    W1-C3 called all such bills not-needed). One that adds a new subdivision INSIDE an existing section is held: whether
+    TN-HB-1018-2022's "(3) The department shall charge a renewal fee of fifty dollars" raises a fee or sets a first one
+    depends on the old (j) (Chris's answer moved from rung 4 to rung 3 once it was on file)."""
+    for tag, text, want in (('created', TF_ADDS, 'read'), ('sc-article', TF_SC_ADDS, 'read'), ('subdivision', TF_SUBSECTION, 'held')):
+        P, S, S5, T = cited_readers_fixture(f'{t}/{tag}', 'fl', CR_FL_BILL, text)
+        p, D = cited_prompts(f'{t}/{tag}', P, T, S)
+        assert tf_state(D, CR_FL_BILL)[0] == want, (tag, want, tf_state(D, CR_FL_BILL), p.stderr[-500:])
+
+
+@check
+def text_fault_reads_an_own_style_copy(t):
+    """D27: a copy that marks changes in its own printed style (Maryland CAPITALS and [brackets], its legend quoted)
+    shows the change, so an "amended to read" bill with such a copy and no prior law is read, not held."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP)
+    os.makedirs(f'{t}/copies'); c = f'{t}/copies/{CR_FL_BILL}.enrolled.txt'
+    open(c, 'w').write('EXPLANATION: CAPITALS INDICATE MATTER ADDED TO EXISTING LAW.\n[Brackets] indicate matter deleted from existing law.\n\n'
+                       'SECTION 1. BE IT ENACTED, That Section 790.06 be amended to read: A license is issued for [four] FIVE years.\n')
+    f = f'{S}/instruments/state-fl/{CR_FL_BILL}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': c}}; json.dump(d, open(f, 'w'))
+    p, D = cited_prompts(t, P, T, S)
+    assert tf_state(D, CR_FL_BILL) == ('read', ''), (tf_state(D, CR_FL_BILL), p.stderr[-500:])
+    assert 'Legend printed in this copy: "CAPITALS INDICATE MATTER ADDED TO EXISTING LAW."' in open(f'{D}/{CR_FL_BILL}/reader-1.md').read()
+    os.remove(c); open(c, 'w').write('SECTION 1. Section 790.06 is amended to read: A license is issued for five years.\n')
+    p, D = cited_prompts(t, P, T, S)
+    assert tf_state(D, CR_FL_BILL)[0] == 'held', ('control: the same copy without its legend shows nothing', tf_state(D, CR_FL_BILL))
+
+
+@check
+def text_fault_holds_an_unshown_repeal(t):
+    """A bill whose only change is a repeal shows the removed law only through the cited-law block: with a version that
+    covers its date the law is quoted and the bill is read (ME-LD-598-2017, 2026-12-19); with only a dead end ("not
+    found") it is a text fault."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    cited_dead_end(S, 'fl:790.33', CR_FL_BILL, CR_FL_DATE)
+    p, D = cited_prompts(t, P, T, S)
+    st, why = tf_state(D, CR_FL_BILL)
+    assert st == 'held' and 'is repealed' in why, (st, why, p.stderr[-500:])
+    t2 = f'{t}/found'; P, S, S5, T = cited_readers_fixture(t2, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    cited_law_file(S, 'state:fl', 'fl:790.33', 's. 790.33, F.S.', [cited_version()], [])
+    p, D = cited_prompts(t2, P, T, S)
+    assert tf_state(D, CR_FL_BILL) == ('read', ''), ('the removed law is quoted: read', tf_state(D, CR_FL_BILL), p.stderr[-500:])
+
+
+@check
+def text_fault_follows_the_prior_law_status_row(t):
+    """<store>/prior-law-status.tsv decides before the action lines: `not-needed` reads an "amended to read" bill;
+    `not-found` holds a bill that only adds a section, the reason quoting the row; `partial` with a prior-law file reads
+    it unless the reason starts "deciding part not on file"; a status not in the list stops the run (exit 2)."""
+    def go(tag, text, status, reason, prior=False):
+        P, S, S5, T = cited_readers_fixture(f'{t}/{tag}', 'fl', CR_FL_BILL, text)
+        open(f'{S}/prior-law-status.tsv', 'w').write(f'# note\nbill\tstatus\treason\n{CR_FL_BILL}\t{status}\t{reason}\n')
+        if prior: prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'Old words.')
+        p, D = cited_prompts(f'{t}/{tag}', P, T, S, ok=False)
+        return p, D
+    p, D = go('not-needed', PL_OP, 'not-needed', 'the bill only adds words'); assert tf_state(D, CR_FL_BILL)[0] == 'read', (tf_state(D, CR_FL_BILL), p.stderr)
+    p, D = go('not-found', TF_ADDS, 'not-found', 's. 790.0655 NF-SENTINEL')
+    st, why = tf_state(D, CR_FL_BILL); assert st == 'held' and 'not-found: s. 790.0655 NF-SENTINEL' in why, (st, why, p.stderr)
+    p, D = go('partial', PL_OP, 'partial', 'saved: (1); not on file: (2)', prior=True); assert tf_state(D, CR_FL_BILL)[0] == 'read', tf_state(D, CR_FL_BILL)
+    p, D = go('partial-deciding', PL_OP, 'partial', 'deciding part not on file: (2)', prior=True)
+    st, why = tf_state(D, CR_FL_BILL); assert st == 'held' and 'lacks the part that decides' in why, (st, why)
+    p, D = go('bad', PL_OP, 'maybe', 'x'); assert p.returncode == 2 and 'status must be one of' in p.stderr and not os.path.exists(D), (p.returncode, p.stderr)
+
+
+@check
+def prior_law_status_matches_the_files(t):
+    """The store's prior-law-status.tsv agrees with its prior-law files: every `saved` or `partial` row has a
+    `<bill>.prior-law.*.txt` beside the instrument, and every file's bill has a saved or partial row. Positive control on
+    a copy: a saved row with no file, a file with no row and a file whose row says not-found are each reported."""
+    br = _load_tool('bill_readers')
+    real = os.path.normpath(os.path.join(HERE, '..', '..', 'data', 'source-store'))
+    assert os.path.exists(f'{real}/prior-law-status.tsv'), 'the store has no prior-law-status.tsv'
+    assert br.prior_status_problems(real) == [], br.prior_status_problems(real)
+    S = f'{t}/store'; os.makedirs(f'{S}/instruments/state-xx')
+    for b in ('XX-HB-2-2025', 'XX-HB-3-2025'): open(f'{S}/instruments/state-xx/{b}.prior-law.1.txt', 'w').write('# x\n\nOld.\n')
+    open(f'{S}/prior-law-status.tsv', 'w').write('bill\tstatus\treason\nXX-HB-1-2025\tsaved\tr\nXX-HB-3-2025\tnot-found\tr\n')
+    got = br.prior_status_problems(S)
+    assert got == ['XX-HB-1-2025: status saved but no prior-law file beside its instrument', 'XX-HB-2-2025: 1 prior-law file(s) but no row in prior-law-status.tsv',
+                   'XX-HB-3-2025: 1 prior-law file(s) but its row says not-found'], got
+
+
+@check
+def checker_holds_a_text_fault_at_g0_and_never_sends_it(t):
+    """decide holds a bill prompts wrote text-fault.json for at G0, kind text-fault, with the reason, even when its folder
+    holds two agreeing reader files from an earlier run; the third model is not asked; apply files it as a fault and the
+    flag stays. Control: the same bill with its prior law on file is decided and applied (all four gates)."""
+    amend = 'Section 1. Section 12-3 of the Code is amended to read: 12-3. The waiting period is three days.'
+    for tag in ('held', 'prior'):
+        P, S, S5, T, R, RD = checker_fixture(f'{t}/{tag}', ('XX-HB-2-2025',))
+        f = f'{S}/instruments/state-xx/XX-HB-2-2025.json'; d = json.load(open(f)); d['operative_text'] = amend; json.dump(d, open(f, 'w'))
+        if tag == 'prior': prior_law_file(S, 'xx', 'XX-HB-2-2025', 's. 12-3', 'The waiting period is one day.', name='12-3')
+        D = f'{t}/{tag}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+        st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+        try: p = checker_go(f'{t}/{tag}', P, T, D, S, st)
+        finally: st.close()
+        assert p.returncode == 0, (tag, p.stdout, p.stderr)
+        dec, row = decisions(D)['XX-HB-2-2025'], json.load(open(T))['bills']['XX-HB-2-2025']
+        if tag == 'prior':
+            assert dec['result'] == 'apply' and row.get('settled_by') == 'checker' and len(st.bodies) == 1, (dec, row)
+            continue
+        assert (dec['result'], dec['held_by'], dec['g0']['kind'], dec['answer']) == ('hold', 'G0', 'text-fault', None), dec
+        assert dec['why'].startswith('cannot read the change:') and st.bodies == [], (dec['why'], len(st.bodies))
+        assert row['flag'] and row['checker']['held'] == 'G0' and not row.get('settled_by'), row
+        assert 'held XX-HB-2-2025 at G0' in p.stdout and '(fault)' in p.stdout and '1 text fault(s) held at G0' in p.stdout, p.stdout
+
+
+@check
+def panel_never_takes_a_text_fault(t):
+    """The panel decides abstain and split holds (spec 2026-12-18); a text fault is never sent: its reader files say
+    ask-chris and rung 3 (an abstain the panel would take), yet decide holds it as text-fault, not due, and `panel
+    prepare` asks no model and writes no judge prompt. Control: the same answers on a bill that is no text fault are an
+    abstain the panel takes."""
+    amend = 'Section 1. Section 12-3 of the Code is amended to read: 12-3. The waiting period is three days.'
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    f = f'{S}/instruments/state-xx/XX-HB-2-2025.json'; d = json.load(open(f)); d['operative_text'] = amend; json.dump(d, open(f, 'w'))
+    D = f'{t}/run'
+    for b in ('XX-HB-2-2025', 'XX-HB-6-2025'):
+        reader_answer(D, b, 1, 'ask-chris', '', reasoning='The old law is not shown.'); reader_answer(D, b, 2, 'rung 3', 'q', reasoning='r')
+    st = OrStub([])
+    try: p = checker_go(t, P, T, D, S, st, apply=False)
+    finally: st.close()
+    dec = decisions(D)
+    assert dec['XX-HB-2-2025']['g0']['kind'] == 'text-fault' and dec['XX-HB-2-2025']['g0']['panel'] is None, dec['XX-HB-2-2025']
+    assert dec['XX-HB-6-2025']['g0']['kind'] == 'abstain' and dec['XX-HB-6-2025']['g0']['panel'] == 'due', ('control', dec['XX-HB-6-2025'])
+    open(f'{D}/XX-HB-2-2025/reader-1.md', 'w').write(open(f'{D}/XX-HB-6-2025/reader-1.md').read())   # a stray prompt: the kind alone must keep it out
+    st = OrStub([{'answer': 'rung 2', 'reasoning': 'm'}])
+    try: q = panel_go(P, D, S, st, 'prepare', '--decision-models', 'deepseek/a')
+    finally: st.close()
+    assert q.returncode == 0 and len(st.bodies) == 1 and 'XX-HB-2-2025' not in json.dumps(st.bodies), (q.stdout, q.stderr, len(st.bodies))
+    jobs = open(f'{D}/panel/jobs.tsv').read()
+    assert 'XX-HB-2-2025' not in jobs and 'XX-HB-6-2025' in jobs and not os.path.exists(f'{D}/panel/XX-HB-2-2025'), jobs
+
 
 CL_KY = ('The following KRS section is repealed: 237.115 Construction of KRS 237.110 -- Prohibition by local government units of '
          'carrying concealed deadly weapons in governmental buildings -- Restriction on criminal penalties.')

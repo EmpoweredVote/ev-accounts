@@ -29,6 +29,10 @@ decide   For every bill flagged in --table (a flag about an earlier version, per
          spot-check, spec 5.2), tokens. It runs reverse first (not with --leave-out). A bill whose G3 answer is on file for the same answer and model is not asked
          again. --leave-out (the replay): the bill is left out of the precedent index, and G2 reads
          <row-dir>/<bill>.json as its row and its backers as uncoded. Prints the tokens used; exit 0, 2 on bad input.
+         Text fault (ruling gun-policy.s5-unshown-change-prior-law): a bill for which `bill_readers.py prompts` wrote
+         <dir>/<bill>/text-fault.json instead of reader prompts is held at G0, kind text-fault, with its reason ("cannot
+         read the change: ..."), whatever reader files the folder holds; apply files it as a fault; the panel never
+         takes it (PANEL_KINDS); the summary line lists every one.
          The panel route (spec 2026-12-18): an abstain or split G0 hold gets g0.panel = due; once `checker.py panel`
          wrote a decided <dir>/<bill>/panel.json, the panel's answer faces G1 (the judge's rulings), G2 and G3 (never a
          deciding company), with decided_by = panel, and is sampled until the panel stratum's verdict passes. An
@@ -115,6 +119,12 @@ def decide():
                     f'(only bills that pass G0 to G2 are sent; earlier answers are reused)')
     for b in flagged:
         folder = os.path.join(D, b)
+        tf = text_fault_of(folder)
+        if tf:   # ruling gun-policy.s5-unshown-change-prior-law: never decided by readers or panel; reader files, if any, are not read
+            out[b] = {'bill': b, 'answer': None, 'result': 'hold', 'held_by': 'G0', 'why': tf, 'sampled': False, 'text_fault': tf,
+                      'g0': {'kind': 'text-fault', 'answers': [], 'rulings': [], 'reasoning': [], 'quotes': [], 'faults': [], 'panel': None},
+                      'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': 0, 'third': 0}, 'decided_by': 'readers'}
+            continue
         ans, bad = br.pair(folder, b, rungs)
         kind, answer = br.sort_pair(ans, bad)
         d = {'bill': b, 'answer': answer, 'result': 'hold', 'held_by': None, 'why': '', 'sampled': sampled(seed, b),
@@ -190,7 +200,9 @@ def decide():
     n_apply = sum(d['result'] == 'apply' for d in out.values())
     held = {g: sum(d['held_by'] == g for d in out.values()) for g in ('G0', 'G1', 'G2', 'G3')}
     rt = sum(d['tokens']['readers'] for d in out.values())
-    print(f'{len(out)} decided: {n_apply} pass, held {held}; {len(runner)} left for the runner')
+    tfs = sorted(b for b, d in out.items() if d['g0']['kind'] == 'text-fault')
+    print(f'{len(out)} decided: {n_apply} pass, held {held}; {len(runner)} left for the runner; '
+          f'{len(tfs)} text fault(s) held at G0 (cannot read the change: no reader, no panel)' + (f': {", ".join(tfs)}' if tfs else ''))
     print(f'tokens: readers {rt:,} (from the wave results), third model {third_tokens:,} in {asked} call(s) to {model}')
 
 
@@ -242,6 +254,10 @@ def item_for(d, b, tpath, folder):
     if kind == 'split':
         return 'bill-split', f'bill-{slug}', (f'The two bill readers disagree on {b}: {" / ".join(d["g0"]["answers"])}. {why} Their files: {folder}. '
                                                'The bill stays flagged, so its people stay out of the record script and the write.'), how
+    if kind == 'text-fault':
+        return 'fault', f'text-fault-{slug}', (f'{d["why"]}: {b}. Not sent to the readers or the panel (ruling gun-policy.s5-unshown-change-prior-law); '
+                                               'the flag stays and its people are held until the prior law is on file (`<bill>.prior-law.<section>.txt` '
+                                               'beside the instrument, its row in prior-law-status.tsv), then run the readers again.'), how
     if kind == 'cannot-read':
         return 'fault', f'no-text-{slug}', f'no readable text (both readers): {b}: the bill\'s people held; the flag stays. Readers\' files: {folder}.', how
     return 'question', f'ask-{slug}', (f'the checker held {b} at {d["held_by"]}: {d["why"]}. {why} The bill\'s people held; the flag stays. '
@@ -529,7 +545,15 @@ def reverse():
 
 # ---- the panel decides G0 holds (spec 2026-12-18) ----
 
-PANEL_KINDS = ('abstain', 'split')   # a both-cannot-read fault or a missing reader file is never sent: the text is the problem
+PANEL_KINDS = ('abstain', 'split')   # a both-cannot-read fault, a text fault or a missing reader file is never sent: the text is the problem
+
+
+def text_fault_of(folder):
+    """The reason in <folder>/text-fault.json (bill_readers.py prompts wrote it instead of the reader prompts), or None."""
+    f = os.path.join(folder, br.TEXT_FAULT_FILE)
+    if not os.path.exists(f): return None
+    try: return (json.load(open(f)).get('reason') or '').strip() or br.TEXT_FAULT
+    except (OSError, ValueError): return br.TEXT_FAULT + ' (text-fault.json does not read)'
 PANEL_OUTSIDE_TOKENS, PANEL_JUDGE_TOKENS = 22_000, 150_000   # per bill: one deciding model; one Opus judge read
 
 
@@ -904,6 +928,7 @@ def canary_tamper(C, tables):
     T = os.path.join(C, 'tamper'); ce = json.load(open(os.path.join(C, 'exam.json'))); done, refused = [], []
     for d in ('rows', 'tables'): shutil.copytree(os.path.join(C, d), os.path.join(T, d), dirs_exist_ok=True)
     for b in ce['bills']:
+        if text_fault_of(os.path.join(C, 'run', b)): refused.append(f'{b}: a text fault, no reader prompt to tamper'); continue
         words = (tables.get(b) or {}).get('deciding_words') or ''; out = {}
         for n in (1, 2):
             new, missing = tamper_text(open(os.path.join(C, 'run', b, f'reader-{n}.md')).read(), words)
@@ -990,7 +1015,8 @@ def canary():
             vdone = {e['bill'] + '@' + e['run'] for e in shadow.ledger(X) if e.get('kind') == 'tamper-void'}
             for b in te['bills']:
                 words = (live_rows.get(b) or {}).get('deciding_words') or ''
-                if f'{b}@{os.path.basename(D)}' not in vdone and tamper_void(open(os.path.join(C, 'run', b, 'reader-1.md')).read(), words):
+                if f'{b}@{os.path.basename(D)}' not in vdone and os.path.exists(os.path.join(C, 'run', b, 'reader-1.md')) \
+                        and tamper_void(open(os.path.join(C, 'run', b, 'reader-1.md')).read(), words):
                     shadow.append(X, {'kind': 'tamper-void', 'bill': b, 'run': os.path.basename(D), 'dir': D, 'why': 'the current tamper rule refuses this cut'})
                     print(f'  void tamper {b}: the current rule refuses its cut')
             tall = tamper_rows(shadow.ledger(X)); tp = sum(e['result'] == 'pass' for e in tall)
@@ -1101,12 +1127,12 @@ def replay_prepare(prof, rungs, X, truth, pre, canary=False):
     reuse = '--reuse-prompts' in sys.argv; reused = []
     def one(b):   # each bill writes only its own folder; several run at once (one at a time took ~87 s a bill)
         xx = truth[b]['unit'].strip()
-        if reuse and all(os.path.exists(os.path.join(X, 'run', b, f)) for f in ('reader-2.md', 'leave-out.json')):
+        if reuse and os.path.exists(os.path.join(X, 'run', b, 'leave-out.json')) and any(os.path.exists(os.path.join(X, 'run', b, f)) for f in ('reader-2.md', br.TEXT_FAULT_FILE)):
             reused.append(b); return None
         p = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'bill_readers.py'), 'prompts', '--profile', opt('--profile'),
                             '--table', os.path.join(X, 'tables', f'bill-table-{xx}.json'), '--out', os.path.join(X, 'run'),
                             '--store', store, '--leave-out', b, *extra], capture_output=True, text=True)
-        if p.returncode != 0 or not os.path.exists(os.path.join(X, 'run', b, 'reader-2.md')):
+        if p.returncode != 0 or not any(os.path.exists(os.path.join(X, 'run', b, f)) for f in ('reader-2.md', br.TEXT_FAULT_FILE)):   # a text fault has no prompt
             return f'{b}: {(p.stderr or p.stdout).strip().splitlines()[-1:] or ["no prompt"]}'
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=int(opt('--workers', str(min(8, os.cpu_count() or 1))))) as ex:
@@ -1134,9 +1160,11 @@ def replay_prepare(prof, rungs, X, truth, pre, canary=False):
     open(os.path.join(X, 'pilot.txt'), 'w').write('\n'.join(order[:pilot]) + '\n')
     open(os.path.join(X, 'rest.txt'), 'w').write('\n'.join(order[pilot:]) + '\n')
     head = 'name\tprompt_file\tmodel\ttools'
+    tfs = sorted(b for b in truth if text_fault_of(os.path.join(X, 'run', b)))   # held at decide, never read
     for part, bills in (('pilot', order[:pilot]), ('rest', order[pilot:])):
         open(os.path.join(X, 'run', f'jobs-{part}.tsv'), 'w').write('\n'.join([head] + [f'read-{b}-{n}\t{os.path.join(X, "run", b, f"reader-{n}.md")}\topus\tWrite'
-                                                                                    for b in bills for n in (1, 2)]) + '\n')
+                                                                                    for b in bills if b not in tfs for n in (1, 2)]) + '\n')
+    if tfs: print(f'{len(tfs)} text fault(s), no reader prompt (decide holds them at G0): {", ".join(tfs)}')
     strata = {}
     for ln in open(os.path.join(X, 'strata.tsv')).read().splitlines()[1:]: strata[ln.split('\t')[1]] = strata.get(ln.split('\t')[1], 0) + 1
     n = len(truth)
@@ -1169,6 +1197,7 @@ def replay_bakeoff(prof, rungs, X, truth):
         md = os.path.join(B, m.replace('/', '__')); os.makedirs(md, exist_ok=True)
         r = {'right': 0, 'wrong': 0, 'abstain': 0, 'error': 0, 'tokens': 0, 'cost': 0.0, 'asked': 0}
         for b in bills:
+            if text_fault_of(os.path.join(X, 'run', b)): r.setdefault('text_faults', []).append(b); continue   # no prompt to send
             f = os.path.join(md, f'{b}.json')
             a = json.load(open(f)) if os.path.exists(f) else None
             if a is None or a.get('error'):
