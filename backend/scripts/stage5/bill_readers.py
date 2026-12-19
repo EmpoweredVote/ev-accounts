@@ -1086,7 +1086,9 @@ _SUNSET = re.compile(r'(?i)^\W*(?:on\b|effective|as\s+of|(?:January|February|Mar
 _ADDED = re.compile(r'(?i)\b(?:is|are)\s+(?:hereby\s+)?(?:added|enacted|created)\b')
 # an action line NAMES the unit it acts on: "Section 16-23-20 of the 1976 Code is amended", "Act 111 of 2024 is repealed",
 # "25 MRSA §2003-A ... is repealed"; Georgia's "All laws ... in conflict with this Act are repealed" names none (review of #2324)
-_NAMED = re.compile(r'(?i)\b(?:sections?|articles?|chapters?|titles?|parts?|acts?|subsections?|subdivisions?)\s+\(?[0-9IVXLC]|§|\bcode\b')
+_NAMED = re.compile(r'(?i)\b(?:sections?|articles?|chapters?|titles?|parts?|acts?|subsections?|subdivisions?)\s+\(?[0-9IVXLC]|§|\bcode\b'
+                    r'|(?<![\w.-])\d+-\d+-\d+')   # a bare TN/SC section number, "2-7-112(c)(1), is amended" (second review of #2324)
+_NEGATED = re.compile(r'(?i)\b(?:neither|nor|not|never|no)\b[^.;:]{0,25}$')   # "neither is amended": a note, not an action
 # a printed line number inside an action phrase: "is 5 amended", "amended 12 by" (ND, GA, TN PDFs); never after any other
 # word, so "Chapter 31, Title 23 of the 1976 Code" keeps its numbers
 _LINE_NO = re.compile(r'(?i)\b(is|are|hereby|amended|by|and|repealed|reenacted) \d{1,3} (?=[a-z])')
@@ -1117,7 +1119,7 @@ def change_actions(text):
     t = _LINE_NO.sub(r'\1 ', re.sub(r'\s+', ' ', text or ''))
     out = []
     for m in _AMENDED.finditer(t):
-        if not _NAMED.search(_subject(t, m.start())): continue
+        if not _NAMED.search(_subject(t, m.start())) or _NEGATED.search(t[max(0, m.start() - 30):m.start()]): continue
         rest = t[m.end():m.end() + 240]
         e = _CLAUSE_END.search(rest); clause = rest[:e.start()] if e else rest
         words = t[max(0, m.start() - 70):m.end() + len(clause)].strip()
@@ -1180,11 +1182,13 @@ def text_fault(inst, bill, whole, inst_path, statuses, cited=None):
     return None
 
 
-def old_law_note(inst, bill, whole, inst_path, statuses):
+def old_law_note(inst, bill, whole, inst_path, statuses, cited=None):
     """NO_OLD_LAW_NOTE for a bill that is read although its prompt shows no change marks and no prior law, in every
     state (D38, D39: a TN/SC extract with no action line is read too), unless its status row says not-needed; else ''.
-    full_copy's note already says the copy shows no marks."""
+    full_copy's note already says the copy shows no marks. A bill whose cited-law block quotes every removed law (`cited`
+    stats, text_fault rule 4) gets no note: it would contradict the law shown below (second review of #2324)."""
     if (statuses.get(bill) or ('',))[0] == 'not-needed' or prior_law_files(inst_path, bill): return ''
+    if cited and cited.get('needs') and cited.get('shown') == cited['needs']: return ''
     if has_marks(whole or '') or (whole or '').startswith('Legend printed in this copy:') or has_marks(inst.get('operative_text') or ''): return ''
     return NO_OLD_LAW_NOTE
 
@@ -1244,7 +1248,7 @@ def prompts():
         if open_keys: unlooked.append(f'cited law not looked up for {b}: {", ".join(open_keys)}. Run cited_law.py needs / locate / prove first.')
         why_fault = text_fault(inst, b, whole, paths[b], statuses, stats)
         if why_fault: held[b] = why_fault; continue   # no reader prompt: held as "cannot read the change" (checker.py decide, G0)
-        extra = old_law_note(inst, b, whole, paths[b], statuses)
+        extra = old_law_note(inst, b, whole, paths[b], statuses, stats)
         if extra: vals['FULL_KIND'] += ' ' + extra
         vals['CITED'] = scrub(cited)
         texts = {}

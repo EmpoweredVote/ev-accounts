@@ -4910,6 +4910,22 @@ def a_read_tennessee_extract_gets_the_old_law_note(t):
 
 
 @check
+def text_fault_second_review_fixes(t):
+    """Second review of #2324: (1) a bill read because the cited-law block quotes every removed law (text_fault rule 4)
+    was still told the old law is not on file, contradicting the law block below; (2) a curator's negation, "neither is
+    amended" (TN-HB-2331-2011), was read as an action line and held the bill; (3) a bare section number,
+    "2-7-112(c)(1), is amended by inserting ..." (TN-HB-1316-2025), named no unit and the line was missed."""
+    br = _load_tool('bill_readers')
+    os.makedirs(t)
+    assert br.old_law_note({}, 'SC-H-1-2020', 'no marks here', f'{t}/x.json', {}, {'needs': 3, 'shown': 3}) == '', 'law shown in full: no note'
+    assert br.old_law_note({}, 'SC-H-1-2020', 'no marks here', f'{t}/x.json', {}, {'needs': 3, 'shown': 2}) == br.NO_OLD_LAW_NOTE, 'control: law not all shown'
+    neg = '(other) note: Caption names Sections 2-7-112 and 55-50-336 but neither is amended in the saved text'
+    assert not br.change_actions(neg), ('a negation is no action line', br.change_actions(neg))
+    bare = '(quote) 2-7-112(c)(1), is amended by inserting the language "physical" immediately preceding the word "address".'
+    assert [k for k, _ in br.change_actions(bare)] == ['change'], ('a bare section number names the unit', br.change_actions(bare))
+
+
+@check
 def text_fault_reads_an_unverified_state_with_the_old_law_note(t):
     """Head decision D38: outside TEXT_FAULT_STATES the action-line grammar is not verified, so a bill with no status row,
     no marks and no prior law is read, and its whole-bill heading says the old law is not on file and a change the text
