@@ -402,13 +402,15 @@ CODING_RUN = re.compile(r'(?i)^\s*(?:stricken|underlined)\s*$')   # Florida Hous
 def change_spans(text):
     """(start, end) of each mark run of a text that marks a change: a run with a letter or digit, never a document's
     printed legend (South Carolina's struck "Indicates Matter Stricken" and underlined "Indicates New Matter"; Florida's
-    CODING line). On 11 SC answer-key copies the legend was the only mark (W1 C1 follow-up, 2026-12-18)."""
+    CODING line, South Dakota's legend, any run on a LEGEND_LINE line). On 11 SC answer-key copies the legend was the only mark (W1 C1 follow-up, 2026-12-18)."""
     out = []
     for m in MARK_RUN.finditer(text or ''):
         inner = m.group(0)[2:-2]
         if not re.search(r'[A-Za-z0-9]', inner) or LEGEND_RUN.match(inner): continue
         e = text.find('\n', m.end())
-        if CODING_RUN.match(inner) and 'CODING' in text[text.rfind('\n', 0, m.start()) + 1:len(text) if e < 0 else e]: continue
+        line = text[text.rfind('\n', 0, m.start()) + 1:len(text) if e < 0 else e]
+        if CODING_RUN.match(inner) and 'CODING' in line: continue
+        if LEGEND_LINE.search(line): continue   # a run on a legend line (FL CODING, SD, SC legends; W1 C2)
         out.append(m.span())
     return out
 
@@ -655,23 +657,10 @@ def full_copy(inst, bill, root=None):
 LEGEND_LINE = re.compile(r'(?i)\bCODING:|words (?:\W*\w+\W*){0,2}are (?:deletions|additions)|\bindicates? (?:new|deleted|matter)|\b(?:underscores|overstrikes)\W*\s+indicate')
 
 
-def change_runs(text):
-    """[(start, end)] of the mark runs that hold a letter or digit and do not sit on a legend line ("CODING: Words
-    [-stricken-] are deletions; words {+underlined+} are additions." in every Florida House copy; South Dakota's and
-    South Carolina's legends): the bill's own changes (W1 C2)."""
-    out = []
-    for m in MARK_RUN.finditer(text or ''):
-        if not re.search(r'[A-Za-z0-9]', m.group(0)): continue
-        a = text.rfind('\n', 0, m.start()) + 1; b = text.find('\n', m.end()); line = text[a:b if b >= 0 else len(text)]
-        if LEGEND_LINE.search(line): continue
-        out.append((m.start(), m.end()))
-    return out
-
-
 def change_marks(text):
     """The bill's own change marks (change_runs) as a sorted tuple of runs, each with its whitespace folded and trimmed
     inside the marks ("[- prison or jail. -]" == "[-prison or jail.-]"), for comparing two bills."""
-    return tuple(sorted({text[a:a + 2] + re.sub(r'\s+', ' ', text[a + 2:b - 2]).strip() + text[b - 2:b] for a, b in change_runs(text)}))
+    return tuple(sorted({text[a:a + 2] + re.sub(r'\s+', ' ', text[a + 2:b - 2]).strip() + text[b - 2:b] for a, b in change_spans(text)}))
 
 
 EXCERPT_CONTEXT = 1   # unchanged paragraphs kept either side of a marked one in marked_excerpt (W1 C2, DESIGN.md: ±1)
@@ -689,7 +678,7 @@ def marked_excerpt(inst, bill, root=None):
     whole, note, label = full_copy(inst, bill, root)
     if whole is None: return None, note
     if label: return None, 'the saved copy is filed under another bill'
-    runs = change_runs(whole)
+    runs = change_spans(whole)
     if not runs: return None, 'the saved copy shows no change marks'
     sep = r'\n[ \t]*\n' if len(re.findall(r'\n[ \t]*\n', whole)) >= 2 else r'\n'
     cuts = [(m.start(), m.end()) for m in re.finditer(sep, whole)]
