@@ -3792,6 +3792,26 @@ def marks_reach_own_style_keeps_a_real_loss(t):
 
 
 @check
+def marks_reach_own_style_capitals_are_not_a_lost_mark(t):
+    """Fourth pass on #2319 (2026-12-18): the gate counted a document's printed capitals and [brackets] (MD/CO, D27) as
+    marks on disk, so on the 12 MD/CO legend bills whose prompt shows them unconverted it reported loss-add/loss-strike
+    beside own-style and exited 1. Printed-style marks are counted apart from drawn/HTML marks: only a drawn or HTML
+    mark missing from the prompt is a loss. Tamper: a sibling copy with a drawn mark the prompt lacks is still a loss."""
+    files = {'XX-HB-1-2025.first_reader.txt': MARKS_MD}
+    for tag, extra, want, code in (('legend', {}, 'own-style', 0),
+                                   ('drawn', {'XX-HB-1-2025.third_reader.htm': '<p>A person <u>shall not</u> carry.</p>'}, 'loss-add,own-style', 1)):
+        fs = {**files, **extra}
+        assert (len(fs) == 2) == (tag == 'drawn'), 'the tamper did not apply'
+        P, S, T = marks_fixture(f'{t}/{tag}', fs, {'XX-HB-1-2025': 'XX-HB-1-2025.first_reader.txt'})
+        open(f'{t}/{tag}/defects.tsv', 'w').write('bill\tverdict\treason\nXX-HB-1-2025\town-style\tD27 pass-through\n')
+        p = run('marks_reach.py', 'XX-HB-1-2025', '--store', S, '--saved-root', f'{t}/{tag}', '--texts', f'{t}/{tag}/copies',
+                '--defects', f'{t}/{tag}/defects.tsv', ok=False)
+        row = [l for l in p.stdout.splitlines() if l.startswith('XX-HB-1-2025\t')]
+        assert len(row) == 1 and row[0].split('\t')[7] == want, (tag, p.stdout, p.stderr[-500:])
+        assert p.returncode == code, (tag, p.returncode, p.stdout)
+
+
+@check
 def bill_readers_own_style_copy_is_not_swapped_for_a_marked_sibling(t):
     """Third review of #2319 (3): an own-style copy (D27) shows no {+ +}/[- -] marks, so full_copy swapped it for any
     marked sibling, and the legend and capitals the note promised were gone. An own-style copy is kept as it is."""

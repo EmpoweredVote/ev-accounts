@@ -16,7 +16,8 @@ element is counted on its own (an HTML parser), when it holds a letter or digit.
 sidecar's text. Text (.txt,
 and a PDF read with pdftotext): `{+ +}` / `[+ +]` adds and `[- -]` strikes (the `# ` header line is skipped), plus,
 only when the document prints its own legend, lines of CAPITALS in the law text as adds (Maryland, Colorado) and
-[bracketed] runs as strikes (Maryland). Colorado's dashed-through deletions are not readable from the text: the
+[bracketed] runs as strikes (Maryland), counted apart (the reason column) and never a loss, since the prompt passes them
+through unconverted (D27); the disk columns count drawn and HTML marks only. Colorado's dashed-through deletions are not readable from the text: the
 reason column says so.
 
 Verdicts: `ok` (each kind of mark found on disk is in the prompt); `loss-add` / `loss-strike` (a kind found on disk is
@@ -146,11 +147,11 @@ def legend_counts(text):
 
 
 def text_counts(text):
+    """(add, strike, legend_add, legend_strike, why): drawn marks apart from a printed legend's capitals/brackets."""
     if text.startswith('# '): text = text.split('\n', 1)[1] if '\n' in text else ''
     add = len(runs(text, r'\{\+(.*?)\+\}|\[\+(.*?)\+\]'))
     strike = len(runs(text, r'\[-(.*?)-\]'))
-    la, ls, why = legend_counts(text)
-    return add + la, strike + ls, why
+    return (add, strike, *legend_counts(text))
 
 
 def disk_files(bill, saved, dirs):
@@ -164,22 +165,24 @@ def disk_files(bill, saved, dirs):
 
 
 def file_counts(f):
+    """(add, strike, legend_add, legend_strike, why). add/strike are drawn or HTML marks; the legend pair is a document's
+    printed capitals/brackets (MD/CO), which the prompt passes through unconverted (D27), so they are never a loss."""
     ext = f.rsplit('.', 1)[-1].lower()
     if ext in ('htm', 'html'):
         raw = open(f, 'rb').read()
         try: page = raw.decode('utf-8')
         except UnicodeDecodeError: page = raw.decode('cp1252', errors='replace')
-        return (*html_counts(page), '')
+        return (*html_counts(page), 0, 0, '')
     if ext == 'pdf':
         add = strike = 0
         try:   # the sidecar's own counts are characters and include a printed legend: count its text's runs instead
-            d = json.load(open(f + '.marks.json')); add, strike, _ = text_counts(d.get('text') or '')
+            d = json.load(open(f + '.marks.json')); add, strike = text_counts(d.get('text') or '')[:2]
         except (OSError, ValueError): pass
         r = subprocess.run(['pdftotext', '-enc', 'UTF-8', f, '-'], capture_output=True, text=True)
         la, ls, why = legend_counts(r.stdout) if r.returncode == 0 else (0, 0, '')
-        return add + la, strike + ls, why
+        return add, strike, la, ls, why
     if ext == 'txt': return text_counts(open(f, errors='replace').read())
-    return 0, 0, ''
+    return 0, 0, 0, 0, ''
 
 
 def prompt_counts(text):
@@ -230,11 +233,12 @@ def main():
             rel = ((inst.get('provenance') or {}).get('saved_copy') or {}).get('path')
             saved = (rel if os.path.isabs(rel) else os.path.join(root, rel)) if rel else None
             # each kind is read from the saved version that shows it most: one version can show the adds, another the strikes
-            fa, fs, why_all = (0, ''), (0, ''), ''
+            fa, fs, why_all, leg = (0, ''), (0, ''), '', [0, 0]
             for f in disk_files(b, saved, dirs):
-                a, s, why = file_counts(f)
+                a, s, la, ls, why = file_counts(f)
                 if a > fa[0]: fa = (a, os.path.basename(f))
                 if s > fs[0]: fs = (s, os.path.basename(f))
+                leg = [max(leg[0], la), max(leg[1], ls)]
                 why_all = why_all or why
             best = (fa[0], fs[0], ' + '.join(dict.fromkeys(n for n in (fa[1], fs[1]) if n)), why_all)
             whole, note, _ = br.full_copy(inst, b, root)
@@ -242,10 +246,10 @@ def main():
             v, reasons = [], []
             if best[0] and not pa: v.append('loss-add'); reasons.append(f'added words marked in {fa[1]} are not in the prompt')
             if best[1] and not ps: v.append('loss-strike'); reasons.append(f'struck words marked in {fs[1]} are not in the prompt')
-            if not (best[0] or best[1] or pa or ps): v.append('none'); reasons.append('no change marks on disk' + ('' if whole is not None else f'; no whole copy: {note}'))
+            if not (best[0] or best[1] or pa or ps): v.append('none'); reasons.append('no drawn or HTML change marks on disk' + ('' if whole is not None else f'; no whole copy: {note}'))
             if not v: v.append('ok')
             v, reasons = legend_verdict(v, reasons, why_all, whole, pa, ps)
-            if best[3]: reasons.append(best[3])
+            if best[3]: reasons.append(f'{best[3]} (printed: {leg[0]} capital line(s), {leg[1]} bracket run(s))')
             if whole is None and v != ['none']: reasons.append(f'no whole copy: {note}')
             print(f'{b}\t{best[0]}\t{best[1]}\t{best[2] or "-"}\t{pa}\t{ps}\t{len(whole or "")}\t{",".join(v)}\t{"; ".join(reasons)}')
         for k in v:
