@@ -397,20 +397,21 @@ AMENDED_VERSION = re.compile(r'(?i)\bAmended\s+IN\s+(?:Assembly|Senate)\b')
 
 LEGEND_RUN = re.compile(r'(?i)^\s*(?:Indicates Matter Stricken|Indicates New Matter)\s*$')   # South Carolina's printed legend
 CODING_RUN = re.compile(r'(?i)^\s*(?:stricken|underlined)\s*$')   # Florida House: "CODING: Words stricken are deletions; ..."
+LEGEND_WORD = re.compile(r'(?i)^\s*(?:underscores?|overstrikes?|strike\s*out|underlin(?:ed|ing)|stricken)\s*$')   # a legend's own sample word
 
 
 def change_spans(text):
     """(start, end) of each mark run of a text that marks a change: a run with a letter or digit, never a document's
     printed legend (South Carolina's struck "Indicates Matter Stricken" and underlined "Indicates New Matter"; Florida's
-    CODING line, South Dakota's legend, any run on a LEGEND_LINE line). On 11 SC answer-key copies the legend was the only mark (W1 C1 follow-up, 2026-12-18)."""
+    CODING line; South Dakota's and Maryland's legend words on a LEGEND_LINE line). On 11 SC answer-key copies the legend was the only mark (W1 C1 follow-up, 2026-12-18)."""
     out = []
     for m in MARK_RUN.finditer(text or ''):
         inner = m.group(0)[2:-2]
         if not re.search(r'[A-Za-z0-9]', inner) or LEGEND_RUN.match(inner): continue
-        e = text.find('\n', m.end())
+        e = text.find('\n', m.start())   # the line the run starts on, never the lines a long run crosses (review of #2321)
         line = text[text.rfind('\n', 0, m.start()) + 1:len(text) if e < 0 else e]
         if CODING_RUN.match(inner) and 'CODING' in line: continue
-        if LEGEND_LINE.search(line): continue   # a run on a legend line (FL CODING, SD, SC legends; W1 C2)
+        if LEGEND_WORD.match(inner) and LEGEND_LINE.search(line): continue   # SD "Underscores"/"Overstrikes", MD "Strike out"
         out.append(m.span())
     return out
 
@@ -658,9 +659,9 @@ LEGEND_LINE = re.compile(r'(?i)\bCODING:|words (?:\W*\w+\W*){0,2}are (?:deletion
 
 
 def change_marks(text):
-    """The bill's own change marks (change_runs) as a sorted tuple of runs, each with its whitespace folded and trimmed
+    """The bill's own change marks (change_runs) as a sorted tuple of runs, repeats kept, each with its whitespace folded and trimmed
     inside the marks ("[- prison or jail. -]" == "[-prison or jail.-]"), for comparing two bills."""
-    return tuple(sorted({text[a:a + 2] + re.sub(r'\s+', ' ', text[a + 2:b - 2]).strip() + text[b - 2:b] for a, b in change_spans(text)}))
+    return tuple(sorted(text[a:a + 2] + re.sub(r'\s+', ' ', text[a + 2:b - 2]).strip() + text[b - 2:b] for a, b in change_spans(text)))   # a list: a repeat counts
 
 
 EXCERPT_CONTEXT = 1   # unchanged paragraphs kept either side of a marked one in marked_excerpt (W1 C2, DESIGN.md: ±1)

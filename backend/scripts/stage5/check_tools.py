@@ -3933,6 +3933,42 @@ def marks_reach_printed_marks_count_when_the_prompt_is_another_copy(t):
 
 
 @check
+def change_runs_drop_only_legend_words_and_keep_each_repeat(t):
+    """Review of #2321 (1, 3): the legend-line filter judged the whole span from the start of a run's first line to the
+    end of its last, so a real add holding "indicates new", or an add crossing a Florida CODING footer, was dropped; and
+    change_marks built a set, so a mark struck twice equalled one struck once. A run is a legend only when its own words
+    are a legend word on a legend line; repeats are kept."""
+    br = _load_tool('bill_readers')
+    real = ['(b) If the check {+indicates new information about the buyer+}, the dealer shall wait.',
+            '{+(3) When the record\nindicates matter of concern, the sheriff shall deny.+}',
+            'Section 1. {+A person may not sell a firearm\nCODING: Words stricken are deletions; words underlined are additions.\nwithout a background check.+}',
+            'CODING: Words stricken are deletions; words underlined are additions. 1 {+Section 1. Firearm+}']
+    lost = [r for r in real if len(br.change_runs(r)) != 1]
+    assert not lost, ('a real change run was dropped as a legend', lost)
+    legends = ['[-Strike out-] indicates matter stricken from the bill by amendment or deleted from the law by',
+               '{+Underscores+} indicate new language. [-Overstrikes-] indicate deleted language.',
+               'CODING: Words [-stricken-] are deletions; words {+underlined+} are additions.',
+               '[-Indicates Matter Stricken-]\n{+Indicates New Matter+}']
+    kept = [l for l in legends if br.change_runs(l)]
+    assert not kept, ('a printed legend counted as a change', kept)
+    assert br.change_marks('The fee [-or-] and [-or-] rate.') != br.change_marks('The fee [-or-] and the rate.'), 'a repeated mark collapsed'
+
+
+@check
+def checker_twin_checks_read_the_saved_root(t):
+    """Review of #2321 (2): checker takes --saved-root and forwards it to other tools, but its twin checks (audit_twins,
+    in_force_twins, same_text_twins) were called without it, so with a non-default root the marks were read from another
+    folder or not at all and the pair silently stayed twins. Every call in checker.py passes the saved root."""
+    import ast
+    tree = ast.parse(open(os.path.join(TOOLS, 'checker.py')).read())
+    bad = [f'{n.func.id}@{n.lineno}' for n in ast.walk(tree) if isinstance(n, ast.Call) and isinstance(n.func, ast.Name)
+           and n.func.id in ('audit_twins', 'in_force_twins', 'same_text_twins')
+           and not any(k.arg == 'saved_root' for k in n.keywords)
+           and len(n.args) < {'audit_twins': 3, 'same_text_twins': 3, 'in_force_twins': 4}[n.func.id]]
+    assert not bad, ('twin check called without the saved root', bad)
+
+
+@check
 def bill_readers_own_style_copy_is_not_swapped_for_a_marked_sibling(t):
     """Third review of #2319 (3): an own-style copy (D27) shows no {+ +}/[- -] marks, so full_copy swapped it for any
     marked sibling, and the legend and capitals the note promised were gone. An own-style copy is kept as it is."""
