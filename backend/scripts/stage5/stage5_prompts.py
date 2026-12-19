@@ -27,6 +27,8 @@ bill-table     splits --bills (a JSON list, a JSON object with "kept", or one id
                Each bill whose saved whole-bill copy shows change marks also gets <wave>/marked/<id>.txt (its marked
                paragraphs, one either side, one legend: [-struck-] {+added+}; bill_readers.marked_excerpt), named on
                its line of the prompt: the fill wave dropped the marks from operative_text in 12 states (W1 C2).
+               Each bill with prior law on file (`<id>.prior-law.*.txt` beside its file: the law as it stood
+               before the bill, for a bill whose text cannot show its change) has each such file named on its line (W1 C3b).
 triage         the sponsor-cover title triage (card A, step A2): one Opus prompt from
                templates/stage5-sponsor-triage-prompt.md, in <stage5>/waves/<xx>-triage/, reading
                <stage5>/sponsor-candidates-<xx>.json and writing <stage5>/sponsor-triage-<xx>.json. What a bill must do
@@ -177,7 +179,9 @@ def bill_table():
     note = ('\n\n## ' + name + ' notes\n\n' + note + '\n') if note else ''
     T = template(wt, 'stage5-bill-table-prompt.md'); jobs = []; os.makedirs(wave, exist_ok=True)
     marked = marked_files(store, ids, f'{wave}/marked')
-    line = lambda i: f'- {i}' + (f' — also read `{marked[i]}` (its change marks)' if i in marked else '')
+    prior = {i: sorted(glob.glob(os.path.join(store, glob.escape(i) + '.prior-law.*.txt'))) for i in ids}   # W1 C3b
+    line = lambda i: (f'- {i}' + (f' — also read `{marked[i]}` (its change marks)' if i in marked else '')
+                      + ''.join(f' — also read `{f}` (the law as it stood before the bill)' for f in prior[i]))
     for k in range(n):
         part = ids[k::n]
         if not part: continue
