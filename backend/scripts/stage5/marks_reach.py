@@ -233,16 +233,24 @@ def main():
             rel = ((inst.get('provenance') or {}).get('saved_copy') or {}).get('path')
             saved = (rel if os.path.isabs(rel) else os.path.join(root, rel)) if rel else None
             # each kind is read from the saved version that shows it most: one version can show the adds, another the strikes
-            fa, fs, why_all, leg = (0, ''), (0, ''), '', [0, 0]
+            fa, fs, why_all, leg, legf = (0, ''), (0, ''), '', [0, 0], ['', '']
             for f in disk_files(b, saved, dirs):
                 a, s, la, ls, why = file_counts(f)
                 if a > fa[0]: fa = (a, os.path.basename(f))
                 if s > fs[0]: fs = (s, os.path.basename(f))
-                leg = [max(leg[0], la), max(leg[1], ls)]
+                if la > leg[0]: leg[0], legf[0] = la, os.path.basename(f)
+                if ls > leg[1]: leg[1], legf[1] = ls, os.path.basename(f)
                 why_all = why_all or why
             best = (fa[0], fs[0], ' + '.join(dict.fromkeys(n for n in (fa[1], fs[1]) if n)), why_all)
             whole, note, _ = br.full_copy(inst, b, root)
             pa, ps = prompt_counts(whole)
+            # printed capitals/brackets are passed through (D27) only when the prompt shows that copy's legend; when the
+            # prompt was built from another copy they must reach it as marks like any other (fourth review of #2319)
+            shown = bool(whole) and bool(MD_ADD.search(whole) or CO_ADD.search(whole) or MD_DEL.search(whole))
+            if not shown:
+                if leg[0] > fa[0]: fa = (leg[0], legf[0])
+                if leg[1] > fs[0]: fs = (leg[1], legf[1])
+                best = (fa[0], fs[0], ' + '.join(dict.fromkeys(n for n in (fa[1], fs[1]) if n)), why_all)
             v, reasons = [], []
             if best[0] and not pa: v.append('loss-add'); reasons.append(f'added words marked in {fa[1]} are not in the prompt')
             if best[1] and not ps: v.append('loss-strike'); reasons.append(f'struck words marked in {fs[1]} are not in the prompt')

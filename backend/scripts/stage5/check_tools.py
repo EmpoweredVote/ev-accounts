@@ -3812,6 +3812,25 @@ def marks_reach_own_style_capitals_are_not_a_lost_mark(t):
 
 
 @check
+def marks_reach_printed_marks_count_when_the_prompt_is_another_copy(t):
+    """Fourth review of #2319: with printed capitals/brackets counted apart, a prompt built from ANOTHER, drawn-mark copy
+    (no legend shown) no longer checked the printed marks: MD first_reader with [may] struck, a third_reader saved copy
+    with only <u>shall not</u>, and the struck "may" lost from the prompt read ok. When the prompt does not show the
+    legend, the printed marks count toward the loss tests. Tamper: the struck run taken out of the printed copy -> ok."""
+    sib = {'XX-HB-1-2025.third_reader.htm': '<p>A person <u>shall not</u> carry.</p>'}
+    tam = MARKS_MD.replace('[may] ', '')
+    assert tam != MARKS_MD and '[may]' not in tam, 'the tamper did not apply'
+    for tag, md, want, code in (('lost', MARKS_MD, 'loss-strike', 1), ('tamper', tam, 'ok', 0)):
+        P, S, T = marks_fixture(f'{t}/{tag}', {'XX-HB-1-2025.first_reader.txt': md, **sib}, {'XX-HB-1-2025': 'XX-HB-1-2025.third_reader.htm'})
+        open(f'{t}/{tag}/defects.tsv', 'w').write('bill\tverdict\treason\n')
+        p = run('marks_reach.py', 'XX-HB-1-2025', '--store', S, '--saved-root', f'{t}/{tag}', '--texts', f'{t}/{tag}/copies',
+                '--defects', f'{t}/{tag}/defects.tsv', ok=False)
+        row = [l for l in p.stdout.splitlines() if l.startswith('XX-HB-1-2025\t')]
+        assert len(row) == 1 and row[0].split('\t')[7] == want, (tag, p.stdout, p.stderr[-500:])
+        assert p.returncode == code, (tag, p.returncode, p.stdout)
+
+
+@check
 def bill_readers_own_style_copy_is_not_swapped_for_a_marked_sibling(t):
     """Third review of #2319 (3): an own-style copy (D27) shows no {+ +}/[- -] marks, so full_copy swapped it for any
     marked sibling, and the legend and capitals the note promised were gone. An own-style copy is kept as it is."""
