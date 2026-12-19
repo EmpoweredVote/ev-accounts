@@ -45,7 +45,7 @@ reverse  G1 again on every row settled by the checker in the topic's stage5 tabl
          start of every decide (not a --leave-out replay) and at the end of every apply, so a ruling changed by any
          route, or a settle by Chris, is caught by the next run; run it by hand to catch it sooner.
 """
-import glob, hashlib, json, os, re, shutil, subprocess, sys
+import functools, glob, hashlib, json, os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
 import bill_readers as br, bill_table, rule_impact as ri, _precedent, _openrouter
@@ -283,14 +283,37 @@ def audit_exam(X, topic):
     return e
 
 
-def audit_twins(bills, store):
-    """{bill: [other bills with identical operative text]} among `bills` (the HI-SB-416 twins rule)."""
+@functools.lru_cache(maxsize=None)
+def twin_marks(path, bill, saved_root=None):
+    """The change marks of a bill's own saved whole copy (bill_readers.full_copy, change_marks: legend lines left out,
+    whitespace folded); None when there is no copy of its own or it shows no marks (nothing to compare)."""
+    whole, _, label = br.full_copy(json.load(open(path)), bill, saved_root)
+    if not whole or label: return None
+    return br.change_marks(whole) or None
+
+
+def same_text_twins(groups, paths, saved_root=None):
+    """{bill: [twins]} from groups of bills with identical operative text: two bills of a group are twins unless both
+    saved copies show change marks and the marks differ (W1 C2, 2026-12-18). The fill dropped the marks from
+    operative_text in 12 states, so two bills with the same new wording could strike or add different words and still
+    read as twins. A bill with no marked copy of its own cannot be told apart, so it stays a twin of the group, as before."""
+    out = {}
+    marks = lambda b: twin_marks(paths[b], b, saved_root)
+    for g in groups:
+        for b in g:
+            out[b] = [o for o in g if o != b and (marks(b) is None or marks(o) is None or marks(b) == marks(o))]
+    return out
+
+
+def audit_twins(bills, store, saved_root=None):
+    """{bill: [other bills with identical operative text and, where both copies show them, the same change marks]} among
+    `bills` (the HI-SB-416 twins rule; same_text_twins)."""
     paths, by = bill_table.instrument_paths(store), {}
     for b in bills:
         if b in paths:
             t = re.sub(r'\s+', ' ', str(json.load(open(paths[b])).get('operative_text') or '')).strip()
             if t: by.setdefault(t, []).append(b)
-    return {b: [o for o in g if o != b] for g in by.values() for b in g}
+    return same_text_twins(by.values(), paths, saved_root)
 
 
 def spot_audit(X, prof, entries, tables):
@@ -329,7 +352,7 @@ def spot_audit(X, prof, entries, tables):
         print(f'wrote {len(jobs) - 1} judge prompt(s) and {A}/jobs.tsv; outside models used {spent[0]:,} tokens, ${spent[1]:.2f}. '
               f'Next: wave.py on jobs.tsv, then checker.py spot audit load'); return
     if what == 'load':
-        ex = audit_exam(X, prof['topic_key']); twins = audit_twins(sorted(seals), store)
+        ex = audit_exam(X, prof['topic_key']); twins = audit_twins(sorted(seals), store, opt('--saved-root'))
         reads = {}
         for b in sorted(seals):
             js = [os.path.join(A, b, f'judge-{n}.json') for n in (1, 2)]
@@ -542,9 +565,10 @@ def panel_due(d):
     return (d.get('held_by') == 'G0') and (d.get('g0') or {}).get('kind') in PANEL_KINDS
 
 
-def in_force_twins(S5, bills, store):
+def in_force_twins(S5, bills, store, saved_root=None):
     """{bill: [(twin, answer)]}: each unflagged row in the topic's bill tables (its answer is in force, whoever set it)
-    whose instrument has the same operative text as the bill (spec 2026-12-18: a panel never contradicts one)."""
+    whose instrument has the same operative text as the bill (spec 2026-12-18: a panel never contradicts one), and the
+    same change marks where both saved copies show them (same_text_twins, W1 C2)."""
     paths = bill_table.instrument_paths(store)
     def text(b):
         if b not in paths: return ''
@@ -560,7 +584,7 @@ def in_force_twins(S5, bills, store):
         for o, r in json.load(open(f))['bills'].items():
             if (r.get('flag') or '').strip(): continue
             for b in want.get(text(o), []):
-                if o != b: out[b].append((o, _precedent.label(r.get('rung'))))
+                if o != b and o in same_text_twins([[b, o]], paths, saved_root)[b]: out[b].append((o, _precedent.label(r.get('rung'))))
     return out
 
 
@@ -633,10 +657,10 @@ def panel():
             reads[b] = got
         # identical-text bills in this run: other panel bills, and bills the two readers agreed on (final review I2)
         agreed = {o: d['answer'] for o, d in dec.items() if (d.get('g0') or {}).get('kind') == 'agree' and d.get('decided_by', 'readers') != 'panel'}
-        run_twins = audit_twins(sorted(set(reads) | set(agreed)), store)
+        run_twins = audit_twins(sorted(set(reads) | set(agreed)), store, opt('--saved-root'))
         # a replay or canary run (exam.json beside its run folder) never reads rows in force: they hold the known answer (I3)
         leave = '--leave-out' in sys.argv or os.path.exists(os.path.join(os.path.dirname(D), 'exam.json'))
-        held = {} if leave else in_force_twins(prof['stage5'].rstrip('/'), sorted(reads), store)
+        held = {} if leave else in_force_twins(prof['stage5'].rstrip('/'), sorted(reads), store, opt('--saved-root'))
         if leave: print('a replay or canary run: identical-text rows in force are not read (they hold the known answer)')
         n = 0
         for b, (r1, r2) in sorted(reads.items()):
@@ -924,7 +948,7 @@ def canary():
         table = {b: ('no-rung' if r.get('rung') is None else f'rung {r["rung"]}') for b, (r, _) in rows.items() if not (r.get('flag') or '').strip()}
         idx = _precedent.Index(opt('--rulings', RULINGS), prof['stage5'].rstrip('/'), prof['topic_key'])
         named = {b for inst in idx._inst.values() for b in inst}
-        pool = canary_pool(truth, table, right, upheld, disputed, named, audit_twins(sorted(set(truth) | named), opt('--store', bill_table.STORE)))
+        pool = canary_pool(truth, table, right, upheld, disputed, named, audit_twins(sorted(set(truth) | named), opt('--store', bill_table.STORE), opt('--saved-root')))
         ex['canary_pool'] = {'bills': pool, 'rule': CANARY_RULE, 'at': shadow.now(), 'bar': {'checkpoint': CANARY_CHECKPOINT, 'pass_at': CANARY_PASS}}
         json.dump(ex, open(f, 'w'), indent=1)
         print(f'canary pool: {len(pool)} of {len(truth)} answered bills (replay right {len(right)}, upheld {len(upheld)}, disputed {len(disputed)}) -> {f}'); return

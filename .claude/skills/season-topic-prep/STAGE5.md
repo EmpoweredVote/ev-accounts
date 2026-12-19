@@ -279,9 +279,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 
 - **Read bill text before coding.** Fetch the full text of broad or much-voted bills and draft each bill's verdict
   (an Opus draft, then a review) before the coders run. Never overwrite a stored instrument's text with an earlier
-  version (enrolled text beats as-introduced). Most states' store `operative_text` lost its add/strike marks: read a
-  change in the saved official text in `stage5/legiscan/texts` (`<s>`/`<u>`, `[- -]`/`{+ +}`, `.pdf.marks.json`)
-  before calling a bill a text fault. Quote an old fee or term from marked text, the enacting act or the fiscal note
+  version (enrolled text beats as-introduced). Most states' store `operative_text` lost its add/strike marks (fills
+  before 2026-12-18; briefs now keep them): read a change in the saved official text in `stage5/legiscan/texts`
+  (`<s>`/`<u>`, `[- -]`/`{+ +}`, `.pdf.marks.json`) before calling a bill a text fault. The bill-table prompt names
+  each bill's marked excerpt (`<wave>/marked/<id>.txt`) beside its store file. Quote an old fee or term from marked text, the enacting act or the fiscal note
   before calling it cut, raised or ended (2026-12-18: a Tennessee renewal fee rulings called ended was $0).
 - **Read a vote on the version voted on.** An amendment can add or strike the topic's text between printer's
   numbers. PA SB 224 PN 1171 and PA SB 1 PN 385 passed the House after their voter-ID text was struck, and the store

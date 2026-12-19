@@ -7,7 +7,7 @@ usage: python3 -I bill_table.py check <table.json> [--store <source-store dir>] 
                                 [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <dir>] [--rung <n|none> --deciding-words "…"]
                                 [--saved-root <dir>] [--checks <json>]   (--by checker needs --quotes and --checks)
        python3 -I bill_table.py reopen <table.json> <bill id> --why "<the conflict>" --by checker
-Deciding words must be in the operative text or, failing that, in the bill's own saved copy as it reads once passed
+Deciding words must be in the operative text (as printed, or as passed when it keeps the change marks) or, failing that, in the bill's own saved copy as it reads once passed
 (struck words dropped, added words kept; words_source). --saved-root is where saved_copy paths start (default ~/Documents/GitHub).
 
 <table.json> is what the bill-table prompt (templates/stage5-bill-table-prompt.md) writes:
@@ -119,7 +119,8 @@ def words_source(inst, bid, words, saved_root=None):
     a companion bill's number (bill_readers.full_copy's label) is not this bill's text and is not used."""
     pieces = [x for x in re.split(r'\s*(?:\.\.\.|…|\[…\])\s*', words) if x.strip()]
     text = fold(inst.get('operative_text'))
-    missing = [x for x in pieces if fold(x) not in text]
+    passed = fold(as_passed(inst.get('operative_text')))   # a fill that kept the marks (briefs from 2026-12-18, W1 C2)
+    missing = [x for x in pieces if fold(x) not in text and fold(as_passed(x)) not in passed]
     if not missing: return 'operative text', []
     import bill_readers   # here, not at the top: bill_readers imports this module
     whole, _, label = bill_readers.full_copy(inst, bid, saved_root)
