@@ -47,7 +47,9 @@ wave, then `checker.py panel load`. A bill is decided only when both reads agree
 in this run or in force in any table; otherwise it stays held. The next `decide` sends a decided answer through G1
 (on the judge's rulings), G2 and G3, like a reader answer. Panel bills are sealed, audited, scored and braked as
 their own stratum (`panel`, `before-switch-panel`), every one audited until that stratum's verdict passes at 20. Both
-readers `cannot-read` is a text fault and never goes to the panel. Spec:
+readers `cannot-read` is a text fault and never goes to the panel; so is a bill whose text shows no change marks and
+has no prior law on file (G0 `text-fault`, never read: fetch its prior law, then read it). With no
+`prior-law-status.tsv` row the hold runs only in TN and SC (D38); elsewhere such a bill is read with `NO_OLD_LAW_NOTE`. Spec:
 `docs/superpowers/specs/2026-12-18-checker-panel-decides-g0-holds-design.md`.
 
 ## 2. Keep the answer key current
