@@ -1023,7 +1023,19 @@ PRIOR_STATUS_FILE = 'prior-law-status.tsv'   # in the source store: bill, status
 PRIOR_STATUSES = ('saved', 'partial', 'not-needed', 'not-found')
 DECIDING_MISSING = 'deciding part not on file'   # a `partial` row whose reason starts so is held; any other partial is on file
 TEXT_FAULT = 'cannot read the change'
-TEXT_FAULT_FILE = 'text-fault.json'   # <out>/<bill>/: written by prompts instead of the reader prompts; checker.py decide holds on it
+TEXT_FAULT_FILE = 'text-fault.json'
+# Head decision D38 (2026-12-19): the action-line rule (change_actions) holds a bill with NO status row only in a state
+# whose grammar was checked against W1-C3's own calls. A review run over all 4,292 stored instruments found it wrong in
+# GA, PA, MA, ND, WA, HI and others (conflict-repeal clauses, "by inserting ... the following section", "are each
+# amended", printed line numbers). Elsewhere such a bill is read, with NO_OLD_LAW_NOTE in its prompt.
+TEXT_FAULT_STATES = {
+    'tn',   # 2026-12-19: on the 36 TN answer-key bills with no marks, the rule alone agreed with W1-C3 on all (32 needed
+            # prior law, 4 not-needed); TN prints no marks at all, so every amending TN bill depends on it
+    'sc',   # 2026-12-19: on the 11 SC answer-key bills with no marks, all agreed (3 Act 111 repeals needed, 8 new
+            # articles/sections not-needed); round 2 fixed "may be amended" body phrases (SC-H-5202-2017)
+}
+NO_OLD_LAW_NOTE = ('The law as it stood before this bill is not on file either: if your answer turns on a change this text '
+                   'cannot show, answer cannot-read.')   # <out>/<bill>/: written by prompts instead of the reader prompts; checker.py decide holds on it
 
 
 def prior_law_status(store):
@@ -1059,16 +1071,29 @@ def prior_status_problems(store):
 
 
 _UNIT = r'(?:sections?|subsections?|subdivisions?|paragraphs?|subparagraphs?|items?|articles?|chapters?|parts?|subparts?|titles?|subtitles?)'
-_AMENDED = re.compile(r'(?i)\b(?:is|are|be|shall\s+be)\s+(?:hereby\s+)?amended\b')
+# "is" / "are" only: "may be amended", "shall not be repealed" are a bill's own words, never an action line (SC-H-5202-2017,
+# HI-SB-1-2023, review of #2324)
+_AMENDED = re.compile(r'(?i)\b(?:is|are)\s+(?:hereby\s+)?amended\b')
 _TOP_UNIT = r'(?:sections?|articles?|chapters?|subchapters?|parts?|titles?|subtitles?)'   # a unit a reader can read alone
 _NEW_UNIT = re.compile(rf'(?i)^\W*(?:and\s+supplemented\s+)?by\s+adding\b(?:(?!\bat\s+the\s+end\b).){{0,160}}?\bnew\s+{_TOP_UNIT}\b'
                        rf'|^\W*by\s+adding\s+(?:a\s+)?(?:sections?|articles?|chapters?|parts?)\s+\d')
 _STRIKE = re.compile(r'(?i)\b(?:deleting|delete|striking|strike|substituting|substitute|repealing|removing|replacing|inserting|rewriting)\b')
-_REMOVED = re.compile(r'(?i)\b(?:is|are|be|shall\s+be)\s+(?:hereby\s+)?repealed\b|:\s*repealed\b|\bdeleted\s+in\s+(?:its|their)\s+entirety\b'
+_REMOVED = re.compile(r'(?i)\b(?:is|are)\s+(?:hereby\s+)?repealed\b|:\s*repealed\b|\bdeleted\s+in\s+(?:its|their)\s+entirety\b'
                       r'|\bamended\s+by\s+deleting\s+(?:the|said)\s+' + _UNIT + r'\s+in\s+(?:its|their)\s+entirety\b(?!\s+and\b)')
 _INNER = re.compile(r'(?i)sub-§|¶|\bsub(?:sections?|divisions?|paragraphs?)\b|\bparagraphs?\b|\bitems?\b|\bclauses?\b|\([0-9a-z]{1,4}\)\s*,?\s*$')
-_SUNSET = re.compile(r'(?i)^\W*(?:on|effective|as\s+of|(?:January|February|March|April|May|June|July|August|September|October|November|December)\b)')
-_ADDED = re.compile(r'(?i)\b(?:is|are|be|shall\s+be)\s+(?:hereby\s+)?(?:added|enacted|created)\b')
+_SUNSET = re.compile(r'(?i)^\W*(?:on\b|effective|as\s+of|(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\b)')
+_ADDED = re.compile(r'(?i)\b(?:is|are)\s+(?:hereby\s+)?(?:added|enacted|created)\b')
+# an action line NAMES the unit it acts on: "Section 16-23-20 of the 1976 Code is amended", "Act 111 of 2024 is repealed",
+# "25 MRSA §2003-A ... is repealed"; Georgia's "All laws ... in conflict with this Act are repealed" names none (review of #2324)
+_NAMED = re.compile(r'(?i)\b(?:sections?|articles?|chapters?|titles?|parts?|acts?|subsections?|subdivisions?)\s+\(?[0-9IVXLC]|§|\bcode\b')
+# a printed line number inside an action phrase: "is 5 amended", "amended 12 by" (ND, GA, TN PDFs); never after any other
+# word, so "Chapter 31, Title 23 of the 1976 Code" keeps its numbers
+_LINE_NO = re.compile(r'(?i)\b(is|are|hereby|amended|by|and|repealed|reenacted) \d{1,3} (?=[a-z])')
+
+
+def _subject(t, at):
+    """The words of the sentence before position `at` (back to the last ". " before a capital, at most 200 characters)."""
+    return re.split(r'\.\s+(?=[A-Z])', t[max(0, at - 200):at])[-1]
 _CLAUSE_END = re.compile(r':|;|\.\s+(?=[A-Z(])')
 _BARE_ADD = re.compile(r'(?i)\W*(?:and\s+supplemented\s+)?by\s+adding\s*')
 _NEW_HEAD = re.compile(r'(?i):\s*["\u201c]?\s*(?:article|section|chapter|subchapter|part|subtitle|title|§)\s*\d')
@@ -1085,10 +1110,13 @@ def change_actions(text):
       change  every other "is amended" (to read, as follows, by deleting ... and substituting, by inserting, by adding
               words "at the end of" an existing unit, or a new subsection, subdivision or paragraph inside an existing
               section), a subsection "is enacted" or "is added", "is repealed and replaced", "is rewritten".
-    Used by text_fault for a bill with no row in prior-law-status.tsv; the evidence for each kind is in its docstring."""
-    t = re.sub(r'\s+', ' ', text or '')
+    An action line uses "is" or "are" and names the unit it acts on (_NAMED: a numbered section, article, chapter, title,
+    part or act, a §, or a code); a printed line number inside the verb phrase is skipped (_LINE_NO). Used by text_fault
+    for a bill with no row in prior-law-status.tsv, in TEXT_FAULT_STATES only (D38); the evidence is in its docstring."""
+    t = _LINE_NO.sub(r'\1 ', re.sub(r'\s+', ' ', text or ''))
     out = []
     for m in _AMENDED.finditer(t):
+        if not _NAMED.search(_subject(t, m.start())): continue
         rest = t[m.end():m.end() + 240]
         e = _CLAUSE_END.search(rest); clause = rest[:e.start()] if e else rest
         words = t[max(0, m.start() - 70):m.end() + len(clause)].strip()
@@ -1098,7 +1126,7 @@ def change_actions(text):
         out.append(('add' if (heading or _NEW_UNIT.match(clause)) and not _STRIKE.search(clause) else 'change', words))
     for m in _REMOVED.finditer(t):
         after = t[m.end():m.end() + 40]
-        if _SUNSET.match(after): continue
+        if _SUNSET.match(after) or not _NAMED.search(_subject(t, m.start()) + t[m.start():m.end()]): continue
         words = t[max(0, m.start() - 70):m.end()].strip()
         out.append(('change' if re.match(r'\W*and\s+(?:replaced|reenacted|re-enacted|the\s+following)\b', after, re.I) else 'remove', words))
     for m in _ADDED.finditer(t):
@@ -1121,9 +1149,10 @@ def text_fault(inst, bill, whole, inst_path, statuses, cited=None):
          (the W1-C3 rows record what is missing, never which part decides: TN-HB-40-2017, TN-HB-508-2017, TN-SB-445-2017);
       4. every action line of the bill (change_actions) adds or removes a whole unit, and every removal need of
          cited_block is shown whole from the store (a covering version or a prior-law file): the removed law is quoted;
-      5. it has NO status row and no action line that changes existing law: nothing but new units, or no action line.
+      5. it has NO status row and either its state is not in TEXT_FAULT_STATES (D38: read, with NO_OLD_LAW_NOTE in its
+         prompt) or no action line changes existing law: nothing but new units, or no action line.
     Otherwise it is a fault: a status row (`saved` with no file, `partial` with no file, `not-found`), or, with no row,
-    an action line of kind change or remove. The rule for a bill with no row (future bills) reads the action lines, not
+    an action line of kind change or remove, in a state of TEXT_FAULT_STATES. The rule for a bill with no row (future bills) reads the action lines, not
     the title. Evidence (2026-12-19, the 281 answer-key bills, TEXT-FAULT-RESULTS.md): on the 50 with no marks, the
     rule alone agrees with W1-C3's own call (prior law needed vs not-needed) on every bill but those listed there. A
     bill that only adds new sections prints them whole (CA "is added to the Penal Code", SC "is amended by adding
@@ -1142,11 +1171,20 @@ def text_fault(inst, bill, whole, inst_path, statuses, cited=None):
             return f'{TEXT_FAULT}: the text shows no change marks and the prior law on file lacks the part that decides ({why})'
         return None
     acts = change_actions((whole or '') + '\n' + op)
+    if not st and bill[:2].lower() not in TEXT_FAULT_STATES: return None   # D38: grammar not verified here; read, with NO_OLD_LAW_NOTE
     if acts and cited and cited.get('needs') and cited.get('shown') == cited['needs'] and all(k != 'change' for k, _ in acts): return None
     if st: return f'{TEXT_FAULT}: the text shows no change marks and no prior law is on file (prior-law-status.tsv: {st}: {why})'
     hit = next((w for k, w in acts if k != 'add'), None)
     if hit: return f'{TEXT_FAULT}: the text shows no change marks, no prior law is on file, and the bill changes existing law ("{hit[:160]}")'
     return None
+
+
+def old_law_note(inst, bill, whole, inst_path, statuses):
+    """NO_OLD_LAW_NOTE for a bill that is read although its prompt shows no change marks and no prior law, in a state
+    outside TEXT_FAULT_STATES, with no status row (D38); else ''. full_copy's note already says the copy shows no marks."""
+    if bill[:2].lower() in TEXT_FAULT_STATES or bill in statuses or prior_law_files(inst_path, bill): return ''
+    if has_marks(whole or '') or (whole or '').startswith('Legend printed in this copy:') or has_marks(inst.get('operative_text') or ''): return ''
+    return NO_OLD_LAW_NOTE
 
 
 def fill(T, vals):
@@ -1204,6 +1242,8 @@ def prompts():
         if open_keys: unlooked.append(f'cited law not looked up for {b}: {", ".join(open_keys)}. Run cited_law.py needs / locate / prove first.')
         why_fault = text_fault(inst, b, whole, paths[b], statuses, stats)
         if why_fault: held[b] = why_fault; continue   # no reader prompt: held as "cannot read the change" (checker.py decide, G0)
+        extra = old_law_note(inst, b, whole, paths[b], statuses)
+        if extra: vals['FULL_KIND'] += ' ' + extra
         vals['CITED'] = scrub(cited)
         texts = {}
         vals['OUT'] = os.path.join(out, b, 'reader-1.json'); texts[1] = fill(T, vals)
