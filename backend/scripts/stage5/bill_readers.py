@@ -873,8 +873,13 @@ def drop_our_prose(text):
     keep, i = [], 0
     while i < len(parts):
         if OUR_PROSE.match(parts[i]):
-            if keep: keep.pop()   # the separator before it goes with it
-            i += 2; continue
+            # the separator after it goes with it; at the end of the text, the one before (review of #2323: dropping both
+            # glued the law paragraphs around a summary together)
+            if i + 1 < len(parts): i += 2
+            else:
+                if keep: keep.pop()
+                i += 1
+            continue
         keep.append(parts[i]); i += 1
     return ''.join(keep)
 
@@ -918,13 +923,26 @@ def prior_covers(section, need):
     m = re.fullmatch(r'([a-z][a-z-]*?)-(\d[\w.-]*)', num)
     code = None
     if m and key.startswith('ca:'): code, num = m[1].replace('-', ' '), m[2]
-    sub = re.search(r'\(([^)]+)\)', unit) if unit not in ('section', 'act') else None
+    want = re.findall(r'\(([^)]+)\)', unit) if unit not in ('section', 'act') else []
     for hit in re.finditer(rf'(?<![\w.-]){re.escape(num)}(?![\w-]|\.\d)', sec):
         if code and not re.search(rf'(?i)\b{re.escape(code)} code\s*$', sec[:hit.start()].rstrip(' §')): continue
         after = sec[hit.end():]
         if re.match(r'\s*\(whole\)', after) or not re.match(r'\s*\(', after): return True
-        if sub and after.startswith(f'({sub[1]})'): return True
+        # review of #2323: a header lists chains, "(b)(5), (d) and (j)", "(b) lead-in, (b)(1) and (b)(2)"; one covers the
+        # need when it is the need's chain or a broader part of it; a lead-in covers no deeper part
+        if want and any(c == want[:len(c)] for c in header_chains(after)): return True
     return False
+
+
+def header_chains(after):
+    """The subsection chains a prior-law header lists right after a section number: "(b)(5), (d) and (j)" ->
+    [['b', '5'], ['d'], ['j']]; a chain followed by "lead-in" quotes only its opening words and is left out."""
+    out, pos = [], 0
+    while True:
+        m = re.match(r'\s*(?:,\s*and\s+|,\s*|and\s+)?((?:\([^)]+\))+)(\s+lead-in)?', after[pos:])
+        if not m: return out
+        if not m[2]: out.append(re.findall(r'\(([^)]+)\)', m[1]))
+        pos += m.end()
 
 
 def cited_block(bill, inst, store, ds, dates, state=None, saved_root=None, inst_path=None):
@@ -946,13 +964,14 @@ def cited_block(bill, inst, store, ds, dates, state=None, saved_root=None, inst_
     items, labels, unresolved = [], [], []
     prior_items = [prior_item(p) for p in priors]   # their own budget, PRIOR_MAX (D34): prior law never eats the cited law's
     prior_labels = [f'prior law, {p["section"]}' for p in priors]
+    whole = whole_prior_items(prior_items, PRIOR_MAX)   # a cut item covers no need (review of #2323)
     for n in needs:
         key, unit = n['citation_key'], n['unit']
         label = n['citation'] + ('' if unit in ('section', 'act') else f', {unit}')
         law = pf.load_law(store, n['scope'], key)
         vs = [v for v in (law or {}).get('versions') or [] if d and pf.covers(v, d)]
         dead = not vs and pf.recent_dead_end(store, key, bill, d)
-        cover = next((p for p in priors if prior_covers(p['section'], n)), None)
+        cover = next((p for p, w in zip(priors, whole) if w and prior_covers(p['section'], n)), None)
         if cover and (vs or dead or n['kind'] not in cited_law.REFERENCE_KINDS):
             items.append(CITED_AS_PRIOR.format(label=label, section=cover['section'])); labels.append(label)
         elif vs:
@@ -966,6 +985,14 @@ def cited_block(bill, inst, store, ds, dates, state=None, saved_root=None, inst_
         elif key not in unresolved: unresolved.append(key)
     block = '\n'.join(x for x in (cut_block(prior_items, prior_labels, PRIOR_MAX), cut_block(items, labels, CITED_MAX)) if x)
     return block, unresolved
+
+
+def whole_prior_items(items, maximum):
+    """[bool] per item: is it shown whole under `maximum`, counted as cut_block cuts (items joined by one newline)?"""
+    at, out = 0, []
+    for item in items:
+        out.append(at + len(item) <= maximum); at += len(item) + 1
+    return out
 
 
 def cut_block(items, labels, maximum):

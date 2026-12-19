@@ -3991,6 +3991,68 @@ def checker_twin_checks_read_the_saved_root(t):
 
 
 @check
+def prior_covers_needs_the_whole_subsection_chain(t):
+    """Review of #2323 (1): prior_covers compared only the need's first subsection letter with a prefix test, so a file
+    quoting (g)(1) "covered" a need for (g)(2) or the whole (g), and a "(b) lead-in" covered (b)(5): the need read
+    "shown above as prior law" and never reached the not-looked-up stop. A header covers a need only when one of its
+    listed chains is the need's chain or a broader part of it; a lead-in covers no deeper part."""
+    br = _load_tool('bill_readers')
+    n = lambda key, unit: {'citation_key': key, 'unit': unit}
+    cases = [('39-17-1307(g)(1)', n('tn:39-17-1307', 'subdivision (g)(2)'), False),
+             ('39-17-1307(g)(1)', n('tn:39-17-1307', 'subsection (g)'), False),
+             ('39-17-1307(g)(1)', n('tn:39-17-1307', 'subdivision (g)(1)'), True),
+             ('39-17-1307(g)', n('tn:39-17-1307', 'subdivision (g)(1)'), True),
+             ('39-17-1366(b)(5), (d) and (j)', n('tn:39-17-1366', 'subdivision (b)(3)'), False),
+             ('39-17-1366(b)(5), (d) and (j)', n('tn:39-17-1366', 'subsection (j)'), True),
+             ('39-17-1366(b)(5), (d) and (j)', n('tn:39-17-1366', 'subdivision (d)(2)'), True),
+             ('39-17-1307(g)(1) and 39-17-1351(b) lead-in, (b)(1) and (b)(2)', n('tn:39-17-1351', 'subdivision (b)(5)'), False),
+             ('39-17-1307(g)(1) and 39-17-1351(b) lead-in, (b)(1) and (b)(2)', n('tn:39-17-1351', 'subdivision (b)(2)'), True),
+             ('39-17-1366', n('tn:39-17-1366', 'subdivision (b)(3)'), True)]
+    bad = [(h, u['unit'], want) for h, u, want in cases if br.prior_covers(h, u) != want]
+    assert not bad, ('prior_covers got these wrong (header, need, want)', bad)
+
+
+@check
+def drop_our_prose_keeps_the_law_around_a_summary_apart(t):
+    """Review of #2323 (2): dropping a summary paragraph in the middle of a file removed the blank line before AND after
+    it, gluing the law paragraphs around it ("law text.(b) Next"). The law stays as printed, paragraphs apart."""
+    br = _load_tool('bill_readers')
+    got = br.drop_our_prose('Sec. 1 law text.\n\nWhat the bill changes: it adds (b).\n\n(b) Next law paragraph.')
+    assert got == 'Sec. 1 law text.\n\n(b) Next law paragraph.', repr(got)
+    got = br.drop_our_prose('Sec. 1 law text.\n\nWhat the bill changes: it adds (b).')
+    assert got == 'Sec. 1 law text.', repr(got)
+
+
+@check
+def a_need_is_not_resolved_by_prior_law_the_budget_cut(t):
+    """Review of #2323 (3): when PRIOR_MAX cut a prior-law item, a need that item covered still read "shown above as
+    prior law" and counted as resolved, though its text was gone. Only an item shown whole covers a need; a cut one leaves
+    the need unresolved (the run stops on it). Control: with room for the item, the need is resolved by it."""
+    br = _load_tool('bill_readers'); import cited_law, _cited_proof as pf
+    os.makedirs(t)
+    f = f'{t}/XX-HB-1-2025.prior-law.1-2-3.txt'
+    open(f, 'w').write('# XX-HB-1-2025 | prior law | 1-2-3 | as of 2025-01-01\n\n1-2-3. ' + 'The old law. ' * 400 + '\n')
+    need = {'citation_key': 'xx:1-2-3', 'unit': 'section', 'citation': '1-2-3', 'scope': 'state-xx', 'kind': 'amend'}
+    saved = (br.prior_law_files, cited_law.find_needs, cited_law.marked_copy, cited_law.bill_date, pf.load_law, pf.recent_dead_end, br.PRIOR_MAX)
+    try:
+        br.prior_law_files = lambda inst_path, bill: [f]
+        cited_law.find_needs = lambda *a, **k: ([need], None)
+        cited_law.marked_copy = lambda *a, **k: None
+        cited_law.bill_date = lambda *a, **k: '2025-01-02'
+        pf.load_law = lambda *a, **k: None
+        pf.recent_dead_end = lambda *a, **k: False
+        out = {}
+        for tag, room in (('cut', 1_000), ('room', 80_000)):
+            br.PRIOR_MAX = room
+            block, unresolved = br.cited_block('XX-HB-1-2025', {}, t, None, None, 'xx', None, inst_path=f'{t}/XX-HB-1-2025.json')
+            out[tag] = (unresolved, 'shown above as prior law' in block)
+    finally:
+        br.prior_law_files, cited_law.find_needs, cited_law.marked_copy, cited_law.bill_date, pf.load_law, pf.recent_dead_end, br.PRIOR_MAX = saved
+    assert out['room'] == ([], True), ('control: the whole item covers the need', out)
+    assert out['cut'] == (['xx:1-2-3'], False), ('a need resolved by prior law the budget cut', out)
+
+
+@check
 def bill_readers_own_style_copy_is_not_swapped_for_a_marked_sibling(t):
     """Third review of #2319 (3): an own-style copy (D27) shows no {+ +}/[- -] marks, so full_copy swapped it for any
     marked sibling, and the legend and capitals the note promised were gone. An own-style copy is kept as it is."""
