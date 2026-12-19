@@ -4624,14 +4624,50 @@ def bill_readers_prompts_carry_the_prior_law_on_file(t):
 
 @check
 def bill_readers_prompts_cut_the_prior_law_and_name_it(t):
-    """W1 C3b: prior law shares the law section's CITED_MAX (30,000 characters). A file the cut shortens is named in the
-    cut note as "prior law, <section>", its start shown and its end not."""
+    """W1 C3b, D34: prior law has its own budget, PRIOR_MAX (80,000 characters). A file the cut shortens is named in the
+    cut note as "prior law, <section>", its start shown and its end not; a file of 45,000 characters (over CITED_MAX)
+    is shown whole."""
     P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, PL_OP)
+    prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START' + ' word' * 17000 + ' PRIOR-END')
+    p, D = cited_prompts(t, P, T, S)
+    sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
+    assert 'cut at 80,000 characters' in sec and 'Cut short or left out: prior law, s. 790.06, F.S..' in sec, ('the cut prior law is not named', sec[-500:])
+    assert 'PRIOR-START' in sec and 'PRIOR-END' not in sec and len(sec) < 80_800 and sec.count('```') % 2 == 0, (len(sec), sec[-400:])
+    t2 = f'{t}/mid'; P, S, S5, T = cited_readers_fixture(t2, 'fl', CR_FL_BILL, PL_OP)
+    prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START' + ' word' * 9000 + ' PRIOR-END')
+    p, D = cited_prompts(t2, P, T, S)
+    sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
+    assert 'PRIOR-END' in sec and 'cut at' not in sec, ('a prior law over 30,000 and under 80,000 characters is cut', sec[-400:])
+
+
+@check
+def bill_readers_prompts_prior_law_leaves_the_cited_law_its_budget(t):
+    """D34 (2026-12-18): prior law and cited law have budgets of their own. A bill with 45,000 characters of prior law
+    and one proven repealed section shows both whole: the prior law does not push the cited law past CITED_MAX."""
+    P, S, S5, T = cited_readers_fixture(t, 'fl', CR_FL_BILL, 'Section 790.33, Florida Statutes, is repealed.')
+    cited_law_file(S, 'state:fl', 'fl:790.33', 's. 790.33, F.S.', [cited_version()], [])
     prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'PRIOR-START' + ' word' * 9000 + ' PRIOR-END')
     p, D = cited_prompts(t, P, T, S)
     sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-1.md').read())
-    assert 'cut at 30,000 characters' in sec and 'Cut short or left out: prior law, s. 790.06, F.S..' in sec, ('the cut prior law is not named', sec[-500:])
-    assert 'PRIOR-START' in sec and 'PRIOR-END' not in sec and len(sec) < 30_800 and sec.count('```') % 2 == 0, (len(sec), sec[-400:])
+    assert 'LAW-WORDING-SENTINEL' in sec and f'- Section 790.33, Florida Statutes — {CR_FL_DETAIL}' in sec, ('the prior law ate the cited law\'s budget', sec[-600:])
+    assert 'PRIOR-END' in sec and 'cut at' not in sec, sec[-600:]
+
+
+@check
+def bill_readers_prompts_leave_out_our_what_the_bill_changes(t):
+    """D34: a paragraph that begins "What the bill changes" is our summary of the bill, not the law: it stays in the file
+    and is not in the prompt; the state's words before and after it still are (a state's "Note: ..." included).
+    Tamper: the paragraph renamed ("Summary of the change"), the rule misses it, and it is in the prompt."""
+    for tag, head, shown in (('ours', 'What the bill changes for someone with a gun in a vehicle:', False), ('renamed', 'Summary of the change:', True)):
+        P, S, S5, T = cited_readers_fixture(f'{t}/{tag}', 'fl', CR_FL_BILL, PL_OP)
+        f = prior_law_file(S, 'fl', CR_FL_BILL, 's. 790.06, F.S.', 'STATUTE-BEFORE (1) The license runs four years.\n\n'
+                           f'{head} OUR-SUMMARY-SENTINEL it adds a year.\n\nNote: STATUTE-AFTER the editor\'s note.')
+        assert 'OUR-SUMMARY-SENTINEL' in open(f).read(), 'the file keeps the paragraph'
+        p, D = cited_prompts(f'{t}/{tag}', P, T, S)
+        for n in (1, 2):
+            sec = cited_section(open(f'{D}/{CR_FL_BILL}/reader-{n}.md').read())
+            assert ('OUR-SUMMARY-SENTINEL' in sec) == shown, (tag, n, 'our summary paragraph', sec[-600:])
+            assert 'STATUTE-BEFORE (1) The license runs four years.' in sec and "Note: STATUTE-AFTER the editor's note." in sec, (tag, n, sec[-600:])
 
 
 @check

@@ -12,7 +12,8 @@ table that flags that bill alone, with the topic profile (default: gun-policy's)
 (<dir>/<bill>/<bill>/reader-1.md), so a tampered store can be checked against prompts built from the real one.
 
 The fingerprint of a file is the first and the last 12 words of its quoted text (every line that is not a `# `
-header line), read here, not by the code under test. Whitespace is collapsed on both sides. One row per file:
+header line, less our own "What the bill changes" paragraphs), read here, not by the code under test. Each of
+our own paragraphs must be absent: its first 12 words in either prompt is a `miss` (D34). Whitespace is collapsed on both sides. One row per file:
   bill | file | words | first-12 in reader 1/2 | last-12 in reader 1/2 | verdict | reason
 Verdicts: `ok` (both fingerprints in both prompts); `cut` (the first fingerprint is in both prompts, the last is not,
 and both prompts carry the "cut at" note naming the file as "prior law, <section>": the CITED_MAX cut, said and named); `miss`
@@ -38,14 +39,19 @@ CUT = re.compile(r'\(The law above is cut at [\d,]+ characters; the rest is not 
 def words(s): return s.split()
 
 
+OURS = re.compile(r'^\s*What the bill changes\b')   # our own summary paragraphs: they must NOT reach the prompt (D34)
+
+
 def fingerprint(path):
-    """(first 12 words, last 12 words, word count, section) of a prior-law file's quoted text."""
+    """(first 12 words, last 12 words, word count, section, [first 12 words of each of our own paragraphs]) of a
+    prior-law file's quoted text: the state's words only, our "What the bill changes" paragraphs apart."""
     lines = open(path, encoding='utf-8').read().split('\n')
-    body = ' '.join(l for l in lines if not l.startswith('# '))
-    w = words(body)
+    paras = re.split(r'\n[ \t]*\n', '\n'.join(l for l in lines if not l.startswith('# ')))
+    ours = [' '.join(words(p)[:N]) for p in paras if OURS.match(p)]
+    w = words(' '.join(p for p in paras if not OURS.match(p)))
     head = lines[0][2:].split(' | ') if lines and lines[0].startswith('# ') else []
     section = head[2].strip() if len(head) > 2 else ''
-    return ' '.join(w[:N]), ' '.join(w[-N:]), len(w), section
+    return ' '.join(w[:N]), ' '.join(w[-N:]), len(w), section, ours
 
 
 def prior_files(store, only):
@@ -93,11 +99,13 @@ def main():
             p = os.path.join(out, b, b, f'reader-{n}.md')
             texts[n] = ' '.join(words(open(p, encoding='utf-8').read())) if os.path.exists(p) else None
         for f in fs:
-            first, last, nw, section = fingerprint(f)
+            first, last, nw, section, ours = fingerprint(f)
+            leak = [o for o in ours if any(texts[n] and o in texts[n] for n in (1, 2))]
             fh = [bool(texts[n]) and first in texts[n] for n in (1, 2)]
             la = [bool(texts[n]) and last in texts[n] for n in (1, 2)]
             if b not in paths: v, reason = 'miss', 'no instrument file in the store'
             elif texts[1] is None or texts[2] is None: v, reason = 'miss', why.get(b) or 'no prompt in ' + out
+            elif leak: v, reason = 'miss', f'our own "What the bill changes" paragraph is in the prompt ({len(leak)})'
             elif all(fh) and all(la): v, reason = 'ok', ''
             elif all(fh):
                 notes = [CUT.search(texts[n]) for n in (1, 2)]

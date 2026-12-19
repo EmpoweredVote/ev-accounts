@@ -50,7 +50,9 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            Prior law (W1 C3b, ruling gun-policy.s5-unshown-change-prior-law): each `<bill>.prior-law.<section>.txt`
            beside the bill's instrument comes first in the block, "<section> — PRIOR LAW: the law as it stood before
            this bill, as of <date>. Source kind: <kinds>.", a "Source, <kind>: <url>" line per source in its `# `
-           header, and its quoted text whole (the header lines are not quoted). A need whose unit such a file quotes
+           header, and its quoted text whole (the header lines are not quoted, nor our own "What the bill changes"
+           paragraphs: drop_our_prose). Prior law has its own budget, PRIOR_MAX (80,000 characters), cut and named
+           the same way (D34). A need whose unit such a file quotes
            is shown once, from the file, and says so (prior_covers). Check: prior_law_reach.py.
            A bill with no needs and no prior law gets "(none)". The block is cut at CITED_MAX (30,000) characters, said so (the
            note names each item cut short or left out), goes through the person scrub, and counts as the bill's own section for the bill-naming check. A need with
@@ -94,7 +96,8 @@ USAGE = 'bill_readers.py prompts|settle|calibrate (see the file header)'
 TEMPLATE = 'stage5-bill-reader-prompt.md'
 MAX_PROMPT = 400_000
 FULL_MAX = 60_000   # characters of the saved whole-bill copy put in a prompt (second calibration, 2026-12-12)
-CITED_MAX = 30_000  # characters of the {{CITED}} block in all (cited-law spec step 5)
+CITED_MAX = 30_000  # characters of the cited-law items of the {{CITED}} block (cited-law spec step 5)
+PRIOR_MAX = 80_000  # characters of the prior-law items, a budget of their own (D34, 2026-12-18: the largest file, SC Act 111, is 72,314)
 SAVED_ROOT = os.path.expanduser('~/Documents/GitHub')   # a saved_copy path is relative to it (".planning/research/...")
 PERSON = '[a person]'
 SUFFIX = {'jr', 'jr.', 'sr', 'sr.', 'ii', 'iii', 'iv', 'v'}
@@ -856,13 +859,33 @@ def prior_kind(line):
     return next((k for p, k in PRIOR_KINDS if p.search(line)), 'official document')
 
 
+# A paragraph that begins "What the bill changes" (54 files; one "What the bill changes for someone with a gun in a
+# vehicle:") is the researcher's summary of the bill, not the law, and can carry a reading of it: the readers see only
+# the state's words (D34). It stays in the file. Every other paragraph stays: the neutral labels ("Md. Code ... as
+# printed in the 2020 session statute text:", "T.C.A. ... (from Public Chapter ...)") and the state's own notes
+# (C.R.S. "Source: L. 2003: ...", ORS "Note: ...").
+OUR_PROSE = re.compile(r'^\s*What the bill changes\b')
+
+
+def drop_our_prose(text):
+    """text without its blank-line-separated paragraphs that OUR_PROSE matches; the rest byte for byte."""
+    parts = re.split(r'(\n[ \t]*\n)', text)   # paragraphs at even indexes, their separators at odd ones
+    keep, i = [], 0
+    while i < len(parts):
+        if OUR_PROSE.match(parts[i]):
+            if keep: keep.pop()   # the separator before it goes with it
+            i += 2; continue
+        keep.append(parts[i]); i += 1
+    return ''.join(keep)
+
+
 def read_prior_law(path):
     """{section, as_of, sources: [(kind, url)], text} of a prior-law file. Header: every line that starts with `# `
     (first: `bill | prior law | section | as of ...`; `# source N: <what> | official <url> | ...`). Text: every other
-    line, verbatim, blank lines at either end left out."""
+    line, verbatim, less our own summary paragraphs (drop_our_prose), blank lines at either end left out."""
     lines = open(path, encoding='utf-8').read().split('\n')
     head = [l[2:] for l in lines if l.startswith('# ')]
-    text = '\n'.join(l for l in lines if not l.startswith('# ')).strip('\n')
+    text = drop_our_prose('\n'.join(l for l in lines if not l.startswith('# '))).strip('\n')
     first = head[0].split(' | ') if head else []
     section = first[2].strip() if len(first) > 2 else os.path.basename(path).split('.prior-law.', 1)[-1][:-4]
     as_of = re.sub(r'^as of\s+', '', first[3].strip()) if len(first) > 3 else ''
@@ -912,7 +935,8 @@ def cited_block(bill, inst, store, ds, dates, state=None, saved_root=None, inst_
     deleted subsection, the whole section, labelled with the subsection), or as "not found" when a dead end younger than
     183 days is on file for that key, bill and date (a bill with no date: its "no date" dead end). A need whose unit a
     prior-law file quotes (prior_covers) is shown once, from the file, and says so. A need with none of these is
-    unresolved: the lookup was skipped. Cut at CITED_MAX characters in all, said so, naming the items cut."""
+    unresolved: the lookup was skipped. The prior law is cut at PRIOR_MAX characters and the cited law at CITED_MAX,
+    each on its own (D34), said so, naming the items cut."""
     import cited_law, _cited_proof as pf
     if inst_path is None: inst_path = bill_table.instrument_paths(store).get(bill)
     priors = [read_prior_law(f) for f in prior_law_files(inst_path, bill)]
@@ -920,7 +944,8 @@ def cited_block(bill, inst, store, ds, dates, state=None, saved_root=None, inst_
     if not needs and not priors: return '(none)', []
     d = cited_law.bill_date(bill, ds, dates) if needs else None
     items, labels, unresolved = [], [], []
-    for p in priors: items.append(prior_item(p)); labels.append(f'prior law, {p["section"]}')
+    prior_items = [prior_item(p) for p in priors]   # their own budget, PRIOR_MAX (D34): prior law never eats the cited law's
+    prior_labels = [f'prior law, {p["section"]}' for p in priors]
     for n in needs:
         key, unit = n['citation_key'], n['unit']
         label = n['citation'] + ('' if unit in ('section', 'act') else f', {unit}')
@@ -939,18 +964,23 @@ def cited_block(bill, inst, store, ds, dates, state=None, saved_root=None, inst_
             items.append(CITED_NOT_FOUND.format(label=label)); labels.append(label)
         elif n['kind'] in cited_law.REFERENCE_KINDS: continue   # optional (W1 C2): shown once proven, never blocks
         elif key not in unresolved: unresolved.append(key)
-    block = '\n'.join(items)
-    if len(block) > CITED_MAX:
-        # final review T6: the note names each item the cut shortens or drops, so none is lost without a word
-        at, cut = 0, []
-        for item, label in zip(items, labels):
-            if at + len(item) > CITED_MAX: cut.append(label)
-            at += len(item) + 1
-        block = block[:CITED_MAX]
-        if block.count('```') % 2: block += '\n  ```'
-        block += (f'\n\n(The law above is cut at {CITED_MAX:,} characters; the rest is not shown. Cut short or left out: '
-                  f'{"; ".join(cut)}.)')
+    block = '\n'.join(x for x in (cut_block(prior_items, prior_labels, PRIOR_MAX), cut_block(items, labels, CITED_MAX)) if x)
     return block, unresolved
+
+
+def cut_block(items, labels, maximum):
+    """The items joined, cut at `maximum` characters, said so, naming each item the cut shortens or drops (final
+    review T6: none is lost without a word)."""
+    block = '\n'.join(items)
+    if len(block) <= maximum: return block
+    at, cut = 0, []
+    for item, label in zip(items, labels):
+        if at + len(item) > maximum: cut.append(label)
+        at += len(item) + 1
+    block = block[:maximum]
+    if block.count('```') % 2: block += '\n  ```'
+    return block + (f'\n\n(The law above is cut at {maximum:,} characters; the rest is not shown. Cut short or left out: '
+                    f'{"; ".join(cut)}.)')
 
 
 def fill(T, vals):
