@@ -3474,6 +3474,400 @@ def bill_readers_prompts_show_a_pdfs_drawn_change_marks(t):
     assert 'or other place of worship' not in z and 'No whole-bill copy: the saved PDF could not be read' in z, z[-900:]
 
 
+def marks_fixture(t, files, saved):
+    """readers_fixture with the given copies written under <t>/copies and each flagged bill's saved_copy pointed at
+    saved[bill]; returns (P, S, T). `files` maps a file name to str or bytes."""
+    fl = tuple(saved)
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=fl)
+    os.makedirs(f'{t}/copies')
+    for name, body in files.items():
+        open(f'{t}/copies/{name}', 'wb' if isinstance(body, bytes) else 'w').write(body)
+    for b, name in saved.items():
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': f'copies/{name}'}}; json.dump(d, open(f, 'w'))
+    return P, S, T
+
+
+def whole_bill(D, b):
+    return open(f'{D}/{b}/reader-1.md').read().split('### The whole bill', 1)[1].split('### The law this bill', 1)[0]
+
+
+MARKS_CA = ('<div id="bill_all"><span>Amended IN Senate August 26, 2021</span><p>SEC. 1. The sheriff <font color="RED"><strike>may</strike></font>'
+            '<font color="blue" class="blue_text"><i>shall</i></font> issue a permit.</p></div>')
+MARKS_MD = ('HOUSE BILL 9\nSECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND,\nThat the Laws of Maryland read as follows:\n'
+            'Article – Public Safety\n5–303.\n(a) A person [may] SHALL NOT CARRY A HANDGUN IN A CHURCH.\n'
+            'EXPLANATION: CAPITALS INDICATE MATTER ADDED TO EXISTING LAW.\n[Brackets] indicate matter deleted from existing law.\n'
+            'SECTION 2. AND BE IT FURTHER ENACTED, That this Act shall take effect October 1, 2020.\n')
+MARKS_MS = '# XX-HB-3-2025 | Introduced | official copy\nA license is valid for [-five (5)-] [+ten (10)+] years.\n'
+
+
+@check
+def bill_readers_prompts_mark_every_source_with_one_legend(t):
+    """W1 C1 (2026-12-18): one legend, [-struck-] and {+added+}, from every kind of saved copy. California prints added
+    words as blue italics (<font class="blue_text"><i>), which were dropped: 0 adds shown on 21 CA answer-key bills;
+    Maryland prints added words in CAPITALS and deleted ones in [brackets], said in its own legend, and the note said
+    "NOT marked": now (D27) the copy is passed through unchanged with that legend quoted at the top and a note that no
+    marks were added; Mississippi's text copies print [+added+]; a PDF's drawn lines come from its sidecar. Each fixture has
+    one tamper (the markup or the legend taken out; the sidecar made stale) under which the marks must be gone."""
+    import hashlib
+    pdf = b'%PDF-1.4 fake bytes of XX-HB-4-2025'
+    side = lambda sha: json.dumps({'tool': 'pdf-change-marks/1', 'pdf_sha256': sha, 'struck': 1, 'added': 1, 'uncertain': 0, 'pages': 1,
+                                   'text': 'a church {+or other place of worship+} and a [-public-] building'})
+    good = {'XX-HB-1-2025.amended.html': MARKS_CA, 'XX-HB-2-2025.first_reader.txt': MARKS_MD, 'XX-HB-3-2025.introduced.txt': MARKS_MS,
+            'XX-HB-4-2025.enrolled.pdf': pdf, 'XX-HB-4-2025.enrolled.pdf.marks.json': side(hashlib.sha256(pdf).hexdigest())}
+    tampered = {'XX-HB-1-2025.amended.html': MARKS_CA.replace(' class="blue_text"', ''),
+                'XX-HB-2-2025.first_reader.txt': '\n'.join(l for l in MARKS_MD.split('\n') if not l.startswith(('EXPLANATION', '[Brackets]'))),
+                'XX-HB-3-2025.introduced.txt': MARKS_MS.replace('[+', '').replace('+]', ''),
+                'XX-HB-4-2025.enrolled.pdf': pdf, 'XX-HB-4-2025.enrolled.pdf.marks.json': side('0' * 64)}
+    for k in good: assert k.endswith('.pdf') or good[k] != tampered[k], ('the tamper did not apply', k)
+    assert 'blue_text' not in tampered['XX-HB-1-2025.amended.html'] and 'CAPITALS INDICATE' not in tampered['XX-HB-2-2025.first_reader.txt'] \
+        and '[+' not in tampered['XX-HB-3-2025.introduced.txt'], 'the tamper did not apply'
+    saved = {'XX-HB-1-2025': 'XX-HB-1-2025.amended.html', 'XX-HB-2-2025': 'XX-HB-2-2025.first_reader.txt',
+             'XX-HB-3-2025': 'XX-HB-3-2025.introduced.txt', 'XX-HB-4-2025': 'XX-HB-4-2025.enrolled.pdf'}
+    want = {'XX-HB-1-2025': ['[-may-]{+shall+}', 'its marks compare it with the version before it'],
+            'XX-HB-2-2025': ['(a) A person [may] SHALL NOT CARRY A HANDGUN IN A CHURCH.', 'Legend printed in this copy: "CAPITALS INDICATE '
+                             'MATTER ADDED TO EXISTING LAW." "[Brackets] indicate matter deleted from existing law."',
+                             'This copy marks changes in its own style (quoted above); no {+ +}/[- -] marks were added by us.'],
+            'XX-HB-3-2025': ['[-five (5)-] {+ten (10)+}', 'plain text with the change marks kept'],
+            'XX-HB-4-2025': ['a church {+or other place of worship+} and a [-public-] building', 'The lines drawn through']}
+    gone = {'XX-HB-1-2025': '{+shall+}', 'XX-HB-2-2025': 'Legend printed in this copy', 'XX-HB-3-2025': '{+ten', 'XX-HB-4-2025': 'or other place of worship'}
+    for tag, files in (('good', good), ('tampered', tampered)):
+        P, S, T = marks_fixture(f'{t}/{tag}', files, saved)
+        D = f'{t}/{tag}/readers'
+        run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/{tag}')
+        for b in saved:
+            w = whole_bill(D, b)
+            if tag == 'good':
+                for x in want[b]: assert x in w, (b, x, w[:900])
+                assert 'NOT marked' not in w and 'shows no change marks' not in w, (b, w[:600])
+            else:
+                assert gone[b] not in w, ('a tampered copy still shows the mark', b, w[:900])
+    g = whole_bill(f'{t}/good/readers', 'XX-HB-2-2025')
+    body = g.split('```text', 1)[1]
+    assert '{+' not in body and '[-' not in body and '[may] SHALL NOT' in body, ('D27: a copy in its own style gets no marks of ours', g)
+    w = whole_bill(f'{t}/tampered/readers', 'XX-HB-2-2025')
+    assert '[may] SHALL NOT' in w and 'shows no change marks' in w, ('no legend: nothing converted, and the note says so', w[:900])
+    w = whole_bill(f'{t}/tampered/readers', 'XX-HB-3-2025')
+    assert '[-five (5)-] ten (10) years' in w, ('without [+ +] the words are shown unmarked', w[:600])
+
+
+@check
+def bill_readers_prompts_take_a_marked_saved_version_and_keep_marks_through_the_cut(t):
+    """W1 C1 (2026-12-18): (1) a copy with no marks gives way to a saved copy of the same bill that has them, and the
+    note names both (KS-SB-137-2025, ME-LD-1049-2025: the marks were only in the .txt beside the PDF); tamper: the
+    marked copy removed, no marks. (2) A copy over FULL_MAX keeps its marked lines when the plain cut would drop them,
+    and says what it left out (CA-AB-2629-2024, CA-SB-1002-2024); tamper: the mark taken out, a plain cut. (3) A repeated
+    section that holds a mark the earlier one does not is never collapsed to its differences."""
+    plain = '<p>SEC. 1. The sheriff shall issue a permit.</p>'
+    side = '# XX-HB-1-2025 | Enrolled | official copy\nSEC. 1. The sheriff [-may-] {+shall+} issue a permit.\n'
+    filler = '\n'.join(f'<p>({i}) The department shall keep record number {i} on file for {i % 9 + 2} years.</p>' for i in range(1400))
+    big = f'<html><body>{filler}<p>SEC. 9. The fee is <s>ten</s> <u>twenty</u> dollars.</p></body></html>'
+    assert len(big) > 1.5 * 60_000, len(big)
+    files = {'XX-HB-1-2025.enrolled.htm': plain, 'XX-HB-1-2025.enrolled.txt': side, 'XX-HB-2-2025.enrolled.htm': big}
+    saved = {'XX-HB-1-2025': 'XX-HB-1-2025.enrolled.htm', 'XX-HB-2-2025': 'XX-HB-2-2025.enrolled.htm'}
+    P, S, T = marks_fixture(f'{t}/good', files, saved); D = f'{t}/good/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/good')
+    w = whole_bill(D, 'XX-HB-1-2025')
+    assert 'The sheriff [-may-] {+shall+} issue' in w and 'The copy on file (XX-HB-1-2025.enrolled.htm) shows no change marks' in w \
+        and '(XX-HB-1-2025.enrolled.txt), the same version' in w, w[:900]
+    w = whole_bill(D, 'XX-HB-2-2025')
+    assert 'The fee is [-ten-] {+twenty+} dollars.' in w and 'with no change marks left out' in w and 'stretch(es) with no change marks' in w, w[-900:]
+    assert '(0) The department shall keep' in w, 'the start of the copy is kept'
+    nomark = dict(files); del nomark['XX-HB-1-2025.enrolled.txt']; nomark['XX-HB-2-2025.enrolled.htm'] = big.replace('<s>ten</s> <u>twenty</u>', 'twenty')
+    assert 'XX-HB-1-2025.enrolled.txt' not in nomark and '<s>ten' not in nomark['XX-HB-2-2025.enrolled.htm'], 'the tamper did not apply'
+    P, S, T = marks_fixture(f'{t}/tampered', nomark, saved); D = f'{t}/tampered/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/tampered')
+    w = whole_bill(D, 'XX-HB-1-2025'); assert '{+shall+}' not in w and 'shows no change marks' in w, w[:600]
+    w = whole_bill(D, 'XX-HB-2-2025'); assert 'It is cut at 60,000 characters.' in w and 'The fee is twenty' not in w, w[-600:]
+    sys.path.insert(0, TOOLS); import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br); sys.path.remove(TOOLS)
+    body = ' '.join(f'({i}) The court shall notify the department of order {i}.' for i in range(300))
+    text = f'SECTION 1. {body} Under Section 1370.\n\nSEC. 2. {body} Under Section 1370{{+, 1370.02,+}}.\n'
+    assert br.collapse_repeats(text)[1] == 0 and '{+, 1370.02,+}' in br.collapse_repeats(text)[0], 'a section with a mark of its own is kept whole'
+    assert br.collapse_repeats(text.replace('{+, 1370.02,+}', ', 1370.02,'))[1] == 1, 'tamper: without the mark it is collapsed'
+
+
+@check
+def bill_readers_ms_sb_2105_pocket_control(t):
+    """Regression control (W1a, 2026-12-18, control_ms_sb_2105.py): MS-SB-2105-2019 adds "pocket," by underlining it;
+    the reader prompt must hold {+pocket,+}, and with the <u> stripped it must not. The excerpt is the saved page's own
+    paragraph (24), in its MsoNormal markup."""
+    page = ("<html><head><style>p.MsoNormal{margin:0in}</style></head><body><p class=MsoNormal style='line-height:24.0pt'>"
+            "(24) A license under this\nsection is not required for a loaded or unloaded pistol or revolver to be\ncarried upon the "
+            "person in a <u>pocket,</u> sheath, belt holster or shoulder\nholster or in a purse.</p></body></html>")
+    tam = re.sub(r'(?i)</?u\b[^>]*>', '', page); assert tam != page and '<u>' not in tam, 'the tamper did not apply'
+    for tag, body in (('good', page), ('tampered', tam)):
+        P, S, T = marks_fixture(f'{t}/{tag}', {'XX-HB-1-2025.introduced.htm': body}, {'XX-HB-1-2025': 'XX-HB-1-2025.introduced.htm'})
+        D = f'{t}/{tag}/readers'
+        run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/{tag}')
+        w = whole_bill(D, 'XX-HB-1-2025')
+        assert ('{+pocket,+}' in w) == (tag == 'good'), (tag, w[:700])
+
+
+@check
+def marks_legend_lines_are_not_change_marks(t):
+    """W1 C1 follow-up (2026-12-18): South Carolina copies print a legend ("Indicates Matter Stricken" struck through,
+    "Indicates New Matter" underlined) and Florida House copies a CODING line ("Words stricken are deletions; words
+    underlined are additions"). On 11 SC answer-key copies the legend was the ONLY mark, and marks_reach.py rated them ok.
+    A legend is not a change: a copy whose only marks are its legend shows no change marks (the note says so, and a marked
+    saved copy is looked for), and the reach gate rates it `none`. Tamper: one real mark added, and it is ok again."""
+    leg = ('<p><span style="text-decoration: line-through;">Indicates Matter Stricken</span><br/>'
+           '<span style="text-decoration: underline;">Indicates New Matter</span></p>')
+    fl = 'CODING: Words <s>stricken</s> are deletions; words <u>underlined</u> are additions.'
+    only = f'<html><body>{leg}<p>{fl}</p><p>SECTION 1. A new article is added.</p></body></html>'
+    real = only.replace('A new article', 'A <u>new</u> article')
+    assert real != only and '<u>new</u>' in real, 'the tamper did not apply'
+    for tag, body, verdict in (('only', only, 'none'), ('real', real, 'ok')):
+        P, S, T = marks_fixture(f'{t}/{tag}', {'XX-HB-1-2025.introduced.htm': body}, {'XX-HB-1-2025': 'XX-HB-1-2025.introduced.htm'})
+        D = f'{t}/{tag}/readers'
+        run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/{tag}')
+        w = whole_bill(D, 'XX-HB-1-2025')
+        assert ('shows no change marks' in w) == (tag == 'only'), (tag, w[:700])
+        open(f'{t}/{tag}/defects.tsv', 'w').write('bill\tverdict\treason\n')
+        p = run('marks_reach.py', 'XX-HB-1-2025', '--store', S, '--saved-root', f'{t}/{tag}', '--texts', f'{t}/{tag}/copies',
+                '--defects', f'{t}/{tag}/defects.tsv', ok=False)
+        row = [l for l in p.stdout.splitlines() if l.startswith('XX-HB-1-2025\t')]
+        assert len(row) == 1 and row[0].split('\t')[7] == verdict, (tag, p.stdout, p.stderr[-500:])
+        assert p.returncode == (1 if verdict == 'none' else 0), (tag, p.returncode, p.stdout)
+
+
+def _load_tool(name):
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module(name); importlib.reload(m); sys.path.remove(TOOLS); return m
+
+
+@check
+def marks_reach_counts_each_html_mark_inside_its_paragraph(t):
+    """Review of #2319 (1): html_counts matched outer <p>/<div>/<font> elements and, being non-overlapping, swallowed the
+    <s>/<u>/blue-text marks inside them: (0, 0) for a plain "<p>... <s>ten</s> <u>twenty</u> ...</p>", so every HTML bill
+    read 0 marks on disk and a lost mark was never flagged. Each mark element is counted on its own; a legend is not."""
+    mr = _load_tool('marks_reach')
+    assert mr.html_counts('<p>The fee is <s>ten</s> <u>twenty</u> dollars.</p>') == (1, 1), mr.html_counts('<p>The fee is <s>ten</s> <u>twenty</u> dollars.</p>')
+    assert mr.html_counts(MARKS_CA) == (1, 1), mr.html_counts(MARKS_CA)
+    assert mr.html_counts('<div><p><span style="text-decoration: line-through">old</span> words</p></div>') == (0, 1)
+    assert mr.html_counts('<p><span style="text-decoration: line-through;">Indicates Matter Stricken</span></p>') == (0, 0), 'a legend is not a mark'
+    assert mr.html_counts('<p>The fee is ten dollars.</p>') == (0, 0)
+
+
+@check
+def bill_readers_cut_never_keeps_less_than_a_plain_cut(t):
+    """Review of #2319 (2): _cut_keeping_marks skipped a marked line longer than 90% of the limit and stopped filling at
+    the first line that did not fit, so a 70,000-character copy with no line breaks and a mark near its end came out as
+    36 characters. A long line is split; the result is never shorter than 90% of what a plain cut keeps, and the mark stays."""
+    br = _load_tool('bill_readers')
+    text = 'word ' * 13_800 + 'the fee is [-ten-] {+twenty+} dollars ' + 'tail ' * 400
+    assert '\n' not in text and len(text) > 70_000 and text.index('{+twenty+}') > 60_000, len(text)
+    out, n = br._cut_keeping_marks(text, 60_000)[:2]
+    assert '[-ten-] {+twenty+}' in out and len(out) >= 0.9 * 60_000 and len(out) <= 60_000, (len(out), n, out[:80])
+    lines = '\n'.join(f'line {i} ' + 'x' * 50 for i in range(1300)) + '\n' + 'y' * 58_000 + ' {+late+} ' + 'z' * 100
+    out, n = br._cut_keeping_marks(lines, 60_000)[:2]
+    assert '{+late+}' in out and len(out) >= 0.9 * 60_000, (len(out), n)
+
+
+@check
+def bill_readers_cut_keeps_a_multi_line_mark_whole(t):
+    """Review of #2319 (3): the cut kept only the lines holding a mark's start and end (+-1), so the middle of a 6-line
+    struck run was dropped and a "no change marks left out" note landed inside the struck run. Every line a mark run
+    covers is kept."""
+    br = _load_tool('bill_readers')
+    run_ = '[-(b) a person may\n' + ''.join(f'struck line {i} of the old law\n' for i in range(5)) + 'end of the old subsection-]'
+    text = '\n'.join(f'({i}) an unmarked line of the law, number {i}.' for i in range(1600)) + '\n' + run_ + '\nafter.\n'
+    assert len(text) > 60_000 and run_.count('\n') == 6
+    out, n = br._cut_keeping_marks(text, 60_000)[:2]
+    assert run_ in out, out[-700:]
+    a, b = out.index('[-(b) a person may'), out.index('end of the old subsection-]')
+    assert 'left out' not in out[a:b], out[a:b]
+
+
+@check
+def bill_table_refuses_deciding_words_from_another_saved_version(t):
+    """Review of #2319 (5): marked_sibling may show another VERSION of the bill when the one on file has no marks; the
+    reader is told, but bill_table.words_source then accepted a reader's deciding words from that version as "saved
+    copy" proof. full_copy now reports a version swap (as its label), and words_source refuses swapped text; a sibling of
+    the same version is still accepted."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); os.makedirs(f'{t}/copies')
+    open(f'{t}/copies/XX-HB-5-2025.introduced.htm', 'w').write('<p>The chief may issue a permit to any applicant.</p>')
+    open(f'{t}/copies/XX-HB-5-2025.enrolled.htm', 'w').write('<p>The chief <s>may</s> <u>shall</u> issue a permit to any applicant.</p>')
+    open(f'{t}/copies/XX-HB-6-2025.introduced.pdf', 'wb').write(b'%PDF-1.4 not readable')
+    open(f'{t}/copies/XX-HB-6-2025.introduced.txt', 'w').write('# XX-HB-6-2025 | Introduced\nThe chief [-may-] {+shall+} issue a permit to any applicant.\n')
+    for b, rel in (('XX-HB-5-2025', 'copies/XX-HB-5-2025.introduced.htm'), ('XX-HB-6-2025', 'copies/XX-HB-6-2025.introduced.txt')):
+        f = f'{S}/instruments/state-xx/{b}.json'; d = json.load(open(f)); d['provenance'] = {'saved_copy': {'path': rel}}; json.dump(d, open(f, 'w'))
+    br = _load_tool('bill_readers')
+    inst = json.load(open(f'{S}/instruments/state-xx/XX-HB-5-2025.json'))
+    text, note, label = br.full_copy(inst, 'XX-HB-5-2025', t)
+    assert '{+shall+}' in text and label and 'XX-HB-5-2025.enrolled.htm' in label, (label, note)
+    st = lambda b: run('bill_table.py', 'settle', T, b, '--answer', 'x', '--by', 'Chris Andrews', '--rung', '4',
+                       '--deciding-words', 'The chief shall issue a permit', '--store', S, '--saved-root', t, ok=False)
+    before = open(T).read(); p = st('XX-HB-5-2025')
+    assert p.returncode == 2 and open(T).read() == before, ('words from another version are not proof', p.returncode, p.stdout)
+    p = st('XX-HB-6-2025'); assert p.returncode == 0, ('the bill\'s own text copy is proof', p.stdout, p.stderr)
+
+
+@check
+def bill_readers_cut_says_when_marks_are_left_out_and_cuts_at_pieces(t):
+    """Second review of #2319 (3, 4): when the marked pieces alone do not fit, later marked lines were dropped while the
+    gap said "no change marks left out"; the final [:limit] could cut through a mark; and the fast path read only marks
+    after the limit, so a mark crossing it ended the copy as an open "[-the sheriff m". The gap and the note now say when
+    marks were left out, the cut never splits a mark or a gap line, and a mark crossing the limit is kept whole."""
+    br = _load_tool('bill_readers')
+    text = '\n'.join(f'({i}) the sheriff [-may-] {{+shall+}} keep record {i} ' + 'x' * 40 for i in range(1200))
+    assert len(text) > 60_000
+    out, n = br._cut_keeping_marks(text, 60_000)[:2]
+    assert len(out) <= 60_000 and 'including change marks' in out and 'with no change marks left out' not in out, out[-400:]
+    assert out.count('[-') == out.count('-]') and out.count('{+') == out.count('+}'), 'a mark was cut through'
+    assert not re.search(r'\[\.\.\.[^\]]*$', out), 'a gap line was cut through'
+    cross = 'a' * 59_990 + ' [-the sheriff may issue-] ' + 'b' * 100
+    out, n = br._cut_keeping_marks(cross, 60_000)[:2]
+    assert '[-the sheriff may issue-]' in out and len(out) <= 60_000, out[-120:]
+
+
+@check
+def bill_readers_congress_copy_must_be_of_the_bills_congress(t):
+    """Second review of #2319 (5): a Congress file BILLS-<n><type><number>... was taken as the bill's own copy whatever
+    its Congress, so a 117th-Congress H.J.Res. 44 passed for US-HJRES-44-2023 (118th). The Congress is derived from the
+    bill's year and required in the name; another Congress is refused as before."""
+    br = _load_tool('bill_readers')
+    os.makedirs(t)
+    for name in ('BILLS-118hjres44eh.txt', 'BILLS-117hjres44ih.txt'):
+        open(f'{t}/{name}', 'w').write('[H.J. Res. 44]\nResolved, that Congress disapproves the rule.\n')
+    ok = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/BILLS-118hjres44eh.txt'}}}, 'US-HJRES-44-2023')
+    bad = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/BILLS-117hjres44ih.txt'}}}, 'US-HJRES-44-2023')
+    assert ok[0] and 'disapproves' in ok[0], ok
+    assert bad[0] is None and "another state's bill" in bad[1], bad
+
+
+@check
+def bill_readers_own_style_copies_pass_through_with_their_legend(t):
+    """D27 (2026-12-18): a copy that marks changes in its own printed style (Maryland CAPITALS and [brackets], Colorado
+    capitals and dashes) is no longer converted: rules left one-word additions ("RESPONDENT", "CONCEALED") unmarked and
+    marked existing names (MK–IV) as added. The law text is passed through as printed; the document's legend is quoted
+    at the top; the note says no marks were added by us. Tamper: the legend taken out, and nothing is quoted."""
+    br = _load_tool('bill_readers')
+    os.makedirs(t)
+    co = ('as follows:\n(I) Carry a handgun; or\n(II) Check NICS records.\n(III) ANY PERSON WHO HAS A NEW PERMIT MAY\nCARRY.\n'
+          'Encom MK–IV, MP–9, or MP–45 pistol; the RESPONDENT shall.\n________\nCapital letters or bold & italic numbers indicate new '
+          'material added to existing law; dashes\nthrough words or numbers indicate deletions from existing law and such material is not part of\nthe act.\n')
+    open(f'{t}/XX-HB-1-2025.signed.txt', 'w').write(co)
+    tam = '\n'.join(l for l in co.split('\n') if not l.startswith(('Capital letters', 'through words', 'the act.')))
+    assert 'Capital letters' in co and 'Capital letters' not in tam, 'the tamper did not apply'
+    open(f'{t}/XX-HB-2-2025.signed.txt', 'w').write(tam)
+    text, note, _ = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/XX-HB-1-2025.signed.txt'}}}, 'XX-HB-1-2025')
+    assert text.startswith('Legend printed in this copy: "Capital letters or bold & italic numbers indicate new material added to existing law; '
+                           'dashes through words or numbers indicate deletions from existing law and such material is not part of the act."'), text[:300]
+    assert co.strip() in text and '{+' not in text and '[-' not in text, ('passed through unchanged, no marks of ours', text)
+    assert note == 'It is plain text. This copy marks changes in its own style (quoted above); no {+ +}/[- -] marks were added by us.', note
+    text, note, _ = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/XX-HB-2-2025.signed.txt'}}}, 'XX-HB-2-2025')
+    assert 'Legend printed' not in text and 'own style' not in note and 'shows no change marks' in note, (note, text[:200])
+
+
+@check
+def bill_readers_cut_fill_never_opens_a_multi_piece_mark(t):
+    """Third review of #2319 (1): after the whole units, the fill loop added any piece that fit, so a multi-line struck
+    run whose unit had no room could come out as its first piece, an open "[-(b) a person may", then a gap line. A mark
+    that spans several pieces is added whole in the fill, or not at all."""
+    br = _load_tool('bill_readers')
+    run_ = '[-(b) a person may\n' + ''.join(f'struck line {i} of the old law ' + 'w' * 30 + '\n' for i in range(5)) + 'end of the old subsection-]'
+    head = '\n'.join(f'({i}) the sheriff [-may-] {{+shall+}} keep record {i} ' + 'x' * 40 for i in range(1200))
+    bad = []
+    for pad in range(0, 80, 4):   # vary what is left of the budget when the fill reaches the run
+        text = 'p' * pad + '\n' + head + '\n' + run_ + '\nafter.\n'
+        out = br._cut_keeping_marks(text, 60_000)[0]
+        if out.count('[-') != out.count('-]') or ('[-(b) a person may' in out) != ('end of the old subsection-]' in out): bad.append(pad)
+    assert not bad, ('a multi-piece mark was opened by the fill', bad)
+
+
+@check
+def marks_reach_own_style_keeps_a_real_loss(t):
+    """Third review of #2319 (2): when a bill had a printed-legend file on disk, the gate replaced its verdict with
+    own-style / loss-legend, throwing away a loss-add or loss-strike already found; and a prompt carrying our own marks
+    from another copy was rated loss-legend. own-style is added beside a real loss, and a prompt that shows our marks
+    but no legend is not a legend loss."""
+    mr = _load_tool('marks_reach')
+    legend_prompt = 'Legend printed in this copy: "CAPITALS INDICATE MATTER ADDED TO EXISTING LAW."\n\nTHE CHIEF SHALL.'
+    v, r = mr.legend_verdict(['loss-add'], ['added words marked in x.pdf are not in the prompt'], 'legend: capitals', legend_prompt, 0, 2)
+    assert v == ['loss-add', 'own-style'], v
+    v, r = mr.legend_verdict(['ok'], [], 'legend: capitals', legend_prompt, 0, 0)
+    assert v == ['own-style'], v
+    v, r = mr.legend_verdict(['ok'], [], 'legend: capitals', 'The chief [-may-] {+shall+} issue.', 3, 3)
+    assert v == ['ok'], ('our own marks from another copy are not a legend loss', v)
+    v, r = mr.legend_verdict(['none'], [], 'legend: capitals', 'The chief shall issue.', 0, 0)
+    assert v == ['loss-legend'], v
+
+
+@check
+def marks_reach_own_style_capitals_are_not_a_lost_mark(t):
+    """Fourth pass on #2319 (2026-12-18): the gate counted a document's printed capitals and [brackets] (MD/CO, D27) as
+    marks on disk, so on the 12 MD/CO legend bills whose prompt shows them unconverted it reported loss-add/loss-strike
+    beside own-style and exited 1. Printed-style marks are counted apart from drawn/HTML marks: only a drawn or HTML
+    mark missing from the prompt is a loss. Tamper: a sibling copy with a drawn mark the prompt lacks is still a loss."""
+    files = {'XX-HB-1-2025.first_reader.txt': MARKS_MD}
+    for tag, extra, want, code in (('legend', {}, 'own-style', 0),
+                                   ('drawn', {'XX-HB-1-2025.third_reader.htm': '<p>A person <u>shall not</u> carry.</p>'}, 'loss-add,own-style', 1)):
+        fs = {**files, **extra}
+        assert (len(fs) == 2) == (tag == 'drawn'), 'the tamper did not apply'
+        P, S, T = marks_fixture(f'{t}/{tag}', fs, {'XX-HB-1-2025': 'XX-HB-1-2025.first_reader.txt'})
+        open(f'{t}/{tag}/defects.tsv', 'w').write('bill\tverdict\treason\nXX-HB-1-2025\town-style\tD27 pass-through\n')
+        p = run('marks_reach.py', 'XX-HB-1-2025', '--store', S, '--saved-root', f'{t}/{tag}', '--texts', f'{t}/{tag}/copies',
+                '--defects', f'{t}/{tag}/defects.tsv', ok=False)
+        row = [l for l in p.stdout.splitlines() if l.startswith('XX-HB-1-2025\t')]
+        assert len(row) == 1 and row[0].split('\t')[7] == want, (tag, p.stdout, p.stderr[-500:])
+        assert p.returncode == code, (tag, p.returncode, p.stdout)
+
+
+@check
+def marks_reach_printed_marks_count_when_the_prompt_is_another_copy(t):
+    """Fourth review of #2319: with printed capitals/brackets counted apart, a prompt built from ANOTHER, drawn-mark copy
+    (no legend shown) no longer checked the printed marks: MD first_reader with [may] struck, a third_reader saved copy
+    with only <u>shall not</u>, and the struck "may" lost from the prompt read ok. When the prompt does not show the
+    legend, the printed marks count toward the loss tests. Tamper: the struck run taken out of the printed copy -> ok."""
+    sib = {'XX-HB-1-2025.third_reader.htm': '<p>A person <u>shall not</u> carry.</p>'}
+    tam = MARKS_MD.replace('[may] ', '')
+    assert tam != MARKS_MD and '[may]' not in tam, 'the tamper did not apply'
+    for tag, md, want, code in (('lost', MARKS_MD, 'loss-strike', 1), ('tamper', tam, 'ok', 0)):
+        P, S, T = marks_fixture(f'{t}/{tag}', {'XX-HB-1-2025.first_reader.txt': md, **sib}, {'XX-HB-1-2025': 'XX-HB-1-2025.third_reader.htm'})
+        open(f'{t}/{tag}/defects.tsv', 'w').write('bill\tverdict\treason\n')
+        p = run('marks_reach.py', 'XX-HB-1-2025', '--store', S, '--saved-root', f'{t}/{tag}', '--texts', f'{t}/{tag}/copies',
+                '--defects', f'{t}/{tag}/defects.tsv', ok=False)
+        row = [l for l in p.stdout.splitlines() if l.startswith('XX-HB-1-2025\t')]
+        assert len(row) == 1 and row[0].split('\t')[7] == want, (tag, p.stdout, p.stderr[-500:])
+        assert p.returncode == code, (tag, p.returncode, p.stdout)
+
+
+@check
+def bill_readers_own_style_copy_is_not_swapped_for_a_marked_sibling(t):
+    """Third review of #2319 (3): an own-style copy (D27) shows no {+ +}/[- -] marks, so full_copy swapped it for any
+    marked sibling, and the legend and capitals the note promised were gone. An own-style copy is kept as it is."""
+    br = _load_tool('bill_readers')
+    os.makedirs(t)
+    md = ('as follows:\nTHE CHIEF SHALL ISSUE A PERMIT.\nCAPITALS INDICATE MATTER ADDED TO EXISTING LAW.\n'
+          '[Brackets] indicate matter deleted from existing law.\n')
+    open(f'{t}/XX-HB-9-2025.first_reader.txt', 'w').write(md)
+    open(f'{t}/XX-HB-9-2025.third_reader.htm', 'w').write('<p>The chief <u>shall</u> issue a permit.</p>')
+    text, note, label = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/XX-HB-9-2025.first_reader.txt'}}}, 'XX-HB-9-2025')
+    assert text.startswith('Legend printed in this copy:') and 'THE CHIEF SHALL ISSUE' in text and not label, (label, note, text[:200])
+    os.remove(f'{t}/XX-HB-9-2025.first_reader.txt')   # control: a plain copy with no legend still gives way to the marked sibling
+    open(f'{t}/XX-HB-9-2025.first_reader.txt', 'w').write('as follows:\nThe chief may issue a permit.\n')
+    text, note, label = br.full_copy({'provenance': {'saved_copy': {'path': f'{t}/XX-HB-9-2025.first_reader.txt'}}}, 'XX-HB-9-2025')
+    assert '{+shall+}' in text, (note, text[:200])
+
+
+@check
+def bill_readers_read_south_carolinas_scinsert_and_scstrike_classes(t):
+    """2026-12-18: South Carolina's saved pages mark changes with the classes `scinsert` (added) and `scstrike` (struck).
+    They were read only through the page's stylesheet, and only when it also defined a striking class: a page whose
+    stylesheet defines `scinsert` alone (SC-S-115-2025, SC-H-4472-2023, SC-S-138-2025) showed none of its added words.
+    Like California's blue_text, the two classes are read by name, in full_copy (html_marked) and in the reach gate.
+    Tamper: the class taken off, no mark."""
+    br, mr = _load_tool('bill_readers'), _load_tool('marks_reach')
+    page = ('<html><head><style><!-- span.scinsert {text-decoration:underline;} --></style></head><body>'
+            '<p>A person <span class="scinsert">who is a school guardian</span> may carry.</p>'
+            '<p>Not more than <span class=scstrike>five</span> years.</p></body></html>')
+    tam = page.replace(' class="scinsert"', '').replace(' class=scstrike', '')
+    assert 'scinsert">' not in tam and 'scstrike' not in tam.split('</style>')[1], 'the tamper did not apply'
+    got = br.html_marked(page)
+    assert '{+who is a school guardian+}' in got and '[-five-]' in got, got
+    assert mr.html_counts(page) == (1, 1), mr.html_counts(page)
+    got = br.html_marked(tam)
+    assert '{+' not in got and '[-' not in got and mr.html_counts(tam) == (0, 0), got
+
+
 @check
 def shadow_reading_seals_before_chris_and_scores_only_later_answers(t):
     """Shadow reading (2026-12-16): the readers answer a fresh stop-1 bill first; their files are sealed in a chained

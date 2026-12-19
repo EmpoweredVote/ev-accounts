@@ -15,10 +15,15 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            Each prompt holds the ladder (<stage5>/coder-config.json), the coder sheet's {all} sections and the unit's
            own ({state:xx}, or {federal} for us), the bill's id and title, its operative text (or the saved summary,
            said as such), the saved copy of the whole bill (provenance.saved_copy, relative to --saved-root, default
-           ~/Documents/GitHub; HTML keeps struck words as [-...-] and added words as {+...+}; a PDF shows its drawn
-           marks the same way from <pdf>.marks.json (pdf_marks, pdf-change-marks.ts, 2026-12-16), else it and a .txt
-           copy are said to carry no marks; a copy over FULL_MAX shows each section that repeats an earlier one as its
-           differences (collapse_repeats, 2026-12-16), then is cut at FULL_MAX characters; a file named for another state's bill is refused with a STORE
+           ~/Documents/GitHub; one legend for every source, struck words as [-...-] and added words as {+...+} (W1
+           2026-12-18): HTML marks and California's blue italics; a PDF's drawn marks from <pdf>.marks.json (pdf_marks,
+           pdf-change-marks.ts, 2026-12-16); a .txt copy's own marks (Mississippi's [+...+] read as {+...+}); a copy
+           that marks changes in its own printed style (Maryland/Colorado CAPITALS and [brackets]) passed through
+           unchanged, its legend quoted at the top and the note saying no marks were added (own_legend, D27); a copy with
+           no marks gives way to a marked saved copy of the same bill (marked_sibling), and the note says which; a copy
+           with none anywhere is said to show none; a copy over FULL_MAX shows each section that repeats an earlier one as its
+           differences (collapse_repeats, 2026-12-16; never one with a mark of its own), then is cut keeping its marked
+           lines (_cut_keeping_marks). Reach gate: marks_reach.py; a file named for another state's bill is refused with a STORE
            FAULT, one named for another bill of the same state is shown with a label and a STORE NOTE), and one fixed
            line for why it was sent: "The bill table found no readable operative text."
            (a summary-only or empty text) or "The bill table could not place this bill on the ladder." Never the flag's
@@ -315,7 +320,10 @@ def html_marked(s):
     operative text drops them, so a change of "may" to "shall" was invisible to the readers (HI-HB-1747-2024).
 
     Struck: <s>, <strike>, <del>, an inline `text-decoration: line-through`, or a class the page's stylesheet strikes
-    through. Added: <u>, <ins>, an inline `text-decoration: underline`, or an added-words class (_change_classes). Read with a parser that keeps the nesting, so
+    through. Added: <u>, <ins>, an inline `text-decoration: underline`, an added-words class (_change_classes), or
+    California's `blue_text` class (blue italics: 0 adds were shown on 21 CA answer-key bills, W1 2026-12-18); South
+    Carolina's `scinsert` / `scstrike` classes are read by name too (a page whose stylesheet defines scinsert alone
+    showed none of its added words: SC-S-115-2025). Read with a parser that keeps the nesting, so
     a span inside a struck span does not end the mark (Minnesota puts a line-number span inside each struck run:
     MN-HF-1270-2023); screen-reader labels (`sr-only`, "deleted text begin") are dropped (final review 2026-12-15)."""
     from html.parser import HTMLParser
@@ -336,8 +344,9 @@ def html_marked(s):
             a = {k.lower(): (v or '') for k, v in attrs}
             style, cls = a.get('style', '').lower(), set(a.get('class', '').lower().split())
             skip = tag in hidden or 'sr-only' in cls
-            st = tag in ('s', 'strike', 'del') or 'line-through' in style or bool(cls & strike_cls)
-            ad = not st and (tag in ('u', 'ins') or bool(re.search(r'text-decoration\s*:[^;]*underline', style)) or bool(cls & add_cls))
+            st = tag in ('s', 'strike', 'del') or 'line-through' in style or bool(cls & strike_cls) or 'scstrike' in cls
+            ad = not st and (tag in ('u', 'ins') or bool(re.search(r'text-decoration\s*:[^;]*underline', style)) or bool(cls & add_cls)
+                             or 'blue_text' in cls or 'scinsert' in cls)   # California's blue_text italics; South Carolina's scinsert
             self.stack.append((tag, skip, st, ad))
             self.skip += skip
             if st:
@@ -378,33 +387,78 @@ def html_marked(s):
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(lines)).strip()
 
 
-def full_copy(inst, bill, root=None):
-    """(text, note, label) for the saved copy of the whole bill, or (None, why there is none, ''). The file name decides
-    whose copy it is: this bill's (any naming style: ME_LD652_item19.pdf is ME-LD-652), another bill of the same state
-    (shown, labelled: in Tennessee a bill and its companion share one printed document, so TN-SB-1568-2023's copy is
-    TN-HB-1575-2023's; the label tells the reader, and the run prints a STORE NOTE), or another state's (refused)."""
-    rel = ((inst.get('provenance') or {}).get('saved_copy') or {}).get('path')
-    if not rel: return None, 'no saved copy of the whole bill is on file', ''
-    path = rel if os.path.isabs(rel) else os.path.join(root or SAVED_ROOT, rel)
-    if not os.path.exists(path): return None, f'the saved copy is not on this machine ({rel})', ''
+MARK_RUN = re.compile(r'\[-.*?-\]|\{\+.*?\+\}', re.S)
+MARKS_NOTE = 'Struck words show as [-like this-] and added words as {+like this+}.'
+LEGEND_CAPS = re.compile(r'CAPITALS INDICATE MATTER ADDED TO EXISTING LAW|Capital letters(?: or bold & italic numbers)? '
+                         r'indicate new material added to existing law', re.I)
+LEGEND_BRACKETS = re.compile(r'\[Brackets\] indicate matter deleted from existing law', re.I)
+AMENDED_VERSION = re.compile(r'(?i)\bAmended\s+IN\s+(?:Assembly|Senate)\b')
+
+
+LEGEND_RUN = re.compile(r'(?i)^\s*(?:Indicates Matter Stricken|Indicates New Matter)\s*$')   # South Carolina's printed legend
+CODING_RUN = re.compile(r'(?i)^\s*(?:stricken|underlined)\s*$')   # Florida House: "CODING: Words stricken are deletions; ..."
+
+
+def change_spans(text):
+    """(start, end) of each mark run of a text that marks a change: a run with a letter or digit, never a document's
+    printed legend (South Carolina's struck "Indicates Matter Stricken" and underlined "Indicates New Matter"; Florida's
+    CODING line). On 11 SC answer-key copies the legend was the only mark (W1 C1 follow-up, 2026-12-18)."""
+    out = []
+    for m in MARK_RUN.finditer(text or ''):
+        inner = m.group(0)[2:-2]
+        if not re.search(r'[A-Za-z0-9]', inner) or LEGEND_RUN.match(inner): continue
+        e = text.find('\n', m.end())
+        if CODING_RUN.match(inner) and 'CODING' in text[text.rfind('\n', 0, m.start()) + 1:len(text) if e < 0 else e]: continue
+        out.append(m.span())
+    return out
+
+
+def change_runs(text): return [text[a:b] for a, b in change_spans(text)]
+
+
+def has_marks(text): return bool(change_runs(text))
+
+
+OWN_STYLE_NOTE = 'This copy marks changes in its own style (quoted above); no {+ +}/[- -] marks were added by us.'
+
+
+def own_legend(text):
+    """The sentences of a document's own printed change legend, quoted as printed (Maryland: "CAPITALS INDICATE MATTER
+    ADDED TO EXISTING LAW." and "[Brackets] indicate matter deleted from existing law."; Colorado: "Capital letters or
+    bold & italic numbers indicate new material added to existing law; dashes through words ... not part of the act."),
+    or []. Decision D27 (2026-12-18): such a copy is passed through unchanged, capitals and [brackets] as printed, with
+    its legend quoted at the top. Converting the capitals by rule left one-word additions unmarked ("RESPONDENT",
+    "CONCEALED"), which a reader takes for old law, and marked existing names (MK–IV) as new: a part-converted text is
+    worse than none, and a reader given the legend reads the capitals better than a regex."""
+    out = []
+    for rx in (LEGEND_CAPS, LEGEND_BRACKETS):
+        m = rx.search(text)
+        if not m: continue
+        end = text.find('.', m.end())
+        quote = re.sub(r'\s+', ' ', text[m.start():len(text) if end < 0 else end + 1]).strip()
+        if quote not in out: out.append(quote)
+    return out
+
+
+def _read_copy(path, make_sidecar=True):
+    """(text, note) for one saved copy, or (None, why). HTML keeps <s>/<u> and the other marks (html_marked); a PDF shows
+    its drawn marks from its sidecar (pdf_marks), else its pdftotext text; plain text keeps its marks, Mississippi's
+    [+added+] read as {+added+}. A PDF or text copy that prints its own legend (CAPITALS added, [brackets] deleted:
+    Maryland, Colorado) is passed through unchanged with that legend quoted at the top (own_legend, D27)."""
     name = os.path.basename(path)
-    m = re.match(r'([A-Z]{2})-([A-Z]+)-0*(\d+)-', bill.upper())
-    compact = re.sub(r'[^A-Z0-9]', '', name.upper())
-    if name.upper().startswith(bill.upper() + '.') or (m and re.match(re.escape(m.group(1) + m.group(2)) + r'0*' + m.group(3) + r'(?!\d)', compact)):
-        label = ''
-    elif m and compact.startswith(m.group(1)):
-        label = f'This copy is filed as {name}, not under this bill\'s own number: in some legislatures a bill and its companion share one printed document. If it does not match the bill above, answer from the operative text. '
-    else: return None, f'the saved copy on file is another state\'s bill ({name})', ''
     ext = name.rsplit('.', 1)[-1].lower()
+    legend_ok = False
     if ext in ('htm', 'html'):
         raw = open(path, 'rb').read()
         try: page = raw.decode('utf-8')
         except UnicodeDecodeError: page = raw.decode('cp1252', errors='replace')   # Hawaii's saved pages are Windows-1252
         text = html_marked(page)
-        note = ('Struck words show as [-like this-] and added words as {+like this+}.' if ('[-' in text or '{+' in text)
-                else 'This copy shows no change marks, so a change may not show.')
+        note = MARKS_NOTE if has_marks(text) else 'This copy shows no change marks, so a change may not show.'
+        if has_marks(text) and AMENDED_VERSION.search(re.sub(r'<[^>]+>', ' ', page[:20000])):
+            note += (' This is an amended version: its marks compare it with the version before it, not with the law as it '
+                     'stood, so words an earlier version already added or struck show unmarked.')
     elif ext == 'pdf':
-        marked = pdf_marks(path)
+        marked = pdf_marks(path, make_sidecar)
         if marked:
             text, unsure = marked
             note = ('It comes from a PDF. The lines drawn through deleted words and under added words were read from its '
@@ -412,16 +466,189 @@ def full_copy(inst, bill, root=None):
             if unsure: note += f' {unsure} character(s) were only partly covered by a line and are shown unmarked.'
         else:
             r = subprocess.run(['pdftotext', '-enc', 'UTF-8', path, '-'], capture_output=True, text=True)
-            if r.returncode: return None, f'the saved PDF could not be read ({name})', ''
+            if r.returncode: return None, f'the saved PDF could not be read ({name})'
             text, note = r.stdout.strip(), 'It comes from a PDF: struck and added words are NOT marked, so a change may not show.'
+        legend_ok = True
     elif ext == 'txt':
-        text, note = open(path, errors='replace').read().strip(), 'It is plain text: struck and added words are NOT marked, so a change may not show.'
-    else: return None, f'the saved copy is a .{ext} file, which is not read', ''
-    if not text: return None, f'the saved copy is empty ({name})', ''
+        text = re.sub(r'\[\+(.*?)\+\]', r'{+\1+}', open(path, errors='replace').read().strip(), flags=re.S)   # MS prints [+added+]
+        note = ('It is plain text with the change marks kept: ' + MARKS_NOTE[0].lower() + MARKS_NOTE[1:] if has_marks(text)
+                else 'It is plain text and shows no change marks, so a change may not show.')
+        legend_ok = True
+    else: return None, f'the saved copy is a .{ext} file, which is not read'
+    if not text: return None, f'the saved copy is empty ({name})'
+    if legend_ok:
+        legend = own_legend(text)
+        if legend:
+            text = 'Legend printed in this copy: ' + ' '.join(f'"{q}"' for q in legend) + '\n\n' + text
+            note = ((note + ' This copy also marks changes in its own style (quoted above), which were not converted: the '
+                     '{+ +}/[- -] marks shown come only from lines drawn on its pages.') if 'drawn' in note else
+                    ('It comes from a PDF. ' if ext == 'pdf' else 'It is plain text. ') + OWN_STYLE_NOTE)
+    return text, note
+
+
+def _mark_kinds(text):
+    """0, 1 or 2: how many of the two kinds of mark (struck, added) the text shows."""
+    runs = change_runs(text)
+    return any(r.startswith('[-') for r in runs) + any(r.startswith('{+') for r in runs)
+
+
+def _version_of(name, bill):
+    """The part of a saved file's name after the bill id, without the extension ("introduced", "amended-2021-08-26")."""
+    stem = name[len(bill) + 1:] if name.upper().startswith(bill.upper() + '.') else name
+    return re.sub(r'(\.(?:html?|pdf|txt))+$', '', stem, flags=re.I)
+
+
+def marked_sibling(path, bill):
+    """(path, text, note) of another saved copy of the same bill beside `path` (`<bill>.*`: another version, or the same
+    version as text) that shows change marks, or None. The same version as `path` wins, then the most kinds of marks
+    (both struck and added over one), then the most marks. PDF sidecars are read, never made here. W1 2026-12-18: on 3
+    answer-key bills the marks sat only in another saved file (KS-SB-137-2025, ME-LD-1049-2025, ME-LD-598-2017)."""
+    import glob
+    best, key_best = None, None
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(path), glob.escape(bill) + '.*'))):
+        if os.path.realpath(f) == os.path.realpath(path) or f.endswith('.json') or f.rsplit('.', 1)[-1].lower() not in ('htm', 'html', 'pdf', 'txt'):
+            continue
+        text, note = _read_copy(f, make_sidecar=False)
+        if not has_marks(text): continue
+        runs = change_runs(text)
+        key = (_version_of(os.path.basename(f), bill) == _version_of(os.path.basename(path), bill), _mark_kinds(text), len(runs))
+        if key_best is None or key > key_best: best, key_best = (f, text, note), key
+    return best
+
+
+PIECE_MAX = 1_000   # a line longer than this is cut into pieces of at most this many characters for _cut_keeping_marks
+
+
+def _pieces(text):
+    """(start, end) spans covering the text: its lines, a line over PIECE_MAX split at a space (or hard) into pieces."""
+    out, pos = [], 0
+    for line in text.split('\n'):
+        end = pos + len(line)
+        while end - pos > PIECE_MAX:
+            cut = text.rfind(' ', pos + PIECE_MAX // 2, pos + PIECE_MAX)
+            cut = cut + 1 if cut > 0 else pos + PIECE_MAX
+            out.append((pos, cut)); pos = cut
+        out.append((pos, end)); pos = end + 1
+    return out
+
+
+def _cut_keeping_marks(text, limit):
+    """(text, n, dropped): a copy over `limit` cut so its change marks stay. When a plain cut at `limit` would drop or
+    split a mark (any change run ending past `limit`), the copy is cut into pieces (_pieces) and kept in units: all the
+    pieces one mark run covers, with one piece either side, are kept whole or not at all; then the other pieces from the
+    start, in order, while room is left (a mark over several pieces only whole). Each stretch left out shows as one line, "[... N characters with no change
+    marks left out ...]", or "[... N characters left out, including change marks ...]" when a mark had no room; the cut
+    is made at piece edges, never inside a mark or a gap line. n = stretches left out, dropped = those holding marks
+    (0, 0: a plain cut kept every mark). CA-AB-2629-2024 and CA-SB-1002-2024 lost their marks to the 60,000 cut (W1
+    2026-12-18); reviews of #2319: a copy with no line breaks came out as 36 characters, a marked line that did not fit
+    stopped the fill, and a mark crossing the limit was cut open."""
+    spans = change_spans(text)
+    if not any(e > limit for _, e in spans): return text[:limit], 0, 0
+    pieces = _pieces(text)
+    marked = [False] * len(pieces)
+    units, groups, j = [], [], 0
+    for ra, rb in spans:
+        while j < len(pieces) and pieces[j][1] < ra: j += 1
+        k = j
+        while k < len(pieces) and pieces[k][0] < rb: marked[k] = True; k += 1
+        lo, hi = max(0, j - 1), min(len(pieces) - 1, max(k - 1, j) + 1)
+        if units and lo <= units[-1][1] + 1: units[-1][1] = max(units[-1][1], hi)
+        else: units.append([lo, hi])
+        if k - 1 > j:   # a run over several pieces: the fill adds them all or none (third review of #2319)
+            if groups and j <= groups[-1][1]: groups[-1][1] = max(groups[-1][1], k - 1)
+            else: groups.append([j, k - 1])
+    group_of = {i: g for g in groups for i in range(g[0], g[1] + 1)}
+    size_of = lambda i: pieces[i][1] - pieces[i][0] + 1
+
+    def build(budget):
+        keep, size = set(), 0
+        for lo, hi in units:
+            ln = sum(size_of(i) for i in range(lo, hi + 1))
+            if size + ln <= budget: keep.update(range(lo, hi + 1)); size += ln
+        i = 0
+        while i < len(pieces):
+            g = group_of.get(i)
+            if g:
+                rest = [x for x in range(g[0], g[1] + 1) if x not in keep]
+                ln = sum(size_of(x) for x in rest)
+                if size + ln <= budget: keep.update(rest); size += ln
+                i = g[1] + 1; continue
+            if i not in keep and size + size_of(i) <= budget: keep.add(i); size += size_of(i)
+            i += 1
+        out, gap, has, n, dropped, last = [], 0, False, 0, 0, None
+        for i, (a, b) in enumerate(pieces + [(len(text), len(text))]):
+            if i == len(pieces) or i in keep:
+                if gap:
+                    out.append(f'\n[... {gap:,} characters left out, including change marks ...]\n' if has
+                               else f'\n[... {gap:,} characters with no change marks left out ...]\n')
+                    n += 1; dropped += has; gap, has = 0, False
+                elif last is not None and i < len(pieces): out.append(text[last:a])   # the break between two kept pieces
+                if i < len(pieces): out.append(text[a:b]); last = b
+            else: gap += size_of(i); has = has or marked[i]; last = None
+        return ''.join(out).rstrip('\n'), n, dropped
+    budget = limit
+    while True:
+        out, n, dropped = build(budget)
+        if len(out) <= limit or budget <= 0: return out, n, dropped
+        budget -= len(out) - limit
+
+
+def full_copy(inst, bill, root=None):
+    """(text, note, label) for the saved copy of the whole bill, or (None, why there is none, ''). The file name decides
+    whose copy it is: this bill's (any naming style: ME_LD652_item19.pdf is ME-LD-652; CO-SB25-003-signed.pdf is
+    CO-SB25-003; Congress's BILLS-118hjres44eh.txt is US-HJRES-44), another bill of the same state
+    (shown, labelled: in Tennessee a bill and its companion share one printed document, so TN-SB-1568-2023's copy is
+    TN-HB-1575-2023's; the label tells the reader, and the run prints a STORE NOTE), or another state's (refused).
+    One legend everywhere (W1 2026-12-18): struck words [-...-], added words {+...+}, from HTML marks, California's
+    blue italics, a PDF's drawn lines and Mississippi's [+...+]; a copy marked in its own printed style (CAPITALS,
+    [brackets]) is passed through with its legend quoted (_read_copy, own_legend, D27). A copy with no marks gives way to a marked saved copy of the same bill (marked_sibling; the
+    note names both). Over FULL_MAX: repeated sections are collapsed (never one that holds a mark the earlier one does
+    not), then the copy is cut keeping its marked lines (_cut_keeping_marks)."""
+    rel = ((inst.get('provenance') or {}).get('saved_copy') or {}).get('path')
+    if not rel: return None, 'no saved copy of the whole bill is on file', ''
+    path = rel if os.path.isabs(rel) else os.path.join(root or SAVED_ROOT, rel)
+    if not os.path.exists(path): return None, f'the saved copy is not on this machine ({rel})', ''
+    name = os.path.basename(path)
+    m = re.match(r'([A-Z]{2})-([A-Z]+\d*)-0*(\d+)-', bill.upper())
+    compact = re.sub(r'[^A-Z0-9]', '', name.upper())
+    if name.upper().startswith(bill.upper() + '.') or (m and re.match(re.escape(m.group(1) + m.group(2)) + r'0*' + m.group(3) + r'(?!\d)', compact)) \
+            or (m and m.group(1) == 'US' and re.search(r'-(\d{4})$', bill) and re.match(
+                rf'BILLS-{(int(bill[-4:]) - 1789) // 2 + 1}' + re.escape(m.group(2)) + r'0*' + m.group(3) + r'(?!\d)', name.upper())):
+        label = ''
+    elif m and compact.startswith(m.group(1)):
+        label = f'This copy is filed as {name}, not under this bill\'s own number: in some legislatures a bill and its companion share one printed document. If it does not match the bill above, answer from the operative text. '
+    else: return None, f'the saved copy on file is another state\'s bill ({name})', ''
+    text, note = _read_copy(path)
+    if text is None: return None, note, ''
+    kinds = _mark_kinds(text)
+    own = text.startswith('Legend printed in this copy:')   # D27: an own-style copy is kept, never swapped (third review of #2319)
+    if kinds < 2 and not own:
+        sib = marked_sibling(path, bill)
+        if sib:
+            f, stext, sib_note = sib
+            other = os.path.basename(f)
+            same = _version_of(other, bill) == _version_of(name, bill)
+            if not kinds and same:
+                text, note = stext, (f'The copy on file ({name}) shows no change marks; this is another saved copy of the same bill '
+                                     f'({other}), the same version, and it does. ' + sib_note)
+            elif not kinds:
+                # another version: the reader is told, and the label makes it count as not this copy's text, so
+                # bill_table.words_source never takes deciding words from it (review of #2319)
+                text, note = stext, sib_note
+                label = (f'This copy is another version of this bill, saved as {other}: the copy on file ({name}) shows no change '
+                         f'marks, and this one does. Its wording may differ from the version the votes were on. ')
+            elif same and _mark_kinds(stext) > kinds:
+                text, note = stext, (f'The copy on file ({name}) shows only {"added" if "{+" in text else "struck"} words; this is the same '
+                                     f'version saved as {other}, which shows both struck and added words. ' + sib_note)
     if len(text) > FULL_MAX:
         short, n = collapse_repeats(text)
         if n: text, note = short, note + f' {n} section(s) that repeat an earlier one are shown only as their differences from it.'
-    if len(text) > FULL_MAX: text, note = text[:FULL_MAX], note + f' It is cut at {FULL_MAX:,} characters.'
+    if len(text) > FULL_MAX:
+        text, n, dropped = _cut_keeping_marks(text, FULL_MAX)
+        note += (f' It is cut at {FULL_MAX:,} characters.' if not n else
+                 f' It is over {FULL_MAX:,} characters: {n} stretch(es) with no change marks are left out, each shown as "[...]".' if not dropped else
+                 f' It is over {FULL_MAX:,} characters: {n} stretch(es) are left out, each shown as "[...]"; {dropped} of them hold change '
+                 f'marks there was no room for, so not every change is shown.')
     return text, label + note, label
 
 
@@ -433,6 +660,9 @@ REPEAT_CONTEXT = 8    # words of unchanged text shown either side of each differ
 def _as_passed(s):
     """The words of a marked text as it reads once passed: struck runs dropped, added marks taken off."""
     return re.sub(r'\[-.*?-\]', ' ', s, flags=re.S).replace('{+', '').replace('+}', '').split()
+
+
+def _marks_of(s): return {re.sub(r'\s+', ' ', r) for r in MARK_RUN.findall(s)}
 
 
 def collapse_repeats(text):
@@ -458,8 +688,8 @@ def collapse_repeats(text):
             if sm.quick_ratio() < REPEAT_MIN: continue
             r = sm.ratio()
             if r > ratio: best, ratio = j, r
-        if best is None or ratio < REPEAT_MIN:
-            out.append(parts[i]); continue
+        if best is None or ratio < REPEAT_MIN or _marks_of(parts[i]) - _marks_of(parts[best]):
+            out.append(parts[i]); continue   # a mark of its own is never collapsed away (W1 2026-12-18)
         a, b = words[best], words[i]
         lines = [f'{heads[i]} [This section repeats {heads[best]} above word for word (as passed), except:]']
         for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
@@ -475,7 +705,7 @@ BACKEND = os.path.normpath(os.path.join(HERE, '..', '..'))
 PDF_MARKS_TOOL = 'pdf-change-marks/1'
 
 
-def pdf_marks(path):
+def pdf_marks(path, make=True):
     """(text, uncertain) from the PDF's `<pdf>.marks.json` (scripts/stage5/pdf-change-marks.ts), or None: no sidecar, one
     for other bytes (its pdf_sha256 is not the PDF's), another tool version, or no mark found (a PDF that draws no lines
     is read with pdftotext and said to carry no marks, as before). A missing or stale sidecar is made first with npx tsx
@@ -490,7 +720,7 @@ def pdf_marks(path):
         except (OSError, ValueError): return None
         return d if d.get('tool') == PDF_MARKS_TOOL and d.get('pdf_sha256') == sha else None
     d = read()
-    if d is None and not os.environ.get('STAGE5_NO_NODE'):
+    if d is None and make and not os.environ.get('STAGE5_NO_NODE'):
         r = subprocess.run(['npx', 'tsx', 'scripts/stage5/pdf-change-marks.ts', os.path.abspath(path)], cwd=BACKEND,
                            capture_output=True, text=True)
         if r.returncode: print(f'PDF MARKS not read for {os.path.basename(path)}: {(r.stdout + r.stderr).strip()[-300:]}', file=sys.stderr)
