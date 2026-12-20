@@ -15,8 +15,10 @@ colon (Utah's "This bill repeals:"); the title from its first line ("To amend", 
 to the enacting clause, compared word for word with a copy's printed line numbers left out. A clause is kept when its
 words, whitespace and printed line numbers left out, are in the shown text.
 
-Verdicts: `ok`; `loss-repeal` (a clause the copy holds is not in the prompt); `loss-title` (the copy has a title and
-neither the title line nor the shown text holds it); `no-copy`. A loss passes only when --defects (default
+Verdicts: `ok`; `loss-repeal` (a clause the copy holds is not in the prompt, from the start of its sentence);
+`loss-title` (the copy has a title and neither the title line nor the shown text holds it); `over-long` (the repeal
+clauses shown beyond the cut, by full_copy's note, are more than twice the clauses found here plus 2,000 characters: a
+list run on past its end); `no-copy`. A loss passes only when --defects (default
 fixtures/cut-reach-defects.tsv, columns bill, verdict, reason) lists that bill with that verdict and a reason;
 otherwise exit 1. A listed defect that no longer occurs is printed as STALE (exit 0: delete the line). Positive
 control: OH-HB-348-2025, whose "Section 3. That section 2923.111 of the Revised Code is hereby repealed." the cut
@@ -48,6 +50,25 @@ def fold(s): return re.sub(r'\s+', ' ', s).strip()
 def words(s): return re.sub(r'(?<!\S)\d+(?!\S)', ' ', s).split()   # printed line numbers left out
 
 
+ABBREV = {'supp.', 'stat.', 'no.', 'ann.', 'rev.', 'sec.', 'ch.', 'art.', 'subd.', 'par.', 'pub.', 'c.', 's.', 'l.', 'v.'}
+HEADING = re.compile(r'^\s*(?:\{\+|\[-)?\s*(?:new section\.\s*(?:\+\})?\s*)?(?:section|sec\.|§|\(\w{1,4}\)|article)\s*', re.I)
+
+
+def starts_sentence(line, prev):
+    """This file's own rule: a line starts a sentence when it opens with a heading or a list mark, or the line before it
+    ends in . ; : after a word that is not an abbreviation (a dotted run like "K.S.A." or "U.S.C.", "Supp.", "No.")."""
+    if HEADING.match(line) or not prev.strip(): return True
+    last = prev.rstrip().rstrip('-]+}').split()[-1] if prev.split() else ''
+    if not last or last[-1] not in '.;:': return False
+    return not (re.fullmatch(r'(?:[A-Za-z]\.){2,}', last) or last.lower() in ABBREV)
+
+
+def over_long(extra, found):
+    """True when the repeal clauses a prompt shows beyond its cut (`extra` characters, from full_copy's note) are far more
+    than the clauses this file finds (`found`): a list run on past its end (second review of #2327)."""
+    return extra > 2 * sum(len(c) for c in found) + 2_000
+
+
 def clauses(t):
     """The stretches of words the prompt must hold: one per keyword hit (end dates left out), list lines included."""
     lines = [NUMBER_EDGE.sub(' ', l) for l in t.split('\n')]
@@ -63,7 +84,11 @@ def clauses(t):
         if any(w in back for w in END_DATE): continue
         x = min(low.find(w) for w in KEYWORDS + ('repeals',) if w in low)
         part = fold(line if len(line) <= 400 else line[max(0, x - 150):x + 150])
-        out.append(fold(lines[k - 1][-200:] + ' ' + part) if split else part)
+        if len(line) <= 400:   # the clause from the start of its sentence (second review of #2327: "... and K.S.A. / 21-6304 are ...")
+            j = k
+            while j > max(0, k - 8) and not starts_sentence(lines[j], lines[j - 1]): j -= 1
+            part = fold(' '.join(lines[j:k + 1]))
+        out.append(part)
         if line.rstrip().endswith(':'):
             for nxt in lines[k + 1:k + 41]:
                 if BILL_SECTION.match(nxt): break
@@ -100,12 +125,14 @@ def main():
         try: u, _, label = br.full_copy(inst, b, root)
         finally: br.FULL_MAX = keep
         if u is None: print(f'{b} | no saved copy | no-copy'); n['no-copy'] = n.get('no-copy', 0) + 1; continue
-        shown = br.full_copy(inst, b, root)[0]
+        shown, note, _ = br.full_copy(inst, b, root)
+        beyond = re.search(r'([\d,]+) characters beyond the', note or '')
         tline = br.official_title(u) if not label and hasattr(br, 'official_title') else ''
         fo = ' '.join(words(shown)); cl = clauses(u); lost = [c for c in cl if ' '.join(words(c)) not in fo]
         tw = title_words(u); tw_s = ' '.join(tw[:-1])
         t_ok = not tw or tw_s in ' '.join(words(tline)) or tw_s in ' '.join(words(shown))
-        verdicts = (['loss-repeal'] if lost else []) + ([] if t_ok else ['loss-title'])
+        long_ = bool(beyond) and over_long(int(beyond.group(1).replace(',', '')), cl)
+        verdicts = (['loss-repeal'] if lost else []) + ([] if t_ok else ['loss-title']) + (['over-long'] if long_ else [])
         v = ','.join(verdicts) or 'ok'
         print(f'{b} | {len(u):,} -> {len(shown):,} | repeal clauses {len(cl)}, lacking {len(lost)} | title '
               f'{"none found" if not tw else "shown" if t_ok else "MISSING"} | {v}' + ''.join(f'\n    lacking: {c[:200]}' for c in lost))

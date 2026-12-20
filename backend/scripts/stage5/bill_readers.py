@@ -615,12 +615,40 @@ def _cut_marks_only(text, limit):
 REPEAL_WORDS = re.compile(r'(?i)\b(?:is|are|be)\s+(?:\d+\s+)?(?:hereby\s+(?:\d+\s+)?)?(?:each\s+)?repealed\b|\bthis\s+(?:bill|act)\s+repeals\s*:')   # Utah: "This bill repeals:" and a list
 SUNSET_WORDS = re.compile(r'(?i)remain\s+in\s+effect|as\s+of\s+that\s+date')   # a law's own end date, not an act of the bill
 CLAUSE_HEAD = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?(?:\{\+|\[-)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d')
-CLAUSE_END = re.compile(r'(?<![0-9A-Z])(?<!Supp)(?<!Stat)(?<!Sec)(?<!sec)(?<!Ann)(?<!Rev)(?<!No)(?<!subd)(?<!art)(?<!ch)(?<!par)[.;:](?=\s)')
+CLAUSE_END = re.compile(r'(?<![0-9A-Z])(?<!Supp)(?<!Stat)(?<!Sec)(?<!sec)(?<!Ann)(?<!Rev)(?<!No)(?<!subd)(?<!art)(?<!ch)(?<!par)(?<!Pub)[.;:](?=\s)')
 # a sentence end: never "3." nor "R.C." / "S.B." / "U.S.C.", nor an abbreviation inside a citation ("K.S.A. 2020 Supp. 21-5914")
-LINE_END = re.compile(r'(?m)[.;:](?:-\]|\+\})*\]*(?:[ \t]+\d+)?[ \t]*\n')   # "... 2025.\n4553 (12) Section ..."
+LINE_END = re.compile(r'(?m)(?<![A-Z])(?<!Supp)(?<!Stat)(?<!Sec)(?<!sec)(?<!Ann)(?<!Rev)(?<!No)(?<!subd)(?<!art)(?<!ch)(?<!par)(?<!Pub)[.;:](?:-\]|\+\})*\]*(?:[ \t]+\d+)?[ \t]*\n')   # "... 2025.\n4553 (12) Section ...", never "K.S.A.\n" / "U.S.C.\n"
 INLINE_HEAD = re.compile(r'\b(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.[ \t]+(?=[A-Z])')   # "Section 3. That ..." inside a line
-LIST_END = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.(?=\s|$)')   # the next bill section, never a listed "Section 76-8-314,"
+LIST_END = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?(?:\{\+)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.(?=\s|$)')   # the next bill section, never a listed "Section 76-8-314,"
 ADDED_NEXT = re.compile(r'(?i)\s*(?:(?:SEC(?:TION)?\.?|Sec\.)[ \t]*\d+(?:\.\d+)*\.?\s*)?[^\n.:]{0,250}?\bis\s+(?:hereby\s+)?added\b[^.:\n]{0,200}[.:]')
+FURNITURE = re.compile(r'^\s*(?:-\s*\d+\s*-|.*\bEnrolled Copy\b|.*\bPage \d+|\d+)\s*$')   # a page number or running head
+
+
+def _item_kind(line):
+    """The kind of list item a line starts with ("(1)" num, "(a)" alpha, "Section 76-8-314," / "RCW" / "§" cite), or None."""
+    line = re.sub(r'^\s*(?:\d+\s+(?=\S))?(?:\{\+|\[-)?\s*', '', line)
+    if re.match(r'\(\d+\)|\d+\.\s', line): return 'num'
+    if re.match(r'\([a-z]{1,3}\)', line): return 'alpha'
+    if re.match(r'(?:Section|Sections|§|RCW|K\.S\.A\.|IC|Minnesota Statutes)\s', line): return 'cite'
+    return None
+
+
+def _list_blank_end(text, start):
+    """Where a list after a repeal clause's colon ends at a blank line: the first blank line whose next line of text (page
+    numbers and running heads skipped) is not an item of the list's first kind (federal "(b) Repeals.--... repealed:
+    (1) ... (2) ... / blank / (c) Effective Date"); len(text) when none does within REPEAL_LIST (second review of #2327)."""
+    lines, pos, kind = [], start, None
+    for m in re.finditer(r'[^\n]*\n?', text[start:start + REPEAL_LIST]):
+        if not m.group(0): break
+        lines.append((start + m.start(), m.group(0).rstrip('\n')))
+    for i, (at, line) in enumerate(lines):
+        if kind is None and line.strip(): kind = _item_kind(line)
+        if line.strip() or i == 0: continue
+        follow = [l for _, l in lines[i + 1:i + 6] if l.strip() and not FURNITURE.match(l)]
+        if not follow or kind is None or _item_kind(follow[0]) != kind: return at
+    return len(text)
+
+
 REPEAL_BACK, REPEAL_LIST = 1_500, 8_000   # characters a clause may start before its "is repealed", and a list after its colon
 PROTECT_MAX = 12_000   # characters of repeal clauses shown beyond FULL_MAX when the cut left them out (D47, 2026-12-20)
 
@@ -641,6 +669,7 @@ def repealer_spans(text):
         lo = max(0, m.start() - REPEAL_BACK)
         heads = [h.start() for h in CLAUSE_HEAD.finditer(text, lo, m.start())] + \
                 [h.start() for h in INLINE_HEAD.finditer(text, lo, m.start())]   # a copy with no line breaks
+        heads.sort()
         ends = [e.end() for e in CLAUSE_END.finditer(text, lo, m.start())] + \
                [e.end() for e in LINE_END.finditer(text, lo, m.start())]   # a line ending in a full stop, even after a digit
         start = max(heads + ends) if heads + ends else max(lo, text.rfind('\n', 0, m.start()) + 1)
@@ -650,7 +679,7 @@ def repealer_spans(text):
         if SUNSET_WORDS.search(text[start:end]): continue
         if text[end - 1] == ':':
             nxt = LIST_END.search(text, end, end + REPEAL_LIST)
-            end = nxt.start() if nxt else min(len(text), end + REPEAL_LIST)
+            end = min(nxt.start() if nxt else min(len(text), end + REPEAL_LIST), _list_blank_end(text, end))
             while end > 0 and text[end - 1].isspace(): end -= 1
         else:
             added = ADDED_NEXT.match(text, end)   # "SEC. 27. Section 30400 ... is repealed. SEC. 28. Section 30400 is added ..., to read:"
@@ -792,7 +821,7 @@ def full_copy(inst, bill, root=None):
     return text, label + note, label
 
 
-ENACTING = re.compile(r'(?i)\bthe\s+people\s+of\s+the\s+(?:state|commonwealth)\s+of\s+[A-Za-z ]{3,30}?\s+(?:do\s+)?enacts?\b|\bB\s?E\s+I\s?T\s+(?:F\s?U\s?R\s?T\s?H\s?E\s?R\s+)?E\s?N\s?A\s?C\s?T\s?E\s?D\b|\bdo(?:es)?\s+enact\b'
+ENACTING = re.compile(r'(?i)\bthe\s+people\s+of\s+the\s+(?:state|commonwealth)\s+of\s+[^:\n]{3,150}?\s(?:do\s+)?enacts?\b|\bB\s?E\s+I\s?T\s+(?:F\s?U\s?R\s?T\s?H\s?E\s?R\s+)?E\s?N\s?A\s?C\s?T\s?E\s?D\b|\bdo(?:es)?\s+enact\b'
                       r'|\b(?:state|commonwealth)\s+of\s+[A-Za-z ]{3,30}\s+enacts?\s*:|\benact\s*:')
 TITLE_START = re.compile(r'(?im)^[ \t]*(?:\d+[ \t]+)?(?:LONG TITLE\b|A\s+BILL\b|AN\s+ACT\b|A\s+bill\s+(?:to|for)\b|To\s+(?:amend|enact|repeal|'
                          r'create|provide|prohibit|establish|require|modify|make|authorize|allow|permit)\b|Relating\s+to\b|CONCERNING\b)')
@@ -825,6 +854,7 @@ def official_title(text):
         nums = [int(m.group(1)) for m in (re.search(pat, l) for l in lines) if m]
         if len(nums) >= 3 and len(nums) >= 0.6 * len(lines) and sum(b == a + 1 for a, b in zip(nums, nums[1:])) >= 0.6 * (len(nums) - 1):
             lines = [re.sub(pat, ' ', l) for l in lines]
+    lines = [l for l in lines if not re.fullmatch(r'\s*\d+\s*', l)]   # Florida numbers its blank lines too ("... date. 5")
     title = re.sub(r'\s+', ' ', ' '.join(lines)).strip()
     if len(title) > TITLE_HEAD + TITLE_TAIL:
         title = f'{title[:TITLE_HEAD]} [... {len(title) - TITLE_HEAD - TITLE_TAIL:,} characters of the title left out ...] {title[-TITLE_TAIL:]}'

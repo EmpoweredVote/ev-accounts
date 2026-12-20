@@ -3959,6 +3959,67 @@ def repeal_clauses_read_utahs_repealer_list_and_the_gate_sees_it_on_its_own(t):
         and 'Section 146' not in got[0], got
 
 
+KS_REPEALER = 'law.\nSec. 5. That K.S.A. 2023 Supp. 21-6301, 21-6302, 21-6303 and K.S.A.\n21-6304 are hereby repealed.\nSec. 6. This act takes effect.\n'
+
+
+@check
+def repeal_clause_start_is_never_an_abbreviation_at_a_line_end(t):
+    """Second review of #2327 (1): a line ending in an abbreviation ("K.S.A.", "U.S.C.") read as a sentence end, so
+    Kansas's "Sec. 5. That K.S.A. 2023 Supp. 21-6301, 21-6302, 21-6303 and K.S.A. / 21-6304 are hereby repealed." came
+    out as "21-6304 are hereby repealed." (three sections lost). And cut_reach.py, which read only the keyword line, could
+    not see it: it now needs the clause from the start of its sentence, by its own rule."""
+    body = ''.join(f'(A)({i}) A licensee shall hold a [-concealed handgun-] {{+basic competency+}} license number {i}.\n' for i in range(1100))
+    P, S, T = marks_fixture(f'{t}/ks', {'XX-HB-2-2025.enrolled.txt': 'AN ACT relating to arms.\nBe it enacted:\n' + body + KS_REPEALER},
+                            {'XX-HB-2-2025': 'XX-HB-2-2025.enrolled.txt'})
+    p = run('cut_reach.py', 'XX-HB-2-2025', '--store', S, '--saved-root', f'{t}/ks', '--defects', f'{t}/none.tsv', ok=False)
+    assert p.returncode == 0 and '| ok' in p.stdout, ('the gate finds the clause start lacking', p.stdout[-600:])
+    mr = _load_tool('cut_reach')
+    assert any(c.startswith('Sec. 5. That K.S.A. 2023 Supp. 21-6301') for c in mr.clauses(KS_REPEALER)), mr.clauses(KS_REPEALER)
+    br = _load_tool('bill_readers')
+    got = [KS_REPEALER[a:b] for a, b in br.repealer_spans(KS_REPEALER)]
+    assert got == ['Sec. 5. That K.S.A. 2023 Supp. 21-6301, 21-6302, 21-6303 and K.S.A.\n21-6304 are hereby repealed.'], got
+    us = 'x.\nSEC. 3. REPEAL.\nSection 3 of the Firearm Owners Protection Act, Pub. L. No. 99-308, 18 U.S.C.\nis repealed.\n'
+    got = [us[a:b] for a, b in br.repealer_spans(us)]
+    assert len(got) == 1 and got[0].startswith('Section 3 of the Firearm Owners Protection Act'), got
+
+
+@check
+def repeal_list_stops_at_the_next_section_or_a_blank_line(t):
+    """Second review of #2327 (2): with the blank-line stop gone and Washington's next section printed "NEW SECTION.
+    Sec. 6." (or "{+NEW SECTION.+} Sec. 6."), a repeal list ran on to the 8,000 cap; so did a federal "(b) Repeals.--The
+    following provisions are repealed:" list ending in a blank line. The list ends at the next bill section, marked
+    "NEW SECTION." or not, or at a blank line not followed by a list item; and the gate flags a prompt whose repeal
+    clauses add far more than the clauses it finds (an over-long list)."""
+    br = _load_tool('bill_readers')
+    items = ''.join(f'({i}) RCW 9.41.{i} (Repealed section {i}) and 2019 c 1 s {i};\n' for i in range(1, 4))
+    for nxt in ('NEW SECTION. Sec. 6. ', '{+NEW SECTION.+} Sec. 6. '):
+        text = 'x.\nNEW SECTION. Sec. 5. The following acts or parts of acts are each repealed:\n' + items + nxt + 'The rest. ' * 900
+        got = [text[a:b] for a, b in br.repealer_spans(text)]
+        assert len(got) == 1 and got[0].endswith('2019 c 1 s 3;') and 'Sec. 6' not in got[0], (nxt, len(got[0]) if got else 0)
+    fed = ('x.\n(b) Repeals.--The following provisions are repealed:\n    (1) Section 922(o) of title 18.\n    (2) Section 925(d) of title 18.\n\n'
+           '    (c) Effective Date.--' + 'The rest of the law. ' * 400)
+    got = [fed[a:b] for a, b in br.repealer_spans(fed)]
+    assert len(got) == 1 and got[0].endswith('Section 925(d) of title 18.'), (len(got[0]) if got else 0, got[0][-80:] if got else '')
+    lst = ''.join(f'({i}) RCW 9.41.{i} (Repealed section {i}) and 2019 c 1 s {i};\n' for i in range(1, 4))
+    mr = _load_tool('cut_reach')
+    assert mr.over_long(9_000, ['a' * 300]) and not mr.over_long(1_200, ['a' * 300, lst]), 'the gate flags an over-long list'
+
+
+@check
+def official_title_stops_at_an_enacting_formula_with_a_comma(t):
+    """Second review of #2327 (3, 4): New York's "The People of the State of New York, represented in Senate and
+    Assembly, do enact as follows:" (and Wisconsin's) crossed no comma, so the title ended in that formula's first half;
+    and Florida's numbered blank lines left a bare number at the end ("... an effective date. 5")."""
+    br = _load_tool('bill_readers')
+    ny = 'AN ACT to amend the penal law, in relation to firearms\n\nThe People of the State of New York, represented in Senate and Assembly, do enact as follows:\n\nSection 1.'
+    assert br.official_title(ny) == 'AN ACT to amend the penal law, in relation to firearms', br.official_title(ny)
+    wi = 'AN ACT to repeal 941.23 of the statutes; relating to: carrying a concealed weapon.\nThe people of the state of Wisconsin, represented in senate and assembly, do enact as follows:\nSECTION 1.'
+    assert br.official_title(wi) == 'AN ACT to repeal 941.23 of the statutes; relating to: carrying a concealed weapon.', br.official_title(wi)
+    fl = ('1 A bill to be entitled\n2 An act relating to firearms;\n3 amending s. 790.06, F.S.;\n4 providing an effective date.\n5\n'
+          '6 Be It Enacted by the Legislature of the State of Florida:\n')
+    assert br.official_title(fl) == 'A bill to be entitled An act relating to firearms; amending s. 790.06, F.S.; providing an effective date.', br.official_title(fl)
+
+
 @check
 def bill_table_refuses_deciding_words_from_another_saved_version(t):
     """Review of #2319 (5): marked_sibling may show another VERSION of the bill when the one on file has no marks; the
