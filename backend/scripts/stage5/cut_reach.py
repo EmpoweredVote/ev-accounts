@@ -43,7 +43,7 @@ DEFECTS = os.path.join(HERE, 'fixtures', 'cut-reach-defects.tsv')
 KEYWORDS = ('repealed', 'repealer', 'this bill repeals', 'this act repeals')
 END_DATE = ('remain in effect', 'as of that date')   # a law's own end date: not an act of the bill
 NUMBER_EDGE = re.compile(r'^\s*\d+\s+|\s+\d+\s*$')
-BILL_SECTION = re.compile(r'^\s*(?:section|sec\.)\s+\d+(?:\.\d+)*\.(?:\s|$)', re.I)
+BILL_SECTION = re.compile(r'^\s*[\uf000-\uf8ff]?(?:\{\+)?\s*(?:new section\.\s*(?:\+\})?\s*)?(?:section|sec\.)\s+\d+(?:\.\d+)*\.(?:\s|$)|^\s*-+\s*end\s*-+\s*$', re.I)
 
 
 def fold(s): return re.sub(r'\s+', ' ', s).strip()
@@ -51,15 +51,17 @@ def words(s): return re.sub(r'(?<!\S)\d+(?!\S)', ' ', s).split()   # printed lin
 
 
 ABBREV = {'supp.', 'stat.', 'no.', 'ann.', 'rev.', 'sec.', 'ch.', 'art.', 'subd.', 'par.', 'pub.', 'c.', 's.', 'l.', 'v.'}
-HEADING = re.compile(r'^\s*(?:\{\+|\[-)?\s*(?:new section\.\s*(?:\+\})?\s*)?(?:section|sec\.|§|\(\w{1,4}\)|article)\s*', re.I)
+HEADING = re.compile(r'^\s*[\uf000-\uf8ff]?(?:\{\+|\[-)?\s*(?:new section\.\s*(?:\+\})?\s*)?(?:section|sec\.|§|\(\w{1,4}\)|article)\s*', re.I)
 
 
 def starts_sentence(line, prev):
     """This file's own rule: a line starts a sentence when it opens with a heading or a list mark, or the line before it
     ends in . ; : after a word that is not an abbreviation (a dotted run like "K.S.A." or "U.S.C.", "Supp.", "No.")."""
     if HEADING.match(line) or not prev.strip(): return True
-    last = prev.rstrip().rstrip('-]+}').split()[-1] if prev.split() else ''
-    if not last or last[-1] not in '.;:': return False
+    parts = prev.rstrip().rstrip('-]+}').split()
+    if not parts: return True   # a line of marks only ("-]") ends what came before
+    last = parts[-1]
+    if last[-1] not in '.;:': return False
     return not (re.fullmatch(r'(?:[A-Za-z]\.){2,}', last) or last.lower() in ABBREV)
 
 

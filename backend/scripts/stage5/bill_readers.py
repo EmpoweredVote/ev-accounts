@@ -614,12 +614,12 @@ def _cut_marks_only(text, limit):
 
 REPEAL_WORDS = re.compile(r'(?i)\b(?:is|are|be)\s+(?:\d+\s+)?(?:hereby\s+(?:\d+\s+)?)?(?:each\s+)?repealed\b|\bthis\s+(?:bill|act)\s+repeals\s*:')   # Utah: "This bill repeals:" and a list
 SUNSET_WORDS = re.compile(r'(?i)remain\s+in\s+effect|as\s+of\s+that\s+date')   # a law's own end date, not an act of the bill
-CLAUSE_HEAD = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?(?:\{\+|\[-)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d')
+CLAUSE_HEAD = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?[\uf000-\uf8ff]?(?:\{\+|\[-)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d')
 CLAUSE_END = re.compile(r'(?<![0-9A-Z])(?<!Supp)(?<!Stat)(?<!Sec)(?<!sec)(?<!Ann)(?<!Rev)(?<!No)(?<!subd)(?<!art)(?<!ch)(?<!par)(?<!Pub)[.;:](?=\s)')
 # a sentence end: never "3." nor "R.C." / "S.B." / "U.S.C.", nor an abbreviation inside a citation ("K.S.A. 2020 Supp. 21-5914")
 LINE_END = re.compile(r'(?m)(?<![A-Z])(?<!Supp)(?<!Stat)(?<!Sec)(?<!sec)(?<!Ann)(?<!Rev)(?<!No)(?<!subd)(?<!art)(?<!ch)(?<!par)(?<!Pub)[.;:](?:-\]|\+\})*\]*(?:[ \t]+\d+)?[ \t]*\n')   # "... 2025.\n4553 (12) Section ...", never "K.S.A.\n" / "U.S.C.\n"
 INLINE_HEAD = re.compile(r'\b(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.[ \t]+(?=[A-Z])')   # "Section 3. That ..." inside a line
-LIST_END = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?(?:\{\+)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.(?=\s|$)')   # the next bill section, never a listed "Section 76-8-314,"
+LIST_END = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?[\uf000-\uf8ff]?(?:\{\+)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.(?=\s|$)')   # the next bill section, never a listed "Section 76-8-314,"
 ADDED_NEXT = re.compile(r'(?i)\s*(?:(?:SEC(?:TION)?\.?|Sec\.)[ \t]*\d+(?:\.\d+)*\.?\s*)?[^\n.:]{0,250}?\bis\s+(?:hereby\s+)?added\b[^.:\n]{0,200}[.:]')
 FURNITURE = re.compile(r'^\s*(?:-\s*\d+\s*-|.*\bEnrolled Copy\b|.*\bPage \d+|\d+)\s*$')   # a page number or running head
 
@@ -629,7 +629,7 @@ def _item_kind(line):
     line = re.sub(r'^\s*(?:\d+\s+(?=\S))?(?:\{\+|\[-)?\s*', '', line)
     if re.match(r'\(\d+\)|\d+\.\s', line): return 'num'
     if re.match(r'\([a-z]{1,3}\)', line): return 'alpha'
-    if re.match(r'(?:Section|Sections|§|RCW|K\.S\.A\.|IC|Minnesota Statutes)\s', line): return 'cite'
+    if re.match(r'(?:Section|Sections|§|RCW|K\.S\.A\.|IC|Minnesota Statutes)\s|\d+[A-Z]?\.\d+[A-Za-z0-9.-]*\s', line): return 'cite'   # "65.870 Local ..." (KRS)
     return None
 
 
@@ -641,10 +641,12 @@ def _list_blank_end(text, start):
     for m in re.finditer(r'[^\n]*\n?', text[start:start + REPEAL_LIST]):
         if not m.group(0): break
         lines.append((start + m.start(), m.group(0).rstrip('\n')))
+    if len(lines) >= 10 and sum(not l.strip() for _, l in lines) >= 0.4 * len(lines): return len(text)   # a double-spaced copy (Kentucky): blank lines end nothing
     for i, (at, line) in enumerate(lines):
-        if kind is None and line.strip(): kind = _item_kind(line)
+        if kind is None and line.strip() and not FURNITURE.match(line): kind = _item_kind(line)
         if line.strip() or i == 0: continue
         follow = [l for _, l in lines[i + 1:i + 6] if l.strip() and not FURNITURE.match(l)]
+        if follow and kind is None: kind = _item_kind(follow[0])   # the list starts after a page break
         if not follow or kind is None or _item_kind(follow[0]) != kind: return at
     return len(text)
 

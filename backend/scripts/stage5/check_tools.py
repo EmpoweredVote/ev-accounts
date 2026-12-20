@@ -4000,6 +4000,15 @@ def repeal_list_stops_at_the_next_section_or_a_blank_line(t):
            '    (c) Effective Date.--' + 'The rest of the law. ' * 400)
     got = [fed[a:b] for a, b in br.repealer_spans(fed)]
     assert len(got) == 1 and got[0].endswith('Section 925(d) of title 18.'), (len(got[0]) if got else 0, got[0][-80:] if got else '')
+    ut = ('x.\nSection 151. Repealer.\n9002 This bill repeals:\n- 265 -\n\nH.B. 128 Enrolled Copy\n9003 Section 53-5-701, Title.\n'
+          '9004 Section 53-5-710, Cross-references.\n9005 Section 152. Effective date.\n' + 'The rest. ' * 900)
+    got = [ut[a:b] for a, b in br.repealer_spans(ut)]
+    assert len(got) == 1 and got[0].endswith('Section 53-5-710, Cross-references.'), ('a list after a page break (UT-HB-128-2025)', got)
+    ky = ('14           may be carried.\n\n15           \uf0e2Section 19. The following KRS section is repealed:\n\n'
+          '16   65.870 Local firearms control ordinances prohibited -- Exemption from immunity --\n\n17           Declaratory and injunctive relief.\n\n'
+          '18           \uf0e2Section 20. Section 16 of this Act shall be effective on January 1, 2020.\n\n' + 'The rest.\n\n' * 900)
+    got = [ky[a:b] for a, b in br.repealer_spans(ky)]
+    assert len(got) == 1 and got[0].endswith('Declaratory and injunctive relief.'), ('a double-spaced Kentucky list (KY-HB-76-2019)', got)
     lst = ''.join(f'({i}) RCW 9.41.{i} (Repealed section {i}) and 2019 c 1 s {i};\n' for i in range(1, 4))
     mr = _load_tool('cut_reach')
     assert mr.over_long(9_000, ['a' * 300]) and not mr.over_long(1_200, ['a' * 300, lst]), 'the gate flags an over-long list'
