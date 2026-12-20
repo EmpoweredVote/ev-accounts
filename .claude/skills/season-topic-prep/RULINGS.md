@@ -1246,10 +1246,12 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, is a longer permit term or a cheaper renewal a rung 4 act?
 - **Ruling:** Lets go with your recs
 - **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-longer-term-cheaper-renewal-rung4.
+- **Corrected 2026-12-20 (lessons review):** in coder_line, the example TN-SB-2280-2019 is dropped: with Tennessee's prior law on file it adds a renewal fee that prior law did not set (state fiscal note: "to pay a $50 fee"), so the answer key and the bill table now read it as rung 3, not a cheaper renewal. The proposal's reading A keeps the words as ruled. The decision is unchanged.
 ### gun-policy — cross-state review R4
 - **Question:** On gun-policy, is barring public bodies from banning licence holders' carry on their property a rung 4 act?
 - **Ruling:** Lets go with your recs
 - **Date and source:** 2026-12-13, Chris Andrews, proposal gun-policy.s5-public-property-licence-holders-rung4.
+- **Corrected 2026-12-20 (lessons review):** in coder_line, the example MS-HB-1418-2022 is dropped: the answer key (W2 verification, 2026-12-19) and the bill table now read it as no rung, since it restates the existing pre-emption rule rather than opening new places to licence holders. The proposal's reading A keeps the words as ruled. The decision is unchanged.
 ### gun-policy — cross-state review R5
 - **Question:** On gun-policy, is a dealer hold past the federal 3-day default a rung 3 act?
 - **Ruling:** Lets go with your recs
@@ -1299,6 +1301,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Ruling:** Go with your recs, apply two-way
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-bills.
 - **Corrected 2026-12-18 (lessons review):** in coder_line part (1), the example TN-SB-2289-2019 ("a lifetime permit with a $10 higher one-time fee is cheaper to keep") is dropped: Tennessee then set no renewal fee for the carry permit (state fiscal notes for SB 2280 (2019) and SB 890 (2021): "Current law does not necessitate a renewal fee"), so the lifetime term ended no fee. Part (1) now reads "a longer term beside a smaller fee rise is cheaper to keep where it ends or spaces out a renewal fee that prior law set, rung 4 (MS-SB-2781-2018)". The proposal's reading A keeps the words as ruled. The decision is unchanged; the reading of TN-SB-2289-2019 and TN-HB-2103-2019 goes to an answer-key re-read.
+- **Corrected 2026-12-20 (lessons review):** in coder_line part (2), the examples SD-HB-1041-2019 and HI-HB-2342-2024 are dropped. The answer key now reads SD-HB-1041-2019 as rung 5 (a permit requirement repealed) and HI-HB-2342-2024 as rung 4 (its other part is a gun crime, which this ruling does not count, so the bill is one-way; its bill-table row is held for a ladder question). The proposal's reading A keeps the words as ruled. The decision is unchanged.
 ### gun-policy — practice run 1 Q2
 - **Question:** On gun-policy, is a gun registration that ends unless renewed a rung act?
 - **Ruling:** lets go with the recommendations

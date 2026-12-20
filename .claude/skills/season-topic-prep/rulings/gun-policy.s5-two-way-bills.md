@@ -12,8 +12,8 @@ roles:
   - coder
 names_instruments: true
 names_people: false
-coder_line: '**A bill that moves both ways.** (1) Parts that change the same permit or rule are judged by their net effect when the text makes it plain: a longer term beside a smaller fee rise is cheaper to keep where it ends or spaces out a renewal fee that prior law set, rung 4 (MS-SB-2781-2018); when the net is not plain, no rung (MD-HB-919-2018). (2) Parts that change different things, each a rung act, in opposite directions: no rung, no direction, whatever their size (UT-HB-84-2026: permitless concealed carry at colleges beside an open-carry ban there; SD-HB-1041-2019; HI-HB-2342-2024). (3) A direction-only part never makes a bill two-way (MN-SF-4032-2017, MS-HB-1217-2020).'
-coder_line_hash: e009e3d69cefbcc026008bfec5109faaed550fbf1cb9abc1c7bcdeb799726541
+coder_line: '**A bill that moves both ways.** (1) Parts that change the same permit or rule are judged by their net effect when the text makes it plain: a longer term beside a smaller fee rise is cheaper to keep where it ends or spaces out a renewal fee that prior law set, rung 4 (MS-SB-2781-2018); when the net is not plain, no rung (MD-HB-919-2018). (2) Parts that change different things, each a rung act, in opposite directions: no rung, no direction, whatever their size (UT-HB-84-2026: permitless concealed carry at colleges beside an open-carry ban there). (3) A direction-only part never makes a bill two-way (MN-SF-4032-2017, MS-HB-1217-2020).'
+coder_line_hash: 278798b1da0858c83e703d4b76fb954d83751e8b45de8c6dffc82f3c80e623b2
 status: active
 ruled:
   date: '2026-12-16'
@@ -40,3 +40,4 @@ answer:
 - **Ruling:** Go with your recs, apply two-way
 - **Date and source:** 2026-12-16, Chris Andrews, proposal gun-policy.s5-two-way-bills.
 - **Corrected 2026-12-18 (lessons review):** in coder_line part (1), the example TN-SB-2289-2019 ("a lifetime permit with a $10 higher one-time fee is cheaper to keep") is dropped: Tennessee then set no renewal fee for the carry permit (state fiscal notes for SB 2280 (2019) and SB 890 (2021): "Current law does not necessitate a renewal fee"), so the lifetime term ended no fee. Part (1) now reads "a longer term beside a smaller fee rise is cheaper to keep where it ends or spaces out a renewal fee that prior law set, rung 4 (MS-SB-2781-2018)". The proposal's reading A keeps the words as ruled. The decision is unchanged; the reading of TN-SB-2289-2019 and TN-HB-2103-2019 goes to an answer-key re-read.
+- **Corrected 2026-12-20 (lessons review):** in coder_line part (2), the examples SD-HB-1041-2019 and HI-HB-2342-2024 are dropped. The answer key now reads SD-HB-1041-2019 as rung 5 (a permit requirement repealed) and HI-HB-2342-2024 as rung 4 (its other part is a gun crime, which this ruling does not count, so the bill is one-way; its bill-table row is held for a ladder question). The proposal's reading A keeps the words as ruled. The decision is unchanged.
