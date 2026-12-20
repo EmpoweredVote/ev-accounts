@@ -3801,6 +3801,87 @@ def bill_readers_cut_keeps_a_multi_line_mark_whole(t):
     assert 'left out' not in out[a:b], out[a:b]
 
 
+OH_348_HEAD = ('As Introduced\n136th General Assembly\nRegular Session H. B. No. 348\n2025-2026\n'
+               'To amend sections 109.69, 109.731, 311.41, 311.42, 1\n311.43, 1547.69, 2921.13, 2923.11, 2923.12, 2\n'
+               '2923.16, 2953.35, and 5502.411 and to repeal 6\nsection 2923.111 of the Revised Code to repeal 7\n'
+               'the changes made by S.B. 215 of the 134th 8\nGeneral Assembly to the laws regarding a 9\n'
+               "concealed handgun licensee's duty to carry the 10\nlicense and notify law enforcement if the 11\n"
+               'licensee is carrying a concealed handgun and to 12\nrename concealed handgun licenses as basic 13\ncompetency licenses. 14\n'
+               'BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:\n'
+               'Section 1. That sections 109.69, 109.731, 311.41, 311.42, 15\n2953.35, and '
+               '5502.411 of the Revised Code be amended to read as follows: 19\n')
+OH_348_TAIL = ('Section 2. That existing sections 109.69, 109.731, 311.41, 3938\n2953.35, and 5502.411 of the Revised Code are hereby repealed. 3942\n'
+               'Section 3. That section 2923.111 of the Revised Code is 3943\nhereby repealed. 3944\n'
+               'Section 4. The General Assembly, applying the principle stated in division (B) of 3945\n')
+
+
+@check
+def bill_readers_cut_keeps_repealers_and_the_prompt_shows_the_official_title(t):
+    """D47 (2026-12-20): OH-HB-348-2025's only rung act is "Section 3. That section 2923.111 of the Revised Code is hereby
+    repealed." (Ohio's permitless carry). Its copy is 251,181 characters, marked throughout; the cut kept marked lines
+    and dropped the tail with Section 3, and dropped the head, so the prompt showed only LegiScan's short title. Both
+    reads missed the rung act. The head and tail lines here are the bill's own, verbatim (line numbers kept). Now every
+    repeal clause survives the cut (a budget of its own, PROTECT_MAX), and the prompt shows the official long title from
+    the head of the copy. Tamper: the repeal clause taken out of the copy, so the prompt cannot hold it (the check reads
+    the clause, not a count)."""
+    body = ''.join(f'(A)({i}) A licensee shall hold a [-concealed handgun-] {{+basic competency+}} license number {i}. {i + 20}\n'
+                   for i in range(1100))
+    copy = OH_348_HEAD + body + OH_348_TAIL
+    assert len(copy) > 1.2 * 60_000 and copy.count('{+') > 1000, len(copy)
+    rep = 'Section 3. That section 2923.111 of the Revised Code is 3943\nhereby repealed. 3944'
+    title = 'and to repeal 6\nsection 2923.111 of the Revised Code to repeal 7\nthe changes made by S.B. 215'
+    tam = copy.replace(rep + '\n', '')
+    assert rep in copy and rep not in tam, 'the tamper did not apply'
+    for tag, body_ in (('good', copy), ('tampered', tam)):
+        P, S, T = marks_fixture(f'{t}/{tag}', {'XX-HB-2-2025.00_in.txt': body_}, {'XX-HB-2-2025': 'XX-HB-2-2025.00_in.txt'})
+        D = f'{t}/{tag}/readers'
+        run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--saved-root', f'{t}/{tag}')
+        p = open(f'{D}/XX-HB-2-2025/reader-1.md').read(); w = whole_bill(D, 'XX-HB-2-2025')
+        fold = lambda s: re.sub(r'\s+', ' ', s)
+        if tag == 'tampered':
+            assert fold(rep) not in fold(p), 'tamper: a clause the copy lacks cannot be in the prompt'; continue
+        assert fold(rep) in fold(w), ('the repeal clause (Section 3) is missing from the whole-bill text', w[-500:])
+        assert fold(OH_348_TAIL.split('Section 3.')[0]) in fold(w), 'the "existing sections ... repealed" clause is missing'
+        assert '{+basic competency+}' in w and 'repeal clause' in w.split('```', 1)[0] + p.split('### The whole bill', 1)[1][:2000], \
+            ('the note does not say the repeal clauses were kept', p.split('### The whole bill', 1)[1][:900])
+        line = next((l for l in p.splitlines() if l.startswith('- Official title')), None)
+        assert line and 'to repeal section 2923.111 of the Revised Code to repeal the changes made by S.B. 215' in line, \
+            ('the official long title is not in the bill section, its line numbers taken out', line)
+        assert ' 6 ' not in line and 'BE IT ENACTED' not in line and line.rstrip().endswith('competency licenses.'), line
+
+
+@check
+def bill_readers_repeal_clauses_are_read_in_every_shape_and_never_collapsed(t):
+    """D47 (2026-12-20): the shapes of repeal clause found in the gun-policy store (prompt-cut-reach-2026-12-20), each read
+    whole: Ohio's "Section 3. That section ... is <line no.> hereby repealed."; Indiana's capitals; Kentucky's list after
+    a colon; Washington's "Sec. 39. 2019 c 244 s 1 is repealed."; California's repeal-and-add pair, so it never shows as a
+    bare repeal. A law's own end date ("remain in effect ... as of that date is repealed") is not one. And
+    collapse_repeats never folds a section holding one into "[This section repeats ...]": Ohio's "Section 2. That
+    existing sections ... are hereby repealed." read as a repeat of Section 1 (OH-HB-418-2023)."""
+    br = _load_tool('bill_readers')
+    want = {
+        'oh': ('x. 3942\nSection 3. That section 2923.111 of the Revised Code is 3943\nhereby repealed. 3944\nSection 4. The',
+               'Section 3. That section 2923.111 of the Revised Code is 3943\nhereby repealed.'),
+        'in': ('law.\nSECTION 45. IC 35-46-9 IS REPEALED [EFFECTIVE JULY 1, 2026].\nSECTION 46.', 'SECTION 45. IC 35-46-9 IS REPEALED [EFFECTIVE JULY 1, 2026].'),
+        'ky': ('law.\nSection 19. The following KRS section is repealed:\n237.110 Licenses to carry.\n\nSection 20. Whereas',
+               'Section 19. The following KRS section is repealed:\n237.110 Licenses to carry.'),
+        'wa': ('law.\n{+NEW SECTION.+} Sec. 39. 2019 c 244 s 1 is repealed.\n', '{+NEW SECTION.+} Sec. 39. 2019 c 244 s 1 is repealed.'),
+        'ca': ('law.\n\nSEC. 27.\nSection 30400 of the Penal Code is repealed.\n\nSEC. 28.\nSection 30400 is added to the Penal Code, to read:\n30400.\n(a) A',
+               'Section 30400 of the Penal Code is repealed.\n\nSEC. 28.\nSection 30400 is added to the Penal Code, to read:'),
+    }
+    for k, (text, clause) in want.items():
+        got = [text[a:b] for a, b in br.repealer_spans(text)]
+        assert got == [clause], (k, got)
+    assert br.repealer_spans('(m) This section shall remain in effect only until January 1, 2026, and as of that date is repealed.\n') == [], 'an end date is not a clause'
+    secs = ', '.join(f'2923.{i}' for i in range(100, 140))
+    s1 = f'Section 1. That sections {secs}, and 2923.16 of the Revised Code be amended to read as follows:\n'
+    s2 = f'Section 2. That existing sections {secs}, and 2923.16 of the Revised Code are hereby repealed.\n'
+    text, n = br.collapse_repeats(s1 + s2)
+    assert n == 0 and s2 in text, ('a repeal section was collapsed', text)
+    tam = s2.replace('are hereby repealed', 'are hereby kept')
+    assert br.collapse_repeats(s1 + tam)[1] == 1, 'control: without its repeal clause the same section is collapsed (the test can fail)'
+
+
 @check
 def bill_table_refuses_deciding_words_from_another_saved_version(t):
     """Review of #2319 (5): marked_sibling may show another VERSION of the bill when the one on file has no marks; the
