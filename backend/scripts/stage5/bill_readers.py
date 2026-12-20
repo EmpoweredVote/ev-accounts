@@ -13,7 +13,8 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            card A step A5 has settled the flags the rulings in coder-rulings.md settle (`bill_table.py settle`), so
            what is still flagged is what the rulings do not settle. Run the wave with `--add-dir <out>`.
            Each prompt holds the ladder (<stage5>/coder-config.json), the coder sheet's {all} sections and the unit's
-           own ({state:xx}, or {federal} for us), the bill's id and title, its operative text (or the saved summary,
+           own ({state:xx}, or {federal} for us), the bill's id and title, its official long title from the head of its
+           saved copy (official_title, D47 2026-12-20; "(not found ...)" when there is none), its operative text (or the saved summary,
            said as such), the saved copy of the whole bill (provenance.saved_copy, relative to --saved-root, default
            ~/Documents/GitHub; one legend for every source, struck words as [-...-] and added words as {+...+} (W1
            2026-12-18): HTML marks and California's blue italics; a PDF's drawn marks from <pdf>.marks.json (pdf_marks,
@@ -23,7 +24,9 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            no marks gives way to a marked saved copy of the same bill (marked_sibling), and the note says which; a copy
            with none anywhere is said to show none; a copy over FULL_MAX shows each section that repeats an earlier one as its
            differences (collapse_repeats, 2026-12-16; never one with a mark of its own), then is cut keeping its marked
-           lines (_cut_keeping_marks). Reach gate: marks_reach.py; a file named for another state's bill is refused with a STORE
+           lines and every repeal clause (_cut_keeping_marks; repeal clauses the marks cut left out are shown on a budget of
+           their own, PROTECT_MAX, the note says how many and how long, and a clause with no room is named in its gap line:
+           D47 2026-12-20). Reach gates: marks_reach.py (marks), cut_reach.py (repeal clauses and the official title); a file named for another state's bill is refused with a STORE
            FAULT, one named for another bill of the same state is shown with a label and a STORE NOTE), and one fixed
            line for why it was sent: "The bill table found no readable operative text."
            (a summary-only or empty text) or "The bill table could not place this bill on the ladder." Never the flag's
@@ -548,8 +551,8 @@ def _pieces(text):
     return out
 
 
-def _cut_keeping_marks(text, limit):
-    """(text, n, dropped): a copy over `limit` cut so its change marks stay. When a plain cut at `limit` would drop or
+def _cut_marks_only(text, limit):
+    """(text, n, dropped, kept): a copy over `limit` cut so its change marks stay (kept: the (start, end) spans shown). When a plain cut at `limit` would drop or
     split a mark (any change run ending past `limit`), the copy is cut into pieces (_pieces) and kept in units: all the
     pieces one mark run covers, with one piece either side, are kept whole or not at all; then the other pieces from the
     start, in order, while room is left (a mark over several pieces only whole). Each stretch left out shows as one line, "[... N characters with no change
@@ -559,7 +562,7 @@ def _cut_keeping_marks(text, limit):
     2026-12-18); reviews of #2319: a copy with no line breaks came out as 36 characters, a marked line that did not fit
     stopped the fill, and a mark crossing the limit was cut open."""
     spans = change_spans(text)
-    if not any(e > limit for _, e in spans): return text[:limit], 0, 0
+    if not any(e > limit for _, e in spans): return text[:limit], 0, 0, [(0, limit)]
     pieces = _pieces(text)
     marked = [False] * len(pieces)
     units, groups, j = [], [], 0
@@ -601,16 +604,156 @@ def _cut_keeping_marks(text, limit):
                 elif last is not None and i < len(pieces): out.append(text[last:a])   # the break between two kept pieces
                 if i < len(pieces): out.append(text[a:b]); last = b
             else: gap += size_of(i); has = has or marked[i]; last = None
-        return ''.join(out).rstrip('\n'), n, dropped
+        return ''.join(out).rstrip('\n'), n, dropped, [pieces[i] for i in sorted(keep)]
     budget = limit
     while True:
-        out, n, dropped = build(budget)
-        if len(out) <= limit or budget <= 0: return out, n, dropped
+        out, n, dropped, kept = build(budget)
+        if len(out) <= limit or budget <= 0: return out, n, dropped, kept
         budget -= len(out) - limit
 
 
-def full_copy(inst, bill, root=None):
-    """(text, note, label) for the saved copy of the whole bill, or (None, why there is none, ''). The file name decides
+REPEAL_WORDS = re.compile(r'(?i)\b(?:is|are|be)\s+(?:\d+\s+)?(?:hereby\s+(?:\d+\s+)?)?(?:each\s+)?repealed\b|\bthis\s+(?:bill|act)\s+repeals\s*:')   # Utah: "This bill repeals:" and a list
+SUNSET_WORDS = re.compile(r'(?i)remain\s+in\s+effect|as\s+of\s+that\s+date')   # a law's own end date, not an act of the bill
+CLAUSE_HEAD = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?[\uf000-\uf8ff]?(?:\{\+|\[-)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d')
+CLAUSE_END = re.compile(r'(?<![0-9A-Z])(?<!Supp)(?<!Stat)(?<!Sec)(?<!sec)(?<!Ann)(?<!Rev)(?<!No)(?<!subd)(?<!art)(?<!ch)(?<!par)(?<!Pub)[.;:](?=\s)')
+# a sentence end: never "3." nor "R.C." / "S.B." / "U.S.C.", nor an abbreviation inside a citation ("K.S.A. 2020 Supp. 21-5914")
+LINE_END = re.compile(r'(?m)(?<![A-Z])(?<!Supp)(?<!Stat)(?<!Sec)(?<!sec)(?<!Ann)(?<!Rev)(?<!No)(?<!subd)(?<!art)(?<!ch)(?<!par)(?<!Pub)[.;:](?:-\]|\+\})*\]*(?:[ \t]+\d+)?[ \t]*\n')   # "... 2025.\n4553 (12) Section ...", never "K.S.A.\n" / "U.S.C.\n"
+INLINE_HEAD = re.compile(r'\b(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.[ \t]+(?=[A-Z])')   # "Section 3. That ..." inside a line
+LIST_END = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?[\uf000-\uf8ff]?(?:\{\+)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.(?=\s|$)')   # the next bill section, never a listed "Section 76-8-314,"
+ADDED_NEXT = re.compile(r'(?i)\s*(?:(?:SEC(?:TION)?\.?|Sec\.)[ \t]*\d+(?:\.\d+)*\.?\s*)?[^\n.:]{0,250}?\bis\s+(?:hereby\s+)?added\b[^.:\n]{0,200}[.:]')
+FURNITURE = re.compile(r'^\s*(?:-\s*\d+\s*-|.*\bEnrolled Copy\b|.*\bPage \d+|\d+)\s*$')   # a page number or running head
+
+
+def _item_kind(line):
+    """The kind of list item a line starts with ("(1)" num, "(a)" alpha, "Section 76-8-314," / "RCW" / "§" cite), or None."""
+    line = re.sub(r'^\s*(?:\d+\s+(?=\S))?(?:\{\+|\[-)?\s*', '', line)
+    if re.match(r'\(\d+\)|\d+\.\s', line): return 'num'
+    if re.match(r'\([a-z]{1,3}\)', line): return 'alpha'
+    if re.match(r'(?:Section|Sections|§|RCW|K\.S\.A\.|IC|Minnesota Statutes)\s|\d+[A-Z]?\.\d+[A-Za-z0-9.-]*\s', line): return 'cite'   # "65.870 Local ..." (KRS)
+    return None
+
+
+def _list_blank_end(text, start):
+    """Where a list after a repeal clause's colon ends at a blank line: the first blank line whose next line of text (page
+    numbers and running heads skipped) is not an item of the list's first kind (federal "(b) Repeals.--... repealed:
+    (1) ... (2) ... / blank / (c) Effective Date"); len(text) when none does within REPEAL_LIST (second review of #2327)."""
+    lines, pos, kind = [], start, None
+    for m in re.finditer(r'[^\n]*\n?', text[start:start + REPEAL_LIST]):
+        if not m.group(0): break
+        lines.append((start + m.start(), m.group(0).rstrip('\n')))
+    if len(lines) >= 10 and sum(not l.strip() for _, l in lines) >= 0.4 * len(lines): return len(text)   # a double-spaced copy (Kentucky): blank lines end nothing
+    for i, (at, line) in enumerate(lines):
+        if kind is None and line.strip() and not FURNITURE.match(line): kind = _item_kind(line)
+        if line.strip() or i == 0: continue
+        follow = [l for _, l in lines[i + 1:i + 6] if l.strip() and not FURNITURE.match(l)]
+        if follow and kind is None: kind = _item_kind(follow[0])   # the list starts after a page break
+        if not follow or kind is None or _item_kind(follow[0]) != kind: return at
+    return len(text)
+
+
+REPEAL_BACK, REPEAL_LIST = 1_500, 8_000   # characters a clause may start before its "is repealed", and a list after its colon
+PROTECT_MAX = 12_000   # characters of repeal clauses shown beyond FULL_MAX when the cut left them out (D47, 2026-12-20)
+
+
+def repealer_spans(text):
+    """(start, end) of each clause of the text that repeals law: a sentence with "is/are/be (hereby) repealed" (a PDF's line
+    numbers may sit between the words), from its section head ("Section 3.", "SEC. 2.", "Sec. 39.") or the end of the
+    sentence before it, to its full stop; a clause that ends in a colon ("The following KRS section is repealed:") runs
+    on to the list it names, up to the next bill section ("Section 146.", never a listed "Section 76-8-314,") or
+    REPEAL_LIST characters, Utah's "Section 145. Repealer. / This bill repeals: / Section 76-8-314, ..." included; a clause that adds a section right after it
+    ("SEC. 28. Section 30400 is added to the Penal Code, to read:") is part of it, so a repeal-and-add never shows as a
+    bare repeal. A law's own end date ("shall remain in effect
+    only until ..., and as of that date is repealed") is not a clause of the bill and is left out. Spans that overlap
+    are merged. D47 (2026-12-20): OH-HB-348-2025's "Section 3. That section 2923.111 of the Revised Code is hereby
+    repealed." was cut from the prompt, and both reads missed the bill's only rung act."""
+    out = []
+    for m in REPEAL_WORDS.finditer(text):
+        lo = max(0, m.start() - REPEAL_BACK)
+        heads = [h.start() for h in CLAUSE_HEAD.finditer(text, lo, m.start())] + \
+                [h.start() for h in INLINE_HEAD.finditer(text, lo, m.start())]   # a copy with no line breaks
+        heads.sort()
+        ends = [e.end() for e in CLAUSE_END.finditer(text, lo, m.start())] + \
+               [e.end() for e in LINE_END.finditer(text, lo, m.start())]   # a line ending in a full stop, even after a digit
+        start = max(heads + ends) if heads + ends else max(lo, text.rfind('\n', 0, m.start()) + 1)
+        if heads and heads[-1] < start and start - heads[-1] <= 40: start = heads[-1]   # "Sec. 39. 2019 c 244 s 1 is repealed."
+        e = re.compile(r'[.:](?=\s|$|-\]|\+\})').search(text, m.end() - (m.group(0).endswith(':')))
+        end = e.end() if e else min(len(text), m.end() + 200)
+        if SUNSET_WORDS.search(text[start:end]): continue
+        if text[end - 1] == ':':
+            nxt = LIST_END.search(text, end, end + REPEAL_LIST)
+            end = min(nxt.start() if nxt else min(len(text), end + REPEAL_LIST), _list_blank_end(text, end))
+            while end > 0 and text[end - 1].isspace(): end -= 1
+        else:
+            added = ADDED_NEXT.match(text, end)   # "SEC. 27. Section 30400 ... is repealed. SEC. 28. Section 30400 is added ..., to read:"
+            if added: end = added.end()
+        while start < end and text[start].isspace(): start += 1
+        if out and start <= out[-1][1]: out[-1] = (out[-1][0], max(out[-1][1], end))
+        else: out.append((start, end))
+    return out
+
+
+def _cut_keeping_marks(text, limit):
+    """(text, n, dropped, (shown, chars, short)): _cut_marks_only's cut, then every repeal clause (repealer_spans) that cut
+    left out is shown in its place, in order while PROTECT_MAX allows: a budget of its own on top of `limit`, so nothing
+    the marks-only cut shows is taken away. A clause is shown as whole pieces (_pieces: its lines, a line over PIECE_MAX
+    split), widened to every mark run it touches and to pieces again until nothing changes, so no mark is left open
+    (review of #2327: a one-line copy widened to the whole text; a second widening reached a +} whose {+ stayed out).
+    shown = clauses added, chars = the characters they added, short = clauses there was no room for, each in a gap line
+    "[... N characters including a repeal clause there was no room for left out ...]". When the marks-only cut already
+    shows every clause, its text comes back unchanged. D47 (2026-12-20)."""
+    out, n, dropped, kept = _cut_marks_only(text, limit)
+
+    def extra(a, b, ivs): return b - a - sum(max(0, min(b, y) - max(a, x)) for x, y in ivs)
+
+    def bare(a, b):   # the text of a..b outside the kept spans
+        out, pos = [], a
+        for x, y in sorted(kept):
+            if y <= pos or x >= b: continue
+            if x > pos: out.append(text[pos:x])
+            pos = max(pos, y)
+        if pos < b: out.append(text[pos:b])
+        return ''.join(out)
+    clauses = [c for c in repealer_spans(text) if bare(*c).strip()]
+    if not clauses: return out, n, dropped, (0, 0, 0)
+    runs, pieces = change_spans(text), _pieces(text)
+    starts = [p[0] for p in pieces]
+    import bisect
+
+    def widen(a, b):
+        while True:
+            i = max(0, bisect.bisect_right(starts, a) - 1); k = max(i, bisect.bisect_left(starts, b) - 1)
+            na, nb = min(a, pieces[i][0]), max(b, pieces[k][1])
+            for ra, rb in runs:   # a mark run the stretch touches is shown whole, never cut open
+                if ra < nb and rb > na: na, nb = min(na, ra), max(nb, rb)
+            if (na, nb) == (a, b): return a, b
+            a, b = na, nb
+    ivs, used, shown, missing = list(kept), 0, 0, []
+    for a, b in clauses:
+        a, b = widen(a, b)
+        more = extra(a, b, ivs)
+        if used + more > PROTECT_MAX: missing.append((a, b)); continue
+        ivs.append((a, b)); used += more; shown += 1
+    merged = []
+    for a, b in sorted(ivs):
+        if merged and a <= merged[-1][1]: merged[-1][1] = max(merged[-1][1], b)
+        else: merged.append([a, b])
+    res, pos, n, dropped = [], 0, 0, 0
+    for a, b in merged + [[len(text), len(text)]]:
+        if a > pos:
+            gap = text[pos:a]
+            if gap.strip():
+                has = any(ra < a and rb > pos for ra, rb in runs)
+                if any(x < a and y > pos for x, y in missing): what = 'characters including a repeal clause there was no room for left out'
+                elif has: what = 'characters left out, including change marks'
+                else: what = 'characters with no change marks left out'
+                res.append(f'\n[... {len(gap) - (0 < pos and a < len(text)):,} {what} ...]\n'); n += 1; dropped += has
+            else: res.append(gap)
+        res.append(text[a:b]); pos = max(pos, b)
+    return ''.join(res).rstrip('\n'), n, dropped, (shown, used, len(missing))
+
+
+def _whole_copy(inst, bill, root=None):
+    """(text, note, label) for the saved copy of the whole bill, uncut, or (None, why there is none, ''). The file name decides
     whose copy it is: this bill's (any naming style: ME_LD652_item19.pdf is ME-LD-652; CO-SB25-003-signed.pdf is
     CO-SB25-003; Congress's BILLS-118hjres44eh.txt is US-HJRES-44), another bill of the same state
     (shown, labelled: in Tennessee a bill and its companion share one printed document, so TN-SB-1568-2023's copy is
@@ -618,8 +761,7 @@ def full_copy(inst, bill, root=None):
     One legend everywhere (W1 2026-12-18): struck words [-...-], added words {+...+}, from HTML marks, California's
     blue italics, a PDF's drawn lines and Mississippi's [+...+]; a copy marked in its own printed style (CAPITALS,
     [brackets]) is passed through with its legend quoted (_read_copy, own_legend, D27). A copy with no marks gives way to a marked saved copy of the same bill (marked_sibling; the
-    note names both). Over FULL_MAX: repeated sections are collapsed (never one that holds a mark the earlier one does
-    not), then the copy is cut keeping its marked lines (_cut_keeping_marks)."""
+    note names both). The cut over FULL_MAX is full_copy's; official_title reads this uncut text."""
     rel = ((inst.get('provenance') or {}).get('saved_copy') or {}).get('path')
     if not rel: return None, 'no saved copy of the whole bill is on file', ''
     path = rel if os.path.isabs(rel) else os.path.join(root or SAVED_ROOT, rel)
@@ -656,16 +798,69 @@ def full_copy(inst, bill, root=None):
             elif same and _mark_kinds(stext) > kinds:
                 text, note = stext, (f'The copy on file ({name}) shows only {"added" if "{+" in text else "struck"} words; this is the same '
                                      f'version saved as {other}, which shows both struck and added words. ' + sib_note)
+    return text, label + note, label
+
+
+def full_copy(inst, bill, root=None):
+    """(text, note, label) for the saved copy of the whole bill as the prompt shows it, or (None, why there is none, '').
+    _whole_copy's text; over FULL_MAX, repeated sections are collapsed (never one that holds a mark the earlier one does
+    not), then the copy is cut keeping its marked lines and its repeal clauses (_cut_keeping_marks, D47)."""
+    text, note, label = _whole_copy(inst, bill, root)
+    if text is None: return text, note, label
+    note = note[len(label):]
     if len(text) > FULL_MAX:
         short, n = collapse_repeats(text)
         if n: text, note = short, note + f' {n} section(s) that repeat an earlier one are shown only as their differences from it.'
     if len(text) > FULL_MAX:
-        text, n, dropped = _cut_keeping_marks(text, FULL_MAX)
+        text, n, dropped, (shown, chars, short) = _cut_keeping_marks(text, FULL_MAX)
         note += (f' It is cut at {FULL_MAX:,} characters.' if not n else
                  f' It is over {FULL_MAX:,} characters: {n} stretch(es) with no change marks are left out, each shown as "[...]".' if not dropped else
                  f' It is over {FULL_MAX:,} characters: {n} stretch(es) are left out, each shown as "[...]"; {dropped} of them hold change '
                  f'marks there was no room for, so not every change is shown.')
+        if shown: note += (f' {shown} repeal clause(s) that fell in a stretch left out are shown anyway, {chars:,} characters beyond the '
+                           f'{FULL_MAX:,} (a budget of their own, at most {PROTECT_MAX:,}).')
+        if short: note += f' {short} repeal clause(s) had no room even so and are left out, each gap saying so: not every repeal is shown.'
     return text, label + note, label
+
+
+ENACTING = re.compile(r'(?i)\bthe\s+people\s+of\s+the\s+(?:state|commonwealth)\s+of\s+[^:\n]{3,150}?\s(?:do\s+)?enacts?\b|\bB\s?E\s+I\s?T\s+(?:F\s?U\s?R\s?T\s?H\s?E\s?R\s+)?E\s?N\s?A\s?C\s?T\s?E\s?D\b|\bdo(?:es)?\s+enact\b'
+                      r'|\b(?:state|commonwealth)\s+of\s+[A-Za-z ]{3,30}\s+enacts?\s*:|\benact\s*:')
+TITLE_START = re.compile(r'(?im)^[ \t]*(?:\d+[ \t]+)?(?:LONG TITLE\b|A\s+BILL\b|AN\s+ACT\b|A\s+bill\s+(?:to|for)\b|To\s+(?:amend|enact|repeal|'
+                         r'create|provide|prohibit|establish|require|modify|make|authorize|allow|permit)\b|Relating\s+to\b|CONCERNING\b)')
+TITLE_STOP = re.compile(r"(?i)LEGISLATIVE\s+COUNSEL'?S\s+DIGEST")
+TITLE_HEAD, TITLE_TAIL = 3_000, 1_000   # characters of a longer official title shown from its start and its end
+
+
+def official_title(text):
+    """The bill's official long title from the head of its copy, as one line, or '': from its first line ("To amend
+    ...", "AN ACT relating to ...", "A bill to be entitled", "CONCERNING ...", Utah's "LONG TITLE") to the line of the
+    enacting clause ("BE IT ENACTED", "do enact", "... enact:"; spaced letters too) or California's digest, both within
+    the first 20,000 characters; the title ends where the enacting clause starts, on its line too (less a "SECTION 1."
+    before it). Printed line numbers (at the start or end of at least 3 and most lines, counting up by one) are taken
+    out; Utah's lists of sections affected end their lines in chapter numbers, which stay. A title over
+    TITLE_HEAD + TITLE_TAIL characters keeps its start and end, the middle said to be left out. D47 (2026-12-20): the
+    prompt showed only LegiScan's short title of OH-HB-348-2025 ("Regards duty to carry a concealed handgun license,
+    notify police"); its official title says it repeals sec. 2923.111 "to repeal the changes made by S.B. 215"."""
+    head = (text or '')[:20_000]
+    e = ENACTING.search(head)
+    s = TITLE_START.search(head, 0, e.start()) if e else None
+    if not s: return ''
+    end = e.start()
+    last = head.rfind('\n', s.start(), end) + 1   # the enacting clause's own line: keep its words before the clause, less a section head
+    if re.fullmatch(r'[ \t]*(?:\d+[ \t]+)?(?:SECTION|Section|SEC\.|Sec\.)[ \t]*\d+\.?[ \t]*', head[last:end]): end = last
+    stop = TITLE_STOP.search(head, s.start(), end)
+    if stop: end = stop.start()
+    lines = [l for l in head[s.start():end].split('\n') if l.strip()]
+    if not lines: return ''
+    for pat in (r'^\s*(\d+)\s', r'\s(\d+)\s*$'):   # printed line numbers: on most lines, counting up by one
+        nums = [int(m.group(1)) for m in (re.search(pat, l) for l in lines) if m]
+        if len(nums) >= 3 and len(nums) >= 0.6 * len(lines) and sum(b == a + 1 for a, b in zip(nums, nums[1:])) >= 0.6 * (len(nums) - 1):
+            lines = [re.sub(pat, ' ', l) for l in lines]
+    lines = [l for l in lines if not re.fullmatch(r'\s*\d+\s*', l)]   # Florida numbers its blank lines too ("... date. 5")
+    title = re.sub(r'\s+', ' ', ' '.join(lines)).strip()
+    if len(title) > TITLE_HEAD + TITLE_TAIL:
+        title = f'{title[:TITLE_HEAD]} [... {len(title) - TITLE_HEAD - TITLE_TAIL:,} characters of the title left out ...] {title[-TITLE_TAIL:]}'
+    return title
 
 
 LEGEND_LINE = re.compile(r'(?i)\bCODING:|words (?:\W*\w+\W*){0,2}are (?:deletions|additions)|\bindicates? (?:new|deleted|matter)|\b(?:underscores|overstrikes)\W*\s+indicate')
@@ -730,7 +925,10 @@ def collapse_repeats(text):
     prints one code section up to eight times (SECTION 1, SEC. 1.1, 1.3, 1.5 for the bills it may be chaptered with,
     then SEC. 2 ... 2.5 for the version operative later): CA-AB-2629-2024's copy is 210,000 characters, and the 60,000
     cut dropped SEC. 2, whose one change (adding s. 1370.02, the new group) the readers then saw only in the digest
-    (exam of 53, 2026-12-16). Used only when the copy is over FULL_MAX; an unchanged copy is returned with n = 0."""
+    (exam of 53, 2026-12-16). Used only when the copy is over FULL_MAX; an unchanged copy is returned with n = 0. A section
+    holding a repeal clause (repealer_spans) is never collapsed: Ohio's "Section 2. That existing sections ... are hereby
+    repealed." read as a repeat of "Section 1. That sections ... be amended", and California's "SEC. 27. Section 30400 of
+    the Penal Code is repealed." as a repeat of the SEC. before it (D47, 2026-12-20)."""
     import difflib
     starts = [m.start() for m in SECTION_HEAD.finditer(text)]
     if len(starts) < 2: return text, 0
@@ -747,8 +945,8 @@ def collapse_repeats(text):
             if sm.quick_ratio() < REPEAT_MIN: continue
             r = sm.ratio()
             if r > ratio: best, ratio = j, r
-        if best is None or ratio < REPEAT_MIN or _marks_of(parts[i]) - _marks_of(parts[best]):
-            out.append(parts[i]); continue   # a mark of its own is never collapsed away (W1 2026-12-18)
+        if best is None or ratio < REPEAT_MIN or _marks_of(parts[i]) - _marks_of(parts[best]) or repealer_spans(parts[i]):
+            out.append(parts[i]); continue   # a mark of its own (W1 2026-12-18) or a repeal clause (D47) is never collapsed away
         a, b = words[best], words[i]
         lines = [f'{heads[i]} [This section repeats {heads[best]} above word for word (as passed), except:]']
         for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
@@ -1243,6 +1441,9 @@ def prompts():
         if label: faults_warn.append(f'STORE NOTE {b}: {label.split(":")[0]}')
         vals['FULL_KIND'] = (f'The whole bill, from the saved copy. {note}' if whole is not None else f'No whole-bill copy: {note}.')
         vals['FULL'] = scrub(whole) if whole is not None else '(none)'
+        # D47: the official long title, from the head of the uncut copy (the cut may leave the head out); never a companion's
+        long_title = official_title(_whole_copy(inst, b, opt('--saved-root'))[0]) if whole is not None and not label else ''
+        vals['OFFICIAL_TITLE'] = scrub(long_title) if long_title else "(not found at the head of a saved copy of this bill)"
         stats = {}
         cited, open_keys = cited_block(b, inst, store, ds, dates, xx, opt('--saved-root'), paths[b], stats=stats)
         if open_keys: unlooked.append(f'cited law not looked up for {b}: {", ".join(open_keys)}. Run cited_law.py needs / locate / prove first.')
@@ -1258,7 +1459,7 @@ def prompts():
         texts[2] = fill(reorder_template(T), {**vals, 'RULINGS': r2, 'OUT': os.path.join(out, b, 'reader-2.json')})
         why = (row.get('why') or '').strip()
         # the bill may be named only in its own section (id, title, text, the file to write): render without those
-        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
+        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'OFFICIAL_TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
         if pat.search(rest): faults.append(f'{b}: the bill is still named outside its own section ("{pat.search(rest).group(0)}")')
         # the template is ours and names no one: only what was filled in can hold a person (replay 2026-12-16: a
         # surname-only member "Read" matched the heading "# Read one bill" and refused MS-HB-786-2016)
