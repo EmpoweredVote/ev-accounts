@@ -612,14 +612,16 @@ def _cut_marks_only(text, limit):
         budget -= len(out) - limit
 
 
-REPEAL_WORDS = re.compile(r'(?i)\b(?:is|are|be)\s+(?:\d+\s+)?(?:hereby\s+(?:\d+\s+)?)?repealed\b')
+REPEAL_WORDS = re.compile(r'(?i)\b(?:is|are|be)\s+(?:\d+\s+)?(?:hereby\s+(?:\d+\s+)?)?(?:each\s+)?repealed\b|\bthis\s+(?:bill|act)\s+repeals\s*:')   # Utah: "This bill repeals:" and a list
 SUNSET_WORDS = re.compile(r'(?i)remain\s+in\s+effect|as\s+of\s+that\s+date')   # a law's own end date, not an act of the bill
 CLAUSE_HEAD = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?(?:\{\+|\[-)?[ \t]*(?:NEW SECTION\.[ \t]*(?:\+\}[ \t]*)?)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d')
 CLAUSE_END = re.compile(r'(?<![0-9A-Z])(?<!Supp)(?<!Stat)(?<!Sec)(?<!sec)(?<!Ann)(?<!Rev)(?<!No)(?<!subd)(?<!art)(?<!ch)(?<!par)[.;:](?=\s)')
 # a sentence end: never "3." nor "R.C." / "S.B." / "U.S.C.", nor an abbreviation inside a citation ("K.S.A. 2020 Supp. 21-5914")
-BLANK_LINE = re.compile(r'\n[ \t]*\n')
+LINE_END = re.compile(r'(?m)[.;:](?:-\]|\+\})*\]*(?:[ \t]+\d+)?[ \t]*\n')   # "... 2025.\n4553 (12) Section ..."
+INLINE_HEAD = re.compile(r'\b(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.[ \t]+(?=[A-Z])')   # "Section 3. That ..." inside a line
+LIST_END = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?(?:Section|SECTION|Sec\.|SEC\.)[ \t]+\d+(?:\.\d+)*\.(?=\s|$)')   # the next bill section, never a listed "Section 76-8-314,"
 ADDED_NEXT = re.compile(r'(?i)\s*(?:(?:SEC(?:TION)?\.?|Sec\.)[ \t]*\d+(?:\.\d+)*\.?\s*)?[^\n.:]{0,250}?\bis\s+(?:hereby\s+)?added\b[^.:\n]{0,200}[.:]')
-REPEAL_BACK, REPEAL_LIST = 1_500, 1_500   # characters a clause may start before its "is repealed", and a list after its colon
+REPEAL_BACK, REPEAL_LIST = 1_500, 8_000   # characters a clause may start before its "is repealed", and a list after its colon
 PROTECT_MAX = 12_000   # characters of repeal clauses shown beyond FULL_MAX when the cut left them out (D47, 2026-12-20)
 
 
@@ -627,7 +629,8 @@ def repealer_spans(text):
     """(start, end) of each clause of the text that repeals law: a sentence with "is/are/be (hereby) repealed" (a PDF's line
     numbers may sit between the words), from its section head ("Section 3.", "SEC. 2.", "Sec. 39.") or the end of the
     sentence before it, to its full stop; a clause that ends in a colon ("The following KRS section is repealed:") runs
-    on to the list it names, up to the next section head or blank line; a clause that adds a section right after it
+    on to the list it names, up to the next bill section ("Section 146.", never a listed "Section 76-8-314,") or
+    REPEAL_LIST characters, Utah's "Section 145. Repealer. / This bill repeals: / Section 76-8-314, ..." included; a clause that adds a section right after it
     ("SEC. 28. Section 30400 is added to the Penal Code, to read:") is part of it, so a repeal-and-add never shows as a
     bare repeal. A law's own end date ("shall remain in effect
     only until ..., and as of that date is repealed") is not a clause of the bill and is left out. Spans that overlap
@@ -636,16 +639,19 @@ def repealer_spans(text):
     out = []
     for m in REPEAL_WORDS.finditer(text):
         lo = max(0, m.start() - REPEAL_BACK)
-        heads = [h.start() for h in CLAUSE_HEAD.finditer(text, lo, m.start())]
-        ends = [e.end() for e in CLAUSE_END.finditer(text, lo, m.start())]
-        start = max(heads + ends) if heads + ends else text.rfind('\n', 0, lo) + 1
+        heads = [h.start() for h in CLAUSE_HEAD.finditer(text, lo, m.start())] + \
+                [h.start() for h in INLINE_HEAD.finditer(text, lo, m.start())]   # a copy with no line breaks
+        ends = [e.end() for e in CLAUSE_END.finditer(text, lo, m.start())] + \
+               [e.end() for e in LINE_END.finditer(text, lo, m.start())]   # a line ending in a full stop, even after a digit
+        start = max(heads + ends) if heads + ends else max(lo, text.rfind('\n', 0, m.start()) + 1)
         if heads and heads[-1] < start and start - heads[-1] <= 40: start = heads[-1]   # "Sec. 39. 2019 c 244 s 1 is repealed."
-        e = re.compile(r'[.:](?=\s|$|-\]|\+\})').search(text, m.end())
+        e = re.compile(r'[.:](?=\s|$|-\]|\+\})').search(text, m.end() - (m.group(0).endswith(':')))
         end = e.end() if e else min(len(text), m.end() + 200)
         if SUNSET_WORDS.search(text[start:end]): continue
         if text[end - 1] == ':':
-            nxt = [x.start() for x in (CLAUSE_HEAD.search(text, end, end + REPEAL_LIST), BLANK_LINE.search(text, end + 1, end + REPEAL_LIST)) if x]
-            end = min(nxt) if nxt else min(len(text), end + REPEAL_LIST)
+            nxt = LIST_END.search(text, end, end + REPEAL_LIST)
+            end = nxt.start() if nxt else min(len(text), end + REPEAL_LIST)
+            while end > 0 and text[end - 1].isspace(): end -= 1
         else:
             added = ADDED_NEXT.match(text, end)   # "SEC. 27. Section 30400 ... is repealed. SEC. 28. Section 30400 is added ..., to read:"
             if added: end = added.end()
@@ -655,20 +661,15 @@ def repealer_spans(text):
     return out
 
 
-def _line_edges(text, a, b):
-    """(a, b) widened to whole lines, the line break after b not included."""
-    a = text.rfind('\n', 0, a) + 1
-    e = text.find('\n', max(a, b - 1))
-    return a, (len(text) if e < 0 else e)
-
-
 def _cut_keeping_marks(text, limit):
     """(text, n, dropped, (shown, chars, short)): _cut_marks_only's cut, then every repeal clause (repealer_spans) that cut
-    left out is shown in its place, as whole lines with every mark run it touches, in order while PROTECT_MAX allows: a
-    budget of its own on top of `limit`, so nothing the marks-only cut shows is taken away. shown = clauses added,
-    chars = the characters they added, short = clauses there was no room for, each in a gap line "[... N characters
-    including a repeal clause there was no room for left out ...]". A copy whose clauses the marks-only cut already
-    shows comes back exactly as that cut made it. D47 (2026-12-20)."""
+    left out is shown in its place, in order while PROTECT_MAX allows: a budget of its own on top of `limit`, so nothing
+    the marks-only cut shows is taken away. A clause is shown as whole pieces (_pieces: its lines, a line over PIECE_MAX
+    split), widened to every mark run it touches and to pieces again until nothing changes, so no mark is left open
+    (review of #2327: a one-line copy widened to the whole text; a second widening reached a +} whose {+ stayed out).
+    shown = clauses added, chars = the characters they added, short = clauses there was no room for, each in a gap line
+    "[... N characters including a repeal clause there was no room for left out ...]". When the marks-only cut already
+    shows every clause, its text comes back unchanged. D47 (2026-12-20)."""
     out, n, dropped, kept = _cut_marks_only(text, limit)
 
     def extra(a, b, ivs): return b - a - sum(max(0, min(b, y) - max(a, x)) for x, y in ivs)
@@ -681,14 +682,23 @@ def _cut_keeping_marks(text, limit):
             pos = max(pos, y)
         if pos < b: out.append(text[pos:b])
         return ''.join(out)
-    clauses = [c for c in (_line_edges(text, *c) for c in repealer_spans(text)) if bare(*c).strip()]
+    clauses = [c for c in repealer_spans(text) if bare(*c).strip()]
     if not clauses: return out, n, dropped, (0, 0, 0)
-    runs = change_spans(text)
+    runs, pieces = change_spans(text), _pieces(text)
+    starts = [p[0] for p in pieces]
+    import bisect
+
+    def widen(a, b):
+        while True:
+            i = max(0, bisect.bisect_right(starts, a) - 1); k = max(i, bisect.bisect_left(starts, b) - 1)
+            na, nb = min(a, pieces[i][0]), max(b, pieces[k][1])
+            for ra, rb in runs:   # a mark run the stretch touches is shown whole, never cut open
+                if ra < nb and rb > na: na, nb = min(na, ra), max(nb, rb)
+            if (na, nb) == (a, b): return a, b
+            a, b = na, nb
     ivs, used, shown, missing = list(kept), 0, 0, []
     for a, b in clauses:
-        for ra, rb in runs:   # a mark run the clause touches is shown whole, never cut open
-            if ra < b and rb > a: a, b = min(a, ra), max(b, rb)
-        a, b = _line_edges(text, a, b)
+        a, b = widen(a, b)
         more = extra(a, b, ivs)
         if used + more > PROTECT_MAX: missing.append((a, b)); continue
         ivs.append((a, b)); used += more; shown += 1
@@ -782,7 +792,7 @@ def full_copy(inst, bill, root=None):
     return text, label + note, label
 
 
-ENACTING = re.compile(r'(?i)\bB\s?E\s+I\s?T\s+(?:F\s?U\s?R\s?T\s?H\s?E\s?R\s+)?E\s?N\s?A\s?C\s?T\s?E\s?D\b|\bdo(?:es)?\s+enact\b'
+ENACTING = re.compile(r'(?i)\bthe\s+people\s+of\s+the\s+(?:state|commonwealth)\s+of\s+[A-Za-z ]{3,30}?\s+(?:do\s+)?enacts?\b|\bB\s?E\s+I\s?T\s+(?:F\s?U\s?R\s?T\s?H\s?E\s?R\s+)?E\s?N\s?A\s?C\s?T\s?E\s?D\b|\bdo(?:es)?\s+enact\b'
                       r'|\b(?:state|commonwealth)\s+of\s+[A-Za-z ]{3,30}\s+enacts?\s*:|\benact\s*:')
 TITLE_START = re.compile(r'(?im)^[ \t]*(?:\d+[ \t]+)?(?:LONG TITLE\b|A\s+BILL\b|AN\s+ACT\b|A\s+bill\s+(?:to|for)\b|To\s+(?:amend|enact|repeal|'
                          r'create|provide|prohibit|establish|require|modify|make|authorize|allow|permit)\b|Relating\s+to\b|CONCERNING\b)')
@@ -794,7 +804,8 @@ def official_title(text):
     """The bill's official long title from the head of its copy, as one line, or '': from its first line ("To amend
     ...", "AN ACT relating to ...", "A bill to be entitled", "CONCERNING ...", Utah's "LONG TITLE") to the line of the
     enacting clause ("BE IT ENACTED", "do enact", "... enact:"; spaced letters too) or California's digest, both within
-    the first 20,000 characters. Printed line numbers (at the start or end of most lines, counting up by one) are taken
+    the first 20,000 characters; the title ends where the enacting clause starts, on its line too (less a "SECTION 1."
+    before it). Printed line numbers (at the start or end of at least 3 and most lines, counting up by one) are taken
     out; Utah's lists of sections affected end their lines in chapter numbers, which stay. A title over
     TITLE_HEAD + TITLE_TAIL characters keeps its start and end, the middle said to be left out. D47 (2026-12-20): the
     prompt showed only LegiScan's short title of OH-HB-348-2025 ("Regards duty to carry a concealed handgun license,
@@ -803,14 +814,16 @@ def official_title(text):
     e = ENACTING.search(head)
     s = TITLE_START.search(head, 0, e.start()) if e else None
     if not s: return ''
-    end = head.rfind('\n', 0, e.start()) + 1
+    end = e.start()
+    last = head.rfind('\n', s.start(), end) + 1   # the enacting clause's own line: keep its words before the clause, less a section head
+    if re.fullmatch(r'[ \t]*(?:\d+[ \t]+)?(?:SECTION|Section|SEC\.|Sec\.)[ \t]*\d+\.?[ \t]*', head[last:end]): end = last
     stop = TITLE_STOP.search(head, s.start(), end)
     if stop: end = stop.start()
     lines = [l for l in head[s.start():end].split('\n') if l.strip()]
     if not lines: return ''
     for pat in (r'^\s*(\d+)\s', r'\s(\d+)\s*$'):   # printed line numbers: on most lines, counting up by one
         nums = [int(m.group(1)) for m in (re.search(pat, l) for l in lines) if m]
-        if len(nums) >= 0.6 * len(lines) and sum(b == a + 1 for a, b in zip(nums, nums[1:])) >= 0.6 * (len(nums) - 1):
+        if len(nums) >= 3 and len(nums) >= 0.6 * len(lines) and sum(b == a + 1 for a, b in zip(nums, nums[1:])) >= 0.6 * (len(nums) - 1):
             lines = [re.sub(pat, ' ', l) for l in lines]
     title = re.sub(r'\s+', ' ', ' '.join(lines)).strip()
     if len(title) > TITLE_HEAD + TITLE_TAIL:

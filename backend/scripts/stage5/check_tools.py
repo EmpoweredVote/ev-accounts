@@ -3882,6 +3882,83 @@ def bill_readers_repeal_clauses_are_read_in_every_shape_and_never_collapsed(t):
     assert br.collapse_repeats(s1 + tam)[1] == 1, 'control: without its repeal clause the same section is collapsed (the test can fail)'
 
 
+UT_REPEALER = ('Section 145. Repealer.\nThis bill repeals:\nSection 76-8-314, Threatening elected officials -- "Elected official" defined.\n'
+               'Section 76-8-315, Threatening elected officials -- Penalties for assault.\nSection 146. Effective date.\nThis bill takes effect on May 1, 2024.\n')
+
+
+def _balanced(s):
+    return s.count('{+') == s.count('+}') and s.count('[-') == s.count('-]')
+
+
+@check
+def bill_readers_a_kept_repeal_clause_never_leaves_a_mark_open(t):
+    """Review of #2327 (1): the stretch kept for a repeal clause was widened to lines, then to the mark runs it touched,
+    then to lines again, and that last widening could reach the closing +} of a run whose {+ stayed in the gap: 1,907
+    {+ against 1,908 +} (review t4). Widening repeats until nothing changes; every kept stretch is balanced."""
+    br = _load_tool('bill_readers')
+    for pad in (0, 10, 30, 100):
+        pre = '\n'.join(f'line {i} [-old-] {{+new+}} text.' + 'q' * pad for i in range(3000)) + '\n'
+        text = pre + 'x {+a words\nb words+} y {+c words\nd words+} z. Section 9 is repealed.\n' + '\n'.join(f'plain {i}.' for i in range(10))
+        out, n, d, info = br._cut_keeping_marks(text, 60_000)
+        assert 'Section 9 is repealed.' in out and info[0] == 1, (pad, info)
+        stretches = re.split(r'\n\[\.\.\. [\d,]+ characters[^\n]*\.\.\.\]\n', out)
+        bad = [s[:80] for s in stretches if not _balanced(s)]
+        assert not bad, (pad, 'a kept stretch opens or closes a mark it does not hold', bad[:2])
+
+
+@check
+def bill_readers_repeal_clause_reaches_a_one_line_copy_and_a_shown_clause_is_left_alone(t):
+    """Review of #2327 (2): on a copy with no line breaks the clause was widened to the whole text, over PROTECT_MAX, and
+    left out (shown 0, short 1); and a clause the marks-only cut already showed still rebuilt the cut, whose note then said
+    it had no room. Edges are pieces (_pieces: a line over 1,000 characters is split); a shown clause leaves the cut as is."""
+    br = _load_tool('bill_readers')
+    body = ''.join(f'({i}) A licensee shall hold a [-concealed-] {{+basic+}} license {i}. ' for i in range(1500))
+    clause = 'Section 3. That section 2923.111 of the Revised Code is hereby repealed.'
+    text = body + clause + ' Section 4. The end.'
+    assert '\n' not in text and len(text) > 100_000
+    out, n, d, info = br._cut_keeping_marks(text, 60_000)
+    assert clause in out and info[0] == 1 and info[2] == 0 and info[1] <= 3_000, ('one-line copy', info, out[-300:])
+    first = clause + ' ' + body
+    old, new = br._cut_marks_only(first, 60_000), br._cut_keeping_marks(first, 60_000)
+    assert clause in old[0] and new[0] == old[0] and new[3] == (0, 0, 0), ('a shown clause rebuilt the cut', new[3])
+
+
+@check
+def official_title_reads_a_title_on_the_enacting_line_and_keeps_a_real_number(t):
+    """Review of #2327 (3, 5): the title ended at the start of the line holding the enacting clause, so a title on that
+    line came back empty; and a one- or two-line title lost a real trailing number ("Public Act 372 of 1927") to the
+    line-number strip, whose "counting up" test passes on one number. It ends at the enacting clause; the strip needs at
+    least 3 numbered lines."""
+    br = _load_tool('bill_readers')
+    got = br.official_title('AN ACT to repeal section 2923.111 of the Revised Code. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1.')
+    assert got == 'AN ACT to repeal section 2923.111 of the Revised Code.', got
+    got = br.official_title('H. B. No. 348\nTo amend section 5 and to repeal section 2923.111 of the Revised Code. BE IT ENACTED BY THE GENERAL ASSEMBLY:\nSection 1.')
+    assert got == 'To amend section 5 and to repeal section 2923.111 of the Revised Code.', got
+    got = br.official_title('HOUSE BILL 9\nAN ACT concerning firearms\nFOR the purpose of repealing a permit.\n\nSECTION 1. BE IT ENACTED BY THE GENERAL ASSEMBLY OF MARYLAND,\n')
+    assert got == 'AN ACT concerning firearms FOR the purpose of repealing a permit.', ('a section head before the enacting words is not title', got)
+    assert br.official_title('AN ACT to amend Public Act 372 of 1927\nTHE PEOPLE OF THE STATE OF MICHIGAN ENACT:\n') == 'AN ACT to amend Public Act 372 of 1927'
+    assert br.official_title('AN ACT relating to firearms; amending section 12\nBe it enacted by the Legislature:\n') == 'AN ACT relating to firearms; amending section 12'
+
+
+@check
+def repeal_clauses_read_utahs_repealer_list_and_the_gate_sees_it_on_its_own(t):
+    """Review of #2327 (4): Utah repeals by a list, "Section 145. Repealer. / This bill repeals: / Section 76-8-314, ...",
+    which REPEAL_WORDS did not read (7 gun-policy Utah bills print it); and cut_reach.py's detectors were copies of the
+    code's, so it could not see a shape the code misses. The code reads the list to the next bill section; the gate,
+    built its own way, fails on a prompt that lacks it."""
+    body = ''.join(f'(A)({i}) A licensee shall hold a [-concealed handgun-] {{+basic competency+}} license number {i}.\n' for i in range(1100))
+    P, S, T = marks_fixture(f'{t}/ut', {'XX-HB-2-2025.enrolled.txt': 'AN ACT relating to arms.\nBe it enacted:\n' + body + UT_REPEALER},
+                            {'XX-HB-2-2025': 'XX-HB-2-2025.enrolled.txt'})
+    p = run('cut_reach.py', 'XX-HB-2-2025', '--store', S, '--saved-root', f'{t}/ut', '--defects', f'{t}/none.tsv', ok=False)
+    assert p.returncode == 0 and '| ok' in p.stdout, ('the gate finds the Utah list lacking', p.stdout[-700:])
+    mr = _load_tool('cut_reach'); text = 'of the case.\n' + UT_REPEALER
+    assert any('Section 76-8-314' in c for c in mr.clauses(text)), 'the gate reads the list items on its own'
+    br = _load_tool('bill_readers')
+    got = [text[a:b] for a, b in br.repealer_spans(text)]
+    assert len(got) == 1 and got[0].startswith('Section 145. Repealer.') and 'Section 76-8-315, Threatening' in got[0] \
+        and 'Section 146' not in got[0], got
+
+
 @check
 def bill_table_refuses_deciding_words_from_another_saved_version(t):
     """Review of #2319 (5): marked_sibling may show another VERSION of the bill when the one on file has no marks; the

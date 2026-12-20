@@ -8,11 +8,12 @@ For each bill (default: the bills of the gun-policy answer key, --truth's `bill`
 (bill_readers.full_copy with no size limit), the whole-bill text the prompt shows (bill_readers.full_copy) and the prompt's official
 title line (bill_readers.official_title), and prints one row:
   bill | copy length -> shown length | repeal clauses in the copy, and how many the prompt lacks | title | verdict
-Repeal clauses and the title are found by this file's own detectors, not the code under test: a sentence with
-"is/are/be (hereby) repealed" (a law's own end date, "remain in effect ... as of that date is repealed", is not a
-clause of the bill), from the end of the sentence before it (or its section head) to its full stop; the title from its
-first line ("To amend", "AN ACT", "A bill to be entitled", ...) to the enacting clause, compared word for word with a
-copy's printed line numbers left out. A clause is kept when its words, whitespace folded, are in the shown text.
+Repeal clauses and the title are found by this file's own detectors, built apart from the code under test (see
+clauses()): each line with "repealed" (after is/are/be), "Repealer", "This bill repeals" or "This act repeals" (a law's
+own end date, "remain in effect ... as of that date is repealed", is left out), with the list below a line ending in a
+colon (Utah's "This bill repeals:"); the title from its first line ("To amend", "AN ACT", "A bill to be entitled", ...)
+to the enacting clause, compared word for word with a copy's printed line numbers left out. A clause is kept when its
+words, whitespace and printed line numbers left out, are in the shown text.
 
 Verdicts: `ok`; `loss-repeal` (a clause the copy holds is not in the prompt); `loss-title` (the copy has a title and
 neither the title line nor the shown text holds it); `no-copy`. A loss passes only when --defects (default
@@ -32,14 +33,15 @@ GH = os.path.expanduser('~/Documents/GitHub')
 TRUTH = os.path.join(GH, '.planning/research/bill-reader-calibration/truth-gun-policy.tsv')
 DEFECTS = os.path.join(HERE, 'fixtures', 'cut-reach-defects.tsv')
 
-REPEAL = re.compile(r'(?i)\b(?:is|are|be)\s+(?:\d+\s+)?(?:hereby\s+(?:\d+\s+)?)?repealed\b')
-SUNSET = re.compile(r'(?i)remain\s+in\s+effect|as\s+of\s+that\s+date')
-HEAD = re.compile(r'(?m)^[ \t]*(?:\d+[ \t]+)?(?:Section|SECTION|Sec\.|SEC\.)\s+\d')
-SENT_END = re.compile(r'[.;:](?:[ \t]+\d+)?[ \t]*\n|(?<![0-9A-Z])\.\s+(?=[A-Z])')
-STOP = re.compile(r'[.:](?:-\]|\+\})*\]?(?=\s|$)')
-ENACT = re.compile(r'(?i)\bbe\s+it\s+enacted\b|\bdo\s+enact\b|\benacts?\s*:')
-TSTART = re.compile(r'(?im)^[ \t]*(?:\d+[ \t]+)?(?:A\s+BILL\b|AN\s+ACT\b|To\s+(?:amend|enact|repeal|create|provide|prohibit|establish|require)\b'
-                    r'|relating\s+to\b|A\s+bill\s+to\s+be\s+entitled\b|CONCERNING\b)')
+# This file's own detectors, built a different way from bill_readers.repealer_spans (review of #2327: copies of the code's
+# patterns could not see a shape the code misses). They work on LINES, with a copy's printed line numbers taken off:
+# a line that carries a repeal keyword is a hit; what must reach the prompt is the hit's words around the keyword (the
+# line, or 150 characters either side in a line over 400), plus, after a line ending in a colon, the list lines below it
+# up to the next bill section ("Section 146.") or 40 lines.
+KEYWORDS = ('repealed', 'repealer', 'this bill repeals', 'this act repeals')
+END_DATE = ('remain in effect', 'as of that date')   # a law's own end date: not an act of the bill
+NUMBER_EDGE = re.compile(r'^\s*\d+\s+|\s+\d+\s*$')
+BILL_SECTION = re.compile(r'^\s*(?:section|sec\.)\s+\d+(?:\.\d+)*\.(?:\s|$)', re.I)
 
 
 def fold(s): return re.sub(r'\s+', ' ', s).strip()
@@ -47,14 +49,31 @@ def words(s): return re.sub(r'(?<!\S)\d+(?!\S)', ' ', s).split()   # printed lin
 
 
 def clauses(t):
+    """The stretches of words the prompt must hold: one per keyword hit (end dates left out), list lines included."""
+    lines = [NUMBER_EDGE.sub(' ', l) for l in t.split('\n')]
     out = []
-    for m in REPEAL.finditer(t):
-        lo = max(0, m.start() - 1200)
-        cuts = [h.start() for h in HEAD.finditer(t, lo, m.start())] + [e.end() for e in SENT_END.finditer(t, lo, m.start())]
-        start = max(cuts) if cuts else t.rfind('\n', 0, max(0, m.start() - 300)) + 1
-        e = STOP.search(t, m.end()); end = e.end() if e else min(len(t), m.end() + 200)
-        if not SUNSET.search(t[start:end]): out.append(fold(t[start:end]))
-    return out
+    for k, line in enumerate(lines):
+        low, prev = line.lower(), (lines[k - 1].lower().rstrip() if k else '')
+        split = re.match(r'\s*(?:hereby\s+)?repealed\b', low) and re.search(r'\b(?:is|are|be|hereby)$', prev)
+        hit = (re.search(r'\b(?:is|are|be)\s+(?:hereby\s+|each\s+)?repealed\b', low) or split
+               or ('repealer' in low and re.search(r'\b(?:section|sec\.)\s*\d', low))   # a "Sec. 170. REPEALERS." head, not a part title
+               or 'this bill repeals' in low or 'this act repeals' in low)
+        if not hit: continue
+        back = ' '.join(lines[max(0, k - 2):k + 1]).lower()
+        if any(w in back for w in END_DATE): continue
+        x = min(low.find(w) for w in KEYWORDS + ('repeals',) if w in low)
+        part = fold(line if len(line) <= 400 else line[max(0, x - 150):x + 150])
+        out.append(fold(lines[k - 1][-200:] + ' ' + part) if split else part)
+        if line.rstrip().endswith(':'):
+            for nxt in lines[k + 1:k + 41]:
+                if BILL_SECTION.match(nxt): break
+                if nxt.strip(): out.append(fold(nxt[:400]))
+    return [c for c in out if c]
+
+
+ENACT = re.compile(r'(?i)\bbe\s+it\s+enacted\b|\bdo\s+enact\b|\benacts?\s*:')
+TSTART = re.compile(r'(?im)^[ \t]*(?:\d+[ \t]+)?(?:A\s+BILL\b|AN\s+ACT\b|To\s+(?:amend|enact|repeal|create|provide|prohibit|establish|require)\b'
+                    r'|relating\s+to\b|A\s+bill\s+to\s+be\s+entitled\b|CONCERNING\b)')
 
 
 def title_words(t):
@@ -64,6 +83,7 @@ def title_words(t):
 
 
 def main():
+    if '--help' in sys.argv or '-h' in sys.argv: print(__doc__); return
     bills = [a for a in sys.argv[1:] if re.match(r'^[A-Z]{2}-[A-Z]', a)]
     if opt('--bills'): bills += [x for x in open(opt('--bills')).read().split() if x]
     if not bills: bills = [r['bill'] for r in csv.DictReader(open(opt('--truth', TRUTH)), delimiter='\t')]
@@ -82,7 +102,7 @@ def main():
         if u is None: print(f'{b} | no saved copy | no-copy'); n['no-copy'] = n.get('no-copy', 0) + 1; continue
         shown = br.full_copy(inst, b, root)[0]
         tline = br.official_title(u) if not label and hasattr(br, 'official_title') else ''
-        fo = fold(shown); cl = clauses(u); lost = [c for c in cl if c not in fo]
+        fo = ' '.join(words(shown)); cl = clauses(u); lost = [c for c in cl if ' '.join(words(c)) not in fo]
         tw = title_words(u); tw_s = ' '.join(tw[:-1])
         t_ok = not tw or tw_s in ' '.join(words(tline)) or tw_s in ' '.join(words(shown))
         verdicts = (['loss-repeal'] if lost else []) + ([] if t_ok else ['loss-title'])
