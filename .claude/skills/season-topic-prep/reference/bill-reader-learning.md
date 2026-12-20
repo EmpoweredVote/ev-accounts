@@ -36,8 +36,8 @@ agree and bills with identical text agree (2026-12-17 the judge gave HI-SB-416 r
 2024 on the same words); otherwise it is unsettled and the earlier answer stands. Each decision and its plain
 explanation go to `essentials.bill_rung_decisions` (CA_0751). A change reaches the bill table only after the
 impact check and Chris's yes on its signs. A finished run is never re-scored with a changed key. Review answers
-accepted in bulk from a recommendation first: they were all 15 likely corrections among 42 disputed. Tools (not
-yet in the repo): `.planning/research/bill-reader-calibration/answer-review/` (`panel.py`, `final.py`, `load.py`).
+accepted in bulk from a recommendation first: they were all 15 likely corrections among 42 disputed. Tool:
+`backend/scripts/stage5/_panel.py`, run through `checker.py panel` (1b).
 
 ### 1b. The panel decides the bills the readers could not (G0 holds)
 
@@ -48,7 +48,10 @@ in this run or in force in any table; otherwise it stays held. The next `decide`
 (on the judge's rulings), G2 and G3, like a reader answer. Panel bills are sealed, audited, scored and braked as
 their own stratum (`panel`, `before-switch-panel`), every one audited until that stratum's verdict passes at 20. Both
 readers `cannot-read` is a text fault and never goes to the panel; so is a bill whose text shows no change marks and
-has no prior law on file (G0 `text-fault`, never read: fetch its prior law, then read it). With no
+has no prior law on file (G0 `text-fault`, never read: fetch its prior law, then read it). Date a prior-law copy by
+what it prints (history lines, an edition or session label, or a match with the bill's own existing-law words), never
+by a capture or file date alone, and name that line in the file header: South Carolina's site printed Act 111 of 2024
+months after it took effect, and Maryland's `<YEAR>RS` statute files are made on varying dates. With no
 `prior-law-status.tsv` row the hold runs only in TN and SC (D38); elsewhere such a bill is read with `NO_OLD_LAW_NOTE`. Spec:
 `docs/superpowers/specs/2026-12-18-checker-panel-decides-g0-holds-design.md`.
 

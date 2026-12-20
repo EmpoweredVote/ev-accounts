@@ -298,8 +298,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Blank classes.** Coders drift between `gate` and `wording` for people whose only records widen an accepted
   list. Name that case in the coder prompt's blank-class rule.
 - **A changed reading leaves stale copies.** When a ruling, the readers or a panel changes a bill's reading, mark
-  every `coder-notes.md` line and earlier answer naming the bill `SUPERSEDED` (or confirm it) before any re-code.
-  In 2026-12 a stale line blanked two people the new reading seats, and a reader followed an answer older than a ruling.
+  every `coder-notes.md` line and earlier answer naming the bill `SUPERSEDED` (or confirm it), and drop it from ruling
+  examples, before any re-code. In 2026-12 a stale line blanked two people the new reading seats, and a reader
+  followed an answer older than a ruling.
 - **Two rulings, one act.** When two active rulings could both decide one act (a permit repeal in a bill that also
   adds a ban: the two-way ruling or the permit-drop ruling), write down once which wins. Otherwise readers cite one
   and the precedent gate holds on the other (two Wisconsin bills, 2026-12-17).
