@@ -393,3 +393,23 @@ python3 -I scripts/stage5/shadow.py verify --root $X
   `exam.json` before any reader ran; the running score before it says "NOT A VERDICT".
 - First live run (gun-policy truth bills, 2026-12-15): `.planning/research/cited-law/RESULTS.md`; limits met are in
   the spec's "Limits and what we tried".
+
+## Ladder health after every batch (2026-12-21, STAGE5.md §5a)
+
+```bash
+npx tsx scripts/stage5/ladder-health.ts --profile <abs stage5>/topic-profile.json --batch <label> --batch-units state:xx --append --file
+npx tsx scripts/stage5/ladder-health.ts --profile <abs stage5>/topic-profile.json --backfill --append   # once, to start a topic's trend file
+```
+
+- Reads codes, roster, every `bill-table-<xx>.json`, the store's findings and instruments, and `one-person-cases.tsv`;
+  no database, no model. Logic and bars: `scripts/lib/stage5LadderHealth.ts` (tests beside it).
+- Conflicts read the ladder's two sides from the profile's `sides`, never an assumed middle rung. Each person's Yes acts
+  are read as `record-script.ts` reads them (vote gates, a sponsorship's multi-subject or near-unanimous gate,
+  `per_vote.votes`, a Yea against the bill).
+- Every person scanned is in `<stage5>/ladder-health/<date>-<batch>-people.tsv` with the verdict and reason.
+- Exit 0 healthy, 3 failed codes, 4 a ruled bar (the item blocks the topic), 5 proposed bars only (the item blocks
+  nothing), 1 bad input. `--file` files the proposal and the waiting item only when a bar is crossed.
+- `--backfill` orders the units by their first code and writes one cumulative row each, from TODAY's codes and tables:
+  it shows how the topic's units add up, not what the measure would have said on the day.
+- Controls (planted conflict, planted misfit, planted seat against the record, the D64 Mississippi rows):
+  `.planning/research/ladder-health-2026-12-21/controls/run_controls.py`.

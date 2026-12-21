@@ -339,7 +339,7 @@ python3 -I scripts/stage5/one_person.py add --stage5 <stage5> --person <politici
   disagrees with the saved one, the voting-rights rung-5 kind; add by hand). **Not a hold:**
   `summary-checkers-disagree` (added by `summary-write.ts`; the summary is withheld instead, the seat stands). Any
   other cause holds too, with a warning: use the three keys above.
-- **At the end of each state, before the lessons step:** `one_person.py group --stage5 <stage5>`. It writes
+- **At the end of each state, before the lessons step:** the ladder-health step (§5a), then `one_person.py group --stage5 <stage5>`. It writes
   `one-person-cases.md` (the group with the most people first; a group counts people, not rows) and, for each group of
   3 or more people with no proposal yet (id `one-person.<topic>.<cause>`), prints the `npm run rulings -- propose`
   command. Replace every `<SESSION WRITES ...>` (propose refuses one left in) and run it; it goes to Chris as a
@@ -383,10 +383,51 @@ drawing); the rest of the unit follows once the check passes. 🛑 Over the bar,
 "How to ask for a ruling"): fix the rungs first (back to Stage 2, or a split), or carry on, with the split, the
 themes and the cases that show why. It blocks the topic's coding and writes; searching goes on.
 
+### 5a. Ladder health after EVERY batch (Chris Andrews, 2026-12-21)
+
+**A settled ladder is provisional.** The early check runs once, but each new state brings bills the ladder was not
+tested on. After every batch (each state's codes, and each bill-table change that re-codes people: a settle, a
+re-read, an answer-key alignment), run, from `backend/`:
+
+```bash
+npx tsx scripts/stage5/ladder-health.ts --profile <abs stage5>/topic-profile.json --batch <xx or table-xx-<why>> --batch-units state:xx --append --file
+```
+
+No database, no model; about 5 seconds for 5,000 people. It reads the roster, every code, every `bill-table-<xx>.json`,
+the store's findings and instruments, and `one-person-cases.tsv`. It measures the whole topic so far AND the batch's
+own units alone (`--batch-units`; a bad state is not diluted by the states before it), appends one dated row to
+`<stage5>/ladder-health.tsv` (the trend), and writes `<stage5>/ladder-health/<date>-<batch>.md` with a `-people.tsv` that
+lists **every person scanned with the verdict and the reason** (ids only).
+
+- **a. Unplaced** — the early check's measure, unchanged (nay-only and gate apart, ruled bar 1 in 5).
+- **b. Conflicts** — people whose counted Yes acts (as the record script counts them: gates, `per_vote`, a Yea against
+  the bill) sit on both sides of the profile's `sides`. Never an assumed middle: gun-policy splits 3|4, voting-rights
+  2|3. A pair of the two rungs next to the split is *adjacent*, any other pair *hard*. Topic rulings reconcile named
+  pairs (gun-policy: the licence rule, the court-singled-out ruling, ruling D), so the report splits conflicts into
+  *reconciled* (the code seated them) and *unresolved* (two-sided doesn't fit, held): the unresolved ones are the
+  people a rung change might seat. Also counted: a seat on the other side from a one-sided record.
+- **c. Nuance drift** — per table: null rows by the theme of their `why` (two-way, direction only, broad bill, restated,
+  off-question, other; the profile's `triage.no_rung_kinds` count as off-question); and the **gap-only people**, whose
+  only Yes acts are on two-way, direction-only or unthemed null rows. The report lists the null rows behind them, most
+  people first: read those rows first. A misread row is the D64 kind of fault (two Mississippi rows read as restated
+  law left 7 people unplaced); a real gap is a rung question.
+- **d. Bars and the trend.** Ruled: unplaced over 1 in 5, a theme over 1 in 10 (with `--themes`). **Proposed for Chris
+  (2026-12-21, not ruled):** topic — both-sides records over 1 in 20, unresolved over 1 in 50, gap-only people over 1 in
+  20, or the gap share of Yes acts up 10 points on the first row; one batch alone (30+ people with evidence, 5+ people
+  per count) — unplaced over 1 in 5, unresolved over 1 in 10, gap-only over 1 in 10.
+
+Any bar crossed: `--file` writes `<date>-<batch>-proposal.md` (one question per bar, SKILL.md "How to ask for a
+ruling"; fill each `<SESSION WRITES …>` from the cases) and a `decision` item on the waiting list. **Exit 4** = a ruled bar:
+the item blocks the topic, exactly as the early check does. **Exit 5** = proposed bars only: the item blocks nothing
+and coding goes on until Chris rules those bars. Exit 3 = some codes failed their check. Blind spots are printed, never
+read as zero: a unit with Yes acts and no bill table (the states coded before tables) cannot show conflicts or drift.
+Measured 2026-12-21: `.planning/research/ladder-health-2026-12-21/RESULTS.md`.
+
 ### 6. Full report
 
 When every unit is coded, run the report without `--units` and without `--early`, to `stage5/report.md`, with a
-fresh theme pass over all the notes. Add the plain recommendation: ship the rungs as they are, fix them (with the
+fresh theme pass over all the notes, and §5a once more with `--themes` (the conflicts, the drift and the trend file
+go into the recommendation). Add the plain recommendation: ship the rungs as they are, fix them (with the
 cases), or split the topic. 📋 Monday step (SKILL.md), stage `5`.
 
 ### 7. Write and show (after the early check passes)
