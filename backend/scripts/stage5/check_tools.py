@@ -3259,6 +3259,25 @@ def an_ordered_folder_brakes_on_two_misses_after_place_20(t):
 
 
 @check
+def an_ordered_folder_brake_sorts_by_place_not_audit_time(t):
+    """PR #2340 review: with two windows, a sort by audit time in the ordered branch still braked on the other
+    fixtures, so the run-order sort was untested. Here the two sorts disagree: 22 answered bills, misses at places 10
+    and 15, miss A audited first and miss B last. By time, A is the only miss in the first 20 and B the only one in
+    the last 20: no brake. In run order both are in the first 20: the brake fires."""
+    A, B = WRONG2; readers = [f'XX-HB-{200 + i}-2025' for i in range(20)] + list(WRONG2)
+    seed = next(n for n in range(1, 10**6) if [drawn(n, readers).index(w) for w in WRONG2] == [9, 14])
+    when = lambda b: '2026-01-01T00:00:00Z' if b == A else '2026-01-03T00:00:00Z' if b == B else '2026-01-02T00:00:00Z'
+    P, T, X, D = order_folder(t, seed, readers, at=when)
+    q = run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    rows = list(csv.DictReader(open(f'{X}/answered.tsv'), delimiter='\t'))
+    place = {r['bill']: int(r['place']) for r in rows}; by_time = [r['bill'] for r in sorted(rows, key=lambda r: r['answered_at'])]
+    assert len(rows) == 22 and (place[A], place[B]) == (10, 15), place
+    assert by_time[0] == A and by_time[-1] == B and A not in by_time[-20:] and B not in by_time[:20], 'the setup holds: by time A is only in the first 20, B only in the last 20'
+    assert 'NOT PASSED (18/20)' in q.stdout and 'BRAKE (readers)' in q.stdout, f'both misses are in the first 20 places: the brake fires\n{q.stdout}'
+    ck = ck_module(); assert ck.brake(X, 'readers'), 'brake() sorts an ordered folder by place'
+
+
+@check
 def a_judge_read_with_no_usable_rung_is_asked_twice_more(t):
     """Review item 5: a judge read answering ask-chris or cannot-read (the judge prompt allows neither) is a failed
     read. It is asked again, at most twice more, each try kept in the file; only a third unusable answer makes the read
