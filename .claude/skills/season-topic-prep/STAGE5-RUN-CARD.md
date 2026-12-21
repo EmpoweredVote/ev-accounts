@@ -55,7 +55,7 @@ A topic with no control groups (no skip rule) runs 1 search, 2 code, 3 check ins
 | Exit | Where | Stop | What you do |
 |---|---|---|---|
 | 4 | 1 record | the standing check failed (a blind Opus code differs from the script's) | Code every script person with Opus; a `fault` item shows both codes. No stop. |
-| 10 | any split | codes sent back | `run_state.py … --round sb1` (a new name each round); never code by hand. Then `--from <next>`. |
+| 10 | any split | codes sent back | `run_state.py … --round sb1` (a new name each round; a round cut off part way: re-run its name to get `owed-ids.txt`, then `--ids` it); never code by hand. Then `--from <next>`. |
 | 10 | 3 / 4 search | the import refused search files | Fix the file or brief the person again; import; `--from 4`. |
 | 4 | 6 adopt | a control person changed | Search and code the people in `reopened.tsv`; run adopt again; a report line. No stop. |
 | 4 | 7 check | the early check is over its bar | A ladder proposal with the split, the themes and one recommendation. The topic's coding and writes wait; searching goes on. |

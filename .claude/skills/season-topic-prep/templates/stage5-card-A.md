@@ -144,7 +144,8 @@ and roll calls come from the legislature profile's hosts.
    One the reader cannot open is a `fault` item (`waiting.py add --kind fault --blocks step`).
 2. Does every core-bill vote of an in-scope person carry a chamber, a date and a tally? List any without.
 
-**A6. Hand-over, then stop 1 (only when not calibrated).** Write `{{S}}/{{xx}}/HANDOVER-A.md` (ten parts, below).
+**A6. Hand-over, then stop 1 (only when not calibrated).** Write `{{S}}/{{xx}}/HANDOVER-A.md`, one page in the ten
+parts of `{{SKILL}}/templates/stage5-handover-A.md`.
 🛑 **Stop 1:** show the questions. On the answers (or Chris's answer to a list item): write each one word for word under `## {{STATE}} notes {state:{{xx}}}`
 in `{{S}}/coder-notes.md` (never in `coder-rulings.md`: it is generated, and a hand edit there is refused), naming
 every person a ruling is about; then rebuild the sheet with `npm run rulings --prefix backend -- build --coder-sheet {{S}} --topic {{TOPIC}}`.
@@ -160,21 +161,3 @@ only: no topic, no rung, no person. Commit it with the store files, by pathspec.
 python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --leg A \
   $(python3 -I scripts/stage5/leg.py sessions --profile {{PROFILE}} --state {{xx}})
 ```
-
-## HANDOVER-A.md — ten parts, one page
-
-1. Header: state, topic, season id, revision id, codebook; start and end (UTC); lease and expiry; worktree, branch,
-   commits.
-2. Usage: this session's transcript path and every wave folder it ran.
-3. Roster: counts by scope, people leaving, close races, the two files of step A1.
-4. Bills, with counts: scanned, core, sponsor candidates, triage fill / stub / skip, re-file trim, final core,
-   texts filled and missing.
-5. Name fixes: each lead fixed (map row or name override) and each refused, from `idmap-leads-{{xx}}.tsv`.
-6. Bill table: path, `check` result, flagged, settled by earlier rulings, cited law (needs, proven, reused, not
-   found, and any `GUARD`), settled by the readers, list items filed,
-   the runner's answers word for word with the date, every `per_vote` entry.
-7. Legislature quirks: "see `{{LEG_PATH}}`", plus only what is new or changed since it was verified, and the result
-   of the two probes in A5b.
-8. Open items.
-9. Checks passed.
-10. Session B's card: `{{CARD_B}}`.

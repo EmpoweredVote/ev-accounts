@@ -24,7 +24,9 @@ Each bill is one file: `{{BILLS_DIR}}/<ID>.json`, with `title` and `operative_te
 only the title. A bill whose official copy shows its changes also names a second file on its line below: the
 paragraphs of that copy that carry change marks, with one paragraph either side. Struck words show as `[-like this-]`
 and added words as `{+like this+}`. Read it too: the operative text often drops the marks, so a word the bill adds
-or strikes may show only there. A struck word is not law once the bill passes. The bills are:
+or strikes may show only there. A struck word is not law once the bill passes. Read only the files this prompt
+names. Do not open any other bill table (`bill-table-*.json`) or another state's files: a reading comes from the
+bill's own text. The bills are:
 
 {{BILL_IDS}}
 

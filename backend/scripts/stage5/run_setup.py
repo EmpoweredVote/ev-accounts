@@ -96,6 +96,19 @@ def plant_number(fill_path, texts_dir, out_dir):
     return None
 
 
+def set_aside(roster):
+    """Move a roster file and its .gaps.tsv out of the way before topic:stage5-roster writes them again: that tool refuses
+    a file that exists, so a same-day re-run of the roster step stopped (2026-12-21, live-audit prep). Each goes to the
+    first free <file>.prev, .prev2, ..., so no earlier copy is lost. Returns the paths moved to."""
+    moved = []
+    for f in (roster, re.sub(r'(\.tsv)?$', '.gaps.tsv', roster, count=1)):
+        if not os.path.exists(f): continue
+        n = 1
+        while os.path.exists(f + ('.prev' if n == 1 else f'.prev{n}')): n += 1
+        dest = f + ('.prev' if n == 1 else f'.prev{n}'); os.replace(f, dest); moved.append(dest)
+    return moved
+
+
 class Run:
     def __init__(self):
         self.path = os.path.abspath(opt('--profile', required=True, usage=USAGE)); self.prof = load_profile(self.path)
@@ -143,7 +156,7 @@ class Run:
     # --- the steps -----------------------------------------------------------------------------------------------
     def s1(self):
         S, xx, M = self.S, self.xx, self.M; fresh = f'{M}/roster-{self.date}.tsv'
-        if not self.dry: os.makedirs(f'{M}/results', exist_ok=True)
+        if not self.dry: os.makedirs(f'{M}/results', exist_ok=True); set_aside(fresh)
         self.sh(f'npm run topic:stage5-roster --prefix . -- --topic {self.topic} --out {fresh}')
         self.sh(f'npx tsx scripts/stage5/results-scope-data.ts --state {self.XX} --state-name "{self.name}" --roster {fresh} --out {M}/results --year {self.date[:4]}')
         hints = f'{M}/scope-hints.json'; el = opt('--election')
@@ -294,7 +307,7 @@ class Run:
         S, M = self.S, self.M; fresh = f'{M}/roster-{self.date}.tsv'; sql = f'{M}/done.sql'
         if not self.dry:
             os.makedirs(M, exist_ok=True)
-            if os.path.exists(fresh): os.replace(fresh, fresh + '.prev')   # topic:stage5-roster refuses a file that exists
+            set_aside(fresh)   # topic:stage5-roster refuses a file that exists
             cfg = f'{S}/coder-config.json'
             if not os.path.exists(cfg): raise Stop(2, f'{cfg} is missing: the draft season\'s id comes from it')
             season = json.load(open(cfg)).get('season_id')

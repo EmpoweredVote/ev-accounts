@@ -284,6 +284,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   (`<s>`/`<u>`, `[- -]`/`{+ +}`, `.pdf.marks.json`) before calling a bill a text fault. The bill-table prompt names
   each bill's marked excerpt (`<wave>/marked/<id>.txt`) beside its store file. Quote an old fee or term from marked text, the enacting act or the fiscal note
   before calling it cut, raised or ended (2026-12-18: a Tennessee renewal fee rulings called ended was $0).
+  A new section printed with no marks beside an unchanged old one is not a restatement until it is compared clause by
+  clause with the old law; a marked sister bill proves nothing about it (MS-HB-1418-2022, 2026-12-21). For each new
+  state, open one real amended bill before any read and confirm the text step keeps both added and struck marks
+  (Michigan prints added words in bold, and 11 texts lost them, 2026-12-21).
 - **Read a vote on the version voted on.** An amendment can add or strike the topic's text between printer's
   numbers. PA SB 224 PN 1171 and PA SB 1 PN 385 passed the House after their voter-ID text was struck, and the store
   said they carried it (#1289). Check the journal for the version and for separate votes on the topic part
@@ -300,7 +304,8 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **A changed reading leaves stale copies.** When a ruling, the readers or a panel changes a bill's reading, mark
   every `coder-notes.md` line and earlier answer naming the bill `SUPERSEDED` (or confirm it), and drop it from ruling
   examples, before any re-code. In 2026-12 a stale line blanked two people the new reading seats, and a reader
-  followed an answer older than a ruling.
+  followed an answer older than a ruling. The other way too: before adding a ruling example, check every key row the
+  ruling already names against it, on official text (2026-12-21: a new example pulled two key rows to the wrong rung).
 - **Two rulings, one act.** When two active rulings could both decide one act (a permit repeal in a bill that also
   adds a ban: the two-way ruling or the permit-drop ruling), write down once which wins. Otherwise readers cite one
   and the precedent gate holds on the other (two Wisconsin bills, 2026-12-17).
