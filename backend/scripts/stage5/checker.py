@@ -633,9 +633,22 @@ def route_of(stratum): return 'panel' if stratum in PANEL_STRATA else 'readers'
 def brake(X, route='readers'):
     """The reason apply must hold every bill of `route` (readers | panel), or None: BRAKE_MISSES misses among the
     route's last BRAKE_WINDOW answered spot-checks (or canaries), while any of those misses lacks a lesson or a fix
-    commit in misses.tsv (spec 5.2; a panel miss brakes only panel decisions, spec 2026-12-18)."""
-    answered = sorted(_tsv(os.path.join(X, ANSWERED[route])), key=lambda r: r['answered_at'])[-BRAKE_WINDOW:]
-    missed = {r['bill'] for r in answered if r['right'] != 'yes'}
+    commit in misses.tsv (spec 5.2; a panel miss brakes only panel decisions, spec 2026-12-18). In a folder with a
+    recorded run order the spot-checks are read in run order: its first and its last BRAKE_WINDOW places."""
+    rows = _tsv(os.path.join(X, ANSWERED[route])); f = os.path.join(X, 'exam.json')
+    if os.path.exists(f) and ordered(json.load(open(f))):
+        # A recorded run order (decision 2026-12-21, PR #2340): read the answers in run order, the places score-order
+        # scores, never by audit time. Two misses at early places audited before 20 later answers fell out of a
+        # time window, and audit times tie to the second in a real run. The first 20 places (the verdict's) and the
+        # last 20 each brake on their own, so a miss after place 20 still counts.
+        rows = sorted(rows, key=lambda r: int(r.get('place') or 0))   # stable: file order (run order) for an old file
+        for win in (rows[:BRAKE_WINDOW], rows[-BRAKE_WINDOW:]):
+            why = _brake_open(X, 'spot-check misses', {r['bill'] for r in win if r['right'] != 'yes'}, route)
+            if why: return why
+        missed = set()
+    else:
+        answered = sorted(rows, key=lambda r: r['answered_at'])[-BRAKE_WINDOW:]
+        missed = {r['bill'] for r in answered if r['right'] != 'yes'}
     canaries = sorted([r for r in _tsv(os.path.join(X, 'canaries.tsv')) if (r.get('route') or 'readers') == route],
                       key=lambda r: r['at'])[-BRAKE_WINDOW:]   # spec 2026-12-17 part B
     wrong = {r['bill'] for r in canaries if r['result'] == 'wrong'}
@@ -882,11 +895,11 @@ def spot_score_order(X, entries):
                 fh.write(f'{route}\t{p}\t{b}\t{"|".join(given)}\t{a or st}\t{res}\n')
                 print(f'{route} {p:>3} {b} {"|".join(given) or "-"} audit {a or st}: {res}')
                 if res == 'waiting': continue
-                answered.append({'bill': b, 'answered_at': at.get(b, ''), 'right': 'yes' if res == 'right' else 'no'})
+                answered.append({'bill': b, 'answered_at': at.get(b, ''), 'right': 'yes' if res == 'right' else 'no', 'place': p})
                 if res != 'right': new.append({'bill': b, 'checker': [g for g in given if g != a][-1] if a else given[-1], 'reference': a or 'unsettled',
                                                'answered_at': at.get(b, ''), 'lesson': '', 'fix': '', 'route': route})
             with open(os.path.join(X, ANSWERED[route]), 'w') as af:
-                af.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in answered))
+                af.write('bill\tanswered_at\tright\tplace\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\t{r["place"]}\n' for r in answered))   # place: brake reads run order
     _write_misses(X, misses_add(misses, new))
     for route, rows in pos.items():
         if not rows: continue
