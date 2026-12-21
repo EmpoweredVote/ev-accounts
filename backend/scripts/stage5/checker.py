@@ -266,7 +266,14 @@ def item_for(d, b, tpath, folder):
 
 SPOT_CHECKPOINT, SPOT_PASS, BRAKE_WINDOW, BRAKE_MISSES = 20, 19, 20, 2
 AUDIT_MODELS = ['openai/gpt-6.2-sol', 'x-ai/grok-4.7', 'z-ai/glm-5.3']   # spec 2026-12-17: three vendors, none G3's
-AUDIT_PANEL_TOKENS, AUDIT_JUDGE_TOKENS = 35_000, 150_000   # per bill: one outside model at most; one Opus judge read
+AUDIT_PANEL_TOKENS, AUDIT_JUDGE_TOKENS = 35_000, 150_000   # per bill: one outside model at most; one judge read
+# 2026-12-21 (D66, charter: no company both decides and checks or audits the same bill): the audit judge is an outside
+# model through OpenRouter, chosen per bill in this order: the first whose company neither decided, G3-checked nor
+# panel-judged the bill reads twice (opposite orders); the next such company gives the one tiebreak read.
+AUDIT_JUDGE_MODELS = ['openai/gpt-6.2-sol', 'x-ai/grok-4.7', 'z-ai/glm-5.3']
+READER_COMPANY = PANEL_JUDGE_COMPANY = 'anthropic'   # the readers and the panel judge are Opus wave agents
+OLD_JUDGE = 'opus'   # an audit exam written before 2026-12-21 names no judge: its judge was an Opus wave
+AUDIT_SEED = 20261217
 
 
 def audit_exam(X, topic):
@@ -277,7 +284,7 @@ def audit_exam(X, topic):
         if _tsv(os.path.join(X, 'answered.tsv')):   # m15, fixed 2026-12-18: never change the reference of a folder midway
             die(f'{X}: answered.tsv holds spot-checks scored against Chris\'s answers; the audit is not its truth source. '
                 f'Use a new --spot-root for audited runs.')
-        e = {**e, 'truth': 'audit', 'audit_models': AUDIT_MODELS, 'audit_bar': {'checkpoint': SPOT_CHECKPOINT, 'pass_at': SPOT_PASS},
+        e = {**e, 'truth': 'audit', 'audit_models': AUDIT_MODELS, 'audit_judges': AUDIT_JUDGE_MODELS, 'audit_bar': {'checkpoint': SPOT_CHECKPOINT, 'pass_at': SPOT_PASS},
              'audit_note': 'spec 2026-12-17: an outside panel and a twice-read judge replace the sheet Chris answered; written before the first audit'}
         json.dump(e, open(os.path.join(X, 'exam.json'), 'w'), indent=1)
     # every third model a sealed decision used, not only the default (m16, fixed 2026-12-18)
@@ -291,12 +298,98 @@ def audit_exam(X, topic):
             f'the audit would grade G3 with G3')
     deciders = {}   # spec 2026-12-18: a company that decided a sealed bill on the panel never audits it
     for f in glob.glob(os.path.join(X, 'sealed', '*', 'decision*.json')):
-        for m in ((json.load(open(f)).get('panel') or {}).get('models') or []): deciders.setdefault(m.split('/')[0], set()).add(os.path.basename(os.path.dirname(f)))
+        b = os.path.basename(os.path.dirname(f)); deciders.setdefault(READER_COMPANY, set()).add(b)   # the readers (2026-12-21)
+        for m in ((json.load(open(f)).get('panel') or {}).get('models') or []): deciders.setdefault(m.split('/')[0], set()).add(b)
     both = sorted({m.split('/')[0] for m in e['audit_models']} & set(deciders))
     if e['truth'] == 'audit' and both:
-        die(f'audit company {", ".join(both)} also decided sealed bill(s) on the panel '
+        die(f'audit company {", ".join(both)} also decided sealed bill(s) (readers or panel) '
             f'({", ".join(sorted(set().union(*(deciders[c] for c in both))))}): the audit would grade the panel with the panel')
     return e
+
+
+def bill_deciders(decisions):
+    """{company: [roles]} of every company that decided, G3-checked or panel-judged a sealed bill, over its decision
+    records (decision.json and any reseal's decision-<n>.json): the readers (Opus), G3's model as asked and as
+    answered, each panel deciding model, and the panel judge (Opus) when the panel decided."""
+    import _panel
+    out = {READER_COMPANY: {'readers'}}
+    for d in decisions:
+        g = d.get('g3') or {}
+        for m in (g.get('model_asked'), g.get('model')):
+            if m: out.setdefault(_panel.company(m), set()).add('G3')
+        pn = d.get('panel') or {}
+        for m in pn.get('models') or []: out.setdefault(_panel.company(m), set()).add('panel')
+        if d.get('decided_by') == 'panel' or pn:
+            out.setdefault(_panel.company(pn.get('judge_model') or PANEL_JUDGE_COMPANY), set()).add('panel judge')
+    return {c: sorted(r) for c, r in out.items()}
+
+
+def judge_pick(judges, deciders):
+    """The judge models in `judges`' order whose company is not in `deciders`, one per company: [judge, tiebreak, ...]."""
+    import _panel
+    out, seen = [], set()
+    for m in judges:
+        c = _panel.company(m)
+        if c in deciders or c in seen: continue
+        out.append(m); seen.add(c)
+    return out
+
+
+def audit_judges(X, e):
+    """{bill: (judge, tiebreak judge)} for every sealed bill in X, from exam.json's audit_judges (an exam that names
+    none was judged by Opus). Refused, naming each bill (exit 2), when a bill has no eligible judge or no eligible
+    tiebreak judge, or when a judge file already on disk (audit/<bill>/judge-*.json, tiebreak.json) was answered by a
+    company that decided, G3-checked or panel-judged the bill (2026-12-21, D66)."""
+    import _panel, shadow
+    judges = e.get('audit_judges') or [OLD_JUDGE]; out, bad = {}, []
+    for b in sorted(shadow.sealed_bills(shadow.ledger(X)) if os.path.exists(os.path.join(X, 'ledger.jsonl')) else {}):
+        recs = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(X, 'sealed', b, 'decision*.json')))]
+        dec = bill_deciders(recs); who = '; '.join(f'{c} ({", ".join(r)})' for c, r in sorted(dec.items()))
+        pick = judge_pick(judges, dec)
+        if not pick: bad.append(f'{b}: no eligible audit judge: every judge in {", ".join(judges)} shares a company with a decider ({who})'); continue
+        if len(pick) < 2: bad.append(f'{b}: no eligible tiebreak judge: only {pick[0]} is outside the deciders ({who})'); continue
+        for f in sorted(glob.glob(os.path.join(X, 'audit', b, 'judge-*.json')) + glob.glob(os.path.join(X, 'audit', b, 'tiebreak.json'))):
+            try: m = (json.load(open(f)) or {}).get('model')
+            except (ValueError, AttributeError): m = None
+            if m and _panel.company(m) in dec:
+                bad.append(f'{b}: {os.path.basename(f)} was answered by {m}, a company that decided the bill ({who})')
+        out[b] = (pick[0], pick[1])
+    if bad: die('the audit judge must be a company that did not decide, G3-check or panel-judge the bill (charter; D66):\n  '
+                + '\n  '.join(bad) + '\nNothing asked.')
+    return out
+
+
+def audit_outcome(last, tiebreak):
+    """(status, answer) of one sealed bill's audit: (None, None) not audited; ('decided', a) both judge reads (and the
+    twins) agreed; ('waiting', None) unsettled with no tiebreak read yet; ('tiebreak', a) the one tiebreak read matched
+    one of the two judge reads; ('unsettled', None) the tiebreak matched neither: the bill counts as NOT right
+    (2026-12-21, D66: a split keeps its place, it is never skipped)."""
+    import _panel
+    if not last: return None, None
+    if last.get('status') == 'decided': return 'decided', last.get('answer')
+    if not tiebreak: return 'waiting', None
+    a = _panel.norm(tiebreak.get('answer'))
+    if a and a in [_panel.norm(r) for r in tiebreak.get('reads') or []]: return 'tiebreak', a
+    return 'unsettled', None
+
+
+def audit_outcomes(entries, bills):
+    """{bill: (status, answer)} for `bills` from the ledger: each bill's last audit row (a reopened twin's wins, m13)
+    and its tiebreak row; a bill settled by its tiebreak whose identical-text twin did not end on the same answer is
+    unsettled (still waiting when the twin waits), as _panel.settle treats twins."""
+    last, tb = {}, {}
+    for e in entries:
+        if e.get('kind') == 'audit': last[e['bill']] = e
+        elif e.get('kind') == 'audit-tiebreak': tb.setdefault(e['bill'], e)   # exactly one tiebreak read counts
+    out = {b: audit_outcome(last.get(b), tb.get(b)) for b in set(bills) | set(last)}
+    final = dict(out)
+    for b, (st, a) in out.items():
+        if st != 'tiebreak': continue
+        for o in tb[b].get('twins') or []:
+            ost, oa = out.get(o, (None, None))
+            if ost == 'waiting' or ost is None: final[b] = ('waiting', None); break
+            if oa != a: final[b] = ('unsettled', None); break
+    return {b: final[b] for b in bills}
 
 
 @functools.lru_cache(maxsize=None)
@@ -332,13 +425,38 @@ def audit_twins(bills, store, saved_root=None):
     return same_text_twins(by.values(), paths, saved_root)
 
 
+def _judge_read(f, prompt, model, key, b, spent):
+    """One OpenRouter judge read saved at f: a saved answer is reused, a saved error asked again (never skipped)."""
+    import _panel
+    r = json.load(open(f)) if os.path.exists(f) else {}
+    if key and (not r or r.get('error')):
+        r = _openrouter.ask(prompt, model, AUDIT_SEED, key, bill=b, rungs=_panel.RUNGS); json.dump(r, open(f, 'w'), indent=1)
+        spent[0] += sum(v or 0 for v in (r.get('usage') or {}).values()); spent[1] += float(r.get('cost') or 0)
+    return r
+
+
+def _read_json(f):
+    try: x = json.load(open(f))
+    except (OSError, ValueError): return None
+    return x if isinstance(x, dict) else None
+
+
 def spot_audit(X, prof, entries, tables):
+    """spot audit prepare|load|tiebreak (spec 2026-12-17; judge and tiebreak 2026-12-21, D66).
+    prepare   each sealed bill not audited yet: the three outside models read the blind prompt (saved answers reused,
+              an error asked again), then the bill's judge (audit_judges: never a deciding company) reads every opinion
+              twice through OpenRouter, in opposite orders: audit/<bill>/judge-{1,2}.json. --no-models asks nobody and
+              writes the prompts only.
+    load      each bill with two usable judge reads: _panel.settle (both reads and every identical-text bill agree), one
+              audit row in the ledger; an earlier twin that now reads otherwise is reopened (m13).
+    tiebreak  each bill whose last audit row is unsettled gets exactly one read by its tiebreak judge (the next
+              eligible company), on the first judge prompt; an audit-tiebreak row records it. audit_outcome reads it."""
     import shadow, _panel
     what = sys.argv[3] if len(sys.argv) > 3 else ''
     seals = shadow.sealed_bills(entries); done = {e['bill'] for e in entries if e.get('kind') == 'audit'}
-    A = os.path.join(X, 'audit'); store = opt('--store', bill_table.STORE)
+    A = os.path.join(X, 'audit'); store = opt('--store', bill_table.STORE); ask = '--no-models' not in sys.argv
     if what == 'prepare':
-        ex = audit_exam(X, prof['topic_key']); todo = sorted(b for b in seals if b not in done)
+        ex = audit_exam(X, prof['topic_key']); picks = audit_judges(X, ex); todo = sorted(b for b in seals if b not in done)
         prompts, leaks = {}, []
         for b in todo:
             text = open(os.path.join(X, 'sealed', b, 'reader-1.md')).read(); row = tables.get(b) or {}
@@ -346,10 +464,10 @@ def spot_audit(X, prof, entries, tables):
                       if len((row.get(k) or '').strip()) >= 8 and (row.get(k) or '').strip().lower() in text.lower()]
             prompts[b] = text
         if leaks: die('the audit prompts are not blind:\n  ' + '\n  '.join(leaks) + '\nNothing written.')
-        models = ex['audit_models']; ask = '--no-models' not in sys.argv
-        print(f'audit of {len(todo)} sealed bill(s): outside models {len(todo)} x {len(models)} x ~{AUDIT_PANEL_TOKENS:,} tokens at most'
-              f'{"" if ask else " (not asked: --no-models)"}; then {2 * len(todo)} Opus judge reads x ~{AUDIT_JUDGE_TOKENS:,} (the wave)')
-        key = _openrouter.key() if ask and todo else None; spent, jobs = [0, 0.0], ['name\tprompt_file\tmodel\ttools']
+        models = ex['audit_models']
+        print(f'audit of {len(todo)} sealed bill(s): outside models {len(todo)} x {len(models)} x ~{AUDIT_PANEL_TOKENS:,} tokens at most, '
+              f'then {2 * len(todo)} outside judge reads x ~{AUDIT_JUDGE_TOKENS:,} (OpenRouter)' + ('' if ask else ' (not asked: --no-models)'))
+        key = _openrouter.key() if ask and todo else None; spent, judged = [0, 0.0], 0
         for b in todo:
             Bd = os.path.join(A, b); os.makedirs(os.path.join(Bd, 'panel'), exist_ok=True)
             open(os.path.join(Bd, 'prompt.md'), 'w').write(prompts[b]); ops = []
@@ -360,25 +478,28 @@ def spot_audit(X, prof, entries, tables):
                     r = _panel.ask_all(prompts[b], [m], key, bill=b)[m]; json.dump(r, open(f, 'w'), indent=1)
                     spent[0] += sum(v or 0 for v in (r.get('usage') or {}).values()); spent[1] += float(r.get('cost') or 0)
                 ops.append((f'outside model {m}', r.get('answer'), r.get('reasoning') or r.get('error')))
+            judge, tie = picks[b]
+            json.dump({'judge': judge, 'tiebreak': tie, 'reads': 2}, open(os.path.join(Bd, 'judges.json'), 'w'), indent=1)
             for n in (1, 2):
-                md = os.path.join(Bd, f'judge-{n}.md')
-                open(md, 'w').write(_panel.judge_prompt(prompts[b], ops, os.path.join(Bd, f'judge-{n}.json'), reverse=n == 2))
-                jobs.append(f'audit{n}-{b}\t{md}\topus\tWrite')
-        os.makedirs(A, exist_ok=True); open(os.path.join(A, 'jobs.tsv'), 'w').write('\n'.join(jobs) + '\n')
-        print(f'wrote {len(jobs) - 1} judge prompt(s) and {A}/jobs.tsv; outside models used {spent[0]:,} tokens, ${spent[1]:.2f}. '
-              f'Next: wave.py on jobs.tsv, then checker.py spot audit load'); return
+                open(os.path.join(Bd, f'judge-{n}.md'), 'w').write(_panel.judge_reply_prompt(prompts[b], ops, reverse=n == 2))
+            failed = [m for m, (_, a, _) in zip(models, ops) if not a]
+            if ask and failed:   # the judge never reads without every outside opinion (as panel M6); asked again next run
+                print(f'{b}: outside model {", ".join(failed)} gave no answer: no judge read; run spot audit prepare again'); continue
+            for n in (1, 2):
+                r = _judge_read(os.path.join(Bd, f'judge-{n}.json'), open(os.path.join(Bd, f'judge-{n}.md')).read(), judge, key, b, spent)
+                if r.get('error'): print(f'{b}: judge read {n} by {judge} failed ({r["error"]}): asked again next run')
+            judged += 1
+        print(f'wrote the judge prompts of {len(todo)} bill(s) ({judged} judged through OpenRouter); outside models and judges used '
+              f'{spent[0]:,} tokens, ${spent[1]:.2f}. Next: checker.py spot audit load'); return
     if what == 'load':
-        ex = audit_exam(X, prof['topic_key']); twins = audit_twins(sorted(seals), store, opt('--saved-root'))
+        ex = audit_exam(X, prof['topic_key']); picks = audit_judges(X, ex); twins = audit_twins(sorted(seals), store, opt('--saved-root'))
         reads = {}
         for b in sorted(seals):
             js = [os.path.join(A, b, f'judge-{n}.json') for n in (1, 2)]
             if all(os.path.exists(j) for j in js):
-                def rd(j):
-                    try: x = json.load(open(j))
-                    except ValueError: return None
-                    return x if isinstance(x, dict) else None
-                got = [rd(j) for j in js]
+                got = [_read_json(j) for j in js]
                 if None in got: print(f'{b}: a judge file is not a JSON object yet: waiting, not sealed'); continue
+                if any(g.get('error') for g in got): print(f'{b}: a judge read failed: waiting, not sealed (spot audit prepare asks it again)'); continue
                 reads[b] = got
         n, latest = 0, {}
         for e in entries:
@@ -388,7 +509,8 @@ def spot_audit(X, prof, entries, tables):
             tw = {o: (reads[o][0].get('answer') if _panel.norm(reads[o][0].get('answer')) == _panel.norm(reads[o][1].get('answer')) else 'split')
                   for o in twins.get(b, []) if o in reads}
             d = _panel.settle(r1, r2, tw)
-            shadow.append(X, {'kind': 'audit', 'bill': b, 'answer': d['answer'], 'status': d['status'], 'why': d['why'], 'models': ex['audit_models']}); n += 1
+            shadow.append(X, {'kind': 'audit', 'bill': b, 'answer': d['answer'], 'status': d['status'], 'why': d['why'], 'models': ex['audit_models'],
+                              'judge': picks[b][0]}); n += 1
             print(f'{b}: {d["status"]} {d["answer"] or ""} ({d["why"]})')
             # a twin decided at an earlier load is reopened when this one reads otherwise (m13, fixed 2026-12-18)
             mine = r1.get('answer') if _panel.norm(r1.get('answer')) == _panel.norm(r2.get('answer')) else 'split'
@@ -399,8 +521,29 @@ def spot_audit(X, prof, entries, tables):
                          'why': f'reopened: {b}, with the same text, was audited later and reads {mine}'}
                     shadow.append(X, e); latest[o] = e; print(f'{o}: reopened, unsettled ({e["why"]})')
         waiting = sorted(b for b in seals if b not in reads and b not in done)
-        print(f'sealed {n} audit answer(s)' + (f'; {len(waiting)} still without both judge reads' if waiting else '')); return
-    die('usage: checker.py spot audit prepare|load --profile <json> --tables <json,...> [--spot-root <dir>] [--store <dir>] [--no-models]')
+        print(f'sealed {n} audit answer(s)' + (f'; {len(waiting)} still without both judge reads' if waiting else '')
+              + '. Unsettled audits: run checker.py spot audit tiebreak'); return
+    if what == 'tiebreak':
+        ex = audit_exam(X, prof['topic_key']); picks = audit_judges(X, ex); twins = audit_twins(sorted(seals), store, opt('--saved-root'))
+        last, broken = {}, {e['bill'] for e in entries if e.get('kind') == 'audit-tiebreak'}
+        for e in entries:
+            if e.get('kind') == 'audit': last[e['bill']] = e
+        todo = sorted(b for b in seals if (last.get(b) or {}).get('status') == 'unsettled' and b not in broken)
+        print(f'tiebreak of {len(todo)} unsettled audit(s): one outside read each x ~{AUDIT_JUDGE_TOKENS:,} (OpenRouter)' + ('' if ask else ' (not asked: --no-models)'))
+        key = _openrouter.key() if ask and todo else None; spent, n = [0, 0.0], 0
+        for b in todo:
+            tie = picks[b][1]; md = os.path.join(A, b, 'judge-1.md')
+            if not os.path.exists(md): print(f'{b}: no judge prompt on file: run spot audit prepare first'); continue
+            r = _judge_read(os.path.join(A, b, 'tiebreak.json'), open(md).read(), tie, key, b, spent)
+            if not r or r.get('error'): print(f'{b}: no tiebreak read yet' + (f' ({r["error"]})' if r.get('error') else '') + ': waiting'); continue
+            rs = [(_read_json(os.path.join(A, b, f'judge-{k}.json')) or {}).get('answer') for k in (1, 2)]
+            e = shadow.append(X, {'kind': 'audit-tiebreak', 'bill': b, 'model': r.get('model') or tie, 'answer': _panel.norm(r.get('answer')) or None,
+                                  'reads': [_panel.norm(a) or None for a in rs], 'twins': twins.get(b, [])}); n += 1
+            st, a = audit_outcome(last[b], e)
+            print(f'{b}: tiebreak {e["answer"] or "no usable answer"} against reads {", ".join(str(x) for x in e["reads"])}: '
+                  + (f'settled {a}' if st == 'tiebreak' else 'still unsettled: counts as NOT right'))
+        print(f'recorded {n} tiebreak read(s); outside judges used {spent[0]:,} tokens, ${spent[1]:.2f}'); return
+    die('usage: checker.py spot audit prepare|load|tiebreak --profile <json> --tables <json,...> [--spot-root <dir>] [--store <dir>] [--no-models]')
 
 
 def spot_root(prof):
@@ -447,8 +590,117 @@ def _brake_open(X, kind, missed, route='readers'):
             f'(checker.py spot fixed --bill <id> --lesson <file> --commit <sha>)')
 
 
+WAITING = object()   # an audited place whose tiebreak has not been read yet
+
+
 def spot_verdict(results):
     return 'PASSED' if sum(results[:SPOT_CHECKPOINT]) >= SPOT_PASS else 'NOT PASSED'
+
+
+# ---- the run order: "the first 20 audited live decisions per route" (2026-12-21, D66) ----
+
+def read_order_file(path):
+    """The bills of a run-order file, one per line in run order ('#' starts a comment); refused on a repeated bill."""
+    bills = [ln.split('#')[0].strip() for ln in open(path).read().splitlines()]
+    bills = [b for b in bills if b]
+    dup = sorted({b for b in bills if bills.count(b) > 1})
+    if dup: die(f'{path}: a bill is listed twice ({", ".join(dup)}): each bill has one place')
+    if not bills: die(f'{path}: no bills')
+    return bills
+
+
+def run_order(ex):
+    """The recorded run order: every `run_order` part of exam.json, in the order they were recorded."""
+    return [b for part in ex.get('run_order') or [] for b in part['bills']]
+
+
+def spot_order(X, prof):
+    """checker.py spot order --profile <json> --spot-root <dir> --order <file>: record the order the bills of the next
+    part of the run will be counted in, in exam.json, BEFORE any of them is sealed (the plan draws it by
+    sha256(seed + bill) per phase). Parts append; a bill already recorded or already sealed is refused, so the order
+    can never be chosen after the decisions are known. Seal order is alphabetical within one `spot seal` call (m12)."""
+    import shadow
+    f = os.path.abspath(opt('--order', required=True, usage=USAGE)); bills = read_order_file(f)
+    ex = shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
+    have = set(run_order(ex)); again = sorted(set(bills) & have)
+    if again: die(f'{f}: already in the recorded run order: {", ".join(again)}. Nothing written.')
+    sealed = sorted(set(bills) & set(shadow.sealed_bills(shadow.ledger(X)) if os.path.exists(os.path.join(X, 'ledger.jsonl')) else {}))
+    if sealed: die(f'{f}: already sealed, so its place would be chosen after its decision: {", ".join(sealed)}. Nothing written.')
+    part = {'file': f, 'sha256': hashlib.sha256(open(f, 'rb').read()).hexdigest(), 'bills': bills, 'at': shadow.now()}
+    ex['run_order'] = (ex.get('run_order') or []) + [part]
+    json.dump(ex, open(os.path.join(X, 'exam.json'), 'w'), indent=1)
+    print(f'recorded part {len(ex["run_order"])} of the run order: {len(bills)} bill(s), sha256 {part["sha256"][:12]}; {len(have) + len(bills)} in all')
+
+
+
+def order_positions(X, entries, order):
+    """{route: [(place, bill, sealed answers, audit status, audit answer, result)]}: each sealed bill takes the place
+    its route reaches it in `order`. Held bills and text faults are never sealed, so they never take a place; a sealed
+    bill not yet audited, or unsettled with no tiebreak read, takes its place as `waiting`. result is right, wrong,
+    not right (unsettled after the tiebreak) or waiting. Refused (exit 2) when a sealed bill is not in the order."""
+    import shadow
+    seals = shadow.sealed_bills(entries); resealed = shadow.reseals(entries)
+    missing = sorted(set(seals) - set(order))
+    if missing: die(f'sealed bill(s) with no place in the recorded run order: {", ".join(missing)} (checker.py spot order before sealing)')
+    outs = audit_outcomes(entries, list(seals)); out = {'readers': [], 'panel': []}
+    for b in order:
+        if b not in seals: continue
+        d = json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))
+        if d.get('result') != 'apply' or d.get('held_by') or (d.get('g0') or {}).get('kind') == 'text-fault': continue
+        given = [d['answer']] + [r['answer'] for r in resealed.get(b, [])]
+        st, a = outs[b]
+        res = ('waiting' if st in (None, 'waiting') else 'not right' if st == 'unsettled'
+               else 'right' if all(g == a for g in given) else 'wrong')
+        r = out[route_of(seals[b]['stratum'])]; r.append((len(r) + 1, b, given, st or 'not audited', a, res))
+    return out
+
+
+def order_verdict(rows):
+    """(verdict | None, right, waiting) over the first SPOT_CHECKPOINT places: PASSED at SPOT_PASS right, NOT PASSED
+    below; None while any of those places waits or fewer exist."""
+    first = rows[:SPOT_CHECKPOINT]; right = sum(1 for r in first if r[5] == 'right'); wait = sum(1 for r in first if r[5] == 'waiting')
+    if len(first) < SPOT_CHECKPOINT or wait: return None, right, wait
+    return ('PASSED' if right >= SPOT_PASS else 'NOT PASSED'), right, wait
+
+
+def spot_score_order(X, entries):
+    """checker.py spot score-order --profile <json> --spot-root <dir>: the verdict of each route (readers, panel) over
+    the first 20 places in the run order recorded by `spot order`, record-only (before-switch) seals included. Prints
+    every place, writes <dir>/order-score.tsv, records each route's verdict once (`order-verdict`). Exit 0 when every
+    route with a place has PASSED, 1 otherwise, 2 on bad input."""
+    import shadow
+    f = os.path.join(X, 'exam.json'); ex = json.load(open(f)) if os.path.exists(f) else {}
+    if ex.get('truth') != 'audit': die(f'{f}: not an audited folder (truth: audit): the run order scores audits')
+    order = run_order(ex)
+    if not order: die(f'{f}: no run order recorded (checker.py spot order --order <file>, before the run)')
+    for part in ex['run_order']:   # the order files are hashed when recorded: a changed file is not the order
+        if os.path.exists(part['file']) and hashlib.sha256(open(part['file'], 'rb').read()).hexdigest() != part['sha256']:
+            die(f'{part["file"]} changed after it was recorded (sha256 {part["sha256"][:12]}): the recorded order stands; restore the file')
+    pos = order_positions(X, entries, order); ok = True
+    with open(os.path.join(X, 'order-score.tsv'), 'w') as fh:
+        fh.write('route\tplace\tbill\tdecision\taudit\tresult\n')
+        for route, rows in pos.items():
+            for p, b, given, st, a, res in rows:
+                fh.write(f'{route}\t{p}\t{b}\t{"|".join(given)}\t{a or st}\t{res}\n')
+                print(f'{route} {p:>3} {b} {"|".join(given)} audit {a or st}: {res}')
+    rec = {e['route']: e for e in entries if e.get('kind') == 'order-verdict'}
+    for route, rows in pos.items():
+        if not rows: continue
+        v, right, wait = order_verdict(rows)
+        first = rows[:SPOT_CHECKPOINT]; c = {k: sum(1 for r in first if r[5] == k) for k in ('right', 'wrong', 'not right', 'waiting')}
+        print(f'{route}: first {len(first)} place(s): ' + ', '.join(f'{n} {k}' for k, n in c.items()) + f' ({len(rows)} place(s) in all)')
+        if route not in rec and v:
+            rec[route] = shadow.append(X, {'kind': 'order-verdict', 'route': route, 'verdict': v, 'right': right,
+                                           'bills': [r[1] for r in first], 'order_sha256': [p['sha256'] for p in ex['run_order']]})
+        if route in rec:
+            print(f'=== {route.upper()} VERDICT (recorded {rec[route]["at"]}, first {SPOT_CHECKPOINT} places in the run order): '
+                  f'{rec[route]["verdict"]} ({rec[route]["right"]}/{SPOT_CHECKPOINT}) ===')
+            ok = ok and rec[route]['verdict'] == 'PASSED'
+        else:
+            print(f'=== {route}: no verdict yet: {len(first) - c["waiting"]} of {SPOT_CHECKPOINT} places final ===' +
+                  (f' (already {c["wrong"] + c["not right"]} not right: it cannot pass)' if c['wrong'] + c['not right'] > SPOT_CHECKPOINT - SPOT_PASS else ''))
+            ok = False
+    sys.exit(0 if ok else 1)
 
 
 def apply():
@@ -790,27 +1042,32 @@ def spot():
             try: shadow.seal_decision(X, D, b, d, 'before-switch-panel' if d.get('decided_by') == 'panel' else 'before-switch'); n += 1
             except ValueError as e: print(f'not sealed {b}: {e}')
         print(f'sealed {n} decision(s) as before-switch in {X}'); return
+    if sub == 'order': return spot_order(X, prof)
     entries = shadow.ledger(X); bad = shadow.check_files(X, entries)
     if bad: die('the sealed files do not match their seals:\n  ' + '\n  '.join(bad))
+    if sub == 'score-order': return spot_score_order(X, entries)
     tables = {}
     for t in (opt('--tables', required=True, usage=USAGE) or '').split(','):
         if t: tables.update(json.load(open(t))['bills'])
     seals = sorted(shadow.sealed_bills(entries).items(), key=lambda kv: kv[1]['at'])
     if sub == 'audit': return spot_audit(X, prof, entries, tables)
     if sub == 'sheet': die('spot sheet is retired: the audit panel replaces the sheet Chris answered (spec 2026-12-17); run checker.py spot audit prepare')
-    if sub != 'score': die('usage: checker.py spot audit|score|fixed|seal --profile <json> [--spot-root <dir>] ...')
+    if sub != 'score': die('usage: checker.py spot audit|score|order|score-order|fixed|seal --profile <json> [--spot-root <dir>] ...')
     ex = json.load(open(os.path.join(X, 'exam.json'))) if os.path.exists(os.path.join(X, 'exam.json')) else {}
     stratum = {b: e.get('stratum') for b, e in seals}
     if ex.get('truth') == 'audit':   # spec 2026-12-17: the sealed audit answer is the reference; Chris is not asked
-        last = {}
-        for e in entries:
-            if e.get('kind') == 'audit' and e['bill'] in stratum: last[e['bill']] = e   # a reopened twin's last row wins (m13)
-        audits = list(last.values())
-        unsettled = [e['bill'] for e in audits if e.get('status') != 'decided']
+        # each audited bill keeps its place: decided, settled by its one tiebreak, or NOT right when the tiebreak did
+        # not settle it; an unsettled audit with no tiebreak yet waits in its place (2026-12-21, D66: never skipped)
+        audited = [b for b, _ in seals if any(e.get('kind') == 'audit' and e['bill'] == b for e in entries)]
+        outs = audit_outcomes(entries, audited)   # a reopened twin's last row wins (m13)
         order = {b: i for i, (b, _) in enumerate(seals)}   # the verdict counts in seal order, not ledger order (m12, fixed 2026-12-18)
-        rows = sorted([(e['bill'], e['answer'], None) for e in audits if e.get('status') == 'decided'], key=lambda r: order[r[0]])
-        at = {e['bill']: e['at'] for e in audits}
-        print(f'unsettled audits (not scored): {len(unsettled)}' + (f' ({", ".join(unsettled)}): send them to the answer review' if unsettled else ''))
+        rows = sorted([(b, outs[b][1] if outs[b][0] != 'waiting' else WAITING, None) for b in audited], key=lambda r: order[r[0]])
+        at = {}
+        for e in entries:
+            if e.get('kind') in ('audit', 'audit-tiebreak') and e['bill'] in stratum: at[e['bill']] = e['at']
+        waiting = [b for b in audited if outs[b][0] == 'waiting']; lost = [b for b in audited if outs[b][0] == 'unsettled']
+        print(f'unsettled audits waiting for their tiebreak (checker.py spot audit tiebreak): {len(waiting)}' + (f' ({", ".join(waiting)})' if waiting else ''))
+        if lost: print(f'unsettled after the tiebreak, counted NOT right: {len(lost)} ({", ".join(lost)})')
     else:
         rows, notes = shadow.truth_rows(X, entries, [tables])
         for n in notes: print(n)
@@ -819,9 +1076,11 @@ def spot():
     resealed = shadow.reseals(entries)
     answered, answered_panel = [], []
     for b, value, words in rows:
+        if value is WAITING: res.setdefault(stratum[b], []).append(None); continue   # holds its place; no verdict past it
         # every answer applied to the bill: the first seal and any reseal after a reopen; right only if all are (m8)
         given = [json.load(open(os.path.join(X, 'sealed', b, 'decision.json')))['answer']] + [r['answer'] for r in resealed.get(b, [])]
         wrong = [a for a in given if a != value]; ok = not wrong; res.setdefault(stratum[b], []).append(ok)
+        if value is None: value = 'unsettled'   # an audit the tiebreak did not settle: NOT right (D66)
         if stratum[b] in ('live', 'panel'): (answered if stratum[b] == 'live' else answered_panel).append({'bill': b, 'answered_at': at[b], 'right': 'yes' if ok else 'no'})
         if not ok: new.append({'bill': b, 'checker': wrong[-1], 'reference': value, 'answered_at': at[b], 'lesson': '', 'fix': '', 'route': route_of(stratum[b])})
     _write_misses(X, misses_add(misses, new))
@@ -829,19 +1088,20 @@ def spot():
         with open(os.path.join(X, name), 'w') as fh:
             fh.write('bill\tanswered_at\tright\n' + ''.join(f'{r["bill"]}\t{r["answered_at"]}\t{r["right"]}\n' for r in rs))
     for st, r in res.items():
-        lo, hi = wilson(sum(r), len(r))
-        print(f'{st}: {sum(r)}/{len(r)} right' + (f' (Wilson 95% {lo:.3f}-{hi:.3f})' if r else ''))
+        k = [x for x in r if x is not None]; lo, hi = wilson(sum(k), len(k))
+        print(f'{st}: {sum(k)}/{len(k)} right' + (f' (Wilson 95% {lo:.3f}-{hi:.3f})' if k else '') + (f'; {r.count(None)} waiting for a tiebreak' if None in r else ''))
+    ready = lambda r: len(r) >= SPOT_CHECKPOINT and None not in r[:SPOT_CHECKPOINT]
     live, pan = res['live'], res.get('panel', [])
     verdicts = [e for e in entries if e.get('kind') == 'checker-verdict' and (e.get('stratum') or 'live') == 'live']
     pverdicts = [e for e in entries if e.get('kind') == 'checker-verdict' and e.get('stratum') == 'panel']
-    if not pverdicts and len(pan) >= SPOT_CHECKPOINT:   # spec 2026-12-18: the panel stratum's own verdict, after-switch audits only
+    if not pverdicts and ready(pan):   # spec 2026-12-18: the panel stratum's own verdict, after-switch audits only
         pverdicts = [shadow.append(X, {'kind': 'checker-verdict', 'stratum': 'panel', 'verdict': spot_verdict(pan), 'right': sum(pan[:SPOT_CHECKPOINT]),
                                        'bills': [r['bill'] for r in answered_panel[:SPOT_CHECKPOINT]]})]
     pb = brake(X, 'panel')
     if pb: print(f'BRAKE (panel): {pb}')
     if pverdicts: print(f'=== PANEL VERDICT (recorded {pverdicts[0]["at"]}, first {SPOT_CHECKPOINT} panel audits): {pverdicts[0]["verdict"]} ({pverdicts[0]["right"]}/{SPOT_CHECKPOINT}) ===')
-    elif pan or any(s in PANEL_STRATA for s in stratum.values()): print(f'=== panel: no verdict yet: {len(pan)} of {SPOT_CHECKPOINT} panel audits ===')
-    if not verdicts and len(live) >= SPOT_CHECKPOINT:
+    elif pan or any(s in PANEL_STRATA for s in stratum.values()): print(f'=== panel: no verdict yet: {len([x for x in pan if x is not None])} of {SPOT_CHECKPOINT} panel audits ===')
+    if not verdicts and ready(live):
         verdicts = [shadow.append(X, {'kind': 'checker-verdict', 'verdict': spot_verdict(live), 'right': sum(live[:SPOT_CHECKPOINT]),
                                       'bills': [r['bill'] for r in answered[:SPOT_CHECKPOINT]]})]
     b_ = brake(X)
@@ -849,7 +1109,7 @@ def spot():
     if verdicts:
         v = verdicts[0]; print(f'=== VERDICT (recorded {v["at"]}, first {SPOT_CHECKPOINT} live spot-checks): {v["verdict"]} ({v["right"]}/{SPOT_CHECKPOINT}) ===')
         sys.exit(0 if v['verdict'] == 'PASSED' else 1)
-    print(f'=== no verdict yet: {len(live)} of {SPOT_CHECKPOINT} live spot-checks answered ===')
+    print(f'=== no verdict yet: {len([x for x in live if x is not None])} of {SPOT_CHECKPOINT} live spot-checks answered' + (' (a waiting audit holds a place among the first 20)' if None in live[:SPOT_CHECKPOINT] else '') + ' ===')
     sys.exit(1)
 
 

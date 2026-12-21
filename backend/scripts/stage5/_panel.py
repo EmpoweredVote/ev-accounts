@@ -1,6 +1,7 @@
 """The panel (spec 2026-12-17, "proving the decision checker without Chris"): outside models read a bill's reader
-prompt, then an Opus judge reads every opinion twice, in opposite orders. Used by the audit of applied decisions
-(`checker.py spot audit`) and by the answer review of disputed answers. Moved here from the answer review's research
+prompt, then a judge reads every opinion twice, in opposite orders. Used by the audit of applied decisions
+(`checker.py spot audit`; its judge is an outside model through OpenRouter since 2026-12-21, judge_reply_prompt, because
+the audit judge is never a company that decided the bill) and by the answer review of disputed answers (an Opus judge). Moved here from the answer review's research
 scripts of 2026-12-17 (panel.py, final.py, load.py).
 
 A bill is decided only when both judge reads agree and every bill with identical text agrees: on 2026-12-17 the judge
@@ -16,9 +17,15 @@ RUNGS = 5
 DECISION_MODELS = ['deepseek/deepseek-v4-pro', 'google/gemini-4-argon']   # bake-off 2026-12-18 on the 30 tuning bills: argon 27/27 (3 abstained), mistral-large-4-0 20/26 (4 errors), deepseek 22/29
 
 
+CLAUDE = ('opus', 'sonnet', 'haiku', 'fable')   # wave.py's model names: Anthropic's, as the readers and the panel judge run
+
+
 def company(model):
-    """'deepseek/deepseek-v4-pro' -> 'deepseek': the model id before its '/'."""
-    return str(model).split('/')[0]
+    """'deepseek/deepseek-v4-pro' -> 'deepseek': the model id before its '/'. A wave.py model name with no company
+    ('opus', 'sonnet', 'claude-opus-5-5') is Anthropic's (2026-12-21: the old audit judge was 'opus')."""
+    m = str(model).strip().lower()
+    if '/' not in m and (m in CLAUDE or m.startswith('claude')): return 'anthropic'
+    return m.split('/')[0]
 
 
 def clash(a, b):
@@ -71,10 +78,31 @@ OUTPUT = ('## Your task: the final decision\n\nYou are the final judge. Decide w
           '"proposed_rule": "<one sentence, or empty>", "confidence": "<high | medium | low>"}}\n```\n\nThen reply with one line: the answer.\n')
 
 
-def judge_prompt(reader_prompt, opinions, out, reverse=False):
-    """The judge's prompt: the reader prompt up to its answer section, then [(who, answer, argument)] in order (or
-    reversed, for the second read), then the task and the file to write."""
+def _judge_head(reader_prompt, opinions, reverse):
     cut = min([i for i in (reader_prompt.find('## What to answer'), reader_prompt.find('## Your output')) if i >= 0] or [len(reader_prompt)])
     ops = list(reversed(opinions)) if reverse else list(opinions)
     lines = [f'- {who}: `{ans or "no answer"}`. {arg or ""}'.rstrip() for who, ans, arg in ops]
-    return reader_prompt[:cut].rstrip() + '\n\n## Opinions given\n\n' + ('\n'.join(lines) or '(none)') + '\n\n' + OUTPUT.format(out=out)
+    return reader_prompt[:cut].rstrip() + '\n\n## Opinions given\n\n' + ('\n'.join(lines) or '(none)') + '\n\n'
+
+
+def judge_prompt(reader_prompt, opinions, out, reverse=False):
+    """The judge's prompt: the reader prompt up to its answer section, then [(who, answer, argument)] in order (or
+    reversed, for the second read), then the task and the file to write."""
+    return _judge_head(reader_prompt, opinions, reverse) + OUTPUT.format(out=out)
+
+
+REPLY = ('## Your task: the final decision\n\nYou are the final judge. Decide which rung (or no rung) a Yes on this bill '
+         'supports, on the bill text and the rulings. Weigh the opinions by their arguments, not their number: models that '
+         'read the same way can share one mistake.\n\n## Your output\n\nReply with only the JSON object below, filled in, '
+         'and nothing else: no file to write, no text before or after it.\n\n```json\n{"bill": "<the bill id>", "answer": '
+         '"<rung 1-5 or no-rung>", "quote": "<the exact words from the bill the decision rests on>", "rulings": ["<ruling id>"], '
+         '"reasoning": "<3-5 plain-English sentences: why this rung or none, and why not the other answers given>"}\n```\n\n'
+         '`answer` is exactly `rung 1`, `rung 2`, `rung 3`, `rung 4`, `rung 5` or `no-rung`. `rulings` lists the ids of the '
+         'rulings you applied (`[]` for none).\n')
+
+
+def judge_reply_prompt(reader_prompt, opinions, reverse=False):
+    """The audit judge's prompt for an outside model through OpenRouter (2026-12-21, D66: the audit judge is never a
+    deciding company, so never Opus): the same reader prompt and opinions as judge_prompt, but the decision comes back
+    as the JSON reply _openrouter.ask reads, not as a file."""
+    return _judge_head(reader_prompt, opinions, reverse) + REPLY
