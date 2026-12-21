@@ -107,9 +107,12 @@ def fold(s): return re.sub(r'\s+', ' ', (s or '').replace('â€™', "'").replace('â
 
 def as_passed(marked):
     """A marked whole-bill copy as the bill reads once it passes: struck [-words-] dropped, added {+words+} kept without
-    their marks. A struck word is not law after the bill, so it can never be a deciding word."""
-    t = re.sub(r'(?s)\[-.*?-\]', ' ', marked or '')
-    return t.replace('{+', ' ').replace('+}', ' ')
+    their marks. A struck word is not law after the bill, so it can never be a deciding word. Texas prints struck words in
+    its own brackets too, "[[-21-]]": the pair goes whole (2026-12-21, TX-HB-2470-2025). A space a mark leaves before
+    punctuation goes ("education{+, unless" reads "education, unless"; VA-HB-1876-2025)."""
+    t = re.sub(r'(?s)\[\[-.*?-\]\]|\[-.*?-\]', ' ', marked or '')
+    t = t.replace('{+', ' ').replace('+}', ' ')
+    return re.sub(r'\s+(?=[,.;:)\]])', '', t)
 
 
 def words_source(inst, bid, words, saved_root=None):

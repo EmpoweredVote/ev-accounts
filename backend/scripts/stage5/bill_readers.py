@@ -1603,12 +1603,17 @@ def calibrate():
         if not w: bad.append(f'line {i}: no chris_words (his words go beside the mapping)')
         seen.add(b)
     if bad: die(f'{truth} does not read:\n  ' + '\n  '.join(bad))
+    # The prompts write <run>/<xx>/<bill>/; a flat <dir>/<bill>/ is read too. With no truth bill's folder in either, the
+    # run is refused, not scored 0 (pilot 2, 2026-12-16: 0/20, every file missing, until the files were copied flat).
+    where = lambda b: next((d for d in (os.path.join(D, b), os.path.join(D, b[:2].lower(), b)) if os.path.isdir(d)), os.path.join(D, b))
+    if not any(os.path.isdir(where(r['bill'].strip())) for r in rows):
+        die(f'no reader file found under {D}: no truth bill has a folder <dir>/<bill>/ or <dir>/<xx>/<bill>/')
     n, agree, settled, right, misses, held, ducked = len(rows), 0, 0, 0, [], [], 0
     for r in rows:
         b, v, w = r['bill'].strip(), r['chris_answer_value'].strip(), r['chris_words'].strip()
-        ans, why = pair(os.path.join(D, b), b, rungs)
+        ans, why = pair(where(b), b, rungs)
         if ans is None:
-            got = [read_answer(os.path.join(D, b, f'reader-{k}.json'), b, rungs)[0] for k in (1, 2)]
+            got = [read_answer(os.path.join(where(b), f'reader-{k}.json'), b, rungs)[0] for k in (1, 2)]
             shown = [g['answer'] if g else '-' for g in got]
             misses.append(f'miss {b}: NO VERDICT ({"; ".join(why)}); reader 1 {shown[0]}; reader 2 {shown[1]}; Chris {v} ("{w}")'); continue
         a1, a2 = ans[0]['answer'], ans[1]['answer']

@@ -27,6 +27,10 @@ Run it when `npm run lessons -- due` exits 1 (5 or more lessons waiting), or onc
 
 - A lesson seen in two or more runs (`seen_in`) becomes a change to the skill's text, in one pull request for Chris.
 - A lesson already fixed, or not seen again for a season, is deleted.
+- Before merging a review, or any pull request that changes only lessons, skill text or templates, run the Stage 5
+  suite locally (`python3 backend/scripts/stage5/check_tools.py`, with `backend/node_modules/.bin` on PATH). CI skips
+  it for such a change, and some checks read the skill's templates: card A's length check failed on master after
+  #2341, and nothing caught it (2026-12-21).
 - Say in the pull request whether the skill text grew. It should get shorter or stay the same size where possible;
   a review that only adds is flagged.
 

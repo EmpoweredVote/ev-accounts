@@ -27,6 +27,13 @@ each was first learned.
     that**, not the nearest property that is easy to assert.
   - Change one thing per tamper. A tamper that trips three assertions at once tells you the suite
     is alive but not which guard holds which claim.
+  - 🔴 **Run a tamper inside a worktree of the repo, never a copy outside it.** Two Stage 5 brake
+    checks read repo files (a reader prompt) and fail in a copy for that reason alone, so the
+    tamper proved nothing (2026-12-21). A check whose setup reads the real clock is flaky: use
+    fixed past times.
+  - 🔴 **A planted-row proof parses the file; it never greps for a key and value.** A `grep -c
+    '"settled_by": "checker"'` cannot see compact JSON (no space after the colon) and passed a
+    planted row it could not see (live-audit prep, 2026-12-21).
 - 🔴🔴 **A GATE NO CONTROL REACHES IS A GATE NOBODY HAS TESTED, AND TWO GATES CATCHING ONE FAULT
   IS WHAT HIDES IT.** Gates run in order, so a tamper stopped by an earlier one says nothing about
   a later one — and the earlier gate firing looks like success. `CC_0376` planted three label-swap
@@ -34,7 +41,10 @@ each was first learned.
   incumbent-consistency check, the second by a gate the first tamper had just bought. Only a
   tamper that leaves every other table correct and self-consistent tests the last gate in a chain.
   ▶ **Track which gate each control fires on, not just that it went red.** A gate with no control
-  of its own is untested however many controls the file has.
+  of its own is untested however many controls the file has. The same holds for two windows over
+  one list: a brake read its first 20 and last 20 places, both caught the planted misses under
+  either sort order, and a wrong sort passed 472/472 until a fixture put misses where only one
+  order reaches them (2026-12-21).
 - 🔴🔴 **A UNION OR COVERAGE GATE CANNOT SEE WHICH VERSION OF A MAP IT HAS, AND ITS NUMBER WILL NOT
   EVEN WOBBLE.** Two complete partitions of the same area have *identical* unions by construction,
   so every coverage, overlap and bounding-box measure agrees to the last decimal. Measured: New
