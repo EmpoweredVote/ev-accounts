@@ -85,40 +85,40 @@ def _or():
     return _openrouter
 
 
-# D89 (review of #2344): an exam with no `independence` is an old outside exam ONLY when it has a truth source or a
-# model and was written before this cutoff (its created/written/began time); any other exam without the setting is
-# refused, so a hand-written exam can never fall to the outside path by leaving the key out.
-OLD_EXAM_CUTOFF = '2026-12-21T19:00:00Z'
-# Three outside exams written before the cutoff with neither key, named by the head in D89 (written time: the start of
-# their `kind`): w3b-g3-panel-2026-12-20, validity-2026-12-20, live-audit-2026-12-21. Matched on both, so no other
-# exam is let through.
-KNOWN_OLD_EXAMS = {'2026-12-21T00:54:40Z': 'W3b:', '2026-12-21T01:22:10Z': 'validity leg', '2026-12-21T16:30:55Z': 'live-audit'}
+# D89/D91 (reviews of #2344): an exam with no `independence` is an old outside exam ONLY when it is on this exact list,
+# matched by a fingerprint of its identifying fields (EXAM_ID_KEYS); any other exam without the setting is refused, so
+# a hand-written, copied or re-dated exam can never fall to the outside path. The 15 saved exams the outside path made
+# (folder under .planning/research/bill-reader-calibration/; the two other saved exams, question-list-2026-12-20 and
+# answer-key-verify-2026-12-19/controls, were never checker runs and refuse).
+EXAM_ID_KEYS = ('kind', 'created', 'written', 'began', 'truth', 'model', 'topic_key')
+KNOWN_OLD_EXAMS = {
+    'c3aec94004aa09fc': 'checker-replay', 'a147ed8654918980': 'shadow/gun-policy-checker',
+    '53f866538983465e': 'audit-validity-2026-12-18', 'c34d5428083e0238': 'shadow/gun-policy-checker-held',
+    'd67c6b8775997ccd': 'checker-replay-panel-2026-12-18', 'a21a45c743f8ca73': 'panel-rescore-firm-key-2026-12-18',
+    'fa56cf2d5b8379d8': 'answer-key-verify-2026-12-19', 'c8f60f276e2f7f71': 'answer-key-verify-full-2026-12-19',
+    'c73802607ad36545': 'answer-key-verify-followup-2026-12-20', '32ac018385015a07': 'w3-replay-2026-12-20',
+    '653e307f566eff0c': 'w3b-g3-panel-2026-12-20', 'f703a3987ecbf942': 'validity-2026-12-20',
+    'ad26369069ebf3c4': 'w5-2026-12-21', 'c47827de0ae866d3': 'live-audit-2026-12-21',
+    'f482f0d641e27ff2': 'live-audit-2026-12-21/shadow',
+}
 
 
-def exam_written(ex):
-    """The earliest of an exam's created / written / began times as 'YYYY-MM-DDTHH:MM:SSZ', or None."""
-    ts = []
-    for k in ('created', 'written', 'began'):
-        v = str(ex.get(k) or '')
-        if re.fullmatch(r'\d{4}-\d{2}-\d{2}', v): v += 'T00:00:00Z'
-        if re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z', v): ts.append(v)
-    return min(ts) if ts else None
+def exam_id(ex):
+    """16 hex digits of sha256 over the exam's identifying fields."""
+    return hashlib.sha256(json.dumps({k: ex.get(k) for k in EXAM_ID_KEYS}, sort_keys=True).encode()).hexdigest()[:16]
 
 
 def independence(prof=None, ex=None, where='exam.json'):
-    """'claude-only' or 'outside'. With an exam: the exam's own setting; with none, an old outside exam (truth or
-    model, written before OLD_EXAM_CUTOFF) is outside and any other exam is refused (exit 2); --independence must
-    agree. With no exam: --independence, else the profile's, else claude-only."""
+    """'claude-only' or 'outside'. With an exam: the exam's own setting; with none, an exam on KNOWN_OLD_EXAMS is
+    outside and any other is refused (exit 2); --independence must agree. With no exam: --independence, else the
+    profile's, else claude-only."""
     cli = opt('--independence')
     if ex is not None:
         v = ex.get('independence')
         if v is None:
-            w = exam_written(ex)
-            if ('truth' in ex or 'model' in ex) and w and w < OLD_EXAM_CUTOFF: v = 'outside'
-            elif w in KNOWN_OLD_EXAMS and str(ex.get('kind') or '').startswith(KNOWN_OLD_EXAMS[w]): v = 'outside'
-            else: die(f'{where}: no "independence" (claude-only or outside). Only an exam with a truth source or model written '
-                      f'before {OLD_EXAM_CUTOFF} counts as an old outside exam (D89); this one was written {w or "at no recorded time"}. '
-                      'Write the setting into the exam. Nothing run.')
+            if exam_id(ex) in KNOWN_OLD_EXAMS: v = 'outside'
+            else: die(f'{where}: no "independence" (claude-only or outside). Only the old outside exams listed in '
+                      'checker.KNOWN_OLD_EXAMS are read without it (D91c). Write the setting into the exam. Nothing run.')
         if cli and cli != v: die(f'--independence {cli}, but {where} says {v}: the exam fixes it. Nothing run.')
     else: v = cli or (prof or {}).get('independence') or 'claude-only'
     if v not in INDEPENDENCE: die(f'independence {v!r}: one of {", ".join(INDEPENDENCE)}')
@@ -173,8 +173,9 @@ GQ_RULES = ('standard', 'strict')
 def quote_step(paths, b, quotes, rule='standard'):
     """GQ, the decide-time quote step (Claude only; rules D89c): {'result': pass|hold, 'why', 'rule', 'readers'}.
     `quotes` holds one quote per reader (both readers', or the panel judge's clause). Every reader's quote must be in
-    the bill's own text, pieces in order (bill_table.quote_check); an empty quote, or one with no piece long enough,
-    holds. standard (D89c): each reader has a piece in the operative text (not only title, summary or struck words).
+    the bill's text outside struck words, pieces in any order (bill_table.quote_check); an empty quote, or one with no
+    piece long enough, holds. standard (D89c, D91b): each reader has a long piece in the operative text or the enacted
+    official title (never a staff summary).
     strict (the design rule, reported as a side line in W6): every long piece is operative. A bill with no instrument
     on file cannot be checked: held."""
     if rule not in GQ_RULES: die(f'--gq {rule!r}: one of {", ".join(GQ_RULES)}')
@@ -186,7 +187,7 @@ def quote_step(paths, b, quotes, rule='standard'):
         why = r['why'] or (None if rule == 'standard' or r['all_operative'] else 'a piece of the quote is not in the operative text (strict rule)')
         if why and not out['why']: out['why'] = f'quote {k + 1}: {why}: "' + re.sub(r'\s+', ' ', q or '').strip()[:120] + '"'
     if not quotes: out['why'] = 'no quote to check'
-    if not out['why']: out['result'], out['why'] = 'pass', f'{len(quotes)} quote(s) found in the bill, each with an operative piece ({rule})'
+    if not out['why']: out['result'], out['why'] = 'pass', f'{len(quotes)} quote(s) found in the bill outside struck words, each anchored ({rule})'
     return out
 
 

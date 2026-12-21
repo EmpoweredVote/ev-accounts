@@ -56,25 +56,35 @@ def json_in(text):
 
 
 def wave_result(out_dir, job):
-    """(reply text, tokens, models) of one wave.py job: models = the canonical Claude models its modelUsage names
-    (unknown names kept as written). (None, 0, set()) when it has not run or did not succeed."""
+    """(reply text, tokens, models) of one wave.py job: models = {canonical Claude model (unknown names kept as written):
+    output tokens} from its modelUsage. (None, 0, {}) when it has not run or did not succeed."""
     import _panel
     f = os.path.join(out_dir, f'{job}.result.json')
     try: r = json.load(open(f))
-    except (OSError, ValueError): return None, 0, set()
+    except (OSError, ValueError): return None, 0, {}
     u = r.get('usage') or {}
     tokens = sum(int(u.get(k) or 0) for k in ('input_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens', 'output_tokens'))
-    models = {_panel.claude_model(m) or m for m in (r.get('modelUsage') or {})}
+    models = {}   # canonical model -> output tokens (two spellings of one model add up)
+    for m, u in (r.get('modelUsage') or {}).items():
+        k = _panel.claude_model(m) or m
+        models[k] = models.get(k, 0) + int((u or {}).get('outputTokens') or 0) if isinstance(u, dict) else models.get(k, 0)
     if r.get('is_error') is not False: return None, tokens, models
     return r.get('result') or '', tokens, models
 
 
+SIDE_MODELS = ('claude-haiku-5-5',)   # may appear beside the answering model: Claude Code's tool summariser (D91e)
+
+
 def model_check(models, want):
-    """None when the result was answered by `want` alone (a wave model name or a Claude id), else why (D89 item 6)."""
+    """None when `want` (a wave model name or a Claude id) answered: it is in modelUsage ({model: output tokens}) with
+    the most output tokens, and nothing but Haiku appears beside it (D89 item 6, D91e); else why."""
     import _panel
     w = _panel.claude_model(want)
     if not models: return 'the result names no model (modelUsage): who answered cannot be checked'
-    if models != {w}: return f'answered by {", ".join(sorted(models))}, not {w}'
+    if w not in models: return f'answered by {", ".join(sorted(models))}, not {w}'
+    other = sorted(m for m in models if m != w and m not in SIDE_MODELS)
+    if other: return f'{", ".join(other)} also answered beside {w}'
+    if any(models[m] >= models[w] for m in models if m != w): return f'{w} did not write most of the answer (output tokens {models})'
     return None
 
 

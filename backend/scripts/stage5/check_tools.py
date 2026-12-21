@@ -2928,7 +2928,7 @@ def the_audit_judge_is_never_a_deciding_company(t):
     check refuses, naming the bill, an exam whose judge is Opus (old exams name none), a bill with no eligible judge or
     tiebreak judge, and a judge file answered by a deciding company. Control: the Opus-judged folder, watched failing."""
     P, S, S5, T, R, D, p = spot_applied(t, ('XX-HB-2-2025',)); X = f'{t}/spot'
-    ex = json.load(open(f'{X}/exam.json')); json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol'], 'began': '2026-12-17T10:00:00Z'}, open(f'{X}/exam.json', 'w'))   # an exam of 2026-12-17: no judge named
+    ex = json.load(open(f'{X}/exam.json')); json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol'], 'independence': 'outside'}, open(f'{X}/exam.json', 'w'))   # an exam of 2026-12-17: no judge named
     q = run('checker.py', 'spot', 'audit', 'prepare', '--no-models', '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
     assert q.returncode == 2 and 'XX-HB-2-2025' in q.stderr and 'anthropic' in q.stderr and not os.path.exists(f'{X}/audit'), \
         f'an Opus judge on a bill the Opus readers decided is refused, naming the bill, before anything is written\n{q.stdout}\n{q.stderr}'
@@ -3678,7 +3678,8 @@ def wave_says(out, job, obj, model=None):
     model = model or ('claude-sonnet-5-5' if 'claude-sonnet' in job else 'claude-opus-5-5')
     os.makedirs(out, exist_ok=True)
     json.dump({'is_error': False, 'result': obj if isinstance(obj, str) else json.dumps(obj), 'num_turns': 1,
-               'usage': {'input_tokens': 900, 'output_tokens': 40}, 'modelUsage': {model: {'outputTokens': 40}}}, open(f'{out}/{job}.result.json', 'w'))
+               'usage': {'input_tokens': 900, 'output_tokens': 40},
+               'modelUsage': {m: {'outputTokens': n} for m, n in (model.items() if isinstance(model, dict) else [(model, 40)])}}, open(f'{out}/{job}.result.json', 'w'))
 
 
 def method_says(b, answer, quote):
@@ -3760,7 +3761,7 @@ def claude_only_quote_step_holds_a_quote_not_in_operative_text(t):
     both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered at once')              # nowhere
     both(D, 'XX-HB-8-2025', 'rung 4', 'A  TAX on ammunition sold ... is repealed')    # in the text: case, spaces and "..." folded
     p = claude_decide(t, P, T, D, S); assert p.returncode == 0, (p.stdout, p.stderr[-800:]); dd = decisions(D)
-    for b, why in (('XX-HB-2-2025', 'not in the operative text'), ('XX-HB-1-2025', 'not in the operative text'), ('XX-HB-6-2025', "not in the bill's text")):
+    for b, why in (('XX-HB-2-2025', 'outside struck words'), ('XX-HB-1-2025', "not in the bill's text"), ('XX-HB-6-2025', "not in the bill's text")):
         assert dd[b]['held_by'] == 'GQ' and why in dd[b]['why'] and dd[b]['g1'] is None, (b, dd[b])
     assert dd['XX-HB-8-2025']['gq']['result'] == 'pass' and dd['XX-HB-8-2025']['held_by'] != 'GQ', dd['XX-HB-8-2025']
     both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is five days')
@@ -3883,16 +3884,22 @@ def claude_only_audit_never_lets_a_bills_g3_witness_it(t):
     assert run('shadow.py', 'verify', '--root', X).returncode == 0
 
 
+W5_EXAM = {'kind': 'W5 (charter W3 re-measure after D61 fixes; trail D62): the full checker route (readers G0-G2, G3, panel) on master ec8eb185f',
+           'created': '2026-12-21T06:37:51Z', 'written': '2026-12-21T06:37:51Z', 'model': 'qwen/qwen4-max'}   # W5's own identifying fields
+
+
 @check
 def claude_only_is_the_default_and_an_old_exam_stays_outside(t):
-    """D83: with no setting a profile is Claude only; an exam written before the setting existed (a truth source or a
-    model, no `independence`) stays outside, so a finished outside run is never re-read as Claude only."""
+    """D83: with no setting a profile is Claude only; an old outside exam (no `independence`) stays outside ONLY when it
+    is on checker.KNOWN_OLD_EXAMS by its exact identifying fields (D91c): a copy with its kind edited, or re-dated to a
+    date-only stamp, or any truth/model exam dated before the change, is refused."""
     ck = ck_module()
     assert ck.independence({}) == 'claude-only' and ck.independence(None) == 'claude-only', 'the default is Claude only'
     assert ck.independence({'independence': 'outside'}) == 'outside'
-    assert ck.independence({}, {'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol'], 'began': '2026-12-17T10:00:00Z'}) == 'outside', 'an old exam stays outside'
-    assert ck.independence({}, {'kind': 'W3b: the remaining gates', 'written': '2026-12-21T00:54:40Z'}) == 'outside', 'a named old exam'
-    for late in ({'truth': 'audit'}, {'kind': 'W3b: hand', 'written': '2026-12-21T00:54:41Z'}, {'kind': 'mine', 'written': '2026-12-21T00:54:40Z'}, {'truth': 'audit', 'began': '2026-12-22T10:00:00Z'}, {'kind': 'hand-written', 'began': '2026-12-17T10:00:00Z'}):
+    assert ck.independence({}, {**W5_EXAM, 'bills': ['XX-HB-1-2025'], 'bar': 'x'}) == 'outside', 'W5 stays outside (fields beyond its id do not matter)'
+    for late in ({**W5_EXAM, 'kind': W5_EXAM['kind'] + ' (copy)'}, {**W5_EXAM, 'created': '2026-12-21', 'written': '2026-12-21'},
+                 {**W5_EXAM, 'model': 'anthropic/claude-sonnet-5-5'}, {'truth': 'audit'},
+                 {'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol'], 'began': '2026-12-17T10:00:00Z'}, {'kind': 'hand-written', 'began': '2026-12-17T10:00:00Z'}):
         try: ck.independence({}, late); raise AssertionError(f'{late} was not refused')
         except SystemExit: pass
     assert ck.independence({'independence': 'outside'}, {'independence': 'claude-only'}) == 'claude-only', 'the exam fixes it'
@@ -3901,9 +3908,9 @@ def claude_only_is_the_default_and_an_old_exam_stays_outside(t):
 
 @check
 def claude_only_exam_without_independence_refuses(t):
-    """D89 item 1: an exam.json with no `independence` is an old outside exam only when it has a truth source or a
-    model and was written before checker.OLD_EXAM_CUTOFF; any other is refused, so a hand-written exam can never fall
-    to the outside path. --independence must agree with an exam's setting."""
+    """D89 item 1, D91c: an exam.json with no `independence` is an old outside exam only when it is on
+    checker.KNOWN_OLD_EXAMS; any other is refused, so a hand-written, copied or re-dated exam can never fall to the
+    outside path. --independence must agree with an exam's setting."""
     P, S, S5, T, R, RD, M = claude_fixture(t, ('XX-HB-2-2025',), calibrated=False)
     D = f'{t}/x/run'; os.makedirs(D); both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period before a handgun is delivered')
     ex = f'{t}/x/exam.json'
@@ -3912,7 +3919,10 @@ def claude_only_exam_without_independence_refuses(t):
     p = go(); assert p.returncode == 2 and 'no "independence"' in p.stderr and not os.path.exists(f'{D}/decisions.jsonl'), (p.stdout, p.stderr[-600:])
     json.dump({'kind': 'hand-written', 'created': '2026-12-20T09:00:00Z'}, open(ex, 'w'))
     p = go(); assert p.returncode == 2 and 'no "independence"' in p.stderr, 'an old exam with no truth or model is refused too'
-    json.dump({'model': 'qwen/qwen4-max', 'created': '2026-12-21T06:37:51Z'}, open(ex, 'w'))   # W5's
+    for copy in ({**W5_EXAM, 'kind': 'W6 copied from W5'}, {**W5_EXAM, 'created': '2026-12-21', 'written': None}):
+        json.dump(copy, open(ex, 'w')); p = go()
+        assert p.returncode == 2 and 'no "independence"' in p.stderr, ('a copied or date-only W5 exam is refused', copy, p.stderr[-300:])
+    json.dump(W5_EXAM, open(ex, 'w'))   # W5's own
     p = go(); assert p.returncode != 0 and 'imported _openrouter' in p.stderr, ('a known-old exam stays outside', p.stderr[-400:])
     json.dump({'model': 'anthropic/claude-sonnet-5-5', 'independence': 'claude-only', 'created': '2026-12-22T09:00:00Z'}, open(ex, 'w'))
     p = go('--independence', 'outside'); assert p.returncode == 2 and 'the exam fixes it' in p.stderr, p.stderr[-400:]
@@ -3939,7 +3949,7 @@ def openrouter_ask_refuses_without_the_env_flag(t):
     assert 'EV_ALLOW_OPENROUTER' not in os.environ
 
 
-GQ_CASES = [   # (bill, operative text, quote, found, operative) for bill_table.quote_check; D89 items 2 and 4
+GQ_CASES = [   # (bill, operative text, quote, found, anchored) for bill_table.quote_check; D89 items 2 and 4, D91
     ('XX-HB-1-2025', 'A person who knowingly\n12 possesses a firearm at a\n13 public gathering is guilty of an infraction.',
      'knowingly possesses a firearm at a public gathering', True, True),                                   # line numbers at a line start
     ('OH-HB-1-2025', 'does not include a 42\nhandgun and does not include any 43\n\nH. B. No. 382 Page 5\nAs Introduced\nfirearm of length 44',
@@ -3951,56 +3961,114 @@ GQ_CASES = [   # (bill, operative text, quote, found, operative) for bill_table.
     ('OR-HB-1-2026', 'firearm transfers conducted on or after [March 15, 2026] January 1, 2028, are void',
      'transfers conducted on or after January 1, 2028', True, True),                                       # Oregon [deleted]
     ('OR-HB-1-2026', 'firearm transfers conducted on or after [March 15, 2026] January 1, 2028, are void',
-     'firearm transfers conducted on or after March 15, 2026', True, False),                               # ... a quote of the deleted words
+     'firearm transfers conducted on or after March 15, 2026', False, False),                              # ... a quote of the deleted words
     ('WA-HB-1-2019', '((It is a class C felony for any person to carry a firearm.)) It is a class B felony for any person to carry a firearm.',
-     'It is a class C felony for any person', True, False),                                                # Washington ((deleted))
+     'It is a class C felony for any person', False, False),                                               # Washington ((deleted))
     ('WA-HB-1-2019', '((It is a class C felony for any person to carry a firearm.)) It is a class B felony for any person to carry a firearm.',
      'It is a class B felony for any person', True, True),
     ('ND-HB-1-2019', 'possesses a dangerous weapon at a public gathering is guilty of r an infraction.',
      'at a public gathering is guilty of an infraction', True, True),                                      # a stray PDF strike letter
+    ('XX-HB-1-2025', 'It is a class C felony for any person to carry a firearm.',
+     'It is a class felony for any person', False, False),                                                 # "C" is a word, not a stray letter (D91d)
     ('XX-HB-1-2025', "the owner‘s permit to carry a concealed handgun is renewed for a further term",
      "the owner's permit to carry ... renewed for a further term", True, True),                            # ‘ and ...
     ('XX-HB-1-2025', 'the owner may carry a concealed handgun in a park and in a school zone',
      'the owner may carry a concealed handgun [...] in a school zone', True, True),                        # ASCII [...]
     ('XX-HB-1-2025', 'the owner may carry a concealed handgun in a park and in a school zone',
-     'in a park and in a school zone ... the owner may carry a concealed handgun', False, True),           # pieces out of order
+     'in a park and in a school zone ... the owner may carry a concealed handgun', True, True),            # pieces in any order (D91a)
     ('XX-HB-1-2025', '[-The waiting period is three days.-] {+The waiting period is five days.+}',
-     '[-The waiting period is three days.-]', True, False),                                                # a piece only of struck words
+     '[-The waiting period is three days.-]', False, False),                                               # a piece only of struck words
     ('XX-HB-1-2025', '[-The waiting period is three days.-] {+The waiting period is five days.+}',
-     'The waiting period is three days', True, False),                                                     # ... quoted without its marks
+     'The waiting period is three days', False, False),                                                    # ... quoted without its marks
+    ('XX-HB-1-2025', 'A person may not possess a firearm in a park. [-A person who does so shall be fined.-]',
+     'A person may not possess a firearm ... shall be fined', False, True),                                # a short piece only struck: not found (D91d)
+    ('XX-HB-1-2025', 'a fine of not more than $1,000 is imposed on the seller', 'a fine of not more than $1.000', False, False),   # digits exact
+    ('XX-HB-1-2025', 'a fine of not more than $1,000 is imposed on the seller', 'a fine of not more than $1,000', True, True),
+    ('XX-HB-1-2025', 'a person prohibited under 18 U.S.C. 922(g)(4) may not possess a firearm',
+     'prohibited under 18 U.S.C. 922-g-4 may not possess', False, False),
+    ('XX-HB-1-2025', 'a person prohibited under 18 U.S.C. 922(g)(4) may not possess a firearm',
+     'prohibited under 18 U.S.C. 922(g)(4) may not possess', True, True),
+    ('XX-HB-1-2025', 'SECTION 1. (b)(1) Except as provided in subdivision (b)(2), it is an offense to carry',
+     '(1) Except as provided in subdivision (b)(2), it is an offense', True, True),                       # a piece starting inside "(b)(1)"
+    ('XX-HB-1-2025', 'SECTION 1. (b)(1) Except as provided in subdivision (b)(2), it is an offense to carry',
+     'Except as provided in subdivision (2), it is an offense', False, False),                             # ... only at a piece's start
     ('XX-HB-1-2025', 'the owner may carry a concealed handgun in a park', 'the owner ... a park', True, False),  # pieces too short
     ('XX-HB-1-2025', 'the owner may carry a concealed handgun in a park', '...', False, False),          # empty
     ('XX-HB-1-2025', 'the owner may carry a concealed handgun in a park', '', False, False),
 ]
+GQ_COPIES = {   # bill: (saved copy, operative text, [(quote, found, anchored, operative)]): the enacted title anchors, a summary never (D91b)
+    'MS-HB-1-2021': ('AN ACT TO AMEND SECTION 97-37-1, MISSISSIPPI CODE OF 1972, TO REVISE THE PENALTY FOR CARRYING A CONCEALED WEAPON; '
+                     'AND FOR RELATED PURPOSES.\nBE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MISSISSIPPI:\nSECTION 1. A person who '
+                     'carries a concealed pistol shall be guilty of a misdemeanor.\n', 'A person who carries a concealed pistol shall be guilty of a misdemeanor.',
+                     [('TO REVISE THE PENALTY FOR CARRYING A CONCEALED WEAPON', True, True, False),
+                      ('A person who carries a concealed pistol shall be guilty', True, True, True)]),
+    'UT-HB-1-2026': ('LONG TITLE\nGeneral Description:\nThis bill addresses the open carrying of a firearm.\nHighlighted Provisions:\nThis bill '
+                     'allows a person to openly carry a loaded firearm in a vehicle.\nBe it enacted by the Legislature of the state of Utah:\n'
+                     'Section 1. A person may carry an unloaded firearm in a vehicle.\n', 'A person may carry an unloaded firearm in a vehicle.',
+                     [('allows a person to openly carry a loaded firearm', True, False, False),
+                      ('This bill addresses the open carrying of a firearm', True, False, False)]),
+    'UT-SB-1-2025': ('AN ACT relating to firearms; allowing a person to carry a firearm openly.\nBe it enacted by the Legislature of the '
+                     'state of Utah:\nSection 1. A person may carry a firearm in a vehicle.\n', 'A person may carry a firearm in a vehicle.',
+                     [('allowing a person to carry a firearm openly', True, False, False)]),   # Utah: never a title, whatever it opens with
+    'SD-HB-1-2024': ('LONG TITLE\nThis act allows a person to carry a firearm openly.\nBE IT ENACTED BY THE LEGISLATURE OF THE STATE OF '
+                     'SOUTH DAKOTA:\nSection 1. A person may carry a firearm in a vehicle.\n', 'A person may carry a firearm in a vehicle.',
+                     [('allows a person to carry a firearm openly', True, False, False)]),     # a head that does not open as a title: summary
+    'NV-AB-1-2021': ('AN ACT relating to firearms; revising the background check requirement; and providing other matters properly relating '
+                     'thereto.\nLegislative Counsel’s Digest:\nExisting law requires a background check before the transfer of a firearm.\n'
+                     'THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:\nSection 1. A transfer of '
+                     'a firearm requires a background check by a licensed dealer.\n', 'A transfer of a firearm requires a background check by a licensed dealer.',
+                     [('revising the background check requirement', True, True, False),
+                      ('Existing law requires a background check before the transfer', True, False, False)]),
+    'CO-HB-1-2021': ('A BILL FOR AN ACT\nCONCERNING THE STORAGE OF FIREARMS IN VEHICLES.\nBill Summary\nThe bill requires a person to store '
+                     'a firearm in a locked container.\nBe it enacted by the General Assembly of the State of Colorado:\nSECTION 1. A person '
+                     'shall store a handgun in a locked box in a vehicle.\n', 'A person shall store a handgun in a locked box in a vehicle.',
+                     [('CONCERNING THE STORAGE OF FIREARMS IN VEHICLES', True, True, False),
+                      ('The bill requires a person to store a firearm', True, False, False)]),
+}
 
 
 @check
 def claude_only_quote_step_folds_pdf_layout_and_state_marks(t):
-    """D89 items 2 and 4 (GQ): line numbers, page headers, Mississippi * * *, Oregon [deleted], Washington ((deleted)),
-    a stray strike letter, the ‘ quote and ASCII [...] no longer hold a right quote; an empty or "..." quote, pieces
-    under 4 words, pieces out of order and a piece only of struck words never pass. D89c: each reader needs an
-    operative piece (standard); --gq strict needs every long piece operative."""
+    """D89 items 2 and 4, D91 (GQ): line numbers, page headers, Mississippi * * *, Oregon [deleted], Washington
+    ((deleted)), a stray lowercase strike letter, the ‘ quote and ASCII [...] no longer hold a right quote, and pieces may
+    come in any order; an empty or "..." quote, pieces under 4 words, a piece found only in struck words (even a short
+    one), a dropped one-letter word and a number with other inner punctuation never pass. Standard: each reader needs a
+    long piece in the operative text or the ENACTED title (Mississippi, Nevada and Colorado titles cut before their
+    digest or summary; Utah's LONG TITLE is a summary); --gq strict: every long piece operative."""
     sys.path.insert(0, TOOLS); import importlib; bt = importlib.import_module('bill_table'); importlib.reload(bt); sys.path.remove(TOOLS)
     bad = []
-    for b, op, q, found, operative in GQ_CASES:
+    for b, op, q, found, anchored in GQ_CASES:
         r = bt.quote_check({'operative_text': op, 'title': 'An act about firearms'}, b, q)
-        if (r['found'], r['operative']) != (found, operative): bad.append((b, q, r))
+        if (r['found'], r['anchored']) != (found, anchored): bad.append((b, q, r))
+    C = f'{t}.copies'; os.makedirs(C, exist_ok=True)   # beside t: the fixture below makes t itself
+    for b, (copy, op, cases) in GQ_COPIES.items():
+        f = f'{C}/{b}.txt'; open(f, 'w').write(copy)
+        inst = {'operative_text': op, 'provenance': {'saved_copy': {'path': f}}}
+        for q, found, anchored, operative in cases:
+            r = bt.quote_check(inst, b, q)
+            if (r['found'], r['anchored'], r['operative']) != (found, anchored, operative): bad.append((b, q, r))
     assert not bad, bad
     r = bt.quote_check({'operative_text': 'the owner may carry'}, 'XX-HB-1-2025', '... ')
     assert r['why'] and 'empty' in r['why'], r
+    # decide: the standard rule and --gq strict, per reader
     P, S, S5, T, R, RD, M = claude_fixture(t, ('XX-HB-2-2025',), calibrated=False)
     paths = {os.path.basename(f)[:-5]: f for f in glob.glob(f'{S}/instruments/*/*.json')}
-    i2 = json.load(open(paths['XX-HB-2-2025'])); i2['operative_text'] = '[-The old waiting period is three days.-] {+The new waiting period is five days.+}'
-    json.dump(i2, open(paths['XX-HB-2-2025'], 'w'))
-    D = f'{t}/run'; q = 'The old waiting period is three days ... The new waiting period is five days'
-    both(D, 'XX-HB-2-2025', 'rung 3', q)
+    f = f'{t}/XX-HB-2-2025.txt'
+    open(f, 'w').write('AN ACT relating to waiting periods for the delivery of handguns.\nBE IT ENACTED BY THE LEGISLATURE OF THE STATE OF XX:\n'
+                       'Section 1. The waiting period before a handgun is delivered is three days. [-A dealer who delivers early shall be fined.-]\n')
+    i2 = json.load(open(paths['XX-HB-2-2025'])); i2.setdefault('provenance', {})['saved_copy'] = {'path': f}; json.dump(i2, open(paths['XX-HB-2-2025'], 'w'))
+    D = f'{t}/run'
+    both(D, 'XX-HB-2-2025', 'rung 3', 'relating to waiting periods for the delivery of handguns ... The waiting period before a handgun is delivered')
     p = claude_decide(t, P, T, D, S); d = decisions(D)['XX-HB-2-2025']
     assert d['gq']['result'] == 'pass' and d['gq']['rule'] == 'standard', d['gq']
     p = claude_decide(t, P, T, D, S, '--gq', 'strict'); d = decisions(D)['XX-HB-2-2025']
     assert d['held_by'] == 'GQ' and 'strict' in d['why'], d
-    reader_answer(D, 'XX-HB-2-2025', 2, 'rung 3', 'The old waiting period is three days')   # reader 2: struck words only
+    reader_answer(D, 'XX-HB-2-2025', 2, 'rung 3', 'relating to waiting periods for the delivery of handguns')   # reader 2: the title only
     p = claude_decide(t, P, T, D, S); d = decisions(D)['XX-HB-2-2025']
-    assert d['held_by'] == 'GQ' and 'quote 2' in d['why'] and 'not in the operative text' in d['why'], d
+    assert d['gq']['result'] == 'pass', ('the enacted title anchors a reader (D91b)', d['gq'])
+    reader_answer(D, 'XX-HB-2-2025', 2, 'rung 3', 'The waiting period before a handgun is delivered ... shall be fined')   # a piece only struck
+    p = claude_decide(t, P, T, D, S); d = decisions(D)['XX-HB-2-2025']
+    assert d['held_by'] == 'GQ' and 'quote 2' in d['why'] and 'outside struck words' in d['why'], d
     reader_answer(D, 'XX-HB-2-2025', 2, 'rung 3', '')   # an empty quote is never dropped
     p = claude_decide(t, P, T, D, S); d = decisions(D)['XX-HB-2-2025']
     assert d['held_by'] == 'GQ' and 'quote 2' in d['why'] and 'empty' in d['why'], d
@@ -4051,6 +4119,14 @@ def claude_only_result_model_must_be_the_identitys(t):
     assert d['held_by'] == 'G3' and 'names no model' in d['why'], d
     wave_says(f'{D}/third/wave', js, ans, model='claude-sonnet-5-5-20261201[1m]')   # a dated or 1m spelling is the same model
     claude_decide(t, P, T, D, S); assert decisions(D)['XX-HB-2-2025']['result'] == 'apply', decisions(D)['XX-HB-2-2025']
+    # D91e: Haiku (the tool summariser) may appear beside the answering model, with fewer output tokens; nothing else may
+    for usage, why in (({'claude-sonnet-5-5': 400, 'claude-haiku-5-5': 900}, 'did not write most of the answer'),
+                       ({'claude-sonnet-5-5': 400, 'claude-opus-5-5': 10}, 'claude-opus-5-5 also answered'),
+                       ({'claude-sonnet-5-5': 400, 'gpt-6': 10}, 'gpt-6 also answered'),
+                       ({'claude-sonnet-5-5': 400, 'claude-haiku-5-5': 30}, None)):
+        wave_says(f'{D}/third/wave', js, ans, model=usage)
+        claude_decide(t, P, T, D, S); d = decisions(D)['XX-HB-2-2025']
+        assert (d['result'] == 'apply') if why is None else (d['held_by'] == 'G3' and why in d['why']), (usage, d)
     t2 = f'{t}/a'; P, S, T, D, X = claude_sealed(t2); B2 = 'XX-HB-2-2025'
     go = lambda *a: ck_claude('spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S)
     assert go('prepare').returncode == 0
