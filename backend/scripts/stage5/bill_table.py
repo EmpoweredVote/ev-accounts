@@ -134,6 +134,36 @@ def words_source(inst, bid, words, saved_root=None):
     return None, missing
 
 
+def quote_in_operative(inst, bid, quote, saved_root=None):
+    """None when a reader's quote is in the bill's operative text, else why not (the checker's decide-time quote step,
+    GQ, Claude-only design 2026-12-21). The pieces (split at "..." as words_source splits them) are matched with
+    whitespace and case folded, and stricter than words_source in two ways: a piece with no change marks must be in the
+    text AS PASSED (struck words dropped), so a quote found only in struck text fails; a piece that keeps its marks
+    must be in the marked text as printed. The saved-copy fallback reads the copy from its enacting clause on (else
+    with its official title cut out), so a quote found only in the title fails."""
+    import bill_readers
+    marked = lambda x: bool(re.search(r'\{\+|\+\}|\[-|-\]', x))
+    pieces = [x for x in re.split(r'\s*(?:\.\.\.|…|\[…\])\s*', quote or '') if x.strip()]
+    if not pieces: return None
+    def found(x, text, passed): return fold(x) in text if marked(x) else fold(as_passed(x)) in passed
+    op = inst.get('operative_text') or ''
+    text, passed = fold(op), fold(as_passed(op))
+    missing = [x for x in pieces if not found(x, text, passed)]
+    if not missing: return None
+    whole, _, label = bill_readers.full_copy(inst, bid, saved_root)
+    if whole and not label:
+        m = bill_readers.ENACTING.search(whole)
+        body = whole[m.start():] if m else whole
+        if not m:
+            t = bill_readers.official_title(whole)
+            body = re.sub(r'\s+', ' ', body).replace(re.sub(r'\s+', ' ', t), ' ', 1) if t else body
+        btext, bpassed = fold(body), fold(as_passed(body))
+        missing = [x for x in missing if not found(x, btext, bpassed)]
+        if not missing: return None
+    return ('a reader quote is not in the operative text (only in struck words, the title, prior law, or nowhere): "'
+            + re.sub(r'\s+', ' ', missing[0]).strip()[:120] + '"')
+
+
 def instrument_paths(store):
     return {os.path.basename(p)[:-5]: p for p in glob.glob(os.path.join(store, 'instruments', '*', '*.json'))}
 

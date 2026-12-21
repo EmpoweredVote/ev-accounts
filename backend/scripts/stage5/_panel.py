@@ -6,10 +6,12 @@ scripts of 2026-12-17 (panel.py, final.py, load.py).
 
 A bill is decided only when both judge reads agree and every bill with identical text agrees: on 2026-12-17 the judge
 gave HI-SB-416-2023 rung 4 and HI-SB-416-2024 no rung on the same words. Anything else is unsettled, never a guess.
-The OpenRouter key is read by _openrouter.key() and never printed."""
-import re
+The OpenRouter key is read by _openrouter.key() and never printed. _openrouter is imported only by ask_all, the
+outside path (`independence: outside`): a Claude-only run never loads it (2026-12-21, D83).
 
-import _openrouter as orr
+Claude only (D83): every Claude id shares the company `anthropic`, so a company comparison would refuse every pair.
+A Claude-only run compares IDENTITIES instead: the model and the method it read with (identity(); clash(by='identity'))."""
+import re
 
 RUNGS = 5
 # Spec 2026-12-18: the companies that decide a G0 hold. Never G3's company (_openrouter.MODEL) nor an audit company
@@ -28,17 +30,49 @@ def company(model):
     return m.split('/')[0]
 
 
-def clash(a, b):
-    """The companies in both lists of model ids (or company names), sorted."""
-    return sorted({company(x) for x in a} & {company(x) for x in b})
+# Claude-only identities (2026-12-21, D83; design claude-only-design-2026-12-21 section 1). A plain model id is a
+# blind read of the reader prompt, answer only; `method/<name>@<model>` is that model answering through a method.
+SONNET, OPUS = 'anthropic/claude-sonnet-5-5', 'anthropic/claude-opus-5-5'
+METHOD = 'method/question-list@opus'   # fact questions, then the fixed rung table (question-list-2026-12-20)
+QUOTE_CHECK = 'mechanical/quote-check'
+CLAUDE_DECISION_MODELS = [SONNET, METHOD]   # the panel's deciders in a Claude-only run; the judge stays Opus x2
+WAVE_MODEL = {'claude-opus-5-5': 'opus', 'claude-sonnet-5-5': 'sonnet', 'claude-haiku-5-5': 'haiku'}
 
 
-def g0_opinions(g0, outside):
+def identity(model):
+    """The model and method of one read, as one id: 'sonnet' / 'claude-sonnet-5-5' / 'anthropic/claude-sonnet-5-5'
+    -> 'anthropic/claude-sonnet-5-5'; 'method/question-list@opus' stays; an outside id stays (lower case)."""
+    m = str(model).strip().lower()
+    if '/' in m: return m
+    full = {v: k for k, v in WAVE_MODEL.items()}.get(m, m)
+    return f'anthropic/{full}' if full.startswith('claude') else m
+
+
+def wave_model(ident):
+    """wave.py's model name for a Claude identity: 'anthropic/claude-sonnet-5-5' -> 'sonnet'; 'method/x@opus' -> 'opus'."""
+    i = identity(ident)
+    if i.startswith('method/'): return i.rsplit('@', 1)[1]
+    return WAVE_MODEL.get(i.split('/', 1)[1], i.split('/', 1)[1])
+
+
+def is_claude(ident):
+    i = identity(ident)
+    return i.startswith(('anthropic/', 'method/', 'mechanical/'))
+
+
+def clash(a, b, by='company'):
+    """The companies (by='identity': the model+method identities) in both lists of model ids, sorted."""
+    key = identity if by == 'identity' else company
+    return sorted({key(x) for x in a} & {key(x) for x in b})
+
+
+def g0_opinions(g0, outside, label='outside model'):
     """The judge's opinions on a G0 hold: [(who, answer, argument)]: reader 1, reader 2 (an abstain's reason
-    included), then each deciding model in the order given (its reasoning, else its error)."""
+    included), then each deciding model in the order given (its reasoning, else its error). A Claude-only run labels
+    its deciders 'deciding read'."""
     ans, why = list(g0.get('answers') or []), list(g0.get('reasoning') or [])
     ops = [(f'reader {n + 1}', ans[n] if n < len(ans) else None, why[n] if n < len(why) else None) for n in range(2)]
-    return ops + [(f'outside model {m}', r.get('answer'), r.get('reasoning') or r.get('error')) for m, r in outside.items()]
+    return ops + [(f'{label} {m}', r.get('answer'), r.get('reasoning') or r.get('error')) for m, r in outside.items()]
 
 
 def norm(answer):
@@ -63,7 +97,9 @@ def settle(read1, read2, twins=None):
 
 
 def ask_all(prompt, models, key, seed=20261217, base=None, bill=None, wait=5):
-    """One call per model on the reader prompt (its output section replaced): {model: _openrouter.ask's reply}."""
+    """One call per model on the reader prompt (its output section replaced): {model: _openrouter.ask's reply}. The
+    outside path only: the import is here so a Claude-only run never loads _openrouter."""
+    import _openrouter as orr
     p = orr.for_third(prompt)
     return {m: orr.ask(p, m, seed, key, base=base, bill=bill, rungs=RUNGS, wait=wait) for m in models}
 

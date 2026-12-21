@@ -13,11 +13,34 @@ passes, holds the rest, and reverses a decision later evidence contradicts.
 | G0 readers | both readers give the same answer, neither `ask-chris` nor `cannot-read`; reader 2 read the prompt re-ordered (the bill first, the rulings reversed), so agreement is also stability on a re-read. A text fault (no change marks, no prior law: `bill_readers.text_fault`, `prior-law-status.tsv`) gets no reader prompt and is held here as `text-fault` | `bill-split`, `fault` (both cannot-read, or a text fault) or `question` item |
 | G1 precedent | the answer is among the answers of the example bills of every ruling both readers cite (`_precedent.py`) | `question` item |
 | G2 impact | `rule_impact` raises no warning sign but `gated` (it reads the votes, not the decision) | `question` item |
-| G3 third model | another vendor's model (OpenRouter, `qwen/qwen4-max`, chosen by a bake-off on 30 tuning bills 2026-12-16) gives the same answer | `question` item |
+| GQ quote (Claude only) | every quote the answer rests on (both readers', or the panel judge's clause) is in the operative text, whitespace and case folded, not only in struck words, the title or prior law (`bill_table.quote_in_operative`); free | `question` item |
+| G3 third check | Claude only: every G3 identity gives the same answer (`third prepare --option sonnet\|method\|both`; a missing answer holds). Outside: another vendor's model (OpenRouter, `qwen/qwen4-max`, bake-off 2026-12-16) | `question` item |
 
 A held bill keeps its flag: its people stay out of the record and the spoke stays blank, which is correct. Its row
 gets `checker: {held, why, run}`; the list item blocks nothing and is seen at the season approval. A held bill is not
 a question for Chris: the panel decides it and writes why ([bill-reader-learning.md](bill-reader-learning.md) §1a).
+
+## Claude only (Chris 2026-12-21, D83)
+
+No OpenRouter. `independence: claude-only` (profile or exam; the default for new ones) runs every check on Claude
+models as wave.py jobs and never imports `_openrouter`; `independence: outside` keeps the old path, and an exam
+written before the setting stays outside. Design: `.planning/research/bill-reader-calibration/claude-only-design-2026-12-21/`.
+
+- **We check in different ways, not only with different models.** Identity = model + method:
+  `anthropic/claude-sonnet-5-5` (blind on the reader prompt, answer only), `method/question-list@opus` (fact questions,
+  then the method's fixed rung table; the method stays in its research folder, `--method-dir` or `fact_method_dir`,
+  pinned by sha256). Every comparison that was by company is by identity.
+- **G3:** `checker.py decide` (holds at G3), `checker.py third prepare --dir <run> --option sonnet|method|both`,
+  `wave.py <run>/third/jobs.tsv --out <run>/third/wave`, `decide` again. A bill the panel decided takes
+  `--panel-option` (or `opus`), refused when it repeats one of that bill's panel deciders.
+- **Panel:** deciders Sonnet blind + the method (`panel prepare` twice: deciders' jobs, then the judges'); the judge
+  stays Opus x2 in opposite orders; a decider that is G3's is refused.
+- **Audit** (`audit_mode: claude-only` in `exam.json`): witnesses Sonnet blind x2 (reader 1's and reader 2's prompt),
+  the method and the mechanical quote check; judge Opus x2 in opposite orders; tiebreak a third Opus read with the
+  witnesses rotated (`spot audit tiebreak` writes `audit/tiebreak-jobs.tsv`). A bill's own G3 identity never witnesses
+  it. `prepare` writes `audit/jobs.tsv`: run it, prepare again for the judges, then `load`; score-order is unchanged.
+- **What it cannot catch:** a misreading every Claude model shares. Only the mechanical checks and Chris's original
+  answers are free of it. The bars do not move.
 
 ## The switch
 
@@ -100,5 +123,6 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
 
 ## Costs
 
-Say the tokens before every model step (memory `cost-in-tokens`). Readers ≈ 128,000 tokens a bill (two Opus agents,
+Say the tokens before every model step (memory `cost-in-tokens`). Claude only (plan guesses, printed by each
+`prepare`): Sonnet blind ~30,000 a read, the fact-question method ~60,000 (Opus), an Opus judge read ~150,000. Readers ≈ 128,000 tokens a bill (two Opus agents,
 exam of 53); the third model ≈ 30,000 at most, paid only for bills that passed G0 to G2. `decide` prints both. Audit: ~$0.15 of outside models and two outside judge reads a bill (OpenRouter; not measured yet, plan guess ~$0.20), plus one tiebreak read an unsettled bill; canaries add ~600,000 per 10 live bills.

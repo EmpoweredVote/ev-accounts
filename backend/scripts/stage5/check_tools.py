@@ -63,6 +63,7 @@ def batch(tmp, people, research, evidence=None, ncols=2):
 
 CHECKS = []
 def check(f): CHECKS.append(f); return f
+OUTSIDE = {'independence': 'outside'}   # a profile on the outside path (checks written before 2026-12-21, D83)
 LEG_BRANCH = {'STAGE5_TEST_BRANCH': 'stage5-tp-zz'}   # leg.py's branch check reads this instead of git (a test runs in any checkout)
 
 
@@ -1418,7 +1419,9 @@ def readers_fixture(t, flagged=('XX-HB-1-2025', 'XX-HB-2-2025'), flags=None):
     d['votes'] = [{'members': [{'name': 'Bob Marrowgate', 'politician_id': 'p-2b8e4d77', 'vote': 'yea'}]}]; json.dump(d, open(inst, 'w'))
     R = f'{t}/research'; S5 = f'{R}/stage5'; os.makedirs(S5)
     P = f'{t}/profile.json'
-    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': R, 'stage5': S5, 'control_groups': []}, open(P, 'w'))
+    # independence outside: the checks written before 2026-12-21 (D83) test the outside path; the claude_only_* checks
+    # set claude-only themselves
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': R, 'stage5': S5, 'control_groups': [], 'independence': 'outside'}, open(P, 'w'))
     json.dump({'topic_key': 'tp', 'codebook': 'v1', 'ladder_text': 'Question: "How free is carry?"\n1. Ban.\n2. Strict.\n3. Middle.\n4. Loose.\n5. Free.\n'},
               open(f'{S5}/coder-config.json', 'w'))
     open(f'{S5}/coder-rulings.md', 'w').write('# rulings\n\n## General {all}\n\n- [g.fees] A fee waiver alone is direction only.\n\n'
@@ -1756,7 +1759,7 @@ def panel_companies_and_g0_opinions(t):
     m = panel_module(); ck = ck_module()
     assert m.company('deepseek/deepseek-v4-pro') == 'deepseek' and m.company('qwen') == 'qwen'
     assert m.clash(['deepseek/a', 'google/b'], ['qwen/x', 'deepseek/y']) == ['deepseek'] and m.clash(['a/x'], ['b/y']) == []
-    taken = {m.company(x) for x in ck.AUDIT_MODELS + [ck._openrouter.MODEL]}
+    taken = {m.company(x) for x in ck.AUDIT_MODELS + [ck._or().MODEL]}
     assert m.DECISION_MODELS and not m.clash(m.DECISION_MODELS, sorted(taken)), (m.DECISION_MODELS, taken)
     ops = m.g0_opinions({'answers': ['ask-chris', 'rung 3'], 'reasoning': ['the text is unclear', 'sets a wait']},
                         {'deepseek/a': {'answer': 'rung 3', 'reasoning': 'r'}, 'google/b': {'answer': None, 'error': 'busy'}})
@@ -2105,13 +2108,13 @@ def the_audit_refuses_a_company_that_decided_the_bill(t):
     """No company both decides a bill and audits it: a sealed panel decision whose deciding models include an audit
     company is refused before the audit asks anyone."""
     ck = ck_module(); X = f'{t}/spot'; os.makedirs(f'{X}/sealed/XX-HB-4-2025')
-    ck.audit_exam(X, 'tp')
+    ck.audit_exam(X, 'tp', OUTSIDE)
     json.dump({'bill': 'XX-HB-4-2025', 'answer': 'rung 2', 'decided_by': 'panel', 'panel': {'models': ['x-ai/some-model']}, 'g3': {'model_asked': 'qwen/qwen4-max'}},
               open(f'{X}/sealed/XX-HB-4-2025/decision.json', 'w'))
     import io, contextlib
     err = io.StringIO()
     try:
-        with contextlib.redirect_stderr(err): ck.audit_exam(X, 'tp')
+        with contextlib.redirect_stderr(err): ck.audit_exam(X, 'tp', OUTSIDE)
         raise AssertionError('an audit company decided a sealed bill: refused')
     except SystemExit: pass
     assert 'x-ai' in err.getvalue() and 'decided' in err.getvalue(), err.getvalue()
@@ -2926,7 +2929,7 @@ def the_audit_judge_is_never_a_deciding_company(t):
     q = run('checker.py', 'spot', 'audit', 'prepare', '--no-models', '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
     assert q.returncode == 2 and 'XX-HB-2-2025' in q.stderr and 'anthropic' in q.stderr and not os.path.exists(f'{X}/audit'), \
         f'an Opus judge on a bill the Opus readers decided is refused, naming the bill, before anything is written\n{q.stdout}\n{q.stderr}'
-    ck = ck_module(); Y = f'{t}/y'; os.makedirs(Y); e = ck.audit_exam(Y, 'tp')
+    ck = ck_module(); Y = f'{t}/y'; os.makedirs(Y); e = ck.audit_exam(Y, 'tp', OUTSIDE)
     assert e['audit_judges'] == ck.AUDIT_JUDGE_MODELS == ['openai/gpt-6.2-sol', 'x-ai/grok-4.7', 'z-ai/glm-5.3'], e
     judge_seal(Y, 'XX-HB-1-2025', {'g3': {'model_asked': 'qwen/qwen4-max', 'model': 'qwen/qwen4-max'}})
     judge_seal(Y, 'XX-HB-2-2025', {'g3': {'model_asked': 'openai/gpt-x', 'model': 'openai/gpt-x'}})
@@ -3581,19 +3584,313 @@ def a_tamper_the_current_rule_refuses_is_void(t):
     assert ck.tamper_void(twice, 'The person is at least eighteen (18) years of age;') and not ck.tamper_void('Sec. 1. The waiting period is three days.', 'The waiting period is three days')
 
 
+# ---- Claude only (2026-12-21, D83): every check on Claude models, as wave.py jobs; _openrouter never loaded ----
+
+BLOCKED = r'''
+import runpy, sys, urllib.request
+class _Block:
+    def find_spec(self, name, path=None, target=None):
+        if name == '_openrouter': raise ImportError('a Claude-only run imported _openrouter')
+        return None
+sys.meta_path.insert(0, _Block())
+def _net(*a, **k): raise RuntimeError('a Claude-only run opened a network connection')
+urllib.request.urlopen = _net
+tools = sys.argv[1]; sys.path.insert(0, tools); sys.argv = [tools + '/checker.py'] + sys.argv[2:]
+runpy.run_path(tools + '/checker.py', run_name='__main__')
+'''
+
+
+def ck_claude(*args):
+    """checker.py run with _openrouter made unimportable and urlopen poisoned: a Claude-only step that loads or calls
+    the outside path fails loudly (claude_only_never_imports_openrouter)."""
+    p = subprocess.run([sys.executable, '-I', '-c', BLOCKED, TOOLS, *args], capture_output=True, text=True,
+                       env={k: v for k, v in os.environ.items() if not k.startswith(('LEGISCAN_', 'OPENROUTER_'))})
+    return p
+
+
+METHOD_RENDER = '''import os, re
+HERE = os.path.dirname(os.path.abspath(__file__))
+def questionnaire(path=None): return {'questions': [{'id': 'Q01', 'answer_values': ['rung 2', 'rung 3', 'no-rung', "can't tell"]}]}
+def prompt(texts, bill, order):
+    return 'FACT QUESTIONS ' + bill + '\\n' + open(f'{texts}/{bill}.txt').read() + '\\nTITLE ' + open(f'{texts}/{bill}.title.txt').read()
+def haystack(texts, bill):
+    t = re.sub(r'\\s+', '', open(f'{texts}/{bill}.txt').read()); return t, t
+def score_answers(raw, hay, qd):
+    e = raw.get('Q01') or {}; v = e.get('answer'); q = re.sub(r'\\s+', '', e.get('quote') or '')
+    ok = v in ('no-rung', "can't tell") or bool(q and q in hay[0])
+    used = v if ok else "can't tell"
+    return {'Q01': used}, {'Q01': {'given': v, 'used': used, **({} if ok else {'why': 'quote not in text'})}}
+def load_table(path=None):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('rt_stub', os.path.join(HERE, 'rung_table.py'))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+'''
+METHOD_TABLE = '''def decide(answers):
+    v = answers.get('Q01')
+    return {'result': 'hold' if v == "can't tell" else v, 'fired': [], 'decisive': ['Q01'], 'why': 'Q01 is %s.' % v}
+'''
+
+
+def method_stub(t):
+    """A fact-question method folder with the real folder's interface (render.py: prompt, haystack, questionnaire,
+    score_answers, load_table; rung_table.py: decide): one question whose answer is the rung, its quote checked."""
+    M = f'{t}/method'; os.makedirs(M, exist_ok=True)
+    open(f'{M}/render.py', 'w').write(METHOD_RENDER); open(f'{M}/rung_table.py', 'w').write(METHOD_TABLE)
+    return M
+
+
+def claude_fixture(t, flagged, calibrated=True):
+    P, S, S5, T, R, RD = checker_fixture(t, flagged, calibrated)
+    M = method_stub(t)
+    json.dump({**json.load(open(P)), 'independence': 'claude-only', 'fact_method_dir': M}, open(P, 'w'))
+    return P, S, S5, T, R, RD, M
+
+
+def claude_decide(t, P, T, D, S, *extra):
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, ok=False)
+    return ck_claude('decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', f'{t}/rulings', *extra)
+
+
+def jobs_tsv(path):
+    return {r['name']: r for r in csv.DictReader(open(path), delimiter='\t')}
+
+
+def job_for(jobs, prefix):
+    hit = [n for n in jobs if n.startswith(prefix)]
+    assert len(hit) == 1, (prefix, sorted(jobs)); return hit[0]
+
+
+def wave_says(out, job, obj):
+    os.makedirs(out, exist_ok=True)
+    json.dump({'is_error': False, 'result': obj if isinstance(obj, str) else json.dumps(obj), 'num_turns': 1,
+               'usage': {'input_tokens': 900, 'output_tokens': 40}}, open(f'{out}/{job}.result.json', 'w'))
+
+
+def method_says(b, answer, quote):
+    return {'bill': b, 'answers': {'Q01': {'answer': answer, 'section': '1', 'quote': quote}}}
+
+
+SON, MET, OPU = 'anthropic__claude-sonnet-5-5', 'method__question-list_at_opus', 'anthropic__claude-opus-5-5'
+
+
+@check
+def claude_only_never_imports_openrouter(t):
+    """D83 (Chris 2026-12-21, Claude models only): a Claude-only decide, third prepare, panel and audit never import
+    _openrouter or open a network connection. Control first: the same runner on the outside path fails, so the guard
+    can fail (every other claude_only_* check runs its checker steps through it too)."""
+    P, S, S5, T, R, RD, M = claude_fixture(t, ('XX-HB-2-2025',))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+    out = json.load(open(P)); json.dump({**out, 'independence': 'outside'}, open(P, 'w'))
+    p = claude_decide(t, P, T, D, S, '--model', 'stub/model')
+    assert p.returncode != 0 and 'imported _openrouter' in p.stderr, ('control: the outside path must trip the guard', p.stdout, p.stderr[-400:])
+    json.dump(out, open(P, 'w'))
+    p = claude_decide(t, P, T, D, S)
+    assert p.returncode == 0 and 'imported _openrouter' not in p.stderr, (p.stdout, p.stderr[-800:])
+    p = ck_claude('panel', 'prepare', '--profile', P, '--dir', D, '--store', S)
+    assert p.returncode == 0, (p.stdout, p.stderr[-800:])
+    p = ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'both')
+    assert p.returncode == 0, (p.stdout, p.stderr[-800:])
+
+
+@check
+def claude_only_decide_holds_a_missing_g3_answer(t):
+    """D83: on Claude only, G3 is read from saved wave answers (`checker.py third prepare` writes the jobs). A bill with
+    no G3 answer on file is held at G3, never passed; with option both, either read disagreeing holds; a decision
+    applies when every G3 identity gives the readers' answer. The quotes pass GQ first."""
+    fl = ('XX-HB-2-2025', 'XX-HB-6-2025')
+    P, S, S5, T, R, RD, M = claude_fixture(t, fl, calibrated=False)
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    p = claude_decide(t, P, T, D, S); assert p.returncode == 0, (p.stdout, p.stderr[-800:])
+    dd = decisions(D)
+    for b in fl:
+        assert dd[b]['result'] == 'hold' and dd[b]['held_by'] == 'G3' and 'no G3 answer on file' in dd[b]['why'], dd[b]
+        assert dd[b]['gq']['result'] == 'pass', dd[b]['gq']
+    p = ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'both'); assert p.returncode == 0, (p.stdout, p.stderr[-800:])
+    J = jobs_tsv(f'{D}/third/jobs.tsv'); assert len(J) == 4, J
+    js, jm = job_for(J, f'g3-{SON}-XX-HB-2-2025-'), job_for(J, f'g3-{MET}-XX-HB-2-2025-')
+    assert (J[js]['model'], J[jm]['model'], J[js]['tools']) == ('sonnet', 'opus', 'Write'), J
+    blind = open(J[js]['prompt_file']).read()
+    assert 'Reply with only the JSON object' in blind and 'reader-1.json' not in blind and 'Quillfeather' not in blind, blind[-600:]
+    fq = open(J[jm]['prompt_file']).read(); assert fq.startswith('FACT QUESTIONS XX-HB-2-2025') and 'three days' in fq, fq[:300]
+    tj = json.load(open(f'{D}/third/third.json')); assert tj['bills']['XX-HB-2-2025']['identities'] == ['anthropic/claude-sonnet-5-5', 'method/question-list@opus'], tj
+    W = f'{D}/third/wave'
+    wave_says(W, js, {'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'quote': 'three days', 'rulings': [], 'reasoning': 'r'})
+    p = claude_decide(t, P, T, D, S); dd = decisions(D)
+    assert dd['XX-HB-2-2025']['held_by'] == 'G3' and 'method/question-list@opus: no answer on file' in dd['XX-HB-2-2025']['why'], dd['XX-HB-2-2025']
+    wave_says(W, jm, method_says('XX-HB-2-2025', 'rung 3', 'The waiting period is three days'))
+    wave_says(W, job_for(J, f'g3-{SON}-XX-HB-6-2025-'), {'bill': 'XX-HB-6-2025', 'answer': 'rung 2', 'quote': 'q', 'rulings': [], 'reasoning': 'r'})
+    wave_says(W, job_for(J, f'g3-{MET}-XX-HB-6-2025-'), method_says('XX-HB-6-2025', 'no-rung', ''))
+    p = claude_decide(t, P, T, D, S); assert p.returncode == 0, (p.stdout, p.stderr[-800:]); dd = decisions(D)
+    assert dd['XX-HB-2-2025']['result'] == 'apply' and dd['XX-HB-2-2025']['g3']['answer'] == 'rung 3', dd['XX-HB-2-2025']
+    assert dd['XX-HB-2-2025']['g3']['tokens'] == 1880, dd['XX-HB-2-2025']['g3']
+    assert dd['XX-HB-6-2025']['held_by'] == 'G3' and 'method/question-list@opus no-rung' in dd['XX-HB-6-2025']['why'], dd['XX-HB-6-2025']
+    # a rebuilt reader prompt is never checked with an answer to the old one
+    open(f'{D}/XX-HB-2-2025/reader-1.md', 'a').write('\nchanged\n')
+    p = ck_claude('decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', f'{t}/rulings'); dd = decisions(D)
+    assert dd['XX-HB-2-2025']['held_by'] == 'G3' and 'reader-1.md changed since third prepare' in dd['XX-HB-2-2025']['why'], dd['XX-HB-2-2025']
+
+
+@check
+def claude_only_quote_step_holds_a_quote_not_in_operative_text(t):
+    """GQ (Claude-only design 2026-12-21): before G1, every reader quote must be in the operative text, whitespace and
+    case folded; a quote found only in struck words, only in the title or nowhere holds the bill. A quote that keeps
+    its change marks is read against the marked text."""
+    fl = ('XX-HB-1-2025', 'XX-HB-2-2025', 'XX-HB-6-2025', 'XX-HB-8-2025')
+    P, S, S5, T, R, RD, M = claude_fixture(t, fl, calibrated=False)
+    paths = {os.path.basename(f)[:-5]: f for f in glob.glob(f'{S}/instruments/*/*.json')}
+    i2 = json.load(open(paths['XX-HB-2-2025'])); i2['operative_text'] = '[-The waiting period is three days.-] {+The waiting period is five days.+}'; json.dump(i2, open(paths['XX-HB-2-2025'], 'w'))
+    D = f'{t}/run'
+    both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')        # only in struck words
+    both(D, 'XX-HB-1-2025', 'rung 4', 'Carry permits')                           # only in the title
+    both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered at once')              # nowhere
+    both(D, 'XX-HB-8-2025', 'rung 4', 'A  TAX on ammunition ... is repealed')    # in the text: case, spaces and "..." folded
+    p = claude_decide(t, P, T, D, S); assert p.returncode == 0, (p.stdout, p.stderr[-800:]); dd = decisions(D)
+    for b in ('XX-HB-2-2025', 'XX-HB-1-2025', 'XX-HB-6-2025'):
+        assert dd[b]['held_by'] == 'GQ' and 'not in the operative text' in dd[b]['why'] and dd[b]['g1'] is None, (b, dd[b])
+    assert dd['XX-HB-8-2025']['gq']['result'] == 'pass' and dd['XX-HB-8-2025']['held_by'] != 'GQ', dd['XX-HB-8-2025']
+    both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is five days')
+    p = claude_decide(t, P, T, D, S); assert decisions(D)['XX-HB-2-2025']['gq']['result'] == 'pass', decisions(D)['XX-HB-2-2025']
+    both(D, 'XX-HB-2-2025', 'rung 3', '{+The waiting period is five days.+}')
+    p = claude_decide(t, P, T, D, S); assert decisions(D)['XX-HB-2-2025']['gq']['result'] == 'pass', decisions(D)['XX-HB-2-2025']
+    os.remove(paths['XX-HB-8-2025'])
+    p = claude_decide(t, P, T, D, S); d8 = decisions(D)['XX-HB-8-2025']
+    assert d8['held_by'] == 'GQ' and 'no instrument' in d8['why'], d8
+
+
+def claude_panel_bill(t):
+    """A Claude-only run whose XX-HB-4-2025 split goes to the panel and is decided rung 2 by Sonnet + the method and
+    two Opus judge reads."""
+    P, S, S5, T, R, RD, M = claude_fixture(t, ('XX-HB-4-2025',), calibrated=False); B = 'XX-HB-4-2025'
+    D = f'{t}/run'; reader_answer(D, B, 1, 'rung 2', 'A report', reasoning='A report is a study.'); reader_answer(D, B, 2, 'no-rung', 'A report')
+    p = claude_decide(t, P, T, D, S); assert p.returncode == 0 and decisions(D)[B]['g0']['panel'] == 'due', (p.stdout, p.stderr[-600:])
+    go = lambda *a: ck_claude('panel', *a, '--profile', P, '--dir', D, '--store', S)
+    q = go('prepare', '--model', 'anthropic/claude-sonnet-5-5')
+    assert q.returncode == 2 and 'also G3' in q.stderr and not os.path.exists(f'{D}/panel/jobs.tsv'), (q.stdout, q.stderr[-600:])
+    q = go('prepare'); assert q.returncode == 0, (q.stdout, q.stderr[-600:])
+    J = jobs_tsv(f'{D}/panel/jobs.tsv'); assert len(J) == 2 and not any(n.startswith('panel') for n in J), J
+    wave_says(f'{D}/panel/wave', job_for(J, f'dec-{SON}-{B}-'), {'bill': B, 'answer': 'rung 2', 'quote': 'report', 'rulings': [], 'reasoning': 'a report'})
+    wave_says(f'{D}/panel/wave', job_for(J, f'dec-{MET}-{B}-'), method_says(B, 'rung 2', 'A report on widgets'))
+    q = go('prepare'); assert q.returncode == 0, (q.stdout, q.stderr[-600:])
+    J = jobs_tsv(f'{D}/panel/jobs.tsv'); assert sorted(J) == [f'panel1-{B}', f'panel2-{B}'] and J[f'panel1-{B}']['model'] == 'opus', J
+    j1 = open(f'{D}/panel/{B}/judge-1.md').read()
+    assert 'deciding read anthropic/claude-sonnet-5-5' in j1 and 'deciding read method/question-list@opus' in j1 and 'outside model' not in j1, j1[-900:]
+    panel_judges(D, {B: ('rung 2', 'rung 2')}, decisive_clause='A report on widgets is due')
+    q = go('load'); assert q.returncode == 0, (q.stdout, q.stderr[-600:])
+    pj = json.load(open(f'{D}/{B}/panel.json'))
+    assert pj['status'] == 'decided' and pj['models'] == ['anthropic/claude-sonnet-5-5', 'method/question-list@opus'], pj
+    return P, S, T, D, B
+
+
+@check
+def claude_only_g3_never_repeats_a_panel_decider(t):
+    """D83, Claude-only design role 2: identities, not companies, are compared (every Claude id is `anthropic`). A G3
+    identity that decided the bill on the panel is refused: panel prepare refuses a decider that is G3's, third prepare
+    refuses a G3 that repeats the bill's panel decider, and decide holds a panel bill whose G3 repeats one."""
+    m = panel_module()
+    assert m.clash(['anthropic/claude-sonnet-5-5'], ['opus'], by='identity') == [] and m.clash(['sonnet'], ['anthropic/claude-sonnet-5-5'], by='identity') == ['anthropic/claude-sonnet-5-5']
+    assert m.clash(['anthropic/claude-sonnet-5-5'], ['opus']) == ['anthropic'], 'by company every Claude read is one company'
+    P, S, T, D, B = claude_panel_bill(t)
+    p = claude_decide(t, P, T, D, S); d = decisions(D)[B]
+    assert d['decided_by'] == 'panel' and d['held_by'] == 'G3' and d['answer'] == 'rung 2', d
+    q = ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'sonnet')
+    assert q.returncode == 2 and B in q.stderr and 'repeat a panel decider' in q.stderr and not os.path.exists(f'{D}/third/jobs.tsv'), (q.stdout, q.stderr[-600:])
+    q = ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'sonnet', '--panel-option', 'opus'); assert q.returncode == 0, (q.stdout, q.stderr[-600:])
+    J = jobs_tsv(f'{D}/third/jobs.tsv'); jo = job_for(J, f'g3-{OPU}-{B}-'); assert J[jo]['model'] == 'opus', J
+    wave_says(f'{D}/third/wave', jo, {'bill': B, 'answer': 'rung 2', 'quote': 'A report', 'rulings': [], 'reasoning': 'r'})
+    p = claude_decide(t, P, T, D, S); d = decisions(D)[B]
+    assert d['result'] == 'apply' and d['g3']['identities'] == ['anthropic/claude-opus-5-5'], d
+    tj = json.load(open(f'{D}/third/third.json')); tj['bills'][B]['identities'] = ['anthropic/claude-sonnet-5-5']; tj['bills'][B]['jobs'] = {'anthropic/claude-sonnet-5-5': jo}
+    json.dump(tj, open(f'{D}/third/third.json', 'w'))
+    p = claude_decide(t, P, T, D, S); d = decisions(D)[B]
+    assert d['held_by'] == 'G3' and 'also decided this bill on the panel' in d['why'], d
+
+
+def claude_sealed(t):
+    """Two Claude-only decisions applied and sealed (both sampled): XX-HB-2 rung 3 with G3 Sonnet, XX-HB-6 rung 2 with
+    G3 the method."""
+    fl = ('XX-HB-2-2025', 'XX-HB-6-2025')
+    P, S, S5, T, R, RD, M = claude_fixture(t, fl)
+    D = f'{t}/run'; X = f'{t}/spot'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    ck = ck_module(); seed = next(n for n in range(100000) if all(ck.sampled(n, b) for b in fl))
+    claude_decide(t, P, T, D, S, '--seed', str(seed))
+    q = ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'sonnet'); assert q.returncode == 0, q.stderr[-600:]
+    J = jobs_tsv(f'{D}/third/jobs.tsv')
+    wave_says(f'{D}/third/wave', job_for(J, f'g3-{SON}-XX-HB-2-2025-'), {'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'quote': 'q', 'rulings': [], 'reasoning': 'r'})
+    tj = json.load(open(f'{D}/third/third.json'))   # XX-HB-6's G3 is the method (one option a run; edited here to have both kinds)
+    q = ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'method'); assert q.returncode == 0, q.stderr[-600:]
+    J = jobs_tsv(f'{D}/third/jobs.tsv'); tm = json.load(open(f'{D}/third/third.json'))
+    tm['bills']['XX-HB-2-2025'] = tj['bills']['XX-HB-2-2025']; json.dump(tm, open(f'{D}/third/third.json', 'w'))
+    wave_says(f'{D}/third/wave', job_for(J, f'g3-{MET}-XX-HB-6-2025-'), method_says('XX-HB-6-2025', 'rung 2', 'A study is ordered'))
+    p = ck_claude('decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', f'{t}/rulings', '--seed', str(seed), '--spot-root', X)
+    dd = decisions(D); assert all(dd[b]['result'] == 'apply' and dd[b]['sampled'] for b in fl), (dd, p.stdout, p.stderr[-600:])
+    q = ck_claude('apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', f'{t}/rulings', '--spot-root', X)
+    assert q.returncode == 0 and sorted(os.listdir(f'{X}/sealed')) == list(fl), (q.stdout, q.stderr[-600:])
+    return P, S, T, D, X
+
+
+@check
+def claude_only_audit_never_lets_a_bills_g3_witness_it(t):
+    """D83, Claude-only design role 3: the audit's witnesses are Sonnet blind x2 (two orders), the fact-question method
+    and the mechanical quote check; the judge is Opus x2 in opposite orders. A bill's own G3 identity never witnesses
+    it: its jobs are not written, and a witness answer on file from it is refused."""
+    P, S, T, D, X = claude_sealed(t); B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    go = lambda *a: ck_claude('spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S)
+    q = go('prepare'); assert q.returncode == 0, (q.stdout, q.stderr[-800:])
+    ex = json.load(open(f'{X}/exam.json'))
+    assert ex['independence'] == ex['audit_mode'] == 'claude-only' and ex['audit_judge'] == 'opus' and ex['fact_method']['sha256']['render.py'], ex
+    J = jobs_tsv(f'{X}/audit/jobs.tsv')
+    assert sorted(J) == sorted([f'aw-{B2}-w3-{MET}', f'aw-{B6}-w1-{SON}', f'aw-{B6}-w2-{SON}']), sorted(J)
+    assert 'Reply with only the JSON object' in open(J[f'aw-{B6}-w2-{SON}']['prompt_file']).read()
+    wave_says(f'{X}/audit/wave', f'aw-{B2}-w3-{MET}', method_says(B2, 'rung 3', 'The waiting period is three days'))
+    for n in (1, 2): wave_says(f'{X}/audit/wave', f'aw-{B6}-w{n}-{SON}', {'bill': B6, 'answer': 'rung 2', 'quote': 'q', 'rulings': [], 'reasoning': 'r'})
+    q = go('prepare'); assert q.returncode == 0, (q.stdout, q.stderr[-800:])
+    J = jobs_tsv(f'{X}/audit/jobs.tsv'); assert sorted(J) == sorted(f'aj{n}-{b}' for n in (1, 2) for b in (B2, B6)), sorted(J)
+    j2 = open(f'{X}/audit/{B2}/judge-1.md').read()
+    assert 'witness method/question-list@opus' in j2 and 'mechanical quote check' in j2 and 'claude-sonnet' not in j2.split('## Opinions given')[1], j2[-900:]
+    assert json.load(open(f'{X}/audit/{B2}/judges.json'))['left_out_as_g3'] == ['anthropic/claude-sonnet-5-5']
+    # a saved witness answer from the bill's own G3 identity: refused, nothing written
+    json.dump({'answer': 'rung 3', 'model': 'anthropic/claude-sonnet-5-5'}, open(f'{X}/audit/{B2}/witnesses/w9-planted.json', 'w'))
+    q = go('prepare'); assert q.returncode == 2 and 'never witnesses' in q.stderr and B2 in q.stderr, (q.stdout, q.stderr[-600:])
+    q = go('load'); assert q.returncode == 2 and 'never witnesses' in q.stderr, (q.stdout, q.stderr[-600:])
+    os.remove(f'{X}/audit/{B2}/witnesses/w9-planted.json')
+    for b, (a1, a2) in ((B2, ('rung 3', 'rung 3')), (B6, ('rung 2', 'rung 4'))):
+        for n, a in ((1, a1), (2, a2)): json.dump({'answer': a, 'explanation': 'e'}, open(f'{X}/audit/{b}/judge-{n}.json', 'w'))
+    q = go('load'); assert q.returncode == 0, (q.stdout, q.stderr[-800:])
+    au = {e['bill']: e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit'}
+    assert au[B2]['status'] == 'decided' and au[B2]['answer'] == 'rung 3' and au[B2]['judge'] == 'opus' and au[B6]['status'] == 'unsettled', au
+    q = go('tiebreak'); assert q.returncode == 0 and jobs_tsv(f'{X}/audit/tiebreak-jobs.tsv') == {f'at-{B6}': {'name': f'at-{B6}', 'prompt_file': f'{X}/audit/{B6}/tiebreak.md', 'model': 'opus', 'tools': 'Write'}}, (q.stdout, q.stderr[-600:])
+    tb = open(f'{X}/audit/{B6}/tiebreak.md').read().split('## Opinions given')[1]; j1 = open(f'{X}/audit/{B6}/judge-1.md').read().split('## Opinions given')[1]
+    assert tb != j1 and sorted(tb.split('## Your task')[0].splitlines()) == sorted(j1.split('## Your task')[0].splitlines()), 'the tiebreak re-orders the same witnesses'
+    json.dump({'answer': 'rung 2'}, open(f'{X}/audit/{B6}/tiebreak.json', 'w'))
+    q = go('tiebreak'); assert q.returncode == 0 and f'{B6}: tiebreak rung 2' in q.stdout and 'settled rung 2' in q.stdout, (q.stdout, q.stderr[-600:])
+    assert run('shadow.py', 'verify', '--root', X).returncode == 0
+
+
+@check
+def claude_only_is_the_default_and_an_old_exam_stays_outside(t):
+    """D83: with no setting a profile is Claude only; an exam written before the setting existed (a truth source or a
+    model, no `independence`) stays outside, so a finished outside run is never re-read as Claude only."""
+    ck = ck_module()
+    assert ck.independence({}) == 'claude-only' and ck.independence(None) == 'claude-only', 'the default is Claude only'
+    assert ck.independence({'independence': 'outside'}) == 'outside'
+    assert ck.independence({}, {'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}) == 'outside', 'an old exam stays outside'
+    assert ck.independence({'independence': 'outside'}, {'independence': 'claude-only'}) == 'claude-only', 'the exam fixes it'
+    assert ck.claude_model('both') == 'anthropic/claude-sonnet-5-5,method/question-list@opus' and ck.claude_model('sonnet,opus') == 'anthropic/claude-sonnet-5-5,anthropic/claude-opus-5-5'
+
+
 @check
 def the_audit_refuses_the_vendor_g3_actually_used(t):
     """Deferred minor m16 (2026-12-16), fixed 2026-12-18: the audit's vendor check compared its panel with the default
     third model only, so a run decided with `--model openai/...` would be audited by an OpenAI model: G3 graded by G3.
     The check reads the third model each sealed decision recorded."""
     ck = ck_module(); X = f'{t}/spot'; os.makedirs(f'{X}/sealed/XX-HB-2-2025')
-    ck.audit_exam(X, 'tp')   # writes the audit exam; the default third model's vendor is not on the panel
+    ck.audit_exam(X, 'tp', OUTSIDE)   # writes the audit exam; the default third model's vendor is not on the panel
     json.dump({'bill': 'XX-HB-2-2025', 'answer': 'rung 3', 'g3': {'answer': 'rung 3', 'model_asked': 'openai/some-model', 'model': 'openai/some-model'}},
               open(f'{X}/sealed/XX-HB-2-2025/decision.json', 'w'))
     import io, contextlib
     err = io.StringIO()
     try:
-        with contextlib.redirect_stderr(err): ck.audit_exam(X, 'tp')
+        with contextlib.redirect_stderr(err): ck.audit_exam(X, 'tp', OUTSIDE)
         raise AssertionError('an audit model shares the vendor of the third model a sealed decision used: refused')
     except SystemExit: pass
     assert 'openai' in err.getvalue(), err.getvalue()
@@ -3606,10 +3903,10 @@ def the_audit_will_not_relabel_a_folder_scored_against_chris(t):
     midway. Refused when answered.tsv holds a scored row; a new folder still gets the audit."""
     ck = ck_module(); X = f'{t}/old'; os.makedirs(X)
     open(f'{X}/answered.tsv', 'w').write('bill\tanswered_at\tright\nXX-HB-2-2025\t2026-12-01\tyes\n')
-    try: ck.audit_exam(X, 'tp'); raise AssertionError('a folder scored against Chris is not relabelled')
+    try: ck.audit_exam(X, 'tp', OUTSIDE); raise AssertionError('a folder scored against Chris is not relabelled')
     except SystemExit: pass
     assert 'truth' not in (json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {}), 'nothing written'
-    Y = f'{t}/new'; os.makedirs(Y); assert ck.audit_exam(Y, 'tp')['truth'] == 'audit'
+    Y = f'{t}/new'; os.makedirs(Y); assert ck.audit_exam(Y, 'tp', OUTSIDE)['truth'] == 'audit'
 
 
 @check
