@@ -2949,6 +2949,12 @@ def the_audit_judge_is_never_a_deciding_company(t):
     err, code = refused(lambda: ck.audit_judges(Y, e)); assert "XX-HB-2-2025: judge-1.json was answered by z-ai/glm-5.3, not by the bill's judge x-ai/grok-4.7" in err, err
     json.dump({'answer': 'rung 3', 'model': 'x-ai/grok-4.7', 'tries': [{'answer': 'ask-chris'}]}, open(f'{Y}/audit/XX-HB-2-2025/judge-1.json', 'w'))
     err, code = refused(lambda: ck.audit_judges(Y, e)); assert 'XX-HB-2-2025: judge-1.json names no model' in err, 'every try names its model'
+    # review 3, item C: a try that failed (an error, a router fallback) answered nothing and is not checked
+    json.dump({'answer': 'rung 3', 'model': 'x-ai/grok-4.7', 'tries': [{'answer': None, 'error': 'answered by qwen/qwen4-max, asked x-ai/grok-4.7', 'model': 'qwen/qwen4-max'},
+                                                                        {'answer': None, 'error': 'HTTP 502 from OpenRouter'}]}, open(f'{Y}/audit/XX-HB-2-2025/judge-1.json', 'w'))
+    try: got = ck.audit_judges(Y, e)
+    except SystemExit: raise AssertionError('a failed try (no answer) was checked as if it answered')
+    assert got['XX-HB-2-2025'] == ('x-ai/grok-4.7', 'z-ai/glm-5.3'), got
     shutil.rmtree(f'{Y}/audit/XX-HB-2-2025')
     os.makedirs(f'{Y}/audit/XX-HB-1-2025'); json.dump({'answer': 'rung 3', 'model': 'qwen/qwen4-max'}, open(f'{Y}/audit/XX-HB-1-2025/judge-1.json', 'w'))
     err, code = refused(lambda: ck.audit_judges(Y, e))
@@ -3038,7 +3044,7 @@ def a_judge_split_keeps_its_place_and_gets_one_tiebreak(t):
 WRONG2 = ('XX-HB-100-2025', 'XX-HB-101-2025')
 
 
-def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=()):
+def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(), unsampled=()):
     """An audited folder whose run order is drawn by `spot order` (seed, then the bill list) before any decide; then
     the run's decisions.jsonl (held, text-fault and undecided bills as given; XX-SB bills panel, the rest readers),
     and every applied bill sealed and audited in alphabetical order, as one `spot seal` call does. WRONG2 audit wrong.
@@ -3052,9 +3058,10 @@ def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(
         if b in undecided: continue
         if b in held: dec[b] = {'bill': b, 'answer': 'rung 3', 'result': 'hold', 'held_by': 'G1', 'g0': {'kind': 'agree'}}
         elif b in fault: dec[b] = {'bill': b, 'answer': None, 'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'text-fault', 'panel': None}}
-        else: dec[b] = {'bill': b, 'answer': 'rung 3', 'result': 'apply', 'held_by': None, 'decided_by': 'panel' if b.startswith('XX-SB') else 'readers', 'g0': {'kind': 'agree'}}
+        else: dec[b] = {'bill': b, 'answer': 'rung 3', 'result': 'apply', 'held_by': None, 'decided_by': 'panel' if b.startswith('XX-SB') else 'readers', 'g0': {'kind': 'agree'},
+                        'sampled': b not in unsampled}
     open(f'{D}/decisions.jsonl', 'w').write(''.join(json.dumps(d) + '\n' for d in dec.values()))
-    for b in sorted(b for b, d in dec.items() if d['result'] == 'apply' or b in sealed_holds): order_seal(X, b, 'rung 4' if b in WRONG2 else 'rung 3', dec[b])
+    for b in sorted(b for b, d in dec.items() if (d['result'] == 'apply' and b not in unsampled) or b in sealed_holds): order_seal(X, b, 'rung 4' if b in WRONG2 else 'rung 3', dec[b])
     return P, T, X, D
 
 
@@ -3138,6 +3145,12 @@ def an_unsealed_bill_holds_its_place_and_a_recorded_verdict_is_locked(t):
     open(f'{D}/decisions.jsonl', 'w').write('\n'.join(lines + [json.dumps({'bill': A, 'answer': 'rung 3', 'result': 'apply', 'decided_by': 'readers'})]) + '\n')
     order_seal(X, A, 'rung 4')
     q = sc(); assert q.returncode == 2 and 'changed after the verdict was recorded' in q.stderr and A in q.stderr, (q.stdout, q.stderr)
+    # review 3, item D: the verdict is voided in the ledger, and the run still feeds answered.tsv, misses.tsv and the brake
+    led = [json.loads(l) for l in open(f'{X}/ledger.jsonl')]
+    assert [e['route'] for e in led if e['kind'] == 'order-verdict-void'] == ['readers'], [e for e in led if e['kind'].startswith('order')]
+    assert A in {r['bill'] for r in csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')} and A in open(f'{X}/answered.tsv').read(), 'scored before exiting'
+    q = sc(); assert q.returncode == 2 and 'VERDICT VOID' in q.stdout and 'READERS VERDICT' not in q.stdout, q.stdout
+    assert len([l for l in open(f'{X}/ledger.jsonl') if '"order-verdict-void"' in l]) == 1 and len([l for l in open(f'{X}/ledger.jsonl') if '"order-verdict"' in l]) == 1
     ck = ck_module()
     assert ck.unsealed_place(None) == ('readers', 'panel') and ck.unsealed_place({'result': 'apply', 'decided_by': 'panel'}) == ('panel',)
     assert ck.unsealed_place({'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'split', 'panel': 'due'}}) == ('panel',), 'the panel has not answered: it may still take a panel place'
@@ -3167,6 +3180,8 @@ def the_run_order_feeds_the_brake_and_the_panel_verdict(t):
     assert ck.panel_verdict(X) is None, 'an ordered folder reads only the panel order-verdict'
     sh.append(X, {'kind': 'order-verdict', 'route': 'panel', 'verdict': 'PASSED', 'right': 20, 'places': []})
     assert ck.panel_verdict(X) == 'PASSED', ck.panel_verdict(X)
+    sh.append(X, {'kind': 'order-verdict-void', 'route': 'panel', 'verdict_at': 'x', 'why': 'w'})
+    assert ck.panel_verdict(X) is None, 'a voided panel verdict no longer counts (review 3, item D)'
 
 
 @check
@@ -3224,6 +3239,51 @@ def twins_are_compared_at_scoring_time_and_only_the_first_tiebreak_counts(t):
 
 
 @check
+def an_unsampled_or_unsent_bill_takes_no_place(t):
+    """Review 3, items A, B2, E. A: after the switch only 1 in 10 applied decisions is sealed, so an applied bill whose
+    decide set `sampled` false waited forever; it now takes no place (repro: 20 sampled bills sealed right and one
+    unsampled applied bill early reach a verdict). Before the switch decide samples every bill, as `spot seal` seals
+    every one. B2: a bill of the drawn order that decide does not send (left for the runner, not flagged) gets a held
+    row, so nothing waits on it. E: a part's run folders are append-only, and the latest folder's decision counts."""
+    U = 'XX-HB-100-2025'; R = [f'XX-HB-{200 + i}-2025' for i in range(20)]; bills = [U] + R
+    seed = next(n for n in range(1, 10**6) if drawn(n, bills).index(U) < 5)
+    P, T, X, D = order_folder(f'{t}/a', seed, bills, unsampled=(U,))
+    q = run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    assert q.returncode == 0 and 'PASSED (20/20)' in q.stdout and U not in q.stdout, f'an unsampled applied bill takes no place\n{q.stdout}'
+    # E: re-decided in a second run folder (applied, sampled, not sealed yet): the later folder counts, so it waits
+    D2 = f'{t}/a/run2'; os.makedirs(D2)
+    open(f'{D2}/decisions.jsonl', 'w').write(json.dumps({'bill': U, 'answer': 'rung 3', 'result': 'apply', 'decided_by': 'readers', 'sampled': True}) + '\n')
+    od = lambda *a: run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', X, *a, ok=False)
+    q = od('--add-dir', D2, '--part', '1'); assert q.returncode == 0 and json.load(open(f'{X}/exam.json'))['run_order'][0]['dirs'] == [D, D2], (q.stdout, q.stderr)
+    q = od('--add-dir', D2, '--part', '1'); assert q.returncode == 2 and 'already a run folder' in q.stderr, q.stderr
+    ck = ck_module(); ex = json.load(open(f'{X}/exam.json')); sh = shadow_module()
+    pos = ck.order_positions(X, sh.ledger(X), ex)
+    assert [r[1] for r in pos['readers'] if r[5] == 'waiting'] == [U], pos['readers'][:3]
+    # A: decide samples every bill before the switch; after it, 1 in 10
+    for cal in (False, True):
+        P2, S, S5, T2, R2, RD = checker_fixture(f'{t}/d{cal}', ('XX-HB-2-2025',), calibrated=cal)
+        D3 = f'{t}/d{cal}/run'; both(D3, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+        sd = next(n for n in range(100000) if not ck.sampled(n, 'XX-HB-2-2025'))
+        st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+        try: checker_go(f'{t}/d{cal}', P2, T2, D3, S, st, apply=False, extra=('--seed', str(sd)))
+        finally: st.close()
+        d = decisions(D3)['XX-HB-2-2025']; assert d['result'] == 'apply' and d['sampled'] is (not cal), (cal, d)
+    # B2: decide with a drawn order writes a held row for a listed bill it does not send
+    P2, S, S5, T2, R2, RD = checker_fixture(f'{t}/b', ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    tb = json.load(open(T2)); tb['bills']['XX-HB-6-2025']['per_vote'] = {'vote': 'earlier version'}; json.dump(tb, open(T2, 'w'))
+    unflagged = next(b for b, r in tb['bills'].items() if not (r.get('flag') or '').strip())
+    D4 = f'{t}/b/run'; both(D4, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); Y = f'{t}/b/spot'; os.makedirs(Y)
+    json.dump({'topic_key': 'tp', 'checkpoint_examined': 20, 'order_seed': 7,
+               'run_order': [{'seed': 7, 'bills': ['XX-HB-2-2025', 'XX-HB-6-2025', unflagged, 'XX-HB-999-2025'], 'dirs': [D4]}]}, open(f'{Y}/exam.json', 'w'))
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: q = checker_go(f'{t}/b', P2, T2, D4, S, st, apply=False, extra=('--spot-root', Y))
+    finally: st.close()
+    dd = decisions(D4)
+    assert dd['XX-HB-6-2025']['not_sent'] and 'left for the runner' in dd['XX-HB-6-2025']['why'] and dd[unflagged]['not_sent'] and 'XX-HB-999-2025' not in dd, (dd.keys(), q.stdout)
+    assert ck.unsealed_place(dd['XX-HB-6-2025']) == () and ck.unsealed_place(dd[unflagged]) == ()
+
+
+@check
 def apply_refuses_to_seal_a_bill_with_no_drawn_place(t):
     """Review item 6: in a folder with a drawn run order, apply sealed any sampled bill, and one seal outside the order
     stopped spot score-order for the whole folder. Now apply refuses that seal with a clear message, so the bill is
@@ -3240,6 +3300,9 @@ def apply_refuses_to_seal_a_bill_with_no_drawn_place(t):
     assert ledger_stratum(X) == {'XX-HB-6-2025': 'live'}, ledger_stratum(X)
     B = json.load(open(T))['bills']
     assert B['XX-HB-2-2025'].get('settled_by') != 'checker' and B['XX-HB-6-2025'].get('settled_by') == 'checker', (B['XX-HB-2-2025'], B['XX-HB-6-2025'])
+    d = decisions(D)['XX-HB-2-2025']   # review 3, item B: a refusal at apply is written back; such a bill never takes a place
+    assert d['result'] == 'apply' and d['sampled'] and 'no place in the run order' in d.get('apply_refused', ''), d
+    assert ck.unsealed_place(d) == (), ck.unsealed_place(d)
 
 
 @check
@@ -3527,6 +3590,9 @@ def apply_rechecks_gates(t):
     p = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--spot-root', f'{t}/spot', ok=False)
     r = json.load(open(T))['bills']['XX-HB-2-2025']
     assert r['flag'].strip() and r['checker']['held'] == 'G1' and r.get('settled_by') != 'checker', (r, p.stdout, p.stderr)
+    d = decisions(D)['XX-HB-2-2025']   # review 3, item B1: the hold is written back, so the run order gives the bill no place
+    assert d['result'] == 'hold' and d['held_by'] == 'G1' and d.get('held_at_apply') is True, d
+    assert ck_module().unsealed_place(d) == ()
 
 
 @check

@@ -66,12 +66,21 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
     `score-order` counts the readers and the panel apart, gives record-only (`before-switch`) seals a verdict, prints
     every place, writes `order-score.tsv`, and feeds `answered*.tsv` and `misses.tsv`, so two misses brake the route.
     - A bill of the order not sealed yet waits in its place (not decided yet: on both routes; panel answer still to
-      come: on the panel route), unless its run records it held or a text fault: those never take a place.
+      come: on the panel route; applied and sampled: on its route). It takes no place when its run records it held,
+      a text fault, not sent, never sampled (`sampled` false, set by decide: after the switch 9 in 10; before it,
+      decide samples every bill, as `spot seal` seals every one) or refused at apply. Apply writes its own holds
+      (the impact re-check) and refusals back into `decisions.jsonl`; decide writes a held `not-sent` row for every
+      bill of the order this table holds and does not send (left for the runner, not flagged).
+    - A part's run folders are append-only (`spot order --add-dir <run dir> --part <n>`); the latest folder's
+      decision of a bill counts.
     - A sealed bill not yet audited, or unsettled with no tiebreak, waits too. No verdict is recorded past a waiting
-      place, and a recorded verdict whose first 20 places change later is refused: start a new `--spot-root`.
+      place. When the first 20 places of a recorded verdict change later, the verdict is voided in the ledger
+      (`order-verdict-void`: it stops counting, also for the panel's sampling), the run is still scored and braked,
+      and the command exits 2; that route gets no verdict in the folder: start a new `--spot-root`.
     - In an ordered folder `spot score` is refused and the panel's sampling reads the panel route's `order-verdict`.
   - **Judge reads are checked.** Every judge file, and every earlier try in it, must name its model, and that model
-    must be the bill's judge (tiebreak judge for `tiebreak.json`). An answer of `ask-chris` or `cannot-read` is a
+    must be the bill's judge (tiebreak judge for `tiebreak.json`); a try that failed (an error) answered nothing and is
+    not checked. An answer of `ask-chris` or `cannot-read` is a
     failed read: asked at most twice more, every try kept; after three, the read counts as no answer. Identical-text
     twins of a bill the tiebreak settled are compared when the score is taken, and only a bill's first tiebreak counts.
 - **Canaries** (`checker.py canary pool | add | decide [--tamper] | score`): one known-answer bill per 10 live bills,

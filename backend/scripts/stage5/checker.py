@@ -103,6 +103,9 @@ def decide():
     model, seed = opt('--model', _openrouter.MODEL), int(opt('--seed', str(SEED)))
     leave, row_dir, third = '--leave-out' in sys.argv, opt('--row-dir'), '--no-third' not in sys.argv
     if leave and not row_dir: die('--leave-out needs --row-dir (the pre-stop-1 rows)')
+    # record-only (the switch off): every decision that would apply is sealed (`spot seal`), so every one is sampled;
+    # after the switch 1 in 10. score-order gives an unsampled applied bill no place (2026-12-21 review 3, item A)
+    record_only = prof.get('bill_readers_calibrated') is not True
     if not prof.get('sides'): die(f'{opt("--profile")}: no "sides" (e.g. "1,2,3/4,5"): the impact check needs them')
     sides = ri.parse_sides(prof['sides'])
     # m10 (fixed 2026-12-18): reverse first, so a ruling changed by hand or a Chris settle since the last run reopens
@@ -127,7 +130,7 @@ def decide():
             continue
         ans, bad = br.pair(folder, b, rungs)
         kind, answer = br.sort_pair(ans, bad)
-        d = {'bill': b, 'answer': answer, 'result': 'hold', 'held_by': None, 'why': '', 'sampled': sampled(seed, b),
+        d = {'bill': b, 'answer': answer, 'result': 'hold', 'held_by': None, 'why': '', 'sampled': record_only or sampled(seed, b),
              'g0': {'kind': kind, 'answers': [x['answer'] for x in ans] if ans else [], 'rulings': [x.get('rulings') or [] for x in ans] if ans else [],
                     'reasoning': [(x.get('reasoning') or '').strip() for x in ans] if ans else [], 'quotes': [(x.get('quote') or '').strip() for x in ans] if ans else [],
                     'faults': bad},
@@ -147,7 +150,7 @@ def decide():
             d['panel'] = {k: pr.get(k) for k in ('answer', 'rulings', 'decisive_clause', 'explanation', 'models', 'confidence')}
             if verdict_panel is None: verdict_panel = [panel_verdict(spot_root(prof))]
             # every panel bill is audited until the panel stratum passes, then 1 in 10 like a reader bill (final review I1)
-            d['sampled'] = True if verdict_panel[0] != 'PASSED' else sampled(seed, b)
+            d['sampled'] = True if record_only or verdict_panel[0] != 'PASSED' else sampled(seed, b)
         cited = [pr.get('rulings') or [], pr.get('rulings') or []] if pr and d['decided_by'] == 'panel' else d['g0']['rulings']
         if index is None or leave:
             index = _precedent.Index(RD, S5, topic, exclude={b} if leave else frozenset())
@@ -192,6 +195,11 @@ def decide():
             d['held_by'], d['why'] = 'G3', f'third model: {g3.get("error") or g3.get("answer")}'; continue
         d['result'], d['why'] = 'apply', 'all four gates passed'
     os.makedirs(D, exist_ok=True)
+    for b, why in not_sent(D, table, set(runner) | {b for b, r in table['bills'].items() if not (r.get('flag') or '').strip()}).items():
+        if b not in out and b not in old:
+            out[b] = {'bill': b, 'answer': None, 'result': 'hold', 'held_by': 'not-sent', 'why': why, 'sampled': False, 'not_sent': True,
+                      'g0': {'kind': 'not-sent', 'answers': [], 'rulings': [], 'reasoning': [], 'quotes': [], 'faults': [], 'panel': None},
+                      'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': 0, 'third': 0}, 'decided_by': 'readers'}
     keep = {b: x for b, x in old.items() if b not in out}   # lines this call did not decide stay (per-state and --bills calls share the file)
     with open(os.path.join(D, 'decisions.jsonl'), 'w') as fh:
         for b in sorted({**keep, **out}): fh.write(json.dumps({**keep, **out}[b], ensure_ascii=False) + '\n')
@@ -201,9 +209,28 @@ def decide():
     held = {g: sum(d['held_by'] == g for d in out.values()) for g in ('G0', 'G1', 'G2', 'G3')}
     rt = sum(d['tokens']['readers'] for d in out.values())
     tfs = sorted(b for b, d in out.items() if d['g0']['kind'] == 'text-fault')
+    ns = sorted(b for b, d in out.items() if d.get('not_sent'))
+    if ns: print(f'{len(ns)} bill(s) of the drawn run order not sent (held, no place): {", ".join(ns)}')
     print(f'{len(out)} decided: {n_apply} pass, held {held}; {len(runner)} left for the runner; '
           f'{len(tfs)} text fault(s) held at G0 (cannot read the change: no reader, no panel)' + (f': {", ".join(tfs)}' if tfs else ''))
     print(f'tokens: readers {rt:,} (from the wave results), third model {third_tokens:,} in {asked} call(s) to {model}')
+
+
+def not_sent(D, table, unsent):
+    """{bill: why} for each bill of a run order part whose run folders include D, that this table holds and that
+    decide does not send (left for the runner, or not flagged): decide writes it a held row, so score-order never
+    waits for a decision that will not come (review 3, item B2). Empty when the spot folder has no drawn order."""
+    f = os.path.join(os.path.abspath(opt('--spot-root') or ''), 'exam.json') if opt('--spot-root') else None
+    if not f or not os.path.exists(f): return {}
+    ex = json.load(open(f)); out = {}
+    for part in ex.get('run_order') or []:
+        if D not in (part.get('dirs') or []): continue
+        for b in part['bills']:
+            if b in table['bills'] and b in unsent:
+                r = table['bills'][b]
+                out[b] = ('not sent: left for the runner (a reading of a vote on an earlier version)' if (r.get('flag') or '').strip()
+                          else 'not sent: not flagged in the table (settled before the decide)')
+    return out
 
 
 def replay_rows(base, bill, row_dir, topic):
@@ -354,6 +381,7 @@ def audit_judges(X, e):
             if r is None: continue   # not written yet: load waits for it
             want = pick[1] if os.path.basename(f) == 'tiebreak.json' else pick[0]
             for x in [r] + list(r.get('tries') or []):   # every try was answered by someone (2026-12-21 review, item 4)
+                if x.get('error'): continue   # a failed call answered nothing (review 3, item C)
                 m = x.get('model')
                 if not m: bad.append(f'{b}: {os.path.basename(f)} names no model: who answered it cannot be checked'); break
                 if _panel.company(m) in dec:
@@ -642,6 +670,22 @@ def read_bill_list(path):
 def ordered(ex): return ex.get('order_seed') is not None
 
 
+def order_add_dir(X, prof):
+    """spot order --add-dir <run dir> --part <n>: append a run folder to part n's folders (a re-decide in a new run
+    folder, a state run apart). Append-only: score-order reads each bill's latest decision, later folders over earlier
+    ones in the recorded order (review 3, item E)."""
+    import shadow
+    ex = shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker'); parts = ex.get('run_order') or []
+    try: n = int(opt('--part', required=True, usage=USAGE))
+    except ValueError: die('--part is a number (1 for the first part)')
+    if not 1 <= n <= len(parts): die(f'{X}: no run order part {n} (there are {len(parts)})')
+    D = os.path.abspath(opt('--add-dir'))
+    if D in parts[n - 1].get('dirs') or []: die(f'{D} is already a run folder of part {n}')
+    parts[n - 1]['dirs'] = list(parts[n - 1].get('dirs') or []) + [D]
+    parts[n - 1].setdefault('dirs_added', []).append({'dir': D, 'at': shadow.now()})
+    json.dump(ex, open(os.path.join(X, 'exam.json'), 'w'), indent=1); print(f'part {n}: run folders now {", ".join(parts[n - 1]["dirs"])}')
+
+
 def draw_order(seed, bills):
     """The run order of a part: its bills by sha256(seed + bill), the plan's draw (live-audit plan 3a)."""
     return sorted(bills, key=lambda b: hashlib.sha256(f'{seed}{b}'.encode()).hexdigest())
@@ -661,6 +705,7 @@ def spot_order(X, prof):
     place was drawn) is refused. Seal order is alphabetical within one `spot seal` call (m12), so it is never used."""
     import shadow
     if opt('--order'): die('a hand-made order is refused: give --bills <file>; the tool draws the order by sha256(seed + bill)')
+    if opt('--add-dir'): return order_add_dir(X, prof)
     dirs = [os.path.abspath(d) for d in (opt('--dir', required=True, usage=USAGE) or '').split(',') if d]
     ex = shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
     seals = shadow.sealed_bills(shadow.ledger(X)) if os.path.exists(os.path.join(X, 'ledger.jsonl')) else {}
@@ -699,10 +744,15 @@ def no_place(X, bill):
 
 
 def unsealed_place(d):
-    """The routes an unsealed bill of the order waits in, from its run's decision (None: not decided yet): () when
-    the run records it held (no panel answer still to come) or a text fault: it never takes a place."""
+    """The routes an unsealed bill of the order waits in, from its run's latest decision (None: not decided yet): ()
+    when the run records it held (no panel answer still to come; a hold apply's impact re-check made is written
+    back), a text fault, not sent, never sampled (`sampled` false, set at decide) or refused at apply: it never takes a
+    place (review 3, items A and B)."""
     if d is None: return ('readers', 'panel')   # not decided yet: it may take a place on either route
-    if d.get('result') == 'apply': return (d.get('decided_by') or 'readers',)   # decided, not sealed yet
+    if d.get('result') == 'apply':
+        # never sampled (after the switch, 9 in 10) or refused at apply: it will never be sealed, so it takes no place
+        if d.get('sampled') is False or d.get('apply_refused'): return ()
+        return (d.get('decided_by') or 'readers',)   # sampled, decided, not sealed yet
     # a text fault is a G0 hold the panel never takes (PANEL_KINDS), so the hold rule below covers it
     if panel_due(d) and (d.get('g0') or {}).get('panel') == 'due': return ('panel',)   # the panel has not answered yet
     return ()
@@ -718,7 +768,7 @@ def order_positions(X, entries, ex, twins_of=None):
     order = run_order(ex); seals = shadow.sealed_bills(entries); resealed = shadow.reseals(entries)
     missing = sorted(set(seals) - set(order))
     if missing: die(f'sealed bill(s) with no place in the recorded run order: {", ".join(missing)} (checker.py spot order before the decide)')
-    dec = {}
+    dec = {}   # each bill's latest decision: a later run folder of its part over an earlier one (review 3, item E)
     for part in ex.get('run_order') or []:
         for D in part.get('dirs') or []: dec.update({b: d for b, d in read_decisions(D).items() if b in part['bills']})
     outs = audit_outcomes(entries, list(seals), twins_of); out = {'readers': [], 'panel': []}
@@ -762,14 +812,17 @@ def spot_score_order(X, entries):
             die(f'{f}: a run order part ({part.get("file")}) is not the draw of seed {ex["order_seed"]}: it was edited by hand')
     store, seals = opt('--store', bill_table.STORE), shadow.sealed_bills(entries)
     pos = order_positions(X, entries, ex, lambda: audit_twins(sorted(seals), store, opt('--saved-root')))
-    rec = {e['route']: e for e in entries if e.get('kind') == 'order-verdict'}
+    rec, void = order_verdicts(entries)
     moved = []
-    for route, e in rec.items():
+    for route, e in list(rec.items()):
         now = [[r[1], r[5]] for r in pos[route][:SPOT_CHECKPOINT]]
         if now != [list(x) for x in e.get('places') or []]:
-            moved.append(f'{route}: recorded {e["at"]} on ' + ', '.join(f'{b} {x}' for b, x in e.get('places') or [])
-                         + '; now ' + ', '.join(f'{b} {x}' for b, x in now))
-    if moved: die('the first 20 places changed after the verdict was recorded, so it no longer stands (start a new --spot-root):\n  ' + '\n  '.join(moved))
+            why = (f'recorded {e["at"]} on ' + ', '.join(f'{b} {x}' for b, x in e.get('places') or [])
+                   + '; now ' + ', '.join(f'{b} {x}' for b, x in now))
+            void[route] = shadow.append(X, {'kind': 'order-verdict-void', 'route': route, 'verdict_at': e['at'], 'why': why})   # review 3, item D
+            del rec[route]; moved.append(f'{route}: {why}')
+    if moved: print('the first 20 places changed after the verdict was recorded: that verdict is void and no longer counts '
+                    '(start a new --spot-root for a verdict):\n  ' + '\n  '.join(moved), file=sys.stderr)
     at = {}
     for e in entries:
         if e.get('kind') in ('audit', 'audit-tiebreak'): at[e['bill']] = e['at']
@@ -793,10 +846,14 @@ def spot_score_order(X, entries):
         v, right, wait = order_verdict(rows)
         first = rows[:SPOT_CHECKPOINT]; c = {k: sum(1 for r in first if r[5] == k) for k in ('right', 'wrong', 'not right', 'waiting')}
         print(f'{route}: first {len(first)} place(s): ' + ', '.join(f'{n} {k}' for k, n in c.items()) + f' ({len(rows)} place(s) in all)')
-        if route not in rec and v:
+        if route in void:
+            print(f'=== {route.upper()}: VERDICT VOID (recorded {void[route]["verdict_at"]}, voided {void[route]["at"]}): no verdict in this folder; '
+                  f'start a new --spot-root ==='); ok = False
+        elif route not in rec and v:
             rec[route] = shadow.append(X, {'kind': 'order-verdict', 'route': route, 'verdict': v, 'right': right,
                                            'places': [[r[1], r[5]] for r in first], 'order_seed': ex['order_seed']})
-        if route in rec:
+        if route in void: pass
+        elif route in rec:
             print(f'=== {route.upper()} VERDICT (recorded {rec[route]["at"]}, first {SPOT_CHECKPOINT} places in the run order): '
                   f'{rec[route]["verdict"]} ({rec[route]["right"]}/{SPOT_CHECKPOINT}) ===')
             ok = ok and rec[route]['verdict'] == 'PASSED'
@@ -806,7 +863,17 @@ def spot_score_order(X, entries):
             ok = False
         why = brake(X, route)
         if why: print(f'BRAKE ({route}): {why}')
-    sys.exit(0 if ok else 1)
+    sys.exit(2 if moved or void else 0 if ok else 1)
+
+
+def order_verdicts(entries):
+    """({route: recorded order-verdict}, {route: its void marker}): a voided verdict no longer counts, and its route
+    records no other verdict in the folder (review 3, item D)."""
+    rec, void = {}, {}
+    for e in entries:
+        if e.get('kind') == 'order-verdict': rec.setdefault(e['route'], e)
+        elif e.get('kind') == 'order-verdict-void': void.setdefault(e['route'], e)
+    return {r: e for r, e in rec.items() if r not in void}, void
 
 
 def apply():
@@ -823,26 +890,27 @@ def apply():
     S5 = prof['stage5'].rstrip('/'); index = _precedent.Index(opt('--rulings', RULINGS), S5, topic)
     sides, base_rows, findings = ri.parse_sides(prof['sides']) if prof.get('sides') else None, ri.load_rows(S5), None
     settled, held, failed = [], [], []
+    back = {}   # rows apply changed: written back to decisions.jsonl so score-order reads them (review 3, item B1)
     for b, d in sorted(dec.items()):
         row = table['bills'].get(b)
-        if not row or not (row.get('flag') or '').strip(): continue
+        if not row or not (row.get('flag') or '').strip() or d.get('not_sent'): continue
         folder = os.path.join(D, b); braked = brakes[d.get('decided_by') or 'readers']
         if d['result'] == 'apply' and not braked:
             if sides is None: die(f'{opt("--profile")}: no "sides": apply re-runs the impact check and needs them')
             if findings is None: findings = ri.load_findings(store, topic)
             rows = dict(base_rows); rows[b] = (row, topic)
             again = recheck(d, b, index, rows, sides, findings, S5, topic)
-            if again: d = {**d, 'result': 'hold', 'held_by': again[0], 'why': again[1]}
+            if again: d = back[b] = {**d, 'result': 'hold', 'held_by': again[0], 'why': again[1], 'held_at_apply': True}
         if d['result'] == 'apply' and not braked:
             os.makedirs(folder, exist_ok=True); sealed = None
             if d.get('sampled'):   # the blind spot-check: sealed before the settle and before any sheet goes out (spec 5.2)
                 import shadow
                 shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
                 why = no_place(X, b)
-                if why: failed.append((b, f'spot-check seal refused: {why}')); continue
+                if why: failed.append((b, f'spot-check seal refused: {why}')); back[b] = {**d, 'apply_refused': why}; continue
                 try: sealed = shadow.seal_decision(X, D, b, d, 'panel' if d.get('decided_by') == 'panel' else 'live')
                 except ValueError as e:
-                    if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); continue
+                    if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); back[b] = {**d, 'apply_refused': str(e)}; continue
                     sealed = shadow.reseal_decision(X, D, b, d)   # reopened and applied again: a new answer sealed beside the first (m8)
             json.dump({k: d[k] for k in ('answer', 'g0', 'g1', 'g2', 'g3', 'sampled', 'tokens')} | {'run': D, 'decided_by': d.get('decided_by') or 'readers'}
                       | ({'panel': d['panel']} if d.get('decided_by') == 'panel' else {}), open(os.path.join(folder, 'checks.json'), 'w'), indent=1, ensure_ascii=False)
@@ -862,7 +930,7 @@ def apply():
                 if p.returncode == 0: settled.append((b, d['answer'])); break
                 msgs.append((p.stdout + p.stderr).strip().replace('\n', ' | '))
             else:
-                failed.append((b, ' || '.join(msgs) or 'no quote to use'))
+                failed.append((b, ' || '.join(msgs) or 'no quote to use')); back[b] = {**d, 'apply_refused': ' || '.join(msgs) or 'no quote to use'}
                 if sealed: shadow.void_seal(X, b, sealed, 'bill_table.py settle refused: the sealed answer was never applied')   # m8
             table = json.load(open(tpath)); continue
         if (row.get('checker') or {}).get('run') == D and (row.get('checker') or {}).get('held') == (d['held_by'] or 'brake'): continue
@@ -872,6 +940,10 @@ def apply():
         row['checker'] = {'held': d['held_by'] or 'brake', 'why': d['why'] if d['held_by'] else braked, 'run': D}
         json.dump(table, open(tpath, 'w'), indent=1, ensure_ascii=False); open(tpath, 'a').write('\n')
         held.append((b, row['checker']['held'], kind))
+    if back:
+        now = read_decisions(D); now.update(back)
+        with open(os.path.join(D, 'decisions.jsonl'), 'w') as fh:
+            for b in sorted(now): fh.write(json.dumps(now[b], ensure_ascii=False) + '\n')
     for b, a in settled: print(f'settled {b} by checker: {a}')
     for b, g, k in held: print(f'held {b} at {g}: the flag stays (its people held) -> list item ({k})')
     for b, why in failed: print(f'NO VERDICT {b}: bill_table.py settle refused: {why} (still flagged)')
@@ -929,8 +1001,8 @@ def panel_verdict(X):
     if not os.path.exists(os.path.join(X, 'ledger.jsonl')): return None
     f = os.path.join(X, 'exam.json')
     if os.path.exists(f) and ordered(json.load(open(f))):
-        v = [e for e in shadow.ledger(X) if e.get('kind') == 'order-verdict' and e.get('route') == 'panel']
-        return v[0]['verdict'] if v else None
+        v = order_verdicts(shadow.ledger(X))[0].get('panel')   # a voided verdict does not count (review 3, item D)
+        return v['verdict'] if v else None
     v = [e for e in shadow.ledger(X) if e.get('kind') == 'checker-verdict' and e.get('stratum') == 'panel']
     return v[0]['verdict'] if v else None
 
