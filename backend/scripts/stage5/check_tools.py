@@ -3044,7 +3044,7 @@ def a_judge_split_keeps_its_place_and_gets_one_tiebreak(t):
 WRONG2 = ('XX-HB-100-2025', 'XX-HB-101-2025')
 
 
-def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(), unsampled=()):
+def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(), unsampled=(), unsealed_applied=()):
     """An audited folder whose run order is drawn by `spot order` (seed, then the bill list) before any decide; then
     the run's decisions.jsonl (held, text-fault and undecided bills as given; XX-SB bills panel, the rest readers),
     and every applied bill sealed and audited in alphabetical order, as one `spot seal` call does. WRONG2 audit wrong.
@@ -3062,7 +3062,7 @@ def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(
         else: dec[b] = {'bill': b, 'answer': 'rung 3', 'result': 'apply', 'held_by': None, 'decided_by': 'panel' if b.startswith('XX-SB') else 'readers', 'g0': {'kind': 'agree'},
                         'sampled': b not in unsampled}
     open(f'{D}/decisions.jsonl', 'w').write(''.join(json.dumps(d) + '\n' for d in dec.values()))
-    for b in sorted(b for b, d in dec.items() if (d['result'] == 'apply' and b not in unsampled) or b in sealed_holds): order_seal(X, b, 'rung 4' if b in WRONG2 else 'rung 3', dec[b])
+    for b in sorted(b for b, d in dec.items() if (d['result'] == 'apply' and b not in unsampled and b not in unsealed_applied) or b in sealed_holds): order_seal(X, b, 'rung 4' if b in WRONG2 else 'rung 3', dec[b])
     return P, T, X, D
 
 
@@ -3137,6 +3137,11 @@ def the_run_order_decides_the_first_20_per_route(t):
         assert q.returncode == 2 and f'give --spot-root {X}' in q.stderr, (extra, q.stdout, q.stderr)
         q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, *extra, ok=False)
         assert q.returncode == 2 and (f'give --spot-root {X}' in q.stderr or 'bill_readers_calibrated' in q.stderr), (extra, q.stdout, q.stderr)
+    # review 5, N2: spot seal and seal-held check the marker too (seal-held: a held folder of its own, named)
+    for args in (('seal',), ('seal', '--spot-root', f'{t}/other'), ('seal-held',), ('seal-held', '--spot-root', X)):
+        q = run('checker.py', 'spot', *args, '--profile', P, '--dir', D, ok=False)
+        assert q.returncode == 2 and str(X) in q.stderr and ('Nothing' in q.stderr or 'not a held-audit folder' in q.stderr), (args, q.stdout, q.stderr)
+        assert not os.path.exists(f'{t}/other/ledger.jsonl'), 'nothing sealed into another folder'
     q = run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', f'{t}/second', '--dir', D, '--seed', '5', '--bills', lst('XX-HB-300-2025'), ok=False)
     assert q.returncode == 2 and 'one run folder, one spot folder' in q.stderr, q.stderr
     Y = f'{t}/fresh'; os.makedirs(Y); judge_seal(Y, 'XX-HB-1-2025', {})
@@ -3330,6 +3335,24 @@ def a_refused_settle_keeps_waiting_and_its_retry_does_not_void_the_verdict(t):
     assert A in shadow_module().sealed_bills(shadow_module().ledger(X)), (p.stdout, p.stderr)
     shadow_module().append(X, {'kind': 'audit', 'bill': A, 'answer': 'rung 2', 'status': 'decided', 'why': 'w'})
     q = sc(); assert q.returncode == 0 and 'PASSED (20/20)' in q.stdout and 'VOID' not in q.stdout + q.stderr, (q.stdout, q.stderr)
+
+
+@check
+def a_bill_settled_by_hand_after_a_refused_apply_frees_its_place(t):
+    """Review 5, N1: a sampled bill applied but never sealed (its settle refused, or its route braked) and then settled
+    by hand stayed an `apply` row, so it waited in its place for ever. decide now writes the not-sent row over such a
+    row when the bill is unflagged and not sealed. Repro: 20 sealed right and A in that state reach a verdict."""
+    A = 'XX-HB-100-2025'; R = [f'XX-HB-{200 + i}-2025' for i in range(20)]; bills = [A] + R
+    seed = next(n for n in range(1, 10**6) if drawn(n, bills).index(A) < 5)
+    P, T, X, D = order_folder(t, seed, bills, unsealed_applied=(A,))
+    sc = lambda: run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    q = sc(); assert 'VERDICT' not in q.stdout and f'{A} - audit not sealed: waiting' in q.stdout, q.stdout
+    assert not (json.load(open(T))['bills'][A].get('flag') or '').strip(), 'A is settled (unflagged) in the table'
+    q = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--spot-root', X, '--no-third', ok=False,
+            env={'OPENROUTER_BASE_URL': 'http://127.0.0.1:9', 'OPENROUTER_API_KEY': 'sk-test'})
+    assert q.returncode == 0, (q.stdout, q.stderr)
+    q = sc(); assert q.returncode == 0 and 'PASSED (20/20)' in q.stdout and A not in q.stdout, f'A frees its place\n{q.stdout}'
+    dd = decisions(D); assert dd[A].get('not_sent') and all(dd[b]['result'] == 'apply' for b in R), dd[A]
 
 
 @check

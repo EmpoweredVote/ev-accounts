@@ -196,8 +196,14 @@ def decide():
             d['held_by'], d['why'] = 'G3', f'third model: {g3.get("error") or g3.get("answer")}'; continue
         d['result'], d['why'] = 'apply', 'all four gates passed'
     os.makedirs(D, exist_ok=True)
-    for b, why in not_sent(D, table, set(runner) | {b for b, r in table['bills'].items() if not (r.get('flag') or '').strip()}).items():
-        if b not in out and b not in old:
+    unflagged = {b for b, r in table['bills'].items() if not (r.get('flag') or '').strip()}
+    sealed_now = set()
+    if opt('--spot-root') and os.path.exists(os.path.join(os.path.abspath(opt('--spot-root')), 'ledger.jsonl')):
+        import shadow; sealed_now = set(shadow.sealed_bills(shadow.ledger(os.path.abspath(opt('--spot-root')))))
+    for b, why in not_sent(D, table, set(runner) | unflagged).items():
+        # review 5, N1: an old row of a bill since settled elsewhere (by hand after a refused settle or a brake) and
+        # never sealed would wait for ever: the not-sent row replaces it. A sealed bill keeps its row (its seal counts).
+        if b not in out and (b not in old or (b in unflagged and b not in sealed_now and not old[b].get('not_sent'))):
             out[b] = {'bill': b, 'answer': None, 'result': 'hold', 'held_by': 'not-sent', 'why': why, 'sampled': False, 'not_sent': True,
                       'g0': {'kind': 'not-sent', 'answers': [], 'rulings': [], 'reasoning': [], 'quotes': [], 'faults': [], 'panel': None},
                       'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': 0, 'third': 0}, 'decided_by': 'readers'}
@@ -754,12 +760,19 @@ def mark_run_dirs(X, dirs):
                                                  open(os.path.join(D, MARKER), 'w'), indent=1)
 
 
-def check_spot_root(D):
-    """Refuse (exit 2) a decide or apply in a run folder spot order registered unless --spot-root names that folder:
-    without it, not-sent rows are not written and the sample reads the default folder (review 4)."""
+def check_spot_root(D, held=False):
+    """Refuse (exit 2) a decide, apply or spot seal in a run folder spot order registered unless --spot-root names
+    that folder: without it, not-sent rows are not written and the sample and seals go to the default folder
+    (reviews 4 and 5). held=True (spot seal-held): the held audit lives in a folder of its own, so --spot-root must be
+    given and must not be the ordered folder."""
     f = os.path.join(D, MARKER)
     if not os.path.exists(f): return
     want = json.load(open(f)).get('spot_root'); got = os.path.abspath(opt('--spot-root')) if opt('--spot-root') else None
+    if held:
+        if not got or got == want:
+            die(f'{D} is a run folder of the run order in {want} ({MARKER}): seal its holds into a held-audit folder of their '
+                f'own, named with --spot-root (not {want}). Nothing sealed.')
+        return
     if got != want:
         die(f'{D} is a run folder of the run order in {want} ({MARKER}): give --spot-root {want}'
             + (f' (got {got})' if got else ' (none given)') + '. Nothing decided or applied.')
@@ -1209,7 +1222,7 @@ def spot_held(X, prof, sub, held_folder):
         die(f'{X} is not a held-audit folder (no exam.json held: true): held decisions are measured in their own folder, '
             f'never beside the pass audit')
     if sub == 'seal-held':
-        D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
+        D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); check_spot_root(D, held=True)   # review 5, N2
         ex = shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
         if ex.get('held') is not True:
             json.dump({**ex, 'held': True, 'held_note': 'measures held decisions against the audit panel; never scored as applied answers'},
@@ -1254,7 +1267,8 @@ def spot():
     if held_folder and sub in ('seal', 'score'):
         die(f'{X} is a held-audit folder (exam.json held: true): use spot seal-held | score-held there; the pass audit lives in its own folder')
     if sub == 'seal':   # a record-only run: every decision that would apply, sealed as `before-switch` (scored apart)
-        D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
+        D = os.path.abspath(opt('--dir', required=True, usage=USAGE)); check_spot_root(D)   # review 5, N2
+        shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
         n = 0
         for b, d in sorted(read_decisions(D).items()):
             if d['result'] != 'apply': continue
