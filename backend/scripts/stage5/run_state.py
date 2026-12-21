@@ -59,7 +59,9 @@ record-codes/, and into codes/ too when their record code was already adopted th
 <stage5>/<xx>/codes-before-<name>/. The round's files are in <stage5>/<xx>/rounds/<name>/, away from the steps' own
 batches. Why: in Tennessee a send-back coder was pointed at the whole batch's brief and findings to code one person
 (three such coders cost 0.89M units), and each round was about six hand-built commands in the main session.
-Exit 10 when the round itself sends a code back: run another round, under a new name.
+Exit 10 when the round itself sends a code back: run another round, under a new name. A used name is refused; when
+that round stopped part way (a failed wave, a usage limit), the refusal writes <round>/owed-ids.txt, the people in its
+lists with no code written since it started, for the next round's --ids (2026-12-21).
 """
 import collections as C, csv, datetime, glob, json, os, re, shutil, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
@@ -372,10 +374,26 @@ class Run:
     def a3(self): return self.s7()
 
     # --- a round: some people coded again ----------------------------------------------------------------------
+    def owed(self, name, R):
+        """Why a used round name is refused, with the people that round still owes: each in its id lists with no code
+        written since the list was (lesson 2026-12-20: W4 hit the usage limit twice, each resume needed a new name, and a
+        re-run with the full list would have re-coded 68 people already done). Writes them to <round>/owed-ids.txt."""
+        S, owed, total = self.S, [], 0
+        for kind, codes in (('rec', f'{S}/record-codes'), ('code', f'{S}/codes')):
+            f = f'{R}/{kind}-ids.txt'
+            if not os.path.exists(f): continue
+            since = os.path.getmtime(f); who = self.ids(f); total += len(who)
+            owed += [p for p in who if not (os.path.exists(f'{codes}/{p}.json') and os.path.getmtime(f'{codes}/{p}.json') >= since)]
+        said = f'round "{name}" was already run for {self.xx} ({R})'
+        if not owed: return f'{said}: give the next round a new name'
+        open(f'{R}/owed-ids.txt', 'w').write('\n'.join(owed) + '\n')
+        return (f'{said}, and {len(owed)} of its {total} people have no code written since it started: their ids are in {R}/owed-ids.txt. '
+                f'Run the next round under a new name with --ids {R}/owed-ids.txt (only those people)')
+
     def round(self, name, ids_file, why_file):
         S, xx = self.S, self.xx; self.step = f'round-{name}'; R = f'{S}/{xx}/rounds/{name}'; keep = f'{S}/{xx}/codes-before-{name}'
         if not re.fullmatch(r'[a-z0-9]+', name): raise Stop(2, '--round is a short name of letters and digits, e.g. sb1 or r2')
-        if os.path.isdir(R) and not self.dry: raise Stop(2, f'round "{name}" was already run for {xx} ({R}): give the next round a new name')
+        if os.path.isdir(R) and not self.dry: raise Stop(2, self.owed(name, R))
         second = set(self.ids(f'{S}/search-plan-{xx}/recode-ids.txt')); why = {}; files = []; groups = {True: [], False: []}  # True = record-only
         if ids_file:
             for p in dict.fromkeys(self.ids(ids_file)): groups[p not in second and not self.search_all].append(p)
@@ -397,6 +415,10 @@ class Run:
                               f'the record-only pass needs it. Fill the blanks from the offices table (nothing else changes): '
                               f'npm run topic:stage5-roster --prefix backend -- --fill-office {S}/roster.tsv. Nothing was made; the round name is still free.')
         note = open(why_file).read().strip() if why_file else ''
+        if not self.dry:   # both lists first: a round stopped part way names who it still owes (owed)
+            os.makedirs(R, exist_ok=True)
+            for rec, kind in ((True, 'rec'), (False, 'code')):
+                if groups[rec]: open(f'{R}/{kind}-ids.txt', 'w').write('\n'.join(groups[rec]) + '\n')
         t0, back, done = time.time(), [], []
         for rec in (True, False):
             who = groups[rec]

@@ -1,7 +1,9 @@
 """Checks for the Stage 5 Python batch tools, on small made-up batches in a temporary folder. Each check pins one rule;
 a tool is run as a subprocess, the way a batch runs it.
 python3 -I scripts/stage5/check_tools.py [--tools <dir>]   (default: this folder; point it at a tampered copy to watch
-a check fail). Exit 1 when any check fails. Needs no database, network or node_modules."""
+a check fail, and keep that copy inside a worktree of the repo: some checks read repo files, such as the reader prompt,
+and fail in a copy outside it for that reason alone). Exit 1 when any check fails. Needs no database, network or
+node_modules."""
 import csv, datetime, glob, hashlib, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
 os.environ.setdefault('STAGE5_LESSONS_DIR', tempfile.mkdtemp(prefix='check-tools-lessons-'))   # no check files a real lesson
 
@@ -4194,6 +4196,8 @@ def bill_table_input_names_the_prior_law_on_file(t):
     assert len(line) == 1 and 'XX-HB-1-2025.prior-law.790.06.txt' in line[0] and 'the law as it stood before the bill' in line[0], ('the prior law is not named', line, part[-500:])
     part, _ = table_input_fixture(f'{t}/other', page, op, {'XX-HB-10-2025.prior-law.790.06.txt': '# XX-HB-10-2025 | prior law | s. 790.06 | as of 2025-01-10\n\nOld.\n'})
     assert 'prior-law' not in part and 'stood before the bill' not in part, ('another bill\'s prior law is named', part[-500:])
+    # live-audit prep 2026-12-21: a part agent said it browsed other states' bill tables in the shared research folder
+    assert 'Do not open any other bill table' in part, 'the prompt bars reading other bill tables'
 
 
 @check
@@ -5064,6 +5068,42 @@ def bill_table_check_reads_deciding_words_from_the_bills_own_copy_as_passed(t):
     assert run('bill_table.py', 'check', T, '--store', S, '--saved-root', t).returncode == 0
     assert 'XX-HB-5-2025' in run('bill_table.py', 'check', T, '--store', S, '--saved-root', f'{t}/nowhere', ok=False).stdout, 'no copy: the words are not found'
 
+
+@check
+def bill_table_check_reads_deciding_words_beside_texas_brackets_and_punctuation_led_runs(t):
+    """Live-audit prep, 2026-12-21: two deciding phrases quoted as the law reads once passed could not be matched beside
+    change marks, and were re-quoted by hand with the marks in. Texas prints its struck words in its own brackets,
+    "[[-21-]]", and the strip of "[-21-]" left "[ ]" behind (TX-HB-2470-2025); an added run that starts with a comma,
+    "education{+, unless", read as "education , unless" (VA-HB-1876-2025). A struck word is still never a deciding word."""
+    os.makedirs(f'{t}/store/instruments/state-zz')
+    texts = {'ZZ-HB-1-2025': '(2) is at least {+18+} [[-21-]] years of age; and (3) is not otherwise barred.',
+             'ZZ-HB-2-2025': 'any property owned by a public institution of higher education{+, unless prohibited by a policy of its board+}.'}
+    for b, x in texts.items(): json.dump({'id': b, 'operative_text': x}, open(f'{t}/store/instruments/state-zz/{b}.json', 'w'))
+    def table(**words):
+        json.dump({'topic_key': 't', 'bills': {b.replace('_', '-'): {'rung': 3, 'deciding_words': w, 'flag': '', 'why': ''} for b, w in words.items()}}, open(f'{t}/table.json', 'w'))
+        return run('bill_table.py', 'check', f'{t}/table.json', '--store', f'{t}/store', '--saved-root', f'{t}/none', ok=False)
+    p = table(ZZ_HB_1_2025='(2) is at least 18 years of age', ZZ_HB_2_2025='of higher education, unless prohibited by a policy of its board')
+    assert p.returncode == 0, p.stdout
+    p = table(ZZ_HB_1_2025='(2) is at least {+18+} [[-21-]] years of age', ZZ_HB_2_2025='higher education{+, unless prohibited+}')
+    assert p.returncode == 0, 'as printed, marks in, still matches: ' + p.stdout
+    p = table(ZZ_HB_1_2025='(2) is at least 21 years of age', ZZ_HB_2_2025='of higher education, unless prohibited by a policy of its board')
+    assert p.returncode != 0 and 'ZZ-HB-1-2025: deciding_words not in the operative text' in p.stdout and 'ZZ-HB-2-2025' not in p.stdout, 'a struck word is never a deciding word: ' + p.stdout
+
+@check
+def bill_readers_calibrate_reads_the_prompts_state_folders_and_refuses_an_empty_dir(t):
+    """Pilot 2, 2026-12-16: the prompts write <run>/<xx>/<bill>/, calibrate read <dir>/<bill>/ only, and the first score
+    was 0/20 with every file "missing" until the files were copied flat. calibrate now reads either layout, and stops
+    with "no reader file found" when no truth bill has a folder under --dir, instead of scoring 0."""
+    os.makedirs(t); D = f'{t}/run'; rows = ['bill\tchris_answer_value\tchris_words']
+    for i in range(4):
+        b = f'XX-HB-{i + 1}-2025'; rows.append(f'{b}\trung 3\tsaid {i}')
+        for n in (1, 2): reader_answer(f'{D}/xx', b, n, 'rung 3', 'q')
+    open(f'{t}/truth.tsv', 'w').write('\n'.join(rows) + '\n')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', D, '--rungs', '5', ok=False)
+    assert re.search(r'reader.Chris[^\n]*4/4', p.stdout), 'the <run>/<xx>/<bill>/ layout is read: ' + p.stdout + p.stderr
+    os.makedirs(f'{t}/empty')
+    p = run('bill_readers.py', 'calibrate', '--truth', f'{t}/truth.tsv', '--dir', f'{t}/empty', '--rungs', '5', ok=False)
+    assert p.returncode != 0 and 'no reader file found' in p.stdout + p.stderr, p.stdout + p.stderr
 
 @check
 def bill_readers_calibrate_holds_bills_both_readers_cannot_read(t):
@@ -8360,6 +8400,15 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
     assert p.returncode == 2 and not calls and 'no office title' in p.stdout and 'Ann Example' in p.stdout and '--fill-office' in p.stdout, p.stdout
     assert not os.path.isdir(f'{S}/zz/rounds/of1'), 'a refused round leaves its name free'
     open(f'{S}/roster.tsv', 'w').write(keep_roster)
+    # lesson 2026-12-20: a round stopped by a failed wave could only be resumed under a new name with the full list, which
+    # re-codes the people it had already done. The refusal of the used name now lists who that round still owes.
+    open(f'{t}/w4.txt', 'w').write(f'{P2}\n{P4}\n'); stub('wave.py', 1); p, calls = go('--round', 'w4', '--ids', f'{t}/w4.txt')
+    assert p.returncode == 2 and calls[-1] == 'wave.py', (p.returncode, calls)
+    clear(); p, calls = go('--round', 'w4'); R = f'{S}/zz/rounds/w4'
+    assert p.returncode == 2 and not calls and 'have no code written since it started' in p.stdout and f'--ids {R}/owed-ids.txt' in p.stdout, p.stdout
+    assert sorted(open(f'{R}/owed-ids.txt').read().split()) == sorted([P2, P4]), 'both people are owed: the record-only one whose wave failed, and the second-pass one never reached'
+    open(f'{S}/record-codes/{P4}.json', 'w').write('coded after'); p, calls = go('--round', 'w4')
+    assert open(f'{R}/owed-ids.txt').read().split() == [P2] and '1 of its 2 people' in p.stdout, 'a person coded since the round started is not owed: ' + p.stdout
     p, calls = go('--round', 'sb9', '--print'); assert not calls and not os.path.isdir(f'{S}/zz/rounds/sb9'), '--print runs nothing'
     json.dump({**json.load(open(P)), 'control_groups': [], 'record_script': False}, open(f'{t}/noskip.json', 'w'))
     r = subprocess.run([sys.executable, '-I', f'{tools}/run_state.py', '--profile', f'{t}/noskip.json', '--state', 'zz', '--print'], capture_output=True, text=True, env=env)
@@ -8466,6 +8515,38 @@ def check_fill_quotes_fails_a_changed_number_or_a_single_changed_word(t):
                        ('The sheriff may charge a fee of not more than 500 dollars for each permit issued under this section', 'a changed amount')):
         fill(wrong); r = go(ok=False)
         assert r.returncode == 1 and 'MISS ZZ-HB-7-2025' in r.stdout, f'{why} must fail: {r.stdout}'
+
+
+
+@check
+def check_fill_quotes_fails_a_changed_section_number(t):
+    """Live-audit prep, 2026-12-21: "Section 1" changed to "Section 32" passed. The token rule passes over a number at a
+    quote's start or end as the quote's own label, the windows read letters only, and an amending clause ("SECTION 8.
+    Section 46.03, Penal Code, is amended ...:") was passed over whole. A number after a section word must be in the
+    text after one too. Honest forms that must still pass: a line number between the word and the number, change marks
+    inside the number, a number broken over a line after a hyphen, a letter in it, and the fill's own label."""
+    os.makedirs(f'{t}/fill'); os.makedirs(f'{t}/texts'); W = f'{t}/wt'; leg_profile(W)
+    law = ('SECTION 1. Section 46.03, Penal Code, is amended to read as follows:\n'
+           '14 (a) A person may not carry a pistol in a school building unless the person holds a licence as defined in section\n'
+           '15 571.010 or under Section 13+}-{+3123 or a permit under § 39-\n          11-106 or Section 23A-2-207 of this code.\n'
+           'SECTION 2. This act takes effect on July 1 and the sheriff shall report on it.')
+    open(f'{t}/texts/ZZ-HB-9-2025.enrolled.txt', 'w').write(law)
+    def fill(*lines): json.dump({'id': 'ZZ-HB-9-2025', 'operative_text': '\n'.join(lines)}, open(f'{t}/fill/ZZ-HB-9-2025.json', 'w'))
+    go = lambda: run('check_fill_quotes.py', '--fills', f'{t}/fill', '--texts', f'{t}/texts', '--state', 'zz', '--worktree', W, ok=False)
+    good = ('A person may not carry a pistol in a school building unless the person holds a licence as defined in section 571.010 '
+            'or under Section 13-3123 or a permit under § 39-11-106 or Section 23A-2-207 of this code.')
+    fill('SECTION 1. Section 46.03, Penal Code, is amended to read as follows: ' + good,
+         'Section 7 (effective date), new: This act takes effect on July 1 and the sheriff shall report on it.',
+         'This act takes effect on July 1 and the sheriff shall report on it. SECTION 2.')
+    r = go(); assert r.returncode == 0 and 'checked 3 quote parts; misses 0' in r.stdout, r.stdout
+    for wrong, why in (('SECTION 1. Section 46.09, Penal Code, is amended to read as follows: ' + good, 'the amending clause\'s code section'),
+                       ('SECTION 32. Section 46.03, Penal Code, is amended to read as follows: ' + good, 'the bill\'s own section number'),
+                       (good.replace('section 571.010', 'section 571.017'), 'a section number inside the quote'),
+                       (good.replace('§ 39-11-106', '§ 39-11-108'), 'the last part of a section number'),
+                       ('This act takes effect on July 1 and the sheriff shall report on it. SECTION 32.', 'a section number the quote ends on'),
+                       ('Section 32. This act takes effect on July 1 and the sheriff shall report on it.', 'a section number the quote starts with')):
+        fill(wrong); r = go()
+        assert r.returncode == 1 and 'MISS ZZ-HB-9-2025' in r.stdout, f'{why} must fail: {r.stdout}'
 
 
 FAKE_CLAUDE = """#!/usr/bin/env python3
@@ -10771,6 +10852,36 @@ def stage5_init_builds_the_coder_sheet_from_the_store_and_writes_notes_once(t):
         except SystemExit as e: assert 'npm not found' in str(e), e
         finally: si.shutil.which = real_which
     finally: si.subprocess.run = real
+
+
+FAKE_ROSTER_NPM = """#!/bin/sh
+# topic:stage5-roster as it behaves: refuses --out or its .gaps.tsv when either exists, else writes both
+out=""; while [ $# -gt 0 ]; do [ "$1" = "--out" ] && out="$2"; shift; done
+[ -z "$out" ] && exit 0
+gaps="${out%.tsv}.gaps.tsv"
+if [ -e "$out" ] || [ -e "$gaps" ]; then echo "$out already exists; refusing to overwrite it" >&2; exit 1; fi
+printf 'politician_id\\tfull_name\\n' > "$out"; printf 'kind\\tid\\tnote\\n' > "$gaps"
+"""
+
+
+@check
+def run_setup_roster_step_runs_again_the_same_day(t):
+    """Live-audit prep, 2026-12-21: a same-day re-run of the roster step stopped, because topic:stage5-roster refuses its
+    own dated roster file (and its .gaps.tsv) when it exists. The step moves both to the first free .prev, .prev2, ...
+    first, so a re-run works and no earlier copy is lost."""
+    os.makedirs(t); P, S = topic_folder(t, since='2017'); W = f'{t}/wt'; leg_profile(W); B = f'{t}/bin'; os.makedirs(B)
+    for name, body in (('npm', FAKE_ROSTER_NPM), ('npx', '#!/bin/sh\nexit 0\n')):
+        open(f'{B}/{name}', 'w').write(body); os.chmod(f'{B}/{name}', 0o755)
+    env = {'PATH': B + os.pathsep + os.environ.get('PATH', '')}
+    go = lambda: run('run_setup.py', '--profile', P, '--state', 'zz', '--until', '1', '--date', '2026-01-02', '--worktree', W, ok=False, env=env)
+    R = f'{S}/zz/roster-2026-01-02.tsv'
+    first = go(); assert os.path.exists(R) and os.path.exists(R[:-4] + '.gaps.tsv'), first.stdout + first.stderr
+    assert 'refusing to overwrite' not in first.stdout + first.stderr
+    for n, suffix in ((2, '.prev'), (3, '.prev2')):
+        open(R, 'a').write(f'run {n - 1}\n'); p = go()
+        assert 'refusing to overwrite' not in p.stdout + p.stderr and 'command failed' not in p.stdout + p.stderr, f'run {n}: {p.stdout}{p.stderr}'
+        assert os.path.exists(R + suffix) and os.path.exists(R[:-4] + '.gaps.tsv' + suffix), f'run {n}: both files set aside as {suffix}'
+    assert open(R + '.prev').read().endswith('run 1\n') and open(R + '.prev2').read().endswith('run 2\n'), 'no earlier copy is lost'
 
 
 @check
