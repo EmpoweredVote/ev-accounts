@@ -51,7 +51,7 @@ The readers stay off: nothing here settles a bill or touches the profile; bill_r
 import csv, datetime, hashlib, json, os, re, shutil, stat, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts
-import bill_readers as br
+import bill_readers as br, _models
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = 'shadow.py prompts|seal|exclude|score|verify (see the file header)'
@@ -122,7 +122,8 @@ def exam(root, topic, checkpoint=CHECKPOINT, kind='readers'):
         return e
     e = {'topic_key': topic, 'kind': kind, 'began': now(), 'checkpoint_examined': checkpoint,
          'bar': {'settled_min': br.MIN_EXAMINED, 'rates_min_pct': br.BAR, 'held_where_chris_read_max_pct': br.MAX_DUCKED},
-         'note': 'Written once, before any reader ran; the verdict is read over the first checkpoint_examined bills by seal order.'}
+         'note': 'Written once, before any reader ran; the verdict is read over the first checkpoint_examined bills by seal order.',
+         **_models.exam_fields()}   # inside a run whose exam names its models: the same ones
     os.makedirs(root, exist_ok=True); json.dump(e, open(f, 'w'), indent=1)
     return e
 
@@ -236,6 +237,7 @@ def seal():
     if not started: die(f'run {run!r} has no prompts line in the ledger')
     table = json.load(open(table_path))['bills']
     out, done, rungs = os.path.join(root, 'runs', run), sealed_bills(entries), _rungs_of(root, run)
+    _models.use(out); _models.check_readers(out, [b for b in started[-1]['bills'] if b not in done])   # only when the run's exam names its models
     n_ok, problems = 0, []
     for b in started[-1]['bills']:
         if b in done: problems.append(f'ALREADY SEALED {b}'); continue

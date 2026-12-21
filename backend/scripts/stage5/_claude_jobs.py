@@ -6,7 +6,7 @@ reply is one JSON object; this module writes the prompts and reads the replies f
 Nothing here calls a network or imports _openrouter.
 
 Two kinds of read, named by identity (_panel.identity):
-  anthropic/claude-sonnet-5-5   blind: reader 1's prompt (or reader 2's, re-ordered), its output section replaced by
+  anthropic/claude-sonnet-5-5   (the run's Sonnet: _models.py) blind: reader 1's prompt (or reader 2's, re-ordered), its output section replaced by
                                 "reply with the JSON object"; the answer only.
   method/question-list@opus     the fact-question method: the bill section of reader 1's prompt, answered as fact
                                 questions by Opus, then the method's fixed rung table maps the answers to a rung, to
@@ -17,6 +17,7 @@ Two kinds of read, named by identity (_panel.identity):
                                 prompts; a changed file holds the bill (method_changed).
 """
 import hashlib, importlib.util, json, os, re
+import _models
 
 OUTPUT = ('## Your output\n\nReply with only the JSON object below, filled in, and nothing else: no file to write, no text '
           'before or after it.\n\n```json\n{"bill": "<the bill id>", "answer": "<one of the values above>", "quote": "<one '
@@ -72,7 +73,7 @@ def wave_result(out_dir, job):
     return r.get('result') or '', tokens, models
 
 
-SIDE_MODELS = ('claude-haiku-5-5',)   # may appear beside the answering model: Claude Code's tool summariser (D91e)
+SIDE_MODELS = (_models.HAIKU,)   # may appear beside the answering model: Claude Code's tool summariser (D91e)
 
 
 def model_check(models, want):
@@ -109,7 +110,8 @@ def blind_answer(out_dir, job, ident, bill, rungs):
     out = {'answer': None, 'quote': '', 'rulings': [], 'reasoning': '', 'model': ident, 'tokens': 0, 'error': None}
     text, out['tokens'], models = wave_result(out_dir, job)
     if text is None: out['error'] = f'no answer on file ({job}: run wave.py on the jobs file)'; return out
-    why = model_check(models, _panel.wave_model(ident))
+    try: why = model_check(models, _panel.wave_model(ident))
+    except _panel.UnknownModel: why = f'{ident} is not a model of this run ({", ".join(_models.current().values())})'
     if why: out['error'] = why; return out
     d = json_in(text)
     if d is None: out['error'] = 'the reply holds no JSON object'; return out

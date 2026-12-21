@@ -12,6 +12,7 @@ outside path (`independence: outside`): a Claude-only run never loads it (2026-1
 Claude only (D83): every Claude id shares the company `anthropic`, so a company comparison would refuse every pair.
 A Claude-only run compares IDENTITIES instead: the model and the method it read with (identity(); clash(by='identity'))."""
 import re
+import _models
 
 RUNGS = 5
 # Spec 2026-12-18: the companies that decide a G0 hold. Never G3's company (_openrouter.MODEL) nor an audit company
@@ -32,11 +33,10 @@ def company(model):
 
 # Claude-only identities (2026-12-21, D83; design claude-only-design-2026-12-21 section 1). A plain model id is a
 # blind read of the reader prompt, answer only; `method/<name>@<model>` is that model answering through a method.
-SONNET, OPUS = 'anthropic/claude-sonnet-5-5', 'anthropic/claude-opus-5-5'
+# The generation (5.5, 5.6) is the run's: _models.py reads it from the run's exam.json; 'opus' and 'sonnet' mean that one.
 METHOD = 'method/question-list@opus'   # fact questions, then the fixed rung table (question-list-2026-12-20)
 QUOTE_CHECK = 'mechanical/quote-check'
-CLAUDE_DECISION_MODELS = [SONNET, METHOD]   # the panel's deciders in a Claude-only run; the judge stays Opus x2
-WAVE_MODEL = {'claude-opus-5-5': 'opus', 'claude-sonnet-5-5': 'sonnet', 'claude-haiku-5-5': 'haiku'}
+CLAUDE_DECISION_MODELS = ['sonnet', METHOD]   # the panel's deciders in a Claude-only run (identity() resolves them); the judge stays Opus x2
 METHODS = ('question-list',)   # the methods a Claude identity may name (method/<name>@<Claude model>)
 MECHANICAL = (QUOTE_CHECK,)
 
@@ -45,16 +45,21 @@ class UnknownModel(ValueError):
     pass
 
 
+def short_names():
+    """{exact id: wave.py's short name} of this run's models."""
+    return {v: k for k, v in _models.wave_names().items()}
+
+
 def claude_model(name):
-    """The canonical Claude model of one spelling, or None: 'sonnet', 'Claude-Sonnet-5.5', 'claude-sonnet-5-5[1m]',
+    """The canonical Claude model of one spelling, or None (a model of another generation than the run's is None too): 'sonnet', 'Claude-Sonnet-5.5', 'claude-sonnet-5-5[1m]',
     'claude-sonnet-5-5-20261201', 'anthropic/claude-sonnet-5-5' -> 'claude-sonnet-5-5' (review of #2344, D89 item 7)."""
     m = re.sub(r'\s+', '', str(name or '')).lower()
     m = re.sub(r'\[1m\]$', '', m)
     if m.startswith('anthropic/'): m = m[len('anthropic/'):]
     m = re.sub(r'(\d)\.(\d)', r'\1-\2', m)       # 5.5 -> 5-5
     m = re.sub(r'-\d{8}$', '', m)                 # a dated snapshot
-    if m in WAVE_MODEL.values(): return {v: k for k, v in WAVE_MODEL.items()}[m]
-    return m if m in WAVE_MODEL else None
+    names = _models.wave_names()
+    return names.get(m) or (m if m in names.values() else None)
 
 
 def identity(model):
@@ -69,7 +74,7 @@ def identity(model):
         if name not in METHODS: raise UnknownModel(f'{model!r}: unknown method {name!r} (known: {", ".join(METHODS)})')
         c = claude_model(who)
         if not c: raise UnknownModel(f'{model!r}: a method must be answered by a Claude model, not {who!r}')
-        return f'method/{name}@{WAVE_MODEL[c]}'
+        return f'method/{name}@{short_names()[c]}'
     c = claude_model(m)
     if c: return f'anthropic/{c}'
     raise UnknownModel(f'{model!r}: not a known Claude model or method (Claude only, D83)')
@@ -87,7 +92,7 @@ def wave_model(ident):
     i = identity(ident)
     if i.startswith('method/'): return i.rsplit('@', 1)[1]
     if i in MECHANICAL: raise UnknownModel(f'{i} is not a model')
-    return WAVE_MODEL[i.split('/', 1)[1]]
+    return short_names()[i.split('/', 1)[1]]
 
 
 def is_claude(ident):

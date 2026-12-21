@@ -4,7 +4,7 @@ python3 -I scripts/stage5/check_tools.py [--tools <dir>]   (default: this folder
 a check fail, and keep that copy inside a worktree of the repo: some checks read repo files, such as the reader prompt,
 and fail in a copy outside it for that reason alone). Exit 1 when any check fails. Needs no database, network or
 node_modules."""
-import csv, datetime, glob, hashlib, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
+import contextlib, csv, datetime, glob, hashlib, io, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
 os.environ.setdefault('STAGE5_LESSONS_DIR', tempfile.mkdtemp(prefix='check-tools-lessons-'))   # no check files a real lesson
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -12680,6 +12680,198 @@ def official_text_an_unexpected_error_is_a_failed_row_not_a_stopped_run(t):
     got = {r[0]: r for r in (l.split('\t') for l in open(f'{out}/fetch-log.tsv').read().splitlines()[1:])}
     assert got['TX-HB-1-2025'][2] == 'failed' and 'unexpected JSONDecodeError' in got['TX-HB-1-2025'][5], got
     assert got['TX-HB-1040-2025'][2] == 'ok', got
+
+
+# ---- the run's model generation (2026-12-21, trail D97/D98): one setting, _models.py, from the run's exam.json ----
+
+O5, S5_, O6, S6 = 'claude-opus-5-5', 'claude-sonnet-5-5', 'claude-opus-5-6', 'claude-sonnet-5-6'
+GEN6 = {'independence': 'claude-only', 'models': {'opus': O6, 'sonnet': S6}}
+WAVE_CLAUDE = '''#!/usr/bin/env python3
+import json, os, sys
+a = sys.argv[1:]; m = a[a.index('--model') + 1]
+open(os.environ['CALLS'], 'a').write(m + '\\n')
+u = json.loads(os.environ.get('ANSWERED_BY') or 'null') or {m: 40}
+print(json.dumps({'is_error': False, 'result': 'done', 'num_turns': 1, 'usage': {}, 'modelUsage': {k: {'outputTokens': n} for k, n in u.items()}}))
+'''
+
+
+def wave_run(t, exam, jobs=(('a1', 'opus'), ('b1', 'sonnet')), draft=None):
+    """A run folder <t>/x with an exam.json (None: none), a jobs file in run/ and a stand-in `claude` that answers as the
+    model it was asked for (or ANSWERED_BY) and logs each call. go(...) -> (process, models called)."""
+    X = f'{t}/x'; R = f'{X}/run'; os.makedirs(R); os.makedirs(f'{t}/bin')
+    if exam is not None: json.dump(exam, open(f'{X}/exam.json', 'w'))
+    if draft is not None: json.dump(draft, open(f'{X}/exam.draft.json', 'w'))
+    open(f'{t}/bin/claude', 'w').write(WAVE_CLAUDE); os.chmod(f'{t}/bin/claude', 0o755)
+    for n, _ in jobs: open(f'{R}/{n}.md', 'w').write('p')
+    open(f'{R}/jobs.tsv', 'w').write('name\tprompt_file\tmodel\ttools\n' + ''.join(f'{n}\t{R}/{n}.md\t{m}\tWrite\n' for n, m in jobs))
+    def go(*extra, by=None, out=f'{R}/wave'):
+        open(f'{t}/calls', 'w').close()
+        p = run('wave.py', f'{R}/jobs.tsv', '--out', out, *extra, ok=False,
+                env={'PATH': f'{t}/bin:' + os.environ['PATH'], 'CALLS': f'{t}/calls', 'ANSWERED_BY': json.dumps(by)})
+        return p, sorted(open(f'{t}/calls').read().split())
+    return X, R, go
+
+
+@check
+def model_generation_is_the_exams_and_the_default_is_unchanged(t):
+    """wave.py asks for the models the run's exam names; an exam that names none (W6), one whose `models` describes the
+    route (W5's shape) and no exam at all keep 5.5. A malformed setting, a draft exam, an unnamed exam inside a named
+    run, an --out outside the run, and a row for another model are refused before any call."""
+    for k, ex in enumerate((None, {'independence': 'claude-only'}, {'models': {'readers': 'opus (claude-opus-5-5)', 'g3': 'x'}})):
+        X, R, go = wave_run(f'{t}/d{k}', ex); p, calls = go()
+        assert p.returncode == 0 and calls == [O5, S5_] and 'models (' not in p.stdout, (ex, calls, p.stdout, p.stderr[-300:])
+    X, R, go = wave_run(f'{t}/n', GEN6); p, calls = go()
+    assert p.returncode == 0 and calls == [O6, S6] and f'{O6}, {S6}' in p.stdout, (calls, p.stdout, p.stderr[-300:])
+    for k, bad in enumerate(({'opus': O6}, {'opus': S6, 'sonnet': O6}, {'opus': 'opus', 'sonnet': S6}, {'Opus': O6, 'Sonnet': S6}, O6,
+                             {'opus': O6, 'sonnet': S6, 'readers': 'x'})):
+        X, R, go = wave_run(f'{t}/b{k}', {**GEN6, 'models': bad}); p, calls = go()
+        assert p.returncode == 2 and '"models" must be' in p.stderr and not calls, (bad, calls, p.stderr[-300:])
+    X, R, go = wave_run(f'{t}/draft', None, draft=GEN6); p, calls = go()
+    assert p.returncode == 2 and 'still a draft' in p.stderr and not calls, (calls, p.stderr[-300:])
+    X, R, go = wave_run(f'{t}/nest', GEN6); json.dump({'independence': 'claude-only'}, open(f'{R}/exam.json', 'w')); p, calls = go()
+    assert p.returncode == 2 and 'write the same "models" into it' in p.stderr and not calls, (calls, p.stderr[-300:])
+    X, R, go = wave_run(f'{t}/out', GEN6); p, calls = go(out=f'{t}/elsewhere')
+    assert p.returncode == 2 and 'two model settings' in p.stderr and not calls, (calls, p.stderr[-300:])
+    for k, m in enumerate((O5, 'haiku', 'claude-haiku-5-5')):
+        X, R, go = wave_run(f'{t}/r{k}', GEN6, jobs=(('a1', 'opus'), ('b1', m))); p, calls = go()
+        assert p.returncode == 2 and f'b1 ({m})' in p.stderr and not calls, (m, calls, p.stderr[-300:])
+
+
+@check
+def a_wave_refuses_an_answer_by_another_generation(t):
+    """A leftover 5.5 result in a 5.6 run's --out stops the wave before a call: never "already done". Control: the same
+    file in a run that names no generation is skipped as done, as before. A new answer by another model (or by none
+    named, or mostly by Haiku) fails its row and is kept where nothing reads it; Haiku beside the model passes."""
+    X, R, go = wave_run(f'{t}/c', {'independence': 'claude-only'}); wave_says(f'{R}/wave', 'a1', 'old', model=O5); p, calls = go()
+    assert p.returncode == 0 and 'ok   a1: skipped (already done)' in p.stdout and calls == [S5_], ('control', calls, p.stdout)
+    for k, job in enumerate(('a1', 'other-job')):   # a job of this wave, and a stray file of another one
+        X, R, go = wave_run(f'{t}/l{k}', GEN6); wave_says(f'{R}/wave', job, 'old', model=O5)
+        assert O5 in open(f'{R}/wave/{job}.result.json').read(), 'the plant is in place'
+        p, calls = go(); assert p.returncode == 2 and job in p.stderr and O5 in p.stderr and 'skipped' not in p.stdout and not calls, (job, calls, p.stdout, p.stderr[-400:])
+    X, R, go = wave_run(f'{t}/swap', GEN6); wave_says(f'{R}/wave', 'a1', 'old', model=S6); p, calls = go()
+    assert p.returncode == 2 and f'answered by {S6}, not {O6}' in p.stderr and not calls, (calls, p.stderr[-400:])
+    X, R, go = wave_run(f'{t}/k', GEN6); wave_says(f'{R}/wave', 'a1', 'mine', model={O6: 40, 'claude-haiku-5-5': 5}); p, calls = go()
+    assert p.returncode == 0 and 'ok   a1: skipped (already done)' in p.stdout and calls == [S6], ('its own finished answer is still skipped', calls, p.stdout, p.stderr)
+    for k, by in enumerate(({O5: 40}, {O6: 4, 'claude-haiku-5-5': 40}, {O6: 40, O5: 1}, {'claude-haiku-5-5': 40})):
+        X, R, go = wave_run(f'{t}/n{k}', GEN6, jobs=(('a1', 'opus'),)); p, calls = go(by=by)
+        assert p.returncode == 1 and 'FAIL a1: refused' in p.stdout and calls == [O6], (by, calls, p.stdout, p.stderr[-300:])
+        assert not os.path.exists(f'{R}/wave/a1.result.json') and os.path.exists(f'{R}/wave/a1.refused.json'), (by, os.listdir(f'{R}/wave'))
+        p, calls = go(); assert p.returncode == 0 and calls == [O6], ('asked again', calls, p.stdout)
+
+
+def gen6_run(t, flagged):
+    """claude_fixture with the run in <t>/x/run under an exam.json that names 5.6."""
+    P, S, S5, T, R, RD, M = claude_fixture(t, flagged, calibrated=False); os.makedirs(f'{t}/x')
+    json.dump(GEN6, open(f'{t}/x/exam.json', 'w')); return P, S, T, f'{t}/x/run'
+
+
+def gen6_reads(D, b, a, q, model=O6):
+    both(D, b, a, q)
+    for n in (1, 2): wave_says(f'{D}/wave', f'read-{b}-{n}', a, model=model)
+
+
+@check
+def a_run_reads_only_its_own_generations_readers_and_third_check(t):
+    """In a run whose exam names 5.6: readers' files count only with a wave result by Opus 5.6; the G3 jobs and
+    identities are 5.6; a 5.5 answer in any wave folder, a decision line of another run, or a reader file with no wave
+    result stops decide and third prepare (exit 2) and leaves decisions.jsonl alone; a 5.6 run applies."""
+    b, q3 = 'XX-HB-2-2025', 'The waiting period before a handgun is delivered'; P, S, T, D = gen6_run(t, (b,))
+    go = lambda: claude_decide(t, P, T, D, S); prep = lambda: ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'sonnet')
+    both(D, b, 'rung 3', q3)
+    p = go(); assert p.returncode == 2 and f'{b} reader 1: no wave result' in p.stderr and not os.path.exists(f'{D}/decisions.jsonl'), (p.stdout, p.stderr[-500:])
+    gen6_reads(D, b, 'rung 3', q3, model=O5)
+    p = go(); assert p.returncode == 2 and O5 in p.stderr and not os.path.exists(f'{D}/decisions.jsonl'), (p.stdout, p.stderr[-500:])
+    gen6_reads(D, b, 'rung 3', q3, model=S6)   # this run's Sonnet is not a reader
+    p = go(); assert p.returncode == 2 and f'reader 1: answered by {S6}, not {O6}' in p.stderr, (p.stdout, p.stderr[-500:])
+    gen6_reads(D, b, 'rung 3', q3, model={O6: 40, 'claude-haiku-5-5': 3})
+    p = go(); assert p.returncode == 0, (p.stdout, p.stderr[-500:]); d = decisions(D)[b]
+    assert d['held_by'] == 'G3' and d['run_models'] == GEN6['models'], d
+    assert prep().returncode == 0; J = jobs_tsv(f'{D}/third/jobs.tsv'); j = job_for(J, f'g3-anthropic__{S6}-{b}-')
+    assert json.load(open(f'{D}/third/third.json'))['bills'][b]['identities'] == [f'anthropic/{S6}'] and J[j]['model'] == 'sonnet', J
+    ans = {'bill': b, 'answer': 'rung 3', 'quote': 'q', 'rulings': [], 'reasoning': 'r'}; before = open(f'{D}/decisions.jsonl').read()
+    wave_says(f'{D}/third/wave', j, ans, model=S5_)
+    for p in (go(), prep()): assert p.returncode == 2 and j in p.stderr and S5_ in p.stderr, (p.stdout, p.stderr[-500:])
+    assert open(f'{D}/decisions.jsonl').read() == before, 'nothing decided'
+    wave_says(f'{D}/third/wave', j, ans, model=S6)
+    p = go(); d = decisions(D)[b]; assert d['result'] == 'apply' and d['g3']['identities'] == [f'anthropic/{S6}'], (d, p.stderr[-400:])
+    line = {k: v for k, v in d.items() if k != 'run_models'}   # a decision line copied from a run that recorded none
+    open(f'{D}/decisions.jsonl', 'w').write(json.dumps({**line, 'bill': 'XX-HB-9-2025'}) + '\n')
+    for p in (go(), prep()): assert p.returncode == 2 and 'XX-HB-9-2025' in p.stderr and 'no recorded generation' in p.stderr, (p.stdout, p.stderr[-500:])
+    # control: under an exam that names no generation nothing of this is asked, and no field is added
+    t2 = f'{t}/c'; P, S, T, D = gen6_run(t2, (b,)); json.dump({'independence': 'claude-only'}, open(f'{t2}/x/exam.json', 'w')); both(D, b, 'rung 3', q3)
+    p = claude_decide(t2, P, T, D, S); assert p.returncode == 0 and 'run_models' not in decisions(D)[b], (p.stdout, p.stderr[-500:])
+
+
+@check
+def a_panel_uses_only_its_runs_generation(t):
+    """The panel in a 5.6 run: deciders and judge are 5.6 (job names, identities, opus jobs); a 5.5 decider or judge
+    answer stops prepare and load; a panel.json from another run (no run_models) stops decide and prepare; the run's
+    own panel decides."""
+    B = 'XX-HB-4-2025'; P, S, T, D = gen6_run(t, (B,)); go = lambda *a: ck_claude('panel', *a, '--profile', P, '--dir', D, '--store', S)
+    reader_answer(D, B, 1, 'rung 2', 'A report', reasoning='x'); reader_answer(D, B, 2, 'no-rung', 'A report')
+    for n in (1, 2): wave_says(f'{D}/wave', f'read-{B}-{n}', 'r', model=O6)
+    p = claude_decide(t, P, T, D, S); assert p.returncode == 0, p.stderr[-500:]
+    q = go('prepare'); assert q.returncode == 0, q.stderr[-500:]
+    J = jobs_tsv(f'{D}/panel/jobs.tsv'); js, jm = job_for(J, f'dec-anthropic__{S6}-{B}-'), job_for(J, f'dec-{MET}-{B}-'); W = f'{D}/panel/wave'
+    wave_says(W, js, {'bill': B, 'answer': 'rung 2', 'quote': 'report', 'rulings': [], 'reasoning': 'r'}, model=S6)
+    wave_says(W, jm, method_says(B, 'rung 2', 'A report on widgets'), model=O5)   # same job name in both generations
+    q = go('prepare'); assert q.returncode == 2 and jm in q.stderr and O5 in q.stderr, (q.stdout, q.stderr[-500:])
+    wave_says(W, jm, method_says(B, 'rung 2', 'A report on widgets'), model=O6); q = go('prepare'); assert q.returncode == 0, q.stderr[-500:]
+    panel_judges(D, {B: ('rung 2', 'rung 2')}, decisive_clause='A report on widgets is due')
+    wave_says(W, f'panel1-{B}', 'w', model=O6); wave_says(W, f'panel2-{B}', 'w', model=O5)
+    q = go('load'); assert q.returncode == 2 and f'panel2-{B}' in q.stderr and not os.path.exists(f'{D}/{B}/panel.json'), (q.stdout, q.stderr[-500:])
+    wave_says(W, f'panel2-{B}', 'w', model=O6); q = go('load'); assert q.returncode == 0, q.stderr[-500:]
+    pj = json.load(open(f'{D}/{B}/panel.json')); assert pj['models'][0] == f'anthropic/{S6}' and pj['run_models'] == GEN6['models'], pj
+    json.dump({k: v for k, v in pj.items() if k != 'run_models'}, open(f'{D}/{B}/panel.json', 'w'))
+    for p in (claude_decide(t, P, T, D, S), go('prepare')): assert p.returncode == 2 and 'panel.json' in p.stderr and 'no recorded generation' in p.stderr, (p.stdout, p.stderr[-500:])
+    json.dump(pj, open(f'{D}/{B}/panel.json', 'w')); p = claude_decide(t, P, T, D, S)
+    assert p.returncode == 0 and decisions(D)[B]['decided_by'] == 'panel', (p.stdout, p.stderr[-500:])
+    q = ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'sonnet', '--panel-option', 'opus'); assert q.returncode == 0, q.stderr[-500:]
+    assert job_for(jobs_tsv(f'{D}/third/jobs.tsv'), f'g3-anthropic__{O6}-{B}-')
+
+
+@check
+def an_audit_inherits_its_runs_generation(t):
+    """The spot audit inside a 5.6 run: its exam.json is written with the run's models, its Sonnet witnesses are 5.6, a
+    5.5 witness answer or a sealed decision of another generation stops it; and seals of a 5.6 run never go to a spot
+    folder outside it that names no models."""
+    b = 'XX-HB-2-2025'; P, S, T, D = gen6_run(t, (b,)); X = f'{t}/x/spot'
+    gen6_reads(D, b, 'rung 3', 'The waiting period before a handgun is delivered'); claude_decide(t, P, T, D, S)
+    assert ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'method').returncode == 0
+    wave_says(f'{D}/third/wave', job_for(jobs_tsv(f'{D}/third/jobs.tsv'), f'g3-{MET}-{b}-'), method_says(b, 'rung 3', 'The waiting period before a handgun'), model=O6)
+    p = claude_decide(t, P, T, D, S); assert decisions(D)[b]['result'] == 'apply', (decisions(D)[b], p.stderr[-300:])
+    q = ck_claude('spot', 'seal', '--profile', P, '--dir', D, '--spot-root', f'{t}/outside')
+    assert q.returncode == 2 and 'two model settings' in q.stderr and not os.path.exists(f'{t}/outside'), (q.stdout, q.stderr[-400:])
+    q = ck_claude('spot', 'seal', '--profile', P, '--dir', D, '--spot-root', X); assert q.returncode == 0 and 'sealed 1' in q.stdout, (q.stdout, q.stderr[-400:])
+    assert json.load(open(f'{X}/exam.json'))['models'] == GEN6['models']
+    go = lambda: ck_claude('spot', 'audit', 'prepare', '--profile', P, '--spot-root', X, '--tables', T, '--store', S)
+    q = go(); assert q.returncode == 0, (q.stdout, q.stderr[-400:])
+    J = jobs_tsv(f'{X}/audit/jobs.tsv'); assert sorted(J) == [f'aw-{b}-w{n}-anthropic__{S6}' for n in (1, 2)], sorted(J)
+    j = sorted(J)[0]; wave_says(f'{X}/audit/wave', j, {'bill': b, 'answer': 'rung 3'}, model=S5_)
+    q = go(); assert q.returncode == 2 and j in q.stderr and S5_ in q.stderr, (q.stdout, q.stderr[-400:]); os.remove(f'{X}/audit/wave/{j}.result.json')
+    f = f'{X}/sealed/{b}/decision.json'; d = json.load(open(f)); os.chmod(f, 0o644); d['run_models'] = {'opus': O5, 'sonnet': S5_}; json.dump(d, open(f, 'w'))
+    m = ck_module(); import _models as mm; keep = dict(mm._run); mm._run.update(models=GEN6['models'], named=True, exam=f'{X}/exam.json', used=True)
+    err = io.StringIO()
+    try:
+        with contextlib.redirect_stderr(err): m.claude_witnesses(X, json.load(open(f'{X}/exam.json')), [b])
+        raise AssertionError('a sealed 5.5 decision was audited in a 5.6 run')
+    except SystemExit as e: assert e.code == 2 and 'decision.json: made under' in err.getvalue(), err.getvalue()
+    finally: mm._run.update(keep)
+
+
+@check
+def a_shadow_seal_refuses_readers_of_another_generation(t):
+    """shadow.py seal in a shadow folder whose exam names 5.6: a reader file answered by 5.5 is not sealed; with 5.6
+    results it is."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); X = f'{t}/shadow'; os.makedirs(X)
+    json.dump({'topic_key': 'tp', 'kind': 'readers', 'checkpoint_examined': 50, 'models': GEN6['models']}, open(f'{X}/exam.json', 'w'))
+    run('shadow.py', 'prompts', '--profile', P, '--table', T, '--root', X, '--run', 'r1', '--store', S)
+    D = f'{X}/runs/r1'; bills = [x for x in os.listdir(D) if x.startswith('XX-')]; assert bills
+    for b in bills: gen6_reads(D, b, 'rung 4', 'q', model=O5)
+    seal = lambda: run('shadow.py', 'seal', '--root', X, '--run', 'r1', '--table', T, '--rungs', '5', ok=False)
+    p = seal(); assert p.returncode == 2 and O5 in p.stderr and not os.path.exists(f'{X}/sealed'), (p.stdout, p.stderr[-400:])
+    for b in bills: gen6_reads(D, b, 'rung 4', 'q', model=O6)
+    p = seal(); assert p.returncode == 0 and f'{len(bills)} sealed' in p.stdout, (p.stdout, p.stderr[-400:])
 
 
 @check
