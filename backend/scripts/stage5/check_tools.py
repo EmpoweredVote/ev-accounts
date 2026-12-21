@@ -3243,6 +3243,22 @@ def an_ordered_folder_brakes_on_run_order_places_not_audit_time(t):
 
 
 @check
+def an_ordered_folder_brakes_on_two_misses_after_place_20(t):
+    """Decision 2026-12-21 (PR #2340): in an ordered folder the brake reads two run-order windows, the first 20 places
+    and the last 20, each on its own; the last-20 window keeps today's protection for misses after the verdict's
+    places. Repro: 26 answered bills, the first 20 places right (PASSED 20/20), WRONG2 at places 22 and 24."""
+    readers = [f'XX-HB-{200 + i}-2025' for i in range(24)] + list(WRONG2)
+    seed = next(n for n in range(1, 10**6) if [drawn(n, readers).index(w) for w in WRONG2] in ([21, 23], [23, 21]))
+    P, T, X, D = order_folder(t, seed, readers)
+    q = run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    rows = list(csv.DictReader(open(f'{X}/answered.tsv'), delimiter='\t'))
+    assert len(rows) == 26 and sorted(int(r['place']) for r in rows if r['right'] != 'yes') == [22, 24], rows
+    assert 'PASSED (20/20)' in q.stdout and 'NOT PASSED' not in q.stdout, f'the first 20 places are all right\n{q.stdout}'
+    assert 'BRAKE (readers)' in q.stdout, f'two misses at places 22 and 24 brake on the last-20 window\n{q.stdout}'
+    ck = ck_module(); assert ck.brake(X, 'readers'), 'brake() reads the last 20 run-order places too'
+
+
+@check
 def a_judge_read_with_no_usable_rung_is_asked_twice_more(t):
     """Review item 5: a judge read answering ask-chris or cannot-read (the judge prompt allows neither) is a failed
     read. It is asked again, at most twice more, each try kept in the file; only a third unusable answer makes the read
