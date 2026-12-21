@@ -25,9 +25,12 @@ What the content check requires (check_content), per state:
   PA  "<HOUSE|SENATE> <BILL|RESOLUTION> No. <n>", "Session of <year>" with the year in the id's two-year session, and the
       printer's number the URL asked for (the current one, not a "PRIOR PRINTER'S NO.").
   MA  "<HOUSE|SENATE> . . . No. <n>" (or "HOUSE DOCKET, NO. <n>"), and "(<start>-<end>)" for the id's General Court.
-  MI  "<HOUSE|SENATE> BILL NO. <n>" (or RESOLUTION) in the text; and the bill page "<House|Senate> Bill <n> of <year>"
+  MI  "<HOUSE|SENATE> BILL NO. <n>" (or RESOLUTION); and the bill page "<House|Senate> Bill <n> of <year>"
       with the year in the id's session, which must list the fetched document (the text itself prints no session).
-  all at least 400 characters of text, no block or JavaScript-wall phrase, and half or more of the title's words.
+  all the bill's number in the document's front matter (FRONT), at least 400 characters of text, no block or
+      JavaScript-wall phrase, and half or more of the title's words (not for MI: its catchline title is not in the text).
+A DB row naming another LegiScan bill than the one on disk, or a number the DB holds in two sessions of one year with
+no finding to pick one, is refused, never guessed.
 A wrong number, chamber or session is refused. Virginia is not here: its LIS API answers 401 without a key (gap).
 """
 import collections, glob, hashlib, html, json, os, re, subprocess, sys, time
@@ -45,6 +48,10 @@ JURIS = {'TX': 'texas', 'PA': 'pennsylvania', 'MA': 'massachusetts', 'MI': 'mich
 HOSTS = {'TX': ['capitol.texas.gov', 'legis.state.tx.us'], 'PA': ['palegis.us', 'legis.state.pa.us'],
          'MA': ['malegislature.gov'], 'MI': ['legislature.mi.gov']}
 MIN_BYTES, MIN_CHARS, TITLE_SHARE = 1500, 400, 0.5
+# The bill's own number must stand in the document's front matter, not anywhere in it: a body clause can name another
+# bill ("proposed by H.J.R. No. 3"). Measured on the 222 texts of 2026-12-21: the first match is at most 111 characters
+# in (TX, PA, MA) and 702 in Michigan (a public act opens with its sponsor list). Both bounds leave twice that or more.
+FRONT = {'TX': 1500, 'PA': 1500, 'MA': 1500, 'MI': 2000}
 BLOCKED = ('access denied', 'request rejected', 'captcha', 'just a moment', 'enable javascript',
            'you need to enable javascript', 'are not available. please', 'page not found', 'the resource cannot be found')
 STOP = set('the and for with that this from into such under than which their other certain about relating relative '
@@ -164,6 +171,14 @@ def resolve(b, ds, locate, hints):
         files = [(s, f) for s, f in files if str(json.load(open(f))['bill']['bill_id']) in by_id] or files
     if len(files) > 1:
         raise Failed(f'{len(files)} sessions hold this number in {b["year"]} ({", ".join(s for s, _ in files)}); no finding or DB row picks one')
+    hinted = b['state'] == 'TX' and sess is not None
+    if len(files) == 1 and by_id:   # refuse, never guess: the DB names another LegiScan bill than the only one on disk
+        on_disk = str(json.load(open(files[0][1]))['bill']['bill_id'])
+        if on_disk not in by_id:
+            raise Failed(f'the DB row names LegiScan bill {", ".join(sorted(by_id))}, the only dataset bill on disk is {on_disk} ({files[0][0]})')
+    if len(files) <= 1 and len({r['session'] for r in rows}) > 1 and not hinted:
+        raise Failed(f'the DB holds this number in {len({r["session"] for r in rows})} sessions of {b["year"]} '
+                     f'({"; ".join(sorted({r["session"] for r in rows}))}), the dataset {"one" if files else "none"}, and no finding names the session')
     row = by_id.get(str(json.load(open(files[0][1]))['bill']['bill_id'])) if files else None
     row = row or (rows[0] if len(rows) == 1 else None)
     via_db = bool(files and row and row['external_id'].startswith('legiscan-') and row is by_id.get(str(json.load(open(files[0][1]))['bill']['bill_id'])))
@@ -212,7 +227,9 @@ def get(url, path, state):
 
 
 def to_text(blob, path):
-    """PDF through pdftotext -layout; HTML through bill_readers.html_marked (struck words [-...-], added {+...+})."""
+    """PDF through pdftotext -layout, which keeps NO change marks (PA and MA: run the .pdf.marks.json step before calling
+    one a text fault). HTML through bill_readers.html_marked: struck words [-...-] and added words {+...+} where the page
+    marks them by tag, inline style or stylesheet class (Michigan's bold span.mibillnew counts as added since 2026-12-21)."""
     if blob.startswith(b'%PDF'):
         p = subprocess.run(['pdftotext', '-enc', 'UTF-8', '-layout', path, '-'], capture_output=True)
         if p.returncode != 0: raise Refused(f'pdftotext failed: {p.stderr.decode("utf-8", "replace")[:200]}')
@@ -258,8 +275,9 @@ def check_content(b, text, raw='', meta=None, page=''):
         body = {'H': 'HOUSE', 'S': 'SENATE'}.get(kind[0], '?')
         typ = {'B': 'BILL', 'R': 'RESOLUTION', 'CR': 'CONCURRENT RESOLUTION', 'JR': 'JOINT RESOLUTION'}.get(kind[1:], '?')
         spelled = rf'\b{body}\s+{typ}\s+{_no(n)}'   # an enrolled resolution prints "SENATE RESOLUTION NO. 174"
-        if not (re.search(rf'\b{dotted}\s*{_no(n)}', f) or re.search(spelled, f, re.I)):
-            raise Refused(f'no "{".".join(kind)}. No. {n}" (or "{body} {typ} No. {n}") in the text')
+        head = f[:FRONT[st]]
+        if not (re.search(rf'\b{dotted}\s*{_no(n)}', head) or re.search(spelled, head, re.I)):
+            raise Refused(f'no "{".".join(kind)}. No. {n}" (or "{body} {typ} No. {n}") in the first {FRONT[st]} characters')
         m = re.search(r'(?i)<title>\s*(\d{2})\(([R1-4])\)\s+([A-Z]+)\s+(\d+)\b', raw or '')
         if not m: raise Refused('no "<legislature>(<session>) <bill>" page title')
         if (m[3], m[4].lstrip('0')) != (kind, n.lstrip('0')): raise Refused(f'page title names {m[3]} {m[4]}, not {kind} {n}')
@@ -270,8 +288,8 @@ def check_content(b, text, raw='', meta=None, page=''):
     elif st == 'PA':
         body = {'H': 'HOUSE', 'S': 'SENATE'}[kind[0]]; typ = {'B': 'BILL', 'R': 'RESOLUTION'}.get(kind[1:], None)
         if not typ: raise Refused(f'unknown PA kind {kind}')
-        if not re.search(rf'\b{body}\s+{typ}\s+{_no(n)}', f): raise Refused(f'no "{body} {typ} No. {n}" in the text')
-        s = re.search(r'Session of\s+(\d{4})', f)
+        if not re.search(rf'\b{body}\s+{typ}\s+{_no(n)}', f[:FRONT[st]]): raise Refused(f'no "{body} {typ} No. {n}" in the first {FRONT[st]} characters')
+        s = re.search(r'Session of\s+(\d{4})', f[:FRONT[st]])
         if not s or int(s[1]) not in biennium(y): raise Refused(f'session {s[1] if s else "missing"}, the id is {biennium(y)[0]}-{biennium(y)[1]}')
         pn = re.search(r'(?i)(?:/PN|[?&]pn=)(\d+)', meta.get('url') or '')
         if pn:
@@ -283,15 +301,15 @@ def check_content(b, text, raw='', meta=None, page=''):
         body = {'H': 'HOUSE', 'S': 'SENATE'}[kind[0]]
         if kind.endswith('D'): pat = rf'\b{body}\s+DOCKET,?\s+{_no(n)}'
         else: pat = rf'\b{body}\s*(?:\.\s*)+{_no(n)}'
-        if not re.search(pat, f, re.I): raise Refused(f'no "{body} ... No. {n}" in the text')
+        if not re.search(pat, f[:FRONT[st]], re.I): raise Refused(f'no "{body} ... No. {n}" in the first {FRONT[st]} characters')
         a, z = biennium(y)
         if not re.search(rf'\(\s*{a}\s*-\s*{z}\s*\)', f): raise Refused(f'no "({a}-{z})" General Court line')
-        ev.append(f'{body} No. {n}; ({a}-{z})')
+        ev.append(f'{body}{" DOCKET" if kind.endswith("D") else ""} No. {n}; ({a}-{z})')
     elif st == 'MI':
         body = {'H': 'HOUSE', 'S': 'SENATE'}[kind[0]]
         typ = {'B': 'BILL', 'R': 'RESOLUTION', 'CR': 'CONCURRENT RESOLUTION', 'JR': 'JOINT RESOLUTION'}.get(kind[1:])
         if not typ: raise Refused(f'unknown MI kind {kind}')
-        if not re.search(rf'\b{body}\s+{typ}\s+{_no(n)}', f, re.I): raise Refused(f'no "{body} {typ} No. {n}" in the text')
+        if not re.search(rf'\b{body}\s+{typ}\s+{_no(n)}', f[:FRONT[st]], re.I): raise Refused(f'no "{body} {typ} No. {n}" in the first {FRONT[st]} characters')
         t = re.search(r'(?i)<title>\s*(House|Senate)\s+(Bill|Resolution|Concurrent Resolution|Joint Resolution)\s+(\d+)\s+of\s+(\d{4})', page or '')
         if not t: raise Refused('no Michigan bill page title to confirm the session')
         if (t[1].upper(), t[2].upper(), t[3]) != (body, typ, n.lstrip('0')): raise Refused(f'bill page is {t[1]} {t[2]} {t[3]}, not {body} {typ} {n}')
@@ -299,9 +317,15 @@ def check_content(b, text, raw='', meta=None, page=''):
         path = urlsplit(meta.get('url') or '').path
         if not path or path.lower() not in (page or '').lower(): raise Refused(f'the bill page does not list {path}')
         ev.append(f'{body} {typ} No. {n}; bill page {t[1]} {t[2]} {t[3]} of {t[4]} lists the document')
-    share = max([s for s in (title_share(meta.get('title'), f + ' ' + visible(page)), title_share(meta.get('title2'), f + ' ' + visible(page))) if s is not None], default=None)
-    if share is not None and share < TITLE_SHARE: raise Refused(f'only {share:.0%} of the title words are in the text')
-    ev.append('title words ' + ('n/a' if share is None else f'{share:.0%}'))
+    if st == 'MI':
+        # Not used for Michigan: its title on file is a catchline ("Crimes: weapons; ...") the text does not print, so on
+        # the document alone 5 of 19 correctly fetched MI bills scored under half (2026-12-21); the bill page always holds
+        # it, so counting the page proved nothing. Michigan's identity rests on the number and the bill page above.
+        ev.append('title words: not used (MI)')
+    else:
+        share = max([s for s in (title_share(meta.get('title'), f), title_share(meta.get('title2'), f)) if s is not None], default=None)
+        if share is not None and share < TITLE_SHARE: raise Refused(f'only {share:.0%} of the title words are in the text')
+        ev.append('title words ' + ('n/a' if share is None else f'{share:.0%}'))
     ev.append(f'{len(f)} chars')
     return '; '.join(ev)
 
@@ -387,6 +411,8 @@ def cmd_fetch(a):
                 status, url, sha, note = fetch_one(b, meta, out, pace)
             except Refused as e: status, note = 'refused', str(e)
             except Failed as e: status, note = 'failed', str(e)
+            except Exception as e:   # one bad bill never stops the run: it is a failed row with the error named
+                status, note = 'failed', f'unexpected {type(e).__name__}: {e}'
             st = bid.split('-')[0]
             counts[(st, status)] += 1
             lf.write('\t'.join([bid, st, status, url, sha, f'locator: {loc or "none"}; {note}'.replace('\t', ' ').replace('\n', ' ')]) + '\n'); lf.flush()

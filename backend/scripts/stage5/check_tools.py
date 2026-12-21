@@ -11693,7 +11693,7 @@ def official_text_mi_needs_the_bill_page_to_confirm_the_session_and_document(t):
     ot = _ot(); pg = open(os.path.join(OT_FIX, 'mi-billpage-2023-hb4144.htm'), encoding='utf-8').read()
     u = 'https://legislature.mi.gov/documents/2023-2024/billengrossed/House/htm/2023-HEBH-4144.htm'
     ok, ev = _ot_check(ot, 'MI-HB-4144-2023', 'mi-hb4144-2023-engrossed.htm', {'url': u}, pg)
-    assert ok and 'House Bill 4144 of 2023 lists the document' in ev, ev
+    assert ok and 'House Bill 4144 of 2023 lists the document' in ev and 'title words: not used (MI)' in ev, ev
     ok, why = _ot_check(ot, 'MI-HB-4145-2023', 'mi-hb4144-2023-engrossed.htm', {'url': u}, pg); assert not ok and 'HOUSE BILL No. 4145' in why, why
     ok, why = _ot_check(ot, 'MI-HB-4144-2025', 'mi-hb4144-2023-engrossed.htm', {'url': u}, pg); assert not ok and 'bill page is of 2023' in why, why
     ok, why = _ot_check(ot, 'MI-HB-4144-2023', 'mi-hb4144-2023-engrossed.htm', {'url': u.replace('2023-HEBH', '2023-HEBS')}, pg); assert not ok and 'does not list' in why, why
@@ -11791,6 +11791,80 @@ def html_marked_reads_michigan_bold_new_words_as_added(t):
     assert '{+ten+}' in got and '[-five-]' in got and '{+ENACTING' not in got, got
     plain = '<html><head><style>span.n{font-weight:bold}</style></head><body><p>a <span class=n>bold</span> word</p></body></html>'
     assert '{+' not in br.html_marked(plain), br.html_marked(plain)
+
+
+@check
+def official_text_tx_page_title_gate_refuses_a_bill_the_body_only_names(t):
+    """The body of HB 1040 (a saved copy with a clause naming H.J.R. No. 3 near its top) passes the text gate for
+    TX-HJR-3-2025; the page-title gate ("89(R) HB 1040") is the one that refuses it."""
+    ot = _ot()
+    raw = open(os.path.join(OT_FIX, 'tx-hb1040-89r-names-hjr3.htm'), encoding='utf-8').read()
+    assert 'proposed by H.J.R. No. 3' in raw   # the tamper is present
+    ok, why = _ot_check(ot, 'TX-HJR-3-2025', 'tx-hb1040-89r-names-hjr3.htm'); assert not ok and why == 'page title names HB 1040, not HJR 3', why
+    ok, ev = _ot_check(ot, 'TX-HB-1040-2025', 'tx-hb1040-89r-names-hjr3.htm'); assert ok, ev
+
+
+@check
+def official_text_bill_number_must_be_in_the_front_matter(t):
+    """A clause naming another bill late in the body is not the bill's number: each state's number gate reads the front
+    matter only (FRONT). Each control puts the claimed number past the front and pins the front-matter refusal."""
+    ot = _ot()
+    def late(name, clause):
+        p = os.path.join(OT_FIX, name); blob = open(p, 'rb').read()
+        text = blob.decode('utf-8', 'replace') if name.endswith('.txt') else ot.to_text(blob, p)
+        raw = '' if name.endswith('.txt') else blob.decode('utf-8', 'replace')
+        text = text + '\n' + clause + '\n'
+        assert len(ot.flat(text)) - len(clause) > 1500 and clause in text   # the clause lands past the front
+        return text, raw
+    pa_u = 'https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1099/PN1213'
+    mi_pg = open(os.path.join(OT_FIX, 'mi-billpage-2023-hb4144.htm'), encoding='utf-8').read()
+    cases = [('TX-HB-2222-2025', 'tx-hb1040-89r.htm', 'as provided by H.B. No. 2222, Acts of the 89th Legislature', {}, '', 1500),
+             ('PA-HB-2222-2025', 'pa-hb1099-2025-pn1213.txt', 'as amended by HOUSE BILL No. 2222 of this session', {'url': pa_u}, '', 1500),
+             ('MA-H-2222-2023', 'ma-h1806-2023.txt', 'see HOUSE . . . No. 2222', {}, '', 1500),
+             ('MI-HB-4999-2023', 'mi-hb4144-2023-engrossed.htm', 'This act does not take effect unless HOUSE BILL NO. 4999 is enacted.',
+              {'url': 'https://legislature.mi.gov/documents/2023-2024/billengrossed/House/htm/2023-HEBH-4144.htm'}, mi_pg, 2000)]
+    for bid, name, clause, meta, page, front in cases:
+        text, raw = late(name, clause)
+        try: ot.check_content(ot.parse_id(bid), text, raw, meta, page); assert False, f'{bid}: a late clause passed as the bill number'
+        except ot.Refused as e: assert f'in the first {front} characters' in str(e), (bid, str(e))
+    text = open(os.path.join(OT_FIX, 'ma-h1806-2023.txt'), encoding='utf-8').read()
+    assert 'HOUSE DOCKET No. 1120' in ot.check_content(ot.parse_id('MA-HD-1120-2023'), text, '', {})
+
+
+@check
+def official_text_resolve_refuses_a_db_dataset_disagreement_and_an_unpicked_session(t):
+    """resolve refuses, never guesses: (a) the DB row's LegiScan id is not the only dataset bill on disk; (b) the DB holds
+    the number in two sessions of the year, the dataset only one, and no finding names the session (a finding's
+    LegSess code then resolves it)."""
+    ot = _ot(); ds = f'{t}/ds'
+    lk = {'type': 'Introduced', 'date': '2023-02-01', 'doc_id': 1, 'state_link': 'https://capitol.texas.gov/tlodocs/88R/billtext/html/HB00106I.htm'}
+    _ot_ds(ds, 'TX', '2023-2024_88th_Legislature', 'HB106', 11, [lk])
+    b = ot.parse_id('TX-HB-106-2023')
+    row = lambda s, e: {'jurisdiction': 'texas', 'session': s, 'number': 'HB106', 'external_id': e, 'source': 'x', 'url': 'u', 'title': 'Relating to t'}
+    try: ot.resolve(b, ds, {('TX', 'HB106'): [row('2023-2024 Texas Regular Session', 'legiscan-99')]}, {}); assert False, 'a DB/dataset disagreement resolved'
+    except ot.Failed as e: assert 'the DB row names LegiScan bill 99, the only dataset bill on disk is 11' in str(e), e
+    two = {('TX', 'HB106'): [row('2023-2024 Texas Regular Session', 'legiscan-11'), row('883 Texas Special Session', 'ocd-bill/x')]}
+    try: ot.resolve(b, ds, two, {}); assert False, 'two DB sessions with one dataset file resolved'
+    except ot.Failed as e: assert 'the DB holds this number in 2 sessions of 2023' in str(e), e
+    m = ot.resolve(b, ds, two, {'TX-HB-106-2023': ['https://capitol.texas.gov/reports/report.aspx?ID=author&LegSess=88R&Code=A1']})
+    assert m['locator'] == 'db+dataset' and m['session'] == (88, 'R'), m
+    assert ot.resolve(b, ds, {('TX', 'HB106'): [row('2023-2024 Texas Regular Session', 'legiscan-11')]}, {})['locator'] == 'db+dataset'
+
+
+@check
+def official_text_an_unexpected_error_is_a_failed_row_not_a_stopped_run(t):
+    """A dataset file that is not JSON raises inside resolve: that bill is logged failed with the error named, and the
+    bills after it still run."""
+    ds = f'{t}/ds'; out = f'{t}/out'
+    _ot_ds(ds, 'TX', '2025-2026_89th_Legislature', 'HB1040', 7, [{'type': 'Introduced', 'date': '', 'doc_id': 9, 'state_link': f'file://{OT_FIX}/tx-hb1040-89r.htm'}],
+           'Relating to the prosecution of the offense of possessing or carrying certain weapons')
+    os.makedirs(f'{ds}/TX-1/TX/2025-2026_89th_Legislature/bill', exist_ok=True)
+    open(f'{ds}/TX-1/TX/2025-2026_89th_Legislature/bill/HB1.json', 'w').write('{not json')
+    open(f'{t}/ids.txt', 'w').write('TX-HB-1-2025\nTX-HB-1040-2025\n'); os.makedirs(f'{t}/findings')
+    run('official_text.py', 'fetch', '--ids', f'{t}/ids.txt', '--out', out, '--ds', ds, '--findings', f'{t}/findings', '--pace', '0')
+    got = {r[0]: r for r in (l.split('\t') for l in open(f'{out}/fetch-log.tsv').read().splitlines()[1:])}
+    assert got['TX-HB-1-2025'][2] == 'failed' and 'unexpected JSONDecodeError' in got['TX-HB-1-2025'][5], got
+    assert got['TX-HB-1040-2025'][2] == 'ok', got
 
 
 @check
