@@ -916,7 +916,9 @@ def act_date(bill, inst, ds, dates, acts=()):
                 day.append((filed, f"a sponsorship (the prime sponsor's, dated by the bill's filing: {FILED_FROM.get(src, 'its date on file')})"))
             else: coarse.append((d, kind))
     first = min(day)[0] if day else None
-    if first: what = ' / '.join(sorted({k for d, k in day if d == first}))
+    if first:
+        kinds = {k for d, k in day if d == first}
+        what = ' / '.join(sorted(k for k in kinds if not any(o != k and o.startswith(k + ' ') for o in kinds)))   # "a sponsorship" inside "a sponsorship (the prime sponsor's ...)" is one (KY-HB-45-2020)
     early = [] if first and first == filed else sorted({(d, k) for d, k in coarse if not first or d < first[:len(d)] or first.startswith(d)})   # no act comes before the filing
     if not first and not early: return None, NO_ACT_DATE
     note = '; '.join(f'{k} on file is dated only to {d}' for d, k in early)
