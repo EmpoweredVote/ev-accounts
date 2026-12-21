@@ -3073,11 +3073,19 @@ def table_rows(T, bills):
     json.dump(tb, open(T, 'w'))
 
 
+# One fixed time for every seal and audit order_seal writes. With the wall clock, a second could tick in the middle of
+# a folder's seals: brake() sorts answered.tsv by answered_at (the audit time, to the second), so the bills audited
+# before the tick sorted first and fell out of its window of the last 20, and the WRONG2 misses stopped braking (a
+# flaky the_run_order_feeds_the_brake_and_the_panel_verdict, 1 failure in 466, 2026-12-21). With one time, ties keep
+# the order score-order wrote, which is the run order. A past time, so an entry a tool appends later sorts after it.
+ORDER_AT = '2026-01-01T00:00:00Z'
+
+
 def order_seal(X, b, audit, dec=None):
     sh = shadow_module(); panel = b.startswith('XX-SB')
     os.makedirs(f'{X}/sealed/{b}'); json.dump(dec or {'answer': 'rung 3', 'result': 'apply', 'decided_by': 'panel' if panel else 'readers'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
-    sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'before-switch-panel' if panel else 'before-switch', 'files': {}})
-    if audit: sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit, 'status': 'decided', 'why': 'w'})
+    sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'before-switch-panel' if panel else 'before-switch', 'files': {}, 'at': ORDER_AT})
+    if audit: sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit, 'status': 'decided', 'why': 'w', 'at': ORDER_AT})
 
 
 def drawn(seed, bills): return sorted(bills, key=lambda b: hashlib.sha256(f'{seed}{b}'.encode()).hexdigest())
