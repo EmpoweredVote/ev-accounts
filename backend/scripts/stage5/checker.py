@@ -58,7 +58,7 @@ reverse  G1 again on every row settled by the checker in the topic's stage5 tabl
 import functools, glob, hashlib, json, os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import bill_readers as br, bill_table, rule_impact as ri, _precedent
+import bill_readers as br, bill_table, rule_impact as ri, _precedent, _models
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = 'checker.py decide|apply|reverse|third|panel|spot|canary|replay (see the file header)'
@@ -67,8 +67,8 @@ USAGE = 'checker.py decide|apply|reverse|third|panel|spot|canary|replay (see the
 # path (OpenRouter: G3 qwen, outside panel deciders, outside audit models and judges). An exam.json written before the
 # setting existed (it has `truth` or `model` but no `independence`) was an outside exam and stays one.
 INDEPENDENCE = ('claude-only', 'outside')
-THIRD_OPTIONS = {'sonnet': ['anthropic/claude-sonnet-5-5'], 'method': ['method/question-list@opus'],
-                 'both': ['anthropic/claude-sonnet-5-5', 'method/question-list@opus']}
+# 'sonnet' and 'opus' are the run's models (_models.py, from the run's exam.json); third_ids() resolves them to identities.
+THIRD_OPTIONS = {'sonnet': ['sonnet'], 'method': ['method/question-list@opus'], 'both': ['sonnet', 'method/question-list@opus']}
 
 
 def ident(x):
@@ -76,6 +76,11 @@ def ident(x):
     import _panel
     try: return _panel.identity(x)
     except _panel.UnknownModel as e: die(f'Claude only: {e}')
+
+
+def third_ids(option):
+    """The identities a G3 option (or `opus`, panel bills only) names in this run."""
+    return [ident(x) for x in (['opus'] if option == 'opus' else THIRD_OPTIONS.get(option) or [])]
 
 
 def _or():
@@ -159,7 +164,9 @@ def reader_tokens(D, b):
 
 def read_decisions(D):
     p = os.path.join(D, 'decisions.jsonl')
-    return {d['bill']: d for d in map(json.loads, open(p))} if os.path.exists(p) else {}
+    out = {d['bill']: d for d in map(json.loads, open(p))} if os.path.exists(p) else {}
+    for b, d in out.items(): _models.check_stamp(d, f'{p}: {b}')   # a run whose exam names its models reads only its own lines
+    return out
 
 
 def third_json(D):
@@ -225,6 +232,11 @@ def claude_g3(D, b, d, tj, model, rungs, pr):
     return out
 
 
+def check_run_models(D):
+    """A run whose exam names its models: every saved answer in its wave folders was written by them (_models.py)."""
+    for w in ('wave', 'panel/wave', 'third/wave'): _models.check_wave(os.path.join(D, w))
+
+
 def decide():
     prof, rungs = profile()
     tpath = os.path.abspath(opt('--table', required=True, usage=USAGE)); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
@@ -237,6 +249,7 @@ def decide():
     tj, paths = (third_json(D), bill_table.instrument_paths(store)) if claude else (None, None)
     check_spot_root(D)
     if leave and not row_dir: die('--leave-out needs --row-dir (the pre-stop-1 rows)')
+    check_run_models(D)
     # record-only (the switch off): every decision that would apply is sealed (`spot seal`), so every one is sampled;
     # after the switch 1 in 10. score-order gives an unsampled applied bill no place (2026-12-21 review 3, item A)
     record_only = prof.get('bill_readers_calibrated') is not True
@@ -249,6 +262,7 @@ def decide():
     runner = [b for b in flagged if br.for_the_runner(table['bills'][b])]
     flagged = [b for b in flagged if b not in runner]
     if opt('--bills'): only = set(open(opt('--bills')).read().split()); flagged = [b for b in flagged if b in only]
+    _models.check_readers(D, flagged)
     old = read_decisions(D)
     base_rows, findings, index, key = ri.load_rows(S5), None, None, None
     out, asked, third_tokens, verdict_panel = {}, 0, 0, None
@@ -352,6 +366,7 @@ def decide():
             out[b] = {'bill': b, 'answer': None, 'result': 'hold', 'held_by': 'not-sent', 'why': why, 'sampled': False, 'not_sent': True,
                       'g0': {'kind': 'not-sent', 'answers': [], 'rulings': [], 'reasoning': [], 'quotes': [], 'faults': [], 'panel': None},
                       'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': 0, 'third': 0}, 'decided_by': 'readers'}
+    out = {b: {**d, **_models.stamp()} for b, d in out.items()}
     keep = {b: x for b, x in old.items() if b not in out}   # lines this call did not decide stay (per-state and --bills calls share the file)
     with open(os.path.join(D, 'decisions.jsonl'), 'w') as fh:
         for b in sorted({**keep, **out}): fh.write(json.dumps({**keep, **out}[b], ensure_ascii=False) + '\n')
@@ -459,9 +474,12 @@ AUDIT_SEED = 20261217
 # Claude-only audit (2026-12-21, D83; design section 1 role 3): witnesses Sonnet blind x2 (reader 1's prompt and
 # reader 2's re-ordered one), the fact-question method and the mechanical quote check; the judge Opus x2 in opposite
 # orders; the tiebreak a third Opus read with the witnesses re-ordered. A bill's own G3 identity never witnesses it.
-CLAUDE_WITNESSES = [{'id': 'anthropic/claude-sonnet-5-5', 'prompt': 'reader-1.md'}, {'id': 'anthropic/claude-sonnet-5-5', 'prompt': 'reader-2.md'},
+CLAUDE_WITNESSES = [{'id': 'sonnet', 'prompt': 'reader-1.md'}, {'id': 'sonnet', 'prompt': 'reader-2.md'},   # the run's Sonnet: claude_audit_witnesses()
                     {'id': 'method/question-list@opus', 'prompt': 'reader-1.md'}, {'id': 'mechanical/quote-check'}]
 CLAUDE_TIEBREAK = 'opus: a third judge read on the same opinions, the witnesses rotated by one (the first goes last)'
+
+
+def claude_audit_witnesses(): return [{**w, 'id': ident(w['id'])} for w in CLAUDE_WITNESSES]
 
 
 def audit_exam(X, topic, prof=None):
@@ -481,7 +499,7 @@ def audit_exam(X, topic, prof=None):
             try: pins = cj.method_files(m)
             except ValueError as err: die(str(err))
             e = {**e, 'truth': 'audit', 'independence': 'claude-only', 'audit_mode': 'claude-only',
-                 'audit_models': [w['id'] for w in CLAUDE_WITNESSES], 'audit_witnesses': CLAUDE_WITNESSES, 'audit_judge': 'opus',
+                 'audit_models': [w['id'] for w in claude_audit_witnesses()], 'audit_witnesses': claude_audit_witnesses(), 'audit_judge': 'opus',
                  'audit_tiebreak': CLAUDE_TIEBREAK, 'fact_method': {'dir': m, 'sha256': pins},
                  'audit_bar': {'checkpoint': SPOT_CHECKPOINT, 'pass_at': SPOT_PASS},
                  'audit_note': 'D83 2026-12-21: Claude only; witnesses read blind, a bill\'s G3 identity never witnesses it; written before the first audit'}
@@ -810,7 +828,9 @@ def claude_witnesses(X, ex, bills):
     or when a saved witness answer (audit/<bill>/witnesses/*.json) was answered by the bill's G3 identity."""
     import _panel
     out, bad = {}, []
+    _models.check_wave(os.path.join(X, 'audit', 'wave'))
     for b in sorted(bills):
+        for f in sorted(glob.glob(os.path.join(X, 'sealed', b, 'decision*.json'))): _models.check_stamp(json.load(open(f)), f)
         g3 = bill_g3_identities(X, b)
         ws = [w for w in ex['audit_witnesses'] if ident(w['id']) not in g3]
         if not any(w.get('prompt') for w in ws): bad.append(f'{b}: no model witness is left once its G3 ({", ".join(sorted(g3))}) is taken out'); continue
@@ -1260,7 +1280,7 @@ def apply():
     if prof.get('bill_readers_calibrated') is not True:
         die(f'{opt("--profile")}: "bill_readers_calibrated" is not true. The checker applies nothing until Chris turns the readers '
             'on for this topic; its decisions stay on file (record-only). Nothing written.')
-    X = spot_root(prof); brakes = {'readers': brake(X), 'panel': brake(X, 'panel')}
+    X = spot_root(prof); _models.use(X); brakes = {'readers': brake(X), 'panel': brake(X, 'panel')}
     tpath = os.path.abspath(opt('--table', required=True, usage=USAGE)); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
     store = opt('--store', bill_table.STORE); check_spot_root(D); dec = read_decisions(D)
     if not dec: die(f'{D}/decisions.jsonl: none. Run checker.py decide first.')
@@ -1371,7 +1391,7 @@ def claude_model(m):
     """The G3 identities a Claude-only exam fixes, as one comma list: --model (identities, or an option name), else
     the sonnet option. Refused when one is not a Claude read."""
     import _panel
-    ids = THIRD_OPTIONS.get(m or 'sonnet') or [x for x in m.split(',') if x]
+    ids = THIRD_OPTIONS.get(m or 'sonnet') or [x for x in m.split(',') if x]   # ident() resolves the run's models
     return ','.join(ident(i) for i in ids)
 
 
@@ -1380,10 +1400,10 @@ def third():
                                 [--method-dir <dir>]
     Claude only (2026-12-21, D83): writes the G3 reads as wave.py jobs for every bill of <dir>/decisions.jsonl that
     reached G3 (applied, or held at G3), and <dir>/third/third.json naming each bill's G3 identities, the sha256 of
-    its reader-1.md and the method's files. --option: sonnet = Sonnet 5.5 blind on reader 1's prompt, answer only
-    (anthropic/claude-sonnet-5-5); method = the fact questions answered by Opus, then the method's rung table
+    its reader-1.md and the method's files. --option: sonnet = the run's Sonnet blind on reader 1's prompt, answer only
+    (anthropic/claude-sonnet-5-5 unless the run's exam.json names another: _models.py); method = the fact questions answered by Opus, then the method's rung table
     (method/question-list@opus); both = both, either disagreeing holds. A bill the panel decided takes --panel-option
-    (default: --option; `opus` = Opus 5.5 blind is allowed there only), refused when it repeats one of that bill's panel
+    (default: --option; `opus` = the run's Opus blind is allowed there only), refused when it repeats one of that bill's panel
     deciders. Then: wave.py <dir>/third/jobs.tsv --out <dir>/third/wave, and decide again (it reads the answers)."""
     import _panel, _claude_jobs as cj
     sub = sys.argv[2] if len(sys.argv) > 2 else ''
@@ -1394,7 +1414,8 @@ def third():
     option = opt('--option', required=True, usage=USAGE); popt = opt('--panel-option') or option
     if option not in THIRD_OPTIONS: die(f'--option {option!r}: one of {", ".join(THIRD_OPTIONS)}')
     if popt not in THIRD_OPTIONS and popt != 'opus': die(f'--panel-option {popt!r}: one of {", ".join(THIRD_OPTIONS)}, opus')
-    ids, pids = THIRD_OPTIONS[option], (THIRD_OPTIONS.get(popt) or [_panel.OPUS])
+    ids, pids = third_ids(option), third_ids(popt)
+    check_run_models(D)
     dec = read_decisions(D)
     if not dec: die(f'{D}/decisions.jsonl: none. Run checker.py decide first.')
     due = sorted(b for b, x in dec.items() if x.get('result') == 'apply' or x.get('held_by') == 'G3')
@@ -1477,7 +1498,7 @@ def panel_result(D, b, answers):
     a rebuilt prompt or a new reading is decided afresh (final review I4, as m7 for G3)."""
     f = os.path.join(D, b, 'panel.json')
     if not os.path.exists(f): return None
-    pr = json.load(open(f))
+    pr = json.load(open(f)); _models.check_stamp(pr, f)
     if pr.get('prompt_sha') != reader_prompt_sha(D, b) or pr.get('reader_answers') != list(answers or []): return None
     if pr.get('method'):   # a Claude-only panel: an answer made with other method files is stale (D89 item 5)
         import _claude_jobs as cj
@@ -1521,8 +1542,7 @@ def panel_prepare_claude(prof, rungs, D, dec, due, PD):
     import _panel, _claude_jobs as cj
     models = [ident(m) for m in (opt('--decision-models') or ','.join(_panel.CLAUDE_DECISION_MODELS)).split(',') if m]
     if _panel.QUOTE_CHECK in models: die('the mechanical quote check is not a panel decider')
-    tj = third_json(D); g3 = [x for x in (opt('--model') or '').split(',') if x] or ([_panel.OPUS] if tj.get('panel_option') == 'opus'
-                                                                                        else THIRD_OPTIONS.get(tj.get('panel_option'), []))
+    tj = third_json(D); g3 = [x for x in (opt('--model') or '').split(',') if x] or third_ids(tj.get('panel_option'))
     bad = _panel.clash(models, g3, by='identity')
     if bad: die(f'deciding identity {", ".join(bad)} is also G3\'s for panel bills: no model and method both decides a bill and checks it. Nothing written.')
     mdir = method_dir(prof) if any(m.startswith('method/') for m in models) else None
@@ -1584,6 +1604,7 @@ def panel():
     dec = read_decisions(D); due = sorted(b for b, d in dec.items() if panel_due(d)); PD = os.path.join(D, 'panel')
     rex = os.path.join(os.path.dirname(D), 'exam.json')
     claude = independence(prof, json.load(open(rex)) if os.path.exists(rex) else None, rex) == 'claude-only'
+    check_run_models(D)
     if what == 'prepare' and claude: return panel_prepare_claude(prof, rungs, D, dec, due, PD)
     if what == 'prepare':
         models = [m for m in (opt('--decision-models') or ','.join(_panel.DECISION_MODELS)).split(',') if m]
@@ -1672,7 +1693,7 @@ def panel():
                    'positions': pos, 'models': models, 'reads': [r1, r2],
                    'prompt_sha': made.get('prompt_sha'), 'reader_answers': made.get('reader_answers'),
                    'method': made.get('method'), 'independence': made.get('independence') or 'outside',
-                   'tokens': {'outside': sum(sum(int(v or 0) for v in (r.get('usage') or {}).values()) for r in outside.values())}}
+                   'tokens': {'outside': sum(sum(int(v or 0) for v in (r.get('usage') or {}).values()) for r in outside.values())}, **_models.stamp()}
             os.makedirs(os.path.join(D, b), exist_ok=True)
             json.dump(out, open(os.path.join(D, b, 'panel.json'), 'w'), indent=1, ensure_ascii=False); n += 1
             print(f'{b}: {d["status"]} {d["answer"] or ""} ({d["why"]})')
@@ -1740,7 +1761,7 @@ def spot_held(X, prof, sub, held_folder):
 def spot():
     import shadow
     sub = sys.argv[2] if len(sys.argv) > 2 else ''
-    prof, rungs = profile(); X = spot_root(prof)
+    prof, rungs = profile(); X = spot_root(prof); _models.use(X)
     if sub == 'fixed':
         b, lesson, commit = opt('--bill', required=True, usage=USAGE), opt('--lesson', required=True, usage=USAGE), opt('--commit', required=True, usage=USAGE)
         rows = _tsv(os.path.join(X, 'misses.tsv'))
@@ -1935,7 +1956,7 @@ def canary_tamper(C, tables):
 def canary():
     import csv, shadow
     sub = sys.argv[2] if len(sys.argv) > 2 else ''
-    prof, rungs = profile(); X = spot_root(prof); seed = int(opt('--seed', str(SEED)))
+    prof, rungs = profile(); X = spot_root(prof); _models.use(X); seed = int(opt('--seed', str(SEED)))
     tr = {r['bill']: r for r in csv.DictReader(open(opt('--truth', required=True, usage=USAGE)), delimiter='\t')}
     truth = {b: r['chris_answer_value'].strip() for b, r in tr.items()}
     ex = audit_exam(X, prof['topic_key'], prof); f = os.path.join(X, 'exam.json')
@@ -1969,7 +1990,7 @@ def canary():
         print(f'{len(pick)} canary bill(s) for {live} live bill(s): readers ~{len(pick) * READER_TOKENS:,} tokens, third model up to {len(pick) * THIRD_TOKENS:,}')
         replay_prepare(prof, rungs, C, {b: tr[b] for b in pick}, os.path.abspath(opt('--pre', required=True, usage=USAGE)), canary=True)
         mode = independence(prof); cm = claude_model(opt('--model')) if mode == 'claude-only' else _or().MODEL
-        json.dump({'kind': 'canary', 'model': cm, 'independence': mode, 'seed': seed, 'bills': pick}, open(os.path.join(C, 'exam.json'), 'w'), indent=1)
+        json.dump({'kind': 'canary', 'model': cm, 'independence': mode, 'seed': seed, 'bills': pick, **_models.exam_fields()}, open(os.path.join(C, 'exam.json'), 'w'), indent=1)
         live_rows = {b: r for b, (r, _) in ri.load_rows(prof['stage5'].rstrip('/')).items()}
         canary_tamper(C, live_rows); return
     if sub == 'decide':
@@ -2320,6 +2341,8 @@ def replay():
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    # the run's models, from the exam.json above the folders this command works in; a run that names them never touches another's
+    _models.use(*[d for o in ('--dir', '--spot-root', '--root') for d in (opt(o) or '').split(',') if d])
     {'decide': decide, 'apply': apply, 'reverse': reverse, 'replay': replay, 'spot': spot, 'canary': canary, 'panel': panel, 'third': third}.get(cmd, lambda: die('usage: ' + USAGE))()
 
 

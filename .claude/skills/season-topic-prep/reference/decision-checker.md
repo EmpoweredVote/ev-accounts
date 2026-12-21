@@ -36,6 +36,11 @@ refuses unless `EV_ALLOW_OPENROUTER=1`, set only on Chris's say-so. Design: `.pl
 - **Each answer is checked:** job names carry the prompt's sha256 and, for the method, its files' (an answer to
   another prompt or method is never read; a panel made with other method files is stale), and a wave result counts
   only when its `modelUsage` names the identity's model with the most output tokens, Haiku alone beside it (D91e).
+- **One model generation a run** (D97, D98): an exam that says `"models": {"opus": "claude-opus-5-6", "sonnet":
+  "claude-sonnet-5-6"}` fixes what `opus` and `sonnet` mean for every tool of that run (`_models.py`, from the nearest
+  `exam.json` above the run's files). Such a run stops (exit 2) on any reader, panel, G3 or audit answer, decision line
+  or `panel.json` another model or run made; a leftover answer is never "already done". Exams that name none stay on 5.5
+  and behave as before. A change of generation is a change of configuration: it needs its own new exam.
 - **G3:** `checker.py decide` (holds at G3), `checker.py third prepare --dir <run> --option sonnet|method|both`,
   `wave.py <run>/third/jobs.tsv --out <run>/third/wave`, `decide` again. A bill the panel decided takes
   `--panel-option` (or `opus`), refused when it repeats one of that bill's panel deciders.
