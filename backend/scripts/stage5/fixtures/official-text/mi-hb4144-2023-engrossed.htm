@@ -1,0 +1,638 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.mibillbillnumberline2, li.mibillbillnumberline2, div.mibillbillnumberline2
+	{mso-style-name:mi_bill_billnumberline2;
+	margin:0in;
+	text-align:center;
+	line-height:150%;
+	font-size:11.5pt;
+	font-family:"Courier New";
+	text-transform:uppercase;
+	font-weight:bold;}
+p.mibillbillnumber2, li.mibillbillnumber2, div.mibillbillnumber2
+	{mso-style-name:mi_bill_billnumber2;
+	margin-top:0in;
+	margin-right:127.0pt;
+	margin-bottom:121.0pt;
+	margin-left:127.6pt;
+	text-align:center;
+	line-height:150%;
+	font-size:11.5pt;
+	font-family:"Courier New";
+	text-transform:uppercase;
+	font-weight:bold;}
+p.mibillenactment, li.mibillenactment, div.mibillenactment
+	{mso-style-name:mi_bill_enactment;
+	margin:0in;
+	text-align:center;
+	line-height:150%;
+	font-size:11.5pt;
+	font-family:"Courier New";
+	text-transform:uppercase;
+	font-weight:bold;}
+p.mibillstatute, li.mibillstatute, div.mibillstatute
+	{mso-style-name:mi_bill_statute;
+	margin:0in;
+	text-indent:.5in;
+	line-height:150%;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+p.mibillfooter, li.mibillfooter, div.mibillfooter
+	{mso-style-name:mi_bill_footer;
+	margin:0in;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+span.mibillnew
+	{mso-style-name:mi_bill_new;
+	font-family:"Courier New";
+	font-variant:normal !important;
+	text-transform:none;
+	font-weight:bold;
+	font-style:normal;
+	text-decoration:none;
+	vertical-align:baseline;}
+p.mibillheader, li.mibillheader, div.mibillheader
+	{mso-style-name:mi_bill_header;
+	margin-top:1.75in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	text-align:center;
+	line-height:150%;
+	font-size:11.5pt;
+	font-family:"Courier New";
+	text-transform:uppercase;
+	text-decoration:underline;}
+p.mibillnonstatute, li.mibillnonstatute, div.mibillnonstatute
+	{mso-style-name:mi_bill_nonstatute;
+	margin:0in;
+	text-indent:.5in;
+	line-height:150%;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+span.mibillstrike
+	{mso-style-name:mi_bill_strike;
+	font-family:"Courier New";
+	font-variant:normal !important;
+	text-transform:none;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:line-through;
+	vertical-align:baseline;}
+p.mibilltitleline2, li.mibilltitleline2, div.mibilltitleline2
+	{mso-style-name:mi_bill_titleline2;
+	margin:0in;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+p.mibilllsblogo, li.mibilllsblogo, div.mibilllsblogo
+	{mso-style-name:mi_bill_lsblogo;
+	margin-top:42.0pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+p.mibillpageheader, li.mibillpageheader, div.mibillpageheader
+	{mso-style-name:mi_bill_pageheader;
+	margin:0in;
+	text-align:center;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+span.mibilldrafterinitials
+	{mso-style-name:mi_bill_drafterinitials;
+	font-family:"Courier New";
+	font-variant:normal !important;
+	text-transform:none;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	vertical-align:baseline;}
+p.mibilldigest, li.mibilldigest, div.mibilldigest
+	{mso-style-name:mi_bill_digest;
+	margin:0in;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+p.mibilltitle, li.mibilltitle, div.mibilltitle
+	{mso-style-name:mi_bill_title;
+	margin:0in;
+	text-indent:.5in;
+	line-height:150%;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+span.mibillreinsert
+	{mso-style-name:mi_bill_reinsert;
+	border:none;
+	background:#05FF76;}
+span.mibilldocname
+	{mso-style-name:mi_bill_docname;
+	font-family:"Courier New";
+	font-variant:normal !important;
+	text-transform:none;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none;
+	vertical-align:baseline;}
+span.mibillamendid
+	{mso-style-name:mi_bill_amendid;
+	font-family:"Courier New";
+	font-variant:normal !important;
+	color:windowtext;
+	text-transform:none;
+	font-weight:normal;
+	font-style:normal;
+	text-decoration:none none;
+	vertical-align:baseline;}
+span.mibillinsertromannumeral
+	{mso-style-name:mi_bill_insert_romannumeral;
+	font-family:"Times New Roman",serif;
+	font-variant:normal !important;
+	text-transform:none;
+	font-weight:bold;
+	font-style:italic;
+	text-decoration:none;
+	vertical-align:baseline;}
+p.mibilltitleline3, li.mibilltitleline3, div.mibilltitleline3
+	{mso-style-name:mi_bill_titleline3;
+	margin-top:10.0pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	line-height:150%;
+	font-size:11.5pt;
+	font-family:"Courier New";}
+p.mibillengrossheader, li.mibillengrossheader, div.mibillengrossheader
+	{mso-style-name:mi_bill_engrossheader;
+	margin:0in;
+	font-size:11.5pt;
+	font-family:"Calibri",sans-serif;
+	font-weight:bold;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:10.0pt;
+	line-height:115%;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:612.1pt 792.1pt;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US link=blue vlink=purple style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=mibilldigest>&nbsp;</p>
+
+<p class=mibillheader><span style='text-decoration:none'>&nbsp;</span></p>
+
+<p class=mibillbillnumberline2>Substitute For</p>
+
+<p class=mibillbillnumber2>HOUSE BILL NO. 4144</p>
+
+<p class=mibilltitle><a name=BillTitle>A bill to amend 1927 PA 372, entitled</a></p>
+
+<p class=mibilltitleline2>&quot;An act to regulate and license the selling,
+purchasing, possessing, and carrying of certain firearms, gas ejecting devices,
+and electro-muscular disruption devices; to prohibit the buying, selling, or
+carrying of certain firearms, gas ejecting devices, and electro-muscular
+disruption devices without a license or other authorization; to provide for the
+forfeiture of firearms and electro-muscular disruption devices under certain
+circumstances; to provide for penalties and remedies; to provide immunity from
+civil liability under certain circumstances; to prescribe the powers and duties
+of certain state and local agencies; to prohibit certain conduct against
+individuals who apply for or receive a license to carry a concealed pistol; to
+make appropriations; to prescribe certain conditions for the appropriations;
+and to repeal all acts and parts of acts inconsistent with this act,&quot;</p>
+
+<p class=mibilltitleline3>by amending section 15 (MCL 28.435), as added by 2000
+PA 265, and by adding section 9.</p>
+
+<p class=mibillenactment>the people of the state of michigan enact:</p>
+
+<p class=mibillnonstatute><a name="sec_import_start_28_429"></a><span
+class=mibillnew><span style='color:black;background:white'>Sec. 9. (1) An
+individual who stores or leaves a firearm unattended on premises under the individual's
+control, and who knows or reasonably should know that a minor is, or is likely
+to be, present on the premises, shall do 1 or more of the following:</span></span></p>
+
+<p class=mibillnonstatute><a name="_Hlk125544722"><span class=mibillnew><span
+style='color:black;background:white'>(a) Store the firearm in a locked box or
+container.</span></span></a></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(b) Keep the firearm unloaded and lock the firearm with a
+locking device that is properly engaged to render the firearm inoperable by any
+individual other than the owner or an authorized user.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(2) An individual who enters onto the premises of another
+individual, stores or leaves a firearm unattended on those premises, and who
+knows or reasonably should know that a minor is, or is likely to be, present on
+the premises, shall do 1 or more of the following:</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(a) Store the firearm in a locked box or container.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(b) Keep the firearm unloaded and lock the firearm with a
+locking device that is properly engaged to render the firearm inoperable by any
+individual other than the owner or an authorized user.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(c) Before entering onto the premises, do both of the
+following:<a name="_Hlk130235633"></a></span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(</span></span><span class=mibillinsertromannumeral><span
+style='color:black;background:white'>i</span></span><span class=mibillnew><span
+style='color:black;background:white'>) In the individual's motor vehicle, store
+the firearm in a locked box or container in that vehicle, or keep the firearm
+unloaded and lock the firearm with a locking device that is properly engaged to
+render the firearm inoperable by any individual other than the owner or an
+authorized user.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(</span></span><span class=mibillinsertromannumeral><span
+style='color:black;background:white'>ii</span></span><span class=mibillnew><span
+style='color:black;background:white'>) Lock the individual's motor vehicle.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(3) An individual is guilty of a misdemeanor punishable by
+imprisonment for not more than 93 days or a fine of not more than $500.00, or
+both, if the individual violates subsection (1) or (2) by failing to store or
+leave a firearm in the required manner and as a result of the violation both of
+the following occur:</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(a) A minor obtains the firearm.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(b) The minor does either of the following:</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(</span></span><span class=mibillinsertromannumeral><span
+style='color:black;background:white'>i</span></span><span class=mibillnew><span
+style='color:black;background:white'>) Possesses or exhibits the firearm in a
+public place.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(</span></span><span class=mibillinsertromannumeral><span
+style='color:black;background:white'>ii</span></span><span class=mibillnew><span
+style='color:black;background:white'>) Possesses or exhibits the firearm in the
+presence of another person in a careless, reckless, or threatening manner.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(4) <a name="_Hlk127377392">If an individual violates
+subsection (1) or (2) by failing to store or leave a firearm in the required
+manner and, as a result of the violation, a minor obtains the firearm, discharges
+it and inflicts injury upon the minor or any other individual, the individual
+is guilty of a felony punishable by imprisonment for not more than 5 years or a
+fine of not more than $5,000.00, or both.</a></span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black'>(5)
+If an individual violates subsection (1) or (2) by failing to store or leave a
+firearm in the required manner and, as a result of the violation, a minor
+obtains the firearm, discharges it and inflicts serious impairment of a body
+function upon the minor or any other individual, the individual is guilty of a
+felony punishable by not more than 10 years or a fine of not more than
+$7,500.00, or both.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(6) If an individual violates subsection (1) or (2) by
+failing to store or leave a firearm in the required manner and, as a result of
+the violation, a minor obtains the firearm, discharges it and inflicts death
+upon the minor or any other individual, the individual is guilty of a felony
+punishable by imprisonment for not more than 15 years or a fine of not more
+than $10,000.00, or both.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(7) This section does not apply under any of the following
+circumstances:</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(a) A minor who does all of the following:</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(</span></span><span class=mibillinsertromannumeral><span
+style='color:black;background:white'>i</span></span><span class=mibillnew><span
+style='color:black;background:white'>) Obtains a firearm with the permission of
+the minor's parent or guardian.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(</span></span><span class=mibillinsertromannumeral><span
+style='color:black;background:white'>ii</span></span><span class=mibillnew><span
+style='color:black;background:white'>) Uses or possesses the firearm while the
+minor is under the supervision of the minor's parent, guardian, or any
+individual who is 18 years of age or older and who is authorized by the
+person's parent or guardian.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(</span></span><span class=mibillinsertromannumeral><span
+style='color:black;background:white'>iii</span></span><span class=mibillnew><span
+style='color:black;background:white'>) Uses or possesses the firearm during any
+of the following:</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(A) The minor's employment.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(B) Ranching or farming.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(C) Target practice or instruction in the safe use of a
+firearm.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(b) A minor who obtains a firearm with the permission of the
+minor's parent or guardian and who uses or possesses the firearm for the
+purposes of hunting if the minor is in compliance with all applicable hunting
+laws.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(c) A minor who obtains a firearm through the minor's
+unlawful entry of any premises or the motor vehicle where the firearm has been
+stored. </span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(d) A minor who obtains a firearm while lawfully acting in
+self-defense or defense of another.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(8) The department of health and human services shall do both
+of the following:</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(a) In consultation with the department of attorney general,
+inform the public of the penalties for failing to store or leave a firearm in
+the manner required under this section.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(b) Publish lethal means counseling literature and provide
+that literature to federally licensed firearms dealers for use under section
+15.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black'>(9) A
+criminal penalty provided for under this section may be imposed in addition to
+any penalty that may be imposed for any other criminal offense arising from the
+same conduct.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(10) As used in this section:</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(a) &quot;Locked box or container&quot; means a secure
+container, specifically designed for the storage of firearms, that is fully
+enclosed and locked by a padlock, key lock, combination lock, or similar
+locking device to which a minor does not possess the key or combination, or
+otherwise have access.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(b) &quot;Locking device&quot; means a trigger lock, cable
+lock, or similar lock that prevents a firearm from discharging.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black;
+background:white'>(c) &quot;Minor&quot; means an individual less than 18 years
+of age.</span></span></p>
+
+<p class=mibillnonstatute><span class=mibillnew><span style='color:black'>(d) &quot;Serious
+impairment of a body function&quot; means that term as defined in section 58c
+of the Michigan vehicle code, 1949 PA 300, MCL 257.58c.</span></span></p>
+
+<p class=mibillstatute><a name="sec_import_start_28_435"></a><span
+style='color:black;background:white'>Sec. 15. (1) Except as provided in
+subsection (2), a federally licensed firearms dealer shall not sell a firearm
+in this state unless the sale includes 1 of the following:</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(a) A
+commercially available trigger lock or other device designed to disable the firearm
+and prevent the discharge of the firearm.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(b) A
+commercially available gun case or storage container that can be secured to
+prevent unauthorized access to the firearm.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(2) This
+section does not apply to any of the following:</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(a) The sale
+of a firearm to a police officer or a police agency.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(b) The sale
+of a firearm to a person <span class=mibillstrike>who </span><span
+class=mibillnew>that </span>presents to the federally licensed firearms dealer
+1 of the following:</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(</span><i><span
+style='font-family:"Times New Roman",serif;color:black;background:white'>i</span></i><span
+style='color:black;background:white'>) A trigger lock or other device designed
+to disable the firearm and prevent the discharge of the firearm together with a
+copy of the purchase receipt for the federally licensed firearms dealer to
+keep. A separate trigger lock or device and a separate purchase receipt <span
+class=mibillstrike>shall be </span><span class=mibillnew>is </span>required for
+each firearm purchased.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(</span><i><span
+style='font-family:"Times New Roman",serif;color:black;background:white'>ii</span></i><span
+style='color:black;background:white'>) A gun case or storage container that can
+be secured to prevent unauthorized access to the firearm together with a copy
+of the purchase receipt for the federally licensed firearms dealer to keep. A
+separate gun case or storage container and a separate purchase receipt <span
+class=mibillstrike>shall be </span><span class=mibillnew>is </span>required for
+each firearm purchased.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(c) The sale
+of an antique firearm. As used in this subdivision, &quot;antique firearm&quot;
+means that term as defined in section 231a of the Michigan penal code, 1931 PA
+328, MCL 750.231a.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(d) The sale
+or transfer of a firearm if the seller is not a federally licensed firearms
+dealer.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(3) A
+federally licensed firearms dealer shall not sell a firearm in this state
+unless the firearm is accompanied with, free of charge, <span
+class=mibillstrike>a </span><span class=mibillnew>all of the following:</span></span></p>
+
+<p class=mibillstatute><span class=mibillnew><span style='color:black;
+background:white'>(a) A </span></span><span style='color:black;background:white'>brochure
+or pamphlet that includes safety information on the use and storage of the
+firearm in a home environment.</span></p>
+
+<p class=mibillstatute><span class=mibillnew><span style='color:black;
+background:white'>(b) A written warning informing the purchaser of the
+penalties for failing to store or leave a firearm in the manner required under
+section 9.</span></span></p>
+
+<p class=mibillstatute><span class=mibillnew><span style='color:black;
+background:white'>(c) Lethal means counseling literature published by the
+department of health and human services under section 9.</span></span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(4) Upon the
+sale of a firearm, a federally licensed firearms dealer shall sign a statement
+and require the purchaser to sign a statement stating that the sale is in
+compliance with subsections (1), (2), and (3).</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(5) A
+federally licensed firearms dealer shall retain a copy of the signed statements
+prescribed in subsection (4) and, if applicable, a copy of the receipt
+prescribed in subsection (2)(b), for at least 6 years.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(6) A
+federally licensed firearms dealer in this state shall post in a conspicuous
+manner at the entrances, exits, and all points of sale on the premises where
+firearms are sold a notice <span class=mibillnew>informing the reader </span>that
+<span class=mibillstrike>says the following: &quot;You may be criminally and
+civilly liable for any harm caused by a person less than 18 years of age who
+lawfully gains unsupervised access to your firearm if unlawfully stored.&quot;.</span><span
+class=mibillnew>failing to store or leave a firearm in the manner required
+under section 9 is unlawful.</span></span></p>
+
+<p class=mibillstatute><span style='color:black'>(7) A federally licensed
+firearms dealer is not liable for damages arising from the use or misuse of a
+firearm if the sale complies with this section, any other applicable law of
+this state, and applicable federal law.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(8) This section does not
+create a civil action or liability for damages arising from the use or misuse
+of a firearm or ammunition for a person, other than a federally licensed
+firearms dealer, who produces a firearm or ammunition.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(9) Subject to subsections
+(10) to (12), a political subdivision shall not bring a civil action against
+any person who produces a firearm or ammunition. The authority to bring a civil
+action under this section is reserved exclusively to the state and can be
+brought only by the attorney general. The court shall award costs and
+reasonable attorney fees to each defendant named in a civil action filed in
+violation of this subsection.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(10) Subject to subsection
+(11), subsection (9) does not prohibit a civil action by a political
+subdivision based on 1 or more of the following, which the court shall narrowly
+construe:</span></p>
+
+<p class=mibillstatute><span style='color:black'>(a) A breach of contract,
+other contract issue, or an action based on a provision of the uniform
+commercial code, 1962 PA 174, MCL 440.1101 to <span class=mibillstrike>440.11102,
+</span><span class=mibillnew>440.9994, </span>in which the political
+subdivision is the purchaser and owner of the firearm or ammunition.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(b) Expressed or implied warranties
+arising from the purchase of a firearm or ammunition by the political
+subdivision or the use of a firearm or ammunition by an employee or agent of
+the political subdivision.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(c) A product liability,
+personal injury, or wrongful death action when an employee or agent or property
+of the political subdivision has been injured or damaged as a result of a
+defect in the design or manufacture of the firearm or ammunition purchased and
+owned by the political subdivision.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(11) Subsection (10) does not
+allow an action based on any of the following:</span></p>
+
+<p class=mibillstatute><span style='color:black'>(a) A firearm's or
+ammunition's inherent potential to cause injury, damage, or death.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(b) Failure to warn the
+purchaser, transferee, or user of the firearm's or ammunition's inherent
+potential to cause injury, damage, or death.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(c) Failure to sell with or
+incorporate into the product a device or mechanism to prevent a firearm or
+ammunition from being discharged by an unauthorized person unless specifically
+provided for by contract.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(12) Subsections (9) <span
+class=mibillstrike>through </span><span class=mibillnew>to </span>(11) do not
+create a civil action.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(13) Subsections (9) <span
+class=mibillstrike>through </span><span class=mibillnew>to </span>(11) are
+intended only to clarify the current status of the law in this state, are
+remedial in nature, and, therefore, apply to a civil action pending on the
+effective date of this act.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(14) </span><span
+class=mibillstrike><span style='color:black;background:white'>Beginning
+September 1, 2000, a </span></span><span class=mibillnew><span
+style='color:black;background:white'>A </span></span><span style='color:black;
+background:white'>person who violates this section is guilty of a crime as
+follows:</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(a) Except as
+provided in subdivision (b) or (c), the person is guilty of a misdemeanor
+punishable by imprisonment for not more than 93 days or a fine of not more than
+$500.00, or both.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(b) For a
+second conviction, the person is guilty of a misdemeanor punishable by
+imprisonment for not more than 1 year or a fine of not more than $1,000.00, or
+both.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(c) For a
+third or subsequent conviction, the person is guilty of a felony punishable by
+imprisonment for not more than 2 years or a fine of not more than $5,000.00, or
+both.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(15) </span><span
+style='color:black;background:white'>As used in this section:</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(a)
+&quot;Federally licensed firearms dealer&quot; means a person licensed under <span
+class=mibillstrike>section 923 of title 18 of the United States Code, </span>18
+<span class=mibillstrike>U.S.C. </span><span class=mibillnew>USC </span>923.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(b)
+&quot;Firearm<span class=mibillnew> </span></span><span style='color:black'>or
+ammunition&quot; </span><span style='color:black;background:white'>includes a
+component of a firearm<span class=mibillnew> </span></span><span
+style='color:black'>or ammunition.</span></p>
+
+<p class=mibillstatute><span style='color:black;background:white'>(c)
+&quot;Person&quot; means an individual, partnership, corporation, association,
+or other legal entity.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(d) &quot;Political subdivision&quot;
+means a county, city, village, township, charter township, school district,
+community college, or public university or college.</span></p>
+
+<p class=mibillstatute><span style='color:black'>(e) &quot;Produce&quot; means
+to manufacture, construct, design, formulate, develop standards for, prepare,
+process, assemble, inspect, test, list, certify, give a warning or instructions
+regarding, market, sell, advertise, package, label, distribute, or transfer.</span></p>
+
+</div>
+
+</body>
+
+</html>

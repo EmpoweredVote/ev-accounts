@@ -322,7 +322,8 @@ _BLOCK_END = {'p', 'div', 'tr', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'table
 def _change_classes(s):
     """(struck, added) class names from the page's stylesheet. Struck: a rule that strikes text through (Arizona `O`,
     Michigan `mibillstrike` and `FormattedStrike`, South Carolina `sc_strike`). Added: a rule that underlines, but only
-    on a page that also strikes by class (South Carolina `sc_insert`), and never a heading's class: Arizona `SECHEAD` and
+    on a page that also strikes by class (South Carolina `sc_insert`), or a bold SPAN class on such a page (Michigan
+    `mibillnew`), and never a heading's class: Arizona `SECHEAD` and
     Michigan `mibillheader` underline headings, not added words."""
     struck, under = set(), set()
     for css in re.findall(r'(?is)<style[^>]*>(.*?)</style\s*>', s):
@@ -330,6 +331,11 @@ def _change_classes(s):
             names = {c.lower() for c in re.findall(r'\.([\w-]+)', sel)}
             if re.search(r'(?i)line-through', body): struck |= names
             elif re.search(r'(?i)text-decoration[^;]*underline', body): under |= names
+            elif re.search(r'(?i)font-weight\s*:\s*(?:bold|[6-9]00)\b', body):
+                # an inline bold class: Michigan prints added words as span.mibillnew {font-weight:bold} (11 of 27 MI
+                # texts on 2026-12-21 showed struck words only). Only span classes: a bold PARAGRAPH class is a heading
+                # (Michigan's p.mibillenactment, "ENACTING SECTION 1.")
+                under |= {c.lower() for c in re.findall(r'(?i)\bspan\.([\w-]+)', sel)}
     added = {c for c in under if not re.search(r'head|title', c)} if struck else set()
     return struck, added - struck
 
