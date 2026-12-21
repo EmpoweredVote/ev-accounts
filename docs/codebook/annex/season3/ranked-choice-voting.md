@@ -1,11 +1,9 @@
-# ranked-choice-voting — Season 3 draft, revision 2 (CA_XXXX, not applied yet)
+# ranked-choice-voting — Season 3 draft, revision 2 (CA_0757, applied 2026-12-21)
 
-**Status:** draft (2026-12-21). Written with revision 2, which is approved as text and not yet applied. The question, the
-rungs and the lines marked _(ruled 2026-12-21)_ were approved by Chris Andrews. _(proposed)_ lines are a drafter's
-reading, not yet ruled. The Season 2 annex (`../ranked-choice-voting.md`, revision 1) stays as it is for Season 2 rows.
-
-🔴 **Merge this file together with the applied migration, not before.** `build-coder-inputs.ts` pastes it into every
-`--season draft` bundle as soon as it is on `master`, and until the migration runs the draft season still pins revision 1.
+**Status:** draft (2026-12-21). Revision 2 (`ec87f030-e90b-4466-bc5b-448ddf2d3db5`) is approved and pinned in the draft
+Season 3. The question, the rungs and the lines marked _(ruled 2026-12-21)_ were approved by Chris Andrews. _(proposed)_
+lines are a drafter's reading, not yet ruled. The Season 2 annex (`../ranked-choice-voting.md`, revision 1) stays as it is
+for Season 2 rows.
 
 **Question:** "Where, if anywhere, should ranked-choice voting be used? (You rank the candidates. If your top choice can't
 win, your vote moves to your next choice.)"
@@ -89,9 +87,9 @@ top-N primary with an RCV general election).
 
 ## Hard cases
 
-- **Measures sent to voters** _(proposed; open question)_. A vote only to put RCV on the ballot lets voters decide →
-  `direction-only`, as in Season 2. Whether a body's own measure, whose text adopts, ends or bans RCV, is read for that
-  text is not ruled. Until it is, code `direction-only`.
+- **Measures sent to voters** _(decided 2026-12-21 by the head session under Chris Andrews's delegation)_. When the body wrote
+  the measure, or voted to send a specific law to voters, read the measure's text and code the act it states. A vote that
+  only lets a question go on the ballot (a citizen petition, for example) is `direction-only`.
 - **Primary-system packages** _(proposed; kept from the Season 2 annex)_. Code the RCV clause. A top-N or open primary
   clause is `adjacent`, and it is not another compass topic, so it does not make the bill multi-subject.
 - **Other reform systems** (approval voting, top-two primaries, runoffs, score voting) → `adjacent`. A bill that bans RCV
