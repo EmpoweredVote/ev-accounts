@@ -11774,6 +11774,26 @@ def official_text_fetch_writes_the_stage5_text_layout_and_logs_every_bill(t):
 
 
 @check
+def html_marked_reads_michigan_bold_new_words_as_added(t):
+    """Michigan prints added words as span.mibillnew {font-weight:bold}; html_marked showed them unmarked while MARKS_NOTE
+    told the reader added words show as {+...+} (11 of 27 MI texts, 2026-12-21). A bold SPAN class counts as added on a
+    page that strikes by class; a bold paragraph class (p.mibillenactment, a heading) and a bold span on a page with no
+    struck class do not."""
+    sys.path.insert(0, TOOLS)
+    import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br)
+    raw = open(os.path.join(HERE, 'fixtures', 'official-text', 'mi-hb4144-2023-engrossed.htm'), 'rb').read().decode('cp1252')
+    got = br.html_marked(raw)
+    assert re.search(r"\{\+Sec\. 9\. \(1\) An\s+individual who stores", got), got[:2000]
+    assert '[-' in got
+    page = ('<html><head><style>span.x{text-decoration:line-through} span.n{font-weight:bold} p.h{font-weight:bold}</style></head>'
+            '<body><p class=h>ENACTING SECTION 1.</p><p>not more than <span class=x>five</span> <span class=n>ten</span> years</p></body></html>')
+    got = br.html_marked(page)
+    assert '{+ten+}' in got and '[-five-]' in got and '{+ENACTING' not in got, got
+    plain = '<html><head><style>span.n{font-weight:bold}</style></head><body><p>a <span class=n>bold</span> word</p></body></html>'
+    assert '{+' not in br.html_marked(plain), br.html_marked(plain)
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)
