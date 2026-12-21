@@ -30,19 +30,19 @@ class it the same way. Put each miss in one cause:
 ### 1a. The panel decides; Chris reads why
 
 Chris is not the expert on these bills (2026-12-17). A bill the readers dispute with his answer, or one no ruling
-decides, goes to the panel, not to him: three outside models read the leave-one-out prompt (state the tokens
-first), then an Opus judge reads every opinion twice, in opposite orders. A bill is decided only when both reads
-agree and bills with identical text agree (2026-12-17 the judge gave HI-SB-416 rung 4 in 2023 and no rung in
-2024 on the same words); otherwise it is unsettled and the earlier answer stands. Each decision and its plain
-explanation go to `essentials.bill_rung_decisions` (CA_0751). A change reaches the bill table only after the
-impact check and Chris's yes on its signs. A finished run is never re-scored with a changed key. Review answers
-accepted in bulk from a recommendation first: they were all 15 likely corrections among 42 disputed. Tool:
+decides, goes to the panel, not to him: Sonnet blind and the fact-question method decide (Claude only, D83; state
+the tokens first), then an Opus judge reads every opinion twice, in opposite orders. A bill is decided only when
+both reads agree and bills with identical text agree (2026-12-17 the judge gave HI-SB-416 rung 4 in 2023 and no rung
+in 2024 on the same words); otherwise it is unsettled and the earlier answer stands. Each decision and its plain
+explanation go to `essentials.bill_rung_decisions` (CA_0751). A change reaches the bill table only after the impact
+check and Chris's yes on its signs. A finished run is never re-scored with a changed key. Review answers accepted in
+bulk from a recommendation first: they were all 15 likely corrections among 42 disputed. Tool:
 `backend/scripts/stage5/_panel.py`, run through `checker.py panel` (1b).
 
 ### 1b. The panel decides the bills the readers could not (G0 holds)
 
-When the checker's two readers abstain or split, `checker.py panel prepare` asks the deciding models
-(`_panel.DECISION_MODELS`: never G3's company or an audit company) and writes two Opus judge reads a bill; run the
+When the checker's two readers abstain or split, `checker.py panel prepare` asks the deciders (never the bill's G3
+identity; [decision-checker.md](decision-checker.md) "Claude only") and writes two Opus judge reads a bill; run the
 wave, then `checker.py panel load`. A bill is decided only when both reads agree and no identical-text bill disagrees,
 in this run or in force in any table; otherwise it stays held. The next `decide` sends a decided answer through G1
 (on the judge's rulings), G2 and G3, like a reader answer. Panel bills are sealed, audited, scored and braked as

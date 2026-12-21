@@ -30,6 +30,9 @@ check   For every person with a counted Yes act (yea, sponsor, author, signed; n
                                                                                  (>= GATED_SHARE of them)
           control      the plain rule's seat BEFORE the change matches the code on file for too few people, so the
                        predictions cannot be trusted                             (< CONTROL_MIN)
+        A sponsorship (sponsor, author) of a bill whose every vote finding on the topic is gated near-unanimous is
+        gated like the vote (stage5.sponsorship-near-unanimous; a bill with no vote finding is not), and a person every
+        <stage5>/<xx>/scope.tsv marks drop or close (lost or left) is left out and counted (lesson 2026-12-16 5-3).
         A mismatch on one person is not an error in the code: own words, the licence rule, ruling D and per_vote
         readings decide some seats. Those people are listed to be read by hand. The plain rule never applies those
         exceptions, so `two-sided` may name a record the licence rule keeps seated: read each one. A backer of a
@@ -59,6 +62,8 @@ NEW_SEATS_MAX = 10
 GATED_SHARE = 0.5
 CONTROL_MIN = 0.85
 BLANK_CODES = ('doesnt-fit', 'no-stance')
+SPONSOR_ACTS = ('sponsor', 'author')
+OUT_OF_SCOPE = ('drop', 'close')   # scope.tsv decisions: lost or left (results_scope.py)
 
 
 def die(msg): print(msg, file=sys.stderr); sys.exit(2)
@@ -93,6 +98,28 @@ def agrees(seat, code):
     return seat == code or (seat == 'blank' and code in BLANK_CODES) or (seat == 'two-sided' and code == 'doesnt-fit')
 
 
+def out_of_scope(S):
+    """Politician ids that a <stage5>/<xx>/scope.tsv marks drop or close: never re-coded, so never listed (2026-12-16:
+    9 such Utah members stopped a re-code round at coder-inputs)."""
+    out = set()
+    for f in sorted(glob.glob(os.path.join(S, '*', 'scope.tsv'))):
+        for r in csv.DictReader(open(f, newline=''), delimiter='\t'):
+            if (r.get('decision') or '').strip() in OUT_OF_SCOPE and (r.get('politician_id') or '').strip(): out.add(r['politician_id'].strip())
+    return out
+
+
+def sponsor_gated(findings, topic):
+    """Bills whose every Yea or Nay finding on the topic is gated near-unanimous: a sponsorship of one is gated like the
+    vote (stage5.sponsorship-near-unanimous). A bill with no vote finding is not (no floor vote on file)."""
+    n = {}
+    for _, fs in findings:
+        for f in fs:
+            if (f.get('act') or '').lower() not in ('yea', 'nay'): continue
+            c = n.setdefault(f.get('instrument_id'), [0, 0]); c[0] += 1
+            if (f.get('gate_by_topic') or {}).get(topic) == 'near-unanimous': c[1] += 1
+    return {b for b, (votes, nu) in n.items() if votes and votes == nu}
+
+
 def load_rows(S):
     rows = {}
     for f in sorted(glob.glob(os.path.join(S, 'bill-table-*.json'))):
@@ -123,14 +150,17 @@ def impact(rows, changes, sides, findings, S, topic, uncoded=frozenset()):
     "files", "on_topic"}."""
     rung = lambda b: changes[b] if b in changes else rows[b][0].get('rung')
     people, backers, gated = [], {b: [] for b in changes}, {b: [0, 0] for b in changes}
-    on_topic = 0
+    on_topic, dropped, sg = 0, out_of_scope(S), sponsor_gated(findings, topic)
+    left_out = 0
     for pid, fs in findings:
+        if pid in dropped: left_out += 1; on_topic += len(fs); continue
         counted = set()
         for f in fs:
             b = f.get('instrument_id'); on_topic += 1
-            if b not in rows or (act_for_bill({**f, 'act': (f.get('act') or '').lower()}) or '') not in YES: continue
+            a = act_for_bill({**f, 'act': (f.get('act') or '').lower()}) or ''
+            if b not in rows or a not in YES: continue
             if b in changes: gated[b][1] += 1
-            if bill_table.gated(f, topic):
+            if bill_table.gated(f, topic) or (a in SPONSOR_ACTS and b in sg):
                 if b in changes: gated[b][0] += 1
                 continue
             counted.add(b)
@@ -178,7 +208,7 @@ def impact(rows, changes, sides, findings, S, topic, uncoded=frozenset()):
     if len(new_seats) >= NEW_SEATS_MAX: signs.append(('new-seats', f'{len(new_seats)} blank(s) would seat', new_seats))
     return {'signs': [{'kind': n, 'text': w, 'pids': [p['pid'] for p in who], 'who': who} for n, w, who in signs],
             'people': len(people), 'control': [ok, len(scored)], 'by_hand': len(people) - len(scored), 'list': people,
-            'lines': lines, 'files': len(findings), 'on_topic': on_topic}
+            'lines': lines, 'files': len(findings), 'on_topic': on_topic, 'out_of_scope': left_out}
 
 
 def check():
@@ -210,7 +240,8 @@ def check():
     signs = [(x['kind'], x['text'], x['who']) for x in r['signs']]
     scored = [None] * scored_n
     print(f'read {r["files"]} findings file(s), {r["on_topic"]} finding(s) on {topic}')
-    print(f'{len(changes)} change(s), topic {topic}: {len(people)} people hold a counted Yes act on a changed bill')
+    print(f'{len(changes)} change(s), topic {topic}: {len(people)} people hold a counted Yes act on a changed bill'
+          + (f'; {r["out_of_scope"]} people left out (scope.tsv drop or close)' if r['out_of_scope'] else ''))
     print(f'control: the plain rule matches the code on file for {ok}/{scored_n}' + (f' ({ok / scored_n:.0%})' if scored_n else '')
           + (f'; {by_hand} read by hand (a per_vote bill, or no code on file), not counted' if by_hand else ''))
     for l in r['lines']: print('\n' + l)
