@@ -45,11 +45,52 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
   for G2, itself out of the precedent index). `exam` writes the bar once, before any model step: applied precision
   ≥ 95%, held ≤ 25%, ≥ 30 applied; the clean stratum is printed apart. Run folder:
   `.planning/research/bill-reader-calibration/checker-replay/`.
-- **Audit** (`checker.py spot audit prepare | load`, then `spot score`; spec 2026-12-17): 1 in 10 applied decisions,
-  chosen by `sha256(seed + bill)` and sealed before apply in `shadow/<topic>-checker/`, are re-decided blind by three
-  outside vendors (never G3's) and an Opus judge read twice in opposite orders; decided only when both reads and
-  identical-text bills agree. No bill goes to Chris. Verdict at 20 decided: pass at 19. Unsettled audits go to the
-  answer review.
+- **Audit** (`checker.py spot audit prepare | load | tiebreak`, then `spot score`; spec 2026-12-17): 1 in 10 applied
+  decisions, chosen by `sha256(seed + bill)` and sealed before apply in `shadow/<topic>-checker/`, are re-decided
+  blind by three outside vendors (never G3's) and a judge read twice in opposite orders; decided only when both reads
+  and identical-text bills agree. No bill goes to Chris. Verdict at 20 audited: pass at 19.
+  - **The judge never decided the bill** (2026-12-21, D66; charter: no company both decides and checks or audits the
+    same bill). It is an outside model through OpenRouter, picked per bill from `exam.json` `audit_judges`
+    (`AUDIT_JUDGE_MODELS`: `openai/gpt-6.2-sol`, `x-ai/grok-4.7`, `z-ai/glm-5.3`): the first company that is not the
+    readers' (Anthropic), a panel decider, the panel judge (Anthropic) or G3's. The next such company is the tiebreak
+    judge. The audit refuses, naming the bill, when either is missing, and refuses an exam that names no judge (one
+    written before 2026-12-21 was judged by Opus): start a new `--spot-root`.
+  - **A split keeps its place.** An unsettled audit (the reads disagree, or an identical-text bill does) gets exactly
+    one tiebreak read (`spot audit tiebreak`). It is settled when the tiebreak matches one of the two reads; otherwise
+    it counts as NOT right. Until its tiebreak is read it waits in its place, and no verdict is recorded past it.
+  - **The first 20 are counted in run order, per route** (`spot order`, then `spot score-order`). The tool draws the
+    order; it never takes a hand-made one. `spot order --seed <n> --dir <run dir>` writes the seed into `exam.json`
+    before the folder holds any seal; each `spot order --bills <file> --dir <run dir>` then appends a part ordered by
+    `sha256(seed + bill)`, before its decide. A bill already decided in the run folder, already placed or already
+    sealed is refused, and apply and `spot seal` refuse to seal a bill with no place (it stays flagged).
+    `score-order` counts the readers and the panel apart, gives record-only (`before-switch`) seals a verdict, prints
+    every place, writes `order-score.tsv`, and feeds `answered*.tsv` and `misses.tsv`, so two misses brake the route.
+    - A bill of the order not sealed yet waits in its place (not decided yet: on both routes; panel answer still to
+      come: on the panel route; applied and sampled: on its route). It takes no place when its run records it held,
+      a text fault, not sent, never sampled (`sampled` false, set by decide: after the switch 9 in 10; before it,
+      decide samples every bill, as `spot seal` seals every one) or refused at apply for having no place in the
+      order. A refused seal or settle keeps waiting: the next apply seals it in its place. One that can never succeed
+      waits for good (apply prints NO VERDICT for it on every run): re-decide it or record it held to free its place.
+      A bill settled by hand after such a refusal is freed by the next decide (a `not-sent` row replaces its row). Apply writes its own
+      holds (the impact re-check) back into `decisions.jsonl`; decide writes a held `not-sent` row for every bill of
+      the order this table holds and does not send (left for the runner, not flagged). Because record-only
+      decisions are all sampled, applying them after the switch seals every applied bill (more audits; the score
+      is still right); deciding again after the switch restores 1 in 10.
+    - `spot order` places only bills a bill table holds, and writes `spot-root.json` into each run folder it
+      registers; decide, apply and `spot seal` there refuse to run unless `--spot-root` names that spot folder, and
+      `spot seal-held` unless `--spot-root` names a held-audit folder of its own.
+    - A part's run folders are append-only (`spot order --add-dir <run dir> --part <n>`); the latest folder's
+      decision of a bill counts.
+    - A sealed bill not yet audited, or unsettled with no tiebreak, waits too. No verdict is recorded past a waiting
+      place. When the first 20 places of a recorded verdict change later, the verdict is voided in the ledger
+      (`order-verdict-void`: it stops counting, also for the panel's sampling), the run is still scored and braked,
+      and the command exits 2; that route gets no verdict in the folder: start a new `--spot-root`.
+    - In an ordered folder `spot score` is refused and the panel's sampling reads the panel route's `order-verdict`.
+  - **Judge reads are checked.** Every judge file, and every earlier try in it, must name its model, and that model
+    must be the bill's judge (tiebreak judge for `tiebreak.json`); a try that failed (an error) answered nothing and is
+    not checked. An answer of `ask-chris` or `cannot-read` is a
+    failed read: asked at most twice more, every try kept; after three, the read counts as no answer. Identical-text
+    twins of a bill the tiebreak settled are compared when the score is taken, and only a bill's first tiebreak counts.
 - **Canaries** (`checker.py canary pool | add | decide [--tamper] | score`): one known-answer bill per 10 live bills,
   hidden by the replay's leave-one-out in `<run>/canary/`, never applied; a tampered copy with every copy of the
   deciding fact cut must be held or answered differently (confirm the fact is gone before scoring a tamper; the tool
@@ -60,4 +101,4 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
 ## Costs
 
 Say the tokens before every model step (memory `cost-in-tokens`). Readers ≈ 128,000 tokens a bill (two Opus agents,
-exam of 53); the third model ≈ 30,000 at most, paid only for bills that passed G0 to G2. `decide` prints both. Audit: ~$0.15 of outside models and ~300,000 Opus judge tokens a bill; canaries add ~600,000 per 10 live bills.
+exam of 53); the third model ≈ 30,000 at most, paid only for bills that passed G0 to G2. `decide` prints both. Audit: ~$0.15 of outside models and two outside judge reads a bill (OpenRouter; not measured yet, plan guess ~$0.20), plus one tiebreak read an unsettled bill; canaries add ~600,000 per 10 live bills.

@@ -2786,9 +2786,9 @@ def decide_reverses_first(t):
     assert d['held_by'] == 'G1' and d['g1']['conflicts'] == ['tp.wait'], f'decided again in the same run, with today\'s precedent: {d}'
 
 
-def audit_judges(X, answers):
+def audit_judges(X, answers, model='openai/gpt-6.2-sol'):
     for b, (a1, a2) in answers.items():
-        for n, a in ((1, a1), (2, a2)): json.dump({'answer': a, 'explanation': f'read {n}'}, open(f'{X}/audit/{b}/judge-{n}.json', 'w'))
+        for n, a in ((1, a1), (2, a2)): json.dump({'answer': a, 'explanation': f'read {n}', 'model': model}, open(f'{X}/audit/{b}/judge-{n}.json', 'w'))
 
 
 @check
@@ -2803,8 +2803,10 @@ def spot_audit_is_blind_sealed_and_needs_both_reads(t):
     ex = json.load(open(f'{X}/exam.json')); assert ex['truth'] == 'audit' and 'openai/gpt-6.2-sol' in ex['audit_models'] and not any(m.startswith('qwen/') for m in ex['audit_models']), ex
     for b in (B2, B6):
         for f in ('prompt.md', 'judge-1.md', 'judge-2.md'): assert os.path.exists(f'{X}/audit/{b}/{f}'), (b, f)
-        assert f'{X}/audit/{b}/judge-2.json' in open(f'{X}/audit/{b}/judge-2.md').read()
-    jobs = open(f'{X}/audit/jobs.tsv').read().splitlines(); assert jobs[0] == 'name\tprompt_file\tmodel\ttools' and len(jobs) == 5 and all(l.endswith('\topus\tWrite') for l in jobs[1:]), jobs
+        assert 'Reply with only the JSON object' in open(f'{X}/audit/{b}/judge-2.md').read()
+        assert json.load(open(f'{X}/audit/{b}/judges.json')) == {'judge': 'openai/gpt-6.2-sol', 'tiebreak': 'x-ai/grok-4.7', 'reads': 2}
+    assert not os.path.exists(f'{X}/audit/jobs.tsv'), 'D66: no Opus judge wave; the judge reads through OpenRouter'
+    assert ex['audit_judges'][0] == 'openai/gpt-6.2-sol' and not any(m.startswith('anthropic/') or m == 'opus' for m in ex['audit_judges']), ex
     # control: the row's why copied into the table from a line of the prompt -> not blind, nothing written
     line = next(l for l in open(f'{X}/audit/{B2}/prompt.md').read().splitlines() if len(l.strip()) > 20)
     tb = json.load(open(T)); keep = json.dumps(tb); tb['bills'][B2]['why'] = line.strip(); json.dump(tb, open(T, 'w'))
@@ -2846,14 +2848,15 @@ def a_twin_audited_later_reopens_the_earlier_twin(t):
     b2 = [e for e in led() if e['kind'] == 'audit' and e['bill'] == B2]; b6 = [e for e in led() if e['kind'] == 'audit' and e['bill'] == B6]
     assert b6[-1]['status'] == 'unsettled' and b2[-1]['status'] == 'unsettled' and B6 in b2[-1]['why'], (b2, b6)
     q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
-    assert 'unsettled audits (not scored): 2' in q.stdout, q.stdout
+    assert 'unsettled audits waiting for their tiebreak (checker.py spot audit tiebreak): 2' in q.stdout, q.stdout
 
 
 @check
 def spot_score_uses_the_exam_truth_source(t):
     """Spec 2026-12-17: with exam.json `truth: audit`, spot score compares each sealed decision with its sealed audit
-    answer, prints unsettled audits apart and never scores them, ignores a row Chris settled, records the verdict at 20
-    (19 to pass) once, and brakes on 2 disagreements in the last 20. `spot sheet` is retired."""
+    answer, ignores a row Chris settled, records the verdict at 20 (19 to pass) once, and brakes on 2 disagreements in
+    the last 20. `spot sheet` is retired. 2026-12-21 (D66): an unsettled audit keeps its place and waits for its
+    tiebreak, so no verdict is recorded past it; settled by the tiebreak, it scores like any audit."""
     P, S, S5, T, R, D, p = spot_applied(t, ()); X = f'{t}/spot'; sh = shadow_module()
     os.makedirs(X, exist_ok=True); ex = json.load(open(f'{X}/exam.json')) if os.path.exists(f'{X}/exam.json') else {'topic_key': 'tp', 'checkpoint_examined': 20}
     json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))
@@ -2864,7 +2867,9 @@ def spot_score_uses_the_exam_truth_source(t):
     for i in range(21): seal(f'XX-HB-{100 + i}-2025', 'rung 3', 'rung 4' if i == 5 else 'rung 3', 'unsettled' if i == 9 else 'decided')
     tb = json.load(open(T)); tb['bills']['XX-HB-100-2025'] = {'rung': 5, 'flag': '', 'why': 'w', 'settled_by': 'Chris Andrews', 'settled_at': '2099-01-01T00:00:00Z'}; json.dump(tb, open(T, 'w'))
     sc = lambda: run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
-    q = sc(); assert q.returncode == 0 and 'live: 19/20 right' in q.stdout and 'unsettled audits (not scored): 1' in q.stdout and 'PASSED (19/20)' in q.stdout and 'BRAKE' not in q.stdout, q.stdout
+    q = sc(); assert q.returncode == 1 and 'waiting for their tiebreak (checker.py spot audit tiebreak): 1 (XX-HB-109-2025)' in q.stdout and 'VERDICT' not in q.stdout, q.stdout
+    sh.append(X, {'kind': 'audit-tiebreak', 'bill': 'XX-HB-109-2025', 'model': 'x-ai/grok-4.7', 'answer': 'rung 3', 'reads': ['rung 3', 'rung 2'], 'twins': []})
+    q = sc(); assert q.returncode == 0 and 'live: 20/21 right' in q.stdout and 'PASSED (19/20)' in q.stdout and 'BRAKE' not in q.stdout, q.stdout
     m = list(csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')); assert [(x['bill'], x['checker'], x['reference']) for x in m] == [('XX-HB-105-2025', 'rung 3', 'rung 4')], m
     seal('XX-HB-130-2025', 'rung 3', 'no-rung'); q = sc()
     assert 'BRAKE' in q.stdout and 'PASSED (19/20)' in q.stdout, 'the verdict is recorded once; the brake reads the last 20'
@@ -2888,6 +2893,488 @@ def the_audit_verdict_counts_in_seal_order(t):
         sh.append(X, {'kind': 'audit', 'bill': b, 'answer': 'rung 4' if b in wrong else 'rung 3', 'status': 'decided', 'why': 'w'})
     q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
     assert 'PASSED (20/20)' in q.stdout and 'NOT PASSED' not in q.stdout, q.stdout
+
+
+def judge_seal(X, b, rec, stratum='before-switch'):
+    """A sealed decision record for the judge's vendor check: sealed/<b>/decision.json and its seal line."""
+    os.makedirs(f'{X}/sealed/{b}', exist_ok=True); json.dump({'bill': b, 'answer': 'rung 3', 'result': 'apply', **rec}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+    shadow_module().append(X, {'kind': 'seal', 'bill': b, 'stratum': stratum, 'files': {}})
+
+
+def refused(fn):
+    """(stderr, exit code) of a checker function expected to die."""
+    import io, contextlib
+    err = io.StringIO()
+    try:
+        with contextlib.redirect_stderr(err): fn()
+    except SystemExit as e: return err.getvalue(), e.code
+    raise AssertionError('not refused')
+
+
+@check
+def the_audit_judge_is_never_a_deciding_company(t):
+    """2026-12-21 (D66; charter: no company both decides and checks or audits the same bill): the audit judge was an
+    Opus wave, the readers' company and the panel judge's, and the vendor check compared only the outside models. The
+    judge is now picked per bill from exam.json's audit_judges, skipping every company that decided (readers: Anthropic;
+    panel deciders; panel judge: Anthropic), or G3-checked the bill; the next such company is the tiebreak judge. The
+    check refuses, naming the bill, an exam whose judge is Opus (old exams name none), a bill with no eligible judge or
+    tiebreak judge, and a judge file answered by a deciding company. Control: the Opus-judged folder, watched failing."""
+    P, S, S5, T, R, D, p = spot_applied(t, ('XX-HB-2-2025',)); X = f'{t}/spot'
+    ex = json.load(open(f'{X}/exam.json')); json.dump({**ex, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol']}, open(f'{X}/exam.json', 'w'))   # an exam of 2026-12-17: no judge named
+    q = run('checker.py', 'spot', 'audit', 'prepare', '--no-models', '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    assert q.returncode == 2 and 'XX-HB-2-2025' in q.stderr and 'anthropic' in q.stderr and not os.path.exists(f'{X}/audit'), \
+        f'an Opus judge on a bill the Opus readers decided is refused, naming the bill, before anything is written\n{q.stdout}\n{q.stderr}'
+    ck = ck_module(); Y = f'{t}/y'; os.makedirs(Y); e = ck.audit_exam(Y, 'tp')
+    assert e['audit_judges'] == ck.AUDIT_JUDGE_MODELS == ['openai/gpt-6.2-sol', 'x-ai/grok-4.7', 'z-ai/glm-5.3'], e
+    judge_seal(Y, 'XX-HB-1-2025', {'g3': {'model_asked': 'qwen/qwen4-max', 'model': 'qwen/qwen4-max'}})
+    judge_seal(Y, 'XX-HB-2-2025', {'g3': {'model_asked': 'openai/gpt-x', 'model': 'openai/gpt-x'}})
+    judge_seal(Y, 'XX-HB-3-2025', {'decided_by': 'panel', 'panel': {'models': ['deepseek/deepseek-v4-pro', 'google/gemini-4-argon']}}, 'before-switch-panel')
+    got = ck.audit_judges(Y, e)
+    assert got == {'XX-HB-1-2025': ('openai/gpt-6.2-sol', 'x-ai/grok-4.7'), 'XX-HB-2-2025': ('x-ai/grok-4.7', 'z-ai/glm-5.3'),
+                   'XX-HB-3-2025': ('openai/gpt-6.2-sol', 'x-ai/grok-4.7')}, got
+    assert ck.bill_deciders([json.load(open(f'{Y}/sealed/XX-HB-3-2025/decision.json'))]) == \
+        {'anthropic': ['panel judge', 'readers'], 'deepseek': ['panel'], 'google': ['panel']}
+    for judges, why in ((['opus'], 'anthropic'), (['anthropic/claude-opus-5-5', 'x-ai/grok-4.7'], 'anthropic'), (['openai/gpt-6.2-sol'], 'tiebreak')):
+        err, code = refused(lambda: ck.audit_judges(Y, {**e, 'audit_judges': judges}))
+        assert code == 2 and why in err and 'XX-HB-1-2025' in err, (judges, err)
+    err, code = refused(lambda: ck.audit_judges(Y, {**e, 'audit_judges': ['openai/gpt-6.2-sol', 'x-ai/grok-4.7']}))
+    assert 'XX-HB-2-2025: no eligible tiebreak judge' in err and 'XX-HB-1-2025' not in err, err
+    # review T8: 'opus' is skipped because it IS Anthropic (the mapping), not because the word appears somewhere
+    got = ck.audit_judges(Y, {**e, 'audit_judges': ['opus', 'x-ai/grok-4.7', 'z-ai/glm-5.3']})
+    assert got['XX-HB-1-2025'] == ('x-ai/grok-4.7', 'z-ai/glm-5.3') and got['XX-HB-3-2025'] == ('x-ai/grok-4.7', 'z-ai/glm-5.3'), got
+    # review item 4: a judge file that names no model, or names another company than the bill's judge, is refused
+    os.makedirs(f'{Y}/audit/XX-HB-2-2025'); json.dump({'answer': 'rung 3'}, open(f'{Y}/audit/XX-HB-2-2025/judge-1.json', 'w'))
+    err, code = refused(lambda: ck.audit_judges(Y, e)); assert 'XX-HB-2-2025: judge-1.json names no model' in err, err
+    json.dump({'answer': 'rung 3', 'model': 'z-ai/glm-5.3'}, open(f'{Y}/audit/XX-HB-2-2025/judge-1.json', 'w'))
+    err, code = refused(lambda: ck.audit_judges(Y, e)); assert "XX-HB-2-2025: judge-1.json was answered by z-ai/glm-5.3, not by the bill's judge x-ai/grok-4.7" in err, err
+    json.dump({'answer': 'rung 3', 'model': 'x-ai/grok-4.7', 'tries': [{'answer': 'ask-chris'}]}, open(f'{Y}/audit/XX-HB-2-2025/judge-1.json', 'w'))
+    err, code = refused(lambda: ck.audit_judges(Y, e)); assert 'XX-HB-2-2025: judge-1.json names no model' in err, 'every try names its model'
+    # review 3, item C: a try that failed (an error, a router fallback) answered nothing and is not checked
+    json.dump({'answer': 'rung 3', 'model': 'x-ai/grok-4.7', 'tries': [{'answer': None, 'error': 'answered by qwen/qwen4-max, asked x-ai/grok-4.7', 'model': 'qwen/qwen4-max'},
+                                                                        {'answer': None, 'error': 'HTTP 502 from OpenRouter'}]}, open(f'{Y}/audit/XX-HB-2-2025/judge-1.json', 'w'))
+    try: got = ck.audit_judges(Y, e)
+    except SystemExit: raise AssertionError('a failed try (no answer) was checked as if it answered')
+    assert got['XX-HB-2-2025'] == ('x-ai/grok-4.7', 'z-ai/glm-5.3'), got
+    shutil.rmtree(f'{Y}/audit/XX-HB-2-2025')
+    os.makedirs(f'{Y}/audit/XX-HB-1-2025'); json.dump({'answer': 'rung 3', 'model': 'qwen/qwen4-max'}, open(f'{Y}/audit/XX-HB-1-2025/judge-1.json', 'w'))
+    err, code = refused(lambda: ck.audit_judges(Y, e))
+    assert 'XX-HB-1-2025: judge-1.json was answered by qwen/qwen4-max' in err, err
+
+
+@check
+def the_audit_judge_reads_through_openrouter_in_opposite_orders(t):
+    """2026-12-21 (D66): `spot audit prepare` asks the three outside models, then the bill's judge (never Opus) reads
+    every opinion twice through OpenRouter, the second time in the opposite order; no wave jobs file is written. A
+    failed judge read is never sealed as unsettled: `load` waits, and `prepare` asks only that read again."""
+    B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    P, S, S5, T, R, D, p = spot_applied(t, (B2, B6)); X = f'{t}/spot'
+    out = lambda b, m: {'bill': b, 'answer': 'rung 3', 'quote': 'q', 'rulings': [], 'reasoning': f'{m} reads it so'}
+    replies = [out(B2, 'gpt'), out(B2, 'grok'), out(B2, 'glm'), out(B2, 'j1'), 'not json at all',
+               out(B6, 'gpt'), out(B6, 'grok'), out(B6, 'glm'), out(B6, 'j1'), out(B6, 'j2')]
+    st = OrStub(replies); env = {'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'}
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False, env=env)
+    try:
+        q = go('prepare'); assert q.returncode == 0, (q.stdout, q.stderr)
+        models = [b['model'] for b in st.bodies]
+        assert models == ['openai/gpt-6.2-sol', 'x-ai/grok-4.7', 'z-ai/glm-5.3', 'openai/gpt-6.2-sol', 'openai/gpt-6.2-sol'] * 2, models
+        p1, p2 = (st.bodies[n]['messages'][0]['content'] for n in (3, 4))
+        at = lambda txt, m: txt.index(f'outside model {m}')
+        assert at(p1, 'openai/gpt-6.2-sol') < at(p1, 'z-ai/glm-5.3') and at(p2, 'z-ai/glm-5.3') < at(p2, 'openai/gpt-6.2-sol'), 'the two reads see the opinions in opposite orders'
+        assert not os.path.exists(f'{X}/audit/jobs.tsv')
+        q = go('load'); assert q.returncode == 0 and f'{B2}: a judge read failed or gave no usable rung with tries left: waiting' in q.stdout, (q.stdout, q.stderr)
+        au = {e['bill']: e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit'}
+        assert B2 not in au and au[B6]['status'] == 'decided' and au[B6]['judge'] == 'openai/gpt-6.2-sol', au
+        st.replies[:] = [out(B2, 'j2')]; n = len(st.bodies)
+        q = go('prepare'); assert q.returncode == 0 and len(st.bodies) == n + 1 and st.bodies[-1]['model'] == 'openai/gpt-6.2-sol', (q.stdout, len(st.bodies) - n)
+        q = go('load'); au = {e['bill']: e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit'}
+        assert au[B2]['status'] == 'decided' and au[B2]['answer'] == 'rung 3', au
+    finally: st.close()
+
+
+def split_folder(t, tiebreak):
+    """21 audited live seals: the 6th wrong, the 10th split by the judge; `tiebreak` is the one tiebreak read's answer
+    for the split (its reads were rung 3 and rung 2), or None for none yet."""
+    P, T, X, _ = audit_folder(t); sh = shadow_module()
+    for i in range(21):
+        b = f'XX-HB-{100 + i}-2025'
+        os.makedirs(f'{X}/sealed/{b}'); json.dump({'answer': 'rung 3', 'result': 'apply'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+        sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'live', 'files': {}})
+        if i == 9: sh.append(X, {'kind': 'audit', 'bill': b, 'answer': None, 'status': 'unsettled', 'why': 'the two judge reads disagree (rung 3 and rung 2)'})
+        else: sh.append(X, {'kind': 'audit', 'bill': b, 'answer': 'rung 4' if i == 5 else 'rung 3', 'status': 'decided', 'why': 'w'})
+    if tiebreak: sh.append(X, {'kind': 'audit-tiebreak', 'bill': 'XX-HB-109-2025', 'model': 'x-ai/grok-4.7', 'answer': tiebreak, 'reads': ['rung 3', 'rung 2'], 'twins': []})
+    return P, T, X
+
+
+@check
+def a_judge_split_keeps_its_place_and_gets_one_tiebreak(t):
+    """2026-12-21 (D66): `spot score` skipped unsettled audits, which drops exactly the hard bills and lets the 21st
+    bill in. A split now keeps its place among the 20: with no tiebreak yet no verdict is recorded; a tiebreak that
+    matches one judge read settles it; one that matches neither counts as NOT right. Control: one wrong bill and one
+    split that stays unsettled in the first 20 make 18/20, NOT PASSED (skipping the split read 19/20, PASSED)."""
+    sc = lambda P, T, X: run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    P, T, X = split_folder(f'{t}/lost', 'rung 5'); q = sc(P, T, X)
+    assert 'NOT PASSED (18/20)' in q.stdout and q.returncode == 1, f'a split the tiebreak did not settle lowers the score\n{q.stdout}'
+    m = {r['bill']: r for r in csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')}
+    assert m['XX-HB-109-2025']['reference'] == 'unsettled', m
+    P, T, X = split_folder(f'{t}/won', 'rung 3'); q = sc(P, T, X)
+    assert 'PASSED (19/20)' in q.stdout and 'NOT PASSED' not in q.stdout, q.stdout
+    P, T, X = split_folder(f'{t}/wait', None); q = sc(P, T, X)
+    assert 'VERDICT' not in q.stdout and 'XX-HB-109-2025' in q.stdout and q.returncode == 1, q.stdout
+    ck = ck_module()
+    assert ck.audit_outcome({'status': 'unsettled'}, {'answer': 'rung 2', 'reads': ['rung 3', 'rung 2']}) == ('tiebreak', 'rung 2')
+    assert ck.audit_outcome({'status': 'unsettled'}, {'answer': None, 'reads': ['rung 3', 'rung 2']}) == ('unsettled', None)
+    assert ck.audit_outcome({'status': 'unsettled'}, {'answer': 'rung 5', 'reads': ['rung 3', 'rung 2']}) == ('unsettled', None), 'a third answer settles nothing'
+    assert ck.audit_outcome({'status': 'unsettled'}, None) == ('waiting', None)
+    # the CLI: one tiebreak read by the next eligible company, recorded once; asked again never
+    B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    P, S, S5, T, R, D, p = spot_applied(f'{t}/cli', (B2, B6)); X = f'{t}/cli/spot'
+    st = OrStub([{'bill': B2, 'answer': 'rung 2', 'quote': 'q', 'rulings': [], 'reasoning': 'r'}]); env = {'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'}
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False, env=env)
+    try:
+        assert go('prepare', '--no-models').returncode == 0
+        audit_judges(X, {B2: ('rung 3', 'rung 2'), B6: ('rung 2', 'rung 2')}); assert go('load').returncode == 0
+        q = go('tiebreak'); assert q.returncode == 0, (q.stdout, q.stderr)
+        assert [b['model'] for b in st.bodies] == ['x-ai/grok-4.7'], [b['model'] for b in st.bodies]
+        tb = [e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit-tiebreak']
+        assert [(e['bill'], e['answer'], e['reads']) for e in tb] == [(B2, 'rung 2', ['rung 3', 'rung 2'])], tb
+        q = go('tiebreak'); assert q.returncode == 0 and len(st.bodies) == 1 and 'tiebreak of 0' in q.stdout, 'exactly one tiebreak read a bill'
+    finally: st.close()
+
+
+WRONG2 = ('XX-HB-100-2025', 'XX-HB-101-2025')
+
+
+def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(), unsampled=(), unsealed_applied=()):
+    """An audited folder whose run order is drawn by `spot order` (seed, then the bill list) before any decide; then
+    the run's decisions.jsonl (held, text-fault and undecided bills as given; XX-SB bills panel, the rest readers),
+    and every applied bill sealed and audited in alphabetical order, as one `spot seal` call does. WRONG2 audit wrong.
+    `sealed_holds` (held or text-fault bills) are sealed too, as a hand-made or broken folder could hold them."""
+    P, T, X, _ = audit_folder(t); sh = shadow_module(); D = f'{t}/runo'; os.makedirs(D, exist_ok=True)
+    table_rows(T, bills)
+    open(f'{t}/bills.txt', 'w').write('\n'.join(bills) + '\n')
+    q = run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', X, '--dir', D, '--seed', str(seed), '--bills', f'{t}/bills.txt', ok=False)
+    assert q.returncode == 0, (q.stdout, q.stderr)
+    dec = {}
+    for b in bills:
+        if b in undecided: continue
+        if b in held: dec[b] = {'bill': b, 'answer': 'rung 3', 'result': 'hold', 'held_by': 'G1', 'g0': {'kind': 'agree'}}
+        elif b in fault: dec[b] = {'bill': b, 'answer': None, 'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'text-fault', 'panel': None}}
+        else: dec[b] = {'bill': b, 'answer': 'rung 3', 'result': 'apply', 'held_by': None, 'decided_by': 'panel' if b.startswith('XX-SB') else 'readers', 'g0': {'kind': 'agree'},
+                        'sampled': b not in unsampled}
+    open(f'{D}/decisions.jsonl', 'w').write(''.join(json.dumps(d) + '\n' for d in dec.values()))
+    for b in sorted(b for b, d in dec.items() if (d['result'] == 'apply' and b not in unsampled and b not in unsealed_applied) or b in sealed_holds): order_seal(X, b, 'rung 4' if b in WRONG2 else 'rung 3', dec[b])
+    return P, T, X, D
+
+
+def table_rows(T, bills):
+    """Settled rows for `bills` in the fixture's bill table: spot order places only bills a table holds."""
+    tb = json.load(open(T))
+    for b in bills: tb['bills'].setdefault(b, {'rung': 3, 'flag': '', 'why': 'w'})
+    json.dump(tb, open(T, 'w'))
+
+
+def order_seal(X, b, audit, dec=None):
+    sh = shadow_module(); panel = b.startswith('XX-SB')
+    os.makedirs(f'{X}/sealed/{b}'); json.dump(dec or {'answer': 'rung 3', 'result': 'apply', 'decided_by': 'panel' if panel else 'readers'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
+    sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'before-switch-panel' if panel else 'before-switch', 'files': {}})
+    if audit: sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit, 'status': 'decided', 'why': 'w'})
+
+
+def drawn(seed, bills): return sorted(bills, key=lambda b: hashlib.sha256(f'{seed}{b}'.encode()).hexdigest())
+
+
+@check
+def the_run_order_decides_the_first_20_per_route(t):
+    """2026-12-21 (D66): "the first 20 audited live decisions per route" counted in seal order, which is alphabetical
+    within one `spot seal` call, and record-only (before-switch) seals got no verdict at all. `spot order` writes a seed
+    into exam.json before the run and draws each part's order by sha256(seed + bill) (review item 6: a hand-made order,
+    a changed seed, a bill already decided, placed or sealed, and a hand-edited part are refused; a seal of a bill with
+    no place is refused). `spot score-order` counts each route (readers, panel) in that order, gives record-only seals
+    a verdict, and never gives a held bill or a text fault a place. Control: two seeds that differ only in the order
+    they draw give different first-20 sets and different verdicts."""
+    readers = [f'XX-HB-{200 + i}-2025' for i in range(20)] + list(WRONG2)
+    holds = ['XX-HB-150-2025', 'XX-HB-151-2025', 'XX-HB-152-2025', 'XX-HB-153-2025']   # held, text fault; and each sealed (review T5)
+    bills = readers + holds + ['XX-SB-1-2025', 'XX-SB-2-2025']
+    rplace = lambda seed: [b for b in drawn(seed, bills) if b in readers]
+    late = next(n for n in range(1, 10**6) if all(rplace(n).index(w) >= 20 for w in WRONG2))
+    early = next(n for n in range(1, 10**6) if all(rplace(n).index(w) < 20 for w in WRONG2))
+    res = {}
+    for name, seed in (('late', late), ('early', early)):
+        P, T, X, D = order_folder(f'{t}/{name}', seed, bills, held=('XX-HB-150-2025', 'XX-HB-152-2025'), fault=('XX-HB-151-2025', 'XX-HB-153-2025'),
+                                  sealed_holds=('XX-HB-152-2025', 'XX-HB-153-2025'))
+        assert {'XX-HB-152-2025', 'XX-HB-153-2025'} <= set(ledger_stratum(X)), 'the two sealed holds are sealed (the tamper applied)'
+        q = run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+        assert q.returncode in (0, 1), (q.stdout, q.stderr)
+        rows = list(csv.DictReader(open(f'{X}/order-score.tsv'), delimiter='\t'))
+        rd = [r for r in rows if r['route'] == 'readers']; pn = [r for r in rows if r['route'] == 'panel']
+        assert [r['bill'] for r in rd] == rplace(seed) and sorted(r['bill'] for r in pn) == ['XX-SB-1-2025', 'XX-SB-2-2025'], rows
+        assert not any(r['bill'] in holds for r in rows), 'a held bill and a text fault, sealed or not, never take a place (not even a waiting one)'
+        res[name] = (q.stdout, {r['bill'] for r in rd[:20]})
+        assert 'panel: no verdict yet: 2 of 20' in q.stdout, q.stdout
+    assert 'READERS VERDICT' in res['late'][0] and 'PASSED (20/20)' in res['late'][0], res['late'][0]
+    assert 'NOT PASSED (18/20)' in res['early'][0], res['early'][0]
+    assert res['late'][1] != res['early'][1] and set(WRONG2) <= res['early'][1] and not set(WRONG2) & res['late'][1], 'the drawn order, not the seal order, picks the first 20'
+    ck = ck_module(); row = lambda r: (0, 'b', ['rung 3'], 'decided', 'rung 3', r)
+    assert ck.order_verdict([row('right')] * 19 + [row('waiting')]) == (None, 19, 1), 'a place still waiting for its audit or tiebreak holds the verdict'
+    assert ck.order_verdict([row('right')] * 19 + [row('not right')]) == ('PASSED', 19, 0) and ck.order_verdict([row('right')] * 18 + [row('not right')] * 2)[0] == 'NOT PASSED'
+    # refusals (P, X, D: the 'early' folder)
+    od = lambda *a: run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', X, '--dir', D, *a, ok=False)
+    lst = lambda *b: (open(f'{t}/more.txt', 'w').write('\n'.join(b) + '\n'), f'{t}/more.txt')[1]
+    q = od('--order', lst('XX-HB-300-2025')); assert q.returncode == 2 and 'hand-made order is refused' in q.stderr, q.stderr
+    q = od('--seed', str(early + 1), '--bills', lst('XX-HB-300-2025')); assert q.returncode == 2 and 'never changed' in q.stderr, q.stderr
+    q = od('--bills', lst('XX-HB-300-2025', 'XX-HB-200-2025')); assert q.returncode == 2 and 'already in the recorded run order: XX-HB-200-2025' in q.stderr, q.stderr
+    open(f'{D}/decisions.jsonl', 'a').write(json.dumps({'bill': 'XX-HB-302-2025', 'answer': 'rung 3', 'result': 'apply'}) + '\n')
+    q = od('--bills', lst('XX-HB-302-2025')); assert q.returncode == 2 and 'already decided' in q.stderr, q.stderr
+    q = run('checker.py', 'spot', 'seal', '--profile', P, '--spot-root', X, '--dir', D, ok=False)
+    assert 'not sealed XX-HB-302-2025 has no place in the run order' in q.stdout and 'XX-HB-302-2025' not in ledger_stratum(X), (q.stdout, q.stderr)
+    table_rows(T, ['XX-HB-300-2025'])
+    q = od('--bills', lst('XX-HB-300-2025', 'XX-HB-999-2025')); assert q.returncode == 2 and 'in no bill table' in q.stderr and 'XX-HB-999-2025' in q.stderr and 'XX-HB-300-2025' not in q.stderr, q.stderr
+    q = od('--bills', lst('XX-HB-300-2025')); assert q.returncode == 0 and len(json.load(open(f'{X}/exam.json'))['run_order']) == 2, (q.stdout, q.stderr)
+    # review 4: the run folder names its spot folder; decide and apply there need that --spot-root
+    assert json.load(open(f'{D}/spot-root.json'))['spot_root'] == X
+    for extra in ((), ('--spot-root', f'{t}/other')):
+        q = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--no-third', *extra, ok=False)
+        assert q.returncode == 2 and f'give --spot-root {X}' in q.stderr, (extra, q.stdout, q.stderr)
+        q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, *extra, ok=False)
+        assert q.returncode == 2 and (f'give --spot-root {X}' in q.stderr or 'bill_readers_calibrated' in q.stderr), (extra, q.stdout, q.stderr)
+    # review 5, N2: spot seal and seal-held check the marker too (seal-held: a held folder of its own, named)
+    for args in (('seal',), ('seal', '--spot-root', f'{t}/other'), ('seal-held',), ('seal-held', '--spot-root', X)):
+        q = run('checker.py', 'spot', *args, '--profile', P, '--dir', D, ok=False)
+        assert q.returncode == 2 and str(X) in q.stderr and ('Nothing' in q.stderr or 'not a held-audit folder' in q.stderr), (args, q.stdout, q.stderr)
+        assert not os.path.exists(f'{t}/other/ledger.jsonl'), 'nothing sealed into another folder'
+    q = run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', f'{t}/second', '--dir', D, '--seed', '5', '--bills', lst('XX-HB-300-2025'), ok=False)
+    assert q.returncode == 2 and 'one run folder, one spot folder' in q.stderr, q.stderr
+    Y = f'{t}/fresh'; os.makedirs(Y); judge_seal(Y, 'XX-HB-1-2025', {})
+    q = run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', Y, '--dir', D, '--seed', '5', ok=False)
+    assert q.returncode == 2 and 'must be written before the run' in q.stderr, q.stderr
+    ex = json.load(open(f'{X}/exam.json')); ex['run_order'][0]['bills'] = sorted(ex['run_order'][0]['bills']); json.dump(ex, open(f'{X}/exam.json', 'w'))
+    q = run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    assert q.returncode == 2 and 'edited by hand' in q.stderr, q.stderr
+
+
+@check
+def an_unsealed_bill_holds_its_place_and_a_recorded_verdict_is_locked(t):
+    """Review item 1: score-order skipped a bill of the order that was not sealed yet, so a later seal (a re-decide,
+    a brake lift, a state applied later) took an earlier place after a verdict was recorded on another 20. Now an
+    unsealed bill waits in its place unless its run records it held or a text fault, and a recorded verdict whose
+    first 20 places change is refused. Control: order [A, R1..R20] with A undecided gives no verdict (it read PASSED)."""
+    A = 'XX-HB-100-2025'; R = [f'XX-HB-{200 + i}-2025' for i in range(20)]; bills = [A] + R
+    seed = next(n for n in range(1, 10**6) if drawn(n, bills).index(A) < 5)
+    P, T, X, D = order_folder(t, seed, bills, undecided=(A,))
+    sc = lambda: run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    q = sc(); assert 'VERDICT' not in q.stdout and f'{A} - audit not decided: waiting' in q.stdout, f'an undecided bill of the order holds its place\n{q.stdout}'
+    open(f'{D}/decisions.jsonl', 'a').write(json.dumps({'bill': A, 'answer': 'rung 3', 'result': 'hold', 'held_by': 'G2', 'g0': {'kind': 'agree'}}) + '\n')
+    q = sc(); assert q.returncode == 0 and 'READERS VERDICT' in q.stdout and 'PASSED (20/20)' in q.stdout, q.stdout
+    lines = open(f'{D}/decisions.jsonl').read().splitlines()[:-1]   # re-decided after a ruling change: applied, sealed, audited wrong
+    open(f'{D}/decisions.jsonl', 'w').write('\n'.join(lines + [json.dumps({'bill': A, 'answer': 'rung 3', 'result': 'apply', 'decided_by': 'readers'})]) + '\n')
+    order_seal(X, A, 'rung 4')
+    q = sc(); assert q.returncode == 2 and 'changed after the verdict was recorded' in q.stderr and A in q.stderr, (q.stdout, q.stderr)
+    # review 3, item D: the verdict is voided in the ledger, and the run still feeds answered.tsv, misses.tsv and the brake
+    led = [json.loads(l) for l in open(f'{X}/ledger.jsonl')]
+    assert [e['route'] for e in led if e['kind'] == 'order-verdict-void'] == ['readers'], [e for e in led if e['kind'].startswith('order')]
+    assert A in {r['bill'] for r in csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')} and A in open(f'{X}/answered.tsv').read(), 'scored before exiting'
+    q = sc(); assert q.returncode == 2 and 'VERDICT VOID' in q.stdout and 'READERS VERDICT' not in q.stdout, q.stdout
+    assert len([l for l in open(f'{X}/ledger.jsonl') if '"order-verdict-void"' in l]) == 1 and len([l for l in open(f'{X}/ledger.jsonl') if '"order-verdict"' in l]) == 1
+    ck = ck_module()
+    assert ck.unsealed_place(None) == ('readers', 'panel') and ck.unsealed_place({'result': 'apply', 'decided_by': 'panel'}) == ('panel',)
+    assert ck.unsealed_place({'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'split', 'panel': 'due'}}) == ('panel',), 'the panel has not answered: it may still take a panel place'
+    assert ck.unsealed_place({'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'split', 'panel': 'unsettled'}}) == ()
+    assert ck.unsealed_place({'result': 'hold', 'held_by': 'G3', 'g0': {'kind': 'agree'}}) == () and ck.unsealed_place({'result': 'hold', 'held_by': 'G0', 'g0': {'kind': 'text-fault'}}) == ()
+
+
+@check
+def the_run_order_feeds_the_brake_and_the_panel_verdict(t):
+    """Review item 2: panel_verdict read only spot score's seal-order verdict, so a folder scored by run order never
+    stopped sampling every panel bill, and spot score could record a second, seal-order verdict there. Now spot score
+    refuses a folder with a drawn order, panel_verdict reads the panel route's order-verdict, and score-order writes
+    answered.tsv and misses.tsv, so two misses brake the route."""
+    readers = [f'XX-HB-{200 + i}-2025' for i in range(20)] + list(WRONG2)
+    early = next(n for n in range(1, 10**6) if all([b for b in drawn(n, readers)].index(w) < 20 for w in WRONG2))
+    P, T, X, D = order_folder(t, early, readers)
+    q = run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    assert 'NOT PASSED (18/20)' in q.stdout and 'BRAKE (readers)' in q.stdout, q.stdout
+    m = {r['bill']: r for r in csv.DictReader(open(f'{X}/misses.tsv'), delimiter='\t')}
+    assert sorted(m) == sorted(WRONG2) and {r['route'] for r in m.values()} == {'readers'}, m
+    assert len(open(f'{X}/answered.tsv').read().splitlines()) == 23, open(f'{X}/answered.tsv').read()
+    ck = ck_module(); assert ck.brake(X, 'readers'), 'two open misses in the last 20 brake the readers route'
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, ok=False)
+    assert q.returncode == 2 and 'spot score-order' in q.stderr, (q.stdout, q.stderr)
+    sh = shadow_module()
+    sh.append(X, {'kind': 'checker-verdict', 'stratum': 'panel', 'verdict': 'NOT PASSED', 'right': 3})
+    assert ck.panel_verdict(X) is None, 'an ordered folder reads only the panel order-verdict'
+    sh.append(X, {'kind': 'order-verdict', 'route': 'panel', 'verdict': 'PASSED', 'right': 20, 'places': []})
+    assert ck.panel_verdict(X) == 'PASSED', ck.panel_verdict(X)
+    sh.append(X, {'kind': 'order-verdict-void', 'route': 'panel', 'verdict_at': 'x', 'why': 'w'})
+    assert ck.panel_verdict(X) is None, 'a voided panel verdict no longer counts (review 3, item D)'
+
+
+@check
+def a_judge_read_with_no_usable_rung_is_asked_twice_more(t):
+    """Review item 5: a judge read answering ask-chris or cannot-read (the judge prompt allows neither) is a failed
+    read. It is asked again, at most twice more, each try kept in the file; only a third unusable answer makes the read
+    count as no answer (the audit is then unsettled). A read with tries left is never sealed."""
+    B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    P, S, S5, T, R, D, p = spot_applied(t, (B2, B6)); X = f'{t}/spot'
+    a = lambda ans: {'answer': ans, 'quote': 'q', 'rulings': [], 'reasoning': 'r'}
+    st = OrStub([a('rung 3')] * 3 + [a('ask-chris'), a('ask-chris'), a('rung 3')] + [a('cannot-read')] * 3 + [a('rung 2')] * 5)
+    env = {'OPENROUTER_BASE_URL': st.url, 'OPENROUTER_API_KEY': 'sk-test'}
+    go = lambda *x: run('checker.py', 'spot', 'audit', *x, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False, env=env)
+    try:
+        q = go('prepare'); assert q.returncode == 0 and len(st.bodies) == 14, (q.stdout, q.stderr, len(st.bodies))
+    finally: st.close()
+    j1, j2 = (json.load(open(f'{X}/audit/{B2}/judge-{n}.json')) for n in (1, 2))
+    assert j1['answer'] == 'rung 3' and [x['answer'] for x in j1['tries']] == ['ask-chris', 'ask-chris'], j1
+    assert j2['answer'] == 'cannot-read' and len(j2['tries']) == 2, j2
+    json.dump({'answer': 'ask-chris', 'model': 'openai/gpt-6.2-sol'}, open(f'{X}/audit/{B6}/judge-2.json', 'w'))   # one unusable try: tries left
+    q = go('load', '--no-models'); assert q.returncode == 0, (q.stdout, q.stderr)
+    au = {e['bill']: e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit'}
+    assert au[B2]['status'] == 'unsettled' and 'no usable answer' in au[B2]['why'] and B6 not in au, au
+    assert f'{B6}: a judge read failed or gave no usable rung with tries left: waiting' in q.stdout, q.stdout
+
+
+@check
+def twins_are_compared_at_scoring_time_and_only_the_first_tiebreak_counts(t):
+    """Review items 3, T6, T7: a tiebreak stored its twin list when it was read, so a twin sealed later was never
+    compared; twins are now read at scoring time. Two identical-text bills each settled by its own tiebreak on
+    different answers both count NOT right; while the twin is not audited the bill waits. Only the first tiebreak row
+    of a bill counts: a second row that would settle it changes nothing."""
+    B2, B6 = 'XX-HB-2-2025', 'XX-HB-6-2025'
+    P, S, S5, T, R, D, p = spot_applied(t, (B2, B6)); X = f'{t}/spot'
+    paths = {os.path.basename(f)[:-5]: f for f in glob.glob(f'{S}/**/*.json', recursive=True)}
+    i6 = json.load(open(paths[B6])); i6['operative_text'] = json.load(open(paths[B2]))['operative_text']; json.dump(i6, open(paths[B6], 'w'))
+    ck = ck_module(); tw = lambda: ck.audit_twins([B2, B6], S)
+    au = lambda b: {'kind': 'audit', 'bill': b, 'status': 'unsettled', 'answer': None}
+    tb = lambda b, a, reads: {'kind': 'audit-tiebreak', 'bill': b, 'answer': a, 'reads': reads}
+    alone = [au(B2), tb(B2, 'rung 3', ['rung 3', 'rung 2'])]
+    assert ck.audit_outcomes(alone, [B2], tw) == {B2: ('waiting', None)}, 'its twin is sealed but not audited yet: it waits'
+    both_ = alone + [au(B6), tb(B6, 'rung 2', ['rung 2', 'rung 2'])]
+    assert ck.audit_outcomes(both_, [B2, B6], tw) == {B2: ('unsettled', None), B6: ('unsettled', None)}, ck.audit_outcomes(both_, [B2, B6], tw)
+    two = [au('XX-HB-9-2025'), tb('XX-HB-9-2025', 'rung 5', ['rung 3', 'rung 2']), tb('XX-HB-9-2025', 'rung 3', ['rung 3', 'rung 2'])]
+    assert ck.audit_outcomes(two, ['XX-HB-9-2025']) == {'XX-HB-9-2025': ('unsettled', None)}, 'only the first tiebreak read counts'
+    # the CLI: spot score reads the twins from the store at scoring time
+    go = lambda *a: run('checker.py', 'spot', 'audit', *a, '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    assert go('prepare', '--no-models').returncode == 0
+    audit_judges(X, {B2: ('rung 3', 'rung 2'), B6: ('rung 2', 'rung 2')}); assert go('load').returncode == 0
+    for b, ans in ((B2, 'rung 3'), (B6, 'rung 2')): json.dump({'answer': ans, 'model': 'x-ai/grok-4.7'}, open(f'{X}/audit/{b}/tiebreak.json', 'w'))
+    q = go('tiebreak', '--no-models'); assert q.returncode == 0 and 'recorded 2 tiebreak' in q.stdout, (q.stdout, q.stderr)
+    assert not any('twins' in e for e in (json.loads(l) for l in open(f'{X}/ledger.jsonl')) if e['kind'] == 'audit-tiebreak'), 'no frozen twin list'
+    q = run('checker.py', 'spot', 'score', '--profile', P, '--spot-root', X, '--tables', T, '--store', S, ok=False)
+    assert 'unsettled after the tiebreak, counted NOT right: 2' in q.stdout, q.stdout
+
+
+@check
+def an_unsampled_or_unsent_bill_takes_no_place(t):
+    """Review 3, items A, B2, E. A: after the switch only 1 in 10 applied decisions is sealed, so an applied bill whose
+    decide set `sampled` false waited forever; it now takes no place (repro: 20 sampled bills sealed right and one
+    unsampled applied bill early reach a verdict). Before the switch decide samples every bill, as `spot seal` seals
+    every one. B2: a bill of the drawn order that decide does not send (left for the runner, not flagged) gets a held
+    row, so nothing waits on it. E: a part's run folders are append-only, and the latest folder's decision counts."""
+    U = 'XX-HB-100-2025'; R = [f'XX-HB-{200 + i}-2025' for i in range(20)]; bills = [U] + R
+    seed = next(n for n in range(1, 10**6) if drawn(n, bills).index(U) < 5)
+    P, T, X, D = order_folder(f'{t}/a', seed, bills, unsampled=(U,))
+    q = run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    assert q.returncode == 0 and 'PASSED (20/20)' in q.stdout and U not in q.stdout, f'an unsampled applied bill takes no place\n{q.stdout}'
+    # E: re-decided in a second run folder (applied, sampled, not sealed yet): the later folder counts, so it waits
+    D2 = f'{t}/a/run2'; os.makedirs(D2)
+    open(f'{D2}/decisions.jsonl', 'w').write(json.dumps({'bill': U, 'answer': 'rung 3', 'result': 'apply', 'decided_by': 'readers', 'sampled': True}) + '\n')
+    od = lambda *a: run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', X, *a, ok=False)
+    q = od('--add-dir', D2, '--part', '1'); assert q.returncode == 0 and json.load(open(f'{X}/exam.json'))['run_order'][0]['dirs'] == [D, D2], (q.stdout, q.stderr)
+    q = od('--add-dir', D2, '--part', '1'); assert q.returncode == 2 and 'already a run folder' in q.stderr, q.stderr
+    ck = ck_module(); ex = json.load(open(f'{X}/exam.json')); sh = shadow_module()
+    pos = ck.order_positions(X, sh.ledger(X), ex)
+    assert [r[1] for r in pos['readers'] if r[5] == 'waiting'] == [U], pos['readers'][:3]
+    # A: decide samples every bill before the switch; after it, 1 in 10
+    for cal in (False, True):
+        P2, S, S5, T2, R2, RD = checker_fixture(f'{t}/d{cal}', ('XX-HB-2-2025',), calibrated=cal)
+        D3 = f'{t}/d{cal}/run'; both(D3, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days')
+        sd = next(n for n in range(100000) if not ck.sampled(n, 'XX-HB-2-2025'))
+        st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+        try: checker_go(f'{t}/d{cal}', P2, T2, D3, S, st, apply=False, extra=('--seed', str(sd)))
+        finally: st.close()
+        d = decisions(D3)['XX-HB-2-2025']; assert d['result'] == 'apply' and d['sampled'] is (not cal), (cal, d)
+    # B2: decide with a drawn order writes a held row for a listed bill it does not send
+    P2, S, S5, T2, R2, RD = checker_fixture(f'{t}/b', ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    tb = json.load(open(T2)); tb['bills']['XX-HB-6-2025']['per_vote'] = {'vote': 'earlier version'}; json.dump(tb, open(T2, 'w'))
+    unflagged = next(b for b, r in tb['bills'].items() if not (r.get('flag') or '').strip())
+    D4 = f'{t}/b/run'; both(D4, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); Y = f'{t}/b/spot'; os.makedirs(Y)
+    json.dump({'topic_key': 'tp', 'checkpoint_examined': 20, 'order_seed': 7,
+               'run_order': [{'seed': 7, 'bills': ['XX-HB-2-2025', 'XX-HB-6-2025', unflagged, 'XX-HB-999-2025'], 'dirs': [D4]}]}, open(f'{Y}/exam.json', 'w'))
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}])
+    try: q = checker_go(f'{t}/b', P2, T2, D4, S, st, apply=False, extra=('--spot-root', Y))
+    finally: st.close()
+    dd = decisions(D4)
+    assert dd['XX-HB-6-2025']['not_sent'] and 'left for the runner' in dd['XX-HB-6-2025']['why'] and dd[unflagged]['not_sent'] and 'XX-HB-999-2025' not in dd, (dd.keys(), q.stdout)
+    assert ck.unsealed_place(dd['XX-HB-6-2025']) == () and ck.unsealed_place(dd[unflagged]) == ()
+
+
+@check
+def a_refused_settle_keeps_waiting_and_its_retry_does_not_void_the_verdict(t):
+    """Review 4, item 1: round 3 gave a bill whose settle apply refused no place, so the retry that sealed it later took
+    an earlier place and voided a recorded verdict for good. A refused seal or settle now keeps waiting (the retry
+    seals it in its place); only "no place in the run order" takes no place. Repro: A refused, 20 others sealed right;
+    no verdict while A waits; A sealed on retry: PASSED 20/20, nothing voided."""
+    A = 'XX-HB-6-2025'; R = [f'XX-HB-{200 + i}-2025' for i in range(20)]
+    P, S, S5, T, Rr, RD = checker_fixture(t, (A,))
+    ck = ck_module(); seed = sampled_seed(ck, (A,), (A,)); X = f'{t}/spot'; os.makedirs(X); D = f'{t}/run'
+    oseed = next(n for n in range(1, 10**6) if drawn(n, [A] + R).index(A) < 5)
+    json.dump({'topic_key': 'tp', 'checkpoint_examined': 20, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol'], 'order_seed': oseed,
+               'run_order': [{'seed': oseed, 'bills': drawn(oseed, [A] + R), 'dirs': [D]}]}, open(f'{X}/exam.json', 'w'))
+    both(D, A, 'rung 2', 'Words that are nowhere in this bill')
+    st = OrStub([{'bill': A, 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert f'NO VERDICT {A}' in p.stdout, (p.stdout, p.stderr)
+    d = decisions(D)[A]; assert 'apply_refused' not in d and ck.unsealed_place(d) == ('readers',), d
+    for b in R: order_seal(X, b, 'rung 3')
+    sc = lambda: run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    q = sc(); assert 'VERDICT' not in q.stdout and f'{A} - audit not sealed: waiting' in q.stdout, f'the refused bill waits in its place\n{q.stdout}'
+    both(D, A, 'rung 2', 'A study is ordered')
+    st = OrStub([{'bill': A, 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert A in shadow_module().sealed_bills(shadow_module().ledger(X)), (p.stdout, p.stderr)
+    shadow_module().append(X, {'kind': 'audit', 'bill': A, 'answer': 'rung 2', 'status': 'decided', 'why': 'w'})
+    q = sc(); assert q.returncode == 0 and 'PASSED (20/20)' in q.stdout and 'VOID' not in q.stdout + q.stderr, (q.stdout, q.stderr)
+
+
+@check
+def a_bill_settled_by_hand_after_a_refused_apply_frees_its_place(t):
+    """Review 5, N1: a sampled bill applied but never sealed (its settle refused, or its route braked) and then settled
+    by hand stayed an `apply` row, so it waited in its place for ever. decide now writes the not-sent row over such a
+    row when the bill is unflagged and not sealed. Repro: 20 sealed right and A in that state reach a verdict."""
+    A = 'XX-HB-100-2025'; R = [f'XX-HB-{200 + i}-2025' for i in range(20)]; bills = [A] + R
+    seed = next(n for n in range(1, 10**6) if drawn(n, bills).index(A) < 5)
+    P, T, X, D = order_folder(t, seed, bills, unsealed_applied=(A,))
+    sc = lambda: run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    q = sc(); assert 'VERDICT' not in q.stdout and f'{A} - audit not sealed: waiting' in q.stdout, q.stdout
+    assert not (json.load(open(T))['bills'][A].get('flag') or '').strip(), 'A is settled (unflagged) in the table'
+    q = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--spot-root', X, '--no-third', ok=False,
+            env={'OPENROUTER_BASE_URL': 'http://127.0.0.1:9', 'OPENROUTER_API_KEY': 'sk-test'})
+    assert q.returncode == 0, (q.stdout, q.stderr)
+    q = sc(); assert q.returncode == 0 and 'PASSED (20/20)' in q.stdout and A not in q.stdout, f'A frees its place\n{q.stdout}'
+    dd = decisions(D); assert dd[A].get('not_sent') and all(dd[b]['result'] == 'apply' for b in R), dd[A]
+
+
+@check
+def apply_refuses_to_seal_a_bill_with_no_drawn_place(t):
+    """Review item 6: in a folder with a drawn run order, apply sealed any sampled bill, and one seal outside the order
+    stopped spot score-order for the whole folder. Now apply refuses that seal with a clear message, so the bill is
+    neither sealed nor applied and stays flagged; a bill with a place is sealed and applied as before."""
+    P, S, S5, T, R, RD = checker_fixture(t, ('XX-HB-2-2025', 'XX-HB-6-2025'))
+    D = f'{t}/run'; both(D, 'XX-HB-2-2025', 'rung 3', 'The waiting period is three days'); both(D, 'XX-HB-6-2025', 'rung 2', 'A study is ordered')
+    ck = ck_module(); seed = next(n for n in range(100000) if ck.sampled(n, 'XX-HB-2-2025') and ck.sampled(n, 'XX-HB-6-2025'))
+    X = f'{t}/spot'; os.makedirs(X)
+    json.dump({'topic_key': 'tp', 'checkpoint_examined': 20, 'order_seed': 7, 'run_order': [{'seed': 7, 'bills': ['XX-HB-6-2025'], 'dirs': [D]}]}, open(f'{X}/exam.json', 'w'))
+    st = OrStub([{'bill': 'XX-HB-2-2025', 'answer': 'rung 3'}, {'bill': 'XX-HB-6-2025', 'answer': 'rung 2'}])
+    try: q = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert 'XX-HB-2-2025 has no place in the run order' in q.stdout, (q.stdout, q.stderr)
+    assert ledger_stratum(X) == {'XX-HB-6-2025': 'live'}, ledger_stratum(X)
+    B = json.load(open(T))['bills']
+    assert B['XX-HB-2-2025'].get('settled_by') != 'checker' and B['XX-HB-6-2025'].get('settled_by') == 'checker', (B['XX-HB-2-2025'], B['XX-HB-6-2025'])
+    d = decisions(D)['XX-HB-2-2025']   # review 3, item B: a refusal at apply is written back; such a bill never takes a place
+    assert d['result'] == 'apply' and d['sampled'] and 'no place in the run order' in d.get('apply_refused', ''), d
+    assert ck.unsealed_place(d) == (), ck.unsealed_place(d)
 
 
 @check
@@ -3175,6 +3662,9 @@ def apply_rechecks_gates(t):
     p = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', RD, '--spot-root', f'{t}/spot', ok=False)
     r = json.load(open(T))['bills']['XX-HB-2-2025']
     assert r['flag'].strip() and r['checker']['held'] == 'G1' and r.get('settled_by') != 'checker', (r, p.stdout, p.stderr)
+    d = decisions(D)['XX-HB-2-2025']   # review 3, item B1: the hold is written back, so the run order gives the bill no place
+    assert d['result'] == 'hold' and d['held_by'] == 'G1' and d.get('held_at_apply') is True, d
+    assert ck_module().unsealed_place(d) == ()
 
 
 @check
