@@ -58,12 +58,22 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
   - **A split keeps its place.** An unsettled audit (the reads disagree, or an identical-text bill does) gets exactly
     one tiebreak read (`spot audit tiebreak`). It is settled when the tiebreak matches one of the two reads; otherwise
     it counts as NOT right. Until its tiebreak is read it waits in its place, and no verdict is recorded past it.
-  - **The first 20 are counted in run order, per route** (`spot order --order <file>`, then `spot score-order`). The
-    order file (one bill a line) is recorded in `exam.json` before any of its bills is sealed; parts append, and a
-    bill already sealed or already placed is refused. `score-order` counts the readers and the panel apart, gives
-    record-only (`before-switch`) seals a verdict, prints every place and writes `order-score.tsv`. Held bills and
-    text faults are never sealed, so they never take a place; a sealed bill not yet audited waits in its place. Seal
-    order is alphabetical within one `spot seal` call, so it is never the run order.
+  - **The first 20 are counted in run order, per route** (`spot order`, then `spot score-order`). The tool draws the
+    order; it never takes a hand-made one. `spot order --seed <n> --dir <run dir>` writes the seed into `exam.json`
+    before the folder holds any seal; each `spot order --bills <file> --dir <run dir>` then appends a part ordered by
+    `sha256(seed + bill)`, before its decide. A bill already decided in the run folder, already placed or already
+    sealed is refused, and apply and `spot seal` refuse to seal a bill with no place (it stays flagged).
+    `score-order` counts the readers and the panel apart, gives record-only (`before-switch`) seals a verdict, prints
+    every place, writes `order-score.tsv`, and feeds `answered*.tsv` and `misses.tsv`, so two misses brake the route.
+    - A bill of the order not sealed yet waits in its place (not decided yet: on both routes; panel answer still to
+      come: on the panel route), unless its run records it held or a text fault: those never take a place.
+    - A sealed bill not yet audited, or unsettled with no tiebreak, waits too. No verdict is recorded past a waiting
+      place, and a recorded verdict whose first 20 places change later is refused: start a new `--spot-root`.
+    - In an ordered folder `spot score` is refused and the panel's sampling reads the panel route's `order-verdict`.
+  - **Judge reads are checked.** Every judge file, and every earlier try in it, must name its model, and that model
+    must be the bill's judge (tiebreak judge for `tiebreak.json`). An answer of `ask-chris` or `cannot-read` is a
+    failed read: asked at most twice more, every try kept; after three, the read counts as no answer. Identical-text
+    twins of a bill the tiebreak settled are compared when the score is taken, and only a bill's first tiebreak counts.
 - **Canaries** (`checker.py canary pool | add | decide [--tamper] | score`): one known-answer bill per 10 live bills,
   hidden by the replay's leave-one-out in `<run>/canary/`, never applied; a tampered copy with every copy of the
   deciding fact cut must be held or answered differently (confirm the fact is gone before scoring a tamper; the tool
