@@ -3044,11 +3044,12 @@ def a_judge_split_keeps_its_place_and_gets_one_tiebreak(t):
 WRONG2 = ('XX-HB-100-2025', 'XX-HB-101-2025')
 
 
-def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(), unsampled=(), unsealed_applied=()):
+def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(), unsampled=(), unsealed_applied=(), at=None):
     """An audited folder whose run order is drawn by `spot order` (seed, then the bill list) before any decide; then
     the run's decisions.jsonl (held, text-fault and undecided bills as given; XX-SB bills panel, the rest readers),
     and every applied bill sealed and audited in alphabetical order, as one `spot seal` call does. WRONG2 audit wrong.
-    `sealed_holds` (held or text-fault bills) are sealed too, as a hand-made or broken folder could hold them."""
+    `sealed_holds` (held or text-fault bills) are sealed too, as a hand-made or broken folder could hold them.
+    `at(bill)`: the time its seal and audit are stamped with (default ORDER_AT for every bill)."""
     P, T, X, _ = audit_folder(t); sh = shadow_module(); D = f'{t}/runo'; os.makedirs(D, exist_ok=True)
     table_rows(T, bills)
     open(f'{t}/bills.txt', 'w').write('\n'.join(bills) + '\n')
@@ -3062,7 +3063,7 @@ def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(
         else: dec[b] = {'bill': b, 'answer': 'rung 3', 'result': 'apply', 'held_by': None, 'decided_by': 'panel' if b.startswith('XX-SB') else 'readers', 'g0': {'kind': 'agree'},
                         'sampled': b not in unsampled}
     open(f'{D}/decisions.jsonl', 'w').write(''.join(json.dumps(d) + '\n' for d in dec.values()))
-    for b in sorted(b for b, d in dec.items() if (d['result'] == 'apply' and b not in unsampled and b not in unsealed_applied) or b in sealed_holds): order_seal(X, b, 'rung 4' if b in WRONG2 else 'rung 3', dec[b])
+    for b in sorted(b for b, d in dec.items() if (d['result'] == 'apply' and b not in unsampled and b not in unsealed_applied) or b in sealed_holds): order_seal(X, b, 'rung 4' if b in WRONG2 else 'rung 3', dec[b], at=at(b) if at else ORDER_AT)
     return P, T, X, D
 
 
@@ -3081,11 +3082,11 @@ def table_rows(T, bills):
 ORDER_AT = '2026-01-01T00:00:00Z'
 
 
-def order_seal(X, b, audit, dec=None):
+def order_seal(X, b, audit, dec=None, at=ORDER_AT):
     sh = shadow_module(); panel = b.startswith('XX-SB')
     os.makedirs(f'{X}/sealed/{b}'); json.dump(dec or {'answer': 'rung 3', 'result': 'apply', 'decided_by': 'panel' if panel else 'readers'}, open(f'{X}/sealed/{b}/decision.json', 'w'))
-    sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'before-switch-panel' if panel else 'before-switch', 'files': {}, 'at': ORDER_AT})
-    if audit: sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit, 'status': 'decided', 'why': 'w', 'at': ORDER_AT})
+    sh.append(X, {'kind': 'seal', 'bill': b, 'stratum': 'before-switch-panel' if panel else 'before-switch', 'files': {}, 'at': at})
+    if audit: sh.append(X, {'kind': 'audit', 'bill': b, 'answer': audit, 'status': 'decided', 'why': 'w', 'at': at})
 
 
 def drawn(seed, bills): return sorted(bills, key=lambda b: hashlib.sha256(f'{seed}{b}'.encode()).hexdigest())
@@ -3214,6 +3215,31 @@ def the_run_order_feeds_the_brake_and_the_panel_verdict(t):
     assert ck.panel_verdict(X) == 'PASSED', ck.panel_verdict(X)
     sh.append(X, {'kind': 'order-verdict-void', 'route': 'panel', 'verdict_at': 'x', 'why': 'w'})
     assert ck.panel_verdict(X) is None, 'a voided panel verdict no longer counts (review 3, item D)'
+
+
+@check
+def an_ordered_folder_brakes_on_run_order_places_not_audit_time(t):
+    """Decision 2026-12-21 (PR #2340): in a folder with a recorded run order the brake reads answered bills in run
+    order, the places score-order scores, never by audit time. brake() kept the last 20 answers by audit time, so two
+    misses at early places that were audited before 20 later right answers fell out of its window and the route never
+    braked, while the verdict said NOT PASSED. Repro: WRONG2 at places 10 and 15 of 22, audited a day before the rest.
+    A folder without a run order keeps the audit-time window: the same answers there do not brake."""
+    readers = [f'XX-HB-{200 + i}-2025' for i in range(20)] + list(WRONG2)
+    early = next(n for n in range(1, 10**6) if all([b for b in drawn(n, readers)].index(w) < 20 for w in WRONG2))
+    when = lambda b: '2026-01-01T00:00:00Z' if b in WRONG2 else '2026-01-02T00:00:00Z'
+    P, T, X, D = order_folder(t, early, readers, at=when)
+    q = run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    assert 'NOT PASSED (18/20)' in q.stdout, q.stdout
+    rows = list(csv.DictReader(open(f'{X}/answered.tsv'), delimiter='\t'))
+    late = sorted(rows, key=lambda r: r['answered_at'])[-20:]
+    assert len(rows) == 22 and not set(WRONG2) & {r['bill'] for r in late}, 'the tamper holds: by audit time both misses are outside the last 20'
+    assert 'BRAKE (readers)' in q.stdout, f'two misses in the first 20 places brake the route\n{q.stdout}'
+    ck = ck_module(); assert ck.brake(X, 'readers'), 'brake() reads the run order in an ordered folder'
+    # the same answers in a folder with no run order: the audit-time window, as before
+    U = f'{t}/unordered'; os.makedirs(U)
+    for f in ('answered.tsv', 'misses.tsv'): shutil.copy(f'{X}/{f}', f'{U}/{f}')
+    ex = json.load(open(f'{X}/exam.json')); ex.pop('order_seed'); ex.pop('run_order', None); json.dump(ex, open(f'{U}/exam.json', 'w'))
+    assert ck.brake(U, 'readers') is None, 'a folder without a run order keeps the audit-time window'
 
 
 @check
