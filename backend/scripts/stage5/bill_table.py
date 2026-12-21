@@ -6,6 +6,7 @@ usage: python3 -I bill_table.py check <table.json> [--store <source-store dir>] 
        python3 -I bill_table.py settle <table.json> (<bill id>... | --all) --answer "<the ruling, or the runner's words>"
                                 [--by readers|"Chris Andrews"|"Chris Cantrell"] [--quotes <dir>] [--rung <n|none> --deciding-words "…"]
                                 [--saved-root <dir>] [--checks <json>]   (--by checker needs --quotes and --checks)
+                                [--rulings <dir>] [--copies-checked "<why>"]   (a rung change: stale copies, below)
        python3 -I bill_table.py reopen <table.json> <bill id> --why "<the conflict>" --by checker
 Deciding words must be in the operative text (as printed, or as passed when it keeps the change marks) or, failing that, in the bill's own saved copy as it reads once passed
 (struck words dropped, added words kept; words_source). --saved-root is where saved_copy paths start (default ~/Documents/GitHub).
@@ -72,6 +73,12 @@ settle     closes a flag: moves `flag` to `question`, writes --answer to `answer
            `question`, `answered`, `settled_by` and `quotes` when a settled bill is settled again) are appended to the
            row's `history` list, with the date. A plain settle of a flag with no --rung adds no history.
            Without --rung the rung is not changed: when a runner's answer changes it, pass --rung.
+           A --rung that changes the rung first lists the stale copies of the old reading (lesson 2026-12-17 5-3):
+           every line of coder-notes.md beside the table or one folder below that names the bill and is not marked
+           SUPERSEDED, and every active ruling of the topic (--rulings, default the repo's) whose examples name it. Any
+           copy refuses the settle (exit 2, nothing written) until each is marked SUPERSEDED, or --copies-checked "<why
+           each still holds>" is passed (written to the row). --by checker never refuses: it writes the list to the
+           row's `stale_copies`.
            --by checker (decision checker spec 2026-12-16 §4.5): the checker settles an all-pass decision; --checks is
                       its gate record (a JSON object), written to the row's `checks`. The overturn lesson below fires
                       for a checker-settled row as for a reader-settled one.
@@ -97,6 +104,7 @@ from _against import act_for_bill
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STORE = os.path.normpath(os.path.join(HERE, '..', '..', 'data', 'source-store'))
+RULINGS = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'rulings'))
 USAGE = 'bill_table.py check|questions|join|settle|affected|votes|brief <table.json> [--ds <datasets dir> --state XX] [<bill id>... | --all] [--answer <text>] [--store <dir>] [--ids <file>] [--rungs 5] [--out <md>]'
 ANSWERED = re.compile(r'\[\s*(settled|answered|resolved|ruled)\b|\bas recommended\b', re.I)  # an answer note, not a question that mentions a ruling
 YES = {'yea', 'sponsor', 'author', 'signed'}
@@ -418,7 +426,27 @@ BY = ('runner', 'readers', 'checker', 'Chris Andrews', 'Chris Cantrell')
 CHRIS = ('Chris Andrews', 'Chris Cantrell')
 
 
-def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5, saved_root=None, checks=None):
+def stale_copies(table_path, bill, topic, rulings_dir):
+    """The copies of a bill's reading that a rung change leaves stale (lesson 2026-12-17 5-3: a coder-notes line older
+    than the new row blanked two people): coder-notes.md lines that name the bill and are not marked SUPERSEDED, and the
+    active rulings of the topic whose examples name it."""
+    import _precedent, blocked
+    key, out, d = bill.upper(), [], os.path.dirname(os.path.abspath(table_path))
+    names = lambda text: any(m.group(0).upper() == key for m in _precedent.KEY.finditer(text))
+    for f in sorted(glob.glob(os.path.join(d, 'coder-notes.md')) + glob.glob(os.path.join(d, '*', 'coder-notes.md'))):
+        for n, ln in enumerate(open(f, encoding='utf-8'), 1):
+            if 'SUPERSEDED' not in ln and names(ln): out.append(f'{f}:{n}: {ln.strip()[:160]}')
+    for f in sorted(glob.glob(os.path.join(rulings_dir, '*.md'))):
+        try: fm = blocked.front(f)
+        except blocked.Unreadable: continue
+        tp = fm.get('topics')
+        if fm.get('status') == 'active' and (tp == 'all' or (isinstance(tp, list) and topic in tp)) and names(_precedent.instance_text(f)):
+            out.append(f'ruling {fm["id"]} names it as an example ({f})')
+    return out
+
+
+def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, words=None, why=None, store=STORE, rungs=5, saved_root=None, checks=None,
+           table_path=None, rulings_dir=None, copies_checked=None):
     """Close the flags of `bills` (see the header). `rung` is the --rung text (None: not given). Exits 2, writing nothing,
     on any problem; returns the bills settled, the table changed in place."""
     import copy, datetime
@@ -448,6 +476,15 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
     if bad or not bills:
         for x in bad or ['no bill is flagged']: print(' ', x)
         sys.exit(2)
+    as_int = lambda x: None if x in (None, '') else int(x) if str(x).strip().isdigit() else x
+    copies = stale_copies(table_path, bills[0], table['topic_key'], rulings_dir or RULINGS) \
+        if rung is not None and table_path and as_int(rows[bills[0]].get('rung')) != new_rung else []
+    if copies:
+        print(f'{bills[0]}: the rung changes, and {len(copies)} copy(ies) of the old reading name the bill:')
+        for x in copies: print(' ', x)
+        if by != 'checker' and not (copies_checked or '').strip():
+            print('settle: mark each line SUPERSEDED (and fix or confirm each ruling example), or pass --copies-checked "<why each still holds>"; nothing written')
+            sys.exit(2)
     new = copy.deepcopy(rows); day = datetime.date.today().isoformat()
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')   # settled_at: close_state.py counts a run's reader-settled bills by it
     for b in bills:
@@ -463,6 +500,8 @@ def settle(table, bills, every, answer, by='runner', quotes=None, rung=None, wor
         else: r.pop('quotes', None)
         if checks is not None: r['checks'] = checks
         else: r.pop('checks', None)
+        r.pop('stale_copies', None); r.pop('copies_checked', None)
+        if copies: r.update({'stale_copies': copies} if by == 'checker' else {'copies_checked': copies_checked.strip()})
     if rung is not None:
         b = bills[0]
         p = check({'topic_key': table['topic_key'], 'bills': {b: new[b]}}, store, [], rungs, saved_root)
@@ -700,7 +739,8 @@ def main():
         before = copy.deepcopy(table['bills'])
         done = settle(table, positional(2, USAGE)[2:], every, opt('--answer', ''), by=opt('--by', 'runner'), quotes=opt('--quotes'),
                       rung=opt('--rung'), words=opt('--deciding-words'), why=opt('--why'), store=store, rungs=rungs, saved_root=opt('--saved-root'),
-                      checks=json.load(open(opt('--checks'))) if opt('--checks') else None)
+                      checks=json.load(open(opt('--checks'))) if opt('--checks') else None,
+                      table_path=path, rulings_dir=opt('--rulings'), copies_checked=opt('--copies-checked'))
         json.dump(table, open(path, 'w'), indent=1, ensure_ascii=False); open(path, 'a').write('\n')
         left = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
         print(f'settled {len(done)} bill(s); {left} still flagged')

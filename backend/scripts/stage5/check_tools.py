@@ -1529,6 +1529,38 @@ def settle_by_checker_writes_checks(t):
 
 
 @check
+def settle_rung_change_lists_stale_copies_and_refuses_until_checked(t):
+    """Lesson 2026-12-17 5-3: a rung change leaves the old reading in coder-notes.md lines and ruling examples (a stale
+    line blanked two people). `settle --rung` that changes the rung lists every copy that names the bill (beside the
+    table and one folder below; not a SUPERSEDED line, not another bill, not an inactive or other-topic ruling) and
+    refuses, writing nothing, until --copies-checked; the same rung, or a bill no copy names, settles as before.
+    --by checker never refuses: it writes the list to `stale_copies`."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t, flagged=()); RDIR = f'{t}/rulings'; os.makedirs(RDIR); os.makedirs(f'{S5}/xx')
+    open(f'{S5}/coder-notes.md', 'w').write('- Q1: XX-HB-3-2025 is no rung act.\n- SUPERSEDED 2026-12-17: XX-HB-3-2025 was rung 2.\n- XX-HB-33-2025 rung 1.\n')
+    open(f'{S5}/xx/coder-notes.md', 'w').write('- Xland: xx-hb-3-2025 reads as rung 3.\n')
+    for rid, status, topic in (('tp.fees', 'active', 'tp'), ('tp.old', 'replaced', 'tp'), ('other.fees', 'active', 'other')):
+        open(f'{RDIR}/{rid}.md', 'w').write(f"---\nid: {rid}\nkind: ladder\nscope:\n  topics:\n    - {topic}\ncoder_line: 'Fees set by rule are rung 3 (XX-HB-3-2025).'\nstatus: {status}\n---\n- body\n")
+    st = lambda b, rung, *a: run('bill_table.py', 'settle', T, b, '--answer', 'Chris: new rung.', '--by', 'Chris Andrews', '--rung', rung,
+                                 '--deciding-words', RD_TEXT[b][:12], '--store', S, '--rulings', RDIR, *a, ok=False)
+    before = open(T).read()
+    r = st('XX-HB-3-2025', '4')
+    assert r.returncode == 2 and open(T).read() == before and '3 copy(ies)' in r.stdout and 'nothing written' in r.stdout, r.stdout
+    assert 'Q1: XX-HB-3-2025' in r.stdout and 'Xland: xx-hb-3-2025' in r.stdout and 'ruling tp.fees' in r.stdout, r.stdout
+    assert 'was rung 2' not in r.stdout and 'XX-HB-33' not in r.stdout and 'tp.old' not in r.stdout and 'other.fees' not in r.stdout, r.stdout
+    r = st('XX-HB-3-2025', '3'); assert r.returncode == 0 and 'copy(ies)' not in r.stdout, r.stdout   # same rung: no change of reading
+    r = st('XX-HB-2-2025', '4'); assert r.returncode == 0 and 'copy(ies)' not in r.stdout, r.stdout   # no copy names it
+    r = st('XX-HB-3-2025', '4', '--copies-checked', 'Q1 and Xland marked in the next commit; tp.fees example moves.')
+    row = json.load(open(T))['bills']['XX-HB-3-2025']
+    assert r.returncode == 0 and row['rung'] == 4 and row['copies_checked'].startswith('Q1 and Xland'), (r.stdout, row)
+    D = f'{t}/run'; os.makedirs(f'{D}/XX-HB-3-2025'); json.dump({'g1': 'pass'}, open(f'{D}/XX-HB-3-2025/checks.json', 'w'))
+    tb = json.load(open(T)); tb['bills']['XX-HB-3-2025']['flag'] = 'Rung 4 or 5?'; json.dump(tb, open(T, 'w'))   # the checker settles flags only
+    r = run('bill_table.py', 'settle', T, 'XX-HB-3-2025', '--answer', 'checker: rung 5', '--by', 'checker', '--quotes', f'{D}/XX-HB-3-2025',
+            '--checks', f'{D}/XX-HB-3-2025/checks.json', '--rung', '5', '--deciding-words', RD_TEXT['XX-HB-3-2025'][:12], '--store', S, '--rulings', RDIR, ok=False)
+    row = json.load(open(T))['bills']['XX-HB-3-2025']
+    assert r.returncode == 0 and row['rung'] == 5 and len(row['stale_copies']) == 3 and 'copies_checked' not in row, (r.stdout, row)
+
+
+@check
 def settle_by_checker_needs_checks(t):
     os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/run'; os.makedirs(f'{D}/XX-HB-1-2025')
     before = open(T).read()
@@ -12035,6 +12067,29 @@ def rule_impact_warns_on_moved_seats_other_side_backers_and_gated_bills(t):
     assert q.returncode == 1 and '[other-side] XX-HB-6-2025: 3 of 3 seated backers' in q.stdout, q.stdout
     r = impact(t, S, {'XX-HB-7-2025': 3})
     assert '[gated] XX-HB-7-2025: 3 of 4 Yes acts are near-unanimous' in r.stdout, r.stdout
+
+
+@check
+def rule_impact_gates_a_sponsorship_of_a_near_unanimous_bill_and_leaves_out_dropped_people(t):
+    """Lesson 2026-12-16 5-3 (7): a sponsorship of a bill whose every vote finding is gated near-unanimous is gated like
+    the vote (stage5.sponsorship-near-unanimous), so a rung 2 seat with such a sponsorship at rung 4 is not two-sided.
+    A bill with no vote finding, or one ungated vote, is not gated. (3): a person a scope.tsv marks drop or close is left
+    out and counted; keep stays."""
+    people = {'a': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'sponsor', 'none')],
+              'c': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-3-2025', 'sponsor', 'none')],
+              'm': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-4-2025', 'sponsor', 'none')],
+              'v1': [('XX-HB-2-2025', 'yea', 'near-unanimous'), ('XX-HB-4-2025', 'yea', 'near-unanimous')],
+              'v2': [('XX-HB-2-2025', 'nay', 'near-unanimous'), ('XX-HB-4-2025', 'yea', 'none')],
+              'd': [('XX-HB-1-2025', 'yea', 'none')], 'k': [('XX-HB-1-2025', 'yea', 'none')]}
+    S = impact_fixture(t, people, {'XX-HB-1-2025': 2, 'XX-HB-2-2025': 4, 'XX-HB-3-2025': 4, 'XX-HB-4-2025': 4},
+                       {'a': 2, 'c': 'doesnt-fit', 'm': 'doesnt-fit', 'k': 2})
+    os.makedirs(f'{t}/s5/xx')
+    open(f'{t}/s5/xx/scope.tsv', 'w').write('politician_id\tname\toffice\tkind\tresult\tdecision\twhy\n'
+                                           'd\tD\to\tsitting\tlost\tdrop\tw\nk\tK\to\tsitting\twon\tkeep\tw\n')
+    p = impact(t, S, {'XX-HB-1-2025': 3}, '--out', f'{t}/run.json')
+    assert 'matches the code on file for 4/4' in p.stdout and '1 people left out (scope.tsv drop or close)' in p.stdout, p.stdout
+    got = {x['pid']: (x['before'], x['after']) for x in json.load(open(f'{t}/run.json'))['people']}
+    assert got == {'a': (2, 3), 'c': ('two-sided', 'two-sided'), 'm': ('two-sided', 'two-sided'), 'k': (2, 3)}, got
 
 
 @check
