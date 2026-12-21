@@ -14,7 +14,10 @@ prompts    for every bill still flagged in the table, writes <out>/<bill>/reader
            what is still flagged is what the rulings do not settle. Run the wave with `--add-dir <out>`.
            Each prompt holds the ladder (<stage5>/coder-config.json), the coder sheet's {all} sections and the unit's
            own ({state:xx}, or {federal} for us), the bill's id and title, its official long title from the head of its
-           saved copy (official_title, D47 2026-12-20; "(not found ...)" when there is none), its operative text (or the saved summary,
+           saved copy (official_title, D47 2026-12-20; "(not found ...)" when there is none), the earliest act on file (act_date,
+           D61 2026-12-21: a vote, sponsorship, signature or veto in the store's findings or a roll call in the instrument, a
+           prime sponsor's sponsorship dated by the bill's filing from --ds/--dates; then the days with votes; "(no dated act
+           on file)" when there is none), its operative text (or the saved summary,
            said as such), the saved copy of the whole bill (provenance.saved_copy, relative to --saved-root, default
            ~/Documents/GitHub; one legend for every source, struck words as [-...-] and added words as {+...+} (W1
            2026-12-18): HTML marks and California's blue italics; a PDF's drawn marks from <pdf>.marks.json (pdf_marks,
@@ -863,6 +866,68 @@ def official_title(text):
     return title
 
 
+FILED_FROM = {'texts': 'its first dated text', 'history-first-action': 'its first recorded action', '--dates': 'its date on file'}
+NO_ACT_DATE = '(no dated act on file)'
+ACT_VOTE, ACT_SPONSOR, ACT_OTHER = {'yea', 'nay'}, {'sponsor', 'author'}, {'signed', 'vetoed'}
+PRIME = ('prime sponsor', 'author sponsor')   # a findings motion that opens so is the bill's prime sponsor (co sponsor lines name "prime" later)
+
+
+def act_index(store, bills):
+    """{bill: [finding]} for `bills`: every record finding in <store>/findings whose act is a vote, a sponsorship, a
+    signature or a veto (abstentions and "other" are not acts on the bill), on any topic. Read once per run."""
+    want, out = set(bills), {}
+    for fp in sorted(glob.glob(os.path.join(store, 'findings', '*.json'))):
+        try: fs = json.load(open(fp)).get('findings') or []
+        except (OSError, ValueError): continue
+        for f in fs:
+            if f.get('kind') == 'record' and f.get('instrument_id') in want and (f.get('act') or '').lower() in ACT_VOTE | ACT_SPONSOR | ACT_OTHER:
+                out.setdefault(f['instrument_id'], []).append(f)
+    return out
+
+
+def act_date(bill, inst, ds, dates, acts=()):
+    """(earliest day or None, the prompt's act-date line value): the earliest act on file. Acts are the bill's record
+    findings (`acts`, from act_index: the people we track, each act with its date and precision) and the roll calls in
+    its instrument (votes[].date). A prime sponsor's sponsorship dated only to a year or month (the store's sponsor
+    lists carry no day: the year is the bill id's, and a two-year session files a bill in the year before or after it,
+    TN-SB-1830-2023 on 2024-01-23, HI-SB-416-2024 on 2023-01-20) takes the bill's filing date when that falls within a
+    year of it (cited_law.bill_date_source: its first dated text in the LegiScan dataset under --ds, its first action,
+    or its --dates row); a co-sponsor's never does (co-sponsors join later: TN-HB-1018-2022's three were added
+    2022-04-18). An act still dated only to a period that could come before the earliest day is said so, unless that
+    day is the filing (no act comes before it). Then the days with votes on file. D61 (2026-12-21):
+    TN-SB-890-2021 was filed and sponsored 2021-02-10, before Tennessee's permitless carry took effect (2021-07-01),
+    but its only saved copy is the 2022 chaptered act; with no date in the prompt the readers read it as a 2022 bill,
+    under the optional permit (ruling gun-policy.s5-optional-permit-act-date decides by the date of the act)."""
+    import cited_law
+    filed, src = cited_law.bill_date_source(bill, ds, dates)
+    day, coarse, vote_days = [], [], set()
+    for v in inst.get('votes') or []:
+        if isinstance(v, dict) and cited_law.real_date(v.get('date')):
+            d = str(v['date']).strip(); day.append((d, 'a vote')); vote_days.add(d)
+    for f in acts or ():
+        act, d = (f.get('act') or '').lower(), str(f.get('date') or '').strip()
+        kind = 'a vote' if act in ACT_VOTE else 'a sponsorship' if act in ACT_SPONSOR else f'a {"signature" if act == "signed" else "veto"}'
+        if cited_law.real_date(d):
+            day.append((d, kind))
+            if act in ACT_VOTE: vote_days.add(d)
+        elif re.fullmatch(r'\d{4}(?:-\d{2})?', d):
+            prime = (f.get('motion') or '').strip().lower().startswith(PRIME)   # the store writes "prime sponsor, sponsor list (prime / co-sponsor)"
+            if act in ACT_SPONSOR and prime and filed and abs(int(filed[:4]) - int(d[:4])) <= 1:   # the store's year is the bill id's: one session can span two
+                day.append((filed, f"a sponsorship (the prime sponsor's, dated by the bill's filing: {FILED_FROM.get(src, 'its date on file')})"))
+            else: coarse.append((d, kind))
+    first = min(day)[0] if day else None
+    if first:
+        kinds = {k for d, k in day if d == first}
+        what = ' / '.join(sorted(k for k in kinds if not any(o != k and o.startswith(k + ' ') for o in kinds)))   # "a sponsorship" inside "a sponsorship (the prime sponsor's ...)" is one (KY-HB-45-2020)
+    early = [] if first and first == filed else sorted({(d, k) for d, k in coarse if not first or d < first[:len(d)] or first.startswith(d)})   # no act comes before the filing
+    if not first and not early: return None, NO_ACT_DATE
+    note = '; '.join(f'{k} on file is dated only to {d}' for d, k in early)
+    vd = sorted(vote_days)
+    tail = 'none' if not vd else f'on 1 day, {vd[0]}' if len(vd) == 1 else f'on {len(vd)} days, from {vd[0]} to {vd[-1]}'
+    head = f'{first}, {what}' + (f'; {note}' if note else '') if first else f'no act on file is dated to the day; {note}'
+    return first, f'{head}. Votes on file: {tail}.'
+
+
 LEGEND_LINE = re.compile(r'(?i)\bCODING:|words (?:\W*\w+\W*){0,2}are (?:deletions|additions)|\bindicates? (?:new|deleted|matter)|\b(?:underscores|overstrikes)\W*\s+indicate')
 
 
@@ -1423,6 +1488,7 @@ def prompts():
     ds, dates = opt('--ds'), opt('--dates')
     try: statuses = prior_law_status(store)
     except ValueError as e: die(f'{e}. Nothing written.')
+    acts = act_index(store, flagged)   # D61: the dated acts on file, for the act-date line
     for b in flagged:
         row, inst = table['bills'][b], json.load(open(paths[b]))
         rosters, ids, names = people(S, inst)
@@ -1444,6 +1510,7 @@ def prompts():
         # D47: the official long title, from the head of the uncut copy (the cut may leave the head out); never a companion's
         long_title = official_title(_whole_copy(inst, b, opt('--saved-root'))[0]) if whole is not None and not label else ''
         vals['OFFICIAL_TITLE'] = scrub(long_title) if long_title else "(not found at the head of a saved copy of this bill)"
+        vals['ACT_DATE'] = act_date(b, inst, ds, dates, acts.get(b))[1]   # D61: the date the ruling on acts reads (TN-SB-890-2021 class)
         stats = {}
         cited, open_keys = cited_block(b, inst, store, ds, dates, xx, opt('--saved-root'), paths[b], stats=stats)
         if open_keys: unlooked.append(f'cited law not looked up for {b}: {", ".join(open_keys)}. Run cited_law.py needs / locate / prove first.')
@@ -1459,7 +1526,7 @@ def prompts():
         texts[2] = fill(reorder_template(T), {**vals, 'RULINGS': r2, 'OUT': os.path.join(out, b, 'reader-2.json')})
         why = (row.get('why') or '').strip()
         # the bill may be named only in its own section (id, title, text, the file to write): render without those
-        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'OFFICIAL_TITLE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
+        rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'OFFICIAL_TITLE': '', 'ACT_DATE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
         if pat.search(rest): faults.append(f'{b}: the bill is still named outside its own section ("{pat.search(rest).group(0)}")')
         # the template is ours and names no one: only what was filled in can hold a person (replay 2026-12-16: a
         # surname-only member "Read" matched the heading "# Read one bill" and refused MS-HB-786-2016)

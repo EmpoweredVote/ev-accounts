@@ -6,10 +6,12 @@ can open nothing but what is below: never the bill table, the store, the roster 
 Blindness: this prompt never holds a person (id or name), the other reader's answer, or the table author's guess
 (`why`, the proposed rung, `deciding_words`, and the flag's own words: {{QUESTION}} is one fixed line chosen by the
 flag's category). `bill_readers.py` refuses to write a prompt that holds a person or the `why`.
-Slots: {{TOPIC_KEY}} {{LADDER_TEXT}} {{RUNGS}} {{RULINGS}} {{BILL_ID}} {{QUESTION}} {{TEXT_KIND}} {{TITLE}} {{OFFICIAL_TITLE}} {{TEXT}} {{FULL_KIND}}
+Slots: {{TOPIC_KEY}} {{LADDER_TEXT}} {{RUNGS}} {{RULINGS}} {{BILL_ID}} {{QUESTION}} {{TEXT_KIND}} {{TITLE}} {{OFFICIAL_TITLE}} {{ACT_DATE}} {{TEXT}} {{FULL_KIND}}
 {{FULL}} {{CITED}} {{OUT}}. {{FULL}} is the saved copy of the whole bill, change marks kept where the copy has them (second
 calibration, 2026-12-12: the stored excerpt often lacked what decided the answer). {{OFFICIAL_TITLE}} is the bill's long title from the head of
-its saved copy (D47, 2026-12-20: the store holds only LegiScan's short title). {{CITED}} is the wording, from before
+its saved copy (D47, 2026-12-20: the store holds only LegiScan's short title). {{ACT_DATE}} is the earliest act on file (a vote, sponsorship,
+signature or veto; a prime sponsor's sponsorship is dated by the bill's filing), then the days with votes (D61, 2026-12-21:
+TN-SB-890-2021's only copy is its 2022 chaptered act, filed and sponsored 2021-02-10). {{CITED}} is the wording, from before
 the bill, of each section the bill repeals or deletes, proven by `cited_law.py prove`, or "not found", or "(none)" when
 the bill repeals nothing (cited-law spec 2026-12-15, step 5). `bill_readers.py` refuses to write a prompt for a bill
 whose cited sections were not looked up.
@@ -37,6 +39,7 @@ alone. When the bill's parts move both ways, apply any ruling above on bills tha
 - Bill: {{BILL_ID}}
 - Title: {{TITLE}}
 - Official title, from the head of the bill's text: {{OFFICIAL_TITLE}}
+- Earliest act on file (a sponsorship, a vote, a signature or a veto): {{ACT_DATE}}
 - Why it was sent to you: {{QUESTION}} (The bill table's own words are not shown, so that you read the bill fresh.)
 
 {{TEXT_KIND}}

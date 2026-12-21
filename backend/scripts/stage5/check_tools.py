@@ -3850,6 +3850,81 @@ def bill_readers_cut_keeps_repealers_and_the_prompt_shows_the_official_title(t):
         assert ' 6 ' not in line and 'BE IT ENACTED' not in line and line.rstrip().endswith('competency licenses.'), line
 
 
+ACT_LINE = "- Earliest act on file (a sponsorship, a vote, a signature or a veto): "
+
+
+def _act_fixture(t, ds_texts=('2025-02-10', '2026-05-06'), motion='prime sponsor, sponsor list (prime / co-sponsor)'):
+    """readers_fixture shaped like TN-SB-890-2021: XX-HB-1-2025's prime sponsor (findings: sponsor, dated only to the
+    year, as every store sponsor list is) and one recorded vote a year later (2026-03-22, in the instrument and in
+    findings); the LegiScan dataset file under <t>/ds dates its first text (the filing) `ds_texts[0]`. Returns
+    (P, S, T, ds)."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t)
+    (pa, _), (pb, _) = RD_PEOPLE
+    f = f'{S}/findings/{pa}.json'; d = json.load(open(f))
+    for x in d['findings']:
+        if x['instrument_id'] == 'XX-HB-1-2025': x.update(act='sponsor', date='2025', date_precision='year', motion=motion)
+    json.dump(d, open(f, 'w'))
+    f = f'{S}/findings/{pb}.json'; d = json.load(open(f))
+    for x in d['findings']:
+        if x['instrument_id'] == 'XX-HB-1-2025': x.update(date='2026-04-02', date_precision='day')   # a vote day the instrument lacks
+    d['findings'].append({'id': f'{pb}-co', 'kind': 'record', 'instrument_id': 'XX-HB-1-2025', 'act': 'sponsor', 'topic_keys': ['tp'],
+                          'gate_by_topic': {'tp': 'none'}, 'date': '2025', 'date_precision': 'year', 'motion': 'co sponsor, sponsor list (prime / co-sponsor)'})
+    json.dump(d, open(f, 'w'))
+    f = f'{S}/instruments/state-xx/XX-HB-1-2025.json'; d = json.load(open(f)); d['votes'][0]['date'] = '2026-03-22'; json.dump(d, open(f, 'w'))
+    ds = f'{t}/ds'; os.makedirs(f'{ds}/XX-9/XX/2025-2026_Regular/bill')
+    json.dump({'bill': {'bill_number': 'HB1', 'session': {'year_start': 2025, 'year_end': 2026, 'special': 0},
+                        'texts': [{'date': x, 'type': 'Draft'} for x in ds_texts]}}, open(f'{ds}/XX-9/XX/2025-2026_Regular/bill/HB1.json', 'w'))
+    return P, S, T, ds
+
+
+@check
+def bill_readers_prompt_and_judge_show_the_earliest_act_on_file(t):
+    """D61 (2026-12-21): TN-SB-890-2021's only counted act is its prime sponsor's sponsorship, filed 2021-02-10, before
+    Tennessee's permitless carry took effect (2021-07-01); its only saved copy is the 2022 chaptered act, and the prompt
+    held no date, so the readers read it as a 2022 bill under the optional permit (ruling
+    gun-policy.s5-optional-permit-act-date decides by the date of the act). Now the bill section holds the earliest act
+    on file, under the official title, in both reader prompts and in the panel judge's prompt (built from reader-1):
+    the prime sponsor's sponsorship, dated only to the year in the store, takes the bill's filing date from its dataset
+    file, and the year-only co-sponsorship is not named (nothing comes before the filing); each vote source shows (a
+    roll call only in the instrument, a vote only in findings). Data tampers (one each): the dataset's first text dated
+    later (the line follows the data, not a constant); a filing three years from the sponsorship's year (outside the
+    one-year bound, so the year-only sponsorship is named); the sponsor a co-sponsor (co-sponsors join later, so the
+    filing never dates them: TN-HB-1018-2022). A bill with no dated act says so. Code tampers watched failing (PR
+    #2329): the bound widened to 99 years; the filing rule for year-only notes removed; either vote source dropped."""
+    import importlib
+    def line_of(D, b, n=1):
+        p = open(f'{D}/{b}/reader-{n}.md').read()
+        return p, next((l for l in p.splitlines() if l.startswith('- Earliest act on file')), None)
+    P, S, T, ds = _act_fixture(f'{t}/good')
+    D = f'{t}/good/readers'
+    run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--ds', ds)
+    p1, l1 = line_of(D, 'XX-HB-1-2025')
+    assert l1, ('the act date is absent from the reader prompt', p1.split('## The bill', 1)[-1][:600])
+    want = ACT_LINE + "2025-02-10, a sponsorship (the prime sponsor's, dated by the bill's filing: its first dated text). Votes on file: on 2 days, from 2026-03-22 to 2026-04-02."
+    assert l1 == want, l1
+    lines = p1.splitlines(); assert lines[lines.index(l1) - 1].startswith('- Official title'), 'the act date is not under the official title'
+    p2, l2 = line_of(D, 'XX-HB-1-2025', 2)
+    assert l2 == want, ('reader 2', l2)
+    sys.path.insert(0, TOOLS); panel = importlib.import_module('_panel'); importlib.reload(panel); sys.path.remove(TOOLS)
+    j = panel.judge_prompt(p1, [('reader 1', 'rung 3', 'x'), ('reader 2', 'no rung', 'y')], '/o/judge-1.json')
+    assert want in j.splitlines(), 'the judge prompt lacks the act date'
+    _, none = line_of(D, 'XX-HB-2-2025')
+    assert none == ACT_LINE + '(no dated act on file)', none
+    for tag, kw, expect in (('later-filing', {'ds_texts': ('2025-09-01', '2026-05-06')},
+                             ACT_LINE + "2025-09-01, a sponsorship (the prime sponsor's, dated by the bill's filing: its first dated text). Votes on file: on 2 days, from 2026-03-22 to 2026-04-02."),
+                            ('filing-years-off', {'ds_texts': ('2022-01-10', '2026-05-06')},
+                             ACT_LINE + '2026-03-22, a vote; a sponsorship on file is dated only to 2025. Votes on file: on 2 days, from 2026-03-22 to 2026-04-02.'),
+                            ('co-sponsor', {'motion': 'co sponsor, sponsor list (prime / co-sponsor)'},
+                             ACT_LINE + '2026-03-22, a vote; a sponsorship on file is dated only to 2025. Votes on file: on 2 days, from 2026-03-22 to 2026-04-02.')):
+        P, S, T, ds = _act_fixture(f'{t}/{tag}', **kw)
+        assert (json.load(open(f'{ds}/XX-9/XX/2025-2026_Regular/bill/HB1.json'))['bill']['texts'][0]['date'] != '2025-02-10'
+                or 'co sponsor' in open(f'{S}/findings/{RD_PEOPLE[0][0]}.json').read()), ('the tamper did not apply', tag)
+        D = f'{t}/{tag}/readers'
+        run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', D, '--store', S, '--ds', ds)
+        got = line_of(D, 'XX-HB-1-2025')[1]
+        assert got == expect, (tag, got)
+
+
 @check
 def bill_readers_repeal_clauses_are_read_in_every_shape_and_never_collapsed(t):
     """D47 (2026-12-20): the shapes of repeal clause found in the gun-policy store (prompt-cut-reach-2026-12-20), each read
