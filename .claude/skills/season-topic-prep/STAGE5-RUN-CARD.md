@@ -59,6 +59,7 @@ A topic with no control groups (no skip rule) runs 1 search, 2 code, 3 check ins
 | 10 | 3 / 4 search | the import refused search files | Fix the file or brief the person again; import; `--from 4`. |
 | 4 | 6 adopt | a control person changed | Search and code the people in `reopened.tsv`; run adopt again; a report line. No stop. |
 | 4 | 7 check | the early check is over its bar | A ladder proposal with the split, the themes and one recommendation. The topic's coding and writes wait; searching goes on. |
+| 4 / 5 | ladder health (STAGE5.md §5a, after every batch) | a ruled bar (4) or only a proposed bar (5) | The proposal file and a `decision` item are filed (`--file`). 4: coding and writes wait, as the early check. 5: coding goes on; Chris rules the proposed bars. |
 | 4 | any coding step | topic waits on <id> | Searching is done; write the hand-over and end the leg (`DONE B`). |
 | 0 | end | nothing waiting | Bills the searchers named with no stored bill, then the write (`run_recipe.py <batch>`). |
 
