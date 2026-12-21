@@ -134,6 +134,157 @@ def words_source(inst, bid, words, saved_root=None):
     return None, missing
 
 
+# ---- the checker's quote step GQ (Claude only, D83; rules D89, D91) ----
+# A quote is split into pieces at an ellipsis ("...", "…", "[…]", "[...]", Mississippi's "* * *"); the pieces may come
+# in any order (a cited clause can quote two places: D91a). Matching is token by token on both sides: a whitespace-
+# separated chunk loses its outer punctuation; a chunk with a digit is one token matched exactly, inner punctuation
+# included ("$1.000" is not "$1,000", "922-g-4" is not "922(g)(4)"); any other chunk splits into its runs of letters, so
+# case and quote styles (‘ ’ “ ”) fold. The bill text may carry one stray LOWERCASE lone letter between two of the
+# quote's words (a PDF's strike letter: ND-HB-1163-2019 "guilty of r an infraction"), never "a" or "i" and never a
+# letter that is a word of the quote: "class felony" does not match "class C felony" (D91d). A piece counts toward the
+# anchor at QUOTE_MIN_WORDS tokens and QUOTE_MIN_CHARS characters: a shorter run ("the department shall") is found in
+# nearly any bill by chance, so it proves nothing.
+QUOTE_MIN_WORDS, QUOTE_MIN_CHARS = 4, 20
+ELLIPSIS = re.compile(r'\s*(?:\.\.\.|…|\[…\]|\[\s*\.\.\.\s*\]|\*\s*\*\s*\*)\s*')
+# a PDF's printed line numbers (at a line start, or alone on a line) and Tennessee-style page headers ("hb0040 000506 -2-")
+_PAGE_HEAD = re.compile(r'(?i)\b[a-z]{1,4}\d{2,6}\s+\d{4,8}\s+-\s*\d{1,3}\s*-')
+# Ohio's page head: "H. B. No. 382 Page 24" (or "Sub. S. B. No. 7 Page 3") and the version line under it
+_OH_HEAD = re.compile(r'(?mi)^[ \t]*(?:(?:Sub|Am)\.[ \t]*)*[HS]\.[ \t]*[BJR]\.[ \t]*No\.[ \t]*\d+[ \t]+Page[ \t]+\d+[ \t]*\n'
+                      r'(?:[ \t]*As (?:Introduced|Passed by the (?:House|Senate)|Reported by the [^\n]{0,80}|Enrolled|Adopted by [^\n]{0,80})[ \t]*$)?')
+_MARKED = re.compile(r'\{\+|\+\}|\[-|-\]')
+# The enacted official title (D91b) counts as an anchor; a staff summary never does. Per state, from the head of the
+# saved copy (bill_readers.official_title, uncut): Utah's LONG TITLE is a General Description and Highlighted
+# Provisions, a staff summary: no title. Everywhere else the title runs to the first summary marker (Colorado's "Bill
+# Summary", Nevada's and California's "Legislative Counsel's Digest", any "digest", "synopsis", "summary", "highlighted
+# provisions", "general description") and must open as a title does ("AN ACT", "A BILL", "To amend ...", "CONCERNING",
+# "Relating to"); anything else is treated as a summary (when in doubt, not title).
+NO_TITLE_STATES = {'UT'}
+_SUMMARY_MARK = re.compile(r'(?i)\b(?:legislative\s+counsel\W{0,2}s?\s+digest|bill\s+summary|summary|digest|synopsis|'
+                           r'highlighted\s+provisions|general\s+description)\b')
+_TITLE_OPEN = re.compile(r'(?i)^\s*(?:\d+\s+)?(?:A\s+BILL\b|AN\s+ACT\b|To\s+[a-z]+\b|CONCERNING\b|Relating\s+to\b)')
+
+
+def unpdf(text):
+    """The text less printed line numbers and page headers (each is a line-layout fact, not the bill's words)."""
+    t = _PAGE_HEAD.sub(' ', text or '')
+    t = _OH_HEAD.sub(' ', t)
+    t = re.sub(r'(?m)^[ \t]*\d{1,4}[ \t]*$', ' ', t)                 # a numbered empty line
+    t = re.sub(r'(?m)^([ \t]*)\d{1,4}[ \t]+(?=\S)', r'\1', t)       # a number at the line start
+    return re.sub(r'(?m)(?<=\S)[ \t]+\d{1,4}[ \t]*$', '', t)          # a number at the line end (Ohio)
+
+
+def state_marks(bid, text):
+    """A state's own deletion style as [-...-] marks, so as_passed drops it: Washington ((deleted)), Oregon [deleted]
+    (not a [-mark-] or an ellipsis); Mississippi's "* * *" (where struck words were) becomes a space."""
+    t = re.sub(r'\*\s*\*\s*\*', ' ', text or '')
+    st = (bid or '')[:3]
+    if st == 'WA-': t = re.sub(r'(?s)\(\((.*?)\)\)', lambda m: '[-' + m.group(1) + '-]', t)
+    if st == 'OR-': t = re.sub(r'\[(?![-\[…])(?!\s*\.\.\.)([^\[\]]*)\]', lambda m: '[-' + m.group(1) + '-]', t)
+    return t
+
+
+def enacted_title(bid, whole):
+    """The bill's enacted official title from its saved copy, or '' (see NO_TITLE_STATES above)."""
+    import bill_readers
+    if not whole or (bid or '')[:2] in NO_TITLE_STATES: return ''
+    keep = bill_readers.TITLE_HEAD, bill_readers.TITLE_TAIL
+    try:
+        bill_readers.TITLE_HEAD = bill_readers.TITLE_TAIL = 10 ** 9   # whole, not the prompt's cut
+        t = bill_readers.official_title(whole)
+    finally: bill_readers.TITLE_HEAD, bill_readers.TITLE_TAIL = keep
+    m = _SUMMARY_MARK.search(t)
+    if m: t = t[:m.start()]
+    return t if _TITLE_OPEN.match(t) else ''
+
+
+def _toks(s, case=False):
+    """Tokens (see above); `case` keeps a lone letter's case (bill text, for the stray-letter rule)."""
+    out = []
+    for chunk in (s or '').split():
+        c = re.sub(r'^[^0-9A-Za-z]+|[^0-9A-Za-z]+$', '', chunk)
+        if not c: continue
+        if re.search(r'\d', c): out.append(c.lower()); continue
+        out += [w if case and len(w) == 1 else w.lower() for w in re.findall(r'[A-Za-z]+', c)]
+    return out
+
+
+def _hays(texts):
+    """' t1 t2 ... ' token strings of each text, with and without the PDF line layout removed (lone letters keep case)."""
+    out = []
+    for t in texts:
+        if not t: continue
+        for v in (t, unpdf(t)):
+            h = ' ' + ' '.join(_toks(v, case=True)) + ' '
+            if h.strip() and h not in out: out.append(h)
+    return out
+
+
+def _piece_re(words, quote_words):
+    """A piece as a pattern over a hay string: a lone letter of the piece in either case; one stray lowercase letter
+    of the bill allowed between two words, not "a", "i" or a lone-letter word of the quote."""
+    stray = ''.join(sorted(set('bcdefghjklmnopqrstuvwxyz') - {w for w in quote_words if len(w) == 1}))
+    tok = lambda w: f'[{w}{w.upper()}]' if len(w) == 1 and w.isalpha() else re.escape(w)
+    gap = f' (?:[{stray}] )?' if stray else ' '
+    # a piece may start inside a subsection chain: "(1) Except ..." quotes "(b)(1) Except ..." (TN-SB-1989-2023, W5)
+    first = (r'(?:\S*\)\()?' if re.search(r'\d', words[0]) else '') + tok(words[0])
+    return re.compile(' ' + gap.join([first] + [tok(w) for w in words[1:]]) + ' ')
+
+
+def _passed(texts):
+    """Each text as passed (struck words and the state's deletion style dropped), also with line numbers out first."""
+    return [as_passed(t) for t in texts if t] + [as_passed(unpdf(t)) for t in texts if t]
+
+
+def quote_check(inst, bid, quote, saved_root=None):
+    """GQ's reading of one quote: {'pieces', 'long', 'found', 'anchored', 'operative', 'all_operative', 'why'}.
+    found: every piece is in the bill's text OUTSIDE struck words (its operative text or its saved copy whole, title and
+    summary included, as passed); a piece made only of struck words is not found (D91d). anchored (the standard rule,
+    D91b): a long-enough piece is in the operative text as passed (the saved copy from its enacting clause on) or in the
+    enacted official title (enacted_title; never a staff summary). operative: a long-enough piece is in the operative
+    text. all_operative: every long-enough piece is (the strict design rule, --gq strict)."""
+    import bill_readers
+    pieces = [x for x in ELLIPSIS.split(quote or '') if _toks(x)]
+    out = {'pieces': len(pieces), 'long': False, 'found': False, 'anchored': False, 'operative': False, 'all_operative': False, 'why': None}
+    if not pieces: out['why'] = 'an empty quote (or only "...")'; return out
+    qw = _toks(quote)
+    words = [_toks(as_passed(state_marks(bid, x))) for x in pieces]
+    pats = [_piece_re(w, qw) if w else None for w in words]
+    long_ = [len(w) >= QUOTE_MIN_WORDS and len(' '.join(w)) >= QUOTE_MIN_CHARS for w in words]
+    out['long'] = any(long_)
+    op = state_marks(bid, inst.get('operative_text') or '')
+    whole, _, label = bill_readers.full_copy(inst, bid, saved_root)
+    whole = state_marks(bid, whole) if whole and not label else ''
+    body = ''
+    if whole:
+        m = bill_readers.ENACTING.search(whole)
+        if m: body = whole[m.start():]
+        else:
+            t = bill_readers.official_title(whole)
+            body = re.sub(r'\s+', ' ', whole).replace(re.sub(r'\s+', ' ', t), ' ', 1) if t else whole
+    own, ops, title = _hays(_passed([op, whole])), _hays(_passed([op, body])), _hays(_passed([enacted_title(bid, whole)]))
+    hit = lambda p, hays: p is not None and any(p.search(h) for h in hays)
+    found = [hit(p, own) for p in pats]
+    opr = [lg and hit(p, ops) for p, lg in zip(pats, long_)]
+    ttl = [lg and hit(p, title) for p, lg in zip(pats, long_)]
+    out['found'] = all(found)
+    out['operative'] = any(opr)
+    out['anchored'] = any(o or t for o, t in zip(opr, ttl))
+    out['all_operative'] = out['long'] and all(o for o, lg in zip(opr, long_) if lg)
+    miss = [p for p, f in zip(pieces, found) if not f]
+    if miss: out['why'] = 'a piece is not in the bill\'s text outside struck words: "' + re.sub(r'\s+', ' ', miss[0]).strip()[:80] + '"'
+    elif not out['long']: out['why'] = f'no piece of the quote is {QUOTE_MIN_WORDS}+ words: too short to check'
+    elif not out['anchored']: out['why'] = 'no piece is in the operative text or the enacted title (only in a summary or prior text)'
+    return out
+
+
+def quote_in_operative(inst, bid, quote, saved_root=None):
+    """None when the quote passes the strict design rule (found, every long piece operative), else why."""
+    r = quote_check(inst, bid, quote, saved_root)
+    if r['why']: return r['why'] + ': "' + re.sub(r'\s+', ' ', quote or '').strip()[:120] + '"'
+    if not r['all_operative']: return 'a piece of the quote is not in the operative text (strict rule): "' + re.sub(r'\s+', ' ', quote).strip()[:120] + '"'
+    return None
+
+
 def instrument_paths(store):
     return {os.path.basename(p)[:-5]: p for p in glob.glob(os.path.join(store, 'instruments', '*', '*.json'))}
 

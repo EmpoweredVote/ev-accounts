@@ -5,7 +5,8 @@ ask() sends one chat request: temperature 0, a fixed seed, a JSON schema for the
 around the JSON object; an answer outside the reader values, a reply with no JSON, or an HTTP error after one retry
 (429 and 5xx) comes back with `answer` None and `error` set: the checker holds the bill. Token use is read from the
 response's `usage`. The key comes from OPENROUTER_API_KEY, else backend/.env; it is never printed or returned.
-OPENROUTER_BASE_URL overrides the endpoint (check_tools.py points it at a local stand-in).
+OPENROUTER_BASE_URL overrides the endpoint (check_tools.py points it at a local stand-in). Every ask() is refused
+(Refused) unless EV_ALLOW_OPENROUTER=1 (D89: Chris stopped all outside spend).
 """
 import json, os, re, sys, time, urllib.error, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
@@ -27,6 +28,16 @@ SCHEMA = {'name': 'bill_answer', 'strict': True, 'schema': {
 
 class NoKey(Exception):
     pass
+
+
+class Refused(RuntimeError):
+    """D83/D89: Chris stopped all outside spend; no call goes to OpenRouter unless EV_ALLOW_OPENROUTER=1."""
+
+
+def allowed(environ=None):
+    environ = os.environ if environ is None else environ
+    if environ.get('EV_ALLOW_OPENROUTER') != '1':
+        raise Refused('OpenRouter calls are off (Chris 2026-12-21, D83/D89): set EV_ALLOW_OPENROUTER=1 only on his say-so')
 
 
 def key(env_file=ENV_FILE, environ=None):
@@ -57,6 +68,7 @@ def _json_in(text):
 
 
 def ask(prompt, model, seed, api_key, base=None, bill=None, rungs=5, wait=5, timeout=600):
+    allowed()   # before anything is built or sent
     import bill_readers as br
     base = (base or os.environ.get('OPENROUTER_BASE_URL') or BASE).rstrip('/')
     body = json.dumps({'model': model, 'temperature': 0, 'seed': seed, 'max_tokens': MAX_TOKENS, 'messages': [{'role': 'user', 'content': prompt}],
