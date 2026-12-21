@@ -3050,6 +3050,7 @@ def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(
     and every applied bill sealed and audited in alphabetical order, as one `spot seal` call does. WRONG2 audit wrong.
     `sealed_holds` (held or text-fault bills) are sealed too, as a hand-made or broken folder could hold them."""
     P, T, X, _ = audit_folder(t); sh = shadow_module(); D = f'{t}/runo'; os.makedirs(D, exist_ok=True)
+    table_rows(T, bills)
     open(f'{t}/bills.txt', 'w').write('\n'.join(bills) + '\n')
     q = run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', X, '--dir', D, '--seed', str(seed), '--bills', f'{t}/bills.txt', ok=False)
     assert q.returncode == 0, (q.stdout, q.stderr)
@@ -3063,6 +3064,13 @@ def order_folder(t, seed, bills, held=(), fault=(), undecided=(), sealed_holds=(
     open(f'{D}/decisions.jsonl', 'w').write(''.join(json.dumps(d) + '\n' for d in dec.values()))
     for b in sorted(b for b, d in dec.items() if (d['result'] == 'apply' and b not in unsampled) or b in sealed_holds): order_seal(X, b, 'rung 4' if b in WRONG2 else 'rung 3', dec[b])
     return P, T, X, D
+
+
+def table_rows(T, bills):
+    """Settled rows for `bills` in the fixture's bill table: spot order places only bills a table holds."""
+    tb = json.load(open(T))
+    for b in bills: tb['bills'].setdefault(b, {'rung': 3, 'flag': '', 'why': 'w'})
+    json.dump(tb, open(T, 'w'))
 
 
 def order_seal(X, b, audit, dec=None):
@@ -3119,7 +3127,18 @@ def the_run_order_decides_the_first_20_per_route(t):
     q = od('--bills', lst('XX-HB-302-2025')); assert q.returncode == 2 and 'already decided' in q.stderr, q.stderr
     q = run('checker.py', 'spot', 'seal', '--profile', P, '--spot-root', X, '--dir', D, ok=False)
     assert 'not sealed XX-HB-302-2025 has no place in the run order' in q.stdout and 'XX-HB-302-2025' not in ledger_stratum(X), (q.stdout, q.stderr)
+    table_rows(T, ['XX-HB-300-2025'])
+    q = od('--bills', lst('XX-HB-300-2025', 'XX-HB-999-2025')); assert q.returncode == 2 and 'in no bill table' in q.stderr and 'XX-HB-999-2025' in q.stderr and 'XX-HB-300-2025' not in q.stderr, q.stderr
     q = od('--bills', lst('XX-HB-300-2025')); assert q.returncode == 0 and len(json.load(open(f'{X}/exam.json'))['run_order']) == 2, (q.stdout, q.stderr)
+    # review 4: the run folder names its spot folder; decide and apply there need that --spot-root
+    assert json.load(open(f'{D}/spot-root.json'))['spot_root'] == X
+    for extra in ((), ('--spot-root', f'{t}/other')):
+        q = run('checker.py', 'decide', '--profile', P, '--table', T, '--dir', D, '--no-third', *extra, ok=False)
+        assert q.returncode == 2 and f'give --spot-root {X}' in q.stderr, (extra, q.stdout, q.stderr)
+        q = run('checker.py', 'apply', '--profile', P, '--table', T, '--dir', D, *extra, ok=False)
+        assert q.returncode == 2 and (f'give --spot-root {X}' in q.stderr or 'bill_readers_calibrated' in q.stderr), (extra, q.stdout, q.stderr)
+    q = run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', f'{t}/second', '--dir', D, '--seed', '5', '--bills', lst('XX-HB-300-2025'), ok=False)
+    assert q.returncode == 2 and 'one run folder, one spot folder' in q.stderr, q.stderr
     Y = f'{t}/fresh'; os.makedirs(Y); judge_seal(Y, 'XX-HB-1-2025', {})
     q = run('checker.py', 'spot', 'order', '--profile', P, '--spot-root', Y, '--dir', D, '--seed', '5', ok=False)
     assert q.returncode == 2 and 'must be written before the run' in q.stderr, q.stderr
@@ -3281,6 +3300,36 @@ def an_unsampled_or_unsent_bill_takes_no_place(t):
     dd = decisions(D4)
     assert dd['XX-HB-6-2025']['not_sent'] and 'left for the runner' in dd['XX-HB-6-2025']['why'] and dd[unflagged]['not_sent'] and 'XX-HB-999-2025' not in dd, (dd.keys(), q.stdout)
     assert ck.unsealed_place(dd['XX-HB-6-2025']) == () and ck.unsealed_place(dd[unflagged]) == ()
+
+
+@check
+def a_refused_settle_keeps_waiting_and_its_retry_does_not_void_the_verdict(t):
+    """Review 4, item 1: round 3 gave a bill whose settle apply refused no place, so the retry that sealed it later took
+    an earlier place and voided a recorded verdict for good. A refused seal or settle now keeps waiting (the retry
+    seals it in its place); only "no place in the run order" takes no place. Repro: A refused, 20 others sealed right;
+    no verdict while A waits; A sealed on retry: PASSED 20/20, nothing voided."""
+    A = 'XX-HB-6-2025'; R = [f'XX-HB-{200 + i}-2025' for i in range(20)]
+    P, S, S5, T, Rr, RD = checker_fixture(t, (A,))
+    ck = ck_module(); seed = sampled_seed(ck, (A,), (A,)); X = f'{t}/spot'; os.makedirs(X); D = f'{t}/run'
+    oseed = next(n for n in range(1, 10**6) if drawn(n, [A] + R).index(A) < 5)
+    json.dump({'topic_key': 'tp', 'checkpoint_examined': 20, 'truth': 'audit', 'audit_models': ['openai/gpt-6.2-sol'], 'order_seed': oseed,
+               'run_order': [{'seed': oseed, 'bills': drawn(oseed, [A] + R), 'dirs': [D]}]}, open(f'{X}/exam.json', 'w'))
+    both(D, A, 'rung 2', 'Words that are nowhere in this bill')
+    st = OrStub([{'bill': A, 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert f'NO VERDICT {A}' in p.stdout, (p.stdout, p.stderr)
+    d = decisions(D)[A]; assert 'apply_refused' not in d and ck.unsealed_place(d) == ('readers',), d
+    for b in R: order_seal(X, b, 'rung 3')
+    sc = lambda: run('checker.py', 'spot', 'score-order', '--profile', P, '--spot-root', X, ok=False)
+    q = sc(); assert 'VERDICT' not in q.stdout and f'{A} - audit not sealed: waiting' in q.stdout, f'the refused bill waits in its place\n{q.stdout}'
+    both(D, A, 'rung 2', 'A study is ordered')
+    st = OrStub([{'bill': A, 'answer': 'rung 2'}])
+    try: p = checker_go(t, P, T, D, S, st, extra=('--seed', str(seed), '--spot-root', X))
+    finally: st.close()
+    assert A in shadow_module().sealed_bills(shadow_module().ledger(X)), (p.stdout, p.stderr)
+    shadow_module().append(X, {'kind': 'audit', 'bill': A, 'answer': 'rung 2', 'status': 'decided', 'why': 'w'})
+    q = sc(); assert q.returncode == 0 and 'PASSED (20/20)' in q.stdout and 'VOID' not in q.stdout + q.stderr, (q.stdout, q.stderr)
 
 
 @check

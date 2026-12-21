@@ -102,6 +102,7 @@ def decide():
     S5 = prof['stage5'].rstrip('/'); store = opt('--store', bill_table.STORE); RD = opt('--rulings', RULINGS)
     model, seed = opt('--model', _openrouter.MODEL), int(opt('--seed', str(SEED)))
     leave, row_dir, third = '--leave-out' in sys.argv, opt('--row-dir'), '--no-third' not in sys.argv
+    check_spot_root(D)
     if leave and not row_dir: die('--leave-out needs --row-dir (the pre-stop-1 rows)')
     # record-only (the switch off): every decision that would apply is sealed (`spot seal`), so every one is sampled;
     # after the switch 1 in 10. score-order gives an unsampled applied bill no place (2026-12-21 review 3, item A)
@@ -681,6 +682,7 @@ def order_add_dir(X, prof):
     if not 1 <= n <= len(parts): die(f'{X}: no run order part {n} (there are {len(parts)})')
     D = os.path.abspath(opt('--add-dir'))
     if D in parts[n - 1].get('dirs') or []: die(f'{D} is already a run folder of part {n}')
+    mark_run_dirs(X, [D])
     parts[n - 1]['dirs'] = list(parts[n - 1].get('dirs') or []) + [D]
     parts[n - 1].setdefault('dirs_added', []).append({'dir': D, 'at': shadow.now()})
     json.dump(ex, open(os.path.join(X, 'exam.json'), 'w'), indent=1); print(f'part {n}: run folders now {", ".join(parts[n - 1]["dirs"])}')
@@ -725,11 +727,42 @@ def spot_order(X, prof):
     if sealed: die(f'{f}: already sealed, so its place would be drawn after its decision: {", ".join(sealed)}. Nothing written.')
     decided = sorted(set(bills) & {b for d in dirs for b in read_decisions(d)})
     if decided: die(f'{f}: already decided in {", ".join(dirs)}: {", ".join(decided)}. A place is drawn before the decide. Nothing written.')
+    held = set()   # review 4: a bill no table holds is never decided, so it would wait in its place for ever
+    for tf in glob.glob(os.path.join(prof['stage5'].rstrip('/'), 'bill-table-*.json')):
+        if re.fullmatch(r'bill-table-[a-z]{2}\.json', os.path.basename(tf)): held |= set(json.load(open(tf))['bills'])
+    nowhere = sorted(set(bills) - held)
+    if nowhere: die(f'{f}: in no bill table of {prof["stage5"]}: {", ".join(nowhere)}. Build its table first. Nothing written.')
+    mark_run_dirs(X, dirs)
     part = {'file': f, 'sha256': hashlib.sha256(open(f, 'rb').read()).hexdigest(), 'seed': ex['order_seed'],
             'bills': draw_order(ex['order_seed'], bills), 'dirs': dirs, 'at': shadow.now()}
     ex['run_order'] = (ex.get('run_order') or []) + [part]
     json.dump(ex, open(os.path.join(X, 'exam.json'), 'w'), indent=1)
     print(f'drew part {len(ex["run_order"])} of the run order: {len(bills)} bill(s) by sha256({ex["order_seed"]} + bill); {len(run_order(ex))} in all')
+
+
+MARKER = 'spot-root.json'   # in a run folder spot order registered: the spot folder its decide and apply must use (review 4)
+
+
+def mark_run_dirs(X, dirs):
+    """Write <run dir>/spot-root.json naming spot folder X in each run folder; refused when one already names another."""
+    for D in dirs:
+        f = os.path.join(D, MARKER)
+        if os.path.exists(f) and json.load(open(f)).get('spot_root') != X:
+            die(f'{D} is already a run folder of spot folder {json.load(open(f)).get("spot_root")}: one run folder, one spot folder. Nothing written.')
+    for D in dirs:
+        os.makedirs(D, exist_ok=True); json.dump({'spot_root': X, 'note': 'written by checker.py spot order: decide and apply here need --spot-root ' + X},
+                                                 open(os.path.join(D, MARKER), 'w'), indent=1)
+
+
+def check_spot_root(D):
+    """Refuse (exit 2) a decide or apply in a run folder spot order registered unless --spot-root names that folder:
+    without it, not-sent rows are not written and the sample reads the default folder (review 4)."""
+    f = os.path.join(D, MARKER)
+    if not os.path.exists(f): return
+    want = json.load(open(f)).get('spot_root'); got = os.path.abspath(opt('--spot-root')) if opt('--spot-root') else None
+    if got != want:
+        die(f'{D} is a run folder of the run order in {want} ({MARKER}): give --spot-root {want}'
+            + (f' (got {got})' if got else ' (none given)') + '. Nothing decided or applied.')
 
 
 def no_place(X, bill):
@@ -750,7 +783,8 @@ def unsealed_place(d):
     place (review 3, items A and B)."""
     if d is None: return ('readers', 'panel')   # not decided yet: it may take a place on either route
     if d.get('result') == 'apply':
-        # never sampled (after the switch, 9 in 10) or refused at apply: it will never be sealed, so it takes no place
+        # never sampled (after the switch, 9 in 10) or refused at apply for having no place in the order: it will
+        # never be sealed, so it takes no place. A refused seal or settle is retried by the next apply: it waits (review 4)
         if d.get('sampled') is False or d.get('apply_refused'): return ()
         return (d.get('decided_by') or 'readers',)   # sampled, decided, not sealed yet
     # a text fault is a G0 hold the panel never takes (PANEL_KINDS), so the hold rule below covers it
@@ -883,7 +917,7 @@ def apply():
             'on for this topic; its decisions stay on file (record-only). Nothing written.')
     X = spot_root(prof); brakes = {'readers': brake(X), 'panel': brake(X, 'panel')}
     tpath = os.path.abspath(opt('--table', required=True, usage=USAGE)); D = os.path.abspath(opt('--dir', required=True, usage=USAGE))
-    store = opt('--store', bill_table.STORE); dec = read_decisions(D)
+    store = opt('--store', bill_table.STORE); check_spot_root(D); dec = read_decisions(D)
     if not dec: die(f'{D}/decisions.jsonl: none. Run checker.py decide first.')
     import waiting
     table = json.load(open(tpath)); R = prof['research']; xx = br.unit_of(tpath); topic = table['topic_key']
@@ -907,10 +941,10 @@ def apply():
                 import shadow
                 shadow.exam(X, prof['topic_key'], SPOT_CHECKPOINT, 'checker')
                 why = no_place(X, b)
-                if why: failed.append((b, f'spot-check seal refused: {why}')); back[b] = {**d, 'apply_refused': why}; continue
+                if why: failed.append((b, f'spot-check seal refused: {why}')); back[b] = {**d, 'apply_refused': why}; continue   # never sealable: no place
                 try: sealed = shadow.seal_decision(X, D, b, d, 'panel' if d.get('decided_by') == 'panel' else 'live')
                 except ValueError as e:
-                    if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); back[b] = {**d, 'apply_refused': str(e)}; continue
+                    if 'already sealed' not in str(e): failed.append((b, f'spot-check seal refused: {e}')); continue   # a retry may seal it: it waits
                     sealed = shadow.reseal_decision(X, D, b, d)   # reopened and applied again: a new answer sealed beside the first (m8)
             json.dump({k: d[k] for k in ('answer', 'g0', 'g1', 'g2', 'g3', 'sampled', 'tokens')} | {'run': D, 'decided_by': d.get('decided_by') or 'readers'}
                       | ({'panel': d['panel']} if d.get('decided_by') == 'panel' else {}), open(os.path.join(folder, 'checks.json'), 'w'), indent=1, ensure_ascii=False)
@@ -930,7 +964,7 @@ def apply():
                 if p.returncode == 0: settled.append((b, d['answer'])); break
                 msgs.append((p.stdout + p.stderr).strip().replace('\n', ' | '))
             else:
-                failed.append((b, ' || '.join(msgs) or 'no quote to use')); back[b] = {**d, 'apply_refused': ' || '.join(msgs) or 'no quote to use'}
+                failed.append((b, ' || '.join(msgs) or 'no quote to use'))   # a retry may settle and seal it: it keeps waiting (review 4)
                 if sealed: shadow.void_seal(X, b, sealed, 'bill_table.py settle refused: the sealed answer was never applied')   # m8
             table = json.load(open(tpath)); continue
         if (row.get('checker') or {}).get('run') == D and (row.get('checker') or {}).get('held') == (d['held_by'] or 'brake'): continue

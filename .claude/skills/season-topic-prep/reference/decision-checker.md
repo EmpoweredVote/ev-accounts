@@ -68,9 +68,14 @@ files a step lesson, as for readers ([bill-reader-learning.md](bill-reader-learn
     - A bill of the order not sealed yet waits in its place (not decided yet: on both routes; panel answer still to
       come: on the panel route; applied and sampled: on its route). It takes no place when its run records it held,
       a text fault, not sent, never sampled (`sampled` false, set by decide: after the switch 9 in 10; before it,
-      decide samples every bill, as `spot seal` seals every one) or refused at apply. Apply writes its own holds
-      (the impact re-check) and refusals back into `decisions.jsonl`; decide writes a held `not-sent` row for every
-      bill of the order this table holds and does not send (left for the runner, not flagged).
+      decide samples every bill, as `spot seal` seals every one) or refused at apply for having no place in the
+      order. A refused seal or settle keeps waiting: the next apply seals it in its place. Apply writes its own
+      holds (the impact re-check) back into `decisions.jsonl`; decide writes a held `not-sent` row for every bill of
+      the order this table holds and does not send (left for the runner, not flagged). Because record-only
+      decisions are all sampled, applying them after the switch seals every applied bill (more audits; the score
+      is still right); deciding again after the switch restores 1 in 10.
+    - `spot order` places only bills a bill table holds, and writes `spot-root.json` into each run folder it
+      registers; decide and apply there refuse to run unless `--spot-root` names that spot folder.
     - A part's run folders are append-only (`spot order --add-dir <run dir> --part <n>`); the latest folder's
       decision of a bill counts.
     - A sealed bill not yet audited, or unsettled with no tiebreak, waits too. No verdict is recorded past a waiting
