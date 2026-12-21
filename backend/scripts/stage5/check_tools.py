@@ -11614,6 +11614,165 @@ def an_unreadable_proposal_or_list_blocks_the_topic_and_says_why(t):
     assert p.returncode == 4 and 'topic waits on unreadable:waiting.jsonl: searching only' in p.stdout and 'line 1' in p.stdout, p.stdout
 
 
+OT_FIX = os.path.join(HERE, 'fixtures', 'official-text')
+
+
+def _ot():
+    """official_text.py from TOOLS (a tampered copy when --tools points at one)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('official_text_under_test', os.path.join(TOOLS, 'official_text.py'))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+
+def _ot_check(ot, bid, name, meta=None, page=''):
+    """check_content on a saved fixture: (True, evidence) or (False, refusal reason)."""
+    p = os.path.join(OT_FIX, name); blob = open(p, 'rb').read()
+    text = blob.decode('utf-8', 'replace') if name.endswith('.txt') else ot.to_text(blob, p)
+    raw = '' if name.endswith('.txt') else blob.decode('utf-8', 'replace')
+    try: return True, ot.check_content(ot.parse_id(bid), text, raw, meta or {}, page)
+    except ot.Refused as e: return False, str(e)
+
+
+@check
+def official_text_tx_refuses_a_wrong_number_session_or_empty_page(t):
+    """TX: the real 89(R) HB 1040 page passes; the same page claimed as HB 1041, as the 88th Legislature, or as special
+    session 1 is refused, each for its own reason; the 854-byte "not available" enrolled page is refused; an enrolled resolution passes on its spelled-out number."""
+    ot = _ot()
+    ok, ev = _ot_check(ot, 'TX-HB-1040-2025', 'tx-hb1040-89r.htm', {'title': 'Relating to the prosecution of the offense of possessing or carrying certain weapons'})
+    assert ok and '89(R) HB 1040' in ev and 'title words 100%' in ev, ev
+    ok, why = _ot_check(ot, 'TX-HB-1041-2025', 'tx-hb1040-89r.htm'); assert not ok and 'H.B. No. 1041' in why, why
+    ok, why = _ot_check(ot, 'TX-SB-1040-2025', 'tx-hb1040-89r.htm'); assert not ok and 'S.B. No. 1040' in why, why
+    ok, why = _ot_check(ot, 'TX-HB-1040-2023', 'tx-hb1040-89r.htm'); assert not ok and 'the id is the 88th' in why, why
+    ok, why = _ot_check(ot, 'TX-HB-1040-2025', 'tx-hb1040-89r.htm', {'session': (89, '1')}); assert not ok and 'session R, the bill is session 1' in why, why
+    ok, ev = _ot_check(ot, 'TX-HB-1-2025', 'tx-hb1-891.htm', {'session': (89, '1')}); assert ok and '89(1) HB 1' in ev, ev
+    ok, why = _ot_check(ot, 'TX-HB-1-2025', 'tx-hb1-891.htm', {'session': (89, 'R')}); assert not ok and 'session 1, the bill is session R' in why, why
+    ok, why = _ot_check(ot, 'TX-SB-1-2025', 'tx-sb1-89r-enrolled-not-available.htm'); assert not ok and 'characters of text' in why, why
+    ok, ev = _ot_check(ot, 'TX-SR-174-2025', 'tx-sr174-89r-enrolled.htm'); assert ok and '89(R) SR 174' in ev, ev   # "SENATE RESOLUTION NO. 174"
+    ok, why = _ot_check(ot, 'TX-SR-175-2025', 'tx-sr174-89r-enrolled.htm'); assert not ok and 'SENATE RESOLUTION No. 175' in why, why
+    ok, why = _ot_check(ot, 'TX-HR-174-2025', 'tx-sr174-89r-enrolled.htm'); assert not ok and 'HOUSE RESOLUTION No. 174' in why, why
+    ok, why = _ot_check(ot, 'TX-HB-1040-2025', 'tx-hb1040-89r.htm', {'title': 'Relating to municipal drainage utility fees and the issuance of revenue bonds'})
+    assert not ok and 'title words' in why, why
+
+
+@check
+def official_text_pa_refuses_a_wrong_number_chamber_session_or_printers_number(t):
+    """PA: HB 1099 PN 1213 (Session of 2025) passes; as SB 1099, HB 1098, the 2023 session or PN 1214 it is refused."""
+    ot = _ot(); u = 'https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1099/PN1213'
+    ok, ev = _ot_check(ot, 'PA-HB-1099-2025', 'pa-hb1099-2025-pn1213.txt', {'url': u, 'title': 'In firearms and other dangerous articles, providing for the offense of undetectable firearms.'})
+    assert ok and 'Session of 2025' in ev and 'PN 1213' in ev, ev
+    ok, why = _ot_check(ot, 'PA-SB-1099-2025', 'pa-hb1099-2025-pn1213.txt', {'url': u}); assert not ok and 'SENATE BILL No. 1099' in why, why
+    ok, why = _ot_check(ot, 'PA-HB-1098-2025', 'pa-hb1099-2025-pn1213.txt', {'url': u}); assert not ok and 'HOUSE BILL No. 1098' in why, why
+    ok, why = _ot_check(ot, 'PA-HB-1099-2023', 'pa-hb1099-2025-pn1213.txt', {'url': u}); assert not ok and 'session 2025, the id is 2023-2024' in why, why
+    ok, why = _ot_check(ot, 'PA-HB-1099-2025', 'pa-hb1099-2025-pn1213.txt', {'url': u.replace('PN1213', 'PN1214')}); assert not ok and 'asked for 1214' in why, why
+    ok, ev = _ot_check(ot, 'PA-HB-1099-2026', 'pa-hb1099-2025-pn1213.txt', {'url': u}); assert ok, ev   # 2026 is the same session
+    ok, ev = _ot_check(ot, 'PA-HB-1099-2025', 'pa-hb1099-2025-pn1213.txt', {'url': u.replace('PN1213', 'PN01213')}); assert ok, ev   # zero-padded in old URLs
+    # an amended bill lists its prior printer's number first: the current one must be the URL's, and the prior one is refused
+    text = open(os.path.join(OT_FIX, 'pa-hb1099-2025-pn1213.txt'), encoding='utf-8').read()
+    text = re.sub(r"PRINTER'S\s+NO\.\s*1213", "PRIOR PRINTER'S NO. 301 PRINTER'S NO. 1213", text, count=1)
+    assert "PRIOR PRINTER'S NO. 301" in text
+    assert 'PN 1213' in ot.check_content(ot.parse_id('PA-HB-1099-2025'), text, '', {'url': u})
+    try: ot.check_content(ot.parse_id('PA-HB-1099-2025'), text, '', {'url': u.replace('PN1213', 'PN301')}); assert False, 'a prior printer number passed'
+    except ot.Refused as e: assert "printer's number 1213, the URL asked for 301" in str(e), e
+
+
+@check
+def official_text_ma_refuses_a_wrong_number_chamber_or_general_court(t):
+    """MA: H 1806 of the 193rd General Court (2023-2024) passes; as S 1806, H 180 or 2025 it is refused."""
+    ot = _ot()
+    ok, ev = _ot_check(ot, 'MA-H-1806-2023', 'ma-h1806-2023.txt', {'title': 'Ensuring the enforcement of mandatory minimums for firearm related crimes'})
+    assert ok and '(2023-2024)' in ev, ev
+    ok, why = _ot_check(ot, 'MA-S-1806-2023', 'ma-h1806-2023.txt'); assert not ok and 'SENATE ... No. 1806' in why, why
+    ok, why = _ot_check(ot, 'MA-H-180-2023', 'ma-h1806-2023.txt'); assert not ok and 'HOUSE ... No. 180"' in why, why
+    ok, why = _ot_check(ot, 'MA-H-1806-2025', 'ma-h1806-2023.txt'); assert not ok and '(2025-2026)' in why, why
+
+
+@check
+def official_text_mi_needs_the_bill_page_to_confirm_the_session_and_document(t):
+    """MI: the text prints no session, so the bill page "House Bill 4144 of 2023" must list the fetched document. A wrong
+    number, a 2025 id, or a document the page does not list is refused."""
+    ot = _ot(); pg = open(os.path.join(OT_FIX, 'mi-billpage-2023-hb4144.htm'), encoding='utf-8').read()
+    u = 'https://legislature.mi.gov/documents/2023-2024/billengrossed/House/htm/2023-HEBH-4144.htm'
+    ok, ev = _ot_check(ot, 'MI-HB-4144-2023', 'mi-hb4144-2023-engrossed.htm', {'url': u}, pg)
+    assert ok and 'House Bill 4144 of 2023 lists the document' in ev, ev
+    ok, why = _ot_check(ot, 'MI-HB-4145-2023', 'mi-hb4144-2023-engrossed.htm', {'url': u}, pg); assert not ok and 'HOUSE BILL No. 4145' in why, why
+    ok, why = _ot_check(ot, 'MI-HB-4144-2025', 'mi-hb4144-2023-engrossed.htm', {'url': u}, pg); assert not ok and 'bill page is of 2023' in why, why
+    ok, why = _ot_check(ot, 'MI-HB-4144-2023', 'mi-hb4144-2023-engrossed.htm', {'url': u.replace('2023-HEBH', '2023-HEBS')}, pg); assert not ok and 'does not list' in why, why
+    ok, why = _ot_check(ot, 'MI-HB-4144-2023', 'mi-hb4144-2023-engrossed.htm', {'url': u}, ''); assert not ok and 'no Michigan bill page' in why, why
+    # a bill missing from the dataset reads the bill page's own list (unquoted hrefs): engrossed beats introduced here
+    assert ot.mi_pick(pg) == (u, 'billengrossed'), ot.mi_pick(pg)
+    assert ot.mi_pick('<a href="/documents/2023-2024/billintroduced/Senate/htm/2023-SIB-0080.htm">i</a> <a href=/documents/2023-2024/publicact/htm/2023-PA-0016.htm>p</a>') == ('https://legislature.mi.gov/documents/2023-2024/publicact/htm/2023-PA-0016.htm', 'publicact')
+
+
+@check
+def official_text_refuses_a_javascript_wall_and_a_block_phrase(t):
+    """Virginia's LIS app page (a JavaScript wall, HTTP 200) is refused; so is a long page whose top says
+    "enable JavaScript" (the phrase, not the length, refuses it)."""
+    ot = _ot()
+    ok, why = _ot_check(ot, 'TX-HB-1040-2025', 'va-lis-javascript-wall.htm'); assert not ok, why
+    raw = open(os.path.join(OT_FIX, 'tx-hb1040-89r.htm'), encoding='utf-8').read()
+    text = 'You need to enable JavaScript to run this app.\n' + ot.to_text(raw.encode(), os.path.join(OT_FIX, 'tx-hb1040-89r.htm'))
+    try: ot.check_content(ot.parse_id('TX-HB-1040-2025'), text, raw, {}); assert False, 'a JavaScript wall passed'
+    except ot.Refused as e: assert 'enable javascript' in str(e), e
+
+
+def _ot_ds(root, st, sess, name, bill_id, texts, title='t'):
+    d = f'{root}/{st}-1/{st}/{sess}/bill'; os.makedirs(d, exist_ok=True)
+    json.dump({'bill': {'bill_id': bill_id, 'title': title, 'description': title, 'texts': texts}}, open(f'{d}/{name}.json', 'w'))
+
+
+@check
+def official_text_resolve_picks_the_session_from_a_finding_or_one_db_row_and_never_guesses(t):
+    """A TX number held by the regular and a special session is refused unless a finding's LegSess code or a single DB
+    row picks one; the dataset's Enrolled text beats a later Comm Sub; the locator says where the URL came from."""
+    ot = _ot(); ds = f'{t}/ds'
+    lk = lambda c, v: {'type': v, 'date': '2023-05-01', 'doc_id': 1, 'state_link': f'https://capitol.texas.gov/tlodocs/{c}/billtext/html/HB00106{v[0]}.htm'}
+    _ot_ds(ds, 'TX', '2023-2024_88th_Legislature', 'HB106', 11, [lk('88R', 'Introduced'), lk('88R', 'Enrolled'), lk('88R', 'Comm Sub')])
+    _ot_ds(ds, 'TX', '2023-2023_88th_Legislature_3rd_Special_Session', 'HB106', 33, [lk('883', 'Introduced')])
+    b = ot.parse_id('TX-HB-106-2023')
+    try: ot.resolve(b, ds, {}, {}); assert False, 'two sessions resolved with no evidence'
+    except ot.Failed as e: assert '2 sessions hold this number' in str(e), e
+    m = ot.resolve(b, ds, {}, {'TX-HB-106-2023': ['https://capitol.texas.gov/reports/report.aspx?ID=author&LegSess=883&Code=A1']})
+    assert m['url'].endswith('/883/billtext/html/HB00106I.htm') and m['session'] == (88, '3') and m['locator'] == 'dataset', m
+    m = ot.resolve(b, ds, {}, {'TX-HB-106-2023': ['https://capitol.texas.gov/reports/report.aspx?ID=author&LegSess=88R&Code=A1']})
+    assert m['url'].endswith('HB00106E.htm') and m['version'] == 'Enrolled' and m['session'] == (88, 'R'), m
+    row = lambda s, e: {'jurisdiction': 'texas', 'session': s, 'number': 'HB106', 'external_id': e, 'source': 'legiscan', 'url': 'https://legiscan.com/x', 'title': 'Relating to a db title'}
+    one = {('TX', 'HB106'): [row('2023-2024 Texas Regular Session', 'legiscan-11')]}
+    m = ot.resolve(b, ds, one, {}); assert m['locator'] == 'db+dataset' and m['title'] == 'Relating to a db title' and m['version'] == 'Enrolled', m
+    two = {('TX', 'HB106'): [row('2023-2024 Texas Regular Session', 'legiscan-11'), row('883 Texas Special Session', 'ocd-bill/x')]}
+    try: ot.resolve(b, ds, two, {}); assert False, 'two DB rows picked a session'
+    except ot.Failed as e: assert '2 sessions' in str(e), e
+    assert ot.resolve(ot.parse_id('MA-HD-352-2023'), ds, {}, {})['url'] == 'https://malegislature.gov/Bills/193/HD352.pdf'
+    try: ot.resolve(ot.parse_id('PA-HB-1-2025'), ds, {}, {}); assert False
+    except ot.Failed as e: assert 'not in the dataset' in str(e), e
+
+
+@check
+def official_text_fetch_writes_the_stage5_text_layout_and_logs_every_bill(t):
+    """End to end on file:// copies: an ok bill is saved as <id>.<version>.htm plus a .txt whose first line names id,
+    version, URL and sha256; a refused bill (a wrong-number claim on the same page) leaves no file; the log names the
+    locator and the status of every bill."""
+    ds = f'{t}/ds'; out = f'{t}/out'
+    src = f'file://{OT_FIX}/tx-hb1040-89r.htm'
+    _ot_ds(ds, 'TX', '2025-2026_89th_Legislature', 'HB1040', 7, [{'type': 'Introduced', 'date': '2024-11-12', 'doc_id': 9, 'state_link': src}], 'Relating to the prosecution of the offense of possessing or carrying certain weapons')
+    _ot_ds(ds, 'TX', '2025-2026_89th_Legislature', 'HB1041', 8, [{'type': 'Introduced', 'date': '2024-11-12', 'doc_id': 10, 'state_link': src}])
+    open(f'{t}/ids.txt', 'w').write('TX-HB-1040-2025\nTX-HB-1041-2025\nPA-HB-1-2025\n')
+    os.makedirs(f'{t}/findings')
+    p = run('official_text.py', 'fetch', '--ids', f'{t}/ids.txt', '--out', out, '--ds', ds, '--findings', f'{t}/findings', '--pace', '0')
+    log = [l.split('\t') for l in open(f'{out}/fetch-log.tsv').read().splitlines()]
+    assert log[0] == ['id', 'state', 'status', 'url', 'sha256', 'note'], log[0]
+    got = {r[0]: r for r in log[1:]}
+    sha = hashlib.sha256(open(f'{OT_FIX}/tx-hb1040-89r.htm', 'rb').read()).hexdigest()
+    assert got['TX-HB-1040-2025'][2] == 'ok' and got['TX-HB-1040-2025'][4] == sha and got['TX-HB-1040-2025'][5].startswith('locator: dataset;'), got['TX-HB-1040-2025']
+    assert got['TX-HB-1041-2025'][2] == 'refused' and 'H.B. No. 1041' in got['TX-HB-1041-2025'][5], got['TX-HB-1041-2025']
+    assert got['PA-HB-1-2025'][2] == 'failed' and got['PA-HB-1-2025'][5].startswith('locator: none;'), got['PA-HB-1-2025']
+    files = sorted(os.listdir(out))
+    assert files == ['TX-HB-1040-2025.introduced.htm', 'TX-HB-1040-2025.introduced.txt', 'fetch-log.tsv'], files
+    first = open(f'{out}/TX-HB-1040-2025.introduced.txt').readline()
+    assert first.startswith('# TX-HB-1040-2025 | Introduced | 2024-11-12 | official copy, ') and first.rstrip().endswith(f'sha256 {sha}') and '(dataset doc 9)' in first, first
+    p2 = run('official_text.py', 'fetch', '--ids', f'{t}/ids.txt', '--out', out, '--ds', ds, '--findings', f'{t}/findings', '--pace', '0', env={'STAGE5_TEST': '0'})
+    assert 'file URL refused outside test mode' in p2.stdout, p2.stdout   # file:// never works for real
+
+
 @check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
