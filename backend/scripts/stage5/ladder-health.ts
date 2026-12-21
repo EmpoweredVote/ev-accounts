@@ -142,8 +142,10 @@ function measure(L: Loaded, units: Set<string> | null, themes?: Themes): Run {
     untabled.set(u, (untabled.get(u) ?? 0) + acts.untabled.length);
     // A conflict counts toward the share only for a person the summary counts (a code that passed) or a held person;
     // one with acts and no code yet is waiting, reported apart.
-    const counts = (!!code && !L.failed.has(pid)) || (!!L.holds.get(pid)?.length && !code);
-    if (j.conflict && !counts) waitingConflicts++;
+    // The share's numerator stays inside its denominator: a nay-only or gate doesn't-fit is outside both (early-check rule).
+    const apart = code?.outcome === 'doesnt-fit' && !!code.blank_class && APART_CLASSES.has(code.blank_class);
+    const counts = ((!!code && !L.failed.has(pid)) || (!!L.holds.get(pid)?.length && !code)) && !apart;
+    if (j.conflict && !counts && !apart) waitingConflicts++;
     if (j.conflict && counts) { if (j.conflict.kind === 'hard') hard++; else adj++; if (code?.outcome !== 'seated') cUnplaced++; }
     const gap = acts.onNull.filter((a) => GAP_THEMES.has(a.theme)).length;
     yesOnGap += gap;
