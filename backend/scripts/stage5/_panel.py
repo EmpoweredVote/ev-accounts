@@ -37,32 +37,68 @@ METHOD = 'method/question-list@opus'   # fact questions, then the fixed rung tab
 QUOTE_CHECK = 'mechanical/quote-check'
 CLAUDE_DECISION_MODELS = [SONNET, METHOD]   # the panel's deciders in a Claude-only run; the judge stays Opus x2
 WAVE_MODEL = {'claude-opus-5-5': 'opus', 'claude-sonnet-5-5': 'sonnet', 'claude-haiku-5-5': 'haiku'}
+METHODS = ('question-list',)   # the methods a Claude identity may name (method/<name>@<Claude model>)
+MECHANICAL = (QUOTE_CHECK,)
+
+
+class UnknownModel(ValueError):
+    pass
+
+
+def claude_model(name):
+    """The canonical Claude model of one spelling, or None: 'sonnet', 'Claude-Sonnet-5.5', 'claude-sonnet-5-5[1m]',
+    'claude-sonnet-5-5-20261201', 'anthropic/claude-sonnet-5-5' -> 'claude-sonnet-5-5' (review of #2344, D89 item 7)."""
+    m = re.sub(r'\s+', '', str(name or '')).lower()
+    m = re.sub(r'\[1m\]$', '', m)
+    if m.startswith('anthropic/'): m = m[len('anthropic/'):]
+    m = re.sub(r'(\d)\.(\d)', r'\1-\2', m)       # 5.5 -> 5-5
+    m = re.sub(r'-\d{8}$', '', m)                 # a dated snapshot
+    if m in WAVE_MODEL.values(): return {v: k for k, v in WAVE_MODEL.items()}[m]
+    return m if m in WAVE_MODEL else None
 
 
 def identity(model):
-    """The model and method of one read, as one id: 'sonnet' / 'claude-sonnet-5-5' / 'anthropic/claude-sonnet-5-5'
-    -> 'anthropic/claude-sonnet-5-5'; 'method/question-list@opus' stays; an outside id stays (lower case)."""
-    m = str(model).strip().lower()
-    if '/' in m: return m
-    full = {v: k for k, v in WAVE_MODEL.items()}.get(m, m)
-    return f'anthropic/{full}' if full.startswith('claude') else m
+    """The model and method of one read, as one canonical id; UnknownModel for anything else (D89 item 7: unknown ids
+    are refused, never guessed). A Claude model -> 'anthropic/claude-sonnet-5-5' (a blind read); a method ->
+    'method/question-list@opus' (@ a Claude model, any spelling); 'mechanical/quote-check'."""
+    m = re.sub(r'\s+', '', str(model or '')).lower()
+    if m in MECHANICAL: return m
+    if m.startswith('method/'):
+        name, at, who = m[len('method/'):].partition('@')
+        if not at: raise UnknownModel(f'{model!r}: a method id names its model after "@" (method/<name>@<Claude model>)')
+        if name not in METHODS: raise UnknownModel(f'{model!r}: unknown method {name!r} (known: {", ".join(METHODS)})')
+        c = claude_model(who)
+        if not c: raise UnknownModel(f'{model!r}: a method must be answered by a Claude model, not {who!r}')
+        return f'method/{name}@{WAVE_MODEL[c]}'
+    c = claude_model(m)
+    if c: return f'anthropic/{c}'
+    raise UnknownModel(f'{model!r}: not a known Claude model or method (Claude only, D83)')
+
+
+def stored_identity(model):
+    """identity(), or the id lower-cased when it is not a Claude read (an outside model on an old record): for reading
+    records, never for choosing who reads."""
+    try: return identity(model)
+    except UnknownModel: return re.sub(r'\s+', '', str(model or '')).lower()
 
 
 def wave_model(ident):
     """wave.py's model name for a Claude identity: 'anthropic/claude-sonnet-5-5' -> 'sonnet'; 'method/x@opus' -> 'opus'."""
     i = identity(ident)
     if i.startswith('method/'): return i.rsplit('@', 1)[1]
-    return WAVE_MODEL.get(i.split('/', 1)[1], i.split('/', 1)[1])
+    if i in MECHANICAL: raise UnknownModel(f'{i} is not a model')
+    return WAVE_MODEL[i.split('/', 1)[1]]
 
 
 def is_claude(ident):
-    i = identity(ident)
-    return i.startswith(('anthropic/', 'method/', 'mechanical/'))
+    """True for a Claude model, a known method answered by a Claude model, or the mechanical quote check."""
+    try: identity(ident); return True
+    except UnknownModel: return False
 
 
 def clash(a, b, by='company'):
     """The companies (by='identity': the model+method identities) in both lists of model ids, sorted."""
-    key = identity if by == 'identity' else company
+    key = stored_identity if by == 'identity' else company
     return sorted({key(x) for x in a} & {key(x) for x in b})
 
 

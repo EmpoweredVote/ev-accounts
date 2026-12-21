@@ -55,24 +55,52 @@ def json_in(text):
     return None
 
 
-def wave_reply(out_dir, job):
-    """(reply text, tokens) of one wave.py job, or (None, 0) when it has not run or did not succeed."""
+def wave_result(out_dir, job):
+    """(reply text, tokens, models) of one wave.py job: models = the canonical Claude models its modelUsage names
+    (unknown names kept as written). (None, 0, set()) when it has not run or did not succeed."""
+    import _panel
     f = os.path.join(out_dir, f'{job}.result.json')
     try: r = json.load(open(f))
-    except (OSError, ValueError): return None, 0
+    except (OSError, ValueError): return None, 0, set()
     u = r.get('usage') or {}
     tokens = sum(int(u.get(k) or 0) for k in ('input_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens', 'output_tokens'))
-    if r.get('is_error') is not False: return None, tokens
-    return r.get('result') or '', tokens
+    models = {_panel.claude_model(m) or m for m in (r.get('modelUsage') or {})}
+    if r.get('is_error') is not False: return None, tokens, models
+    return r.get('result') or '', tokens, models
+
+
+def model_check(models, want):
+    """None when the result was answered by `want` alone (a wave model name or a Claude id), else why (D89 item 6)."""
+    import _panel
+    w = _panel.claude_model(want)
+    if not models: return 'the result names no model (modelUsage): who answered cannot be checked'
+    if models != {w}: return f'answered by {", ".join(sorted(models))}, not {w}'
+    return None
+
+
+def judged_by(out_dir, job, want='opus'):
+    """None when wave job `job` ran and was answered by `want` alone, else why (a judge that writes its own file)."""
+    text, _, models = wave_result(out_dir, job)
+    if text is None: return f'no wave result for {job}: who answered cannot be checked'
+    return model_check(models, want)
+
+
+def wave_reply(out_dir, job):
+    """(reply text, tokens) of one wave.py job, or (None, 0) when it has not run or did not succeed."""
+    text, tokens, _ = wave_result(out_dir, job)
+    return text, tokens
 
 
 def blind_answer(out_dir, job, ident, bill, rungs):
     """One blind read as {'answer', 'quote', 'rulings', 'reasoning', 'model', 'tokens', 'error'}: an answer outside the
     reader values, a reply for another bill, no reply or no JSON comes back with `answer` None and `error` set."""
     import bill_readers as br
+    import _panel
     out = {'answer': None, 'quote': '', 'rulings': [], 'reasoning': '', 'model': ident, 'tokens': 0, 'error': None}
-    text, out['tokens'] = wave_reply(out_dir, job)
+    text, out['tokens'], models = wave_result(out_dir, job)
     if text is None: out['error'] = f'no answer on file ({job}: run wave.py on the jobs file)'; return out
+    why = model_check(models, _panel.wave_model(ident))
+    if why: out['error'] = why; return out
     d = json_in(text)
     if d is None: out['error'] = 'the reply holds no JSON object'; return out
     a = d.get('answer')
@@ -90,6 +118,19 @@ def method_files(mdir):
     missing = [f for f in METHOD_NEEDS if not os.path.exists(os.path.join(mdir, f))]
     if missing: raise ValueError(f'{mdir}: not a fact-question method folder ({", ".join(missing)} missing)')
     return {f: sha(open(os.path.join(mdir, f), 'rb').read()) for f in METHOD_FILES if os.path.exists(os.path.join(mdir, f))}
+
+
+def method_tag(pinned):
+    """8 hex digits naming one set of method files (their sha256s): part of every method job's name, so an answer
+    made with other files is never read as this one's (D89 item 5)."""
+    return sha(json.dumps(pinned or {}, sort_keys=True))[:8]
+
+
+def job_name(prefix, ident, bill, prompt_text, pins=None):
+    """A wave job's name: its identity, its bill, the sha256 of its prompt and, for a method, of the method's files."""
+    import _panel
+    i = _panel.identity(ident)
+    return f'{prefix}-{slug(i)}-{bill}-{sha(prompt_text)[:8]}' + (f'-m{method_tag(pins)}' if i.startswith('method/') else '')
 
 
 def method_changed(mdir, pinned):
@@ -132,8 +173,10 @@ def method_answer(mdir, texts, out_dir, job, bill):
     method's quote check and rung table (render.score_answers, rung_table.decide). A table result of `hold` is a final
     read with `answer` None (the table could not settle it); no reply or no JSON is an `error`."""
     out = {'answer': None, 'quote': '', 'rulings': [], 'reasoning': '', 'model': 'method/question-list@opus', 'tokens': 0, 'error': None}
-    text, out['tokens'] = wave_reply(out_dir, job)
+    text, out['tokens'], models = wave_result(out_dir, job)
     if text is None: out['error'] = f'no answer on file ({job}: run wave.py on the jobs file)'; return out
+    why = model_check(models, 'opus')
+    if why: out['error'] = why; return out
     d = json_in(text)
     if d is None or not isinstance(d.get('answers'), dict): out['error'] = 'the reply holds no answers object'; return out
     r = _render(mdir)

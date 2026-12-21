@@ -13,7 +13,7 @@ passes, holds the rest, and reverses a decision later evidence contradicts.
 | G0 readers | both readers give the same answer, neither `ask-chris` nor `cannot-read`; reader 2 read the prompt re-ordered (the bill first, the rulings reversed), so agreement is also stability on a re-read. A text fault (no change marks, no prior law: `bill_readers.text_fault`, `prior-law-status.tsv`) gets no reader prompt and is held here as `text-fault` | `bill-split`, `fault` (both cannot-read, or a text fault) or `question` item |
 | G1 precedent | the answer is among the answers of the example bills of every ruling both readers cite (`_precedent.py`) | `question` item |
 | G2 impact | `rule_impact` raises no warning sign but `gated` (it reads the votes, not the decision) | `question` item |
-| GQ quote (Claude only) | every quote the answer rests on (both readers', or the panel judge's clause) is in the operative text, whitespace and case folded, not only in struck words, the title or prior law (`bill_table.quote_in_operative`); free | `question` item |
+| GQ quote (Claude only) | every quote the answer rests on (both readers', or the panel judge's clause) is in the bill's own text, pieces in order, and each reader has a piece of 4+ words in the operative text as passed, not only in struck words, the title or the summary (D89c; `bill_table.quote_check`); an empty or "..." quote holds; `--gq strict` needs every piece operative (W6 side line); free | `question` item |
 | G3 third check | Claude only: every G3 identity gives the same answer (`third prepare --option sonnet\|method\|both`; a missing answer holds). Outside: another vendor's model (OpenRouter, `qwen/qwen4-max`, bake-off 2026-12-16) | `question` item |
 
 A held bill keeps its flag: its people stay out of the record and the spoke stays blank, which is correct. Its row
@@ -23,13 +23,19 @@ a question for Chris: the panel decides it and writes why ([bill-reader-learning
 ## Claude only (Chris 2026-12-21, D83)
 
 No OpenRouter. `independence: claude-only` (profile or exam; the default for new ones) runs every check on Claude
-models as wave.py jobs and never imports `_openrouter`; `independence: outside` keeps the old path, and an exam
-written before the setting stays outside. Design: `.planning/research/bill-reader-calibration/claude-only-design-2026-12-21/`.
+models as wave.py jobs and never imports `_openrouter`; `independence: outside` keeps the old path. **A new exam
+must state `independence`** (D89): one without it is refused, except an old outside exam (a truth source or model,
+written before 2026-12-21T19:00Z, or one of the three named in `checker.KNOWN_OLD_EXAMS`). Every OpenRouter call
+refuses unless `EV_ALLOW_OPENROUTER=1`, set only on Chris's say-so. Design: `.planning/research/bill-reader-calibration/claude-only-design-2026-12-21/`.
 
 - **We check in different ways, not only with different models.** Identity = model + method:
   `anthropic/claude-sonnet-5-5` (blind on the reader prompt, answer only), `method/question-list@opus` (fact questions,
   then the method's fixed rung table; the method stays in its research folder, `--method-dir` or `fact_method_dir`,
-  pinned by sha256). Every comparison that was by company is by identity.
+  pinned by sha256). Every comparison that was by company is by identity. Spellings map to one id (`sonnet`,
+  `Claude-Sonnet-5.5`, a dated or `[1m]` name); an unknown id, or `method/...` without `@`, is refused.
+- **Each answer is checked:** job names carry the prompt's sha256 and, for the method, its files' (an answer to
+  another prompt or method is never read; a panel made with other method files is stale), and a wave result counts
+  only when its `modelUsage` names the identity's model alone.
 - **G3:** `checker.py decide` (holds at G3), `checker.py third prepare --dir <run> --option sonnet|method|both`,
   `wave.py <run>/third/jobs.tsv --out <run>/third/wave`, `decide` again. A bill the panel decided takes
   `--panel-option` (or `opus`), refused when it repeats one of that bill's panel deciders.

@@ -134,34 +134,109 @@ def words_source(inst, bid, words, saved_root=None):
     return None, missing
 
 
-def quote_in_operative(inst, bid, quote, saved_root=None):
-    """None when a reader's quote is in the bill's operative text, else why not (the checker's decide-time quote step,
-    GQ, Claude-only design 2026-12-21). The pieces (split at "..." as words_source splits them) are matched with
-    whitespace and case folded, and stricter than words_source in two ways: a piece with no change marks must be in the
-    text AS PASSED (struck words dropped), so a quote found only in struck text fails; a piece that keeps its marks
-    must be in the marked text as printed. The saved-copy fallback reads the copy from its enacting clause on (else
-    with its official title cut out), so a quote found only in the title fails."""
+# ---- the checker's quote step GQ (Claude only, D83; rules D89) ----
+# A quote is split into pieces at an ellipsis ("...", "…", "[…]", "[...]", Mississippi's "* * *"). Matching is word for
+# word: both sides become words (letters, digits, §), so case, spaces, punctuation and quote styles (‘ ’ “ ”) are folded;
+# the bill text may carry one stray lone letter between two of the quote's words (a PDF's strike letter: ND-HB-1163-2019
+# "guilty of r an infraction"); the quote's own letters always count ("class C" never matches "class B"). A piece is long enough to count as evidence at QUOTE_MIN_WORDS words and QUOTE_MIN_CHARS
+# characters: a shorter run ("the department shall") is found in nearly any bill by chance, so it proves nothing.
+QUOTE_MIN_WORDS, QUOTE_MIN_CHARS = 4, 20
+ELLIPSIS = re.compile(r'\s*(?:\.\.\.|…|\[…\]|\[\s*\.\.\.\s*\]|\*\s*\*\s*\*)\s*')
+# a PDF's printed line numbers (at a line start, or alone on a line) and Tennessee-style page headers ("hb0040 000506 -2-")
+_PAGE_HEAD = re.compile(r'(?i)\b[a-z]{1,4}\d{2,6}\s+\d{4,8}\s+-\s*\d{1,3}\s*-')
+# Ohio's page head: "H. B. No. 382 Page 24" (or "Sub. S. B. No. 7 Page 3") and the version line under it
+_OH_HEAD = re.compile(r'(?mi)^[ \t]*(?:(?:Sub|Am)\.[ \t]*)*[HS]\.[ \t]*[BJR]\.[ \t]*No\.[ \t]*\d+[ \t]+Page[ \t]+\d+[ \t]*\n'
+                      r'(?:[ \t]*As (?:Introduced|Passed by the (?:House|Senate)|Reported by the [^\n]{0,80}|Enrolled|Adopted by [^\n]{0,80})[ \t]*$)?')
+_MARKED = re.compile(r'\{\+|\+\}|\[-|-\]')
+
+
+def _words(s):
+    return re.findall(r'[a-z0-9§]+', (s or '').lower())
+
+
+def unpdf(text):
+    """The text less printed line numbers and page headers (each is a line-layout fact, not the bill's words)."""
+    t = _PAGE_HEAD.sub(' ', text or '')
+    t = _OH_HEAD.sub(' ', t)
+    t = re.sub(r'(?m)^[ \t]*\d{1,4}[ \t]*$', ' ', t)                 # a numbered empty line
+    t = re.sub(r'(?m)^([ \t]*)\d{1,4}[ \t]+(?=\S)', r'\1', t)       # a number at the line start
+    return re.sub(r'(?m)(?<=\S)[ \t]+\d{1,4}[ \t]*$', '', t)          # a number at the line end (Ohio)
+
+
+def state_marks(bid, text):
+    """A state's own deletion style as [-...-] marks, so as_passed drops it: Washington ((deleted)), Oregon [deleted]
+    (not a [-mark-] or an ellipsis); Mississippi's "* * *" (where struck words were) becomes a space."""
+    t = re.sub(r'\*\s*\*\s*\*', ' ', text or '')
+    st = (bid or '')[:3]
+    if st == 'WA-': t = re.sub(r'(?s)\(\((.*?)\)\)', lambda m: '[-' + m.group(1) + '-]', t)
+    if st == 'OR-': t = re.sub(r'\[(?![-\[…])(?!\s*\.\.\.)([^\[\]]*)\]', lambda m: '[-' + m.group(1) + '-]', t)
+    return t
+
+
+def _hays(texts):
+    """' w1 w2 ... ' word strings of each text, with and without the PDF line layout removed."""
+    out = []
+    for t in texts:
+        if not t: continue
+        for v in (t, unpdf(t)):
+            h = ' ' + ' '.join(_words(v)) + ' '
+            if h.strip() and h not in out: out.append(h)
+    return out
+
+
+def _in_order(pieces, hay):
+    at = 0
+    for p in pieces:
+        m = re.compile(' ' + '(?: [a-z])? '.join(map(re.escape, p)) + ' ').search(hay, at)
+        if not m: return False
+        at = m.end() - 1
+    return True
+
+
+def quote_check(inst, bid, quote, saved_root=None):
+    """GQ's reading of one quote: {'pieces', 'long', 'found', 'operative', 'all_operative', 'why'}.
+    found: every piece is in the bill's own text (its title, its operative text, or its saved copy whole: title and
+    summary included), in order, as printed or as passed. operative: a long-enough piece is in the operative text AS
+    PASSED (struck words and the state's own deletion style dropped; the saved copy from its enacting clause on, else
+    with its official title cut out): a piece that is only struck words, only title or summary, never counts.
+    all_operative: every long-enough piece is (the strict design rule, --gq strict)."""
     import bill_readers
-    marked = lambda x: bool(re.search(r'\{\+|\+\}|\[-|-\]', x))
-    pieces = [x for x in re.split(r'\s*(?:\.\.\.|…|\[…\])\s*', quote or '') if x.strip()]
-    if not pieces: return None
-    def found(x, text, passed): return fold(x) in text if marked(x) else fold(as_passed(x)) in passed
-    op = inst.get('operative_text') or ''
-    text, passed = fold(op), fold(as_passed(op))
-    missing = [x for x in pieces if not found(x, text, passed)]
-    if not missing: return None
+    pieces = [x for x in ELLIPSIS.split(quote or '') if _words(x)]
+    out = {'pieces': len(pieces), 'long': False, 'found': False, 'operative': False, 'all_operative': False, 'why': None}
+    if not pieces: out['why'] = 'an empty quote (or only "...")'; return out
+    passed_p = [_words(as_passed(state_marks(bid, x))) for x in pieces]
+    long_ = [len(w) >= QUOTE_MIN_WORDS and len(' '.join(w)) >= QUOTE_MIN_CHARS for w in passed_p]
+    out['long'] = any(long_)
+    op = state_marks(bid, inst.get('operative_text') or '')
     whole, _, label = bill_readers.full_copy(inst, bid, saved_root)
-    if whole and not label:
+    whole = state_marks(bid, whole) if whole and not label else ''
+    own = [inst.get('title') or '', op, whole]
+    raw_p = [_words(x) for x in pieces]
+    passed = lambda ts: [as_passed(t) for t in ts] + [as_passed(unpdf(t)) for t in ts]   # line numbers can sit inside a mark
+    out['found'] = any(_in_order(raw_p, h) for h in _hays(own)) or any(_in_order(passed_p, h) for h in _hays(passed(own)))
+    body = ''
+    if whole:
         m = bill_readers.ENACTING.search(whole)
-        body = whole[m.start():] if m else whole
-        if not m:
+        if m: body = whole[m.start():]
+        else:
             t = bill_readers.official_title(whole)
-            body = re.sub(r'\s+', ' ', body).replace(re.sub(r'\s+', ' ', t), ' ', 1) if t else body
-        btext, bpassed = fold(body), fold(as_passed(body))
-        missing = [x for x in missing if not found(x, btext, bpassed)]
-        if not missing: return None
-    return ('a reader quote is not in the operative text (only in struck words, the title, prior law, or nowhere): "'
-            + re.sub(r'\s+', ' ', missing[0]).strip()[:120] + '"')
+            body = re.sub(r'\s+', ' ', whole).replace(re.sub(r'\s+', ' ', t), ' ', 1) if t else whole
+    ops = _hays(passed([op, body]))
+    hit = [lg and any(_in_order([w], h) for h in ops) for w, lg in zip(passed_p, long_)]
+    out['operative'] = any(hit)
+    out['all_operative'] = out['long'] and all(h for h, lg in zip(hit, long_) if lg)
+    if not out['long']: out['why'] = f'no piece of the quote is {QUOTE_MIN_WORDS}+ words: too short to check'
+    elif not out['found']: out['why'] = 'the quote is not in the bill\'s text (pieces in order)'
+    elif not out['operative']: out['why'] = 'the quote is not in the operative text (only in the title, summary or struck words)'
+    return out
+
+
+def quote_in_operative(inst, bid, quote, saved_root=None):
+    """None when the quote passes the strict design rule (every long piece operative, found in order), else why."""
+    r = quote_check(inst, bid, quote, saved_root)
+    if r['why']: return r['why'] + ': "' + re.sub(r'\s+', ' ', quote or '').strip()[:120] + '"'
+    if not r['all_operative']: return 'a piece of the quote is not in the operative text (strict rule): "' + re.sub(r'\s+', ' ', quote).strip()[:120] + '"'
+    return None
 
 
 def instrument_paths(store):
