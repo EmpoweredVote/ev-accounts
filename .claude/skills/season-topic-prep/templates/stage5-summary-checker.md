@@ -55,13 +55,13 @@ summary cites, taken together. A sentence **fails** if any of these is true:
 6. A date or office is wrong, or a statement made in another office or as a candidate is not said to be.
 7. The tone is not neutral: adjectives of judgement, or words a news wire would not use.
 8. A gated vote (one nearly everyone cast the same way, or on a bill that covers several subjects) is described as
-   showing a position it does not show, such as support for the bill's gun part.
+   showing a position it does not show, such as support for the bill's part on the topic.
 9. A sentence says a bill did something as law ("which repealed", "which created") when no cited finding shows it
    became law. "Voted for a bill to repeal …" is fine, and needs no note that the bill did not become law.
 10. A bill is described in a way its title and bill text do not support: it says something the text does not say,
     states the bill's reach wrongly (a ban on "government lists" when the bill bars lists kept by anyone), adds a
     condition the bill does not have, or names the wrong people covered; or it is described only by its subject ("a
-    bill relating to firearms", "a bill on guns"); or by a part that is not about guns. A short description may
+    bill relating to firearms", "a bill on guns"); or by a part that is not about the topic. A short description may
     leave out exceptions, exemptions, minor details and other groups the bill also covers, as long as what it says is
     true; that alone is not a fail.
 11. The opening line names a lean that a finding showing a direction contradicts; counts a gated vote toward the
@@ -69,13 +69,19 @@ summary cites, taken together. A sentence **fails** if any of these is true:
     those findings point both ways. A lean may be stated in general words ("voted to loosen limits on guns") without
     covering every act, and a finding that shows no direction neither supports nor blocks it. Whether a record is
     mixed depends on the findings, not on the seat: a doesnt-fit person whose findings point one way may lean that way.
+12. The closing "why" line (doesnt-fit people only; no marker) gives a reason the findings contradict or do not bear
+    out: "nearly every member voted yes" needs a vote whose facts say near-unanimous or a finding whose note says so;
+    "the bill changed many rules" needs a bill text that does; "leans toward X" needs findings that point there. It may
+    say that the evidence does not show how far the person would go, fits more than one position, or answers a related
+    question; do not fail it for saying the person has no single position, which is the outcome given above. Rule 2
+    still applies: it names no rung.
 
 Use the script's facts for two checks, and apply them the same way every time:
-- **Gated votes.** A gated vote shows no position on guns. For each marker whose facts say "Every finding cited for
+- **Gated votes.** A gated vote shows no position on the topic. For each marker whose facts say "Every finding cited for
   this marker is gated":
   - `multi-subject`: the sentence fails unless it describes the whole bill, naming its other subjects as well as its
-    gun part ("a public-safety bill that covered permitless carry, school safety and spending"). Describing it by
-    its gun part alone fails.
+    part on the topic ("a public-safety bill that covered permitless carry, school safety and spending"). Describing it by
+    its part on the topic alone fails.
   - `near-unanimous`: saying the person voted for the bill, described from its text, is fine. It fails only if the
     sentence calls the vote support, backing or a position.
   - Either kind never counts toward the lean in the opening line (rule 11): the facts list the markers the lean may

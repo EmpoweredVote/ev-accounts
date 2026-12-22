@@ -7,7 +7,8 @@
  *
  * Reads the draft season only, and writes nothing.
  *   seated      an answer, an explanation and at least one source
- *   doesnt-fit  an explanation with at least one source (section 7b writes it), or a passage of their own words, which
+ *   doesnt-fit  an explanation with at least one source (section 7b writes it; the profile shows only text that
+ *               passed its checks), or a passage of their own words, which
  *               carries its source. With neither, the profile shows nothing at all
  *   no-stance   nothing more: the profile prints "We researched <name> and found no public stance" from the outcome
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
@@ -36,7 +37,8 @@ export function missing(r: ExplainedRow): string | null {
 // @draft-reads: ADMIN-ONLY — a runner's check of the draft season; never shown to a voter.
 // @zero-scope: counts-blanks — a blank answer row (value 0) is what this check looks for.
 const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NOT NULL AND a.value <> 0) AS has_answer,
-    coalesce(btrim(x.reasoning), '') <> '' AS has_explanation, coalesce(cardinality(x.sources), 0)::int AS sources,
+    CASE WHEN res.outcome = 'doesnt-fit' THEN coalesce(x.summary_sha256 = encode(sha256(convert_to(x.reasoning, 'UTF8')), 'hex'), false)
+         ELSE coalesce(btrim(x.reasoning), '') <> '' END AS has_explanation, coalesce(cardinality(x.sources), 0)::int AS sources,
     (SELECT count(*)::int FROM inform.own_words_passages w
       WHERE w.politician_id = res.politician_id AND w.topic_id = res.topic_id AND w.season_id = res.season_id) AS passages
   FROM inform.topic_research_outcomes res

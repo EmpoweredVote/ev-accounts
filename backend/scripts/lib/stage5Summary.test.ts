@@ -246,6 +246,29 @@ describe('actClaimProblems: "sponsored" or "voted" must match the cited findings
   });
 });
 
+describe('the closing "why no position" sentence of a doesnt-fit summary', () => {
+  const blank = { ...code, outcome: 'doesnt-fit' } as Stage5Code;
+  const why = { text: 'That shows a direction, not how far he would go.', why: true };
+  const withWhy = (...sentences: SummaryDraft['sentences']): SummaryDraft => ({ politician_id: PID, topic_key: 'gun-policy', sentences });
+  const one = { text: 'A.', cites: ['f1'] };
+  const lint = (d: SummaryDraft, c = blank) => lintSummary(d, { findings: [f1, f2], code: c, sides: '1,2,3/4,5' });
+  it('is required once, last, without cites; one cited sentence still needs no opening line', () => {
+    expect(lint(withWhy(one, why))).toEqual([]);
+    expect(lint(withWhy(one)).join(' ')).toMatch(/ends with one "why" sentence/);
+    expect(lint(withWhy(why, one)).join(' ')).toMatch(/must be the last sentence/);
+    expect(lint(withWhy(one, { ...why, cites: ['f1'] })).join(' ')).toMatch(/carries no cites/);
+    expect(lint(withWhy(one, { ...why, text: 'It fits no rung.' })).join(' ')).toMatch(/ladder wording/);
+  });
+  it('is refused on a seated summary', () => {
+    expect(lint(withWhy(one, why), { ...code, outcome: 'seated' } as Stage5Code).join(' ')).toMatch(/only a doesnt-fit summary/);
+  });
+  it('renders with no marker and rests on every cited finding', () => {
+    const r = buildSummary(withWhy(one, why), [f1, f2]);
+    expect(r.text).toBe('A [1]. That shows a direction, not how far he would go.');
+    expect(r.cites).toEqual([['f1'], ['f1']]);
+  });
+});
+
 describe('gateAndSubjectProblems: a subject-only bill and a gated vote called a position', () => {
   const rec = (id: string, bill: string, gate?: string): Finding => ({
     id, kind: 'record', url: `https://example.gov/${bill}`, date: '2024-01-01', date_precision: 'day', act: 'yea', instrument_id: bill,

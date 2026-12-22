@@ -104,7 +104,7 @@ export function selectPeople(o: SelectOpts): { selected: Selected[]; skipped: { 
 }
 
 const GATE_MEANING: Record<string, string> = {
-  'multi-subject': 'the bill covers several subjects, so this vote shows no position on guns',
+  'multi-subject': 'the bill covers several subjects, so this vote shows no position on the topic',
   'near-unanimous': 'nearly everyone voted the same way, so this vote shows no position',
 };
 
@@ -131,8 +131,11 @@ function findingLine(f: Finding, titles: Map<string, string>, citedByCoder: bool
 }
 
 /** The seat line: the outcome and side only, never the rung's words. */
-export function seatLine(code: Pick<Stage5Code, 'outcome' | 'value'>, sides: string | null): string {
-  if (code.outcome !== 'seated') return 'seat: none (doesnt-fit); nothing in the findings fits one position';
+export function seatLine(code: Pick<Stage5Code, 'outcome' | 'value'> & Partial<Pick<Stage5Code, 'open_note' | 'blank_class' | 'tags'>>, sides: string | null): string {
+  if (code.outcome !== 'seated') {
+    const kind = [code.blank_class, ...(code.tags ?? [])].filter(Boolean).join(', ');
+    return `seat: none (doesnt-fit); nothing in the findings fits one position\nwhy it fits none (for the last sentence)${kind ? ` [${kind}]` : ''}: ${code.open_note?.trim() || 'not recorded; say only what the findings show'}`;
+  }
   const side = sideOf(code.value, sides);
   return `seat: seated, value ${code.value}${side ? `; the person's side is ${side}, so nothing may point to the other side` : ''}`;
 }
@@ -226,6 +229,8 @@ export interface SummaryForCheck {
   cites: string[][];
   /** Each rendered sentence, from buildSummary. Required once a summary has an opening line with no marker. */
   sentences?: string[];
+  /** Index of the closing "why no position" sentence of a doesnt-fit summary. */
+  why_index?: number;
 }
 
 /** Sentences of a rendered summary: each ends in `[n, m]` then closing punctuation (the writer writes no brackets). */
@@ -312,7 +317,7 @@ export function checkerPrompt(
     f.passage ? `  passage: ${JSON.stringify(f.passage)}` : '',
   ].filter(Boolean).join('\n');
   const numberOfId = (id: string) => { const u = byId.get(id)?.url ?? ''; const k = urlKeyOf(u); return summary.sources.findIndex((x) => urlKeyOf(x) === k) + 1; };
-  const citeLine = (s: string, ids: string[]) => (/\[\d[\d, ]*\]/.test(s)
+  const citeLine = (s: string, ids: string[], i: number) => (i === summary.why_index ? 'closing "why" line, no marker: judge it by rule 12' : /\[\d[\d, ]*\]/.test(s)
     ? `cites findings: ${ids.map((id) => `[${numberOfId(id)}] ${id}`).join(', ')}`
     : 'opening line, no marker: judge it against every finding the summary cites');
   // A sentence with no marker is the opening line: it rests on every finding, so it gets no facts and no evidence of its own.
@@ -320,6 +325,7 @@ export function checkerPrompt(
   const markers = summary.cites.map((ids, i) => (hasMarker(sentences[i]) ? markersOf(ids.map((id) => byId.get(id)!), numberOfId) : []));
   // The evidence under the sentence it supports: the checker no longer matches three lists by a 64-character id.
   const evidence = sentences.map((sn, i) => {
+    if (i === summary.why_index) return `### Sentence ${i}\n\n> ${sn}\n\nThe closing "why" line: judge it by rule 12, against every finding under the other sentences.`;
     if (!markers[i].length) return `### Sentence ${i}\n\n> ${sn}\n\nThe opening line: judge it against every finding under the other sentences.`;
     const printed = new Set<string>();
     const blocks = markers[i].flatMap((m) => m.findings.map((f) => {
@@ -330,7 +336,7 @@ export function checkerPrompt(
     }));
     return `### Sentence ${i}\n\n> ${sn}\n\n${blocks.join('\n\n')}`;
   }).join('\n\n');
-  const shown = `${summary.text}\n\nBy sentence (index from 0):\n${sentences.map((s, i) => `${i}. ${s}\n   ${citeLine(s, summary.cites[i])}`).join('\n')}`;
+  const shown = `${summary.text}\n\nBy sentence (index from 0):\n${sentences.map((s, i) => `${i}. ${s}\n   ${citeLine(s, summary.cites[i], i)}`).join('\n')}`;
   const outcomeText = outcome.outcome === 'seated'
     ? `seated, value ${outcome.value}${sideOf(outcome.value, sides) ? `; the person's side is ${sideOf(outcome.value, sides)}` : ''}`
     : 'doesnt-fit: on-topic evidence that fits no single position; no seat';

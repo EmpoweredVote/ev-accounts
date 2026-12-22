@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import type { Finding } from '../lib/sourceStore.js';
 import { buildSummary } from '../lib/stage5Summary.js';
 import { readFileSync } from 'node:fs';
-import { BILL_TEXT_CAP, billTextBlock, billTextWithReading, readBillSubjects, capFindings, checkerFacts, gateLabel, checkerPrompt, main, markersOf, selectPeople, writerPersonBlock, writerPrompt } from './summary-inputs.js';
+import { BILL_TEXT_CAP, billTextBlock, billTextWithReading, readBillSubjects, capFindings, checkerFacts, gateLabel, checkerPrompt, seatLine, main, markersOf, selectPeople, writerPersonBlock, writerPrompt } from './summary-inputs.js';
 
 const TOPIC = 'gun-policy';
 const RUNG_TEXT = 'Limit who may have a gun, such as by court orders that take guns from a person found dangerous';
@@ -152,11 +152,22 @@ describe('checker prompt', () => {
     expect(billTextBlock(['A'], new Map([['A', '  ']]))).toBe('');
   });
 
+  it('gives the writer the recorded reason for a blank, and the checker rule 12 for its closing line', () => {
+    expect(seatLine({ outcome: 'doesnt-fit', open_note: 'All No votes.', blank_class: 'nay-only', tags: ['direction-only'] }, null))
+      .toContain('why it fits none (for the last sentence) [nay-only, direction-only]: All No votes.');
+    const f = finding(1);
+    const text = `He voted for a bill [1]. That vote shows a direction only.`;
+    const p = checkerPrompt({ politician_id: pid(1), topic_key: TOPIC, text, sha256: 'x', sources: [f.url], cites: [[f.id], [f.id]],
+      sentences: ['He voted for a bill [1].', 'That vote shows a direction only.'], why_index: 1 }, [f], { outcome: 'doesnt-fit' }, null);
+    expect(p).toContain('closing "why" line, no marker: judge it by rule 12');
+    expect(p).toContain('12. The closing "why" line');
+  });
+
   it('tells the writer when a vote is gated, and why it shows no position', () => {
     const f = finding(1, { gate_by_topic: { [TOPIC]: 'multi-subject' } } as never);
     const block = writerPersonBlock({ politician_id: pid(1), name: 'P', office: '', level: '', state: 'pa', code: code(pid(1), 'seated', [f.id], 4), findings: [f] } as never,
       capFindings([f], [f.id], 25), null, new Map());
-    expect(block).toContain('gated: multi-subject (the bill covers several subjects, so this vote shows no position on guns)');
+    expect(block).toContain('gated: multi-subject (the bill covers several subjects, so this vote shows no position on the topic)');
     expect(gateLabel({ gate_by_topic: { [TOPIC]: 'none' } })).toBe('');
     expect(gateLabel({})).toBe('');
   });
