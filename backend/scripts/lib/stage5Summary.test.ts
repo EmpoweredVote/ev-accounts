@@ -72,6 +72,7 @@ describe('lintSummary', () => {
   });
   it('reads a middle initial as part of a name, not a sentence end', () => {
     expect(lintSummary(led('Danica A. Roem voted for A.', 'Richard H. Stuart voted for B.'), ctx(fs))).toEqual([]);
+    expect(lintSummary(led('J.D. Diggs voted for A.', 'Bob voted for B.'), ctx(fs))).toEqual([]);
     expect(lintSummary(led('He voted for it. She voted for B.'), ctx(fs)).join()).toMatch(/more than one sentence/);
   });
   it('refuses the word rung and a rung number', () => {
@@ -243,6 +244,29 @@ describe('actClaimProblems: "sponsored" or "voted" must match the cited findings
   it('is part of lintSummary', () => {
     const draft: SummaryDraft = { politician_id: 'p', topic_key: 'gun-policy', sentences: [{ text: 'He co-sponsored a bill to do B.', cites: ['v2'] }] };
     expect(lintSummary(draft, { findings: fs, code: { outcome: 'doesnt-fit' } as Stage5Code, sides: '1,2,3/4,5' }).join(' ')).toContain('says the person sponsored XX-HB-2-2024');
+  });
+});
+
+describe('the closing "why no position" sentence of a doesnt-fit summary', () => {
+  const blank = { ...code, outcome: 'doesnt-fit' } as Stage5Code;
+  const why = { text: 'That shows a direction, not how far he would go.', why: true };
+  const withWhy = (...sentences: SummaryDraft['sentences']): SummaryDraft => ({ politician_id: PID, topic_key: 'gun-policy', sentences });
+  const one = { text: 'A.', cites: ['f1'] };
+  const lint = (d: SummaryDraft, c = blank) => lintSummary(d, { findings: [f1, f2], code: c, sides: '1,2,3/4,5' });
+  it('is required once, last, without cites; one cited sentence still needs no opening line', () => {
+    expect(lint(withWhy(one, why))).toEqual([]);
+    expect(lint(withWhy(one)).join(' ')).toMatch(/ends with one "why" sentence/);
+    expect(lint(withWhy(why, one)).join(' ')).toMatch(/must be the last sentence/);
+    expect(lint(withWhy(one, { ...why, cites: ['f1'] })).join(' ')).toMatch(/carries no cites/);
+    expect(lint(withWhy(one, { ...why, text: 'It fits no rung.' })).join(' ')).toMatch(/ladder wording/);
+  });
+  it('is refused on a seated summary', () => {
+    expect(lint(withWhy(one, why), { ...code, outcome: 'seated' } as Stage5Code).join(' ')).toMatch(/only a doesnt-fit summary/);
+  });
+  it('renders with no marker and rests on every cited finding', () => {
+    const r = buildSummary(withWhy(one, why), [f1, f2]);
+    expect(r.text).toBe('A [1]. That shows a direction, not how far he would go.');
+    expect(r.cites).toEqual([['f1'], ['f1']]);
   });
 });
 

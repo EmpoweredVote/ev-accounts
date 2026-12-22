@@ -234,7 +234,10 @@ export async function loadOfficialRecords(json: string, read: SavedPageReader): 
 // Check
 // ---------------------------------------------------------------------------------------------
 
-export interface OfficialPerson { fullName: string; lastName: string; politicianId: string }
+/** `otherNames`: names on file for this person besides the current one (politicians.alternate_names), such as a former surname. */
+export interface OfficialPerson {
+  fullName: string; lastName: string; politicianId: string; otherNames?: { fullName: string; lastName: string }[];
+}
 
 /** Check one canonical line. `records` is null when the batch has no official-records file. */
 export function verifyOfficialLine(line: string, url: string, records: OfficialRecords | null, who: OfficialPerson): SnippetVerdict {
@@ -254,20 +257,23 @@ export function verifyOfficialLine(line: string, url: string, records: OfficialR
 
   const named = record.printed.filter((p) => p.name === l.printed);
   if (!named.length) return no('name-printed', `the page does not print "${l.printed}"`);
-  if (named.length > 1) return no('one-member', `the page prints "${l.printed}" ${named.length} times`);
+  const can = membersFor(l.printed, roster);
+  // Namesakes who cast the same vote (Kansas prints "J. Claeys" twice, both Yea): when the page prints the name once for
+  // each member it can be, and every one of those votes is alike, each of them cast it, whichever entry is whose.
+  const alike = l.act !== 'sponsor' && named.length > 1 && named.length === can.length && named.every((p) => p.side === named[0].side);
+  if (named.length > 1 && !alike) return no('one-member', `the page prints "${l.printed}" ${named.length} times`);
   if (l.act !== 'sponsor' && named[0].side !== l.act.voted) return no('side', `the page lists "${l.printed}" under ${named[0].side}`);
 
-  const can = membersFor(l.printed, roster);
-  if (can.length !== 1) return no('one-member', `"${l.printed}" can be ${can.length} members of that chamber`);
-  const [member] = can;
+  if (can.length !== 1 && !alike) return no('one-member', `"${l.printed}" can be ${can.length} members of that chamber`);
+  const member = can.find((m) => m.name === l.member && m.district === l.district) ?? can[0];
   // A second printed name that can also be this member means the roster or the list is not settled.
-  if (record.printed.some((p) => p !== named[0] && membersFor(p.name, roster).includes(member))) {
+  if (record.printed.some((p) => !named.includes(p) && membersFor(p.name, roster).includes(member))) {
     return no('one-member', `the page prints a second name that can be ${member.name}`);
   }
   if (member.name !== l.member || member.district !== l.district) return no('line-member', `"${l.printed}" is ${member.name}, District ${member.district}`);
   if (!member.politician_id || member.politician_id !== who.politicianId) return no('linked-person', `${member.name} is not linked to this person`);
   if (roster.filter((m) => m.politician_id === who.politicianId).length !== 1) return no('linked-person', 'two members are linked to this person');
-  if (!fitsAmong(member, roster, who.fullName, who.lastName)) return no('person-name', `${member.name} is not ${who.fullName}`);
+  if (![who, ...(who.otherNames ?? [])].some((n) => fitsAmong(member, roster, n.fullName, n.lastName))) return no('person-name', `${member.name} is not ${who.fullName}`);
   return { verdict: 'verified', matchOffset: 0 };
 }
 

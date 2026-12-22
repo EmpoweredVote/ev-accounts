@@ -118,7 +118,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   for (const id of ids) {
     const c = clean.get(id)!;
     const person = people.get(id)!;
-    const summary = { politician_id: id, topic_key: profile.topic_key, text: c.text, sha256: c.sha256, sources: c.sources, cites: c.cites, sentences: c.sentences };
+    const summary = { politician_id: id, topic_key: profile.topic_key, text: c.text, sha256: c.sha256, sources: c.sources, cites: c.cites, sentences: c.sentences, ...(c.draft.sentences.some((x) => x.why) ? { why_index: c.draft.sentences.length - 1 } : {}) };
     const got = instrumentTexts(store, index, c.findings.map((f) => f.instrument_id).filter((x): x is string => !!x));
     const titles = new Map([...got].map(([k, v]) => [k, v.title]));
     const texts = new Map([...got].map(([k, v]) => [k, billTextWithReading(v.operative_text, subjects.get(k))]));

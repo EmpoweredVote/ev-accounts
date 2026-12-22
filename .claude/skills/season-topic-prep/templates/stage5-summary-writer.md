@@ -29,7 +29,6 @@ text.** The tool numbers the sources and writes the reference list from the find
      way leans that way.
    - **When the evidence is only words, say so:** "He has said he supports gun rights."
    - Say no more than the findings cover: "limits on carrying guns" only when the findings are about carrying.
-   - Do not explain why someone has or has no compass position.
 2. **Then what they did, grouped by what it does.** Put acts of the same kind in one sentence, each as its own
    part with its own cites: "In the House, he voted to end the license requirement to carry a handgun, to honor carry
    licenses from more states and to allow license holders to carry on public college campuses." Say what each act
@@ -53,12 +52,24 @@ text.** The tool numbers the sources and writes the reference list from the find
      "undetectable firearm"; do not explain the term ("guns that metal detectors cannot find") unless the text shown
      defines it that way. An explanation the text does not show is a claim the evidence does not show, even when it
      is probably true.
-   - **A bill with several parts:** name the parts about guns and leave out the rest. The federal background check
-     system (NICS) is about guns.
+   - **A bill with several parts:** name the parts about the topic and leave out the rest. (On gun policy, the federal
+     background check system, NICS, is about guns.)
    - **Two bills in one part:** when a part cites more than one bill, every word of it must be true of each bill
      it cites. Bills on the same subject often differ in what they cover (one bans a kind of gun, the next only its
      parts; one covers every sale, the next only some). Read each bill's reading and excerpt before you group them.
      If they differ, give each bill its own part with its own words, or use words that are true of both.
+
+5. **For a doesnt-fit person, end with one sentence saying why this evidence does not place them** (`"why": true`, no
+   cites; it comes on top of the one to five sentences). Voters see it, so use everyday words. The person's `why it
+   fits none` line gives the reason; turn that reason into plain words and add nothing to it. For example:
+   - nearly everyone voted the same way: "Nearly every member voted yes, so that vote does not show where he stands."
+   - a bill with several subjects: "Because the bill changed many election rules at once, her vote does not show her
+     view on ranked-choice voting."
+   - direction only: "That shows she leans toward tighter limits, but not how far she would go."
+   - votes against bills only: "His votes show what he opposed, not what he would do instead."
+   - between two positions: "That fits more than one of the positions we compare, so we did not pick one."
+   - a related question: "The bill is about a related question, not this one."
+   A seated person never gets this sentence.
 
 ## Writing rules
 
@@ -73,9 +84,9 @@ text.** The tool numbers the sources and writes the reference list from the find
 7. Neutral tone: the words a news wire would use ("loosen", "tighten", "expand", "limit"), no adjectives of judgement.
 
 Also: one sentence per entry (no sentence may hold a second sentence). A finding marked `act: yea` with
-`against_bill: true` is a vote AGAINST the bill. A finding marked `gated:` shows no position on guns, for the reason
+`against_bill: true` is a vote AGAINST the bill. A finding marked `gated:` shows no position on the topic, for the reason
 it gives: nearly everyone voted the same way, or the bill covers several subjects. Never present a gated vote as
-support for, or opposition to, its gun part ("voted for permitless carry"), and never count it toward the lean.
+support for, or opposition to, its part on the topic ("voted for permitless carry"), and never count it toward the lean.
 Leave it out when other findings cover the person; if it is all there is, describe the whole bill ("voted for a
 public-safety bill that covered permitless carry, school safety and spending"). A gated vote on a bill the person
 also sponsored may be cited beside the sponsorship, which is what shows the position.
@@ -87,14 +98,14 @@ has both findings; otherwise split it ("co-sponsored and voted for a bill to A [
 The lint refuses a draft that gets this wrong.
 
 Use only `cites` ids that appear in that person's findings below. When
-the findings support only one sentence, write one sentence and no opening line; do not pad. Otherwise the first
+the findings support only one sentence, write one sentence and no opening line (a doesnt-fit person still gets the
+`why` sentence after it); do not pad. Otherwise the first
 entry is the opening line.
 
 ## People
 
 For a **seated** person the `seat` line says which side of the ladder they hold (`value`, and the sides above).
-For a **doesnt-fit** person there is no seat: describe what the findings show, without saying a position fits or
-does not fit. Findings marked `coder-cited` are the ones the coder relied on; you may cite any of the person's
+For a **doesnt-fit** person there is no seat: describe what the findings show, then give the `why` sentence. Findings marked `coder-cited` are the ones the coder relied on; you may cite any of the person's
 findings.
 
 {{PEOPLE}}
@@ -115,7 +126,8 @@ Write `{{OUT_FILE}}`: a JSON array with one object per person above, exactly thi
           { "text": "to honor carry licenses from more states", "cites": ["<finding id>"] },
           { "text": "and to allow license holders to carry on college campuses.", "cites": ["<finding id>"] }
       ] },
-      { "text": "A sentence about one act, no brackets.", "cites": ["<finding id>", "<finding id>"] }
+      { "text": "A sentence about one act, no brackets.", "cites": ["<finding id>", "<finding id>"] },
+      { "text": "For a doesnt-fit person only: why this evidence does not place them.", "why": true }
     ]
   }
 ]

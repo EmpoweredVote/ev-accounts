@@ -73,6 +73,34 @@ describe('official record lines', () => {
     }
   });
 
+  it('accepts two members printed the same way only when both cast the same vote', async () => {
+    const { x, r, m, who } = parker();
+    roster(x, 'SB921').push({ ...m, name: 'Tom Parker', first_name: 'Tom', nickname: undefined, middle_name: undefined, district: '99', politician_id: undefined });
+    const other = r.printed.find((p) => p.side === 'Yea' && p.name !== 'Parker')!;
+    const was = other.name; roster(x, 'SB921').splice(roster(x, 'SB921').findIndex((q) => membersFor(was, [q]).length), 1);
+    r.printed.find((p) => p.name === 'Parker')!.name = 'T. Parker'; other.name = 'T. Parker';
+    x.pages[r.file] = x.pages[r.file].replace('Parker', 'T. Parker').replace(was, 'T. Parker'); r.sha256 = sha(x.pages[r.file]);
+    expect(membersFor('T. Parker', roster(x, 'SB921'))).toHaveLength(2);
+    const L = await load(x);
+    expect(check(verifyOfficialLine(line(r, m, 'T. Parker'), r.url, L, who))).toBe('verified');
+    // Three members the name can be, and two votes: no longer certain.
+    roster(x, 'SB921').push({ ...m, name: 'Ted Parker', first_name: 'Ted', nickname: undefined, middle_name: undefined, district: '98', politician_id: undefined });
+    expect(check(verifyOfficialLine(line(r, m, 'T. Parker'), r.url, await load(x), who))).toBe('one-member');
+    roster(x, 'SB921').pop();
+    // The two votes differ: refused.
+    const nay = r.printed.find((p) => p.side === 'Nay')!; other.side = 'Nay'; nay.side = 'Yea';
+    expect(check(verifyOfficialLine(line(r, m, 'T. Parker'), r.url, await load(x), who))).toBe('one-member');
+  });
+
+  it('accepts a former name only when it is on file for the linked person', async () => {
+    const { x, r, m, who } = parker(); const L = await load(x);
+    const now = { ...who, fullName: 'Tan Keshel', lastName: 'Keshel' };
+    expect(check(verifyOfficialLine(line(r, m, 'Parker'), r.url, L, now))).toBe('person-name');
+    expect(check(verifyOfficialLine(line(r, m, 'Parker'), r.url, L, { ...now, otherNames: [{ fullName: 'Tan Parker', lastName: 'Parker' }] }))).toBe('verified');
+    // A former name does not stand in for the link.
+    expect(check(verifyOfficialLine(line(r, m, 'Parker'), r.url, L, { ...now, politicianId: 'aaaaaaaa-0000-4000-8000-000000000009', otherNames: [{ fullName: 'Tan Parker', lastName: 'Parker' }] }))).toBe('linked-person');
+  });
+
   it('refuses a former namesake: Gene Mullin voted, Kevin Mullin did not', async () => {
     const x = fresh(); const r = rec(x, 'AB1294'); const gene = member(x, 'AB1294', 'Mullin');
     expect(gene.first_name).toBe('Gene');

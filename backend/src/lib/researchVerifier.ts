@@ -552,7 +552,8 @@ export async function verifyEvidence(args: {
       const pageSnippets = snippets.filter((ev) => !isOfficialLine(ev.snippet));
       for (const ev of snippets.filter((e) => isOfficialLine(e.snippet))) {
         const v = verifyOfficialLine(ev.snippet, url, officialRecords ?? null,
-          { fullName: names.fullName, lastName: names.lastName, politicianId: stance.politician_id });
+          { fullName: names.fullName, lastName: names.lastName, politicianId: stance.politician_id,
+            otherNames: aliasesFrom(names.aliases).map((n) => ({ fullName: n, lastName: lastNameOf(n) })) });
         judged.push({ snippet: ev.snippet, snippet_index: ev.snippet_index, verdict: v,
           ...(v.verdict === 'verified' ? { matchedSpan: ev.snippet.trim() } : {}) });
       }
