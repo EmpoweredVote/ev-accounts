@@ -1,6 +1,6 @@
 -- CA_0774_library_books_s3_rev3_revision.sql
 -- Author: Chris Andrews (CA_ namespace).
--- NOT APPLIED YET. Written 2026-12-22. Trial run 2026-12-22 (body twice, rolled back): all checks passed.
+-- APPLIED 2026-12-22 on production after Chris Andrews' yes ("approve"): revision 3 = 8fe4818a-297d-4ccd-8dea-b701f426566a. Trial run 2026-12-22 (body twice, rolled back): all checks passed.
 --
 -- =============================================================================
 -- CA_0774: education-library-books: Season 3 revision 3, approved and pinned in the DRAFT season.

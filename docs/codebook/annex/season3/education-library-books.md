@@ -1,6 +1,6 @@
-# education-library-books — Season 3 draft, revision 3 (v2 r3, CA_0774)
+# education-library-books — Season 3 draft, revision 3 8fe4818a-297d-4ccd-8dea-b701f426566a (v2 r3, CA_0774)
 
-**Status:** draft (2026-12-22). Replaces the notes for revision 2 (CA_0310, rejected by CA_0774 before Season 3
+**Status:** draft (2026-12-22), applied 2026-12-22 and pinned in the draft Season 3. Replaces the notes for revision 2 (CA_0310, rejected by CA_0774 before Season 3
 opened; read them in git history). _(ruled)_ lines carry a ruling by Chris Andrews; _(proposed)_ lines are the topic
 head's reading and are open to the independent check.
 

@@ -162,7 +162,7 @@ is a new revision.
 
 | Topic | Season 3 revision | Status |
 |---|---|---|
-| [`education-library-books`](season3/education-library-books.md) | revision 3 (v2 r3, CA_0774) | draft 2026-12-22; rungs, content rules, book-ban statements and higher-law votes ruled; other readings proposed |
+| [`education-library-books`](season3/education-library-books.md) | `8fe4818a-297d-4ccd-8dea-b701f426566a` (v2 r3, CA_0774, applied 2026-12-22) | draft 2026-12-22; rungs, content rules, book-ban statements and higher-law votes ruled; other readings proposed |
 | [`education-equity-programs`](season3/education-equity-programs.md) | `516800d5-b3ce-4eff-ad34-6f1c25a272ef` (v2 r2, CA_0314, applied 2026-10-20) | draft 2026-10-19; Q2–Q5, R1–R4 and the Stage 4 lines ruled 2026-10-19 |
 | [`education-school-police`](season3/education-school-police.md) | `37728a13-d7c3-4173-b706-e54dd85804c1` (v2 r2, CA_0315, applied 2026-10-20) | draft 2026-10-20; Draft C (W1), Q1–Q8, R1–R3, U1, S1, S3, Q5, Q6 and the Stage 4 rung map ruled |
 | [`voting-rights`](season3/voting-rights.md) | `1ed871b0-fceb-4f8c-ab02-92ea1d6d3e4c` (v3 r6, Draft I2, CA_0336, applied 2026-10-29; replaces `9429596c…` v3 r5, Draft F, CA_0334) | draft 2026-10-29; earlier rulings, the Draft H reading (2026-10-27) and I-Q1–I-Q4 (rung 2 reworded, own-words barrier rule) ruled 2026-10-29 |
