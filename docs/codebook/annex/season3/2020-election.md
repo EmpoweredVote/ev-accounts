@@ -36,6 +36,11 @@ about who won picks no rung.
      wrong. A claim only that rules were changed unlawfully does not meet [a] _(proposed)_.
    - The House members' brief to the Supreme Court in Texas v. Pennsylvania (No. 22O155, 2020-12-10) meets both clauses: the signers
      say irregularities in 2020 "cast doubt upon its outcome" _(proposed, 2026-12-22; four of four blind readers)_.
+   - Jointly signed papers are read once, in full, and every signer gets the same reading _(proposed, 2026-12-22; four of four
+     blind readers on each)_. The joint statement of 11 senators and senators-elect (2021-01-02) meets both clauses:
+     reject the electors until an audit, after which states could "certify a change in their vote". The Pennsylvania
+     members' statement on certification meets both: "very possibly resulting in an erroneous certification". The statement
+     of seven House members against objecting (2021-01-03) picks no rung.
    - A signer's own later account of what the paper meant is newer evidence and governs. If it takes the doubt back and
      says nothing on who won, the result is blank _(proposed, 2026-12-22)_. A later act with no reason given does not
      take it back.
