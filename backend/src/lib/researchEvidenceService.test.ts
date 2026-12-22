@@ -822,6 +822,22 @@ describe('validStoredSpan (I6)', () => {
     expect(validStoredSpan('Jane Doe voted', 'Jane Doe voted', ROLL_URL)).toBeNull();
   });
 
+  it('accepts an official-record line only with an official URL, as the whole snippet', async () => {
+    // officialRecordEvidence.ts. The first ranked-choice approval (rcv-md-01, 2026-12-22) was refused without this case.
+    const { validStoredSpan } = await import('./researchEvidenceService.js');
+    const url = 'https://mgaleg.maryland.gov/2024RS/bills/sb/sb0493f.pdf';
+    const sponsor = 'Official record MD 2024 Regular Session SB493 (Senate): "Doe" (Jane Doe, District 17) is listed as a sponsor.';
+    const vote = 'Official record MD 2024 Regular Session SB493 (Senate, 2024-03-01): "Doe" (Jane Doe, District 17) voted Yea.';
+    for (const line of [sponsor, vote]) {
+      expect(validStoredSpan(line, line, url)).toBe(line);
+      expect(validStoredSpan(line, line)).toBeNull();                                // no URL
+      expect(validStoredSpan(line, line, 'https://a.example/sb0493f.pdf')).toBeNull(); // not an official site
+      expect(validStoredSpan(`Note: ${line}`, line, url)).toBeNull();                // not the whole snippet
+    }
+    const bad = sponsor.replace('is listed as a sponsor', 'supports it');
+    expect(validStoredSpan(bad, bad, url)).toBeNull();                               // not a canonical line
+  });
+
   it('accepts a LegiScan line only with a LegiScan bill or roll-call URL, as the whole snippet', async () => {
     const { validStoredSpan } = await import('./researchEvidenceService.js');
     const url = 'https://legiscan.com/TX/bill/HB5337/2025';
