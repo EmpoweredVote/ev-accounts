@@ -498,11 +498,18 @@ def wanted(texts, version):
     return L[-1] if L else None
 
 
+def one_text(u):
+    """The address without its file format: states publish one version as a web page and as a PDF, and either answers for the other."""
+    u = norm_url(u).lower().replace('mainelegislature.org', 'legislature.maine.gov')
+    u = re.sub(r'\+(pdf|hil)$', '', u) if 'legp604' in u else u
+    return re.sub(r'\.(pdf|html?)$', '', re.sub(r'/(pdf|html?)/', '/', u))
+
+
 def held(docs, t, version):
     """Our copy that answers the question, or None: the same address, the same name and date, or (no list) the best we have."""
     if t:
         for d in docs:
-            if norm_url(d['source_url']) == norm_url(t['state_link']) or (d['version_name'].lower() == (t.get('type') or '').lower() and d['version_date'] and d['version_date'] == t.get('date')): return d
+            if one_text(d['source_url']) == one_text(t['state_link']) or (d['version_name'].lower() == (t.get('type') or '').lower() and d['version_date'] and d['version_date'] == t.get('date')): return d
         return None
     L = [d for d in docs if version.lower() in d['version_name'].lower()] if version else ([d for d in docs if is_final(d['version_name'])] or docs)
     return max(L, key=lambda d: d['version_date'] or '') if L else None
