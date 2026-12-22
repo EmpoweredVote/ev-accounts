@@ -256,29 +256,29 @@
       }
     },
     {
-      "id": "eeabd615c4c380a3c8c15fe9f5a90466829c1451a7666e0bb668b0dbfb88284c",
+      "id": "67de280a0bed964950087ada44c3b727bf3120a9f3aeac59162676d0a4ab9723",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/865",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1445",
+      "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-S-865-2017",
+      "instrument_id": "US-S-1445-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-04-06",
-      "note": "co sponsor of US-S-865-2017 (cosponsor 2017-04-06): S 865 (115th Congress): FRAC Act.",
+      "motion": "prime sponsor, introduced 2019-05-14",
+      "note": "prime sponsor of US-S-1445-2019 (introduced 2019-05-14): S 1445 (116th Congress): Central America Reform and Enforcement Act.",
       "subjects": [
-        "Brings fracking under federal underground injection rules by ending its exemption",
-        "Requires disclosure of fracking chemicals before and after operations"
+        "States that people who enter from Mexico and ask for protection cannot be sent back there to wait",
+        "Sets up regional processing centers for refugee applications"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:40:10.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:37.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-865-2017.introduced.txt",
-          "sha256": "4af0e603e29f95adb564ddeec0914f0824e1e0a2f9c3d7ab2586f3aab5fae49b"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s1445is.xml",
+          "sha256": "2ff3d2d60d8bdb948830d785e8c82c9cac3e061ee67bbcfd34e60b9ca1cf3b3b"
         }
       }
     },
@@ -453,6 +453,33 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "eeabd615c4c380a3c8c15fe9f5a90466829c1451a7666e0bb668b0dbfb88284c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/865",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-865-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-06",
+      "note": "co sponsor of US-S-865-2017 (cosponsor 2017-04-06): S 865 (115th Congress): FRAC Act.",
+      "subjects": [
+        "Brings fracking under federal underground injection rules by ending its exemption",
+        "Requires disclosure of fracking chemicals before and after operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-865-2017.introduced.txt",
+          "sha256": "4af0e603e29f95adb564ddeec0914f0824e1e0a2f9c3d7ab2586f3aab5fae49b"
         }
       }
     }

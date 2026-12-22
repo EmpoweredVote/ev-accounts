@@ -989,83 +989,28 @@
       }
     },
     {
-      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-07",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
-      "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
-        }
-      }
-    },
-    {
-      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-3231-2025",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-05-07",
-      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "Requires drilling permit applications to be processed despite pending lawsuits",
-        "Limits courts' power to cancel lease sales or halt activity on the leases"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
-          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
-        }
-      }
-    },
-    {
-      "id": "7e285d99c5c86d551a14b403dd9662691196da3b73b77c2e4c0f7e12aa21dbc1",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7324",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7324-2022",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2022-03-31",
-      "note": "prime sponsor of US-HR-7324-2022 (introduced 2022-03-31): HR 7324 (117th Congress): Gas Prices Relief Act of 2022.",
-      "subjects": [
-        "Temporarily blocks new federal rules that would reduce oil or gas production"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:27:17.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7324-2022.introduced.txt",
-          "sha256": "4d226d2d4ef4955442238336dff346a15c0768e061022ff38a10c3315ecbf1d7"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
       }
     },
@@ -1271,6 +1216,87 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-07",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3231-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-07",
+      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "subjects": [
+        "Requires drilling permit applications to be processed despite pending lawsuits",
+        "Limits courts' power to cancel lease sales or halt activity on the leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
+          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
+        }
+      }
+    },
+    {
+      "id": "7e285d99c5c86d551a14b403dd9662691196da3b73b77c2e4c0f7e12aa21dbc1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7324",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7324-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-03-31",
+      "note": "prime sponsor of US-HR-7324-2022 (introduced 2022-03-31): HR 7324 (117th Congress): Gas Prices Relief Act of 2022.",
+      "subjects": [
+        "Temporarily blocks new federal rules that would reduce oil or gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:27:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7324-2022.introduced.txt",
+          "sha256": "4d226d2d4ef4955442238336dff346a15c0768e061022ff38a10c3315ecbf1d7"
         }
       }
     }

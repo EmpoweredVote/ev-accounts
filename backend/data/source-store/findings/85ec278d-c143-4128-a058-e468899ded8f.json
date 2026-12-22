@@ -969,57 +969,30 @@
       }
     },
     {
-      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "id": "57b50d91e81af730ffaf31cf303aec4584b5a8814bee3fbda127692a342a1124",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
-      "date": "2022",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
+      "instrument_id": "US-HR-586-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-07",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "motion": "co sponsor, cosponsor 2019-05-23",
+      "note": "co sponsor of US-HR-586-2019 (cosponsor 2019-05-23): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
       "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
-        }
-      }
-    },
-    {
-      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
-      "date": "2024",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7476-2024",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-02-29",
-      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
-      "subjects": [
-        "Restarts quarterly onshore oil and gas lease sales at once",
-        "Requires at least four oil and gas lease sales a year in each listed State"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:03.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
-          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
         }
       }
     },
@@ -1401,6 +1374,61 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-07",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-29",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
         }
       }
     }

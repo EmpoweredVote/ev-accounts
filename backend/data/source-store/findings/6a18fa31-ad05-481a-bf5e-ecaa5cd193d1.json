@@ -866,83 +866,109 @@
       }
     },
     {
-      "id": "3103c4aa9b34dd371276be6dccad922dec18c1be474e1d6edd1c1b6e97d0e5a8",
+      "id": "0027a17b2944fb565283107fca1c2d6eeb698ad993ebf6f463766c0622429bbc",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2135",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2662",
+      "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-2135-2017",
+      "instrument_id": "US-HR-2662-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-05-26",
-      "note": "co sponsor of US-HR-2135-2017 (cosponsor 2017-05-26): HR 2135 (115th Congress): Northern Rockies Ecosystem Protection Act.",
+      "motion": "co sponsor, cosponsor 2019-05-10",
+      "note": "co sponsor of US-HR-2662-2019 (cosponsor 2019-05-10): HR 2662 (116th Congress): Asylum Seeker Protection Act.",
       "subjects": [
-        "Bans oil and gas exploration and development, and mining, in special corridor management areas",
-        "Bars oil and gas leasing and mining that impairs evaluated roadless lands until Congress says otherwise"
+        "Bars funding for the Remain in Mexico program"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:30:44.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2135-2017.introduced.txt",
-          "sha256": "24f6fa82f6f0a496e1633537fc949c193bb0c544529eac1be0d83d43cf197a8d"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2662ih.txt",
+          "sha256": "e61e1101b75021d5461042df9ca3160dc6fb4abb5079fec0eace65a68c75e137"
         }
       }
     },
     {
-      "id": "c9a3c652a44018718e080de8c463de75c232b2f8b2301fce32e73fb2dd4ff063",
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4239",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-4239-2017",
+      "instrument_id": "US-HR-541-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-11-03",
-      "note": "co sponsor of US-HR-4239-2017 (cosponsor 2017-11-03): HR 4239 (115th Congress): SECURE American Energy Act.",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
       "subjects": [
-        "Requires approved offshore lease sales to be held",
-        "Drops BLM drilling permits for certain operations on non-federal surface",
-        "Limits the president's power to withdraw offshore areas from leasing"
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:37:00.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4239-2017.introduced.txt",
-          "sha256": "8f9610a0d3f29ce7dddd5f3274f72ae540b91cb1709e23db47d9a16d3104f83d"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
         }
       }
     },
     {
-      "id": "65cea183c5317bf47841a9d1cfd2d0f5a158780098e2f24186bc70a89607bd46",
+      "id": "860c16fa7d29f4c4f25d6488f782d205fc15645e350c946755884f7dc32fd6bc",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2596",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3524",
+      "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-2596-2017",
+      "instrument_id": "US-HR-3524-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-05-23",
-      "note": "co sponsor of US-HR-2596-2017 (cosponsor 2017-05-23): HR 2596 (115th Congress): Castner Range National Monument Act.",
+      "motion": "co sponsor, cosponsor 2019-10-15",
+      "note": "co sponsor of US-HR-3524-2019 (cosponsor 2019-10-15): HR 3524 (116th Congress): Northern Triangle and Border Stabilization Act.",
       "subjects": [
-        "Withdraws federal land in a new national monument from mineral leasing"
+        "Forbids denying or restricting asylum seekers' access to ports of entry",
+        "Ends making people wait outside the country during their cases"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:36:19.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2596-2017.introduced.txt",
-          "sha256": "01cd1e2f384543c23454303081e839ce2091a8c7acc9657ef5a4c7c6a8b3752b"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3524ih.xml",
+          "sha256": "ee88aa21a49a4a82c22ed06add4b2c6adfe487b7d0b9ad9c82bec449f6d1c3d6"
+        }
+      }
+    },
+    {
+      "id": "34121e9015ddfa8197ccdfef39e2f697687744b9057f0652a09bfc8974684cee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8823",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8823-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-09-14",
+      "note": "prime sponsor of US-HR-8823-2022 (introduced 2022-09-14): HR 8823 (117th Congress): Safe Zones Act of 2022.",
+      "subjects": [
+        "Applies the asylum bars at the first screening, so anyone subject to a bar fails it",
+        "Denies a full removal hearing to people referred for asylum screening",
+        "Creates safe zones abroad where people may apply for refugee status"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8823ih.xml",
+          "sha256": "c2f14befaa269e651c99e95a366225bed42ecff84aff8b9894286a1b8f708ba9"
         }
       }
     },
@@ -1324,6 +1350,87 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "3103c4aa9b34dd371276be6dccad922dec18c1be474e1d6edd1c1b6e97d0e5a8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2135",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2135-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-26",
+      "note": "co sponsor of US-HR-2135-2017 (cosponsor 2017-05-26): HR 2135 (115th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans oil and gas exploration and development, and mining, in special corridor management areas",
+        "Bars oil and gas leasing and mining that impairs evaluated roadless lands until Congress says otherwise"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2135-2017.introduced.txt",
+          "sha256": "24f6fa82f6f0a496e1633537fc949c193bb0c544529eac1be0d83d43cf197a8d"
+        }
+      }
+    },
+    {
+      "id": "c9a3c652a44018718e080de8c463de75c232b2f8b2301fce32e73fb2dd4ff063",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4239",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4239-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-11-03",
+      "note": "co sponsor of US-HR-4239-2017 (cosponsor 2017-11-03): HR 4239 (115th Congress): SECURE American Energy Act.",
+      "subjects": [
+        "Requires approved offshore lease sales to be held",
+        "Drops BLM drilling permits for certain operations on non-federal surface",
+        "Limits the president's power to withdraw offshore areas from leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:37:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4239-2017.introduced.txt",
+          "sha256": "8f9610a0d3f29ce7dddd5f3274f72ae540b91cb1709e23db47d9a16d3104f83d"
+        }
+      }
+    },
+    {
+      "id": "65cea183c5317bf47841a9d1cfd2d0f5a158780098e2f24186bc70a89607bd46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2596",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2596-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-23",
+      "note": "co sponsor of US-HR-2596-2017 (cosponsor 2017-05-23): HR 2596 (115th Congress): Castner Range National Monument Act.",
+      "subjects": [
+        "Withdraws federal land in a new national monument from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2596-2017.introduced.txt",
+          "sha256": "01cd1e2f384543c23454303081e839ce2091a8c7acc9657ef5a4c7c6a8b3752b"
         }
       }
     }

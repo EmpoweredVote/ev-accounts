@@ -320,6 +320,528 @@
       }
     },
     {
+      "id": "fc04fa08a820900169dbf64a580645b2d1b52a67149df48b29183a01774df84a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-213-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-SJRES-213-2026 (cosponsor 2026-09-14): SJRES 213 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:28:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119sjres213is.xml",
+          "sha256": "762dd26512185469cb163224ff880100605be4973179ada14c58ea1b7922cfba"
+        }
+      }
+    },
+    {
+      "id": "63a84c958bf52d811afcb136ec96c2570320501e4ab85ee5a1f6f999717359c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2936",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-2936-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-11-21",
+      "note": "co sponsor of US-S-2936-2019 (cosponsor 2019-11-21): S 2936 (116th Congress): Refugee Protection Act of 2019.",
+      "subjects": [
+        "Travel or stay in another country short of firm resettlement cannot be a reason for discretionary denial",
+        "Asylum eligibility is set only by the statute, removing the power to add further limits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s2936is.txt",
+          "sha256": "0abcc9a36a8f586b9083544ff94ad6ed6d4b3de99ee8f1c491bfb08d44409422"
+        }
+      }
+    },
+    {
+      "id": "9f64c330577ec259f87534b49b233d32c86d9341f0ced0f7d80c19cda0996446",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5071",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5071-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-22",
+      "note": "co sponsor of US-S-5071-2026 (cosponsor 2026-07-22): S 5071 (119th Congress): Children's Safe Welcome Act of 2026.",
+      "subjects": [
+        "Lets children, and parents apprehended with them, have asylum claims decided by USCIS in a nonadversarial process",
+        "Only USCIS asylum staff, not border officers, may act as asylum officers in screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:02:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s5071is.txt",
+          "sha256": "7e8d46e84b55ea9901df65bada1158fc01160babbd58108f979025dc519322a6"
+        }
+      }
+    },
+    {
+      "id": "3b99444b26f62316e994c3367f76fc05969258df05db9a904e5fc8109c2876ee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1445",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-1445-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-14",
+      "note": "co sponsor of US-S-1445-2019 (cosponsor 2019-05-14): S 1445 (116th Congress): Central America Reform and Enforcement Act.",
+      "subjects": [
+        "States that people who enter from Mexico and ask for protection cannot be sent back there to wait",
+        "Sets up regional processing centers for refugee applications"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s1445is.xml",
+          "sha256": "2ff3d2d60d8bdb948830d785e8c82c9cac3e061ee67bbcfd34e60b9ca1cf3b3b"
+        }
+      }
+    },
+    {
+      "id": "e34397e3853eade4ed09b17f4cf5369d65b32f305a24ec204649a8517747f5df",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-immigration-policies-in-national-security-supplemental-package",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "passage": "We need meaningful pathways to settlement and citizenship, full and fair processing of protection claims, and safeguards for our DREAMers.",
+      "note": "Senate press statement issued after voting no on the immigration changes in the Feb 2024 supplemental package. He calls for full and fair processing of protection claims, and elsewhere in the statement objects to the package's expanded detention of asylum seekers and rushed legal proceedings.",
+      "subjects": [
+        "full and fair processing of asylum claims",
+        "opposes rushed proceedings",
+        "opposes detention of asylum seekers",
+        "more legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b7a3ca9d081ac4c97ae31546935c3a12f0e3e69d60765e56fd021af4ac8d457b",
+      "kind": "record",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-immigration-policies-in-national-security-supplemental-package",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Feb 2024 national security supplemental package, immigration policy changes (border and asylum provisions)",
+      "note": "He voted no on the immigration policy changes in the Feb 2024 supplemental package, which the statement says expanded detention of asylum seekers and moved new arrivals into rushed proceedings.",
+      "subjects": [
+        "asylum limits in border package",
+        "stricter asylum screening",
+        "asylum seeker detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f81a4544d94acd872168b409e369cf888ee3db140aca353eb28e5eda575d4a5d",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-the-border-act",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "I have long prioritized pathways to citizenship, fair adjudication of asylum claims, limitations on detention, and more legal pathways to entry. Any of these policies would help the executive branch manage the border and the reception of new arrivals in the interior. None of these policies are present in the Border Act, and I voted no.",
+      "note": "Senate press statement on the May 2024 Border Act vote. He says he voted no and lists fair adjudication of asylum claims, limits on detention and more legal pathways as the policies he favors. The same statement calls for more investment in immigration courts, asylum officers and port-of-entry processing capacity.",
+      "subjects": [
+        "fair adjudication of asylum claims",
+        "more legal pathways",
+        "faster asylum decisions",
+        "more port of entry processing",
+        "opposes detention-focused border response"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "51c11878ca6f0480b07afe6af849a721474ce95a63aa96733c993228eba26f87",
+      "kind": "record",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-the-border-act",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "May 2024 Border Act, Senate vote",
+      "note": "He voted no on the Border Act and said it lacked asylum fairness, legal pathways and detention limits.",
+      "subjects": [
+        "asylum limits in border package",
+        "stricter asylum screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7fe4648a3f18aac35966d8b1567da5364d5015d321fdcf0acc4c194d4a44f8f0",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-the-border-act",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "These include increased funding for Shelter and Services Programs (SSP), serious investment in immigration courts and asylum officers, increased investment in processing capacity at ports of entry, and creation of new legal pathways to entry.",
+      "note": "Senate press statement listing steps he says the country can take to manage high numbers of new arrivals: more funding for reception services, more immigration court and asylum officer capacity, more processing capacity at ports of entry, and new legal pathways.",
+      "subjects": [
+        "faster asylum decisions",
+        "more port of entry processing",
+        "more legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74656742a25051de6973af88865d276c546daedb7d62f5817b978bc3f2eae60e",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-biden-administration-asylum-ban",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Limiting our ability to grant legal protection to asylum seekers is irresponsible and ill-advised. The United States has long embraced its obligation to provide refuge to people fleeing persecution.",
+      "note": "Senate press statement on the June 2024 executive order restricting asylum at the border. He opposes it and urges the administration to change course.",
+      "subjects": [
+        "opposes asylum ban at the border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "29532f56d032ba70baa322b3710c76b9559687e90b79ac5fa883f5e75ff124bb",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-statement-on-biden-administration-asylum-ban",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Asylum bans and summary expulsions will only cause more chaos at our borders and more desperation in those seeking safety.",
+      "note": "Same statement: he says asylum bans and summary expulsions worsen disorder at the border.",
+      "subjects": [
+        "opposes asylum ban at the border",
+        "opposes summary expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "41fbbaac94be8933f8d4eda0c205821607f839ce8023e3d7f8e7983fa3f665f3",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-calls-on-dhs-to-ditch-mobile-app-riddled-with-glitches-privacy-problems-for-asylum-seekers",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "passage": "This expanded use of the CBP One app raises troubling issues of inequitable access to — and impermissible limits on — asylum, and has been plagued by significant technical problems and privacy concerns. DHS should shelve the CBP One app immediately,",
+      "note": "Quote from his Feb 2023 letter to DHS, reported in a senate.gov release. He asks DHS to stop requiring an appointment app for people seeking asylum at the southern border and to keep a way to ask for asylum that needs no app or internet.",
+      "subjects": [
+        "asylum appointments at official crossings",
+        "opposes appointment app requirement",
+        "letting people ask for asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "643ffb91a733066b0d27f3d1e311d970dd7903cf1ac46e1fc46fd46c7b7c5abb",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/markey-joins-booker-bush-and-100-congressional-colleagues-in-urging-president-biden-to-reverse-inhumane-immigration-policies-impacting-black-migrants",
+      "date": "2022-02-16",
+      "date_precision": "day",
+      "passage": "It is time to undo the United States’ draconian immigration policies, particularly policies introduced under the Trump Administration, such as the use of Title 42, that circumvent our humanitarian obligations,",
+      "note": "Quote from a joint letter of 101 members of Congress, including him, to the president, reported in his Senate press release. The letter urges an end to Title 42 and removals to Haiti.",
+      "subjects": [
+        "Title 42 expulsions",
+        "opposes pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5be8a4e85b3aac42bda21600aee82ddb5f298cc43370c61de05fda6181f2ec84",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/in-light-of-damning-report-senator-markey-urges-homeland-security-inspector-general-to-open-investigation-into-low-grant-rate-instances-of-bias-at-boston-asylum-office",
+      "date": "2022-05-27",
+      "date_precision": "day",
+      "passage": "An alarming new report documents that the Boston Asylum Office’s grant rate is far below the national average, finding that it is ‘driven by a culture of suspicion toward asylum seekers and an overwhelming predisposition to refer asylum cases to immigration court,’",
+      "note": "Quote from a letter he led, with six colleagues, asking the DHS inspector general to investigate the Boston asylum office's low approval rate and possible bias in asylum interviews.",
+      "subjects": [
+        "asylum interview fairness",
+        "asylum office oversight"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2c4edeed4b83e5ae41ca1b6765aa20768fd98a15d2ecf7936a324bd16da3b17",
+      "kind": "own-words",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-releases-new-comprehensive-report-under-the-radar-documenting-trumps-second-administration-stealth-attack-on-us-immigration-system",
+      "date": "2026-08-07",
+      "date_precision": "day",
+      "passage": "This report shines a light on Trump’s cruel project to dismantle due process, strip immigrants of their lawful status, and turn our immigration courts into deportation machines.",
+      "note": "Senate press statement on his Aug 2026 report on changes to the immigration system. The report's topics include the affirmative asylum system, expedited removal and immigration court backlogs. The statement does not set out his terms for asylum at the border.",
+      "subjects": [
+        "due process in immigration courts",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.287Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8376b1a5a5c58988e2eb548c78cd576703ff1b9e70922264a875fa87a9eeb435",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: nay (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "c0a3afaf654d36d4560e17e9d81ca99632c0ade4cd9cae309d671719c5a560d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: nay (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "108a68e1bdc55ed43360326de68c478a15d87c67905787bffcf0f45ef773d7ae",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: nay (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "369d3e0d9c51d937562e93a18f552da179aff6978b18caeea64f998e1ad3d3ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: nay (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "6beae1aca92efb86e082041f7f03be9dc4c4a1a58d1e6f69a9cd11f0e7d46334",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: nay (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
       "id": "00fd83fe75e233dce4c4e9adefa7a7d695c8144f662b61ae963d7cf6a5e3c030",
       "kind": "record",
       "url": "https://www.congress.gov/bill/115th-congress/senate-bill/767",
@@ -1269,180 +1791,6 @@
           "sha256": "7d8629e2d6e4b223a2a439ef57f699889923569e6d7273059cb67df11f437678"
         }
       }
-    },
-    {
-      "id": "8376b1a5a5c58988e2eb548c78cd576703ff1b9e70922264a875fa87a9eeb435",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
-      "date": "2017-02-02",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-38-2017",
-      "act": "nay",
-      "motion": "Passed Senate without amendment (Roll 43)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: nay (tally 54–45); census gate: none.",
-      "subjects": [
-        "Cancels the Stream Protection Rule issued by the surface mining office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:00.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
-          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
-        }
-      }
-    },
-    {
-      "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
-      "date": "2025-10-08",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-104-2025",
-      "act": "nay",
-      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: nay (tally 52–47); census gate: none.",
-      "subjects": [
-        "cancels the Miles City land use plan amendment"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:45:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
-          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
-        }
-      }
-    },
-    {
-      "id": "c0a3afaf654d36d4560e17e9d81ca99632c0ade4cd9cae309d671719c5a560d5",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
-      "date": "2025-11-20",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-130-2025",
-      "act": "nay",
-      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: nay (tally 51–43); census gate: none.",
-      "subjects": [
-        "Cancels the federal land management plan amendment for the Buffalo Field Office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:01.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
-          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
-        }
-      }
-    },
-    {
-      "id": "108a68e1bdc55ed43360326de68c478a15d87c67905787bffcf0f45ef773d7ae",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
-      "date": "2025-10-30",
-      "date_precision": "day",
-      "instrument_id": "US-SJRES-80-2025",
-      "act": "nay",
-      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: nay (tally 52–45); census gate: none.",
-      "subjects": [
-        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:35.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
-          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
-        }
-      }
-    },
-    {
-      "id": "369d3e0d9c51d937562e93a18f552da179aff6978b18caeea64f998e1ad3d3ba",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
-      "date": "2025-10-08",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-105-2025",
-      "act": "nay",
-      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: nay (tally 50–45); census gate: none.",
-      "subjects": [
-        "Cancels the federal land management plan for the North Dakota Field Office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:45:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
-          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
-        }
-      }
-    },
-    {
-      "id": "6beae1aca92efb86e082041f7f03be9dc4c4a1a58d1e6f69a9cd11f0e7d46334",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
-      "date": "2025-12-04",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-131-2025",
-      "act": "nay",
-      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: nay (tally 49–45); census gate: none.",
-      "subjects": [
-        "cancels the December 2024 leasing plan for the Coastal Plain"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:01.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
-          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
-        }
-      }
     }
   ],
   "searches": [
@@ -1469,6 +1817,38 @@
       ],
       "found": 7,
       "at": "2026-12-03T00:29:37.618Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter credible fear screening",
+        "waiting in Mexico",
+        "asylum ban or pause at the border",
+        "official crossings and appointment app",
+        "Title 42 expulsions",
+        "faster asylum decisions and immigration courts",
+        "more legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "Office check: in scope. Sitting senator for Massachusetts who won the 1 Sept 2026 primary (news results from PBS, WBUR and the Boston Globe) and is on the November 2026 ballot; confirmed from search results, not separately fetched",
+        "On the Record: 0 appearances, 0 candidates",
+        "search 1 (\"Edward J. Markey\" asylum): returned his own press releases on the 2024 Border Act and asylum order, the Boston asylum office letter, and 2019 joint letters with other lawmakers; opened the senate.gov ones",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): only joint letters on other members' sites listing him as a co-signer; no statement of his own found, nothing fetched",
+        "search 3 (Title 42 border): returned a 2022 senate.gov release on a joint letter urging an end to Title 42; opened and saved",
+        "search 4 (border bill asylum 2024): returned the Feb 2024 and May 2024 statements on the supplemental package and Border Act, and the June 2024 statement on the asylum executive order; opened and saved",
+        "search 5 (immigration issues border): returned senate.gov releases, the senate.gov immigration priorities page, and a third-party ratings page (lead only); opened the priorities page and the Aug 2026 report release",
+        "search 6 (site:markey.senate.gov asylum border): returned the CBP One app letter, Boston asylum office letter and the Under the Radar II report; opened and saved",
+        "official Senate site (https://www.markey.senate.gov): read the press releases and priorities page named above; the priorities page has nothing on the terms of asylum at the border beyond border visits in 2018 and 2019",
+        "blocked: https://ballotpedia.org/Edward_Markey (403)",
+        "blocked: https://www.congress.gov/member/edward-markey/M000133 (403); the four sponsorships on file were not re-collected",
+        "not reviewed: the 2019 joint letter on Boston asylum interviews and the 2021 Remain in Mexico co-signed letters (hosted on other members' sites, seen only in search results)"
+      ],
+      "found": 11,
+      "at": "2026-12-22T19:36:42.287Z",
       "by": "source-collector"
     }
   ]

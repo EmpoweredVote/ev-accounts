@@ -243,6 +243,34 @@
         "fetched_at": "2026-12-03T00:27:15.677Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "eb75e142d476ff1595f2641b2b788bb29f9ae26fec74245c9db07f879a8d40d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8827",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-15",
+      "note": "co sponsor of US-HR-8827-2026 (cosponsor 2026-05-15): HR 8827 (119th Congress): ASSIMILATION Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country on the way",
+        "Raises the credible fear screening standard to more likely than not",
+        "Sets a $500 asylum filing fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:28:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8827ih.xml",
+          "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
+        }
+      }
     }
   ],
   "searches": [

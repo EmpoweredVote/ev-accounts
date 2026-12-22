@@ -708,83 +708,28 @@
       }
     },
     {
-      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "id": "cb25657c93df896a1219b98cee98265ce90a0c927d24053e229f2e0766ac862a",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/215",
       "date": "2026",
       "date_precision": "year",
-      "instrument_id": "US-HR-7977-2026",
+      "instrument_id": "US-HJRES-215-2026",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-03-18",
-      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HJRES-215-2026 (cosponsor 2026-09-14): HJRES 215 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
       "subjects": [
-        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
-        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
-          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
-        }
-      }
-    },
-    {
-      "id": "852cbf0a9f40aa0d8ddd294541691847daa756494973619175db287647bd1ecc",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1728",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1728-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-02-27",
-      "note": "co sponsor of US-HR-1728-2025 (cosponsor 2025-02-27): HR 1728 (119th Congress): Colorado Outdoor Recreation and Economy Act.",
-      "subjects": [
-        "Withdraws the Thompson Divide area from mineral leasing, subject to existing rights",
-        "Withdraws San Juan covered land and Naturita Canyon from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:25:02.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1728-2025.introduced.txt",
-          "sha256": "805e49eaabeb2b2be2290359b18ffe479aa8d90f23951a2eb4312f43dce502bd"
-        }
-      }
-    },
-    {
-      "id": "b8ed01af41353d93b747d0d38a38a82fd23ce086ffd497fa37bc26f116edb627",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3437",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-3437-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-05-17",
-      "note": "co sponsor of US-HR-3437-2023 (cosponsor 2023-05-17): HR 3437 (118th Congress): Colorado Outdoor Recreation and Economy Act.",
-      "subjects": [
-        "Withdraws the Thompson Divide area from mineral leasing, subject to existing rights",
-        "Withdraws San Juan covered land and Naturita Canyon from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:41:52.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3437-2023.introduced.txt",
-          "sha256": "8908411d358bcc7bbf8a1135f90f26dea7ceb42d9b48cc61edfeace97444ff8c"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hjres215ih.txt",
+          "sha256": "8db42f7d1ef16689e1adf70d4cc5bb0d4130761e9eadccef8b40e27ff6828023"
         }
       }
     },
@@ -990,6 +935,87 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "852cbf0a9f40aa0d8ddd294541691847daa756494973619175db287647bd1ecc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1728",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1728-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-27",
+      "note": "co sponsor of US-HR-1728-2025 (cosponsor 2025-02-27): HR 1728 (119th Congress): Colorado Outdoor Recreation and Economy Act.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing, subject to existing rights",
+        "Withdraws San Juan covered land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:25:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1728-2025.introduced.txt",
+          "sha256": "805e49eaabeb2b2be2290359b18ffe479aa8d90f23951a2eb4312f43dce502bd"
+        }
+      }
+    },
+    {
+      "id": "b8ed01af41353d93b747d0d38a38a82fd23ce086ffd497fa37bc26f116edb627",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3437",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3437-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-17",
+      "note": "co sponsor of US-HR-3437-2023 (cosponsor 2023-05-17): HR 3437 (118th Congress): Colorado Outdoor Recreation and Economy Act.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing, subject to existing rights",
+        "Withdraws San Juan covered land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:41:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3437-2023.introduced.txt",
+          "sha256": "8908411d358bcc7bbf8a1135f90f26dea7ceb42d9b48cc61edfeace97444ff8c"
         }
       }
     }

@@ -688,84 +688,349 @@
       }
     },
     {
-      "id": "621aef5b602ece53e30e0cd6b63435a8e210d9e9e7d6f18bf380763a2045c586",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/4696",
-      "date": "2021",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-4696-2021",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-07-26",
-      "note": "co sponsor of US-HR-4696-2021 (cosponsor 2021-07-26): HR 4696 (117th Congress): American Shores Protection Act.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "Extends the existing offshore leasing moratorium by ten years",
-        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:04.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4696-2021.introduced.txt",
-          "sha256": "6772d104e857e2dfd6199c157064431c02c6def088facd9f7b32a52739f6bcf8"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
       }
     },
     {
-      "id": "eff11043ea5c9fa35b9be93e2ff980f85ab134a9ad44781c46ee6916c65c2063",
+      "id": "dcb2042432fa4f2f198ac86d7f7610398c5bcd46ff8baef7bb3c2ba57a7fbcae",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/583",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6939",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6939-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-04-23",
+      "note": "co sponsor of US-HR-6939-2024 (cosponsor 2024-04-23): HR 6939 (118th Congress): REMAIN in Mexico Act of 2024.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6939ih.txt",
+          "sha256": "2b88b7b59d8e4f507c673aebbbdf3ae3f768ece25e8afe74e06b858bcfa80334"
+        }
+      }
+    },
+    {
+      "id": "5b44c06bcd9568635ba1848c8d7458da854b38f8614d3ce672ab0c29dd3d4128",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/29",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-583-2023",
+      "instrument_id": "US-HR-29-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-01-26",
-      "note": "co sponsor of US-HR-583-2023 (cosponsor 2023-01-26): HR 583 (118th Congress): American Shores Protection Act of 2023.",
+      "motion": "co sponsor, cosponsor 2024-04-23",
+      "note": "co sponsor of US-HR-29-2023 (cosponsor 2024-04-23): HR 29 (118th Congress): Border Safety and Security Act of 2023.",
       "subjects": [
-        "Extends the existing offshore leasing moratorium by ten years",
-        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+        "Lets the Secretary bar entry of people without valid documents at a land or sea border",
+        "Requires barring their entry whenever they cannot all be detained or made to wait outside the country"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:26.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-583-2023.introduced.txt",
-          "sha256": "f5a595d31ac7324f7d3dfe0dba77c46c7915559a69361a764351424249cc0175"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr29ih.txt",
+          "sha256": "3787a12af55ba9ac186ff2e5dcbc22e6d675bc20df906d3eaa78b638e596da82"
         }
       }
     },
     {
-      "id": "d4734413a1491309ee67d95cc4c56fb1ae0a5da32373b05e5589f97101811d20",
+      "id": "7fa352af5a7e9becc1def6d9045b58b45085e496fbefbd720259dcaf49788bb1",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6960",
-      "date": "2022",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-6960-2022",
+      "instrument_id": "US-HR-116-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-07",
-      "note": "co sponsor of US-HR-6960-2022 (cosponsor 2022-03-07): HR 6960 (117th Congress): REFUSE PUTIN Act.",
+      "motion": "co sponsor, cosponsor 2025-12-17",
+      "note": "co sponsor of US-HR-116-2025 (cosponsor 2025-12-17): HR 116 (119th Congress): Stopping Border Surges Act.",
       "subjects": [
-        "rescinds the order that halted Arctic refuge leasing activity and restored Arctic offshore withdrawals",
-        "rescinds the order that paused new federal oil and gas leasing",
-        "directs agencies to ease rules on energy producers"
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection and were denied there, were trafficking victims, or crossed only non-treaty countries",
+        "Raises the credible fear screening standard"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:42:56.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6960-2022.introduced.txt",
-          "sha256": "1e52fa128c54367b77290cd9e507daa4009b03924df27bb8f8562c8a553ca97b"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr116ih.txt",
+          "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
+        }
+      }
+    },
+    {
+      "id": "900ab7f2ad0defceebaa3f499d4f41122073be9eeaa20559203e9d0212cfd68f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/82",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-82-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-HJRES-82-2022 (cosponsor 2022-04-28): HJRES 82 (117th Congress): Disapproving of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hjres82ih.txt",
+          "sha256": "ee13c95ff57ee89f1ba0bc26b3535f93814eac1c9ed12bf8f7260af202d0a224"
+        }
+      }
+    },
+    {
+      "id": "d292e5060de42ddabff18554e2207b430194df713d9c6b5a2d23075386e210ed",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/171",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-171-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-11",
+      "note": "co sponsor of US-HJRES-171-2024 (cosponsor 2024-07-11): HJRES 171 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres171ih.txt",
+          "sha256": "72d0b3323b4942e0287ad335c70ca7a574781579d9b1ecc90a4c7d591cc32026"
+        }
+      }
+    },
+    {
+      "id": "74874be40749dfedcfc99d50d3515b500004ae2c1345d3469d08971fe0011c9d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8460",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8460-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-23",
+      "note": "co sponsor of US-HR-8460-2026 (cosponsor 2026-04-23): HR 8460 (119th Congress): Territorial Protection and Sovereignty Act.",
+      "subjects": [
+        "repeal of temporary protected status"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8460ih.txt",
+          "sha256": "18bcf01b124582cc37398d4eeface48e524d191017bde43099d5488538cfd26b"
+        }
+      }
+    },
+    {
+      "id": "949e8ccafa6c17b55bc7f356a452b759daef165b548dda445e7e9e9b8fb3d2cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3984",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3984-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-06-12",
+      "note": "prime sponsor of US-HR-3984-2025 (introduced 2025-06-12): HR 3984 (119th Congress): Expedited Removal Expansion Act of 2025.",
+      "subjects": [
+        "Widens fast-track removal of arriving people to every ground of inadmissibility"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr3984ih.txt",
+          "sha256": "1c14d96343a425d9dff759f0834097e86490d98cc82040ef262dd93bb4915559"
+        }
+      }
+    },
+    {
+      "id": "7c4f78808388a8038d28b5b3ea8281609e052c5d154efecc0b11c9feddffa7d8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1394",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1394-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-04-23",
+      "note": "co sponsor of US-HR-1394-2023 (cosponsor 2024-04-23): HR 1394 (118th Congress): American SAFER Act of 2023.",
+      "subjects": [
+        "Makes fast-track removal mandatory for a group of people for whom it was previously optional",
+        "Applies fast-track removal wherever a person is found, with no limit based on distance from the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1394ih.txt",
+          "sha256": "64cfb771c7b8c2efd04021a83e120c483be4d00b0915e58b5e98b751e2a9aea8"
+        }
+      }
+    },
+    {
+      "id": "501157445d14dcf88a4ca9dfca1199bc40d81d9c9c1829663a1fe50fa4804f91",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6170",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6170-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-04-23",
+      "note": "co sponsor of US-HR-6170-2023 (cosponsor 2024-04-23): HR 6170 (118th Congress): Border Security and Terrorism Prevention Act.",
+      "subjects": [
+        "Stops processing of people seeking entry at southern border ports of entry until a security certification is made",
+        "Requires detention and quick removal of everyone apprehended along the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6170ih.txt",
+          "sha256": "8b53ff8e15e9f26751109d96842ffce179a5e34e8e8d8bf502261761f7a07d65"
+        }
+      }
+    },
+    {
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
+        }
+      }
+    },
+    {
+      "id": "23a2aa4c83a2953c1a50a23d8b9c9e0c69cc02f5353ca4b23ba4ce4097fa6a11",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/86",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-86-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-04-23",
+      "note": "co sponsor of US-HR-86-2023 (cosponsor 2024-04-23): HR 86 (118th Congress): Ending Catch and Release Act of 2023.",
+      "subjects": [
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires detention or return to the neighboring country while the claim is considered",
+        "Widens fast-track removal to more grounds of inadmissibility"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr86ih.xml",
+          "sha256": "c131c8c8117f77cf50d07e63d919a162a6acecc803c2692c4dc6b422fe307465"
+        }
+      }
+    },
+    {
+      "id": "001ecc9be417dbde9d1ce6bc005b3dcb8098027df88f033bf5c2857aa305ab62",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/57",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-57-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-03",
+      "note": "co sponsor of US-HR-57-2025 (cosponsor 2025-01-03): HR 57 (119th Congress): Ending Catch and Release Act of 2025.",
+      "subjects": [
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires detention or return to the neighboring country while the claim is considered",
+        "Widens fast-track removal to more grounds of inadmissibility"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr57ih.xml",
+          "sha256": "30337852c152b460ff824629329706b057a802578b5bbdedbca74a48d55cbfdf"
         }
       }
     },
@@ -971,6 +1236,88 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "621aef5b602ece53e30e0cd6b63435a8e210d9e9e7d6f18bf380763a2045c586",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/4696",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4696-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-07-26",
+      "note": "co sponsor of US-HR-4696-2021 (cosponsor 2021-07-26): HR 4696 (117th Congress): American Shores Protection Act.",
+      "subjects": [
+        "Extends the existing offshore leasing moratorium by ten years",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4696-2021.introduced.txt",
+          "sha256": "6772d104e857e2dfd6199c157064431c02c6def088facd9f7b32a52739f6bcf8"
+        }
+      }
+    },
+    {
+      "id": "eff11043ea5c9fa35b9be93e2ff980f85ab134a9ad44781c46ee6916c65c2063",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/583",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-583-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-26",
+      "note": "co sponsor of US-HR-583-2023 (cosponsor 2023-01-26): HR 583 (118th Congress): American Shores Protection Act of 2023.",
+      "subjects": [
+        "Extends the existing offshore leasing moratorium by ten years",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-583-2023.introduced.txt",
+          "sha256": "f5a595d31ac7324f7d3dfe0dba77c46c7915559a69361a764351424249cc0175"
+        }
+      }
+    },
+    {
+      "id": "d4734413a1491309ee67d95cc4c56fb1ae0a5da32373b05e5589f97101811d20",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6960",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6960-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-07",
+      "note": "co sponsor of US-HR-6960-2022 (cosponsor 2022-03-07): HR 6960 (117th Congress): REFUSE PUTIN Act.",
+      "subjects": [
+        "rescinds the order that halted Arctic refuge leasing activity and restored Arctic offshore withdrawals",
+        "rescinds the order that paused new federal oil and gas leasing",
+        "directs agencies to ease rules on energy producers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6960-2022.introduced.txt",
+          "sha256": "1e52fa128c54367b77290cd9e507daa4009b03924df27bb8f8562c8a553ca97b"
         }
       }
     }

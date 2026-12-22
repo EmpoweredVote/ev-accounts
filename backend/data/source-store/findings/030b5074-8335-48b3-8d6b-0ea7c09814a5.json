@@ -1026,299 +1026,28 @@
       }
     },
     {
-      "id": "3a59942c965dda8ac927fecfa7cd18e4a6bd225f5e46d1b7431e97d78d8d0496",
+      "id": "4ec28dd2645d67c600f6de38c3a0daf3b9a11cffeece2a454e406a6a8d6ae814",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-543-2021",
+      "instrument_id": "US-HR-1259-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-01-28",
-      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-01-28): HR 543 (117th Congress): POWER Act.",
+      "motion": "co sponsor, cosponsor 2021-10-28",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-10-28): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
       "subjects": [
-        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
-        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:11.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
-          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
-        }
-      }
-    },
-    {
-      "id": "20ce69fb5d8114d29cf230b2529faddb065b6774e77ccb0cf8138c9d83c8e732",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-HJRES-38-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-01-30",
-      "note": "co sponsor of US-HJRES-38-2017 (cosponsor 2017-01-30): HJRES 38 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
-      "subjects": [
-        "Cancels the Stream Protection Rule issued by the surface mining office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:00.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
-          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
-        }
-      }
-    },
-    {
-      "id": "7949fbad85271376840b1b229c50439690933d0f89d1d79b21c428aec2391c5e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1597",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1597-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-03-03",
-      "note": "co sponsor of US-HR-1597-2021 (cosponsor 2021-03-03): HR 1597 (117th Congress): Southern Nevada Economic Development and Conservation Act.",
-      "subjects": [
-        "withdraws the new Special Management Areas from mineral leasing",
-        "withdraws off-highway vehicle recreation areas from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:40:40.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1597-2021.introduced.txt",
-          "sha256": "d5976023510af6a88682148973de25ed468479c86b5b6b37a7498a3cc7f726e7"
-        }
-      }
-    },
-    {
-      "id": "3a5a0d2a66e0184a1a2efce480271b9d1eba669322647f43bdc3ae9b4d2f72c7",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1107",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1107-2017",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2017-02-16",
-      "note": "prime sponsor of US-HR-1107-2017 (introduced 2017-02-16): HR 1107 (115th Congress): Pershing County Economic Development and Conservation Act.",
-      "subjects": [
-        "Withdraws new wilderness areas from mineral leasing",
-        "Temporarily withdraws land selected for sale or exchange from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:35:37.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1107-2017.introduced.txt",
-          "sha256": "40cb87553fda0eb75dbcf854a3ddcd18986c86d9623c894e957b9ab82f6f75a7"
-        }
-      }
-    },
-    {
-      "id": "654d88737713a9d643a01d57441d0c8e0acc40dbae30f7c67c3146576b9b98c3",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2134",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2134-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-03-14",
-      "note": "co sponsor of US-HR-2134-2025 (cosponsor 2025-03-14): HR 2134 (119th Congress): Southern Nevada Economic Development and Conservation Act.",
-      "subjects": [
-        "Withdraws Special Management Areas from mineral leasing",
-        "Withdraws off-highway vehicle recreation areas from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:25:15.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2134-2025.introduced.txt",
-          "sha256": "07cd4d78bd92a67981677ed019dd49243a9ac560b8ba50cd6ac85c929a8944e5"
-        }
-      }
-    },
-    {
-      "id": "18a37b4a7ea0764c25827e7703eb993768818ce2da3f62598024ac11f5964c9d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2317-2025",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-03-25",
-      "note": "prime sponsor of US-HR-2317-2025 (introduced 2025-03-25): HR 2317 (119th Congress): Northern Nevada Economic Development and Conservation Act of 2026.",
-      "subjects": [
-        "Withdraws new wilderness in Douglas County from mineral leasing",
-        "Withdraws new wilderness areas in Pershing County"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:35:59.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2317-2025.introduced.txt",
-          "sha256": "a98de690f8673fa81eacb7e07e66d2f195d006fe79bbe2270658b47b18724e2b"
-        }
-      }
-    },
-    {
-      "id": "5c46a6d244ae5470cde0e863a1d8bed4363b9161fc4d81af4e291c7ce949968d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/252",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-252-2019",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2019-01-04",
-      "note": "prime sponsor of US-HR-252-2019 (introduced 2019-01-04): HR 252 (116th Congress): Pershing County Economic Development and Conservation Act.",
-      "subjects": [
-        "Withdraws new wilderness areas from mineral leasing",
-        "Temporarily withdraws land selected for sale or exchange from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-252-2019.introduced.txt",
-          "sha256": "af47169f4fe82a5d3ba55e7ee87f5a074a103c1b06911f295290b916f9207d86"
-        }
-      }
-    },
-    {
-      "id": "3e03d905f8dbd078b458a71bc9e192276b7b39b6b0f9408499a8123711cc0ddb",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3173",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-3173-2023",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2023-05-10",
-      "note": "prime sponsor of US-HR-3173-2023 (introduced 2023-05-10): HR 3173 (118th Congress): Northern Nevada Economic Development and Conservation Act of 2024.",
-      "subjects": [
-        "Withdraws about 309,272 acres of national forest land in the Ruby Mountains from mineral leasing",
-        "Withdraws Ruby Lake National Wildlife Refuge land from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:25:53.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3173-2023.introduced.txt",
-          "sha256": "eb6f15f6949c2e9419587cccf3134fb94dc6ca4f3a3838a63ac15c1ca14fc280"
-        }
-      }
-    },
-    {
-      "id": "1a8cb9158d1c96d6e503d1b28d534d6c0769747ba193a4e2df1c89039cba150c",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5243",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5243-2021",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2021-09-14",
-      "note": "prime sponsor of US-HR-5243-2021 (introduced 2021-09-14): HR 5243 (117th Congress): Northern Nevada Economic Development, Conservation, and Military Modernization Act of 2021.",
-      "subjects": [
-        "closes Ruby Mountains national forest land to mineral leasing",
-        "closes Ruby Lake National Wildlife Refuge to mineral leasing",
-        "withdraws the B-16, B-17, B-19 and B-20 military ranges from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:42:03.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5243-2021.introduced.txt",
-          "sha256": "77d3f86405187ce609d68c8fb2d90b1786e55996ee7a86803e902116bc70f237"
-        }
-      }
-    },
-    {
-      "id": "23da0895bbacb899fe2cbdbbc646c5dbc7cbcce4f1eb57bc9242aeef56b91d7f",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/6228",
-      "date": "2020",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6228-2020",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2020-03-12",
-      "note": "prime sponsor of US-HR-6228-2020 (introduced 2020-03-12): HR 6228 (116th Congress): Northern Nevada Economic Development and Conservation Act of 2020.",
-      "subjects": [
-        "bars oil and gas leases on national forest land in the Ruby Mountains",
-        "withdraws new wilderness areas from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:26:51.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6228-2020.introduced.txt",
-          "sha256": "396edf414634e675a851378d876cddbadcb979d534bdf59b32fba45082fd194f"
-        }
-      }
-    },
-    {
-      "id": "23c169fa33bdee82cbd441b27b0f8befb1d2d79a69176c30d226e053192c3d56",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/6889",
-      "date": "2020",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6889-2020",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2020-05-15",
-      "note": "prime sponsor of US-HR-6889-2020 (introduced 2020-05-15): HR 6889 (116th Congress): Northern Nevada Economic Development, Conservation and Military Modernization Act of 2020.",
-      "subjects": [
-        "Withdraws the B–16, B–17, B–19 and B–20 military ranges from mineral leasing for 20 years",
-        "Withdraws transportation corridors from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:42:48.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6889-2020.introduced.txt",
-          "sha256": "ab1d4b6b70cab96e0e29dd8fa68369926bc1146f84c0b12261f731c69214f705"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
         }
       }
     },
@@ -1700,6 +1429,303 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "3a59942c965dda8ac927fecfa7cd18e4a6bd225f5e46d1b7431e97d78d8d0496",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-543-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-01-28): HR 543 (117th Congress): POWER Act.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
+          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
+        }
+      }
+    },
+    {
+      "id": "20ce69fb5d8114d29cf230b2529faddb065b6774e77ccb0cf8138c9d83c8e732",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-38-2017 (cosponsor 2017-01-30): HJRES 38 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "7949fbad85271376840b1b229c50439690933d0f89d1d79b21c428aec2391c5e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1597",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1597-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-03",
+      "note": "co sponsor of US-HR-1597-2021 (cosponsor 2021-03-03): HR 1597 (117th Congress): Southern Nevada Economic Development and Conservation Act.",
+      "subjects": [
+        "withdraws the new Special Management Areas from mineral leasing",
+        "withdraws off-highway vehicle recreation areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:40:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1597-2021.introduced.txt",
+          "sha256": "d5976023510af6a88682148973de25ed468479c86b5b6b37a7498a3cc7f726e7"
+        }
+      }
+    },
+    {
+      "id": "3a5a0d2a66e0184a1a2efce480271b9d1eba669322647f43bdc3ae9b4d2f72c7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1107",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1107-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-02-16",
+      "note": "prime sponsor of US-HR-1107-2017 (introduced 2017-02-16): HR 1107 (115th Congress): Pershing County Economic Development and Conservation Act.",
+      "subjects": [
+        "Withdraws new wilderness areas from mineral leasing",
+        "Temporarily withdraws land selected for sale or exchange from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1107-2017.introduced.txt",
+          "sha256": "40cb87553fda0eb75dbcf854a3ddcd18986c86d9623c894e957b9ab82f6f75a7"
+        }
+      }
+    },
+    {
+      "id": "654d88737713a9d643a01d57441d0c8e0acc40dbae30f7c67c3146576b9b98c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2134",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2134-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-14",
+      "note": "co sponsor of US-HR-2134-2025 (cosponsor 2025-03-14): HR 2134 (119th Congress): Southern Nevada Economic Development and Conservation Act.",
+      "subjects": [
+        "Withdraws Special Management Areas from mineral leasing",
+        "Withdraws off-highway vehicle recreation areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:25:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2134-2025.introduced.txt",
+          "sha256": "07cd4d78bd92a67981677ed019dd49243a9ac560b8ba50cd6ac85c929a8944e5"
+        }
+      }
+    },
+    {
+      "id": "18a37b4a7ea0764c25827e7703eb993768818ce2da3f62598024ac11f5964c9d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2317-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-03-25",
+      "note": "prime sponsor of US-HR-2317-2025 (introduced 2025-03-25): HR 2317 (119th Congress): Northern Nevada Economic Development and Conservation Act of 2026.",
+      "subjects": [
+        "Withdraws new wilderness in Douglas County from mineral leasing",
+        "Withdraws new wilderness areas in Pershing County"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:35:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2317-2025.introduced.txt",
+          "sha256": "a98de690f8673fa81eacb7e07e66d2f195d006fe79bbe2270658b47b18724e2b"
+        }
+      }
+    },
+    {
+      "id": "5c46a6d244ae5470cde0e863a1d8bed4363b9161fc4d81af4e291c7ce949968d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/252",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-252-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-01-04",
+      "note": "prime sponsor of US-HR-252-2019 (introduced 2019-01-04): HR 252 (116th Congress): Pershing County Economic Development and Conservation Act.",
+      "subjects": [
+        "Withdraws new wilderness areas from mineral leasing",
+        "Temporarily withdraws land selected for sale or exchange from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-252-2019.introduced.txt",
+          "sha256": "af47169f4fe82a5d3ba55e7ee87f5a074a103c1b06911f295290b916f9207d86"
+        }
+      }
+    },
+    {
+      "id": "3e03d905f8dbd078b458a71bc9e192276b7b39b6b0f9408499a8123711cc0ddb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3173",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3173-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-05-10",
+      "note": "prime sponsor of US-HR-3173-2023 (introduced 2023-05-10): HR 3173 (118th Congress): Northern Nevada Economic Development and Conservation Act of 2024.",
+      "subjects": [
+        "Withdraws about 309,272 acres of national forest land in the Ruby Mountains from mineral leasing",
+        "Withdraws Ruby Lake National Wildlife Refuge land from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:25:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3173-2023.introduced.txt",
+          "sha256": "eb6f15f6949c2e9419587cccf3134fb94dc6ca4f3a3838a63ac15c1ca14fc280"
+        }
+      }
+    },
+    {
+      "id": "1a8cb9158d1c96d6e503d1b28d534d6c0769747ba193a4e2df1c89039cba150c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5243",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5243-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-09-14",
+      "note": "prime sponsor of US-HR-5243-2021 (introduced 2021-09-14): HR 5243 (117th Congress): Northern Nevada Economic Development, Conservation, and Military Modernization Act of 2021.",
+      "subjects": [
+        "closes Ruby Mountains national forest land to mineral leasing",
+        "closes Ruby Lake National Wildlife Refuge to mineral leasing",
+        "withdraws the B-16, B-17, B-19 and B-20 military ranges from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:42:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5243-2021.introduced.txt",
+          "sha256": "77d3f86405187ce609d68c8fb2d90b1786e55996ee7a86803e902116bc70f237"
+        }
+      }
+    },
+    {
+      "id": "23da0895bbacb899fe2cbdbbc646c5dbc7cbcce4f1eb57bc9242aeef56b91d7f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/6228",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6228-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2020-03-12",
+      "note": "prime sponsor of US-HR-6228-2020 (introduced 2020-03-12): HR 6228 (116th Congress): Northern Nevada Economic Development and Conservation Act of 2020.",
+      "subjects": [
+        "bars oil and gas leases on national forest land in the Ruby Mountains",
+        "withdraws new wilderness areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6228-2020.introduced.txt",
+          "sha256": "396edf414634e675a851378d876cddbadcb979d534bdf59b32fba45082fd194f"
+        }
+      }
+    },
+    {
+      "id": "23c169fa33bdee82cbd441b27b0f8befb1d2d79a69176c30d226e053192c3d56",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/6889",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6889-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2020-05-15",
+      "note": "prime sponsor of US-HR-6889-2020 (introduced 2020-05-15): HR 6889 (116th Congress): Northern Nevada Economic Development, Conservation and Military Modernization Act of 2020.",
+      "subjects": [
+        "Withdraws the B–16, B–17, B–19 and B–20 military ranges from mineral leasing for 20 years",
+        "Withdraws transportation corridors from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:42:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6889-2020.introduced.txt",
+          "sha256": "ab1d4b6b70cab96e0e29dd8fa68369926bc1146f84c0b12261f731c69214f705"
         }
       }
     }

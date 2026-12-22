@@ -556,29 +556,30 @@
       }
     },
     {
-      "id": "b3d579f00bb03ce4e2d85ad4ec0bac9c81817a546d353fe06ec0124f12426cc4",
+      "id": "b9ea264d44475df9d8af2c38a5f1146984de7b076a61b3b3bcb8c325bc7b2638",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
-      "date": "2024",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-7476-2024",
+      "instrument_id": "US-HR-116-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-03-01",
-      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-03-01): HR 7476 (118th Congress): Countering Communist China Act.",
+      "motion": "co sponsor, cosponsor 2026-08-03",
+      "note": "co sponsor of US-HR-116-2025 (cosponsor 2026-08-03): HR 116 (119th Congress): Stopping Border Surges Act.",
       "subjects": [
-        "Restarts quarterly onshore oil and gas lease sales at once",
-        "Requires at least four oil and gas lease sales a year in each listed State"
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection and were denied there, were trafficking victims, or crossed only non-treaty countries",
+        "Raises the credible fear screening standard"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
-          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr116ih.txt",
+          "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
         }
       }
     },
@@ -784,6 +785,33 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "b3d579f00bb03ce4e2d85ad4ec0bac9c81817a546d353fe06ec0124f12426cc4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-01",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-03-01): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
         }
       }
     }

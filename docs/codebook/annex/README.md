@@ -162,12 +162,13 @@ is a new revision.
 
 | Topic | Season 3 revision | Status |
 |---|---|---|
+| [`2020-election`](season3/2020-election.md) | `bab34b04-f7e7-46e2-a462-bcaa361d2eb2` (v2 r2, CA_0781, applied 2026-12-22) | draft 2026-12-22; four rungs, question and evidence rules ruled; other readings proposed |
 | [`homelessness-response`](season3/homelessness-response.md) | `749f4a19-594d-4cfa-9d82-065228f144f9` (v3 r3, CA_0775, applied 2026-12-22) | draft 2026-12-22; question, rungs and rung map ruled; coder readings proposed |
 | [`border-security`](season3/border-security.md) | `1324919a-9ce8-4bec-b45f-f5f227826a52` (v2 r2, CA_0778, applied 2026-12-22) | shown as "Asylum at the Border"; question, rungs, name and coder readings ruled 2026-12-22 |
 | [`fossil-fuels`](season3/fossil-fuels.md) | `94431d39-557b-4ad2-b41b-3be4d661638f` (v2 r4, CA_0779, applied 2026-12-22) | question, rungs, rung map and coder readings ruled 2026-12-22 |
 | [`education-library-books`](season3/education-library-books.md) | `8fe4818a-297d-4ccd-8dea-b701f426566a` (v2 r3, CA_0774, applied 2026-12-22) | draft 2026-12-22; rungs, content rules, book-ban statements and higher-law votes ruled; other readings proposed |
 | [`education-equity-programs`](season3/education-equity-programs.md) | `516800d5-b3ce-4eff-ad34-6f1c25a272ef` (v2 r2, CA_0314, applied 2026-10-20) | draft 2026-10-19; Q2–Q5, R1–R4 and the Stage 4 lines ruled 2026-10-19 |
 | [`education-school-police`](season3/education-school-police.md) | `37728a13-d7c3-4173-b706-e54dd85804c1` (v2 r2, CA_0315, applied 2026-10-20) | draft 2026-10-20; Draft C (W1), Q1–Q8, R1–R3, U1, S1, S3, Q5, Q6 and the Stage 4 rung map ruled |
-| [`voting-rights`](season3/voting-rights.md) | `1ed871b0-fceb-4f8c-ab02-92ea1d6d3e4c` (v3 r6, Draft I2, CA_0336, applied 2026-10-29; replaces `9429596c…` v3 r5, Draft F, CA_0334) | draft 2026-10-29; earlier rulings, the Draft H reading (2026-10-27) and I-Q1–I-Q4 (rung 2 reworded, own-words barrier rule) ruled 2026-10-29 |
+| [`voting-rights`](season3/voting-rights.md) | `d430afe7-c289-44e3-a325-9320d46c11e0` (v3 r7, plain rungs, CA_0782, applied 2026-12-22; replaces `1ed871b0…` v3 r6, CA_0336) | draft 2026-12-22; ladder approved and rules rewritten 2026-12-22; recheck of the carried rows owed |
 | [`gun-policy`](season3/gun-policy.md) | `41349e39-394a-47b9-81c6-a79f8ec60425` (v3 r5, CA_0356, applied 2026-11-03; replaces `76a098af…` v3 r4, Draft B, CA_0338) | draft 2026-11-03; earlier rulings plus Stage 5 Session C S1–S8 (rung 3 rewrite, licence rule, main-subject reading, sponsorship gate) ruled 2026-11-03 |
 | [`ranked-choice-voting`](season3/ranked-choice-voting.md) | `ec87f030-e90b-4466-bc5b-448ddf2d3db5` (v2 r2, CA_0757, applied 2026-12-21) | draft 2026-12-21; question, rungs and coder notes ruled 2026-12-21; ballot-measure line decided 2026-12-21 |

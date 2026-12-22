@@ -540,55 +540,163 @@
       }
     },
     {
-      "id": "ebe73920f3d237e78ed62a2bcf312c2a9c5396a28cfbbd504204610a56f5c65e",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6530",
-      "date": "2023",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-6530-2023",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-01-18",
-      "note": "co sponsor of US-HR-6530-2023 (cosponsor 2024-01-18): HR 6530 (118th Congress): Energy Parity Act.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "Ties oil and gas royalty cuts to wind and solar fee cuts",
-        "Lowers the onshore oil and gas royalty rate to 12.5 percent"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:34.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6530-2023.introduced.txt",
-          "sha256": "ed2633da8f799b54567a9fbd8f0016cf0a844add3f5fb21b2f2bc41cde1a1fee"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
       }
     },
     {
-      "id": "ad80b2d72cf7c424d250a43b7e3642ea2dcca1fee22abe421603b3a9128cede7",
+      "id": "1b1711f4360e5b73bfd88c6fe23eb7526ee7fc40d97cc5d6c8d9b593b7e9fe20",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6931",
-      "date": "2025",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6939",
+      "date": "2024",
       "date_precision": "year",
-      "instrument_id": "US-HR-6931-2025",
+      "instrument_id": "US-HR-6939-2024",
       "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-12-26",
-      "note": "prime sponsor of US-HR-6931-2025 (introduced 2025-12-26): HR 6931 (119th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2025.",
+      "motion": "co sponsor, cosponsor 2024-03-07",
+      "note": "co sponsor of US-HR-6939-2024 (cosponsor 2024-03-07): HR 6939 (118th Congress): REMAIN in Mexico Act of 2024.",
       "subjects": [
-        "Permanently withdraws the national forest land needed for a water pipeline project from mineral leasing"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:42:41.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6931-2025.introduced.txt",
-          "sha256": "afb017402ef6eaea42df6914754eb99afd1d8577d9d008601611b41605cd5ed7"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6939ih.txt",
+          "sha256": "2b88b7b59d8e4f507c673aebbbdf3ae3f768ece25e8afe74e06b858bcfa80334"
+        }
+      }
+    },
+    {
+      "id": "964df2a7d454e3b5fba9b68024a46a0bda0aebe948fb81f65b2898772db0ac6d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/29",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-29-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-06",
+      "note": "co sponsor of US-HR-29-2023 (cosponsor 2023-04-06): HR 29 (118th Congress): Border Safety and Security Act of 2023.",
+      "subjects": [
+        "Lets the Secretary bar entry of people without valid documents at a land or sea border",
+        "Requires barring their entry whenever they cannot all be detained or made to wait outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr29ih.txt",
+          "sha256": "3787a12af55ba9ac186ff2e5dcbc22e6d675bc20df906d3eaa78b638e596da82"
+        }
+      }
+    },
+    {
+      "id": "e90cc2cb4c60868e4f0f4dfc27b881777c2ff13ded46986de567d48cb9f3f8cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/318",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-318-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-318-2025 (cosponsor 2025-01-09): HR 318 (119th Congress): Border Safety and Security Act of 2025.",
+      "subjects": [
+        "Lets the Secretary prohibit entry of aliens without valid documents at a border for as long as judged necessary",
+        "Requires a stop on their entry whenever they cannot be detained or placed in a program of waiting outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr318ih.txt",
+          "sha256": "60533f20cb1a672b95ff6befaebc4c6cebc8b5ff0131c2e16ea20ff3c19721a9"
+        }
+      }
+    },
+    {
+      "id": "0921046e7522483d9c266bddb2d8961111a7b407d681c78dc4c0a890c60c0675",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6170",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6170-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-07",
+      "note": "co sponsor of US-HR-6170-2023 (cosponsor 2023-11-07): HR 6170 (118th Congress): Border Security and Terrorism Prevention Act.",
+      "subjects": [
+        "Stops processing of people seeking entry at southern border ports of entry until a security certification is made",
+        "Requires detention and quick removal of everyone apprehended along the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6170ih.txt",
+          "sha256": "8b53ff8e15e9f26751109d96842ffce179a5e34e8e8d8bf502261761f7a07d65"
+        }
+      }
+    },
+    {
+      "id": "8161e5affce24be517c8ce684071a53a3d5a67a8b539b6a5785a7b21a58c8012",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8827",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-14",
+      "note": "co sponsor of US-HR-8827-2026 (cosponsor 2026-05-14): HR 8827 (119th Congress): ASSIMILATION Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country on the way",
+        "Raises the credible fear screening standard to more likely than not",
+        "Sets a $500 asylum filing fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:28:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8827ih.xml",
+          "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
         }
       }
     },
@@ -794,6 +902,59 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ebe73920f3d237e78ed62a2bcf312c2a9c5396a28cfbbd504204610a56f5c65e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6530",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6530-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-18",
+      "note": "co sponsor of US-HR-6530-2023 (cosponsor 2024-01-18): HR 6530 (118th Congress): Energy Parity Act.",
+      "subjects": [
+        "Ties oil and gas royalty cuts to wind and solar fee cuts",
+        "Lowers the onshore oil and gas royalty rate to 12.5 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6530-2023.introduced.txt",
+          "sha256": "ed2633da8f799b54567a9fbd8f0016cf0a844add3f5fb21b2f2bc41cde1a1fee"
+        }
+      }
+    },
+    {
+      "id": "ad80b2d72cf7c424d250a43b7e3642ea2dcca1fee22abe421603b3a9128cede7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6931",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6931-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-12-26",
+      "note": "prime sponsor of US-HR-6931-2025 (introduced 2025-12-26): HR 6931 (119th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2025.",
+      "subjects": [
+        "Permanently withdraws the national forest land needed for a water pipeline project from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:42:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6931-2025.introduced.txt",
+          "sha256": "afb017402ef6eaea42df6914754eb99afd1d8577d9d008601611b41605cd5ed7"
         }
       }
     }

@@ -256,133 +256,29 @@
       }
     },
     {
-      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7977-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-03-18",
-      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
-      "subjects": [
-        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
-        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:14.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
-          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
-        }
-      }
-    },
-    {
-      "id": "60da8c7ac419af11847df7031f4ecb2890a21c5170527e4e5aa2730ced71124c",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2849",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-2849-2025",
+      "instrument_id": "US-HR-6397-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-11-17",
-      "note": "co sponsor of US-HR-2849-2025 (cosponsor 2025-11-17): HR 2849 (119th Congress): West Coast Ocean Protection Act of 2025.",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
       "subjects": [
-        "Permanently bans new oil and gas leases and other authorizations off the West Coast"
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2849-2025.introduced.txt",
-          "sha256": "e10f3fba73ec4a6b7ed4884f4841edd63722270ef733e6709724faa57b17a344"
-        }
-      }
-    },
-    {
-      "id": "ff9b4cb0e7360e16ab98fcc0045fbf0171eeb73f647c35793d2828b27b5f0b2b",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2820",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2820-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-11-17",
-      "note": "co sponsor of US-HR-2820-2025 (cosponsor 2025-11-17): HR 2820 (119th Congress): California Clean Coast Act of 2025.",
-      "subjects": [
-        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:25:38.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2820-2025.introduced.txt",
-          "sha256": "d19dfcd9c75096c230c85ecdf21a6fdb310f509b352b88a5b4368115976727b9"
-        }
-      }
-    },
-    {
-      "id": "08b8679e89a4174b6f19e43923e00e54b36953585d8cb7602b16a22d6d2b6ce3",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2862",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2862-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-11-17",
-      "note": "co sponsor of US-HR-2862-2025 (cosponsor 2025-11-17): HR 2862 (119th Congress): Southern California Coast and Ocean Protection Act.",
-      "subjects": [
-        "Bans new leases and other drilling authorizations off Southern California"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:36:30.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2862-2025.introduced.txt",
-          "sha256": "19fde03a4de882ece7d23c91a2ae5cf39cbad98306bcb34468467da7acdc0ae8"
-        }
-      }
-    },
-    {
-      "id": "179ca6b8a5e751d8a38f07189d7fe011cf6080478032f2ff1faa47726b1fb8cb",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2882",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2882-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-11-17",
-      "note": "co sponsor of US-HR-2882-2025 (cosponsor 2025-11-17): HR 2882 (119th Congress): Central Coast of California Conservation Act of 2025.",
-      "subjects": [
-        "Bans oil and gas leasing in one offshore planning area"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:36:28.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2882-2025.introduced.txt",
-          "sha256": "e35c3a81bf1d36b62d1284687ddeac1164f2d3681d165a847cc20ff01150fad0"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
         }
       }
     },
@@ -528,6 +424,137 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "60da8c7ac419af11847df7031f4ecb2890a21c5170527e4e5aa2730ced71124c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2849",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2849-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-2849-2025 (cosponsor 2025-11-17): HR 2849 (119th Congress): West Coast Ocean Protection Act of 2025.",
+      "subjects": [
+        "Permanently bans new oil and gas leases and other authorizations off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2849-2025.introduced.txt",
+          "sha256": "e10f3fba73ec4a6b7ed4884f4841edd63722270ef733e6709724faa57b17a344"
+        }
+      }
+    },
+    {
+      "id": "ff9b4cb0e7360e16ab98fcc0045fbf0171eeb73f647c35793d2828b27b5f0b2b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2820",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2820-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-2820-2025 (cosponsor 2025-11-17): HR 2820 (119th Congress): California Clean Coast Act of 2025.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2820-2025.introduced.txt",
+          "sha256": "d19dfcd9c75096c230c85ecdf21a6fdb310f509b352b88a5b4368115976727b9"
+        }
+      }
+    },
+    {
+      "id": "08b8679e89a4174b6f19e43923e00e54b36953585d8cb7602b16a22d6d2b6ce3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2862",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2862-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-2862-2025 (cosponsor 2025-11-17): HR 2862 (119th Congress): Southern California Coast and Ocean Protection Act.",
+      "subjects": [
+        "Bans new leases and other drilling authorizations off Southern California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2862-2025.introduced.txt",
+          "sha256": "19fde03a4de882ece7d23c91a2ae5cf39cbad98306bcb34468467da7acdc0ae8"
+        }
+      }
+    },
+    {
+      "id": "179ca6b8a5e751d8a38f07189d7fe011cf6080478032f2ff1faa47726b1fb8cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2882",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2882-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-2882-2025 (cosponsor 2025-11-17): HR 2882 (119th Congress): Central Coast of California Conservation Act of 2025.",
+      "subjects": [
+        "Bans oil and gas leasing in one offshore planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2882-2025.introduced.txt",
+          "sha256": "e35c3a81bf1d36b62d1284687ddeac1164f2d3681d165a847cc20ff01150fad0"
         }
       }
     }

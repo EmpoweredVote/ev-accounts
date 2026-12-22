@@ -749,159 +749,112 @@
       }
     },
     {
-      "id": "ea3a7630effcdf654f04c6465fe9477c7bd2121ee7d7f44467637e0b02a4c3a1",
+      "id": "5fb769f1771c49dd87410ca95679fc39254f7ac997295fc6367e4e0b31a08152",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
-      "date": "2019",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7458",
+      "date": "2022",
       "date_precision": "year",
-      "instrument_id": "US-HR-1146-2019",
+      "instrument_id": "US-HR-7458-2022",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-04-02",
-      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-04-02): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "motion": "co sponsor, cosponsor 2022-04-07",
+      "note": "co sponsor of US-HR-7458-2022 (cosponsor 2022-04-07): HR 7458 (117th Congress): Public Health and Border Security Act of 2022.",
       "subjects": [
-        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+        "Keeps the COVID-19 public health suspension of entries in place until at least 60 days after notice that the emergency has ended"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
-          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7458ih.txt",
+          "sha256": "521c58ce208bc786472b28cfd418d11876731553fb810f99d78cdaa1f9f3cf13"
         }
       }
     },
     {
-      "id": "a3f7445048584c4b188f26a51ab2d4d43c7c3c5b48d996e72cc4b13a5125aeaf",
+      "id": "83e72040d26cc86a8a66a98506d30d04f469750f2d87593e2572d1d8d748aa49",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/815",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2203",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2203-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-16",
+      "note": "co sponsor of US-HR-2203-2019 (cosponsor 2019-07-16): HR 2203 (116th Congress): Homeland Security Improvement Act.",
+      "subjects": [
+        "Blocks the July 2019 rule that denied asylum to people who passed through another country",
+        "Ends the Remain in Mexico program and any successor",
+        "Ends metering of asylum seekers at ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2203ih.xml",
+          "sha256": "04d813e6b42207445095e77dde6e5fc7ad62553d497985f98f8407fdbe9579d3"
+        }
+      }
+    },
+    {
+      "id": "de8eddf677c9c55ed5d2cec82a0dd31692dd900e92881d03157c1fc5f368f004",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2839",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-815-2021",
+      "instrument_id": "US-HR-2839-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-04-14",
-      "note": "co sponsor of US-HR-815-2021 (cosponsor 2021-04-14): HR 815 (117th Congress): Arctic Refuge Protection Act.",
+      "motion": "co sponsor, cosponsor 2022-07-01",
+      "note": "co sponsor of US-HR-2839-2021 (cosponsor 2022-07-01): HR 2839 (117th Congress): Bipartisan Border Solutions Act of 2021.",
       "subjects": [
-        "Repeals the Arctic Refuge oil and gas program",
-        "Makes the refuge's coastal plain protected wilderness"
+        "sponsor checks and custody fraud for unaccompanied children",
+        "agency hiring",
+        "migrant transport"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:58.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-815-2021.introduced.txt",
-          "sha256": "cd5cdf93e06c6ee0444a4719b5c75fd86119ffe1fdb2e717885447b6f0a4ca23"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2839ih.xml",
+          "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
         }
       }
     },
     {
-      "id": "a53fc5f4b3ed72173075e02e8687103ca63689360c62c14eb765b5a9d649e438",
+      "id": "32aeb5e221597e0891ab7a5e92b1328d54319b799263709d6dbc1cfa53077853",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1050",
-      "date": "2019",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3599",
+      "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-1050-2019",
+      "instrument_id": "US-HR-3599-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-04-02",
-      "note": "co sponsor of US-HR-1050-2019 (cosponsor 2019-04-02): HR 1050 (116th Congress): ANTIQUITIES Act.",
+      "motion": "co sponsor, cosponsor 2023-10-24",
+      "note": "co sponsor of US-HR-3599-2023 (cosponsor 2023-10-24): HR 3599 (118th Congress): DIGNIDAD (Dignity) Act of 2023.",
       "subjects": [
-        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
+        "Has asylum officers decide claims, with only complex or uncertain cases going to a judge",
+        "Sends people denied by officers to fast-track removal",
+        "Sets up asylum pre-screening centers in the Western Hemisphere"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:35:37.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1050-2019.introduced.txt",
-          "sha256": "3f9615c43b89881377e601b9e930c7bbd488446711eb2d67e627421de5509115"
-        }
-      }
-    },
-    {
-      "id": "ea3b126584cc17e5349816df0a6a79a07068f182288f31019f342498039e072e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1941-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-03-28",
-      "note": "co sponsor of US-HR-1941-2019 (cosponsor 2019-03-28): HR 1941 (116th Congress): Coastal and Marine Economies Protection Act.",
-      "subjects": [
-        "Bars Atlantic and Pacific areas from any offshore leasing program"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:35:44.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
-          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
-        }
-      }
-    },
-    {
-      "id": "38d30c96a9cb3613b982904a57003fa93b28d8390038f63125f93d98cfa77238",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9273",
-      "date": "2024",
-      "date_precision": "year",
-      "instrument_id": "US-HR-9273-2024",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-12-10",
-      "note": "co sponsor of US-HR-9273-2024 (cosponsor 2024-12-10): HR 9273 (118th Congress): New England Coastal Protection Act of 2024.",
-      "subjects": [
-        "Bans oil and gas leases off the New England coast"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:28:02.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9273-2024.introduced.txt",
-          "sha256": "8dc6de42b05837eb2c1120eb378b4f96f5765a8efc56f9ca2a9714ea6ca366b8"
-        }
-      }
-    },
-    {
-      "id": "2658c0e62f0607b7eff056ab0a312151b5288ed7c86c8b4b715c6128f2d10b31",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/287",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-287-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-01-08",
-      "note": "co sponsor of US-HR-287-2019 (cosponsor 2019-01-08): HR 287 (116th Congress): New England Coastal Protection Act.",
-      "subjects": [
-        "Bans oil and gas leasing off the New England coast"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:25:38.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-287-2019.introduced.txt",
-          "sha256": "cc2bfc9fbba2f185e371c30f9ef3b8fc7e6cc73b8aa71701b62fa283c45be272"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3599ih.xml",
+          "sha256": "1f9f71b5cbf6a4b9866d75100c4a357d7c9abc33fdd0a7da246e69391d0da14e"
         }
       }
     },
@@ -1254,6 +1207,163 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ea3a7630effcdf654f04c6465fe9477c7bd2121ee7d7f44467637e0b02a4c3a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-04-02",
+      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-04-02): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "a3f7445048584c4b188f26a51ab2d4d43c7c3c5b48d996e72cc4b13a5125aeaf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/815",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-815-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-14",
+      "note": "co sponsor of US-HR-815-2021 (cosponsor 2021-04-14): HR 815 (117th Congress): Arctic Refuge Protection Act.",
+      "subjects": [
+        "Repeals the Arctic Refuge oil and gas program",
+        "Makes the refuge's coastal plain protected wilderness"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-815-2021.introduced.txt",
+          "sha256": "cd5cdf93e06c6ee0444a4719b5c75fd86119ffe1fdb2e717885447b6f0a4ca23"
+        }
+      }
+    },
+    {
+      "id": "a53fc5f4b3ed72173075e02e8687103ca63689360c62c14eb765b5a9d649e438",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1050",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1050-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-04-02",
+      "note": "co sponsor of US-HR-1050-2019 (cosponsor 2019-04-02): HR 1050 (116th Congress): ANTIQUITIES Act.",
+      "subjects": [
+        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1050-2019.introduced.txt",
+          "sha256": "3f9615c43b89881377e601b9e930c7bbd488446711eb2d67e627421de5509115"
+        }
+      }
+    },
+    {
+      "id": "ea3b126584cc17e5349816df0a6a79a07068f182288f31019f342498039e072e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-03-28",
+      "note": "co sponsor of US-HR-1941-2019 (cosponsor 2019-03-28): HR 1941 (116th Congress): Coastal and Marine Economies Protection Act.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "38d30c96a9cb3613b982904a57003fa93b28d8390038f63125f93d98cfa77238",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9273",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9273-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-12-10",
+      "note": "co sponsor of US-HR-9273-2024 (cosponsor 2024-12-10): HR 9273 (118th Congress): New England Coastal Protection Act of 2024.",
+      "subjects": [
+        "Bans oil and gas leases off the New England coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9273-2024.introduced.txt",
+          "sha256": "8dc6de42b05837eb2c1120eb378b4f96f5765a8efc56f9ca2a9714ea6ca366b8"
+        }
+      }
+    },
+    {
+      "id": "2658c0e62f0607b7eff056ab0a312151b5288ed7c86c8b4b715c6128f2d10b31",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/287",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-287-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-287-2019 (cosponsor 2019-01-08): HR 287 (116th Congress): New England Coastal Protection Act.",
+      "subjects": [
+        "Bans oil and gas leasing off the New England coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-287-2019.introduced.txt",
+          "sha256": "cc2bfc9fbba2f185e371c30f9ef3b8fc7e6cc73b8aa71701b62fa283c45be272"
         }
       }
     }

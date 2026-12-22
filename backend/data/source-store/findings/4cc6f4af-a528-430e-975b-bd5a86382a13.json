@@ -227,28 +227,28 @@
       }
     },
     {
-      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
       "date_precision": "year",
-      "instrument_id": "US-SJRES-10-2017",
+      "instrument_id": "US-SJRES-46-2022",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-01-30",
-      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
       "subjects": [
-        "Cancels the Interior Department's stream protection rule"
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
-          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
         }
       }
     },
@@ -423,6 +423,32 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "subjects": [
+        "Cancels the Interior Department's stream protection rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
+          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
         }
       }
     }

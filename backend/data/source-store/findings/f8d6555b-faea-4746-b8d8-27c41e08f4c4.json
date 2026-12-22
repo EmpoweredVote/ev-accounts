@@ -253,55 +253,57 @@
       }
     },
     {
-      "id": "71076e99fdf7c2716711c87a1af97090a004e44e457edb07d774552f04961ec1",
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
       "date_precision": "year",
-      "instrument_id": "US-SJRES-10-2017",
+      "instrument_id": "US-SJRES-94-2024",
       "act": "sponsor",
-      "motion": "prime sponsor, introduced 2017-01-30",
-      "note": "prime sponsor of US-SJRES-10-2017 (introduced 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
       "subjects": [
-        "Cancels the Interior Department's stream protection rule"
+        "cancels a rule on care of unaccompanied children"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
-          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
         }
       }
     },
     {
-      "id": "8eb99a2df0c540a6c4c140953178fa989f8a6e01b42796c5b4bba34bf633fbed",
+      "id": "96919386fd26344e7eeda550ec198caa296ee7bb5e149c142e19a70a3b721a3f",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1756",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-S-1756-2017",
+      "instrument_id": "US-S-2824-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-10-05",
-      "note": "co sponsor of US-S-1756-2017 (cosponsor 2017-10-05): S 1756 (115th Congress): Rebuild America Now Act.",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-S-2824-2023 (cosponsor 2023-09-14): S 2824 (118th Congress): Secure the Border Act of 2023.",
       "subjects": [
-        "Sets a filing deadline for lawsuits against permits for oil, gas, coal and other energy projects",
-        "Requires timely permit decisions under laws that include the surface coal mining and offshore leasing laws"
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:44:08.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1756-2017.introduced.txt",
-          "sha256": "d00dfeed44107b433213a42667a49b95db895cac7f720fa6aeafcbd04fd352bc"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
         }
       }
     },
@@ -476,6 +478,59 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "71076e99fdf7c2716711c87a1af97090a004e44e457edb07d774552f04961ec1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-01-30",
+      "note": "prime sponsor of US-SJRES-10-2017 (introduced 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "subjects": [
+        "Cancels the Interior Department's stream protection rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
+          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+        }
+      }
+    },
+    {
+      "id": "8eb99a2df0c540a6c4c140953178fa989f8a6e01b42796c5b4bba34bf633fbed",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1756",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1756-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-10-05",
+      "note": "co sponsor of US-S-1756-2017 (cosponsor 2017-10-05): S 1756 (115th Congress): Rebuild America Now Act.",
+      "subjects": [
+        "Sets a filing deadline for lawsuits against permits for oil, gas, coal and other energy projects",
+        "Requires timely permit decisions under laws that include the surface coal mining and offshore leasing laws"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:44:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1756-2017.introduced.txt",
+          "sha256": "d00dfeed44107b433213a42667a49b95db895cac7f720fa6aeafcbd04fd352bc"
         }
       }
     }

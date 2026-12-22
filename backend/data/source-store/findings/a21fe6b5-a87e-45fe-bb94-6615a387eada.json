@@ -282,29 +282,28 @@
       }
     },
     {
-      "id": "a1b151c65efed42cf8ce1557c9e3712c78f9a98da360338fcff16a4dabe2dacb",
+      "id": "1b3ddb0a1f9bea38b0808efad5c013ee522cfcf2433e5c1a038ced49c91be5aa",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/513",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-513-2025",
+      "instrument_id": "US-HR-551-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-01-16",
-      "note": "co sponsor of US-HR-513-2025 (cosponsor 2025-01-16): HR 513 (119th Congress): Offshore Lands Authorities Act of 2025.",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2026-09-14): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
       "subjects": [
-        "Cancels presidential withdrawals that closed named offshore areas to leasing",
-        "Caps the size of future presidential offshore withdrawals"
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:10.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-513-2025.introduced.txt",
-          "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
         }
       }
     },
@@ -450,6 +449,33 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "a1b151c65efed42cf8ce1557c9e3712c78f9a98da360338fcff16a4dabe2dacb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/513",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-513-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-513-2025 (cosponsor 2025-01-16): HR 513 (119th Congress): Offshore Lands Authorities Act of 2025.",
+      "subjects": [
+        "Cancels presidential withdrawals that closed named offshore areas to leasing",
+        "Caps the size of future presidential offshore withdrawals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-513-2025.introduced.txt",
+          "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
         }
       }
     }

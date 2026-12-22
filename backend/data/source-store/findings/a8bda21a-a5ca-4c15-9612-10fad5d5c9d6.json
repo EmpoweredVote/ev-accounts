@@ -253,6 +253,510 @@
       }
     },
     {
+      "id": "7d81358fd427d15929d6e5627c852bf3b9e36cbc2321cc3a94993c492af22bbc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/685",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-685-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-S-685-2023 (cosponsor 2023-03-07): S 685 (118th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars asylum for people who passed through another country, unless they sought and were denied protection there or another exception applies",
+        "Raises the screening standard for a credible fear of persecution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s685is.txt",
+          "sha256": "ded53492f9428e71f2a6563dbc15a7ea02b643e8c3bd4009f019160959fb1c47"
+        }
+      }
+    },
+    {
+      "id": "2bfd3fcd3556aa1c60fad9d0722e90e7cb9c3744793ada91741116747d5884a2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5371",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5371-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-08-07",
+      "note": "co sponsor of US-S-5371-2026 (cosponsor 2026-08-07): S 5371 (119th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection there and were denied, or meet narrow exceptions",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s5371is.txt",
+          "sha256": "8192495e1d42f8385f6d0f782b98e232828b872f6b320710ed37ddecbe7ec10e"
+        }
+      }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "0afbbd2794868eb6692ec39e4242d46d505af96c20f4e8005768fcd1caca9ec4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2824-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-09-14",
+      "note": "prime sponsor of US-S-2824-2023 (introduced 2023-09-14): S 2824 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
+        }
+      }
+    },
+    {
+      "id": "2175f14af93e3a97dc867e47313abf7f10041e43de3eca2568992c4ff9946d43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4636",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4636-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-27",
+      "note": "co sponsor of US-S-4636-2022 (cosponsor 2022-07-27): S 4636 (117th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4636is.txt",
+          "sha256": "12831aaca9fc4dbd2d93c1aa426a6f619951134b326c3de92024316088b1160e"
+        }
+      }
+    },
+    {
+      "id": "3e975ce9f65e0c5300c9c87df74321faec63feb0f5ea869028e83a75e3d210cd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/608",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-608-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-21",
+      "note": "co sponsor of US-SRES-608-2024 (cosponsor 2024-03-21): SRES 608 (118th Congress): A resolution denouncing the Biden Administration's immigration policies.",
+      "subjects": [
+        "Names restoring the Migrant Protection Protocols (waiting outside the country) and asylum cooperative agreements among the authorities it wants used",
+        "Says fast-track removal at the border could be expanded, and lists its use among the authorities",
+        "Urges the administration to start using the listed authorities at once"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sres608is.txt",
+          "sha256": "a26c3dec21912d46749b5c861a285e5698309c20a481be4a14514117bb61d980"
+        }
+      }
+    },
+    {
+      "id": "271bef612f047602d67323fe823fd1bc6a1bc90f882ea1d27f66aaa94f2bbd75",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/884",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-884-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-23",
+      "note": "co sponsor of US-S-884-2021 (cosponsor 2021-03-23): S 884 (117th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Strikes the right to apply for asylum whether or not a person arrives at a port of entry",
+        "Bar for passing through other countries, with an exception where those countries had not joined the refugee or torture treaties",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s884is.xml",
+          "sha256": "e072042d34b7212a19da4157cb2111873ebb4724e5275e0cab1c6e22de9151a2"
+        }
+      }
+    },
+    {
+      "id": "df99c7db26827f2c6f3c803e9ff6bf25a2042332cf8f62fae797239162770880",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-calls-on-president-biden-to-swiftly-reinstitute-and-145remain-in-mexico-and-146-policy",
+      "date": "2021-08-27",
+      "date_precision": "day",
+      "passage": "DHS has no authority to terminate a program returning asylum applicants to Mexico pending resolution of their claims and instead release these individuals into the interior of the country.",
+      "note": "Letter in his name to the President and the DHS Secretary saying the waiting-in-Mexico program must be restored and asking for dates and steps to implement it.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:10.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0b5fab10042bd68a4a9d115b3e10f27eba236edf709375dc825cc7db3e8ccd5d",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-introduces-senate-companion-to-house-passed-secure-the-border-act",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "Tightening asylum standards by restricting asylum to only aliens who present at ports of entry and by requiring aliens to prove they are “more likely than not” to qualify for their asylum claim.",
+      "note": "His release describing the Secure the Border Act of 2023: asylum only for those who present at ports of entry, and a higher screening standard. The same release lists wall construction and more Border Patrol agents.",
+      "subjects": [
+        "asylum only at ports of entry",
+        "stricter asylum screening standard",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:10.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fe18ebb59c79c53f7a9663363203236191b4dd8d12139bbd2031fef4ddbeba13",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-colleagues-introduce-asylum-accountability-act",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "passage": "We need to crack down on people who are abusing our generous asylum system and send the message that America is a country of laws, and if you do not want to obey them, you can’t stay here. This is fair and just, supporting those who actually need asylum while ensuring America’s generosity is not abused.",
+      "note": "His quote on a bill he introduced to permanently bar anyone who skips an immigration court date after an asylum claim from future immigration benefits. He says asylum should go to those who actually need it.",
+      "subjects": [
+        "asylum fraud and missed court dates",
+        "general support for asylum for those who qualify"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:10.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6ce0a9b8009028b5529956bb2f8636996b15617067a195f33f5a7fbc8185e9f2",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-introduces-shield-act-to-preserve-title-42-expulsions-of-illegal-immigrants",
+      "date": "2021-07-13",
+      "date_precision": "day",
+      "passage": "Title 42 has been an integral and extremely successful measure to protect America's borders and our people during the COVID-19 pandemic.",
+      "note": "His statement on introducing a bill to write the Title 42 border expulsion order into law so claimants are removed promptly.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:10.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7eeada3f330bcf90e139a5507eb09d89c16bb09d90e84999cbe3bba990c8f848",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sens-cruz-johnson-lee-lead-colleagues-in-submitting-public-comment-on-bidens-proposed-open-border-regulation",
+      "date": "2021-10-21",
+      "date_precision": "day",
+      "passage": "The proposed rule represents a blatant violation of the laws passed by Congress. It ignores the mandatory detention requirements of aliens claiming asylum through mass parole, violates the principles of separation of powers, and inappropriately shifts the roles of asylum screeners and immigration courts.",
+      "note": "Joint public comment he led with others opposing a proposed rule that would let asylum officers, not immigration courts, handle first asylum decisions; they urge detention of claimants.",
+      "subjects": [
+        "asylum officer screening versus judge hearing",
+        "detention of asylum claimants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:10.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74eb2091f21a1be0c18402eb5bcda43add509906b02cf7ee64aa42f1618a157d",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/icymi-failed-senate-border-deal-provided-political-camouflage-for-democrats-instead-of-addressing-the-humanitarian-and-security-crisis",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "passage": "This bill also would have given immediate work permits to those who claim asylum and pass their initial screening, even if they entered illegally.",
+      "note": "His newspaper op-ed, posted on his site, explaining why he opposed the February 2024 bipartisan border package; he names work permits for claimants and says the president could restore waiting in Mexico himself.",
+      "subjects": [
+        "work permits for asylum claimants",
+        "waiting in Mexico",
+        "letting people ask for asylum after crossing illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:10.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0419ea87a13259e0c1ee777e99d16d2b97eee292b28c4d6003a962a1cc813844",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-brief-prompts-supreme-court-to-review-ninth-circuit-asylum-decision",
+      "date": "2026-01-13",
+      "date_precision": "day",
+      "passage": "The Ninth Circuit’s ruling below, if not reversed, will entrench that chaos by barring the executive branch from utilizing metering to pace the flow of aliens into the United States. In doing so, that court badly misconstrued plain statutory text, usurped the policymaking authority of the political branches, granted millions of aliens a right to seek asylum never authorized by Congress, and made a hash of other provisions of the Immigration and Nationality Act.",
+      "note": "Excerpt from his Supreme Court friend-of-the-court brief arguing that people stopped on the Mexican side were not covered by the right to seek asylum and that the government may limit how many are let in at crossings.",
+      "subjects": [
+        "metering at official crossings",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:10.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "343d04c49b5b72a48c47ce68d239370fe0972549f5eeaf2f716aaba7c8a88d82",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/about/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "He has introduced legislation to build the wall on the southern border, support CBP and ICE agents working to protect Texas’ communities, keep immigrant families together, and handle asylum cases promptly so that we can end the tragic crisis on the border.",
+      "note": "Issue page on his Senate site; says he has put forward bills for a wall, agents and prompt handling of asylum cases. Page carries no date, so only the year it was read is given.",
+      "subjects": [
+        "faster asylum decisions",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:10.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "518a9fcf64c0ef386518b4b047b2c85038d4b4b85e6cc0a57f48dce3312dbdc5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
       "id": "febe57367052bde4006983718289c9bae81b5430aa62d06fd905328ae79918e4",
       "kind": "record",
       "url": "https://www.congress.gov/bill/117th-congress/senate-bill/76",
@@ -604,123 +1108,39 @@
           "sha256": "6ef7c98c445c35668e82425024003b56d588ad68df45a885f4ed1988d933025a"
         }
       }
-    },
-    {
-      "id": "518a9fcf64c0ef386518b4b047b2c85038d4b4b85e6cc0a57f48dce3312dbdc5",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
-      "date": "2017-02-02",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-38-2017",
-      "act": "yea",
-      "motion": "Passed Senate without amendment (Roll 43)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: yea (tally 54–45); census gate: none.",
-      "subjects": [
-        "Cancels the Stream Protection Rule issued by the surface mining office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:00.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
-          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
-        }
-      }
-    },
-    {
-      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
-      "date": "2025-11-20",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-130-2025",
-      "act": "yea",
-      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
-      "subjects": [
-        "Cancels the federal land management plan amendment for the Buffalo Field Office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:01.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
-          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
-        }
-      }
-    },
-    {
-      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
-      "date": "2025-10-30",
-      "date_precision": "day",
-      "instrument_id": "US-SJRES-80-2025",
-      "act": "yea",
-      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
-      "subjects": [
-        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:35.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
-          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
-        }
-      }
-    },
-    {
-      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
-      "date": "2025-12-04",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-131-2025",
-      "act": "yea",
-      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
-      "subjects": [
-        "cancels the December 2024 leasing plan for the Coastal Plain"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:01.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
-          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
-        }
-      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum only at ports of entry",
+        "stricter asylum screening standard",
+        "Title 42 expulsions",
+        "metering at the border",
+        "asylum fraud and missed court dates",
+        "work permits for asylum claimants",
+        "border wall and agents",
+        "faster asylum decisions"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 \"Ted Cruz\" asylum: returned his Senate press releases on an asylum bill, the Supreme Court brief and a letter on dismissed cases, plus 2018 news coverage",
+        "search 2 \"Remain in Mexico\"/MPP: returned his August 2021 letter to the White House and DHS, plus hearing transcripts and policy explainers",
+        "search 3 \"Title 42\" border: returned many of his releases (SHIELD Act, PAUSE Act, letters) and TV interviews",
+        "search 4 border bill asylum 2024: returned the failed February 2024 border package coverage and his Secure the Border Act release",
+        "search 5 immigration issues border: returned his Senate immigration issue page and many border releases",
+        "search 6 site:cruz.senate.gov asylum border: returned his releases on the Secure the Border Act, the asylum rule comment, the Supreme Court brief and the asylum bill",
+        "his official Senate site: read the immigration issue page and six releases (confirms sitting senator)",
+        "blocked: https://ballotpedia.org/Ted_Cruz (empty response)",
+        "congress.gov not fetched; sponsorships on file already",
+        "not reviewed: TV interview videos from the Title 42 search"
+      ],
+      "found": 8,
+      "at": "2026-12-22T19:27:10.393Z",
+      "by": "source-collector"
+    }
+  ]
 }

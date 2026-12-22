@@ -281,6 +281,114 @@
       }
     },
     {
+      "id": "b245c5d080581a88e80839ac5b4a6bd56fd3506785aea6cf3c7d3b34d84710b1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-10",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-07-10): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "0c847da0c181d1ee8a71b9f2cdf02c3fc568c56171ee199f6ea2c3eeab0ca700",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-116-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-24",
+      "note": "co sponsor of US-HR-116-2025 (cosponsor 2025-10-24): HR 116 (119th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection and were denied there, were trafficking victims, or crossed only non-treaty countries",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr116ih.txt",
+          "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
+        }
+      }
+    },
+    {
+      "id": "74874be40749dfedcfc99d50d3515b500004ae2c1345d3469d08971fe0011c9d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8460",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8460-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-23",
+      "note": "co sponsor of US-HR-8460-2026 (cosponsor 2026-04-23): HR 8460 (119th Congress): Territorial Protection and Sovereignty Act.",
+      "subjects": [
+        "repeal of temporary protected status"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8460ih.txt",
+          "sha256": "18bcf01b124582cc37398d4eeface48e524d191017bde43099d5488538cfd26b"
+        }
+      }
+    },
+    {
+      "id": "8161e5affce24be517c8ce684071a53a3d5a67a8b539b6a5785a7b21a58c8012",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8827",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-14",
+      "note": "co sponsor of US-HR-8827-2026 (cosponsor 2026-05-14): HR 8827 (119th Congress): ASSIMILATION Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country on the way",
+        "Raises the credible fear screening standard to more likely than not",
+        "Sets a $500 asylum filing fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:28:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8827ih.xml",
+          "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
+        }
+      }
+    },
+    {
       "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
       "kind": "record",
       "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",

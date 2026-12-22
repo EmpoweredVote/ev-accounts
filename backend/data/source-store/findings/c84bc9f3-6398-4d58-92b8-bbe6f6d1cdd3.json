@@ -463,106 +463,54 @@
       }
     },
     {
-      "id": "68078bee0db2965e8a5efc4dfe0914d203c7a5f127aa0e39178479a0dc31ccaa",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-23",
-      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-23): HR 1 (118th Congress): Lower Energy Costs Act.",
-      "subjects": [
-        "requires quarterly onshore oil and gas lease sales to resume"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:30:22.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
-          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
-        }
-      }
-    },
-    {
-      "id": "0cc9051c1e032b721f683d779a10d84253fc7a6029c4c93893fb68a070cf453a",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1607",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1607-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-08-29",
-      "note": "co sponsor of US-HR-1607-2023 (cosponsor 2023-08-29): HR 1607 (118th Congress): To clarify jurisdiction with respect to certain Bureau of Reclamation pumped storage development, and for other purposes.",
-      "subjects": [
-        "Permanently withdraws National Forest land along the Salt River from mining and mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:30:25.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1607-2023.introduced.txt",
-          "sha256": "f479ee1d8e80dfa3dc8af3865f177e19c53ab432c00c0dd26baa660120ebf7e7"
-        }
-      }
-    },
-    {
-      "id": "9fcb98489296166c98db0139ce32bf35937e3b405430942bcf4443721a831d39",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8949",
-      "date": "2024",
-      "date_precision": "year",
-      "instrument_id": "US-HR-8949-2024",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-07-08",
-      "note": "co sponsor of US-HR-8949-2024 (cosponsor 2024-07-08): HR 8949 (118th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2024.",
-      "subjects": [
-        "Permanently withdraws the pipeline project's national forest land from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:27:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8949-2024.introduced.txt",
-          "sha256": "aa7985e74d6babc3a67b19445cc25cee509e8a472f25d10e4be54994924c295f"
-        }
-      }
-    },
-    {
-      "id": "ff0b67f3d27a9873b5b142acbba32da5dec5e82465c30c6850e1538062a71208",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6931",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-6931-2025",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-01-15",
-      "note": "co sponsor of US-HR-6931-2025 (cosponsor 2026-01-15): HR 6931 (119th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2025.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "Permanently withdraws the national forest land needed for a water pipeline project from mineral leasing"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:42:41.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6931-2025.introduced.txt",
-          "sha256": "afb017402ef6eaea42df6914754eb99afd1d8577d9d008601611b41605cd5ed7"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "0bde4ecee52b166d261b1bbaffb19035e755fcb9cac25ddea76dd77cfcdcff49",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3234",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3234-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-11",
+      "note": "co sponsor of US-HR-3234-2023 (cosponsor 2023-05-11): HR 3234 (118th Congress): To authorize the immediate expulsion of inadmissible aliens attempting to enter the United States by fraud or without a necessary entry document, and for other purposes.",
+      "subjects": [
+        "For two years, expels people arriving at the Mexico border without valid documents or by fraud, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3234ih.xml",
+          "sha256": "cb3af1c4cecac6c5292cca51993d4e67d294614148188a93faf2e1b8eba6951e"
         }
       }
     },
@@ -768,6 +716,110 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "68078bee0db2965e8a5efc4dfe0914d203c7a5f127aa0e39178479a0dc31ccaa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-23",
+      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-23): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "subjects": [
+        "requires quarterly onshore oil and gas lease sales to resume"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
+          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+        }
+      }
+    },
+    {
+      "id": "0cc9051c1e032b721f683d779a10d84253fc7a6029c4c93893fb68a070cf453a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1607",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1607-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-08-29",
+      "note": "co sponsor of US-HR-1607-2023 (cosponsor 2023-08-29): HR 1607 (118th Congress): To clarify jurisdiction with respect to certain Bureau of Reclamation pumped storage development, and for other purposes.",
+      "subjects": [
+        "Permanently withdraws National Forest land along the Salt River from mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1607-2023.introduced.txt",
+          "sha256": "f479ee1d8e80dfa3dc8af3865f177e19c53ab432c00c0dd26baa660120ebf7e7"
+        }
+      }
+    },
+    {
+      "id": "9fcb98489296166c98db0139ce32bf35937e3b405430942bcf4443721a831d39",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8949",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8949-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-08",
+      "note": "co sponsor of US-HR-8949-2024 (cosponsor 2024-07-08): HR 8949 (118th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2024.",
+      "subjects": [
+        "Permanently withdraws the pipeline project's national forest land from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:27:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8949-2024.introduced.txt",
+          "sha256": "aa7985e74d6babc3a67b19445cc25cee509e8a472f25d10e4be54994924c295f"
+        }
+      }
+    },
+    {
+      "id": "ff0b67f3d27a9873b5b142acbba32da5dec5e82465c30c6850e1538062a71208",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6931",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6931-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-15",
+      "note": "co sponsor of US-HR-6931-2025 (cosponsor 2026-01-15): HR 6931 (119th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2025.",
+      "subjects": [
+        "Permanently withdraws the national forest land needed for a water pipeline project from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:42:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6931-2025.introduced.txt",
+          "sha256": "afb017402ef6eaea42df6914754eb99afd1d8577d9d008601611b41605cd5ed7"
         }
       }
     }

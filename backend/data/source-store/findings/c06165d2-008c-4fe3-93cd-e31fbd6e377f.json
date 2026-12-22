@@ -88,288 +88,378 @@
       }
     },
     {
-      "id": "ae99813280f7b55db80c802936d47c370a255059816fb2560d967130afe17e44",
+      "id": "8987ab527c8248cbd6c41a1aa7e0f73acd89e206d2da660a77bf3d887cd9c6ce",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2849",
-      "date": "2025",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2662",
+      "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-2849-2025",
+      "instrument_id": "US-HR-2662-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-04-10",
-      "note": "co sponsor of US-HR-2849-2025 (cosponsor 2025-04-10): HR 2849 (119th Congress): West Coast Ocean Protection Act of 2025.",
+      "motion": "co sponsor, cosponsor 2020-08-04",
+      "note": "co sponsor of US-HR-2662-2019 (cosponsor 2020-08-04): HR 2662 (116th Congress): Asylum Seeker Protection Act.",
       "subjects": [
-        "Permanently bans new oil and gas leases and other authorizations off the West Coast"
+        "Bars funding for the Remain in Mexico program"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2849-2025.introduced.txt",
-          "sha256": "e10f3fba73ec4a6b7ed4884f4841edd63722270ef733e6709724faa57b17a344"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2662ih.txt",
+          "sha256": "e61e1101b75021d5461042df9ca3160dc6fb4abb5079fec0eace65a68c75e137"
         }
       }
     },
     {
-      "id": "eb9d8997e6461cfd08749834ca87fa492f073aba22f7c175606b5fa10225f9e4",
+      "id": "cb25657c93df896a1219b98cee98265ce90a0c927d24053e229f2e0766ac862a",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2820",
-      "date": "2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/215",
+      "date": "2026",
       "date_precision": "year",
-      "instrument_id": "US-HR-2820-2025",
+      "instrument_id": "US-HJRES-215-2026",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-04-10",
-      "note": "co sponsor of US-HR-2820-2025 (cosponsor 2025-04-10): HR 2820 (119th Congress): California Clean Coast Act of 2025.",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HJRES-215-2026 (cosponsor 2026-09-14): HJRES 215 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
       "subjects": [
-        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:25:38.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2820-2025.introduced.txt",
-          "sha256": "d19dfcd9c75096c230c85ecdf21a6fdb310f509b352b88a5b4368115976727b9"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hjres215ih.txt",
+          "sha256": "8db42f7d1ef16689e1adf70d4cc5bb0d4130761e9eadccef8b40e27ff6828023"
         }
       }
     },
     {
-      "id": "3a44d9c9a8fe4ba3da56f96bf9af8e14ceda128f87235f93b4cabdf8dee82a75",
+      "id": "f31b3a61c77c2f637b24e5cbf7c546087c617f61db98f3c996d12a3a2ae3a796",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/653",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5210",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5210-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-08-04",
+      "note": "co sponsor of US-HR-5210-2019 (cosponsor 2020-08-04): HR 5210 (116th Congress): Refugee Protection Act of 2019.",
+      "subjects": [
+        "Forbids discretionary denial of asylum because someone stayed in another country on the way, short of firm resettlement",
+        "Makes the asylum statute the only source of eligibility rules, removing the power to add limits by regulation",
+        "Ends the filing deadline for asylum applications",
+        "Lets people reopen claims denied solely under listed policies, including the 2018 entry bar and the Migrant Protection Protocols"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr5210ih.txt",
+          "sha256": "02bc4e5fb8874a6e2bbb425915dc9d7b9d1a5fa239368df34a583b71806535b7"
+        }
+      }
+    },
+    {
+      "id": "360e85e2e1217c2fd1fbb55232e36ff7016698329169fc1ab6b5d15a2d4e637a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3731",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3731-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-11",
+      "note": "co sponsor of US-HR-3731-2019 (cosponsor 2019-07-11): HR 3731 (116th Congress): Strategic and Humane Southern Border Migrant Response Act.",
+      "subjects": [
+        "Ends the policy of making asylum seekers wait in Mexico and the policy of limiting their access to ports of entry",
+        "Restores and expands a program letting Central American children apply from their home region"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3731ih.txt",
+          "sha256": "0f562c4fe02092783e4d01dd0340fd63b773afe7c38b9bf2a1b4fd5529550a4d"
+        }
+      }
+    },
+    {
+      "id": "1ff0b44923d3bebf7d36f2ccdd5bf9d62f9892d16318cbd16ba4a018cfb15389",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6577",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6577-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-07",
+      "note": "co sponsor of US-HR-6577-2022 (cosponsor 2022-02-07): HR 6577 (117th Congress): Real Courts, Rule of Law Act of 2022.",
+      "subjects": [
+        "Creation of an independent immigration court system",
+        "including its judges",
+        "budget and procedures"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6577ih.xml",
+          "sha256": "0714101acce658234ded854398a74e68467c29dd3db4fdb32fbc2ef535a0e656"
+        }
+      }
+    },
+    {
+      "id": "f6e1ecb0586095d197759c8517d77c36c7cccdb3dce5145c573faba116891fa4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2760-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-08-29",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-08-29): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "04741769f02c3838206e7fdb9b918aa76f361c1ed96843cd58e06d9f18e7f042",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3923",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3923-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-27",
+      "note": "co sponsor of US-HR-3923-2017 (cosponsor 2018-06-27): HR 3923 (115th Congress): Dignity for Detained Immigrants Act of 2017.",
+      "subjects": [
+        "detention facility standards",
+        "oversight",
+        "custody hearings and alternatives to detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:23:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr3923ih.xml",
+          "sha256": "b1a16e51779d02bdea2259215272c4d7ae79b290394065246f43ee9c74e2fa5e"
+        }
+      }
+    },
+    {
+      "id": "83e72040d26cc86a8a66a98506d30d04f469750f2d87593e2572d1d8d748aa49",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2203",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2203-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-16",
+      "note": "co sponsor of US-HR-2203-2019 (cosponsor 2019-07-16): HR 2203 (116th Congress): Homeland Security Improvement Act.",
+      "subjects": [
+        "Blocks the July 2019 rule that denied asylum to people who passed through another country",
+        "Ends the Remain in Mexico program and any successor",
+        "Ends metering of asylum seekers at ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2203ih.xml",
+          "sha256": "04d813e6b42207445095e77dde6e5fc7ad62553d497985f98f8407fdbe9579d3"
+        }
+      }
+    },
+    {
+      "id": "ff3d5a58b4540e9f27846b6386fcece90d4fd31ca263e483e6ea13789efa6c35",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3524",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3524-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-27",
+      "note": "co sponsor of US-HR-3524-2019 (cosponsor 2019-06-27): HR 3524 (116th Congress): Northern Triangle and Border Stabilization Act.",
+      "subjects": [
+        "Forbids denying or restricting asylum seekers' access to ports of entry",
+        "Ends making people wait outside the country during their cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3524ih.xml",
+          "sha256": "ee88aa21a49a4a82c22ed06add4b2c6adfe487b7d0b9ad9c82bec449f6d1c3d6"
+        }
+      }
+    },
+    {
+      "id": "89ff797df7e0a3c5f2ac3f837fd3216b51736986f60135823f324a88512c9bd8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5383",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5383-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-12-10",
+      "note": "co sponsor of US-HR-5383-2019 (cosponsor 2019-12-10): HR 5383 (116th Congress): New Way Forward Act.",
+      "subjects": [
+        "Replaces mandatory detention, including during asylum screening, with custody review"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr5383ih.xml",
+          "sha256": "0356f1a48688384b35e65f344534016075d816cc29748c0f7e6018920c6863cb"
+        }
+      }
+    },
+    {
+      "id": "8e0dac4de8b3a70b67ea9619f5c4b83b95fd5358e341dccee8418a1127a26859",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/536",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-653-2021",
+      "instrument_id": "US-HR-536-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-11-18",
-      "note": "co sponsor of US-HR-653-2021 (cosponsor 2021-11-18): HR 653 (117th Congress): West Coast Ocean Protection Act of 2021.",
+      "motion": "co sponsor, cosponsor 2022-05-03",
+      "note": "co sponsor of US-HR-536-2021 (cosponsor 2022-05-03): HR 536 (117th Congress): New Way Forward Act.",
       "subjects": [
-        "Permanently bans new oil and gas leases off the West Coast"
+        "Replaces mandatory detention, including during asylum screening, with custody review"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:36.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-653-2021.introduced.txt",
-          "sha256": "3b61045954eeb69f34fe43f2beef0d833ee1b24f43397c10f81df15c8245f878"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr536ih.xml",
+          "sha256": "4fdf81ad363cbe5e8f08b8fea09ad853831bd326a33559dcd1545cd6e148e97c"
         }
       }
     },
     {
-      "id": "4d5e77ce3c05e13fb6b656fbf28b41d8dd0d30c1760f463d6cf7ce88702e0e8c",
+      "id": "07d788f386d73ed97773d77af245d9bb270e63bb7a017268b3054b1e04c20c5d",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/470",
-      "date": "2023",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-470-2023",
+      "instrument_id": "US-HR-1177-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-02-21",
-      "note": "co sponsor of US-HR-470-2023 (cosponsor 2023-02-21): HR 470 (118th Congress): West Coast Ocean Protection Act of 2023.",
+      "motion": "co sponsor, cosponsor 2021-02-18",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-18): HR 1177 (117th Congress): U.S. Citizenship Act.",
       "subjects": [
-        "Permanently bans new oil and gas leases off the West Coast"
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:42:15.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-470-2023.introduced.txt",
-          "sha256": "e6670d4c66948480f33461c58f37c558d93f266c635c6bceb713b2674db74d04"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
         }
       }
     },
     {
-      "id": "d4ef7e58b2f40f27dfd7de316c86231905c58dcebb1c859549049df819ed203b",
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/279",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-279-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-01-08",
-      "note": "co sponsor of US-HR-279-2019 (cosponsor 2019-01-08): HR 279 (116th Congress): California Clean Coast Act of 2019.",
-      "subjects": [
-        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:31.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-279-2019.introduced.txt",
-          "sha256": "b4efd04b3ee548f06e6fdf5af191420e759070589a3bd0a5326f8016de4818c0"
-        }
-      }
-    },
-    {
-      "id": "223d62271bc4d7c27bf161fa4254bb33cb1b091bf1e45daaac6fd7992ed66845",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/169",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-HR-169-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2018-01-22",
-      "note": "co sponsor of US-HR-169-2017 (cosponsor 2018-01-22): HR 169 (115th Congress): West Coast Ocean Protection Act of 2017.",
-      "subjects": [
-        "Bans new oil and gas leases off the West Coast"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:22.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-169-2017.introduced.txt",
-          "sha256": "83980c1774bd9f3df7a57adcd46d4215468ff4de8036eafe60cb11366ae29d4e"
-        }
-      }
-    },
-    {
-      "id": "a572dbdc211975b6120243592180674e675c78cca0bb0c0ac786606884bd2755",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1172",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1172-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-10",
-      "note": "co sponsor of US-HR-1172-2023 (cosponsor 2023-03-10): HR 1172 (118th Congress): California Clean Coast Act of 2023.",
-      "subjects": [
-        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:35:23.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1172-2023.introduced.txt",
-          "sha256": "09afd04096d773249f9e55b61f5d6909db16d5e29adfdaffb72ebd0404aabbd6"
-        }
-      }
-    },
-    {
-      "id": "3449be35c51053af2d6d50c2ec3007abc7341d5f4cbef9f9f1068e9b942faad0",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/731",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-HR-731-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2018-01-19",
-      "note": "co sponsor of US-HR-731-2017 (cosponsor 2018-01-19): HR 731 (115th Congress): California Clean Coast Act.",
-      "subjects": [
-        "Permanently bans new oil and gas leasing off the California coast"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:21.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-731-2017.introduced.txt",
-          "sha256": "2b215602c503fa18135ef72a8d097068fd1522e9dd3122fcdacbca448e777ecd"
-        }
-      }
-    },
-    {
-      "id": "cc99804268b8d007e3b3636e594bf3ae72b17aba0f4f9ddeee2845ae0ca0559e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2882",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-2882-2025",
+      "instrument_id": "US-HR-6397-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-04-10",
-      "note": "co sponsor of US-HR-2882-2025 (cosponsor 2025-04-10): HR 2882 (119th Congress): Central Coast of California Conservation Act of 2025.",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
       "subjects": [
-        "Bans oil and gas leasing in one offshore planning area"
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:36:28.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2882-2025.introduced.txt",
-          "sha256": "e35c3a81bf1d36b62d1284687ddeac1164f2d3681d165a847cc20ff01150fad0"
-        }
-      }
-    },
-    {
-      "id": "912e2d885d9233a1aa9ec201aa4df3fd125c42465a3f48a12d6e4ebc195c6bb5",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3978",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-3978-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-06-12",
-      "note": "co sponsor of US-HR-3978-2023 (cosponsor 2023-06-12): HR 3978 (118th Congress): Southern California Coast and Ocean Protection Act.",
-      "subjects": [
-        "Bans new oil and gas leases off Southern California"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:10.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3978-2023.introduced.txt",
-          "sha256": "a830ef50541ab91d63ad99c5790211845faf73b3ed2ca863918dfd18d8907e74"
-        }
-      }
-    },
-    {
-      "id": "5c1bab4fd3058769e00f99e366b011de6e6fcb76944f308efef997b576985086",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5303",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5303-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-12-04",
-      "note": "co sponsor of US-HR-5303-2019 (cosponsor 2019-12-04): HR 5303 (116th Congress): California Central Coast Conservation Act.",
-      "subjects": [
-        "Suspends the Central Coast oil and gas leasing plan until a further environmental review is done"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:16.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5303-2019.introduced.txt",
-          "sha256": "c61c4fdac987fa23f3911bfd7de1f118f661d14121973e3a5d752e561b9bf3fa"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
         }
       }
     },
@@ -751,6 +841,292 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ae99813280f7b55db80c802936d47c370a255059816fb2560d967130afe17e44",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2849",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2849-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HR-2849-2025 (cosponsor 2025-04-10): HR 2849 (119th Congress): West Coast Ocean Protection Act of 2025.",
+      "subjects": [
+        "Permanently bans new oil and gas leases and other authorizations off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2849-2025.introduced.txt",
+          "sha256": "e10f3fba73ec4a6b7ed4884f4841edd63722270ef733e6709724faa57b17a344"
+        }
+      }
+    },
+    {
+      "id": "eb9d8997e6461cfd08749834ca87fa492f073aba22f7c175606b5fa10225f9e4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2820",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2820-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HR-2820-2025 (cosponsor 2025-04-10): HR 2820 (119th Congress): California Clean Coast Act of 2025.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2820-2025.introduced.txt",
+          "sha256": "d19dfcd9c75096c230c85ecdf21a6fdb310f509b352b88a5b4368115976727b9"
+        }
+      }
+    },
+    {
+      "id": "3a44d9c9a8fe4ba3da56f96bf9af8e14ceda128f87235f93b4cabdf8dee82a75",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/653",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-653-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-18",
+      "note": "co sponsor of US-HR-653-2021 (cosponsor 2021-11-18): HR 653 (117th Congress): West Coast Ocean Protection Act of 2021.",
+      "subjects": [
+        "Permanently bans new oil and gas leases off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-653-2021.introduced.txt",
+          "sha256": "3b61045954eeb69f34fe43f2beef0d833ee1b24f43397c10f81df15c8245f878"
+        }
+      }
+    },
+    {
+      "id": "4d5e77ce3c05e13fb6b656fbf28b41d8dd0d30c1760f463d6cf7ce88702e0e8c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/470",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-470-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-21",
+      "note": "co sponsor of US-HR-470-2023 (cosponsor 2023-02-21): HR 470 (118th Congress): West Coast Ocean Protection Act of 2023.",
+      "subjects": [
+        "Permanently bans new oil and gas leases off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-470-2023.introduced.txt",
+          "sha256": "e6670d4c66948480f33461c58f37c558d93f266c635c6bceb713b2674db74d04"
+        }
+      }
+    },
+    {
+      "id": "d4ef7e58b2f40f27dfd7de316c86231905c58dcebb1c859549049df819ed203b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/279",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-279-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-279-2019 (cosponsor 2019-01-08): HR 279 (116th Congress): California Clean Coast Act of 2019.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-279-2019.introduced.txt",
+          "sha256": "b4efd04b3ee548f06e6fdf5af191420e759070589a3bd0a5326f8016de4818c0"
+        }
+      }
+    },
+    {
+      "id": "223d62271bc4d7c27bf161fa4254bb33cb1b091bf1e45daaac6fd7992ed66845",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/169",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-169-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-22",
+      "note": "co sponsor of US-HR-169-2017 (cosponsor 2018-01-22): HR 169 (115th Congress): West Coast Ocean Protection Act of 2017.",
+      "subjects": [
+        "Bans new oil and gas leases off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-169-2017.introduced.txt",
+          "sha256": "83980c1774bd9f3df7a57adcd46d4215468ff4de8036eafe60cb11366ae29d4e"
+        }
+      }
+    },
+    {
+      "id": "a572dbdc211975b6120243592180674e675c78cca0bb0c0ac786606884bd2755",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1172",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1172-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-10",
+      "note": "co sponsor of US-HR-1172-2023 (cosponsor 2023-03-10): HR 1172 (118th Congress): California Clean Coast Act of 2023.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1172-2023.introduced.txt",
+          "sha256": "09afd04096d773249f9e55b61f5d6909db16d5e29adfdaffb72ebd0404aabbd6"
+        }
+      }
+    },
+    {
+      "id": "3449be35c51053af2d6d50c2ec3007abc7341d5f4cbef9f9f1068e9b942faad0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/731",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-731-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-19",
+      "note": "co sponsor of US-HR-731-2017 (cosponsor 2018-01-19): HR 731 (115th Congress): California Clean Coast Act.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off the California coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-731-2017.introduced.txt",
+          "sha256": "2b215602c503fa18135ef72a8d097068fd1522e9dd3122fcdacbca448e777ecd"
+        }
+      }
+    },
+    {
+      "id": "cc99804268b8d007e3b3636e594bf3ae72b17aba0f4f9ddeee2845ae0ca0559e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2882",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2882-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HR-2882-2025 (cosponsor 2025-04-10): HR 2882 (119th Congress): Central Coast of California Conservation Act of 2025.",
+      "subjects": [
+        "Bans oil and gas leasing in one offshore planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2882-2025.introduced.txt",
+          "sha256": "e35c3a81bf1d36b62d1284687ddeac1164f2d3681d165a847cc20ff01150fad0"
+        }
+      }
+    },
+    {
+      "id": "912e2d885d9233a1aa9ec201aa4df3fd125c42465a3f48a12d6e4ebc195c6bb5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3978",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3978-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-06-12",
+      "note": "co sponsor of US-HR-3978-2023 (cosponsor 2023-06-12): HR 3978 (118th Congress): Southern California Coast and Ocean Protection Act.",
+      "subjects": [
+        "Bans new oil and gas leases off Southern California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3978-2023.introduced.txt",
+          "sha256": "a830ef50541ab91d63ad99c5790211845faf73b3ed2ca863918dfd18d8907e74"
+        }
+      }
+    },
+    {
+      "id": "5c1bab4fd3058769e00f99e366b011de6e6fcb76944f308efef997b576985086",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5303",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5303-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-12-04",
+      "note": "co sponsor of US-HR-5303-2019 (cosponsor 2019-12-04): HR 5303 (116th Congress): California Central Coast Conservation Act.",
+      "subjects": [
+        "Suspends the Central Coast oil and gas leasing plan until a further environmental review is done"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5303-2019.introduced.txt",
+          "sha256": "c61c4fdac987fa23f3911bfd7de1f118f661d14121973e3a5d752e561b9bf3fa"
         }
       }
     }

@@ -1004,188 +1004,135 @@
       }
     },
     {
-      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "id": "09c45ab501490fdc350f6807de7875b081d2e3a66fce0e79444cc622c0f6d629",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
-      "date": "2026",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6577",
+      "date": "2022",
       "date_precision": "year",
-      "instrument_id": "US-HR-7977-2026",
+      "instrument_id": "US-HR-6577-2022",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-03-18",
-      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "motion": "co sponsor, cosponsor 2022-12-08",
+      "note": "co sponsor of US-HR-6577-2022 (cosponsor 2022-12-08): HR 6577 (117th Congress): Real Courts, Rule of Law Act of 2022.",
       "subjects": [
-        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
-        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+        "Creation of an independent immigration court system",
+        "including its judges",
+        "budget and procedures"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
-          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6577ih.xml",
+          "sha256": "0714101acce658234ded854398a74e68467c29dd3db4fdb32fbc2ef535a0e656"
         }
       }
     },
     {
-      "id": "019f4bb010f942e7aab839260e58d765a36fa355a375ead39df07bc96e7ba613",
+      "id": "bc2b740c8dc0c7aa463702b555b12cdda1ae994a8c9d4abc3c7e3b5c16fa7ae9",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2021",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2021-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-06-28",
-      "note": "co sponsor of US-HR-2021-2021 (cosponsor 2021-06-28): HR 2021 (117th Congress): Environmental Justice For All Act.",
-      "subjects": [
-        "caps onshore oil and gas lease sales at one a year in each state",
-        "adds per-acre fees on oil and gas leases"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:25:10.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2021-2021.introduced.txt",
-          "sha256": "61e33f1e3427cb516b3e10cc6b708c4e802a795deb95ac7bd65ea9bec199ec43"
-        }
-      }
-    },
-    {
-      "id": "4f92e45cb088789f12d8dd85b245375b36318133515a5f264e2fa7db6019dbc4",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1755",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1755-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-04-01",
-      "note": "co sponsor of US-HR-1755-2021 (cosponsor 2021-04-01): HR 1755 (117th Congress): Northern Rockies Ecosystem Protection Act.",
-      "subjects": [
-        "Bans oil and gas exploration and development, and mining, in special corridor management areas",
-        "Bars oil and gas leasing and mining that impairs evaluated roadless lands until Congress says otherwise"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:30:41.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1755-2021.introduced.txt",
-          "sha256": "072a3976b46d17b4fd0bb949cef0ea29cb96f958108f62dc7cd7c617c913363c"
-        }
-      }
-    },
-    {
-      "id": "ec96cb06ece657b93f8f5b802839f5c8d02a4f0f0472a9d12b1015616ecf7cf4",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8554",
-      "date": "2024",
-      "date_precision": "year",
-      "instrument_id": "US-HR-8554-2024",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-05-23",
-      "note": "co sponsor of US-HR-8554-2024 (cosponsor 2024-05-23): HR 8554 (118th Congress): End Polluter Welfare Act of 2024.",
-      "subjects": [
-        "ends offshore royalty relief"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:43:19.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8554-2024.introduced.txt",
-          "sha256": "dfa0556de541847369d529e429a79bbfa9bb7264a6e059951a0a1a9974300749"
-        }
-      }
-    },
-    {
-      "id": "c29c35315bf7a52bceafdcd9512be80cda8e6ae787467af73371e4ddf392de17",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4714",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-4714-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-07-23",
-      "note": "co sponsor of US-HR-4714-2025 (cosponsor 2025-07-23): HR 4714 (119th Congress): End Polluter Welfare Act of 2025.",
-      "subjects": [
-        "ends royalty relief for offshore leases",
-        "raises royalty rates on coal, oil and gas leases"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:32:05.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4714-2025.introduced.txt",
-          "sha256": "b8def6f40bdcb5111f3eb9d900a9e44a968097561628678cf0514aeeffe935b1"
-        }
-      }
-    },
-    {
-      "id": "9f3856c50678286f29b190500e1d4485c0595f8611b85ecdecf1c0a178e2f98c",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5606",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-5606-2023",
+      "instrument_id": "US-HR-2760-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-09-20",
-      "note": "co sponsor of US-HR-5606-2023 (cosponsor 2023-09-20): HR 5606 (118th Congress): Future Generations Protection Act.",
+      "motion": "co sponsor, cosponsor 2023-06-14",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-06-14): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
       "subjects": [
-        "Bans fracking on all onshore and offshore land from January 1, 2027"
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:00.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5606-2023.introduced.txt",
-          "sha256": "4f4396638cfa643a96f7e3596e30e6b6f99ad4c9d0679a6176ddd25d8010e721"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
         }
       }
     },
     {
-      "id": "98db8f366c7e218b1cb82059c0833e5769b68f52cf7f11a76a8a20fbfef989c7",
+      "id": "b03674c3275a0cc0d584644e202fbaf99cd8e2b806f269bc0d0e01ecb5d81ad4",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6168",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/536",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-6168-2021",
+      "instrument_id": "US-HR-536-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-12-07",
-      "note": "co sponsor of US-HR-6168-2021 (cosponsor 2021-12-07): HR 6168 (117th Congress): Future Generations Protection Act.",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-HR-536-2021 (cosponsor 2021-01-28): HR 536 (117th Congress): New Way Forward Act.",
       "subjects": [
-        "Bans fracking on all onshore and offshore land from January 1, 2027"
+        "Replaces mandatory detention, including during asylum screening, with custody review"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:16.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6168-2021.introduced.txt",
-          "sha256": "91e8d47fd66d671a1a2535ca4e1c75c070261b4e3685f274fcd47a5212c0f217"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr536ih.xml",
+          "sha256": "4fdf81ad363cbe5e8f08b8fea09ad853831bd326a33559dcd1545cd6e148e97c"
+        }
+      }
+    },
+    {
+      "id": "07d788f386d73ed97773d77af245d9bb270e63bb7a017268b3054b1e04c20c5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-18",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-18): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
         }
       }
     },
@@ -1391,6 +1338,192 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "019f4bb010f942e7aab839260e58d765a36fa355a375ead39df07bc96e7ba613",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2021-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-06-28",
+      "note": "co sponsor of US-HR-2021-2021 (cosponsor 2021-06-28): HR 2021 (117th Congress): Environmental Justice For All Act.",
+      "subjects": [
+        "caps onshore oil and gas lease sales at one a year in each state",
+        "adds per-acre fees on oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:25:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2021-2021.introduced.txt",
+          "sha256": "61e33f1e3427cb516b3e10cc6b708c4e802a795deb95ac7bd65ea9bec199ec43"
+        }
+      }
+    },
+    {
+      "id": "4f92e45cb088789f12d8dd85b245375b36318133515a5f264e2fa7db6019dbc4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1755",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1755-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-01",
+      "note": "co sponsor of US-HR-1755-2021 (cosponsor 2021-04-01): HR 1755 (117th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans oil and gas exploration and development, and mining, in special corridor management areas",
+        "Bars oil and gas leasing and mining that impairs evaluated roadless lands until Congress says otherwise"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1755-2021.introduced.txt",
+          "sha256": "072a3976b46d17b4fd0bb949cef0ea29cb96f958108f62dc7cd7c617c913363c"
+        }
+      }
+    },
+    {
+      "id": "ec96cb06ece657b93f8f5b802839f5c8d02a4f0f0472a9d12b1015616ecf7cf4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8554",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8554-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-23",
+      "note": "co sponsor of US-HR-8554-2024 (cosponsor 2024-05-23): HR 8554 (118th Congress): End Polluter Welfare Act of 2024.",
+      "subjects": [
+        "ends offshore royalty relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:43:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8554-2024.introduced.txt",
+          "sha256": "dfa0556de541847369d529e429a79bbfa9bb7264a6e059951a0a1a9974300749"
+        }
+      }
+    },
+    {
+      "id": "c29c35315bf7a52bceafdcd9512be80cda8e6ae787467af73371e4ddf392de17",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4714",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4714-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-23",
+      "note": "co sponsor of US-HR-4714-2025 (cosponsor 2025-07-23): HR 4714 (119th Congress): End Polluter Welfare Act of 2025.",
+      "subjects": [
+        "ends royalty relief for offshore leases",
+        "raises royalty rates on coal, oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:32:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4714-2025.introduced.txt",
+          "sha256": "b8def6f40bdcb5111f3eb9d900a9e44a968097561628678cf0514aeeffe935b1"
+        }
+      }
+    },
+    {
+      "id": "9f3856c50678286f29b190500e1d4485c0595f8611b85ecdecf1c0a178e2f98c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5606",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5606-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-20",
+      "note": "co sponsor of US-HR-5606-2023 (cosponsor 2023-09-20): HR 5606 (118th Congress): Future Generations Protection Act.",
+      "subjects": [
+        "Bans fracking on all onshore and offshore land from January 1, 2027"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5606-2023.introduced.txt",
+          "sha256": "4f4396638cfa643a96f7e3596e30e6b6f99ad4c9d0679a6176ddd25d8010e721"
+        }
+      }
+    },
+    {
+      "id": "98db8f366c7e218b1cb82059c0833e5769b68f52cf7f11a76a8a20fbfef989c7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6168",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6168-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-07",
+      "note": "co sponsor of US-HR-6168-2021 (cosponsor 2021-12-07): HR 6168 (117th Congress): Future Generations Protection Act.",
+      "subjects": [
+        "Bans fracking on all onshore and offshore land from January 1, 2027"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6168-2021.introduced.txt",
+          "sha256": "91e8d47fd66d671a1a2535ca4e1c75c070261b4e3685f274fcd47a5212c0f217"
         }
       }
     }

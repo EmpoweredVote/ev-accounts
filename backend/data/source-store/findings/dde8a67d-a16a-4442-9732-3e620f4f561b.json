@@ -374,109 +374,166 @@
       }
     },
     {
-      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "id": "0b3b3c901aabc84db76c2daf67ddd3dc4715936764df0ff69e12262c5ee5e418",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7977-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-03-18",
-      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
-      "subjects": [
-        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
-        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:14.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
-          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
-        }
-      }
-    },
-    {
-      "id": "830e229a5574cfd845f3a03b41c53c6419957a703b5c95d10244b109f6a8e2bf",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/588",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-588-2025",
+      "instrument_id": "US-HR-4393-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-01-20",
-      "note": "co sponsor of US-HR-588-2025 (cosponsor 2026-01-20): HR 588 (119th Congress): Boundary Waters Wilderness Protection and Pollution Prevention Act.",
+      "motion": "co sponsor, cosponsor 2026-02-03",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2026-02-03): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
       "subjects": [
-        "Withdraws about 225,504 acres of the Rainy River Watershed from mineral leasing"
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:50.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-588-2025.introduced.txt",
-          "sha256": "020acb7f50a3be6e537f32eee747398c3bd00a2abc7741a933b511a96b9cf5e3"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
         }
       }
     },
     {
-      "id": "295c07de4eb22347fe5a1395615b410520b4d8a06a66fd8bb57b381cf18ca580",
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4714",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-4714-2025",
+      "instrument_id": "US-HR-6397-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-04-06",
-      "note": "co sponsor of US-HR-4714-2025 (cosponsor 2026-04-06): HR 4714 (119th Congress): End Polluter Welfare Act of 2025.",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
       "subjects": [
-        "ends royalty relief for offshore leases",
-        "raises royalty rates on coal, oil and gas leases"
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:32:05.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4714-2025.introduced.txt",
-          "sha256": "b8def6f40bdcb5111f3eb9d900a9e44a968097561628678cf0514aeeffe935b1"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
         }
       }
     },
     {
-      "id": "4ef3e6ed5374a46befb1a5bd146f3ca0a961b54d9ab8b6b32fee7003ca019726",
+      "id": "6ac6db83b4da30c06a9da73035f6bb4c2cbd8f819476ca3f0af862c7372e23c3",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9034",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-9034-2026",
+      "url": "https://www.congress.gov/119/bills/hr3504/BILLS-119hr3504ih.htm",
+      "date": "2025-05-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3504-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-05-26",
-      "note": "co sponsor of US-HR-9034-2026 (cosponsor 2026-05-26): HR 9034 (119th Congress): Offshore Leasing Standards and Accountability Act of 2026.",
+      "note": "Lead sponsor of H.R. 3504, the Artemis Act of 2025. It adds an exception to the expedited removal rule for people who are natives or citizens of a country designated by the Secretary of State as a country of particular concern or a special watch list country, or who would be removed to one. Referred to the House Judiciary Committee.",
       "subjects": [
-        "Bars offshore oil and gas leases, extensions and transfers for operators not certified as fit"
+        "expedited removal exception",
+        "credible fear interview",
+        "general support for the right to asylum"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:33:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9034-2026.introduced.txt",
-          "sha256": "e4bdcac3935909b4c0ffe5828a6ca7c09eba75ba928ae61409f2322f8badc31c"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:17.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0d59799540177f21dde14f5f35d19da4bfa9dbd9f70f7fe35cdfa72bd005800a",
+      "kind": "own-words",
+      "url": "https://ansari.house.gov/media/press-releases/ansari-introduces-artemis-act-named-for-christian-convert-seeking-asylum-to-protect-due-process-for-all",
+      "date": "2025-05-20",
+      "date_precision": "day",
+      "passage": "Artemis Ghasemzadeh was denied the due process afforded to asylum seekers by law, plain and simple",
+      "note": "Statement in her name on introducing the Artemis Act. She says an Iranian woman who sought asylum was sent to Panama without the credible fear interview or access to counsel that the law provides.",
+      "subjects": [
+        "credible fear interview",
+        "due process for asylum seekers",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:17.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "745bb1d3d8d39c0bf09ff293b62e7a8b2bf8a031ef060c842d5a0fec47ffb041",
+      "kind": "own-words",
+      "url": "https://ansari.house.gov/media/press-releases/ansari-supports-afghan-asylum-seekers",
+      "date": "2025-12-11",
+      "date_precision": "day",
+      "passage": "I urge your Departments to provide clear guidance, timely processing, and robust protections for these vulnerable populations.",
+      "note": "From her letter to the Homeland Security and State Department heads, opposing calls for sweeping restrictions on asylum seekers from Afghanistan and categorical bans, and asking for timely processing and protection.",
+      "subjects": [
+        "faster asylum decisions",
+        "general support for the right to asylum",
+        "opposing asylum restrictions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:17.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "51bf71bd50e9604bb00d4728c28d4498f05ac4f65e4b9fec182c42ddb93977cd",
+      "kind": "own-words",
+      "url": "https://ansari.house.gov/media/press-releases/ansari-celebrates-asylum-of-artemis-ghasemzadeh-iranian-christian-convert-deported-to-panama-by-trump-admin",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "passage": "Artemis was denied the due process afforded to asylum seekers by law, and returning to the Islamic Republic of Iran would have meant immediate, and likely deadly, danger for her, both as a woman and a Christian convert.",
+      "note": "Statement in her name after the woman was granted asylum in Canada. She repeats that the due process the law gives asylum seekers was denied and hopes her bill prevents this happening to others.",
+      "subjects": [
+        "credible fear interview",
+        "due process for asylum seekers",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:17.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6163ff60f0550e6772a5cbc1c79cb130b224e06cad6614df7089eebbbe1f7cb7",
+      "kind": "own-words",
+      "url": "https://ansari.house.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Rep. Ansari believes that we can have a secure border, be pro-immigration, and have an economy that works for everyone.",
+      "note": "From the immigration issue page on her official site (undated; date is the year the page was read). General border and immigration statement; it does not mention asylum terms.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:17.507Z",
+        "method": "webfetch"
       }
     },
     {
@@ -623,6 +680,112 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "830e229a5574cfd845f3a03b41c53c6419957a703b5c95d10244b109f6a8e2bf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/588",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-588-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-20",
+      "note": "co sponsor of US-HR-588-2025 (cosponsor 2026-01-20): HR 588 (119th Congress): Boundary Waters Wilderness Protection and Pollution Prevention Act.",
+      "subjects": [
+        "Withdraws about 225,504 acres of the Rainy River Watershed from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-588-2025.introduced.txt",
+          "sha256": "020acb7f50a3be6e537f32eee747398c3bd00a2abc7741a933b511a96b9cf5e3"
+        }
+      }
+    },
+    {
+      "id": "295c07de4eb22347fe5a1395615b410520b4d8a06a66fd8bb57b381cf18ca580",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4714",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4714-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-06",
+      "note": "co sponsor of US-HR-4714-2025 (cosponsor 2026-04-06): HR 4714 (119th Congress): End Polluter Welfare Act of 2025.",
+      "subjects": [
+        "ends royalty relief for offshore leases",
+        "raises royalty rates on coal, oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:32:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4714-2025.introduced.txt",
+          "sha256": "b8def6f40bdcb5111f3eb9d900a9e44a968097561628678cf0514aeeffe935b1"
+        }
+      }
+    },
+    {
+      "id": "4ef3e6ed5374a46befb1a5bd146f3ca0a961b54d9ab8b6b32fee7003ca019726",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9034",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9034-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-26",
+      "note": "co sponsor of US-HR-9034-2026 (cosponsor 2026-05-26): HR 9034 (119th Congress): Offshore Leasing Standards and Accountability Act of 2026.",
+      "subjects": [
+        "Bars offshore oil and gas leases, extensions and transfers for operators not certified as fit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:33:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9034-2026.introduced.txt",
+          "sha256": "e4bdcac3935909b4c0ffe5828a6ca7c09eba75ba928ae61409f2322f8badc31c"
+        }
+      }
     }
   ],
   "searches": [
@@ -648,6 +811,39 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge for asylum seekers",
+        "credible fear interview",
+        "expedited removal",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "faster asylum decisions",
+        "general support for the right to asylum",
+        "border security"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract returned no appearances)",
+        "search 1 \"Yassamin Ansari\" asylum: returned her Artemis Act release and news about the Iranian convert's asylum case; read her own release pages",
+        "search 2 \"Yassamin Ansari\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\": nothing naming her, only general pages on the policy",
+        "search 3 \"Yassamin Ansari\" \"Title 42\" border: nothing naming her, only general pages on Title 42",
+        "search 4 \"Yassamin Ansari\" border bill asylum 2024: nothing naming her, only general pages on the 2024 Senate border bill (she took office in 2025)",
+        "search 5 \"Yassamin Ansari\" immigration issues border: returned her official immigration issue page and several of her press releases; read the issue page and three releases",
+        "search 6 site:ansari.house.gov asylum border: returned one page on her site (the Afghan asylum seekers letter), rest were other sites; read it",
+        "her official House site: issue page on immigration, press releases of 2025-05-20, 2025-12-11 and 2026-08-25 read in full; no page on Remain in Mexico, Title 42 or ports of entry found",
+        "congressional bill text: H.R. 3504 Artemis Act text from the saved bill store",
+        "blocked: https://www.tampafp.com/hyperbole-on-the-hill-arizona-dem-says-us-border-enforcement-is-identical-to-irans-brutal-regime/ (access denied by the site)",
+        "not reviewed: https://ballotpedia.org/Yassamin_Ansari (fetch returned an empty page)",
+        "not reviewed: https://www.yahoo.com/news/ansari-says-abrego-garcia-wrongful-235550607.html (about deportation of one man, not asylum terms)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T19:21:17.507Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -446,82 +446,110 @@
       }
     },
     {
-      "id": "360ea5816ea2a377f0967b20e67ed6fc0c38afdd5662f528dd3b193448f7f515",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6212",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6212-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-12-13",
-      "note": "co sponsor of US-HR-6212-2023 (cosponsor 2023-12-13): HR 6212 (118th Congress): PROTECT Florida Act.",
-      "subjects": [
-        "Extends the Gulf coast leasing moratorium to 2032 and adds a bar on exploration permits",
-        "Sets a moratorium on leasing and seismic testing off Florida's Atlantic coast and Straits through June 30, 2029"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:28.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6212-2023.introduced.txt",
-          "sha256": "83e66604917944da5401e357feb5d80a7abdd4f5e5960d006cc8b49f88129614"
-        }
-      }
-    },
-    {
-      "id": "569e788468818097fb3099e2aa2657d39c68341429a992d2f8a6e6d597ed3806",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6068",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-6068-2025",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-11-17",
-      "note": "co sponsor of US-HR-6068-2025 (cosponsor 2025-11-17): HR 6068 (119th Congress): PROTECT Florida Act.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "Extends the Gulf coast leasing moratorium to 2032 and adds a bar on exploration permits",
-        "Sets a moratorium on leasing and seismic testing off Florida's Atlantic coast and Straits through June 30, 2029"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:21.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6068-2025.introduced.txt",
-          "sha256": "361bd168726374e77dfcfcbfdc424253b432b0011fb9c342642fd291c73f8b52"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
       }
     },
     {
-      "id": "54d825df958af3f709c9c38749bbc29c3633eeee47fb176cb31108fcb838951e",
+      "id": "77fbed33d7b92e0f0f4a9d1b1f92025f50febf475f73027355b83908bae6fa00",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/970",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/29",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-970-2023",
+      "instrument_id": "US-HR-29-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-23",
-      "note": "co sponsor of US-HR-970-2023 (cosponsor 2023-03-23): HR 970 (118th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act.",
+      "motion": "co sponsor, cosponsor 2023-01-11",
+      "note": "co sponsor of US-HR-29-2023 (cosponsor 2023-01-11): HR 29 (118th Congress): Border Safety and Security Act of 2023.",
       "subjects": [
-        "Bars energy leasing in the Gulf east of the Military Mission Line, and in other areas found to harm the military, until June 30, 2032"
+        "Lets the Secretary bar entry of people without valid documents at a land or sea border",
+        "Requires barring their entry whenever they cannot all be detained or made to wait outside the country"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:38:34.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-970-2023.introduced.txt",
-          "sha256": "edad0af5f7250b2afe6bd3ad521f7e570db3ca80334cc03c5146f3770c7e969d"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr29ih.txt",
+          "sha256": "3787a12af55ba9ac186ff2e5dcbc22e6d675bc20df906d3eaa78b638e596da82"
+        }
+      }
+    },
+    {
+      "id": "e90cc2cb4c60868e4f0f4dfc27b881777c2ff13ded46986de567d48cb9f3f8cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/318",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-318-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-318-2025 (cosponsor 2025-01-09): HR 318 (119th Congress): Border Safety and Security Act of 2025.",
+      "subjects": [
+        "Lets the Secretary prohibit entry of aliens without valid documents at a border for as long as judged necessary",
+        "Requires a stop on their entry whenever they cannot be detained or placed in a program of waiting outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr318ih.txt",
+          "sha256": "60533f20cb1a672b95ff6befaebc4c6cebc8b5ff0131c2e16ea20ff3c19721a9"
+        }
+      }
+    },
+    {
+      "id": "9fb666cd2b4e55918b7085a55b82d1e613a7046208f04cd0eca42b4038624903",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8827",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-29",
+      "note": "co sponsor of US-HR-8827-2026 (cosponsor 2026-05-29): HR 8827 (119th Congress): ASSIMILATION Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country on the way",
+        "Raises the credible fear screening standard to more likely than not",
+        "Sets a $500 asylum filing fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:28:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8827ih.xml",
+          "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
         }
       }
     },
@@ -727,6 +755,86 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "360ea5816ea2a377f0967b20e67ed6fc0c38afdd5662f528dd3b193448f7f515",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6212",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6212-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-13",
+      "note": "co sponsor of US-HR-6212-2023 (cosponsor 2023-12-13): HR 6212 (118th Congress): PROTECT Florida Act.",
+      "subjects": [
+        "Extends the Gulf coast leasing moratorium to 2032 and adds a bar on exploration permits",
+        "Sets a moratorium on leasing and seismic testing off Florida's Atlantic coast and Straits through June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6212-2023.introduced.txt",
+          "sha256": "83e66604917944da5401e357feb5d80a7abdd4f5e5960d006cc8b49f88129614"
+        }
+      }
+    },
+    {
+      "id": "569e788468818097fb3099e2aa2657d39c68341429a992d2f8a6e6d597ed3806",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6068",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6068-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-6068-2025 (cosponsor 2025-11-17): HR 6068 (119th Congress): PROTECT Florida Act.",
+      "subjects": [
+        "Extends the Gulf coast leasing moratorium to 2032 and adds a bar on exploration permits",
+        "Sets a moratorium on leasing and seismic testing off Florida's Atlantic coast and Straits through June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6068-2025.introduced.txt",
+          "sha256": "361bd168726374e77dfcfcbfdc424253b432b0011fb9c342642fd291c73f8b52"
+        }
+      }
+    },
+    {
+      "id": "54d825df958af3f709c9c38749bbc29c3633eeee47fb176cb31108fcb838951e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/970",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-970-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-23",
+      "note": "co sponsor of US-HR-970-2023 (cosponsor 2023-03-23): HR 970 (118th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act.",
+      "subjects": [
+        "Bars energy leasing in the Gulf east of the Military Mission Line, and in other areas found to harm the military, until June 30, 2032"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-970-2023.introduced.txt",
+          "sha256": "edad0af5f7250b2afe6bd3ad521f7e570db3ca80334cc03c5146f3770c7e969d"
         }
       }
     }

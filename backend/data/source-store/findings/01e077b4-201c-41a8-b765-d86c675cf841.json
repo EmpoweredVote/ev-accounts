@@ -595,108 +595,88 @@
       }
     },
     {
-      "id": "6523b93df65c7f8af6b1e9427b26b6092544a5c9f2570a404e47d6808691400b",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/26",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-26-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-02-04",
-      "note": "co sponsor of US-HR-26-2025 (cosponsor 2025-02-04): HR 26 (119th Congress): Protecting American Energy Production Act.",
+      "id": "a58b81aec71e8fa9a6d2c77e421859726c811f48eecd2070eed978016ff225f0",
+      "kind": "own-words",
+      "url": "https://kfgo.com/2026/06/01/1313572/",
+      "date": "2026-06-01",
+      "date_precision": "day",
+      "passage": "I would give us an ‘A’ on our work so far. We have basically shut the border down. Turns out, we didn’t need new laws.",
+      "note": "Quoted in a North Dakota Monitor story carried by KFGO. She says the border is effectively shut and no new laws were needed. She does not mention asylum, hearings or waiting outside the country. The same story reports (as the reporter's words, not a quote) that she said immigrants without legal status have due process rights through the immigration court system.",
       "subjects": [
-        "bars the president from declaring a fracking moratorium without Congress"
+        "stopping claims at the border",
+        "no new border laws needed"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:09.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-26-2025.introduced.txt",
-          "sha256": "c7075b6e386282e6c3d20480652aa8b516865e2a23368c36f63b49cbcf4ce96f"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:50.702Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-3231-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-05-07",
-      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "id": "9485b4b2b58acc93b5bda9d7992f05edf6823fdb06a3c6af68c09a766334721c",
+      "kind": "own-words",
+      "url": "https://fedorchak.house.gov/media/press-releases/fedorchak-votes-increased-border-security-crack-down-illegal-entry",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "Today’s action builds on this success by strengthening existing law, helping make sure illegal migrants think twice before breaking America’s laws.",
+      "note": "Statement in her name on voting for tougher penalties for illegal entry and reentry. It speaks of enforcing existing law, not of asylum terms.",
       "subjects": [
-        "Requires drilling permit applications to be processed despite pending lawsuits",
-        "Limits courts' power to cancel lease sales or halt activity on the leases"
+        "penalties for illegal crossing",
+        "enforcing existing law"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:25.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
-          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:50.702Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "d512725f1312e923df4d7effb0633d6a91a5785d564e903a765430900805fba4",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1555",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1555-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-09-11",
-      "note": "co sponsor of US-HR-1555-2025 (cosponsor 2025-09-11): HR 1555 (119th Congress): Bureau of Land Management Mineral Spacing Act.",
+      "id": "ed50bccc3152f369a3d7b901eca353362bd6f374eedde8e174a1e9f808677a48",
+      "kind": "own-words",
+      "url": "https://fedorchak.house.gov/media/press-releases/congresswoman-julie-fedorchak-visits-southern-border-house-republican",
+      "date": "2025-03-11",
+      "date_precision": "day",
+      "passage": "For the last four years, our law enforcement officers were overwhelmed with processing illegal crossings instead of securing the border. Now, with President Trump enforcing existing law, they’re back to being able to do their jobs.",
+      "note": "Statement in her name after a visit to the southern border, which included the border wall. She backs enforcement of existing law and more tools for border agents. Nothing on asylum terms.",
       "subjects": [
-        "Ends the federal drilling permit requirement on non-federal surface where the federal mineral share is under half"
+        "border wall, agents or troops",
+        "enforcing existing law"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:40:55.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1555-2025.introduced.txt",
-          "sha256": "18a85447c70d416fdda5515ce24fe0e90a8da894fdd8c9abba6bb0db60f77e2c"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:50.702Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "b5fd2ad564e52df55eaa75ede9ec1aa4d575c189ec0bfa1c504755f5507ce416",
+      "id": "68ec5695046d02b1fdcba7e4e5b351e80cdec4fc5e1a2e1ad579f1a5232beac9",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HJRES-105-2025",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-07-10",
-      "note": "prime sponsor of US-HJRES-105-2025 (introduced 2025-07-10): HJRES 105 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+      "url": "https://fedorchak.house.gov/media/press-releases/fedorchak-votes-increased-border-security-crack-down-illegal-entry",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "yea",
+      "motion": "passage of H.R. 3486, Stop Illegal Entry Act",
+      "note": "She voted yes on a bill that raises penalties and sets mandatory minimum sentences for illegal entry and reentry. It passed 226-197. Her release does not mention asylum.",
       "subjects": [
-        "Cancels the federal land management plan for the North Dakota Field Office"
+        "penalties for illegal crossing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:45:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
-          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:50.702Z",
+        "method": "webfetch"
       }
     },
     {
@@ -843,6 +823,111 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "6523b93df65c7f8af6b1e9427b26b6092544a5c9f2570a404e47d6808691400b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/26",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-26-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-04",
+      "note": "co sponsor of US-HR-26-2025 (cosponsor 2025-02-04): HR 26 (119th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-26-2025.introduced.txt",
+          "sha256": "c7075b6e386282e6c3d20480652aa8b516865e2a23368c36f63b49cbcf4ce96f"
+        }
+      }
+    },
+    {
+      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3231-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-07",
+      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "subjects": [
+        "Requires drilling permit applications to be processed despite pending lawsuits",
+        "Limits courts' power to cancel lease sales or halt activity on the leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
+          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
+        }
+      }
+    },
+    {
+      "id": "d512725f1312e923df4d7effb0633d6a91a5785d564e903a765430900805fba4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1555",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1555-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-09-11",
+      "note": "co sponsor of US-HR-1555-2025 (cosponsor 2025-09-11): HR 1555 (119th Congress): Bureau of Land Management Mineral Spacing Act.",
+      "subjects": [
+        "Ends the federal drilling permit requirement on non-federal surface where the federal mineral share is under half"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1555-2025.introduced.txt",
+          "sha256": "18a85447c70d416fdda5515ce24fe0e90a8da894fdd8c9abba6bb0db60f77e2c"
+        }
+      }
+    },
+    {
+      "id": "b5fd2ad564e52df55eaa75ede9ec1aa4d575c189ec0bfa1c504755f5507ce416",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-07-10",
+      "note": "prime sponsor of US-HJRES-105-2025 (introduced 2025-07-10): HJRES 105 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
     }
   ],
   "searches": [
@@ -872,6 +957,42 @@
       ],
       "found": 13,
       "at": "2026-10-22T22:14:03.758Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways or appointments",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + asylum): nothing about her; results were other people and general asylum pieces",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (Title 42 border): nothing naming her",
+        "search 4 (border bill asylum 2024): returned her Sept 2025 press release on H.R. 3486; no 2024 asylum bill tied to her (she took office January 2025)",
+        "search 5 (immigration issues border): returned her official press releases on border visit, DHS funding, Secure America Act, and a radio-site news story with her interview",
+        "search 6 (official site, asylum border): only the H.R. 3486 release; nothing on asylum itself",
+        "official site: https://fedorchak.house.gov/media/press-releases/fedorchak-votes-increased-border-security-crack-down-illegal-entry read; the word asylum does not appear",
+        "official site: https://fedorchak.house.gov/media/press-releases/congresswoman-julie-fedorchak-visits-southern-border-house-republican read; nothing on asylum terms",
+        "official site: https://fedorchak.house.gov/media/press-releases/house-floor-fedorchak-urges-support-secure-america-act read; funding speech, nothing on asylum terms",
+        "news story: https://kfgo.com/2026/06/01/1313572/ read; confirms she is a 2026 House candidate and includes her interview",
+        "blocked: https://ballotpedia.org/Julie_Fedorchak",
+        "blocked: https://www.congress.gov/member/julie-fedorchak/F000479",
+        "campaign site: not separately searched; official site used",
+        "no asylum-specific statement, bill or vote by her found in the places above"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:24:50.702Z",
       "by": "source-collector"
     }
   ]

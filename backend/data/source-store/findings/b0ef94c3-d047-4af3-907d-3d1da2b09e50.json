@@ -845,84 +845,137 @@
       }
     },
     {
-      "id": "58f553e0a0956bc8a4c62bf9a7dd39696826fe1c4ce2b8b95f3515bdaa214846",
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
-      "date": "2022",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
+      "instrument_id": "US-HR-6239-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-17",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-17): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
       "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
+        "Inspector General reports on border processing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
         }
       }
     },
     {
-      "id": "68078bee0db2965e8a5efc4dfe0914d203c7a5f127aa0e39178479a0dc31ccaa",
+      "id": "a513809c992e6deda01afff35aa1aa969bd7ed3c8ad9b7d94c10a0c04d206c0f",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-23",
-      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-23): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "note": "Voted yes on passage of H.R. 2, the Secure the Border Act of 2023. Its Title I covers asylum: a safe third country rule, a higher credible-fear screening standard, a fee of at least $50 per asylum application, and no work permit for those who entered between ports of entry.",
       "subjects": [
-        "requires quarterly onshore oil and gas lease sales to resume"
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "safe third country"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:30:22.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
-          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:17.591Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "8a5d1bdec4b3dae5282e5b66211bf20ef5d300fb8482762c8bd8f18db0bac86a",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-356-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-01-13",
-      "note": "co sponsor of US-HR-356-2023 (cosponsor 2023-01-13): HR 356 (118th Congress): Unleashing American Energy Act.",
+      "id": "23c54e0fc97331a8dff024e7e55292a7cacae069e431ae6e02fb9e91bc29d8a9",
+      "kind": "own-words",
+      "url": "https://bogalusadailynews.com/2022/09/23/letlow-we-must-rectify-the-wrongs-at-the-border/",
+      "date": "2022-09-23",
+      "date_precision": "day",
+      "passage": "My fellow Republicans and I have been fighting to finish the border wall construction for two years to stop these needless casualties. When the majority tried to eliminate the wall’s funding, I was proud to join my colleagues on the House Appropriations Committee in voting to keep it in place.",
+      "note": "In an opinion column in her name, she says she backs finishing the border wall and voted in committee to keep its funding. No statement on who may claim asylum.",
       "subjects": [
-        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
-        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
+        "border wall"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:03.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
-          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:17.591Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bafe89860d340f438f82f5765334b6c66bf5b342e217f6b67c808218ad50bf1a",
+      "kind": "own-words",
+      "url": "https://bogalusadailynews.com/2022/09/23/letlow-we-must-rectify-the-wrongs-at-the-border/",
+      "date": "2022-09-23",
+      "date_precision": "day",
+      "passage": "I can’t stress enough that these “drop-offs” are happening continually across this nation. Last year, it came to our communities when we received reports of migrants released in Monroe and Alexandria without any notification to our local law enforcement or elected officials. This practice is unacceptable and has to cease immediately. In response, I cosponsored H.R. 4096 — the Transparency of Migration Act, legislation that ensures these releases can never happen again.",
+      "note": "In her column she objects to releases of migrants into communities without notice to local officials and says she cosponsored H.R. 4096 on this.",
+      "subjects": [
+        "release of migrants into communities"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:17.591Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9446491834de7b68e0f1f008c556c31b740604bd2251bd1de2fac625eb4af613",
+      "kind": "own-words",
+      "url": "https://letlow.house.gov/media/press-releases/letlow-visits-americas-southern-border",
+      "date": "2022-07-25",
+      "date_precision": "day",
+      "passage": "“It’s clear that we have both a national security crisis and a humanitarian catastrophe at our southern border,” Letlow said. “The Biden Administration is looking the other way while illegal drugs such as fentanyl pour into our country and hundreds of people are dying while trying to cross. Our law enforcement is completely overwhelmed and desperately in need of more resources. My colleagues and I have brought numerous bills to secure the border, but it’s past time for the President to put forward a solution.”",
+      "note": "Statement in her name after visiting the border near Eagle Pass; calls for more resources for border law enforcement and a presidential solution. Nothing on asylum terms.",
+      "subjects": [
+        "border agents",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:17.591Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "58ed3e1d5d3906e3b7766cf6a6db66ae31e829fc750ba4c120e939b15c84afa2",
+      "kind": "record",
+      "url": "https://letlow.house.gov/media/press-releases/congresswoman-julia-letlow-la-05-and-congressman-clay-higgins-la-03-introduce",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1210-2024",
+      "act": "sponsor",
+      "note": "Introduced H.R. Res. 1210 with another member. It condemns the border crisis and honors law enforcement officers affected by it. It does not set asylum rules.",
+      "subjects": [
+        "border security",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:17.591Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1129,6 +1182,87 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "58f553e0a0956bc8a4c62bf9a7dd39696826fe1c4ce2b8b95f3515bdaa214846",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-17",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-17): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "68078bee0db2965e8a5efc4dfe0914d203c7a5f127aa0e39178479a0dc31ccaa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-23",
+      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-23): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "subjects": [
+        "requires quarterly onshore oil and gas lease sales to resume"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
+          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+        }
+      }
+    },
+    {
+      "id": "8a5d1bdec4b3dae5282e5b66211bf20ef5d300fb8482762c8bd8f18db0bac86a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-356-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-13",
+      "note": "co sponsor of US-HR-356-2023 (cosponsor 2023-01-13): HR 356 (118th Congress): Unleashing American Energy Act.",
+      "subjects": [
+        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
+        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
+          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
+        }
+      }
     }
   ],
   "searches": [
@@ -1155,6 +1289,39 @@
       ],
       "found": 6,
       "at": "2026-10-22T21:10:31.529Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "safe third country",
+        "pausing asylum at the border",
+        "border wall",
+        "border agents"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 (name + asylum): nothing about her; only general asylum pages and a Wikipedia-mirror bio",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (Title 42 border): returned her July 2022 border-visit release and May 2024 resolution release; no Title 42 statement by her",
+        "search 4 (border bill asylum 2024): returned her H.Res. 1210 release and a House record page for H.R. 3602 that did not show her vote",
+        "search 5 (immigration issues border): returned her official site releases, a 2022 column, and ontheissues.org (lead only, not cited)",
+        "search 6 (official site asylum border): no letlow.house.gov pages returned; no asylum statement on her site found",
+        "her official site https://letlow.house.gov: read the July 2022 border-visit release and the May 2024 H.Res. 1210 release; nothing on asylum terms",
+        "https://bogalusadailynews.com/2022/09/23/letlow-we-must-rectify-the-wrongs-at-the-border/: read her 2022 column",
+        "House Clerk roll call 209 of 2023 (H.R. 2): read; US HR 2 text from the saved bill store",
+        "Ballotpedia https://ballotpedia.org/Julia_Letlow: fetch returned an empty page (status 202); nothing read",
+        "blocked: https://www.congress.gov/member/julia-letlow/L000595 (403)",
+        "H.R. 3602 (2024) vote: not found on the pages fetched"
+      ],
+      "found": 5,
+      "at": "2026-12-22T19:23:17.591Z",
       "by": "source-collector"
     }
   ]

@@ -193,55 +193,352 @@
       }
     },
     {
-      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "id": "9dc5bb2f0d24559e277334475b399ee0891265e532c92a41b979be9d0a848e74",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/112",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-SJRES-10-2017",
+      "instrument_id": "US-S-112-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-01-30",
-      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-S-112-2025 (cosponsor 2025-01-16): S 112 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
       "subjects": [
-        "Cancels the Interior Department's stream protection rule"
+        "Makes it mandatory, not optional, to return people arriving by land to the neighboring country while their cases are pending"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
-          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s112is.txt",
+          "sha256": "0fc9dadffd8336d701f7c4341482bb0249ddc176d16009205a215fdf2d874ea4"
         }
       }
     },
     {
-      "id": "edeab4939fb1af0dbd880c19aaf6c7b0e9edc818bd8532086caa77624961f78d",
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/665",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
       "date_precision": "year",
-      "instrument_id": "US-S-665-2017",
+      "instrument_id": "US-SJRES-46-2022",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-03-15",
-      "note": "co sponsor of US-S-665-2017 (cosponsor 2017-03-15): S 665 (115th Congress): Unleashing American Energy Act of 2017.",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
       "subjects": [
-        "Lets Interior add offshore lease sales to an approved five-year program without reapproval",
-        "Exempts added Gulf of Mexico sales from major federal action environmental review"
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:40:03.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-665-2017.introduced.txt",
-          "sha256": "6119d8466006e2b708cadedf71636946b744bedd26d3d0fa1d0bbbb4ef193f34"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "96919386fd26344e7eeda550ec198caa296ee7bb5e149c142e19a70a3b721a3f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2824-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-S-2824-2023 (cosponsor 2023-09-14): S 2824 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
+        }
+      }
+    },
+    {
+      "id": "47993fe568e6890359938a4df4f7f239511d40b7912d2cf2d9f2aa303809fee1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/348",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-348-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-S-348-2023 (cosponsor 2023-02-09): S 348 (118th Congress): Asylum Abuse Reduction Act.",
+      "subjects": [
+        "Bars asylum for people who reach the southern land border through another country, unless they sought and were denied protection there or another exception applies",
+        "People without documents at land ports must pass screening through an embassy or consulate before entering"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s348is.txt",
+          "sha256": "4a109503b4223d83678dc4b3c8bf81560864070602c5e31206d982aff80e791c"
+        }
+      }
+    },
+    {
+      "id": "7dbfb9b41121e2365fb0b52dae9b5e1f1fc04633024a8a3b737c537ca0722988",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4636",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4636-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-07-27",
+      "note": "prime sponsor of US-S-4636-2022 (introduced 2022-07-27): S 4636 (117th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4636is.txt",
+          "sha256": "12831aaca9fc4dbd2d93c1aa426a6f619951134b326c3de92024316088b1160e"
+        }
+      }
+    },
+    {
+      "id": "1e7a105490e9b0579c1d0741507d7dc271408f5aa5ba8855e0240cd1f6831ca0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4036",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4036-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-07",
+      "note": "co sponsor of US-S-4036-2022 (cosponsor 2022-04-07): S 4036 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entries in place until at least 60 days after Congress is notified that the emergency has ended",
+        "Delays the end of the suspension further if the required plan is late"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4036is.txt",
+          "sha256": "bb9046444fa658281401d4c1c43d314c5d80248883fc342216970a24ae6c63c7"
+        }
+      }
+    },
+    {
+      "id": "8f9170b776d85e0821a49ba18a7e68ba1047560ec026f0e23e47a2f726d6b9a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/208",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-208-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-01",
+      "note": "co sponsor of US-S-208-2023 (cosponsor 2023-02-01): S 208 (118th Congress): Public Health and Border Security Act of 2023.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entry in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s208is.txt",
+          "sha256": "803644073b9c08347697449ba4d8721b5bcefb7e72526ffaf325f5e568d0d5b6"
+        }
+      }
+    },
+    {
+      "id": "b3225d675e666cc0d316643af20c96bdd9931b5741deb9521b7722559de5aed8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4022-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-06",
+      "note": "co sponsor of US-S-4022-2022 (cosponsor 2022-04-06): S 4022 (117th Congress): A bill to codify in statute the CDC title 42 expulsion order, which suspends the right for certain aliens to enter the United States along United States land borders, until February 1, 2025.",
+      "subjects": [
+        "Keeps the Title 42 expulsion policy until February 1, 2025, so covered people cannot be admitted",
+        "Applies the policy to people without proper documents who come to ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4022pcs.txt",
+          "sha256": "3c1cc9249b44296b7bd54c92c3e8f4c6002301e08756d0c80e9848ecda08695c"
+        }
+      }
+    },
+    {
+      "id": "394b6280f01ad39e2932ebfcffbc786fdff1d40a7d61ac368f2d304914cbeccc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2192",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-2192-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-12-05",
+      "note": "co sponsor of US-S-2192-2017 (cosponsor 2017-12-05): S 2192 (115th Congress): SECURE Act of 2017.",
+      "subjects": [
+        "Creates a fast-track process for unaccompanied children, with removal without a further hearing if they fail a credible fear screening",
+        "Shortens the asylum filing deadline to six months after arrival"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar; operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:23:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s2192pcs.xml",
+          "sha256": "2ac2a5b4e4ea6a58ad038db578b6c4f07647086a22a3febfcdb146c8ee17d7ef"
+        }
+      }
+    },
+    {
+      "id": "6e4e717e37e43a69a7ce7a49d4fd291807ddc03727e7b283dfdeb19aa981c3d2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1757",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1757-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-08-03",
+      "note": "co sponsor of US-S-1757-2017 (cosponsor 2017-08-03): S 1757 (115th Congress): Building America's Trust Act.",
+      "subjects": [
+        "Creates a fast-track process for unaccompanied children, who are removed without further hearing unless they claim asylum or fear",
+        "Removes children who fail a credible fear interview without a further hearing, subject to a prompt judge review on request",
+        "Bars asylum for people tied to criminal gangs"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar; operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:23:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s1757pcs.xml",
+          "sha256": "d77ea26fa8c01745cc9dbef8c134f4eafc05b1dd99f1fd20265f81f88f5f04e3"
+        }
+      }
+    },
+    {
+      "id": "1fdb9ff1d4bb61a4c170376b99c617ae84d48fe4f3ebd4aaac86cdd00755f3c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/959",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-959-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-24",
+      "note": "co sponsor of US-S-959-2021 (cosponsor 2021-03-24): S 959 (117th Congress): Secure and Protect Act of 2021.",
+      "subjects": [
+        "Allows only people who entered through a port of entry to apply for asylum",
+        "Raises the credible fear standard to more likely than not",
+        "Bars nationals or residents of Central American countries with a refugee processing center, and of countries next to them other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s959is.xml",
+          "sha256": "d3e8b3397e9cb19d8d40aeb1dbad0da19c111e37174557d6a0904ad16b5ec967"
+        }
+      }
+    },
+    {
+      "id": "5a46bd9b328aebacb36c6aedc06172629de37d23a6c4f658b01415256b36435c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/716",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-716-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-08",
+      "note": "co sponsor of US-S-716-2023 (cosponsor 2023-03-08): S 716 (118th Congress): Solving the Border Crisis Act.",
+      "subjects": [
+        "Requires returning people to the neighboring territory or a safe third country during their case, or detaining them",
+        "Delays the end of the existing pandemic expulsion order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s716is.xml",
+          "sha256": "57cc70ccf5e76119855b2185496718487596017e34e773116566a42b06fc1e6e"
         }
       }
     },
@@ -387,6 +684,59 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "subjects": [
+        "Cancels the Interior Department's stream protection rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
+          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+        }
+      }
+    },
+    {
+      "id": "edeab4939fb1af0dbd880c19aaf6c7b0e9edc818bd8532086caa77624961f78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/665",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-665-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-03-15",
+      "note": "co sponsor of US-S-665-2017 (cosponsor 2017-03-15): S 665 (115th Congress): Unleashing American Energy Act of 2017.",
+      "subjects": [
+        "Lets Interior add offshore lease sales to an approved five-year program without reapproval",
+        "Exempts added Gulf of Mexico sales from major federal action environmental review"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-665-2017.introduced.txt",
+          "sha256": "6119d8466006e2b708cadedf71636946b744bedd26d3d0fa1d0bbbb4ef193f34"
         }
       }
     }

@@ -726,107 +726,356 @@
       }
     },
     {
-      "id": "2d31e502d11b16d62a8b5987a7babf9e2f9898b0e776c5a26003e12096240ee7",
+      "id": "7725138add5a80dfd2a0cf40f439456ac5e961681828d343203f01ee4d8f2dd6",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1146-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-03-27",
-      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-03-27): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
-      "subjects": [
-        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:24:47.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
-          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
-        }
-      }
-    },
-    {
-      "id": "745a724188c2591022a544f457214f7f127cea244f33d3969676529f57e08281",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9273",
-      "date": "2024",
-      "date_precision": "year",
-      "instrument_id": "US-HR-9273-2024",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-08-02",
-      "note": "co sponsor of US-HR-9273-2024 (cosponsor 2024-08-02): HR 9273 (118th Congress): New England Coastal Protection Act of 2024.",
-      "subjects": [
-        "Bans oil and gas leases off the New England coast"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:28:02.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9273-2024.introduced.txt",
-          "sha256": "8dc6de42b05837eb2c1120eb378b4f96f5765a8efc56f9ca2a9714ea6ca366b8"
-        }
-      }
-    },
-    {
-      "id": "2658c0e62f0607b7eff056ab0a312151b5288ed7c86c8b4b715c6128f2d10b31",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/287",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-287-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-01-08",
-      "note": "co sponsor of US-HR-287-2019 (cosponsor 2019-01-08): HR 287 (116th Congress): New England Coastal Protection Act.",
-      "subjects": [
-        "Bans oil and gas leasing off the New England coast"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:25:38.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-287-2019.introduced.txt",
-          "sha256": "cc2bfc9fbba2f185e371c30f9ef3b8fc7e6cc73b8aa71701b62fa283c45be272"
-        }
-      }
-    },
-    {
-      "id": "5cbeaf2dd214fa66bf935441f720570cbfda7fd6f00ccf61563f9d136aa6fe56",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2865",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-2865-2025",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-04-10",
-      "note": "co sponsor of US-HR-2865-2025 (cosponsor 2025-04-10): HR 2865 (119th Congress): New England Coastal Protection Act of 2025.",
+      "motion": "co sponsor, cosponsor 2025-01-21",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-21): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "Bans oil and gas leases off the New England coast"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:33.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2865-2025.introduced.txt",
-          "sha256": "cee99fd043eed4ceaac49cefd7749b511fb3d66f334347d24d2950e7415c26d8"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
+      }
+    },
+    {
+      "id": "e0a3e624629a510a02be44899273ccec28431f1c3609844ab2c8705011c33a4f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7458",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7458-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-04-07",
+      "note": "prime sponsor of US-HR-7458-2022 (introduced 2022-04-07): HR 7458 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health suspension of entries in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7458ih.txt",
+          "sha256": "521c58ce208bc786472b28cfd418d11876731553fb810f99d78cdaa1f9f3cf13"
+        }
+      }
+    },
+    {
+      "id": "0a779d0aaaf125a2b74699cf29cc6c7be807d63657dee71dfd8f42df0bf34014",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2839",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2839-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-13",
+      "note": "co sponsor of US-HR-2839-2021 (cosponsor 2022-05-13): HR 2839 (117th Congress): Bipartisan Border Solutions Act of 2021.",
+      "subjects": [
+        "sponsor checks and custody fraud for unaccompanied children",
+        "agency hiring",
+        "migrant transport"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2839ih.xml",
+          "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
+        }
+      }
+    },
+    {
+      "id": "2bec94be007f9cd844e91b17868195bd44e358b5c77703d1a8a7a9cac49e0f5b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7372",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7372-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-15",
+      "note": "co sponsor of US-HR-7372-2024 (cosponsor 2024-02-15): HR 7372 (118th Congress): Defending Borders, Defending Democracies Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing",
+        "Lets the Secretary suspend entry of covered aliens at a land or maritime border",
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7372ih.xml",
+          "sha256": "0c3135ddab332604cb0fdb2040e117076fce5ae766c02dda16b43dbe3a0b2793"
+        }
+      }
+    },
+    {
+      "id": "0adc40ec65ae5677376f1ee6f7661b99f9026ef7d8e6182825481efe3362c660",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3234",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3234-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-05-11",
+      "note": "prime sponsor of US-HR-3234-2023 (introduced 2023-05-11): HR 3234 (118th Congress): To authorize the immediate expulsion of inadmissible aliens attempting to enter the United States by fraud or without a necessary entry document, and for other purposes.",
+      "subjects": [
+        "For two years, expels people arriving at the Mexico border without valid documents or by fraud, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3234ih.xml",
+          "sha256": "cb3af1c4cecac6c5292cca51993d4e67d294614148188a93faf2e1b8eba6951e"
+        }
+      }
+    },
+    {
+      "id": "6f4e387e6e5e3ea3fa9430ccbcc462e65531cec1b04b762b121b9a0e7ef936e1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5672",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5672-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-22",
+      "note": "co sponsor of US-HR-5672-2023 (cosponsor 2023-09-22): HR 5672 (118th Congress): Bipartisan Keep America Open Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5672ih.xml",
+          "sha256": "8318973ec6f2e614282eca2bf5fdbb248d94956862ffc0246aa3c2b72b59f20b"
+        }
+      }
+    },
+    {
+      "id": "eddf7fd883e5ab79193a4325715b6ae0a8738feb8070557f7cd7e3a4865970b1",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-statement-on-text-of-bipartisan-border-security-deal",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "It also would strengthen the standard for determining the legitimacy of asylum claims, while streamlining the process — including work authorization — for legitimate asylum-seekers.",
+      "note": "Statement on the Senate border deal text: supports a tougher standard for judging asylum claims and a faster process with work permits for valid claimants.",
+      "subjects": [
+        "stricter asylum standard",
+        "work permits for asylum seekers",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0cf5ca07822b689918d7fe6b172ed869c69cf4a3f16bc47c945d8f4a7315ae03",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-statement-on-text-of-bipartisan-border-security-deal",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "This bill includes my proposal to reestablish the Title 42 authority necessary for the president to immediately expel unlawful immigrants, and it would provide funding to hire more border agents and improve systems for dealing with the influx of migrants at the southern border.",
+      "note": "Says the deal includes his proposal to restore authority to expel people at the border without processing, plus funding for agents and systems.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "expulsion authority at the border",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4c4111cc7e7cf39d8e9c1310e162d1066bd91d9272c0088d5387341a0e65d377",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-statement-on-text-of-bipartisan-border-security-deal",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "America must have a strong border, while providing a legal and predictable immigration process for those who would enter legally, including people facing threats of violence and death from drug cartels and other criminals.",
+      "note": "Says a legal, predictable process should exist for people entering legally, including those facing violence and death threats.",
+      "subjects": [
+        "more legal ways to apply",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "249c96a4edd21a630827994d8ffc6c60ea0324715c9b0acf208a432b0a20aff4",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-bipartisan-colleagues-introduce-defending-borders-defending-democracies-act",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "passage": "Congress must secure our border. This bill would provide expulsion authority, a tool Border Patrol needs to reassert control and do their jobs. Restoring the Remain in Mexico policy would address SCOTUS’s ruling that this authority is discretionary,",
+      "note": "On the one-year bill he co-led: supports expulsion authority and restoring Remain in Mexico.",
+      "subjects": [
+        "waiting in Mexico",
+        "expulsion authority at the border",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7a014ad6c4bfd06daee8ffad8db6e9d8105cd8625595cd31e6fdaa85309793c1",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-ciscomani-bipartisan-group-of-colleagues-introduce-bill-affording-administration-expulsion-authority-at-southern-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "The situation at our border is already a dangerous crisis and ending Title 42 without resources and a workable strategy in place will only make it worse,",
+      "note": "Statement on introducing a bill for two years of expulsion authority for people who cross illegally, as Title 42 expired; his release says the bill would give the administration this authority.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "expulsion authority at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "31b8d7c198bbdfe2b22677b97cdfd3992dc39fe91465ca418709f8824f2d9f24",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-urges-more-action-to-address-the-border-crisis",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "Most of us understand that nations need borders, those borders should be secured, and we should enforce the immigration laws on the books. Most of us also understand that those seeking entry to our country deserve an orderly and predictable immigration process. Right now we have problems on both fronts,",
+      "note": "Statement after voting for a House resolution urging the administration to act on the southern border; calls for secure borders and an orderly, predictable entry process.",
+      "subjects": [
+        "more legal ways to apply",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "46cc982d84eb5b013d61aa116084c08abbccd2ad54191b0acd3a66562c1a16ff",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-gluesenkamp-perez-peltola-davis-call-on-biden-and-congress-to-do-more-now-on-border-security",
+      "date": "2024-05-10",
+      "date_precision": "day",
+      "passage": "As we said last month, President Biden needs to use the authority given the executive by Congress to immediately reimplement 8 U.S.C. § 1225(b)(2)(C), and we are calling on leaders in both the House and Senate to pass legislation to give Border Patrol back the expulsion authority that expired last year.",
+      "note": "Joint statement with three other House members on a new asylum processing rule: says the proposed changes are not enough and calls for reimplementing a statute that lets people be returned to Mexico, and for restored expulsion authority.",
+      "subjects": [
+        "asylum processing rule",
+        "waiting in Mexico",
+        "expulsion authority at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "65f3f894d833606218932185120c90a4b8442ddc9020fa3d55ba3fa1f9a8e723",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-biden-s-border-security-action-an-overdue-step-but-job-far-from-over",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "This order is an overdue step, but our Southern border is still not secure,",
+      "note": "Joint reaction to the June 2024 executive order limiting asylum: calls it overdue but not enough, and again asks for the return-to-Mexico statute to be used and for restored expulsion authority.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "waiting in Mexico",
+        "expulsion authority at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9cd0346ee6172b9ab981887cb86718e2164ba73ef2a633b51c01fd87deb10699",
+      "kind": "own-words",
+      "url": "https://golden.house.gov/media/press-releases/golden-calls-for-congress-to-pass-border-security-deal",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "passage": "if Speaker Johnson wants the bill to be stronger, he should put it on the floor and amend it to add a dollar of new border wall funding for every dollar sent to Israel and Ukraine. Let us vote.",
+      "note": "Urges passage of the Senate border deal and proposes adding border wall funding to it.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.452Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1180,7 +1429,142 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "2d31e502d11b16d62a8b5987a7babf9e2f9898b0e776c5a26003e12096240ee7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-03-27",
+      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-03-27): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "745a724188c2591022a544f457214f7f127cea244f33d3969676529f57e08281",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9273",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9273-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-08-02",
+      "note": "co sponsor of US-HR-9273-2024 (cosponsor 2024-08-02): HR 9273 (118th Congress): New England Coastal Protection Act of 2024.",
+      "subjects": [
+        "Bans oil and gas leases off the New England coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9273-2024.introduced.txt",
+          "sha256": "8dc6de42b05837eb2c1120eb378b4f96f5765a8efc56f9ca2a9714ea6ca366b8"
+        }
+      }
+    },
+    {
+      "id": "2658c0e62f0607b7eff056ab0a312151b5288ed7c86c8b4b715c6128f2d10b31",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/287",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-287-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-287-2019 (cosponsor 2019-01-08): HR 287 (116th Congress): New England Coastal Protection Act.",
+      "subjects": [
+        "Bans oil and gas leasing off the New England coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-287-2019.introduced.txt",
+          "sha256": "cc2bfc9fbba2f185e371c30f9ef3b8fc7e6cc73b8aa71701b62fa283c45be272"
+        }
+      }
+    },
+    {
+      "id": "5cbeaf2dd214fa66bf935441f720570cbfda7fd6f00ccf61563f9d136aa6fe56",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2865",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2865-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HR-2865-2025 (cosponsor 2025-04-10): HR 2865 (119th Congress): New England Coastal Protection Act of 2025.",
+      "subjects": [
+        "Bans oil and gas leases off the New England coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2865-2025.introduced.txt",
+          "sha256": "cee99fd043eed4ceaac49cefd7749b511fb3d66f334347d24d2950e7415c26d8"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum standard",
+        "expulsion authority at the border",
+        "waiting in Mexico",
+        "asylum processing rule",
+        "work permits for asylum seekers",
+        "border wall funding",
+        "legal pathway for people facing cartel threats"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "search 1 '\"Jared Golden\" asylum': returned his own press releases, Maine news stories and campaign-attack coverage; opened the news story from 2023 (no direct quote on asylum terms)",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned his Feb 2024 bill release naming Remain in Mexico; opened and saved",
+        "search 3 Title 42 border: returned several of his own releases on expulsion authority; opened and saved the 2023 bill release and the Feb 2024 deal statement",
+        "search 4 border bill asylum 2024: returned his 2024 releases on the border deal, the Defending Borders bill, and the May and June 2024 statements; opened and saved",
+        "search 5 immigration issues border: returned his House issue page and releases; opened the issue page (no asylum terms) and the Jan 2024 statement",
+        "search 6 site restricted to his official House site, asylum border: returned two of his own releases (Jan 2024, May 2024), opened both",
+        "his official House site (https://golden.house.gov): read releases and the border issue page",
+        "Maine Wire story June 2024: opened; quotes only his opponent, nothing saved",
+        "blocked: https://ballotpedia.org/Jared_Golden (403)",
+        "blocked: https://www.congress.gov/member/jared-golden/G000592 (403); sponsorships already on file",
+        "Scope: sitting House member, announced he will not seek reelection; this is his current-office record"
+      ],
+      "found": 9,
+      "at": "2026-12-22T19:28:51.452Z",
+      "by": "source-collector"
+    }
+  ]
 }

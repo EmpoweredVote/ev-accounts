@@ -838,132 +838,82 @@
       }
     },
     {
-      "id": "604f2c412e243ae652ffb34973ac12e6e9f6fff0479a858f031b7fbb09e0f63a",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
-      "date": "2023",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-1-2023",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-24",
-      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-24): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "requires quarterly onshore oil and gas lease sales to resume"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
-          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
       }
     },
     {
-      "id": "20ce69fb5d8114d29cf230b2529faddb065b6774e77ccb0cf8138c9d83c8e732",
+      "id": "bda5b2326c4aa92f00ccbdc42de36088a64c9fcfc49bca5e05236765cab5a548",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
-      "date": "2017",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HJRES-38-2017",
+      "instrument_id": "US-HR-551-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-01-30",
-      "note": "co sponsor of US-HJRES-38-2017 (cosponsor 2017-01-30): HJRES 38 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-01-16): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
       "subjects": [
-        "Cancels the Stream Protection Rule issued by the surface mining office"
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
-          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
         }
       }
     },
     {
-      "id": "b70401e76df549b4fbc1adcac4a389f9dc0bcc5bfdb84f125422b391d94d25eb",
+      "id": "512a3000c4f2d22057c2db865c2a7bc883bf97daf7d18303f43370631953ecb1",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/519",
-      "date": "2021",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
       "date_precision": "year",
-      "instrument_id": "US-HR-519-2021",
+      "instrument_id": "US-HR-4760-2018",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-02-04",
-      "note": "co sponsor of US-HR-519-2021 (cosponsor 2021-02-04): HR 519 (117th Congress): Safeguarding Oil and Gas Leasing and Permitting Act of 2021.",
+      "motion": "co sponsor, cosponsor 2018-01-30",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-01-30): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
       "subjects": [
-        "Blocks executive moratoriums on federal oil and gas leasing or permitting unless Congress approves them"
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:27.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-519-2021.introduced.txt",
-          "sha256": "9186fd890502be185708623bfae3857102f4f5d95bbc1aff9acf6bf864a7764a"
-        }
-      }
-    },
-    {
-      "id": "ff71da59a815b994de17d58583aa6ab4d4137c26416771ca8c57546fe8fe4ea7",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/520",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-520-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-02-04",
-      "note": "co sponsor of US-HR-520-2021 (cosponsor 2021-02-04): HR 520 (117th Congress): Safeguarding Coal Leasing Act of 2021.",
-      "subjects": [
-        "Blocks executive coal leasing moratoriums unless Congress approves them"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:31:53.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-520-2021.introduced.txt",
-          "sha256": "478ec658576fcaac4568cffac364d39a868267f19aaf819ea12a55fc5eeddff8"
-        }
-      }
-    },
-    {
-      "id": "fbbaf1f98b74f1d40147b20de061a619a308e2c2ad84d6bdd39ad3da534145f8",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/11",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-HJRES-11-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-01-03",
-      "note": "co sponsor of US-HJRES-11-2017 (cosponsor 2017-01-03): HJRES 11 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
-      "subjects": [
-        "Cancels the Stream Protection Rule issued by the surface mining office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:45:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-11-2017.introduced.txt",
-          "sha256": "4fe8ad68171e30fd5950390cce100838bfb1327849d467637b15af0702084a81"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
         }
       }
     },
@@ -1345,6 +1295,136 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "604f2c412e243ae652ffb34973ac12e6e9f6fff0479a858f031b7fbb09e0f63a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-24",
+      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-24): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "subjects": [
+        "requires quarterly onshore oil and gas lease sales to resume"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
+          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+        }
+      }
+    },
+    {
+      "id": "20ce69fb5d8114d29cf230b2529faddb065b6774e77ccb0cf8138c9d83c8e732",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-38-2017 (cosponsor 2017-01-30): HJRES 38 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "b70401e76df549b4fbc1adcac4a389f9dc0bcc5bfdb84f125422b391d94d25eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/519",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-519-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-04",
+      "note": "co sponsor of US-HR-519-2021 (cosponsor 2021-02-04): HR 519 (117th Congress): Safeguarding Oil and Gas Leasing and Permitting Act of 2021.",
+      "subjects": [
+        "Blocks executive moratoriums on federal oil and gas leasing or permitting unless Congress approves them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-519-2021.introduced.txt",
+          "sha256": "9186fd890502be185708623bfae3857102f4f5d95bbc1aff9acf6bf864a7764a"
+        }
+      }
+    },
+    {
+      "id": "ff71da59a815b994de17d58583aa6ab4d4137c26416771ca8c57546fe8fe4ea7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/520",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-520-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-04",
+      "note": "co sponsor of US-HR-520-2021 (cosponsor 2021-02-04): HR 520 (117th Congress): Safeguarding Coal Leasing Act of 2021.",
+      "subjects": [
+        "Blocks executive coal leasing moratoriums unless Congress approves them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-520-2021.introduced.txt",
+          "sha256": "478ec658576fcaac4568cffac364d39a868267f19aaf819ea12a55fc5eeddff8"
+        }
+      }
+    },
+    {
+      "id": "fbbaf1f98b74f1d40147b20de061a619a308e2c2ad84d6bdd39ad3da534145f8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/11",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-11-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-03",
+      "note": "co sponsor of US-HJRES-11-2017 (cosponsor 2017-01-03): HJRES 11 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-11-2017.introduced.txt",
+          "sha256": "4fe8ad68171e30fd5950390cce100838bfb1327849d467637b15af0702084a81"
         }
       }
     }

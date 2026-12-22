@@ -811,161 +811,200 @@
       }
     },
     {
-      "id": "fd97624627e63cbe9b8e5fd0d0fc4ccbd36989c85dda3aab4101427ebbceb9d6",
+      "id": "df7a29233b2b3edf4e243490662d50d730c51af0fba3c2ec0567fc0703ab910b",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6235",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6235-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-06-13",
-      "note": "co sponsor of US-HR-6235-2021 (cosponsor 2022-06-13): HR 6235 (117th Congress): Strategic Production Response Act.",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "Voted yes on House passage of H.R. 2, the Secure the Border Act of 2023 (219 to 213). His own releases say the bill reforms fraud and abuse in the asylum process, ends catch and release, and resumes border wall construction.",
       "subjects": [
-        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+        "asylum fraud and abuse reform",
+        "ending catch and release",
+        "border wall and agents"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:37.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6235-2021.introduced.txt",
-          "sha256": "987bd2115dbea5a3b1a86d2f6f21d53e8ee8f02fb76e85ee4dc9715662eff9fa"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "ce35896e77b45e6b41c6db5f6a00b96dfcf560d970f7393f69f2b7f74d589213",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-543-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-02-02",
-      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-02-02): HR 543 (117th Congress): POWER Act.",
+      "id": "bba0490806699eb5354c757a642ad134a6acf57ca3c1d6822ed5409792797018",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/press-releases/cole-applauds-house-passage-secure-border-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "If signed into law, this legislation would provide for the resources and direction necessary to secure the border including resuming border wall construction, giving border patrol agents necessary resources, equipment and manpower, reforming fraud and abuse in the asylum process, preventing catch and release practices and establishing new penalties for visa overstays.",
+      "note": "Statement in his name backing H.R. 2, listing reform of fraud and abuse in the asylum process among its aims. It gives no detail on how asylum claims would be handled.",
       "subjects": [
-        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
-        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+        "asylum fraud and abuse reform",
+        "ending catch and release",
+        "border wall and agents"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:11.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
-          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "91226251e200127bee67de6ce1c02178ce2ed210bb37abbf2f31f532b8173fb3",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5482",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5482-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-09-14",
-      "note": "co sponsor of US-HR-5482-2023 (cosponsor 2023-09-14): HR 5482 (118th Congress): Energy Poverty Prevention and Accountability Act of 2024.",
+      "id": "497429db1a0793e4192ab83c9da18883c97e560401803eb86d483141af1b1671",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/weekly-columns/restoring-order-border",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "passage": "The Democrats’ open border agenda started with halting border wall construction. That was followed by the reinstatement of catch and release, termination of “Remain in Mexico” and measures that tied the hands of law enforcement.",
+      "note": "Weekly column listing the end of Remain in Mexico among policies he objects to. The same column says H.R. 2's reforms combat fraud and abuse in the asylum process.",
       "subjects": [
-        "Requires an energy poverty study before the executive branch may pause, delay or withdraw federal land from oil, gas or coal leasing and permits"
+        "waiting in Mexico",
+        "ending catch and release",
+        "asylum fraud and abuse reform"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:43.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5482-2023.introduced.txt",
-          "sha256": "56e01f8da087ae08660d2ac1ae89a492bbcba650ffefba1440c98c19e972d632"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "0b4301e4dc70ed26d7a4f62eeb85992dfdb2413de5f77f3d9b1367d278410fcd",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/4266",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-4266-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-06-30",
-      "note": "co sponsor of US-HR-4266-2021 (cosponsor 2021-06-30): HR 4266 (117th Congress): Energy Poverty Prevention and Accountability Act.",
+      "id": "2ad86ed387330f6fe4e11e2b68e293107eef6f703944721bb9686bea71231b0d",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/weekly-columns/continued-chaos-southern-border",
+      "date": "2023-08-24",
+      "date_precision": "day",
+      "passage": "Later, he ended the Migrant Protection Protocols or \"Remain in Mexico\" program that directs migrants seeking asylum to stay in Mexico until their hearings in the U.S convene.",
+      "note": "Weekly column describing Remain in Mexico as the program that keeps asylum seekers in Mexico until their U.S. hearings, and criticising its end. The same column faults the expiry of Title 42 and backs H.R. 2.",
       "subjects": [
-        "Requires an Interior study, publication and report to Congress before the executive branch can declare a leasing moratorium, block or delay leases and permits, or withdraw federal land"
+        "waiting in Mexico",
+        "turning migrants away under Title 42"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:10.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4266-2021.introduced.txt",
-          "sha256": "4983a1ef9c6883a330705ba0841149dcd8ac4b6def861b300f36519a362ff02c"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "a8f74a7f4975049ddab28b4e2791a93670b9428168e5985d497bf9c32552d7e9",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6297",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6297-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-12-16",
-      "note": "co sponsor of US-HR-6297-2021 (cosponsor 2021-12-16): HR 6297 (117th Congress): Strategically Lowering Gas Prices Act.",
+      "id": "0eb5820f273701a626d71f8d8ffa38edda5f731ed27ea6b0ff83252f10f2a4df",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/weekly-columns/continued-chaos-southern-border",
+      "date": "2023-08-24",
+      "date_precision": "day",
+      "passage": "And this year, he allowed Title 42 to expire, a critical tool that allowed border patrol agents to turn migrants away for potenti",
+      "note": "Calls Title 42, the authority to turn migrants away at the border, a critical tool and faults the administration for letting it expire. The text I copied is cut short because the page text was cut at that point.",
       "subjects": [
-        "Blocks most petroleum reserve sales under a president who has withdrawn land from oil and gas leasing"
+        "turning migrants away under Title 42",
+        "stopping asylum claims at the border"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6297-2021.introduced.txt",
-          "sha256": "488a889d2b96bbf72cc341cbe7d32bc4a10e12d1504a4bf1d08bca17b7ed081e"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "9660831f251e5acb0880a5ac78cf20d6bc61b97dbb6569f947f7db372e49f8b8",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2181-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-07-15",
-      "note": "co sponsor of US-HR-2181-2019 (cosponsor 2019-07-15): HR 2181 (116th Congress): Chaco Cultural Heritage Area Protection Act of 2019.",
+      "id": "1c6654fdc100c37cb62e042df28b81e7affccf8f621c54503e8290a83b4d0628",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/weekly-columns/getting-serious-about-securing-americas-borders",
+      "date": "2023-12-11",
+      "date_precision": "day",
+      "passage": "As you may recall, on President Joe Biden’s first day in office he halted construction of the border wall and later ended the Migrant Protection Protocols or \"remain in Mexico\" program and restarted the dangerous \"catch and release\" program. These misguided policies were clearly viewed as an invitation for migrants to swarm the border.",
+      "note": "Weekly column calling the end of Remain in Mexico and the restart of catch and release misguided policies that invited migrants to the border.",
       "subjects": [
-        "Withdraws federal land around Chaco from mineral leasing",
-        "Ends non-producing oil and gas leases in the area"
+        "waiting in Mexico",
+        "ending catch and release",
+        "border wall and agents"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:41:11.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
-          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "21fd3537517479257161b3f631f752872d63cce580b34290bb04d0fd4b98937b",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/weekly-columns/biden-administrations-self-made-border-crisis",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "passage": "executive actions, including removing Title 42 and Remain in Mexico, halting border wall construction, and reinstating Catch-and-Release, in an attempt to make it easier for immigrants to illegally enter and stay in our nation.",
+      "note": "Weekly column naming the removal of Title 42 and Remain in Mexico among executive actions he criticises. The passage is a fragment because the page text starts mid-sentence.",
+      "subjects": [
+        "turning migrants away under Title 42",
+        "waiting in Mexico",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f330593b14d6af80f94c28036e40642baa366f3f6b255ff72b6360003eac470f",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/weekly-columns/ending-border-catastrophe",
+      "date": "2024-05-21",
+      "date_precision": "day",
+      "passage": "I voted in favor of H.R. 2 last year and continue to be a strong supporter of it now.",
+      "note": "Weekly column restating his support for H.R. 2, which he describes as ending catch and release, resuming wall construction and adding Border Patrol agents.",
+      "subjects": [
+        "asylum fraud and abuse reform",
+        "ending catch and release",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7cc9e18cdf796347a58119f8c4b98ba98ec054502730caaff0f169adf8e39aa2",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/issues/immigration",
+      "date": "2022-04-01",
+      "date_precision": "year",
+      "passage": "However, any significant reforms to our existing immigration system should be bipartisan. Should Title 42 be repealed, there must be agreed upon bipartisan policies in place that properly stabilize the expected influx of migrants crossing the border. As Congress considers any reforms, I will be guided by three basic principles: we must secure the border first; we must have tough sanctions for employers who knowingly hire illegal immigrants; and we must not reward those who broke our laws by providing them with amnesty.",
+      "note": "Issue page text on immigration: wants bipartisan policies in place if Title 42 is repealed, and sets out three principles: secure the border first, sanctions on employers, no amnesty. The page carries no date, so the date is an estimate from its Title 42 wording.",
+      "subjects": [
+        "turning migrants away under Title 42",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:25.933Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1317,7 +1356,196 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "fd97624627e63cbe9b8e5fd0d0fc4ccbd36989c85dda3aab4101427ebbceb9d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6235",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6235-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-06-13",
+      "note": "co sponsor of US-HR-6235-2021 (cosponsor 2022-06-13): HR 6235 (117th Congress): Strategic Production Response Act.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6235-2021.introduced.txt",
+          "sha256": "987bd2115dbea5a3b1a86d2f6f21d53e8ee8f02fb76e85ee4dc9715662eff9fa"
+        }
+      }
+    },
+    {
+      "id": "ce35896e77b45e6b41c6db5f6a00b96dfcf560d970f7393f69f2b7f74d589213",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-543-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-02",
+      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-02-02): HR 543 (117th Congress): POWER Act.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
+          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
+        }
+      }
+    },
+    {
+      "id": "91226251e200127bee67de6ce1c02178ce2ed210bb37abbf2f31f532b8173fb3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5482",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5482-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-HR-5482-2023 (cosponsor 2023-09-14): HR 5482 (118th Congress): Energy Poverty Prevention and Accountability Act of 2024.",
+      "subjects": [
+        "Requires an energy poverty study before the executive branch may pause, delay or withdraw federal land from oil, gas or coal leasing and permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5482-2023.introduced.txt",
+          "sha256": "56e01f8da087ae08660d2ac1ae89a492bbcba650ffefba1440c98c19e972d632"
+        }
+      }
+    },
+    {
+      "id": "0b4301e4dc70ed26d7a4f62eeb85992dfdb2413de5f77f3d9b1367d278410fcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/4266",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4266-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-06-30",
+      "note": "co sponsor of US-HR-4266-2021 (cosponsor 2021-06-30): HR 4266 (117th Congress): Energy Poverty Prevention and Accountability Act.",
+      "subjects": [
+        "Requires an Interior study, publication and report to Congress before the executive branch can declare a leasing moratorium, block or delay leases and permits, or withdraw federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4266-2021.introduced.txt",
+          "sha256": "4983a1ef9c6883a330705ba0841149dcd8ac4b6def861b300f36519a362ff02c"
+        }
+      }
+    },
+    {
+      "id": "a8f74a7f4975049ddab28b4e2791a93670b9428168e5985d497bf9c32552d7e9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6297",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6297-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-16",
+      "note": "co sponsor of US-HR-6297-2021 (cosponsor 2021-12-16): HR 6297 (117th Congress): Strategically Lowering Gas Prices Act.",
+      "subjects": [
+        "Blocks most petroleum reserve sales under a president who has withdrawn land from oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6297-2021.introduced.txt",
+          "sha256": "488a889d2b96bbf72cc341cbe7d32bc4a10e12d1504a4bf1d08bca17b7ed081e"
+        }
+      }
+    },
+    {
+      "id": "9660831f251e5acb0880a5ac78cf20d6bc61b97dbb6569f947f7db372e49f8b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-15",
+      "note": "co sponsor of US-HR-2181-2019 (cosponsor 2019-07-15): HR 2181 (116th Congress): Chaco Cultural Heritage Area Protection Act of 2019.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum fraud and abuse reform",
+        "waiting in Mexico (Remain in Mexico)",
+        "turning migrants away under Title 42",
+        "stopping catch and release",
+        "border wall and agents",
+        "bipartisan reform and Title 42 repeal",
+        "asylum for people who crossed illegally"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1, \"Tom Cole\" asylum: returned only other people with similar names; nothing on this person",
+        "search 2, Remain in Mexico / Migrant Protection Protocols: returned several of his own weekly columns and a caucus policy page; read the columns",
+        "search 3, Title 42 border: returned his weekly columns and press releases; read them",
+        "search 4, border bill asylum 2024: returned his press releases on H.R. 2, border votes and a May 2024 column; read the column and the roll call",
+        "search 5, immigration issues border: returned his issue page on immigration and many columns; read the issue page",
+        "search 6, site:cole.house.gov asylum border: returned his H.R. 2 release and columns; none is mainly about asylum",
+        "official site https://cole.house.gov (issue page, press releases, weekly columns)",
+        "House Clerk roll call https://clerk.house.gov/Votes/2023209",
+        "Ballotpedia: page fetch returned nothing; a news search confirmed he won the June 2026 primary outright, so he is in scope",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions (403)",
+        "no own-words statement found on a hearing or screening before a judge, a stricter first interview, an asylum fee, or asylum for people who crossed illegally"
+      ],
+      "found": 9,
+      "at": "2026-12-22T19:21:25.933Z",
+      "by": "source-collector"
+    }
+  ]
 }

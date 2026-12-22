@@ -913,84 +913,54 @@
       }
     },
     {
-      "id": "912b8cfbabb884ae283016f040213a0eae67589be594b82b94f11678c2635447",
+      "id": "e2149707b2e932bc5ce37c2a043fc35c05ef907cf4fe6c59dbadd14f12eef242",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
-      "date": "2022",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
+      "instrument_id": "US-HR-1259-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-01",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-01): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "motion": "co sponsor, cosponsor 2021-10-25",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-10-25): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
       "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
         }
       }
     },
     {
-      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
+      "id": "4dcd4b998a91259ac89dc677939a32ed9f9e66ee731b9895c43b722f48180ce1",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
-      "date": "2024",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3591",
+      "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-7476-2024",
+      "instrument_id": "US-HR-3591-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-02-29",
-      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "motion": "co sponsor, cosponsor 2024-03-20",
+      "note": "co sponsor of US-HR-3591-2023 (cosponsor 2024-03-20): HR 3591 (118th Congress): Asylum Accountability Act.",
       "subjects": [
-        "Restarts quarterly onshore oil and gas lease sales at once",
-        "Requires at least four oil and gas lease sales a year in each listed State"
+        "bar on later immigration relief after a missed removal hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
-          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
-        }
-      }
-    },
-    {
-      "id": "a1b151c65efed42cf8ce1557c9e3712c78f9a98da360338fcff16a4dabe2dacb",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/513",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-513-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-01-16",
-      "note": "co sponsor of US-HR-513-2025 (cosponsor 2025-01-16): HR 513 (119th Congress): Offshore Lands Authorities Act of 2025.",
-      "subjects": [
-        "Cancels presidential withdrawals that closed named offshore areas to leasing",
-        "Caps the size of future presidential offshore withdrawals"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:10.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-513-2025.introduced.txt",
-          "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3591ih.txt",
+          "sha256": "68ce9ed6c1fc0670fb4c1ec06bd7b6477a84dcb1113315b681c4204b8ad088e4"
         }
       }
     },
@@ -1285,6 +1255,88 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "912b8cfbabb884ae283016f040213a0eae67589be594b82b94f11678c2635447",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-01",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-01): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-29",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+        }
+      }
+    },
+    {
+      "id": "a1b151c65efed42cf8ce1557c9e3712c78f9a98da360338fcff16a4dabe2dacb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/513",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-513-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-513-2025 (cosponsor 2025-01-16): HR 513 (119th Congress): Offshore Lands Authorities Act of 2025.",
+      "subjects": [
+        "Cancels presidential withdrawals that closed named offshore areas to leasing",
+        "Caps the size of future presidential offshore withdrawals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-513-2025.introduced.txt",
+          "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
         }
       }
     }

@@ -287,28 +287,28 @@
       }
     },
     {
-      "id": "44e88046b4f78f17c817442f06314f6fa4d81a3c5b4d7e8c016ef44c5117b86f",
+      "id": "eb83920e56dd30b1b118c4ce7c33ac9cb0544e6f578fc205eb0484db32fe8a35",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8034",
-      "date": "2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-8034-2026",
+      "instrument_id": "US-HR-551-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-08-31",
-      "note": "co sponsor of US-HR-8034-2026 (cosponsor 2026-08-31): HR 8034 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "motion": "co sponsor, cosponsor 2025-07-10",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-07-10): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
       "subjects": [
-        "doubles the oil quantity eligible for the percentage depletion tax break"
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:27:26.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8034-2026.introduced.txt",
-          "sha256": "81709b0a616a0a0920f1b21368a8c64a95ac957a39aff67eba46c4c010c4df3e"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
         }
       }
     },
@@ -454,6 +454,32 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "44e88046b4f78f17c817442f06314f6fa4d81a3c5b4d7e8c016ef44c5117b86f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8034",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8034-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-08-31",
+      "note": "co sponsor of US-HR-8034-2026 (cosponsor 2026-08-31): HR 8034 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "subjects": [
+        "doubles the oil quantity eligible for the percentage depletion tax break"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:27:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8034-2026.introduced.txt",
+          "sha256": "81709b0a616a0a0920f1b21368a8c64a95ac957a39aff67eba46c4c010c4df3e"
         }
       }
     }

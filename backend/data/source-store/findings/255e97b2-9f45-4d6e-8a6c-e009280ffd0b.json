@@ -849,6 +849,28 @@
           "sha256": "8a8d840d3050b877a0a72cf854e3758dd3c737ddb3093ec13ec3e835f8dec687"
         }
       }
+    },
+    {
+      "id": "c174d65f2a4a7088c0878f11c1e134f1af006fce14a5595e9bdb5e7156ec5b6d",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/134/sr243",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "OH-SR-243-2021",
+      "act": "sponsor",
+      "note": "Cosponsor of Senate Resolution 243 (134th General Assembly), which urges the United States government to secure its borders. The resolution was adopted by the Senate. It does not mention asylum. The page gives no dates, so the year is approximate.",
+      "subjects": [
+        "border security resolution",
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:34.668Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -865,6 +887,34 @@
       "found": 7,
       "at": "2026-11-06T16:28:34.679Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42",
+        "border bills",
+        "border security resolution"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + asylum): only historic Ohio asylum hospitals, plus pages confirming he is a state senator; nothing on the subject",
+        "search 2 (Remain in Mexico / MPP): results were about a federal border official with a similar surname; nothing about this person",
+        "search 3 (Title 42 border): results were about the same federal official; nothing about this person",
+        "search 4 (border bill asylum 2024): mostly the Ohio House Speaker with the same surname; his own bills listed were unrelated to immigration; the legislature page for Senate Resolution 243 shows him as a cosponsor",
+        "search 5 (immigration issues border): nothing on this person; results were about the House Speaker and U.S. senators",
+        "search 6 (official site only): no results from the Senate site; direct fetch of the Senate member page was blocked",
+        "blocked: https://ohiosenate.gov/members/steve-huffman (403)",
+        "blocked: https://ballotpedia.org/Stephen_Huffman (empty page)",
+        "blocked: https://legiscan.com/OH/bill/SR243/2021 (403)",
+        "Ohio legislature bill page for Senate Resolution 243 (read; the page does not show dates)",
+        "bill text store: OH-SR-243-2021 not found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:34:34.668Z",
+      "by": "source-collector"
     }
   ]
 }

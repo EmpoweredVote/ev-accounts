@@ -9,6 +9,10 @@ A **clean session** is the `claude -p` command in [ladder-wording-test.md](ladde
    2023 also exists in a special session, as a leave bill.)
 3. **Read the version they voted on.** Get every text with `bill-text -- get` ([SOURCE-STORE.md](../SOURCE-STORE.md) "Bill texts"), never your own fetch. List each version's date beside each floor vote and fetch the one voted on, for every bill with a
    floor vote. For a sponsor, read the text as introduced: that is what they signed. If a text was already read, compare it word by word and read again only what changed. (3 of 30 bills changed their rung.)
+   Not sure which text was voted on? Read the bill's history in the Open States extract
+   (`research/legiscan-cache/openstates/extracts/<month>/<xx>/billaction.tsv`): it lists adopted amendments with dates. No adopted
+   amendment before the vote means the filed text is the voted text. One adopted amendment means the vote waits for it, even
+   when the filed text seems to match a rung. (Tennessee, 2022: of its contested bills only SB 2407 passed as filed.)
 4. **Show the changes before anyone reads.** Run `pdf-change-marks.ts` on PDFs and `html_marked` (`bill_readers.py`) on web pages.
    A text with no marks is "not known", never "no change". Open its original before the bill places anyone.
 5. **Test every known law before it becomes a hidden check**, with the single-subject test too. A wrong key makes a good reader look bad.
@@ -22,6 +26,8 @@ A **clean session** is the `claude -p` command in [ladder-wording-test.md](ladde
    the answered ids for each packet before scoring. (Three packets came back as the empty form, two of them after this was written down.)
 9. **Two readers, then a judge for splits,** with both views in both orders and the full marked text. The same answer twice settles it. If not, the
    head decides and logs why.
+   If the readers miss the bar on the same rung, do not lower it: send every rung of the run to the judge as well, and
+   count a rung only when both orders give it. (Wave 5: 5 of 6 agreed, bar 90%. The judge confirmed all.)
 10. **Same words, same answer.** Compare bills with matching operative sentences, also where both readers agreed. (Three Arizona bills share one
    sentence, and the readers agreed on only one of them.)
 11. **Before the bill table is used:** near-unanimous votes, committee-only votes, and votes to accept an "ought not to pass"

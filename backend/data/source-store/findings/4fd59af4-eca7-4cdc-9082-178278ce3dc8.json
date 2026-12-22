@@ -42,6 +42,47 @@
         "fetched_at": "2026-12-02T21:54:16.481Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "389882f5b183aeb1bdb559d2940a00291addd2340bf6f8b72ef7f6d878573f88",
+      "kind": "own-words",
+      "url": "https://scottcolom.com/priorities/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Work to secure the border and enforce our immigration laws",
+      "note": "Campaign site Senate priorities list; a general border and immigration-enforcement line, with nothing on who may ask for asylum or on what terms.",
+      "subjects": [
+        "border security in general",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:13.191Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4dc198c3f104a3b3f400314ff6d73c9bdebbd80c6d7808b0ed14b516b2a8f36f",
+      "kind": "own-words",
+      "url": "https://www.wlox.com/2026/11/16/us-sen-elect-scott-colom-reflects-historic-win-campaign-looks-ahead-time-senate/",
+      "date": "2026-11-16",
+      "date_precision": "day",
+      "passage": "I believe in a secure border. I believe in making sure we have low costs and people have what they need to survive.",
+      "note": "Quoted by a TV news story after his election; a general statement of support for a secure border, with nothing on asylum.",
+      "subjects": [
+        "border security in general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:13.191Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -70,6 +111,40 @@
       ],
       "found": 2,
       "at": "2026-12-02T21:54:16.481Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security in general",
+        "immigration enforcement"
+      ],
+      "places": [
+        "note: the brief calls this person a sitting member of Congress, but a page (https://en.wikipedia.org/wiki/Scott_Colom) shows a Senate-elect from Mississippi who takes office January 3, 2027; still in scope, won the 2026 general election; he has held no federal office, so no congress.gov sponsorships or votes exist",
+        "search 1 \"Scott Colom\" asylum: returned only psychiatric-hospital pages, nothing on him",
+        "search 2 \"Scott Colom\" Remain in Mexico / Migrant Protection Protocols: returned general policy pages, nothing naming him",
+        "search 3 \"Scott Colom\" Title 42 border: returned general policy pages, nothing naming him",
+        "search 4 \"Scott Colom\" border bill asylum 2024: returned pages on the 2024 Senate border bill, none naming him",
+        "search 5 \"Scott Colom\" immigration issues border: returned other members' issue pages; a follow-up search surfaced news on his border comments",
+        "search 6 site:colom.house.gov asylum border: no such site exists (host does not resolve); read the campaign site https://scottcolom.com/priorities/ instead",
+        "On the Record (0 appearances, 0 candidates)",
+        "campaign site priorities page https://scottcolom.com/priorities/ (read; one line on border and immigration, nothing on asylum)",
+        "campaign site home page https://scottcolom.com/ (read; nothing on asylum)",
+        "https://www.wlox.com/2026/11/16/us-sen-elect-scott-colom-reflects-historic-win-campaign-looks-ahead-time-senate/ (read; border quote saved)",
+        "https://en.wikipedia.org/wiki/Scott_Colom (read for office status only)",
+        "blocked: https://mississippitoday.org/2026/11/25/sen-elect-scott-colom-holds-first-town-hall-in-deep-red-itawamba-county-where-he-lost/ (bot check)",
+        "blocked: https://www.newsfromthestates.com/node/439941 (bot check)",
+        "blocked: https://ballotpedia.org/Scott_Colom (bot check)",
+        "not reviewed: https://newsweek.com/scott-colom-targets-h-1b-visas-after-mississippi-senate-win-12773217 and https://eurweb.com/scott-colom-secure-borders/ (second-hand reports; no asylum content expected)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:21:13.191Z",
       "by": "source-collector"
     }
   ]

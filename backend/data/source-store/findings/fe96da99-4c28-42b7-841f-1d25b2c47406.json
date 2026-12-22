@@ -997,112 +997,30 @@
       }
     },
     {
-      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "id": "56ed3dd6a68b00837c0a07a940c40711ba5522950c08bb74944384369a5a8414",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
-      "date": "2022",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
+      "instrument_id": "US-HR-586-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-07",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "motion": "co sponsor, cosponsor 2019-12-18",
+      "note": "co sponsor of US-HR-586-2019 (cosponsor 2019-12-18): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
       "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
-        }
-      }
-    },
-    {
-      "id": "20bccabf8dc44b4ae966324a44e724829c04945c941bdac58473027c9c572038",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-14",
-      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-14): HR 1 (118th Congress): Lower Energy Costs Act.",
-      "subjects": [
-        "requires quarterly onshore oil and gas lease sales to resume"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:30:22.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
-          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
-        }
-      }
-    },
-    {
-      "id": "cf93c6a2296cdbf5953a2333d0b9eaef5df1cfe6156cb863f48d11be3c9b8883",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2811",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2811-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-04-25",
-      "note": "co sponsor of US-HR-2811-2023 (cosponsor 2023-04-25): HR 2811 (118th Congress): Limit, Save, Grow Act of 2023.",
-      "subjects": [
-        "Restarts quarterly onshore oil and gas lease sales",
-        "Requires at least four lease sales a year in each listed state",
-        "Sets a 60-day deadline to resolve protests against lease sales"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:41:18.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2811-2023.introduced.txt",
-          "sha256": "916e9d2d02ef79710d32c7ece969d8a7ae1267db0d0d95b72f23284f418d3eda"
-        }
-      }
-    },
-    {
-      "id": "3f6924248b901eadf908861ce4e9ed7a09118ad9a0e74f9ef4d90ceaf100678a",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9087",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-9087-2022",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-09-29",
-      "note": "co sponsor of US-HR-9087-2022 (cosponsor 2022-09-29): HR 9087 (117th Congress): TAP American Energy Act.",
-      "subjects": [
-        "Restarts onshore oil and gas lease sales",
-        "Requires at least four lease sales a year in each listed state",
-        "Drops the federal drilling permit on certain non-federal surface land"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:38:27.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9087-2022.introduced.txt",
-          "sha256": "0d874cea49b80e2d639ede0894fb120a630b4c5152ac55a217efd53384837856"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
         }
       }
     },
@@ -1484,6 +1402,116 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-07",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "20bccabf8dc44b4ae966324a44e724829c04945c941bdac58473027c9c572038",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-14",
+      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-14): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "subjects": [
+        "requires quarterly onshore oil and gas lease sales to resume"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
+          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+        }
+      }
+    },
+    {
+      "id": "cf93c6a2296cdbf5953a2333d0b9eaef5df1cfe6156cb863f48d11be3c9b8883",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2811",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2811-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HR-2811-2023 (cosponsor 2023-04-25): HR 2811 (118th Congress): Limit, Save, Grow Act of 2023.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales",
+        "Requires at least four lease sales a year in each listed state",
+        "Sets a 60-day deadline to resolve protests against lease sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:41:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2811-2023.introduced.txt",
+          "sha256": "916e9d2d02ef79710d32c7ece969d8a7ae1267db0d0d95b72f23284f418d3eda"
+        }
+      }
+    },
+    {
+      "id": "3f6924248b901eadf908861ce4e9ed7a09118ad9a0e74f9ef4d90ceaf100678a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9087",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9087-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-09-29",
+      "note": "co sponsor of US-HR-9087-2022 (cosponsor 2022-09-29): HR 9087 (117th Congress): TAP American Energy Act.",
+      "subjects": [
+        "Restarts onshore oil and gas lease sales",
+        "Requires at least four lease sales a year in each listed state",
+        "Drops the federal drilling permit on certain non-federal surface land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-9087-2022.introduced.txt",
+          "sha256": "0d874cea49b80e2d639ede0894fb120a630b4c5152ac55a217efd53384837856"
         }
       }
     }

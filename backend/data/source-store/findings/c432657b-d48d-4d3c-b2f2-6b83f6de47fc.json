@@ -313,6 +313,49 @@
       }
     },
     {
+      "id": "a61afa29bae7bcf68a3ee5cfd60989274a57c55fcd047c02a95864e981ab011a",
+      "kind": "own-words",
+      "url": "https://knott.house.gov/media/press-releases/knott-introduces-landmark-immigration-bill",
+      "date": "2025-05-01",
+      "date_precision": "month",
+      "passage": "Many illegal aliens come to our country to enrich themselves with heinous crime at the expense of Americans and do not fear repercussions. This must change and will with the Punishing Illegal Immigrant Felons Act (PIIFA).",
+      "note": "Release in his name introducing a bill to raise prison terms for illegal re-entry and for felonies by people in the country illegally. Concerns deterrence of illegal crossing; says nothing about asylum claims.",
+      "subjects": [
+        "border enforcement",
+        "penalties for illegal re-entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:16.462Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f1185ecc8486772ceb0095d02cc6e629d1eabc781d49f33f5bf73d9bb4eb1405",
+      "kind": "record",
+      "url": "https://knott.house.gov/media/press-releases/knott-introduces-landmark-immigration-bill",
+      "date": "2025-05-01",
+      "date_precision": "month",
+      "instrument_id": "US-HR-3242-2025",
+      "act": "sponsor",
+      "note": "H.R. 3242, Punishing Illegal Immigrant Felons Act: sets minimum prison terms for illegal aliens convicted of felonies and up to 10 years for illegal re-entry. An enforcement bill; does not address asylum procedure.",
+      "subjects": [
+        "border enforcement",
+        "penalties for illegal re-entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:16.462Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
       "kind": "record",
       "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
@@ -458,5 +501,36 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "penalties for illegal re-entry",
+        "border enforcement"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Brad Knott\" asylum: returned only unrelated people and stories, nothing about this member",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general policy pages only, none naming him",
+        "search 3 Title 42 border: general policy pages only, none naming him",
+        "search 4 border bill asylum 2024: returned his own site releases on illegal-entry penalty bills and general analyses of the 2024 Senate border bill; none tie him to asylum",
+        "search 5 immigration issues border: returned his official border issue page and releases; read the page, nothing on asylum terms",
+        "search 6 site search of his official site for asylum border: no page of his addresses asylum",
+        "official site https://knott.house.gov/issues/border and releases read; the word asylum does not appear in the ones read",
+        "official op-ed page on the border crisis: read, nothing on asylum",
+        "blocked: https://www.congress.gov/member/brad-knott/K000395",
+        "Ballotpedia: fetched, nothing on the subject found in the text",
+        "news story at aol.com on immigration deterrents: fetched, no asylum passage found"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:22:16.462Z",
+      "by": "source-collector"
+    }
+  ]
 }

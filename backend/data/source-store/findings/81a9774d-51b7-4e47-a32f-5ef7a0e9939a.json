@@ -312,58 +312,50 @@
       }
     },
     {
-      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
+      "id": "22065f81711140fc5647e282f4c751f1551cf025bf2a620888250ee19ddc676b",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-3231-2025",
+      "instrument_id": "US-HR-551-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-05-07",
-      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "motion": "co sponsor, cosponsor 2025-03-03",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-03-03): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
       "subjects": [
-        "Requires drilling permit applications to be processed despite pending lawsuits",
-        "Limits courts' power to cancel lease sales or halt activity on the leases"
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
-          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
         }
       }
     },
     {
-      "id": "6cd62d777f8873593cade48b7cb7f0cd5f5879c9ab895c5d13a08339ff486377",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3421",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-3421-2025",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-05-15",
-      "note": "prime sponsor of US-HR-3421-2025 (introduced 2025-05-15): HR 3421 (119th Congress): Gunnison Outdoor Resources Protection Act of 2025.",
+      "id": "0ee910f9d8505561cd6aa7248ac2b837e6f1fa40780de759faa46ab9dbee6856",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/jeff-hurd-f31c58/our-border-is-not-secure-b9008e/",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "passage": "I'm jeff heard, and I'm running for congress because we cannot ignore the dangers of illegal immigration any longer. Our border is not secure. As your representative, I will work tirelessly to secure our borders, protect our communities, and ensure that the rule of law is upheld.",
+      "note": "Transcript of his 2024 campaign video (automated, name misspelled in the transcript). He says the border is not secure and promises to secure it; nothing on who may ask for asylum or on what terms. Saved only because no closer statement was found.",
       "subjects": [
-        "Withdraws mapped federal land in the North Fork Valley from oil and gas leasing",
-        "Bars surface occupancy for oil and gas on other mapped land",
-        "Withdraws the special management and wilderness areas from mineral leasing"
+        "border security",
+        "illegal immigration"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:36:43.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3421-2025.introduced.txt",
-          "sha256": "b98e39df9d1aa50e3463fc90aab2db69468c4963386f787aa67026eb7e716e55"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:51.639Z",
+        "method": "webfetch"
       }
     },
     {
@@ -510,7 +502,93 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "d5d4e5f665bd9917fa89605db6b5c3a532fcc12ad13b00757ccec74fd8d875af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3231-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-07",
+      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-07): HR 3231 (119th Congress): American Energy Act.",
+      "subjects": [
+        "Requires drilling permit applications to be processed despite pending lawsuits",
+        "Limits courts' power to cancel lease sales or halt activity on the leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
+          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
+        }
+      }
+    },
+    {
+      "id": "6cd62d777f8873593cade48b7cb7f0cd5f5879c9ab895c5d13a08339ff486377",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3421",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3421-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-05-15",
+      "note": "prime sponsor of US-HR-3421-2025 (introduced 2025-05-15): HR 3421 (119th Congress): Gunnison Outdoor Resources Protection Act of 2025.",
+      "subjects": [
+        "Withdraws mapped federal land in the North Fork Valley from oil and gas leasing",
+        "Bars surface occupancy for oil and gas on other mapped land",
+        "Withdraws the special management and wilderness areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:36:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3421-2025.introduced.txt",
+          "sha256": "b98e39df9d1aa50e3463fc90aab2db69468c4963386f787aa67026eb7e716e55"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "border bills",
+        "border security",
+        "illegal crossing"
+      ],
+      "places": [
+        "search 1 \"Jeff Hurd\" asylum: returned only a former Texas member with a similar name and an immigration judge; nothing on this person",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general program pages and hearings, none naming this person",
+        "search 3 Title 42 border: pages about a former Texas member and other legislators; nothing on this person",
+        "search 4 border bill asylum 2024: general 2024 bill coverage, none naming this person",
+        "search 5 immigration issues border: found a 2024 campaign video quote (via a transcript site) on the border; the rest were about the Texas namesake",
+        "search 6 site search of their official site for asylum border: search tool returned no pages from the site; nothing on the subject",
+        "On the Record (3 meetings, 2026-07-16, 2026-11-17, 2026-12-03): no mention of asylum, border or immigration in any",
+        "official site issues page https://hurd.house.gov/issues: lists energy, natural resources, science, transportation, water, healthcare; no border or immigration page",
+        "blocked: https://hurd.house.gov/news/documentquery.aspx?DocumentTypeID=27 (403)",
+        "official site search page https://hurd.house.gov/search?q=asylum: nothing returned",
+        "not reviewed: https://ballotpedia.org/Jeff_Hurd (page returned empty)",
+        "not reviewed: https://www.youtube.com/watch?v=Ri9pSMcvXdk (video; read the transcript page instead)",
+        "congress.gov sponsorship: H.R. 551 cosponsorship already on file; no other asylum bill found by searches"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:25:51.639Z",
+      "by": "source-collector"
+    }
+  ]
 }

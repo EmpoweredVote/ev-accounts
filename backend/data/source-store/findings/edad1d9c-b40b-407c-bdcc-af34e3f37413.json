@@ -529,6 +529,29 @@
           "sha256": "870ff91198688315aa2fd6a3e3be74800698a2fdaa6edcb46a56b1688e6ceb81"
         }
       }
+    },
+    {
+      "id": "d8a849b04be6e094e8cd892389409c566e817f93b039eb3e5e70dc951ce54a0b",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/884/HTML/88C4DAY05FINAL.HTM",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-4-2023",
+      "act": "yea",
+      "motion": "SB 4 on third reading, final passage (Record 48, 83 yeas, 61 nays)",
+      "note": "Voted yes on the final House vote for SB 4 (4th called session), which makes illegal entry into Texas from a foreign country a state crime and allows state removal orders. It does not address asylum claims directly.",
+      "subjects": [
+        "state crime for illegal entry",
+        "border enforcement by the state"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:14.098Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -544,6 +567,33 @@
       "found": 1,
       "at": "2026-10-28T15:55:41.530Z",
       "by": "identity-step-sponsors"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "state crime for illegal entry",
+        "stopping asylum claims at the border"
+      ],
+      "places": [
+        "On the Record (0 meetings found, by id and by name)",
+        "search 1 asylum: returned only unrelated pages (psychiatric hospitals, a film pseudonym); nothing on the subject",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general explainers only, none naming him; nothing on the subject",
+        "search 3 Title 42 border: general explainers and other members' releases, none naming him; nothing on the subject",
+        "search 4 border bill asylum 2024: Congress-level bill coverage, none naming him; nothing on the subject",
+        "search 5 immigration issues border (Texas): other officials' pages and general news, none naming him; nothing on the subject",
+        "search 6 official site: he has no personal site that turned up; the Texas Tribune and Wikipedia pages about him say nothing on border or asylum",
+        "Wikipedia page: confirms he is the sitting House District 86 member (Amarillo), not seeking re-election, term ends January 2027; nothing on the subject",
+        "Ballotpedia: page returned empty to the fetch tool; not reviewed: https://ballotpedia.org/John_Smithee",
+        "Texas Tribune story on his 2024 speaker bid: nothing on the subject",
+        "Texas House Journal, 4th called session 2023, day 5: https://journals.house.texas.gov/HJRNL/884/HTML/88C4DAY05FINAL.HTM (record vote on SB 4 found)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:30:14.098Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -382,81 +382,56 @@
       }
     },
     {
-      "id": "deacd40c54a0fd01328384c03981bb13e73a00415df7121a2c7eee10d4e0dab2",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HJRES-104-2025",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-07-10",
-      "note": "prime sponsor of US-HJRES-104-2025 (introduced 2025-07-10): HJRES 104 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "cancels the Miles City land use plan amendment"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
-          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
       }
     },
     {
-      "id": "4a5375cd65567c57740533d79cd713e164f7a5237e936ce7c9d15a728e7c6645",
+      "id": "4771eb38403ec2a2fbefb8810e82ba70f7926b810dcaf9b03cad3859da2ba12d",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10529",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-10529-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-10-05",
-      "note": "co sponsor of US-HR-10529-2026 (cosponsor 2026-10-05): HR 10529 (119th Congress): A River Runs Through It Act.",
-      "subjects": [
-        "Withdraws backcountry areas from mineral leasing",
-        "Withdraws conservation management areas from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:30:07.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-10529-2026.introduced.txt",
-          "sha256": "adbbdb384dc456426a4c81d686b919a81f60276df075407a8cb691157ce52fe9"
-        }
-      }
-    },
-    {
-      "id": "6fa19388e059e901bad30bdc6391c8d7d9baea0f815389c854faa97da3af563b",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/931",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-931-2025",
+      "instrument_id": "US-HR-116-2025",
       "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-02-04",
-      "note": "prime sponsor of US-HR-931-2025 (introduced 2025-02-04): HR 931 (119th Congress): To allow certain Federal minerals to be mined consistent with the Bull Mountains Mining Plan Modification, and for other purposes.",
+      "motion": "co sponsor, cosponsor 2026-05-12",
+      "note": "co sponsor of US-HR-116-2025 (cosponsor 2026-05-12): HR 116 (119th Congress): Stopping Border Surges Act.",
       "subjects": [
-        "Orders approval of one coal mine's plan to mine leased federal coal"
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection and were denied there, were trafficking victims, or crossed only non-treaty countries",
+        "Raises the credible fear screening standard"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:38:24.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-931-2025.introduced.txt",
-          "sha256": "0d673b75450d3d840a59159de8f32f3af203f3808863d61807d48d42e214d65a"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr116ih.txt",
+          "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
         }
       }
     },
@@ -602,6 +577,85 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "deacd40c54a0fd01328384c03981bb13e73a00415df7121a2c7eee10d4e0dab2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-07-10",
+      "note": "prime sponsor of US-HJRES-104-2025 (introduced 2025-07-10): HJRES 104 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"Miles City Field Office Record of Decision and Approved Resource Management Plan Amendment\".",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "4a5375cd65567c57740533d79cd713e164f7a5237e936ce7c9d15a728e7c6645",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10529",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-10529-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-05",
+      "note": "co sponsor of US-HR-10529-2026 (cosponsor 2026-10-05): HR 10529 (119th Congress): A River Runs Through It Act.",
+      "subjects": [
+        "Withdraws backcountry areas from mineral leasing",
+        "Withdraws conservation management areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-10529-2026.introduced.txt",
+          "sha256": "adbbdb384dc456426a4c81d686b919a81f60276df075407a8cb691157ce52fe9"
+        }
+      }
+    },
+    {
+      "id": "6fa19388e059e901bad30bdc6391c8d7d9baea0f815389c854faa97da3af563b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/931",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-931-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-04",
+      "note": "prime sponsor of US-HR-931-2025 (introduced 2025-02-04): HR 931 (119th Congress): To allow certain Federal minerals to be mined consistent with the Bull Mountains Mining Plan Modification, and for other purposes.",
+      "subjects": [
+        "Orders approval of one coal mine's plan to mine leased federal coal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-931-2025.introduced.txt",
+          "sha256": "0d673b75450d3d840a59159de8f32f3af203f3808863d61807d48d42e214d65a"
         }
       }
     }

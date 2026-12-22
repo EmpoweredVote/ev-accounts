@@ -538,30 +538,105 @@
       }
     },
     {
-      "id": "b3d579f00bb03ce4e2d85ad4ec0bac9c81817a546d353fe06ec0124f12426cc4",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
-      "date": "2024",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-7476-2024",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-03-01",
-      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-03-01): HR 7476 (118th Congress): Countering Communist China Act.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "Restarts quarterly onshore oil and gas lease sales at once",
-        "Requires at least four oil and gas lease sales a year in each listed State"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
-          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
+      }
+    },
+    {
+      "id": "03e2f9307e4f856f14f9a5ab04ae38895292998be5f1d8fb82d97a8d96c724e6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1690",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1690-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HR-1690-2023 (cosponsor 2023-04-25): HR 1690 (118th Congress): ORDER Act.",
+      "subjects": [
+        "Seeks agreements under which people asking for US asylum wait in Mexico until their claims are decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1690ih.xml",
+          "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
+        }
+      }
+    },
+    {
+      "id": "eb75e142d476ff1595f2641b2b788bb29f9ae26fec74245c9db07f879a8d40d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8827",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-15",
+      "note": "co sponsor of US-HR-8827-2026 (cosponsor 2026-05-15): HR 8827 (119th Congress): ASSIMILATION Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country on the way",
+        "Raises the credible fear screening standard to more likely than not",
+        "Sets a $500 asylum filing fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:28:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8827ih.xml",
+          "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
+        }
+      }
+    },
+    {
+      "id": "b265a70865bf20a1e7a364a0f7582575bc2843bb02a402f4651f645a3ba3fd7e",
+      "kind": "own-words",
+      "url": "https://mills.house.gov/media/press-releases/rep-mills-statement-passage-hr-2-secure-border-act",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "Title 42 was put in place as a public health emergency with regards to the pandemic.  Today, given the tens of thousands of Americans that are losing their lives to the fentanyl crisis, it’s clear we still have a public health emergency due to our open southern border.",
+      "note": "In a statement issued in his name after the House passed H.R. 2, he says the border situation still amounts to a public health emergency, tying it to the Title 42 rapid-expulsion policy that was then about to end. He calls H.R. 2 the strongest border bill in decades.",
+      "subjects": [
+        "Title 42 rapid expulsion",
+        "stopping asylum claims at the border",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:02.670Z",
+        "method": "webfetch"
       }
     },
     {
@@ -768,7 +843,67 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "b3d579f00bb03ce4e2d85ad4ec0bac9c81817a546d353fe06ec0124f12426cc4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-01",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-03-01): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "Title 42 rapid expulsion",
+        "stopping asylum claims at the border",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stricter asylum interview",
+        "border shutdown",
+        "asylum hearing before a judge"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"Cory Mills\" asylum: returned only news about personal controversies plus a House site page about Title 42; nothing from him on asylum itself",
+        "search 2 \"Cory Mills\" Remain in Mexico / Migrant Protection Protocols: returned general policy pages and hearing transcripts; nothing tying him to the policy",
+        "search 3 \"Cory Mills\" Title 42 border: returned his House site press release and news stories on keeping Title 42 after May 2023; saved the press release",
+        "search 4 \"Cory Mills\" border bill asylum 2024: returned a 2025 citizenship bill release and unrelated 2024 bill texts; nothing from him on asylum",
+        "search 5 \"Cory Mills\" immigration issues border: returned House site releases and Florida news stories on border positions (shutting the border, opposing the 2024 Senate deal)",
+        "search 6 site:mills.house.gov asylum border: returned no pages from his own site, only other members' pages and Congressional Record items",
+        "his official House site: read the May 2023 statement on H.R. 2, an in-the-news item on Title 42, and the March 2025 citizenship bill release (no asylum mention)",
+        "blocked: https://floridianpress.com/2023/05/mills-calls-biden-cartels-mvp-seeking-overturn-title-42 (403)",
+        "blocked: https://floridianpress.com/2024/02/mills-simple-border-shut-prevents-chinese-taking-advantage-border-crisis (403)",
+        "blocked: https://floridianpress.com/2024/01/mills-asks-bide-shut-down-the-border-or-shut-down-the-government (403)",
+        "blocked: https://ballotpedia.org/Cory_Mills (403)",
+        "blocked: https://www.congress.gov/member/cory-mills/M001211 (403)",
+        "Washington Examiner Title 42 story: paywalled, only the opening line shown, nothing quoted from him"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:27:02.670Z",
+      "by": "source-collector"
+    }
+  ]
 }

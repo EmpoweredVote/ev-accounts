@@ -193,109 +193,84 @@
       }
     },
     {
-      "id": "e3d8a1effe29ca4993287434751758ebb6fd06fbdb611279d93e1b5f611a9057",
+      "id": "7d81358fd427d15929d6e5627c852bf3b9e36cbc2321cc3a94993c492af22bbc",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/76",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/685",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-685-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-S-685-2023 (cosponsor 2023-03-07): S 685 (118th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars asylum for people who passed through another country, unless they sought and were denied protection there or another exception applies",
+        "Raises the screening standard for a credible fear of persecution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s685is.txt",
+          "sha256": "ded53492f9428e71f2a6563dbc15a7ea02b643e8c3bd4009f019160959fb1c47"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "c804838212119182bfb2b97571ca3be0a6ed317529c5f4965c4bc328b884da68",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/884",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-S-76-2021",
+      "instrument_id": "US-S-884-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-02-04",
-      "note": "co sponsor of US-S-76-2021 (cosponsor 2021-02-04): S 76 (117th Congress): POWER Act of 2021.",
+      "motion": "co sponsor, cosponsor 2021-03-22",
+      "note": "co sponsor of US-S-884-2021 (cosponsor 2021-03-22): S 884 (117th Congress): Stopping Border Surges Act.",
       "subjects": [
-        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
-        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+        "Strikes the right to apply for asylum whether or not a person arrives at a port of entry",
+        "Bar for passing through other countries, with an exception where those countries had not joined the refugee or torture treaties",
+        "Raises the credible fear screening standard"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:29:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:00.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-76-2021.introduced.txt",
-          "sha256": "193822908106ec19af4a06994a49c25c10259fe590dc7dac57923d063ae1a0c1"
-        }
-      }
-    },
-    {
-      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-SJRES-10-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-01-30",
-      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
-      "subjects": [
-        "Cancels the Interior Department's stream protection rule"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:28.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
-          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
-        }
-      }
-    },
-    {
-      "id": "3be6966bb1ae393024ce45fc340c986ff194991ffb2e3bd859bc1abc55eb063c",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1756",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-S-1756-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-08-03",
-      "note": "co sponsor of US-S-1756-2017 (cosponsor 2017-08-03): S 1756 (115th Congress): Rebuild America Now Act.",
-      "subjects": [
-        "Sets a filing deadline for lawsuits against permits for oil, gas, coal and other energy projects",
-        "Requires timely permit decisions under laws that include the surface coal mining and offshore leasing laws"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:44:08.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1756-2017.introduced.txt",
-          "sha256": "d00dfeed44107b433213a42667a49b95db895cac7f720fa6aeafcbd04fd352bc"
-        }
-      }
-    },
-    {
-      "id": "615dd6de05e9a371db1b557302cd4e54bc5510f842f447883ea091fa58e51390",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1518",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-S-1518-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-05-23",
-      "note": "co sponsor of US-S-1518-2019 (cosponsor 2019-05-23): S 1518 (116th Congress): Rebuild America Now Act.",
-      "subjects": [
-        "Sets a filing deadline for lawsuits against permits for oil, gas, coal and other energy projects",
-        "Requires timely permit decisions under laws that include the surface coal mining and offshore leasing laws"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:43:57.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1518-2019.introduced.txt",
-          "sha256": "1e83a3aae3aaf45b1db58d351782e21c7222755413788472013feb2642150d28"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s884is.xml",
+          "sha256": "e072042d34b7212a19da4157cb2111873ebb4724e5275e0cab1c6e22de9151a2"
         }
       }
     },
@@ -470,6 +445,113 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "e3d8a1effe29ca4993287434751758ebb6fd06fbdb611279d93e1b5f611a9057",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/76",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-76-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-04",
+      "note": "co sponsor of US-S-76-2021 (cosponsor 2021-02-04): S 76 (117th Congress): POWER Act of 2021.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-76-2021.introduced.txt",
+          "sha256": "193822908106ec19af4a06994a49c25c10259fe590dc7dac57923d063ae1a0c1"
+        }
+      }
+    },
+    {
+      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "subjects": [
+        "Cancels the Interior Department's stream protection rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
+          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+        }
+      }
+    },
+    {
+      "id": "3be6966bb1ae393024ce45fc340c986ff194991ffb2e3bd859bc1abc55eb063c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1756",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1756-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-08-03",
+      "note": "co sponsor of US-S-1756-2017 (cosponsor 2017-08-03): S 1756 (115th Congress): Rebuild America Now Act.",
+      "subjects": [
+        "Sets a filing deadline for lawsuits against permits for oil, gas, coal and other energy projects",
+        "Requires timely permit decisions under laws that include the surface coal mining and offshore leasing laws"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:44:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1756-2017.introduced.txt",
+          "sha256": "d00dfeed44107b433213a42667a49b95db895cac7f720fa6aeafcbd04fd352bc"
+        }
+      }
+    },
+    {
+      "id": "615dd6de05e9a371db1b557302cd4e54bc5510f842f447883ea091fa58e51390",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1518",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-1518-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-23",
+      "note": "co sponsor of US-S-1518-2019 (cosponsor 2019-05-23): S 1518 (116th Congress): Rebuild America Now Act.",
+      "subjects": [
+        "Sets a filing deadline for lawsuits against permits for oil, gas, coal and other energy projects",
+        "Requires timely permit decisions under laws that include the surface coal mining and offshore leasing laws"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:43:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1518-2019.introduced.txt",
+          "sha256": "1e83a3aae3aaf45b1db58d351782e21c7222755413788472013feb2642150d28"
         }
       }
     }

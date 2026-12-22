@@ -94,6 +94,9 @@ with or without a cure; exceptions left to later law with none named are no esca
 the bill's printed text. A person with a stated-escape record at 3 and a silent photo-ID record at 4 sits at 3. Read
 it in the Season 3 annex ("Draft H lines") and RULINGS.md "Topic-scoped readings". None of the 57 Season 3 rows
 moves. Decision record: `.planning/research/s3-prep-voting-rights/stage3-h/results.md` (workspace root).
+**Superseded 2026-12-22 for Season 3 revision 7 (CA_0782):** a photo-ID requirement that says nothing about voters
+without ID now sits at rung 3; rung 4 needs a stated hold on the ballot. Read `voting-rights.r7-photo-id-fallback-not-stated`
+and `voting-rights.r7-hold-stated`.
 **Clarified 2026-10-30 (still 0.6 — a topic-scoped reading, no new variable or value; rulings by Chris
 Andrews 2026-10-29/30, Q5, J7, D4):** `gun-policy` gains three topic-scoped readings. Q5: a federal bill that bars
 states from requiring a carry permit is on-question under V2 (it states the carry rule) and sits at rung 5, despite

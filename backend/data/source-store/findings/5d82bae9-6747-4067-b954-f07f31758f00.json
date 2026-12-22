@@ -863,28 +863,30 @@
       }
     },
     {
-      "id": "a51b6af188c65db8ca0bb348529bad24e3cd047c3ec58d36bb935c2a86b4e6b3",
+      "id": "8a4c32c1017402ca1e2eb0822bc031ffe20cc8363974cd124d350c7945eacd58",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2248",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3923",
       "date": "2017",
       "date_precision": "year",
-      "instrument_id": "US-HR-2248-2017",
+      "instrument_id": "US-HR-3923-2017",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2018-07-26",
-      "note": "co sponsor of US-HR-2248-2017 (cosponsor 2018-07-26): HR 2248 (115th Congress): To prohibit the Secretary of the Interior from revising the approved oil and gas leasing program for fiscal years 2017 through 2022.",
+      "motion": "co sponsor, cosponsor 2018-06-26",
+      "note": "co sponsor of US-HR-3923-2017 (cosponsor 2018-06-26): HR 3923 (115th Congress): Dignity for Detained Immigrants Act of 2017.",
       "subjects": [
-        "locks in the 2017-2022 offshore leasing program, keeping areas it left out closed to new leasing"
+        "detention facility standards",
+        "oversight",
+        "custody hearings and alternatives to detention"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:36:07.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:23:35.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2248-2017.introduced.txt",
-          "sha256": "1edd92d82b8676f92e296e20a860b4f2432597fe5334ebf47a95e7606774d9e0"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr3923ih.xml",
+          "sha256": "b1a16e51779d02bdea2259215272c4d7ae79b290394065246f43ee9c74e2fa5e"
         }
       }
     },
@@ -1237,6 +1239,32 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "a51b6af188c65db8ca0bb348529bad24e3cd047c3ec58d36bb935c2a86b4e6b3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/2248",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2248-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-07-26",
+      "note": "co sponsor of US-HR-2248-2017 (cosponsor 2018-07-26): HR 2248 (115th Congress): To prohibit the Secretary of the Interior from revising the approved oil and gas leasing program for fiscal years 2017 through 2022.",
+      "subjects": [
+        "locks in the 2017-2022 offshore leasing program, keeping areas it left out closed to new leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2248-2017.introduced.txt",
+          "sha256": "1edd92d82b8676f92e296e20a860b4f2432597fe5334ebf47a95e7606774d9e0"
         }
       }
     }

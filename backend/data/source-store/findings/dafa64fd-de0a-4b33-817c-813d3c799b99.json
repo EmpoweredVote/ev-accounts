@@ -309,55 +309,28 @@
       }
     },
     {
-      "id": "8a5d1bdec4b3dae5282e5b66211bf20ef5d300fb8482762c8bd8f18db0bac86a",
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-356-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-01-13",
-      "note": "co sponsor of US-HR-356-2023 (cosponsor 2023-01-13): HR 356 (118th Congress): Unleashing American Energy Act.",
-      "subjects": [
-        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
-        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:03.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
-          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
-        }
-      }
-    },
-    {
-      "id": "029b5c767a2225984cbcd9db3c3fe1d0b2270ba87788e3f1657623773cf67dac",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6148",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-6148-2021",
+      "instrument_id": "US-HR-6239-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-12-07",
-      "note": "co sponsor of US-HR-6148-2021 (cosponsor 2021-12-07): HR 6148 (117th Congress): Alabama Underwater Forest National Marine Sanctuary and Protection Act.",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
       "subjects": [
-        "Bans drilling the seabed in a new marine sanctuary, exempting oil and gas work only under leases or permits already issued"
+        "Inspector General reports on border processing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6148-2021.introduced.txt",
-          "sha256": "275ddc308335f85b5807bc982700230e902b5170615602f25b7183e142b9e94b"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
         }
       }
     },
@@ -739,6 +712,59 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "8a5d1bdec4b3dae5282e5b66211bf20ef5d300fb8482762c8bd8f18db0bac86a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-356-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-13",
+      "note": "co sponsor of US-HR-356-2023 (cosponsor 2023-01-13): HR 356 (118th Congress): Unleashing American Energy Act.",
+      "subjects": [
+        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
+        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
+          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
+        }
+      }
+    },
+    {
+      "id": "029b5c767a2225984cbcd9db3c3fe1d0b2270ba87788e3f1657623773cf67dac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6148",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6148-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-07",
+      "note": "co sponsor of US-HR-6148-2021 (cosponsor 2021-12-07): HR 6148 (117th Congress): Alabama Underwater Forest National Marine Sanctuary and Protection Act.",
+      "subjects": [
+        "Bans drilling the seabed in a new marine sanctuary, exempting oil and gas work only under leases or permits already issued"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6148-2021.introduced.txt",
+          "sha256": "275ddc308335f85b5807bc982700230e902b5170615602f25b7183e142b9e94b"
         }
       }
     }

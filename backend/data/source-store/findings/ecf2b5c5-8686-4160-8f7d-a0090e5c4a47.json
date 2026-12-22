@@ -227,6 +227,27 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "e1152126ee8bf3651b6a239b681436564dea442a95388d1b5990f8ffcf8062aa",
+      "kind": "own-words",
+      "url": "https://mikeolcott.com/issues/",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "Texas has been ground zero for the invasion at the southern border for many years and has placed an enormous fiscal burden on the taxpayer!",
+      "note": "Issue page on illegal immigration; describes the southern border situation as an invasion and lists his state bills on costs, benefits, in-state tuition and E-Verify. Nothing about who may ask for asylum or on what terms.",
+      "subjects": [
+        "border situation framing",
+        "state immigration bills"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:48.392Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -256,6 +277,36 @@
       "found": 1,
       "at": "2026-10-28T15:25:51.436Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42 / stopping claims",
+        "asylum bar for illegal crossing",
+        "stricter vetting",
+        "border wall, agents or troops",
+        "state immigration bills"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "search 1 asylum: returned only pages about mental-health asylums, nothing on this person",
+        "search 2 Remain in Mexico / MPP: returned general program pages, nothing naming this person",
+        "search 3 Title 42 border: returned general Title 42 pages, nothing naming this person",
+        "search 4 border bill asylum 2024: returned federal bill analyses, nothing naming this person",
+        "search 5 immigration issues border: returned other officials' issue pages, nothing on this person",
+        "search 6 site search of the campaign site for asylum border: returned nothing from that site",
+        "campaign site home, about and issues pages (read; illegal immigration section, no asylum language)",
+        "campaign site confirms in-scope: Texas House District 60 incumbent, won the March 2026 primary and was on the November 2026 general ballot (per ATPE and Branch pages seen in search; certified result not found)",
+        "blocked: https://ballotpedia.org/Mike_Olcott (empty response)",
+        "ivoterguide candidate page (lead only; questionnaire answer on sanctuary cities, nothing on asylum)",
+        "Texas Legislature bill pages: his listed bills concern costs, benefits, tuition and E-Verify, none on asylum"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:30:48.392Z",
+      "by": "source-collector"
     }
   ]
 }

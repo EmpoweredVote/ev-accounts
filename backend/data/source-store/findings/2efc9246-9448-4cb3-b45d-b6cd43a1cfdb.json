@@ -827,83 +827,56 @@
       }
     },
     {
-      "id": "a1b151c65efed42cf8ce1557c9e3712c78f9a98da360338fcff16a4dabe2dacb",
+      "id": "7ebe0f7f575f5adaecba739c727fa88edefe620546bdc3a47dde4aba2f3a17b6",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/513",
-      "date": "2025",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-513-2025",
+      "instrument_id": "US-HR-1259-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-01-16",
-      "note": "co sponsor of US-HR-513-2025 (cosponsor 2025-01-16): HR 513 (119th Congress): Offshore Lands Authorities Act of 2025.",
+      "motion": "co sponsor, cosponsor 2021-11-05",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-11-05): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
       "subjects": [
-        "Cancels presidential withdrawals that closed named offshore areas to leasing",
-        "Caps the size of future presidential offshore withdrawals"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:10.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-513-2025.introduced.txt",
-          "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
         }
       }
     },
     {
-      "id": "91226251e200127bee67de6ce1c02178ce2ed210bb37abbf2f31f532b8173fb3",
+      "id": "67532ceb84e6b8e73379202327755004aa513a6d6c6cce51841cc2e58e020e48",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5482",
-      "date": "2023",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-5482-2023",
+      "instrument_id": "US-HR-586-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-09-14",
-      "note": "co sponsor of US-HR-5482-2023 (cosponsor 2023-09-14): HR 5482 (118th Congress): Energy Poverty Prevention and Accountability Act of 2024.",
+      "motion": "co sponsor, cosponsor 2019-06-11",
+      "note": "co sponsor of US-HR-586-2019 (cosponsor 2019-06-11): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
       "subjects": [
-        "Requires an energy poverty study before the executive branch may pause, delay or withdraw federal land from oil, gas or coal leasing and permits"
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:43.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5482-2023.introduced.txt",
-          "sha256": "56e01f8da087ae08660d2ac1ae89a492bbcba650ffefba1440c98c19e972d632"
-        }
-      }
-    },
-    {
-      "id": "28a51b3e01a57c0b0ff647d2495aceb06f8c261f0f3e2185e83294b1096cfecc",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/280",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-280-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-01-09",
-      "note": "co sponsor of US-HR-280-2025 (cosponsor 2025-01-09): HR 280 (119th Congress): COAL Act of 2025.",
-      "subjects": [
-        "Requires Interior to finish steps for and grant pending federal coal lease applications",
-        "Requires remaining approvals so mining can start on coal leases already awarded",
-        "Cancels the order tied to the federal coal leasing program review"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:31:20.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-280-2025.introduced.txt",
-          "sha256": "e5c914e135a08a5df3ddc79835e75a2ee2d05d60fda8e8fb0e778fcff3de5c3f"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
         }
       }
     },
@@ -1256,6 +1229,87 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "a1b151c65efed42cf8ce1557c9e3712c78f9a98da360338fcff16a4dabe2dacb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/513",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-513-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-513-2025 (cosponsor 2025-01-16): HR 513 (119th Congress): Offshore Lands Authorities Act of 2025.",
+      "subjects": [
+        "Cancels presidential withdrawals that closed named offshore areas to leasing",
+        "Caps the size of future presidential offshore withdrawals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-513-2025.introduced.txt",
+          "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
+        }
+      }
+    },
+    {
+      "id": "91226251e200127bee67de6ce1c02178ce2ed210bb37abbf2f31f532b8173fb3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5482",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5482-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-HR-5482-2023 (cosponsor 2023-09-14): HR 5482 (118th Congress): Energy Poverty Prevention and Accountability Act of 2024.",
+      "subjects": [
+        "Requires an energy poverty study before the executive branch may pause, delay or withdraw federal land from oil, gas or coal leasing and permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5482-2023.introduced.txt",
+          "sha256": "56e01f8da087ae08660d2ac1ae89a492bbcba650ffefba1440c98c19e972d632"
+        }
+      }
+    },
+    {
+      "id": "28a51b3e01a57c0b0ff647d2495aceb06f8c261f0f3e2185e83294b1096cfecc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/280",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-280-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-280-2025 (cosponsor 2025-01-09): HR 280 (119th Congress): COAL Act of 2025.",
+      "subjects": [
+        "Requires Interior to finish steps for and grant pending federal coal lease applications",
+        "Requires remaining approvals so mining can start on coal leases already awarded",
+        "Cancels the order tied to the federal coal leasing program review"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-280-2025.introduced.txt",
+          "sha256": "e5c914e135a08a5df3ddc79835e75a2ee2d05d60fda8e8fb0e778fcff3de5c3f"
         }
       }
     }

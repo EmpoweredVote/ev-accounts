@@ -75,6 +75,35 @@ class T(unittest.TestCase):
         with self.assertRaisesRegex(bt.Stop, 'title words'): bt.get(self.s, self.ID)
         self.assertEqual(self.s._t('docs', []), [])
 
+    def test_each_state_prints_its_number_its_own_way(self):
+        def see(st, k, n, y, text): return bt.number_seen({'state': st, 'kind': k, 'number': n, 'start': y, 'end': y + (st in ('SC', 'MA'))}, text)
+        for c in (('CO', 'HB', '1062', 2025, 'HOUSE BILL 25-1062 BY'), ('CO', 'SJR', '5', 2024, 'SENATE JOINT RESOLUTION 24-005'), ('SC', 'H', '3009', 2021, 'Session, 2021-2022 Bill 3009'),
+                  ('SC', 'S', '129', 2021, 'Session Bill 129'), ('MA', 'HD', '352', 2023, 'HOUSE DOCKET, NO. 352 FILED'), ('TX', 'HB', '3466', 2023, 'H.B.ANo.A3466 1 AN ACT')): self.assertTrue(see(*c), c)
+        for c in (('CO', 'HB', '1062', 2024, 'HOUSE BILL 25-1062 BY'), ('CO', 'SB', '1062', 2025, 'HOUSE BILL 25-1062 BY'), ('CO', 'HB', '106', 2025, 'HOUSE BILL 25-1062 BY'), ('CO', 'HB', '25', 2025, 'HOUSE BILL 25-1062 BY'), ('SC', 'S', '3009', 2021, 'Bill 3009'),
+                  ('GA', 'HB', '3009', 2021, 'Bill 3009'), ('SC', 'H', '3009', 2021, 'Bill 30091'), ('MA', 'HD', '352', 2023, 'HOUSE DOCKET, NO. 3520'), ('MA', 'SD', '352', 2023, 'HOUSE DOCKET, NO. 352'), ('TX', 'HB', '346', 2023, 'H.B.ANo.A3466')): self.assertFalse(see(*c), c)
+
+    def test_the_page_title_names_the_bill_when_a_menu_comes_first(self):
+        c = {'state': 'MN', 'kind': 'HF', 'number': '1056', 'start': 2021, 'end': 2022, 'special': '', 'title': 'Firearms permits required', 'title2': None}
+        def b(n): return f'<html><head><title>HF {n} Introduction - 92nd Legislature (2021 - 2022)</title></head><body><p>{"menu " * 900}</p><p>A bill for an act relating to firearms permits required; section 1.{FILL}</p></body></html>'.encode()
+        def go(n): return bt.check_identity(c, b(n), 'html', bt.make_text_for_check(b(n), 'MN'), 'x')
+        self.assertIn('number in the document', go('1056'))
+        with self.assertRaisesRegex(bt.Refusal, 'not in the front'): go('1057')
+
+    def test_without_a_listed_address_the_document_must_show_its_year(self):
+        c = {'state': 'FL', 'kind': 'H', 'number': '6001', 'start': 2020, 'end': 2020, 'special': '', 'title': 'Licenses to carry', 'title2': None}
+        def go(y, url='https://x.gov/a.pdf', proof=None): t = f'HB 6001 {y} An act relating to licenses to carry; amending section 790.' + FILL; return bt.check_identity(c, t.encode(), 'pdf', t, url, proof)
+        self.assertTrue(go('2020')); self.assertTrue(go('', 'https://x.gov/Bill/2020/6001')); self.assertTrue(go('', proof='address listed for 2020'))
+        for k in (('2021',), ('',), ('', 'https://x.gov/Bill/2021/6001'), ('2020', 'https://x.gov/Bill/2021/6001')):
+            with self.assertRaisesRegex(bt.Refusal, 'which session'): go(*k)
+
+    def test_a_kentucky_draft_needs_its_listed_address(self):
+        c = {'state': 'KY', 'kind': 'HB', 'number': '108', 'start': 2017, 'end': 2017, 'special': '', 'title': 'AN ACT relating to firearms, including ammunition', 'title2': None}
+        u = 'https://apps.legislature.ky.gov/recorddocuments/bill/17RS/HB108/bill.pdf'; t = 'UNOFFICIAL COPY 17 RS BR 816 1 AN ACT relating to firearms, including ammunition. SECTION 1.' + FILL
+        def go(c=c, u=u, t=t, listed='listed'): return bt.check_identity(c, t.encode(), 'pdf', t, u, listed)
+        self.assertIn('listed address names the bill', go())
+        for k in ({'listed': None}, {'u': u.replace('HB108', 'HB1080')}, {'u': u.replace('17RS', '18RS')}, {'t': t.replace('17 RS', '18 RS')}, {'c': {**c, 'title': 'AN ACT relating to public school libraries and books'}}, {'c': {**c, 'state': 'OH'}}):
+            with self.assertRaises(bt.Refusal, msg=k): go(**k)
+
     def test_200_that_is_not_a_text_is_not_saved(self):
         for p in ('/shell', '/empty'):
             self.plant(cand(p))
@@ -128,6 +157,7 @@ class T(unittest.TestCase):
         for text in (bt.make_text(self.XML, 'xml', 'US')['plain'], bt.make_text_for_check(self.XML, 'US')):
             self.assertIn('Session H. J. RES. 45 IN THE HOUSE', text); self.assertIn('rules,', text)     # a piece inside a sentence stays joined
             self.assertIn('number in the document', bt.check_identity(c, self.XML, 'xml', text, 'u'))
+            with self.assertRaisesRegex(bt.Refusal, 'which session'): bt.check_identity({**c, 'start': 2019, 'end': 2020}, self.XML, 'xml', text, 'u')
             with self.assertRaisesRegex(bt.Refusal, 'HJRES 46 is not'): bt.check_identity({**c, 'number': '46'}, self.XML, 'xml', text, 'u')
 
     def test_colorado_prints_the_year_before_the_number(self):
@@ -174,8 +204,8 @@ class T(unittest.TestCase):
 
     def test_put_checks_the_document(self):
         self.plant(cand(None))
-        with self.assertRaisesRegex(bt.Stop, 'not saved'): bt.put(self.s, self.ID, PAGES['/leave'][1].encode(), BASE + '/x', 'Enrolled')
-        self.assertEqual(bt.put(self.s, self.ID, PAGES['/lib'][1].encode(), BASE + '/x', 'Enrolled')[1], 'saved')
+        with self.assertRaisesRegex(bt.Stop, 'not saved'): bt.put(self.s, self.ID, PAGES['/leave'][1].encode(), BASE + '/2023/x', 'Enrolled')
+        self.assertEqual(bt.put(self.s, self.ID, PAGES['/lib'][1].encode(), BASE + '/2023/x', 'Enrolled')[1], 'saved')
 
     def test_ids_and_sessions(self):
         self.assertEqual([bt.special_code(0, n) for n in ('2023-2024 Texas Regular Session', '884 Texas Special Session', '2025-2025_2nd_Special_Session', '2020 First Special Session', '2020 Special Session I', '2021_Special_Session')], ['', '4', '2', '1', '1', '1'])

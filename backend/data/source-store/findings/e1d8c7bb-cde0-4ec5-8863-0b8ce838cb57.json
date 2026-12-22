@@ -1078,217 +1078,108 @@
       }
     },
     {
-      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
-      "date": "2022",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-07",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
       }
     },
     {
-      "id": "bb6dc6d52a5263d3c6777a83b1d3296c2f161a835c3639a42d58ce5f2de195a5",
+      "id": "bda5b2326c4aa92f00ccbdc42de36088a64c9fcfc49bca5e05236765cab5a548",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
-      "date": "2023",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-1-2023",
+      "instrument_id": "US-HR-551-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-17",
-      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-17): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-01-16): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
       "subjects": [
-        "requires quarterly onshore oil and gas lease sales to resume"
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
-          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
         }
       }
     },
     {
-      "id": "eaefd74dfcae2e6055d2fbbaa680af870ef8ac9a0b72139795651f9b8ab25056",
+      "id": "78fc6cca52df3950bf041d398563fa392d952411abb39275d1b83fee2ad2cfba",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-543-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-04-20",
-      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-04-20): HR 543 (117th Congress): POWER Act.",
-      "subjects": [
-        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
-        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:11.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
-          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
-        }
-      }
-    },
-    {
-      "id": "eb4d59f8cd026cde5b917d3728fc8199a8438b8a70e3208619da9141b42d7c00",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/923",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-923-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-02-09",
-      "note": "co sponsor of US-HR-923-2023 (cosponsor 2023-02-09): HR 923 (118th Congress): POWER Act of 2023.",
-      "subjects": [
-        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
-        "Bars the president from withdrawing federal land without Congress"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:38:32.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-923-2023.introduced.txt",
-          "sha256": "5d92e3bad62ca6ee5b04d03e929e19d626f0165b4d23b4a5d02b1364416ea621"
-        }
-      }
-    },
-    {
-      "id": "595ffb34482f58ed896684c79c28fa47f53e12dd4cbb08ade43003027d27fcca",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/171",
       "date": "2024",
       "date_precision": "year",
-      "instrument_id": "US-HR-6285-2024",
+      "instrument_id": "US-HJRES-171-2024",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-11-28",
-      "note": "co sponsor of US-HR-6285-2024 (cosponsor 2023-11-28): HR 6285 (118th Congress): Alaska’s Right to Produce Act of 2023.",
+      "motion": "co sponsor, cosponsor 2024-06-27",
+      "note": "co sponsor of US-HJRES-171-2024 (cosponsor 2024-06-27): HJRES 171 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
       "subjects": [
-        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
-        "Requires a second Coastal Plain lease sale by a set date",
-        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+        "cancels a rule on care of unaccompanied children"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
-          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres171ih.txt",
+          "sha256": "72d0b3323b4942e0287ad335c70ca7a574781579d9b1ecc90a4c7d591cc32026"
         }
       }
     },
     {
-      "id": "8a5d1bdec4b3dae5282e5b66211bf20ef5d300fb8482762c8bd8f18db0bac86a",
+      "id": "148b298204fafd72ad3c2f89841d7f0f7830d0181445d0c8d41c3e2e91410aad",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-356-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-01-13",
-      "note": "co sponsor of US-HR-356-2023 (cosponsor 2023-01-13): HR 356 (118th Congress): Unleashing American Energy Act.",
-      "subjects": [
-        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
-        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:03.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
-          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
-        }
-      }
-    },
-    {
-      "id": "64ae9338701bc387b2e67f47004cfdd0c6cdd1208dc6ed570e330e30c28a9687",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4770",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
       "date": "2018",
       "date_precision": "year",
-      "instrument_id": "US-HR-4770-2018",
+      "instrument_id": "US-HR-4760-2018",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2018-03-15",
-      "note": "co sponsor of US-HR-4770-2018 (cosponsor 2018-03-15): HR 4770 (115th Congress): Protecting and Securing Florida's Coastline Act of 2018.",
+      "motion": "co sponsor, cosponsor 2018-01-12",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-01-12): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
       "subjects": [
-        "Makes the leasing moratorium in certain Gulf of Mexico areas permanent"
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:42:03.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4770-2018.introduced.txt",
-          "sha256": "d934127b3e13c6b1fb6fb7555cb7ac4b292095e8c6b6c034e52e42115aaae048"
-        }
-      }
-    },
-    {
-      "id": "1a6b2101a9c99c0123c72ae2a48cbec6e3a24a879e5ec2d95c236937996417f2",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8678",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-8678-2022",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2022-08-05",
-      "note": "prime sponsor of US-HR-8678-2022 (introduced 2022-08-05): HR 8678 (117th Congress): American Energy is Global Security Act of 2022.",
-      "subjects": [
-        "Denies certain energy grants to states that ban fracking"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:33:16.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8678-2022.introduced.txt",
-          "sha256": "5acbc5682cc7c60b0094087ca06bf8fea6a5e9d71ff74f21d75aea02987ea07a"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
         }
       }
     },
@@ -1523,6 +1414,221 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "3605393aded0cd48aa2217ddeb5d3ec19df9dada3b9473bc0f0e250aa90847bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-07",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-07): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "bb6dc6d52a5263d3c6777a83b1d3296c2f161a835c3639a42d58ce5f2de195a5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-17",
+      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-17): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "subjects": [
+        "requires quarterly onshore oil and gas lease sales to resume"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
+          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+        }
+      }
+    },
+    {
+      "id": "eaefd74dfcae2e6055d2fbbaa680af870ef8ac9a0b72139795651f9b8ab25056",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-543-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-20",
+      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-04-20): HR 543 (117th Congress): POWER Act.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
+          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
+        }
+      }
+    },
+    {
+      "id": "eb4d59f8cd026cde5b917d3728fc8199a8438b8a70e3208619da9141b42d7c00",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/923",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-923-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-HR-923-2023 (cosponsor 2023-02-09): HR 923 (118th Congress): POWER Act of 2023.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-923-2023.introduced.txt",
+          "sha256": "5d92e3bad62ca6ee5b04d03e929e19d626f0165b4d23b4a5d02b1364416ea621"
+        }
+      }
+    },
+    {
+      "id": "595ffb34482f58ed896684c79c28fa47f53e12dd4cbb08ade43003027d27fcca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-28",
+      "note": "co sponsor of US-HR-6285-2024 (cosponsor 2023-11-28): HR 6285 (118th Congress): Alaska’s Right to Produce Act of 2023.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "8a5d1bdec4b3dae5282e5b66211bf20ef5d300fb8482762c8bd8f18db0bac86a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-356-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-13",
+      "note": "co sponsor of US-HR-356-2023 (cosponsor 2023-01-13): HR 356 (118th Congress): Unleashing American Energy Act.",
+      "subjects": [
+        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
+        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
+          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
+        }
+      }
+    },
+    {
+      "id": "64ae9338701bc387b2e67f47004cfdd0c6cdd1208dc6ed570e330e30c28a9687",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4770",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4770-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-03-15",
+      "note": "co sponsor of US-HR-4770-2018 (cosponsor 2018-03-15): HR 4770 (115th Congress): Protecting and Securing Florida's Coastline Act of 2018.",
+      "subjects": [
+        "Makes the leasing moratorium in certain Gulf of Mexico areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4770-2018.introduced.txt",
+          "sha256": "d934127b3e13c6b1fb6fb7555cb7ac4b292095e8c6b6c034e52e42115aaae048"
+        }
+      }
+    },
+    {
+      "id": "1a6b2101a9c99c0123c72ae2a48cbec6e3a24a879e5ec2d95c236937996417f2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8678",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8678-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-08-05",
+      "note": "prime sponsor of US-HR-8678-2022 (introduced 2022-08-05): HR 8678 (117th Congress): American Energy is Global Security Act of 2022.",
+      "subjects": [
+        "Denies certain energy grants to states that ban fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:33:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8678-2022.introduced.txt",
+          "sha256": "5acbc5682cc7c60b0094087ca06bf8fea6a5e9d71ff74f21d75aea02987ea07a"
         }
       }
     }

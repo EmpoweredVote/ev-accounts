@@ -720,133 +720,142 @@
       }
     },
     {
-      "id": "1fc7adcbbb287008f3049d73e78dbd25f0a05a13a8cc2fb2317c5cde154fd2b0",
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
       "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-1146-2019",
+      "instrument_id": "US-HR-541-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-04-29",
-      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-04-29): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
       "subjects": [
-        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
-          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
         }
       }
     },
     {
-      "id": "bd0e4d821a4d4640387efc881edfd93f77faa7ab1d924ace461d2f54c24547e9",
+      "id": "a6fd4658118da96da0887ab41dee569c29705975f2dacb0e6ed10c1e61e01444",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
-      "date": "2019",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-1941-2019",
+      "instrument_id": "US-HR-1177-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-06-20",
-      "note": "co sponsor of US-HR-1941-2019 (cosponsor 2019-06-20): HR 1941 (116th Congress): Coastal and Marine Economies Protection Act.",
+      "motion": "co sponsor, cosponsor 2021-02-22",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-22): HR 1177 (117th Congress): U.S. Citizenship Act.",
       "subjects": [
-        "Bars Atlantic and Pacific areas from any offshore leasing program"
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
-          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
         }
       }
     },
     {
-      "id": "39ed473925a2104e91a6a8ea16cb4463e0e0cb85c73c02a16740e6d9c7a9fcdb",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1149",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1149-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-05-30",
-      "note": "co sponsor of US-HR-1149-2019 (cosponsor 2019-05-30): HR 1149 (116th Congress): Atlantic Coastal Economies Protection Act.",
+      "id": "a6adf64018d23925aae2604c20d6eaa8e771001dc32ec0779a265b67acdeddf5",
+      "kind": "own-words",
+      "url": "https://harder.house.gov/media/press-releases/harder-leads-bipartisan-fact-finding-mission-infamous-border-detention",
+      "date": "2019-08-14",
+      "date_precision": "day",
+      "passage": "It's time for a real bipartisan solution that fixes our broken immigration system and guarantees humane conditions for families at the border.",
+      "note": "Press release after his trip to Texas border facilities where asylum-seekers were held; he calls for humane conditions and a bipartisan fix, with no terms for who may ask for asylum.",
       "subjects": [
-        "Blocks and voids five named companies' offshore geophysical exploration permits"
+        "general support for fixing the system",
+        "humane treatment at the border"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:30:07.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1149-2019.introduced.txt",
-          "sha256": "044d7e4c0d48cda94411a1f7c7283e1dd49dd4cfb8af137f6a1cf4a29143513e"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:33.694Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "5153e7a2e3ab9282af7afb1a7701e25e26b67d3f532834edb8d1cc6519b03909",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-205-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-05-30",
-      "note": "co sponsor of US-HR-205-2019 (cosponsor 2019-05-30): HR 205 (116th Congress): Protecting and Securing Florida's Coastline Act of 2019.",
+      "id": "e2f66b9a6bf7e362548fd4503f266c0f662e347123bd155be9138bcf29f52673",
+      "kind": "own-words",
+      "url": "https://fitzpatrick.house.gov/2019/8/fitzpatrick-harder-statement-southern-border-trip",
+      "date": "2019-08",
+      "date_precision": "month",
+      "passage": "As Americans, we prioritize our national security, as do we upholding the humanitarian standards aligned with our democratic values.",
+      "note": "Joint statement with a House colleague after the border trip, balancing national security and humanitarian standards.",
       "subjects": [
-        "makes the leasing moratorium in certain Gulf areas permanent"
+        "border security and humanitarian standards"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:30:49.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
-          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:33.694Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "457c0a18ed14ffbe02f15243fec9df7b0ad7c36e717038d5762fe8da4cb390c1",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7329",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7329-2026",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2026-02-03",
-      "note": "prime sponsor of US-HR-7329-2026 (introduced 2026-02-03): HR 7329 (119th Congress): FREEDOM Act.",
+      "id": "10f5467ac263407a396470d2ec0cfb0f6a2797f44cd1ee6a494a602fe0e97392",
+      "kind": "own-words",
+      "url": "https://www.escalontimes.com/opinion/immigration-system-needs-be-fixed",
+      "date": "2019-07-31",
+      "date_precision": "day",
+      "passage": "Our border is overwhelmed with people and our border security is outdated and can't keep up.",
+      "note": "Op-ed by Harder calling for comprehensive reform and a strong, smart border security strategy; no asylum terms.",
       "subjects": [
-        "Drops the federal drilling permit for certain wells in units with federal minerals"
+        "border security",
+        "border agents and technology"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:32:58.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7329-2026.introduced.txt",
-          "sha256": "e430ebeaaa373b39f30fe5ea9dfb0e58c258c92dd8c149f23b777bc8630e1644"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:33.694Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fdc9e15e6470bb463c69d6bfddd7f62d651f1e0712a6e44a70205149a24edfe5",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, H.R. 2 Secure the Border Act",
+      "note": "House roll call 209: Harder voted no on passage of H.R. 2, Secure the Border Act, whose text covers asylum, including credible fear interviews and a safe third country rule (checked in the saved bill text).",
+      "subjects": [
+        "asylum restrictions",
+        "stricter asylum interview",
+        "asylum fee",
+        "refusing asylum after passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:33.694Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1200,7 +1209,170 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "1fc7adcbbb287008f3049d73e78dbd25f0a05a13a8cc2fb2317c5cde154fd2b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-04-29",
+      "note": "co sponsor of US-HR-1146-2019 (cosponsor 2019-04-29): HR 1146 (116th Congress): Arctic Cultural and Coastal Plain Protection Act.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "bd0e4d821a4d4640387efc881edfd93f77faa7ab1d924ace461d2f54c24547e9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-20",
+      "note": "co sponsor of US-HR-1941-2019 (cosponsor 2019-06-20): HR 1941 (116th Congress): Coastal and Marine Economies Protection Act.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "39ed473925a2104e91a6a8ea16cb4463e0e0cb85c73c02a16740e6d9c7a9fcdb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1149",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1149-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-30",
+      "note": "co sponsor of US-HR-1149-2019 (cosponsor 2019-05-30): HR 1149 (116th Congress): Atlantic Coastal Economies Protection Act.",
+      "subjects": [
+        "Blocks and voids five named companies' offshore geophysical exploration permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:30:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1149-2019.introduced.txt",
+          "sha256": "044d7e4c0d48cda94411a1f7c7283e1dd49dd4cfb8af137f6a1cf4a29143513e"
+        }
+      }
+    },
+    {
+      "id": "5153e7a2e3ab9282af7afb1a7701e25e26b67d3f532834edb8d1cc6519b03909",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-205-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-30",
+      "note": "co sponsor of US-HR-205-2019 (cosponsor 2019-05-30): HR 205 (116th Congress): Protecting and Securing Florida's Coastline Act of 2019.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "457c0a18ed14ffbe02f15243fec9df7b0ad7c36e717038d5762fe8da4cb390c1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7329",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7329-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-02-03",
+      "note": "prime sponsor of US-HR-7329-2026 (introduced 2026-02-03): HR 7329 (119th Congress): FREEDOM Act.",
+      "subjects": [
+        "Drops the federal drilling permit for certain wells in units with federal minerals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:32:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7329-2026.introduced.txt",
+          "sha256": "e430ebeaaa373b39f30fe5ea9dfb0e58c258c92dd8c149f23b777bc8630e1644"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims",
+        "border wall, agents or troops",
+        "legal ways to ask for asylum",
+        "support for right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (\"Josh Harder\" asylum): returned his 2019 border-trip press release and a child-shelter letter; no statement on who may ask for asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing connecting him to the policy",
+        "search 3 (Title 42 border): nothing on the subject for him",
+        "search 4 (border bill asylum 2024): only a 2024 news story saying he voted for the Laken Riley Act (not an asylum rule, not saved) and roll-call name lists",
+        "search 5 (immigration issues border): his official ICE-oversight press releases, the 2019 border trip, and his 2019 op-ed; recent items are about ICE conduct, not asylum terms",
+        "search 6 (official site only): returned no pages from his own site; searched the site directly instead",
+        "official site: https://harder.house.gov/issues/immigration read (border security and Dreamers; no asylum terms, undated page so not saved); press release on 2019 border trip read; press release list searched for asylum, nothing closer",
+        "Clerk of the House roll calls 2023 (H.R. 2) read; congress.gov sponsorship pages not opened (on-file cosponsorships already collected)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Josh_Harder (403)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/179326/josh-harder/40/immigration (JavaScript wall)",
+        "Los Angeles Times story via Yahoo read: no direct Harder quote on asylum, not saved"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:21:33.694Z",
+      "by": "source-collector"
+    }
+  ]
 }

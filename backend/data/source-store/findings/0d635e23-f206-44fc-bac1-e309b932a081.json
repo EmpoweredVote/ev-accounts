@@ -977,132 +977,28 @@
       }
     },
     {
-      "id": "ff9b4cb0e7360e16ab98fcc0045fbf0171eeb73f647c35793d2828b27b5f0b2b",
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2820",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2820-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-11-17",
-      "note": "co sponsor of US-HR-2820-2025 (cosponsor 2025-11-17): HR 2820 (119th Congress): California Clean Coast Act of 2025.",
-      "subjects": [
-        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:25:38.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2820-2025.introduced.txt",
-          "sha256": "d19dfcd9c75096c230c85ecdf21a6fdb310f509b352b88a5b4368115976727b9"
-        }
-      }
-    },
-    {
-      "id": "d4ef7e58b2f40f27dfd7de316c86231905c58dcebb1c859549049df819ed203b",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/279",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
       "date": "2019",
       "date_precision": "year",
-      "instrument_id": "US-HR-279-2019",
+      "instrument_id": "US-HR-541-2019",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-01-08",
-      "note": "co sponsor of US-HR-279-2019 (cosponsor 2019-01-08): HR 279 (116th Congress): California Clean Coast Act of 2019.",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
       "subjects": [
-        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:31.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-279-2019.introduced.txt",
-          "sha256": "b4efd04b3ee548f06e6fdf5af191420e759070589a3bd0a5326f8016de4818c0"
-        }
-      }
-    },
-    {
-      "id": "393a76b0d2153521f3bd2a1aec431b528983f16a051aedda208b18fcbf6a44bf",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1172",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1172-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-02-24",
-      "note": "co sponsor of US-HR-1172-2023 (cosponsor 2023-02-24): HR 1172 (118th Congress): California Clean Coast Act of 2023.",
-      "subjects": [
-        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:35:23.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1172-2023.introduced.txt",
-          "sha256": "09afd04096d773249f9e55b61f5d6909db16d5e29adfdaffb72ebd0404aabbd6"
-        }
-      }
-    },
-    {
-      "id": "47aa4d4321e96d629c192ceb38585430aeb1269f9b6304fc32d583e487ba12d2",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/731",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-HR-731-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-12-07",
-      "note": "co sponsor of US-HR-731-2017 (cosponsor 2017-12-07): HR 731 (115th Congress): California Clean Coast Act.",
-      "subjects": [
-        "Permanently bans new oil and gas leasing off the California coast"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:21.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-731-2017.introduced.txt",
-          "sha256": "2b215602c503fa18135ef72a8d097068fd1522e9dd3122fcdacbca448e777ecd"
-        }
-      }
-    },
-    {
-      "id": "6a6d191855d73227666eb1cb961d4db459cdbb7a936a5954fa544aefa30885d5",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/455",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-455-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-01-25",
-      "note": "co sponsor of US-HR-455-2021 (cosponsor 2021-01-25): HR 455 (117th Congress): California Clean Coast Act of 2021.",
-      "subjects": [
-        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:06.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-455-2021.introduced.txt",
-          "sha256": "a49160bfe6d9f92b4ce0bd47ce408f96bbd73671a6533d7d51f9cd6f73f0a18e"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
         }
       }
     },
@@ -1484,6 +1380,136 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "ff9b4cb0e7360e16ab98fcc0045fbf0171eeb73f647c35793d2828b27b5f0b2b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2820",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2820-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-17",
+      "note": "co sponsor of US-HR-2820-2025 (cosponsor 2025-11-17): HR 2820 (119th Congress): California Clean Coast Act of 2025.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2820-2025.introduced.txt",
+          "sha256": "d19dfcd9c75096c230c85ecdf21a6fdb310f509b352b88a5b4368115976727b9"
+        }
+      }
+    },
+    {
+      "id": "d4ef7e58b2f40f27dfd7de316c86231905c58dcebb1c859549049df819ed203b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/279",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-279-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-08",
+      "note": "co sponsor of US-HR-279-2019 (cosponsor 2019-01-08): HR 279 (116th Congress): California Clean Coast Act of 2019.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-279-2019.introduced.txt",
+          "sha256": "b4efd04b3ee548f06e6fdf5af191420e759070589a3bd0a5326f8016de4818c0"
+        }
+      }
+    },
+    {
+      "id": "393a76b0d2153521f3bd2a1aec431b528983f16a051aedda208b18fcbf6a44bf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1172",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1172-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-24",
+      "note": "co sponsor of US-HR-1172-2023 (cosponsor 2023-02-24): HR 1172 (118th Congress): California Clean Coast Act of 2023.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1172-2023.introduced.txt",
+          "sha256": "09afd04096d773249f9e55b61f5d6909db16d5e29adfdaffb72ebd0404aabbd6"
+        }
+      }
+    },
+    {
+      "id": "47aa4d4321e96d629c192ceb38585430aeb1269f9b6304fc32d583e487ba12d2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/731",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-731-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-12-07",
+      "note": "co sponsor of US-HR-731-2017 (cosponsor 2017-12-07): HR 731 (115th Congress): California Clean Coast Act.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off the California coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-731-2017.introduced.txt",
+          "sha256": "2b215602c503fa18135ef72a8d097068fd1522e9dd3122fcdacbca448e777ecd"
+        }
+      }
+    },
+    {
+      "id": "6a6d191855d73227666eb1cb961d4db459cdbb7a936a5954fa544aefa30885d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/455",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-455-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-25",
+      "note": "co sponsor of US-HR-455-2021 (cosponsor 2021-01-25): HR 455 (117th Congress): California Clean Coast Act of 2021.",
+      "subjects": [
+        "Permanently bans new oil and gas leasing off California, leaving existing leases alone"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-455-2021.introduced.txt",
+          "sha256": "a49160bfe6d9f92b4ce0bd47ce408f96bbd73671a6533d7d51f9cd6f73f0a18e"
         }
       }
     }

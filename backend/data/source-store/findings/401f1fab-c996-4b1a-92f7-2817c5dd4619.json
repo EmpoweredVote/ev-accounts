@@ -459,271 +459,434 @@
       }
     },
     {
-      "id": "9b063547d89477e0f23e4f8319c9b8511084ffb926cd8b015464d7b140a3495b",
+      "id": "641ffee809c4b673f9764526661077297a9e67d484aa9534bc3dcd4f6a8b9afe",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-22",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-04-22): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "18e866e3002682c4d84bc798b1e7263a5859118d9bb61e15ed5865f8ea63a255",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7772",
       "date": "2022",
       "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
+      "instrument_id": "US-HR-7772-2022",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-09",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-09): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "motion": "co sponsor, cosponsor 2022-05-31",
+      "note": "co sponsor of US-HR-7772-2022 (cosponsor 2022-05-31): HR 7772 (117th Congress): Border Safety and Security Act of 2022.",
       "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
+        "Requires barring entry of people without valid entry documents whenever they cannot all be detained or returned to wait outside the country",
+        "Lets the Secretary suspend entry at a border to gain operational control"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7772ih.txt",
+          "sha256": "6abc6811f3bf836ff22c3288476344038d817311b9dd8022744a2fad4abda60e"
         }
       }
     },
     {
-      "id": "245e0e007ba107f0e86190c522eb961f969e2df581edb43285f888702a1b5bc3",
+      "id": "2065b5e8db12e4f99fd914deadda8d07d49815032d0664d17883598d97a1f7d4",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6235",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1901",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-6235-2021",
+      "instrument_id": "US-HR-1901-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-12-27",
-      "note": "co sponsor of US-HR-6235-2021 (cosponsor 2021-12-27): HR 6235 (117th Congress): Strategic Production Response Act.",
+      "motion": "co sponsor, cosponsor 2021-03-16",
+      "note": "co sponsor of US-HR-1901-2021 (cosponsor 2021-03-16): HR 1901 (117th Congress): Stopping Border Surges Act.",
       "subjects": [
-        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+        "Bars asylum for people who passed through another country without first seeking protection and being denied there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard by requiring that statements be more probably true than not"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:37.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6235-2021.introduced.txt",
-          "sha256": "987bd2115dbea5a3b1a86d2f6f21d53e8ee8f02fb76e85ee4dc9715662eff9fa"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1901ih.txt",
+          "sha256": "f3e73fcb45a69e2492d9e1f8c643dfc7886f1dd910b21bd56f5cdd239c971828"
         }
       }
     },
     {
-      "id": "fe1717be4716bb9d67d3d6f89b79f5b4734ac6d582791ad1fe342bc6b58851cf",
+      "id": "9cf21794bf9c4002d38f68e373dc29612507f87441a7affc5b9bf2e34fbfc1b9",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/859",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-859-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-05-11",
-      "note": "co sponsor of US-HR-859-2021 (cosponsor 2021-05-11): HR 859 (117th Congress): Protecting American Energy Jobs Act.",
-      "subjects": [
-        "bars the President from stopping or delaying new oil, gas and coal leases and permits without Congress",
-        "cancels the climate order tied to the general leasing pause",
-        "cancels the order that restored offshore Arctic closures"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:33:00.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-859-2021.introduced.txt",
-          "sha256": "bfdedd00e12a38bbd5ab451f0bc7a712a44f1c47943a408a650ca44cae955495"
-        }
-      }
-    },
-    {
-      "id": "5eabb5020665029747988ba245b28364a0d2dd316e8015a2a48ad93545fd2f55",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/319",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/685",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-S-319-2023",
+      "instrument_id": "US-S-685-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-02-28",
-      "note": "co sponsor of US-S-319-2023 (cosponsor 2023-02-28): S 319 (118th Congress): POWER Act.",
+      "motion": "co sponsor, cosponsor 2023-03-29",
+      "note": "co sponsor of US-S-685-2023 (cosponsor 2023-03-29): S 685 (118th Congress): Stopping Border Surges Act.",
       "subjects": [
-        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
-        "Bars the president from withdrawing federal land without Congress"
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars asylum for people who passed through another country, unless they sought and were denied protection there or another exception applies",
+        "Raises the screening standard for a credible fear of persecution"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:29:05.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-319-2023.introduced.txt",
-          "sha256": "3bb9542b61de73ea23bbbcbe3f3df4e6a1899a54cf5ff07f559e2a62e9250a32"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s685is.txt",
+          "sha256": "ded53492f9428e71f2a6563dbc15a7ea02b643e8c3bd4009f019160959fb1c47"
         }
       }
     },
     {
-      "id": "8c0bd4873040450c285c046d4982933ccfaefa3af510fc02bea82dcdeae01d4f",
+      "id": "cab166cc2b60303e498970504a34ae830615ce8777663a776a1f3045acdb0526",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7292",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-586-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-10",
+      "note": "co sponsor of US-HR-586-2019 (cosponsor 2019-05-10): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
+        }
+      }
+    },
+    {
+      "id": "9fd5175bcbd7572b95be896304ae56aec0ff5dfc61a0c8e72adb2510fc295358",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/41",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-41-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-27",
+      "note": "co sponsor of US-SJRES-41-2023 (cosponsor 2023-07-27): SJRES 41 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services and the Executive Officer for Immigration Review relating to \"Circumvention of Lawful Pathways\".",
+      "subjects": [
+        "Cancels the Circumvention of Lawful Pathways rule, which limited asylum based on how people came"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres41is.txt",
+          "sha256": "7220b613c5934c600ff9fb4a535a631ee46d3f228b03658c4f313b064f9a3146"
+        }
+      }
+    },
+    {
+      "id": "900ab7f2ad0defceebaa3f499d4f41122073be9eeaa20559203e9d0212cfd68f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/82",
       "date": "2022",
       "date_precision": "year",
-      "instrument_id": "US-HR-7292-2022",
+      "instrument_id": "US-HJRES-82-2022",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-30",
-      "note": "co sponsor of US-HR-7292-2022 (cosponsor 2022-03-30): HR 7292 (117th Congress): Securing American Energy and Investing in Resiliency Act.",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-HJRES-82-2022 (cosponsor 2022-04-28): HJRES 82 (117th Congress): Disapproving of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
       "subjects": [
-        "Requires all remaining offshore lease sales in the 2017–2022 program to be held by the end of 2022",
-        "Sets a deadline to issue the leases won in Lease Sale 257"
+        "Cancels the rule on credible fear screening and on asylum officers considering protection claims"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7292-2022.introduced.txt",
-          "sha256": "b97d5b1b03f1bdd880c2344d497f9b8a7e63af32990c9232ae6bc62432911e88"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hjres82ih.txt",
+          "sha256": "ee13c95ff57ee89f1ba0bc26b3535f93814eac1c9ed12bf8f7260af202d0a224"
         }
       }
     },
     {
-      "id": "3c2fec8867d1837eab4b38d502e593254b1a24ae00d015fc36603e9e9ba4dc0c",
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6947",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6947-2022",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-07",
-      "note": "co sponsor of US-HR-6947-2022 (cosponsor 2022-03-07): HR 6947 (117th Congress): Freedom from Russian Energy Enterprise and Domestic Oil Maximization Act.",
-      "subjects": [
-        "Cancels the 2021 climate executive order, which included a pause on new federal oil and gas leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:51.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6947-2022.introduced.txt",
-          "sha256": "feb5f5d00291dd62148e8402b66d7024427a7398dc763096d240de2ff3bdb535"
-        }
-      }
-    },
-    {
-      "id": "0827fddd02be70303f4fab0e7aff1f060cefae36a11f4573bdd8abb712bab67d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8176",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-8176-2022",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2022-06-22",
-      "note": "prime sponsor of US-HR-8176-2022 (introduced 2022-06-22): HR 8176 (117th Congress): Unleash American Drilling Act.",
-      "subjects": [
-        "Sets a 90-day deadline for drilling permit decisions, with automatic approval if missed"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:42:58.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8176-2022.introduced.txt",
-          "sha256": "eb479f5d5ff9220f2c5a00a54d48f3baacea49b555da34ee3581fd11479d0844"
-        }
-      }
-    },
-    {
-      "id": "050ff719ac5f7df44a7dd7384eeedbf1d700f6eda72a7186de64d0c1803e1238",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6297",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6297-2021",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2021-12-16",
-      "note": "prime sponsor of US-HR-6297-2021 (introduced 2021-12-16): HR 6297 (117th Congress): Strategically Lowering Gas Prices Act.",
-      "subjects": [
-        "Blocks most petroleum reserve sales under a president who has withdrawn land from oil and gas leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6297-2021.introduced.txt",
-          "sha256": "488a889d2b96bbf72cc341cbe7d32bc4a10e12d1504a4bf1d08bca17b7ed081e"
-        }
-      }
-    },
-    {
-      "id": "43512ea91df4ccb85442fcf21450973566aacfdcc68bd630974532f54a43c997",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7094",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7094-2022",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-15",
-      "note": "co sponsor of US-HR-7094-2022 (cosponsor 2022-03-15): HR 7094 (117th Congress): Energy Freedom Act.",
-      "subjects": [
-        "Requires at least four onshore lease sales a year in each listed state",
-        "Sets a 30-day deadline for drilling permit decisions",
-        "Bars leasing moratoria unless Congress authorizes them",
-        "Requires Gulf of Mexico lease sales if no new five-year program is approved"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:43:07.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7094-2022.introduced.txt",
-          "sha256": "5b75647678861dc951d4be97efc4d88eb95f46e53ae6675ce4e78d611d473fdc"
-        }
-      }
-    },
-    {
-      "id": "c064fa5755e8d3911f1ed296057c294ded4c5e21cd750c52b03f5e2f83652c44",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3655",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
       "date": "2024",
       "date_precision": "year",
-      "instrument_id": "US-S-3655-2024",
+      "instrument_id": "US-SJRES-94-2024",
       "act": "sponsor",
-      "motion": "prime sponsor, introduced 2024-01-24",
-      "note": "prime sponsor of US-S-3655-2024 (introduced 2024-01-24): S 3655 (118th Congress): Strategically Lowering Gas Prices Act.",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
       "subjects": [
-        "Blocks most Strategic Petroleum Reserve sales if the administration withdraws land from oil and gas leasing"
+        "cancels a rule on care of unaccompanied children"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:39:14.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3655-2024.introduced.txt",
-          "sha256": "156e93bcf2af2e3f4da10955b5577e43640473ac7fd5696e8c182bcf41044c74"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "96919386fd26344e7eeda550ec198caa296ee7bb5e149c142e19a70a3b721a3f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2824-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-S-2824-2023 (cosponsor 2023-09-14): S 2824 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
+        }
+      }
+    },
+    {
+      "id": "b5b80a09755c11efb2a452d4a05d5638de2c14bf609ffcc6115275e87bf24d31",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7725",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7725-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-16",
+      "note": "co sponsor of US-HR-7725-2022 (cosponsor 2022-05-16): HR 7725 (117th Congress): Preserving Border Integrity Act.",
+      "subjects": [
+        "Bars asylum for people who crossed another country without seeking protection available there, with narrow exceptions",
+        "Lets officials apply the safe third country bar without a formal agreement with that country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7725ih.txt",
+          "sha256": "7af9702f45e90925fb645cc3ef8f7abc42842526daa93e9ceab7d9c1bb655eff"
+        }
+      }
+    },
+    {
+      "id": "1843db895dea6730a5f35160e4de4871672175bef33030cd032d204f5e5f12a3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8943",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8943-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-21",
+      "note": "co sponsor of US-HR-8943-2022 (cosponsor 2022-10-21): HR 8943 (117th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8943ih.txt",
+          "sha256": "b2093b2ae581d7874bc8e746e4003d6818b046cd97ad26d92b8d7353b1d5dbce"
+        }
+      }
+    },
+    {
+      "id": "8f00ed6eba776e45c61a8a792f9a0472c685512b339f2bf28b59984cca97492e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4771",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-4771-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-15",
+      "note": "co sponsor of US-S-4771-2026 (cosponsor 2026-06-15): S 4771 (119th Congress): Protecting Asylum Integrity Act.",
+      "subjects": [
+        "Charges at least $100 before a credible fear interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s4771is.txt",
+          "sha256": "f64ff5c8448b5e9e4c31290c222ea7a532630a4ce7fc520cd5e747842e6dde34"
+        }
+      }
+    },
+    {
+      "id": "3e975ce9f65e0c5300c9c87df74321faec63feb0f5ea869028e83a75e3d210cd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/608",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-608-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-21",
+      "note": "co sponsor of US-SRES-608-2024 (cosponsor 2024-03-21): SRES 608 (118th Congress): A resolution denouncing the Biden Administration's immigration policies.",
+      "subjects": [
+        "Names restoring the Migrant Protection Protocols (waiting outside the country) and asylum cooperative agreements among the authorities it wants used",
+        "Says fast-track removal at the border could be expanded, and lists its use among the authorities",
+        "Urges the administration to start using the listed authorities at once"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sres608is.txt",
+          "sha256": "a26c3dec21912d46749b5c861a285e5698309c20a481be4a14514117bb61d980"
+        }
+      }
+    },
+    {
+      "id": "48973aaff795b1b28933b2469efd804dcba357723036dcd05ba75cce643dc660",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2003",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2003-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-12",
+      "note": "co sponsor of US-HR-2003-2021 (cosponsor 2021-04-12): HR 2003 (117th Congress): Secure the Southern Border Act.",
+      "subjects": [
+        "Enacts the proclamation suspending entry across the southern border outside ports of entry",
+        "Enacts the Remain in Mexico policy",
+        "Enacts the wider use of fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2003ih.txt",
+          "sha256": "d3496044826aa07fa50129f579d310b8dd06e6d37fee960f2bb60cb09a91a12a"
+        }
+      }
+    },
+    {
+      "id": "d4b1aa198a22edc84d4c322b8795d5b9d0520dc25d31c8e1f982743d343d3dc8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-14",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-14): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
+        }
+      }
+    },
+    {
+      "id": "5a46bd9b328aebacb36c6aedc06172629de37d23a6c4f658b01415256b36435c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/716",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-716-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-08",
+      "note": "co sponsor of US-S-716-2023 (cosponsor 2023-03-08): S 716 (118th Congress): Solving the Border Crisis Act.",
+      "subjects": [
+        "Requires returning people to the neighboring territory or a safe third country during their case, or detaining them",
+        "Delays the end of the existing pandemic expulsion order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s716is.xml",
+          "sha256": "57cc70ccf5e76119855b2185496718487596017e34e773116566a42b06fc1e6e"
         }
       }
     },
@@ -1045,6 +1208,275 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "9b063547d89477e0f23e4f8319c9b8511084ffb926cd8b015464d7b140a3495b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-09",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-09): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "245e0e007ba107f0e86190c522eb961f969e2df581edb43285f888702a1b5bc3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6235",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6235-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-27",
+      "note": "co sponsor of US-HR-6235-2021 (cosponsor 2021-12-27): HR 6235 (117th Congress): Strategic Production Response Act.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6235-2021.introduced.txt",
+          "sha256": "987bd2115dbea5a3b1a86d2f6f21d53e8ee8f02fb76e85ee4dc9715662eff9fa"
+        }
+      }
+    },
+    {
+      "id": "fe1717be4716bb9d67d3d6f89b79f5b4734ac6d582791ad1fe342bc6b58851cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/859",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-859-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-05-11",
+      "note": "co sponsor of US-HR-859-2021 (cosponsor 2021-05-11): HR 859 (117th Congress): Protecting American Energy Jobs Act.",
+      "subjects": [
+        "bars the President from stopping or delaying new oil, gas and coal leases and permits without Congress",
+        "cancels the climate order tied to the general leasing pause",
+        "cancels the order that restored offshore Arctic closures"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:33:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-859-2021.introduced.txt",
+          "sha256": "bfdedd00e12a38bbd5ab451f0bc7a712a44f1c47943a408a650ca44cae955495"
+        }
+      }
+    },
+    {
+      "id": "5eabb5020665029747988ba245b28364a0d2dd316e8015a2a48ad93545fd2f55",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/319",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-319-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-28",
+      "note": "co sponsor of US-S-319-2023 (cosponsor 2023-02-28): S 319 (118th Congress): POWER Act.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-319-2023.introduced.txt",
+          "sha256": "3bb9542b61de73ea23bbbcbe3f3df4e6a1899a54cf5ff07f559e2a62e9250a32"
+        }
+      }
+    },
+    {
+      "id": "8c0bd4873040450c285c046d4982933ccfaefa3af510fc02bea82dcdeae01d4f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7292",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7292-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-30",
+      "note": "co sponsor of US-HR-7292-2022 (cosponsor 2022-03-30): HR 7292 (117th Congress): Securing American Energy and Investing in Resiliency Act.",
+      "subjects": [
+        "Requires all remaining offshore lease sales in the 2017–2022 program to be held by the end of 2022",
+        "Sets a deadline to issue the leases won in Lease Sale 257"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7292-2022.introduced.txt",
+          "sha256": "b97d5b1b03f1bdd880c2344d497f9b8a7e63af32990c9232ae6bc62432911e88"
+        }
+      }
+    },
+    {
+      "id": "3c2fec8867d1837eab4b38d502e593254b1a24ae00d015fc36603e9e9ba4dc0c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6947",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6947-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-07",
+      "note": "co sponsor of US-HR-6947-2022 (cosponsor 2022-03-07): HR 6947 (117th Congress): Freedom from Russian Energy Enterprise and Domestic Oil Maximization Act.",
+      "subjects": [
+        "Cancels the 2021 climate executive order, which included a pause on new federal oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6947-2022.introduced.txt",
+          "sha256": "feb5f5d00291dd62148e8402b66d7024427a7398dc763096d240de2ff3bdb535"
+        }
+      }
+    },
+    {
+      "id": "0827fddd02be70303f4fab0e7aff1f060cefae36a11f4573bdd8abb712bab67d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8176",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8176-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-06-22",
+      "note": "prime sponsor of US-HR-8176-2022 (introduced 2022-06-22): HR 8176 (117th Congress): Unleash American Drilling Act.",
+      "subjects": [
+        "Sets a 90-day deadline for drilling permit decisions, with automatic approval if missed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8176-2022.introduced.txt",
+          "sha256": "eb479f5d5ff9220f2c5a00a54d48f3baacea49b555da34ee3581fd11479d0844"
+        }
+      }
+    },
+    {
+      "id": "050ff719ac5f7df44a7dd7384eeedbf1d700f6eda72a7186de64d0c1803e1238",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6297",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6297-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-12-16",
+      "note": "prime sponsor of US-HR-6297-2021 (introduced 2021-12-16): HR 6297 (117th Congress): Strategically Lowering Gas Prices Act.",
+      "subjects": [
+        "Blocks most petroleum reserve sales under a president who has withdrawn land from oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6297-2021.introduced.txt",
+          "sha256": "488a889d2b96bbf72cc341cbe7d32bc4a10e12d1504a4bf1d08bca17b7ed081e"
+        }
+      }
+    },
+    {
+      "id": "43512ea91df4ccb85442fcf21450973566aacfdcc68bd630974532f54a43c997",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7094",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7094-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-15",
+      "note": "co sponsor of US-HR-7094-2022 (cosponsor 2022-03-15): HR 7094 (117th Congress): Energy Freedom Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed state",
+        "Sets a 30-day deadline for drilling permit decisions",
+        "Bars leasing moratoria unless Congress authorizes them",
+        "Requires Gulf of Mexico lease sales if no new five-year program is approved"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7094-2022.introduced.txt",
+          "sha256": "5b75647678861dc951d4be97efc4d88eb95f46e53ae6675ce4e78d611d473fdc"
+        }
+      }
+    },
+    {
+      "id": "c064fa5755e8d3911f1ed296057c294ded4c5e21cd750c52b03f5e2f83652c44",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3655",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-3655-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-24",
+      "note": "prime sponsor of US-S-3655-2024 (introduced 2024-01-24): S 3655 (118th Congress): Strategically Lowering Gas Prices Act.",
+      "subjects": [
+        "Blocks most Strategic Petroleum Reserve sales if the administration withdraws land from oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3655-2024.introduced.txt",
+          "sha256": "156e93bcf2af2e3f4da10955b5577e43640473ac7fd5696e8c182bcf41044c74"
         }
       }
     }

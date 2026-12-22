@@ -878,109 +878,108 @@
       }
     },
     {
-      "id": "912b8cfbabb884ae283016f040213a0eae67589be594b82b94f11678c2635447",
+      "id": "c9d774ae0e327669fb76318d906399b9990654a3c78eba2b2aad510a957e6b5e",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-01",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-01): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
-      "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
-        }
-      }
-    },
-    {
-      "id": "b8b6b83314262df0b6d24dc1364ca7302fac6c1d9742622e2b4e466acd80ad12",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/29",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-21-2023",
+      "instrument_id": "US-HR-29-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-01-24",
-      "note": "co sponsor of US-HR-21-2023 (cosponsor 2023-01-24): HR 21 (118th Congress): Strategic Production Response Act.",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-29-2023 (cosponsor 2023-01-09): HR 29 (118th Congress): Border Safety and Security Act of 2023.",
       "subjects": [
-        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+        "Lets the Secretary bar entry of people without valid documents at a land or sea border",
+        "Requires barring their entry whenever they cannot all be detained or made to wait outside the country"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
-          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr29ih.txt",
+          "sha256": "3787a12af55ba9ac186ff2e5dcbc22e6d675bc20df906d3eaa78b638e596da82"
         }
       }
     },
     {
-      "id": "91f235b911c7ae175ac1fc2ca892d0ec72c1b0cd38795ff44cdc89de07018a2a",
+      "id": "8fb3e2a12976af62fdf7f933c6d558462df4e69f6cb2356eb435ebd1003d3369",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7304",
-      "date": "2022",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/171",
+      "date": "2024",
       "date_precision": "year",
-      "instrument_id": "US-HR-7304-2022",
+      "instrument_id": "US-HJRES-171-2024",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-30",
-      "note": "co sponsor of US-HR-7304-2022 (cosponsor 2022-03-30): HR 7304 (117th Congress): Restore Onshore Energy Production Act.",
+      "motion": "co sponsor, cosponsor 2024-07-05",
+      "note": "co sponsor of US-HJRES-171-2024 (cosponsor 2024-07-05): HJRES 171 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
       "subjects": [
-        "Orders onshore oil and gas lease sales to resume immediately",
-        "Requires at least four lease sales a year in each listed state"
+        "cancels a rule on care of unaccompanied children"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:50.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7304-2022.introduced.txt",
-          "sha256": "f1a852fc022bf9ba2cb194f18887da880611289b1dd7f03bb0bac4db9b3d1aab"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres171ih.txt",
+          "sha256": "72d0b3323b4942e0287ad335c70ca7a574781579d9b1ecc90a4c7d591cc32026"
         }
       }
     },
     {
-      "id": "a8f74a7f4975049ddab28b4e2791a93670b9428168e5985d497bf9c32552d7e9",
+      "id": "3e28b219856abb357daa196efdd3313fd9be78a24fed771c179e63496413b4d6",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6297",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/676",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-6297-2021",
+      "instrument_id": "US-HRES-676-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-12-16",
-      "note": "co sponsor of US-HR-6297-2021 (cosponsor 2021-12-16): HR 6297 (117th Congress): Strategically Lowering Gas Prices Act.",
+      "motion": "co sponsor, cosponsor 2021-09-23",
+      "note": "co sponsor of US-HRES-676-2021 (cosponsor 2021-09-23): HRES 676 (117th Congress): Expressing the sense of the House of Representatives that the migrant surge in Del Rio, Texas, must be met by the Federal Government's obligation to fully enforce our immigration laws.",
       "subjects": [
-        "Blocks most petroleum reserve sales under a president who has withdrawn land from oil and gas leasing"
+        "Urges rapid expulsion of migrants under the Title 42 public health order",
+        "Urges bringing back the Remain in Mexico policy"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:54.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:08.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6297-2021.introduced.txt",
-          "sha256": "488a889d2b96bbf72cc341cbe7d32bc4a10e12d1504a4bf1d08bca17b7ed081e"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hres676ih.txt",
+          "sha256": "0ccedcd24de86ec8ff421ca24277469eac1b8a194675e915d0590a3c69423b6e"
+        }
+      }
+    },
+    {
+      "id": "d4b1aa198a22edc84d4c322b8795d5b9d0520dc25d31c8e1f982743d343d3dc8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-14",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-14): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
         }
       }
     },
@@ -1186,6 +1185,113 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "912b8cfbabb884ae283016f040213a0eae67589be594b82b94f11678c2635447",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-01",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-01): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "b8b6b83314262df0b6d24dc1364ca7302fac6c1d9742622e2b4e466acd80ad12",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-21-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-24",
+      "note": "co sponsor of US-HR-21-2023 (cosponsor 2023-01-24): HR 21 (118th Congress): Strategic Production Response Act.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "91f235b911c7ae175ac1fc2ca892d0ec72c1b0cd38795ff44cdc89de07018a2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7304",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7304-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-30",
+      "note": "co sponsor of US-HR-7304-2022 (cosponsor 2022-03-30): HR 7304 (117th Congress): Restore Onshore Energy Production Act.",
+      "subjects": [
+        "Orders onshore oil and gas lease sales to resume immediately",
+        "Requires at least four lease sales a year in each listed state"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7304-2022.introduced.txt",
+          "sha256": "f1a852fc022bf9ba2cb194f18887da880611289b1dd7f03bb0bac4db9b3d1aab"
+        }
+      }
+    },
+    {
+      "id": "a8f74a7f4975049ddab28b4e2791a93670b9428168e5985d497bf9c32552d7e9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6297",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6297-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-16",
+      "note": "co sponsor of US-HR-6297-2021 (cosponsor 2021-12-16): HR 6297 (117th Congress): Strategically Lowering Gas Prices Act.",
+      "subjects": [
+        "Blocks most petroleum reserve sales under a president who has withdrawn land from oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6297-2021.introduced.txt",
+          "sha256": "488a889d2b96bbf72cc341cbe7d32bc4a10e12d1504a4bf1d08bca17b7ed081e"
         }
       }
     }

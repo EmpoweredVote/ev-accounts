@@ -512,6 +512,47 @@
           "sha256": "6a67cb1c674b760caca09d10a2f09338cb86304e326c0b91cf22beec96fba52c"
         }
       }
+    },
+    {
+      "id": "82eb685a6ffacf9d5e661a94d639ba366ed70b1429ec7ff66d33873198a66e11",
+      "kind": "own-words",
+      "url": "https://wordpress.thetruthtoledo.com/index.php/2025/06/12/protests-against-trump-and-immigration-issues-dominate-elgin-rogers-jr-s-town-hall/",
+      "date": "2025-06-12",
+      "date_precision": "day",
+      "passage": "I understand what’s happening, but we must act logically. We must be smart in order to fight against these arbitrary actions. What they’re doing to migrants is not only wrong, but it will also affect our economy,",
+      "note": "Quoted by a local news outlet (The Sojourner's Truth) at his Toledo town hall, answering an attendee about immigration detentions. About interior enforcement and detained migrants, not asylum at the border.",
+      "subjects": [
+        "immigration detentions of migrants (not border asylum)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:59.836Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e5af57a63f1db11a731187bcdc1d50e3c6a2f45b7353025b961ac0e5c6c4dbed",
+      "kind": "record",
+      "url": "https://ohiohouse.gov/legislation/136/hb859",
+      "date": "2026-05-12",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-859-2026",
+      "act": "other",
+      "note": "Listed as a cosponsor (not the lead sponsor) of HB 859, which would bar arrests on civil or administrative immigration warrants at schools, places of worship, health facilities, courthouses and similar places. Criminal judicial warrants are excepted. It does not deal with asylum or the border.",
+      "subjects": [
+        "immigration arrests at schools, worship and health sites (not border asylum)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:59.836Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -580,6 +621,38 @@
       ],
       "found": 3,
       "at": "2026-11-16T03:45:14.120Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "general support for the right to asylum",
+        "immigration enforcement (closest material)"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1 \"Elgin Rogers\" asylum: returned only pages about old mental hospitals; nothing on the subject",
+        "search 2 \"Elgin Rogers\" Remain in Mexico / Migrant Protection Protocols: general policy pages only; nothing on the subject",
+        "search 3 \"Elgin Rogers\" Title 42 border: pages about a different Rogers in Congress; nothing on the subject",
+        "search 4 \"Elgin Rogers\" border bill asylum 2024: congressional record and policy analyses, none naming him; nothing on the subject",
+        "search 5 \"Elgin Rogers\" immigration issues border: found a June 2025 news story of his Toledo town hall, which is the one source saved",
+        "search 6 his official site (ohiohouse.gov) asylum border: site operator not supported, ran a name-plus-site search; no asylum or border page found",
+        "https://ohiohouse.gov/members/elgin-rogers-jr/in-the-news (read; four items, none on immigration)",
+        "https://ohiohouse.gov/members/elgin-rogers-jr/legislation (read; one immigration-related bill, HB 859, cosponsored)",
+        "bill text store, OH-HB-859-2026 (read)",
+        "Ballotpedia: blocked, page returned empty: https://ballotpedia.org/Elgin_Rogers_Jr.",
+        "2026 ballot status not confirmed: Ballotpedia empty; he is a sitting House member per the official site",
+        "no campaign site found; no debate or interview video found"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:34:59.836Z",
       "by": "source-collector"
     }
   ]

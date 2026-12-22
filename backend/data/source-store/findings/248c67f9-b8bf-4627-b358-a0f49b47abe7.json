@@ -652,162 +652,148 @@
       }
     },
     {
-      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "id": "d79b22b9bf1458899ca5294a27d6b6243a0411a904a712b138d094d522ff0b1b",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7977-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-03-18",
-      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
-      "subjects": [
-        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
-        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:14.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
-          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
-        }
-      }
-    },
-    {
-      "id": "7145eb1bed7cb2fcf47edd9119da577ac9101a65239911ca008c82b5a778010d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8554",
-      "date": "2024",
-      "date_precision": "year",
-      "instrument_id": "US-HR-8554-2024",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-06-07",
-      "note": "co sponsor of US-HR-8554-2024 (cosponsor 2024-06-07): HR 8554 (118th Congress): End Polluter Welfare Act of 2024.",
-      "subjects": [
-        "ends offshore royalty relief"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:43:19.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8554-2024.introduced.txt",
-          "sha256": "dfa0556de541847369d529e429a79bbfa9bb7264a6e059951a0a1a9974300749"
-        }
-      }
-    },
-    {
-      "id": "f6de8efc76e794b409d4853f9c047533903db6952ecce3108ae89e2d5fa05cb7",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8919",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-8919-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-05-21",
-      "note": "co sponsor of US-HR-8919-2026 (cosponsor 2026-05-21): HR 8919 (119th Congress): To nullify the decision and order of the Endangered Species Committee with respect to certain oil and gas activities, and for other purposes.",
-      "subjects": [
-        "cancels the Endangered Species Committee decision on Gulf oil and gas activities",
-        "keeps endangered species requirements in force for Gulf oil and gas activities"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:38:25.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8919-2026.introduced.txt",
-          "sha256": "1d0b788141a55920378608cf65701514a7f036a14eda81c0f14909b98d1a7761"
-        }
-      }
-    },
-    {
-      "id": "c29c35315bf7a52bceafdcd9512be80cda8e6ae787467af73371e4ddf392de17",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4714",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-4714-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-07-23",
-      "note": "co sponsor of US-HR-4714-2025 (cosponsor 2025-07-23): HR 4714 (119th Congress): End Polluter Welfare Act of 2025.",
-      "subjects": [
-        "ends royalty relief for offshore leases",
-        "raises royalty rates on coal, oil and gas leases"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:32:05.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4714-2025.introduced.txt",
-          "sha256": "b8def6f40bdcb5111f3eb9d900a9e44a968097561628678cf0514aeeffe935b1"
-        }
-      }
-    },
-    {
-      "id": "41f807a32f7725f99607559de0cfe9cce61462cd9628eb5a0b5a7d38b9fb1cf3",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2886",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2886-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-04-10",
-      "note": "co sponsor of US-HR-2886-2025 (cosponsor 2025-04-10): HR 2886 (119th Congress): Defend our Coast Act.",
-      "subjects": [
-        "bans oil and gas leases off the Mid-Atlantic coast"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:38.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2886-2025.introduced.txt",
-          "sha256": "6bf1f5ff40fa31f6a95051a3892a3f084aa15cc2b8902e6bd0d0028d21b30d86"
-        }
-      }
-    },
-    {
-      "id": "9c72a4ee7029dac177cead870dc1ac4fdaf9baf310a98bcf7e908b82c315a52b",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1327",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-1327-2023",
+      "instrument_id": "US-HR-2760-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-08",
-      "note": "co sponsor of US-HR-1327-2023 (cosponsor 2023-03-08): HR 1327 (118th Congress): Defend our Coast Act.",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-04-20): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
       "subjects": [
-        "bans oil and gas leases in the Mid-Atlantic planning area"
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:40:48.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1327-2023.introduced.txt",
-          "sha256": "b15eff6d8536144d5a4a13d9e3de6be5dfe3ab59a05b8e216bc89150612eb0c0"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
         }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "0e8dfef2fc4dd5fa80a21ff079a143d49a5a3de067d455b7b4f5b76713861750",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "note": "Voted no on final passage of H.R. 2, Secure the Border Act. Title I of the bill would add a safe third country bar, a stricter credible fear interview standard, an asylum application fee of at least $50, and new asylum eligibility rules.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum eligibility rules",
+        "safe third country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:35.060Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cbdca4af1affb26941b47e4b4fa87c892d3a751a60d8604aafbc4e5f226fbdbb",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2024/roll143.xml",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2024",
+      "act": "nay",
+      "motion": "On Motion to Suspend the Rules and Pass, as Amended (End the Border Catastrophe Act)",
+      "note": "Voted no on the End the Border Catastrophe Act, which failed the two-thirds threshold. Its Title I covers asylum reform: safe third country, credible fear interviews, asylum fees and new asylum eligibility rules; other titles cover the border wall and border security.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum eligibility rules",
+        "safe third country",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:35.060Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3b82ce6c36ac3f06afd3fb0b4055112f4a369b3c0adbbf8229adde5f3488badd",
+      "kind": "own-words",
+      "url": "https://foushee.house.gov/issues/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We have a long and proud history of welcoming those from around the world who are in need of assistance and are seeking a better life, and we must ensure we have a fair immigration system that prioritizes our national security, supports our economy, and upholds our values.",
+      "note": "From her immigration issue page (page is undated; read in December 2026). General statement of support for welcoming people in need; does not mention asylum at the border by name.",
+      "subjects": [
+        "general support for the right to asylum",
+        "general support for immigrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:35.060Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1b4ac14145965cdd946d7dc84ae95dc0cd510d79c4606f32fb793b8b6de0aca1",
+      "kind": "own-words",
+      "url": "https://foushee.house.gov/media/press-releases/rep-foushees-statement-on-border-patrol-and-ice-in-north-carolina",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "passage": "I am outraged by the continued and expanding deployment of U.S. Border Patrol and ICE agents in North Carolina. Our cities are not border cities, and our state is not a war zone.",
+      "note": "Press statement in her name opposing deployment of Border Patrol and ICE agents inside North Carolina cities; about interior enforcement, not asylum claims at the border.",
+      "subjects": [
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:35.060Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1014,7 +1000,196 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "7145eb1bed7cb2fcf47edd9119da577ac9101a65239911ca008c82b5a778010d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8554",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8554-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-07",
+      "note": "co sponsor of US-HR-8554-2024 (cosponsor 2024-06-07): HR 8554 (118th Congress): End Polluter Welfare Act of 2024.",
+      "subjects": [
+        "ends offshore royalty relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:43:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8554-2024.introduced.txt",
+          "sha256": "dfa0556de541847369d529e429a79bbfa9bb7264a6e059951a0a1a9974300749"
+        }
+      }
+    },
+    {
+      "id": "f6de8efc76e794b409d4853f9c047533903db6952ecce3108ae89e2d5fa05cb7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8919",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8919-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-21",
+      "note": "co sponsor of US-HR-8919-2026 (cosponsor 2026-05-21): HR 8919 (119th Congress): To nullify the decision and order of the Endangered Species Committee with respect to certain oil and gas activities, and for other purposes.",
+      "subjects": [
+        "cancels the Endangered Species Committee decision on Gulf oil and gas activities",
+        "keeps endangered species requirements in force for Gulf oil and gas activities"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8919-2026.introduced.txt",
+          "sha256": "1d0b788141a55920378608cf65701514a7f036a14eda81c0f14909b98d1a7761"
+        }
+      }
+    },
+    {
+      "id": "c29c35315bf7a52bceafdcd9512be80cda8e6ae787467af73371e4ddf392de17",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4714",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4714-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-23",
+      "note": "co sponsor of US-HR-4714-2025 (cosponsor 2025-07-23): HR 4714 (119th Congress): End Polluter Welfare Act of 2025.",
+      "subjects": [
+        "ends royalty relief for offshore leases",
+        "raises royalty rates on coal, oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:32:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4714-2025.introduced.txt",
+          "sha256": "b8def6f40bdcb5111f3eb9d900a9e44a968097561628678cf0514aeeffe935b1"
+        }
+      }
+    },
+    {
+      "id": "41f807a32f7725f99607559de0cfe9cce61462cd9628eb5a0b5a7d38b9fb1cf3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2886",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2886-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HR-2886-2025 (cosponsor 2025-04-10): HR 2886 (119th Congress): Defend our Coast Act.",
+      "subjects": [
+        "bans oil and gas leases off the Mid-Atlantic coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2886-2025.introduced.txt",
+          "sha256": "6bf1f5ff40fa31f6a95051a3892a3f084aa15cc2b8902e6bd0d0028d21b30d86"
+        }
+      }
+    },
+    {
+      "id": "9c72a4ee7029dac177cead870dc1ac4fdaf9baf310a98bcf7e908b82c315a52b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1327",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1327-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-08",
+      "note": "co sponsor of US-HR-1327-2023 (cosponsor 2023-03-08): HR 1327 (118th Congress): Defend our Coast Act.",
+      "subjects": [
+        "bans oil and gas leases in the Mid-Atlantic planning area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1327-2023.introduced.txt",
+          "sha256": "b15eff6d8536144d5a4a13d9e3de6be5dfe3ab59a05b8e216bc89150612eb0c0"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "border agents",
+        "general support for immigrants"
+      ],
+      "places": [
+        "On the Record (0 meetings; extraction returned no appearances)",
+        "search 1 (name + asylum): returned her immigration page and press releases on interior enforcement, visas and detentions; nothing on asylum at the border",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): no result mentioned her",
+        "search 3 (Title 42 border): no result mentioned her",
+        "search 4 (border bill asylum 2024): led to a House roll call in April 2024; opened the Record page and the Clerk's roll call for H.R. 3602",
+        "search 5 (immigration issues border): her immigration page and a November 2025 statement on border agents in North Carolina; interior enforcement releases otherwise",
+        "search 6 (her official site, asylum border): the site operator returned no pages from her site; read her immigration issue page and press releases directly",
+        "her official site: https://foushee.house.gov/issues/immigration and the November 2025 statement (read in full); no asylum-specific statement found",
+        "House Clerk roll calls for H.R. 2 (2023) and H.R. 3602 (2024), and our saved bill texts",
+        "not reviewed: https://ballotpedia.org/Valerie_Foushee (fetch returned empty)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:22:35.060Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -3021,6 +3021,35 @@
       "found": 2,
       "at": "2026-11-13T01:27:26.577Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meeting files)",
+        "search 1 (name + asylum): returned only unrelated asylum court filings and the caucus page; nothing by him on asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned only general policy pages; nothing naming him",
+        "search 3 (Title 42 border): returned only general policy coverage; nothing naming him",
+        "search 4 (border bill asylum 2024): returned his bill-package and press release pages; no border or asylum bill; AB 3015 is a tribal tuition bill, not on subject",
+        "search 5 (immigration issues border): returned a June 2025 statement of the Native American caucus on federal immigration enforcement and troops, which is a caucus statement not his own words and not about asylum, so not saved",
+        "search 6 (his site asylum border): returned no pages from his site, only outside advocacy pages",
+        "his official site https://ramos.asmdc.org/ (read): news items cover tribal and other matters; nothing on asylum, border or immigration",
+        "https://nativeamericancaucus.legislature.ca.gov/newsroom/releases/20250609-caucus-stands-diversity-caucuses (read): caucus statement on federal immigration enforcement in California; off the asylum subject",
+        "not reviewed: https://ballotpedia.org/James_Ramos (fetch returned no usable text)",
+        "legislature bill pages: no asylum or border sponsorship surfaced in searches"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:32:31.504Z",
+      "by": "source-collector"
     }
   ]
 }

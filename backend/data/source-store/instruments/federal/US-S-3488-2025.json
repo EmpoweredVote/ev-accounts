@@ -1,0 +1,38 @@
+{
+  "id": "US-S-3488-2025",
+  "scope": "federal",
+  "title": "S 3488 (119th Congress): Asylum Reform and Loophole Closure Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/3488",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s3488is/html/BILLS-119s3488is.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Asylum Reform and Loophole Closure \nAct''.\nSEC. 2. MODIFICATION OF ASYLUM ELIGIBILITY.\n (a) In General.--Section 208 of the Immigration and Nationality Act \n(8 U.S.C. 1158) is amended--\n (1) in subsection (a)(2)--\n (A) in subparagraph (A)--\n (i) by striking ``if the Attorney General \n determines that'' and inserting ``if the \n Attorney General or the Secretary of Homeland \n Security determines that--'';\n (ii) by striking ``the alien may be'' and \n inserting the following:\n ``(i) the alien may be'';\n (iii) by inserting ``or the Secretary of \n Homeland Security'' before ``finds that'';\n (iv) by striking the period at the end and \n inserting ``; or''; and\n (v) adding at the end the following:\n ``(ii) the alien entered, attempted to \n enter, or arrived in the United States after \n transiting through at least one country outside \n the alien's country of nationality (or, in the \n case of an alien having no nationality, the \n country of the alien's last habitual residence) \n en route to the United States, unless the alien \n demonstrates that he or she applied for \n protection from persecution or torture in each \n such country through which the alien so \n transited, and the alien received a final \n judgement denying the alien protection in such \n country.'';\n (B) by striking subparagraphs (B) and (D);\n (C) by redesignating subparagraphs (C) and (E) as \n subparagraphs (B) and (C), respectively;\n (D) in subparagraph (B), as redesignated, by \n striking ``Subject to subparagraph (D), paragraph (1)'' \n and inserting ``Paragraph (1)''; and\n (E) in subparagraph (C), as redesignated, by \n striking ``Subparagraphs (A) and (B)'' and inserting \n ``Subparagraph (A)''.\n (b) Permanent Ineligibility for Illegal Entry or Visa Fraud.--\nSection 208(b)(2)(A) of the Immigration and Nationality Act (8 U.S.C. \n1158(b)(2)(A)) is amended--\n (1) in clause (v), by striking ``; or'' and inserting a \n semicolon;\n (2) in clause (vi), by striking the period at the end and \n inserting ``; and''; and\n (3) by adding at the end the following:\n ``(vii) the alien--\n ``(I) has committed, or attempted \n to commit, unlawful entry in violation \n of section 275; or\n ``(II) has attempted to enter or \n has obtained entry to the United States \n by a willfully false or misleading \n representation or the willful \n concealment of a material fact, \n including by attempting to obtain or \n obtaining a fraudulent visa.''.\n (c) Higher Standard for Establishing Credible Fear of \nPersecution.--Section 235(b)(1)(B)(v) of the Immigration and \nNationality Act (8 U.S.C. 1225(b)(1)(B)(v)) is amended by striking \n``there is a significant possibility'' and inserting ``it is more \nlikely than not''.\n (d) Permissible Period of Family Detention.--During expedited \nremoval or asylum proceedings under section 235 of the Immigration and \nNationality Act (8 U.S.C. 1225), a child may be detained together with \nhis or her parent for a period of not more than 180 days.",
+  "sponsors": [
+    {
+      "name": "Tom Cotton",
+      "politician_id": "0942f325-1180-4e1a-b1df-06438f1792a3",
+      "role": "prime",
+      "version": "introduced 2025-12-16"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:07.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s3488is.txt",
+      "sha256": "85b14247bef000eb1ef9d3d756df96f4a570a4102ecd60537617f3b4789e13d8"
+    }
+  }
+}

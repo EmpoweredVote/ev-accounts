@@ -165,6 +165,608 @@
       }
     },
     {
+      "id": "9dc5bb2f0d24559e277334475b399ee0891265e532c92a41b979be9d0a848e74",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/112",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-112-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-S-112-2025 (cosponsor 2025-01-16): S 112 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes it mandatory, not optional, to return people arriving by land to the neighboring country while their cases are pending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s112is.txt",
+          "sha256": "0fc9dadffd8336d701f7c4341482bb0249ddc176d16009205a215fdf2d874ea4"
+        }
+      }
+    },
+    {
+      "id": "7d81358fd427d15929d6e5627c852bf3b9e36cbc2321cc3a94993c492af22bbc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/685",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-685-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-S-685-2023 (cosponsor 2023-03-07): S 685 (118th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars asylum for people who passed through another country, unless they sought and were denied protection there or another exception applies",
+        "Raises the screening standard for a credible fear of persecution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s685is.txt",
+          "sha256": "ded53492f9428e71f2a6563dbc15a7ea02b643e8c3bd4009f019160959fb1c47"
+        }
+      }
+    },
+    {
+      "id": "9fd5175bcbd7572b95be896304ae56aec0ff5dfc61a0c8e72adb2510fc295358",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/41",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-41-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-27",
+      "note": "co sponsor of US-SJRES-41-2023 (cosponsor 2023-07-27): SJRES 41 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services and the Executive Officer for Immigration Review relating to \"Circumvention of Lawful Pathways\".",
+      "subjects": [
+        "Cancels the Circumvention of Lawful Pathways rule, which limited asylum based on how people came"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres41is.txt",
+          "sha256": "7220b613c5934c600ff9fb4a535a631ee46d3f228b03658c4f313b064f9a3146"
+        }
+      }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "96919386fd26344e7eeda550ec198caa296ee7bb5e149c142e19a70a3b721a3f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2824-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-S-2824-2023 (cosponsor 2023-09-14): S 2824 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
+        }
+      }
+    },
+    {
+      "id": "b3225d675e666cc0d316643af20c96bdd9931b5741deb9521b7722559de5aed8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4022-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-06",
+      "note": "co sponsor of US-S-4022-2022 (cosponsor 2022-04-06): S 4022 (117th Congress): A bill to codify in statute the CDC title 42 expulsion order, which suspends the right for certain aliens to enter the United States along United States land borders, until February 1, 2025.",
+      "subjects": [
+        "Keeps the Title 42 expulsion policy until February 1, 2025, so covered people cannot be admitted",
+        "Applies the policy to people without proper documents who come to ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4022pcs.txt",
+          "sha256": "3c1cc9249b44296b7bd54c92c3e8f4c6002301e08756d0c80e9848ecda08695c"
+        }
+      }
+    },
+    {
+      "id": "018d3463022926cbc4769545f69a66764434e39932143dca649c663916cf5a5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/884",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-884-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-25",
+      "note": "co sponsor of US-S-884-2021 (cosponsor 2021-03-25): S 884 (117th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Strikes the right to apply for asylum whether or not a person arrives at a port of entry",
+        "Bar for passing through other countries, with an exception where those countries had not joined the refugee or torture treaties",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s884is.xml",
+          "sha256": "e072042d34b7212a19da4157cb2111873ebb4724e5275e0cab1c6e22de9151a2"
+        }
+      }
+    },
+    {
+      "id": "9172667b003bcdcb6fcf567f0f1c8ee53dff56b5cc93d34170b94dcec8f2916f",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/2024/01/17/daines-secure-the-southern-border-stem-the-flow-of-migrants-reform-asylum-standards",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "We must secure the southern border immediately, stem the flow of migrants and reform the asylum standards.",
+      "note": "Remarks at a Senate leadership press conference, published on his official site. He says the border must be secured and asylum standards reformed.",
+      "subjects": [
+        "stricter asylum standards",
+        "asylum backlog"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "be0ec7b434293e5f9b8cb9217b40c4e845526abe136bda5b5c2aa6543f038321",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/2024/01/17/daines-secure-the-southern-border-stem-the-flow-of-migrants-reform-asylum-standards",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "So, that means there's some migrants who are going to be here 14 years before it's even determined whether their asylum claim is legitimate or not. Aside from the obvious insanity of counting on illegal immigrants to actually show up to court case that's scheduled a decade in the future, this massive flow is hurting legitimate asylum seekers.",
+      "note": "He criticises the long wait for immigration court dates and asylum decisions, and says the large flow of arrivals harms people with real asylum claims.",
+      "subjects": [
+        "asylum backlog",
+        "faster asylum decisions",
+        "hearing before a judge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "acd939366859e5b841e6202d0db3fb1f610fde4898a3cde376e9783d94efd2a4",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/2023/09/26/daines-backs-comprehensive-border-security-bill-to-end-bidens-historic-southern-border-crisis",
+      "date": "2023-09-26",
+      "date_precision": "day",
+      "passage": "Tightening asylum standards by restricting asylum to only aliens who present at ports of entry and by requiring aliens to prove they are \"more likely than not\" to qualify for their asylum claim.",
+      "note": "In his release on cosponsoring the Secure the Border Act (H.R. 2), he lists, as one of its features, limiting asylum to people who present at ports of entry and a higher first-screening standard. The release also lists the border wall, more Border Patrol agents, and limits on parole.",
+      "subjects": [
+        "asylum bar for crossing between crossings",
+        "stricter asylum interview",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68fc65fc18ead707c662d8afcbb67454a03e6bc580ff635baa461b92e95ab17d",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/2024/02/05/daines-opposes-senate-border-bill",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "Fixing this crisis demands more than the 'border never closes' policy that was negotiated. This bill also provides no guarantee that the president will enforce existing law, let alone new ones.",
+      "note": "Statement announcing a no vote on the Senate emergency supplemental bill that carried border and asylum changes. He objects to its 'border never closes' approach and to enforcement being left to the president.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "official crossings stay open"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "64a4ae980c327290a527ca6169cc30b33f4fc7c0bd0dd3cd82d7d8117d606d08",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/2022/05/20/daines-statement-on-federal-judge-blocking-bidens-attempt-to-end-title-42",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "passage": "It's outrageous that President Biden even considered rescinding Title 42 in the midst of a historic crisis at our southern border that's leaving our country wide open to an influx of illegal drugs and illegal immigrants.",
+      "note": "Statement welcoming a court order that blocked ending Title 42, the rapid-expulsion health order. He opposes ending it.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8bc0884e54e9aba0f5f996b0ed2831a914f20d1f5cc2d4097929d5b7b61af914",
+      "kind": "own-words",
+      "url": "https://www.blackburn.senate.gov/2023/5/issues/immigration/blackburn-leads-legislation-to-reinstate-“remain-in-mexico”-as-title-42-end-nears",
+      "date": "2023-05-09",
+      "date_precision": "month",
+      "passage": "Montana is a northern border state with a southern border crisis and our Montana communities continue to feel the effect of Joe Biden's wide-open southern border. We must put an end to dangerous loopholes that put Montana families at risk.",
+      "note": "His quoted statement in another senator's May 2023 release on a bill to reinstate Remain in Mexico, which he joined. The release says the bill would require people seeking asylum at the southern border to return to Mexico while their cases proceed. The exact day was not read from the page, so the date is given to the month.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "234d42709905d88d6303c604ccebbaecc48a7251187bfd3ffac89ef5f7656c23",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/2024/11/01/daines-calls-out-biden-harris-administration-for-destroying-commonsense-immigration-policies",
+      "date": "2024-11-01",
+      "date_precision": "day",
+      "passage": "Daines is a strong advocate for the border wall, Title 42 and the Remain in Mexico policy.",
+      "note": "A line in his office's release on a letter he co-signed, written about him in the third person by his office. It describes his support for the wall, Title 42 and Remain in Mexico.",
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a782a66d9a1fe47b88df9718674aeb07ecc3b1624afe4a21795fa9047eae9bb9",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/meet-steve/legislative-issues/securing-our-borders/",
+      "date": "2026-01-14",
+      "date_precision": "year",
+      "passage": "Securing our southern border is a matter of national security. The increase in illegal immigration, drug trafficking, and human smuggling is unacceptable. I will support whatever is necessary to secure our borders – including by building a border wall.",
+      "note": "Text from his official Securing Our Borders issue page. It does not mention asylum; it is a general border statement. The page is undated, so the year is the date of the latest item seen on it.",
+      "subjects": [
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "86e55856598e48df1200a75acf0df6ccc7294cf655e2cc2b508ab66cf9f4f442",
+      "kind": "record",
+      "url": "https://www.blackburn.senate.gov/2023/5/issues/immigration/blackburn-leads-legislation-to-reinstate-“remain-in-mexico”-as-title-42-end-nears",
+      "date": "2023-05-09",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "Make the Migrant Protection Protocols Mandatory Act, cosponsor",
+      "note": "Named in the lead sponsor's release as joining her bill to reinstate Remain in Mexico, requiring people seeking asylum at the southern border to return to Mexico to await their cases. Bill number not confirmed.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "96801c81423b75419307060514e8ec537472fe48330f38ce970c5c77db531b81",
+      "kind": "record",
+      "url": "https://www.daines.senate.gov/2024/02/05/daines-opposes-senate-border-bill",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Announced a no vote on the Senate emergency supplemental border funding bill",
+      "note": "His statement says he will vote no on the bill when it reaches the floor. The statement is the evidence of intent; the roll call itself was not checked.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "official crossings stay open"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:31.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "518a9fcf64c0ef386518b4b047b2c85038d4b4b85e6cc0a57f48dce3312dbdc5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "7845995975cc601a7669be95cde1804e9c8b1a17c5bbe4ed7d7222330d28373e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: yea (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "d333a4bb0b15ab1ce142bf0d94ce3b8467be0da39149b09879858732a9c82d2a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: yea (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
       "id": "febe57367052bde4006983718289c9bae81b5430aa62d06fd905328ae79918e4",
       "kind": "record",
       "url": "https://www.congress.gov/bill/117th-congress/senate-bill/76",
@@ -700,181 +1302,38 @@
           "sha256": "12faba4016dbd550f3543e122db552e9dd4baa48bcabe933217b5306cb403644"
         }
       }
-    },
-    {
-      "id": "518a9fcf64c0ef386518b4b047b2c85038d4b4b85e6cc0a57f48dce3312dbdc5",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
-      "date": "2017-02-02",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-38-2017",
-      "act": "yea",
-      "motion": "Passed Senate without amendment (Roll 43)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: yea (tally 54–45); census gate: none.",
-      "subjects": [
-        "Cancels the Stream Protection Rule issued by the surface mining office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:00.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
-          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
-        }
-      }
-    },
-    {
-      "id": "7845995975cc601a7669be95cde1804e9c8b1a17c5bbe4ed7d7222330d28373e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
-      "date": "2025-10-08",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-104-2025",
-      "act": "yea",
-      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: yea (tally 52–47); census gate: none.",
-      "subjects": [
-        "cancels the Miles City land use plan amendment"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:45:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
-          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
-        }
-      }
-    },
-    {
-      "id": "0051f8433fa1d1cda2868544af157b861fd9f20a6c944f46c4de79b155772268",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
-      "date": "2025-11-20",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-130-2025",
-      "act": "yea",
-      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: yea (tally 51–43); census gate: none.",
-      "subjects": [
-        "Cancels the federal land management plan amendment for the Buffalo Field Office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:01.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
-          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
-        }
-      }
-    },
-    {
-      "id": "f9ebe894bcc4693acc396428b78b86d2f979a2f8b9af797aaf033b9738202071",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
-      "date": "2025-10-30",
-      "date_precision": "day",
-      "instrument_id": "US-SJRES-80-2025",
-      "act": "yea",
-      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: yea (tally 52–45); census gate: none.",
-      "subjects": [
-        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:35.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
-          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
-        }
-      }
-    },
-    {
-      "id": "d333a4bb0b15ab1ce142bf0d94ce3b8467be0da39149b09879858732a9c82d2a",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
-      "date": "2025-10-08",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-105-2025",
-      "act": "yea",
-      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: yea (tally 50–45); census gate: none.",
-      "subjects": [
-        "Cancels the federal land management plan for the North Dakota Field Office"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:45:54.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
-          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
-        }
-      }
-    },
-    {
-      "id": "3a66fccae0eac5983b4ed376cb94d0f0f923764f21b7dae7499498e2b94eeb23",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
-      "date": "2025-12-04",
-      "date_precision": "day",
-      "instrument_id": "US-HJRES-131-2025",
-      "act": "yea",
-      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: yea (tally 49–45); census gate: none.",
-      "subjects": [
-        "cancels the December 2024 leasing plan for the Coastal Plain"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
-        "fetched_at": "2026-12-22T19:46:01.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
-          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
-        }
-      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum standards",
+        "asylum limited to ports of entry",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum backlog and faster decisions",
+        "border never closes provision",
+        "border wall, agents"
+      ],
+      "places": [
+        "On the Record (0 meetings; the extract found no appearances)",
+        "scope: he is a sitting senator who announced on 2026-03-04 he would not seek reelection and withdrew before the filing deadline (https://www.mtpr.org/montana-news/2026-03-04/sen-daines-wont-seek-reelection); his term runs through January 2027, so findings are kept",
+        "search 1 \"Steve Daines\" asylum: returned his Senate site pages, press releases and a news analysis; opened the Secure the Border Act and Senate border bill releases",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned a 2023 senator's release on the Make the Migrant Protection Protocols Mandatory Act naming him as a cosponsor, and his own 2024 release; opened both",
+        "search 3 Title 42 border: returned several of his 2022 releases and letters; opened the 2022-05-20 statement",
+        "search 4 border bill asylum 2024: returned his 2024-02-05 statement opposing the Senate supplemental, the SAFER at the Border Act release, and news stories; opened the 2024-02-05 statement",
+        "search 5 immigration issues border: returned his Securing Our Borders issue page and tag pages; opened the issue page",
+        "search 6 site:daines.senate.gov asylum border: returned the 2023-09-26 and 2024-01-17 releases; opened both",
+        "his official Senate site (issue page and four press releases read)",
+        "blocked: https://ballotpedia.org/Steve_Daines (403)",
+        "not reviewed: congress.gov bill pages (the votes and cosponsorships on file were not collected again; the Make the Migrant Protection Protocols Mandatory Act number was not confirmed)",
+        "not reviewed: the SAFER at the Border Act and Lankford bill text (parole and supplemental bills, only the statement on the supplemental was saved)"
+      ],
+      "found": 10,
+      "at": "2026-12-22T19:28:31.369Z",
+      "by": "source-collector"
+    }
+  ]
 }

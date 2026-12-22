@@ -138,138 +138,437 @@
       }
     },
     {
-      "id": "febe57367052bde4006983718289c9bae81b5430aa62d06fd905328ae79918e4",
+      "id": "7d81358fd427d15929d6e5627c852bf3b9e36cbc2321cc3a94993c492af22bbc",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/76",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-S-76-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-01-28",
-      "note": "co sponsor of US-S-76-2021 (cosponsor 2021-01-28): S 76 (117th Congress): POWER Act of 2021.",
-      "subjects": [
-        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
-        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:29:49.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-76-2021.introduced.txt",
-          "sha256": "193822908106ec19af4a06994a49c25c10259fe590dc7dac57923d063ae1a0c1"
-        }
-      }
-    },
-    {
-      "id": "c25fd3a2cc593b9078bf8f90c7500605ee89e16e2528ea963dbb2916c8a57261",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/319",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/685",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-S-319-2023",
+      "instrument_id": "US-S-685-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-02-09",
-      "note": "co sponsor of US-S-319-2023 (cosponsor 2023-02-09): S 319 (118th Congress): POWER Act.",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-S-685-2023 (cosponsor 2023-03-07): S 685 (118th Congress): Stopping Border Surges Act.",
       "subjects": [
-        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
-        "Bars the president from withdrawing federal land without Congress"
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars asylum for people who passed through another country, unless they sought and were denied protection there or another exception applies",
+        "Raises the screening standard for a credible fear of persecution"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:29:05.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-319-2023.introduced.txt",
-          "sha256": "3bb9542b61de73ea23bbbcbe3f3df4e6a1899a54cf5ff07f559e2a62e9250a32"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s685is.txt",
+          "sha256": "ded53492f9428e71f2a6563dbc15a7ea02b643e8c3bd4009f019160959fb1c47"
         }
       }
     },
     {
-      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "id": "4544f9f2b9cca00155a3b22f5a8e9ccc258f15bbd89155e7b8fb1c0121fe3109",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-SJRES-10-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-01-30",
-      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
-      "subjects": [
-        "Cancels the Interior Department's stream protection rule"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:28.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
-          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
-        }
-      }
-    },
-    {
-      "id": "99fc71b441fd86f2b412c8da30e1c67bb56e9ab17bf2bfa25d68f507c83f7645",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3731",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-S-3731-2022",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2022-03-02",
-      "note": "prime sponsor of US-S-3731-2022 (introduced 2022-03-02): S 3731 (117th Congress): A bill to restart oil and gas leasing and permitting on Federal land, and for other purposes.",
-      "subjects": [
-        "Requires onshore and offshore lease sales at once",
-        "Bars the President from blocking or delaying leases and permits without Congress",
-        "Rescinds the executive order section behind the leasing pause"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:34:40.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3731-2022.introduced.txt",
-          "sha256": "4ccf9df9ea4617f8c282b1a5cf68393a7bec9b8538f615552fb24b77741e944a"
-        }
-      }
-    },
-    {
-      "id": "b861342184bbd7d927733fd2eced7411b62d62c65ec589716df3cf357abe7b71",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5458",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5371",
       "date": "2026",
       "date_precision": "year",
-      "instrument_id": "US-S-5458-2026",
+      "instrument_id": "US-S-5371-2026",
       "act": "sponsor",
-      "motion": "prime sponsor, introduced 2026-09-22",
-      "note": "prime sponsor of US-S-5458-2026 (introduced 2026-09-22): S 5458 (119th Congress): Supply Relief and Domestic Production Cost Reduction Act.",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-S-5371-2026 (cosponsor 2026-09-14): S 5371 (119th Congress): Stopping Border Surges Act.",
       "subjects": [
-        "Treats applications as approved if the Secretary misses the decision deadline",
-        "Cuts federal onshore royalty rates during supply shortages"
+        "Limits asylum to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection there and were denied, or meet narrow exceptions",
+        "Raises the credible fear screening standard"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:45:23.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-5458-2026.introduced.txt",
-          "sha256": "d64beffe51f3260381be7d3190ba837ca42864041c33a6451e8cae6900c60d0f"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s5371is.txt",
+          "sha256": "8192495e1d42f8385f6d0f782b98e232828b872f6b320710ed37ddecbe7ec10e"
         }
+      }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "96919386fd26344e7eeda550ec198caa296ee7bb5e149c142e19a70a3b721a3f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2824-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-S-2824-2023 (cosponsor 2023-09-14): S 2824 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
+        }
+      }
+    },
+    {
+      "id": "47993fe568e6890359938a4df4f7f239511d40b7912d2cf2d9f2aa303809fee1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/348",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-348-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-S-348-2023 (cosponsor 2023-02-09): S 348 (118th Congress): Asylum Abuse Reduction Act.",
+      "subjects": [
+        "Bars asylum for people who reach the southern land border through another country, unless they sought and were denied protection there or another exception applies",
+        "People without documents at land ports must pass screening through an embassy or consulate before entering"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s348is.txt",
+          "sha256": "4a109503b4223d83678dc4b3c8bf81560864070602c5e31206d982aff80e791c"
+        }
+      }
+    },
+    {
+      "id": "76194b6b0ac0213cb78d0b55f6ad533c6ef77119a704e0628e9d1533058e91d3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3488",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3488-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-12-16",
+      "note": "prime sponsor of US-S-3488-2025 (introduced 2025-12-16): S 3488 (119th Congress): Asylum Reform and Loophole Closure Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country unless they sought and were denied protection in each one",
+        "Makes people who entered or tried to enter unlawfully ineligible for asylum",
+        "Raises the credible fear screening standard to more likely than not"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s3488is.txt",
+          "sha256": "85b14247bef000eb1ef9d3d756df96f4a570a4102ecd60537617f3b4789e13d8"
+        }
+      }
+    },
+    {
+      "id": "3e975ce9f65e0c5300c9c87df74321faec63feb0f5ea869028e83a75e3d210cd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/608",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-608-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-21",
+      "note": "co sponsor of US-SRES-608-2024 (cosponsor 2024-03-21): SRES 608 (118th Congress): A resolution denouncing the Biden Administration's immigration policies.",
+      "subjects": [
+        "Names restoring the Migrant Protection Protocols (waiting outside the country) and asylum cooperative agreements among the authorities it wants used",
+        "Says fast-track removal at the border could be expanded, and lists its use among the authorities",
+        "Urges the administration to start using the listed authorities at once"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sres608is.txt",
+          "sha256": "a26c3dec21912d46749b5c861a285e5698309c20a481be4a14514117bb61d980"
+        }
+      }
+    },
+    {
+      "id": "394b6280f01ad39e2932ebfcffbc786fdff1d40a7d61ac368f2d304914cbeccc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2192",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-2192-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-12-05",
+      "note": "co sponsor of US-S-2192-2017 (cosponsor 2017-12-05): S 2192 (115th Congress): SECURE Act of 2017.",
+      "subjects": [
+        "Creates a fast-track process for unaccompanied children, with removal without a further hearing if they fail a credible fear screening",
+        "Shortens the asylum filing deadline to six months after arrival"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar; operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:23:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s2192pcs.xml",
+          "sha256": "2ac2a5b4e4ea6a58ad038db578b6c4f07647086a22a3febfcdb146c8ee17d7ef"
+        }
+      }
+    },
+    {
+      "id": "7bfa726be17d1cd80b7ceb5a7bc3f4423c5a4208e7765af38c056dd64a956bfd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/884",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-884-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-24",
+      "note": "co sponsor of US-S-884-2021 (cosponsor 2021-03-24): S 884 (117th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Strikes the right to apply for asylum whether or not a person arrives at a port of entry",
+        "Bar for passing through other countries, with an exception where those countries had not joined the refugee or torture treaties",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s884is.xml",
+          "sha256": "e072042d34b7212a19da4157cb2111873ebb4724e5275e0cab1c6e22de9151a2"
+        }
+      }
+    },
+    {
+      "id": "bd34cf9a420886a45bdc20dcebaf2d876e812009567c95dff2192d13fa5b99ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1070",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1070-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-04-12",
+      "note": "prime sponsor of US-S-1070-2021 (introduced 2021-04-12): S 1070 (117th Congress): End the Border Crisis Now Act.",
+      "subjects": [
+        "Allows asylum applications only from people already lawfully admitted, which shuts out people asking at the border without admission",
+        "Bars people who were in a qualifying safe third country in the prior 180 days, unless they were denied protection there or home conditions worsened"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s1070is.xml",
+          "sha256": "5dc32f467ea08e27a2be790a60885e9cce85e2dad32e167210f3095e17a6c551"
+        }
+      }
+    },
+    {
+      "id": "17fa93baa61ecbc22cc6697bf2c4bb061a04f5ff6d2d7696907630674f49f807",
+      "kind": "own-words",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-applauds-asylum-proclamation",
+      "date": "2018-11-11",
+      "date_precision": "day",
+      "passage": "I applaud the administration’s efforts to fix our broken asylum system. Individuals with valid asylum claims should apply in their home countries or a safe third country, not by showing up at our border. We will not let anyone take advantage of America’s generosity by exploiting loopholes in our immigration system. Congress should also act to codify these common-sense reforms.",
+      "note": "Statement in his name backing a presidential proclamation on asylum for people crossing illegally; says people should apply from home or a safe third country, not at the border, and that Congress should write it into law.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "apply from home country or safe third country",
+        "asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.279Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f7dbf46c63134d8a7927468bf72d23adf09e8243e06e61fe4ab0b60c25e8b9af",
+      "kind": "own-words",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-statement-on-asylum-agreement-with-mexico",
+      "date": "2018-12-20",
+      "date_precision": "day",
+      "passage": "Today’s agreement is a positive step towards fixing our nation’s broken asylum system. I applaud the Mexican government for their cooperation in addressing issues posed by mass Central American migration. Now it’s imperative that Congress pass legislation to close asylum loopholes, secure our borders, and restore integrity to our immigration laws.",
+      "note": "Statement in his name on the announcement that asylum seekers at the southern border would return to Mexico while cases are decided; he welcomes it and asks Congress to close asylum loopholes.",
+      "subjects": [
+        "waiting in Mexico",
+        "closing asylum loopholes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.279Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "224ead90af4881974ad5adfa1f9817d3956bede5067a0f14a364dc7edb31849c",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/tom-cotton-biden-border-crisis-policies-fox-news-sunday",
+      "date": "2021-03-21",
+      "date_precision": "day",
+      "passage": "The so-called safe third country agreement with countries like Guatemala that says if you pass through a country that's not your own seeking asylum, you have to make that asylum claim in the first country you pass through. That's the international norm. Joe Biden could re-impose all three of those things this week if he wanted to.",
+      "note": "Fox News Sunday remarks quoted by Fox News; he asks for safe third country agreements, along with reviving Remain in Mexico and the public health expulsion order, which the story reports him urging.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "waiting in Mexico",
+        "Title 42 border expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.279Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0071d8fe4a65f905e7a9da9755274acf1ff29d96ebc2b6b43aecc8d4938634a4",
+      "kind": "own-words",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-solve-the-border-crisis",
+      "date": "2021-04-01",
+      "date_precision": "day",
+      "passage": "President Biden’s reversal of President Trump’s immigration policies has caused a surge of illegal migrants at our southern border who are seeking better jobs—not fleeing from harm. My bill would require migrants seeking asylum to apply for protection before making the dangerous trek to our southern border.",
+      "note": "Release on his End the Border Crisis Now Act: asylum claims in the US limited to people lawfully admitted; others must apply through the refugee program abroad, and people crossing safe third countries must apply there first.",
+      "subjects": [
+        "applying for asylum from abroad",
+        "asylum bar for passing through another country",
+        "asylum limited to lawful entrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.279Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8b2b08235f51dc0d62c04e2824a664cc6927051072653c16347afa5b828572d4",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2024/02/05/tom-cotton-opposes-pro-migration-bill-government-funded-lawyers-illegals-unchecked-aid-gaza",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "The bill gives Secretary Mayorkas the right—for the first time—to grant asylum claims (and thus American citizenship) to illegal aliens at the border without review by the immigration courts, which will be a massive pathway to rubber-stamping amnesty,",
+      "note": "Breitbart quotes his statement opposing the February 2024 bipartisan border bill; he objects to asylum grants by the Homeland Security Secretary's officers without immigration court review, work permits after an initial screening, and government-funded lawyers.",
+      "subjects": [
+        "asylum decided by officer versus judge",
+        "initial asylum screening",
+        "work permits for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.279Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4c4041d97fefdbc3142f73a9cdc90f5a3343f91ccde9ecf4c64d1257052a2de",
+      "kind": "own-words",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-enforce-stricter-asylum-standards",
+      "date": "2025-12-16",
+      "date_precision": "day",
+      "passage": "Too often asylum seekers are abusing our process by staying here indefinitely draining Arkansas taxpayer’s dollars. My bill will enforce stricter standards by closing loopholes that are frequently exploited,",
+      "note": "Release on his Asylum Reform & Loophole Closure Act: stricter asylum standard, permanent bar for anyone who entered illegally or committed visa fraud, a one-year filing deadline with no exceptions, and a bar for people who passed through a country where they could have applied unless they applied and were denied.",
+      "subjects": [
+        "stricter asylum standard",
+        "asylum bar for illegal crossing",
+        "asylum bar for passing through another country",
+        "one-year asylum filing deadline"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.279Z",
+        "method": "webfetch"
       }
     },
     {
@@ -445,7 +744,175 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "febe57367052bde4006983718289c9bae81b5430aa62d06fd905328ae79918e4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/76",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-76-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-S-76-2021 (cosponsor 2021-01-28): S 76 (117th Congress): POWER Act of 2021.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-76-2021.introduced.txt",
+          "sha256": "193822908106ec19af4a06994a49c25c10259fe590dc7dac57923d063ae1a0c1"
+        }
+      }
+    },
+    {
+      "id": "c25fd3a2cc593b9078bf8f90c7500605ee89e16e2528ea963dbb2916c8a57261",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/319",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-319-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-S-319-2023 (cosponsor 2023-02-09): S 319 (118th Congress): POWER Act.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-319-2023.introduced.txt",
+          "sha256": "3bb9542b61de73ea23bbbcbe3f3df4e6a1899a54cf5ff07f559e2a62e9250a32"
+        }
+      }
+    },
+    {
+      "id": "ce6e2f1ba7eadb660b245cb19acd80917d8bf35d1f7eb40a74f6f413383ddc38",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/10",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-SJRES-10-2017 (cosponsor 2017-01-30): SJRES 10 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule submitted by the Secretary of the Interior relating to stream protection.",
+      "subjects": [
+        "Cancels the Interior Department's stream protection rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2017.introduced.txt",
+          "sha256": "a3571aef3a43a07413e65810225dba66297a91123348d4fe599be30c0879e6fb"
+        }
+      }
+    },
+    {
+      "id": "99fc71b441fd86f2b412c8da30e1c67bb56e9ab17bf2bfa25d68f507c83f7645",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3731",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-3731-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-03-02",
+      "note": "prime sponsor of US-S-3731-2022 (introduced 2022-03-02): S 3731 (117th Congress): A bill to restart oil and gas leasing and permitting on Federal land, and for other purposes.",
+      "subjects": [
+        "Requires onshore and offshore lease sales at once",
+        "Bars the President from blocking or delaying leases and permits without Congress",
+        "Rescinds the executive order section behind the leasing pause"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3731-2022.introduced.txt",
+          "sha256": "4ccf9df9ea4617f8c282b1a5cf68393a7bec9b8538f615552fb24b77741e944a"
+        }
+      }
+    },
+    {
+      "id": "b861342184bbd7d927733fd2eced7411b62d62c65ec589716df3cf357abe7b71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5458",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5458-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-09-22",
+      "note": "prime sponsor of US-S-5458-2026 (introduced 2026-09-22): S 5458 (119th Congress): Supply Relief and Domestic Production Cost Reduction Act.",
+      "subjects": [
+        "Treats applications as approved if the Secretary misses the decision deadline",
+        "Cuts federal onshore royalty rates during supply shortages"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:45:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-5458-2026.introduced.txt",
+          "sha256": "d64beffe51f3260381be7d3190ba837ca42864041c33a6451e8cae6900c60d0f"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum standards",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "asylum bar for passing through another country",
+        "applying for asylum from abroad",
+        "Title 42 border expulsions",
+        "asylum hearing before immigration court versus officer screening",
+        "initial asylum screening and work permits"
+      ],
+      "places": [
+        "Office check: sitting senator from Arkansas; won the November 2026 general election for a new term (news report at https://www.ky3.com/2026/11/04/ap-call-republican-tom-cotton-wins-reelection-us-senate-arkansas-defeating-democrat-hallie-shoffner/)",
+        "search 1 (\"Tom Cotton\" asylum): returned his official press releases on asylum, the December 2025 bill release, 2023 news on asylum, and critic commentary; opened the official releases",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned his December 2018 statement on the Mexico agreement and a 2021 Fox News Sunday story quoting him; opened both",
+        "search 3 (Title 42 border): returned 2021-2022 interviews and a multi-senator letter and bill on keeping Title 42; one news story opened, others are interview videos not reviewed",
+        "search 4 (border bill asylum 2024): returned his February 2024 opposition to the bipartisan border bill (news story quoting his statement), June 2024 TV video page, and Congressional Record items; opened the news story and video page",
+        "search 5 (immigration issues border): returned official press releases, TV interviews, and ontheissues.org (lead only); opened the Fox story",
+        "search 6 (site:cotton.senate.gov asylum border): returned the official asylum press releases, the April 2021 End the Border Crisis Now Act release, and the December 2025 bill release; all opened",
+        "On the Record: 0 appearances for this person",
+        "official Senate site: read four press releases on asylum (2018, 2018, 2021, 2025); the June 4 2024 interview page has no transcript, not reviewed as video: https://www.cotton.senate.gov/news/videos/watch/june-4-2024-cotton-joins-america-reports",
+        "Ballotpedia: blocked: https://ballotpedia.org/Tom_Cotton (returned an empty page)",
+        "congress.gov: not opened; sponsorships on file already; bill text for S.3488-2025 on file",
+        "blocked: https://m.washingtontimes.com/news/2023/mar/1/tom-cotton-challenges-us-asylum-policy-says-new-or/ (bot check)",
+        "not reviewed: https://www.foxnews.com/media/biden-admin-must-want-to-break-their-own-record-by-allowing-even-more-illegal-immigrants-in-tom-cotton (interview video); Washington Examiner story on Title 42 and asylum (fetched, article body paywalled, only a summary line available)"
+      ],
+      "found": 6,
+      "at": "2026-12-22T19:36:42.279Z",
+      "by": "source-collector"
+    }
+  ]
 }

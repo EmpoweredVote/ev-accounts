@@ -657,55 +657,28 @@
       }
     },
     {
-      "id": "92f87b1befe89be480d6b210f01eb53414b5cb39d9d89176ec042a8b3183b547",
+      "id": "87c6fcbe2d3cf1035a2d6c49cb3fd6cf952e488e382e030476d6da4784f2cbd9",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
-      "date": "2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6349",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-7977-2026",
+      "instrument_id": "US-HR-6349-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-04-09",
-      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-04-09): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "motion": "co sponsor, cosponsor 2025-12-02",
+      "note": "co sponsor of US-HR-6349-2025 (cosponsor 2025-12-02): HR 6349 (119th Congress): Migrant Due Process Protection Act.",
       "subjects": [
-        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
-        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+        "removal hearings by video or telephone"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:08.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
-          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
-        }
-      }
-    },
-    {
-      "id": "cc0792beb59f427f4e920151274984499b4e7764f79719d7b40e18f40e335ad6",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8438",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-8438-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-08-31",
-      "note": "co sponsor of US-HR-8438-2026 (cosponsor 2026-08-31): HR 8438 (119th Congress): Wildlife Corridors and Habitat Connectivity Conservation Act of 2026.",
-      "subjects": [
-        "Withdraws federal land in designated wildlife corridors from mineral leasing, subject to existing rights"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:43:29.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8438-2026.introduced.txt",
-          "sha256": "26cb0fe0d7375f3927853312a0608019dcc2932f30876c8633bd2e94c161d03b"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6349ih.txt",
+          "sha256": "aaa487f9f9195097e1b26598d93a29818798bdb3f582d2c27c951d18f968ef03"
         }
       }
     },
@@ -851,6 +824,59 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "92f87b1befe89be480d6b210f01eb53414b5cb39d9d89176ec042a8b3183b547",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-09",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-04-09): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "cc0792beb59f427f4e920151274984499b4e7764f79719d7b40e18f40e335ad6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8438",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8438-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-08-31",
+      "note": "co sponsor of US-HR-8438-2026 (cosponsor 2026-08-31): HR 8438 (119th Congress): Wildlife Corridors and Habitat Connectivity Conservation Act of 2026.",
+      "subjects": [
+        "Withdraws federal land in designated wildlife corridors from mineral leasing, subject to existing rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8438-2026.introduced.txt",
+          "sha256": "26cb0fe0d7375f3927853312a0608019dcc2932f30876c8633bd2e94c161d03b"
         }
       }
     }

@@ -969,163 +969,202 @@
       }
     },
     {
-      "id": "f78933fc49d57bc19f3f6f1763408e9510cb25fc57ecdef82da3c592f803805f",
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6858-2022",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-03-08",
-      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-08): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
-      "subjects": [
-        "Requires at least four onshore lease sales a year in each listed State",
-        "Requires at least two Gulf of Mexico lease sales a year",
-        "Bars the President from withdrawing federal land without Congress"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:49.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
-          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
-        }
-      }
-    },
-    {
-      "id": "263c28281bd47d03a496c4da36ae0e689220c9da4ace7caefa835091dd699c0e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
       "date": "2021",
       "date_precision": "year",
-      "instrument_id": "US-HR-543-2021",
+      "instrument_id": "US-HR-6239-2021",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-02-11",
-      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-02-11): HR 543 (117th Congress): POWER Act.",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
       "subjects": [
-        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
-        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+        "Inspector General reports on border processing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:32:11.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
-          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
         }
       }
     },
     {
-      "id": "9300037fc5f7b475e6375efff40a2b41e13d88d7b51526b3612178243af8dc7c",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1121",
-      "date": "2024",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1121-2024",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-02-21",
-      "note": "co sponsor of US-HR-1121-2024 (cosponsor 2023-02-21): HR 1121 (118th Congress): Protecting American Energy Production Act.",
+      "id": "d5e07a3193f2f8c6ec11fe8d18dd96b53d8eb66eab1efbd7f6cf314c72ce412b",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-10/html/CREC-2023-05-10-pt1-PgH2178-2.htm",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "passage": "It will end catch and release. It will end the abuse of executive immigration authority. It will strengthen and streamline the asylum process.",
+      "note": "House floor speech supporting H.R. 2, listing what the bill does, including a stronger and faster asylum process; he also says the president ended the Migrant Protection Protocols and halted wall construction.",
       "subjects": [
-        "bars the president from declaring a fracking moratorium without Congress"
+        "streamlined asylum process",
+        "faster asylum decisions",
+        "waiting in Mexico",
+        "border wall"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:40:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1121-2023.introduced.txt",
-          "sha256": "52307df974a4238bc9eac7f10aaac6060e7b005d7e864dc2657e67c67361f3b5"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:13.004Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "d1acfdf1f1ebcb2b8ea2962dfc60e3561be87716fca720d687e5fdedd46a70c5",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/150",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-150-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-01-09",
-      "note": "co sponsor of US-HR-150-2023 (cosponsor 2023-01-09): HR 150 (118th Congress): Protecting American Energy Production Act.",
+      "id": "afc73d090f93ec99533526829216a7978029b6dec8febbe980cfeb091cf58086",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-10/html/CREC-2023-05-10-pt1-PgH2178-2.htm",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "passage": "It is about to get much worse, because tomorrow, title 42, one of our most powerful tools to quickly expel illegal immigrants, will expire.",
+      "note": "Floor speech calling Title 42 expulsions a powerful tool and warning that its end would worsen the border situation.",
       "subjects": [
-        "bars the president from declaring a fracking moratorium without Congress"
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:40:49.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-150-2023.introduced.txt",
-          "sha256": "2b8baf1392c5d4c9eba7a4d1fe23d2c945050ce8e291594afdee6d9f9f290987"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:13.004Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "44e88046b4f78f17c817442f06314f6fa4d81a3c5b4d7e8c016ef44c5117b86f",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8034",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-8034-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-08-31",
-      "note": "co sponsor of US-HR-8034-2026 (cosponsor 2026-08-31): HR 8034 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "id": "961c03c7c33878a584792cd206505688dfbe49ebc3419948e57dcc1348f5d46e",
+      "kind": "own-words",
+      "url": "https://kustoff.house.gov/media/press-releases/kustoff-cosponsors-pause-act",
+      "date": "2021-06-30",
+      "date_precision": "day",
+      "passage": "Title 42 has been an effective mitigation strategy to reduce the spread of COVID-19 into the United States from outside our borders. Until the pandemic is fully over, border health protections must remain in place,",
+      "note": "Statement in his name on cosponsoring H.R. 471; he says the Title 42 border health order should stay in place until the pandemic is over.",
       "subjects": [
-        "doubles the oil quantity eligible for the percentage depletion tax break"
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:27:26.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8034-2026.introduced.txt",
-          "sha256": "81709b0a616a0a0920f1b21368a8c64a95ac957a39aff67eba46c4c010c4df3e"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:13.004Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "5ebaeed66efae866ee8f58c63d3d4d852ad39af24854854d0abb9f760fcf331c",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3565",
-      "date": "2017",
-      "date_precision": "year",
-      "instrument_id": "US-HR-3565-2017",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2017-07-28",
-      "note": "co sponsor of US-HR-3565-2017 (cosponsor 2017-07-28): HR 3565 (115th Congress): Federal Land Freedom Act.",
+      "id": "3b18f3214d13a46492ade5d2a21b28c129bdafb9f9bd0f27728087fae1e9f39a",
+      "kind": "own-words",
+      "url": "https://kustoff.house.gov/media/press-releases/day-one-kustoff-surveys-border-crisis-el-paso-texas",
+      "date": "2019-07-30",
+      "date_precision": "day",
+      "passage": "I am more convinced than ever that our system is completely overwhelmed. The number of people fleeing their homes to come to the United States is staggering,",
+      "note": "Statement after a visit to the El Paso crossing and border wall; says border staff need more resources and protection. Nothing on asylum terms.",
       "subjects": [
-        "Lets states take over oil and gas leasing and permitting on available federal land",
-        "Exempts state oil and gas actions from federal environmental and other review laws"
+        "border wall, agents or troops"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:31:41.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3565-2017.introduced.txt",
-          "sha256": "5a336186da589354211ed0c6921fb873796b787f9564a4c5700c72ba5e05a90b"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:13.004Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9cd44e94331b696240d1ed28666443f59ebc09d2e60e62440bd21c869fc2a5a6",
+      "kind": "record",
+      "url": "https://kustoff.house.gov/media/press-releases/kustoff-cosponsors-pause-act",
+      "date": "2021-06-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "note": "Cosponsored the PAUSE Act, H.R. 471, which his release says would keep the Title 42 border health order that lets agents expel migrants at the southern border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:13.004Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dee363f75c88006aa030f0dc7863dc3a20e5b7c8f216a1b6f7fea524a3afaa07",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted yea on passage of H.R. 2, the Secure the Border Act, which he described in his floor speech as restarting wall construction, adding agents and streamlining the asylum process. He also voted nay on the motion to recommit (roll call 208).",
+      "subjects": [
+        "border wall, agents or troops",
+        "streamlined asylum process",
+        "waiting in Mexico",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:13.004Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fdc67de7bdd20b2a8f0958cac95e6539707aa5ecab9d31d10f305b9e58e91d63",
+      "kind": "record",
+      "url": "https://allen.house.gov/UploadedFiles/MPP_Border_Letter_to_DHS_10.13.2021.pdf",
+      "date": "2021-10-13",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Letter to the DHS Secretary urging that the Migrant Protection Protocols (Remain in Mexico) be kept and carried out",
+      "note": "One of the House members who signed a letter objecting to ending Remain in Mexico and urging DHS to carry out the policy, so asylum seekers wait in Mexico and are vetted instead of released into the country.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:13.004Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bca4b64b4df22c247d52c2798e9fef219d755d45c2efbb834d577792d925ef76",
+      "kind": "record",
+      "url": "https://webster.house.gov/2023/10/webster-requests-biden-administration-grant-asylum-to-the-romeike-family",
+      "date": "2023-10-01",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "Letter asking the administration to grant asylum to the Romeike family",
+      "note": "Listed as a co-signer of a House member letter asking the administration to grant asylum to one German family who left over a ban on homeschooling.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:13.004Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1508,7 +1547,203 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "f78933fc49d57bc19f3f6f1763408e9510cb25fc57ecdef82da3c592f803805f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-08",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-03-08): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "263c28281bd47d03a496c4da36ae0e689220c9da4ace7caefa835091dd699c0e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/543",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-543-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-11",
+      "note": "co sponsor of US-HR-543-2021 (cosponsor 2021-02-11): HR 543 (117th Congress): POWER Act.",
+      "subjects": [
+        "Bars the President from blocking or substantially delaying new oil, gas and coal leases and permits without an Act of Congress",
+        "Bars the President from withdrawing Federal land from mineral leasing without an Act of Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-543-2021.introduced.txt",
+          "sha256": "769357753fa62962ed65b084db7dfdd8721687b643b5f73b20504bfa262cf5af"
+        }
+      }
+    },
+    {
+      "id": "9300037fc5f7b475e6375efff40a2b41e13d88d7b51526b3612178243af8dc7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1121",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1121-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-21",
+      "note": "co sponsor of US-HR-1121-2024 (cosponsor 2023-02-21): HR 1121 (118th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1121-2023.introduced.txt",
+          "sha256": "52307df974a4238bc9eac7f10aaac6060e7b005d7e864dc2657e67c67361f3b5"
+        }
+      }
+    },
+    {
+      "id": "d1acfdf1f1ebcb2b8ea2962dfc60e3561be87716fca720d687e5fdedd46a70c5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/150",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-150-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-150-2023 (cosponsor 2023-01-09): HR 150 (118th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-150-2023.introduced.txt",
+          "sha256": "2b8baf1392c5d4c9eba7a4d1fe23d2c945050ce8e291594afdee6d9f9f290987"
+        }
+      }
+    },
+    {
+      "id": "44e88046b4f78f17c817442f06314f6fa4d81a3c5b4d7e8c016ef44c5117b86f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8034",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8034-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-08-31",
+      "note": "co sponsor of US-HR-8034-2026 (cosponsor 2026-08-31): HR 8034 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "subjects": [
+        "doubles the oil quantity eligible for the percentage depletion tax break"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:27:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8034-2026.introduced.txt",
+          "sha256": "81709b0a616a0a0920f1b21368a8c64a95ac957a39aff67eba46c4c010c4df3e"
+        }
+      }
+    },
+    {
+      "id": "5ebaeed66efae866ee8f58c63d3d4d852ad39af24854854d0abb9f760fcf331c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3565",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3565-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-07-28",
+      "note": "co sponsor of US-HR-3565-2017 (cosponsor 2017-07-28): HR 3565 (115th Congress): Federal Land Freedom Act.",
+      "subjects": [
+        "Lets states take over oil and gas leasing and permitting on available federal land",
+        "Exempts state oil and gas actions from federal environmental and other review laws"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3565-2017.introduced.txt",
+          "sha256": "5a336186da589354211ed0c6921fb873796b787f9564a4c5700c72ba5e05a90b"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum screening or hearing",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "Title 42 expulsions",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 'David Kustoff asylum': returned his homeland security issue page, a 2023 House member letter asking that one family be granted asylum, and third-party profile pages; no statement of his own on asylum rules",
+        "search 2 Remain in Mexico / MPP: returned a 2021 House member letter to DHS listing him as a signer, and his May 2023 floor speech; saved both",
+        "search 3 Title 42 border: returned his June 2021 release on cosponsoring H.R. 471 and his May 2023 floor speech; saved both",
+        "search 4 border bill asylum 2024: returned general House and Senate border bill pages and Congressional Record pages; nothing tying him to a 2024 asylum bill",
+        "search 5 immigration issues border: returned his office's 2019 El Paso release, immigration issue page, a news item and third-party profile pages; saved the 2019 release",
+        "search 6 official site asylum border: returned his immigration issue page and general House bill pages; his page has no asylum wording",
+        "his official House site (immigration issue page, two press releases read)",
+        "Congressional Record, 10 May 2023 floor speech (read)",
+        "House Clerk roll call 209 of 2023 on H.R. 2 (read)",
+        "Ballotpedia: blocked: https://ballotpedia.org/David_Kustoff (page came back empty); in scope instead from a Nov 2026 news report that he won re-election in the redrawn 8th district",
+        "blocked: https://justfacts.votesmart.org/public-statement/1565657/letter-to-hon-alejandro-mayorkas-us-secretary-of-homeland-security- (bot check); read the letter itself on a member site instead",
+        "congress.gov not fetched; sponsorship H.R. 6239 already on file; H.R. 471 cosponsorship taken from his own release",
+        "not reviewed: https://news.yahoo.com/u-rep-kustoff-discusses-immigration-151114923.html (Rotary talk, not on asylum terms)"
+      ],
+      "found": 8,
+      "at": "2026-12-22T19:25:13.004Z",
+      "by": "source-collector"
+    }
+  ]
 }

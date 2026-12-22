@@ -368,29 +368,106 @@
       }
     },
     {
-      "id": "6523b93df65c7f8af6b1e9427b26b6092544a5c9f2570a404e47d6808691400b",
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/26",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-26-2025",
+      "instrument_id": "US-HR-273-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-02-04",
-      "note": "co sponsor of US-HR-26-2025 (cosponsor 2025-02-04): HR 26 (119th Congress): Protecting American Energy Production Act.",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
       "subjects": [
-        "bars the president from declaring a fracking moratorium without Congress"
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-26-2025.introduced.txt",
-          "sha256": "c7075b6e386282e6c3d20480652aa8b516865e2a23368c36f63b49cbcf4ce96f"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
         }
+      }
+    },
+    {
+      "id": "93a4896f1b93f7e68d106647320e6aa298f633f22bb3abc2c72ea9513bf1ab14",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-116-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-29",
+      "note": "co sponsor of US-HR-116-2025 (cosponsor 2026-10-29): HR 116 (119th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection and were denied there, were trafficking victims, or crossed only non-treaty countries",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr116ih.txt",
+          "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
+        }
+      }
+    },
+    {
+      "id": "425fcf22e7d7aee56cb0126fb989af301db12e28b5bfa041668938b64403cd2c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8827",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-21",
+      "note": "co sponsor of US-HR-8827-2026 (cosponsor 2026-07-21): HR 8827 (119th Congress): ASSIMILATION Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country on the way",
+        "Raises the credible fear screening standard to more likely than not",
+        "Sets a $500 asylum filing fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:28:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr8827ih.xml",
+          "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
+        }
+      }
+    },
+    {
+      "id": "70a81625f08cc8170e5b39f57b903566c6030d261b82749eaa84189bb02d953c",
+      "kind": "own-words",
+      "url": "https://rulli.house.gov/2025/06/13/rulli-introduces-gambler-act-to-allocate-hundreds-of-millions-to-ice/",
+      "date": "2025-06-13",
+      "date_precision": "day",
+      "passage": "ICE needs every resource available to secure our borders and enforce our laws.",
+      "note": "From his release introducing the GAMBLER Act, which would send existing gambling excise tax revenue to ICE for enforcement, detention and deportation. It says nothing about who may ask for asylum or on what terms; it is the closest own-words item found.",
+      "subjects": [
+        "border enforcement funding",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:55.959Z",
+        "method": "webfetch"
       }
     },
     {
@@ -450,7 +527,62 @@
           "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
         }
       }
+    },
+    {
+      "id": "6523b93df65c7f8af6b1e9427b26b6092544a5c9f2570a404e47d6808691400b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/26",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-26-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-04",
+      "note": "co sponsor of US-HR-26-2025 (cosponsor 2025-02-04): HR 26 (119th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-26-2025.introduced.txt",
+          "sha256": "c7075b6e386282e6c3d20480652aa8b516865e2a23368c36f63b49cbcf4ce96f"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "hearing before a judge",
+        "border enforcement funding"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"Michael Rulli\" asylum: nothing about him, only general asylum pages",
+        "search 2 \"Michael Rulli\" Remain in Mexico / Migrant Protection Protocols: nothing about him",
+        "search 3 \"Michael Rulli\" Title 42 border: nothing about him",
+        "search 4 \"Michael Rulli\" border bill asylum 2024: nothing about him; only general 2024 border bill coverage",
+        "search 5 \"Michael Rulli\" immigration issues border: nothing about him; other members' pages only",
+        "search 6 site:rulli.house.gov asylum border: no pages from his site returned; one bill-tracker listing of a bill already on file",
+        "official site https://rulli.house.gov/ (site search for asylum and border, America First issues page, GAMBLER Act release, HALO Act release, State of the Union release): no sentence on asylum terms; found enforcement-funding statement",
+        "Ballotpedia https://ballotpedia.org/Michael_Rulli: not reviewed, the fetch returned empty",
+        "one extra news search on his name with immigration and asylum: only the GAMBLER Act coverage and a Haitian deportation remark, neither about asylum",
+        "congress.gov: not opened; sponsorships on the subject already on file"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:26:55.959Z",
+      "by": "source-collector"
+    }
+  ]
 }

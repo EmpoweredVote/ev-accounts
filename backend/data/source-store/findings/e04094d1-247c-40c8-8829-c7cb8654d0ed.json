@@ -631,108 +631,47 @@
       }
     },
     {
-      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
+      "id": "8bf9bda20b8c904672da6a391249ca9a847ce3df18a7681fd0ed3380aa6543fd",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
-      "date": "2024",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7476-2024",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-02-29",
-      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act (Roll Call 209)",
+      "note": "Voted yes on passage of H.R. 2, a border bill that includes an asylum reform title (credible fear interviews, safe third country, asylum fees).",
       "subjects": [
-        "Restarts quarterly onshore oil and gas lease sales at once",
-        "Requires at least four oil and gas lease sales a year in each listed State"
+        "asylum reform bill vote",
+        "stricter asylum interview",
+        "asylum fee"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:03.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
-          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:20:54.573Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "349f9335460bc7d09bfb2f738e241dec1ad118597b336f7b6584faf543c2a51d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/751",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-751-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-02-03",
-      "note": "co sponsor of US-HR-751-2021 (cosponsor 2021-02-03): HR 751 (117th Congress): Protecting American Energy Production Act.",
+      "id": "5aeb2158a6919edb71a776e53b197859bb019ba848a2972c410263d321365985",
+      "kind": "own-words",
+      "url": "https://mcclain.house.gov/2025/6/house-republicans-pass-bills-to-strengthen-border-security-protect-public-safety",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "House Republicans continue taking decisive action to restore the rule of law at our borders and put the safety of American citizens first,",
+      "note": "Her statement on two House border bills (DUI deportation, reports on illegal entry); general border enforcement, nothing on asylum terms.",
       "subjects": [
-        "bars the president from declaring a fracking moratorium without Congress"
+        "border security"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:43:03.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-751-2021.introduced.txt",
-          "sha256": "1ebd5983f242435a4e842ecab5410d93836642d8ff7b26cb76fd5119ccf8f3e4"
-        }
-      }
-    },
-    {
-      "id": "b70401e76df549b4fbc1adcac4a389f9dc0bcc5bfdb84f125422b391d94d25eb",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/519",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-519-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-02-04",
-      "note": "co sponsor of US-HR-519-2021 (cosponsor 2021-02-04): HR 519 (117th Congress): Safeguarding Oil and Gas Leasing and Permitting Act of 2021.",
-      "subjects": [
-        "Blocks executive moratoriums on federal oil and gas leasing or permitting unless Congress approves them"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:27.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-519-2021.introduced.txt",
-          "sha256": "9186fd890502be185708623bfae3857102f4f5d95bbc1aff9acf6bf864a7764a"
-        }
-      }
-    },
-    {
-      "id": "ff71da59a815b994de17d58583aa6ab4d4137c26416771ca8c57546fe8fe4ea7",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/520",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-520-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-02-04",
-      "note": "co sponsor of US-HR-520-2021 (cosponsor 2021-02-04): HR 520 (117th Congress): Safeguarding Coal Leasing Act of 2021.",
-      "subjects": [
-        "Blocks executive coal leasing moratoriums unless Congress approves them"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:31:53.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-520-2021.introduced.txt",
-          "sha256": "478ec658576fcaac4568cffac364d39a868267f19aaf819ea12a55fc5eeddff8"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:20:54.573Z",
+        "method": "webfetch"
       }
     },
     {
@@ -939,7 +878,142 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-29",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+        }
+      }
+    },
+    {
+      "id": "349f9335460bc7d09bfb2f738e241dec1ad118597b336f7b6584faf543c2a51d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/751",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-751-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-03",
+      "note": "co sponsor of US-HR-751-2021 (cosponsor 2021-02-03): HR 751 (117th Congress): Protecting American Energy Production Act.",
+      "subjects": [
+        "bars the president from declaring a fracking moratorium without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-751-2021.introduced.txt",
+          "sha256": "1ebd5983f242435a4e842ecab5410d93836642d8ff7b26cb76fd5119ccf8f3e4"
+        }
+      }
+    },
+    {
+      "id": "b70401e76df549b4fbc1adcac4a389f9dc0bcc5bfdb84f125422b391d94d25eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/519",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-519-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-04",
+      "note": "co sponsor of US-HR-519-2021 (cosponsor 2021-02-04): HR 519 (117th Congress): Safeguarding Oil and Gas Leasing and Permitting Act of 2021.",
+      "subjects": [
+        "Blocks executive moratoriums on federal oil and gas leasing or permitting unless Congress approves them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-519-2021.introduced.txt",
+          "sha256": "9186fd890502be185708623bfae3857102f4f5d95bbc1aff9acf6bf864a7764a"
+        }
+      }
+    },
+    {
+      "id": "ff71da59a815b994de17d58583aa6ab4d4137c26416771ca8c57546fe8fe4ea7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/520",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-520-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-04",
+      "note": "co sponsor of US-HR-520-2021 (cosponsor 2021-02-04): HR 520 (117th Congress): Safeguarding Coal Leasing Act of 2021.",
+      "subjects": [
+        "Blocks executive coal leasing moratoriums unless Congress approves them"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:31:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-520-2021.introduced.txt",
+          "sha256": "478ec658576fcaac4568cffac364d39a868267f19aaf819ea12a55fc5eeddff8"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum reform bill vote",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "stricter asylum interview",
+        "asylum fee",
+        "border security"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 asylum: returned her House press list and an advocacy group's grade card; no asylum statement in her words",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing on her, only general explainers",
+        "search 3 Title 42 border: lead to a 2021 letter on her site; that page returned 404 when fetched, so not used",
+        "search 4 border bill asylum 2024: nothing showing her sponsoring a bill; only general bill coverage",
+        "search 5 immigration issues border: her own press releases from 2021 and 2025; fetched two, only one touches the subject",
+        "search 6 site search of her official site: the site filter was ignored, nothing from her site on asylum",
+        "her official site https://mcclain.house.gov (two press releases read; no asylum passage)",
+        "House clerk roll call 209 of 11 May 2023 (H.R. 2 passage), fetched",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions (403)",
+        "not reviewed: https://mcclain.house.gov/2021/3/congresswoman-mcclain-speaks-house-floor-about-crisis-southern-border",
+        "Ballotpedia not reviewed; allowance used on the record search"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:20:54.573Z",
+      "by": "source-collector"
+    }
+  ]
 }

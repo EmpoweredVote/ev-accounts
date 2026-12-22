@@ -128,6 +128,92 @@
       }
     },
     {
+      "id": "7158014324fc5ee4f60e58c2ab55a0fde9cb0407c051b6d5822a05e7ef2e2220",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/fetterman-declares-gop-open-borders",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "Now I’m here in the Senate demanding a secure border and they won’t take yes for an answer.",
+      "note": "Statement in his name on the bipartisan border security supplemental, a package that included asylum changes; he backs it and says he wants a secure border. The statement does not describe the asylum provisions.",
+      "subjects": [
+        "bipartisan border bill",
+        "general border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:02.946Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "421f66907285159c2e7e098440c623d90f8b29f24477fe3b578219c9b1911ca3",
+      "kind": "own-words",
+      "url": "https://fetterman.senate.gov/press-releases/fetterman-statement-on-immigration-bill-vote",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "I voted yes on this bill once again because I know we must secure our border, and this bill would help do that.",
+      "note": "Official release after the Senate failed to pass the bipartisan border security bill; he says he voted yes. Same release says he rejects a choice between strong borders and a system that treats people with dignity.",
+      "subjects": [
+        "bipartisan border bill",
+        "general border security",
+        "general support for humane system"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:02.946Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "53527424248b0cc7f97265fd20c5f995bbd1a007849f59a085a57f14711d55dc",
+      "kind": "record",
+      "url": "https://fetterman.senate.gov/press-releases/fetterman-statement-on-immigration-bill-vote",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "May 2024 Senate vote on the bipartisan border security bill (failed); his office states he voted in favor",
+      "note": "His office says he voted in favor of the bipartisan border security bill when the Senate failed to pass it. Bill number not given on the page.",
+      "subjects": [
+        "bipartisan border bill",
+        "asylum standards changes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:02.946Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6c0f8c92d5487a4ba8b6310fa143cc1c4bbf34384a62a1f5f63e2aa03e37e438",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/politics/john-fetterman-laken-riley-bill-immigration-20250107.html",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "ICE reported tens of thousands of migrants with criminal records — homicide or sexual assault,” Fetterman posted on X Tuesday. “425,000 have criminal records in total and should be deported. I support a secure border. I support a legal path for Dreamers. I support the Laken Riley Act.",
+      "note": "Post on X quoted by the Philadelphia Inquirer when he cosponsored the Laken Riley Act. Speaks of deporting migrants with criminal records, a secure border and a legal path for Dreamers; not about asylum terms directly.",
+      "subjects": [
+        "general border security",
+        "detention of migrants accused of crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:02.946Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
       "kind": "record",
       "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
@@ -267,6 +353,33 @@
       ],
       "found": 2,
       "at": "2026-12-03T00:47:12.629Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum bill tightening standards",
+        "waiting in Mexico",
+        "Title 42 pause on claims",
+        "asylum detention",
+        "border security general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"John Fetterman\" asylum': only hospital stories, nothing on the subject",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only background pages and a committee hearing listing; no statement by him on the policy",
+        "search 3 Title 42 border: 2022 campaign-era news reporting he wanted Title 42 kept until a full plan existed (reporter paraphrase only, no direct quote fetched); plus his own Feb 2024 release",
+        "search 4 border bill asylum 2024: his two official statements on the bipartisan border bill and Laken Riley Act cosponsor stories",
+        "search 5 immigration issues border: mostly news outlets quoting him on border security in general; no asylum-specific passage",
+        "search 6 official site asylum border: returned his Senate site's two border-bill statements; no dedicated asylum page found",
+        "his official Senate site (two releases read)",
+        "news story from the Philadelphia paper on the Laken Riley Act cosponsorship (read)",
+        "not reviewed: https://www.congress.gov/bill/118th-congress/senate-bill/4361 (blocked by a bot check)",
+        "Ballotpedia not fetched (allowance used on primary sources)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:21:02.946Z",
       "by": "source-collector"
     }
   ]

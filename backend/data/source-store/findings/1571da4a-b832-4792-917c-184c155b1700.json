@@ -3235,6 +3235,26 @@
           "sha256": "4af390cb0a133047d4d741541c3199ece3d024bc9caf51ffaeabef109f930834"
         }
       }
+    },
+    {
+      "id": "ffa0c95bf0e8e96bc1e9d923794a87266bdcc4dff82640db4b8610ef9d616878",
+      "kind": "own-words",
+      "url": "https://sd29.senate.ca.gov/news/reyes-issues-statement-violent-border-patrol-attacks-san-bernardino-residents-over-weekend",
+      "date": "2025-08-18",
+      "date_precision": "day",
+      "passage": "I am outraged by the violent attack that took place on San Bernardino community members this weekend, and demand that CPB and Department of Homeland Security (DHS) provide evidence supporting claims of assault on a federal agent.",
+      "note": "Her office's statement about federal Border Patrol agents' actions against residents in San Bernardino. It concerns agents' conduct inland, not who may ask for asylum at the border; saved only because nothing closer exists.",
+      "subjects": [
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:32:05.428Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3263,6 +3283,37 @@
       "found": 1,
       "at": "2026-10-28T15:59:36.896Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "asylum after illegal crossing",
+        "border agents",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: no meetings found for this person",
+        "search 1 (name + asylum): nothing about this person; only general asylum pages",
+        "search 2 (name + Remain in Mexico / MPP): nothing about this person",
+        "search 3 (name + Title 42 border): nothing about this person",
+        "search 4 (name + border bill asylum 2024): nothing about this person; only federal bill coverage",
+        "search 5 (name + immigration issues border): nothing about this person; only general border news",
+        "search 6 (her Senate site + asylum border): no results on asylum; site search for 'asylum' and 'Remain in Mexico' empty; 'border' returned one statement (saved); 'immigration' returned courthouse-arrest and legal-help pages, which are about interior enforcement, not the subject",
+        "official Senate District 29 site (https://sd29.senate.ca.gov/) home page, biography and news list read; she is a sitting state senator elected 2024",
+        "Ballotpedia: page fetch returned no usable text",
+        "old Assembly site (https://a47.asmdc.org) redirects to another member; not useful",
+        "extra news search on her name + asylum resolution/bill: no asylum-specific measure by her found; SB 873 concerns civil arrests at courthouses, off the subject",
+        "not reviewed: https://sd29.senate.ca.gov/node/363 (video page, no text; SJR 8 topic unknown)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:32:05.428Z",
+      "by": "source-collector"
     }
   ]
 }

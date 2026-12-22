@@ -143,6 +143,89 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "f30f6f24add71a9d56a7af83499cc2dab9d7cc2a0689db19501167eca26f30a2",
+      "kind": "own-words",
+      "url": "https://www.kxxv.com/news/local-news/in-your-neighborhood/brazos-county/college-station/abbott-endorses-aggie-candidate-for-texas-house-rep",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "As a proud Republican and Texan, I’m deeply committed to securing our border, to providing permanent tax relief, and defending the family values that are the backbone of our great state.",
+      "note": "Quoted by a local TV station at a campaign event, general statement of commitment to securing the border; says nothing on who may ask for asylum or on what terms.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:33.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3197b1099e3b5993dc494ecc718365f11f04b1587f3715859a25a5a60c203f64",
+      "kind": "own-words",
+      "url": "https://dysonfortexas.com/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Paul is committed to addressing the crisis at our border with decisive action, prioritizing the safety and well-being of Texans.",
+      "note": "Campaign issues page, border security section, written in the third person on the campaign's behalf; speaks of unauthorized crossings and state action, not asylum procedure.",
+      "subjects": [
+        "border security general",
+        "unauthorized crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:33.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3cfd8a6ad134be9ffae7d0c2aa305a1cfb35756234182c94bc4b680f0e683a72",
+      "kind": "own-words",
+      "url": "https://dysonfortexas.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I’m also working to secure our border, give law enforcement the resources they need, protect children from human trafficking and online predators, and put strong safeguards in place against the dangerous misuse of AI.",
+      "note": "Campaign home page statement in his name; one line on working to secure the border, nothing on asylum.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:33.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4f88fafca2f29a02907847e2e9976ebcf4f86ccc953f325447fcdffecebfbf66",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HR53",
+      "date": "2024-12-17",
+      "date_precision": "day",
+      "instrument_id": "TX-HR-53-2025",
+      "act": "author",
+      "note": "Authored a House resolution urging Congress to reimburse Texas for costs of Operation Lone Star, the state border security effort; filed 12/17/2024 and referred to committee 02/19/2025, still in committee at last check.",
+      "subjects": [
+        "state border security funding",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:33.055Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -205,6 +288,37 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "state border security funding"
+      ],
+      "places": [
+        "On the Record (0 meetings; no appearances on file)",
+        "search 1 \"Paul Dyson\" asylum: returned only a legislative directory profile naming him as the District 14 state representative; nothing on asylum",
+        "search 2 \"Paul Dyson\" Remain in Mexico / Migrant Protection Protocols: no page naming him; general policy pages only",
+        "search 3 \"Paul Dyson\" Title 42 border: no page naming him; general policy pages only",
+        "search 4 \"Paul Dyson\" border bill asylum 2024: returned UK Parliament bill pages and a US federal bill analysis, none about him",
+        "search 5 \"Paul Dyson\" immigration issues border (Texas House): found his Ballotpedia page, a legislative tracker, and a local news story quoting him on border security",
+        "search 6 site:dysonfortexas.com asylum border: search engine returned nothing from that site; read the campaign site home page and issues page directly instead, border security language only, no mention of asylum",
+        "campaign site https://dysonfortexas.com and https://dysonfortexas.com/issues/ (read)",
+        "Texas Legislature Online history page for HR 53 (https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HR53), author confirmed",
+        "bill-text copy of HR 53 not available (multiple sessions share the number); used the Legislature's history page for the caption",
+        "news story, KXXV, February 2024, quotes him on securing the border",
+        "not reviewed: https://ballotpedia.org/Paul_Dyson (fetch returned empty); election status taken from search result only: general-election candidate for House District 14 on Nov 3 2026",
+        "official state House member page: not separately opened"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:30:33.055Z",
+      "by": "source-collector"
     }
   ]
 }

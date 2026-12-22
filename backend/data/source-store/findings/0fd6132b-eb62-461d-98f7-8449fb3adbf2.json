@@ -649,164 +649,147 @@
       }
     },
     {
-      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
+      "id": "78fc6cca52df3950bf041d398563fa392d952411abb39275d1b83fee2ad2cfba",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/171",
       "date": "2024",
       "date_precision": "year",
-      "instrument_id": "US-HR-7476-2024",
+      "instrument_id": "US-HJRES-171-2024",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2024-02-29",
-      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "motion": "co sponsor, cosponsor 2024-06-27",
+      "note": "co sponsor of US-HJRES-171-2024 (cosponsor 2024-06-27): HJRES 171 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
       "subjects": [
-        "Restarts quarterly onshore oil and gas lease sales at once",
-        "Requires at least four oil and gas lease sales a year in each listed State"
+        "cancels a rule on care of unaccompanied children"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
-          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres171ih.txt",
+          "sha256": "72d0b3323b4942e0287ad335c70ca7a574781579d9b1ecc90a4c7d591cc32026"
         }
       }
     },
     {
-      "id": "97b0da66923d630a73e4db2b438e7e14e79c6f0a7694dd660d83683b830f0fcd",
+      "id": "4eba3a724529c58437e146f61d463b12404b0aca08d69253f78c64d19ec65dac",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/597",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-356-2023",
+      "instrument_id": "US-HR-597-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-01-20",
-      "note": "co sponsor of US-HR-356-2023 (cosponsor 2023-01-20): HR 356 (118th Congress): Unleashing American Energy Act.",
+      "motion": "co sponsor, cosponsor 2023-01-27",
+      "note": "co sponsor of US-HR-597-2023 (cosponsor 2023-01-27): HR 597 (118th Congress): Stop the Cartels Act.",
       "subjects": [
-        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
-        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
+        "Raises the credible fear screening standard to more likely than not",
+        "Bars asylum for people inadmissible on most grounds, leaving in place the paragraph (6) ground that covers entry between ports",
+        "Bars nationals or residents of Central American countries with a refugee processing center, and of countries bordering them other than Mexico"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:26:03.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:10.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
-          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr597ih.txt",
+          "sha256": "d258488a61a2aa4951cbd839632da6b82cee2b35c6fe41967d69871cdef039e6"
         }
       }
     },
     {
-      "id": "63eb7ebe8a3605580685c26175342827db576e3e3f3cfee5d61fa0c621e75f65",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5616",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5616-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-09-21",
-      "note": "co sponsor of US-HR-5616-2023 (cosponsor 2023-09-21): HR 5616 (118th Congress): BRIDGE Production Act of 2023.",
+      "id": "62c1c3d4ab4187fd887472d81ae8b3d36582130f14922fd10013e923fe8aa2a5",
+      "kind": "own-words",
+      "url": "https://ezell.house.gov/news/documentsingle.aspx?DocumentID=386",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "passage": "Once migrants cross the border, Secretary Mayorkas’s catch-and-release policies allow them to remain in the United States for an average of four years pending an immigration hearing.",
+      "note": "From his op-ed (first run in a Mississippi news outlet, posted on his House site) backing impeachment of the Homeland Security Secretary. He criticizes release of migrants into the country while they wait for an immigration hearing, and also criticizes unfinished border wall, welded-open gates, closed checkpoints and fewer detention beds.",
       "subjects": [
-        "Requires at least four Gulf oil and gas lease sales in two years",
-        "Lets the Secretary waive planning steps that would delay a sale"
+        "release pending immigration hearing",
+        "border wall, agents or troops",
+        "detention beds"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:37:15.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5616-2023.introduced.txt",
-          "sha256": "2769544c95bf7d3c9c9b37430424e00976202f1cc463c5226d43910231ddf9ab"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:31.654Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "ea3d90af973f4a83a51dce929f778de0d4f3682018092ca9cc8e3946c6e39132",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3061",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-3061-2025",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-04-29",
-      "note": "prime sponsor of US-HR-3061-2025 (introduced 2025-04-29): HR 3061 (119th Congress): BRIDGE Production Act of 2025.",
+      "id": "ee8ca5f1977a4fb5e0fc5a30fb692b63d5ea97f8c69a91cff30a68bfa5effe8e",
+      "kind": "own-words",
+      "url": "https://ezell.house.gov/news/documentsingle.aspx?DocumentID=311",
+      "date": "2023-09-29",
+      "date_precision": "day",
+      "passage": "It also would have forced the Biden Administration to finally secure our southern border.",
+      "note": "His floor-time statement on H.R. 5525, the Spending Reduction and Border Security Act, a stopgap spending bill with border provisions that he voted for. He describes it as a way to secure the southern border; he does not mention asylum terms.",
       "subjects": [
-        "requires at least 26 offshore lease sales in ten years",
-        "requires future leasing programs to offer at least 15 sales"
+        "border wall, agents or troops",
+        "general border enforcement"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:25:46.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3061-2025.introduced.txt",
-          "sha256": "25593e35fb42d9e97a8a15a5f8e641ce7931f445175f0a1624764e5315bfd69d"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:31.654Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "6995a713eb7377a5230771a838d653dd1985c8f6d79af444387c217f42cfc063",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/62",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HJRES-62-2025",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-02-26",
-      "note": "prime sponsor of US-HJRES-62-2025 (introduced 2025-02-26): HJRES 62 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\".",
+      "id": "9a202df7e7a5d49c08abd60829d1bc31086c591e848235adf008bb5b10195299",
+      "kind": "own-words",
+      "url": "https://homeland.house.gov/2023/11/27/rep-ezell-on-the-border-crisis-the-staggering-price-tag-is-undermining-the-mission-of-law-enforcement/",
+      "date": "2023-11-27",
+      "date_precision": "day",
+      "passage": "The unprecedented flood of more than six million illegal aliens across the Southwest border since Joe Biden and Department of Homeland Security (DHS) Secretary Alejandro Mayorkas took office has stretched many law enforcement agencies to their breaking points.",
+      "note": "Excerpt of his Townhall op-ed as reproduced in a House Homeland Security Committee release. It is about border crossings straining local law enforcement; nothing on asylum terms.",
       "subjects": [
-        "cancels an offshore energy agency rule on protecting marine archaeological resources"
+        "border wall, agents or troops",
+        "general border enforcement"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:46:15.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-62-2025.introduced.txt",
-          "sha256": "63556ef89fbc606f8639848688427a34130242a1d2e66a0f5cf4a52bbe63d090"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:31.654Z",
+        "method": "webfetch"
       }
     },
     {
-      "id": "f0186cad1d8319acc0355a928eecaab1a7784ba3db8a819213663f6ac391e1af",
+      "id": "1227a5415be9ec09a4e9cd948ca68b1849994452978e51a3572bc86591e515c4",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6008",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6008-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-10-20",
-      "note": "co sponsor of US-HR-6008-2023 (cosponsor 2023-10-20): HR 6008 (118th Congress): R.I.C.E.’s Whale Act.",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2, Secure the Border Act of 2023",
+      "note": "He voted yea on House passage (219-213). The engrossed bill has a Title I on asylum reform and border protection, including sections on asylum eligibility, asylum fees, rules for determining eligibility, and notice of frivolous applications, and a title on immigration parole reform.",
       "subjects": [
-        "Treats compliance with the 2020 Biological Opinion as meeting federal environmental laws for Gulf oil and gas activity",
-        "Bars use of the Rice's whale agreement and notice in offshore leasing"
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "parole limits",
+        "border wall, agents or troops"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:42:17.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6008-2023.introduced.txt",
-          "sha256": "ba1bfa72be0ac7c7d4014ae5bca1aead924e9e8fbee41ca9c28d9d2ac9330a1d"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:31.654Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1013,7 +996,201 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "39c6651c118d1ab48fce29e75df097967efa7170f9f2a40913eb5222cf8a980e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7476",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7476-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-29",
+      "note": "co sponsor of US-HR-7476-2024 (cosponsor 2024-02-29): HR 7476 (118th Congress): Countering Communist China Act.",
+      "subjects": [
+        "Restarts quarterly onshore oil and gas lease sales at once",
+        "Requires at least four oil and gas lease sales a year in each listed State"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7476-2024.introduced.txt",
+          "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
+        }
+      }
+    },
+    {
+      "id": "97b0da66923d630a73e4db2b438e7e14e79c6f0a7694dd660d83683b830f0fcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/356",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-356-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-20",
+      "note": "co sponsor of US-HR-356-2023 (cosponsor 2023-01-20): HR 356 (118th Congress): Unleashing American Energy Act.",
+      "subjects": [
+        "Requires at least two Gulf oil and gas lease sales a year, with a parallel requirement for offshore Alaska",
+        "Bars the President from unreasonably pausing or delaying offshore leasing without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-356-2023.introduced.txt",
+          "sha256": "7832a54a9368d4d8fbcb3691b17b9d1a815e3192f2afbff888115df1307dc276"
+        }
+      }
+    },
+    {
+      "id": "63eb7ebe8a3605580685c26175342827db576e3e3f3cfee5d61fa0c621e75f65",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5616",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5616-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-21",
+      "note": "co sponsor of US-HR-5616-2023 (cosponsor 2023-09-21): HR 5616 (118th Congress): BRIDGE Production Act of 2023.",
+      "subjects": [
+        "Requires at least four Gulf oil and gas lease sales in two years",
+        "Lets the Secretary waive planning steps that would delay a sale"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5616-2023.introduced.txt",
+          "sha256": "2769544c95bf7d3c9c9b37430424e00976202f1cc463c5226d43910231ddf9ab"
+        }
+      }
+    },
+    {
+      "id": "ea3d90af973f4a83a51dce929f778de0d4f3682018092ca9cc8e3946c6e39132",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3061",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3061-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-04-29",
+      "note": "prime sponsor of US-HR-3061-2025 (introduced 2025-04-29): HR 3061 (119th Congress): BRIDGE Production Act of 2025.",
+      "subjects": [
+        "requires at least 26 offshore lease sales in ten years",
+        "requires future leasing programs to offer at least 15 sales"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3061-2025.introduced.txt",
+          "sha256": "25593e35fb42d9e97a8a15a5f8e641ce7931f445175f0a1624764e5315bfd69d"
+        }
+      }
+    },
+    {
+      "id": "6995a713eb7377a5230771a838d653dd1985c8f6d79af444387c217f42cfc063",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/62",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-62-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-26",
+      "note": "prime sponsor of US-HJRES-62-2025 (introduced 2025-02-26): HJRES 62 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\".",
+      "subjects": [
+        "cancels an offshore energy agency rule on protecting marine archaeological resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-62-2025.introduced.txt",
+          "sha256": "63556ef89fbc606f8639848688427a34130242a1d2e66a0f5cf4a52bbe63d090"
+        }
+      }
+    },
+    {
+      "id": "f0186cad1d8319acc0355a928eecaab1a7784ba3db8a819213663f6ac391e1af",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6008",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6008-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-20",
+      "note": "co sponsor of US-HR-6008-2023 (cosponsor 2023-10-20): HR 6008 (118th Congress): R.I.C.E.’s Whale Act.",
+      "subjects": [
+        "Treats compliance with the 2020 Biological Opinion as meeting federal environmental laws for Gulf oil and gas activity",
+        "Bars use of the Rice's whale agreement and notice in offshore leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6008-2023.introduced.txt",
+          "sha256": "ba1bfa72be0ac7c7d4014ae5bca1aead924e9e8fbee41ca9c28d9d2ac9330a1d"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims",
+        "release pending immigration hearing",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "search 1 (name + asylum): nothing about him; results were general asylum stories",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming him; general policy pages only",
+        "search 3 (name + Title 42 border): nothing naming him; general Title 42 pages from others",
+        "search 4 (name + border bill asylum 2024): only a roll-call list and general 2024 border bill coverage; nothing in his words",
+        "search 5 (name + immigration issues border): found a House Homeland Security Committee release quoting his Townhall op-ed on border costs to law enforcement",
+        "search 6 (site search of his official site, asylum border): search operator returned no pages from his site; read his site directly instead",
+        "On the Record: 0 meetings",
+        "his official House site: issue listing for Immigration & Border Security read, and statements 386, 311, 369, 220, 253, 1985 opened; no passage on who may seek asylum or on what terms",
+        "his official House site: site search page for asylum did not filter results; direct issue page path /issues/immigration returned 404",
+        "https://homeland.house.gov/2023/11/27/rep-ezell-on-the-border-crisis-the-staggering-price-tag-is-undermining-the-mission-of-law-enforcement/ (committee release, read)",
+        "House Clerk roll call 209 of 2023 (H.R. 2 passage) read; bill text from the saved copy",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Mike_Ezell (fetch returned empty page)",
+        "congress.gov sponsorship pages: not reviewed; the two sponsorships already on file were not re-collected",
+        "no debate or interview video found or reviewed"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:25:31.654Z",
+      "by": "source-collector"
+    }
+  ]
 }

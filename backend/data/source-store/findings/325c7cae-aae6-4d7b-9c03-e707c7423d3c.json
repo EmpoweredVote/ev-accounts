@@ -774,189 +774,57 @@
       }
     },
     {
-      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "id": "1daa09e65daf14a315cd51248ad60c24ee5b9032b605b85a8438cba8985e32e8",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7977-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-03-18",
-      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
-      "subjects": [
-        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
-        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:33:14.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
-          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
-        }
-      }
-    },
-    {
-      "id": "e53b22521dbaa21c6092df1c28a1926dd2fefad3c03447eeb391d2d3d40f52b1",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1050",
-      "date": "2019",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1050-2019",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2019-02-07",
-      "note": "co sponsor of US-HR-1050-2019 (cosponsor 2019-02-07): HR 1050 (116th Congress): ANTIQUITIES Act.",
-      "subjects": [
-        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:35:37.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1050-2019.introduced.txt",
-          "sha256": "3f9615c43b89881377e601b9e930c7bbd488446711eb2d67e627421de5509115"
-        }
-      }
-    },
-    {
-      "id": "9c592506dd575dc6ed631e4e57e8048aae54bfbca7ff14ed4abbd39019781df4",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3377",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3599",
       "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-3377-2023",
+      "instrument_id": "US-HR-3599-2023",
       "act": "sponsor",
-      "motion": "prime sponsor, introduced 2023-05-16",
-      "note": "prime sponsor of US-HR-3377-2023 (introduced 2023-05-16): HR 3377 (118th Congress): End Speculative Oil and Gas Leasing Act of 2023.",
+      "motion": "co sponsor, cosponsor 2023-06-13",
+      "note": "co sponsor of US-HR-3599-2023 (cosponsor 2023-06-13): HR 3599 (118th Congress): DIGNIDAD (Dignity) Act of 2023.",
       "subjects": [
-        "bars oil and gas leasing on federal land with low or no development potential",
-        "bars leasing until the land's oil and gas potential has been assessed"
+        "Has asylum officers decide claims, with only complex or uncertain cases going to a judge",
+        "Sends people denied by officers to fast-track removal",
+        "Sets up asylum pre-screening centers in the Western Hemisphere"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:25:53.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3377-2023.introduced.txt",
-          "sha256": "31c363ee9be2f562773ff230b60e6fe49577c2190fea52751699c2171c9bfb07"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3599ih.xml",
+          "sha256": "1f9f71b5cbf6a4b9866d75100c4a357d7c9abc33fdd0a7da246e69391d0da14e"
         }
       }
     },
     {
-      "id": "7949fbad85271376840b1b229c50439690933d0f89d1d79b21c428aec2391c5e",
+      "id": "4e23ef5c386f06a06e6ada82efa8549583ea5752f4a7b5b976ae915e5627b625",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1597",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-1597-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-03-03",
-      "note": "co sponsor of US-HR-1597-2021 (cosponsor 2021-03-03): HR 1597 (117th Congress): Southern Nevada Economic Development and Conservation Act.",
-      "subjects": [
-        "withdraws the new Special Management Areas from mineral leasing",
-        "withdraws off-highway vehicle recreation areas from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:40:40.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1597-2021.introduced.txt",
-          "sha256": "d5976023510af6a88682148973de25ed468479c86b5b6b37a7498a3cc7f726e7"
-        }
-      }
-    },
-    {
-      "id": "0b1d97284dc8823d147992183809a5ead215337bb4384b7f336cc9db7e6cb79e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2134",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
       "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-HR-2134-2025",
+      "instrument_id": "US-HR-4393-2025",
       "act": "sponsor",
-      "motion": "prime sponsor, introduced 2025-03-14",
-      "note": "prime sponsor of US-HR-2134-2025 (introduced 2025-03-14): HR 2134 (119th Congress): Southern Nevada Economic Development and Conservation Act.",
+      "motion": "co sponsor, cosponsor 2025-07-15",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2025-07-15): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
       "subjects": [
-        "Withdraws Special Management Areas from mineral leasing",
-        "Withdraws off-highway vehicle recreation areas from mineral leasing"
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:25:15.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2134-2025.introduced.txt",
-          "sha256": "07cd4d78bd92a67981677ed019dd49243a9ac560b8ba50cd6ac85c929a8944e5"
-        }
-      }
-    },
-    {
-      "id": "65409e524c37b3a90d76d8ba2dc69e461dbefe30af046703b4b7d4622f129d26",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2986",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-2986-2021",
-      "act": "sponsor",
-      "motion": "prime sponsor, introduced 2021-05-04",
-      "note": "prime sponsor of US-HR-2986-2021 (introduced 2021-05-04): HR 2986 (117th Congress): End Speculative Oil and Gas Leasing Act of 2021.",
-      "subjects": [
-        "Bars leasing federal land with low or no oil and gas potential, with narrow exceptions",
-        "Bars leasing until the development scenario for the land is updated"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:25:45.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2986-2021.introduced.txt",
-          "sha256": "b4316b0c8021c080192d300818241048cd3846fc7cf90478460b5c933c141253"
-        }
-      }
-    },
-    {
-      "id": "3e1ccabd86b37a5c0b8d1c51a18599f3a16a8be82a70a1b7226a3de68cc15888",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6216",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6216-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-11-03",
-      "note": "co sponsor of US-HR-6216-2023 (cosponsor 2023-11-03): HR 6216 (118th Congress): Promoting National Security and Preserving Access to Public Land in Southern Nevada Act of 2023.",
-      "subjects": [
-        "withdraws the new wilderness area from mineral leasing"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:42:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6216-2023.introduced.txt",
-          "sha256": "088472277d3f7b1a5477a4bd050d9a7c5a351308d7205dc40ef2356986c9a791"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
         }
       }
     },
@@ -1309,6 +1177,193 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bf8adca64d2c446636939e775323a6006cc5d1e5b4cbc1cee8d5608d7792c5c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7977",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7977-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-18",
+      "note": "co sponsor of US-HR-7977-2026 (cosponsor 2026-03-18): HR 7977 (119th Congress): Energy Bills Relief Act.",
+      "subjects": [
+        "Blocks onshore coal and drilling permits unless a wind or solar approval was issued in the prior 120 days",
+        "Blocks offshore drilling permits unless a similar offshore wind approval was issued in the prior 120 days"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7977-2026.introduced.txt",
+          "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
+        }
+      }
+    },
+    {
+      "id": "e53b22521dbaa21c6092df1c28a1926dd2fefad3c03447eeb391d2d3d40f52b1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1050",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1050-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-07",
+      "note": "co sponsor of US-HR-1050-2019 (cosponsor 2019-02-07): HR 1050 (116th Congress): ANTIQUITIES Act.",
+      "subjects": [
+        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1050-2019.introduced.txt",
+          "sha256": "3f9615c43b89881377e601b9e930c7bbd488446711eb2d67e627421de5509115"
+        }
+      }
+    },
+    {
+      "id": "9c592506dd575dc6ed631e4e57e8048aae54bfbca7ff14ed4abbd39019781df4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3377",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3377-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-05-16",
+      "note": "prime sponsor of US-HR-3377-2023 (introduced 2023-05-16): HR 3377 (118th Congress): End Speculative Oil and Gas Leasing Act of 2023.",
+      "subjects": [
+        "bars oil and gas leasing on federal land with low or no development potential",
+        "bars leasing until the land's oil and gas potential has been assessed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3377-2023.introduced.txt",
+          "sha256": "31c363ee9be2f562773ff230b60e6fe49577c2190fea52751699c2171c9bfb07"
+        }
+      }
+    },
+    {
+      "id": "7949fbad85271376840b1b229c50439690933d0f89d1d79b21c428aec2391c5e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1597",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1597-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-03",
+      "note": "co sponsor of US-HR-1597-2021 (cosponsor 2021-03-03): HR 1597 (117th Congress): Southern Nevada Economic Development and Conservation Act.",
+      "subjects": [
+        "withdraws the new Special Management Areas from mineral leasing",
+        "withdraws off-highway vehicle recreation areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:40:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1597-2021.introduced.txt",
+          "sha256": "d5976023510af6a88682148973de25ed468479c86b5b6b37a7498a3cc7f726e7"
+        }
+      }
+    },
+    {
+      "id": "0b1d97284dc8823d147992183809a5ead215337bb4384b7f336cc9db7e6cb79e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2134",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2134-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-03-14",
+      "note": "prime sponsor of US-HR-2134-2025 (introduced 2025-03-14): HR 2134 (119th Congress): Southern Nevada Economic Development and Conservation Act.",
+      "subjects": [
+        "Withdraws Special Management Areas from mineral leasing",
+        "Withdraws off-highway vehicle recreation areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:25:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2134-2025.introduced.txt",
+          "sha256": "07cd4d78bd92a67981677ed019dd49243a9ac560b8ba50cd6ac85c929a8944e5"
+        }
+      }
+    },
+    {
+      "id": "65409e524c37b3a90d76d8ba2dc69e461dbefe30af046703b4b7d4622f129d26",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2986",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2986-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-05-04",
+      "note": "prime sponsor of US-HR-2986-2021 (introduced 2021-05-04): HR 2986 (117th Congress): End Speculative Oil and Gas Leasing Act of 2021.",
+      "subjects": [
+        "Bars leasing federal land with low or no oil and gas potential, with narrow exceptions",
+        "Bars leasing until the development scenario for the land is updated"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:25:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2986-2021.introduced.txt",
+          "sha256": "b4316b0c8021c080192d300818241048cd3846fc7cf90478460b5c933c141253"
+        }
+      }
+    },
+    {
+      "id": "3e1ccabd86b37a5c0b8d1c51a18599f3a16a8be82a70a1b7226a3de68cc15888",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6216",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6216-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-03",
+      "note": "co sponsor of US-HR-6216-2023 (cosponsor 2023-11-03): HR 6216 (118th Congress): Promoting National Security and Preserving Access to Public Land in Southern Nevada Act of 2023.",
+      "subjects": [
+        "withdraws the new wilderness area from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6216-2023.introduced.txt",
+          "sha256": "088472277d3f7b1a5477a4bd050d9a7c5a351308d7205dc40ef2356986c9a791"
         }
       }
     }

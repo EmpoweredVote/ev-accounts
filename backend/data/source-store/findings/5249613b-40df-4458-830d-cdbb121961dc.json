@@ -567,6 +567,29 @@
           "sha256": "aec24880eb60a1cd8426dd2df4725f2ab3d34a596d3b9e887d080e4018887f72"
         }
       }
+    },
+    {
+      "id": "76f9bcc5da954330bcd9f7bad50f849499c4486e15df4cd4221a52e9cd660115",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/884/HTML/88C4DAY05FINAL.HTM",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-4-2023",
+      "act": "yea",
+      "motion": "SB 4 on third reading (Record 48), passed 83-61",
+      "note": "He is listed among the yea votes on SB 4 (4th called session), which creates state crimes for illegal entry or presence by a non-citizen and lets state officers order removal. The bill does not deal with asylum claims directly; it is the closest record on people who cross illegally.",
+      "subjects": [
+        "state crime for illegal entry",
+        "asylum bar for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:29:24.527Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -607,6 +630,36 @@
       "found": 2,
       "at": "2026-10-28T15:55:41.521Z",
       "by": "identity-step-sponsors"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "state crime for illegal entry",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings, 0 candidates)",
+        "search 1 \"David Cook\" Texas asylum: returned his member pages and other people with the same name; nothing from him on asylum",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned only general policy and lawsuit documents; none name him",
+        "search 3 Title 42 border: returned general coverage and a state resolution; none name him",
+        "search 4 border bill asylum 2024: returned his 2023 district newsletter and general coverage; nothing from him on asylum",
+        "search 5 immigration issues border: returned his House bio, newsletters and profile sites; border funding only, nothing on asylum",
+        "search 6 official site (house.texas.gov) asylum border: no page by him on asylum",
+        "https://www.house.texas.gov/members/3960/biography (his official House page, read: no asylum or border text)",
+        "blocked: https://house.texas.gov/pdfs/newsletters/96/2023-Newsletter-10.27.2023.pdf (404 when fetched; also 2024 and 2025 newsletters 404)",
+        "blocked: https://ballotpedia.org/David_Cook_(Texas_House_of_Representatives) (empty response)",
+        "House Journal, 4th called session 2023, day 5 (read): recorded vote on SB 4",
+        "no campaign site, debate or interview found on the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:29:24.527Z",
+      "by": "source-collector"
     }
   ]
 }

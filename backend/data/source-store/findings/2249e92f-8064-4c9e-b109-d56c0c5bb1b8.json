@@ -54,29 +54,28 @@
       }
     },
     {
-      "id": "23a7a148192507973c92521b18dbdc04c93f3ea106f05723bea39adea9d16fcd",
+      "id": "9dacc689c83ed31825c2c2d26156d860ec03d4c9535fbfb260a48d200d697d81",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4604",
-      "date": "2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/112",
+      "date": "2025",
       "date_precision": "year",
-      "instrument_id": "US-S-4604-2026",
+      "instrument_id": "US-S-112-2025",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-06-16",
-      "note": "co sponsor of US-S-4604-2026 (cosponsor 2026-06-16): S 4604 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "motion": "co sponsor, cosponsor 2025-01-21",
+      "note": "co sponsor of US-S-112-2025 (cosponsor 2025-01-21): S 112 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
       "subjects": [
-        "Changes the formula for the percentage depletion tax break on marginal wells",
-        "Doubles the oil quantity eligible for the depletion tax break"
+        "Makes it mandatory, not optional, to return people arriving by land to the neighboring country while their cases are pending"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
-        "fetched_at": "2026-12-22T19:39:29.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4604-2026.introduced.txt",
-          "sha256": "427688c173709da763301c973a44b63ffb51d4fc0c66db5cf375e29d3fc0e550"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s112is.txt",
+          "sha256": "0fc9dadffd8336d701f7c4341482bb0249ddc176d16009205a215fdf2d874ea4"
         }
       }
     },
@@ -222,6 +221,33 @@
         "saved_copy": {
           "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "23a7a148192507973c92521b18dbdc04c93f3ea106f05723bea39adea9d16fcd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4604",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-4604-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-16",
+      "note": "co sponsor of US-S-4604-2026 (cosponsor 2026-06-16): S 4604 (119th Congress): Protecting America’s Small Oil and Gas Producers and Rural Jobs Act.",
+      "subjects": [
+        "Changes the formula for the percentage depletion tax break on marginal wells",
+        "Doubles the oil quantity eligible for the depletion tax break"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4604-2026.introduced.txt",
+          "sha256": "427688c173709da763301c973a44b63ffb51d4fc0c66db5cf375e29d3fc0e550"
         }
       }
     }

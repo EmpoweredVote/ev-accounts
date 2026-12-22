@@ -812,30 +812,102 @@
       }
     },
     {
-      "id": "c3b51afef088bb4b8a606c362e4c486f13f773e7d86856e0dbc54143fb3d3ad5",
+      "id": "d79b22b9bf1458899ca5294a27d6b6243a0411a904a712b138d094d522ff0b1b",
       "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2021",
-      "date": "2021",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
+      "date": "2023",
       "date_precision": "year",
-      "instrument_id": "US-HR-2021-2021",
+      "instrument_id": "US-HR-2760-2023",
       "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-06-16",
-      "note": "co sponsor of US-HR-2021-2021 (cosponsor 2022-06-16): HR 2021 (117th Congress): Environmental Justice For All Act.",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-04-20): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
       "subjects": [
-        "caps onshore oil and gas lease sales at one a year in each state",
-        "adds per-acre fees on oil and gas leases"
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "border-security"
       ],
       "provenance": {
-        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
-        "fetched_at": "2026-12-22T19:25:10.000Z",
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2021-2021.introduced.txt",
-          "sha256": "61e33f1e3427cb516b3e10cc6b708c4e802a795deb95ac7bd65ea9bec199ec43"
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
         }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "633236f9700e3e513e851329bd04258bd897f972a69ddada9aad37ceb5f91b6e",
+      "kind": "own-words",
+      "url": "https://troycarter.house.gov/media/press-releases/congressman-carter-statement-southwest-border-visit",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "passage": "Most migrants coming to our border have no other legal pathway to U.S. citizenship and are here seeking asylum – which is their legal right. However, our system was not set up for the kind of volume we are experiencing, and it is unsustainable.",
+      "note": "Statement in his name after a Homeland Security committee visit to the Texas border. Calls asylum a legal right of those arriving, says the system is overloaded, and calls for comprehensive immigration reform and a pathway to citizenship.",
+      "subjects": [
+        "general support for the right to asylum",
+        "more legal pathways",
+        "comprehensive immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:39.847Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13487d6ab70bee208fe1ee9165193119205594b23c333560acab66f099296c1b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, H.R. 2 Secure the Border Act",
+      "note": "Voted against passage of H.R. 2, a border bill that included border wall construction, more Border Patrol agents and changes to the asylum process. The bill passed the House.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "stricter asylum interview",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:39.847Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1042,6 +1114,33 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "c3b51afef088bb4b8a606c362e4c486f13f773e7d86856e0dbc54143fb3d3ad5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2021-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-06-16",
+      "note": "co sponsor of US-HR-2021-2021 (cosponsor 2022-06-16): HR 2021 (117th Congress): Environmental Justice For All Act.",
+      "subjects": [
+        "caps onshore oil and gas lease sales at one a year in each state",
+        "adds per-acre fees on oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:25:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2021-2021.introduced.txt",
+          "sha256": "61e33f1e3427cb516b3e10cc6b708c4e802a795deb95ac7bd65ea9bec199ec43"
+        }
+      }
     }
   ],
   "searches": [
@@ -1063,6 +1162,40 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to asylum",
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "border wall, agents or troops",
+        "more legal pathways",
+        "faster asylum decisions"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Troy Carter\" asylum: returned only a talent manager and psychiatric-hospital pages, nothing on this person",
+        "search 2 \"Troy Carter\" Remain in Mexico / Migrant Protection Protocols: returned general policy pages and hearings, none naming this person",
+        "search 3 \"Troy Carter\" Title 42 border: returned mostly a different member of Congress from Georgia; one hit was this person's own April 2023 border-visit release (read)",
+        "search 4 \"Troy Carter\" border bill asylum 2024: returned Congressional Record pages and analyses of the 2024 Senate border bill, none naming this person",
+        "search 5 \"Troy Carter\" immigration issues border: returned his border-visit release, a Nov 2023 hearing statement on trafficking, a Nov 2025 forum statement on federal immigration sweeps, and a March 2026 airport statement (title only)",
+        "search 6 site:troycarter.house.gov asylum border: returned the same April 2023 border-visit release on his official site",
+        "official site https://troycarter.house.gov: read the border-visit release and the Nov 2025 forum release; the /issues page returned no text on immigration",
+        "House Homeland Security Committee minority page: read Nov 2023 hearing opening statement on human trafficking; nothing on asylum terms",
+        "Clerk of the House roll call 209 of 2023 (H.R. 2): read, vote recorded",
+        "blocked: https://ballotpedia.org/Troy_Carter (page came back empty)",
+        "congress.gov sponsorship pages: not fetched separately; the two sponsorships already on file were not re-collected",
+        "not reviewed: Nov 2025 video of forum remarks and the March 2026 MSY airport statement (off subject by title)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:21:39.847Z",
+      "by": "source-collector"
     }
   ]
 }
