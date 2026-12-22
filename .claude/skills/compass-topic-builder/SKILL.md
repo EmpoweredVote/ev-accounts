@@ -44,6 +44,10 @@ live topic.
 
 ### Revise vs. split vs. new topic — decide before authoring
 
+**For a new topic in a coming season, first explore it with
+[season-topic-prep/reference/new-topic.md](../season-topic-prep/reference/new-topic.md)**: count people per rung on real
+records before testing any wording. Come back here for STEP 4b only when the owner says keep.
+
 - **Revise** an existing topic when it's the same issue reworded/reframed (keeps `topic_key`,
   quotes, and seated answers via an identity rung_map). A rename is always a revision.
 - **Split** when one topic secretly measures two independent axes (e.g. Climate → Clean Energy +
