@@ -138,7 +138,8 @@ def main():
             if not c['politician_id']:
                 rows.append(('', c['full_name'], pos, 'candidate', 'no politician record', 'drop' if c['result'] in OUT else 'norecord', f"{c['result'] or 'uncalled'} {pos}; candidate row has no politician id")); continue
             if c['result'] in OUT: rows.append((c['politician_id'], c['full_name'], pos, 'candidate', c['result'], 'drop', f"{c['result']} {pos}"))
-            elif not c['result']: rows.append((c['politician_id'], c['full_name'], pos, 'candidate', 'race not called', 'close', f"race not called: {pos}"))
+            # Only 'won' is a win: Washington's general rows held 'advanced', a primary's result, and it read as a new winner (2026-12-22).
+            elif c['result'] != 'won': rows.append((c['politician_id'], c['full_name'], pos, 'candidate', 'race not called', 'close', f"race not called{' (' + c['result'] + ')' if c['result'] else ''}: {pos}"))
             elif ROSTER_LEVEL.get(c['politician_id']) == 'local':
                 # Utah precedent (runner 2026-11-15, Silvia Catten): a local official who wins a state seat is state.
                 rows.append((c['politician_id'], c['full_name'], pos, 'candidate', 'new winner, from local', 'keep', f"won {pos}; roster level local; Utah precedent (Catten, runner 2026-11-15): state"))
