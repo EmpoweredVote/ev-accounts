@@ -45,7 +45,11 @@ stage starts, never before, and do not work a stage from this card alone.
 - Never ask the runner to read a whole bill. Ask about one quoted sentence (see "How to ask for a ruling").
 - No party names and no partisan colours.
 - Fetching manners: one item at a time for meeting and bill portals; no scripted bulk requests and no loops;
-  respect robots and terms. One `curl` of one known document URL (then `pdftotext`, or `pdftoppm` to read
+  respect robots and terms.
+- 🔴 **A state or federal bill's text comes from one command, never a page fetch or a `curl`:**
+  `npm run bill-text --prefix backend -- get <bill> --out <abs dir>` ([SOURCE-STORE.md](SOURCE-STORE.md) "Bill texts").
+  It reads our saved copy first and saves what it downloads, so the next topic makes no request.
+- For any other document (an ordinance, minutes, a policy): one `curl` of one known document URL (then `pdftotext`, or `pdftoppm` to read
   strike-through) is fine when the fetch tool returns a binary PDF or an iframe. A blocked portal is a gap, never
   "none". Record it in the store's `dead-ends.jsonl`.
 - **Dry mode** (research only, or a test run of this skill) stops at Stage 4 yes #1, before the slot reservation.
@@ -82,6 +86,7 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 | Source path (instead of Stages 1–4) | [reference/source-path.md](reference/source-path.md) | a wording problem after draft rows exist |
 | 0 census, with a gate pre-screen | [reference/stage0-census.md](reference/stage0-census.md) | an unsettled ruling |
 | 1 frozen test set; 2 blind drafts | [reference/stage1-2-test-set-and-drafts.md](reference/stage1-2-test-set-and-drafts.md) | an unsettled judgment call; an open question |
+| Before the owner sees a new or changed rung: the wording test on clean readers | [reference/ladder-wording-test.md](reference/ladder-wording-test.md) | the ladder wording |
 | 3 seatability test and adversarial check | [reference/stage3-seatability.md](reference/stage3-seatability.md) | no draft passes every bar; an unsettled ruling or dispute |
 | Before any bill-table rung change (a ruling, a rung review, a reader or desk finding): the impact check, then its learning step after the re-code | [reference/rule-impact.md](reference/rule-impact.md) | each warning sign, before the change is applied |
 | A head session planning work in chunks for subagents (a charter from the owner) | [reference/head-session.md](reference/head-session.md) | the charter's own list only |

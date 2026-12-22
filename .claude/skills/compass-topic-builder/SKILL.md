@@ -218,6 +218,7 @@ it. Value 1 → 5 runs from one pole to the other:
 Each stance should:
 - Be **one chair on the one axis** — a distinct real position, not an effort-dial notch (re-read the
   DESIGN PRINCIPLES: no dials, no double-barrels, no off-axis limbs, no strawman poles).
+- To read a bill's text, use `npm run bill-text --prefix backend -- get <STATE-KIND-NUMBER-YEAR> --out <abs dir>`, never a page fetch.
 - Ideally seat a **real politician/bill** — a research pass (WebSearch) grounds the rungs in reality.
 - Start with a verb; be one sentence (two max).
 - Be broad enough to apply at any government level (no "federal law", "city ordinance").

@@ -159,6 +159,13 @@ Storage headers and hostnames, the `ev_api` role, `districts.geo_id` and `distri
 custom layers, multi-member statewide bodies, and non-residency seats (ADR 0003). 🔴 Read it before writing a query
 or a seed that touches districts, geofences, storage or credentials.
 
+## Bill texts: ask our store, never the state's site
+
+🔴 Need the text of a state or federal bill, for any reason? `npm run bill-text --prefix backend -- get <STATE-KIND-NUMBER-YEAR> --out <abs dir>`.
+It reads the shared copy (`essentials.bill_text_documents`, CA_0776) and downloads only what nobody has fetched before. Never
+`curl` or WebFetch a bill, and never call LegiScan `getBillText`. `marks: NOT KNOWN` never means "no changes". Rules:
+`.claude/skills/season-topic-prep/SOURCE-STORE.md` § "Bill texts".
+
 ## Compass chairs are five distinct stances, not a polarity rating
 
 **To seat a politician in a chair you need evidence describing THAT chair, with sources.** 🔴 **The

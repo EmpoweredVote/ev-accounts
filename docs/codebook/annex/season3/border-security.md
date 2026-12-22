@@ -1,0 +1,35 @@
+# border-security (shown as "Asylum at the Border"): Season 3 annex, revision `1324919a-9ce8-4bec-b45f-f5f227826a52` (v2 r2, CA_0778)
+
+**Status:** draft 2026-12-22. Question, rungs, title and the four "no rung" views ruled by Chris Andrews 2026-12-22. Lines marked are readings to confirm.
+
+**Question:** "What should happen when people ask for asylum at the border?"
+**Scale:** who may ask for asylum at the border, and on what terms. Rung 1 allows the most, rung 5 the least.
+**Lever:** federal. State and local officials can be placed only by their own words.
+
+1. **"Give everyone who asks a hearing before a judge, however they reached the border."**
+   - Ends fast-track removal so that every claim goes to a judge; own words that nobody is sent back before a judge hears them.
+   - Not 2: no screening comes first. A record that says only "a fair process" or "due process" is blank.
+2. **"Turn away only people who clearly have no case, and let the rest stay until a judge hears them, however they reached the border."**
+   - Ends or forbids refusing people because of how they came, and leaves the ordinary first screening in place; own words that illegal crossers may ask and that people with a possible case should stay until court.
+   - Not 3: it adds no new limit.
+3. **"Let everyone ask, however they reached the border, but under stricter rules, such as showing strong proof before getting a hearing or waiting outside the country for it."**
+   - A higher screening standard; programs that make people wait outside the country; an asylum fee or a wider fast-track removal at the border.
+   - Not 4: nobody is refused because of how they came.
+4. **"Refuse people who crossed illegally or passed through another safe country first, but take claims from others at official crossings."**
+   - A bar tied to route: crossing between official crossings, no appointment, or passing through another country without asking there. Either bar alone is enough.
+   - A shutdown that applies only above a number of crossings, while official crossings stay open (ruled 2026-10-01).
+   - Not 5: some way to ask at the border remains.
+5. **"Stop taking asylum claims at the border, including at official crossings."**
+   - The record must reach official crossings. If they stay open, it is 4. A temporary stop counts.
+
+**Landing rules**
+- Two neighbouring acts in one record sit on the further one. Acts from both sides of the middle: blank (`adjacent-chairs`).
+- A No vote on a rung's act shows direction only. Ending one rung 3 rule alone is direction only.
+- "More legal ways to ask" or more appointments, alone: direction only, no rung (provisional, Chris Andrews 2026-12-22; bring real examples to the early check). With "refuse illegal crossers": 4.
+- A bar tied to a crime or other conduct, not to route: direction only. Work-permit delays for people already applying: direction only.
+- H.R. 2 (2023), S. 4361 (2024) and budget bills cover several subjects: the vote places nobody. Own words about them can.
+
+**No rung; tag the blank with one of these four, so that they can be counted (Chris Andrews, 2026-12-22)**
+`view-protect-asylum` · `view-wall-or-agents` · `view-faster-decisions` · `view-keep-as-is`
+
+**Belongs elsewhere (`adjacent`):** walls, agents, technology, troops, state entry crimes; removing people settled here (`deportation`); local police and immigration agents (`local-immigration`); refugees and visas.

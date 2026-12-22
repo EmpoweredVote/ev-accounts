@@ -84,8 +84,16 @@ def subject_bbox(im, tol=18):
     return diff.getbbox()
 
 
-def crop_4x5(im, anchor_x=0.5, anchor_y=0.5, zoom=1.0, bbox=False, pad=0.22):
+def crop_4x5(im, anchor_x=0.5, anchor_y=0.5, zoom=1.0, bbox=False, pad=0.22, window=None):
     im = flatten(im)
+
+    # window: (x0, y0, x1, y1) in source pixels, taken first. For a portrait with a name banner or a round frame,
+    # where no anchor or zoom can leave out the artwork without cutting the hair.
+    if window:
+        x0, y0, x1, y1 = window
+        if not (0 <= x0 < x1 <= im.size[0] and 0 <= y0 < y1 <= im.size[1]):
+            raise ValueError(f"crop window {window} is outside the {im.size[0]}x{im.size[1]} source")
+        im = im.crop((x0, y0, x1, y1))
 
     if bbox:
         b = subject_bbox(im)

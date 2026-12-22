@@ -1,4 +1,4 @@
--- CA_PENDING — contact details for the four people seated by CA_0759 and CA_0760, and removal of the office details the
+-- CA_0761 — contact details for the four people seated by CA_0759 and CA_0760, and removal of the office details the
 -- people they replaced no longer have. Also one office description that no county supervisor could show.
 --
 -- SOURCES, READ 2026-12-22 BY curl
@@ -44,7 +44,7 @@ DECLARE n int;
 BEGIN
   -- P1: nobody whose office details are removed holds a seat today.
   SELECT count(*) INTO n FROM essentials.office_current_holder och WHERE och.politician_id IN (SELECT pid FROM _pend_drop);
-  IF n <> 0 THEN RAISE EXCEPTION 'CA_PENDING P1: % outgoing person/people still hold a seat', n; END IF;
+  IF n <> 0 THEN RAISE EXCEPTION 'CA_0761 P1: % outgoing person/people still hold a seat', n; END IF;
   -- P2: the four newcomers hold their seats and have no contact row yet.
   SELECT count(*) INTO n FROM essentials.office_current_holder och
    WHERE (och.office_id, och.politician_id) IN (
@@ -53,30 +53,30 @@ BEGIN
      ('16a66628-b084-4208-81ed-6bfc55c7d906'::uuid, 'a16c5e37-90fd-4b28-b7e1-3d4f8a2c6e08'::uuid),
      ('ab608cce-5d63-4cda-904c-8ae105e9a77e'::uuid, 'c7dc9c50-84c6-4bde-af06-e7f9d5167e93'::uuid))
      AND NOT EXISTS (SELECT 1 FROM essentials.politician_contacts c WHERE c.politician_id = och.politician_id);
-  IF n <> 4 THEN RAISE EXCEPTION 'CA_PENDING P2: % of 4 newcomers are seated with no contact row', n; END IF;
+  IF n <> 4 THEN RAISE EXCEPTION 'CA_0761 P2: % of 4 newcomers are seated with no contact row', n; END IF;
 
   DELETE FROM essentials.politician_contacts c USING _pend_drop d
    WHERE c.id = d.id AND c.politician_id = d.pid AND coalesce(c.phone, '') = d.phone;
   GET DIAGNOSTICS n = ROW_COUNT;
-  IF n <> 6 THEN RAISE EXCEPTION 'CA_PENDING: deleted % contact rows, expected 6', n; END IF;
+  IF n <> 6 THEN RAISE EXCEPTION 'CA_0761: deleted % contact rows, expected 6', n; END IF;
 
   DELETE FROM essentials.addresses
    WHERE politician_id = 'f1f3e6ca-5532-4f33-8ec2-64791b08f59b'
      AND id IN ('4e91c473-2bcb-4a23-97c7-060799c85dcd', 'd7072167-3e0e-48b3-b379-8caddd6650ef');
   GET DIAGNOSTICS n = ROW_COUNT;
-  IF n <> 2 THEN RAISE EXCEPTION 'CA_PENDING: deleted % addresses, expected 2', n; END IF;
+  IF n <> 2 THEN RAISE EXCEPTION 'CA_0761: deleted % addresses, expected 2', n; END IF;
 
   UPDATE essentials.politicians SET email_addresses = NULL
    WHERE id = 'f1f3e6ca-5532-4f33-8ec2-64791b08f59b' AND email_addresses = ARRAY['firstdistrict@bos.lacounty.gov'];
   GET DIAGNOSTICS n = ROW_COUNT;
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_PENDING: Solis email_addresses is not as the header records'; END IF;
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0761: Solis email_addresses is not as the header records'; END IF;
 END $$;
 
 INSERT INTO essentials.politician_contacts (id, politician_id, source, email, phone, fax, contact_type, website_url, contact_synced_at) VALUES
-  (gen_random_uuid(), 'd3b1f0c6-5a72-4e19-8c4d-2f6e9b7a1c02', 'sandiego.gov/citycouncil/cd2, read 2026-12-22 (CA_PENDING)', NULL, '(619) 236-6622', NULL, 'office', 'https://www.sandiego.gov/citycouncil/cd2', now()),
-  (gen_random_uuid(), '7e94a2d8-1b3c-4f65-9a0e-c5d8f2b61704', 'sandiego.gov/citycouncil/cd4, read 2026-12-22 (CA_PENDING)', NULL, '(619) 236-6644', NULL, 'office', 'https://www.sandiego.gov/citycouncil/cd4', now()),
-  (gen_random_uuid(), 'a16c5e37-90fd-4b28-b7e1-3d4f8a2c6e08', 'sandiego.gov/citycouncil/cd8, read 2026-12-22 (CA_PENDING)', NULL, '(619) 236-6688', NULL, 'office', 'https://www.sandiego.gov/citycouncil/cd8', now()),
-  (gen_random_uuid(), 'c7dc9c50-84c6-4bde-af06-e7f9d5167e93', 'mariaelenadurazo.lacounty.gov, read 2026-12-22 (CA_PENDING)', 'FirstDistrict@bos.lacounty.gov', '(213) 974-4111', '(213) 613-1739', 'office', 'https://mariaelenadurazo.lacounty.gov/', now());
+  (gen_random_uuid(), 'd3b1f0c6-5a72-4e19-8c4d-2f6e9b7a1c02', 'sandiego.gov/citycouncil/cd2, read 2026-12-22 (CA_0761)', NULL, '(619) 236-6622', NULL, 'office', 'https://www.sandiego.gov/citycouncil/cd2', now()),
+  (gen_random_uuid(), '7e94a2d8-1b3c-4f65-9a0e-c5d8f2b61704', 'sandiego.gov/citycouncil/cd4, read 2026-12-22 (CA_0761)', NULL, '(619) 236-6644', NULL, 'office', 'https://www.sandiego.gov/citycouncil/cd4', now()),
+  (gen_random_uuid(), 'a16c5e37-90fd-4b28-b7e1-3d4f8a2c6e08', 'sandiego.gov/citycouncil/cd8, read 2026-12-22 (CA_0761)', NULL, '(619) 236-6688', NULL, 'office', 'https://www.sandiego.gov/citycouncil/cd8', now()),
+  (gen_random_uuid(), 'c7dc9c50-84c6-4bde-af06-e7f9d5167e93', 'mariaelenadurazo.lacounty.gov, read 2026-12-22 (CA_0761)', 'FirstDistrict@bos.lacounty.gov', '(213) 974-4111', '(213) 613-1739', 'office', 'https://mariaelenadurazo.lacounty.gov/', now());
 
 INSERT INTO essentials.addresses (politician_id, address1, address2, address3, state, postal_code, phone1, phone2) VALUES
   ('c7dc9c50-84c6-4bde-af06-e7f9d5167e93', '856 Kenneth Hahn Hall of Administration', '500 West Temple Street', '', 'CA', '90012', '(213) 974-4111', ''),
@@ -92,13 +92,13 @@ SELECT normalized_position_name, 'COUNTY', description, source FROM essentials.p
 DO $$
 DECLARE n int;
 BEGIN
-  SELECT count(*) INTO n FROM essentials.politician_contacts WHERE source LIKE '%(CA_PENDING)' AND phone <> '' AND website_url LIKE 'https://%';
-  IF n <> 4 THEN RAISE EXCEPTION 'CA_PENDING V1: % new contact rows, expected 4', n; END IF;
+  SELECT count(*) INTO n FROM essentials.politician_contacts WHERE source LIKE '%(CA_0761)' AND phone <> '' AND website_url LIKE 'https://%';
+  IF n <> 4 THEN RAISE EXCEPTION 'CA_0761 V1: % new contact rows, expected 4', n; END IF;
   SELECT count(*) INTO n FROM essentials.addresses WHERE politician_id = 'c7dc9c50-84c6-4bde-af06-e7f9d5167e93';
-  IF n <> 3 THEN RAISE EXCEPTION 'CA_PENDING V2: Durazo has % addresses, expected 3', n; END IF;
+  IF n <> 3 THEN RAISE EXCEPTION 'CA_0761 V2: Durazo has % addresses, expected 3', n; END IF;
   SELECT count(*) INTO n FROM essentials.position_descriptions WHERE normalized_position_name = 'Supervisor' AND district_type = 'COUNTY' AND description <> '';
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_PENDING V3: % county supervisor descriptions, expected 1', n; END IF;
-  RAISE NOTICE 'CA_PENDING: 4 contacts and 3 addresses added, 6 contacts and 2 addresses removed, 1 description added';
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0761 V3: % county supervisor descriptions, expected 1', n; END IF;
+  RAISE NOTICE 'CA_0761: 4 contacts and 3 addresses added, 6 contacts and 2 addresses removed, 1 description added';
 END $$;
 
 COMMIT;

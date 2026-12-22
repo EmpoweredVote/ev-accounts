@@ -193,6 +193,8 @@ not asked: Stage 4 yes #1 approved the triage sentences that sort it. Fill the p
 
 #### 3b. Bill table
 
+Many bills to read? Follow [reference/bill-reading-wave.md](reference/bill-reading-wave.md): title sort, marked texts, hidden checks, two readers, a judge.
+
 After the last bill round and the bill-text fill, one Opus agent reads each core bill once and writes the rung a Yes
 supports, with the deciding words copied from the bill
 ([templates/stage5-bill-table-prompt.md](templates/stage5-bill-table-prompt.md)). Then:
@@ -287,7 +289,8 @@ One Opus `stage5-coder` subagent per batch of about 20 people. Build the batches
 
 Each cost at least one re-code round or a store fix. Check them before coding a new topic.
 
-- **Read bill text before coding.** Fetch the full text of broad or much-voted bills and draft each bill's verdict
+- **Read bill text before coding.** Get the full text of broad or much-voted bills with `npm run bill-text --prefix backend --
+  get <bill>... --out <abs stage5>/legiscan/texts` (our saved copy first; SOURCE-STORE.md "Bill texts") and draft each bill's verdict
   (an Opus draft, then a review) before the coders run. Never overwrite a stored instrument's text with an earlier
   version (enrolled text beats as-introduced). Most states' store `operative_text` lost its add/strike marks (fills
   before 2026-12-18; briefs now keep them): read a change in the saved official text in `stage5/legiscan/texts`
@@ -737,7 +740,7 @@ from the act; its quote blocks, then the whole text), then the act's saved copy 
 checked). It cites that bill's text URL with a passage of whole sentences, 25 words or more, that holds the
 quote. `bill-text.json` lists every quote it placed and every quote it could not. A quote it could not place is
 usually the coder's own words in quote marks (trim them, step 9) or a bill the store does not hold (add it with
-`add_bill_text.py`, by hand). On in-01 it placed the same 290 of 310 quotes the hand step did, leaving the same 20
+`add_bill_text.py`, by hand, with the text `bill-text -- get` writes). On in-01 it placed the same 290 of 310 quotes the hand step did, leaving the same 20
 high findings. A bill names no voter, so the verifier does not count it as a source for the person; it only meets
 the gate's quote check.
 
@@ -904,9 +907,11 @@ the sentence: a true sentence fails when the stored excerpt leaves its clause ou
 
 - **Step 3** sends a draft that fails the lint (a missing citation, an unknown finding id, a rung word, a party
   word) to `lint-refused.jsonl`. It never reaches a checker. A refused person, or one a checker failed, may be
-  rewritten once: put the new draft in `drafts/rewrite-<anything>.json` and run step 3 again. A clean rewrite
-  replaces that person's earlier draft (step 3 prints each replacement); a second rewrite for one person is refused.
-  A second failure leaves the person with today's display. Files are named by `politician_id`, so a rewrite changes
+  rewritten: put the new draft in `drafts/rewrite-<anything>.json` and run step 3 again. A clean rewrite
+  replaces that person's earlier draft (step 3 prints each replacement). A second or later rewrite for one person
+  needs a good reason: a line in `drafts/rewrite-reasons.jsonl` (`file`, `politician_id`, `reason`) that names what
+  was wrong and what changed, or step 3 refuses it. Trying again in the hope of a different verdict is not a reason.
+  A person whose summary still fails keeps today's display. Files are named by `politician_id`, so a rewrite changes
   only that person's `checker/` file and sha256; run both step 4 checkers for that person alone (they overwrite only
   that person's two `claude-checks/` files).
 - **What the checker prompt holds** (`checkerPrompt()` in `summary-inputs.ts`). Each sentence is followed by the findings

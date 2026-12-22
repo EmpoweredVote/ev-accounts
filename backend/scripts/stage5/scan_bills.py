@@ -30,6 +30,16 @@ TOPICS["voting-rights"] = (re.compile(r"\b(voter id(entification)?|photo id(enti
     re.compile(r"(primary|presidential|general|special|municipal) election (date|dates|consolidation)|"
                  r"(ballot|voting) (title|question)s? for|ballot propositions? on", re.I),
     r"identification|citizenship|voter id|register")
+# border-security (2026-12-22, "Asylum at the Border"): asylum itself is a federal power, so a state bill almost never
+# meets a rung; most hits are resolutions urging Congress, which can be a member's own words. Border and illegal-entry
+# words are kept because those resolutions are often titled only "border security". Refugee resettlement is another subject.
+TOPICS["border-security"] = (re.compile(r"\b(asylum|asylees?|credible fear|remain in mexico|migrant protection protocols|title 42|"
+                 r"safe third country|expedited removal|ports? of entry|(southern|southwest(ern)?|u\.?s\.?.mexico|mexican|"
+                 r"international) border|border (security|crisis|wall|enforcement|patrol|shutdown|closure)|secure the border|"
+                 r"(illegal|unlawful) (entry|crossings?)|migrants?|catch.and.release)\b", re.I),
+    re.compile(r"(insane|lunatic|orphan) asylum|migrant (education|farm ?workers?|labor camps?|student)|"
+                 r"migrant and seasonal|(state|county|school district) border", re.I),
+    r"asylum seeker|seek(ing)? asylum|remain in mexico|title 42|southern border")
 RES = re.compile(r"^(H|S|A)?(R|JR|CR|J|C|M|JM|CM|SR|HR)\d|R\d", re.I)
 def resolution(b):
     return b.get('bill_type') not in ('B',)

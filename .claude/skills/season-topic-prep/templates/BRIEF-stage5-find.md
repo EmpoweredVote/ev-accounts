@@ -70,7 +70,8 @@ Do not paste a sentence from Ballotpedia or a news page into `places`; say what 
 Search to find, fetch to cite: every URL you save was fetched by you, and the passage is on that page.
 🔴 **The fetch tool may summarise a page.** Copy a passage only from the page's own text: when in doubt, one
 `curl -sL <url>` of that page and copy from the HTML text. Never copy a passage from a summary. A search
-result snippet is a lead, never a source. Fetching manners: one page at a time; no loops, no scripts, no wget. A
+result snippet is a lead, never a source. **A bill's own text** comes from `npm run bill-text --prefix {{WORKTREE}}/backend --
+get <STATE-KIND-NUMBER-YEAR> --out <your output folder>` (our saved copy first), never a fetch or a `curl`. Fetching manners: one page at a time; no loops, no scripts, no wget. A
 blocked page is a gap, never "nothing": list it in `places` as `blocked: <url>`.
 
 ## What to save
