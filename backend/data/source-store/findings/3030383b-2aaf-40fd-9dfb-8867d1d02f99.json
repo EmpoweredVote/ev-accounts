@@ -1229,6 +1229,58 @@
           "sha256": "f5a595d31ac7324f7d3dfe0dba77c46c7915559a69361a764351424249cc0175"
         }
       }
+    },
+    {
+      "id": "2bd8a14635d435de27013f5250bac4286cfbc0b558f80c8ee48dc4fb95e3cc6b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8382",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8382-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-07-14",
+      "note": "prime sponsor of US-HR-8382-2022 (introduced 2022-07-14): HR 8382 (117th Congress): Migrant Protection Protocols Act of 2022.",
+      "subjects": [
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8382ih.xml",
+          "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
+        }
+      }
+    },
+    {
+      "id": "83d7ebf87955b18fcdb7104405f728989d7344faf39cf6f0946a349db516fccc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2738",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2738-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2738-2023 (cosponsor 2023-04-20): HR 2738 (118th Congress): Make the Migrant Protection Protocols Mandatory Act of 2023.",
+      "subjects": [
+        "Makes it mandatory, not optional, to return people to a neighboring country while their case is decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2738ih.xml",
+          "sha256": "36291d706745af0f44b9a28709d4e383fe067c1afcee83209be1685236af2f11"
+        }
+      }
     }
   ],
   "searches": [

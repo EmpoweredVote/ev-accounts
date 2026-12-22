@@ -2324,6 +2324,113 @@
           "sha256": "2dd5bc2f6098a82a1f9edb31050a75821c756b9469810878c816cd98ea09c7c6"
         }
       }
+    },
+    {
+      "id": "7ebdd1059922e0194ae0f963759eafcdb2b2320309fbe7f77773fe22f30b6631",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8382",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8382-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-21",
+      "note": "co sponsor of US-HR-8382-2022 (cosponsor 2022-07-21): HR 8382 (117th Congress): Migrant Protection Protocols Act of 2022.",
+      "subjects": [
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8382ih.xml",
+          "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
+        }
+      }
+    },
+    {
+      "id": "4abf4056a395df235009afb49ccf8a609f4867338bd41f8eef827ea69978232c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2738",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2738-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-06-22",
+      "note": "co sponsor of US-HR-2738-2023 (cosponsor 2023-06-22): HR 2738 (118th Congress): Make the Migrant Protection Protocols Mandatory Act of 2023.",
+      "subjects": [
+        "Makes it mandatory, not optional, to return people to a neighboring country while their case is decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2738ih.xml",
+          "sha256": "36291d706745af0f44b9a28709d4e383fe067c1afcee83209be1685236af2f11"
+        }
+      }
+    },
+    {
+      "id": "dfacb3089fcaa349ca7e2ef5eb3831f5ea0e075a62b886011eacd42fe4790592",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2737",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2737-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-08-25",
+      "note": "co sponsor of US-HR-2737-2023 (cosponsor 2023-08-25): HR 2737 (118th Congress): Stop the Invasion Act.",
+      "subjects": [
+        "Requires suspending entry of people without valid papers or lawful admission when monthly encounters average above 30,000"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2737ih.xml",
+          "sha256": "a444f03d1e7a9f2cd152dd6a2a73acbe37cf4d0228bf85eac534b1855492df7a"
+        }
+      }
+    },
+    {
+      "id": "f807c539e5b8cf94c1b579cd83c67975caf3d83858405f42582c47c3b1ca6e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7594",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7594-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-08",
+      "note": "co sponsor of US-HR-7594-2024 (cosponsor 2024-03-08): HR 7594 (118th Congress): Build the Wall and Deport Them All Act.",
+      "subjects": [
+        "Writes into law the proclamation suspending entry across the southern border outside ports of entry",
+        "Writes Remain in Mexico into law",
+        "Writes into law the memorandum calling for tighter asylum processing, including a fee",
+        "Writes wider fast-track removal into law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7594ih.xml",
+          "sha256": "b2600ffd9f5c7126dcbfa77850596672b90a5941e5831cbda9b3623d0c97f815"
+        }
+      }
     }
   ],
   "searches": [

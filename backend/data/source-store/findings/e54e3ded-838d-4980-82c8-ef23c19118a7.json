@@ -456,5 +456,37 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 (name + asylum): returned only a House floor speech on Haitian temporary protected status, which is a different status from asylum; nothing on asylum itself",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming this person",
+        "search 3 (name + Title 42 border): nothing naming this person",
+        "search 4 (name + border bill asylum 2024): nothing naming this person; the member took office in January 2025",
+        "search 5 (name + immigration issues border): nothing naming this person; no immigration issue page found (https://figures.house.gov/issues/immigration returned 404)",
+        "search 6 (official site only, asylum border): the search index returned no pages from the member's own site",
+        "official House site: read the press-release list pages 0-5 and the Haitian status floor statement https://figures.house.gov/media/press-releases/figures-gives-floor-statement-pressing-trump-administration-extend-temporary; no asylum, border or Remain in Mexico item found",
+        "news search on the Laken Riley Act vote: a vote on mandatory detention of immigrants charged with certain crimes, not on asylum terms; not saved as off-subject",
+        "blocked: https://ballotpedia.org/Shomari_Figures (returned HTTP 202 with no readable page)",
+        "not reviewed: congress.gov sponsorship list (no sponsorship on asylum surfaced in any search)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.945Z",
+      "by": "source-collector"
+    }
+  ]
 }

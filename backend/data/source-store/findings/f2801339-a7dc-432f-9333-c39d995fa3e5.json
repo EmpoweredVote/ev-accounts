@@ -739,6 +739,66 @@
           "sha256": "6bf1f5ff40fa31f6a95051a3892a3f084aa15cc2b8902e6bd0d0028d21b30d86"
         }
       }
+    },
+    {
+      "id": "e66c91cc3da36a7dbe2e851b5071c7388750d200dd3f8bcb3a2afe6cce5a555f",
+      "kind": "own-words",
+      "url": "https://mcbride.house.gov/media/press-releases/rep-mcbride-calls-immigration-officials-release-sussex-county-resident-victor",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "passage": "He has no criminal history and followed the law by applying for asylum upon arriving in our country. He is the exact kind of individual that our asylum system is meant to protect.",
+      "note": "Statement from her office about one constituent ordered deported; says he applied for asylum on arrival and fits who the asylum system is meant to protect.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.997Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7bdafd2d954610907a214958af350526fcd4a98f1bb8b66909a3eeedcdbe4513",
+      "kind": "own-words",
+      "url": "https://mcbride.house.gov/media/press-releases/rep-mcbride-calls-immigration-officials-release-sussex-county-resident-victor",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "passage": "The Trump Administration has stripped our immigration system of dignity and due process—foundations on which a just system relies. These are not privileges, they are obligations, and they exist to protect us all from the treatment Mr. Acurio Suárez is facing now.",
+      "note": "Says due process in the immigration system is an obligation, in the context of an asylum seeker's deportation order.",
+      "subjects": [
+        "hearing and due process for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.997Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "50802f17118410cad3d9c4f8b49c098ea697a6a37ed421060877b5cdc2608f02",
+      "kind": "own-words",
+      "url": "https://mcbride.house.gov/media/press-releases/rep-mcbride-calls-immigration-officials-release-sussex-county-resident-victor",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "passage": "I am calling on immigration authorities to immediately release Mr. Acurio Suárez and grant him asylum.",
+      "note": "Calls for release and a grant of asylum for one named asylum applicant.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.997Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -764,6 +824,36 @@
       ],
       "found": 8,
       "at": "2026-10-30T15:01:44.859Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing before a judge",
+        "right to asylum",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + asylum): returned her House site press release of 2026-01-26 on a Sussex County asylum seeker, plus news stories about the same case; read the press release itself",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing on the subject, no result mentions her",
+        "search 3 (Title 42 border): nothing on the subject, no result mentions her",
+        "search 4 (border bill asylum 2024): nothing on the subject, she was not in Congress then and no result mentions her",
+        "search 5 (immigration issues border): returned her House site releases on policing and immigration, TPS, birthright citizenship and the same asylum case; one February 2026 social post about protecting the border was seen only on a third-party mirror",
+        "search 6 (site:mcbride.house.gov asylum border): returned no pages from her site, nothing on the subject",
+        "her official House site: read the 2026-01-26 press release; an issues page fetch (https://mcbride.house.gov/issues/congress) returned no usable subject text, so treat it as not reviewed",
+        "congress.gov sponsorships: not searched beyond the one cosponsorship already on file",
+        "not reviewed: https://bushdrum.com/bsky/mcbride.house.gov?tab=videos (connection refused; mirror of a February 2026 post on the border)",
+        "Washington Blade story https://washingtonblade.com/?p=98962683: read, no asylum words from her",
+        "Time opinion piece https://www.time.com/7333402/lgbtq-asylum-seekers-trump-immigration/: does not mention her"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.997Z",
       "by": "source-collector"
     }
   ]

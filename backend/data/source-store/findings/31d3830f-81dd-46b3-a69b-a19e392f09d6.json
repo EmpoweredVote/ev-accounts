@@ -1629,6 +1629,32 @@
           "sha256": "fa27b6e9827bcc48afa832f71fe729dc512d2fe152da4baa32de346e06b8d180"
         }
       }
+    },
+    {
+      "id": "8f4d879bb3de6af2e01faa5667de7e027df21f1e74a39c960c5adfebd6c96c71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2737",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2737-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-08",
+      "note": "co sponsor of US-HR-2737-2023 (cosponsor 2023-09-08): HR 2737 (118th Congress): Stop the Invasion Act.",
+      "subjects": [
+        "Requires suspending entry of people without valid papers or lawful admission when monthly encounters average above 30,000"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2737ih.xml",
+          "sha256": "a444f03d1e7a9f2cd152dd6a2a73acbe37cf4d0228bf85eac534b1855492df7a"
+        }
+      }
     }
   ],
   "searches": [

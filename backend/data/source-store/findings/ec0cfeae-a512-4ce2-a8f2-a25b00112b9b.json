@@ -86,6 +86,48 @@
         "fetched_at": "2026-12-02T21:53:50.434Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3280612aa33d072394825e3a52ed3069417354f6d82610cffe79f19257db9add",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/744097da-28bc-4965-a922-29a787d052d3",
+      "date": "2026-07-08",
+      "date_precision": "day",
+      "passage": "ICE is not about immigration. ICE is not about the southern border. I was on the nearly the northern border. ICE is about normalizing paramilitary force on our streets. I've been clear that you can't reform ICE. You can't retrain ICE. You have to abolish ICE. Now, that's not to say that we can't secure our border. That's not even to say that we can't actually enforce our immigration policy. That is to say that we shouldn't do it at the edge of destroying our constitution itself.",
+      "note": "In a Senate primary debate (transcript on On the Record) he says he wants ICE abolished while still securing the border and enforcing immigration policy. Does not mention asylum seekers or asylum rules.",
+      "subjects": [
+        "border security and enforcement",
+        "abolish ICE"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.965Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3c7b48f378ec61176f95356093ce868ad03dae0243d772d245570baaa5a08ddb",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/744097da-28bc-4965-a922-29a787d052d3",
+      "date": "2026-07-08",
+      "date_precision": "day",
+      "passage": "And if we're serious about actually having a pathway uh in this country to a humane, thoughtful, common sense immigration system, we've got to invest in the court infrastructure that offers a pathway to citizenship for people who've built a life here, and lived here peaceibly, and contributed to our society. I think that's the responsibility we need to go to while keeping our southern border safe and secure.",
+      "note": "Same debate answer: he calls for more investment in court capacity for a pathway to citizenship for long-term residents, while keeping the southern border safe and secure. Not about asylum claims at the border specifically.",
+      "subjects": [
+        "court capacity and legal pathway",
+        "border security and enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.965Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -115,6 +157,39 @@
       ],
       "found": 4,
       "at": "2026-12-02T21:53:50.434Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security and enforcement",
+        "court capacity and legal pathway",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "scope: not a sitting member of Congress; he won the Michigan U.S. Senate general election on 2026-11-03 and is senator-elect (term starts January 2027), so there is no congress.gov record of bills, sponsorships or votes",
+        "On the Record (2 meetings: 2026-05-29 and 2026-07-08 debate; one passage on the border and immigration courts, nothing on asylum by name)",
+        "search 1 '\"Abdul El-Sayed\" asylum': returned nothing about him on asylum (other people's cases and a citizenship-dispute story)",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': nothing about him",
+        "search 3 'Title 42 border': nothing about him",
+        "search 4 'border bill asylum 2024': nothing about him (general coverage of the 2024 Senate border bill)",
+        "search 5 'immigration issues border': returned news and ontheissues.org leads on abolishing ICE and a controllable border; ontheissues page itself has only 2017 governor-race immigration lines, nothing on border or asylum",
+        "search 6 official site only (site: query): returned no pages from his site; fetched https://abdulforsenate.com (home page, no immigration text) and https://abdulforsenate.com/priorities/ (no immigration text)",
+        "https://abdulforsenate.com/priority/money-out-of-politics/ immigration section: the fetch tool gave only a summary (safe, secure border and immigration enforcement, abolish ICE, court infrastructure for a pathway to citizenship; no asylum); curl was blocked by the site's security check, so no exact passage saved",
+        "https://abdulforsenate.com/issues: 404",
+        "https://www.ibtimes.co.uk/abdul-el-sayed-argues-that-ice-not-about-immigration-he-advocates-controllable-borders-1830847: read via fetch summary only; says 'borders that you can control', nothing on asylum; not saved",
+        "https://thepostmillennial.com/news/abdul-el-sayeds-support-for-open-borders-under-new-scrutiny-after-2018-interview-resurfaces: summary only of a 2018 interview quote about opening doors; no asylum wording confirmed; not saved",
+        "Ballotpedia: not fetched (allowance used on other pages)",
+        "congress.gov: not applicable, no congressional record"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.965Z",
       "by": "source-collector"
     }
   ]

@@ -1017,6 +1017,86 @@
           "sha256": "5dcc97c01c110ad1683445f0dd3d7a712883f9367e6ecf84ec9426d33289ee02"
         }
       }
+    },
+    {
+      "id": "44e2ae2a7b0fac692cd227cbcb5b1753f05ab1e2e80758ae21ee6fc26c972fbb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3091",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3091-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-S-3091-2018 (cosponsor 2018-06-19): S 3091 (115th Congress): Protect Kids and Parents Act.",
+      "subjects": [
+        "Puts asylum applicants covered by the bill on a very fast timetable while they are detained with their children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3091is.xml",
+          "sha256": "31142b6945155293922f5ef6ca794fc5ab0a09107b50a423197be2ec5fcaba1f"
+        }
+      }
+    },
+    {
+      "id": "a1b75e0e52ce9fbd47af9c8b7ad139310490893694e744aa4e10473ad9674127",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/200",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-200-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-27",
+      "note": "co sponsor of US-S-200-2025 (cosponsor 2025-01-27): S 200 (119th Congress): RULES Act.",
+      "subjects": [
+        "Allows asylum applications only at a port of entry",
+        "Shuts out people caught after entering without inspection or overstaying"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s200is.xml",
+          "sha256": "ff165061cfaa60b0eb1cb12bb6f22d503b9ddb7f42bc13d8b18c366a1bbc72b3"
+        }
+      }
+    },
+    {
+      "id": "69845e3a44b655f3331794b004993abe1aa3b8eb158acf7584e9d8e175ffd124",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/696",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-696-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-08",
+      "note": "co sponsor of US-S-696-2023 (cosponsor 2023-03-08): S 696 (118th Congress): Border Safety and Security Act of 2023.",
+      "subjects": [
+        "Lets the Secretary bar entry of people without valid papers or lawful admission at any land or sea border",
+        "Requires that entry ban whenever people cannot be detained or placed in a wait-outside program"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s696is.xml",
+          "sha256": "0dbffc202f29722abc6d62ef6a9852f89d8b4041330c3048c2b7015b333c5987"
+        }
+      }
     }
   ],
   "searches": []

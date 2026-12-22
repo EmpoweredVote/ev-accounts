@@ -1403,6 +1403,33 @@
           "sha256": "f1ecc34458f47767cd94535ab12cafecb9ed1efed162d29053b058702bb5fd45"
         }
       }
+    },
+    {
+      "id": "2a12acd743ebbd3a5052410947d4134295bf47a52783c9af23752f0f8d5383f5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-07",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-07): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
     }
   ],
   "searches": []

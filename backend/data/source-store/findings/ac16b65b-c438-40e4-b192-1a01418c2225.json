@@ -428,7 +428,101 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "a17fb789523ae4c0e9fe678c52a6ef6ba9ba2169bad1d06b1a71d8a38453a62c",
+      "kind": "own-words",
+      "url": "https://bresnahan.house.gov/media/press-releases/bresnahan-votes-secure-border-fund-cbp-and-ice",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "“Keeping our communities safe starts with securing our borders and enforcing the law,” said Rep. Bresnahan. “The American people deserve a secure border, safe communities, and an immigration system that works. Today’s vote helps ensure ICE and CBP have the personnel, technology, and operational support necessary to protect our nation and uphold the rule of law.”",
+      "note": "Statement in his name on his vote to fund ICE and CBP. It speaks of border security and enforcement in general terms and does not mention asylum.",
+      "subjects": [
+        "border security funding",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.754Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6307bf6df8f0cb4d8a4a17de2b8e82afba5bcd61ef0926d0243040a3fbe06e74",
+      "kind": "record",
+      "url": "https://bresnahan.house.gov/media/press-releases/bresnahan-votes-secure-border-fund-cbp-and-ice",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Secure America Act, House passage 214-212 (funds ICE and CBP through September 2029)",
+      "note": "Per his office's release, he voted for the Secure America Act, which funds ICE and CBP hiring, pay, training, equipment, border technology and operations through September 2029. The release does not describe any asylum provisions. Bill number and text not checked.",
+      "subjects": [
+        "border security funding",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.754Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "143d5266199176508e1f7f5b8bcb1373a757203d8953ed365a76dfdaf292157c",
+      "kind": "own-words",
+      "url": "https://fox56.com/news/local/border-patrol-and-congressional-gridlock-immigration-policy-forum-held-in-pittston",
+      "date": "2025-10-24",
+      "date_precision": "day",
+      "passage": "“I watched a family walk around the wall, get on an airplane and fly to Newark. They were on my same flight, and I was only there for a period of thirty hours,”",
+      "note": "Quoted by a local TV news story (WOLF Fox 56) at an October 2025 immigration forum. He describes seeing a family cross near the southern border wall and then fly on to Newark. It is an account of what he saw and does not state a policy on asylum.",
+      "subjects": [
+        "border wall",
+        "people crossing the border illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.754Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "border security funding"
+      ],
+      "places": [
+        "search 1 (name + asylum): returned only mental-institution history pages; nothing on this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): policy explainers only; nothing naming this person",
+        "search 3 (name + Title 42 border): policy explainers only; nothing naming this person",
+        "search 4 (name + border bill asylum 2024): Congressional Record and analyses of 2024 bills; nothing naming this person (he took office in January 2025)",
+        "search 5 (name + immigration issues border): led to his June 9, 2026 House release on the Secure America Act funding vote",
+        "search 6 (site search of his official site for asylum border): no pages from his site returned; read his site directly instead",
+        "On the Record (1 meeting, House floor day 2026-12-03): transcript has only one-minute-speech recognitions with no identifiable words from him on the subject; nothing on the subject",
+        "official site: https://bresnahan.house.gov/issues/ lists a Border Security page; read https://bresnahan.house.gov/issues/border-security and the press release; no asylum text, only funding release and a forum news item",
+        "news search on name plus Laken Riley Act and border: no statement by him found",
+        "blocked: https://ballotpedia.org/Rob_Bresnahan (returned no readable text)",
+        "blocked: https://www.congress.gov/member/robert-bresnahan/B001327 (403)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.754Z",
+      "by": "source-collector"
+    }
+  ]
 }

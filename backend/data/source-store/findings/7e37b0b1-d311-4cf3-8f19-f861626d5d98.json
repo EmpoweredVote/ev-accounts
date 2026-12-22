@@ -879,6 +879,28 @@
           "sha256": "26cb0fe0d7375f3927853312a0608019dcc2932f30876c8633bd2e94c161d03b"
         }
       }
+    },
+    {
+      "id": "157384ecacd45baa7fb93a1ba38cf74b24848ccf73a80fcac42a9201849472cc",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/bulkdata/BILLS/119/1/hr/BILLS-119hr4683ih.xml",
+      "date": "2025-07-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4683-2025",
+      "act": "sponsor",
+      "note": "Securing America's Ports of Entry Act of 2025. He introduced it. It requires at least 1,000 new customs and border officers hired each year, subject to appropriations, until staffing at official crossings meets the agency's own staffing model. It also asks for reports on crossing infrastructure and drug detection and on temporary reassignments of officers between crossings. It says nothing about asylum claims.",
+      "subjects": [
+        "agents at official crossings",
+        "official crossings staffing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.553Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -953,6 +975,38 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "official crossings staffing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person",
+        "search 1 (name + asylum): returned his office's letters on refugee detention and the death of a refugee in Buffalo, and a news story on a DHS hearing; no statement of his on who may ask for asylum or on what terms",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing on this person; results were about the policy in general or other people",
+        "search 3 (Title 42 border): nothing on this person; results were about a different Kennedy and the policy in general",
+        "search 4 (border bill asylum 2024): nothing on this person; he was not yet in Congress in 2024 and results were about other members' bills",
+        "search 5 (immigration issues border): returned news stories on his bill to hire customs officers at official crossings (H.R. 4683), his office's statements on immigration enforcement, and a funding-bill statement; nothing on asylum terms",
+        "search 6 (official site only): the site filter returned no pages from his own site; separately fetched https://kennedy.house.gov/issues (lists an immigration enforcement issue area, no asylum text) and one press release at https://kennedy.house.gov/news/documentsingle.aspx?DocumentID=2358 (about DHS leadership, nothing on asylum)",
+        "congress.gov-style bill records: read saved texts of H.R. 4683 and H.R. 6349 with the bill-text command",
+        "Ballotpedia: not reached by search; no page returned",
+        "news: https://www.wxxinews.org/2025-09-15/border-guards-customs-cbp-hires-buffalo-congressman-tim-kennedy-trump and https://www.investigativepost.org/2025/09/12/kennedy-bill-would-hire-thousands-of-border-officers read; neither carries a full-sentence quote from him on asylum",
+        "https://capac.house.gov/press-release/meng-kennedy-lead-congressional-effort-demanding-reversal-harmful-refugee-detention read; concerns detention of admitted refugees, not asylum at the border, so not saved",
+        "not reviewed: Fox News story on a DHS hearing (https://www.foxnews.com/politics/noem-confronts-democrats-over-nyc-crime-asylum-abuses-members-hurl-accusations) - search summary says his part was about security funding, not asylum"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.553Z",
+      "by": "source-collector"
     }
   ]
 }

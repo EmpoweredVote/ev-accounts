@@ -104,6 +104,95 @@
         "fetched_at": "2026-12-02T21:52:28.069Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "615413922876f94ddddd2edc0b8b6d614e535a9ac7f3fd279db8239013b23ea7",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/news/washington-secrets/3057924/rfk-jr-border-fixes-wall-2600-agents-remain-mexico/",
+      "date": "2024-06-24",
+      "date_precision": "day",
+      "passage": "“No nation can survive with an open border,” Kennedy told the Oklahoma convention. “I strongly believe that we should have a humane immigration policy that reflects the compassion of our country and the values of our country and the fact that we are all immigrants. But it has to be legal immigration.”",
+      "note": "Quoted by the Washington Examiner from a Q&A at a national sheriffs' convention while he was a presidential candidate. The same story reports (in the reporter's words, not a direct quote) that he said Remain in Mexico should be restored, 300 immigration judges placed at the border to shorten asylum waits, 2,600 more agents hired, and fencing built in places migrants typically cross.",
+      "subjects": [
+        "waiting in Mexico",
+        "more immigration judges at the border",
+        "faster asylum decisions",
+        "border wall and barrier",
+        "border agents",
+        "legal immigration pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.583Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e2bee20ce66785cdee2c062c6e73078836f8a162b80e76725a71cb70d91d2fb1",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/rfk-jr-says-he-will-make-border-impervious-if-elected-title-42-expire",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "\"I will make the border impervious,\" Kennedy said. \"We cannot release people, illegal aliens across the border.\"",
+      "note": "Quoted by Fox News Digital in a phone interview on the day Title 42 was due to expire. He also said the situation is a humanitarian crisis and that policies driving mass migration, such as past U.S. foreign policy in Central America, need to change.",
+      "subjects": [
+        "ending release into the country",
+        "stopping claims at the border",
+        "causes of migration",
+        "Title 42 expiry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.583Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e69a76d79aec014ef035bbaecce803f5f1ee22ae7ff8972d789747956a6044b2",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/rfk-jr-visits-southern-border-arizona-calls-migrant-crisis-unsustainable",
+      "date": "2023-06-07",
+      "date_precision": "day",
+      "passage": "\"They’re put on buses and they're brought to the Border Patrol station where they're processed. After 4 or 5 days, they're released on their own recognizance into our country and most of them are never seen or heard from again,\"",
+      "note": "Quoted by Fox News from a video he recorded at the Arizona border. He criticized release of migrants after processing and said the crisis is unsustainable. The page also quotes his post saying it is inhumane and hypocritical to deny immigration while creating the conditions that drive it.",
+      "subjects": [
+        "ending release into the country",
+        "causes of migration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.583Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4fca95f6fe98251a5721b63571a2122d7e160e314cbf19ca52a32a722e7da122",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/rfk-jr-border-visit-trump-dems-reversal-policies-reached-pettiness",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "passage": "\"But you do need surveillance on most of the border – we need a physical barrier in the places where it is [needed].\"",
+      "note": "Quoted by Fox News in an interview after a three-day border visit. He said he does not think a 2,200-mile wall is needed but that surveillance and barriers are needed in some places.",
+      "subjects": [
+        "border wall and barrier"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.583Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -132,6 +221,37 @@
       ],
       "found": 5,
       "at": "2026-12-02T21:52:28.069Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "more immigration judges at the border",
+        "faster asylum decisions",
+        "border wall and barrier",
+        "border agents",
+        "ending release into the country",
+        "legal immigration pathways",
+        "Title 42 expiry",
+        "causes of migration"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 (name + asylum): only biographies of the 1960s namesake; nothing on this person",
+        "search 2 (Remain in Mexico / MPP): general policy pages; none name this person",
+        "search 3 (Title 42 border): 2023 news coverage of this person's border pledges, used below",
+        "search 4 (border bill asylum 2024): congressional and advocacy pages on the 2024 Senate border bill; none name this person; he held no legislative seat",
+        "search 5 (immigration issues border): 2023-2024 campaign-era news stories quoting him, used below; ontheissues.org read as a lead only",
+        "search 6 (site:hhs.gov asylum border): HHS pages on unaccompanied children and benefits eligibility; nothing on asylum at the border, not saved",
+        "the 2024 campaign site (https://www.kennedy24.com/immigration): returned an empty page",
+        "blocked: https://www.washingtontimes.com/news/2024/jun/26/rfk-jrs-border-fixes-finish-wall-2600-more-agents-/",
+        "blocked: https://m.washingtontimes.com/news/2024/jan/30/robert-f-kennedy-jr-presidential-candidate-says-bo/",
+        "Congress.gov and Ballotpedia: not applicable or not fetched; he is a cabinet secretary with no bill sponsorships or votes"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.583Z",
       "by": "source-collector"
     }
   ]

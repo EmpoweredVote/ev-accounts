@@ -983,6 +983,33 @@
           "sha256": "478ec658576fcaac4568cffac364d39a868267f19aaf819ea12a55fc5eeddff8"
         }
       }
+    },
+    {
+      "id": "54283c4af18069a2ec9a485e530e67e8c551a1927efba42aadd44cffeafef30e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9470",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9470-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-12-08",
+      "note": "co sponsor of US-HR-9470-2022 (cosponsor 2022-12-08): HR 9470 (117th Congress): American SAFER Act of 2022.",
+      "subjects": [
+        "Makes wider fast-track removal mandatory for the covered group",
+        "Applies fast-track removal wherever a person is found"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr9470ih.xml",
+          "sha256": "a0f33a2f042656a4b763d2772b5b91c0dcf1e97db400cb17d9cb65fd0fa8fcff"
+        }
+      }
     }
   ],
   "searches": [

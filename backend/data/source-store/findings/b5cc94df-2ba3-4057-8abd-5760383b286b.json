@@ -182,6 +182,26 @@
         "fetched_at": "2026-10-31T00:12:31.522Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "acfa7faec35a7e916574e48bae6b0f3ef99cf2700c72d2c9aac6398a36e43d31",
+      "kind": "own-words",
+      "url": "https://ontheissues.org/international/Charles_Booker_Immigration.htm",
+      "date": "2020-06-17",
+      "date_precision": "day",
+      "passage": "I fully support comprehensive immigration reform with a pathway to citizenship for young people and adults. I support legislation that makes it illegal to separate children from their families, end the \"Remain in Mexico\" policies, reassess legal immigration quotas, codify Deferred Action for Childhood Arrivals and Deferred Action for Parents of Arrivals, and create a path to citizenship for undocumented immigrants who contribute to American society. Let me be clear, no person is illegal.",
+      "note": "Secondhand copy: the page credits this text to his 2020 Senate campaign website (dated Jun 17, 2020), which I could not reach. He states support for legislation ending the Remain in Mexico policies, among other immigration items. Original page not verified.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.794Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -209,6 +229,37 @@
       ],
       "found": 7,
       "at": "2026-10-31T00:12:31.522Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "general support for the right to asylum",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "status note: the brief calls this person a sitting member of Congress, but they have never held a federal seat. They were a Kentucky state House member, then led a state governor's office, and were the 2026 Senate nominee; the Wikipedia article says they lost the Nov 2026 general election. Congress.gov has no sponsorships or votes to check.",
+        "On the Record (0 appearances, 0 candidates)",
+        "search 1 '\"Charles Booker\" asylum': nothing on the subject (returned a different Charles F. Booker and mental-asylum pages)",
+        "search 2 '\"Charles Booker\" Remain in Mexico OR Migrant Protection Protocols': nothing on the subject (policy explainers and hearings, none naming this person)",
+        "search 3 '\"Charles Booker\" Title 42 border': nothing on the subject (results were all about a different senator from another state)",
+        "search 4 '\"Charles Booker\" border bill asylum 2024': nothing on the subject (2024 Senate border bill coverage about a different senator)",
+        "search 5 '\"Charles Booker\" immigration issues border': returned https://ontheissues.org/international/Charles_Booker_Immigration.htm, a third-party page copying his 2020 campaign-site text; read it directly and saved it, noting it is secondhand",
+        "search 6 'site:charlesbooker.com asylum border immigration': nothing on the subject; charlesbooker.com is a different person's site (a composer), so not used",
+        "extra searches: a 2026 Senate immigration query and one extended query on his campaign site; both returned only the ontheissues page and a KFTC candidate page",
+        "https://archive.kftc.org/election/federal/charles-booker and https://archive.kftc.org/blog/kentucky-senate-candidate-charles-booker: fetched, no asylum or immigration passage in the page text",
+        "Wikipedia article for the Kentucky politician: read, for status only; no asylum material",
+        "blocked: https://ballotpedia.org/Charles_Booker (403)",
+        "not reviewed: https://bookerforkentucky.com (2020 campaign site; does not load; no web archive copy of /issues); 2026 campaign site not found (guessed addresses were parked pages or did not load)",
+        "congress.gov: not applicable, never a member of Congress"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.794Z",
       "by": "source-collector"
     }
   ]

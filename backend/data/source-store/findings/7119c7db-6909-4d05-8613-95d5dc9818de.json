@@ -1742,6 +1742,88 @@
           "sha256": "2ba2212acd3c5d3ef087e1a1d306bf14620256250193fe2e8861450b6e030d9b"
         }
       }
+    },
+    {
+      "id": "97f7ee0a44d41372afa4e9ee53dbfac0337d6f0d2ed0c2c08f7a470b804cd750",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6134",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6134-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-26",
+      "note": "co sponsor of US-HR-6134-2018 (cosponsor 2018-06-26): HR 6134 (115th Congress): Equal Protection of Unaccompanied Minors Act.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Allows removal to a safe third country without an agreement",
+        "Bars asylum for people covered by the gang provisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6134ih.xml",
+          "sha256": "166ccff443c93ea7df3e8143ef1665def80bc98e1f2b685cae95c25a93d823aa"
+        }
+      }
+    },
+    {
+      "id": "5a9f126edfa0f03f59dbb141ca25da849880e7f79d2f23feadaa864ae717a252",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1153",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1153-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-02-27",
+      "note": "co sponsor of US-HR-1153-2015 (cosponsor 2015-02-27): HR 1153 (114th Congress): Asylum Reform and Border Protection Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements are probably true",
+        "Makes it easier to find someone firmly resettled in another country and so barred from asylum",
+        "Recognizes persecution over home schooling as a ground for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr1153ih.xml",
+          "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
+        }
+      }
+    },
+    {
+      "id": "3e63b3d3fd7dcd983091d54bbe2e99595acd904f869057d0e084403e30d17e4d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2737",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2737-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2737-2023 (cosponsor 2023-04-20): HR 2737 (118th Congress): Stop the Invasion Act.",
+      "subjects": [
+        "Requires suspending entry of people without valid papers or lawful admission when monthly encounters average above 30,000"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2737ih.xml",
+          "sha256": "a444f03d1e7a9f2cd152dd6a2a73acbe37cf4d0228bf85eac534b1855492df7a"
+        }
+      }
     }
   ],
   "searches": [

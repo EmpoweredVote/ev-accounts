@@ -1370,6 +1370,113 @@
           "sha256": "ac4cecd65f1bcfd36803ded35ff79853fe361e81aa0f1387c5c4ee68b40ceb26"
         }
       }
+    },
+    {
+      "id": "eedc106004873ae92b1e3389fcf21fa89cc9b44e350a3cc334a44d7f8fcfb360",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/nm-congressional-democrats-statement-biden-administration-reinstating",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "The United States must uphold its responsibility under domestic and international law to process people seeking asylum. People fleeing persecution and torture have rights to not be returned to danger and the government must treat them with respect and humanity.",
+      "note": "Joint statement of the four-member New Mexico delegation, including her, on the lifting of Title 42 expulsions and the return of asylum processing. Hosted on a co-signer's House site.",
+      "subjects": [
+        "Title 42",
+        "general support for the right to asylum",
+        "pausing asylum at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.156Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "792f94dbdb2668626bc2ead8cc0fc9080740fbf4eed6839e5cc1eae42b68063a",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/nm-congressional-democrats-statement-biden-administration-reinstating",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "As the Biden Administration reinstates humanitarian protections at our border, it must use resources to create an orderly asylum processing system that protects those fleeing their countries, communities along the border, and our law enforcement personnel.",
+      "note": "Same joint statement; calls for an orderly asylum processing system and attention to border communities.",
+      "subjects": [
+        "Title 42",
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.156Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b556ccd4a9968051e3e2251affe409dcb99a1c69ee2201e42657125953eacd53",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/Issues/Issue/?IssueID=14897",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "To assist with an influx of migrants at our southern border, I voted for robust funding  to hire 22,000 Border Patrol Agents and an additional 150 Customs and Border Protection Officers to effectively process migrants at ports of entry.",
+      "note": "Her official immigration issue page (undated; it links a December 2022 post). Says she voted for funds for Border Patrol agents and port-of-entry officers to process migrants, and ties border management to broader immigration reform.",
+      "subjects": [
+        "border wall, agents or troops",
+        "ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.156Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eaff39afb69cafc793ddef6d6dd53aa0bffb6ac2444dadefc43a8d0381259c51",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/Issues/Issue/?IssueID=14897",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I am a strong supporter of the U.S. Citizenship Act. If enacted, this legislation would create an earned path to citizenship, address the root causes of migration that cause people to flee their countries, and enhance effective border security and drug interdiction technology.",
+      "note": "Her official immigration issue page; states support for the U.S. Citizenship Act, which includes addressing root causes of migration.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.156Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "65ddd20a2981a0c4bc7231704f920dbe0dfa64d4add744801c74b88b9c27613c",
+      "kind": "own-words",
+      "url": "https://radiocafe.media/teresa-jan-26/",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "I know because there are too many ways in which the caps are too low, refugees, asylums.",
+      "note": "Radio interview transcript, speaking as herself about the House Hispanic caucus's comprehensive reform policy: says the admission caps for refugees and asylum are too low and should rise.",
+      "subjects": [
+        "general support for the right to asylum",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.156Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1418,6 +1525,35 @@
       "found": 5,
       "at": "2026-10-27T18:39:02.622Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum at the border",
+        "Title 42",
+        "border agents and funding",
+        "support for right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"Teresa Leger Fernandez\" asylum: nothing on the subject in her own words; results were her Spain citizenship letter and general asylum pages",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming her; only general policy pages",
+        "search 3 Title 42 border: found a joint statement by the New Mexico delegation (April 1, 2022) on restoring asylum processing, fetched and saved",
+        "search 4 border bill asylum 2024: nothing tying her to an asylum bill; only a roll call listing and general bill analyses",
+        "search 5 immigration issues border: led to her official immigration issue page (fetched, saved), a 2021 radio interview (fetched, saved), an August 2025 public TV interview page with only a one-line summary (video, not reviewed: https://www.newmexicopbs.org/productions/newmexicoinfocus/rep-leger-fernandez-on-ice-and-immigration-under-trump/), and an issue-tracking page with nothing on asylum or border",
+        "search 6 official site only: the site operator returned no pages from her site; I read her issues page and immigration issue page directly, and her press-release search page returned no asylum items",
+        "her official site immigration issue page: read",
+        "blocked: https://ballotpedia.org/Teresa_Leger_Fern%C3%A1ndez (403)",
+        "congress.gov: not opened; three existing co-sponsorships already on file"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.156Z",
+      "by": "source-collector"
     }
   ]
 }

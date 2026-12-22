@@ -718,7 +718,90 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "a6b60501cc01d3b8a4b73a64a1cfc1f817d83b9b54d0e00336446d8a29eba0ac",
+      "kind": "own-words",
+      "url": "https://maxmiller.house.gov/posts/miller-votes-to-secure-southern-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Joe Biden’s border policies have allowed millions of people to illegally enter our country. Drug cartels, gangs, human traffickers, and terrorists exploit the crisis to harm Americans.",
+      "note": "Quote from his own House office release, speaking in support of H.R. 2 on the floor. Frames the border situation around illegal entry and crime; says nothing directly about who may ask for asylum or on what terms.",
+      "subjects": [
+        "border security",
+        "illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.992Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "22e28e4cc2df349e5c02adfb495b9ab4412472c6ffd994c97956aa40688f5cff",
+      "kind": "record",
+      "url": "https://maxmiller.house.gov/posts/miller-votes-to-secure-southern-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "Passage of H.R. 2, Secure Our Border Act of 2023",
+      "note": "His own release says he voted for H.R. 2 and that it passed the House. The release lists the wall, 22,000 more Border Patrol agents, retention bonuses, Operation Stonegarden grants and data disclosure. The bill text on file also has a Title I on asylum reform: a safe-third-country bar, credible fear interviews, asylum fees and eligibility limits. Vote taken from his release because the House clerk page returned a 503 error.",
+      "subjects": [
+        "border wall",
+        "border agents",
+        "asylum bar for passing through another country",
+        "stricter asylum interview",
+        "asylum fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:18.992Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "stopping asylum claims at the border",
+        "border wall",
+        "border agents",
+        "faster asylum decisions",
+        "legal ways to apply",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 (name + asylum): nothing about this person; results were other people and mental asylums",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing about this person",
+        "search 3 (name + Title 42 border): nothing about this person; results were other members and officials with similar names",
+        "search 4 (name + border bill asylum 2024): returned his own 2023 release on the Secure Our Border Act (read); a scorecard snippet it cited named an unrelated bill, so it was not used",
+        "search 5 (name + immigration issues border): returned the same release; the rest were a different person",
+        "search 6 (official site only, asylum border): the site: operator returned nothing from his site; I read his site's release page directly and tried the issues pages (both 404)",
+        "his official site: https://maxmiller.house.gov/posts/miller-votes-to-secure-southern-border (read)",
+        "bill text H.R. 2 (2023) read from the saved store: Title I covers asylum reform, safe third country, credible fear interviews, asylum fees",
+        "blocked: https://clerk.house.gov/evs/2023/roll219.xml and https://clerk.house.gov/Votes/2023202 (503 error), so the vote is cited from his own release",
+        "blocked: https://www.congress.gov/member/max-miller/M001222 (403), so sponsorships and co-sponsorships were not checked there",
+        "not reviewed: Ballotpedia and campaign site; allowance of web searches used on the six minimum lines",
+        "https://grades.numbersusa.com/gradecard/19806/career: page loads only after location access; nothing readable"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:18.992Z",
+      "by": "source-collector"
+    }
+  ]
 }

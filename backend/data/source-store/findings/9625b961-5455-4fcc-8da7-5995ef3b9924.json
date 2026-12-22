@@ -1367,7 +1367,125 @@
           "sha256": "e10f3fba73ec4a6b7ed4884f4841edd63722270ef733e6709724faa57b17a344"
         }
       }
+    },
+    {
+      "id": "20d0265eb65fe426237e2b7c7779c9c29af1897fb1a259d5f6adf81bfbc24c63",
+      "kind": "own-words",
+      "url": "https://schrier.house.gov/sites/evo-subsites/schrier.house.gov/files/evo-media-document/Schrier%20Title%2042%20Letter.pdf",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "passage": "There are not enough immigration lawyers and judges to allow each potential immigrant the opportunity to make their case and to fairly evaluate the merits of each claim for asylum.",
+      "note": "In her letter to the President about ending Title 42, she says there is too little immigration court capacity to give each person a chance to make an asylum case and have it fairly weighed. The same letter asks how many credible fear assessments can be processed per day.",
+      "subjects": [
+        "hearing for asylum claims",
+        "faster asylum decisions",
+        "Title 42 border pause"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.651Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da36796f393b3bdaf5c0594466ed253f3d23ed55ebcbfca4af518b985165c923",
+      "kind": "own-words",
+      "url": "https://schrier.house.gov/media/press-releases/statement-letter-president-biden-title-42",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "passage": "I believe strongly that the Biden Administration should not end Title 42 without a comprehensive plan that provides order and security, ensures safety, and prevents a humanitarian crisis on either side of the border.",
+      "note": "Quoted from her letter in a press release. She agrees the health reason for Title 42 has changed but asks for a border plan before it ends.",
+      "subjects": [
+        "Title 42 border pause",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.651Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c3eaabd2964de61adb3812a20565b96f53e20beca08e8af630e4f35e4893a80",
+      "kind": "own-words",
+      "url": "https://schrier.house.gov/media/press-releases/congresswoman-schriers-statement-bidens-executive-order-border",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "President Biden's Executive Order is a start, but it does not address many other pressing immigration issues. Congress needs to act.",
+      "note": "Her statement on the June 2024 executive order barring migrants from entering unlawfully; she calls it a start and says Congress must act on comprehensive reform.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "border executive order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.651Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8cf7acb376f0c4a5291b90bfe067e644ebd9ef4c93c1d4c6a62e71f7ed288a2c",
+      "kind": "own-words",
+      "url": "https://schrier.house.gov/media/press-releases/schrier-takes-bold-action-votes-toughest-border-security-package-history",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "passage": "Funding our border is an important first step, but we must continue working to fix our broken immigration system and improve security at our border.",
+      "note": "Release on her vote for the 2024 appropriations package, which she says funds 22,000 border patrol agents and added money to detect fentanyl at the border. No asylum terms mentioned.",
+      "subjects": [
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.651Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or transit",
+        "pausing asylum claims at the border (Title 42)",
+        "asking asylum after illegal crossing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways or appointments",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings; the extraction found no appearances for this person)",
+        "search 1 \"Kim Schrier\" asylum: only general asylum pages, nothing naming her",
+        "search 2 \"Kim Schrier\" Remain in Mexico / Migrant Protection Protocols: nothing naming her",
+        "search 3 \"Kim Schrier\" Title 42 border: found her April 2022 letter and press release on Title 42 (both fetched)",
+        "search 4 \"Kim Schrier\" border bill asylum 2024: found her June 2024 statement on the border executive order and her April 2024 release on the border funding package (both fetched)",
+        "search 5 \"Kim Schrier\" immigration issues border: found her House press releases and the campaign site immigration page (fetched); a June 2026 release on ICE and CBP funding (fetched, about enforcement agency oversight, not asylum, so not saved)",
+        "search 6 site:schrier.house.gov asylum border: returned no pages from her site, only other members' pages and Congressional Record listings",
+        "the member's official site (press release pages read directly with curl)",
+        "campaign site immigration page https://www.drkimschrier.com/?p=178 (read; undated and says nothing on asylum terms, so not saved)",
+        "congress.gov bill pages for her sponsorships: H.R. 541 (2019) already on file; bill text held in our store",
+        "blocked: https://ballotpedia.org/Kim_Schrier (403)",
+        "not reviewed: her vote on H.R. 2 (Secure the Border Act, May 2023); the roll call page I tried returned nothing and the Congressional Record page I opened did not show the tally"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.651Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -127,6 +127,90 @@
         "fetched_at": "2026-10-30T15:00:10.217Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bbd8240aff5cc449e2b0423164a454cafc9bbdd616838ce8a4bf2ada3fe17379",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2026-05-01/seth-bodnar-interview",
+      "date": "2026-05-01",
+      "date_precision": "day",
+      "passage": "First and foremost, I believe we need strong borders in this country. You can't be a nation state without enforcing your immigration laws, and I think most Americans agree on that. I think we also can agree that we can enforce those immigration laws without treating our fellow human beings like animals and without trampling on the individual liberties of citizens. Again, there are solutions out there for comprehensive immigration reform.",
+      "note": "Montana Public Radio interview. Answering a question on the federal approach to immigration enforcement, he says he wants strong borders and enforced immigration laws, carried out humanely and with respect for citizens' liberties, and points to comprehensive reform. He does not mention asylum.",
+      "subjects": [
+        "border enforcement in general",
+        "comprehensive immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.800Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a864847e21822f3adcc79ec441023bf6dabab2ec378a8210c4225b293803f0b4",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2026-05-01/seth-bodnar-interview",
+      "date": "2026-05-01",
+      "date_precision": "day",
+      "passage": "In fact, we saw some of those proposed before the 2024 election, and those were put on hold because it was wanted to be used as a weapon to win an election.",
+      "note": "In the same interview he refers to comprehensive immigration reform proposals made before the 2024 election (read in context as the 2024 Senate border bill, though he does not name it) and says they were shelved for electoral reasons. No stated view on its asylum terms.",
+      "subjects": [
+        "comprehensive immigration reform",
+        "2024 border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.800Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c87cf670a7979bea46e84406a7b2c93042791c7f83a8463ca7262189aa90bd38",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate",
+      "date": "2026-10-18",
+      "date_precision": "day",
+      "passage": "We need strong borders and we need to enforce our immigration laws we should do that We must do that without allowing a masked untrained paramilitary force to to run through our cities trampling the individual liberties of American citizens and in ignoring due process rights and three we need comprehensive immigration reform,",
+      "note": "Quote carried by NBC Montana from a Senate candidate forum. He calls for strong borders and enforcement of immigration law, objects to how federal agents operate in cities and to ignoring due process rights, and calls for comprehensive reform. No mention of asylum terms.",
+      "subjects": [
+        "border enforcement in general",
+        "due process",
+        "comprehensive immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.800Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d88518d8bb865c210b6dd04bea6f68cec58cc18ba627fe542448c856fb7d1002",
+      "kind": "own-words",
+      "url": "https://www.kxlf.com/news/montana-politics/montana-u-s-senate-hopeful-seth-bodnar-talks-tariffs-war-and-running-without-a-party",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "passage": "I think about immigration. I believe we need to enforce our borders. I believe that we need to ensure that violent criminals are removed from this country. I also believe that we can do that without infringing upon the individual liberties of Montanans.",
+      "note": "Interview carried by KXLF (Montana TV station), answering a question on the president's term so far. He supports border enforcement and removing violent criminals, while keeping individual liberties intact. No mention of asylum.",
+      "subjects": [
+        "border enforcement in general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.800Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -207,6 +291,41 @@
       ],
       "found": 1,
       "at": "2026-10-30T15:00:10.217Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "border enforcement in general",
+        "comprehensive immigration reform"
+      ],
+      "places": [
+        "status: lost the 2026-11-03 general election (independent candidate for U.S. Senate in Montana, never a sitting member of Congress); conceded that night per https://dailymontanan.com/2026/11/04/republican-kurt-alme-declares-victory-independent-seth-bodnar-concedes/. Findings below are from the campaign period and kept for the record.",
+        "search 1 (name + asylum): nothing about him; results were general asylum stories and an unrelated person with a similar surname",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing about him; only general policy pages",
+        "search 3 (name + Title 42 border): nothing about him; only general Title 42 pages",
+        "search 4 (name + border bill asylum 2024): nothing about him; only coverage of the 2024 Senate border bill",
+        "search 5 (name + immigration issues border): nothing about him; results were House hearings and other members' pages",
+        "search 6 (official site only, asylum border): the site: operator was run on a guessed domain and returned only unrelated wire stories from one TV station; the real campaign site was then read directly (https://www.sethformontana.com/ and /issues): it lists (heading only, not saved as a finding since the page shows no date) 'Secure our border and enforce immigration laws' as a priority but has no asylum text",
+        "On the Record: 0 meetings on file",
+        "campaign site https://www.sethformontana.com/: read; only a priority headline on borders, nothing on asylum",
+        "Ballotpedia: blocked: https://ballotpedia.org/Seth_Bodnar (403 to curl, empty to fetch tool); result status taken from a Ballotpedia news search result and the Daily Montanan story",
+        "congress.gov: no sponsorships or votes possible, since he has held no seat in Congress",
+        "https://www.mtpr.org/montana-news/2026-05-01/seth-bodnar-interview: read, one own-words answer on immigration",
+        "https://www.kxlf.com/news/montana-politics/montana-u-s-senate-hopeful-seth-bodnar-talks-tariffs-war-and-running-without-a-party: read, one answer on immigration",
+        "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate: read, one quoted answer on immigration",
+        "blocked: https://independentpoliticalreport.com/2026/05/independent-u-s-senate-candidate-seth-bodnar-discusses-healthcare-costs-immigration-in-new-interview/ (security block)",
+        "not reviewed: https://www.newsfromthestates.com/node/428816 and https://missoulacurrent.com/bodnar-independent-campaign/ (search leads, not opened)",
+        "ontheissues.org page: lead only, not cited; no asylum text found in any source read"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.800Z",
       "by": "source-collector"
     }
   ]

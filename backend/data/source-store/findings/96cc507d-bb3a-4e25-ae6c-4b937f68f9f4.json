@@ -944,6 +944,92 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "b53149feb21fbb9835806baa18b3be9147703f9c42b2b02a4aca897857e22e33",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On passage of H.R. 2, Secure the Border Act",
+      "note": "Voted yes on passage (219-213). Title I of the bill raises the credible fear screening standard to 'more likely than not', sets an asylum application fee of at least $50, delays and limits work permits for applicants (including those who entered between ports of entry), narrows particular-social-group claims, and makes transit through another country a factor against a favorable decision. Title III covers regional cooperation on asylum.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.656Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e1b490c9d9929089d7ec5812b11b39554a2b70eeae3429012e5b61cb9aaa35e0",
+      "kind": "own-words",
+      "url": "https://laurellee.house.gov/media/press-releases/rep-laurel-lee-administrations-border-policies-have-led-national-security-and",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "House Republicans know that border security is national security—that is why we must pass the Secure the Border Act. This legislation will increase the number of Border Patrol agents, strengthen current law to protect unaccompanied children, and bolster our border’s infrastructure.",
+      "note": "Prepared floor remarks in support of H.R. 2, naming more Border Patrol agents, child protections and infrastructure as its aims. She does not mention the asylum provisions in the remarks.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.656Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "16812e71fc2e102a5faccf39f95457b0d9dd3b36f18d2c56ee00d99102d1ad5b",
+      "kind": "own-words",
+      "url": "https://laurellee.house.gov/media/press-releases/rep-laurel-lee-administrations-border-policies-have-led-national-security-and",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Allowing an open, lawless border is not humanitarian. When we fail to control our borders, the drug cartels win.",
+      "note": "From the same floor remarks: she says an open border is not humanitarian and ties lack of border control to cartel gains.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.656Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "916d912ccb72c0b31dfd9446efa069ce3e9196925f94abc28636ca3d9891ff18",
+      "kind": "own-words",
+      "url": "https://laurellee.house.gov/media/press-releases/rep-laurel-lees-statement-president-bidens-border-executive-order",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Only now, as the crisis he created starts to impact his re-election campaign, is President Biden willing to act, but it’s too little, too late. Unfortunately, this weak executive order doesn’t repair the damage that has been done.",
+      "note": "Statement on the June 2024 executive order limiting asylum at the border: she calls it too little, too late and weak, and asks for passage of the Secure the Border Act instead. It does not say what rule on asylum she wants.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.656Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -990,6 +1076,39 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings on file for this person)",
+        "search 1, name + asylum: returned only unrelated results about old mental hospitals; nothing on the subject",
+        "search 2, name + Remain in Mexico / Migrant Protection Protocols: returned hearings and policy explainers, none naming this person; nothing on the subject",
+        "search 3, name + Title 42 border: returned results about other people with the same surname; nothing on the subject",
+        "search 4, name + border bill asylum 2024: no bill of hers on asylum found; led to the H.R. 2 vote, checked on the House Clerk roll call page",
+        "search 5, name + immigration issues border: found her official press releases (June 2023, May 2023, Sept 2023, June 2024) and a news story; opened the official ones",
+        "search 6, her official site with asylum border: site filter returned nothing from her site; the site's own search is blocked: https://laurellee.house.gov/search?keys=asylum",
+        "her official site: read four border press releases and her issues page; her only issue area on the subject is law enforcement and community safety; no statement on who may ask for asylum or on what terms",
+        "bill text: H.R. 2 (118th) read from the saved copy via the bill-text command",
+        "H.R. 2 House vote: the Clerk's page, read through the fetch tool's summary (direct download refused)",
+        "blocked: https://www.congress.gov/member/laurel-lee/L000597 (bot check, sponsorship list not read)",
+        "blocked: https://www.mediaite.com/media/tv/congresswoman-rages-that-border-agents-who-want-to-fight-are-instead-passing-out-blankets-to-migrants/ (bot check, TV interview quote not read)",
+        "blocked: https://ballotpedia.org/Laurel_Lee (page returned no text)",
+        "a 2025-2026 news search found nothing from her on asylum; a July 2026 committee bill draft found was introduced by another member, not saved"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.656Z",
+      "by": "source-collector"
     }
   ]
 }

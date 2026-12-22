@@ -586,6 +586,34 @@
           "sha256": "044d7e4c0d48cda94411a1f7c7283e1dd49dd4cfb8af137f6a1cf4a29143513e"
         }
       }
+    },
+    {
+      "id": "45c89627af8d51540063281792b6a0f8312ffbfa6d0c2fc9ea290c924331eb30",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1153",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1153-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2016-01-12",
+      "note": "co sponsor of US-HR-1153-2015 (cosponsor 2016-01-12): HR 1153 (114th Congress): Asylum Reform and Border Protection Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements are probably true",
+        "Makes it easier to find someone firmly resettled in another country and so barred from asylum",
+        "Recognizes persecution over home schooling as a ground for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr1153ih.xml",
+          "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
+        }
+      }
     }
   ],
   "searches": [

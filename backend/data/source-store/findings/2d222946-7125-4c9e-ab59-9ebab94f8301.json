@@ -647,6 +647,27 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "862408540f2cab0ed73b015fd110a309d53f8457b68aebbf755a6f4176fce4d6",
+      "kind": "own-words",
+      "url": "https://myfloridacfo.com/news/pressreleases/press-release-details/2025/02/18/photo---broll-release-cfo-jimmy-patronis--florida-leads-on-border-security---illegal-immigration-crackdown",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "passage": "This crisis is man-made; the Biden Administration’s indifference has bankrolled drug cartels, poisoned our children with fentanyl, and facilitated increased human trafficking.",
+      "note": "Statement in his name as Florida CFO, before he joined Congress. Speaks about border security, cartels and trafficking; says nothing about who may ask for asylum or on what terms. Saved only because nothing closer was found.",
+      "subjects": [
+        "border security",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.224Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -678,6 +699,38 @@
       ],
       "found": 5,
       "at": "2026-10-22T21:38:38.666Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security and agents",
+        "related border cosponsorships"
+      ],
+      "places": [
+        "web search 1 (name + asylum): returned only general asylum coverage, nothing naming him",
+        "web search 2 (name + Remain in Mexico / Migrant Protection Protocols): only general policy pages, nothing naming him",
+        "web search 3 (name + Title 42 border): only general Title 42 pages, nothing naming him",
+        "web search 4 (name + border bill asylum 2024): only general 2024 border bill coverage, nothing naming him; he was a state official then, not in Congress",
+        "web search 5 (name + immigration issues border): found his former state-office border statements, a 2026 DHS funding statement, and news coverage",
+        "web search 6 (site:patronis.house.gov asylum border): returned no pages from his own site, nothing on the subject",
+        "On the Record (1 meeting, 2026-12-03 House floor): nothing on the subject in the transcript",
+        "his House site https://patronis.house.gov/ and /issues: read, no asylum content; the DHS shutdown statement page was read and is about agency funding, not asylum",
+        "his former state office press release of 2025-02-18 on Florida border security: read, saved as closest available words (no asylum terms)",
+        "congress.gov-style record via https://www.govinfo.gov/content/pkg/CRI-2026/html/CRI-2026-PATRONIS-JIMMY-C8D51.htm (2026 Congressional Record index): cosponsorships include eliminating the Diversity Immigrant Visa, mandatory E-verify, birthright citizenship clarification, family-immigrant reduction; no asylum bill",
+        "Ballotpedia: not reviewed, not opened within allowance",
+        "blocked: https://floridianpress.com/2026/04/house-rejects-senate-dhs-funding-bill-that-excludes-ice-cbp/ (403)",
+        "blocked: https://www.publicnow.com/view/1EB3CFB02CAC51F516A28A2BD8066DE560C53D15?1712342890 (403)",
+        "blocked: https://myfloridacfo.com/news/pressreleases/press-release-details/2024/04/05/cfo-jimmy-patronis-statement-on-visit-to-eagle-pass-texas (404)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.224Z",
       "by": "source-collector"
     }
   ]

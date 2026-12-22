@@ -190,6 +190,68 @@
           "sha256": "16ac8058d73137cfefc981316ca66ecbcdedd11533be8975a8b95aed6f3ebd85"
         }
       }
+    },
+    {
+      "id": "efaf0176b0dcf167e639959cfe59b08036c791a08299a65b4c497204bd87bbf8",
+      "kind": "own-words",
+      "url": "https://www.foxbusiness.com/politics/immigrants-gop-lawmaker-asylum",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "passage": "Their lives aren't threatened, they're coming for the American dream. They want a better opportunity in America as opposed to Guatemala or El Salvador or Honduras. That's why they're coming.",
+      "note": "Quoted by Fox Business in an interview after a visit to the Yuma, Arizona border, when asked how agents can better assess asylum claims. He said agents struggle because some migrants \"don't have legitimate claims for asylum.\"",
+      "subjects": [
+        "stricter asylum screening",
+        "asylum claims not legitimate"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.857Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "670f37c68569ee69a55f1686c4820633cddb7ad61e2620a8e12e654a066852e4",
+      "kind": "own-words",
+      "url": "https://www.foxbusiness.com/politics/immigrants-gop-lawmaker-asylum",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "passage": "takes away the incentive for the migrants to come to our border.",
+      "note": "Fox Business reports he praised the Attorney General's decision to deny bail to asylum seekers who cross illegally rather than at a port of entry, and quotes him saying this about the policy. Only this fragment is a direct quote; the rest is the outlet's paraphrase.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "detention of asylum seekers who cross between crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.857Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "10c33d603bd254d2df72a3fd9ea3f799888431a9262becb935f2d98e6f4ef86d",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/politics/us-rep-sean-duffy-supports-funding-border-wall-hopes-avoid-government-shutdown",
+      "date": "2018-12-14",
+      "date_precision": "day",
+      "passage": "I don't know how this is going to play out. I want to keep the government open, but I also want to secure our border. Border security including, partially a wall, isn't the sole answer, but this goes a long way to make it more challenging for people and illegal drugs and guns from getting into America, and I think that is positive.",
+      "note": "Wisconsin Public Radio quoted him at a town hall saying he backs funding a border wall as part of border security while hoping to avoid a shutdown. Saved as wall material only; nothing closer on asylum.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.857Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -214,6 +276,34 @@
       ],
       "found": 5,
       "at": "2026-10-31T00:11:13.211Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "no bail for asylum seekers who cross illegally",
+        "screening of asylum claims at the border",
+        "asylum bar for illegal crossing",
+        "border wall",
+        "waiting in Mexico",
+        "stopping asylum claims"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"Sean Duffy\" asylum: returned a 2019 news story quoting him on asylum claims (saved), plus a 2025 commentary piece about a trucker licence that is about licensing, not who may ask for asylum",
+        "search 2 \"Remain in Mexico\" / \"Migrant Protection Protocols\": nothing on the subject; no result mentioned him",
+        "search 3 \"Title 42\" border: nothing on the subject; no result mentioned him",
+        "search 4 border bill asylum 2024: nothing on the subject; he was not in Congress in 2024 and no result mentioned him",
+        "search 5 immigration issues border: found the 2019 asylum interview story and a 2018 local radio story on the border wall (both saved); also DOT-era items on funding conditions and trucker licensing, not on asylum",
+        "search 6 official site (transportation.gov) asylum border: DOT press releases on immigration enforcement compliance and trucker English rules; nothing on who may ask for asylum",
+        "official site: read https://www.transportation.gov/briefing-room/usdot-news-alert-us-transportation-sean-p-duffy-statement-judicial-activism-defying, nothing on asylum",
+        "ontheissues.org (lead only): immigration page read; only a 2016 military-service vote, nothing on asylum or border",
+        "not reviewed: congress.gov and Ballotpedia (no fetch made; allowance used on direct sources)",
+        "not reviewed: Western Journal commentary on the asylum-seeker trucker (secondhand, licensing topic)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.857Z",
       "by": "source-collector"
     }
   ]

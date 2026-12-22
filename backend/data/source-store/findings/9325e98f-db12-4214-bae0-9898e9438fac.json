@@ -1997,6 +1997,84 @@
           "sha256": "488a889d2b96bbf72cc341cbe7d32bc4a10e12d1504a4bf1d08bca17b7ed081e"
         }
       }
+    },
+    {
+      "id": "c94555b61aaf1ea3bfca5f9902e2b88f2cbfb730de4c261f9de7c4045c04a882",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6211",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6211-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-08",
+      "note": "co sponsor of US-HR-6211-2023 (cosponsor 2024-05-08): HR 6211 (118th Congress): SAFE Act of 2023.",
+      "subjects": [
+        "Bars asylum for holders of Palestinian Authority passports or travel documents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6211ih.xml",
+          "sha256": "fccc9920300a7df3da03ea33166cb7df85262e373a162416a9901cac94f49dda"
+        }
+      }
+    },
+    {
+      "id": "39d24b6be167cbd44b16a5aa48d04bee6d8cf1ad9b68daa234f15a78d6d783d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8382",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8382-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-15",
+      "note": "co sponsor of US-HR-8382-2022 (cosponsor 2022-07-15): HR 8382 (117th Congress): Migrant Protection Protocols Act of 2022.",
+      "subjects": [
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8382ih.xml",
+          "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
+        }
+      }
+    },
+    {
+      "id": "f0dde16fef485037aebd7b03dd204ec69a441006fe8e548a22bcf4f614af0c46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-25",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-01-25): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
     }
   ],
   "searches": [

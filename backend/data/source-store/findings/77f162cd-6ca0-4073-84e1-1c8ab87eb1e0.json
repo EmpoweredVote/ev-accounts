@@ -1928,7 +1928,59 @@
           "sha256": "8a77478f0ab276d0ca88ba83c7b75cd2531f27466405cbb2b5d12213381a34bd"
         }
       }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42",
+        "border bill asylum"
+      ],
+      "places": [
+        "status: lost the 2026-09-01 primary (Senate race; a news story at https://www.wbur.org/news/2026/09/01/massachusetts-senate-democratic-primary-markey-wins-moulton reports the AP called it for his opponent, so he is not on the 2026 general-election ballot)",
+        "On the Record (0 meetings)",
+        "search 1 asylum: returned his House site news lists and a profile about helping an Iraqi interpreter; stopped after the primary loss was confirmed",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: no result named him",
+        "search 3 Title 42 border: returned his House site releases on other immigration topics; no Title 42 statement by him seen",
+        "search 4 border bill asylum 2024: returned his June 2024 order statement and roll-call pages; not opened further",
+        "search 5 immigration issues border: returned his House site releases and news stories; not opened further",
+        "search 6 site search of his official site for asylum border: returned no pages from his site",
+        "his official House site: fetched three press releases (2019, Jan 2024, June 2024) before the primary result was checked; no passage saved because the file stops at the primary loss",
+        "blocked: https://medium.com/@sethmoulton/the-border-c89483e5bc7b"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.505Z",
+      "by": "source-collector"
+    }
+  ]
 }

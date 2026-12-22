@@ -536,7 +536,120 @@
           "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
         }
       }
+    },
+    {
+      "id": "cf756e70be85919af823f4826919c1733996781e8535dfbbb59ebece715e91b7",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/issues/border-security-and-immigration",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "A secure border is essential to protecting our country and upholding the rule of law. Pat supports enforcing immigration laws, strengthening border security, and combating human trafficking and drug smuggling. By modernizing our immigration system, we can protect our communities while ensuring fairness for those seeking to contribute legally.",
+      "note": "His official issue page (undated; read 2026-12-22). General border and immigration statement; does not mention asylum.",
+      "subjects": [
+        "general border security",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7dcced801f925f2ff9316ae726f79388d78a0379ef1ea38c15d5cea825b2e5a0",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-pass-stop-illegal-entry-act-2025",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "This bill makes clear that if you violate our borders and commit crimes on U.S. soil, you will face real consequences. The days of catch-and-release and wrist-slap penalties must end.",
+      "note": "Statement in his name on passing H.R. 3486 (penalties for illegal entry and re-entry). Mentions ending catch-and-release; no asylum mention.",
+      "subjects": [
+        "catch and release",
+        "penalties for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "12100026e12e26c7f1dead22e20aacf5cc1242051bf178d9004996d0e173f8c0",
+      "kind": "record",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-votes-pass-stop-illegal-entry-act-2025",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "yea",
+      "note": "Voted to pass the Stop Illegal Entry Act of 2025, which adds penalties for people who enter or re-enter illegally, per his release.",
+      "subjects": [
+        "penalties for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "034654c17f14d178cd9ab5e887ff97b91bfa40eb99f394002b5a03dc341b6e73",
+      "kind": "own-words",
+      "url": "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-introduces-guard-act-enforce-immigration-law-and-end",
+      "date": "2025-06-25",
+      "date_precision": "day",
+      "passage": "Now we have governors blocking National Guard deployments that would help protect our communities. It’s dangerous, irresponsible, and exactly why this bill is needed. The federal government has a duty to act when states refuse to do their job.",
+      "note": "Release in his name introducing the GUARD Act, which lets the President use the National Guard for immigration enforcement. Not about asylum.",
+      "subjects": [
+        "troops for immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.075Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall, agents or troops",
+        "catch and release",
+        "legal pathways"
+      ],
+      "places": [
+        "On the Record (0 meetings; the extractor found no appearances)",
+        "search 1 \"Pat Harrigan\" asylum: returned only unrelated pages about psychiatric hospitals, nothing on him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned general policy pages, none naming him",
+        "search 3 Title 42 border: returned other members' statements and an unrelated writer with a similar surname, nothing on him",
+        "search 4 border bill asylum 2024: surfaced his official issue page and 2025 border releases; nothing from 2024 on asylum",
+        "search 5 immigration issues border: surfaced his official issue page and press releases; a Daily Signal op-ed result was blocked: https://www.dailysignal.com/2025/03/18/cost-open-border-enormous/ (403)",
+        "search 6 site:harrigan.house.gov asylum border: only his border issue page and a special-interest-alien reporting release; no page on asylum",
+        "his official House site: read the border security and immigration issue page (pages 0-3) and three releases (GUARD Act, Stop Illegal Entry Act, special interest alien reporting); the word asylum does not appear on them",
+        "congress.gov / bill text: US-HR-273-2025 text held locally (already on file, not re-collected)",
+        "Ballotpedia and campaign site: not reviewed separately (allowance used on the official site)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:20.075Z",
+      "by": "source-collector"
+    }
+  ]
 }

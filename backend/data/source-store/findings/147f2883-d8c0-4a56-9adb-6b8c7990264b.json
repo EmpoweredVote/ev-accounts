@@ -534,7 +534,125 @@
           "sha256": "72627c72d5f63ab348d0ac5e4dded952c19391f6289fc3e6dce96ca9007e44b4"
         }
       }
+    },
+    {
+      "id": "d709c645c2a8e51e05bc0d8ba8fe25efb77dfd4cda6ddc0b86d98a1ef924ccf3",
+      "kind": "own-words",
+      "url": "https://latimer.house.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "I believe that our nation’s immigration system must balance national security and public safety with the fair and just treatment of immigrants. As a descendant of immigrants, I strongly support comprehensive immigration reform that includes fair and adequately staffed immigration courts, competent border protection, a pathway to citizenship for undocumented persons, and provides recipients of Deferred Action for Childhood Arrivals (DACA) permanent status.",
+      "note": "Member issue page. General statement favouring adequately staffed immigration courts and border protection alongside a pathway to citizenship. Does not address asylum screening, waiting outside the country or crossing rules. Page date not shown; year only.",
+      "subjects": [
+        "fair and adequately staffed immigration courts",
+        "border protection",
+        "general immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.121Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7aac32b839de070b0987e10da1751efe8b346b653183777ea95c666b7587ea59",
+      "kind": "own-words",
+      "url": "https://latimer.house.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "There is no need to choose between border enforcement and the dignity of immigrants when both can be responsibly legislated on.",
+      "note": "Same member issue page; says border enforcement and the dignified treatment of immigrants can both be legislated. No specific asylum terms.",
+      "subjects": [
+        "border enforcement",
+        "general immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.121Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9499d0a2f3f149f85e69cd4e6d12289a343e0ab9858375de3709d794bc38faa5",
+      "kind": "own-words",
+      "url": "https://westchester.news12.com/latimer-proposes-federal-satellite-immigration-court-in-westchester-to-help-ease-migrant-crisis",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "This would allow immigration judges to be on duty and handle those cases of individuals that may be placed in Westchester or anywhere else in the Hudson Valley and assure speedy adjudication of their cases.",
+      "note": "Quoted by News 12 while he was county executive, on his proposal for a federal satellite immigration court in White Plains to hear migrants' cases faster. Year inferred from the story's reference to his later renewed request in October 2023; exact day not shown.",
+      "subjects": [
+        "faster asylum decisions",
+        "hearing before a judge",
+        "immigration court backlog"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.121Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9e73fbbf20b1f3ff7e4f8fba66b77804fcb974b63689c1b462e2b7b303b6e714",
+      "kind": "own-words",
+      "url": "https://westchester.news12.com/latimer-proposes-federal-satellite-immigration-court-in-westchester-to-help-ease-migrant-crisis",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "There are jobs that are unfilled at the present time. Minimum paying jobs in the restaurant industry and in the gardening landscape industry, that there's a way to have people gainfully employed while they're here awaiting their resolution of their asylum case.",
+      "note": "Quoted by News 12 while he was county executive; supports letting people with pending asylum cases work while they wait. Year inferred as above.",
+      "subjects": [
+        "work while asylum case is pending",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.121Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "faster asylum decisions",
+        "immigration court backlog",
+        "work while asylum case is pending",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "stricter asylum interview",
+        "border enforcement and immigration reform"
+      ],
+      "places": [
+        "On the Record (2 House floor meetings, 2026-11-17 and 2026-12-03): one-minute tributes only, nothing on the subject",
+        "search 1 \"George Latimer\" asylum: returned only unrelated pages about mental asylums and a 1842 namesake; nothing on this person",
+        "search 2 \"George Latimer\" Remain in Mexico / Migrant Protection Protocols: general policy pages, none naming him",
+        "search 3 \"George Latimer\" Title 42 border: general Title 42 pages, none naming him",
+        "search 4 \"George Latimer\" border bill asylum 2024: Congressional Record and bill analyses, none naming him",
+        "search 5 \"George Latimer\" immigration issues border: found his member issue page, News 12 story on a satellite immigration court, and a Daily Voice story",
+        "search 6 site:latimer.house.gov asylum border: no pages from his site indexed; read his immigration issue page directly instead",
+        "official House site, immigration issue page https://latimer.house.gov/issues/immigration: read, saved",
+        "https://westchester.news12.com/latimer-proposes-federal-satellite-immigration-court-in-westchester-to-help-ease-migrant-crisis: read, saved",
+        "blocked: https://dailyvoice.com/new-york/whiteplains/politics/latimer-speaks-out-against-mistreatment-of-immigrant-families-at-border/738822/ (HTTP 403)",
+        "not reviewed: Ballotpedia, congress.gov bill pages beyond the one already on file, the Delaney Hall news stories, and the House site press-release pages (allowance used on the pages above)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.121Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1642,6 +1642,72 @@
           "sha256": "0262f24b2720588c8bc2486b333a965d8a44bbc35d8e4f54940e54b21529875b"
         }
       }
+    },
+    {
+      "id": "613ae0c8ca144785cb77d0b62e4b8d261ac8cb56427805b6603ebae254559394",
+      "kind": "own-words",
+      "url": "https://nikemawilliams.house.gov/posts/congresswoman-nikema-williams-condemns-inhumane-treatment-of-haitian-migrants",
+      "date": "2021-09-22",
+      "date_precision": "day",
+      "passage": "People should never be treated in the manner we are seeing at our border. The United States must always uphold our values and be a beacon of hope and opportunity.",
+      "note": "Statement from her office on the treatment of Haitian migrants by border agents; she says she cosponsored a resolution condemning that treatment and will work on 'dignified solutions'. Does not name a hearing, interview or waiting rule.",
+      "subjects": [
+        "general support for refuge",
+        "border agents treatment",
+        "Haitian migrants at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.758Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0e8dfef2fc4dd5fa80a21ff079a143d49a5a3de067d455b7b4f5b76713861750",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "note": "Voted no on passage of the Secure the Border Act (H.R. 2), a border bill that passed the House.",
+      "subjects": [
+        "border bill with asylum limits",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.758Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4ead4fc2b4b6164f152b87141898a599a43ac46b9e906bda2c792dcf726effc",
+      "kind": "own-words",
+      "url": "https://nikemawilliams.house.gov/posts/congresswoman-nikema-williams-statement-on-voting-no-to-department-of-homeland-security-funding",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "I will not vote to fund the Department of Homeland Security while ICE, Trump’s secret police, continues its terror campaign across the country.",
+      "note": "Statement on her no vote on Homeland Security funding; about interior enforcement, not asylum at the border. Saved only as the closest enforcement statement found.",
+      "subjects": [
+        "immigration enforcement funding",
+        "agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.758Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1696,6 +1762,36 @@
       "found": 4,
       "at": "2026-10-27T21:46:59.034Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "general support for the right to seek refuge"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (\"Nikema Williams\" asylum): returned her House-site statements on Haitian migrants and ICE oversight; no asylum-terms statement beyond those; opened the Haitian migrants statement",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing on the subject; results were general policy pages that do not name her",
+        "search 3 (Title 42 border): nothing quoting her; a Vote Smart list of her immigration statements surfaced (not opened, a lead only)",
+        "search 4 (border bill asylum 2024): nothing from her; led me to the 2023 Secure the Border Act roll call, which I opened on the House Clerk site",
+        "search 5 (immigration issues border): returned her House-site statements on ICE funding and oversight; opened the DHS funding statement",
+        "search 6 (her official site, asylum border): the site: operator returned other members' pages, nothing from her site; fetched her own site pages directly instead",
+        "her official House site: read two statements (Haitian migrants 2021, DHS funding vote 2026); the issues page returned nothing usable via curl",
+        "House Clerk roll call 2023 roll 209: opened, her vote read",
+        "congress.gov sponsorships: six asylum-related co-sponsorships already on file, not collected again",
+        "blocked: https://ballotpedia.org/Nikema_Williams (403)",
+        "campaign site: she is a sitting member, her official House site was used; no separate campaign page was found in the searches"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.758Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1852,6 +1852,117 @@
           "sha256": "b6bf56ecfba90762af07308a3bbb7e260a759e010134fcf98a6766492609c242"
         }
       }
+    },
+    {
+      "id": "4e15e80e17d761a985726d2918d371d6913e4db8bda8f90f49986c7e0ee98a43",
+      "kind": "own-words",
+      "url": "https://www.boston25news.com/news/local/mass-democrat-immigration-our-policy-border-has-caused-people-be-afraid/GKMJLFWYEJDXNET2CJJTFPH2JU/",
+      "date": "2024-11-18",
+      "date_precision": "day",
+      "passage": "Our task, though, is to know who’s coming into this country,” Lynch continued. “[We need] to have an orderly process that does not scare the bejeezus out of people in Arizona, New Mexico, and California. We’ve got to know who’s coming into our country.",
+      "note": "Quoted by Boston 25 News from a chamber of commerce forum. Calls for an orderly process and knowing who enters; does not name asylum, hearings or any specific rule.",
+      "subjects": [
+        "orderly border process",
+        "screening who enters"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.396Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b1be60c635cd8b95e4ff27b92b70da239d5443062214c66e158d2be761d5dfe",
+      "kind": "own-words",
+      "url": "https://www.dotnews.com/?p=68692",
+      "date": "2024-11-18",
+      "date_precision": "day",
+      "passage": "I think we could turn the hearts of many of the people who now are fearful of immigration and see it as a threat. We could turn that around and demonstrate that there’s a huge upside to immigration if we create that process that is trustworthy, that we know who’s coming in and we have a mutual understanding of what is expected of those individuals coming into our country,",
+      "note": "Quoted by the Dorchester Reporter from the same forum. Favors a trustworthy process in which the government knows who is coming in; also says groups helping migrants teach them how to get benefits they may not be entitled to. No asylum-specific terms.",
+      "subjects": [
+        "orderly border process",
+        "screening who enters",
+        "legal immigration process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.396Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b651d8d5c0139af29e7bd5e27422d082d2eead5606be2156ca18dc625170d260",
+      "kind": "own-words",
+      "url": "https://www.wbur.org/news/2025/01/23/massachusetts-stephen-lynch-immigrants-laken-riley-bill",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "passage": "At some point we have to try to change the narrative so that people understand that there's a legitimate immigration process that requires us to know who's coming into the country,",
+      "note": "Quoted in a WBUR interview defending his vote for the Laken Riley Act. Says that after trips to the southern border he found a narrative that anyone gets benefits regardless of how they enter, and wants people to understand there is a legitimate process. Not asylum-specific.",
+      "subjects": [
+        "legitimate immigration process",
+        "screening who enters"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.396Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "921edc1c7d71061077eebbce00280a84855b76257e624138eee446dcb8b78873",
+      "kind": "own-words",
+      "url": "https://lynch.house.gov/2019/7/rep-lynch-joins-colleagues-review-conditions-us-mexico-border",
+      "date": "2019-07-31",
+      "date_precision": "day",
+      "passage": "I have personally visited about a dozen refugee and border processing facilities all around the globe, such as Syria, Iraq, Jordan, Turkey Gaza, Lebanon, Darfur and many others,” added Lynch.  “However, I have never seen a situation where children or families were separated.  That particular practice has been unnecessary elsewhere and should be completely unacceptable here as well.",
+      "note": "Official press release before a visit to El Paso and Ciudad Juarez to review humanitarian conditions and detention policies. Objects to family separation at the border; says nothing on asylum rules.",
+      "subjects": [
+        "border conditions",
+        "family separation"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.396Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
@@ -1926,6 +2037,37 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "pausing asylum claims at the border",
+        "asylum for illegal crossers",
+        "orderly process / knowing who enters",
+        "border conditions and family separation"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1 \"Stephen Lynch\" asylum: returned unrelated people and general asylum articles; nothing on this member",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming this member",
+        "search 3 Title 42 border: nothing naming this member",
+        "search 4 border bill asylum 2024: led to a news story on the Laken Riley Act vote and a vote-tracking page for a 2024 border bill (blocked: https://votesmart.org/bill/36064/96417/4844/protecting-our-communities-from-failure-to-secure-the-border-act)",
+        "search 5 immigration issues border: led to the Boston 25, WBUR, Dorchester Reporter, WEBN stories and a 2019 press release (all read); ontheissues page is for an older record, not used",
+        "search 6 site search of the official site for asylum border: returned no pages from the official site, only hearing records; nothing on the subject in their own words",
+        "official member site: read the 2019 border-visit press release and the National Security issue page (nothing on asylum there); no immigration issue page exists in the issues menu",
+        "congress.gov: blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions",
+        "House clerk roll-call pages: blocked: https://clerk.house.gov/evs/2023/roll240.xml",
+        "Ballotpedia: not reviewed (allowance used on primary sources)",
+        "bill on file US-HR-541-2019 not re-collected"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.396Z",
+      "by": "source-collector"
     }
   ]
 }

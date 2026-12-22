@@ -289,6 +289,69 @@
           "sha256": "7864f97f1148daa32d6c7f10016ae920c5432d566428909f815463dc50732fc5"
         }
       }
+    },
+    {
+      "id": "5bceb3dd1a21cf68eaab581f569320062ddae47a04ac8eec45c511507a75f81e",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/amata-american-samoa-following-speaker-s-border-visit",
+      "date": "2024-01-05",
+      "date_precision": "day",
+      "passage": "The U.S. southern border presents serious issues across the board including national security, pressure on resources in federal and state assistance programs, and other ongoing challenges.",
+      "note": "Statement in her name after joining a House leadership visit to the Texas border. General concern about the southern border; says nothing on who may ask for asylum or on what terms.",
+      "subjects": [
+        "border security visit",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.072Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7a7028726007db3bbc96300f2515c4c49436adb5f3e9792da10f87092659e6e0",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/congresswoman-amata-welcomes-president-trump-s-action-keep-families",
+      "date": "2018-06-20",
+      "date_precision": "day",
+      "passage": "I welcome President Trump's decision to sign an executive order ending family separations when adults are held longer in asylum cases. He is doing the right thing,",
+      "note": "Statement in her name welcoming an executive order on keeping families together during longer asylum cases. It concerns detention of families, not who may apply.",
+      "subjects": [
+        "family separation in asylum cases",
+        "asylum detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.072Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "34434cba5e40cf8fccbfb539cd16bd0c1126efb8f7594682a114df002591067d",
+      "kind": "own-words",
+      "url": "https://www.rnz.co.nz/international/pacific-news/380075/american-samoa-s-aumua-backs-trump-s-wall-stance",
+      "date": "2019-01-14",
+      "date_precision": "day",
+      "passage": "In American Samoa, we control our own borders and our own immigration and so as an island we are blessed to have nice, clear borders. Our territory, our people prefer to control their own immigration, so why should the United States be any different from us?",
+      "note": "Direct quote in an RNZ news story, where she says the President is right to insist on border wall funding. About border control generally, not asylum procedure.",
+      "subjects": [
+        "border wall",
+        "control of immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.072Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -369,6 +432,36 @@
       ],
       "found": 1,
       "at": "2026-12-03T00:25:47.180Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "family separation in asylum detention"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): returned only biography pages and a general asylum article; nothing on the subject",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general program reports; nothing naming her",
+        "search 3 (name + Title 42 border): returned only general coverage and hearing pages; nothing naming her",
+        "search 4 (name + border bill asylum 2024): returned only bill analyses and Congressional Record pages; nothing naming her",
+        "search 5 (name + immigration issues border): led to her official site's immigration page, a border-visit release, a 2018 family-separation statement, and a 2019 wall story",
+        "search 6 (site search on her official site for asylum border): the search tool returned no pages from her site, only general House documents; nothing on the subject",
+        "her official site https://radewagen.house.gov/issues/immigration: read; items are about citizenship for U.S. nationals, COFA migrants and REAL ID, plus one border-visit release",
+        "official site releases read: https://radewagen.house.gov/media-center/press-releases/amata-american-samoa-following-speaker-s-border-visit, https://radewagen.house.gov/media-center/press-releases/congresswoman-amata-welcomes-president-trump-s-action-keep-families, https://radewagen.house.gov/media-center/press-releases/amata-welcomes-senate-confirmation-homeland-security-secretary-kristi (nothing on asylum terms in the last)",
+        "news: RNZ story of 2019 read and quoted",
+        "congress.gov, Ballotpedia and the other URL-pattern pages: not reviewed (allowance used on her own site and the search list)",
+        "bill text US-HR-1690-2023 fetched from the saved store; already on file, not collected again"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:20.072Z",
       "by": "source-collector"
     }
   ]

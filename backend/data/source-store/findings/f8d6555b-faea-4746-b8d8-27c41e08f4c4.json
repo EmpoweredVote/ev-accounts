@@ -533,7 +533,144 @@
           "sha256": "d00dfeed44107b433213a42667a49b95db895cac7f720fa6aeafcbd04fd352bc"
         }
       }
+    },
+    {
+      "id": "5c6f0d4de367cb66b7533a9332ac92bb26390707f4c1c7b3db548578bf758d22",
+      "kind": "own-words",
+      "url": "https://www.republicanleader.senate.gov/newsroom/remarks/mcconnell-time-to-get-serious-on-border-security-policy",
+      "date": "2023-11-28",
+      "date_precision": "day",
+      "passage": "Well Mr. President, that’s exactly what Senate Republicans have been working on for weeks. Senators Lankford, Graham, Cotton, and Cornyn are trying in good faith to help DHS solve its problem by identifying policy changes that restore a measure of common sense to the way we process asylum claims and grant parole.",
+      "note": "Senate floor remarks backing changes to how asylum claims are processed and parole is granted, as part of a border package.",
+      "subjects": [
+        "asylum process changes",
+        "limits on parole"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.019Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8359b1cafdb3b37b65dbcc51bfa4c774a6952561fb8a16573ea81659a2907c56",
+      "kind": "own-words",
+      "url": "https://www.republicanleader.senate.gov/newsroom/remarks/mcconnell-time-to-get-serious-on-border-security-policy",
+      "date": "2023-11-28",
+      "date_precision": "day",
+      "passage": "Right now, immigration courts are facing over 2 million pending asylum cases. That backlog has grown by 50% just since President Biden took office.",
+      "note": "Floor remarks on the asylum case backlog; the next lines say the average case waits over four years for judgment.",
+      "subjects": [
+        "faster asylum decisions",
+        "asylum backlog"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.019Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f6185d996dcf6ac34f8a523bdaeed3a41d345e57548d2dd42fe6f041ca0fc78",
+      "kind": "own-words",
+      "url": "https://www.republicanleader.senate.gov/newsroom/press-releases/mcconnell-statement-on-border-security-agreement",
+      "date": "2024-02-04",
+      "date_precision": "day",
+      "passage": "President Biden’s campaign promise to welcome illegal aliens at the border overwhelmed a broken asylum system that unified Republican government had tried desperately to fix in the face of Democrat obstruction. His Administration took away critical tools like ‘Remain in Mexico’ and strong enforcement priorities that CBP and ICE had relied on to stem the tide of illegal arrivals.",
+      "note": "Statement on the bipartisan border agreement; says the asylum system is broken and names Remain in Mexico as a lost tool.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum process changes",
+        "bipartisan border deal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.019Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "63a5a56e96a539fbbf9680498d9d30f174f097dce225723312212aba78e57dd3",
+      "kind": "own-words",
+      "url": "https://www.republicanleader.senate.gov/newsroom/remarks/mcconnell-on-title-42-and-president-bidens-border-failures",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Every Senate Democrat voted in unison to let Title 42 lapse, with no better solution in place.",
+      "note": "Floor remarks on the end of Title 42 expulsions; he describes Title 42 as a stopgap that turned back many crossers and criticizes its lapse.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.019Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7f796c20734fa4ee6804a3acd3bf0eba77fcc0768df64de473be32cba0956085",
+      "kind": "own-words",
+      "url": "https://www.republicanleader.senate.gov/newsroom/remarks/keys-to-securing-border-are-in-presidents-hands",
+      "date": "2024-05-15",
+      "date_precision": "day",
+      "passage": "Remain-in-Mexico? Off the table.",
+      "note": "Floor remarks listing Remain in Mexico and border wall construction as tools the President took off the table.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.019Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping claims at the border",
+        "faster asylum decisions",
+        "border wall",
+        "parole limits"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 asylum: returned his Senate leader site remarks (Nov 2023, Feb 2024) plus advocacy and news pieces on the 2019 and 2024 border bills",
+        "search 2 Remain in Mexico: returned several of his floor remarks and releases (2021-2024); read the Feb 2024 statement and May 2024 remarks",
+        "search 3 Title 42: returned his May 2023 and March 2022 floor remarks; read the May 2023 remarks",
+        "search 4 border bill asylum 2024: returned Congressional Record, NPR, NBC and Washington Times coverage of the Feb and May 2024 votes; news pages not opened, no vote record saved",
+        "search 5 immigration issues border: returned his leader-site border remarks and news on the Jan 2024 deal; nothing like a campaign issue page",
+        "search 6 official site: the site filter matched mostly his Senate leader site pages, not the member site; read four of them",
+        "blocked: https://m.washingtontimes.com/news/2022/mar/22/mcconnell-warns-utter-meltdown-border-if-biden-end/ (bot check)",
+        "not reviewed: congress.gov bill pages and Senate roll call pages for the 2024 border bill votes (allowance used on his own pages)",
+        "Ballotpedia not opened"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:20.019Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1351,6 +1351,117 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "d6147d3ef7e37b2a254985c14b8f717ef81da88f782473556ce765f1ce838f7f",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58505/html/CHRG-119shrg58505.htm",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "passage": "Three, about how do we try to have an orderly process. I think everyone was in agreement. We are a sovereign nation. We should have control over our sovereign borders, whether air, land, or sea.",
+      "note": "Opening statement at the Senate Homeland Security committee hearing titled Remain in Mexico. He lists security, the migrant backlog and an orderly process as what people in New Jersey raised, and says the country should control its borders.",
+      "subjects": [
+        "orderly asylum process",
+        "general border control",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.951Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "637a79aff0e64b41eea755a1045a938573d7839d9df8fde8dbbd1f7806d61b42",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58505/html/CHRG-119shrg58505.htm",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "passage": "Remain in Mexico tried to get at it from one angle. One thing that kind of seemed to stretch across is that need for some type of orderly process, whether an increase in judges or other aspects of that, that try to shorten that timetable, shorten the window so that we could try to adjudicate this, and that will help bring down the backlog.",
+      "note": "Question to the hearing witnesses at the Remain in Mexico hearing. He describes waiting in Mexico as one approach to the backlog and asks whether more judges and a shorter timetable are an area of agreement.",
+      "subjects": [
+        "faster asylum decisions",
+        "more asylum judges",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.951Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d9cf0b0b0ab48442dd7c7400c03a42d33693a1b0bc3e4d2a9b92180c5063d2f",
+      "kind": "own-words",
+      "url": "https://www.kim.senate.gov/press_release/senator-kim-focuses-on-security-community-safety-and-addressing-immigration-case-backlog-during-homeland-security-committee-hearing-2",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "passage": "Senator Kim’s questions to the witnesses highlighted the opportunity for agreement to increase the number of asylum judges to address the migrant case backlog and create an orderly process to adjudicate active cases.",
+      "note": "Release from his Senate office about the Remain in Mexico hearing: it says his questions pointed to agreement on adding asylum judges and an orderly process to decide pending cases. It describes the hearing; the release is dated Jan 20, 2025 and the hearing was Jan 16.",
+      "subjects": [
+        "more asylum judges",
+        "faster asylum decisions",
+        "orderly asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.951Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "044d6b931f27c5bd4117b6602ad3643856e010504ba675316ac226f01ad80b7b",
+      "kind": "own-words",
+      "url": "https://rollcall.com/2025/03/03/some-republicans-question-approach-to-immigration-case-backlog/",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "passage": "Look, I know the Republicans control the majorities in the House and the Senate, so I'm not sure where they're going to bring a lot of this through,",
+      "note": "Roll Call quotes him in an interview on expanding the number of immigration judges, where he points to the unsuccessful bipartisan border bill of the previous Congress as a basis for hoping for cross-aisle support. The story also reports his view that about 680 judges could not clear more than 3 million pending cases in a decade.",
+      "subjects": [
+        "more asylum judges",
+        "faster asylum decisions",
+        "2024 bipartisan border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.951Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da1abda23b408769bdb8a047b32d4be27202975d05cdfe4de1c1d262114165f8",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "House vote on passage of H.R. 2, Secure the Border Act, whose Title I covers asylum reform: asylum eligibility rules, asylum fees and frivolous-application notices. He voted no as a House member.",
+      "subjects": [
+        "asylum fee",
+        "asylum eligibility rules",
+        "border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.951Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1380,6 +1491,38 @@
       ],
       "found": 4,
       "at": "2026-10-31T00:46:42.077Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum judges and case backlog",
+        "waiting in Mexico",
+        "orderly asylum process",
+        "asylum fees and asylum eligibility rules in border bill",
+        "pausing or limiting asylum claims",
+        "general border control"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"Andy Kim\" asylum: returned his Senate office releases (hearing on asylum judges and backlog, other immigration statements); read",
+        "search 2 \"Andy Kim\" Remain in Mexico / MPP: returned the Jan 2025 Senate hearing titled Remain in Mexico and his office release on it; read both",
+        "search 3 \"Andy Kim\" Title 42 border: returned only a different member with a similar name and general Title 42 pages; nothing on this person",
+        "search 4 \"Andy Kim\" border bill asylum 2024: returned Congressional Record and analyses of the 2024 Senate border bill; none named him; the 2023 House border bill roll call was found instead",
+        "search 5 \"Andy Kim\" immigration issues border: returned his Senate releases and an aggregator summary; the aggregator page was blocked (403) to me: blocked: https://inkl.com/news/congressman-andy-kim-defends-president-biden-s-immigration-policies",
+        "search 6 site:kim.senate.gov asylum border: returned the Jan 2025 hearing release and the official hearing transcript; read both",
+        "his official Senate site (press release pages read; one release on birthright citizenship read, nothing on asylum)",
+        "official Senate hearing transcript on govinfo (read his opening statement and questions)",
+        "House Clerk roll call 209 of 2023 (read his vote) and saved bill text for H.R. 2 (read section list)",
+        "a Roll Call news story from March 2025 (read; quotes him)",
+        "ontheissues.org (lead only; shows older visa-cap and entry-ban bill co-sponsorships, not on the subject)",
+        "blocked: https://www.congress.gov/member/andy-kim/K000394 (bot check page)",
+        "blocked: https://ballotpedia.org/Andy_Kim (no response)",
+        "campaign site: not separately reviewed; he sits in office and his Senate pages were read"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.951Z",
       "by": "source-collector"
     }
   ]

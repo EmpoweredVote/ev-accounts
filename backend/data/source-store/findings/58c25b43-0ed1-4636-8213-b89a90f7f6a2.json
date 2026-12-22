@@ -2289,6 +2289,87 @@
           "sha256": "cf6ec5d61cf067a1c352880ccef6a5743194d96b8be3829f078477b58501947f"
         }
       }
+    },
+    {
+      "id": "3e63b3d3fd7dcd983091d54bbe2e99595acd904f869057d0e084403e30d17e4d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2737",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2737-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2737-2023 (cosponsor 2023-04-20): HR 2737 (118th Congress): Stop the Invasion Act.",
+      "subjects": [
+        "Requires suspending entry of people without valid papers or lawful admission when monthly encounters average above 30,000"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2737ih.xml",
+          "sha256": "a444f03d1e7a9f2cd152dd6a2a73acbe37cf4d0228bf85eac534b1855492df7a"
+        }
+      }
+    },
+    {
+      "id": "980232ad21ffd737f50d6dec0f2372b2a7e1fb466b9f6d68cf6dd96321f6be99",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7594",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7594-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-03-08",
+      "note": "prime sponsor of US-HR-7594-2024 (introduced 2024-03-08): HR 7594 (118th Congress): Build the Wall and Deport Them All Act.",
+      "subjects": [
+        "Writes into law the proclamation suspending entry across the southern border outside ports of entry",
+        "Writes Remain in Mexico into law",
+        "Writes into law the memorandum calling for tighter asylum processing, including a fee",
+        "Writes wider fast-track removal into law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7594ih.xml",
+          "sha256": "b2600ffd9f5c7126dcbfa77850596672b90a5941e5831cbda9b3623d0c97f815"
+        }
+      }
+    },
+    {
+      "id": "f0dde16fef485037aebd7b03dd204ec69a441006fe8e548a22bcf4f614af0c46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-25",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-01-25): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
     }
   ],
   "searches": []

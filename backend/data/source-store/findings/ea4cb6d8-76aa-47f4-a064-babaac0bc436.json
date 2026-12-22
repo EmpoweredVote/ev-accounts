@@ -1620,6 +1620,139 @@
           "sha256": "10970f5e70e5d4bcdc5a27fd8ccac289bafc3bccbe31a7c5ae1cc43b900d359d"
         }
       }
+    },
+    {
+      "id": "357030d05b7a6261b51b8862b4308b38f02ac517810c2946c29fd138dad79231",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6211",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6211-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-02",
+      "note": "co sponsor of US-HR-6211-2023 (cosponsor 2023-11-02): HR 6211 (118th Congress): SAFE Act of 2023.",
+      "subjects": [
+        "Bars asylum for holders of Palestinian Authority passports or travel documents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6211ih.xml",
+          "sha256": "fccc9920300a7df3da03ea33166cb7df85262e373a162416a9901cac94f49dda"
+        }
+      }
+    },
+    {
+      "id": "f53b4ae398b5353d2cfcba3c930ef828a10d49e809234dcf93ef2d4b116166dc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7259",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7259-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-06",
+      "note": "co sponsor of US-HR-7259-2024 (cosponsor 2024-02-06): HR 7259 (118th Congress): SEND THEM BACK Act of 2024.",
+      "subjects": [
+        "Fast-track removal of people who entered illegally since January 20, 2021, even if they seek asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7259ih.xml",
+          "sha256": "faa1560107f052c406f622761b298fdc432f7c39030b10ed16f862677f811bfe"
+        }
+      }
+    },
+    {
+      "id": "386f18f9b6588ed21ecef2ad4667022012037a2f708434685652fcc7b42e6a79",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/190",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-190-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-03",
+      "note": "co sponsor of US-HR-190-2025 (cosponsor 2025-01-03): HR 190 (119th Congress): SEND THEM BACK Act of 2025.",
+      "subjects": [
+        "Fast-track removal of people who entered illegally since January 20, 2021, even if they seek asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr190ih.xml",
+          "sha256": "ac075d5161fb747898a6a58a781d0aec5850251f167846793001a3344ef62226"
+        }
+      }
+    },
+    {
+      "id": "f807c539e5b8cf94c1b579cd83c67975caf3d83858405f42582c47c3b1ca6e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7594",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7594-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-08",
+      "note": "co sponsor of US-HR-7594-2024 (cosponsor 2024-03-08): HR 7594 (118th Congress): Build the Wall and Deport Them All Act.",
+      "subjects": [
+        "Writes into law the proclamation suspending entry across the southern border outside ports of entry",
+        "Writes Remain in Mexico into law",
+        "Writes into law the memorandum calling for tighter asylum processing, including a fee",
+        "Writes wider fast-track removal into law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7594ih.xml",
+          "sha256": "b2600ffd9f5c7126dcbfa77850596672b90a5941e5831cbda9b3623d0c97f815"
+        }
+      }
+    },
+    {
+      "id": "f0dde16fef485037aebd7b03dd204ec69a441006fe8e548a22bcf4f614af0c46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-25",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-01-25): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
     }
   ],
   "searches": []

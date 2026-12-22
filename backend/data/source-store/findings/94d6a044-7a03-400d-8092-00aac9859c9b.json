@@ -1531,6 +1531,58 @@
           "sha256": "be3644d42058115505503826955fa5778a639fa4da9712856d75ac9708a8d959"
         }
       }
+    },
+    {
+      "id": "f53b4ae398b5353d2cfcba3c930ef828a10d49e809234dcf93ef2d4b116166dc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7259",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7259-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-06",
+      "note": "co sponsor of US-HR-7259-2024 (cosponsor 2024-02-06): HR 7259 (118th Congress): SEND THEM BACK Act of 2024.",
+      "subjects": [
+        "Fast-track removal of people who entered illegally since January 20, 2021, even if they seek asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7259ih.xml",
+          "sha256": "faa1560107f052c406f622761b298fdc432f7c39030b10ed16f862677f811bfe"
+        }
+      }
+    },
+    {
+      "id": "386f18f9b6588ed21ecef2ad4667022012037a2f708434685652fcc7b42e6a79",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/190",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-190-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-03",
+      "note": "co sponsor of US-HR-190-2025 (cosponsor 2025-01-03): HR 190 (119th Congress): SEND THEM BACK Act of 2025.",
+      "subjects": [
+        "Fast-track removal of people who entered illegally since January 20, 2021, even if they seek asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr190ih.xml",
+          "sha256": "ac075d5161fb747898a6a58a781d0aec5850251f167846793001a3344ef62226"
+        }
+      }
     }
   ],
   "searches": [

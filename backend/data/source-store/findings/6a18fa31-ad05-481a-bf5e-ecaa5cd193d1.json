@@ -1433,6 +1433,61 @@
           "sha256": "01cd1e2f384543c23454303081e839ce2091a8c7acc9657ef5a4c7c6a8b3752b"
         }
       }
+    },
+    {
+      "id": "c2fc591e5a55a10de0c8410e6b1f57aa58734436329e05c713249c8e02e5a981",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2946",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2946-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-04-27",
+      "note": "prime sponsor of US-HR-2946-2023 (introduced 2023-04-27): HR 2946 (118th Congress): Safe Zones Act of 2023.",
+      "subjects": [
+        "Applies asylum bars at the first screening",
+        "Removes the full removal hearing for people referred for screening",
+        "Charges fees for applications at safe zones",
+        "Opens application sites outside the United States"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2946ih.xml",
+          "sha256": "86dd6ab1f63fd7f80eb81a3ee7db761545e43ec879526dfbf628bb5641b163ce"
+        }
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [

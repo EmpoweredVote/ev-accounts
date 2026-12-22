@@ -2354,7 +2354,173 @@
           "sha256": "90dd40f428ffb2e1fe971b8b9e1c67f943e78477d1a56263b441779dd1aac097"
         }
       }
+    },
+    {
+      "id": "bb28730be8cd639c0d0d452ba21399f72bd642dd1013f1e64e56ce1a1f161b2b",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/schiff-claims-border-very-strong-priority-democrats-when-pressed-biden-ignoring-issue",
+      "date": "2023-01-05",
+      "date_precision": "day",
+      "passage": "I think it has been a very strong priority, and what we really need is a comprehensive approach to the border that is fair and humane and enforceable, and it’s very hard to do that on a single-party basis.",
+      "note": "Quoted by a cable news outlet from a TV talk-show interview: he calls for a comprehensive border approach that is fair, humane and enforceable, worked out across parties. He says nothing specific on asylum terms.",
+      "subjects": [
+        "general border approach",
+        "fair and humane and enforceable"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.592Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c645339cc51764147895803ef5554167a27e1b2995d2964a4e3d7f40a223b9fa",
+      "kind": "own-words",
+      "url": "https://abc7.com/politics/schiff-president-trump-doesnt-need-to-send-national-guard-to-border/3306774/",
+      "date": "2018-04-09",
+      "date_precision": "day",
+      "passage": "Speaking on Eyewitness Newsmakers, Schiff said it is not unprecedented to use the National Guard at the border, but illegal immigration is at its lowest point since 1971, and the president is ordering the deployment to the border, \"and then coming up with a reason for it.\"",
+      "note": "A local TV station's paraphrase of his interview, with one short direct quote. He questions the need for sending National Guard troops to the border. Mostly the reporter's words, so weak evidence. Nothing on asylum.",
+      "subjects": [
+        "troops at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.592Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "734106041cf7a141aaa7f8d35d1cacdc759242567f870f102b554ec2bbff1a2f",
+      "kind": "own-words",
+      "url": "https://www.schiff.senate.gov/?p=9577",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "We urge the Administration to ensure full due process in her case and take all appropriate and necessary measures to ensure she is not deported to Russia.",
+      "note": "A letter he led with 15 other senators, posted on his Senate site, about a detained Russian researcher with a pending asylum case. It asks for release from detention while the asylum case is pending and for full due process. It concerns one person inside the country, not the border.",
+      "subjects": [
+        "general support for the right to asylum",
+        "due process in asylum cases",
+        "release while asylum case pending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.592Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4655ccd14ca9f2cdc59beceb4d3fd3cacf233b0ae62f1201723e61ac2da59409",
+      "kind": "own-words",
+      "url": "https://www.schiff.senate.gov/?p=10162",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "passage": "Andry Hernández is an asylum seeker trying to seek safety and protection in the United States. If the government can disappear and send him to a prison in El Salvador without due process, then no one is safe. It’s a chilling reminder that due process isn’t optional — it’s guaranteed under our Constitution for everyone.",
+      "note": "His statement in a press release about a Venezuelan man who claimed asylum and was sent to a prison in El Salvador. He says asylum seekers are owed due process.",
+      "subjects": [
+        "general support for the right to asylum",
+        "due process in asylum cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.592Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42038248c4bbc0e68117f0cba1a316c6807b76c30dd1f0bb3c9f35c300e0fa7f",
+      "kind": "own-words",
+      "url": "https://www.schiff.senate.gov/?p=12077",
+      "date": "2026-03-16",
+      "date_precision": "day",
+      "passage": "The deportation of a deaf child seeking asylum and his family from the Bay Area is yet another tragic example of how Donald Trump’s indiscriminate immigration raids are targeting the most vulnerable among us",
+      "note": "His statement in a press release with other California lawmakers demanding answers on the quick removal of an asylum-seeking mother and her children after a check-in. It is about interior enforcement and removal without a hearing, not the border.",
+      "subjects": [
+        "general support for the right to asylum",
+        "removal without a hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.592Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing before a judge",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person; name search also returned nothing)",
+        "search 1 \"Adam Schiff\" asylum: returned his Senate press pages on individual asylum seekers (2025-2026), a vote-tracker page and a restriction group's grade card; opened three of his pages",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing by him; only House hearing rosters listing him as a committee member",
+        "search 3 Title 42 border: no statement of his on Title 42; found a 2023 TV interview on the border, opened it via a news story",
+        "search 4 border bill asylum 2024: nothing by him on the 2024 Senate border bills; only hearing rosters and Congressional Record items",
+        "search 5 immigration issues border: found a 2018 local TV interview on National Guard at the border and the 2023 TV interview; his December 2025 agents-bill release",
+        "search 6 official site (schiff.senate.gov) asylum border: surfaced his March 2026 release on a deported asylum-seeking family; the filter was loose and returned many other offices' pages",
+        "blocked: https://www.schiff.senate.gov/?p=11372 (access denied; the December 2025 Border Patrol agents bill release)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/9489/adam-schiff/40/immigration?s=date (page returned no usable content)",
+        "blocked: https://clerk.house.gov/Votes/2023240 (error page; 2023 H.R. 2 vote not confirmed)",
+        "campaign site https://adamschiff.com/issues/ and /immigration/: returned an empty shell page, nothing readable",
+        "https://ontheissues.org/CA/Adam_Schiff_Immigration.htm read as a lead only; its votes are old (2006 fence) and not on asylum terms, nothing saved",
+        "congress.gov and Ballotpedia: not opened (allowance spent on his own pages); the five bills already on file were not re-collected"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.592Z",
+      "by": "source-collector"
+    }
+  ]
 }

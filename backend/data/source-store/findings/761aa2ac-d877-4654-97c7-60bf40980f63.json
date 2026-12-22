@@ -1465,6 +1465,48 @@
           "sha256": "b8def6f40bdcb5111f3eb9d900a9e44a968097561628678cf0514aeeffe935b1"
         }
       }
+    },
+    {
+      "id": "0e3db47a9456a8cb98accd2a984280b5011fc9b1bf9f97fcf3a9634227c9ae94",
+      "kind": "own-words",
+      "url": "https://tokuda.house.gov/media/in-the-news/us-rep-jill-tokuda-pushes-for-ice-changes-as-dhs-funding-deadline-approaches",
+      "date": "2026-02-04",
+      "date_precision": "day",
+      "passage": "\"We all want immigration reform,\" said U.S. Rep. Jill Tokuda. \"We want strong border protection, but we cannot lose our humanity and sight of our values through all of this.",
+      "note": "Quote in a KITV story, posted on her House site. General statement that she wants border protection and immigration reform while keeping humane values; says nothing specific about who may ask for asylum or on what terms.",
+      "subjects": [
+        "general border protection",
+        "general support for humane immigration policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.489Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "26829fa6a1ca3bd1855d3f661c08949112efad0f3426d10fb3ba89280ae38f75",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/jill-tokuda-90ce7d/we-need-real-immigration-reform-d600a6/",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "I think everyone agrees immigration reform is absolutely necessary, which includes legal pathways to citizenship, real pathways.",
+      "note": "Transcript clip from her Lahaina town hall, on a third-party quote site. She says immigration reform is needed and should include legal pathways to citizenship. Not about asylum at the border directly. The page gives the clip's upload as April 2026 while the video title says April 26, so the exact day is uncertain.",
+      "subjects": [
+        "more legal ways",
+        "general immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.489Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1537,6 +1579,36 @@
       ],
       "found": 6,
       "at": "2026-12-03T00:28:59.778Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border security and immigration reform",
+        "legal pathways"
+      ],
+      "places": [
+        "On the Record: 0 appearances and 0 candidate meetings",
+        "search 1 (name + asylum): nothing on the subject; only her encyclopedia entry and general asylum explainers",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing on the subject; general background pages only, none naming her",
+        "search 3 (name + Title 42 border): nothing on the subject; general Title 42 pages, none naming her",
+        "search 4 (name + border bill asylum 2024): nothing quoting her; leads to House roll-call pages that list members' votes (not opened as a source because the bill and her vote could not be confirmed from the page text)",
+        "search 5 (name + immigration issues border): returned her House news pages, a Hawaii radio interview, a Senate letter on enforcement in Hawaii and a town-hall clip; opened the KITV story on her House site and the town-hall clip page",
+        "search 6 (site: her House site, asylum border): returned no pages from her own site; nothing on the subject",
+        "her official House site: fetched one in-the-news page (KITV story); no asylum-specific page found in search results",
+        "congress.gov: blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/all-actions (403); the clerk's roll-call page was also blocked: https://clerk.house.gov/evs/2023/roll209.xml",
+        "Congressional Record page for 2023-05-10 (https://www.govinfo.gov/content/pkg/CREC-2023-05-10/pdf/CREC-2023-05-10-pt1-PgH2195-2.pdf): fetched; her name appears but I could not tie it to a vote on the 2023 border-security bill, so nothing saved",
+        "not reviewed: https://www.hawaiipublicradio.org/the-conversation/2026-04-13/rep-jill-tokuda-shares-inside-look-on-immigrants-held-behind-bars (radio interview on detention, audio; not opened)",
+        "not reviewed: Ballotpedia and her campaign site (allowance used on the searches above)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.489Z",
       "by": "source-collector"
     }
   ]

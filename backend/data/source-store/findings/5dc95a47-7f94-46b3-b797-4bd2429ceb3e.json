@@ -947,6 +947,94 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "250758744904fa5461d700b1ba58e42c701dafd5a8701dda4b093ff94d768250",
+      "kind": "own-words",
+      "url": "https://sykes.house.gov/media/press-releases/rep-sykes-tours-southern-border-el-paso-texas",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "After meeting with border patrol officials, migrant families, and local immigrant organizations, it’s clear we need a bipartisan, comprehensive solution that increases funding to secure the southern border, combats the flow of illicit fentanyl through our ports of entry, and addresses the backlog of visa applications and asylum cases.",
+      "note": "Statement in her name after a trip to the El Paso border sector. She calls for a bipartisan, comprehensive package with more border security funding, action on fentanyl at ports of entry, and work on the backlog of asylum cases. No position on hearings, interviews, waiting outside the country or stopping claims.",
+      "subjects": [
+        "faster asylum decisions",
+        "border security funding",
+        "backlog of asylum cases",
+        "comprehensive bipartisan approach"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.372Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2d7bfb6067a4f5d608bf8329aed3408f5dc5d8c5b4135be4c50f0ca9b9f02485",
+      "kind": "own-words",
+      "url": "https://sykes.house.gov/media/press-releases/rep-sykes-denounces-house-passage-hr-2-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Our immigration system is broken, and it does not meet the needs of immigrants, Dreamers, asylum seekers, businesses, or our communities,",
+      "note": "Statement in her name on House passage of H.R. 2, the Secure the Border Act of 2023. She lists asylum seekers among those the current system fails to serve.",
+      "subjects": [
+        "general support for the right to asylum",
+        "immigration system reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.372Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d9a888989cc1a1536b0c1a83b4edb2cb9b61106cd4c356e24880d929f5cbf024",
+      "kind": "own-words",
+      "url": "https://sykes.house.gov/media/press-releases/rep-sykes-denounces-house-passage-hr-2-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "I opposed H.R. 2 because it would greatly exacerbate an already dire situation at the border. Instead, I am committed to passing a bipartisan, comprehensive solution that ensures our borders are secure, keeps out dangerous drugs and weapons, keeps children and families together, and strengthens our economy while centering the humanity of immigrant communities.",
+      "note": "She says she opposed H.R. 2 and gives her reason: she thinks it would worsen the situation at the border. She prefers a bipartisan, comprehensive solution with secure borders and families kept together.",
+      "subjects": [
+        "opposed H.R. 2 border bill",
+        "comprehensive bipartisan approach"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.372Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b3020428112e5204846e73680a089ee149c664b056774dbbf172c40f05beaa0e",
+      "kind": "record",
+      "url": "https://sykes.house.gov/media/press-releases/rep-sykes-denounces-house-passage-hr-2-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "H.R. 2, Secure the Border Act of 2023, passed the House on this date. Her own release says she opposed it. The roll call page itself was blocked, so this rests on her statement.",
+      "subjects": [
+        "opposed H.R. 2 border bill",
+        "border wall, agents",
+        "asylum limits in border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.372Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1003,6 +1091,41 @@
       "found": 3,
       "at": "2026-10-27T19:12:25.418Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or transit",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents, troops",
+        "faster asylum decisions and backlog",
+        "legal pathways and appointments",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "search 1 \"Emilia Strong Sykes\" asylum: returned only unrelated pages about other people and other countries; nothing on her",
+        "search 2 \"Emilia Strong Sykes\" Remain in Mexico / Migrant Protection Protocols: returned general policy pages and hearings; none naming her",
+        "search 3 \"Emilia Strong Sykes\" Title 42 border: returned general Title 42 pages; none naming her",
+        "search 4 \"Emilia Strong Sykes\" border bill asylum 2024: returned Senate border bill analyses and House record pages; no statement by her; the roll call pages for the April 2024 House border bill were postponed votes with no tally, so no vote saved",
+        "search 5 \"Emilia Strong Sykes\" immigration issues border: surfaced three press releases on her official House site (Feb 2024 border trip, May 2023 H.R. 2 statement, June 2026 immigration enforcement funding bill), all fetched and read",
+        "search 6 site:sykes.house.gov asylum border: only the Feb 2024 El Paso press release came from her site; read it",
+        "one extra search \"Emilia Sykes\" asylum seekers statement: returned only foreign government pages; nothing on her",
+        "On the Record (1 meeting, 2026-11-17 House floor): a one-minute tribute to a school team, nothing on the subject",
+        "official House site press releases (3 read); https://sykes.house.gov/issues/immigration returned an empty page",
+        "campaign site: not reviewed, address not found by search",
+        "blocked: https://ballotpedia.org/Emilia_Sykes (empty response)",
+        "blocked: https://clerk.house.gov/evs/2023/roll195.xml (error page; H.R. 2 roll call not read)",
+        "congress.gov: the three cosponsorships already on file were not collected again",
+        "June 2026 release shows she is a sitting member of the House for Ohio's 13th district; 2026 ballot status not confirmed from a page"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.372Z",
+      "by": "source-collector"
     }
   ]
 }

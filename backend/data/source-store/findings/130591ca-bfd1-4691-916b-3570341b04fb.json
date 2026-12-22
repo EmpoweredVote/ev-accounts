@@ -554,6 +554,58 @@
           "sha256": "1e83a3aae3aaf45b1db58d351782e21c7222755413788472013feb2642150d28"
         }
       }
+    },
+    {
+      "id": "44e2ae2a7b0fac692cd227cbcb5b1753f05ab1e2e80758ae21ee6fc26c972fbb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3091",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3091-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-S-3091-2018 (cosponsor 2018-06-19): S 3091 (115th Congress): Protect Kids and Parents Act.",
+      "subjects": [
+        "Puts asylum applicants covered by the bill on a very fast timetable while they are detained with their children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3091is.xml",
+          "sha256": "31142b6945155293922f5ef6ca794fc5ab0a09107b50a423197be2ec5fcaba1f"
+        }
+      }
+    },
+    {
+      "id": "74892188534a248254677a7d0b3d4465a509e3071a1829e91dfaf81b55aea1ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1312",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1312-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-26",
+      "note": "co sponsor of US-S-1312-2023 (cosponsor 2023-04-26): S 1312 (118th Congress): Securing our Border Act.",
+      "subjects": [
+        "Requires people arriving from a neighboring country to be sent back there or to a safe third country while their case is decided, or else detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s1312is.xml",
+          "sha256": "b7690ba99952e803e7b003f5e7316967279ebfbe9a14853277e8a610ed0fa1cb"
+        }
+      }
     }
   ],
   "searches": []

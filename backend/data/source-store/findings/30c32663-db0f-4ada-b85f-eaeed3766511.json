@@ -1614,7 +1614,166 @@
           "sha256": "df51cd3dd5e4b592ef533fa50ef91d4e169fdfda53d9cb591c419548dc840b6f"
         }
       }
+    },
+    {
+      "id": "2c50c260cf0cd7aa454606297193aadd1530549de928eefc03988f3a253fcc84",
+      "kind": "record",
+      "url": "https://walberg.house.gov/media/press-releases/walberg-supports-secure-border-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted for H.R. 2, Secure the Border Act, on House passage. His release says the bill restarts the border wall, adds Border Patrol agents, reinstates Remain in Mexico, and reforms and streamlines the asylum process.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum process changes",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4f1f45c0b37003d7fc87ad0b5517c02d41a098fe2e842685f851dede64c83f2f",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/media/press-releases/walberg-supports-secure-border-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "The Secure the Border Act provides yet another solution to yet another crisis caused by the policies of the Biden White House.",
+      "note": "His statement backing H.R. 2, a bill the same release says includes Remain in Mexico and asylum process reform; he does not discuss asylum terms himself.",
+      "subjects": [
+        "asylum process changes",
+        "waiting in Mexico",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5dd4f1d89b01104812b8e7bdc760e1975484679c2ca85614783480dde066575b",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/media/press-releases/walberg-cosponsors-bill-help-secure-border-demands-senate-vote-hr-2",
+      "date": "2023-11-30",
+      "date_precision": "day",
+      "passage": "For months, the Senate has also refused to take up the Secure the Border Act, which passed the House in early May and is the strongest border bill to ever pass the House. It's long past time for a vote on border security.",
+      "note": "Presses the Senate to vote on H.R. 2; the release lists strengthening and streamlining the asylum process among its provisions.",
+      "subjects": [
+        "asylum process changes",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f791e90515fd327cac98a9776ead34763097ca04f5555b5ad49fc8fbae41b847",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/media/e-newsletter-archive/title-42-and-border",
+      "date": "2022-04-23",
+      "date_precision": "day",
+      "passage": "The administration has already proven its inability to control the crisis at the southern border, and ending Title 42 will further overwhelm U.S. border agents, sacrificing the safety of Americans.",
+      "note": "In his newsletter he opposes the plan to end Title 42 border expulsions.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4b3cb62022ecf4977828ff0330679829487ab4d7e9ce51b52fd3dad238c85384",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/issues/immigration",
+      "date": "2025-01-01",
+      "date_precision": "year",
+      "passage": "Michigan has a long and rich tradition as a welcoming state, and we can provide humanitarian assistance while at the same time prioritizing the safety of our citizens. We need absolute certainty that rigorous vetting procedures are in place and enhanced safety measures are taken to protect the people of Michigan and all Americans.",
+      "note": "From his issue page: humanitarian help is acceptable alongside strict vetting. It does not name asylum directly.",
+      "subjects": [
+        "strict vetting",
+        "general humanitarian statement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a99213cc1e766c344127bd5676e61fbec445aa0c10243c3a401637ec7e08b7df",
+      "kind": "own-words",
+      "url": "https://walberg.house.gov/issues/immigration",
+      "date": "2025-07-04",
+      "date_precision": "year",
+      "passage": "We must continue to work to secure our borders and ports of entry, as failing to do so poses a security risk to our citizens and ignores the rule of law.",
+      "note": "From his issue page, which also credits a July 2025 bill he voted for with funding the border wall and hiring ICE, customs and Border Patrol staff.",
+      "subjects": [
+        "border wall, agents",
+        "ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.080Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum process changes",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "border wall, agents",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "legal immigration and work permits"
+      ],
+      "places": [
+        "On the Record (2 House floor days, 2026-11-17 and 2026-12-03): nothing on the subject (cormorant bill and a labor bill)",
+        "search 1 \"Tim Walberg\" asylum: returned his site's press release lists and an issues-page profile; led to the H.R. 2 release",
+        "search 2 \"Tim Walberg\" Remain in Mexico / MPP: returned hearings and policy pages; his H.R. 2 release names reinstating Remain in Mexico; no separate statement",
+        "search 3 \"Tim Walberg\" Title 42 border: returned a 2022 newsletter on ending Title 42 (saved) and border visit releases",
+        "search 4 \"Tim Walberg\" border bill asylum 2024: returned H.R. 2 releases and Congressional Record pages; no 2024 asylum statement of his own found",
+        "search 5 \"Tim Walberg\" immigration issues border: returned his immigration issue page (read, saved) and border releases",
+        "search 6 site:walberg.house.gov asylum border: operator not honoured by the tool; returned the same official pages plus outside pages",
+        "official site https://walberg.house.gov (immigration page, press releases, e-newsletter): read",
+        "Ballotpedia: not reviewed",
+        "congress.gov: not fetched; sponsorships on file already (US-HR-1259-2021, US-HR-273-2025, US-HR-4760-2018)",
+        "ontheissues.org: lead only, not cited"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:30:20.080Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1376,6 +1376,32 @@
           "sha256": "bfdedd00e12a38bbd5ab451f0bc7a712a44f1c47943a408a650ca44cae955495"
         }
       }
+    },
+    {
+      "id": "c80efde4a3cda604f45f15ad328e1d4f2bfabe322c5502da488d4d4991d2704c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "Voted yea on House passage of H.R. 2. Division B, Title I (Asylum Reform and Border Protection) of the passed text has a safe third country bar to asylum, a tougher credible fear interview standard, asylum fees, rules for determining asylum eligibility, and firm resettlement rules. Title II covers inspection of applicants for admission and detention facilities. The bill also has a border wall and border agent provisions.",
+      "subjects": [
+        "safe third country asylum bar",
+        "stricter asylum interview",
+        "asylum fee",
+        "border wall",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.907Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1423,6 +1449,37 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum reform bill vote",
+        "stricter asylum interview",
+        "asylum fee",
+        "safe third country bar",
+        "waiting in Mexico",
+        "Title 42 and stopping claims",
+        "border wall"
+      ],
+      "places": [
+        "scope: Wikipedia page for Trent Kelly lists him as the sitting House member for Mississippi's 1st district; no 2026 ballot detail checked",
+        "search 1 (\"Trent Kelly\" asylum): returned only other people named Kelly and a Wikipedia page with nothing on asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing connecting Trent Kelly to the policy",
+        "search 3 (Title 42 border): only Mike Kelly of Pennsylvania and Mark Kelly of Arizona; nothing on Trent Kelly",
+        "search 4 (border bill asylum 2024): general bill coverage; nothing naming Trent Kelly's own words",
+        "search 5 (immigration issues border): other members' pages; nothing from Trent Kelly",
+        "search 6 (site search of his official site, asylum border): returned no pages from his site; I then fetched https://trentkelly.house.gov/ directly, its issues list (no immigration or border topic), its site search for asylum, and three press/opinion listings: nothing on the subject",
+        "one extra news search on his name plus border security immigration: nothing from him",
+        "On the Record (extract script): 0 appearances for this person",
+        "House Clerk roll call 209 of 2023 (H.R. 2 passage): read his vote",
+        "saved bill texts via the bill-text command: US-HR-2-2023 (passed House version), US-HR-29-2023, US-HR-318-2025",
+        "not reviewed: https://ballotpedia.org/Trent_Kelly (fetch returned an empty page)",
+        "not reviewed: congress.gov sponsor pages (not fetched; the two sponsorships on file were taken as given)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.907Z",
+      "by": "source-collector"
     }
   ]
 }

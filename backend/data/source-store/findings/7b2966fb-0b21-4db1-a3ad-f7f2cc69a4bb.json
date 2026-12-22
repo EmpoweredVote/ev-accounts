@@ -2711,6 +2711,32 @@
           "sha256": "7c4bdaaeb787fca0b51f89ebde00765501fb0210de1987a427a0a68f78501917"
         }
       }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
@@ -2751,6 +2777,33 @@
       "found": 0,
       "at": "2026-10-27T20:37:29.926Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall"
+      ],
+      "places": [
+        "status: withdrew before the 2026-08-06 primary (not on the general-election ballot); pages: https://news.ballotpedia.org/2026/06/29/four-republicans-run-in-tennessees-redrawn-9th-congressional-district-democratic-incumbent-retiring/ and https://cohen.house.gov/media-center/enewsletters/acknowledging-tennessee-election-results-after-gerrymander",
+        "On the Record: 0 meetings",
+        "search 1 asylum: only the hedge-fund namesake, nothing about the congressman",
+        "search 2 Remain in Mexico / MPP: general background pages, nothing naming him",
+        "search 3 Title 42 border: surfaced his Jan 2024 hearing release and 2019 emergency release; nothing on Title 42 itself",
+        "search 4 border bill asylum 2024: his Jan 2024 hearing release; Congressional Record pages, none read as his own words",
+        "search 5 immigration issues border: his official-site releases on enforcement and the border; none on asylum terms",
+        "search 6 official site only: no results from his site; search tool ignored the site filter",
+        "his official site: read releases from 2019, 2024, 2025 and 2026; nothing on asylum terms",
+        "blocked: https://ballotpedia.org/Steve_Cohen",
+        "not reviewed: congress.gov and the Congressional Record, because the member left the race and the search stopped at the status check"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.520Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -260,6 +260,39 @@
       "found": 4,
       "at": "2026-10-30T22:57:34.508Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or transit",
+        "stopping asylum claims at the border",
+        "asylum after illegal crossing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways and appointments",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "Search 1 (name asylum): returned only general asylum coverage; no page naming this person",
+        "Search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages only; nothing naming this person",
+        "Search 3 (Title 42 border): general Title 42 pages and 2022-23 House debate; nothing naming this person",
+        "Search 4 (border bill asylum 2024): 2024 Senate border bill material only; nothing naming this person",
+        "Search 5 (immigration issues border): led to his official site's immigration page and press releases on ICE detention visits, a fatal ICE shooting and TPS; nothing on asylum at the border",
+        "Search 6 (official site asylum border): only his immigration issues page matched; it has no asylum or border text (page fetched, HTTP 200)",
+        "Extra news search (name, TX-18, asylum seekers, border vote): only detention, TPS and ICE funding items; nothing on asylum terms",
+        "On the Record (1 meeting, House floor 2026-07-16): no asylum or border words in the transcript file",
+        "https://menefee.house.gov/issues/immigration: read, nothing on the subject",
+        "blocked: https://www.congress.gov/member/christian-menefee/M001230 (HTTP 403, sponsorships not checked)",
+        "Ballotpedia: page returned empty content, not reviewed: https://ballotpedia.org/Christian_Menefee",
+        "not reviewed: the individual press releases on ICE detention visits and TPS (off the asylum subject by their titles)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.498Z",
+      "by": "source-collector"
     }
   ]
 }

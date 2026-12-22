@@ -1868,6 +1868,113 @@
           "sha256": "ac4cecd65f1bcfd36803ded35ff79853fe361e81aa0f1387c5c4ee68b40ceb26"
         }
       }
+    },
+    {
+      "id": "955a849f12e83e307aedcb05e2c56e32fb806236a945a7aa6252a240a5f4c121",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/rep-stansbury-statement-voting-against-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "If Republicans were serious about securing the border, they would not have voted for a measure two weeks ago that would lay off thousands of Border Patrol Agents. Instead, their extreme border bill funds President Trump’s useless border wall, defunds the fundamental human right to seek asylum, invests in ludicrously expensive immigration detention facilities, and fails to protect our Dreamers.",
+      "note": "Statement issued in her name on voting against H.R. 2; she describes the bill as cutting off the right to seek asylum and calls that right fundamental.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border wall",
+        "immigration detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.605Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4e8e9f7ee373cdab6ec2e70db60c5d0862514b03165a6ea9059f79189d9e3ff7",
+      "kind": "record",
+      "url": "https://stansbury.house.gov/media/press-releases/rep-stansbury-statement-voting-against-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Her office's release says she voted against H.R. 2, Secure the Border Act of 2023, final House passage; vote taken from her own statement, roll-call number not checked.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.605Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "647279bde8064b5e12facab7eb31e5d4a2eb585910492c7f85c9efe64d95a985",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/rep-stansbury-calls-out-gop-using-hearing-distract-shutdown-and-dehumanize",
+      "date": "2023-09-27",
+      "date_precision": "day",
+      "passage": "We need bipartisan immigration reform. We need a pathway to citizenship. We need an asylum system that works. We need border security that is humane and appropriate.",
+      "note": "Quoted in a release from her office on a committee hearing about migrants in New York; calls for an asylum system that works and humane border security.",
+      "subjects": [
+        "general support for the right to asylum",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.605Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "888fffa1981f5226ddc015dc23c18f5f82f6a0de385630bb7aca2debafe734be",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/video-rep-stansbury-americans-want-bipartisan-immigration-reform-they-do-not",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "Most of the fentanyl that is coming into our communities is coming in through legal ports of entry, being smuggled in not by immigrants seeking asylum, but by drug smugglers that are being paid by cartels to bring those drugs into our community where they are killing members of our community.",
+      "note": "Remarks at an Oversight hearing opposing H.R. 2 and Trump-era border policies; says people seeking asylum are fleeing crisis and that border agents asked for more resources.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border agents resources",
+        "drugs at ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.605Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a5ef9e67617f1be03497934614d65d2cffc5e4b5eed9112be0b9a0b3bda36f27",
+      "kind": "own-words",
+      "url": "https://stansbury.house.gov/media/press-releases/video-rep-stansbury-americans-want-bipartisan-immigration-reform-they-do-not",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "These are people who are fleeing crisis in their country. But what we know is that House Bill two is not designed to actually solve that problem.",
+      "note": "Says people arriving at the southern border are fleeing crisis, and that H.R. 2 does not address that.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.605Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1896,6 +2003,37 @@
       ],
       "found": 7,
       "at": "2026-10-30T15:00:36.578Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum at the border",
+        "general support for the right to asylum",
+        "border wall, agents",
+        "faster asylum decisions"
+      ],
+      "places": [
+        "search 1 asylum: returned only unrelated pages on mental asylums, nothing on her",
+        "search 2 Remain in Mexico / MPP: returned general pages, none naming her",
+        "search 3 Title 42 border: returned general pages, none naming her",
+        "search 4 border bill asylum 2024: returned Congressional Record and policy pages, none with her own words on asylum",
+        "search 5 immigration issues border: returned four of her House office press releases, all opened and used",
+        "search 6 site: her official site asylum border: operator did not limit to her site; returned Congressional Record and hearing pages; a direct fetch of her site's press-release search returned only page scripts",
+        "On the Record (2 meetings, 2026-07-16 and 2026-11-17): searched for asylum, border, immigration, refugee; nothing on the subject",
+        "her official House site (https://stansbury.house.gov/media/press-releases/): read four releases on immigration",
+        "Congressional Record 2023-05-11 and 2024-04-19 (govinfo): opened; H.R. 2 debate found, her name not located in the 2024 vote list",
+        "clerk.house.gov roll call pages: returned nothing",
+        "Ballotpedia: fetched, nothing on the subject extracted",
+        "not reviewed: congress.gov bill pages (sponsorships already on file); campaign site not separately found"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.605Z",
       "by": "source-collector"
     }
   ]

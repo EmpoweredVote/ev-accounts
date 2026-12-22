@@ -953,6 +953,33 @@
           "sha256": "d37658ddddebfd8d2e63a655bb375c8e2da3190518a873ab52ee63216c37c4b2"
         }
       }
+    },
+    {
+      "id": "03c132e7ee7c7ef32af1abe709b8a0bcd10462c89d6d7f044c89cf8b9d27bd39",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7105",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7105-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-01-15",
+      "note": "prime sponsor of US-HR-7105-2026 (introduced 2026-01-15): HR 7105 (119th Congress): Guaranteeing the States Protection Against Invasion Act of 2026.",
+      "subjects": [
+        "Bars asylum and other protection for people who cross the southern border unlawfully during a proclaimed invasion",
+        "Requires suspension of entry for unlawful crossers during a proclaimed invasion"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:28:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr7105ih.xml",
+          "sha256": "aa61cf04ca02e3ed0a503405b1062bd3ab5e98f2afcae0f015c49227fd597ab8"
+        }
+      }
     }
   ],
   "searches": []

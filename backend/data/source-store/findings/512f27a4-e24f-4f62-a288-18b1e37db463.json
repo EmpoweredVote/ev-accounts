@@ -771,6 +771,91 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "bfd62110b83b05f792eea7228da520b9157791d5a48772ef2e4ebc2d22b80791",
+      "kind": "own-words",
+      "url": "https://kiggans.house.gov/posts/kiggans-joins-new-bipartisan-effort-to-secure-americas-borders-and-support-our-allies",
+      "date": "2024-03-01",
+      "date_precision": "day",
+      "passage": "“That’s why I am proud to be a cosponsor of the Defending Borders, Defending Democracies Act,” continued Congresswoman Kiggans. “This bill is critical to the safety of our great nation and the security of our allies and the world. I urge my colleagues to support this bipartisan legislation so that we can secure our borders and help our allies maintain stability across the globe.”",
+      "note": "Her statement backing H.R. 7372 as a cosponsor. The release's background section (office text, not her quote) says the bill would suspend entry of inadmissible people, return land-arriving asylum seekers to Mexico while cases proceed, and allow expulsion without further hearing, with exceptions for some persecution claims.",
+      "subjects": [
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "expulsion without a hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.329Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a0477d57666c1983b83e6a8683074ad0f1bfe158c2a0397acd896618ccffb2e4",
+      "kind": "own-words",
+      "url": "https://kiggans.house.gov/posts/kiggans-joins-new-bipartisan-effort-to-secure-americas-borders-and-support-our-allies",
+      "date": "2024-03-01",
+      "date_precision": "day",
+      "passage": "Implementing a “Remain in Mexico” policy by requiring that an alien seeking admission (including asylum) and arriving on land from a foreign territory contiguous to the U.S. be returned to that territory pending proceedings for the adjudication of the alien’s status;",
+      "note": "Line from the background section of her office's release describing H.R. 7372's border provisions, issued under her name; it describes the bill, not a separate personal statement.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.329Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8be627cab664bf250d2eb626b92f2811289331eeb7bfc7ed103fbacdad7d9dbd",
+      "kind": "record",
+      "url": "https://kiggans.house.gov/posts/kiggans-votes-to-secure-southern-border-support-law-enforcement-and-address-humanitarian-crisis",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Her office's release says she voted for H.R. 2, the Border Reinforcement Act of 2023, which per the release resumes border wall construction, adds 22,000 CBP agents, and bars the CBP One app from use for immigration processing. Her statement calls the situation at the border out of control.",
+      "subjects": [
+        "border wall, agents",
+        "limits on CBP One app",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.329Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ca27aab4ab850fe089cee9c9d1c74f3c875206e2b580ef278a3e06e35de4b6c2",
+      "kind": "own-words",
+      "url": "https://kiggans.house.gov/posts/kiggans-votes-to-secure-southern-border-support-law-enforcement-and-address-humanitarian-crisis",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "“The humanitarian and national security crisis at our southern border is completely out of control,” said Congresswoman Kiggans. “When I visited the Tucson Sector this past February, I got an up close and personal look at the challenges our Border Patrol agents face every day. I’m confident that this bill will provide them with the necessary resources to establish a border that is safe and secure.”",
+      "note": "Her statement after voting for H.R. 2; focuses on resources for Border Patrol, not on who may ask for asylum.",
+      "subjects": [
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.329Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -802,6 +887,35 @@
       ],
       "found": 1,
       "at": "2026-10-30T22:28:26.807Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "stopping entry at the border",
+        "expulsion without a hearing",
+        "asylum exceptions for persecution claims",
+        "border wall, agents",
+        "CBP One app limit",
+        "detention and enforcement funding"
+      ],
+      "places": [
+        "On the Record (1 meeting, 2026-12-03 House floor farewell speech): nothing on the subject",
+        "search 1 'Jen Kiggans asylum': returned no statement of hers on asylum; only an advocacy critique of her H.R. 2 vote and her Laken Riley Act release",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming her",
+        "search 3 Title 42 border: nothing naming her",
+        "search 4 border bill asylum 2024: led to her 2024 release on H.R. 7372 and her 2023 release on H.R. 2",
+        "search 5 immigration issues border: led to her official-site releases on the border (Secure America Act, Mayorkas impeachment, H.R. 2)",
+        "search 6 official site only (kiggans.house.gov asylum border): returned the H.R. 7372 release; no other asylum page on her site",
+        "official site: https://kiggans.house.gov/resources/immigration returned only a generic news list page, nothing on asylum",
+        "official site press releases read: H.R. 2 (2023), H.R. 7372 (2024), Mayorkas impeachment (2024), Laken Riley Act (2025), Secure America Act (2026)",
+        "Ballotpedia: fetched page, no asylum passage found",
+        "congress.gov: not checked directly; bill sponsorships on file already (US-HR-4393-2025, US-HR-7372-2024)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.329Z",
       "by": "source-collector"
     }
   ]

@@ -1108,6 +1108,59 @@
           "sha256": "6ef7c98c445c35668e82425024003b56d588ad68df45a885f4ed1988d933025a"
         }
       }
+    },
+    {
+      "id": "02dbfacd34bc3013b5c6f07888098b0f20b7f7f2461b0cd56bc3ed7cea3d460b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3091",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3091-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2018-06-19",
+      "note": "prime sponsor of US-S-3091-2018 (introduced 2018-06-19): S 3091 (115th Congress): Protect Kids and Parents Act.",
+      "subjects": [
+        "Puts asylum applicants covered by the bill on a very fast timetable while they are detained with their children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3091is.xml",
+          "sha256": "31142b6945155293922f5ef6ca794fc5ab0a09107b50a423197be2ec5fcaba1f"
+        }
+      }
+    },
+    {
+      "id": "b717c451792dd19f31f42b4569b870f9877c89342d9a4f55387443f35a61f2c1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/696",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-696-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-14",
+      "note": "co sponsor of US-S-696-2023 (cosponsor 2023-03-14): S 696 (118th Congress): Border Safety and Security Act of 2023.",
+      "subjects": [
+        "Lets the Secretary bar entry of people without valid papers or lawful admission at any land or sea border",
+        "Requires that entry ban whenever people cannot be detained or placed in a wait-outside program"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s696is.xml",
+          "sha256": "0dbffc202f29722abc6d62ef6a9852f89d8b4041330c3048c2b7015b333c5987"
+        }
+      }
     }
   ],
   "searches": [

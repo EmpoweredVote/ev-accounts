@@ -1466,6 +1466,77 @@
           "sha256": "072a3976b46d17b4fd0bb949cef0ea29cb96f958108f62dc7cd7c617c913363c"
         }
       }
+    },
+    {
+      "id": "5d06e26aec37006d2527d7d9fd049d9ef57479c5628a30834c4e98e01e078245",
+      "kind": "record",
+      "url": "https://chc.house.gov/media-center/press-releases/over-110-house-democrats-call-for-immediate-end-of-remain-in-mexico",
+      "date": "2020-02-12",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed letter to the Acting Homeland Security Secretary calling for immediate end of Remain in Mexico (Migrant Protection Protocols)",
+      "note": "She is named among 112 House signers of a letter asking DHS to end the Migrant Protection Protocols and give all asylum seekers meaningful access to a fair asylum process in the U.S. The letter says people waiting in Mexico struggle to find lawyers and face violence.",
+      "subjects": [
+        "waiting in Mexico",
+        "right to a fair asylum process",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.309Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0283a7941ad8fad0ad43f8bf5f1bdc901927d04794351f9d257cdb1e8d6c8a76",
+      "kind": "own-words",
+      "url": "https://kaptur.house.gov/media-center/press-releases/kaptur-calls-vote-bipartisan-border-security-legislation-visits-toledo",
+      "date": "2024-08-28",
+      "date_precision": "day",
+      "passage": "It's time to revive and pass the bipartisan border deal that was negotiated in the Senate. We cannot allow self-serving political motives to jeopardize national security. Our Northern and Southern borders both require robust and balanced attention,",
+      "note": "In a release from her office after a briefing at a Customs and Border Protection facility in Ohio, she calls for passage of the bipartisan Senate border deal. The release does not mention asylum terms directly.",
+      "subjects": [
+        "bipartisan border deal",
+        "border security funding",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.309Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
@@ -1520,6 +1591,37 @@
       "found": 3,
       "at": "2026-10-27T19:07:25.907Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "pausing asylum claims at the border",
+        "Title 42",
+        "border security funding",
+        "bipartisan border deal",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (2 House floor days, 2026-07-16 and 2026-12-03): nothing on the subject (one was about a utility scandal, the other a local tribute)",
+        "search 1 '\"Marcy Kaptur\" asylum': returned her House-site releases, a 2018 floor one-minute speech, and Vote Smart; opened the 2017 refugee order statement and the 2018 floor remarks (those remarks are about family separation, not who may seek asylum)",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': found a 2020 caucus release listing her among signers of a letter to end the policy; opened it",
+        "search 3 '\"Title 42\" border': nothing from or about her",
+        "search 4 'border bill asylum 2024': found her August 2024 House-site release calling for a vote on the Senate border deal; opened it. Her 2023 H.R. 2 vote could not be confirmed: blocked: https://clerk.house.gov/evs/2023/roll270.xml (error page); the labor scorecard page returned no text",
+        "search 5 'immigration issues border': returned her House-site releases (2024 border release, 2026 appropriations statement, 2017 order statement) and an advocacy ratings page; opened the 2026 appropriations statement, which is about ICE/CBP reforms, not asylum",
+        "search 6 'site:kaptur.house.gov asylum border': returned no pages from her site; searched her House site through other queries instead",
+        "her official House site (kaptur.house.gov): read the 2024 border release, the 2026 appropriations statement and the 2017 refugee order statement; no asylum-specific issue page found",
+        "Ballotpedia: blocked: https://ballotpedia.org/Marcy_Kaptur (returned no page text); scope: sitting House member from the 2025-26 term, still in office",
+        "congress.gov: not reviewed; sponsorships on file already (H.R. 541 of 2019, H.R. 1177 of 2021)",
+        "an extra search for the 2018 letter to the Attorney General on asylum rules: only a partial signer list on another member's page, not saved because her name was not confirmed on the letter itself"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.309Z",
+      "by": "source-collector"
     }
   ]
 }

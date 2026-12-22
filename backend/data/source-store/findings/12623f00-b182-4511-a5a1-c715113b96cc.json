@@ -2600,6 +2600,96 @@
           "sha256": "957a0266eb4cf39a435af58e05a231452f004f29e5c67aa20b839bff71b5a8e9"
         }
       }
+    },
+    {
+      "id": "bcee4c67353e6170179d214ba81c9e64d45bfc60fcf1427e0edfceb6f0e1798f",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/post/national-protest-seeks-close-immigration-detention-centers",
+      "date": "2019-07-02",
+      "date_precision": "day",
+      "passage": "President Trump’s immigration policies are misguided and inconsistent with American values. I strongly oppose the cruel separation of families and the mistreatment of asylum seekers and refugees.",
+      "note": "Opening of a letter sent in her name and read at a Tampa rally outside her office; quoted by WUSF public radio. She objects to the mistreatment of asylum seekers and says she cosponsored the Keep Families Together Act and the Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "general support for the right to asylum",
+        "detention of asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.111Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f6653df6660094c84a5edaf4ac2cf36a1b208b5801b3eaa7529a26a9a70e6004",
+      "kind": "own-words",
+      "url": "https://castor.house.gov/news/documentsingle.aspx?DocumentID=404898",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "passage": "Immigration enforcement must be lawful and humane, not weaponized for political stunts. That means investing in smarter border security, expanding legal pathways, and protecting the rights of asylum seekers and immigrant families who contribute so much to our communities.",
+      "note": "Press statement from her office about a deportation case in Tampa Bay. It names border security funding, more legal pathways, and protecting asylum seekers' rights, with no detail on process.",
+      "subjects": [
+        "general support for the right to asylum",
+        "more legal pathways",
+        "border security investment"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.111Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c99afe41573b07af1eac3b52e0087e322383dc109c5217733948e9cb6ae05de3",
+      "kind": "own-words",
+      "url": "https://castor.house.gov/news/documentsingle.aspx?DocumentID=405123",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "passage": "America needs real pathways to citizenship for people willing to work hard, pay taxes and play by the rules, and strong laws that keep our border secure from violent criminals and dangerous drugs.",
+      "note": "Statement issued with her no vote on extending Department of Homeland Security funding. It calls for secure-border laws and pathways to citizenship; the rest of the release is about enforcement conduct, not who may claim asylum.",
+      "subjects": [
+        "border security",
+        "more legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.111Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
@@ -2627,6 +2717,38 @@
       ],
       "found": 5,
       "at": "2026-10-30T15:04:03.668Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to asylum",
+        "hearing before a judge",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for crossing between crossings",
+        "border security",
+        "legal pathways",
+        "detention of asylum seekers"
+      ],
+      "places": [
+        "On the Record (0 meetings on file for this person)",
+        "search 1 (name + asylum): returned her 2019 rally letter reported by WUSF, her April 2025 press statement, and her official news pages; both opened",
+        "search 2 (Remain in Mexico / MPP): nothing tying her to the subject; results were hearings and other members",
+        "search 3 (Title 42 border): nothing on the subject; only a 2024 energy committee opening statement of hers about fentanyl, off-subject",
+        "search 4 (border bill asylum 2024): no statement of hers on asylum; a House roll-call list for H.R. 3602 appeared but I could not open her vote (the page I fetched did not hold the roll call; the Clerk roll-call pages I tried returned nothing)",
+        "search 5 (immigration issues border): returned her Feb 2026 release on a DHS funding vote, an OnTheIssues page (lead only, nothing on asylum), and a town-hall story; the story was not opened",
+        "search 6 (site: her official site, asylum border): returned no pages from her site, only other members' pages",
+        "her official site: press release pages 404898 and 405123 read; the issues page lists immigration but https://castor.house.gov/issues/immigration is a 404",
+        "capitolreleases.com mirror of her releases (read as a cross-check)",
+        "blocked: https://ballotpedia.org/Kathy_Castor (empty response)",
+        "not reviewed: https://www.tampabay28.com/news/local-news/u-s-rep-kathy-castor-and-community-leaders-host-town-hall-on-immigration-policies",
+        "congress.gov: not opened; the three sponsorships already on file were not collected again"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.111Z",
       "by": "source-collector"
     }
   ]

@@ -2800,6 +2800,77 @@
           "sha256": "deab03728b47d8681e6f4911bbf543139ad8450150380bb23e8a2e0783fb0322"
         }
       }
+    },
+    {
+      "id": "b82de8190a3bb20e84bf8487eef8535a0dc7bd261e718ebb6dd7b0385afb54b9",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-05-17/html/CREC-2024-05-17-pt1-PgH3343-4.htm",
+      "date": "2024-05-17",
+      "date_precision": "day",
+      "passage": "This is a bill that would have hired nearly 2,000 new border personnel and immigration judges and streamlined our asylum system, making the process faster and fairer.",
+      "note": "One-minute House floor speech urging a vote on the bipartisan 2024 border bill; he describes it as adding border staff and immigration judges and making asylum processing faster and fairer. The speech does not name the bill.",
+      "subjects": [
+        "faster asylum decisions",
+        "more immigration judges",
+        "border agents and staffing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.344Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa037023754ff8927008199214ff4b43dbccfbe600245f7897940522c8a289db",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2019-01-09/html/CREC-2019-01-09-pt1-PgH292.htm",
+      "date": "2019-01-09",
+      "date_precision": "day",
+      "passage": "And he blocked asylum-seekers from their legal right to present themselves for screenings through metering at the ports or denying all asylum claims, creating huge backlogs at the legal ports of entry with squalid conditions and pushing more migrants to attempt to cross the border between ports of entry out of desperation.",
+      "note": "House floor speech after a visit to border facilities; he criticizes the then-administration for limiting how many people could present at ports of entry and for denying asylum claims, and calls asylum a legal right to be screened.",
+      "subjects": [
+        "metering at ports of entry",
+        "stopping asylum claims at the border",
+        "general support for the right to asylum",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.344Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
@@ -2822,6 +2893,39 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "metering at ports of entry",
+        "faster asylum decisions",
+        "more immigration judges",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1 '\"Salud Carbajal\" asylum': returned a 2021 casework letter to DHS on a constituent (not on asylum terms), a biography page, and general asylum pages; nothing on the subject",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': no result mentions him; nothing on the subject",
+        "search 3 'Title 42 border': only a 2022 caucus letter listing him among members, text not showing his own words; nothing on the subject",
+        "search 4 'border bill asylum 2024': led to his 17 May 2024 House floor speech (saved) and a local-news story on a 2024 task-force framework (blocked: https://www.edhat.com/news/rep-carbajal-and-border-security-task-force-unveil-framework-for-immigration-reform-calls-on-republicans-to-join-dems-in-securing-border, bot challenge page)",
+        "search 5 'immigration issues border': led to his official immigration issue page, local news on 2018-2021 border visits, and a vote-tracking site; official page read, nothing on asylum",
+        "search 6 official site 'asylum border': no page from his own site returned; led to House floor records (one saved from 9 Jan 2019)",
+        "official site https://carbajal.house.gov/issues/issue/?IssueID=15126: read; covers immigration reform, farmworker bill and family unity, no asylum terms",
+        "https://carbajal.house.gov/issues/immigration: 404",
+        "Congressional Record 2024-05-17 and 2019-01-09: read, saved",
+        "https://www.santamariasun.com/news-2/rep-salud-carbajal-visits-border-child-detention-facility-in-texas-14791373/: read, 2018 visit to detention facility, quotes on child holding times, nothing on asylum terms",
+        "not reviewed: congress.gov bill pages (sponsorships already on file); Ballotpedia and ontheissues not fetched"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.344Z",
+      "by": "source-collector"
     }
   ]
 }

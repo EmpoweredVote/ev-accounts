@@ -938,7 +938,127 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "9262aae7bbedbe7eabda74aa1bb130f58e8d455a83102a3889615f895d0d1a69",
+      "kind": "own-words",
+      "url": "https://triblive.com/opinion/rep-chris-deluzio-a-tough-and-fair-border-deal-killed-by-republicans/",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "passage": "It strengthens consequences if you cross our border illegally. The president would receive emergency powers to temporarily close the border if it gets overwhelmed. The deal would also raise the requirements for those seeking asylum, order detention of adult migrants traveling alone, and invest $20 billion in more security and personnel at the border.",
+      "note": "His own op-ed (listed on his House site, text read from an archived copy of the newspaper page) describing the 2024 bipartisan Senate border deal: emergency power to close the border, higher asylum requirements, detention of adult migrants travelling alone, more border funding.",
+      "subjects": [
+        "higher asylum requirements",
+        "emergency power to close the border",
+        "detention of single adults",
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.865Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "437d7d7b95c51d264b95a0f21835e8316355771b9212a64be54183357648863e",
+      "kind": "own-words",
+      "url": "https://triblive.com/opinion/rep-chris-deluzio-a-tough-and-fair-border-deal-killed-by-republicans/",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "passage": "Many people in South and Central America live under threat of sexual assault, murder and kidnapping and try to escape by seeking asylum in the United States, often with the help of human smugglers who use shady and hazardous methods to help people cross illegally into the United States.",
+      "note": "In the same op-ed he describes why people seek asylum and that many cross illegally with smugglers.",
+      "subjects": [
+        "general support for the right to asylum",
+        "asking for asylum after crossing illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.865Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "09ee6746df2f695ce1d2ac0ba113ea7de39cec5f61b4d8189d54568fb43d5727",
+      "kind": "own-words",
+      "url": "https://triblive.com/opinion/rep-chris-deluzio-a-tough-and-fair-border-deal-killed-by-republicans/",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "passage": "The bipartisan border deal would create 250,000 new family and work visas over five years, for people to legally come to America and stay. Lawful migrants awaiting a final decision could receive work permits while they wait. It offers some basic humanity for families and kids, allowing some lawful migrant families to stay in the country subject to monitoring to make sure they make it to required court appearances. The deal provides legal representation to kids without a parent or guardian.",
+      "note": "Describes the deal's new legal visa routes, work permits while cases are pending, monitored release of some families, and lawyers for unaccompanied children.",
+      "subjects": [
+        "more legal ways to come",
+        "work permits while waiting",
+        "legal help for children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.865Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "602429ac2325697fb30dce59cb4aec9f7868a369b25466aab51fc49b2b4b4646",
+      "kind": "own-words",
+      "url": "https://triblive.com/opinion/rep-chris-deluzio-a-tough-and-fair-border-deal-killed-by-republicans/",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "passage": "The Dignity Act also makes substantial investments in border security and serious improvements to our asylum and visa systems.",
+      "note": "He says the Dignity Act (H.R. 3599, which he co-sponsors) improves the asylum and visa systems and adds border security spending.",
+      "subjects": [
+        "faster or better asylum system",
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.865Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum requirements",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims or closing the border",
+        "asking for asylum after crossing illegally",
+        "border security funding",
+        "legal ways to come",
+        "general support for asylum"
+      ],
+      "places": [
+        "On the Record (1 meeting, a July 2026 floor speech on veterans benefits): nothing on the subject",
+        "search 1 (name + asylum): returned his site's press items on ICE arrests and a TribLive story on an ICE arrest; nothing on who may ask for asylum; led to the March 2024 border-deal op-ed",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming him",
+        "search 3 (Title 42 border): nothing naming him",
+        "search 4 (border bill asylum 2024): returned his March 2024 op-ed on the bipartisan border deal (saved)",
+        "search 5 (immigration issues border): returned the op-ed plus 2025-2026 items on ICE oversight and a homeland-security funding vote, which are off-subject; a news site page blocked me with a captcha: blocked: https://thehill.com/homenews/house/5107424-chris-deluzio-immigration-trump/",
+        "search 6 (his official site, asylum border): only the op-ed listing on his site; read his site page (nothing else on asylum found)",
+        "blocked: https://triblive.com/opinion/rep-chris-deluzio-a-tough-and-fair-border-deal-killed-by-republicans/ (403); read an archived copy instead",
+        "a news site story on ICE reform (Jan 2026): read; no quotes on asylum",
+        "congress.gov sponsorship: H.R. 3599 already on file; no other asylum bill checked",
+        "Ballotpedia: not reviewed (allowance spent on the primary sources)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.865Z",
+      "by": "source-collector"
+    }
+  ]
 }

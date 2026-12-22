@@ -739,6 +739,60 @@
           "sha256": "6119d8466006e2b708cadedf71636946b744bedd26d3d0fa1d0bbbb4ef193f34"
         }
       }
+    },
+    {
+      "id": "03a661f05e271621838b2a301d8e6ef2827ecc3946756d9bedab1f6ff6cbf7de",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/425",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-425-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-16",
+      "note": "co sponsor of US-S-425-2023 (cosponsor 2023-02-16): S 425 (118th Congress): Secure and Protect Act of 2023.",
+      "subjects": [
+        "Allows asylum applications only from people who entered through a designated port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Makes nationals or residents of Central American countries with a refugee processing center ineligible for asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s425is.xml",
+          "sha256": "5976272192517c56957fb37bc92a1aeda40cb4495b9db276bf382fa0b3b7466a"
+        }
+      }
+    },
+    {
+      "id": "dba6c2037b040d3c820d5462077893c02356513bff38444c399ee650a0074dd1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1473",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1473-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-04",
+      "note": "co sponsor of US-S-1473-2023 (cosponsor 2023-05-04): S 1473 (118th Congress): A bill to authorize the immediate expulsion of inadmissible aliens attempting to enter the United States by fraud or without a necessary entry document, and for other purposes.",
+      "subjects": [
+        "For two years, expels people arriving at the Mexico border by fraud or without entry documents, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s1473is.xml",
+          "sha256": "f01820fc07f3cea91d7c272e54b80c8c7600bb0dcd79c23259414aeba289ca3c"
+        }
+      }
     }
   ],
   "searches": []

@@ -249,7 +249,122 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "15ed626b12842ea300e9a877a05e2f7cde069792839793a5e3b3f145cffa7ac6",
+      "kind": "own-words",
+      "url": "https://floridadaily.com/?p=31655",
+      "date": "2022-05-01",
+      "date_precision": "day",
+      "passage": "Joe Biden continues his assault on common-sense immigration policies with this push to eliminate a crucial safeguard in the asylum-seeking process—making it substantially easier for unauthorized, unvetted migrants to enter the country. I’m taking action, with 13 of my fellow attorneys general, to stop this disastrous plan,",
+      "note": "Quoted by Florida Daily as she announced, as Florida attorney general, a multistate suit against the 2022 asylum rule, which moves first decisions on new arrivals' claims from immigration judges to asylum officers. Her office's statement, also quoted there, says federal law requires immigration judges to make the final determinations.",
+      "subjects": [
+        "hearing before an immigration judge",
+        "asylum officer decides asylum claims",
+        "asylum rule lawsuit"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.013Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5da82459e73688f1f405a103e017313b3a44231d043eb314c1b5a653c926ec0d",
+      "kind": "own-words",
+      "url": "https://www.moody.senate.gov/?p=6646",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "passage": "This legislation is critical to build upon those early successes and allow for the prompt removal of aliens who have already been ordered removed.",
+      "note": "Her statement in a Senate release on the REMOVE Act, a bill to finish removal proceedings within 15 days; it speaks of removal of people already ordered removed, not of asylum terms.",
+      "subjects": [
+        "faster removal proceedings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.013Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aea02cbd14a23f564e9c5b59cffdc3c10b813aa3ebacf60b96387b10a1114f4a",
+      "kind": "record",
+      "url": "https://www.congress.gov/119/bills/s1977/BILLS-119s1977is.htm",
+      "date": "2025-06-05",
+      "date_precision": "day",
+      "instrument_id": "US-S-1977-2025",
+      "act": "sponsor",
+      "note": "Cosponsor at introduction (lead sponsor Blackburn) of the REMOVE Act, which sets a 15-day limit for concluding removal proceedings. The bill text does not use the word asylum.",
+      "subjects": [
+        "faster removal proceedings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.013Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6c5845ea340a551e2106d199e94cf9426e463079912c77fffb7f65ce3dca1e70",
+      "kind": "record",
+      "url": "https://www.moody.senate.gov/?p=6580",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Expedited Removal of Criminal Aliens Act, introduced as sponsor",
+      "note": "Introduced the Expedited Removal of Criminal Aliens Act, which would allow expedited removal of people who are gang or terrorist group members or have certain convictions. Her release does not address asylum claims.",
+      "subjects": [
+        "expedited removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.013Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge versus officer screening",
+        "asylum rule",
+        "waiting in Mexico",
+        "Title 42 pause of claims",
+        "asylum bar at the border",
+        "faster removal proceedings",
+        "border wall and barriers"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (name + asylum): returned her 2022 suit over the asylum rule as state attorney general and a Senate item; no Remain in Mexico or asylum-bar material",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing connecting her to the policy; hearing records and policy explainers only",
+        "search 3 (Title 42): many state attorney general office releases from 2022-2023 on opposing the end of Title 42 and a May 2023 suit over mass release; those pages blocked my fetch (403), a news story on it was not readable by curl",
+        "search 4 (border bill asylum 2024): her office's Feb 2024 release opposing the Senate border bill; page blocked (403), so not saved",
+        "search 5 (immigration issues border): her Senate press releases on expedited removal, 287(g), and removal timelines; read three",
+        "search 6 (site: her Senate site, asylum border): returned no pages from her own site, only other members' and committee records",
+        "her official Senate site: read the May 21 2025 and June 9-10 2025 press releases; nothing on asylum terms found there",
+        "blocked: https://myfloridalegal.com/node/26738",
+        "blocked: https://www.myfloridalegal.com/node/6801",
+        "not reviewed: https://ballotpedia.org/Ashley_Moody",
+        "not reviewed: congress.gov member page (bill text for S. 1977 read from the saved copy; no mention of asylum in it)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:20.013Z",
+      "by": "source-collector"
+    }
+  ]
 }

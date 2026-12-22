@@ -603,6 +603,33 @@
           "sha256": "de6bf30dfb31efb0e48fcfcb3247f02ea3a92c02b651b50669824c3463331ddc"
         }
       }
+    },
+    {
+      "id": "052a39f5b40910a2458b8ff247ea6d3f4f029bffa873e9b925b06c51404d20c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/696",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-696-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-03-08",
+      "note": "prime sponsor of US-S-696-2023 (introduced 2023-03-08): S 696 (118th Congress): Border Safety and Security Act of 2023.",
+      "subjects": [
+        "Lets the Secretary bar entry of people without valid papers or lawful admission at any land or sea border",
+        "Requires that entry ban whenever people cannot be detained or placed in a wait-outside program"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s696is.xml",
+          "sha256": "0dbffc202f29722abc6d62ef6a9852f89d8b4041330c3048c2b7015b333c5987"
+        }
+      }
     }
   ],
   "searches": []

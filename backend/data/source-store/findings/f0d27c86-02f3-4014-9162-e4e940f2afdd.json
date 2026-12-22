@@ -1376,7 +1376,127 @@
           "sha256": "4fe8ad68171e30fd5950390cce100838bfb1327849d467637b15af0702084a81"
         }
       }
+    },
+    {
+      "id": "bd2fde2c16f66ab069c70c234dc0781d1037a16a0c4ec3d928957f3903710c37",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted yea on passage of H.R. 2, Secure the Border Act of 2023. Its Title I changes asylum: a first interview standard of 'more likely than not' to establish eligibility, an asylum application fee of at least $50, no work permit until 180 days after filing, and ineligibility for asylum for people who entered or tried to enter other than lawfully through a port of entry.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.995Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "47c9c8570d42147858ea3ecf121840406a21739336b9e6e50e624f6baac004a5",
+      "kind": "own-words",
+      "url": "https://lahood.house.gov/2024/2/lahood-votes-to-impeach-secretary-mayorkas",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "While we are compassionate for the many families who seek to come to US for a better life, we must continue to enforce the rule of law and protect our national security.",
+      "note": "Statement issued in his name after voting to impeach the DHS Secretary. Speaks of families who seek to come, paired with enforcing immigration law and national security; does not mention asylum by name.",
+      "subjects": [
+        "general border enforcement",
+        "general support for coming to the US"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.995Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cb2d079e94a357661e98b9f354e7eef24a9531d4f10f7d6e4010c502624995c3",
+      "kind": "own-words",
+      "url": "https://abc6onyourside.com/news/connect-to-congress/republicans-wary-of-trumps-border-closure-threat-say-it-should-be-last-resort",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "passage": "Shutting down the border should be a last resort,",
+      "note": "Quoted in a Sinclair news story, on the then-president's threat to close the southern border, citing harm to corn and soybean producers in his district because Mexico is a major trading partner.",
+      "subjects": [
+        "closing the border",
+        "official crossings staying open"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.995Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7c55dce9d8770e92218ccd631ca7796d42a0a7462d61a18a47afb07d8cb72271",
+      "kind": "own-words",
+      "url": "https://lahood.house.gov/media-center/press-releases/rep-lahood-urges-bipartisan-effort-address-humanitarian-crisis-southern",
+      "date": "2019-06-26",
+      "date_precision": "day",
+      "passage": "There is no doubt that a humanitarian crisis is occurring at the southern border and Congress must act in a bipartisan manner to address the situation,",
+      "note": "Release from his office on voting against H.R. 3401, a 2019 border funding bill, and calling for funds for humanitarian aid, operations and technology. The release criticises that bill for not funding more immigration judges.",
+      "subjects": [
+        "border funding",
+        "more immigration judges"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.995Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for entering between crossings",
+        "stopping asylum claims or closing the border",
+        "hearing before a judge",
+        "right to asylum in general",
+        "border wall and agents"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 '\"Darin LaHood\" asylum': returned only his official site list pages and a reference page, no asylum statement by him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned hearings and policy explainers, nothing quoting him",
+        "search 3 Title 42 border: returned other members' statements, nothing from him",
+        "search 4 border bill asylum 2024: returned floor records and bill texts for the April 2024 border bill, and a note of his support; no asylum remarks by him",
+        "search 5 immigration issues border: returned his official immigration page, a 2024 release, a 2019 release, a 2019 news story, a 2023 news story, a 2026 radio interview",
+        "official site https://lahood.house.gov/immigration read: page is undated, so nothing saved from it",
+        "official site https://lahood.house.gov/immigration (read)",
+        "official site press releases read: https://lahood.house.gov/2024/2/lahood-votes-to-impeach-secretary-mayorkas and the 2019 humanitarian-crisis release",
+        "official site 2024-04-20 supplemental release read: nothing on the subject; his April 2024 release on the border bill was not found at a fetchable address (not reviewed)",
+        "House clerk roll call 209 of 2023 (H.R. 2 passage), read",
+        "congress.gov sponsorship: H.R. 29 (2023) already on file; bill texts read via the bill-text command",
+        "Ballotpedia: not reviewed, left out when the other pages were enough to cover his record",
+        "news: WGLT 2026 interview, ABC6 2019 story read; 2023 TV news item has video only (not reviewed: https://wlos.com/news/connect-to-congress/rep-darin-lahood-r-ill-disappointed-in-lack-of-border-talk-in-sotu-address-border-immigratio-crisis-migrants-busing)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.995Z",
+      "by": "source-collector"
+    }
+  ]
 }

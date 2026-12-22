@@ -852,7 +852,62 @@
           "sha256": "826079dac12454b72f0c34a1710ece43483d1b9afb46465de54e227dfc7dd196"
         }
       }
+    },
+    {
+      "id": "74892188534a248254677a7d0b3d4465a509e3071a1829e91dfaf81b55aea1ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1312",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1312-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-26",
+      "note": "co sponsor of US-S-1312-2023 (cosponsor 2023-04-26): S 1312 (118th Congress): Securing our Border Act.",
+      "subjects": [
+        "Requires people arriving from a neighboring country to be sent back there or to a safe third country while their case is decided, or else detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s1312is.xml",
+          "sha256": "b7690ba99952e803e7b003f5e7316967279ebfbe9a14853277e8a610ed0fa1cb"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for crossing between crossings",
+        "border security"
+      ],
+      "places": [
+        "status: lost the 2026-05-16 primary (did not make the runoff); page that says so: https://news.ballotpedia.org/2026/05/19/incumbent-bill-cassidy-loses-u-s-senate-re-election-in-louisiana-as-republican-primary-heads-to-runoff/",
+        "web search 1 (name + asylum): returned his official-site releases from 2018 and 2019 on asylum plus a record-page listing; read for scope only, not saved because the person is out of scope",
+        "web search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned a 2024 committee floor-speech page and 2023 releases; read for scope only, not saved",
+        "web search 3 (name + Title 42 border): returned 2023 and 2024 official-site releases on Title 42 and the 2024 border deal; read for scope only, not saved",
+        "web search 4 (name + border bill asylum 2024): returned 2024 official-site releases and floor-record excerpts; read for scope only, not saved",
+        "web search 5 (name + immigration issues border): returned official-site border releases 2021 to 2026; read for scope only, not saved",
+        "web search 6 (official site only, asylum border): returned official-site releases 2018 to 2025; read for scope only, not saved",
+        "On the Record: 0 meetings for this person",
+        "official Senate site: read several of his own releases to confirm identity and period; nothing saved after the scope check",
+        "web search 7 (2026 primary result): several news outlets and the Ballotpedia news page report he finished third and is out of the runoff",
+        "blocked: https://ballotpedia.org/Bill_Cassidy (the fetch returned an empty page)",
+        "not reviewed: congress.gov bill pages, because the person is out of scope"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.989Z",
+      "by": "source-collector"
+    }
+  ]
 }

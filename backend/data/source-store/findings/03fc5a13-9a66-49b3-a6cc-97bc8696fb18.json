@@ -64,6 +64,33 @@
       "found": 0,
       "at": "2026-12-02T21:51:32.078Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"Chris Wright\" Secretary of Energy asylum': returned his bio, confirmation and energy-policy pages; nothing on asylum",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned general pages on the policy; none name him",
+        "search 3 'Title 42 border': returned general Title 42 pages and other officials; none name him",
+        "search 4 'border bill asylum 2024': returned pages on the 2024 Senate border bill; none name him",
+        "search 5 'immigration issues border': returned other members' issue pages; nothing for him",
+        "search 6 site:energy.gov asylum border: returned only DOE pages with no asylum or border content",
+        "official site: https://www.energy.gov/person/chris-wright read; no mention of asylum, border or immigration; the office (Secretary of Energy) does not touch the subject",
+        "Ballotpedia: https://ballotpedia.org/Chris_Wright_(secretary_of_energy) not reviewed: fetch returned an empty page",
+        "congress.gov: not applicable, not a legislator"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:18.997Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -571,6 +571,50 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "2725bb51317ca06d760fc50be0a9f1ec8ddc9ad04dfcac74780befe8278b9d45",
+      "kind": "record",
+      "url": "https://tran.house.gov/media/press-releases/representative-tran-issues-statement-following-house-vote-hr-3486",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "nay",
+      "motion": "Passage of H.R. 3486, Stop Illegal Entry Act of 2025",
+      "note": "He voted against a bill that raises the maximum prison term for entering between official crossings from 2 to 5 years, adds a mandatory 5-year minimum for people who entered unlawfully and are later convicted of a serious crime, and raises penalties for re-entry after removal. The bill text has no asylum provisions.",
+      "subjects": [
+        "penalties for illegal entry",
+        "asylum bar for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.824Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "772706cbe2581dc051db0266dc1db069af5558a317b10f9e2ace40c17b4f75b1",
+      "kind": "own-words",
+      "url": "https://tran.house.gov/media/press-releases/representative-tran-issues-statement-following-house-vote-hr-3486",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "Today, I voted against the Stop Illegal Entry Act of 2025. As the son of refugees, I’m disappointed by this extreme measure while the House majority ignores real solutions to improve our immigration system,",
+      "note": "His own statement on the vote against the illegal-entry penalties bill; he says the House should pursue other immigration reforms and cites being the son of refugees. No asylum procedure is mentioned.",
+      "subjects": [
+        "penalties for illegal entry",
+        "general support for refugees"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.824Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -594,6 +638,39 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "penalties for illegal entry",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract returned no appearances)",
+        "search 1 'Derek Tran asylum': returned his official-site pages on a detention letter, Vietnam prisoners of conscience and TPS comments; nothing on asylum at the border",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': nothing mentioning him",
+        "search 3 'Title 42 border': nothing mentioning him",
+        "search 4 'border bill asylum 2024': only his September 2025 statement on H.R. 3486; nothing on the 2024 asylum or border bills",
+        "search 5 'immigration issues border': official-site releases on ICE funding votes, H.R. 3486, DACA delays, casework; no asylum-terms statement",
+        "search 6 site search of his official site for asylum border: returned no pages from his site (only other House committee material); a direct fetch of his immigration issues page gave 404 and the site's own search gave no results",
+        "official member site: read the September 11, 2025 release on H.R. 3486 and the news story on his immigration votes it hosts",
+        "bill text via the bill-text command for US-HR-3486-2025 (engrossed); it contains no asylum provisions",
+        "blocked: https://ballotpedia.org/Derek_Tran (403)",
+        "congress.gov sponsorship lists not reviewed: not separately fetched; no asylum-specific sponsorship found in searches",
+        "campaign site not reviewed"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.824Z",
+      "by": "source-collector"
     }
   ]
 }

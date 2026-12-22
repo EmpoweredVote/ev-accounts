@@ -1927,6 +1927,73 @@
           "sha256": "23ab63c1a801120349a043eabfcb131a72867aeda637b658d5e59a30205a3d16"
         }
       }
+    },
+    {
+      "id": "fefa8d22d8c346318c29cca4f406cae365f2949dc14b26ff5a5f09bb3e7894fa",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-02-01/html/CREC-2024-02-01-pt1-PgH369.htm",
+      "date": "2024-02-01",
+      "date_precision": "day",
+      "passage": "We have to find real, bipartisan solutions for a secure border and a healthy, humane immigration process.",
+      "note": "House floor one-minute speech titled Southern Border. She says the border and immigration systems are dysfunctional, the immigration courts are understaffed with a big backlog, and she calls for bipartisan solutions. She names a better funded Border Patrol, fentanyl detection technology, well-staffed courts, and a system that supports people seeking asylum. Official Congressional Record text.",
+      "subjects": [
+        "faster asylum decisions",
+        "immigration court backlog",
+        "border agents and funding",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.062Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3eb9ed20b1299b94544cb106ce4fa79be8a7eb7f851496520ca80f8bfed93b5d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-02-01/html/CREC-2024-02-01-pt1-PgH369.htm",
+      "date": "2024-02-01",
+      "date_precision": "day",
+      "passage": "policies that could ensure a better funded Border Patrol, up-to-date fentanyl detection technology, well-staffed courts, and an immigration system that supports those seeking asylum, refuge, and opportunity, which is the very story and value of our Nation.",
+      "note": "From the same floor speech: she lists well-staffed courts, more Border Patrol funding and fentanyl detection, and an immigration system that supports people seeking asylum.",
+      "subjects": [
+        "faster asylum decisions",
+        "border agents and funding",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.062Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "194a1f409363d03ab33eed801c0feeeba5c6216a4a8dfa068cb8bb3c0af5e8fa",
+      "kind": "own-words",
+      "url": "https://mad4pa.com/?p=8541",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Asylum is a right — and we must afford everyone on our soil due process and fair trial.",
+      "note": "Campaign issue page on immigration (undated; it refers to the past two years of the current administration, so written in 2026). It says asylum for those who need it is part of her plan, opposes border policies that treat people inhumanely, and objects to holding people seeking asylum in inhumane conditions at the border. Page is written in the third person about her, so this passage is a campaign statement in her name.",
+      "subjects": [
+        "general support for the right to asylum",
+        "due process for asylum seekers",
+        "humane treatment of asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.062Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1954,6 +2021,39 @@
       ],
       "found": 11,
       "at": "2026-10-31T00:12:51.056Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to asylum",
+        "hearing before a judge",
+        "faster asylum decisions",
+        "immigration court backlog",
+        "waiting in Mexico",
+        "Title 42 pause of claims",
+        "asylum bar for illegal crossing",
+        "border security funding",
+        "humane treatment of asylum seekers"
+      ],
+      "places": [
+        "search 1 (name + asylum): nothing about her; results were about mental asylums and general pages",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming her; only general program coverage",
+        "search 3 (name + Title 42 border): nothing naming her; results were about a different person and general coverage",
+        "search 4 (name + border bill asylum 2024): nothing naming her directly; led to a House roll-call page I could not tie to a specific bill, so not saved",
+        "search 5 (name + immigration issues border): returned her own House pages, a campaign issue page, a 2024 floor speech and news; the campaign page and floor speech are saved below",
+        "search 6 (official site only, asylum border): the site filter returned no pages from her site; her House site has no immigration issue page in its Issues menu and its 2019 detention-visit release and Feb 2026 ICE video page say nothing on who may ask for asylum",
+        "On the Record (1 meeting, 2026-07-16 House floor one-minute speech): nothing on the subject, it covers cuts to food and health programs",
+        "her House site (dean.house.gov): read the 2019 detention-visit release and the Feb 2026 ICE reforms video page; nothing on the subject beyond detention conditions and ICE reform",
+        "campaign site (mad4pa.com) immigration issue page: read, saved",
+        "Congressional Record, 2024-02-01 one-minute speech: read, saved",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Madeleine_Dean (the fetch returned an empty page)",
+        "blocked: https://votesmart.org/public-statement/1669452/southern-border (404)",
+        "congress.gov: not reviewed; the nine co-sponsorships already on file were not re-collected"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:20.062Z",
       "by": "source-collector"
     }
   ]

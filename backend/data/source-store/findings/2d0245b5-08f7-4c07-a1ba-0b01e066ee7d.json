@@ -1652,6 +1652,137 @@
           "sha256": "db0707ed3c9373259a9263de96917b1e22612c807887ee33fcc4f874aa5a7728"
         }
       }
+    },
+    {
+      "id": "f2b0727bda9ff8726e785051ba678a6683978df98f8f416f955a3b19444a906f",
+      "kind": "own-words",
+      "url": "https://homeland.house.gov/2025/03/25/chairman-guest-the-biden-harris-administrations-legacy-left-our-nations-border-in-tatters/",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "passage": "The administration also ended key deterrence measures, such as “Remain in Mexico” and safe-third country asylum agreements.",
+      "note": "Opening statement as border subcommittee chairman, describing the prior administration's ending of waiting-in-Mexico and safe-third-country asylum agreements as the loss of deterrence measures.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "86dab98dd7473c67711b50e245bbd25abda9ed8be5b9cd645b69d9ee69aaa380",
+      "kind": "own-words",
+      "url": "https://guest.house.gov/media/press-releases/congressman-guest-warns-number-border-encounters-will-soon-surpass-population",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "passage": "I’ve been to the border more times than the President. I’ve spoken directly to border patrol agents. They want Title 42, and Republicans are fighting to support them.",
+      "note": "A tweet of his, quoted in his office's press release, which describes him as a vocal opponent of ending Title 42; he says border patrol agents want it kept.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "stopping asylum claims at the border",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "691bb1528a10be478b5443c89b38c27a2bf0affd980a845f92c4140ca478ad7a",
+      "kind": "own-words",
+      "url": "https://guest.house.gov/media/press-releases/congressman-guest-supports-critical-legislation-address-border-crisis",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "This legislation will hire thousands of new agents, pay retention bonuses to our front-line officers, invest in new technology, construct hundreds of miles of walls and barriers, and will support our local and state partners.",
+      "note": "Floor speech text on H.R. 2, describing its hiring, technology and wall provisions. Nothing here on who may ask for asylum.",
+      "subjects": [
+        "border wall",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9cf6e09c927ce763a8dbd96b45b272d3d44c819ea623b920f54718568ca8e8b6",
+      "kind": "own-words",
+      "url": "https://guest.house.gov/media/press-releases/guest-grills-dhs-secretary-border-crisis",
+      "date": "2021-03-18",
+      "date_precision": "day",
+      "passage": "We saw President Trump put forth policies that almost immediately began to address the overcrowding that we saw across our southwest border. I will tell you that it's time that this administration does the same thing.",
+      "note": "Hearing remarks (quoted in his office's release) calling for the administration to return to the earlier administration's border policies; no specific asylum measure named in this passage.",
+      "subjects": [
+        "border policy rollback",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9eab536fa162307922a127728aa678a9a8d3aa98b3e8d873db27d324b1808410",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2 Secure the Border Act of 2023",
+      "note": "Voted yes on passage of the Secure the Border Act of 2023, a border package his office describes as covering agent hiring, technology, and wall construction. He also authored two of its Homeland Security Committee pieces.",
+      "subjects": [
+        "border wall",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d2c2576e46403cae6c3b11b4b5a4f521ad70406a9e3088d9b52fffa90234486b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2024/roll143.xml",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2023",
+      "act": "yea",
+      "motion": "On Motion to Suspend the Rules and Pass, as Amended, End the Border Catastrophe Act",
+      "note": "Voted yes on the End the Border Catastrophe Act under suspension of the rules; the motion failed. Its published table of contents includes border wall construction and Border Patrol staffing.",
+      "subjects": [
+        "border wall",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.089Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1679,6 +1810,39 @@
       ],
       "found": 7,
       "at": "2026-10-30T15:01:23.390Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "Title 42 border expulsions",
+        "asylum bar for illegal crossing",
+        "border wall",
+        "border agents",
+        "faster asylum decisions",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "search 1 \"Michael Guest\" asylum: returned only unrelated UK asylum pages and namesakes; nothing on this person",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned House hearing pages that list him only as a committee member; no statement by him in the results",
+        "search 3 Title 42 border: returned a hearing roster listing him and a local-news item; led to his May 2022 press release, which is saved",
+        "search 4 border bill asylum 2024: returned his May 2023 press release on H.R. 2 and a 2024 Congressional Record page on H.R. 3602; both used",
+        "search 5 immigration issues border: returned his official-site press releases, committee-site statements and ontheissues.org (lead only, not cited); several opened",
+        "search 6 site:guest.house.gov asylum border: the site operator returned no pages from his site, only House and Congressional Record pages; I read his official site pages directly instead",
+        "his official House site (guest.house.gov): read four press releases (2021, 2022, 2023) and one op-ed page; no sentence on a hearing, interview, or terms for asylum claims beyond those saved",
+        "the House Homeland Security Committee site: read his March 2025 statement as chairman of the border subcommittee",
+        "House Clerk roll-call pages for H.R. 2 (2023) and H.R. 3602 (2024) read",
+        "congress.gov sponsorship pages: not reviewed (not opened; the four sponsorships already on file were left alone)",
+        "blocked: https://ballotpedia.org/Michael_Guest (returned no text); a news search confirmed he won re-election in Mississippi's 3rd District in November 2026, so he is in scope",
+        "not reviewed: Newsweek and Washington Times op-eds found only as search-summary mentions (not opened)"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:30:20.089Z",
       "by": "source-collector"
     }
   ]

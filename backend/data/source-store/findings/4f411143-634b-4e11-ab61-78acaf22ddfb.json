@@ -224,7 +224,149 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "023908fd19462426f0004eda12bbacd137888e0116581db288f50b93da26c4de",
+      "kind": "own-words",
+      "url": "https://www.abqjournal.com/opinion/point-biden-already-has-the-powers-to-fix-the-border-mess-if-he-wanted-to/573198",
+      "date": "2024-02-25",
+      "date_precision": "day",
+      "passage": "The White House must restore the Trump policies that worked. Biden should use every existing authority to finish constructing the border wall, direct Customs and Border Protection to enforce our laws, terminate the ill-conceived smartphone asylum app, stop catch and release, and engage in talks to restore Remain in Mexico.",
+      "note": "Op-ed signed by him as a Senate candidate, published in the Albuquerque Journal. Calls for restoring waiting in Mexico, ending the asylum appointment app, finishing the wall and ending catch and release.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum appointment app",
+        "border wall",
+        "catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "57860b842c0a45303451aef2592c06eebd351f618fd506d25dd2f69689ec06fc",
+      "kind": "own-words",
+      "url": "https://www.abqjournal.com/opinion/point-biden-already-has-the-powers-to-fix-the-border-mess-if-he-wanted-to/573198",
+      "date": "2024-02-25",
+      "date_precision": "day",
+      "passage": "It would also encourage more migrants to flood the border by empowering unelected bureaucrats to dole out work permits or immediately grant asylum claims with no oversight.",
+      "note": "Same signed op-ed. Objects to the 2024 bipartisan border bill's provisions letting officials grant asylum claims and work permits quickly.",
+      "subjects": [
+        "faster asylum decisions",
+        "2024 bipartisan border bill",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d9bce40c791dc643de0e6af735fba2ee9b0e23e9e275c76986abc06c4424f86a",
+      "kind": "own-words",
+      "url": "https://www.sungazette.com/news/top-news/2024/08/casey-touts-border-bill-as-mccormick-praises-trumps-policies/",
+      "date": "2024-08-01",
+      "date_precision": "month",
+      "passage": "\"He voted for this in an election year after the Democrats didn't do anything on the border,\" McCormick said.",
+      "note": "Quoted in the Williamsport Sun-Gazette, about his opponent's vote for the spring 2024 bipartisan border bill. The same story says he praised Remain in Mexico and described that bill as \"not a border security law, it was a law to expedite asylum\"; that phrase is the reporter's paraphrase of his words, so only the direct quote is saved as his passage.",
+      "subjects": [
+        "2024 bipartisan border bill",
+        "waiting in Mexico",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3e3dcdf93042114f24b6adab4117d3790214335120a38cb155d489db9d1d12f6",
+      "kind": "own-words",
+      "url": "https://www.sungazette.com/news/top-news/2024/08/casey-touts-border-bill-as-mccormick-praises-trumps-policies/",
+      "date": "2024-08-01",
+      "date_precision": "month",
+      "passage": "\"The system has been so overwhelmed under the policies of Biden, Harris and Casey, we've had this enormous onslaught,\" he said.",
+      "note": "Quoted in the Williamsport Sun-Gazette on the number of people crossing the border; no asylum terms stated. Saved because nothing closer was quoted in that story.",
+      "subjects": [
+        "border crossings",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ea7f9e5fb28f3f63a3ca76714567df0fe6ea2fe42ac0dc444da3c01379ff258e",
+      "kind": "record",
+      "url": "https://www.mccormick.senate.gov/news/press-releases/senator-dave-mccormick-begins-to-deliver-on-stronger-borders",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "instrument_id": "US-S-5-2025",
+      "act": "yea",
+      "note": "His Senate release says he voted for the Laken Riley Act (S.5), which gives the Department of Homeland Security power to remove dangerous criminals. It concerns detention and removal rather than asylum hearings.",
+      "subjects": [
+        "detention and removal",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.314Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "hearing before a judge or officer screening",
+        "border wall",
+        "bill detaining or removing people",
+        "bipartisan 2024 border bill asylum rules"
+      ],
+      "places": [
+        "On the Record (0 meetings; extraction returned no appearances)",
+        "search 1 \"Dave McCormick\" asylum: returned bios, a campaign-site border-trip TV item and news tags; nothing on asylum terms",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned hearings and policy explainers that do not mention him; his own words found via other searches",
+        "search 3 Title 42 border: returned other lawmakers' pages; nothing from him on Title 42",
+        "search 4 border bill asylum 2024: returned news on the 2024 Senate border package and his reaction, plus his January 2025 Senate release on S.5",
+        "search 5 immigration issues border: returned his Senate border issue page, news stories, an op-ed and ontheissues.org (lead only)",
+        "search 6 official-site-only search: the filter returned no pages from his Senate site; read his Senate border/fentanyl issue page and a Senate release directly instead",
+        "his Senate site: border and fentanyl issue page and the S.5 release read; nothing on asylum terms beyond the S.5 vote",
+        "the campaign site davemccormickpa.com: page fetched was a near-empty stub, nothing on the subject",
+        "blocked: https://www.pressreader.com/usa/pittsburgh-post-gazette/20240211/281582360538973 (only a short stub returned)",
+        "a Washington Examiner news story (2024) read: only a reporter's paraphrase of his view, not saved as his words",
+        "congress.gov and Ballotpedia not opened within this run; not reviewed"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.314Z",
+      "by": "source-collector"
+    }
+  ]
 }

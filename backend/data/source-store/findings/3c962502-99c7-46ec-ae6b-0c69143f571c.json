@@ -2012,7 +2012,175 @@
           "sha256": "5dbc11341bdc3a722ed5816b15cc54c4803a2042af09d757e377d1588e0de17f"
         }
       }
+    },
+    {
+      "id": "8ac6e7aee84df3cebd5b2e05dc9c25b9d82feec8b5bd24bcfe2e1e0fed5a47a4",
+      "kind": "own-words",
+      "url": "https://www.warren.senate.gov/imo/media/doc/letter_to_president_biden_on_the_administrations_border_policies.pdf",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "passage": "Instead of issuing a new asylum transit ban and expanding Title 42, we encourage your administration to stand by your commitment to restore and protect the rights of asylum seekers and refugees.",
+      "note": "Joint letter to the President signed by about 80 members of Congress, including Dwight Evans (his name is in the signature block). It objects to a new transit-country asylum rule and to expanding Title 42 expulsions. Hosted on a Senate office site; this is a group statement, not his alone.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "Title 42 expulsions",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.276Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "14cb13e76550d15cad39be20e1d7e3863f9b0eb51e46e394872abd763ef318b2",
+      "kind": "own-words",
+      "url": "https://www.warren.senate.gov/imo/media/doc/letter_to_president_biden_on_the_administrations_border_policies.pdf",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "passage": "We believe that your administration can and must continue to expand legal pathways for migrants and refugees into the United States -- without further dismantling the right to seek asylum at our border.",
+      "note": "Same joint letter signed by Dwight Evans. It asks for more legal pathways alongside keeping the right to seek asylum at the border, and says the new border actions penalize people who seek asylum there.",
+      "subjects": [
+        "more legal pathways",
+        "general support for the right to asylum",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.276Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f63c2d29b456e8995198958a850d295c3fea1eb7128b539f6186dac3edaeb6d9",
+      "kind": "own-words",
+      "url": "https://www.warren.senate.gov/imo/media/doc/letter_to_president_biden_on_the_administrations_border_policies.pdf",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "passage": "Congress further made clear that seeking asylum at the border, “whether or not at a designated port of arrival,” is lawful.",
+      "note": "Same joint letter signed by Dwight Evans. It states that asking for asylum at the border is lawful whether or not the person crossed at an official crossing.",
+      "subjects": [
+        "asylum for people crossing between official crossings",
+        "letting people ask for asylum even if they crossed illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.276Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1b9c2a5ba35819f5578554458f2e5a46089530e83759d7490ff4fe56412d5db1",
+      "kind": "own-words",
+      "url": "https://webharvest.gov/congress117th/20220919212137/https://evans.house.gov/immigration",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I am committed to securing our borders but am exasperated by the talk of building a wall.  This idea is offensive and un-American.",
+      "note": "Line from his official immigration issue page, read as archived in September 2022 (the page's own writing date is not shown). The current version of the page no longer has this line. Nothing on asylum terms.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.276Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0e1c770b8693e6304426607f435a28b0ff8712dadfd1aa5e52604f85cbd51eae",
+      "kind": "own-words",
+      "url": "https://evans.house.gov/media/press-releases/congressman-evans-statement-voting-no-senate-funding-package",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "passage": "In the wake of two Americans being brutally killed by ICE and CBP agents in Minnesota, and numerous other abuses in communities across our country, the Department of Homeland Security must undergo real accountability, change, and reforms.",
+      "note": "Statement in his name explaining a planned no vote on a Senate funding package that kept homeland-security funding to two weeks. It is about immigration and border agents' conduct and funding, not asylum terms.",
+      "subjects": [
+        "border agents funding and accountability"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.276Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to seek asylum at the border",
+        "Title 42 expulsions",
+        "asylum transit ban / third-country bar",
+        "asylum for people crossing between official crossings",
+        "waiting in Mexico",
+        "stricter asylum interview",
+        "asylum fee",
+        "border wall",
+        "border agents funding and accountability",
+        "legal pathways",
+        "comprehensive immigration reform"
+      ],
+      "places": [
+        "status: retiring; his official site says he leaves the House after January 2, 2027, and he is still a sitting member in December 2026",
+        "search 1 \"Dwight Evans\" asylum: returned only a retired psychiatrist, an immigration judge named David Evans and mental-health items; nothing on this member",
+        "search 2 \"Dwight Evans\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\": returned only general program explainers and hearings; no Evans statement found",
+        "search 3 \"Dwight Evans\" \"Title 42\" border: found a news story on a January 2023 letter he signed against expanding Title 42 (the story page itself blocked: https://penncapital-star.com/dc-bureau/pa-s-evans-lee-among-congressional-dems-condemning-biden-admins-expansion-of-title-42/); I read the signed letter itself instead",
+        "search 4 \"Dwight Evans\" border bill asylum 2024: returned general coverage of the 2024 Senate border bill and a House roll call; nothing tying this member to a statement or sponsorship",
+        "search 5 \"Dwight Evans\" immigration issues border: found his archived issue page (read) and a third-party tracker (lead only, not cited); the rest were a different member named Evans",
+        "search 6 site:evans.house.gov asylum border: returned nothing from his own site; I then read his site's immigration issue page and press-release list directly",
+        "On the Record: 0 appearances and 0 candidates",
+        "official site https://evans.house.gov: read the current immigration issue page (no asylum text), the press-release list, and the 3 Feb 2026 funding statement; blocked: https://evans.house.gov/immigration (403) and the site's own search page (403)",
+        "archived copy of his earlier official immigration page, read",
+        "blocked: https://dwightevans.com/?p=1695 (site not reachable)",
+        "not reviewed: https://ballotpedia.org/Dwight_Evans (the fetch returned an empty page)",
+        "congress.gov sponsorships: eight co-sponsorships already on file, so not re-collected; no bill text needed",
+        "news search for the January 2023 letter: confirmed the letter and its signers; copies hosted by a senator's office read directly"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.276Z",
+      "by": "source-collector"
+    }
+  ]
 }

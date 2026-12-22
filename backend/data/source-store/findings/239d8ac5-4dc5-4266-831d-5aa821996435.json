@@ -21,6 +21,26 @@
         "fetched_at": "2026-12-02T21:52:35.338Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "eef525ed0fc28968cc77eba7b6d6e8aaea5cbd48f4ca3063a7f906f594468e52",
+      "kind": "own-words",
+      "url": "https://www.senatorjaindc.com/about",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "He was one of the lead negotiators who secured a settlement that committed the federal government to spending more than $1 billion rectifying environmental harm caused by President Donald Trump’s border wall.",
+      "note": "Biography line on his office site about his earlier work as a Sierra Club attorney: a settlement over environmental harm from the border wall. Says nothing about who may ask for asylum or on what terms; saved only as border-wall material because nothing closer exists. Page is undated.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.185Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -49,6 +69,39 @@
       ],
       "found": 1,
       "at": "2026-12-02T21:52:35.338Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "identity: holds the elected, non-voting D.C. shadow senator seat since 2025-01-03 (the House delegate seat is held by someone else); announced a run for the D.C. Council at-large seat on 2026-11-19, special election in April 2027, so still in office; page: https://www.fox5dc.com/news/dc-shadow-senator-ankit-jain-enters-race-at-large-council-seat",
+        "On the Record: 0 appearances, 0 candidates",
+        "search 1 \"Ankit Jain\" asylum: returned unrelated people (an academic, an Iowa asylum seeker named Ankit, a software engineer); nothing by or about the shadow senator",
+        "search 2 \"Ankit Jain\" Remain in Mexico / Migrant Protection Protocols: general policy material only, nothing naming him",
+        "search 3 \"Ankit Jain\" Title 42 border: general Title 42 explainers only, nothing naming him",
+        "search 4 \"Ankit Jain\" border bill asylum 2024: coverage of the 2024 Senate border bill, nothing naming him",
+        "search 5 \"Ankit Jain\" immigration issues border: an immigration lawyer with the same surname and other unrelated people; nothing on him",
+        "search 6 site:senatorjaindc.com asylum border: search tool returned no pages from the site; read the site directly instead (home, priorities, about, news pages: no asylum or border-policy statement; about page mentions only his past legal work on a border wall settlement)",
+        "campaign site https://jainfordc.com/ and its issues page: housing, buses, corruption, government jobs; nothing on asylum or the border",
+        "Ballotpedia: blocked: https://ballotpedia.org/Ankit_Jain (403 to curl); search listing seen only",
+        "Wikipedia page https://en.wikipedia.org/wiki/Ankit_Jain: no asylum content",
+        "congress.gov: not applicable, a shadow senator cannot introduce or vote on bills; no sponsorships or votes exist",
+        "extra news search on shadow senator plus immigrants, ICE, border wall: nothing naming him"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.185Z",
       "by": "source-collector"
     }
   ]

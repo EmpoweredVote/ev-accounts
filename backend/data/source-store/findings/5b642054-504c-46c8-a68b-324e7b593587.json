@@ -1481,5 +1481,38 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways to asylum",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "status: lost the 2026-08-04 primary (Senate race); she ran for Senate rather than re-election to the House, so she is not on the 2026 general-election ballot. Page that says so: https://www.ktvu.com/news/abdul-el-sayed-projected-defeat-haley-stevens-democratic-senate-primary-race (an Axios story on the same result was blocked: https://www.axios.com/local/detroit/2026/08/05/michigan-senate-primary-el-sayed-wins-against-stevens)",
+        "On the Record (2 debates, 2026-05-29 and 2026-07-08): read both transcripts; only the 2026-07-08 one touches the border, and only on ICE oversight and a bipartisan border security bill she says she supports, with no asylum terms",
+        "search 1 \"Haley Stevens\" asylum: returned only her House-site pages on ICE detention, the Romulus facility and ICE accountability; nothing on who may ask for asylum",
+        "search 2 \"Haley Stevens\" Remain in Mexico / Migrant Protection Protocols: returned hearings and policy pages that do not mention her; nothing on the subject",
+        "search 3 \"Haley Stevens\" Title 42 border: returned unrelated pages (a different person named Haley); nothing on the subject",
+        "search 4 \"Haley Stevens\" border bill asylum 2024: returned Congressional Record and explainers on 2024 border bills, none naming her; nothing on the subject",
+        "search 5 \"Haley Stevens\" immigration issues border: returned her House-site releases on ICE funding and detention, and the ontheissues.org summary (a lead only; no asylum entries); not saved because the stop rule for a lost primary applies",
+        "search 6 site:stevens.house.gov asylum border: the site: operator returned no pages from her site; her House issues page https://stevens.house.gov/issues/how-were-responding-trump-administration was fetched and has no asylum text",
+        "her official House site: read the 2026-06-09 release on ICE and Border Patrol funding and fetched the 2025-12-23 joint letter via a co-signer's site; both about detention or funding, nothing on asylum terms",
+        "Ballotpedia: https://ballotpedia.org/Haley_Stevens returned empty content to the fetch tool; not reviewed",
+        "congress.gov: not opened; the bill already on file is US-HR-1177-2021",
+        "one news search for her debate remarks on a bipartisan border security bill: no result naming her"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.352Z",
+      "by": "source-collector"
+    }
+  ]
 }

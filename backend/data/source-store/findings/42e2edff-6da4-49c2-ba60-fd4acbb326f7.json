@@ -1753,6 +1753,85 @@
           "sha256": "2b722099e44b06c052b7c00cb16a1ca1f97a252cfaeea7f67cc00f73adbd4771"
         }
       }
+    },
+    {
+      "id": "47443e05f3898d9e191e0750d361dee830bd79d38284fe388d7791fa62a351b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-12",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-12): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
+    },
+    {
+      "id": "7b78d8efa941173a7f0b04358b0fa41ff98d1f5feecdba8729ba1079a6a9f0ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2738",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2738-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-04-20",
+      "note": "prime sponsor of US-HR-2738-2023 (introduced 2023-04-20): HR 2738 (118th Congress): Make the Migrant Protection Protocols Mandatory Act of 2023.",
+      "subjects": [
+        "Makes it mandatory, not optional, to return people to a neighboring country while their case is decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2738ih.xml",
+          "sha256": "36291d706745af0f44b9a28709d4e383fe067c1afcee83209be1685236af2f11"
+        }
+      }
+    },
+    {
+      "id": "3dea84081e4e81c642efac7f71429f663c1fa9dab39a854d8c12c6a145352951",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-20",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-04-20): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
     }
   ],
   "searches": []

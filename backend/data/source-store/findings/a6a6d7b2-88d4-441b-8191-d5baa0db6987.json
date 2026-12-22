@@ -441,6 +441,92 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "a62241e4fbb16fae36601c648996a39fb9634a0485dbca18c38234be010f21a2",
+      "kind": "own-words",
+      "url": "https://wskg.org/regional-news/2024-10-23/josh-riley-democratic-candidate-for-nys-19th-congressional-district-talks-immigration-abortion-national-politics",
+      "date": "2024-10-23",
+      "date_precision": "day",
+      "passage": "“We should have thousands of additional agents at the southwest border. I believe there are some places along the southwest border where it makes sense to have physical barriers to secure the border,” Riley said. “I think we need a surge in immigration judges right now. Folks who are coming to America and seeking asylum, for example, have to wait sometimes over four years to have that paperwork processed.”",
+      "note": "In a public radio interview as a candidate, he is quoted calling for more border agents, some physical barriers, and more immigration judges to shorten long asylum waits.",
+      "subjects": [
+        "border wall, agents or troops",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.728Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1fc79eebadebbc468fdeaeac6f1b67997a03d812e8c0a56a65e3cd58a0111c48",
+      "kind": "own-words",
+      "url": "https://www.ithaca.com/news/regional_news/democratic-challenger-josh-riley-criticizes-republican-incumbent-molinaro-president-biden-on-immigration-policy-failures/article_d50aaca8-358b-11ef-8cb3-67189353eb17.html",
+      "date": "2024-06-28",
+      "date_precision": "day",
+      "passage": "\"For months, I've been calling on politicians from both parties, Joe Biden, Marc Molinaro, and Democrats and Republicans at every level to get serious about solving the crisis at the border,\" Riley said.",
+      "note": "Quoted by the Ithaca Times at a campaign event. The story says he backed the bipartisan Senate border proposal, which it describes as adding 1,500 border patrol agents, better technology to stop fentanyl at ports of entry, and processing asylum claims more efficiently. Those details are the reporter's summary, not his words.",
+      "subjects": [
+        "bipartisan Senate border bill",
+        "faster asylum decisions",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.728Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f284d9da011ab9f714dbc2d33b8cff1e1d7eda58987cda55372f2c6af031188",
+      "kind": "own-words",
+      "url": "https://www.ithaca.com/news/ithaca/josh-riley-supports-the-laken-riley-act-he-also-supports-protecting-federal-funding-for-sanctuary/article_5ba11400-df50-11ef-a5ef-cf8dca747110.html",
+      "date": "2025-01-30",
+      "date_precision": "day",
+      "passage": "“We need an immigration system that is tough and fair,” Riley said. “People here working hard, paying taxes, following the rules, and contributing to our community should have a pathway to legal status.” He continued saying, “At the same time, we must secure the border with more agents, better technology, and an orderly process so people who would commit violent crime can’t just walk into our country.",
+      "note": "Quoted by the Ithaca Times after his Laken Riley Act vote. He calls for more agents, better technology and an orderly process at the border, and a pathway to legal status for people already here who follow the rules. Nothing here on who may ask for asylum.",
+      "subjects": [
+        "border wall, agents or troops",
+        "general immigration system"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.728Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0f1642781029de7d1264fe0e283b1c6d57265b5b85bf5015efc3d9a266b46053",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/20256",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-29-2025",
+      "act": "yea",
+      "motion": "On Passage, H.R. 29, Laken Riley Act",
+      "note": "House roll call 6, passed 264 to 159. Riley voted Yea. The bill requires detention of certain migrants charged with crimes; it does not change who may ask for asylum. He missed the later vote on the Senate-amended version.",
+      "subjects": [
+        "detention of migrants charged with crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.728Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -468,6 +554,39 @@
       ],
       "found": 2,
       "at": "2026-12-03T00:28:15.740Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing before a judge",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "faster asylum decisions",
+        "border wall, agents or troops",
+        "bipartisan Senate border bill"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person",
+        "search 1 (\"Josh Riley\" asylum): returned unrelated pages about other people and mental-health asylums; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages only; nothing naming him",
+        "search 3 (Title 42 border): general policy pages and hearings; nothing naming him",
+        "search 4 (border bill asylum 2024): general coverage of the 2024 Senate border bill; nothing naming him",
+        "search 5 (immigration issues border): mostly other members' pages; led to a critic's site (lead only) and to the news stories cited here",
+        "search 6 (site:riley.house.gov asylum border): no pages from his site returned",
+        "his official site https://riley.house.gov/: home page read; priorities list has no immigration or border page; /issues/immigration returned 404; site search blocked: https://riley.house.gov/search",
+        "blocked: https://joshriley.com/ (403)",
+        "blocked: https://www.congress.gov/member/josh-riley/R000622 (403); vote taken from the House Clerk roll call instead",
+        "House Clerk roll call 6 of 2025 (H.R. 29), read",
+        "Ballotpedia: page fetched but nothing on the subject found in it",
+        "news: WSKG interview (2024-10-23), Ithaca Times stories (2024-06-28, 2025-01-30), read",
+        "not reviewed: https://radiocatskill.org/rep-josh-riley-on-government-shutdown-deadline-ice-reforms-and-local-impact/ (radio interview, not opened)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.728Z",
       "by": "source-collector"
     }
   ]

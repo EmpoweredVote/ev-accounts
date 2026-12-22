@@ -1499,7 +1499,87 @@
           "sha256": "1edd92d82b8676f92e296e20a860b4f2432597fe5334ebf47a95e7606774d9e0"
         }
       }
+    },
+    {
+      "id": "d6576b9a3e293bb3b156488d8eeb7a99a435155114a9dcc91e0e8acc8982d222",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/where-nj-republicans-democrats-stand-184439896.html",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "The only way we can truly fix the border is to put politics aside and work together on commonsense security solutions that also include comprehensive immigration reform.",
+      "note": "Quoted by NorthJersey.com on the Senate border deal released the day before. He calls for working together on border security together with comprehensive immigration reform. The story says he was the only one of the New Jersey House members it contacted who indicated he would support the bipartisan bill if it came to a vote. The quote does not mention asylum rules directly.",
+      "subjects": [
+        "border bill",
+        "comprehensive immigration reform",
+        "general border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.821Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or transit",
+        "pausing asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border bill",
+        "comprehensive immigration reform"
+      ],
+      "places": [
+        "search 1 (\"Donald Norcross\" asylum): returned mostly pages about old psychiatric hospitals; the only relevant hit was a 2025 official-site release about detention-centre visitor conditions, which is off the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general pages on the policy; none mention him",
+        "search 3 (Title 42 border): general pages on the policy; none mention him",
+        "search 4 (border bill asylum 2024): found a NorthJersey.com story from 2024-02-05 quoting him on the Senate border deal (saved), plus official-site releases on H.R. 29 votes that returned 404 when fetched",
+        "search 5 (immigration issues border): leads to official-site releases and a votesmart page; the official immigration issue page and the releases return 404; votesmart blocked: https://justfacts.votesmart.org/candidate/public-statements/116277/donald-norcross/40/immigration",
+        "search 6 (official site asylum border): returned no pages from his own site, only Congressional Record pages and other members' material",
+        "On the Record (1 meeting, 2026-07-16 House floor): a guest-chaplain welcome, nothing on the subject",
+        "official site https://norcross.house.gov: read the national-security issue page, which has nothing on asylum; the immigration page and press-release URLs for H.R. 29 votes, the 2019 emergency vote and the 2026 homeland security spending vote returned 404, so not reviewed: those releases",
+        "Ballotpedia: confirms he is the sitting member for NJ-1 and that the 2026 general election was held 2026-11-03; no asylum positions read there",
+        "congress.gov: not fetched; the two co-sponsorships already on file were not collected again",
+        "news search: the 2024 NorthJersey.com story, read via https://news.yahoo.com/where-nj-republicans-democrats-stand-184439896.html; the AOL copy returned 404"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.821Z",
+      "by": "source-collector"
+    }
+  ]
 }

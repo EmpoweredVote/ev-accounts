@@ -1422,7 +1422,78 @@
           "sha256": "1bc128d4139809d9ff5667376157e106253f21bce6130ee0cbdb82b4d3d5fc56"
         }
       }
+    },
+    {
+      "id": "789516af4ad855ad8cf443a9292f8c4937036334e6826202096b7a3e123f1887",
+      "kind": "own-words",
+      "url": "https://webharvest.gov/congress117th/20221112010638/https://mcbath.house.gov/immigration",
+      "date": "2022-11",
+      "date_precision": "month",
+      "passage": "Congresswoman McBath understands that our nation’s immigration system needs comprehensive reform. She believes we must work towards an immigration system built on basic dignity and respect for all people, while also investing in border security to ensure the safety of our nation. Congresswoman McBath supports a clean DREAM Act, and she plans to work across the aisle on immigration solutions.",
+      "note": "Archived copy (captured Nov 2022) of the immigration page on her official House site. Says she wants comprehensive reform, investment in border security, and a clean DREAM Act. Does not mention asylum.",
+      "subjects": [
+        "border security investment",
+        "general immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.416Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "58609a31c87f383cae6164f488230607c40260568ccc3e1f349bdb39da324b72",
+      "kind": "own-words",
+      "url": "https://mcbath.house.gov/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Congresswoman McBath understands that our nation’s immigration system needs comprehensive reform. She believes we must work towards an immigration system built on basic dignity and respect for all people, and she is against policies that separate families. She continues her work across the aisle to find bipartisan solutions that serve Georgia’s families.",
+      "note": "Current immigration page on her official House site (undated; read Dec 2026). General statement on reform and family separation; no mention of asylum or the border.",
+      "subjects": [
+        "general immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.416Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "general immigration reform"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract returned no appearances)",
+        "search 1 \"Lucy McBath\" asylum: returned her office's news list and general pages; nothing on asylum terms",
+        "search 2 \"Lucy McBath\" Remain in Mexico / Migrant Protection Protocols: returned hearings and policy explainers; nothing naming her",
+        "search 3 \"Lucy McBath\" Title 42 border: returned 2022 coverage of the policy; nothing naming her",
+        "search 4 \"Lucy McBath\" border bill asylum 2024: returned Congressional Record pages and bill analyses; no statement or vote of hers on asylum found",
+        "search 5 \"Lucy McBath\" immigration issues border: returned her office's immigration page and ICE detention press items (2026); no asylum terms",
+        "search 6 site:mcbath.house.gov asylum border: returned no pages from her site; only other members' pages and hearing records",
+        "her official site immigration page https://mcbath.house.gov/immigration (read; general statement, no asylum terms) and a 2022 archived copy of it",
+        "congress.gov sponsorships: the two bills on file already cover this; not re-collected",
+        "not reviewed: https://digital-release.thehill.com/?p=430185 (page returned no text; a 2019 piece about the border wall emergency declaration)",
+        "blocked: https://ballotpedia.org/Lucy_McBath (returned a near-empty page with no text)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.416Z",
+      "by": "source-collector"
+    }
+  ]
 }

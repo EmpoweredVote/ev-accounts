@@ -271,6 +271,53 @@
           "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
         }
       }
+    },
+    {
+      "id": "47f098a40653959a40f1945f300f31b99b8ae1517da36c3a82028bb0dd5bd8d8",
+      "kind": "record",
+      "url": "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8827-2026",
+      "act": "other",
+      "motion": "Co-sponsor of H.R. 8827, ASSIMILATION Act",
+      "note": "Listed on his own page among bills he co-sponsors. Title V of the bill adds a bar on asylum for anyone who passed through another country first (with limited exceptions), sets a $500 asylum filing fee, bars work permits based on a pending asylum claim, and raises the credible fear standard to 'more likely than not'. Cosponsor date is from the task brief.",
+      "subjects": [
+        "asylum bar for transit through another country",
+        "asylum fee",
+        "stricter asylum interview",
+        "higher credible fear standard",
+        "asylum work permits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.608Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c5f5174237f9287222ba145f4e3b1cfdb580a52a85d199885709733b5ec61b4f",
+      "kind": "own-words",
+      "url": "https://fuller.house.gov/media/press-releases/congressman-fuller-introduced-a-constitutional-amendment-to-end-automatic-citizenship-for-children-born-in-the-united-states-to-illegal-immigrants",
+      "date": "2026-07-01",
+      "date_precision": "day",
+      "passage": "As a prosecutor, I saw the price that having an open border has forced on Northwest Georgia families, and I will keep fighting to protect American citizenship. The Supreme Court has refused to stop this invasion, so Congress must act.",
+      "note": "Statement in his name on his official site about illegal immigration and the border, tied to his birthright citizenship amendment (H.J.Res. 172). It does not address asylum terms. Date is from news coverage dated 2026-07-01 of the same-day ruling; the page itself shows no date in the text I read.",
+      "subjects": [
+        "border security",
+        "birthright citizenship and illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.608Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -327,6 +374,36 @@
       ],
       "found": 5,
       "at": "2026-12-03T00:27:15.677Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "higher credible fear standard",
+        "asylum fee",
+        "asylum bar for transit through another country",
+        "asylum work permits",
+        "border security",
+        "birthright citizenship and illegal immigration"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 \"Clay Fuller\" asylum: nothing about this person (results were other people named Fuller and mental-health asylum pages)",
+        "search 2 \"Clay Fuller\" Remain in Mexico / Migrant Protection Protocols: nothing about this person",
+        "search 3 \"Clay Fuller\" Title 42 border: nothing about this person",
+        "search 4 \"Clay Fuller\" border bill asylum 2024: nothing about this person (he took office in 2026)",
+        "search 5 \"Clay Fuller\" immigration issues border: returned his official issues page, which lists border security as a priority without detail; a fuller.house.gov/issues/congress fetch was blocked (403) to the fetch tool and curl",
+        "search 6 site:fuller.house.gov asylum border: returned no pages from his site",
+        "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio (his own page, read; lists co-sponsored bills)",
+        "https://fuller.house.gov/media/press-releases/congressman-fuller-introduced-a-constitutional-amendment-to-end-automatic-citizenship-for-children-born-in-the-united-states-to-illegal-immigrants (his own page, read; birthright citizenship, nothing on asylum terms)",
+        "bill text of H.R. 8827 read from the saved copy via the bill-text command",
+        "blocked: https://fuller.house.gov/issues/congress",
+        "not reviewed: Ballotpedia, congress.gov, campaign site, Georgia news coverage beyond one search (allowance used on the steps above); fuller.house.gov news search page blocked (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.608Z",
       "by": "source-collector"
     }
   ]

@@ -1104,6 +1104,59 @@
           "sha256": "7cfecae8de754c4faf9e14f1eddab7d96454668e03a402e50952a05277046742"
         }
       }
+    },
+    {
+      "id": "de49598ca4b8d9854873122fed07c55a5874bfa7d7d98346f916992accc541ee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4723",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-4723-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-23",
+      "note": "co sponsor of US-S-4723-2024 (cosponsor 2024-07-23): S 4723 (118th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating children from parents near the border",
+        "related training and reports"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s4723is.xml",
+          "sha256": "053213c01e6827d9c5374000f35c0092a6abc4654903c5e1bcf132245b6f5893"
+        }
+      }
+    },
+    {
+      "id": "ce7289917420b2dc706717c21d6de02235668ca784451c9ce7f131e2f42a43d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1600",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1600-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-15",
+      "note": "co sponsor of US-S-1600-2023 (cosponsor 2023-05-15): S 1600 (118th Congress): Border Management, Security, and Assistance Act of 2023.",
+      "subjects": [
+        "Requires work permits for released people with pending asylum claims or proceedings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s1600is.xml",
+          "sha256": "4dfd16e51104e68caa6b029f9f8b6342c4077c633de852acb5bbc54d44882c3a"
+        }
+      }
     }
   ],
   "searches": [

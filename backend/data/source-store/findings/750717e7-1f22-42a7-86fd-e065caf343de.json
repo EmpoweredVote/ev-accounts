@@ -791,6 +791,146 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "690f1337e72b67a9bc4542c5113be125ed2db8f1519ae5def4ea9b5606961f46",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "She has opposed harmful attempts to limit the ability of asylum-seekers to seek refuge in the United States and has fought to hold accountable the leadership of the Department of Homeland Security and Border Patrol.",
+      "note": "Her official issue page says she has opposed attempts to limit asylum-seekers' ability to seek refuge. Page is undated; date given is the fetch date and precision is loose.",
+      "subjects": [
+        "general support for the right to asylum",
+        "limits on asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.485Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d6c6139ba8fe04ec814325d35de1dece6e74360db583d0d6ae139fbe79939dff",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-presses-hhs-secretary-azar-on-family-reunification",
+      "date": "2018-06-26",
+      "date_precision": "day",
+      "passage": "We want due process, we want people to be understood, but people seeking asylum should not be treated the same way as some criminal that the President is now talking about incessantly. We want people with criminal backgrounds to be stopped before they even get into the United States. But we want those who are seeking asylum not to end up in a detention center, never to be heard from agai",
+      "note": "At a Senate Finance hearing she told the HHS Secretary that people seeking asylum should get due process and should not be treated like criminals or held in detention. The passage is cut off mid-word on the page as fetched.",
+      "subjects": [
+        "due process for asylum seekers",
+        "asylum seekers detention",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.485Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1998c2e5b047cf806db5c016ee3cdd821ee2f352ce40913362a8df5a786cbefe",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-murray-to-trump-uphold-american-values-end-cruel-policy-of-separating-children-from-parents-at-the-border",
+      "date": "2018-06-07",
+      "date_precision": "day",
+      "passage": "This policy has traumatized children who are fleeing extreme violence. Our government has a humanitarian duty to the children and families seeking asylum in the United States to end this policy immediately.",
+      "note": "A letter signed by her and 39 other senators to the President, quoted in her release, calling for an end to separating families who cross the border seeking asylum.",
+      "subjects": [
+        "family separation of asylum seekers",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.485Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f8abe513bdf3eadc85d057e7c8a4cc6935d200c8b046efa41984351fd586b55b",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.xml",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4361-2024",
+      "act": "yea",
+      "motion": "Cloture on the Motion to Proceed to S. 4361, emergency supplemental appropriations for border security and fentanyl (rejected 43-50)",
+      "note": "She voted yea on ending debate to take up the border security supplemental bill, which included asylum changes. The motion failed. Bill text was not opened in this pass, so the asylum provisions are not described here.",
+      "subjects": [
+        "asylum limits in border bills",
+        "stopping asylum claims at the border",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.485Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "db64d1d240d186b4e3160ea6be6f789693b9cd478cfbda851c2308505c673c6e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3036",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3036-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-11",
+      "note": "co sponsor of US-S-3036-2018 (cosponsor 2018-06-11): S 3036 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating children from parents near the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3036is.xml",
+          "sha256": "b14f1e8424c79e059cbd3df1b68428b1f643fcf336114b4ae6d9cec62cdf3416"
+        }
+      }
+    },
+    {
+      "id": "c81783ad1e8e01c0e9ef93eca10fa9370ab68b50b526a01308ce204bf458db9a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/292",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-292-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-31",
+      "note": "co sponsor of US-S-292-2019 (cosponsor 2019-01-31): S 292 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating families near the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s292is.xml",
+          "sha256": "7ff0feb91c41094e3997342aab9a8654cb17f9285a698074580558c7d7e9c3e5"
+        }
+      }
     }
   ],
   "searches": [
@@ -845,6 +985,35 @@
       "found": 3,
       "at": "2026-10-27T20:04:27.548Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum limits in border bills",
+        "family separation of asylum seekers",
+        "asylum seekers detention",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings on file for this person)",
+        "search 1 \"Maria Cantwell\" asylum: returned many pages from her own Senate site (family separation, detention, refugee funding); opened the immigration issue page and two 2018 releases; one 2018 release was refused to a direct fetch at first, then read",
+        "search 2 \"Maria Cantwell\" Remain in Mexico / Migrant Protection Protocols: nothing in her own words on the policy; results were other offices' pages and hearings",
+        "search 3 \"Maria Cantwell\" Title 42 border: nothing on the subject from her; only a roll-call list with no link to Title 42",
+        "search 4 \"Maria Cantwell\" border bill asylum 2024: led to Senate roll-call records; the May 23, 2024 cloture vote on S. 4361 was found and read from senate.gov; a May 22 'yea' hinted by the search was actually a nomination vote, not used; February 2024 border-package vote not pinned down",
+        "search 5 \"Maria Cantwell\" immigration issues border: her immigration issue page (read), a January 2026 floor-remarks release on DHS and ICE funding (read), and a third-party vote tracker (lead only, not used)",
+        "search 6 site:cantwell.senate.gov asylum border: one own-site page (the 2018 release on HHS and family reunification, read); the rest were other offices",
+        "her official Senate site (issue page and press releases): read",
+        "congress.gov sponsorship lists: not reviewed, not opened in this pass",
+        "Ballotpedia: not reviewed",
+        "campaign site: not reviewed; her seat is not up in 2026, and her next election is 2030"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.485Z",
+      "by": "source-collector"
     }
   ]
 }

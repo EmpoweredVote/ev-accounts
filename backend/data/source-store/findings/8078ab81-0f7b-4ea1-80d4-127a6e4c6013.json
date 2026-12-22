@@ -109,6 +109,38 @@
       "found": 2,
       "at": "2026-10-27T14:25:44.912Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to apply"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 own-words sources)",
+        "Search 1 '\"Mark Tedford\" asylum': returned only pages about psychiatric asylums, none about this person",
+        "Search 2 '\"Mark Tedford\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\"': only general program pages, no mention of this person",
+        "Search 3 '\"Mark Tedford\" \"Title 42\" border': only general Title 42 pages, none naming this person",
+        "Search 4 '\"Mark Tedford\" border bill asylum 2024': general 2024 border bill pages and UK bills, none naming this person",
+        "Search 5 '\"Mark Tedford\" immigration issues border': other members' issue pages only, none for this person",
+        "Search 6 'site:tedford.house.gov asylum border': no pages from the member site returned",
+        "https://tedford.house.gov/ (read home, about, press releases, in the news, votes-and-legislation): newly sworn in 2026-11-30, only two oath-of-office releases, no issue page, nothing on asylum; recent votes listed (Dec 2026) include none on asylum or border bills",
+        "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge: interview covers orientation and committees, nothing on asylum or border",
+        "Ballotpedia: fetch returned no usable text, not reviewed: https://ballotpedia.org/Mark_Tedford",
+        "congress.gov sponsorships: not separately fetched; web searches turned up no federal asylum sponsorship",
+        "State legislature record (Oklahoma House 2024-2026): searched news; state immigration bills found are state-level crimes and benefit checks, not asylum, and none name him individually, so nothing saved",
+        "Official Oklahoma House page and OCPA scorecard: scorecard is a lead only, nothing on asylum"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.559Z",
+      "by": "source-collector"
     }
   ]
 }

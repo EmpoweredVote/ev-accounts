@@ -1956,6 +1956,165 @@
           "sha256": "c1083e763f5e42cfad8060cde762701988a2b3254e69c8c5cc2790457011131d"
         }
       }
+    },
+    {
+      "id": "a513809c992e6deda01afff35aa1aa969bd7ed3c8ad9b7d94c10a0c04d206c0f",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "note": "Voted yes on the Secure the Border Act of 2023. Its Division B, Title I changes asylum: no asylum for people who passed through another country unless they applied and were denied there, a higher bar at the first credible-fear interview, a fee of at least $50 per application, no work permit for the first 180 days, and no work permit for people who entered other than at a port of entry. The bill also covers wall construction, agents and technology.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "stricter asylum interview",
+        "asylum fee",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.094Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f66031e265446ecd9f69665eabe30a9b2389eea2e584b0bcb62a7dc7f098d48",
+      "kind": "record",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Co-signed letter to the President urging that Title 42 stay in place",
+      "note": "He is one of the signers of a letter to the President asking him to reverse the decision to end Title 42 and keep it in place. The letter says Title 42 lets DHS immediately expel migrants, and also criticizes the end of the Migrant Protection Protocols (waiting in Mexico) and releases into the interior.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.094Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dd7a84a63b38709c5499a177043c61f86427566c05d1b1a9915b06ceda2b86be",
+      "kind": "own-words",
+      "url": "https://cline.house.gov/media/in-the-news/rep-ben-cline-passage-secure-border-act-2023",
+      "date": "2023-05-13",
+      "date_precision": "day",
+      "passage": "From halting construction of the border wall to deciding to lift Title 42 removal authority, President Biden has willingly and knowingly failed to protect the southern border and uphold the rule of law.",
+      "note": "Statement in his name on House passage of H.R. 2, posted on his site and quoted by The Roanoke Star. He faults the end of Title 42 removals and the stop to wall building.",
+      "subjects": [
+        "Title 42 expulsions",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.094Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7eaa031e2056ed55c26adc3007a3454b314570924b33cb5d680af3627a4878ac",
+      "kind": "own-words",
+      "url": "https://justthenews.com/government/security/rep-cline-says-he-doubts-border-will-be-secured-due-it-not-top-priority-white",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "passage": "But we don't want to just process people faster into the interior of the country. We want to stop.",
+      "note": "Quoted on a Just the News TV show about Senate border talks. He objects to more money for judges and agents if it only speeds up processing of people into the country; the same story reports he wants the wall finished and people who cross illegally detained.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "faster asylum decisions",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.094Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b4966b998a1787c78f516a582c12486907df0f8c3fdf09cf1bb795dca1adf628",
+      "kind": "own-words",
+      "url": "https://cline.house.gov/media/press-releases/rep-cline-demands-accountability-ice-regarding-biden-administrations-failed",
+      "date": "2022-02-03",
+      "date_precision": "day",
+      "passage": "Those who cross our border illegally should be detained and deported, not released into the interior of our country on an unenforceable promise to reappear.",
+      "note": "Press release on a letter to ICE about people released with a notice to report. He says people who cross illegally should be detained and removed rather than released.",
+      "subjects": [
+        "detention instead of release",
+        "asylum bar for crossing between crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.094Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ebe543345d5d2fd6c41cc2288308d5ee51ca460a75e61ab00e193f674c74ecd0",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-09-13/html/CREC-2023-09-13-pt1-PgH4273-3.htm",
+      "date": "2023-09-13",
+      "date_precision": "day",
+      "passage": "Even more troubling, the Department of Homeland Security has admitted that 40 percent of illegal migrants caught and released into our communities have disappeared, with no way to track them.",
+      "note": "House floor one-minute speech titled 'Biden's Border Crisis'. He objects to release of people into the country and urges that border security be a condition of any stopgap funding bill. Nothing on asylum terms directly.",
+      "subjects": [
+        "detention instead of release",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.094Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d3d8f4bfbb75bf0cd14536fa1fd2604494e6c4271868fa27e864a0ad0719d878",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7739",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7739-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-20",
+      "note": "co sponsor of US-HR-7739-2024 (cosponsor 2024-03-20): HR 7739 (118th Congress): Remain in Canada Act of 2024.",
+      "subjects": [
+        "Applies the Migrant Protection Protocols (waiting outside the country for a hearing) at the Canadian border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7739ih.xml",
+          "sha256": "01657bd25a2d94179bebad1adb73e966ef3b06db8e5eb080b803058844ff40c5"
+        }
+      }
     }
   ],
   "searches": [
@@ -1983,6 +2142,44 @@
       ],
       "found": 6,
       "at": "2026-10-31T00:45:56.070Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for passing through another country",
+        "asylum bar for crossing between crossings",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "stopping asylum claims at the border",
+        "hearing before a judge",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to ask for asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract returned no sources)",
+        "search 1 (name + asylum): nothing from his own pages; a podcast listing (everand.com) with a possible asylum remark, not reviewed: page refused with a script challenge https://everand.com/podcast/618802749/Key-GOP-lawmaker-open-to-Biden-administration-asylum-reform-amid-migrant-surge; other hits were a letter to the editor and unrelated people",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming him; results were hearings and policy explainers",
+        "search 3 (name + Title 42 border): led to a 2022 multi-member letter to the President urging that Title 42 stay in place, which carries his name; fetched and read",
+        "search 4 (name + border bill asylum 2024): led to the House border bill text and recorded votes; nothing in his own words",
+        "search 5 (name + immigration issues border): led to his own site's in-the-news pages (2023), a March 2024 news interview, a Vote Smart page and a critical local piece; the first three were fetched and read",
+        "search 6 (official site only, asylum border): the site filter returned no pages on his own site; two further searches of his site turned up a Feb 2022 press release on catch and release, read",
+        "his official site https://cline.house.gov (in-the-news and press-release pages read; the issues menu has no immigration or border page)",
+        "House floor speech of 2023-09-13 in the Congressional Record, read",
+        "House Clerk roll call 209 of 2023 (H.R. 2 passage), read; bill text saved from our store (US-HR-2-2023 engrossed)",
+        "Ballotpedia (profile page; no asylum content found)",
+        "ontheissues.org: lead only, 2018 wall survey and 2021 letter on border wall funds; not used as source",
+        "WHRO Q&A of 2026-09-18, read: the immigration answer covers interior enforcement and sanctuary policy, not asylum at the border; nothing on the subject",
+        "not reviewed: congress.gov bill pages (the ten cosponsorships on file were not re-collected)",
+        "not reviewed: Fox News video on his Yuma trip (video, linked from his site) https://cline.house.gov/media/in-the-news/rep-ben-cline-warns-border-crisis-getting-out-control-after-arizona-trip",
+        "no campaign site, debate or questionnaire found on the subject"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:30:20.094Z",
       "by": "source-collector"
     }
   ]

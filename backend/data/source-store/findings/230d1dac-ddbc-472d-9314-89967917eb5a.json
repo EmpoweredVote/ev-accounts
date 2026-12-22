@@ -52,6 +52,37 @@
       "found": 0,
       "at": "2026-12-02T21:52:58.648Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to ask for asylum",
+        "right to asylum"
+      ],
+      "places": [
+        "search 1 (\"Everton Blair\" asylum): returned unrelated pages about historic mental asylums; nothing on this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages only; nothing naming this person",
+        "search 3 (Title 42 border): general policy pages only; nothing naming this person",
+        "search 4 (border bill asylum 2024): returned UK Parliament bill pages; nothing on this person",
+        "search 5 (immigration issues border): general border coverage; nothing on this person",
+        "search 6 (official site only, asylum border): search engine returned no pages from the member's site; fetched https://blair.house.gov/ directly, its issues list has no immigration page (https://blair.house.gov/issues/immigration is a 404), and the press release, in-the-news and votes pages had nothing on asylum or the border; the site's own search page returned 403 (blocked: https://blair.house.gov/search?q=asylum)",
+        "On the Record (0 meetings found for this person)",
+        "extra news search (immigration, ICE detention, Georgia): coverage of other Georgia members only; nothing from this person",
+        "bill text US-HR-6397-2025 read from the saved copy: a detention-conditions bill, already on file, so not collected again",
+        "blocked: https://www.congress.gov/member/everton-blair/B001330 (403)",
+        "not reviewed: https://ballotpedia.org/Everton_Blair (returned a 202 challenge page with no content)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.176Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1938,7 +1938,149 @@
           "sha256": "53870809d0b38522a4763a55265af514094226336dc2b2c7c1bd668c7ab13d53"
         }
       }
+    },
+    {
+      "id": "9385ecfe4ec7ba5c18b22c73a26671fa4ecd4d9ffa498db116ebf87a4a2ef312",
+      "kind": "own-words",
+      "url": "https://westerman.house.gov/media-center/weekly-columns/maintain-title-42",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "passage": "President Biden must listen to the American people, realize the effect of his policies on this country, and maintain Title 42.",
+      "note": "In his own weekly column he urges that the Title 42 order, which he describes as barring asylum applicants from entering while their applications were processed, be kept in place.",
+      "subjects": [
+        "pausing asylum claims at the border",
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.366Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6c5cab8314be9d0d92bea88a97eb1871fdb1f46f60951c841c53a18a95383a4f",
+      "kind": "own-words",
+      "url": "https://westerman.house.gov/media-center/press-releases/westerman-votes-secure-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Today, we passed legislation to stand up to the drug cartels and remove the incentives for people to cross our southern border illegally. H.R. 2 will bolster the capabilities of our border patrol agents to combat human and drug trafficking, rein in illegal immigration, and ensure our national security.",
+      "note": "Statement from his office on his yes vote for H.R. 2; he speaks of removing incentives to cross illegally and of more border patrol capacity, and does not mention the bill's asylum sections.",
+      "subjects": [
+        "border wall and agents",
+        "illegal crossing incentives"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.366Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "397148a0155a9e9114b3c06d695fe94e942c6e23c0d55a2c05fd079189cadd26",
+      "kind": "record",
+      "url": "https://westerman.house.gov/media-center/press-releases/westerman-votes-secure-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "Passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "His office says he voted yes on passage. The House-passed text has a title on asylum: a stricter credible-fear interview standard, asylum fees, and extra bars to asylum eligibility. It also resumes border wall construction and adds Border Patrol staffing.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum eligibility limits",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.366Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "36233c51a5bfe80a3dd54fb82e9b60e81e07d661d11552e0019e3b4eb30ead3f",
+      "kind": "own-words",
+      "url": "https://westerman.house.gov/media-center/weekly-columns/my-weekend-border",
+      "date": "2021-07-30",
+      "date_precision": "day",
+      "passage": "Customs and Border Patrol desperately need support. They are understaffed and drastically outnumbered.",
+      "note": "Column after he led a trip to the border in McAllen, Texas; he calls for more support for border agents. Nothing on asylum terms.",
+      "subjects": [
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.366Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c130e217d29b3ff008623aa493303582544ec3a578cc4b4984fdddacd4e2f10e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-09",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-09): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "Title 42 asylum pause",
+        "asylum eligibility and credible fear interview in H.R. 2",
+        "asylum fee",
+        "waiting in Mexico",
+        "border wall and agents",
+        "refugee shelter for minors"
+      ],
+      "places": [
+        "On the Record (2 meetings, 2026-07-16 and 2026-11-17): nothing on the subject",
+        "search 1 \"Bruce Westerman\" asylum: returned his own site's security-issue pages, a 2017 refugee-shelter item and a November 2023 airport-shelter release; no asylum-terms statement",
+        "search 2 \"Remain in Mexico\" / \"Migrant Protection Protocols\": nothing naming him; only hearings and policy pages about other people",
+        "search 3 \"Title 42\" border: returned his May 2023 H.R. 2 vote release (fetched) and, through his issue pages, an April 2022 column urging that Title 42 be kept (fetched)",
+        "search 4 border bill asylum 2024: nothing tied to him except a Congressional Record roll-call page for April 2024 that I could not confirm as his vote; not used",
+        "search 5 immigration issues border: returned his own releases and columns (fetched July 2021 border-trip column, Sept 2023 column list, Nov 2023 airport letter); a Vote Smart statements list was a lead only, not fetched",
+        "search 6 site:westerman.house.gov asylum border: returned no pages from his site; I read his security-issue pages directly instead",
+        "official site westerman.house.gov: read press releases, weekly columns and in-the-news items; no page on Remain in Mexico, hearings for all claimants, or asylum interview terms",
+        "congress.gov / bill text: H.R. 2 (118th) text read from the saved store; H.R. 4760 (2018) already on file",
+        "Ballotpedia: not reviewed (no allowance used on it)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.366Z",
+      "by": "source-collector"
+    }
+  ]
 }

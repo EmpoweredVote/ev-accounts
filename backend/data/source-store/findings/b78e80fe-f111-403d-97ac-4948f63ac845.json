@@ -24,6 +24,41 @@
       "found": 0,
       "at": "2026-12-02T21:51:32.427Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "Title 42 expulsions",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 'Brooke Rollins asylum': returned coverage of her confirmation hearing and farm-worker deportation and no-amnesty remarks; no asylum statement by her",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned only general program documents; none mention her",
+        "search 3 Title 42 border: returned only general Title 42 coverage; none mention her",
+        "search 4 border bill asylum 2024: returned Congressional Record and bill analyses; none name her (she held no legislative seat)",
+        "search 5 immigration issues border: returned farm-labor and deportation coverage (confirmation hearing, no-amnesty remarks, automation); nothing on asylum terms",
+        "search 6 site:usda.gov asylum border: returned screwworm live-animal import suspensions at southern ports of entry and a benefits press release; nothing on asylum",
+        "blocked: https://www.usda.gov/secretary (403)",
+        "blocked: https://www.usda.gov/about-usda/news/press-releases/2025/04/28/first-100-days-secretary-rollins-blocks-illegal-immigrants-receiving-federal-benefits-supports-us (403)",
+        "blocked: https://m.washingtontimes.com/news/2025/jan/23/ag-pick-brooke-rollins-defends-trump-deportation-p/ (bot check page)",
+        "blocked: https://ballotpedia.org/Brooke_Rollins (page came back empty)",
+        "https://medillonthehill.medill.northwestern.edu/2025/01/brooke-rollins-questioned-on-tariffs-immigration-at-confirmation-hearing-for-agriculture-secretary/ : news story on her confirmation hearing; no quote from her on asylum or the border",
+        "congress.gov: no legislative record, she has not been a member of Congress",
+        "her office (agriculture secretary) does not handle asylum; no own-page statement on the subject was readable"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.827Z",
+      "by": "source-collector"
     }
   ]
 }

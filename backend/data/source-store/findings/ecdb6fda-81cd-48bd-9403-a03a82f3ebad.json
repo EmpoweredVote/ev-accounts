@@ -1699,7 +1699,113 @@
           "sha256": "cebe740ef3753656531647cd20abcb64c0acc8070cce9970006f7241f74ab52c"
         }
       }
+    },
+    {
+      "id": "3a6151da27ddce1108df418531d1d35e3fac15efaf2d506f7e3199fb84501e73",
+      "kind": "own-words",
+      "url": "https://schneider.house.gov/media/press-releases/schneider-completes-visit-us-mexico-border-investigate-impact-trump",
+      "date": "2019-08-02",
+      "date_precision": "day",
+      "passage": "This was an eye-opening visit. We face a humanitarian crisis at our southern border, I saw firsthand how the cruel actions of the Trump Administration are worsening the situation and increasing suffering. In particular, the policy requiring people legally seeking asylum to remain in Mexico for months while their claim is slowly processed means individuals and families, many with young children, are forced to live in uncertain, overcrowded, and dangerous conditions.",
+      "note": "Statement in his name after a two-day border visit. He describes the policy of making asylum seekers wait in Mexico as harmful to families, and says he will push for immigration reform that both secures the border and fixes the system.",
+      "subjects": [
+        "waiting in Mexico",
+        "comprehensive immigration reform",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.971Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bf7aff911463b328ca6353d85e3e123b9418ca4937143df2f67ed536ae7560be",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, Secure the Border Act (H.R. 2)",
+      "note": "Voted no on House passage of H.R. 2, a bill whose first title covers asylum limits, border wall and border agents. The bill passed 219 to 213.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "stricter asylum interview",
+        "border wall",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.971Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum hearing",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security bill vote",
+        "border agents",
+        "comprehensive immigration reform"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1, \"Bradley Schneider\" asylum: nothing on asylum from this person; only an unrelated campus-protest release and other people",
+        "search 2, Remain in Mexico / Migrant Protection Protocols: no page naming him in the results; his own 2019 border-visit release was found through search 5",
+        "search 3, Title 42 border: nothing naming him",
+        "search 4, border bill asylum 2024: nothing on his position; a floor roll-call list only",
+        "search 5, immigration issues border: found his official-site press releases (2019 border visit, 2025 Chicago surge, 2026 DHS funding votes); all opened",
+        "search 6, site search of his official site for asylum border: returned no pages from his site; the site's immigration issue pages I tried returned 404",
+        "his official site press releases (https://schneider.house.gov/media/press-releases/): four opened",
+        "House Clerk roll call 209 of 2023 (https://clerk.house.gov/Votes/2023209): his vote on the Secure the Border Act",
+        "ontheissues.org: lead only, one 2012 border line, no asylum material",
+        "blocked: https://ballotpedia.org/Brad_Schneider (403)",
+        "not reviewed: congress.gov bill pages (not fetched; the three co-sponsorships are already on file)",
+        "not reviewed: the April 2024 End the Border Catastrophe Act vote (roll-call number not confirmed)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.971Z",
+      "by": "source-collector"
+    }
+  ]
 }

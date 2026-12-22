@@ -251,6 +251,89 @@
         "fetched_at": "2026-12-02T21:52:43.807Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1be690154fef00a0252a83bd5a31d2e738d753a6d944b5481e64bfe201d9d4a1",
+      "kind": "own-words",
+      "url": "https://www.blumenthal.senate.gov/newsroom/press/release/videoblumenthal-presses-blanche-on-reports-trump-administration-collaborated-with-iranian-regime-to-return-asylum-seekers",
+      "date": "2026-07-15",
+      "date_precision": "day",
+      "passage": "That’s not our policy, Senator, we would never send somebody home to be tortured. That’s not what the American people would expect of us. That’s certainly not what President Trump does. So, I’m not familiar with the lawsuit you are talking about, but there is no such policy.",
+      "note": "At his Senate Judiciary hearing on the nomination for Attorney General, answering a senator's question on reports that Iranian asylum applicants' details were shared with Iran. He denies any such policy and says people would not be sent home to be tortured. Copied from the senator's release, which prints the exchange.",
+      "subjects": [
+        "protection from return to torture",
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.923Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "415713317ff7123e8f308b0df28eb5ee30939574cdf71139ab23353d4dfc8453",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/us/deputy-ag-denies-5-year-old-father-has-asylum-claim-after-family-released-from-ice-detention",
+      "date": "2026-02-01",
+      "date_precision": "day",
+      "passage": "That is not true. There’s a very meaningful dispute about whether they had properly applied for asylum,",
+      "note": "Then Deputy Attorney General, on a Sunday TV interview quoted by a news outlet, disputing that a detained 5-year-old and his father had a pending asylum case, saying there is a dispute over whether they properly applied.",
+      "subjects": [
+        "who may ask for asylum",
+        "asylum application status"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.923Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c1facb2a63ed47813d990801d3d530c992734727ad5d38ad3968486184bd0c70",
+      "kind": "own-words",
+      "url": "https://www.wsls.com/news/politics/2026/05/07/justice-department-targets-slow-immigration-judges-as-trump-pushes-faster-deportations/",
+      "date": "2026-05-06",
+      "date_precision": "day",
+      "passage": "You take an oath and you’re not allowed to make decisions based upon what appear to be just sympathy or your whim. If there’s judges that are just not applying the law in the way that it needs to be applied, delaying inappropriately, have backlogs that are just unacceptable, they’re the folks that we’re going to try to find somebody different to fill that spot.",
+      "note": "Speaking to a news agency as acting Attorney General about immigration judges. He says judges who delay cases or do not apply the law as he sees it will be replaced. The story says critics tie judge removals to asylum approvals; that is the reporter's context, not his words.",
+      "subjects": [
+        "faster asylum decisions",
+        "immigration judges"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.923Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4089d5fccf10acf8267967bf4fddad10980c6b5831aa36960284656875df603e",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/us-justice-dept-ramp-staffing-011155021.html",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "passage": "Border Districts have a unique role to play in these efforts,",
+      "note": "Quoted from a memo he wrote as Deputy Attorney General exempting border-district prosecutors' offices from a hiring freeze, to staff illegal entry, trafficking and cartel cases. Prosecution priority only; nothing on who may ask for asylum.",
+      "subjects": [
+        "border agents and prosecutions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.923Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -279,6 +362,35 @@
       ],
       "found": 12,
       "at": "2026-12-02T21:52:43.807Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum claims and who may ask",
+        "immigration judges and asylum decisions",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "third-country removal",
+        "border prosecutions",
+        "protection from return to torture"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 \"Todd Blanche\" asylum: returned a Senate hearing exchange on Iranian asylum seekers, a news story on a detained Minnesota family's asylum claim, and nomination background pages",
+        "search 2 \"Todd Blanche\" Remain in Mexico / Migrant Protection Protocols: nothing linking him to that policy; one story on his vow to seek Supreme Court review of a third-country removal ruling (page opened, only a snippet readable)",
+        "search 3 \"Todd Blanche\" Title 42 border: nothing linking him to Title 42; only a photo caption on a child-smuggling announcement",
+        "search 4 \"Todd Blanche\" border bill asylum 2024: nothing on him; results were about the 2024 Senate border bill generally",
+        "search 5 \"Todd Blanche\" immigration issues border: returned a border-districts staffing memo story, a news story on his immigration-judge remarks, a child-smuggling indictments story, and others; opened the memo and judge stories",
+        "search 6 site:justice.gov Blanche asylum border: no justice.gov pages returned; news coverage and court dockets only; not reviewed: https://www.supremecourt.gov/DocketPDF/25/25-5/390940/20260106152523401_25-5AlOtroLadoPetBr.pdf (Solicitor General filing, not in his name)",
+        "his official office site: not reviewed beyond the search above, no asylum page surfaced",
+        "congress.gov and bill sponsorships: not applicable, he holds an executive office and has no sponsorships or votes",
+        "Ballotpedia: not reviewed",
+        "not reviewed: https://www.abc15.com/news/local-news/acting-u-s-attorney-general-sits-down-with-abc15-during-border-security-expo (interview opened; no asylum passage found in text)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.923Z",
       "by": "source-collector"
     }
   ]

@@ -563,7 +563,128 @@
           "sha256": "18a85447c70d416fdda5515ce24fe0e90a8da894fdd8c9abba6bb0db60f77e2c"
         }
       }
+    },
+    {
+      "id": "096bd2aa579325769f57da44da09deacf23c0fb47d5ae3064ce1643afc8cbd2a",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/craig-goldman-a1af48/we-dont-need-a-law-to-say-its-b0cb08/",
+      "date": "2024-11-08",
+      "date_precision": "day",
+      "passage": "If you cross the border and you enter our country illegally, you're not from here, you should be arrested and sent back to the country you came from.",
+      "note": "Transcript of a TV interview on winning the House seat, quoted by a quote-tracking site (original is a CBS Texas video). He says people who enter illegally should be arrested and returned. He does not mention asylum claims.",
+      "subjects": [
+        "people who cross illegally",
+        "arrest and return"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.571Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bafc8c28e38deb914c6a7537f4cf326ebb9da4bbaa03a10637d1783c859962ff",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/craig-goldman-a1af48/we-have-an-open-porous-border-a1af5f/",
+      "date": "2024-05-05",
+      "date_precision": "day",
+      "passage": "We have an open, porous border.",
+      "note": "Transcript of a May 2024 interview (Inside Texas Politics) when he was a state legislator. He describes seeing people cross the border and says federal Border Patrol was told not to do its job. Nothing on asylum terms.",
+      "subjects": [
+        "border agents",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.571Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "14ecc927e3ec54b16a22f0b0afa6db85a50f51883125f0c40cde5ac4b74cd482",
+      "kind": "record",
+      "url": "https://craiggoldman.house.gov/issues/securing-border",
+      "date": "2025-07",
+      "date_precision": "month",
+      "instrument_id": "US-HR-1-2025",
+      "act": "yea",
+      "motion": "H.R. 1 (2025 tax and spending law), passage",
+      "note": "His official page says he voted for the 2025 tax and spending law (H.R. 1), which it describes as giving nearly $150 billion for border security and deportation operations, funding border wall construction and authorizing 18,000 law enforcement hires. No asylum-process terms on the page.",
+      "subjects": [
+        "border wall",
+        "border agents",
+        "deportation funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.571Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "14bb363f291d4aaef3d15ed8eee9f0730d6142a5c0991920e855474e86cfadd2",
+      "kind": "record",
+      "url": "https://craiggoldman.house.gov/issues/securing-border",
+      "date": "2025",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "State Border Security Assistance Act, co-sponsor",
+      "note": "His official page says he co-sponsors a bill to reimburse Texas for state border security costs. It is about funding, not asylum rules.",
+      "subjects": [
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.571Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall",
+        "agents or troops",
+        "faster asylum decisions",
+        "legal ways to apply",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (1 House floor meeting, 2026-07-16; transcript has only chair lines and other members, nothing by this member on the subject)",
+        "search 1 \"Craig Goldman\" asylum: returned only unrelated pages (mental-hospital history, other people); nothing on him",
+        "search 2 \"Craig Goldman\" Remain in Mexico / Migrant Protection Protocols: returned general pages on the policy; nothing naming him",
+        "search 3 \"Craig Goldman\" Title 42 border: returned general pages on Title 42; nothing naming him",
+        "search 4 \"Craig Goldman\" border bill asylum 2024: returned pages on a different member (Dan Goldman, NY) and the 2024 Senate border bill; nothing on him",
+        "search 5 \"Craig Goldman\" immigration issues border: found his official issue page on securing the border, his law-enforcement page, an issues-site summary and two video-transcript pages; read all",
+        "search 6 site:goldman.house.gov asylum border: that site is a different member's (NY); returned nothing on this person. His own site craiggoldman.house.gov was read instead (securing-border and backing-law-enforcement pages): no asylum terms",
+        "official site https://craiggoldman.house.gov/issues/securing-border and https://craiggoldman.house.gov/issues/backing-law-enforcement (read)",
+        "https://ontheissues.org/TX/Craig_Goldman_Immigration.htm (lead only: a 2017 state-legislature vote on a local-cooperation immigration law; not on asylum)",
+        "https://politiquote.gigafact.org transcript pages of a 2024-05-05 and a 2024-11-08 TV interview (read; videos themselves not reviewed)",
+        "not reviewed: congress.gov bill pages and Ballotpedia (not fetched; allowance spent on his own pages)",
+        "a general news search for 2025 statements on asylum: found nothing from him"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.571Z",
+      "by": "source-collector"
+    }
+  ]
 }

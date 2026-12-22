@@ -1779,7 +1779,126 @@
           "sha256": "0b1e2ff344b67d196167d3c507dfb15463ed40ae5d0ce667561b508fa9b3a633"
         }
       }
+    },
+    {
+      "id": "a6f80e2d8b121fb15b527bea8bcd31fc09a5ac6fafd4694e7d18543fb228d2c8",
+      "kind": "own-words",
+      "url": "https://beatty.house.gov/media-center/press-releases/beatty-decries-dangerous-living-conditions-for-children-and-families-in-cbp-custody",
+      "date": "2019-07-03",
+      "date_precision": "day",
+      "passage": "I am horrified by the images of mothers, children, and migrants seeking asylum being kept at the border—the deaths, the overcrowding, and the people unable to bathe for a month.",
+      "note": "Statement in her name on conditions in border custody; she objects to how people seeking asylum are held, and urges working with Congress to reform immigration. It does not set terms for who may ask for asylum.",
+      "subjects": [
+        "people seeking asylum held at the border",
+        "border detention conditions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.910Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74801657a6faf6de55ee31aa513297a94a8921960dc4dccc8395c0700374bc0d",
+      "kind": "own-words",
+      "url": "https://beatty.house.gov/media-center/press-releases/rep-beatty-issues-statement-on-haitian-migrants",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "passage": "I will continue to fight to see that refugees are welcome in America, regardless of race or country of origin.",
+      "note": "Statement in her name on Haitian migrants at the southern border; she says refugees should be welcome and asked the Homeland Security Secretary to visit the border and ensure food, water and facilities.",
+      "subjects": [
+        "general support for the right to asylum",
+        "humanitarian aid at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.910Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "574e65a72a5d3de9543582110eb0fe658f4c3b20be2438187e19b55aebb92c56",
+      "kind": "own-words",
+      "url": "https://beatty.house.gov/issues/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We cannot separate families, lock refugees in cages, or deny children access to food, water, or necessities.",
+      "note": "Line from her official immigration issue page; general statement on humane treatment of migrants and refugees at the border. Page date is undated; year shown is approximate.",
+      "subjects": [
+        "general support for the right to asylum",
+        "humane treatment at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.910Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to ask asylum",
+        "people seeking asylum held at the border",
+        "humanitarian aid at the border",
+        "waiting in Mexico",
+        "Title 42 pause of claims",
+        "asylum bar for illegal crossing",
+        "stricter asylum interview"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + asylum): returned only mental-asylum history pages and general biographies; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned hearings and advocacy pages, none naming her; nothing on the subject",
+        "search 3 (Title 42 border): returned other members named Joyce and general pages; nothing from her",
+        "search 4 (border bill asylum 2024): returned Congressional Record roll-call pages listing her name on a 2024 border-related House vote, but the vote could not be tied to an asylum provision; not saved",
+        "search 5 (immigration issues border): returned her official immigration issue page and press releases; opened the issue page and two releases",
+        "search 6 (site:beatty.house.gov asylum border): returned no pages from her own site, only other House and government pages; nothing on the subject",
+        "her official House site (immigration issue page, 2019 detention-conditions release, 2021 Haitian migrants release)",
+        "congress.gov sponsorships: covered by the five bills already on file",
+        "Ballotpedia: not reviewed, allowance used on her own pages",
+        "no campaign site, debate or questionnaire pages reviewed"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.910Z",
+      "by": "source-collector"
+    }
+  ]
 }

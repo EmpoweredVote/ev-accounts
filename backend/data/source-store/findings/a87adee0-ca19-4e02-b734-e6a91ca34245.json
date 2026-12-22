@@ -801,6 +801,118 @@
           "sha256": "24d4525cbcd7193433386b90451430a3880859e9073e54eebb69391487772d9b"
         }
       }
+    },
+    {
+      "id": "f6750a5e22f88a13e840bdb4f80b0f1cee99f631a67a9cdd15538cacc8b0af32",
+      "kind": "own-words",
+      "url": "https://sorensen.house.gov/media/press-releases/sorensen-visits-southern-border-calls-increased-border-security",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "passage": "We also need to be doing more to fix our broken immigration system so that those who want to follow American law can come to this country legally.",
+      "note": "Statement in his name after a bipartisan trip to the southern border. Calls for more support for law enforcement at the border and for legal ways to come; says nothing specific about asylum terms.",
+      "subjects": [
+        "legal ways to come",
+        "border security",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.744Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bfc8d1125f093ead8c45f91f8294ff63cca340111d1febda6f04198220aa243e",
+      "kind": "own-words",
+      "url": "https://sorensen.house.gov/media/press-releases/sorensen-leads-border-security",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "We need to secure the border and work together on bipartisan solutions that fix our broken immigration system.",
+      "note": "Statement in his name about two amendments he offered: 500 more border officers at legal points of entry and a joint effort against fentanyl. The release says he voted against the House border bill, citing concern for its effect on legal points of entry, which are overwhelmed and lack resources.",
+      "subjects": [
+        "border security",
+        "agents at ports of entry",
+        "official crossings kept resourced"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.744Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6a74304a659ccee48754e5a2d5715f11f1aa0a248e5fbf2ac4b1db9ea3acc18c",
+      "kind": "own-words",
+      "url": "https://sorensen.house.gov/media/press-releases/sorensen-helps-launch-house-democrats-border-security-task-force",
+      "date": "2024-03-13",
+      "date_precision": "day",
+      "passage": "This means passing strong border security measures and respecting the rights of immigrants who follow our laws,",
+      "note": "Remarks quoted in a release on a 24-member House task force he helped launch. The release lists its aims as securing the southern border, addressing the immigration backlog, combating fentanyl, and resourcing the homeland security department.",
+      "subjects": [
+        "border security",
+        "immigration backlog",
+        "rights of immigrants who follow the law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.744Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f0dcabb6adc90d6071ab786b730ee5ed9e2cbcc2512ed0d97c8cc1793a41ee0e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, H.R. 2 (border bill)",
+      "note": "Voted against passage of H.R. 2, the House border bill, which passed. His own release of 2023-05-12 says he opposed it because of lack of bipartisan cooperation and its effect on overwhelmed legal points of entry.",
+      "subjects": [
+        "border security",
+        "House border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.744Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "af9b9d0885167ff7e65e8b51176db9005e28154b301ee2a7e46cc67fee50bfdd",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll208.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Motion to Recommit, H.R. 2",
+      "note": "Voted yea on the motion to send H.R. 2 back to committee, held just before the passage vote.",
+      "subjects": [
+        "border security",
+        "House border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.744Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -857,6 +969,40 @@
       "found": 0,
       "at": "2026-10-27T21:47:03.034Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security",
+        "agents at ports of entry",
+        "legal ways to come",
+        "immigration backlog"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1 \"Eric Sorensen\" asylum: nothing about him, only general asylum material",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing about him",
+        "search 3 Title 42 border: nothing about him",
+        "search 4 border bill asylum 2024: led to his own press releases on a fentanyl-at-the-border bill and border security; no asylum bill of his found",
+        "search 5 immigration issues border: led to his own border press releases, videos and local news; read the ones listed in findings",
+        "search 6 site:sorensen.house.gov asylum border: returned his border pages; none sets out a position on who may ask for asylum or on what terms",
+        "official site https://sorensen.house.gov (read four press releases, plus video and news listing pages for the KWQC, WHBF and Our Quad Cities items; the videos themselves not reviewed)",
+        "the 2024 Bipartisan Policy Center trip account as reposted on his site (read; written by the organisation, not his words, so not saved)",
+        "House Clerk roll call 209 of 2023 (H.R. 2 passage), read from the Clerk's XML",
+        "congress.gov bill text for H.R. 3599 via the bill-text command (already on file, not collected again)",
+        "blocked: https://ballotpedia.org/Eric_Sorensen (empty response)",
+        "not reviewed: https://sorensen.house.gov/media/videos/sorensen-kwqc-secure-border-create-pathway-legal-status-those-who-follow-law (video)",
+        "not reviewed: https://sorensen.house.gov/media/videos/sorensen-whbf-we-need-secure-our-southern-border (video)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.744Z",
+      "by": "source-collector"
     }
   ]
 }

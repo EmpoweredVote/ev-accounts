@@ -1512,6 +1512,76 @@
           "sha256": "a49160bfe6d9f92b4ce0bd47ce408f96bbd73671a6533d7d51f9cd6f73f0a18e"
         }
       }
+    },
+    {
+      "id": "5c74d596cdeaa433faeb35888654f032fc9c0d85a6895ff11e0358753e119990",
+      "kind": "record",
+      "url": "https://chc.house.gov/media-center/press-releases/over-110-house-democrats-call-for-immediate-end-of-remain-in-mexico",
+      "date": "2020-02-12",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed letter to the Acting Homeland Security Secretary calling for an end to Remain in Mexico",
+      "note": "He is named among the 112 House members who signed a letter urging the Homeland Security Secretary to end the Migrant Protection Protocols immediately and give all asylum seekers meaningful access to a fair asylum process in the U.S. The letter is a joint one, not his own wording.",
+      "subjects": [
+        "waiting in Mexico",
+        "right to a fair asylum process",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.031Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ede1a2d053602fb188cde95f631b96cbf56cba14eb5dc635983d4c36bca77809",
+      "kind": "own-words",
+      "url": "https://bera.house.gov/news/press-releases/rep-ami-bera-statement-on-ice-operations-targeting-afghan-refugees-in-sacramento-county",
+      "date": "2025-12-05",
+      "date_precision": "day",
+      "passage": "Every Afghan refugee must be treated with dignity, afforded full due process under our laws, and given a fair, humane opportunity to make their case. We can protect our national security while also honoring our moral obligations and the commitments we made to those who supported American servicemembers.",
+      "note": "Statement in his name about Afghan refugees detained by immigration agents in his district, not about the border. He calls for due process and a fair chance to make their case for people who face persecution if returned.",
+      "subjects": [
+        "due process for refugees facing persecution",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.031Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
@@ -1539,6 +1609,39 @@
       ],
       "found": 4,
       "at": "2026-10-30T15:02:55.639Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or screening first",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or third country",
+        "stopping asylum claims at the border",
+        "asking for asylum after crossing illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways and appointments",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: no meetings found for this person (0 appearances, 0 candidates)",
+        "search 1 (name + asylum): returned his House immigration page, a list of his press releases, a 2019 subject-committee roster, and secondary profile pages; no statement of his own on asylum at the border",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned a 2020 caucus press release listing him among 112 signers of a letter to end the policy; used",
+        "search 3 (name + Title 42 border): nothing naming him",
+        "search 4 (name + border bill asylum 2024): returned only roll-call and bill-analysis pages that did not name his vote on an asylum bill in a readable way; a vote-scorecard page lists a 2023 border bill vote but is blocked: https://aflcio.org/scorecard/votes/2023/house/secure-border-act-2023",
+        "search 5 (name + immigration issues border): returned his official immigration and security pages and press releases on raids, detention conditions, TPS, green cards and Afghan refugees; none on asylum at the border except what is saved",
+        "search 6 (official site asylum border): search tool ignored the site filter and returned no page from his site; read his own site pages directly instead: https://bera.house.gov/issues/immigration and https://bera.house.gov/issues/homeland-security (nothing on asylum at the border in listings)",
+        "his official site press release on Afghan refugees (read in full): https://bera.house.gov/news/press-releases/rep-ami-bera-statement-on-ice-operations-targeting-afghan-refugees-in-sacramento-county",
+        "congress.gov bill text via the bill-text command: H.R. 541 (2019) already on file, a family-separation bill",
+        "blocked: https://clerk.house.gov roll call pages (2023 and 2024 border votes) returned an error",
+        "ontheissues.org (lead only): a 2022 campaign-site line about strengthening borders; original campaign page not fetched, not saved",
+        "not reviewed: Ballotpedia, vote411, campaign site (allowance used on the pages above)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.031Z",
       "by": "source-collector"
     }
   ]

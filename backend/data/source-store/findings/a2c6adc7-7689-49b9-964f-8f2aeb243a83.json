@@ -1168,6 +1168,90 @@
           "sha256": "09afd04096d773249f9e55b61f5d6909db16d5e29adfdaffb72ebd0404aabbd6"
         }
       }
+    },
+    {
+      "id": "26db11ee8ffe78525045f905ea76c444633a9e1ece866581c0f9630ddd5478f8",
+      "kind": "own-words",
+      "url": "https://kamlager-dove.house.gov/media/press-releases/kamlager-dove-condemns-gop-immigration-plan-immoral-cruel-and-inhumane",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "H.R. 2 would require expedited deportations and expanded detention for unaccompanied children, impose new restrictions on asylum while threatening the end -- to end the asylum system as we know it, detain even more migrant families in facilities with poor and unacceptable conditions, and resume President Trump's failed policy of building a border wall, and so much more.",
+      "note": "House floor remarks, published by her office with transcript, opposing H.R. 2 and objecting to its new asylum restrictions and border wall.",
+      "subjects": [
+        "new asylum restrictions",
+        "border wall",
+        "opposes H.R. 2"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.716Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e6ac985b072c237ddc46970c51096c1d875a1d0a6dba5a0b026561648daf2d21",
+      "kind": "own-words",
+      "url": "https://kamlager-dove.house.gov/media/press-releases/kamlager-dove-condemns-gop-immigration-plan-immoral-cruel-and-inhumane",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Be a cruel neighbor and throw them back into harm’s way while telling Mexico to shoulder much of this burden.",
+      "note": "Same floor remarks, describing the bill's effect on people seeking protection as sending them back and putting the burden on Mexico.",
+      "subjects": [
+        "waiting in Mexico",
+        "returning asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.716Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c16bd8def5de52735cc444f99c898e0023d0b925d8ea7b02cb5f8d4c16be097f",
+      "kind": "own-words",
+      "url": "https://kamlager-dove.house.gov/media/press-releases/kamlager-dove-condemns-gop-immigration-plan-immoral-cruel-and-inhumane",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "America is supposed to be a nation of immigrants. We are supposed to have compassion for those seeking asylum.",
+      "note": "Same floor remarks, a general statement in support of compassion toward asylum seekers.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.716Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "17de1bcb462506a9acc2ae35c91c5806d4abde2d4a8879f39571892afc001d60",
+      "kind": "own-words",
+      "url": "https://kamlager-dove.house.gov/media/press-releases/kamlager-dove-condemns-gop-immigration-plan-immoral-cruel-and-inhumane",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "With Title 42 set to expire today, we should take this opportunity as a chance to address the humanitarian crisis at our border by focusing on solutions that alleviate pressures at our border and fundamentally change the dysfunction and chaos that is happening.",
+      "note": "Same floor remarks, on the day Title 42 was set to end, calling for solutions to border pressures without saying whether it should continue.",
+      "subjects": [
+        "Title 42",
+        "border pressures"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.716Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1192,6 +1276,34 @@
       ],
       "found": 5,
       "at": "2026-10-30T15:00:34.985Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Sydney Kamlager-Dove\" asylum: only her encyclopedia page (a 2023 hearing clip on Afghan refugee applications); rest were foreign-country results; nothing on border asylum terms",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming her",
+        "search 3 Title 42 border: returned her own May 2023 floor-speech release on H.R. 2, fetched and saved",
+        "search 4 border bill asylum 2024: only Australian results; nothing on her",
+        "search 5 immigration issues border: returned the same May 2023 release and her June 2026 statement on ICE and CBP funding",
+        "search 6 official site only (site: query): the search tool returned no pages from her site; checked her press-release search page and read three funding statements (2026-01-22, 2026-04-29, 2026-06-09) directly, which concern enforcement agency funding and do not state asylum terms, so not saved",
+        "her official site: https://kamlager-dove.house.gov/issues/immigration returned page not found",
+        "congress.gov, Ballotpedia and the other URL-pattern pages: not reviewed (allowance used on her own site); bills US-HR-2760-2023 and US-HR-6397-2025 already on file, not re-collected"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.716Z",
       "by": "source-collector"
     }
   ]

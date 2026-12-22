@@ -2382,7 +2382,149 @@
           "sha256": "957a0266eb4cf39a435af58e05a231452f004f29e5c67aa20b839bff71b5a8e9"
         }
       }
+    },
+    {
+      "id": "f1dc45402a249e851089bc68eae2828ca49f21907860b598d61dbd94f4d8cc07",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/316216-wasserman-schultz-visit-border",
+      "date": "2020-01",
+      "date_precision": "month",
+      "passage": "“We are not living up to our obligations to properly consider asylum claims. Our nation can and must do better.”",
+      "note": "Florida Politics quotes her statement announcing she would join a House delegation to Brownsville and Matamoros to review the Remain in Mexico policy. She says the country is not properly considering asylum claims and calls the administration's immigration policies cruel and inhumane.",
+      "subjects": [
+        "waiting in Mexico",
+        "general support for the right to asylum",
+        "fair consideration of asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.014Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d06e26aec37006d2527d7d9fd049d9ef57479c5628a30834c4e98e01e078245",
+      "kind": "record",
+      "url": "https://chc.house.gov/media-center/press-releases/over-110-house-democrats-call-for-immediate-end-of-remain-in-mexico",
+      "date": "2020-02-12",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed letter to the Acting Homeland Security Secretary calling for immediate end of Remain in Mexico (Migrant Protection Protocols)",
+      "note": "She is listed among 112 House signers of a letter asking DHS to end the Remain in Mexico policy and to give all asylum seekers meaningful access to a fair asylum process in the U.S.",
+      "subjects": [
+        "waiting in Mexico",
+        "access to a fair asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.014Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5e7e4fb8b3bd13c0d05341607dc369b1d7d7b717be8f8564c2f829c36cc3b8bc",
+      "kind": "record",
+      "url": "https://democrats-homeland.house.gov/news/correspondence/wilson-meeks-jayapal-and-thompson-lead-more-than-60-members-of-congress-calling-for-an-end-to-title-42-expulsions",
+      "date": "2021-02-23",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed letter to the Homeland Security Secretary asking him to end Title 42 expulsions",
+      "note": "She is listed among the signers of a letter asking DHS to repeal the Title 42 order that summarily expelled migrants. The letter says the practice denied people due process and access to the asylum system.",
+      "subjects": [
+        "Title 42 stopping asylum claims at the border",
+        "access to a fair asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.014Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "44b53b53754dc7386c6cfad4768a5dc36e75e35ff7053f09fe44dc86053187d8",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/light/immigration/2026-07-31/rep-wasserman-schultz-calls-detention-center-conditions-humane-immigrant-arrests-outrageous",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "“There are people who were living their lives, many of whom had lawful status, had been applying for asylum, or are TPS holders, or had some other process that made it so that they were lawfully in the United States, even though they were undocumented immigrants,” Wasserman Schultz said.",
+      "note": "WLRN quotes her at the Broward Transitional Center objecting to the detention of people with pending asylum applications. She also says serious criminals who are undocumented should be deported.",
+      "subjects": [
+        "asylum seekers in detention",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.014Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing or screening for asylum seekers",
+        "waiting in Mexico",
+        "Title 42 expulsions and asylum access",
+        "asylum seekers in detention",
+        "access to a fair asylum process"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 (name + asylum): returned a 2020 news story quoting her on the border trip, a July 2026 local news story, a 2015 statement page, and her House site pages; two of the pages were opened and used",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned the 2020 news story on her border trip and a 2020 caucus letter listing her as a signer; both opened and used",
+        "search 3 (Title 42 border): returned one 2021 letter to the Homeland Security Secretary listing her as a signer; opened and used",
+        "search 4 (border bill asylum 2024): returned only Congressional Record pages of other members and a roll call I could not tie to her or to a bill number; nothing saved",
+        "search 5 (immigration issues border): returned older statements on family separation, the wall and TPS, plus her House site; nothing on who may ask for asylum beyond what is saved",
+        "search 6 (her official site, asylum border): the site: operator did not hold; returned the 2020 news story and unrelated committee pages; nothing new",
+        "official House site https://wassermanschultz.house.gov/ and /issues: opened; issues page lists an immigration category but I could not reach its text; site search blocked: https://wassermanschultz.house.gov/search?q=asylum",
+        "campaign site https://debbiewassermanschultz.com/: opened; the pages found by search (?p=6200, ?p=4117) no longer exist; the home page has no asylum text",
+        "blocked: https://ballotpedia.org/Debbie_Wasserman_Schultz (returned a challenge page, not read)",
+        "congress.gov sponsorships: the eight cosponsorships on file were not collected again; not otherwise searched",
+        "not reviewed: https://www.cbsnews.com/miami/news/local-congresswoman-immigration-policy-vile-revolting (not opened)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.014Z",
+      "by": "source-collector"
+    }
+  ]
 }

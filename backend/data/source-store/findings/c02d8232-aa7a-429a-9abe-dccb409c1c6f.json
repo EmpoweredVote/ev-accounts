@@ -1796,7 +1796,108 @@
           "sha256": "21c2f66371894ddddccc0521568ce2d4dfb28fb703465a38fbfd3ea40fd5c37e"
         }
       }
+    },
+    {
+      "id": "da1abda23b408769bdb8a047b32d4be27202975d05cdfe4de1c1d262114165f8",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Voted nay on passage of H.R. 2, Secure the Border Act of 2023. Its Title I would raise the credible fear standard to more likely than not, set an asylum fee of at least $50, limit asylum to people who arrive at a port of entry, and bar those who cross elsewhere from asylum eligibility.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.859Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c0e4d55758ed6b4fc724a46f4ff298ff81bf8cb652a628a5fc29b76c33142c6e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2024/roll143.xml",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2023",
+      "act": "nay",
+      "motion": "On Motion to Suspend the Rules and Pass, as Amended",
+      "note": "Voted nay on the motion to pass H.R. 3602, End the Border Catastrophe Act, which includes sections on asylum eligibility and procedures for certain asylum applications; the motion failed.",
+      "subjects": [
+        "asylum eligibility limits",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.859Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "28a33165775da457514276d4a98fb944626a70a2a6580152218c57b9f3f2f906",
+      "kind": "own-words",
+      "url": "https://morelle.house.gov/media/press-releases/statement-congressman-joe-morelle-tom-homans-visit-our-community",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "passage": "We all want secure borders and safe communities—but ripping apart families and deporting American citizens does nothing to accomplish that goal.",
+      "note": "From his statement on the border czar's planned visit to Rochester. A general line on border security alongside criticism of interior enforcement; it does not set terms for asylum claims.",
+      "subjects": [
+        "general border security",
+        "interior enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.859Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "general support for due process"
+      ],
+      "places": [
+        "On the Record (0 meetings on file for this person; name search also run)",
+        "search 1 \"Joseph Morelle\" asylum: returned only a general encyclopedia page and history-of-asylum material, nothing on this person and the subject",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned general policy material and others' letters, nothing naming him",
+        "search 3 Title 42 border: returned general material and other members' letters, nothing naming him",
+        "search 4 border bill asylum 2024: returned a House vote listing for H.R. 3602 and Senate bill analyses; his votes were then read from the Clerk's roll-call records",
+        "search 5 immigration issues border: returned his official-site press releases on detention cells, funding votes and individual detention cases; read four of them, none sets terms for asylum at the border",
+        "search 6 site:morelle.house.gov asylum border: returned no pages from his own site, only congressional record and committee documents",
+        "his official site https://morelle.house.gov press releases (read 5; none on asylum terms at the border)",
+        "House Clerk roll calls https://clerk.house.gov/evs/2023/roll209.xml and https://clerk.house.gov/evs/2024/roll143.xml (votes found)",
+        "bill text for H.R. 2 (118th) from the saved bill-text store",
+        "blocked: https://ballotpedia.org/Joseph_Morelle (returned an empty stub page)",
+        "congress.gov sponsorship pages not opened; the four cosponsorships already on file were not collected again",
+        "not reviewed: https://www.wxxinews.org/local-news/2026-05-28/morelle-calls-for-reform-to-immigration-enforcement-following-detention-center-visit (local news on a detention visit, found in results, not opened)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.859Z",
+      "by": "source-collector"
+    }
+  ]
 }

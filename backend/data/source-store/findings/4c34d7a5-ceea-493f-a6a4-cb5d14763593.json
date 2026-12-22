@@ -1692,6 +1692,114 @@
           "sha256": "f6c16fdc020969a3837287ca9cfeba5643511790db66fd96477f75d3a00588a0"
         }
       }
+    },
+    {
+      "id": "d1eb8d1401f771582da9cab3dd612ab8da0462eb6adccb2b96f86406f82800a2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/5137",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5137-2014",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2014-07-31",
+      "note": "co sponsor of US-HR-5137-2014 (cosponsor 2014-07-31): HR 5137 (113th Congress): Asylum Reform and Border Protection Act of 2014.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Extends fast-track removal to unaccompanied children",
+        "Bars asylum for people covered by the gang provisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-113hr5137ih.xml",
+          "sha256": "c905e4c037fac13da3d600dd834fb792bc589696e32be685988bede6a81875a4"
+        }
+      }
+    },
+    {
+      "id": "c130e217d29b3ff008623aa493303582544ec3a578cc4b4984fdddacd4e2f10e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-09",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-09): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
+    },
+    {
+      "id": "05fd543434a46582454f2c18c4bedabb8f793bd62f80e3220b250481670cf41a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7707",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7707-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-05-10",
+      "note": "prime sponsor of US-HR-7707-2022 (introduced 2022-05-10): HR 7707 (117th Congress): The Spc. Bishop E. Evans Border Security Act.",
+      "subjects": [
+        "Writes the Title 42 expulsion policy into law until February 1, 2025, for people without valid travel documents arriving through Canada or Mexico",
+        "States that the policy covers people without proper documents at ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7707ih.xml",
+          "sha256": "fd9fae6aa196b880a698e829ca0b7881be7d4b3833026762eb6d83344f647dee"
+        }
+      }
+    },
+    {
+      "id": "0bb738b49c6e424f33bba00bf8ec17b72c2e0b968422ae1068cfe7811459e568",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-06-23",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-06-23): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
     }
   ],
   "searches": []

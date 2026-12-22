@@ -1809,6 +1809,98 @@
           "sha256": "206fd77038bbb86d06a744a91801c0738fbba1ed99f4bbc880cf22bee7c5e2fd"
         }
       }
+    },
+    {
+      "id": "7be9226f20fca4a4f6a5807c80f6d3852a5c4bb1b7e3048ebc36a90eac535fc0",
+      "kind": "own-words",
+      "url": "https://frankel.house.gov/issues/issue/?IssueID=14895",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "We must have an immigration system that is orderly and legal, preserves access to due process, and ensures migrants are treated fairly and humanely while their cases are resolved. At the same time, our border enforcement officers must have the tools and resources they need to keep us all safe and secure.",
+      "note": "Her official issue page calls for due process and humane treatment while cases are decided, and for border enforcement officers to have resources. Page is undated; text refers to 2025 events.",
+      "subjects": [
+        "due process for migrants",
+        "border enforcement officers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.789Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "faea4617526d1226f3b7316c40bb0e661f8836f36843c7d88b473796eb7a36c5",
+      "kind": "own-words",
+      "url": "https://frankel.house.gov/issues/issue/?IssueID=14895",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Unfortunately, the Trump Administration has taken our immigration system in the wrong direction—threatening the constitutional right to birthright citizenship, blocking pathways for asylum seekers, and ending legal protections for hundreds of thousands of immigrants, including humanitarian parole programs such as Temporary Protected Status (TPS) for Venezuelans and Haitians.",
+      "note": "Her official issue page criticizes the current administration for blocking pathways for asylum seekers and ending humanitarian parole programs. Page is undated; text refers to 2025 events.",
+      "subjects": [
+        "general support for the right to asylum",
+        "more legal pathways",
+        "blocking asylum pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.789Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13487d6ab70bee208fe1ee9165193119205594b23c333560acab66f099296c1b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, H.R. 2 Secure the Border Act",
+      "note": "She voted no on passage of H.R. 2, a border bill that passed the House 219 to 213. Its contents include asylum limits; the vote itself is recorded here, not her reasons.",
+      "subjects": [
+        "asylum limits in border bill",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.789Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
@@ -1861,6 +1953,39 @@
       "found": 1,
       "at": "2026-10-27T21:56:46.618Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border enforcement officers",
+        "general support for the right to asylum",
+        "due process for migrants"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + asylum): only encyclopedia and profile pages, nothing from her on asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (Title 42 border): nothing naming her",
+        "search 4 (border bill asylum 2024): only a House roll-call listing from April 2024 and general bill analyses; nothing in her words",
+        "search 5 (immigration issues border): led to her official site, a 2026 news story on ICE funding, and vote-tracker pages",
+        "search 6 (site: her official site, asylum border): returned no pages from her site; searched again via her own site's issue list",
+        "official site: https://frankel.house.gov/issues/issue/?IssueID=14895 (Immigration issue page, read)",
+        "official site home page and issues list: https://frankel.house.gov/ (read, only the Immigration page touches the subject)",
+        "the House clerk roll-call record: https://clerk.house.gov/evs/2023/roll209.xml (read)",
+        "congress.gov: not reviewed, bills on file already cover sponsorships",
+        "news story https://www.wusf.org/politics-issues/2026-02-09/not-one-more-penny-should-go-to-ice-until-reforms-in-place-says-palm-beach-county-congresswoman (read, about ICE funding, nothing on asylum terms)",
+        "blocked: https://ballotpedia.org/Lois_Frankel (challenge page)",
+        "blocked: https://justfacts.votesmart.org/public-statement/956762/issue-position-immigration-and-border-security (403)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.789Z",
+      "by": "source-collector"
     }
   ]
 }

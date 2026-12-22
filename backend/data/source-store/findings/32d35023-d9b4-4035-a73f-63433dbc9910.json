@@ -989,7 +989,83 @@
           "sha256": "3e73746b1f7ed426addab788b70eadc5637e9a7fd10bb1648b8b95bbed5bd764"
         }
       }
+    },
+    {
+      "id": "a664df4343b7e8cb05b693cd6349b8c15573d11925f29d65138cda3fc735af53",
+      "kind": "own-words",
+      "url": "https://thanedar.house.gov/media/press-releases/congressman-shri-thanedar-leads-charge-legal-immigration-reform-us-citizenship",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "passage": "The U.S. Citizenship Act of 2023 aims to make the immigration system more efficient, humane, and productive by tackling the root causes of irregular migration, providing asylum seekers with a pathway to citizenship, and modernizing the legal immigration system.",
+      "note": "Release issued in his name announcing he is an original cosponsor of the U.S. Citizenship Act of 2023; describes the bill as giving asylum seekers a pathway to citizenship and addressing root causes of migration.",
+      "subjects": [
+        "general support for the right to asylum",
+        "root causes of migration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c0dcc1d78cf7024ac09dd260cf0532746e19faf4aae518be0e720900dc123d94",
+      "kind": "own-words",
+      "url": "https://thanedar.house.gov/media/press-releases/congressman-shri-thanedar-leads-charge-legal-immigration-reform-us-citizenship",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "passage": "The act also contains proposals to increase border security, invest in Central American countries achieve stability, and address the push factors of migration, including as violence, corruption, and poverty.",
+      "note": "Same release, describing the border-security and Central America investment parts of the bill he cosponsored.",
+      "subjects": [
+        "border security",
+        "root causes of migration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.253Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or third country",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border security",
+        "root causes of migration",
+        "pathway for asylum seekers",
+        "detention conditions"
+      ],
+      "places": [
+        "On the Record (0 meetings linked; extract returned no appearances)",
+        "search 1 \"Shri Thanedar\" asylum: only his encyclopedia page and unrelated asylum pages from other countries; nothing on the subject",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general policy pages and hearing records, none naming him; nothing on the subject",
+        "search 3 Title 42 border: general explainers and news, none naming him; nothing on the subject",
+        "search 4 border bill asylum 2024: Senate border bill analyses; one House roll-call page listing him among yea votes on an unnamed measure, not opened for lack of a bill identity; nothing usable",
+        "search 5 immigration issues border: returned his own immigration issue page (read) and 2026 releases on ICE oversight, detention and reconciliation amendments (enforcement/detention, not asylum terms)",
+        "search 6 site: his official site asylum border: returned only hearing records and bill texts, no pages from his site; nothing on the subject",
+        "his official site immigration issues page (read, https://thanedar.house.gov/issues/immigration); undated, so not saved as a finding",
+        "his official site May 2023 release on the U.S. Citizenship Act of 2023 (read)",
+        "his official site search for asylum: nothing returned",
+        "Ballotpedia: page fetched, no asylum or border text found",
+        "congress.gov bill pages: not opened separately; bill texts HR 2760 and HR 6397 already on file and obtained via the bill-text command"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.253Z",
+      "by": "source-collector"
+    }
+  ]
 }

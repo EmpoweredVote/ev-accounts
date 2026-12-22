@@ -170,6 +170,91 @@
         "fetched_at": "2026-12-02T21:51:32.474Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6bbc3e88f69ba93e21dede37fa6477347b00a18767fe696c5064354172e30a6c",
+      "kind": "own-words",
+      "url": "https://www.governor.nd.gov/news/burgum-calls-biden-administration-secure-americas-borders-expiration-title-42-nears",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We urge the Biden administration to enforce existing immigration laws and dedicate more resources and attention to the southern border before this humanitarian crisis and security risk grows even worse with the expiration of Title 42.",
+      "note": "Statement from the governor's office as Title 42 expulsions were about to end; he asks the federal government to enforce immigration law and put more resources at the southern border. He does not say what should happen to asylum claims.",
+      "subjects": [
+        "ending Title 42",
+        "stopping claims at the border",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "31c42a04c24802f6a75537053e7cb11b9dfcc8b4f0b37307225d769c4a9fd671",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/gop-candidate-doug-burgum-says-214715497.html",
+      "date": "2023-07-29",
+      "date_precision": "day",
+      "passage": "Nobody wants to see a child that gets cut on razor wire, but why are people not entering (legally) through ports of entry,",
+      "note": "Quoted by the Des Moines Register (read on Yahoo News) while campaigning in Iowa; he asks why people do not enter through ports of entry. In the same story he is quoted: \"I support what Gov. Abbott is trying to do. But Gov. Abbott shouldn't have to do this. This is a federal responsibility.\"",
+      "subjects": [
+        "crossing between official crossings",
+        "border barriers",
+        "ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0019edafbee8b96df606e3971798f1c0073d4392e33edfcae703d00bbf4743ad",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/gop-candidate-doug-burgum-says-214715497.html",
+      "date": "2023-07-29",
+      "date_precision": "day",
+      "passage": "We can have a discussion about legal immigration across all skill levels,",
+      "note": "Quoted by the Des Moines Register; the story says he would support changes to let more migrants enter legally. He is also quoted as saying a conversation on immigration policy needs secure borders first.",
+      "subjects": [
+        "more legal ways to enter",
+        "legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da57d5fc698b7943d08e3703b83c42d7bcfb00d4c5e1f28cb93eb45dfe933422",
+      "kind": "own-words",
+      "url": "https://www.doi.gov/pressreleases/secretary-interior-transfers-federal-lands-along-new-mexico-border-army-protect",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "passage": "Securing our border and protecting our nation's resources go hand in hand,",
+      "note": "Statement in his name, in an Interior release on moving about 109,651 acres of federal land along the New Mexico border to the Army to support Border Patrol and build barriers and infrastructure. It is about land and enforcement, not asylum.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.501Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -237,6 +322,38 @@
       ],
       "found": 6,
       "at": "2026-12-02T21:51:32.474Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "ending Title 42 / stopping claims at the border",
+        "ports of entry",
+        "border wall, agents or troops",
+        "legal immigration"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "search 1 '\"Doug Burgum\" asylum': returned refugee-resettlement stories from 2019 and profile pages; nothing on asylum at the border",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': nothing naming him",
+        "search 3 'Title 42 border': returned his May 2023 governor's-office statement on the end of Title 42 (read and saved) and a governors' letter to him from Texas (a letter to him, not his words)",
+        "search 4 'border bill asylum 2024': nothing naming him; results were about the 2024 Senate border bill",
+        "search 5 'immigration issues border': returned governor's-office pages, a 2023 campaign news story (read and saved) and an ontheissues.org page (lead only, summary read)",
+        "search 6 'site:doi.gov asylum border Burgum': two Interior releases from 15 April 2025 on the border land transfer (read; one saved); nothing on asylum on doi.gov",
+        "the governor's site (https://www.governor.nd.gov): read the May 2023 release; searched via the results above",
+        "Interior Department site (https://www.doi.gov): read the April 2025 releases",
+        "blocked: https://ballotpedia.org/Doug_Burgum (empty response, two tries)",
+        "blocked: https://ballotpedia.org/Doug_Burgum_presidential_campaign,_2024 (empty page)",
+        "congress.gov: not applicable, he is not a legislator",
+        "not reviewed: debate videos from the 2023 presidential primary"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.501Z",
       "by": "source-collector"
     }
   ]

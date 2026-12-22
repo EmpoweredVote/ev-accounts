@@ -1106,7 +1106,124 @@
           "sha256": "61e33f1e3427cb516b3e10cc6b708c4e802a795deb95ac7bd65ea9bec199ec43"
         }
       }
+    },
+    {
+      "id": "5ad7af2285c15690e9ec157375a78e1ed4675376f436fd4580ee7d18a44b317c",
+      "kind": "own-words",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-shontel-browns-opening-remarks-subcommittee-hearing-immigration",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "passage": "That means modernizing our border infrastructure, reforming the asylum process, and ensuring a fair and efficient way to resettle asylum seekers across the country.  To prevent abuse of the asylum system, we must invest in programs that speed up processing times, properly fund immigration courts, and ensure fair adjudications.",
+      "note": "Opening statement as prepared, at a House subcommittee hearing on immigration technology. She calls for asylum reform, faster processing, funded immigration courts and fair decisions.",
+      "subjects": [
+        "asylum process reform",
+        "faster asylum decisions",
+        "immigration court funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.954Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7038f62fbfddeaa9f787bae9cc01be8ae512d0eaeb52a9af12efbf2662688d18",
+      "kind": "own-words",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-shontel-browns-opening-remarks-subcommittee-hearing-immigration",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "passage": "The Biden Administration ran with the idea and turned this broken app into a legitimate tool to provide a legal pathway for those escaping violence and persecution to come to America for a better life.  That is leveraging technology to solve our border crisis.",
+      "note": "She describes the CBP One appointment app as a legal pathway for people fleeing persecution and criticizes its shutdown in 2025.",
+      "subjects": [
+        "more legal ways or appointments",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.954Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4e460c6515ab51e1be6263b93a4228f0ddd9ef844d713cf431aeb010251cc893",
+      "kind": "own-words",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-shontel-browns-opening-remarks-subcommittee-hearing-immigration",
+      "date": "2025-03-04",
+      "date_precision": "day",
+      "passage": "Last year, the Senate crafted comprehensive and bipartisan immigration reform, which presented a real opportunity to move the ball forward on this critical issue for the first time in a decade.  In fact, the bill would have helped to address the fentanyl crisis by providing new scanning technology at ports of entry and increasing staffing for customs agents.",
+      "note": "She speaks favorably of the 2024 Senate border bill and says it was blocked for political reasons.",
+      "subjects": [
+        "2024 Senate border bill",
+        "border technology and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.954Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d9716a379a6dbd96a7eb3d714ddc3c47fb14bcab50cf24c0c1b40e9cbfdedba",
+      "kind": "own-words",
+      "url": "https://shontelbrown.house.gov/media/press-releases/rep-brown-votes-no-ice-funding-bill",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "We are seeing with our own eyes what is happening in this country. Every day, ICE and CBP under the Trump Administration are committing new abuses with no accountability, no respect for the law, and no regard for civil rights. I’m a No on this funding bill, and I will not support another cent for agencies that continue to terrorize our communities, commit abuses, and escalate violence.",
+      "note": "Statement in her name on voting no on a bill funding ICE and Customs and Border Protection. About enforcement agencies, not asylum terms directly.",
+      "subjects": [
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.954Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum process reform",
+        "faster asylum decisions",
+        "immigration court funding",
+        "legal pathways (CBP One)",
+        "resettling asylum seekers",
+        "waiting in Mexico",
+        "Title 42",
+        "border technology and agents",
+        "2024 Senate border bill"
+      ],
+      "places": [
+        "On the Record: 0 appearances on file for this person",
+        "search 1 (name + asylum): returned only unrelated people named Brown; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing about this person; results were general policy pages and hearings",
+        "search 3 (Title 42 border): nothing about this person; results concerned a different Ohio member with the same surname",
+        "search 4 (border bill asylum 2024): nothing about this person; results were about the 2024 Senate border bill generally",
+        "search 5 (immigration issues border): found her March 2025 opening statement on the committee minority site; fetched and read",
+        "search 6 (official site, asylum border): the site operator returned no pages from her own site; the same March 2025 statement came up instead",
+        "her official site https://shontelbrown.house.gov/ home page read, nothing on the subject; /issues/immigration returned 404; site search blocked: https://shontelbrown.house.gov/search?q=asylum",
+        "her official press release of 2026-01-22 on the ICE and border agency funding vote: read",
+        "committee minority release of 2024-01-18 on immigration hearing: read, no words from her on the subject",
+        "congress.gov and Ballotpedia: not reviewed (the two bills already on file cover her record; no further fetch made)",
+        "one extra news-style search on her name with asylum seekers and immigration: returned her press release list; no asylum-specific statement beyond what is saved"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.954Z",
+      "by": "source-collector"
+    }
+  ]
 }

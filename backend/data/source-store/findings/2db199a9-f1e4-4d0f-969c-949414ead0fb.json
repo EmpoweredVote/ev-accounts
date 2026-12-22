@@ -82,6 +82,41 @@
       "found": 0,
       "at": "2026-10-30T20:04:51.065Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or transit",
+        "stopping asylum claims at the border",
+        "asylum for illegal crossers",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + asylum): returned only other people named Hernández in asylum cases and general asylum pages; nothing about this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): general background on the program only; nothing about this person",
+        "search 3 (name + Title 42 border): general Title 42 explainers only; nothing about this person",
+        "search 4 (name + border bill asylum 2024): returned 2024 Senate border bill coverage; nothing naming this person",
+        "search 5 (name + immigration issues border, Resident Commissioner): returned his official-site press releases on ICE detentions in Puerto Rico and New Jersey and a letter about a detained woman, plus a news story on Puerto Rico immigrant policy; none state a view on asylum terms",
+        "search 6 (site:hernandez.house.gov asylum border): returned no pages from his site; the engine seems to ignore the operator",
+        "official site https://hernandez.house.gov: read the national security issues page and a January 2025 Spanish press release on ICE detentions of documented people; neither speaks to asylum at the border; site search for asylum returned nothing",
+        "blocked: https://hernandez.house.gov/media/press-releases/resident-commissioner-demands-answers-ice-regarding-detention-domestic",
+        "blocked: https://hernandez.house.gov/media/press-releases/resident-commissioner-pablo-jose-hernandez-denounces-puerto-rico-governments",
+        "El Nuevo Día story on his floor speech about immigrants: read, no asylum or border-claim passage",
+        "Ballotpedia: fetch returned an empty page, not reviewed: https://ballotpedia.org/Pablo_Jos%C3%A9_Hern%C3%A1ndez",
+        "congress.gov not fetched; bill text of US-HR-6397-2025 read from the saved copy (already on file, a detention-standards bill, not collected again)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.233Z",
+      "by": "source-collector"
     }
   ]
 }

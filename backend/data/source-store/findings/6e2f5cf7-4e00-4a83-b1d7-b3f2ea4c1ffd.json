@@ -1191,7 +1191,104 @@
           "sha256": "61e33f1e3427cb516b3e10cc6b708c4e802a795deb95ac7bd65ea9bec199ec43"
         }
       }
+    },
+    {
+      "id": "d355320197a89e3bc5381c632629cc57d2a40a5d733ea6411377e948dee6ba18",
+      "kind": "own-words",
+      "url": "https://mfume.house.gov/media/press-releases/statement-congressman-kweisi-mfume-humanitarian-crisis-southern-border",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "passage": "Using Title 42 without a hearing is a deeply disturbing lack of due process;",
+      "note": "From his press release calling on the administration to halt repatriation of Haitians at the southern border; he objects to expelling people under Title 42 with no hearing.",
+      "subjects": [
+        "Title 42 expulsions",
+        "hearing before a judge",
+        "due process for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.475Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "32964f8322a23d1f02a08b8f396404f895cecc852d5d422a96a8ce26663f6ae1",
+      "kind": "own-words",
+      "url": "https://mfume.house.gov/media/press-releases/statement-congressman-kweisi-mfume-humanitarian-crisis-southern-border",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "passage": "Firm, fair and humane due process for asylum seekers must be the standard.",
+      "note": "Same press release; states the standard he wants applied to people seeking asylum at the border.",
+      "subjects": [
+        "due process for asylum seekers",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.475Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1e88d218b8b3483e8b8bfc61c6583298bccca8442df6e2268b174a5c1231921d",
+      "kind": "record",
+      "url": "https://mfume.house.gov/media/press-releases/statement-congressman-kweisi-mfume-humanitarian-crisis-southern-border",
+      "date": "2021-09-24",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-670-2021",
+      "act": "sponsor",
+      "note": "His release says he and another member introduced and co-sponsored H.Res. 670, condemning the treatment of Haitian migrants at the southern border by border agents. Congress.gov was blocked, so the release is the source.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.475Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "due process for asylum seekers",
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"Kweisi Mfume\" asylum: returned his Sept 2021 border statement, TPS and ICE-oversight press releases, and a Baltimore town hall story; no asylum-rule position beyond the 2021 statement",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing connecting him to the policy; only hearings and advocacy papers that do not name him",
+        "search 3 Title 42 border: returned his Sept 2021 statement on Haitians at the southern border (opened and used); the rest was general coverage",
+        "search 4 border bill asylum 2024: only floor-record roll-call lists and committee rosters; nothing in his own words",
+        "search 5 immigration issues border: returned his official press releases on ICE, TPS and a DREAMer, plus a town hall story and a third-party issue-positions page (lead only)",
+        "search 6 site:mfume.house.gov asylum border: the operator returned no pages from his site; read his site's press releases directly instead",
+        "his official House site: read the Sept 2021 border statement and the June 2026 ICE/CBP funding statement (no asylum content)",
+        "CBS Baltimore town hall story: opened; his quotes are about ICE arrests, nothing on asylum terms",
+        "https://ontheissues.org/House/Kweisi_Mfume_Immigration.htm: read as a lead only (2020 wall and DACA items, no asylum rules); original not cited",
+        "blocked: https://www.congress.gov/bill/117th-congress/house-resolution/670/cosponsors (bot check page)",
+        "Ballotpedia and campaign site: not reviewed, allowance spent on his official site and press pages"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.475Z",
+      "by": "source-collector"
+    }
+  ]
 }

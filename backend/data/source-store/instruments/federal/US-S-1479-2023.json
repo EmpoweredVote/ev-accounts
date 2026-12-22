@@ -1,0 +1,55 @@
+{
+  "id": "US-S-1479-2023",
+  "scope": "federal",
+  "title": "S 1479 (118th Congress): Make the Migrant Protection Protocols Mandatory Act of 2023",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/senate-bill/1479",
+    "https://www.govinfo.gov/content/pkg/BILLS-118s1479is/xml/BILLS-118s1479is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Make the Migrant Protection Protocols Mandatory Act of 2023 .\n2.\nMandatory implementation of the Migrant Protection Protocols\nSection 235(b)(2)(C) of the Immigration and Nationality Act ( 8 U.S.C. 1225(b)(2)(C) ) is amended by striking may and inserting shall .",
+  "sponsors": [
+    {
+      "name": "Marsha Blackburn",
+      "politician_id": "808ab926-365f-4b8a-a42e-628f11ecc48e",
+      "role": "prime",
+      "version": "introduced 2023-05-09"
+    },
+    {
+      "name": "Cynthia Lummis",
+      "politician_id": "d04b548f-8655-40f6-8d27-9989f473a828",
+      "role": "co",
+      "version": "cosponsor 2023-05-09"
+    },
+    {
+      "name": "Mike Braun",
+      "role": "co",
+      "version": "cosponsor 2023-05-09"
+    },
+    {
+      "name": "Steve Daines",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d",
+      "role": "co",
+      "version": "cosponsor 2023-05-09"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:27:01.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s1479is.xml",
+      "sha256": "609c013bc91513232d4f26fa58cd866ed9f5ced83e4e48684833a55974ba362f"
+    }
+  }
+}

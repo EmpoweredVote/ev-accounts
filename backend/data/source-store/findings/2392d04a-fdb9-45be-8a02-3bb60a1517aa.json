@@ -1340,7 +1340,146 @@
           "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
         }
       }
+    },
+    {
+      "id": "ca29579cb1f3bba5cbf50738a125acd0ad5394b467b3991f1d5b42bb5895b442",
+      "kind": "own-words",
+      "url": "https://talkbusiness.net/2024/03/u-s-rep-womack-wants-votes-on-border-security-foreign-aid-measures/",
+      "date": "2024-03-10",
+      "date_precision": "day",
+      "passage": "We have been dealing with border security issues for decades, and I think at this stage of the game, what I would take would be some incremental progress, whether it’s a ‘remain in Mexico’ policy only. To me, that would be a first down if you’re going to do some asylum reforms or hire more judges and put more CBP border agents on the border.",
+      "note": "Quoted by a regional news outlet. He names waiting in Mexico, asylum changes, more judges and more border agents as the kind of step he would accept as partial progress, and says these need funding.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum reform",
+        "faster asylum decisions",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.182Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "86873b63a6406a3421b431e176f4af46e427959429f79bee407e0ac0629f4208",
+      "kind": "own-words",
+      "url": "https://womack.house.gov/news/documentsingle.aspx?DocumentID=407497",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "Womack has been a steadfast advocate of border security and committed to legislatively enacting strong reforms to fully revamp our immigration policies. He has seen the devastation at the southern border firsthand, voted to authorize border wall construction, called for reinstating the “Remain in Mexico” policy, expressed the need for elimination of catch and release measures, and previously supported comprehensive proposals that would have delivered a working, lawful, and effective immigration system.",
+      "note": "Release issued from his office, written about him in the third person. It states he called for bringing back the Remain in Mexico policy, ending catch and release, and voted to authorize border wall construction.",
+      "subjects": [
+        "waiting in Mexico",
+        "ending catch and release",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.182Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "211b8242ad1e7c8a44ab535c8f9bdcee720410c6270a4a7091dbb17d05747a7a",
+      "kind": "own-words",
+      "url": "https://womack.house.gov/news/documentsingle.aspx?DocumentID=407497",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "I urge President Biden to stop this madness by reinstating the effective Trump-era policies at his disposal.",
+      "note": "His statement on a House vote, urging the President to bring back earlier border policies. The release does not name which policies in this sentence.",
+      "subjects": [
+        "border policy reversal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.182Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0ef7da37a6d5d52cd0097942829a486dfb72b1b2a392ab3ceb39e857adb89561",
+      "kind": "own-words",
+      "url": "https://womack.house.gov/issues/issue/?IssueID=35375",
+      "date": "2024-01-01",
+      "date_precision": "year",
+      "passage": "Illegal immigration continues to be a serious problem in Arkansas and across our country.  Our system is broken, and now is the time for Congress to act.  Any solution must secure our border and encourage lawful behavior.",
+      "note": "General statement on his own immigration issue page; it does not mention asylum. The page is undated, so the year is approximate.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.182Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1bc34e1de7b1a606d8318b3264cd0cdbb174810697a4eb25876ad337d0b60532",
+      "kind": "own-words",
+      "url": "https://riponadvance.com/featured/wagner-womack-seek-policy-changes-to-tackle-immigration-crisis-at-southern-border/",
+      "date": "2021-04-09",
+      "date_precision": "day",
+      "passage": "This trip has confirmed we have a disaster of unprecedented proportions on our southern border. President Biden’s open border rhetoric and policies have caused this humanitarian and national security crisis. I implore the President and Vice President Harris to get down here. They need to see the consequences of their actions and stop the madness.",
+      "note": "Quoted at a press conference during a border trip, as reported by a news site on April 13, 2021. The same story says the visiting group, which included him, urged restoring the Migrant Protection Protocols with Mexico and the asylum cooperation agreements with El Salvador, Guatemala and Honduras.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum cooperation agreements with other countries",
+        "border crisis"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.182Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum reform",
+        "more immigration judges",
+        "Title 42",
+        "border wall",
+        "agents at the border",
+        "ending catch and release",
+        "asylum cooperation agreements with other countries"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1, name plus asylum: returned only unrelated pages (encyclopedia, family news, general asylum law); nothing on the subject",
+        "search 2, name plus Remain in Mexico or Migrant Protection Protocols: returned hearings and policy explainers that do not name him; nothing on the subject",
+        "search 3, name plus Title 42 border: led to a Vote Smart copy of his Title 42 statement, which returns 404 (blocked: https://votesmart.org/public-statement/1610152/womack-statement-on-the-white-house-revoking-title-42)",
+        "search 4, name plus border bill asylum 2024: returned Congressional Record pages and explainers without a clear vote by him; nothing usable",
+        "search 5, name plus immigration issues border: led to a March 2024 news story quoting him and a 2021 news story on a border trip; both fetched and used",
+        "search 6, his official site only: no pages from his site returned; I then read his own immigration issue page and a January 2024 release from his site directly",
+        "his official site: https://womack.house.gov/issues/issue/?IssueID=35375 (immigration page, read) and https://womack.house.gov/news/documentsingle.aspx?DocumentID=407497 (release, read); site press-release search page returned no listing",
+        "blocked: https://clerk.house.gov (roll call pages for the 2023 border bill H.R. 2 did not load, so his vote on it is not saved)",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions (403)",
+        "Ballotpedia and ontheissues.org not opened; ontheissues is a lead only and I did not run out of allowance",
+        "bill text US-HR-2-2023 held in the shared store, not used because no vote or sponsorship by him could be confirmed"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.182Z",
+      "by": "source-collector"
+    }
+  ]
 }

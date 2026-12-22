@@ -1112,6 +1112,30 @@
       "found": 0,
       "at": "2026-12-03T00:26:21.832Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42",
+        "border bill"
+      ],
+      "places": [
+        "status: lost the 2026-05-19 primary (page that says so: https://en.wikipedia.org/wiki/Thomas_Massie, fetched with curl; it says he lost renomination to Ed Gallrein)",
+        "On the Record (0 meetings)",
+        "web search 1 asylum: nothing on the subject (results were other people or mental asylums)",
+        "web search 2 Remain in Mexico: nothing on the subject",
+        "web search 3 Title 42: news coverage of his 2023 vote on H.R. 2, not opened because he is out of scope",
+        "web search 4 border bill 2024: news coverage of H.R. 2 and H.R. 3602, not opened because he is out of scope",
+        "web search 5 immigration issues: issue summaries and news, not opened because he is out of scope",
+        "web search 6 his official site: no pages from the site returned; https://massie.house.gov/issues/immigration returned 404",
+        "not reviewed: other places on the list, because the person lost the primary and is not on the 2026 general-election ballot"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.312Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1117,6 +1117,76 @@
           "sha256": "b6bf56ecfba90762af07308a3bbb7e260a759e010134fcf98a6766492609c242"
         }
       }
+    },
+    {
+      "id": "5b33731f32b753045ab3d08ebb40deab8f14cac265a7851afac041f2949cfddd",
+      "kind": "own-words",
+      "url": "https://newbedfordlight.org/bill-keating-says-democrats-have-few-options-to-push-back-on-trump/",
+      "date": "2026-02-26",
+      "date_precision": "day",
+      "passage": "They want a secure border, but they want orderly immigration,",
+      "note": "Quoted by the New Bedford Light (the paraphrase around it says he supports legislation to cut the asylum process to 90 days and that people who surrender at the border to claim asylum may wait seven years or more for a hearing). He also says the country should allow for more immigration while keeping a secure border.",
+      "subjects": [
+        "faster asylum decisions",
+        "asylum process cut to 90 days",
+        "legal pathways",
+        "secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.034Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "88e7c385b8494ca3bcafc1e27644eb9c493171448a32d8ffa383caeabeca4a45",
+      "kind": "own-words",
+      "url": "https://keating.house.gov/mendezstatement",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "passage": "I am requesting answers from DOJ and Homeland on various issues surrounding Francisco Méndez's violent detention in New Bedford on Monday as well as demanding an immediate halt to any efforts to remove him from the United States until his asylum claim is decided.",
+      "note": "Statement from his office about one New Bedford man with a pending asylum claim: he asks that removal stop until the claim is decided.",
+      "subjects": [
+        "removal paused while asylum claim is decided",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.034Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
@@ -1148,6 +1218,41 @@
       ],
       "found": 10,
       "at": "2026-10-30T15:17:42.394Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing wait time",
+        "faster asylum decisions",
+        "asylum process cut to 90 days",
+        "removal paused while asylum claim is decided",
+        "legal pathways",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "border shutdown"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1, \"Bill Keating\" asylum: results were about an Australian prime minister with a similar name; nothing on this person",
+        "search 2, Remain in Mexico or Migrant Protection Protocols: nothing naming him",
+        "search 3, Title 42 border: nothing naming him",
+        "search 4, border bill asylum 2024: nothing naming him",
+        "search 5, immigration issues border: returned an old issue-summary page (a lead only, not cited) and advocacy scorecards; nothing recent on asylum",
+        "search 6, official site only: no pages from his site came back; his site's search page refused me (blocked: https://keating.house.gov/search?term=asylum)",
+        "https://keating.house.gov/mendezstatement (his own release, read)",
+        "https://keating.house.gov/media (press list, read; no asylum items on the first page)",
+        "https://keating.house.gov/issues/immigration (page not found)",
+        "https://newbedfordlight.org/bill-keating-says-democrats-have-few-options-to-push-back-on-trump/ (news interview, read)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Bill_Keating (empty response)",
+        "H.R. 2 (2023) roll call: blocked: https://clerk.house.gov/evs/2023/roll209.xml; his vote could not be confirmed from the Congressional Record, so none is saved",
+        "congress.gov sponsorships: not reviewed; the two co-sponsorships already on file were not collected again"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.034Z",
       "by": "source-collector"
     }
   ]

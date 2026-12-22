@@ -1,6 +1,211 @@
 {
   "politician_id": "d488d5e8-b357-4f11-99bb-8df3e0b1c43c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4fa4361fb6386c13d7976cde4bbdd6483b2fac84a6f5b79198c26f6be38dea75",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2026-05-04/q-a-alani-bankhead-democratic-u-s-senate-candidate",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "passage": "I am opposed to the current immigration policy. We are a country of immigrants, first and foremost. So unless you're Native American, you or your ancestors immigrated here at some point and there was a process to get in. And unfortunately, right now, the immigration process for years has just been bogged down in bureaucracy and red tape.",
+      "note": "In a radio Q&A she opposes current federal immigration policy and says the legal process is bogged down. No mention of asylum.",
+      "subjects": [
+        "general immigration statement",
+        "legal immigration backlog"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4763240f2ed7d6b2d1da684209b193935c7e65f28c9d643d5907592d18b86b76",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2026-05-04/q-a-alani-bankhead-democratic-u-s-senate-candidate",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "passage": "At the same time, they are human beings who are just trying to do the very best that they can. And so. We need to find a better balance on maintaining the laws, but also being the beacon of light and hope that America is for the world.",
+      "note": "Says the country needs a balance between keeping the laws and being a place of refuge. No mention of asylum rules.",
+      "subjects": [
+        "general support for people seeking refuge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aee53b230849f23690a05d6fbb690f7d751aba829455c63e0e34c0a89bbb3b88",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "At the same time, I will not let anyone paint most immigrants as criminals: many are families seeking safety or opportunity, and they should be treated as human beings.",
+      "note": "Campaign immigration page: says many migrants are families seeking safety and should be treated as human beings.",
+      "subjects": [
+        "general support for people seeking safety"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7a0f9123b1a1c027dec8e24d61ffcffbf2bea5680a9e959b099d8c761530476",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Secure the border and enforce the law — let good people in, keep bad actors out.",
+      "note": "First item of her campaign immigration plan.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c34acf6175e4e0dd1af47c12467bb41fd343087baa8bd648f3b831b505ee4a92",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Move the immigration courts out of the Justice Department into an independent Article I court.",
+      "note": "Plan item: make immigration courts independent of the Justice Department.",
+      "subjects": [
+        "independent immigration courts"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b203ad88ecffe4fa4e4da8c1dc80d256a78bd807fd89ef061e4b1dc4af13815",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Focus enforcement on traffickers, smugglers, organized crime, and violent criminals — not families seeking safety.",
+      "note": "Plan item: enforcement should target traffickers and violent criminals rather than families seeking safety.",
+      "subjects": [
+        "enforcement priorities",
+        "general support for people seeking safety"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f60348811a189f2935a8a8f1b8a9748d9036e9ef677dca2ebcc23e3a7aa9ff45",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Oppose family detention: a child fleeing danger should never end up behind bars.",
+      "note": "Plan item: opposes detaining families, including children fleeing danger.",
+      "subjects": [
+        "family detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0dff90f8ad4b2010bdb4ff631e1fc82fa87df9c60ac41594b6cea1edd946b5fb",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Keep the military out of immigration enforcement: no active-duty troops or federalized National Guard running raids, checkpoints, or detention on U.S. soil.",
+      "note": "Plan item: no active-duty troops or federalized Guard in immigration raids, checkpoints or detention inside the country.",
+      "subjects": [
+        "troops and immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "276451102cddb41240c202a7e8574558cd9d008b52fe016f7877bf45d00d1eb4",
+      "kind": "own-words",
+      "url": "https://www.alaniformt.com/immigration",
+      "date": "2026-06-29",
+      "date_precision": "day",
+      "passage": "Our nation needs and deserves secure borders. And no one is above the law. But national security has always been about letting people from all walks of life come here freely while ensuring those who wish us harm are kept out and held accountable.",
+      "note": "Her statement on ICE raids in Bozeman: supports secure borders alongside open entry for people who pose no threat; focus is due process, not asylum.",
+      "subjects": [
+        "border security general",
+        "due process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6382c092f1b70bad3c66afe436bc7b558ef6dba70763728e3f0f05140ea067c5",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We just have to streamline that process and make sure that we are doing our due diligence to ensure that we're holding traffickers and bad people accountable while allowing good people in because we are a country of immigrants and part of our greatness is in face that we have people from diverse backgrounds",
+      "note": "Quoted by NBC Montana: wants the immigration process streamlined while screening out traffickers. No mention of asylum.",
+      "subjects": [
+        "legal immigration backlog",
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.896Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -30,6 +235,44 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:53:36.637Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "more legal ways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "scope note: this person is not a sitting member of Congress and never served; she was a 2026 candidate for U.S. Senate in Montana, was on the general-election ballot, and conceded on Nov. 4, 2026 (campaign site home page, https://www.alaniformt.com). The brief's 'sitting member' label does not fit.",
+        "search 1 (name + asylum): returned only pages on historic mental hospitals, nothing about her",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general policy pages, nothing naming her",
+        "search 3 (name + Title 42 border): returned only 2022 news on the end of Title 42, nothing naming her",
+        "search 4 (name + border bill asylum 2024): returned Senate border bill analyses and Congressional Record pages, nothing naming her; she held no office then",
+        "search 5 (name + immigration issues border): returned general border news, nothing naming her; a follow-up search on the Senate race led to the pages saved below",
+        "search 6 (site:alaniformt.com asylum border): the site filter returned no pages from her site; I read her site directly instead (https://www.alaniformt.com/immigration, /positions, /guide)",
+        "On the Record (0 meetings)",
+        "campaign site: https://www.alaniformt.com/immigration read in full; no mention of asylum, Remain in Mexico, Title 42, credible fear, or ports-of-entry rules; /positions and /guide checked for the subject words",
+        "https://www.mtpr.org/montana-news/2026-05-04/q-a-alani-bankhead-democratic-u-s-senate-candidate (read from the page HTML; immigration answer saved, no asylum mention)",
+        "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate (read; immigration quote saved, no asylum mention)",
+        "nothing on the subject: https://ktvq.com/news/montana-politics/democrat-alani-bankhead-focuses-on-housing-trafficking-and-accountability-in-montana-u-s-senate-race",
+        "nothing on the subject: https://projects.montanafreepress.org/election-guide-2026/candidates/alani-bankhead/",
+        "blocked: https://ballotpedia.org/Alani_Bankhead (403 to curl, empty to fetch tool)",
+        "not reviewed: https://www.pbs.org/video/901-us-senate-alme-austin-bankhead-bodnar-7arefd/ (debate video)",
+        "congress.gov: not applicable, she never served in Congress, so no votes, sponsorships or bills",
+        "web search for her Senate-race immigration coverage found no asylum, Remain in Mexico or Title 42 statement by her"
+      ],
+      "found": 10,
+      "at": "2026-12-22T23:30:19.896Z",
       "by": "source-collector"
     }
   ]

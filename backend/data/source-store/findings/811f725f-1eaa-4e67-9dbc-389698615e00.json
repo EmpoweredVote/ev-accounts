@@ -1270,6 +1270,34 @@
           "sha256": "4fe8ad68171e30fd5950390cce100838bfb1327849d467637b15af0702084a81"
         }
       }
+    },
+    {
+      "id": "a9760a84c5cf28097874abe13b751f27959b2ffabc6e0975413034a0b63fc1ec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/5137",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5137-2014",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2014-07-22",
+      "note": "co sponsor of US-HR-5137-2014 (cosponsor 2014-07-22): HR 5137 (113th Congress): Asylum Reform and Border Protection Act of 2014.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Extends fast-track removal to unaccompanied children",
+        "Bars asylum for people covered by the gang provisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-113hr5137ih.xml",
+          "sha256": "c905e4c037fac13da3d600dd834fb792bc589696e32be685988bede6a81875a4"
+        }
+      }
     }
   ],
   "searches": []

@@ -959,7 +959,131 @@
           "sha256": "256270b4b9f3da571632a34d1f3ebc5882b74ee081ab5e69686ddf27e619fca3"
         }
       }
+    },
+    {
+      "id": "862acd331d37889c171ae771a038e41405dd15e158fc0bc98b905ee1f8ff79a0",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2 Secure the Border Act of 2023",
+      "note": "Voted yes on passage. Title I of the bill, 'Asylum Reform and Border Protection', adds a safe-third-country rule, a tougher credible fear standard, asylum fees of at least $50, and a bar on work permits for people who entered between ports of entry.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing or passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.797Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "207fa47d8ef37f47bd6a435ef7c82bb2da4ba7c5c0f51f035cf20e4ffd630b5c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023208",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Motion to Recommit, H.R. 2 Secure the Border Act of 2023",
+      "note": "Voted no on the motion to send H.R. 2 back to committee, the same day as the passage vote.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.797Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "de032d0c54695cd2ccfb250a2675842498635de5104612d3ea942120db08d792",
+      "kind": "own-words",
+      "url": "https://luttrell.house.gov/media/press-releases/luttrell-releases-statement-passage-hr-2-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "I am proud to have helped craft and vote for the Secure the Border Act that will take back control of our borders, establish crucial immigration policies, and make our country safe again,",
+      "note": "His statement in his own name on House passage of H.R. 2. It does not mention asylum by name; the bill's first title is about asylum rules.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.797Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "81ebaeb504a61cc65435bc8c339d86d6759d63643ce11c19edf93d7de0671933",
+      "kind": "own-words",
+      "url": "https://luttrell.house.gov/media/press-releases/luttrell-releases-statement-border-reinforcement-act-2023",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "passage": "The border security package we’ve put forward will address the Biden Administration’s homeland security failures by resuming border wall construction, revamping and adding reinforcements to border security technology, increasing transparency on gotaways and attempted terrorist crossings, and bolstering CBP staffing.",
+      "note": "His statement on the committee vote on the Border Reinforcement Act of 2023, of which he was an original cosponsor. It names the wall, technology and agent staffing; it says nothing about asylum terms.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.797Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or officer screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or through another country",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways or appointments"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 asylum: only stories about his brother's Afghan friend seeking asylum; nothing from this person on the subject",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only general policy pages; nothing naming this person",
+        "search 3 Title 42 border: results were about a different person with the first name Morgan; nothing on this person",
+        "search 4 border bill asylum 2024: his own site releases on border technology, military-base trespass and parole; nothing on asylum terms",
+        "search 5 immigration issues border: his own site and committee pages on the border wall, agents and the 2023 border package; no sentence on who may ask for asylum",
+        "search 6 official site only (luttrell.house.gov asylum border): no asylum statement from him; the national security issues page was read and has nothing on asylum",
+        "his official site press releases on the 2023 border package (April 27 and May 11, 2023) and the 2024 parole bill: read",
+        "his Huntsville Item op-ed on his official site and his Washington Examiner op-ed on the committee site: read, nothing on asylum terms",
+        "House Clerk roll call pages for H.R. 2 (2023): read",
+        "bill text of H.R. 2 (2023) from the saved bill store: read",
+        "not reviewed: https://ballotpedia.org/Morgan_Luttrell (returned no readable text)",
+        "congress.gov sponsor pages: not separately opened; the six sponsorships on file were not collected again",
+        "no debate or interview video found"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.797Z",
+      "by": "source-collector"
+    }
+  ]
 }

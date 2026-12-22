@@ -1,6 +1,27 @@
 {
   "politician_id": "32768af6-7d8c-4727-aec2-9110f38d375e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "10fef9c5322ff201d6bdcc1564a0ae4f93a99d2fa02fde1f3effb86cfd7b1f7f",
+      "kind": "own-words",
+      "url": "https://hud.gov/news/hud-no-25-146",
+      "date": "2025-12-11",
+      "date_precision": "day",
+      "passage": "We cannot forego the thought that because a record number of illegal aliens came to our country under Biden, prices have risen and supply has been squeezed.",
+      "note": "In a Fox Business interview quoted in a HUD release, he blames the number of people who entered illegally for higher housing costs. Nothing here on asylum terms; saved only because no closer statement was found.",
+      "subjects": [
+        "border crisis and illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.250Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -65,6 +86,35 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:52:04.803Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border crisis and illegal entry"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 \"Scott Turner\" asylum: returned only mental-asylum history pages, nothing on this person",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned general program pages, none naming him",
+        "search 3 Title 42 border: returned general Title 42 pages, none naming him",
+        "search 4 border bill asylum 2024: returned Senate border-bill pages; he is not a sponsor (he held no legislative seat)",
+        "search 5 immigration issues border: returned pages about other members with similar names, plus news on his housing and immigration remarks",
+        "search 6 site:hud.gov asylum border: returned HUD press releases on barring illegal aliens from housing aid; none mention asylum",
+        "official site https://www.hud.gov/news/hud-no-25-146 and https://www.hud.gov/news/hud-no-25-051 read: housing and illegal-immigration statements only, nothing on asylum terms",
+        "one more news search on his name with asylum seekers and refugees: no asylum statement found",
+        "not reviewed: https://www.rawstory.com/scott-turner-immigration/ (page text did not load usable article body)",
+        "blocked: https://ballotpedia.org/Scott_Turner (no readable text returned)",
+        "congress.gov: not applicable, he holds an executive office and has no sponsorships or votes"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.250Z",
       "by": "source-collector"
     }
   ]

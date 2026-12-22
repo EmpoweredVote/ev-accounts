@@ -534,7 +534,121 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "d4ea44a6683b18fdc756e482a8110beb52fa26cd9c6d273c086adba9ed70798c",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "More and more illegal aliens are presenting themselves to immigration authorities and claiming asylum. Most of these asylum cases are bogus. The Biden administration has not detained these aliens but, rather, released them into the country with some far-off asylum hearing date to which they never show.",
+      "note": "House floor special-order speech on illegal immigration. He says most asylum claims made by people presenting themselves to authorities are bogus and objects to release with a later hearing date instead of detention.",
+      "subjects": [
+        "detention instead of release for asylum seekers",
+        "bogus asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.846Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d1d88c7d51b68a9b3de5842c35825ab0fa017e96b6c751850ea5545369aa2d49",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "In Congress, we will assist with legislation like the Laken Riley Act, and we will provide funding for the border wall, border guards, and the legal resources to clean out the many bogus asylum claims.",
+      "note": "Same floor speech. He says Congress will fund the border wall, border guards and legal resources to clear out asylum claims he calls bogus.",
+      "subjects": [
+        "bogus asylum claims",
+        "border wall, agents or troops",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.846Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e95c884ba3da8e9ec86e80baf3e509e62dfe57f2bceca1f854af6bc6d9716b7d",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH538-5.htm",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "Under this law, overstayers who overstay would be unable to obtain lawful immigration status for at least 4 years, and they would be unable to submit an asylum claim or withholding of removal claim after their scheduled departure date.",
+      "note": "Same floor speech. He describes the Timely Departure Act's terms: people who overstay a visa could not file an asylum or withholding claim after their scheduled departure date.",
+      "subjects": [
+        "asylum bar for visa overstays"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.846Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3c73fd33ad792b20d4876f6d6cf7cc589aa2b8f039bb580fd6d3af1f71463c56",
+      "kind": "own-words",
+      "url": "https://thecapitolist.com/mike-haridopolos-looks-to-leverage-state-level-success-during-his-congressional-run/",
+      "date": "2024-05-28",
+      "date_precision": "day",
+      "passage": "We need to only let people in who have truly been waiting legitimately, that have done their paperwork and have had a background check so we know exactly who is coming into the nation. That is not being done today, period.",
+      "note": "Quoted in a campaign-season interview story from The Capitolist (he was then a candidate). The story says he criticized the system letting asylum seekers enter and wait for court dates; the quote says only people who waited legitimately, filed paperwork and passed a background check should be let in.",
+      "subjects": [
+        "waiting legitimately and background checks",
+        "stricter screening before entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.846Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum claims at the border",
+        "detention instead of release for asylum seekers",
+        "bogus asylum claims",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for overstays",
+        "waiting legitimately and background checks"
+      ],
+      "places": [
+        "search 1 (name + asylum): returned his House site news list, a campaign interview story, Ballotpedia, and a 2025 House floor speech; the interview story and floor speech are saved",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing tying him to the policy; results were other members' pages and general explainers",
+        "search 3 (Title 42 border): nothing tying him to Title 42; results were other members and general coverage",
+        "search 4 (border bill asylum 2024): returned 2025 pages on the Laken Riley Act and priorities (no asylum terms in the pages I read); no 2024 bill of his on asylum found",
+        "search 5 (immigration issues border): returned his House site pages, Florida news stories on border security, cartels and the Laken Riley Act; read one House site page, nothing further on asylum terms",
+        "search 6 (official site only): the site filter returned no pages from his own site; it did surface the Congressional Record floor speech of 2025-02-06, which is saved",
+        "On the Record (1 meeting, 2026-11-17 House floor one-minute speeches): nothing on the subject",
+        "his official House site: read one in-the-news page (border security priorities interview); the issues page https://haridopolos.house.gov/issues/border-security returned no usable text; no asylum passage found there",
+        "congress.gov for sponsorships: not reviewed, no bill of his on asylum surfaced; a search summary claimed he cosponsored HR 3197 but the bill text is an unrelated Taiwan-markets bill, so it is not used",
+        "Ballotpedia: appeared in search results; not opened for asylum material",
+        "Floridian Press 2025-09 border story: opened, nothing on asylum terms"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.846Z",
+      "by": "source-collector"
+    }
+  ]
 }

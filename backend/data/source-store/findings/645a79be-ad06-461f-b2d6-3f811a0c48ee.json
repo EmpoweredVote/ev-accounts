@@ -580,6 +580,48 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "9289512852f8fb79e3f9e481e80e861cae85fd4d10d0bbbb488cd897ee1c2272",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-11/html/CREC-2023-05-11-pt1-PgH2258.htm",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Today, we have a chance to do something about it by passing H.R. 2. This is one of the most important bills that will be considered in the 118th Congress. It is one of the most important pieces of legislation that we will ever vote upon.",
+      "note": "House floor speech urging passage of H.R. 2, the Secure the Border Act, framed around fentanyl and border security. The bill's text also contains an asylum title (stricter credible-fear screening, a minimum asylum fee, and limits for people who enter between crossings), but he does not mention asylum in the speech.",
+      "subjects": [
+        "border security package",
+        "stricter asylum interview",
+        "asylum fee"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.402Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b7e54d1e3ac5c24a5a28163760ff485f3a2bead34b20b19847b8902042b806fb",
+      "kind": "own-words",
+      "url": "https://kiley.house.gov/posts/kiley-acts-to-secure-southern-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Today’s ‘Secure the Border Act’ provides the tools necessary to get this crisis under control.",
+      "note": "Statement issued in his name backing H.R. 2, the Secure the Border Act, as a border-security measure; the release focuses on fentanyl and says nothing specific about asylum.",
+      "subjects": [
+        "border security package"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.402Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -634,6 +676,41 @@
       ],
       "found": 0,
       "at": "2026-12-03T00:31:45.191Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "hearing before a judge",
+        "border security package",
+        "faster asylum decisions",
+        "legal pathways"
+      ],
+      "places": [
+        "On the Record (1 meeting, a 2026-12-03 House floor day: a speech on a business-law bill, nothing on asylum or the border)",
+        "search 1 \"Kevin Kiley\" asylum: returned his sanctuary-policy releases and pages about a different person (an immigration judge); nothing from him on asylum",
+        "search 2 \"Remain in Mexico\" / Migrant Protection Protocols: general policy pages only, nothing naming him",
+        "search 3 \"Title 42\" border: found his 2023 release on the Secure the Border Act (no Title 42 mention) and committee rosters; no Title 42 statement",
+        "search 4 border bill asylum 2024: found a 2024 appropriations release and a record page for the April 2024 border bill floor debate listing him only in a roll; his vote on that bill not confirmed",
+        "search 5 immigration issues border: found his official-site releases on sanctuary policy, a 2026 vote against S.2, DHS funding and airport enforcement; none about who may ask for asylum",
+        "search 6 official site only (asylum border): one 2026 release about airport border agents; nothing on asylum",
+        "official site https://kiley.house.gov/posts/kiley-acts-to-secure-southern-border (read)",
+        "official site https://kiley.house.gov/posts/rep-kevin-kiley-i-ca-issued-this-statement-on-his-vote-against-final-passage-of-s-2-secure-america-act (read; about interior enforcement and funding process, not asylum)",
+        "Congressional Record 2023-05-11 House floor debate on H.R. 2 (read, his floor speech saved)",
+        "Ballotpedia: page fetched, no asylum or border text found",
+        "bill text H.R. 2 (2023) via the bill-text command: read; it has an asylum title (credible fear standard, fee, bars for crossing between crossings)",
+        "blocked: https://clerk.house.gov/evs/2023/roll209 (his recorded vote on H.R. 2 not confirmed)",
+        "blocked: https://www.govtrack.us/congress/members/kevin_kiley/456883",
+        "not reviewed: congress.gov sponsorship pages (not fetched; no asylum sponsorship seen in search results)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.402Z",
       "by": "source-collector"
     }
   ]

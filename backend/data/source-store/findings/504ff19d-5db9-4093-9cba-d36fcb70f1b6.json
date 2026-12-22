@@ -523,6 +523,26 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "1f9a29dbb51759f20b820962faed6830ba719a27baab2330f39bb70a95bda097",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/mcclain-delaney-splits-most-house-164600704.html",
+      "date": "2025-01-10",
+      "date_precision": "day",
+      "passage": "Instead of targeting undocumented individuals who are merely accused of minor crimes, we should be working to provide new resources to secure the border and enforce existing immigration law — which already appropriately includes provisions for the deportation of anyone convicted of a violent crime,",
+      "note": "Statement from his spokeswoman Jaime Lennon to the Frederick News-Post (reprinted by Yahoo News) about the Laken Riley Act. Says the bill does nothing for border security or public safety and calls for new resources to secure the border and enforce existing immigration law. Nothing on asylum terms; saved because nothing closer was found.",
+      "subjects": [
+        "border security resources"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.327Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -545,6 +565,37 @@
       ],
       "found": 2,
       "at": "2026-12-03T00:26:26.990Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border security resources",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file",
+        "search 1 (name + asylum): returned only pages about psychiatric hospitals, nothing on him",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): only general pages on the program, none mention him",
+        "search 3 (name + Title 42 border): only other members' pages and general pages, none mention him",
+        "search 4 (name + border bill asylum 2024): only general analyses of the 2024 Senate border bill, none mention him; he took office in 2025",
+        "search 5 (name + immigration issues border): returned pages of other members and a different person named Olszewski (Montana), nothing on him",
+        "search 6 (official site + asylum border): the site: search returned no pages from his site; read the site directly instead",
+        "official site https://olszewski.house.gov: issues menu has no immigration page (https://olszewski.house.gov/issues); read the press release list and the 2026-11-23 naturalization-delay letter (off subject) and found no asylum text; ICE-funding releases checked, about interior enforcement, nothing on asylum",
+        "official site on-site search: returned nothing useful",
+        "news: one story quoting his office on the Laken Riley Act (https://www.yahoo.com/news/mcclain-delaney-splits-most-house-164600704.html)",
+        "blocked: https://www.congress.gov/member/johnny-olszewski/O000177 (403)",
+        "blocked: https://clerk.house.gov/evs/2025/roll011.xml (error page)",
+        "blocked: https://ballotpedia.org/Johnny_Olszewski (empty response)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.327Z",
       "by": "source-collector"
     }
   ]
