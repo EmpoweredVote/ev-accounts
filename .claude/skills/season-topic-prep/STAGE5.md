@@ -314,6 +314,12 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   motion or a citizens' petition. Take the final-passage roll call, not a news tally (Seattle CB 120369 in 2022:
   the news gave 7-2, an amendment vote; passage was 8-1). For a signature, pair the state's status page with a page
   that names the governor. If the official site refuses, stop there and say so in the entry.
+- **Which vote is the final one.** 🔴 In Colorado a chamber votes to accept the other chamber's changes (CONCUR), then
+  votes on the bill again (REPASS). REPASS is the final vote; opponents often vote Yes on CONCUR and No on REPASS
+  (HB19-1177: 43-20, then 38-25). `bill_merge.py` ranks them that way since 2026-12-22. Before that, 113 Colorado
+  gun-policy votes were on file as Yes for people who voted No. The two summary checks cannot catch this: they read
+  the same record. For a new state, read its list of motions for a passage vote that follows a concurrence, a
+  conference report or an adopted substitute.
 - **Linking votes.** A concurrence motion is not an amendment vote. On a same-day failed-then-passed roll call, take
   the later one. A cross-chamber sponsor fallback needs the printed first name to agree. Skip a vote taken before
   the topic's text existed.
