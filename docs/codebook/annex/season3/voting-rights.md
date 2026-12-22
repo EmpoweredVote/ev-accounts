@@ -1,36 +1,24 @@
-# voting-rights — Season 3 draft, revision 6 `1ed871b0-fceb-4f8c-ab02-92ea1d6d3e4c` (v3 r6, Draft I2, CA_0336; replaces 9429596c… v3 r5, Draft F, CA_0334)
+# voting-rights — Season 3 draft, revision 7 `d430afe7-c289-44e3-a325-9320d46c11e0` (v3 r7, plain rungs, CA_0782; replaces 1ed871b0… v3 r6, CA_0336)
 
-**Revision 6 applied:** 2026-10-29 by CA_0336, which rejected revision 5 (`9429596c…`), proposed and approved revision 6 (approved and parked), pinned it
-in the draft Season 3 and carried the 57 draft-season rows unchanged. Only rung 2's words change (Draft I2,
-Stage 3 2026-10-29, `stage3-i/`); rulings by Chris Andrews 2026-10-29: "Yes, start it", "Yes, count barrier talk",
-I-Q1 (I2), I-Q2–I-Q4 (reading A each), and the Stage 4 package.
+**Revision 7 applied:** 2026-12-22 by CA_0782, which rejected revision 6 (approved 2026-10-29, never published), approved and
+parked revision 7, pinned it in the draft Season 3 and carried the 1,534 draft-season rows unchanged. Wording approved by
+Chris Andrews on 2026-12-22 (`.planning/research/ladder-sheets-2026-12-21/voting-rights.md`, workspace root).
 
-**Revision 5 applied:** 2026-10-26 by CA_0334, which rejected revision 4 (`08e7026f…`, Draft C, CA_0318, approved
-2026-10-21, never published), proposed and approved revision 5 (approved and parked), pinned it in the draft Season 3, and
-carried the 57 draft-season rows from revision 4 to revision 5 unchanged.
+**Status:** draft. The question and all five rungs changed in meaning against revision 6, so the carried rows are owed a
+recheck: everyone on rungs 1, 2 and 4 (713 people), and anyone on rungs 1 to 4 or blank whose record checks citizenship against
+government records. The annex text of revision 6 and its rulings (Drafts F, H and I2) is in git history before CA_0782; do not
+code from it. The Season 2 annex (`../voting-rights.md`) stays as it is for Season 2 rows.
 
-**Status:** drafted 2026-10-21 in the Stage 4 package of the season-topic-prep skill (research folder
-`~/Documents/GitHub/.planning/research/s3-prep-voting-rights/`). The Season 2 annex (`../voting-rights.md`) stays as it
-is for Season 2 rows. Rulings by Chris Andrews, 2026-10-20/21: P1, census Q1, J1–J10, Q1–Q8, D1–D6, C1, C-Q1–C-Q5, DC1;
-2026-10-26 (Stage 3 for Drafts F and G, `stage3-fg/`): FG-Q6, F-Q1–F-Q4, DF1, SS-HB958, T7, and the Stage 4 package P1–P4.
-Revision 5 keeps every act of revision 4 and changes only the words: registration appeared only at rung 5, and a
-voter could not tell whether rung 1 meant registering, voting or both.
-2026-10-27 (Stage 3 for Draft H, `stage3-h/`): H3, H-P1 (reading B), H-Q3, H-Q4, DH1–DH3. Revision 5's text is
-unchanged and no revision was written; only the rung 3/4 reading changed ("Draft H lines" below): a photo-ID
-requirement with no sworn-statement path stated now sits at 4, with or without a cure.
+**Question:** "What proof of identity or citizenship, if any, should people have to show to vote, or to register to vote?"
 
-**Question:** "What proof of identity or citizenship should a person have to show to cast a ballot or to register to
-vote?"
+**Guidance (voters see it):** "Options 1 to 4 are about showing who you are when you vote, in person or by mail. Option 5 is about proving you are a citizen, usually when you register: choose it if you want that, whatever you want at the ballot. People registering already swear they are citizens, and give a driver's license or Social Security number if they have one. The trade-off: ineligible votes cast, or eligible voters turned away."
 
-**Guidance (voters see it):** "Options 1 to 4 are about what a voter shows with a ballot, in person or by mail.
-Option 5 is about proving citizenship, usually when registering: choose it if you want that, whatever you want at the
-ballot. Federal law already requires anyone registering to vote to give a driver's license or Social Security number,
-if they have one. The trade-off: ineligible votes cast, or eligible voters turned away."
+**Spectrum (L1):** how much proof a person must give before their vote counts: proof of who they are when voting, then proof of
+citizenship. Pole 1: "No proof of identity is asked of a voter; a check against the voter list is enough". Pole 5: "Proof of
+citizenship is required to register or vote". Stored as the first line of the revision's rationale; not shown to voters.
 
-**Spectrum (L1):** how much proof a person must show before their vote counts: proof of identity with the ballot,
-then proof of citizenship. Pole 1: "No proof of identity with the ballot". Pole 5: "A document that proves
-citizenship, such as a passport, birth certificate or naturalization papers". Stored as the first line of the revision's rationale; not shown to voters
-yet.
+**Written exception to L2 (one question per ladder), Chris Andrews, 2026-12-22:** rungs 1 to 4 ask who the voter is; rung 5
+asks whether the voter is a citizen. One person can want both 1 and 5. The exception is for Season 3.
 
 **Orientation:** standard. Rung 1 asks for the least proof, rung 5 the most.
 
@@ -38,207 +26,86 @@ yet.
 at: local.
 
 **Rungs:**
-1. Require no proof of identity to cast a ballot.
-2. Do not require photo ID to cast a ballot. Accept other proof, such as a utility bill or a bank statement.
-3. Require photo ID to cast a ballot, with a sworn statement for a voter who has none.
-4. Require ID before a ballot counts: photo ID at the polls, or an ID number or a copy of an ID with each mail ballot.
-5. Require a document that proves citizenship, such as a passport, birth certificate or naturalization papers, to
-   register to vote or to cast a ballot.
+1. Don't ask voters for proof of who they are. Checking them against the voter list, such as by signature, is enough.
+2. Don't require photo ID. Accept other proof, such as a utility bill or bank statement.
+3. Require photo ID to vote. People who have none may be allowed to sign a sworn statement instead.
+4. Don't count a ballot until the voter shows photo ID or, if voting by mail, gives an ID number.
+5. Require proof of citizenship to register or vote, such as a passport, birth certificate or government record that shows it.
 
-**Rung map from revision 3:** identity (1→1 … 5→5), as revision 4's.
+**Rung map from revision 3:** identity (1→1 … 5→5).
 
-**Scope line — "proof a person shows" (annex, both drafts).** A document, an ID number, a copy of an ID, or a
-sworn statement that a law requires a person to give before a ballot counts or before registration is accepted,
-at the polls, with a mail ballot, or at registration. Out of scope → `adjacent` (codebook V2): checks that
-officials run without the voter giving anything (signature matching, database matching, list maintenance);
-ballot rules with no identity clause (drop boxes, deadlines, early voting, mail eligibility); registration
-access (same-day, automatic, online registration); citizen-only voting amendments and non-citizen voting in local
-elections; ballot design, counting and tabulators; and a law that bars another level from setting ID rules
-(preemption, V2 / H12), since no rung is about which level decides.
+## Topic-scoped readings
+Generated from the rulings store on 2026-12-22. The store wins if the two differ.
+- `voting-rights.r7-broad-bills`: **Broad election bills (direction only):** a bill in which ID or citizenship proof is a small part of a wide election law shows a side at most and meets no rung (TX SB 1 of 2021; GA SB 202 of 2021). It can place someone only through a separate vote on the ID part or the person's own words about that part. A bill mostly about voter ID or citizenship proof is not broad. Test for broad: the title or first purpose of the bill is not voter ID or citizenship proof, AND most of its changes would stand unchanged if the ID and citizenship parts were taken out. Both must be true. Early voting or list upkeep beside a main ID rule does not make a bill broad.
+- `voting-rights.r7-citizenship-proof`: **Proof of citizenship of every registrant or voter (rung 5):** a law that requires every new registrant or every voter to prove citizenship sits on rung 5, whether by papers, by an ID or number that shows it, or by a government record that confirms it, and even when a records match alone can satisfy it (AZ HB 2492 of 2022; TX SB 16 of 2025). It stays on 5 if state rules pick the documents, if a sworn hardship path is added, or if a voter without proof gets a ballot for federal races only.
+- `voting-rights.r7-every-id-rule-ends`: **Every ID rule ends (rung 1):** a law that ends every ID rule for voters, or says a voter need not show any proof, sits on rung 1, whether or not it mentions signatures. A law that ends a photo-ID rule and says nothing about what is accepted instead meets no rung.
+- `voting-rights.r7-hold-stated`: **The hold must be stated (rung 4):** photo ID sits on rung 4 only when the text itself says the voter may not vote without it, or that the ballot counts only if ID is shown later, and prints no sworn way open to any voter. "May not vote unless" and "shall be counted if the voter returns with ID" both state the hold (TN SB 16 and HB 7 of 2011). "Shall show photo ID" alone does not, and neither does a provisional ballot when the bill does not say what happens if ID is never shown: rung 3 (MA S.510 of 2025). Never infer the hold from silence. A ballot "subject to verification", or set aside with nothing on when it counts, states no hold. "At the polls" in such a rule is enough: silence about mail voting does not take the bill off rung 4. "Must show photo ID in order to vote", "before being allowed to vote" and "no others shall be allowed to vote" also state the hold (WI SJR 2 of 2025; MS HB 951 of 2009). "Prior to receiving a ballot" or "prior to casting a ballot", with nothing on a voter who has no ID, does not.
+- `voting-rights.r7-mail-id-number`: **ID number or copy with a mail ballot (rung 4):** a law under which each mail ballot counts only with an ID number or a copy of an ID sits on rung 4. If any mail voter may sign a statement instead, or the rule covers first-time voters only, it shows a side and meets no rung. An ID number accepted at the polls in place of photo ID is not photo ID. A mail rule that asks for "proof of identification" and prints no ID number and no copy of a photo ID is not this rule: read the bill on its list for the polls. A statement that must itself carry an ID number or Social Security digits is an ID number, not a way round it.
+- `voting-rights.r7-no-rung-list`: **On or near the question, but no rung:** a sworn citizenship statement alone; the licence or SSN digits federal law asks of registrants; repeal of a citizenship-proof rule; free ID cards; citizen-only voting amendments with no proof rule; vote-by-mail, deadline and drop-box rules; and a law that stops another level from setting ID rules. So are: a bill that only sets a penalty; and an ID that must be shown to register (not to vote) with no proof of citizenship, which shows a side. So is a licence or ID-card bill whose only voting part says a new kind of card may not be used to register or vote: no rung, and no side shown. So are: a constitutional amendment or bill that only lets a later law require ID ("may be required by general law"), which shows a side (MO HJR 64 of 2010; HJR 53 of 2016; SJR 2 of 2011); a proof rule for one group of voters only, such as military and overseas voters, which shows a side; and a bill that only loosens an existing ID or citizenship-proof rule or exempts a group from it, which shows the looser side. But when a bill itself reprints the voter-ID list with a kind of card taken off it, it narrows the list and is read on the list it prints, even if the rest of the bill is about licences and even if the card is one issued to noncitizens (GA HB 228 of 2021; SC S 872 of 2026). This is about the list for voting only. A licence bill that takes a card off the proof-of-residence list for election-day registration sets no proof rule: no rung, and no side. A bill that prints only the phrase about the card stays off every rung. Also no rung: an ID rule that binds only voters who choose it for themselves, a notarized signature, a cap on vouching that leaves the list as it is, and a form that asks for citizenship papers only where federal law does. A bill that never mentions voting or registration, or that only repeats ID words unchanged while changing something else, is off the question and shows no side.
+- `voting-rights.r7-non-photo-list`: **A non-photo document accepted alone (rung 2):** a law that sets a list of accepted ID with at least one named document without a photo, accepted on its own, sits on rung 2, even if photo ID is listed first and even with a provisional cure. So does a repeal of a photo-ID rule that keeps other proof. Non-photo papers that only cure a provisional ballot later are not on the list. "Any ID a government issues", with no photo condition and no named non-photo document, meets no rung. A title that says "photo" does not add a photo condition the list lacks: the printed list governs. Two or more non-photo papers asked for together count as one non-photo document.
+- `voting-rights.r7-officials-checks`: **Checks only officials run:** signature checks, comparing the roll with other databases, and removing or questioning flagged people meet no rung, even when flagged people must then show papers. When officials must check the citizenship of every new applicant and ask the applicant for nothing, the bill sits on rung 5 only if its text says the registration may not be accepted until a record confirms citizenship. If the text does not say so, it meets no rung (ruled 2026-12-22; TN HB 1897 and SB 2124 of 2025).
+- `voting-rights.r7-own-words`: **Own words on ID:** rejecting voter ID in general, or saying a signature is enough, is 1. Rejecting only photo ID, or speaking about a photo-ID bill or law, is 2. "Require photo ID", with nothing about people who have none, is 3; if the words name a bill, read that bill. Words that state the hold ("no photo ID, no vote") are 4. "Proof of citizenship to register" is 5. "Require voter ID" or "no ID, no vote" with no kind named, "don't require proof of citizenship" and "today's rules are fine" meet no rung.
+- `voting-rights.r7-photo-id-fallback-not-stated`: **Photo ID, nothing said about voters without it (rung 3):** a law that requires photo ID to vote and does not say what happens to a voter who has none sits on rung 3. Exceptions left to later law are silence too. A record that says "all voters" and names no channel is about the polls: infer nothing about mail.
+- `voting-rights.r7-printed-text-only`: **Only the printed text counts:** a sworn way, a hold or an accepted list counts only if the bill prints it. Do not read in a section the bill does not print or restate. An affidavit that is only named, with no text that lets a voter sign one and vote, is no sworn way. A bill that sets or narrows the accepted list is read on the list it prints. A bill that only changes the backup papers shown beside a sworn statement, and does not print a photo condition for the main ID, meets no rung and shows a side. When a bill prints a photo list and a non-photo list and does not print how the two work together, it meets no rung and shows a side.
+- `voting-rights.r7-proof-of-residence`: **Proof of residence at election-day registration (rung 2):** a law that sets what a person must show to register on election day, and accepts a non-photo document or a voucher alone, sits on rung 2. A bill that only adds to the list is a list-widener. A law that strikes such a list and has officials check the registration instead ends one proof rule, not every one: it meets no rung, not rung 1, and moves both ways when the ballot becomes provisional.
+- `voting-rights.r7-signed-statement`: **A signed statement in place of ID (rung 2):** a law that lets any voter vote on a signed statement instead of any document, without requiring photo ID, sits on rung 2: the statement is proof the voter was asked for (VA HB 19 of 2020).
+- `voting-rights.r7-two-rung-records`: **Two rungs in one record:** a sworn way at the polls beside a required ID number by mail sits on 4. Non-photo ID required at the polls beside a required mail ID number fits 2 and 4 and meets no rung. Photo ID at the polls, with a licence or Social Security number as the other way there, beside a required ID number or ID copy by mail, sits on 4 (OH HB 159 of 2011; SB 320 of 2022). A polls rule that asks for ID with no photo condition and names no non-photo document, beside a required mail ID number, also sits on 4.
+- `voting-rights.r7-version-acted-on`: **Which text:** a sponsor is read on the bill as filed, a voter on the version voted on, an amendment vote on the amendment. A version with no ID or citizenship text has no reading here. Within one text, read the lasting rule, not a start-up exception that ends on a printed date.
+- `voting-rights.r7-what-is-photo-id`: **What counts as photo ID (rungs 3 and 4):** a list that takes only named cards that normally carry a photo (a driver's licence, a state or tribal ID card, a passport, a military ID) is a photo-ID list even when the bill never prints the word "photo" (ruled 2026-12-22; ND HB 1369 of 2017). An open entry such as "any other identification issued by" a government is not such a card: see the rung 2 rule above.
+- `voting-rights.d3-cq4-dc1`: **Photo ID with a sworn statement (D3, DF1, C-Q4, DC1):** a photo-ID law that lets any voter without ID vote, or have the ballot counted, on a sworn statement sits on rung 3, with or without a cure. "Any voter" includes a reasonable-impediment path, a list of everyday impediments, and a statement signed at the county office after election day (SC H 3003 of 2011; KY SB 2 of 2020). A sworn statement open only to named groups is no such path: the law sits on 4 if its text states that the ballot is not counted without ID, otherwise on 3. By mail, a statement open only to people who were never issued a listed ID number leaves the ID-number rule on 4. A mail ID-number rule whose failure still lets the ballot count on other documents does not meet 4. A sworn statement on the provisional envelope that any voter may sign is a sworn way even when officials must also match the signature before the ballot counts. A statement open only for printed reasons such as disability, cost, religion or a birth date is for named groups, not every voter. A cap on how often a voter may use the sworn way leaves the law on 3.
+- `voting-rights.f-q2-citizenship-documents`: **Citizenship proof outranks ballot ID (F-Q2, W2-R2):** a record that requires proof of citizenship to register or to vote, by papers or by a government record that shows it, sits on rung 5 whatever ballot rule it also states, and a person with such a record sits on 5 whatever their ballot-ID records. This is an exception to the `adjacent-chairs` line for this topic.
+- `voting-rights.s5-absentee-application-id`: **ID number or copy on the mail-ballot application (W5-R1):** an ID number or a copy of an ID on the mail-ballot application meets rung 4 when the law makes it a condition of voting by mail for every mail voter (without it no ballot is sent) and gives no sworn way round it. "Correct the problem" is a cure, not a sworn way (SC H 4162 of 2021). An ID number asked on one optional channel only, such as an online application beside a paper form that asks for none, meets no rung. A number asked on the application is no condition when the applicant may state that they have none, even if officials reject a number that is invalid.
+- `voting-rights.s5-amendments-on-id-provision`: **Amendments on the ID provision (W3-R22):** a vote on an amendment that rewrites a bill's ID provision is read on the
+  amendment's own text, not as part of the broad bill. PA SB 224 (2023) House amendment A02365 (adopted 2023-10-04)
+  accepts at the polls photo ID, or alone a non-photo document, a voucher or a signed affirmation form: rung 2. Its
+  mail part only sets how a missing ID is cured, so rung 4 branch (b) is not met. Newest-record-wins applies; any
+  rung-5 record still governs (F-Q2).
+- `voting-rights.s5-candidate-surveys`: **Candidate surveys (W3-R17):** a candidate's own answers on Ballotpedia's Candidate Connection survey count as their
+  own words; Ballotpedia's own summary text does not.
+- `voting-rights.s5-finding-aids`: **Finding aids (W3-R16):** OnTheIssues and Wikipedia are never evidence: a finding resting only on them counts for
+  nothing.
+- `voting-rights.s5-flagged-only-plus-repeal`: **Flagged-only proof plus repeal of the naturalized-citizen papers rule (W4-R4, 2026-11-05):** Mississippi HB 586 (2021), HB 1510 (2022), HB 1281 (2020) and HB 950 (2022) ask documentary proof of citizenship only of voters a records check flags AND repeal the old rule that every naturalized citizen show naturalization papers. A Yes vote, a No vote or a sponsorship on such a bill meets no rung and shows no side: doesnt-fit, blank class wording, no direction-only tag, shows_side false.
+- `voting-rights.s5-id-one-optional-way-to-vote`: **ID on one optional way to vote (T2, T7):** a bill that asks for photo ID, a copy or an ID number on only one optional way to vote, while a voter can use another way without it, is on this question and shows a side, but meets no rung (an ID copy only for no-excuse mail applicants, TN HB 553 and SB 1210 of 2015). If every mail voter must give it, read rung 4. The same holds when proof of citizenship is a condition only of getting a mail ballot, while a voter can still register and vote in person without it (AZ SCR 1001 and SCR 1030 of 2026).
+- `voting-rights.s5-joint-statements`: **Joint statements (W3-R13):** a statement put out jointly by a small, named group (for example two senators, or two
+  caucus chairs) counts as each signer's own words. A statement from a whole party or caucus, or a letter signed by
+  dozens of members, does not.
+- `voting-rights.s5-licence-number-citizenship`: **A licence or ID number accepted as proof of citizenship (W5-R2, reversed):** when a bill requires every registrant or voter to give proof of citizenship and its list accepts the number of a licence or ID that shows or confirms citizenship, it meets rung 5, as papers do (UT HB 209 of 2026). The licence or SSN digits that federal law already asks of every registrant are not proof of citizenship and meet no rung.
+- `voting-rights.s5-list-wideners`: **List-wideners (W2-R8):** a bill that only adds IDs to an existing accepted list neither sets nor narrows the list: a Yes vote or sponsorship meets no rung and shows direction only (doesnt-fit, tag direction-only, blank class gate, shows_side true). It is not read on the whole list it adds to.
+- `voting-rights.s5-newer-own-words-named-bill`: **Newer own words backing a named bill (W3-R23):** newer own words that back a named bill are read on that bill's
+  text and govern over an older vote on another rung (an exception to "a chair-shaped record wins over a conflicting
+  statement"). The reasoning must name the discrepancy: the older vote and its rung.
+- `voting-rights.s5-newer-stated-remedy`: **Newer stated remedy (W4-R7):** when a newer record states a different remedy for voters without ID than an older record, the newer record governs (tag superseded-by-later). A newer photo-ID record that says nothing about voters without ID states no remedy and does not replace an older one that does.
+- `voting-rights.s5-newest-record`: **Newest record (runner, 2026-10-30):** the newest record wins even when two records are one day apart.
+- `voting-rights.s5-non-photo-cards`: **Non-photo cards (W3-R20):** a MassHealth, Medicaid or Medicare card on an accepted-ID list is a non-photo document.
+- `voting-rights.s5-optional-registration-channel`: **A proof condition on one optional registration channel (W4-R5, 2026-11-06):** a bill that gates only one optional way to register (online, electronic or BMV registration) on proof of citizenship or ID, while any voter can still register with no proof, sets no proof a voter must show: it is off this question (Ohio HB 54 of 2025 and similar bills are stored as off-topic).
+- `voting-rights.s5-photo-id-issued-on-citizenship`: **Photo ID issued on proof of citizenship (T9):** a bill that requires a photo ID that was issued on proof of citizenship, but does not say the ID must show citizenship, is a photo-ID rule: rung 3, or 4 when its text states the hold. The citizenship papers go to the ID office, not to election officials. If the bill says the ID must itself show that the holder is a citizen, it is proof of citizenship: rung 5 (ruled 2026-12-22; TN HB 934 and SB 732 of 2025).
+- `voting-rights.s5-praise-current-law-vs-stricter`: **Praise of current law said against a stricter bill (W3-R24):** words that back the state's current ID law seat on that law's rung only when they are not said to oppose a stricter bill. Words that cite the current law only to argue against a stricter bill meet no rung.
+- `voting-rights.s5-reinstatement-proof-no-rung`: **Reinstatement-only proof meets no rung (W4-R3, 2026-11-05):** when a bill's only proof rule is that a voter removed after a records check must show proof of citizenship to return to the roll (Kansas HB 2020, HB 2437, HB 2143), a Yes vote or sponsorship meets no rung: doesnt-fit, blank class wording.
+- `voting-rights.s5-reprints-widen-or-cure`: **Reprints that only widen or change the cure (W4-R6, 2026-11-06):** a bill that reprints the photo-ID section while only widening what counts as a valid ID or changing the cure deadline or procedure is direction only, as W2-R8 and W3-R3, and it is not a newer record that supersedes an older one.
+- `voting-rights.s5-resolution-urging-congress`: **A resolution urging Congress to pass a named bill (W4-R1):** a Yes vote on a resolution that only urges Congress to pass a named bill is read on that bill's text, as own words backing a named bill are. A No shows a side only. "The SAVE Act" is read as H.R. 22 (2025), given below when a finding names it.
+- `voting-rights.s5-unchanged-reprints`: **Unchanged reprints (W3-R3):** a bill that reprints an existing accepted-ID list unchanged, to change where, when or how ID is shown, neither sets nor narrows the list: direction only, as W2-R8. A bill that SETS or NARROWS the list is still read on its printed list (H-Q4).
+- `voting-rights.s5-would-have-voted`: **"I would have voted" (W3-R14):** a statement that only says how the member would have voted on a broad election
+  bill ("I was absent ... I would have voted no") names no proof of identity or citizenship: it is off this question
+  and cannot seat.
 
-## Revision 5 (Draft F) lines
-
-- **Which point each rung covers.** Rungs 1–4 are about what a voter shows to cast a ballot, in person or by mail.
-  Rung 5 is about a document proving citizenship, to register or to cast a ballot.
-- **F-Q2 (topic-scoped; ruled 2026-10-26).** A record that requires a document proving citizenship to register sits on
-  5 whatever ballot rule it also states (an exception to the `adjacent-chairs` line for this topic).
-- **The registration floor.** The ID number federal law asks of every registrant is the floor every rung assumes; a
-  record or words that only restate it meet no rung.
-- **Named documents are examples.** "A passport, birth certificate or naturalization papers" names kinds of
-  citizenship document; a records-match fallback the registrar runs beside a stated documents rule stays at 5 (D6).
-- **DF1 (ruled 2026-10-26).** KY SB 2 (2020): an affirmation allowed for a stated list of everyday impediments
-  (transportation, documents, work schedule, lost ID, illness, family duties, ID applied for) is open to any voter;
-  the law stays at 3.
-- **SS-HB958 (ruled 2026-10-26).** NC HB 958 (2025) is multi-subject (campaign-finance reporting; census data for
-  district maps); its votes and sponsorships seat no one.
-- **Named bills in own words (codebook H4).** A person who backs "the SAVE Act" by name is read by that bill's
-  operative text (documents to register: rung 5); such seats rest on own words and keep the `statement-evidence` hold.
-
-## Lines for every rung
-
-- **Furthest act** (standing rulebook, every topic). A record that states the acts of two neighbouring rungs sits on
-  the rung of its furthest act; each lower act must still be stated. Acts from both sides of the middle in one
-  record → BLANK `adjacent-chairs`.
-- **Rung 1** ("Require no proof of identity to vote.") needs a stated end of every proof-of-identity rule: a repeal of
-  every ID requirement for voting, a statute that says a voter need not show any proof (a document or a sworn
-  statement), or own words that none should be required. A law that lets a voter vote on a signed statement in place
-  of any document → 2 (ruling D4). A repeal of a photo-only rule that leaves a list of
-  non-photo documents → 2. An all-mail or signature-verification law that says nothing about ID → `adjacent`
-  (silence is not a clause, V4.2). A law that bars **local** ID rules → `adjacent` (preemption, V2).
-- **Rung 2 — records (acts unchanged).** A record meets rung 2 when it **states** a list of accepted proof that
-  includes at least one document without a photo, **accepted on its own, without a sworn statement** (ruling D2), or
-  lets any voter vote on a signed statement in place of any document (D4). Non-photo documents that only cure a
-  provisional ballot after election day are not accepted as voter ID (ruling D5). If the list includes a non-photo
-  document, the rung is 2 even when photo ID is listed first. A law that keeps such a list against a move to photo
-  only → 2. A list of "any government-issued ID" with no photo condition and no named non-photo document states
-  neither (D1). **Silence is not "do not require photo ID"** (V4.2; the L5 reading of the rung's negative opening): a
-  bill that amends an ID law without setting what ID is accepted, or that ends or keeps a sworn-statement option
-  without stating what is accepted → BLANK `no-evidence` (the existing law is not the person's position).
-  List-widening and reprint-only bills stay direction-only (W2-R8, W3-R3, W3-R5).
-- **Rung 2 — own words (ruled 2026-10-29: "Yes, count barrier talk").** Own words that reject requiring photo ID (or
-  "voter ID") of every voter sit on 2, including calling photo-ID laws a barrier, harmful or a way to keep voters
-  from the polls ("voters should not need photo ID", "repeal the voter ID law", "I oppose voter ID requirements",
-  "the voter ID law is a failure"). Words that also say no proof at all should be asked ("only their signatures",
-  "no ID or documents at all") → 1. Words asking for a sworn-statement path beside photo ID → 3. Not enough on their
-  own: words about how strict a law is ("strict", "stricter", "restrictive", "harsher"); words about effects with no
-  rejection of the rule; conditional support ("ID is fine if it's free"); undated words. Words backing the state's
-  current law → W3-R8. DH1 unchanged: words rejecting voting **without** photo ID → 4.
-  - **I-Q2 (reading A).** Words against the state's photo-ID law **in force** (or one just struck down) reject the
-    rule → 2. Words against a pending bill, a proposed amendment or a ballot measure are not enough, unless they
-    speak of voter-ID laws as a class ("voter-ID laws like this", "laws like these").
-  - **I-Q3 (reading A).** Words calling photo-ID requirements **in general** harmful, discriminatory, burdensome, a
-    barrier, unnecessary or "a solution in search of a problem", or saying they keep or dissuade voters, count → 2.
-    The same words said only of one pending bill do not (I-Q2).
-  - **I-Q4 (reading A).** A Yes on a bill ruled direction-only for being broad cannot conflict with own words; the
-    seat stands. **But name the conflict:** when that bill's printed ID part points to another rung, the stance
-    summary says so in one plain sentence (for example "She later voted for SB 224 (2023), a broad election bill
-    whose ID part would discard mail ballots sent without ID.").
-- **Synonyms to add (rung 2):** "no photo ID", "repeal voter ID", "voter ID is a barrier", "keeps voters from the
-  polls", "affidavit in place of ID".
-- **Rung 3** needs photo ID **and** a stated sworn-statement path, open to any voter without photo ID, that lets the
-  ballot count. A non-photo document accepted only together with that statement is part of this fallback (D2). One law
-  usually states both; this is one law-stated condition (L5), and the rung is a single act. A photo-ID law that
-  states no fallback at all → 4 (Draft H, 2026-10-27: "Fallback not stated", under Rung 4).
-- **Rung 5** needs a document that proves citizenship (passport, birth certificate, naturalization papers or
-  similar), required at registration or before a ballot counts. A rule that is not documentary proof (an ID number
-  or a database match at registration, a sworn statement of citizenship) matches no rung → BLANK
-  `direction-only` (restriction side). A DPOC law sits on 5 by its own act; it does not need to state any
-  photo-ID rule. A records-match fallback the registrar runs, or an attestation-plus-evidence route, beside a stated
-  documents rule does not move the record off 5 (ruling D6).
-- **Free ID** is no longer part of any rung. It does not decide the chair.
+## Lines kept from revision 6
+- **Furthest act** (standing rulebook). A record that states the acts of two neighbouring rungs sits on the rung of its furthest
+  act; each lower act must still be stated. Acts from both sides of the middle in one record → BLANK `adjacent-chairs`, except
+  where a rung 5 act decides (`voting-rights.f-q2-citizenship-documents`).
+- **Named bills in own words (codebook H4).** A person who backs "the SAVE Act" by name is read by that bill's text (proof of
+  citizenship to register: rung 5). Such seats rest on own words and keep the `statement-evidence` hold.
+- **Own words against a law (2026-10-29, I-Q2, I-Q3).** Words against the state's photo-ID law in force, or calling photo-ID
+  requirements in general harmful, a barrier or unnecessary, reject photo ID: rung 2. Words against one pending bill, amendment or
+  ballot measure are not enough unless they speak of such laws as a class. Not enough on their own: words about how strict a law
+  is, conditional support ("ID is fine if it's free"), undated words.
+- **Broad bill beside own words (I-Q4).** A Yes on a bill that is direction-only for being broad cannot conflict with own words;
+  the seat stands, and the summary names the conflict in one plain sentence.
 - **A No vote** on any ID or proof-of-citizenship bill → BLANK `direction-only` (V4.1).
-- **Single-subject (codebook V4.1, replaces the Season 2 annex line "an omnibus election bill that includes an ID
-  clause → multi-subject").** An election bill is `multi-subject` only when an operative part other than the ID
-  part would be V2 `on-question` evidence for **another topic served in the season being coded** (for example
-  ranked-choice voting, redistricting, campaign finance). Parts that are `adjacent` here (mail-voting rules, drop
-  boxes, registration access, list maintenance) are not evidence for another served topic, so they do **not** make
-  the bill multi-subject. Record the season's served-topic list and the codebook version with the verdict.
-- **Higher-law duty.** State legislatures and Congress have more than 10 voting members, so only the 10%-No rule
-  applies (gate `near-unanimous`); the higher-law-duty gate does not. Local officials are own words only. For
-  reference: federal law already requires an ID number at registration and ID from some first-time voters who
-  registered by mail. A state provision that copies those duties is coded on its own text; a rule for first-time
-  voters only does not meet a rung that names every voter or each mail ballot.
-
-## Rung 4
-- **Rung 4 needs one branch, stated.** Either (a) the polls branch or (b) the mail branch. A record need not state
-  both. Nothing is inferred about the other channel from silence.
-- **(a) Polls branch — photo condition (D1).** The law must state that the ID shown at the polls (election day or
-  early in-person voting) has a photo. A list that accepts any government-issued ID with no photo condition does
-  not state photo ID; a title does not govern. Such a list → 2 if it also states a non-photo document accepted on
-  its own (D2), otherwise BLANK `direction-only` (restriction side). A rule that accepts an ID number at the polls
-  in place of a photo → not branch (a).
-- **(a) Polls branch — no sworn-statement path stated (Draft H, 2026-10-27; replaces "the cure act").** The law
-  requires photo ID at the polls (D1) and its own text states **no** sworn-statement path open to any voter without
-  photo ID. A stated cure (a provisional ballot that counts once the voter shows ID) is **no longer needed**: a law
-  that states a cure, or no fallback at all, is at 4. The coder asks one question: **does the record's own text
-  state a sworn-statement path open to any voter without photo ID?** Yes → 3 (escape rule, D3). No → 4. Nothing is
-  inferred from silence either way.
-- **"Before a ballot counts"** (rung 4's lead) is met by a stated requirement of photo ID at the polls, or of an ID
-  number or copy with each mail ballot. It does not need a stated cure or counting rule. It is not met by a
-  requirement that a stated sworn statement open to any voter can replace (→ 3 at the polls; BLANK on the mail
-  branch, C-Q4).
-- **The 3/4 line (D3; a topic-scoped reading of the furthest-act rule).** If **any** voter without ID can have the
-  ballot count by signing a sworn statement — for any reason, or for a reasonable impediment — the law is at 3,
-  **even when it also states a cure** (show ID later). If a sworn statement is open only to named exemptions (for
-  example a religious objection to being photographed, or inability to pay for a document) and every other voter
-  must show ID before the ballot counts → 4. The same line reads the mail branch: a sworn statement any mail voter
-  may give in place of the ID number or copy → not branch (b). The law's text decides; nothing is inferred from
-  silence. This reading is for `voting-rights` only; list it under "Topic-scoped readings" in `RULINGS.md` with
-  the revision.
-- **(b) Mail branch.** The law must require an ID number (a driver's licence or state ID number, or the last digits
-  of a Social Security number) or a copy of an ID with **each** mail ballot. The requirement attached to the ballot
-  is itself the stated act: unlike the polls, there is no general provisional path for a mail ballot to fall back
-  on, so a stated cure is **not** also needed (the Draft A standard, unchanged). A copy of any document the law
-  accepts as ID meets the branch; the photo condition (D1) binds the polls branch only. A stated sworn-statement
-  path in place of the ID → not branch (b) → BLANK `direction-only` (restriction side). A rule for first-time mail
-  voters only, or one that copies the federal first-time-voter duty → `direction-only`. A signature check on the
-  envelope → `adjacent` (scope line).
-- **(b) A mail-ballot rule on the request.** An ID number or copy required with the **application** for a mail
-  ballot meets branch (b) only when the law makes the ballot count only after that check: no ballot is issued, or
-  an issued ballot is not counted, until the ID on the request is verified. A request-ID rule whose failure still
-  lets the ballot be sent and counted on other checks, or one a sworn statement can replace → `direction-only`. A
-  request rule that also applies to the ballot is read on the ballot clause.
-- **Furthest act, 3/4.** A record that states photo ID with a sworn-statement path at the polls (3) **and** an ID
-  number or copy with each mail ballot (4) → 4. A record that states both branches of rung 4 → 4. A record that
-  states either branch of rung 4 **and** documentary proof of citizenship → 5 (each lower act stated). A mail-ballot
-  ID law that says nothing about the polls → 4; a strict photo-ID law that says nothing about mail ballots → 4.
-- **Synonyms to add:** "strict photo ID", "provisional ballot", "cure", "ID number on the return envelope",
-  "copy of ID with the ballot", "reasonable impediment" (for the 3/4 line), "photo ID required", "photo ID for every
-  voter", "government-issued photo ID", "which may include exceptions", "fallback not stated".
-
-## Draft H lines (ruled 2026-10-27; revision 5's text unchanged)
-Stage 3 for Draft H (`.planning/research/s3-prep-voting-rights/stage3-h/`, workspace root) kept every word voters see
-and changed only how rungs 3 and 4 are read, so that a plain photo-ID requirement with no stated fallback seats.
-- **Fallback not stated.** A record whose own text requires photo ID at the polls and states nothing about a voter
-  without one → 4. The record is coded on the instrument the person acted on. A sworn statement in an older statute
-  the record does not restate is not the person's act, so it does not move the record to 3.
-- **Printed text counts (H-Q4).** When the instrument reprints a section it amends, or itself states the path (for
-  example a notice the act prints: "you may still vote and have your vote counted by signing an affidavit of
-  reasonable impediment"), the path is stated → 3. A path in a section the instrument neither prints nor restates is
-  other law → not read in. A cross-reference to another law's challenged-voter procedure, not printed, is not a
-  stated sworn path (DH2; MA H.4359 Amendment 7 stays at 4).
-- **An amendment that sets the accepted-ID list (H-Q4).** A bill that sets which ID is accepted (for example
-  government-issued photo ID only, school IDs removed) states the photo condition and is read under rung 4 (a) on its
-  own printed text. The rung 2 line "a bill that amends an ID law without setting what ID is accepted → BLANK
-  `no-evidence`" stays for bills that set no list.
-- **A delegation of exceptions (H-Q3).** A requirement of photo ID for every voter that leaves details to later law
-  ("which may include exceptions", none named) states no escape → 4. An implementing law the person backs is coded
-  on its own text.
-- **Photo ID of mail voters as well.** A record that requires photo ID of every voter in person and by mail meets
-  branch (a) by its polls clause (and branch (b) when it requires a copy of a photo ID or an ID number with each mail
-  ballot) → 4. "All voters" with no channel named meets branch (a); nothing is inferred about mail.
-- **A rule for one group beside a photo-ID rule.** Citizenship documents asked only of registrants a records check
-  flags meet no rung (rung 5 needs them of every registrant or voter), do not trigger F-Q2 and do not make the record
-  `adjacent-chairs`. The record sits on its photo-ID rung.
-- **A person's records together (H-P1, reading B).** When a person's own affirmative records on the ballot-ID rule
-  include one that states a sworn-statement path open to any voter (3) and another that requires photo ID with no
-  path stated (4), the person sits at 3 whatever the dates: the silent record does not contradict the stated path.
-  H-P1 covers a **silent** photo-ID record only (DH3): a stated polls escape (3) beside a record that requires ID with
-  each mail ballot (4) → the person sits at 4, as "Furthest act, 3/4" reads one record.
-- **Own words (DH1).** Words that reject voting without photo ID (for example a questionnaire answer "Disagree" to
-  "People should be able to vote without photo identification") state the rung 4 act → 4. Such a seat rests on own
-  words alone and keeps the `statement-evidence` hold.
-
-## Topic-scoped readings (also listed in RULINGS.md "Topic-scoped readings")
-- **D3 — 3/4 line (furthest act).** A sworn-statement path open to any voter with a reasonable impediment keeps a law
-  at 3 even when it also states a cure; sworn statements only for named exemptions leave it at 4.
-- **C-Q4 — mail branch exemptions.** A mail-ballot law leaves rung 4 only if any voter who does not give the ID can
-  use a sworn statement instead; a statement limited to people never issued any of the listed numbers is a named
-  exemption.
-- **DC1 — request rule.** A mail-ballot request-ID rule whose failure still lets the ballot be sent and counted on
-  documents that are not the requested ID does not meet rung 4.
-- **H-P1, H-Q3, H-Q4 (Draft H, 2026-10-27).** A photo-ID requirement whose own text states no sworn-statement path
-  open to any voter sits at 4 (fallback not stated; exceptions left to later law, none named; an accepted-ID list read
-  on its printed text). A person with a stated-escape record at 3 and a silent photo-ID record at 4 sits at 3.
-
-## Hard cases
-- **Preemption is not the rule (codebook V2, H12).** A law that bars local ID rules → `adjacent`.
-- **Ballots, not voters; officials' checks.** Ballot design, counting, signature and database checks officials run →
-  `adjacent` (ruling Q5).
-- **Single-subject (codebook V4.1; ruling Q4).** An election bill is multi-subject only when another operative part is
-  evidence for a different served topic. Mail-voting, registration-access, list-maintenance and poll-watcher parts are
-  not. A ban on private funding of election offices is not campaign-finance evidence (census ruling Q1).
-- **A No vote** on any ID or proof-of-citizenship bill → BLANK `direction-only`.
-- **Registration rules that are not documentary proof** (ID number or database match at registration, a sworn
-  statement of citizenship) → BLANK `direction-only` (ruling Q6).
-- **A title does not govern** (codebook C38; ruling D1).
+- **Single-subject (codebook V4.1).** An election bill is `multi-subject` only when a part other than the ID part would be
+  on-question evidence for another topic served in the season being coded. Mail-voting, registration-access, list-maintenance and
+  poll-watcher parts are not. NC HB 958 (2025) is multi-subject (campaign finance; district maps).
+- **Higher-law duty.** State legislatures and Congress have more than 10 voting members, so only the 10%-No rule applies (gate
+  `near-unanimous`). A state provision that copies a federal duty is coded on its own text; a rule for first-time voters only meets
+  no rung.
+- **A title does not govern** (codebook C38). **Preemption is not the rule** (V2, H12): a law that bars local ID rules is
+  `adjacent`.
