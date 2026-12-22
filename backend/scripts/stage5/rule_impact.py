@@ -2,7 +2,8 @@
 the change is applied (Chris, 2026-12-12: "if a rule change has a lot of that ... might point us to an issue with our
 rules"). It reads votes and sponsorships only, never a model, so it is cheap to run on every rung change.
 
-usage: python3 -I scripts/stage5/rule_impact.py check  --stage5 <dir> --changes <tsv> --sides 1,2,3/4,5 [--topic <key>]
+usage: python3 -I scripts/stage5/rule_impact.py unsupported --stage5 <dir> --sides 1,2,3/4,5 [--topic <key>] [--store <dir>]
+       python3 -I scripts/stage5/rule_impact.py check  --stage5 <dir> --changes <tsv> --sides 1,2,3/4,5 [--topic <key>]
                                                        [--store <source store>] [--out <run.json>] [--log <tsv>]
                                                        [--row <bill>=<row json>]... [--uncoded <bill>]...
        python3 -I scripts/stage5/rule_impact.py verify --run <run.json>
@@ -28,11 +29,15 @@ check   For every person with a counted Yes act (yea, sponsor, author, signed; n
           new-seats    blanks would seat                                         (>= NEW_SEATS_MAX)
           gated        most Yes acts on the bill are near-unanimous (gated): the bill does not separate stances
                                                                                  (>= GATED_SHARE of them)
+          closed-seat  a person left out as closed or dropped holds a saved placement the change moves or takes away
+                                                                                 (any)
           control      the plain rule's seat BEFORE the change matches the code on file for too few people, so the
                        predictions cannot be trusted                             (< CONTROL_MIN)
         A sponsorship (sponsor, author) of a bill whose every vote finding on the topic is gated near-unanimous is
         gated like the vote (stage5.sponsorship-near-unanimous; a bill with no vote finding is not), and a person every
-        <stage5>/<xx>/scope.tsv marks drop or close (lost or left) is left out and counted (lesson 2026-12-16 5-3).
+        <stage5>/<xx>/scope.tsv marks drop or close (lost or left) is left out and counted (lesson 2026-12-16 5-3). Their
+        saved placement still shows, so it is read apart: `closed-seat` names each one that changes (2026-12-22, gun
+        policy: two placements lost their only support and the check said nothing moved). They are never in `people`.
         A mismatch on one person is not an error in the code: own words, the licence rule, ruling D and per_vote
         readings decide some seats. Those people are listed to be read by hand. The plain rule never applies those
         exceptions, so `two-sided` may name a record the licence rule keeps seated: read each one. A backer of a
@@ -41,6 +46,10 @@ check   For every person with a counted Yes act (yea, sponsor, author, signed; n
         store has no findings file or none on the topic (a run that read nothing would report "no sign"). --out saves
         the run for `verify`, making its folder; --log appends one row per run (date, topic, changes, people, control,
         signs, run file).
+unsupported  The net under every rung change, run after the re-code round and before a topic opens: each saved placement
+        that rests on the record (evidence_basis own-words and per_vote backers are skipped) with no counted Yes act on its
+        own side in today's tables, closed people included. A person with a counted act on a bill no table holds is
+        counted as CANNOT TELL, never as supported. Exit 0 none, 1 at least one (each printed), 2 no placement read.
 verify  The learning measurement, run after the re-code round: for each person the run named, is the code on file
         now the seat the run predicted? Exit 0 when every prediction outside the control mismatches held, 1 when one
         did not (each printed). Each miss is a step lesson for the check (reference/rule-impact.md).
@@ -54,7 +63,7 @@ from _args import opt, opts
 import bill_table
 from _against import act_for_bill
 
-USAGE = 'rule_impact.py check|verify (see the file header)'
+USAGE = 'rule_impact.py check|unsupported|verify (see the file header)'
 YES = bill_table.YES
 MOVES_MAX, MOVES_SHARE = 10, 0.25
 OTHER_SIDE_SHARE = 0.25
@@ -151,17 +160,20 @@ def impact(rows, changes, sides, findings, S, topic, uncoded=frozenset()):
     rung = lambda b: changes[b] if b in changes else rows[b][0].get('rung')
     people, backers, gated = [], {b: [] for b in changes}, {b: [0, 0] for b in changes}
     on_topic, dropped, sg = 0, out_of_scope(S), sponsor_gated(findings, topic)
-    left_out = 0
+    left_out, closed = 0, []
     for pid, fs in findings:
-        if pid in dropped: left_out += 1; on_topic += len(fs); continue
+        shut = pid in dropped; on_topic += len(fs)
+        if shut:
+            left_out += 1
+            if not isinstance(code_on_file(S, pid), int): continue   # nothing saved that shows
         counted = set()
         for f in fs:
-            b = f.get('instrument_id'); on_topic += 1
+            b = f.get('instrument_id')
             a = act_for_bill({**f, 'act': (f.get('act') or '').lower()}) or ''
             if b not in rows or a not in YES: continue
-            if b in changes: gated[b][1] += 1
+            if b in changes and not shut: gated[b][1] += 1
             if bill_table.gated(f, topic) or (a in SPONSOR_ACTS and b in sg):
-                if b in changes: gated[b][0] += 1
+                if b in changes and not shut: gated[b][0] += 1
                 continue
             counted.add(b)
         hit = sorted(counted & set(changes))
@@ -173,6 +185,7 @@ def impact(rows, changes, sides, findings, S, topic, uncoded=frozenset()):
         p = {'pid': pid, 'changed': hit, 'acts': {b: rows[b][0].get('rung') for b in sorted(counted)}, 'code': code,
              'before': before, 'after': after, 'control_ok': agrees(before, code) and not per_vote, 'per_vote': per_vote,
              'by_hand': per_vote or code is None}
+        if shut: closed.append(p); continue
         people.append(p)
         for b in hit: backers[b].append(p)
 
@@ -181,7 +194,7 @@ def impact(rows, changes, sides, findings, S, topic, uncoded=frozenset()):
         if p['after'] == 'two-sided': return 'two-sided'
         if p['before'] in ('blank', 'two-sided'): return 'new-seat' if p['after'] not in ('blank', 'two-sided') else 'same'
         return 'moves'
-    for p in people: p['kind'] = kind(p)
+    for p in people + closed: p['kind'] = kind(p)
 
     side_of = lambda r: 0 if r in sides[0] else 1 if r in sides[1] else None
     signs, lines = [], []
@@ -204,6 +217,8 @@ def impact(rows, changes, sides, findings, S, topic, uncoded=frozenset()):
             signs.append(('seats-move', f'{b}: {len(moved)} seat(s) change rung or are lost', moved))
     two = [p for p in people if p['kind'] == 'two-sided']
     if two: signs.append(('two-sided', f'{len(two)} record(s) turn two-sided', two))
+    shut = [p for p in closed if p['kind'] != 'same']
+    if shut: signs.append(('closed-seat', f'{len(shut)} closed or dropped people hold a saved placement this changes', shut))
     new_seats = [p for p in people if p['kind'] == 'new-seat']
     if len(new_seats) >= NEW_SEATS_MAX: signs.append(('new-seats', f'{len(new_seats)} blank(s) would seat', new_seats))
     return {'signs': [{'kind': n, 'text': w, 'pids': [p['pid'] for p in who], 'who': who} for n, w, who in signs],
@@ -275,6 +290,36 @@ def check():
     sys.exit(1 if signs else 0)
 
 
+def unsupported():
+    S = opt('--stage5', required=True, usage=USAGE); sides = parse_sides(opt('--sides', required=True, usage=USAGE))
+    rows = load_rows(S)
+    if not rows: die(f'no bill-table-xx.json in {S}')
+    topic = opt('--topic') or next((k for _, k in rows.values() if k), None)
+    if not topic: die('no topic: the bill table has no topic_key; pass --topic')
+    try: findings = load_findings(opt('--store', bill_table.STORE), topic)
+    except NoVerdict as e: die(str(e))
+    dropped, sg, read, bad = out_of_scope(S), sponsor_gated(findings, topic), 0, []
+    unknown = 0
+    for pid, fs in findings:
+        code = code_on_file(S, pid)
+        if not isinstance(code, int): continue
+        if (json.load(open(os.path.join(S, 'codes', f'{pid}.json'))).get('evidence_basis') or 'record') != 'record': continue
+        read += 1; side = sides[0] if code in sides[0] else sides[1]; ok = untabled = False
+        for f in fs:
+            b, a = f.get('instrument_id'), act_for_bill({**f, 'act': (f.get('act') or '').lower()}) or ''
+            if a not in YES or bill_table.gated(f, topic) or (a in SPONSOR_ACTS and b in sg): continue
+            if b not in rows: untabled = True; continue
+            if rows[b][0].get('per_vote') or rows[b][0].get('rung') in side: ok = True; break
+        if ok: continue
+        if untabled: unknown += 1   # a counted act on a bill no table holds: this check cannot say
+        else: bad.append((pid, code))
+    if not read: die(f'no record placement read in {S}/codes: a run that read nothing is not a pass')
+    print(f'{len(bad)} of {read} record placement(s) read have no counted act on their side'
+          + (f'; CANNOT TELL for {unknown}: a counted act is on a bill in no table' if unknown else ''))
+    for pid, code in bad: print(f'  {pid} code {code}' + ('  (closed)' if pid in dropped else ''))
+    sys.exit(1 if bad else 0)
+
+
 def verify():
     path = opt('--run', required=True, usage=USAGE); run = json.load(open(path)); since = os.path.getmtime(path)
     S = run['stage5']; checked, misses, rows = 0, [], load_rows(S)
@@ -302,6 +347,7 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     try:
         if cmd == 'check': check()
+        elif cmd == 'unsupported': unsupported()
         elif cmd == 'verify': verify()
         else: die(f'usage: {USAGE}')
     except Exception:   # a crash must not exit 1, which means "warning signs found"

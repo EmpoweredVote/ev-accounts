@@ -32,6 +32,7 @@ changed no seat. Rung review 2 (2026-11-21) had found the same way that one word
 | `seats-move` | seats change rung or are lost | 10 seats, or a quarter of the bill's seated backers |
 | `other-side` | the bill's seated backers sit on the other side of its new rung: the bill may not measure what the rung says | a quarter of them |
 | `new-seats` | blanks would seat: the rule may be too broad | 10 |
+| `closed-seat` | a person marked closed or dropped (`scope.tsv`) holds a saved placement the change moves or takes away. Their placement still shows, so re-code them too | any |
 | `gated` | most Yes acts on the bill are near-unanimous: it does not separate stances | half |
 | `control` | the plain rule matches too few codes on file, so its predictions cannot be trusted | below 85% |
 
@@ -52,7 +53,15 @@ are coder errors or unclear.
 2. Re-code the people in `run.json`'s `people` whose changed bills were applied (`run_state.py --round <name> --ids`).
    Not `bill_table.py affected`: it is for bills that joined late, reads only today's rungs, and misses everyone a
    bill that lost its rung used to seat.
-3. **The learning step.** After the re-code, run:
+3. **Look for placements left with no support** (2026-12-22, gun policy: two senators stayed at rung 3 on a bill that no
+   longer had a rung, while the check said nothing moved):
+   - `python3 -I scripts/stage5/rule_impact.py unsupported --stage5 <stage5> --sides <profile sides>` after the re-code,
+     and again before a topic opens. Read each person it names.
+   - Search the reasoning saved in the draft season for each changed bill's name. Everyone who still leans on the bill gets
+     new words, even when the rung stands. A list made from the impact run alone is not enough: it holds only the people
+     the run looked at.
+   - Say how many people were looked at and how many were left out. Never report "nobody moves" when anyone was left out.
+4. **The learning step.** After the re-code, run:
 
    ```
    python3 -I scripts/stage5/rule_impact.py verify --run <run.json>
@@ -70,6 +79,8 @@ are coder errors or unclear.
    npm run lessons -- add --topic <key> --stage 5 --what "<what happened, with the counts>" --change "<the threshold or rule to change>"
    ```
 
-4. The lessons review turns a lesson seen in two runs into one pull request that changes `rule_impact.py` (a
+5. The lessons review turns a lesson seen in two runs into one pull request that changes `rule_impact.py` (a
    threshold, or a rule the plain seat should model) or this page, and says why. Never change a threshold without a
    lesson behind it.
+   A wrong result that reached the saved data does not wait for a second run: see the review rule in
+   [lessons-and-scorecard.md](lessons-and-scorecard.md).

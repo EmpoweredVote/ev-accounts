@@ -12094,6 +12094,53 @@ def rule_impact_gates_a_sponsorship_of_a_near_unanimous_bill_and_leaves_out_drop
 
 
 @check
+def rule_impact_names_a_closed_person_whose_saved_placement_changes(t):
+    """2026-12-22, gun policy: two people a scope.tsv marked close held a rung 3 placement resting on one bill. The bill lost
+    its rung, the check left them out, and it reported that nothing moved. A left-out person with a saved placement is read:
+    `cl` (only support gone) and `tw` (two-sided before, rung 4 after) are named; `cs` (another rung 3 act) and `cb` (closed,
+    a blank on file) are not. None of them joins `people` or the control."""
+    people = {'cl': [('XX-HB-1-2025', 'yea', 'none')], 'cs': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')],
+              'tw': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-3-2025', 'sponsor', 'none')], 'cb': [('XX-HB-1-2025', 'yea', 'none')],
+              'k': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-2-2025', 'yea', 'none')]}
+    S = impact_fixture(t, people, {'XX-HB-1-2025': 3, 'XX-HB-2-2025': 3, 'XX-HB-3-2025': 4}, {'cl': 3, 'cs': 3, 'tw': 3, 'cb': 'doesnt-fit', 'k': 3})
+    os.makedirs(f'{t}/s5/xx')
+    open(f'{t}/s5/xx/scope.tsv', 'w').write('politician_id\tname\toffice\tkind\tresult\tdecision\twhy\n'
+                                           + ''.join(f'{i}\tN\to\tsitting\tr\tclose\tw\n' for i in ('cl', 'cs', 'tw', 'cb')))
+    p = impact(t, S, {'XX-HB-1-2025': 'none'}, '--out', f'{t}/run.json')
+    assert p.returncode == 1 and '[closed-seat] 2 closed or dropped people hold a saved placement this changes' in p.stdout, p.stdout
+    assert 'cl code 3 plain 3 -> blank' in p.stdout and 'tw code 3 plain two-sided -> 4' in p.stdout, p.stdout
+    run_ = json.load(open(f'{t}/run.json'))
+    assert [x['pid'] for x in run_['people']] == ['k'] and [x for x in run_['signs'] if x['sign'] == 'closed-seat'][0]['people'] == ['cl', 'tw'], run_
+    assert 'matches the code on file for 1/1' in p.stdout and '4 people left out (scope.tsv drop or close)' in p.stdout, p.stdout
+    q = impact(t, S, {'XX-HB-2-2025': 'none'})   # cs keeps HB-1: nobody moves, so the sign is quiet
+    assert q.returncode == 0 and 'closed-seat' not in q.stdout, q.stdout
+
+
+@check
+def rule_impact_unsupported_lists_a_placement_no_counted_act_supports(t):
+    """The net under every rung change: a saved placement resting on the record, with no counted Yes act on its own side in
+    today's tables, is listed (exit 1), closed or not. Own-words placements and a per_vote bill's backers are not. A run that
+    reads no placement is exit 2, never a pass."""
+    people = {'a': [('XX-HB-1-2025', 'yea', 'none')], 'b': [('XX-HB-2-2025', 'yea', 'none')], 'c': [('XX-HB-1-2025', 'yea', 'none')],
+              'w': [('XX-HB-1-2025', 'yea', 'none')], 'o': [('XX-HB-3-2025', 'sponsor', 'none')],
+              'u': [('XX-HB-1-2025', 'yea', 'none'), ('XX-HB-9-2025', 'yea', 'none')]}
+    S = impact_fixture(t, people, {'XX-HB-1-2025': None, 'XX-HB-2-2025': 3, 'XX-HB-3-2025': 4, 'XX-HB-9-2025': 3}, {'a': 3, 'b': 3, 'c': 3, 'w': 3, 'o': 3, 'u': 3})
+    T = json.load(open(f'{t}/s5/bill-table-xx.json')); del T['bills']['XX-HB-9-2025']; json.dump(T, open(f'{t}/s5/bill-table-xx.json', 'w'))   # u: a bill in no table
+    os.makedirs(f'{t}/s5/xx')
+    open(f'{t}/s5/xx/scope.tsv', 'w').write('politician_id\tname\toffice\tkind\tresult\tdecision\twhy\nc\tC\to\tsitting\tr\tclose\tw\n')
+    json.dump({'politician_id': 'w', 'outcome': 'seated', 'value': 3, 'evidence_basis': 'own-words'}, open(f'{t}/s5/codes/w.json', 'w'))
+    go = lambda: run('rule_impact.py', 'unsupported', '--stage5', f'{t}/s5', '--store', S, '--sides', '1,2,3/4,5', ok=False)
+    p = go()
+    assert p.returncode == 1 and '3 of 5 record placement(s) read have no counted act on their side; CANNOT TELL for 1' in p.stdout, p.stdout + p.stderr
+    assert all(f'  {i} code 3' in p.stdout for i in ('a', 'c', 'o')) and '  b code' not in p.stdout and '  w code' not in p.stdout and '  u code' not in p.stdout, p.stdout
+    T = json.load(open(f'{t}/s5/bill-table-xx.json')); T['bills']['XX-HB-1-2025']['per_vote'] = {'rungs': [3, None]}; T['bills']['XX-HB-3-2025']['rung'] = 2
+    json.dump(T, open(f'{t}/s5/bill-table-xx.json', 'w'))
+    q = go(); assert q.returncode == 0 and '0 of 5' in q.stdout, q.stdout + q.stderr
+    for i in 'abcwou': os.remove(f'{t}/s5/codes/{i}.json')
+    r = go(); assert r.returncode == 2 and 'no record placement' in r.stderr, r.stdout + r.stderr
+
+
+@check
 def rule_impact_row_override_changes_before(t):
     """Decision checker spec 5.1: the replay gives the bill its pre-stop-1 row (--row) in place of the live one, so
     "before" is the table author's guess, not Chris's answer."""
