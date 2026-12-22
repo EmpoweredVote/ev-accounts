@@ -101,8 +101,8 @@ python3 -I scripts/stage5/run_recipe.py <batch> [--from N] [--to 12]
 
 Stops at an agent or hand step (exit 10, with the `--from` to resume). Then the desk runs `desk.py write --profile $P
 --state xx --auto` (check, write, verify, read back, approve); exit 4 is a held batch on the list.
-Last, `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`: placements cite a source, blanks say the person
-was researched (STAGE5.md step 16). A topic's first write: STAGE5.md "A topic's first write".
+Last, `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`: exit 1 means section 7b
+(position summaries) is still owed for people whose evidence fits no rung (STAGE5.md step 16). A topic's first write: STAGE5.md "A topic's first write".
 
 ## Checks and commit
 

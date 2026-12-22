@@ -1,13 +1,14 @@
 /**
  * check-explained — after a write, does everyone researched on a topic have what a reader needs? (STAGE5 step 7.16;
- * Chris Andrews, 2026-12-22: a placement cites its source; a blank says the person was researched, and needs no source.)
+ * Chris Andrews, 2026-12-22: a blank with evidence says what the evidence is, why it fits no rung, and cites it; a blank
+ * with no evidence says the person was researched.)
  *
  *   npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key> [--list]
  *
  * Reads the draft season only, and writes nothing.
  *   seated      an answer, an explanation and at least one source
- *   doesnt-fit  an explanation (politician_context) or a passage of their own words. With neither, the profile shows
- *               nothing at all, so nobody can tell the person was researched
+ *   doesnt-fit  an explanation with at least one source (section 7b writes it), or a passage of their own words, which
+ *               carries its source. With neither, the profile shows nothing at all
  *   no-stance   nothing more: the profile prints "We researched <name> and found no public stance" from the outcome
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
@@ -24,7 +25,11 @@ export function missing(r: ExplainedRow): string | null {
     if (!r.has_explanation) return 'seated: no explanation';
     return r.sources > 0 ? null : 'seated: no source';
   }
-  if (r.outcome === 'doesnt-fit') return r.has_explanation || r.passages > 0 ? null : 'doesnt-fit: nothing says they were researched';
+  if (r.outcome === 'doesnt-fit') {
+    if (r.passages > 0) return null;
+    if (!r.has_explanation) return 'doesnt-fit: no explanation of the evidence (section 7b)';
+    return r.sources > 0 ? null : 'doesnt-fit: an explanation with no source';
+  }
   return r.outcome === 'no-stance' ? null : `unknown outcome ${r.outcome}`;
 }
 

@@ -11,11 +11,12 @@ describe('check-explained', () => {
     expect(missing(row({ has_explanation: false }))).toMatch(/no explanation/);
     expect(missing(row({ has_answer: false }))).toMatch(/no answer row/);
   });
-  it('a blank needs an explanation or their own words, and no source', () => {
-    const blank = { outcome: 'doesnt-fit', has_answer: false, sources: 0 };
+  it('a blank with evidence needs an explanation and a source, or their own words', () => {
+    const blank = { outcome: 'doesnt-fit', has_answer: false };
     expect(missing(row(blank))).toBeNull();
-    expect(missing(row({ ...blank, has_explanation: false, passages: 1 }))).toBeNull();
-    expect(missing(row({ ...blank, has_explanation: false }))).toMatch(/nothing says they were researched/);
+    expect(missing(row({ ...blank, sources: 0 }))).toMatch(/no source/);
+    expect(missing(row({ ...blank, has_explanation: false, sources: 0 }))).toMatch(/no explanation/);
+    expect(missing(row({ ...blank, has_explanation: false, sources: 0, passages: 1 }))).toBeNull();
   });
   it('no-stance is explained by the outcome itself; an unknown outcome is never a pass', () => {
     expect(missing(row({ outcome: 'no-stance', has_answer: false, has_explanation: false, sources: 0 }))).toBeNull();

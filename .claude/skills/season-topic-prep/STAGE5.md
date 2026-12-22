@@ -60,9 +60,11 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   enforces it). After it passes, each batch is written and approved when its check sets hold (`auto_yes.py`, ruling
   `process.draft-writes-free`), one batch at a time; what does not hold goes on the list (SKILL.md "The list").
 - `--season draft` on every step. Stage 5 never researches or writes the open season.
-- 🔴 **Everyone researched is explained** (Chris Andrews, 2026-12-22). A placement cites its source. A blank says the
-  person was researched and why no rung fits; it needs no source link. Save both **when the person is coded**: a
-  `doesnt-fit` code still names the finding that was read, or the write refuses it. Step 16 checks the result.
+- 🔴 **Everyone researched is explained** (Chris Andrews, 2026-12-22). There are two kinds of blank, and they
+  must not read alike. **No evidence** (`no-stance`): we researched the person and found nothing on the topic; no source
+  needed. **Evidence that fits no rung** (`doesnt-fit`): say what the evidence is, why it does not place them (direction
+  only, a related question, a bill with other topics, between two rungs), and cite it. A placement cites its source too.
+  Save the reason and the finding **when the person is coded**; section 7b turns them into the text voters see.
 - **Search each person once per topic per season.** Everyone on the roster gets an own-words search, including
   people a vote on file already places: a vote saves the record search, not the own-words search.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
@@ -823,9 +825,10 @@ seat (one full name per line) while the topic's blind check (section 8) has not 
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
 
 **16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
-Exit 1 lists who lacks an answer, an explanation or (for a placement) a source. A `doesnt-fit` person with neither a
-summary nor a quoted passage shows **nothing** on the profile: section 7b fills it. A topic is not finished before this
-exits 0. On its first run (2026-12-22) it found 568 such blanks on gun-policy and 1,206 on voting-rights.
+Exit 1 lists who lacks an answer, an explanation or a source. A `doesnt-fit` person with neither a summary nor a quoted
+passage shows **nothing** on the profile. 🔴 **So section 7b is a required step for every `doesnt-fit` person**, not an
+extra: a topic is not finished before this exits 0. Nothing in the run order started 7b, so by 2026-12-22 only 144 of
+898 such people on gun-policy and 90 of 1,659 on voting-rights had been through it, though each had a reason on file.
 
 **A topic's first write, and any hand-made write package** (ranked-choice-voting, 2026-12-22: the rehearsal passed and
 the first real state still stopped four times):
