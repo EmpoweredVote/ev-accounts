@@ -147,6 +147,10 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - **Ruling 2, no direction marker, no compass effect:** no label, badge or half-filled spoke shows a direction; the
   summary's words carry it: "We haven't built a way to show a direction and I don't think we want to right now."
   A person with no rung keeps an empty spoke, and a summary never counts in a voter's match.
+  - **Amended 2026-12-22 (Chris Andrews):** a blank with evidence says "what evidence we have and that it fits no rung
+    or is a direction only or something like that and give a brief explanation and sources". So a `doesnt-fit` summary
+    ends with one plain sentence on why the evidence does not place the person. A blank with no evidence only says we
+    looked. Before this the writer was told not to explain a missing position.
 - **Ruling 3, a second opinion until the runner retires it:** no blind check and no human review ("No time to do a
   blind check"). Instead every summary the Claude check passes is also checked by one GPT and one Gemini model
   through OpenCode, and any failed sentence holds the summary. The runner retires the second opinion: "Just until we
