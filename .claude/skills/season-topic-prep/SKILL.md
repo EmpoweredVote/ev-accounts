@@ -82,6 +82,7 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 | Source path (instead of Stages 1–4) | [reference/source-path.md](reference/source-path.md) | a wording problem after draft rows exist |
 | 0 census, with a gate pre-screen | [reference/stage0-census.md](reference/stage0-census.md) | an unsettled ruling |
 | 1 frozen test set; 2 blind drafts | [reference/stage1-2-test-set-and-drafts.md](reference/stage1-2-test-set-and-drafts.md) | an unsettled judgment call; an open question |
+| Before the owner sees a new or changed rung: the wording test on clean readers | [reference/ladder-wording-test.md](reference/ladder-wording-test.md) | the ladder wording |
 | 3 seatability test and adversarial check | [reference/stage3-seatability.md](reference/stage3-seatability.md) | no draft passes every bar; an unsettled ruling or dispute |
 | Before any bill-table rung change (a ruling, a rung review, a reader or desk finding): the impact check, then its learning step after the re-code | [reference/rule-impact.md](reference/rule-impact.md) | each warning sign, before the change is applied |
 | A head session planning work in chunks for subagents (a charter from the owner) | [reference/head-session.md](reference/head-session.md) | the charter's own list only |

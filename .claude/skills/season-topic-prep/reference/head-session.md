@@ -22,6 +22,9 @@ things that were built (trail D128).
 - Run chunks in parallel only when they touch different files.
 - State a token estimate before each chunk and the actual after it, in tokens, never in dollars. Base the estimate
   on the last run's tokens per unit.
+- Start evidence collectors two at a time and read the token count after each pair. Six started at once on 2026-12-22
+  passed their stop by 95,000 tokens, because a stop cannot act on work already running. The first lines of every
+  collector brief are the fetch rules: one known document at a time, no loops over a portal, robots respected.
 - Before a model wave, write its retry file and size the wave to the usage window. On 2026-12-16, 104 of 502 reader
   jobs hit the 5-hour limit.
 
