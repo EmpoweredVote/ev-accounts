@@ -65,6 +65,11 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   needed. **Evidence that fits no rung** (`doesnt-fit`): say what the evidence is, why it does not place them (direction
   only, a related question, a bill with other topics, between two rungs), and cite it. A placement cites its source too.
   Save the reason and the finding **when the person is coded**; section 7b turns them into the text voters see.
+- 🔴 **A No vote is evidence.** The census counts Yes votes, so it says nothing about the members who only ever voted No.
+  List every current official with **any** linked vote or sponsorship on a counted instrument who has no code, and code
+  them `doesnt-fit` (class `nay-only`, tag `direction-only`) before anyone is called `no-stance`. On ranked-choice-voting
+  464 people were about to read as "we found nothing" while we held their No votes. Check each No against the saved
+  official page. On a motion to accept a report **against** a bill, a No keeps the bill alive: say so in those words.
 - **Search each person once per topic per season.** Everyone on the roster gets an own-words search, including
   people a vote on file already places: a vote saves the record search, not the own-words search.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
@@ -876,6 +881,14 @@ summaries". Everything is written to the **draft** season; voters see it when th
 
 Run from `backend/` with `--profile <stage5>/topic-profile.json`. `<batch>` is a name such as `tx-01`. Each step
 leaves files in `<stage5>/summaries/<batch>/`.
+
+**When many people did the same thing** (ranked-choice-voting, 2026-12-22: 607 blanks, 41 bills), a script may write the
+draft from one sentence per bill that a person has read against the bill's text, with the name, year and citations filled
+in from the findings. The lint and both checks still run on **every** person. Several checker files may go in one
+tool-less call, with different neighbours in the two passes, and with the rules and shared bill texts printed once. Before
+trusting a call shape, run it on about 20 summaries with planted errors (a flipped side, a wrong year, "let" turned into
+"require", a reach the bill does not have): both checks must fail every one. Store the clause that proves each piece of
+the sentence: a true sentence fails when the stored excerpt leaves its clause out.
 
 | # | Step | Command or agent | Leaves |
 |---|---|---|---|

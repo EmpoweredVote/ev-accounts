@@ -72,6 +72,7 @@ describe('lintSummary', () => {
   });
   it('reads a middle initial as part of a name, not a sentence end', () => {
     expect(lintSummary(led('Danica A. Roem voted for A.', 'Richard H. Stuart voted for B.'), ctx(fs))).toEqual([]);
+    expect(lintSummary(led('J.D. Diggs voted for A.', 'Bob voted for B.'), ctx(fs))).toEqual([]);
     expect(lintSummary(led('He voted for it. She voted for B.'), ctx(fs)).join()).toMatch(/more than one sentence/);
   });
   it('refuses the word rung and a rung number', () => {

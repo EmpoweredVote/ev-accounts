@@ -132,7 +132,7 @@ function holdsMoreThanOneSentence(text: string): boolean {
   let m: RegExpExecArray | null;
   while ((m = re.exec(text))) {
     const raw = /(\S+)$/.exec(text.slice(0, m.index + m[0].length))?.[1] ?? '';
-    if (/^[A-Z]\.$/.test(raw)) continue; // a middle initial ("Danica A. Roem"), not a sentence end
+    if (/^(?:[A-Z]\.)+$/.test(raw)) continue; // initials ("Danica A. Roem", "J.D. Diggs"), not a sentence end
     if (!ABBREVIATIONS.has(raw.toLowerCase())) return true;
   }
   return false;
