@@ -29,8 +29,11 @@ Write `exam.json` (pass marks and expected answers) before any reader runs. Use 
    6 readers. For each rung, one opinion limits the act to some of the people covered (younger grades, one place).
 3. **Odd words:** any word read twice, and any answer unfair to the people who would pick it.
 
-Never re-score a run. Write down how many versions were tried: many tries make a chance pass more likely. After three
-versions, take the numbers to the owner, with a real decision beside each rung, and let the owner decide.
+Never re-score a run. **Try as many versions as the ladder needs** (Chris Andrews, 2026-12-22: "we should go through as
+many versions as is needed, we just want to give explanations for our changes"). For each version write in `exam.json`
+its number, the one thing that changed, and which reader answers led to the change. Many tries make a chance pass more
+likely, so a version is done only when it passes **two** exams run on different readers with different opinions. Show
+the owner the final wording with the list of versions and the reasons.
 
 ## Then real records
 Three clean readers place a held-back set of real records on the rungs, names and places removed. Report **the share
