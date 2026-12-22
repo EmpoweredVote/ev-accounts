@@ -904,9 +904,11 @@ the sentence: a true sentence fails when the stored excerpt leaves its clause ou
 
 - **Step 3** sends a draft that fails the lint (a missing citation, an unknown finding id, a rung word, a party
   word) to `lint-refused.jsonl`. It never reaches a checker. A refused person, or one a checker failed, may be
-  rewritten once: put the new draft in `drafts/rewrite-<anything>.json` and run step 3 again. A clean rewrite
-  replaces that person's earlier draft (step 3 prints each replacement); a second rewrite for one person is refused.
-  A second failure leaves the person with today's display. Files are named by `politician_id`, so a rewrite changes
+  rewritten: put the new draft in `drafts/rewrite-<anything>.json` and run step 3 again. A clean rewrite
+  replaces that person's earlier draft (step 3 prints each replacement). A second or later rewrite for one person
+  needs a good reason: a line in `drafts/rewrite-reasons.jsonl` (`file`, `politician_id`, `reason`) that names what
+  was wrong and what changed, or step 3 refuses it. Trying again in the hope of a different verdict is not a reason.
+  A person whose summary still fails keeps today's display. Files are named by `politician_id`, so a rewrite changes
   only that person's `checker/` file and sha256; run both step 4 checkers for that person alone (they overwrite only
   that person's two `claude-checks/` files).
 - **What the checker prompt holds** (`checkerPrompt()` in `summary-inputs.ts`). Each sentence is followed by the findings

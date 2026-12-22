@@ -6,7 +6,9 @@
  *
  * Reads `<stage5>/summaries/<batch>/people.json` and every `drafts/*.json` (one SummaryDraft or an array of them).
  * A draft in a file named `drafts/rewrite-*.json` is a marked rewrite: it is read after every other draft and, when
- * clean, replaces that person's earlier draft (once per person; a second rewrite is refused). Every replacement is
+ * clean, replaces that person's earlier draft. A second or later rewrite for one person needs a written reason:
+ * a line in `drafts/rewrite-reasons.jsonl`, `{ "file": "rewrite-2.json", "politician_id": "...", "reason": "..." }`.
+ * Without one it is refused and the earlier rewrite is kept (Chris Andrews, 2026-12-22). Every replacement is
  * printed. Writes, beside them:
  *   summaries.jsonl     { politician_id, topic_key, text, sha256, sources, cites, sentences, code_outcome, code_value,
  *                       code_sha256 } per clean draft (cites: one id list per sentence; code_*: the code file the
@@ -46,6 +48,19 @@ export function readCodeRecord(path: string): CodeRecord | { error: string } {
   };
 }
 
+/** `file|politician_id` of every rewrite that carries a written reason. A line that is not JSON, or has a blank reason, counts for nothing. */
+export function readRewriteReasons(draftsDir: string): Set<string> {
+  const path = join(draftsDir, 'rewrite-reasons.jsonl');
+  const out = new Set<string>();
+  if (!existsSync(path)) return out;
+  for (const line of readFileSync(path, 'utf8').split('\n')) {
+    let j: { file?: unknown; politician_id?: unknown; reason?: unknown };
+    try { j = JSON.parse(line); } catch { continue; }
+    if (typeof j?.reason === 'string' && j.reason.trim()) out.add(`${String(j.file)}|${String(j.politician_id)}`);
+  }
+  return out;
+}
+
 export interface AssembleResult { drafted: number; lintedOut: number; toCheck: number; replaced: string[] }
 
 export function assemble(o: { profile: Profile; batch: string; store?: string }): AssembleResult {
@@ -70,6 +85,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   const hasBillText = (id: string) => !!subjects.get(id)?.length || !!instrumentTexts(store, index, [id]).get(id)?.operative_text?.trim();
   const clean = new Map<string, { draft: SummaryDraft; text: string; sources: string[]; sha256: string; cites: string[][]; sentences: string[]; findings: Finding[]; code: CodeRecord }>();
   const rewritten = new Set<string>();
+  const reasons = readRewriteReasons(draftsDir);
   const replaced: string[] = [];
   let drafted = 0;
   for (const file of files) {
@@ -87,9 +103,11 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
       if (!person) { refuse(file, draft, ['politician is not in people.json for this batch']); continue; }
       if (draft.topic_key !== profile.topic_key) { refuse(file, draft, [`draft is for ${draft.topic_key}, not ${profile.topic_key}`]); continue; }
       const rewrite = isRewrite(file);
-      if (rewrite && rewritten.has(draft.politician_id)) { refuse(file, draft, ['more than one rewrite for this person; the first rewrite was kept']); continue; }
+      if (rewrite && rewritten.has(draft.politician_id) && !reasons.has(`${file}|${draft.politician_id}`)) {
+        refuse(file, draft, ['more than one rewrite for this person and no reason in drafts/rewrite-reasons.jsonl; the earlier rewrite was kept']); continue;
+      }
       if (!rewrite && clean.has(draft.politician_id)) { refuse(file, draft, ['more than one draft for this person; the first one was kept']); continue; }
-      // A rewrite is used up when it is read, clean or not: the recipe allows one.
+      // A rewrite counts when it is read, clean or not: the next one needs a reason.
       if (rewrite) rewritten.add(draft.politician_id);
       let pf: ReturnType<typeof readPersonFindings>;
       try { pf = readPersonFindings(store, draft.politician_id); } catch (e) { refuse(file, draft, [`findings file is unreadable: ${(e as Error).message.slice(0, 120)}`]); continue; }

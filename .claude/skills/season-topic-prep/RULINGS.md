@@ -670,7 +670,12 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   that fix".
 - **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
   passed summaries were refused for having no context row.
-
+- **Ruling 10, more than one rewrite, with a good reason:** "we can have more than one rewrite, we just need a good
+  reason for it". A second or later rewrite is allowed when the reason is written down: what was wrong, and what
+  changed. A new try with no change of cause is not a reason. Both checks still run on the new text, and the bar
+  does not move. Before this a person had one rewrite.
+- **Date and source:** 2026-12-22, Chris Andrews, in conversation, after ranked-choice batch `rcv-bills-01`, where a
+  script read the "V" in "Sam C. Mims, V" as the surname and a near-unanimous reason was given to the one No voter.
 ### A vote to concur in the other chamber's passage is a vote on the bill
 - **Ruling:** a floor vote "to Concur" counts as a vote on the bill only when the record says what it concurs in is
   the other chamber's passage to be engrossed (as amended or not). A concurrence in anything else (an indefinite
