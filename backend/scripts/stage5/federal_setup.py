@@ -44,6 +44,8 @@ def remaining():
     done = done_ids(opt('--done', required=True, usage=USAGE))
     left = [r for r in rows if r['politician_id'] not in done]
     if not rows: raise SystemExit('the roster has no level-federal row')
+    for o in ('--out-roster', '--out-ids'):  # a new topic has no batches/ folder yet
+        os.makedirs(os.path.dirname(os.path.abspath(opt(o, required=True, usage=USAGE))), exist_ok=True)
     with open(opt('--out-roster', required=True, usage=USAGE), 'w', newline='') as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()), delimiter='\t'); w.writeheader(); w.writerows(left)
     open(opt('--out-ids', required=True, usage=USAGE), 'w').write(''.join(r['politician_id'] + '\n' for r in left))
