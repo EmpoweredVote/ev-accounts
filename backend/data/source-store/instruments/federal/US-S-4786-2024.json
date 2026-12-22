@@ -1,0 +1,44 @@
+{
+  "id": "US-S-4786-2024",
+  "scope": "federal",
+  "title": "S 4786 (118th Congress): A bill to cancel Federal oil and gas leases held by persons that manipulate the market price of oil or gas in violation of Federal law, and for other purposes",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/senate-bill/4786",
+    "https://www.govinfo.gov/bulkdata/BILLS/118/2/s/BILLS-118s4786is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "118 S4786 IS: To cancel Federal oil and gas leases held by persons that manipulate the market price of oil or gas in violation of Federal law, and for other purposes. U.S. Senate 2024-07-25 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II118th CONGRESS2d SessionS. 4786IN THE SENATE OF THE UNITED STATESJuly 25, 2024Mr. Markey introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo cancel Federal oil and gas leases held by persons that manipulate the market price of oil or gas in violation of Federal law, and for other purposes.1.Cancellation of oil or gas leases held by persons that manipulate the market price of oil or gas in violation of Federal law(a)DefinitionsIn this section:(1)Federal oil and gas leaseThe term Federal oil and gas lease means an oil and gas lease issued or authorized by the Secretary of the Interior pursuant to applicable Federal law.(2)OPEC countryThe term OPEC country means Algeria, the Democratic Republic of Congo, Equatorial Guinea, Gabon, Iran, Kuwait, Libya, Nigeria, Saudi Arabia, United Arab Emirates, or Venezuela.(3)OPEC plus countryThe term OPEC plus country means Azerbaijan, Bahrain, Brunei, Kazakhstan, Malaysia, Mexico, Oman, Russia, South Sudan, or Sudan.(b)Finding by the Federal Trade CommissionIf the Federal Trade Commission issues a final order that finds that a person that holds a Federal oil and gas lease coordinated with an OPEC country or an OPEC plus country to manipulate the market price of oil or gas in violation of section 1 of the Sherman Act (15 U.S.C. 1) or the Clayton Act (15 U.S.C. 12 et seq.)—(1)the Secretary of the Interior shall, to the extent allowable by law—(A)cancel each Federal oil and gas lease held by that person; and(B)not renew or extend any Federal oil and gas lease held by that person; and(2)that person may not bid on any Federal oil and gas lease beginning on the date on which the Federal Trade Commission issues the final order.",
+  "sponsors": [
+    {
+      "name": "Edward J. Markey",
+      "politician_id": "faf86b5b-5add-4afb-a8e2-96b3e8be4b78",
+      "role": "prime",
+      "version": "introduced 2024-07-25"
+    },
+    {
+      "name": "Christopher Murphy",
+      "politician_id": "b700099a-8cab-44b6-81b8-d678d646ae88",
+      "role": "co",
+      "version": "cosponsor 2024-12-09"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:39:36.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4786-2024.introduced.txt",
+      "sha256": "d358cf44aa1b3abc649d8e4b157833f17c6feef61a112284660f98d3fbaab763"
+    }
+  }
+}

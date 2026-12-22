@@ -118,6 +118,33 @@
           "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
         }
       }
+    },
+    {
+      "id": "2d3671df44dbd1b1529544957109c60d8b3fd8d3d7e28026c67572b7651b7eb6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/319",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-319-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-27",
+      "note": "co sponsor of US-S-319-2023 (cosponsor 2023-02-27): S 319 (118th Congress): POWER Act.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-319-2023.introduced.txt",
+          "sha256": "3bb9542b61de73ea23bbbcbe3f3df4e6a1899a54cf5ff07f559e2a62e9250a32"
+        }
+      }
     }
   ],
   "searches": [

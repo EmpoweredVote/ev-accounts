@@ -344,6 +344,400 @@
           "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
         }
       }
+    },
+    {
+      "id": "18cbcdff7b3427f7d10159ee25d276b9b143c5512dc5aa0369a350ab13583552",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: nay (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "a76b1a5a3a1d3110a431e2ace1a9b6ca2be4b6bb92753be1dff0c7c887f5c65a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: yea (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "433176d167451fe4f290d1a81aa4746a2367bd0f2c334d9e095e411b685f24ab",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "yea",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: yea (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "3fc323f3e77a10ef99064ff9d56f2b347650694e13dfcc76a49ea3c2b685269d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: nay (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "c563eb4fb4a17ce28c75d3734253c8077ef23effe94013354293910577b043bd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: nay (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "1eb79a585fbc2da90738984be5fdfc484d79e9f2d6a017a64b2bfae92a223259",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6212",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6212-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-03",
+      "note": "co sponsor of US-HR-6212-2023 (cosponsor 2023-11-03): HR 6212 (118th Congress): PROTECT Florida Act.",
+      "subjects": [
+        "Extends the Gulf coast leasing moratorium to 2032 and adds a bar on exploration permits",
+        "Sets a moratorium on leasing and seismic testing off Florida's Atlantic coast and Straits through June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6212-2023.introduced.txt",
+          "sha256": "83e66604917944da5401e357feb5d80a7abdd4f5e5960d006cc8b49f88129614"
+        }
+      }
+    },
+    {
+      "id": "2dfb8789cf8d9c1ca542c39fb5e94825ba6e5519d0fbb3f96951b8358ec2201f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/4696",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4696-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-07-26",
+      "note": "prime sponsor of US-HR-4696-2021 (introduced 2021-07-26): HR 4696 (117th Congress): American Shores Protection Act.",
+      "subjects": [
+        "Extends the existing offshore leasing moratorium by ten years",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4696-2021.introduced.txt",
+          "sha256": "6772d104e857e2dfd6199c157064431c02c6def088facd9f7b32a52739f6bcf8"
+        }
+      }
+    },
+    {
+      "id": "8a2441f77ffc46bf32b13ec930c1fb8423f65a4ffb05697b3b80ac2462d9e6fe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5707",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5707-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-10-25",
+      "note": "co sponsor of US-HR-5707-2021 (cosponsor 2021-10-25): HR 5707 (117th Congress): PROTECT Florida Act.",
+      "subjects": [
+        "Extends the Gulf coast leasing moratorium to 2032 and adds a bar on exploration permits",
+        "Sets a moratorium on leasing and seismic testing off Florida's Atlantic coast and Straits through June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:32:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5707-2021.introduced.txt",
+          "sha256": "46ba0b40e04d4c34c22a0bc5c5f2f01e00175f0dfbff37a20bcf96ec031e716a"
+        }
+      }
+    },
+    {
+      "id": "da1306065e1497c17a7ed8f48c71fc30fa35f2b99636e544d7f88e437431ca7f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8980",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8980-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-09-22",
+      "note": "prime sponsor of US-HR-8980-2022 (introduced 2022-09-22): HR 8980 (117th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act.",
+      "subjects": [
+        "Pauses energy leasing east of the Military Mission Line, and in other areas if a defense report finds harm, until June 30, 2032"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8980-2022.introduced.txt",
+          "sha256": "c9db86567f0d9f9caa3b8cec7a2d6138446ea07b4054a30ef85791d94654c87e"
+        }
+      }
+    },
+    {
+      "id": "1c9cc7a33bdcd1bd2b6d310d5235531432c92e021741af76fa1a9d7b7665fc8c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/970",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-970-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-09",
+      "note": "prime sponsor of US-HR-970-2023 (introduced 2023-02-09): HR 970 (118th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act.",
+      "subjects": [
+        "Bars energy leasing in the Gulf east of the Military Mission Line, and in other areas found to harm the military, until June 30, 2032"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-970-2023.introduced.txt",
+          "sha256": "edad0af5f7250b2afe6bd3ad521f7e570db3ca80334cc03c5146f3770c7e969d"
+        }
+      }
+    },
+    {
+      "id": "62bb05e673f9794f23bd33ffd703b51c4d87aa33a1d270d92158d52fc3c5b42a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/583",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-583-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-01-26",
+      "note": "prime sponsor of US-HR-583-2023 (introduced 2023-01-26): HR 583 (118th Congress): American Shores Protection Act of 2023.",
+      "subjects": [
+        "Extends the existing offshore leasing moratorium by ten years",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-583-2023.introduced.txt",
+          "sha256": "f5a595d31ac7324f7d3dfe0dba77c46c7915559a69361a764351424249cc0175"
+        }
+      }
+    },
+    {
+      "id": "5a26fc27cf895caa5682435e15be98ccb11fd5fdaf233f84265f011fc6db3b0a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3585",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3585-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-27",
+      "note": "co sponsor of US-HR-3585-2019 (cosponsor 2019-06-27): HR 3585 (116th Congress): BEACHES in Florida Act.",
+      "subjects": [
+        "Extends the existing Gulf coast moratorium from 2022 to 2029 and adds exploration permits to it",
+        "Adds a moratorium off Florida's Atlantic coast and the Straits of Florida until June 30, 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:36:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3585-2019.introduced.txt",
+          "sha256": "a5870314543167ab95c9c57c250d077759a79b7957319f69e7f715940b31039a"
+        }
+      }
     }
   ],
   "searches": [

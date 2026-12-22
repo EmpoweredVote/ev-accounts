@@ -1507,6 +1507,616 @@
           "sha256": "7d0f235913692d4c91d545a66be7b45e9eb2efd0bdedaaccc7359f435299f58d"
         }
       }
+    },
+    {
+      "id": "5d37b922b1450318e2d01adcf4db083010feeccaee463cb20e16fdac0ff098f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/21",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2023",
+      "act": "yea",
+      "motion": "On Passage (Roll 93)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 93), 2023-01-27: yea (tally 221–205); census gate: none.",
+      "subjects": [
+        "Requires a plan to lease more federal land for oil and gas before the petroleum reserve is drawn down"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:36:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-21-2023.introduced.txt",
+          "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
+        }
+      }
+    },
+    {
+      "id": "d94e496edf0d71f63dd7bf8ac555d7b8ec85e117d4dd2e678fb947a4f4976b61",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "yea",
+      "motion": "On Passage (Roll 174)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 174), 2024-05-01: yea (tally 214–199); census gate: none.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "fc6d061f010d3781f43fa6716a07a9d9d0c23450ce5d2547ace3833272c9709d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 224)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 224), 2025-09-03: yea (tally 211–208); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "23103b2d1c17e8830dfebff2111846136340875c586bccdec489f44f1ad661cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 294)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 294), 2025-11-18: yea (tally 214–212); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "bc772aeca4566c36fe03a285358cad821f3e5d72f1beba4abdea5c794850910a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 296)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 296), 2025-11-18: yea (tally 216–209); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "e6084b87936a990d2ec81c80b9403c4ea785543e669f1a05938a6ad19a9318b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 226)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 226), 2025-09-03: yea (tally 215–211); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "86c37e426959a8bd93d10645dede99043c5788df532428cbf1b5e996aa7c4a96",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "yea",
+      "motion": "On Passage (Roll 295)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On Passage (Roll 295), 2025-11-18: yea (tally 217–209); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
+    },
+    {
+      "id": "bb6dc6d52a5263d3c6777a83b1d3296c2f161a835c3639a42d58ce5f2de195a5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-17",
+      "note": "co sponsor of US-HR-1-2023 (cosponsor 2023-03-17): HR 1 (118th Congress): Lower Energy Costs Act.",
+      "subjects": [
+        "requires quarterly onshore oil and gas lease sales to resume"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1-2023.introduced.txt",
+          "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
+        }
+      }
+    },
+    {
+      "id": "860b3dd4fe5d2366581eb06d515bbfa878a69d6436258f14c41579127199b880",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/859",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-859-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-05-20",
+      "note": "co sponsor of US-HR-859-2021 (cosponsor 2021-05-20): HR 859 (117th Congress): Protecting American Energy Jobs Act.",
+      "subjects": [
+        "bars the President from stopping or delaying new oil, gas and coal leases and permits without Congress",
+        "cancels the climate order tied to the general leasing pause",
+        "cancels the order that restored offshore Arctic closures"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:33:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-859-2021.introduced.txt",
+          "sha256": "bfdedd00e12a38bbd5ab451f0bc7a712a44f1c47943a408a650ca44cae955495"
+        }
+      }
+    },
+    {
+      "id": "a1b151c65efed42cf8ce1557c9e3712c78f9a98da360338fcff16a4dabe2dacb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/513",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-513-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-513-2025 (cosponsor 2025-01-16): HR 513 (119th Congress): Offshore Lands Authorities Act of 2025.",
+      "subjects": [
+        "Cancels presidential withdrawals that closed named offshore areas to leasing",
+        "Caps the size of future presidential offshore withdrawals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-513-2025.introduced.txt",
+          "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
+        }
+      }
+    },
+    {
+      "id": "cd5ffed86d45d5dd9fa43a85e41d02dde391310a23fd78bdad015680574a4d75",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/923",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-923-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-21",
+      "note": "co sponsor of US-HR-923-2023 (cosponsor 2023-03-21): HR 923 (118th Congress): POWER Act of 2023.",
+      "subjects": [
+        "Bars the president from blocking or substantially delaying new oil, gas and coal leases and permits without Congress",
+        "Bars the president from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-923-2023.introduced.txt",
+          "sha256": "5d92e3bad62ca6ee5b04d03e929e19d626f0165b4d23b4a5d02b1364416ea621"
+        }
+      }
+    },
+    {
+      "id": "0d229af7f5b7b538eee9a386d63012bb80e10c483ba81daaa1807fe04137986f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6886",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6886-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-02",
+      "note": "co sponsor of US-HR-6886-2022 (cosponsor 2022-03-02): HR 6886 (117th Congress): PADE Act.",
+      "subjects": [
+        "Bars a presidential fracking moratorium without Congress",
+        "Bars presidential withdrawal of federal land from oil and gas leasing without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6886-2022.introduced.txt",
+          "sha256": "df51cd3dd5e4b592ef533fa50ef91d4e169fdfda53d9cb591c419548dc840b6f"
+        }
+      }
+    },
+    {
+      "id": "e1ad56b63c3ce0acea3db45698d0d54e42cac4b72e25a82703428c83b78cb7cc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6927",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6927-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-03",
+      "note": "co sponsor of US-HR-6927-2022 (cosponsor 2022-03-03): HR 6927 (117th Congress): American Energy Security and Transparency Act.",
+      "subjects": [
+        "Orders onshore oil and gas lease sales to resume at once",
+        "Requires at least four lease sales a year in each listed State",
+        "Bars delaying drilling permits because of a pending lawsuit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6927-2022.introduced.txt",
+          "sha256": "2b0ae005eba2aa5ec210b9ef9d06ff650b3c49ccf0056a7963ad7e62e0bf1cc2"
+        }
+      }
+    },
+    {
+      "id": "fc45ce39b66a81afd372b6c4945a67c1b37a82ef62f7b01e7adbe7f5ff58d7a2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3231",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3231-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-21",
+      "note": "co sponsor of US-HR-3231-2025 (cosponsor 2025-05-21): HR 3231 (119th Congress): American Energy Act.",
+      "subjects": [
+        "Requires drilling permit applications to be processed despite pending lawsuits",
+        "Limits courts' power to cancel lease sales or halt activity on the leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:41:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3231-2025.introduced.txt",
+          "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
+        }
+      }
+    },
+    {
+      "id": "07573a912b3de6f35146c6e1e4f7488f472e8a751a4b1c5b98390ca4194be19d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-21",
+      "note": "co sponsor of US-HR-6285-2024 (cosponsor 2023-11-21): HR 6285 (118th Congress): Alaska’s Right to Produce Act of 2023.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "81f8a6e0ef87c878899c2e2ce152d81851ebf1423052c47db83754296e0265ff",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1067",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1067-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-13",
+      "note": "co sponsor of US-HR-1067-2023 (cosponsor 2023-04-13): HR 1067 (118th Congress): American Energy Act.",
+      "subjects": [
+        "Requires drilling permits to be processed despite pending lawsuits",
+        "Limits courts' power to cancel lease sales or halt activity on leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1067-2023.introduced.txt",
+          "sha256": "5fb20fea352f20b693b24288dde73f7c7113e16e9362ef124c19a20b7cc147fe"
+        }
+      }
+    },
+    {
+      "id": "ef0f8463285d68e93a761f03606d7a918932204ce13e7f5b37efe6f2dd59571e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6009",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6009-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-20",
+      "note": "co sponsor of US-HR-6009-2024 (cosponsor 2023-10-20): HR 6009 (118th Congress): Restoring American Energy Dominance Act.",
+      "subjects": [
+        "Blocks a proposed Bureau of Land Management rule on oil and gas leases and leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6009-2023.introduced.txt",
+          "sha256": "e79c36804eda0065c5481329c954afa78edc2f5ffb27cb940b0f0bbbb28abdc9"
+        }
+      }
+    },
+    {
+      "id": "803bd5b44ec7f4608e52ae9ef7fb167ad791eb1ec90758b4b1f7376154d5e04d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8176",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8176-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-06-22",
+      "note": "co sponsor of US-HR-8176-2022 (cosponsor 2022-06-22): HR 8176 (117th Congress): Unleash American Drilling Act.",
+      "subjects": [
+        "Sets a 90-day deadline for drilling permit decisions, with automatic approval if missed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:42:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-8176-2022.introduced.txt",
+          "sha256": "eb479f5d5ff9220f2c5a00a54d48f3baacea49b555da34ee3581fd11479d0844"
+        }
+      }
+    },
+    {
+      "id": "43512ea91df4ccb85442fcf21450973566aacfdcc68bd630974532f54a43c997",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7094",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7094-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-15",
+      "note": "co sponsor of US-HR-7094-2022 (cosponsor 2022-03-15): HR 7094 (117th Congress): Energy Freedom Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed state",
+        "Sets a 30-day deadline for drilling permit decisions",
+        "Bars leasing moratoria unless Congress authorizes them",
+        "Requires Gulf of Mexico lease sales if no new five-year program is approved"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7094-2022.introduced.txt",
+          "sha256": "5b75647678861dc951d4be97efc4d88eb95f46e53ae6675ce4e78d611d473fdc"
+        }
+      }
+    },
+    {
+      "id": "fab40e6c9756dfdc80e7ccc9b7ef65f8661e7a83f226f52a0d769c96ba96b329",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7012",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7012-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-09",
+      "note": "co sponsor of US-HR-7012-2022 (cosponsor 2022-03-09): HR 7012 (117th Congress): Ukraine Assistance and American Energy Acceleration Act.",
+      "subjects": [
+        "voids any order or rule blocking the Arctic National Wildlife Refuge oil and gas program",
+        "requires at least four onshore lease sales a year in listed states"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:27:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-7012-2022.introduced.txt",
+          "sha256": "1e5d8fa5e0513709d06b35ff28bc88dfa02d34d1efa74b0cab220edbcba1b007"
+        }
+      }
+    },
+    {
+      "id": "c7bbbbcdf7d0ee80613940aa34d26c0994f86f10a3785fa7979c04b1a50737c8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/57",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-57-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-24",
+      "note": "co sponsor of US-HJRES-57-2025 (cosponsor 2025-02-24): HJRES 57 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of the Interior relating to \"Oil and Gas and Sulfur Operations in the Outer Continental Shelf-High Pressure High Temperature Updates\".",
+      "subjects": [
+        "Cancels an Interior rule on high pressure, high temperature offshore oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-57-2025.introduced.txt",
+          "sha256": "be3644d42058115505503826955fa5778a639fa4da9712856d75ac9708a8d959"
+        }
+      }
+    },
+    {
+      "id": "59bff2e8f635c09f717b2d8a20a5b4b3fbf5a193daf469ba5092753e3ca365d9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-18",
+      "note": "co sponsor of US-HJRES-130-2025 (cosponsor 2025-11-18): HJRES 130 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
     }
   ],
   "searches": []

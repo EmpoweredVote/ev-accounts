@@ -1,0 +1,44 @@
+{
+  "id": "US-S-5654-2026",
+  "scope": "federal",
+  "title": "S 5654 (119th Congress): Protecting Florida's Offshore Military Readiness Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/5654",
+    "https://www.govinfo.gov/bulkdata/BILLS/119/2/s/BILLS-119s5654is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "109 S5654 IS: Protecting Florida's Offshore Military Readiness Act U.S. Senate 2026-09-30 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II119th CONGRESS2d SessionS. 5654IN THE SENATE OF THE UNITED STATESSeptember 30, 2026Mr. Scott of Florida (for himself and Mrs. Moody) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo establish a moratorium on oil and gas production and exploration activities in the Eglin Gulf Test and Training Range, and for other purposes.1.Short titleThis Act may be cited as the Protecting Florida's Offshore Military Readiness Act.2.Moratorium on oil and gas activities in the Eglin Gulf Test and Training RangeSection 104 of the Gulf of Mexico Energy Security Act of 2006 (43 U.S.C. 1331 note; Public Law 109–432) is amended by adding at the end the following:(d)Eglin Gulf Test and Training Range(1)In generalSubject to paragraphs (2) and (3), effective on the date of enactment of this subsection, the Secretary shall not offer for leasing, preleasing, production, or any related activity for oil and gas development any area located in the Eglin Gulf Test and Training Range (as designated by the Secretary of War as of that date of enactment).(2)Effect on certain leasesThe moratorium under paragraph (1) shall not affect valid existing leases in effect on the date of enactment of this subsection.(3)Critical useThe moratorium under paragraph (1) shall terminate on the date that the Secretary of War submits to Congress a certification that the Eglin Gulf Test and Training Range is not of critical use..",
+  "sponsors": [
+    {
+      "name": "Rick Scott",
+      "politician_id": "129c2764-370c-4385-ad64-4cb5744c3541",
+      "role": "prime",
+      "version": "introduced 2026-09-30"
+    },
+    {
+      "name": "Ashley Moody",
+      "politician_id": "f6c97c43-41e3-45ae-bdaa-c339f2e6ed4d",
+      "role": "co",
+      "version": "cosponsor 2026-09-30"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:35:14.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-5654-2026.introduced.txt",
+      "sha256": "3701bbd8a5a952727a6043bc831734b62fa2899ece45e87e0d589271a4a17667"
+    }
+  }
+}

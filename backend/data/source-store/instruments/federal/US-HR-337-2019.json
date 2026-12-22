@@ -1,0 +1,80 @@
+{
+  "id": "US-HR-337-2019",
+  "scope": "federal",
+  "title": "HR 337 (116th Congress): Defend our Coast Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/house-bill/337",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/1/hr/BILLS-116hr337ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 HR 337 IH: Defend our Coast Act U.S. House of Representatives 2019-01-08 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I116th CONGRESS1st SessionH. R. 337IN THE HOUSE OF REPRESENTATIVESJanuary 8, 2019Mr. McEachin (for himself, Mr. Jones, Mrs. Luria, Mr. Price of North Carolina, Mr. Connolly, Mr. Scott of Virginia, and Mr. Beyer) introduced the following bill; which was referred to the Committee on Natural ResourcesA BILLTo amend the Outer Continental Shelf Lands Act to withdraw the outer Continental Shelf in the Mid-Atlantic planning area from disposition, and for other purposes. 1.Short titleThis Act may be cited as the Defend our Coast Act. 2.Withdrawal from disposition of Mid-Atlantic outer Continental ShelfSection 12 of the Outer Continental Shelf Lands Act (43 U.S.C. 1341) is amended by adding at the end the following: (g)Withdrawal from disposition of Mid-Atlantic outer Continental ShelfThe Secretary may not issue a lease for the exploration, development, or production of oil or gas on the outer Continental Shelf in the Mid-Atlantic planning area..",
+  "sponsors": [
+    {
+      "name": "A. McEachin",
+      "role": "prime",
+      "version": "introduced 2019-01-08"
+    },
+    {
+      "name": "WALTER JONES",
+      "role": "co",
+      "version": "cosponsor 2019-01-08"
+    },
+    {
+      "name": "Elaine Luria",
+      "role": "co",
+      "version": "cosponsor 2019-01-08"
+    },
+    {
+      "name": "DAVID PRICE",
+      "role": "co",
+      "version": "cosponsor 2019-01-08"
+    },
+    {
+      "name": "Gerald Connolly",
+      "role": "co",
+      "version": "cosponsor 2019-01-08"
+    },
+    {
+      "name": "Bobby Scott",
+      "politician_id": "cc499c9a-d165-4cd7-831d-51611339ac29",
+      "role": "co",
+      "version": "cosponsor 2019-01-08"
+    },
+    {
+      "name": "Don Beyer",
+      "politician_id": "0c1eef2f-19be-440f-b3d9-bd99d44ec056",
+      "role": "co",
+      "version": "cosponsor 2019-01-08"
+    },
+    {
+      "name": "Alma S. Adams",
+      "politician_id": "2c12afd3-178d-46c3-a4ea-a09f2f796ce9",
+      "role": "co",
+      "version": "cosponsor 2019-01-09"
+    },
+    {
+      "name": "David Trone",
+      "role": "co",
+      "version": "cosponsor 2019-03-05"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:41:43.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-337-2019.introduced.txt",
+      "sha256": "a7f981f6b4418420fd6fee94330e016e81a1cf3a26c441f1b6aa89f0b0809829"
+    }
+  }
+}

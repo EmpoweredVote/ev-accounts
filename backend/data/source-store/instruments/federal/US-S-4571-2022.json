@@ -1,0 +1,44 @@
+{
+  "id": "US-S-4571-2022",
+  "scope": "federal",
+  "title": "S 4571 (117th Congress): A bill to reaffirm that the President of the United States lacks the authority to stop oil and gas leasing on Federal public land",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/senate-bill/4571",
+    "https://www.govinfo.gov/bulkdata/BILLS/117/2/s/BILLS-117s4571is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "117 S4571 IS: To reaffirm that the President of the United States lacks the authority to stop oil and gas leasing on Federal public land. U.S. Senate 2022-07-20 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II117th CONGRESS2d SessionS. 4571IN THE SENATE OF THE UNITED STATESJuly 20, 2022Mr. Lee (for himself and Mr. Scott of Florida) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo reaffirm that the President of the United States lacks the authority to stop oil and gas leasing on Federal public land. 1.Onshore oil and gas lease sales(a)Quarterly onshore oil and gas lease salesNotwithstanding any other provision of law, the President may not pause, or otherwise prevent from occurring, quarterly onshore oil and gas lease sales as required by section 17(b)(1)(A) of the Mineral Leasing Act (30 U.S.C. 226(b)(1)(A)).(b)Replacement oil and gas lease salesIf, for any reason, an oil and gas lease sale conducted under section 17 of the Mineral Leasing Act (30 U.S.C. 226) for a calendar year is canceled, delayed, or deferred or is paused due to section 208 of Executive Order 14008 (42 U.S.C. 4321 note; relating to tackling the climate crisis at home and abroad), the Secretary shall conduct a replacement sale by not later than 2 calendar years after the date of the cancellation, delay, deferral, or pause, as applicable.",
+  "sponsors": [
+    {
+      "name": "Mike Lee",
+      "politician_id": "4f62ca82-fda1-4386-9a4a-62dd84318f83",
+      "role": "prime",
+      "version": "introduced 2022-07-20"
+    },
+    {
+      "name": "Rick Scott",
+      "politician_id": "129c2764-370c-4385-ad64-4cb5744c3541",
+      "role": "co",
+      "version": "cosponsor 2022-07-20"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:39:39.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4571-2022.introduced.txt",
+      "sha256": "8ef16bb2a18e5acdc68a3734e3e80302f7361636c97c154732fca11dd0d88439"
+    }
+  }
+}

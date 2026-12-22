@@ -1,0 +1,55 @@
+{
+  "id": "US-HR-1557-2017",
+  "scope": "federal",
+  "title": "HR 1557 (115th Congress): Soledad Canyon Consistency Act",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/house-bill/1557",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/1/hr/BILLS-115hr1557ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "115 HR 1557 IH: Soledad Canyon Consistency Act U.S. House of Representatives 2017-03-16 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I115th CONGRESS1st SessionH. R. 1557IN THE HOUSE OF REPRESENTATIVESMarch 16, 2017Mr. Knight (for himself, Ms. Judy Chu of California, Mr. Schiff, and Mr. Sherman) introduced the following bill; which was referred to the Committee on Natural ResourcesA BILLTo withdraw certain lands in Los Angeles County, California, from entry, appropriation, or disposal under the public land laws, and for other purposes. 1.Short titleThis Act may be cited as the Soledad Canyon Consistency Act. 2.Withdrawal of certain lands in Los Angeles County, California (a)Withdrawal from mineral entrySubject to valid existing rights, if any, the lands described in subsection (b) are withdrawn from— (1)entry, appropriation, or disposal under the public land laws; (2)location, entry, and patent under the mining laws; and (3)operation of the mineral leasing, mineral materials, and geothermal leasing laws. (b)Lands described (1)In generalThe lands referred to in subsection (a) consist of approximately 640.16 acres depicted as Soledad Canyon Sand & Gravel Mining Project Site on the Bureau of Land Management map entitled Soledad Canyon Map A and dated January 21, 2016. (2)EffectThe map referred to in paragraph (1) shall have the same force and effect as if included in this Act, except that the Secretary of the Interior may correct minor errors in the map. (3)AvailabilityThe Secretary shall make the map referred to in paragraph (1) available in the appropriate offices of the Bureau of Land Management.",
+  "sponsors": [
+    {
+      "name": "Stephen Knight",
+      "role": "prime",
+      "version": "introduced 2017-03-16"
+    },
+    {
+      "name": "Judy Chu",
+      "politician_id": "d75dfa60-351b-4f0d-880a-45acf013c82a",
+      "role": "co",
+      "version": "cosponsor 2017-03-16"
+    },
+    {
+      "name": "Adam B. Schiff",
+      "politician_id": "8a27a8b7-88b4-4f79-bbcf-d1d0e70d4032",
+      "role": "co",
+      "version": "cosponsor 2017-03-16"
+    },
+    {
+      "name": "Brad Sherman",
+      "politician_id": "96c77e2b-df35-4d56-a573-8bc0c15a142d",
+      "role": "co",
+      "version": "cosponsor 2017-03-16"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:25:04.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1557-2017.introduced.txt",
+      "sha256": "2e736e202ecd04decc61094ccf8c1400d5aaea8c35a18f5bfeca9178d02fed3d"
+    }
+  }
+}

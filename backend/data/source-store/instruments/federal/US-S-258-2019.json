@@ -1,0 +1,44 @@
+{
+  "id": "US-S-258-2019",
+  "scope": "federal",
+  "title": "S 258 (116th Congress): Ruby Mountains Protection Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/senate-bill/258",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/1/s/BILLS-116s258is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 S258 IS: Ruby Mountains Protection Act U.S. Senate 2019-01-29 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II116th CONGRESS1st SessionS. 258IN THE SENATE OF THE UNITED STATESJanuary 29, 2019Ms. Cortez Masto introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo prohibit oil and gas leasing on the National Forest System land in the Ruby Mountains Ranger District located in the Humboldt-Toiyabe National Forest, Elko and White Pine Counties, Nevada, and for other purposes. 1.Short titleThis Act may be cited as the Ruby Mountains Protection Act. 2.Prohibition of oil and gas leasing (a)Definition of District landIn this section, the term District land means the approximately 450,000 acres of National Forest System land comprising the Ruby Mountains Ranger District of the Humboldt-Toiyabe National Forest, Elko and White Pine Counties, Nevada, as in existence on the date of enactment of this Act. (b)ProhibitionSubject to valid existing rights in existence on the date of enactment of this Act, the Secretary of the Interior shall not issue under any law, including the Mineral Leasing Act (30 U.S.C. 181 et seq.), an oil or gas lease on the District land. (c)ApplicationThe prohibition under subsection (b) shall apply to any land or interest in land that is acquired by the United States after the date of enactment of this Act for inclusion in the Ruby Mountains Ranger District.",
+  "sponsors": [
+    {
+      "name": "Catherine Cortez Masto",
+      "politician_id": "91f87a53-13bc-4d35-b3c8-49227ae80faa",
+      "role": "prime",
+      "version": "introduced 2019-01-29"
+    },
+    {
+      "name": "Jacky Rosen",
+      "politician_id": "e3a590be-1816-46bc-98f0-6a911dec9d9d",
+      "role": "co",
+      "version": "cosponsor 2019-03-25"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:28:48.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-258-2019.introduced.txt",
+      "sha256": "5f1cac1b2f0127e890f0004840692015dd8231bde80b61b21a485dda9984a371"
+    }
+  }
+}

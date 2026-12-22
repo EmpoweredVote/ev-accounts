@@ -1,0 +1,60 @@
+{
+  "id": "US-S-665-2017",
+  "scope": "federal",
+  "title": "S 665 (115th Congress): Unleashing American Energy Act of 2017",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/senate-bill/665",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/1/s/BILLS-115s665is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "115 S665 IS: Unleashing American Energy Act of 2017 U.S. Senate 2017-03-15 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II 115th CONGRESS1st Session S. 665 IN THE SENATE OF THE UNITED STATES March 15, 2017 Mr. Cassidy (for himself, Mr. Tillis, Mr. Kennedy, and Mr. Cochran) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural Resources A BILL To amend the Outer Continental Shelf Lands Act to authorize additional lease sales to be added to an approved 5-year leasing program. 1.Short title This Act may be cited as the Unleashing American Energy Act of 2017. 2.Addition of lease sales to 5-year leasing programSection 18(d) of the Outer Continental Shelf Lands Act (43 U.S.C. 1344(d)) is amended— (1)in paragraph (3), by striking After and all that follows through first occurs, and inserting Except as provided in paragraph (4), after the leasing program has been approved by the Secretary,; and (2)by adding at the end the following: (4)Inclusion of additional lease sales (A)In generalAs the Secretary determines to be appropriate and subject to the considerations required under subsection (a)(2), the Secretary may include in an approved leasing program additional lease sales to be conducted under the approved leasing program. (B)Revision not requiredThe inclusion of any additional lease sales under subparagraph (A) shall not be considered to be a significant revision requiring reapproval of the approved leasing program under subsection (e). (C)Applicable law (i)In generalExcept as provided in clause (ii), an individual lease sale added to an approved leasing program under subparagraph (A) shall be considered to be a major Federal action for purposes of section 102(2)(C) of the National Environmental Policy Act of 1969 (42 U.S.C. 4332(2)(C)). (ii)Gulf of Mexico areasAn individual lease sale added to an approved leasing program covering the Gulf of Mexico Region of the outer Continental Shelf shall not be considered to be a major Federal action for purposes of section 102(2)(C) of the National Environmental Policy Act of 1969 (42 U.S.C. 4332(2)(C))..",
+  "sponsors": [
+    {
+      "name": "Bill Cassidy",
+      "politician_id": "eff33c8a-38f6-421f-a8de-24518c52d650",
+      "role": "prime",
+      "version": "introduced 2017-03-15"
+    },
+    {
+      "name": "Thom Tillis",
+      "politician_id": "f1271c9d-fad4-4e1e-9c22-e6e2333a8a3e",
+      "role": "co",
+      "version": "cosponsor 2017-03-15"
+    },
+    {
+      "name": "John Kennedy",
+      "politician_id": "ffe3816f-4923-4e10-b71c-8b2590a8f377",
+      "role": "co",
+      "version": "cosponsor 2017-03-15"
+    },
+    {
+      "name": "Thad Cochran",
+      "role": "co",
+      "version": "cosponsor 2017-03-15"
+    },
+    {
+      "name": "Luther Strange",
+      "role": "co",
+      "version": "cosponsor 2017-05-16"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:40:03.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-665-2017.introduced.txt",
+      "sha256": "6119d8466006e2b708cadedf71636946b744bedd26d3d0fa1d0bbbb4ef193f34"
+    }
+  }
+}
