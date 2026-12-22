@@ -140,6 +140,245 @@
         "fetched_at": "2026-12-03T00:27:20.395Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9fe3ef8cfd45b1bfd4bf8529ce83d355424a28d34324d473c3b54ead29e64ac4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/335",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-335-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-02-07",
+      "note": "co sponsor of US-S-335-2017 (cosponsor 2017-02-07): S 335 (115th Congress): Federal Land Freedom Act of 2017.",
+      "subjects": [
+        "Frees state-issued oil and gas leases and permits on federal land from federal environmental and procedural review laws"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-335-2017.introduced.txt",
+          "sha256": "d0ce4640c3857c10e5fd23d3b5fd47f05b6939b2442ae7a546bcdc66b58e575f"
+        }
+      }
+    },
+    {
+      "id": "f2b122e5c70dae20bdc7a9c480c5b89e37b9939393912f1a15defccb0d4fea99",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/13",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-13-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-01-03",
+      "note": "prime sponsor of US-S-13-2019 (introduced 2019-01-03): S 13 (116th Congress): Florida Shores Protection and Fairness Act.",
+      "subjects": [
+        "extends the leasing moratorium in parts of the Gulf of Mexico by five years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-13-2019.introduced.txt",
+          "sha256": "84300cb2f02b43a3df71940551d1ca8b66383bbcc4bb04ebce747f6c5c547c25"
+        }
+      }
+    },
+    {
+      "id": "4d8b4fec0ca4f6735b7547301fbb62df0e7d78934ceacc1e51a48f3706dd2d67",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2468",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-2468-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-07-26",
+      "note": "prime sponsor of US-S-2468-2021 (introduced 2021-07-26): S 2468 (117th Congress): American Shores Protection Act.",
+      "subjects": [
+        "Extends the existing offshore leasing moratorium by ten years",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2468-2021.introduced.txt",
+          "sha256": "370d795343867f4257ec709ed01957adae6bbaccfcaf192a4210c97815f91559"
+        }
+      }
+    },
+    {
+      "id": "1cd2346abed38e19611be454dccb81da99d3b3f615febdf06d8606db5627e4b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/279",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-279-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-07",
+      "note": "prime sponsor of US-S-279-2023 (introduced 2023-02-07): S 279 (118th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act.",
+      "subjects": [
+        "Bars energy leasing in the Gulf east of the Military Mission Line, and in other areas found to harm the military, until June 30, 2032"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-279-2023.introduced.txt",
+          "sha256": "d9596defc534a4f799181bb15e16bba9769af6b7a7341052ff69ba7c708c8436"
+        }
+      }
+    },
+    {
+      "id": "e99a4e4930310d35c98f850cd30c9d75e0c7d645cd04b53cc1c8544884d85390",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/28",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-28-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-01-22",
+      "note": "prime sponsor of US-S-28-2021 (introduced 2021-01-22): S 28 (117th Congress): Florida Shores Protection and Fairness Act.",
+      "subjects": [
+        "extends the leasing moratorium in parts of the Gulf of Mexico by five years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-28-2021.introduced.txt",
+          "sha256": "80097048c9e181d2731fd76de6424fbe51573fcd7b3084fda3bb59fbc1ab83c4"
+        }
+      }
+    },
+    {
+      "id": "0479fdf3d3bb0f3556533ef63098a866c40af2b2c235214c09eeeccbf27392c1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/49",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-49-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-01-24",
+      "note": "prime sponsor of US-S-49-2023 (introduced 2023-01-24): S 49 (118th Congress): American Shores Protection Act of 2023.",
+      "subjects": [
+        "Extends the existing offshore leasing moratorium by ten years",
+        "Adds the South Atlantic to the moratorium, along with the Straits of Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-49-2023.introduced.txt",
+          "sha256": "dd4a8e44656dee464a563f0ea35065c79fc3e45c48d9651413223f50f103fca7"
+        }
+      }
+    },
+    {
+      "id": "df607b0e56641154c946e2d0b04ab68ca4a37687f46e3bb3310d1ee1f42d1f88",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4943",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4943-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-09-22",
+      "note": "prime sponsor of US-S-4943-2022 (introduced 2022-09-22): S 4943 (117th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act.",
+      "subjects": [
+        "Pauses energy leasing east of the Military Mission Line, and in other areas if a defense report finds harm, until June 30, 2032"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4943-2022.introduced.txt",
+          "sha256": "d29df9417e12e4dd8cda4cdbdd2ffd36deafbd400f578d53e2aa40191ab3561c"
+        }
+      }
+    },
+    {
+      "id": "02aadedc2ab600385a6477871f873f7eea6223628b9c31fa49e2a8d5ba2ec37e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1041",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1041-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-05-04",
+      "note": "prime sponsor of US-S-1041-2017 (introduced 2017-05-04): S 1041 (115th Congress): Florida Shores Protection and Fairness Act.",
+      "subjects": [
+        "extends the leasing moratorium in parts of the Gulf of Mexico by five years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1041-2017.introduced.txt",
+          "sha256": "1a134dc6fb78b4f47993004c2a93c2a9d74788d27cd3d4245cd3df348afa4ae5"
+        }
+      }
+    },
+    {
+      "id": "518a9fcf64c0ef386518b4b047b2c85038d4b4b85e6cc0a57f48dce3312dbdc5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
     }
   ],
   "searches": [

@@ -49,6 +49,220 @@
         "fetched_at": "2026-12-03T00:25:47.180Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f1a8df9147b744d3ac971b41f82d07d5e78348f76c174aaa81daa908c95adc27",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6858",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6858-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-28",
+      "note": "co sponsor of US-HR-6858-2022 (cosponsor 2022-02-28): HR 6858 (117th Congress): American Energy Independence from Russia Act.",
+      "subjects": [
+        "Requires at least four onshore lease sales a year in each listed State",
+        "Requires at least two Gulf of Mexico lease sales a year",
+        "Bars the President from withdrawing federal land without Congress"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6858-2022.introduced.txt",
+          "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
+        }
+      }
+    },
+    {
+      "id": "20ce69fb5d8114d29cf230b2529faddb065b6774e77ccb0cf8138c9d83c8e732",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-38-2017 (cosponsor 2017-01-30): HJRES 38 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "07573a912b3de6f35146c6e1e4f7488f472e8a751a4b1c5b98390ca4194be19d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6285",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6285-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-21",
+      "note": "co sponsor of US-HR-6285-2024 (cosponsor 2023-11-21): HR 6285 (118th Congress): Alaska’s Right to Produce Act of 2023.",
+      "subjects": [
+        "Voids any order pausing or suspending oil and gas leasing in the Coastal Plain",
+        "Requires a second Coastal Plain lease sale by a set date",
+        "Blocks the proposed protection rule for the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:42:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6285-2023.introduced.txt",
+          "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
+        }
+      }
+    },
+    {
+      "id": "e5daf3d648f9423b5aff9165856635bb1ae0c70d500feb2deabc14c549dda3bf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4239",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4239-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-11-07",
+      "note": "co sponsor of US-HR-4239-2017 (cosponsor 2017-11-07): HR 4239 (115th Congress): SECURE American Energy Act.",
+      "subjects": [
+        "Requires approved offshore lease sales to be held",
+        "Drops BLM drilling permits for certain operations on non-federal surface",
+        "Limits the president's power to withdraw offshore areas from leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:37:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4239-2017.introduced.txt",
+          "sha256": "8f9610a0d3f29ce7dddd5f3274f72ae540b91cb1709e23db47d9a16d3104f83d"
+        }
+      }
+    },
+    {
+      "id": "2891590ee52f348af540f3c6ea7d5d26640e4da78135ea825651d972514a674a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/45",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-45-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-45-2017 (cosponsor 2017-01-30): HJRES 45 (115th Congress): Disapproving the rule submitted by the United States Fish and Wildlife Service of the Department of the Interior relating to management of non-Federal oil and gas rights.",
+      "subjects": [
+        "Cancels the Fish and Wildlife Service rule on managing non-Federal oil and gas rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-45-2017.introduced.txt",
+          "sha256": "7c28fccbf11c75fffbcd8698f4c9135c69acaeeac5375bdcaaff65d6481544db"
+        }
+      }
+    },
+    {
+      "id": "808543d9b04abe47489b112ad121b28df79bed3328766767c769faa6b88aa186",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/46",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-46-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-46-2017 (cosponsor 2017-01-30): HJRES 46 (115th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the National Park Service relating to \"General Provisions and Non-Federal Oil and Gas Rights\".",
+      "subjects": [
+        "Cancels the National Park Service rule on non-federal oil and gas rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-46-2017.introduced.txt",
+          "sha256": "65faca9cda683ce39947d7ed87d30665d2aab695812e25cb344287a1a09a684f"
+        }
+      }
+    },
+    {
+      "id": "e8cc39702d69a7480845c5357beebfdb93c58954292d64c4266a32e47561b41b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/47",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-47-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-47-2017 (cosponsor 2017-01-30): HJRES 47 (115th Congress): Disapproving the rule submitted by the Department of the Interior regarding requirements for exploratory drilling on the Arctic Outer Continental Shelf.",
+      "subjects": [
+        "Cancels the rule setting requirements for Arctic offshore exploratory drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-47-2017.introduced.txt",
+          "sha256": "4c76ae3d3c3eebf637ef04aa8892927c3f81bac63959fedaa6fcf46cdc5d00ac"
+        }
+      }
+    },
+    {
+      "id": "d381fc20802733ec0495da38a21a3fbb0e2af92ac2b54135bf01110ec3390658",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/70",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-70-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-02-09",
+      "note": "co sponsor of US-HJRES-70-2017 (cosponsor 2017-02-09): HJRES 70 (115th Congress): Disapproving the rule submitted by the Department of the Interior regarding requirements for exploratory drilling on the Arctic Outer Continental Shelf.",
+      "subjects": [
+        "Cancels the rule setting requirements for Arctic offshore exploratory drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-70-2017.introduced.txt",
+          "sha256": "7864f97f1148daa32d6c7f10016ae920c5432d566428909f815463dc50732fc5"
+        }
+      }
     }
   ],
   "searches": [

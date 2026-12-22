@@ -56,6 +56,85 @@
           "sha256": "fa1ff70ba178164165b54edc4d889da9c2c6179318956c59d78b3700d1c443f4"
         }
       }
+    },
+    {
+      "id": "6a6b5165f63086976c54e73389c2f8beb457565e2781b18ab44e77b3faad4ea5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5482",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5482-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-20",
+      "note": "co sponsor of US-HR-5482-2023 (cosponsor 2023-09-20): HR 5482 (118th Congress): Energy Poverty Prevention and Accountability Act of 2024.",
+      "subjects": [
+        "Requires an energy poverty study before the executive branch may pause, delay or withdraw federal land from oil, gas or coal leasing and permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-5482-2023.introduced.txt",
+          "sha256": "56e01f8da087ae08660d2ac1ae89a492bbcba650ffefba1440c98c19e972d632"
+        }
+      }
+    },
+    {
+      "id": "04cf7c09fe7541d7b8523a8279195ec22228e01246eda789f33c33ce063e7de1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6530",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6530-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-10",
+      "note": "co sponsor of US-HR-6530-2023 (cosponsor 2024-01-10): HR 6530 (118th Congress): Energy Parity Act.",
+      "subjects": [
+        "Ties oil and gas royalty cuts to wind and solar fee cuts",
+        "Lowers the onshore oil and gas royalty rate to 12.5 percent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:37:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6530-2023.introduced.txt",
+          "sha256": "ed2633da8f799b54567a9fbd8f0016cf0a844add3f5fb21b2f2bc41cde1a1fee"
+        }
+      }
+    },
+    {
+      "id": "e49da7d12511d95daa445ddce8354a5f6241cdda744c6f21a3b92dc91b42f478",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1362",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1362-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-03",
+      "note": "co sponsor of US-HR-1362-2023 (cosponsor 2023-03-03): HR 1362 (118th Congress): Saving America’s Energy Future Act.",
+      "subjects": [
+        "bars the Interior and Agriculture Secretaries from halting new oil and gas leases and drill permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:24:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1362-2023.introduced.txt",
+          "sha256": "fd083ed7712d6f9bf877738dbb5fc985c24cc225548069063ab79935e611461a"
+        }
+      }
     }
   ],
   "searches": []

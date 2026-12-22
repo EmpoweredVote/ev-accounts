@@ -604,6 +604,919 @@
         "fetched_at": "2026-12-03T00:45:50.473Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "00fd83fe75e233dce4c4e9adefa7a7d695c8144f662b61ae963d7cf6a5e3c030",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/767",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-767-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-03-29",
+      "note": "co sponsor of US-S-767-2017 (cosponsor 2017-03-29): S 767 (115th Congress): Clean Air, Healthy Kids Act.",
+      "subjects": [
+        "cancels the 2017 order that eased energy rules and directed an end to the coal leasing pause"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-767-2017.introduced.txt",
+          "sha256": "c348f8c2235ccbf0581732aa258a7ddaade934e055b5eb206709ae8f46231747"
+        }
+      }
+    },
+    {
+      "id": "5e09fe058cfcd9dc808074e8359f8b2bbfbb4a302f612051138ddbb201cd3387",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/367",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-367-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-07",
+      "note": "co sponsor of US-S-367-2019 (cosponsor 2019-02-07): S 367 (116th Congress): ANTIQUITIES Act.",
+      "subjects": [
+        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:44:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-367-2019.introduced.txt",
+          "sha256": "582917c5244a0d0f764c5743e636a940994cc5a49430e239ae62f1b6afc08111"
+        }
+      }
+    },
+    {
+      "id": "835e6164d812352a31c409e25a2f169867221b428d3d996a0bf181b1b391e586",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2354",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-2354-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-30",
+      "note": "co sponsor of US-S-2354-2018 (cosponsor 2018-01-30): S 2354 (115th Congress): ANTIQUITIES Act of 2018.",
+      "subjects": [
+        "Withdraws New Mexico wilderness areas from mineral leasing",
+        "Withdraws Clark County, Nevada wilderness areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:33:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2354-2018.introduced.txt",
+          "sha256": "fa0149d58475ebb1d35fca62707dfbb416f784d538bbc013b05036ef1bd47ad7"
+        }
+      }
+    },
+    {
+      "id": "0124cb2cc306a8768749de667b5cd3dd409dd42a57d69e6c2bedfb817aca1ff0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/10",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-10-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-03",
+      "note": "co sponsor of US-SJRES-10-2025 (cosponsor 2025-02-03): SJRES 10 (119th Congress): A joint resolution terminating the national emergency declared with respect to energy.",
+      "subjects": [
+        "Ends the national energy emergency declared in January 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-10-2025.introduced.txt",
+          "sha256": "32db4a6a2c4353b95dcb03a69f21c243de3d4768a12c8407a994c110b63bad4a"
+        }
+      }
+    },
+    {
+      "id": "e6e2fc0e1647c8e6cb63da25e4f32cb4a1577c7560883eac9bacbcdf3702b494",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/47",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-47-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-09",
+      "note": "co sponsor of US-S-47-2019 (cosponsor 2019-01-09): S 47 (116th Congress): John D. Dingell, Jr. Conservation, Management, and Recreation Act.",
+      "subjects": [
+        "withdraws about 340,000 acres in the Methow Valley from mineral leasing",
+        "withdraws Emigrant Crevice national forest land from mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:49:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-47-2019.enrolled.txt",
+          "sha256": "2b48ddcdb5fe7af14a37066564716ea286c95c99f2ae51eb1fe38330ea042791"
+        }
+      }
+    },
+    {
+      "id": "59c838be09181e85a74616b8c3bf5c01a0dce55409e44db59f69b7274632860a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/991",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-991-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-05-01",
+      "note": "co sponsor of US-S-991-2017 (cosponsor 2017-05-01): S 991 (115th Congress): Stop Arctic Ocean Drilling Act of 2017.",
+      "subjects": [
+        "Bans new or renewed oil and gas leases and other authorizations in the Arctic Ocean"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-991-2017.introduced.txt",
+          "sha256": "0e13c6c39c1b0fde48e9f8e5d7ea955f7fb94f6ffee2e6e792f68ec866209ab4"
+        }
+      }
+    },
+    {
+      "id": "c5ef1a067fb808e9954e229b2dbe4ad2eeefef0fbb3c75044faeba18929a1579",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5653",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5653-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-30",
+      "note": "co sponsor of US-S-5653-2026 (cosponsor 2026-09-30): S 5653 (119th Congress): Bipartisan American Affordability and Jobs Act of 2026.",
+      "subjects": [
+        "Sets faster, more certain federal reviews and permits, with covered authorizations including oil, gas and coal lease sales and permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:29:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-5653-2026.introduced.txt",
+          "sha256": "70136ceb24daeb211d523adb83e3f5590a27076e2e87764334c00730aa81d08f"
+        }
+      }
+    },
+    {
+      "id": "a770a6c7ded9b1d97b324998294232746f38b636cb9dc371f9734e0578c0592d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2962",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-2962-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-10-07",
+      "note": "co sponsor of US-S-2962-2021 (cosponsor 2021-10-07): S 2962 (117th Congress): COMPETES Act.",
+      "subjects": [
+        "Ends noncompetitive onshore oil and gas leasing, so leases can be issued only by competitive bidding"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2962-2021.introduced.txt",
+          "sha256": "bcc59c216574e68b9627cdeef8003e4724a76955807d483475f1759b9bb7129b"
+        }
+      }
+    },
+    {
+      "id": "92d172799ea768d2ae96e3103f31acc4e72494a28705dbe26f7f38b31d4ca79d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1404",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1404-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-02",
+      "note": "co sponsor of US-S-1404-2023 (cosponsor 2023-05-02): S 1404 (118th Congress): Chaco Cultural Heritage Area Protection Act of 2023.",
+      "subjects": [
+        "withdraws federal land around Chaco from mineral leasing",
+        "ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1404-2023.introduced.txt",
+          "sha256": "842128d037a11cd213748213d39bbc863ec5efdb92395c016248ff205ac06573"
+        }
+      }
+    },
+    {
+      "id": "40b0788c892437defc12efc915a69ffb58d7bd0d316c9d8ddbc1d468b682c6b1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1412",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1412-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-S-1412-2025 (cosponsor 2025-04-10): S 1412 (119th Congress): Chaco Cultural Heritage Area Protection Act of 2025.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1412-2025.introduced.txt",
+          "sha256": "c0d9389d07f4436fb7651980a0b851781590b237441aacb8f1807034453b8b66"
+        }
+      }
+    },
+    {
+      "id": "d3463aae1b3a23cf5ae9c8cbd04bf86358439647c6703de48c6d23b1d6951f2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1464",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-1464-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-04-10",
+      "note": "prime sponsor of US-S-1464-2025 (introduced 2025-04-10): S 1464 (119th Congress): Buffalo Tract Protection Act.",
+      "subjects": [
+        "Withdraws about 4,288 acres of federal land from mineral leasing and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1464-2025.introduced.txt",
+          "sha256": "b87626693cc7cf7aa5b6fa8e551ed3c0b467ba4d771107b9b6e3431154690ad1"
+        }
+      }
+    },
+    {
+      "id": "82391a573a4230620354136db9bf475eb7eca55a0ccdb59000dcc4490779544e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/180",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-180-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-02-02",
+      "note": "prime sponsor of US-S-180-2021 (introduced 2021-02-02): S 180 (117th Congress): Buffalo Tract Protection Act.",
+      "subjects": [
+        "Withdraws about 4,288 acres of federal land from mineral leasing and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-180-2021.introduced.txt",
+          "sha256": "1f06bac9d44c124cb913a8a94d04c7b4ff4fa4d03fdd536f0bd989c2707d052b"
+        }
+      }
+    },
+    {
+      "id": "6974543e127f911cee8bd26f7d921c2a3e596ccc07fcfb5e6ec4b3acfd834818",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/182",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-182-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-02-02",
+      "note": "prime sponsor of US-S-182-2021 (introduced 2021-02-02): S 182 (117th Congress): Pecos Watershed Protection Act.",
+      "subjects": [
+        "Withdraws federal land in the Pecos Watershed from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:33:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-182-2021.introduced.txt",
+          "sha256": "5c0c23cb174d56dc841b20708e27cff9a52d4b8be081d333e3c398bb88559e44"
+        }
+      }
+    },
+    {
+      "id": "f2831efba28ddff570924033270bc4512d3ec12d4561a369063687f1722a1d4e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4458",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-4458-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-04-30",
+      "note": "prime sponsor of US-S-4458-2026 (introduced 2026-04-30): S 4458 (119th Congress): Caja del Rio Protection Act.",
+      "subjects": [
+        "withdraws federal land in the special management and conservation areas from mineral leasing",
+        "withdraws a further mapped area from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4458-2026.introduced.txt",
+          "sha256": "d3cb06076057d6510b52cee300f2eb5510b178be39d845fe93392e089deb343f"
+        }
+      }
+    },
+    {
+      "id": "ed1ac21141f756858c117dc3e6880ddb9ed99bcefeece229f87ccd193bd56bc1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/4641",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-4641-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-12-18",
+      "note": "co sponsor of US-S-4641-2020 (cosponsor 2020-12-18): S 4641 (116th Congress): PEOPLE Act of 2020.",
+      "subjects": [
+        "Bars drilling on split-estate land until the operator files a surface use agreement, with exceptions",
+        "Keeps parcels managed by another federal agency out of lease sales unless that agency consents"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4641-2020.introduced.txt",
+          "sha256": "7d4f908148ed71a61e7a631369825ea8ee99b8ca4a139e3a2f3d2d734908e664"
+        }
+      }
+    },
+    {
+      "id": "1fb736502baa1e97f26478e24f96fccc3bd54729f13f380b2a702538100ff5f0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/5124",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-5124-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-11-17",
+      "note": "co sponsor of US-S-5124-2022 (cosponsor 2022-11-17): S 5124 (117th Congress): Chaco Cultural Heritage Area Protection Act of 2022.",
+      "subjects": [
+        "withdraws federal land around Chaco from mineral leasing",
+        "ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-5124-2022.introduced.txt",
+          "sha256": "a134eb639d986446107aad9df2c943fe316f9a6ca03032ba1b84911cbbad6e2c"
+        }
+      }
+    },
+    {
+      "id": "784077b870469c69d48fba6884f51d3869b5bcff0ce32d515afe030c6abfe5de",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/534",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-534-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-27",
+      "note": "prime sponsor of US-S-534-2023 (introduced 2023-02-27): S 534 (118th Congress): Buffalo Tract Protection Act.",
+      "subjects": [
+        "Withdraws about 4,288 acres of federal land from mineral leasing and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-534-2023.introduced.txt",
+          "sha256": "cca95f9ed17d7fddb347a70b078365ec358a2bf4103943e7bc329b546d0a3e48"
+        }
+      }
+    },
+    {
+      "id": "f6b8a2152f522d7fbebfb8d87fd5f1206596a017bc37e606b1f25619b36ff719",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1079",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-1079-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-04-09",
+      "note": "co sponsor of US-S-1079-2019 (cosponsor 2019-04-09): S 1079 (116th Congress): Chaco Cultural Heritage Area Protection Act of 2019.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:43:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1079-2019.introduced.txt",
+          "sha256": "3a28de5df7e850c56e08780aedbf518236ff4abfc3e0480f5ca1ec5dff14bff2"
+        }
+      }
+    },
+    {
+      "id": "0bf314166767fe79fdebccaef29a53b7902b9d8c773eda2e608354292e3f2fcc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2907",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-2907-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-05-22",
+      "note": "co sponsor of US-S-2907-2018 (cosponsor 2018-05-22): S 2907 (115th Congress): Chaco Cultural Heritage Area Protection Act of 2018.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2907-2018.introduced.txt",
+          "sha256": "e01b4daf8b713b01a79d245a42adfd566141bb1141e54f128860cd417bc190a4"
+        }
+      }
+    },
+    {
+      "id": "3e9fdba01022c9e6cb819b770e5fddf950a323704f65bc5093d99188bd1059d7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2924",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-2924-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-11-21",
+      "note": "prime sponsor of US-S-2924-2019 (introduced 2019-11-21): S 2924 (116th Congress): Bandelier National Park and Preserve Establishment Act.",
+      "subjects": [
+        "Withdraws land in the new national park and preserve from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2924-2019.introduced.txt",
+          "sha256": "e3a6d3a20e0df8d7856e338562ead20164d0b2aa7f697bc4690eea118b305b9b"
+        }
+      }
+    },
+    {
+      "id": "d68bafbe35b4723140edc3faeaea4886f8aef9c15fd1c3771ae83c572ae449d4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3185",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-3185-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-11-01",
+      "note": "prime sponsor of US-S-3185-2023 (introduced 2023-11-01): S 3185 (118th Congress): Tribal Cultural Areas Protection Act.",
+      "subjects": [
+        "Withdraws public land in designated Tribal cultural areas from mineral leasing",
+        "Withdraws recommended Tribal cultural areas until Congress decides otherwise"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3185-2023.introduced.txt",
+          "sha256": "090dbb0010d56aa978b8b1df63a5c7778106aeedf0bcdd5c341cec171e652a31"
+        }
+      }
+    },
+    {
+      "id": "58980612c877bbc293579b06d74b0574bac210728358dfb65b47565fc36f2014",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/390",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-390-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-02-15",
+      "note": "prime sponsor of US-S-390-2017 (introduced 2017-02-15): S 390 (115th Congress): Buffalo Tract Protection Act.",
+      "subjects": [
+        "Withdraws four BLM tracts from all mineral development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-390-2017.introduced.txt",
+          "sha256": "ba693733a88383c69029f7ca96ba854baca2717b1244cc6c86dc5e4ef3d844db"
+        }
+      }
+    },
+    {
+      "id": "ccf69c899236da1383d2fab011dfa88740f5415077e3237321f089ff8d3b0e08",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/432",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-432-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-02-16",
+      "note": "prime sponsor of US-S-432-2017 (introduced 2017-02-16): S 432 (115th Congress): Cerros del Norte Conservation Act.",
+      "subjects": [
+        "Withdraws two new wilderness areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-432-2017.introduced.txt",
+          "sha256": "ee2a21c00befc4a922c6d01ebeef915dfddfb2ee85092d5bbcb48f71b2904419"
+        }
+      }
+    },
+    {
+      "id": "adf0ad39bc1b4ae47b9936a3e4445ac66328afff4fe43422b072bfdfa618e708",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/436",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-436-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2017-02-16",
+      "note": "prime sponsor of US-S-436-2017 (introduced 2017-02-16): S 436 (115th Congress): San Juan County Settlement Implementation Act.",
+      "subjects": [
+        "Designates the Ah-shi-sle-pah Wilderness",
+        "Withdraws land selected by the Navajo Nation from leasing until it goes into trust"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-436-2017.introduced.txt",
+          "sha256": "94a4048ace11832cfa8765e765d46f5ee42f48df6d05b226dd45c5a81192a448"
+        }
+      }
+    },
+    {
+      "id": "0f7b753d818d33dea090292b516cc0d749e6c016cdaa178dae16a91de7440871",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/441",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-441-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-02-17",
+      "note": "co sponsor of US-S-441-2017 (cosponsor 2017-02-17): S 441 (115th Congress): Organ Mountains-Desert Peaks Conservation Act.",
+      "subjects": [
+        "Withdraws the new wilderness areas from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-441-2017.introduced.txt",
+          "sha256": "06c5a88ba2f52b38681ef99532a8641f2dc02d79b26a8562b009e2478653ad31"
+        }
+      }
+    },
+    {
+      "id": "abef85975affa7e440fec1e2f4559944e85a9e0697abe1f083faab2907996c28",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4423",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4423-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-06-16",
+      "note": "prime sponsor of US-S-4423-2022 (introduced 2022-06-16): S 4423 (117th Congress): Tribal Cultural Areas Protection Act.",
+      "subjects": [
+        "Withdraws public land in designated Tribal cultural areas from mineral leasing",
+        "Withdraws recommended Tribal cultural areas until Congress decides otherwise"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4423-2022.introduced.txt",
+          "sha256": "cbc97147ab2999371ea663f25b45d4c659a3618d5fe6b7b6ff28c2dce164e268"
+        }
+      }
+    },
+    {
+      "id": "0dddc242f52d48e340b36a8aa53cffd58ccd5fb5c4e1fa62d3ff690d388db35b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/4599",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-4599-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2020-09-16",
+      "note": "prime sponsor of US-S-4599-2020 (introduced 2020-09-16): S 4599 (116th Congress): Pecos Watershed Protection Act.",
+      "subjects": [
+        "Withdraws federal land in the Pecos Watershed from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4599-2020.introduced.txt",
+          "sha256": "3cc0821fb7c082e5e0f571def77f196c1c11308b93f2d534557255cc6249dc22"
+        }
+      }
+    },
+    {
+      "id": "b36c9cead1dee23ac658790d5155096e3ac819d26484618cab9df1ee50940308",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/526",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-526-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-02-14",
+      "note": "prime sponsor of US-S-526-2019 (introduced 2019-02-14): S 526 (116th Congress): Buffalo Tract Protection Act.",
+      "subjects": [
+        "Withdraws four BLM tracts from all mineral development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:45:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-526-2019.introduced.txt",
+          "sha256": "aaf46c1ed56ae2a525279aea78296f6941acf7cb68de17d1351921715376d2f3"
+        }
+      }
+    },
+    {
+      "id": "8376b1a5a5c58988e2eb548c78cd576703ff1b9e70922264a875fa87a9eeb435",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: nay (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "c0a3afaf654d36d4560e17e9d81ca99632c0ade4cd9cae309d671719c5a560d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/130",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-130-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 130 (Roll 623)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 130 (Roll 623), 2025-11-20: nay (tally 51–43); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan amendment for the Buffalo Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-130-2025.introduced.txt",
+          "sha256": "b9921e3a5d360464f9440c0d12c7a3bd2ea9beac41dbbe6d35b9117fbd1a4bd9"
+        }
+      }
+    },
+    {
+      "id": "108a68e1bdc55ed43360326de68c478a15d87c67905787bffcf0f45ef773d7ae",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: nay (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "369d3e0d9c51d937562e93a18f552da179aff6978b18caeea64f998e1ad3d3ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: nay (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "6beae1aca92efb86e082041f7f03be9dc4c4a1a58d1e6f69a9cd11f0e7d46334",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: nay (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
     }
   ],
   "searches": [

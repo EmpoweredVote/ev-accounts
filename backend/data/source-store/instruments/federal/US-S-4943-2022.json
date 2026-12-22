@@ -1,0 +1,44 @@
+{
+  "id": "US-S-4943-2022",
+  "scope": "federal",
+  "title": "S 4943 (117th Congress): Preserving the Gulf Test Range to Ensure Military Readiness Act",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/senate-bill/4943",
+    "https://www.govinfo.gov/bulkdata/BILLS/117/2/s/BILLS-117s4943is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "109 S4943 IS: Preserving the Gulf Test Range to Ensure Military Readiness Act U.S. Senate 2022-09-22 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II117th CONGRESS2d SessionS. 4943IN THE SENATE OF THE UNITED STATESSeptember 22, 2022Mr. Rubio (for himself and Mr. Scott of Florida) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo establish a moratorium on energy development in certain areas of the Gulf of Mexico, and for other purposes. 1.Short titleThis Act may be cited as the Preserving the Gulf Test Range to Ensure Military Readiness Act.2.Moratorium on energy development in certain areas of Gulf of Mexico(a)DefinitionsIn this section:(1)Military Mission LineThe term Military Mission Line has the meaning given the term in section 102 of the Gulf of Mexico Energy Security Act of 2006 (43 U.S.C. 1331 note; Public Law 109–432).(2)SecretaryThe term Secretary means the Secretary of the Interior.(b)MoratoriumEffective during the period beginning on the date of enactment of this Act and ending on June 30, 2032, the Secretary shall not offer for leasing, preleasing, or any related activity for energy development of any kind—(1)any area east of the Military Mission Line in the Gulf of Mexico; or(2)any area of the outer Continental Shelf described in subparagraph (A), (B), or (C) of paragraph (2) of subsection (d), if oil, gas, wind, or any other form of energy exploration, leasing, or development in that area has been identified in a report under that subsection as having any adverse effect on the national security of the United States or the military readiness or testing capabilities of the Department of Defense.(c)Environmental exceptionsNotwithstanding subsection (b), the Secretary may issue leases in areas described in that subsection for environmental conservation purposes, including the purposes of shore protection, beach nourishment and restoration, wetlands restoration, and habitat protection.(d)Reports(1)In generalNot later than 180 days after the date of enactment of this Act, and not later than June 30, 2031, the Secretary of Defense shall submit to the Committees on Appropriations and Armed Services of the Senate and the Committees on Appropriations and Armed Services of the House of Representatives a report that describes the impact of oil, gas, wind, and any other form of energy exploration, leasing, or development in areas of the outer Continental Shelf described in paragraph (2) on the national security of the United States and the military readiness and testing capabilities of the Department of Defense.(2)Areas describedThe areas of the outer Continental Shelf referred to in paragraph (1) are the following:(A)Any area west of the Military Mission Line in the Gulf of Mexico.(B)The South Atlantic Planning Area.(C)The Straits of Florida Planning Area.",
+  "sponsors": [
+    {
+      "name": "Marco Rubio",
+      "politician_id": "7c8e4442-e13e-485a-8993-b05ca110410d",
+      "role": "prime",
+      "version": "introduced 2022-09-22"
+    },
+    {
+      "name": "Rick Scott",
+      "politician_id": "129c2764-370c-4385-ad64-4cb5744c3541",
+      "role": "co",
+      "version": "cosponsor 2022-09-22"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:35:07.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4943-2022.introduced.txt",
+      "sha256": "d29df9417e12e4dd8cda4cdbdd2ffd36deafbd400f578d53e2aa40191ab3561c"
+    }
+  }
+}

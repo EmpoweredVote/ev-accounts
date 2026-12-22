@@ -228,6 +228,142 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "8bd9a9086844533af56973938fb7d54477af73e2b24a05225a33f5351fffef74",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/367",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-367-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-02-11",
+      "note": "co sponsor of US-S-367-2019 (cosponsor 2019-02-11): S 367 (116th Congress): ANTIQUITIES Act.",
+      "subjects": [
+        "Withdraws new wilderness areas and certain parcels in New Mexico and Nevada from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:44:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-367-2019.introduced.txt",
+          "sha256": "582917c5244a0d0f764c5743e636a940994cc5a49430e239ae62f1b6afc08111"
+        }
+      }
+    },
+    {
+      "id": "b9692a7b9d484cfd6def5da0b1376e718e107e1583588b2b96aafd5c015adfb9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/827",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-827-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-04-01",
+      "note": "co sponsor of US-S-827-2019 (cosponsor 2019-04-01): S 827 (116th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans new oil, gas and mining development in special corridor management areas",
+        "Bans oil and gas leasing and mining that impairs roadless land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:30:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-827-2019.introduced.txt",
+          "sha256": "a09edf26164cbc918a095d143d866b2ea27cc0c9d9ac7a63632aff4fd030ccf3"
+        }
+      }
+    },
+    {
+      "id": "3a2a7cf819475aca12ef26cf3ed5226c68dc83b547a3a6f3110cc0da6f3f91fc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1276",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1276-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-21",
+      "note": "co sponsor of US-S-1276-2021 (cosponsor 2021-04-21): S 1276 (117th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans oil, gas and mining development in special corridor management areas",
+        "Bans oil and gas leasing and mining that impairs roadless land once an evaluation is complete"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:38:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1276-2021.introduced.txt",
+          "sha256": "579a3656cf4194f268075def220103bd8a389ee045a4624795966247f00a1417"
+        }
+      }
+    },
+    {
+      "id": "a586fbcb5e273a85a23e16249cc4b78058e9793e0fdadd5057ee8515b0d33b4c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/936",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-936-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-25",
+      "note": "co sponsor of US-S-936-2017 (cosponsor 2017-04-25): S 936 (115th Congress): Northern Rockies Ecosystem Protection Act.",
+      "subjects": [
+        "Bans new oil, gas and mining development in special corridor management areas",
+        "Bans oil and gas leasing and mining that impairs roadless land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:45:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-936-2017.introduced.txt",
+          "sha256": "ba23722ccb09b7499e844faf550fdacff30b9188002a8c61665325eb2cc75467"
+        }
+      }
+    },
+    {
+      "id": "8376b1a5a5c58988e2eb548c78cd576703ff1b9e70922264a875fa87a9eeb435",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-02",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "nay",
+      "motion": "Passed Senate without amendment (Roll 43)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, Passed Senate without amendment (Roll 43), 2017-02-02: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
     }
   ],
   "searches": []

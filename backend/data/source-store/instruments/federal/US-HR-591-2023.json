@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-591-2023",
+  "scope": "federal",
+  "title": "HR 591 (118th Congress): Strategic Production Response and Implementation Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/591",
+    "https://www.govinfo.gov/bulkdata/BILLS/118/1/hr/BILLS-118hr591ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "118 HR 591 IH: Strategic Production Response and Implementation Act U.S. House of Representatives 2023-01-27 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I118th CONGRESS1st SessionH. R. 591IN THE HOUSE OF REPRESENTATIVESJanuary 27, 2023Mr. Biggs introduced the following bill; which was referred to the Committee on Energy and CommerceA BILLTo provide for the development of a plan to increase oil and gas production under oil and gas leases of Federal lands under the jurisdiction of the Secretary of Agriculture, the Secretary of Energy, the Secretary of the Interior, and the Secretary of Defense in conjunction with a drawdown of petroleum reserves from the Strategic Petroleum Reserve. 1.Short titleThis Act may be cited as the Strategic Production Response and Implementation Act. 2.Compensatory production increase planSection 161 of the Energy Policy and Conservation Act (42 U.S.C. 6241) is amended by adding at the end the following new subsection: (k)Plan (1)In generalExcept in the case of a severe energy supply interruption described in subsection (d), the Secretary may not execute the first drawdown of petroleum products in the Reserve after the date of enactment of this subsection, whether through sale, exchange, or loan, until the Secretary has developed and implemented a plan to increase the percentage of Federal lands (including submerged lands of the Outer Continental Shelf) under the jurisdiction of the Secretary of Agriculture, the Secretary of Energy, the Secretary of the Interior, and the Secretary of Defense leased for oil and gas production by the same percentage as the percentage of petroleum in the Strategic Petroleum Reserve that is to be drawn down in that first and subsequent drawdowns, subject to the limitation under paragraph (2). (2)LimitationThe plan required by paragraph (1) shall not provide for a total increase in the percentage of Federal lands described in paragraph (1) leased for oil and gas production in excess of 10 percent. (3)ConsultationThe Secretary shall prepare the plan required by paragraph (1) in consultation with the Secretary of Agriculture, the Secretary of the Interior, and the Secretary of Defense..",
+  "sponsors": [
+    {
+      "name": "Andy Biggs",
+      "politician_id": "8118811a-aadd-4eb9-9208-de0f5d3b29ad",
+      "role": "prime",
+      "version": "introduced 2023-01-27"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:37:25.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-591-2023.introduced.txt",
+      "sha256": "251b0478a4325765c4171fd43f632d8ff3acea0a310e3c4c43f52cd9c0e8d89e"
+    }
+  }
+}

@@ -198,6 +198,434 @@
         "fetched_at": "2026-12-03T00:46:34.507Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dbf66548422a2347dd3d66f6c9cf20e42f411615fea5177048f0702d8d535972",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1321",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1321-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-04-22",
+      "note": "prime sponsor of US-S-1321-2021 (introduced 2021-04-22): S 1321 (117th Congress): Casa Grande Ruins National Monument Boundary Modification Act of 2021.",
+      "subjects": [
+        "Withdraws small federal parcels at the monument from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1321-2021.introduced.txt",
+          "sha256": "87bf3fc18642d10970cffe0aaa58f8dd7c6bdda17629a263e9aaea9b7db44eae"
+        }
+      }
+    },
+    {
+      "id": "6de5b3a4ea25a78cb2dad7c21302856fe4abee8f8704f1118ff550fd23ae2bcb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3617",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-3617-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-01-13",
+      "note": "prime sponsor of US-S-3617-2026 (introduced 2026-01-13): S 3617 (119th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2026.",
+      "subjects": [
+        "Permanently withdraws the national forest land needed for a water pipeline project from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:29:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3617-2026.introduced.txt",
+          "sha256": "760d7f4d9c0ad0095f3d9e2a9c1a5c6fb99093bed01cc1a5cc5dbb65bd1ceaba"
+        }
+      }
+    },
+    {
+      "id": "9a65c322474610ea78136721cb73ee20ad7580d765b36c25ace13e48b3299bbb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/909",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-909-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-10",
+      "note": "co sponsor of US-S-909-2025 (cosponsor 2025-03-10): S 909 (119th Congress): La Paz County Solar Energy and Job Creation Act.",
+      "subjects": [
+        "withdraws about 3,400 acres to be conveyed to the county from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:40:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-909-2025.introduced.txt",
+          "sha256": "2dc53635a8d4a92a767dc3747e00c2b1125cdca37a4113119aca54598a490596"
+        }
+      }
+    },
+    {
+      "id": "d43cccc2a243fe1311d265ba5fd895de7ca70b9c75db7a11cfa52285b7d4d171",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1657",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1657-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-30",
+      "note": "co sponsor of US-S-1657-2023 (cosponsor 2023-05-30): S 1657 (118th Congress): La Paz County Solar Energy and Job Creation Act.",
+      "subjects": [
+        "Withdraws about 4,800 acres of federal land from mining and mineral leasing as part of a sale to the county"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:38:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1657-2023.introduced.txt",
+          "sha256": "cc4d49db831b92b137a4428f8287a1c3744d8466dd1490e42c2b7ddf59a3f599"
+        }
+      }
+    },
+    {
+      "id": "ea65309651f574f6669dd6a9d437d753218b7c974568e4f26ae1001958d88e92",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2262",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2262-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-12",
+      "note": "co sponsor of US-S-2262-2023 (cosponsor 2023-07-12): S 2262 (118th Congress): Baaj Nwaavjo I’tah Kukveni Grand Canyon National Monument Act.",
+      "subjects": [
+        "Withdraws public land in the new national monument from mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:28:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2262-2023.introduced.txt",
+          "sha256": "f77f1b0e13ac9e8851433f1d4ea495b996371c4aa002cf5b5fe0946904bcf7cf"
+        }
+      }
+    },
+    {
+      "id": "6fdfb6961c929d891ccb9877a721c9f50fe5dd762c199a6fd201709b24dcdee8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3119",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-3119-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-12-17",
+      "note": "co sponsor of US-S-3119-2019 (cosponsor 2020-12-17): S 3119 (116th Congress): Casa Grande Ruins National Monument Boundary Modification Act of 2019.",
+      "subjects": [
+        "Withdraws about 11 acres being added to the monument from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:39:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3119-2019.introduced.txt",
+          "sha256": "d1495c5ed11fab5a36773e1bffc36c0459321c9bbb28108de2b56bd9a733abe8"
+        }
+      }
+    },
+    {
+      "id": "79f01b549a45d716b54ec4394776fa508aa10c4875def75bef18f5132332432d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3127",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-3127-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-12-19",
+      "note": "co sponsor of US-S-3127-2019 (cosponsor 2020-12-19): S 3127 (116th Congress): Grand Canyon Centennial Protection Act.",
+      "subjects": [
+        "Withdraws about 1,006,545 acres in the Grand Canyon region from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:44:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3127-2019.introduced.txt",
+          "sha256": "7815a11f2224d7218aaf2deba54b2ec727efa72e2df88f9e8951d6cfe42e0c56"
+        }
+      }
+    },
+    {
+      "id": "5007cd68c24c2f273b469815d01703eb67658e8eb9b379e3036d47843261b250",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/387",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-387-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-23",
+      "note": "co sponsor of US-S-387-2021 (cosponsor 2021-02-23): S 387 (117th Congress): Grand Canyon Protection Act.",
+      "subjects": [
+        "Withdraws about one million acres near the Grand Canyon from mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:34:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-387-2021.introduced.txt",
+          "sha256": "5503548ed8d58c79f94d1ab00ef801d99e96426c5d5d344733a7f066630be1b1"
+        }
+      }
+    },
+    {
+      "id": "0cdf0fc763415fef782a1ddb30ff5866b7fa1cde84265925f8b3699290aba4c2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/4475",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-4475-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-12-19",
+      "note": "co sponsor of US-S-4475-2020 (cosponsor 2020-12-19): S 4475 (116th Congress): La Paz County Solar Energy and Job Creation Act.",
+      "subjects": [
+        "Withdraws about 4,800 acres of federal land from mining and mineral leasing as part of a sale to the county"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4475-2020.introduced.txt",
+          "sha256": "c8cdbcaced668f16e7cc0aac05c7984c8d3907434f666120cb6b5a0682076318"
+        }
+      }
+    },
+    {
+      "id": "a72f2dbcdd1b2eb4a9a5e523d62419bef2ebf45b6e1a3f97c89c520290a603e7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4705",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-4705-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-07-11",
+      "note": "prime sponsor of US-S-4705-2024 (introduced 2024-07-11): S 4705 (118th Congress): Yavapai-Apache Nation Water Rights Settlement Act of 2024.",
+      "subjects": [
+        "Permanently withdraws national forest land needed for the Cragin-Verde water pipeline from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:45:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4705-2024.introduced.txt",
+          "sha256": "b4aecc595d6dc5e2f5816a86ce75624a113c8aa9a48b594e7cdcc430142c1e7c"
+        }
+      }
+    },
+    {
+      "id": "291d5995466a2c29969154d7e3d5c9874275ca90db6d0d0721e9cc783ece4319",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/528",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-528-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-02",
+      "note": "co sponsor of US-S-528-2021 (cosponsor 2021-03-02): S 528 (117th Congress): La Paz County Solar Energy and Job Creation Act.",
+      "subjects": [
+        "Withdraws about 4,800 acres of federal land from mining and mineral leasing as part of a sale to the county"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:29:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-528-2021.introduced.txt",
+          "sha256": "d259167de2af0fb158e6da9f6c941ed60c641e29d47f520bb4c7b675189ae44b"
+        }
+      }
+    },
+    {
+      "id": "e8d7ff9024491cc005d3ec3f4579ae47f75eae808137d69b56c9a1ef2b673fca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/739",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-739-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-03-09",
+      "note": "prime sponsor of US-S-739-2023 (introduced 2023-03-09): S 739 (118th Congress): A bill to clarify jurisdiction with respect to certain Bureau of Reclamation pumped storage development, and for other purposes.",
+      "subjects": [
+        "Permanently withdraws National Forest land along the Salt River from mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+        "fetched_at": "2026-12-22T19:35:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-739-2023.introduced.txt",
+          "sha256": "4ac705823c283be13ec7f7cfc5bf9cd13f3f2135d14ff86f55423c80d65fcd9b"
+        }
+      }
+    },
+    {
+      "id": "5fa39fe8272e07fe29ff277932657edc10a440b24989a7e989ce2a33e634ef43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/104",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-104-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 104 (Roll 549)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 104 (Roll 549), 2025-10-08: nay (tally 52–47); census gate: none.",
+      "subjects": [
+        "cancels the Miles City land use plan amendment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-104-2025.introduced.txt",
+          "sha256": "5279c5f3d2526b6d53e04a8765162b00359b67d8a810d7e5314cbb0d1e0ca243"
+        }
+      }
+    },
+    {
+      "id": "108a68e1bdc55ed43360326de68c478a15d87c67905787bffcf0f45ef773d7ae",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/80",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-SJRES-80-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution S.J.Res. 80 (Roll 599)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution S.J.Res. 80 (Roll 599), 2025-10-30: nay (tally 52–45); census gate: none.",
+      "subjects": [
+        "overturns the 2022 plan that closed parts of the Alaska petroleum reserve to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-SJRES-80-2025.introduced.txt",
+          "sha256": "f4400409aebd3e24759ad922657e80a5ccf32ddf88c36c551f46ec25ef1df727"
+        }
+      }
+    },
+    {
+      "id": "369d3e0d9c51d937562e93a18f552da179aff6978b18caeea64f998e1ad3d3ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-105-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 105 (Roll 556)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 105 (Roll 556), 2025-10-08: nay (tally 50–45); census gate: none.",
+      "subjects": [
+        "Cancels the federal land management plan for the North Dakota Field Office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:45:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-105-2025.introduced.txt",
+          "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
+        }
+      }
+    },
+    {
+      "id": "6beae1aca92efb86e082041f7f03be9dc4c4a1a58d1e6f69a9cd11f0e7d46334",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/131",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-131-2025",
+      "act": "nay",
+      "motion": "On the Joint Resolution H.J.Res. 131 (Roll 632)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US Senate, On the Joint Resolution H.J.Res. 131 (Roll 632), 2025-12-04: nay (tally 49–45); census gate: none.",
+      "subjects": [
+        "cancels the December 2024 leasing plan for the Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-22T19:46:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-131-2025.introduced.txt",
+          "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
+        }
+      }
     }
   ],
   "searches": [

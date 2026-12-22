@@ -1,0 +1,49 @@
+{
+  "id": "US-S-3986-2022",
+  "scope": "federal",
+  "title": "S 3986 (117th Congress): Gas Prices Relief Act of 2022",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/senate-bill/3986",
+    "https://www.govinfo.gov/bulkdata/BILLS/117/2/s/BILLS-117s3986is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "117 S3986 IS: Gas Prices Relief Act of 2022 U.S. Senate 2022-03-31 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II117th CONGRESS2d SessionS. 3986IN THE SENATE OF THE UNITED STATESMarch 31, 2022Mr. Marshall (for himself, Mr. Braun, and Mr. Daines) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo delay the effectiveness of certain new rules or regulations relating to the United States energy sector.1.Short titleThis Act may be cited as the Gas Prices Relief Act of 2022.2.Energy regulations holiday(a)In generalDuring the period described in subsection (b), no Federal agency shall finalize any rule or regulation that would cause—(1)a decrease in domestic oil, gas, or biofuels production;(2)an increase in gasoline prices; or(3)any negative effects on domestic energy production, domestic electricity generation, transmission of fuel or electricity, infrastructure development, or transportation fuels.(b)Period describedThe period referred to in subsection (a) is the period beginning on the date of enactment of this Act and ending on the earlier of—(1)January 1, 2023; and(2)the date on which the national average consumer gasoline price is $2.60 per gallon or less.",
+  "sponsors": [
+    {
+      "name": "Roger Marshall",
+      "politician_id": "9df12eb2-bc9a-4083-8004-1af4167342ea",
+      "role": "prime",
+      "version": "introduced 2022-03-31"
+    },
+    {
+      "name": "Mike Braun",
+      "role": "co",
+      "version": "cosponsor 2022-03-31"
+    },
+    {
+      "name": "Steve Daines",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d",
+      "role": "co",
+      "version": "cosponsor 2022-03-31"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:29:22.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-3986-2022.introduced.txt",
+      "sha256": "e97216440bc4e3fc3a8e824198f9031dbc2ee1af36e035d7eec1d382c720e3b3"
+    }
+  }
+}
