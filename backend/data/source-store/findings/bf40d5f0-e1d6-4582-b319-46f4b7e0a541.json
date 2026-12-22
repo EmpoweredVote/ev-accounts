@@ -106,6 +106,37 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "fossil fuels and natural gas",
+        "shoreline protection"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "identity confirmed: Wikipedia page https://en.wikipedia.org/wiki/Andrew_Rice_(Virginia_politician) shows a member of the Virginia House of Delegates, 98th district (Virginia Beach), since the March 17, 2026 special election, on the Counties, Cities and Towns and Transportation committees",
+        "search 1 (name + oil gas drilling): returned only general Virginia drilling regulation pages; nothing naming him",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): returned general offshore drilling news and advocacy pages; nothing naming him",
+        "search 3 (name + fracking / coal mining): returned his profile pages and unrelated bills by other legislators; nothing on the subject",
+        "search 4 (name + energy issues): returned his profile pages and the pages of other legislators; no energy statement by him found",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Virginia): returned general advocacy and state agency pages; nothing naming him",
+        "search 6 (site search of the campaign site for drilling oil gas energy): returned no pages from the campaign site, only unrelated oil industry pages",
+        "campaign site https://www.ricefordelegate.com and its issues page https://www.ricefordelegate.com/issues/ read: lists affordability, public safety, agriculture and a line about protecting the shoreline; no drilling, mining or fossil fuel statement",
+        "blocked: https://ballotpedia.org/Andrew_Rice_(Virginia) (403 from the host)",
+        "House member page https://house.vga.virginia.gov/members/H0407 fetched; returned only script code, no usable text, nothing on the subject",
+        "iVoter guide profile appeared in search results with no issue answers (per the search summary); not opened",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:51:06.774Z",
+      "by": "source-collector"
     }
   ]
 }

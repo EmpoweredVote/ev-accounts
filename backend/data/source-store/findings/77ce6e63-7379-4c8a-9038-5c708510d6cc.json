@@ -671,6 +671,37 @@
       "found": 0,
       "at": "2026-10-30T22:55:47.089Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuel moratorium",
+        "natural gas",
+        "clean energy"
+      ],
+      "places": [
+        "status check: sitting member of the Virginia House of Delegates for the 25th district (first elected 2021, re-elected 2023); confirmed by an encyclopedia page and the legislature's member listing; no primary loss or withdrawal found",
+        "On the Record: 0 appearances, 0 candidate meetings",
+        "search 1 (name + oil gas drilling): returned only unrelated pages, one about a different person with the same surname; nothing on the subject",
+        "search 2 (name + offshore drilling or oil and gas leasing, Virginia): returned general Virginia offshore drilling pages that do not name her; nothing on the subject",
+        "search 3 (name + fracking or coal mining): returned unrelated pages and a different writer with a similar name; nothing on the subject",
+        "search 4 (name + energy issues): returned other members' issue pages and a different person; nothing on the subject",
+        "search 5 (name + fossil fuels or natural gas or coal mine statement, Virginia): returned advocacy and state energy office documents that do not name her; nothing on the subject",
+        "search 6 (official site only, drilling oil gas energy): the site-restricted search returned no pages from her site; I fetched https://sewellfordelegate.com directly and it is a one-page campaign site with no energy, drilling, oil, gas or coal text",
+        "campaign site https://sewellfordelegate.com: read, nothing on the subject",
+        "official House member page https://hodnav.house.virginia.gov/members/H0343: script-driven page, no readable content; not reviewed",
+        "Ballotpedia https://ballotpedia.org/Briana_Sewell: blocked: https://ballotpedia.org/Briana_Sewell (empty response)",
+        "news search on name plus subject words: only third-party tracker summaries (a clean-energy study resolution and a vote on a natural gas bill); not opened or verified, so not saved",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:51:20.444Z",
+      "by": "source-collector"
     }
   ]
 }

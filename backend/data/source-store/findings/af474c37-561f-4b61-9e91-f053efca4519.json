@@ -1,6 +1,27 @@
 {
   "politician_id": "af474c37-561f-4b61-9e91-f053efca4519",
-  "findings": [],
+  "findings": [
+    {
+      "id": "905cdc8b35eb9974978d2b52dc1dad4144bbaf1225c293d189fb7776f6991fff",
+      "kind": "own-words",
+      "url": "https://votekimharless.com/priorities",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Washington leads on clean energy, but the transition only works if it lowers costs for families and puts union workers to work. Getting there means building fast and building fair.",
+      "note": "Energy section of her campaign priorities page. Speaks only to building clean energy; says nothing about oil, gas or coal drilling or mining. Listed items include building wind, solar, storage and transmission and clearing the clean energy permitting backlog. Date is when fetched; page is undated.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:22.262Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +47,38 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:43:06.480Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "no new fossil fuel drilling or mining statement found",
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "scope: candidate for State Representative, 49th Legislative District; the campaign site's home page says she advanced to the November 3, 2026 general election ballot (https://votekimharless.com)",
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + oil gas drilling): returned only unrelated lease and well listings for the surname; nothing on the subject",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): returned general coverage of the coast leasing fight; nothing naming her",
+        "search 3 (name + fracking OR coal mining): returned unrelated pages; nothing on the subject",
+        "search 4 (name + energy issues): returned other officials' energy pages; leads to her BallotReady profile and campaign site found in a follow-up search",
+        "search 5 (name + fossil fuels OR natural gas OR coal mine statement Washington): returned general state policy pages; nothing naming her",
+        "search 6 (official site drilling oil gas energy): the campaign site name did not come up in search; fetched https://votekimharless.com and https://votekimharless.com/priorities directly; only a clean energy section, no drilling or mining text",
+        "campaign site home page and priorities page read (own pages)",
+        "BallotReady profile read: Environment / Energy stances, clean energy only",
+        "ivoterguide candidate page read: energy questions marked did not answer",
+        "blocked: https://ballotpedia.org/Kim_D._Harless_(Vancouver_City_Council_Position_1,_Washington,_candidate_2025) (empty page)",
+        "blocked: https://www.newsfromthestates.com/article/here-are-contenders-replace-outgoing-lawmakers-was-legislature (403)",
+        "not reviewed: https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-49-2026-primary/ (page text did not load without scripts)",
+        "sponsor list: covered by bulk bill data (she holds no legislative seat; city council member)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:58:22.262Z",
       "by": "source-collector"
     }
   ]

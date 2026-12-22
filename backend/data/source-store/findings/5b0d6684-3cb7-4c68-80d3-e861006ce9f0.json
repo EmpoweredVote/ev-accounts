@@ -1,6 +1,28 @@
 {
   "politician_id": "5b0d6684-3cb7-4c68-80d3-e861006ce9f0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e7a6ffea8a37de5392d634dbce741da649f9e8c42ad345498ff17739c5dcaa03",
+      "kind": "own-words",
+      "url": "https://davidforutah.com/publiclands",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Early in the 20th century, state leaders recognized that mining, logging, and pollution threatened Oregon’s natural beauty.",
+      "note": "Closest passage found. On his public lands page he cites Oregon's state parks as a model for Utah, mentioning mining only as one past threat to natural areas. It does not address oil, gas or coal drilling or mining in Utah. Page is undated; date is the fetch date.",
+      "subjects": [
+        "public land protection and mining",
+        "state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:50:25.517Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -53,6 +75,41 @@
       ],
       "found": 0,
       "at": "2026-11-23T21:48:48.452Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling and mining",
+        "opening closed public land",
+        "pipelines and export terminals",
+        "methane and old-well clean-up",
+        "severance taxes",
+        "moving to clean energy",
+        "public land protection and mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "status: confirmed on the 2026 general ballot for Utah House District 62 (https://www.sltrib.com/news/politics/2026/10/12/norm-thurston-faces-david-chappell/); a later news story (https://www.ksl.com/article/51645075) reports he won the Nov. 3 election",
+        "search 1 'David Chappell oil gas drilling': returned his Ballotpedia page, voter guides and a news story on his win; nothing from him on drilling",
+        "search 2 'David Chappell offshore drilling OR oil and gas leasing Utah': returned only federal land-agency lease sale pages that do not mention him; nothing on the subject",
+        "search 3 'David Chappell fracking OR coal mining': returned his race coverage and general Utah mining pages; nothing from him on the subject",
+        "search 4 'David Chappell energy issues': returned general Utah energy reports; nothing naming him",
+        "search 5 'David Chappell fossil fuels OR natural gas OR coal mine statement Utah': returned coal news that does not mention him; nothing on the subject",
+        "search 6 site search of the campaign site for drilling oil gas energy: the search tool ignored the site filter; read the campaign site home, plan, planpoints and public lands pages directly (https://davidforutah.com/publiclands); the priorities page returned empty",
+        "campaign site: no page on drilling, oil, gas, coal or energy; the public lands page is on state parks and the Great Salt Lake",
+        "https://ivoterguide.com/candidate/95060/race/33794/election/1486: energy and environment questions left unanswered",
+        "https://www.sltrib.com/news/politics/2026/10/12/norm-thurston-faces-david-chappell/: questionnaire answers on corruption, cost of living, water; nothing on drilling or mining",
+        "https://www.ksl.com/article/51645075: post-election interview; nothing on drilling or mining",
+        "blocked: https://ballotpedia.org/David_Chappell (empty page to curl and to the fetch tool)",
+        "sponsor list: covered by bulk bill data; he takes office in the January 2027 session so has no prior votes"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:50:25.517Z",
       "by": "source-collector"
     }
   ]

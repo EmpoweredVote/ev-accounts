@@ -1134,7 +1134,54 @@
           "sha256": "94b984934095112c128ea57c3a6b6d0f8c03ee5eefd39970afb718b33e489762"
         }
       }
+    },
+    {
+      "id": "8bd00a920aedb18642c0e9cae3609aabfdfad1428b9a7e8985982abdddd08ea8",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House%20Joint%20Memorials/4003-Fossil%20fuel%20treaty.htm",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "note": "Named among the sponsors on House Joint Memorial 4003 (Fossil fuel treaty), a non-binding memorial. It endorses a Fossil Fuel Non-Proliferation Treaty, says the state agrees with the need to end the expansion of new coal, oil and gas production, and affirms the need for a plan to phase out existing fossil fuel production with protections for workers.",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:40.000Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on this person, only general drilling pages",
+        "search 2 offshore drilling / oil and gas leasing Washington: nothing on this person",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: found her House member page and a 2024 voter guide; energy record thin (low-income energy aid, clean energy utility bill), nothing on drilling or mining",
+        "search 5 fossil fuels / natural gas / coal mine statement: led to House Joint Memorial 4003 (2025) with her among its listed sponsors; no personal statement",
+        "search 6 official site: blocked: https://housedemocrats.wa.gov/taylor/ (access denied; site search returned nothing)",
+        "Ballotpedia: page fetched, nothing on the subject",
+        "sponsor list: covered by bulk bill data (HJM 4003 page read only to cite its text)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:59:40.000Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -819,6 +819,38 @@
       "found": 0,
       "at": "2026-11-13T20:36:39.776Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "pipelines and export terminals",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + oil gas drilling): returned only general drilling pages, none naming her",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): returned federal offshore leasing pages, none naming her",
+        "search 3 (name + fracking OR coal mining): returned general fracking and coal pages, none naming her",
+        "search 4 (name + energy issues): returned a voter guide listing and a bill tracker page, no energy statement from her",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Washington): returned coal plant news about other officials and a state energy council contact list, no statement from her",
+        "search 6 (official site only, drilling oil gas energy): no page from her site on the subject",
+        "official House member page https://housedemocrats.wa.gov/donaghy/ read via fetch tool: confirms 44th District representative, no energy, drilling or fossil fuel content; news and biography pages blocked: https://housedemocrats.wa.gov/donaghy/news/",
+        "blocked: https://ballotpedia.org/Brandy_Donaghy (403); search snippets show she filed for re-election in the August 4, 2026 primary and is listed on the 2026 general election voter guide",
+        "no separate campaign site found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:59:36.778Z",
+      "by": "source-collector"
     }
   ]
 }

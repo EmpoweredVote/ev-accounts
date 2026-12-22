@@ -636,6 +636,46 @@
           "sha256": "3861935c2658428bcc55de737ffe1a9d4bb8b59f34707211b4149280a25acc6b"
         }
       }
+    },
+    {
+      "id": "56fbccd5e0fb6097517aa3e09eaa4ab1c44704f2be8ae5179e00d41918e8611b",
+      "kind": "own-words",
+      "url": "https://www.karenkeysgamarra.com/issue-environment",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "We all need clean air, water, and land and it is best to develop a thriving clean energy-based economy.",
+      "note": "Campaign issue page for the House seat; says the state should build a clean energy economy. It does not mention drilling or mining for oil, gas or coal; saved as the closest material.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:53:27.639Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "20ca10946787c3329c53d54e62f5a7597016415e3847ce3617cb8147d5192cb9",
+      "kind": "own-words",
+      "url": "https://www.karenkeysgamarra.com/issue-environment",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I support efforts to enact state policy to address climate change, including the Virginia Clean Economy Act provisions.",
+      "note": "Campaign issue page; supports state climate policy and the Virginia Clean Economy Act. Nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:53:27.639Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -658,6 +698,33 @@
       "found": 1,
       "at": "2026-10-28T16:28:26.265Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking and coal mining",
+        "fossil fuels statement"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 (oil gas drilling): returned only general drilling coverage, nothing naming her",
+        "search 2 (offshore drilling or oil and gas leasing, Virginia): nothing naming her",
+        "search 3 (fracking or coal mining): nothing naming her",
+        "search 4 (energy issues): returned her campaign environment page, which was read",
+        "search 5 (fossil fuels, natural gas, coal mine statement, Virginia): nothing with her own statement; a conservation group page lists her among House members only in an ad announcement, no text of hers",
+        "search 6 (her campaign site, drilling oil gas energy): the search returned no pages from the site; the campaign environment page was fetched directly instead",
+        "the campaign site environment page https://www.karenkeysgamarra.com/issue-environment (read; clean energy only, no drilling or mining mention)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Karen_Keys-Gamarra (fetch returned an empty page); a search summary confirmed she is the sitting delegate for District 7, re-elected Nov 4 2025",
+        "news story with her 2025 candidate questionnaire https://patch.com/virginia/reston/karen-keys-gamarra-running-reelection-house-delegates-candidate-questionnaire (read; mentions environment only in general, nothing on drilling or mining)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:53:27.639Z",
+      "by": "source-collector"
     }
   ]
 }

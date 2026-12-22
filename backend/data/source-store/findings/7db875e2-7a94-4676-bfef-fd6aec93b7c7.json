@@ -240,6 +240,35 @@
       "found": 3,
       "at": "2026-11-13T20:44:23.968Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "natural gas",
+        "energy issues"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "https://leg.wa.gov/legislators/member/35413 (own member page, fetched): confirms Representative, District 2 Position 2, minority caucus chair; lists committees; nothing on drilling or mining",
+        "search 1 ('Matt Marshall' oil gas drilling): returned only unrelated people and oil industry figures; nothing on this person",
+        "search 2 (offshore drilling OR oil and gas leasing Washington): returned only general offshore leasing news and other officials; nothing naming this person",
+        "search 3 (fracking OR coal mining): returned unrelated people and general articles; nothing on this person",
+        "search 4 (energy issues, campaign or issue page): returned his member page and bill trackers; no energy issue page found",
+        "search 5 (fossil fuels OR natural gas OR coal mine statement Washington): returned state coal-plant and gas news and a different legislator; nothing naming this person",
+        "search 6 (official site drilling oil gas energy): site-restricted search returned no pages from the House caucus site; the caucus page fetch at https://housereprepublicans.wa.gov/marshall/ returned no usable text: blocked",
+        "extra search ('Rep. Matt Marshall' energy OR gas OR oil): returned other officials only",
+        "Ballotpedia: not reviewed (allowance used on searches that returned nothing on the subject)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:02:28.396Z",
+      "by": "source-collector"
     }
   ]
 }

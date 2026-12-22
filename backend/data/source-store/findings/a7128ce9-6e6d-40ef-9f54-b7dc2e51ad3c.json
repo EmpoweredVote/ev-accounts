@@ -302,6 +302,34 @@
       "found": 1,
       "at": "2026-10-30T23:52:14.826Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Karen Robins Carnegie\" oil gas drilling: returned only unrelated think-tank pages, nothing on her",
+        "search 2 offshore drilling OR oil and gas leasing Virginia: general Virginia offshore coverage, nothing naming her",
+        "search 3 fracking OR coal mining: nothing about her",
+        "search 4 energy issues: nothing about her (unrelated academics)",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Virginia: general advocacy pages, nothing naming her",
+        "search 6 official site drilling oil gas energy: no campaign or official site found (guessed domain did not resolve); nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "a candidate-profile news story: nothing on the subject (covers traffic, wages, health, schools)",
+        "a public-radio news story (vpm.org): only remarks on data centers and electricity rates, nothing on drilling or mining",
+        "blocked: https://ballotpedia.org/Karen_Robins_Carnegie (empty page returned)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:53:21.037Z",
+      "by": "source-collector"
     }
   ]
 }

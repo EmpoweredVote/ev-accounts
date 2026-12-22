@@ -1081,6 +1081,28 @@
         "fetched_at": "2026-11-13T20:41:21.980Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "20adf6311cd7ab3172c4cce590a3317681e80cab12c141315cc5cfc104cfb277",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/WALEGSRCMCCUNE/bulletins/372e271",
+      "date": "2023-10-02",
+      "date_precision": "day",
+      "passage": "In addition to raising the cost of commuting and driving to accomplish to basic tasks of life, this policy is also making it more expensive for many people to heat their homes because it will raise natural-gas prices, causing fuel and heating prices to soar.",
+      "note": "Newsletter in his name criticising the state's carbon cap-and-trade program for raising gas and natural-gas prices. Not about drilling or mining itself; saved only because nothing closer exists.",
+      "subjects": [
+        "gas prices",
+        "carbon pricing",
+        "natural gas rates"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:02:57.106Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1108,6 +1130,30 @@
       ],
       "found": 4,
       "at": "2026-11-13T20:41:21.980Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "gas prices and carbon pricing",
+        "natural gas rates",
+        "no direct drilling or mining statement found"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: only Texas, Kansas and West Virginia well and lease records, none about this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: general coast-drilling coverage, nothing naming this person",
+        "search 3 fracking or coal mining: results about other people, nothing on this person",
+        "search 4 energy issues: other officials' issue pages, nothing on this person",
+        "search 5 fossil fuels, natural gas, coal mine statement Washington: found one senate newsletter by this person (fetched, gas prices and carbon pricing only)",
+        "search 6 official site drilling oil gas energy: nothing from the site on drilling or mining",
+        "the senator's own bulletin page at https://content.govdelivery.com/accounts/WALEGSRCMCCUNE/bulletins/372e271 read; names him as Sen. Jim McCune, 2nd Legislative District",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia and campaign site: not searched separately; no drilling or mining material surfaced in the six searches"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:02:57.106Z",
       "by": "source-collector"
     }
   ]

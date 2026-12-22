@@ -149,6 +149,36 @@
       "found": 0,
       "at": "2026-11-13T20:52:48.769Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on drilling and mining",
+        "more drilling or mining",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "clean energy",
+        "energy efficiency"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing",
+        "search 1 (name oil gas drilling): returned his House member pages and bill-tracking pages; nothing on drilling",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): only general coverage of coast leasing plans; none names him",
+        "search 3 (fracking or coal mining): nothing about him; results about other people",
+        "search 4 (energy issues): his member pages and bill trackers; no campaign energy page found; lists HB 2296 and HB 2575 as his energy-related work",
+        "search 5 (fossil fuels, natural gas, coal mine statement): nothing by him; a general fossil fuel memorial bill appeared with no sponsor shown for him",
+        "search 6 (his official site, drilling oil gas energy): nothing on drilling on his pages",
+        "the member's official House page read via fetch: mentions HB 2296 utility efficiency financing and HB 2575 reporting cuts, nothing on drilling or mining; direct curl got Access Denied",
+        "Ballotpedia: blocked or empty page, not reviewed: https://ballotpedia.org/Zach_Hall_(Washington)",
+        "scope: voter-guide search listings show him in the 2026 general election for House District 5 Position 1; not confirmed on a page I could open",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:51.290Z",
+      "by": "source-collector"
     }
   ]
 }

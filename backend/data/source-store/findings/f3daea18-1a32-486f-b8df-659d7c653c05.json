@@ -1427,7 +1427,58 @@
           "sha256": "b7506a6de8f8ae01c3e1293c3cb66a836a94de6d6a443b8f21168ee04d09431e"
         }
       }
+    },
+    {
+      "id": "8056dcde381d2ae140dd583d3c3d2fd1e9d44a3fd5204cb7389e635e3d093100",
+      "kind": "record",
+      "url": "http://lawfilesext.leg.wa.gov/Biennium/2023-24/Pdf/Bills/House%20Joint%20Memorials/4003-Fossil%20fuel%20nonproliferation.pdf",
+      "date": "2024-01-10",
+      "date_precision": "day",
+      "instrument_id": "WA-HJM-4003-2023",
+      "act": "sponsor",
+      "note": "Listed among the House members who introduced HJM 4003 (read first time 01/10/24). The non-binding memorial urges the federal government to develop a Fossil Fuel Nonproliferation Treaty, says Washington agrees with the need to end the expansion of new coal, oil and gas production, and affirms the need for a plan to phase out existing fossil fuel production.",
+      "subjects": [
+        "end new fossil fuel production",
+        "phase out existing oil, gas and coal production",
+        "fossil fuel nonproliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:35.814Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "end new fossil fuel production",
+        "phase out existing oil, gas and coal production",
+        "no new oil and gas leasing",
+        "fossil fuel nonproliferation treaty",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 'Davina Duerr oil gas drilling': nothing on the subject, no result named her",
+        "search 2 'Davina Duerr offshore drilling OR oil and gas leasing Washington': nothing on the subject, only federal and state leasing pages not naming her",
+        "search 3 'Davina Duerr fracking OR coal mining': nothing on the subject, no result named her",
+        "search 4 'Davina Duerr energy issues': nothing on the subject, no result named her",
+        "search 5 'Davina Duerr fossil fuels OR natural gas OR coal mine statement Washington': led to the 2024 House joint memorial 4003 listing her as a co-sponsor; her newsletter result was on housing and trees",
+        "search 6 site search of her official House caucus page (drilling oil gas energy): nothing on drilling; only climate and greenhouse-gas bill items",
+        "her official House page: blocked on direct fetch (403 https://housedemocrats.wa.gov/duerr/); one newsletter page read via the fetch tool (https://housedemocrats.wa.gov/duerr/?p=146), climate and housing only, nothing on drilling or mining",
+        "Ballotpedia: page came back empty (https://ballotpedia.org/Davina_Duerr); 2026 ballot status not confirmed from it; search results list her as the sitting District 1 Position 1 representative and Sierra Club 2026 primary endorsement list names her",
+        "iVoterGuide: search result only, energy questions shown as not answered; not opened",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:59:35.814Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1944,6 +1944,49 @@
         "fetched_at": "2026-11-13T20:36:18.896Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8bd00a920aedb18642c0e9cae3609aabfdfad1428b9a7e8985982abdddd08ea8",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House%20Joint%20Memorials/4003-Fossil%20fuel%20treaty.htm",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "note": "Named as a sponsor of House Joint Memorial 4003, which asks Congress to join a Fossil Fuel Non-Proliferation Treaty to end new fossil fuel exploration and expansion and phase out existing production, and endorses that call for the Legislature.",
+      "subjects": [
+        "end new fossil fuel exploration and expansion",
+        "phase out existing production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:00:55.545Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "10b51cc12f2a3b33f2ce427d533b94384114919235bfe53f6e814eaf5a529678",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/ramel/2024/01/26/decarbonizing-holistically/",
+      "date": "2024-01-26",
+      "date_precision": "day",
+      "passage": "While the future belongs to clean energy, the transition away from fossil fuels won’t happen overnight.",
+      "note": "From the representative's own newsletter, introducing a bill on telling consumers where oil comes from; says the move off fossil fuels will take time. Nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "oil sourcing and human rights"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:00:55.545Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1972,6 +2015,32 @@
       ],
       "found": 1,
       "at": "2026-11-13T20:36:18.896Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "end new fossil fuel exploration and expansion",
+        "phase out existing production",
+        "moving to clean energy",
+        "oil sourcing and human rights"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing about this person (results were a different surname)",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing about this person",
+        "search 3 fracking or coal mining: nothing about this person",
+        "search 4 energy issues: one news story about gas-industry spending against the legislator; headline only, a repost, not reviewed",
+        "search 5 fossil fuels, natural gas, coal mine statement: led to the official house site newsletters, a 2023 op-ed, and HJM 4003",
+        "search 6 official site drilling oil gas energy: nothing on drilling; the site's January 2024 newsletter was read",
+        "official house member site newsletter 2026-01 and 2024-01: read 2024-01-26 newsletter",
+        "blocked: https://www.cascadiadaily.com/news/2023/jul/11/state-legislator-big-oil-not-cap-and-trade-is-gouging-your-wallet/",
+        "sponsor list: covered by bulk bill data (HJM 4003 text read from saved copy)",
+        "Ballotpedia: not reviewed, allowance used on own pages"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:00:55.545Z",
       "by": "source-collector"
     }
   ]

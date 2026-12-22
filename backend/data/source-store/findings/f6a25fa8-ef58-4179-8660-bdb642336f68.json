@@ -930,6 +930,37 @@
       "found": 2,
       "at": "2026-11-13T20:45:05.180Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore leasing",
+        "fracking",
+        "coal mining",
+        "natural gas",
+        "fossil fuels",
+        "energy production",
+        "alternative energy facility siting"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + oil gas drilling): nothing about this person; only general drilling pages",
+        "search 2 (name + offshore drilling or oil and gas leasing Washington): nothing about this person; only federal leasing news",
+        "search 3 (name + fracking or coal mining): nothing about this person",
+        "search 4 (name + energy issues): nothing about this person; other officials' energy pages only",
+        "search 5 (name + fossil fuels, natural gas, coal mine statement Washington): only a state document contact list naming him; nothing on the subject",
+        "search 6 (site-limited official page search): filter not applied; one result was a third-party page listing his bills, none on drilling or mining",
+        "the House caucus site: member page URL guessed returned 404; site search for 'klicker energy' and 'klicker drilling oil gas' returned no page about him, only a general energy tab",
+        "blocked: https://ballotpedia.org/Mark_Klicker (403)",
+        "https://wa-law.org/person/leg/mark.klicker.html: lists his bills; no drilling or mining bill, one alternative energy facility siting bill (HB 1871) which is off the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: official legislature member page and campaign site (not reached within the search allowance)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:16.875Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -207,6 +207,35 @@
       "found": 0,
       "at": "2026-11-13T20:45:24.263Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "natural gas",
+        "energy issues"
+      ],
+      "places": [
+        "On the Record: 0 meetings",
+        "search 1 \"Natasha Hill\" oil gas drilling: nothing on her; results were about other people",
+        "search 2 offshore drilling / oil and gas leasing Washington: nothing on her",
+        "search 3 fracking or coal mining: nothing on her",
+        "search 4 energy issues: showed she is a state House member for District 3 (Spokane); no statement on drilling or mining",
+        "search 5 fossil fuels / natural gas / coal mine statement: nothing attributed to her by full name; a 2025 House memorial on a fossil fuel treaty lists a surname Hill among sponsors, not confirmed as her, and bill data is covered elsewhere",
+        "search 6 official site search: nothing on the subject",
+        "official House member page https://housedemocrats.wa.gov/hill/: read via fetch tool; contact and committees only, nothing on the subject (direct curl returned 403)",
+        "blocked: https://ballotpedia.org/Natasha_Hill",
+        "blocked: https://goodparty.org/candidate/natasha-hill/washington-house-of-representatives-district-3-position-1",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:11.975Z",
+      "by": "source-collector"
     }
   ]
 }

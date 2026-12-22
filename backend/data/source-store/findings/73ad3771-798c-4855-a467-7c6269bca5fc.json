@@ -206,6 +206,48 @@
           "sha256": "94b984934095112c128ea57c3a6b6d0f8c03ee5eefd39970afb718b33e489762"
         }
       }
+    },
+    {
+      "id": "a9f7c1086022ff2cd36c33aa6b675463b2181d49f9811a59fdc836c9179116f1",
+      "kind": "own-words",
+      "url": "https://eccwa.org/wp/wp-content/uploads/2025/09/2025_General_Edwin_Obras.pdf",
+      "date": "2025-08-28",
+      "date_precision": "day",
+      "passage": "I will not take contributions from fossil fuel companies, utilities that block clean energy progress, or corporate PACs that undermine community needs.",
+      "note": "From his answers to an environmental group's 2025 candidate questionnaire. He rules out campaign money from fossil fuel companies. Nothing here on drilling or mining itself.",
+      "subjects": [
+        "no fossil fuel campaign money",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:50.123Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6d5aa45e0ef5dff70aaa677a9b2478dea6b57f4b5bfb1bdaadf86bfb49183626",
+      "kind": "own-words",
+      "url": "https://eccwa.org/wp/wp-content/uploads/2025/09/2025_General_Edwin_Obras.pdf",
+      "date": "2025-08-28",
+      "date_precision": "day",
+      "passage": "Hold Polluters Accountable: Strengthen enforcement of climate and pollution standards, ensuring industries transition responsibly.",
+      "note": "In the same questionnaire, answering how to speed up the state's 2030 climate goals. Speaks of enforcement and industry transition in general terms, with no mention of oil, gas or coal production.",
+      "subjects": [
+        "moving to clean energy",
+        "industry transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:50.123Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -232,6 +274,33 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:39:33.891Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "no fossil fuel campaign money",
+        "industry transition",
+        "no direct statement on drilling or mining found"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Edwin Obras\" oil gas drilling: nothing on the subject (no page naming him)",
+        "search 2 \"Edwin Obras\" offshore drilling OR oil and gas leasing Washington: nothing on the subject",
+        "search 3 fracking OR coal mining OR natural gas OR fossil fuels: nothing on the subject",
+        "search 4 energy issues: returned a 2025 endorsement questionnaire (saved), Ballotpedia, and his House member page",
+        "search 5 fossil fuels statement Washington: nothing on the subject (combined with search 3)",
+        "search 6 site:housedemocrats.wa.gov drilling oil gas energy: nothing on the subject; only member page with committee list",
+        "campaign site https://edwinobras.org: read, nothing on the subject",
+        "https://housedemocrats.wa.gov/obras: member page seen in search, committees are community safety, health care and labor; nothing on the subject",
+        "Ballotpedia: blocked: https://ballotpedia.org/Edwin_Obras",
+        "scope: election night returns of 4 Aug 2026 showed him far ahead in the primary (news report); in office since Dec 2024",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:59:50.123Z",
       "by": "source-collector"
     }
   ]

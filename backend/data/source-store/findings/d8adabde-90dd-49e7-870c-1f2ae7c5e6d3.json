@@ -490,7 +490,55 @@
           "sha256": "da656b648898af17ae7edc650443c93f8a38f7613af74f16685630a98fc0fad8"
         }
       }
+    },
+    {
+      "id": "b38b0419a66404af32df17b45ec1b742b37afb6d9fc83613d7a3bef63e69262c",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/tmp/sites/74/2024/05/42408_Stearns_2024-EOS-Mailer.pdf",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "It’s clear that Washington state needs more power – and more clean power in particular.",
+      "note": "End-of-session mailer in Stearns's name. Says the state needs more power, especially clean power, and cites $25 million for a future advanced nuclear reactor. Says nothing about drilling or mining itself; saved as the closest item.",
+      "subjects": [
+        "moving to clean energy",
+        "nuclear power"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:01:50.735Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "nuclear power",
+        "ending fossil fuel production"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only oil company well databases, nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned federal and state offshore leasing pages, nothing naming this person",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: returned the House caucus member pages, a 2025 nuclear bill release and the 2024 end-of-session mailer; the mailer is saved",
+        "search 5 fossil fuels or natural gas or coal mine statement: returned HJM 4003 fossil fuel treaty memorial listing Stearns among sponsors (bulk bill data covers it)",
+        "search 6 site search of the House caucus member site on drilling oil gas energy: nothing on drilling or mining",
+        "the House caucus member site: read the 2024 mailer PDF; the news pages returned access denied to curl",
+        "Ballotpedia: blocked: https://ballotpedia.org/Chris_Stearns (empty page)",
+        "2026 primary results: blocked: https://results.vote.wa.gov/results/20260804/legislative-district-47-state-representative-pos-2.html (access denied); a search snippet from Ballotpedia lists a 2026 primary, so general-election status not confirmed by me",
+        "sponsor list: covered by bulk bill data",
+        "no own words found on drilling or mining for oil, gas or coal"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:01:50.735Z",
+      "by": "source-collector"
+    }
+  ]
 }

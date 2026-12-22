@@ -42,6 +42,26 @@
         "fetched_at": "2026-11-13T20:49:20.973Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4b7360954cb638c140a84e973473b722323790add34d737e9533b0523bdba1d5",
+      "kind": "own-words",
+      "url": "https://www.electvanessakritzer.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Establish the Energy Smart Eastside and Solarize Eastside programs that bring cities across the 45th LD and greater Eastside together to help assist residents in transitioning to cleaner home energy and heating",
+      "note": "Campaign priorities page lists her city council work on programs helping residents move to cleaner home energy and heating. It says nothing about drilling or mining itself; saved because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:11.354Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -74,6 +94,33 @@
       ],
       "found": 2,
       "at": "2026-11-13T20:49:20.973Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "climate action",
+        "no direct statement on drilling or mining for oil, gas or coal found"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "Candidacy confirmed: a voter-guide page lists her for the 45th District, Position 2 on the 2026 general-election ballot (https://www.ballotready.org/people/vanessa-kritzer-77198c08-4071-4e77-8551-eafcd8736f31)",
+        "search 1 (oil gas drilling): nothing on the subject, results were general drilling material",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): nothing on the subject, results were about other officials",
+        "search 3 (fracking or coal mining): nothing on the subject, results were about other people",
+        "search 4 (energy issues): returned only voter-guide and candidacy pages, no energy statement",
+        "search 5 (fossil fuels, natural gas, coal mine statement): nothing on the subject",
+        "search 6 (site search of the campaign site): nothing returned from the site; fetched the campaign site home and priorities pages directly instead",
+        "campaign site https://www.electvanessakritzer.com/priorities: read; only a clean-energy and climate section, nothing on drilling or mining",
+        "campaign site home page: read; nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://ivoterguide.com/candidate/93140/race/35020/election/1502 (fetched, no energy answer text found; snippet showed an energy question marked did not answer)",
+        "Ballotpedia: not searched separately beyond voter-guide pages"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:58:11.354Z",
       "by": "source-collector"
     }
   ]

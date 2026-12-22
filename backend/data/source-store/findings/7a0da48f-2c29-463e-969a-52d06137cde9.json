@@ -861,6 +861,30 @@
         "fetched_at": "2026-11-13T20:38:14.286Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c4a413507d899bdb5f8112eb8f56c72776e6958a65a13e6eaf65531c2f97d687",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/House%20Joint%20Memorials/4003-Fossil%20fuel%20treaty.htm",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "note": "First-named sponsor of a memorial to Congress and the President. It resolves that the state agrees with the need to end the expansion of new coal, oil and gas production, calls for a plan to phase out existing fossil fuel production with protections for workers, and asks the federal government to join developing a Fossil Fuel Non-Proliferation Treaty.",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing production",
+        "fossil fuel non-proliferation treaty",
+        "worker protections in transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:01:26.383Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -891,6 +915,33 @@
       ],
       "found": 6,
       "at": "2026-11-13T20:38:14.286Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing production",
+        "fossil fuel non-proliferation treaty",
+        "no fracking",
+        "clean energy transition"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Chipalo Street\" oil gas drilling: only unrelated results about African oil projects, nothing on this person",
+        "search 2 offshore drilling OR oil and gas leasing Washington: only federal and state leasing pages, nothing naming this person",
+        "search 3 fracking OR coal mining: only unrelated coal and fracking stories from other countries, nothing on this person",
+        "search 4 energy issues: only unrelated Zambia and Malawi energy pages, no campaign or issue page found",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Washington: led to House Joint Memorial 4003 (fossil fuel treaty), on which he is the first-named sponsor; no statement found",
+        "search 6 site search of the House caucus site for drilling oil gas energy: nothing on the subject from his page",
+        "official House member page https://housedemocrats.wa.gov/street/: read through a fetch tool, nothing on the subject; direct curl blocked: https://housedemocrats.wa.gov/Street/ (403)",
+        "campaign site https://chipalostreet.com: parked 'coming soon' page, nothing",
+        "Ballotpedia https://ballotpedia.org/Chipalo_Street: returned an empty page, not reviewed",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:01:26.383Z",
       "by": "source-collector"
     }
   ]

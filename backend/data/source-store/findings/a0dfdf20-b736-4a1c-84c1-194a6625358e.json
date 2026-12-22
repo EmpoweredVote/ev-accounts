@@ -277,6 +277,47 @@
         "fetched_at": "2026-10-30T23:51:45.411Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "624909feb039ab7ac6d8e4710d4d441dc101fa892f04a7c9958051012833cc1b",
+      "kind": "own-words",
+      "url": "https://wydaily.com/latest/government/2026/04/02/lwv-hosts-panel-with-delegates-anderson-and-downey/",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "We are in essence being held hostage by oil companies and by remaining completely dependent on fossil fuels,” she said. “And no matter how you feel about clean energy, that is just a matter of fact.",
+      "note": "Quoted by WYDaily from a League of Women Voters panel on March 31, 2026, answering an audience question on state action about clean energy. She says the state depends on fossil fuels and oil companies. She says nothing about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "dependence on fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:53:16.375Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "090d0f15607ece376ad7c4b3b99d91fa4d6c5d1f1940b7d684bb5b327727ea74",
+      "kind": "own-words",
+      "url": "https://wydaily.com/latest/government/2026/04/02/lwv-hosts-panel-with-delegates-anderson-and-downey/",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "I believe clean energy options is still very much a priority in the Commonwealth,” said Anderson. “The Wind Turbines that are going to be sustaining 600,000 homes in the Hampton Roads area are often running, and we are continuing to prioritize.",
+      "note": "Quoted by WYDaily from the same panel. She calls clean energy a state priority and cites offshore wind. Nothing on drilling or mining.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:53:16.375Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -328,6 +369,31 @@
       ],
       "found": 1,
       "at": "2026-10-30T23:51:45.411Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "dependence on fossil fuels",
+        "fracking",
+        "oil and gas drilling",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 (name + oil gas drilling): returned her bio pages, campaign finance filings and a voter-guide page; nothing on drilling. A search summary claimed she backs fracking, but the voter-guide page shows she did not answer that item",
+        "search 2 (offshore drilling / oil and gas leasing, Virginia): nothing about her; only general Virginia offshore drilling pages",
+        "search 3 (fracking / coal mining): nothing from her; the voter-guide fracking item is marked did not answer (https://ivoterguide.com/candidate/76092/race/18998/election/1312)",
+        "search 4 (energy issues): the 2025 candidate profile page says her site had no energy information as of Sept 2025 (https://www.branch.vote/races/2025-virginia-general-election-state-delegate-va-state-house-71/candidates/jessica-anderson)",
+        "search 5 (fossil fuels / natural gas / statement, Virginia): led to a March 2026 panel story where she is quoted on fossil fuels and clean energy",
+        "search 6 (official site only): not run as a site: search; the House member page was found in results but holds no issue text; campaign site had nothing on the subject per the profile page above",
+        "Ballotpedia: fetched; no energy or drilling positions found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:53:16.375Z",
       "by": "source-collector"
     }
   ]

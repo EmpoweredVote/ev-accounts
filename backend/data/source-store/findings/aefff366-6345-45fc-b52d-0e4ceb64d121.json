@@ -292,6 +292,36 @@
       "found": 2,
       "at": "2026-10-30T23:58:03.305Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "energy production",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 (name + oil gas drilling): nothing on the subject, only general state drilling pages",
+        "search 2 (name + offshore drilling or oil and gas leasing, Virginia): nothing on the subject",
+        "search 3 (name + fracking or coal mining): nothing on the subject",
+        "search 4 (name + energy issues): found his House page, a candidate profile site and a news story; no drilling or mining statement",
+        "search 5 (name + fossil fuels, natural gas, coal mine statement): nothing on the subject",
+        "search 6 (official site only, drilling oil gas energy): no indexed pages on the subject; also read the campaign site https://www.downeyforva.com/ and its issues page: covers cost of living, health care and education only, nothing on drilling or mining",
+        "House member page https://house.vga.virginia.gov/members/H0392 : read, confirms 69th District delegate, nothing on the subject",
+        "https://www.whro.org/virginia-government/2026-01-16/del-elect-mark-downey-elected-doctor-seeks-healthier-futures-for-virginians : news profile, nothing on drilling or mining",
+        "https://leadlocally.org/2025/09/lets-flip-va-blue-more-virginia-assembly-endorsements : endorsement group's words, not his; nothing on drilling",
+        "blocked: https://ballotpedia.org/Mark_Downey (empty page returned)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:54:24.477Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -929,6 +929,36 @@
       "found": 1,
       "at": "2026-11-13T20:42:35.866Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "natural gas",
+        "energy issues"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 '\"Julia Reed\" oil gas drilling': returned only general drilling news and an unrelated person; nothing on this person",
+        "search 2 '\"Julia Reed\" offshore drilling OR \"oil and gas\" leasing Washington': returned federal officials with similar names and state agency items; nothing on this person",
+        "search 3 '\"Julia Reed\" fracking OR coal mining': returned general fracking and coal pages; nothing on this person",
+        "search 4 '\"Julia Reed\" energy issues' (run with Washington legislator wording): returned bill trackers and her House member pages; her listed energy items are fusion energy siting, thermal energy networks and clean energy bills, nothing on drilling or mining; no campaign issue page found",
+        "search 5 '\"Julia Reed\" fossil fuels OR natural gas OR coal mine statement Washington': returned a 2025 memorial listing a 'Reed' among sponsors (no first name) and general coal plant news; no statement by this person",
+        "search 6 (official site only, run as plain keywords): returned no Reed item on drilling, oil, gas or coal",
+        "the official House member news page https://housedemocrats.wa.gov/reed/news/ read: items cover housing, road safety, rail, transit and budget; nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Julia_Reed (403 and empty page)",
+        "blocked: curl of https://housedemocrats.wa.gov/reed/news/ (403; read through the fetch tool instead)",
+        "campaign site: none found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:01.593Z",
+      "by": "source-collector"
     }
   ]
 }
