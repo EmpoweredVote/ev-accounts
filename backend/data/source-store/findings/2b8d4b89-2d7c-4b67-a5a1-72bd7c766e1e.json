@@ -959,6 +959,32 @@
           "sha256": "1d732119b800bf9b90e4209656dc5e7d5d5adbb3d95612fd521210ea5383eac7"
         }
       }
+    },
+    {
+      "id": "2ce7d94c17f0a68327829a68e82ba5664a3e620e1c04f893fca777cba249d621",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4925",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-4925-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-24",
+      "note": "co sponsor of US-S-4925-2026 (cosponsor 2026-06-24): S 4925 (119th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-S-4925-2025.introduced.txt",
+          "sha256": "c0afea1f0d479b546ee8934d80836438cb6bb8d29013f51af3db1bdb5917fa32"
+        }
+      }
     }
   ],
   "searches": []

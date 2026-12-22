@@ -1,0 +1,56 @@
+{
+  "id": "US-HR-7691-2026",
+  "scope": "federal",
+  "title": "HR 7691 (119th Congress): Fight Book Bans Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/7691",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr7691ih/html/BILLS-119hr7691ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "A BILL To authorize the Secretary of Education to provide grants to local educational agencies to cover the costs of challenges to determinations not to discontinue the use of specific instructional materials, or the availability of specific school library materials, in public elementary and secondary schools, and for other purposes.\n1. Short title This Act may be cited as the Fight Book Bans Act. 2. Grants to reimburse certain costs of challenges to continued use of instructional and library materials (a) Definitions For purposes of this section:\n(1) Applicable program The term applicable program means any program for which the Secretary of Education has administrative responsibility as provided by law or by delegation of authority pursuant to law. (2) Covered local educational agency The term covered local educational agency means a local educational agency that has the duty and responsibility under law—\n(A) to select and provide instructional materials and school library materials for students attending public elementary schools or public secondary schools under the jurisdiction of the agency; (B) to provide, or participate in, a process—\n(i) to provide for resolution of an objection by a parent or other person to— (I) the use of a specific instructional material; or\n(II) the availability of a specific school library material; and (ii) to discontinue the use of the instructional material, or the availability of the school library material, for any grade level or age group if the local educational agency determines that the material is inappropriate or unsuitable; and\n(C) to provide, or participate in, a process (including any administrative proceeding or court case) under which a parent or other person who disagrees with a determination made by the covered local educational agency pursuant to subparagraph (B)(ii) to discontinue or not to discontinue the use of an instructional material, or the availability of a school library material, may appeal, or otherwise request reconsideration of, the determination. (3) ESEA terms The terms elementary school, parent, secondary school, and Secretary have the meaning given those terms in section 8101 of the Elementary and Secondary Education Act of 1965 (20 U.S.C. 7801).\n(4)\nInstructional material\nThe term instructional material means instructional content that is provided to a student, regardless of its format, including printed or representational materials, audio-visual materials, and materials in electronic or digital formats (such as materials accessible through the internet). The term does not include academic tests or academic assessments.\n(5) Local educational agency The term local educational agency means a public elementary school, public secondary school, school district, or local board of education that is the recipient of funds under an applicable program. (6) School library material The term school library material means any material available to a student via the student’s school library, regardless of its format, including printed or representational materials, audio-visual materials, and materials in electronic or digital formats (such as materials accessible through the internet).\n(7) Student The term student means any public elementary school or public secondary school student. (b) Grants (1) In general The Secretary of Education is authorized to make grants to covered local educational agencies to reimburse such agencies for the costs (including costs such as attorneys’ fees and court costs) incurred in connection with a process described in subsection (a)(2)(C), if—\n(A) such costs are not reimbursed by the State or any other person; and (B) such process was initiated due to a determination by the covered local educational agency not to discontinue the use of an instructional material or the availability of a school library material.\n(2) Application A covered local educational agency desiring to receive an award under paragraph (1) shall submit an application to the Secretary at such time and in such manner as the Secretary shall require. (3) Maximum amount The maximum amount that a covered local educational agency is eligible to receive under this subsection is $100,000 for each determination described in paragraph (1)(B).\n(4) Award process In awarding grants under this subsection, the Secretary shall ensure that the award process is based on content-neutral and viewpoint-neutral criteria and does not take into account the content of the instructional material or school library material concerned. (c) Authorization of appropriations To carry out this section, there are authorized to be appropriated a total of $15,000,000 for fiscal years 2027 through 2031.",
+  "sponsors": [
+    {
+      "name": "Maxwell Frost",
+      "politician_id": "eeeab0bd-ce73-4152-8e80-679d3d031ad7",
+      "role": "prime",
+      "version": "introduced 2026-02-25"
+    },
+    {
+      "name": "Jamie Raskin",
+      "politician_id": "731c674f-8f44-4df3-8b04-3b70be39a1bd",
+      "role": "co",
+      "version": "cosponsor 2026-02-25"
+    },
+    {
+      "name": "Frederica S. Wilson",
+      "politician_id": "3fc35d7d-a121-4b5e-b243-b150daf6e628",
+      "role": "co",
+      "version": "cosponsor 2026-02-25"
+    },
+    {
+      "name": "Seth Magaziner",
+      "politician_id": "42b655c0-7eef-4dc1-8d5d-b4a77977a7f4",
+      "role": "co",
+      "version": "cosponsor 2026-06-10"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+    "fetched_at": "2026-12-22T20:15:20.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-7691-2025.introduced.txt",
+      "sha256": "d59bd19e1a9d106ff2a777bff59f3eeda2686614d610c81f91dcf5a9c396edfa"
+    }
+  }
+}
