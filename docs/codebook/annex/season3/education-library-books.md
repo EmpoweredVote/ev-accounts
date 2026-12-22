@@ -72,3 +72,13 @@ our own voice _(ruled 2026-12-22)_.
 - **Removing a legal defence** for librarians → `direction-only`. **Ratings, labels, vendor rules, record access** →
   `adjacent`.
 - **Budget, omnibus and bundled votes** → `multi-subject` under the codebook's single-subject test.
+- **Textbook or course-content parts** _(accepted 2026-12-22, "go with your recs for now"; may be revisited)_. A bill
+  with an operative part on what is taught, or on choosing or rejecting textbooks, is evidence for
+  `education-curriculum`, so it is `multi-subject`, on both sides of the ladder and even when that part applies the
+  same rule as the library part. Record the rung the library part would have, so the votes can be found again if this
+  topic is given its own reading. Examples: WA HB 2331 (2024), OR SB 1583 (2024) and OR SB 1098 (2025), library part 1;
+  FL HB 1069 (2023), library part 4; FL H 31 and S 1106 (2026), SC H 3728 (2023) and IN HB 1447 (2023), library part 5.
+  This replaces the earlier working note that placed the Washington and Oregon laws at rung 1.
+- **A ban that never names schools, libraries or books** → `direction-only` _(accepted 2026-12-22)_. AZ SB 1696
+  (2023), SB 1287 (2024) and SB 1099 (2025) bind a "political subdivision". Reaching a school library would have to be
+  inferred. Bills with the same operative sentence get the same answer.
