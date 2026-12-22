@@ -2,8 +2,9 @@
 
 **Status:** draft (2026-12-21). Revision 2 (`ec87f030-e90b-4466-bc5b-448ddf2d3db5`) is approved and pinned in the draft
 Season 3. The question, the rungs and the lines marked _(ruled 2026-12-21)_ were approved by Chris Andrews. _(proposed)_
-lines are a drafter's reading, not yet ruled. The Season 2 annex (`../ranked-choice-voting.md`, revision 1) stays as it is
-for Season 2 rows.
+lines are a drafter's reading, not yet ruled. _(head, 2026-12-21)_ marks lines the head session settled from the rung text
+under Chris Andrews's delegation, after the Stage 0 census and the Stage 3 test (passed 2026-12-21). The
+Season 2 annex (`../ranked-choice-voting.md`, revision 1) stays as it is for Season 2 rows.
 
 **Question:** "Where, if anywhere, should ranked-choice voting be used? (You rank the candidates. If your top choice can't
 win, your vote moves to your next choice.)"
@@ -41,12 +42,20 @@ top-N primary with an RCV general election).
 - **No votes and vetoes** _(ruled 2026-12-21)_. A No vote or a veto alone is `direction-only`. A veto's written message is
   own words: read what it states, which can be any rung.
 
+- **A ranked ballot by another name counts** _(head, 2026-12-21)_ when a vote moves to the voter's next choice after the first
+  choice is out, even if only two candidates are left for that count (UT HB205, 2023, "contingency voting"). Reason: the question
+  itself describes ranked-choice voting that way. Then read which elections it covers.
+
 ## Rung by rung
 
 1. **"Use ranked-choice voting in all elections."**
    - Operative clause: [a] RCV for every kind of election: local and higher offices, primaries and generals
      _(ruled 2026-12-21)_.
    - Establishing evidence looks like: a law that covers every kind of election; own words that say all elections.
+   - **The line between 1 and 2** _(head, 2026-12-21)_. A law that expressly bars RCV for a class of regular races is 2: UT HB349
+     (2017) bars it where a race fills several at-large seats, so those elections do not use it and "all elections" is not stated.
+     A law that says "all elections" and leaves out only recalls and town or village caucuses is 1: WI AB150 (2021) leaves out no
+     office, no primary and no general. Both were close calls (the judge gave medium confidence).
    - Levels that hold a lever: state. A federal law reaches federal offices only and a local body its own offices only, so
      both are rung 2; at those levels rung 1 needs own words _(proposed; follows from [a])_.
    - Commonly confused with rung 2 because a body may adopt RCV for **all of its own** offices. That is rung 2
@@ -57,6 +66,9 @@ top-N primary with an RCV general election).
    - Establishing evidence looks like: a statute, charter amendment or ordinance that adopts RCV for the offices it lists;
      own words that name the elections. Primaries only, generals only, one office, or a body's own offices all meet it.
    - Levels that hold a lever: federal; state; local.
+   - **A state bill that adopts RCV for one named town or city is 2** _(head, 2026-12-21)_, also when it starts only if the town
+     accepts it. Reason: the bill itself puts RCV in that town's elections, and the rung's own example is "city races". The
+     town's acceptance states rung 3 as well, and the furthest act is 2.
    - Commonly confused with rung 3 because a local-option law permits RCV without adopting it. Permission is 3, adoption
      is 2. A law that does both is 2 _(ruled 2026-12-21)_.
 
@@ -65,6 +77,8 @@ top-N primary with an RCV general election).
    - Establishing evidence looks like: a statute that lets cities or counties opt in, a pilot they may join included; own
      words that the choice belongs to each community. No clause about a default method is needed (revision 1 had one).
    - Levels that hold a lever: state. A local body that opts in adopts it, which is rung 2 _(proposed)_.
+   - **A law that makes counties pick districts or RCV is 3** _(head, 2026-12-21)_ (CO HB1265, HB1203). Reason: no election is made
+     to use RCV, and the county decides whether to use it.
    - A study of RCV beside a local option does not move the record off 3; a study alone is `study-directive`.
 
 4. **"Don't use ranked-choice voting, or end it if it's already in use."**
@@ -84,6 +98,24 @@ top-N primary with an RCV general election).
    - Levels that hold a lever: federal; state; local.
    - A state ban that also binds cities is not `adjacent` as preemption: rung 3 is itself about whether communities may
      choose, so the Q10 exception applies (codebook V2; kept from the Season 2 annex).
+
+   - **FL S524, KY HB44, MO SJR78 and MO HJR66** _(head, 2026-12-21)_. Each puts a ban beside other election clauses, so each gets the
+     single-subject test. KY HB44, MO SJR78 and MO HJR66 are 5: no other operative clause is evidence for another compass topic.
+     FL S524 (2022) is `multi-subject` and gives no rung: section 15 changes identification at the polls, which is evidence for
+     `voting-rights`.
+
+## Acts that show a side but no rung _(head, 2026-12-21)_
+
+Each is `direction-only`, except the last.
+
+- **Each political party decides for its own primary.** Rung 3 says "each community". A party is not a place, and no election is
+  made to use RCV, so rung 2 is not stated either.
+- **A state board or official "may" use it** (Maryland). Nobody is made to use it, so not 2. The one who chooses is not a
+  community, so not 3.
+- **Ranked ballots for some voters only** (military, overseas or mail voters). Rung 2 is about elections that use RCV. Here only
+  a group of voters gets a ranked ballot. One bill can still do more: read whether the election itself is decided by RCV.
+- **Grants or other help for places that switch.** The money puts RCV in no election, and it gives no community a choice it lacked.
+- **A study alone** is `study-directive`, not `adjacent` and not `direction-only`: no rung states studying RCV.
 
 ## Hard cases
 
