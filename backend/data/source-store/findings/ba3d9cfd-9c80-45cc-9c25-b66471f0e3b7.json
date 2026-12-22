@@ -113,6 +113,73 @@
           "sha256": "df5c7ed3159470b30c4598d4327d228eb8c0652036e885ee56e5ee6bf43c21c8"
         }
       }
+    },
+    {
+      "id": "b4bc6cb6848df5700617f27ffa391bab04b05351556c0b4b7c5b79613ef2c53b",
+      "kind": "own-words",
+      "url": "https://www.sba.gov/?p=37227",
+      "date": "2026-08-14",
+      "date_precision": "day",
+      "passage": "Since his first term, President Trump has unleashed American energy dominance by ending Green New Scam mandates, reviving clean, beautiful coal, and advancing drill, baby, drill,",
+      "note": "From an SBA news release announcing a 90% loan guarantee for energy producers, including coal mining firms and oil and gas operation support firms. She praises the push for more coal and more drilling and says the guarantee will expand domestic energy production.",
+      "subjects": [
+        "more drilling",
+        "support for coal",
+        "financing for energy producers",
+        "against clean energy mandates"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:58.150Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9d9aad6a6247efec5fa80551f53048a073c3dfb0aeb09cea96a2e6993c786418",
+      "kind": "own-words",
+      "url": "https://legacy.sba.gov/article/2026/08/24/sba-department-energy-partner-advance-president-trumps-american-energy-dominance-agenda",
+      "date": "2026-08-24",
+      "date_precision": "day",
+      "passage": "Through this partnership, the SBA and Department of Energy are strengthening access to capital in the private sector to ensure America’s fossil fuels, nuclear, and electric power technology and infrastructure are the most advanced and plentiful in the world.",
+      "note": "From an SBA news release on an agreement with the Energy Department to steer small-business investment funds toward energy production, including traditional energy. Only closely tied to the subject through support for fossil fuel supply.",
+      "subjects": [
+        "more oil, gas and coal production",
+        "financing for energy producers",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:58.150Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4f96840cda5e9f3a4635f92a8e2b2604926666511f03ee1f0a99c6a8f1527ecd",
+      "kind": "own-words",
+      "url": "https://foxbusiness.com/politics/biden-unleashing-us-fossil-fuels-more-powerful-than-any-bailout-bill-former-sen-loeffler",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "passage": "He's unleashed the power of the regulatory state against oil companies, against gas and other drillers who want to try to provide cheap, affordable, abundant, clean energy to America like no other country can.",
+      "note": "Said on a TV business show as a former senator, criticising the sitting president's rules on oil and gas drillers and saying domestic fossil fuels should be trusted over imports.",
+      "subjects": [
+        "looser drilling rules",
+        "more drilling",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:58.150Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -143,6 +210,37 @@
       ],
       "found": 4,
       "at": "2026-12-02T21:51:36.224Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling",
+        "regulation of drillers",
+        "coal mining support",
+        "all of the above energy",
+        "oil and gas production support",
+        "financing for energy producers",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned a 2022 TV interview with her on fossil fuels, which was saved; the rest was about other people",
+        "search 2 offshore drilling OR public lands leasing: nothing on the subject, no result named her",
+        "search 3 fracking OR coal mining: nothing on the subject in her words; only a conservation-group score page and general coal coverage",
+        "search 4 energy issues: leads only (a vote-tracker page with a 2019 remark against the Green New Deal, which names no fuel); nothing else on the subject",
+        "search 5 statement drilling permits OR lease sale OR Arctic refuge: nothing on the subject, no result named her",
+        "search 6 SBA site drilling oil gas energy: two agency news releases quoting her, saved",
+        "https://www.sba.gov/?p=37227 (agency news release 26-82, read)",
+        "https://legacy.sba.gov/article/2026/08/24/sba-department-energy-partner-advance-president-trumps-american-energy-dominance-agenda (agency news release 26-86, read)",
+        "https://foxbusiness.com/politics/biden-unleashing-us-fossil-fuels-more-powerful-than-any-bailout-bill-former-sen-loeffler (TV interview story, read)",
+        "ontheissues.org (lead only; shows only a general 2019 remark on the Green New Deal, no votes)",
+        "congress.gov and Ballotpedia: not reviewed, allowance used on the SBA and interview sources; she held a Senate seat only about a year and no drilling-specific vote was found in any result",
+        "She is the current head of the Small Business Administration, an appointed office, not a candidate in 2026"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:38:58.150Z",
       "by": "source-collector"
     }
   ]

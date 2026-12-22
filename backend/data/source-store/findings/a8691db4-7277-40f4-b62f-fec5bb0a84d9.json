@@ -172,6 +172,52 @@
           "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
         }
       }
+    },
+    {
+      "id": "b668016201dbd9f397f3f5fdc87298dc79be2edc6d48dd812c7c9bf0e1230e80",
+      "kind": "own-words",
+      "url": "https://vanepps.house.gov/media/press-releases/rep-van-epps-applauds-house-passage-of-landmark-permitting-reform-legislation",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "passage": "Our laws should empower energy producers to build the infrastructure necessary to drill, refine, and transport our energy resources—not put up roadblocks. This legislation could increase timber and mineral production, reinvigorate the coal industry, unleash offshore critical mineral production, and advance nuclear power—all of which will empower Americans to build and innovate.",
+      "note": "Statement in his name after voting for the 2026 permitting reform bill (BAAJA). He says drilling should face fewer roadblocks and that the bill could reinvigorate the coal industry.",
+      "subjects": [
+        "faster drilling permits",
+        "fewer roadblocks to drilling",
+        "coal industry",
+        "permitting reform",
+        "pipelines and infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:59.128Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68936709032f0bd5231d996a6053f3d931cf2a8a5c019a74c5879e0d7f68a490",
+      "kind": "own-words",
+      "url": "https://vanepps.house.gov/media/press-releases/rep-van-epps-questions-doe-secretary-wright-on-drone-threat-to-electric-grid",
+      "date": "2026-06-18",
+      "date_precision": "day",
+      "passage": "Under the Biden administration, American energy was crippled by “green” policies, ESG requirements, and progressive special-interest groups. Coal, natural gas, and hydro-powered electricity plants were at risk of closure, tracking us toward a massive energy shortfall.",
+      "note": "Opening remarks at a House hearing on the Energy Department budget. He criticizes policies that put coal and gas plants at risk of closing and praises the current energy-dominance approach. Mostly about power plants, so closest-available material rather than about drilling itself.",
+      "subjects": [
+        "keep coal and gas plants running",
+        "energy dominance",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:59.128Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -199,6 +245,39 @@
       ],
       "found": 0,
       "at": "2026-12-03T00:28:02.642Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling or faster permits",
+        "coal industry",
+        "all of the above energy",
+        "energy dominance",
+        "permitting reform",
+        "no new drilling permits",
+        "offshore drilling",
+        "public land leasing",
+        "fracking"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Matt Van Epps\" oil gas drilling: returned only other people, nothing on him",
+        "search 2 offshore drilling OR public lands leasing: general leasing pages and hearings, none naming him",
+        "search 3 fracking OR coal mining: general Appalachia pages, none naming him",
+        "search 4 energy issues: surfaced his June 2026 release on the DOE budget hearing, which I read",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: advocacy and agency pages on the refuge sale, none quoting him",
+        "search 6 official site query: no results from his site; I fetched his site directly instead",
+        "https://vanepps.house.gov/issues/energy: his energy issue page is empty, only a contact line",
+        "https://vanepps.house.gov/media/press-releases: read the list and three releases on energy; found no release on drilling leases, refuges or coasts",
+        "a further web search on his energy votes: sponsor and scorecard pages, no own words on drilling",
+        "not reviewed: congress.gov sponsorships (not fetched)",
+        "not reviewed: Ballotpedia (not fetched)",
+        "https://vanepps.house.gov/media/press-releases/rep-van-epps-speaks-in-support-of-energy-dominance-at-space-science-and-technology-committee-markup: read; about geothermal grants and energy dominance, nothing on drilling or mining, not saved"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:47:59.128Z",
       "by": "source-collector"
     }
   ]

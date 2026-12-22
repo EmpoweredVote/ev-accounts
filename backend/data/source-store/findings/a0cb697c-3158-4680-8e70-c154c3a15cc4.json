@@ -1626,6 +1626,49 @@
           "sha256": "b6bf56ecfba90762af07308a3bbb7e260a759e010134fcf98a6766492609c242"
         }
       }
+    },
+    {
+      "id": "c9532aa432b40b377f19de6dd3f0319fc822fe103910817fc8f0899fb9db7a23",
+      "kind": "own-words",
+      "url": "https://neal.house.gov/?p=2403",
+      "date": "2018-01-05",
+      "date_precision": "day",
+      "passage": "I am strongly opposed to this reckless plan to put our pristine oceans, coastlines, wetlands and estuaries at risk to offshore oil and gas drilling. Our oceans are national treasures that need to be preserved and protected for future generations.",
+      "note": "Statement in his name on his official site opposing the administration's plan to open nearly all U.S. coastal waters to offshore drilling, and saying he supports the cross-aisle effort to stop it.",
+      "subjects": [
+        "coast kept closed to drilling",
+        "no new offshore drilling",
+        "opening closed waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:47.074Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7f2e42dcfe5e3aec6ce33e6bcd7ab75bb3ee954ec170b41913841e8b365d7759",
+      "kind": "own-words",
+      "url": "https://neal.house.gov/2019/06/20/news-documentsingle-aspx-documentid-1708",
+      "date": "2019-06-20",
+      "date_precision": "day",
+      "passage": "The EPA’s plan will benefit the coal industry and significantly harm efforts to curb the effects of climate change.",
+      "note": "Statement in his name criticising the rollback of federal climate rules for power plants. It is about climate rules and the coal industry, not about mining itself, so it is only a nearby source.",
+      "subjects": [
+        "coal industry and climate rules",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:47.074Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1680,6 +1723,34 @@
       "found": 3,
       "at": "2026-10-27T21:51:09.573Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling kept closed",
+        "coast kept closed to drilling",
+        "coal industry and climate rules",
+        "oil and gas",
+        "fracking",
+        "public lands leasing",
+        "Arctic refuge"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: found his Jan 2018 offshore drilling statement on his official site; other hits were a different person or third-party pages",
+        "search 2 offshore drilling OR public lands leasing: nothing naming him",
+        "search 3 fracking OR coal mining: found his June 2019 statement on the coal-related EPA rollback; nothing on fracking",
+        "search 4 energy issues: mostly clean-energy tax credits and energy costs; nothing new on drilling or mining itself",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: only the 2018 offshore statement; no Arctic refuge statement found",
+        "search 6 official site drilling oil gas energy: site operator returned no pages from his site; read his site pages directly instead",
+        "his official site (neal.house.gov), two pages read",
+        "blocked: https://votesmart.org/candidate/public-statements/26895/richard-neal/104/oil-and-gas (404 not found)",
+        "Ballotpedia and congress.gov not separately opened; votes and sponsorships already on file"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:49:47.074Z",
+      "by": "source-collector"
     }
   ]
 }

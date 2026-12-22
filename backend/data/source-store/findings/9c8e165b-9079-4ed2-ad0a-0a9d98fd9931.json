@@ -1044,7 +1044,147 @@
           "sha256": "7c4bdaaeb787fca0b51f89ebde00765501fb0210de1987a427a0a68f78501917"
         }
       }
+    },
+    {
+      "id": "9426368b6b240b5e84560c8a6ff25d5a78983b79fb5fd9d8ae8121a5840fa7aa",
+      "kind": "own-words",
+      "url": "https://mcgarvey.house.gov/media/press-releases/congressman-morgan-mcgarvey-introduces-bill-to-combat-republican-attacks-on-the-wellbeing-of-appalachian-communities",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "Appalachian communities have powered America for centuries. The people of Kentucky paid for the last energy revolution with the majesty of our mountains and the lives of our miners, and today, we live with the consequences,",
+      "note": "Quote in his press release on a bill for a federal health study of surface coal mining in Central Appalachia. He speaks of the past costs of coal mining; it does not say whether mining should continue or stop.",
+      "subjects": [
+        "coal mining health study",
+        "coal mining effects on communities"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:24.870Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4af54c0290ca7d49c293ca2166a5a80e33713497c7016169a49645091b59c9f",
+      "kind": "record",
+      "url": "https://mcgarvey.house.gov/media/press-releases/congressman-morgan-mcgarvey-introduces-bill-to-combat-republican-attacks-on-the-wellbeing-of-appalachian-communities",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8614-2024",
+      "act": "sponsor",
+      "note": "Introduced H.R. 8614 with the committee's top-ranking member to have the National Academies study how surface coal mining affects health in nearby Central Appalachian communities.",
+      "subjects": [
+        "coal mining health study"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:24.870Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fde52da6b4248f126362815fb092fc669a8bc5ad8d290581c2f6e7ebc236a694",
+      "kind": "own-words",
+      "url": "https://mcgarvey.house.gov/media/press-releases/congressman-mcgarvey-introduces-bill-to-continue-investing-in-mining-communities",
+      "date": "2024-11-21",
+      "date_precision": "day",
+      "passage": "Kentucky and beyond will benefit in perpetuity from these investments,",
+      "note": "Quote in his release on a bill to extend the Clean Energy Demonstration Program on Current and Former Mine Land; the release describes it as turning mine land to clean energy projects. Related to moving to clean energy; nothing closer on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "clean energy on mine land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:24.870Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b321115f1fe21d6951bd5b8be26dbb923f4581911febbea322d8d6004e09bfcd",
+      "kind": "own-words",
+      "url": "https://mcgarvey.house.gov/media/press-releases/congressman-morgan-mcgarvey-on-epa-rolling-back-pollution-restrictions",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "The Trump administration is bragging about polluting our air and water with more mercury and toxins, while the rest of us are paying more and more for our utility bills. It’s shameful.",
+      "note": "His statement on the federal rollback of pollution limits for coal-burning power plants. About pollution and bills, not coal mining itself; saved because nothing closer exists.",
+      "subjects": [
+        "coal plant pollution rules",
+        "utility bills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:24.870Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8dc0a2af838e0aff52def5d89fe400dbb4b0926ca8751f318ab0a2238f511af7",
+      "kind": "own-words",
+      "url": "https://www.weku.org/the-commonwealth/2025-12-17/kentuckys-massie-mcgarvey-vote-against-bill-to-slow-coal-plant-closures",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "passage": "voted against the Power Plant Reliability Act because the bill would keep old, expensive power plants online for years past their useful lives, while forcing Kentuckians to cover the costs with even higher electricity bills.",
+      "note": "Statement from his office, quoted by WEKU, explaining his no vote on the House bill to discourage coal plant retirements (passed 222 to 202). About power plants, not mining; saved because nothing closer exists.",
+      "subjects": [
+        "coal plant closures",
+        "utility bills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:24.870Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending coal mining",
+        "new drilling permits",
+        "new leases",
+        "offshore drilling",
+        "public land leasing",
+        "fracking",
+        "coal mining health study",
+        "coal plant closures",
+        "clean energy on mine land",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing about this person, only unrelated pages",
+        "search 2 offshore drilling or public lands leasing: nothing about this person",
+        "search 3 fracking or coal mining: nothing about this person",
+        "search 4 energy issues: led to the member's energy issue page (https://mcgarvey.house.gov/issues/energy), read; it holds only a Feb 2024 grant announcement and no stated position on drilling or mining; ontheissues.org lead only had a 2019 state solar bill vote, off subject",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing about this person",
+        "search 6 official site drilling oil gas energy: no pages from the member's site returned; a follow-up coal search found his press releases, read",
+        "official site press releases read: https://mcgarvey.house.gov/media/press-releases/congressman-morgan-mcgarvey-introduces-bill-to-combat-republican-attacks-on-the-wellbeing-of-appalachian-communities and two others on coal",
+        "Ballotpedia: fetch returned an empty page, not reviewed: https://ballotpedia.org/Morgan_McGarvey",
+        "congress.gov bill pages not opened; sponsorships on file already cover the record",
+        "E&E News Q&A https://www.eenews.net/articles/qa-kentucky-democrat-focuses-on-coal-miners-health/ read: reporter paraphrase only, no direct quote saved",
+        "nothing found on offshore drilling, leasing, fracking, setbacks or permits in his own words"
+      ],
+      "found": 5,
+      "at": "2026-12-22T20:43:24.870Z",
+      "by": "source-collector"
+    }
+  ]
 }

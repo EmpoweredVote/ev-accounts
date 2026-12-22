@@ -27,6 +27,46 @@
           "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
         }
       }
+    },
+    {
+      "id": "7c1ff1addddddea2e90f6e3eeca8d84f5f5d4defed4bda6bf5f5880cf2322b72",
+      "kind": "own-words",
+      "url": "https://king-hinds.house.gov/media/press-releases/king-hinds-seeks-coordinated-federal-approach-lower-fuel-costs-cnmi",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "passage": "The objective is straightforward, to bring down fuel costs and reduce the pressure these prices are placing on families, businesses, and our economy.",
+      "note": "From a release on her letter to the Energy Secretary asking for federal help with fuel procurement for the Northern Mariana Islands and other Pacific territories. It is about fuel prices, not about drilling or mining.",
+      "subjects": [
+        "fuel prices only, nothing on drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:05.269Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "27f8e5d13cc528502d2bc53b2f5bba08e4066648709957afefbbdc143084ff5a",
+      "kind": "own-words",
+      "url": "https://king-hinds.house.gov/media/newsletters/power-costs-and-difficult-set-choices",
+      "date": "2026-04-03",
+      "date_precision": "day",
+      "passage": "This will be difficult, but I am committed to working with the Governor and the Legislature to find a path forward.",
+      "note": "Newsletter on rising global oil prices raising the fuel cost of the islands' power utility and a possible rate increase. She says the federal government should be part of the response. Nothing on drilling or mining.",
+      "subjects": [
+        "fuel prices only, nothing on drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:05.269Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -106,6 +146,32 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:53:23.601Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fuel prices and supply (nothing closer found)",
+        "offshore deep-sea minerals (not oil, gas or coal)",
+        "pipelines and export terminals",
+        "new drilling permits and lease sales",
+        "fracking and coal mining"
+      ],
+      "places": [
+        "On the Record (0 appearances, script returned no meetings)",
+        "search 1 oil gas drilling: nothing about this person, only other countries' oil news",
+        "search 2 offshore drilling or public lands leasing: one own release on offshore deep-sea minerals comments to BOEM (read; about seabed minerals, not oil, gas or coal), nothing on oil and gas leasing",
+        "search 3 fracking or coal mining: nothing about this person",
+        "search 4 energy issues: her April 2026 newsletter on power and fuel costs (read)",
+        "search 5 drilling permits, lease sale or Arctic refuge: nothing about this person",
+        "search 6 her official site drilling oil gas energy: no pages from her site returned; a follow-up search found her fuel-cost release (read)",
+        "her official site https://king-hinds.house.gov press releases and newsletters (read: offshore minerals release, fuel-cost release, power-costs newsletter); no issue page on energy or drilling found",
+        "news story https://www.islapublic.org/news/2026-08-19/boem-leasing-plan-draws-unified-caution-from-cnmi-leaders (read; about offshore mineral leasing only)",
+        "congress.gov and Ballotpedia: not opened separately; no drilling sponsorships or votes surfaced in searches"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:45:05.269Z",
       "by": "source-collector"
     }
   ]

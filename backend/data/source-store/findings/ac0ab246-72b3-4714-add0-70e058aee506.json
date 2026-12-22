@@ -508,7 +508,58 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "cc2ae2d1f772270688c25da3919df974a9fdb3c2bc770f71c9aad7328b0ba6f5",
+      "kind": "own-words",
+      "url": "https://bell.house.gov/issues/environmental-justice",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Climate change and energy affordability directly impact Missouri families, infrastructure, and public health.",
+      "note": "Official issues page background line; the same page lists under his position lowering household energy costs and expanding clean energy investment, and says he introduced the Home Energy Relief Act. It says nothing about drilling or mining for oil, gas or coal, so it is saved only as a clean-energy and energy-cost tag.",
+      "subjects": [
+        "moving to clean energy",
+        "household energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:47.136Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "household energy costs",
+        "ending or phasing out production",
+        "no new drilling permits",
+        "offshore and public-land leasing",
+        "fracking and coal mining",
+        "faster drilling permits"
+      ],
+      "places": [
+        "scope: sitting member; page on the 2026 Missouri 1st District race says he won his August 4 2026 primary and the November general election, so in scope",
+        "search 1 'oil gas drilling': returned only Texas lease pages and unrelated hearing transcripts; nothing on the subject",
+        "search 2 'offshore drilling OR public lands leasing': general leasing-policy pages, none naming him; nothing on the subject",
+        "search 3 'fracking OR coal mining': general fracking and coal articles, none naming him; nothing on the subject",
+        "search 4 'energy issues': surfaced his official issues page (environmental justice), which was read; other results were different people named Bell",
+        "search 5 'drilling permits OR lease sale OR Arctic refuge': Arctic refuge lease sale coverage from others, no statement by him; nothing on the subject",
+        "search 6 official site drilling oil gas energy: site filter returned no pages from his site; fetched his official energy page (https://bell.house.gov/issues/energy) which holds only a news-list shell, and his issues page; nothing on drilling or mining",
+        "On the Record: 0 appearances for him",
+        "blocked: https://www.congress.gov/member/wesley-bell/B001323 (403)",
+        "Ballotpedia page fetch returned empty content; news search on the primary and general results was used instead",
+        "his official environmental justice page: only a clean-energy and household-cost statement, nothing on drilling, mining, leases or permits"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:44:47.136Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -441,6 +441,27 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "a2eb3566ce7fdbb5382c4f4b736fabe0d6aac89abd535b723ab995b73df56f00",
+      "kind": "own-words",
+      "url": "https://riley.house.gov/media/press-releases/riley-bill-supporting-clean-energy-jobs-passes-house",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "passage": "We’re bringing home good manufacturing jobs to build the batteries, solar panels, and semiconductors the world needs to save the planet, and I’m not going to let a bunch of lackeys for the oil industry undermine us with weak arguments based on bogus data.",
+      "note": "From his office's release on the House passing his Clean Energy Demonstration Transparency Act (H.R. 1453). He backs clean energy manufacturing and criticizes an oil-industry-linked witness. He says nothing about drilling or mining itself; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "criticism of oil industry (nothing on drilling or mining itself)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:28.403Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -468,6 +489,32 @@
       ],
       "found": 2,
       "at": "2026-12-03T00:28:15.740Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "oil industry criticism",
+        "no own words found on ending, limiting or expanding drilling or mining",
+        "pipelines and fracking (nothing from him)"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Josh Riley\" oil gas drilling: returned only unrelated oil-industry people named Riley; nothing about this member",
+        "search 2 \"Josh Riley\" offshore drilling OR public lands leasing: returned general offshore leasing news; nothing naming him",
+        "search 3 \"Josh Riley\" fracking OR coal mining: returned unrelated fracking and coal pages (Australia, UK); nothing naming him",
+        "search 4 \"Josh Riley\" energy issues: returned his official site pages on utility bills and rate cases, plus news on his utility-bill work; no drilling or mining content",
+        "search 5 \"Josh Riley\" statement drilling permits OR lease sale OR Arctic refuge: returned Arctic refuge lease sale statements from others; nothing from him",
+        "search 6 site:riley.house.gov drilling oil gas energy: returned other House members' sites only; I then searched his own site directly for drilling, oil and gas, fracking, natural gas, coal and clean energy: only the clean energy bill release and unrelated items (heating aid, fertilizer prices, farm bill) came up",
+        "his official site https://riley.house.gov (read; the issues/energy page is a 404; priorities list is Bringing Down Costs, Fighting Corruption, Rural Communities, Lowering Utility Bills)",
+        "extra search on pipelines/fracking in the Southern Tier: only advocacy groups urging him to act; no statement from him found",
+        "Ballotpedia: page returned empty to my fetch, not reviewed: https://ballotpedia.org/Josh_Riley",
+        "congress.gov sponsorships: not searched beyond the five votes already on file"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:46:28.403Z",
       "by": "source-collector"
     }
   ]

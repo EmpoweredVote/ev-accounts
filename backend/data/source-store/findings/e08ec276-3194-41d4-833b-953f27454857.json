@@ -1031,6 +1031,48 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "cb48fa869cb011dc6c3a940d4082e890b60e5d199ec5d820d3193fb1d33ac1a3",
+      "kind": "own-words",
+      "url": "https://mrvan.house.gov/media/press-releases/mrvan-letter-doe-utility-affordability",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "passage": "I write to express my strong opposition to Emergency Order 202–26–29 forcing the Northern Indiana Public Service Company (NIPSCO) to maintain operations at two coal-fired generating units in Wheatfield, Indiana.",
+      "note": "Letter to the Energy Department in his name asking it to rescind an order keeping two coal-fired power units running past retirement, citing ratepayer costs. About a coal power plant, not coal mining; saved because nothing closer was found.",
+      "subjects": [
+        "coal power plant kept open",
+        "utility costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:38.594Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "262d69c2f7dacf6706c3e8c818990dfd50bae80b9936252e95b5a5450b015c52",
+      "kind": "own-words",
+      "url": "https://mrvan.house.gov/media/in-the-news/rep-mrvan-pressed-energy-secretary-order-keeping-nipsco-coal-plant-open",
+      "date": "2026-04-20",
+      "date_precision": "day",
+      "passage": "\"Please communicate to my residents in Northwest Indiana how forcing a coal plant to stay open, when a utility chose in 2019 to close it, now the ratepayers have to pay for the infrastructure in order to make that useful, as they are being crushed and devastated currently.\"",
+      "note": "Quoted by The Northwest Indiana Times from his questioning of the Energy Secretary at a House appropriations hearing on April 15, 2026. About a coal power plant staying open, not mining or drilling.",
+      "subjects": [
+        "coal power plant kept open",
+        "utility costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:38.594Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1054,6 +1096,32 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "coal-fired power plant kept open by federal order",
+        "utility costs",
+        "moving to clean energy",
+        "natural gas instead of coal",
+        "no own-words found on drilling or mining itself"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file",
+        "web search 1 (name + oil gas drilling): returned only unrelated people and well records, nothing on him",
+        "web search 2 (offshore drilling or public lands leasing): general offshore leasing news, nothing naming him",
+        "web search 3 (fracking or coal mining): unrelated fracking and mining pages, nothing naming him",
+        "web search 4 (energy issues): his own press releases and local news on the Wheatfield coal plant emergency order, utility costs and a hydrogen hub; two pages saved",
+        "web search 5 (drilling permits, lease sale, Arctic refuge): statements by other lawmakers and groups, nothing from him; the 60-member letter's signer list was not checked",
+        "web search 6 (his official site, drilling oil gas energy): returned other members' pages only; fetched his own press-release pages directly instead",
+        "his official site (https://mrvan.house.gov): read 4 pages on the coal plant order; nothing on drilling or mining itself",
+        "not reviewed: video of the April 15, 2026 hearing exchange",
+        "congress.gov and Ballotpedia not fetched separately; votes already on file"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:42:38.594Z",
+      "by": "source-collector"
     }
   ]
 }

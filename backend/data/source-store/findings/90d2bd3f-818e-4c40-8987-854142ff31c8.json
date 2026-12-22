@@ -85,6 +85,74 @@
         "fetched_at": "2026-12-02T21:52:08.414Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9088188412750d653d527d2b7fc479a75fa5d9e6c574a0723c528842c4a607de",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/science/trumps-endangered-species-committee-exempts-oil-and-gas-drilling-in-the-gulf-from-rules",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "\"Disruptions to Gulf oil production doesn't hurt just us, it benefits our adversaries,\" Hegseth told the committee. \"We cannot allow our own rules to weaken our standing and strengthen those who wish to harm us. When development in the Gulf is chilled, we are prevented from producing the energy we need as a country and as a department.\"",
+      "note": "Quoted in an AP story carried by PBS. He told the federal endangered species committee why oil and gas drilling in the Gulf should be exempt from the Endangered Species Act, citing national security and pending lawsuits.",
+      "subjects": [
+        "more drilling in the Gulf",
+        "looser drilling rules",
+        "exempting drilling from endangered species rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:57.377Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1f90b56a5243a215f77860c1890518713cd54e438ba50eb1e64ddd822ea2622e",
+      "kind": "record",
+      "url": "https://www.pbs.org/newshour/science/trumps-endangered-species-committee-exempts-oil-and-gas-drilling-in-the-gulf-from-rules",
+      "date": "2026-03-13",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Request to the Interior Secretary for an Endangered Species Act exemption for Gulf oil and gas drilling",
+      "note": "Per an AP story, he notified the Interior Secretary on March 13, 2026 that an Endangered Species Act exemption for oil and gas drilling in the Gulf was necessary for reasons of national security. The committee approved the exemption on March 31, 2026.",
+      "subjects": [
+        "looser drilling rules",
+        "exempting drilling from endangered species rules",
+        "more drilling in the Gulf"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:57.377Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "292a6f8bc23ad6f6e2662dc8f701a619ac659304d670dc87b8e86a0252f8299b",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/biden-climate-zealotry-energy-production-putin-russia",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "passage": "It is climate zealotry that ultimately prevents them from doing the commonsense things that happened under the Trump administration, like the Keystone XL pipeline, like further exploration, like fracking.",
+      "note": "Said as a Fox News host before holding office, on the Fox site. He says climate policy blocks further oil and gas exploration, fracking and the Keystone XL pipeline.",
+      "subjects": [
+        "more drilling",
+        "fracking",
+        "pipelines",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:57.377Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -112,6 +180,33 @@
       ],
       "found": 4,
       "at": "2026-12-02T21:52:08.414Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling in the Gulf",
+        "exempting drilling from endangered species rules",
+        "faster drilling approvals",
+        "fracking",
+        "domestic energy production",
+        "pipelines"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): returned many news stories on the March 2026 Gulf drilling exemption he requested",
+        "search 2 (offshore drilling or public lands leasing): returned the Gulf exemption filing story; leasing programs shown were run by the Interior Department, none quoting him",
+        "search 3 (fracking or coal mining): returned a story on a presidential order directing him on coal power purchases; nothing of his own on fracking or coal mining",
+        "search 4 (energy issues): returned a 2022 TV segment of his and 2025 confirmation-hearing coverage on climate",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing naming him except the Gulf exemption story",
+        "search 6 (his department's site, drilling oil gas energy): no pages from that site; only news stories on the Gulf exemption",
+        "his department's official site: not found by search, nothing on the subject surfaced",
+        "blocked: https://www.eenews.net/articles/trump-officials-focus-on-litigation-in-endangered-species-exemption (only a summary returned; quote not copied)",
+        "congress.gov: not applicable, he holds no legislative seat"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:39:57.377Z",
       "by": "source-collector"
     }
   ]

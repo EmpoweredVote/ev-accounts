@@ -252,6 +252,27 @@
           "sha256": "fd083ed7712d6f9bf877738dbb5fc985c24cc225548069063ab79935e611461a"
         }
       }
+    },
+    {
+      "id": "1cc61bb070baa1a18216d0212fd1877303648ac10a9e427443e7e93d8faab935",
+      "kind": "own-words",
+      "url": "https://moylan.house.gov/media/press-releases/statement-temporary-jones-act-waiver-for-oil-and-fuel-transport",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "passage": "I have been informed by the White House of the President’s decision to authorize a 60-day waiver of the Jones Act for oil and fuel shipments. While this may be temporary, it will provide meaningful relief by stabilizing fuel costs, which directly impacts the price of electricity, transportation, and the overall cost of living in Guam.",
+      "note": "Statement from his office welcoming a temporary waiver of shipping rules for oil and fuel cargo to lower fuel costs in Guam. It is about fuel shipping and prices, not about drilling or mining itself; saved only because nothing closer was found.",
+      "subjects": [
+        "fuel shipping costs",
+        "Jones Act waiver for oil and fuel"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:53.160Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -282,6 +303,36 @@
       ],
       "found": 3,
       "at": "2026-12-22T19:24:34.465Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fuel shipping costs",
+        "Jones Act waiver for oil and fuel",
+        "all of the above energy",
+        "no new drilling permits",
+        "offshore leasing",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person",
+        "search 1 (oil gas drilling): returned only a Texas operator with a similar name; nothing on this person",
+        "search 2 (offshore drilling or public lands leasing): returned only committee rosters and general policy pages; nothing from this person",
+        "search 3 (fracking or coal mining): returned pages about an Australian campaigner of a similar name; nothing on this person",
+        "search 4 (energy issues): returned a state legislator in Australia and a UK peer; nothing on this person",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned general lease sale coverage; nothing naming this person",
+        "search 6 (official site, drilling oil gas energy): the search tool returned no pages from the site; read the site directly instead",
+        "official site https://moylan.house.gov: read the home page, the issues list, the energy issue page (no content), committees page (Armed Services, Education and Workforce, Foreign Affairs), and press releases; no statement on drilling or mining for oil, gas or coal",
+        "official site press release on a Guam seabed mineral mining ban (June 2026): about seabed minerals, not oil, gas or coal, so not saved",
+        "congress.gov member page: blocked: https://www.congress.gov/member/james-moylan/M001219 (403)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/James_Moylan (fetch returned empty)",
+        "status note: sitting delegate for Guam through the end of the term; early unofficial results from the 3 November 2026 general election show him behind, not final"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:42:53.160Z",
       "by": "source-collector"
     }
   ]

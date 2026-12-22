@@ -1106,7 +1106,76 @@
           "sha256": "61e33f1e3427cb516b3e10cc6b708c4e802a795deb95ac7bd65ea9bec199ec43"
         }
       }
+    },
+    {
+      "id": "214c81bbb9c54a37dbba628a5341755362dd01fa4c3ea2533f708aa1cf69594e",
+      "kind": "own-words",
+      "url": "https://shontelbrown.house.gov/media/press-releases/congresswoman-brown-slams-trump-administration-stripping-312m-clean-energy",
+      "date": "2025-08-08",
+      "date_precision": "day",
+      "passage": "The Trump Administration is once again ripping away funding from Ohio—this time slashing $312 million meant to bring clean energy, good-paying jobs, and lower utility bills to our communities.",
+      "note": "Her press release condemns the termination of Ohio's Solar for All grants. It is about clean energy funding and utility bills, not about drilling or mining; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "utility bills and energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:08.421Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7b5f4a1b395ae9b3b1d379027b9f617e90e7911b8e1c2d358b75ce856e15f0b0",
+      "kind": "own-words",
+      "url": "https://shinemycrown.com/rep-shontel-brown-links-soaring-energy-costs-to-trumps-cuts-in-solar-funding/",
+      "date": "2025-08-30",
+      "date_precision": "day",
+      "passage": "When Democrats were in charge, we passed the Inflation Reduction Act, which included a bunch of programs to put more clean, low-cost energy projects on the grid so we could produce more energy and lower costs,",
+      "note": "A news site quotes her Instagram video on energy costs and clean energy programs. The story itself, not her words, says she accused the administration of putting fossil fuel interests ahead of consumers. Nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "utility bills and energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:08.421Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "utility bills and energy costs",
+        "no drilling or mining statement found"
+      ],
+      "places": [
+        "scope: sitting member for Ohio's 11th district; a search result reports she won the primary and the November 2026 general election; her own site names her in this office",
+        "On the Record (0 meetings)",
+        "search 1 'oil gas drilling': returned only unrelated Brown drilling companies and wells; nothing on her",
+        "search 2 'offshore drilling OR public lands leasing': returned general offshore leasing coverage; nothing naming her",
+        "search 3 'fracking OR coal mining': returned unrelated fracking and coal pages; nothing naming her",
+        "search 4 'energy issues': returned a news story quoting her on energy costs and clean energy funding (saved), plus other people named Brown",
+        "search 5 'drilling permits OR lease sale OR Arctic refuge': returned refuge lease sale coverage from advocacy groups; no statement from her",
+        "search 6 official site drilling oil gas energy: the site-limited search returned nothing from her domain; instead read her energy and environment issue page and press releases at https://shontelbrown.house.gov/issues/energy-and-environment, none on drilling or mining",
+        "her official site: https://shontelbrown.house.gov/issues/energy-and-environment and press releases read; nothing on drilling, mining, leasing or fracking",
+        "blocked: https://shontelbrown.house.gov/search?keys=drilling (403)",
+        "blocked: https://ballotpedia.org/Shontel_Brown (empty response)",
+        "congress.gov sponsorship pages not opened; the votes and cosponsorships already on file cover the record"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:47:08.421Z",
+      "by": "source-collector"
+    }
+  ]
 }

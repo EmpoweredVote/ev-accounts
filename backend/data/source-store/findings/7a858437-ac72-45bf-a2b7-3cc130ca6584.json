@@ -1513,6 +1513,93 @@
           "sha256": "71ed595b7554d44ded7d703b22e1e2be403c3601ce8f99b67e9e4ed5e453e8fb"
         }
       }
+    },
+    {
+      "id": "bf66b44b7b1f2a8cff288c3b36de063d3e9955784ba5693a83f0cd69906fe9e5",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/press-releases/dr-joyce-biden-energy-crisis-hurting-american-families",
+      "date": "2022-02-01",
+      "date_precision": "day",
+      "passage": "So far, President Biden has canceled projects including the Keystone XL pipeline, he has refused to sign new drilling leases, that would ultimately lower the cost of energy.",
+      "note": "House floor speech text in his press release. He criticises the then-administration for not signing new drilling leases and says leases would lower energy costs; he also names oil, gas, coal and Marcellus shale as sources to promote.",
+      "subjects": [
+        "new drilling leases",
+        "more drilling",
+        "pipelines",
+        "coal and natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:51:59.656Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "30a8cf8067ca7e9872e7e0fd10f2103994d51351f00e671cf4755a5013b55ff2",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/press-releases/congressman-joyce-its-time-return-american-energy-dominance",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "passage": "Now in his budget, President Biden has chosen to put solar panels ahead of natural gas. Windmills ahead of coal. And the Green New Deal ahead of Pennsylvanians.",
+      "note": "House floor speech text. He calls for a return to 'American Energy Dominance' and for investing in American energy, objecting to a budget he says favours solar and wind over gas and coal.",
+      "subjects": [
+        "energy dominance",
+        "coal and natural gas production",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:51:59.656Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6b51da282dfefec4af3f97d36f6419635a9c88b0d4ab99b414297aa42a80447b",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/press-releases/amid-threat-blackouts-rep-joyce-calls-biden-administration-return-american",
+      "date": "2022-07-19",
+      "date_precision": "day",
+      "passage": "Now is the time to ensure that we are using the resources we have here at home to serve the American people.",
+      "note": "Quote in a press release on a House floor speech urging a return to coal and natural gas as baseload power, citing blackout risk. Only the quoted sentence is his; the surrounding release text is his office's.",
+      "subjects": [
+        "coal and natural gas production",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:51:59.656Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "07092e3e49e886736c48ee1242e8c1aee8eef56814c2c55e7a273b4d6a3e12de",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/press-releases/dr-joyce-leads-energy-roundtable-somerset-county-encourages-pa-job-growth",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "passage": "By embracing a robust energy agenda that includes coal, natural gas, and other sources of energy, we can continue to power our economy, create family-sustaining jobs, and maintain energy independence.",
+      "note": "Quote from a press release on a Somerset County energy roundtable where he stressed coal's role in the local economy. He backs an energy agenda that includes coal and natural gas alongside other sources.",
+      "subjects": [
+        "all of the above energy",
+        "coal and natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:51:59.656Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1541,6 +1628,38 @@
       ],
       "found": 2,
       "at": "2026-10-22T21:38:06.735Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling and leasing",
+        "new drilling leases",
+        "coal and natural gas production",
+        "all of the above energy",
+        "pipelines",
+        "energy dominance",
+        "public lands leasing",
+        "offshore drilling",
+        "fracking",
+        "no new drilling permits"
+      ],
+      "places": [
+        "On the Record (1 meeting, a 2026-11-17 House floor day; his remarks there were on rail safety and an award, nothing on the subject)",
+        "search 1 oil gas drilling: his own site's energy press releases, a public-lands scorecard page, and a pipeline/fossil-energy office relocation bill release",
+        "search 2 offshore drilling OR public lands leasing: nothing on this person; results were about other people and general policy",
+        "search 3 fracking OR coal mining: one 2021 energy roundtable release from his site; nothing on fracking",
+        "search 4 energy issues: his energy issues page and several energy press releases and floor speeches",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing naming him",
+        "search 6 his official site, drilling oil gas energy: energy press releases from 2021-2022 on drilling leases and coal/gas; other results were another member's site",
+        "his official site: energy issues page and four energy press releases read; a July 2025 statement on the reconciliation bill read and has no drilling wording",
+        "https://ballotpedia.org/John_Joyce_(Pennsylvania) fetched but returned an empty page (blocked)",
+        "congress.gov not fetched; the votes and sponsorships on file were taken as given",
+        "https://morethanjustparks.com/congressional-public-lands-score/m/pa-john-joyce/ read; a third-party scorecard listing his votes, not his own words, so nothing saved from it"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:51:59.656Z",
       "by": "source-collector"
     }
   ]

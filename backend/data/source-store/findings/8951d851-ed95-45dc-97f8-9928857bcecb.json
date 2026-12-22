@@ -104,6 +104,70 @@
         "fetched_at": "2026-12-02T21:52:28.069Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a16746b8b6bf51ebc6a4900cee0777cf52ebfafb1fbaa914e91aafd27f44a0b9",
+      "kind": "own-words",
+      "url": "https://foxbusiness.com/politics/rfk-jr-says-ban-fracking-10-point-plan-tackle-plastics-pollution",
+      "date": "2023-09-15",
+      "date_precision": "day",
+      "passage": "I will ban fracking, which provides the feedstock for most of the plastics produced in the U.S.",
+      "note": "Point 7 of his 10-point plastics plan, as a presidential candidate, quoted by a business news outlet (published 17 Sept 2023). Said he would ban fracking.",
+      "subjects": [
+        "no fracking",
+        "ban on fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:12.532Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4757107c2f990e8283acfb6c37597123b39ac3d9552e735887b8b38d62d7f002",
+      "kind": "own-words",
+      "url": "https://www.ntd.com/rfk-campaign-softens-fracking-ban-comment-in-favor-of-phase-out-through-market-forces_942865.html",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "The phase-out would not come from a government ban, but from market forces that will make fracking uneconomical in the absence of subsidies",
+      "note": "Statement from his 2023 campaign, emailed to and quoted by a news outlet. It says fracking would be phased out by removing subsidies and making frackers liable for damage, not by a legal ban.",
+      "subjects": [
+        "phase-out of fracking",
+        "end subsidies for drilling",
+        "no fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:12.532Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a933a348c6e5ecc3244f2252a3bb6dfd3e809999d777138e1c188455e1f73c8e",
+      "kind": "own-words",
+      "url": "https://e360.yale.edu/digest/kennedy-and-coal-executive-debate-mountaintop-removal-mining",
+      "date": "2010-01-22",
+      "date_precision": "day",
+      "passage": "worst environmental crime that has ever happened in our history",
+      "note": "Quoted by a university-run news digest from his 2010 debate with a coal company head in West Virginia, where he attacked mountaintop removal coal mining and urged a move to renewable energy. The digest paraphrases the rest.",
+      "subjects": [
+        "mountaintop removal coal mining",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:12.532Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -132,6 +196,35 @@
       ],
       "found": 5,
       "at": "2026-12-02T21:52:28.069Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ban on fracking",
+        "phase-out of fracking by removing subsidies",
+        "mountaintop removal coal mining",
+        "offshore drilling and leasing",
+        "Arctic refuge leasing",
+        "natural gas exports",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 (oil gas drilling): mostly 2023 campaign-era coverage of a fracking ban pledge and its softening; a 2013 interview on gas and an E&E story saying the HHS job keeps him away from oil and gas policy",
+        "search 2 (offshore drilling or public lands leasing): nothing about this person; only coverage of Interior's leasing plan by others",
+        "search 3 (fracking or coal mining): the 2023 fracking pledge, and a 2010 debate on mountaintop removal coal mining",
+        "search 4 (energy issues): 2024 campaign-era summaries and third-party issue pages (leads only, not fetched as sources)",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing about this person",
+        "search 6 (HHS site, drilling oil gas energy): no HHS page on the subject; he leads HHS, which does not set drilling policy",
+        "blocked: https://www.hhs.gov/about/leadership/robert-kennedy.html (access denied; the official HHS site was not readable, though search results confirm he is HHS Secretary)",
+        "blocked: https://legal-planet.org/2024/04/16/kennedy-answers-key-questions-about-climate-policy-and-his-campaign/ (security block)",
+        "not reviewed: https://stateimpact.npr.org/pennsylvania/2013/10/03/robert-f-kennedy-jr-calls-natural-gas-a-catastrophe (fetch failed)",
+        "Ballotpedia and congress.gov: not applicable, no legislative record; he holds an executive agency post"
+      ],
+      "found": 3,
+      "at": "2026-12-22T21:33:12.532Z",
       "by": "source-collector"
     }
   ]

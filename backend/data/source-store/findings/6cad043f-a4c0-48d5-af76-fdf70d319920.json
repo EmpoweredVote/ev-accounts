@@ -912,7 +912,60 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "bacc0cdab29c1683a580333f538b226aa94843a79296445bc766cf19acfa53c7",
+      "kind": "own-words",
+      "url": "https://landsman.house.gov/media/press-releases/landsman-introduces-bill-to-reduce-the-cost-of-evs-and-gas-for-americans",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "passage": "We have to make life more affordable and give folks more choices. Our bill would make electric vehicles more accessible and help families save money on gas.",
+      "note": "His quote on his 21st Century Vehicle Choice Act, which raises EV tax credits and orders a study of where drivers use the most gas. It says nothing about drilling or mining; saved only as the closest item on moving to clean energy and gas costs.",
+      "subjects": [
+        "moving to clean energy",
+        "gas prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:54.191Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil gas coal production",
+        "offshore and public land leasing",
+        "fracking",
+        "coal mining",
+        "Arctic refuge lease sales",
+        "moving to clean energy",
+        "gas prices",
+        "all of the above energy"
+      ],
+      "places": [
+        "confirmed in scope: his House site and his office's releases name him as the sitting Ohio 1st District member of Congress and an Energy and Commerce Committee member",
+        "On the Record: 0 meetings found for him",
+        "search 1 (name + oil gas drilling): only a third-party public-lands scorecard; no statement of his own on drilling",
+        "search 2 (name + offshore drilling OR public lands leasing): nothing naming him",
+        "search 3 (name + fracking OR coal mining): only the scorecard and his House environment page; nothing on fracking or coal mining in his words",
+        "search 4 (name + energy issues): his House energy page and releases on data centers, utility rates, EV and gas costs; nothing on drilling or mining itself",
+        "search 5 (name + statement drilling permits OR lease sale OR Arctic refuge): nothing naming him",
+        "search 6 (his official site + drilling oil gas energy): the site filter returned no pages from his site; I then read his energy and environment issue pages directly and a release on EVs and gas costs; nothing on drilling or mining",
+        "his official House site: read the energy issue page, environment issue page, and two releases (EV and gas cost bill; open letter to the President); no sentence on drilling or mining",
+        "blocked: https://ballotpedia.org/Greg_Landsman (bot challenge, not reviewed)",
+        "congress.gov not separately fetched; the votes and co-sponsorship on file were left as they are"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:46:54.191Z",
+      "by": "source-collector"
+    }
+  ]
 }

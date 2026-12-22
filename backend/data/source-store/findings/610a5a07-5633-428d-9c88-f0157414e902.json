@@ -1409,7 +1409,81 @@
           "sha256": "ec68b596df0ce76dc0ee70d4c33a72d803caabf2654e0787ec5efdedcb89b1d6"
         }
       }
+    },
+    {
+      "id": "f34a42b5b8e54b70f9c0a9692ab1d3ba177b21956586e601edf5502181e86b3b",
+      "kind": "own-words",
+      "url": "https://appropriations.house.gov/news/op-eds/simpson-my-priorities-chairman-houses-interior-and-environment-appropriations-0",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Our mandate from the American people is clear: We must unleash American-made energy and return to energy independence.",
+      "note": "Op-ed by him as chair of the House Interior appropriations subcommittee; calls for more American energy production. Page shows several dates, so only the year is given.",
+      "subjects": [
+        "more domestic energy production",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:33.516Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "44e03550332ec6f012d04bfeed2b022f911886d9be6b8661be608c3ab454b1ca",
+      "kind": "own-words",
+      "url": "https://appropriations.house.gov/news/op-eds/simpson-my-priorities-chairman-houses-interior-and-environment-appropriations-0",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Now, instead of simply pushing back, the Interior Subcommittee is focused on strengthening and promoting domestic energy production, investing in Indian Country, reining in the EPA, expanding access to critical minerals, and ensuring that land management agencies have the tools to manage our lands effectively and efficiently",
+      "note": "Says his subcommittee's focus includes promoting domestic energy production and wider access to critical minerals.",
+      "subjects": [
+        "more domestic energy production",
+        "critical minerals access"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:33.516Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more domestic energy production",
+        "oil and gas production",
+        "all of the above energy",
+        "public lands leasing",
+        "fracking",
+        "coal mining",
+        "offshore drilling",
+        "critical minerals"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: leads to a vote on a fracking-moratorium bill (H.R. 26) and a House appropriations op-ed; capitolreleases and votesmart pages not reached (timed out or blocked)",
+        "search 2 offshore drilling or public lands leasing: 2023 vote on file; news on his public-lands comments; no offshore statement by him; blocked: https://idahocapitalsun.com/2023/01/27/gop-u-s-house-passes-bill-opening-more-public-land-to-development-if-reserve-oil-is-tapped/",
+        "search 3 fracking or coal mining: nothing by him on fracking or coal mining itself",
+        "search 4 energy issues: nuclear, hydropower and geothermal leads; nothing on drilling beyond the op-ed",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing naming him",
+        "search 6 his official site: member page https://simpson.house.gov/issues read, only an Energy menu label, no text; 2013 archive copy of his energy issue page loaded empty",
+        "not reviewed: https://capitolreleases.com/releases/6a533bdd-75d6-446b-9208-75bc2a0a18e4 (timed out)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/2917/mike-simpson/104/oil-and-gas",
+        "not reviewed: https://www.eastidahonews.com/2022/10/simpson-talks-inflation-gas-prices-dams-and-why-he-gives-the-biden-administration-an-f/ (no text returned)",
+        "House appropriations committee site op-ed by him: read",
+        "congress.gov and Ballotpedia: not fetched in this run"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:03:33.516Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1431,6 +1431,73 @@
           "sha256": "2dd5bc2f6098a82a1f9edb31050a75821c756b9469810878c816cd98ea09c7c6"
         }
       }
+    },
+    {
+      "id": "688d7e5cfd5cd46b1c4ce4001324b19ef26fdc6f46058cb822a43cc95f64efc4",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/issues/issue/?IssueID=10177",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Sadly, he chose to cancel the Keystone XL pipeline, release millions of barrels from the Strategic Petroleum Reserve (SPR) and block federal oil and gas leasing, which has contributed to record-high prices at the pump.",
+      "note": "On his official energy issue page he criticizes the previous president for blocking federal oil and gas leasing and cancelling a pipeline, and says the House passed H.R. 1, which he says would fast-track domestic energy production. Page is undated; written after the March 2023 vote.",
+      "subjects": [
+        "federal oil and gas leasing",
+        "faster permits",
+        "pipelines",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dfef50e64190cc603f16be84e6e06ae46d7c8ea1fbee15c25589fa753e14e888",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=434",
+      "date": "2022-03-07",
+      "date_precision": "day",
+      "passage": "Before the U.S. can provide for Europe, the Biden Administration must end its war on American energy.",
+      "note": "In an op-ed he calls for ramping up U.S. oil and gas production, criticizes the suspension of oil and gas drilling leases, and asks for less red tape for American energy producers.",
+      "subjects": [
+        "more drilling",
+        "federal oil and gas leasing",
+        "faster permits",
+        "domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1cf0d933ee15a82bfec040bc78f6529f0ef8bfb15d4150036ed3005cad007114",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=296",
+      "date": "2022-03-11",
+      "date_precision": "day",
+      "passage": "The solution to America’s energy needs is to unleash our domestic oil market and buy American, not filling the coffers of brutal foreign dictators.",
+      "note": "In a release on his bill to block Venezuelan oil imports, he says the answer to energy needs is more domestic oil production. Mostly about imports.",
+      "subjects": [
+        "domestic oil production",
+        "oil imports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1459,6 +1526,36 @@
       ],
       "found": 4,
       "at": "2026-10-22T22:19:15.613Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling",
+        "federal oil and gas leasing",
+        "faster permits",
+        "domestic oil production",
+        "all of the above energy",
+        "pipelines",
+        "strategic petroleum reserve"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only unrelated well and lease listings, nothing about this member",
+        "search 2 offshore drilling or public lands leasing: nothing about this member",
+        "search 3 fracking or coal mining: nothing about this member",
+        "search 4 energy issues: led to the member's own site; no energy position in the snippet",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing about this member",
+        "search 6 official site drilling oil gas energy: the site filter did not work; no pages from the member's site returned",
+        "official site: https://franklin.house.gov/issues/issue/?IssueID=10177 (energy issue page, read)",
+        "official site press releases: DocumentID 296, 353 and 434 (read)",
+        "official site search page: blocked: https://franklin.house.gov/search?q=drilling",
+        "Ballotpedia: blocked: https://ballotpedia.org/Scott_Franklin",
+        "congress.gov bill pages: not reviewed: https://www.congress.gov (sponsorships and votes already on file)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:00:52.873Z",
       "by": "source-collector"
     }
   ]

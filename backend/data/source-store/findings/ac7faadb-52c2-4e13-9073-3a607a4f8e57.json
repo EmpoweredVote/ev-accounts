@@ -620,6 +620,49 @@
           "sha256": "582917c5244a0d0f764c5743e636a940994cc5a49430e239ae62f1b6afc08111"
         }
       }
+    },
+    {
+      "id": "ea15fac54bb61e1deb5498eddda9255a4c5d22e6fc04aa6e96aca2d5bc8deacf",
+      "kind": "own-words",
+      "url": "https://www.baldwin.senate.gov/news/press-releases/baldwin-senate-democrats-call-for-strengthened-regulations-of-methane-emissions-from-oil-natural-gas-production",
+      "date": "2021-01-15",
+      "date_precision": "day",
+      "passage": "Taking swift action to reinstate and strengthen responsible methane regulations on the oil and gas industry, along with measures to reduce waste on our nation’s public lands, would be a powerful early step in your administration’s work to meet the threat of climate change.",
+      "note": "From a letter to the incoming President that she co-signed with 23 other senators, posted on her Senate site. It asks for stronger methane limits on oil and gas production, including on federal and tribal lands. It does not address whether drilling should continue.",
+      "subjects": [
+        "methane rules for oil and gas production",
+        "keep or add limits on drilling",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:12.665Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2138a4ed878b2f54fbf843dc80ddcd65fd41e2c1d4b3a6e66f13bf2858bbf152",
+      "kind": "own-words",
+      "url": "https://www.baldwin.senate.gov/news/press-releases/us-senator-tammy-baldwin-statement-on-keystone-vote",
+      "date": "2015-01-29",
+      "date_precision": "day",
+      "passage": "Congress should not be in the business of approving individual pipelines, and I have serious concerns about the precedent this vote has set.",
+      "note": "Statement issued in her name after she voted against Senate passage of the Keystone XL pipeline bill. About a pipeline and oil exports, not drilling itself; saved because nothing closer was found.",
+      "subjects": [
+        "pipelines",
+        "oil exports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:12.665Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -673,6 +716,36 @@
       "found": 3,
       "at": "2026-10-27T21:49:47.816Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "methane rules for oil and gas production",
+        "pipelines",
+        "no new drilling permits",
+        "Arctic refuge",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: her Senate-site releases on methane, gas prices and a windfall tax; no sentence on whether drilling itself should change",
+        "search 2 offshore drilling or public lands leasing: a public-lands scorecard only; no statement by her on offshore leasing found",
+        "search 3 fracking or coal mining: a 2017 mine letter about a metal mine, a coal-worker retraining bill, methane release; nothing on fracking or coal mining itself",
+        "search 4 energy issues: older House energy page, Senate committee appointment, aggregator pages; nothing recent on drilling",
+        "search 5 drilling permits, lease sale, Arctic refuge: no statement by her found; only her votes already on file",
+        "search 6 her official Senate site (drilling oil gas energy): gas price, windfall tax and methane releases; no drilling-limits statement",
+        "her official Senate site, press releases read directly: https://www.baldwin.senate.gov/news/press-releases/us-senator-tammy-baldwin-statement-on-keystone-vote",
+        "official site Back Forty mine letter read (metal mine, not oil, gas or coal; not saved)",
+        "blocked: https://webarchive.library.unt.edu/web/20121014002703/http://tammybaldwin.house.gov/issues/energy.shtml (archive page returns only a script shell)",
+        "congress.gov, Ballotpedia, Vote Smart, ontheissues.org: not reviewed, search results only (leads)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:49:12.665Z",
+      "by": "source-collector"
     }
   ]
 }

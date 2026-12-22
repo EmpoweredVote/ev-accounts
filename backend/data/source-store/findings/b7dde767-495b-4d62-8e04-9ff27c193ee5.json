@@ -738,6 +738,28 @@
           "sha256": "a5870314543167ab95c9c57c250d077759a79b7957319f69e7f715940b31039a"
         }
       }
+    },
+    {
+      "id": "9ec90c630c1ed14c803a5db8937ae3f2e80893fccda4b36e97b3d6e5db60cb93",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/waltz-faulkner-focus-biden-starve-putin-war-machine-right-now",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "Biden could starve Putin's war machine right now by unleashing oil and gas. And they keep telling this fiction that our domestic oil and gas companies, they keep pointing to these leases that they're supposedly not taking advantage of. It's because the administration isn't giving the permits to actually take advantage of them.",
+      "note": "Quoted in a Fox News transcript of a TV interview while a House member: says domestic oil and gas should be released and that the administration is not issuing permits for leases companies already hold.",
+      "subjects": [
+        "more drilling",
+        "faster drilling permits",
+        "oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:21.768Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -798,6 +820,33 @@
       ],
       "found": 0,
       "at": "2026-10-31T00:14:00.624Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling",
+        "faster drilling permits",
+        "oil and gas leases",
+        "all of the above energy",
+        "gas prices"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: returned a 2022 TV interview with him on unleashing oil and gas, a hearing roster, and unrelated results about a different person with a similar name",
+        "search 2 offshore drilling or public lands leasing: nothing on him; results were about the 2025 offshore leasing plan and other officials",
+        "search 3 fracking or coal mining: nothing by him; a 2024 Congressional Record page on a fracking bill came up but his own words are absent",
+        "search 4 energy issues: 2022 TV interviews on gas prices and energy independence, and 2023-2024 letters on Army and military climate policy; no drilling-specific passage beyond the one saved",
+        "search 5 statement drilling permits or lease sale or Arctic refuge: nothing by him; results were statements from other officials and groups",
+        "search 6 official site only: the search tool did not restrict to the site and returned nothing from it",
+        "blocked: https://waltz.house.gov/issues/energy (bot check; he left the House in January 2025 and now holds the UN ambassador post, so the site is no longer his active office page)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/182261/mike-waltz/29/energy",
+        "not reviewed: https://katu.com/news/connect-to-congress/florida-rep-mike-waltz-on-securing-americas-energy-independence (a video interview, 2022)",
+        "his current office as ambassador to the United Nations does not set drilling or mining policy; congressional record already on file"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:03:21.768Z",
       "by": "source-collector"
     }
   ]

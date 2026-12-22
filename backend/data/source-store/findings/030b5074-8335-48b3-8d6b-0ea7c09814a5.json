@@ -1728,7 +1728,122 @@
           "sha256": "ab1d4b6b70cab96e0e29dd8fa68369926bc1146f84c0b12261f731c69214f705"
         }
       }
+    },
+    {
+      "id": "2b0c8f2fdefc40a07d4fe5a57683b8a605e01e0629ecb9de052e037ae177df72",
+      "kind": "own-words",
+      "url": "https://amodei.house.gov/energy",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "We have an abundant supply of natural resources in Nevada and across the country that we must use to meet our nation's energy requirements. We need policies that allow us to harness our own resources, develop new sources of energy, improve our permitting processes, and create jobs here at home.",
+      "note": "Issue page on his official site (undated; date is when fetched). Calls for using domestic resources and better permitting.",
+      "subjects": [
+        "more domestic energy production",
+        "faster permits",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:27.930Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "36f939bd88528137020d81de65d7eb41ea97e5d508006ab81baaff383e87d816",
+      "kind": "own-words",
+      "url": "https://amodei.house.gov/news-releases/amodei-statement-lower-energy-costs-act",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "The Lower Energy Costs Act includes provisions that will increase domestic energy production, reform the permitting process for all industries, reverse anti-energy policies advanced by the Biden Administration, streamline energy infrastructure and exports, and boost the production and processing of critical minerals.",
+      "note": "Statement after his vote for H.R. 1; supports more domestic energy production, permitting reform, and infrastructure and exports.",
+      "subjects": [
+        "more domestic energy production",
+        "faster permits",
+        "pipelines and export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:27.930Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1e04c56ddab35ce1a654619b4912d549d51287204cf5e76784624f25c7018f56",
+      "kind": "own-words",
+      "url": "https://amodei.house.gov/news-releases/amodei-criticizes-blm-using-sage-hen-block-energy-development",
+      "date": "2012-09-13",
+      "date_precision": "day",
+      "passage": "I continue to marvel at the Nevada BLM Office's unilateral policy of shutting down multiple hundreds of thousands of acres from responsible leasing programs, which give no right to do anything on the area leased without additional BLM applications",
+      "note": "Statement objecting to BLM dropping about two thirds of an oil and gas lease offering in the Ely District because of sage hen habitat.",
+      "subjects": [
+        "oil and gas lease acreage",
+        "against lease acreage cuts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:27.930Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "489bb3d1d86713ffe4d742120465a5a90c09cf93c4cc6feb0f7b0d44046faf17",
+      "kind": "own-words",
+      "url": "https://amodei.house.gov/news-releases/amodei-blm-hampering-energy-development-nevada",
+      "date": "2012-03-08",
+      "date_precision": "day",
+      "passage": "The sage grouse are not threatened by energy projects or mining operations, which comprise less than one percent of Nevada's land area. Such delays needlessly halt conventional and renewable energy projects that can create jobs and power the growth of Nevada's economy.",
+      "note": "Statement objecting to BLM cutting an Elko/Ely oil and gas lease from 133,000 to 72,000 acres for sage grouse.",
+      "subjects": [
+        "oil and gas lease acreage",
+        "against lease acreage cuts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:27.930Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more domestic energy production",
+        "faster permits",
+        "oil and gas lease acreage",
+        "public land disposal",
+        "all of the above energy"
+      ],
+      "places": [
+        "scope: sitting House member for Nevada's 2nd District; announced Feb 6, 2026 he would not seek re-election (https://news.ballotpedia.org/2026/02/09/mark-amodei-becomes-the-51st-u-s-house-member-who-is-not-seeking-re-election-in-2026/); still in office, so searched",
+        "On the Record: 0 meetings",
+        "search 1 oil gas drilling: leads to his official energy statements, an older campaign-site listing via a third-party site (lead only), and hearing records",
+        "search 2 offshore drilling or public lands leasing: nothing of his own on offshore; a committee markup record and news on a 2025 land amendment",
+        "search 3 fracking or coal mining: nothing on fracking or coal; results were about his mining bills",
+        "search 4 energy issues: his official energy page and 2023 statement; other items were about tax credits and nuclear waste",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing by him",
+        "search 6 official site only: his energy page and releases on energy; read https://amodei.house.gov/energy and two 2012 BLM leasing releases",
+        "his official site (read): energy page, 2023 energy-bill statement, 2025 committee release",
+        "Ballotpedia: main profile page returned no text to me; read its news story on his retirement",
+        "congress.gov: not reviewed separately; sponsorships already on file",
+        "not reviewed: https://www.outdoorlife.com/conservation/house-approves-public-land-sales.md (news on 2025 lease-sale requirement, second-hand)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T22:00:27.930Z",
+      "by": "source-collector"
+    }
+  ]
 }

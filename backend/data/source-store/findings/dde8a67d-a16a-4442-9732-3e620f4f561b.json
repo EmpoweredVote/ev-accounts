@@ -786,6 +786,49 @@
           "sha256": "e4bdcac3935909b4c0ffe5828a6ca7c09eba75ba928ae61409f2322f8badc31c"
         }
       }
+    },
+    {
+      "id": "fce15d6f60ef5e5e5793c8b6c97bf6585940f5cc53aa742f54c7a4133bdcb294",
+      "kind": "own-words",
+      "url": "https://grabien.com/story?id=513236",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "President Trump is not going to ban fracking. In fact, no president has ever banned fracking. What this bill is is just an opportunity for some House Republicans to signal their support for their big oil allies and their billionaire friends. The United States is already producing more oil than ever, more than any country in history. Republicans' dirty drilling agenda will not make America any more energy dominant and it won't drive prices down. If we could drill our way out of the affordability crisis, we would have already done so. The answer is not more oil. When we drill more and more, the only ones who benefit are those at the top, the CEOs, the multinational corporations, and the already rich billionaires who are profiting off of the American people.",
+      "note": "House floor remarks transcribed on a video-clip site, on a bill about fracking and drilling. She argues more drilling will not lower prices and says the answer is not more oil. The page gives no date; the year is a best guess from its wording.",
+      "subjects": [
+        "against more drilling",
+        "fracking",
+        "oil and gas subsidies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:27.558Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3ff7639a57284d00911c1b971a853159498ce067eec5e2fa17a4cf6a1580ff18",
+      "kind": "own-words",
+      "url": "https://ansari.house.gov/media/press-releases/ansari-named-ranking-member-energy-and-mineral-resources-subcommittee",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "passage": "The decision to withdraw from the Paris Climate Agreement and halt funding for the Inflation Reduction Act is a direct attack on the progress we’ve made in addressing the climate crisis and investing in clean energy. As Ranking Member of the Energy and Mineral Resources Subcommittee, I am fully prepared to lead the charge in fighting back against this destructive, pro-polluter agenda.",
+      "note": "Her statement in a release on becoming ranking member of the subcommittee that covers energy and mining on public lands and waters. It speaks to climate and clean energy and does not address drilling directly. The release text says fossil fuel development on public lands and waters is a large source of carbon pollution.",
+      "subjects": [
+        "moving to clean energy",
+        "fossil fuel development on public lands and waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:27.558Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -843,6 +886,35 @@
       ],
       "found": 5,
       "at": "2026-12-22T19:21:17.507Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fracking",
+        "more drilling",
+        "oil and gas subsidies",
+        "public lands and waters fossil fuel development",
+        "all of the above energy",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: found a video-clip page with a floor speech on drilling and fracking",
+        "search 2 offshore drilling or public lands leasing: nothing by her; only other people's pages and a hearing listing her as subcommittee ranking member",
+        "search 3 fracking or coal mining: nothing about her",
+        "search 4 energy issues: her subcommittee-leadership press release, a trade-news profile, her climate issue page",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing by her",
+        "search 6 her official site only: the site search returned no pages from her own site; fetched her press release list and the subcommittee release directly",
+        "her official site (https://ansari.house.gov): read the Jan 2025 subcommittee release and the press release list; no release on drilling found in the list; climate issue page had no drilling text",
+        "congress.gov: not opened; votes and cosponsorships already on file",
+        "Ballotpedia: not reviewed",
+        "not reviewed: https://www.kjzz.org/the-show/2025-05-06/private-sector-is-more-interested-in-making-profits-than-addressing-climate-change-rep-ansari-says",
+        "the House Natural Resources minority page for a 2026-04-23 floor speech on H.R. 5587: committee text only, not her words; not saved"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:41:27.558Z",
       "by": "source-collector"
     }
   ]

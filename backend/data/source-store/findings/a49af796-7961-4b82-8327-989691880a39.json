@@ -2433,6 +2433,89 @@
           "sha256": "91e8d47fd66d671a1a2535ca4e1c75c070261b4e3685f274fcd47a5212c0f217"
         }
       }
+    },
+    {
+      "id": "2108bbfcd6c412bd37e7acaf583796fc855eee0712f4a0a5435b209430ca2248",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+      "date": "2017-01-11",
+      "date_precision": "day",
+      "passage": "I am a proud cosponsor of America’s Red Rock Wilderness Act, H.R. 1630, and the Udall-Eisenhower Arctic Wilderness Act, H.R. 139, which would designate 9.2 million acres of Utah land and the coastal plain of the Arctic National Wildlife Refuge in Alaska as protected wilderness in order to preserve their unique natural ecosystems.",
+      "note": "Her official issue page (archived copy, 114th Congress era) says she cosponsored a bill protecting the Arctic refuge coastal plain as wilderness.",
+      "subjects": [
+        "Arctic refuge kept closed to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:32.136Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4352f4802bdadae2c6fa193804fbad04d1e8d5f08d8f055eabf94110123e3de2",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+      "date": "2017-01-11",
+      "date_precision": "day",
+      "passage": "I am proud of my record as an advocate for protecting the environment during my time in the New York State Assembly, especially my role in supporting a bill that would have instituted a moratorium on hydraulic fracturing in New York State. As the debate over allowing hydrofracking continues in New York and elsewhere, it is critical that the federal government ensure that natural-gas extraction is done safely and responsibly.",
+      "note": "Says she backed a state fracking moratorium bill and wants federal assurance that gas extraction is done safely.",
+      "subjects": [
+        "moratorium on fracking",
+        "limits on how companies drill"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:32.136Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d2450e6c537cfb63b7a6c533c24d20c5859087f53220546c0c144130296166ee",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+      "date": "2017-01-11",
+      "date_precision": "day",
+      "passage": "I am a proud cosponsor of the Focused Reduction of Effluence and Stormwater runoff through Hydrofracking Environmental Regulation (FRESHER) Act, H.R. 1175, and the Bringing Reductions to Energy's Airborne Toxic Health Effects (BREATHE) Act, H.R. 1154. Together, these bills would bring domestic oil and gas exploration under the permitting systems established by the Clean Air and Clean Water Acts.",
+      "note": "Says she cosponsored two bills putting oil and gas exploration under federal clean air and water permits.",
+      "subjects": [
+        "limits on how companies drill",
+        "oil and gas exploration under clean air and water permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:32.136Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2f4838fc8abc1808b7669998a478ad0904e5828d14497902b4052f934b0529da",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+      "date": "2017-01-11",
+      "date_precision": "day",
+      "passage": "I support an energy plan that has a balanced approach, helps consumers now, boosts production of energy from alternative sources, draws from a diverse energy supply, stresses conservation, and protects the environment. Addressing America’s reliance on fossil fuels by investing in renewable-energy sources is essential for protecting our environment and ensuring our nation’s energy security. I will continue to work to ensure expanded domestic energy production does not come at the expense of protecting the environment.",
+      "note": "General energy plan: balanced supply, more alternative energy, less reliance on fossil fuels, domestic production not at the environment's expense.",
+      "subjects": [
+        "moving to clean energy",
+        "balanced energy plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:32.136Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2487,6 +2570,33 @@
       ],
       "found": 5,
       "at": "2026-12-22T19:26:03.277Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "Arctic refuge kept closed to drilling",
+        "moratorium on fracking",
+        "oil and gas exploration under clean air and water permits",
+        "moving to clean energy",
+        "balanced energy plan",
+        "offshore drilling ban Gulf of Mexico"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing about her, results were unrelated companies and news tags",
+        "search 2 offshore drilling or public lands leasing: nothing naming her, only general leasing news",
+        "search 3 fracking or coal mining: led to a public-lands scorecard and an issues-compilation site (leads only); nothing in her own words",
+        "search 4 energy issues: led to an archived copy of her own energy and environment page (read), a 2026 Con Edison outage release (off subject), and a league-of-conservation-voters score page",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing naming her; statements were from other members and groups",
+        "search 6 her official site only: the site-limited search returned no pages from her site; fetched https://meng.house.gov/issues/energy-and-environment (loads, no drilling text on it now); site search https://meng.house.gov/search?q=drilling blocked (403)",
+        "archived official issue page read: https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+        "ontheissues.org energy page read as a lead only (names a 2016 Gulf of Mexico offshore drilling amendment vote); original roll call not fetched",
+        "Ballotpedia, congress.gov bill pages, campaign site: not reviewed (allowance used on the above)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:49:32.136Z",
       "by": "source-collector"
     }
   ]

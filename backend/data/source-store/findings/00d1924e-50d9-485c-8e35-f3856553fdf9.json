@@ -304,6 +304,50 @@
           "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
         }
       }
+    },
+    {
+      "id": "f47c5d02bb2d1361b905a127b32be45c7cfeeeb10f842cbc05078344fac11d9d",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress113th/20141205232343/http://dougcollins.house.gov/energy/",
+      "date": "2014-12-06",
+      "date_precision": "day",
+      "passage": "We must stop depending on foreign dictators for our energy resources. To do so, America needs an all-encompassing energy policy that will drive down costs and increase competition. Because of this I strongly support domestic drilling, which will expand our own energy production and reduce out of control gas prices.",
+      "note": "Energy issue statement on his House member site, as archived on 6 Dec 2014 (date is the archive capture; the page itself is undated). He says he strongly supports more domestic drilling to expand production and lower gas prices.",
+      "subjects": [
+        "more domestic drilling",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:07.418Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f39bd15269e7e84373bfd0562f54b67985cc1fee98553568a69e0fe4029972eb",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2016/roll447.xml",
+      "date": "2016-07-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-5538-2016",
+      "act": "nay",
+      "motion": "On Agreeing to the Amendment to H.R. 5538 (FY2017 Interior and Environment appropriations): bar funds to research, investigate or study offshore drilling in the Eastern Gulf of Mexico Planning Area",
+      "note": "Roll call 447. He voted No; the amendment failed 185 to 243. The amendment would have blocked federal work toward possible drilling and lease sales off the Eastern Gulf of Mexico.",
+      "subjects": [
+        "offshore drilling in the Eastern Gulf of Mexico",
+        "open coast to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:07.418Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -330,6 +374,35 @@
       ],
       "found": 5,
       "at": "2026-12-03T00:25:48.319Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more domestic drilling",
+        "offshore drilling in the Eastern Gulf of Mexico",
+        "open coast to drilling",
+        "pipelines (Keystone XL)",
+        "no limits on offshore leasing study"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Doug Collins\" oil gas drilling: returned his archived House energy page and a secondary issues-summary page; the rest were other people",
+        "search 2 offshore drilling OR public lands leasing: nothing about him; results were about the Interior Secretary's offshore leasing plan",
+        "search 3 fracking OR coal mining: nothing tied to him; a coal bill sponsor named Collins could not be confirmed as this person, so not used",
+        "search 4 energy issues: his 2012 campaign issue statements via a secondary summary site, plus other people named Collins",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing from him; results were about Interior Department actions",
+        "search 6 site:va.gov drilling oil gas energy: only VA news topic pages on his role as Secretary, nothing on the subject",
+        "his official site: the archived 2014 House member site energy page (https://www.webharvest.gov/congress113th/20141205232343/http://dougcollins.house.gov/energy/) read; current VA Secretary pages have nothing on the subject",
+        "campaign site (2012): the original collinsleads.com page could not be retrieved; cited only as quoted on https://ontheissues.org/GA/Doug_Collins_Energy_+_Oil.htm (a lead, not used as a finding)",
+        "House Clerk roll call 447 of 2016: read the official XML for his vote",
+        "blocked: https://ballotpedia.org/Doug_Collins (403)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/67851/doug-collins/30/environment (bot check)",
+        "not searched: congress.gov sponsorship pages; he now holds an executive office (Secretary of Veterans Affairs), which has little to do with drilling or mining"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:39:07.418Z",
       "by": "source-collector"
     }
   ]

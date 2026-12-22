@@ -717,6 +717,98 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "e20ecd9215c34499b56243d8f9025392c875ad719c229419e3587479e961fecc",
+      "kind": "own-words",
+      "url": "https://mcdonaldrivet.house.gov/media/press-releases/congresswoman-mcdonald-rivet-statement-helping-pass-cost-lowering-permitting",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "passage": "BAAJA will also unleash new clean energy development, reduce carbon emissions, and stop data centers from passing costs and higher rates on to consumers.",
+      "note": "Her office's statement after the House passed the BAAJA permitting-reform bill (H.R.2347); she describes it as cutting red tape to build more, with clean energy development as a benefit. It does not speak to drilling or mining directly.",
+      "subjects": [
+        "faster permits",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:08.113Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a22c4f419df8a6763829dd5a593075f3d60ec95e5b8675f867e7d2da38b9353c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage, final passage of the One Big Beautiful Bill Act",
+      "note": "Voted nay on final passage of H.R.1, which the scorecard describes as requiring quarterly oil and gas lease sales on public land and lowering federal drilling royalty rates.",
+      "subjects": [
+        "required lease sales",
+        "lower royalty rates",
+        "more drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:08.113Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ba563083f68094004c2573bd4df4ae9996c4848d2d4bb7ed8e1be0d2c53eca3e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll145.xml",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage, House passage of H.R.1 (May 2025)",
+      "note": "Voted nay on the House's first passage of H.R.1, which the scorecard describes as mandating Arctic Refuge and Western Arctic reserve lease sales and a four-million-acre coal leasing mandate.",
+      "subjects": [
+        "required lease sales",
+        "Arctic refuge lease sale",
+        "coal leasing mandate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:08.113Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3c5662c58fd05e9e7999b31959f7c20dbbc7e25cdb47e38f63e3676c41ed7610",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2026332",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2347-2026",
+      "act": "yea",
+      "motion": "Concur in Senate amendment, BAAJA permitting bill",
+      "note": "Voted yea on the Bipartisan American Affordability and Jobs Act, a permitting-reform bill that speeds project reviews and, per the scorecard, lets mining companies claim more public land for waste rock.",
+      "subjects": [
+        "faster permits",
+        "permitting reform"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:08.113Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -747,6 +839,38 @@
       ],
       "found": 8,
       "at": "2026-10-30T15:01:10.534Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "required oil and gas lease sales",
+        "Arctic refuge and Western Arctic lease sales",
+        "coal leasing mandate",
+        "faster permits",
+        "permitting reform",
+        "clean energy",
+        "energy production"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: only a public-lands scorecard page naming her votes; no own words",
+        "search 2 offshore drilling or public lands leasing: nothing on her",
+        "search 3 fracking or coal mining: scorecard page with her coal votes; nothing on fracking",
+        "search 4 energy issues: led to her official energy issue page and press releases; read the permitting statement",
+        "search 5 drilling permits, lease sale, Arctic refuge statement: nothing from her",
+        "search 6 official site only: search engine returned nothing from the site; read https://mcdonaldrivet.house.gov/issues/energy directly instead",
+        "official site energy page and permitting statement (read)",
+        "https://morethanjustparks.com/congressional-public-lands-score/m/mi-kristen-mcdonald-rivet/ (scorecard, lead used to find clerk roll calls)",
+        "House clerk roll calls (read)",
+        "Ballotpedia: fetch returned empty, not reviewed: https://ballotpedia.org/Kristen_McDonald_Rivet",
+        "ontheissues state-legislature page: only a 2023 clean-energy bill vote, nothing on drilling",
+        "congress.gov not opened; votes taken from the clerk's roll-call pages",
+        "status: scorecard page says she won the 2026 general election and keeps the seat"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:44:08.113Z",
       "by": "source-collector"
     }
   ]

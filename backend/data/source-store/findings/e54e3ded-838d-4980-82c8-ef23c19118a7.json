@@ -454,7 +454,78 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "3d23a2c1f6f74c32251a0ed07959ce610c0d4ff55925a8e9544ed74f31fba125",
+      "kind": "own-words",
+      "url": "https://figures.house.gov/media/press-releases/figures-ezell-carter-higgins-introduce-bipartisan-offshore-parity-act-expand",
+      "date": "2026-04-28",
+      "date_precision": "day",
+      "passage": "This bipartisan bill levels the playing field by making a commonsense update that ensures all gulf states have equal offshore boundaries.",
+      "note": "Quote in his House release introducing the Offshore Parity Act, which would extend Alabama, Mississippi and Louisiana state waters from three to nine nautical miles; the release says this gives greater access to energy and marine resources. Only a boundary-fairness statement from him, not about drilling itself.",
+      "subjects": [
+        "offshore boundaries",
+        "state control of offshore energy resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:40:36.184Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "179b4965cba0f369eab741f0b019c13368e7330976ea246c2c1f38ea7a0aa7d5",
+      "kind": "record",
+      "url": "https://figures.house.gov/media/press-releases/figures-ezell-carter-higgins-introduce-bipartisan-offshore-parity-act-expand",
+      "date": "2026-04-28",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Offshore Parity Act, introduced with Reps. Ezell, Carter and Higgins",
+      "note": "He introduced a bill to extend Alabama, Louisiana and Mississippi offshore boundaries to nine nautical miles, amending the Outer Continental Shelf Lands Act and the Magnuson-Stevens Act; the release says it provides greater access to energy and marine resources.",
+      "subjects": [
+        "offshore boundaries",
+        "state control of offshore energy resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:40:36.184Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore boundaries and energy production",
+        "no new drilling permits",
+        "lease sales",
+        "fracking and coal mining",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on this person, only general drilling news",
+        "search 2 offshore drilling or public lands leasing: nothing on this person, only general leasing-program pages",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: nothing on this person",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing on this person",
+        "search 6 official site drilling oil gas energy: the site filter did not work, no pages from his site returned; opened his energy issues page directly instead, which lists one offshore release and a July 2025 statement on the budget bill with no drilling content",
+        "his official House site: read the energy issues page and the April 2026 offshore boundaries release",
+        "blocked: https://figures.house.gov/search?q=drilling",
+        "not reviewed: https://ballotpedia.org/Shomari_Figures (fetch returned empty)",
+        "congress.gov sponsorship pages not separately opened; votes and cosponsorships already on file"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:40:36.184Z",
+      "by": "source-collector"
+    }
+  ]
 }

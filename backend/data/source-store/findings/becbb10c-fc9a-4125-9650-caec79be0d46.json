@@ -190,6 +190,51 @@
           "sha256": "16ac8058d73137cfefc981316ca66ecbcdedd11533be8975a8b95aed6f3ebd85"
         }
       }
+    },
+    {
+      "id": "ddcfd557e2cb82d73af2547bb37a9fc757ff3d4c81cafb742484ab699b0db7fb",
+      "kind": "own-words",
+      "url": "https://jbiznews.com/?p=296671",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "passage": "Climate alarmist @GavinNewsom would rather Californians be dependent on foreign oil. Our response? DRILL, BABY, DRILL.",
+      "note": "His post on X, quoted in full by a business news site, backs more oil drilling and says his department's pipeline safety agency is working to keep oil from the Sable Offshore pipeline off Santa Barbara flowing. The news site is the source; the original post was not opened.",
+      "subjects": [
+        "drill more",
+        "oil pipeline kept flowing",
+        "offshore oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:40:37.393Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9812205afa6ccea22f6a313025a37029cf33ec8e0794c7c3acd6be1f57372ead",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2011/roll320.xml",
+      "date": "2011-05-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1231-2011",
+      "act": "yea",
+      "motion": "On passage, H.R. 1231, Reversing President Obama's Offshore Moratorium Act",
+      "note": "He voted Aye on a bill to make offshore areas with large oil and gas estimates available for leasing in the 2012-2017 leasing program. The bill passed the House.",
+      "subjects": [
+        "more offshore leasing",
+        "reopening closed offshore areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:40:37.393Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -214,6 +259,37 @@
       ],
       "found": 5,
       "at": "2026-10-31T00:11:13.211Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more offshore leasing",
+        "reopening closed offshore areas",
+        "drill more",
+        "oil pipeline kept flowing",
+        "LNG and pipeline rules",
+        "all of the above energy"
+      ],
+      "places": [
+        "confirmed in office: Secretary of Transportation since January 2025 (news stories and the department's own pages); not a candidate in 2026",
+        "On the Record: 0 appearances",
+        "search 1 oil gas drilling: found a votes tracker page, a trade-group statement on his confirmation, and a news story on his April 2026 post about drilling; used the story and tracker as leads",
+        "search 2 offshore drilling or public lands leasing: results were about the Interior Department's leasing plans; none quote him",
+        "search 3 fracking or coal mining: nothing tied to him on fracking or coal mining",
+        "search 4 energy issues: his House votes tracker, a news story on his confirmation hearing and a Vote Smart page; nothing new on drilling itself",
+        "search 5 drilling permits, lease sale or Arctic refuge: results were Interior and advocacy-group statements; none from him",
+        "search 6 his department's site on drilling oil gas energy: results about LNG, deepwater port and pipeline rules and the Sable pipeline; the department pages",
+        "blocked: https://www.transportation.gov/briefing-room/driving-news-trumps-transportation-secretary-duffy-announces-wins-unleashing-american",
+        "blocked: https://www.transportation.gov/briefing-room/icymi-secretary-duffy-op-ed-zero-100-days-how-donald-trump-revolutionizing",
+        "blocked: https://www.eenews.net/articles/trumps-dot-pick-pledges-evenhanded-approach-to-job/",
+        "House Clerk roll call 2011 vote 320 read directly for his House vote",
+        "his 2016 vote on an Eastern Gulf of Mexico amendment is only on a votes tracker; the official roll call was not confirmed, so not saved",
+        "congress.gov sponsorship search and Ballotpedia: not reviewed; allowance used on the pages above"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:40:37.393Z",
       "by": "source-collector"
     }
   ]

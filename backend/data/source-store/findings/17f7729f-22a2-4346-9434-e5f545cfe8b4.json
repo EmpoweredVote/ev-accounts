@@ -298,6 +298,91 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "c9936e6f326ec60c754cf5a24f3f441e23fd70fd6caa51ea41a452d2c7f4347f",
+      "kind": "own-words",
+      "url": "https://www.angelaalsobrooks.com/priority/climate-change",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Angela expresses her readiness to proudly co-sponsor Senator Van Hollen's Polluters Pay Climate Fund Act, which seeks to ensure that the largest contributors of fossil fuel emissions take responsibility by paying their fair share in mitigating the effects of climate change.",
+      "note": "Campaign issue page for her 2024 Senate run. Says she would co-sponsor a bill making large fossil fuel emitters pay for climate harm. It does not address drilling or mining itself.",
+      "subjects": [
+        "fossil fuel polluters pay",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.908Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "32518cb33d2469eb467efd1046f6037aa603aad146f57a85d89a29d34bb5781b",
+      "kind": "own-words",
+      "url": "https://www.angelaalsobrooks.com/priority/climate-change",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "If elected to the Senate, Angela will be a vocal advocate for expanding tax credits for clean energy, ensuring that all U.S. Government purchases, from buildings to vehicles, align with emission goals.",
+      "note": "Campaign issue page. Clean-energy tax credits and emission-aligned federal purchasing; nothing on whether drilling or mining should continue, stop or grow.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.908Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0d40b7f3473d1b18731876bd7b91c3dd0e1a7ed5c12fbfb5430638c927861123",
+      "kind": "own-words",
+      "url": "https://www.alsobrooks.senate.gov/news/in-the-news/southern-maryland-news-leaders-in-cecil-county-tell-sen-alsobrooks-that-the-energy-crisis-is-a-major-concern/",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "Alsobrooks said “some rules and regulations” must be changed “in a reasonable way” to stop the energy crisis.",
+      "note": "Southern Maryland News story, posted on her Senate site, quoting her after a Cecil County roundtable on electricity supply and cost. Local leaders had asked for faster permitting of power facilities. She spoke of rules in general, not of oil, gas or coal drilling. Saved only because nothing closer was found.",
+      "subjects": [
+        "energy permitting",
+        "energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.908Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3134b03266cd581a64c8f43c35f0a1f71c1815868a9238454cc4168741c58fba",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm",
+      "date": "2025-07-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage of the Bill (H.R. 1, as Amended), Senate roll call 372",
+      "note": "Voted nay on Senate passage of the H.R. 1 reconciliation bill, which passed 51 to 50 with the vice president breaking the tie. A third-party public-lands scorecard lists this vote among those it scored; the bill text was not reviewed for drilling or coal provisions.",
+      "subjects": [
+        "lease sales",
+        "coal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.908Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -324,6 +409,37 @@
       ],
       "found": 6,
       "at": "2026-12-03T00:26:04.606Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fossil fuel polluters pay",
+        "moving to clean energy",
+        "energy permitting",
+        "no new drilling permits",
+        "coal leasing",
+        "Arctic refuge leasing",
+        "offshore drilling"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 oil gas drilling: returned a public-lands scorecard, a campaign-season news story, her Senate news pages and an issue-tracker page; no statement of hers on drilling itself",
+        "search 2 offshore drilling or public lands leasing: no statement of hers; only the scorecard and general offshore-plan coverage by others",
+        "search 3 fracking or coal mining: no statement of hers on fracking; a 2021 county-level coal-plant item came up but its page returned no text to me (blocked: https://sierraclub.org/press-releases/2021/03/county-executives-leaders-call-general-assembly-pass-coal-community)",
+        "search 4 energy issues: led to her campaign climate page (read) and a Senate-site news item from Cecil County (read)",
+        "search 5 drilling permits, lease sale, Arctic refuge statements: nothing from her; results were other offices and advocacy groups",
+        "search 6 her official Senate site on drilling, oil, gas, energy: no pages from her site returned; the Senate site pages found by other searches were read and had nothing on drilling",
+        "her Senate site (read: an April 2025 Western Maryland visit release, nothing on the subject; two other pages returned 404)",
+        "campaign site climate page (read)",
+        "senate.gov roll calls for H.R. 1 (vote 372) and H.J.Res. 140 (vote 84) read",
+        "blocked: https://ballotpedia.org/Angela_Alsobrooks",
+        "ontheissues.org page read as a lead only; it repeats 2024 survey answers on climate",
+        "not reviewed: congress.gov sponsorship lists (not fetched within allowance)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:44:09.908Z",
       "by": "source-collector"
     }
   ]

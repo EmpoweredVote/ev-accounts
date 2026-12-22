@@ -599,5 +599,37 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "methane and old-well clean-up",
+        "severance taxes",
+        "clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "search 1 (name + oil gas drilling): returned only unrelated people with similar names; nothing on the subject",
+        "search 2 (name + offshore drilling or public lands leasing): returned general offshore leasing coverage that never names him; nothing on the subject",
+        "search 3 (name + fracking or coal mining): returned unrelated fracking and coal pages from India and Australia; nothing on the subject",
+        "search 4 (name + energy issues): returned unrelated energy policy pages that never name him; nothing on the subject",
+        "search 5 (name + drilling permits, lease sale, Arctic refuge): returned Arctic refuge lease-sale coverage from advocacy groups that never names him; nothing on the subject",
+        "search 6 (his official site, drilling oil gas energy): the search returned no pages from his site; I then read his official issues list, energy page and press-release search by hand; energy page lists only a doctoral-talent bill (2026-11-17) and a data-center energy measurement bill (2026-06-26), neither on drilling or mining",
+        "On the Record (1 House floor day, 2026-11-17): floor speeches on federal worker pay and FAA; nothing on the subject",
+        "his official site press release of 2026-12-01 on a permitting reform bill: about power lines and data centers, not oil, gas or coal drilling, so not saved",
+        "Ballotpedia: fetch returned no usable text; not reviewed: https://ballotpedia.org/Suhas_Subramanyam",
+        "blocked: https://www.congress.gov/member/suhas-subramanyam/S001222"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:48:56.023Z",
+      "by": "source-collector"
+    }
+  ]
 }

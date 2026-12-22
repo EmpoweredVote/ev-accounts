@@ -1,6 +1,73 @@
 {
   "politician_id": "b78e80fe-f111-403d-97ac-4948f63ac845",
-  "findings": [],
+  "findings": [
+    {
+      "id": "37cf68ea01bca1bacdd21916876731f3745317aab699aeb81d9d44a1d8c43796",
+      "kind": "own-words",
+      "url": "https://www.rfdtv.com/usda-forest-service-issues-revised-oil-and-gas-leasing-rule",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "passage": "This rule gives energy producers the certainty they need to expand supply to make energy more affordable, create jobs, and ensure America remains the dominant force in global energy markets - all while safeguarding forests and communities.",
+      "note": "Quote in her name in the USDA release on the revised Forest Service oil and gas leasing rule, as reprinted by a farm news outlet. She says the rule lets producers expand supply, and that forests are still safeguarded. The same release says the rule speeds lease issuance and processing of drilling permit applications.",
+      "subjects": [
+        "faster oil and gas leasing",
+        "faster drilling permits",
+        "national forest oil and gas leasing rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:45.491Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6305b78844f7bcb2a177a554f9697e94c26b0c73b96021c49c4e3f295c35982b",
+      "kind": "own-words",
+      "url": "https://www.rfdtv.com/usda-forest-service-issues-revised-oil-and-gas-leasing-rule",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "passage": "President Trump has made it clear that unleashing American energy requires a government that works at the speed of the American people, not one slowed by bureaucratic red tape,",
+      "note": "Opening line of her quote in the same USDA release, reprinted by a farm news outlet. She links faster government handling of energy leasing to the President's energy orders.",
+      "subjects": [
+        "faster drilling permits",
+        "faster oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:45.491Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e1ce37c32c52e182959712a004bc7c9c20928a80b142b75cb0f03e7f71a42e60",
+      "kind": "record",
+      "url": "https://www.rfdtv.com/usda-forest-service-issues-revised-oil-and-gas-leasing-rule",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Announced final rule 36 CFR 228 Subpart E, Forest Service oil and gas leasing on National Forest System lands",
+      "note": "With the Interior Secretary, she announced the final Forest Service rule that sets one leasing decision point, cuts duplicate analysis and backlogs, and speeds lease issuance and drilling permit applications on national forest land. About 5,154 leases cover 3.8 million acres of national forest land.",
+      "subjects": [
+        "faster oil and gas leasing",
+        "faster drilling permits",
+        "national forest oil and gas leasing rule"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:45.491Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -23,6 +90,32 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:51:32.427Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "faster drilling permits",
+        "faster oil and gas leasing",
+        "national forest oil and gas leasing rule",
+        "all of the above energy",
+        "oil and gas production on public land"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Brooke Rollins\" oil gas drilling: returned the January 2026 Forest Service oil and gas leasing rule announced with the Interior Secretary, plus advocacy-group reaction",
+        "search 2 \"Brooke Rollins\" offshore drilling OR public lands leasing: returned the same Forest Service rule; offshore items named only Interior, nothing from her",
+        "search 3 \"Brooke Rollins\" fracking OR coal mining: nothing from her on fracking or coal; coal items were Interior and EPA actions",
+        "search 4 \"Brooke Rollins\" energy issues: returned fossil-fuel-holdings stories, confirmation hearing coverage, a fuel-cost interview; no issue page; the E&E News story was fetched and held no fossil fuel words from her; the Inside Climate News story was fetched and did not contain the hearing quote, so it is not saved",
+        "search 5 \"Brooke Rollins\" statement drilling permits OR lease sale OR Arctic refuge: nothing from her; results were Interior and advocacy-group items",
+        "search 6 site:usda.gov Rollins drilling oil gas energy: returned the Forest Service rule release; blocked: https://www.usda.gov/node/67756 (access denied), so the release text was read from a trade-news reprint of it",
+        "blocked: https://www.farmprogress.com/farm-business/trump-s-agriculture-pick-says-she-ll-honor-all-fuel-sources",
+        "not reviewed: Ballotpedia, congress.gov (she holds an executive office, no bill sponsorships), the confirmation hearing transcript",
+        "official site: blocked (access denied), none of her own pages read directly"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:37:45.491Z",
       "by": "source-collector"
     }
   ]

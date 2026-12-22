@@ -2324,6 +2324,92 @@
           "sha256": "2dd5bc2f6098a82a1f9edb31050a75821c756b9469810878c816cd98ea09c7c6"
         }
       }
+    },
+    {
+      "id": "e8f4dffc443c058c816a76a7e76f06f0f9bc7370237270267c42e592c3cff6f0",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "While we wholeheartedly support your push for American energy independence and expanded domestic oil and gas production, the EGTTR is critical to advanced weapons development, flight testing, and joint exercises essential to maintaining America's military superiority.",
+      "note": "Joint letter to the President, signed with seven other Florida House members including Donalds, posted on a co-signer's site. It backs more domestic oil and gas production but asks that lease blocks in the Eastern Gulf military test range be withdrawn from the December 2025 Gulf lease sale.",
+      "subjects": [
+        "expanded domestic oil and gas production",
+        "Eastern Gulf lease blocks withdrawn",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:25.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5033d99560c1d5df6cff53da760c8159deb8b8a75d938ff235b8e646d2659ca9",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "Therefore, potential oil exploration activities in these limited areas are incompatible with military operations and recreational uses.",
+      "note": "Same joint letter: says oil exploration in the named Eastern Gulf blocks does not fit with military use and recreation.",
+      "subjects": [
+        "Eastern Gulf lease blocks withdrawn",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:25.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "52a18a8688448aa7582d3ea6a2434133691c91b321da801c9f8868030fdb311c",
+      "kind": "record",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Co-signed letter to the President asking that Eastern Gulf Test and Training Range blocks be withdrawn from Gulf Lease Sale 1",
+      "note": "Donalds is one of eight Florida House members who signed the letter requesting the withdrawal of part of the Eastern Gulf from the lease sale.",
+      "subjects": [
+        "Eastern Gulf lease blocks withdrawn",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:25.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4dce4e38db81d588e31c5561405be11829aa573ed796f8a29ef9b2b5e2168f45",
+      "kind": "own-words",
+      "url": "https://www.fox13news.com/news/election-2026-where-byron-donalds-stands-data-centers-schools-home-insurance-medicaid",
+      "date": "2026-10-30",
+      "date_precision": "day",
+      "passage": "\"That's nuclear power and natural gas. That's how you get cheap energy that people can afford,\" he said.",
+      "note": "In a TV interview as a governor nominee, quoted saying Florida's energy strategy should center on nuclear power and natural gas. About energy supply, not drilling itself.",
+      "subjects": [
+        "natural gas and nuclear power",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:25.896Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2376,6 +2462,32 @@
       ],
       "found": 7,
       "at": "2026-12-22T19:29:12.290Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "Eastern Gulf lease blocks withdrawn",
+        "expanded domestic oil and gas production",
+        "offshore drilling off Florida",
+        "all of the above energy",
+        "natural gas and nuclear power"
+      ],
+      "places": [
+        "On the Record: 0 meetings found",
+        "Scope: still a member of Congress; news pages from Oct-Dec 2026 describe him as the governor-elect after the November 2026 general election",
+        "Search 1 (oil gas drilling): returned news on Florida offshore drilling, a fact-check of his campaign ad, and a public-lands scorecard; used the fact-check page, others were leads",
+        "Search 2 (offshore drilling / public lands leasing): returned Florida delegation letter coverage; the E&E News page was paywalled so no passage copied; Axios and NPR pages returned no readable text: blocked: https://www.axios.com/local/tampa-bay/2025/12/01/florida-leaders-pushback-trump-oil-drilling",
+        "Search 3 (fracking / coal mining): no direct statement of his on fracking or coal mining found; only secondhand items",
+        "Search 4 (energy issues): returned campaign coverage; the FOX 13 interview page was read and one energy passage saved",
+        "Search 5 (drilling permits / lease sale / Arctic refuge): nothing from him; results were other groups' statements",
+        "Search 6 (his official site only): search returned no pages from his own site; fetched his House site news search for drilling and issues page, which showed nothing on the subject",
+        "Ballotpedia and congress.gov: not fetched separately; votes and co-sponsorships already on file",
+        "March 2025 'Not off of Florida's coast' remark: seen only in a page summary, not in the page's own text, so not saved"
+      ],
+      "found": 4,
+      "at": "2026-12-22T22:00:25.896Z",
       "by": "source-collector"
     }
   ]

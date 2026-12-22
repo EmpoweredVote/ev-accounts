@@ -2612,6 +2612,50 @@
           "sha256": "e308d604d957fcf5dcfc0c1a897b58133c647e4cb3ca23639f3b86be1bf7d93f"
         }
       }
+    },
+    {
+      "id": "bd85b0caa54c865aed83f4338e89015210d9ae6967f5512047a59c9e67aba6f1",
+      "kind": "own-words",
+      "url": "https://clarke.house.gov/clarke-degette-huffman-castor-and-schakowsky-reintroduce-frack-pack-to-protect-communities-from-fracking-pollution/",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "passage": "When a regulatory loophole within the Clean Air Act enables fracking and other environmentally harmful practices to bring dangerous toxins and climate-changing emissions into our communities unimpeded, it’s clear legislative action is necessary to correct the shortcomings and protect public health.",
+      "note": "Her statement in a release on reintroducing the Frack Pack (five bills on oil and gas pollution exemptions); she authored the CLOSE Act on air pollution from oil and gas sites. About closing exemptions, not ending drilling.",
+      "subjects": [
+        "fracking rules",
+        "oil and gas pollution exemptions",
+        "limits on how companies drill"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:42.819Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6d57b907209b51c463ca24463521675eaa86e1b3618d5f0d71cac69f3d5fa9c3",
+      "kind": "own-words",
+      "url": "https://clarke.house.gov/clarke-espaillat-markey-reintroduce-the-ban-fossil-fuel-exports-act",
+      "date": "2023-05-19",
+      "date_precision": "day",
+      "passage": "If our nation is to overcome the climate crisis, we cannot offload the burden of beating it onto the American people. The threat posed by devastating climate impacts and rising energy costs is far too great not to pursue legislative solutions that keep their best interests in mind I’m proud to stand with my colleagues to reintroduce the BAN Fossil Fuel Exports Act – a bill that prioritizes climate action while refusing to neglect the American people and their communities,",
+      "note": "Her statement on reintroducing a bill to bar exports of US crude oil and natural gas and restrict coal and petroleum exports. About exports, not drilling itself.",
+      "subjects": [
+        "fossil fuel exports ban",
+        "export terminals",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:42.819Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2670,6 +2714,36 @@
       ],
       "found": 7,
       "at": "2026-12-22T19:25:00.080Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fracking limits",
+        "oil and gas industry exemptions",
+        "fossil fuel exports ban",
+        "pipelines and export terminals",
+        "moving to clean energy",
+        "no new drilling permits",
+        "Arctic refuge",
+        "offshore drilling",
+        "coal mining"
+      ],
+      "places": [
+        "In scope: sitting member of the House from New York (NY-09), confirmed by her own House site press releases",
+        "On the Record: 0 appearances",
+        "search 1 (name oil gas drilling): returned her House site releases on the Frack Pack and the fossil fuel exports ban, plus Vote Smart and ontheissues lead pages; two releases opened",
+        "search 2 (offshore drilling OR public lands leasing): nothing by her on offshore drilling; only a fact sheet listing her as cosponsor of a clean energy leasing bill, not opened",
+        "search 3 (fracking OR coal mining): Frack Pack release; nothing on coal mining by her; blocked: https://foe.org/news/rep-clarke-call-moratorium-new-fossil-fuel-infrastructure-calls-end-danskammer-gas-power-plant/ (bot check)",
+        "search 4 (energy issues): her House site issue pages and releases on renewable standard and gas exports; nothing on drilling or mining itself",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing by her; results were other members and groups",
+        "search 6 (her official site, drilling oil gas energy): search tool returned no pages from her site; nothing on the subject",
+        "her official site: read two press releases (Frack Pack 2025, BAN Fossil Fuel Exports Act 2023)",
+        "congress.gov, Ballotpedia: not reviewed, allowance used on the above; bill votes and cosponsorships already on file"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:49:42.819Z",
       "by": "source-collector"
     }
   ]

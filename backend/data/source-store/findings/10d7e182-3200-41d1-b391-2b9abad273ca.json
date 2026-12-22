@@ -988,6 +988,96 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "b6c4dc4dc0df10902193627694888be021881c45de235b490da9b921a02d7977",
+      "kind": "own-words",
+      "url": "https://crockett.house.gov/issues/energy-climate-change",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "Through legislative action, Congresswoman Crockett looks to expand upon green energy achievements, so that costs are lowered, reliability is increased, and emissions are reduced and offset.",
+      "note": "Official issue page (undated, read on the fetch date). Frames her energy work around clean energy; says nothing on ending or expanding drilling. Same page notes Texas stays true to its oil and gas origins while moving to green energy. Tagged as clean-energy only since nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "just transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:16.018Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b19c24711a057e59d5bc49007f9f94d43f61389fbfe17edac51d392241faf9eb",
+      "kind": "own-words",
+      "url": "https://crockett.house.gov/issues/energy-climate-change",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "A just transition is possible, and money and energy can and will be saved in the process.",
+      "note": "Official issue page (undated, read on the fetch date). Calls for electrification and renewable fuels; not about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "just transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:16.018Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "71865fc367b13cd92f98dcb118a2c3c2ae035a9ed39f76e126310e42b58ca9ed",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll145.xml",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 145)",
+      "note": "Voted no on the House reconciliation bill; per the scorecard's description it includes Arctic refuge and National Petroleum Reserve-Alaska lease sales and a coal leasing mandate (scorecard description, not the bill text).",
+      "subjects": [
+        "required lease sales",
+        "opening Arctic refuge to drilling",
+        "coal leasing mandate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:16.018Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5302e341480643789c9a390cc6bf34d108aa1ece481b982a9bbd948a3946bda0",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment (Roll 190)",
+      "note": "Voted no on final passage of the reconciliation bill; per the scorecard's description it requires quarterly oil and gas lease sales on public lands and lowers federal drilling royalty rates (scorecard description, not the bill text).",
+      "subjects": [
+        "required lease sales",
+        "quarterly lease sales on public land",
+        "lower royalty rates"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:16.018Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1009,6 +1099,36 @@
       ],
       "found": 0,
       "at": "2026-12-03T00:28:37.166Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "required lease sales",
+        "opening Arctic refuge to drilling",
+        "coal leasing mandate",
+        "moving to clean energy",
+        "just transition",
+        "oil and gas in Texas"
+      ],
+      "places": [
+        "Confirmed sitting member of the House from Texas (clerk roll-call pages list her as Crockett, TX)",
+        "On the Record: 0 meetings or appearances for this person",
+        "search 1 (oil gas drilling): returned her House energy page, hearing rosters and a public-lands scorecard; no drilling statement in her words",
+        "search 2 (offshore drilling OR public lands leasing): returned the public-lands scorecard and other members' releases; nothing in her own words",
+        "search 3 (fracking OR coal mining): returned her House energy page and a scorecard; nothing on fracking in her words",
+        "search 4 (energy issues): returned her House energy page and low-income energy bill letters; nothing on drilling",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): returned other members' statements and the scorecard; none from her",
+        "search 6 (her official site, drilling oil gas energy): only the energy and climate issue page touched the subject, read in full",
+        "her official site energy and climate page: read; general energy statement, no drilling-specific sentence",
+        "House Clerk roll-call XML for 2025 rolls 145 and 190: read, her votes confirmed",
+        "public-lands scorecard page: read as a lead, not cited as her words",
+        "not reviewed: congress.gov and Ballotpedia (not fetched, allowance used on her own pages and clerk records)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:48:16.018Z",
       "by": "source-collector"
     }
   ]

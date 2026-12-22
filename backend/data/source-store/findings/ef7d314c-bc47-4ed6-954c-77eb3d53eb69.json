@@ -837,6 +837,28 @@
           "sha256": "edad0af5f7250b2afe6bd3ad521f7e570db3ca80334cc03c5146f3770c7e969d"
         }
       }
+    },
+    {
+      "id": "e6234e2da30f1ffb6e594e0d677699a8c3e6b302cb3809fb552efd5295e1a107",
+      "kind": "own-words",
+      "url": "https://luna.house.gov/issues/issue/?IssueID=10177",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Anna believes the American people have the right to use American oil from American soil. She will continue to lead the charge in Congress for American energy independence by restoring oil and gas leases, reinstating the Keystone XL pipeline, and fighting the Left’s radical Green New Deal regulations.",
+      "note": "Her official energy issues page. It says she will work to restore oil and gas leases and reinstate the Keystone XL pipeline, and to use domestic oil. The page carries no date, so the date is the day it was read.",
+      "subjects": [
+        "restoring oil and gas leases",
+        "more domestic drilling",
+        "Keystone XL pipeline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:29.429Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -861,6 +883,33 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "restoring oil and gas leases",
+        "more domestic drilling",
+        "Keystone XL pipeline",
+        "American energy independence"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (oil gas drilling): returned her official energy page, hearing rosters, a news profile and an investment story; only the official page is her own words",
+        "search 2 (offshore drilling or public lands leasing): hearing rosters and general offshore-plan coverage; nothing in her own words",
+        "search 3 (fracking or coal mining): a candidate-survey summary, an advocacy blog and a hearing where she is only listed as a member; I read the hearing text and found no remarks by her; nothing saved",
+        "search 4 (energy issues): her official energy page, advocacy and campaign-committee pages; the official page is saved",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing naming her",
+        "search 6 (official site only): the site filter returned no pages from her site; I read her site's issues pages directly instead",
+        "official site https://luna.house.gov/issues/issue/?IssueID=10177 (energy page, read); the environment issue page lists only an appropriations amendment release, off subject",
+        "blocked: https://ballotpedia.org/Anna_Paulina_Luna",
+        "blocked: https://www.axios.com/pro/energy-policy/2023/03/02/anna-paulina-luna-the-anti-aoc",
+        "blocked: https://ontheissues.org/FL/Anna_Paulina_Luna_Energy_+_Oil.htm",
+        "congress.gov bill pages not separately searched; votes and co-sponsorships already on file"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:04:29.429Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -542,6 +542,116 @@
           "sha256": "36cc8f0d9f5bdc4873df16e622d53913e1320e5ca83f6d0d5b0be25d307133a1"
         }
       }
+    },
+    {
+      "id": "09a68a6cfbae8c5af224edfb8f6db4e43e870f4f376688aaef37f56a6f4f30d4",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/gabbard-responsible-energy-independence-possible-left-right-battle-fracking-bans",
+      "date": "2022-06-16",
+      "date_precision": "day",
+      "passage": "I can say broadly, [Biden] has put restrictions in place that have inhibited our ability to be able to provide the energy that the American people need, especially during this critical time",
+      "note": "A news story quoting her in a TV interview as a former member of Congress. She says the sitting president's restrictions have held back energy supply. The story's own summary, not her quote, says she told the host the country has the resources to extract energy if done responsibly, and that some domestic drilling has contaminated aquifers.",
+      "subjects": [
+        "restrictions on energy production",
+        "responsible drilling",
+        "Arctic refuge reopening",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fe39b7a1a2c0868436e4249610e62a74adff5cfece0c176c329579ad24255f2b",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/2020/https://www.tulsi2020.com/issues/environment-protection",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "As president, I’ll tackle climate change by ending subsidies to big fossil fuel and agribusiness corporations, ban offshore drilling, harness innovation to create jobs in renewable energy, provide better opportunities for our farmers, and ensure every American has clean air and water.",
+      "note": "Her 2020 presidential campaign issue page, read through an archive copy. She lists a ban on offshore drilling among her climate steps.",
+      "subjects": [
+        "ban on offshore drilling",
+        "ending fossil fuel subsidies",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5e25217fce6dee749c615f908a9b127e31f847a9bc9f3834f21915575e72b64c",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/2020/https://www.tulsi2020.com/issues/environment-protection",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "I also support a ban on fracking, ending the $26 billion/year in fossil fuel subsidies, as well as all subsidies or waivers to the nuclear power industry, which should itself be completely responsible for paying for its own insurance and paying the long term cost for safe storage of nuclear waste over centuries.",
+      "note": "Her 2020 presidential campaign issue page, read through an archive copy. She says she supports a fracking ban and ending fossil fuel subsidies.",
+      "subjects": [
+        "no fracking",
+        "ending fossil fuel subsidies",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a1890cc6192880c51fe25631e0fda32a36c547f4dc471bc828969593b26fba2a",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20170111235901/https://gabbard.house.gov/issues/energy-and-environment",
+      "date": "2017-01",
+      "date_precision": "month",
+      "passage": "We must continue to utilize our abundant renewable energy resources such as solar, wind, hydroelectric, and more, and move away from foreign oil and fossil fuels.",
+      "note": "Her House office energy and environment page, as archived in January 2017. She calls for moving away from foreign oil and fossil fuels toward renewable sources. A general statement, not about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "move away from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4e43b3cb8be9768f55dfb07a6ca9a905c6c31c46d74783e84c5abbbdbc789c5f",
+      "kind": "own-words",
+      "url": "https://eenews.net/articles/they-fought-fracking-now-theyre-on-team-trump",
+      "date": "2017",
+      "date_precision": "year",
+      "passage": "We must do all we can to end our addiction to fossil fuels and deploy the technologies that will put America on the path toward a clean, sustainable energy future today and in the years to come,",
+      "note": "A 2024 trade-press story quoting her 2017 statement on her fossil fuel bill, which the story says would also have banned fracking. The quote is general about fossil fuels, not drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "no fracking",
+        "end fossil fuel use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:31.036Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -608,6 +718,38 @@
       ],
       "found": 13,
       "at": "2026-12-03T00:28:15.506Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ban on fracking",
+        "ban on offshore drilling",
+        "Arctic refuge opening",
+        "responsible domestic energy extraction",
+        "move away from fossil fuels",
+        "ending fossil fuel subsidies",
+        "pipelines"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 (oil gas drilling): returned her House-era pages, a 2022 news story quoting her, and vote trackers; the news story was fetched and used",
+        "search 2 (offshore drilling or public lands leasing): returned only other officials' and groups' statements on offshore leasing; nothing from her",
+        "search 3 (fracking or coal mining): returned a 2024 trade-press story quoting her 2017 statement, plus profiles of her 2020 positions; nothing on coal mining",
+        "search 4 (energy issues): returned her archived House issue page and her 2020 campaign page; both fetched via archive copies",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned only other officials' statements; nothing from her",
+        "search 6 (her official office site, dni.gov): no dni.gov results on drilling or energy; the DNI office page fetched showed nothing on the subject",
+        "her archived House issue page (energy and environment), read",
+        "her 2020 campaign site: direct fetch blocked: https://www.tulsi2020.com/issues/environment-protection; read through an archive copy instead",
+        "Senate intelligence committee nomination questionnaire (confirms DNI nomination, Jan 2025): nothing on drilling or mining beyond a list of her 2018 fossil fuel bill talk",
+        "Ballotpedia: page fetched, nothing usable on the subject",
+        "congress.gov: not opened; the four bills on file were already covered",
+        "ontheissues.org and vote tracker pages: leads only, not cited",
+        "video interviews: not reviewed: https://www.foxnews.com/media/gabbard-responsible-energy-independence-possible-left-right-battle-fracking-bans (the video; the article text was read)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T22:03:31.036Z",
       "by": "source-collector"
     }
   ]

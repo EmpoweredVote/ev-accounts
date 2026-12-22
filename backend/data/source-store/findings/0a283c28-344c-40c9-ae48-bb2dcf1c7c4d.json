@@ -1,6 +1,51 @@
 {
   "politician_id": "0a283c28-344c-40c9-ae48-bb2dcf1c7c4d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0aa4e1b1c22d196419d18b1e516c5f29610f9ccff8e9c6a6b2b0a003150bc54a",
+      "kind": "own-words",
+      "url": "https://gallagher.house.gov/media/press-releases/gallagher-applauds-house-passage-bipartisan-permitting-reform-lower-costs-american-families",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "passage": "A project should not lose its permit simply because the political winds have shifted in Washington.",
+      "note": "From a release in his name on H.R. 2347, a federal permitting bill meant to speed energy and infrastructure projects. It does not name oil, gas or coal; saved because nothing closer exists.",
+      "subjects": [
+        "permitting reform for energy projects",
+        "faster permits (general, not fossil-specific)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:25.753Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c2ecf65a766ed76dab8bce6495b5ae26f8486102e72f2314602177f4dbb949cb",
+      "kind": "record",
+      "url": "https://gallagher.house.gov/media/press-releases/gallagher-applauds-house-passage-bipartisan-permitting-reform-lower-costs-american-families",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2347-2026",
+      "act": "yea",
+      "motion": "Senate amendment to H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026",
+      "note": "Voted for the Senate amendment to this permitting bill, which streamlines environmental reviews and gives certainty to already-permitted energy and infrastructure projects. Not specific to oil, gas or coal.",
+      "subjects": [
+        "permitting reform for energy projects",
+        "faster permits (general, not fossil-specific)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:25.753Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -25,6 +70,40 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:52:32.816Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how companies drill or mine",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "permitting reform for energy projects",
+        "gas prices",
+        "refineries",
+        "clean energy and nuclear"
+      ],
+      "places": [
+        "On the Record (2 House floor meetings, 2026-07-16 and 2026-11-17): one is a unanimous-consent request about two bills, the other a speech on a tribal land transfer; nothing on the subject",
+        "search 1 (name + oil gas drilling): returned only unrelated people and well records; nothing on him",
+        "search 2 (name + offshore drilling OR public lands leasing): returned general leasing news, none naming him; nothing on the subject",
+        "search 3 (name + fracking OR coal mining): returned only unrelated people and UK/Australia reports; nothing on him",
+        "search 4 (name + energy issues): found his member site and local interviews; energy there is about electricity rates, wildfire fuels, nuclear, permitting",
+        "search 5 (name + drilling permits OR lease sale OR Arctic refuge): returned Arctic refuge news, none naming him; nothing on the subject",
+        "search 6 (site: his official site, drilling oil gas energy): returned other members' pages only; fetched his own site directly instead",
+        "official site: https://gallagher.house.gov/ home, /issues, /issues/energy (page lists no content), and press-release list; only the permitting-reform release relates; nothing on drilling or mining",
+        "NSPR interview 2026-05-05 read in full: gas and energy prices, nuclear, wildfire; nothing on drilling or mining",
+        "blocked: https://chico.newsreview.com/2026/05/11/cnr-interview-with-assemblyman-james-gallagher/ (fetch returned no energy text)",
+        "Ballotpedia: page fetched, returned nothing on the subject",
+        "California Globe and a news story: his posts and statements about the governor and gas prices only, not about drilling or mining itself",
+        "blocked: https://www.congress.gov (member page behind a bot check); sponsorships not reviewed there",
+        "scope: sitting member of the House for California's 1st district, sworn in June 2026 after the special election; in scope"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:42:25.753Z",
       "by": "source-collector"
     }
   ]

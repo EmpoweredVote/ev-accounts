@@ -1630,7 +1630,81 @@
           "sha256": "cc2bfc9fbba2f185e371c30f9ef3b8fc7e6cc73b8aa71701b62fa283c45be272"
         }
       }
+    },
+    {
+      "id": "ce9bbf24da5a9591d7f65387b71cf8726ba193c16db51844eabada242643e548",
+      "kind": "own-words",
+      "url": "https://lofgren.house.gov/media/press-releases/lofgren-joins-over-100-lawmakers-demanding-trump-reverse-plan-open-new",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "We write to express our strongest opposition to any effort to open new offshore oil and gas leasing in federal waters off the Atlantic and Pacific coasts, in the Arctic Ocean and northern Bering Sea off of Alaska, and in the Eastern Gulf.",
+      "note": "Opening line of a joint letter to the President and Interior Secretary that this member co-signed (named in the signer list on the Lofgren release). The letter asks the administration to halt steps toward new offshore oil and gas leasing in those waters and to keep long-standing protections. Group letter, not a statement written by her alone.",
+      "subjects": [
+        "no new offshore drilling leases",
+        "coasts kept closed to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:50:00.562Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a0a990f69029a60e04adcb7df3d88c3656e23c9a2ed4c92878b10517e93701c4",
+      "kind": "own-words",
+      "url": "https://lofgren.house.gov/media/press-releases/lofgren-joins-over-100-lawmakers-demanding-trump-reverse-plan-open-new",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.",
+      "note": "Same co-signed joint letter: argues against new offshore leasing because industry already holds many unused leases.",
+      "subjects": [
+        "no new offshore drilling leases",
+        "existing unused leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:50:00.562Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new offshore drilling leases",
+        "coasts kept closed to drilling",
+        "existing unused leases",
+        "offshore wind versus drilling",
+        "oil spills",
+        "pipeline safety",
+        "methane pollution",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings, none found for this name)",
+        "search 1 (oil gas drilling): only third-party pages and a floor speech on a House bill; the Vote Smart statements page is behind a bot check (blocked: https://justfacts.votesmart.org/candidate/public-statements/182310/lori-trahan/104/oil-and-gas)",
+        "search 2 (offshore drilling or public lands leasing): led to the October 2025 multi-member letter against new offshore oil and gas leasing, which lists this member as a signer",
+        "search 3 (fracking or coal mining): nothing on the subject, no result named her",
+        "search 4 (energy issues): her campaign issue page https://loritrahan.com/energy-and-the-environment/ read; it covers renewables, climate and pollution, nothing on drilling or mining itself",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing from her; only other members and groups",
+        "search 6 (her official site, drilling oil gas energy): returned no pages from her official site, only other members' pages",
+        "one extra news search on her name and offshore drilling: only the same group letter",
+        "her official House site: not reviewed (the site search returned nothing and the site was not fetched directly)",
+        "Ballotpedia: not reviewed",
+        "congress.gov: not reviewed; votes and sponsorships are already on file",
+        "Yahoo news story 'New England won't be sacrificed to Big Oil': not reviewed: https://www.yahoo.com/news/england-won-t-sacrificed-big-090022570.html (fetch returned nothing)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:50:00.562Z",
+      "by": "source-collector"
+    }
+  ]
 }

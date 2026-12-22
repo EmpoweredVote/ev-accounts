@@ -534,7 +534,107 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "a3a4adb5c227fae595d48a6922d938573733c2a00d688f92d10511093143b091",
+      "kind": "own-words",
+      "url": "https://haridopolos.house.gov/media/press-releases/congressman-mike-haridopolos-votes-yes-protecting-american-energy-production",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "“Over the last four years, the Biden administration waged a war on American energy, driving up costs and forcing us to rely on foreign oil and gas from communist dictatorships like Venezuela,” Said Haridopolos. “With the passage of Rep. Pfluger’s Protecting American Energy Production Act, House Republicans are fighting to unleash our energy wealth and ensure American energy dominance”.",
+      "note": "In a release from his House office on his vote for the bill that stops a president from unilaterally banning fracking, he says the bill is meant to unleash domestic energy and cut reliance on foreign oil and gas.",
+      "subjects": [
+        "no presidential fracking ban",
+        "more domestic oil and gas production",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:55.574Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7782d2d80f106464fcb3e0cb16ecfd5e7df394043ec818366aa47e7d14fe250b",
+      "kind": "own-words",
+      "url": "https://www.jaxdailyrecord.com/news/2011/jul/01/haridopolos-no-drilling-change-coming-session",
+      "date": "2011-06-30",
+      "date_precision": "day",
+      "passage": "“Not in Florida waters, not this session,” Haridopolos told The News Service of Florida in an interview.",
+      "note": "As Florida Senate President, quoted by The News Service of Florida: no new drilling in nearshore Florida waters that session, while the same story reports he said new drilling is needed anywhere it makes sense, especially Alaska. Dated from the story's Thursday interview; the page date is 2011-07-01.",
+      "subjects": [
+        "coast kept closed to drilling",
+        "more drilling elsewhere",
+        "Alaska drilling",
+        "gas prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:55.574Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e14ae103a4211c2e97cf8b2d5647c5488c626bb5758e36d59c49d65b1808dbba",
+      "kind": "record",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "December 4, 2025 Florida delegation letter to the President urging him to keep the 2020 moratorium on Florida coast oil and gas leasing",
+      "note": "A release from another member's office lists him among the Florida delegation members who signed a letter asking the President to uphold the moratorium on leasing off Florida's Gulf and east coasts through 2032 and keep those coasts off the table for oil and gas leasing. The letter text, read from a copy on another member's site, makes that request.",
+      "subjects": [
+        "coast kept closed to drilling",
+        "offshore leasing moratorium",
+        "military training range"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:55.574Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling off Florida",
+        "keep coast closed to leasing",
+        "fracking ban by a president",
+        "more domestic oil drilling",
+        "all of the above energy",
+        "Alaska drilling",
+        "gas prices and drilling"
+      ],
+      "places": [
+        "confirmed in office: his House press release names him as Congressman for FL-08, a sitting member",
+        "On the Record (1 meeting, 2026-11-17): nothing on the subject",
+        "search 1 (name + oil gas drilling): returned the House press release on the fracking bill, 2010-2011 state Senate era drilling stories, a 2010 state bill filed by him",
+        "search 2 (name + offshore drilling OR public lands leasing): returned a December 2025 Florida delegation letter on Gulf leasing, a public-lands scorecard (third party, not used), 2010 state bill",
+        "search 3 (name + fracking OR coal mining): returned only the same fracking-ban press release; nothing on coal mining",
+        "search 4 (name + energy issues): returned the same press release and 2010-2011 state-era stories; his House issues page for energy blocked: https://haridopolos.house.gov/issues/energy",
+        "search 5 (name + statement drilling permits OR lease sale OR Arctic refuge): nothing about him; all results were about other people",
+        "search 6 (official site only, drilling oil gas energy): returned one page, the February 2025 press release, which I read",
+        "official site: read https://haridopolos.house.gov/media/press-releases/congressman-mike-haridopolos-votes-yes-protecting-american-energy-production",
+        "Ballotpedia: page fetched, nothing on drilling or energy in its text",
+        "congress.gov: not opened separately; the votes and cosponsorships are already on file",
+        "not reviewed: https://www.aol.com/articles/trump-faces-rare-rift-florida-170000805.html (no text for him in the page I got)",
+        "https://www.tampabay28.com/news/state/trump-administrations-gulf-drilling-plan-draws-bipartisan-rebuke-in-florida: read, no quote from him"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:03:55.574Z",
+      "by": "source-collector"
+    }
+  ]
 }

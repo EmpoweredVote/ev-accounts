@@ -516,6 +516,53 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "71865fc367b13cd92f98dcb118a2c3c2ae035a9ed39f76e126310e42b58ca9ed",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll145.xml",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 145)",
+      "note": "Voted no on passing H.R.1, the 2025 budget reconciliation bill, which includes required oil and gas lease sales and coal leasing provisions.",
+      "subjects": [
+        "required lease sales",
+        "coal leasing",
+        "Arctic refuge leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:01.927Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5302e341480643789c9a390cc6bf34d108aa1ece481b982a9bbd948a3946bda0",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment (Roll 190)",
+      "note": "Voted no on the final House vote on H.R.1, which carries required oil and gas lease sales and lower drilling royalty rates.",
+      "subjects": [
+        "required lease sales",
+        "lower royalty rates"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:01.927Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -590,6 +637,36 @@
       ],
       "found": 2,
       "at": "2026-12-03T00:27:32.995Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "required lease sales",
+        "oil and gas royalty rates",
+        "Arctic refuge and reserve leasing",
+        "federal coal leasing",
+        "mining on public land",
+        "utility bills (off-subject lead only)"
+      ],
+      "places": [
+        "On the Record (1 meeting, a House floor one-minute speech on a local business; nothing on the subject)",
+        "search 1 oil gas drilling: nothing naming him",
+        "search 2 offshore drilling OR public lands leasing: only a third-party public-lands scorecard page, used as a lead, not cited",
+        "search 3 fracking OR coal mining: nothing in his own words; same scorecard lead",
+        "search 4 energy issues: his office pages on utility bills (https://vindman.house.gov/?p=43575 and https://vindman.house.gov/?p=43146), read, about utility costs not drilling or mining, nothing saved",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing naming him",
+        "search 6 official site drilling oil gas energy: returned no pages from his site; his site's own search for drilling, oil and gas, fracking, coal, offshore returned no hits",
+        "House Clerk roll call pages for H.R.1 (rolls 145 and 190), read for the votes saved",
+        "Ballotpedia: nothing on the subject",
+        "the campaign site (https://www.vindmanforcongress.com): loaded, nothing on the subject",
+        "congress.gov: not reviewed, sponsorship pages not opened",
+        "not reviewed: https://morethanjustparks.com/congressional-public-lands-score/m/va-eugene-vindman/ (only seen as a summary; it lists further public-lands mining and coal votes, which need the clerk roll pages before saving)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:49:01.927Z",
       "by": "source-collector"
     }
   ]

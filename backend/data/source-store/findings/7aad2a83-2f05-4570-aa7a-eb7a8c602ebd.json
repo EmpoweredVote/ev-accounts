@@ -447,6 +447,50 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "d5e2e020d1eda2940fd67947220bec1a4564478129511a040b2ce0a8947c211f",
+      "kind": "own-words",
+      "url": "https://bynum.house.gov/media/press-releases/bynum-merkley-wyden-bonamici-salinas-and-dexter-demand-trump-reverse-plan-open",
+      "date": "2025-11-03",
+      "date_precision": "day",
+      "passage": "There is no justification for opening vast swaths of our oceans to leasing when existing leases remain largely unused, while imposing mounting environmental and economic costs on coastal communities.",
+      "note": "From a joint letter to the President and the Interior Secretary, released on her official site as a press release. She is one of several Oregon members who signed it. The letter opposes opening new offshore oil and gas leasing off the Atlantic and Pacific coasts, the Arctic and Bering Sea and the Eastern Gulf, and notes the industry already holds many unused offshore leases.",
+      "subjects": [
+        "no new offshore leasing",
+        "coasts kept closed to drilling",
+        "existing leases unused"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:19.061Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ba013ead6a3a35732e8ebd52cf1a1a62af915159bacfd4661d39b225a229aec0",
+      "kind": "own-words",
+      "url": "https://bynum.house.gov/media/press-releases/bynum-merkley-wyden-bonamici-salinas-and-dexter-demand-trump-reverse-plan-open",
+      "date": "2025-11-03",
+      "date_precision": "day",
+      "passage": "Halt any steps toward new offshore oil and gas leasing in the Atlantic, Pacific, off the coast the Arctic and Bering Sea coasts of Alaska, and the Eastern Gulf;",
+      "note": "First of four requests in the same joint letter, which she signed. The second request is to limit offshore drilling consistent with earlier statutory and agency protections.",
+      "subjects": [
+        "no new offshore leasing",
+        "limit offshore drilling",
+        "coasts kept closed to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:19.061Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -476,6 +520,33 @@
       ],
       "found": 1,
       "at": "2026-10-30T15:02:46.342Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new offshore leasing",
+        "coasts kept closed to drilling",
+        "limit offshore drilling",
+        "existing leases unused",
+        "moving to clean energy"
+      ],
+      "places": [
+        "scope: sitting House member for Oregon's 5th District; the 2026 general-election race, with an opponent, is covered in search results (https://www.opb.org/article/2026/11/03/oregon-5th-congressional-district-election-results-bynum-adair/); she was on the ballot",
+        "search 1 (name + oil gas drilling): only Texas well and lease records for other people named Bynum; nothing about her",
+        "search 2 (offshore drilling OR public lands leasing): found her official-site press release of 2025-11-03 on new offshore leases; nothing on onshore public-land leasing",
+        "search 3 (fracking OR coal mining): nothing on her, only general articles",
+        "search 4 (energy issues): found her official environment issues page, which speaks only of clean energy and cutting emissions, nothing on drilling or mining",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): nothing from her; results were other lawmakers and groups",
+        "search 6 (site: her official site, drilling oil gas energy): the site operator returned no pages from her site; the official site was read directly instead",
+        "On the Record (1 meeting, House floor 2026-07-16): her floor speech there is on student loans; nothing on the subject",
+        "her official site: read the press release on offshore leasing and the environment issues page (https://bynum.house.gov/issues/environment)",
+        "Ballotpedia: page fetch returned no usable text; scope confirmed through news search instead",
+        "congress.gov: not opened; the votes and the cosponsorship on file were already collected, and no further sponsorships on the subject turned up in the searches"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:47:19.061Z",
       "by": "source-collector"
     }
   ]

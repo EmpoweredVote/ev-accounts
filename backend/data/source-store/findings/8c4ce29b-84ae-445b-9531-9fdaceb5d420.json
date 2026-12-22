@@ -271,6 +271,52 @@
           "sha256": "7fdc7dcbd3b1d2c7fefa9e87aab287d5bd5f3ebb80214e07ed7465f79430f179"
         }
       }
+    },
+    {
+      "id": "6def6be84d0c7fe86030e98cc0cd04211ad4e540385a0aed6185640f36769f7b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2026294",
+      "date": "2026-09-02",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1501-2026",
+      "act": "yea",
+      "motion": "On Passage, Roll Call 294, Protecting Domestic Mining Act",
+      "note": "Voted yea on H.R. 1501, which adds mining and mineral processing to the projects eligible for the FAST Act fast-track permitting process and blocks a proposed rule narrowing that coverage. The bill text does not name coal, oil or gas; it covers mining generally.",
+      "subjects": [
+        "faster mining permits",
+        "general mining, not fossil-specific"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:46.417Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b056e88ea02ad575da3c8b10f28113b7d495d7270a2943f8889be60b2ecb22f",
+      "kind": "record",
+      "url": "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1182-2026",
+      "act": "other",
+      "motion": "Co-sponsorship of H.Res. 1182, listed in his legislative portfolio release",
+      "note": "His portfolio release lists H.Res. 1182 among bills he co-sponsored. It expresses support for rural communities as stewards of the environment and major suppliers of United States energy resources. It does not address drilling or mining rules. Saved only because nothing closer exists.",
+      "subjects": [
+        "energy resources from rural communities",
+        "not specific to drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:46.417Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -327,6 +373,36 @@
       ],
       "found": 5,
       "at": "2026-12-03T00:27:15.677Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "faster mining permits (general, not fossil-specific)",
+        "energy resources from rural communities",
+        "oil and gas drilling",
+        "offshore drilling",
+        "public land leasing",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 \"Clay Fuller\" oil gas drilling: returned only Texas lease records, nothing about this person",
+        "search 2 \"Clay Fuller\" offshore drilling OR public lands leasing: general offshore leasing news, nothing naming him",
+        "search 3 \"Clay Fuller\" fracking OR coal mining: general articles, nothing naming him",
+        "search 4 \"Clay Fuller\" energy issues: nothing on him; a follow-up campaign search found only a presidential endorsement line (not his words) and no energy platform",
+        "search 5 \"Clay Fuller\" statement drilling permits OR lease sale OR Arctic refuge: Arctic refuge lease news, nothing naming him",
+        "search 6 official site (fuller.house.gov) drilling oil gas energy: search returned no pages from his site; I read his press release list, issues pages (economy, congress, sponsored legislation) and legislative portfolio release; none has a sentence on drilling or mining for oil, gas or coal",
+        "House Clerk roll calls 294 and 332 (fetched); bill text for H.R. 1501 (saved copy)",
+        "Ballotpedia https://ballotpedia.org/Clayton_Fuller: not reviewed, page returned a holding response with no text",
+        "https://morethanjustparks.com/congressional-public-lands-score/m/ga-clay-fuller/: a third-party scorecard used only as a lead; it listed no drilling, oil, gas or coal votes for him",
+        "congress.gov: not opened; sponsorship list taken from his own portfolio release",
+        "campaign site: not found by search; confirmed in office after the April 2026 special runoff"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:42:46.417Z",
       "by": "source-collector"
     }
   ]

@@ -647,6 +647,70 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "f863c24cea40d0cb5b9bfa95b60a06c75d2d8e8646b967fb58b443016c946fc2",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "While we wholeheartedly support your push for American energy independence and expanded domestic oil and gas production, the EGTTR is critical to advanced weapons development, flight testing, and joint exercises essential to maintaining America’s military superiority.",
+      "note": "Joint letter to the President, signed by him and seven other House members, issued on his site. It backs more domestic oil and gas production overall but asks that lease blocks in the Eastern Gulf Test and Training Range be withdrawn from the December 2025 Gulf lease sale.",
+      "subjects": [
+        "withdraw lease blocks near military range",
+        "keep eastern Gulf closed to drilling",
+        "more domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:42.752Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5033d99560c1d5df6cff53da760c8159deb8b8a75d938ff235b8e646d2659ca9",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "Therefore, potential oil exploration activities in these limited areas are incompatible with military operations and recreational uses.",
+      "note": "Same letter: says oil exploration in the military test range blocks conflicts with military use and recreation, and warns of lost tourism and military-linked jobs on the Gulf Coast.",
+      "subjects": [
+        "keep eastern Gulf closed to drilling",
+        "withdraw lease blocks near military range"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:42.752Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "44a0ce1cce08c8fd543644169107905b816b8e0bf8d110c51ad4f7a874095c11",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-encourages-floridians-to-let-their-voices-be-heard",
+      "date": "2025-12-18",
+      "date_precision": "day",
+      "passage": "“It is our right to share our concerns and perspectives, and the Bureau of Ocean Energy Management’s responsibility to listen to what we have to say,” said Congressman Patronis. “I encourage all my constituents to let their voices be heard during the comment period.”",
+      "note": "Release in his name urging constituents to comment on the draft 2026-2031 offshore leasing plan. The release notes the plan would offer new areas off Florida's Gulf coast near Eglin Air Force Base that have been closed for decades. It does not itself state a position on the plan.",
+      "subjects": [
+        "offshore leasing plan comment",
+        "keep eastern Gulf closed to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:42.752Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -678,6 +742,31 @@
       ],
       "found": 5,
       "at": "2026-10-22T21:38:38.666Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "keep eastern Gulf closed to drilling",
+        "withdraw lease blocks near military range",
+        "offshore leasing plan comment",
+        "more domestic oil and gas production",
+        "opening coast closed to drilling"
+      ],
+      "places": [
+        "On the Record (1 House floor meeting, 2026-12-03): nothing on the subject",
+        "Search 1 oil gas drilling: returned two pages on his official site about Gulf drilling (both read), plus unrelated pages",
+        "Search 2 offshore drilling or public lands leasing: returned the same two official pages and news stories on the Interior offshore plan; nothing on onshore public-land leasing",
+        "Search 3 fracking or coal mining: nothing on the subject, no result named him",
+        "Search 4 energy issues: official press releases, a conservation-group scorecard page and a bill vote tracker; no dedicated energy issue page found",
+        "Search 5 drilling permits, lease sale or Arctic refuge: nothing on the subject, no result named him",
+        "Search 6 official site only (patronis.house.gov) drilling oil gas energy: the December 2025 offshore plan release; also a floor-speech listing for the PERMIT Act (H.R. 3898), not a drilling measure, not saved",
+        "official site (patronis.house.gov): read two press releases on Gulf drilling",
+        "not reviewed: https://ballotpedia.org/Jimmy_Patronis (page returned no usable text); congress.gov not opened, votes and sponsorships already on file"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:00:42.752Z",
       "by": "source-collector"
     }
   ]

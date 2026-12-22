@@ -445,6 +445,49 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "f5567d4d993fc3f546344f78bafe644461801130c365614664795a8f2ab9e2bc",
+      "kind": "own-words",
+      "url": "https://www.wdsu.com/article/louisiana-steve-scalise-politicians-tour-oil-rig-energy-challenges/71003975",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "passage": "This rig must operate in a prudent and economically, environmentally responsible way, and no one should back up on that. I'm certainly not. But we also have to be realistic; the production of oil and natural gas is a necessity for our communities,",
+      "note": "Quoted by WDSU during a congressional tour of an offshore Gulf of Mexico oil platform. He says offshore production should be run responsibly and that oil and gas production is needed for communities.",
+      "subjects": [
+        "offshore drilling kept going",
+        "oil and gas production a necessity",
+        "environmental safeguards on drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.714Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "87d36e8abf708147a5a33fedecb6daf4a0ba73a5c93288ac4b02c646d51b446e",
+      "kind": "own-words",
+      "url": "https://www.wdsu.com/article/louisiana-steve-scalise-politicians-tour-oil-rig-energy-challenges/71003975",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "passage": "I'm a pro-environmentalist, as you know, but I am impressed with the safety nets and safeguards they have on this platform,",
+      "note": "Quoted by WDSU on the same tour, remarking on the safety measures at the offshore platform.",
+      "subjects": [
+        "environmental safeguards on drilling",
+        "offshore drilling kept going"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.714Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -471,6 +514,32 @@
       ],
       "found": 1,
       "at": "2026-10-30T15:14:28.772Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling kept going",
+        "oil and gas production a necessity",
+        "environmental safeguards on drilling",
+        "lower gas prices through domestic production"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 (name + oil gas drilling): returned only unrelated well-database pages, nothing on this person",
+        "search 2 (offshore drilling or public lands leasing): returned general leasing-program pages, nothing naming this person",
+        "search 3 (fracking or coal mining): returned unrelated pages, nothing on this person",
+        "search 4 (energy issues): returned unrelated pages, nothing on this person",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned other lawmakers' statements, nothing from this person",
+        "search 6 (official site only): the site: filter returned no pages from his own site; read https://fields.house.gov/, /media/press-releases and /about/committees-and-caucuses instead, with nothing on drilling (committee: Financial Services)",
+        "extra search (name + Louisiana, oil gas energy Gulf Coast): found the April 2026 offshore rig tour story and a December 2026 story saying he left Congress and returned to the Louisiana state Senate after choosing not to seek re-election to the House",
+        "Ballotpedia: page came back empty, not reviewed: https://ballotpedia.org/Cleo_Fields",
+        "blocked: https://www.abc4.com/news/washington-dc/capitol-conversations-democratic-rep-cleo-fields-on-gas-prices-ai-safeguards-and-paying-college-athletes/ (403; interview on gas prices)",
+        "congress.gov sponsorship pages: not reviewed, not fetched within this run"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:43:15.714Z",
       "by": "source-collector"
     }
   ]
