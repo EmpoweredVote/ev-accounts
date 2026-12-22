@@ -60,7 +60,14 @@ const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NO
   LEFT JOIN inform.politician_context x ON x.politician_id = res.politician_id AND x.topic_id = res.topic_id AND x.season_id = res.season_id
  WHERE res.topic_id = $1 AND res.season_id = $2 AND res.politician_id IS NOT NULL ORDER BY res.politician_id`;
 
+/** Options this tool does not have. A copy without --codes ignored it, and the run read as "no differences" (2026-12-22). */
+export function unknownOptions(args: string[]): string[] {
+  return args.filter((a) => a.startsWith('--') && !['--topic', '--codes', '--list'].includes(a));
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const extra = unknownOptions(process.argv.slice(2));
+  if (extra.length) { console.error(`check-explained: no such option ${extra.join(', ')}; nothing was checked`); process.exit(2); }
   const { flag, topicId, draftSeasonId } = await import('./batch-db.js');
   const { pool } = await import('../../src/lib/db.js');
   const topic = flag('--topic', 'check-explained.ts --topic <key> [--codes <dir>] [--list]');

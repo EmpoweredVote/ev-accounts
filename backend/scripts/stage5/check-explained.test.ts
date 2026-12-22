@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { codeMismatch, missing, type ExplainedRow } from './check-explained.js';
+import { codeMismatch, missing, type ExplainedRow, unknownOptions } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, ...o });
@@ -34,4 +34,9 @@ describe('codeMismatch: the draft holds what the newest code file says', () => {
   it('names a placement with no code file behind it', () => expect(codeMismatch(row, null)).toBe('in the draft with no code file'));
   it('ignores the blank answer value 0 of a person with no rung', () =>
     expect(codeMismatch({ politician_id: 'p1', outcome: 'doesnt-fit', value: 0 }, { outcome: 'doesnt-fit' })).toBeNull());
+});
+
+describe('unknownOptions: an option the tool does not know is refused, never skipped', () => {
+  it('names a misspelled or newer option', () => expect(unknownOptions(['--topic', 'gun-policy', '--code', 'x'])).toEqual(['--code']));
+  it('accepts the options it has', () => expect(unknownOptions(['--topic', 'gun-policy', '--codes', 'x', '--list'])).toEqual([]));
 });
