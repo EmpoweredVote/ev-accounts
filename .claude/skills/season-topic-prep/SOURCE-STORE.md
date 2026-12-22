@@ -33,6 +33,30 @@ Read the store **first** at Stage 0 and on the Source path: `jurisdictions/` for
 `instruments/` for what is already found, `people/` for sources and term dates, `dead-ends.jsonl` so nobody repeats
 a blocked search.
 
+## Bill texts: one shared store, one command
+
+🔴 **Never fetch a state or federal bill's text any other way** (`curl`, WebFetch, a script of your own, LegiScan). The
+text is downloaded once, for every topic (CA_0776, CA_0777). From the repo root, with absolute paths:
+
+```bash
+npm run bill-text --prefix backend -- has TX-SB-13-2023                       # what we hold; no request
+npm run bill-text --prefix backend -- get TX-SB-13-2023 --session 2023-2024 --special '' --out <abs dir>
+npm run bill-text --prefix backend -- get IN-HB-1447-2023 OH-HB-8-2023 --out <abs dir> [--version introduced] [--original]
+npm run bill-text --prefix backend -- put <bill> --file <abs file> --url <official address> --version <name> [--date D]
+```
+
+- It writes `<bill>.<version>.txt`: a `#` line (version, date, address, sha256, marks), then the text with struck words
+  as `[-...-]` and added words as `{+...+}`. Default version: enrolled or chaptered, else the latest listed.
+- 🔴 **Marks have three answers.** `NOT KNOWN` never means "no changes". Before you say a bill changes nothing, open the
+  original (`--original`), then record it: `bill-text -- no-changes <bill> --version <name> --note "<what you checked>"`.
+- 🔴 **Same number, two bills.** When a regular and a special session both hold the number, it stops and lists them. Pick
+  with `--session` and `--special`, or give `--title`. Never guess.
+- `NOT FOUND` is a gap, never "no such text". A refused address is remembered; do not work around it. If you reach the
+  official document in a browser, save it with `put`, which checks that it is this bill.
+- It answers "what does this version say", not "which version was voted on": match the version to the vote's date yourself.
+- In the instrument record, cite the state's address and the sha256 from the `#` line. Voters never see our copy.
+- City, county and school board texts are not in it yet: save those as below.
+
 ## The topic-list hash
 
 Every single-subject verdict records `topic_list_hash`: SHA-256 of the season's served topic keys, de-duplicated,

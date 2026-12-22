@@ -393,6 +393,9 @@ def fetch_one(b, meta, out, pace=2.0):
 
 
 def cmd_fetch(a):
+    if os.environ.get('STAGE5_TEST') != '1':   # one door for bill texts (CA_0776): this fetched to a topic folder, so the next topic fetched again
+        raise SystemExit('official_text.py fetch is closed: run `npm run bill-text --prefix backend -- get <bill>... --out <dir>`. '
+                         'It reads the shared store first, saves what it downloads, and writes the same file layout.')
     ids = [l.strip() for l in open(a['--ids']) if l.strip() and not l.startswith('#')]
     out = a['--out']; os.makedirs(out, exist_ok=True)
     locate = load_locate(a.get('--locate'))

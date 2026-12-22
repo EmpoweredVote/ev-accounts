@@ -289,7 +289,8 @@ One Opus `stage5-coder` subagent per batch of about 20 people. Build the batches
 
 Each cost at least one re-code round or a store fix. Check them before coding a new topic.
 
-- **Read bill text before coding.** Fetch the full text of broad or much-voted bills and draft each bill's verdict
+- **Read bill text before coding.** Get the full text of broad or much-voted bills with `npm run bill-text --prefix backend --
+  get <bill>... --out <abs stage5>/legiscan/texts` (our saved copy first; SOURCE-STORE.md "Bill texts") and draft each bill's verdict
   (an Opus draft, then a review) before the coders run. Never overwrite a stored instrument's text with an earlier
   version (enrolled text beats as-introduced). Most states' store `operative_text` lost its add/strike marks (fills
   before 2026-12-18; briefs now keep them): read a change in the saved official text in `stage5/legiscan/texts`
@@ -739,7 +740,7 @@ from the act; its quote blocks, then the whole text), then the act's saved copy 
 checked). It cites that bill's text URL with a passage of whole sentences, 25 words or more, that holds the
 quote. `bill-text.json` lists every quote it placed and every quote it could not. A quote it could not place is
 usually the coder's own words in quote marks (trim them, step 9) or a bill the store does not hold (add it with
-`add_bill_text.py`, by hand). On in-01 it placed the same 290 of 310 quotes the hand step did, leaving the same 20
+`add_bill_text.py`, by hand, with the text `bill-text -- get` writes). On in-01 it placed the same 290 of 310 quotes the hand step did, leaving the same 20
 high findings. A bill names no voter, so the verifier does not count it as a source for the person; it only meets
 the gate's quote check.
 
