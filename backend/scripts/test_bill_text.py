@@ -119,6 +119,17 @@ class T(unittest.TestCase):
         finally: bt.TOOL = tool
         self.assertEqual(H.hits, ['/leave'] * 2)
 
+    XML = ('<?xml version="1.0"?><resolution><form><congress>115th CONGRESS</congress><session>1st Session</session><legis-num>H. J. RES. 45</legis-num>'
+           '<current-chamber>IN THE HOUSE</current-chamber><legis-type>JOINT RESOLUTION</legis-type><official-title>Disapproving the oil and gas rule.</official-title></form>'
+           '<text>That Congress disapproves the rule<quote>s</quote>, ' + 'and such rule shall have no force or effect. ' * 12 + '</text></resolution>').encode()
+
+    def test_federal_xml_pieces_do_not_run_together(self):
+        c = {'state': 'US', 'kind': 'HJRES', 'number': '45', 'start': 2017, 'end': 2018, 'special': '', 'session': '115', 'title': '', 'title2': ''}
+        for text in (bt.make_text(self.XML, 'xml', 'US')['plain'], bt.make_text_for_check(self.XML, 'US')):
+            self.assertIn('Session H. J. RES. 45 IN THE HOUSE', text); self.assertIn('rules,', text)     # a piece inside a sentence stays joined
+            self.assertIn('number in the document', bt.check_identity(c, self.XML, 'xml', text, 'u'))
+            with self.assertRaisesRegex(bt.Refusal, 'HJRES 46 is not'): bt.check_identity({**c, 'number': '46'}, self.XML, 'xml', text, 'u')
+
     def test_a_busy_site_is_not_a_refusal(self):
         self.plant(cand('/busy'))
         with self.assertRaisesRegex(bt.Stop, 'nothing recorded'): bt.get(self.s, self.ID)
