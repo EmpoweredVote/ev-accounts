@@ -40,6 +40,14 @@ TOPICS["border-security"] = (re.compile(r"\b(asylum|asylees?|credible fear|remai
     re.compile(r"(insane|lunatic|orphan) asylum|migrant (education|farm ?workers?|labor camps?|student)|"
                  r"migrant and seasonal|(state|county|school district) border", re.I),
     r"asylum seeker|seek(ing)? asylum|remain in mexico|title 42|southern border")
+# fossil-fuels (2026-12-22): drilling and mining for oil, gas and coal. Wide on purpose: the ladder's act often sits in a bill titled
+# only "oil and gas" or "minerals". Pipelines, taxes and clean-up are cut by the title triage, not here.
+TOPICS["fossil-fuels"] = (re.compile(r"\b(fossil fuels?|oil (and|or|&) (natural )?gas|oil,? (natural )?gas,? (and|or) (coal|other)|petroleum|"
+                 r"natural gas|gas wells?|oil wells?|oil|coal|frack?ing|hydraulic(ally)? fractur\w*|drilling|well stimulation|"
+                 r"offshore|outer continental shelf|mineral (leas\w+|rights?|estates?|interests?)|mining|mines?|mountaintop|strip min\w+)\b", re.I),
+    re.compile(r"land ?mines?|data mining|(crypto\w*|bitcoin|digital asset)[^.]{0,30} mining|essential oils?|cooking oil|used oil|"
+                 r"motor oil|heating oil|offshore wind|water well|dental|undermin\w+", re.I),
+    r"oil (and|or|&) (natural )?gas|fossil|frack?ing|fractur|coal|petroleum|drilling")
 RES = re.compile(r"^(H|S|A)?(R|JR|CR|J|C|M|JM|CM|SR|HR)\d|R\d", re.I)
 def resolution(b):
     return b.get('bill_type') not in ('B',)

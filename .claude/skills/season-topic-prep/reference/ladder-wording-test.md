@@ -9,6 +9,20 @@ Run this before the owner sees a new or changed ladder, and again after any chan
   explanation quotes the rule's own words for what it bans.
 - Two neighbours never lean on the same verb or the same person's choice ("a parent blocks" beside "a parent permits").
 
+## Before any exam: can records prove each rung?
+Two possible topics passed their wording exams and were then recommended for dropping because of the records (`border-enforcement` and
+`legal-immigration`, 2026-12-22). Do this first; it is cheaper to fail here.
+- For each rung, write down the act that would show **every part** of it, and find that act in real records. A part no
+  bill can show ("keep the other limits as they are", "only these groups", "for everyone: A, B and C") leaves the rung
+  empty or claims too much. On `legal-immigration`, 263 of 540 people had a rung when one part was enough, and 38 when
+  every part had to be shown. Reword the rung to what the records show, or plan for own words.
+- Count people per rung, not bills, and write the marks and the stop rule first. Suggested marks: 40% of the people
+  tried get a rung, and no rung holds over 60% of them. Report also how many rest on one bill, and which rungs are empty.
+- To place many people from bills, have two clean readers record **what each bill does, without showing them the rungs**
+  (about 900 tokens a bill for the pair). A reworded ladder can then be counted again with no new reading.
+- Take bill numbers from a file and check each title against the official record. Five numbers typed from memory were
+  other bills, and a wrong finding reached the owner.
+
 ## Clean readers only
 A subagent is **not** a blind reader: it receives the owner's messages and the project memory. Start each reader as a
 separate session, from an empty folder, with the whole exam on standard input:
@@ -28,6 +42,10 @@ Write `exam.json` (pass marks and expected answers) before any reader runs. Use 
 2. **Opinions:** twelve everyday opinions, each placed on one rung. Pass: 10 of 12 on the same rung for at least 4 of
    6 readers. For each rung, one opinion limits the act to some of the people covered (younger grades, one place).
 3. **Odd words:** any word read twice, and any answer unfair to the people who would pick it.
+4. **Unsure voters** (a comparison between versions, not a pass mark): twelve invented people with vague views ("I never
+   thought about the numbers"). Could each one pick without guessing, and what is missing? Two things helped on
+   `legal-immigration`: one line of official figures in the question, and an answer for "it is about right now". Model
+   readers do not replace asking a few real people.
 
 Never re-score a run. **Try as many versions as the ladder needs** (Chris Andrews, 2026-12-22: "we should go through as
 many versions as is needed, we just want to give explanations for our changes"). For each version write in `exam.json`
@@ -38,4 +56,6 @@ the owner the final wording with the list of versions and the reasons.
 ## Then real records
 Three clean readers place a held-back set of real records on the rungs, names and places removed. Report **the share
 that reach a rung** beside the agreement. Blanks agree with each other: 45 of 45 records agreed on this topic, and 37
-of them were blank. Read why each one is blank before blaming the rungs or the records.
+of them were blank. Read why each one is blank before blaming the rungs or the records. **Agreement is not proof
+of the rung:** if the readers' rules are looser than the rung's own words, readers agree and the rung is still unproved.
+Write the rules before drawing the records, and check that each rule asks for everything its rung says.

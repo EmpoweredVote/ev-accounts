@@ -119,6 +119,17 @@ class T(unittest.TestCase):
         finally: bt.TOOL = tool
         self.assertEqual(H.hits, ['/leave'] * 2)
 
+    def test_colorado_prints_the_year_before_the_number(self):
+        def seen(kind, n, head, year=2024): return bt.number_seen({'state': 'CO', 'kind': kind, 'number': n, 'start': year, 'end': year}, head)
+        self.assertTrue(seen('HB', '1247', 'LLS NO. 24-0851.01 HOUSE BILL 24-1247 HOUSE SPONSORSHIP'))
+        self.assertTrue(seen('SB', '49', 'INTRODUCED SENATE BILL 24-049 SENATE SPONSORSHIP'))
+        self.assertTrue(seen('SJR', '3', 'SENATE JOINT RESOLUTION 24-003'))
+        self.assertFalse(seen('SB', '49', 'INTRODUCED SENATE BILL 24-050 SENATE SPONSORSHIP'))         # another number
+        self.assertFalse(seen('SB', '49', 'INTRODUCED SENATE BILL 23-049 SENATE SPONSORSHIP'))         # another year
+        self.assertFalse(seen('HB', '49', 'INTRODUCED SENATE BILL 24-049 SENATE SPONSORSHIP'))         # the other chamber
+        self.assertFalse(seen('SB', '49', 'LLS NO. 24-0049.01 SENATE SPONSORSHIP'))                   # the drafting number
+        self.assertFalse(bt.number_seen({'state': 'TX', 'kind': 'SB', 'number': '49', 'start': 2024, 'end': 2024}, 'SENATE BILL 24-049'))
+
     def test_a_busy_site_is_not_a_refusal(self):
         self.plant(cand('/busy'))
         with self.assertRaisesRegex(bt.Stop, 'nothing recorded'): bt.get(self.s, self.ID)
