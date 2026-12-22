@@ -30,14 +30,14 @@ export function missing(r: ExplainedRow): string | null {
 
 // @draft-reads: ADMIN-ONLY — a runner's check of the draft season; never shown to a voter.
 // @zero-scope: counts-blanks — a blank answer row (value 0) is what this check looks for.
-const SQL = `SELECT o.politician_id::text, o.outcome, (a.politician_id IS NOT NULL AND a.value <> 0) AS has_answer,
+const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NOT NULL AND a.value <> 0) AS has_answer,
     coalesce(btrim(x.reasoning), '') <> '' AS has_explanation, coalesce(cardinality(x.sources), 0)::int AS sources,
     (SELECT count(*)::int FROM inform.own_words_passages w
-      WHERE w.politician_id = o.politician_id AND w.topic_id = o.topic_id AND w.season_id = o.season_id) AS passages
-  FROM inform.topic_research_outcomes o
-  LEFT JOIN inform.politician_answers a ON a.politician_id = o.politician_id AND a.topic_id = o.topic_id AND a.season_id = o.season_id
-  LEFT JOIN inform.politician_context x ON x.politician_id = o.politician_id AND x.topic_id = o.topic_id AND x.season_id = o.season_id
- WHERE o.topic_id = $1 AND o.season_id = $2 AND o.politician_id IS NOT NULL ORDER BY o.politician_id`;
+      WHERE w.politician_id = res.politician_id AND w.topic_id = res.topic_id AND w.season_id = res.season_id) AS passages
+  FROM inform.topic_research_outcomes res
+  LEFT JOIN inform.politician_answers a ON a.politician_id = res.politician_id AND a.topic_id = res.topic_id AND a.season_id = res.season_id
+  LEFT JOIN inform.politician_context x ON x.politician_id = res.politician_id AND x.topic_id = res.topic_id AND x.season_id = res.season_id
+ WHERE res.topic_id = $1 AND res.season_id = $2 AND res.politician_id IS NOT NULL ORDER BY res.politician_id`;
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { flag, topicId, draftSeasonId } = await import('./batch-db.js');
