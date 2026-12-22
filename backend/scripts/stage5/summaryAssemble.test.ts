@@ -158,7 +158,7 @@ describe('assemble', () => {
     expect(lines(join(batchDir, 'lint-refused.jsonl')).some((x) => x.politician_id === pid(1))).toBe(false);
   });
 
-  it('allows one rewrite per person; a second is refused and the first rewrite is kept', () => {
+  it('refuses a second rewrite with no reason and keeps the first; accepts it once a reason is written', () => {
     const { batchDir, run } = world({
       '1.json': [draft(1)],
       'rewrite-1.json': draft(1, ['Voted for a bill on risk orders.'], [[fid(1)]]),
@@ -170,5 +170,16 @@ describe('assemble', () => {
     expect(row.text).toContain('risk orders');
     const refused = lines(join(batchDir, 'lint-refused.jsonl'));
     expect(refused.find((x) => x.file === 'rewrite-2.json').problems.join(' ')).toMatch(/more than one rewrite/);
+
+    // A blank reason, or a reason for another person, is not a reason.
+    const reasons = join(batchDir, 'drafts', 'rewrite-reasons.jsonl');
+    const line = (n: number, reason: string) => JSON.stringify({ file: 'rewrite-2.json', politician_id: pid(n), reason });
+    writeFileSync(reasons, `${line(1, '  ')}\n${line(2, 'other person')}\nnot json\n`);
+    run();
+    expect(lines(join(batchDir, 'summaries.jsonl'))[0].text).toContain('risk orders');
+
+    writeFileSync(reasons, `${line(1, 'the script misread the surname')}\n`);
+    run();
+    expect(lines(join(batchDir, 'summaries.jsonl'))[0].text).toContain('second bill');
   });
 });
