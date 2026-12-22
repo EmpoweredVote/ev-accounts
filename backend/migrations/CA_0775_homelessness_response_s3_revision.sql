@@ -10,7 +10,7 @@
 -- Drafted 2026-12-22, offline, as the Stage 4 package of the Season 3 prep for this
 -- topic. Actor 854fbc06-40fc-458d-b523-20ef8e5ad1b2 (Chris Andrews).
 --
--- APPLIED: not yet. Needs its own yes.
+-- APPLIED: 2026-12-22 on production after Chris Andrews' yes ("approve"): revision 3 = 749f4a19-594d-4cfa-9d82-065228f144f9.
 -- Dry run on prod 2026-12-22 (body twice inside BEGIN, forced RAISE): all checks passed,
 -- second run skipped propose/approve, voter answer rows: 6 invalidated and 1 reworded, rollback confirmed.
 --

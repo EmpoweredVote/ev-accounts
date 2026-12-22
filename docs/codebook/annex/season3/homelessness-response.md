@@ -1,6 +1,6 @@
-# homelessness-response — Season 3 draft, revision 3 (v3 r3, CA_0775, not applied yet)
+# homelessness-response — Season 3 draft, revision 3 749f4a19-594d-4cfa-9d82-065228f144f9 (v3 r3, CA_0775)
 
-**Status:** draft (2026-12-22). _(ruled)_ lines carry a ruling by Chris Andrews; _(proposed)_ lines are the topic
+**Status:** draft (2026-12-22), applied 2026-12-22 and pinned in the draft Season 3. _(ruled)_ lines carry a ruling by Chris Andrews; _(proposed)_ lines are the topic
 head's reading and are open to the independent check.
 
 **Loaded for the draft season** by `build-coder-inputs.ts`. Open-season coding still gets `../homelessness-response.md`.
