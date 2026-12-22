@@ -940,6 +940,85 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "c3406d34e07cea86aad9264a3db94e47b875d8a584040ea1d46ee745fe81a591",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7760",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7760-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-24",
+      "note": "co sponsor of US-HR-7760-2022 (cosponsor 2022-05-24): HR 7760 (117th Congress): Strengthening Our Health Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entry in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7760ih.txt",
+          "sha256": "d229d85150eef3c3982664a73eda3471323d0057cc43ed6554166c7d158faa3d"
+        }
+      }
+    },
+    {
+      "id": "e85cc307c77defb4e48f9a1910a26643d001a1bc5ffe11b966898b0b80b0745e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-21",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2026-01-21): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
     }
   ],
   "searches": []

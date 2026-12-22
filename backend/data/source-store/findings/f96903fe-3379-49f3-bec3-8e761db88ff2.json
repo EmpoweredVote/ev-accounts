@@ -1019,6 +1019,138 @@
           "sha256": "c82aca6905adcd127cdd348aeb836f78df29b15bd4beb177a62784466d0c8670"
         }
       }
+    },
+    {
+      "id": "c9d774ae0e327669fb76318d906399b9990654a3c78eba2b2aad510a957e6b5e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/29",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-29-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-29-2023 (cosponsor 2023-01-09): HR 29 (118th Congress): Border Safety and Security Act of 2023.",
+      "subjects": [
+        "Lets the Secretary bar entry of people without valid documents at a land or sea border",
+        "Requires barring their entry whenever they cannot all be detained or made to wait outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr29ih.txt",
+          "sha256": "3787a12af55ba9ac186ff2e5dcbc22e6d675bc20df906d3eaa78b638e596da82"
+        }
+      }
+    },
+    {
+      "id": "e90cc2cb4c60868e4f0f4dfc27b881777c2ff13ded46986de567d48cb9f3f8cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/318",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-318-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-318-2025 (cosponsor 2025-01-09): HR 318 (119th Congress): Border Safety and Security Act of 2025.",
+      "subjects": [
+        "Lets the Secretary prohibit entry of aliens without valid documents at a border for as long as judged necessary",
+        "Requires a stop on their entry whenever they cannot be detained or placed in a program of waiting outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr318ih.txt",
+          "sha256": "60533f20cb1a672b95ff6befaebc4c6cebc8b5ff0131c2e16ea20ff3c19721a9"
+        }
+      }
+    },
+    {
+      "id": "766520a3ea062aa0a3c3d954eadb4cd45e89e54d8dd9f9e3ce1144815b04cd0a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8943",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8943-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-09-21",
+      "note": "co sponsor of US-HR-8943-2022 (cosponsor 2022-09-21): HR 8943 (117th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8943ih.txt",
+          "sha256": "b2093b2ae581d7874bc8e746e4003d6818b046cd97ad26d92b8d7353b1d5dbce"
+        }
+      }
+    },
+    {
+      "id": "ebdad4924297d8edeec5b7be30822623ef0fa50be177d528b36b21a20bb9e58d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/584",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-584-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-08-10",
+      "note": "co sponsor of US-HRES-584-2021 (cosponsor 2021-08-10): HRES 584 (117th Congress): Highlighting the importance of Title 42 Public Health Authorities.",
+      "subjects": [
+        "Praises the Title 42 power used to expel people at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hres584ih.txt",
+          "sha256": "b55e3faaa2fd929f80b150e695dae169e1f7cfe438a02d6d306a77dbb1a853df"
+        }
+      }
+    },
+    {
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
+        }
+      }
     }
   ],
   "searches": []

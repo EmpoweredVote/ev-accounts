@@ -399,6 +399,199 @@
         "fetched_at": "2026-12-03T00:46:08.121Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0027a17b2944fb565283107fca1c2d6eeb698ad993ebf6f463766c0622429bbc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2662",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2662-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-10",
+      "note": "co sponsor of US-HR-2662-2019 (cosponsor 2019-05-10): HR 2662 (116th Congress): Asylum Seeker Protection Act.",
+      "subjects": [
+        "Bars funding for the Remain in Mexico program"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2662ih.txt",
+          "sha256": "e61e1101b75021d5461042df9ca3160dc6fb4abb5079fec0eace65a68c75e137"
+        }
+      }
+    },
+    {
+      "id": "20ec6ecae5e2453157786d0a785fbef01c01b1c15bb1268f7c19d0ba7290106a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5210",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5210-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-01-21",
+      "note": "co sponsor of US-HR-5210-2019 (cosponsor 2020-01-21): HR 5210 (116th Congress): Refugee Protection Act of 2019.",
+      "subjects": [
+        "Forbids discretionary denial of asylum because someone stayed in another country on the way, short of firm resettlement",
+        "Makes the asylum statute the only source of eligibility rules, removing the power to add limits by regulation",
+        "Ends the filing deadline for asylum applications",
+        "Lets people reopen claims denied solely under listed policies, including the 2018 entry bar and the Migrant Protection Protocols"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr5210ih.txt",
+          "sha256": "02bc4e5fb8874a6e2bbb425915dc9d7b9d1a5fa239368df34a583b71806535b7"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "aa8c050ee0e1c1e68d903a355a9b654d07e573637303d74387e8c3ddb623ff55",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3591",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-3591-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-16",
+      "note": "co sponsor of US-S-3591-2024 (cosponsor 2024-01-16): S 3591 (118th Congress): Stop Fentanyl at the Border Act.",
+      "subjects": [
+        "border staffing and technology funding",
+        "fentanyl and firearms interdiction",
+        "reports",
+        "and criminal penalties for damaging or evading border controls"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s3591is.txt",
+          "sha256": "42eb272fe9a16ac62cb75b14a3f49933e185b83175f6c1e01b0d69dd37a660a5"
+        }
+      }
+    },
+    {
+      "id": "1d2133e52366f1889271a7fc0c74efd3324f3799dd0287e32b1421cc77078594",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3923",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3923-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-09-25",
+      "note": "co sponsor of US-HR-3923-2017 (cosponsor 2018-09-25): HR 3923 (115th Congress): Dignity for Detained Immigrants Act of 2017.",
+      "subjects": [
+        "detention facility standards",
+        "oversight",
+        "custody hearings and alternatives to detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:23:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr3923ih.xml",
+          "sha256": "b1a16e51779d02bdea2259215272c4d7ae79b290394065246f43ee9c74e2fa5e"
+        }
+      }
+    },
+    {
+      "id": "23ba3d7b4e52aab5c2ff5b5042e1ed96ac66df1b81ec657c5156c923219f09c5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2203",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2203-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-17",
+      "note": "co sponsor of US-HR-2203-2019 (cosponsor 2019-07-17): HR 2203 (116th Congress): Homeland Security Improvement Act.",
+      "subjects": [
+        "Blocks the July 2019 rule that denied asylum to people who passed through another country",
+        "Ends the Remain in Mexico program and any successor",
+        "Ends metering of asylum seekers at ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2203ih.xml",
+          "sha256": "04d813e6b42207445095e77dde6e5fc7ad62553d497985f98f8407fdbe9579d3"
+        }
+      }
+    },
+    {
+      "id": "96f9fa7730ca5749f56d7205ab791dd427b9290bada18b062b604c95c8406188",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3524",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3524-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-18",
+      "note": "co sponsor of US-HR-3524-2019 (cosponsor 2019-07-18): HR 3524 (116th Congress): Northern Triangle and Border Stabilization Act.",
+      "subjects": [
+        "Forbids denying or restricting asylum seekers' access to ports of entry",
+        "Ends making people wait outside the country during their cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3524ih.xml",
+          "sha256": "ee88aa21a49a4a82c22ed06add4b2c6adfe487b7d0b9ad9c82bec449f6d1c3d6"
+        }
+      }
     }
   ],
   "searches": [

@@ -1,0 +1,83 @@
+{
+  "id": "US-S-208-2023",
+  "scope": "federal",
+  "title": "S 208 (118th Congress): Public Health and Border Security Act of 2023",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/senate-bill/208",
+    "https://www.govinfo.gov/content/pkg/BILLS-118s208is/html/BILLS-118s208is.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Public Health and Border Security \nAct of 2023''.\nSEC. 2. TERMINATION OF SUSPENSION OF ENTRIES AND IMPORTS FROM \n DESIGNATED PLACES RELATED TO THE COVID-19 PANDEMIC.\n (a) In General.--An order of suspension issued under section 362 of \nthe Public Health Service Act (42 U.S.C. 265) as a result of the public \nhealth emergency relating to the Coronavirus Disease 2019 (COVID-19) \npandemic declared under section 319 of such Act (42 U.S.C. 247d) on \nJanuary 31, 2020, and any continuation of such declaration (including \nthe continuation described in Proclamation 9994 on February 24, 2021), \nshall be lifted not earlier than 60 days after the date on which the \nSurgeon General provides written notification to the appropriate \nauthorizing and appropriating committees of Congress that such public \nhealth emergency declaration (including the continuation described in \nProclamation 9994 on February 24, 2021) have been terminated.\n (b) Procedures During 60-Day Termination Window.--\n (1) Plan.--Not later than 30 days after the date on which a \n written notification is provided under subsection (a) with \n respect to an order of suspension, the Surgeon General, in \n consultation with the Secretary of Homeland Security, and the \n head of any other Federal agency, State, local or Tribal \n government, or nongovernmental organization that has a role in \n managing outcomes associated with the suspension, as determined \n by the Surgeon General (or the designee of the Surgeon \n General), shall develop and submit to the appropriate \n committees of Congress, a plan to address any possible influx \n of entries or imports, as defined in such order of suspension, \n related to the termination of such order.\n (2) Failure to submit.--If a plan under paragraph (1) is \n not submitted to the appropriate committees of Congress within \n the 30-day period described in such paragraph, not later than 7 \n days after the expiration of such 30-day period, the Secretary \n shall notify the appropriate committees of Congress, in \n writing, of the status of preparing such a plan and the timing \n for submission as required under paragraph (1). The termination \n of order related to such plan shall be delayed until that date \n that is 30 days after the date on which such plan is submitted \n to such committees.",
+  "sponsors": [
+    {
+      "name": "James Lankford",
+      "politician_id": "2b8d4b89-2d7c-4b67-a5a1-72bd7c766e1e",
+      "role": "prime",
+      "version": "introduced 2023-02-01"
+    },
+    {
+      "name": "Kyrsten Sinema",
+      "role": "co",
+      "version": "cosponsor 2023-02-01"
+    },
+    {
+      "name": "Mark Kelly",
+      "politician_id": "7e1e1044-a98b-4c69-910e-73de8e818c48",
+      "role": "co",
+      "version": "cosponsor 2023-02-01"
+    },
+    {
+      "name": "John Thune",
+      "politician_id": "661c0499-af4c-4cf9-a34b-eb0c20d5cd4b",
+      "role": "co",
+      "version": "cosponsor 2023-02-01"
+    },
+    {
+      "name": "Joseph Manchin",
+      "role": "co",
+      "version": "cosponsor 2023-02-01"
+    },
+    {
+      "name": "Shelley Moore Capito",
+      "politician_id": "6ca6aabe-6a7f-46b7-b51d-620a7f5c9913",
+      "role": "co",
+      "version": "cosponsor 2023-02-01"
+    },
+    {
+      "name": "Jon Tester",
+      "role": "co",
+      "version": "cosponsor 2023-02-01"
+    },
+    {
+      "name": "Maggie Hassan",
+      "politician_id": "ec0aeea4-afb2-46b1-be2c-c226188cfbaa",
+      "role": "co",
+      "version": "cosponsor 2023-02-01"
+    },
+    {
+      "name": "Thom Tillis",
+      "politician_id": "f1271c9d-fad4-4e1e-9c22-e6e2333a8a3e",
+      "role": "co",
+      "version": "cosponsor 2023-02-01"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:04.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s208is.txt",
+      "sha256": "803644073b9c08347697449ba4d8721b5bcefb7e72526ffaf325f5e568d0d5b6"
+    }
+  }
+}

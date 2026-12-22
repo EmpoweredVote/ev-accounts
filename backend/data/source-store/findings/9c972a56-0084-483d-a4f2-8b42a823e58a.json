@@ -460,6 +460,29 @@
           "sha256": "fb39773e7239800d5a632dde6685542e492721c2bc464dbd6838c1b0425f3c93"
         }
       }
+    },
+    {
+      "id": "594b1bc3be5b69538f8debed34362cd7bcb4109879e59a7cb7511ba697dfbff3",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/884/pdf/88C4DAY05FINAL.PDF",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-4-2023",
+      "act": "nay",
+      "motion": "SB 4 on third reading (Record 48), passed 83 to 61",
+      "note": "House Journal roll call lists Dutton among the nays on SB 4, a bill creating state crimes for illegal entry into or presence in Texas by a non-citizen and allowing orders to return people to Mexico. The bill does not deal with asylum directly.",
+      "subjects": [
+        "state crime for illegal entry",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:31:10.513Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -510,6 +533,35 @@
       ],
       "found": 0,
       "at": "2026-10-30T23:52:02.387Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "Title 42 stopping claims",
+        "asylum bar for illegal crossing",
+        "state crime for illegal entry",
+        "border enforcement"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Harold Dutton\" asylum: only returned history of state mental hospitals and his Texas House biography page; nothing on the subject",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing about him",
+        "search 3 Title 42 border: nothing about him",
+        "search 4 border bill asylum 2024: federal bill coverage only, nothing about him",
+        "search 5 immigration issues border: nothing about him",
+        "search 6 official site (house.texas.gov) asylum border: his member biography page read, no immigration content; a House Journal for the 88th fourth called session found and read for his SB 4 vote",
+        "the campaign site: none found; a voter-guide page (https://branch.vote/races/2026-texas-general-election-tx-state-state-representative-tx-state-house-142/candidates/harold-v-dutton-jr) confirms he is on the 2026 general ballot for House District 142 and lists no immigration or border positions",
+        "Ballotpedia: page returned empty, not reviewed: https://ballotpedia.org/Harold_Dutton",
+        "Wikipedia page read: incumbent for House District 142, nothing on the subject",
+        "a Dallas news story on the April 2025 House committee hearing: he filed HB 2351 on hiring of undocumented workers, which is off the subject, so not saved",
+        "own words on asylum: none found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:31:10.513Z",
       "by": "source-collector"
     }
   ]

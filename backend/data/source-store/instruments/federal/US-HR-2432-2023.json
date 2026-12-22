@@ -1,0 +1,50 @@
+{
+  "id": "US-HR-2432-2023",
+  "scope": "federal",
+  "title": "HR 2432 (118th Congress): Migrant Processing and Protection Act of 2023",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/2432",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr2432ih/xml/BILLS-118hr2432ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Migrant Processing and Protection Act of 2023 .\n2.\nInspection of applicants for admission\nSection 235(b) of the Immigration and Nationality Act ( 8 U.S.C. 1225(b) ) is amended—\n(1)\nin paragraph (1)—\n(A)\nin subparagraph (A)—\n(i)\nin clauses (i) and (ii), by striking section 212(a)(6)(C) inserting subparagraph (A) or (C) of section 212(a)(6) ; and\n(ii)\nby adding at the end the following:\n(iv)\nIneligibility for parole\nAn alien described in clause (i) or (ii) shall not be eligible for parole pursuant to section 212(d)(5) or for parole or release pursuant to section 236(a).\n; and\n(B)\nin subparagraph (B)—\n(i)\nin clause (ii), by striking asylum. and inserting asylum and shall not be released (including pursuant to parole under section 212(d)(5) or parole or release pursuant to section 236(a)) other than to be removed or returned to a country as described in paragraph (3). ; and\n(ii)\nin clause (iii)(IV)—\n(I)\nin the header by striking\ndetention\nand inserting\ndetention, return, or removal\n; and\n(II)\nby adding at the end the following: The alien shall not be released (including pursuant to parole under section 212(d)(5) or parole or release pursuant to section 236(a)) other than to be removed or returned to a country as described in paragraph (3). ;\n(2)\nin paragraph (2)—\n(A)\nin subparagraph (A)—\n(i)\nby striking Subject to subparagraphs (B) and (C), and inserting Subject to subparagraph (B) and paragraph (3), ; and\n(ii)\nby adding at the end the following: The alien shall not be released (including pursuant to parole under section 212(d)(5) or parole or release pursuant to section 236(a)) other than to be removed or returned to a country as described in paragraph (3). ; and\n(B)\nby striking subparagraph (C);\n(3)\nby redesignating paragraph (3) as paragraph (4); and\n(4)\nby inserting after paragraph (2) the following:\n(3)\nReturn to foreign territory contiguous to the United States\n(A)\nIn general\nThe Secretary of Homeland Security may return to a foreign territory contiguous to the United States any alien arriving on land from that territory (whether or not at a designated port of entry) pending a proceeding under section 240 or review of a determination under subsection (b)(1)(B)(iii)(III).\n(B)\nMandatory return\nIf at any time the Secretary of Homeland Security cannot—\n(i)\ncomply with its obligations to detain an alien as required under clauses (ii) and (iii)(IV) of subsection (b)(1)(B) and subsection (b)(2)(A); or\n(ii)\nremove an alien to a country described in section 208(a)(2)(A),\nthe Secretary of Homeland Security shall, without exception, including pursuant to parole under section 212(d)(5) and parole or release pursuant to section 236(a), return to a foreign territory contiguous to the United States any alien arriving on land from that territory (whether or not at a designated port of entry) pending a proceeding under section 240 or review of a determination under subsection (b)(1)(B)(iii)(III).\n.",
+  "sponsors": [
+    {
+      "name": "Tom McClintock",
+      "politician_id": "f7704cd1-eec4-40d8-b44f-429b4f9c8611",
+      "role": "prime",
+      "version": "introduced 2023-03-30"
+    },
+    {
+      "name": "Ben Cline",
+      "politician_id": "e4deeac3-b172-473d-9696-a07d874f4795",
+      "role": "co",
+      "version": "cosponsor 2023-05-17"
+    },
+    {
+      "name": "Lauren Boebert",
+      "politician_id": "58c25b43-0ed1-4636-8213-b89a90f7f6a2",
+      "role": "co",
+      "version": "cosponsor 2024-09-19"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:26:51.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2432ih.xml",
+      "sha256": "54973f4aea5acae95a4f39481c339963204565b2d214211c81babc0b44077cb9"
+    }
+  }
+}

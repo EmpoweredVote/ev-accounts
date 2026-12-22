@@ -290,6 +290,67 @@
         "fetched_at": "2026-10-31T17:24:30.106Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ccdac70ab46fb803de9e63ef56d789a7736da9565f04bc380eb16c8d7ac1e0cb",
+      "kind": "own-words",
+      "url": "https://www.ltgov.texas.gov/?p=7750",
+      "date": "2023-11-15",
+      "date_precision": "day",
+      "passage": "SB 4 is the strongest border security bill Texas has ever passed. SB 4 will require criminal background checks and the collection of fingerprints and photographs of those arrested for crossing the border illegally. The illegal crosser can be jailed or ordered by a magistrate to be returned to the border. If they violate the order and return to Texas, they will face even harsher penalties.",
+      "note": "Statement from his office on the House passing SB 4, which makes crossing the border illegally a state offense, with jail or a judge's order to return to the border. It does not mention asylum.",
+      "subjects": [
+        "state crime for illegal entry",
+        "return of illegal crossers to the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:31:11.041Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "31bb6b00ddf6845076f65c9ee25fdd5b4b8cbf4883c8fbc4171245e93ac13d12",
+      "kind": "own-words",
+      "url": "https://www.ltgov.texas.gov/2023/04/13/lt-gov-dan-patrick-statement-on-the-passage-of-senate-bill-2424-state-authority-to-enforce-our-border/",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "passage": "SB 2424 will allow Texas to take matters into our own hands and make illegal entry into Texas a state crime. This bill makes it abundantly clear to all who enter illegally that Texas is serious about enforcing our border.",
+      "note": "Statement on the Senate passing SB 2424, a state crime for entering Texas illegally. No mention of asylum.",
+      "subjects": [
+        "state crime for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:31:11.041Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eb186a1ef3a7f98650726f039b9f258cbe0a7788634c3a45414aa61d2d6bd835",
+      "kind": "own-words",
+      "url": "https://www.ltgov.texas.gov/2021/06/14/lt-gov-dan-patrick-statement-in-support-of-building-border-wall",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "Although we know this is a federal responsibility, I made sure that the new state budget increased our already substantial commitment to border security to $1.2 billion, and as Lt. Governor and co-chair of the Legislative Budget Board, I have told Gov. Abbott he has my 100% support to move forward. I will do whatever it takes to ensure Texas has the funding to continue to build the border wall.",
+      "note": "Statement backing state funding for a border wall. Nothing on asylum.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:31:11.041Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -341,6 +402,34 @@
       ],
       "found": 5,
       "at": "2026-10-31T17:24:30.106Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "stopping claims at the border",
+        "asylum bar for illegal crossing",
+        "state crime for illegal entry",
+        "border wall",
+        "return of illegal crossers to the border"
+      ],
+      "places": [
+        "On the Record (1 meeting, a podcast with the Senate candidate; nothing on asylum or the border policy in the transcript)",
+        "search 1 \"Dan Patrick\" Texas asylum: returned general immigration coverage, no asylum statement by him",
+        "search 2 Remain in Mexico: returned a fact-check and a news story on him backing the policy; the story only paraphrases him, no usable direct sentence",
+        "search 3 Title 42: returned news stories on him opposing the end of Title 42; those pages paraphrase him, and the Daily Caller story page returned a not-found page (blocked: https://dailycaller.com/2024/03/01/dan-patrick-rips-joe-biden-border-guidance-texas-plans)",
+        "search 4 border bill asylum 2024: returned his office statements on SB 2424 and SB 4 (read two) and news on the 2023 bills",
+        "search 5 immigration issues border: returned his office statements and news interviews; read the wall statement",
+        "search 6 official site asylum border: the site search returned only news and advocacy pages, nothing on his own site using the word asylum",
+        "the Lieutenant Governor's official site (https://www.ltgov.texas.gov), statements on SB 2424, SB 4 and the border wall read",
+        "Fox News pages on Remain in Mexico and Title 42 read: summaries of his TV interviews, no direct sentence on who may ask for asylum",
+        "not reviewed: https://www.foxnews.com/video/6308786141112 (video)",
+        "not reviewed: Ballotpedia and the Texas legislature bill pages (SB 4 and SB 2424 are authored by other senators; he issued statements only)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T19:31:11.041Z",
       "by": "source-collector"
     }
   ]

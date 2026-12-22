@@ -888,6 +888,62 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "ebf99426e431875ca133277ac82456246a77703ad547d5fb72d529864272d753",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-586-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-09",
+      "note": "co sponsor of US-HR-586-2019 (cosponsor 2019-05-09): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
+        }
+      }
+    },
+    {
+      "id": "c5864615b6e2b04ab119c30ddc177aadc040262a3521e76fe67a64dde4b62f40",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/709",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-709-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-15",
+      "note": "co sponsor of US-HR-709-2021 (cosponsor 2022-02-15): HR 709 (117th Congress): Border Crisis Prevention Act of 2021.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Lets people be sent to a safe third country without an agreement with that country",
+        "Permanently bars immigration benefits for people who knowingly file frivolous asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr709ih.txt",
+          "sha256": "5d32c5839f9c4b3c0ce84f9d2d894961ed8f16cfbff012cb46d89bd7b8d011e9"
+        }
+      }
     }
   ],
   "searches": []

@@ -163,6 +163,193 @@
           "sha256": "01e71824e8991c247f827837d8852968be726f4c2b3d843bf11bbb3a396d8f75"
         }
       }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "0d2b7d1d0e704e25db54533282effed79720db304fe8dc863fb8dabeced23094",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4036",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4036-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-04-07",
+      "note": "prime sponsor of US-S-4036-2022 (introduced 2022-04-07): S 4036 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entries in place until at least 60 days after Congress is notified that the emergency has ended",
+        "Delays the end of the suspension further if the required plan is late"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4036is.txt",
+          "sha256": "bb9046444fa658281401d4c1c43d314c5d80248883fc342216970a24ae6c63c7"
+        }
+      }
+    },
+    {
+      "id": "5df821e58cd7b3c3677e2b0720ea80b8b448ab4b4d92f8489af8473c3df3a003",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/208",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-208-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-01",
+      "note": "prime sponsor of US-S-208-2023 (introduced 2023-02-01): S 208 (118th Congress): Public Health and Border Security Act of 2023.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entry in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s208is.txt",
+          "sha256": "803644073b9c08347697449ba4d8721b5bcefb7e72526ffaf325f5e568d0d5b6"
+        }
+      }
+    },
+    {
+      "id": "394b6280f01ad39e2932ebfcffbc786fdff1d40a7d61ac368f2d304914cbeccc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2192",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-2192-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-12-05",
+      "note": "co sponsor of US-S-2192-2017 (cosponsor 2017-12-05): S 2192 (115th Congress): SECURE Act of 2017.",
+      "subjects": [
+        "Creates a fast-track process for unaccompanied children, with removal without a further hearing if they fail a credible fear screening",
+        "Shortens the asylum filing deadline to six months after arrival"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar; operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:23:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s2192pcs.xml",
+          "sha256": "2ac2a5b4e4ea6a58ad038db578b6c4f07647086a22a3febfcdb146c8ee17d7ef"
+        }
+      }
+    },
+    {
+      "id": "91ee250eb0ab7505c858eee6f699a502a67d9f7dbe11089a35044c387883a595",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1757",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1757-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-10-04",
+      "note": "co sponsor of US-S-1757-2017 (cosponsor 2017-10-04): S 1757 (115th Congress): Building America's Trust Act.",
+      "subjects": [
+        "Creates a fast-track process for unaccompanied children, who are removed without further hearing unless they claim asylum or fear",
+        "Removes children who fail a credible fear interview without a further hearing, subject to a prompt judge review on request",
+        "Bars asylum for people tied to criminal gangs"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar; operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:23:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s1757pcs.xml",
+          "sha256": "d77ea26fa8c01745cc9dbef8c134f4eafc05b1dd99f1fd20265f81f88f5f04e3"
+        }
+      }
+    },
+    {
+      "id": "f1043efaf730f392501fa833ad9589256339a8c1522a8a71f6b2ebfc9d8341b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/5350",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-5350-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-12-21",
+      "note": "prime sponsor of US-S-5350-2022 (introduced 2022-12-21): S 5350 (117th Congress): Transit Ban Act of 2022.",
+      "subjects": [
+        "Bars asylum for people who crossed another country on the way to the southern land border, unless they sought and were denied protection there or meet another exception",
+        "Screens barred people under a reasonable fear standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s5350is.xml",
+          "sha256": "40fc6e51c360ac59375ef70f6a7f6c8e5d0327c5eb5b59c3b1d12175d6b163f5"
+        }
+      }
     }
   ],
   "searches": []

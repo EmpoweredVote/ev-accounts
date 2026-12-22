@@ -1024,6 +1024,192 @@
           "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
         }
       }
+    },
+    {
+      "id": "e32f88931a00ef5d84dc28747c9e8edc2ae57e257c86c5a64df60f232fb2f746",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7458",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7458-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-10",
+      "note": "co sponsor of US-HR-7458-2022 (cosponsor 2022-05-10): HR 7458 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health suspension of entries in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7458ih.txt",
+          "sha256": "521c58ce208bc786472b28cfd418d11876731553fb810f99d78cdaa1f9f3cf13"
+        }
+      }
+    },
+    {
+      "id": "72a648c4aec91133078041794f7d8d815bef55e99081e141ad42c31de67345cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7372",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7372-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-29",
+      "note": "co sponsor of US-HR-7372-2024 (cosponsor 2024-02-29): HR 7372 (118th Congress): Defending Borders, Defending Democracies Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing",
+        "Lets the Secretary suspend entry of covered aliens at a land or maritime border",
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7372ih.xml",
+          "sha256": "0c3135ddab332604cb0fdb2040e117076fce5ae766c02dda16b43dbe3a0b2793"
+        }
+      }
+    },
+    {
+      "id": "5787350267a07ae2e1809300cceb497768b5b1d06d02fc36a04028ecc654b5b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5672",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5672-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-23",
+      "note": "co sponsor of US-HR-5672-2023 (cosponsor 2023-09-23): HR 5672 (118th Congress): Bipartisan Keep America Open Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5672ih.xml",
+          "sha256": "8318973ec6f2e614282eca2bf5fdbb248d94956862ffc0246aa3c2b72b59f20b"
+        }
+      }
+    },
+    {
+      "id": "0e8dfef2fc4dd5fa80a21ff079a143d49a5a3de067d455b7b4f5b76713861750",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "note": "Voted no on passage of H.R. 2, the border security bill that included asylum limits, per the House clerk's roll call.",
+      "subjects": [
+        "asylum limits in a border bill",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:53.237Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f9d4dab1768f615c28d8c657652bad2fb199754e7fabdd3841f703ae7058ded9",
+      "kind": "record",
+      "url": "https://golden.house.gov/media/press-releases/bipartisan-group-renews-call-on-biden-administration-to-leave-title-42-in-place-bring-golden-s-bill-up-for-a-vote",
+      "date": "2022-04",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "Joined bipartisan letter urging the administration to postpone ending Title 42 and to bring the Public Health and Border Security Act of 2022 to a vote",
+      "note": "A release from another member's office says he was one of the members who joined a letter asking the administration to postpone ending Title 42 border restrictions until a plan was in place, and to bring a bill delaying the end to a vote.",
+      "subjects": [
+        "pausing asylum claims at the border (Title 42)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:53.237Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d718ab9949baf721966b5bb1aa14b2a0629574c71bda00086d3791ab42a1176f",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/democrat-urges-us-energy-independence-border-security-this-is-about-common-sense",
+      "date": "2022-05-02",
+      "date_precision": "day",
+      "passage": "Support our veterans and make sure we take care of them and their backs as they should, and Title 42, make sure we have a comprehensive plan in place to deal with influx and make sure we keep law enforcement safe and people, our families safe.",
+      "note": "Quoted by a news outlet from a TV interview. He asks for a comprehensive plan to handle the influx of migrants around Title 42.",
+      "subjects": [
+        "pausing asylum claims at the border (Title 42)"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:53.237Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "12687ce73b39938c0b02b2fac6d14aad1c48a1cae3e32d838a5279ad1c5bf839",
+      "kind": "own-words",
+      "url": "https://gottheimer.house.gov/posts/gottheimer-joins-resolution-condemning-child-family-separation-at-the-border",
+      "date": "2018-06-19",
+      "date_precision": "day",
+      "passage": "We should be upholding our American values by pursuing a common sense solution to keep families together, protecting our borders, and fixing a broken system.",
+      "note": "Statement in his name on a resolution against separating children from parents at the border; he says to protect borders and fix the system. No asylum terms.",
+      "subjects": [
+        "general border security",
+        "family separation"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:53.237Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "498159a934c87eb30e8554cb31540da2bedf76b02c2f10e798dd91ae914694d0",
+      "kind": "own-words",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-announces-ice-standards-act-for-clear-commonsense-guardrails-for-homeland-security",
+      "date": "2026-01-28",
+      "date_precision": "day",
+      "passage": "I believe that you can have tough borders, keep the gang members, terrorists, and other criminals out — and still live up to our values, offering the promise of our democracy to newcomers looking to achieve that same American dream our families did – to breathe free.",
+      "note": "From remarks on his ICE Standards Act. He pairs tough borders with welcoming newcomers; no asylum process terms.",
+      "subjects": [
+        "general border security",
+        "general support for legal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:53.237Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1074,6 +1260,41 @@
       "found": 2,
       "at": "2026-10-27T21:55:55.023Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "Title 42 asylum pause",
+        "asylum bar for illegal crossing",
+        "border security bill",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "scope: the official site's Dec 21, 2026 releases name him as the sitting U.S. Representative for NJ-5",
+        "On the Record (0 meetings found for him)",
+        "search 1 \"Josh Gottheimer\" asylum: returned scorecards, his Holocaust-refugee medal release, the ICE detention visit, and Laken Riley Act coverage; no asylum-terms sentence from him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only a March 2022 hearing roster listing him as a member; no statement from him",
+        "search 3 Title 42 border: found the Title 42 postponement letter release and a May 2022 TV interview; also lists an April 2022 hearing roster",
+        "search 4 border bill asylum 2024: no 2024 border bill of his; scorecards and Congressional Record roll lists only",
+        "search 5 immigration issues border: found his official-site releases (2018 family separation resolution, 2026 ICE Standards Act) and a 2022 TV interview",
+        "search 6 official site only (asylum border): no pages from his own site returned",
+        "his official site (https://gottheimer.house.gov): read the 2018 family separation release and the Jan 2026 ICE Standards Act release; the Delaney Hall visit release had nothing on asylum or the border",
+        "House clerk roll call 209 of 2023 (https://clerk.house.gov/evs/2023/roll209.xml): H.R. 2 passage vote",
+        "https://golden.house.gov and https://problemsolverscaucus.house.gov releases on the Title 42 letter: read",
+        "https://www.foxnews.com/media/democrat-urges-us-energy-independence-border-security-this-is-about-common-sense: read",
+        "blocked: https://newjerseymonitor.com/2025/01/09/governor-hopefuls-take-easy-political-aim-at-house-dems-not-voting-on-immigration-bill/ (403)",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions (403)",
+        "blocked: https://ballotpedia.org/Josh_Gottheimer (returned empty page)",
+        "not reviewed: the other Laken Riley Act news stories (leads only; bill is about detention of people charged with theft, not asylum terms)",
+        "not reviewed: ontheissues.org and votesmart pages (leads only)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T19:21:53.237Z",
+      "by": "source-collector"
     }
   ]
 }

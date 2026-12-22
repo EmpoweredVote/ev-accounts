@@ -648,6 +648,160 @@
         "fetched_at": "2026-10-31T00:44:53.270Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "db2b13d56383984618a34b4c6af58273d7c7cedc73beedfa1c2811d6bc5776cc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-11",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-11): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "832fc494a1e3e09d65202a5f8232ca530e4ffcb270652f54e3eb519957ed4a0d",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/article/murkowski-opinion-the-senate-failed-on-the-border-we-cant-follow-up-by-failing-our-allies",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "passage": "The Border Act would have fundamentally shifted our approach to illegal immigrants from “catch and release” to “detain and deport” by requiring a higher standard for asylum and an expedited process for removal.",
+      "note": "In her own op-ed she describes the failed border bill as raising the asylum standard and speeding removal, and says she voted to advance it.",
+      "subjects": [
+        "stricter asylum standard",
+        "expedited removal",
+        "border security legislation"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:19:59.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f22da1f210c24dcb9758785de3f9fe5edf5a7ee8e3115f91dab0d575f975dcd5",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/release/murkowski-votes-to-debate-legislation-to-address-border-crisis-provide-aid-for-us-allies",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "passage": "“The southern border is in crisis, which is why I voted to proceed to consideration of a measure that is clearly imperfect but that is what an amendment process allows for – a path to improve a negotiated product.",
+      "note": "Her statement explaining her vote to start debate on the border and allies bill; she calls the measure imperfect and wants amendments.",
+      "subjects": [
+        "border security legislation"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:19:59.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fe778e895e01428b3685d0bed2340957255381b2c682b26659a38910372d4c25",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/release/murkowski-statement-on-family-separation",
+      "date": "2018-06-18",
+      "date_precision": "day",
+      "passage": "I am troubled that those seeking asylum are being turned away before they even have the opportunity to file their papers.",
+      "note": "In a statement on family separation she objects to asylum seekers being turned away at the border before they can file.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:19:59.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fdb23fb2d2f313d8fbe4ff3e6540ba0601ce0f92d7243defe9967d823c73bded",
+      "kind": "own-words",
+      "url": "https://www.adn.com/politics/2018/06/20/murkowski-sullivan-support-plans-to-end-separation-of-families-at-the-border/",
+      "date": "2018-06-20",
+      "date_precision": "day",
+      "passage": "Those claiming asylum are not criminals and should not be treated as if they were,",
+      "note": "Alaska news outlet quotes her emailed statement saying asylum claimants should not be treated as criminals.",
+      "subjects": [
+        "right to asylum",
+        "letting people ask for asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:19:59.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5b7a715538bdd95024ea4bc20ae78d36d519a563dfbcab838d6b47020c211503",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/release/murkowski-sullivan-respond-to-russian-nationals_requesting-asylum-on-st-lawrence-island-",
+      "date": "2022-10-06",
+      "date_precision": "day",
+      "passage": "Only local officials and state law enforcement had the capability to immediately respond to the asylum seekers, while Customs and Border Protection had to dispatch a Coast Guard aircraft from over 750 miles away to get on scene,",
+      "note": "Her statement on two Russians who landed in Alaska and asked for asylum; she criticizes the speed of the federal response and calls for a stronger Arctic security posture.",
+      "subjects": [
+        "agents at the border",
+        "asylum seekers arriving in Alaska"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:19:59.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ca04a2752401a2a87c5d68f84edccadb298a0358142af81eafc342a4523a439d",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.htm",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4361-2024",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to S. 4361",
+      "note": "She voted yes on the motion to start debate on S. 4361, the border security and fentanyl emergency funding bill; the motion was rejected.",
+      "subjects": [
+        "border security legislation",
+        "stricter asylum standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:19:59.252Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -729,6 +883,38 @@
       ],
       "found": 7,
       "at": "2026-10-31T00:44:53.270Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum standard",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border security funding",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"Lisa Murkowski\" asylum': returned her 2018 family separation statement, her 2022 release on Russian asylum seekers on St. Lawrence Island, and Afghan protections coverage",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming her",
+        "search 3 Title 42 border: only her February 2024 release on the border bill vote; no Title 42 mention",
+        "search 4 border bill asylum 2024: her February 2024 op-ed and release, and news on the May 2024 vote",
+        "search 5 immigration issues border: her releases from 2018 to 2025 and her op-ed; no separate campaign issue page found",
+        "search 6 official site asylum border: her op-ed, releases and a 2025 letter on unaccompanied children",
+        "her official Senate site (op-ed, 4 releases fetched)",
+        "senate.gov roll call 118th Congress 2nd session vote 182",
+        "bill text S.4361 via the saved bill-text store",
+        "Ballotpedia: fetch returned nothing usable (blocked or empty)",
+        "congress.gov: not fetched; used senate.gov roll call instead",
+        "https://www.murkowski.senate.gov/press/release/murkowski-engages-with-dhs-secretary-noem-on-temporary-protected-status: read, about parole and temporary protected status, nothing on asylum terms"
+      ],
+      "found": 6,
+      "at": "2026-12-22T19:19:59.252Z",
       "by": "source-collector"
     }
   ]

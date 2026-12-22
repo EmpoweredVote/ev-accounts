@@ -718,7 +718,179 @@
           "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
         }
       }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "a6fd4658118da96da0887ab41dee569c29705975f2dacb0e6ed10c1e61e01444",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-22",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-22): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
+    },
+    {
+      "id": "a6adf64018d23925aae2604c20d6eaa8e771001dc32ec0779a265b67acdeddf5",
+      "kind": "own-words",
+      "url": "https://harder.house.gov/media/press-releases/harder-leads-bipartisan-fact-finding-mission-infamous-border-detention",
+      "date": "2019-08-14",
+      "date_precision": "day",
+      "passage": "It's time for a real bipartisan solution that fixes our broken immigration system and guarantees humane conditions for families at the border.",
+      "note": "Press release after his trip to Texas border facilities where asylum-seekers were held; he calls for humane conditions and a bipartisan fix, with no terms for who may ask for asylum.",
+      "subjects": [
+        "general support for fixing the system",
+        "humane treatment at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:33.694Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e2f66b9a6bf7e362548fd4503f266c0f662e347123bd155be9138bcf29f52673",
+      "kind": "own-words",
+      "url": "https://fitzpatrick.house.gov/2019/8/fitzpatrick-harder-statement-southern-border-trip",
+      "date": "2019-08",
+      "date_precision": "month",
+      "passage": "As Americans, we prioritize our national security, as do we upholding the humanitarian standards aligned with our democratic values.",
+      "note": "Joint statement with a House colleague after the border trip, balancing national security and humanitarian standards.",
+      "subjects": [
+        "border security and humanitarian standards"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:33.694Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "10f5467ac263407a396470d2ec0cfb0f6a2797f44cd1ee6a494a602fe0e97392",
+      "kind": "own-words",
+      "url": "https://www.escalontimes.com/opinion/immigration-system-needs-be-fixed",
+      "date": "2019-07-31",
+      "date_precision": "day",
+      "passage": "Our border is overwhelmed with people and our border security is outdated and can't keep up.",
+      "note": "Op-ed by Harder calling for comprehensive reform and a strong, smart border security strategy; no asylum terms.",
+      "subjects": [
+        "border security",
+        "border agents and technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:33.694Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fdc9e15e6470bb463c69d6bfddd7f62d651f1e0712a6e44a70205149a24edfe5",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, H.R. 2 Secure the Border Act",
+      "note": "House roll call 209: Harder voted no on passage of H.R. 2, Secure the Border Act, whose text covers asylum, including credible fear interviews and a safe third country rule (checked in the saved bill text).",
+      "subjects": [
+        "asylum restrictions",
+        "stricter asylum interview",
+        "asylum fee",
+        "refusing asylum after passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:21:33.694Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims",
+        "border wall, agents or troops",
+        "legal ways to ask for asylum",
+        "support for right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (\"Josh Harder\" asylum): returned his 2019 border-trip press release and a child-shelter letter; no statement on who may ask for asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing connecting him to the policy",
+        "search 3 (Title 42 border): nothing on the subject for him",
+        "search 4 (border bill asylum 2024): only a 2024 news story saying he voted for the Laken Riley Act (not an asylum rule, not saved) and roll-call name lists",
+        "search 5 (immigration issues border): his official ICE-oversight press releases, the 2019 border trip, and his 2019 op-ed; recent items are about ICE conduct, not asylum terms",
+        "search 6 (official site only): returned no pages from his own site; searched the site directly instead",
+        "official site: https://harder.house.gov/issues/immigration read (border security and Dreamers; no asylum terms, undated page so not saved); press release on 2019 border trip read; press release list searched for asylum, nothing closer",
+        "Clerk of the House roll calls 2023 (H.R. 2) read; congress.gov sponsorship pages not opened (on-file cosponsorships already collected)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Josh_Harder (403)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/179326/josh-harder/40/immigration (JavaScript wall)",
+        "Los Angeles Times story via Yahoo read: no direct Harder quote on asylum, not saved"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:21:33.694Z",
+      "by": "source-collector"
+    }
+  ]
 }

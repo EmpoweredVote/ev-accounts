@@ -1,0 +1,96 @@
+{
+  "id": "US-HR-8119-2022",
+  "scope": "federal",
+  "title": "HR 8119 (117th Congress): Asylum Claims Improvement Act of 2022",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/house-bill/8119",
+    "https://www.govinfo.gov/content/pkg/BILLS-117hr8119ih/html/BILLS-117hr8119ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Asylum Claims Improvement Act of \n2022''.\nSEC. 2. MENTAL HEALTH CONSIDERATION.\n (a) Asylum.--Section 208(b) of the Immigration and Nationality Act \n(8 U.S.C. 1158(b)) is amended by adding at the end the following:\n ``(4) For purposes of the consideration of a claim of \n asylum by an alien under this subsection, the mental health of \n the alien may not be taken into account.''.\n (b) Withholding of Removal.--Section 241(b)(3) of the Immigration \nand Nationality Act (8 U.S.C. 1231(b)(3)) is amended by adding at the \nend the following:\n ``(D) For purposes of a determination under this \n paragraph, the mental health of the alien may not be \n taken into account.''.",
+  "sponsors": [
+    {
+      "name": "Troy Nehls",
+      "politician_id": "a0bc977b-71c6-4973-9082-3cc009445a02",
+      "role": "prime",
+      "version": "introduced 2022-06-16"
+    },
+    {
+      "name": "Jefferson Van Drew",
+      "politician_id": "ac328544-b0d7-4714-8487-e2467f9713e8",
+      "role": "co",
+      "version": "cosponsor 2022-06-16"
+    },
+    {
+      "name": "Brian Babin",
+      "politician_id": "c4ad307f-b38a-409c-8190-8dedad609d88",
+      "role": "co",
+      "version": "cosponsor 2022-06-16"
+    },
+    {
+      "name": "Thomas P. Tiffany",
+      "politician_id": "a8f96324-50ac-4fa1-b57b-47a998306fe8",
+      "role": "co",
+      "version": "cosponsor 2022-06-16"
+    },
+    {
+      "name": "Ronny Jackson",
+      "politician_id": "184670b8-6647-4f84-a5fb-f2a9cfae3f5a",
+      "role": "co",
+      "version": "cosponsor 2022-06-16"
+    },
+    {
+      "name": "Randy Weber",
+      "politician_id": "d5b43e69-b0df-44d5-83ba-a4baca56dd3b",
+      "role": "co",
+      "version": "cosponsor 2022-06-16"
+    },
+    {
+      "name": "Lauren Boebert",
+      "politician_id": "58c25b43-0ed1-4636-8213-b89a90f7f6a2",
+      "role": "co",
+      "version": "cosponsor 2022-06-16"
+    },
+    {
+      "name": "Louie Gohmert",
+      "role": "co",
+      "version": "cosponsor 2022-06-16"
+    },
+    {
+      "name": "Byron Donalds",
+      "politician_id": "13972902-fa8a-4ebc-91f6-b451db77c7d1",
+      "role": "co",
+      "version": "cosponsor 2022-06-17"
+    },
+    {
+      "name": "Madison Cawthorn",
+      "role": "co",
+      "version": "cosponsor 2022-06-17"
+    },
+    {
+      "name": "Ralph Norman",
+      "politician_id": "1d7c7221-54de-4b0d-92df-6c4290fe39e1",
+      "role": "co",
+      "version": "cosponsor 2022-06-17"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:08.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8119ih.txt",
+      "sha256": "8b15a9165343fe03f411ab8c3ab4c3eba901e13103f7b6bac88803da3d715b1a"
+    }
+  }
+}

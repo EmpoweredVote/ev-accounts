@@ -969,7 +969,249 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "069e1a7838762516ae09ebf594935493158be2eb8575d0cf61b45d03ee1b261f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-01",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-11-01): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "6694ed032b521dd43e7853f5200b5eef2bce56f848436938fbbb0ac86cb407d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-19",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-01-19): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
+        }
+      }
+    },
+    {
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
+        }
+      }
+    },
+    {
+      "id": "90cd7e46a7558e81221adb1080ce939e92e92953bb1cfc46fbcd603cbd273e9c",
+      "kind": "own-words",
+      "url": "https://thompson.house.gov/media-center/press-releases/thompson-statement-biden-border-crisis",
+      "date": "2021-03-17",
+      "date_precision": "day",
+      "passage": "The Administration, through executive order, has chosen to terminate the Migrant Protection Protocols, axe asylum agreements, and promote ‘catch and release.'  The Administration is directly responsible for these policy changes and they must take responsibility. I support smart, safe, and effective immigration reform, but this crisis requires decisive leadership and an acknowledgment that existing border policies were an effective deterrent.",
+      "note": "Official statement criticising the end of the Migrant Protection Protocols (waiting in Mexico) and of asylum agreements with other countries, and saying the earlier border policies deterred crossings.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum agreements with other countries",
+        "catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:17.315Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90c216c2e83650e5759c153662b34e4fc5e21dad2fa4911f4621f52ac9303a5c",
+      "kind": "own-words",
+      "url": "https://thompson.house.gov/media-center/press-releases/thompson-statement-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We have a clear emergency at our southern border. Illegal drugs and unaccompanied minors are pouring over the border, creating unmanageable chaos, and preventing legitimate asylum seekers from having their cases heard.",
+      "note": "Official statement after House passage of H.R. 2; says border chaos keeps legitimate asylum seekers from having their cases heard, and that the bill aims to regain control of a fair, humane immigration process.",
+      "subjects": [
+        "asylum cases heard",
+        "border emergency",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:17.315Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c80efde4a3cda604f45f15ad328e1d4f2bfabe322c5502da488d4d4991d2704c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "Voted yes on final passage of H.R. 2, the Secure the Border Act, per the Clerk's roll call; he also voted no on the motion to recommit (roll 208). His own statement the same day is saved separately.",
+      "subjects": [
+        "border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:17.315Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e3b4127c010aef4134ececdd90e421963d61311c0052e505dfac25ae598d77bd",
+      "kind": "own-words",
+      "url": "https://www.post-gazette.com/news/politics-nation/2024/01/05/thompson-biden-house-immigration-2024-election/stories/202401040139/",
+      "date": "2024-01-05",
+      "date_precision": "day",
+      "passage": "“It really is a crisis of epic proportions,” Mr. Thompson said.",
+      "note": "Quoted in a Post-Gazette story after visiting Eagle Pass, Texas; the same story says he prefers the House border bill to what Senate negotiators might produce and links the surge to Biden-era policy changes.",
+      "subjects": [
+        "border emergency",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:17.315Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c909931e650b7de2d1e6cf08ea88fe6009b8e696e389a8f7deefde1ed5eb41b6",
+      "kind": "own-words",
+      "url": "https://thompson.house.gov/media-center/in-the-news/valley-congressman-thompson-gets-first-hand-look-texas-mexico-border",
+      "date": "2024-01-05",
+      "date_precision": "day",
+      "passage": "“What I saw was the toll that this crisis was taking on border agents,” he said. “What I saw was the policies that worked from 2016-2020 and that were abandoned by the Biden administration, have led to this.",
+      "note": "Local news story on his official site quoting him after the January 2024 border visit; he points to border agents' strain and says earlier policies worked and were dropped.",
+      "subjects": [
+        "border agents",
+        "border policy 2016-2020"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:17.315Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "890ad11738baecdf620dc4f917157e51a4ce5e96efcd3f6165f0429592d95166",
+      "kind": "own-words",
+      "url": "https://www.timesobserver.com/news/local-news/2024/10/thompson-outlines-approach-to-immigration",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "\"Congress didn't provide any help on this,\" he said. \"THe border wall was working…. We know what works, the remain in Mexico policy.\"",
+      "note": "Quoted in a Times Observer interview calling for a return to the earlier administration's border policies; the reporter explains the policy as making people seeking asylum remain in Mexico while their case was decided.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:17.315Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum seekers",
+        "waiting in Mexico",
+        "ending waiting in Mexico",
+        "asylum agreements",
+        "border wall",
+        "border agents",
+        "House border bill vote",
+        "Title 42"
+      ],
+      "places": [
+        "On the Record (3 meetings, July, November and December 2026 floor days): nothing on the subject",
+        "search 1 \"Glenn Thompson\" asylum: only unrelated results (mental asylums, an immigration judge with another first name)",
+        "search 2 \"Glenn Thompson\" Remain in Mexico / MPP: results were about a different member with the same surname; nothing usable on its own, but a local newspaper interview found by search 5 covers it",
+        "search 3 \"Glenn Thompson\" Title 42 border: led to a local news story on the May 2023 House border bill (page returned 429/not found when fetched: not reviewed: https://www.erienewsnow.com/story/48900498/thompson-kelly-vote-with-house-republicans-to-pass-sweeping-immigration-legislation) and to his official-site pages on the January 2024 border visit; nothing on Title 42 itself",
+        "search 4 \"Glenn Thompson\" border bill asylum 2024: the January 2024 border-visit story; no 2024 asylum bill tied to him",
+        "search 5 \"Glenn Thompson\" immigration issues border: found his official-site statements (2021, 2023), the January 2024 border-visit stories, and an October 2024 local newspaper interview",
+        "search 6 site:gt.house.gov asylum border: nothing from that address; his official site is https://thompson.house.gov, re-searched with site:thompson.house.gov asylum border, which returned the 2021 statement and the 2024 border-visit page",
+        "official site https://thompson.house.gov: read the 2021 statement, the 2023 H.R. 2 statement and the January 2024 border-visit pages",
+        "Clerk of the House roll call 209 (May 11, 2023) read for the H.R. 2 vote",
+        "Pittsburgh Post-Gazette January 2024 story read",
+        "blocked: https://www.timesobserver.com/news/local-news/2024/10/thompson-outlines-approach-to-immigration (403 to the fetch tool; plain page read worked)",
+        "congress.gov: not opened; the three co-sponsorships on file were not re-collected",
+        "Ballotpedia: not opened, no new own-words found there to cite"
+      ],
+      "found": 6,
+      "at": "2026-12-22T19:27:17.315Z",
+      "by": "source-collector"
+    }
+  ]
 }

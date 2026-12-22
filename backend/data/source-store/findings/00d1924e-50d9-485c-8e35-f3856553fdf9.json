@@ -219,6 +219,91 @@
         "fetched_at": "2026-12-03T00:25:48.319Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "560d8d60e07cb267c8809cd0ea4f78d5f8bb95fdb2e24772d5e45088f3f03089",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-586-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-01-16",
+      "note": "prime sponsor of US-HR-586-2019 (introduced 2019-01-16): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
+        }
+      }
+    },
+    {
+      "id": "601bb99b5e2b2a4148ec9e934ea36615d5e700c6327a442e4290404fe8e59d0a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3360",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3360-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-19",
+      "note": "co sponsor of US-HR-3360-2019 (cosponsor 2019-06-19): HR 3360 (116th Congress): Asylum Reform and Border Protection Act of 2019.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Lets people be sent to a safe third country without an agreement with that country",
+        "Ends the special asylum exemption for unaccompanied children",
+        "Bars asylum claims based on gang membership, gang recruitment or general crime"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3360ih.txt",
+          "sha256": "8f3fb175074bf644233dc6ecc4507012709091a853e33dcb37522b07478b002d"
+        }
+      }
+    },
+    {
+      "id": "133ec932e318383cf7cee307f56570b3e195e1bd33d09b23aeb06a32c92d6789",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-18",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-01-18): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
+        }
+      }
     }
   ],
   "searches": [

@@ -328,6 +328,269 @@
         "fetched_at": "2026-12-03T00:46:41.713Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fc04fa08a820900169dbf64a580645b2d1b52a67149df48b29183a01774df84a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-213-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-SJRES-213-2026 (cosponsor 2026-09-14): SJRES 213 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:28:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119sjres213is.xml",
+          "sha256": "762dd26512185469cb163224ff880100605be4973179ada14c58ea1b7922cfba"
+        }
+      }
+    },
+    {
+      "id": "77d6dbab619a3a87218fa50bb1a3f8655c2296db5dda9b734df42fb6310a05cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/99",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-99-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-10",
+      "note": "co sponsor of US-SJRES-99-2026 (cosponsor 2025-12-10): SJRES 99 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services relating to \"Removal of the Automatic Extension of Employment Authorization Documents\".",
+      "subjects": [
+        "cancels a rule ending automatic work-permit extensions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:27:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119sjres99is.xml",
+          "sha256": "33fda666670a74e6cff7879792589d3018a2d56b04a2e1514560d6a2a352e75b"
+        }
+      }
+    },
+    {
+      "id": "091feefad27fe46277378dfb6ffc8ebb5ebbba0785f317701597f4e44042298b",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/newsroom/press-releases/padilla-statement-on-executive-action-banning-asylum",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "This asylum ban will fail to address the challenges at our border, just as it did under the Trump Administration. It will lead to people with legitimate asylum claims being prevented from seeking safety and returned to harm.",
+      "note": "Statement in his name on the June 2024 executive action that effectively stopped asylum requests at the southern border; he opposes it.",
+      "subjects": [
+        "pausing asylum claims at the border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "162dc8cc62107246d1cf7dad7dcec329a46b54d3f88afd3d554f98199591de1f",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2024/06/06/nx-s1-4993900/some-democrats-say-bidens-ban-on-most-asylum-seekers-goes-to-far",
+      "date": "2024-06-06",
+      "date_precision": "day",
+      "passage": "Just to pick an arbitrary number and say the border's going to close after, you know, 2,500 people may show up in a particular day just violates, from a human rights perspective, the asylum-seeker who is next in line.",
+      "note": "Radio interview transcript (NPR). He objects to closing the border to asylum after a daily number of arrivals.",
+      "subjects": [
+        "pausing asylum claims at the border",
+        "daily cap on asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e56e25e175c1560188fb9d8924869e97a86983fce4feed31e57b10eb2220503b",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2024/06/06/nx-s1-4993900/some-democrats-say-bidens-ban-on-most-asylum-seekers-goes-to-far",
+      "date": "2024-06-06",
+      "date_precision": "day",
+      "passage": "What we should be doing, to reduce the wait time between people requesting asylum and their final determination, is hiring more immigration judges, more hearing officers, building the capacity of that system...",
+      "note": "In the same NPR interview he says the answer to long waits is more judges and hearing officers; he follows with: \"So that people will get their answer in a matter of weeks, not years.\"",
+      "subjects": [
+        "faster asylum decisions",
+        "more immigration judges"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "089695957ad8ac24d55197456632955cabe9ec64e6bf007770ccb4d799ed44dd",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/newsroom/press-releases/padilla-statement-on-senate-national-security-supplemental-agreement",
+      "date": "2024-02-04",
+      "date_precision": "day",
+      "passage": "It is in conflict with our international treaties and obligations to provide people with the opportunity to seek asylum.",
+      "note": "Statement in his name on the Senate border and foreign aid agreement; he says it conflicts with obligations to let people seek asylum and says he will not dismantle the asylum system for it.",
+      "subjects": [
+        "asylum changes in the 2024 border bill",
+        "general support for the right to asylum",
+        "pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5feebc07808bbb74ac9bcf30521c04156600142f2c99e3af05a23145b7e3d219",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=79848",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "Padilla condemned the immigration bill’s failure to address the root causes of migration, extreme restrictions on asylum, and enforcement-only provisions that would only exacerbate the challenges at the southern border.",
+      "note": "Senate office release summarizing his floor remarks before the May 2024 border bill vote; written by his office about his remarks, not a direct quote.",
+      "subjects": [
+        "asylum changes in the 2024 border bill",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "412881bf4899e26d9f98b5ad1299c8b1f70eedde01723164e41f9e99d53f9724",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=70794",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "passage": "Today’s Supreme Court decision correctly acknowledges the Biden administration’s authority to end the unlawful and cruel ‘Remain in Mexico’ program. For more than three years, this horrifying policy has denied asylum seekers their right to due process and subjected them to crimes like rape, kidnapping, and torture in northern Mexican border cities while they await their court hearings.",
+      "note": "Statement in his name; he opposes making asylum seekers wait in Mexico and urges ending it, and calls for lawful processing of asylum seekers at the border.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "73aff4272ab00c44b295c0226dcd282524229fe2677129c918c9e68b5e4fd3ca",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/newsroom/press-releases/padilla-schumer-statement-on-ending-title-42",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "It’s long overdue for Title 42 to end. Title 42 is a public health regulation that should never have been used as a border enforcement policy, and its misguided implementation put countless people in danger and wreaked havoc on our asylum system that desperately needs repair.",
+      "note": "Joint statement in his name backing the end of Title 42 expulsions and calling for an orderly, humane system to process asylum seekers.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "687bc41d4596bb461d88745fd07c325aa24e7a3e5b778009099081d1d9b60965",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=73384",
+      "date": "2023-01-05",
+      "date_precision": "day",
+      "passage": "We are also concerned about the Administration’s new transit ban regulation that will disregard our obligations under international law by banning families from seeking asylum at the border, likely separating families and stranding migrants fleeing persecution and torture in countries unable to protect them.",
+      "note": "Joint statement with three other senators opposing the transit ban (asylum refused to those who passed through another country) and the extension of Title 42.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ff6cc9ec711882bfd22bd9ba80c443fb5c27381e39547a27bebc74760f66c17",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/newsroom/press-releases/padilla-menendez-barragan-espaillat-call-on-biden-administration-to-immediately-halt-credible-fear-interviews-at-cbp-facilities-given-due-process-concerns",
+      "date": "2023-08-01",
+      "date_precision": "day",
+      "passage": "We write today to urge you to immediately halt the practice of subjecting individuals to fear screenings while in Customs and Border Protection (CBP) custody.",
+      "note": "Letter he co-led, signed by 66 members of Congress, asking DHS and DOJ to stop first asylum fear interviews held in border agency custody within about a day of arrival, citing due process and lack of lawyers.",
+      "subjects": [
+        "stricter asylum interview",
+        "credible fear interview in border custody"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0c47ae1382d5199f15979bb74d2fc5a2b2312878a8adefb59dd53637c94addc0",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=87699",
+      "date": "2026-03-24",
+      "date_precision": "day",
+      "passage": "President Trump’s inhumane policy of turning away potential asylum seekers before they even have a chance to ask for protection is both unlawful and betrays our longstanding commitment as a nation to protect those fleeing persecution.",
+      "note": "Statement in his name after Supreme Court arguments in Noem v. Al Otro Lado on turning people away at official crossings; he co-led an amicus brief saying only Congress can change asylum law.",
+      "subjects": [
+        "turning people away at official crossings",
+        "stopping asylum claims at the border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:03.425Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -352,6 +615,38 @@
       ],
       "found": 9,
       "at": "2026-12-03T00:46:41.713Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview / credible fear in border custody",
+        "waiting in Mexico",
+        "asylum bar for transit through another country",
+        "pausing asylum at the border / daily cap",
+        "turning people away at official crossings (metering)",
+        "faster asylum decisions",
+        "general support for the right to asylum",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Alex Padilla\" asylum: returned many Senate office releases and news items; opened several",
+        "search 2 Remain in Mexico / MPP: returned Senate office releases from 2021-2022 and a joint letter; opened the June 2022 statement",
+        "search 3 Title 42 border: returned Senate office releases and news from 2022-2023; opened the April 2022 statement and the January 2023 joint statement",
+        "search 4 border bill asylum 2024: returned Senate office releases, floor remarks, Congressional Record and news; opened the February 2024 and May 2024 releases",
+        "search 5 immigration issues border: returned Senate office releases and news profiles; nothing new beyond pages already opened",
+        "search 6 site:padilla.senate.gov asylum border: returned Senate office releases; opened the June 2024 and March 2026 ones",
+        "official Senate site: read press releases above; the immigration issues page itself has nothing on asylum",
+        "NPR interview June 2024: read the transcript",
+        "blocked: https://ballotpedia.org/Alex_Padilla (returned nothing usable)",
+        "blocked: https://www.congress.gov/member/alex-padilla/P000145 (403); the two co-sponsorships on file were not re-collected",
+        "not reviewed: floor-remarks video https://www.padilla.senate.gov/?p=79848 (video; release text read)"
+      ],
+      "found": 10,
+      "at": "2026-12-22T19:24:03.425Z",
       "by": "source-collector"
     }
   ]

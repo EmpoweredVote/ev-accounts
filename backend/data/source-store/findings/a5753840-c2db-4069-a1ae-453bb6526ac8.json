@@ -710,6 +710,70 @@
         "fetched_at": "2026-10-30T23:51:58.353Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5b775576b9606c88673d2fe48f6b40f30b632baaebae1c123502d1ddec052fbb",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/884/HTML/88C4DAY05FINAL.HTM",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-4-2023",
+      "act": "yea",
+      "note": "Voted yes on final House passage of SB 4 (4th called session, Record 48, 83-61), which makes illegal entry into Texas by a non-citizen a state crime. The bill does not itself address asylum claims.",
+      "subjects": [
+        "state crime of illegal entry",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:29:37.760Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b1f8551620a1a6191a96ae7c71fe786a32f8242cda18d4fa23e217e9d6e29edc",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/HJRNL/884/HTML/88C4DAY05FINAL.HTM",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-3-2023",
+      "act": "yea",
+      "note": "Voted yes on House passage of SB 3 (4th called session, Record 37, 84-59), border security funding. Voted no on several amendments to SB 4 that would have narrowed it.",
+      "subjects": [
+        "border security funding",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:29:37.760Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b10cbf2910f23453c5cdac5d085ffc3e019f2603ae1431ba386382542e94a67",
+      "kind": "own-words",
+      "url": "https://www.house.texas.gov/pdfs/newsletters/89/2025-Newsletter-Legislative-Update.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "We once again balanced our budget, and kept it far under every strict measure required in our Texas Constitution, while meeting our obligations to fund our schools, roads and secure our border.",
+      "note": "Her 2025 session newsletter lists securing the border among state funding obligations. It says nothing about asylum.",
+      "subjects": [
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:29:37.760Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -760,6 +824,36 @@
       ],
       "found": 1,
       "at": "2026-10-30T23:51:58.353Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "state crime of illegal entry",
+        "border wall and border security funding"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 (name + asylum): returned nothing about this person (only an unrelated nurse with a similar name)",
+        "search 2 (name + Remain in Mexico / MPP): nothing about this person",
+        "search 3 (name + Title 42 border): nothing about this person",
+        "search 4 (name + border bill asylum 2024): nothing about this person; only federal bill coverage",
+        "search 5 (name + immigration issues border): confirmed Texas House District 89 member; led to her 2025 newsletter and the 2023 special-session record",
+        "search 6 (site search of her campaign site): returned nothing from the site; the campaign domain now redirects to a domain-sale page (blocked: https://www.candynoble.com)",
+        "Wikipedia: confirms Texas House District 89, term ended January 2027; reports she lost the 2026 general election; nothing on asylum",
+        "blocked: https://app.legiplex.com/profile/candy-noble-111/tx/legislatures/2023/88-4/legislation (403)",
+        "Texas House Journal 4th called session, 14 Nov 2023: read for her votes on SB 4 (illegal entry) and SB 3 (border security funding)",
+        "official House member newsletter 2025: read; border mention is general",
+        "nothing on the subject of asylum itself found anywhere"
+      ],
+      "found": 3,
+      "at": "2026-12-22T19:29:37.760Z",
       "by": "source-collector"
     }
   ]
