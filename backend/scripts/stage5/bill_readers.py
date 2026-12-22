@@ -4,7 +4,7 @@ by two separate Opus agents instead of stopping the run for Chris (stop 1). They
 
 usage: python3 -I scripts/stage5/bill_readers.py prompts   --profile <json> --table <bill-table-xx.json> --out <dir>
                                                            [--store <dir>] [--state xx] [--worktree <dir>]
-                                                           [--ds <dir>] [--dates <tsv>]
+                                                           [--ds <dir>] [--dates <tsv>] [--with-record]
        python3 -I scripts/stage5/bill_readers.py calibrate --truth <tsv> --dir <dir> (--profile <json> | --rungs <n>)
 
 prompts    for every bill still flagged in the table, writes <out>/<bill>/reader-1.md and reader-2.md from
@@ -78,6 +78,10 @@ settle     RETIRED (decision checker spec 2026-12-16 §4.5): exit 2, nothing wri
            Reader 2's prompt is reader 1's re-ordered: the bill before the rulings, the rulings reversed (stability).
            `prompts --leave-out <bill>` (the replay): only that bill, its own state section left out, a rulings line
            naming only it dropped, one naming it among others blanked; <out>/<bill>/leave-out.json says which.
+           --with-record, or "reader_record": true in the exam.json at or above --out (off by default; _reader_record.py,
+           templates/stage5-bill-reader-record.md): each reader also returns `record`, every change with every rule that
+           fits it, which one decides, the neighbouring rungs and the direction. Off: the prompts are byte for byte what
+           they were without the option. A bad record is reported (calibrate, `checker.py decide`), never a no-verdict.
 calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --profile (coder-config.json) or
            --rungs; neither given is exit 2. --truth is a TSV with the header `bill  chris_answer_value  chris_words`: Chris's past stop-1 answer on
            each bill, as one of the reader values, with his words beside it. For each truth bill it reads both reader
@@ -100,7 +104,7 @@ calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --
 import csv, glob, html, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import bill_table
+import bill_table, _reader_record as rr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = 'bill_readers.py prompts|settle|calibrate (see the file header)'
@@ -1490,6 +1494,7 @@ def prompts():
     gone = [b for b in flagged if b not in paths]
     if gone: die(f'{len(gone)} flagged bill(s) have no instrument file in {store}, e.g. {gone[0]}. Nothing written.')
     T = sp.template(sp.worktree(), TEMPLATE)
+    if rr.setting(out): T = rr.add(T, sp.template(sp.worktree(), rr.TEMPLATE))   # the reader's record: off by default
     made, skipped, faults, faults_warn, unlooked, held = {}, [], [], [], [], {}
     ds, dates = opt('--ds'), opt('--dates')
     try: statuses = prior_law_status(store)
@@ -1609,6 +1614,7 @@ def calibrate():
     if not any(os.path.isdir(where(r['bill'].strip())) for r in rows):
         die(f'no reader file found under {D}: no truth bill has a folder <dir>/<bill>/ or <dir>/<xx>/<bill>/')
     n, agree, settled, right, misses, held, ducked = len(rows), 0, 0, 0, [], [], 0
+    records = []
     for r in rows:
         b, v, w = r['bill'].strip(), r['chris_answer_value'].strip(), r['chris_words'].strip()
         ans, why = pair(where(b), b, rungs)
@@ -1616,6 +1622,7 @@ def calibrate():
             got = [read_answer(os.path.join(where(b), f'reader-{k}.json'), b, rungs)[0] for k in (1, 2)]
             shown = [g['answer'] if g else '-' for g in got]
             misses.append(f'miss {b}: NO VERDICT ({"; ".join(why)}); reader 1 {shown[0]}; reader 2 {shown[1]}; Chris {v} ("{w}")'); continue
+        records += rr.report(b, rr.faults(where(b), ans, rungs))
         a1, a2 = ans[0]['answer'], ans[1]['answer']
         if a1 in ABSTAIN or a2 in ABSTAIN:   # either abstains: settle holds the bill for Chris (bar of 2026-12-16)
             held.append(f'held {b}: ' + (f'both readers {a1}' if a1 == a2 else f'reader 1 {a1}, reader 2 {a2}') + f'; Chris {v} ("{w}")')
@@ -1637,6 +1644,7 @@ def calibrate():
           f'{rate(ducked, n)} of the examined bills held where Chris gave a reading (at most {MAX_DUCKED}%)')
     for h in held: print(h)
     for m in misses: print(m)
+    for r in records: print(r)   # only when the prompts asked for the record; it changes no count
     print(f'{len(misses)} miss(es). ' + (f'PASS: settled {settled} >= {MIN_EXAMINED}, both rates >= {BAR}%, held where Chris read <= {MAX_DUCKED}%.' if ok else
           f'NOT YET: needs settled >= {MIN_EXAMINED} (now {settled}), both rates >= {BAR}%, and held where Chris read <= {MAX_DUCKED}%. '
           'Stop 1 stays for this topic; file a step lesson on the reader prompt.'))

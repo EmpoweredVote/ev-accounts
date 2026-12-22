@@ -12874,6 +12874,232 @@ def a_shadow_seal_refuses_readers_of_another_generation(t):
     p = seal(); assert p.returncode == 0 and f'{len(bills)} sealed' in p.stdout, (p.stdout, p.stderr[-400:])
 
 
+# ---- the reader's record (an option, 2026-12-22, trail D130) and the reasoning records built from it ----
+
+RR_BILL, RR_WAIT, RR_ANY = 'XX-HB-2-2025', 'tp.s5-waiting-period', 'tp.s5-any-limit'
+RR_LINES = {RR_WAIT: 'A waiting period before a gun is delivered is rung 3.', RR_ANY: 'A new limit on buying a gun is rung 3.'}
+RR_QUOTE = 'The waiting period before a handgun is delivered is three days'
+
+
+def rr_module():
+    sys.path.insert(0, TOOLS); import importlib; m = importlib.import_module('_reader_record'); importlib.reload(m); sys.path.remove(TOOLS)
+    return m
+
+
+def rr_record(**kw):
+    """A sound record for RR_BILL answered rung 3: one change, two rules that fit, the specific one decides."""
+    return {'changes': [{'change': 1, 'words': RR_QUOTE, 'before': 'not shown on this page', 'after': 'A buyer waits three days.', 'direction': 'restricting',
+                         'rules': [{'id': RR_WAIT, 'quote': 'A waiting period before a gun is delivered'}, {'id': RR_ANY, 'quote': 'A new limit on buying a gun'}],
+                         'result': 'rung 3', 'decides': RR_WAIT, 'why': 'It names a waiting period.'}],
+            'deciding_rule': RR_WAIT, 'direction': 'restricting',
+            'other_rungs': [{'rung': 'rung 2', 'why_not': 'No type of gun is banned.'}, {'rung': 'rung 4', 'why_not': 'Nothing is made easier.'}], **kw}
+
+
+def rr_rule(RD, i, line, body='The reason.'):
+    open(f'{RD}/{i}.md', 'w').write(f"---\nid: {i}\nkind: ladder\nstatus: active\nscope:\n  topics:\n    - tp\ncoder_line: '{line}'\n---\n{body}\n")
+
+
+def rr_run(t, on=True, bills=(RR_BILL,)):
+    """A 5.6 run in <t>/x whose exam says whether its readers are asked for the record, with two rulings on the sheet and in the store."""
+    P, S, T, D = gen6_run(t, bills); RD = f'{t}/rulings'; sheet = f'{t}/research/stage5/coder-rulings.md'
+    for i, l in RR_LINES.items(): rr_rule(RD, i, l)
+    s = open(sheet).read(); a = '- [g.fees] A fee waiver alone is direction only.\n'; assert a in s
+    open(sheet, 'w').write(s.replace(a, a + ''.join(f'- [{i}] {l}\n' for i, l in RR_LINES.items())))
+    ex = {**GEN6, 'topic_key': 'tp', 'rulings_dir': RD, **({'reader_record': True} if on else {})}
+    json.dump(ex, open(f'{t}/x/exam.json', 'w')); return P, S, T, D
+
+
+def rr_answers(D, b, answer, quote, records=(None, None), rulings=(RR_WAIT,)):
+    for n, rec in enumerate(records, 1):
+        reader_answer(D, b, n, answer, quote, rulings, reasoning='r', **({'record': rec} if rec is not None else {}))
+        wave_says(f'{D}/wave', f'read-{b}-{n}', answer, model=O6)
+
+
+def rr_decide(t, P, T, D, S):
+    """decide on RR_BILL answered rung 3, with a third check that agrees: the bill applies."""
+    p = claude_decide(t, P, T, D, S, '--no-third'); assert p.returncode == 0, p.stderr
+    q = ck_claude('third', 'prepare', '--profile', P, '--dir', D, '--option', 'method'); assert q.returncode == 0, q.stderr
+    wave_says(f'{D}/third/wave', job_for(jobs_tsv(f'{D}/third/jobs.tsv'), f'g3-{MET}-{RR_BILL}-'), method_says(RR_BILL, 'rung 3', 'The waiting period before a handgun'), model=O6)
+    return claude_decide(t, P, T, D, S)
+
+
+def rr_prompts(P, S, T, out, *extra): return run('bill_readers.py', 'prompts', '--profile', P, '--table', T, '--out', out, '--store', S, *extra, ok=False)
+def rr_md(D, n, b=RR_BILL): return open(f'{D}/{b}/reader-{n}.md').read()
+
+
+@check
+def reader_record_is_off_by_default_and_then_the_prompt_is_the_template(t):
+    """Off: nothing of the option is in either prompt, and its output section is the reader template's own, word for word."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/off'
+    p = rr_prompts(P, S, T, D); assert p.returncode == 0, p.stderr
+    tpl = open(os.path.join(TOOLS, '..', '..', '..', '.claude/skills/season-topic-prep/templates/stage5-bill-reader-prompt.md')).read()
+    for n in (1, 2):
+        md = rr_md(D, n); own = tpl[tpl.index('\n## Your output\n'):].replace('{{OUT}}', f'{D}/{RR_BILL}/reader-{n}.json').replace('{{BILL_ID}}', RR_BILL)
+        assert md[md.index('\n## Your output\n'):] == own, md[-1500:]
+        assert 'record' not in md[md.index('## What to answer'):].lower() and not rr_module().asked(md)
+
+
+@check
+def reader_record_on_asks_for_every_field_and_changes_no_other_step(t):
+    """On (--with-record): both prompts ask for every field and give Chris's definition of right; what comes before the
+    output section, the third check's prompt and the panel judge's prompt are the same as with it off."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); D = f'{t}/r'; rr = rr_module()
+    assert rr_prompts(P, S, T, D).returncode == 0; off = {n: rr_md(D, n) for n in (1, 2)}
+    p = rr_prompts(P, S, T, D, '--with-record'); assert p.returncode == 0, p.stderr
+    pn = panel_module(); import _claude_jobs as cj
+    for n in (1, 2):
+        on = rr_md(D, n); i = on.index('\n## Your output\n'); assert rr.asked(on) and on[:i] == off[n][:off[n].index('\n## Your output\n')]
+        for w in ('"record"', '"changes"', '"words"', '"before"', '"after"', '"rules"', '"decides"', '"result"', '"deciding_rule"', '"other_rungs"', '"direction"', '`NO RULE`',
+                  'the specific one decides', 'fairly covers the change', '`rung 5`', '"answer": "<one of the values above>"'): assert w in on[i:], w
+        assert '{{' not in on[i:] and cj.blind_prompt(on) == cj.blind_prompt(off[n]) and pn.judge_prompt(on, [('a', 'b', 'c')], 'f') == pn.judge_prompt(off[n], [('a', 'b', 'c')], 'f')
+
+
+@check
+def reader_record_setting_stands_in_the_exam(t):
+    """The exam says what its prompts asked. An exam that names the option turns it on without the flag; the flag beside an
+    exam that does not name it, a value that is not true/false, prompts of two kinds, and prompts that differ from the
+    exam all stop (exit 2). A replay's exam and a shadow exam record it."""
+    P, S, T, D = rr_run(t); rr = rr_module(); E = f'{t}/x/exam.json'; ex = json.load(open(E))
+    assert rr_prompts(P, S, T, D).returncode == 0 and rr.asked(rr_md(D, 1)) and rr.exam_fields(D) == {'reader_record': True}
+    json.dump({**ex, 'reader_record': 'yes'}, open(E, 'w')); p = rr_prompts(P, S, T, D); assert p.returncode == 2 and 'must be true or false' in p.stderr, p.stderr
+    silent = {k: v for k, v in ex.items() if k != 'reader_record'}; json.dump(silent, open(E, 'w'))
+    p = rr_prompts(P, S, T, D, '--with-record'); assert p.returncode == 2 and 'does not say' in p.stderr, p.stderr
+    rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE, (rr_record(), rr_record()))
+    go = lambda: ck_claude('decide', '--profile', P, '--table', T, '--dir', D, '--store', S, '--rulings', f'{t}/rulings', '--no-third')
+    p = go(); assert p.returncode == 2 and 'the prompts ask for the reader' in p.stderr and not os.path.exists(f'{D}/decisions.jsonl'), (p.stdout, p.stderr)
+    json.dump(ex, open(E, 'w')); two = rr_md(D, 2); cut = two.index('### `record`')
+    open(f'{D}/{RR_BILL}/reader-2.md', 'w').write(two[:cut] + two[two.index('`answer` is exactly one of', cut):])
+    p = go(); assert p.returncode == 2 and 'one run, one kind of prompt' in p.stderr, p.stderr
+    open(f'{D}/{RR_BILL}/reader-2.md', 'w').write(two); p = go(); assert p.returncode == 0, p.stderr
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(f'{t}/rep')
+    for flag, X in (((), 'a'), (('--with-record',), 'b')):
+        os.makedirs(f'{t}/{X}'); q = replay(f'{t}/{X}', P, S, pre, truth, 'prepare', *flag); assert q.returncode == 0, q.stderr
+        os.makedirs(f'{t}/{X}/rulings'); q = replay(f'{t}/{X}', P, S, pre, truth, 'exam', '--model', 'a/good'); assert q.returncode == 0, q.stderr
+        assert json.load(open(f'{t}/{X}/replay/exam.json')).get('reader_record') is (True if flag else None)
+    os.makedirs(f'{t}/s'); P, S, S5, T, R = readers_fixture(f'{t}/s')
+    for k, flag in (('p', ()), ('q', ('--with-record',))):
+        q = run('shadow.py', 'prompts', '--profile', P, '--table', T, '--root', f'{t}/s/{k}', '--run', 'r1', '--store', S, *flag, ok=False)
+        n = json.load(open(f'{t}/s/{k}/exam.json')).get('reader_record'); assert q.returncode == 0 and n is (True if flag else None), (q.stderr, n)
+        assert rr.asked(open(f'{t}/s/{k}/runs/r1/{RR_BILL}/reader-1.md').read()) is bool(flag)
+
+
+@check
+def reader_record_faults_are_named_one_by_one(t):
+    """A sound record has none. Each single fault is named: 25 tampers, each really applied, each with its own words."""
+    P, S, T, D = rr_run(t); assert rr_prompts(P, S, T, D).returncode == 0; rr = rr_module(); md = rr_md(D, 1); md2 = rr_md(D, 2)
+    def got(rec, answer='rung 3', prompt=md): a, b = rr.problems({'answer': answer, 'rulings': [RR_WAIT], 'record': rec}, 5, prompt); return a + b
+    assert got(rr_record()) == [] and got(rr_record(), prompt=md2) == [], (got(rr_record()), got(rr_record(), prompt=md2))
+    c = lambda **kw: lambda r: r['changes'][0].update(kw)
+    T_ = [('changes is missing', lambda r: r.pop('changes')), ('changes is empty', lambda r: r.update(changes=[])), ('not an object', lambda r: r.update(changes=['x'])),
+          ('change is 2, not 1', c(change=2)), ('words is missing', c(words='')), ('before is missing', lambda r: r['changes'][0].pop('before')), ('after is missing', c(after=None)),
+          ('why is missing', c(why=' ')), ('direction \'up\'', c(direction='up')), ('result \'rung 9\'', c(result='rung 9')), ('rules is not a list', c(rules=[{'id': RR_WAIT}])),
+          ('listed twice', lambda r: r['changes'][0]['rules'].append(r['changes'][0]['rules'][0])), ('decides is missing', lambda r: r['changes'][0].pop('decides')),
+          ('NO RULE with a rule', c(result='NO RULE')), ('is not one of its rules', c(decides='g.fees')), ('direction None', lambda r: r.pop('direction')),
+          ('deciding_rule is missing', lambda r: r.pop('deciding_rule')), ('other_rungs is not a list', lambda r: r.update(other_rungs='none')),
+          ('nothing about rung 4', lambda r: r['other_rungs'].pop()), ('the answer itself', lambda r: r['other_rungs'].append({'rung': 'rung 3', 'why_not': 'x'})),
+          ('its words are not in the bill', c(words='No person may own a cannon')), ('is not a ruling on the page', lambda r: r['changes'][0]['rules'][1].update(id='tp.s5-made-up')),
+          ('the quoted words are not in', lambda r: r['changes'][0]['rules'][0].update(quote='A cannon is always banned')), ('decides no change', lambda r: r.update(deciding_rule='g.fees')),
+          ('deciding_rule is NO RULE, but', lambda r: r.update(deciding_rule='NO RULE'))]
+    for want, f in T_:
+        r = rr_record(); f(r); assert r != rr_record(), want; g = got(r); assert any(want in x for x in g), (want, g)
+    assert got(None) == ['record is missing'] and got([1]) == ['record is not an object'] and 'no change gives rung 4' in str(got(rr_record(other_rungs=[{'rung': 'rung 3', 'why_not': 'x'}, {'rung': 'rung 5', 'why_not': 'x'}]), 'rung 4'))
+    none = rr_record(deciding_rule='NO RULE', other_rungs=[]); none['changes'][0].update(rules=[], decides=None, result='NO RULE'); assert got(none, 'ask-chris') == [], got(none, 'ask-chris')
+    lad = rr_record(deciding_rule='ladder'); lad['changes'][0].update(rules=[{'id': 'ladder', 'quote': 'How free is carry'}], decides='ladder', result='not-counted')
+    assert got({**lad, 'other_rungs': [{'rung': 'rung 3', 'why_not': 'x'}]}, 'no-rung') == []
+
+
+@check
+def reader_record_faults_are_reported_and_change_no_decision(t):
+    """decide with a bad record: the fault is printed and kept, and everything else in the decision is what a sound record gives."""
+    P, S, T, D = rr_run(t); go = lambda: rr_decide(t, P, T, D, S); out = []
+    for rec in (rr_record(), rr_record(direction='sideways'), None):
+        rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE, (rr_record(), rec)); p = go(); assert p.returncode == 0, p.stderr
+        d = decisions(D)[RR_BILL]; out.append((d.pop('record_faults'), d, p.stdout))
+    assert out[0][0] == {'reader 1': [], 'reader 2': []} and 'READER RECORD' not in out[0][2], out[0]
+    assert out[1][0]['reader 2'] == ["malformed: direction 'sideways'"] and f"READER RECORD {RR_BILL} reader 2: malformed: direction 'sideways'" in out[1][2], out[1]
+    assert out[2][0]['reader 2'] == ['malformed: record is missing'] and 'record is missing' in out[2][2], out[2]
+    assert out[0][1] == out[1][1] == out[2][1] and out[0][1]['result'] == 'apply', out[0][1]
+
+
+@check
+def build_record_reads_the_readers_record_or_says_unknown(t):
+    """Asked: the record holds the changes, every fitting rule with its version, the one that decides, the other rungs and the
+    direction. Malformed: reported, those fields unknown with the reason. Not asked: unknown. A bill no rule covers says NO RULE."""
+    mk = lambda t, *x: run('build_record.py', '--root', t, '--run', f'{t}/x', '--out', f'{t}/rec.jsonl', *x, ok=False)
+    rec = lambda t: {r['bill_key']: r for r in map(json.loads, open(f'{t}/rec.jsonl'))}
+    A = f'{t}/a'; P, S, T, D = rr_run(A); rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE, (rr_record(), rr_record())); assert rr_decide(A, P, T, D, S).returncode == 0
+    p = mk(A); assert p.returncode == 0 and 'something wrong: 0' in p.stdout, (p.stdout, p.stderr); r = rec(A)[RR_BILL]
+    assert (r['answer'], r['deciding_rule'], r['direction'], r['answer_named_by_rules']) == ('rung 3', RR_WAIT, 'restricting', True), r
+    assert {q['id']: q['role'] for q in r['rules']} == {RR_WAIT: 'decides', RR_ANY: 'also fits'} and all(q['version'] == hashlib.sha256(b'The reason.').hexdigest() for q in r['rules']), r['rules']
+    c = r['changes'][0]; assert c['words_in_text'] == 'exact' and c['all_fitting_rules_listed'] and len(c['rules']) == 2 and 'rung 4: Nothing is made easier.' in r['why_not_others'], r
+    B = f'{t}/b'; P, S, T, D = rr_run(B); rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE, (rr_record(changes='none'), rr_record())); assert rr_decide(B, P, T, D, S).returncode == 0
+    p = mk(B); r = rec(B)[RR_BILL]; assert f'READER RECORD {RR_BILL} reader 1: malformed: changes' in p.stdout and r['changes'] is None and 'record malformed' in r['unknown']['changes'], (p.stdout, r)
+    assert r['positions'][0]['record_faults'] and r['positions'][1]['record_faults'] == [] and r['answer'] == 'rung 3'
+    C = f'{t}/c'; P, S, T, D = rr_run(C, on=False); rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE); assert rr_decide(C, P, T, D, S).returncode == 0
+    assert mk(C).returncode == 0; r = rec(C)[RR_BILL]
+    assert r['changes'] is None and r['deciding_rule'] is None and {'changes', 'deciding_rule', 'why_not_others'} <= set(r['unknown']) and 'record' not in r['positions'][0] and r['rules'][0]['role'] == 'cited', r
+    E = f'{t}/e'; P, S, T, D = rr_run(E); none = rr_record(deciding_rule='NO RULE', other_rungs=[]); none['changes'][0].update(rules=[], decides=None, result='NO RULE')
+    rr_answers(D, RR_BILL, 'ask-chris', '', (none, none), rulings=()); claude_decide(E, P, T, D, S, '--no-third'); assert mk(E).returncode == 0, mk(E).stderr
+    assert rec(E)[RR_BILL]['outcome'] == 'held' and rec(E)[RR_BILL]['positions'][0]['record']['changes'][0]['result'] == 'NO RULE'
+    for x in (A, B, C, E):
+        q = run('check_record.py', '--records', f'{x}/rec.jsonl', '--root', x, ok=False); assert q.returncode == 0 and '1 records checked (1 current), 0 faults' in q.stdout, (x, q.stdout, q.stderr)
+
+
+@check
+def build_record_refuses_a_changed_record_a_run_folder_other_rules_and_sealed_answers(t):
+    """Exit 2 and nothing written: a record on file that would say something else, --out inside a run, rules that are not
+    the run's, a run outside --root, and the sealed folders."""
+    P, S, T, D = rr_run(t); rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE, (rr_record(), rr_record())); assert rr_decide(t, P, T, D, S).returncode == 0
+    mk = lambda *x, out=f'{t}/rec.jsonl', root=t, at=f'{t}/x': run('build_record.py', '--root', root, '--run', at, '--out', out, *x, ok=False)
+    assert mk().returncode == 0 and mk().returncode == 0; was = open(f'{t}/rec.jsonl').read()
+    p = mk(out=f'{D}/rec.jsonl'); assert p.returncode == 2 and 'never written in' in p.stderr and not os.path.exists(f'{D}/rec.jsonl'), p.stderr
+    p = mk(root=f'{t}/research'); assert p.returncode == 2 and 'is not under' in p.stderr, p.stderr
+    for d in ('run-p1', 'run-p2', 'shadow'):
+        shutil.copytree(f'{t}/x', f'{t}/live-audit-2026-12-21/{d}'); p = mk(at=f'{t}/live-audit-2026-12-21/{d}'); assert p.returncode == 2 and 'sealed until step E' in p.stderr, p.stderr
+    f = f'{D}/{RR_BILL}/reader-1.json'; a = json.load(open(f)); json.dump({**a, 'reasoning': 'another'}, open(f, 'w'))
+    p = mk(); assert p.returncode == 2 and 'would change what they say' in p.stderr and open(f'{t}/rec.jsonl').read() == was, p.stderr
+    E = f'{t}/x/exam.json'; ck = ck_module(); keep = sys.argv; sys.argv = ['x', '--truth', P, '--rulings', f'{t}/rulings']
+    try: h = ck.replay_inputs({'stage5': f'{t}/research/stage5'}, t)['rulings']
+    finally: sys.argv = keep
+    json.dump({**json.load(open(E)), 'inputs': {'rulings': h}}, open(E, 'w')); os.remove(f'{t}/rec.jsonl'); assert mk().returncode == 0
+    rr_rule(f'{t}/rulings', RR_ANY, RR_LINES[RR_ANY], 'Edited.'); p = mk(); assert p.returncode == 2 and 'not the rules this run used' in p.stderr, p.stderr
+
+
+@check
+def check_record_catches_every_tamper(t):
+    """check_record.py --controls on made-up records that hold a reader's record, and the same faults in a file on disk."""
+    P, S, T, D = rr_run(t); rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE, (rr_record(), rr_record())); assert rr_decide(t, P, T, D, S).returncode == 0
+    F = f'{t}/rec.jsonl'; run('build_record.py', '--root', t, '--run', f'{t}/x', '--out', F)
+    p = run('check_record.py', '--records', F, '--root', t, '--controls', ok=False)
+    assert p.returncode == 0 and 'ALL CAUGHT' in p.stdout and 'MISSED' not in p.stdout and p.stdout.count('caught |') >= 28, p.stdout   # no replaced, held or test record here: 4 are not run
+    r = json.loads(open(F).read())
+    for want, f in (('quote', lambda r: r['changes'][0].update(words='No person may own a cannon')), ('version', lambda r: r['rules'][0].update(version='0' * 64)), ('result', lambda r: r['changes'][0].update(result='rung 1'))):
+        x = json.loads(json.dumps(r)); f(x); assert x != r; open(F, 'w').write(json.dumps(x) + '\n'); p = run('check_record.py', '--records', F, '--root', t, ok=False)
+        assert p.returncode == 1 and f'{RR_BILL} | {want} |' in p.stdout, (want, p.stdout)
+    open(F, 'w').write(''); assert run('check_record.py', '--records', F, '--root', t, ok=False).returncode == 2   # nothing checked is not a pass
+
+
+@check
+def where_used_finds_a_known_decision_and_says_how_many_name_no_rule(t):
+    """An edited ruling: the decision that rests on it is listed as OLDER, whichever role it had. A decision with no rule is
+    counted in every answer. What is not known is exit 2, never an empty list."""
+    N = 'XX-HB-6-2025'; P, S, T, D = rr_run(t, bills=(RR_BILL, N)); q6 = 'A study is ordered on firearm injuries in the state'
+    rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE, (rr_record(), rr_record()))
+    none = rr_record(deciding_rule='NO RULE', direction='neither', other_rungs=[{'rung': 'rung 3', 'why_not': 'x'}]); none['changes'][0].update(words=q6, rules=[], decides=None, result='NO RULE', direction='neither')
+    rr_answers(D, N, 'no-rung', q6, (none, none), rulings=()); assert claude_decide(t, P, T, D, S, '--no-third').returncode == 0
+    F = f'{t}/rec.jsonl'; run('build_record.py', '--root', t, '--run', f'{t}/x', '--out', F); RD = f'{t}/rulings'
+    ask = lambda *x: run('where_used.py', '--records', F, '--rulings', RD, *x, ok=False)
+    p = ask('--ruling', 'waiting-period'); assert p.returncode == 0 and f'{RR_BILL}' in p.stdout and 'decides; version: same' in p.stdout and N not in p.stdout.split('FOUND')[0], p.stdout
+    assert '1 have NO rule recorded' in p.stdout and f'found NO RULE: {N}' in p.stdout, p.stdout
+    assert 'FOUND: 0 current' in ask('--changed').stdout
+    rr_rule(RD, RR_ANY, RR_LINES[RR_ANY], 'Edited.'); p = ask('--changed'); assert f'{RR_ANY} OLDER' in p.stdout and RR_WAIT not in p.stdout and 'FOUND: 1 current' in p.stdout, p.stdout
+    p = ask('--ruling', RR_ANY); assert 'also fits; version: OLDER' in p.stdout, p.stdout
+    p = ask('--rung', '3', '--text', 'Middle.'); assert 'wording: same' in p.stdout; p = ask('--rung', '3', '--text', 'Middling.'); assert 'wording: OLDER' in p.stdout, p.stdout
+    p = ask('--model', O6); assert 'FOUND: 2 current' in p.stdout, p.stdout
+    for x in (('--ruling', 'made-up'), ('--rung', '9'), ('--model', 'claude-opus-9'), ('--bill', 'ZZ-HB-1-2020')):
+        p = ask(*x); assert p.returncode == 2 and 'NOT KNOWN' in p.stdout, (x, p.stdout)
+
+
 @check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""

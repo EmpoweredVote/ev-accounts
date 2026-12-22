@@ -34,7 +34,8 @@ decides, goes to the panel, not to him: Sonnet blind and the fact-question metho
 the tokens first), then an Opus judge reads every opinion twice, in opposite orders. A bill is decided only when
 both reads agree and bills with identical text agree (2026-12-17 the judge gave HI-SB-416 rung 4 in 2023 and no rung
 in 2024 on the same words); otherwise it is unsettled and the earlier answer stands. Each decision and its plain
-explanation go to `essentials.bill_rung_decisions` (CA_0751). A change reaches the bill table only after the impact
+explanation stay in the run folder (`panel.json`). They are meant for `essentials.bill_rung_decisions` (CA_0751), but no
+code writes that table yet; until then the reasoning records (§5) hold them. A change reaches the bill table only after the impact
 check and Chris's yes on its signs. A finished run is never re-scored with a changed key. Review answers accepted in
 bulk from a recommendation first: they were all 15 likely corrections among 42 disputed. Tool:
 `backend/scripts/stage5/_panel.py`, run through `checker.py panel` (1b).
@@ -81,3 +82,32 @@ the real ones on a question sheet. The first audit, by hand: `.planning/research
 File one step lesson per run with the count in each cause and the fix each got (`npm run lessons -- add`, see
 [lessons-and-scorecard.md](lessons-and-scorecard.md)). A cause seen in two runs becomes a change to this skill in the
 lessons review. A fix counts as working only when a later run, on bills that can fail, shows that cause gone.
+
+## 5. When a ruling, a rung or a model changes, find what rests on it
+
+`build_record.py` turns finished runs into reasoning records: one line per bill decision, with its rules and their
+versions, its words and its models. After a run is scored, add it (from `backend/`):
+
+```
+python3 -I scripts/stage5/build_record.py --run <run folder> --out <records.jsonl>
+python3 -I scripts/stage5/check_record.py --records <records.jsonl>      # and once with --controls
+```
+
+Then, for each change, ask before anything is coded again:
+
+| What changed | Ask |
+|---|---|
+| A ruling was edited or withdrawn | `where_used.py --records <jsonl> --ruling <id>`; `--changed` lists every ruling edited since a run |
+| A rung was reworded | `where_used.py --records <jsonl> --rung <n> --text "<today's wording>"` |
+| A model was retired | `where_used.py --records <jsonl> --model <name>` |
+
+- "OLDER" means read the bill again, not that it is wrong. Any edit to a ruling makes a new version, a new example too.
+- Read the LIMITS lines. They count the decisions that name no rule. A new or wider ruling can also reach bills that never
+  cited it, and no record shows those. The live bill tables are not covered: there, use `checker.py reverse`.
+- A changed answer still goes through the impact check ([rule-impact.md](rule-impact.md)).
+
+**The reader's record** (an option, off by default): `bill_readers.py prompts --with-record`, with `"reader_record": true` in
+the run's `exam.json`. Each reader then also lists every change, every rule that fits it, which one decides, why the
+neighbouring rungs do not fit, and the direction; `NO RULE` marks a change no rule covers. Without it those fields are
+"unknown". No gate reads the record, and its faults are printed (`READER RECORD ...`). It makes the prompt longer and could
+change answers, so no scored run may use it until a test of its own supports it.

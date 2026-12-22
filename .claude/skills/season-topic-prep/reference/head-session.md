@@ -3,6 +3,16 @@
 A head session plans long work and hands it out. The owner may give it authority in a charter (the first:
 `.planning/todos/2026-12-18-season3-autonomy-charter.md`). Paths here are under the workspace `.planning/`.
 
+## First: search what already exists
+
+Before any plan or chunk, look for work that already covers it. A plan written on 2026-12-22 listed as missing several
+things that were built (trail D128).
+
+- Search origin/master, these reference files, the rulings, the lessons, the decision trails, the research results and
+  the open pull requests.
+- Extend what you find. Build new only where nothing fits, and say why in the trail.
+- Put this step in every brief, and ask every report for what it reused.
+
 ## Chunks
 
 - Split the work into chunks. Hand each chunk to one subagent, with a brief that carries the limits below.
