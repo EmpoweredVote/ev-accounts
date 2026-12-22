@@ -2289,6 +2289,85 @@
           "sha256": "cf6ec5d61cf067a1c352880ccef6a5743194d96b8be3829f078477b58501947f"
         }
       }
+    },
+    {
+      "id": "cda977928e5dd44f2e303587f3888c75c0ace07787cfe6d76c46eac521a5c5d0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-09",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-09): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "63871c1b3e16fc6d88ab00d3c2b5e773e4ac974be2a9d4efde950e99762d4918",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/863",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-863-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-11",
+      "note": "co sponsor of US-HR-863-2023 (cosponsor 2023-07-11): HR 863 (118th Congress): To amend title 18, United States Code, to prohibit a publishing house from knowingly furnishing sexually explicit material to a school or an educational agency, to prohibit Federal funds from being provided to a school that obtains or an educational agency that distributes sexually explicit material, and for other purposes.",
+      "subjects": [
+        "schools with books holding sexually explicit pictures lose federal funds",
+        "penalties for publishers that supply them"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-863-2023.introduced.txt",
+          "sha256": "845addb89c11e71409cf7157dc00116485ac0949c1a82a0986923a9bb3e3a1a3"
+        }
+      }
+    },
+    {
+      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-18",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
     }
   ],
   "searches": []

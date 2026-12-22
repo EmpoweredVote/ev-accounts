@@ -1878,6 +1878,85 @@
           "sha256": "d23ec85cb2e189ea222716271f7c9dec887c2b08a104d05c2abbec3f6283d5ad"
         }
       }
+    },
+    {
+      "id": "2b7843a41ca616adb7413a5e758734f68afd1854a629e0f183e63b62874a502d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-05",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2023-05-05): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "533300a2c486d00620e5ea9b9e7ae6880b24418099e9ac96f7c3b883b4b8f5f9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6830",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6830-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-10",
+      "note": "co sponsor of US-HR-6830-2023 (cosponsor 2024-01-10): HR 6830 (118th Congress): Books Save Lives Act.",
+      "subjects": [
+        "school libraries must hold books by and about underrepresented groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6830-2023.introduced.txt",
+          "sha256": "ea6f891e5069bce45242fda15e25bf965aa524571f7cdb83e21c8f469ab1da93"
+        }
+      }
+    },
+    {
+      "id": "4ba2af1a5c28ab6f3148f791670dea4cd809a7c948c95eba869674d2a635514f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8235",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8235-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-09",
+      "note": "co sponsor of US-HR-8235-2026 (cosponsor 2026-04-09): HR 8235 (119th Congress): Books Save Lives Act.",
+      "subjects": [
+        "school libraries must hold books by and about underrepresented groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-8235-2025.introduced.txt",
+          "sha256": "3ce4fe1352a646829a7042e7c9affe92500baf26151b56a93c39880f9ff00c53"
+        }
+      }
     }
   ],
   "searches": []

@@ -1843,6 +1843,87 @@
           "sha256": "b69f8792a8095201bc1f29cfd50f3ccce12903b1cd8c8aac6e26e8f1e81b716c"
         }
       }
+    },
+    {
+      "id": "fbcd50df80b4945cbefcf83594da9e5dbd3e76ece1ab1d533fc796ff1dfb5980",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/372",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-372-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-28",
+      "note": "co sponsor of US-SRES-372-2023 (cosponsor 2023-09-28): SRES 372 (118th Congress): A resolution expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-372-2023.is.htm",
+          "sha256": "23365b751d18a09e87c736fc0c188a1f378e63eb72fcfe3e19c16ec0dd57f694"
+        }
+      }
+    },
+    {
+      "id": "747d867dd02c18971ed9164849fc97eea45dad4cad5fc30a72794a71fff1e1a9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/443",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-443-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-08",
+      "note": "co sponsor of US-SRES-443-2025 (cosponsor 2025-10-08): SRES 443 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-443-2025.is.htm",
+          "sha256": "8813c54efe4d54d0cb7879abf18b7c2c3cc094e27bcab21f097bea7f942d190e"
+        }
+      }
+    },
+    {
+      "id": "02795fe3ab87bb6db4ee85e82d5714e850b1d3c384f3b1f8adb478847eee1017",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/857",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-857-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-25",
+      "note": "co sponsor of US-SRES-857-2024 (cosponsor 2024-09-25): SRES 857 (118th Congress): A resolution expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-857-2023.is.htm",
+          "sha256": "bb1ae6f6416f32a7b72598a472f93baea3b701fc7c0ebb082c15ea43bd50a0ab"
+        }
+      }
     }
   ],
   "searches": []
