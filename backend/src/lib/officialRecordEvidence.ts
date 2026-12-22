@@ -1,0 +1,258 @@
+/**
+ * officialRecordEvidence — the saved-official-list lane of the research verifier.
+ *
+ * Most legislatures print a roll call or a sponsor list by surname only, so a snippet of the page can never
+ * carry the person's full name, and LegiScan does not hold every session. This lane reads a FILE of official
+ * records made beforehand from saved official pages, and checks one canonical line against it:
+ *
+ *   Official record TX 88th Legislature SB921 (Senate, 2023-03-28): "Parker" (Tan Parker, District 12) voted Yea.
+ *   Official record TX 88th Legislature HB1444 (House): "Bucy" (John Bucy, District 136) is listed as a sponsor.
+ *
+ * The first name is what the page prints. The second is the one member of that chamber, at that time, whom the
+ * printed name can mean. A line is verified only when every check in CHECKS passes, in that order; a refusal
+ * names the check that refused it. Three rules hold throughout:
+ *  - The page is the proof. The saved page must still have the hash in the file and must print the name.
+ *  - A politician_id link and a fitting name are both REQUIRED, and neither is proof of the act.
+ *  - Nothing falls back to our database, to LegiScan or to the live web.
+ *
+ * 🔴 Antipartisan rule: a record or roster that carries a party field is refused whole.
+ */
+import { createHash } from 'node:crypto';
+import { normalizeText, type SnippetVerdict } from './researchVerifier.js';
+import { getNameVariants } from './legiscan/helpers.js';
+import { fitsAmong } from './legiscanEvidence.js';
+
+export const OFFICIAL_SIDES = ['Yea', 'Nay', 'Not voting'] as const;
+export type OfficialSide = (typeof OFFICIAL_SIDES)[number];
+export const OFFICIAL_CHAMBERS = ['House', 'Senate', 'Assembly', 'House and Senate'] as const;
+export type OfficialChamber = (typeof OFFICIAL_CHAMBERS)[number];
+
+/** One member of the chamber then. `politician_id` is the link to our person; without it no line verifies. */
+export interface OfficialMember {
+  name: string; first_name: string; middle_name?: string; last_name: string; suffix?: string; nickname?: string;
+  district: string; politician_id?: string;
+}
+export interface OfficialRecord {
+  state: string; session: string; bill: string; chamber: OfficialChamber;
+  /** The day of the vote. Null only for a sponsor list. */
+  date: string | null;
+  act: 'vote' | 'sponsor';
+  url: string;
+  /** The saved page, relative to the records file, and its sha256. */
+  file: string; sha256: string;
+  /** The totals the page prints. Required for a vote: the names must add up to them. */
+  tally?: { yea: number; nay: number };
+  /** Every name the page prints for this record, exactly as printed; `side` for a vote. */
+  printed: { name: string; side?: OfficialSide }[];
+  /** Key into `rosters`: every member of that chamber in that session ("House and Senate" = both). */
+  roster: string;
+}
+export interface OfficialRecordsFile { version: 1; records: OfficialRecord[]; rosters: Record<string, OfficialMember[]> }
+
+/** The checks, in order. A refusal reports the first one that failed. */
+export const CHECKS = ['records-file', 'known-url', 'record-match', 'page-hash', 'record-integrity', 'name-printed', 'side',
+  'one-member', 'line-member', 'linked-person', 'person-name'] as const;
+export type OfficialCheck = (typeof CHECKS)[number];
+
+export interface OfficialLine {
+  state: string; session: string; bill: string; chamber: OfficialChamber; date: string | null;
+  printed: string; member: string; district: string; act: 'sponsor' | { voted: OfficialSide };
+}
+
+const CH = OFFICIAL_CHAMBERS.slice().sort((a, b) => b.length - a.length).join('|');
+const LINE = new RegExp(String.raw`^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?) \((${CH})(?:, (\d{4}-\d{2}-\d{2}))?\): `
+  + String.raw`"([^"]+)" \((.+), District ([^()]+)\) (?:voted (${OFFICIAL_SIDES.join('|')})|(is listed as a sponsor))\.$`);
+
+export function isOfficialLine(text: string): boolean { return /^Official record /.test(text.trim()); }
+
+export function parseOfficialLine(text: string): OfficialLine | null {
+  const m = LINE.exec(text.trim());
+  if (!m || (m[9] && !m[5])) return null;
+  return { state: m[1], session: m[2], bill: m[3], chamber: m[4] as OfficialChamber, date: m[5] ?? null, printed: m[6],
+    member: m[7], district: m[8], act: m[9] ? { voted: m[9] as OfficialSide } : 'sponsor' };
+}
+
+export function formatOfficialLine(l: OfficialLine): string {
+  return `Official record ${l.state} ${l.session} ${l.bill} (${l.chamber}${l.date ? `, ${l.date}` : ''}): `
+    + `"${l.printed}" (${l.member}, District ${l.district}) ${l.act === 'sponsor' ? 'is listed as a sponsor' : `voted ${l.act.voted}`}.`;
+}
+
+/** A legislature's or government's own site: .gov, a state's .us host, or a named exception. */
+const OFFICIAL_HOSTS = ['mainelegislature.org', 'palegis.us'];
+export function isOfficialHost(url: string): boolean {
+  let u: URL;
+  try { u = new URL(url); } catch { return false; }
+  const h = u.hostname.toLowerCase();
+  return u.protocol === 'https:' && (h.endsWith('.gov') || /\.state\.[a-z]{2}\.us$/.test(h)
+    || OFFICIAL_HOSTS.some((o) => h === o || h.endsWith(`.${o}`)));
+}
+
+// ---------------------------------------------------------------------------------------------
+// Names
+// ---------------------------------------------------------------------------------------------
+
+const SUFFIX = /\b(jr|sr|ii|iii|iv)\b/g;
+const foldText = (s: string): string => normalizeText(s).replace(/'/g, '').replace(/[^a-z0-9]+/g, ' ').replace(SUFFIX, ' ')
+  .replace(/\s+/g, ' ').trim();
+const folded = new Map<string, string>();
+/** Case, accents, apostrophes, punctuation and suffixes folded. Names repeat, so short results are kept. */
+const fold = (s: string): string => {
+  if (s.length > 80) return foldText(s);
+  let hit = folded.get(s);
+  if (hit === undefined) folded.set(s, hit = foldText(s));
+  return hit;
+};
+const TITLE = /^\s*(?:(?:mr|madam|madame)\.?\s+)?(?:speaker|spk|president|senators?|sen|representatives?|reps?|delegates?|del)\b\.?\s*/i;
+
+/** A printed name taken apart: its words, and the district number if the page prints one beside it. */
+function readPrinted(printed: string): { words: string[]; district: string | null } {
+  // "Payne, 54th" and "Payne of the 54th" (Georgia), "Smith (District 12)" "Smith (12)" and "Brown 27" (Missouri).
+  const d = /(?:(?:,|\sof the)\s*(\d+)(?:st|nd|rd|th)|\((?:district\s+)?(\d+)(?:st|nd|rd|th)?\)|\s(\d+))\s*$/i.exec(printed);
+  const rest = (d ? printed.slice(0, d.index) : printed).replace(/\s+of\s+[A-Z].*$/, '');
+  let bare = rest;
+  for (let next = bare.replace(TITLE, ''); next !== bare; next = bare.replace(TITLE, '')) bare = next;
+  return { words: fold(bare).split(' ').filter(Boolean), district: d ? String(Number(d[1] ?? d[2] ?? d[3])) : null };
+}
+
+const number = (district: string): string => String(Number(/\d+/.exec(district)?.[0] ?? NaN));
+
+/** Every printed given name or initial must be one of the member's own, and the first must fit a name they go by. */
+function givenFits(rest: string[], m: OfficialMember): boolean {
+  if (!rest.length) return true;
+  const go = [m.first_name, m.nickname ?? '', m.middle_name ?? ''].flatMap((n) => fold(n).split(' ')).filter(Boolean);
+  const one = (w: string) => go.some((g) => (w.length === 1 || g.length === 1 ? g[0] === w[0]
+    : g === w || getNameVariants(g).includes(w) || getNameVariants(w).includes(g)));
+  // "Maloy, A. Cory" goes by the name after the initial.
+  const goesBySecond = rest.length > 1 && rest[0].length === 1 && rest[1].length > 1 && one(rest[1]);
+  return rest.every((w, i) => one(w) || (i === 0 && goesBySecond) || (i > 0 && w.length === 1 && !fold(m.middle_name ?? '')));
+}
+
+/** Can this printed name mean this member? `part` accepts one whole word of a two-word surname. */
+function printedFits(printed: string, m: OfficialMember, part = false): boolean {
+  const { words, district } = readPrinted(printed);
+  if (district !== null && district !== number(m.district)) return false;
+  const last = fold(m.last_name);
+  const targets = part ? last.split(' ').filter((w) => w.length > 2 && last.includes(' ')) : [last.replace(/ /g, '')];
+  for (let n = 1; n <= words.length; n++) {
+    if (targets.includes(words.slice(0, n).join('')) && givenFits(words.slice(n), m)) return true;
+    if (targets.includes(words.slice(-n).join('')) && givenFits(words.slice(0, -n), m)) return true;
+  }
+  return false;
+}
+
+/** The members a printed name can mean. A part of a surname counts only when no whole surname fits. */
+export function membersFor(printed: string, roster: OfficialMember[]): OfficialMember[] {
+  const whole = roster.filter((m) => printedFits(printed, m));
+  return whole.length ? whole : roster.filter((m) => printedFits(printed, m, true));
+}
+
+// ---------------------------------------------------------------------------------------------
+// The file
+// ---------------------------------------------------------------------------------------------
+
+/** Reads a saved page: its bytes, and its text as printed. */
+export type SavedPageReader = (file: string) => Promise<{ bytes: Uint8Array; text: string }>;
+type Problem = { check: OfficialCheck; reason: string };
+interface Loaded { record: OfficialRecord; roster: OfficialMember[]; problem: Problem | null }
+export interface OfficialRecords { byUrl: Map<string, Loaded[]>; fileProblem: string | null }
+
+const hasParty = (x: unknown): boolean => !!x && typeof x === 'object'
+  && Object.entries(x).some(([k, v]) => (!Array.isArray(x) && /party/i.test(k)) || hasParty(v));
+
+async function problemOf(r: OfficialRecord, roster: OfficialMember[], read: SavedPageReader): Promise<Problem | null> {
+  const bad = (check: OfficialCheck, reason: string): Problem => ({ check, reason });
+  if (!isOfficialHost(r.url)) return bad('known-url', `${r.url} is not an official site`);
+  let page: { bytes: Uint8Array; text: string };
+  try { page = await read(r.file); } catch (e) { return bad('page-hash', `the saved page cannot be read: ${(e as Error).message}`); }
+  if (createHash('sha256').update(page.bytes).digest('hex') !== r.sha256) return bad('page-hash', 'the saved page does not have the hash in the file');
+  if (!r.printed?.length) return bad('record-integrity', 'the record prints no names');
+  if (!roster?.length) return bad('record-integrity', `no roster "${r.roster}"`);
+  if (r.act === 'vote') {
+    if (!r.date) return bad('record-integrity', 'a vote needs its date');
+    const n = (s: OfficialSide) => r.printed.filter((p) => p.side === s).length;
+    if (!r.tally || n('Yea') !== r.tally.yea || n('Nay') !== r.tally.nay) {
+      return bad('record-integrity', `the names (${n('Yea')}-${n('Nay')}) do not add up to the printed totals`);
+    }
+    if (r.printed.length > roster.length) return bad('record-integrity', 'the page prints more names than the roster holds');
+  } else if (r.act !== 'sponsor') return bad('record-integrity', 'the act must be vote or sponsor');
+  const words = new Set(fold(page.text).split(' '));
+  const letters = fold(page.text).replace(/ /g, '');
+  const lost = r.printed.find((p) => { const f = fold(p.name); return !letters.includes(f.replace(/ /g, '')) && !f.split(' ').every((w) => words.has(w)); });
+  return lost ? bad('record-integrity', `the saved page does not print "${lost.name}"`) : null;
+}
+
+/** Load the file. A bad record is kept with its problem, so a line on it is refused with that reason. */
+export async function loadOfficialRecords(json: string, read: SavedPageReader): Promise<OfficialRecords> {
+  let f: OfficialRecordsFile;
+  try { f = JSON.parse(json); } catch { return { byUrl: new Map(), fileProblem: 'the official-records file is not valid JSON' }; }
+  if (f?.version !== 1 || !Array.isArray(f.records) || !f.records.length || !f.rosters) {
+    return { byUrl: new Map(), fileProblem: 'the official-records file has no records' };
+  }
+  if (hasParty(f)) return { byUrl: new Map(), fileProblem: 'the official-records file carries a party field' };
+  const byUrl = new Map<string, Loaded[]>();
+  for (const record of f.records) {
+    const roster = f.rosters[record.roster] ?? [];
+    const at = byUrl.get(record.url) ?? byUrl.set(record.url, []).get(record.url)!;
+    at.push({ record, roster, problem: await problemOf(record, roster, read) });
+  }
+  return { byUrl, fileProblem: null };
+}
+
+// ---------------------------------------------------------------------------------------------
+// Check
+// ---------------------------------------------------------------------------------------------
+
+export interface OfficialPerson { fullName: string; lastName: string; politicianId: string }
+
+/** Check one canonical line. `records` is null when the batch has no official-records file. */
+export function verifyOfficialLine(line: string, url: string, records: OfficialRecords | null, who: OfficialPerson): SnippetVerdict {
+  const no = (check: OfficialCheck, reason: string): SnippetVerdict => ({ verdict: 'official_record_refused', check, reason });
+  if (!records) return no('records-file', 'the batch has no official-records file');
+  if (records.fileProblem) return no('records-file', records.fileProblem);
+  const at = records.byUrl.get(url.trim());
+  if (!at) return no('known-url', 'no official record has this URL');
+  const l = parseOfficialLine(line);
+  if (!l) return no('record-match', 'the line is not in the canonical form');
+  const act = l.act === 'sponsor' ? 'sponsor' : 'vote';
+  const hits = at.filter(({ record: r }) => r.state === l.state && r.session === l.session && r.bill === l.bill
+    && r.chamber === l.chamber && r.date === l.date && r.act === act);
+  if (hits.length !== 1) return no('record-match', `${hits.length} records on this page match the bill, chamber, date and act`);
+  const { record, roster, problem } = hits[0];
+  if (problem) return no(problem.check, problem.reason);
+
+  const named = record.printed.filter((p) => p.name === l.printed);
+  if (!named.length) return no('name-printed', `the page does not print "${l.printed}"`);
+  if (named.length > 1) return no('one-member', `the page prints "${l.printed}" ${named.length} times`);
+  if (l.act !== 'sponsor' && named[0].side !== l.act.voted) return no('side', `the page lists "${l.printed}" under ${named[0].side}`);
+
+  const can = membersFor(l.printed, roster);
+  if (can.length !== 1) return no('one-member', `"${l.printed}" can be ${can.length} members of that chamber`);
+  const [member] = can;
+  // A second printed name that can also be this member means the roster or the list is not settled.
+  if (record.printed.some((p) => p !== named[0] && membersFor(p.name, roster).includes(member))) {
+    return no('one-member', `the page prints a second name that can be ${member.name}`);
+  }
+  if (member.name !== l.member || member.district !== l.district) return no('line-member', `"${l.printed}" is ${member.name}, District ${member.district}`);
+  if (!member.politician_id || member.politician_id !== who.politicianId) return no('linked-person', `${member.name} is not linked to this person`);
+  if (roster.filter((m) => m.politician_id === who.politicianId).length !== 1) return no('linked-person', 'two members are linked to this person');
+  if (!fitsAmong(member, roster, who.fullName, who.lastName)) return no('person-name', `${member.name} is not ${who.fullName}`);
+  return { verdict: 'verified', matchOffset: 0 };
+}
+
+/** Every line the records hold for this person, each already verified. An evidence builder writes these. */
+export function officialLinesFor(records: OfficialRecords, who: OfficialPerson): { url: string; line: string }[] {
+  const out: { url: string; line: string }[] = [];
+  for (const [url, at] of records.byUrl) {
+    for (const { record: r, roster } of at) {
+      const member = roster.find((m) => m.politician_id === who.politicianId);
+      if (!member) continue;
+      for (const p of r.printed) {
+        if (!membersFor(p.name, roster).includes(member)) continue;
+        const line = formatOfficialLine({ state: r.state, session: r.session, bill: r.bill, chamber: r.chamber, date: r.date, printed: p.name,
+          member: member.name, district: member.district, act: r.act === 'sponsor' ? 'sponsor' : { voted: p.side! } });
+        if (verifyOfficialLine(line, url, records, who).verdict === 'verified') out.push({ url, line });
+      }
+    }
+  }
+  return out;
+}

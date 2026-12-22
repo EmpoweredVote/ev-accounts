@@ -1,0 +1,147 @@
+import { createHash } from 'node:crypto';
+import { describe, expect, it } from 'vitest';
+import fixture from './__fixtures__/officialRecords.json' with { type: 'json' };
+import { formatOfficialLine, isOfficialHost, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
+  type OfficialMember, type OfficialRecord, type OfficialRecordsFile, type OfficialSide } from './officialRecordEvidence.js';
+import { verifyEvidence } from './researchVerifier.js';
+
+/* The Texas page is the Senate Journal's own words for SB 921, March 28, 2023, cut to the vote. The California page
+ * is the same vote's rows from the Legislature's data, one line per member. Rosters are every member of the chamber in that session. */
+type Fix = { f: OfficialRecordsFile; pages: Record<string, string> };
+const fresh = (): Fix => structuredClone({ f: fixture.file, pages: fixture.pages }) as unknown as Fix;
+const load = ({ f, pages }: Fix) => loadOfficialRecords(JSON.stringify(f), async (n) => {
+  if (!(n in pages)) throw new Error('no such file');
+  return { bytes: Buffer.from(pages[n]), text: pages[n] };
+});
+const sha = (s: string) => createHash('sha256').update(s).digest('hex');
+const rec = (x: Fix, bill: string) => x.f.records.find((r) => r.bill === bill) as OfficialRecord;
+const roster = (x: Fix, bill: string) => x.f.rosters[rec(x, bill).roster];
+const member = (x: Fix, bill: string, last: string) => roster(x, bill).find((m) => m.last_name === last) as OfficialMember;
+const line = (r: OfficialRecord, m: OfficialMember, printed: string, voted: OfficialSide = 'Yea') => formatOfficialLine({
+  state: r.state, session: r.session, bill: r.bill, chamber: r.chamber, date: r.date, printed, member: m.name, district: m.district, act: { voted } });
+const PARKER = 'aaaaaaaa-0000-4000-8000-000000000001';
+/** Tan Parker, linked by the test itself so no case depends on which links the fixture holds. */
+function parker() {
+  const x = fresh(); const m = member(x, 'SB921', 'Parker'); m.politician_id = PARKER;
+  return { x, r: rec(x, 'SB921'), m, who: { fullName: 'Tan Parker', lastName: 'Parker', politicianId: PARKER } };
+}
+const check = (v: ReturnType<typeof verifyOfficialLine>) => (v.verdict === 'official_record_refused' ? v.check : v.verdict);
+
+describe('official record lines', () => {
+  it('accepts a real Yes voter, and writes the same line it accepts', async () => {
+    const { x, r, m, who } = parker();
+    const L = await load(x);
+    expect(check(verifyOfficialLine(line(r, m, 'Parker'), r.url, L, who))).toBe('verified');
+    expect(officialLinesFor(L, who)).toEqual([{ url: r.url, line: line(r, m, 'Parker') }]);
+    expect(formatOfficialLine(parseOfficialLine(line(r, m, 'Parker'))!)).toBe(line(r, m, 'Parker'));
+  });
+
+  it.each(['Alvarado', 'Gutierrez', 'Menéndez', 'Zaffirini', 'Miles', 'Johnson'])('refuses Yes for %s, who voted No', async (last) => {
+    const x = fresh(); const r = rec(x, 'SB921');
+    const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const m = roster(x, 'SB921').find((q) => plain(q.last_name) === plain(last))!; m.politician_id = PARKER;
+    const p = r.printed.find((q) => membersFor(q.name, roster(x, 'SB921')).includes(m))!;
+    expect(p.side).toBe('Nay');
+    const L = await load(x); const who = { fullName: m.name, lastName: m.last_name, politicianId: PARKER };
+    expect(check(verifyOfficialLine(line(r, m, p.name, 'Nay'), r.url, L, who))).toBe('verified');
+    expect(check(verifyOfficialLine(line(r, m, p.name), r.url, L, who))).toBe('side');
+  });
+
+  it('refuses a member of the other chamber with the same surname', async () => {
+    const x = fresh(); const r = rec(x, 'SB921'); const senator = member(x, 'SB921', 'King');
+    const house = (fixture.otherChamber as OfficialMember[]).find((m) => m.last_name === 'King' && m.name !== senator.name)!;
+    expect(house).toBeTruthy();
+    const who = { fullName: house.name, lastName: 'King', politicianId: PARKER };
+    senator.politician_id = 'aaaaaaaa-0000-4000-8000-000000000002';
+    expect(check(verifyOfficialLine(line(r, senator, 'King'), r.url, await load(x), who))).toBe('linked-person');
+    // A wrong link does not help: the name is the senator's.
+    senator.politician_id = PARKER;
+    expect(check(verifyOfficialLine(line(r, senator, 'King'), r.url, await load(x), who))).toBe('person-name');
+    expect(check(verifyOfficialLine(line(r, house, 'King'), r.url, await load(x), who))).toBe('line-member');
+  });
+
+  it('refuses a shared surname, and accepts it once the page prints an initial or a district', async () => {
+    const { x, r, m, who } = parker();
+    roster(x, 'SB921').push({ ...m, name: 'Ann Parker', first_name: 'Ann', nickname: undefined, middle_name: undefined, district: '99', politician_id: undefined });
+    expect(membersFor('Parker', roster(x, 'SB921'))).toHaveLength(2);
+    expect(check(verifyOfficialLine(line(r, m, 'Parker'), r.url, await load(x), who))).toBe('one-member');
+    for (const printed of ['Parker, T.', 'T. Parker', 'Tan Parker', `Parker, ${m.district}th`, `Parker of the ${m.district}th`]) {
+      const y = structuredClone(x); const ry = rec(y, 'SB921');
+      ry.printed.find((p) => p.name === 'Parker')!.name = printed;
+      y.pages[ry.file] = y.pages[ry.file].replace('Parker', printed); ry.sha256 = sha(y.pages[ry.file]);
+      expect(check(verifyOfficialLine(line(ry, m, printed), ry.url, await load(y), who)), printed).toBe('verified');
+    }
+  });
+
+  it('refuses a former namesake: Gene Mullin voted, Kevin Mullin did not', async () => {
+    const x = fresh(); const r = rec(x, 'AB1294'); const gene = member(x, 'AB1294', 'Mullin');
+    expect(gene.first_name).toBe('Gene');
+    const p = r.printed.find((q) => /Mullin/.test(q.name))!;
+    gene.politician_id = PARKER; // the wrong link our data once held
+    const who = { fullName: 'Kevin Mullin', lastName: 'Mullin', politicianId: PARKER };
+    const L = await load(x);
+    expect(check(verifyOfficialLine(line(r, gene, p.name, p.side), r.url, L, { ...who, fullName: 'Gene Mullin' }))).toBe('verified');
+    expect(check(verifyOfficialLine(line(r, gene, p.name, p.side), r.url, L, who))).toBe('person-name');
+  });
+
+  it('refuses a tampered page, and a page re-hashed after a name was cut from it', async () => {
+    const { x, r, m, who } = parker();
+    const before = x.pages[r.file]; x.pages[r.file] = before.replace('Parker', 'Barker');
+    expect(x.pages[r.file]).not.toBe(before);
+    expect(check(verifyOfficialLine(line(r, m, 'Parker'), r.url, await load(x), who))).toBe('page-hash');
+    r.sha256 = sha(x.pages[r.file]);
+    expect(check(verifyOfficialLine(line(r, m, 'Parker'), r.url, await load(x), who))).toBe('record-integrity');
+  });
+
+  it('refuses a record whose names do not add up to the printed totals', async () => {
+    const x = fresh(); const r = rec(x, 'SB921'); const m = member(x, 'SB921', 'Miles'); m.politician_id = PARKER;
+    const p = r.printed.find((q) => q.name === 'Miles')!; expect(p.side).toBe('Nay'); p.side = 'Yea';
+    expect(check(verifyOfficialLine(line(r, m, 'Miles'), r.url, await load(x), { fullName: m.name, lastName: 'Miles', politicianId: PARKER }))).toBe('record-integrity');
+  });
+
+  it('refuses with a reason: no file, unreadable page, unknown address, wrong date, unlinked person, name not printed', async () => {
+    const { x, r, m, who } = parker(); const L = await load(x); const ok = line(r, m, 'Parker');
+    expect(check(verifyOfficialLine(ok, r.url, null, who))).toBe('records-file');
+    expect(check(verifyOfficialLine(ok, `${r.url}#x`, L, who))).toBe('known-url');
+    expect(check(verifyOfficialLine(ok.replace(r.date!, '2023-03-29'), r.url, L, who))).toBe('record-match');
+    expect(check(verifyOfficialLine(ok.replace('SB921', 'SB922'), r.url, L, who))).toBe('record-match');
+    expect(check(verifyOfficialLine(ok.replace('"Parker"', '"Tan"'), r.url, L, who))).toBe('name-printed');
+    expect(check(verifyOfficialLine(ok, r.url, L, { ...who, politicianId: 'someone-else' }))).toBe('linked-person');
+    delete x.pages[r.file];
+    expect(check(verifyOfficialLine(ok, r.url, await load(x), who))).toBe('page-hash');
+    const y = parker(); y.r.url = 'https://legiscan.com/TX/bill/SB921/2023';
+    expect(check(verifyOfficialLine(ok, y.r.url, await load(y.x), who))).toBe('known-url');
+    const z = parker(); (z.m as unknown as Record<string, string>).party = 'X';
+    expect(check(verifyOfficialLine(ok, r.url, await load(z.x), who))).toBe('records-file');
+  });
+
+  it('knows an official address', () => {
+    expect(isOfficialHost('https://journals.senate.texas.gov/x')).toBe(true);
+    expect(isOfficialHost('https://billstatus.ls.state.ms.us/x')).toBe(true);
+    for (const u of ['http://capitol.texas.gov/x', 'https://texas.gov.example.com/x', 'https://openstates.org/x']) expect(isOfficialHost(u)).toBe(false);
+  });
+});
+
+describe('official lines in verifyEvidence', () => {
+  const run = async (withFile: boolean, snippet?: string) => {
+    const { x, r, m, who } = parker(); const fetched: string[] = [];
+    const text = 'https://capitol.texas.gov/text'; const quote = 'one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty a b c d e f';
+    const res = await verifyEvidence({
+      stanceRows: [{ full_name: 'Tan Parker', politician_id: who.politicianId, topic_key: 't', value: 5, reasoning: '', source_urls: [r.url, text] }],
+      evidenceRows: [{ full_name: 'Tan Parker', topic_key: 't', source_url: r.url, snippet: snippet ?? line(r, m, 'Parker'), snippet_index: 1 },
+        { full_name: 'Tan Parker', topic_key: 't', source_url: text, snippet: quote, snippet_index: 2 }],
+      fetcher: async (u) => { fetched.push(u); return { ok: true, text: quote }; }, threshold: 1,
+      politicianNames: { 'Tan Parker': who }, officialRecords: withFile ? await load(x) : undefined });
+    return { res, fetched, url: r.url, text };
+  };
+  it('stores the official page, never fetches it live, and still checks the bill quote for the name', async () => {
+    const { res, fetched, url, text } = await run(true);
+    expect(res.pushable[0].verifiedSources.map((s) => s.url)).toEqual([url]);
+    expect(res.pushable[0].failedSources[0].snippets[0].verdict.verdict).toBe('name_not_present');
+    expect(fetched).toEqual([text]);
+  });
+  it('sends the row back when there is no official-records file or the line is malformed', async () => {
+    expect((await run(false)).res.pushable).toHaveLength(0);
+    expect((await run(true, 'Official record says Parker voted Yea.')).res.pushable).toHaveLength(0);
+  });
+});

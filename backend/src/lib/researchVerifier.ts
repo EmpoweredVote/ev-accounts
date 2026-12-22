@@ -13,6 +13,7 @@ import { isRollCallXmlUrl, parseRollCallLine, verifyRollCallLine } from './rollC
 import { isIgaRollCallUrl, parseIgaRollCallLine, verifyIgaRollCallLine } from './igaRollCallEvidence.js';
 import { isMaRollCallUrl, parseMaRollCallLine, verifyMaRollCallLine } from './maRollCallEvidence.js';
 import { isLegiscanUrl, parseLegiscanLine, verifyLegiscanLine, type GovernorTerm } from './legiscanEvidence.js';
+import { isOfficialLine, verifyOfficialLine, type OfficialRecords } from './officialRecordEvidence.js';
 import { isStateRollCallUrl, parseStateRollCallLine, verifyStateRollCallLine } from './stateRollCallEvidence.js';
 import { isActionAgendaUrl, parseActionAgendaLine, verifyActionAgendaLine } from './actionAgendaEvidence.js';
 
@@ -87,7 +88,9 @@ export type SnippetVerdict =
   | { verdict: 'span_too_short'; spanWords: number }
   // I1 (2026-09-24): this evidence URL is not one of the row's research.csv sources, so it is
   // not verified or published whatever its snippets say.
-  | { verdict: 'url_not_cited' };
+  | { verdict: 'url_not_cited' }
+  // Official-record lane (officialRecordEvidence.ts): `check` is the check that refused the line.
+  | { verdict: 'official_record_refused'; check: string; reason: string };
 
 /**
  * Verify a snippet is genuinely drawn from ONE passage of the page.
@@ -505,8 +508,10 @@ export async function verifyEvidence(args: {
   memberLinkCheck?: (url: string, names: {
     fullName: string; lastName: string; aliases?: string[]; memberIds?: Record<string, string[]>;
   }) => Promise<boolean>;
+  /** Saved official vote and sponsor lists (officialRecordEvidence.ts). Absent = every official line is refused. */
+  officialRecords?: OfficialRecords | null;
 }): Promise<VerifyResult> {
-  const { stanceRows, evidenceRows, fetcher, threshold, politicianNames, match, ownSiteUrls, memberLinkCheck } = args;
+  const { stanceRows, evidenceRows, fetcher, threshold, politicianNames, match, ownSiteUrls, memberLinkCheck, officialRecords } = args;
 
   const grouped = new Map<string, Map<string, EvidenceRow[]>>();
   for (const ev of evidenceRows) {
@@ -543,9 +548,17 @@ export async function verifyEvidence(args: {
         failedSources.push({ url, snippets: judged });
         continue;
       }
-      const fetched = await fetcher(url);
+      // Official-record lane: checked against the saved official page, never the live one, so it comes before the fetch.
+      const pageSnippets = snippets.filter((ev) => !isOfficialLine(ev.snippet));
+      for (const ev of snippets.filter((e) => isOfficialLine(e.snippet))) {
+        const v = verifyOfficialLine(ev.snippet, url, officialRecords ?? null,
+          { fullName: names.fullName, lastName: names.lastName, politicianId: stance.politician_id });
+        judged.push({ snippet: ev.snippet, snippet_index: ev.snippet_index, verdict: v,
+          ...(v.verdict === 'verified' ? { matchedSpan: ev.snippet.trim() } : {}) });
+      }
+      const fetched = pageSnippets.length ? await fetcher(url) : { ok: true as const, text: '' };
       if (!fetched.ok) {
-        for (const ev of snippets) {
+        for (const ev of pageSnippets) {
           judged.push({
             snippet: ev.snippet,
             snippet_index: ev.snippet_index,
@@ -555,7 +568,7 @@ export async function verifyEvidence(args: {
           });
         }
       } else {
-        for (const ev of snippets) {
+        for (const ev of pageSnippets) {
           // Roll-call lane (rollCallEvidence.ts): a canonical vote line on a House roll-call XML is
           // checked field by field against the record; the line itself is the published span.
           if (isRollCallXmlUrl(url) && parseRollCallLine(ev.snippet)) {
