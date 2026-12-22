@@ -1418,6 +1418,50 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** Does a reference answer older than a ruling that reaches its bill still count as the truth in a measurement?
 - **Ruling:** yes go ahead (2026-12-18, answering the 7 theme proposals with the recommendations; standing instruction: go with recs, defensible and consistent). Recommendation A applied. Impact check 2026-12-18: no warning signs.
 - **Date and source:** 2026-12-18, Chris Andrews, proposal gun-policy.s5-reference-older-than-ruling.
+### gun-policy — a limit on having ammunition
+- **Question:** On gun-policy, is a limit or permit on having ammunition a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-ammunition-having-rung3.
+### gun-policy — records of who bought a gun
+- **Question:** On gun-policy, is a duty to keep or send records of gun buyers a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-buyer-records.
+### gun-policy — rules only on firing a gun
+- **Question:** On gun-policy, is a rule only on firing a gun counted?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-discharge-rules.
+### gun-policy — a carry permit made harder to keep (GAP-01)
+- **Question:** On gun-policy, is a shorter permit term or a new renewal duty a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-harder-to-keep-rung3.
+### gun-policy — a ban on one kind of ammunition
+- **Question:** On gun-policy, is a ban on one kind of ammunition a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-one-ammunition-kind.
+### gun-policy — a one-time extension of permits
+- **Question:** On gun-policy, is a one-time extension of permits in an emergency a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-one-time-extension.
+### gun-policy — accessories that are not a gun or magazine (GAP-04)
+- **Question:** On gun-policy, how is a ban on another gun accessory read?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-other-accessories.
+### gun-policy — steps for refusing or ending a permit
+- **Question:** On gun-policy, is a change to how a permit is refused, appealed or revoked a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-permit-refusal-and-revocation-steps.
+### gun-policy — penalties for breaking state pre-emption
+- **Question:** On gun-policy, how is a penalty or right to sue for breaking state gun pre-emption read?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-preemption-remedies.
+### gun-policy — who may ask for a red-flag order
+- **Question:** On gun-policy, is widening who may ask a court for an existing red-flag order a rung act?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-red-flag-petitioners.
+### gun-policy — rules on how a seller runs the business
+- **Question:** On gun-policy, how is a rule on how a gun or ammunition seller runs the business read?
+- **Ruling:** yes, approve all 11 gun policy rules
+- **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-seller-business-rules.
 ## Research-stances rulings
 
 Rulings the `research-stances` card cites. Researchers read them in `sheets/researcher.md`, which is generated from
