@@ -369,6 +369,19 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-12-11, Chris Andrews (`docs/superpowers/specs/2026-12-12-stance-skills-running-without-chris-design.md`
   §2, §5.3; the project 1 design §1).
 - **Scope:** every topic.
+### A "local" topic still places officials at every level
+- **Ruling:** No. "Local" says where most evidence is expected, not who is placed. Every topic researches and places
+  officials at every level, with the standing exceptions (judges, school boards, and a question that reads only for
+  "your community").
+- **How:** `compass_topic_roles` holds one setting for all seasons, so do not add a level there before the draft
+  season opens: it would put the open season's question to those voters. When the draft question reads at every
+  level, list the topic in `DRAFT_EXTRA_LEVELS` (`backend/src/lib/topicApplicability.ts`). When the season opens, a
+  migration adds the levels to the table and the entry is removed.
+- **When:** settle a topic's levels at Stage 4, not at the write step. On homelessness-response, 251 finished
+  placements were refused at the last step.
+- **Date and source:** 2026-12-22, Chris Andrews, homelessness-response Stage 5
+  (`.planning/research/s3-prep-homelessness-response/TRAIL.md` T45).
+- **Scope:** every topic.
 ## Stage 5 rulings
 
 ### A sponsorship of a near-unanimous bill is gated like the vote

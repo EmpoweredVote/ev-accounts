@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  appliesFromRoles, appliesToLevel, levelForDistrict, isCommunityCollegeBoard, namesSchoolBoard, ownWordsLevels,
+  appliesFromRoles, appliesToLevel, levelForDistrict, isCommunityCollegeBoard, namesSchoolBoard, ownWordsLevels, rolesForSeason,
 } from './topicApplicability.js';
 
 describe('appliesFromRoles', () => {
@@ -129,5 +129,27 @@ describe('namesSchoolBoard', () => {
     [[null, undefined], false],
   ] as const)('%j -> %s', (labels, want) => {
     expect(namesSchoolBoard(labels)).toBe(want);
+  });
+});
+
+describe('rolesForSeason', () => {
+  const local = [{ role_scope: 'local', evidence_basis: 'record' }];
+  const applies = (key: string, roles: typeof local, status: string) => appliesFromRoles(rolesForSeason(key, roles, status));
+  it('adds the listed levels in the draft season', () => {
+    expect(applies('homelessness-response', local, 'draft')).toEqual({
+      applies_federal: true, applies_state: true, applies_local: true, applies_judicial: false, applies_school: false,
+    });
+  });
+  it.each(['open', 'closed', ''])('changes nothing when the season is %j', (status) => {
+    expect(rolesForSeason('homelessness-response', local, status)).toBe(local);
+  });
+  it('changes nothing for a topic that is not listed', () => {
+    expect(rolesForSeason('sidewalks', local, 'draft')).toEqual(local);
+    expect(rolesForSeason('constructor', local, 'draft')).toEqual(local);
+  });
+  it('keeps a stored row over the listed level, and never narrows a cross-cutting topic', () => {
+    const own = [...local, { role_scope: 'state', evidence_basis: 'own-words' }];
+    expect(ownWordsLevels(rolesForSeason('homelessness-response', own, 'draft'))).toEqual(['state']);
+    expect(rolesForSeason('homelessness-response', [], 'draft')).toEqual([]);
   });
 });

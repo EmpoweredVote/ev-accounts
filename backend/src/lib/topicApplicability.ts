@@ -53,6 +53,26 @@ export function appliesFromRoles(roles: TopicRoleRow[]): TopicApplicability {
 }
 
 /**
+ * Levels a topic will be asked at when the DRAFT season opens, beyond today's `compass_topic_roles`.
+ *
+ * That table has one setting per topic, not per season, so adding a level early would put the OPEN season's question
+ * to that level's voters. "Local" says where evidence is expected, not who is placed (Chris Andrews, 2026-12-22;
+ * ruling process.local-topics-place-everyone). List a topic here only when its draft question reads at every level.
+ * When the season opens, a migration adds the rows to `compass_topic_roles` and the entry is removed here.
+ */
+export const DRAFT_EXTRA_LEVELS: Readonly<Record<string, readonly Level[]>> = {
+  'homelessness-response': ['federal', 'state'],
+};
+
+/** The role rows a season's batch is checked against. Every status but `draft` gets the stored rows unchanged. */
+export function rolesForSeason(topicKey: string, roles: TopicRoleRow[], seasonStatus: string): TopicRoleRow[] {
+  // No rows means cross-cutting: adding one would narrow the topic.
+  if (seasonStatus !== 'draft' || !roles.length) return roles;
+  const extra = Object.hasOwn(DRAFT_EXTRA_LEVELS, topicKey) ? DRAFT_EXTRA_LEVELS[topicKey] : [];
+  return [...roles, ...extra.filter((l) => !roles.some((r) => r.role_scope === l)).map((l) => ({ role_scope: l, evidence_basis: 'record' }))];
+}
+
+/**
  * The levels at which a topic is asked on own words only (CA_0302, codebook V2 "No-lever level").
  * A level the topic does not apply at is not listed: it is not asked at all, which is a different
  * fact from "asked, own words only".
