@@ -33,7 +33,7 @@ DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESE
 GOVINFO = os.path.join(RESEARCH, 'bill-text/govinfo')
 LEGISCAN_FROM = datetime.date(2026, 12, 24)
 UA = 'EmpoweredVoteBot/1.0'
-BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/2', 2.0
+BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/4', 2.0   # /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
 MIME = {'pdf': 'application/pdf', 'html': 'text/html', 'xml': 'application/xml', 'txt': 'text/plain'}
 STATE_NAMES = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND '
     'OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR'.split(), [s.replace('_', ' ') for s in
@@ -305,6 +305,16 @@ def decode(blob):
     except UnicodeDecodeError: return blob.decode('cp1252', 'replace')
 
 
+XML_PIECES = r'distribution-code|calendar|congress|session|enrolled-dateline|legis-num|current-chamber|action|action-date|action-desc|legis-type|official-title|enum|header|list-item|entry|toc-entry|level-header'
+
+
+def readable(blob, ftype):
+    """The page to read. Congress's XML prints its pieces with nothing between them, so "1st Session" and "H. J. RES. 104" came
+    out as one word and the bill's own number was not seen: a space goes after each piece that stands alone."""
+    page = decode(blob)
+    return re.sub(rf'(</(?:{XML_PIECES})>)(?=\S)', r'\1 ', page) if ftype == 'xml' else page
+
+
 def change_runs(text):
     """The marked runs that are changes. Indiana's printed legend is struck itself ("deletions appear in [-this style type-]")."""
     return [x for x in br.change_runs(text) if not re.fullmatch(r'(?i)\W*this\s+style\s+type\W*', x)]
@@ -329,7 +339,7 @@ def make_text(blob, ftype, state):
             else: note = 'The PDF change-mark reader failed.'
         if len(re.sub(r'\s', '', plain)) < 200: note = (note + ' The PDF holds almost no text: it may be a scan.').strip()
     elif ftype in ('html', 'xml'):
-        page = decode(blob); text = re.sub(r'\n\s*\n+', '\n\n', br.html_marked(page)); a, s = marks_reach.html_counts(page)
+        page = readable(blob, ftype); text = re.sub(r'\n\s*\n+', '\n\n', br.html_marked(page)); a, s = marks_reach.html_counts(page)
         plain = re.sub(r'\[-.*?-\]', '', text, flags=re.S); plain = re.sub(r'\{\+(.*?)\+\}', r'\1', plain, flags=re.S)
         runs = change_runs(text); struck = sum(x.startswith('[-') for x in runs); added = len(runs) - struck
         if runs: marked = text
@@ -352,10 +362,11 @@ def number_seen(c, head):
     dotted = r'[.\s]*'.join(k); no = r'[\s.:]*(?:No\.?|Number|NO\.?|N\.)?[\s.:]*0*' + n + r'(?!\d)'
     pats = [rf'(?<![A-Za-z]){dotted}{no}']
     if len(k) <= 2 and k[0] in 'HSA' and k[-1] in 'BFHSA': pats += [rf"(?<![A-Za-z]){k[0]}[.\s]*[BF]?{no}", rf"\b{SPELLED[k[0]]}\s+(?:ENROLLED\s+)?(?:FILE|BILL|ACT){no}", rf"\b{SPELLED[k[0]]}(?:\s*\.)*{no}"]
+    if c.get('state') == 'CO':   # Colorado prints the session's year before the number: HOUSE BILL 24-1247, SENATE BILL 24-049
+        yy = '|'.join(f'{y % 100:02d}' for y in range(c['start'], c['end'] + 1)); full = {'B': 'BILL', 'R': 'RESOLUTION', 'JR': 'JOINT RESOLUTION', 'CR': 'CONCURRENT RESOLUTION', 'JM': 'JOINT MEMORIAL', 'M': 'MEMORIAL'}
+        pats = [rf"(?<![A-Za-z])(?:{dotted}|{SPELLED[k[0]]} {full.get(k[1:], 'BILL')})\s*(?:{yy})[A-Z]?-0*{n}(?!\d)"]
     if k == 'LD': pats += [rf'(?:L\.\s?D\.|LEGISLATIVE DOCUMENT){no}']
     if k.endswith('JR') or k.endswith('CR') or k.endswith('R'): pats += [rf"\b{SPELLED.get(k[0], '#')}\s+(?:JOINT |CONCURRENT )?(?:RESOLUTION|CONSTITUTIONAL AMENDMENT){no}"]
-    if c['state'] == 'CO':   # HOUSE BILL 25-1062: the year is part of the number
-        pats = [rf"\b{SPELLED.get(k[0], '#')}\s+(?:JOINT |CONCURRENT )?(?:BILL|RESOLUTION|MEMORIAL)\s+{y % 100:02d}-0*{n}(?!\d)" for y in range(c['start'], c['end'] + 1)] + [rf'(?<![A-Za-z]){k}\s?{y % 100:02d}-0*{n}(?!\d)' for y in range(c['start'], c['end'] + 1)]
     if c['state'] == 'SC' and (int(n) >= 3000) == (k[0] == 'H'): pats += [rf'\bBill 0*{n}(?!\d)']   # one number series: the House starts at 3000
     if c['state'] == 'MA' and k in ('HD', 'SD'): pats += [rf'\b{SPELLED[k[0]]} DOCKET, NO\.? 0*{n}(?!\d)']
     if c['state'] == 'TX': h = re.sub(r'\.A?\s?No\.A', '. No. ', h)   # a hard space that the PDF text gives as "A"
@@ -375,7 +386,7 @@ def check_identity(c, blob, ftype, text, url, session_proof=None):
     if len(f) < ot.MIN_CHARS: raise Refusal('error-page', f'only {len(f)} characters of text (an error page or an empty script page)')
     hit = [w for w in ot.BLOCKED if w in low[:3000]]
     if hit: raise Refusal('error-page', f'reads as a block or error page ({hit[0]!r})')
-    if not re.search(r'(?i)enact|amend|section|sec\.|resolv|repeal', f): raise Refusal('wrong-document', 'no words of a bill (enact, amend, section, resolved)')
+    if not re.search(r'(?i)enact|amend|section|sec\.|resolv|repeal|congress disapproves', f): raise Refusal('wrong-document', 'no words of a bill (enact, amend, section, resolved, Congress disapproves)')
     tm = re.search(r'(?is)<title[^>]*>(.*?)</title>', raw[:20000])   # Minnesota prints its site menu first: the page's title names the bill
     front = (html.unescape(tm[1]) + ' | ' if tm else '') + f[:4000]
     draft = not number_seen(c, front) and unnumbered_draft(c, f, url, session_proof)
@@ -393,6 +404,7 @@ def check_identity(c, blob, ftype, text, url, session_proof=None):
         seen = inurl or set(re.findall(r'(?<!\d)(?:19|20)\d\d(?!\d)', front))   # a year in the address outranks any year the page mentions
         if c['state'] == 'TX': yrs |= {f"{(c['start'] - 1847) // 2}R"}; seen |= set(re.findall(r'\b\d\dR', front + ' ' + (url or '')))
         if c['state'] == 'OH': yrs |= {f"ga{(c['start'] - 1753) // 2}"}; seen |= {f'ga{m}' for m in re.findall(r'general_assembly_(\d+)/', url or '')}   # 2017 is the 132nd
+        if c['state'] == 'US': yrs |= {f"c{(c['start'] - 1787) // 2}"}; seen |= {f'c{m}' for m in re.findall(r'(?i)\b(\d{2,3})(?:st|nd|rd|th)\s+congress', front)}   # 2017 is the 115th
         if c['state'] == 'KY': seen |= {f'20{m}' for m in re.findall(r'(?<!\d)(\d\d)\s?RS\b', front + ' ' + (url or ''))}
         if c['state'] == 'CO': seen |= {f'20{m}' for m in two if re.search(rf"{m}-0*{c['number']}(?!\d)", front)}
         if not yrs & seen: raise Refusal('wrong-document', f"no year of {c['start']}-{c['end']} in its front or address: which session it is from is not proven")
@@ -541,7 +553,7 @@ def make_text_for_check(blob, state):
         with tempfile.NamedTemporaryFile(suffix='.pdf') as t:
             t.write(blob); t.flush(); r = subprocess.run(['pdftotext', '-enc', 'UTF-8', '-layout', t.name, '-'], capture_output=True)
             return r.stdout.decode('utf-8', 'replace')
-    return br.html_marked(decode(blob)) if ft in ('html', 'xml') else decode(blob)
+    return br.html_marked(readable(blob, ft)) if ft in ('html', 'xml') else decode(blob)
 
 
 def held_candidates(store, b):

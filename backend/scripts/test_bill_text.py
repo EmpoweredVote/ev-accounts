@@ -79,7 +79,7 @@ class T(unittest.TestCase):
         def see(st, k, n, y, text): return bt.number_seen({'state': st, 'kind': k, 'number': n, 'start': y, 'end': y + (st in ('SC', 'MA'))}, text)
         for c in (('CO', 'HB', '1062', 2025, 'HOUSE BILL 25-1062 BY'), ('CO', 'SJR', '5', 2024, 'SENATE JOINT RESOLUTION 24-005'), ('SC', 'H', '3009', 2021, 'Session, 2021-2022 Bill 3009'),
                   ('SC', 'S', '129', 2021, 'Session Bill 129'), ('MA', 'HD', '352', 2023, 'HOUSE DOCKET, NO. 352 FILED'), ('TX', 'HB', '3466', 2023, 'H.B.ANo.A3466 1 AN ACT')): self.assertTrue(see(*c), c)
-        for c in (('CO', 'HB', '1062', 2024, 'HOUSE BILL 25-1062 BY'), ('CO', 'SB', '1062', 2025, 'HOUSE BILL 25-1062 BY'), ('CO', 'HB', '106', 2025, 'HOUSE BILL 25-1062 BY'), ('SC', 'S', '3009', 2021, 'Bill 3009'),
+        for c in (('CO', 'HB', '1062', 2024, 'HOUSE BILL 25-1062 BY'), ('CO', 'SB', '1062', 2025, 'HOUSE BILL 25-1062 BY'), ('CO', 'HB', '106', 2025, 'HOUSE BILL 25-1062 BY'), ('CO', 'HB', '25', 2025, 'HOUSE BILL 25-1062 BY'), ('SC', 'S', '3009', 2021, 'Bill 3009'),
                   ('GA', 'HB', '3009', 2021, 'Bill 3009'), ('SC', 'H', '3009', 2021, 'Bill 30091'), ('MA', 'HD', '352', 2023, 'HOUSE DOCKET, NO. 3520'), ('MA', 'SD', '352', 2023, 'HOUSE DOCKET, NO. 352'), ('TX', 'HB', '346', 2023, 'H.B.ANo.A3466')): self.assertFalse(see(*c), c)
 
     def test_the_page_title_names_the_bill_when_a_menu_comes_first(self):
@@ -147,6 +147,29 @@ class T(unittest.TestCase):
             with self.assertRaises(bt.Stop): bt.get(self.s, self.ID)
         finally: bt.TOOL = tool
         self.assertEqual(H.hits, ['/leave'] * 2)
+
+    XML = ('<?xml version="1.0"?><resolution><form><congress>115th CONGRESS</congress><session>1st Session</session><legis-num>H. J. RES. 45</legis-num>'
+           '<current-chamber>IN THE HOUSE</current-chamber><legis-type>JOINT RESOLUTION</legis-type><official-title>Disapproving the oil and gas rule.</official-title></form>'
+           '<text>That Congress disapproves the rule<quote>s</quote>, ' + 'and such rule shall have no force or effect. ' * 12 + '</text></resolution>').encode()
+
+    def test_federal_xml_pieces_do_not_run_together(self):
+        c = {'state': 'US', 'kind': 'HJRES', 'number': '45', 'start': 2017, 'end': 2018, 'special': '', 'session': '115', 'title': '', 'title2': ''}
+        for text in (bt.make_text(self.XML, 'xml', 'US')['plain'], bt.make_text_for_check(self.XML, 'US')):
+            self.assertIn('Session H. J. RES. 45 IN THE HOUSE', text); self.assertIn('rules,', text)     # a piece inside a sentence stays joined
+            self.assertIn('number in the document', bt.check_identity(c, self.XML, 'xml', text, 'u'))
+            with self.assertRaisesRegex(bt.Refusal, 'which session'): bt.check_identity({**c, 'start': 2019, 'end': 2020}, self.XML, 'xml', text, 'u')
+            with self.assertRaisesRegex(bt.Refusal, 'HJRES 46 is not'): bt.check_identity({**c, 'number': '46'}, self.XML, 'xml', text, 'u')
+
+    def test_colorado_prints_the_year_before_the_number(self):
+        def seen(kind, n, head, year=2024): return bt.number_seen({'state': 'CO', 'kind': kind, 'number': n, 'start': year, 'end': year}, head)
+        self.assertTrue(seen('HB', '1247', 'LLS NO. 24-0851.01 HOUSE BILL 24-1247 HOUSE SPONSORSHIP'))
+        self.assertTrue(seen('SB', '49', 'INTRODUCED SENATE BILL 24-049 SENATE SPONSORSHIP'))
+        self.assertTrue(seen('SJR', '3', 'SENATE JOINT RESOLUTION 24-003'))
+        self.assertFalse(seen('SB', '49', 'INTRODUCED SENATE BILL 24-050 SENATE SPONSORSHIP'))         # another number
+        self.assertFalse(seen('SB', '49', 'INTRODUCED SENATE BILL 23-049 SENATE SPONSORSHIP'))         # another year
+        self.assertFalse(seen('HB', '49', 'INTRODUCED SENATE BILL 24-049 SENATE SPONSORSHIP'))         # the other chamber
+        self.assertFalse(seen('SB', '49', 'LLS NO. 24-0049.01 SENATE SPONSORSHIP'))                   # the drafting number
+        self.assertFalse(bt.number_seen({'state': 'TX', 'kind': 'SB', 'number': '49', 'start': 2024, 'end': 2024}, 'SENATE BILL 24-049'))
 
     def test_a_busy_site_is_not_a_refusal(self):
         self.plant(cand('/busy'))
