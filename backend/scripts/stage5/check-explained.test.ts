@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { missing, type ExplainedRow } from './check-explained.js';
+import { codeMismatch, missing, type ExplainedRow } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, ...o });
@@ -22,4 +22,16 @@ describe('check-explained', () => {
     expect(missing(row({ outcome: 'no-stance', has_answer: false, has_explanation: false, sources: 0 }))).toBeNull();
     expect(missing(row({ outcome: 'other' }))).toMatch(/unknown outcome/);
   });
+});
+
+describe('codeMismatch: the draft holds what the newest code file says', () => {
+  const row = { politician_id: 'p1', outcome: 'seated', value: 5 };
+  it('passes when the outcome and the rung match', () => expect(codeMismatch(row, { outcome: 'seated', value: 5 })).toBeNull());
+  it('names a recode that was never saved: another rung', () =>
+    expect(codeMismatch({ ...row, value: 2 }, { outcome: 'seated', value: 3 })).toBe('draft seated 2, code file seated 3'));
+  it('names a recode that was never saved: a rung taken away', () =>
+    expect(codeMismatch(row, { outcome: 'doesnt-fit', value: null })).toBe('draft seated 5, code file doesnt-fit'));
+  it('names a placement with no code file behind it', () => expect(codeMismatch(row, null)).toBe('in the draft with no code file'));
+  it('ignores the blank answer value 0 of a person with no rung', () =>
+    expect(codeMismatch({ politician_id: 'p1', outcome: 'doesnt-fit', value: 0 }, { outcome: 'doesnt-fit' })).toBeNull());
 });

@@ -846,6 +846,13 @@ passage shows **nothing** on the profile. 🔴 **So section 7b is a required ste
 extra: a topic is not finished before this exits 0. Nothing in the run order started 7b, so by 2026-12-22 only 144 of
 898 such people on gun-policy and 90 of 1,659 on voting-rights had been through it, though each had a reason on file.
 
+Add `--codes <stage5>/codes` after every write **and after every recode**. It compares the draft with the newest code
+files and names each person whose outcome or rung differs, or who is in the draft with no code file. 🔴 A recode that
+nobody writes leaves the old rung in the draft and nothing else notices: 16 gun-policy people were out of step on
+2026-12-22, some for five days. Do not compare by hand through the answer rows: a `doesnt-fit` person can have none,
+and a hand check that day missed 7 of the 16 that way. A mismatch is not proof that the code file is right: read why
+it changed before you write it.
+
 **A topic's first write, and any hand-made write package** (ranked-choice-voting, 2026-12-22: the rehearsal passed and
 the first real state still stopped four times):
 
