@@ -40,4 +40,9 @@ ruled:
   of election is rung 1, so the four D.C. seats test that rule's use, not the rule. A seat that also names a vote, bill
   or signature still needs the official record of it. Record: the local planning folder
   `s3-prep-ranked-choice-voting/stage5/blind-check/`. Other topics keep the hold.
-
+- **Retired for `homelessness-response`** (2026-12-22, under Chris Andrews' standing yes for this topic: "go with your
+  recommendations, don't involve me unless its about a change to the rung wording"): blind check run 1 agreed on 68 of
+  70 own-words seats; the pass mark (67 of 70) was set before the reading. 25 blanks were mixed in and none was given
+  a rung. One fresh Opus reader. The 70 are seats both first readers had already agreed on, so the check shows
+  repeatability on clear cases. The two misses are held. Record: the local planning folder
+  `s3-prep-homelessness-response/stage5/blind-check/`.
