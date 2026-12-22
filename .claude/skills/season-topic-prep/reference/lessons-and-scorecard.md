@@ -26,6 +26,11 @@ Every stage of `season-topic-prep` and every `research-stances` run ends with th
 Run it when `npm run lessons -- due` exits 1 (5 or more lessons waiting), or once per season, whichever comes first.
 
 - A lesson seen in two or more runs (`seen_in`) becomes a change to the skill's text, in one pull request for Chris.
+- **A mistake that reached saved data, or a wrong result that was reported, does not wait for a second run** (Chris,
+  2026-12-22: "make sure to add these learnings automatically so we don't make the same mistake later"). The session that
+  finds it fixes it in the same piece of work, without being asked: a test that fails on the old code, then the fix in
+  the tool or gate, then the rule in the skill text, in one pull request. A note alone is not a fix. Then look for the
+  same mistake in what is already saved.
 - A lesson already fixed, or not seen again for a season, is deleted.
 - Before merging a review, or any pull request that changes only lessons, skill text or templates, run the Stage 5
   suite locally (`python3 backend/scripts/stage5/check_tools.py`, with `backend/node_modules/.bin` on PATH). CI skips
