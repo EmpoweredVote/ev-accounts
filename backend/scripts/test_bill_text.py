@@ -96,6 +96,15 @@ class T(unittest.TestCase):
         for k in (('2021',), ('',), ('', 'https://x.gov/Bill/2021/6001'), ('2020', 'https://x.gov/Bill/2021/6001')):
             with self.assertRaisesRegex(bt.Refusal, 'which session'): go(*k)
 
+    def test_a_pdf_and_a_web_page_of_one_version_are_one_text(self):
+        V = 'https://lis.virginia.gov/cgi-bin/legp604.exe?221+ful+'; W = 'http://lawfilesext.leg.wa.gov/Biennium/2023-24/'; X = 'capitol.texas.gov/tlodocs/88R/billtext/'; M = 'legis/bills/getPDF.asp?paper=HP0644&snum=131&item='
+        for a, b in ((V + 'SB275+hil', V + 'SB275+pdf'), (W + 'Pdf/Bills/1609.pdf', W + 'Htm/Bills/1609.htm'), ('https://' + X + 'html/HB03832E.htm', 'http://' + X + 'pdf/HB03832E.PDF'),
+                     ('https://legislature.maine.gov/' + M + '1', 'https://www.mainelegislature.org/' + M + '1')): self.assertEqual(bt.one_text(a), bt.one_text(b))
+        for a, b in ((V + 'SB275+hil', V + 'SB275S1+pdf'), (W + 'Pdf/Bills/1609.pdf', W + 'Htm/Bills/1609-S.htm'), ('https://' + X + 'html/HB03832E.htm', 'https://' + X + 'pdf/HB03832F.pdf'),
+                     ('https://legislature.maine.gov/' + M + '1', 'https://www.mainelegislature.org/' + M + '2'), (W + 'a/1609.htm', W + 'b/1609.htm')): self.assertNotEqual(bt.one_text(a), bt.one_text(b))
+        self.plant(cand('/lib')); bt.get(self.s, self.ID); n = len(H.hits); c = cand('/lib'); c['texts'][0].update(state_link=BASE + '/lib.pdf', date='2020-01-01'); self.plant(c)
+        self.assertEqual(bt.get(self.s, self.ID)[1], 'held'); self.assertEqual(len(H.hits), n)
+
     def test_a_kentucky_draft_needs_its_listed_address(self):
         c = {'state': 'KY', 'kind': 'HB', 'number': '108', 'start': 2017, 'end': 2017, 'special': '', 'title': 'AN ACT relating to firearms, including ammunition', 'title2': None}
         u = 'https://apps.legislature.ky.gov/recorddocuments/bill/17RS/HB108/bill.pdf'; t = 'UNOFFICIAL COPY 17 RS BR 816 1 AN ACT relating to firearms, including ammunition. SECTION 1.' + FILL
