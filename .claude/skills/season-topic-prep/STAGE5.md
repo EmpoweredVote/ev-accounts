@@ -60,6 +60,9 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   enforces it). After it passes, each batch is written and approved when its check sets hold (`auto_yes.py`, ruling
   `process.draft-writes-free`), one batch at a time; what does not hold goes on the list (SKILL.md "The list").
 - `--season draft` on every step. Stage 5 never researches or writes the open season.
+- 🔴 **Everyone researched is explained** (Chris Andrews, 2026-12-22). A placement cites its source. A blank says the
+  person was researched and why no rung fits; it needs no source link. Save both **when the person is coded**: a
+  `doesnt-fit` code still names the finding that was read, or the write refuses it. Step 16 checks the result.
 - **Search each person once per topic per season.** Everyone on the roster gets an own-words search, including
   people a vote on file already places: a vote saves the record search, not the own-words search.
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
@@ -819,10 +822,38 @@ holds (each condition is in its docstring; exit 4 = a `batch-held` item, nothing
 seat (one full name per line) while the topic's blind check (section 8) has not passed; the check fails without it.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
 
+**16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
+Exit 1 lists who lacks an answer, an explanation or (for a placement) a source. A `doesnt-fit` person with neither a
+summary nor a quoted passage shows **nothing** on the profile: section 7b fills it. A topic is not finished before this
+exits 0. On its first run (2026-12-22) it found 568 such blanks on gun-policy and 1,206 on voting-rights.
+
+**A topic's first write, and any hand-made write package** (ranked-choice-voting, 2026-12-22: the rehearsal passed and
+the first real state still stopped four times):
+
+- **Rehearse the commands you will run.** Same script and same flags, with `--apply` the only difference. The real
+  script had lost `--official-records`.
+- **Rehearse the approval too.** The verifier accepting a line does not mean `approve-batch.ts` will: it has its own
+  test, `validStoredSpan` (`src/lib/researchEvidenceService.ts`). A new kind of evidence line is added to the verifier,
+  to `validStoredSpan` and to the gates in one PR, with a test in each. This was missed for Utah in 2026-11 and again here.
+- **Read the refusals in the dry run, not only the acceptances.** `refused (N)` must be 0, and accepted + blank + held
+  must equal the roster. Fourteen refused blanks sat unread in the rehearsal's output.
+- **First write one small state with a placement, then one that also has a blank.** Read both back, run the undo inside
+  a transaction that ends in ROLLBACK, and compare the counts. Then the rest, one state at a time, stopping at the
+  first count that differs. Count from `readback.ts`, not from log lines: `--apply` prints each row twice.
+
+**Reading an official vote or sponsor page:**
+
+- The number of names read for each side must equal the total the page prints; if not, compare nothing from it. Kansas
+  prints the vote before the name, and reading it after the name moved two people to the wrong side.
+- The page must print the vote's date, or a second official page must. Our stored date can be a day late (Open States
+  stores UTC), so it is never proof of itself.
+- Match people by id, never by name: 14 people looked missing because two files spelled them differently.
+
 **What voters see when the season opens.** The profile reads
 `GET /api/compass/politicians/:id/research-states` (and the candidate route). It shows:
 
 - **No stance found:** "We researched {name} and found no public stance on {topic}." and the research date.
+- **Record that fits no rung, with no summary and no passage:** nothing. Step 16 finds these people.
 - **Own words:** the checked passages under "In their own words — not a position on the scale", each with its
   source and date. A local record appears in plain words.
 - **Seated:** the topic shows as today. A seat in the same or a newer season hides the research state.

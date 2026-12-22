@@ -35,5 +35,8 @@ Read this when `next_step.py` prints "Stage 5 set-up". It replaces working the s
 contrasting states), then the queue's states through `desk.py slim` in a terminal, one state per desk. The early
 check's stop is in STAGE5.md; it is the first point where the rungs meet this topic's whole roster.
 
+The first write follows STAGE5.md "A topic's first write": the rehearsal includes the approval, and one small state goes
+first. The topic is finished only when `check-explained.ts` exits 0.
+
 A state with no legislature profile (`backend/data/legislatures/<xx>.json`) needs a reader session before its desk;
 `desk.py start` says so (exit 3).
