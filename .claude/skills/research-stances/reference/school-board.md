@@ -45,6 +45,9 @@ NOT been checked against the statute. Confirm the statute before you rely on it.
   challenge or appeal. A vote to adopt a state-required procedure is not evidence (S2). IN HEA 1447
   (2023, to verify) requires a removal procedure, so rung 1 cannot be absolute for harmful-to-minors
   material; UT and TX (to verify) may do the same.
+  Found over 42 boards (2026-12-22): collect votes on single books as well as policy votes. Record whether the item is
+  about the library or a classroom reading list; many votes are about classrooms only. Record the grades a content rule
+  covers. A removal "due to the law" is not evidence (S2). Adopting an unseen policy text shows nothing: get the text.
 - education-school-budget: a vote to put a referendum on the ballot is rung-1 evidence; a routine
   maximum-levy advertisement is not (IN practice, to verify). In a fiscally dependent district (VA, MA,
   to verify), rungs 1 and 5 are positions on the budget request — seat them on the member's vote on
