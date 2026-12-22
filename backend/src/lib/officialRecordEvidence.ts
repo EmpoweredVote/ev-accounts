@@ -40,6 +40,8 @@ export interface OfficialRecord {
   url: string;
   /** The saved page, relative to the records file, and its sha256. */
   file: string; sha256: string;
+  /** A second saved official page, for a vote page that prints no date (a bill history): it must print the date and the bill. */
+  date_page?: { url: string; file: string; sha256: string };
   /** The totals the page prints. Required for a vote: the names must add up to them. */
   tally?: { yea: number; nay: number };
   /** Every name the page prints for this record, exactly as printed; `side` for a vote. */
@@ -50,7 +52,7 @@ export interface OfficialRecord {
 export interface OfficialRecordsFile { version: 1; records: OfficialRecord[]; rosters: Record<string, OfficialMember[]> }
 
 /** The checks, in order. A refusal reports the first one that failed. */
-export const CHECKS = ['records-file', 'known-url', 'record-match', 'page-hash', 'record-integrity', 'name-printed', 'side',
+export const CHECKS = ['records-file', 'known-url', 'record-match', 'page-hash', 'page-date', 'record-integrity', 'name-printed', 'side',
   'one-member', 'line-member', 'linked-person', 'person-name'] as const;
 export type OfficialCheck = (typeof CHECKS)[number];
 
@@ -159,6 +161,34 @@ export interface OfficialRecords { byUrl: Map<string, Loaded[]>; fileProblem: st
 const hasParty = (x: unknown): boolean => !!x && typeof x === 'object'
   && Object.entries(x).some(([k, v]) => (!Array.isArray(x) && /party/i.test(k)) || hasParty(v));
 
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+/** Does the page print this day? A month and day alone ("03/07", Idaho) count only when the page prints the year too. */
+export function printsDate(text: string, iso: string): boolean {
+  const [y, m, d] = iso.split('-'); const M = Number(m); const D = Number(d); const name = MONTHS[M - 1];
+  if (!name) return false;
+  const has = (re: string) => new RegExp(`(?<!\\d)(?:${re})(?!\\d)`, 'i').test(text);
+  const md = `0?${M}([/-])0?${D}`;
+  return has(`${y}-${m}-${d}|${y}${m}${d}`) || has(`${md}\\1(?:${y}|${y.slice(2)})`)
+    || has(`(?:${name}|${name.slice(0, 3)}\\.?|${name.slice(0, 4)}\\.)\\s+0?${D},?\\s+${y}`) || has(`0?${D}\\s+(?:${name}|${name.slice(0, 3)})\\.?,?\\s+${y}`)
+    || (has(`${m}/${d}(?!/)`) && has(y));
+}
+
+/** The stored date is our own data, so the page must print it: Ohio's were a day late until someone looked (2026-12-22). */
+async function dateProblem(r: OfficialRecord, date: string, text: string, read: SavedPageReader): Promise<string | null> {
+  if (printsDate(text, date)) return null;
+  const h = r.date_page;
+  if (!h) return `the saved page does not print ${date}`;
+  if (!isOfficialHost(h.url)) return `${h.url} is not an official site`;
+  let page: { bytes: Uint8Array; text: string };
+  try { page = await read(h.file); } catch (e) { return `the date page cannot be read: ${(e as Error).message}`; }
+  if (createHash('sha256').update(page.bytes).digest('hex') !== h.sha256) return 'the date page does not have the hash in the file';
+  const [, kind, n] = /^([A-Z]+)0*(\d+)/.exec(r.bill) ?? [];
+  const bill = kind && new RegExp(`(?<![A-Za-z])${kind.split('').join('[. ]*')}[. ]*(?:No\\.? *)?0*${n}(?!\\d)`, 'i').test(page.text);
+  if (!bill) return `the date page does not print ${r.bill}`;
+  return printsDate(page.text, date) ? null : `the date page does not print ${date}`;
+}
+
 async function problemOf(r: OfficialRecord, roster: OfficialMember[], read: SavedPageReader): Promise<Problem | null> {
   const bad = (check: OfficialCheck, reason: string): Problem => ({ check, reason });
   if (!isOfficialHost(r.url)) return bad('known-url', `${r.url} is not an official site`);
@@ -169,6 +199,8 @@ async function problemOf(r: OfficialRecord, roster: OfficialMember[], read: Save
   if (!roster?.length) return bad('record-integrity', `no roster "${r.roster}"`);
   if (r.act === 'vote') {
     if (!r.date) return bad('record-integrity', 'a vote needs its date');
+    const late = await dateProblem(r, r.date, page.text, read);
+    if (late) return bad('page-date', late);
     const n = (s: OfficialSide) => r.printed.filter((p) => p.side === s).length;
     if (!r.tally || n('Yea') !== r.tally.yea || n('Nay') !== r.tally.nay) {
       return bad('record-integrity', `the names (${n('Yea')}-${n('Nay')}) do not add up to the printed totals`);

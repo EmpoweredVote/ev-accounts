@@ -5,7 +5,7 @@ import { formatOfficialLine, isOfficialHost, loadOfficialRecords, membersFor, of
   type OfficialMember, type OfficialRecord, type OfficialRecordsFile, type OfficialSide } from './officialRecordEvidence.js';
 import { verifyEvidence } from './researchVerifier.js';
 
-/* The Texas page is the Senate Journal's own words for SB 921, March 28, 2023, cut to the vote. The California page
+/* The Texas page is the Senate Journal's own words for SB 921, March 28, 2023, cut to the day's heading and the vote. The California page
  * is the same vote's rows from the Legislature's data, one line per member. Rosters are every member of the chamber in that session. */
 type Fix = { f: OfficialRecordsFile; pages: Record<string, string> };
 const fresh = (): Fix => structuredClone({ f: fixture.file, pages: fixture.pages }) as unknown as Fix;
@@ -143,5 +143,30 @@ describe('official lines in verifyEvidence', () => {
   it('sends the row back when there is no official-records file or the line is malformed', async () => {
     expect((await run(false)).res.pushable).toHaveLength(0);
     expect((await run(true, 'Official record says Parker voted Yea.')).res.pushable).toHaveLength(0);
+  });
+
+  describe('the date of the vote', () => {
+    /** The Texas page with its printed date changed, and the record's hash with it. */
+    const dated = (text: string) => {
+      const p = parker(); p.x.pages[p.r.file] = p.x.pages[p.r.file].replace('March 28, 2023', text); p.r.sha256 = sha(p.x.pages[p.r.file]); return p;
+    };
+    const judge = async (p: ReturnType<typeof parker>) => check(verifyOfficialLine(line(p.r, p.m, 'Parker'), p.r.url, await load(p.x), p.who));
+    it('starts from a page that prints it', () => { const { x, r } = parker(); expect(x.pages[r.file]).toContain('March 28, 2023'); });
+    it.each(['Mar. 28, 2023', '3/28/2023', '03-28-23', '2023-03-28', '20230328', '2023 Session: 03/28'])('reads "%s"', async (t) => { expect(await judge(dated(t))).toBe('verified'); });
+    // Ohio, 2026: our stored vote dates were a day late, and nothing compared them with the page.
+    it.each(['March 27, 2023', 'March 29, 2023', 'March 28, 2022', '13/28/2023', '3/281/2023', '03/28', 'no date'])('refuses a page that prints "%s"', async (t) => {
+      expect(await judge(dated(t))).toBe('page-date');
+    });
+    it('accepts a second saved official page that prints the date and the bill, and nothing less', async () => {
+      const second = (text: string, o: { url?: string; sha256?: string } = {}) => {
+        const p = dated('no date'); p.x.pages['h.txt'] = text;
+        p.r.date_page = { url: o.url ?? 'https://capitol.texas.gov/history', file: 'h.txt', sha256: o.sha256 ?? sha(text) }; return judge(p);
+      };
+      expect(await second('S.B. 921 history: 03/28/2023 Passed')).toBe('verified');
+      expect(await second('S.B. 921 history: 03/29/2023 Passed')).toBe('page-date');
+      expect(await second('S.B. 9210 history: 03/28/2023 Passed')).toBe('page-date');
+      expect(await second('S.B. 921 history: 03/28/2023 Passed', { url: 'https://example.com/h' })).toBe('page-date');
+      expect(await second('S.B. 921 history: 03/28/2023 Passed', { sha256: sha('x') })).toBe('page-date');
+    });
   });
 });
