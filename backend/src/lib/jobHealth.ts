@@ -34,6 +34,9 @@
  *     saved only after the run ends cleanly (not in a JOB_HEALTH_STALE_OVERRIDE_MINUTES test run), so a run whose
  *     email failed re-reports the same reads next day.
  *
+ *   - New officeholders with an empty profile (rule (m), 2026-12-22): Mondays only, one summary line for people who took
+ *     office 7 to 60 days ago and still have no photo or contact details (src/lib/officeholderProfiles.ts).
+ *
  * Proof-of-run signals come from the manifest in docs/JOB-API-SPLIT.md; keep RENDER_PROOFS in
  * step with it.
  */
@@ -41,6 +44,7 @@ import { pool } from './db.js';
 import { sendEmail } from './emailService.js';
 import { BURST_WINDOW_START_SQL } from './fecBurstResume.js';
 import { probeResendKey } from './resendKeyCheck.js';
+import { daysBefore, loadFollowUps, PROFILE_GRACE_DAYS, PROFILE_WINDOW_DAYS, profileGapSummary, readNewOfficeholders } from './officeholderProfiles.js';
 import { READ_VOLUME_MAX_LINES, readVolumeLogLines, readVolumeProblems, runReadVolumeCheck, saveReported, saveSnapshot } from './readVolume.js';
 import {
   evaluate,
@@ -410,7 +414,21 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     }
   };
 
+  // Rule (m): Mondays (UTC) only, and never in a TEST run. A failed read is reported as a problem, never skipped.
+  const profileProblems: Problem[] = [];
+  if (now.getUTCDay() === 1 && staleOverrideMinutes === undefined) {
+    try {
+      const people = await readNewOfficeholders(pool, daysBefore(now, PROFILE_WINDOW_DAYS), daysBefore(now, PROFILE_GRACE_DAYS));
+      const what = profileGapSummary(people, loadFollowUps(), daysBefore(now, 0));
+      console.info(`[job-health] officeholder profiles: ${people.length} new officeholder(s) checked`);
+      if (what) profileProblems.push({ job: 'officeholder-profiles', what, since: null });
+    } catch (err) {
+      profileProblems.push({ job: 'officeholder-profiles', what: `the check could not run: ${(err as Error).message}`, since: null });
+    }
+  }
+
   const problems = [
+    ...profileProblems,
     ...evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, archiveGaps, archiveHeld, archiveCheckError, staleOverrideMinutes }),
     ...readVolumeProblems(
       readVolume ? { result: readVolume.result, classified: readVolume.classified, texts: readVolume.texts } : { error: readVolumeError },
