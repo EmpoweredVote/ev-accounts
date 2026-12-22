@@ -33,7 +33,7 @@ DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESE
 GOVINFO = os.path.join(RESEARCH, 'bill-text/govinfo')
 LEGISCAN_FROM = datetime.date(2026, 12, 24)
 UA = 'EmpoweredVoteBot/1.0'
-BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/4', 2.0   # /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
+BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/5', 2.0   # /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
 MIME = {'pdf': 'application/pdf', 'html': 'text/html', 'xml': 'application/xml', 'txt': 'text/plain'}
 STATE_NAMES = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND '
     'OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR'.split(), [s.replace('_', ' ') for s in
@@ -312,6 +312,7 @@ def readable(blob, ftype):
     """The page to read. Congress's XML prints its pieces with nothing between them, so "1st Session" and "H. J. RES. 104" came
     out as one word and the bill's own number was not seen: a space goes after each piece that stands alone."""
     page = decode(blob)
+    if ftype == 'xml' and '<caml:' in page: return re.sub(r'(</caml:\w+>)(?=\S)', r'\1 ', page)   # California's bulk files, the same trouble
     return re.sub(rf'(</(?:{XML_PIECES})>)(?=\S)', r'\1 ', page) if ftype == 'xml' else page
 
 
@@ -473,6 +474,7 @@ def legiscan_copy(c, t):
 
 def save(store, c, version, vdate, url, blob, obtained, method, evidence, fetched_at=None):
     """Original, made text, then the row. Read back before the row is written, so a row never names a missing file."""
+    url = version_url(url, version, vdate)
     ftype, h = file_type(blob), sha(blob); m = make_text(blob, ftype, c['state'])
     base = f"{'us' if c['state'] == 'US' else c['state'].lower()}/{h}"; path = f'{base}.{ftype}'
     store.write(path, blob, MIME[ftype])
@@ -505,11 +507,32 @@ def one_text(u):
     return re.sub(r'\.(pdf|html?)$', '', re.sub(r'/(pdf|html?)/', '/', u))
 
 
+WHOLE_BILL = re.compile(r'(?i)leginfo(?:\.legislature)?\.ca\.gov/faces/bill(?:Text|Nav)Client|iga\.in\.gov/legislative/\d+/bills/(?:house|senate)/\d+/?(?:#|$)')
+
+
+def whole_bill(u): return bool(WHOLE_BILL.search(u or '')) and 'version=' not in u
+
+
+def version_url(u, name, date):
+    """California and Indiana list one page address for every version of a bill. The part after # keeps our rows apart and opens the same page."""
+    return u if not whole_bill(u) or '#' in u else f"{u}#{'-'.join(x for x in (re.sub(r'[^A-Za-z0-9]+', '-', name or ''), date) if x)}"
+
+
+def same_version(d, t):
+    a, b = (d['version_name'] or '').lower().split(), (t.get('type') or '').lower().split()
+    if not whole_bill(t['state_link']): return one_text(d['source_url']) == one_text(t['state_link'])
+    fa, fb = (urllib.parse.urlsplit(u).fragment for u in (d['source_url'], t['state_link']))
+    return bool(norm_url(d['source_url']) == norm_url(t['state_link']) and ((fa and fa == fb) or (a[:1] == b[:1] and str(d['version_date'] or '') == (t.get('date') or ''))))
+
+
 def held(docs, t, version):
     """Our copy that answers the question, or None: the same address, the same name and date, or (no list) the best we have."""
     if t:
         for d in docs:
-            if one_text(d['source_url']) == one_text(t['state_link']) or (d['version_name'].lower() == (t.get('type') or '').lower() and d['version_date'] and d['version_date'] == t.get('date')): return d
+            if same_version(d, t) or (d['version_name'].lower() == (t.get('type') or '').lower() and d['version_date'] and d['version_date'] == t.get('date')):
+                a, b = d['version_name'].lower(), (t.get('type') or '').lower()   # one document, two names for it: say so
+                if a[:5] not in b and b[:5] not in a and not {a[:5], b[:5]} <= {'prefi', 'intro', 'filed'}: d['_note'] = f'The list calls this address "{t.get("type")}"; we hold it as "{d["version_name"]}": check on the page itself which version it is.'
+                return d
         return None
     L = [d for d in docs if version.lower() in d['version_name'].lower()] if version else ([d for d in docs if is_final(d['version_name'])] or docs)
     return max(L, key=lambda d: d['version_date'] or '') if L else None
@@ -528,6 +551,7 @@ def get(store, bid, version=None, session=None, special=None, title=None, offlin
         raise Stop(f"{b['id']}: {why}")
     if not t: return fallback(f"no {version or ''} text address is listed for {key}".replace('  ', ' ') + '; find the official address and use `put`')
     if offline and not t.get('zip'): return fallback(f"{t['type']} text not held, and --offline")
+    if whole_bill(t['state_link']) and c['state'] == 'CA' and t is not c['texts'][-1]: return fallback(f"the {t['type']} text of {t.get('date') or 'an unknown date'} is not held, and the state's page shows only the newest version")
     url = t['state_link']; r = store.refusal(url)
     if r and retry: store.allow_retry(url, retry); r = None
     lane = fetch
