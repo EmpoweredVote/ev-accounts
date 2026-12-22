@@ -399,6 +399,16 @@ describe('compareWithPoliticians — a blank is not a position', () => {
     expect(result.alignment_score).toBe(100);
     expect(result.topics).toHaveLength(1);
   });
+
+  it.each([[5, 20], [4, 25], [null, 20]])('divides the distance by the topic\'s own %s rungs', async (rung_count, score) => {
+    const far = rung_count ?? 5;
+    mockQuery
+      .mockResolvedValueOnce({ rows: [{ topic_id: 't1', value: '1' }] })
+      .mockResolvedValueOnce({ rows: [{ topic_id: 't1', value: String(far), full_name: 'A', rung_count }] });
+
+    const [result] = await compareWithPoliticians('u1', ['p1']);
+    expect(result.alignment_score).toBe(score);
+  });
 });
 
 // A blanked answer has no rung, so `cs` finds no stance text and stance_text is

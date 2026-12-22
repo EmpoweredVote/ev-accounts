@@ -52,13 +52,13 @@ export function fillTemplate(template: string, values: Record<string, string>): 
 }
 
 /**
- * The question and its five rungs as the prompts show them. Refuses anything but exactly rungs 1–5, so a partial
- * ladder is never shown as the ladder.
+ * The question and its rungs as the prompts show them. Refuses anything but exactly rungs 1 to `size` (five unless
+ * the topic is a ruled exception: `ladderSize`), so a partial ladder is never shown as the ladder.
  */
-export function formatLadderText(questionText: string, rungs: Rung[]): string {
+export function formatLadderText(questionText: string, rungs: Rung[], size: 4 | 5 = 5): string {
   const values = rungs.map((r) => r.value).sort((a, b) => a - b);
-  if (values.join(',') !== '1,2,3,4,5') {
-    throw new TemplateFillError(`expected rungs 1-5, got [${values.join(', ')}]`);
+  if (values.join(',') !== Array.from({ length: size }, (_, i) => i + 1).join(',')) {
+    throw new TemplateFillError(`expected rungs 1-${size}, got [${values.join(', ')}]`);
   }
   if (!questionText.trim()) throw new TemplateFillError('the question text is empty');
   const blank = rungs.filter((r) => !r.text.trim()).map((r) => r.value);

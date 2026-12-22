@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, it, expect } from 'vitest';
+import { ladderSize } from './ladderSize.js';
 import { fillTemplate, formatLadderText, templateSlots, TemplateFillError } from './stage5Template.js';
 
 const templates = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates');
@@ -61,5 +62,13 @@ describe('formatLadderText', () => {
     expect(() => formatLadderText('Q?', [{ value: 0, text: 'blank' }, ...rungs])).toThrow(/expected rungs 1-5/);
     expect(() => formatLadderText('Q?', rungs.map((r) => (r.value === 3 ? { ...r, text: ' ' } : r)))).toThrow(/rung 3/);
     expect(() => formatLadderText(' ', rungs)).toThrow(/question text is empty/);
+  });
+
+  it('takes four rungs only when the topic is a ruled exception', () => {
+    expect(ladderSize('2020-election')).toBe(4);
+    expect(ladderSize('gun-policy')).toBe(5);
+    expect(formatLadderText('Q?', rungs.slice(0, 4), 4).split('\n')).toHaveLength(6);
+    expect(() => formatLadderText('Q?', rungs, 4)).toThrow(/expected rungs 1-4/);
+    expect(() => formatLadderText('Q?', rungs.slice(0, 3), 4)).toThrow(/expected rungs 1-4/);
   });
 });

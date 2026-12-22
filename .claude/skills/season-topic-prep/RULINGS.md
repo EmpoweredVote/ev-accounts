@@ -1064,6 +1064,14 @@ topic; if a topic seems to need the same reading, ask for a ruling and point to 
 - **Scope:** the Season 3 revision 4 of `gun-policy` only (CA_0338).
 - **Contrast:** the strict single-subject test (codebook V4.1).
 
+### May the 2020-election ladder have four rungs?
+- **Question:** May the 2020-election ladder have four rungs?
+- **Ruling:** I approve both, but I'm not sure about skipping 4 on the positions. Id almost rather spread them out equally even though it will look a little odd.
+- **Date and source:** 2026-12-22, Chris Andrews, proposal 2020-four-rungs.
+### May the 2020-election topic ask for a belief, and what counts as evidence?
+- **Question:** May the 2020-election topic ask for a belief, and what counts as evidence?
+- **Ruling:** yes, but also some people voted on laws working to overturn the election or took other actions, so there were actions associated with it
+- **Date and source:** 2026-12-22, Chris Andrews, proposal 2020-belief-topic.
 ## Stage 5 topic coder rulings (from coder sheets)
 
 Rulings Chris Andrews made in one topic's hand-written Stage 5 coder sheet, converted 2026-12-11. Each applies to
