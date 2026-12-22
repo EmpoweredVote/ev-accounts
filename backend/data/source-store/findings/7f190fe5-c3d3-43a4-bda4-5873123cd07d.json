@@ -917,6 +917,58 @@
           "sha256": "62975a69d2dbd4e5d0c0fdd14053e22034073acc62712d4f783bd6a5adb031b2"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "9ce474675a5fe17939252edf3471308225d727ef7c491c84ba6fc0ab7fcff5e9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1690",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1690-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-26",
+      "note": "co sponsor of US-HR-1690-2023 (cosponsor 2023-04-26): HR 1690 (118th Congress): ORDER Act.",
+      "subjects": [
+        "Seeks agreements under which people asking for US asylum wait in Mexico until their claims are decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1690ih.xml",
+          "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
+        }
+      }
     }
   ],
   "searches": []

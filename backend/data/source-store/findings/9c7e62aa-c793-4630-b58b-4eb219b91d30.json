@@ -832,6 +832,114 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "0ac6f15d7c8a3ee3622356ed0b2fc1cbcef1b3ef7509db23b9d94a215f9200e0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-03",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-11-03): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "3526845988f796bb44282bcc43f2d12ea3861a4d07bcb7ba697e3fca088e7f20",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/597",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-597-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-31",
+      "note": "co sponsor of US-HR-597-2023 (cosponsor 2023-01-31): HR 597 (118th Congress): Stop the Cartels Act.",
+      "subjects": [
+        "Raises the credible fear screening standard to more likely than not",
+        "Bars asylum for people inadmissible on most grounds, leaving in place the paragraph (6) ground that covers entry between ports",
+        "Bars nationals or residents of Central American countries with a refugee processing center, and of countries bordering them other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr597ih.txt",
+          "sha256": "d258488a61a2aa4951cbd839632da6b82cee2b35c6fe41967d69871cdef039e6"
+        }
+      }
+    },
+    {
+      "id": "c291d9ce044d1e3eb36d0188a6e84a029c872de14b23adde491d9086ffe4086c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-02-02",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-02-02): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
+        }
+      }
     }
   ],
   "searches": []

@@ -781,6 +781,140 @@
           "sha256": "62975a69d2dbd4e5d0c0fdd14053e22034073acc62712d4f783bd6a5adb031b2"
         }
       }
+    },
+    {
+      "id": "4c127922d98063c41370a1137c98b9978da345f7d7266fabd212c978ac13abed",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-10-26",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-10-26): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "77fbed33d7b92e0f0f4a9d1b1f92025f50febf475f73027355b83908bae6fa00",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/29",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-29-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-11",
+      "note": "co sponsor of US-HR-29-2023 (cosponsor 2023-01-11): HR 29 (118th Congress): Border Safety and Security Act of 2023.",
+      "subjects": [
+        "Lets the Secretary bar entry of people without valid documents at a land or sea border",
+        "Requires barring their entry whenever they cannot all be detained or made to wait outside the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr29ih.txt",
+          "sha256": "3787a12af55ba9ac186ff2e5dcbc22e6d675bc20df906d3eaa78b638e596da82"
+        }
+      }
+    },
+    {
+      "id": "f93891b595e9712178c3f36ab3a090bdd48ba1c0a4d0261b7060aa4de33ce6ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1901",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1901-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-07-29",
+      "note": "co sponsor of US-HR-1901-2021 (cosponsor 2021-07-29): HR 1901 (117th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without first seeking protection and being denied there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard by requiring that statements be more probably true than not"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1901ih.txt",
+          "sha256": "f3e73fcb45a69e2492d9e1f8c643dfc7886f1dd910b21bd56f5cdd239c971828"
+        }
+      }
+    },
+    {
+      "id": "3e28b219856abb357daa196efdd3313fd9be78a24fed771c179e63496413b4d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/676",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-676-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-23",
+      "note": "co sponsor of US-HRES-676-2021 (cosponsor 2021-09-23): HRES 676 (117th Congress): Expressing the sense of the House of Representatives that the migrant surge in Del Rio, Texas, must be met by the Federal Government's obligation to fully enforce our immigration laws.",
+      "subjects": [
+        "Urges rapid expulsion of migrants under the Title 42 public health order",
+        "Urges bringing back the Remain in Mexico policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hres676ih.txt",
+          "sha256": "0ccedcd24de86ec8ff421ca24277469eac1b8a194675e915d0590a3c69423b6e"
+        }
+      }
+    },
+    {
+      "id": "03e2f9307e4f856f14f9a5ab04ae38895292998be5f1d8fb82d97a8d96c724e6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1690",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1690-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HR-1690-2023 (cosponsor 2023-04-25): HR 1690 (118th Congress): ORDER Act.",
+      "subjects": [
+        "Seeks agreements under which people asking for US asylum wait in Mexico until their claims are decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1690ih.xml",
+          "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
+        }
+      }
     }
   ],
   "searches": []

@@ -655,6 +655,32 @@
           "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
         }
       }
+    },
+    {
+      "id": "87c6fcbe2d3cf1035a2d6c49cb3fd6cf952e488e382e030476d6da4784f2cbd9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6349",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6349-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-02",
+      "note": "co sponsor of US-HR-6349-2025 (cosponsor 2025-12-02): HR 6349 (119th Congress): Migrant Due Process Protection Act.",
+      "subjects": [
+        "removal hearings by video or telephone"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6349ih.txt",
+          "sha256": "aaa487f9f9195097e1b26598d93a29818798bdb3f582d2c27c951d18f968ef03"
+        }
+      }
     }
   ],
   "searches": [

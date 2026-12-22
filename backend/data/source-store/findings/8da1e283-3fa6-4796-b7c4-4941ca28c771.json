@@ -755,6 +755,110 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "3562ea8309d535be2a04691fd6767112431de808d4885d6e5f548a1f5a555fe9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6939",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6939-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-10",
+      "note": "co sponsor of US-HR-6939-2024 (cosponsor 2024-01-10): HR 6939 (118th Congress): REMAIN in Mexico Act of 2024.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6939ih.txt",
+          "sha256": "2b88b7b59d8e4f507c673aebbbdf3ae3f768ece25e8afe74e06b858bcfa80334"
+        }
+      }
+    },
+    {
+      "id": "bda5b2326c4aa92f00ccbdc42de36088a64c9fcfc49bca5e05236765cab5a548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-551-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-01-16): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
+        }
+      }
+    },
+    {
+      "id": "e208d78deb45601486fb1b09f034a356f8889641a9144ead55a4a4bb310d6091",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/83",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-83-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-27",
+      "note": "co sponsor of US-HJRES-83-2023 (cosponsor 2023-07-27): HJRES 83 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services and the Executive Officer for Immigration Review relating to \"Circumvention of Lawful Pathways\".",
+      "subjects": [
+        "Cancels the 2023 rule that presumed people ineligible for asylum because of how they reached the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres83ih.txt",
+          "sha256": "26997baa1d7eb6850578cb4ea3edea3d6b3d6b25d60704d947df8cc29365ef6a"
+        }
+      }
     }
   ],
   "searches": []

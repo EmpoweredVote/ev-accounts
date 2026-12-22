@@ -833,6 +833,112 @@
           "sha256": "62975a69d2dbd4e5d0c0fdd14053e22034073acc62712d4f783bd6a5adb031b2"
         }
       }
+    },
+    {
+      "id": "83804cfe84427b7cfcc6ef2315d46203837f83b6d5810681a1a3fb605a3201db",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6939",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6939-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-17",
+      "note": "co sponsor of US-HR-6939-2024 (cosponsor 2024-01-17): HR 6939 (118th Congress): REMAIN in Mexico Act of 2024.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6939ih.txt",
+          "sha256": "2b88b7b59d8e4f507c673aebbbdf3ae3f768ece25e8afe74e06b858bcfa80334"
+        }
+      }
+    },
+    {
+      "id": "e208d78deb45601486fb1b09f034a356f8889641a9144ead55a4a4bb310d6091",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/83",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-83-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-07-27",
+      "note": "co sponsor of US-HJRES-83-2023 (cosponsor 2023-07-27): HJRES 83 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services and the Executive Officer for Immigration Review relating to \"Circumvention of Lawful Pathways\".",
+      "subjects": [
+        "Cancels the 2023 rule that presumed people ineligible for asylum because of how they reached the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres83ih.txt",
+          "sha256": "26997baa1d7eb6850578cb4ea3edea3d6b3d6b25d60704d947df8cc29365ef6a"
+        }
+      }
+    },
+    {
+      "id": "1774fbd2c724bcdf20b4ba0fbb28b6fbaeffe7241f1366d88fdc3f1839967899",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/82",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-82-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-31",
+      "note": "co sponsor of US-HJRES-82-2022 (cosponsor 2022-05-31): HJRES 82 (117th Congress): Disapproving of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hjres82ih.txt",
+          "sha256": "ee13c95ff57ee89f1ba0bc26b3535f93814eac1c9ed12bf8f7260af202d0a224"
+        }
+      }
+    },
+    {
+      "id": "6694ed032b521dd43e7853f5200b5eef2bce56f848436938fbbb0ac86cb407d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-19",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-01-19): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
+        }
+      }
     }
   ],
   "searches": []

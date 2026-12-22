@@ -301,6 +301,268 @@
         "fetched_at": "2026-12-03T02:36:38.712Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f4633a03d412edb5eb9896aca95cf7eac218761574795f9b6b65180caf99f96f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5371",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5371-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-17",
+      "note": "co sponsor of US-S-5371-2026 (cosponsor 2026-09-17): S 5371 (119th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection there and were denied, or meet narrow exceptions",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s5371is.txt",
+          "sha256": "8192495e1d42f8385f6d0f782b98e232828b872f6b320710ed37ddecbe7ec10e"
+        }
+      }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "c7f56b9eff0cfb6e55ceb10af42dad3403c4ab751d781ae9b262f70919afcd9c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2824-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-20",
+      "note": "co sponsor of US-S-2824-2023 (cosponsor 2023-09-20): S 2824 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
+        }
+      }
+    },
+    {
+      "id": "3e975ce9f65e0c5300c9c87df74321faec63feb0f5ea869028e83a75e3d210cd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/608",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-608-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-21",
+      "note": "co sponsor of US-SRES-608-2024 (cosponsor 2024-03-21): SRES 608 (118th Congress): A resolution denouncing the Biden Administration's immigration policies.",
+      "subjects": [
+        "Names restoring the Migrant Protection Protocols (waiting outside the country) and asylum cooperative agreements among the authorities it wants used",
+        "Says fast-track removal at the border could be expanded, and lists its use among the authorities",
+        "Urges the administration to start using the listed authorities at once"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sres608is.txt",
+          "sha256": "a26c3dec21912d46749b5c861a285e5698309c20a481be4a14514117bb61d980"
+        }
+      }
+    },
+    {
+      "id": "7fd7d2e0eb51bda59cdc803b05148eafbca78165ae6660684f1fb9693b8a0b0b",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg58505/html/CHRG-119shrg58505.htm",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "passage": "Yes. I wish the Remain in Mexico program had still been in effect when the killer of Travis Wolfe crossed the border and was paroled illegally into the country. He might still be alive today. If that is not an actual issue, I do not know what is.",
+      "note": "Said at a Senate Homeland Security committee hearing on Remain in Mexico; he wishes the waiting-in-Mexico program had been in place.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:15.246Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2a6ef2a5ccf4f8c6d0095fb68716d1831a343ebae380bd7aca75833722803398",
+      "kind": "own-words",
+      "url": "https://www.ksdk.com/article/news/politics/national-politics/solution-stunt-hawley-allow-states-deport-undocumented-immigrants/63-5f0ad47f-b997-4dfb-b9fb-cfc39a88da81",
+      "date": "2022-09-28",
+      "date_precision": "day",
+      "passage": "You cannot cross the border illegally and then claim asylum and have your illegal border crossing baptized as being okay,\" Hawley said. \"That's not how it works. You're welcome to claim asylum in the United States. There's a process for doing that. But what you cannot do is illegally cross the border, then say, 'Oh, wait, I want asylum,' and therefore my violation of U.S. law on the border is okay.",
+      "note": "Quoted by KSDK. He says people may claim asylum through the process but an illegal crossing should not be excused by an asylum claim.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:15.246Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "964c2a419b9e35f096e6c43469e5d673a6f7b0e54679c780b569417545b29be1",
+      "kind": "own-words",
+      "url": "https://www.hawley.senate.gov/senator-hawley-colleagues-introduce-shield-act-preserve-title-42-expulsions-illegal-immigrants/",
+      "date": "2021-07-13",
+      "date_precision": "day",
+      "passage": "As our country recovers from the pandemic, we should absolutely retain the ability to turn away those crossing our border illegally who pose a threat to the health of American citizens.",
+      "note": "Statement in a release on a bill to keep Title 42 border expulsions in place; he is quoted opposing the end of Title 42.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:15.246Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "88e3f25883c16f7904322d4198190bdc4af00fc8d4606543a11f232fd5e38032",
+      "kind": "own-words",
+      "url": "https://www.hawley.senate.gov/hawley-rips-biden-admin-over-dhs-plans-rescind-title-42-allocate-veteran-resources-illegal/",
+      "date": "2022-04-06",
+      "date_precision": "day",
+      "passage": "I write with concern at the coming surge of illegal immigration this spring. The Biden Administration has announced that it intends to rescind its Title 42 order, which will only exacerbate the crisis at the southern border.",
+      "note": "Letter to the DHS Secretary opposing the end of Title 42; the letter also calls the end of Remain in Mexico illegal.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:15.246Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "984655450840e46d2ea73cd66e4463f7b29226e10bc2e6d98b245d13ff4e496b",
+      "kind": "own-words",
+      "url": "https://www.hawley.senate.gov/hawley-op-ed-border-bills-assault-american-workers",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "If illegal immigrants could get this immediate work authorization—without fear of removal—we can expect a huge influx of migrants claiming asylum purely to get these benefits.",
+      "note": "Op-ed against the 2024 bipartisan border bill's provision giving work permits to asylum seekers after a quick intake screening.",
+      "subjects": [
+        "asylum work permits",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:15.246Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4a3835857448091f87f1dc1395e2da246f7bb042cae6893e871a85d0d04828f0",
+      "kind": "own-words",
+      "url": "https://www.hawley.senate.gov/hawley-slams-biden-admin-over-covert-mass-amnesty-scheme-for-illegal-migrants",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Effectively, you have allowed hundreds of thousands of migrants to remain in the United States indefinitely—for no other reason than the fact that their immigration case was not heard.",
+      "note": "Letter to the DHS Secretary objecting to the closing of over 350,000 asylum cases without a decision on the merits.",
+      "subjects": [
+        "asylum case closures",
+        "hearing before a judge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:15.246Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -340,6 +602,35 @@
       ],
       "found": 1,
       "at": "2026-12-03T02:36:38.712Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "Title 42 expulsions",
+        "asylum work permits",
+        "asylum case closures"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + asylum): returned his own Senate site releases, news stories and vote trackers; used the June 2024 letter and a 2022 news story quoting him",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned his Senate site, a January 2025 Senate committee hearing transcript and a TV interview; used the transcript",
+        "search 3 (Title 42 border): returned his Senate site releases on a 2021 bill and a 2022 letter; used both",
+        "search 4 (border bill asylum 2024): returned his February 2024 op-ed on the bipartisan border bill and the June 2024 letter; used the op-ed",
+        "search 5 (immigration issues border): returned his Senate site immigration archive and 2019-2024 releases; nothing newer than 2024 on asylum terms",
+        "search 6 (official site asylum border): returned his Senate site releases and letters; already covered by the other pages read",
+        "his official Senate site: read four releases/letters in full and the immigration archive page",
+        "congress.gov: blocked: https://www.congress.gov/member/josh-hawley/H001089",
+        "Ballotpedia: blocked: https://ballotpedia.org/Josh_Hawley (empty page returned)",
+        "a news site (KSDK, September 2022) read for a direct quote",
+        "campaign site: not separately reviewed, sitting member serving a term to 2031; ballot status not needed"
+      ],
+      "found": 6,
+      "at": "2026-12-22T19:28:15.246Z",
       "by": "source-collector"
     }
   ]

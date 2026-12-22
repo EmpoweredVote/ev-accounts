@@ -655,6 +655,93 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "eaf13629b743762d0e96d938e2a5104473056817f83f0439e0ed51d093a5d044",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/news/on-the-record/disaster-is-certain-if-we-dont-close-the-border",
+      "date": "2024-06-21",
+      "date_precision": "day",
+      "passage": "Biden recently signed an executive order that would shut down the border when migrant numbers hit a certain threshold. Somehow, the President believes that 2,500 illegal immigrants crossing our border daily is acceptable. That’s almost one million a year. But even that would be a huge improvement.",
+      "note": "From his signed op-ed titled 'Disaster is Certain if We Don't Close the Border' on the Ohio Senate site. He describes the 2024 executive order that pauses border crossings above a daily threshold as too little and too late, and he calls for closing the border. The piece does not mention asylum claims directly.",
+      "subjects": [
+        "stopping or pausing claims at the border",
+        "border shutdown"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:35:21.649Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e171226e25c66657aecc3a2673577a6ac5ea4341c57acd3597047e8ee2898fad",
+      "kind": "own-words",
+      "url": "https://ohiosenate.gov/news/on-the-record/disaster-is-certain-if-we-dont-close-the-border",
+      "date": "2024-06-21",
+      "date_precision": "day",
+      "passage": "Border agents are still releasing some of these illegal immigrants into our country. Some are sent into Mexico but others are being allowed on American soil.",
+      "note": "From the same op-ed. He objects to people being released into the country after crossing, and notes some are sent back into Mexico.",
+      "subjects": [
+        "release after crossing",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:35:21.649Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0337381e1f55d39e47018cffc731a05568fbe4a2dc1f5d148ffe6ef68fef55b9",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/sr243/00_IN/pdf",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "OH-SR-243-2022",
+      "act": "sponsor",
+      "note": "Lead sponsor, with one other senator, of a Senate resolution urging the federal government to secure the border. It praises Customs and Border Protection and Ohio's National Guard and State Highway Patrol deployments to Texas, and supports federal resources for secure borders. It does not address asylum terms.",
+      "subjects": [
+        "border wall, agents or troops",
+        "state support for border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:35:21.649Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f8fa3539b03bc5de91daf6834dc4b941e9535c19ddb0ed9d37d9aa6e7a34249b",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_135/legislation/sr273/00_IN/pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-SR-273-2024",
+      "act": "other",
+      "motion": "Cosponsor of SR 273, resolution commending Texas for its border security policies and actions",
+      "note": "Listed as a cosponsor of a Senate resolution commending Texas for its border policies, including razor wire along part of the border near Eagle Pass. It does not address asylum terms.",
+      "subjects": [
+        "border wall, agents or troops",
+        "state support for border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:35:21.649Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -696,6 +783,36 @@
       "found": 7,
       "at": "2026-11-06T16:28:34.680Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping or pausing asylum claims at the border",
+        "border shutdown",
+        "border wall, agents or troops",
+        "state support for border security"
+      ],
+      "places": [
+        "On the Record (0 meetings on file for this person)",
+        "search 1 '\"Jerry Cirino\" asylum': returned only pages on old state mental hospitals; nothing on the subject",
+        "search 2 '\"Jerry Cirino\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\"': general pages on the policy; none name him",
+        "search 3 '\"Jerry Cirino\" \"Title 42\" border': general pages on the policy; none name him",
+        "search 4 '\"Jerry Cirino\" border bill asylum 2024': general pages on the 2024 federal border bill; none name him",
+        "search 5 '\"Jerry Cirino\" immigration issues border': found his own 2024 op-ed on the Ohio Senate site (read in full); no asylum wording in it",
+        "search 6 'site:senate.ohio.gov Cirino asylum border' (the Ohio Senate member and news pages): found his op-ed, a staff-written forum story, and the resolutions SR 243 (2022) and SR 273 (2024); nothing on asylum terms",
+        "official Ohio Senate site https://ohiosenate.gov (op-ed and forum story read; member news page for the SR 243 release returned 404)",
+        "Ohio legislature bill pages for SR 243 (134th GA) and SR 273 (135th GA), read via the legislature's own text; no asylum bill sponsored found",
+        "Ballotpedia and campaign site: not separately fetched; no asylum material surfaced in searches",
+        "not reviewed: https://ohiosenate.gov/members/jerry-c-cirino/news/cirino-hosting-border-insecurity-forum (forum video not watched)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:35:21.649Z",
+      "by": "source-collector"
     }
   ]
 }

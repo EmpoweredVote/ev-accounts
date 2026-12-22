@@ -1,0 +1,38 @@
+{
+  "id": "US-S-1070-2021",
+  "scope": "federal",
+  "title": "S 1070 (117th Congress): End the Border Crisis Now Act",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/senate-bill/1070",
+    "https://www.govinfo.gov/content/pkg/BILLS-117s1070is/xml/BILLS-117s1070is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the End the Border Crisis Now Act .\n2.\nAsylum eligibility for certain aliens lawfully admitted to the United States\nSection 208(a) of the Immigration and Nationality Act ( 8 U.S.C. 1158(a) ) is amended—\n(1)\nin paragraph (1), by striking is physically present and all that follows through United States waters) and inserting has been lawfully admitted to the United States ; and\n(2)\nin paragraph (2), by amending subparagraph (A) to read as follows:\n(A)\nSafe third country\nParagraph (1) shall not apply to an alien if the Attorney General or the Secretary of Homeland Security determines that—\n(i)\nthe alien may be removed, pursuant to a bilateral or multilateral agreement, to a country (other than the country of the alien’s nationality or, in the case of an alien having no nationality, the country of the alien’s last habitual residence) in which the alien’s life or freedom would not be threatened on account of race, religion, nationality, membership in a particular social group, or political opinion, and where the alien would have access to a full and fair procedure for determining a claim to asylum or equivalent temporary protection, unless the Attorney General or the Secretary of Homeland Security finds that it is in the public interest for the alien to receive asylum in the United States; or\n(ii)\nduring the 180 days immediately preceding the admission of the alien to the United States, the alien was physically present in a country described in clause (i), unless the alien demonstrates, by clear and convincing evidence, that—\n(I)\nthe alien applied for asylum or equivalent temporary protection in such country and was denied asylum or equivalent temporary protection; or\n(II)\nthe conditions in the country of the alien’s nationality have significantly changed for the worse since the alien was physically present in a country described in clause (i).\n.",
+  "sponsors": [
+    {
+      "name": "Tom Cotton",
+      "politician_id": "0942f325-1180-4e1a-b1df-06438f1792a3",
+      "role": "prime",
+      "version": "introduced 2021-04-12"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:26:00.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s1070is.xml",
+      "sha256": "5dc32f467ea08e27a2be790a60885e9cce85e2dad32e167210f3095e17a6c551"
+    }
+  }
+}

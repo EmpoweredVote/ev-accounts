@@ -830,6 +830,193 @@
           "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
         }
       }
+    },
+    {
+      "id": "e982bfb8b20d19d8d006cacb83497968ff0de544f7525d468f96c8c2fcfc66ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2662",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2662-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-11",
+      "note": "co sponsor of US-HR-2662-2019 (cosponsor 2019-07-11): HR 2662 (116th Congress): Asylum Seeker Protection Act.",
+      "subjects": [
+        "Bars funding for the Remain in Mexico program"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2662ih.txt",
+          "sha256": "e61e1101b75021d5461042df9ca3160dc6fb4abb5079fec0eace65a68c75e137"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "3dc41e8d1cd5d7e9de247642fa836ed1e2cdf02fddccb89aa2cda562069994b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3748",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3748-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-25",
+      "note": "co sponsor of US-HR-3748-2019 (cosponsor 2019-07-25): HR 3748 (116th Congress): Providing Justice for Asylum Seekers Act of 2019.",
+      "subjects": [
+        "Lets people ordered removed for missing a hearing ask to reopen the case at any time instead of within 180 days",
+        "Allows a missed-hearing removal order only after a rescheduled hearing is also missed and the government meets its burden of proof"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3748ih.txt",
+          "sha256": "72bef76a34a71745c3ade9a823d442e9dd3509a2c1aadfcb293326f5944e2949"
+        }
+      }
+    },
+    {
+      "id": "d1c1ea3cb97e45a4eb29896e150ab40594ef51cf441945ff6e657e2de5dcc18a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2203",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2203-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-11",
+      "note": "co sponsor of US-HR-2203-2019 (cosponsor 2019-07-11): HR 2203 (116th Congress): Homeland Security Improvement Act.",
+      "subjects": [
+        "Blocks the July 2019 rule that denied asylum to people who passed through another country",
+        "Ends the Remain in Mexico program and any successor",
+        "Ends metering of asylum seekers at ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr2203ih.xml",
+          "sha256": "04d813e6b42207445095e77dde6e5fc7ad62553d497985f98f8407fdbe9579d3"
+        }
+      }
+    },
+    {
+      "id": "02e506c495e385dc93b738566dc22f0caa5c893de37ead39a5b580d93166a608",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3524",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3524-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-07-12",
+      "note": "co sponsor of US-HR-3524-2019 (cosponsor 2019-07-12): HR 3524 (116th Congress): Northern Triangle and Border Stabilization Act.",
+      "subjects": [
+        "Forbids denying or restricting asylum seekers' access to ports of entry",
+        "Ends making people wait outside the country during their cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3524ih.xml",
+          "sha256": "ee88aa21a49a4a82c22ed06add4b2c6adfe487b7d0b9ad9c82bec449f6d1c3d6"
+        }
+      }
+    },
+    {
+      "id": "07d788f386d73ed97773d77af245d9bb270e63bb7a017268b3054b1e04c20c5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-18",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-18): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
+    },
+    {
+      "id": "bed0948d2bc1ea35224c371c2fd3330aeda19c3333d81eb568767b619f154176",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-10",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2025-10-10): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
     }
   ],
   "searches": []

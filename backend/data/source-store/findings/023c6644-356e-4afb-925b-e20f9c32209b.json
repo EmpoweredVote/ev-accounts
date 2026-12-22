@@ -656,6 +656,200 @@
           "sha256": "553385ff6538d8ab33b460cba8f4ce77a6b27ee7f2d5542d5f6810317128aeb4"
         }
       }
+    },
+    {
+      "id": "93a0552f243c0ff4343e05dcad36a17e4d7ad67b60cbaf32d8093f5b62955ab1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8952",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8952-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-09-22",
+      "note": "co sponsor of US-HR-8952-2022 (cosponsor 2022-09-22): HR 8952 (117th Congress): JASON Act.",
+      "subjects": [
+        "Lets the Secretary suspend entry of all aliens for up to 60 days, with surges presumed to justify it"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8952ih.txt",
+          "sha256": "eeb0e9129d94b6bff65037ab3b940451a14ea806cffae8611a386d3896f705bf"
+        }
+      }
+    },
+    {
+      "id": "2bfd3fcd3556aa1c60fad9d0722e90e7cb9c3744793ada91741116747d5884a2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5371",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5371-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-08-07",
+      "note": "co sponsor of US-S-5371-2026 (cosponsor 2026-08-07): S 5371 (119th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection there and were denied, or meet narrow exceptions",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s5371is.txt",
+          "sha256": "8192495e1d42f8385f6d0f782b98e232828b872f6b320710ed37ddecbe7ec10e"
+        }
+      }
+    },
+    {
+      "id": "24e5b8057ac53ab902ae60b921645fd05d1b211fe3c8c5d7d5380207e0d4c300",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/391",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-391-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-10-12",
+      "note": "co sponsor of US-HR-391-2017 (cosponsor 2017-10-12): HR 391 (115th Congress): Asylum Reform and Border Protection Act of 2017.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Makes it easier to find someone firmly resettled in another country, which bars asylum",
+        "Treats persecution over homeschooling and similar parental choices as grounds for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr391ih.txt",
+          "sha256": "632719e02e08b7cee5d58c168d5f89ce32cb54427c8e39733093f3d256c5907c"
+        }
+      }
+    },
+    {
+      "id": "3e28b219856abb357daa196efdd3313fd9be78a24fed771c179e63496413b4d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/676",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-676-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-23",
+      "note": "co sponsor of US-HRES-676-2021 (cosponsor 2021-09-23): HRES 676 (117th Congress): Expressing the sense of the House of Representatives that the migrant surge in Del Rio, Texas, must be met by the Federal Government's obligation to fully enforce our immigration laws.",
+      "subjects": [
+        "Urges rapid expulsion of migrants under the Title 42 public health order",
+        "Urges bringing back the Remain in Mexico policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hres676ih.txt",
+          "sha256": "0ccedcd24de86ec8ff421ca24277469eac1b8a194675e915d0590a3c69423b6e"
+        }
+      }
+    },
+    {
+      "id": "4eba3a724529c58437e146f61d463b12404b0aca08d69253f78c64d19ec65dac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/597",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-597-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-27",
+      "note": "co sponsor of US-HR-597-2023 (cosponsor 2023-01-27): HR 597 (118th Congress): Stop the Cartels Act.",
+      "subjects": [
+        "Raises the credible fear screening standard to more likely than not",
+        "Bars asylum for people inadmissible on most grounds, leaving in place the paragraph (6) ground that covers entry between ports",
+        "Bars nationals or residents of Central American countries with a refugee processing center, and of countries bordering them other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr597ih.txt",
+          "sha256": "d258488a61a2aa4951cbd839632da6b82cee2b35c6fe41967d69871cdef039e6"
+        }
+      }
+    },
+    {
+      "id": "6694ed032b521dd43e7853f5200b5eef2bce56f848436938fbbb0ac86cb407d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-01-19",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-01-19): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
+        }
+      }
+    },
+    {
+      "id": "6e6b9b5ecebc708027cd7138e9099857f9b5e15c617d4f81b58c48c789f5d2ba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8561",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8561-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-28",
+      "note": "co sponsor of US-HR-8561-2022 (cosponsor 2022-07-28): HR 8561 (117th Congress): Stop the Cartels Act.",
+      "subjects": [
+        "Bars asylum for people inadmissible on most grounds, which takes in the ground for entering without admission between ports",
+        "Raises the credible fear screening standard to more likely than not",
+        "Bars asylum for nationals or residents of Central American countries with a refugee processing center, and of neighbouring countries other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8561ih.xml",
+          "sha256": "dbdcdc2d9e4d80a758e68a5d3255728b43e1680ae33c36260f8c4e985fa4e212"
+        }
+      }
     }
   ],
   "searches": []

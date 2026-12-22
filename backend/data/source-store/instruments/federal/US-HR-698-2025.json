@@ -1,0 +1,62 @@
+{
+  "id": "US-HR-698-2025",
+  "scope": "federal",
+  "title": "HR 698 (119th Congress): Asylum Accountability Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/698",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr698ih/html/BILLS-119hr698ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Asylum Accountability Act''.\nSEC. 2. PERMANENT INELIGIBILITY FOR ADJUSTMENT OF STATUS AFTER FAILURE \n TO APPEAR AT REMOVAL PROCEEDING.\n Section 240(b)(7) of the Immigration and Nationality Act (8 U.S.C. \n1229a(b)(7)) is amended by striking ``for a period of 10 years after \nthe date of the entry of the final order of removal''.",
+  "sponsors": [
+    {
+      "name": "David Rouzer",
+      "politician_id": "1fd041d0-473c-45f5-bbfb-54b42aaabc8d",
+      "role": "prime",
+      "version": "introduced 2025-01-23"
+    },
+    {
+      "name": "Virginia Foxx",
+      "politician_id": "21b9bbfb-cb9b-44ab-90d5-8d3c847b8485",
+      "role": "co",
+      "version": "cosponsor 2025-01-23"
+    },
+    {
+      "name": "Troy Balderson",
+      "politician_id": "d053e66a-762e-4514-8e16-2ae672ee47e1",
+      "role": "co",
+      "version": "cosponsor 2025-01-23"
+    },
+    {
+      "name": "Nicole Malliotakis",
+      "politician_id": "56dfd8dd-ac7a-482a-848a-7c1d0e979606",
+      "role": "co",
+      "version": "cosponsor 2025-01-23"
+    },
+    {
+      "name": "Byron Donalds",
+      "politician_id": "13972902-fa8a-4ebc-91f6-b451db77c7d1",
+      "role": "co",
+      "version": "cosponsor 2025-02-04"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:02.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr698ih.txt",
+      "sha256": "e888e8cab1841e735c328a402f2add15239593a3d4e8defc471c8ed35cd3eea4"
+    }
+  }
+}

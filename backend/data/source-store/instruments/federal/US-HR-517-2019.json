@@ -1,0 +1,61 @@
+{
+  "id": "US-HR-517-2019",
+  "scope": "federal",
+  "title": "HR 517 (116th Congress): Closing Asylum Loopholes Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/house-bill/517",
+    "https://www.govinfo.gov/content/pkg/BILLS-116hr517ih/html/BILLS-116hr517ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Closing Asylum Loopholes Act''.\nSEC. 2. CREDIBLE FEAR INTERVIEWS.\n Section 235(b)(1)(B)(v) of the Immigration and Nationality Act (8 \nU.S.C. 1225(b)(1)(B)(v)) is amended by striking ``claim'' and all that \nfollows, and inserting ``claim, as determined pursuant to section \n208(b)(1)(B)(iii), and such other facts as are known to the officer, \nthat the alien could establish eligibility for asylum under section \n208, and it is more probable than not that the statements made by, and \non behalf of, the alien in support of the alien's claim are true.''.\nSEC. 3. JURISDICTION OF ASYLUM APPLICATIONS.\n Section 208(b)(3) of the Immigration and Nationality Act (8 U.S.C. \n1158) is amended by striking subparagraph (C).\nSEC. 4. RECORDING EXPEDITED REMOVAL AND CREDIBLE FEAR INTERVIEWS.\n (a) In General.--The Secretary of Homeland Security shall establish \nquality assurance procedures and take steps to effectively ensure that \nquestions by employees of the Department of Homeland Security \nexercising expedited removal authority under section 235(b) of the \nImmigration and Nationality Act (8 U.S.C. 1225(b)) are asked in a \nuniform manner, to the extent possible, and that both these questions \nand the answers provided in response to them are recorded in a uniform \nfashion.\n (b) Factors Relating to Sworn Statements.--Where practicable, any \nsworn or signed written statement taken of an alien as part of the \nrecord of a proceeding under section 235(b)(1)(A) of the Immigration \nand Nationality Act (8 U.S.C. 1225(b)(1)(A)) shall be accompanied by a \nrecording of the interview which served as the basis for that sworn \nstatement.\n (c) Interpreters.--The Secretary shall ensure that a competent \ninterpreter, not affiliated with the government of the country from \nwhich the alien may claim asylum, is used when the interviewing officer \ndoes not speak a language understood by the alien.\n (d) Recordings in Immigration Proceedings.--There shall be an audio \nor audio visual recording of interviews of aliens subject to expedited \nremoval. The recording shall be included in the record of proceeding \nand shall be considered as evidence in any further proceedings \ninvolving the alien.\n (e) No Private Right of Action.--Nothing in this section shall be \nconstrued to create any right, benefit, trust, or responsibility, \nwhether substantive or procedural, enforceable in law or equity by a \nparty against the United States, its departments, agencies, \ninstrumentalities, entities, officers, employees, or agents, or any \nperson, nor does this section create any right of review in any \nadministrative, judicial, or other proceeding.",
+  "sponsors": [
+    {
+      "name": "Mike Johnson",
+      "politician_id": "787b2a74-de35-4dbe-b58a-c9bd345120a0",
+      "role": "prime",
+      "version": "introduced 2019-01-11"
+    },
+    {
+      "name": "Steve Scalise",
+      "politician_id": "970c20ca-d938-4e90-b7d6-ecfbc6f517a3",
+      "role": "co",
+      "version": "cosponsor 2019-02-14"
+    },
+    {
+      "name": "Barry Loudermilk",
+      "politician_id": "7f0bb866-57f4-45de-88ae-5c9977f086bd",
+      "role": "co",
+      "version": "cosponsor 2019-05-09"
+    },
+    {
+      "name": "Ron Wright",
+      "role": "co",
+      "version": "cosponsor 2019-05-21"
+    },
+    {
+      "name": "Mike Bost",
+      "politician_id": "01c4093a-db5a-4f92-9caa-b54c1e44c63a",
+      "role": "co",
+      "version": "cosponsor 2019-12-03"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:05.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr517ih.txt",
+      "sha256": "de1e66aa6d20f2a094606bbd753680dfe64bb3d9a07cfcb971154ae1f6661555"
+    }
+  }
+}

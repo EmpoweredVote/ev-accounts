@@ -389,6 +389,48 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "edd618e09133acb2eb205f9dc080a87ca8d6a3557e61847eeeb14011aa4579ee",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hcr12",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HCR-12-2023",
+      "act": "sponsor",
+      "note": "Listed as one of 57 House cosponsors of a resolution stating Ohio stands with Texas and denouncing the federal open-border immigration policy. It says nothing specific about asylum terms. It stayed in committee.",
+      "subjects": [
+        "border security",
+        "support for Texas border measures"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:35:58.886Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d6644d1668fef138c1989738c3c7693b1cb290e2fed434b91f4660adcc7069fa",
+      "kind": "own-words",
+      "url": "https://www.ohiohouse.gov/members/angela-n-king/news/king-pushes-back-against-drug-cartel-illegal-immigration-with-legislation-targeting-their-money-119326",
+      "date": "2024-03-28",
+      "date_precision": "day",
+      "passage": "State Representative Angie King (R-Celina) has introduced legislation to stop drug cartels, human trafficking and illegal immigration by imposing a fee on international wire transfers.",
+      "note": "Release issued by her office describing her bill to fund state law enforcement against illegal immigration through a wire-transfer fee. It does not address asylum.",
+      "subjects": [
+        "illegal immigration enforcement funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:35:58.886Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -450,6 +492,36 @@
       "found": 0,
       "at": "2026-11-06T16:39:02.243Z",
       "by": "research-oh-r2-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security",
+        "illegal immigration"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"Angela N. King\" Ohio asylum': returned her Ohio House member pages; nothing on asylum",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': nothing naming her",
+        "search 3 'Title 42 border': nothing naming her",
+        "search 4 'border bill asylum 2024': led to HCR 12 cosponsorship and a wire-transfer fee release from her office",
+        "search 5 'immigration issues border': her member news page lists nothing on immigration; other members' pages only",
+        "search 6 site search of her official site (ohiohouse.gov) for asylum border: no asylum page; found the wire-transfer release and bill pages",
+        "official site https://www.ohiohouse.gov/members/angela-n-king/news (read the Mar 2024 release; no asylum content)",
+        "https://www.legislature.ohio.gov/legislation/135/hcr12 and hb671 and 136/hb200 (cosponsor lists read; hb671 and hb200 concern unlawful presence in Ohio, not asylum, so not saved)",
+        "Ballotpedia: blocked, page returned empty",
+        "bill text OH-HCR-12-2023: not available from the bill-text store (404)",
+        "campaign site: not found"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:35:58.886Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -254,7 +254,357 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "acdd09baf1a9443fb8feefc61f3fadceaf8060d0920a64b6235dade3eb5cfcb3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-213-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-09-14",
+      "note": "prime sponsor of US-SJRES-213-2026 (introduced 2026-09-14): SJRES 213 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:28:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119sjres213is.xml",
+          "sha256": "762dd26512185469cb163224ff880100605be4973179ada14c58ea1b7922cfba"
+        }
+      }
+    },
+    {
+      "id": "77d6dbab619a3a87218fa50bb1a3f8655c2296db5dda9b734df42fb6310a05cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/99",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-99-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-10",
+      "note": "co sponsor of US-SJRES-99-2026 (cosponsor 2025-12-10): SJRES 99 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services relating to \"Removal of the Automatic Extension of Employment Authorization Documents\".",
+      "subjects": [
+        "cancels a rule ending automatic work-permit extensions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:27:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119sjres99is.xml",
+          "sha256": "33fda666670a74e6cff7879792589d3018a2d56b04a2e1514560d6a2a352e75b"
+        }
+      }
+    },
+    {
+      "id": "9f64c330577ec259f87534b49b233d32c86d9341f0ced0f7d80c19cda0996446",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5071",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-S-5071-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-22",
+      "note": "co sponsor of US-S-5071-2026 (cosponsor 2026-07-22): S 5071 (119th Congress): Children's Safe Welcome Act of 2026.",
+      "subjects": [
+        "Lets children, and parents apprehended with them, have asylum claims decided by USCIS in a nonadversarial process",
+        "Only USCIS asylum staff, not border officers, may act as asylum officers in screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:02:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s5071is.txt",
+          "sha256": "7e8d46e84b55ea9901df65bada1158fc01160babbd58108f979025dc519322a6"
+        }
+      }
+    },
+    {
+      "id": "3b99444b26f62316e994c3367f76fc05969258df05db9a904e5fc8109c2876ee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1445",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-1445-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-14",
+      "note": "co sponsor of US-S-1445-2019 (cosponsor 2019-05-14): S 1445 (116th Congress): Central America Reform and Enforcement Act.",
+      "subjects": [
+        "States that people who enter from Mexico and ask for protection cannot be sent back there to wait",
+        "Sets up regional processing centers for refugee applications"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s1445is.xml",
+          "sha256": "2ff3d2d60d8bdb948830d785e8c82c9cac3e061ee67bbcfd34e60b9ca1cf3b3b"
+        }
+      }
+    },
+    {
+      "id": "c992a4b65307937a339b6d684655ca1f301c016831581ac5dccdd6e686051a6f",
+      "kind": "own-words",
+      "url": "https://www.durbin.senate.gov/imo/media/doc/Letter%20to%20Biden%20Re%20Asylum%20and%20January%205%20Border%20Enforcement%20Actions%202.8.2023.pdf",
+      "date": "2023-02-08",
+      "date_precision": "day",
+      "passage": "Current law establishes the standard for asylum, with no distinction in this standard based on manner of entry or immigration status.",
+      "note": "Letter to the President, signed with another senator, objecting to a planned rule that would presume people ineligible for asylum if they did not seek protection in a country they passed through. The letter asks the President not to proceed.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "asylum bar for illegal crossing",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "451b6efeaaa59508408361fe6769a3e15c20257ca4119b2d3b16146e1bf3c870",
+      "kind": "own-words",
+      "url": "https://www.durbin.senate.gov/imo/media/doc/Letter%20to%20Biden%20Re%20Asylum%20and%20January%205%20Border%20Enforcement%20Actions%202.8.2023.pdf",
+      "date": "2023-02-08",
+      "date_precision": "day",
+      "passage": "The provision of lawful pathways is essential to encouraging safe and orderly migration, and the CBP One app is a useful new mechanism to provide one such pathway.",
+      "note": "Same letter: supports lawful pathways and the CBP One appointment app, but asks that the app not be the only way to seek entry.",
+      "subjects": [
+        "more legal ways or appointments"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "859e949a101afda37e5b4d1cada46b50c135e286c363cb098f8f6c3ce700e013",
+      "kind": "own-words",
+      "url": "https://www.judiciary.senate.gov/press/dem/releases/durbin-statement-on-termination-of-cruel-remain-in-mexico-policy",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "passage": "Donald Trump’s ‘Remain in Mexico’ policy placed innocent asylum seekers in danger of assault, rape, and kidnapping.",
+      "note": "Statement welcoming the end of the Remain in Mexico policy, which he calls unjust, and saying it restores the country's role in protecting refugees.",
+      "subjects": [
+        "waiting in Mexico",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "db7b37ec2b55833ac2425f69a6eacf2e291d9ce51b0389614ad0c82d6f58d97a",
+      "kind": "own-words",
+      "url": "https://durbin.senate.gov/newsroom/press-releases/durbin-slams-new-trump-administration-rule-on-asylum-seekers",
+      "date": "2019-07-16",
+      "date_precision": "day",
+      "passage": "Now the Trump Administration has put in place a new rule, which will block nearly all asylum claims at the southern border of nationals of any country except Mexico, including families and children fleeing persecution,",
+      "note": "Floor remarks criticizing the 2019 rule that barred asylum for people who passed through another country; he says the country can have a secure border and still protect refugees.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2e2f50990a4d7ccc8e314b85bebe06525a914ee2857c3a97f6ee8a513e8c1168",
+      "kind": "own-words",
+      "url": "https://www.judiciary.senate.gov/press/dem/releases/durbin-to-republicans-work-with-democrats-to-fix-our-broken-immigration-system",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "passage": "Title 42 has done nothing to address the challenges at our border—it has simply shut the border down and turned away families seeking refuge in America.  Title 42 is not only inhumane, it is ineffective.  By turning our back on asylum seekers, and leaving federal and local officials unequipped to address this crisis, we have only created more chaos and misery at our border.",
+      "note": "Senate floor speech the day before Title 42 expulsions ended: opposes Title 42 as a way of turning away asylum seekers.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "ending Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "999ed5168663a58669ae875c64c6caec789437ff3741d1d56ff8cb3639b30f2c",
+      "kind": "own-words",
+      "url": "https://www.judiciary.senate.gov/press/dem/releases/durbin-to-republicans-work-with-democrats-to-fix-our-broken-immigration-system",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "passage": "Their bill provides no new legal pathways for entry into this country, erases nearly all humanitarian protections for families seeking asylum, and makes the situation at the border even worse,",
+      "note": "Same speech: opposes a House bill that would restrict asylum and add no legal pathways; also says a border wall will not change conditions on the ground.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "more legal ways or appointments",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5a91c17e193f8a2b3cc57ddb6407dfa093b8edb65e3f5d54d42d48a3e201160a",
+      "kind": "own-words",
+      "url": "https://www.judiciary.senate.gov/press/dem/releases/durbin-peters-introduce-new-legislation-to-respond-to-immediate-needs-at-our-southern-border",
+      "date": "2023-05-15",
+      "date_precision": "day",
+      "passage": "But American communities and federal officials need our assistance today, and this proposal will provide the resources needed to secure our border and meet the urgent needs of our communities.",
+      "note": "Statement on his bill with Sen. Peters to fund border officials, faster asylum processing, lawful processing in Latin America and support for communities receiving asylum seekers.",
+      "subjects": [
+        "faster asylum decisions",
+        "more legal ways or appointments",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "067faefe6cad048accff7aa853249d087fa126388a31280353d04a1b14fd5e17",
+      "kind": "own-words",
+      "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-we-must-restore-order-at-our-southern-border-and-enforce-our-immigration-laws-in-a-fair-and-humane-way",
+      "date": "2024-01-23",
+      "date_precision": "day",
+      "passage": "We must discourage migrants from risking their lives by approaching the United States between ports of entry, but we cannot stand by while Governor Abbott increases the likelihood of injury or death.  Despite their desperation to reach safety, most migrants wish to enter the United States lawfully. Many wait months at our border for appointments to make asylum claims.",
+      "note": "Floor remarks: says crossing between official crossings should be discouraged, but notes many migrants wait months for appointments to claim asylum.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "more legal ways or appointments"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "96457d275ba16b637ba910ea211e2d4af6c441d44f04e9d61b55455dd16b0e28",
+      "kind": "own-words",
+      "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-statement-on-bipartisan-agreement-on-the-national-security-supplemental-and-border-security",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "Our broken immigration system cannot keep up with the unprecedented numbers of refugees coming to our border.  We need an orderly process to restore the integrity of our border, which I believe includes a path to citizenship for Dreamers and legal work status forthose who are essential to our progress.",
+      "note": "Statement on the bipartisan border and security funding agreement of early 2024; calls for an orderly border process that also includes a path for Dreamers.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d1fd7cea60ed5dc3444eaae55a0bd273fc069bb64bc93fcd2609c69847ca68b",
+      "kind": "own-words",
+      "url": "https://www.judiciary.senate.gov/press/releases/durbin-statement-on-president-bidens-southern-border-executive-action",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "But as the President rightly notes, his executive action will not achieve the same results as legislation.  It is up to Congress to fix our broken immigration system so we can effectively and humanely secure our border.",
+      "note": "Statement on the President's June 2024 executive action on the southern border; he says legislation, not executive action, is needed.",
+      "subjects": [
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:41.482Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing and access",
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "asylum bar for crossing between crossings",
+        "ending Title 42 expulsions",
+        "stopping asylum claims at the border",
+        "faster asylum processing",
+        "more legal pathways",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1 \"Richard Durbin\" asylum: returned the senator's own releases, a Feb 2023 letter to the President on asylum, and 2026 items on detention and a rule",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned the senator's June 2021 statement on ending the policy, plus background pages",
+        "search 3 Title 42 border: returned the senator's May 2023 floor speech release, an April 2022 letter, and floor transcripts by other senators",
+        "search 4 border bill asylum 2024: returned the senator's Jan and Feb 2024 releases and floor speeches on the bipartisan border bill, plus news coverage",
+        "search 5 immigration issues border: returned many of the senator's own releases from 2019 to 2025 and an ontheissues.org lead (not used)",
+        "search 6 site:durbin.senate.gov asylum border: returned the senator's releases and letters from 2019 to 2024, including the May 2023 bill with Sen. Peters",
+        "the senator's official Senate site: read the Feb 2023 letter, Jan 2024 release, Feb 2024 releases, 2019 asylum rule release",
+        "the Senate Judiciary committee minority site: read the June 2021 and May 2023 releases and the April 2022 Title 42 response",
+        "Congressional Record 2023-05-11 (Title 42 speech): speaker was another senator, not used",
+        "not reviewed: congress.gov (sponsorships already on file); Ballotpedia not opened"
+      ],
+      "found": 10,
+      "at": "2026-12-22T19:23:41.482Z",
+      "by": "source-collector"
+    }
+  ]
 }

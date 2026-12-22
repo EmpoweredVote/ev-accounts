@@ -1028,6 +1028,222 @@
           "sha256": "0756bea215bf2e05254d7841253c5b9c96f55d0e61c40b092589269903a9da84"
         }
       }
+    },
+    {
+      "id": "2214e5b1ff289e063cff1edfc2bb54a33d720c03b4784d093fa3153c265c5e60",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-08-09",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-08-09): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "ce808b87838f03790e0d8e551e1dd6acfee5739900a4045eb2266f20d044e173",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/1221",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1221-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-11-16",
+      "note": "co sponsor of US-HRES-1221-2020 (cosponsor 2020-11-16): HRES 1221 (116th Congress): Urging the United States to uphold its commitments under international treaties related to refugees and asylum-seekers and halt deportations of Cameroonian citizens.",
+      "subjects": [
+        "Urges the US to keep its legal and treaty commitments to asylum seekers",
+        "Urges alternatives to detention for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hres1221ih.txt",
+          "sha256": "b4cc703f99c33b4b03cc2faf7dce620c49297a32c2a93e5aa0f93f49ad825682"
+        }
+      }
+    },
+    {
+      "id": "171b64115a0f6de8be5fa8784d9bc73836f1528186e5af7d62b3a6379a5efdbd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3923",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3923-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-10-03",
+      "note": "co sponsor of US-HR-3923-2017 (cosponsor 2017-10-03): HR 3923 (115th Congress): Dignity for Detained Immigrants Act of 2017.",
+      "subjects": [
+        "detention facility standards",
+        "oversight",
+        "custody hearings and alternatives to detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:23:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr3923ih.xml",
+          "sha256": "b1a16e51779d02bdea2259215272c4d7ae79b290394065246f43ee9c74e2fa5e"
+        }
+      }
+    },
+    {
+      "id": "a6fd4658118da96da0887ab41dee569c29705975f2dacb0e6ed10c1e61e01444",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-22",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-22): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
+    },
+    {
+      "id": "ac6437a61aff558f8aafd5f127d58e4a1592686ef756fff9f0c5630169c1bbd0",
+      "kind": "own-words",
+      "url": "https://hakeemjeffries.com/news/statement-on-delegation-border-visit/",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "There seems to be a deliberate attempt to undermine the asylum laws that are on the books in the United States of America.",
+      "note": "Statement on his campaign site after he led a delegation to the southern border. Says the administration's new rule blocking nearly all asylum claims at the southern border should be opposed, and that turning back women and children fleeing violence and persecution is wrong. The page shows no date; the rule it refers to dates from 2019.",
+      "subjects": [
+        "asylum ban at the border",
+        "general support for the right to asylum",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:19.966Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cf07f0bcad0bba13b91fbb90be1d4a8cd8d53fb394c0bf0c4f1c26f442ee09ff",
+      "kind": "own-words",
+      "url": "https://democraticleader.house.gov/media/press-releases/leader-jeffries-today-we-will-vote-against-child-deportation-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Child Deportation Act, this extreme MAGA Republican piece of legislation will throw out children who are fleeing in many cases extreme violence and persecution.",
+      "note": "Weekly press conference on the House border bill H.R. 2. He opposes it, objecting to its removals of children fleeing violence, the wall, and effect on border agents. He points to the U.S. Citizenship Act as an alternative that would make sure there is order at the border.",
+      "subjects": [
+        "asylum restrictions in House bill",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:19.966Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6b4f4a5bca11af2439d7300d060164f32ebd741ef276eab5d4a8442acdd0bddf",
+      "kind": "own-words",
+      "url": "https://democraticleader.house.gov/media/press-releases/leader-jeffries-what-does-impeachment-effort-have-do-fixing-challenges-border",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "Well, we have a broken immigration system, and common sense dictates that we should address it in a comprehensive and bipartisan way so we can have a secure, a strong and a humane border.",
+      "note": "CNN interview transcript posted by his office, on the Senate border package. He calls the package the starting point for conversations among House members and says any fix should fit the nation's values as a nation of immigrants and its rule of law.",
+      "subjects": [
+        "Senate border deal 2024",
+        "humane enforcement and secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:19.966Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bafaaba733320e34e0679380e3b195f6eae5d62d9d30e6820a1be1d6f965ce55",
+      "kind": "own-words",
+      "url": "https://jeffries.house.gov/2026/02/21/leader-jeffries-in-laredo-immigration-enforcement-in-this-country-should-be-fairjust-and-humane",
+      "date": "2026-02-21",
+      "date_precision": "day",
+      "passage": "We also believe that immigration enforcement in this country should be fair, it should be just and it should be humane. We want strong, safe and secure borders, and we will continue to support that.",
+      "note": "Remarks at a press availability in Laredo. A general statement for secure borders and humane enforcement; it does not address asylum terms.",
+      "subjects": [
+        "humane enforcement and secure border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:19.966Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0e8dfef2fc4dd5fa80a21ff079a143d49a5a3de067d455b7b4f5b76713861750",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage",
+      "note": "Voted against House passage of H.R. 2, the Secure the Border Act, which narrowed asylum eligibility, restarted wall construction and expanded detention (roll call 209).",
+      "subjects": [
+        "asylum restrictions in House bill",
+        "border wall",
+        "asylum bar for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:19.966Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1079,6 +1295,41 @@
       "found": 3,
       "at": "2026-10-27T18:51:34.004Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to asylum",
+        "asylum ban at the border",
+        "waiting in Mexico",
+        "Title 42",
+        "stopping asylum claims at the border",
+        "border wall",
+        "asylum restrictions in House bill",
+        "Senate border deal 2024",
+        "humane enforcement and secure border"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 asylum: returned his campaign-site border visit statement, leader-office and member-site releases, and news on immigration enforcement; used the campaign-site statement",
+        "search 2 Remain in Mexico / MPP: returned hearings and policy pages, nothing in his own words on waiting in Mexico",
+        "search 3 Title 42 border: returned May 2023 coverage and his press conference on the House border bill; used the leader-office release",
+        "search 4 border bill asylum 2024: returned coverage of the 2023 House bill and the 2024 Senate deal; used the Feb 2024 leader-office release and the House roll call",
+        "search 5 immigration issues border: returned member-site and leader-office releases from 2026; used the Laredo release",
+        "search 6 official site asylum border: site filter was not honoured, returned his campaign-site statement and Congressional Record pages",
+        "his campaign site (hakeemjeffries.com), read",
+        "the House leader office site (https://democraticleader.house.gov), read",
+        "his member site jeffries.house.gov, read via the Laredo release",
+        "clerk.house.gov roll call 209 of 2023, read",
+        "blocked: https://www.washingtontimes.com/news/2024/jun/5/house-democrats-divided-over-joe-bidens-border-act/ (403; reported support for the June 2024 asylum executive order, not saved)",
+        "blocked: https://punchbowl.news/?p=60500 (page returned no text)",
+        "not reviewed: Ballotpedia and congress.gov sponsorship list",
+        "nothing found in his own words on Remain in Mexico or an asylum fee"
+      ],
+      "found": 5,
+      "at": "2026-12-22T19:22:19.966Z",
+      "by": "source-collector"
     }
   ]
 }

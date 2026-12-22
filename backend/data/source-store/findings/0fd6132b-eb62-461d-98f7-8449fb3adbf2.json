@@ -647,7 +647,184 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "78fc6cca52df3950bf041d398563fa392d952411abb39275d1b83fee2ad2cfba",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-joint-resolution/171",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-171-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-27",
+      "note": "co sponsor of US-HJRES-171-2024 (cosponsor 2024-06-27): HJRES 171 (118th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hjres171ih.txt",
+          "sha256": "72d0b3323b4942e0287ad335c70ca7a574781579d9b1ecc90a4c7d591cc32026"
+        }
+      }
+    },
+    {
+      "id": "4eba3a724529c58437e146f61d463b12404b0aca08d69253f78c64d19ec65dac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/597",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-597-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-27",
+      "note": "co sponsor of US-HR-597-2023 (cosponsor 2023-01-27): HR 597 (118th Congress): Stop the Cartels Act.",
+      "subjects": [
+        "Raises the credible fear screening standard to more likely than not",
+        "Bars asylum for people inadmissible on most grounds, leaving in place the paragraph (6) ground that covers entry between ports",
+        "Bars nationals or residents of Central American countries with a refugee processing center, and of countries bordering them other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr597ih.txt",
+          "sha256": "d258488a61a2aa4951cbd839632da6b82cee2b35c6fe41967d69871cdef039e6"
+        }
+      }
+    },
+    {
+      "id": "62c1c3d4ab4187fd887472d81ae8b3d36582130f14922fd10013e923fe8aa2a5",
+      "kind": "own-words",
+      "url": "https://ezell.house.gov/news/documentsingle.aspx?DocumentID=386",
+      "date": "2024-01-29",
+      "date_precision": "day",
+      "passage": "Once migrants cross the border, Secretary Mayorkas’s catch-and-release policies allow them to remain in the United States for an average of four years pending an immigration hearing.",
+      "note": "From his op-ed (first run in a Mississippi news outlet, posted on his House site) backing impeachment of the Homeland Security Secretary. He criticizes release of migrants into the country while they wait for an immigration hearing, and also criticizes unfinished border wall, welded-open gates, closed checkpoints and fewer detention beds.",
+      "subjects": [
+        "release pending immigration hearing",
+        "border wall, agents or troops",
+        "detention beds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:31.654Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee8ca5f1977a4fb5e0fc5a30fb692b63d5ea97f8c69a91cff30a68bfa5effe8e",
+      "kind": "own-words",
+      "url": "https://ezell.house.gov/news/documentsingle.aspx?DocumentID=311",
+      "date": "2023-09-29",
+      "date_precision": "day",
+      "passage": "It also would have forced the Biden Administration to finally secure our southern border.",
+      "note": "His floor-time statement on H.R. 5525, the Spending Reduction and Border Security Act, a stopgap spending bill with border provisions that he voted for. He describes it as a way to secure the southern border; he does not mention asylum terms.",
+      "subjects": [
+        "border wall, agents or troops",
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:31.654Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9a202df7e7a5d49c08abd60829d1bc31086c591e848235adf008bb5b10195299",
+      "kind": "own-words",
+      "url": "https://homeland.house.gov/2023/11/27/rep-ezell-on-the-border-crisis-the-staggering-price-tag-is-undermining-the-mission-of-law-enforcement/",
+      "date": "2023-11-27",
+      "date_precision": "day",
+      "passage": "The unprecedented flood of more than six million illegal aliens across the Southwest border since Joe Biden and Department of Homeland Security (DHS) Secretary Alejandro Mayorkas took office has stretched many law enforcement agencies to their breaking points.",
+      "note": "Excerpt of his Townhall op-ed as reproduced in a House Homeland Security Committee release. It is about border crossings straining local law enforcement; nothing on asylum terms.",
+      "subjects": [
+        "border wall, agents or troops",
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:31.654Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1227a5415be9ec09a4e9cd948ca68b1849994452978e51a3572bc86591e515c4",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2, Secure the Border Act of 2023",
+      "note": "He voted yea on House passage (219-213). The engrossed bill has a Title I on asylum reform and border protection, including sections on asylum eligibility, asylum fees, rules for determining eligibility, and notice of frivolous applications, and a title on immigration parole reform.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "parole limits",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:25:31.654Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims",
+        "release pending immigration hearing",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "search 1 (name + asylum): nothing about him; results were general asylum stories",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming him; general policy pages only",
+        "search 3 (name + Title 42 border): nothing naming him; general Title 42 pages from others",
+        "search 4 (name + border bill asylum 2024): only a roll-call list and general 2024 border bill coverage; nothing in his words",
+        "search 5 (name + immigration issues border): found a House Homeland Security Committee release quoting his Townhall op-ed on border costs to law enforcement",
+        "search 6 (site search of his official site, asylum border): search operator returned no pages from his site; read his site directly instead",
+        "On the Record: 0 meetings",
+        "his official House site: issue listing for Immigration & Border Security read, and statements 386, 311, 369, 220, 253, 1985 opened; no passage on who may seek asylum or on what terms",
+        "his official House site: site search page for asylum did not filter results; direct issue page path /issues/immigration returned 404",
+        "https://homeland.house.gov/2023/11/27/rep-ezell-on-the-border-crisis-the-staggering-price-tag-is-undermining-the-mission-of-law-enforcement/ (committee release, read)",
+        "House Clerk roll call 209 of 2023 (H.R. 2 passage) read; bill text from the saved copy",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Mike_Ezell (fetch returned empty page)",
+        "congress.gov sponsorship pages: not reviewed; the two sponsorships already on file were not re-collected",
+        "no debate or interview video found or reviewed"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:25:31.654Z",
+      "by": "source-collector"
+    }
+  ]
 }

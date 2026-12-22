@@ -607,6 +607,70 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "91c732de2fce72f8f85e7785412050d38c771668596373dfc051e9a0e71ac808",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "I am in favor of construction of a wall and other necessary infrastructure on our border that gives complete control over entering and exiting the United States.",
+      "note": "Answer in a 2021 candidate questionnaire (U.S. House special primary) supporting a border wall and other border infrastructure. Does not address asylum terms directly.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:47.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3b636b97030942e4b816e204c40f7783224df2d416f9510811a7c047a90ad94a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "I want to restore President Trump’s policies and secure the border.",
+      "note": "Same 2021 questionnaire: says he wants to restore the former president's border policies and secure the border; no asylum detail.",
+      "subjects": [
+        "restoring prior border policies",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:47.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9720767bc7c995694543c6cf0010ee5ab808214c2444a3a31295c567c629e855",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hcr12",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HCR-12-2023",
+      "act": "sponsor",
+      "motion": "Cosponsor, House Concurrent Resolution 12, Ohio stands with Texas and denounces open-border policies",
+      "note": "Listed as one of 57 House cosponsors of a resolution expressing that Ohio stands with Texas and denouncing the federal administration's open-border policies. Resolution text not read; introduction date not shown on the page.",
+      "subjects": [
+        "border security",
+        "support for Texas border actions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:47.043Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -648,6 +712,37 @@
       "found": 7,
       "at": "2026-11-06T16:28:34.676Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall",
+        "agents or troops"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 \"Jeff LaRe\" asylum: nothing about this person, only general asylum pages",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming this person",
+        "search 3 Title 42 border: nothing naming this person",
+        "search 4 border bill asylum 2024: nothing naming this person, only federal bill coverage",
+        "search 5 immigration issues border: led to a voter-guide questionnaire (saved) and the Ohio House member legislation page",
+        "search 6 site:ohiohouse.gov asylum border: led to cosponsored resolution HCR12; no asylum page on his member site",
+        "https://ivoterguide.com/candidate/52139/race/12877/election/836 (candidate questionnaire, read)",
+        "https://www.legislature.ohio.gov/legislation/135/hcr12 (bill page, read via fetch summary for cosponsor list)",
+        "blocked: https://picso101.sci.pitt.edu/CivicWatch/who/346753406?topic=9 (no text returned; social media tracker, not reviewed)",
+        "blocked: https://ohiohouse.gov/members/jeff-lare/legislation (no text returned to curl)",
+        "not reviewed: bill text of HCR12 (saved copy not found, official PDF returned 404)",
+        "Ballotpedia and campaign site not separately fetched; no asylum-specific material found in any source"
+      ],
+      "found": 3,
+      "at": "2026-12-22T19:33:47.043Z",
+      "by": "source-collector"
     }
   ]
 }

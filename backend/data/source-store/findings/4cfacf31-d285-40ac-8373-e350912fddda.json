@@ -3859,6 +3859,47 @@
           "sha256": "13c9c2268ad4b5ea957aa7ec61da76d1c606d2329d12033161892515e9dc7002"
         }
       }
+    },
+    {
+      "id": "923e08ed3986288273eda6afd38d0d6b19df57c3a151312467629eb1fcbe80e4",
+      "kind": "own-words",
+      "url": "https://jewishcaucus.legislature.ca.gov/news/jewish-and-latino-caucuses-visit-ice-detention-center-and-meet-asylum-seekers-mexican-border",
+      "date": "2019-08-09",
+      "date_precision": "day",
+      "passage": "This was a very powerful visit. It was heartbreaking to hear the stories of so many people who are fleeing terrible situations to seek asylum in the United States. At the same time, it was uplifting to learn of the amazing work of organizations like Jewish Family Services to help these women, men, and children have a better life once they get here.",
+      "note": "Quoted in a legislative caucus release after a visit to a San Diego detention center and migrant shelter; he speaks sympathetically of people seeking asylum and praises groups that help them after arrival. No policy terms stated.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:32:14.265Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "79d0ff6dd0ab2e63c05f52ab97425f3af0008aa53c9e1b7d5b3f54522bab92c3",
+      "kind": "own-words",
+      "url": "https://a23.asmdc.org/press-releases/20170126-assemblymember-berman-responds-president-trumps-executive-orders",
+      "date": "2017-01-26",
+      "date_precision": "day",
+      "passage": "President Trump's executive orders targeting immigrants and turning away refugees from war-torn countries is a violation of basic human rights and disregards the principles upon which our country was founded.",
+      "note": "Statement on his official site about 2017 executive orders on immigration and refugee admissions; about refugees from abroad rather than asylum at the border.",
+      "subjects": [
+        "refugee admissions",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:32:14.265Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3897,6 +3938,34 @@
       "found": 1,
       "at": "2026-10-28T21:11:06.635Z",
       "by": "identity-ca-committee-2026-10-28"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "general support for the right to asylum",
+        "hearing or screening for asylum seekers",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "refugee admissions"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 \"Marc Berman\" asylum: only other people named Berman, nothing on this official",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming him",
+        "search 3 Title 42 border: nothing naming him",
+        "search 4 border bill asylum 2024: nothing naming him",
+        "search 5 immigration issues border: pages of other members only; a follow-up search with his office title found his site pages and a 2019 caucus release",
+        "search 6 site search on his official site (berman.asmdc.org, formerly a23.asmdc.org): the site-restricted search returned nothing from his site; I read the home page, a 2017 statement, a 2025 newsletter and a 2025 statement directly; only the 2017 statement touches refugees",
+        "California Legislative Jewish Caucus site: 2019 border trip release read, has his quote on asylum seekers",
+        "legislature bill pages, Ballotpedia: not opened separately; no asylum or border bill by him surfaced in any search",
+        "2025 newsletter and 2025 statement on Los Angeles unrest: about federal immigration enforcement, nothing on asylum terms, not saved"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:32:14.265Z",
+      "by": "source-collector"
     }
   ]
 }

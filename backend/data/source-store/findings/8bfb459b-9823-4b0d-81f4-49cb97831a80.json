@@ -681,6 +681,91 @@
           "sha256": "536f00f29c569f2bf3f9968f5b207a4d88b38d35650fce4b857f868ce76cf5b9"
         }
       }
+    },
+    {
+      "id": "30c323c4da7f650b380cbc63ed84464f0fef9d021d06761b585a4bf8b6c351a3",
+      "kind": "own-words",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-garcias-opening-statement-subcommittee-hearing-border-0",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "passage": "House Republicans are blocking billions in vital funding to hire additional border agents, asylum officers, and immigration judges. That money could actually help process migrants faster, or clear the asylum backlog, but you’re not interested in any of that.",
+      "note": "Opening statement as prepared for a House subcommittee hearing. He calls for funding for more asylum officers and immigration judges to process claims faster and clear the backlog.",
+      "subjects": [
+        "faster asylum decisions",
+        "more asylum officers and immigration judges"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:11.406Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f4fb2393a231e55838b33470d7ee199a2c4453176dfeea77900dd61b6e64a908",
+      "kind": "own-words",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-garcias-opening-statement-subcommittee-hearing-border-0",
+      "date": "2024-02-15",
+      "date_precision": "day",
+      "passage": "President Biden’s higher removal rate hasn’t deterred new asylum seekers. These policies just don’t work. I want an orderly and safe border as much as anyone. I want people to be able to come to this country, to contribute to our communities, and to build better lives like my family did. I want them to be able to come without the risks of crossing long stretches of desert or the dangerous Darien gap.",
+      "note": "Same statement. He says deterrence policies do not work and says he wants people to be able to come without dangerous crossings, which points to legal ways in.",
+      "subjects": [
+        "more legal ways to come",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:11.406Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6e6fe53d4d8e1a576388455b250ef70f0362028bd30c8a9ea5868e2e9eb4c931",
+      "kind": "own-words",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-garcias-opening-statement-subcommittee-hearing-border",
+      "date": "2024-04-16",
+      "date_precision": "day",
+      "passage": "They’re blocking funding for asylum officers and immigration judges. They’re trying to slash the Shelter and Services Program, which the border patrol calls a critical tool to aid cities and states who deal with migrants who are waiting to have their asylum cases reviewed.",
+      "note": "Opening statement as prepared for a House subcommittee hearing. He backs funding for asylum officers, immigration judges and the program that aids places hosting people waiting for asylum review.",
+      "subjects": [
+        "more asylum officers and immigration judges",
+        "faster asylum decisions",
+        "support for people waiting on asylum cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:11.406Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "21d7c223e9cb1ff2f1c80f407031976f1535e50a3f3836882ddac781fec21f7e",
+      "kind": "own-words",
+      "url": "https://robertgarcia.house.gov/media/in-the-news/press-telegram-robert-garcia-sham-impeachment-effort-wont-solve-americas-border",
+      "date": "2024-01-31",
+      "date_precision": "day",
+      "passage": "We have real challenges along the border, but they require smart and humane solutions. Let’s remember: We can have plans for a more secure and efficient border while also treating immigrants with the respect and dignity they deserve. We can have both. I cannot emphasize this enough: there is no magic solution or easy fix to the problems we are seeing without legal pathways and without addressing push factors.",
+      "note": "His op-ed in a local newspaper, posted on his official site. He argues for humane border policy together with legal pathways and addressing the reasons people leave.",
+      "subjects": [
+        "more legal ways to come",
+        "border security with humane treatment"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:11.406Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -706,6 +791,39 @@
       "found": 2,
       "at": "2026-10-28T16:11:12.622Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "faster asylum decisions",
+        "more asylum officers and immigration judges",
+        "legal pathways",
+        "general support for the right to asylum",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "note: the sources show this person is a member of the U.S. House for California's 42nd district, not a state-level official; I did not confirm 2026 ballot status",
+        "search 1 (name + California + asylum): returned his official House site pages and news on a 2025 letter about a deported Venezuelan asylum seeker; nothing on the terms of asking for asylum at the border",
+        "search 2 (Remain in Mexico / MPP): nothing about this person; results were about other people with the same surname",
+        "search 3 (Title 42 border): mostly other members with the same surname; a 2023 hearing remark was reported by a news site that I did not fetch; nothing saved",
+        "search 4 (border bill asylum 2024): returned his 2024 Oversight subcommittee statements; fetched two, saved both",
+        "search 5 (immigration issues border): returned his issue page and 2024 statements; fetched the Jan 2024 op-ed and a May 2024 TV-interview page (video only, no text: not reviewed)",
+        "search 6 (official site only): the site: filter did not return his site pages; results were the committee minority site, which I used",
+        "https://robertgarcia.house.gov (his own pages: op-ed and interview page read)",
+        "https://oversightdemocrats.house.gov (committee minority site: Feb 15 and Apr 16, 2024 opening statements read, Apr 17 release read)",
+        "not reviewed: Ballotpedia, congress.gov bill pages, the Shield Act text, and the roll-call vote on the 2023 House border bill (a Clerk page fetch returned nothing usable)",
+        "not reviewed: https://robertgarcia.house.gov/media/in-the-news/msnbc-rep-robert-garcia-joins-jose-diaz-balart-discuss-need-sweeping-immigration (video)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:33:11.406Z",
+      "by": "source-collector"
     }
   ]
 }

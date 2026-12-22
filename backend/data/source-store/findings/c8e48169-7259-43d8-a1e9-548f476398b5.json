@@ -604,6 +604,32 @@
           "sha256": "6ac3412f9e51329fa293af248b4527bc8588c4c65705448fa8a2b6c5e1e46734"
         }
       }
+    },
+    {
+      "id": "a5bf8b1f5724b22d8777c1d0759a2814b3d12a60142df14d7c37dc83b2b1d679",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3591",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3591-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-29",
+      "note": "co sponsor of US-HR-3591-2023 (cosponsor 2024-03-29): HR 3591 (118th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3591ih.txt",
+          "sha256": "68ce9ed6c1fc0670fb4c1ec06bd7b6477a84dcb1113315b681c4204b8ad088e4"
+        }
+      }
     }
   ],
   "searches": [

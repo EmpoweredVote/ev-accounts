@@ -1,0 +1,133 @@
+{
+  "id": "US-SJRES-41-2023",
+  "scope": "federal",
+  "title": "SJRES 41 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services and the Executive Officer for Immigration Review relating to \"Circumvention of Lawful Pathways\"",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/41",
+    "https://www.govinfo.gov/content/pkg/BILLS-118sjres41is/html/BILLS-118sjres41is.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Resolved by the Senate and House of Representatives of the United \nStates of America in Congress assembled, That Congress disapproves the \nfinal rule submitted by U.S. Citizenship and Immigration Services and \nthe Executive Officer for Immigration Review relating to \n``Circumvention of Lawful Pathways'' (88 Fed. Reg. 31314 (May, 16, \n2023)), and such rule shall have no force or effect.",
+  "sponsors": [
+    {
+      "name": "John Cornyn",
+      "politician_id": "2b022ce1-6272-40db-9332-015a057ec9f8",
+      "role": "prime",
+      "version": "introduced 2023-07-27"
+    },
+    {
+      "name": "Marsha Blackburn",
+      "politician_id": "808ab926-365f-4b8a-a42e-628f11ecc48e",
+      "role": "co",
+      "version": "cosponsor 2023-07-27"
+    },
+    {
+      "name": "Katie Britt",
+      "politician_id": "0ba1cecc-8493-495b-8d58-34d50bbacfba",
+      "role": "co",
+      "version": "cosponsor 2023-07-27"
+    },
+    {
+      "name": "Tommy Tuberville",
+      "politician_id": "7affca4e-db2b-4f7e-b009-9acc6b493139",
+      "role": "co",
+      "version": "cosponsor 2023-07-27"
+    },
+    {
+      "name": "Cynthia Lummis",
+      "politician_id": "d04b548f-8655-40f6-8d27-9989f473a828",
+      "role": "co",
+      "version": "cosponsor 2023-07-27"
+    },
+    {
+      "name": "Ted Budd",
+      "politician_id": "401f1fab-c996-4b1a-92f7-2817c5dd4619",
+      "role": "co",
+      "version": "cosponsor 2023-07-27"
+    },
+    {
+      "name": "Steve Daines",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d",
+      "role": "co",
+      "version": "cosponsor 2023-07-27"
+    },
+    {
+      "name": "Cindy Hyde-Smith",
+      "politician_id": "4d83f985-9248-4905-a9b6-5742e2df77a8",
+      "role": "co",
+      "version": "cosponsor 2023-07-27"
+    },
+    {
+      "name": "Mike Braun",
+      "role": "co",
+      "version": "cosponsor 2023-09-05"
+    },
+    {
+      "name": "Kevin Cramer",
+      "politician_id": "88c06231-8e34-43ff-befb-8868b44383e6",
+      "role": "co",
+      "version": "cosponsor 2023-09-05"
+    },
+    {
+      "name": "Bill Hagerty",
+      "politician_id": "0dd5daa6-87cf-43a7-a1ee-25349ae35e27",
+      "role": "co",
+      "version": "cosponsor 2023-10-03"
+    },
+    {
+      "name": "Eric Schmitt",
+      "politician_id": "274c286d-a292-4e3f-b570-6c2d7ae9c209",
+      "role": "co",
+      "version": "cosponsor 2023-10-16"
+    },
+    {
+      "name": "Roger Marshall",
+      "politician_id": "9df12eb2-bc9a-4083-8004-1af4167342ea",
+      "role": "co",
+      "version": "cosponsor 2023-10-16"
+    },
+    {
+      "name": "Dan Sullivan",
+      "politician_id": "a97678bc-8844-4560-87b1-5ef4f8013d96",
+      "role": "co",
+      "version": "cosponsor 2023-10-16"
+    },
+    {
+      "name": "John Hoeven",
+      "politician_id": "e6596b34-8d9f-4593-bf0c-4fe7fc17cd26",
+      "role": "co",
+      "version": "cosponsor 2023-10-16"
+    },
+    {
+      "name": "James Risch",
+      "politician_id": "9a41971c-1e38-41b8-a6ec-bec6055a00b3",
+      "role": "co",
+      "version": "cosponsor 2023-11-15"
+    },
+    {
+      "name": "Mike Crapo",
+      "politician_id": "2971d4f9-1433-4dcd-aaa7-193241ef3c95",
+      "role": "co",
+      "version": "cosponsor 2023-11-29"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:01:55.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres41is.txt",
+      "sha256": "7220b613c5934c600ff9fb4a535a631ee46d3f228b03658c4f313b064f9a3146"
+    }
+  }
+}

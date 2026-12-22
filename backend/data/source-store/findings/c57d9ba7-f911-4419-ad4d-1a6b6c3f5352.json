@@ -1053,6 +1053,93 @@
           "sha256": "4d5d3ae7bcb7cb37e37d6ead10ff6eca36965f39c49c317cc6d7a5b4bcb1806b"
         }
       }
+    },
+    {
+      "id": "15867280a514c2dcbdf9e0497d5190021164854aec101e1767da5c6138125778",
+      "kind": "own-words",
+      "url": "https://www.highlandcountypress.com/headlines/wilkin-resolution-expresses-ohios-support-texas-securing-its-border",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "Our country is in crisis,\" Wilkin said. \"Illegal immigration is affecting not only Texas, but our entire nation. It is critical we stand with the Lone Star State as they protect the border from this imminent threat to our national security.",
+      "note": "From his Senate office press release announcing Senate Resolution 273, as reprinted by the Highland County Press. He frames illegal immigration as a national security threat and backs Texas border enforcement. Nothing here on asylum terms.",
+      "subjects": [
+        "border security by states",
+        "illegal immigration as crisis"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:18.088Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54e78795a484bf879c84f71a0962ba7513ea4181341b3c554cfd1b668193ea90",
+      "kind": "own-words",
+      "url": "https://www.highlandcountypress.com/headlines/wilkin-resolution-expresses-ohios-support-texas-securing-its-border",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "passage": "Every day illegal immigrants are allowed to pour into our cities, putting a strain on our resources, infrastructure and institutions. In addition, these illegal immigrants are compromising our safety by bringing illegal drugs and human trafficking into our neighborhoods. Enough is enough.",
+      "note": "Same release. He says people crossing illegally strain local resources and bring drugs and trafficking. Nothing on asylum terms.",
+      "subjects": [
+        "illegal immigration as crisis",
+        "border drugs and trafficking"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:18.088Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ff688adf18b72ebf3e222f4a0b46586e4cc15c5d3c57e8cc424ccd97480a8df0",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/sr273",
+      "date": "2024-01-30",
+      "date_precision": "day",
+      "instrument_id": "OH-SR-273-2024",
+      "act": "sponsor",
+      "note": "Primary sponsor of Senate Resolution 273, which commends Texas for its policies and actions to secure the border. Referred to the Senate Veterans and Public Safety Committee; not shown as adopted. Date is that of the press release announcing it.",
+      "subjects": [
+        "border security by states",
+        "support for Texas border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:18.088Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0dc87e4189a4ed710908075eca006aa877ccc5d27bf753d3be82150da3703946",
+      "kind": "record",
+      "url": "https://ohiohouse.gov/legislation/134/hcr22",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HCR-22-2021",
+      "act": "other",
+      "motion": "Cosponsor of House Concurrent Resolution 22, urge the U.S. government to secure the southern border",
+      "note": "Listed as a House cosponsor of a resolution urging the federal government to secure the southern border. The page shows House adoption and a Senate committee report, not Senate adoption. Year is from the 134th General Assembly; exact date not on the page.",
+      "subjects": [
+        "secure the southern border",
+        "border security by states"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:18.088Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1093,6 +1180,37 @@
       "found": 5,
       "at": "2026-11-06T16:28:34.677Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42",
+        "border wall, agents or troops",
+        "state border resolutions",
+        "illegal crossing"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 \"Shane Wilkin\" asylum: nothing about this person, only general asylum pages",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing about this person",
+        "search 3 Title 42 border: nothing about this person",
+        "search 4 border bill asylum 2024: nothing about this person, only federal bill coverage",
+        "search 5 immigration issues border: nothing about this person, only other members' issue pages",
+        "search 6 site search of the Ohio Senate site for asylum border: found his Senate Resolution 273 release and the House resolution HCR22; no asylum page",
+        "Ohio Senate member legislation page: no asylum or border bills; only E-Verify cosponsorships, which are not on the subject",
+        "Ohio Senate member news page: not reviewed beyond the one release (page 404 on direct fetch)",
+        "blocked: https://ohiosenate.gov/members/shane-wilkin/news/wilkin-resolution-expresses-ohios-support-for-texas-securing-its-border (404 to fetch tool, 403 to curl); read the same press release as reprinted by a local newspaper",
+        "blocked: https://ballotpedia.org/Shane_Wilkin (page returned empty or 403)",
+        "blocked: https://www.legislature.ohio.gov/legislation/135/sr273 (403 to curl; read through the fetch tool summary only)",
+        "campaign site: not found in search",
+        "2026 ballot status not confirmed; the release shows him as sitting state senator for the 17th District"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:34:18.088Z",
+      "by": "source-collector"
     }
   ]
 }

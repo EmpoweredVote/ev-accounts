@@ -710,6 +710,49 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "864883b350cbb0ee1555c1c49b7662d75a8d9a6051b564fc5a8d2fa5700a6730",
+      "kind": "record",
+      "url": "https://ohiohouse.gov/legislation/135/hcr12",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "instrument_id": "OH-HCR-12-2023",
+      "act": "sponsor",
+      "note": "Listed as a co-sponsor of House Concurrent Resolution 12, titled 'Express that Ohio stands with Texas; denounce open-border policy.' Introduced 2-6-2024 and referred to committee; it had not moved further. The resolution text could not be read, so only the title is recorded. Date is the introduction date; the date she signed on is not shown.",
+      "subjects": [
+        "open-border policy",
+        "support for Texas border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:18.348Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a4b607268c2a1ab225741d0719b7c117deabdee3b71d6b7ff7782aecd2cb2d3e",
+      "kind": "record",
+      "url": "https://ohiohouse.gov/legislation/134/hcr22",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "instrument_id": "OH-HCR-22-2021",
+      "act": "sponsor",
+      "note": "Listed as a co-sponsor of House Concurrent Resolution 22, titled 'Urge United States government to secure southern border.' Introduced 6-8-2021; the House adopted it 11-17-2021; the Senate committee reported it 5-18-2022 but the Senate did not adopt it. The resolution text could not be read, so only the title is recorded. Date is the introduction date; the date she signed on is not shown.",
+      "subjects": [
+        "securing the southern border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:18.348Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -755,6 +798,38 @@
       "found": 6,
       "at": "2026-11-06T16:28:34.674Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "open-border policy",
+        "securing the southern border"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract script found no appearances)",
+        "search 1 (name + asylum): nothing on the person; results were about historic mental asylums",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing on the person; only general pages and a different person with the surname Arthur",
+        "search 3 (name + Title 42 border): nothing on the person",
+        "search 4 (name + border bill asylum 2024): nothing on the person; general bill coverage only",
+        "search 5 (name + immigration issues border Ohio): confirmed she is the Ohio House member for District 99; no immigration statement of hers found",
+        "search 6 (ohiohouse.gov site search for asylum border): led to two border resolutions listing her as a co-sponsor, HCR 12 (135th GA) and HCR 22 (134th GA)",
+        "her official Ohio House member page https://ohiohouse.gov/members/sarah-fowler-arthur: read; recent news items are on other topics, nothing on asylum or the border",
+        "Ohio legislature bill pages for HCR 12 and HCR 22 and their status tabs: read for co-sponsors and dates",
+        "blocked: https://ballotpedia.org/Sarah_Fowler_Arthur (fetch returned empty)",
+        "blocked: https://www.legiscan.com/OH/text/HCR12/id/2916972 (HTTP 403)",
+        "not reviewed: the text of HCR 12 and HCR 22; the saved bill-text copy was not found (404), so only titles are recorded",
+        "no campaign site found; 2026 general-election ballot status not confirmed, she is a sitting state representative"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:36:18.348Z",
+      "by": "source-collector"
     }
   ]
 }

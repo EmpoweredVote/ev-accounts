@@ -593,6 +593,91 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "a58b81aec71e8fa9a6d2c77e421859726c811f48eecd2070eed978016ff225f0",
+      "kind": "own-words",
+      "url": "https://kfgo.com/2026/06/01/1313572/",
+      "date": "2026-06-01",
+      "date_precision": "day",
+      "passage": "I would give us an ‘A’ on our work so far. We have basically shut the border down. Turns out, we didn’t need new laws.",
+      "note": "Quoted in a North Dakota Monitor story carried by KFGO. She says the border is effectively shut and no new laws were needed. She does not mention asylum, hearings or waiting outside the country. The same story reports (as the reporter's words, not a quote) that she said immigrants without legal status have due process rights through the immigration court system.",
+      "subjects": [
+        "stopping claims at the border",
+        "no new border laws needed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:50.702Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9485b4b2b58acc93b5bda9d7992f05edf6823fdb06a3c6af68c09a766334721c",
+      "kind": "own-words",
+      "url": "https://fedorchak.house.gov/media/press-releases/fedorchak-votes-increased-border-security-crack-down-illegal-entry",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "Today’s action builds on this success by strengthening existing law, helping make sure illegal migrants think twice before breaking America’s laws.",
+      "note": "Statement in her name on voting for tougher penalties for illegal entry and reentry. It speaks of enforcing existing law, not of asylum terms.",
+      "subjects": [
+        "penalties for illegal crossing",
+        "enforcing existing law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:50.702Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ed50bccc3152f369a3d7b901eca353362bd6f374eedde8e174a1e9f808677a48",
+      "kind": "own-words",
+      "url": "https://fedorchak.house.gov/media/press-releases/congresswoman-julie-fedorchak-visits-southern-border-house-republican",
+      "date": "2025-03-11",
+      "date_precision": "day",
+      "passage": "For the last four years, our law enforcement officers were overwhelmed with processing illegal crossings instead of securing the border. Now, with President Trump enforcing existing law, they’re back to being able to do their jobs.",
+      "note": "Statement in her name after a visit to the southern border, which included the border wall. She backs enforcement of existing law and more tools for border agents. Nothing on asylum terms.",
+      "subjects": [
+        "border wall, agents or troops",
+        "enforcing existing law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:50.702Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68ec5695046d02b1fdcba7e4e5b351e80cdec4fc5e1a2e1ad579f1a5232beac9",
+      "kind": "record",
+      "url": "https://fedorchak.house.gov/media/press-releases/fedorchak-votes-increased-border-security-crack-down-illegal-entry",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "yea",
+      "motion": "passage of H.R. 3486, Stop Illegal Entry Act",
+      "note": "She voted yes on a bill that raises penalties and sets mandatory minimum sentences for illegal entry and reentry. It passed 226-197. Her release does not mention asylum.",
+      "subjects": [
+        "penalties for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:50.702Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -622,6 +707,42 @@
       ],
       "found": 13,
       "at": "2026-10-22T22:14:03.758Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways or appointments",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + asylum): nothing about her; results were other people and general asylum pieces",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (Title 42 border): nothing naming her",
+        "search 4 (border bill asylum 2024): returned her Sept 2025 press release on H.R. 3486; no 2024 asylum bill tied to her (she took office January 2025)",
+        "search 5 (immigration issues border): returned her official press releases on border visit, DHS funding, Secure America Act, and a radio-site news story with her interview",
+        "search 6 (official site, asylum border): only the H.R. 3486 release; nothing on asylum itself",
+        "official site: https://fedorchak.house.gov/media/press-releases/fedorchak-votes-increased-border-security-crack-down-illegal-entry read; the word asylum does not appear",
+        "official site: https://fedorchak.house.gov/media/press-releases/congresswoman-julie-fedorchak-visits-southern-border-house-republican read; nothing on asylum terms",
+        "official site: https://fedorchak.house.gov/media/press-releases/house-floor-fedorchak-urges-support-secure-america-act read; funding speech, nothing on asylum terms",
+        "news story: https://kfgo.com/2026/06/01/1313572/ read; confirms she is a 2026 House candidate and includes her interview",
+        "blocked: https://ballotpedia.org/Julie_Fedorchak",
+        "blocked: https://www.congress.gov/member/julie-fedorchak/F000479",
+        "campaign site: not separately searched; official site used",
+        "no asylum-specific statement, bill or vote by her found in the places above"
+      ],
+      "found": 4,
+      "at": "2026-12-22T19:24:50.702Z",
       "by": "source-collector"
     }
   ]
