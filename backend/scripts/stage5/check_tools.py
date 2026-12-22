@@ -12585,8 +12585,8 @@ def official_text_fetch_writes_the_stage5_text_layout_and_logs_every_bill(t):
     assert files == ['TX-HB-1040-2025.introduced.htm', 'TX-HB-1040-2025.introduced.txt', 'fetch-log.tsv'], files
     first = open(f'{out}/TX-HB-1040-2025.introduced.txt').readline()
     assert first.startswith('# TX-HB-1040-2025 | Introduced | 2024-11-12 | official copy, ') and first.rstrip().endswith(f'sha256 {sha}') and '(dataset doc 9)' in first, first
-    p2 = run('official_text.py', 'fetch', '--ids', f'{t}/ids.txt', '--out', out, '--ds', ds, '--findings', f'{t}/findings', '--pace', '0', env={'STAGE5_TEST': '0'})
-    assert 'file URL refused outside test mode' in p2.stdout, p2.stdout   # file:// never works for real
+    p2 = run('official_text.py', 'fetch', '--ids', f'{t}/ids.txt', '--out', out, '--ds', ds, '--findings', f'{t}/findings', '--pace', '0', ok=False, env={'STAGE5_TEST': '0'})
+    assert p2.returncode == 1 and 'official_text.py fetch is closed' in p2.stderr and 'bill-text' in p2.stderr, (p2.returncode, p2.stderr)   # outside tests there is one door: bill_text.py
 
 
 @check

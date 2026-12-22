@@ -175,6 +175,8 @@ HARD RULES (Compass Stance Program; do not violate):
 - A vote cast before the member took the seat is not evidence (C44, spec §4.10).
 - An excused absence is not a position. Check tenure before reading a non-vote as one. Verify any
   vote-count parse against the journal's own totals (C28, spec §3.2).
+- A bill's own text comes from `npm run bill-text --prefix backend -- get <STATE-KIND-NUMBER-YEAR> --out <abs dir>`
+  (our saved copy first; `../../season-topic-prep/SOURCE-STORE.md` "Bill texts"), never a page fetch or a `curl`.
 - Sponsorship evidences the bill as filed — not as later amended or enrolled (C37, spec §4.4).
 - A short title is not evidence (C38, spec §4.5).
 - The operative section of an instrument governs, not its recital (C51, spec §5.2).

@@ -7,7 +7,11 @@ Goal: collect the EXACT operative text of each instrument listed in your task, a
 can later read what it does. You do NOT judge stances, rungs or sides. No ladder is given to you; do not invent one.
 Offline research, free sources only, no logins.
 
-🔴 Fetch pages **one at a time**. No scripted bulk downloads and no loops against meeting or bill portals. When
+🔴 **A state or federal bill's text comes from one command, never a page fetch or a `curl`:**
+`npm run bill-text --prefix {{REPO}}/backend -- get <STATE-KIND-NUMBER-YEAR> --out {{RAW_DIR}}`. It reads our saved copy first.
+Several sessions listed: pick with `--session` and `--special`. `NOT FOUND`: report the gap. Struck words show as `[-...-]`,
+added words as `{+...+}`; when the first line says `marks: NOT KNOWN`, add `--original` and look at the page itself.
+🔴 For everything else, fetch pages **one at a time**. No scripted bulk downloads and no loops against meeting or bill portals. When
 WebFetch returns a binary PDF or an iframe, one `curl` of that one document URL, then `pdftotext`, is allowed.
 🔴 **Struck-through text:** many bills print deleted words as strike-through, and text extraction keeps the struck
 words. When a section shows markup, render the page (`pdftoppm -png`) and read the image; say so in `access_note`. If a
@@ -31,7 +35,7 @@ For each instrument give:
   ordinance, policy, minutes), `access_note` (how you got it: WebFetch, browser, Wayback, PDF and OCR). Quotes must
   come from the enrolled, chaptered or adopted text. If you could only read an introduced or engrossed version, say
   so plainly.
-- `saved_copy`: if you saved a PDF or page capture, its path under {{RAW_DIR}} and its SHA-256.
+- `saved_copy`: for a bill, the sha256 on the first line of the `bill-text` file; otherwise, if you saved a PDF or page capture, its path under {{RAW_DIR}} and its SHA-256.
 - `sponsors`: the PRIME sponsor (or chief patron) as printed on the official bill page, with chamber, and the
   version they filed (the store keeps them as `sponsors: [{name, role, version}]`; the identity step ties each
   printed name to a roster person, as for roll-call names). If the instrument has an official companion or cross-file in the other chamber that your task

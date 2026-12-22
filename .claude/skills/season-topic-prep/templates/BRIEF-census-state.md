@@ -18,15 +18,19 @@ the roster files named below. Write only your own file.
 
 🔴 **Bill and vote portals (legiscan, state legislature sites, congress.gov, clerk.house.gov, senate.gov, and the
 like): no loops, no scripts, no wget.** Fetch ONE known bill, history or roll-call page at a time with WebFetch, only
-when you have a reason to think it holds a relevant vote, and stop at your fetch cap. When WebFetch returns a binary
-PDF or an iframe, one `curl` of that one document URL, then `pdftotext`, is allowed. If a portal returns 403 or a
+when you have a reason to think it holds a relevant vote, and stop at your fetch cap.
+🔴 **A bill's TEXT never comes from a page fetch or a `curl`.** Run `npm run bill-text --prefix {{REPO}}/backend -- get <STATE-KIND-NUMBER-YEAR> --out {{RAW_DIR}}`. It
+reads our saved copy first and downloads only what no topic has fetched before. If it lists several sessions, pick with
+`--session` and `--special`; if it says `NOT FOUND`, write that as the gap. For a roll-call or history document that is a
+binary PDF, one `curl` of that one address, then `pdftotext`, is allowed. If a portal returns 403 or a
 challenge page, stop using it; try the Wayback Machine (`https://web.archive.org/web/2024/<url>`) once, then move on
 and list the portal under `blocked`. **A blocked portal is a gap, never "none".** Respect robots and site terms.
 Do not open legiscan.com (it returns 403); the vote data from LegiScan is already on disk and summarised below.
 
 🔴 **Struck-through text.** Many bills print deleted words as strike-through, and text extraction (`pdftotext`, the
-fetch tool) silently keeps the struck words. When a section shows markup, render the page (`pdftoppm -png`) and read
-the image; say in `notes` that you did.
+fetch tool) silently keeps the struck words. `bill-text` shows struck words as `[-...-]` and added words as `{+...+}`. When
+its first line says `marks: NOT KNOWN`, add `--original`, render the page (`pdftoppm -png`) and read the image; say in
+`notes` that you did. "Not known" never means "no changes".
 
 ## Already in the source store (do not collect again)
 

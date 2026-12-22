@@ -205,6 +205,9 @@ def query(op, timeout=600, **params):
     if op == 'getDataset':
         raise RuntimeError('query() refuses getDataset: use dataset(), which claims the version in '
                            'ops.legiscan_dataset_served first and refuses a repeat (CA_0753)')
+    if op == 'getBillText':
+        raise RuntimeError('query() refuses getBillText: use `npm run bill-text -- get <bill>`, which reads our saved copy first '
+                           'and saves what it downloads (CA_0776)')
     if os.environ.get('LEGISCAN_LIVE', '').lower() not in ('1', 'true', 'yes'):
         ours = our_copy(op, params)
         if ours is not None:
@@ -213,4 +216,13 @@ def query(op, timeout=600, **params):
     if data.get('status') != 'OK':
         # Never echo the URL: it carries the key.
         raise RuntimeError(f'LegiScan {op} error: ' + json.dumps(data.get('alert', data))[:300])
+    return data
+
+
+def bill_text_document(doc_id, timeout=120):
+    """LegiScan's copy of one bill document. Only scripts/bill_text.py calls this: it looks in the shared store first, holds
+    the bill's claim, and saves the bytes, so one document is asked for once."""
+    data = _call('getBillText', timeout, id=int(doc_id))
+    if data.get('status') != 'OK':
+        raise RuntimeError('LegiScan getBillText error: ' + json.dumps(data.get('alert', data))[:300])
     return data

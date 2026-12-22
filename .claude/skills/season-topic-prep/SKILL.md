@@ -45,7 +45,11 @@ stage starts, never before, and do not work a stage from this card alone.
 - Never ask the runner to read a whole bill. Ask about one quoted sentence (see "How to ask for a ruling").
 - No party names and no partisan colours.
 - Fetching manners: one item at a time for meeting and bill portals; no scripted bulk requests and no loops;
-  respect robots and terms. One `curl` of one known document URL (then `pdftotext`, or `pdftoppm` to read
+  respect robots and terms.
+- 🔴 **A state or federal bill's text comes from one command, never a page fetch or a `curl`:**
+  `npm run bill-text --prefix backend -- get <bill> --out <abs dir>` ([SOURCE-STORE.md](SOURCE-STORE.md) "Bill texts").
+  It reads our saved copy first and saves what it downloads, so the next topic makes no request.
+- For any other document (an ordinance, minutes, a policy): one `curl` of one known document URL (then `pdftotext`, or `pdftoppm` to read
   strike-through) is fine when the fetch tool returns a binary PDF or an iframe. A blocked portal is a gap, never
   "none". Record it in the store's `dead-ends.jsonl`.
 - **Dry mode** (research only, or a test run of this skill) stops at Stage 4 yes #1, before the slot reservation.

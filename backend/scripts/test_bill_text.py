@@ -1,0 +1,163 @@
+"""Tests for bill_text.py: a folder store and a local web server, never production or a state site.
+   python3 -I scripts/test_bill_text.py        (each test's defect was put in on purpose and seen failing, 2026-12-22)"""
+import http.server, json, os, sys, tempfile, threading, time, unittest
+
+os.environ['BILL_TEXT_RESEARCH'] = tempfile.mkdtemp()   # no datasets, no federal files: only what a test plants
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bill_text as bt
+
+FILL = ' SECTION 2. This Act amends the Education Code and is enacted by the Legislature of this State.' * 12
+LIBRARY = "Relating to a school district's library materials and catalog"
+LEAVE = 'Relating to a paid parental leave policy at public schools'
+
+
+def page(title, body, num='S.B. No. 13'): return f'<html><head><title>bill</title></head><body><p>{num}</p><p>{title}</p><p>{body}{FILL}</p></body></html>'
+
+
+PAGES = {
+    '/lib': (200, page(LIBRARY, 'A library <s>may not remove a book because of its ideas</s> <u>shall remove harmful material</u>.')),
+    '/leave': (200, page(LEAVE, 'A school shall offer parental leave.')),
+    '/plain': (200, page(LIBRARY, 'A library shall keep a catalog.')),
+    '/shell': (200, '<html><head><title>IGA</title></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>'),
+    '/empty': (200, '<html><body></body></html>'), '/denied': (403, 'Access denied'), '/busy': (503, 'busy'),
+    '/private/x': (200, page(LIBRARY, 'x')),
+}
+
+
+class H(http.server.BaseHTTPRequestHandler):
+    hits = []
+    def do_GET(self):
+        if self.path == '/robots.txt': code, body = 200, 'User-agent: *\nDisallow: /private/\n'
+        else: H.hits.append(self.path); time.sleep(.15); code, body = PAGES.get(self.path, (404, 'none'))
+        b = body.encode(); self.send_response(code); self.send_header('Content-Type', 'text/plain' if 'robots' in self.path else 'text/html'); self.send_header('Content-Length', str(len(b))); self.end_headers(); self.wfile.write(b)
+    def log_message(self, *a): pass
+
+
+SRV = http.server.ThreadingHTTPServer(('127.0.0.1', 0), H); threading.Thread(target=SRV.serve_forever, daemon=True).start()
+BASE = f'http://127.0.0.1:{SRV.server_port}'
+
+
+def cand(path, title=LIBRARY, special='', typ='Enrolled', date='2023-06-12'):
+    return {'start': 2023, 'end': 2024, 'special': special, 'title': title, 'title2': '', 'legiscan_id': 1, 'session': 'test', 'texts': [{'type': typ, 'date': date, 'state_link': BASE + path}] if path else []}
+
+
+class T(unittest.TestCase):
+    ID = 'TX-SB-13-2023'
+    def setUp(self): H.hits.clear(); bt.REQUESTS.clear(); self.dir = tempfile.mkdtemp(); self.s = bt.FolderStore(self.dir)
+    def plant(self, *c): self.s._t('candidates', save={'TX-SB-13': list(c)})
+    def text(self, d): return self.s.read(d['marked_path'] or d['plain_path']).decode()
+
+    def test_held_bill_makes_no_request(self):
+        self.plant(cand('/lib')); d, how = bt.get(self.s, self.ID); self.assertEqual((how, H.hits), ('fetched', ['/lib']))
+        H.hits.clear(); bt.REQUESTS.clear(); d2, how = bt.get(self.s, self.ID)
+        self.assertEqual((how, H.hits, bt.REQUESTS, d2['id']), ('held', [], [], d['id']))
+
+    def test_held_bill_needs_no_claim(self):   # the first look at the store, alone
+        self.plant(cand('/lib')); bt.get(self.s, self.ID); self.s.claim = lambda *a: self.fail('a held bill was claimed')
+        d, how = bt.get(self.s, self.ID, offline=True); self.assertEqual((how, '_note' in d), ('held', False))
+
+    def test_copy_that_lands_before_our_claim_is_used(self):   # the second look, alone
+        self.plant(cand('/lib')); real = self.s.claim
+        def claim(key, by):
+            self.s.claim = real; bt.get(self.s, self.ID); H.hits.clear(); return real(key, by)
+        self.s.claim = claim; self.assertEqual((bt.get(self.s, self.ID)[1], H.hits), ('held', []))
+
+    def test_regular_and_special_session_are_two_bills(self):
+        self.plant(cand('/lib'), cand('/leave', LEAVE, '4'))
+        with self.assertRaisesRegex(bt.Stop, '2 sessions hold this number'): bt.get(self.s, self.ID)
+        a, _ = bt.get(self.s, self.ID, special=''); b, _ = bt.get(self.s, self.ID, title=LEAVE)
+        self.assertNotEqual(a['bill_key'], b['bill_key']); self.assertIn('library', self.text(a)); self.assertIn('parental', self.text(b))
+
+    def test_wrong_title_is_refused(self):
+        self.plant(cand('/lib'))
+        with self.assertRaisesRegex(bt.Stop, "not this bill's"): bt.get(self.s, self.ID, title=LEAVE)
+        self.plant(cand('/leave'))   # the list says library bill, the address serves the leave bill
+        with self.assertRaisesRegex(bt.Stop, 'title words'): bt.get(self.s, self.ID)
+        self.assertEqual(self.s._t('docs', []), [])
+
+    def test_200_that_is_not_a_text_is_not_saved(self):
+        for p in ('/shell', '/empty'):
+            self.plant(cand(p))
+            with self.assertRaisesRegex(bt.Stop, 'error-page'): bt.get(self.s, self.ID)
+        self.assertEqual(self.s._t('docs', []), [])
+
+    def test_deleted_words_stay_visible(self):
+        self.plant(cand('/lib')); d, _ = bt.get(self.s, self.ID)
+        self.assertEqual((d['marks_status'], d['marks_struck'], d['marks_added']), ('marks', 1, 1))
+        self.assertIn('[-may not remove a book because of its ideas-]', self.text(d)); self.assertIn('{+shall remove harmful material+}', self.text(d))
+        self.assertNotIn('ideas', self.s.read(d['plain_path']).decode())
+
+    def test_a_printed_legend_is_not_a_change(self):
+        m = bt.make_text(page(LIBRARY, 'Deletions appear in <s>this style type</s>.').encode(), 'html', 'IN')
+        self.assertEqual((m['status'], m['struck']), ('unknown', 0)); self.assertIn('bold', m['note'])
+
+    def test_no_marks_is_unknown_until_a_person_checks(self):
+        self.plant(cand('/plain')); d, _ = bt.get(self.s, self.ID); self.assertEqual(d['marks_status'], 'unknown')
+        self.s.no_changes(d['id'], 'read the page: a new act'); self.assertEqual(bt.get(self.s, self.ID)[0]['marks_status'], 'no-changes')
+
+    def test_two_runs_download_once(self):
+        self.plant(cand('/lib')); out = []
+        ts = [threading.Thread(target=lambda: out.append(bt.get(self.s, self.ID)[1])) for _ in range(5)]
+        [t.start() for t in ts]; [t.join() for t in ts]
+        self.assertEqual((H.hits, sorted(out)), (['/lib'], ['fetched'] + ['held'] * 4)); self.assertEqual(self.s._t('claims'), {})
+
+    def test_refused_address_is_not_tried_again(self):
+        self.plant(cand('/denied'))
+        with self.assertRaisesRegex(bt.Stop, 'blocked'): bt.get(self.s, self.ID)
+        with self.assertRaisesRegex(bt.Stop, 'refused us before'): bt.get(self.s, self.ID)
+        self.assertEqual(H.hits, ['/denied'])
+        with self.assertRaises(bt.Stop): bt.get(self.s, self.ID, retry='a person')
+        self.assertEqual(H.hits, ['/denied'] * 2); self.assertIsNone(self.s.refusal(BASE + '/denied')['retry_allowed_by'])
+
+    def test_a_wrong_document_is_judged_again_by_a_later_tool(self):
+        self.plant(cand('/leave'))
+        for _ in range(2):
+            with self.assertRaises(bt.Stop): bt.get(self.s, self.ID)
+        self.assertEqual(H.hits, ['/leave']); tool = bt.TOOL; bt.TOOL = 'bill-text/99'
+        try:
+            with self.assertRaises(bt.Stop): bt.get(self.s, self.ID)
+        finally: bt.TOOL = tool
+        self.assertEqual(H.hits, ['/leave'] * 2)
+
+    def test_a_busy_site_is_not_a_refusal(self):
+        self.plant(cand('/busy'))
+        with self.assertRaisesRegex(bt.Stop, 'nothing recorded'): bt.get(self.s, self.ID)
+        self.assertIsNone(self.s.refusal(BASE + '/busy')); self.assertEqual(self.s._t('claims'), {})
+
+    def test_robots_is_followed(self):
+        self.plant(cand('/private/x'))
+        with self.assertRaisesRegex(bt.Stop, 'robots'): bt.get(self.s, self.ID)
+        self.assertEqual(H.hits, [])
+
+    def test_a_new_version_is_a_new_row(self):
+        self.plant(cand('/plain', typ='Introduced', date='2023-01-10')); bt.get(self.s, self.ID)
+        self.plant(cand('/lib')); d, how = bt.get(self.s, self.ID); self.assertEqual((how, d['version_name'], len(self.s._t('docs'))), ('fetched', 'Enrolled', 2))
+        old = PAGES['/lib']; c = dict(cand('/lib'), state='TX', kind='SB', number='13')
+        bt.save(self.s, c, 'Enrolled', '2023-06-12', BASE + '/lib', PAGES['/plain'][1].encode(), 'state-site', 'curl', 'test')
+        rows = [x for x in self.s._t('docs') if x['source_url'].endswith('/lib')]; self.assertEqual([bool(x.get('superseded_by')) for x in rows], [True, False]); self.assertEqual(old, PAGES['/lib'])
+
+    def test_an_older_version_is_never_given_silently(self):
+        self.plant(cand('/plain', typ='Introduced', date='2023-01-10')); bt.get(self.s, self.ID); self.plant(cand('/denied'))
+        d, how = bt.get(self.s, self.ID); self.assertEqual((how, d['version_name']), ('held', 'Introduced')); self.assertIn('refused', d['_note'])
+
+    def test_legiscan_is_closed_before_the_date(self):
+        real = bt.datetime.date
+        class Day(real):
+            today = classmethod(lambda cls: real(2026, 12, 23))
+        bt.datetime.date = Day
+        try:
+            with self.assertRaisesRegex(bt.Stop, 'no call made'): bt.legiscan_copy({}, {'doc_id': 1})
+        finally: bt.datetime.date = real
+        self.assertEqual(bt.REQUESTS, [])
+
+    def test_put_checks_the_document(self):
+        self.plant(cand(None))
+        with self.assertRaisesRegex(bt.Stop, 'not saved'): bt.put(self.s, self.ID, PAGES['/leave'][1].encode(), BASE + '/x', 'Enrolled')
+        self.assertEqual(bt.put(self.s, self.ID, PAGES['/lib'][1].encode(), BASE + '/x', 'Enrolled')[1], 'saved')
+
+    def test_ids_and_sessions(self):
+        self.assertEqual([bt.special_code(0, n) for n in ('2023-2024 Texas Regular Session', '884 Texas Special Session', '2025-2025_2nd_Special_Session', '2020 First Special Session', '2020 Special Session I', '2021_Special_Session')], ['', '4', '2', '1', '1', '1'])
+        self.assertEqual([(b['kind'], b['number'], b['special']) for b in map(bt.parse_id, ('WA-ESSB-5044-2021', 'MN-HF-29-S1-2021', 'FL-HB-31-2026', 'MA-H5090-2021', 'TN-HB-0843-2023'))], [('SB', '5044', None), ('HF', '29', '1'), ('H', '31', None), ('H', '5090', None), ('HB', '843', None)])
+
+
+if __name__ == '__main__': unittest.main(verbosity=1)
