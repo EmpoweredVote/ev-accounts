@@ -162,7 +162,7 @@ is a new revision.
 
 | Topic | Season 3 revision | Status |
 |---|---|---|
-| [`2020-election`](season3/2020-election.md) | revision 2, not applied yet | draft 2026-12-22; four rungs, question and evidence rules ruled; other readings proposed |
+| [`2020-election`](season3/2020-election.md) | `bab34b04-f7e7-46e2-a462-bcaa361d2eb2` (v2 r2, CA_0781, applied 2026-12-22) | draft 2026-12-22; four rungs, question and evidence rules ruled; other readings proposed |
 | [`homelessness-response`](season3/homelessness-response.md) | `749f4a19-594d-4cfa-9d82-065228f144f9` (v3 r3, CA_0775, applied 2026-12-22) | draft 2026-12-22; question, rungs and rung map ruled; coder readings proposed |
 | [`border-security`](season3/border-security.md) | `1324919a-9ce8-4bec-b45f-f5f227826a52` (v2 r2, CA_0778, applied 2026-12-22) | shown as "Asylum at the Border"; question, rungs, name and coder readings ruled 2026-12-22 |
 | [`fossil-fuels`](season3/fossil-fuels.md) | `94431d39-557b-4ad2-b41b-3be4d661638f` (v2 r4, CA_0779, applied 2026-12-22) | question, rungs, rung map and coder readings ruled 2026-12-22 |

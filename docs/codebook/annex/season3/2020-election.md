@@ -1,6 +1,6 @@
-# 2020-election — Season 3 draft, revision 2 (not applied yet; revision id to be filled in on apply)
+# 2020-election — Season 3 draft, revision 2 bab34b04-f7e7-46e2-a462-bcaa361d2eb2 (v2 r2, CA_0781)
 
-**Status:** draft (2026-12-22). _(ruled)_ lines carry a ruling by Chris Andrews; _(proposed)_ lines are the topic
+**Status:** draft (2026-12-22), applied 2026-12-22 and pinned in the draft Season 3. _(ruled)_ lines carry a ruling by Chris Andrews; _(proposed)_ lines are the topic
 head's reading and are open to the independent check.
 
 **Loaded for the draft season** by `build-coder-inputs.ts`. Open-season coding still gets `../2020-election.md`.
