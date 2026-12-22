@@ -34,6 +34,11 @@ about who won picks no rung.
    - Operative clauses: [a] the winner is in doubt; [b] because of fraud or another problem in 2020.
    - Acts: a signed court filing, letter or refusal to certify whose text or stated reason says the result may be
      wrong. A claim only that rules were changed unlawfully does not meet [a] _(proposed)_.
+   - The House members' brief to the Supreme Court in Texas v. Pennsylvania (No. 22O155, 2020-12-10) meets both clauses: the signers
+     say irregularities in 2020 "cast doubt upon its outcome" _(proposed, 2026-12-22; four of four blind readers)_.
+   - A signer's own later account of what the paper meant is newer evidence and governs. If it takes the doubt back and
+     says nothing on who won, the result is blank _(proposed, 2026-12-22)_. A later act with no reason given does not
+     take it back.
 4. **"The election was stolen from Donald Trump."**
    - Operative clause: [a] Trump was the rightful winner and the election was taken from him. "Stolen" alone meets it.
    - Unlike the Season 2 rung, no mechanism has to be named.
@@ -46,6 +51,9 @@ about who won picks no rung.
   stated reason, place it by the reason.
 - "Joe Biden is the president", "he won", "move on" and nothing more → blank; keep the quote _(ruled 2026-12-22, may
   be revisited before Season 3 opens)_.
+- Calling the claim that the election was stolen false, or a lie, and nothing more → blank _(proposed, 2026-12-22)_. It
+  rules out rung 4, but people on 1 and 2 both say it. If the words also say there was no real fraud or wrongdoing, or that
+  the election was fair, honest or legitimate, that is rung 1. Search again before leaving the person blank.
 - "There were irregularities", with no word on who won → blank; keep the quote _(proposed)_.
 - A vote against an objection, or a routine vote to certify → `direction-only`; people on 1 and 2 both cast it
   _(proposed)_.
