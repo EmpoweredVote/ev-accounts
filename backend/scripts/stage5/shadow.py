@@ -6,7 +6,7 @@ seeing them; and `score` compares the sealed answers with his, counting only ans
 
 usage: python3 -I scripts/stage5/shadow.py prompts --profile <json> --table <bill-table-xx.json> --root <dir> --run <id>
                                                    [--state xx] [--store <dir>] [--ds <dir>] [--dates <tsv>]
-                                                   [--saved-root <dir>] [--exposed <file>]...
+                                                   [--saved-root <dir>] [--exposed <file>]... [--with-record]
        python3 -I scripts/stage5/shadow.py seal    --root <dir> --run <id> --table <bill-table-xx.json> (--profile <json> | --rungs <n>)
        python3 -I scripts/stage5/shadow.py exclude --root <dir> --bill <id> --why "<reason>"
        python3 -I scripts/stage5/shadow.py score   --root <dir> --tables <table>[,<table>...] (--profile <json> | --rungs <n>)
@@ -51,7 +51,7 @@ The readers stay off: nothing here settles a bill or touches the profile; bill_r
 import csv, datetime, hashlib, json, os, re, shutil, stat, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts
-import bill_readers as br, _models
+import bill_readers as br, _models, _reader_record as rr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = 'shadow.py prompts|seal|exclude|score|verify (see the file header)'
@@ -123,7 +123,8 @@ def exam(root, topic, checkpoint=CHECKPOINT, kind='readers'):
     e = {'topic_key': topic, 'kind': kind, 'began': now(), 'checkpoint_examined': checkpoint,
          'bar': {'settled_min': br.MIN_EXAMINED, 'rates_min_pct': br.BAR, 'held_where_chris_read_max_pct': br.MAX_DUCKED},
          'note': 'Written once, before any reader ran; the verdict is read over the first checkpoint_examined bills by seal order.',
-         **_models.exam_fields()}   # inside a run whose exam names its models: the same ones
+         **_models.exam_fields(),   # inside a run whose exam names its models: the same ones
+         **({rr.KEY: True} if rr.setting(root) else {})}   # --with-record at the first prompts: later runs of this exam follow it
     os.makedirs(root, exist_ok=True); json.dump(e, open(f, 'w'), indent=1)
     return e
 

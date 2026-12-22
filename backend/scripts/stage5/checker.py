@@ -35,6 +35,9 @@ decide   For every bill flagged in --table (a flag about an earlier version, per
          spot-check, spec 5.2), tokens. It runs reverse first (not with --leave-out). A bill whose G3 answer is on file for the same answer and model is not asked
          again. --leave-out (the replay): the bill is left out of the precedent index, and G2 reads
          <row-dir>/<bill>.json as its row and its backers as uncoded. Prints the tokens used; exit 0, 2 on bad input.
+         Reader's record (an option, off by default; _reader_record.py): when the prompts asked for it, each fault in a
+         returned record is printed and kept in `record_faults`. No gate reads it. Prompts and exam.json that disagree on
+         the option stop the command. `replay prepare` and `canary add` take --with-record; the exam they lead to says so.
          Text fault (ruling gun-policy.s5-unshown-change-prior-law): a bill for which `bill_readers.py prompts` wrote
          <dir>/<bill>/text-fault.json instead of reader prompts is held at G0, kind text-fault, with its reason ("cannot
          read the change: ..."), whatever reader files the folder holds; apply files it as a fault; the panel never
@@ -58,7 +61,7 @@ reverse  G1 again on every row settled by the checker in the topic's stage5 tabl
 import functools, glob, hashlib, json, os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import bill_readers as br, bill_table, rule_impact as ri, _precedent, _models
+import bill_readers as br, bill_table, rule_impact as ri, _precedent, _models, _reader_record as rr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = 'checker.py decide|apply|reverse|third|panel|spot|canary|replay (see the file header)'
@@ -263,6 +266,7 @@ def decide():
     flagged = [b for b in flagged if b not in runner]
     if opt('--bills'): only = set(open(opt('--bills')).read().split()); flagged = [b for b in flagged if b in only]
     _models.check_readers(D, flagged)
+    with_record = rr.check_prompts(D, flagged)   # the readers were asked for their record, and the exam says so
     old = read_decisions(D)
     base_rows, findings, index, key = ri.load_rows(S5), None, None, None
     out, asked, third_tokens, verdict_panel = {}, 0, 0, None
@@ -285,6 +289,9 @@ def decide():
                     'reasoning': [(x.get('reasoning') or '').strip() for x in ans] if ans else [], 'quotes': [(x.get('quote') or '').strip() for x in ans] if ans else [],
                     'faults': bad},
              'g1': None, 'g2': None, 'g3': None, 'tokens': {'readers': reader_tokens(D, b), 'third': 0}, 'decided_by': 'readers'}
+        if with_record and ans:   # reported, never a gate: `answer` is read as before
+            d['record_faults'] = rr.faults(folder, ans, rungs) or {}
+            for ln in rr.report(b, d['record_faults']): print(ln)
         d['g0']['panel'], pr = None, None
         out[b] = d
         if kind != 'agree':
@@ -1990,7 +1997,7 @@ def canary():
         print(f'{len(pick)} canary bill(s) for {live} live bill(s): readers ~{len(pick) * READER_TOKENS:,} tokens, third model up to {len(pick) * THIRD_TOKENS:,}')
         replay_prepare(prof, rungs, C, {b: tr[b] for b in pick}, os.path.abspath(opt('--pre', required=True, usage=USAGE)), canary=True)
         mode = independence(prof); cm = claude_model(opt('--model')) if mode == 'claude-only' else _or().MODEL
-        json.dump({'kind': 'canary', 'model': cm, 'independence': mode, 'seed': seed, 'bills': pick, **_models.exam_fields()}, open(os.path.join(C, 'exam.json'), 'w'), indent=1)
+        json.dump({'kind': 'canary', 'model': cm, 'independence': mode, 'seed': seed, 'bills': pick, **_models.exam_fields(), **rr.exam_fields(os.path.join(C, 'run'))}, open(os.path.join(C, 'exam.json'), 'w'), indent=1)
         live_rows = {b: r for b, (r, _) in ri.load_rows(prof['stage5'].rstrip('/')).items()}
         canary_tamper(C, live_rows); return
     if sub == 'decide':
@@ -2127,7 +2134,7 @@ def replay_prepare(prof, rungs, X, truth, pre, canary=False):
             json.dump(rows[b], open(os.path.join(X, 'rows', f'{b}.json'), 'w'), indent=1, ensure_ascii=False)
         json.dump({'topic_key': topic, 'bills': rows}, open(os.path.join(X, 'tables', f'bill-table-{xx}.json'), 'w'), indent=1, ensure_ascii=False)
     if missing: die(f'{len(missing)} truth bill(s) have no pre-stop-1 row, e.g. {missing[0]}')
-    extra = [x for k in ('--ds', '--dates', '--saved-root') if opt(k) for x in (k, opt(k))]
+    extra = [x for k in ('--ds', '--dates', '--saved-root') if opt(k) for x in (k, opt(k))] + [x for x in (rr.FLAG,) if x in sys.argv]
     reuse = '--reuse-prompts' in sys.argv; reused = []
     def one(b):   # each bill writes only its own folder; several run at once (one at a time took ~87 s a bill)
         xx = truth[b]['unit'].strip()
@@ -2243,7 +2250,8 @@ def replay_exam(prof, X, truth):
           'model': claude_model(opt('--model')) if independence(prof) == 'claude-only' else opt('--model', _or().MODEL),
           'g2_premeasure_share': round(always / len(pre), 4) if pre else 0, 'examined': len(truth),
           'pilot': open(os.path.join(X, 'pilot.txt')).read().split(), 'inputs': replay_inputs(prof, X),
-          'tuning': sorted(open(os.path.join(X, 'bakeoff', 'bills.txt')).read().split()) if os.path.exists(os.path.join(X, 'bakeoff', 'bills.txt')) else []}
+          'tuning': sorted(open(os.path.join(X, 'bakeoff', 'bills.txt')).read().split()) if os.path.exists(os.path.join(X, 'bakeoff', 'bills.txt')) else [],
+          **rr.exam_fields(os.path.join(X, 'run'))}
     json.dump(ex, open(p, 'w'), indent=1); os.chmod(p, 0o444)
     print(f'wrote {p}: bar {BAR}, {len(truth)} examined, model {ex["model"]}')
 
