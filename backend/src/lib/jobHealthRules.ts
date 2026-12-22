@@ -629,5 +629,7 @@ export function formatProblemLine(p: Problem, now: Date): string {
   const howLong = p.since
     ? `for ${formatDuration((now.getTime() - p.since.getTime()) / 60_000)}`
     : 'for an unknown time';
+  // The profile list is a backlog, not an outage: it has no start time to report.
+  if (p.job === 'officeholder-profiles') return `${p.job} — ${p.what}`;
   return `${p.job} — ${p.what} — ${howLong}`;
 }

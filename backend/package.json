@@ -53,6 +53,8 @@
     "check:lens-durability": "node scripts/check-lens-durability.mjs",
     "check:lens-durability:selftest": "node scripts/check-lens-durability.mjs --selftest",
     "check:lens-durability:ack": "node scripts/check-lens-durability.mjs --ack",
+    "check:profile-decisions": "node scripts/check-profile-decisions.mjs",
+    "officeholder-profiles": "tsx scripts/officeholder-profiles.ts",
     "check:office-terms-guards": "node scripts/check-office-terms-incumbency-guards.mjs",
     "check:office-terms-guards:list": "node scripts/check-office-terms-incumbency-guards.mjs --list",
     "check:occupancy": "node scripts/check-office-occupancy.mjs",
