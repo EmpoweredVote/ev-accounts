@@ -362,6 +362,9 @@ def number_seen(c, head):
     dotted = r'[.\s]*'.join(k); no = r'[\s.:]*(?:No\.?|Number|NO\.?|N\.)?[\s.:]*0*' + n + r'(?!\d)'
     pats = [rf'(?<![A-Za-z]){dotted}{no}']
     if len(k) <= 2 and k[0] in 'HSA' and k[-1] in 'BFHSA': pats += [rf"(?<![A-Za-z]){k[0]}[.\s]*[BF]?{no}", rf"\b{SPELLED[k[0]]}\s+(?:ENROLLED\s+)?(?:FILE|BILL|ACT){no}", rf"\b{SPELLED[k[0]]}(?:\s*\.)*{no}"]
+    if c.get('state') == 'CO':   # Colorado prints the session's year before the number: HOUSE BILL 24-1247, SENATE BILL 24-049
+        yy = '|'.join(f'{y % 100:02d}' for y in range(c['start'], c['end'] + 1)); full = {'B': 'BILL', 'R': 'RESOLUTION', 'JR': 'JOINT RESOLUTION', 'CR': 'CONCURRENT RESOLUTION'}
+        pats += [rf"(?<![A-Za-z])(?:{dotted}|{SPELLED[k[0]]} {full.get(k[1:], 'BILL')})\s*(?:{yy})[A-Z]?-0*{n}(?!\d)"]
     if k == 'LD': pats += [rf'(?:L\.\s?D\.|LEGISLATIVE DOCUMENT){no}']
     if k.endswith('JR') or k.endswith('CR') or k.endswith('R'): pats += [rf"\b{SPELLED.get(k[0], '#')}\s+(?:JOINT |CONCURRENT )?(?:RESOLUTION|CONSTITUTIONAL AMENDMENT){no}"]
     return any(re.search(p, h, re.I) for p in pats)

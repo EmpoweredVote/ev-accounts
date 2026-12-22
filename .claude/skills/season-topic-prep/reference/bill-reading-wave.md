@@ -7,7 +7,7 @@ A **clean session** is the `claude -p` command in [ladder-wording-test.md](ladde
    drops one, do not use it. (A hand-written filter dropped six known laws.)
 2. **Match the bill, not the number.** Use state, session, special session, chamber and number, then compare the title. (Texas SB 13 of
    2023 also exists in a special session, as a leave bill.)
-3. **Read the version they voted on.** List each version's date beside each floor vote and fetch the one voted on, for every bill with a
+3. **Read the version they voted on.** Get every text with `bill-text -- get` ([SOURCE-STORE.md](../SOURCE-STORE.md) "Bill texts"), never your own fetch. List each version's date beside each floor vote and fetch the one voted on, for every bill with a
    floor vote. For a sponsor, read the text as introduced: that is what they signed. If a text was already read, compare it word by word and read again only what changed. (3 of 30 bills changed their rung.)
 4. **Show the changes before anyone reads.** Run `pdf-change-marks.ts` on PDFs and `html_marked` (`bill_readers.py`) on web pages.
    A text with no marks is "not known", never "no change". Open its original before the bill places anyone.
