@@ -193,6 +193,8 @@ not asked: Stage 4 yes #1 approved the triage sentences that sort it. Fill the p
 
 #### 3b. Bill table
 
+Many bills to read? Follow [reference/bill-reading-wave.md](reference/bill-reading-wave.md): title sort, marked texts, hidden checks, two readers, a judge.
+
 After the last bill round and the bill-text fill, one Opus agent reads each core bill once and writes the rung a Yes
 supports, with the deciding words copied from the bill
 ([templates/stage5-bill-table-prompt.md](templates/stage5-bill-table-prompt.md)). Then:
