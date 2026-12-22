@@ -254,7 +254,266 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "63a84c958bf52d811afcb136ec96c2570320501e4ab85ee5a1f6f999717359c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2936",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-2936-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-11-21",
+      "note": "co sponsor of US-S-2936-2019 (cosponsor 2019-11-21): S 2936 (116th Congress): Refugee Protection Act of 2019.",
+      "subjects": [
+        "Travel or stay in another country short of firm resettlement cannot be a reason for discretionary denial",
+        "Asylum eligibility is set only by the statute, removing the power to add further limits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s2936is.txt",
+          "sha256": "0abcc9a36a8f586b9083544ff94ad6ed6d4b3de99ee8f1c491bfb08d44409422"
+        }
+      }
+    },
+    {
+      "id": "3b99444b26f62316e994c3367f76fc05969258df05db9a904e5fc8109c2876ee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1445",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-1445-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-14",
+      "note": "co sponsor of US-S-1445-2019 (cosponsor 2019-05-14): S 1445 (116th Congress): Central America Reform and Enforcement Act.",
+      "subjects": [
+        "States that people who enter from Mexico and ask for protection cannot be sent back there to wait",
+        "Sets up regional processing centers for refugee applications"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s1445is.xml",
+          "sha256": "2ff3d2d60d8bdb948830d785e8c82c9cac3e061ee67bbcfd34e60b9ca1cf3b3b"
+        }
+      }
+    },
+    {
+      "id": "fd89abd4c768e660616c5194d26665dcbe6821abdd6f60b735039c27aeb8d425",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/senator-murray-demands-trump-administration-end-remain-in-mexico-policy",
+      "date": "2019-08-27",
+      "date_precision": "day",
+      "passage": "We call on the Trump Administration to end its Remain in Mexico policy, deceptively named the Migrant Protection Protocols, which the administration uses to forcibly send tens of thousands of asylum seekers to Mexico to wait for immigration court hearings in the United States.",
+      "note": "Opening line of a letter to the Secretary of State and the acting Homeland Security Secretary, signed by Murray and 23 other senators, calling for an end to making asylum seekers wait in Mexico. The release says she called for letting them wait safely in the United States while their cases are decided.",
+      "subjects": [
+        "waiting in Mexico",
+        "right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:05.575Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "55e9a05c0ffcbfc884ba1913eb6a14a5c8cc1f7002bd96a80c0ba458ca24233a",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-joins-colleagues-in-submitting-public-comment-against-the-biden-administrations-proposed-asylum-transit-ban-rule/",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "passage": "Although we support the administration’s goal of managing migration at the U.S.-Mexico border by creating new efficiencies in the asylum system, this rule violates our legal obligations to protect refugees fleeing persecution and usurps Congressional authority by adding unlawful bars to asylum eligibility.",
+      "note": "From a public comment Murray joined, opposing a proposed rule that would presume most people ineligible for asylum if they passed through another country or did not use the appointment app at a port of entry. The comment asks that the rule be withdrawn in full.",
+      "subjects": [
+        "asylum bar for transit or irregular crossing",
+        "faster asylum decisions",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:05.575Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2f29f0bc6b1398dc2c5228f58e065ed6f8cf386cb03cc2bc56dfa9504f032006",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-joins-colleagues-in-submitting-public-comment-against-the-biden-administrations-proposed-asylum-transit-ban-rule/",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "passage": "The United States has legal obligations to ensure asylum access to those arriving at U.S. borders and ports of entry.",
+      "note": "Same joint comment; states that asylum access must be kept for people arriving at borders and official crossings.",
+      "subjects": [
+        "right to asylum",
+        "asylum bar for transit or irregular crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:05.575Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a3a4833231d592b8224dd3402b99078e9d1a9bf959013cead4604fc5a17ba6e9",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-floor-remarks-on-national-security-supplemental-and-bipartisan-border-compromise/",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "“This bill would help speed up the processing of asylum claims and ensure for the first time everyone gets a written explanation of their asylum decision and provide an important down payment on new resources to clear the backlog.",
+      "note": "Senate floor remarks on the bipartisan 2024 border and security package, which she said she would vote for while saying it was not the bill she would have written and that she was not thrilled with several provisions.",
+      "subjects": [
+        "faster asylum decisions",
+        "asylum screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:05.575Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a03ac5cbe1dc1ee2808a6915210bd8ceeb789a8de77129cfe4f265b3b2ab305c",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-floor-remarks-on-national-security-supplemental-and-bipartisan-border-compromise/",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "This bill enshrines—for the first time—a legal right to representation for all asylum seekers in expedited removal.",
+      "note": "Same floor speech; she lists legal representation for asylum seekers in fast-track removal and work permits for people who passed the asylum screening as parts of the package she supports.",
+      "subjects": [
+        "legal counsel for asylum seekers",
+        "asylum screening",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:05.575Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d93790b8c0b0cb44b284dcb36c5368299e91897c5d7a7579af92f6ffa504c1d3",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/murray-floor-remarks-on-national-security-supplemental-and-bipartisan-border-compromise/",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "I am not thrilled with several of the provisions—but there are some important steps in this, like: a quarter of a million new family and work visas over the next five years, and pathways to citizenship for the brave Afghans who worked alongside our servicemembers during the war in Afghanistan.",
+      "note": "Same floor speech; expresses reservations about parts of the border package while naming new visas as a gain (more legal ways to come).",
+      "subjects": [
+        "more legal ways to come",
+        "border package compromise"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:05.575Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7d05dd88018ead44790151a82d44cd938ee45fc494eaf774ca0b90582032575",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00039.xml",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-815-2024",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to H.R. 815, the vehicle for the 2024 national security and border package (rejected 49-50, 60 needed)",
+      "note": "Senate roll call in which Murray voted yea on ending debate to take up the package that carried the border and asylum changes she described in her Feb 6 floor remarks.",
+      "subjects": [
+        "border package compromise",
+        "faster asylum decisions",
+        "asylum screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:05.575Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c536d92827212d1317ab3bf8be02bba700f82a68b883bf2750e6d4facbe2e921",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/at-hearing-senator-murray-presses-dhs-secretary-on-immigrant-rights-and-streamlined-immigration-system",
+      "date": "2022-05-04",
+      "date_precision": "day",
+      "passage": "I continue to hear that immigrants in detention centers are unable to have confidential conversations with their lawyers, send requested documents in a timely manner, or even have access to functioning phones.",
+      "note": "Her question to the Homeland Security Secretary at a budget hearing about access to counsel in detention. The release adds that she also pressed him on backlogs and on removing barriers to asylum access, especially in rural areas (that line is the release's wording, not hers).",
+      "subjects": [
+        "legal counsel for asylum seekers",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:05.575Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or screening first",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for transit or irregular crossing",
+        "pausing asylum at the border",
+        "faster asylum decisions",
+        "legal counsel for asylum seekers",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1, \"Patty Murray\" asylum: returned many Senate office press releases on asylum, Remain in Mexico, the 2023 transit-ban comment and the 2024 border deal; opened the ones cited here",
+        "search 2, Remain in Mexico / Migrant Protection Protocols: returned her 2019 letter to end the policy plus 2020 and 2021 items; opened the 2019 letter page",
+        "search 3, Title 42 border: returned only Congressional Record pages and unrelated results; nothing of hers on Title 42 could be confirmed from the pages returned",
+        "search 4, border bill asylum 2024: returned her Feb 2024 floor remarks on the bipartisan border package and Congressional Record pages; opened the floor remarks and the Senate roll call",
+        "search 5, immigration issues border: returned 2025-2026 appropriations-committee releases on ICE and Border Patrol oversight and the Laken Riley Act; enforcement-focused, not opened for asylum terms",
+        "search 6, her official site only (asylum border): returned the same Senate office pages as search 1; opened the 2023 comment and 2022 hearing release",
+        "her official Senate site (murray.senate.gov), read pages dated 2019, 2022, 2023, 2024",
+        "Senate roll call vote 118-2 no. 39 at senate.gov, read",
+        "blocked: https://ballotpedia.org/Patty_Murray (403)",
+        "congress.gov bill pages not opened; the two sponsorships already on file were not re-collected",
+        "not reviewed: the 2024 DHS Appropriations Committee hearing video and the video of her 2022 hearing questions"
+      ],
+      "found": 8,
+      "at": "2026-12-22T19:26:05.575Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -862,6 +862,29 @@
           "sha256": "56c06cf0c727be6e54c0974add6919b7a80c9d4974468e6d29548d4aebda5774"
         }
       }
+    },
+    {
+      "id": "c7004b9b05faa7bf76a38521e08bc0b6fb9d0d3a013efad748fb93b2f3a3e9a6",
+      "kind": "record",
+      "url": "https://ohiohouse.gov/legislation/134/hcr22",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-HCR-22-2021",
+      "act": "sponsor",
+      "note": "As a state representative he is listed as a co-sponsor of House Concurrent Resolution 22, which urges the federal government to secure the southern border and to invest the resources needed for a secure, strong and sustainable border. The resolution text speaks of people crossing without regard for the legal immigration process, drugs, trafficking and the border being closed to non-essential travel during the pandemic. It says nothing about asylum procedures. He is not on the as-introduced co-sponsor list; he appears on the later committee-reported version, and the date he signed on is not shown.",
+      "subjects": [
+        "border security",
+        "border security resolution",
+        "crossing between official crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:35:34.725Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -901,6 +924,35 @@
       "found": 4,
       "at": "2026-11-06T16:28:34.675Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing or screening for asylum seekers",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security resolution"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings)",
+        "search 1 \"Kyle Koehler\" asylum: returned only encyclopedia pages naming him as an Ohio legislator and unrelated stories about state psychiatric hospitals; nothing on immigration asylum",
+        "search 2 \"Kyle Koehler\" Remain in Mexico / Migrant Protection Protocols: nothing naming him",
+        "search 3 \"Kyle Koehler\" Title 42 border: nothing naming him",
+        "search 4 \"Kyle Koehler\" border bill asylum 2024: nothing naming him",
+        "search 5 \"Kyle Koehler\" immigration issues border: nothing naming him; only other officials' issue pages",
+        "search 6 official site (ohiosenate.gov) asylum border: no pages from the site returned; surfaced the Ohio legislature bill page for House Concurrent Resolution 22 listing him as a co-sponsor",
+        "official Ohio Senate member page https://ohiosenate.gov/members/kyle-koehler: read; confirms State Senator, District 10; its news list has nothing on immigration, border or asylum",
+        "Ohio legislature bill page and bill text for HCR 22 (134th General Assembly): read; co-sponsor listing and resolution text",
+        "Ballotpedia: blocked: https://ballotpedia.org/Kyle_Koehler (page came back blank)",
+        "campaign site: not found; no separate campaign page located",
+        "bill-text store for OH-HCR-22-2021: not found, so text read from the legislature's own API page"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:35:34.725Z",
+      "by": "source-collector"
     }
   ]
 }

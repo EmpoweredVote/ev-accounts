@@ -739,6 +739,110 @@
           "sha256": "62975a69d2dbd4e5d0c0fdd14053e22034073acc62712d4f783bd6a5adb031b2"
         }
       }
+    },
+    {
+      "id": "641ffee809c4b673f9764526661077297a9e67d484aa9534bc3dcd4f6a8b9afe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-22",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-04-22): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "900ab7f2ad0defceebaa3f499d4f41122073be9eeaa20559203e9d0212cfd68f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-joint-resolution/82",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-82-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-HJRES-82-2022 (cosponsor 2022-04-28): HJRES 82 (117th Congress): Disapproving of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hjres82ih.txt",
+          "sha256": "ee13c95ff57ee89f1ba0bc26b3535f93814eac1c9ed12bf8f7260af202d0a224"
+        }
+      }
+    },
+    {
+      "id": "766520a3ea062aa0a3c3d954eadb4cd45e89e54d8dd9f9e3ce1144815b04cd0a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8943",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8943-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-09-21",
+      "note": "co sponsor of US-HR-8943-2022 (cosponsor 2022-09-21): HR 8943 (117th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8943ih.txt",
+          "sha256": "b2093b2ae581d7874bc8e746e4003d6818b046cd97ad26d92b8d7353b1d5dbce"
+        }
+      }
+    },
+    {
+      "id": "c3406d34e07cea86aad9264a3db94e47b875d8a584040ea1d46ee745fe81a591",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7760",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7760-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-24",
+      "note": "co sponsor of US-HR-7760-2022 (cosponsor 2022-05-24): HR 7760 (117th Congress): Strengthening Our Health Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entry in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7760ih.txt",
+          "sha256": "d229d85150eef3c3982664a73eda3471323d0057cc43ed6554166c7d158faa3d"
+        }
+      }
     }
   ],
   "searches": []

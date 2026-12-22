@@ -1,0 +1,95 @@
+{
+  "id": "US-HRES-584-2021",
+  "scope": "federal",
+  "title": "HRES 584 (117th Congress): Highlighting the importance of Title 42 Public Health Authorities",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/house-resolution/584",
+    "https://www.govinfo.gov/content/pkg/BILLS-117hres584ih/html/BILLS-117hres584ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Whereas President Donald Trump ordered the Centers for Disease Control and \n Prevention to implement Title 42 Public Health Authorities allowing for \n immediate expulsion of persons or property to avoid the introduction of \n a communicable disease from a foreign country;\nWhereas Title 42 Public Health Authorities have helped protect United States \n citizens from exposure to COVID-19 from migration at the southern \n border;\nWhereas ending the critical health protections provided by Title 42 would \n immediately expose United States citizens to COVID-19 and numerous \n COVID-19 variants;\nWhereas Title 42 Public Health Authorities have been essential to reducing \n overcrowding in Customs and Border Protection facilities;\nWhereas Title 42 Public Health Authorities have allowed Customs and Border \n Protection to expel over 750,000 individuals in fiscal year 2021 who \n have crossed into the United States illegally;\nWhereas Immigration and Customs Enforcement has had over 20,000 detainees test \n positive for COVID-19, reinforcing the importance of Title 42 Public \n Health Authorities; and\nWhereas Title 42 Public Health Authorities have been an integral measure in \n protecting frontline law enforcement officers as well as staff working \n in the Department of Homeland Security facilities: Now, therefore, be it\n Resolved, That the House of Representatives--\n (1) supports Title 42 Public Health Authorities protecting \n United States citizens from COVID-19 exposure; and\n (2) recognizes the importance of Title 42 Public Health \n Authorities provided to United States borders and citizens.",
+  "sponsors": [
+    {
+      "name": "Debbie Lesko",
+      "role": "prime",
+      "version": "introduced 2021-08-10"
+    },
+    {
+      "name": "Mary E. Miller",
+      "politician_id": "73816ba4-4235-400c-a0a1-00c67b762687",
+      "role": "co",
+      "version": "cosponsor 2021-08-10"
+    },
+    {
+      "name": "Yvette Herrell",
+      "role": "co",
+      "version": "cosponsor 2021-08-10"
+    },
+    {
+      "name": "Pete Stauber",
+      "politician_id": "f96903fe-3379-49f3-bec3-8e761db88ff2",
+      "role": "co",
+      "version": "cosponsor 2021-08-10"
+    },
+    {
+      "name": "Randy Weber",
+      "politician_id": "d5b43e69-b0df-44d5-83ba-a4baca56dd3b",
+      "role": "co",
+      "version": "cosponsor 2021-08-10"
+    },
+    {
+      "name": "Jefferson Van Drew",
+      "politician_id": "ac328544-b0d7-4714-8487-e2467f9713e8",
+      "role": "co",
+      "version": "cosponsor 2021-08-10"
+    },
+    {
+      "name": "Mike Kelly",
+      "politician_id": "4c34d7a5-ceea-493f-a6a4-cb5d14763593",
+      "role": "co",
+      "version": "cosponsor 2021-08-17"
+    },
+    {
+      "name": "Dan Bishop",
+      "role": "co",
+      "version": "cosponsor 2021-08-17"
+    },
+    {
+      "name": "John H. Rutherford",
+      "politician_id": "8561df96-52fd-42de-b6ad-e15dfc748c52",
+      "role": "co",
+      "version": "cosponsor 2021-08-17"
+    },
+    {
+      "name": "Scott Perry",
+      "politician_id": "7412719e-e468-4ce7-85fb-26516ca7610f",
+      "role": "co",
+      "version": "cosponsor 2021-08-17"
+    },
+    {
+      "name": "Jim Baird",
+      "politician_id": "6b2cfe00-2c5a-47bf-a1ae-59a0a3ca8452",
+      "role": "co",
+      "version": "cosponsor 2021-08-31"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:09.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hres584ih.txt",
+      "sha256": "b55e3faaa2fd929f80b150e695dae169e1f7cfe438a02d6d306a77dbb1a853df"
+    }
+  }
+}

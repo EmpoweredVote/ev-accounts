@@ -658,6 +658,138 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "73b8d8dd9cd74bf3baff858bd014778e524d485a891b7d69813af8f3fd4e63fe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-213-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-28",
+      "note": "co sponsor of US-SJRES-213-2026 (cosponsor 2026-09-28): SJRES 213 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:28:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119sjres213is.xml",
+          "sha256": "762dd26512185469cb163224ff880100605be4973179ada14c58ea1b7922cfba"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "ce808b87838f03790e0d8e551e1dd6acfee5739900a4045eb2266f20d044e173",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/1221",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1221-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-11-16",
+      "note": "co sponsor of US-HRES-1221-2020 (cosponsor 2020-11-16): HRES 1221 (116th Congress): Urging the United States to uphold its commitments under international treaties related to refugees and asylum-seekers and halt deportations of Cameroonian citizens.",
+      "subjects": [
+        "Urges the US to keep its legal and treaty commitments to asylum seekers",
+        "Urges alternatives to detention for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hres1221ih.txt",
+          "sha256": "b4cc703f99c33b4b03cc2faf7dce620c49297a32c2a93e5aa0f93f49ad825682"
+        }
+      }
+    },
+    {
+      "id": "66a4be55785a50c5dba696c9e7411c9b03c2039070eb3976c6de5044047990aa",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3524",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3524-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-12-11",
+      "note": "co sponsor of US-HR-3524-2019 (cosponsor 2019-12-11): HR 3524 (116th Congress): Northern Triangle and Border Stabilization Act.",
+      "subjects": [
+        "Forbids denying or restricting asylum seekers' access to ports of entry",
+        "Ends making people wait outside the country during their cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3524ih.xml",
+          "sha256": "ee88aa21a49a4a82c22ed06add4b2c6adfe487b7d0b9ad9c82bec449f6d1c3d6"
+        }
+      }
+    },
+    {
+      "id": "07d788f386d73ed97773d77af245d9bb270e63bb7a017268b3054b1e04c20c5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-18",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-18): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
     }
   ],
   "searches": []

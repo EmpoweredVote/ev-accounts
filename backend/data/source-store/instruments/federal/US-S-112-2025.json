@@ -1,0 +1,92 @@
+{
+  "id": "US-S-112-2025",
+  "scope": "federal",
+  "title": "S 112 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/112",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s112is/html/BILLS-119s112is.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Make the Migrant Protection \nProtocols Mandatory Act of 2025''.\nSEC. 2. MANDATORY IMPLEMENTATION OF THE MIGRANT PROTECTION PROTOCOLS.\n Section 235(b)(2)(C) of the Immigration and Nationality Act (8 \nU.S.C. 1225(b)(2)(C)) is amended by striking ``may'' and inserting \n``shall''.",
+  "sponsors": [
+    {
+      "name": "Marsha Blackburn",
+      "politician_id": "808ab926-365f-4b8a-a42e-628f11ecc48e",
+      "role": "prime",
+      "version": "introduced 2025-01-16"
+    },
+    {
+      "name": "Steve Daines",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d",
+      "role": "co",
+      "version": "cosponsor 2025-01-16"
+    },
+    {
+      "name": "James Risch",
+      "politician_id": "9a41971c-1e38-41b8-a6ec-bec6055a00b3",
+      "role": "co",
+      "version": "cosponsor 2025-01-16"
+    },
+    {
+      "name": "Tim Sheehy",
+      "politician_id": "3bb72269-7f3b-42a5-bf48-4e1963844391",
+      "role": "co",
+      "version": "cosponsor 2025-01-16"
+    },
+    {
+      "name": "Mike Crapo",
+      "politician_id": "2971d4f9-1433-4dcd-aaa7-193241ef3c95",
+      "role": "co",
+      "version": "cosponsor 2025-01-16"
+    },
+    {
+      "name": "Mike Rounds",
+      "politician_id": "624e51ff-2f0f-45d0-bd57-1dfa8ad47013",
+      "role": "co",
+      "version": "cosponsor 2025-01-16"
+    },
+    {
+      "name": "Jerry Moran",
+      "politician_id": "2f52b4b6-f167-4452-be9b-d37a5b667e69",
+      "role": "co",
+      "version": "cosponsor 2025-01-16"
+    },
+    {
+      "name": "Thom Tillis",
+      "politician_id": "f1271c9d-fad4-4e1e-9c22-e6e2333a8a3e",
+      "role": "co",
+      "version": "cosponsor 2025-01-16"
+    },
+    {
+      "name": "Bernie Moreno",
+      "politician_id": "2249e92f-8064-4c9e-b109-d56c0c5bb1b8",
+      "role": "co",
+      "version": "cosponsor 2025-01-21"
+    },
+    {
+      "name": "Cindy Hyde-Smith",
+      "politician_id": "4d83f985-9248-4905-a9b6-5742e2df77a8",
+      "role": "co",
+      "version": "cosponsor 2025-01-22"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:01:52.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s112is.txt",
+      "sha256": "0fc9dadffd8336d701f7c4341482bb0249ddc176d16009205a215fdf2d874ea4"
+    }
+  }
+}

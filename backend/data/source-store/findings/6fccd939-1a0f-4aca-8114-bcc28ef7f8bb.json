@@ -341,6 +341,112 @@
         "fetched_at": "2026-12-03T00:26:58.418Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "989bfbaa439a41ad446d712bd0dc3d3c1426f754673f9e27891a8d146fc548d7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-10-21",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-10-21): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "47993fe568e6890359938a4df4f7f239511d40b7912d2cf2d9f2aa303809fee1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/348",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-348-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-S-348-2023 (cosponsor 2023-02-09): S 348 (118th Congress): Asylum Abuse Reduction Act.",
+      "subjects": [
+        "Bars asylum for people who reach the southern land border through another country, unless they sought and were denied protection there or another exception applies",
+        "People without documents at land ports must pass screening through an embassy or consulate before entering"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s348is.txt",
+          "sha256": "4a109503b4223d83678dc4b3c8bf81560864070602c5e31206d982aff80e791c"
+        }
+      }
+    },
+    {
+      "id": "3e28b219856abb357daa196efdd3313fd9be78a24fed771c179e63496413b4d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/676",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-676-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-23",
+      "note": "co sponsor of US-HRES-676-2021 (cosponsor 2021-09-23): HRES 676 (117th Congress): Expressing the sense of the House of Representatives that the migrant surge in Del Rio, Texas, must be met by the Federal Government's obligation to fully enforce our immigration laws.",
+      "subjects": [
+        "Urges rapid expulsion of migrants under the Title 42 public health order",
+        "Urges bringing back the Remain in Mexico policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hres676ih.txt",
+          "sha256": "0ccedcd24de86ec8ff421ca24277469eac1b8a194675e915d0590a3c69423b6e"
+        }
+      }
     }
   ],
   "searches": [

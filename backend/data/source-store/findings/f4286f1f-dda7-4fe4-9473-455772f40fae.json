@@ -462,6 +462,51 @@
           "sha256": "b8de9a52cee85ec89c672a0b6e430cc530122b5b4a58c93990b4776d854e31ac"
         }
       }
+    },
+    {
+      "id": "f6f77bd8b9eb4950a7d24e669c4cf6f0d3e1bfeebbae903c00e5f7290a41d13e",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/883/pdf/88C3DAY06FINAL.PDF",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-4-2023",
+      "act": "nay",
+      "motion": "HB 4 third reading, Record 60 (passed 84-60)",
+      "note": "House Journal roll call lists Bowers among the nays on HB 4, which creates state criminal offenses for illegal entry into or presence in Texas by a noncitizen and lets people be removed instead of arrested. Bill text was not checked for any asylum exception.",
+      "subjects": [
+        "state offense for illegal entry",
+        "illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:09.927Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5ac3550c40706e82ce50117976e1e9ecb916a2f9f4c141f181fcd30f5c11088e",
+      "kind": "record",
+      "url": "https://journals.house.texas.gov/hjrnl/883/pdf/88C3DAY06FINAL.PDF",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-6-2023",
+      "act": "nay",
+      "motion": "HB 6 third reading, Record 59 (passed 84-61)",
+      "note": "House Journal roll call lists Bowers among the nays on HB 6, an appropriation for building and maintaining border barrier infrastructure.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:09.927Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -489,6 +534,36 @@
       "found": 2,
       "at": "2026-10-28T15:30:43.985Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "state illegal-entry offense"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): nothing about this person; only general asylum material",
+        "search 2 (name + Remain in Mexico / MPP): nothing about this person",
+        "search 3 (name + Title 42 border): nothing about this person",
+        "search 4 (name + border bill asylum 2024): nothing about this person; federal bill analyses only",
+        "search 5 (name + immigration issues border): nothing about this person; other members' issue pages only",
+        "search 6 (official site only, house.texas.gov): nothing on the subject; her official member page and biography mention no immigration, border or asylum material",
+        "official Texas House member page https://www.house.texas.gov/members/113 read: confirms Rep. Rhetta Andrews Bowers, District 113, no personal or campaign site listed",
+        "blocked: https://ballotpedia.org/Rhetta_Andrews_Bowers (returned an empty page); a search result shows she is in the 2026 primary unopposed and the 2026 primary-result page was not confirmed",
+        "Texas House Journal, 88th Legislature 3rd called session, 6th day: roll calls read for HB 4, SB 4, HB 6",
+        "news search on name plus subject words: nothing quoting her on asylum",
+        "not reviewed: https://directory.texastribune.org/rhetta-bowers (redirected, not fetched)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:30:09.927Z",
+      "by": "source-collector"
     }
   ]
 }

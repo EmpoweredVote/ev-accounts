@@ -852,6 +852,86 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "ce808b87838f03790e0d8e551e1dd6acfee5739900a4045eb2266f20d044e173",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/1221",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1221-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-11-16",
+      "note": "co sponsor of US-HRES-1221-2020 (cosponsor 2020-11-16): HRES 1221 (116th Congress): Urging the United States to uphold its commitments under international treaties related to refugees and asylum-seekers and halt deportations of Cameroonian citizens.",
+      "subjects": [
+        "Urges the US to keep its legal and treaty commitments to asylum seekers",
+        "Urges alternatives to detention for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hres1221ih.txt",
+          "sha256": "b4cc703f99c33b4b03cc2faf7dce620c49297a32c2a93e5aa0f93f49ad825682"
+        }
+      }
+    },
+    {
+      "id": "e38ac0fb9c7a1ef2c63df962bda6c67b6c6a394917d24c35c40b811281c942bb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-08",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-03-08): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
+    },
+    {
+      "id": "bd57ab163e49fc5df431a341bfe547be8bc30a02b12a6d799fe80f9b4ff73299",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-18",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-18): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
     }
   ],
   "searches": []

@@ -86,6 +86,33 @@
         "fetched_at": "2026-12-02T21:51:36.224Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d0ff3b7d40b35b937613dd116aedd255d7f1ad317f519b5b5ae63cfd26fc352c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2292",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-2292-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-07-27",
+      "note": "co sponsor of US-S-2292-2019 (cosponsor 2020-07-27): S 2292 (116th Congress): Asylum Abuse Reduction Act.",
+      "subjects": [
+        "Bars asylum for people who reach the southern land border through another country, unless they sought protection there and were denied, or meet narrow exceptions",
+        "Sends asylum seekers without entry papers at land ports to a U.S. embassy or consulate in Canada or Mexico for screening before admission"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s2292is.txt",
+          "sha256": "df5c7ed3159470b30c4598d4327d228eb8c0652036e885ee56e5ee6bf43c21c8"
+        }
+      }
     }
   ],
   "searches": [

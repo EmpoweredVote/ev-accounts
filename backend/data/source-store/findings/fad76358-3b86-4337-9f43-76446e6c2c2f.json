@@ -569,6 +569,28 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "011ab6f1af52ba08f4a8564a7a64ac2426ac3e7c2c6e26d23fa80eab02be29ff",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hcr12",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "instrument_id": "OH-HCR-12-2023",
+      "act": "sponsor",
+      "note": "Cosponsor of House Concurrent Resolution 12, 'Express that Ohio stands with Texas; denounce open-border policy.' It is a non-binding resolution criticising the federal administration's border policies. It was introduced and sent to the House Government Oversight Committee, with no later action. It names no asylum rule.",
+      "subjects": [
+        "open-border criticism",
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:35:30.315Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -612,6 +634,38 @@
       "found": 6,
       "at": "2026-11-06T16:28:34.675Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall, agents or troops",
+        "open-border criticism"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (name + asylum): returned only pages about mental-health asylums, nothing on this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned general policy pages, none naming this person",
+        "search 3 (name + Title 42 border): no page of his own; led to the Ohio legislature page for House Concurrent Resolution 12, which lists him as a cosponsor",
+        "search 4 (name + border bill asylum 2024): led to his Ohio House legislation page and HCR 12; no asylum bill of his found",
+        "search 5 (name + immigration issues border): nothing naming him",
+        "search 6 (official site, ohiohouse.gov, Lampton asylum border): only HCR 12 tied to him; his member page and legislation page list no immigration or asylum bill; his member page returned a server error once",
+        "https://ohiohouse.gov/members/brian-lampton/legislation (read; no immigration, border or asylum title)",
+        "https://ohiohouse.gov/legislation/135/hcr12 and https://www.legislature.ohio.gov/legislation/135/hcr12/status (read; sponsor list and action date)",
+        "bill text for HCR 12 not available: our saved-copy tool returned not found, so no passage from the resolution is saved",
+        "a news story on 15 state-level immigration bills does not mention him",
+        "Ballotpedia and campaign site: not reviewed, allowance spent on the legislature pages",
+        "own-words statements on asylum: none found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:35:30.315Z",
+      "by": "source-collector"
     }
   ]
 }

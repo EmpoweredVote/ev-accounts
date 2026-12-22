@@ -369,6 +369,58 @@
           "sha256": "fa1ff70ba178164165b54edc4d889da9c2c6179318956c59d78b3700d1c443f4"
         }
       }
+    },
+    {
+      "id": "1d32c76fc177d2cfc90d83a4cf938a1824a80f82336ba9dc2709b24c0405bb5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1690",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1690-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-27",
+      "note": "co sponsor of US-HR-1690-2023 (cosponsor 2023-04-27): HR 1690 (118th Congress): ORDER Act.",
+      "subjects": [
+        "Seeks agreements under which people asking for US asylum wait in Mexico until their claims are decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr1690ih.xml",
+          "sha256": "54c33f77a5737475fac4b2b74ea30d71388c00abdace0959e1ce03bb9aa37b16"
+        }
+      }
+    },
+    {
+      "id": "5787350267a07ae2e1809300cceb497768b5b1d06d02fc36a04028ecc654b5b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5672",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5672-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-23",
+      "note": "co sponsor of US-HR-5672-2023 (cosponsor 2023-09-23): HR 5672 (118th Congress): Bipartisan Keep America Open Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5672ih.xml",
+          "sha256": "8318973ec6f2e614282eca2bf5fdbb248d94956862ffc0246aa3c2b72b59f20b"
+        }
+      }
     }
   ],
   "searches": [

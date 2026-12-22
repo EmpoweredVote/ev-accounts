@@ -984,6 +984,143 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "6341c93d1a0f7666fffb9eeb30d5c14cabbed099893b9a59d308f88d6f489f51",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-31",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-03-31): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "e2149707b2e932bc5ce37c2a043fc35c05ef907cf4fe6c59dbadd14f12eef242",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-10-25",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-10-25): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "0429ca615dfecab56db1bee21853ffc3c68454ba1c69ad63697bb9b7ed2dd65b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/391",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-391-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-10",
+      "note": "co sponsor of US-HR-391-2017 (cosponsor 2017-01-10): HR 391 (115th Congress): Asylum Reform and Border Protection Act of 2017.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Makes it easier to find someone firmly resettled in another country, which bars asylum",
+        "Treats persecution over homeschooling and similar parental choices as grounds for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr391ih.txt",
+          "sha256": "632719e02e08b7cee5d58c168d5f89ce32cb54427c8e39733093f3d256c5907c"
+        }
+      }
+    },
+    {
+      "id": "4eba3a724529c58437e146f61d463b12404b0aca08d69253f78c64d19ec65dac",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/597",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-597-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-27",
+      "note": "co sponsor of US-HR-597-2023 (cosponsor 2023-01-27): HR 597 (118th Congress): Stop the Cartels Act.",
+      "subjects": [
+        "Raises the credible fear screening standard to more likely than not",
+        "Bars asylum for people inadmissible on most grounds, leaving in place the paragraph (6) ground that covers entry between ports",
+        "Bars nationals or residents of Central American countries with a refugee processing center, and of countries bordering them other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr597ih.txt",
+          "sha256": "d258488a61a2aa4951cbd839632da6b82cee2b35c6fe41967d69871cdef039e6"
+        }
+      }
+    },
+    {
+      "id": "b97eda1ae1793d6d1d79ab4c54ffd754256c778aec25be52bc0b304c1491569b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1915",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1915-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-03-06",
+      "note": "co sponsor of US-HR-1915-2025 (cosponsor 2025-03-06): HR 1915 (119th Congress): Stop the Cartels Act.",
+      "subjects": [
+        "Bars asylum for people inadmissible on most grounds, which by cross-reference includes being present without admission after crossing illegally",
+        "Raises the credible fear standard to more likely than not",
+        "Bars asylum for nationals or residents of Central American countries with a refugee processing center, and of countries next to them other than Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr1915ih.xml",
+          "sha256": "7d0f235913692d4c91d545a66be7b45e9eb2efd0bdedaaccc7359f435299f58d"
+        }
+      }
     }
   ],
   "searches": [

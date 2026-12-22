@@ -1026,7 +1026,341 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "d79b22b9bf1458899ca5294a27d6b6243a0411a904a712b138d094d522ff0b1b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2760-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-04-20): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "58f69032c97191ccf6888e84041d47942ddff44e00126c50405f7e8e599a6a5f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3923",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3923-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-04-10",
+      "note": "co sponsor of US-HR-3923-2017 (cosponsor 2018-04-10): HR 3923 (115th Congress): Dignity for Detained Immigrants Act of 2017.",
+      "subjects": [
+        "detention facility standards",
+        "oversight",
+        "custody hearings and alternatives to detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:23:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr3923ih.xml",
+          "sha256": "b1a16e51779d02bdea2259215272c4d7ae79b290394065246f43ee9c74e2fa5e"
+        }
+      }
+    },
+    {
+      "id": "07d788f386d73ed97773d77af245d9bb270e63bb7a017268b3054b1e04c20c5d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-18",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-18): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "fb5a211355a2cbe757d78a04ecf8b2726c42ab4461232b526f3facd1c10ed156",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/media-center/press-releases/degette-calls-trump-administration-withdraw-changes-asylum-rules",
+      "date": "2020-07-15",
+      "date_precision": "day",
+      "passage": "The United States has a tradition of assisting asylum seekers and refugees who cannot remain in their home countries because of a well-founded fear of persecution,",
+      "note": "In a letter to the Justice Department quoted in her press release, she urged withdrawal of proposed rules, including a bar on people who passed through two or more countries, saying they would make it nearly impossible to seek asylum.",
+      "subjects": [
+        "general support for the right to asylum",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:20.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f953a1054d578e18735cb979092832205544d0db123efbaba78144cffaa1559",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/media-center/press-releases/degette-calls-trump-administration-withdraw-changes-asylum-rules",
+      "date": "2020-07-15",
+      "date_precision": "day",
+      "passage": "These proposed changes, among others, place an unreasonable burden on asylum seekers creating an unfair process and are in direct contrast with the Congressional intent of the Refugee Act of 1980,",
+      "note": "From the same letter: she opposes the new restrictions on asylum as unfair and contrary to the 1980 refugee law.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:20.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8a9ccdf53de251d3ecf04eabc20b415283917a3181bce49d5f3ef27e8165b5da",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/newsroom/in-the-news/america-must-do-better-those-coming-us-need-op-ed",
+      "date": "2018-06-29",
+      "date_precision": "day",
+      "passage": "As a nation, we have to take a hard look at the way we treat people who are fleeing repressive governments and gang violence. We need to treat them with human dignity, process them swiftly and accurately, and handle them humanely.",
+      "note": "In an op-ed after a border visit, she calls for swift, accurate and humane processing of people fleeing violence, and notes there are too few translators, lawyers and judges.",
+      "subjects": [
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:20.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9a4fbd88e333ac1728b5476edff05ca1d22c7d0d0544e6f6c64016ec183c391b",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/media-center/press-releases/degette-statement-vote-against-border-funding-bill",
+      "date": "2019-06-27",
+      "date_precision": "day",
+      "passage": "The families and children who are fleeing to this country are often doing so out of desperation. They're not criminals, they're human beings looking for help.",
+      "note": "Statement on her vote against a 2019 emergency border spending bill, over missing protections for migrant children in custody.",
+      "subjects": [
+        "border funding",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:20.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3139a9c847b9ff7ef8afeba3ff67dffa5f49e7c80ab6a74d8e1224bd39e87968",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/media-center/press-releases/degette-caraveo-call-more-federal-support-help-address-influx-migrants",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We also urge you to continue to provide updates to migrants and asylum seekers on the many legal pathways the Department of Homeland Security has announced that should be used for entry and processing.",
+      "note": "In a letter to the President signed by her and four other Colorado members, they ask for faster federal funds for Denver and for continued information on legal pathways for entry.",
+      "subjects": [
+        "more legal ways or appointments",
+        "federal support for cities receiving asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:20.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a5e802c70f12b4f86ae5afdbc726ba157f0573fe83b0b531d51f8ae280587307",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/media-center/press-releases/degette-statement-trump-administrations-latest-immigration-orders",
+      "date": "2025-04-30",
+      "date_precision": "day",
+      "passage": "Donald Trump promised to secure our border and make our country safer. Instead, he has launched an illegal and unconstitutional campaign of fear that targets families, violates due process, and undermines our Constitution.",
+      "note": "A statement in her name opposing 2025 executive immigration actions on due-process grounds; it does not address asylum terms directly.",
+      "subjects": [
+        "due process for migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:20.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "56126a4abb365c46087231bee6e6888559c6bf3d68efef55c58c754c9c6e170f",
+      "kind": "record",
+      "url": "https://chu.house.gov/media-center/press-releases/chu-pressley-velazquez-democrats-demand-answers-cdc-use-title-42",
+      "date": "2022-02-14",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to the CDC director asking it to stop Title 42 expulsions of asylum seekers, signed by her",
+      "note": "She is a listed signer of a House letter saying Title 42 unlawfully restricts the right to seek asylum at the border and asking for the immediate end of expulsions.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "Title 42 expulsions",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:20.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c53a2fe5b31d39aa8fc9d90e6124b753e11c3cae19d109f81984517b9cb2cb96",
+      "kind": "record",
+      "url": "https://meeks.house.gov/sites/evo-subsites/meeks.house.gov/files/evo-media-document/MPP%20Letter%20-Final%20Signed.pdf",
+      "date": "2022-09-28",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to the Homeland Security Secretary on ending Remain in Mexico, signed by her",
+      "note": "She is a listed signer of a House letter calling the Migrant Protection Protocols cruel, welcoming the plan to end it and asking that people in it be admitted to continue their cases in the US.",
+      "subjects": [
+        "waiting in Mexico",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:20.055Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to seek asylum",
+        "asylum bar for passing through other countries",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "faster asylum processing",
+        "legal pathways",
+        "federal support for cities receiving asylum seekers",
+        "border detention and family separation"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 'Diana DeGette asylum': returned many pages from her own House site, including the 2020 asylum-rules letter, border visits, detention and the 2023 Denver migrant-funding letter",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned a Sept 2022 House letter to DHS on ending the policy; her name is among the signers (confirmed in the PDF)",
+        "search 3 'Title 42 border': returned a Feb 2022 House letter to the CDC asking it to stop Title 42 expulsions; she is a listed signer (confirmed on the page)",
+        "search 4 'border bill asylum 2024': returned only Congressional Record vote lists and Senate bill analyses, nothing in her own words; I could not confirm her vote",
+        "search 5 'immigration issues border': returned her own press releases and news items on the 2018-2019 border trips, family separation and ICE, plus an April 2025 statement",
+        "search 6 site-restricted search of her official site for asylum border: the engine ignored the site filter and returned other members' and committee pages; I read her own site pages directly via the other searches",
+        "her official site (degette.house.gov): read 2020 asylum-rules letter release, 2018 op-ed, 2019 border-funding vote statement, 2023 letter on migrant arrivals, 2025 statement",
+        "Vote Smart immigration statements page: appeared in search results, not opened (lead only)",
+        "congress.gov and Ballotpedia: not opened separately; sponsorships are already on file",
+        "clerk.house.gov roll call pages for 2023 border bill vote: tried, did not locate the right roll call; not reviewed"
+      ],
+      "found": 8,
+      "at": "2026-12-22T19:23:20.055Z",
+      "by": "source-collector"
+    }
+  ]
 }

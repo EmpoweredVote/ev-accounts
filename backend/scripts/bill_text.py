@@ -33,7 +33,7 @@ DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESE
 GOVINFO = os.path.join(RESEARCH, 'bill-text/govinfo')
 LEGISCAN_FROM = datetime.date(2026, 12, 24)
 UA = 'EmpoweredVoteBot/1.0'
-BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/3', 2.0   # /3: XML pieces kept apart (/2 is Colorado's numbers)
+BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/4', 2.0   # /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
 MIME = {'pdf': 'application/pdf', 'html': 'text/html', 'xml': 'application/xml', 'txt': 'text/plain'}
 STATE_NAMES = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND '
     'OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR'.split(), [s.replace('_', ' ') for s in
@@ -297,7 +297,7 @@ def file_type(blob):
     h = blob[:600].lstrip(b'\xef\xbb\xbf \r\n\t')
     if h.startswith(b'%PDF'): return 'pdf'
     if h.startswith(b'<?xml') and b'<html' not in h.lower(): return 'xml'
-    return 'html' if re.search(rb'(?i)<(!doctype|html|head|body|title|meta|p|div|pre|table|span|center|b|font|strong)\b', h) else 'txt'
+    return 'html' if re.search(rb'(?i)<(!doctype|html|head|body|title|meta|p|div|style|pre|table|span|center|b|font|strong)\b', h) else 'txt'
 
 
 def decode(blob):
@@ -363,11 +363,20 @@ def number_seen(c, head):
     pats = [rf'(?<![A-Za-z]){dotted}{no}']
     if len(k) <= 2 and k[0] in 'HSA' and k[-1] in 'BFHSA': pats += [rf"(?<![A-Za-z]){k[0]}[.\s]*[BF]?{no}", rf"\b{SPELLED[k[0]]}\s+(?:ENROLLED\s+)?(?:FILE|BILL|ACT){no}", rf"\b{SPELLED[k[0]]}(?:\s*\.)*{no}"]
     if c.get('state') == 'CO':   # Colorado prints the session's year before the number: HOUSE BILL 24-1247, SENATE BILL 24-049
-        yy = '|'.join(f'{y % 100:02d}' for y in range(c['start'], c['end'] + 1)); full = {'B': 'BILL', 'R': 'RESOLUTION', 'JR': 'JOINT RESOLUTION', 'CR': 'CONCURRENT RESOLUTION'}
-        pats += [rf"(?<![A-Za-z])(?:{dotted}|{SPELLED[k[0]]} {full.get(k[1:], 'BILL')})\s*(?:{yy})[A-Z]?-0*{n}(?!\d)"]
+        yy = '|'.join(f'{y % 100:02d}' for y in range(c['start'], c['end'] + 1)); full = {'B': 'BILL', 'R': 'RESOLUTION', 'JR': 'JOINT RESOLUTION', 'CR': 'CONCURRENT RESOLUTION', 'JM': 'JOINT MEMORIAL', 'M': 'MEMORIAL'}
+        pats = [rf"(?<![A-Za-z])(?:{dotted}|{SPELLED[k[0]]} {full.get(k[1:], 'BILL')})\s*(?:{yy})[A-Z]?-0*{n}(?!\d)"]
     if k == 'LD': pats += [rf'(?:L\.\s?D\.|LEGISLATIVE DOCUMENT){no}']
     if k.endswith('JR') or k.endswith('CR') or k.endswith('R'): pats += [rf"\b{SPELLED.get(k[0], '#')}\s+(?:JOINT |CONCURRENT )?(?:RESOLUTION|CONSTITUTIONAL AMENDMENT){no}"]
+    if c['state'] == 'SC' and (int(n) >= 3000) == (k[0] == 'H'): pats += [rf'\bBill 0*{n}(?!\d)']   # one number series: the House starts at 3000
+    if c['state'] == 'MA' and k in ('HD', 'SD'): pats += [rf'\b{SPELLED[k[0]]} DOCKET, NO\.? 0*{n}(?!\d)']
+    if c['state'] == 'TX': h = re.sub(r'\.A?\s?No\.A', '. No. ', h)   # a hard space that the PDF text gives as "A"
     return any(re.search(p, h, re.I) for p in pats)
+
+
+def unnumbered_draft(c, f, url, listed):
+    """Kentucky's introduced PDF prints a draft number (BR 816) and no bill number. Its address is then the proof: listed for this bill, and naming it."""
+    if c['state'] != 'KY' or not listed or not re.search(rf"/{c['start'] % 100:02d}RS/{c['kind']}0*{c['number']}/", url or '', re.I): return False
+    return bool(re.search(rf"\b{c['start'] % 100:02d} RS BR \d+", f[:300])) and (ot.title_share(c['title'], f) or 0) >= 0.8
 
 
 def check_identity(c, blob, ftype, text, url, session_proof=None):
@@ -378,7 +387,10 @@ def check_identity(c, blob, ftype, text, url, session_proof=None):
     hit = [w for w in ot.BLOCKED if w in low[:3000]]
     if hit: raise Refusal('error-page', f'reads as a block or error page ({hit[0]!r})')
     if not re.search(r'(?i)enact|amend|section|sec\.|resolv|repeal|congress disapproves', f): raise Refusal('wrong-document', 'no words of a bill (enact, amend, section, resolved, Congress disapproves)')
-    if not number_seen(c, f[:4000]): raise Refusal('wrong-document', f"{c['kind']} {c['number']} is not in the front of the document")
+    tm = re.search(r'(?is)<title[^>]*>(.*?)</title>', raw[:20000])   # Minnesota prints its site menu first: the page's title names the bill
+    front = (html.unescape(tm[1]) + ' | ' if tm else '') + f[:4000]
+    draft = not number_seen(c, front) and unnumbered_draft(c, f, url, session_proof)
+    if not draft and not number_seen(c, front): raise Refusal('wrong-document', f"{c['kind']} {c['number']} is not in the front of the document")
     if c['state'] == 'TX' and raw:
         m = re.search(r'(?i)<title>\s*(\d{2})\(([R1-4])\)', raw); leg = (c['start'] - 1847) // 2
         if m and (int(m[1]), m[2].upper()) != (leg, c['special'] or 'R'): raise Refusal('wrong-document', f'the page is session {m[1]}({m[2]}), the bill is {leg}({c["special"] or "R"})')
@@ -386,7 +398,17 @@ def check_identity(c, blob, ftype, text, url, session_proof=None):
     share = max(shares, default=None)
     if share is not None and share < ot.TITLE_SHARE and c['state'] != 'MI':   # Michigan's title on file is a catchline the text does not print
         raise Refusal('wrong-document', f'only {share:.0%} of the title words are in the text')
-    return f"number in the document; title words {'n/a' if share is None else f'{share:.0%}'}; {len(f)} characters" + (f'; {session_proof}' if session_proof else '')
+    if not session_proof:   # nothing ties this document to one session: it must say the year itself (the same number comes back every session)
+        yrs = {str(y) for y in range(c['start'], c['end'] + 1)}; two = {y[2:] for y in yrs}
+        inurl = {m for u in re.findall(r'(?:19|20)\d\d(?:(?:19|20)\d\d)?', url or '') for m in (u[:4], u[4:]) if m}
+        seen = inurl or set(re.findall(r'(?<!\d)(?:19|20)\d\d(?!\d)', front))   # a year in the address outranks any year the page mentions
+        if c['state'] == 'TX': yrs |= {f"{(c['start'] - 1847) // 2}R"}; seen |= set(re.findall(r'\b\d\dR', front + ' ' + (url or '')))
+        if c['state'] == 'OH': yrs |= {f"ga{(c['start'] - 1753) // 2}"}; seen |= {f'ga{m}' for m in re.findall(r'general_assembly_(\d+)/', url or '')}   # 2017 is the 132nd
+        if c['state'] == 'US': yrs |= {f"c{(c['start'] - 1787) // 2}"}; seen |= {f'c{m}' for m in re.findall(r'(?i)\b(\d{2,3})(?:st|nd|rd|th)\s+congress', front)}   # 2017 is the 115th
+        if c['state'] == 'KY': seen |= {f'20{m}' for m in re.findall(r'(?<!\d)(\d\d)\s?RS\b', front + ' ' + (url or ''))}
+        if c['state'] == 'CO': seen |= {f'20{m}' for m in two if re.search(rf"{m}-0*{c['number']}(?!\d)", front)}
+        if not yrs & seen: raise Refusal('wrong-document', f"no year of {c['start']}-{c['end']} in its front or address: which session it is from is not proven")
+    return ('draft without a bill number, its listed address names the bill' if draft else 'number in the document') + f"; title words {'n/a' if share is None else f'{share:.0%}'}; {len(f)} characters" + (f'; {session_proof}' if session_proof else '')
 
 
 # ---------------------------------------------------------------- fetching

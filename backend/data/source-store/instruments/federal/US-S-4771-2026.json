@@ -1,0 +1,44 @@
+{
+  "id": "US-S-4771-2026",
+  "scope": "federal",
+  "title": "S 4771 (119th Congress): Protecting Asylum Integrity Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/4771",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s4771is/html/BILLS-119s4771is.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Protecting Asylum Integrity Act''.\nSEC. 2. CREDIBLE FEAR PROCESSING FEE.\n (a) Findings.--Congress makes the following findings:\n (1) The Immigration and Nationality Act (8 U.S.C. 1101 et \n seq.) expressly authorizes the Secretary of Homeland Security \n to prescribe and collect fees for the processing of immigration \n applications, benefits, and claims, including through the \n Immigration Examinations Fee Account established under section \n 286(m) of that Act (8 U.S.C. 1356(m)).\n (2) The credible fear interview required under section \n 235(b)(1) of that Act (8 U.S.C. 1225(b)(1)) is a statutorily \n mandated component of the expedited removal process and serves \n as the threshold step for individuals seeking to pursue asylum \n or other protection claims.\n (3) Credible fear screenings impose substantial \n administrative, personnel, and operational costs on U.S. \n Citizenship and Immigration Services and the Department of \n Homeland Security, including costs relating to officer time, \n interpreter services, detention support, and downstream \n processing of positive determinations.\n (4) A reasonable user fee for credible fear processing--\n (A) is consistent with longstanding congressional \n policy of recovering costs associated with immigration \n claims processing;\n (B) promotes fiscal responsibility;\n (C) deters the filing of frivolous or meritless \n claims; and\n (D) generates revenue that can be used to support \n border security and immigration enforcement activities.\n (5) The imposition of such a fee is a budgetary measure \n that will increase Federal revenues.\n (b) Credible Fear Processing Fee.--Section 235(b)(1) of the \nImmigration and Nationality Act (8 U.S.C. 1225(b)(1)) is amended by \nadding at the end the following new subparagraph:\n ``(H) Fee for credible fear processing.--\n ``(i) In general.--The Secretary of \n Homeland Security shall assess and collect a \n fee of not less than $100 for each credible \n fear interview conducted under this paragraph. \n Such fee shall be collected before such \n interview is conducted.\n ``(ii) Adjustment for inflation.--The \n amount of the fee under clause (i) shall be \n adjusted annually, beginning in fiscal year \n 2027, for inflation using the Consumer Price \n Index for All Urban Consumers published by the \n Bureau of Labor Statistics, in the same manner \n as civil monetary penalties are adjusted under \n the Federal Civil Penalties Inflation \n Adjustment Act Improvements Act of 1990 (Public \n Law 101-410; 28 U.S.C. 2461 note).\n ``(iii) Deposit of fees.--Notwithstanding \n any other provision of law, 50 percent of the \n fees collected under this subparagraph shall be \n deposited into the Immigration Examinations Fee \n Account established under section 286(m) and \n shall be available to U.S. Citizenship and \n Immigration Services, without further \n appropriation, for processing and operations. \n The remaining 50 percent of such fees collected \n shall be deposited into the general fund of the \n Treasury.''.",
+  "sponsors": [
+    {
+      "name": "Rick Scott",
+      "politician_id": "129c2764-370c-4385-ad64-4cb5744c3541",
+      "role": "prime",
+      "version": "introduced 2026-06-11"
+    },
+    {
+      "name": "Ted Budd",
+      "politician_id": "401f1fab-c996-4b1a-92f7-2817c5dd4619",
+      "role": "co",
+      "version": "cosponsor 2026-06-15"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:07.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s4771is.txt",
+      "sha256": "f64ff5c8448b5e9e4c31290c222ea7a532630a4ce7fc520cd5e747842e6dde34"
+    }
+  }
+}

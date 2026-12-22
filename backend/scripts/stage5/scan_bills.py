@@ -53,6 +53,14 @@ TOPICS["education-library-books"] = (re.compile(r"\b(school librar(y|ies)|librar
     re.compile(r"law librar|librar(y|ies) of congress|presidential librar|librar(y|ies) (district )?(bonds?|construction|tax|levy)|"
                  r"child pornography|parental rights (termination|of incarcerated)|terminat\w+ (of )?parental rights|adoption|custody", re.I),
     r"school librar|librar\w* (material|book)|harmful to minors|book|freedom to read|sensitive material")
+# 2020-election (2026-12-22): the result of the 2020 presidential election, not election law. Titles are vague ("2020 election;
+# resolution"), so electors, certification and audits are kept and the title triage cuts the rest.
+TOPICS["2020-election"] = (re.compile(r"\b(2020 (general |presidential )?election|(general|presidential) election (of|in|held (on|in)) (november 3,? )?2020|"
+                 r"november 3,? 2020|(de|re)-?certif(y|ied|ies|ying|ication).{0,60}(election|elector|electoral|president\w*)|"
+                 r"(presidential|alternate|2020) electors?|electoral (votes?|college|count)|stolen election|election (was )?(stolen|fraud|integrity audit)|"
+                 r"forensic audit|(reclaim|recall|rescind|withdraw)\w*.{0,40}electors?|joe biden|donald (j\.? )?trump)\b", re.I),
+    re.compile(r"national popular vote|school board election|municipal election|highway|(trump|biden).{0,30}(road|bridge|day)", re.I),
+    r"2020|elector|biden|trump|stolen|certif")
 # fossil-fuels (2026-12-22): drilling and mining for oil, gas and coal. Wide on purpose: the ladder's act often sits in a bill titled
 # only "oil and gas" or "minerals". Pipelines, taxes and clean-up are cut by the title triage, not here.
 TOPICS["fossil-fuels"] = (re.compile(r"\b(fossil fuels?|oil (and|or|&) (natural )?gas|oil,? (natural )?gas,? (and|or) (coal|other)|petroleum|"
