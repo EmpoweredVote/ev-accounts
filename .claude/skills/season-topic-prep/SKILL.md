@@ -82,6 +82,7 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 
 | Stage | Read | 🛑 Chris's stops (list items; look the rulings up first) |
 |---|---|---|
+| Exploring a subject that is not a topic yet: keep, merge or drop | [reference/new-topic.md](reference/new-topic.md) | keep, merge or drop; the ladder wording; an act that fits two topics |
 | Path decision, 0a audit and diagnose, splitting or merging a topic | [reference/stage0a-audit.md](reference/stage0a-audit.md) | the season decision (keep, change, retire); a path the table does not decide; a split or merge |
 | Source path (instead of Stages 1–4) | [reference/source-path.md](reference/source-path.md) | a wording problem after draft rows exist |
 | 0 census, with a gate pre-screen | [reference/stage0-census.md](reference/stage0-census.md) | an unsettled ruling |

@@ -40,6 +40,19 @@ TOPICS["border-security"] = (re.compile(r"\b(asylum|asylees?|credible fear|remai
     re.compile(r"(insane|lunatic|orphan) asylum|migrant (education|farm ?workers?|labor camps?|student)|"
                  r"migrant and seasonal|(state|county|school district) border", re.I),
     r"asylum seeker|seek(ing)? asylum|remain in mexico|title 42|southern border")
+# education-library-books (2026-12-22): many of these bills never say "library" in the title. They are filed as "harmful to
+# minors", "obscene materials", "sensitive materials" or "parental rights", so those words are kept. "Instructional
+# materials" brings in curriculum bills too: a wide scan costs a longer list, not a seat.
+# Checked on the 77 bills known to match a rung: 76 found. The miss (FL HB 1467, 2022) never names books in its summary.
+TOPICS["education-library-books"] = (re.compile(r"\b(school librar(y|ies)|librar(y|ies|ians?)|book bans?|banned books?|"
+                 r"(ban(ning)?|remov(e|al|ing)|challeng(e[ds]?|ing)|restrict(ing|ions?)?) (of )?(school |library )?books?|"
+                 r"freedom to read|right to read|harmful (materials?|to minors)|materials?,? (that (is|are) )?harmful|obscen(e|ity)|"
+                 r"(sexually )?explicit (sexual )?(materials?|content|books?)|sensitive materials?|pornograph(y|ic)|"
+                 r"age.appropriate|instructional materials?|(reading|educational|school) materials?|media (center|specialist)s?|"
+                 r"parents?.{0,3} (bill of )?rights?|parental (rights|consent|notification)|transparency in education)\b", re.I),
+    re.compile(r"law librar|librar(y|ies) of congress|presidential librar|librar(y|ies) (district )?(bonds?|construction|tax|levy)|"
+                 r"child pornography|parental rights (termination|of incarcerated)|terminat\w+ (of )?parental rights|adoption|custody", re.I),
+    r"school librar|librar\w* (material|book)|harmful to minors|book|freedom to read|sensitive material")
 # fossil-fuels (2026-12-22): drilling and mining for oil, gas and coal. Wide on purpose: the ladder's act often sits in a bill titled
 # only "oil and gas" or "minerals". Pipelines, taxes and clean-up are cut by the title triage, not here.
 TOPICS["fossil-fuels"] = (re.compile(r"\b(fossil fuels?|oil (and|or|&) (natural )?gas|oil,? (natural )?gas,? (and|or) (coal|other)|petroleum|"
