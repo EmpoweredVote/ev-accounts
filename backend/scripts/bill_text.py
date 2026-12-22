@@ -33,7 +33,7 @@ DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESE
 GOVINFO = os.path.join(RESEARCH, 'bill-text/govinfo')
 LEGISCAN_FROM = datetime.date(2026, 12, 24)
 UA = 'EmpoweredVoteBot/1.0'
-BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/1', 2.0
+BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/2', 2.0
 MIME = {'pdf': 'application/pdf', 'html': 'text/html', 'xml': 'application/xml', 'txt': 'text/plain'}
 STATE_NAMES = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND '
     'OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR'.split(), [s.replace('_', ' ') for s in
@@ -352,6 +352,9 @@ def number_seen(c, head):
     dotted = r'[.\s]*'.join(k); no = r'[\s.:]*(?:No\.?|Number|NO\.?|N\.)?[\s.:]*0*' + n + r'(?!\d)'
     pats = [rf'(?<![A-Za-z]){dotted}{no}']
     if len(k) <= 2 and k[0] in 'HSA' and k[-1] in 'BFHSA': pats += [rf"(?<![A-Za-z]){k[0]}[.\s]*[BF]?{no}", rf"\b{SPELLED[k[0]]}\s+(?:ENROLLED\s+)?(?:FILE|BILL|ACT){no}", rf"\b{SPELLED[k[0]]}(?:\s*\.)*{no}"]
+    if c.get('state') == 'CO':   # Colorado prints the session's year before the number: HOUSE BILL 24-1247, SENATE BILL 24-049
+        yy = '|'.join(f'{y % 100:02d}' for y in range(c['start'], c['end'] + 1)); full = {'B': 'BILL', 'R': 'RESOLUTION', 'JR': 'JOINT RESOLUTION', 'CR': 'CONCURRENT RESOLUTION'}
+        pats += [rf"(?<![A-Za-z])(?:{dotted}|{SPELLED[k[0]]} {full.get(k[1:], 'BILL')})\s*(?:{yy})[A-Z]?-0*{n}(?!\d)"]
     if k == 'LD': pats += [rf'(?:L\.\s?D\.|LEGISLATIVE DOCUMENT){no}']
     if k.endswith('JR') or k.endswith('CR') or k.endswith('R'): pats += [rf"\b{SPELLED.get(k[0], '#')}\s+(?:JOINT |CONCURRENT )?(?:RESOLUTION|CONSTITUTIONAL AMENDMENT){no}"]
     return any(re.search(p, h, re.I) for p in pats)
