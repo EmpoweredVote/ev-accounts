@@ -83,6 +83,36 @@ describe('checkStanceRow — every planted defect is caught (positive controls)'
     // The same short line on any other page is still too short.
     expect(ids(good, { evidence: [{ ...ev[0], snippet: line }] })).toContain('snippet-too-short');
   });
+  describe('a saved official record line', () => {
+    const url = 'https://legislature.idaho.gov/sessioninfo/2023/legislation/h1001/';
+    const line = 'Official record ID 67th Legislature 1st Regular Session 2023 H1001 (House, 2023-03-07): "Doe" (Jane Doe, District 33A) voted Yea.';
+    const at = (u: string, snippet: string) => ids({ ...good, source_urls: [u] }, { evidence: [{ ...ev[0], source_url: u, snippet }] });
+    it('is checked field by field by the verifier, not by length', () => { expect(at(url, line)).toEqual([]); });
+    it('is still held to the length on a site that is not official', () => {
+      expect(at('https://example.com/votes/1', line)).toContain('snippet-too-short');
+    });
+    it('is still held to the length when it is not in the canonical form', () => {
+      expect(at(url, line.replace('voted Yea', 'liked it'))).toContain('snippet-too-short');
+    });
+    it('names its bill for the reasoning, by its own bill field', () => {
+      const short = line.replace('H1001', 'H179');
+      const say = (n: string, l = short, u = url) => ids({ ...good, source_urls: [u], reasoning: `Voted YES on HB ${n} (2023).` },
+        { evidence: [{ ...ev[0], source_url: u, snippet: l }] });
+      expect(say('179')).toEqual([]);
+      expect(say('17')).toContain('instrument-not-cited');
+      expect(say('1790')).toContain('instrument-not-cited');
+      expect(say('179', short, 'https://example.com/votes/1')).toContain('instrument-not-cited');
+    });
+    it('reads a Massachusetts docket number, and never a bare "HD 815", which is also a House district', () => {
+      const ma = 'Official record MA 191st General Court HD815 (House): "Jane Doe" (Jane Doe, First Essex, District 1) is listed as a sponsor.';
+      const u = 'https://malegislature.gov/Bills/191/HD815';
+      const say = (reasoning: string) => ids({ ...good, source_urls: [u], reasoning }, { evidence: [{ ...ev[0], source_url: u, snippet: ma }] });
+      expect(say('Sponsored House Docket No. 815 (2019).')).toEqual([]);
+      expect(say('Sponsored House Docket No. 816 (2019).')).toContain('instrument-not-cited');
+      expect(say('Sponsored Senate Docket No. 815 (2019).')).toContain('instrument-not-cited');
+      expect(say('Represents HD 815 and backs it.')).toContain('record-no-instrument');
+    });
+  });
   it('a canonical LegiScan line on a LegiScan bill URL is not held to the snippet length', () => {
     const url = 'https://legiscan.com/IN/bill/HB1001/2025';
     const line = 'LegiScan IN 2025 Regular Session HB1001: Jane Doe is listed as a primary sponsor.';
