@@ -369,6 +369,19 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-12-11, Chris Andrews (`docs/superpowers/specs/2026-12-12-stance-skills-running-without-chris-design.md`
   §2, §5.3; the project 1 design §1).
 - **Scope:** every topic.
+### A "local" topic still places officials at every level
+- **Ruling:** No. "Local" says where most evidence is expected, not who is placed. Every topic researches and places
+  officials at every level, with the standing exceptions (judges, school boards, and a question that reads only for
+  "your community").
+- **How:** `compass_topic_roles` holds one setting for all seasons, so do not add a level there before the draft
+  season opens: it would put the open season's question to those voters. When the draft question reads at every
+  level, list the topic in `DRAFT_EXTRA_LEVELS` (`backend/src/lib/topicApplicability.ts`). When the season opens, a
+  migration adds the levels to the table and the entry is removed.
+- **When:** settle a topic's levels at Stage 4, not at the write step. On homelessness-response, 251 finished
+  placements were refused at the last step.
+- **Date and source:** 2026-12-22, Chris Andrews, homelessness-response Stage 5
+  (`.planning/research/s3-prep-homelessness-response/TRAIL.md` T45).
+- **Scope:** every topic.
 ## Stage 5 rulings
 
 ### A sponsorship of a near-unanimous bill is gated like the vote
@@ -422,7 +435,12 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   of election is rung 1, so the four D.C. seats test that rule's use, not the rule. A seat that also names a vote, bill
   or signature still needs the official record of it. Record: the local planning folder
   `s3-prep-ranked-choice-voting/stage5/blind-check/`. Other topics keep the hold.
-
+- **Retired for `homelessness-response`** (2026-12-22, under Chris Andrews' standing yes for this topic: "go with your
+  recommendations, don't involve me unless its about a change to the rung wording"): blind check run 1 agreed on 68 of
+  70 own-words seats; the pass mark (67 of 70) was set before the reading. 25 blanks were mixed in and none was given
+  a rung. One fresh Opus reader. The 70 are seats both first readers had already agreed on, so the check shows
+  repeatability on clear cases. The two misses are held. Record: the local planning folder
+  `s3-prep-homelessness-response/stage5/blind-check/`.
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does

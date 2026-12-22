@@ -15,7 +15,7 @@
  * candidates loaded, says nothing. `unknown` gets the full search, so the error falls on the safe side.
  * Read-only.
  */
-import { levelForDistrict, type Level } from '../../src/lib/topicApplicability.js';
+import { levelForDistrict, type Level, rolesForSeason, type TopicRoleRow } from '../../src/lib/topicApplicability.js';
 
 type Query = (sql: string, params?: unknown[]) => Promise<{ rows: any[] }>;
 
@@ -62,7 +62,8 @@ export async function loadRoster(
       WHERE t.topic_key = $1`,
     [topicKey],
   );
-  const asked = new Set<string>(roles.rows.map((r) => r.role_scope));
+  // Stage 5 prepares the draft season, so a level that joins when it opens is researched now.
+  const asked = new Set<string>(rolesForSeason(topicKey, roles.rows as TopicRoleRow[], 'draft').map((r) => r.role_scope));
 
   const officeCols = `o.id::text AS office_id, o.chamber_id::text AS chamber_id, d.district_type, d.is_judicial,
             d.label AS district_label, ARRAY[o.title, c.name] AS office_labels, upper(d.state) AS state`;
